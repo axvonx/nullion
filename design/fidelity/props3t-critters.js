@@ -8,8 +8,8 @@
 //   P3C.state[layer] = { out: [{ k, spot, at, ev, ev0 }], props: { seat: id } }   ev: arrive | leave | wake | sleep | null
 {
 const P3C = (window.P3C = { state: {}, L: {}, info: {} });
-const YAW = 0.55, PITCH = 0.32, SEEN = 0.5, // the card's view; how steeply the scenes look down on them, about
-  DUR = { arrive: 0.95, leave: 0.8, wake: 1.7, sleep: 1.5 };
+const WIND = 0.7, YAW = 0.55, PITCH = 0.32, SEEN = 0.5, // the card's view; how steeply the scenes look down on them, about
+  DUR = { arrive: 0.95, leave: 0.8, wake: 1.7, sleep: 2.2 };
 const yawOf = (o) => (o.flat ? -0.25 : YAW); // a thing on a wall is drawn nearly from the front (ideas/lib/kit.js)
 const st = (a, b, v) => { const k = Math.min(1, Math.max(0, (v - a) / (b - a))); return k * k * (3 - 2 * k); };
 P3C.DUR = DUR;
@@ -29,28 +29,43 @@ function picture(THREE, G, half, cy) { // as ideas/lib/kit.js shot(), outline in
 }
 /** The room a drawing takes over its loop, in its own units, as its card shows it: [left, right, bottom, top] round its origin (the feet). */
 function room(THREE, o, M, pair) {
-  const v = new THREE.Vector3(), R = [Infinity, -Infinity, Infinity, -Infinity], yaw = M.post ? YAW : yawOf(o), cw = Math.cos(yaw), sw = Math.sin(yaw), cp = Math.cos(M.post ? PITCH : SEEN), sp = Math.sin(M.post ? PITCH : SEEN);
-  for (let q = 0; q < 24; q++) { M.tick(q / 24); pair?.pose(M, 1, 0, {}); M.G.updateMatrixWorld(true);
+  const v = new THREE.Vector3(), R = [Infinity, -Infinity, Infinity, -Infinity], full = [Infinity, -Infinity], fresh = new THREE.Box3(), yaw = M.post ? YAW : yawOf(o), cw = Math.cos(yaw), sw = Math.sin(yaw), cp = Math.cos(M.post ? PITCH : SEEN), sp = Math.sin(M.post ? PITCH : SEEN);
+  for (let q = 0; q < 96; q++) { M.tick(q / 96); // its size from every fourth, its reach from all: some things fly fast (reach.mjs measures the rest)
+    pair?.pose(M, 1, 0, {}); M.G.updateMatrixWorld(true);
     M.G.traverseVisible((m) => { if (!m.isMesh) return; m.geometry.boundingBox ?? m.geometry.computeBoundingBox(); const b = m.geometry.boundingBox;
+      fresh.setFromBufferAttribute(m.geometry.attributes.position); for (let c = 0; c < 8; c++) { v.set(c & 1 ? fresh.max.x : fresh.min.x, c & 2 ? fresh.max.y : fresh.min.y, c & 4 ? fresh.max.z : fresh.min.z).applyMatrix4(m.matrixWorld); const x = v.x * cw - v.z * sw; if (Number.isFinite(x)) { full[0] = Math.min(full[0], x); full[1] = Math.max(full[1], x); } } // everything it ever reaches, past its card too
+      if (q % 4) return;
       if (m.matrixWorld.getMaxScaleOnAxis() < 0.05) return;
       for (let c = 0; c < 8; c++) { v.set(c & 1 ? b.max.x : b.min.x, c & 2 ? b.max.y : b.min.y, c & 4 ? b.max.z : b.min.z).applyMatrix4(m.matrixWorld);
         const x = v.x * cw - v.z * sw, dep = v.x * sw + v.z * cw, y = v.y * cp - dep * sp; if (!Number.isFinite(x + y)) return; R[0] = Math.min(R[0], x); R[1] = Math.max(R[1], x); R[2] = Math.min(R[2], y); R[3] = Math.max(R[3], y); } }); }
   const w = o.half * 1.25; // nothing past the edge of its card counts
-  return [Math.max(-w, R[0]), Math.min(w, R[1]), Math.max(o.cy * cp - o.half, R[2]), Math.min(o.cy * cp + o.half, R[3])];
+  return Object.assign([Math.max(-w, R[0]), Math.min(w, R[1]), Math.max(o.cy * cp - o.half, R[2]), Math.min(o.cy * cp + o.half, R[3])], { full: M.post ? [-w, w] : full });
 }
+/** A dark or tinted room would swallow the drawings: a layer says how much of their card's own light they keep (0 = only the scene's light, as in Application). */
+const GLOW = { value: 0 }, GAIN = { value: 1 }; // GAIN: brighter still, where the screen's own tint takes light away (Firmware)
+const NONE = { ramp: ['#000000', '#808080', '#ffffff'], keep: 1 }, toneOf = (layer, k) => { const L = P3C.L[layer], T = L.tone ?? NONE; return (L.tones ??= {})[k] ??= { ramp: { value: T.ramp.map((c) => new T3.THREE.Color(c)) }, keep: { value: T.keepOf?.[k] ?? T.keep } }; };
+/** The scene's colours on a drawing (owner, 2026-12-24: "make sure to color everything accordingly"): its light and dark go onto the layer's own ramp, and it keeps a share of its own hues. */
+const GRADE = `float gl = clamp(pow(dot(max(outgoingLight, 0.0), vec3(0.3, 0.55, 0.15)), 0.5), 0.0, 1.0); outgoingLight = mix(gl < 0.5 ? mix(cardRamp[0], cardRamp[1], gl * 2.0) : mix(cardRamp[1], cardRamp[2], gl * 2.0 - 1.0), clamp(outgoingLight, 0.0, cardKeep < 0.99 ? 0.6 : 99.0), cardKeep);\n`;
+function studio(x, tone) { const lit = x.isMeshToonMaterial || x.isMeshLambertMaterial || x.isMeshPhongMaterial || x.isMeshStandardMaterial; if (!lit && !x.isMeshBasicMaterial) return;
+  x.onBeforeCompile = (s) => { Object.assign(s.uniforms, { cardLight: GLOW, cardGain: GAIN, cardRamp: tone.ramp, cardKeep: tone.keep });
+    s.fragmentShader = 'uniform float cardLight, cardGain, cardKeep; uniform vec3 cardRamp[3];\n' + s.fragmentShader.replace('#include <opaque_fragment>', (lit ? `float cl = dot(normalize(normal), normalize(vec3(-0.35, 0.75, 0.55))); outgoingLight = mix(outgoingLight, diffuseColor.rgb * (cl > 0.55 ? 1.15 : cl > 0.05 ? 0.92 : cl > -0.4 ? 0.62 : 0.4) + totalEmissiveRadiance, cardLight) * cardGain;\n` : '') + GRADE + '#include <opaque_fragment>'); if (!s.fragmentShader.includes('float gl =')) throw new Error('critters: the shader has no place for their light'); };
+  x.customProgramCacheKey = () => (lit ? 'card' : 'flat card'); }
 /** Every material of the drawing belongs to the scene's critter band and keeps its own colour; one the drawing swaps in later too. */
-function claim(G, band) {
+const DONE = new WeakSet(); // a material the drawing copies takes the band along but not the shader, so the band alone does not say it is done
+function claim(G, band, tone) {
   G.traverse((m) => { if (!m.isMesh) return; const a = Array.isArray(m.material) ? m.material : [m.material];
-    for (const x of a) if (x.userData.band === undefined) Object.assign(x.userData, { band, prop: true, critter: true, own: true, flat: 0xffffff });
+    for (const x of a) if (!DONE.has(x)) { DONE.add(x); studio(x, tone); x.needsUpdate = true; Object.assign(x.userData, { band, prop: true, critter: true, own: true, flat: 0xffffff }); }
     if (m.userData.mat !== undefined && m.userData.mat !== m.material) m.userData.mat = m.material; });
 }
 P3C.layer = (layer, d) => {
-  const S = window.SP_SKETCH, L = (P3C.L[layer] = { ...d, live: {} }); P3C.state[layer] = { out: [], props: null };
+  const S = window.SP_SKETCH, L = (P3C.L[layer] = { ...d, live: {} }); P3C.state[layer] = { out: [], props: null }; GLOW.value = d.glow ?? 0; GAIN.value = d.gain ?? 1;
   for (const c of d.critters) {
     const o = S[c.k]; if (!o) throw new Error(`critters: no drawing for ${c.k}`);
-    P3.def(c.k, { layer, name: c.name, game: c.name, how: c.how || c.name, mount: 'roam', count: 1, guest: true, build: ({ THREE, M }) => build(layer, c.k, o, THREE, M('critter').userData.band) });
+    P3.def(c.k, { layer, name: c.name, game: c.name, how: c.how || c.name, mount: 'roam', count: 1, guest: true, build: ({ THREE, M }) => build(layer, c.k, o, THREE, M(P3C.L[layer].band ?? 'critter').userData.band) });
   }
 };
+/** Moves a drawing to a moment of its loop. Some work out a rope's ends in the world, taking for granted that they stand at its middle, as on their card: so posed alone, out of the scene. */
+const tickAlone = (M, u) => { const p = M.G.parent; M.G.parent = null; try { M.G.updateMatrixWorld(true); M.tick(u); } finally { M.G.parent = p; } };
 function build(layer, k, o, THREE, band) {
   const L = P3C.L[layer], M = o.make(), G = M.G, inner = new THREE.Group(), outer = new THREE.Group(), pair = L.pairs?.[k], box = room(THREE, o, M, pair); outer.add(inner);
   const live = { k, o, M, box, inner, outer, pair, parts: null, flat: !!M.post };
@@ -61,14 +76,19 @@ function build(layer, k, o, THREE, band) {
     plane.position.y = o.cy * Math.cos(PITCH); plane.userData.noShadow = true; plane.material.userData.cut = true; inner.add(plane);
   } else inner.add(G);
   const bits = Array.from({ length: 10 }, (_, i) => { const b = new THREE.Mesh(new THREE.BoxGeometry(1, 1, 1), new THREE.MeshBasicMaterial({ color: ['#e9dcc4', '#c9b79a', '#ffffff'][i % 3] })); b.userData.noShadow = true; b.visible = false; outer.add(b); return b; });
-  claim(outer, band);
-  const run = (u) => { M.tick(u); if (!plane) { claim(G, band); return; } M.G.updateMatrixWorld(true); const g = tex.image.getContext('2d'); g.clearRect(0, 0, 150, 120); g.drawImage(M.post(picture(THREE, G, o.half, o.cy), u), 0, 0); tex.needsUpdate = true; };
+  const words = []; if (!M.post) G.traverse((q) => { if (q.isSprite) words.push(q); }); // a sprite is not in the scene's picture of who is where: a plane turned to the eye stands in for it
+  for (const q of words) { const m = new THREE.Mesh(new THREE.PlaneGeometry(1, 1), new THREE.MeshBasicMaterial({ map: q.material.map, alphaTest: 0.5, side: THREE.DoubleSide })); m.userData.noShadow = true; m.material.userData.cut = true; m.rotation.y = yawOf(o); q.layers.disableAll(); q.add(m); q.userData.word = m; }
+  const tone = toneOf(layer, k); claim(outer, band, tone);
+  const run = (u) => { tickAlone(M, u); for (const q of words) q.userData.word.material.color.copy(q.material.color); if (!plane) { claim(G, band, tone); return; } M.G.updateMatrixWorld(true); const g = tex.image.getContext('2d'); g.clearRect(0, 0, 150, 120); g.drawImage(M.post(picture(THREE, G, o.half, o.cy), u), 0, 0); tex.needsUpdate = true; };
   live.pose = (e, t) => { // e: this critter's place in the state, or null (the inspector): it just plays
     const h = (box[3] - box[2]); inner.position.set(0, 0, 0); inner.scale.setScalar(1); bits.forEach((b) => { b.visible = false; });
     const T = Math.max(0, t - (e?.at ?? 0)), dt = e?.ev ? t - e.ev0 : 0, d = DUR[e?.ev] ?? 1, k1 = Math.min(1, Math.max(0, dt / d));
     let awake = 1; if (pair) awake = e?.asleep ? 0 : e?.ev === 'wake' ? k1 : e?.ev === 'sleep' ? 1 - k1 : 1;
-    run(pair && awake < 1 ? (pair.rest ?? 0) : L.loop?.[k] ? L.loop[k](T, o) : (T / o.secs) % 1); if (pair) pair.pose(M, awake, t, live);
-    const puff = (q, up) => bits.forEach((b, i) => { if (q <= 0 || q >= 1) return; const a = i / bits.length * 6.283 + 0.3, r = h * (0.18 + 0.45 * Math.sqrt(q)); b.visible = true; b.position.set(Math.cos(a) * r, h * (up ? 0.25 + 0.9 * q * (0.5 + (i % 3) * 0.3) : 0.05 + 0.16 * Math.sin(q * 3.14)), Math.sin(a) * r * 0.5); b.scale.setScalar(h * 0.075 * (1 - q)); b.rotation.set(q * 5 + i, q * 4, 0); });
+    // going back to being a prop: first its act winds down to where the prop begins, the shorter way round, so nothing jumps
+    let down = null; if (pair && e?.ev === 'sleep') { const r = pair.rest ?? 0, u = (Math.max(0, e.ev0 - (e.at ?? e.ev0)) / o.secs) % 1, to = r - u > 0.5 ? r - 1 : u - r > 0.5 ? r + 1 : r; if (dt < WIND) { down = u + (to - u) * st(0, WIND, dt); awake = 1; } else awake = 1 - Math.min(1, (dt - WIND) / (d - WIND)); }
+    run(down !== null ? ((down % 1) + 1) % 1 : pair && awake < 1 ? (pair.rest ?? 0) : L.loop?.[k] ? L.loop[k](T, o) : (T / o.secs) % 1);     const puff = (q, up, x = 0, y = 0) => bits.forEach((b, i) => { if (q <= 0 || q >= 1) return; const a = i / bits.length * 6.283 + 0.3, r = h * (0.18 + 0.45 * Math.sqrt(q)); b.visible = true; b.position.set(x + Math.cos(a) * r, y + h * (up ? 0.25 + 0.9 * q * (0.5 + (i % 3) * 0.3) : 0.05 + 0.16 * Math.sin(q * 3.14)), Math.sin(a) * r * 0.5); b.scale.setScalar(h * 0.075 * (1 - q)); b.rotation.set(q * 5 + i, q * 4, 0); });
+    // a pair's creature that comes to its prop: it takes shape in a puff of cubes a little way off, and goes the same way (never just blinks out, wherever it stands)
+    if (pair) pair.pose(M, awake, t, { ...live, puff: (o) => { const p = outer.worldToLocal(o.getWorldPosition(new THREE.Vector3())); puff(e?.ev === 'sleep' ? 1 - awake / 0.24 : awake / 0.24, e?.ev === 'sleep', p.x, p.y); } });
     if (e?.ev === 'arrive') { const f = st(0, 0.42, k1), sq = k1 > 0.42 ? Math.sin(Math.min(1, (k1 - 0.42) / 0.4) * 3.14) * 0.14 : 0; inner.position.y = h * 1.1 * (1 - f * f); inner.scale.set(1 + sq, 1 - sq, 1 + sq); puff((k1 - 0.4) / 0.6, false); outer.visible = dt >= 0; } // drops in, a puff of cubes
     else if (e?.ev === 'leave') { const q = Math.max(0.001, 1 - st(0, 0.45, k1)); inner.scale.setScalar(q); inner.position.y = h * 0.25 * (1 - q); puff((k1 - 0.12) / 0.88, true); outer.visible = true; } // breaks into cubes
     else outer.visible = true;
@@ -79,28 +99,31 @@ function build(layer, k, o, THREE, band) {
 /** Where a spot's pixel meets the floor, how many pixels a metre is there, and the frame a critter is built in. The set pieces have wide lenses that
  * slant whatever stands off the middle, so a critter's frame leans the other way: across the picture is across, up is up, and nearer or further
  * runs along the line of sight. It then looks as it does on its card, and its ground still lies on the floor. */
-function stand(L, camera, THREE, x, y, flat, turn) {
-  const n = new THREE.Vector3((x / 300) * 2 - 1, 1 - (y / 170) * 2, 0.5).unproject(camera), c = camera.position, d = n.sub(c).normalize(), s = (L.floor - c.y) / d.y;
+function stand(floor, camera, THREE, x, y, flat, turn) {
+  const n = new THREE.Vector3((x / 300) * 2 - 1, 1 - (y / 170) * 2, 0.5).unproject(camera), c = camera.position, d = n.sub(c).normalize(), s = (floor - c.y) / d.y;
   if (!(s > 0)) throw new Error(`critters: ${x}, ${y} is not on the floor`);
   const p = c.clone().addScaledVector(d, s), q = p.clone().applyMatrix4(camera.matrixWorldInverse), Z = -q.z, R = new THREE.Vector3(), U = new THREE.Vector3(), B = new THREE.Vector3(); camera.matrixWorld.extractBasis(R, U, B);
   const T = B.clone().addScaledVector(R, -q.x / Z).addScaledVector(U, -q.y / Z), yaw = flat ? 0 : turn, tau = flat ? 0 : Math.atan(-q.y / Z), cy = Math.cos(yaw), sy = Math.sin(yaw), ct = Math.cos(tau), st_ = Math.sin(tau);
   const col = (u, v, w) => R.clone().multiplyScalar(u).addScaledVector(U, v).addScaledVector(T, w);
   return { at: [p.x, p.y, -p.z], R, pxm: (camera.projectionMatrix.elements[5] * 170) / 2 / Z, m: new THREE.Matrix4().makeBasis(col(cy, -sy * st_, sy * ct), col(0, ct, st_), col(-sy, -cy * st_, cy * ct)) };
 }
-P3.choose = ({ vid, layer, items, seats, camera, t, THREE }) => {
+P3.choose = ({ vid, layer, items, seats, camera, t, THREE, scene, kit }) => {
   const L = P3C.L[layer], S = P3C.state[layer]; if (!L || L.vid !== vid) return null;
   const show = {}; L.cur = {};
+  if (L.dress && !scene.userData.p3dress) { scene.userData.p3dress = true; for (const m of L.dress({ ...kit, THREE })) { m.castShadow = m.receiveShadow = true; scene.add(m); } } // what the scene needs for them to stand on
   for (const e of S.out) {
     if (e.ev && t - e.ev0 >= DUR[e.ev]) { if (e.ev === 'leave') e.gone = true; if (e.ev === 'sleep') e.asleep = true; e.ev = null; }
     if (e.gone || (e.ev === 'arrive' && t < e.ev0)) continue;
-    if (e.k === 'crit-songbird' || e.k === 'crit-butterfly') { show[e.k] = seats.filter((s) => s.mount === 'roam' && s.only?.includes(e.k)).slice(0, 1); continue; } // the game's own two keep their routes, one of each
+    if (L.mine?.[e.k]) { const n = S.solo ? 9 : L.mine[e.k].day ?? 1, a = seats.filter((s) => s.mount === 'roam' && s.only?.includes(e.k)); show[e.k] = Array.isArray(n) ? a.filter((s) => n.includes(s.id)) : a.slice(0, Math.min(n, items[e.k].inst.length)); continue; } // the game's own keep their routes
     const live = L.live[e.k]?.[0]; if (!live) throw new Error(`critters: ${e.k} is not built`);
     const spot = L.own?.[e.k] ?? L.spots.find((s) => s.id === e.spot); if (!spot) throw new Error(`critters: no spot ${e.spot}`);
-    const b = live.box, k = Math.min(spot.w / (b[1] - b[0]), spot.h / (b[3] - b[2])) * (e.big ?? 1), low = Math.max(0, -b[2]) * k; // pixels for one unit of the drawing; what lies before its feet stays in its room too
-    const p = (e.at_ ??= stand(L, camera, THREE, spot.px[0], spot.px[1] - low, live.flat, yawOf(live.o))), u = k / p.pxm, near = live.flat ? 0.7 : 1, c = camera.position; // a picture stands nearer and smaller, so the ground never cuts it
+    const b = live.box, k = Math.min(spot.w / (b[1] - b[0]), spot.h / (b[3] - b[2])) * (e.big ?? 1) * (L.size?.[e.k] ?? 1), lift = Math.max(0, spot.px[1] + (window.SP_REACH?.[e.k]?.[2] ?? 0) * k - 165), low = Math.max(0, -b[2]) * k; // pixels for one unit of the drawing; what lies before its feet stays in its room too
+    // near the picture's side it steps in, so that nothing it does is cut off there (owner, 2026-12-24: "make sure nothing glitches out of view unintentionally")
+    const reach = window.SP_REACH?.[e.k] ?? b.full, mid = (b[0] + b[1]) / 2, x0 = spot.px[0] + (Math.min(b.full[0], reach[0]) - mid) * k - 7, x1 = spot.px[0] + (Math.max(b.full[1], reach[1]) - mid) * k + 7, px = spot.px[0] + Math.max(0, -x0) - Math.max(0, x1 - 300);
+    const p = (e.at_ ??= stand(spot.floor ?? L.floor, camera, THREE, px, spot.px[1] - low - lift, live.flat, yawOf(live.o))), u = k / p.pxm, near = Math.min(live.flat ? 0.7 : 1, spot.near ?? 1, window.SP_NEAR?.[e.k + ' ' + spot.id] ?? 1), c = camera.position; // a picture stands nearer and smaller, so the ground never cuts it; so does a critter whose place is before something that would (SP_NEAR: found by nearfit.mjs)
     const at = p.at.map((v, i) => v - ((b[0] + b[1]) / 2) * u * [p.R.x, p.R.y, -p.R.z][i]), q = [c.x + (at[0] - c.x) * near, c.y + (at[1] - c.y) * near, -c.z + (at[2] + c.z) * near];
     live.outer.matrixAutoUpdate = false; live.outer.matrix.copy(p.m).scale(new THREE.Vector3(u * near, u * near, u * near));
-    L.cur[e.k] = e; e.px = { x: spot.px[0], y: spot.px[1], w: (b[1] - b[0]) * k, h: (b[3] - b[2]) * k };
+    L.cur[e.k] = e; e.px = { x: px, y: spot.px[1], lift, w: (b[1] - b[0]) * k, h: (b[3] - b[2]) * k };
     show[e.k] = [{ id: spot.id, mount: 'roam', path: () => ({ at: q, yaw: 0 }) }];
   }
   for (const [sid, id] of Object.entries(S.props ?? {})) { const s = seats.find((x) => x.id === sid); if (!s || !items[id]) throw new Error(`props: ${sid} ${id}`); (show[id] ??= []).push(s); }
@@ -110,8 +133,8 @@ P3.choose = ({ vid, layer, items, seats, camera, t, THREE }) => {
 P3C.asProp = (k, { size, rest = 0, plays = false, pair = null, turn = 0, legs = null }) => ({ K, THREE, M: mat }) => {
   const o = window.SP_SKETCH[k]; if (!o) throw new Error(`props: no drawing ${k}`);
   const M = o.make(), g = new THREE.Group(), s = new THREE.Group(); s.add(M.G); g.add(s); s.scale.setScalar(size); s.rotation.y = turn; if (legs) legs({ g, s, K, THREE, mat });
-  const band = mat('critter').userData.band, tint = () => { claim(M.G, band); };
-  const pose = (t) => { M.tick(plays ? (t / o.secs) % 1 : rest); pair?.pose(M, 0, t, { prop: true }); tint(); };
+  const band = mat(Object.values(P3C.L)[0].band ?? 'critter').userData.band, tone = toneOf(Object.keys(P3C.L)[0], k), tint = () => { claim(M.G, band, tone); };
+  const pose = (t) => { tickAlone(M, plays ? (t / o.secs) % 1 : rest); pair?.pose(M, 0, t, { prop: true }); tint(); };
   pose(0); return { obj: g, tick: pose };
 };
 }

@@ -59,5 +59,5 @@ P3.def('crit-sentinel', { layer: L, name: 'Sentinel Drone', game: 'Sentinel Dron
   } });
 
 const LABEL = ['left, before the box wall', 'low right, over the floor', 'upper right, under the pendant lamp'];
-P3.seat(VID, ROUTES.map((r, k) => ({ id: 'drone' + k, mount: 'roam', only: ['crit-sentinel'], label: LABEL[k], path: (t) => { const d = at(r, t); return { at: [d.x, d.y, d.z], yaw: d.yaw }; } })));
+P3.seat(VID, ROUTES.map((r, k) => ({ id: 'drone' + k, mount: 'roam', only: ['crit-sentinel'], label: LABEL[k], path: (t) => { const d = at(r, t); return { at: [d.x, d.y, d.z], yaw: d.yaw }; } })).concat(P3.PROP_SEATS?.[VID] ?? []));
 }

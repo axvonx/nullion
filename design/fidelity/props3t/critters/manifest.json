@@ -537,6 +537,810 @@
    "how": ""
   }
  ],
+ "runtime": [
+  {
+   "k": "hoop-snake-runtime",
+   "name": "Hoop snakes",
+   "r": "rare",
+   "l": "runtime",
+   "a": [],
+   "src": "ideas/g10/sketches.js",
+   "id": "hoop-snake-runtime--grand",
+   "webp": "ideas/g10/hoop-snake-runtime--grand.webp",
+   "how": "Reference cycle: some runtimes count how many things point at each object and clear it away at zero. Two objects that point at each other never get there: when nothing outside points at them any more, each still holds the other, so both counts stay at 1 and they stay in memory."
+  },
+  {
+   "k": "newt-bytecode",
+   "name": "Courier newt",
+   "r": "uncommon",
+   "l": "bytecode",
+   "a": [],
+   "src": "ideas/e1/sketches.js",
+   "id": "newt-bytecode--rev",
+   "webp": "ideas/e1/newt-bytecode--rev.webp",
+   "how": "Write once, run anywhere: the same bytecode file runs unchanged on any computer that has a virtual machine for it. The card is the file, the square and round machines are two different computers, and the same star is the same result."
+  },
+  {
+   "k": "hound-bytecode",
+   "name": "Proof hound",
+   "r": "common",
+   "l": "bytecode",
+   "a": [],
+   "src": "ideas/d1/sketches.js",
+   "id": "hound-bytecode--sign",
+   "webp": "ideas/d1/hound-bytecode--sign.webp",
+   "how": "Bytecode verifier: before Java or WebAssembly code may run, a checker reads it through and refuses anything that breaks the rules. The hound sniffs each block, passes the good one and throws out the bad one."
+  },
+  {
+   "k": "chameleon-jit",
+   "name": "Guessing chameleon",
+   "r": "rare",
+   "l": "jit",
+   "a": [],
+   "src": "ideas/d2/sketches.js",
+   "id": "chameleon-jit--sign",
+   "webp": "ideas/d2/chameleon-jit--sign.webp",
+   "how": "Speculative optimization: the compiler notices a spot has always met the same type of value, bets that it always will, and builds code to fit only that. The chameleon takes the shape of the box it expects, and is wrong when a ball turns up."
+  },
+  {
+   "k": "pack-rat-runtime",
+   "name": "Pack rat",
+   "r": "common",
+   "l": "runtime",
+   "a": [],
+   "src": "ideas/f3/sketches.js",
+   "id": "pack-rat-runtime--quick",
+   "webp": "ideas/f3/pack-rat-runtime--quick.webp",
+   "how": "Memory leak: a program holds on to things it will never use again, so the garbage collector may not clear them and memory keeps filling up. The rat packs a sack that only grows, until it bursts: the program crashes and starts again with nothing."
+  },
+  {
+   "k": "fern-runtime",
+   "name": "Lazarus fern",
+   "r": "epic",
+   "l": "runtime",
+   "a": [],
+   "src": "ideas/g5/sketches.js",
+   "id": "fern-runtime--grand",
+   "webp": "ideas/g5/fern-runtime--grand.webp",
+   "how": "Object resurrection: in some languages an object about to be cleared away gets one last call, and in it can make the program hold on to it again, so it survives. The dead fern rides towards the furnace and comes back to life just before the fire."
+  },
+  {
+   "k": "comment-mangle-bytecode",
+   "name": "Comment wringer",
+   "r": "common",
+   "l": "bytecode",
+   "a": [],
+   "src": "ideas/f1/sketches.js",
+   "id": "comment-mangle-bytecode--quick",
+   "webp": "ideas/f1/comment-mangle-bytecode--quick.webp",
+   "how": "Comment stripping: the notes programmers write in their code are thrown away when it is compiled, so the bytecode does not contain them. The coloured bars are the code and pass through; the grey lines that start with //, the usual mark for a comment, are the notes and drop out at the side."
+  },
+  {
+   "k": "sum-nutcracker-bytecode",
+   "name": "The early adder",
+   "r": "rare",
+   "l": "bytecode",
+   "a": [],
+   "src": "ideas/h24/sketches.js",
+   "id": "sum-nutcracker-bytecode--fix",
+   "webp": "ideas/h24/sum-nutcracker-bytecode--fix.webp",
+   "how": "Constant folding: when the compiler meets a sum that can never change, such as 2 + 3, it works it out once and stores only the 5. The tongs squeeze the three blocks into one before anything runs."
+  },
+  {
+   "k": "loop-unroller-jit",
+   "name": "The unrolling drum",
+   "r": "common",
+   "l": "jit",
+   "a": [],
+   "src": "ideas/h24/sketches.js",
+   "id": "loop-unroller-jit--fix",
+   "webp": "ideas/h24/loop-unroller-jit--fix.webp",
+   "how": "Loop unrolling: the compiler writes several rounds of a loop out one after another, so the program stops less often to ask whether it is finished. The wheel is the loop: rolled up it stops at every plate, unrolled it does four in one go."
+  },
+  {
+   "k": "one-key-runtime",
+   "name": "The only key",
+   "r": "common",
+   "l": "runtime",
+   "a": [
+    "kernel-sched"
+   ],
+   "src": "ideas/f3/sketches.js",
+   "id": "one-key-runtime--quick",
+   "webp": "ideas/f3/one-key-runtime--quick.webp",
+   "how": "Global interpreter lock (GIL): in ordinary Python many threads can exist, but only the one holding the lock may run Python code. Three drummers share one wind-up key, and only the one wearing it can drum."
+  },
+  {
+   "k": "self-ladder-runtime",
+   "name": "The ladder that asks itself",
+   "r": "rare",
+   "l": "runtime",
+   "a": [
+    "browser",
+    "userspace"
+   ],
+   "src": "ideas/b1/sketches.js",
+   "id": "self-ladder-runtime",
+   "webp": "ideas/versions/self-ladder-runtime/v1.webp",
+   "how": "Stack overflow from endless recursion: a function that keeps calling itself uses up the space set aside for calls, and the program crashes. Each ladder brings out another ladder until they hit the beam and collapse.",
+   "prop": true
+  },
+  {
+   "k": "sweep-shears-linker",
+   "name": "Dead code shears",
+   "r": "uncommon",
+   "l": "jit",
+   "a": [],
+   "src": "ideas/f1/sketches.js",
+   "id": "sweep-shears-linker--quick",
+   "webp": "ideas/f1/sweep-shears-linker--quick.webp",
+   "how": "Dead code elimination: the compiler removes work whose result is never used. The bright wire lights a bulb, so it stays; the grey one leads to nothing, so it is snipped off."
+  },
+  {
+   "k": "sch-tongs-kernel-sched",
+   "name": "The stuck pair",
+   "r": "rare",
+   "l": "kernel-sched",
+   "a": [
+    "runtime",
+    "kernel-vfs"
+   ],
+   "src": "ideas/e9/sketches.js",
+   "id": "sch-tongs-kernel-sched--rev",
+   "webp": "ideas/e9/sch-tongs-kernel-sched--rev.webp",
+   "how": "Deadlock: two tasks each hold something the other needs, and neither lets go, so both wait for ever. The padlock marks the moment they are stuck. The red cross is one of them being killed from outside, which frees what it held."
+  },
+  {
+   "k": "hat-toad-bytecode",
+   "name": "Hat-stack toad",
+   "r": "uncommon",
+   "l": "bytecode",
+   "a": [],
+   "src": "ideas/c0/sketches.js",
+   "id": "hat-toad-bytecode",
+   "webp": "ideas/c0/hat-toad-bytecode.webp",
+   "how": "Operand stack: many bytecode machines (Java's, Python's, WebAssembly's) keep the values they are working on in a pile, and only the top one can be taken. The toad puts a hat on top of its pile, and the hat that flies off is that same top one."
+  },
+  {
+   "k": "warmup-moth-jit",
+   "name": "Warm-up moth",
+   "r": "common",
+   "l": "jit",
+   "a": [],
+   "src": "ideas/d2/sketches.js",
+   "id": "warmup-moth-jit--sign",
+   "webp": "ideas/d2/warmup-moth-jit--sign.webp",
+   "how": "JIT warm-up: a program compiled while it runs starts out slow and gets fast once its busy parts have been compiled. The moth shivers itself warm, turns orange and only then can fly."
+  },
+  {
+   "k": "skate-bot-jit",
+   "name": "Skating bot",
+   "r": "common",
+   "l": "jit",
+   "a": [],
+   "src": "ideas/d2/sketches.js",
+   "id": "skate-bot-jit--sign",
+   "webp": "ideas/d2/skate-bot-jit--sign.webp",
+   "how": "Deoptimization: fast compiled code rests on a guess, and when the guess fails the program steps back into the slow, careful interpreter. The bot skates until a pebble stops it, walks past on foot, then gets back on its skates."
+  },
+  {
+   "k": "rut-roller-jit",
+   "name": "Rut roller",
+   "r": "common",
+   "l": "jit",
+   "a": [],
+   "src": "ideas/e2/sketches.js",
+   "id": "rut-roller-jit--rev",
+   "webp": "ideas/e2/rut-roller-jit--rev.webp",
+   "how": "Hot path: the stretch of code that runs most often is called hot, and it is the part worth compiling into fast machine code. The groove glows because the ball keeps running it, then turns into a rail that carries it much faster."
+  },
+  {
+   "k": "whistle-bird-runtime",
+   "name": "Whistle bird",
+   "r": "common",
+   "l": "runtime",
+   "a": [],
+   "src": "ideas/d2/sketches.js",
+   "id": "whistle-bird-runtime--sign",
+   "webp": "ideas/d2/whistle-bird-runtime--sign.webp",
+   "how": "Stop-the-world pause: before some garbage collection work, the runtime halts every thread of the program, then lets them carry on. The bird blows its whistle and the ball hangs still in mid-air."
+  },
+  {
+   "k": "moss-back-runtime",
+   "name": "Moss back",
+   "r": "uncommon",
+   "l": "runtime",
+   "a": [],
+   "src": "ideas/f3/sketches.js",
+   "id": "moss-back-runtime--quick",
+   "webp": "ideas/f3/moss-back-runtime--quick.webp",
+   "how": "Generational garbage collection: most objects are thrown away young, so the collector sweeps the new ones often and leaves the old survivors mostly alone. The broom takes the fresh litter while the mossy one sleeps on and grows another sprig."
+  },
+  {
+   "k": "blobfish-runtime",
+   "name": "Shapeless",
+   "r": "uncommon",
+   "l": "runtime",
+   "a": [],
+   "src": "ideas/c10/sketches.js",
+   "id": "blobfish-runtime",
+   "webp": "ideas/versions/blobfish-runtime/v2.webp",
+   "how": "Dynamic typing: in languages like Python and JavaScript the same variable can hold one kind of thing now and another a moment later, and the kind is only known while the program runs. The blobfish is the variable x: whatever it is told to be, it becomes."
+  },
+  {
+   "k": "tile-hopper-bytecode",
+   "name": "The tile hopper",
+   "r": "common",
+   "l": "bytecode",
+   "a": [],
+   "src": "ideas/e1/sketches.js",
+   "id": "tile-hopper-bytecode",
+   "webp": "ideas/e1/tile-hopper-bytecode.webp",
+   "how": "Bytecode interpreter: a virtual machine runs bytecode by reading one instruction, doing it, and going on to the next. The tiles are the instructions, the lit one is the one being run, and the chick obeys them one by one."
+  },
+  {
+   "k": "hot-potato-runtime",
+   "name": "The hot potato",
+   "r": "uncommon",
+   "l": "runtime",
+   "a": [
+    "browser",
+    "libraries"
+   ],
+   "src": "ideas/e3/sketches.js",
+   "id": "hot-potato-runtime",
+   "webp": "ideas/e3/hot-potato-runtime.webp",
+   "how": "Exception handling: when something goes wrong, the error is thrown and passes down through each waiting function until one is ready to catch it. The steps are the functions, the one who ducks has no answer for it, and the pan is the catch."
+  },
+  {
+   "k": "pointer-dog-runtime",
+   "name": "The pointer",
+   "r": "uncommon",
+   "l": "runtime",
+   "a": [
+    "libraries",
+    "kernel"
+   ],
+   "src": "ideas/e3/sketches.js",
+   "id": "pointer-dog-runtime",
+   "webp": "ideas/e3/pointer-dog-runtime.webp",
+   "how": "Pointer: a value that holds the address of something else in memory, so following it takes you to the thing. The dog is not the ball, but it knows where the ball is: it points there, and going where it points gets you to it."
+  },
+  {
+   "k": "sandbox-jerboa-runtime",
+   "name": "Sandbox jerboa",
+   "r": "common",
+   "l": "runtime",
+   "a": [],
+   "src": "ideas/e5/sketches.js",
+   "id": "sandbox-jerboa-runtime",
+   "webp": "ideas/e5/sandbox-jerboa-runtime.webp",
+   "how": "Sandbox: a language runtime, such as the one that runs JavaScript or WebAssembly in a browser, lets code run freely inside but blocks it from the rest of the computer. The sand is the sandbox and the glass is its limit."
+  },
+  {
+   "k": "leshy-runtime",
+   "name": "The leshy",
+   "r": "mythic",
+   "l": "runtime",
+   "a": [
+    "browser",
+    "jit"
+   ],
+   "src": "ideas/g0/sketches.js",
+   "id": "leshy-runtime--grand",
+   "webp": "ideas/g0/leshy-runtime--grand.webp",
+   "how": "Polymorphism: the same call can be made on different kinds of thing, and each kind answers in its own way. Each of his shapes stands for one kind. The call here is always speak(); what comes back depends on what he is at that moment, and the caller never has to change."
+  },
+  {
+   "k": "hahakigami-kernel-mm",
+   "name": "The hahakigami",
+   "r": "mythic",
+   "l": "kernel-mm",
+   "a": [
+    "runtime"
+   ],
+   "src": "ideas/g1/sketches.js",
+   "id": "hahakigami-kernel-mm",
+   "webp": "ideas/g1/hahakigami-kernel-mm.webp",
+   "how": ""
+  },
+  {
+   "k": "heisenbug-runtime",
+   "name": "The heisenbug",
+   "r": "error",
+   "l": "runtime",
+   "a": [
+    "application",
+    "libraries",
+    "kernel",
+    "userspace"
+   ],
+   "src": "ideas/g6/sketches.js",
+   "id": "heisenbug-runtime",
+   "webp": "ideas/g6/heisenbug-runtime.webp",
+   "how": ""
+  },
+  {
+   "k": "fate-kernel-sched",
+   "name": "The fate",
+   "r": "mythic",
+   "l": "kernel-sched",
+   "a": [
+    "runtime",
+    "userspace"
+   ],
+   "src": "ideas/h2/sketches.js",
+   "id": "fate-kernel-sched",
+   "webp": "ideas/h2/fate-kernel-sched.webp",
+   "how": ""
+  },
+  {
+   "k": "yak-kernel",
+   "name": "The endless yak",
+   "r": "error",
+   "l": "kernel",
+   "a": [
+    "libraries",
+    "runtime"
+   ],
+   "src": "ideas/h6/sketches.js",
+   "id": "yak-kernel",
+   "webp": "ideas/h6/yak-kernel.webp",
+   "how": ""
+  },
+  {
+   "k": "nan-moth-microcode",
+   "name": "The not-a-number moth",
+   "r": "error",
+   "l": "microcode",
+   "a": [
+    "runtime",
+    "bytecode"
+   ],
+   "src": "ideas/h8/sketches.js",
+   "id": "nan-moth-microcode",
+   "webp": "ideas/h8/nan-moth-microcode.webp",
+   "how": ""
+  },
+  {
+   "k": "trusting-trust-bytecode",
+   "name": "The doll that trusts itself",
+   "r": "legendary",
+   "l": "bytecode",
+   "a": [],
+   "src": "ideas/h9/sketches.js",
+   "id": "trusting-trust-bytecode",
+   "webp": "ideas/h9/trusting-trust-bytecode.webp",
+   "how": ""
+  },
+  {
+   "k": "turnstile-libraries",
+   "name": "The turnstile",
+   "r": "epic",
+   "l": "libraries",
+   "a": [
+    "runtime",
+    "kernel-sched"
+   ],
+   "src": "ideas/h19/sketches.js",
+   "id": "turnstile-libraries",
+   "webp": "ideas/h19/turnstile-libraries.webp",
+   "how": ""
+  }
+ ],
+ "firmware": [
+  {
+   "k": "boot",
+   "name": "Bootstrapper",
+   "r": "uncommon",
+   "l": "firmware",
+   "a": [],
+   "src": "ideas/a0/sketches.js",
+   "id": "boot",
+   "webp": "ideas/versions/boot/v2.webp",
+   "how": "Booting, short for bootstrapping: a computer has to start itself with nothing running yet, like pulling yourself up by your own bootstraps. The boot hauls itself off the floor by its laces."
+  },
+  {
+   "k": "tick-clock-kernel-arch",
+   "name": "Timer tick",
+   "r": "common",
+   "l": "kernel-arch",
+   "a": [
+    "kernel-sched",
+    "firmware"
+   ],
+   "src": "props3t/critters/old/a5-2.js",
+   "id": "tick-clock-kernel-arch",
+   "webp": "ideas/versions/tick-clock-kernel-arch/v2.webp",
+   "how": "The timer interrupt (the tick): a clock interrupts the processor at a steady beat so the system gets control back, and can stop while there is nothing to do. The clock rings, then dozes off."
+  },
+  {
+   "k": "barnacle-firmware",
+   "name": "Flash tick",
+   "r": "legendary",
+   "l": "firmware",
+   "a": [],
+   "src": "ideas/g4/sketches.js",
+   "id": "barnacle-firmware--grand",
+   "webp": "ideas/g4/barnacle-firmware--grand.webp",
+   "how": "Firmware rootkit: malicious code in the chip that starts the computer, so reinstalling the system, or even changing the disk, does not remove it. The robot scrubs until its brush is ruined, and the chip is still there, watching."
+  },
+  {
+   "k": "tortoise-firmware",
+   "name": "Brick tortoise",
+   "r": "rare",
+   "l": "firmware",
+   "a": [],
+   "src": "ideas/g10/sketches.js",
+   "id": "tortoise-firmware--grand",
+   "webp": "ideas/g10/tortoise-firmware--grand.webp",
+   "how": "Bricking: if a firmware update fails halfway, the device may never start again and is as useful as a brick. The tortoise’s update bar stops, it pulls in its head and legs, and only a brick is left, next to the last one."
+  },
+  {
+   "k": "beep-wren-firmware",
+   "name": "A wren with a speaker",
+   "r": "common",
+   "l": "firmware",
+   "a": [],
+   "src": "ideas/f7/sketches.js",
+   "id": "beep-wren-firmware--quick",
+   "webp": "ideas/f7/beep-wren-firmware--quick.webp",
+   "how": "Power-on self-test (POST): a starting computer checks its own parts, and on many machines one short beep means all is well. The wren checks each wing, then chirps once."
+  },
+  {
+   "k": "coin-snail-firmware",
+   "name": "A snail with a coin-cell shell",
+   "r": "common",
+   "l": "firmware",
+   "a": [],
+   "src": "ideas/f7/sketches.js",
+   "id": "coin-snail-firmware--quick",
+   "webp": "ideas/f7/coin-snail-firmware--quick.webp",
+   "how": "The clock battery (CMOS battery): a coin cell on the motherboard keeps the time while the computer is off. The computer goes dark, and the hand on the snail’s battery shell keeps turning."
+  },
+  {
+   "k": "sun-beetle-firmware",
+   "name": "A beetle with a glass back",
+   "r": "epic",
+   "l": "firmware",
+   "a": [],
+   "src": "ideas/g5/sketches.js",
+   "id": "sun-beetle-firmware--grand",
+   "webp": "ideas/g5/sun-beetle-firmware--grand.webp",
+   "how": "EPROM: an old kind of chip that held start-up software and was wiped by ultraviolet light through a little window on top. The sun wipes the ones and zeros, the data, off the beetle’s glass back, and they are only back once somebody writes them in again."
+  },
+  {
+   "k": "watch-pup-firmware",
+   "name": "A puppy bot with a ring lamp",
+   "r": "uncommon",
+   "l": "firmware",
+   "a": [],
+   "src": "ideas/e11/sketches.js",
+   "id": "watch-pup-firmware--rev",
+   "webp": "ideas/e11/watch-pup-firmware--rev.webp",
+   "how": "Watchdog timer: a countdown that running software must keep resetting, which programmers call petting the watchdog. If the software hangs and the countdown runs out, the machine is restarted. The ring of lights is the countdown, and the pats reset it."
+  },
+  {
+   "k": "f2-key-firmware",
+   "name": "The F2 key",
+   "r": "common",
+   "l": "firmware",
+   "a": [],
+   "src": "ideas/f7/sketches.js",
+   "id": "f2-key-firmware--quick",
+   "webp": "ideas/f7/f2-key-firmware--quick.webp",
+   "how": "Press F2 to enter setup: a starting computer gives you a second or two to press the right key, and if you miss it you have to restart and try again."
+  },
+  {
+   "k": "golem-firmware",
+   "name": "The golem",
+   "r": "mythic",
+   "l": "firmware",
+   "a": [
+    "kernel-block"
+   ],
+   "src": "ideas/g2/sketches.js",
+   "id": "golem-firmware",
+   "webp": "ideas/g2/golem-firmware.webp",
+   "how": ""
+  },
+  {
+   "k": "gremlin-drivers",
+   "name": "The gremlin",
+   "r": "mythic",
+   "l": "drivers",
+   "a": [
+    "bus-fabric",
+    "firmware",
+    "kernel-block"
+   ],
+   "src": "ideas/g3/sketches.js",
+   "id": "gremlin-drivers",
+   "webp": "ideas/g3/gremlin-drivers.webp",
+   "how": ""
+  },
+  {
+   "k": "half-flashed-dodo-firmware",
+   "name": "The half-updated dodo",
+   "r": "error",
+   "l": "firmware",
+   "a": [
+    "drivers"
+   ],
+   "src": "ideas/g6/sketches.js",
+   "id": "half-flashed-dodo-firmware",
+   "webp": "ideas/g6/half-flashed-dodo-firmware.webp",
+   "how": ""
+  }
+ ],
+ "ring-1": [
+  {
+   "k": "hermit-guest",
+   "name": "Guest crab",
+   "r": "common",
+   "l": "vmm",
+   "a": [],
+   "src": "ideas/e11/sketches.js",
+   "id": "hermit-guest--rev",
+   "webp": "ideas/e11/hermit-guest--rev.webp",
+   "how": "Guest system: the operating system in a virtual machine lives in a borrowed computer that is only a shell, and it can be moved to another one while it runs (live migration). The crab moves to a second case, and its smile moves with it."
+  },
+  {
+   "k": "puffer-vmm",
+   "name": "Bellows puffer",
+   "r": "rare",
+   "l": "vmm",
+   "a": [],
+   "src": "ideas/a4/sketches.js",
+   "id": "puffer-vmm",
+   "webp": "ideas/versions/puffer-vmm/v2.webp",
+   "how": "Memory ballooning: the host takes memory back from a guest by making something inside it swell up."
+  },
+  {
+   "k": "raccoon-kernel",
+   "name": "Washing raccoon",
+   "r": "common",
+   "l": "kernel",
+   "a": [
+    "kernel-mm",
+    "ept"
+   ],
+   "src": "ideas/e6/sketches.js",
+   "id": "raccoon-kernel--rev",
+   "webp": "ideas/e6/raccoon-kernel--rev.webp",
+   "how": "Zeroing pages: before the kernel gives a program a piece of memory, it wipes it, so nothing left by the last owner can be read. The raccoon washes each scribbled page blank and stacks it."
+  },
+  {
+   "k": "centipede-ept",
+   "name": "A walk for every step",
+   "r": "uncommon",
+   "l": "ept",
+   "a": [],
+   "src": "ideas/f6/sketches.js",
+   "id": "centipede-ept--quick",
+   "webp": "ideas/f6/centipede-ept--quick.webp",
+   "how": "Two-dimensional page walk: inside a virtual machine every step through the guest's page tables needs its own walk through the host's tables, up to 24 memory reads instead of 4. The big one is the guest's walk and the little one is the host's."
+  },
+  {
+   "k": "horse-vmm",
+   "name": "Stage horse",
+   "r": "common",
+   "l": "vmm",
+   "a": [],
+   "src": "ideas/e11/sketches.js",
+   "id": "horse-vmm--rev",
+   "webp": "ideas/e11/horse-vmm--rev.webp",
+   "how": "Split driver (paravirtual devices, such as virtio): the driver comes in two halves, one inside the virtual machine and one outside, which pass requests to each other. The horse comes apart and the person in front hands a parcel to the one behind."
+  },
+  {
+   "k": "trapdoor-spider-ring-1",
+   "name": "Trap spider",
+   "r": "common",
+   "l": "ring-1",
+   "a": [],
+   "src": "ideas/a7/sketches.js",
+   "id": "trapdoor-spider-ring-1",
+   "webp": "ideas/versions/trapdoor-spider-ring-1/v2.webp",
+   "how": "Trap and emulate: a guest touches something forbidden, falls into a trap, and the hypervisor deals with it."
+  },
+  {
+   "k": "woodlouse-ring-1",
+   "name": "Blue pill louse",
+   "r": "legendary",
+   "l": "ring-1",
+   "a": [],
+   "src": "ideas/a7/sketches.js",
+   "id": "woodlouse-ring-1",
+   "webp": "ideas/versions/woodlouse-ring-1/v3.webp",
+   "how": "Blue Pill: a 2006 demonstration that slid a hypervisor underneath a running system, which carried on without noticing. The louse slips under a sleeping house and stands up with it."
+  },
+  {
+   "k": "b6-vmm-cuckoo-vmm",
+   "name": "The catch-up clock",
+   "r": "common",
+   "l": "vmm",
+   "a": [],
+   "src": "ideas/d9/sketches.js",
+   "id": "b6-vmm-cuckoo-vmm--sign",
+   "webp": "ideas/d9/b6-vmm-cuckoo-vmm--sign.webp",
+   "how": "Clock drift after a pause: a paused virtual machine misses the ticks of its clock, and has to catch up when it runs again. The cuckoo clock wakes with a start and its hands race forward."
+  },
+  {
+   "k": "b6-vmm-jack-vmm",
+   "name": "The way out",
+   "r": "legendary",
+   "l": "vmm",
+   "a": [
+    "ring-1"
+   ],
+   "src": "ideas/d9/sketches.js",
+   "id": "b6-vmm-jack-vmm--sign",
+   "webp": "ideas/d9/b6-vmm-jack-vmm--sign.webp",
+   "how": "Virtual machine escape: a bug in a pretend device lets a program break out into the real computer. It happened through a pretend floppy drive, in the 2015 bug called VENOM. The floppy disk punches its lock open."
+  },
+  {
+   "k": "b6-vmm-costume-vmm",
+   "name": "Grandpa suit",
+   "r": "uncommon",
+   "l": "vmm",
+   "a": [],
+   "src": "ideas/e11/sketches.js",
+   "id": "b6-vmm-costume-vmm--rev",
+   "webp": "ideas/e11/b6-vmm-costume-vmm--rev.webp",
+   "how": "Emulated hardware: a virtual machine is often shown an old, well-known network card, such as the NE2000, because so many systems already have a driver for it. What does the work behind the front is modern."
+  },
+  {
+   "k": "b6-r1-knocker-ring-1",
+   "name": "The suspicious stopwatch",
+   "r": "rare",
+   "l": "ring-1",
+   "a": [],
+   "src": "ideas/f8/sketches.js",
+   "id": "b6-r1-knocker-ring-1--quick",
+   "webp": "ideas/f8/b6-r1-knocker-ring-1--quick.webp",
+   "how": "Timing check: a program can find out that it runs in a virtual machine because certain instructions take far too long, as the hidden layer steps in to handle them. The green slice is how long an answer should take, the red is how long it took, and the one under the floor is the hidden layer."
+  },
+  {
+   "k": "b6-r1-disguise-ring-1",
+   "name": "The plain chip",
+   "r": "uncommon",
+   "l": "ring-1",
+   "a": [],
+   "src": "ideas/e12/sketches.js",
+   "id": "b6-r1-disguise-ring-1--rev",
+   "webp": "ideas/e12/b6-r1-disguise-ring-1--rev.webp",
+   "how": "Hiding processor features (CPU masking): the hypervisor can hide the newest abilities of a chip, such as AVX, so that a virtual machine can later move to an older computer. The lit sign is the new ability and the grey shell is the older chip it pretends to be."
+  },
+  {
+   "k": "b6-ept-screen-ept",
+   "name": "Two-faced screen",
+   "r": "rare",
+   "l": "ept",
+   "a": [],
+   "src": "ideas/e6/sketches.js",
+   "id": "b6-ept-screen-ept--rev",
+   "webp": "ideas/e6/b6-ept-screen-ept--rev.webp",
+   "how": "Split-view memory hooks: a hypervisor can use the extended page tables to show one copy of a page to whoever reads it and run a different copy. The screen shows a flower when looked at, and a saw blade when it goes to work."
+  },
+  {
+   "k": "b6-ept-chalk-ept",
+   "name": "The dripping paint tin",
+   "r": "common",
+   "l": "ept",
+   "a": [],
+   "src": "ideas/f6/sketches.js",
+   "id": "b6-ept-chalk-ept--quick",
+   "webp": "ideas/f6/b6-ept-chalk-ept--quick.webp",
+   "how": "Dirty bits: the processor marks every page that has been written to, so a virtual machine can be moved to another host by copying again only what changed. The pink tiles are the changed pages."
+  },
+  {
+   "k": "big-slippers-ept",
+   "name": "Big-slipper walker",
+   "r": "common",
+   "l": "ept",
+   "a": [],
+   "src": "ideas/e6/sketches.js",
+   "id": "big-slippers-ept--rev",
+   "webp": "ideas/e6/big-slippers-ept--rev.webp",
+   "how": "Huge pages: mapping memory in 2 MB pieces instead of 4 KB ones means one entry covers far more ground and the lookup is a step shorter. The small tiles are ordinary pages and each lit square is a huge one."
+  },
+  {
+   "k": "barreleye-ring-1",
+   "name": "Barreleye",
+   "r": "epic",
+   "l": "ring-1",
+   "a": [],
+   "src": "ideas/c12/sketches.js",
+   "id": "barreleye-ring-1",
+   "webp": "ideas/c12/barreleye-ring-1.webp",
+   "how": "The hypervisor watching its guests: it sits underneath, and when a guest does something that it may not do by itself, the hypervisor catches it (a VM exit). The fish looks up through its own head and snaps up what comes down."
+  },
+  {
+   "k": "tile-hopper-ept",
+   "name": "Missing-tile hopper",
+   "r": "common",
+   "l": "ept",
+   "a": [],
+   "src": "ideas/f6/sketches.js",
+   "id": "tile-hopper-ept--quick",
+   "webp": "ideas/f6/tile-hopper-ept--quick.webp",
+   "how": "EPT violation: a virtual machine touches memory the host has not mapped yet, the processor hands over to the hypervisor, it fills in the page, and the same instruction is tried again."
+  },
+  {
+   "k": "snapshot-stack-vmm",
+   "name": "The instant photo",
+   "r": "common",
+   "l": "vmm",
+   "a": [],
+   "src": "ideas/e11/sketches.js",
+   "id": "snapshot-stack-vmm",
+   "webp": "ideas/e11/snapshot-stack-vmm.webp",
+   "how": "Snapshot: you save the whole state of a virtual machine, break something, and go back to the saved moment as if nothing had happened."
+  },
+  {
+   "k": "noisy-flat-ring-1",
+   "name": "The noisy flat",
+   "r": "common",
+   "l": "ring-1",
+   "a": [],
+   "src": "ideas/f8/sketches.js",
+   "id": "noisy-flat-ring-1--quick",
+   "webp": "ideas/f8/noisy-flat-ring-1--quick.webp",
+   "how": "Noisy neighbour: virtual machines on one computer share its processor and disks, so one greedy guest slows down all the others. Each window is one guest, and its size and light are its share."
+  },
+  {
+   "k": "baku-vmm",
+   "name": "The baku",
+   "r": "mythic",
+   "l": "vmm",
+   "a": [
+    "ring-1"
+   ],
+   "src": "ideas/h4/sketches.js",
+   "id": "baku-vmm",
+   "webp": "ideas/h4/baku-vmm.webp",
+   "how": ""
+  },
+  {
+   "k": "kitsune-browser",
+   "name": "The kitsune",
+   "r": "mythic",
+   "l": "browser",
+   "a": [
+    "internet",
+    "vmm"
+   ],
+   "src": "ideas/h5/sketches.js",
+   "id": "kitsune-browser",
+   "webp": "ideas/h5/kitsune-browser.webp",
+   "how": ""
+  },
+  {
+   "k": "rowhammer-ept",
+   "name": "The hammering woodpecker",
+   "r": "error",
+   "l": "ept",
+   "a": [
+    "kernel-mm",
+    "smram"
+   ],
+   "src": "ideas/h6/sketches.js",
+   "id": "rowhammer-ept",
+   "webp": "ideas/h6/rowhammer-ept.webp",
+   "how": ""
+  },
+  {
+   "k": "foreshadow-ept",
+   "name": "The cat with the early shadow",
+   "r": "epic",
+   "l": "ept",
+   "a": [],
+   "src": "ideas/h12/sketches.js",
+   "id": "foreshadow-ept",
+   "webp": "ideas/h12/foreshadow-ept.webp",
+   "how": ""
+  }
+ ],
  "pool": [
   {
    "k": "hermit-window",

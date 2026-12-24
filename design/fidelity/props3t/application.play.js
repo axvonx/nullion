@@ -5,6 +5,7 @@ const st = (a, b, v) => { const k = Math.min(1, Math.max(0, (v - a) / (b - a)));
 const VID = 'application/z4-3t', { THREE } = T3, kitOf = () => window.SP_KIT;
 // a thing carried over: from its stand (a point of the drawing's own space) to where the creature wears it
 const carry = (G, thing, from, k) => { if (k >= 1) return; G.updateMatrixWorld(true); const own = thing.getWorldPosition(new THREE.Vector3()); G.worldToLocal(own); const a = new THREE.Vector3(...from), p = a.lerp(own, k); p.y += 0.5 * Math.sin(Math.PI * k); G.localToWorld(p); thing.parent.worldToLocal(p); thing.position.copy(p); };
+const born = (k) => st(0.02, 0.16, k); // a creature that comes to its prop grows out of its puff, and shrinks into it
 const add = (M, name, make) => (M.pairParts ??= {})[name] ??= make();
 const PAIRS = {
   'bin-bot-application': { prop: 'app-trash', rest: 0.97, kind: 'wakes up', on: 'It wakes up', off: 'Back to a bin',
@@ -14,24 +15,25 @@ const PAIRS = {
       if (k < 1) { const open = st(0.1, 0.28, k); eyes.forEach((e) => { e.visible = open > 0.02; e.scale.y *= Math.max(0.02, open); }); paper.visible = paper.visible && k > 0.8; if (k > 0.8) paper.scale.multiplyScalar(st(0.8, 1, k)); } else eyes.forEach((e) => { e.visible = true; });
     } },
   'bell-bird-application': { prop: 'app-bell', rest: 0, kind: 'comes to it', on: 'It comes', off: 'It leaves',
-    pose(M, k) { // the bell hangs on its stand; the bird flies in, takes it on its collar, and hangs it back before it goes
+    pose(M, k, t, live) { // the bell hangs on its stand; the bird flies in, takes it on its collar, and hangs it back before it goes
       const { rod, ball, bx, grp } = kitOf(), R = M.G.children[0], X = 0.72, F = R.children.find((c) => c.children.length > 4), B = F.children[0], bell = B.children[4];
       add(M, 'stand', () => { const g = grp(R, X, 0, -0.3); bx(g, '#8a5a30', 0.62, 0.1, 0.42, 0, 0.05, 0); rod(g, '#a87040', [-0.2, 0.1, 0], [-0.2, 1.02, 0], 0.045); rod(g, '#a87040', [-0.2, 1.0, 0], [0.24, 1.0, 0], 0.045); ball(g, '#ffd23a', 0.06, 0.16, 0.94, 0); return g; });
-      const home = (M.bellHome ??= bell.position.clone()); bell.position.copy(home); if (k >= 1) { F.visible = true; B.children.forEach((c) => { c.visible = true; }); return; }
+      const home = (M.bellHome ??= bell.position.clone()); bell.position.copy(home); if (k >= 1) { F.visible = true; F.scale.setScalar(1); bell.scale.setScalar(1); B.children.forEach((c) => { c.visible = true; }); return; }
       const come = st(0, 0.62, k); F.position.x += -3.2 * (1 - come); F.position.y += 1.5 * (1 - come) + 0.12 * Math.sin(k * 60) * (1 - come); 
       F.children.forEach((c) => { if (c !== B) c.visible = k > 0.02; }); B.children.forEach((c) => { if (c !== bell) c.visible = k > 0.02; });
       if (k < 0.02) { B.rotation.set(0, 0, 0); B.scale.setScalar(1); bell.rotation.set(0, 0, 0); }
-      const gr = M.G.children[0]; carry(gr, bell, [X + 0.16, 0.92, -0.3], st(0.66, 0.95, k)); bell.scale.setScalar(mix(1.55, 1, st(0.66, 0.95, k)));
+      const q = Math.max(0.01, k < 0.02 ? 1 : born(k)); F.scale.setScalar(q); if (k > 0) live?.puff?.(F);
+      const gr = M.G.children[0]; carry(gr, bell, [X + 0.16, 0.92, -0.3], st(0.66, 0.95, k)); bell.scale.setScalar(mix(1.55, 1, st(0.66, 0.95, k)) / q);
     } },
   'loading-hen-application': { prop: 'app-spinner', rest: 0, kind: 'comes to it', on: 'It comes', off: 'It leaves',
-    pose(M, k, t) { // the ring of dots turns on its stand; the hen walks up, and it becomes her tail
+    pose(M, k, t, live) { // the ring of dots turns on its stand; the hen walks up, and it becomes her tail
       const { rod, bx, grp } = kitOf(), R = M.G.children[0], X = -0.62, H = R.children[0], B = H.children[0], tail = B.children[2], stalk = B.children[1];
       add(M, 'stand', () => { const g = grp(R, X, 0, -0.35); bx(g, '#4a4a5a', 0.5, 0.1, 0.36, 0, 0.05, 0); rod(g, '#4a4a5a', [0, 0.1, 0], [0, 0.62, 0], 0.05); return g; });
-      const home = (M.tailHome ??= tail.position.clone()); tail.position.copy(home); if (k >= 1) { H.position.set(0, 0, 0); [...H.children, ...B.children].forEach((c) => { c.visible = true; }); return; }
+      const home = (M.tailHome ??= tail.position.clone()); tail.position.copy(home); if (k >= 1) { H.position.set(0, 0, 0); H.scale.setScalar(1); tail.scale.setScalar(1); [...H.children, ...B.children].forEach((c) => { c.visible = true; }); return; }
       const come = st(0, 0.62, k); H.position.x = 3.0 * (1 - come); H.position.y = Math.abs(Math.sin(k * 26)) * 0.09 * (1 - come); H.rotation.y += Math.PI * (1 - st(0.5, 0.75, k));
       [...H.children, ...B.children].forEach((c) => { if (c !== B && c !== tail) c.visible = k > 0.02; }); stalk.visible = k > 0.9; tail.rotation.y = 0.4 - H.rotation.y;
       const dots = tail.children.slice(1), lit = new THREE.Color('#ffe64a'), dim = new THREE.Color('#5a6284'); dots.forEach((d, i) => { const q = Math.max(0, Math.cos(6.283 * (t / 1.1 - i / 8))) ** 3; d.material.color.copy(dim).lerp(lit, q); d.scale.setScalar(1 + 0.3 * q); });
-      if (k < 0.02) B.rotation.set(0, 0, 0), B.scale.setScalar(1); carry(R, tail, [X, 0.92, -0.35], st(0.66, 0.95, k));
+      if (k < 0.02) B.rotation.set(0, 0, 0), B.scale.setScalar(1); const q = Math.max(0.01, k < 0.02 ? 1 : born(k)); H.scale.setScalar(q); tail.scale.setScalar(1 / q); if (k > 0) live?.puff?.(H); carry(R, tail, [X, 0.92, -0.35], st(0.66, 0.95, k));
     } },
 };
 // the billboard (owner, 2026-12-24): drawn larger than the others, one random ad at a time. It stands behind the square, before the shop on the
@@ -39,7 +41,7 @@ const PAIRS = {
 const hash = (n) => { const v = Math.sin(n * 127.1 + 11.7) * 43758.5453; return v - Math.floor(v); };
 P3C.layer('application', { vid: VID, own: { 'billboard-internet': { id: 'big', px: [234, 114], w: 96, h: 76, clears: ['dock', 'edge', 'ridge'] } },
   loop: { 'billboard-internet': (T, o) => { const c = o.secs / 3, i = Math.floor(T / c); return (Math.floor(hash(i + (window.SP_PLAYER?.cur().day ?? 0) * 31) * 3) + (T / c - i)) / 3; } },
-  floor: 0.04, critters: window.SP_ROSTER.application, pairs: PAIRS, spots: [
+  mine: { 'crit-songbird': {}, 'crit-butterfly': {} }, title: 'Application', still: { 'hermit-window': 0.1, 'marmot-internet': 0.1, 'kitsune-browser': 0.1, 'mojibake-fish-libraries': 0.1, 'billboard-internet': 0.3 }, floor: 0.04, critters: window.SP_ROSTER.application, pairs: PAIRS, spots: [
   // three on each side of the cursor's lane (x 128 to 172): two further back, one nearer between them
   { id: 'l1', px: [27, 140], w: 50, h: 38 }, { id: 'l2', px: [99, 140], w: 50, h: 38 }, { id: 'l3', px: [62, 168], w: 58, h: 41 },
   { id: 'r1', px: [201, 140], w: 50, h: 38 }, { id: 'r2', px: [273, 140], w: 50, h: 38 }, { id: 'r3', px: [238, 168], w: 58, h: 41 } ] });

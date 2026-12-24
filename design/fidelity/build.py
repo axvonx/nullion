@@ -14,7 +14,7 @@ ap = argparse.ArgumentParser(); ap.add_argument('--only'); ap.add_argument('--ou
 ap.add_argument('--skip', help='comma list of versions to leave out, globs allowed (e.g. kernel-*/c3*): drafts still being written')
 ap.add_argument('--titles', action='store_true', help='the titles page (round 15): each layer\'s accepted version only (SETTLED in grade.js), with its title variants')
 ap.add_argument('--props3t', action='store_true', help='the props page (round 18): the layers with props3t/<layer>.js, each at its accepted version and title, with its props as three.js objects on seats')
-ap.add_argument('--play', action='store_true', help='the layers page: one finished layer with its props and critters to play with (needs --props3t --only <layer> --out layers.html)')
+ap.add_argument('--play', action='store_true', help='the layers page: one finished layer with its props and critters to play with (needs --props3t --only <layer> --out layer-<layer>.html; writes the tabs, layers.html, too)')
 ap.add_argument('--critters', action='store_true', help='the critters page: the props page showing and marking only the critters, with an overview from critters-page/<layer>.png; writes critters.html unless --out')
 ap.add_argument('--index', action='store_true', help='with --only: write index.html anyway (a preliminary owner page); layers left out show as being drafted')
 a = ap.parse_args()
@@ -121,7 +121,7 @@ if a.props3t:
             import subprocess, tempfile
             with tempfile.TemporaryDirectory() as td:
                 subprocess.run(['node', str(d / 'props3t/critters/build.mjs'), layer, td + '/s.js'], check=True, stdout=subprocess.DEVNULL); js.append(pathlib.Path(td + '/s.js').read_text().replace('</script', '<\\/script'))
-            _m = json.loads((d / 'props3t/critters/manifest.json').read_text()); js.append('window.SP_ROSTER = ' + json.dumps({layer: [c for c in _m[layer] if not c.get('prop')]}, ensure_ascii=False) + '; window.SP_POOL = ' + json.dumps(_m['pool']) + ';')
+            _m = json.loads((d / 'props3t/critters/manifest.json').read_text()); js.append('window.SP_ROSTER = ' + json.dumps({layer: [c for c in _m[layer] if not c.get('prop')]}, ensure_ascii=False) + '; window.SP_POOL = ' + json.dumps(_m['pool']) + '; window.SP_REACH = {...window.SP_REACH, ...' + json.dumps({k: v for f in sorted((d / 'props3t/critters/reach').glob(layer + '-*.json')) for k, v in json.loads(f.read_text()).items()}) + '}; window.SP_NEAR = ' + json.dumps({k: v for f in sorted((d / 'props3t/critters/near').glob(layer + '-*.json')) for k, v in json.loads(f.read_text()).items()}) + ';')
             js.append((d / 'props3t' / f'{layer}.play.js').read_text())
     _ts = json.loads((d / 'titles-settled.json').read_text())['titles']
     js.append('window.SP_MODE = "props"; window.SP_TITLE = ' + json.dumps({k: v for k, v in _ts.items() if v}) + ';')
@@ -154,9 +154,10 @@ if base.count('<!--SETPIECES-->') != 1: raise SystemExit('base.html needs exactl
 if a.only and not a.index:
     bundle = re.search(r'<script>/\* nullion palettes.*?</script>', base, re.S).group(0)
     head = base.split('<body>')[0]
-    if a.play: head = head.replace('</head>', '<style>' + (d / 'play.css').read_text() + '</style></head>'); head = re.sub(r'<title>.*?</title>', '<title>Finished layers: Application</title>' + ('' if 'name="viewport"' in head else '<meta name="viewport" content="width=device-width,initial-scale=1">'), head)
+    if a.play: head = head.replace('</head>', '<style>' + (d / 'play.css').read_text() + '</style></head>'); head = re.sub(r'<title>.*?</title>', f'<title>Finished layers: {layer}</title>' + ('' if 'name="viewport"' in head else '<meta name="viewport" content="width=device-width,initial-scale=1">'), head)
     page = f'{head}<body{" class=play-page" if a.play else ""}>\n<div id="err"></div>\n{bundle}\n{frag}\n</body></html>'
     pathlib.Path(a.out).write_text(page)
+    if a.play: (d / 'layers.html').write_text((d / 'play-shell.html').read_text())  # the tabs: one page, a file for each layer beside it (layer-<layer>.html)
     print('built', a.out, len(page), 'bytes')
 else:
     # a full page goes to --out when given (a scratch copy for checks), else to the owner's index.html

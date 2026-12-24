@@ -1,0 +1,20 @@
+{
+ "comment-mangle-bytecode l1": 0.25,
+ "comment-mangle-bytecode l4": 0.25,
+ "hound-bytecode l1": 0.12,
+ "hound-bytecode l4": 0.25,
+ "skate-bot-jit l1": 0.12,
+ "loop-unroller-jit l1": 0.12,
+ "newt-bytecode l1": 0.12,
+ "newt-bytecode l3": 0.7,
+ "newt-bytecode l4": 0.25,
+ "moss-back-runtime l1": 0.12,
+ "pointer-dog-runtime l1": 0.12,
+ "pointer-dog-runtime l3": 0.7,
+ "pointer-dog-runtime r1": 0.7,
+ "pointer-dog-runtime r2": 0.7,
+ "sum-nutcracker-bytecode l1": 0.12,
+ "turnstile-libraries l1": 0.12,
+ "hahakigami-kernel-mm l4": 0.25,
+ "heisenbug-runtime l1": 0.12
+}

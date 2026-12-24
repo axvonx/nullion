@@ -1,19 +1,22 @@
 // play.js: the layers page (build.py --play): a finished layer to play with (owner, 2026-12-24: "build out 4 layers with props, critters, re-rolls,
 // select one by one, etc."). Another day; any prop or critter alone; the arrivals, departures and props that wake up; fullscreen.
 {
-const RAR = ['common', 'uncommon', 'rare', 'epic', 'legendary', 'mythic', 'error'], layer = Object.keys(window.SP_ORDER)[0], ROST = window.SP_ROSTER[layer], POOL = window.SP_POOL, by = new Map(ROST.map((c) => [c.k, c]));
+const RAR = ['common', 'uncommon', 'rare', 'epic', 'legendary', 'mythic', 'error'], layer = Object.keys(window.SP_ORDER)[0], ALONE = window.parent === window || !!window.lavish, ROST = window.SP_ROSTER[layer], POOL = window.SP_POOL, by = new Map(ROST.map((c) => [c.k, c]));
 const L = P3C.L[layer], S = P3C.state[layer], sec = document.getElementById('sp-' + layer) ?? (PENDING.get(layer)?.(), document.getElementById('sp-' + layer)), now = () => performance.now() / 1000;
-const own = { 'crit-songbird': { name: 'Sky Sprite', r: 'common' }, 'crit-butterfly': { name: 'Butterfly', r: 'rare' } }; // the layer's two critters from today's game
-for (const [k, c] of Object.entries(own)) { by.set(k, { k, l: layer, a: [], ...c }); POOL.push({ k, r: c.r, l: layer, a: [] }); }
+// the layers' critters from today's game: in every layer's draw alike, so that day 5 is one day in all four
+const MINE = { application: { 'crit-songbird': { name: 'Sky Sprite', r: 'common' }, 'crit-butterfly': { name: 'Butterfly', r: 'rare' } }, runtime: { 'crit-helper': { name: 'Heap Hopper', r: 'common' } }, firmware: { 'crit-sentinel': { name: 'Sentinel Drone', r: 'common' } },
+  'ring-1': { 'r1-wisp': { name: 'Mirror-Wisp', r: 'common' }, 'r1-beetle': { name: 'Bus-Beetle', r: 'common' }, 'r1-sentinel': { name: 'Sentinel Drone', r: 'common' } } }, own = MINE[layer], T0 = L.title, SOLO = L.solo ?? 'r3', shell = (m) => { if (!ALONE) window.parent.postMessage({ nullion: layer, ...m }, '*'); };
+for (const [k, c] of Object.entries(own)) by.set(k, { k, l: layer, a: [], how: P3.defs[k].how, ...c });
+for (const [l, cs] of Object.entries(MINE)) for (const [k, c] of Object.entries(cs)) POOL.push({ k, r: c.r, l, a: [] });
 const props = P3.of(layer).filter((d) => d.mount !== 'roam'), pairOf = (id) => Object.entries(L.pairs).find(([k, p]) => p.prop === id || k === id);
-const KEY = 'nullion.layers.1', MARK = (() => { try { return JSON.parse(lsGet(KEY) ?? '{}'); } catch { return {}; } })(), keep = () => lsSet(KEY, JSON.stringify(MARK));
+const KEY = 'nullion.layers.1' + (layer === 'application' ? '' : '.' + layer), MARK = (() => { try { return JSON.parse(lsGet(KEY) ?? '{}'); } catch { return {}; } })(), keep = () => { lsSet(KEY, JSON.stringify(MARK)); shell({ marks: MARK }); };
 let cur = { day: 1, solo: null };
 const deals = [], shown = new Set(); // the days in order, so a grand critter waits its turn
-const deal = (n) => { while (deals.length < n) deals.push(day(POOL, 'few', deals.length + 1, 5, shown)[layer]); return deals[n - 1]; };
-const spotsFor = (n) => { const r = rng(n * 7919), a = [...L.spots]; for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(r() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } const l = a.filter((s) => s.px[0] < 150), q = a.filter((s) => s.px[0] >= 150), o = r() < 0.5 ? [l, q] : [q, l]; return a.map((_, i) => o[i % 2][i >> 1]); }; // both sides in turn
+const deal = (n) => { while (deals.length < n) deals.push(day(POOL, 'few', deals.length + 1, 8, shown)[layer]); return deals[n - 1]; };
+const spotsFor = (n) => { const r = rng(n * 7919), a = [...L.spots]; for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(r() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } const l = a.filter((s) => s.id[0] === 'l'), q = a.filter((s) => s.id[0] === 'r'), o = []; while (l.length || q.length) o.push(...(l.length >= q.length ? [l.shift(), q.shift()] : [q.shift(), l.shift()]).filter(Boolean)); return o; }; // left and right by turns
 function out(n) {
-  const list = deal(n).map((x) => x.c.k), sp = spotsFor(n); let i = 0;
-  const o = list.map((k) => ({ k, spot: own[k] ? null : L.own?.[k]?.id ?? sp[i++].id })), clear = new Set(list.flatMap((k) => L.own?.[k]?.clears ?? []));
+  const list = deal(n).map((x) => x.c.k), taken_ = new Set(list.flatMap((k) => L.mine?.[k]?.takes ?? [])), sp = spotsFor(n).filter((s) => !taken_.has(s.id)); let i = 0; // where one of the game's own walks, nobody stands
+  const o = list.map((k) => ({ k, spot: own[k] ? null : L.own?.[k]?.id ?? sp[i++].id })), clear = new Set(o.flatMap((e) => (L.own?.[e.k] ?? L.spots.find((s) => s.id === e.spot))?.clears ?? []));
   const mix = P3.mix(L.vid, layer, n), taken = new Set(list.map((k) => L.pairs[k]?.prop)), pr = {};
   for (const [s, id] of Object.entries(mix)) if (P3.defs[id].mount !== 'roam' && !taken.has(id) && !clear.has(s)) pr[s] = id; // a prop that is awake today does not also stand there asleep
   return { o, pr };
@@ -43,7 +46,7 @@ const ui = document.createElement('div'); ui.className = 'play'; sec.querySelect
 ui.innerHTML = `<div class="pl-bar"><button type="button" class="big" data-a="day">Another day</button><button type="button" data-a="back" hidden>Back to the day</button><span class="pl-acts"></span></div>
   <div class="pl-now" aria-live="polite"></div><div class="pl-note" hidden><div class="pl-m"><button type="button" data-m="good">Good as it is</button><button type="button" data-m="change">Change it</button></div><textarea rows="2" aria-label="A note on this one" placeholder="What should change?"></textarea></div>
   <h2>Props</h2><p class="pl-hint">Still, no face. Pick one to see it alone.</p><div class="pl-g pl-p"></div>
-  <h2>Critters</h2><p class="pl-hint">Everyone who can turn up in Application, commonest first. Pick one to see it alone in its place.</p><div class="pl-g pl-c"></div>
+  <h2>Critters</h2><p class="pl-hint">Everyone who can turn up in ${T0}, commonest first. Pick one to see it alone in its place.</p><div class="pl-g pl-c"></div>
   <div class="pl-foot"><textarea rows="1" aria-label="A note on the whole layer" placeholder="A note on the whole layer"></textarea><button type="button" data-a="queue">Queue my notes</button><span></span></div>`;
 const $ = (q) => ui.querySelector(q), insp = P3.inspector(sec.querySelector('.insp'), layer); $('.pl-note').append(sec.querySelector('.insp'));
 const tag = (r) => (r ? ` <i class="r ${r}">${r === 'error' ? 'Error' : r}</i>` : '');
@@ -61,18 +64,18 @@ function render() {
   for (const b of ui.querySelectorAll('.pl-t')) { b.classList.toggle('on', b.dataset.k === s); b.dataset.mark = MARK[b.dataset.k]?.mark ?? ''; }
   sec.querySelector('.insp').hidden = !s; if (s) insp.show(s);
 }
-function solo(k) { cur.solo = k; const p = pairOf(k), t = now(); S.next = S.back = null; S.hold = !!p; 
-  if (p) { S.props = {}; S.out = [{ k: p[0], spot: 'r3', asleep: true, at: t, wakeAt: null }]; if (!isProp(k)) setTimeout(() => cur.solo === k && act(p[0], 'wake'), 1300); }
+function solo(k) { cur.solo = k; S.solo = true; const p = pairOf(k), t = now(); S.next = S.back = null; S.hold = !!p; 
+  if (p) { S.props = {}; S.out = [{ k: p[0], spot: SOLO, asleep: true, at: t, wakeAt: null }]; if (!isProp(k)) setTimeout(() => cur.solo === k && act(p[0], 'wake'), 1300); }
   else if (isProp(k)) { S.out = []; S.props = { [P3.soloSeat(L.vid, P3.defs[k]).id]: k }; }
-  else { S.props = {}; S.out = [own[k] ? { k } : { k, spot: 'r3', ev: 'arrive', ev0: t + 0.1, at: t + 0.5 }]; }
+  else { S.props = {}; S.out = [own[k] ? { k } : { k, spot: SOLO, ev: 'arrive', ev0: t + 0.1, at: t + 0.5 }]; }
   render(); if (sec.getBoundingClientRect().top < -200) sec.scrollIntoView({ block: 'start', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }); }
-function showDay(n, move = true) { const was = cur.solo; cur = { day: n, solo: null }; S.hold = false; S.back = null; const { o, pr } = out(n); set(o, pr, move && !was); render(); }
+function showDay(n, move = true) { const was = cur.solo; cur = { day: n, solo: null }; S.solo = false; shell({ day: n }); S.hold = false; S.back = null; const { o, pr } = out(n); set(o, pr, move && !was); render(); }
 ui.addEventListener('click', (e) => { const b = e.target.closest('button'); if (!b) return; const a = b.dataset.a, k = cur.solo && (pairOf(cur.solo)?.[0] ?? cur.solo);
   if (a === 'day') showDay(cur.solo ? cur.day : cur.day + 1); if (a === 'back') showDay(cur.day); if (['wake', 'sleep', 'arrive', 'leave'].includes(a)) act(k, a);
   if (b.classList.contains('pl-who')) solo(b.dataset.k);
   if (b.dataset.m) { const m = (MARK[cur.solo] ??= {}); m.mark = m.mark === b.dataset.m ? '' : b.dataset.m; keep(); render(); }
-  if (a === 'queue') { const nm = (q) => (isProp(q) ? P3.defs[q].name : by.get(q)?.name ?? q), L_ = Object.entries(MARK).filter(([q, m]) => q !== '*' && (m.mark || m.text)), text = [`Application on the layers page`, MARK['*']?.text ? `On the whole layer: ${MARK['*'].text}` : '', ...L_.map(([q, m]) => `${nm(q)} (${q}): ${m.mark || 'note'}${m.text ? `, "${m.text}"` : ''}`)].filter(Boolean).join('\n');
-    const say = $('.pl-foot span'); if (!L_.length && !MARK['*']?.text) { say.textContent = 'Nothing written yet.'; return; } if (!window.lavish?.queuePrompt) { say.textContent = 'Open this page in Lavish to send notes.'; return; }
+  if (a === 'queue') { const nm = (q) => (isProp(q) ? P3.defs[q].name : by.get(q)?.name ?? q), L_ = Object.entries(MARK).filter(([q, m]) => q !== '*' && (m.mark || m.text)), text = [`${T0} on the layers page`, MARK['*']?.text ? `On the whole layer: ${MARK['*'].text}` : '', ...L_.map(([q, m]) => `${nm(q)} (${q}): ${m.mark || 'note'}${m.text ? `, "${m.text}"` : ''}`)].filter(Boolean).join('\n');
+    const say = $('.pl-foot span'); if (!L_.length && !MARK['*']?.text) { say.textContent = 'Nothing written yet.'; return; } if (!ALONE) { shell({ queue: text }); return; } if (!window.lavish?.queuePrompt) { say.textContent = 'Open this page in Lavish to send notes.'; return; }
     window.lavish.queuePrompt(text, { tag: 'layers', text, queueKey: 'layers', element: $('.pl-foot'), data: { layer, marks: MARK } }); say.textContent = 'Queued. Press Send in Lavish.'; } });
 $('.pl-note textarea').oninput = (e) => { (MARK[cur.solo] ??= {}).text = e.target.value; keep(); };
 $('.pl-foot textarea').value = MARK['*']?.text ?? ''; $('.pl-foot textarea').oninput = (e) => { (MARK['*'] ??= {}).text = e.target.value; keep(); };
@@ -89,7 +92,7 @@ function drawFine(t) { const z = fineSize(), r = R.paintHi(t, z.w, pxOf()); fit(
 const stale = new Set(ui.querySelectorAll('.pl-t')), near = new Set(), eye = new IntersectionObserver((es) => { for (const e of es) near[e.isIntersecting ? 'add' : 'delete'](e.target); }, { rootMargin: '500px' }); for (const b of stale) eye.observe(b);
 function drawCard(b) {
   const id = b.dataset.k, c = b.querySelector('canvas'), s = pxOf(), z = fineSize(), n = Math.max(24, Math.floor((c.clientWidth * dprOf()) / z.k)), m = Math.round(n * 0.8), keepS = { out: S.out, props: S.props }, cur0 = L.cur, d = P3.defs[id], prop = isProp(id);
-  const e = { k: id, spot: 'r3', at: 0, ...(pairOf(id) ? { asleep: false } : {}) }, secs = window.SP_SKETCH[id]?.secs, t = L.own?.[id] ? 0.3 : ['hermit-window', 'marmot-internet', 'kitsune-browser', 'mojibake-fish-libraries'].includes(id) ? 0.1 : secs ? secs / 3 : 2; // a third into its loop, as its picture on the critter page; these four are out of sight or half out of it then
+  const e = { k: id, spot: SOLO, at: 0, ...(pairOf(id) ? { asleep: false } : {}) }, secs = window.SP_SKETCH[id]?.secs, t = L.still?.[id] ?? (secs ? secs / 3 : 2); // a third into its loop, as its picture on the critter page; those named in L.still are out of sight or half out of it then
   const put = () => { S.out = prop ? [] : [{ ...e }]; S.props = prop ? { [P3.soloSeat(L.vid, d).id]: id } : {}; };
   try { put(); R.paintAt(t); const q = S.out[0]?.px, [x0, y0, x1, y1] = q ? [q.x - q.w / 2, q.y - q.h, q.x + q.w / 2, q.y] : P3.boxes[layer][id].box, w = Math.min(z.w, Math.floor(Math.min((n * 300) / ((x1 - x0) * 1.1), (m * 300) / ((y1 - y0) * 1.1))));
     put(); const r = R.paintHi(t, Math.max(300, w), s), f = r.canvas.width / 300, cw = Math.max(n, Math.ceil((x1 - x0) * 1.05 * f), Math.ceil(((y1 - y0) * 1.05 * f) / 0.8)), chh = Math.round(cw * 0.8), at = (v, o, all) => Math.round(Math.min(all - o, Math.max(0, v * f - o / 2)));
@@ -102,6 +105,8 @@ function loopFine(ms) { requestAnimationFrame(loopFine); if (window.SP_FULL_ON |
   try { const r = viewer.getBoundingClientRect(); if (ms - lastFine >= 1000 / s.fps - 1 && r.bottom > 0 && r.top < innerHeight) { lastFine = ms; drawFine(ms / 1000); }
     else { const b = [...stale].find((x) => near.has(x)); if (b) { stale.delete(b); drawCard(b); } } }
   catch (e) { window.SP_ERRORS.push('fine: ' + e.message); throw e; } }
-window.SP_PLAYER = { out, showDay, solo, act, S, L, props, all, deal, cur: () => cur, clock, still: (o, pr) => { S.next = S.back = null; S.hold = true; S.out = o; S.props = pr; } };
-S.props = {}; showDay(1, false); render(); window.SP_FINE = { drawFine, drawCard, fineSize, stale }; requestAnimationFrame(loopFine);
+window.SP_PLAYER = { out, showDay, solo, act, S, L, props, all, deal, cur: () => cur, clock, still: (o, pr) => { S.solo = false; S.next = S.back = null; S.hold = true; S.out = o; S.props = pr; } };
+addEventListener('message', (e) => { if (e.source !== window.parent || ALONE) return; const m = e.data; if (m?.nullion !== 'hello' && m?.nullion !== 'say') return; if (m.nullion === 'say') { $('.pl-foot span').textContent = m.text; return; } // the tabs keep the day and the notes
+  Object.assign(MARK, m.marks ?? {}); $('.pl-foot textarea').value = MARK['*']?.text ?? ''; if (m.day && m.day !== cur.day) showDay(m.day, false); render(); });
+S.props = {}; showDay(1, false); render(); shell({ ready: true }); window.SP_FINE = { mask: () => T3.lastPropMask(), drawFine, drawCard, fineSize, stale }; requestAnimationFrame(loopFine);
 }

@@ -1,0 +1,16 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Finished layers</title><style>
+html,body{height:100%;margin:0;background:#0b0f15;color:#c9d1de;font:15px/1.4 -apple-system,system-ui,sans-serif}body{display:flex;flex-direction:column}
+nav{display:flex;gap:6px;padding:8px 12px;border-bottom:1px solid #2a323e;overflow-x:auto;flex:none}nav button{font:inherit;font-weight:600;color:inherit;background:none;border:1px solid transparent;border-radius:8px;padding:9px 16px;min-height:42px;cursor:pointer;white-space:nowrap}
+nav button:hover{border-color:#39424f}nav button[aria-selected=true]{background:#24512e;border-color:#4fae62;color:#fff}nav button:focus-visible{outline:2px solid #7de08a;outline-offset:2px}
+iframe{flex:1;min-height:0;width:100%;border:0;display:block;background:#0b0f15}@media(max-width:560px){nav{gap:2px;padding:6px}nav button{padding:9px 11px}}
+</style></head><body><nav role="tablist" aria-label="Layers"></nav><script>
+// one page, a tab for each finished layer. Only the open layer is loaded (each is a whole 3D scene); the day and the notes are kept here, so they
+// outlive a change of tab (a Lavish page has no storage of its own).
+const LAYERS = [['application', 'Application'], ['runtime', 'Runtime'], ['firmware', 'Firmware'], ['ring-1', 'Ring −1']], nav = document.querySelector('nav'), notes = {}; let day = 1, cur = null, frame = null;
+function show(l) { if (l === cur) return; cur = l; frame?.remove(); frame = document.createElement('iframe'); frame.title = LAYERS.find((x) => x[0] === l)[1]; frame.allow = 'fullscreen'; frame.src = 'layer-' + l + '.html'; document.body.append(frame); for (const b of nav.children) b.setAttribute('aria-selected', String(b.dataset.l === l)); }
+for (const [l, n] of LAYERS) { const b = document.createElement('button'); b.type = 'button'; b.role = 'tab'; b.dataset.l = l; b.textContent = n; b.onclick = () => show(l); nav.append(b); }
+addEventListener('message', (e) => { if (!frame || e.source !== frame.contentWindow || e.data?.nullion !== cur) return; const m = e.data, tell = (x) => frame.contentWindow.postMessage(x, '*');
+  if (m.ready) tell({ nullion: 'hello', day, marks: notes[cur] }); else if (m.day) { if (frame.dataset.met) day = m.day; } if (m.ready) frame.dataset.met = 1; if (m.marks) notes[cur] = m.marks;
+  if (m.queue) { if (!window.lavish?.queuePrompt) { tell({ nullion: 'say', text: 'Open this page in Lavish to send notes.' }); return; } window.lavish.queuePrompt(m.queue, { tag: 'layers', text: m.queue, queueKey: 'layers-' + cur, element: nav, data: { layer: cur, marks: notes[cur] ?? {} } }); tell({ nullion: 'say', text: 'Queued. Press Send in Lavish.' }); } });
+show('application');
+</script></body></html>

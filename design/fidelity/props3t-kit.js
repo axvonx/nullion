@@ -147,7 +147,7 @@ P3.furnish = (vid, scene, camera, t, kit) => {
   if (!seats) throw new Error(`props: no seats for ${vid} (P3.seat in props3t/${layer}.js)`);
   const B = built(scene, vid, layer, kit), THREE = kit.K.THREE, want = window.SP_PROP?.[layer] ?? '*';
   const show = {}; // prop id -> [seat, ...] (one per individual)
-  const own = P3.choose?.({ vid, layer, items: B.items, seats, camera, t, K: kit.K, THREE }); // the layers page says who is out (props3t-critters.js)
+  const own = P3.choose?.({ vid, layer, items: B.items, seats, camera, t, K: kit.K, THREE, scene, kit }); // the layers page says who is out (props3t-critters.js)
   if (own) Object.assign(show, own); else if (want === '*') {
     const day = window.SP_PROP_DAY?.[layer] ?? 1, m = (P3.mixes[vid] ??= {})[day] ??= P3.mix(vid, layer, day);
     for (const [sid, pid] of Object.entries(m)) (show[pid] ??= []).push(seats.find((s) => s.id === sid));
@@ -164,7 +164,7 @@ P3.furnish = (vid, scene, camera, t, kit) => {
     it.inst.forEach((n, k) => {
       const s = ss[k]; n.pivot.visible = !!s; if (!s) return;
       const p = s.mount === 'roam' ? s.path(t) : s;
-      n.pivot.position.copy(kit.K.V(...p.at)); n.pivot.rotation.set(0, (p.yaw ?? 0) * DEG, 0);
+      n.pivot.position.copy(kit.K.V(...p.at)); n.pivot.scale.setScalar(s.scale ?? 1); n.pivot.rotation.set(0, (p.yaw ?? 0) * DEG, 0);
       n.tick?.(t);
       n.pivot.updateMatrixWorld(true);
       const b = boxOf(THREE, n.pivot);
