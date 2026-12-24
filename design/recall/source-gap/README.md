@@ -62,6 +62,25 @@ function has no single page to open, so 115 judged `win32-api-function` members 
 3. **Named catalogues.** testsmells.org and the ML smells site (9 each), web.dev's vitals (7), the RTGS article (8).
 4. **Papers** need a naming step (a title is not an answer's name), so they come last.
 
+## The sweep that followed (2026-12-22 to 2026-12-24)
+
+Both models were asked about the other approved categories too, and everything found was judged into the bank (the steps
+are in `docs/bank-harvest.md`). Then both were asked again about 30 categories drawn at random ("the fresh round").
+
+- **Every name has an outcome.** About 90,000 distinct names from the models and the imported lists: some 37,000 are
+  accepted by the game (many were already), 2,700 wait in an Inbox, 50,000 were rejected with a reason (page
+  fragments, mostly).
+- **The fresh round found fewer gaps.** Same 30 categories; names the game refused that nobody had judged:
+
+| | First round | Fresh round |
+|---|---|---|
+| Opus 5.6 | 1,103 of 1,981 names | 345 of 1,999 |
+| Opus 5.5 | 778 of 1,673 | 211 of 1,635 |
+
+- **The gaps are smaller, not closed.** The prompt was the same, so most of the fresh names repeat the first round's.
+  Of the names neither model gave the first time, the game still refused 61% (5.6) and 48% (5.5), and when judged,
+  487 went in and 28 became aliases. A third round would find more.
+
 ## Limits
 
 - A model can only name what it remembers. OQPNVG, known only from the press, stays out of reach of this method.
