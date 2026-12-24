@@ -36,11 +36,9 @@ const PAIRS = {
       if (k < 0.02) B.rotation.set(0, 0, 0), B.scale.setScalar(1); const q = Math.max(0.01, k < 0.02 ? 1 : born(k)); H.scale.setScalar(q); tail.scale.setScalar(1 / q); if (k > 0) live?.puff?.(H); carry(R, tail, [X, 0.92, -0.35], st(0.66, 0.95, k));
     } },
 };
-// the billboard (owner, 2026-12-24): drawn larger than the others, one random ad at a time. It stands behind the square, before the shop on the
-// right, and the props of that corner stay away that day. Its drawing is three rounds of eyes, ad, eyes: each round here is one drawn at random.
-const hash = (n) => { const v = Math.sin(n * 127.1 + 11.7) * 43758.5453; return v - Math.floor(v); };
+// the billboard (owner, 2026-12-24): drawn larger than the others, its three ads one after the other, over and over (owner, 2026-12-24: "it should be a sequence of the three, lined up and repeating"). It stands behind the square, before the shop on the
+// right, and the props of that corner stay away that day.
 P3C.layer('application', { vid: VID, own: { 'billboard-internet': { id: 'big', px: [234, 114], w: 96, h: 76, clears: ['dock', 'edge', 'ridge'] } },
-  loop: { 'billboard-internet': (T, o) => { const c = o.secs / 3, i = Math.floor(T / c); return (Math.floor(hash(i + (window.SP_PLAYER?.cur().day ?? 0) * 31) * 3) + (T / c - i)) / 3; } },
   mine: { 'crit-songbird': {}, 'crit-butterfly': {} }, title: 'Application', still: { 'hermit-window': 0.1, 'marmot-internet': 0.1, 'kitsune-browser': 0.1, 'mojibake-fish-libraries': 0.1, 'billboard-internet': 0.3 }, floor: 0.04, critters: window.SP_ROSTER.application, pairs: PAIRS, 
   // who walks across the square, and the rows they walk on: between the near and the far places, then behind the far ones
   walk: { like: { id: 'l1', px: [60, 140], w: 50, h: 38 }, lanes: [4.1, 7.2, 8.0, 8.8, 9.6].map((z, i) => ({ id: 'row' + (i + 1), z, start: 0.3 })), who: {

@@ -107,7 +107,7 @@ function buildForm(layer, k, o, THREE, band, alt = false) {
     let awake = 1; if (pair) awake = e?.asleep ? 0 : e?.ev === 'wake' ? k1 : e?.ev === 'sleep' ? 1 - k1 : 1;
     // going back to being a prop: first its act winds down to where the prop begins, the shorter way round, so nothing jumps
     let down = null; if (pair && e?.ev === 'sleep') { const r = pair.rest ?? 0, u = (Math.max(0, e.ev0 - (e.at ?? e.ev0)) / o.secs) % 1, to = r - u > 0.5 ? r - 1 : u - r > 0.5 ? r + 1 : r; if (dt < WIND) { down = u + (to - u) * st(0, WIND, dt); awake = 1; } else awake = 1 - Math.min(1, (dt - WIND) / (d - WIND)); }
-    const now = down !== null ? ((down % 1) + 1) % 1 : pair && awake < 1 ? (pair.rest ?? 0) : L.loop?.[k] ? L.loop[k](T, o) : (T * (walk?.pace ?? 1) / o.secs) % 1; run(now);
+    const now = down !== null ? ((down % 1) + 1) % 1 : pair && awake < 1 ? (pair.rest ?? 0) : (T * (walk?.pace ?? 1) / o.secs) % 1; run(now);
     const puff = (q, up, x = 0, y = 0) => bits.forEach((b, i) => { if (q <= 0 || q >= 1) return; const a = i / bits.length * 6.283 + 0.3, r = h * (0.18 + 0.45 * Math.sqrt(q)); b.visible = true; b.position.set(x + Math.cos(a) * r, y + h * (up ? 0.25 + 0.9 * q * (0.5 + (i % 3) * 0.3) : 0.05 + 0.16 * Math.sin(q * 3.14)), Math.sin(a) * r * 0.5); b.scale.setScalar(h * 0.075 * (1 - q)); b.rotation.set(q * 5 + i, q * 4, 0); });
     // a pair's creature that comes to its prop: it takes shape in a puff of cubes a little way off, and goes the same way (never just blinks out, wherever it stands)
     if (pair) pair.pose(M, awake, t, { ...live, puff: (o) => { const p = outer.worldToLocal(o.getWorldPosition(new THREE.Vector3())); puff(e?.ev === 'sleep' ? 1 - awake / 0.24 : awake / 0.24, e?.ev === 'sleep', p.x, p.y); } });
