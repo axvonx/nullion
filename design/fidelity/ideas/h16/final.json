@@ -1,0 +1,55 @@
+[
+ {
+  "id": "parcel-weasel",
+  "name": "The parcel weasel",
+  "tagline": "Your order arrived exactly as it was sent. Almost.",
+  "idea": "coordinator",
+  "look": "A long, thin weasel in a blue hat and dark glasses stands by a sealed parcel. A sign says it is unopened, with a tick. He takes a little red bug out of his fur, lifts the lid and pours himself in head first until only his tail and kicking feet stick out. Then he shuts the lid, pats the red seal back into place, and the sign returns: unopened, tick. He takes out a small yellow radio, and the walls of the parcel go clear. The bug is sitting on the new server, calling out ones and noughts that fly through the cardboard to him. The walls close again, and you would never know.",
+  "why": "In December 2013 a secret American catalogue of spying tools was made public. Two of its entries hid in the start-up code of ordinary servers and used System Management Mode to run where the operating system could not see them. They could be put in while the machine was still on its way to the buyer. Reports the next year told how such parcels were opened, fitted out, sealed again and sent on.",
+  "source": "checked: https://www.schneier.com/blog/archives/2014/01/nsa_exploit_of.html (the catalogue's own words for one server tool: hides in the BIOS, uses System Management Mode, put in from afar or by interdiction, unit cost 0 dollars) | checked: https://en.wikipedia.org/wiki/ANT_catalog (published in December 2013, pages written in 2008 and 2009) | checked: https://securityaffairs.com/24932/hacking/nsa-implant-surveillance-backdoor.html (May 2014: equipment stopped on its way, implants added, a factory seal put on again, and one implant that called home months later) | from search results: https://www.schneier.com/?p=5146 (the second server tool, which also uses System Management Mode and talks by radio)",
+  "dup": "The unopened parcel in Runtime is lazy and opens when somebody asks. This one has been opened, and says it has not. Blue pill louse and the Stowaway cricket ride along in secret; the weasel leaves something behind and listens from outside.",
+  "refs": [
+   {
+    "file": "refs/weasel.jpg",
+    "title": "Mustela nivalis -British Wildlife Centre-4.jpg",
+    "author": "Keven Law",
+    "licence": "CC BY-SA 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Mustela_nivalis_-British_Wildlife_Centre-4.jpg"
+   },
+   {
+    "file": "refs/censored-letter-1943.jpg",
+    "title": "1943 Irl-POW Japan censor.jpg",
+    "author": "Irish Department of Posts and telegraphs",
+    "licence": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:1943_Irl-POW_Japan_censor.jpg"
+   },
+   {
+    "file": "refs/xray-luggage.jpg",
+    "title": "Luggage screening at VTBS.JPG",
+    "author": "Mattes",
+    "licence": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Luggage_screening_at_VTBS.JPG"
+   },
+   {
+    "file": "refs/wax-seal-1778.jpg",
+    "title": "1778 wax seal of merchant guild in Sombor.jpg",
+    "author": "Scanned by Ravnoplov",
+    "licence": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:1778_wax_seal_of_merchant_guild_in_Sombor.jpg"
+   }
+  ],
+  "took": "From the weasel: the russet back, the pale front from chin to belly, the long neck and the round ears low on the head. The black tail tip is borrowed from its cousin, the stoat. From the letter of 1943: an honest censor closes the envelope with a label that says it was opened, so the joke is a label that says the opposite. From the luggage scanner: a box whose walls no longer hide what is in it. From the old seal: a red disc pressed over the join. Three ways of telling it were tried: a parcel that walks because the spy is inside it, a spy who peeps out from under the lid, and a weasel who opens it and seals it again. The weasel won, because you see the parcel being opened and then hear it swear that it was not.",
+  "means": "Spy implants in servers, made public in 2013. A tool hidden in a server's start-up code can run in System Management Mode, which the operating system cannot look into. Some were fitted while the machine was in the post: the parcel was opened, the implant put in, and the box sealed again, so that the buyer saw nothing wrong.",
+  "layers": [
+   {
+    "layer": "ring-2",
+    "form": "The parcel weasel",
+    "differs": "He opens a sealed parcel, dives in to leave a bug on the server, and pats the seal back so that the sign says unopened again. Then the walls go clear and the bug calls him, straight through the cardboard.",
+    "means": "Spy implants, made public in 2013: tools that hid in a server's start-up code and ran in System Management Mode, where the operating system cannot look. Some were put in on the way to the buyer, and the parcel was sealed again.",
+    "reason": "The best-known true story about this layer, told as one joke: the only thing wrong with the parcel is the sign that says nothing is wrong.",
+    "rarity": "legendary",
+    "sketch": "opened-parcel-ring-2"
+   }
+  ]
+ }
+]

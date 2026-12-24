@@ -1,0 +1,55 @@
+[
+ {
+  "id": "cowboy",
+  "name": "The network cowboy",
+  "tagline": "Fixed it. For now.",
+  "idea": "owner",
+  "look": "A network plug on two boots, in a big brown hat, with gold pins for teeth. Its own green cable is its lasso. A blue pipe has come apart and the loose end rears up, spraying zeros and ones. The cowboy types ssh, twirls the loop, ropes the loose end, digs in its heels and drags it down. It takes a sticking plaster from its hat, slaps it on, gets a green tick, tips its hat and strolls off whistling. Then an old patch pops off at the other end and the pipe leaks there. It patches that too, whistles again, and the first patch pops off right in front of its face.",
+  "why": "Programmers really do say cowboy coding, and they mean this: straight in, no plan, on to the next one. The cowboy also reaches the pipe over the very network it is mending. So each time the line gives, the cowboy flickers out for a moment as well.",
+  "source": "checked: https://en.wikipedia.org/wiki/Cowboy_coding (developers decide everything themselves, with little or no coordination; often used as a derogatory term) | checked: https://en.wikipedia.org/wiki/Secure_Shell (SSH, best known for remote login and running commands on another computer) | checked: https://www.rfc-editor.org/rfc/rfc1631.txt (May 1994: address sharing, NAT, proposed as \"another short-term solution\") | from memory: NAT is still in nearly every home router, and losing your own connection while changing the network you are connected through is a well-known mishap",
+  "dup": "The hydra in Libraries grows new trouble out of one cut, and the yak piles up jobs before the first one is done. The cowboy finishes every job; the jobs just do not stay finished. The other critters on this layer carry or send things, and this one looks after the line itself.",
+  "refs": [
+   {
+    "file": "refs/charros-1911.jpg",
+    "title": "Charros manganeando toros (1911).jpg",
+    "author": "Ernesto Icaza Sánchez",
+    "licence": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Charros_manganeando_toros_(1911).jpg"
+   },
+   {
+    "file": "refs/rope-tricks-1909.jpg",
+    "title": "Cowboy doing rope tricks, 1909 (MOHAI 6227).jpg",
+    "author": "Webster & Stevens",
+    "licence": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Cowboy_doing_rope_tricks,_1909_(MOHAI_6227).jpg"
+   },
+   {
+    "file": "refs/stetson-1920s.jpg",
+    "title": "1920s Stetson carlsbad cowboy hat side.jpg",
+    "author": "-oo0(GoldTrader)0oo-",
+    "licence": "CC BY 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:1920s_Stetson_carlsbad_cowboy_hat_side.jpg"
+   },
+   {
+    "file": "refs/gaffer-tape.jpg",
+    "title": "Gaffer Tape, Black, White and Gray.jpg",
+    "author": "Robert.Harker",
+    "licence": "CC BY 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Gaffer_Tape,_Black,_White_and_Gray.jpg"
+   }
+  ],
+  "took": "The hat has the tall crown, the band and the turned-up brim of the old Stetson. The wide loop held high overhead comes from the 1909 photograph, and the roped animal pulling one way while the rider pulls the other from the painting of 1911; here the animal is the loose end of a pipe. Three cowboys were tried: a roll of tape, an octopus with a hand for every leak, and a network plug. The plug won, because it says network by itself and its own cable can be the lasso. The patches became sticking plasters, which read faster than tape. Added to your scene: the ssh it types, and that it flickers whenever the line gives.",
+  "layers": [
+   {
+    "layer": "internet",
+    "form": "The network cowboy",
+    "differs": "It ropes the loose end of a burst pipe, slaps a patch on it and walks off whistling, and the next patch pops off. Whenever the line gives, the cowboy flickers too, because it is only there over that line.",
+    "rarity": "rare",
+    "sketch": "cowboy-internet",
+    "means": "A quick fix made straight on the running network, with no plan and nobody checking it first. Programmers call that cowboy coding, and it is not a compliment. SSH is the usual way to do it from far away: you type ssh and the name of another computer, and from then on you are giving orders to that one. The zeros and ones that spray out are the data. The patches hold, for now. Plenty of the real internet began like that: the trick that lets a whole house share one address was put forward in 1994 as a short-term solution.",
+    "reason": "Everybody who has ever looked after a network knows this cowboy, and the hat and the lasso tell the joke before any word does."
+   }
+  ],
+  "means": "A quick fix made straight on the running network, with no plan and nobody checking it first. Programmers call that cowboy coding, and it is not a compliment. SSH is the usual way to do it from far away: you type ssh and the name of another computer, and from then on you are giving orders to that one. The zeros and ones that spray out are the data. The patches hold, for now. Plenty of the real internet began like that: the trick that lets a whole house share one address was put forward in 1994 as a short-term solution."
+ }
+]

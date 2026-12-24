@@ -1,0 +1,48 @@
+[
+ {
+  "id": "billboard",
+  "name": "The billboard with eyes",
+  "tagline": "You look at it. It looks at you.",
+  "idea": "owner",
+  "look": "A coral billboard on two steel posts, with two lamps on top and a pair of big round eyes. It blinks, looks to both sides or leans over with half-closed eyes, very pleased with itself. Then its eyes shut, the lamps come on, and the whole board opens like one wide eye and plays an ad. The ad closes the same way, and the eyes are back to see if you were watching.",
+  "why": "The web has carried billboards of its own since 1994, when the first banner ads went up at the top of a magazine's pages. Unlike the ones by the road, these can tell when somebody is looking.",
+  "source": "checked: https://en.wikipedia.org/wiki/Web_banner (the first banner HotWired sold went online on 27 October 1994; banners are often delivered by a central ad server, which made it possible to manage, target and track them), https://www.guinnessworldrecords.com/world-records/107110-first-banner-ad (search summary only: HotWired, 27 October 1994) | from memory: the ad being chosen each time a page opens",
+  "dup": "No other critter on this layer is a sign or shows an ad. It stands on its posts and never leaves its place; the board is its face and its stage.",
+  "refs": [
+   {
+    "file": "refs/billboard-blank.jpg",
+    "title": "Blank Lamar Bulletin Board.jpg",
+    "author": "Kevin Payravi",
+    "licence": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Blank_Lamar_Bulletin_Board.jpg"
+   },
+   {
+    "file": "refs/optician-sign-eyes.jpg",
+    "title": "C.P. Reber Optician Sign. 612 Olive Street. (detail).jpg",
+    "author": "William G. Swekosky",
+    "licence": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:C.P._Reber_Optician_Sign._612_Olive_Street._(detail).jpg"
+   },
+   {
+    "file": "refs/billboard-1895.jpg",
+    "title": "DC&AC billboard 1895.jpg",
+    "author": "Unknown photographer; billboard artist G. G. O'Brien",
+    "licence": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:DC%26AC_billboard_1895.jpg"
+   }
+  ],
+  "took": "The wide board on steel posts with a ledge along its foot comes from the empty roadside billboard, the big round staring eyes from an old optician's street sign, and the few large words from the painted board of 1895. Three ways of showing the ad were tried: the board opens like an eye, the board turns over in strips, and a blind with the words comes down over the eyes. Opening like an eye won, because the ad then comes out of the shut eyes and the words stay whole. The ads are your three lines in your spelling, one after another here; in the game one is picked at random. The seven kinds of rare run through the game's own seven colours, and nullion is written in the letters of the title, with its o turning into a 0 for a moment.",
+  "layers": [
+   {
+    "layer": "internet",
+    "form": "The billboard with eyes",
+    "differs": "It blinks and looks around, then shuts its eyes, opens up like one wide eye and plays a short ad for nullion: 7 prompts a day!, 7 kinds of rare!, and the name itself.",
+    "rarity": "common",
+    "sketch": "billboard-internet",
+    "means": "Ads on the internet. The space on a web page is rented out, and each time a page opens, a computer elsewhere may choose which ad to put there, so the same spot can show something different to everyone. Many ads also keep count of who has seen them. That is why this billboard has eyes: you look at it, and it looks back at you.",
+    "reason": "Everybody knows ads on the internet, so the joke is clear at once, and the game gets to advertise itself without asking the player for anything."
+   }
+  ],
+  "means": "Ads on the internet. The space on a web page is rented out, and each time a page opens, a computer elsewhere may choose which ad to put there, so the same spot can show something different to everyone. Many ads also keep count of who has seen them. That is why this billboard has eyes: you look at it, and it looks back at you."
+ }
+]

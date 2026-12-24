@@ -335,5 +335,13 @@
    "bytecode"
   ],
   "In JavaScript, the first thing people learn about it is that it is not equal to itself."
+ ],
+ [
+  "turnstile-libraries",
+  [
+   "runtime",
+   "kernel-sched"
+  ],
+  "Go keeps the queue outside the lock in its runtime, and FreeBSD’s kernel lends the holder the priority of whoever waits, as Solaris did."
  ]
 ]

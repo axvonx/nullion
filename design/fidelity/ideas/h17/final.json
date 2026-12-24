@@ -1,0 +1,55 @@
+[
+ {
+  "id": "hydra",
+  "name": "The Hydra",
+  "tagline": "One problem solved. Two to go.",
+  "idea": "coordinator",
+  "look": "A plump green snake sits on her curled tail. She has two heads, numbered 1 and 2, and they are quarrelling nose to nose. 1 opens wide and swallows 2 whole, and a green tick says that is settled. The lump slides down her neck into the belly, and out of the stump come two new heads, 3 and 4, each with a red cross. So 4 eats 3, then 1, and sits there alone, round as a ball and very pleased. Her belly rumbles, her eyes go wide, and nine heads burst out, each with its own number, all snapping at each other. Night falls over her: every head becomes a star with its number beside it, joined up by thin lines. The stars draw together into two, and there she is again, 1 and 2, nose to nose.",
+  "why": "In the Greek story two heads grow wherever one is cut off. Anyone who has tried to make the libraries of a big program agree on their versions knows her. The old Hydra had nine heads and ended up among the stars, and a drawing of which library needs which looks just like a constellation.",
+  "source": "checked: https://www.theoi.com/Ther/DrakonHydra.html (Apollodorus: nine heads, the middle one immortal, two growing for each one struck off; Hera placed the Hydra among the stars) | checked: https://en.wikipedia.org/wiki/Hydra_(constellation) (the largest constellation, linked to the many-headed Hydra) | checked: https://en.wikipedia.org/wiki/Dependency_hell (solving the dependencies of one program may break another) | checked: http://jlbp.dev/what-is-a-diamond-dependency-conflict (two libraries that need different versions of a third). That she eats her own heads is made up here.",
+  "dup": "Cerberus has three heads that each give their own answer at a gate. The Hydra has a different number of heads every time you look, and she does it to herself. The two snakes of this place hold each other by the tail; she is one snake at odds with herself.",
+  "refs": [
+   {
+    "file": "refs/louvre-amphora.jpg",
+    "title": "Lernaean Hydra Louvre CA7318.jpg",
+    "author": "Bibi Saint-Pol (photograph)",
+    "licence": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Lernaean_Hydra_Louvre_CA7318.jpg"
+   },
+   {
+    "file": "refs/gerhard-vase-drawing.jpg",
+    "title": "Héraklész Hüdra Iolaosz.png",
+    "author": "Eduard Gerhard",
+    "licence": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Héraklész_Hüdra_Iolaosz.png"
+   },
+   {
+    "file": "refs/diosphos-lekythos.jpg",
+    "title": "Lernaean Hydra Louvre CA598.jpg",
+    "author": "Diosphos Painter",
+    "licence": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Lernaean_Hydra_Louvre_CA598.jpg"
+   },
+   {
+    "file": "refs/uranias-mirror.jpg",
+    "title": "Sidney Hall - Urania's Mirror - Noctua, Corvus, Crater, Sextans Uraniæ, Hydra, Felis, Lupus, Centaurus, Antlia Pneumatica, Argo Navis, and Pyxis Nautica.jpg",
+    "author": "Sidney Hall, restored by Adam Cuerden",
+    "licence": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Sidney_Hall_-_Urania%27s_Mirror_-_Noctua,_Corvus,_Crater,_Sextans_Urani%C3%A6,_Hydra,_Felis,_Lupus,_Centaurus,_Antlia_Pneumatica,_Argo_Navis,_and_Pyxis_Nautica.jpg"
+   }
+  ],
+  "took": "From the Greek vases: a fat sack of a body with no feet, sitting on its own curled tail, the pale strip down its belly, and thin necks that all spring from the top like stalks. From the star card of about 1825: the Hydra as a string of stars across the sky. Three ways of telling it were tried: a sword that cuts a head off, the squirrel who runs up and down the world tree, and one head that eats another. The eating won: it needs nobody else in the picture, and you see where the two new heads come from.",
+  "means": "Dependency hell. A program is built on libraries, and those lean on other libraries. Two of them may want different versions of the same thing, here 1 and 2. Pick one and drop the other, and that change can break something else, so for one conflict solved you get two new ones. At the end you see the whole tangle as it is: points and lines, with a version at every point.",
+  "layers": [
+   {
+    "layer": "libraries",
+    "form": "The Hydra",
+    "differs": "Two heads with different numbers quarrel until 1 eats 2. The lump goes down one neck and comes up the other as two new heads. One of those eats all the rest, looks pleased for a second, and swells until nine come up. Then she fades into stars and lines, and the stars close up into the first two heads.",
+    "means": "Dependency hell. A program is built on libraries, and those lean on other libraries. Two of them may want different versions of the same thing, here 1 and 2. Pick one and drop the other, and that change can break something else, so for one conflict solved you get two new ones. At the end you see the whole tangle as it is: points and lines, with a version at every point.",
+    "reason": "Everyone who has fought with library versions has met her, and she really does end as stars and lines.",
+    "rarity": "mythic",
+    "sketch": "hydra-libraries"
+   }
+  ]
+ }
+]

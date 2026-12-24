@@ -1,0 +1,55 @@
+[
+ {
+  "id": "urashima",
+  "name": "Urashima Tarō",
+  "tagline": "He was only gone for a moment. The clock says otherwise.",
+  "idea": "coordinator",
+  "look": "A young fisherman in a blue jacket and a straw skirt hops for joy on the back of an old turtle with a long tail of weed, a black and gold box under his arm. In the middle of a jump he stops dead in the air and goes grey, under a pause sign. The clock runs on from 12:00 to 19:48. The turtle, not stopped at all, looks up at him, yawns and waits. Then he lands and hops on as if nothing had happened, until he sees the clock. He opens the box, white smoke pours over him, and he is an old man with a beard that runs down over the turtle and along the floor. The beard is drawn into the box, the clock runs back, the turtle pushes the lid shut with its nose, and he is young again and remembers nothing.",
+  "why": "In the tale he spends a few days in the palace under the sea and comes home to find that centuries have passed. A computer has the same trouble when its firmware stops it without a word: it wakes in the middle of what it was doing, and only the clock knows that time is missing.",
+  "source": "checked: https://en.wikipedia.org/wiki/Urashima_Tarō (the turtle, the palace, home after what seemed a few days, 300 years gone, the forbidden box, the white smoke, the long white beard; in one version he grows young again by leaping into the sea) | checked: https://docs.kernel.org/trace/hwlat_detector.html (Linux does not even know that these interruptions occur; they can last milliseconds; they are found by watching the processor's clock for gaps). In the tale nobody puts the years back into the box: the turtle doing so is ours, so that it can begin again.",
+  "dup": "The Tick thief steals the time, and this one is who it is missing from. The held moth also hangs still in the air and then flies on; here you see what went on in the meantime, and what happens when he finds out.",
+  "refs": [
+   {
+    "file": "refs/urashima-1899.jpg",
+    "title": "Matsuki Heikichi(1899)-Urashima-p04.jpg",
+    "author": "Matsuki Heikichi",
+    "licence": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Matsuki_Heikichi(1899)-Urashima-p04.jpg"
+   },
+   {
+    "file": "refs/urashima-kyosai.jpg",
+    "title": "Urashima LCCN2009615164.jpg",
+    "author": "Kawanabe Kyōsai",
+    "licence": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Urashima_LCCN2009615164.jpg"
+   },
+   {
+    "file": "refs/urashima-yoshitoshi.jpg",
+    "title": "Urashima Taro Returning on the Turtle LACMA M.84.31.349.jpg",
+    "author": "Tsukioka Yoshitoshi",
+    "licence": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Urashima_Taro_Returning_on_the_Turtle_LACMA_M.84.31.349.jpg"
+   },
+   {
+    "file": "refs/tebako-wheels.jpg",
+    "title": "Tebako (Cosmetic Box) Design of cart wheels in water.jpg",
+    "author": "Tokyo National Museum",
+    "licence": "CC BY 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Tebako_(Cosmetic_Box)_Design_of_cart_wheels_in_water.jpg"
+   }
+  ],
+  "took": "From the picture book of 1899: the blue jacket, the straw skirt, the topknot and the green leggings. From Kyōsai and Yoshitoshi: the ride home on a turtle so old that weed streams from its shell like a second tail. From the museum's box: black lacquer, gold and a lid that sits over the edge. Three ways of telling it were tried: he rides down under the sea and comes up again, a computer sleeps while a ring of mushrooms grows round it, and he is stopped in the middle of a jump. The jump won: nobody can hang in the air by choice, so he must have been stopped, and the clock and the turtle show that nothing else was.",
+  "means": "System Management Mode: a hidden mode in which a PC's firmware stops the whole machine, does some work of its own and lets it carry on exactly where it was. The operating system is not told. The only trace is the clock, which has moved on by more than it should. He is the computer, the turtle is the firmware, and the pause is the time nobody can account for. A real pause lasts thousandths of a second or less; his is hours.",
+  "layers": [
+   {
+    "layer": "ring-2",
+    "form": "Urashima Tarō",
+    "differs": "He is stopped in mid-jump, grey, while the clock and the turtle go on. He lands without noticing, sees the clock, opens the box, and all the missing time comes out and makes him old at once.",
+    "means": "System Management Mode: a hidden mode in which a PC's firmware stops the whole machine, does some work of its own and lets it carry on exactly where it was. The operating system is not told. The only trace is the clock, which has moved on by more than it should. He is the computer, the turtle is the firmware, and the pause is the time nobody can account for. A real pause lasts thousandths of a second or less; his is hours.",
+    "reason": "The oldest story there is about missing time, and it happens to a computer exactly so: it carries on in the middle of a jump, and only the clock gives it away.",
+    "rarity": "mythic",
+    "sketch": "lost-time-ring-2"
+   }
+  ]
+ }
+]

@@ -34631,6 +34631,116 @@
    }
   }
  },
+ "hydra-libraries": {
+  "v1": {
+   "name": "The hydra",
+   "layer": "libraries",
+   "rarity": "mythic",
+   "version": "v1",
+   "src": "ideas/h17/hydra-libraries.webp",
+   "seconds": 9.6,
+   "rule": "charm",
+   "sees": "yes",
+   "clicks": "partly",
+   "wait": 5.1,
+   "longest": 9.1,
+   "quick": true,
+   "fun": 4.0,
+   "took_for": "Resolving conflicting library versions",
+   "grades": {
+    "see0": "yes",
+    "see1": "yes",
+    "loop0": "near",
+    "loop1": "near",
+    "named0": "near",
+    "named1": "near"
+   },
+   "reads": {
+    "see0": {
+     "card": 1,
+     "is": "a green three-headed hydra holding number tags 1, 3, 4",
+     "doing": "bobbing its heads, one swinging over to another, with red X marks popping up above them"
+    },
+    "see1": {
+     "card": 1,
+     "is": "a green hydra with many numbered heads, a library dependency tree",
+     "doing": "lighting up its numbered heads as a star-like graph, going from creature to skeleton"
+    },
+    "loop0": {
+     "card": 1,
+     "is": "a green pixel hydra with numbered heads",
+     "happens": "A hydra with heads tagged 1 and 2 drops to a single head with a green check, sprouts heads 1, 3 and 4 that get red crosses until only 4 remains with a check, then grows nine numbered heads and dissolves into a star constellation before looping.",
+     "guess": "Dependency version resolution: when several versions of the same library are asked for, they conflict and the package manager must settle on exactly one.",
+     "sure": "somewhat",
+     "beats": [
+      [
+       0.0,
+       2.0
+      ],
+      [
+       2.5,
+       5.0
+      ]
+     ],
+     "fun": 4,
+     "extra": "The nine-head burst and the constellation sequence (about 6.0 to 9.6 s) could go without losing the point."
+    },
+    "loop1": {
+     "card": 1,
+     "is": "a green pixel-art hydra with numbered heads",
+     "happens": "A two-headed hydra drops to one head and gets a green tick, sprouts heads that get red crosses, shrinks to just head 4 with another tick, then bursts into nine numbered heads that dissolve into a star constellation and reset.",
+     "guess": "Dependency version resolution: when different versions of the same library are asked for, they clash, and the resolver has to settle on just one.",
+     "sure": "somewhat",
+     "beats": [
+      [
+       0.0,
+       2.0
+      ],
+      [
+       3.0,
+       5.0
+      ]
+     ],
+     "fun": 4,
+     "extra": "The nine-head burst and the constellation (about 6.0 to 9.6 s) could go without losing the pick-one-version point."
+    },
+    "named0": {
+     "card": 1,
+     "is": "a green pixel-art hydra with numbered heads",
+     "happens": "A two-headed hydra loses head 2 with a green check, sprouts heads 3 and 4 that get red crosses, drops heads until only head 4 gets a check, then sprouts many numbered heads that turn into a star constellation tree and fade back to two heads.",
+     "guess": "Dependency resolution in a package manager: each library pulls in further dependencies, and versions are tried, rejected and backtracked until a compatible set is found, with the tree of transitive dependencies able to balloon.",
+     "sure": "somewhat",
+     "beats": [
+      [
+       1.5,
+       3.5
+      ],
+      [
+       6.0,
+       7.0
+      ]
+     ],
+     "fun": 4,
+     "extra": "The constellation transition from 7.5 to 9.0 s could be cut without losing the point."
+    },
+    "named1": {
+     "card": 1,
+     "is": "green pixel hydra with numbered heads",
+     "happens": "A two-headed hydra drops to one head that gets a green check, sprouts three heads of which two get red crosses until only head 4 remains with a check, then bursts into nine numbered heads that dissolve into a star constellation and fade back to two heads.",
+     "guess": "Dependency version resolution: a package manager tries candidate versions, rejecting conflicting ones and backtracking until one satisfies the constraints, while dependencies multiply like hydra heads.",
+     "sure": "no",
+     "beats": [
+      [
+       1.5,
+       5.5
+      ]
+     ],
+     "fun": 4,
+     "extra": "The constellation transition from 7.5 to 9.0 s could be left out."
+    }
+   }
+  }
+ },
  "500-mile-mail-internet": {
   "v1": {
    "name": "The 500-mile letter",
@@ -34847,6 +34957,524 @@
    }
   }
  },
+ "turnstile-libraries": {
+  "v1": {
+   "name": "The turnstile",
+   "layer": "libraries",
+   "rarity": "epic",
+   "version": "v1",
+   "src": "ideas/h19/turnstile-libraries.webp",
+   "seconds": 8.6,
+   "rule": "charm",
+   "sees": "partly",
+   "clicks": "alone",
+   "wait": 6.8,
+   "longest": 11.1,
+   "quick": false,
+   "fun": 4.0,
+   "took_for": "Priority inheritance on a lock",
+   "grades": {
+    "see0": "yes",
+    "see1": "partly",
+    "loop0": "same",
+    "loop1": "same",
+    "named0": "same",
+    "named1": "same"
+   },
+   "reads": {
+    "see0": {
+     "card": 1,
+     "is": "a turtle among bunnies, shapeshifting",
+     "doing": "flashes yellow and turns from a turtle into a green rabbit-like creature, next to two little rabbits and a blue box with a red lock-like top"
+    },
+    "see1": {
+     "card": 1,
+     "is": "rabbits and a turtle by a blue padlock",
+     "doing": "hopping up to the lock, then a turtle with a \"1\" tag shows up carrying them, like waiting in line for a lock"
+    },
+    "loop0": {
+     "card": 1,
+     "is": "a tortoise and two rabbits at a padlocked blue gate",
+     "happens": "A tortoise tagged 1 goes to the gate and the lock turns red, a waiting rabbit's 9 passes to it, it turns into a rabbit and gets through so the lock turns green, then the other rabbits dash past and it becomes a tortoise again.",
+     "guess": "Priority inheritance on a mutex: a low-priority thread holding a lock temporarily takes the priority of a high-priority thread waiting for it, so it finishes and releases the lock sooner, avoiding priority inversion.",
+     "sure": "yes",
+     "beats": [
+      [
+       1.5,
+       4.0
+      ]
+     ],
+     "fun": 4,
+     "extra": "The long run-around after the lock is released (about 5.0 to 8.0 s) could be shortened, since it mostly resets the loop."
+    },
+    "loop1": {
+     "card": 1,
+     "is": "tortoise and rabbits at a padlocked turnstile",
+     "happens": "A tortoise tagged 1 takes the lock while rabbits tagged 9 wait, borrows their 9, turns into a fast rabbit, gets through and frees the lock, after which the rabbits dash past and it becomes a tortoise again.",
+     "guess": "Priority inheritance on a mutex: a low-priority thread holding a lock is temporarily raised to the priority of the high-priority threads waiting on it, so it finishes and releases sooner, avoiding priority inversion.",
+     "sure": "yes",
+     "beats": [
+      [
+       1.5,
+       4.0
+      ]
+     ],
+     "fun": 4,
+     "extra": "The second round of rabbits dashing back and forth and regrouping (about 5.5 to 8.0 s) could be shortened."
+    },
+    "named0": {
+     "card": 1,
+     "is": "tortoise and rabbits at a locked turnstile",
+     "happens": "A tortoise marked 1 slowly pushes through the turnstile while the lock turns red and rabbits marked 9 wait, then it takes a 9, turns into a rabbit, the lock turns green, the rabbits dash through, and it all resets.",
+     "guess": "Priority inversion fixed by priority inheritance: a low-priority thread holding a lock blocks high-priority ones, so it temporarily inherits priority 9, finishes quickly and releases the mutex.",
+     "sure": "yes",
+     "beats": [
+      [
+       1.5,
+       4.5
+      ]
+     ],
+     "fun": 4,
+     "extra": "The return trip after the rabbits pass (6.5 to 8.0 s), where the animals circle back to reset the queue."
+    },
+    "named1": {
+     "card": 1,
+     "is": "a tortoise and two rabbits at a locked turnstile",
+     "happens": "A tortoise marked 1 occupies the turnstile and turns its lock red, a waiting rabbit's 9 passes to it, it turns into a fast rabbit and gets through, the two rabbits dash through after it, and it ends up a slow tortoise marked 1 again.",
+     "guess": "Priority inheritance on a mutex: a low-priority thread holding a lock temporarily takes on the priority of a higher-priority thread waiting for it, so it can finish and release the lock sooner (avoiding priority inversion).",
+     "sure": "yes",
+     "beats": [
+      [
+       1.5,
+       4.0
+      ]
+     ],
+     "fun": 4,
+     "extra": "The rabbits' long dash through and the run back around to reset (about 5.0 to 7.5 s) could be shortened."
+    }
+   }
+  }
+ },
+ "cowboy-internet": {
+  "v1": {
+   "name": "The network cowboy",
+   "layer": "internet",
+   "rarity": "rare",
+   "version": "v1",
+   "src": "ideas/h21/cowboy-internet.webp",
+   "seconds": 9.0,
+   "rule": "mend",
+   "sees": "partly",
+   "clicks": "partly",
+   "wait": 7.5,
+   "longest": 12.0,
+   "quick": false,
+   "fun": 3.2,
+   "took_for": "SSH remote connection, or SSH tunnelling",
+   "grades": {
+    "see0": "yes",
+    "see1": "partly",
+    "loop0": "other",
+    "loop1": "other",
+    "named0": "near",
+    "named1": "near"
+   },
+   "reads": {
+    "see0": {
+     "card": 2,
+     "is": "a little white chip-like cowboy with gold contacts",
+     "doing": "patching a leaky data pipe with its green rope or tail, then getting a green check"
+    },
+    "see1": {
+     "card": 2,
+     "is": "a little white carton guy in a cowboy hat, in front of a blue pipe with hands",
+     "doing": "playing music, notes floating up, while the pipe holds hands above him and a green check pops"
+    },
+    "loop0": {
+     "card": 2,
+     "is": "a cowboy box lassoing a loose pipe",
+     "happens": "The cowboy types \"ssh\", lassos a swinging pipe end that is spilling ones and zeros, hauls it into place for a green check, then whistles while bandages and further small leaks are dealt with until the pipe comes loose again.",
+     "guess": "SSH: opening a secure connection to a remote machine across the network, shown as roping the far end and tying it to yours.",
+     "sure": "somewhat",
+     "beats": [
+      [
+       0.5,
+       3.5
+      ]
+     ],
+     "fun": 3,
+     "extra": "Most of the whistling and patching from about 4.0 to 8.0 s could be dropped."
+    },
+    "loop1": {
+     "card": 2,
+     "is": "a cowboy-hatted white box lassoing and joining blue pipes",
+     "happens": "A cowboy box types ssh, lassos a loose pipe end and pulls it onto the other pipe, a green check appears, and it then patches further breaks with bandage-like clamps while bits spill out and music notes float.",
+     "guess": "SSH tunnelling: making a secure connection that joins two points across the network and keeping it up by reconnecting or patching it when it drops.",
+     "sure": "somewhat",
+     "beats": [
+      [
+       0.5,
+       3.5
+      ]
+     ],
+     "fun": 3,
+     "extra": "The repeated patching and whistling from 5.5 to 8.0 s could be trimmed."
+    },
+    "named0": {
+     "card": 2,
+     "is": "a white box-shaped cowboy with a hat, lasso and pipes behind it",
+     "happens": "A cowboy lassos a loose, leaking pipe spewing bits while '>ssh' is typed, pulls it onto the other pipe and patches it to a green check, then patches further leaks as they pop up, whistling, until a pipe breaks loose again.",
+     "guess": "A network administrator (or netop) logging in remotely over SSH to fix broken connections and keep the network's pipes running.",
+     "sure": "somewhat",
+     "beats": [
+      [
+       0.5,
+       3.5
+      ]
+     ],
+     "fun": 4,
+     "extra": "The repeated whistling and patching from about 6.5 to 8.0 s could be cut."
+    },
+    "named1": {
+     "card": 2,
+     "is": "a white network-plug box in a cowboy hat with a green lasso, in front of blue pipes",
+     "happens": "Under a typed 'ssh' prompt, the cowboy lassoes a loose pipe spewing bits and hauls it onto the joint to get a green check, then whistles until another joint pops off and he fixes that one too, and the cycle repeats.",
+     "guess": "A network administrator or tool that uses SSH to reach remote machines and repair broken connections, keeping the network's links up and data flowing.",
+     "sure": "somewhat",
+     "beats": [
+      [
+       0.5,
+       3.5
+      ]
+     ],
+     "fun": 3,
+     "extra": "The repeated whistling and idle walking from 7.0 to 8.0 s."
+    }
+   }
+  }
+ },
+ "tower-libraries": {
+  "v1": {
+   "name": "The tower and the tiny block",
+   "layer": "libraries",
+   "rarity": "legendary",
+   "version": "v1",
+   "src": "ideas/h20/tower-libraries.webp",
+   "seconds": 9.4,
+   "rule": "clear",
+   "sees": "yes",
+   "clicks": "alone",
+   "wait": 3.5,
+   "longest": 7.0,
+   "quick": true,
+   "fun": 4.0,
+   "took_for": "Tiny unthanked dependency holding up huge software",
+   "grades": {
+    "see0": "yes",
+    "see1": "yes",
+    "loop0": "same",
+    "loop1": "same",
+    "named0": "same",
+    "named1": "same"
+   },
+   "reads": {
+    "see0": {
+     "card": 1,
+     "is": "a wobbly tower of blocks with a face, marked with red Xs",
+     "doing": "toppling over and crashing after a little orange critter pulls out its bottom support"
+    },
+    "see1": {
+     "card": 1,
+     "is": "a stacked block tower creature with a little orange buddy, like a pile of packages",
+     "doing": "looking worried with red X's, glowing, then turning happy as the X's become app icons"
+    },
+    "loop0": {
+     "card": 1,
+     "is": "a smiling tower of app blocks propped up by a tiny orange critter",
+     "happens": "The little orange critter slips out from under the tower, which turns grey with red Xs and topples, then the critter returns, the tower is restored and happy again, and a heart with a 0 appears beside the critter.",
+     "guess": "A tiny, unthanked dependency (like left-pad, or the one-volunteer package in the xkcd tower) that huge software rests on, so that everything breaks if it is pulled, and it still gets no support.",
+     "sure": "yes",
+     "beats": [
+      [
+       1.5,
+       4.0
+      ]
+     ],
+     "fun": 4,
+     "extra": "Much of the time spent lying collapsed, about 4.5 to 6.5 s, could be cut."
+    },
+    "loop1": {
+     "card": 1,
+     "is": "a stacked block tower with a face, apps on top, and a small orange critter holding up its ledge",
+     "happens": "The orange critter under the ledge steps away and falls, the upper blocks go grey with red X's and the tower collapses, then the critter gets back under it, the tower is restored and a heart with 0 appears beside the critter.",
+     "guess": "A tiny, unthanked open-source dependency holds up a whole stack of software, and when it is removed (as in the left-pad incident) everything built on it breaks, though it gets zero appreciation.",
+     "sure": "yes",
+     "beats": [
+      [
+       1.5,
+       4.5
+      ],
+      [
+       8.5,
+       8.5
+      ]
+     ],
+     "fun": 4,
+     "extra": "The long stretch from 4.5 to 6.5 s where the rubble just lies there could be shortened."
+    },
+    "named0": {
+     "card": 1,
+     "is": "a stacked tower of app blocks with a face, resting on a tiny orange creature",
+     "happens": "The tiny orange block under the tower's ledge slips out, the upper blocks go grey with red X marks and the tower topples, then the little one gets back under it, the tower is rebuilt and recovers, and a heart with 0 appears beside the little one.",
+     "guess": "A tiny, unthanked library that a huge stack of software depends on (the left-pad incident or the xkcd 'dependency' problem): when its maintainer pulls it, everything breaks.",
+     "sure": "yes",
+     "beats": [
+      [
+       1.5,
+       4.5
+      ],
+      [
+       8.5,
+       8.5
+      ]
+     ],
+     "fun": 4,
+     "extra": "The long collapsed stretch from about 4.5 to 6.5 s could be shortened."
+    },
+    "named1": {
+     "card": 1,
+     "is": "a stacked tower of app blocks with a face, resting on a tiny orange block creature",
+     "happens": "The tiny orange creature under the tower's ledge slips out, the tower's upper apps turn to red X's and it collapses, then the little one climbs back under, the tower is restored and happy again, and a heart with 0 appears beside the little one.",
+     "guess": "A huge software stack depends on one tiny, unthanked library (the left-pad or xkcd 'dependency' problem), and when its maintainer or package is removed everything breaks, yet it gets zero appreciation.",
+     "sure": "yes",
+     "beats": [
+      [
+       1.5,
+       4.5
+      ],
+      [
+       8.5,
+       8.5
+      ]
+     ],
+     "fun": 4,
+     "extra": "The long stretch lying collapsed (4.5 to 6.0 s) and the sparkle outline could be shortened or dropped."
+    }
+   }
+  }
+ },
+ "no-date-userspace": {
+  "v1": {
+   "name": "The otter without a date",
+   "layer": "userspace",
+   "rarity": "error",
+   "version": "v1",
+   "src": "ideas/h18/no-date-userspace.webp",
+   "seconds": 8.0,
+   "rule": "clear",
+   "sees": "yes",
+   "clicks": "alone",
+   "wait": 5.0,
+   "longest": 9.0,
+   "quick": false,
+   "fun": 4.0,
+   "took_for": "Unix epoch: zeroed clock reads 1 January 1970",
+   "grades": {
+    "see0": "yes",
+    "see1": "yes",
+    "loop0": "same",
+    "loop1": "same",
+    "named0": "same",
+    "named1": "same"
+   },
+   "reads": {
+    "see0": {
+     "card": 2,
+     "is": "an otter dressed up in a big afro, orange glasses and purple skirt, holding a \"1 JAN 1970\" calendar",
+     "doing": "Glitching from a plain, sliced-up otter into the retro 1970 outfit, then standing there looking a bit startled."
+    },
+    "see1": {
+     "card": 2,
+     "is": "a disco otter holding a date card, stuck at the Unix epoch",
+     "doing": "showing 1 Jan 1970 in an afro and flares, then glitching into a plain otter with today-ish 2026 date, like a clock syncing"
+    },
+    "loop0": {
+     "card": 2,
+     "is": "otter holding a date sign, turned disco dancer",
+     "happens": "The year digits fall off the otter's 9 JUN 2026 sign, it reads 0, and the otter gets an afro and purple flares, dances with the sign showing 1 JAN 1970, then changes back.",
+     "guess": "The Unix epoch: the system clock counts seconds from 1 January 1970, so a clock reset to zero reports that date.",
+     "sure": "yes",
+     "beats": [
+      [
+       2.0,
+       3.0
+      ]
+     ],
+     "fun": 4,
+     "extra": "Much of the dancing from 3.5 to 6.5 s could be shortened without losing the point."
+    },
+    "loop1": {
+     "card": 2,
+     "is": "an otter holding a tear-off calendar date, turned disco dancer",
+     "happens": "The year falls off the otter's 9 JUN 2026 sign, the sign reads 0, and the otter gets an afro and flares and dances holding 1 JAN 1970 before changing back.",
+     "guess": "The Unix epoch: system time is counted from 1 January 1970, so a clock reset to zero reads as that date.",
+     "sure": "yes",
+     "beats": [
+      [
+       2,
+       3
+      ]
+     ],
+     "fun": 4,
+     "extra": "Much of the dancing from 4.0 to 6.5 s could be trimmed."
+    },
+    "named0": {
+     "card": 2,
+     "is": "an otter holding a tear-off calendar, later in a disco afro and flares",
+     "happens": "The year 2026 falls off the otter's calendar, leaving 0, and the otter turns into a 1970s disco dancer showing 1 JAN 1970 before changing back to 9 JUN 2026.",
+     "guess": "The Unix epoch: a system whose clock is lost or whose timestamp is zero reports the date as 1 January 1970.",
+     "sure": "yes",
+     "beats": [
+      [
+       2.0,
+       3.0
+      ]
+     ],
+     "fun": 4,
+     "extra": "Much of the dancing from about 4.0 to 6.5 s could be cut, since the joke has landed by then."
+    },
+    "named1": {
+     "card": 2,
+     "is": "an otter holding a tear-off calendar, which turns into a 1970s disco dancer",
+     "happens": "The year drops off the otter's calendar, leaving 0, then it sprouts an afro and flared trousers, shows 1 JAN 1970 and dances until it changes back to 9 JUN 2026.",
+     "guess": "The Unix epoch: a system that has lost its clock counts from zero and reads 1 January 1970 until the time is set again, for example by NTP.",
+     "sure": "yes",
+     "beats": [
+      [
+       2.0,
+       3.0
+      ]
+     ],
+     "fun": 4,
+     "extra": "Most of the dancing from 3.5 to 6.5 s could be cut to a second or so."
+    }
+   }
+  }
+ },
+ "broken-pixels-drivers": {
+  "v1": {
+   "name": "The llama in blocks",
+   "layer": "drivers",
+   "rarity": "error",
+   "version": "v1",
+   "src": "ideas/h18/broken-pixels-drivers.webp",
+   "seconds": 8.3,
+   "rule": "mend",
+   "sees": "yes",
+   "clicks": "partly",
+   "wait": 2.0,
+   "longest": 5.0,
+   "quick": true,
+   "fun": 3.0,
+   "took_for": "Scrambled graphics memory layout, or byte-order remapping",
+   "grades": {
+    "see0": "yes",
+    "see1": "yes",
+    "loop0": "other",
+    "loop1": "other",
+    "named0": "near",
+    "named1": "near"
+   },
+   "reads": {
+    "see0": {
+     "card": 1,
+     "is": "a glitchy llama with a saddle blanket, its head and foot swapped into boxes",
+     "doing": "Standing with its head down where a front foot should be and the foot up top, then snapping back to normal with a rainbow pixel patch at its foot."
+    },
+    "see1": {
+     "card": 1,
+     "is": "a llama with a cut-out, movable head",
+     "doing": "its head hops around in rectangular boxes, from its rear to floating above, leaving a blank box on its neck, like a screen-drawing glitch"
+    },
+    "loop0": {
+     "card": 1,
+     "is": "pixel llama with a striped saddle blanket",
+     "happens": "Framed square chunks of the llama trade places, so its head shows up down at its foot and later on its body or rear, while the foot or rear piece sits on top of its neck, before rainbow glitches put it back.",
+     "guess": "Possibly byte-order (endianness) swapping, where a driver has to rearrange pieces of data because the device expects them in a different order, though it could also be some kind of address remapping.",
+     "sure": "no",
+     "beats": [
+      [
+       2.0,
+       2.0
+      ],
+      [
+       5.0,
+       5.0
+      ]
+     ],
+     "fun": 3,
+     "extra": "The second swap could go, since the first already shows parts landing in the wrong places."
+    },
+    "loop1": {
+     "card": 1,
+     "is": "a pixel llama with a striped saddle blanket",
+     "happens": "Boxed pieces of the llama trade places, first its head with a front foot and later its head with its rear end, and it goes back to normal after each swap.",
+     "guess": "Remapping, where a driver reroutes what goes where (such as swapping byte order or reassigning addresses or pins), so the parts are all there but show up in each other's places.",
+     "sure": "no",
+     "beats": [
+      [
+       1.5,
+       1.5
+      ],
+      [
+       5,
+       5
+      ]
+     ],
+     "fun": 3,
+     "extra": "The long holds on each swapped pose could be cut to about a second."
+    },
+    "named0": {
+     "card": 1,
+     "is": "a pixel llama with a striped saddle blanket",
+     "happens": "Square pieces of the picture turn up in the wrong places (the head down at the feet or on the body, a foot or other patch where the head should be), then dissolve in rainbow static and the llama is whole again.",
+     "guess": "A graphics driver getting a framebuffer's tiled memory layout wrong, so blocks of the image are read from or drawn to the wrong places on screen.",
+     "sure": "somewhat",
+     "beats": [
+      [
+       2.0,
+       2.0
+      ],
+      [
+       5.0,
+       5.0
+      ]
+     ],
+     "fun": 3,
+     "extra": "The long holds on the swapped blocks (about 2.0–3.0 s and 5.0–6.5 s) could be shortened, and one of the two swaps would be enough."
+    },
+    "named1": {
+     "card": 1,
+     "is": "a pixel llama with a striped saddle blanket, pieces cut into framed square tiles",
+     "happens": "Square tiles of the llama jump to the wrong places (its head lands by its feet, then on its chest and rump, while a foot or body piece sits where the head was) and then snap back.",
+     "guess": "A GPU's tiled (block-linear) memory layout, where the driver has to arrange an image in blocks and reading them with the wrong layout scrambles the picture.",
+     "sure": "no",
+     "beats": [
+      [
+       1.5,
+       1.5
+      ],
+      [
+       5.0,
+       5.0
+      ]
+     ],
+     "fun": 3,
+     "extra": "The second round of swapping repeats the first, and the long holds on each scrambled pose could be much shorter."
+    }
+   }
+  }
+ },
  "lost-film-userspace": {
   "v1": {
    "name": "The clapperboard and its copy",
@@ -35043,6 +35671,120 @@
      ],
      "fun": 4,
      "extra": "Most of the calm hopping before 2.0 s and the idle stretch after 5.5 s could be shortened."
+    }
+   }
+  }
+ },
+ "opened-parcel-ring-2": {
+  "v1": {
+   "name": "The parcel weasel",
+   "layer": "ring-2",
+   "rarity": "legendary",
+   "version": "v1",
+   "src": "ideas/h16/opened-parcel-ring-2.webp",
+   "seconds": 9.6,
+   "rule": "quick",
+   "sees": "partly",
+   "clicks": "alone",
+   "wait": 4.2,
+   "longest": 8.3,
+   "quick": true,
+   "fun": 4.0,
+   "took_for": "Hidden firmware implant in System Management Mode",
+   "grades": {
+    "see0": "partly",
+    "see1": "yes",
+    "loop0": "same",
+    "loop1": "same",
+    "named0": "same",
+    "named1": "same"
+   },
+   "reads": {
+    "see0": {
+     "card": 1,
+     "is": "a weasel or ferret in a little blue hat",
+     "doing": "diving headfirst into a cardboard box, then standing beside it wearing the hat"
+    },
+    "see1": {
+     "card": 1,
+     "is": "a spy meerkat (or weasel) in hat and shades, with a walkie-talkie, next to a glass box holding a server and a red bug",
+     "doing": "secretly signalling the boxed bug by radio, bits 1 and 0 passing between them, while the box stays stamped \"unopened\""
+    },
+    "loop0": {
+     "card": 1,
+     "is": "a ferret spy in a hat with a sealed parcel",
+     "happens": "The ferret opens the box, dives in to plant a red bug, reseals it so the tag still reads \"unopened ✓\", then an X-ray view shows the bug sitting on a device inside while the ferret holds a walkie-talkie with a small number by it.",
+     "guess": "A hidden implant in System Management Mode or firmware, possibly planted through the supply chain, that runs beneath the operating system while integrity checks still report the machine as untouched.",
+     "sure": "somewhat",
+     "beats": [
+      [
+       1.5,
+       5.5
+      ],
+      [
+       6.5,
+       6.5
+      ]
+     ],
+     "fun": 4,
+     "extra": "The walkie-talkie, the flickering number and the red arc could go, since the bug inside a box marked unopened already makes the point; the long dive into the box could also be shorter."
+    },
+    "loop1": {
+     "card": 1,
+     "is": "a detective meerkat bugging a sealed parcel",
+     "happens": "A meerkat in a hat opens a sealed box, dives in to plant a red bug, reseals it so the tag still reads \"unopened ✓\", then the box turns see-through to show the bug sitting on a device inside and signalling to the meerkat's handset.",
+     "guess": "A firmware implant hidden in System Management Mode (an SMM rootkit, perhaps planted through supply-chain tampering), which controls the machine from below the OS while integrity checks still report it as untouched.",
+     "sure": "somewhat",
+     "beats": [
+      [
+       1.0,
+       5.5
+      ],
+      [
+       6.5,
+       6.5
+      ]
+     ],
+     "fun": 4,
+     "extra": "Much of the upside-down dive (2.5 to 3.5 s) could be shortened, and the changing 1/0 counter on the handset adds little."
+    },
+    "named0": {
+     "card": 1,
+     "is": "a weasel in a hat and sunglasses with a parcel",
+     "happens": "A weasel carrying a red bug opens a sealed box, dives in to leave the bug inside, reseals it so it reads \"unopened ✓\", then uses a handheld remote to see into the box, where the bug sits on a network device and signals out with a counter, before the view fades back to a plain box.",
+     "guess": "A supply-chain interdiction implant: hardware is intercepted in shipping, a hidden firmware backdoor in Ring −2/SMM is planted, and the package is resealed so it looks untampered while the attacker controls it remotely.",
+     "sure": "yes",
+     "beats": [
+      [
+       1.5,
+       5.5
+      ],
+      [
+       6.5,
+       8.0
+      ]
+     ],
+     "fun": 4,
+     "extra": "The second half of the in-box dive (3.0–3.5 s) is nearly static and could be shortened."
+    },
+    "named1": {
+     "card": 1,
+     "is": "a weasel in a blue hat tampering with a sealed cardboard parcel",
+     "happens": "A weasel opens a parcel, dives in to plant a red bug, reseals it so it still reads \"unopened ✓\", then an X-ray view shows the bug sitting on the hardware inside while a signal arcs out to the weasel's handheld radio.",
+     "guess": "A supply-chain implant in firmware running in System Management Mode, hidden below the operating system so that integrity checks still report the machine as untouched while the attacker keeps a covert channel to it.",
+     "sure": "somewhat",
+     "beats": [
+      [
+       0.5,
+       5.5
+      ],
+      [
+       6.5,
+       6.5
+      ]
+     ],
+     "fun": 4,
+     "extra": "The long stretch with the weasel's rear sticking out of the box (2.5–3.5 s) could be shortened, and the small counter on the radio signal adds little."
     }
    }
   }
@@ -36387,6 +37129,426 @@
      ],
      "fun": 3,
      "extra": "The long still march under the key from 2 to 4.5 s could be cut to about a second."
+    }
+   }
+  }
+ },
+ "drone-internet": {
+  "v1": {
+   "name": "The parcel drone",
+   "layer": "internet",
+   "rarity": "common",
+   "version": "v1",
+   "src": "ideas/h22/drone-internet.webp",
+   "seconds": 5.5,
+   "rule": "mend",
+   "sees": "partly",
+   "clicks": "alone",
+   "wait": 5.2,
+   "longest": 8.0,
+   "quick": false,
+   "fun": 3.2,
+   "took_for": "Wi-Fi carrying data from router to laptop",
+   "grades": {
+    "see0": "yes",
+    "see1": "partly",
+    "loop0": "same",
+    "loop1": "same",
+    "named0": "same",
+    "named1": "same"
+   },
+   "reads": {
+    "see0": {
+     "card": 1,
+     "is": "an orange antenna-headed creature, like a Wi-Fi packet courier",
+     "doing": "carrying a parcel through the air from the router to the laptop, with Wi-Fi signals pulsing above its head"
+    },
+    "see1": {
+     "card": 1,
+     "is": "a little orange drone-bug with propellers, like a flying Wi-Fi gremlin",
+     "doing": "hovering between a router and a laptop, drifting left while the laptop goes from green check to lost Wi-Fi"
+    },
+    "loop0": {
+     "card": 1,
+     "is": "orange drone-bug courier with propellers, a router and a laptop",
+     "happens": "The creature lifts a parcel off the router, flies it across with a Wi-Fi symbol above its antenna, drops it into the laptop, which shows a green check, and flies back.",
+     "guess": "Wi-Fi: carrying data packets wirelessly over the last hop from the router to a device, without the cable.",
+     "sure": "yes",
+     "beats": [
+      [
+       2.0,
+       2.0
+      ]
+     ],
+     "fun": 3,
+     "extra": "The return flight after the check mark could be shortened or dropped."
+    },
+    "loop1": {
+     "card": 1,
+     "is": "orange quadcopter crab-bug delivering a parcel",
+     "happens": "The creature lifts a parcel off a router, flies it through the air with a Wi-Fi symbol over its antenna, drops it into a laptop, which shows a green tick, and then flies back.",
+     "guess": "Wi-Fi: the router sends a data packet wirelessly over the last hop to your laptop, which receives it successfully.",
+     "sure": "yes",
+     "beats": [
+      [
+       2.0,
+       2.0
+      ]
+     ],
+     "fun": 4,
+     "extra": "The return flight after the green tick could be shortened without losing the point."
+    },
+    "named0": {
+     "card": 1,
+     "is": "an orange drone critter carrying a cardboard parcel between a router and a laptop",
+     "happens": "The drone lifts a parcel from the router, flies it with a Wi-Fi signal showing to the laptop, drops it onto the screen, and a green check appears before it flies back.",
+     "guess": "A data packet being sent wirelessly from a router over Wi-Fi to a laptop, with confirmation that it was delivered.",
+     "sure": "yes",
+     "beats": [
+      [
+       1.0,
+       4.0
+      ]
+     ],
+     "fun": 3,
+     "extra": "The return flight after the check mark (about 4.5 to 5.5 s) could be shortened."
+    },
+    "named1": {
+     "card": 1,
+     "is": "orange drone creature with propellers carrying a cardboard parcel, beside a router and a laptop",
+     "happens": "The drone lifts a parcel off the router, flies it under a Wi-Fi signal to the laptop, drops it in, and the laptop shows a green check mark while the drone flies back.",
+     "guess": "A data packet being carried wirelessly (over Wi-Fi) from the router to a laptop and delivered successfully.",
+     "sure": "yes",
+     "beats": [
+      [
+       1.0,
+       3.5
+      ]
+     ],
+     "fun": 3,
+     "extra": "The drone's return flight after the check mark, apart from closing the loop."
+    }
+   }
+  }
+ },
+ "satellite-internet": {
+  "v1": {
+   "name": "The satellite",
+   "layer": "internet",
+   "rarity": "uncommon",
+   "version": "v1",
+   "src": "ideas/h22/satellite-internet.webp",
+   "seconds": 6.0,
+   "rule": "clear",
+   "sees": "yes",
+   "clicks": "alone",
+   "wait": 8.0,
+   "longest": 11.0,
+   "quick": false,
+   "fun": 4.0,
+   "took_for": "Satellite link latency",
+   "grades": {
+    "see0": "yes",
+    "see1": "yes",
+    "loop0": "same",
+    "loop1": "same",
+    "named0": "same",
+    "named1": "same"
+   },
+   "reads": {
+    "see0": {
+     "card": 1,
+     "is": "a little satellite with a face, over a tiny Earth with a ping time",
+     "doing": "beaming signals down to dishes on the globe; then it looks sleepy, wings drooping, and the ping goes up from 120 to 140 ms"
+    },
+    "see1": {
+     "card": 1,
+     "is": "a sleepy little satellite above Earth",
+     "doing": "dozing while its signal goes down, then waking with a start as the ping reads about 240 ms"
+    },
+    "loop0": {
+     "card": 1,
+     "is": "a boxy satellite with a face above a tiny Earth with dishes",
+     "happens": "The satellite sends blue waves down to the dishes, dozes off while green waves crawl back up and a millisecond counter climbs to 240 ms, then wakes with a start when the reply arrives.",
+     "guess": "High latency on a satellite link: even at light speed, the long trip to a geostationary satellite and back takes about 240 ms, so there is a noticeable wait for any reply.",
+     "sure": "yes",
+     "beats": [
+      [
+       2.0,
+       4.0
+      ]
+     ],
+     "fun": 4,
+     "extra": "Some of the long doze from 3.5 to 5.0 s could be trimmed, though the wait is part of the joke."
+    },
+    "loop1": {
+     "card": 1,
+     "is": "a sleepy boxy satellite above a tiny Earth",
+     "happens": "The satellite sends blue waves down to dishes on Earth, then dozes while green waves climb slowly back and a millisecond counter rises, waking when they arrive at 240 ms.",
+     "guess": "Latency over a satellite link: the great distance to a geostationary satellite makes a signal's round trip take hundreds of milliseconds, however fast the connection is.",
+     "sure": "yes",
+     "beats": [
+      [
+       0.5,
+       5.5
+      ]
+     ],
+     "fun": 4,
+     "extra": ""
+    },
+    "named0": {
+     "card": 1,
+     "is": "a gold box satellite with blue solar panels above a tiny Earth with dishes",
+     "happens": "The satellite sends blue waves down to Earth, Earth's dishes answer with green waves that climb back very slowly while the satellite dozes off and a millisecond counter rises, until the reply arrives at 240 ms and it wakes with a start.",
+     "guess": "High latency of a satellite link: the signal travels so far that a round trip takes hundreds of milliseconds, even though nothing is broken.",
+     "sure": "yes",
+     "beats": [
+      [
+       0.5,
+       5.5
+      ]
+     ],
+     "fun": 4,
+     "extra": "The tilting of the solar panels and some of the long dozing stretch could be trimmed."
+    },
+    "named1": {
+     "card": 1,
+     "is": "a gold cube satellite with a face and solar panels above a globe with dishes",
+     "happens": "The satellite sends blue waves down to Earth, green reply waves creep slowly back up while the satellite dozes off and a millisecond counter climbs, and it wakes with a start when the reply arrives at 240 ms.",
+     "guess": "High latency of a satellite link: the round trip to orbit and back takes a long time (hundreds of milliseconds), however good the connection is.",
+     "sure": "yes",
+     "beats": [
+      [
+       0.5,
+       5.5
+      ]
+     ],
+     "fun": 4,
+     "extra": "The second and third small ground dishes, and some of the long dozing stretch could be shortened."
+    }
+   }
+  }
+ },
+ "billboard-internet": {
+  "v1": {
+   "name": "The billboard with eyes",
+   "layer": "internet",
+   "rarity": "common",
+   "version": "v1",
+   "src": "ideas/h23/billboard-internet.webp",
+   "seconds": 6.7,
+   "rule": "clear",
+   "sees": "yes",
+   "clicks": "alone",
+   "wait": 3.6,
+   "longest": 6.2,
+   "quick": false,
+   "fun": 3.0,
+   "took_for": "Online ads that track and watch you",
+   "grades": {
+    "see0": "yes",
+    "see1": "yes",
+    "loop0": "same",
+    "loop1": "same",
+    "named0": "same",
+    "named1": "same"
+   },
+   "reads": {
+    "see0": {
+     "card": 2,
+     "is": "a billboard with big cartoon eyes",
+     "doing": "looking around, then the screen goes dark with its lamps lit and says \"rare!\""
+    },
+    "see1": {
+     "card": 2,
+     "is": "a little billboard with two lamps",
+     "doing": "staring with big sleepy eyes, going blank, then flashing the word \"nullion\" like an ad"
+    },
+    "loop0": {
+     "card": 2,
+     "is": "a roadside billboard with eyes and two lamps",
+     "happens": "The billboard's eyes look out, then give way to ads reading \"7 prompts a day!\", \"7 kinds of rare!\" and \"nullion\", with the eyes returning in between.",
+     "guess": "Online advertising with tracking: ad space that watches you and then serves you one ad after another.",
+     "sure": "somewhat",
+     "beats": [
+      [
+       0.0,
+       1.5
+      ],
+      [
+       2.5,
+       4.0
+      ],
+      [
+       5.0,
+       6.0
+      ]
+     ],
+     "fun": 3,
+     "extra": "One of the three eyes-then-ad rounds would be enough to make the point."
+    },
+    "loop1": {
+     "card": 2,
+     "is": "a roadside billboard with big eyes",
+     "happens": "A lit billboard alternates between staring eyes and flipping to slogans (\"7 prompts a day!\", \"7 kinds of rare!\"), then goes dark and shows \"nullion\".",
+     "guess": "Online advertising, where ad banners watch and track you and then swap in one promotion after another.",
+     "sure": "somewhat",
+     "beats": [
+      [
+       0.0,
+       1.5
+      ],
+      [
+       2.0,
+       4.0
+      ]
+     ],
+     "fun": 3,
+     "extra": "The second ad or the closing \"nullion\" screen could be dropped, since one stare followed by an ad already reads as a watching billboard."
+    },
+    "named0": {
+     "card": 2,
+     "is": "billboard with big staring eyes",
+     "happens": "A billboard with eyes blinks into flashy ads reading \"7 prompts a day!\" and \"7 kinds of rare!\", looks around, goes dark and shows the word \"nullion\".",
+     "guess": "Online advertising that watches you: ad tracking that observes the viewer and serves targeted ads.",
+     "sure": "somewhat",
+     "beats": [
+      [
+       0.0,
+       1.5
+      ],
+      [
+       2.0,
+       4.0
+      ]
+     ],
+     "fun": 3,
+     "extra": "The closing dark screen with \"nullion\" (5.5 to 6.0 s), and one of the two ads."
+    },
+    "named1": {
+     "card": 2,
+     "is": "a roadside billboard with big cartoon eyes",
+     "happens": "The billboard's eyes look around, blink over to adverts reading \"7 prompts a day!\" and \"7 kinds of rare!\", then return to watching, go dark and spell out \"nullion\".",
+     "guess": "Online ad tracking: an advert on a web page that watches the visitor, collecting data about them in order to serve ads.",
+     "sure": "somewhat",
+     "beats": [
+      [
+       0,
+       1.5
+      ],
+      [
+       2,
+       4
+      ]
+     ],
+     "fun": 3,
+     "extra": "The second advert repeats the point, and the dark screen with \"nullion\" adds nothing to it."
+    }
+   }
+  }
+ },
+ "lost-time-ring-2": {
+  "v1": {
+   "name": "Urashima tarō",
+   "layer": "ring-2",
+   "rarity": "mythic",
+   "version": "v1",
+   "src": "ideas/h15/lost-time-ring-2.webp",
+   "seconds": 9.8,
+   "rule": "clear",
+   "sees": "yes",
+   "clicks": "alone",
+   "wait": 7.9,
+   "longest": 12.8,
+   "quick": true,
+   "fun": 4.0,
+   "took_for": "Firmware's hidden SMM pause; computer loses time",
+   "grades": {
+    "see0": "yes",
+    "see1": "yes",
+    "loop0": "same",
+    "loop1": "same",
+    "named0": "same",
+    "named1": "same"
+   },
+   "reads": {
+    "see0": {
+     "card": 1,
+     "is": "a little topknotted keeper with a tray, riding a turtle",
+     "doing": "hangs frozen grey under a pause sign while the clock jumps two hours, then lands in colour on the turtle and carries on"
+    },
+    "see1": {
+     "card": 1,
+     "is": "tiny old sage with a long white beard riding a turtle",
+     "doing": "fiddling with an open box or laptop while its beard swings; then it looks younger, grey-haired and startled, and the clock jumps from 19:48 to 13:25"
+    },
+    "loop0": {
+     "card": 1,
+     "is": "Urashima Tarō-style child with a lacquer box, riding a turtle beside a digital clock",
+     "happens": "The child freezes and turns grey under a pause sign while the clock races from 12:00 to 19:48, then resumes, opens the box and turns into a white-bearded elder before everything resets to 12:00.",
+     "guess": "A System Management Interrupt silently suspends the whole operating system while firmware runs in SMM, so it resumes unaware of the gap and only later finds that time has jumped.",
+     "sure": "yes",
+     "beats": [
+      [
+       1.0,
+       4.0
+      ]
+     ],
+     "fun": 4,
+     "extra": "The long hold on the aged figure (about 7.0 to 8.0 s) could be shortened; the ageing restates the lost time as a Urashima Tarō payoff, so the freeze and clock jump already make the point."
+    },
+    "loop1": {
+     "card": 1,
+     "is": "Urashima Taro boy with a lacquer box, riding a turtle beside a digital clock",
+     "happens": "The boy freezes grey in mid-air under a pause symbol while the clock races from 12:00 to 19:48, then he resumes, notices the red clock, opens the box and turns into a white-bearded old man before everything resets to 12:00.",
+     "guess": "A System Management Interrupt: the CPU is silently suspended in SMM while the OS and its programs are frozen and unaware, and they only find out afterwards by checking a clock that shows time has gone missing.",
+     "sure": "yes",
+     "beats": [
+      [
+       1.5,
+       4.0
+      ],
+      [
+       5.0,
+       7.0
+      ]
+     ],
+     "fun": 4,
+     "extra": "The long hold on the old man from 7.0 to 8.0 s could be shortened."
+    },
+    "named0": {
+     "card": 1,
+     "is": "A pixel-art fisher boy holding a lacquered box, standing on a sea turtle, with a digital clock in the corner",
+     "happens": "The boy freezes, turns grey and shows a pause sign while the clock races from 12:00 to 19:48 and the turtle keeps moving, then he resumes, notices the red clock, opens the box and becomes a white-bearded old man before everything resets to 12:00.",
+     "guess": "A System Management Interrupt silently suspends the OS and programs while the firmware runs in SMM, so they resume unaware and only discover from the clock that a chunk of time has vanished (SMM latency, or stolen time).",
+     "sure": "yes",
+     "beats": [
+      [
+       1.5,
+       3.5
+      ],
+      [
+       4.5,
+       7.0
+      ]
+     ],
+     "fun": 4,
+     "extra": "The long hold on the old man from about 7.0 to 8.0 s could be shortened."
+    },
+    "named1": {
+     "card": 1,
+     "is": "a pixel fisher boy with a lacquer box, standing on a sea turtle beside a digital clock",
+     "happens": "The boy turns grey and hangs frozen under a pause sign while the clock races from 12:00 to 19:48, then he resumes, notices the red clock, opens his box and turns into a white-bearded old man in a puff of smoke before everything resets to 12:00.",
+     "guess": "A System Management Interrupt: the CPU silently drops into SMM, freezing the OS and its programs without their knowledge while real time keeps running, and they only discover the missing time afterwards when they check a clock.",
+     "sure": "yes",
+     "beats": [
+      [
+       1.0,
+       4.0
+      ]
+     ],
+     "fun": 4,
+     "extra": "The long hold on the old man from about 7.0 to 8.0 s could be shortened without losing the point."
     }
    }
   }

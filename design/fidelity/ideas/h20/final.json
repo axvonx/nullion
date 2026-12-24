@@ -1,0 +1,47 @@
+[
+ {
+  "id": "tower",
+  "name": "The tower and the tiny block",
+  "tagline": "Everything is fine. Do not look down.",
+  "look": "A tall, contented tower with a big face. Video, chat and mail are stacked on its head and all of them are running. One end of it stands on a stone, the other on a tiny orange block, which holds it up over its head and rocks harder and harder. The tiny block tips over. For a moment the tower hangs there, red crosses come up one after another, and it looks down. Then it all falls over, dust flies, and it lies in a heap with its eyes going round. The tiny block gets up, walks back, heaves the whole lot upright and steps under it. The crosses go, the tower smiles again, and the tiny block gets a heart with a 0.",
+  "why": "A famous comic of 2020 draws everything modern and digital as a tower of blocks that rests on one small project, kept going without thanks by somebody in Nebraska. It is loved because it is true. In 2016 a package of 11 lines, left-pad, was taken away, and software all over the world could not be built until it was put back about two hours later.",
+  "source": "checked: https://xkcd.com/2347/ (xkcd 2347, \"Dependency\", 17 August 2020) and https://www.explainxkcd.com/wiki/index.php/2347:_Dependency (the comic says since 2003, not 2004) | https://xkcd.com/license.html (its drawings may be used for non-commercial purposes only, so nothing of the drawing or its wording is used here) | https://en.wikipedia.org/wiki/Npm_left-pad_incident (22 March 2016, 11 lines, put back after about two hours)",
+  "dup": "The Load-bearing ant next door carries one tower on its back, for left-pad alone. Here the tower is the creature, with the face and the good mood, and what holds it up is a part of it that it never notices. This one falls, and the tiny block has to put it back.",
+  "refs": [
+   {
+    "file": "refs/giant-tower-falling.jpg",
+    "title": "2012-06-23 A human size jenga tower falling.jpg",
+    "author": "Ildar Sagdejev (Specious)",
+    "licence": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:2012-06-23_A_human_size_jenga_tower_falling.jpg"
+   },
+   {
+    "file": "refs/jenga-distorted.jpg",
+    "title": "Jenga distorted.jpg",
+    "author": "Guma89",
+    "licence": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Jenga_distorted.jpg"
+   },
+   {
+    "file": "refs/card-castle.jpg",
+    "title": "Card castle6.JPG",
+    "author": "Merzperson at English Wikipedia",
+    "licence": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Card_castle6.JPG"
+   }
+  ],
+  "took": "From the photograph of the falling tower: it leans over in one piece first and only comes apart on the way down. From the crooked one: blocks shifted sideways that still stand. Three ways of telling it were tried: a tower with a face, a tower without one where only the tiny block looks at you, and a tiny block that walks away. The face won, because the tower can be pleased with itself, and then look down. The wobbling and toppling are yours. Added: the tiny block puts everything back, and gets no thanks for it. The year is left out, because it could not be read at this size.",
+  "layers": [
+   {
+    "layer": "libraries",
+    "form": "The tower and the tiny block",
+    "differs": "One end of the tower stands on a tiny block that wobbles and tips over. Everything on top breaks and falls, until the tiny block gets up and lifts it all back.",
+    "rarity": "legendary",
+    "sketch": "tower-libraries",
+    "means": "A dependency: a piece of code that other code is built on. Programs, shops and video sites are stacked on top of one another, and somewhere near the bottom there is often one small part that a single person looks after, unpaid, in their free time. Hardly anybody above knows it is there. When it goes, everything standing on it stops working, and when it is put back, everything works again.",
+    "reason": "Nearly everybody who writes software knows this picture and winces at it, and here the tower gets what was coming to it."
+   }
+  ],
+  "means": "A dependency: a piece of code that other code is built on. Programs, shops and video sites are stacked on top of one another, and somewhere near the bottom there is often one small part that a single person looks after, unpaid, in their free time. Hardly anybody above knows it is there. When it goes, everything standing on it stops working, and when it is put back, everything works again."
+ }
+]

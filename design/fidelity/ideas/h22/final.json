@@ -1,0 +1,94 @@
+[
+ {
+  "id": "drone",
+  "name": "The parcel drone",
+  "tagline": "No strings attached. No cable either.",
+  "idea": "owner",
+  "look": "A router and a laptop stand apart. The router's yellow cable is far too short and ends on the floor. A round orange drone with big eyes picks a parcel off the router and flies it across, with the wireless sign beating over its antenna. It looks down at the cable, shuts its eyes and is very pleased with itself. The nearer it gets, the more bars light up on the laptop. It sets the parcel on the keyboard, the laptop snaps shut on it, chews, and opens again with a green tick.",
+  "why": "This is what wireless saves you: the same delivery, with nothing in between to plug in. Data really is sent in packets, so a parcel is what travels.",
+  "source": "checked: https://en.wikipedia.org/wiki/Wireless_network (saves bringing cables into a building or between places) | checked: https://en.wikipedia.org/wiki/IEEE_802.11 (Wi-Fi sends data in frames, and the receiver answers each good one with an acknowledgement, which is the tick here) | from memory: Wi-Fi and phone networks use radio waves",
+  "dup": "The letter and the winged messages on this layer also carry something. The drone is the one about how it travels: through the air, over a cable that does not reach. The small white drone in the scenery has no face and only hovers; this one is round and orange, with a parcel and somewhere to be.",
+  "refs": [
+   {
+    "file": "refs/drone-connect.jpg",
+    "title": "Connect Robotics Delivery Drone.jpg",
+    "author": "Eduardofamendes",
+    "licence": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Connect_Robotics_Delivery_Drone.jpg"
+   },
+   {
+    "file": "refs/drone-flirtey.jpg",
+    "title": "Flirtey's Kitty Hawk Moment.jpg",
+    "author": "Tim Cox PhotoGraphics, Inc",
+    "licence": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Flirtey%27s_Kitty_Hawk_Moment.jpg"
+   },
+   {
+    "file": "refs/drone-generic.jpg",
+    "title": "Delivery drone.jpg",
+    "author": "Mollyrose89",
+    "licence": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Delivery_drone.jpg"
+   }
+  ],
+  "took": "From the photographs: arms that spread from a small round body, and a parcel hanging free underneath. Your drone with its parcel is as you described it. Added: a router it comes from, a laptop it goes to, and the cable that is too short, so that it is plain what the drone replaces. Four ways of telling it were tried: a drone that sinks lower the farther it gets from its mast, one that carries the parcel over a cut cable, one that drops the parcel and makes another, and one that flies from a router to a laptop. The third was mostly about lost parcels. The last won, because it is about having no cable and nothing else.",
+  "layers": [
+   {
+    "layer": "internet",
+    "form": "The parcel drone",
+    "differs": "It carries a parcel through the air from a router to a laptop, over a cable that is too short to reach, and is very pleased about it.",
+    "rarity": "common",
+    "sketch": "drone-internet",
+    "means": "Wireless: data that travels through the air as radio waves instead of along a cable. The router sends it out, and the laptop picks it up with its own antenna. That is how Wi-Fi works, and phones do the same with their masts. The parcel is the data, and the drone is the trip through the air.",
+    "reason": "You know at once what it is, and it happens around you all day long."
+   }
+  ],
+  "means": "Wireless: data that travels through the air as radio waves instead of along a cable. The router sends it out, and the laptop picks it up with its own antenna. That is how Wi-Fi works, and phones do the same with their masts. The parcel is the data, and the drone is the trip through the air."
+ },
+ {
+  "id": "satellite",
+  "name": "The satellite",
+  "tagline": "Hello, everybody! ... Hello?",
+  "idea": "owner",
+  "look": "A golden box with a face, two blue wings and a dish for a skirt floats high over a tiny Earth. It calls, and wide blue beams go down to all three dishes at once. They light up, and one of them answers. The answer is a long time on the way. The wings droop and the satellite nods off while the milliseconds count up. When the answer finally touches its dish it jumps awake, wings in the air, and has to start again.",
+  "why": "A quarter of a second sounds quick. A computer can do millions of things in that time, and people on a satellite call notice it too: they keep starting to talk at the same moment.",
+  "source": "checked: https://en.wikipedia.org/wiki/Satellite_Internet_access (about 120 milliseconds from the ground to a geostationary satellite and 120 more back down, nearly a quarter of a second; about 550 milliseconds for a question and its answer through the satellite) | checked: https://en.wikipedia.org/wiki/Geostationary_orbit (35,786 km up; the delay is a problem for conversation) | from memory: people talking over each other on satellite calls",
+  "dup": "The echo hare also waits for something to come back, but holds still and listens. The satellite calls to many at once, and waits so long that it falls asleep. The satellites in the scenery are small, pale and drift past; this one is golden, has a face and stays where it is.",
+  "refs": [
+   {
+    "file": "refs/early-bird.jpg",
+    "title": "INTELSAT I (Early Bird).jpg",
+    "author": "NASA",
+    "licence": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:INTELSAT_I_(Early_Bird).jpg"
+   },
+   {
+    "file": "refs/olympic-birds.jpg",
+    "title": "Olympic Game Communication Satellite Birds - GPN-2003-00018.jpg",
+    "author": "NASA",
+    "licence": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Olympic_Game_Communication_Satellite_Birds_-_GPN-2003-00018.jpg"
+   },
+   {
+    "file": "refs/telstar.jpg",
+    "title": "Telstar satellite, Smithsonian National Air and Space Museum, April 2019.jpg",
+    "author": "Thomson200",
+    "licence": "CC0",
+    "url": "https://commons.wikimedia.org/wiki/File:Telstar_satellite,_Smithsonian_National_Air_and_Space_Museum,_April_2019.jpg"
+   }
+  ],
+  "took": "The early satellites in the pictures are drums and balls covered in solar cells, with the antenna sticking out at one end. From them come the plump body with its antenna at the bottom, and the dark blue cells. The wings are those of later ones, because without them nobody would see a satellite. Your satellite with its beams is as you described it. Added: the small Earth that hears it, and the late answer. Three ways of telling it were tried: a satellite that sings and sways, one that shines a cone of light over the ground, and one that dozes off waiting. The last won: it still sends its beams to everybody, and there is a joke in it.",
+  "layers": [
+   {
+    "layer": "internet",
+    "form": "The satellite",
+    "differs": "It sends its beams down to everybody at once, then falls asleep before the answer has made it back up.",
+    "rarity": "uncommon",
+    "sketch": "satellite-internet",
+    "means": "Internet by satellite. One satellite can send to everybody below it at the same time, with no cable. But the classic ones hang nearly 36,000 kilometres up, so even at the speed of light a signal takes about 120 milliseconds each way. That wait is called latency. Newer satellites fly much lower to make it shorter.",
+    "reason": "The beams say what it does, and the nap says what is annoying about it."
+   }
+  ],
+  "means": "Internet by satellite. One satellite can send to everybody below it at the same time, with no cable. But the classic ones hang nearly 36,000 kilometres up, so even at the speed of light a signal takes about 120 milliseconds each way. That wait is called latency. Newer satellites fly much lower to make it shorter."
+ }
+]

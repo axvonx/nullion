@@ -1,0 +1,49 @@
+[
+ {
+  "id": "turnstile",
+  "name": "The turnstile",
+  "tagline": "Slow one in front? Lend him your number.",
+  "idea": "owner",
+  "look": "A blue turnstile with a lock on top and three steel arms. A tortoise with a 1 on his shell plods in, and halfway through he is stuck between the arms and the lock snaps shut. Two rabbits, each with a 9, wait behind him. The first one lends him its 9. It hops over onto his shell, he lights up gold and shoots up into a rabbit: green, with tall ears, a round white tail and his shell shrunk to a rucksack. He leaps out, the lock springs open, and he stands there wide-eyed for a moment, ears up, before he sprints away. The others go straight through after him. Once he is round the back he is a tortoise again, with his 1, and holds everybody up once more.",
+  "why": "Only one can be inside a lock at a time. When a slow, unimportant task is inside and important ones are waiting, the quickest way to help them is to make the slow one important until it is out. The place where they queue and the number is passed on is really called a turnstile.",
+  "source": "checked: https://github.com/freebsd/freebsd-src/blob/main/sys/kern/subr_turnstile.c (threads queue on a turnstile, a waiting thread can lend its priority to the owner, the first to wait lends its turnstile to the lock so that locks stay small, approach taken from Solaris 7) | checked: https://github.com/apple-oss-distributions/xnu/blob/main/bsd/kern/sys_ulock.c and https://github.com/apple-oss-distributions/libplatform/blob/main/src/os/lock.c (on a Mac, a waiter for the lock that programs use, os_unfair_lock, is put on a turnstile in the kernel, with the lock's owner as the one to be helped) | checked: https://webkit.org/blog/6161/locking-in-webkit/ (WebKit: locks of one byte, waiting threads parked in one shared table; the article says its table cannot do priority inheritance) | checked: https://www.infoq.com/news/2026/09/turnstile-system-design/ (Solaris as the origin; Go and Rust's parking_lot use the same kind of shared table)",
+  "dup": "The tortoise in the Scheduler is the same animal and shares half the idea. There one bird lends him its crown to bring back a key. Here a whole queue is stuck behind him in a gate, and what he is lent turns him into one of them.",
+  "refs": [
+   {
+    "file": "refs/union-sq.jpg",
+    "title": "Union Sq turnstiles vc.jpg",
+    "author": "Carlos Felipe Pardo",
+    "licence": "CC BY 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Union_Sq_turnstiles_vc.jpg"
+   },
+   {
+    "file": "refs/full-height.jpg",
+    "title": "TR-a.JPG",
+    "author": "Wfm",
+    "licence": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:TR-a.JPG"
+   },
+   {
+    "file": "refs/rackham.jpg",
+    "title": "Tortoise and hare rackham.jpg",
+    "author": "Arthur Rackham",
+    "licence": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Tortoise_and_hare_rackham.jpg"
+   }
+  ],
+  "took": "From the New York subway gates: a waist-high cabinet beside a narrow way through. The tall gate with its upright axle was the model for the version with a flat cross of arms. The tortoise and the hare are the pair from the fable, as Rackham drew them. Three ways of telling it were tried: a straight lane that everybody leaves, a flat cross of arms, and slanted arms on a cabinet with a way round behind it. The last won: it is the gate people know, and the same four come round again, so you see the tortoise turn back. Your scene is kept. Added: the numbers, so that you see what he is lent; the lock on top; and the new rabbit keeps the tortoise's green skin and wears his shell as a rucksack, so that you can tell it is still him. He leaps out and stands still for a moment before he runs, so that you see what he has become.",
+  "means": "Priority inheritance, done with a turnstile. A lock lets one task through at a time. The number is how important a task is. While important tasks wait, the one holding the lock runs with the highest number among them, and gets its own back when it lets go. The turnstile is the queue for those who wait. A lock has none of its own, which keeps it tiny: the first to wait lends it one. The idea comes from Solaris. FreeBSD's kernel does the same, and on a Mac the small lock that programs and libraries use has its waiters queue on a turnstile too. Go, Rust's parking_lot and WebKit also keep the queue outside the lock, in one shared table, but that alone does not lend priority.",
+  "reason": "It shows a clever trick from inside almost every program as a scene you understand without knowing the word.",
+  "layers": [
+   {
+    "layer": "libraries",
+    "form": "The turnstile",
+    "differs": "The tortoise gets stuck in the gate with two rabbits behind him. The first lends him its 9, he turns into a green rabbit, leaps out, stands there wide-eyed and sprints off, and the rest go straight through.",
+    "rarity": "epic",
+    "sketch": "turnstile-libraries",
+    "means": "Priority inheritance, done with a turnstile. Only one task can hold a lock. While more important ones wait for it, the slow one inside is lent the highest of their numbers, so that it gets out of the way quickly. Afterwards it has its own number again. Locks in many libraries stay tiny because the queue is kept outside them and only attached when somebody has to wait.",
+    "reason": "It shows a clever trick from inside almost every program as a scene you understand without knowing the word."
+   }
+  ]
+ }
+]

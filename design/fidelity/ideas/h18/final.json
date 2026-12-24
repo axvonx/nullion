@@ -1,0 +1,92 @@
+[
+ {
+  "id": "no-date-otter",
+  "name": "The otter without a date",
+  "tagline": "No date? Then it must be 1970.",
+  "look": "A brown otter wears a sign with its date on its belly, 9 June 2026. The digits come loose and drop off, and all that is left is a 0. It looks down, throws out its arms, and jumps: now it stands there in purple flares, platform shoes, round orange glasses and an enormous head of hair, and the sign says 1 January 1970. It looks itself over, and then it dances. The date comes back, the clothes are gone, and one arm is still up in the air.",
+  "why": "A file without a date is often shown as made on 1 January 1970, because computers count time from there and the missing date is read as nought.",
+  "means": "Computers count time in seconds from midnight at the start of 1 January 1970. A file that has lost its date often holds the number 0 instead, and 0 read as a date is that very midnight. So old-looking files turn up that nobody made in 1970. West of Greenwich they say 31 December 1969, because there it was still the evening before. The otter is the file, and the sign on its belly is its date.",
+  "source": "checked: https://en.wikipedia.org/wiki/Unix_time (time 0 is midnight UTC on 1 January 1970) and, through a search summary, https://community.hpe.com/t5/operating-system-hp-ux/date-stamp-of-dec-31-1969/td-p/3930176 (files dated 31 December 1969 because their time is at or near nought and the clock is west of Greenwich)",
+  "dup": "The yak and the clocks of 2038 are about a count that grows too big. This is about no count at all, and it is the only one that has to change its clothes.",
+  "refs": [
+   {
+    "file": "refs/otter.jpg",
+    "title": "2017-08-11 AT Wien 13 Hietzing, Tiergarten Schönbrunn, Aonyx cinereus (48920365226).jpg",
+    "author": "Paul Korecky",
+    "licence": "CC BY-SA 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:2017-08-11_AT_Wien_13_Hietzing,_Tiergarten_Schönbrunn,_Aonyx_cinereus_(48920365226).jpg"
+   },
+   {
+    "file": "refs/flares.jpg",
+    "title": "Redhead Beach Bell Bottoms.jpg",
+    "author": "Mike Powell",
+    "licence": "CC BY-SA 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Redhead_Beach_Bell_Bottoms.jpg"
+   },
+   {
+    "file": "refs/afro.jpg",
+    "title": "Abbey Lincoln in 1966.jpg",
+    "author": "Jack de Nijs for Anefo",
+    "licence": "CC0",
+    "url": "https://commons.wikimedia.org/wiki/File:Abbey_Lincoln_in_1966.jpg"
+   }
+  ],
+  "took": "The thick tail, small ears and pale throat come from the otter, the flares that open from the knee and the coloured hem from the beach photograph, and the round outline of the hair from the 1966 one. Two ways of telling it were tried: only the date on the sign changes, and the otter has to dress for it as well. The clothes won, because they can be seen from far away, long before the date can be read.",
+  "layers": [
+   {
+    "layer": "userspace",
+    "form": "The otter without a date",
+    "differs": "It is broken in time, not in shape: it jumps to place 0, and there it is 1970. Its jumps are always 1, 2, 4 or 8 steps of the same length, as when one bit of a number flips, and each leaves a rainbow copy behind.",
+    "rarity": "error",
+    "sketch": "no-date-userspace",
+    "means": "Computers count time in seconds from midnight at the start of 1 January 1970. A file that has lost its date often holds the number 0 instead, and 0 read as a date is that very midnight. So old-looking files turn up that nobody made in 1970. West of Greenwich they say 31 December 1969, because there it was still the evening before. The otter is the file, and the sign on its belly is its date.",
+    "reason": "Many people have wondered at a file from 1970, and the hair and the flares say the year before the sign does."
+   }
+  ]
+ },
+ {
+  "id": "llama-in-blocks",
+  "name": "The llama in blocks",
+  "tagline": "All there. Not all in place.",
+  "look": "A cream llama with a striped blanket stands and chews. Then one square of the picture changes places with another: its head is down by its front foot, and the foot is up on top of its neck, wiggling. For a moment all is well again. Then the head sits at its back end, and up on the neck there is a behind with a wagging tail. The head hangs in the air on its own for a blink, and is back. The llama bends down and checks its feet.",
+  "why": "When the memory of a graphics card fails, whole blocks of the picture can turn up in the wrong place.",
+  "means": "A fault in the memory of a graphics card. The picture is kept there in blocks, each under a number. If one of the wires that carry the number fails, a bit of it is wrong, and a block is fetched from the wrong place: whole and unharmed, but not where it belongs. That is why the llama is never hurt, only misplaced. Games that draw their picture from small tiles show it best, and people who repair arcade machines know it well.",
+  "source": "checked through search summaries: https://forums.arcade-museum.com/threads/adventures-in-pcb-repair-repair-logs.323761/ and https://www.bryanmcphail.com/wp/?cat=85&paged=6 (repair logs: a broken address line makes the same picture data get read at several addresses) and https://www.esacademy.com/en/library/technical-articles-and-documents/miscellaneous/software-based-memory-testing.html (address lines are tested one bit at a time, by powers of two)",
+  "dup": "The torn chameleon is cut once across because two pictures are shown at the same time. Here there is one picture, and one square of it is kept in the wrong place.",
+  "refs": [
+   {
+    "file": "refs/llama2.jpg",
+    "title": "Lama 3 Luc Viatour.jpg",
+    "author": "Luc Viatour",
+    "licence": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Lama_3_Luc_Viatour.jpg"
+   },
+   {
+    "file": "refs/llama3.jpg",
+    "title": "Lama glama Laguna Colorada 2.jpg",
+    "author": "kallerna",
+    "licence": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Lama_glama_Laguna_Colorada_2.jpg"
+   },
+   {
+    "file": "refs/video-error.png",
+    "title": "Decodierfehler Videowiedergabe 4K-Video 20230824.png",
+    "author": "PantheraLeo1359531",
+    "licence": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Decodierfehler_Videowiedergabe_4K-Video_20230824.png"
+   }
+  ],
+  "took": "The upright neck, long legs and small raised tail come from the first llama, the red ornament from the young one at the lake. The spoilt video, a different fault, shows how hard the edges of misplaced squares are. Two ways of telling it were tried: every block in the wrong place at once, and only the block with the head. The single block won: the llama stays a llama, and you see at once what is where it should not be.",
+  "layers": [
+   {
+    "layer": "drivers",
+    "form": "The llama in blocks",
+    "differs": "It stands still, and one square of the picture jumps instead: the head changes places with a foot, then with the tail. Its square always moves 1, 2 or 4 blocks along or up and down, as when one bit of a number flips, and each jump leaves a rainbow copy behind.",
+    "rarity": "error",
+    "sketch": "broken-pixels-drivers",
+    "means": "A fault in the memory of a graphics card. The picture is kept there in blocks, each under a number. If one of the wires that carry the number fails, a bit of it is wrong, and a block is fetched from the wrong place: whole and unharmed, but not where it belongs. That is why the llama is never hurt, only misplaced. Games that draw their picture from small tiles show it best, and people who repair arcade machines know it well.",
+    "reason": "A foot where the head should be is funny without a word, and the hard squares say it is the picture that is broken, not the llama."
+   }
+  ]
+ }
+]
