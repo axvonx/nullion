@@ -1,0 +1,85 @@
+[
+ {
+  "id": "500-mile-mail",
+  "name": "The 500-mile letter",
+  "tagline": "It can go anywhere. Up to a point.",
+  "look": "A letter on two legs sets off for a blue mailbox. It runs so fast that it glows, and leaves a line of light on the ground, while a clock over its head fills up. At the stone that says 500 mi the clock turns red and it has to stop, with the box almost in reach. It stretches out an arm, gives up and trudges home. The second time it takes a run and jumps, and stops in the air at the very same spot, legs still going, and drops.",
+  "why": "The head of a statistics department once complained that his mail would not go farther than 500 miles. It sounded impossible, and it was true: the mail program had been given only about three milliseconds to get an answer, and light goes a little over 500 miles in that time.",
+  "source": "checked: https://www.ibiblio.org/harris/500milemail.html (Trey Harris's own account, posted in November 2002: a server update left the time limit at zero, which in practice meant about three milliseconds; three thousandths of a light-second is about 559 miles; the chairman had tried it out and said about 500, perhaps 520)",
+  "dup": "Other critters on this layer carry letters: the two generals send one by wing, the possum hands hers in. Here the letter itself is the creature, and the joke is how far it gets. The mayfly gets shorter at every hop; the letter always stops at the same place.",
+  "refs": [
+   {
+    "file": "refs/mulready-1840.jpg",
+    "title": "Mulready envelope.jpg (a prepaid envelope of 1840)",
+    "author": "William Mulready",
+    "licence": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Mulready_envelope.jpg"
+   },
+   {
+    "file": "refs/pigeon-messengers.png",
+    "title": "Pigeon Messengers (Harper's Engraving).png",
+    "author": "Unknown",
+    "licence": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Pigeon_Messengers_(Harper%27s_Engraving).png"
+   }
+  ],
+  "took": "The cream paper and the red mark are those of a real old envelope; the red seal became its nose. Three ways of telling it were tried: a carrier pigeon with a letter, a letter on a leash, and a letter that runs until its time is up. The pigeon was one bird more among several, and a leash says that somebody holds it back. The running letter won: what stops it is the clock.",
+  "layers": [
+   {
+    "layer": "internet",
+    "form": "The 500-mile letter",
+    "differs": "It runs for the mailbox as fast as light and has to stop at the 500-mile stone, because its time is up. The second time it jumps, and stops in the air at the same spot.",
+    "rarity": "legendary",
+    "sketch": "500-mile-mail-internet",
+    "means": "A time limit set to almost nothing. A computer that sends mail first knocks at the other computer and waits a moment for an answer. In this story the wait had been cut to about three thousandths of a second by mistake. Nothing travels faster than light, and in that time light gets a little over 500 miles. So every letter to somebody near arrived, and every letter to somebody farther away failed.",
+    "reason": "One of the best-loved true stories about computers, and the whole of it fits in one picture: a letter, a clock and a mailbox just too far away."
+   }
+  ],
+  "means": "A time limit set to almost nothing. A computer that sends mail first knocks at the other computer and waits a moment for an answer. In this story the wait had been cut to about three thousandths of a second by mistake. Nothing travels faster than light, and in that time light gets a little over 500 miles. So every letter to somebody near arrived, and every letter to somebody farther away failed."
+ },
+ {
+  "id": "zip-bomb",
+  "name": "The bottomless purse",
+  "tagline": "Only 42 KB. Go on, open it.",
+  "look": "A small pink purse with a brass zip sits there, looking harmless, 42 KB. Something rattles inside. The zip runs open and four little purses jump out, look about, and open too. Now purses pour out of all of them. The first one tries to press its lid shut and cannot, and rides up on the heap while the count over it runs from kilobytes to 4.5 PB. Then everything stops and the heap goes grey, and only the purse still moves its eyes. It takes a breath, swallows the lot, zips itself up and is 42 KB again.",
+  "why": "The file 42.zip really is that small, and really holds that much: zip files inside zip files, five layers deep. The grey is what a program looks like when it has too much to do and stops answering.",
+  "source": "checked: https://en.wikipedia.org/wiki/Zip_bomb (42.zip: 42 kilobytes, five layers of zip files in sets of 16, a 4.3-gigabyte file in each of the lowest, 4.5 petabytes in all; known since at least 2001; meant to stop the program that reads it, often a virus scanner) | from memory: a window that no longer answers is shown pale by some systems",
+  "dup": "The fork rabbit also makes more of itself, but each copy there is a whole new rabbit at work. Here everything was already inside, packed small. The baku swells; the purse stays the size it is and is buried in what comes out.",
+  "refs": [
+   {
+    "file": "refs/matryoshka.jpg",
+    "title": "Many matryoshka dolls.jpg",
+    "author": "LR0725",
+    "licence": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Many_matryoshka_dolls.jpg"
+   },
+   {
+    "file": "refs/pandora-1557.jpg",
+    "title": "Master Z.B.M., Pandora Opening Her Box, 1557, NGA 109835.jpg",
+    "author": "Master Z.B.M.",
+    "licence": "CC0",
+    "url": "https://commons.wikimedia.org/wiki/File:Master_Z.B.M.,_Pandora_Opening_Her_Box,_1557,_NGA_109835.jpg"
+   },
+   {
+    "file": "refs/clown-car.jpg",
+    "title": "Lou Jacobs miniature clown car and gas pump, 1951-1952 (The Ringling, Sarasota)",
+    "author": "Daderot (photograph)",
+    "licence": "CC0",
+    "url": "https://commons.wikimedia.org/wiki/File:Lou_Jacobs_miniature_clown_car_and_gas_pump,_1951-1952,_wood,_metal,_paint_-_Circus_Museum_-_John_and_Mable_Ringling_Museum_of_Art_-_Sarasota,_FL_-_DSC00458.jpg"
+   }
+  ],
+  "took": "It shares the same face at every size with the nesting dolls, the lid that should have stayed shut with Pandora's box, and the joke with the tiny circus car that far too many clowns climb out of. Three ways of telling it were tried: nesting dolls that hop out in a row, a pocket that a paper ribbon runs out of, and a purse full of purses. The purse won: each one that comes out can open as well, so it gets out of hand at once, and a zip is what the file is called after.",
+  "layers": [
+   {
+    "layer": "userspace",
+    "form": "The bottomless purse",
+    "differs": "It opens, and purses full of purses pour out of it until it sits on top of a mountain of them. The computer stops answering and the heap goes grey. Then it swallows everything and is tiny again.",
+    "rarity": "epic",
+    "sketch": "zip-bomb-userspace",
+    "means": "A zip bomb: a very small file made to be enormous once it is unpacked. The most famous one, 42.zip, is 42 kilobytes. Inside are zip files full of zip files, five layers deep, sixteen at a time, and all of it together is 4.5 petabytes, far more than a normal computer can hold. A program that opens everything it finds in there runs out of room or stops answering. Zipped up again, it is 42 kilobytes.",
+    "reason": "A real file with an absurd number to it, and you can watch the number run away."
+   }
+  ],
+  "means": "A zip bomb: a very small file made to be enormous once it is unpacked. The most famous one, 42.zip, is 42 kilobytes. Inside are zip files full of zip files, five layers deep, sixteen at a time, and all of it together is 4.5 petabytes, far more than a normal computer can hold. A program that opens everything it finds in there runs out of room or stops answering. Zipped up again, it is 42 kilobytes."
+ }
+]

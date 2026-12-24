@@ -1,0 +1,101 @@
+[
+ {
+  "id": "walking-hole",
+  "name": "The walking hole",
+  "tagline": "He checked what he was standing on. It said nothing.",
+  "idea": "coordinator",
+  "look": "A flat blue tile with a hole in the middle, two sly eyes on its rim and six little feet. A guard stands on his gold plate, and the number over it is 101. When he looks round, the tile lies flat and shuts its eyes. When he looks away it slides over the plate, under his feet. The number turns to 000, cold light comes up through the hole, and the guard goes blank from the feet up. He looks down, sees nothing there, and the jaws take him. He rides back with only his helmet showing and is tossed onto his plate, which says 101 as it always did.",
+  "why": "In 2015 a researcher showed how to fool the most private code on many PCs. He moved a small window that belongs to another part of the chip on top of that code's memory. The memory was still there, but reading it gave noughts, and the code trusted them.",
+  "source": "checked: https://blackhat.com/docs/us-15/materials/us-15-Domas-The-Memory-Sinkhole-Unleashing-An-x86-Design-Flaw-Allowing-Universal-Privilege-Escalation-wp.pdf (the attack, its name, one page of SMRAM hidden under the local APIC's registers, unnoticed for 20 years) | checked: https://www.theregister.com/security/2015/08/11/intel-left-a-fascinating-security-flaw-in-its-chips-for-16-years-heres-how-to-exploit-it/1308226 (came in with the Pentium Pro in 1995; chips from January 2011 on are not affected)",
+  "dup": "The peeking chest, the dust sheet and the clam keep a secret shut. This is the one who gets past the guard without opening anything.",
+  "refs": [
+   {
+    "file": "refs/antlion-larva.jpg",
+    "title": "Antlion larva 20110508 183604 4984 stack3.jpg",
+    "author": "Gilles San Martin",
+    "licence": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Antlion_larva_20110508_183604_4984_stack3.jpg"
+   },
+   {
+    "file": "refs/antlion-drawing.jpg",
+    "title": "Myrmeleon formicarius larva.jpg",
+    "author": "P. Esben-Petersen",
+    "licence": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Myrmeleon_formicarius_larva.jpg"
+   },
+   {
+    "file": "refs/antlion-pit.jpg",
+    "title": "Funnel trap antilon larva Fangtrichter Ameisenlöwe.jpg",
+    "author": "Mike Duchstein",
+    "licence": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Funnel_trap_antilon_larva_Fangtrichter_Ameisenlöwe.jpg"
+   }
+  ],
+  "took": "From the antlion: the two hooked jaws with teeth along the inside, the brown of its back, and the habit of lying still under the surface until something walks over it. Three ways of telling it were tried: an antlion who carries the window on his back, an antlion below a row of bricks, cut open, and a hole with the antlion's jaws that walks by itself. The walking hole won: the trap itself moves, so you see the trick being played, and it is one body with nothing around it.",
+  "means": "The Memory Sinkhole, 2015. A PC keeps some memory, SMRAM, that only its most private code may use. Another part of the chip, the interrupt controller, shows its own registers through a small window that can be moved about in memory. Slide that window over SMRAM and the private code reads the window instead: mostly noughts. It believes them and can be led out of its safe place. The way in had been there since 1995.",
+  "layers": [
+   {
+    "layer": "smram",
+    "form": "The walking hole",
+    "differs": "It creeps up while the guard looks away, plays dead when he turns round, slides under his feet and turns his 101 into 000. Everything over it goes blank, and he drops into its jaws.",
+    "means": "The Memory Sinkhole, 2015: a movable window from another part of the chip is slid over the secret memory. Whoever reads there now reads noughts, and the private code believed them.",
+    "reason": "A real break-in told in one move: nothing is forced open, the floor is swapped for a hole.",
+    "rarity": "epic",
+    "sketch": "memory-sinkhole-smram"
+   }
+  ]
+ },
+ {
+  "id": "loose-heart",
+  "name": "The ring with a loose heart",
+  "tagline": "Not connected to anything. Don't touch it.",
+  "idea": "coordinator",
+  "look": "A plump blue ring made of cells, with eyes on top, two short legs and a light that runs round and round him. In the middle hangs a yellow cube that touches nothing. A gloved hand looks it over: not connected. It ticks that off and tidies the cube away, and the ring goes dark and sinks into a heap. The hand starts, has no idea why, and hurries the cube back. He rises to meet it, and for a moment lines like iron filings around a magnet show between them.",
+  "why": "In 1996 a chip was not designed but bred: thousands of generations of trial and error taught it to tell a low tone from a high one. Five of the cells it had grown were joined to nothing that led to the answer. Switch any of them off, and it could no longer do it.",
+  "source": "checked: https://www.damninteresting.com/on-the-origin-of-circuits/ (tones of 1 kHz and 10 kHz, 37 cells of 100 in use, many of them in loops, five cut off from the rest and still needed, magnetic fields as the likely reason) | from search results: https://www.eetimes.com/whatever-happened-to-evolvable-hardware/ (parts that looked idle changed how it worked when removed)",
+  "dup": "The peacock, the owl and the striders show how logic is meant to work. This one works, and nobody planned it.",
+  "refs": [
+   {
+    "file": "refs/levitation-poster.jpg",
+    "title": "Kellar levitation poster.jpg",
+    "author": "Strobridge Lithographing Co.",
+    "licence": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Kellar_levitation_poster.jpg"
+   },
+   {
+    "file": "refs/iron-filings-1913.png",
+    "title": "Magnet0873.png",
+    "author": "Newton Henry Black",
+    "licence": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Magnet0873.png"
+   },
+   {
+    "file": "refs/iron-filings-photo.jpg",
+    "title": "Bar-magnets-attracting-iron-filings max.jpg",
+    "author": "MikeRun, Vera Wurmsdobler",
+    "licence": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Bar-magnets-attracting-iron-filings_max.jpg"
+   },
+   {
+    "file": "refs/fpga-die.jpg",
+    "title": "Xilinx Spartan FPGA die shot.jpg",
+    "author": "BGcrain03",
+    "licence": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Xilinx_Spartan_FPGA_die_shot.jpg"
+   }
+  ],
+  "took": "From the magician's poster: a body that floats is believed when there is clear air on every side of it. From the iron filings: short strokes that all turn to follow a force nobody can see. From the chip: rows of cells that are all alike. Three ways of telling it were tried: a fish whose lamp has no stalk, a dog whose tail tip is loose, and a ring with its heart in the middle. The ring won, because the gap goes all the way round and so looks meant, and because the real circuit was mostly loops. An earlier version had him answer two notes; it went, to leave room for the hand's mistake.",
+  "means": "The evolved circuit, 1996. Adrian Thompson let a chip improve by chance and selection until it could tell two tones apart. What came out used 37 of its 100 cells, and five of those had no path to the output, yet it failed without them. The likely reason is a faint influence between neighbouring cells, something a human designer takes care to avoid. The ring has one such cell where the chip had five.",
+  "layers": [
+   {
+    "layer": "rtl",
+    "form": "The ring with a loose heart",
+    "differs": "A hand finds that the cube in his middle is not connected to anything and takes it away with a tick. He collapses all the same, and the puzzled hand rushes it back.",
+    "means": "The evolved circuit, 1996: a chip bred by trial and error to tell two tones apart. Five of its cells were connected to nothing that mattered, and it stopped working when they were switched off.",
+    "reason": "One of the best true stories about hardware, told as one joke: the part marked as not connected is the part he cannot do without.",
+    "rarity": "legendary",
+    "sketch": "evolved-circuit-rtl"
+   }
+  ]
+ }
+]

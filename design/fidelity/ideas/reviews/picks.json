@@ -65,6 +65,18 @@
   "note": "Yeah, I think it's inherently vague as an analogy",
   "sketch": "mayfly-internet"
  },
+ "kitsune@browser": {
+  "pick": "keep",
+  "version": "v1",
+  "note": "",
+  "sketch": "kitsune-browser"
+ },
+ "torn-chameleon@browser": {
+  "pick": "keep",
+  "version": "v1",
+  "note": "",
+  "sketch": "torn-chameleon-browser"
+ },
  "fetch-dog@browser+2": {
   "pick": "keep",
   "version": "v1",
@@ -293,30 +305,6 @@
   "note": "I don't really get this as a means for the analogy",
   "sketch": "stencil-walker-jit"
  },
- "hoop-snake@runtime": {
-  "pick": "keep",
-  "version": "grand",
-  "note": "",
-  "sketch": "hoop-snake-runtime"
- },
- "fern@runtime+2": {
-  "pick": "keep",
-  "version": "grand",
-  "note": "",
-  "sketch": "fern-runtime"
- },
- "leshy@runtime": {
-  "pick": "keep",
-  "version": "grand",
-  "note": "",
-  "sketch": "leshy-runtime"
- },
- "heisenbug@runtime": {
-  "pick": "keep",
-  "version": "v1",
-  "note": "",
-  "sketch": "heisenbug-runtime"
- },
  "pack-rat@runtime+2": {
   "pick": "keep",
   "version": "quick",
@@ -365,17 +353,47 @@
   "note": "",
   "sketch": "pointer-dog-runtime"
  },
+ "hoop-snake@runtime": {
+  "pick": "keep",
+  "version": "grand",
+  "note": "",
+  "sketch": "hoop-snake-runtime"
+ },
  "self-ladder@runtime": {
   "pick": "keep",
   "version": "v1",
   "note": "",
   "sketch": "self-ladder-runtime"
  },
+ "fern@runtime+2": {
+  "pick": "keep",
+  "version": "grand",
+  "note": "",
+  "sketch": "fern-runtime"
+ },
+ "leshy@runtime": {
+  "pick": "keep",
+  "version": "grand",
+  "note": "",
+  "sketch": "leshy-runtime"
+ },
+ "heisenbug@runtime": {
+  "pick": "keep",
+  "version": "v1",
+  "note": "",
+  "sketch": "heisenbug-runtime"
+ },
  "lazy-parcel@runtime": {
   "pick": "drop",
   "version": "sign",
   "note": "Looks like an amazon package or something. Unclear.",
   "sketch": "lazy-parcel-runtime"
+ },
+ "mojibake-fish@libraries": {
+  "pick": "keep",
+  "version": "v1",
+  "note": "",
+  "sketch": "mojibake-fish-libraries"
  },
  "runaway-quill@libraries": {
   "pick": "keep",
@@ -497,6 +515,12 @@
   "note": "",
   "sketch": "section-needle-linker"
  },
+ "domovoi@userspace": {
+  "pick": "keep",
+  "version": "v1",
+  "note": "",
+  "sketch": "domovoi-userspace"
+ },
  "hermit@userspace+2": {
   "pick": "keep",
   "version": "quick",
@@ -550,6 +574,12 @@
   "version": "rev",
   "note": "rather visually complex and busy, there is a long sequence to watch and payoff, same critique as the door from earlier",
   "sketch": "core-cast-userspace"
+ },
+ "endless-yak@kernel": {
+  "pick": "keep",
+  "version": "v1",
+  "note": "",
+  "sketch": "yak-kernel"
  },
  "raccoon@kernel+2": {
   "pick": "keep",
@@ -605,6 +635,12 @@
   "note": "",
   "sketch": "two-part-porter-kernel"
  },
+ "cerberus@kernel-entry": {
+  "pick": "keep",
+  "version": "v1",
+  "note": "",
+  "sketch": "cerberus-kernel-entry"
+ },
  "slip-mouth@kernel-entry": {
   "pick": "keep",
   "version": "rev",
@@ -647,6 +683,18 @@
   "note": "",
   "sketch": "signal-jack-kernel-entry"
  },
+ "bottomless-bin@kernel-vfs": {
+  "pick": "keep",
+  "version": "quick",
+  "note": "",
+  "sketch": "bottomless-bin-kernel-vfs"
+ },
+ "two-name-page@kernel-vfs": {
+  "pick": "keep",
+  "version": "v1",
+  "note": "",
+  "sketch": "two-name-page-kernel-vfs"
+ },
  "dangling-shadow@userspace": {
   "pick": "keep",
   "version": "fix",
@@ -671,53 +719,11 @@
   "note": "",
   "sketch": "lost-found-sack-kernel-vfs"
  },
- "bottomless-bin@kernel-vfs": {
-  "pick": "keep",
-  "version": "quick",
-  "note": "",
-  "sketch": "bottomless-bin-kernel-vfs"
- },
- "two-name-page@kernel-vfs": {
-  "pick": "keep",
-  "version": "v1",
-  "note": "",
-  "sketch": "two-name-page-kernel-vfs"
- },
  "cloakroom-crow@kernel-vfs": {
   "pick": "drop",
   "version": "v1",
   "note": "This is rather complicated of a sequence for communicating the fd table, drop",
   "sketch": "cloakroom-crow-kernel-vfs"
- },
- "two-armed-juggler@kernel-mm": {
-  "pick": "keep",
-  "version": "fix",
-  "note": "",
-  "sketch": "two-armed-juggler-kernel-mm"
- },
- "mm-wire@kernel-mm": {
-  "pick": "keep",
-  "version": "grand",
-  "note": "",
-  "sketch": "mm-wire-kernel-mm"
- },
- "cow@kernel-mm+2": {
-  "pick": "keep",
-  "version": "grand",
-  "note": "",
-  "sketch": "cow-kernel-mm"
- },
- "hahakigami@kernel-mm": {
-  "pick": "keep",
-  "version": "v1",
-  "note": "",
-  "sketch": "hahakigami-kernel-mm"
- },
- "dead-beef@kernel-mm": {
-  "pick": "keep",
-  "version": "v1",
-  "note": "",
-  "sketch": "dead-beef-kernel-mm"
  },
  "mm-squeeze@kernel-mm": {
   "pick": "keep",
@@ -755,6 +761,36 @@
   "note": "",
   "sketch": "runaway-quill-mm-kernel-mm"
  },
+ "two-armed-juggler@kernel-mm": {
+  "pick": "keep",
+  "version": "fix",
+  "note": "",
+  "sketch": "two-armed-juggler-kernel-mm"
+ },
+ "mm-wire@kernel-mm": {
+  "pick": "keep",
+  "version": "grand",
+  "note": "",
+  "sketch": "mm-wire-kernel-mm"
+ },
+ "cow@kernel-mm+2": {
+  "pick": "keep",
+  "version": "grand",
+  "note": "",
+  "sketch": "cow-kernel-mm"
+ },
+ "hahakigami@kernel-mm": {
+  "pick": "keep",
+  "version": "v1",
+  "note": "",
+  "sketch": "hahakigami-kernel-mm"
+ },
+ "dead-beef@kernel-mm": {
+  "pick": "keep",
+  "version": "v1",
+  "note": "",
+  "sketch": "dead-beef-kernel-mm"
+ },
  "blk-retry@kernel-block": {
   "pick": "keep",
   "version": "rev",
@@ -779,17 +815,17 @@
   "note": "",
   "sketch": "blk-parity-kernel-block"
  },
+ "fate@kernel-sched": {
+  "pick": "keep",
+  "version": "v1",
+  "note": "",
+  "sketch": "fate-kernel-sched"
+ },
  "dormouse@kernel-sched+2": {
   "pick": "keep",
   "version": "fix",
   "note": "",
   "sketch": "dormouse-kernel-sched"
- },
- "sheep@kernel-sched+2": {
-  "pick": "keep",
-  "version": "fix",
-  "note": "",
-  "sketch": "sheep-kernel-sched"
  },
  "sch-sofa@kernel-sched": {
   "pick": "keep",
@@ -814,6 +850,12 @@
   "version": "v1",
   "note": "",
   "sketch": "fair-jug-kernel-sched"
+ },
+ "sheep@kernel-sched+2": {
+  "pick": "keep",
+  "version": "fix",
+  "note": "",
+  "sketch": "sheep-kernel-sched"
  },
  "sch-tongs@kernel-sched": {
   "pick": "keep",
@@ -851,24 +893,6 @@
   "note": "",
   "sketch": "arch-tumble-kernel-arch"
  },
- "stuck-bell@drivers": {
-  "pick": "keep",
-  "version": "grand",
-  "note": "",
-  "sketch": "stuck-bell-drivers"
- },
- "relay-moth@drivers": {
-  "pick": "keep",
-  "version": "grand",
-  "note": "",
-  "sketch": "relay-moth-drivers"
- },
- "gremlin@drivers": {
-  "pick": "keep",
-  "version": "v1",
-  "note": "",
-  "sketch": "gremlin-drivers"
- },
  "gecko@drivers+2": {
   "pick": "keep",
   "version": "rev",
@@ -898,6 +922,24 @@
   "version": "sign",
   "note": "",
   "sketch": "backstep-tower-drivers"
+ },
+ "stuck-bell@drivers": {
+  "pick": "keep",
+  "version": "grand",
+  "note": "",
+  "sketch": "stuck-bell-drivers"
+ },
+ "relay-moth@drivers": {
+  "pick": "keep",
+  "version": "grand",
+  "note": "",
+  "sketch": "relay-moth-drivers"
+ },
+ "gremlin@drivers": {
+  "pick": "keep",
+  "version": "v1",
+  "note": "",
+  "sketch": "gremlin-drivers"
  },
  "replay-reel@bus-fabric": {
   "pick": "keep",
@@ -935,6 +977,36 @@
   "note": "",
   "sketch": "all-ones-bus-fabric"
  },
+ "beep-wren@firmware": {
+  "pick": "keep",
+  "version": "quick",
+  "note": "This can replace POST beeper on days when it shows up",
+  "sketch": "beep-wren-firmware"
+ },
+ "coin-snail@firmware": {
+  "pick": "keep",
+  "version": "quick",
+  "note": "",
+  "sketch": "coin-snail-firmware"
+ },
+ "f2-key@firmware": {
+  "pick": "keep",
+  "version": "quick",
+  "note": "",
+  "sketch": "f2-key-firmware"
+ },
+ "boot@firmware": {
+  "pick": "keep",
+  "version": "v2",
+  "note": "",
+  "sketch": "boot"
+ },
+ "watch-pup@firmware": {
+  "pick": "keep",
+  "version": "rev",
+  "note": "",
+  "sketch": "watch-pup-firmware"
+ },
  "tortoise@firmware": {
   "pick": "keep",
   "version": "grand",
@@ -965,35 +1037,11 @@
   "note": "",
   "sketch": "half-flashed-dodo-firmware"
  },
- "beep-wren@firmware": {
+ "baku@vmm": {
   "pick": "keep",
-  "version": "quick",
-  "note": "This can replace POST beeper on days when it shows up",
-  "sketch": "beep-wren-firmware"
- },
- "coin-snail@firmware": {
-  "pick": "keep",
-  "version": "quick",
+  "version": "v1",
   "note": "",
-  "sketch": "coin-snail-firmware"
- },
- "f2-key@firmware": {
-  "pick": "keep",
-  "version": "quick",
-  "note": "",
-  "sketch": "f2-key-firmware"
- },
- "boot@firmware": {
-  "pick": "keep",
-  "version": "v2",
-  "note": "",
-  "sketch": "boot"
- },
- "watch-pup@firmware": {
-  "pick": "keep",
-  "version": "rev",
-  "note": "",
-  "sketch": "watch-pup-firmware"
+  "sketch": "baku-vmm"
  },
  "noisy-flat@ring-1": {
   "pick": "keep",
@@ -1025,6 +1073,12 @@
   "note": "",
   "sketch": "woodlouse-ring-1"
  },
+ "rowhammer@ept": {
+  "pick": "keep",
+  "version": "v1",
+  "note": "",
+  "sketch": "rowhammer-ept"
+ },
  "b6-ept-chalk@ept": {
   "pick": "keep",
   "version": "quick",
@@ -1055,12 +1109,6 @@
   "note": "",
   "sketch": "b6-ept-screen-ept"
  },
- "goat@ring-2+2": {
-  "pick": "keep",
-  "version": "fix",
-  "note": "",
-  "sketch": "goat-ring-2"
- },
  "meerkats@ring-2+2": {
   "pick": "keep",
   "version": "rev",
@@ -1079,6 +1127,12 @@
   "note": "",
   "sketch": "held-moth-ring-2"
  },
+ "goat@ring-2+2": {
+  "pick": "keep",
+  "version": "fix",
+  "note": "",
+  "sketch": "goat-ring-2"
+ },
  "place-keeper@ring-2": {
   "pick": "keep",
   "version": "quick",
@@ -1096,6 +1150,12 @@
   "version": "quick",
   "note": "",
   "sketch": "elephant-ring-2"
+ },
+ "space-goose@smram": {
+  "pick": "keep",
+  "version": "v1",
+  "note": "",
+  "sketch": "space-goose-smram"
  },
  "peek-chest@smram": {
   "pick": "keep",
@@ -1120,12 +1180,6 @@
   "version": "v2",
   "note": "",
   "sketch": "tortoise-smram"
- },
- "hound@ring-3+2": {
-  "pick": "keep",
-  "version": "fix",
-  "note": "",
-  "sketch": "hound-ring-3"
  },
  "other-window@ring-3": {
   "pick": "keep",
@@ -1156,6 +1210,12 @@
   "version": "v1",
   "note": "",
   "sketch": "half-hour-computer-ring-3"
+ },
+ "hound@ring-3+2": {
+  "pick": "keep",
+  "version": "fix",
+  "note": "",
+  "sketch": "hound-ring-3"
  },
  "dormouse@me-minix-user+2": {
   "pick": "keep",
@@ -1204,6 +1264,12 @@
   "version": "sign",
   "note": "",
   "sketch": "bolt-press-me-minix-kern"
+ },
+ "nan-moth@microcode": {
+  "pick": "keep",
+  "version": "v1",
+  "note": "",
+  "sketch": "nan-moth-microcode"
  },
  "three-dial-porter@microcode": {
   "pick": "keep",
@@ -1337,12 +1403,6 @@
   "note": "",
   "sketch": "unknown-stain-rtl"
  },
- "cm-darkblock@cmos": {
-  "pick": "keep",
-  "version": "fix",
-  "note": "",
-  "sketch": "cm-darkblock-cmos"
- },
  "cm-leak@cmos": {
   "pick": "keep",
   "version": "quick",
@@ -1366,6 +1426,12 @@
   "version": "quick",
   "note": "",
   "sketch": "hamster-cmos"
+ },
+ "cm-darkblock@cmos": {
+  "pick": "keep",
+  "version": "fix",
+  "note": "",
+  "sketch": "cm-darkblock-cmos"
  },
  "fin-swimmer@cmos": {
   "pick": "keep",
@@ -1391,17 +1457,17 @@
   "note": "",
   "sketch": "iron-snail-cmos"
  },
- "bunny-suit@litho": {
-  "pick": "keep",
-  "version": "fix",
-  "note": "",
-  "sketch": "bunny-suit-litho"
- },
  "mushroom@litho+2": {
   "pick": "keep",
   "version": "v2",
   "note": "",
   "sketch": "mushroom-litho"
+ },
+ "bunny-suit@litho": {
+  "pick": "keep",
+  "version": "fix",
+  "note": "",
+  "sketch": "bunny-suit-litho"
  },
  "wafer-roller@litho": {
   "pick": "keep",
@@ -1432,6 +1498,12 @@
   "version": "rev",
   "note": "",
   "sketch": "li-droplet-litho"
+ },
+ "wisp@bandgap": {
+  "pick": "keep",
+  "version": "v1",
+  "note": "",
+  "sketch": "wisp-bandgap"
  },
  "bg-wide@bandgap": {
   "pick": "keep",

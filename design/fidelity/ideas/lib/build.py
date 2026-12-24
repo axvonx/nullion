@@ -40,7 +40,9 @@ def sc(t): # sentence case: the owner's rule for all page text
     return re.sub(r'(?<=[ -])([A-Z][a-z][\w\'’]*)', lambda m: m[1] if m[1] in PROPER else m[1].lower(), t)
 RAR = ['common', 'uncommon', 'rare', 'epic', 'legendary', 'mythic', 'error']
 HEAD = {}
-for d in sorted(R.glob('[abcegh][0-9]*/'), key=lambda p: (p.name[0], int(p.name[1:]))):
+HOLD = sys.argv[sys.argv.index('--hold') + 1].split(',') if '--hold' in sys.argv else [] # sets still being drawn, left off the page
+if HOLD: print('left off the page for now:', ', '.join(HOLD))
+for d in sorted([p for p in R.glob('[abcegh][0-9]*/') if p.name not in HOLD], key=lambda p: (p.name[0], int(p.name[1:]))):
     f = d / 'final.json'
     if not f.exists():
         if d.name[0] not in 'egh': bad.append(f'{d.name}: no final.json') # an e set may hold redraws only

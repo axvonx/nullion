@@ -1,0 +1,101 @@
+[
+ {
+  "id": "runs-on-anything",
+  "name": "The imp that runs on anything",
+  "tagline": "If it has a screen, he will move in.",
+  "idea": "coordinator",
+  "look": "A green imp with cream horns lives in a pocket calculator: his grin is on its screen, and it has his horns, arms and legs. Beside it lies a pregnancy test, a long white stick with a pink cap and two pink lines in its window, and a question mark hangs over it. He climbs out of the glass, leaps across and dives in head first. The calculator goes grey, the stick stands up on four green legs with horns, and the two pink lines are now his slanted eyes. Next comes a tractor. Then he jumps back out of the tractor twice, and all three dance together in his green light.",
+  "why": "People have been putting Doom on things that were never meant to play games for almost thirty years. It started as a joke and is still the first thing many try when they get into a new device.",
+  "source": "checked: https://en.wikipedia.org/wiki/List_of_Doom_ports (source code released on 23 December 1997; robot lawnmower, thermostat, calculators) | checked: https://en.wikipedia.org/wiki/It_runs_Doom (the joke itself; calculators from 2011; the pregnancy test of 2020, whose processor and screen were replaced; the John Deere tractor console of 2022) | checked in search results only: https://www.theregister.com/2022/08/16/john_deere_doom (the tractor, shown at DEF CON) | from memory: the game's year, 1993",
+  "dup": "The daemons of OS userspace are red and purple and walk on the street. He is green, is mostly seen as a face on a screen, and gives whatever he is in his horns and legs. The hermit crab carries its window about; he leaves each machine behind and wakes the next. Not the imp of the game: his looks come from a church carving.",
+  "refs": [
+   {
+    "file": "refs/lincoln-imp.jpg",
+    "title": "Lincoln imp.jpg (stone imp in Lincoln Cathedral)",
+    "author": "Hongking (photograph)",
+    "licence": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Lincoln_imp.jpg"
+   },
+   {
+    "file": "refs/calculator.jpg",
+    "title": "TI-81 Calculator on Graph Screen.jpg",
+    "author": "Calcvids",
+    "licence": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:TI-81_Calculator_on_Graph_Screen.jpg"
+   },
+   {
+    "file": "refs/pregnancy-test.jpg",
+    "title": "Clearblue Advanced Digital Pregnancy Test with Weeks Estimator.jpg",
+    "author": "SPD Swiss Precision Diagnostics GmbH",
+    "licence": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Clearblue_Advanced_Digital_Pregnancy_Test_with_Weeks_Estimator.jpg"
+   },
+   {
+    "file": "refs/tractor.jpg",
+    "title": "Painted tractor at Colgate West Sussex England 02.JPG",
+    "author": "Acabashi",
+    "licence": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Painted_tractor_at_Colgate_West_Sussex_England_02.JPG"
+   }
+  ],
+  "took": "From the stone imp of Lincoln: the wide ears, the toothy grin and the short round body. From the calculator: the big pale green screen above rows of keys. From the pregnancy test: the long flat white stick lying on its side, the coloured cap and the window; the two pink lines come from the simpler kind of test, because everybody knows them. From the tractor: the big and the small wheel and the long bonnet. Two ways of telling it were tried: one body that spins into a different machine each time, and one imp who jumps between machines that stand there dead. The jumping won, because you see that the machines are ordinary things until he gets in.",
+  "means": "Doom, a game from 1993. Its source code was given away in 1997, and since then people have made it run on almost anything with a screen: calculators, a tractor's display, the case of a pregnancy test. The question mark is the old joke, can it run Doom? The tick is always the answer. At the end he is in all three at once, because software can be copied and every machine gets its own.",
+  "layers": [
+   {
+    "layer": "application",
+    "form": "The imp that runs on anything",
+    "differs": "He jumps from a calculator into a pregnancy test and on into a tractor. Each one is dead and grey until he is in it, then it has his face, horns and legs. At the end he is in all three.",
+    "rarity": "legendary",
+    "sketch": "runs-on-anything-application",
+    "means": "Doom, a game from 1993. Its source code was given away in 1997, and since then people have made it run on almost anything with a screen: calculators, a tractor's display, the case of a pregnancy test. The question mark is the old joke, can it run Doom? The tick is always the answer. At the end he is in all three at once, because software can be copied and every machine gets its own.",
+    "reason": "The best known running joke in programming, told so that you get it even if you never played the game: anything with a screen will do."
+   }
+  ]
+ },
+ {
+  "id": "trusting-trust",
+  "name": "The doll that trusts itself",
+  "tagline": "Rub it out. It comes back.",
+  "idea": "coordinator",
+  "look": "A nesting doll in a teal scarf, with cc on her chest and a little red door on her belly. Her middle glows red, she tips open, and out hops a new doll exactly like her but clean. A long red arm reaches out of the old doll and hangs a red door on the new one too, and the old doll looks the other way. An eraser rubs the new door out, a tick says all is well, and the old doll fades away. Then the clean one glows red round the middle, and the door pops out of her belly again, from inside, all by itself. The tick turns to a cross. She looks down at it, then grins, hops into the old one's place and is about to make the next.",
+  "why": "In a lecture printed in 1984 Ken Thompson, one of the makers of Unix, showed how a compiler could do this. His point was that reading the source, however carefully, does not tell you whether to trust a program.",
+  "source": "checked, read in full text: https://www.cs.cmu.edu/~rdriley/487/papers/Thompson_1984_ReflectionsonTrustingTrust.pdf (Reflections on Trusting Trust, August 1984: a compiler that leaves no trace in the source; no amount of checking the source protects you) | checked: https://en.wikipedia.org/wiki/Backdoor_(computing) (the login back door, a compiler that notices when it is building itself, and a real virus of 2009 that spread through a compiler) | Thompson's was a C compiler; the place, Bytecode, was chosen because that is what many compilers put out today",
+  "dup": "No other critter makes a copy of itself. The hermit crabs carry one thing inside another; here what is inside is the culprit.",
+  "refs": [
+   {
+    "file": "refs/doll-stacked.jpg",
+    "title": "Stacked-matryoshka-doll.jpg",
+    "author": "Mullaghasturrakeen",
+    "licence": "CC BY 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Stacked-matryoshka-doll.jpg"
+   },
+   {
+    "file": "refs/dolls-set.jpg",
+    "title": "Russian-Matroshka no bg.jpg",
+    "author": "Fanghong (photograph), derivative work by another Commons user",
+    "licence": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Russian-Matroshka_no_bg.jpg"
+   },
+   {
+    "file": "refs/dolls-hungary.jpg",
+    "title": "Matryoshka from Hungary.jpg",
+    "author": "Wilfredo Rodríguez (Wilfredor)",
+    "licence": "CC0",
+    "url": "https://commons.wikimedia.org/wiki/File:Matryoshka_from_Hungary.jpg"
+   }
+  ],
+  "took": "From the dolls: the head and shoulders in one curve, the scarf round a small face with pink cheeks, the pale apron, and the open lower half with the next doll looking over the rim. Two ways of telling it were tried: a doll who reaches out through the door on her belly, and one who opens and does it from inside. Opening won, because what makes the doors sits inside her, and that is also where the door comes back from after you have rubbed it out.",
+  "means": "A back door that hides in a compiler, the program that turns source code into something that runs. cc is the name of the C compiler. Every compiler is built by the one before it, so a dirty one slips its back door into the next, and the source shows nothing. That is why cleaning does not help: you take the door out, build again, and it is back.",
+  "layers": [
+   {
+    "layer": "bytecode",
+    "form": "The doll that trusts itself",
+    "differs": "She makes a clean copy of herself, and a red arm from inside her hangs a back door on it. You rub the door out and get your tick, and then the door pops out again by itself.",
+    "rarity": "legendary",
+    "sketch": "trusting-trust-bytecode",
+    "means": "A back door that hides in a compiler, the program that turns source code into something that runs. cc is the name of the C compiler. Every compiler is built by the one before it, so a dirty one slips its back door into the next, and the source shows nothing. That is why cleaning does not help: you take the door out, build again, and it is back.",
+    "reason": "One of the most retold lectures in computing, and a nesting doll already says a thing that comes out of a copy of itself."
+   }
+  ]
+ }
+]

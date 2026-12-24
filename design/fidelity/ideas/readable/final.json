@@ -34631,6 +34631,422 @@
    }
   }
  },
+ "500-mile-mail-internet": {
+  "v1": {
+   "name": "The 500-mile letter",
+   "layer": "internet",
+   "rarity": "legendary",
+   "version": "v1",
+   "src": "ideas/h10/500-mile-mail-internet.webp",
+   "seconds": 9.0,
+   "rule": "clear",
+   "sees": "yes",
+   "clicks": "alone",
+   "wait": 3.8,
+   "longest": 6.5,
+   "quick": true,
+   "fun": 3.0,
+   "took_for": "The 500-mile email story",
+   "grades": {
+    "see0": "yes",
+    "see1": "yes",
+    "loop0": "same",
+    "loop1": "same",
+    "named0": "same",
+    "named1": "same"
+   },
+   "reads": {
+    "see0": {
+     "card": 2,
+     "is": "A little envelope guy with a red nose, an email (looks like the 500-mile email story)",
+     "doing": "Walking off from a blue mailbox, past a \"500 mi\" milestone"
+    },
+    "see1": {
+     "card": 2,
+     "is": "a walking envelope letter, next to a mailbox and a \"500 mi\" milestone",
+     "doing": "trudging up to the 500-mile marker and stopping there, like email that can't go farther than 500 miles"
+    },
+    "loop0": {
+     "card": 2,
+     "is": "a walking envelope beside a milestone and mailbox",
+     "happens": "The envelope starts a stopwatch and dashes toward the mailbox, but time runs out as it reaches the 500 mi stone, so it stops short, trudges back and tries again.",
+     "guess": "The 500-mile email: a mail server whose connect timeout had dropped to nearly zero (about 3 ms) could not reach hosts more than about 500 miles away, because signals could not get there and back in time.",
+     "sure": "yes",
+     "beats": [
+      [
+       0.5,
+       2.0
+      ],
+      [
+       4.5,
+       6.0
+      ]
+     ],
+     "fun": 3,
+     "extra": "The second attempt repeats the first, and most of the walk back from 2.5 to 4.0 s and 7.0 to 8.5 s could be cut."
+    },
+    "loop1": {
+     "card": 2,
+     "is": "running envelope with legs beside a mailbox",
+     "happens": "An envelope gets a stopwatch, dashes toward a mailbox, and is stopped at a milestone marked 500 mi when the timer turns red, as if hitting an invisible wall, then walks back and tries again.",
+     "guess": "The \"we can't send mail more than 500 miles\" story: a mail server's connect timeout was effectively about 3 ms, so light-speed delay limited delivery to roughly 500 miles.",
+     "sure": "yes",
+     "beats": [
+      [
+       0.5,
+       2.0
+      ],
+      [
+       4.5,
+       6.0
+      ]
+     ],
+     "fun": 3,
+     "extra": "The second attempt repeats the first, and the long walk back from 3 to 4 s and 7 to 8.5 s could be shortened."
+    },
+    "named0": {
+     "card": 2,
+     "is": "a walking envelope with a red nose, beside a 500 mi milestone and a blue mailbox",
+     "happens": "A stopwatch appears, the envelope dashes toward the mailbox, the watch runs out and turns red as it reaches the 500-mile stone, and it gets no farther and trudges back to try again.",
+     "guess": "The 500-mile email story: a mail server's connection timeout had dropped to nearly zero (about 3 ms), so mail failed to any host farther than light could travel in that time, roughly 500 miles.",
+     "sure": "yes",
+     "beats": [
+      [
+       0.5,
+       2.0
+      ],
+      [
+       4.5,
+       6.0
+      ]
+     ],
+     "fun": 3,
+     "extra": "The second attempt and most of the slow walk back (3.0 to 4.0 s and 7.0 to 8.5 s) add little."
+    },
+    "named1": {
+     "card": 2,
+     "is": "an envelope with a face, legs and red shoes, beside a 500 mi milestone and a blue mailbox",
+     "happens": "Twice the envelope dashes toward the mailbox with a stopwatch overhead, the watch turns red as it reaches the 500-mile stone, it gets no further, and it trudges back to the start.",
+     "guess": "The 500-mile email story: a mail server's connection timeout was effectively zero, a few milliseconds, so mail failed to any server farther than light could reach and answer in that time, about 500 miles.",
+     "sure": "yes",
+     "beats": [
+      [
+       0.5,
+       2.0
+      ],
+      [
+       4.5,
+       6.0
+      ]
+     ],
+     "fun": 3,
+     "extra": "The second attempt mostly repeats the first, and the slow walk back could be much shorter."
+    }
+   }
+  }
+ },
+ "zip-bomb-userspace": {
+  "v1": {
+   "name": "The bottomless purse",
+   "layer": "userspace",
+   "rarity": "epic",
+   "version": "v1",
+   "src": "ideas/h10/zip-bomb-userspace.webp",
+   "seconds": 8.9,
+   "rule": "charm",
+   "sees": "partly",
+   "clicks": "alone",
+   "wait": 6.4,
+   "longest": 10.9,
+   "quick": false,
+   "fun": 4.0,
+   "took_for": "A zip bomb (42.zip)",
+   "grades": {
+    "see0": "partly",
+    "see1": "yes",
+    "loop0": "same",
+    "loop1": "same",
+    "named0": "same",
+    "named1": "same"
+   },
+   "reads": {
+    "see0": {
+     "card": 1,
+     "is": "A fork bomb: a pink pot-like critter with a swarm of little copies",
+     "doing": "Multiplying and piling up while its memory use balloons from MB to hundreds of GB"
+    },
+    "see1": {
+     "card": 1,
+     "is": "a pink treasure-chest blob full of copies of itself (looks like a fork bomb or zip bomb)",
+     "doing": "a tiny 42 KB one opens its lid, then it's ballooned into a huge 13 TB pile of clones"
+    },
+    "loop0": {
+     "card": 1,
+     "is": "a pink jar-like blob with a lid and eyes",
+     "happens": "The blob marked 42 KB pops its lid and releases smaller lidded blobs that release more, piling up while the label climbs to 4.5 PB, then the pile turns grey and later shrinks back into the single blob.",
+     "guess": "A zip bomb (the famous 42.zip), a tiny archive of nested archives that expands to about 4.5 petabytes when recursively decompressed.",
+     "sure": "yes",
+     "beats": [
+      [
+       1.0,
+       3.0
+      ]
+     ],
+     "fun": 4,
+     "extra": "The grey frozen pile at 5.5 to 6.0 s and much of the rewind from 6.5 to 7.5 s could be shortened or dropped."
+    },
+    "loop1": {
+     "card": 1,
+     "is": "pink pot-like blob with a lid and eyes",
+     "happens": "A small blob labelled 42 KB opens its lid and spawns copies that spawn more copies, the size label soaring to 4.5 PB, then the pile turns grey-white and collapses back to the single 42 KB blob.",
+     "guess": "A zip bomb (the 42.zip file): a tiny 42 KB archive that recursively unpacks to 4.5 petabytes.",
+     "sure": "yes",
+     "beats": [
+      [
+       1.5,
+       5.5
+      ]
+     ],
+     "fun": 4,
+     "extra": "The reverse collapse from 6.5 to 7.5 s and most of the idle stillness at 0 to 1 s."
+    },
+    "named0": {
+     "card": 1,
+     "is": "a round pink purse creature with a gold clasp rim, eyes and a size label",
+     "happens": "The purse, labelled 42 KB, opens and spills out smaller open purses that spill more until a huge heap reads 4.5 PB, then the heap turns pale, surges back and collapses into the single 42 KB purse.",
+     "guess": "A zip bomb such as 42.zip: a tiny archive of nested archives that expands to about 4.5 petabytes when something unpacks it recursively.",
+     "sure": "yes",
+     "beats": [
+      [
+       1.0,
+       3.0
+      ]
+     ],
+     "fun": 4,
+     "extra": "Much of the middle piling up (3.5 to 5.0 s) and the long collapse (6.5 to 7.5 s) repeat what the growing number already says."
+    },
+    "named1": {
+     "card": 1,
+     "is": "a pink round purse creature with eyes, a gold-stitched lid and a size label",
+     "happens": "The purse, labelled 42 KB, flips open and pours out ever more copies of itself while the label climbs to 4.5 PB, the pile turns pale grey, and then it all shrinks back into the one 42 KB purse.",
+     "guess": "A zip bomb (like 42.zip): a tiny nested archive that expands recursively to petabytes when unpacked, swamping the disk or whatever program opens it.",
+     "sure": "yes",
+     "beats": [
+      [
+       1.0,
+       3.0
+      ],
+      [
+       6.5,
+       8.0
+      ]
+     ],
+     "fun": 4,
+     "extra": "The long stretch of churning pile from about 3.5 to 5.0 s and the second grey still could be shortened, since the climbing number has already made the point."
+    }
+   }
+  }
+ },
+ "lost-film-userspace": {
+  "v1": {
+   "name": "The clapperboard and its copy",
+   "layer": "userspace",
+   "rarity": "legendary",
+   "version": "v1",
+   "src": "ideas/h11/lost-film-userspace.webp",
+   "seconds": 8.2,
+   "rule": "charm",
+   "sees": "partly",
+   "clicks": "partly",
+   "wait": 9.1,
+   "longest": 13.2,
+   "quick": false,
+   "fun": 4.0,
+   "took_for": "Restoring rm * deletions from a backup copy",
+   "grades": {
+    "see0": "partly",
+    "see1": "yes",
+    "loop0": "near",
+    "loop1": "near",
+    "named0": "near",
+    "named1": "near"
+   },
+   "reads": {
+    "see0": {
+     "card": 2,
+     "is": "a blue block creature (a shell glob or file, maybe) beside a swaddled baby-like process with a checkered flag hat",
+     "doing": "`rm *` appears and the blue one turns sideways, thinning to a sliver, while the bundled one sits safe and smug, like a hidden dotfile the star skips"
+    },
+    "see1": {
+     "card": 2,
+     "is": "a clapperboard parent with a swaddled baby clapperboard",
+     "doing": "clapping shut, then smiling as a film strip rolls behind"
+    },
+    "loop0": {
+     "card": 2,
+     "is": "a clapperboard creature with a tiny swaddled copy beside it",
+     "happens": "The text 'rm *' appears and the big clapperboard is erased piece by piece down to a sliver, then the small bundled one sends blocks over to rebuild it, and a film strip appears behind them.",
+     "guess": "A backup restoring files deleted by 'rm *', probably a snapshot or a second copy of the video file kept safe, so the lost data can be recovered.",
+     "sure": "somewhat",
+     "beats": [
+      [
+       1,
+       3.5
+      ],
+      [
+       4.5,
+       5.5
+      ]
+     ],
+     "fun": 4,
+     "extra": "The idle opening second and most of the pause around 3.5 to 4 s."
+    },
+    "loop1": {
+     "card": 2,
+     "is": "a blue clapperboard creature beside a swaddled baby clapperboard",
+     "happens": "After \"rm *\" appears, the big clapperboard is erased piece by piece down to a thin sliver with one eye, then pieces fly over from the bundled little one and rebuild it, and a film strip appears behind them.",
+     "guess": "Recovering deleted files from a backup or copy, as when \"rm *\" wipes a directory but spares what the glob doesn't match, such as a hidden dotfile, which is then used to restore the rest.",
+     "sure": "somewhat",
+     "beats": [
+      [
+       1.0,
+       6.0
+      ]
+     ],
+     "fun": 4,
+     "extra": "The film strip at the end, and the idle first second."
+    },
+    "named0": {
+     "card": 2,
+     "is": "a clapperboard creature and a swaddled baby copy",
+     "happens": "An 'rm *' appears and the big clapperboard is erased piece by piece down to a sliver, then pieces fly over from the small wrapped copy and rebuild it, after which a film strip appears behind them.",
+     "guess": "Restoring deleted files from a backup copy, which survives because rm * skips it (perhaps a hidden dotfile or a separate snapshot).",
+     "sure": "somewhat",
+     "beats": [
+      [
+       1.0,
+       5.5
+      ]
+     ],
+     "fun": 4,
+     "extra": "The film strip at the end and the idle second before 'rm *' appears."
+    },
+    "named1": {
+     "card": 2,
+     "is": "a blue clapperboard creature beside a small swaddled baby copy",
+     "happens": "A red \"rm *\" appears and the big clapperboard is erased piece by piece to a sliver, then pieces fly out of the swaddled copy and rebuild it, and a film strip scrolls behind them.",
+     "guess": "Restoring from a backup copy after rm * deletes your files, so keeping a copy lets you recover them.",
+     "sure": "somewhat",
+     "beats": [
+      [
+       1.0,
+       6.0
+      ]
+     ],
+     "fun": 4,
+     "extra": "The film strip at the end and most of the opening idle could be left out."
+    }
+   }
+  }
+ },
+ "leap-second-kernel-arch": {
+  "v1": {
+   "name": "The jerboa in second 60",
+   "layer": "kernel-arch",
+   "rarity": "epic",
+   "version": "v1",
+   "src": "ideas/h11/leap-second-kernel-arch.webp",
+   "seconds": 7.6,
+   "rule": "charm",
+   "sees": "partly",
+   "clicks": "alone",
+   "wait": 5.3,
+   "longest": 9.1,
+   "quick": false,
+   "fun": 4.0,
+   "took_for": "A leap second",
+   "grades": {
+    "see0": "yes",
+    "see1": "partly",
+    "loop0": "same",
+    "loop1": "same",
+    "named0": "same",
+    "named1": "same"
+   },
+   "reads": {
+    "see0": {
+     "card": 1,
+     "is": "a jerboa hopping across round platforms, clearly the leap second",
+     "doing": "at 23:59:60 it jumps up and flips into a fiery orange winged form"
+    },
+    "see1": {
+     "card": 1,
+     "is": "a jerboa, a big-eared hopping rodent",
+     "doing": "tapping round buttons like drum pads under a zeroed timer"
+    },
+    "loop0": {
+     "card": 1,
+     "is": "a big-eared jerboa hopping on round pads under a clock",
+     "happens": "A clock counts to 23:59:59 while the jerboa hops in place, then shows a red 60 as the jerboa turns orange and tumbles wildly in the air above the middle pad, which vanishes, before the clock reads 00:00:00 and it lands and settles.",
+     "guess": "A leap second (23:59:60): the extra tick a timer or clock interrupt wasn't expecting, which can send timekeeping code into a frenzy, like the 2012 kernel hrtimer bug that spun CPUs hot.",
+     "sure": "yes",
+     "beats": [
+      [
+       3,
+       4.5
+      ]
+     ],
+     "fun": 4,
+     "extra": "The long calm stretch after midnight, about 5.5 to 7.6 s, and some of the early counting."
+    },
+    "loop1": {
+     "card": 1,
+     "is": "a big-eared jerboa hopping on stepping pads under a clock",
+     "happens": "As the clock counts 23:59:57, 58, 59 the jerboa hops on a pad, then at 23:59:60 it turns orange and tumbles wildly in the air while the middle pad vanishes, until the clock reads 00:00:00 and it lands and calms down.",
+     "guess": "A leap second: the extra 23:59:60 has no slot in timekeeping that expects 59 to roll straight to 00, so software such as the kernel's timer handling goes haywire.",
+     "sure": "yes",
+     "beats": [
+      [
+       2.0,
+       5.0
+      ]
+     ],
+     "fun": 4,
+     "extra": "Most of the calm stretch after midnight, about 5.5 to 7.6 s, and one or two of the early seconds."
+    },
+    "named0": {
+     "card": 1,
+     "is": "a big-eared jerboa on stepping stones under a clock",
+     "happens": "A jerboa hops on stones while a clock counts to 23:59:60, when it turns orange and tumbles wildly in the air as one stone vanishes, then the clock reads 00:00:00 and it lands and settles back to normal.",
+     "guess": "A leap second: an extra 60th second inserted into the day that software and timer handling may not expect, throwing it into a frenzy.",
+     "sure": "yes",
+     "beats": [
+      [
+       2.0,
+       3.0
+      ]
+     ],
+     "fun": 4,
+     "extra": "Most of the calm hopping before 23:59:58 and the long idle after 00:00:00."
+    },
+    "named1": {
+     "card": 1,
+     "is": "a big-eared jerboa hopping on grey pads under a digital clock",
+     "happens": "The jerboa hops in place as the clock counts to 23:59:59, then at 23:59:60 the middle pad vanishes and it tumbles in the air, glowing orange, until the clock shows 00:00:00 and it lands back on the pad and cools to its normal colour.",
+     "guess": "A leap second interrupt: the extra 23:59:60 that timekeeping code doesn't expect, sending the system into a hot spin (like the 2012 Linux leap-second bug that pegged CPUs).",
+     "sure": "yes",
+     "beats": [
+      [
+       2.5,
+       3.5
+      ]
+     ],
+     "fun": 4,
+     "extra": "Most of the calm hopping before 2.0 s and the idle stretch after 5.5 s could be shortened."
+    }
+   }
+  }
+ },
  "heisenbug-runtime": {
   "v1": {
    "name": "The heisenbug",
@@ -35559,6 +35975,618 @@
    }
   }
  },
+ "memory-sinkhole-smram": {
+  "v1": {
+   "name": "The walking hole",
+   "layer": "smram",
+   "rarity": "epic",
+   "version": "v1",
+   "src": "ideas/h13/memory-sinkhole-smram.webp",
+   "seconds": 8.5,
+   "rule": "mend",
+   "sees": "partly",
+   "clicks": "named",
+   "wait": 5.7,
+   "longest": 10.0,
+   "quick": false,
+   "fun": 3.0,
+   "took_for": "SMM saving and restoring CPU state",
+   "grades": {
+    "see0": "partly",
+    "see1": "yes",
+    "loop0": "other",
+    "loop1": "other",
+    "named0": "same",
+    "named1": "same"
+   },
+   "reads": {
+    "see0": {
+     "card": 2,
+     "is": "a little grey knight with a red crest on a blue chip-like cart with a snail-ish buddy",
+     "doing": "being scanned into a pale blue ghost as the bits above flip from 101 to 000"
+    },
+    "see1": {
+     "card": 2,
+     "is": "a little blue bug-eyed trapdoor or hatch creature with a tiny knight robot, under a \"101\"",
+     "doing": "the robot with a red plume pops up out of its dark hole and lands standing on a yellow pad"
+    },
+    "loop0": {
+     "card": 2,
+     "is": "a blue bed-like frame with eyes beside a little grey knight on a gold pad",
+     "happens": "The frame creature slides under the knight and swallows it, the 101 above turns to 000 during a blue scan, and then the knight is brought back out onto the pad and 101 returns.",
+     "guess": "System Management Mode saving the processor's state into SMRAM when it interrupts, doing its own work, then restoring that state exactly so the interrupted software carries on unaware.",
+     "sure": "somewhat",
+     "beats": [
+      [
+       2.0,
+       7.0
+      ]
+     ],
+     "fun": 3,
+     "extra": "The idle looking around in the first two seconds and the last second."
+    },
+    "loop1": {
+     "card": 2,
+     "is": "a little knight on a yellow pad beside a blue, four-legged tray with eyes",
+     "happens": "The tray creature slides under the knight and swallows it in a blue scanning field while the 101 above turns to 000, then it brings the knight back out onto the pad and the 101 returns.",
+     "guess": "On a System Management Interrupt, the CPU's state is saved into SMRAM while System Management Mode takes over, and is later restored exactly so the interrupted software carries on unaware.",
+     "sure": "somewhat",
+     "beats": [
+      [
+       2.5,
+       7.0
+      ]
+     ],
+     "fun": 3,
+     "extra": "The idle waiting in the first two seconds and from 7.5 s on."
+    },
+    "named0": {
+     "card": 2,
+     "is": "a walking blue frame around a black hole, with eyes and legs, beside a little grey knight",
+     "happens": "The hole walks over the yellow pad where the knight stands, the knight turns pale blue and vanishes into it while 101 reads as 000, then the hole moves off and the knight and the 101 return to the pad.",
+     "guess": "The memory sinkhole attack: the relocatable local APIC register window is moved on top of SMRAM, so System Management Mode reads zeros where its own data should be.",
+     "sure": "yes",
+     "beats": [
+      [
+       2.0,
+       3.5
+      ]
+     ],
+     "fun": 3,
+     "extra": "The idle wait from 0.0 to 2.0 s could be much shorter."
+    },
+    "named1": {
+     "card": 2,
+     "is": "A blue walking trapdoor with eyes and a black hole, beside a little red-crested knight on a yellow plate",
+     "happens": "The walking hole slides over the knight's spot, the knight drops in and dissolves while the 101 above turns to 000, then the knight climbs out, the hole steps off and the 101 returns.",
+     "guess": "The Memory Sinkhole attack: a relocatable hardware window (the local APIC's registers) is moved on top of SMRAM, so System Management Mode reads zeros where its protected data should be.",
+     "sure": "somewhat",
+     "beats": [
+      [
+       2.0,
+       3.5
+      ]
+     ],
+     "fun": 3,
+     "extra": "The idle opening from 0 to 2.0 s could be much shorter, as could the knight's slow climb back out."
+    }
+   }
+  }
+ },
+ "evolved-circuit-rtl": {
+  "v1": {
+   "name": "The ring with a loose heart",
+   "layer": "rtl",
+   "rarity": "legendary",
+   "version": "v1",
+   "src": "ideas/h13/evolved-circuit-rtl.webp",
+   "seconds": 7.4,
+   "rule": "quick",
+   "sees": "partly",
+   "clicks": "named",
+   "wait": 5.7,
+   "longest": 9.4,
+   "quick": true,
+   "fun": 3.5,
+   "took_for": "Feedback-loop memory latch, or Thompson's evolved circuit",
+   "grades": {
+    "see0": "yes",
+    "see1": "partly",
+    "loop0": "other",
+    "loop1": "same",
+    "named0": "same",
+    "named1": "same"
+   },
+   "reads": {
+    "see0": {
+     "card": 1,
+     "is": "a blue segmented caterpillar-like logic gate critter with a white-gloved hand",
+     "doing": "curls up awake with a green check, then slumps asleep and dim while the glove floats off with a question mark"
+    },
+    "see1": {
+     "card": 1,
+     "is": "a ring-shaped blue creature with googly eyes, made of coloured segments around a yellow square",
+     "doing": "getting bopped by a white gloved hand with sparks flying, then standing there as some segments change colour"
+    },
+    "loop0": {
+     "card": 1,
+     "is": "a blue segmented ring creature with eyes and feet, holding a yellow block in its middle while a white gloved hand reaches in",
+     "happens": "A gloved hand reaches to the yellow block in the creature's centre, a 'not connected' tag then a check mark appear, the hand pulls the block out, the creature goes dark and slumps with a question mark, and when the block is put back it lights up again with a burst of sparks.",
+     "guess": "A feedback loop holding a stored bit, as in a latch or ring of gates: the state exists only while the loop stays closed and powered, so removing the held value kills it (my best reading is memory made from gates that feed back into themselves).",
+     "sure": "no",
+     "beats": [
+      [
+       2.0,
+       3.5
+      ]
+     ],
+     "fun": 4,
+     "extra": "The 'not connected' attempt at the start could be shortened, since the pull-out, collapse and revival carry the point."
+    },
+    "loop1": {
+     "card": 1,
+     "is": "a ring-shaped segmented caterpillar with eyes and legs around a yellow block",
+     "happens": "A gloved hand targets the block in the creature's middle, labelled \"not connected\", pulls it out after a green check, the creature goes dark and slumps under a question mark, and when the hand puts the block back it revives in a burst of sparks.",
+     "guess": "Adrian Thompson's evolved FPGA circuit, where logic cells with no wired connection to the rest still could not be removed without the circuit failing, presumably because they influenced it through analog physical effects.",
+     "sure": "yes",
+     "beats": [
+      [
+       1.0,
+       3.0
+      ]
+     ],
+     "fun": 4,
+     "extra": "The green check and most of the revival sparks could go, and the slumped pose could be held for less time."
+    },
+    "named0": {
+     "card": 1,
+     "is": "a blue segmented ring creature with eyes and feet, with a yellow block floating in its middle",
+     "happens": "A gloved hand reaches for the block, which is labelled \"not connected\", gets a green check and pulls it out, the creature collapses dark under a question mark, and when the block is put back it revives in a burst of rays.",
+     "guess": "Adrian Thompson's evolved FPGA circuit, where logic cells with no wired connection to the rest still had to be there for it to work (probably through electrical or electromagnetic coupling), so removing the \"unused\" part broke it.",
+     "sure": "somewhat",
+     "beats": [
+      [
+       1.0,
+       3.0
+      ]
+     ],
+     "fun": 3,
+     "extra": "The second half of the collapsed hold (about 3.5 to 4.0 s) and some of the closing rays and idle time could be trimmed."
+    },
+    "named1": {
+     "card": 1,
+     "is": "blue segmented ring creature with eyes, feet and a yellow block in its middle",
+     "happens": "A gloved hand points at the block floating in the ring's hole, a label says \"not connected\", then the hand pulls the block out, the ring goes dark and collapses, and when the block is put back it lights up again in a burst of sparks.",
+     "guess": "Adrian Thompson's evolved FPGA circuit, where logic cells with no wired connection to the rest were still essential, because removing them stopped it working through physical side effects that the gate-level diagram doesn't show.",
+     "sure": "somewhat",
+     "beats": [
+      [
+       1.0,
+       3.0
+      ]
+     ],
+     "fun": 3,
+     "extra": "The check mark and question mark bubbles, and most of the spark burst on revival."
+    }
+   }
+  }
+ },
+ "shouting-disks-kernel-block": {
+  "v1": {
+   "name": "The shouted-at disks",
+   "layer": "kernel-block",
+   "rarity": "epic",
+   "version": "v1",
+   "src": "ideas/h14/shouting-disks-kernel-block.webp",
+   "seconds": 7.6,
+   "rule": "mend",
+   "sees": "no",
+   "clicks": "alone",
+   "wait": 1.9,
+   "longest": 4.8,
+   "quick": true,
+   "fun": 4.0,
+   "took_for": "Shouting at disks causes I/O latency spikes",
+   "grades": {
+    "see0": "partly",
+    "see1": "partly",
+    "loop0": "same",
+    "loop1": "same",
+    "named0": "same",
+    "named1": "same"
+   },
+   "reads": {
+    "see0": {
+     "card": 1,
+     "is": "a blue bird-like guy stacked in bandage rings, with a monkey",
+     "doing": "squeezing its eyes shut, then looking around while the monkey watches; something like a disk or queue with a little red block underneath"
+    },
+    "see1": {
+     "card": 1,
+     "is": "an orange monkey and a blue-headed, stacked-ring guy with a little chart in its base",
+     "doing": "the blue guy reaches its arm to the monkey's mouth, seemingly feeding or pulling something, then puts its hands back on its hips"
+    },
+    "loop0": {
+     "card": 1,
+     "is": "howler monkey yelling at a blue-headed disk stack",
+     "happens": "A monkey screams twice at a creature made of stacked rings, which covers its ears and wobbles while red spikes appear on the little graph in its base, and then the creature sticks a yellow plug in the monkey's mouth.",
+     "guess": "Shouting at disks: vibration from noise disturbs spinning drives and shows up as block I/O latency spikes, as in Brendan Gregg's datacenter shouting demo.",
+     "sure": "yes",
+     "beats": [
+      [
+       1.5,
+       1.5
+      ],
+      [
+       2.0,
+       2.0
+      ],
+      [
+       4.0,
+       4.0
+      ],
+      [
+       4.5,
+       4.5
+      ]
+     ],
+     "fun": 4,
+     "extra": "The second shout repeats the first, and the quiet opening second could be shorter."
+    },
+    "loop1": {
+     "card": 1,
+     "is": "howler monkey yelling at a stack of disks with a blue head",
+     "happens": "A monkey howls twice at the ringed creature, which covers its ears and wobbles while red spikes appear on the little graph in its base, and then it sticks a yellow plug in the monkey's mouth.",
+     "guess": "Shouting at disks: noise and vibration disturb spinning drives, which shows up as block I/O latency spikes (Brendan Gregg's datacenter demonstration).",
+     "sure": "yes",
+     "beats": [
+      [
+       1.5,
+       2.0
+      ],
+      [
+       4.0,
+       4.5
+      ]
+     ],
+     "fun": 4,
+     "extra": "The second round of howling repeats the first, and the quiet opening second could be shorter."
+    },
+    "named0": {
+     "card": 1,
+     "is": "a monkey beside a blue-headed stack of disks with a little graph in its base",
+     "happens": "The monkey shouts at the disk stack, which shakes, covers its ears and shows red spikes on its graph, until it finally stuffs a yellow plug in the monkey's mouth.",
+     "guess": "Vibration, famously from shouting at a disk array, disturbs spinning disks and causes spikes in block I/O latency.",
+     "sure": "yes",
+     "beats": [
+      [
+       1.5,
+       1.5
+      ],
+      [
+       4.0,
+       4.0
+      ]
+     ],
+     "fun": 4,
+     "extra": "The second round of shouting repeats the first, and the quiet opening second could be shorter."
+    },
+    "named1": {
+     "card": 1,
+     "is": "an orange monkey and a blue-headed robot made of stacked disk platters",
+     "happens": "The monkey shouts at the robot twice, so its disks jolt out of line, it covers its ears and red spikes appear on its little graph, and then it reaches out and plugs the monkey's mouth with a yellow knob.",
+     "guess": "Vibration from noise disturbs spinning hard drives and causes I/O latency spikes, as in Brendan Gregg's \"shouting in the datacenter\" demo.",
+     "sure": "yes",
+     "beats": [
+      [
+       1.5,
+       1.5
+      ],
+      [
+       4.0,
+       4.0
+      ]
+     ],
+     "fun": 4,
+     "extra": "The long quiet opening from 0 to 1 s could be shorter, and the mouth-plugging ending isn't needed for the point, though it's a nice payoff."
+    }
+   }
+  }
+ },
+ "half-second-linker": {
+  "v1": {
+   "name": "The half-second helper",
+   "layer": "linker",
+   "rarity": "legendary",
+   "version": "v1",
+   "src": "ideas/h14/half-second-linker.webp",
+   "seconds": 9.6,
+   "rule": "mend",
+   "sees": "partly",
+   "clicks": "alone",
+   "wait": 6.3,
+   "longest": 11.1,
+   "quick": false,
+   "fun": 3.0,
+   "took_for": "The xz utils backdoor in sshd",
+   "grades": {
+    "see0": "yes",
+    "see1": "partly",
+    "loop0": "same",
+    "loop1": "same",
+    "named0": "same",
+    "named1": "same"
+   },
+   "reads": {
+    "see0": {
+     "card": 2,
+     "is": "two ants, teal and red-brown, with a big gold key",
+     "doing": "carrying the key together across their heads, bobbing as they walk"
+    },
+    "see1": {
+     "card": 2,
+     "is": "a teal ant-like bug and a red ant with a big gold key",
+     "doing": "fitting the key into the teal bug's head to unlock or link it, with a 0.5 s timer, then the head pops open and the key drops away"
+    },
+    "loop0": {
+     "card": 2,
+     "is": "disguised caterpillar tampering with an ant's key",
+     "happens": "A teal caterpillar puts on an ant-head mask and takes up a big key with a real ant, then during a clock-marked 0.5 s freeze it unmasks and sticks a green gem on the key, before masking up again and later taking the mask off.",
+     "guess": "The xz utils backdoor: a malicious liblzma loaded into sshd hooks its key verification at dynamic linking time, and was noticed because logins took about 0.5 s longer.",
+     "sure": "yes",
+     "beats": [
+      [
+       5.0,
+       6.5
+      ]
+     ],
+     "fun": 3,
+     "extra": "Much of the static key-holding from 2.0 to 4.5 s could be cut."
+    },
+    "loop1": {
+     "card": 2,
+     "is": "teal bug in an ant-head mask beside an ant with a gold key",
+     "happens": "A teal creature pulls on an ant's head as a disguise, gets close to the ant and its big key, and while a clock marked 0.5 s appears it drops the act behind the scenes and fixes a green piece onto the key, then later lifts the mask again.",
+     "guess": "The xz utils backdoor: malicious code posing as a legitimate library gets loaded into sshd, uses the dynamic linker to hook its key checking, and was caught because logins took about half a second longer.",
+     "sure": "yes",
+     "beats": [
+      [
+       5.0,
+       6.5
+      ]
+     ],
+     "fun": 3,
+     "extra": "Much of the still stretch from 2.0 to 4.5 s, where the two just stand under the key."
+    },
+    "named0": {
+     "card": 2,
+     "is": "a teal caterpillar in an ant-head disguise next to an ant carrying a big golden key",
+     "happens": "The caterpillar puts the ant head on as a mask and, while a 0.5 s clock freezes the ant, sticks a green gem into the ant's key before taking the mask off again.",
+     "guess": "The xz utils backdoor: a malicious liblzma used the dynamic linker's IFUNC resolution to hijack sshd's RSA key check, and was noticed because logins became about half a second slower.",
+     "sure": "yes",
+     "beats": [
+      [
+       5.0,
+       5.5
+      ]
+     ],
+     "fun": 3,
+     "extra": "The long walk with the key held up from 2.0 to 4.5 s could be cut to about a second."
+    },
+    "named1": {
+     "card": 2,
+     "is": "a teal caterpillar-like bug with an ant mask, beside a red ant holding a big gold key",
+     "happens": "The teal bug pulls on an ant-head disguise, takes a place under the key, secretly fits a green piece onto it while a half-second clock runs and the ant is frozen and faded, then later drops the disguise as the green piece falls away.",
+     "guess": "The xz/liblzma backdoor: a malicious library posing as a helper gets loaded into sshd, hooks its key verification through the dynamic linker, and was noticed because logins took about half a second longer.",
+     "sure": "yes",
+     "beats": [
+      [
+       5.0,
+       5.5
+      ]
+     ],
+     "fun": 3,
+     "extra": "The long still march under the key from 2 to 4.5 s could be cut to about a second."
+    }
+   }
+  }
+ },
+ "lp0-on-fire-drivers": {
+  "v1": {
+   "name": "The printer that says it is on fire",
+   "layer": "drivers",
+   "rarity": "epic",
+   "version": "v1",
+   "src": "ideas/h12/lp0-on-fire-drivers.webp",
+   "seconds": 8.0,
+   "rule": "clear",
+   "sees": "yes",
+   "clicks": "alone",
+   "wait": 7.5,
+   "longest": 11.5,
+   "quick": false,
+   "fun": 4.0,
+   "took_for": "Linux's alarming \"lp0 on fire\" printer message",
+   "grades": {
+    "see0": "yes",
+    "see1": "yes",
+    "loop0": "same",
+    "loop1": "same",
+    "named0": "same",
+    "named1": "same"
+   },
+   "reads": {
+    "see0": {
+     "card": 2,
+     "is": "a panicky red printer with a face",
+     "doing": "flailing and sweating, holding up a page reading \"lp0 on fire\""
+    },
+    "see1": {
+     "card": 2,
+     "is": "a cute little printer with a face",
+     "doing": "showing a 21°C checkmark printout, cooling from red-hot, wiping its brow, then opening its eyes"
+    },
+    "loop0": {
+     "card": 2,
+     "is": "a panicking little dot-matrix printer",
+     "happens": "The printer prints \"lp0 on fire\", turns glowing red and flails, then prints 21°C with a green check and calms down.",
+     "guess": "The Linux printer driver's \"lp0 on fire\" message, an alarming catch-all for an unexpected printer status when nothing is actually burning.",
+     "sure": "yes",
+     "beats": [
+      [
+       2.0,
+       5.5
+      ]
+     ],
+     "fun": 4,
+     "extra": "The blushing and brow-wiping after the 21°C check, and most of the repeated flailing."
+    },
+    "loop1": {
+     "card": 2,
+     "is": "a little printer with a face and arms",
+     "happens": "It prints \"lp0 on fire\" with a flame, turns red and flails in panic, then prints 21°C with a check mark and calms down, looking relieved.",
+     "guess": "Linux's \"lp0 on fire\" printer driver message, an alarming error reported from the port's status bits even though nothing is actually burning.",
+     "sure": "yes",
+     "beats": [
+      [
+       2.0,
+       5.5
+      ]
+     ],
+     "fun": 4,
+     "extra": "Some of the flailing (about 3.0 to 4.5 s) and the relaxed ending after 6.5 s."
+    },
+    "named0": {
+     "card": 2,
+     "is": "beige printer with a face and arms",
+     "happens": "The printer prints a flame and \"lp0 on fire\", turns red and panics, then prints 21°C with a tick, calms down and goes back to printing.",
+     "guess": "The Linux printer driver's \"lp0 on fire\" message, an alarming status reported when the driver cannot tell what is wrong from the port's status bits, so the error message does not mean what it literally says.",
+     "sure": "yes",
+     "beats": [
+      [
+       2.0,
+       5.5
+      ]
+     ],
+     "fun": 4,
+     "extra": "The opening second of ordinary printing and some of the repeated flailing between 3.0 and 4.5 s could be shortened."
+    },
+    "named1": {
+     "card": 2,
+     "is": "beige cartoon printer with a face, arms and feet",
+     "happens": "The printer prints \"lp0 on fire\", turns red and panics, then prints 21°C with a check mark and calms down.",
+     "guess": "The Linux printer driver's \"lp0 on fire\" message, an alarming catch-all report for an unclear printer error status when nothing is actually burning.",
+     "sure": "yes",
+     "beats": [
+      [
+       2.0,
+       5.5
+      ]
+     ],
+     "fun": 4,
+     "extra": "Some of the panic flailing (3.0 to 4.5 s) and the closing contented idle could be shortened."
+    }
+   }
+  }
+ },
+ "foreshadow-ept": {
+  "v1": {
+   "name": "The cat with the early shadow",
+   "layer": "ept",
+   "rarity": "epic",
+   "version": "v1",
+   "src": "ideas/h12/foreshadow-ept.webp",
+   "seconds": 8.6,
+   "rule": "mend",
+   "sees": "partly",
+   "clicks": "named",
+   "wait": 5.8,
+   "longest": 10.1,
+   "quick": false,
+   "fun": 3.0,
+   "took_for": "EPT violation: hypervisor maps the missing page",
+   "grades": {
+    "see0": "yes",
+    "see1": "partly",
+    "loop0": "near",
+    "loop1": "near",
+    "named0": "same",
+    "named1": "same"
+   },
+   "reads": {
+    "see0": {
+     "card": 1,
+     "is": "an orange cat with a big shadow",
+     "doing": "pawing at a box marked \"not here\", getting a red X, while its shadow reaches the golden fish"
+    },
+    "see1": {
+     "card": 1,
+     "is": "an orange tabby cat with a big shadow",
+     "doing": "sitting, then walking past a box labelled \"not here\" while its shadow on the wall doesn't quite match"
+    },
+    "loop0": {
+     "card": 1,
+     "is": "orange pixel cat with a big wall shadow",
+     "happens": "The cat reaches for a box marked \"not here\" and gets a red X, then its shadow reaches up to a fish (briefly swapping looks with the cat), after which the fish comes down to the box and the cat eats it and walks off.",
+     "guess": "An EPT violation: the guest touches memory that isn't mapped to real memory yet, the hypervisor working behind it in the second translation layer fetches and maps the page, and the guest then gets it as if nothing unusual had happened.",
+     "sure": "somewhat",
+     "beats": [
+      [
+       2.5,
+       5.5
+      ]
+     ],
+     "fun": 3,
+     "extra": "The sitting at the start, and the heart, sitting and walking away after the fish is eaten (about 6.0 to 8.6 s)."
+    },
+    "loop1": {
+     "card": 1,
+     "is": "an orange cat with a big purple shadow",
+     "happens": "A fish appears up by the shadow, the cat reaches toward a box marked \"not here\" and gets a red X, then the cat and shadow seem to trade places to grab the fish, which comes down for the cat to eat before it walks off.",
+     "guess": "An EPT violation: the guest touches a page that the second-level tables mark as not present, the hypervisor underneath fetches and maps it, and the guest then gets it and carries on.",
+     "sure": "somewhat",
+     "beats": [
+      [
+       2.0,
+       5.5
+      ]
+     ],
+     "fun": 3,
+     "extra": "The sitting at the start, and the heart and long walk about after eating (roughly 6.0 to 8.6 s)."
+    },
+    "named0": {
+     "card": 1,
+     "is": "orange tabby cat with a wall shadow",
+     "happens": "A cat walks toward a teal box labelled \"not here\" while its shadow acts ahead of it, pawing at a golden fish; the cat gets a red X when it reaches, then the fish turns up and the cat takes it, shows a heart and walks back.",
+     "guess": "Speculative execution (Meltdown/Foreshadow, the L1 terminal fault): the CPU's shadow reaches data through a page-table entry marked not present before the fault is enforced, so it touches what the architectural cat is refused.",
+     "sure": "somewhat",
+     "beats": [
+      [
+       2.0,
+       3.0
+      ]
+     ],
+     "fun": 3,
+     "extra": "The heart, the long sit and the walk back (about 6.0 to 8.6 s) add little."
+    },
+    "named1": {
+     "card": 1,
+     "is": "orange tabby cat with a purple wall shadow",
+     "happens": "While the cat is refused with a red X at a box labelled \"not here\", its shadow, moving ahead of it, reaches up and gets a golden fish, which the cat then leaps for and ends up eating before walking off happy.",
+     "guess": "Foreshadow (L1 Terminal Fault): speculative execution runs ahead and reads data through a page-table entry marked not present, even past the extended page tables that should isolate a virtual machine.",
+     "sure": "somewhat",
+     "beats": [
+      [
+       2.0,
+       3.5
+      ]
+     ],
+     "fun": 3,
+     "extra": "The heart and the long walk and turn at the end (6.0 to 8.0 s)."
+    }
+   }
+  }
+ },
  "rowhammer-ept": {
   "v1": {
    "name": "The hammering woodpecker",
@@ -36231,6 +37259,242 @@
      ],
      "fun": 4,
      "extra": "The rainbow afterimages, and two of the three reflected animals."
+    }
+   }
+  }
+ },
+ "runs-on-anything-application": {
+  "v1": {
+   "name": "The imp that runs on anything",
+   "layer": "application",
+   "rarity": "legendary",
+   "version": "v1",
+   "src": "ideas/h9/runs-on-anything-application.webp",
+   "seconds": 9.0,
+   "rule": "mend",
+   "sees": "no",
+   "clicks": "alone",
+   "wait": 2.6,
+   "longest": 4.5,
+   "quick": true,
+   "fun": 4.0,
+   "took_for": "\"It runs Doom\" portability; cross-platform software",
+   "grades": {
+    "see0": "partly",
+    "see1": "partly",
+    "loop0": "same",
+    "loop1": "same",
+    "named0": "same",
+    "named1": "near"
+   },
+   "reads": {
+    "see0": {
+     "card": 2,
+     "is": "a little pink-capped test stick, like a pregnancy test, between a calculator and a tractor",
+     "doing": "sprouting legs and horns with a green glow and a checkmark, while the tractor looks puzzled"
+    },
+    "see1": {
+     "card": 2,
+     "is": "a horned, glowing green parasite gang of gadgets: calculator, stick-shaped device and tractor",
+     "doing": "a little green imp hops in and takes over the gadgets, which sprout legs and horns"
+    },
+    "loop0": {
+     "card": 2,
+     "is": "a green horned imp possessing gadgets",
+     "happens": "An imp leaves a calculator, takes over what looks like a pregnancy test and then a tractor, each question mark turning into a check, and then copies of it run all three at once.",
+     "guess": "\"Can it run Doom?\": the same program can be ported to almost any device with a computer in it, even a calculator, a pregnancy test or a tractor.",
+     "sure": "yes",
+     "beats": [
+      [
+       1.0,
+       3.0
+      ],
+      [
+       3.5,
+       5.5
+      ],
+      [
+       7.5,
+       7.5
+      ]
+     ],
+     "fun": 4,
+     "extra": "The second round, where extra imps hop back to re-light the calculator and pregnancy test, could be shortened or cut."
+    },
+    "loop1": {
+     "card": 2,
+     "is": "a horned green imp possessing gadgets",
+     "happens": "The imp leaps out of a calculator into a pregnancy test and then a tractor, bringing each to life, then splits so that all three are alive at once.",
+     "guess": "Software portability as in \"it runs Doom\": the same program can be ported to run on almost any device with a processor, including calculators, pregnancy tests and tractors.",
+     "sure": "yes",
+     "beats": [
+      [
+       2.0,
+       5.5
+      ],
+      [
+       6.0,
+       7.5
+      ]
+     ],
+     "fun": 4,
+     "extra": "The second round of splitting and lighting up all three, from 6.0 to 8.5 s, could be trimmed, since the hops already make the point."
+    },
+    "named0": {
+     "card": 2,
+     "is": "A green horned imp that possesses a calculator, a pregnancy test and a tractor",
+     "happens": "The imp leaps out of a calculator, brings the pregnancy test and then the tractor to life, and then splits into copies so that all three are running at once.",
+     "guess": "Portability, in the spirit of \"it runs Doom\": the same application can be ported to run on almost any device with a processor, however unlikely.",
+     "sure": "yes",
+     "beats": [
+      [
+       1.5,
+       3.0
+      ],
+      [
+       4.0,
+       5.5
+      ],
+      [
+       7.5,
+       8.0
+      ]
+     ],
+     "fun": 4,
+     "extra": "The opening wait with the question mark, and one of the two later hops, could be trimmed."
+    },
+    "named1": {
+     "card": 2,
+     "is": "a green horned imp possessing gadgets",
+     "happens": "A green imp leaves a calculator and hops into a pink-capped test stick and then a tractor, bringing each to life with legs and horns, then splits into copies so all three run at once.",
+     "guess": "A cross-platform application or portable runtime: the same program runs on any device, however unlikely the hardware.",
+     "sure": "yes",
+     "beats": [
+      [
+       1.5,
+       3.0
+      ],
+      [
+       4.5,
+       5.5
+      ],
+      [
+       6.5,
+       8.0
+      ]
+     ],
+     "fun": 4,
+     "extra": "The question marks and check marks, and one of the two single-device hops."
+    }
+   }
+  }
+ },
+ "trusting-trust-bytecode": {
+  "v1": {
+   "name": "The doll that trusts itself",
+   "layer": "bytecode",
+   "rarity": "legendary",
+   "version": "v1",
+   "src": "ideas/h9/trusting-trust-bytecode.webp",
+   "seconds": 7.8,
+   "rule": "mend",
+   "sees": "no",
+   "clicks": "alone",
+   "wait": 4.3,
+   "longest": 6.8,
+   "quick": true,
+   "fun": 3.0,
+   "took_for": "Trusting-trust compiler backdoor",
+   "grades": {
+    "see0": "partly",
+    "see1": "partly",
+    "loop0": "same",
+    "loop1": "same",
+    "named0": "same",
+    "named1": "same"
+   },
+   "reads": {
+    "see0": {
+     "card": 1,
+     "is": "a nesting doll in teal and blue, with a little red door",
+     "doing": "popping open while a red arrow arcs into a matching doll, then there are two closed dolls side by side"
+    },
+    "see1": {
+     "card": 1,
+     "is": "a nesting doll with a \"CC\" on its chest",
+     "doing": "opening at the middle to show a smaller figure or red door inside, with a green check then a red X above"
+    },
+    "loop0": {
+     "card": 1,
+     "is": "a nesting doll labelled CC with a little red door",
+     "happens": "The doll opens and produces a copy without a door, pipes a red door into it, then the door is erased from the copy and gets a green check, but after the original leaves, the door comes back and gets a red cross.",
+     "guess": "Ken Thompson's \"trusting trust\" attack: a compromised C compiler plants its backdoor in the new compiler it builds, so the backdoor survives even after it seems to have been removed.",
+     "sure": "somewhat",
+     "beats": [
+      [
+       1.0,
+       3.0
+      ],
+      [
+       4.0,
+       6.5
+      ]
+     ],
+     "fun": 3,
+     "extra": "The closing hop back to the start position, and some of the time the two dolls spend standing side by side."
+    },
+    "loop1": {
+     "card": 1,
+     "is": "a teal nesting doll with a red door, marked CC",
+     "happens": "The doll opens, a smaller doll hops out and grows, the original sends a red door into it, an eraser scrubs that door off and earns a green check, and once the copy is alone the door comes back with a red X.",
+     "guess": "Ken Thompson's \"trusting trust\" attack: a compiler slips a backdoor into the compiler it builds, so the backdoor returns even after someone removes it and it seems clean.",
+     "sure": "somewhat",
+     "beats": [
+      [
+       1.0,
+       3.0
+      ],
+      [
+       4.0,
+       6.5
+      ]
+     ],
+     "fun": 3,
+     "extra": "The wait with both dolls standing side by side around 3.0 to 3.5 s could be shortened."
+    },
+    "named0": {
+     "card": 1,
+     "is": "A teal and blue nesting doll marked CC with a little red door in its belly",
+     "happens": "The doll opens and produces a new doll with no door, pipes a red door into it, the door is erased and gets a green check, and then the door reappears on the new doll with a red cross.",
+     "guess": "Ken Thompson's \"trusting trust\" attack: a compromised compiler inserts its backdoor into the new compiler it builds, so the backdoor keeps coming back even after you remove the visible trace.",
+     "sure": "yes",
+     "beats": [
+      [
+       1.5,
+       3.0
+      ],
+      [
+       5.0,
+       6.5
+      ]
+     ],
+     "fun": 3,
+     "extra": "Some of the pause while the two dolls stand side by side after the eraser; the eraser step could also be shorter."
+    },
+    "named1": {
+     "card": 1,
+     "is": "a teal and blue nesting doll with red door",
+     "happens": "The doll splits open and lets out a smaller doll that grows into a full copy, the original reaches a red arm into the copy's door and tampers with it, the copy gets a check mark after the tampering is thrown out, then on its own it shows a red cross.",
+     "guess": "A compiler that compiles itself can carry a hidden backdoor into the new compiler (Thompson's trusting-trust attack), so a self-built copy passing its own check doesn't prove it is clean, or in bytecode terms a self-hosted interpreter or compiler bootstrapping itself.",
+     "sure": "somewhat",
+     "beats": [
+      [
+       1.0,
+       3.0
+      ]
+     ],
+     "fun": 3,
+     "extra": "The closing stretch with the lone doll and cross (6.0 to 7.0 s) muddies the point and could be trimmed."
     }
    }
   }

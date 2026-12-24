@@ -1,0 +1,99 @@
+[
+ {
+  "id": "lp0-on-fire",
+  "name": "The printer that says it is on fire",
+  "tagline": "lp0 on fire. It is not.",
+  "idea": "coordinator",
+  "look": "A cream desk printer with big eyes, small arms and feet, and an endless sheet of striped paper coming out of its head. It hiccups, its lamp goes red, and out comes a flame and the words lp0 on fire. It looks up, reads that, turns bright red and runs about waving its arms. Then the next bit of paper comes out: 21°C, with a tick. The red drains out of it, it wipes its brow, and goes back to printing.",
+  "why": "Linux really does say this. When a printer reports an error but is neither out of paper nor switched off line, the system logs lp0 on fire, and the printer is almost never burning.",
+  "source": "checked: https://github.com/torvalds/linux/blob/master/drivers/char/lp.c (out of paper is tested first, then off-line, and any other error prints \"lp%d on fire\") | checked: https://en.wikipedia.org/wiki/Lp0_on_fire (older Unix systems had the phrase, the first Linux version is from 1992, and an experimental laser printer of the early 1980s could set its paper alight in a jam)",
+  "dup": "The unknown device is dead until its driver arrives. This one works perfectly well and frightens itself with its own message.",
+  "refs": [
+   {
+    "file": "refs/amstrad.jpg",
+    "title": "Amstrad DMP 3000.JPG",
+    "author": "KoS",
+    "licence": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Amstrad_DMP_3000.JPG"
+   },
+   {
+    "file": "refs/zebra.png",
+    "title": "Green-zebra-paper.png",
+    "author": "Robert AH Prins",
+    "licence": "CC0",
+    "url": "https://commons.wikimedia.org/wiki/File:Green-zebra-paper.png"
+   },
+   {
+    "file": "refs/form.jpg",
+    "title": "Continuous form paper (14p875 x 11).jpg",
+    "author": "LithiumFlash",
+    "licence": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Continuous_form_paper_(14p875_x_11).jpg"
+   },
+   {
+    "file": "refs/ibm1403.jpg",
+    "title": "IBM line printer 1403.JPG",
+    "author": "waelder",
+    "licence": "CC BY 2.5",
+    "url": "https://commons.wikimedia.org/wiki/File:IBM_line_printer_1403.JPG"
+   }
+  ],
+  "took": "The cream case with a dark strip along the top comes from the desk printer, the green stripes and the holes down both edges from the two sheets of paper, and the one wide sheet from the big line printer. A thermometer in its mouth and a bucket of water were also sketched. The paper won: it carries both the false alarm and the truth, and needs no second object.",
+  "layers": [
+   {
+    "layer": "drivers",
+    "form": "The printer that says it is on fire",
+    "differs": "It prints its own alarm, believes it and turns red all over; then it prints its temperature, and the red drains away from the top down.",
+    "rarity": "epic",
+    "sketch": "lp0-on-fire-drivers",
+    "means": "lp0 is the first printer on a Linux machine. When a printer says \"error\" and gives no reason Linux knows, the driver writes \"lp0 on fire\". It is an old joke with a serious start: some early printers could really burn. The red is only fright; the 21°C is the truth.",
+    "reason": "It is a real message that people still quote, and the whole joke is there on the paper."
+   }
+  ]
+ },
+ {
+  "id": "foreshadow",
+  "name": "The cat with the early shadow",
+  "tagline": "Turned away at the box. Fed by the shadow.",
+  "idea": "coordinator",
+  "look": "An orange cat sits by a wall. Its shadow gets up without it, walks to a box marked not here, reaches in and holds up a gold fish. The cat trots after it, puts its paws on the box and gets a red cross. Then, for a moment, the two change places: the shadow is orange and the cat is dark. The fish drops off the wall, turns real, and the cat eats it.",
+  "why": "In the Foreshadow attack of 2018 the processor ran ahead of its own check. It read what a page marked not present still pointed at, and by the time the refusal came the secret was out.",
+  "source": "checked: https://lwn.net/Articles/762570/ (entries marked not present are treated as valid while the processor runs ahead; it works if the data is in the first-level cache; a guest can get past the extended page tables; the fault comes later) | checked: https://foreshadowattack.eu/ (the name, and that a virtual machine could read memory of its host and of other machines)",
+  "dup": "The ghost next door, in the Microarchitecture, is cancelled and leaves a drawer open behind it. Here the box never opens, and it is the shadow, moving ahead of its owner, that brings the secret out.",
+  "refs": [
+   {
+    "file": "refs/cat-shadow.jpg",
+    "title": "Cat shadow.jpg",
+    "author": "Tangopaso",
+    "licence": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Cat_shadow.jpg"
+   },
+   {
+    "file": "refs/cat-shadow-2.jpg",
+    "title": "Cat Shadow (5314230723).jpg",
+    "author": "Jennifer C.",
+    "licence": "CC BY 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Cat_Shadow_(5314230723).jpg"
+   },
+   {
+    "file": "refs/corinth.jpg",
+    "title": "Lovis Corinth Schattenspiele 1891.jpg",
+    "author": "Lovis Corinth",
+    "licence": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Lovis_Corinth_Schattenspiele_1891.jpg"
+   }
+  ],
+  "took": "The two photographs show that ears, a muzzle and a back are enough to tell a cat from its shadow. The pale wall with a dark shape playing on it is as in Corinth's painting. A shadow lying on the floor and hands making the shadow were also sketched. The wall won: on the floor the shadow was squashed flat, and with hands there was no owner for it to run ahead of.",
+  "layers": [
+   {
+    "layer": "ept",
+    "form": "The cat with the early shadow",
+    "differs": "The shadow leaves a second before the cat and takes a fish out of a box that stays shut; for a moment shadow and cat swap colours, and the fish becomes real.",
+    "rarity": "epic",
+    "sketch": "foreshadow-ept",
+    "means": "Foreshadow: a page table can mark a page as \"not present\", and a program that asks for it is refused. But the processor ran on before the refusal, and if the data was lying in its fastest memory, it used it. A virtual machine could read past its own walls that way. The shadow is the processor running ahead, the fish is the secret.",
+    "reason": "The attack has shadow in its name, and a shadow that arrives before its owner is just what happened."
+   }
+  ]
+ }
+]

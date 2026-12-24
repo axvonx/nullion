@@ -1,0 +1,85 @@
+[
+ {
+  "id": "lost-film",
+  "name": "The clapperboard and its copy",
+  "tagline": "Luckily, someone took it home.",
+  "look": "A big blue clapperboard on two orange feet snaps its striped arm for a take. Beside it a small one just like it sleeps in a red blanket. Then rm * appears, and the big one is eaten from the top, block by block, until one eye and one foot are left, shaking. The little one wakes, hops over in its blanket and claps, and with every clap blocks fly out and put the big one together again. One last clap, and the whole film runs past behind them: a sunrise, picture by picture.",
+  "why": "One wrong delete command nearly finished off a famous animated film, and a copy at somebody's home saved it.",
+  "means": "A true story from 1998. Somebody at an animation studio ran a delete command in the wrong place, and it ate most of a famous animated film that was still being made. The backups turned out to have been broken for weeks. The film was saved because one person had been working from home and had a copy on the computer there; it was driven back to the studio wrapped in blankets. rm is the Unix command that deletes files, and the star means everything here. The board is the film, the little one in the blanket is the copy at home.",
+  "source": "checked: https://hackernoon.com/to-infinity-and-delete (a delete command on the root folder of the film, around 90 percent of the work gone, the backups not working for about a month, a copy at home, wrapped in blankets for the car ride) and https://www.slashfilm.com/606595/the-massive-mistake-that-nearly-destroyed-toy-story-2 (rm -r -f run in the root folder, the copy belonged to someone working from home with a newborn, and was a little out of date). Accounts differ on how long the backups had been failing. Also https://en.wikipedia.org/wiki/Toy_Story_2 (90 percent of two years' work lost, backups not working for about a month, the copy of someone working from home to care for a newborn). In the drawing the copy is complete; the real one lacked a few days' work. The year 1998 was read only in a search summary of several articles.",
+  "dup": "The keep-a-copy reel sends a lost parcel again, as a routine. This is a whole body nearly lost, and saved by a copy nobody had planned on.",
+  "refs": [
+   {
+    "file": "refs/clapperboard.jpg",
+    "title": "Clapperboard (USSR).JPG",
+    "author": "Shakko",
+    "licence": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Clapperboard_(USSR).JPG"
+   },
+   {
+    "file": "refs/swaddled-votive.jpg",
+    "title": "Frontside view of a swaddled infant votive.jpg",
+    "author": "Unknown author",
+    "licence": "CC0",
+    "url": "https://commons.wikimedia.org/wiki/File:Frontside_view_of_a_swaddled_infant_votive.jpg"
+   },
+   {
+    "file": "refs/film-perforations.jpg",
+    "title": "Pellicule 35 mm perforations Lumière.JPG",
+    "author": "User:PODZO DI BORGO",
+    "licence": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Pellicule_35_mm_perforations_Lumière.JPG"
+   }
+  ],
+  "took": "The plain slate with one long arm hinged at a corner comes from the photograph of the clapperboard; the cloth drawn up round the head and crossed over in front from the old votive figure; the row of pictures between two rows of holes from the strip of film. Three ways of telling it were tried: a worm made of film that loses its pictures, a stork that brings the copy home in a bundle, and the clapperboard. The worm left nothing to recognise once it was eaten, and the stork hid the film. A clapperboard says film at once, and a small one in a blanket is plainly its copy.",
+  "layers": [
+   {
+    "layer": "userspace",
+    "form": "The clapperboard and its copy",
+    "differs": "It is deleted down to one eye and one foot, and its own small copy, warm in a blanket, claps it back together block by block. Then the rescued film runs across the picture for a moment.",
+    "rarity": "legendary",
+    "sketch": "lost-film-userspace",
+    "means": "A true story from 1998. Somebody at an animation studio ran a delete command in the wrong place, and it ate most of a famous animated film that was still being made. The backups turned out to have been broken for weeks. The film was saved because one person had been working from home and had a copy on the computer there; it was driven back to the studio wrapped in blankets. rm is the Unix command that deletes files, and the star means everything here. The board is the film, the little one in the blanket is the copy at home.",
+    "reason": "A true rescue story that people in computing still tell, and you can follow it without knowing it."
+   }
+  ]
+ },
+ {
+  "id": "leap-second",
+  "name": "The jerboa in second 60",
+  "tagline": "One hop too many.",
+  "look": "A jerboa, a desert mouse with long ears and a tufted tail, hops from stone to stone, one hop a second, with the time above it: 23:59:57, 58, 59. Then the clock says 60. In the middle of its hop it stays hanging in the air between two stones, turns over and over, faster and faster, and glows red hot. At 00:00:00 it drops onto the next stone, squashed and dizzy, and gets its breath back.",
+  "why": "Now and then the world's clocks get one second too many, and in 2012 that second sent Linux servers spinning.",
+  "means": "A leap second. The Earth turns a little unevenly, so now and then one second is added to the world's clocks, and a minute has 61 of them: after 23:59:59 comes 23:59:60. When that happened on 30 June 2012, the timers inside Linux ended up a second ahead of the clock. Programs that had asked to sleep for a moment were woken at once, again and again, so processors ran flat out doing nothing, and several big websites went down. The animal hops once a second; in second 60 there is no stone for it to land on. The last leap second so far was at the end of 2016.",
+  "source": "checked: https://en.wikipedia.org/wiki/Leap_second (23:59:60; trouble at Reddit, Mozilla, Qantas and various Linux sites after 30 June 2012; 27 leap seconds since 1972, the last on 31 December 2016) and https://lwn.net/SubscriberLink/504744/074ea424231333a8/ (the timers ran one second ahead of the clock, short waits ended at once, and the loop that made is where the load came from). In the drawing the trouble ends with the second; on the real servers it went on until the clock was set again. That setting the clock cured it was read only in a search summary of kernel mailing list posts and support pages.",
+  "dup": "The alarm clock is about the steady beat that hands out turns. This is about one beat that should not exist.",
+  "refs": [
+   {
+    "file": "refs/jerboa-leaping.jpg",
+    "title": "A jerboa leaping out of its burrow in the ground. Coloured w Wellcome V0020530.jpg",
+    "author": "Wellcome Collection",
+    "licence": "CC BY 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:A_jerboa_leaping_out_of_its_burrow_in_the_ground._Coloured_w_Wellcome_V0020530.jpg"
+   },
+   {
+    "file": "refs/leap-second-2016.png",
+    "title": "Leapsecond2016.png",
+    "author": "US Government / NIST",
+    "licence": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Leapsecond2016.png"
+   }
+  ],
+  "took": "The long hind legs, small held-up front paws and the long tail with its dark tuft come from the old print; the ears were made longer so that they show at a small size. The time is written as on the official clock that really showed 23:59:60. Two ways of telling it were tried: a round clock on legs whose hand runs wild, and an animal that hops once a second. The clock looked like others that already live here, and a wild hand is too small to notice; a hop that does not end is not.",
+  "layers": [
+   {
+    "layer": "kernel-arch",
+    "form": "The jerboa in second 60",
+    "differs": "Three calm hops, then one that never lands: it hangs over the gap, spins and glows until the extra second is over.",
+    "rarity": "epic",
+    "sketch": "leap-second-kernel-arch",
+    "means": "A leap second. The Earth turns a little unevenly, so now and then one second is added to the world's clocks, and a minute has 61 of them: after 23:59:59 comes 23:59:60. When that happened on 30 June 2012, the timers inside Linux ended up a second ahead of the clock. Programs that had asked to sleep for a moment were woken at once, again and again, so processors ran flat out doing nothing, and several big websites went down. The animal hops once a second; in second 60 there is no stone for it to land on. The last leap second so far was at the end of 2016.",
+    "reason": "A time that looks like a mistake but is real, and a fault you can see: it works itself red hot and gets nowhere."
+   }
+  ]
+ }
+]

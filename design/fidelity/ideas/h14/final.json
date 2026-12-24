@@ -1,0 +1,92 @@
+[
+ {
+  "id": "shouting-disks",
+  "name": "The shouted-at disks",
+  "tagline": "They heard you. Everyone heard you.",
+  "look": "A blue head on a stack of four spinning disks, with two thin arms that read them, and a small screen in its foot. A red howler monkey beside it cups its hands, swells its throat and shouts. The sound runs through the stack like a wave: the disks jump out of line and stop, the head squeezes its eyes shut and covers its ears, and a red block goes up on the screen. It settles, sees the second shout coming, and is shaken harder. Before the third, one arm reaches over and holds the monkey's mouth shut, and the disks spin on in peace.",
+  "why": "In 2008 an engineer shouted at a rack of disks while a colleague filmed him, and the graph beside them showed the reads and writes slowing down at each shout. A disk reads from a head that hangs a hair above a spinning plate, so a good shake is enough to make it miss.",
+  "source": "checked: https://cacm.acm.org/practice/visualizing-system-latency/ and https://www.brendangregg.com/blog/2008-12-31/unusual-disk-latency.html, the first through a search summary and the second read (two spikes of unusually slow disk work, in a streaming write test; one spike for each shout) | checked: https://www.engadget.com/2009-01-02-video-shouting-at-disk-drive-causes-high-latency-low-morale.html, through a search summary (the film of it) | from memory: how the head flies over the plate, and the big throat of howler monkeys. In the real case the disks slowed down and did not stop; the drawing makes more of it.",
+  "dup": "The disk that says done is a single drive that lies about its work. This is a stack that is honest about being scared.",
+  "refs": [
+   {
+    "file": "refs/howler-howling.jpg",
+    "title": "27776- howling howler monkey.jpg",
+    "author": "Panegyrics of Granovetter",
+    "licence": "CC BY-SA 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:27776-_howling_howler_monkey.jpg"
+   },
+   {
+    "file": "refs/platters-heads.jpg",
+    "title": "Seagate ST33232A hard disk head and platters detail.jpg",
+    "author": "Eric Gaba (Sting)",
+    "licence": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Seagate_ST33232A_hard_disk_head_and_platters_detail.jpg"
+   },
+   {
+    "file": "refs/heads-1986.jpg",
+    "title": "Têtes magnétiques déplacées par un actuateur magnétique à bobine mobile, disque dur ancien United Peripherals 1986",
+    "author": "Fil22plm",
+    "licence": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Têtes_magnétiques_déplacées_par_un_actuateur_magnétique_à_bobine_mobile_disque_dur_ancien_United_Peripherals_1986.jpg"
+   }
+  ],
+  "took": "From the howler: the round open mouth and the bearded throat. From the two drives: silver and copper plates stacked with a gap between them, and a thin arm that ends in a small head. Three ways of telling it were tried: a stack with a face, a cabinet of drives that shrink back into their slots, and a stack shaken by a noise nobody sees. The stack with a face won, because the disks themselves move out of place, and because you see who is to blame.",
+  "layers": [
+   {
+    "layer": "kernel-block",
+    "form": "The shouted-at disks",
+    "differs": "A howler monkey shouts at it twice; the wave runs through the stack and throws its disks out of line, and it holds the monkey's mouth shut before the third.",
+    "rarity": "epic",
+    "sketch": "shouting-disks-kernel-block",
+    "means": "Hard disks are mechanical, and vibration slows them down. The two red blocks on the screen are the two shouts: moments when reading and writing took much longer than usual.",
+    "reason": "A true story people still pass round, and you get it at a glance: somebody shouts, and the disks flinch."
+   }
+  ],
+  "means": "Hard disks are mechanical, and vibration slows them down. The two red blocks on the screen are the two shouts: moments when reading and writing took much longer than usual."
+ },
+ {
+  "id": "half-second-helper",
+  "name": "The half-second helper",
+  "tagline": "Such a good helper. Just a little slow today.",
+  "look": "A tired ant drags a big gold key. Behind it a green beetle with a striped, curled tail pulls an ant mask over its face, takes the other end, and lifts in perfect time. Then the clock stops: the ant and the key go grey in front of a big dial, and only the beetle moves. It slips its mask aside and puts a green tooth of its own on the key. The hand has run half a turn, 0.5 s, and everything goes on. The ant turns round, stares, and shakes the key until the mask and the green tooth jump off.",
+  "why": "Some rove beetles live in ants' nests by passing for ants, and are even fed there. In 2024 a helper who had earned trust for more than two years turned out to have hidden a back door in a small, widely used program for packing files. Somebody noticed because logging in took half a second longer than it should.",
+  "source": "checked: https://www.openwall.com/lists/oss-security/2024/03/29/4 (logging in took 0.8 seconds in place of 0.3; the back door puts a hook into the dynamic linker and waits for the login program's key check to be looked up; the slow step is what gave it away) | checked: https://en.wikipedia.org/wiki/XZ_Utils_backdoor (over two years of effort, starting in 2021, until the helper was given a maintainer's rights) | checked: https://en.wikipedia.org/wiki/Myrmecophily_in_Staphylinidae (rove beetles that ants clean and feed). The mask is ours: real ones pass mostly by smell and touch.",
+  "dup": "The cuckoo chick next door pushes in ahead of the real one, in plain sight. This one helps, wears a mask, and changes something while nobody can look. The cardboard stand-in is a placeholder and means no harm.",
+  "refs": [
+   {
+    "file": "refs/guest-feeding.jpg",
+    "title": "Interactions between Formica sanguinea and Lomechusoides strumosus.jpg",
+    "author": "Bert Hölldobler et al.",
+    "licence": "CC BY 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Interactions_between_Formica_sanguinea_and_Lomechusoides_strumosus.jpg"
+   },
+   {
+    "file": "refs/lomechusoides.jpg",
+    "title": "Lomechusoides strumosus (Fabricius, 1792).jpg",
+    "author": "URSchmidt",
+    "licence": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Lomechusoides_strumosus_(Fabricius,_1792).jpg"
+   },
+   {
+    "file": "refs/guests-of-ants.jpg",
+    "title": "Myrmecophiles (Guests of Ants) in British Isles.jpg",
+    "author": "Natural History Museum, London, Hymenoptera Section",
+    "licence": "CC BY 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Myrmecophiles_(Guests_of_Ants)_in_British_Isles.jpg"
+   }
+  ],
+  "took": "From the photographs of the real beetle: the tail of rings curled up over its back, its beaded feelers, the short wing cases, and the rust red ant with a dark round rear. Three ways of telling it were tried: two bearers of one key, a row of ants at a gate with one late, and the masked beetle alone. The key won, because it tilts when one end is late, and because a key says what is at stake.",
+  "layers": [
+   {
+    "layer": "linker",
+    "form": "The half-second helper",
+    "differs": "It wears an ant's face, helps carry the key, and while the clock stands still adds a green tooth to it; then the ant turns round.",
+    "rarity": "legendary",
+    "sketch": "half-second-linker",
+    "means": "A back door: a secret way in. The key is the login, the green tooth is the extra way in, and the stopped clock is the half second the hidden work took. The dynamic linker connects programs to the shared parts they use when they start, and that is where this one hooked itself in.",
+    "reason": "The best known near miss of recent years, and the half second that gave it away is what you watch."
+   }
+  ],
+  "means": "A back door: a secret way in. The key is the login, the green tooth is the extra way in, and the stopped clock is the half second the hidden work took. The dynamic linker connects programs to the shared parts they use when they start, and that is where this one hooked itself in."
+ }
+]
