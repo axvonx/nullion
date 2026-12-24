@@ -306,5 +306,785 @@
  "self-shrinking generator": {
   "score": 0.49,
   "confidence": 0.76
+ },
+ "xorshift64": {
+  "score": 2.03,
+  "confidence": 0.68
+ },
+ "rand48": {
+  "score": 1.4,
+  "confidence": 0.62
+ },
+ "Alea": {
+  "score": 1.15,
+  "confidence": 0.44
+ },
+ "Solitaire": {
+  "score": 1.27,
+  "confidence": 0.37
+ },
+ "Marsaglia LCG (69069)": {
+  "score": 1.74,
+  "confidence": 0.5
+ },
+ "Middle Square Weyl Sequence RNG": {
+  "score": 0.54,
+  "confidence": 0.73
+ },
+ "Complementary multiply-with-carry": {
+  "score": 0.7,
+  "confidence": 0.73
+ },
+ "Rule 30": {
+  "score": 1.53,
+  "confidence": 0.64
+ },
+ "Knuth ran": {
+  "score": 0.41,
+  "confidence": 0.8
+ },
+ "xorshiftr+": {
+  "score": 1.4,
+  "confidence": 0.64
+ },
+ "Alternating step generator": {
+  "score": 0.53,
+  "confidence": 0.74
+ },
+ "ANSI X9.31": {
+  "score": 1.38,
+  "confidence": 0.68
+ },
+ "LFSR113": {
+  "score": 1.0,
+  "confidence": 0.53
+ },
+ "Mother of All": {
+  "score": 2.43,
+  "confidence": 0.08
+ },
+ "PCG64 DXSM": {
+  "score": 0.8,
+  "confidence": 0.72
+ },
+ "ANSI X9.17 PRNG": {
+  "score": 1.07,
+  "confidence": 0.73
+ },
+ "Add-with-carry": {
+  "score": 1.31,
+  "confidence": 0.68
+ },
+ "FIPS 186 PRNG": {
+  "score": 1.04,
+  "confidence": 0.71
+ },
+ "KISS99": {
+  "score": 1.12,
+  "confidence": 0.45
+ },
+ "MCG31m1": {
+  "score": 1.32,
+  "confidence": 0.54
+ },
+ "Nisan's generator": {
+  "score": 0.45,
+  "confidence": 0.77
+ },
+ "Nisan-Wigderson generator": {
+  "score": 0.3,
+  "confidence": 0.86
+ },
+ "Quadratic congruential generator": {
+  "score": 1.29,
+  "confidence": 0.71
+ },
+ "RANECU": {
+  "score": 0.72,
+  "confidence": 0.64
+ },
+ "RSA generator": {
+  "score": 0.96,
+  "confidence": 0.66
+ },
+ "Maximally periodic reciprocals": {
+  "score": 0.85,
+  "confidence": 0.56
+ },
+ "uni32": {
+  "score": 0.37,
+  "confidence": 0.82
+ },
+ "MRG31k3p": {
+  "score": 0.58,
+  "confidence": 0.72
+ },
+ "MTGP": {
+  "score": 0.69,
+  "confidence": 0.66
+ },
+ "ARS-5": {
+  "score": 1.52,
+  "confidence": 0.22
+ },
+ "DualRand": {
+  "score": 0.41,
+  "confidence": 0.8
+ },
+ "EFIIX64": {
+  "score": 0.83,
+  "confidence": 0.55
+ },
+ "Explicit inversive congruential generator": {
+  "score": 0.37,
+  "confidence": 0.83
+ },
+ "Geffe generator": {
+  "score": 0.7,
+  "confidence": 0.72
+ },
+ "Gollmann cascade": {
+  "score": 0.41,
+  "confidence": 0.8
+ },
+ "HC-128": {
+  "score": 0.7,
+  "confidence": 0.74
+ },
+ "Impagliazzo-Nisan-Wigderson generator": {
+  "score": 0.26,
+  "confidence": 0.88
+ },
+ "LFSR258": {
+  "score": 0.84,
+  "confidence": 0.6
+ },
+ "MCG59": {
+  "score": 1.2,
+  "confidence": 0.42
+ },
+ "RANLUX++": {
+  "score": 0.6,
+  "confidence": 0.72
+ },
+ "Ranshi": {
+  "score": 1.19,
+  "confidence": 0.43
+ },
+ "RomuDuoJr": {
+  "score": 0.5,
+  "confidence": 0.74
+ },
+ "SHISHUA": {
+  "score": 0.88,
+  "confidence": 0.57
+ },
+ "SHR3": {
+  "score": 0.65,
+  "confidence": 0.68
+ },
+ "TripleRand": {
+  "score": 0.26,
+  "confidence": 0.86
+ },
+ "Twisted GFSR (TGFSR)": {
+  "score": 0.66,
+  "confidence": 0.72
+ },
+ "Tyche": {
+  "score": 0.99,
+  "confidence": 0.54
+ },
+ "Tyche-i": {
+  "score": 0.55,
+  "confidence": 0.74
+ },
+ "XDRBG": {
+  "score": 0.93,
+  "confidence": 0.54
+ },
+ "XSadd": {
+  "score": 0.96,
+  "confidence": 0.52
+ },
+ "xoshiro128+": {
+  "score": 1.77,
+  "confidence": 0.56
+ },
+ "xoshiro128++": {
+  "score": 1.39,
+  "confidence": 0.69
+ },
+ "xoshiro512++": {
+  "score": 1.22,
+  "confidence": 0.7
+ },
+ "Yasmarang": {
+  "score": 0.58,
+  "confidence": 0.69
+ },
+ "Wichmann–Hill generator": {
+  "score": 0.87,
+  "confidence": 0.74
+ },
+ "Naor–Reingold pseudorandom function": {
+  "score": 0.38,
+  "confidence": 0.82
+ },
+ "Coveyou": {
+  "score": 0.72,
+  "confidence": 0.64
+ },
+ "Fishman18": {
+  "score": 0.46,
+  "confidence": 0.78
+ },
+ "Fishman20": {
+  "score": 0.41,
+  "confidence": 0.8
+ },
+ "Fishman2x": {
+  "score": 0.57,
+  "confidence": 0.74
+ },
+ "GFSR4": {
+  "score": 0.52,
+  "confidence": 0.74
+ },
+ "Knuth ran2": {
+  "score": 0.63,
+  "confidence": 0.69
+ },
+ "Knuth ran2002": {
+  "score": 0.58,
+  "confidence": 0.72
+ },
+ "L'Ecuyer21": {
+  "score": 0.81,
+  "confidence": 0.7
+ },
+ "ranf": {
+  "score": 0.61,
+  "confidence": 0.7
+ },
+ "SLATEC": {
+  "score": 0.37,
+  "confidence": 0.82
+ },
+ "transputer": {
+  "score": 0.32,
+  "confidence": 0.84
+ },
+ "TT800": {
+  "score": 0.42,
+  "confidence": 0.8
+ },
+ "Waterman14": {
+  "score": 0.56,
+  "confidence": 0.73
+ },
+ "ZUF": {
+  "score": 0.44,
+  "confidence": 0.78
+ },
+ "uni": {
+  "score": 0.59,
+  "confidence": 0.72
+ },
+ "VAX": {
+  "score": 0.32,
+  "confidence": 0.85
+ },
+ "Generalized inversive congruential generator": {
+  "score": 0.48,
+  "confidence": 0.76
+ },
+ "Summation generator": {
+  "score": 0.37,
+  "confidence": 0.84
+ },
+ "Vector inversion generator": {
+  "score": 0.2,
+  "confidence": 0.92
+ },
+ "SEAL": {
+  "score": 0.68,
+  "confidence": 0.68
+ },
+ "SOSEMANUK": {
+  "score": 0.4,
+  "confidence": 0.82
+ },
+ "Stop-and-go generator": {
+  "score": 0.51,
+  "confidence": 0.76
+ },
+ "Super-Duper": {
+  "score": 0.82,
+  "confidence": 0.58
+ },
+ "Trivium": {
+  "score": 1.06,
+  "confidence": 0.69
+ },
+ "lehmer64": {
+  "score": 1.24,
+  "confidence": 0.64
+ },
+ "mulberry32": {
+  "score": 0.67,
+  "confidence": 0.66
+ },
+ "sfc32": {
+  "score": 0.97,
+  "confidence": 0.73
+ },
+ "wyrand": {
+  "score": 0.75,
+  "confidence": 0.62
+ },
+ "aesctr": {
+  "score": 2.0,
+  "confidence": 0.36
+ },
+ "CMWC4096": {
+  "score": 0.68,
+  "confidence": 0.66
+ },
+ "JKISS": {
+  "score": 0.85,
+  "confidence": 0.7
+ },
+ "JKISS32": {
+  "score": 0.65,
+  "confidence": 0.68
+ },
+ "JLKISS64": {
+  "score": 0.99,
+  "confidence": 0.7
+ },
+ "LFIB4": {
+  "score": 0.7,
+  "confidence": 0.66
+ },
+ "Mitchell-Moore": {
+  "score": 0.68,
+  "confidence": 0.66
+ },
+ "MWC1616": {
+  "score": 0.56,
+  "confidence": 0.74
+ },
+ "ran2": {
+  "score": 1.26,
+  "confidence": 0.64
+ },
+ "RANLUX48": {
+  "score": 0.61,
+  "confidence": 0.7
+ },
+ "TinyMT64": {
+  "score": 0.81,
+  "confidence": 0.74
+ },
+ "WELL1024a": {
+  "score": 1.01,
+  "confidence": 0.68
+ },
+ "xoroshiro64*": {
+  "score": 1.44,
+  "confidence": 0.68
+ },
+ "xoroshiro64**": {
+  "score": 1.52,
+  "confidence": 0.65
+ },
+ "xorrot128": {
+  "score": 1.55,
+  "confidence": 0.46
+ },
+ "xorshift1024+": {
+  "score": 1.28,
+  "confidence": 0.7
+ },
+ "gjrand": {
+  "score": 1.31,
+  "confidence": 0.36
+ },
+ "komirand": {
+  "score": 0.95,
+  "confidence": 0.5
+ },
+ "xorshift7": {
+  "score": 1.36,
+  "confidence": 0.69
+ },
+ "CryptMT": {
+  "score": 0.61,
+  "confidence": 0.7
+ },
+ "MUGI": {
+  "score": 0.51,
+  "confidence": 0.76
+ },
+ "a5rand": {
+  "score": 1.72,
+  "confidence": 0.16
+ },
+ "aesdec2": {
+  "score": 0.6,
+  "confidence": 0.72
+ },
+ "ara32": {
+  "score": 1.02,
+  "confidence": 0.48
+ },
+ "arata": {
+  "score": 0.64,
+  "confidence": 0.7
+ },
+ "arx32": {
+  "score": 0.9,
+  "confidence": 0.7
+ },
+ "arxfw16": {
+  "score": 1.05,
+  "confidence": 0.48
+ },
+ "arxfw8ex": {
+  "score": 0.41,
+  "confidence": 0.8
+ },
+ "biski16": {
+  "score": 0.89,
+  "confidence": 0.55
+ },
+ "biski32": {
+  "score": 0.97,
+  "confidence": 0.52
+ },
+ "biski64": {
+  "score": 0.91,
+  "confidence": 0.55
+ },
+ "biski8": {
+  "score": 0.81,
+  "confidence": 0.63
+ },
+ "CHIP-32": {
+  "score": 0.67,
+  "confidence": 0.67
+ },
+ "chip64": {
+  "score": 0.85,
+  "confidence": 0.58
+ },
+ "combMRG96": {
+  "score": 0.5,
+  "confidence": 0.76
+ },
+ "Coveyou128": {
+  "score": 0.7,
+  "confidence": 0.66
+ },
+ "Coveyou64": {
+  "score": 0.76,
+  "confidence": 0.64
+ },
+ "CWG64": {
+  "score": 0.73,
+  "confidence": 0.62
+ },
+ "Dandelion128": {
+  "score": 0.45,
+  "confidence": 0.78
+ },
+ "Dandelion32": {
+  "score": 0.55,
+  "confidence": 0.71
+ },
+ "Dandelion64": {
+  "score": 0.63,
+  "confidence": 0.7
+ },
+ "efiix64x48": {
+  "score": 0.64,
+  "confidence": 0.72
+ },
+ "flea32x1": {
+  "score": 0.6,
+  "confidence": 0.72
+ },
+ "fwfarx128ctr": {
+  "score": 0.7,
+  "confidence": 0.67
+ },
+ "fwfarx256ctr": {
+  "score": 1.08,
+  "confidence": 0.47
+ },
+ "ghsc128": {
+  "score": 0.76,
+  "confidence": 0.64
+ },
+ "ghsc256": {
+  "score": 0.84,
+  "confidence": 0.56
+ },
+ "ghsc64": {
+  "score": 1.12,
+  "confidence": 0.45
+ },
+ "GJrand64": {
+  "score": 1.2,
+  "confidence": 0.41
+ },
+ "gmwc128": {
+  "score": 0.35,
+  "confidence": 0.84
+ },
+ "ibaa": {
+  "score": 1.3,
+  "confidence": 0.33
+ },
+ "konadare192": {
+  "score": 0.64,
+  "confidence": 0.68
+ },
+ "L64X128": {
+  "score": 0.62,
+  "confidence": 0.7
+ },
+ "MELG19937": {
+  "score": 2.25,
+  "confidence": 0.0
+ },
+ "MELG44497": {
+  "score": 1.08,
+  "confidence": 0.5
+ },
+ "MELG607": {
+  "score": 0.62,
+  "confidence": 0.71
+ },
+ "Deng-Lin MRG 2": {
+  "score": 0.22,
+  "confidence": 0.9
+ },
+ "Deng-Lin MRG 4": {
+  "score": 0.2,
+  "confidence": 0.91
+ },
+ "mtc64hi": {
+  "score": 0.76,
+  "confidence": 0.64
+ },
+ "mtc8": {
+  "score": 1.85,
+  "confidence": 0.07
+ },
+ "mularx256": {
+  "score": 2.19,
+  "confidence": 0.18
+ },
+ "mwc128": {
+  "score": 0.93,
+  "confidence": 0.72
+ },
+ "mwc128x": {
+  "score": 0.9,
+  "confidence": 0.72
+ },
+ "mwc128xxa32": {
+  "score": 0.52,
+  "confidence": 0.74
+ },
+ "mwc1616p": {
+  "score": 0.57,
+  "confidence": 0.73
+ },
+ "mwc1616x": {
+  "score": 0.57,
+  "confidence": 0.72
+ },
+ "mwc16_32": {
+  "score": 0.64,
+  "confidence": 0.68
+ },
+ "mwc16x6": {
+  "score": 0.86,
+  "confidence": 0.7
+ },
+ "mwc192": {
+  "score": 0.72,
+  "confidence": 0.64
+ },
+ "mwc2110_u64": {
+  "score": 0.55,
+  "confidence": 0.74
+ },
+ "MWC256": {
+  "score": 0.64,
+  "confidence": 0.69
+ },
+ "MWC256XXA64": {
+  "score": 0.42,
+  "confidence": 0.8
+ },
+ "MWC3232X": {
+  "score": 0.71,
+  "confidence": 0.72
+ },
+ "MWC32X": {
+  "score": 0.69,
+  "confidence": 0.74
+ },
+ "MWC32XXA8": {
+  "score": 0.53,
+  "confidence": 0.75
+ },
+ "MWC40XXA8": {
+  "score": 0.41,
+  "confidence": 0.8
+ },
+ "MWC4159_U64": {
+  "score": 0.61,
+  "confidence": 0.69
+ },
+ "MWC4691": {
+  "score": 0.65,
+  "confidence": 0.66
+ },
+ "MWC64X": {
+  "score": 0.58,
+  "confidence": 0.72
+ },
+ "MWC8222": {
+  "score": 0.6,
+  "confidence": 0.7
+ },
+ "MZRAN13": {
+  "score": 1.02,
+  "confidence": 0.48
+ },
+ "r1279": {
+  "score": 1.82,
+  "confidence": 0.43
+ },
+ "ranlim32": {
+  "score": 0.95,
+  "confidence": 0.53
+ },
+ "ranq1": {
+  "score": 1.48,
+  "confidence": 0.5
+ },
+ "ranq2": {
+  "score": 1.32,
+  "confidence": 0.54
+ },
+ "rc4ok": {
+  "score": 1.53,
+  "confidence": 0.22
+ },
+ "RomuMono": {
+  "score": 1.75,
+  "confidence": 0.12
+ },
+ "RomuTrio": {
+  "score": 0.77,
+  "confidence": 0.63
+ },
+ "sapparot": {
+  "score": 1.36,
+  "confidence": 0.32
+ },
+ "seiran128": {
+  "score": 0.74,
+  "confidence": 0.64
+ },
+ "SFC16": {
+  "score": 0.7,
+  "confidence": 0.66
+ },
+ "stormdrop": {
+  "score": 0.47,
+  "confidence": 0.79
+ },
+ "TinyMT32": {
+  "score": 0.94,
+  "confidence": 0.73
+ },
+ "tt1600mrt": {
+  "score": 0.92,
+  "confidence": 0.56
+ },
+ "tylo64": {
+  "score": 1.45,
+  "confidence": 0.27
+ },
+ "ultra": {
+  "score": 1.1,
+  "confidence": 0.45
+ },
+ "v3b": {
+  "score": 1.0,
+  "confidence": 0.52
+ },
+ "w1rand": {
+  "score": 1.05,
+  "confidence": 0.5
+ },
+ "Weyl": {
+  "score": 0.97,
+  "confidence": 0.67
+ },
+ "wob2m": {
+  "score": 0.6,
+  "confidence": 0.68
+ },
+ "xabc8": {
+  "score": 0.95,
+  "confidence": 0.5
+ },
+ "xormix32": {
+  "score": 0.81,
+  "confidence": 0.58
+ },
+ "xoroshiro1024st": {
+  "score": 1.18,
+  "confidence": 0.71
+ },
+ "xoroshiro1024stst": {
+  "score": 0.82,
+  "confidence": 0.7
+ },
+ "xoroshiro32": {
+  "score": 1.54,
+  "confidence": 0.64
+ },
+ "xoroshiro32++": {
+  "score": 1.27,
+  "confidence": 0.72
+ },
+ "xoroshiro64++": {
+  "score": 1.24,
+  "confidence": 0.72
+ },
+ "xorshift128pp": {
+  "score": 1.71,
+  "confidence": 0.6
+ },
+ "xorshift160": {
+  "score": 0.97,
+  "confidence": 0.73
+ },
+ "xorshift96": {
+  "score": 1.01,
+  "confidence": 0.74
+ },
+ "Ziff98": {
+  "score": 0.68,
+  "confidence": 0.67
  }
 }

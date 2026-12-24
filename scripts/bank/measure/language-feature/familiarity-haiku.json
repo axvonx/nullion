@@ -202,5 +202,230 @@
  },
  "Void safety": {
   "score": 1.0
+ },
+ "User-defined function": {
+  "score": 5.0
+ },
+ "#include": {
+  "score": 4.0
+ },
+ "Comments": {
+  "score": 6.0
+ },
+ "Function declaration": {
+  "score": 4.0
+ },
+ "Greater-than operator": {
+  "score": 4.0
+ },
+ "Greater-or-equal operator": {
+  "score": 3.0
+ },
+ "Integer": {
+  "score": 6.0
+ },
+ "Less-than operator": {
+  "score": 4.0
+ },
+ "Logical AND operator": {
+  "score": 3.0
+ },
+ "Logical OR operator": {
+  "score": 3.0
+ },
+ "String": {
+  "score": 6.0
+ },
+ "break": {
+  "score": 5.0
+ },
+ "Doc comment": {
+  "score": 3.0
+ },
+ "return": {
+  "score": 6.0
+ },
+ "while": {
+  "score": 5.0
+ },
+ "Power operator": {
+  "score": 2.0
+ },
+ "Arrow function": {
+  "score": 3.0
+ },
+ "Primitive types": {
+  "score": 2.0
+ },
+ "Class declaration": {
+  "score": 4.0
+ },
+ "Class type": {
+  "score": 2.0
+ },
+ "Concatenation": {
+  "score": 3.0
+ },
+ "Data members": {
+  "score": 2.0
+ },
+ "Immutable variable": {
+  "score": 3.0
+ },
+ "Default constructor": {
+  "score": 1.0
+ },
+ "Derived class": {
+  "score": 2.0
+ },
+ "Escape sequence": {
+  "score": 3.0
+ },
+ "Explicit conversion": {
+  "score": 2.0
+ },
+ "Float literal": {
+  "score": 2.0
+ },
+ "Floating-point": {
+  "score": 5.0
+ },
+ "Fundamental types": {
+  "score": 2.0
+ },
+ "Integer Literals": {
+  "score": 2.0
+ },
+ "Iteration statements": {
+  "score": 2.0
+ },
+ "Jump statements": {
+  "score": 1.0
+ },
+ "Less-than-or-equal operator": {
+  "score": 3.0
+ },
+ "Member access": {
+  "score": 2.0
+ },
+ "Member function": {
+  "score": 2.0
+ },
+ "Namespace declaration": {
+  "score": 2.0
+ },
+ "Nested classes": {
+  "score": 1.0
+ },
+ "Object": {
+  "score": 5.0
+ },
+ "Operator precedence": {
+  "score": 2.0
+ },
+ "Record": {
+  "score": 3.0
+ },
+ "Remainder division": {
+  "score": 3.0
+ },
+ "Undefined behavior": {
+  "score": 1.0
+ },
+ "Vectors": {
+  "score": 3.0
+ },
+ "asm": {
+  "score": 1.0
+ },
+ "auto": {
+  "score": 3.0
+ },
+ "delete": {
+  "score": 3.0
+ },
+ "Range-based for loop": {
+  "score": 3.0
+ },
+ "Boolean literals": {
+  "score": 2.0
+ },
+ "undefined": {
+  "score": 3.0
+ },
+ "HAVING": {
+  "score": 2.0
+ },
+ "Abstract data types": {
+  "score": 3.0
+ },
+ "Implicit typing": {
+  "score": 3.0
+ },
+ "Multiple values": {
+  "score": 2.0
+ },
+ "Default field values": {
+  "score": 1.0
+ },
+ "Default initialization": {
+  "score": 2.0
+ },
+ "SIZE": {
+  "score": 0.0
+ },
+ "Wrapping Addition": {
+  "score": 0.0
+ },
+ "Wrapping Multiplication": {
+  "score": 0.0
+ },
+ "Wrapping Subtraction": {
+  "score": 0.0
+ },
+ "pub": {
+  "score": 1.0
+ },
+ "Switch expressions": {
+  "score": 2.0
+ },
+ "Nullary constructor": {
+  "score": 1.0
+ },
+ "%INCLUDE": {
+  "score": 0.0
+ },
+ "Constant expressions": {
+  "score": 2.0
+ },
+ "OVERFLOW": {
+  "score": 0.0
+ },
+ "Panic handler": {
+  "score": 0.0
+ },
+ "Coercion": {
+  "score": 3.0
+ },
+ "rank": {
+  "score": 0.0
+ },
+ "resume": {
+  "score": 1.0
+ },
+ "Template for": {
+  "score": 1.0
+ },
+ "Type compatibility": {
+  "score": 1.0
+ },
+ "Constant initialization": {
+  "score": 1.0
+ },
+ "Error return traces": {
+  "score": 0.0
+ },
+ "SUBSCRIPTRANGE": {
+  "score": 0.0
  }
 }

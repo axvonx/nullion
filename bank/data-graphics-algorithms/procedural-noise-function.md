@@ -22,8 +22,6 @@ id: procedural-noise-function · domain: data-graphics-algorithms · status: app
 ## Race condition
 - Wavelet turbulence (auto)
 - Squirrel noise (auto)
-- Anisotropic noise (auto)
-- Better gradient noise (auto)
 
 ## Heisenbug
 - OpenSimplex2S (auto)
@@ -63,6 +61,8 @@ id: procedural-noise-function · domain: data-graphics-algorithms · status: app
 - Cyclostationary Gabor noise (auto)
 - Lattice convolution noise (auto)
 - Uber noise (auto)
+- Anisotropic noise (auto)
+- Better gradient noise (auto)
 
 ## Bit Flip
 - curl noise

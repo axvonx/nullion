@@ -3,5 +3,10 @@
   "title": "using jq",
   "verdict": "own",
   "about": "jq, the JSON command-line processor, for querying JSON"
+ },
+ "Ruff": {
+  "title": "ruff format",
+  "verdict": "own",
+  "about": "Ruff's code formatter command for Python"
  }
 }

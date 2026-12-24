@@ -23,5 +23,20 @@
   "title": "Windows_10X",
   "verdict": "own",
   "about": "Discontinued Windows 10X edition for dual-screen devices"
+ },
+ "Windows 10": {
+  "title": "Windows_10_version_history",
+  "verdict": "parent",
+  "about": "Version history of Windows 10 releases"
+ },
+ "Windows 11": {
+  "title": "Windows_11_version_history",
+  "verdict": "parent",
+  "about": "Version history of Windows 11 releases"
+ },
+ "Windows 9x": {
+  "title": "Windows_9x",
+  "verdict": "own",
+  "about": "Windows 9x family of consumer Windows versions"
  }
 }

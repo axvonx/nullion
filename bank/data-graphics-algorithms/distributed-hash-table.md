@@ -15,14 +15,11 @@ id: distributed-hash-table · domain: data-graphics-algorithms · status: approv
 - IPFS Kademlia DHT | IPFS DHT | IPFS (auto)
 - Riak | Riak KV | Basho Riak (auto)
 - S/Kademlia (auto)
-- Freenet (auto)
 
 ## Memory leak
 - Voldemort | Project Voldemort (auto)
 - P-Grid (auto)
 - Kad network (auto)
-- GlusterFS DHT (auto)
-- Holochain (auto)
 
 ## Race condition
 - OpenDHT (auto)
@@ -43,14 +40,6 @@ id: distributed-hash-table · domain: data-graphics-algorithms · status: approv
 - I2P NetDB | I2P network database (auto)
 - Meghdoot (auto)
 - ZHT | zero-hop distributed hash table (auto)
-- GNUnet (auto)
-- Beehive (auto)
-- HyperDHT (auto)
-- OneHop (auto)
-- Open Chord (auto)
-- RELOAD | Resource Location and Discovery (auto)
-- Swarm (auto)
-- TON DHT | The Open Network DHT (auto)
 
 ## Heisenbug
 - Symphony (auto)
@@ -112,6 +101,17 @@ id: distributed-hash-table · domain: data-graphics-algorithms · status: approv
 - P-Ring (auto)
 - Whānau (auto)
 - Znet (auto)
+- Freenet (auto)
+- GlusterFS DHT (auto)
+- Holochain (auto)
+- GNUnet (auto)
+- Beehive (auto)
+- HyperDHT (auto)
+- OneHop (auto)
+- Open Chord (auto)
+- RELOAD | Resource Location and Discovery (auto)
+- Swarm (auto)
+- TON DHT | The Open Network DHT (auto)
 
 ## Bit Flip
 - Overnet

@@ -2018,5 +2018,49 @@
  "SmackLabelIPOut": {
   "score": 0.29,
   "confidence": 0.86
+ },
+ "IOReadBandwidthMax": {
+  "score": 1.24,
+  "confidence": 0.67
+ },
+ "IOWriteBandwidthMax": {
+  "score": 1.34,
+  "confidence": 0.61
+ },
+ "BlockIODeviceWeight": {
+  "score": 1.04,
+  "confidence": 0.68
+ },
+ "BlockIOReadBandwidth": {
+  "score": 1.03,
+  "confidence": 0.65
+ },
+ "BlockIOWriteBandwidth": {
+  "score": 1.15,
+  "confidence": 0.65
+ },
+ "IOReadIOPSMax": {
+  "score": 1.1,
+  "confidence": 0.67
+ },
+ "IOWriteIOPSMax": {
+  "score": 0.88,
+  "confidence": 0.55
+ },
+ "StartupCPUShares": {
+  "score": 1.03,
+  "confidence": 0.5
+ },
+ "MountImage": {
+  "score": 0.93,
+  "confidence": 0.56
+ },
+ "IODeviceLatencyTargetSec": {
+  "score": 0.71,
+  "confidence": 0.64
+ },
+ "StartupBlockIOWeight": {
+  "score": 0.82,
+  "confidence": 0.59
  }
 }

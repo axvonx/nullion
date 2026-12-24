@@ -32,7 +32,6 @@ id: unix-signal · domain: os-systems · status: approved
 
 ## Race condition
 - SIGLIBRT | LIBRT (auto)
-- SIGSELECT (auto)
 
 ## Heisenbug
 - SIGTHR | THR (auto)
@@ -79,6 +78,7 @@ id: unix-signal · domain: os-systems · status: approved
 - SIGRECONFIG (auto)
 - SIGSHUTDN (auto)
 - SIGWINDOW (auto)
+- SIGSELECT (auto)
 
 ## Bit Flip
 - SIGDANGER

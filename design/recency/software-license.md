@@ -1,6 +1,6 @@
 # Recency: software-license (Name a software license)
 
-500 answers (the owner's picks left out), compared with themselves two years ago. Nothing here edits the bank: `score.py --recency --apply` does, for the lines in section 1.
+990 answers (the owner's picks left out), compared with themselves two years ago. Nothing here edits the bank: `score.py --recency --apply` does, for the lines in section 1.
 
 ## 1. Lifted one tier by a confirmed rise (0; 0 would move in the bank)
 
@@ -18,8 +18,9 @@
 - **MIT** (Off-by-one today) — hn "mit licensed": 663 in the two years to 2024-12, 1,951 since (1,358 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
 - **Zed** (Heisenbug today) — hn "zed + license": 23 in the two years to 2024-12, 76 since (37 of them in the last 12 months) (a context query, and Wikipedia does not agree)
 
-## 4. Fallen (report only, by the owner's rule) (3)
+## 4. Fallen (report only, by the owner's rule) (4)
 
+- **Python License** (Null pointer exception today) — wiki Python_License: 520 -> 104 readers a month
 - **NUnit** (Memory leak today) — wiki NUnit: 378 -> 93 readers a month
 - **Business Source License** (Race condition today) — hn "busl + license": 124 -> 47
 - **Python Software Foundation License** (Heisenbug today) — wiki Python_Software_Foundation_License: 1,601 -> 425 readers a month

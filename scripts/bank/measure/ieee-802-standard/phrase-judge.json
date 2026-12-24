@@ -38,5 +38,15 @@
   "title": "10gbase-t",
   "verdict": "own",
   "about": "10GBASE-T 10 gigabit Ethernet over twisted pair"
+ },
+ "IEEE 802.11r": {
+  "title": "802.11r",
+  "verdict": "own",
+  "about": "802.11r fast roaming Wi-Fi setting on routers/APs"
+ },
+ "IEEE 802.11bf": {
+  "title": "wifi sensing",
+  "verdict": "parent",
+  "about": "using WiFi signals to sense motion/presence"
  }
 }

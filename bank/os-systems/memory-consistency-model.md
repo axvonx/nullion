@@ -33,14 +33,6 @@ id: memory-consistency-model · domain: os-systems · status: approved
 - z/Architecture memory model | s390x memory model (auto)
 - UPC memory consistency model | A Proposal for a UPC Memory Consistency Model (auto)
 - RISC-V Ztso | RISC-V TSO (auto)
-- Chapel memory consistency model (auto)
-- IBM 370 memory model (auto)
-- Kotlin memory model (auto)
-- MIPS memory model (auto)
-- Metal memory model (auto)
-- SYCL memory model (auto)
-- WeakestMO (auto)
-- WebGPU memory model (auto)
 
 ## Heisenbug
 - AMDGPU memory model (auto)
@@ -108,6 +100,14 @@ id: memory-consistency-model · domain: os-systems · status: approved
 - Titanium memory model (auto)
 - Local DRF (auto)
 - view-based consistency (auto)
+- Chapel memory consistency model (auto)
+- IBM 370 memory model (auto)
+- Kotlin memory model (auto)
+- MIPS memory model (auto)
+- Metal memory model (auto)
+- SYCL memory model (auto)
+- WeakestMO (auto)
+- WebGPU memory model (auto)
 
 ## Bit Flip
 - entry consistency

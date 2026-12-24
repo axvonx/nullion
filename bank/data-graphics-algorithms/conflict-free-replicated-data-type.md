@@ -17,11 +17,15 @@ id: conflict-free-replicated-data-type · domain: data-graphics-algorithms · st
 - OR-Set | Observed-remove set | CmRDT OR-Set | CRDT.Cm.ORSet | CvRDT OR-Set | CRDT.Cv.ORSet | Add-wins set | AWORSet | RWORSet (auto)
 - counter (auto)
 - RW-Set | Remove-wins set (auto)
+- Add-wins map (auto)
+- LWW-Map | Last-Writer-Wins Map (auto)
+- Flag (auto)
 
 ## Memory leak
 - Op-based counter | CRDT.Cm.Counter (auto)
 - OR-Map | Observed-Remove Map (auto)
 - Resettable counter (auto)
+- IVar (auto)
 
 ## Race condition
 - Max-register | CRDT.Cv.Max (auto)
@@ -30,15 +34,6 @@ id: conflict-free-replicated-data-type · domain: data-graphics-algorithms · st
 - Enable-wins flag | EW-Flag (auto)
 - Optimized OR-Set (auto)
 - U-Set (auto)
-- Add-wins map (auto)
-- Causal CRDT (auto)
-- Eg-walker | Event Graph Walker (auto)
-- G-Map (auto)
-- LWW-Map | Last-Writer-Wins Map (auto)
-- Merkle-CRDT (auto)
-- Recursive resets map (auto)
-- Remove-wins map (auto)
-- Flag (auto)
 
 ## Heisenbug
 - Riak DT map | Riak data type map (auto)
@@ -83,8 +78,13 @@ id: conflict-free-replicated-data-type · domain: data-graphics-algorithms · st
 - Riak EMCNTR | EMCounter (auto)
 - Sync9 (auto)
 - AWLWWMap (auto)
-- IVar (auto)
 - RGATreeSplit (auto)
+- Causal CRDT (auto)
+- Eg-walker | Event Graph Walker (auto)
+- G-Map (auto)
+- Merkle-CRDT (auto)
+- Recursive resets map (auto)
+- Remove-wins map (auto)
 
 ## Bit Flip
 - Kleppmann's replicated tree

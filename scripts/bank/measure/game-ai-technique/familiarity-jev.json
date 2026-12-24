@@ -374,5 +374,433 @@
  "pushdown automaton": {
   "score": 0.96,
   "confidence": 0.71
+ },
+ "Rainbow DQN": {
+  "score": 0.89,
+  "confidence": 0.7
+ },
+ "Belief-Desire-Intention": {
+  "score": 1.73,
+  "confidence": 0.66
+ },
+ "Endgame solving": {
+  "score": 1.77,
+  "confidence": 0.55
+ },
+ "Fuzzy state machine": {
+  "score": 1.5,
+  "confidence": 0.67
+ },
+ "Information set Monte Carlo tree search": {
+  "score": 0.84,
+  "confidence": 0.74
+ },
+ "Narrative planning": {
+  "score": 1.3,
+  "confidence": 0.72
+ },
+ "occupancy map": {
+  "score": 2.11,
+  "confidence": 0.66
+ },
+ "Regret matching": {
+  "score": 0.85,
+  "confidence": 0.74
+ },
+ "Smart objects": {
+  "score": 1.81,
+  "confidence": 0.48
+ },
+ "Tactical waypoints": {
+  "score": 2.26,
+  "confidence": 0.57
+ },
+ "Opponent modeling": {
+  "score": 2.09,
+  "confidence": 0.7
+ },
+ "AI level of detail": {
+  "score": 1.36,
+  "confidence": 0.52
+ },
+ "Arrive": {
+  "score": 1.96,
+  "confidence": 0.64
+ },
+ "Evade": {
+  "score": 1.89,
+  "confidence": 0.45
+ },
+ "Futility pruning": {
+  "score": 0.99,
+  "confidence": 0.72
+ },
+ "Go-Explore": {
+  "score": 0.66,
+  "confidence": 0.66
+ },
+ "HyperNEAT": {
+  "score": 0.74,
+  "confidence": 0.74
+ },
+ "Leader following": {
+  "score": 2.15,
+  "confidence": 0.56
+ },
+ "PUCT": {
+  "score": 1.46,
+  "confidence": 0.24
+ },
+ "ProbCut": {
+  "score": 0.57,
+  "confidence": 0.72
+ },
+ "Safe interval path planning": {
+  "score": 0.56,
+  "confidence": 0.72
+ },
+ "Singular extensions": {
+  "score": 0.36,
+  "confidence": 0.82
+ },
+ "Video PreTraining": {
+  "score": 0.69,
+  "confidence": 0.66
+ },
+ "All-moves-as-first": {
+  "score": 0.53,
+  "confidence": 0.74
+ },
+ "Expert iteration": {
+  "score": 0.63,
+  "confidence": 0.7
+ },
+ "Nested Monte Carlo search": {
+  "score": 0.61,
+  "confidence": 0.7
+ },
+ "Progressive bias": {
+  "score": 0.4,
+  "confidence": 0.81
+ },
+ "Progressive widening": {
+  "score": 0.58,
+  "confidence": 0.72
+ },
+ "Reciprocal velocity obstacles": {
+  "score": 1.13,
+  "confidence": 0.72
+ },
+ "rtNEAT": {
+  "score": 0.5,
+  "confidence": 0.76
+ },
+ "Fringe search": {
+  "score": 0.77,
+  "confidence": 0.64
+ },
+ "AlphaStar league training": {
+  "score": 1.11,
+  "confidence": 0.7
+ },
+ "OpenAI Gym": {
+  "score": 1.3,
+  "confidence": 0.64
+ },
+ "Best node search": {
+  "score": 0.69,
+  "confidence": 0.64
+ },
+ "Collaborative diffusion": {
+  "score": 0.48,
+  "confidence": 0.78
+ },
+ "SSS*": {
+  "score": 0.42,
+  "confidence": 0.78
+ },
+ "Neural Replicator Dynamics": {
+  "score": 0.2,
+  "confidence": 0.92
+ },
+ "ReBeL": {
+  "score": 1.03,
+  "confidence": 0.66
+ },
+ "Anytime Repairing A*": {
+  "score": 0.77,
+  "confidence": 0.71
+ },
+ "Determinization": {
+  "score": 1.67,
+  "confidence": 0.57
+ },
+ "Double oracle": {
+  "score": 0.65,
+  "confidence": 0.69
+ },
+ "dual utility reasoner": {
+  "score": 0.35,
+  "confidence": 0.84
+ },
+ "Fictitious play": {
+  "score": 0.9,
+  "confidence": 0.76
+ },
+ "Funnel algorithm": {
+  "score": 0.63,
+  "confidence": 0.7
+ },
+ "Generative adversarial imitation learning": {
+  "score": 0.53,
+  "confidence": 0.74
+ },
+ "Infinite Axis Utility System": {
+  "score": 0.51,
+  "confidence": 0.76
+ },
+ "Rolling horizon evolutionary algorithm": {
+  "score": 0.44,
+  "confidence": 0.8
+ },
+ "Continuum crowds": {
+  "score": 0.61,
+  "confidence": 0.7
+ },
+ "Cooperative A*": {
+  "score": 0.63,
+  "confidence": 0.69
+ },
+ "Ghost in the Minecraft (GITM)": {
+  "score": 0.42,
+  "confidence": 0.79
+ },
+ "Context steering": {
+  "score": 0.75,
+  "confidence": 0.74
+ },
+ "Detour Crowd": {
+  "score": 1.25,
+  "confidence": 0.62
+ },
+ "Velocity obstacles": {
+  "score": 1.48,
+  "confidence": 0.68
+ },
+ "ACT-R": {
+  "score": 0.77,
+  "confidence": 0.75
+ },
+ "Actor-critic algorithm": {
+  "score": 1.49,
+  "confidence": 0.65
+ },
+ "Flow Field Tiles": {
+  "score": 1.14,
+  "confidence": 0.76
+ },
+ "Dual-Utility Reasoning": {
+  "score": 0.35,
+  "confidence": 0.84
+ },
+ "Anticipatory Collision Avoidance": {
+  "score": 1.04,
+  "confidence": 0.62
+ },
+ "Hierarchical Portfolio Search": {
+  "score": 0.22,
+  "confidence": 0.9
+ },
+ "ORCA (RVO)": {
+  "score": 1.14,
+  "confidence": 0.72
+ },
+ "StateTree": {
+  "score": 1.64,
+  "confidence": 0.51
+ },
+ "Subgoal Graphs for Fast Optimal Pathfinding": {
+  "score": 0.44,
+  "confidence": 0.78
+ },
+ "MTD(f)": {
+  "score": 0.31,
+  "confidence": 0.84
+ },
+ "Paranoid algorithm": {
+  "score": 0.7,
+  "confidence": 0.72
+ },
+ "Player-experience modeling": {
+  "score": 1.26,
+  "confidence": 0.73
+ },
+ "Soar": {
+  "score": 0.87,
+  "confidence": 0.74
+ },
+ "Crytek's Target Tracks Perception System": {
+  "score": 0.48,
+  "confidence": 0.76
+ },
+ "Interest Search": {
+  "score": 1.05,
+  "confidence": 0.48
+ },
+ "Smart Zones": {
+  "score": 0.7,
+  "confidence": 0.64
+ },
+ "A Behavior Language": {
+  "score": 0.61,
+  "confidence": 0.69
+ },
+ "Deep CFR": {
+  "score": 0.79,
+  "confidence": 0.73
+ },
+ "Helbing social force model": {
+  "score": 0.55,
+  "confidence": 0.74
+ },
+ "Lemke-Howson algorithm": {
+  "score": 0.15,
+  "confidence": 0.93
+ },
+ "Lifelong Planning A*": {
+  "score": 0.72,
+  "confidence": 0.66
+ },
+ "Mass AI": {
+  "score": 0.52,
+  "confidence": 0.74
+ },
+ "MA-POCA": {
+  "score": 0.18,
+  "confidence": 0.92
+ },
+ "Neural Fictitious Self-Play (NFSP)": {
+  "score": 0.62,
+  "confidence": 0.7
+ },
+ "Policy-Space Response Oracles (PSRO)": {
+  "score": 0.39,
+  "confidence": 0.82
+ },
+ "Root parallelization": {
+  "score": 0.67,
+  "confidence": 0.68
+ },
+ "Tactical Point System": {
+  "score": 1.15,
+  "confidence": 0.66
+ },
+ "Windowed hierarchical cooperative A*": {
+  "score": 0.53,
+  "confidence": 0.74
+ },
+ "Alibi Generation": {
+  "score": 0.33,
+  "confidence": 0.84
+ },
+ "Waypoint graph": {
+  "score": 2.75,
+  "confidence": 0.55
+ },
+ "deep reinforcement learning": {
+  "score": 3.17,
+  "confidence": 0.6
+ },
+ "Evaluation function": {
+  "score": 3.05,
+  "confidence": 0.57
+ },
+ "Rule-based system": {
+  "score": 3.62,
+  "confidence": 0.47
+ },
+ "Rubber banding": {
+  "score": 2.44,
+  "confidence": 0.6
+ },
+ "Hierarchical pathfinding": {
+  "score": 2.21,
+  "confidence": 0.68
+ },
+ "NEAT": {
+  "score": 1.64,
+  "confidence": 0.62
+ },
+ "Obstacle avoidance": {
+  "score": 3.36,
+  "confidence": 0.28
+ },
+ "Seek": {
+  "score": 3.24,
+  "confidence": 0.33
+ },
+ "Iterative deepening": {
+  "score": 2.57,
+  "confidence": 0.54
+ },
+ "General game playing": {
+  "score": 1.18,
+  "confidence": 0.72
+ },
+ "Hierarchical finite-state machine": {
+  "score": 2.74,
+  "confidence": 0.57
+ },
+ "Procedural Reasoning System": {
+  "score": 0.98,
+  "confidence": 0.73
+ },
+ "A* with Goal Bounding": {
+  "score": 0.76,
+  "confidence": 0.69
+ },
+ "Production systems": {
+  "score": 1.49,
+  "confidence": 0.66
+ },
+ "D* Lite": {
+  "score": 2.16,
+  "confidence": 0.55
+ },
+ "STRIPS planning": {
+  "score": 1.04,
+  "confidence": 0.74
+ },
+ "Expectimax": {
+  "score": 2.1,
+  "confidence": 0.68
+ },
+ "Local avoidance": {
+  "score": 2.41,
+  "confidence": 0.64
+ },
+ "Path following": {
+  "score": 3.15,
+  "confidence": 0.36
+ },
+ "Visibility graph": {
+  "score": 1.72,
+  "confidence": 0.58
+ },
+ "Modular Tactical Influence Maps": {
+  "score": 1.2,
+  "confidence": 0.68
+ },
+ "Generative agents": {
+  "score": 1.59,
+  "confidence": 0.62
+ },
+ "RAVE": {
+  "score": 0.81,
+  "confidence": 0.74
+ },
+ "History heuristic": {
+  "score": 0.88,
+  "confidence": 0.71
  }
 }

@@ -322,5 +322,497 @@
  "UCLUST": {
   "score": 0.62,
   "confidence": 0.7
+ },
+ "Expectation–maximization algorithm": {
+  "score": 2.55,
+  "confidence": 0.6
+ },
+ "AutoClass": {
+  "score": 0.57,
+  "confidence": 0.72
+ },
+ "CluStream": {
+  "score": 0.68,
+  "confidence": 0.74
+ },
+ "Deep Embedded Clustering": {
+  "score": 0.75,
+  "confidence": 0.78
+ },
+ "DeepCluster": {
+  "score": 1.08,
+  "confidence": 0.76
+ },
+ "Trimmed k-means": {
+  "score": 0.62,
+  "confidence": 0.7
+ },
+ "Information bottleneck method": {
+  "score": 0.63,
+  "confidence": 0.74
+ },
+ "Bayesian Hierarchical Clustering": {
+  "score": 1.21,
+  "confidence": 0.77
+ },
+ "DBSCAN++": {
+  "score": 0.38,
+  "confidence": 0.82
+ },
+ "OPTICS-Xi": {
+  "score": 0.68,
+  "confidence": 0.68
+ },
+ "Quick Shift": {
+  "score": 1.5,
+  "confidence": 0.66
+ },
+ "Adaptive Resonance Theory": {
+  "score": 0.76,
+  "confidence": 0.78
+ },
+ "4C": {
+  "score": 1.56,
+  "confidence": 0.22
+ },
+ "BICO": {
+  "score": 0.98,
+  "confidence": 0.49
+ },
+ "BLASTClust": {
+  "score": 0.39,
+  "confidence": 0.8
+ },
+ "Buckshot": {
+  "score": 0.62,
+  "confidence": 0.7
+ },
+ "CACTUS": {
+  "score": 0.84,
+  "confidence": 0.55
+ },
+ "CD-HIT": {
+  "score": 0.32,
+  "confidence": 0.86
+ },
+ "CLICK": {
+  "score": 1.53,
+  "confidence": 0.45
+ },
+ "CLOPE": {
+  "score": 0.69,
+  "confidence": 0.66
+ },
+ "COOLCAT": {
+  "score": 1.21,
+  "confidence": 0.4
+ },
+ "COPAC": {
+  "score": 0.35,
+  "confidence": 0.83
+ },
+ "Cheng and Church": {
+  "score": 0.63,
+  "confidence": 0.7
+ },
+ "ClusTree": {
+  "score": 0.8,
+  "confidence": 0.6
+ },
+ "ClusterGAN": {
+  "score": 0.56,
+  "confidence": 0.74
+ },
+ "Spectral Co-clustering": {
+  "score": 0.81,
+  "confidence": 0.79
+ },
+ "BiMax": {
+  "score": 0.27,
+  "confidence": 0.88
+ },
+ "DiSH": {
+  "score": 0.75,
+  "confidence": 0.61
+ },
+ "ENCLUS": {
+  "score": 0.69,
+  "confidence": 0.66
+ },
+ "ERiC": {
+  "score": 1.79,
+  "confidence": 0.34
+ },
+ "Fractionation": {
+  "score": 0.3,
+  "confidence": 0.86
+ },
+ "HPStream": {
+  "score": 0.62,
+  "confidence": 0.7
+ },
+ "HiSC": {
+  "score": 1.24,
+  "confidence": 0.37
+ },
+ "Improved Deep Embedded Clustering": {
+  "score": 0.44,
+  "confidence": 0.78
+ },
+ "Invariant Information Clustering": {
+  "score": 0.38,
+  "confidence": 0.82
+ },
+ "Iterative Signature Algorithm": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "JULE": {
+  "score": 0.35,
+  "confidence": 0.84
+ },
+ "LIMBO": {
+  "score": 0.67,
+  "confidence": 0.67
+ },
+ "Linclust": {
+  "score": 0.57,
+  "confidence": 0.72
+ },
+ "Lingo": {
+  "score": 0.75,
+  "confidence": 0.62
+ },
+ "MAFIA": {
+  "score": 0.29,
+  "confidence": 0.88
+ },
+ "OPSM": {
+  "score": 0.19,
+  "confidence": 0.92
+ },
+ "P3C": {
+  "score": 0.58,
+  "confidence": 0.7
+ },
+ "Plaid model": {
+  "score": 0.57,
+  "confidence": 0.72
+ },
+ "PreDeCon": {
+  "score": 0.95,
+  "confidence": 0.76
+ },
+ "QUBIC": {
+  "score": 0.38,
+  "confidence": 0.8
+ },
+ "SAMBA": {
+  "score": 0.36,
+  "confidence": 0.84
+ },
+ "SC3": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "SPADE": {
+  "score": 0.67,
+  "confidence": 0.69
+ },
+ "SPICi": {
+  "score": 0.38,
+  "confidence": 0.82
+ },
+ "Contrastive Clustering": {
+  "score": 0.64,
+  "confidence": 0.69
+ },
+ "D-Stream": {
+  "score": 0.56,
+  "confidence": 0.73
+ },
+ "DBSTREAM": {
+  "score": 0.44,
+  "confidence": 0.78
+ },
+ "DNACLUST": {
+  "score": 0.45,
+  "confidence": 0.79
+ },
+ "DOC": {
+  "score": 1.26,
+  "confidence": 0.36
+ },
+ "Deep Clustering Network": {
+  "score": 0.67,
+  "confidence": 0.74
+ },
+ "DenStream": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ "Evidential c-means": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "FABIA": {
+  "score": 0.27,
+  "confidence": 0.88
+ },
+ "FANNY": {
+  "score": 1.04,
+  "confidence": 0.5
+ },
+ "FlowSOM": {
+  "score": 0.62,
+  "confidence": 0.75
+ },
+ "Gath–Geva": {
+  "score": 0.36,
+  "confidence": 0.84
+ },
+ "Gustafson–Kessel": {
+  "score": 0.35,
+  "confidence": 0.83
+ },
+ "Hartigan-Wong": {
+  "score": 0.97,
+  "confidence": 0.68
+ },
+ "ISODATA": {
+  "score": 0.96,
+  "confidence": 0.77
+ },
+ "Kernel fuzzy c-means": {
+  "score": 0.63,
+  "confidence": 0.69
+ },
+ "MCODE": {
+  "score": 0.25,
+  "confidence": 0.88
+ },
+ "PhenoGraph": {
+  "score": 0.61,
+  "confidence": 0.7
+ },
+ "Possibilistic fuzzy c-means": {
+  "score": 0.43,
+  "confidence": 0.8
+ },
+ "Rough k-means": {
+  "score": 1.05,
+  "confidence": 0.48
+ },
+ "SCAN": {
+  "score": 1.29,
+  "confidence": 0.7
+ },
+ "STREAM": {
+  "score": 1.29,
+  "confidence": 0.59
+ },
+ "TwoStep cluster": {
+  "score": 1.04,
+  "confidence": 0.78
+ },
+ "X-shift": {
+  "score": 1.11,
+  "confidence": 0.46
+ },
+ "K-harmonic means": {
+  "score": 0.44,
+  "confidence": 0.79
+ },
+ "Alternating k-medoids": {
+  "score": 0.61,
+  "confidence": 0.7
+ },
+ "Anderberg": {
+  "score": 0.52,
+  "confidence": 0.76
+ },
+ "BETULA k-Means": {
+  "score": 2.62,
+  "confidence": 0.0
+ },
+ "Ckmeans": {
+  "score": 1.17,
+  "confidence": 0.76
+ },
+ "DeLiClu": {
+  "score": 0.57,
+  "confidence": 0.72
+ },
+ "FDBSCAN": {
+  "score": 2.73,
+  "confidence": 0.44
+ },
+ "FastCLARA": {
+  "score": 0.59,
+  "confidence": 0.7
+ },
+ "FastCLARANS": {
+  "score": 0.39,
+  "confidence": 0.81
+ },
+ "FastDOC": {
+  "score": 0.37,
+  "confidence": 0.82
+ },
+ "FastMSC": {
+  "score": 0.5,
+  "confidence": 0.76
+ },
+ "FastOPTICS": {
+  "score": 0.94,
+  "confidence": 0.75
+ },
+ "FastPAM": {
+  "score": 0.59,
+  "confidence": 0.7
+ },
+ "FasterPAM": {
+  "score": 0.42,
+  "confidence": 0.78
+ },
+ "LMCLUS": {
+  "score": 0.65,
+  "confidence": 0.67
+ },
+ "Medoid Linkage Clustering": {
+  "score": 0.88,
+  "confidence": 0.76
+ },
+ "Minimax clustering": {
+  "score": 0.44,
+  "confidence": 0.8
+ },
+ "PAMMEDSIL": {
+  "score": 0.98,
+  "confidence": 0.51
+ },
+ "PAMSIL": {
+  "score": 1.72,
+  "confidence": 0.44
+ },
+ "SNN clustering": {
+  "score": 1.14,
+  "confidence": 0.78
+ },
+ "Support Vector Clustering": {
+  "score": 1.07,
+  "confidence": 0.82
+ },
+ "UK-means": {
+  "score": 2.66,
+  "confidence": 0.0
+ },
+ "DBCLASD": {
+  "score": 3.24,
+  "confidence": 0.47
+ },
+ "GDBSCAN": {
+  "score": 0.82,
+  "confidence": 0.72
+ },
+ "ORCLUS": {
+  "score": 0.36,
+  "confidence": 0.82
+ },
+ "WaveCluster": {
+  "score": 0.68,
+  "confidence": 0.76
+ },
+ "STIRR": {
+  "score": 1.14,
+  "confidence": 0.43
+ },
+ "Scatter/Gather": {
+  "score": 0.92,
+  "confidence": 0.66
+ },
+ "SpectralNet": {
+  "score": 1.44,
+  "confidence": 0.63
+ },
+ "Squeezer": {
+  "score": 0.4,
+  "confidence": 0.82
+ },
+ "StreamKM++": {
+  "score": 0.42,
+  "confidence": 0.79
+ },
+ "Swarm": {
+  "score": 1.51,
+  "confidence": 0.56
+ },
+ "TextClust": {
+  "score": 0.33,
+  "confidence": 0.86
+ },
+ "Variational Deep Embedding": {
+  "score": 0.46,
+  "confidence": 0.78
+ },
+ "Yinyang k-means": {
+  "score": 0.85,
+  "confidence": 0.56
+ },
+ "evoStream": {
+  "score": 0.19,
+  "confidence": 0.92
+ },
+ "xMOTIFs": {
+  "score": 0.24,
+  "confidence": 0.9
+ },
+ "CASH": {
+  "score": 1.31,
+  "confidence": 0.34
+ },
+ "EagerPAM": {
+  "score": 0.45,
+  "confidence": 0.78
+ },
+ "Exponion": {
+  "score": 0.51,
+  "confidence": 0.77
+ },
+ "FasterCLARA": {
+  "score": 0.53,
+  "confidence": 0.74
+ },
+ "FasterMSC": {
+  "score": 0.24,
+  "confidence": 0.9
+ },
+ "GriDBSCAN": {
+  "score": 3.08,
+  "confidence": 0.58
+ },
+ "HACAM": {
+  "score": 1.51,
+  "confidence": 0.52
+ },
+ "Hamerly's k-means": {
+  "score": 0.54,
+  "confidence": 0.73
+ },
+ "HiCO": {
+  "score": 0.5,
+  "confidence": 0.75
+ },
+ "LSDBC": {
+  "score": 1.4,
+  "confidence": 0.57
+ },
+ "RepresentativeUncertainClustering": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "Shallot": {
+  "score": 0.43,
+  "confidence": 0.82
  }
 }

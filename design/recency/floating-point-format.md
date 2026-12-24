@@ -1,6 +1,6 @@
 # Recency: floating-point-format (Name a floating-point format)
 
-58 answers (the owner's picks left out), compared with themselves two years ago. Nothing here edits the bank: `score.py --recency --apply` does, for the lines in section 1.
+107 answers (the owner's picks left out), compared with themselves two years ago. Nothing here edits the bank: `score.py --recency --apply` does, for the lines in section 1.
 
 ## 1. Lifted one tier by a confirmed rise (2; 0 would move in the bank)
 
@@ -16,13 +16,14 @@
 - **binary64** (Off-by-one today) — hn "fp64": 186 in the two years to 2024-12, 376 since (220 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
 - **MXFP8** (Race condition today) — hn "mxfp8": 0 in the two years to 2024-12, 31 since (20 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
 
-## 4. Fallen (report only, by the owner's rule) (0)
+## 4. Fallen (report only, by the owner's rule) (1)
 
+- **FP4** (Race condition today) — hn "float4": 54 -> 18
 
 ## 5. An article with tier-moving traffic and no Hacker News mention ever (0): the right article?
 
 
-## 6. Answers no query can find (0)
+## 6. Answers no query can find (1)
 
-(none)
+Motorola 68881 packed decimal real
 

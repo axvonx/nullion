@@ -1,10 +1,10 @@
 {
  "measured": "2026-12-01",
  "since": "2024-12-01",
- "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "hn": "local copy of Hacker News, indexed 2026-12-22",
  "tide": {
-  "wiki": 0.587,
-  "hn": 0.84
+  "wiki": 0.582,
+  "hn": 0.831
  },
  "rises": {
   "Humanity's Last Exam": {
@@ -18,6 +18,34 @@
   "GPQA": {
    "how": "solo",
    "signals": "hn \"gpqa\": 21 in the two years to 2024-12, 131 since (72 of them in the last 12 months), by 17 people before and 104 since in 105 threads"
+  },
+  "AI-Benchmark": {
+   "how": "solo",
+   "signals": "hn \"ai-benchmark\": 20 in the two years to 2024-12, 168 since (108 of them in the last 12 months), by 17 people before and 152 since in 157 threads"
+  },
+  "SWE-bench": {
+   "how": "solo",
+   "signals": "hn \"swe-bench\": 93 in the two years to 2024-12, 785 since (453 of them in the last 12 months), by 80 people before and 530 since in 467 threads"
+  },
+  "FrontierMath": {
+   "how": "solo",
+   "signals": "hn \"frontiermath\": 11 in the two years to 2024-12, 142 since (47 of them in the last 12 months), by 9 people before and 94 since in 82 threads"
+  },
+  "LiveBench": {
+   "how": "solo",
+   "signals": "hn \"livebench\": 13 in the two years to 2024-12, 93 since (24 of them in the last 12 months), by 8 people before and 68 since in 70 threads"
+  },
+  "LiveCodeBench": {
+   "how": "solo",
+   "signals": "hn \"livecodebench\": 6 in the two years to 2024-12, 73 since (41 of them in the last 12 months), by 5 people before and 61 since in 58 threads"
+  },
+  "Terminal-Bench": {
+   "how": "solo",
+   "signals": "hn \"terminal-bench\": 0 in the two years to 2024-12, 385 since (337 of them in the last 12 months), by 0 people before and 274 since in 242 threads"
+  },
+  "CyberGym": {
+   "how": "solo",
+   "signals": "hn \"cybergym\": 0 in the two years to 2024-12, 54 since (53 of them in the last 12 months), by 0 people before and 50 since in 37 threads"
   }
  }
 }

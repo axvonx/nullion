@@ -20,7 +20,6 @@ id: matrix-factorization · domain: data-graphics-algorithms · status: approved
 - Rank decomposition (auto)
 - LDLᵀ (auto)
 - Pivoted Cholesky | CholeskyPivoted (auto)
-- PureSVD (auto)
 
 ## Race condition
 - polar decomposition | polar factorization | Matrix polar decomposition (auto)
@@ -30,13 +29,6 @@ id: matrix-factorization · domain: data-graphics-algorithms · status: approved
 - LQ (auto)
 - Generalized Schur (QZ) | LinearAlgebra.GeneralizedSchur (auto)
 - LQ factorization | LinearAlgebra.LQ (auto)
-- Bloch–Messiah decomposition | Bloch–Messiah reduction (auto)
-- Penalized matrix decomposition | PMD (auto)
-- Separable nonnegative matrix factorization | Separable NMF (auto)
-- Symmetric nonnegative matrix factorization | SymNMF | Symmetric NMF (auto)
-- Generalized QR factorization (auto)
-- Maximum-margin matrix factorization | MMMF (auto)
-- Skeleton decomposition (auto)
 
 ## Heisenbug
 - Takagi factorization | Takagi decomposition (auto)
@@ -106,6 +98,14 @@ id: matrix-factorization · domain: data-graphics-algorithms · status: approved
 - Collective matrix factorization | CMF (auto)
 - Hierarchically semiseparable factorization | HSS factorization | HSS decomposition (auto)
 - Logistic matrix factorization (auto)
+- PureSVD (auto)
+- Bloch–Messiah decomposition | Bloch–Messiah reduction (auto)
+- Penalized matrix decomposition | PMD (auto)
+- Separable nonnegative matrix factorization | Separable NMF (auto)
+- Symmetric nonnegative matrix factorization | SymNMF | Symmetric NMF (auto)
+- Generalized QR factorization (auto)
+- Maximum-margin matrix factorization | MMMF (auto)
+- Skeleton decomposition (auto)
 
 ## Bit Flip
 - CS decomposition | cosine-sine decomposition | CS factorization

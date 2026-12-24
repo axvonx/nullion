@@ -190,5 +190,197 @@
  "PQP": {
   "score": 0.73,
   "confidence": 0.7
+ },
+ "Dynamic Plane Shifting BSP Traversal": {
+  "score": 0.53,
+  "confidence": 0.75
+ },
+ "Voxmap-PointShell": {
+  "score": 0.26,
+  "confidence": 0.88
+ },
+ "BVTT front tracking": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ "C2A": {
+  "score": 1.08,
+  "confidence": 0.46
+ },
+ "CInDeR": {
+  "score": 0.67,
+  "confidence": 0.64
+ },
+ "DCOL": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ "Growth distance": {
+  "score": 0.62,
+  "confidence": 0.72
+ },
+ "H-COLLIDE": {
+  "score": 0.75,
+  "confidence": 0.62
+ },
+ "H-Walk": {
+  "score": 0.75,
+  "confidence": 0.65
+ },
+ "Inner sphere tree": {
+  "score": 1.05,
+  "confidence": 0.72
+ },
+ "NBS contact detection": {
+  "score": 0.61,
+  "confidence": 0.72
+ },
+ "Normal cone culling": {
+  "score": 0.68,
+  "confidence": 0.68
+ },
+ "PIVOT": {
+  "score": 0.69,
+  "confidence": 0.64
+ },
+ "Provot's cubic CCD": {
+  "score": 0.44,
+  "confidence": 0.78
+ },
+ "Q-Collide": {
+  "score": 0.51,
+  "confidence": 0.76
+ },
+ "Quick-CULLIDE": {
+  "score": 0.57,
+  "confidence": 0.73
+ },
+ "QuickCD": {
+  "score": 0.42,
+  "confidence": 0.79
+ },
+ "RECODE": {
+  "score": 0.27,
+  "confidence": 0.88
+ },
+ "Representative triangles": {
+  "score": 0.54,
+  "confidence": 0.76
+ },
+ "Signed volumes method": {
+  "score": 1.0,
+  "confidence": 0.74
+ },
+ "TightCCD": {
+  "score": 0.58,
+  "confidence": 0.72
+ },
+ "gProximity": {
+  "score": 0.43,
+  "confidence": 0.8
+ },
+ "IMMPACT": {
+  "score": 0.81,
+  "confidence": 0.61
+ },
+ "Box pruning": {
+  "score": 2.06,
+  "confidence": 0.42
+ },
+ "BoxTree": {
+  "score": 1.87,
+  "confidence": 0.52
+ },
+ "Gilbert–Johnson–Keerthi distance algorithm": {
+  "score": 0.87,
+  "confidence": 0.71
+ },
+ "Multi-SAP": {
+  "score": 1.1,
+  "confidence": 0.67
+ },
+ "Speculative contacts": {
+  "score": 0.77,
+  "confidence": 0.62
+ },
+ "Automatic box pruning": {
+  "score": 1.06,
+  "confidence": 0.65
+ },
+ "SOLID": {
+  "score": 1.47,
+  "confidence": 0.24
+ },
+ "Signed distance field collision": {
+  "score": 1.39,
+  "confidence": 0.74
+ },
+ "Bridson continuous collision detection": {
+  "score": 0.51,
+  "confidence": 0.75
+ },
+ "Devillers–Guigue triangle test": {
+  "score": 0.52,
+  "confidence": 0.76
+ },
+ "Muller–Preparata algorithm": {
+  "score": 0.45,
+  "confidence": 0.8
+ },
+ "O'Rourke convex polygon intersection": {
+  "score": 0.59,
+  "confidence": 0.72
+ },
+ "Additive CCD": {
+  "score": 0.65,
+  "confidence": 0.7
+ },
+ "Bernstein sign classification": {
+  "score": 0.11,
+  "confidence": 0.95
+ },
+ "HPCCD": {
+  "score": 0.13,
+  "confidence": 0.94
+ },
+ "Image-space collision detection": {
+  "score": 1.57,
+  "confidence": 0.66
+ },
+ "Interval root finder": {
+  "score": 0.33,
+  "confidence": 0.86
+ },
+ "Multi box pruning": {
+  "score": 1.37,
+  "confidence": 0.65
+ },
+ "OPCODE": {
+  "score": 0.5,
+  "confidence": 0.78
+ },
+ "RSS tree": {
+  "score": 0.61,
+  "confidence": 0.71
+ },
+ "openGJK": {
+  "score": 1.14,
+  "confidence": 0.7
+ },
+ "DEFORMCD": {
+  "score": 0.66,
+  "confidence": 0.68
+ },
+ "Discrete Voronoi Diagrams (DVD)": {
+  "score": 0.33,
+  "confidence": 0.85
+ },
+ "Self-CCD": {
+  "score": 0.58,
+  "confidence": 0.72
+ },
+ "SWIFT++": {
+  "score": 0.38,
+  "confidence": 0.82
  }
 }

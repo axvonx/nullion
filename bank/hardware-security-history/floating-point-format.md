@@ -18,11 +18,6 @@ id: floating-point-format · domain: hardware-security-history · status: approv
 ## Memory leak
 - bfloat16 | Bfloat16 floating-point format | bf16 | brain float | brain floating point | brain float16 (auto)
 - Double-extended | double-extended format (auto)
-- .NET decimal (auto)
-- Java BigDecimal (auto)
-- Python decimal (auto)
-- BBC BASIC floating point (auto)
-- Locomotive BASIC 40-bit float (auto)
 
 ## Race condition
 - binary128 | Quadruple-precision floating-point format | quad precision | IEEE 754 binary128 | Quadruple precision | Quadruple | IEEE 754-2008 binary128 | fp128 | float128 | f128 | 128-bit floating point number | 128-bit floating point | 128-bit floating point format | 128-bit binary floating point format | Quad-precision floating-point (auto)
@@ -32,19 +27,7 @@ id: floating-point-format · domain: hardware-security-history · status: approv
 - Binary Integer Decimal | BID (auto)
 - Minifloat | Floating point Reduced precision Minifloat | Float8 | 8-bit floating point (auto)
 - E8M0 (auto)
-- AMD Am9511 floating point | Am9511 (auto)
-- Atari BCD floating point (auto)
-- HP Saturn BCD float | Saturn BCD float (auto)
-- HP-41 BCD float (auto)
-- IBM 1620 floating point (auto)
-- IBM 704 floating point (auto)
-- MSX BASIC BCD float (auto)
-- PDP-11 FP11 floating-point format | PDP-11 FP11 format (auto)
-- SHARC 40-bit extended float (auto)
-- Sinclair ZX Spectrum 5-byte float | ZX Spectrum float (auto)
-- TMS320C3x floating point (auto)
-- Unsigned 10-bit float (auto)
-- Unsigned 11-bit float (auto)
+- Python decimal (auto)
 
 ## Heisenbug
 - MXFP6 (auto)
@@ -122,6 +105,23 @@ id: floating-point-format · domain: hardware-security-history · status: approv
 - Wozniak 6502 floating point | Applesoft float (auto)
 - Xbox 360 7e3 float | 7e3 floating point (auto)
 - Triple-double (auto)
+- .NET decimal (auto)
+- Java BigDecimal (auto)
+- BBC BASIC floating point (auto)
+- Locomotive BASIC 40-bit float (auto)
+- AMD Am9511 floating point | Am9511 (auto)
+- Atari BCD floating point (auto)
+- HP Saturn BCD float | Saturn BCD float (auto)
+- HP-41 BCD float (auto)
+- IBM 1620 floating point (auto)
+- IBM 704 floating point (auto)
+- MSX BASIC BCD float (auto)
+- PDP-11 FP11 floating-point format | PDP-11 FP11 format (auto)
+- SHARC 40-bit extended float (auto)
+- Sinclair ZX Spectrum 5-byte float | ZX Spectrum float (auto)
+- TMS320C3x floating point (auto)
+- Unsigned 10-bit float (auto)
+- Unsigned 11-bit float (auto)
 
 ## Bit Flip
 - Microsoft Binary Format | MBF | MS Binary Format

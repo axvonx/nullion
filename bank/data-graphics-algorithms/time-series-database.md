@@ -34,6 +34,7 @@ id: time-series-database · domain: data-graphics-algorithms · status: approved
 - Amazon Managed Service for Prometheus | Amazon Managed Prometheus (auto)
 - Azure Time Series Insights | Azure TSI (auto)
 - Google Cloud Managed Service for Prometheus | Google Managed Prometheus (auto)
+- CnosDB (auto)
 
 ## Race condition
 - Riak TS | Riak TimeSeries (auto)
@@ -42,13 +43,6 @@ id: time-series-database · domain: data-graphics-algorithms · status: approved
 - RedisTimeSeries | https://oss.redislabs.com/redistimeseries (auto)
 - Argus (auto)
 - Informix TimeSeries | IBM Informix TimeSeries (auto)
-- Alibaba Cloud TSDB | Alibaba Cloud Time Series Database (auto)
-- CnosDB (auto)
-- FactoryTalk Historian (auto)
-- GaussDB(for Influx) (auto)
-- Netdata dbengine (auto)
-- Oracle TimeSeries (auto)
-- Tencent CTSDB | Tencent Cloud TSDB | Tencent Cloud Time Series Database (auto)
 
 ## Heisenbug
 - Beringei | Facebook Beringei (auto)
@@ -117,6 +111,12 @@ id: time-series-database · domain: data-graphics-algorithms · status: approved
 - Vhayu Velocity (auto)
 - eDNA (auto)
 - tstorage (auto)
+- Alibaba Cloud TSDB | Alibaba Cloud Time Series Database (auto)
+- FactoryTalk Historian (auto)
+- GaussDB(for Influx) (auto)
+- Netdata dbengine (auto)
+- Oracle TimeSeries (auto)
+- Tencent CTSDB | Tencent Cloud TSDB | Tencent Cloud Time Series Database (auto)
 
 ## Bit Flip
 - FAME | FAME (database)

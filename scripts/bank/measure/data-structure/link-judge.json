@@ -243,5 +243,15 @@
   "title": "ACPI",
   "verdict": "parent",
   "about": "ACPI power management standard containing the tables"
+ },
+ "inversion list": {
+  "title": "Data_structure",
+  "verdict": "parent",
+  "about": "General overview of data structures"
+ },
+ "Conflict-free replicated data type": {
+  "title": "Conflict-free_replicated_data_type",
+  "verdict": "own",
+  "about": "CRDT, replicated data type for distributed systems"
  }
 }

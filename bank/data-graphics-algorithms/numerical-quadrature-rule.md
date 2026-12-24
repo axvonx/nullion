@@ -22,8 +22,6 @@ id: numerical-quadrature-rule · domain: data-graphics-algorithms · status: app
 - Adaptive Simpson's method | Adaptive Simpson quadrature (auto)
 - Romberg's method (auto)
 - Corrected trapezoidal rule (auto)
-- Duffy transformation quadrature (auto)
-- Milne's rule (auto)
 
 ## Race condition
 - Sobol' sequence | LPτ sequence | Sobol (auto)
@@ -34,14 +32,6 @@ id: numerical-quadrature-rule · domain: data-graphics-algorithms · status: app
 - Bayesian quadrature (auto)
 - Sparse grids (auto)
 - Levin method (auto)
-- Alpert quadrature (auto)
-- Gauss–Turán quadrature (auto)
-- Kapur–Rokhlin quadrature (auto)
-- McLaren's rule (auto)
-- Padua points cubature (auto)
-- Telles quadrature (auto)
-- adaptive Gauss–Hermite quadrature (auto)
-- kernel quadrature (auto)
 
 ## Heisenbug
 - sinh–sinh quadrature | sinh-sinh quadrature (auto)
@@ -115,6 +105,16 @@ id: numerical-quadrature-rule · domain: data-graphics-algorithms · status: app
 - kernel herding (auto)
 - polynomial lattice rule (auto)
 - spherical-radial cubature rule (auto)
+- Duffy transformation quadrature (auto)
+- Milne's rule (auto)
+- Alpert quadrature (auto)
+- Gauss–Turán quadrature (auto)
+- Kapur–Rokhlin quadrature (auto)
+- McLaren's rule (auto)
+- Padua points cubature (auto)
+- Telles quadrature (auto)
+- adaptive Gauss–Hermite quadrature (auto)
+- kernel quadrature (auto)
 
 ## Bit Flip
 - Bode's rule

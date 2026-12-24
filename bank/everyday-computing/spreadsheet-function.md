@@ -135,8 +135,7 @@ id: spreadsheet-function · domain: everyday-computing · status: approved
 - WORKDAY (auto)
 - FALSE (auto)
 - TRUE (auto)
-- GOOGLETRANSLATE (auto)
-- SPLIT (auto)
+- REGEXMATCH (auto)
 
 ## Memory leak
 - COLUMNS (auto)
@@ -195,12 +194,7 @@ id: spreadsheet-function · domain: everyday-computing · status: approved
 - WRAPCOLS (auto)
 - WRAPROWS (auto)
 - QUERY (auto)
-- ARRAYFORMULA (auto)
-- IMPORTDATA (auto)
-- IMPORTHTML (auto)
-- IMPORTXML (auto)
-- REGEXMATCH (auto)
-- SPARKLINE (auto)
+- GOOGLETRANSLATE (auto)
 
 ## Race condition
 - UNICHAR (auto)
@@ -318,10 +312,7 @@ id: spreadsheet-function · domain: everyday-computing · status: approved
 - FORECAST.ETS.STAT (auto)
 - MULTIPLE.OPERATIONS (auto)
 - NETWORKDAYS.INTL (auto)
-- COPILOT (auto)
-- IMPORTFEED (auto)
-- ISEMAIL (auto)
-- SORTN (auto)
+- IMPORTDATA (auto)
 
 ## Heisenbug
 - BESSELJ (auto)
@@ -532,6 +523,15 @@ id: spreadsheet-function · domain: everyday-computing · status: approved
 - OPT_PROB_INMONEY (auto)
 - CONVERT_ADD (auto)
 - CONVERT_OOO (auto)
+- SPLIT (auto)
+- ARRAYFORMULA (auto)
+- IMPORTHTML (auto)
+- IMPORTXML (auto)
+- SPARKLINE (auto)
+- COPILOT (auto)
+- IMPORTFEED (auto)
+- ISEMAIL (auto)
+- SORTN (auto)
 
 ## Bit Flip
 - DOLLARFR

@@ -8,5 +8,205 @@
   "title": "algebraic effects",
   "verdict": "own",
   "about": "effect handlers in programming languages, e.g. OCaml, Koka"
+ },
+ "Variable shadowing": {
+  "title": "variable shadowing",
+  "verdict": "own",
+  "about": "inner variable hiding outer one of same name"
+ },
+ "Variadic function": {
+  "title": "varargs",
+  "verdict": "own",
+  "about": "variadic function arguments in C/Go/etc."
+ },
+ "First-class citizen": {
+  "title": "first-class citizen",
+  "verdict": "own",
+  "about": "language values treated like any other value"
+ },
+ "Postcondition": {
+  "title": "postconditions",
+  "verdict": "own",
+  "about": "design-by-contract conditions after a function runs"
+ },
+ "Precondition": {
+  "title": "preconditions",
+  "verdict": "own",
+  "about": "conditions required before a function runs"
+ },
+ "CAR and CDR": {
+  "title": "car/cdr",
+  "verdict": "own",
+  "about": "Lisp list head and tail operations"
+ },
+ "Gradual typing": {
+  "title": "gradual typing",
+  "verdict": "own",
+  "about": "mixing static and dynamic typing, TypeScript/Python"
+ },
+ "Virtual thread": {
+  "title": "virtual threads",
+  "verdict": "own",
+  "about": "Java lightweight threads (Project Loom)"
+ },
+ "PEEK and POKE": {
+  "title": "peek and poke",
+  "verdict": "own",
+  "about": "BASIC memory read/write commands on old computers"
+ },
+ "Reader macros": {
+  "title": "reader macros",
+  "verdict": "own",
+  "about": "Lisp macros customizing the reader syntax"
+ },
+ "green thread": {
+  "title": "green threads",
+  "verdict": "own",
+  "about": "runtime-scheduled user-space threads, Go goroutines"
+ },
+ "software transactional memory": {
+  "title": "software transactional memory",
+  "verdict": "own",
+  "about": "concurrency control via memory transactions, Haskell/Clojure"
+ },
+ "Opaque type": {
+  "title": "opaque types",
+  "verdict": "own",
+  "about": "types hiding their implementation, e.g. in Swift/Rust"
+ },
+ "Template metaprogramming (TMP)": {
+  "title": "template metaprogramming",
+  "verdict": "own",
+  "about": "C++ compile-time template programming"
+ },
+ "Flow-sensitive typing": {
+  "title": "flow typing",
+  "verdict": "own",
+  "about": "type narrowing by control flow, TypeScript"
+ },
+ "Concatenative programming": {
+  "title": "concatenative language",
+  "verdict": "parent",
+  "about": "stack languages like Forth and Factor"
+ },
+ "Object-capability model": {
+  "title": "object-capability",
+  "verdict": "own",
+  "about": "security model using unforgeable capability references"
+ },
+ "Effect system": {
+  "title": "effect system",
+  "verdict": "own",
+  "about": "type system tracking side effects, Koka/OCaml"
+ },
+ "Row polymorphism": {
+  "title": "row polymorphism",
+  "verdict": "own",
+  "about": "type system for extensible records"
+ },
+ "Session type": {
+  "title": "session types",
+  "verdict": "own",
+  "about": "types describing communication protocols"
+ },
+ "Uniform function call syntax": {
+  "title": "ufcs",
+  "verdict": "own",
+  "about": "calling free functions with method syntax, D/Nim"
+ },
+ "Tagged pointer": {
+  "title": "pointer tagging",
+  "verdict": "own",
+  "about": "storing type bits in pointer values"
+ },
+ "Computation expressions": {
+  "title": "computation expressions",
+  "verdict": "own",
+  "about": "F# builder-based syntax for monad-like workflows"
+ },
+ "errdefer": {
+  "title": "errdefer",
+  "verdict": "own",
+  "about": "Zig cleanup run only on error exit"
+ },
+ "Reified type parameters": {
+  "title": "reified generics",
+  "verdict": "own",
+  "about": "generics retained at runtime, C#/Kotlin vs Java erasure"
+ },
+ "Type applications": {
+  "title": "type applications",
+  "verdict": "parent",
+  "about": "explicit type arguments at call sites, Haskell"
+ },
+ "generalized algebraic data type": {
+  "title": "gadts",
+  "verdict": "own",
+  "about": "Haskell typed ADTs with refined constructor types"
+ },
+ "higher-kinded type": {
+  "title": "higher-kinded types",
+  "verdict": "own",
+  "about": "types parameterized by type constructors, Haskell"
+ },
+ "homoiconicity": {
+  "title": "homoiconicity",
+  "verdict": "own",
+  "about": "code represented as the language's data, Lisp"
+ },
+ "hot code loading": {
+  "title": "hot code reloading",
+  "verdict": "own",
+  "about": "updating running code without restart, Erlang"
+ },
+ "linear type": {
+  "title": "linear types",
+  "verdict": "own",
+  "about": "types that must be used exactly once, Rust/Haskell"
+ },
+ "rank polymorphism": {
+  "title": "rank polymorphism",
+  "verdict": "own",
+  "about": "array languages applying functions across ranks, APL/J"
+ },
+ "Error union": {
+  "title": "error unions",
+  "verdict": "parent",
+  "about": "Zig error sets combined with return values"
+ },
+ "fexpr": {
+  "title": "fexprs",
+  "verdict": "own",
+  "about": "Lisp operatives receiving unevaluated arguments"
+ },
+ "Delimited continuation": {
+  "title": "delimited continuations",
+  "verdict": "own",
+  "about": "capturing part of the continuation, Scheme/Racket"
+ },
+ "COMEFROM": {
+  "title": "comefrom",
+  "verdict": "own",
+  "about": "joke INTERCAL control flow statement"
+ },
+ "Arithmetic IF": {
+  "title": "arithmetic if",
+  "verdict": "namesake",
+  "about": "Fortran three-way branch on sign, or generic 'arithmetic if' phrase"
+ },
+ "Computed GOTO": {
+  "title": "computed goto",
+  "verdict": "own",
+  "about": "GCC goto-label-address dispatch for interpreters"
+ },
+ "As-if rule": {
+  "title": "as-if rule",
+  "verdict": "own",
+  "about": "C/C++ optimizations preserving observable behavior"
+ },
+ "noalias": {
+  "title": "noalias",
+  "verdict": "own",
+  "about": "C restrict/LLVM no-aliasing pointer attribute"
  }
 }

@@ -730,5 +730,189 @@
  "Practical Color Coordinate System": {
   "score": 1.63,
   "confidence": 0.17
+ },
+ "CIE LCh(uv)": {
+  "score": 0.41,
+  "confidence": 0.8
+ },
+ "sRGB linear": {
+  "score": 1.72,
+  "confidence": 0.52
+ },
+ "UCS": {
+  "score": 0.55,
+  "confidence": 0.72
+ },
+ "BT.470 525": {
+  "score": 0.32,
+  "confidence": 0.86
+ },
+ "BT.470 625": {
+  "score": 0.26,
+  "confidence": 0.88
+ },
+ "PAL-M": {
+  "score": 0.71,
+  "confidence": 0.67
+ },
+ "Extended sRGB": {
+  "score": 1.05,
+  "confidence": 0.74
+ },
+ "FOGRA39": {
+  "score": 0.5,
+  "confidence": 0.76
+ },
+ "Generic RGB": {
+  "score": 3.4,
+  "confidence": 0.0
+ },
+ "HCT": {
+  "score": 0.72,
+  "confidence": 0.64
+ },
+ "HSP": {
+  "score": 0.91,
+  "confidence": 0.66
+ },
+ "Japan Color 2001": {
+  "score": 0.27,
+  "confidence": 0.88
+ },
+ "LogC4": {
+  "score": 0.41,
+  "confidence": 0.82
+ },
+ "Okhsl": {
+  "score": 0.82,
+  "confidence": 0.7
+ },
+ "Okhsv": {
+  "score": 0.68,
+  "confidence": 0.66
+ },
+ "SWOP": {
+  "score": 0.72,
+  "confidence": 0.64
+ },
+ "XYB": {
+  "score": 0.53,
+  "confidence": 0.73
+ },
+ "YCCK": {
+  "score": 0.58,
+  "confidence": 0.72
+ },
+ "DIN99o": {
+  "score": 0.3,
+  "confidence": 0.86
+ },
+ "JzCzhz": {
+  "score": 0.21,
+  "confidence": 0.92
+ },
+ "Rec. 2100 HLG": {
+  "score": 0.48,
+  "confidence": 0.76
+ },
+ "Rec. 2100 PQ": {
+  "score": 0.73,
+  "confidence": 0.64
+ },
+ "Precise Color Communication (PCC)": {
+  "score": 0.64,
+  "confidence": 0.72
+ },
+ "ATD95": {
+  "score": 0.08,
+  "confidence": 0.97
+ },
+ "Hellwig 2022": {
+  "score": 0.08,
+  "confidence": 0.98
+ },
+ "IPT Ragoo 2021": {
+  "score": 0.05,
+  "confidence": 0.98
+ },
+ "LLAB": {
+  "score": 1.7,
+  "confidence": 0.57
+ },
+ "Nayatani95": {
+  "score": 0.26,
+  "confidence": 0.88
+ },
+ "RLAB": {
+  "score": 0.72,
+  "confidence": 0.64
+ },
+ "ZCAM": {
+  "score": 0.12,
+  "confidence": 0.94
+ },
+ "Protune": {
+  "score": 0.23,
+  "confidence": 0.9
+ },
+ "CIECAM97s": {
+  "score": 0.4,
+  "confidence": 0.8
+ },
+ "DIN 6164": {
+  "score": 0.21,
+  "confidence": 0.9
+ },
+ "DKL": {
+  "score": 0.13,
+  "confidence": 0.94
+ },
+ "FOGRA27": {
+  "score": 0.41,
+  "confidence": 0.8
+ },
+ "FOGRA51": {
+  "score": 0.46,
+  "confidence": 0.78
+ },
+ "HPLuv": {
+  "score": 0.56,
+  "confidence": 0.72
+ },
+ "I1I2I3": {
+  "score": 0.33,
+  "confidence": 0.84
+ },
+ "MacLeod-Boynton": {
+  "score": 0.24,
+  "confidence": 0.9
+ },
+ "lαβ": {
+  "score": 2.72,
+  "confidence": 0.57
+ },
+ "opYCC": {
+  "score": 0.53,
+  "confidence": 0.75
+ },
+ "helmgen": {
+  "score": 1.29,
+  "confidence": 0.34
+ },
+ "Helmlab": {
+  "score": 2.18,
+  "confidence": 0.21
+ },
+ "MSH": {
+  "score": 0.73,
+  "confidence": 0.62
+ },
+ "OKLrab": {
+  "score": 0.64,
+  "confidence": 0.7
+ },
+ "oRGB": {
+  "score": 2.41,
+  "confidence": 0.0
  }
 }

@@ -1155,5 +1155,145 @@
    "xlate",
    "cache"
   ]
+ ],
+ "Prefetch+Reload": [
+  [
+   "prefetch+reload",
+   null
+  ]
+ ],
+ "DrK": [
+  [
+   "drk",
+   "kaslr"
+  ],
+  [
+   "drk",
+   "sgx"
+  ],
+  [
+   "drk attack",
+   "intel"
+  ]
+ ],
+ "Speculative interference attack": [
+  [
+   "speculative interference attack",
+   null
+  ],
+  [
+   "speculative interference",
+   "spectre"
+  ]
+ ],
+ "AEPIC Leak": [
+  [
+   "aepic leak",
+   null
+  ],
+  [
+   "aepic leak",
+   "intel"
+  ],
+  [
+   "aepic",
+   "cpu"
+  ]
+ ],
+ "CacheQuote": [
+  [
+   "cachequote",
+   null
+  ],
+  [
+   "cachequote",
+   "sgx"
+  ]
+ ],
+ "SysBumps": [
+  [
+   "sysbumps",
+   null
+  ],
+  [
+   "sysbumps",
+   "macos"
+  ],
+  [
+   "sysbumps",
+   "kaslr"
+  ]
+ ],
+ "Simple Branch Prediction Analysis": [
+  [
+   "simple branch prediction analysis",
+   null
+  ],
+  [
+   "sbpa",
+   "branch"
+  ]
+ ],
+ "Data Bounce": [
+  [
+   "data bounce",
+   "kaslr"
+  ],
+  [
+   "data bounce",
+   "tlb"
+  ],
+  [
+   "databounce",
+   "kaslr"
+  ]
+ ],
+ "Double Page Fault attack": [
+  [
+   "double page fault attack",
+   null
+  ],
+  [
+   "double page fault",
+   "kaslr"
+  ]
+ ],
+ "Post-Barrier Spectre": [
+  [
+   "post-barrier spectre",
+   null
+  ],
+  [
+   "post barrier spectre",
+   null
+  ]
+ ],
+ "Flush+Prefetch": [
+  [
+   "flush+prefetch",
+   null
+  ]
+ ],
+ "EchoLoad": [
+  [
+   "echoload",
+   null
+  ],
+  [
+   "echoload",
+   "kaslr"
+  ]
+ ],
+ "Prime+Prune+Probe": [
+  [
+   "prime+prune+probe",
+   null
+  ]
+ ],
+ "Prefetch+Prefetch": [
+  [
+   "prefetch+prefetch",
+   null
+  ]
  ]
 }

@@ -238,5 +238,409 @@
  "bhyve": {
   "score": 1.33,
   "confidence": 0.74
+ },
+ "Qualcomm Hypervisor Execution Environment": {
+  "score": 0.3,
+  "confidence": 0.86
+ },
+ "Uhyve": {
+  "score": 0.4,
+  "confidence": 0.8
+ },
+ "Salus": {
+  "score": 0.35,
+  "confidence": 0.81
+ },
+ "Sangfor aSV": {
+  "score": 0.6,
+  "confidence": 0.7
+ },
+ "SecVisor": {
+  "score": 0.44,
+  "confidence": 0.8
+ },
+ "Terra": {
+  "score": 0.99,
+  "confidence": 0.52
+ },
+ "TrustVisor": {
+  "score": 0.4,
+  "confidence": 0.8
+ },
+ "VOSYSmonitor": {
+  "score": 0.28,
+  "confidence": 0.86
+ },
+ "Vitriol": {
+  "score": 1.43,
+  "confidence": 0.28
+ },
+ "XMHF": {
+  "score": 0.38,
+  "confidence": 0.82
+ },
+ "hvisor": {
+  "score": 1.57,
+  "confidence": 0.22
+ },
+ "hvpp": {
+  "score": 0.68,
+  "confidence": 0.66
+ },
+ "Barbervisor": {
+  "score": 0.65,
+  "confidence": 0.66
+ },
+ "Boxy": {
+  "score": 1.0,
+  "confidence": 0.48
+ },
+ "GiantVM": {
+  "score": 0.41,
+  "confidence": 0.8
+ },
+ "HyperBone": {
+  "score": 1.12,
+  "confidence": 0.43
+ },
+ "MicroV": {
+  "score": 0.64,
+  "confidence": 0.68
+ },
+ "MiniVisorPkg": {
+  "score": 0.26,
+  "confidence": 0.88
+ },
+ "SimpleSvm": {
+  "score": 0.49,
+  "confidence": 0.78
+ },
+ "VivienneVMM": {
+  "score": 0.4,
+  "confidence": 0.82
+ },
+ "applepie": {
+  "score": 0.5,
+  "confidence": 0.75
+ },
+ "gbhv": {
+  "score": 0.46,
+  "confidence": 0.78
+ },
+ "illusion-rs": {
+  "score": 1.26,
+  "confidence": 0.39
+ },
+ "napoca": {
+  "score": 0.48,
+  "confidence": 0.76
+ },
+ "orange_slice": {
+  "score": 0.64,
+  "confidence": 0.67
+ },
+ "Sun xVM": {
+  "score": 1.03,
+  "confidence": 0.74
+ },
+ "EmbeddedXEN": {
+  "score": 0.52,
+  "confidence": 0.76
+ },
+ "UTM": {
+  "score": 1.77,
+  "confidence": 0.6
+ },
+ "BitVisor": {
+  "score": 0.41,
+  "confidence": 0.8
+ },
+ "Disco": {
+  "score": 0.76,
+  "confidence": 0.58
+ },
+ "Amdahl Multiple Domain Facility": {
+  "score": 0.29,
+  "confidence": 0.86
+ },
+ "Bao": {
+  "score": 1.31,
+  "confidence": 0.35
+ },
+ "CertiKOS": {
+  "score": 0.44,
+  "confidence": 0.8
+ },
+ "Huawei FusionCompute": {
+  "score": 1.17,
+  "confidence": 0.75
+ },
+ "Hyperlight": {
+  "score": 0.35,
+  "confidence": 0.86
+ },
+ "Mac-on-Linux": {
+  "score": 0.28,
+  "confidence": 0.88
+ },
+ "Mentor Embedded Hypervisor": {
+  "score": 0.59,
+  "confidence": 0.7
+ },
+ "OpenVMM": {
+  "score": 0.42,
+  "confidence": 0.8
+ },
+ "Propolis": {
+  "score": 0.49,
+  "confidence": 0.77
+ },
+ "Samsung RKP": {
+  "score": 0.27,
+  "confidence": 0.88
+ },
+ "StratoVirt": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ "Veertu Desktop": {
+  "score": 0.68,
+  "confidence": 0.68
+ },
+ "kvmtool": {
+  "score": 0.89,
+  "confidence": 0.7
+ },
+ "libkrun": {
+  "score": 0.27,
+  "confidence": 0.86
+ },
+ "Solo5": {
+  "score": 0.45,
+  "confidence": 0.78
+ },
+ "MemoryRanger": {
+  "score": 0.21,
+  "confidence": 0.9
+ },
+ "NoirVisor": {
+  "score": 0.2,
+  "confidence": 0.9
+ },
+ "kHypervisor": {
+  "score": 1.07,
+  "confidence": 0.49
+ },
+ "Ramooflax": {
+  "score": 1.32,
+  "confidence": 0.36
+ },
+ "rustyvisor": {
+  "score": 0.37,
+  "confidence": 0.84
+ },
+ "Proxmox Virtual Environment": {
+  "score": 2.24,
+  "confidence": 0.67
+ },
+ "CP/CMS": {
+  "score": 0.79,
+  "confidence": 0.7
+ },
+ "Microsoft Hyper-V Server": {
+  "score": 2.96,
+  "confidence": 0.64
+ },
+ "Oracle VM Server for x86": {
+  "score": 1.5,
+  "confidence": 0.65
+ },
+ "PR/SM": {
+  "score": 0.72,
+  "confidence": 0.63
+ },
+ "Proxmox VE": {
+  "score": 2.46,
+  "confidence": 0.66
+ },
+ "User Mode Linux": {
+  "score": 1.33,
+  "confidence": 0.69
+ },
+ "Red Hat Virtualization": {
+  "score": 1.52,
+  "confidence": 0.69
+ },
+ "HyperKit": {
+  "score": 1.5,
+  "confidence": 0.68
+ },
+ "PHYP": {
+  "score": 0.66,
+  "confidence": 0.69
+ },
+ "VxWorks Hypervisor": {
+  "score": 0.53,
+  "confidence": 0.75
+ },
+ "mythril": {
+  "score": 0.69,
+  "confidence": 0.66
+ },
+ "Blue Pill": {
+  "score": 1.26,
+  "confidence": 0.56
+ },
+ "CHARON": {
+  "score": 0.83,
+  "confidence": 0.6
+ },
+ "Cooperative Linux": {
+  "score": 0.57,
+  "confidence": 0.72
+ },
+ "HP Integrity Virtual Machines": {
+  "score": 0.6,
+  "confidence": 0.71
+ },
+ "Oracle VM Server for SPARC": {
+  "score": 0.56,
+  "confidence": 0.74
+ },
+ "Microsoft Virtual Server 2005 R2": {
+  "score": 1.06,
+  "confidence": 0.71
+ },
+ "Parallels Server for Mac": {
+  "score": 1.14,
+  "confidence": 0.76
+ },
+ "Virtual PC 7 for Mac": {
+  "score": 1.2,
+  "confidence": 0.66
+ },
+ "Virtual Server 2005 R2": {
+  "score": 1.52,
+  "confidence": 0.57
+ },
+ "VirtualLogix VLX": {
+  "score": 0.32,
+  "confidence": 0.84
+ },
+ "XenClient": {
+  "score": 0.86,
+  "confidence": 0.76
+ },
+ "IBM CP-40": {
+  "score": 0.31,
+  "confidence": 0.86
+ },
+ "SmartOS": {
+  "score": 1.34,
+  "confidence": 0.66
+ },
+ "KQEMU": {
+  "score": 0.72,
+  "confidence": 0.64
+ },
+ "Parallels Workstation Extreme": {
+  "score": 1.07,
+  "confidence": 0.64
+ },
+ "RTS Hypervisor": {
+  "score": 0.41,
+  "confidence": 0.8
+ },
+ "TRANGO Virtual Processors": {
+  "score": 0.16,
+  "confidence": 0.92
+ },
+ "VM/XA": {
+  "score": 0.48,
+  "confidence": 0.77
+ },
+ "Wind River Hypervisor": {
+  "score": 0.79,
+  "confidence": 0.7
+ },
+ "IBM M44/44X": {
+  "score": 0.22,
+  "confidence": 0.9
+ },
+ "VxWorks MILS Platform": {
+  "score": 0.45,
+  "confidence": 0.78
+ },
+ "vkernel": {
+  "score": 0.77,
+  "confidence": 0.61
+ },
+ "SIMMON": {
+  "score": 0.59,
+  "confidence": 0.73
+ },
+ "SVISTA": {
+  "score": 0.55,
+  "confidence": 0.76
+ },
+ "Bromium Microvisor": {
+  "score": 0.32,
+  "confidence": 0.84
+ },
+ "Palacios": {
+  "score": 0.57,
+  "confidence": 0.72
+ },
+ "SeKVM": {
+  "score": 2.32,
+  "confidence": 0.0
+ },
+ "SimpleVisor": {
+  "score": 0.66,
+  "confidence": 0.68
+ },
+ "Alioth": {
+  "score": 0.31,
+  "confidence": 0.86
+ },
+ "COQOS Hypervisor": {
+  "score": 0.42,
+  "confidence": 0.8
+ },
+ "Cellular Disco": {
+  "score": 0.6,
+  "confidence": 0.72
+ },
+ "CloudVisor": {
+  "score": 0.36,
+  "confidence": 0.83
+ },
+ "Diosix": {
+  "score": 0.75,
+  "confidence": 0.62
+ },
+ "Dragonball": {
+  "score": 1.49,
+  "confidence": 0.26
+ },
+ "H3C CAS": {
+  "score": 0.57,
+  "confidence": 0.72
+ },
+ "Hedron": {
+  "score": 0.35,
+  "confidence": 0.82
+ },
+ "Hitachi Virtage": {
+  "score": 0.41,
+  "confidence": 0.81
+ },
+ "HyperPlatform": {
+  "score": 0.35,
+  "confidence": 0.82
+ },
+ "zpp_hypervisor": {
+  "score": 0.27,
+  "confidence": 0.88
  }
 }

@@ -2503,5 +2503,281 @@
    "flexible return and event delivery",
    null
   ]
+ ],
+ "AMX-MOVRS": [
+  [
+   "amx-movrs",
+   null
+  ],
+  [
+   "amx movrs",
+   null
+  ]
+ ],
+ "amd_dcm": [
+  [
+   "amd_dcm",
+   null
+  ]
+ ],
+ "RFDS_NO": [
+  [
+   "rfds_no",
+   null
+  ]
+ ],
+ "RNG": [
+  [
+   "rng",
+   "cpuid"
+  ],
+  [
+   "rdrand",
+   null
+  ],
+  [
+   "x86 rng",
+   "flag"
+  ]
+ ],
+ "Cyrix ARR": [
+  [
+   "cyrix arr",
+   null
+  ],
+  [
+   "arr",
+   "cyrix"
+  ]
+ ],
+ "Centaur MCR": [
+  [
+   "centaur mcr",
+   null
+  ],
+  [
+   "mcr",
+   "centaur"
+  ]
+ ],
+ "xtpr": [
+  [
+   "xtpr",
+   "cpuinfo"
+  ],
+  [
+   "xtpr",
+   "flags"
+  ],
+  [
+   "xtpr update control",
+   null
+  ]
+ ],
+ "RSBA": [
+  [
+   "rsba",
+   "spectre"
+  ],
+  [
+   "rsba",
+   "intel"
+  ]
+ ],
+ "phe_en": [
+  [
+   "phe_en",
+   null
+  ]
+ ],
+ "nopl": [
+  [
+   "nopl",
+   "cpuid"
+  ],
+  [
+   "nopl",
+   "x86"
+  ]
+ ],
+ "PML": [
+  [
+   "page modification logging",
+   null
+  ],
+  [
+   "pml",
+   "vmx"
+  ],
+  [
+   "pml",
+   "ept"
+  ]
+ ],
+ "misalignsse": [
+  [
+   "misalignsse",
+   null
+  ],
+  [
+   "misaligned sse mode",
+   null
+  ],
+  [
+   "misaligned sse",
+   "amd"
+  ]
+ ],
+ "hwp_notify": [
+  [
+   "hwp_notify",
+   null
+  ]
+ ],
+ "MSRLIST": [
+  [
+   "msrlist",
+   "cpuid"
+  ],
+  [
+   "msrlist",
+   "intel"
+  ]
+ ],
+ "rng_en": [
+  [
+   "rng_en",
+   null
+  ]
+ ],
+ "preemption_timer": [
+  [
+   "vmx preemption timer",
+   null
+  ],
+  [
+   "preemption_timer",
+   null
+  ]
+ ],
+ "ring3mwait": [
+  [
+   "ring3mwait",
+   null
+  ]
+ ],
+ "lwp": [
+  [
+   "lightweight profiling",
+   "amd"
+  ],
+  [
+   "lwp",
+   "amd"
+  ]
+ ],
+ "AMX-FP8": [
+  [
+   "amx-fp8",
+   null
+  ],
+  [
+   "amx fp8",
+   null
+  ]
+ ],
+ "AMX-AVX512": [
+  [
+   "amx-avx512",
+   null
+  ],
+  [
+   "amx avx512",
+   null
+  ]
+ ],
+ "GDS_NO": [
+  [
+   "gds_no",
+   null
+  ]
+ ],
+ "PBRSB_NO": [
+  [
+   "pbrsb_no",
+   null
+  ]
+ ],
+ "tsc_reliable": [
+  [
+   "tsc_reliable",
+   null
+  ]
+ ],
+ "ace2_en": [
+  [
+   "ace2_en",
+   null
+  ]
+ ],
+ "cpuid_fault": [
+  [
+   "cpuid faulting",
+   null
+  ],
+  [
+   "cpuid_fault",
+   null
+  ]
+ ],
+ "pmm_en": [
+  [
+   "pmm_en",
+   null
+  ]
+ ],
+ "FBSDP_NO": [
+  [
+   "fbsdp_no",
+   null
+  ]
+ ],
+ "extd_apicid": [
+  [
+   "extended apic id",
+   null
+  ],
+  [
+   "extd_apicid",
+   null
+  ]
+ ],
+ "rep_good": [],
+ "ace_en": [],
+ "cpb": [
+  [
+   "core performance boost",
+   null
+  ],
+  [
+   "cpb",
+   "amd"
+  ]
+ ],
+ "xtopology": [
+  [
+   "xtopology",
+   "cpuinfo"
+  ],
+  [
+   "xtopology",
+   "flags"
+  ]
+ ],
+ "SBDR_SSDP_NO": [
+  [
+   "sbdr_ssdp_no",
+   null
+  ]
  ]
 }

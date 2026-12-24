@@ -3,5 +3,10 @@
   "title": "GNU_Debugger",
   "verdict": "own",
   "about": "GNU Debugger, the gdb program itself"
+ },
+ "Mono Debugger": {
+  "title": "Mono_(software)",
+  "verdict": "parent",
+  "about": "Mono, the .NET implementation that includes the debugger"
  }
 }

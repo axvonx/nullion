@@ -27,17 +27,6 @@ id: elliptic-curve · domain: hardware-security-history · status: approved
 - Tweedledee (auto)
 - Tweedledum (auto)
 - secp112r1 (auto)
-- BLS12-461 (auto)
-- BLS24-479 (auto)
-- BN-P638 (auto)
-- FP256BN (auto)
-- FP512BN (auto)
-- Fp254BNb (auto)
-- GLS254 (auto)
-- brainpoolP160t1 (auto)
-- brainpoolP192t1 (auto)
-- brainpoolP224t1 (auto)
-- brainpoolP320t1 (auto)
 
 ## Heisenbug
 - BLS24-315 (auto)
@@ -139,6 +128,17 @@ id: elliptic-curve · domain: hardware-security-history · status: approved
 - wap-wsg-idm-ecid-wtls1 (auto)
 - wap-wsg-idm-ecid-wtls8 (auto)
 - wap-wsg-idm-ecid-wtls9 (auto)
+- BLS12-461 (auto)
+- BLS24-479 (auto)
+- BN-P638 (auto)
+- FP256BN (auto)
+- FP512BN (auto)
+- Fp254BNb (auto)
+- GLS254 (auto)
+- brainpoolP160t1 (auto)
+- brainpoolP192t1 (auto)
+- brainpoolP224t1 (auto)
+- brainpoolP320t1 (auto)
 
 ## Bit Flip
 - FourQ

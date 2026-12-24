@@ -198,5 +198,35 @@
   "title": "BRICS_Pay",
   "verdict": "own",
   "about": "BRICS Pay payment system initiative"
+ },
+ "Oyster": {
+  "title": "Oyster_card",
+  "verdict": "own",
+  "about": "Oyster card, London contactless fare payment"
+ },
+ "MetroCard": {
+  "title": "MetroCard",
+  "verdict": "own",
+  "about": "MetroCard, New York fare payment card"
+ },
+ "Electronic Benefit Transfer": {
+  "title": "Electronic_benefit_transfer",
+  "verdict": "own",
+  "about": "Electronic benefit transfer, US benefits payment system"
+ },
+ "National Common Mobility Card (NCMC)": {
+  "title": "National_Common_Mobility_Card",
+  "verdict": "own",
+  "about": "National Common Mobility Card, Indian interoperable payment card"
+ },
+ "Mobile Suica": {
+  "title": "Suica",
+  "verdict": "parent",
+  "about": "Suica smart card, of which Mobile Suica is a version"
+ },
+ "OMNY": {
+  "title": "OMNY",
+  "verdict": "own",
+  "about": "OMNY, New York contactless fare payment system"
  }
 }

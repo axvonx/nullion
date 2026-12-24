@@ -650,5 +650,35 @@
    "lexicographic counter",
    "crdt"
   ]
+ ],
+ "RGATreeSplit": [
+  [
+   "rgatreesplit",
+   null
+  ],
+  [
+   "rga tree split",
+   null
+  ]
+ ],
+ "IVar": [
+  [
+   "ivar",
+   "crdt"
+  ],
+  [
+   "ivar",
+   "replicas"
+  ]
+ ],
+ "AWLWWMap": [
+  [
+   "awlwwmap",
+   null
+  ],
+  [
+   "add-wins last-write-wins map",
+   null
+  ]
  ]
 }

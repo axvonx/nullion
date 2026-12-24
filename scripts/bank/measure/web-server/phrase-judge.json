@@ -1,0 +1,12 @@
+{
+ "IBM WebSphere Application Server": {
+  "title": "websphere",
+  "verdict": "parent",
+  "about": "IBM's WebSphere application server and its middleware products"
+ },
+ "Oracle WebLogic Server": {
+  "title": "weblogic",
+  "verdict": "own",
+  "about": "Oracle's WebLogic Java application server"
+ }
+}

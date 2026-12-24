@@ -62,6 +62,7 @@ id: data-structure · domain: data-graphics-algorithms · status: approved
 - Binary expression tree (auto)
 - Database index | DB index (auto)
 - Blockchain (auto)
+- LRU cache (auto)
 
 ## Memory leak
 - doubly linked list | double linked list | list_head | IntrusiveList | DLL
@@ -138,9 +139,7 @@ id: data-structure · domain: data-graphics-algorithms · status: approved
 - Compressed sparse row | CSR (auto)
 - Timing wheel (auto)
 - LinkedHashSet (auto)
-- Memtable (auto)
-- Augmented red-black tree | augmented rbtree (auto)
-- LRU cache (auto)
+- HNSW | Hierarchical Navigable Small World (auto)
 
 ## Race condition
 - Fenwick tree | binary indexed tree | BIT
@@ -252,20 +251,10 @@ id: data-structure · domain: data-graphics-algorithms · status: approved
 - File Control Block | FCB (auto)
 - Bitmap index (auto)
 - t-digest (auto)
-- HNSW | Hierarchical Navigable Small World (auto)
-- IVF index | inverted file index (auto)
 - LMAX Disruptor | Disruptor (auto)
-- MPSC queue | multi-producer single-consumer queue (auto)
-- Michael-Scott queue | MS queue (auto)
-- PN-Counter | positive-negative counter (auto)
-- RCU list | RCU linked list (auto)
 - SPSC queue | single-producer single-consumer queue (auto)
-- Interference graph (auto)
-- k-nearest neighbor graph | KNN graph (auto)
-- Persistent vector (auto)
-- Slotted page (auto)
-- objpool (auto)
-- timerqueue (auto)
+- klist (auto)
+- Sea of nodes (auto)
 
 ## Heisenbug
 - skew heap
@@ -555,14 +544,12 @@ id: data-structure · domain: data-graphics-algorithms · status: approved
 - Wavelet matrix (auto)
 - Banker's queue (auto)
 - Binary fuse filter (auto)
-- klist (auto)
 - llist (auto)
 - Loop nesting forest (auto)
 - Navigating spreading-out graph | NSG (auto)
 - r-index (auto)
 - Real-time queue (auto)
 - Ribbon filter (auto)
-- Sea of nodes (auto)
 - Split-ordered list (auto)
 - Theta sketch (auto)
 - Vacuum filter (auto)
@@ -571,6 +558,19 @@ id: data-structure · domain: data-graphics-algorithms · status: approved
 - lwq (auto)
 - parman (auto)
 - seq_buf (auto)
+- Memtable (auto)
+- Augmented red-black tree | augmented rbtree (auto)
+- IVF index | inverted file index (auto)
+- MPSC queue | multi-producer single-consumer queue (auto)
+- Michael-Scott queue | MS queue (auto)
+- PN-Counter | positive-negative counter (auto)
+- RCU list | RCU linked list (auto)
+- Interference graph (auto)
+- k-nearest neighbor graph | KNN graph (auto)
+- Persistent vector (auto)
+- Slotted page (auto)
+- objpool (auto)
+- timerqueue (auto)
 
 ## Bit Flip
 - fusion tree

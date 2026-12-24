@@ -1,10 +1,15 @@
 {
  "measured": "2026-12-01",
  "since": "2024-12-01",
- "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "hn": "local copy of Hacker News, indexed 2026-12-22",
  "tide": {
-  "wiki": 0.587,
-  "hn": 0.84
+  "wiki": 0.582,
+  "hn": 0.831
  },
- "rises": {}
+ "rises": {
+  "Lovable": {
+   "how": "solo",
+   "signals": "hn \"lovable.dev\": 13 in the two years to 2024-12, 140 since (71 of them in the last 12 months), by 6 people before and 92 since in 134 threads"
+  }
+ }
 }

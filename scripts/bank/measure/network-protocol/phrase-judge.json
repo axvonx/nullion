@@ -93,5 +93,165 @@
   "title": "awdl",
   "verdict": "own",
   "about": "Apple Wireless Direct Link, used by AirDrop"
+ },
+ "Signal Protocol": {
+  "title": "signal protocol",
+  "verdict": "own",
+  "about": "Signal messaging app's encryption protocol"
+ },
+ "CAN": {
+  "title": "can bus",
+  "verdict": "own",
+  "about": "CAN bus in vehicles/embedded systems"
+ },
+ "SONET/SDH": {
+  "title": "sonet",
+  "verdict": "own",
+  "about": "SONET optical networking standard"
+ },
+ "CSMA": {
+  "title": "csma",
+  "verdict": "own",
+  "about": "CSMA collision avoidance/detection in Ethernet/WiFi"
+ },
+ "Rlogin": {
+  "title": "rlogin",
+  "verdict": "own",
+  "about": "remote login protocol rlogin"
+ },
+ "SNTP": {
+  "title": "sntp",
+  "verdict": "own",
+  "about": "Simple Network Time Protocol, NTP variant"
+ },
+ "S-HTTP": {
+  "title": "s-http",
+  "verdict": "own",
+  "about": "Secure HTTP protocol (S-HTTP)"
+ },
+ "Mobile IP": {
+  "title": "mobile ip",
+  "verdict": "own",
+  "about": "Mobile IP mobility protocol"
+ },
+ "DNS-Based Service Discovery (DNS-SD)": {
+  "title": "dns-sd",
+  "verdict": "own",
+  "about": "DNS-SD service discovery, mDNS/Bonjour"
+ },
+ "ACARS": {
+  "title": "acars",
+  "verdict": "own",
+  "about": "aircraft datalink messaging system ACARS"
+ },
+ "AT Protocol": {
+  "title": "atproto",
+  "verdict": "own",
+  "about": "Bluesky's AT Protocol"
+ },
+ "ActivityPub": {
+  "title": "activitypub",
+  "verdict": "own",
+  "about": "federated social protocol of the fediverse"
+ },
+ "Agent2Agent": {
+  "title": "a2a protocol",
+  "verdict": "own",
+  "about": "Google's agent-to-agent AI protocol"
+ },
+ "DECT": {
+  "title": "dect",
+  "verdict": "own",
+  "about": "DECT cordless phone wireless standard"
+ },
+ "FidoNet": {
+  "title": "fidonet",
+  "verdict": "own",
+  "about": "FidoNet BBS network"
+ },
+ "Link Layer Discovery Protocol": {
+  "title": "lldp",
+  "verdict": "own",
+  "about": "LLDP network neighbor discovery protocol"
+ },
+ "NAT64": {
+  "title": "nat64",
+  "verdict": "own",
+  "about": "NAT64 IPv6-to-IPv4 translation"
+ },
+ "Oblivious HTTP": {
+  "title": "ohttp",
+  "verdict": "own",
+  "about": "Oblivious HTTP privacy relay protocol"
+ },
+ "RoCE": {
+  "title": "roce",
+  "verdict": "own",
+  "about": "RDMA over Converged Ethernet networking"
+ },
+ "STIR/SHAKEN": {
+  "title": "stir/shaken",
+  "verdict": "own",
+  "about": "caller ID authentication against robocalls"
+ },
+ "SONET": {
+  "title": "sonet",
+  "verdict": "own",
+  "about": "SONET optical networking standard"
+ },
+ "WISPr": {
+  "title": "wispr",
+  "verdict": "namesake",
+  "about": "WISPr hotspot login; or Wispr Flow dictation app"
+ },
+ "Wireless USB": {
+  "title": "wireless usb",
+  "verdict": "own",
+  "about": "Wireless USB standard"
+ },
+ "X11 protocol": {
+  "title": "x11 protocol",
+  "verdict": "own",
+  "about": "X11 protocol, X Window System"
+ },
+ "IPv6 Stateless Address Autoconfiguration": {
+  "title": "slaac",
+  "verdict": "own",
+  "about": "IPv6 SLAAC address autoconfiguration"
+ },
+ "Nostr": {
+  "title": "nostr",
+  "verdict": "own",
+  "about": "Nostr decentralized social protocol"
+ },
+ "SOME/IP": {
+  "title": "some/ip",
+  "verdict": "own",
+  "about": "automotive Ethernet service middleware SOME/IP"
+ },
+ "Secure Scuttlebutt": {
+  "title": "secure scuttlebutt",
+  "verdict": "own",
+  "about": "Secure Scuttlebutt decentralized social network"
+ },
+ "WebTransport": {
+  "title": "webtransport",
+  "verdict": "own",
+  "about": "WebTransport browser API over HTTP/3"
+ },
+ "IS-41": {
+  "title": "is-41",
+  "verdict": "own",
+  "about": "IS-41 cellular network signaling standard"
+ },
+ "Webmention": {
+  "title": "webmention",
+  "verdict": "own",
+  "about": "Webmention IndieWeb protocol"
+ },
+ "AS-i": {
+  "title": "as-interface",
+  "verdict": "own",
+  "about": "AS-Interface industrial fieldbus"
  }
 }

@@ -38,5 +38,110 @@
   "title": "eqbench",
   "verdict": "own",
   "about": "EQ-Bench LLM emotional intelligence benchmark"
+ },
+ "ARC": {
+  "title": "arc-challenge",
+  "verdict": "own",
+  "about": "ARC-Challenge, the AI2 reasoning benchmark (or ARC-AGI)"
+ },
+ "DxOMark": {
+  "title": "dxomark",
+  "verdict": "own",
+  "about": "DxOMark camera and phone rating site"
+ },
+ "AI-Benchmark": {
+  "title": "ai-benchmark",
+  "verdict": "own",
+  "about": "AI Benchmark, mobile AI performance ranking"
+ },
+ "Large Text Compression Benchmark": {
+  "title": "large text compression benchmark",
+  "verdict": "own",
+  "about": "Matt Mahoney's text compression benchmark"
+ },
+ "MTEB": {
+  "title": "mteb",
+  "verdict": "own",
+  "about": "Massive Text Embedding Benchmark for embeddings"
+ },
+ "SWE-bench": {
+  "title": "swe-bench",
+  "verdict": "own",
+  "about": "SWE-bench coding agent benchmark"
+ },
+ "FrontierMath": {
+  "title": "frontiermath",
+  "verdict": "own",
+  "about": "Epoch AI's FrontierMath math benchmark"
+ },
+ "LiveBench": {
+  "title": "livebench",
+  "verdict": "own",
+  "about": "LiveBench LLM benchmark"
+ },
+ "ClickBench": {
+  "title": "clickbench",
+  "verdict": "own",
+  "about": "ClickHouse's ClickBench database benchmark"
+ },
+ "GSM8K": {
+  "title": "gsm8k",
+  "verdict": "own",
+  "about": "GSM8K grade school math LLM benchmark"
+ },
+ "LiveCodeBench": {
+  "title": "livecodebench",
+  "verdict": "own",
+  "about": "LiveCodeBench coding benchmark for LLMs"
+ },
+ "OCCT": {
+  "title": "occt",
+  "verdict": "own",
+  "about": "OCCT stability testing tool for PCs"
+ },
+ "OSWorld": {
+  "title": "osworld",
+  "verdict": "own",
+  "about": "OSWorld computer-use agent benchmark"
+ },
+ "Procgen": {
+  "title": "procgen",
+  "verdict": "own",
+  "about": "Procgen procedural RL benchmark, or procedural generation"
+ },
+ "Terminal-Bench": {
+  "title": "terminal-bench",
+  "verdict": "own",
+  "about": "Terminal-Bench agent terminal benchmark"
+ },
+ "WebArena": {
+  "title": "webarena",
+  "verdict": "own",
+  "about": "WebArena web agent benchmark"
+ },
+ "AIME 2024": {
+  "title": "aime 2024",
+  "verdict": "parent",
+  "about": "AIME 2024 math contest used as LLM benchmark"
+ },
+ "BrowseComp": {
+  "title": "browsecomp",
+  "verdict": "own",
+  "about": "OpenAI's BrowseComp browsing agent benchmark"
+ },
+ "SimpleQA": {
+  "title": "simpleqa",
+  "verdict": "own",
+  "about": "OpenAI's SimpleQA factuality benchmark"
+ },
+ "CyberGym": {
+  "title": "cybergym",
+  "verdict": "own",
+  "about": "CyberGym cybersecurity agent benchmark"
+ },
+ "GDPval": {
+  "title": "gdpval",
+  "verdict": "own",
+  "about": "OpenAI's GDPval economic tasks benchmark"
  }
 }

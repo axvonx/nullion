@@ -390,5 +390,301 @@
  "horizon-based ambient occlusion": {
   "score": 0.96,
   "confidence": 0.7
+ },
+ "Ward anisotropic model": {
+  "score": 0.63,
+  "confidence": 0.7
+ },
+ "Hanrahan–Krueger": {
+  "score": 0.44,
+  "confidence": 0.8
+ },
+ "Schlick's approximation": {
+  "score": 0.93,
+  "confidence": 0.7
+ },
+ "Spectral rendering": {
+  "score": 0.63,
+  "confidence": 0.7
+ },
+ "Sphere mapping": {
+  "score": 1.32,
+  "confidence": 0.7
+ },
+ "Bidirectional texture function": {
+  "score": 0.29,
+  "confidence": 0.88
+ },
+ "Inferred lighting": {
+  "score": 1.15,
+  "confidence": 0.46
+ },
+ "Variance shadow maps": {
+  "score": 0.86,
+  "confidence": 0.7
+ },
+ "Percentage-closer soft shadows": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ "Christensen-Burley": {
+  "score": 0.42,
+  "confidence": 0.82
+ },
+ "Decoupled shading": {
+  "score": 0.49,
+  "confidence": 0.78
+ },
+ "Dipole approximation": {
+  "score": 0.22,
+  "confidence": 0.9
+ },
+ "Distance field ambient occlusion": {
+  "score": 0.69,
+  "confidence": 0.68
+ },
+ "Exponential shadow maps": {
+  "score": 0.43,
+  "confidence": 0.79
+ },
+ "Exponential variance shadow maps": {
+  "score": 0.22,
+  "confidence": 0.9
+ },
+ "Ground-truth ambient occlusion": {
+  "score": 0.62,
+  "confidence": 0.7
+ },
+ "Line-sweep ambient obscurance": {
+  "score": 0.5,
+  "confidence": 0.76
+ },
+ "Multi-resolution screen-space ambient occlusion": {
+  "score": 0.74,
+  "confidence": 0.63
+ },
+ "Radiance cascades": {
+  "score": 0.72,
+  "confidence": 0.64
+ },
+ "Stochastic progressive photon mapping": {
+  "score": 0.35,
+  "confidence": 0.84
+ },
+ "Forward shadow mapping": {
+  "score": 1.0,
+  "confidence": 0.69
+ },
+ "Lightcuts": {
+  "score": 0.57,
+  "confidence": 0.73
+ },
+ "Point-based global illumination": {
+  "score": 0.41,
+  "confidence": 0.8
+ },
+ "Irradiance environment mapping": {
+  "score": 0.59,
+  "confidence": 0.7
+ },
+ "Parallel-split shadow maps": {
+  "score": 0.82,
+  "confidence": 0.7
+ },
+ "Microfacet model": {
+  "score": 0.83,
+  "confidence": 0.7
+ },
+ "Cube mapping": {
+  "score": 1.8,
+  "confidence": 0.54
+ },
+ "Ray-traced shadows": {
+  "score": 2.73,
+  "confidence": 0.42
+ },
+ "Ray casting": {
+  "score": 2.19,
+  "confidence": 0.5
+ },
+ "Anisotropic shading": {
+  "score": 1.17,
+  "confidence": 0.7
+ },
+ "Cascaded shadow maps": {
+  "score": 1.24,
+  "confidence": 0.68
+ },
+ "Percentage-closer filtering": {
+  "score": 0.88,
+  "confidence": 0.57
+ },
+ "Ray marching": {
+  "score": 1.41,
+  "confidence": 0.68
+ },
+ "Contact shadows": {
+  "score": 1.89,
+  "confidence": 0.46
+ },
+ "Irradiance volumes": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ "Perspective shadow maps": {
+  "score": 0.58,
+  "confidence": 0.73
+ },
+ "Pre-integrated skin shading": {
+  "score": 0.41,
+  "confidence": 0.8
+ },
+ "Progressive photon mapping": {
+  "score": 0.51,
+  "confidence": 0.76
+ },
+ "Ramp shading": {
+  "score": 1.37,
+  "confidence": 0.58
+ },
+ "Scalable ambient obscurance": {
+  "score": 0.86,
+  "confidence": 0.68
+ },
+ "Screen-space subsurface scattering": {
+  "score": 0.38,
+  "confidence": 0.82
+ },
+ "Signed distance field global illumination": {
+  "score": 0.6,
+  "confidence": 0.71
+ },
+ "Surfel global illumination": {
+  "score": 0.36,
+  "confidence": 0.83
+ },
+ "Voxel ambient occlusion": {
+  "score": 0.73,
+  "confidence": 0.73
+ },
+ "Logarithmic Perspective Shadow Maps": {
+  "score": 0.23,
+  "confidence": 0.9
+ },
+ "Lumen": {
+  "score": 1.85,
+  "confidence": 0.32
+ },
+ "Trapezoidal shadow maps": {
+  "score": 0.38,
+  "confidence": 0.82
+ },
+ "Deep shadow maps": {
+  "score": 0.56,
+  "confidence": 0.73
+ },
+ "High definition ambient occlusion": {
+  "score": 1.84,
+  "confidence": 0.5
+ },
+ "Light probes": {
+  "score": 1.09,
+  "confidence": 0.72
+ },
+ "Split-sum approximation": {
+  "score": 0.45,
+  "confidence": 0.79
+ },
+ "Hanrahan–Krueger model": {
+  "score": 0.3,
+  "confidence": 0.86
+ },
+ "Shader lamps": {
+  "score": 1.15,
+  "confidence": 0.39
+ },
+ "Irradiance caching": {
+  "score": 0.63,
+  "confidence": 0.7
+ },
+ "ReSTIR GI": {
+  "score": 0.51,
+  "confidence": 0.76
+ },
+ "X-Toon": {
+  "score": 0.94,
+  "confidence": 0.66
+ },
+ "Deferred texturing": {
+  "score": 1.04,
+  "confidence": 0.63
+ },
+ "Dual scattering": {
+  "score": 0.39,
+  "confidence": 0.81
+ },
+ "Dynamic diffuse global illumination": {
+  "score": 0.7,
+  "confidence": 0.67
+ },
+ "Energy redistribution path tracing": {
+  "score": 0.23,
+  "confidence": 0.89
+ },
+ "Gradient-domain path tracing": {
+  "score": 0.35,
+  "confidence": 0.82
+ },
+ "Light space perspective shadow maps": {
+  "score": 0.24,
+  "confidence": 0.9
+ },
+ "Manifold exploration": {
+  "score": 0.15,
+  "confidence": 0.95
+ },
+ "Moment shadow mapping": {
+  "score": 0.56,
+  "confidence": 0.74
+ },
+ "Multi-scale volumetric obscurance": {
+  "score": 0.32,
+  "confidence": 0.86
+ },
+ "Photon beam diffusion": {
+  "score": 0.35,
+  "confidence": 0.84
+ },
+ "Primary sample space Metropolis light transport": {
+  "score": 0.1,
+  "confidence": 0.96
+ },
+ "Random walk subsurface scattering": {
+  "score": 0.27,
+  "confidence": 0.88
+ },
+ "Texture-space diffusion": {
+  "score": 0.4,
+  "confidence": 0.8
+ },
+ "Vertex connection and merging": {
+  "score": 0.4,
+  "confidence": 0.82
+ },
+ "Deep Adaptive Shadow Maps": {
+  "score": 0.33,
+  "confidence": 0.84
+ },
+ "Trapezoid shadow maps": {
+  "score": 0.27,
+  "confidence": 0.88
+ },
+ "Delta tracking": {
+  "score": 0.24,
+  "confidence": 0.9
+ },
+ "Ratio tracking": {
+  "score": 0.46,
+  "confidence": 0.78
  }
 }

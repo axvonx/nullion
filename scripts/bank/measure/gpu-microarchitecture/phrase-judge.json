@@ -13,5 +13,35 @@
   "title": "3dfx voodoo",
   "verdict": "own",
   "about": "3dfx Voodoo graphics cards"
+ },
+ "PowerVR": {
+  "title": "powervr",
+  "verdict": "own",
+  "about": "Imagination's PowerVR GPU architecture"
+ },
+ "RDNA 3.5": {
+  "title": "rdna 3.5",
+  "verdict": "own",
+  "about": "AMD RDNA 3.5 GPU architecture in APUs"
+ },
+ "Riva 128": {
+  "title": "riva 128",
+  "verdict": "own",
+  "about": "NVIDIA Riva 128 graphics chip"
+ },
+ "Riva TNT": {
+  "title": "riva tnt",
+  "verdict": "own",
+  "about": "NVIDIA Riva TNT graphics chip"
+ },
+ "UDNA": {
+  "title": "udna",
+  "verdict": "own",
+  "about": "AMD's planned unified GPU architecture"
+ },
+ "Riva TNT2": {
+  "title": "tnt2",
+  "verdict": "own",
+  "about": "NVIDIA Riva TNT2 graphics chip"
  }
 }

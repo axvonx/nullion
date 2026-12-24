@@ -1,10 +1,10 @@
 {
  "measured": "2026-12-01",
  "since": "2024-12-01",
- "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "hn": "local copy of Hacker News, indexed 2026-12-22",
  "tide": {
-  "wiki": 0.587,
-  "hn": 0.84
+  "wiki": 0.582,
+  "hn": 0.831
  },
  "rises": {
   "Registration Data Access Protocol": {
@@ -14,6 +14,34 @@
   "VXLAN": {
    "how": "solo",
    "signals": "hn \"vxlan\": 55 in the two years to 2024-12, 71 since (55 of them in the last 12 months), by 45 people before and 58 since in 36 threads; wiki VXLAN: no recorded readers in 2024-11 under this or a former title, 2,322 a month now"
+  },
+  "SONET/SDH": {
+   "how": "solo",
+   "signals": "hn \"sonet\": 20 in the two years to 2024-12, 63 since (39 of them in the last 12 months), by 18 people before and 54 since in 54 threads"
+  },
+  "AT Protocol": {
+   "how": "solo",
+   "signals": "hn \"atproto\": 415 in the two years to 2024-12, 1,700 since (1,111 of them in the last 12 months), by 190 people before and 638 since in 505 threads"
+  },
+  "Agent2Agent": {
+   "how": "solo",
+   "signals": "hn \"a2a protocol\": 0 in the two years to 2024-12, 105 since (60 of them in the last 12 months), by 0 people before and 90 since in 89 threads; wiki Agent2Agent: no recorded readers in 2024-11 under this or a former title, 1,224 a month now"
+  },
+  "Model Context Protocol": {
+   "how": "solo",
+   "signals": "hn \"model context protocol\": 23 in the two years to 2024-12, 934 since (342 of them in the last 12 months), by 19 people before and 775 since in 867 threads; wiki Model_Context_Protocol: no recorded readers in 2024-11 under this or a former title, 39,285 a month now"
+  },
+  "Oblivious HTTP": {
+   "how": "both",
+   "signals": "hn \"ohttp\": 29 in the two years to 2024-12, 75 since (34 of them in the last 12 months), by 17 people before and 62 since in 33 threads; wiki Oblivious_HTTP: no recorded readers in 2024-11 under this or a former title, 1,278 a month now"
+  },
+  "SONET": {
+   "how": "solo",
+   "signals": "hn \"sonet\": 20 in the two years to 2024-12, 63 since (39 of them in the last 12 months), by 18 people before and 54 since in 54 threads"
+  },
+  "WISPr": {
+   "how": "solo",
+   "signals": "hn \"wispr\": 16 in the two years to 2024-12, 219 since (171 of them in the last 12 months), by 14 people before and 176 since in 175 threads"
   }
  }
 }

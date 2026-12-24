@@ -148,5 +148,20 @@
   "title": "NEMA_connector",
   "verdict": "parent",
   "about": "NEMA power connector standards family including NEMA 1-15"
+ },
+ "NEMA 5-15": {
+  "title": "NEMA_connector",
+  "verdict": "parent",
+  "about": "family of NEMA mains power connectors"
+ },
+ "GPMI": {
+  "title": "GPMI",
+  "verdict": "own",
+  "about": "GPMI Chinese audiovisual connector standard"
+ },
+ "Anderson Powerpole": {
+  "title": "Anderson_Powerpole",
+  "verdict": "own",
+  "about": "Anderson Powerpole DC power connector"
  }
 }

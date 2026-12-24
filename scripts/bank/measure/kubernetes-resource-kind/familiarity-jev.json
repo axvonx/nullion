@@ -278,5 +278,65 @@
  "FlowSchema": {
   "score": 0.38,
   "confidence": 0.82
+ },
+ "SelfSubjectAccessReview": {
+  "score": 0.48,
+  "confidence": 0.75
+ },
+ "SubjectAccessReview": {
+  "score": 0.67,
+  "confidence": 0.66
+ },
+ "TokenReview": {
+  "score": 0.52,
+  "confidence": 0.74
+ },
+ "AuditSink": {
+  "score": 0.5,
+  "confidence": 0.76
+ },
+ "PodSecurityPolicy": {
+  "score": 1.47,
+  "confidence": 0.65
+ },
+ "SelfSubjectReview": {
+  "score": 0.28,
+  "confidence": 0.86
+ },
+ "ClusterCIDR": {
+  "score": 0.41,
+  "confidence": 0.81
+ },
+ "PodSchedulingContext": {
+  "score": 0.35,
+  "confidence": 0.82
+ },
+ "ResourceClaimParameters": {
+  "score": 0.2,
+  "confidence": 0.92
+ },
+ "ResourceClassParameters": {
+  "score": 0.22,
+  "confidence": 0.9
+ },
+ "ThirdPartyResource": {
+  "score": 0.78,
+  "confidence": 0.7
+ },
+ "LocalSubjectAccessReview": {
+  "score": 0.31,
+  "confidence": 0.86
+ },
+ "SelfSubjectRulesReview": {
+  "score": 0.24,
+  "confidence": 0.9
+ },
+ "EvictionRequest": {
+  "score": 0.17,
+  "confidence": 0.94
+ },
+ "InitializerConfiguration": {
+  "score": 0.31,
+  "confidence": 0.84
  }
 }

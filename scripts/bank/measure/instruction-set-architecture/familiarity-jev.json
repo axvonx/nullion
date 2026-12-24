@@ -506,5 +506,977 @@
  "TMS320C54x": {
   "score": 0.65,
   "confidence": 0.7
+ },
+ "Intel 4004": {
+  "score": 1.88,
+  "confidence": 0.46
+ },
+ "Berkeley RISC": {
+  "score": 1.86,
+  "confidence": 0.46
+ },
+ "H8": {
+  "score": 0.4,
+  "confidence": 0.82
+ },
+ "Mitsubishi D10V": {
+  "score": 0.28,
+  "confidence": 0.88
+ },
+ "Mitsubishi D30V": {
+  "score": 0.38,
+  "confidence": 0.84
+ },
+ "NEC SX architecture": {
+  "score": 0.31,
+  "confidence": 0.85
+ },
+ "Z8000": {
+  "score": 0.91,
+  "confidence": 0.74
+ },
+ "i960": {
+  "score": 0.6,
+  "confidence": 0.72
+ },
+ "UNIVAC 1100/2200 series": {
+  "score": 0.63,
+  "confidence": 0.7
+ },
+ "Burroughs B5000 series": {
+  "score": 0.44,
+  "confidence": 0.78
+ },
+ "DG Nova": {
+  "score": 0.29,
+  "confidence": 0.88
+ },
+ "IBM 650": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ "IBM 704": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ "IBM Stretch": {
+  "score": 0.64,
+  "confidence": 0.68
+ },
+ "7700 Family": {
+  "score": 0.2,
+  "confidence": 0.91
+ },
+ "Intel 8008": {
+  "score": 0.94,
+  "confidence": 0.7
+ },
+ "IBM 801": {
+  "score": 0.6,
+  "confidence": 0.71
+ },
+ "Y86": {
+  "score": 1.17,
+  "confidence": 0.72
+ },
+ "IBM 7090": {
+  "score": 0.65,
+  "confidence": 0.68
+ },
+ "MARIE": {
+  "score": 1.48,
+  "confidence": 0.62
+ },
+ "RiSC-16": {
+  "score": 0.67,
+  "confidence": 0.67
+ },
+ "SAP-1": {
+  "score": 1.1,
+  "confidence": 0.68
+ },
+ "Sunway": {
+  "score": 0.64,
+  "confidence": 0.68
+ },
+ "TMS1000": {
+  "score": 0.49,
+  "confidence": 0.77
+ },
+ "Honeywell Level 6": {
+  "score": 0.32,
+  "confidence": 0.84
+ },
+ "ADSP-2100": {
+  "score": 0.51,
+  "confidence": 0.76
+ },
+ "CDC 1700": {
+  "score": 0.5,
+  "confidence": 0.77
+ },
+ "Cell SPU": {
+  "score": 0.98,
+  "confidence": 0.76
+ },
+ "Hack": {
+  "score": 1.69,
+  "confidence": 0.55
+ },
+ "Little Man Computer": {
+  "score": 1.45,
+  "confidence": 0.66
+ },
+ "M-20": {
+  "score": 0.33,
+  "confidence": 0.88
+ },
+ "MELPS 4": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ "Norsk Data ND-100": {
+  "score": 0.16,
+  "confidence": 0.94
+ },
+ "ST6": {
+  "score": 0.26,
+  "confidence": 0.88
+ },
+ "TLCS-90": {
+  "score": 0.36,
+  "confidence": 0.84
+ },
+ "TLCS-900": {
+  "score": 0.32,
+  "confidence": 0.86
+ },
+ "TMS320C3x": {
+  "score": 0.53,
+  "confidence": 0.75
+ },
+ "TigerSHARC": {
+  "score": 0.43,
+  "confidence": 0.78
+ },
+ "ZipCPU": {
+  "score": 0.36,
+  "confidence": 0.82
+ },
+ "Burroughs Large Systems": {
+  "score": 0.46,
+  "confidence": 0.79
+ },
+ "Burroughs Medium Systems": {
+  "score": 0.41,
+  "confidence": 0.81
+ },
+ "Elliott 803": {
+  "score": 0.31,
+  "confidence": 0.84
+ },
+ "IBM System/3": {
+  "score": 0.68,
+  "confidence": 0.66
+ },
+ "ICL 2900 Series": {
+  "score": 0.28,
+  "confidence": 0.87
+ },
+ "LINC": {
+  "score": 0.37,
+  "confidence": 0.82
+ },
+ "ND-500": {
+  "score": 0.38,
+  "confidence": 0.8
+ },
+ "TI 990": {
+  "score": 0.46,
+  "confidence": 0.78
+ },
+ "DSP56300": {
+  "score": 0.31,
+  "confidence": 0.86
+ },
+ "HMCS400": {
+  "score": 0.29,
+  "confidence": 0.88
+ },
+ "LC6500": {
+  "score": 0.62,
+  "confidence": 0.66
+ },
+ "IBM 1130": {
+  "score": 0.46,
+  "confidence": 0.76
+ },
+ "IBM 1400 series": {
+  "score": 0.43,
+  "confidence": 0.8
+ },
+ "IBM 1620": {
+  "score": 0.44,
+  "confidence": 0.8
+ },
+ "IBM 701": {
+  "score": 0.37,
+  "confidence": 0.84
+ },
+ "IBM 702": {
+  "score": 0.3,
+  "confidence": 0.87
+ },
+ "IBM 7070": {
+  "score": 0.42,
+  "confidence": 0.8
+ },
+ "IBM 709": {
+  "score": 0.55,
+  "confidence": 0.73
+ },
+ "S-1 (LLNL)": {
+  "score": 0.11,
+  "confidence": 0.96
+ },
+ "MIL-STD-1750A": {
+  "score": 0.48,
+  "confidence": 0.76
+ },
+ "Teak": {
+  "score": 0.37,
+  "confidence": 0.82
+ },
+ "TriMedia": {
+  "score": 0.42,
+  "confidence": 0.78
+ },
+ "μCOM-87": {
+  "score": 0.28,
+  "confidence": 0.88
+ },
+ "Signetics 2650": {
+  "score": 0.35,
+  "confidence": 0.84
+ },
+ "7900 Series": {
+  "score": 0.16,
+  "confidence": 0.94
+ },
+ "Infineon C166": {
+  "score": 0.5,
+  "confidence": 0.76
+ },
+ "IBM ESA/390": {
+  "score": 0.96,
+  "confidence": 0.74
+ },
+ "Intel i860": {
+  "score": 0.66,
+  "confidence": 0.68
+ },
+ "NS32000": {
+  "score": 0.39,
+  "confidence": 0.81
+ },
+ "Zilog Z8000": {
+  "score": 0.89,
+  "confidence": 0.74
+ },
+ "CDC Cyber 70/170": {
+  "score": 0.45,
+  "confidence": 0.78
+ },
+ "Cell Broadband Engine Architecture": {
+  "score": 1.1,
+  "confidence": 0.74
+ },
+ "Simplified Instructional Computer": {
+  "score": 1.57,
+  "confidence": 0.58
+ },
+ "Eclipse": {
+  "score": 0.45,
+  "confidence": 0.77
+ },
+ "Elbrus": {
+  "score": 0.61,
+  "confidence": 0.69
+ },
+ "Fairchild F8": {
+  "score": 0.29,
+  "confidence": 0.88
+ },
+ "SDS Sigma series": {
+  "score": 0.36,
+  "confidence": 0.82
+ },
+ "CDC 1604": {
+  "score": 0.28,
+  "confidence": 0.87
+ },
+ "BESM-6": {
+  "score": 0.31,
+  "confidence": 0.84
+ },
+ "CDP1802": {
+  "score": 0.45,
+  "confidence": 0.78
+ },
+ "CDC 3000": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "CDC 6000": {
+  "score": 0.55,
+  "confidence": 0.73
+ },
+ "HP 3000": {
+  "score": 0.42,
+  "confidence": 0.8
+ },
+ "M16C": {
+  "score": 0.45,
+  "confidence": 0.77
+ },
+ "Mico32": {
+  "score": 0.44,
+  "confidence": 0.79
+ },
+ "PDP-7": {
+  "score": 0.73,
+  "confidence": 0.66
+ },
+ "PicoBlaze": {
+  "score": 0.66,
+  "confidence": 0.72
+ },
+ "Z8": {
+  "score": 1.26,
+  "confidence": 0.63
+ },
+ "picoJava": {
+  "score": 0.37,
+  "confidence": 0.82
+ },
+ "R8C": {
+  "score": 0.52,
+  "confidence": 0.74
+ },
+ "RH850": {
+  "score": 0.56,
+  "confidence": 0.72
+ },
+ "SAM8": {
+  "score": 0.25,
+  "confidence": 0.89
+ },
+ "eZ8": {
+  "score": 0.52,
+  "confidence": 0.75
+ },
+ "eZ80": {
+  "score": 0.86,
+  "confidence": 0.76
+ },
+ "AMD Am29000": {
+  "score": 0.63,
+  "confidence": 0.68
+ },
+ "Burroughs B2000/B3000/B4000 series": {
+  "score": 0.43,
+  "confidence": 0.78
+ },
+ "CompactRISC": {
+  "score": 0.21,
+  "confidence": 0.9
+ },
+ "DSP56800": {
+  "score": 0.37,
+  "confidence": 0.82
+ },
+ "ECLIPSE/MV": {
+  "score": 0.48,
+  "confidence": 0.76
+ },
+ "F2MC-16": {
+  "score": 0.22,
+  "confidence": 0.9
+ },
+ "HP 2100": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ "LR35902": {
+  "score": 0.71,
+  "confidence": 0.65
+ },
+ "MCS-40": {
+  "score": 0.76,
+  "confidence": 0.64
+ },
+ "MN10200": {
+  "score": 0.26,
+  "confidence": 0.88
+ },
+ "PACE": {
+  "score": 0.48,
+  "confidence": 0.76
+ },
+ "SPC700": {
+  "score": 0.4,
+  "confidence": 0.81
+ },
+ "SSEM": {
+  "score": 1.83,
+  "confidence": 0.47
+ },
+ "Super FX": {
+  "score": 0.62,
+  "confidence": 0.7
+ },
+ "V60": {
+  "score": 0.74,
+  "confidence": 0.64
+ },
+ "XA": {
+  "score": 0.59,
+  "confidence": 0.69
+ },
+ "CDC STAR-100": {
+  "score": 0.37,
+  "confidence": 0.81
+ },
+ "CPU16": {
+  "score": 0.54,
+  "confidence": 0.72
+ },
+ "78K": {
+  "score": 0.65,
+  "confidence": 0.73
+ },
+ "78K/0": {
+  "score": 0.41,
+  "confidence": 0.79
+ },
+ "Apollo PRISM": {
+  "score": 0.24,
+  "confidence": 0.9
+ },
+ "CADR": {
+  "score": 0.36,
+  "confidence": 0.83
+ },
+ "CAP computer": {
+  "score": 0.53,
+  "confidence": 0.74
+ },
+ "DSP16": {
+  "score": 0.38,
+  "confidence": 0.82
+ },
+ "F2MC-8L/F2MC-8FX": {
+  "score": 0.14,
+  "confidence": 0.94
+ },
+ "FR": {
+  "score": 1.02,
+  "confidence": 0.45
+ },
+ "H8/500": {
+  "score": 0.3,
+  "confidence": 0.86
+ },
+ "Freescale HC16": {
+  "score": 0.8,
+  "confidence": 0.72
+ },
+ "GE-600 series": {
+  "score": 0.24,
+  "confidence": 0.9
+ },
+ "H8/300H": {
+  "score": 0.3,
+  "confidence": 0.86
+ },
+ "H8/300L": {
+  "score": 0.23,
+  "confidence": 0.9
+ },
+ "H8S": {
+  "score": 0.41,
+  "confidence": 0.8
+ },
+ "H8SX": {
+  "score": 0.31,
+  "confidence": 0.86
+ },
+ "LatticeMico8": {
+  "score": 0.33,
+  "confidence": 0.84
+ },
+ "M32C": {
+  "score": 0.5,
+  "confidence": 0.75
+ },
+ "MAJC": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "PDP-12": {
+  "score": 0.37,
+  "confidence": 0.83
+ },
+ "PDP-15": {
+  "score": 0.61,
+  "confidence": 0.7
+ },
+ "PDP-4": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ "PDP-6": {
+  "score": 0.57,
+  "confidence": 0.73
+ },
+ "PDP-9": {
+  "score": 0.54,
+  "confidence": 0.73
+ },
+ "TMS320C6000": {
+  "score": 0.62,
+  "confidence": 0.7
+ },
+ "Tilera ISA": {
+  "score": 0.23,
+  "confidence": 0.89
+ },
+ "V60/V70": {
+  "score": 0.65,
+  "confidence": 0.67
+ },
+ "Z80000": {
+  "score": 0.47,
+  "confidence": 0.78
+ },
+ "Honeywell Bull DPS-88": {
+  "score": 0.26,
+  "confidence": 0.86
+ },
+ "Honeywell Series 60 Level 66": {
+  "score": 0.13,
+  "confidence": 0.94
+ },
+ "IBM ACS": {
+  "score": 0.24,
+  "confidence": 0.9
+ },
+ "V810": {
+  "score": 0.39,
+  "confidence": 0.82
+ },
+ "Intel 4040": {
+  "score": 0.94,
+  "confidence": 0.7
+ },
+ "Mitsubishi 740": {
+  "score": 0.47,
+  "confidence": 0.76
+ },
+ "Honeywell 6000": {
+  "score": 0.49,
+  "confidence": 0.77
+ },
+ "Mill architecture": {
+  "score": 0.42,
+  "confidence": 0.8
+ },
+ "Mitsubishi 740 family": {
+  "score": 0.38,
+  "confidence": 0.84
+ },
+ "Ferranti F100-L": {
+  "score": 0.14,
+  "confidence": 0.94
+ },
+ "Freescale RS08": {
+  "score": 0.56,
+  "confidence": 0.74
+ },
+ "HP Saturn": {
+  "score": 0.43,
+  "confidence": 0.8
+ },
+ "HMCS40": {
+  "score": 0.29,
+  "confidence": 0.88
+ },
+ "Honeywell 316": {
+  "score": 0.39,
+  "confidence": 0.8
+ },
+ "ICT 1900": {
+  "score": 0.32,
+  "confidence": 0.84
+ },
+ "Imagination META": {
+  "score": 0.46,
+  "confidence": 0.76
+ },
+ "Interdata 7/32": {
+  "score": 0.31,
+  "confidence": 0.86
+ },
+ "KVX": {
+  "score": 0.3,
+  "confidence": 0.85
+ },
+ "LC-2": {
+  "score": 1.64,
+  "confidence": 0.62
+ },
+ "MERA-400": {
+  "score": 0.57,
+  "confidence": 0.7
+ },
+ "MuP21": {
+  "score": 0.19,
+  "confidence": 0.91
+ },
+ "Setun": {
+  "score": 0.29,
+  "confidence": 0.86
+ },
+ "ShBoom": {
+  "score": 0.97,
+  "confidence": 0.55
+ },
+ "StarCore": {
+  "score": 0.35,
+  "confidence": 0.84
+ },
+ "TILE-Gx": {
+  "score": 0.39,
+  "confidence": 0.82
+ },
+ "TILEPro": {
+  "score": 0.31,
+  "confidence": 0.85
+ },
+ "TMS320C55x": {
+  "score": 0.62,
+  "confidence": 0.71
+ },
+ "Ural-1": {
+  "score": 0.37,
+  "confidence": 0.84
+ },
+ "Varian 620": {
+  "score": 0.23,
+  "confidence": 0.89
+ },
+ "ZSP": {
+  "score": 0.36,
+  "confidence": 0.83
+ },
+ "uCOM-4": {
+  "score": 0.36,
+  "confidence": 0.82
+ },
+ "8x300": {
+  "score": 1.61,
+  "confidence": 0.17
+ },
+ "CAB 500": {
+  "score": 0.53,
+  "confidence": 0.76
+ },
+ "GEC 4000 series": {
+  "score": 0.23,
+  "confidence": 0.89
+ },
+ "TX-0": {
+  "score": 0.25,
+  "confidence": 0.9
+ },
+ "TX-2": {
+  "score": 0.28,
+  "confidence": 0.87
+ },
+ "AMI S2000": {
+  "score": 0.33,
+  "confidence": 0.86
+ },
+ "IBM System/370-XA": {
+  "score": 0.9,
+  "confidence": 0.68
+ },
+ "Intel MCS-48": {
+  "score": 0.67,
+  "confidence": 0.72
+ },
+ "Intel MCS-96": {
+  "score": 0.44,
+  "confidence": 0.78
+ },
+ "Toshiba MeP": {
+  "score": 0.13,
+  "confidence": 0.95
+ },
+ "Motorola DSP56000": {
+  "score": 0.53,
+  "confidence": 0.74
+ },
+ "Motorola S08": {
+  "score": 0.66,
+  "confidence": 0.74
+ },
+ "NCR/32": {
+  "score": 0.16,
+  "confidence": 0.93
+ },
+ "NEC V60": {
+  "score": 0.41,
+  "confidence": 0.8
+ },
+ "Rekursiv": {
+  "score": 0.6,
+  "confidence": 0.7
+ },
+ "ST200": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "ZPU": {
+  "score": 0.49,
+  "confidence": 0.75
+ },
+ "Zilog Z800": {
+  "score": 0.77,
+  "confidence": 0.72
+ },
+ "CDC Cyber 180": {
+  "score": 0.39,
+  "confidence": 0.81
+ },
+ "CEVA-X": {
+  "score": 0.43,
+  "confidence": 0.78
+ },
+ "CEVA-XC": {
+  "score": 0.32,
+  "confidence": 0.85
+ },
+ "VISC architecture": {
+  "score": 1.0,
+  "confidence": 0.5
+ },
+ "Multiflow TRACE": {
+  "score": 0.22,
+  "confidence": 0.9
+ },
+ "SC/MP": {
+  "score": 0.25,
+  "confidence": 0.88
+ },
+ "STM8": {
+  "score": 0.77,
+  "confidence": 0.76
+ },
+ "TMS34010": {
+  "score": 0.27,
+  "confidence": 0.86
+ },
+ "CEVA-TeakLite": {
+  "score": 0.27,
+  "confidence": 0.86
+ },
+ "COP400": {
+  "score": 0.2,
+  "confidence": 0.91
+ },
+ "English Electric KDF9": {
+  "score": 0.21,
+  "confidence": 0.91
+ },
+ "F18A": {
+  "score": 0.58,
+  "confidence": 0.72
+ },
+ "Falcon": {
+  "score": 0.39,
+  "confidence": 0.84
+ },
+ "APEXC": {
+  "score": 0.26,
+  "confidence": 0.88
+ },
+ "CCPU": {
+  "score": 0.69,
+  "confidence": 0.66
+ },
+ "CP1610": {
+  "score": 0.36,
+  "confidence": 0.83
+ },
+ "DSP32": {
+  "score": 0.38,
+  "confidence": 0.81
+ },
+ "E0C6200": {
+  "score": 0.35,
+  "confidence": 0.82
+ },
+ "ES5510": {
+  "score": 0.36,
+  "confidence": 0.84
+ },
+ "Hitachi H16": {
+  "score": 0.3,
+  "confidence": 0.86
+ },
+ "hcd62121": {
+  "score": 0.36,
+  "confidence": 0.84
+ },
+ "HD61700": {
+  "score": 0.35,
+  "confidence": 0.86
+ },
+ "hpc": {
+  "score": 0.82,
+  "confidence": 0.59
+ },
+ "ht1130": {
+  "score": 0.65,
+  "confidence": 0.68
+ },
+ "Intel 8089": {
+  "score": 0.37,
+  "confidence": 0.81
+ },
+ "Interdata 16": {
+  "score": 0.27,
+  "confidence": 0.88
+ },
+ "LC57": {
+  "score": 0.52,
+  "confidence": 0.76
+ },
+ "LC58": {
+  "score": 0.46,
+  "confidence": 0.8
+ },
+ "LC8670": {
+  "score": 0.31,
+  "confidence": 0.88
+ },
+ "LH5801": {
+  "score": 0.39,
+  "confidence": 0.82
+ },
+ "MB86233": {
+  "score": 0.26,
+  "confidence": 0.87
+ },
+ "MB86235": {
+  "score": 0.22,
+  "confidence": 0.9
+ },
+ "mn1400": {
+  "score": 0.42,
+  "confidence": 0.82
+ },
+ "mn1610": {
+  "score": 0.28,
+  "confidence": 0.88
+ },
+ "mn1880": {
+  "score": 0.33,
+  "confidence": 0.88
+ },
+ "olms66k": {
+  "score": 0.48,
+  "confidence": 0.79
+ },
+ "PPS-4": {
+  "score": 0.27,
+  "confidence": 0.88
+ },
+ "SC61860": {
+  "score": 0.38,
+  "confidence": 0.84
+ },
+ "SCORE": {
+  "score": 0.49,
+  "confidence": 0.76
+ },
+ "SCU DSP": {
+  "score": 0.28,
+  "confidence": 0.88
+ },
+ "se3208": {
+  "score": 0.45,
+  "confidence": 0.76
+ },
+ "SM510": {
+  "score": 0.75,
+  "confidence": 0.62
+ },
+ "sm8500": {
+  "score": 0.59,
+  "confidence": 0.7
+ },
+ "SSP1601": {
+  "score": 0.2,
+  "confidence": 0.9
+ },
+ "ST9": {
+  "score": 0.37,
+  "confidence": 0.83
+ },
+ "TLCS-870": {
+  "score": 0.27,
+  "confidence": 0.88
+ },
+ "TMS320C1x": {
+  "score": 0.6,
+  "confidence": 0.7
+ },
+ "TMS320C2x": {
+  "score": 0.65,
+  "confidence": 0.69
+ },
+ "TMS320C5x": {
+  "score": 0.66,
+  "confidence": 0.68
+ },
+ "tms320c82": {
+  "score": 0.29,
+  "confidence": 0.86
+ },
+ "tms57002": {
+  "score": 0.37,
+  "confidence": 0.82
+ },
+ "TMS7000": {
+  "score": 0.45,
+  "confidence": 0.78
+ },
+ "u'nSP": {
+  "score": 0.99,
+  "confidence": 0.51
+ },
+ "µPD777": {
+  "score": 0.24,
+  "confidence": 0.89
+ },
+ "µPD7810": {
+  "score": 0.35,
+  "confidence": 0.83
+ },
+ "XaviX2": {
+  "score": 0.41,
+  "confidence": 0.82
  }
 }

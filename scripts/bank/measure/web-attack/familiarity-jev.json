@@ -342,5 +342,465 @@
  "ORM leak": {
   "score": 0.57,
   "confidence": 0.72
+ },
+ "0.CL request smuggling": {
+  "score": 0.63,
+  "confidence": 0.7
+ },
+ "Browser-powered request smuggling": {
+  "score": 0.71,
+  "confidence": 0.66
+ },
+ "Client-side cache poisoning": {
+  "score": 1.22,
+  "confidence": 0.7
+ },
+ "HTTP/2 request splitting": {
+  "score": 0.49,
+  "confidence": 0.76
+ },
+ "TE.TE": {
+  "score": 1.11,
+  "confidence": 0.44
+ },
+ "QRLJacking": {
+  "score": 0.61,
+  "confidence": 0.7
+ },
+ "RSQL injection": {
+  "score": 3.01,
+  "confidence": 0.0
+ },
+ "Setting Manipulation": {
+  "score": 1.06,
+  "confidence": 0.62
+ },
+ "Cross-application scripting": {
+  "score": 3.07,
+  "confidence": 0.0
+ },
+ "Pixel stealing attack": {
+  "score": 0.55,
+  "confidence": 0.73
+ },
+ "Semantic URL attack": {
+  "score": 0.59,
+  "confidence": 0.72
+ },
+ "Session poisoning": {
+  "score": 1.76,
+  "confidence": 0.56
+ },
+ "ALPACA": {
+  "score": 0.2,
+  "confidence": 0.92
+ },
+ "Cache key injection": {
+  "score": 1.04,
+  "confidence": 0.72
+ },
+ "DROWN": {
+  "score": 1.31,
+  "confidence": 0.68
+ },
+ "Fat GET request poisoning": {
+  "score": 0.57,
+  "confidence": 0.72
+ },
+ "HEIST": {
+  "score": 0.26,
+  "confidence": 0.88
+ },
+ "Lucky Thirteen": {
+  "score": 1.1,
+  "confidence": 0.42
+ },
+ "Raccoon attack": {
+  "score": 0.44,
+  "confidence": 0.77
+ },
+ "TIME attack": {
+  "score": 1.51,
+  "confidence": 0.24
+ },
+ "H2.CL request smuggling": {
+  "score": 0.71,
+  "confidence": 0.72
+ },
+ "H2.TE request smuggling": {
+  "score": 0.72,
+  "confidence": 0.73
+ },
+ "HTTP request tunnelling": {
+  "score": 0.73,
+  "confidence": 0.74
+ },
+ "HTTP response smuggling": {
+  "score": 0.91,
+  "confidence": 0.78
+ },
+ "HTTP/2 CONTINUATION flood": {
+  "score": 0.56,
+  "confidence": 0.74
+ },
+ "HTTP flood": {
+  "score": 2.52,
+  "confidence": 0.58
+ },
+ "Website defacement": {
+  "score": 3.75,
+  "confidence": 0.28
+ },
+ "File upload attack": {
+  "score": 3.43,
+  "confidence": 0.24
+ },
+ "Blind XPath Injection": {
+  "score": 1.0,
+  "confidence": 0.76
+ },
+ "Content Spoofing": {
+  "score": 1.77,
+  "confidence": 0.58
+ },
+ "Cross-Frame Scripting": {
+  "score": 2.1,
+  "confidence": 0.52
+ },
+ "Cross-Site Tracing": {
+  "score": 0.88,
+  "confidence": 0.76
+ },
+ "Direct Dynamic Code Evaluation": {
+  "score": 1.75,
+  "confidence": 0.53
+ },
+ "Double Encoding": {
+  "score": 1.84,
+  "confidence": 0.55
+ },
+ "Email injection": {
+  "score": 1.76,
+  "confidence": 0.6
+ },
+ "Forced browsing": {
+  "score": 1.9,
+  "confidence": 0.66
+ },
+ "Frame injection": {
+  "score": 1.36,
+  "confidence": 0.66
+ },
+ "IDN homograph attack": {
+  "score": 1.67,
+  "confidence": 0.62
+ },
+ "IP spoofing via HTTP headers": {
+  "score": 1.14,
+  "confidence": 0.66
+ },
+ "Log injection": {
+  "score": 1.57,
+  "confidence": 0.67
+ },
+ "Regular expression denial of service": {
+  "score": 2.07,
+  "confidence": 0.64
+ },
+ "Self-XSS": {
+  "score": 1.67,
+  "confidence": 0.6
+ },
+ "Server-Side Includes": {
+  "score": 0.73,
+  "confidence": 0.66
+ },
+ "Man-in-the-browser attack": {
+  "score": 1.42,
+  "confidence": 0.66
+ },
+ "Man-in-the-Browser": {
+  "score": 1.3,
+  "confidence": 0.67
+ },
+ "Business logic attack": {
+  "score": 1.59,
+  "confidence": 0.61
+ },
+ "Client-side prototype pollution": {
+  "score": 0.88,
+  "confidence": 0.72
+ },
+ "Reflected File Download": {
+  "score": 1.15,
+  "confidence": 0.76
+ },
+ "SOAP injection": {
+  "score": 0.85,
+  "confidence": 0.74
+ },
+ "Server-side prototype pollution": {
+  "score": 1.11,
+  "confidence": 0.74
+ },
+ "XQuery injection": {
+  "score": 0.61,
+  "confidence": 0.7
+ },
+ "Carding": {
+  "score": 1.99,
+  "confidence": 0.47
+ },
+ "Credential cracking": {
+  "score": 2.86,
+  "confidence": 0.36
+ },
+ "XML signature wrapping": {
+  "score": 0.47,
+  "confidence": 0.78
+ },
+ "Broken Object Level Authorization (BOLA)": {
+  "score": 2.36,
+  "confidence": 0.59
+ },
+ "Cookie jar overflow": {
+  "score": 0.85,
+  "confidence": 0.55
+ },
+ "Hash flooding": {
+  "score": 1.54,
+  "confidence": 0.58
+ },
+ "Pass-the-cookie": {
+  "score": 0.83,
+  "confidence": 0.6
+ },
+ "Sidejacking": {
+  "score": 1.34,
+  "confidence": 0.72
+ },
+ "Slow read attack": {
+  "score": 1.49,
+  "confidence": 0.61
+ },
+ "TE.CL": {
+  "score": 0.91,
+  "confidence": 0.57
+ },
+ "Padding oracle attack": {
+  "score": 1.65,
+  "confidence": 0.61
+ },
+ "Abuse of Functionality": {
+  "score": 1.8,
+  "confidence": 0.5
+ },
+ "Cross-Site History Manipulation": {
+  "score": 0.63,
+  "confidence": 0.71
+ },
+ "Cross-User Defacement": {
+  "score": 0.93,
+  "confidence": 0.55
+ },
+ "Cross-Site Cooking": {
+  "score": 1.95,
+  "confidence": 0.01
+ },
+ "Execution After Redirect": {
+  "score": 0.38,
+  "confidence": 0.82
+ },
+ "Form action hijacking": {
+  "score": 1.37,
+  "confidence": 0.68
+ },
+ "Full Path Disclosure": {
+  "score": 1.96,
+  "confidence": 0.47
+ },
+ "HTTP/2 Rapid Reset attack": {
+  "score": 1.32,
+  "confidence": 0.71
+ },
+ "History sniffing": {
+  "score": 1.43,
+  "confidence": 0.68
+ },
+ "Reflected DOM injection": {
+  "score": 2.39,
+  "confidence": 0.55
+ },
+ "Resource injection": {
+  "score": 1.6,
+  "confidence": 0.57
+ },
+ "Session prediction": {
+  "score": 1.94,
+  "confidence": 0.6
+ },
+ "Web parameter tampering": {
+  "score": 2.3,
+  "confidence": 0.62
+ },
+ "Web skimming": {
+  "score": 1.77,
+  "confidence": 0.66
+ },
+ "FREAK": {
+  "score": 1.37,
+  "confidence": 0.64
+ },
+ "Logjam": {
+  "score": 1.03,
+  "confidence": 0.65
+ },
+ "Slow DoS attack": {
+  "score": 1.56,
+  "confidence": 0.64
+ },
+ "Cookie bombing": {
+  "score": 1.34,
+  "confidence": 0.64
+ },
+ "Expression language injection": {
+  "score": 1.2,
+  "confidence": 0.75
+ },
+ "JWT algorithm confusion": {
+  "score": 1.22,
+  "confidence": 0.74
+ },
+ "Out-of-band SQL injection": {
+  "score": 1.46,
+  "confidence": 0.65
+ },
+ "Password reset poisoning": {
+  "score": 0.79,
+  "confidence": 0.7
+ },
+ "h2c smuggling": {
+  "score": 0.4,
+  "confidence": 0.82
+ },
+ "Script gadget attack": {
+  "score": 0.95,
+  "confidence": 0.52
+ },
+ "Account pre-hijacking": {
+  "score": 0.97,
+  "confidence": 0.66
+ },
+ "Authorization code injection": {
+  "score": 1.14,
+  "confidence": 0.66
+ },
+ "CAPTCHA defeat": {
+  "score": 1.88,
+  "confidence": 0.5
+ },
+ "Card cracking": {
+  "score": 1.11,
+  "confidence": 0.44
+ },
+ "Cookie sandwich": {
+  "score": 0.92,
+  "confidence": 0.52
+ },
+ "Cookiejacking": {
+  "score": 1.89,
+  "confidence": 0.48
+ },
+ "Covert redirect": {
+  "score": 1.31,
+  "confidence": 0.72
+ },
+ "Denial of inventory": {
+  "score": 0.56,
+  "confidence": 0.72
+ },
+ "HTTP verb tampering": {
+  "score": 1.22,
+  "confidence": 0.76
+ },
+ "OAuth mix-up attack": {
+  "score": 0.7,
+  "confidence": 0.72
+ },
+ "R.U.D.Y.": {
+  "score": 1.14,
+  "confidence": 0.73
+ },
+ "ROBOT": {
+  "score": 0.5,
+  "confidence": 0.78
+ },
+ "Single-packet attack": {
+  "score": 1.11,
+  "confidence": 0.64
+ },
+ "Cross-site timing attack": {
+  "score": 0.75,
+  "confidence": 0.74
+ },
+ "PKCE downgrade attack": {
+  "score": 0.52,
+  "confidence": 0.74
+ },
+ "Pause-based desync": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "Rosetta Flash": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "Triple Handshake attack": {
+  "score": 0.73,
+  "confidence": 0.64
+ },
+ "Web cache entanglement": {
+  "score": 0.21,
+  "confidence": 0.9
+ },
+ "Cache probing": {
+  "score": 0.85,
+  "confidence": 0.7
+ },
+ "Cross-site flashing": {
+  "score": 1.38,
+  "confidence": 0.57
+ },
+ "Cross-zone scripting": {
+  "score": 3.19,
+  "confidence": 0.13
+ },
+ "Double-clickjacking": {
+  "score": 2.29,
+  "confidence": 0.55
+ },
+ "Relative Path Overwrite": {
+  "score": 0.76,
+  "confidence": 0.77
+ },
+ "Scroll-to-text fragment leak": {
+  "score": 0.6,
+  "confidence": 0.7
+ },
+ "Blind request tunnelling": {
+  "score": 0.71,
+  "confidence": 0.66
+ },
+ "CL.0 request smuggling": {
+  "score": 0.71,
+  "confidence": 0.74
+ },
+ "Client-side pause-based desync": {
+  "score": 0.31,
+  "confidence": 0.86
+ },
+ "Pause-based CL.0 desync": {
+  "score": 0.21,
+  "confidence": 0.9
  }
 }

@@ -69,9 +69,7 @@ lead: windows, windows nt
 - Windows RT 8.1 (auto)
 - Windows Small Business Server 2003 | SBS 2003 (auto)
 - Windows Small Business Server 2008 | SBS 2008 (auto)
-- Handheld PC 2000 (auto)
-- Handheld PC Professional (auto)
-- Windows Embedded POSReady 2009 | POSReady 2009 (auto)
+- Pocket PC (auto)
 
 ## Race condition
 - Windows 10X (auto)
@@ -108,16 +106,7 @@ lead: windows, windows nt
 - Windows Thin PC (auto)
 - Windows Embedded NavReady | NavReady (auto)
 - Windows Server, version 1709 | Windows Server 1709 (auto)
-- Pocket PC (auto)
 - Windows 10 IoT (auto)
-- Crossbow (auto)
-- Merlin (auto)
-- Modular Windows (auto)
-- Photon (auto)
-- Rapier (auto)
-- Snowball (auto)
-- Triton (auto)
-- Phoenix (auto)
 
 ## Heisenbug
 - Windows Mobile 6.0 | WM6 | WM6.0 (auto)
@@ -159,6 +148,17 @@ lead: windows, windows nt
 - Cascades (auto)
 - Cedar (auto)
 - Windows Small Business Server 2011 Essentials | SBS 2011 Essentials (auto)
+- Handheld PC 2000 (auto)
+- Handheld PC Professional (auto)
+- Windows Embedded POSReady 2009 | POSReady 2009 (auto)
+- Crossbow (auto)
+- Merlin (auto)
+- Modular Windows (auto)
+- Photon (auto)
+- Rapier (auto)
+- Snowball (auto)
+- Triton (auto)
+- Phoenix (auto)
 
 ## Bit Flip
 - Windows Embedded Automotive

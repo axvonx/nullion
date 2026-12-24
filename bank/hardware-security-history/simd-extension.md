@@ -21,14 +21,12 @@ id: simd-extension · domain: hardware-security-history · status: approved
 - SSSE3 | Supplemental SSE3 | Supplemental Streaming SIMD Extensions 3 (auto)
 - SSE4.2 | Streaming SIMD Extensions 4.2 | SSE4 (auto)
 - AVX512F | AVX512 Foundation (auto)
+- MAX (auto)
 
 ## Memory leak
 - AltiVec | VMX | Velocity Engine | Vector Multimedia Extension | VMX128 (auto)
 - MIPS DSP ASE | MIPS DSP (auto)
 - RISC-V P extension | RISC-V Packed SIMD (auto)
-- ARMv6 SIMD (auto)
-- ESP32-S3 PIE (auto)
-- Vector Facility for z/Architecture (auto)
 
 ## Race condition
 - SVE | scalable vector extension | arm sve (auto)
@@ -37,17 +35,6 @@ id: simd-extension · domain: hardware-security-history · status: approved
 - MVI (auto)
 - Alpha MVI | Motion Video Instructions (auto)
 - Paired singles (auto)
-- Double Hummer (auto)
-- FEAT_SVE_BitPerm (auto)
-- HPC-ACE | High Performance Computing Arithmetic Computational Extensions (auto)
-- HPC-ACE2 (auto)
-- LRBni | Larrabee New Instructions (auto)
-- MAX-2 (auto)
-- MXU2 (auto)
-- QPX (auto)
-- SPE2 (auto)
-- Vector-Enhancements Facility 2 | VXE2 (auto)
-- XpulpV2 (auto)
 
 ## Heisenbug
 - SSE5 | Streaming SIMD Extensions version 5 (auto)
@@ -121,7 +108,20 @@ id: simd-extension · domain: hardware-security-history · status: approved
 - Zve64f (auto)
 - Zve64x (auto)
 - iWMMXt2 (auto)
-- MAX (auto)
+- ARMv6 SIMD (auto)
+- ESP32-S3 PIE (auto)
+- Vector Facility for z/Architecture (auto)
+- Double Hummer (auto)
+- FEAT_SVE_BitPerm (auto)
+- HPC-ACE | High Performance Computing Arithmetic Computational Extensions (auto)
+- HPC-ACE2 (auto)
+- LRBni | Larrabee New Instructions (auto)
+- MAX-2 (auto)
+- MXU2 (auto)
+- QPX (auto)
+- SPE2 (auto)
+- Vector-Enhancements Facility 2 | VXE2 (auto)
+- XpulpV2 (auto)
 
 ## Bit Flip
 - XTheadVector

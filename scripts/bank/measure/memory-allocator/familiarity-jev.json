@@ -214,5 +214,353 @@
  "Scudo": {
   "score": 1.67,
   "confidence": 0.62
+ },
+ "Guarder": {
+  "score": 0.45,
+  "confidence": 0.76
+ },
+ "Halloc": {
+  "score": 1.62,
+  "confidence": 0.19
+ },
+ "IsoHeap": {
+  "score": 0.62,
+  "confidence": 0.69
+ },
+ "LRMalloc": {
+  "score": 0.67,
+  "confidence": 0.66
+ },
+ "LTalloc": {
+  "score": 0.57,
+  "confidence": 0.74
+ },
+ "OffsetAllocator": {
+  "score": 0.73,
+  "confidence": 0.65
+ },
+ "Ouroboros": {
+  "score": 0.72,
+  "confidence": 0.64
+ },
+ "ScatterAlloc": {
+  "score": 0.67,
+  "confidence": 0.67
+ },
+ "SlimGuard": {
+  "score": 0.26,
+  "confidence": 0.9
+ },
+ "XMalloc": {
+  "score": 1.06,
+  "confidence": 0.43
+ },
+ "bumpalo": {
+  "score": 1.24,
+  "confidence": 0.68
+ },
+ "double buddy": {
+  "score": 1.07,
+  "confidence": 0.64
+ },
+ "embedded-alloc": {
+  "score": 0.52,
+  "confidence": 0.75
+ },
+ "FFmalloc": {
+  "score": 1.38,
+  "confidence": 0.33
+ },
+ "libpas": {
+  "score": 0.78,
+  "confidence": 0.62
+ },
+ "lwmem": {
+  "score": 0.46,
+  "confidence": 0.78
+ },
+ "magazine malloc": {
+  "score": 1.53,
+  "confidence": 0.43
+ },
+ "mallocMC": {
+  "score": 0.85,
+  "confidence": 0.7
+ },
+ "mapmalloc": {
+  "score": 0.67,
+  "confidence": 0.68
+ },
+ "memheap": {
+  "score": 1.25,
+  "confidence": 0.53
+ },
+ "memsys5": {
+  "score": 1.02,
+  "confidence": 0.62
+ },
+ "nano malloc zone": {
+  "score": 0.78,
+  "confidence": 0.61
+ },
+ "oldmalloc": {
+  "score": 1.18,
+  "confidence": 0.41
+ },
+ "Talc": {
+  "score": 0.81,
+  "confidence": 0.57
+ },
+ "tinyalloc": {
+  "score": 1.01,
+  "confidence": 0.68
+ },
+ "emmalloc": {
+  "score": 4.1,
+  "confidence": 0.0
+ },
+ "kmem": {
+  "score": 1.93,
+  "confidence": 0.42
+ },
+ "libmalloc": {
+  "score": 1.22,
+  "confidence": 0.38
+ },
+ "linked_list_allocator": {
+  "score": 1.81,
+  "confidence": 0.5
+ },
+ "mozjemalloc": {
+  "score": 2.47,
+  "confidence": 0.56
+ },
+ "mtmalloc": {
+  "score": 2.13,
+  "confidence": 0.32
+ },
+ "nginx slab allocator": {
+  "score": 1.13,
+  "confidence": 0.72
+ },
+ "Sequential fit": {
+  "score": 1.59,
+  "confidence": 0.49
+ },
+ "wee_alloc": {
+  "score": 1.34,
+  "confidence": 0.69
+ },
+ "bsdmalloc": {
+  "score": 1.63,
+  "confidence": 0.55
+ },
+ "Cling": {
+  "score": 0.39,
+  "confidence": 0.8
+ },
+ "FreeRTOS heap_3": {
+  "score": 1.07,
+  "confidence": 0.7
+ },
+ "GSlice": {
+  "score": 0.88,
+  "confidence": 0.76
+ },
+ "ThreadX byte pool": {
+  "score": 0.62,
+  "confidence": 0.7
+ },
+ "Lockless allocator": {
+  "score": 1.29,
+  "confidence": 0.63
+ },
+ "Memory Pool System": {
+  "score": 1.21,
+  "confidence": 0.61
+ },
+ "Kingsley allocator": {
+  "score": 0.35,
+  "confidence": 0.82
+ },
+ "SLQB": {
+  "score": 2.05,
+  "confidence": 0.44
+ },
+ "UMA": {
+  "score": 0.66,
+  "confidence": 0.7
+ },
+ "bget": {
+  "score": 1.31,
+  "confidence": 0.64
+ },
+ "isoalloc": {
+  "score": 0.48,
+  "confidence": 0.76
+ },
+ "kalloc_type": {
+  "score": 0.69,
+  "confidence": 0.68
+ },
+ "o1heap": {
+  "score": 1.07,
+  "confidence": 0.48
+ },
+ "umm_malloc": {
+  "score": 2.21,
+  "confidence": 0.2
+ },
+ "FreeGuard": {
+  "score": 0.71,
+  "confidence": 0.66
+ },
+ "Buddy system": {
+  "score": 3.08,
+  "confidence": 0.68
+ },
+ "obstack": {
+  "score": 1.09,
+  "confidence": 0.74
+ },
+ "Worst fit": {
+  "score": 2.64,
+  "confidence": 0.55
+ },
+ "Apache APR pools": {
+  "score": 0.74,
+  "confidence": 0.73
+ },
+ "TBB scalable allocator": {
+  "score": 1.0,
+  "confidence": 0.74
+ },
+ "Quick Fit": {
+  "score": 1.47,
+  "confidence": 0.62
+ },
+ "good-fit": {
+  "score": 2.77,
+  "confidence": 0.54
+ },
+ "kalloc": {
+  "score": 1.48,
+  "confidence": 0.57
+ },
+ "Region-based memory management": {
+  "score": 1.92,
+  "confidence": 0.49
+ },
+ "PostgreSQL memory contexts": {
+  "score": 0.65,
+  "confidence": 0.74
+ },
+ "Fibonacci buddy system": {
+  "score": 0.89,
+  "confidence": 0.68
+ },
+ "FreeRTOS heap_1": {
+  "score": 1.11,
+  "confidence": 0.72
+ },
+ "FreeRTOS heap_2": {
+  "score": 1.08,
+  "confidence": 0.71
+ },
+ "FreeRTOS heap_4": {
+  "score": 1.24,
+  "confidence": 0.7
+ },
+ "Zephyr sys_heap": {
+  "score": 0.78,
+  "confidence": 0.6
+ },
+ "bmalloc": {
+  "score": 1.64,
+  "confidence": 0.57
+ },
+ "nano-malloc": {
+  "score": 0.75,
+  "confidence": 0.73
+ },
+ "AllocSet": {
+  "score": 0.67,
+  "confidence": 0.66
+ },
+ "FreeRTOS heap_5": {
+  "score": 1.04,
+  "confidence": 0.72
+ },
+ "Kingsley malloc": {
+  "score": 1.44,
+  "confidence": 0.24
+ },
+ "NT Heap": {
+  "score": 1.49,
+  "confidence": 0.64
+ },
+ "TBBmalloc": {
+  "score": 1.32,
+  "confidence": 0.74
+ },
+ "Zig GeneralPurposeAllocator": {
+  "score": 0.86,
+  "confidence": 0.78
+ },
+ "Address-ordered first fit": {
+  "score": 1.77,
+  "confidence": 0.48
+ },
+ "Boundary tag method": {
+  "score": 1.35,
+  "confidence": 0.63
+ },
+ "uClibc malloc-simple": {
+  "score": 0.36,
+  "confidence": 0.83
+ },
+ "uClibc malloc-standard": {
+  "score": 0.87,
+  "confidence": 0.58
+ },
+ "Weighted buddy system": {
+  "score": 1.03,
+  "confidence": 0.68
+ },
+ "xzone malloc": {
+  "score": 1.37,
+  "confidence": 0.31
+ },
+ "Heap Layers": {
+  "score": 0.97,
+  "confidence": 0.67
+ },
+ "MallocBinned2": {
+  "score": 0.69,
+  "confidence": 0.66
+ },
+ "MallocBinned3": {
+  "score": 0.62,
+  "confidence": 0.7
+ },
+ "MarkUs": {
+  "score": 1.04,
+  "confidence": 0.48
+ },
+ "PostgreSQL generation context": {
+  "score": 0.52,
+  "confidence": 0.76
+ },
+ "lol_alloc": {
+  "score": 1.14,
+  "confidence": 0.44
+ },
+ "lwIP mem pools": {
+  "score": 0.61,
+  "confidence": 0.7
+ },
+ "rlsf": {
+  "score": 1.24,
+  "confidence": 0.41
  }
 }

@@ -2166,5 +2166,2129 @@
  "xwd": {
   "score": 1.01,
   "confidence": 0.7
+ },
+ "bootadm": {
+  "score": 0.41,
+  "confidence": 0.8
+ },
+ "bsdlabel": {
+  "score": 0.6,
+  "confidence": 0.71
+ },
+ "chgpasswd": {
+  "score": 1.65,
+  "confidence": 0.55
+ },
+ "chpasswd": {
+  "score": 1.76,
+  "confidence": 0.55
+ },
+ "dfshares": {
+  "score": 0.82,
+  "confidence": 0.6
+ },
+ "dhclient": {
+  "score": 2.21,
+  "confidence": 0.56
+ },
+ "diskinfo": {
+  "score": 0.75,
+  "confidence": 0.65
+ },
+ "e2label": {
+  "score": 0.63,
+  "confidence": 0.69
+ },
+ "faillog": {
+  "score": 1.22,
+  "confidence": 0.62
+ },
+ "filefrag": {
+  "score": 0.75,
+  "confidence": 0.63
+ },
+ "format": {
+  "score": 1.63,
+  "confidence": 0.43
+ },
+ "groupdel": {
+  "score": 1.81,
+  "confidence": 0.5
+ },
+ "groupmod": {
+  "score": 2.15,
+  "confidence": 0.54
+ },
+ "hdiutil": {
+  "score": 1.24,
+  "confidence": 0.67
+ },
+ "hostconfig": {
+  "score": 0.49,
+  "confidence": 0.78
+ },
+ "hotplug": {
+  "score": 1.33,
+  "confidence": 0.58
+ },
+ "infocmp": {
+  "score": 1.05,
+  "confidence": 0.72
+ },
+ "installer": {
+  "score": 1.25,
+  "confidence": 0.53
+ },
+ "iscsiadm": {
+  "score": 0.61,
+  "confidence": 0.7
+ },
+ "kadmin": {
+  "score": 1.39,
+  "confidence": 0.62
+ },
+ "leaks": {
+  "score": 1.32,
+  "confidence": 0.33
+ },
+ "logadm": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ "logsave": {
+  "score": 1.09,
+  "confidence": 0.61
+ },
+ "lpadmin": {
+  "score": 1.17,
+  "confidence": 0.67
+ },
+ "lpstat": {
+  "score": 1.76,
+  "confidence": 0.58
+ },
+ "mke2fs": {
+  "score": 1.63,
+  "confidence": 0.55
+ },
+ "mkfile": {
+  "score": 1.49,
+  "confidence": 0.62
+ },
+ "modload": {
+  "score": 1.08,
+  "confidence": 0.6
+ },
+ "mount_nfs": {
+  "score": 1.28,
+  "confidence": 0.64
+ },
+ "mountall": {
+  "score": 0.92,
+  "confidence": 0.56
+ },
+ "purge": {
+  "score": 1.17,
+  "confidence": 0.59
+ },
+ "pwck": {
+  "score": 1.03,
+  "confidence": 0.64
+ },
+ "savecore": {
+  "score": 0.62,
+  "confidence": 0.69
+ },
+ "security": {
+  "score": 1.3,
+  "confidence": 0.38
+ },
+ "share": {
+  "score": 0.95,
+  "confidence": 0.54
+ },
+ "smbios": {
+  "score": 0.32,
+  "confidence": 0.84
+ },
+ "snoop": {
+  "score": 1.39,
+  "confidence": 0.57
+ },
+ "sntp": {
+  "score": 1.55,
+  "confidence": 0.64
+ },
+ "strace": {
+  "score": 2.48,
+  "confidence": 0.61
+ },
+ "tic": {
+  "score": 1.45,
+  "confidence": 0.47
+ },
+ "xattr": {
+  "score": 1.22,
+  "confidence": 0.68
+ },
+ "xcode-select": {
+  "score": 1.54,
+  "confidence": 0.63
+ },
+ "xcodebuild": {
+  "score": 1.07,
+  "confidence": 0.74
+ },
+ "xcrun": {
+  "score": 1.26,
+  "confidence": 0.7
+ },
+ "zfs": {
+  "score": 1.88,
+  "confidence": 0.52
+ },
+ "zpool": {
+  "score": 1.48,
+  "confidence": 0.65
+ },
+ "aplay": {
+  "score": 1.48,
+  "confidence": 0.66
+ },
+ "chage": {
+  "score": 1.8,
+  "confidence": 0.53
+ },
+ "pmap": {
+  "score": 1.6,
+  "confidence": 0.6
+ },
+ "rcp": {
+  "score": 2.19,
+  "confidence": 0.48
+ },
+ "groupadd": {
+  "score": 2.24,
+  "confidence": 0.58
+ },
+ "insmod": {
+  "score": 1.77,
+  "confidence": 0.55
+ },
+ "kldstat": {
+  "score": 0.67,
+  "confidence": 0.68
+ },
+ "launchctl": {
+  "score": 1.43,
+  "confidence": 0.65
+ },
+ "localectl": {
+  "score": 1.66,
+  "confidence": 0.6
+ },
+ "loginctl": {
+  "score": 1.58,
+  "confidence": 0.63
+ },
+ "lsattr": {
+  "score": 1.46,
+  "confidence": 0.64
+ },
+ "lsusb": {
+  "score": 1.77,
+  "confidence": 0.6
+ },
+ "mdfind": {
+  "score": 1.49,
+  "confidence": 0.68
+ },
+ "networkctl": {
+  "score": 1.79,
+  "confidence": 0.54
+ },
+ "newfs": {
+  "score": 1.08,
+  "confidence": 0.65
+ },
+ "pbcopy": {
+  "score": 1.35,
+  "confidence": 0.67
+ },
+ "pbpaste": {
+  "score": 1.2,
+  "confidence": 0.65
+ },
+ "pfctl": {
+  "score": 0.94,
+  "confidence": 0.72
+ },
+ "pkgadd": {
+  "score": 1.34,
+  "confidence": 0.66
+ },
+ "resize2fs": {
+  "score": 1.31,
+  "confidence": 0.63
+ },
+ "say": {
+  "score": 1.41,
+  "confidence": 0.57
+ },
+ "timedatectl": {
+  "score": 2.74,
+  "confidence": 0.61
+ },
+ "tracepath": {
+  "score": 1.99,
+  "confidence": 0.47
+ },
+ "tune2fs": {
+  "score": 1.37,
+  "confidence": 0.62
+ },
+ "userdel": {
+  "score": 2.41,
+  "confidence": 0.62
+ },
+ "usermod": {
+  "score": 2.57,
+  "confidence": 0.66
+ },
+ "accept": {
+  "score": 0.77,
+  "confidence": 0.62
+ },
+ "afplay": {
+  "score": 1.32,
+  "confidence": 0.68
+ },
+ "automount": {
+  "score": 1.2,
+  "confidence": 0.64
+ },
+ "halt": {
+  "score": 3.05,
+  "confidence": 0.54
+ },
+ "init": {
+  "score": 2.58,
+  "confidence": 0.54
+ },
+ "sendmail": {
+  "score": 2.4,
+  "confidence": 0.53
+ },
+ "shutdown": {
+  "score": 4.08,
+  "confidence": 0.36
+ },
+ "zip": {
+  "score": 4.07,
+  "confidence": 0.34
+ },
+ "ip": {
+  "score": 2.97,
+  "confidence": 0.62
+ },
+ "lsmod": {
+  "score": 2.21,
+  "confidence": 0.55
+ },
+ "open": {
+  "score": 1.91,
+  "confidence": 0.42
+ },
+ "systemctl": {
+  "score": 3.27,
+  "confidence": 0.62
+ },
+ "chfn": {
+  "score": 1.59,
+  "confidence": 0.6
+ },
+ "ipconfig": {
+  "score": 1.38,
+  "confidence": 0.66
+ },
+ "ldconfig": {
+  "score": 1.55,
+  "confidence": 0.62
+ },
+ "log": {
+  "score": 1.81,
+  "confidence": 0.36
+ },
+ "modinfo": {
+  "score": 1.31,
+  "confidence": 0.64
+ },
+ "reboot": {
+  "score": 3.76,
+  "confidence": 0.17
+ },
+ "restore": {
+  "score": 1.78,
+  "confidence": 0.48
+ },
+ "whatis": {
+  "score": 2.23,
+  "confidence": 0.55
+ },
+ "arp": {
+  "score": 2.86,
+  "confidence": 0.67
+ },
+ "rlogin": {
+  "score": 1.87,
+  "confidence": 0.52
+ },
+ "ss": {
+  "score": 2.07,
+  "confidence": 0.5
+ },
+ "useradd": {
+  "score": 2.69,
+  "confidence": 0.71
+ },
+ "caffeinate": {
+  "score": 0.91,
+  "confidence": 0.57
+ },
+ "defaults": {
+  "score": 1.13,
+  "confidence": 0.4
+ },
+ "diskutil": {
+  "score": 1.24,
+  "confidence": 0.7
+ },
+ "e2fsck": {
+  "score": 1.58,
+  "confidence": 0.55
+ },
+ "kdb5_util": {
+  "score": 0.38,
+  "confidence": 0.8
+ },
+ "kprop": {
+  "score": 0.41,
+  "confidence": 0.8
+ },
+ "lipo": {
+  "score": 0.79,
+  "confidence": 0.7
+ },
+ "lpfilter": {
+  "score": 0.6,
+  "confidence": 0.72
+ },
+ "lpget": {
+  "score": 0.56,
+  "confidence": 0.74
+ },
+ "lpmove": {
+  "score": 0.48,
+  "confidence": 0.78
+ },
+ "lpshut": {
+  "score": 0.67,
+  "confidence": 0.66
+ },
+ "makemap": {
+  "score": 0.58,
+  "confidence": 0.72
+ },
+ "mdls": {
+  "score": 0.88,
+  "confidence": 0.54
+ },
+ "mdutil": {
+  "score": 0.93,
+  "confidence": 0.74
+ },
+ "modunload": {
+  "score": 0.65,
+  "confidence": 0.68
+ },
+ "mount_smbfs": {
+  "score": 1.05,
+  "confidence": 0.74
+ },
+ "mount_tmpfs": {
+  "score": 0.99,
+  "confidence": 0.53
+ },
+ "mount_ufs": {
+  "score": 0.66,
+  "confidence": 0.68
+ },
+ "ndp": {
+  "score": 1.58,
+  "confidence": 0.55
+ },
+ "nettop": {
+  "score": 1.33,
+  "confidence": 0.66
+ },
+ "networksetup": {
+  "score": 1.35,
+  "confidence": 0.69
+ },
+ "newaliases": {
+  "score": 1.37,
+  "confidence": 0.63
+ },
+ "newgidmap": {
+  "score": 0.44,
+  "confidence": 0.79
+ },
+ "newuidmap": {
+  "score": 0.66,
+  "confidence": 0.67
+ },
+ "newusers": {
+  "score": 1.58,
+  "confidence": 0.58
+ },
+ "nologin": {
+  "score": 1.37,
+  "confidence": 0.59
+ },
+ "nvmecontrol": {
+  "score": 0.51,
+  "confidence": 0.75
+ },
+ "nvram": {
+  "score": 0.86,
+  "confidence": 0.59
+ },
+ "osascript": {
+  "score": 1.08,
+  "confidence": 0.72
+ },
+ "slabtop": {
+  "score": 1.21,
+  "confidence": 0.61
+ },
+ "zgrep": {
+  "score": 2.49,
+  "confidence": 0.57
+ },
+ "busctl": {
+  "score": 1.12,
+  "confidence": 0.7
+ },
+ "coredumpctl": {
+  "score": 0.8,
+  "confidence": 0.7
+ },
+ "ditto": {
+  "score": 1.26,
+  "confidence": 0.38
+ },
+ "gpasswd": {
+  "score": 1.93,
+  "confidence": 0.48
+ },
+ "hostnamectl": {
+  "score": 2.2,
+  "confidence": 0.54
+ },
+ "ipfw": {
+  "score": 0.99,
+  "confidence": 0.7
+ },
+ "journalctl": {
+  "score": 2.39,
+  "confidence": 0.64
+ },
+ "learn": {
+  "score": 1.38,
+  "confidence": 0.32
+ },
+ "ncheck": {
+  "score": 0.85,
+  "confidence": 0.6
+ },
+ "pargs": {
+  "score": 0.52,
+  "confidence": 0.76
+ },
+ "pciconf": {
+  "score": 0.76,
+  "confidence": 0.72
+ },
+ "pfiles": {
+  "score": 0.85,
+  "confidence": 0.68
+ },
+ "prstat": {
+  "score": 1.49,
+  "confidence": 0.62
+ },
+ "prtconf": {
+  "score": 1.27,
+  "confidence": 0.66
+ },
+ "psrinfo": {
+  "score": 0.67,
+  "confidence": 0.68
+ },
+ "pstack": {
+  "score": 0.97,
+  "confidence": 0.71
+ },
+ "ptree": {
+  "score": 1.23,
+  "confidence": 0.7
+ },
+ "resolvectl": {
+  "score": 1.76,
+  "confidence": 0.57
+ },
+ "svcadm": {
+  "score": 1.37,
+  "confidence": 0.64
+ },
+ "svcs": {
+  "score": 1.66,
+  "confidence": 0.55
+ },
+ "acctadm": {
+  "score": 0.37,
+  "confidence": 0.82
+ },
+ "acctcms": {
+  "score": 0.24,
+  "confidence": 0.88
+ },
+ "acctcon": {
+  "score": 0.41,
+  "confidence": 0.8
+ },
+ "dumpfs": {
+  "score": 0.67,
+  "confidence": 0.66
+ },
+ "e2freefrag": {
+  "score": 0.39,
+  "confidence": 0.8
+ },
+ "e2image": {
+  "score": 0.55,
+  "confidence": 0.72
+ },
+ "e4defrag": {
+  "score": 0.56,
+  "confidence": 0.75
+ },
+ "edquota": {
+  "score": 1.51,
+  "confidence": 0.56
+ },
+ "efibootmgr": {
+  "score": 0.88,
+  "confidence": 0.7
+ },
+ "fcinfo": {
+  "score": 0.38,
+  "confidence": 0.81
+ },
+ "fdesetup": {
+  "score": 0.69,
+  "confidence": 0.68
+ },
+ "fdetach": {
+  "score": 0.46,
+  "confidence": 0.78
+ },
+ "ff": {
+  "score": 1.18,
+  "confidence": 0.42
+ },
+ "findsuper": {
+  "score": 0.48,
+  "confidence": 0.78
+ },
+ "fsck_ffs": {
+  "score": 0.62,
+  "confidence": 0.69
+ },
+ "fsck_msdosfs": {
+  "score": 0.35,
+  "confidence": 0.84
+ },
+ "fsstat": {
+  "score": 0.69,
+  "confidence": 0.65
+ },
+ "fstyp": {
+  "score": 1.09,
+  "confidence": 0.66
+ },
+ "geom": {
+  "score": 0.83,
+  "confidence": 0.62
+ },
+ "getsubids": {
+  "score": 0.93,
+  "confidence": 0.65
+ },
+ "hastctl": {
+  "score": 0.64,
+  "confidence": 0.69
+ },
+ "idmap": {
+  "score": 0.59,
+  "confidence": 0.71
+ },
+ "ipf": {
+  "score": 0.82,
+  "confidence": 0.7
+ },
+ "ipsecconf": {
+  "score": 0.6,
+  "confidence": 0.72
+ },
+ "ipseckey": {
+  "score": 1.6,
+  "confidence": 0.48
+ },
+ "isnsadm": {
+  "score": 0.75,
+  "confidence": 0.66
+ },
+ "itadm": {
+  "score": 0.49,
+  "confidence": 0.77
+ },
+ "java_home": {
+  "score": 1.31,
+  "confidence": 0.62
+ },
+ "acctmerg": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "acctprc": {
+  "score": 0.53,
+  "confidence": 0.74
+ },
+ "acpidump": {
+  "score": 0.35,
+  "confidence": 0.84
+ },
+ "add_drv": {
+  "score": 0.48,
+  "confidence": 0.77
+ },
+ "afinfo": {
+  "score": 0.88,
+  "confidence": 0.55
+ },
+ "asr": {
+  "score": 0.75,
+  "confidence": 0.64
+ },
+ "audit": {
+  "score": 1.29,
+  "confidence": 0.52
+ },
+ "auditstat": {
+  "score": 0.49,
+  "confidence": 0.75
+ },
+ "autopush": {
+  "score": 0.51,
+  "confidence": 0.78
+ },
+ "bart": {
+  "score": 0.62,
+  "confidence": 0.7
+ },
+ "beadm": {
+  "score": 1.17,
+  "confidence": 0.42
+ },
+ "bectl": {
+  "score": 1.06,
+  "confidence": 0.48
+ },
+ "bhyve": {
+  "score": 0.71,
+  "confidence": 0.66
+ },
+ "bless": {
+  "score": 0.74,
+  "confidence": 0.64
+ },
+ "busstat": {
+  "score": 0.78,
+  "confidence": 0.64
+ },
+ "captoinfo": {
+  "score": 0.95,
+  "confidence": 0.7
+ },
+ "catman": {
+  "score": 0.73,
+  "confidence": 0.64
+ },
+ "cfgadm": {
+  "score": 0.51,
+  "confidence": 0.75
+ },
+ "clear_locks": {
+  "score": 0.32,
+  "confidence": 0.85
+ },
+ "clri": {
+  "score": 0.83,
+  "confidence": 0.6
+ },
+ "csrutil": {
+  "score": 0.67,
+  "confidence": 0.68
+ },
+ "devfsadm": {
+  "score": 0.5,
+  "confidence": 0.76
+ },
+ "dns-sd": {
+  "score": 1.12,
+  "confidence": 0.7
+ },
+ "dot_clean": {
+  "score": 0.57,
+  "confidence": 0.74
+ },
+ "dtrace": {
+  "score": 1.8,
+  "confidence": 0.54
+ },
+ "pkgrm": {
+  "score": 1.14,
+  "confidence": 0.63
+ },
+ "pkgutil": {
+  "score": 1.2,
+  "confidence": 0.64
+ },
+ "plutil": {
+  "score": 0.97,
+  "confidence": 0.68
+ },
+ "pmset": {
+  "score": 1.22,
+  "confidence": 0.71
+ },
+ "powertop": {
+  "score": 1.46,
+  "confidence": 0.65
+ },
+ "prtdiag": {
+  "score": 0.87,
+  "confidence": 0.67
+ },
+ "psradm": {
+  "score": 0.54,
+  "confidence": 0.73
+ },
+ "psrset": {
+  "score": 1.09,
+  "confidence": 0.45
+ },
+ "pwconv": {
+  "score": 0.8,
+  "confidence": 0.61
+ },
+ "pwpolicy": {
+  "score": 0.81,
+  "confidence": 0.6
+ },
+ "qlmanage": {
+  "score": 0.61,
+  "confidence": 0.7
+ },
+ "quotacheck": {
+  "score": 0.88,
+  "confidence": 0.68
+ },
+ "quotaon": {
+  "score": 1.29,
+  "confidence": 0.6
+ },
+ "repquota": {
+  "score": 0.96,
+  "confidence": 0.53
+ },
+ "resolvconf": {
+  "score": 1.66,
+  "confidence": 0.57
+ },
+ "roleadd": {
+  "score": 1.12,
+  "confidence": 0.44
+ },
+ "screencapture": {
+  "score": 0.96,
+  "confidence": 0.62
+ },
+ "SetFile": {
+  "score": 0.33,
+  "confidence": 0.86
+ },
+ "setkey": {
+  "score": 0.65,
+  "confidence": 0.67
+ },
+ "shortcuts": {
+  "score": 1.78,
+  "confidence": 0.12
+ },
+ "softwareupdate": {
+  "score": 1.99,
+  "confidence": 0.45
+ },
+ "spctl": {
+  "score": 1.08,
+  "confidence": 0.68
+ },
+ "svccfg": {
+  "score": 0.64,
+  "confidence": 0.7
+ },
+ "sysdef": {
+  "score": 0.71,
+  "confidence": 0.64
+ },
+ "system_profiler": {
+  "score": 1.2,
+  "confidence": 0.74
+ },
+ "systemsetup": {
+  "score": 0.86,
+  "confidence": 0.69
+ },
+ "tccutil": {
+  "score": 0.38,
+  "confidence": 0.84
+ },
+ "textutil": {
+  "score": 0.59,
+  "confidence": 0.71
+ },
+ "tzselect": {
+  "score": 1.28,
+  "confidence": 0.66
+ },
+ "ufsdump": {
+  "score": 0.75,
+  "confidence": 0.64
+ },
+ "ufsrestore": {
+  "score": 0.72,
+  "confidence": 0.65
+ },
+ "unshare_nfs": {
+  "score": 0.45,
+  "confidence": 0.78
+ },
+ "update_drv": {
+  "score": 0.36,
+  "confidence": 0.83
+ },
+ "uucheck": {
+  "score": 0.75,
+  "confidence": 0.64
+ },
+ "uucico": {
+  "score": 0.35,
+  "confidence": 0.84
+ },
+ "uucleanup": {
+  "score": 0.51,
+  "confidence": 0.75
+ },
+ "uusched": {
+  "score": 0.76,
+  "confidence": 0.65
+ },
+ "uuxqt": {
+  "score": 0.26,
+  "confidence": 0.88
+ },
+ "volcopy": {
+  "score": 0.51,
+  "confidence": 0.78
+ },
+ "whodo": {
+  "score": 1.91,
+  "confidence": 0.46
+ },
+ "xip": {
+  "score": 0.68,
+  "confidence": 0.66
+ },
+ "ypinit": {
+  "score": 0.51,
+  "confidence": 0.74
+ },
+ "zdb": {
+  "score": 0.58,
+  "confidence": 0.72
+ },
+ "zdump": {
+  "score": 0.98,
+  "confidence": 0.65
+ },
+ "zic": {
+  "score": 0.76,
+  "confidence": 0.63
+ },
+ "makedepend": {
+  "score": 1.03,
+  "confidence": 0.74
+ },
+ "camcontrol": {
+  "score": 0.61,
+  "confidence": 0.7
+ },
+ "dcheck": {
+  "score": 0.6,
+  "confidence": 0.7
+ },
+ "dladm": {
+  "score": 0.76,
+  "confidence": 0.62
+ },
+ "dscl": {
+  "score": 1.23,
+  "confidence": 0.68
+ },
+ "auvaltool": {
+  "score": 0.27,
+  "confidence": 0.9
+ },
+ "bhyvectl": {
+  "score": 0.27,
+  "confidence": 0.88
+ },
+ "ccdconfig": {
+  "score": 0.53,
+  "confidence": 0.76
+ },
+ "ccidadm": {
+  "score": 0.61,
+  "confidence": 0.72
+ },
+ "check-hostname": {
+  "score": 0.97,
+  "confidence": 0.52
+ },
+ "check-permissions": {
+  "score": 0.65,
+  "confidence": 0.66
+ },
+ "comcontrol": {
+  "score": 0.41,
+  "confidence": 0.82
+ },
+ "connstat": {
+  "score": 1.08,
+  "confidence": 0.48
+ },
+ "consadm": {
+  "score": 0.66,
+  "confidence": 0.71
+ },
+ "conscontrol": {
+  "score": 0.64,
+  "confidence": 0.72
+ },
+ "conv_lp": {
+  "score": 0.36,
+  "confidence": 0.85
+ },
+ "conv_lpd": {
+  "score": 0.22,
+  "confidence": 0.91
+ },
+ "coreadm": {
+  "score": 0.28,
+  "confidence": 0.87
+ },
+ "cpustat": {
+  "score": 1.21,
+  "confidence": 0.66
+ },
+ "cryptoadm": {
+  "score": 0.57,
+  "confidence": 0.72
+ },
+ "datadm": {
+  "score": 0.43,
+  "confidence": 0.81
+ },
+ "decryptcore": {
+  "score": 0.19,
+  "confidence": 0.92
+ },
+ "devattr": {
+  "score": 0.52,
+  "confidence": 0.76
+ },
+ "devfree": {
+  "score": 0.34,
+  "confidence": 0.86
+ },
+ "devinfo": {
+  "score": 0.53,
+  "confidence": 0.74
+ },
+ "devlinks": {
+  "score": 0.54,
+  "confidence": 0.76
+ },
+ "devmatch": {
+  "score": 0.39,
+  "confidence": 0.84
+ },
+ "devnm": {
+  "score": 0.45,
+  "confidence": 0.8
+ },
+ "devprop": {
+  "score": 0.45,
+  "confidence": 0.8
+ },
+ "devreserv": {
+  "score": 0.46,
+  "confidence": 0.8
+ },
+ "dumpe2fs": {
+  "score": 1.15,
+  "confidence": 0.65
+ },
+ "gpart": {
+  "score": 0.93,
+  "confidence": 0.54
+ },
+ "icheck": {
+  "score": 0.92,
+  "confidence": 0.55
+ },
+ "ipadm": {
+  "score": 0.72,
+  "confidence": 0.66
+ },
+ "jexec": {
+  "score": 0.33,
+  "confidence": 0.85
+ },
+ "jls": {
+  "score": 0.95,
+  "confidence": 0.52
+ },
+ "kldload": {
+  "score": 1.1,
+  "confidence": 0.68
+ },
+ "scutil": {
+  "score": 0.75,
+  "confidence": 0.72
+ },
+ "sw_vers": {
+  "score": 1.76,
+  "confidence": 0.55
+ },
+ "sysrc": {
+  "score": 0.91,
+  "confidence": 0.71
+ },
+ "tunefs": {
+  "score": 0.89,
+  "confidence": 0.57
+ },
+ "zoneadm": {
+  "score": 0.32,
+  "confidence": 0.84
+ },
+ "zonecfg": {
+  "score": 0.43,
+  "confidence": 0.79
+ },
+ "6to4relay": {
+  "score": 0.18,
+  "confidence": 0.92
+ },
+ "Uutry": {
+  "score": 0.76,
+  "confidence": 0.61
+ },
+ "acpixtract": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "adbgen": {
+  "score": 0.21,
+  "confidence": 0.92
+ },
+ "add_allocatable": {
+  "score": 0.09,
+  "confidence": 0.98
+ },
+ "addbadsec": {
+  "score": 0.3,
+  "confidence": 0.86
+ },
+ "adjkerntz": {
+  "score": 0.41,
+  "confidence": 0.83
+ },
+ "airport": {
+  "score": 1.33,
+  "confidence": 0.38
+ },
+ "atohexlabel": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "auditconfig": {
+  "score": 0.39,
+  "confidence": 0.8
+ },
+ "auditrecord": {
+  "score": 0.39,
+  "confidence": 0.82
+ },
+ "auditreduce": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "labelit": {
+  "score": 0.52,
+  "confidence": 0.76
+ },
+ "latencytop": {
+  "score": 0.72,
+  "confidence": 0.66
+ },
+ "ldapaddent": {
+  "score": 0.3,
+  "confidence": 0.87
+ },
+ "ldapclient": {
+  "score": 0.83,
+  "confidence": 0.58
+ },
+ "listdgrp": {
+  "score": 0.57,
+  "confidence": 0.72
+ },
+ "locator": {
+  "score": 1.07,
+  "confidence": 0.44
+ },
+ "lockfs": {
+  "score": 0.46,
+  "confidence": 0.78
+ },
+ "lockstat": {
+  "score": 0.54,
+  "confidence": 0.75
+ },
+ "lofiadm": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "lpforms": {
+  "score": 0.67,
+  "confidence": 0.68
+ },
+ "lpset": {
+  "score": 0.69,
+  "confidence": 0.66
+ },
+ "lpsystem": {
+  "score": 0.94,
+  "confidence": 0.52
+ },
+ "lpusers": {
+  "score": 0.53,
+  "confidence": 0.74
+ },
+ "lsappinfo": {
+  "score": 0.47,
+  "confidence": 0.78
+ },
+ "luxadm": {
+  "score": 0.35,
+  "confidence": 0.84
+ },
+ "mailwrapper": {
+  "score": 0.5,
+  "confidence": 0.76
+ },
+ "makedbm": {
+  "score": 0.45,
+  "confidence": 0.79
+ },
+ "mdconfig": {
+  "score": 0.62,
+  "confidence": 0.7
+ },
+ "mdmfs": {
+  "score": 0.61,
+  "confidence": 0.7
+ },
+ "mk_hugefiles": {
+  "score": 0.47,
+  "confidence": 0.78
+ },
+ "mkdevalloc": {
+  "score": 0.34,
+  "confidence": 0.86
+ },
+ "mkdevmaps": {
+  "score": 0.21,
+  "confidence": 0.91
+ },
+ "mkfs_pcfs": {
+  "score": 0.35,
+  "confidence": 0.84
+ },
+ "mkfs_udfs": {
+  "score": 0.35,
+  "confidence": 0.84
+ },
+ "mkfs_ufs": {
+  "score": 0.6,
+  "confidence": 0.72
+ },
+ "fsirand": {
+  "score": 0.64,
+  "confidence": 0.7
+ },
+ "fsmap": {
+  "score": 0.63,
+  "confidence": 0.7
+ },
+ "fssnap": {
+  "score": 0.5,
+  "confidence": 0.74
+ },
+ "fuse2fs": {
+  "score": 0.48,
+  "confidence": 0.77
+ },
+ "fwflash": {
+  "score": 0.32,
+  "confidence": 0.86
+ },
+ "fwtmp": {
+  "score": 0.63,
+  "confidence": 0.7
+ },
+ "getdev": {
+  "score": 0.59,
+  "confidence": 0.72
+ },
+ "getdevpolicy": {
+  "score": 0.32,
+  "confidence": 0.84
+ },
+ "getdgrp": {
+  "score": 0.27,
+  "confidence": 0.89
+ },
+ "getvol": {
+  "score": 0.47,
+  "confidence": 0.79
+ },
+ "libtool": {
+  "score": 0.84,
+  "confidence": 0.72
+ },
+ "gpioadm": {
+  "score": 0.22,
+  "confidence": 0.91
+ },
+ "growfs": {
+  "score": 0.86,
+  "confidence": 0.56
+ },
+ "grpck": {
+  "score": 0.66,
+  "confidence": 0.68
+ },
+ "grpconv": {
+  "score": 0.92,
+  "confidence": 0.66
+ },
+ "grpunconv": {
+  "score": 0.57,
+  "confidence": 0.7
+ },
+ "gsscred": {
+  "score": 0.45,
+  "confidence": 0.78
+ },
+ "hextoalabel": {
+  "score": 0.23,
+  "confidence": 0.9
+ },
+ "i2cadm": {
+  "score": 0.51,
+  "confidence": 0.77
+ },
+ "idsconfig": {
+  "score": 0.47,
+  "confidence": 0.78
+ },
+ "if_mpadm": {
+  "score": 0.37,
+  "confidence": 0.82
+ },
+ "ifparse": {
+  "score": 0.5,
+  "confidence": 0.72
+ },
+ "ikeadm": {
+  "score": 0.4,
+  "confidence": 0.81
+ },
+ "ikecert": {
+  "score": 1.19,
+  "confidence": 0.43
+ },
+ "inetadm": {
+  "score": 0.64,
+  "confidence": 0.7
+ },
+ "passmgmt": {
+  "score": 0.89,
+  "confidence": 0.57
+ },
+ "pbind": {
+  "score": 0.45,
+  "confidence": 0.78
+ },
+ "pcitool": {
+  "score": 0.57,
+  "confidence": 0.72
+ },
+ "pfilctl": {
+  "score": 0.35,
+  "confidence": 0.84
+ },
+ "pflowctl": {
+  "score": 0.36,
+  "confidence": 0.84
+ },
+ "pkgadm": {
+  "score": 0.65,
+  "confidence": 0.7
+ },
+ "pkgask": {
+  "score": 0.46,
+  "confidence": 0.8
+ },
+ "pkgchk": {
+  "score": 0.8,
+  "confidence": 0.6
+ },
+ "plockstat": {
+  "score": 0.42,
+  "confidence": 0.8
+ },
+ "pmadm": {
+  "score": 0.37,
+  "confidence": 0.84
+ },
+ "pmconfig": {
+  "score": 0.73,
+  "confidence": 0.66
+ },
+ "pooladm": {
+  "score": 0.29,
+  "confidence": 0.86
+ },
+ "poolbind": {
+  "score": 0.26,
+  "confidence": 0.87
+ },
+ "poolcfg": {
+  "score": 0.36,
+  "confidence": 0.83
+ },
+ "poolstat": {
+  "score": 0.48,
+  "confidence": 0.76
+ },
+ "powermetrics": {
+  "score": 0.78,
+  "confidence": 0.69
+ },
+ "ppdmgr": {
+  "score": 0.62,
+  "confidence": 0.7
+ },
+ "pppdump": {
+  "score": 0.3,
+  "confidence": 0.86
+ },
+ "pppoec": {
+  "score": 0.49,
+  "confidence": 0.76
+ },
+ "pppstats": {
+  "score": 0.57,
+  "confidence": 0.72
+ },
+ "pptadm": {
+  "score": 0.36,
+  "confidence": 0.82
+ },
+ "praudit": {
+  "score": 0.56,
+  "confidence": 0.73
+ },
+ "print-service": {
+  "score": 1.47,
+  "confidence": 0.28
+ },
+ "projadd": {
+  "score": 0.39,
+  "confidence": 0.82
+ },
+ "projdel": {
+  "score": 0.34,
+  "confidence": 0.86
+ },
+ "mklost+found": {
+  "score": 0.67,
+  "confidence": 0.64
+ },
+ "mkpwdict": {
+  "score": 0.41,
+  "confidence": 0.8
+ },
+ "mksnap_ffs": {
+  "score": 0.27,
+  "confidence": 0.88
+ },
+ "mount_cd9660": {
+  "score": 0.66,
+  "confidence": 0.69
+ },
+ "mount_fusefs": {
+  "score": 0.42,
+  "confidence": 0.81
+ },
+ "mount_hsfs": {
+  "score": 0.52,
+  "confidence": 0.74
+ },
+ "mount_msdosfs": {
+  "score": 0.55,
+  "confidence": 0.74
+ },
+ "mount_nullfs": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "mount_pcfs": {
+  "score": 0.49,
+  "confidence": 0.76
+ },
+ "mount_udf": {
+  "score": 0.65,
+  "confidence": 0.68
+ },
+ "mount_udfs": {
+  "score": 0.7,
+  "confidence": 0.66
+ },
+ "mount_unionfs": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "mpathadm": {
+  "score": 0.63,
+  "confidence": 0.7
+ },
+ "msgid": {
+  "score": 0.45,
+  "confidence": 0.77
+ },
+ "mvdir": {
+  "score": 0.9,
+  "confidence": 0.55
+ },
+ "ncheck_ufs": {
+  "score": 0.38,
+  "confidence": 0.83
+ },
+ "ndd": {
+  "score": 0.77,
+  "confidence": 0.63
+ },
+ "netstrategy": {
+  "score": 0.35,
+  "confidence": 0.85
+ },
+ "networkquality": {
+  "score": 0.54,
+  "confidence": 0.72
+ },
+ "new_subid_range": {
+  "score": 0.5,
+  "confidence": 0.77
+ },
+ "newfs_msdos": {
+  "score": 0.41,
+  "confidence": 0.8
+ },
+ "newkey": {
+  "score": 0.44,
+  "confidence": 0.8
+ },
+ "nlsadmin": {
+  "score": 0.4,
+  "confidence": 0.8
+ },
+ "nvmeadm": {
+  "score": 0.6,
+  "confidence": 0.72
+ },
+ "opensnoop": {
+  "score": 0.6,
+  "confidence": 0.72
+ },
+ "inetconv": {
+  "score": 0.5,
+  "confidence": 0.75
+ },
+ "inityp2l": {
+  "score": 0.36,
+  "confidence": 0.82
+ },
+ "installboot": {
+  "score": 0.5,
+  "confidence": 0.76
+ },
+ "installf": {
+  "score": 0.43,
+  "confidence": 0.8
+ },
+ "installgrub": {
+  "score": 0.87,
+  "confidence": 0.66
+ },
+ "intrstat": {
+  "score": 0.94,
+  "confidence": 0.52
+ },
+ "ipaddrsel": {
+  "score": 0.58,
+  "confidence": 0.73
+ },
+ "ipdadm": {
+  "score": 1.15,
+  "confidence": 0.41
+ },
+ "ipfstat": {
+  "score": 0.58,
+  "confidence": 0.72
+ },
+ "ipmon": {
+  "score": 0.83,
+  "confidence": 0.58
+ },
+ "ipmpstat": {
+  "score": 0.41,
+  "confidence": 0.8
+ },
+ "ipnat": {
+  "score": 0.42,
+  "confidence": 0.78
+ },
+ "ippool": {
+  "score": 0.49,
+  "confidence": 0.76
+ },
+ "ipqosconf": {
+  "score": 0.26,
+  "confidence": 0.89
+ },
+ "ipsecalgs": {
+  "score": 0.51,
+  "confidence": 0.77
+ },
+ "k5srvutil": {
+  "score": 0.15,
+  "confidence": 0.94
+ },
+ "kclient": {
+  "score": 0.48,
+  "confidence": 0.78
+ },
+ "kdb5_ldap_util": {
+  "score": 0.17,
+  "confidence": 0.91
+ },
+ "kdcmgr": {
+  "score": 0.4,
+  "confidence": 0.8
+ },
+ "kldconfig": {
+  "score": 0.59,
+  "confidence": 0.71
+ },
+ "kldunload": {
+  "score": 0.66,
+  "confidence": 0.69
+ },
+ "kmutil": {
+  "score": 0.67,
+  "confidence": 0.68
+ },
+ "kproplog": {
+  "score": 0.28,
+  "confidence": 0.88
+ },
+ "kstat": {
+  "score": 1.04,
+  "confidence": 0.66
+ },
+ "ktest": {
+  "score": 0.91,
+  "confidence": 0.55
+ },
+ "projmod": {
+  "score": 0.42,
+  "confidence": 0.82
+ },
+ "prtpicl": {
+  "score": 0.57,
+  "confidence": 0.72
+ },
+ "prtvtoc": {
+  "score": 0.49,
+  "confidence": 0.76
+ },
+ "putdev": {
+  "score": 0.33,
+  "confidence": 0.84
+ },
+ "putdgrp": {
+  "score": 0.56,
+  "confidence": 0.73
+ },
+ "pwunconv": {
+  "score": 0.38,
+  "confidence": 0.82
+ },
+ "quot": {
+  "score": 1.07,
+  "confidence": 0.47
+ },
+ "raidctl": {
+  "score": 0.68,
+  "confidence": 0.66
+ },
+ "ramdiskadm": {
+  "score": 0.4,
+  "confidence": 0.81
+ },
+ "rcapadm": {
+  "score": 0.52,
+  "confidence": 0.76
+ },
+ "rcorder": {
+  "score": 0.83,
+  "confidence": 0.57
+ },
+ "rctladm": {
+  "score": 0.52,
+  "confidence": 0.75
+ },
+ "recoverdisk": {
+  "score": 0.46,
+  "confidence": 0.79
+ },
+ "rem_drv": {
+  "score": 0.42,
+  "confidence": 0.8
+ },
+ "remove_allocatable": {
+  "score": 0.12,
+  "confidence": 0.96
+ },
+ "removef": {
+  "score": 0.63,
+  "confidence": 0.7
+ },
+ "rmt": {
+  "score": 1.26,
+  "confidence": 0.62
+ },
+ "rmvolmgr": {
+  "score": 0.43,
+  "confidence": 0.8
+ },
+ "roledel": {
+  "score": 0.68,
+  "confidence": 0.7
+ },
+ "rolemod": {
+  "score": 0.71,
+  "confidence": 0.64
+ },
+ "root_archive": {
+  "score": 0.73,
+  "confidence": 0.66
+ },
+ "routeadm": {
+  "score": 0.56,
+  "confidence": 0.74
+ },
+ "rtc": {
+  "score": 0.86,
+  "confidence": 0.6
+ },
+ "rtquery": {
+  "score": 0.62,
+  "confidence": 0.71
+ },
+ "rtsol": {
+  "score": 0.73,
+  "confidence": 0.66
+ },
+ "dfmounts": {
+  "score": 1.14,
+  "confidence": 0.42
+ },
+ "diskscan": {
+  "score": 0.62,
+  "confidence": 0.72
+ },
+ "dispadmin": {
+  "score": 0.61,
+  "confidence": 0.72
+ },
+ "dminfo": {
+  "score": 1.27,
+  "confidence": 0.37
+ },
+ "drutil": {
+  "score": 0.68,
+  "confidence": 0.67
+ },
+ "drvconfig": {
+  "score": 0.48,
+  "confidence": 0.76
+ },
+ "dtruss": {
+  "score": 0.85,
+  "confidence": 0.72
+ },
+ "dumpadm": {
+  "score": 0.43,
+  "confidence": 0.8
+ },
+ "dumpon": {
+  "score": 1.09,
+  "confidence": 0.47
+ },
+ "e2undo": {
+  "score": 0.33,
+  "confidence": 0.84
+ },
+ "e4crypt": {
+  "score": 0.9,
+  "confidence": 0.56
+ },
+ "eeprom": {
+  "score": 0.97,
+  "confidence": 0.64
+ },
+ "embedded_su": {
+  "score": 0.36,
+  "confidence": 0.85
+ },
+ "etherswitchcfg": {
+  "score": 0.18,
+  "confidence": 0.93
+ },
+ "ffsinfo": {
+  "score": 0.3,
+  "confidence": 0.86
+ },
+ "fiocompress": {
+  "score": 0.77,
+  "confidence": 0.63
+ },
+ "flowadm": {
+  "score": 0.49,
+  "confidence": 0.77
+ },
+ "fmadm": {
+  "score": 0.43,
+  "confidence": 0.8
+ },
+ "fmdump": {
+  "score": 0.48,
+  "confidence": 0.76
+ },
+ "fmstat": {
+  "score": 0.72,
+  "confidence": 0.64
+ },
+ "fmthard": {
+  "score": 0.46,
+  "confidence": 0.78
+ },
+ "fsck_pcfs": {
+  "score": 0.45,
+  "confidence": 0.78
+ },
+ "fsck_udfs": {
+  "score": 0.52,
+  "confidence": 0.75
+ },
+ "fsck_ufs": {
+  "score": 0.71,
+  "confidence": 0.65
+ },
+ "fsdb": {
+  "score": 0.65,
+  "confidence": 0.68
+ },
+ "runacct": {
+  "score": 0.69,
+  "confidence": 0.67
+ },
+ "sacadm": {
+  "score": 0.41,
+  "confidence": 0.82
+ },
+ "safeejectgpu": {
+  "score": 0.2,
+  "confidence": 0.92
+ },
+ "sasinfo": {
+  "score": 0.46,
+  "confidence": 0.76
+ },
+ "sbdadm": {
+  "score": 0.44,
+  "confidence": 0.8
+ },
+ "sdef": {
+  "score": 0.59,
+  "confidence": 0.73
+ },
+ "sdpadm": {
+  "score": 0.34,
+  "confidence": 0.83
+ },
+ "shareall": {
+  "score": 0.32,
+  "confidence": 0.86
+ },
+ "sharectl": {
+  "score": 0.35,
+  "confidence": 0.84
+ },
+ "sharemgr": {
+  "score": 0.33,
+  "confidence": 0.84
+ },
+ "sips": {
+  "score": 1.12,
+  "confidence": 0.43
+ },
+ "smbadm": {
+  "score": 0.56,
+  "confidence": 0.74
+ },
+ "smbstat": {
+  "score": 0.71,
+  "confidence": 0.65
+ },
+ "soconfig": {
+  "score": 0.65,
+  "confidence": 0.68
+ },
+ "spindump": {
+  "score": 0.57,
+  "confidence": 0.74
+ },
+ "sppptun": {
+  "score": 1.18,
+  "confidence": 0.42
+ },
+ "spray": {
+  "score": 0.6,
+  "confidence": 0.69
+ },
+ "stmfadm": {
+  "score": 0.35,
+  "confidence": 0.84
+ },
+ "stmsboot": {
+  "score": 0.24,
+  "confidence": 0.9
+ },
+ "strclean": {
+  "score": 0.48,
+  "confidence": 0.8
+ },
+ "sttydefs": {
+  "score": 0.35,
+  "confidence": 0.84
+ },
+ "syncinit": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "syncloop": {
+  "score": 0.38,
+  "confidence": 0.84
+ },
+ "syncstat": {
+  "score": 0.44,
+  "confidence": 0.78
+ },
+ "syseventadm": {
+  "score": 0.42,
+  "confidence": 0.8
+ },
+ "tapes": {
+  "score": 1.06,
+  "confidence": 0.48
+ },
+ "tcpdchk": {
+  "score": 0.59,
+  "confidence": 0.71
+ },
+ "tcpdmatch": {
+  "score": 0.53,
+  "confidence": 0.74
+ },
+ "tcpkey": {
+  "score": 0.34,
+  "confidence": 0.85
+ },
+ "tmutil": {
+  "score": 0.53,
+  "confidence": 0.76
+ },
+ "tnchkdb": {
+  "score": 0.64,
+  "confidence": 0.68
+ },
+ "tnctl": {
+  "score": 0.68,
+  "confidence": 0.68
+ },
+ "tninfo": {
+  "score": 1.34,
+  "confidence": 0.52
+ },
+ "tpmadm": {
+  "score": 0.42,
+  "confidence": 0.8
+ },
+ "trapstat": {
+  "score": 0.54,
+  "confidence": 0.75
+ },
+ "ttyadm": {
+  "score": 0.39,
+  "confidence": 0.8
+ },
+ "txzonemgr": {
+  "score": 0.37,
+  "confidence": 0.82
+ },
+ "tzreload": {
+  "score": 0.79,
+  "confidence": 0.6
+ },
+ "uadmin": {
+  "score": 0.53,
+  "confidence": 0.76
+ },
+ "ucodeadm": {
+  "score": 1.07,
+  "confidence": 0.48
+ },
+ "umbctl": {
+  "score": 0.26,
+  "confidence": 0.9
+ },
+ "updatehome": {
+  "score": 0.49,
+  "confidence": 0.77
+ },
+ "veriexec": {
+  "score": 0.26,
+  "confidence": 0.88
+ },
+ "vscanadm": {
+  "score": 0.28,
+  "confidence": 0.88
+ },
+ "wificonfig": {
+  "score": 1.22,
+  "confidence": 0.6
+ },
+ "wracct": {
+  "score": 0.66,
+  "confidence": 0.68
+ },
+ "yaa": {
+  "score": 0.59,
+  "confidence": 0.71
+ },
+ "ypmap2src": {
+  "score": 0.12,
+  "confidence": 0.94
+ },
+ "yppoll": {
+  "score": 0.75,
+  "confidence": 0.64
+ },
+ "yppush": {
+  "score": 0.57,
+  "confidence": 0.72
+ },
+ "ypset": {
+  "score": 0.38,
+  "confidence": 0.82
+ },
+ "ypstart": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "ypxfr": {
+  "score": 0.3,
+  "confidence": 0.84
+ },
+ "zfsbootcfg": {
+  "score": 0.2,
+  "confidence": 0.9
+ },
+ "zstreamdump": {
+  "score": 0.7,
+  "confidence": 0.66
+ },
+ "ztest": {
+  "score": 0.56,
+  "confidence": 0.71
  }
 }

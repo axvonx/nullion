@@ -354,5 +354,653 @@
  "Speedlock": {
   "score": 0.92,
   "confidence": 0.72
+ },
+ "Steam": {
+  "score": 4.23,
+  "confidence": 0.4
+ },
+ "Steamworks": {
+  "score": 3.77,
+  "confidence": 0.34
+ },
+ "Battle.net": {
+  "score": 2.54,
+  "confidence": 0.51
+ },
+ "EA app": {
+  "score": 1.63,
+  "confidence": 0.56
+ },
+ "Epic Games Launcher": {
+  "score": 1.98,
+  "confidence": 0.44
+ },
+ "Microsoft Store": {
+  "score": 2.36,
+  "confidence": 0.44
+ },
+ "Irdeto": {
+  "score": 1.64,
+  "confidence": 0.64
+ },
+ "PlaysForSure": {
+  "score": 1.85,
+  "confidence": 0.55
+ },
+ "iLok": {
+  "score": 1.8,
+  "confidence": 0.66
+ },
+ "DVD region code": {
+  "score": 4.51,
+  "confidence": 0.48
+ },
+ "Secure Digital Music Initiative": {
+  "score": 2.64,
+  "confidence": 0.51
+ },
+ "Regional Playback Control": {
+  "score": 2.4,
+  "confidence": 0.55
+ },
+ "DIVX": {
+  "score": 2.09,
+  "confidence": 0.57
+ },
+ "Uplay": {
+  "score": 2.35,
+  "confidence": 0.62
+ },
+ "WibuKey": {
+  "score": 1.65,
+  "confidence": 0.6
+ },
+ "LicenseSpring": {
+  "score": 0.78,
+  "confidence": 0.62
+ },
+ "PACE Anti-Piracy": {
+  "score": 1.0,
+  "confidence": 0.7
+ },
+ "CPPM": {
+  "score": 1.05,
+  "confidence": 0.68
+ },
+ "OMA DRM": {
+  "score": 0.93,
+  "confidence": 0.76
+ },
+ "SDMI": {
+  "score": 0.9,
+  "confidence": 0.7
+ },
+ "Civolution": {
+  "score": 0.53,
+  "confidence": 0.75
+ },
+ "Helix DRM": {
+  "score": 1.0,
+  "confidence": 0.74
+ },
+ "Sentinel LDK": {
+  "score": 1.63,
+  "confidence": 0.62
+ },
+ "B-CAS": {
+  "score": 0.71,
+  "confidence": 0.73
+ },
+ "Digital Entertainment Content Ecosystem": {
+  "score": 0.8,
+  "confidence": 0.62
+ },
+ "Obsidium": {
+  "score": 0.74,
+  "confidence": 0.64
+ },
+ "PELock": {
+  "score": 1.68,
+  "confidence": 0.57
+ },
+ "ProtectCD": {
+  "score": 2.0,
+  "confidence": 0.44
+ },
+ "RapidLok": {
+  "score": 0.78,
+  "confidence": 0.62
+ },
+ "Reprise License Manager": {
+  "score": 1.18,
+  "confidence": 0.72
+ },
+ "Safengine": {
+  "score": 0.94,
+  "confidence": 0.74
+ },
+ "SecureMedia": {
+  "score": 1.09,
+  "confidence": 0.48
+ },
+ "SenseLock": {
+  "score": 1.07,
+  "confidence": 0.61
+ },
+ "Sentinel RMS": {
+  "score": 1.45,
+  "confidence": 0.68
+ },
+ "eLicenser": {
+  "score": 0.9,
+  "confidence": 0.82
+ },
+ "ActiveMARK": {
+  "score": 0.98,
+  "confidence": 0.63
+ },
+ "CopyLok": {
+  "score": 1.04,
+  "confidence": 0.72
+ },
+ "CrypKey": {
+  "score": 1.58,
+  "confidence": 0.61
+ },
+ "DVDCrypt": {
+  "score": 2.4,
+  "confidence": 0.5
+ },
+ "RipGuard": {
+  "score": 0.82,
+  "confidence": 0.7
+ },
+ "NEAC Protect": {
+  "score": 0.38,
+  "confidence": 0.84
+ },
+ "PSXAntiModchip": {
+  "score": 0.85,
+  "confidence": 0.68
+ },
+ "PhenoProtect": {
+  "score": 0.45,
+  "confidence": 0.77
+ },
+ "Roxxe": {
+  "score": 0.93,
+  "confidence": 0.56
+ },
+ "SafeLock": {
+  "score": 1.37,
+  "confidence": 0.54
+ },
+ "SoftLock": {
+  "score": 1.94,
+  "confidence": 0.46
+ },
+ "Ubisoft Orbit": {
+  "score": 1.15,
+  "confidence": 0.72
+ },
+ "Uniloc SoftAnchor": {
+  "score": 0.9,
+  "confidence": 0.72
+ },
+ "Liquid Audio": {
+  "score": 1.16,
+  "confidence": 0.72
+ },
+ "Mobipocket DRM": {
+  "score": 1.07,
+  "confidence": 0.76
+ },
+ "Microsoft Reader DRM": {
+  "score": 1.07,
+  "confidence": 0.78
+ },
+ "Arxan": {
+  "score": 1.14,
+  "confidence": 0.75
+ },
+ "Armadillo": {
+  "score": 1.59,
+  "confidence": 0.64
+ },
+ "Key Management Service": {
+  "score": 2.21,
+  "confidence": 0.28
+ },
+ "Rockey": {
+  "score": 1.02,
+  "confidence": 0.68
+ },
+ "V-Max!": {
+  "score": 1.18,
+  "confidence": 0.38
+ },
+ "Vorpal": {
+  "score": 0.55,
+  "confidence": 0.72
+ },
+ "PlayStation wobble groove": {
+  "score": 0.73,
+  "confidence": 0.64
+ },
+ "Xbox security chain": {
+  "score": 1.27,
+  "confidence": 0.65
+ },
+ "Activation Lock": {
+  "score": 2.55,
+  "confidence": 0.52
+ },
+ "CPS-2 encryption": {
+  "score": 0.86,
+  "confidence": 0.76
+ },
+ "NexGuard": {
+  "score": 0.85,
+  "confidence": 0.58
+ },
+ "ContentArmor": {
+  "score": 0.43,
+  "confidence": 0.8
+ },
+ "ProtectDisc": {
+  "score": 1.16,
+  "confidence": 0.59
+ },
+ "ASProtect": {
+  "score": 1.74,
+  "confidence": 0.56
+ },
+ "Active Directory Rights Management Services": {
+  "score": 1.34,
+  "confidence": 0.69
+ },
+ "AXMEDIS": {
+  "score": 0.48,
+  "confidence": 0.77
+ },
+ "Burst Cutting Area": {
+  "score": 0.46,
+  "confidence": 0.78
+ },
+ "Common Scrambling Algorithm": {
+  "score": 1.33,
+  "confidence": 0.68
+ },
+ "DigiCipher": {
+  "score": 1.29,
+  "confidence": 0.71
+ },
+ "Irdeto CryptoWorks": {
+  "score": 1.45,
+  "confidence": 0.64
+ },
+ "SECA Mediaguard": {
+  "score": 1.1,
+  "confidence": 0.72
+ },
+ "Selectable Output Control": {
+  "score": 0.66,
+  "confidence": 0.68
+ },
+ "Self-Protecting Digital Content": {
+  "score": 0.42,
+  "confidence": 0.79
+ },
+ "XrML": {
+  "score": 1.11,
+  "confidence": 0.72
+ },
+ "Digital Video Express": {
+  "score": 1.31,
+  "confidence": 0.36
+ },
+ "Sony ARccOS": {
+  "score": 1.6,
+  "confidence": 0.6
+ },
+ "Verimatrix": {
+  "score": 1.2,
+  "confidence": 0.7
+ },
+ "Web Environment Integrity": {
+  "score": 0.47,
+  "confidence": 0.78
+ },
+ "FinalCode": {
+  "score": 0.75,
+  "confidence": 0.7
+ },
+ "EA Online Pass": {
+  "score": 2.39,
+  "confidence": 0.55
+ },
+ "Adobe Primetime DRM": {
+  "score": 1.31,
+  "confidence": 0.74
+ },
+ "Betacrypt": {
+  "score": 0.59,
+  "confidence": 0.68
+ },
+ "ChinaDRM": {
+  "score": 0.98,
+  "confidence": 0.66
+ },
+ "Code Virtualizer": {
+  "score": 0.95,
+  "confidence": 0.72
+ },
+ "Cryptlex": {
+  "score": 0.96,
+  "confidence": 0.78
+ },
+ "DivX DRM": {
+  "score": 1.81,
+  "confidence": 0.54
+ },
+ "EXECryptor": {
+  "score": 1.26,
+  "confidence": 0.66
+ },
+ "Enigma Protector": {
+  "score": 1.32,
+  "confidence": 0.72
+ },
+ "FD1089": {
+  "score": 0.77,
+  "confidence": 0.64
+ },
+ "FD1094": {
+  "score": 0.56,
+  "confidence": 0.72
+ },
+ "Games for Windows – Live": {
+  "score": 2.38,
+  "confidence": 0.55
+ },
+ "Guardant": {
+  "score": 0.66,
+  "confidence": 0.67
+ },
+ "IBM License Use Management": {
+  "score": 1.14,
+  "confidence": 0.68
+ },
+ "KEYLOK": {
+  "score": 1.47,
+  "confidence": 0.62
+ },
+ "LM-X License Manager": {
+  "score": 1.29,
+  "confidence": 0.68
+ },
+ "LibCrypt": {
+  "score": 0.61,
+  "confidence": 0.7
+ },
+ "Marx CrypToken": {
+  "score": 0.87,
+  "confidence": 0.57
+ },
+ "Nagra PRM": {
+  "score": 0.67,
+  "confidence": 0.66
+ },
+ "Nalpeiron": {
+  "score": 1.36,
+  "confidence": 0.6
+ },
+ "Bitpool": {
+  "score": 0.4,
+  "confidence": 0.82
+ },
+ "ByteShield": {
+  "score": 0.29,
+  "confidence": 0.87
+ },
+ "CDGuard": {
+  "score": 1.28,
+  "confidence": 0.65
+ },
+ "CDLock": {
+  "score": 1.45,
+  "confidence": 0.64
+ },
+ "CDProtector": {
+  "score": 1.17,
+  "confidence": 0.44
+ },
+ "CDSHiELD SE": {
+  "score": 1.78,
+  "confidence": 0.42
+ },
+ "Cenega ProtectDVD": {
+  "score": 1.03,
+  "confidence": 0.67
+ },
+ "Channelware": {
+  "score": 1.0,
+  "confidence": 0.5
+ },
+ "ChosenBytesCodeLock": {
+  "score": 0.21,
+  "confidence": 0.88
+ },
+ "CopyX": {
+  "score": 0.84,
+  "confidence": 0.57
+ },
+ "Cucko": {
+  "score": 0.68,
+  "confidence": 0.66
+ },
+ "DVDMoviePROTECT": {
+  "score": 1.95,
+  "confidence": 0.02
+ },
+ "DigiGuard": {
+  "score": 0.6,
+  "confidence": 0.72
+ },
+ "DiscAudit": {
+  "score": 0.53,
+  "confidence": 0.76
+ },
+ "DocLoc": {
+  "score": 1.04,
+  "confidence": 0.48
+ },
+ "EA Games Authorization Management": {
+  "score": 0.93,
+  "confidence": 0.54
+ },
+ "FADE": {
+  "score": 1.72,
+  "confidence": 0.16
+ },
+ "FreeLock": {
+  "score": 1.27,
+  "confidence": 0.36
+ },
+ "Gefest": {
+  "score": 0.67,
+  "confidence": 0.66
+ },
+ "HexalockAutoLock": {
+  "score": 0.55,
+  "confidence": 0.74
+ },
+ "Intenium": {
+  "score": 1.99,
+  "confidence": 0.26
+ },
+ "InterLok": {
+  "score": 0.8,
+  "confidence": 0.71
+ },
+ "KeyLock": {
+  "score": 0.93,
+  "confidence": 0.55
+ },
+ "Macrovision.CDilla": {
+  "score": 0.85,
+  "confidence": 0.69
+ },
+ "Macrovision.SafeCast": {
+  "score": 1.06,
+  "confidence": 0.7
+ },
+ "Macrovision.SafeWrap": {
+  "score": 0.8,
+  "confidence": 0.62
+ },
+ "MediaCloQ": {
+  "score": 0.61,
+  "confidence": 0.7
+ },
+ "MusicGuard": {
+  "score": 0.8,
+  "confidence": 0.6
+ },
+ "PlayJ": {
+  "score": 1.56,
+  "confidence": 0.21
+ },
+ "ProtectDVDVideo": {
+  "score": 1.74,
+  "confidence": 0.1
+ },
+ "SafeAudio": {
+  "score": 0.73,
+  "confidence": 0.64
+ },
+ "SVKProtector": {
+  "score": 0.54,
+  "confidence": 0.72
+ },
+ "ThreePLock": {
+  "score": 1.05,
+  "confidence": 0.5
+ },
+ "WMDS": {
+  "score": 2.34,
+  "confidence": 0.13
+ },
+ "WTMCDProtect": {
+  "score": 1.26,
+  "confidence": 0.54
+ },
+ "ActControl": {
+  "score": 0.73,
+  "confidence": 0.72
+ },
+ "GameShield IronWrap": {
+  "score": 0.49,
+  "confidence": 0.78
+ },
+ "Secure Digital Container": {
+  "score": 1.2,
+  "confidence": 0.4
+ },
+ "Alpha-DISC": {
+  "score": 0.79,
+  "confidence": 0.61
+ },
+ "DVB-CSA": {
+  "score": 0.79,
+  "confidence": 0.72
+ },
+ "Media Key Block": {
+  "score": 1.1,
+  "confidence": 0.72
+ },
+ "S-63": {
+  "score": 0.28,
+  "confidence": 0.87
+ },
+ "Trymedia": {
+  "score": 0.97,
+  "confidence": 0.72
+ },
+ "AudioLock": {
+  "score": 0.62,
+  "confidence": 0.7
+ },
+ "FlashCP": {
+  "score": 0.78,
+  "confidence": 0.6
+ },
+ "ISMACryp": {
+  "score": 0.73,
+  "confidence": 0.64
+ },
+ "System Locked Preinstallation": {
+  "score": 1.33,
+  "confidence": 0.66
+ },
+ "Protected Streaming": {
+  "score": 1.64,
+  "confidence": 0.46
+ },
+ "Alkatraz": {
+  "score": 0.97,
+  "confidence": 0.52
+ },
+ "Alpha-ROM": {
+  "score": 0.69,
+  "confidence": 0.66
+ },
+ "DiscGuard": {
+  "score": 1.02,
+  "confidence": 0.62
+ },
+ "Kabuki": {
+  "score": 0.78,
+  "confidence": 0.6
+ },
+ "Pirate Slayer": {
+  "score": 0.42,
+  "confidence": 0.81
+ },
+ "Ring PROTECH": {
+  "score": 1.26,
+  "confidence": 0.38
+ },
+ "SmartE": {
+  "score": 1.33,
+  "confidence": 0.36
+ },
+ "SmartKey": {
+  "score": 1.74,
+  "confidence": 0.53
+ },
+ "SoftGuard": {
+  "score": 0.88,
+  "confidence": 0.56
+ },
+ "Solidshield": {
+  "score": 0.77,
+  "confidence": 0.62
+ },
+ "WisePlay": {
+  "score": 1.14,
+  "confidence": 0.72
+ },
+ "AegiSoft": {
+  "score": 0.55,
+  "confidence": 0.72
+ },
+ "AlphaAudio": {
+  "score": 0.49,
+  "confidence": 0.74
+ },
+ "AlphaDVD": {
+  "score": 0.97,
+  "confidence": 0.5
  }
 }

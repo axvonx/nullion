@@ -78,5 +78,15 @@
   "title": "Ordered_dithering",
   "verdict": "own",
   "about": "Ordered dithering algorithm, including Bayer matrix method"
+ },
+ "high-pass filter": {
+  "title": "High-pass_filter",
+  "verdict": "own",
+  "about": "High-pass filter, passing high frequencies and attenuating low ones"
+ },
+ "Notch filter": {
+  "title": "Band-stop_filter",
+  "verdict": "own",
+  "about": "Band-stop (notch) filter rejecting a frequency band"
  }
 }

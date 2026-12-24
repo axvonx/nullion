@@ -334,5 +334,309 @@
  "BugStalker": {
   "score": 0.66,
   "confidence": 0.68
+ },
+ "xdb": {
+  "score": 1.87,
+  "confidence": 0.48
+ },
+ "Zend Debugger": {
+  "score": 1.13,
+  "confidence": 0.78
+ },
+ "rdebug": {
+  "score": 1.52,
+  "confidence": 0.54
+ },
+ "Cheat Engine": {
+  "score": 2.18,
+  "confidence": 0.59
+ },
+ "No$GBA": {
+  "score": 0.81,
+  "confidence": 0.75
+ },
+ "ProDG": {
+  "score": 0.68,
+  "confidence": 0.67
+ },
+ "PyDbg": {
+  "score": 0.97,
+  "confidence": 0.82
+ },
+ "PyKD": {
+  "score": 0.52,
+  "confidence": 0.74
+ },
+ "RAD Debugger": {
+  "score": 0.95,
+  "confidence": 0.75
+ },
+ "RemedyBG": {
+  "score": 1.07,
+  "confidence": 0.76
+ },
+ "Voltron": {
+  "score": 0.96,
+  "confidence": 0.52
+ },
+ "WinAppDbg": {
+  "score": 1.17,
+  "confidence": 0.74
+ },
+ "dnSpy": {
+  "score": 2.25,
+  "confidence": 0.7
+ },
+ "gDEBugger": {
+  "score": 1.77,
+  "confidence": 0.1
+ },
+ "netcoredbg": {
+  "score": 1.07,
+  "confidence": 0.79
+ },
+ "pdb++": {
+  "score": 1.47,
+  "confidence": 0.7
+ },
+ "phpdbg": {
+  "score": 1.11,
+  "confidence": 0.82
+ },
+ "probe-rs": {
+  "score": 0.89,
+  "confidence": 0.72
+ },
+ "pry-byebug": {
+  "score": 1.41,
+  "confidence": 0.64
+ },
+ "ODT": {
+  "score": 0.68,
+  "confidence": 0.65
+ },
+ "CA/EZTEST": {
+  "score": 0.59,
+  "confidence": 0.73
+ },
+ "IKARUS": {
+  "score": 0.44,
+  "confidence": 0.8
+ },
+ "OLIVER": {
+  "score": 0.83,
+  "confidence": 0.59
+ },
+ "Chronon": {
+  "score": 0.5,
+  "confidence": 0.76
+ },
+ "PGDBG": {
+  "score": 0.62,
+  "confidence": 0.74
+ },
+ "Periscope": {
+  "score": 1.54,
+  "confidence": 0.44
+ },
+ "Chrome DevTools": {
+  "score": 4.17,
+  "confidence": 0.45
+ },
+ "DDT": {
+  "score": 1.25,
+  "confidence": 0.67
+ },
+ "Debugging Tools for Windows": {
+  "score": 2.11,
+  "confidence": 0.47
+ },
+ "Dr. Watson": {
+  "score": 2.36,
+  "confidence": 0.55
+ },
+ "Java Platform Debugger Architecture": {
+  "score": 0.69,
+  "confidence": 0.74
+ },
+ "debugpy": {
+  "score": 1.58,
+  "confidence": 0.64
+ },
+ "Firefox Developer Tools": {
+  "score": 3.13,
+  "confidence": 0.33
+ },
+ "BGB": {
+  "score": 1.54,
+  "confidence": 0.5
+ },
+ "C-SPY": {
+  "score": 1.47,
+  "confidence": 0.68
+ },
+ "Cortex-Debug": {
+  "score": 0.52,
+  "confidence": 0.76
+ },
+ "IBM Debug Tool": {
+  "score": 1.34,
+  "confidence": 0.66
+ },
+ "MULTI": {
+  "score": 0.9,
+  "confidence": 0.72
+ },
+ "OpenVMS Debugger": {
+  "score": 0.62,
+  "confidence": 0.7
+ },
+ "PIX": {
+  "score": 1.15,
+  "confidence": 0.68
+ },
+ "SOS": {
+  "score": 1.08,
+  "confidence": 0.46
+ },
+ "CodeXL": {
+  "score": 0.74,
+  "confidence": 0.78
+ },
+ "radare2": {
+  "score": 1.73,
+  "confidence": 0.58
+ },
+ "Mono Debugger": {
+  "score": 1.22,
+  "confidence": 0.77
+ },
+ "Time Travel Debugging (TTD)": {
+  "score": 1.29,
+  "confidence": 0.7
+ },
+ "Simics": {
+  "score": 0.86,
+  "confidence": 0.68
+ },
+ "Black Magic Probe": {
+  "score": 0.93,
+  "confidence": 0.72
+ },
+ "CDB": {
+  "score": 1.77,
+  "confidence": 0.58
+ },
+ "Intel Distribution for GDB": {
+  "score": 1.06,
+  "confidence": 0.72
+ },
+ "NTSD": {
+  "score": 0.95,
+  "confidence": 0.66
+ },
+ "Node Inspector": {
+  "score": 1.68,
+  "confidence": 0.63
+ },
+ "QIRA": {
+  "score": 1.01,
+  "confidence": 0.51
+ },
+ "Syser": {
+  "score": 1.21,
+  "confidence": 0.4
+ },
+ "TMON": {
+  "score": 0.99,
+  "confidence": 0.64
+ },
+ "kmdb": {
+  "score": 0.91,
+  "confidence": 0.67
+ },
+ "ndb": {
+  "score": 2.14,
+  "confidence": 0.6
+ },
+ "SID": {
+  "score": 1.33,
+  "confidence": 0.34
+ },
+ "Affinic Debugger": {
+  "score": 0.53,
+  "confidence": 0.76
+ },
+ "CA InterTest": {
+  "score": 1.15,
+  "confidence": 0.64
+ },
+ "CEDF": {
+  "score": 0.73,
+  "confidence": 0.64
+ },
+ "Cordbg": {
+  "score": 0.72,
+  "confidence": 0.66
+ },
+ "CrossView Pro": {
+  "score": 0.88,
+  "confidence": 0.58
+ },
+ "Devel::ptkdb": {
+  "score": 1.15,
+  "confidence": 0.76
+ },
+ "Emulicious": {
+  "score": 0.47,
+  "confidence": 0.78
+ },
+ "FLIT": {
+  "score": 0.67,
+  "confidence": 0.67
+ },
+ "GLSL-Debugger": {
+  "score": 0.33,
+  "confidence": 0.85
+ },
+ "MDbg": {
+  "score": 1.0,
+  "confidence": 0.62
+ },
+ "Micromon": {
+  "score": 1.19,
+  "confidence": 0.4
+ },
+ "MobDebug": {
+  "score": 0.79,
+  "confidence": 0.73
+ },
+ "MonAm": {
+  "score": 0.78,
+  "confidence": 0.62
+ },
+ "Rasta Ring 0 Debugger": {
+  "score": 0.4,
+  "confidence": 0.81
+ },
+ "SOSEX": {
+  "score": 1.62,
+  "confidence": 0.5
+ },
+ "TSO TEST": {
+  "score": 0.85,
+  "confidence": 0.6
+ },
+ "ZSID": {
+  "score": 0.78,
+  "confidence": 0.62
+ },
+ "pyOCD": {
+  "score": 0.75,
+  "confidence": 0.73
+ },
+ "wdb": {
+  "score": 1.29,
+  "confidence": 0.55
  }
 }

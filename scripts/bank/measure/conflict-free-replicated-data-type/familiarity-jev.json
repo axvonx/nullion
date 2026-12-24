@@ -122,5 +122,169 @@
  "Logoot": {
   "score": 1.14,
   "confidence": 0.72
+ },
+ "WOOTH": {
+  "score": 0.61,
+  "confidence": 0.68
+ },
+ "WOOTO": {
+  "score": 0.96,
+  "confidence": 0.53
+ },
+ "Causal counter": {
+  "score": 1.61,
+  "confidence": 0.56
+ },
+ "Computational CRDT": {
+  "score": 0.77,
+  "confidence": 0.62
+ },
+ "FugueMax": {
+  "score": 0.19,
+  "confidence": 0.92
+ },
+ "G-Flag": {
+  "score": 1.42,
+  "confidence": 0.62
+ },
+ "Handoff counter": {
+  "score": 1.02,
+  "confidence": 0.48
+ },
+ "Lexicographic counter": {
+  "score": 1.07,
+  "confidence": 0.64
+ },
+ "OD-Flag": {
+  "score": 0.74,
+  "confidence": 0.62
+ },
+ "OE-Flag": {
+  "score": 0.94,
+  "confidence": 0.56
+ },
+ "Pure op-based CRDT": {
+  "score": 1.03,
+  "confidence": 0.66
+ },
+ "Riak EMCNTR": {
+  "score": 1.44,
+  "confidence": 0.52
+ },
+ "Sync9": {
+  "score": 0.28,
+  "confidence": 0.88
+ },
+ "AWLWWMap": {
+  "score": 0.87,
+  "confidence": 0.58
+ },
+ "IVar": {
+  "score": 1.02,
+  "confidence": 0.62
+ },
+ "RGATreeSplit": {
+  "score": 0.88,
+  "confidence": 0.69
+ },
+ "Op-based counter": {
+  "score": 2.24,
+  "confidence": 0.58
+ },
+ "OR-Map": {
+  "score": 1.96,
+  "confidence": 0.63
+ },
+ "Resettable counter": {
+  "score": 1.52,
+  "confidence": 0.55
+ },
+ "Max-register": {
+  "score": 1.69,
+  "confidence": 0.58
+ },
+ "Add-only monotonic DAG": {
+  "score": 0.88,
+  "confidence": 0.59
+ },
+ "Disable-wins flag": {
+  "score": 1.23,
+  "confidence": 0.62
+ },
+ "Enable-wins flag": {
+  "score": 2.24,
+  "confidence": 0.55
+ },
+ "Optimized OR-Set": {
+  "score": 1.87,
+  "confidence": 0.48
+ },
+ "U-Set": {
+  "score": 2.22,
+  "confidence": 0.5
+ },
+ "Add-wins map": {
+  "score": 2.63,
+  "confidence": 0.68
+ },
+ "Causal CRDT": {
+  "score": 1.13,
+  "confidence": 0.7
+ },
+ "Eg-walker": {
+  "score": 0.27,
+  "confidence": 0.88
+ },
+ "G-Map": {
+  "score": 1.8,
+  "confidence": 0.49
+ },
+ "LWW-Map": {
+  "score": 2.48,
+  "confidence": 0.58
+ },
+ "Merkle-CRDT": {
+  "score": 0.89,
+  "confidence": 0.71
+ },
+ "Recursive resets map": {
+  "score": 0.48,
+  "confidence": 0.78
+ },
+ "Remove-wins map": {
+  "score": 1.35,
+  "confidence": 0.63
+ },
+ "Flag": {
+  "score": 2.01,
+  "confidence": 0.4
+ },
+ "Replayable Event Graph": {
+  "score": 0.3,
+  "confidence": 0.86
+ },
+ "Add-Remove Partial Order": {
+  "score": 1.16,
+  "confidence": 0.62
+ },
+ "C-Set": {
+  "score": 1.98,
+  "confidence": 0.59
+ },
+ "Causal length set": {
+  "score": 0.99,
+  "confidence": 0.52
+ },
+ "RGASplit": {
+  "score": 0.53,
+  "confidence": 0.74
+ },
+ "Replicated Fixed-Size Array": {
+  "score": 0.54,
+  "confidence": 0.75
+ },
+ "Riak flag": {
+  "score": 1.47,
+  "confidence": 0.59
  }
 }

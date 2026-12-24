@@ -12,6 +12,7 @@ id: bug · domain: languages-tools · status: approved
 - Syntax error | Parse error (auto)
 - Logic error | logic bug (auto)
 - Typo | typographical error (auto)
+- Infinite recursion (auto)
 
 ## Works on my machine
 - heisenbug
@@ -55,10 +56,12 @@ id: bug · domain: languages-tools · status: approved
 - Server-side request forgery | SSRF | XSPA (auto)
 - Dangling else (auto)
 - Fall-through bug | implicit fallthrough (auto)
-- Infinite recursion (auto)
-- Operator precedence error (auto)
 - Signed integer overflow (auto)
 - Runtime error (auto)
+- Alloc-dealloc mismatch (auto)
+- Endianness bug (auto)
+- Reference count leak | refcount leak (auto)
+- Stale closure (auto)
 
 ## Memory leak
 - use-after-free | uaf
@@ -77,14 +80,7 @@ id: bug · domain: languages-tools · status: approved
 - Invalid free (auto)
 - Reference counting bug (auto)
 - Unreachable code (auto)
-- Y2K22 (auto)
-- Alloc-dealloc mismatch (auto)
-- Double encoding (auto)
-- Endianness bug (auto)
-- Goroutine leak (auto)
-- Misaligned access | unaligned access (auto)
-- Reference count leak | refcount leak (auto)
-- Stuck-at fault (auto)
+- Dirty read (auto)
 
 ## Race condition
 - TOCTOU | time-of-check to time-of-use
@@ -128,17 +124,7 @@ id: bug · domain: languages-tools · status: approved
 - Starvation (auto)
 - use-after-return (auto)
 - use-after-scope (auto)
-- Year 2036 problem (auto)
-- Cache stampede | dogpile effect (auto)
-- Dirty read (auto)
-- Leap second bug (auto)
-- Lock inversion (auto)
-- Soft error (auto)
-- Stale closure (auto)
-- Static initialization order fiasco | SIOF (auto)
-- Strict aliasing violation (auto)
-- Write hole (auto)
-- Write skew (auto)
+- Misaligned access | unaligned access (auto)
 
 ## Heisenbug
 - Mandelbug
@@ -196,6 +182,20 @@ id: bug · domain: languages-tools · status: approved
 - Sleeping in atomic context | Sleep in atomic context (auto)
 - Stack clash (auto)
 - Missing memory barrier | missing memory fence (auto)
+- Operator precedence error (auto)
+- Y2K22 (auto)
+- Double encoding (auto)
+- Goroutine leak (auto)
+- Stuck-at fault (auto)
+- Year 2036 problem (auto)
+- Cache stampede | dogpile effect (auto)
+- Leap second bug (auto)
+- Lock inversion (auto)
+- Soft error (auto)
+- Static initialization order fiasco | SIOF (auto)
+- Strict aliasing violation (auto)
+- Write hole (auto)
+- Write skew (auto)
 
 ## Bit Flip
 - moth | the moth

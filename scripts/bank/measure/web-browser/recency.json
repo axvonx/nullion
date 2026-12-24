@@ -1,10 +1,10 @@
 {
  "measured": "2026-12-01",
  "since": "2024-12-01",
- "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "hn": "local copy of Hacker News, indexed 2026-12-22",
  "tide": {
-  "wiki": 0.587,
-  "hn": 0.84
+  "wiki": 0.582,
+  "hn": 0.831
  },
  "rises": {
   "Zen Browser": {
@@ -18,6 +18,10 @@
   "Comet": {
    "how": "both",
    "signals": "hn \"comet + perplexity\": 0 in the two years to 2024-12, 148 since (32 of them in the last 12 months), by 0 people before and 133 since in 114 threads; wiki Comet_(browser): no recorded readers in 2024-11 under this or a former title, 1,842 a month now"
+  },
+  "ChatGPT Atlas": {
+   "how": "solo",
+   "signals": "hn \"chatgpt atlas\": 0 in the two years to 2024-12, 102 since (29 of them in the last 12 months), by 0 people before and 84 since in 72 threads; wiki ChatGPT_Atlas: no recorded readers in 2024-11 under this or a former title, 3,963 a month now"
   }
  }
 }

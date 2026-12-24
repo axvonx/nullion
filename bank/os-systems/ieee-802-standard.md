@@ -150,17 +150,6 @@ id: ieee-802-standard · domain: os-systems · status: approved
 - 802.1v-2001 (auto)
 - IEEE 802.3.2-2019 | 802.3.2-2019 (auto)
 - IsoEthernet | Isochronous Ethernet (auto)
-- Edge Virtual Bridging (auto)
-- Multiple Registration Protocol | MRP (auto)
-- IEEE 802.15.3c | 802.15.3c (auto)
-- IEEE 802.16a | 802.16a (auto)
-- IEEE 802.16d | 802.16d (auto)
-- IEEE 802.16j | 802.16j (auto)
-- IEEE 802.1Qcc | 802.1Qcc (auto)
-- IEEE 802.22.1 | 802.22.1 (auto)
-- IEEE 802.22.2 | 802.22.2 (auto)
-- 802.3ax (auto)
-- IEEE 802.16b | P802.16b (auto)
 
 ## Heisenbug
 - 802.10 (auto)
@@ -442,6 +431,17 @@ id: ieee-802-standard · domain: os-systems · status: approved
 - P802.1EH | IEEE P802.1EH (auto)
 - P802.1EJ | IEEE P802.1EJ (auto)
 - 802.11aa | aa (auto)
+- Edge Virtual Bridging (auto)
+- Multiple Registration Protocol | MRP (auto)
+- IEEE 802.15.3c | 802.15.3c (auto)
+- IEEE 802.16a | 802.16a (auto)
+- IEEE 802.16d | 802.16d (auto)
+- IEEE 802.16j | 802.16j (auto)
+- IEEE 802.1Qcc | 802.1Qcc (auto)
+- IEEE 802.22.1 | 802.22.1 (auto)
+- IEEE 802.22.2 | 802.22.2 (auto)
+- 802.3ax (auto)
+- IEEE 802.16b | P802.16b (auto)
 
 ## Bit Flip
 - 10BASE5 | Thicknet

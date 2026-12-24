@@ -19,6 +19,7 @@ id: texture-compression-format · domain: data-graphics-algorithms · status: ap
 - PVRTC | PowerVR Texture Compression | PVRTC2 | PVRTC 2bpp | PVRTC 4bpp | PVRTC1 (auto)
 - Arm Frame Buffer Compression (AFBC) | ARM Frame Buffer Compression | AFBC (auto)
 - Dreamcast VQ (auto)
+- GST (auto)
 
 ## Race condition
 - Basis Universal | BasisU (auto)
@@ -28,10 +29,6 @@ id: texture-compression-format · domain: data-graphics-algorithms · status: ap
 - PACKMAN (auto)
 - UASTC HDR (auto)
 - Xbox 360 CTX1 (auto)
-- ETC1A4 | 3DS ETC1A4 (auto)
-- BCPack (auto)
-- PVRIC | PowerVR Image Compression (auto)
-- VTC (auto)
 
 ## Heisenbug
 - S2TC | Super Simple Texture Compression (auto)
@@ -66,11 +63,14 @@ id: texture-compression-format · domain: data-graphics-algorithms · status: ap
 - Xbox 360 DXT3A (auto)
 - CTX1 (auto)
 - DXT3A (auto)
-- GST (auto)
 - Narrow Channel Compression (auto)
 - Neural Texture Block Compression (auto)
 - TREC (auto)
 - Tex4x4 (auto)
+- ETC1A4 | 3DS ETC1A4 (auto)
+- BCPack (auto)
+- PVRIC | PowerVR Image Compression (auto)
+- VTC (auto)
 
 ## Bit Flip
 - FXT1

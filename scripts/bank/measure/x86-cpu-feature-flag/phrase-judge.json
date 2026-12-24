@@ -3,5 +3,50 @@
   "title": "intel tdx",
   "verdict": "own",
   "about": "Intel Trust Domain Extensions confidential computing technology"
+ },
+ "CX8": {
+  "title": "cmpxchg8b",
+  "verdict": "own",
+  "about": "x86 CMPXCHG8B instruction, 8-byte compare-and-exchange"
+ },
+ "LZCNT": {
+  "title": "lzcnt",
+  "verdict": "own",
+  "about": "x86 leading zero count instruction"
+ },
+ "SEV": {
+  "title": "amd sev",
+  "verdict": "own",
+  "about": "AMD Secure Encrypted Virtualization memory encryption"
+ },
+ "RNG": {
+  "title": "rdrand",
+  "verdict": "parent",
+  "about": "x86 RDRAND hardware random number instruction"
+ },
+ "AVX10": {
+  "title": "avx10",
+  "verdict": "own",
+  "about": "Intel AVX10 vector instruction set extension"
+ },
+ "Intel Trust Domain Extensions": {
+  "title": "intel tdx",
+  "verdict": "own",
+  "about": "Intel Trust Domain Extensions confidential computing"
+ },
+ "SEV-SNP": {
+  "title": "sev-snp",
+  "verdict": "own",
+  "about": "AMD SEV secure nested paging for confidential VMs"
+ },
+ "VAES": {
+  "title": "vaes",
+  "verdict": "own",
+  "about": "x86 vector AES instructions"
+ },
+ "VMFUNC": {
+  "title": "vmfunc",
+  "verdict": "own",
+  "about": "x86 VMFUNC VM function instruction"
  }
 }

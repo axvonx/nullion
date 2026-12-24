@@ -25,8 +25,6 @@ id: sorting-algorithm · domain: data-graphics-algorithms · status: approved
 - shell sort | shellsort
 - timsort | tim sort
 - Sorting network | Sort network | Sorting net (auto)
-- AlphaSort (auto)
-- address calculation sort (auto)
 
 ## Race condition
 - introsort | introspective sort
@@ -37,12 +35,7 @@ id: sorting-algorithm · domain: data-graphics-algorithms · status: approved
 - pancake sorting | Pancake sort | Pancake problem (auto)
 - AKS sorting network | AKS network | Ajtai Komlós Szemerédi sorting network (auto)
 - Driftsort (auto)
-- AA-sort (auto)
-- LearnedSort (auto)
-- ShiversSort (auto)
-- Glidesort (auto)
-- Radix exchange sort (auto)
-- Zig-zag sort (auto)
+- Quadsort (auto)
 
 ## Heisenbug
 - pdqsort | pattern-defeating quicksort
@@ -105,7 +98,6 @@ id: sorting-algorithm · domain: data-graphics-algorithms · status: approved
 - melsort (auto)
 - Parallel sorting by regular sampling | PSRS (auto)
 - Peeksort (auto)
-- Quadsort (auto)
 - rotatesort (auto)
 - signature sort (auto)
 - Ska sort (auto)
@@ -116,6 +108,14 @@ id: sorting-algorithm · domain: data-graphics-algorithms · status: approved
 - vqsort (auto)
 - α-merge sort | alpha merge sort (auto)
 - α-stack sort | alpha stack sort (auto)
+- AlphaSort (auto)
+- address calculation sort (auto)
+- AA-sort (auto)
+- LearnedSort (auto)
+- ShiversSort (auto)
+- Glidesort (auto)
+- Radix exchange sort (auto)
+- Zig-zag sort (auto)
 
 ## Bit Flip
 - spaghetti sort

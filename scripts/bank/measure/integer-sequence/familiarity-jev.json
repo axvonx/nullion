@@ -1030,5 +1030,913 @@
  "Wedderburn–Etherington numbers": {
   "score": 0.29,
   "confidence": 0.86
+ },
+ "Riordan numbers": {
+  "score": 0.32,
+  "confidence": 0.85
+ },
+ "Seventh powers": {
+  "score": 0.91,
+  "confidence": 0.7
+ },
+ "Sixth powers": {
+  "score": 1.0,
+  "confidence": 0.68
+ },
+ "Wagstaff primes": {
+  "score": 0.23,
+  "confidence": 0.9
+ },
+ "Rough numbers": {
+  "score": 0.67,
+  "confidence": 0.68
+ },
+ "Number of divisors": {
+  "score": 1.85,
+  "confidence": 0.52
+ },
+ "Euler totient function": {
+  "score": 1.58,
+  "confidence": 0.66
+ },
+ "Nonsquares": {
+  "score": 0.85,
+  "confidence": 0.72
+ },
+ "Mersenne exponents": {
+  "score": 0.85,
+  "confidence": 0.72
+ },
+ "Tetranacci numbers": {
+  "score": 0.88,
+  "confidence": 0.78
+ },
+ "Binary partition numbers of 2n": {
+  "score": 0.32,
+  "confidence": 0.85
+ },
+ "Labeled rooted trees (n^(n-1))": {
+  "score": 1.0,
+  "confidence": 0.74
+ },
+ "Tangent numbers": {
+  "score": 0.5,
+  "confidence": 0.76
+ },
+ "lower Wythoff sequence": {
+  "score": 0.64,
+  "confidence": 0.7
+ },
+ "Planar partitions": {
+  "score": 0.41,
+  "confidence": 0.81
+ },
+ "Odd part of n": {
+  "score": 0.59,
+  "confidence": 0.7
+ },
+ "Powers of 4": {
+  "score": 2.06,
+  "confidence": 0.42
+ },
+ "Numerators of Bernoulli numbers B_2n": {
+  "score": 0.45,
+  "confidence": 0.78
+ },
+ "Arrangements": {
+  "score": 1.07,
+  "confidence": 0.71
+ },
+ "Radical of n": {
+  "score": 0.6,
+  "confidence": 0.72
+ },
+ "Bernoulli number numerators": {
+  "score": 0.52,
+  "confidence": 0.75
+ },
+ "Ulam sequence": {
+  "score": 1.14,
+  "confidence": 0.75
+ },
+ "Divisor sigma function sequence": {
+  "score": 0.9,
+  "confidence": 0.72
+ },
+ "Number of groups of order n": {
+  "score": 0.76,
+  "confidence": 0.72
+ },
+ "Bracelets with n beads of 2 colors": {
+  "score": 0.49,
+  "confidence": 0.76
+ },
+ "Necklaces with n beads of 2 colors": {
+  "score": 0.72,
+  "confidence": 0.66
+ },
+ "Number of graphs on n nodes": {
+  "score": 0.86,
+  "confidence": 0.74
+ },
+ "Chen prime": {
+  "score": 0.38,
+  "confidence": 0.82
+ },
+ "Pythagorean primes": {
+  "score": 0.61,
+  "confidence": 0.72
+ },
+ "Super-primes": {
+  "score": 1.02,
+  "confidence": 0.74
+ },
+ "Toothpick sequence": {
+  "score": 0.63,
+  "confidence": 0.71
+ },
+ "integer square root sequence": {
+  "score": 1.48,
+  "confidence": 0.62
+ },
+ "Catalan's triangle": {
+  "score": 0.92,
+  "confidence": 0.74
+ },
+ "Centered polyhedral number": {
+  "score": 0.65,
+  "confidence": 0.68
+ },
+ "Divisor summatory function": {
+  "score": 0.71,
+  "confidence": 0.72
+ },
+ "Pillai sequence": {
+  "score": 0.24,
+  "confidence": 0.89
+ },
+ "Sidon sequence": {
+  "score": 0.67,
+  "confidence": 0.72
+ },
+ "Attractive numbers": {
+  "score": 0.55,
+  "confidence": 0.74
+ },
+ "Balanced primes": {
+  "score": 0.76,
+  "confidence": 0.73
+ },
+ "Bell triangle": {
+  "score": 0.66,
+  "confidence": 0.68
+ },
+ "Bit-reversal permutation": {
+  "score": 1.45,
+  "confidence": 0.58
+ },
+ "Carmichael function": {
+  "score": 0.53,
+  "confidence": 0.75
+ },
+ "Ciura gap sequence": {
+  "score": 0.53,
+  "confidence": 0.74
+ },
+ "Connell sequence": {
+  "score": 0.46,
+  "confidence": 0.74
+ },
+ "Dedekind psi function": {
+  "score": 0.29,
+  "confidence": 0.86
+ },
+ "EKG sequence": {
+  "score": 0.91,
+  "confidence": 0.68
+ },
+ "Entringer numbers": {
+  "score": 0.3,
+  "confidence": 0.86
+ },
+ "Esthetic numbers": {
+  "score": 0.75,
+  "confidence": 0.7
+ },
+ "Euler–Jacobi pseudoprimes": {
+  "score": 0.4,
+  "confidence": 0.82
+ },
+ "Floyd's triangle": {
+  "score": 1.22,
+  "confidence": 0.72
+ },
+ "natural numbers": {
+  "score": 3.79,
+  "confidence": 0.0
+ },
+ "Pascal's triangle": {
+  "score": 3.53,
+  "confidence": 0.15
+ },
+ "1's-counting sequence": {
+  "score": 2.22,
+  "confidence": 0.55
+ },
+ "Powers of 3": {
+  "score": 2.11,
+  "confidence": 0.57
+ },
+ "Central binomial coefficients": {
+  "score": 1.21,
+  "confidence": 0.72
+ },
+ "Sophie Germain primes": {
+  "score": 1.11,
+  "confidence": 0.74
+ },
+ "Safe primes": {
+  "score": 0.68,
+  "confidence": 0.68
+ },
+ "Powers of three": {
+  "score": 2.89,
+  "confidence": 0.4
+ },
+ "Divisor function": {
+  "score": 1.28,
+  "confidence": 0.68
+ },
+ "Double factorials of even numbers": {
+  "score": 0.48,
+  "confidence": 0.76
+ },
+ "Aliquot sums": {
+  "score": 1.36,
+  "confidence": 0.7
+ },
+ "Double factorials of odd numbers": {
+  "score": 0.51,
+  "confidence": 0.76
+ },
+ "Primorial numbers": {
+  "score": 0.91,
+  "confidence": 0.76
+ },
+ "Number of unlabeled rooted trees": {
+  "score": 0.95,
+  "confidence": 0.71
+ },
+ "Central binomial coefficient": {
+  "score": 1.22,
+  "confidence": 0.7
+ },
+ "Cousin prime": {
+  "score": 0.56,
+  "confidence": 0.74
+ },
+ "Mertens function": {
+  "score": 0.41,
+  "confidence": 0.8
+ },
+ "Sexy primes": {
+  "score": 0.73,
+  "confidence": 0.74
+ },
+ "Taxicab numbers": {
+  "score": 0.69,
+  "confidence": 0.72
+ },
+ "Divisor function σ": {
+  "score": 1.12,
+  "confidence": 0.74
+ },
+ "Busy beaver function": {
+  "score": 1.35,
+  "confidence": 0.7
+ },
+ "Cullen primes": {
+  "score": 0.25,
+  "confidence": 0.88
+ },
+ "Diagonal Ramsey numbers": {
+  "score": 0.4,
+  "confidence": 0.81
+ },
+ "Fibonacci pseudoprimes": {
+  "score": 0.48,
+  "confidence": 0.78
+ },
+ "Hofstadter-Conway $10,000 sequence": {
+  "score": 0.91,
+  "confidence": 0.7
+ },
+ "Prime omega sequence": {
+  "score": 0.76,
+  "confidence": 0.73
+ },
+ "Prime-counting function": {
+  "score": 1.43,
+  "confidence": 0.7
+ },
+ "Trinomial triangle": {
+  "score": 0.73,
+  "confidence": 0.72
+ },
+ "Lesser twin primes": {
+  "score": 0.45,
+  "confidence": 0.78
+ },
+ "Cousin primes": {
+  "score": 0.88,
+  "confidence": 0.75
+ },
+ "Good prime": {
+  "score": 0.59,
+  "confidence": 0.72
+ },
+ "Happy primes": {
+  "score": 1.52,
+  "confidence": 0.68
+ },
+ "prime gaps": {
+  "score": 1.45,
+  "confidence": 0.69
+ },
+ "Möbius function sequence": {
+  "score": 1.12,
+  "confidence": 0.75
+ },
+ "Number of divisors sequence": {
+  "score": 1.68,
+  "confidence": 0.6
+ },
+ "Van Eck's sequence": {
+  "score": 1.04,
+  "confidence": 0.72
+ },
+ "Hofstadter G-sequence": {
+  "score": 0.99,
+  "confidence": 0.74
+ },
+ "Aliquot sequence": {
+  "score": 1.03,
+  "confidence": 0.72
+ },
+ "Stern's diatomic sequence": {
+  "score": 0.48,
+  "confidence": 0.76
+ },
+ "Ruler function": {
+  "score": 1.42,
+  "confidence": 0.6
+ },
+ "Josephus numbers": {
+  "score": 1.37,
+  "confidence": 0.66
+ },
+ "Divisor sum sigma sequence": {
+  "score": 1.37,
+  "confidence": 0.7
+ },
+ "Eighth powers": {
+  "score": 0.8,
+  "confidence": 0.61
+ },
+ "Fifth powers": {
+  "score": 1.76,
+  "confidence": 0.55
+ },
+ "Fourth powers": {
+  "score": 1.46,
+  "confidence": 0.66
+ },
+ "Hilbert numbers": {
+  "score": 0.65,
+  "confidence": 0.68
+ },
+ "Landau's function": {
+  "score": 0.32,
+  "confidence": 0.85
+ },
+ "Mersenne prime exponents": {
+  "score": 1.24,
+  "confidence": 0.68
+ },
+ "Narayana's cows": {
+  "score": 0.41,
+  "confidence": 0.8
+ },
+ "Ramanujan primes": {
+  "score": 0.59,
+  "confidence": 0.72
+ },
+ "Gapful numbers": {
+  "score": 0.42,
+  "confidence": 0.8
+ },
+ "Hibbard gap sequence": {
+  "score": 0.81,
+  "confidence": 0.6
+ },
+ "Jordan's totient function": {
+  "score": 0.39,
+  "confidence": 0.82
+ },
+ "Knuth gap sequence": {
+  "score": 0.71,
+  "confidence": 0.64
+ },
+ "Latin square counts": {
+  "score": 0.79,
+  "confidence": 0.74
+ },
+ "Luby sequence": {
+  "score": 0.62,
+  "confidence": 0.7
+ },
+ "Ludic numbers": {
+  "score": 0.57,
+  "confidence": 0.72
+ },
+ "N-queens solution counts": {
+  "score": 1.34,
+  "confidence": 0.7
+ },
+ "Pisano periods": {
+  "score": 0.7,
+  "confidence": 0.74
+ },
+ "Polyomino numbers": {
+  "score": 0.65,
+  "confidence": 0.7
+ },
+ "Pratt gap sequence": {
+  "score": 0.51,
+  "confidence": 0.76
+ },
+ "Sedgewick gap sequence": {
+  "score": 0.78,
+  "confidence": 0.73
+ },
+ "Woodall primes": {
+  "score": 0.23,
+  "confidence": 0.9
+ },
+ "Arithmetic derivative": {
+  "score": 0.4,
+  "confidence": 0.82
+ },
+ "Chen primes": {
+  "score": 0.36,
+  "confidence": 0.84
+ },
+ "Cluster prime": {
+  "score": 0.34,
+  "confidence": 0.85
+ },
+ "Cunningham chain": {
+  "score": 0.57,
+  "confidence": 0.73
+ },
+ "Dudley triangle": {
+  "score": 0.27,
+  "confidence": 0.89
+ },
+ "Goodstein sequence": {
+  "score": 0.62,
+  "confidence": 0.7
+ },
+ "Hermite number": {
+  "score": 0.5,
+  "confidence": 0.76
+ },
+ "Hosoya's triangle": {
+  "score": 0.3,
+  "confidence": 0.86
+ },
+ "Lucas primes": {
+  "score": 0.93,
+  "confidence": 0.75
+ },
+ "Minimal prime": {
+  "score": 0.72,
+  "confidence": 0.66
+ },
+ "Multiplicative partition": {
+  "score": 0.44,
+  "confidence": 0.79
+ },
+ "Pi prime": {
+  "score": 1.21,
+  "confidence": 0.52
+ },
+ "Sprague-Grundy nim-sequence": {
+  "score": 0.68,
+  "confidence": 0.73
+ },
+ "Hofstadter Figure-Figure sequences": {
+  "score": 0.9,
+  "confidence": 0.74
+ },
+ "Ban number": {
+  "score": 0.81,
+  "confidence": 0.58
+ },
+ "Carol numbers": {
+  "score": 0.37,
+  "confidence": 0.82
+ },
+ "Multiplicative digital root": {
+  "score": 0.63,
+  "confidence": 0.7
+ },
+ "Primitive semiperfect numbers": {
+  "score": 0.24,
+  "confidence": 0.9
+ },
+ "Sorting numbers": {
+  "score": 1.03,
+  "confidence": 0.48
+ },
+ "Wilson primes": {
+  "score": 0.36,
+  "confidence": 0.83
+ },
+ "Wolstenholme primes": {
+  "score": 0.12,
+  "confidence": 0.94
+ },
+ "Narayana's cows sequence": {
+  "score": 0.55,
+  "confidence": 0.73
+ },
+ "LFSR output sequence": {
+  "score": 1.8,
+  "confidence": 0.54
+ },
+ "Mersenne Twister output": {
+  "score": 1.32,
+  "confidence": 0.62
+ },
+ "Zero sequence": {
+  "score": 1.17,
+  "confidence": 0.42
+ },
+ "Number of partitions into distinct parts": {
+  "score": 0.97,
+  "confidence": 0.74
+ },
+ "free polyominoes": {
+  "score": 0.71,
+  "confidence": 0.74
+ },
+ "Franel numbers": {
+  "score": 0.63,
+  "confidence": 0.7
+ },
+ "Sets of lists": {
+  "score": 0.35,
+  "confidence": 0.84
+ },
+ "Schröder's fourth problem": {
+  "score": 0.23,
+  "confidence": 0.9
+ },
+ "Sum of odd divisors": {
+  "score": 0.59,
+  "confidence": 0.72
+ },
+ "Ramanujan tau function": {
+  "score": 0.37,
+  "confidence": 0.82
+ },
+ "Irreducible chord diagrams": {
+  "score": 0.15,
+  "confidence": 0.94
+ },
+ "Self-conjugate partitions": {
+  "score": 0.31,
+  "confidence": 0.86
+ },
+ "Partitions of n into parts of 2 kinds": {
+  "score": 0.33,
+  "confidence": 0.84
+ },
+ "The zero sequence": {
+  "score": 1.68,
+  "confidence": 0.46
+ },
+ "All-ones sequence": {
+  "score": 1.68,
+  "confidence": 0.53
+ },
+ "Pierpont numbers": {
+  "score": 0.45,
+  "confidence": 0.78
+ },
+ "Pillai prime": {
+  "score": 0.21,
+  "confidence": 0.92
+ },
+ "Pillai's arithmetical function": {
+  "score": 0.19,
+  "confidence": 0.92
+ },
+ "Prime quadruplet": {
+  "score": 0.67,
+  "confidence": 0.66
+ },
+ "Prime triplet": {
+  "score": 1.11,
+  "confidence": 0.72
+ },
+ "Strong primes": {
+  "score": 0.97,
+  "confidence": 0.73
+ },
+ "Strong Lucas pseudoprimes": {
+  "score": 0.32,
+  "confidence": 0.85
+ },
+ "Supersingular primes": {
+  "score": 0.27,
+  "confidence": 0.88
+ },
+ "Totient summatory function": {
+  "score": 0.57,
+  "confidence": 0.72
+ },
+ "Triangle of partition numbers": {
+  "score": 0.63,
+  "confidence": 0.72
+ },
+ "Isolated primes": {
+  "score": 0.53,
+  "confidence": 0.75
+ },
+ "Williams primes": {
+  "score": 0.28,
+  "confidence": 0.88
+ },
+ "Wolstenholme quotient": {
+  "score": 0.13,
+  "confidence": 0.94
+ },
+ "cototient": {
+  "score": 0.55,
+  "confidence": 0.74
+ },
+ "cyclic numbers": {
+  "score": 0.84,
+  "confidence": 0.75
+ },
+ "Repunit primes": {
+  "score": 0.59,
+  "confidence": 0.72
+ },
+ "Integer complexity": {
+  "score": 0.64,
+  "confidence": 0.7
+ },
+ "Ménage numbers": {
+  "score": 0.59,
+  "confidence": 0.72
+ },
+ "Erdős–Nicolas numbers": {
+  "score": 0.11,
+  "confidence": 0.94
+ },
+ "Sparsely totient numbers": {
+  "score": 0.21,
+  "confidence": 0.91
+ },
+ "Wieferich primes": {
+  "score": 0.19,
+  "confidence": 0.91
+ },
+ "Proth primes": {
+  "score": 0.4,
+  "confidence": 0.82
+ },
+ "Liouville lambda sequence": {
+  "score": 0.41,
+  "confidence": 0.8
+ },
+ "Mertens function sequence": {
+  "score": 0.31,
+  "confidence": 0.86
+ },
+ "Ramanujan tau function sequence": {
+  "score": 0.27,
+  "confidence": 0.88
+ },
+ "Number of trees with n unlabeled nodes": {
+  "score": 0.84,
+  "confidence": 0.73
+ },
+ "Pseudoprimes to base 3": {
+  "score": 0.53,
+  "confidence": 0.74
+ },
+ "Meander numbers": {
+  "score": 0.57,
+  "confidence": 0.72
+ },
+ "Cabtaxi number": {
+  "score": 0.2,
+  "confidence": 0.92
+ },
+ "Erdős–Nicolas number": {
+  "score": 0.11,
+  "confidence": 0.96
+ },
+ "Full reptend prime": {
+  "score": 0.56,
+  "confidence": 0.73
+ },
+ "Fuss–Catalan number": {
+  "score": 0.61,
+  "confidence": 0.72
+ },
+ "Granville number": {
+  "score": 0.2,
+  "confidence": 0.92
+ },
+ "Harmonic prime": {
+  "score": 0.4,
+  "confidence": 0.82
+ },
+ "Newman–Shanks–Williams prime": {
+  "score": 0.2,
+  "confidence": 0.9
+ },
+ "Pierpont prime": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "Stern primes": {
+  "score": 0.22,
+  "confidence": 0.9
+ },
+ "Williams number": {
+  "score": 0.42,
+  "confidence": 0.82
+ },
+ "Šindel sequence": {
+  "score": 0.39,
+  "confidence": 0.8
+ },
+ "Langford pairing": {
+  "score": 0.83,
+  "confidence": 0.76
+ },
+ "Catalan pseudoprimes": {
+  "score": 0.27,
+  "confidence": 0.88
+ },
+ "Comma sequence": {
+  "score": 0.88,
+  "confidence": 0.56
+ },
+ "Doudna sequence": {
+  "score": 0.31,
+  "confidence": 0.86
+ },
+ "Elliptic pseudoprimes": {
+  "score": 0.23,
+  "confidence": 0.9
+ },
+ "Frobenius pseudoprimes": {
+  "score": 0.23,
+  "confidence": 0.9
+ },
+ "Humble numbers": {
+  "score": 1.42,
+  "confidence": 0.68
+ },
+ "Inventory sequence": {
+  "score": 0.59,
+  "confidence": 0.72
+ },
+ "Levine's sequence": {
+  "score": 0.4,
+  "confidence": 0.81
+ },
+ "Lozanić's triangle": {
+  "score": 0.21,
+  "confidence": 0.91
+ },
+ "Magnanimous numbers": {
+  "score": 0.35,
+  "confidence": 0.82
+ },
+ "Perrin pseudoprimes": {
+  "score": 0.39,
+  "confidence": 0.82
+ },
+ "Self-avoiding walk counts": {
+  "score": 0.68,
+  "confidence": 0.72
+ },
+ "Somer–Lucas pseudoprimes": {
+  "score": 0.21,
+  "confidence": 0.91
+ },
+ "Tokuda gap sequence": {
+  "score": 0.83,
+  "confidence": 0.6
+ },
+ "Yellowstone permutation": {
+  "score": 0.73,
+  "confidence": 0.66
+ },
+ "Zumkeller numbers": {
+  "score": 0.25,
+  "confidence": 0.89
+ },
+ "Poulet numbers": {
+  "score": 0.36,
+  "confidence": 0.82
+ },
+ "Primes congruent to 3 mod 4": {
+  "score": 0.87,
+  "confidence": 0.74
+ },
+ "Cuban primes": {
+  "score": 0.44,
+  "confidence": 0.78
+ },
+ "Quartan primes": {
+  "score": 0.38,
+  "confidence": 0.82
+ },
+ "Quintan primes": {
+  "score": 0.2,
+  "confidence": 0.92
+ },
+ "Bernoulli's triangle": {
+  "score": 0.49,
+  "confidence": 0.76
+ },
+ "Bi-twin chain": {
+  "score": 0.28,
+  "confidence": 0.88
+ },
+ "Extra strong Lucas pseudoprimes": {
+  "score": 0.25,
+  "confidence": 0.88
+ },
+ "Fibonomial coefficients": {
+  "score": 0.39,
+  "confidence": 0.82
+ },
+ "Full reptend primes": {
+  "score": 0.62,
+  "confidence": 0.7
+ },
+ "Higgs prime": {
+  "score": 0.3,
+  "confidence": 0.86
+ },
+ "Newman–Shanks–Williams numbers": {
+  "score": 0.16,
+  "confidence": 0.92
+ },
+ "Regular primes": {
+  "score": 0.34,
+  "confidence": 0.86
+ },
+ "Solinas primes": {
+  "score": 0.45,
+  "confidence": 0.79
+ },
+ "Strong Frobenius pseudoprimes": {
+  "score": 0.19,
+  "confidence": 0.9
+ },
+ "Unique primes": {
+  "score": 1.08,
+  "confidence": 0.45
+ },
+ "Wilson quotient": {
+  "score": 0.28,
+  "confidence": 0.87
+ },
+ "Wolstenholme number": {
+  "score": 0.17,
+  "confidence": 0.92
+ },
+ "Wythoff array": {
+  "score": 0.47,
+  "confidence": 0.76
+ },
+ "Zimmert set": {
+  "score": 0.29,
+  "confidence": 0.88
+ },
+ "class 1- primes": {
+  "score": 1.37,
+  "confidence": 0.34
  }
 }

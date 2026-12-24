@@ -39,8 +39,6 @@ id: instant-messenger · domain: everyday-computing · status: approved
 - Zulip (auto)
 - Cisco Jabber (auto)
 - Zalo (auto)
-- Campfire (auto)
-- Fire (auto)
 - Steam Chat (auto)
 
 ## Memory leak
@@ -74,6 +72,7 @@ id: instant-messenger · domain: everyday-computing · status: approved
 - Google Messages | Android Messages | Messages by Google (auto)
 - Marco Polo (auto)
 - talk | Unix talk | ntalk (auto)
+- Proteus (auto)
 
 ## Race condition
 - Gajim (auto)
@@ -165,17 +164,7 @@ id: instant-messenger · domain: everyday-computing · status: approved
 - Rubika (auto)
 - Skype protocol (auto)
 - Symphony (auto)
-- BITNET Relay (auto)
-- BeeBEEP (auto)
-- Flowdock (auto)
-- IP Messenger | IPMSG (auto)
-- LAN Messenger (auto)
-- Mail.Ru Agent (auto)
-- NateOn (auto)
-- WinPopup (auto)
 - net send (auto)
-- Bloomberg Messaging | Instant Bloomberg (auto)
-- The Palace (auto)
 
 ## Heisenbug
 - Olvid (auto)
@@ -291,12 +280,23 @@ id: instant-messenger · domain: everyday-computing · status: approved
 - Liaotianbao (auto)
 - Migme (auto)
 - MySMS (auto)
-- Proteus (auto)
 - TERM-talk (auto)
 - write (auto)
 - ytalk (auto)
 - CB Simulator (auto)
 - Teamnote (auto)
+- Campfire (auto)
+- Fire (auto)
+- BITNET Relay (auto)
+- BeeBEEP (auto)
+- Flowdock (auto)
+- IP Messenger | IPMSG (auto)
+- LAN Messenger (auto)
+- Mail.Ru Agent (auto)
+- NateOn (auto)
+- WinPopup (auto)
+- Bloomberg Messaging | Instant Bloomberg (auto)
+- The Palace (auto)
 
 ## Bit Flip
 - BitlBee

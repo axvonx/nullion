@@ -1,9 +1,10 @@
 # Recency: aapi-computing-pioneer (Name an Asian American or Pacific Islander computing pioneer)
 
-118 answers (the owner's picks left out), compared with themselves two years ago. Nothing here edits the bank: `score.py --recency --apply` does, for the lines in section 1.
+169 answers (the owner's picks left out), compared with themselves two years ago. Nothing here edits the bank: `score.py --recency --apply` does, for the lines in section 1.
 
-## 1. Lifted one tier by a confirmed rise (0; 0 would move in the bank)
+## 1. Lifted one tier by a confirmed rise (1; 0 would move in the bank)
 
+- **Lip-Bu Tan**: scored Heisenbug -> Race condition; already there in the bank: no move — hn "lip-bu tan": 4 in the two years to 2024-12, 86 since (23 of them in the last 12 months), by 4 people before and 65 since in 61 threads
 
 ## 2. Risen, but already in the head: no lift (2)
 

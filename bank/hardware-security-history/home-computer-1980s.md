@@ -55,8 +55,6 @@ id: home-computer-1980s · domain: hardware-security-history · status: approved
 - Panasonic JR-100 | National JR-100 (auto)
 - Panasonic JR-200 | National JR-200 (auto)
 - Timex Sinclair TS2068 (auto)
-- Panasonic FS-A1 (auto)
-- Sony HitBit (auto)
 
 ## Race condition
 - Timex Sinclair 1000 | TS1000 | Timex Sinclair 1500 | Sinclair 1000 (auto)
@@ -171,10 +169,6 @@ id: home-computer-1980s · domain: hardware-security-history · status: approved
 - Amstrad CPC 6128 (auto)
 - Amstrad CPC 664 (auto)
 - Franklin Ace 1000 (auto)
-- Hitachi Basic Master Level 3 | MB-6880 (auto)
-- Olivetti Prodest PC1 | Prodest PC1 (auto)
-- Tandy Model 100 | TRS-80 Model 100 | Model 100 (auto)
-- Toshiba HX-10 (auto)
 
 ## Heisenbug
 - Sharp MZ-700 | mz700 (auto)
@@ -334,6 +328,12 @@ id: home-computer-1980s · domain: hardware-security-history · status: approved
 - Mikrosha (auto)
 - Oric Telestrat | Telestrat (auto)
 - Primo (auto)
+- Panasonic FS-A1 (auto)
+- Sony HitBit (auto)
+- Hitachi Basic Master Level 3 | MB-6880 (auto)
+- Olivetti Prodest PC1 | Prodest PC1 (auto)
+- Tandy Model 100 | TRS-80 Model 100 | Model 100 (auto)
+- Toshiba HX-10 (auto)
 
 ## Bit Flip
 - Elwro 800 Junior | elwro800

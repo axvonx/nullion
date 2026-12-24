@@ -44,6 +44,8 @@ id: microprocessor · domain: hardware-security-history · status: approved
 - Apple M2 | Apple M2 Pro | Apple M2 Max | Apple M2 Ultra (auto)
 - Apple M4 | M4 Series (auto)
 - AMD Renoir | Renoir (auto)
+- Snapdragon X Elite (auto)
+- Apple A14 Bionic | Apple A14 (auto)
 
 ## Memory leak
 - Xtensa | Tensilica Xtensa (auto)
@@ -141,9 +143,6 @@ id: microprocessor · domain: hardware-security-history · status: approved
 - Toshiba R3900 | R3900 (auto)
 - Alpha EV68CB (auto)
 - Cyrix 486DLC (auto)
-- Exynos 2100 | Samsung Exynos 2100 (auto)
-- Google Tensor G3 | Tensor G3 (auto)
-- Snapdragon X Elite (auto)
 
 ## Race condition
 - 65816 | 65C816 | WDC 65816 | W65816 | Western Design Center 65816 (auto)
@@ -473,22 +472,6 @@ id: microprocessor · domain: hardware-security-history · status: approved
 - Zilog Z8003 | Z8003 (auto)
 - Zilog Z8004 | Z8004 (auto)
 - MOS Technology 6503 (auto)
-- Apple A14 Bionic | Apple A14 (auto)
-- Baikal-M (auto)
-- Elbrus-16S (auto)
-- Fujitsu Monaka (auto)
-- Hygon Dhyana | Dhyana (auto)
-- LEON3 | Gaisler LEON3 (auto)
-- MediaTek Dimensity 9000 | Dimensity 9000 (auto)
-- PA-8800 | HP PA-8800 (auto)
-- PWRficient | PA Semi PWRficient (auto)
-- Palomino | AMD Palomino (auto)
-- SPARC M8 (auto)
-- SPARC64 XII (auto)
-- Thoroughbred | AMD Thoroughbred (auto)
-- Willamette | Intel Willamette (auto)
-- XuanTie C910 | T-Head C910 (auto)
-- Zhaoxin KX-6000 (auto)
 
 ## Heisenbug
 - Fairchild F8 | MK3870 | Fairchild 3850 | General Instrument 8000 (auto)
@@ -885,6 +868,23 @@ id: microprocessor · domain: hardware-security-history · status: approved
 - K1801VM1 | 1801VM1 (auto)
 - TMX 1795 (auto)
 - U808 (auto)
+- Exynos 2100 | Samsung Exynos 2100 (auto)
+- Google Tensor G3 | Tensor G3 (auto)
+- Baikal-M (auto)
+- Elbrus-16S (auto)
+- Fujitsu Monaka (auto)
+- Hygon Dhyana | Dhyana (auto)
+- LEON3 | Gaisler LEON3 (auto)
+- MediaTek Dimensity 9000 | Dimensity 9000 (auto)
+- PA-8800 | HP PA-8800 (auto)
+- PWRficient | PA Semi PWRficient (auto)
+- Palomino | AMD Palomino (auto)
+- SPARC M8 (auto)
+- SPARC64 XII (auto)
+- Thoroughbred | AMD Thoroughbred (auto)
+- Willamette | Intel Willamette (auto)
+- XuanTie C910 | T-Head C910 (auto)
+- Zhaoxin KX-6000 (auto)
 
 ## Bit Flip
 - LR35902

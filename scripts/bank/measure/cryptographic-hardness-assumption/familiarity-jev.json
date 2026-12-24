@@ -250,5 +250,349 @@
  "sub-group hiding": {
   "score": 0.76,
   "confidence": 0.76
+ },
+ "Decisional Diffie–Hellman problem": {
+  "score": 2.09,
+  "confidence": 0.68
+ },
+ "Decisional linear assumption": {
+  "score": 0.49,
+  "confidence": 0.76
+ },
+ "NTRU": {
+  "score": 1.02,
+  "confidence": 0.76
+ },
+ "Approximate GCD problem": {
+  "score": 0.81,
+  "confidence": 0.77
+ },
+ "Learning With Rounding": {
+  "score": 0.44,
+  "confidence": 0.79
+ },
+ "Class Group Discrete Logarithm": {
+  "score": 0.47,
+  "confidence": 0.78
+ },
+ "Conjugacy Search Problem": {
+  "score": 0.51,
+  "confidence": 0.76
+ },
+ "Goldreich's One-Way Function": {
+  "score": 0.47,
+  "confidence": 0.78
+ },
+ "Linear Code Equivalence": {
+  "score": 0.31,
+  "confidence": 0.86
+ },
+ "Ring Learning With Rounding": {
+  "score": 0.47,
+  "confidence": 0.78
+ },
+ "Braid Diffie-Hellman Problem": {
+  "score": 0.28,
+  "confidence": 0.87
+ },
+ "Graded decisional Diffie-Hellman": {
+  "score": 0.33,
+  "confidence": 0.84
+ },
+ "Representation problem": {
+  "score": 0.52,
+  "confidence": 0.76
+ },
+ "Root problem": {
+  "score": 1.41,
+  "confidence": 0.46
+ },
+ "Static Diffie-Hellman problem": {
+  "score": 1.08,
+  "confidence": 0.72
+ },
+ "Planted clique": {
+  "score": 0.98,
+  "confidence": 0.78
+ },
+ "XDH": {
+  "score": 0.5,
+  "confidence": 0.76
+ },
+ "Hidden subset sum problem": {
+  "score": 0.44,
+  "confidence": 0.8
+ },
+ "Inhomogeneous SIS": {
+  "score": 0.32,
+  "confidence": 0.84
+ },
+ "MinRank problem": {
+  "score": 0.33,
+  "confidence": 0.85
+ },
+ "One-more discrete logarithm": {
+  "score": 0.55,
+  "confidence": 0.73
+ },
+ "Square Diffie-Hellman": {
+  "score": 0.59,
+  "confidence": 0.7
+ },
+ "Algebraic One-More Discrete Logarithm": {
+  "score": 0.35,
+  "confidence": 0.84
+ },
+ "Bilinear Diffie-Hellman Exponent": {
+  "score": 0.35,
+  "confidence": 0.82
+ },
+ "Evasive LWE": {
+  "score": 0.24,
+  "confidence": 0.9
+ },
+ "Lattice isomorphism problem": {
+  "score": 0.71,
+  "confidence": 0.74
+ },
+ "Low order assumption": {
+  "score": 0.29,
+  "confidence": 0.87
+ },
+ "parallelization problem": {
+  "score": 0.44,
+  "confidence": 0.8
+ },
+ "q-Power Knowledge of Exponent": {
+  "score": 0.35,
+  "confidence": 0.83
+ },
+ "Sparse LPN": {
+  "score": 0.45,
+  "confidence": 0.78
+ },
+ "Supersingular isogeny path problem": {
+  "score": 0.53,
+  "confidence": 0.74
+ },
+ "Uber assumption": {
+  "score": 0.56,
+  "confidence": 0.73
+ },
+ "Learning subspace with noise": {
+  "score": 0.57,
+  "confidence": 0.72
+ },
+ "Power knowledge of exponent": {
+  "score": 1.85,
+  "confidence": 0.36
+ },
+ "Twin Diffie-Hellman": {
+  "score": 0.73,
+  "confidence": 0.73
+ },
+ "p-subgroup assumption": {
+  "score": 0.33,
+  "confidence": 0.84
+ },
+ "co-DDH": {
+  "score": 0.6,
+  "confidence": 0.71
+ },
+ "Goppa code distinguishing problem": {
+  "score": 0.36,
+  "confidence": 0.83
+ },
+ "Middle-product learning with errors": {
+  "score": 0.24,
+  "confidence": 0.89
+ },
+ "Pairing inversion problem": {
+  "score": 0.4,
+  "confidence": 0.81
+ },
+ "Regular syndrome decoding": {
+  "score": 0.39,
+  "confidence": 0.82
+ },
+ "q-Bilinear Diffie-Hellman Exponent": {
+  "score": 0.26,
+  "confidence": 0.88
+ },
+ "Alternating Trilinear Form Equivalence": {
+  "score": 0.12,
+  "confidence": 0.94
+ },
+ "Augmented Bilinear Diffie-Hellman Exponent": {
+  "score": 0.15,
+  "confidence": 0.94
+ },
+ "Decomposition Search Problem": {
+  "score": 0.38,
+  "confidence": 0.83
+ },
+ "Group Factorization Search Problem": {
+  "score": 0.5,
+  "confidence": 0.77
+ },
+ "Hard Subgroup Membership Problem": {
+  "score": 0.88,
+  "confidence": 0.73
+ },
+ "KEA3": {
+  "score": 0.23,
+  "confidence": 0.89
+ },
+ "Kernel Matrix Diffie-Hellman": {
+  "score": 0.17,
+  "confidence": 0.92
+ },
+ "Legendre PRF Assumption": {
+  "score": 0.26,
+  "confidence": 0.88
+ },
+ "Matrix Code Equivalence": {
+  "score": 0.24,
+  "confidence": 0.89
+ },
+ "Multi-Target Group Action Inverse Problem": {
+  "score": 0.12,
+  "confidence": 0.95
+ },
+ "One Endomorphism Problem": {
+  "score": 0.26,
+  "confidence": 0.89
+ },
+ "PRF-ODH": {
+  "score": 0.2,
+  "confidence": 0.9
+ },
+ "Restricted syndrome decoding": {
+  "score": 0.3,
+  "confidence": 0.86
+ },
+ "Semidirect discrete logarithm problem": {
+  "score": 0.4,
+  "confidence": 0.8
+ },
+ "Simultaneous conjugacy search problem": {
+  "score": 0.29,
+  "confidence": 0.86
+ },
+ "Whipped MQ": {
+  "score": 0.18,
+  "confidence": 0.94
+ },
+ "Adaptive root assumption": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "dependent RSA": {
+  "score": 0.9,
+  "confidence": 0.54
+ },
+ "Group action inverse problem": {
+  "score": 0.61,
+  "confidence": 0.7
+ },
+ "LRSW Assumption": {
+  "score": 0.22,
+  "confidence": 0.9
+ },
+ "Matrix Diffie-Hellman": {
+  "score": 0.57,
+  "confidence": 0.73
+ },
+ "Module-LWR": {
+  "score": 0.39,
+  "confidence": 0.82
+ },
+ "One-More Diffie-Hellman": {
+  "score": 0.5,
+  "confidence": 0.75
+ },
+ "Oracle Diffie-Hellman": {
+  "score": 0.44,
+  "confidence": 0.78
+ },
+ "Permutation code equivalence": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "Sequential squaring assumption": {
+  "score": 0.77,
+  "confidence": 0.73
+ },
+ "Strong Diffie-Hellman": {
+  "score": 1.12,
+  "confidence": 0.74
+ },
+ "Strong root assumption": {
+  "score": 0.49,
+  "confidence": 0.76
+ },
+ "k-SIS": {
+  "score": 0.39,
+  "confidence": 0.81
+ },
+ "Permuted kernel problem": {
+  "score": 0.3,
+  "confidence": 0.86
+ },
+ "Supersingular computational Diffie-Hellman": {
+  "score": 0.62,
+  "confidence": 0.69
+ },
+ "Supersingular decisional Diffie-Hellman": {
+  "score": 0.62,
+  "confidence": 0.7
+ },
+ "Unbalanced Oil and Vinegar problem": {
+  "score": 0.36,
+  "confidence": 0.83
+ },
+ "Code equivalence problem": {
+  "score": 0.44,
+  "confidence": 0.78
+ },
+ "Decisional small polynomial ratio": {
+  "score": 0.3,
+  "confidence": 0.86
+ },
+ "Fractional root assumption": {
+  "score": 0.36,
+  "confidence": 0.82
+ },
+ "Gap bilinear Diffie-Hellman": {
+  "score": 0.53,
+  "confidence": 0.74
+ },
+ "Ideal coset problem": {
+  "score": 0.22,
+  "confidence": 0.9
+ },
+ "Matsumoto-Imai problem": {
+  "score": 0.22,
+  "confidence": 0.9
+ },
+ "One-more-ISIS": {
+  "score": 0.18,
+  "confidence": 0.92
+ },
+ "SelfTargetMSIS": {
+  "score": 0.18,
+  "confidence": 0.92
+ },
+ "Semigroup action problem": {
+  "score": 0.18,
+  "confidence": 0.91
+ },
+ "Sparse subset sum problem": {
+  "score": 0.58,
+  "confidence": 0.72
+ },
+ "Twisted conjugacy problem": {
+  "score": 0.23,
+  "confidence": 0.89
  }
 }

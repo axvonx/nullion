@@ -390,5 +390,333 @@
  "Transition path sampling": {
   "score": 0.44,
   "confidence": 0.79
+ },
+ "Directed loop algorithm": {
+  "score": 0.41,
+  "confidence": 0.8
+ },
+ "Griddy Gibbs": {
+  "score": 0.48,
+  "confidence": 0.76
+ },
+ "Invaded cluster algorithm": {
+  "score": 0.43,
+  "confidence": 0.79
+ },
+ "Kernel adaptive Metropolis-Hastings": {
+  "score": 0.36,
+  "confidence": 0.83
+ },
+ "Latent slice sampling": {
+  "score": 0.62,
+  "confidence": 0.7
+ },
+ "Microcanonical Hamiltonian Monte Carlo": {
+  "score": 0.46,
+  "confidence": 0.78
+ },
+ "Neal's Algorithm 8": {
+  "score": 0.69,
+  "confidence": 0.66
+ },
+ "Particle Gibbs with ancestor sampling": {
+  "score": 0.31,
+  "confidence": 0.84
+ },
+ "Polar slice sampler": {
+  "score": 0.52,
+  "confidence": 0.76
+ },
+ "Randomized HMC": {
+  "score": 0.77,
+  "confidence": 0.63
+ },
+ "Reflective slice sampling": {
+  "score": 0.99,
+  "confidence": 0.74
+ },
+ "Shrinking rank slice sampling": {
+  "score": 0.4,
+  "confidence": 0.81
+ },
+ "Automated Factor Slice Sampler": {
+  "score": 0.46,
+  "confidence": 0.76
+ },
+ "Cabibbo-Marinari algorithm": {
+  "score": 0.29,
+  "confidence": 0.86
+ },
+ "Coordinate sampler": {
+  "score": 1.4,
+  "confidence": 0.68
+ },
+ "Creutz heat bath": {
+  "score": 0.4,
+  "confidence": 0.81
+ },
+ "Energy redistribution path tracing": {
+  "score": 0.2,
+  "confidence": 0.92
+ },
+ "Geometric cluster algorithm": {
+  "score": 0.41,
+  "confidence": 0.8
+ },
+ "Gradient-domain Metropolis light transport": {
+  "score": 0.14,
+  "confidence": 0.94
+ },
+ "Guided walk Metropolis": {
+  "score": 0.69,
+  "confidence": 0.66
+ },
+ "Interchain Adaptation": {
+  "score": 0.64,
+  "confidence": 0.69
+ },
+ "Kennedy-Pendleton heat bath": {
+  "score": 0.25,
+  "confidence": 0.88
+ },
+ "Niedermayer algorithm": {
+  "score": 0.21,
+  "confidence": 0.9
+ },
+ "Oblique Hyperrectangle Slice Sampler": {
+  "score": 0.2,
+  "confidence": 0.91
+ },
+ "Path Auxiliary Sampler": {
+  "score": 0.25,
+  "confidence": 0.88
+ },
+ "Polynomial Hybrid Monte Carlo": {
+  "score": 0.31,
+  "confidence": 0.85
+ },
+ "Sticky Zig-Zag sampler": {
+  "score": 0.16,
+  "confidence": 0.92
+ },
+ "Stochastic gradient Fisher scoring": {
+  "score": 0.24,
+  "confidence": 0.9
+ },
+ "Stochastic gradient Riemannian Langevin dynamics": {
+  "score": 0.24,
+  "confidence": 0.88
+ },
+ "Stochastic series expansion": {
+  "score": 0.55,
+  "confidence": 0.73
+ },
+ "Zig-Zag sampler with control variates": {
+  "score": 0.16,
+  "confidence": 0.92
+ },
+ "t-walk": {
+  "score": 1.01,
+  "confidence": 0.74
+ },
+ "Path integral Monte Carlo": {
+  "score": 0.39,
+  "confidence": 0.82
+ },
+ "Adaptive MALA": {
+  "score": 0.66,
+  "confidence": 0.73
+ },
+ "DREAM": {
+  "score": 0.64,
+  "confidence": 0.73
+ },
+ "Glauber dynamics": {
+  "score": 0.94,
+  "confidence": 0.74
+ },
+ "Metropolis-Hastings-Green": {
+  "score": 0.96,
+  "confidence": 0.53
+ },
+ "ABC-MCMC": {
+  "score": 0.62,
+  "confidence": 0.7
+ },
+ "Delayed-acceptance Metropolis-Hastings": {
+  "score": 0.57,
+  "confidence": 0.72
+ },
+ "Lifted Metropolis-Hastings": {
+  "score": 0.28,
+  "confidence": 0.88
+ },
+ "Locally balanced sampler": {
+  "score": 0.29,
+  "confidence": 0.87
+ },
+ "Monte Carlo within Metropolis": {
+  "score": 0.43,
+  "confidence": 0.8
+ },
+ "Preconditioned SGLD": {
+  "score": 0.42,
+  "confidence": 0.8
+ },
+ "Schrödinger–Föllmer sampler": {
+  "score": 0.23,
+  "confidence": 0.9
+ },
+ "Metropolis light transport": {
+  "score": 0.65,
+  "confidence": 0.68
+ },
+ "Adaptive rejection Metropolis sampling": {
+  "score": 0.66,
+  "confidence": 0.74
+ },
+ "Carlin-Chib method": {
+  "score": 0.33,
+  "confidence": 0.84
+ },
+ "Event-chain Monte Carlo": {
+  "score": 0.46,
+  "confidence": 0.77
+ },
+ "Evolutionary Monte Carlo": {
+  "score": 0.76,
+  "confidence": 0.77
+ },
+ "Kawasaki dynamics": {
+  "score": 0.33,
+  "confidence": 0.84
+ },
+ "Population MCMC": {
+  "score": 0.79,
+  "confidence": 0.77
+ },
+ "Split HMC": {
+  "score": 0.55,
+  "confidence": 0.74
+ },
+ "Split-merge sampler": {
+  "score": 0.53,
+  "confidence": 0.74
+ },
+ "Underdamped Langevin Monte Carlo": {
+  "score": 0.43,
+  "confidence": 0.79
+ },
+ "Walk move": {
+  "score": 0.92,
+  "confidence": 0.55
+ },
+ "Loop algorithm": {
+  "score": 0.31,
+  "confidence": 0.86
+ },
+ "Albert-Chib sampler": {
+  "score": 0.68,
+  "confidence": 0.68
+ },
+ "Boomerang sampler": {
+  "score": 0.73,
+  "confidence": 0.65
+ },
+ "Chinese restaurant process Gibbs sampler": {
+  "score": 0.52,
+  "confidence": 0.74
+ },
+ "Correlated pseudo-marginal method": {
+  "score": 0.19,
+  "confidence": 0.91
+ },
+ "Differential evolution snooker update": {
+  "score": 0.23,
+  "confidence": 0.9
+ },
+ "Discrete Langevin Monte Carlo": {
+  "score": 0.33,
+  "confidence": 0.84
+ },
+ "Discrete Metropolis-adjusted Langevin algorithm": {
+  "score": 0.22,
+  "confidence": 0.9
+ },
+ "Discrete unadjusted Langevin algorithm": {
+  "score": 0.13,
+  "confidence": 0.94
+ },
+ "Firefly Monte Carlo": {
+  "score": 0.43,
+  "confidence": 0.8
+ },
+ "Gibbs-With-Gradients": {
+  "score": 0.26,
+  "confidence": 0.88
+ },
+ "Grouped independence Metropolis-Hastings": {
+  "score": 0.26,
+  "confidence": 0.88
+ },
+ "Hamming ball sampler": {
+  "score": 0.25,
+  "confidence": 0.89
+ },
+ "Hybrid R algorithm": {
+  "score": 1.49,
+  "confidence": 0.52
+ },
+ "Multi-boson algorithm": {
+  "score": 0.17,
+  "confidence": 0.92
+ },
+ "Multiplexed Metropolis light transport": {
+  "score": 0.3,
+  "confidence": 0.85
+ },
+ "Particle independent Metropolis-Hastings": {
+  "score": 0.48,
+  "confidence": 0.77
+ },
+ "Primary sample space MLT": {
+  "score": 0.13,
+  "confidence": 0.94
+ },
+ "Rational Hybrid Monte Carlo": {
+  "score": 0.63,
+  "confidence": 0.7
+ },
+ "Replica exchange SGLD": {
+  "score": 0.42,
+  "confidence": 0.8
+ },
+ "Reversible jump MLT": {
+  "score": 0.59,
+  "confidence": 0.71
+ },
+ "SGLD with control variates": {
+  "score": 0.26,
+  "confidence": 0.88
+ },
+ "Stochastic search variable selection": {
+  "score": 0.49,
+  "confidence": 0.76
+ },
+ "Tempered Gibbs sampler": {
+  "score": 0.61,
+  "confidence": 0.7
+ },
+ "Laplace HMC": {
+  "score": 0.5,
+  "confidence": 0.75
+ },
+ "Marginal Latent Gaussian": {
+  "score": 0.16,
+  "confidence": 0.92
+ },
+ "ChEES-HMC": {
+  "score": 0.73,
+  "confidence": 0.66
  }
 }

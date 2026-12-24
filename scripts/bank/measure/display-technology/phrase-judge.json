@@ -18,5 +18,50 @@
   "title": "volumetric display",
   "verdict": "own",
   "about": "3D displays showing images in physical volume"
+ },
+ "Rear-projection display": {
+  "title": "rear-projection",
+  "verdict": "own",
+  "about": "rear-projection TVs or projectors"
+ },
+ "QD-LED": {
+  "title": "qled",
+  "verdict": "namesake",
+  "about": "Samsung QLED TVs (quantum dot LCD marketing)"
+ },
+ "Hologram": {
+  "title": "hologram",
+  "verdict": "own",
+  "about": "holograms, 3D light-field images"
+ },
+ "Stereoscopic": {
+  "title": "stereoscopic 3d",
+  "verdict": "parent",
+  "about": "stereoscopic 3D imagery, VR, 3D movies"
+ },
+ "Vector display": {
+  "title": "vector display",
+  "verdict": "own",
+  "about": "vector displays, like CRT vector monitors"
+ },
+ "Persistence of vision display": {
+  "title": "persistence of vision",
+  "verdict": "parent",
+  "about": "visual effect of persistence of vision, displays"
+ },
+ "Reflective LCD": {
+  "title": "reflective lcd",
+  "verdict": "own",
+  "about": "reflective LCD screens, low-power e-paper alternatives"
+ },
+ "Transflective LCD": {
+  "title": "transflective",
+  "verdict": "own",
+  "about": "transflective LCDs, sunlight-readable screens"
+ },
+ "Tandem OLED": {
+  "title": "tandem oled",
+  "verdict": "own",
+  "about": "tandem OLED panels, stacked emitters in iPad"
  }
 }

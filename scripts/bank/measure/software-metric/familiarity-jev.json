@@ -410,5 +410,337 @@
  "Instruction path length": {
   "score": 0.89,
   "confidence": 0.56
+ },
+ "NESMA function points": {
+  "score": 1.71,
+  "confidence": 0.57
+ },
+ "Sum of coupling": {
+  "score": 2.44,
+  "confidence": 0.6
+ },
+ "Weight of Class": {
+  "score": 1.62,
+  "confidence": 0.6
+ },
+ "Defect rejection ratio": {
+  "score": 1.72,
+  "confidence": 0.59
+ },
+ "Flow load": {
+  "score": 1.38,
+  "confidence": 0.31
+ },
+ "Parameter value coverage": {
+  "score": 1.48,
+  "confidence": 0.62
+ },
+ "Phase containment effectiveness": {
+  "score": 0.86,
+  "confidence": 0.72
+ },
+ "Work item age": {
+  "score": 2.01,
+  "confidence": 0.43
+ },
+ "Core Web Vitals": {
+  "score": 1.89,
+  "confidence": 0.55
+ },
+ "KLOC": {
+  "score": 3.74,
+  "confidence": 0.45
+ },
+ "Person-months": {
+  "score": 2.94,
+  "confidence": 0.38
+ },
+ "Queries per second": {
+  "score": 3.48,
+  "confidence": 0.51
+ },
+ "Work in progress": {
+  "score": 2.73,
+  "confidence": 0.43
+ },
+ "CPU utilization": {
+  "score": 3.07,
+  "confidence": 0.43
+ },
+ "Abstractness": {
+  "score": 2.05,
+  "confidence": 0.62
+ },
+ "COCOMO": {
+  "score": 1.97,
+  "confidence": 0.62
+ },
+ "Ideal days": {
+  "score": 1.96,
+  "confidence": 0.46
+ },
+ "Logical lines of code": {
+  "score": 2.25,
+  "confidence": 0.59
+ },
+ "Nesting depth": {
+  "score": 3.24,
+  "confidence": 0.32
+ },
+ "Service level indicator": {
+  "score": 2.18,
+  "confidence": 0.58
+ },
+ "Bus factor": {
+  "score": 2.55,
+  "confidence": 0.56
+ },
+ "CRAP score": {
+  "score": 1.66,
+  "confidence": 0.62
+ },
+ "Code ownership": {
+  "score": 2.0,
+  "confidence": 0.46
+ },
+ "First Contentful Paint (FCP)": {
+  "score": 2.29,
+  "confidence": 0.6
+ },
+ "IFPUG function points": {
+  "score": 1.79,
+  "confidence": 0.56
+ },
+ "Time to Interactive": {
+  "score": 2.56,
+  "confidence": 0.52
+ },
+ "Cost Variance": {
+  "score": 1.26,
+  "confidence": 0.66
+ },
+ "Afferent coupling": {
+  "score": 2.15,
+  "confidence": 0.66
+ },
+ "Clone coverage": {
+  "score": 1.38,
+  "confidence": 0.67
+ },
+ "Halstead delivered bugs": {
+  "score": 0.74,
+  "confidence": 0.65
+ },
+ "Halstead length": {
+  "score": 1.22,
+  "confidence": 0.73
+ },
+ "LCOM4": {
+  "score": 1.03,
+  "confidence": 0.7
+ },
+ "MOOD metrics": {
+  "score": 1.39,
+  "confidence": 0.66
+ },
+ "NPath complexity": {
+  "score": 1.67,
+  "confidence": 0.6
+ },
+ "Rework ratio": {
+  "score": 1.75,
+  "confidence": 0.57
+ },
+ "Defect detection percentage": {
+  "score": 1.6,
+  "confidence": 0.62
+ },
+ "Defect leakage": {
+  "score": 2.24,
+  "confidence": 0.63
+ },
+ "Flow efficiency": {
+  "score": 1.69,
+  "confidence": 0.58
+ },
+ "Four golden signals": {
+  "score": 2.38,
+  "confidence": 0.55
+ },
+ "Largest Contentful Paint (LCP)": {
+  "score": 1.72,
+  "confidence": 0.6
+ },
+ "Maintainability rating": {
+  "score": 3.03,
+  "confidence": 0.4
+ },
+ "Requirements coverage": {
+  "score": 2.35,
+  "confidence": 0.62
+ },
+ "Time to first byte (TTFB)": {
+  "score": 2.93,
+  "confidence": 0.49
+ },
+ "Access to Foreign Data (ATFD)": {
+  "score": 1.13,
+  "confidence": 0.66
+ },
+ "All-uses coverage": {
+  "score": 1.54,
+  "confidence": 0.62
+ },
+ "Class fan-out complexity": {
+  "score": 1.76,
+  "confidence": 0.58
+ },
+ "Code age": {
+  "score": 2.43,
+  "confidence": 0.56
+ },
+ "Cumulative Layout Shift (CLS)": {
+  "score": 1.58,
+  "confidence": 0.66
+ },
+ "First Input Delay (FID)": {
+  "score": 2.01,
+  "confidence": 0.46
+ },
+ "Flow time": {
+  "score": 2.04,
+  "confidence": 0.4
+ },
+ "Interaction to Next Paint (INP)": {
+  "score": 1.88,
+  "confidence": 0.61
+ },
+ "Mean time to acknowledge (MTTA)": {
+  "score": 2.08,
+  "confidence": 0.41
+ },
+ "Multiple condition coverage": {
+  "score": 2.0,
+  "confidence": 0.55
+ },
+ "Non-commenting source statements (NCSS)": {
+  "score": 1.48,
+  "confidence": 0.66
+ },
+ "Region coverage": {
+  "score": 1.79,
+  "confidence": 0.41
+ },
+ "Relative code churn": {
+  "score": 1.58,
+  "confidence": 0.64
+ },
+ "Speed Index": {
+  "score": 1.84,
+  "confidence": 0.52
+ },
+ "Temporal coupling": {
+  "score": 1.89,
+  "confidence": 0.46
+ },
+ "Total Blocking Time": {
+  "score": 1.54,
+  "confidence": 0.67
+ },
+ "Cost Performance Index": {
+  "score": 1.1,
+  "confidence": 0.72
+ },
+ "Data Access Metric": {
+  "score": 0.78,
+  "confidence": 0.63
+ },
+ "Defect injection rate": {
+  "score": 1.3,
+  "confidence": 0.7
+ },
+ "Error budget burn rate": {
+  "score": 1.88,
+  "confidence": 0.5
+ },
+ "Failed deployment recovery time": {
+  "score": 1.91,
+  "confidence": 0.48
+ },
+ "Flow velocity": {
+  "score": 2.57,
+  "confidence": 0.52
+ },
+ "Loop coverage": {
+  "score": 2.04,
+  "confidence": 0.4
+ },
+ "Probability of failure on demand": {
+  "score": 0.67,
+  "confidence": 0.68
+ },
+ "Reliability rating": {
+  "score": 2.8,
+  "confidence": 0.45
+ },
+ "Remediation effort": {
+  "score": 1.55,
+  "confidence": 0.6
+ },
+ "Schedule Performance Index": {
+  "score": 1.29,
+  "confidence": 0.68
+ },
+ "Schedule variance": {
+  "score": 1.71,
+  "confidence": 0.54
+ },
+ "Security rating": {
+  "score": 1.85,
+  "confidence": 0.53
+ },
+ "Unadjusted function points": {
+  "score": 1.65,
+  "confidence": 0.61
+ },
+ "WEAVE score": {
+  "score": 0.36,
+  "confidence": 0.84
+ },
+ "SQALE": {
+  "score": 0.76,
+  "confidence": 0.74
+ },
+ "Distance from the main sequence": {
+  "score": 0.48,
+  "confidence": 0.78
+ },
+ "Loose Class Cohesion (LCC)": {
+  "score": 1.06,
+  "confidence": 0.72
+ },
+ "Method Inheritance Factor (MIF)": {
+  "score": 1.11,
+  "confidence": 0.71
+ },
+ "Tight Class Cohesion (TCC)": {
+  "score": 1.41,
+  "confidence": 0.67
+ },
+ "Attribute inheritance factor (AIF)": {
+  "score": 0.72,
+  "confidence": 0.66
+ },
+ "Boolean expression complexity": {
+  "score": 1.75,
+  "confidence": 0.54
+ },
+ "Change entropy": {
+  "score": 0.76,
+  "confidence": 0.64
+ },
+ "First Meaningful Paint (FMP)": {
+  "score": 1.79,
+  "confidence": 0.59
  }
 }

@@ -23,5 +23,10 @@
   "title": "Minifloat",
   "verdict": "parent",
   "about": "Minifloat: low-bit floating-point formats, including FP8"
+ },
+ "Minifloat": {
+  "title": "Minifloat",
+  "verdict": "own",
+  "about": "Minifloat: low-precision floating-point formats, e.g. 8-bit"
  }
 }

@@ -21,11 +21,8 @@ id: multiplication-algorithm · domain: data-graphics-algorithms · status: appr
 - Schönhage–Strassen | Schönhage | Schönhage's triadic algorithm (auto)
 - grid method | Box method | matrix method | Box multiplication | Grid multiplication (auto)
 - Kochanski multiplication | Kochanski (auto)
-- Japanese stick multiplication | Line multiplication (auto)
-- Logarithm multiplication | Log-antilog table multiplication (auto)
-- Nikhilam method | Nikhilam Navatashcaramam Dashatah | Nikhilam sutra (auto)
-- Vedic multiplier (auto)
-- Operand scanning (auto)
+- Finely Integrated Operand Scanning | FIOS (auto)
+- Finely Integrated Product Scanning | FIPS (auto)
 
 ## Race condition
 - FOIL method | First Outer Inner Last (auto)
@@ -35,14 +32,6 @@ id: multiplication-algorithm · domain: data-graphics-algorithms · status: appr
 - Preparata–Sarwate algorithm (auto)
 - Blakley's algorithm | Blakley's method (auto)
 - Braun multiplier | Braun array multiplier (auto)
-- 4:2 compressor tree (auto)
-- Additive FFT multiplication (auto)
-- Chinese rod multiplication (auto)
-- Coarsely Integrated Operand Scanning | CIOS (auto)
-- Comb method (auto)
-- Finger multiplication (auto)
-- Separated Operand Scanning | SOS (auto)
-- Three-prime NTT multiplication | Three-prime number-theoretic transform multiplication | 3-prime NTT multiplication | Three-prime FFT multiplication | Three-primes FFT multiplication (auto)
 
 ## Heisenbug
 - Comba multiplication | Comba method | product scanning (auto)
@@ -107,8 +96,6 @@ id: multiplication-algorithm · domain: data-graphics-algorithms · status: appr
 - Bull-Horrocks algorithm (auto)
 - Coarsely Integrated Hybrid Scanning | CIHS (auto)
 - Digit-serial multiplier (auto)
-- Finely Integrated Operand Scanning | FIOS (auto)
-- Finely Integrated Product Scanning | FIPS (auto)
 - Overturned-stairs tree (auto)
 - López-Dahab multiplication (auto)
 - Fermat number transform multiplication (auto)
@@ -117,6 +104,19 @@ id: multiplication-algorithm · domain: data-graphics-algorithms · status: appr
 - Reduced-area multiplier (auto)
 - operand caching (auto)
 - Truncated multiplication (auto)
+- Japanese stick multiplication | Line multiplication (auto)
+- Logarithm multiplication | Log-antilog table multiplication (auto)
+- Nikhilam method | Nikhilam Navatashcaramam Dashatah | Nikhilam sutra (auto)
+- Vedic multiplier (auto)
+- Operand scanning (auto)
+- 4:2 compressor tree (auto)
+- Additive FFT multiplication (auto)
+- Chinese rod multiplication (auto)
+- Coarsely Integrated Operand Scanning | CIOS (auto)
+- Comb method (auto)
+- Finger multiplication (auto)
+- Separated Operand Scanning | SOS (auto)
+- Three-prime NTT multiplication | Three-prime number-theoretic transform multiplication | 3-prime NTT multiplication | Three-prime FFT multiplication | Three-primes FFT multiplication (auto)
 
 ## Bit Flip
 - Genaille–Lucas rulers

@@ -102,8 +102,6 @@ id: arm-core · domain: hardware-security-history · status: approved
 - Samsung M4 | Exynos M4 (auto)
 - Samsung M5 | Exynos M5 (auto)
 - ARM1156 (auto)
-- PJ4B | Marvell PJ4B (auto)
-- Saphira (auto)
 
 ## Heisenbug
 - C1-Nano | Arm C1-Nano (auto)
@@ -190,6 +188,8 @@ id: arm-core · domain: hardware-security-history · status: approved
 - SC110 (auto)
 - SC200 (auto)
 - SC210 (auto)
+- PJ4B | Marvell PJ4B (auto)
+- Saphira (auto)
 
 ## Bit Flip
 - ARM1

@@ -19,20 +19,10 @@ id: socket-address-family · domain: os-systems · status: approved
 - AF_VSOCK | vm_sockets | PF_VSOCK | vsock (auto)
 - AF_ALG | PF_ALG (auto)
 - AF_BRIDGE | PF_BRIDGE (auto)
-- AF_RAW (auto)
 
 ## Race condition
 - AF_XDP | xdp | PF_XDP (auto)
 - AF_DATAKIT | PF_DATAKIT (auto)
-- AF_DIVERT (auto)
-- AF_ENCAP (auto)
-- AF_GOSIP (auto)
-- AF_IEEE80211 (auto)
-- AF_INET_SDP (auto)
-- AF_POLICY (auto)
-- AF_PPP (auto)
-- AF_RIF (auto)
-- AF_TELEPHONY (auto)
 
 ## Heisenbug
 - AF_RXRPC | rxrpc | PF_RXRPC (auto)
@@ -112,6 +102,16 @@ id: socket-address-family · domain: os-systems · status: approved
 - AF_SLOW (auto)
 - AF_TCNPROCESS (auto)
 - AF_TRILL (auto)
+- AF_RAW (auto)
+- AF_DIVERT (auto)
+- AF_ENCAP (auto)
+- AF_GOSIP (auto)
+- AF_IEEE80211 (auto)
+- AF_INET_SDP (auto)
+- AF_POLICY (auto)
+- AF_PPP (auto)
+- AF_RIF (auto)
+- AF_TELEPHONY (auto)
 
 ## Bit Flip
 - AF_CHAOS | PF_CHAOS | CHAOSnet

@@ -314,5 +314,1529 @@
  "HTF": {
   "score": 1.63,
   "confidence": 0.46
+ },
+ "plunit": {
+  "score": 2.1,
+  "confidence": 0.33
+ },
+ "RUnit": {
+  "score": 1.67,
+  "confidence": 0.64
+ },
+ "SASUnit": {
+  "score": 0.55,
+  "confidence": 0.74
+ },
+ "ScalaCheck": {
+  "score": 1.5,
+  "confidence": 0.71
+ },
+ "SimpleTest": {
+  "score": 1.29,
+  "confidence": 0.7
+ },
+ "tape": {
+  "score": 0.77,
+  "confidence": 0.61
+ },
+ "Test::Simple": {
+  "score": 1.59,
+  "confidence": 0.65
+ },
+ "Test::Unit": {
+  "score": 2.28,
+  "confidence": 0.68
+ },
+ "VUnit": {
+  "score": 0.93,
+  "confidence": 0.69
+ },
+ "Visual Studio Unit Testing Framework": {
+  "score": 1.94,
+  "confidence": 0.5
+ },
+ "XCTest": {
+  "score": 2.22,
+  "confidence": 0.72
+ },
+ "clojure.test": {
+  "score": 1.31,
+  "confidence": 0.78
+ },
+ "matlab.unittest": {
+  "score": 0.82,
+  "confidence": 0.82
+ },
+ "MLUnit": {
+  "score": 0.91,
+  "confidence": 0.7
+ },
+ "MUnit": {
+  "score": 1.87,
+  "confidence": 0.49
+ },
+ "pgTAP": {
+  "score": 1.32,
+  "confidence": 0.71
+ },
+ "RackUnit": {
+  "score": 1.21,
+  "confidence": 0.74
+ },
+ "specs2": {
+  "score": 1.54,
+  "confidence": 0.66
+ },
+ "Shoulda": {
+  "score": 1.74,
+  "confidence": 0.58
+ },
+ "TestComplete": {
+  "score": 1.49,
+  "confidence": 0.72
+ },
+ "prove": {
+  "score": 1.83,
+  "confidence": 0.38
+ },
+ "SeaTest": {
+  "score": 0.73,
+  "confidence": 0.64
+ },
+ "TUnit": {
+  "score": 2.15,
+  "confidence": 0.58
+ },
+ "Maestro": {
+  "score": 1.47,
+  "confidence": 0.64
+ },
+ "WinRunner": {
+  "score": 1.08,
+  "confidence": 0.78
+ },
+ "Concordion": {
+  "score": 0.94,
+  "confidence": 0.77
+ },
+ "CppTest": {
+  "score": 1.06,
+  "confidence": 0.7
+ },
+ "DOH": {
+  "score": 0.77,
+  "confidence": 0.74
+ },
+ "DbUnit": {
+  "score": 1.75,
+  "confidence": 0.67
+ },
+ "FPCUnit": {
+  "score": 0.72,
+  "confidence": 0.77
+ },
+ "FRUIT": {
+  "score": 0.38,
+  "confidence": 0.82
+ },
+ "FiveAM": {
+  "score": 0.48,
+  "confidence": 0.79
+ },
+ "FlexUnit": {
+  "score": 1.09,
+  "confidence": 0.78
+ },
+ "GHUnit": {
+  "score": 0.91,
+  "confidence": 0.8
+ },
+ "GLib Testing": {
+  "score": 1.16,
+  "confidence": 0.72
+ },
+ "Gallio": {
+  "score": 0.88,
+  "confidence": 0.75
+ },
+ "GoConvey": {
+  "score": 1.37,
+  "confidence": 0.75
+ },
+ "green": {
+  "score": 2.24,
+  "confidence": 0.15
+ },
+ "JDave": {
+  "score": 1.0,
+  "confidence": 0.74
+ },
+ "JGiven": {
+  "score": 1.05,
+  "confidence": 0.81
+ },
+ "JSpec": {
+  "score": 0.91,
+  "confidence": 0.78
+ },
+ "Jnario": {
+  "score": 3.15,
+  "confidence": 0.21
+ },
+ "Kahlan": {
+  "score": 1.01,
+  "confidence": 0.5
+ },
+ "Lunit": {
+  "score": 1.49,
+  "confidence": 0.45
+ },
+ "LuaUnit": {
+  "score": 1.31,
+  "confidence": 0.76
+ },
+ "MXUnit": {
+  "score": 1.14,
+  "confidence": 0.75
+ },
+ "Microsoft Unit Testing Framework for C++": {
+  "score": 1.03,
+  "confidence": 0.78
+ },
+ "Midje": {
+  "score": 1.03,
+  "confidence": 0.76
+ },
+ "Nette Tester": {
+  "score": 0.83,
+  "confidence": 0.74
+ },
+ "Nodeunit": {
+  "score": 1.69,
+  "confidence": 0.7
+ },
+ "CppUnit": {
+  "score": 1.9,
+  "confidence": 0.7
+ },
+ "Espresso": {
+  "score": 1.89,
+  "confidence": 0.4
+ },
+ "Karma": {
+  "score": 1.97,
+  "confidence": 0.68
+ },
+ "SUnit": {
+  "score": 1.57,
+  "confidence": 0.65
+ },
+ "Spock": {
+  "score": 2.14,
+  "confidence": 0.34
+ },
+ "Test::More": {
+  "score": 1.87,
+  "confidence": 0.66
+ },
+ "TestCafe": {
+  "score": 1.69,
+  "confidence": 0.72
+ },
+ "Robolectric": {
+  "score": 1.52,
+  "confidence": 0.7
+ },
+ "go test": {
+  "score": 2.98,
+  "confidence": 0.44
+ },
+ "AVA": {
+  "score": 2.02,
+  "confidence": 0.68
+ },
+ "Alsatian": {
+  "score": 0.78,
+  "confidence": 0.6
+ },
+ "Arquillian": {
+  "score": 1.1,
+  "confidence": 0.76
+ },
+ "Codeception": {
+  "score": 1.51,
+  "confidence": 0.71
+ },
+ "DUnit": {
+  "score": 0.88,
+  "confidence": 0.83
+ },
+ "EUnit": {
+  "score": 0.98,
+  "confidence": 0.8
+ },
+ "EmbUnit": {
+  "score": 1.1,
+  "confidence": 0.67
+ },
+ "FitNesse": {
+  "score": 1.55,
+  "confidence": 0.69
+ },
+ "JBehave": {
+  "score": 1.15,
+  "confidence": 0.8
+ },
+ "JSUnit": {
+  "score": 2.01,
+  "confidence": 0.65
+ },
+ "JsTestDriver": {
+  "score": 1.03,
+  "confidence": 0.77
+ },
+ "Jtest": {
+  "score": 1.31,
+  "confidence": 0.76
+ },
+ "Karate": {
+  "score": 1.24,
+  "confidence": 0.68
+ },
+ "MbUnit": {
+  "score": 1.59,
+  "confidence": 0.66
+ },
+ "PHPSpec": {
+  "score": 1.32,
+  "confidence": 0.77
+ },
+ "Pest": {
+  "score": 1.68,
+  "confidence": 0.62
+ },
+ "Katalon Studio": {
+  "score": 1.66,
+  "confidence": 0.65
+ },
+ "SOAtest": {
+  "score": 1.18,
+  "confidence": 0.73
+ },
+ "Sahi": {
+  "score": 0.68,
+  "confidence": 0.72
+ },
+ "SilkTest": {
+  "score": 1.14,
+  "confidence": 0.76
+ },
+ "SoapUI": {
+  "score": 2.05,
+  "confidence": 0.7
+ },
+ "Unified Functional Testing": {
+  "score": 1.2,
+  "confidence": 0.68
+ },
+ "UFT One": {
+  "score": 1.27,
+  "confidence": 0.76
+ },
+ "Detox": {
+  "score": 1.7,
+  "confidence": 0.68
+ },
+ "Ceedling": {
+  "score": 1.07,
+  "confidence": 0.77
+ },
+ "Common Test": {
+  "score": 1.54,
+  "confidence": 0.64
+ },
+ "UI Automator": {
+  "score": 1.54,
+  "confidence": 0.68
+ },
+ "cargo-nextest": {
+  "score": 1.87,
+  "confidence": 0.63
+ },
+ "nose2": {
+  "score": 1.59,
+  "confidence": 0.66
+ },
+ "rstest": {
+  "score": 1.85,
+  "confidence": 0.51
+ },
+ "ABAP Unit": {
+  "score": 0.67,
+  "confidence": 0.75
+ },
+ "AUnit": {
+  "score": 1.32,
+  "confidence": 0.66
+ },
+ "Alcotest": {
+  "score": 1.66,
+  "confidence": 0.6
+ },
+ "AntUnit": {
+  "score": 1.39,
+  "confidence": 0.7
+ },
+ "Bacon": {
+  "score": 1.27,
+  "confidence": 0.38
+ },
+ "CFUnit": {
+  "score": 1.02,
+  "confidence": 0.76
+ },
+ "CLUnit": {
+  "score": 0.77,
+  "confidence": 0.74
+ },
+ "CUTE": {
+  "score": 0.96,
+  "confidence": 0.76
+ },
+ "Cactus": {
+  "score": 0.96,
+  "confidence": 0.74
+ },
+ "Canoo WebTest": {
+  "score": 0.74,
+  "confidence": 0.75
+ },
+ "CodeceptJS": {
+  "score": 1.27,
+  "confidence": 0.8
+ },
+ "OCUnit": {
+  "score": 1.09,
+  "confidence": 0.78
+ },
+ "QtTest": {
+  "score": 1.95,
+  "confidence": 0.72
+ },
+ "Quick": {
+  "score": 3.06,
+  "confidence": 0.31
+ },
+ "QuickTest Professional": {
+  "score": 1.49,
+  "confidence": 0.7
+ },
+ "Robotium": {
+  "score": 1.19,
+  "confidence": 0.79
+ },
+ "SRFI-64": {
+  "score": 0.32,
+  "confidence": 0.85
+ },
+ "SVUnit": {
+  "score": 0.74,
+  "confidence": 0.73
+ },
+ "SchemeUnit": {
+  "score": 0.65,
+  "confidence": 0.75
+ },
+ "SimplyVBUnit": {
+  "score": 0.6,
+  "confidence": 0.71
+ },
+ "Simulink Test": {
+  "score": 1.22,
+  "confidence": 0.7
+ },
+ "Test::Harness": {
+  "score": 1.04,
+  "confidence": 0.76
+ },
+ "TestBox": {
+  "score": 0.89,
+  "confidence": 0.72
+ },
+ "UnitTest++": {
+  "score": 1.2,
+  "confidence": 0.76
+ },
+ "Vows": {
+  "score": 1.67,
+  "confidence": 0.61
+ },
+ "XLUnit": {
+  "score": 1.8,
+  "confidence": 0.38
+ },
+ "YUI Test": {
+  "score": 0.93,
+  "confidence": 0.82
+ },
+ "cfcUnit": {
+  "score": 0.7,
+  "confidence": 0.71
+ },
+ "csUnit": {
+  "score": 1.9,
+  "confidence": 0.54
+ },
+ "easyb": {
+  "score": 1.02,
+  "confidence": 0.76
+ },
+ "jqwik": {
+  "score": 0.96,
+  "confidence": 0.82
+ },
+ "lisp-unit": {
+  "score": 0.71,
+  "confidence": 0.76
+ },
+ "ruby-plsql-spec": {
+  "score": 0.15,
+  "confidence": 0.94
+ },
+ "test.check": {
+  "score": 1.24,
+  "confidence": 0.73
+ },
+ "HttpUnit": {
+  "score": 1.35,
+  "confidence": 0.72
+ },
+ "VectorCAST/Ada": {
+  "score": 0.52,
+  "confidence": 0.75
+ },
+ "Swift Testing": {
+  "score": 1.4,
+  "confidence": 0.74
+ },
+ "Terratest": {
+  "score": 1.42,
+  "confidence": 0.72
+ },
+ "Test Kitchen": {
+  "score": 2.02,
+  "confidence": 0.45
+ },
+ "UVM": {
+  "score": 1.0,
+  "confidence": 0.64
+ },
+ "cocotb": {
+  "score": 0.62,
+  "confidence": 0.7
+ },
+ "node-tap": {
+  "score": 1.61,
+  "confidence": 0.66
+ },
+ "ASPUnit": {
+  "score": 0.85,
+  "confidence": 0.74
+ },
+ "ASUnit": {
+  "score": 1.72,
+  "confidence": 0.59
+ },
+ "AceUnit": {
+  "score": 0.81,
+  "confidence": 0.6
+ },
+ "Acutest": {
+  "score": 1.05,
+  "confidence": 0.67
+ },
+ "AdaTEST 95": {
+  "score": 0.25,
+  "confidence": 0.88
+ },
+ "Ahven": {
+  "score": 0.62,
+  "confidence": 0.7
+ },
+ "Apache-Test": {
+  "score": 1.03,
+  "confidence": 0.7
+ },
+ "Atata": {
+  "score": 0.63,
+  "confidence": 0.68
+ },
+ "atoum": {
+  "score": 1.46,
+  "confidence": 0.66
+ },
+ "BDD-for-C": {
+  "score": 0.72,
+  "confidence": 0.66
+ },
+ "BPELUnit": {
+  "score": 0.23,
+  "confidence": 0.89
+ },
+ "Buster.JS": {
+  "score": 1.09,
+  "confidence": 0.8
+ },
+ "COBOLUnit": {
+  "score": 0.33,
+  "confidence": 0.84
+ },
+ "CUnitWin32": {
+  "score": 0.47,
+  "confidence": 0.77
+ },
+ "Cantata++": {
+  "score": 0.61,
+  "confidence": 0.7
+ },
+ "Cgreen": {
+  "score": 0.96,
+  "confidence": 0.76
+ },
+ "CMockery": {
+  "score": 1.35,
+  "confidence": 0.74
+ },
+ "CppUnitLite": {
+  "score": 0.63,
+  "confidence": 0.74
+ },
+ "Cuppa": {
+  "score": 0.86,
+  "confidence": 0.54
+ },
+ "Cutter": {
+  "score": 1.11,
+  "confidence": 0.64
+ },
+ "DBFit": {
+  "score": 0.88,
+  "confidence": 0.78
+ },
+ "DFUnit": {
+  "score": 1.08,
+  "confidence": 0.63
+ },
+ "DUnit2": {
+  "score": 1.27,
+  "confidence": 0.74
+ },
+ "DUnitX": {
+  "score": 1.16,
+  "confidence": 0.8
+ },
+ "DbUnit.NET": {
+  "score": 1.07,
+  "confidence": 0.78
+ },
+ "EmbeddedUnit": {
+  "score": 0.88,
+  "confidence": 0.71
+ },
+ "FireUnit": {
+  "score": 1.32,
+  "confidence": 0.33
+ },
+ "FoxUnit": {
+  "score": 0.88,
+  "confidence": 0.74
+ },
+ "FsCheck": {
+  "score": 1.32,
+  "confidence": 0.74
+ },
+ "FTNUnit": {
+  "score": 1.11,
+  "confidence": 0.6
+ },
+ "GUnit": {
+  "score": 2.3,
+  "confidence": 0.6
+ },
+ "GroboUtils": {
+  "score": 1.06,
+  "confidence": 0.48
+ },
+ "HUnit-Plus": {
+  "score": 0.31,
+  "confidence": 0.86
+ },
+ "Igloo": {
+  "score": 0.69,
+  "confidence": 0.66
+ },
+ "J3Unit": {
+  "score": 2.9,
+  "confidence": 0.12
+ },
+ "JSSpec": {
+  "score": 0.87,
+  "confidence": 0.74
+ },
+ "JSTest.NET": {
+  "score": 0.73,
+  "confidence": 0.72
+ },
+ "JUnitEE": {
+  "score": 0.98,
+  "confidence": 0.64
+ },
+ "JWalk": {
+  "score": 0.87,
+  "confidence": 0.57
+ },
+ "LabVIEW Unit Test Framework": {
+  "score": 0.85,
+  "confidence": 0.79
+ },
+ "LightBDD": {
+  "score": 1.09,
+  "confidence": 0.82
+ },
+ "MATLAB xUnit Test Framework": {
+  "score": 0.79,
+  "confidence": 0.78
+ },
+ "MOxUnit": {
+  "score": 2.58,
+  "confidence": 0.43
+ },
+ "MinUnit": {
+  "score": 1.68,
+  "confidence": 0.59
+ },
+ "VectorCAST/C++": {
+  "score": 0.93,
+  "confidence": 0.72
+ },
+ "Parasoft C/C++test": {
+  "score": 0.9,
+  "confidence": 0.78
+ },
+ "Behat": {
+  "score": 1.66,
+  "confidence": 0.66
+ },
+ "Gauge": {
+  "score": 1.12,
+  "confidence": 0.64
+ },
+ "Agitar": {
+  "score": 1.17,
+  "confidence": 0.64
+ },
+ "Foundry": {
+  "score": 1.29,
+  "confidence": 0.67
+ },
+ "Squish": {
+  "score": 0.91,
+  "confidence": 0.81
+ },
+ "Test::Builder": {
+  "score": 0.83,
+  "confidence": 0.74
+ },
+ "Testim": {
+  "score": 0.99,
+  "confidence": 0.77
+ },
+ "VectorCAST/C": {
+  "score": 0.92,
+  "confidence": 0.69
+ },
+ "API Sanity Checker": {
+  "score": 0.61,
+  "confidence": 0.69
+ },
+ "Alcyone SQL Unit": {
+  "score": 0.17,
+  "confidence": 0.94
+ },
+ "Code Tester for Oracle": {
+  "score": 0.7,
+  "confidence": 0.64
+ },
+ "QF-Test": {
+  "score": 0.84,
+  "confidence": 0.76
+ },
+ "Ranorex Studio": {
+  "score": 1.0,
+  "confidence": 0.8
+ },
+ "Test Studio": {
+  "score": 1.23,
+  "confidence": 0.82
+ },
+ "Godog": {
+  "score": 1.76,
+  "confidence": 0.56
+ },
+ "Proptest": {
+  "score": 1.61,
+  "confidence": 0.65
+ },
+ "WebdriverIO": {
+  "score": 2.12,
+  "confidence": 0.68
+ },
+ "Chef InSpec": {
+  "score": 1.73,
+  "confidence": 0.56
+ },
+ "EarlGrey": {
+  "score": 0.62,
+  "confidence": 0.72
+ },
+ "Expecto": {
+  "score": 1.08,
+  "confidence": 0.48
+ },
+ "KIF": {
+  "score": 0.83,
+  "confidence": 0.6
+ },
+ "Kotest": {
+  "score": 1.3,
+  "confidence": 0.78
+ },
+ "Molecule": {
+  "score": 1.47,
+  "confidence": 0.59
+ },
+ "MyTAP": {
+  "score": 1.09,
+  "confidence": 0.66
+ },
+ "NBi": {
+  "score": 0.68,
+  "confidence": 0.71
+ },
+ "NUnitAsp": {
+  "score": 0.7,
+  "confidence": 0.66
+ },
+ "Nala": {
+  "score": 1.12,
+  "confidence": 0.44
+ },
+ "NanoCppUnit": {
+  "score": 0.43,
+  "confidence": 0.8
+ },
+ "NaturalSpec": {
+  "score": 1.01,
+  "confidence": 0.76
+ },
+ "NovaProva": {
+  "score": 0.3,
+  "confidence": 0.88
+ },
+ "OUnit": {
+  "score": 1.34,
+  "confidence": 0.74
+ },
+ "pFUnit": {
+  "score": 1.21,
+  "confidence": 0.69
+ },
+ "PGUnit": {
+  "score": 1.43,
+  "confidence": 0.52
+ },
+ "utPLSQL": {
+  "score": 0.6,
+  "confidence": 0.76
+ },
+ "PRUnit": {
+  "score": 2.0,
+  "confidence": 0.4
+ },
+ "PicoTest": {
+  "score": 0.52,
+  "confidence": 0.74
+ },
+ "QuickCheck++": {
+  "score": 0.38,
+  "confidence": 0.82
+ },
+ "RITEway": {
+  "score": 1.92,
+  "confidence": 0.39
+ },
+ "RPGUnit": {
+  "score": 0.73,
+  "confidence": 0.66
+ },
+ "rspec-puppet": {
+  "score": 0.99,
+  "confidence": 0.68
+ },
+ "Speclj": {
+  "score": 2.03,
+  "confidence": 0.41
+ },
+ "Specta": {
+  "score": 1.48,
+  "confidence": 0.66
+ },
+ "SpryTest": {
+  "score": 0.58,
+  "confidence": 0.72
+ },
+ "Sput": {
+  "score": 2.37,
+  "confidence": 0.14
+ },
+ "Symbian OS Unit": {
+  "score": 0.19,
+  "confidence": 0.91
+ },
+ "TESSY": {
+  "score": 1.19,
+  "confidence": 0.66
+ },
+ "TSQLUnit": {
+  "score": 0.91,
+  "confidence": 0.74
+ },
+ "TUT": {
+  "score": 2.18,
+  "confidence": 0.24
+ },
+ "tSQLt": {
+  "score": 0.74,
+  "confidence": 0.76
+ },
+ "tinytest": {
+  "score": 1.1,
+  "confidence": 0.72
+ },
+ "tpunit++": {
+  "score": 0.92,
+  "confidence": 0.74
+ },
+ "tsUnit": {
+  "score": 1.04,
+  "confidence": 0.76
+ },
+ "VbUnit": {
+  "score": 1.13,
+  "confidence": 0.78
+ },
+ "vbUnitFree": {
+  "score": 0.45,
+  "confidence": 0.78
+ },
+ "wru": {
+  "score": 0.92,
+  "confidence": 0.57
+ },
+ "xUnit++": {
+  "score": 0.36,
+  "confidence": 0.84
+ },
+ "ASTUce": {
+  "score": 2.31,
+  "confidence": 0.26
+ },
+ "ASTest": {
+  "score": 1.77,
+  "confidence": 0.41
+ },
+ "Aeryn": {
+  "score": 0.44,
+  "confidence": 0.8
+ },
+ "BeanTest": {
+  "score": 0.65,
+  "confidence": 0.68
+ },
+ "Breeze Test": {
+  "score": 0.8,
+  "confidence": 0.6
+ },
+ "BugEye": {
+  "score": 0.41,
+  "confidence": 0.82
+ },
+ "Crosscheck": {
+  "score": 0.46,
+  "confidence": 0.76
+ },
+ "CurlUnit": {
+  "score": 0.73,
+  "confidence": 0.64
+ },
+ "Enhance JS": {
+  "score": 0.74,
+  "confidence": 0.65
+ },
+ "Enhance PHP": {
+  "score": 0.58,
+  "confidence": 0.7
+ },
+ "ExcelVbaUnit": {
+  "score": 0.4,
+  "confidence": 0.8
+ },
+ "FCTX": {
+  "score": 1.04,
+  "confidence": 0.46
+ },
+ "FPTest": {
+  "score": 0.44,
+  "confidence": 0.78
+ },
+ "FUnit": {
+  "score": 1.8,
+  "confidence": 0.56
+ },
+ "Fixie": {
+  "score": 0.82,
+  "confidence": 0.71
+ },
+ "Fluint": {
+  "score": 0.85,
+  "confidence": 0.7
+ },
+ "Fructose": {
+  "score": 0.89,
+  "confidence": 0.58
+ },
+ "FsTest": {
+  "score": 1.65,
+  "confidence": 0.57
+ },
+ "GCBLUnit": {
+  "score": 1.0,
+  "confidence": 0.49
+ },
+ "GrandTestAuto": {
+  "score": 1.36,
+  "confidence": 0.51
+ },
+ "IEUnit": {
+  "score": 0.96,
+  "confidence": 0.66
+ },
+ "IdMUnit": {
+  "score": 1.58,
+  "confidence": 0.19
+ },
+ "Kaputt": {
+  "score": 0.93,
+  "confidence": 0.52
+ },
+ "LIFT": {
+  "score": 1.16,
+  "confidence": 0.4
+ },
+ "LibU": {
+  "score": 1.15,
+  "confidence": 0.43
+ },
+ "Lighttest": {
+  "score": 0.91,
+  "confidence": 0.55
+ },
+ "PhpInlineTest": {
+  "score": 0.32,
+  "confidence": 0.86
+ },
+ "TEST.easy": {
+  "score": 1.08,
+  "confidence": 0.46
+ },
+ "Tap4Pascal": {
+  "score": 0.27,
+  "confidence": 0.88
+ },
+ "Test::Able": {
+  "score": 0.56,
+  "confidence": 0.72
+ },
+ "TestApe": {
+  "score": 0.5,
+  "confidence": 0.76
+ },
+ "Testeez": {
+  "score": 0.47,
+  "confidence": 0.78
+ },
+ "Testilence": {
+  "score": 0.61,
+  "confidence": 0.7
+ },
+ "Testy.Ts": {
+  "score": 0.49,
+  "confidence": 0.75
+ },
+ "TinyUnit": {
+  "score": 1.09,
+  "confidence": 0.68
+ },
+ "Unit++": {
+  "score": 0.85,
+  "confidence": 0.72
+ },
+ "Unit-test.el": {
+  "score": 1.05,
+  "confidence": 0.66
+ },
+ "UnitTestCg": {
+  "score": 1.9,
+  "confidence": 0.45
+ },
+ "XSLTunit": {
+  "score": 0.23,
+  "confidence": 0.89
+ },
+ "beanSpec": {
+  "score": 1.85,
+  "confidence": 0.46
+ },
+ "cfix": {
+  "score": 1.61,
+  "confidence": 0.48
+ },
+ "cutee": {
+  "score": 1.65,
+  "confidence": 0.18
+ },
+ "Test::Class": {
+  "score": 1.29,
+  "confidence": 0.74
+ },
+ "TickSpec": {
+  "score": 1.25,
+  "confidence": 0.62
+ },
+ "Twisted Trial": {
+  "score": 1.9,
+  "confidence": 0.67
+ },
+ "Unit.js": {
+  "score": 1.16,
+  "confidence": 0.68
+ },
+ "Unitils": {
+  "score": 0.9,
+  "confidence": 0.76
+ },
+ "VBLiteUnit": {
+  "score": 0.62,
+  "confidence": 0.72
+ },
+ "VI Tester": {
+  "score": 1.26,
+  "confidence": 0.37
+ },
+ "XSpec": {
+  "score": 1.82,
+  "confidence": 0.54
+ },
+ "XojoUnit": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ "assert.sh": {
+  "score": 1.19,
+  "confidence": 0.58
+ },
+ "bash_unit": {
+  "score": 1.5,
+  "confidence": 0.66
+ },
+ "cobol-unit-test": {
+  "score": 0.31,
+  "confidence": 0.85
+ },
+ "cpptest-lite": {
+  "score": 0.82,
+  "confidence": 0.7
+ },
+ "crpcut": {
+  "score": 0.86,
+  "confidence": 0.7
+ },
+ "Intern": {
+  "score": 2.62,
+  "confidence": 0.08
+ },
+ "jsUnitTest": {
+  "score": 0.91,
+  "confidence": 0.56
+ },
+ "jsUnity": {
+  "score": 1.68,
+  "confidence": 0.51
+ },
+ "lest": {
+  "score": 1.56,
+  "confidence": 0.22
+ },
+ "lgtunit": {
+  "score": 1.16,
+  "confidence": 0.64
+ },
+ "libcester": {
+  "score": 1.81,
+  "confidence": 0.51
+ },
+ "lua-TestMore": {
+  "score": 0.62,
+  "confidence": 0.74
+ },
+ "MFUnit": {
+  "score": 1.47,
+  "confidence": 0.58
+ },
+ "proUnit": {
+  "score": 1.97,
+  "confidence": 0.34
+ },
+ "screw-unit": {
+  "score": 1.62,
+  "confidence": 0.42
+ },
+ "stefil": {
+  "score": 2.05,
+  "confidence": 0.22
+ },
+ "Oracle Application Testing Suite": {
+  "score": 0.67,
+  "confidence": 0.74
+ },
+ "Spec Explorer": {
+  "score": 0.56,
+  "confidence": 0.73
+ },
+ "TestPartner": {
+  "score": 0.84,
+  "confidence": 0.76
+ },
+ "Visual Test": {
+  "score": 0.93,
+  "confidence": 0.55
+ },
+ "LLVM lit": {
+  "score": 0.54,
+  "confidence": 0.73
+ },
+ "PropEr": {
+  "score": 1.25,
+  "confidence": 0.76
+ },
+ "TAEF": {
+  "score": 0.48,
+  "confidence": 0.78
+ },
+ "blktests": {
+  "score": 0.56,
+  "confidence": 0.73
+ },
+ "jtreg": {
+  "score": 0.95,
+  "confidence": 0.72
+ },
+ "kvm-unit-tests": {
+  "score": 0.5,
+  "confidence": 0.76
+ },
+ "pg_regress": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ "xfstests": {
+  "score": 0.88,
+  "confidence": 0.66
+ },
+ "COBOL Check": {
+  "score": 0.52,
+  "confidence": 0.74
+ },
+ "Goss": {
+  "score": 1.17,
+  "confidence": 0.69
+ },
+ "KUTTL": {
+  "score": 0.91,
+  "confidence": 0.76
+ },
+ "Kiwi": {
+  "score": 1.0,
+  "confidence": 0.53
+ },
+ "OSVVM": {
+  "score": 0.22,
+  "confidence": 0.9
+ },
+ "OVM": {
+  "score": 0.52,
+  "confidence": 0.74
+ },
+ "Rational Functional Tester": {
+  "score": 0.64,
+  "confidence": 0.75
+ },
+ "Rational Robot": {
+  "score": 0.99,
+  "confidence": 0.77
+ },
+ "Reqnroll": {
+  "score": 1.51,
+  "confidence": 0.71
+ },
+ "Serverspec": {
+  "score": 1.87,
+  "confidence": 0.52
+ },
+ "Spek": {
+  "score": 1.08,
+  "confidence": 0.76
+ },
+ "TcUnit": {
+  "score": 1.09,
+  "confidence": 0.74
+ },
+ "Test2": {
+  "score": 1.26,
+  "confidence": 0.4
+ },
+ "dartunit": {
+  "score": 1.4,
+  "confidence": 0.75
+ },
+ "db2unit": {
+  "score": 0.52,
+  "confidence": 0.76
+ },
+ "elk-test": {
+  "score": 0.74,
+  "confidence": 0.65
+ },
+ "filterunit": {
+  "score": 0.84,
+  "confidence": 0.6
+ },
+ "slUnit": {
+  "score": 1.03,
+  "confidence": 0.67
+ },
+ "tclUnit": {
+  "score": 0.66,
+  "confidence": 0.74
+ },
+ "teenytest": {
+  "score": 1.17,
+  "confidence": 0.42
+ },
+ "unit.hpp": {
+  "score": 0.58,
+  "confidence": 0.74
+ },
+ "upp11": {
+  "score": 1.51,
+  "confidence": 0.24
+ },
+ "usfstl": {
+  "score": 1.22,
+  "confidence": 0.4
+ },
+ "utMySQL": {
+  "score": 0.36,
+  "confidence": 0.82
+ },
+ "utTSQL": {
+  "score": 0.51,
+  "confidence": 0.76
+ },
+ "test_run": {
+  "score": 0.31,
+  "confidence": 0.86
+ },
+ "QA Systems Cantata": {
+  "score": 0.19,
+  "confidence": 0.92
+ },
+ "Test::Class::Moose": {
+  "score": 0.73,
+  "confidence": 0.77
+ },
+ "Test::Unit::Lite": {
+  "score": 0.74,
+  "confidence": 0.74
+ },
+ "Bach": {
+  "score": 0.89,
+  "confidence": 0.56
+ },
+ "lime": {
+  "score": 0.65,
+  "confidence": 0.68
+ },
+ "Expectations": {
+  "score": 1.96,
+  "confidence": 0.38
+ },
+ "FORT": {
+  "score": 1.42,
+  "confidence": 0.31
+ },
+ "FUTS": {
+  "score": 0.99,
+  "confidence": 0.51
+ },
+ "ObjexxFTK UnitTest": {
+  "score": 0.3,
+  "confidence": 0.86
+ },
+ "RK Test": {
+  "score": 0.66,
+  "confidence": 0.68
+ },
+ "WHITE": {
+  "score": 2.34,
+  "confidence": 0.17
+ },
+ "RestQA": {
+  "score": 0.49,
+  "confidence": 0.78
+ },
+ "Cram": {
+  "score": 0.83,
+  "confidence": 0.58
+ },
+ "Galen Framework": {
+  "score": 0.85,
+  "confidence": 0.73
+ },
+ "JavaTest harness": {
+  "score": 0.74,
+  "confidence": 0.74
+ },
+ "Linux Desktop Testing Project (LDTP)": {
+  "score": 0.41,
+  "confidence": 0.8
+ },
+ "TestStand": {
+  "score": 1.05,
+  "confidence": 0.76
+ },
+ "Balder": {
+  "score": 0.65,
+  "confidence": 0.7
+ },
+ "Dapp.tools": {
+  "score": 0.78,
+  "confidence": 0.74
+ },
+ "Suitest": {
+  "score": 1.76,
+  "confidence": 0.42
+ },
+ "SureAssert": {
+  "score": 0.69,
+  "confidence": 0.68
+ },
+ "TBrun": {
+  "score": 1.55,
+  "confidence": 0.24
+ },
+ "TPT": {
+  "score": 1.2,
+  "confidence": 0.62
+ },
+ "Test::DBUnit": {
+  "score": 1.13,
+  "confidence": 0.74
+ },
+ "FReT": {
+  "score": 0.98,
+  "confidence": 0.52
+ },
+ "Legland's MUnit": {
+  "score": 0.88,
+  "confidence": 0.57
+ },
+ "TestIt": {
+  "score": 0.89,
+  "confidence": 0.66
+ },
+ "CyberTiggyr Test": {
+  "score": 0.25,
+  "confidence": 0.9
+ },
+ "LBRTW UT": {
+  "score": 1.51,
+  "confidence": 0.24
+ },
+ "Quality Gate One Studio": {
+  "score": 0.35,
+  "confidence": 0.84
+ },
+ "Topaz for Total Test": {
+  "score": 0.53,
+  "confidence": 0.74
+ },
+ "Athena": {
+  "score": 0.69,
+  "confidence": 0.67
+ },
+ "Puppetry": {
+  "score": 1.92,
+  "confidence": 0.38
+ },
+ "AutoTester": {
+  "score": 0.87,
+  "confidence": 0.57
+ },
+ "ECATT": {
+  "score": 0.42,
+  "confidence": 0.8
+ },
+ "Eggplant Functional": {
+  "score": 0.85,
+  "confidence": 0.77
+ },
+ "Java Device Test Suite": {
+  "score": 0.48,
+  "confidence": 0.77
+ },
+ "Testinfra": {
+  "score": 1.61,
+  "confidence": 0.6
+ },
+ "UVVM": {
+  "score": 0.5,
+  "confidence": 0.74
+ },
+ "gocheck": {
+  "score": 1.53,
+  "confidence": 0.64
+ },
+ "gopter": {
+  "score": 2.18,
+  "confidence": 0.3
+ },
+ "utest": {
+  "score": 1.69,
+  "confidence": 0.52
+ },
+ "uvu": {
+  "score": 1.24,
+  "confidence": 0.73
  }
 }

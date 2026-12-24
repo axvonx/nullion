@@ -1,10 +1,19 @@
 {
  "measured": "2026-12-01",
  "since": "2024-12-01",
- "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "hn": "local copy of Hacker News, indexed 2026-12-22",
  "tide": {
-  "wiki": 0.587,
-  "hn": 0.84
+  "wiki": 0.582,
+  "hn": 0.831
  },
- "rises": {}
+ "rises": {
+  "P^NP": {
+   "how": "solo",
+   "signals": "hn \"p^np\": 483 in the two years to 2024-12, 873 since (666 of them in the last 12 months), by 339 people before and 623 since in 377 threads"
+  },
+  "P parallel NP": {
+   "how": "solo",
+   "signals": "hn \"p^np||\": 483 in the two years to 2024-12, 873 since (666 of them in the last 12 months), by 339 people before and 623 since in 377 threads"
+  }
+ }
 }

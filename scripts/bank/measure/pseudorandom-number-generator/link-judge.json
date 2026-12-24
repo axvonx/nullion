@@ -18,5 +18,10 @@
   "title": "RC4",
   "verdict": "own",
   "about": "RC4 stream cipher and its keystream generator"
+ },
+ "Rule 30": {
+  "title": "Rule_30",
+  "verdict": "own",
+  "about": "Rule 30 cellular automaton, used as a pseudorandom number generator"
  }
 }

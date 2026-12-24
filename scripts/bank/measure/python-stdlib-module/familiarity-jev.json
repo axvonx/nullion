@@ -1278,5 +1278,393 @@
  "xml.sax.xmlreader": {
   "score": 0.87,
   "confidence": 0.74
+ },
+ "distutils.command.bdist": {
+  "score": 0.37,
+  "confidence": 0.82
+ },
+ "distutils.command.build": {
+  "score": 0.61,
+  "confidence": 0.7
+ },
+ "distutils.command.build_py": {
+  "score": 0.44,
+  "confidence": 0.78
+ },
+ "distutils.command.check": {
+  "score": 0.41,
+  "confidence": 0.79
+ },
+ "distutils.command.clean": {
+  "score": 0.51,
+  "confidence": 0.76
+ },
+ "distutils.command.register": {
+  "score": 0.48,
+  "confidence": 0.78
+ },
+ "distutils.command.sdist": {
+  "score": 0.56,
+  "confidence": 0.74
+ },
+ "distutils.log": {
+  "score": 0.91,
+  "confidence": 0.56
+ },
+ "posixfile": {
+  "score": 0.41,
+  "confidence": 0.8
+ },
+ "sha": {
+  "score": 2.73,
+  "confidence": 0.31
+ },
+ "xml.sax.expatreader": {
+  "score": 0.61,
+  "confidence": 0.7
+ },
+ "xml.etree.ElementInclude": {
+  "score": 1.41,
+  "confidence": 0.56
+ },
+ "FrameWork": {
+  "score": 0.76,
+  "confidence": 0.62
+ },
+ "MacOS": {
+  "score": 0.83,
+  "confidence": 0.6
+ },
+ "autoGIL": {
+  "score": 0.15,
+  "confidence": 0.95
+ },
+ "distutils.ccompiler": {
+  "score": 0.69,
+  "confidence": 0.67
+ },
+ "distutils.command.build_ext": {
+  "score": 0.43,
+  "confidence": 0.8
+ },
+ "distutils.dir_util": {
+  "score": 0.7,
+  "confidence": 0.67
+ },
+ "distutils.extension": {
+  "score": 0.86,
+  "confidence": 0.68
+ },
+ "distutils.sysconfig": {
+  "score": 0.73,
+  "confidence": 0.65
+ },
+ "findertools": {
+  "score": 1.93,
+  "confidence": 0.26
+ },
+ "sgmllib": {
+  "score": 0.46,
+  "confidence": 0.78
+ },
+ "sunaudiodev": {
+  "score": 0.22,
+  "confidence": 0.89
+ },
+ "gl": {
+  "score": 0.75,
+  "confidence": 0.62
+ },
+ "MimeWriter": {
+  "score": 0.51,
+  "confidence": 0.76
+ },
+ "distutils.emxccompiler": {
+  "score": 0.43,
+  "confidence": 0.8
+ },
+ "distutils.errors": {
+  "score": 0.72,
+  "confidence": 0.64
+ },
+ "distutils.fancy_getopt": {
+  "score": 0.31,
+  "confidence": 0.86
+ },
+ "distutils.file_util": {
+  "score": 0.68,
+  "confidence": 0.66
+ },
+ "distutils.filelist": {
+  "score": 0.46,
+  "confidence": 0.78
+ },
+ "distutils.msvccompiler": {
+  "score": 0.24,
+  "confidence": 0.88
+ },
+ "distutils.text_file": {
+  "score": 0.49,
+  "confidence": 0.78
+ },
+ "distutils.unixccompiler": {
+  "score": 0.43,
+  "confidence": 0.79
+ },
+ "dl": {
+  "score": 0.78,
+  "confidence": 0.62
+ },
+ "flp": {
+  "score": 1.4,
+  "confidence": 0.3
+ },
+ "fm": {
+  "score": 1.92,
+  "confidence": 0.26
+ },
+ "fpectl": {
+  "score": 0.26,
+  "confidence": 0.88
+ },
+ "fpformat": {
+  "score": 0.33,
+  "confidence": 0.86
+ },
+ "future_builtins": {
+  "score": 0.56,
+  "confidence": 0.74
+ },
+ "hotshot.stats": {
+  "score": 0.33,
+  "confidence": 0.86
+ },
+ "htmllib": {
+  "score": 1.42,
+  "confidence": 0.56
+ },
+ "mhlib": {
+  "score": 0.49,
+  "confidence": 0.74
+ },
+ "mimify": {
+  "score": 1.38,
+  "confidence": 0.34
+ },
+ "multifile": {
+  "score": 0.47,
+  "confidence": 0.77
+ },
+ "timing": {
+  "score": 0.52,
+  "confidence": 0.76
+ },
+ "tkinter.tix": {
+  "score": 0.52,
+  "confidence": 0.74
+ },
+ "user": {
+  "score": 1.69,
+  "confidence": 0.43
+ },
+ "PixMapWrapper": {
+  "score": 0.2,
+  "confidence": 0.94
+ },
+ "aepack": {
+  "score": 0.9,
+  "confidence": 0.54
+ },
+ "aetools": {
+  "score": 0.25,
+  "confidence": 0.89
+ },
+ "aetypes": {
+  "score": 1.17,
+  "confidence": 0.45
+ },
+ "applesingle": {
+  "score": 0.38,
+  "confidence": 0.82
+ },
+ "compiler.ast": {
+  "score": 0.52,
+  "confidence": 0.76
+ },
+ "compiler.visitor": {
+  "score": 0.56,
+  "confidence": 0.74
+ },
+ "distutils.archive_util": {
+  "score": 0.57,
+  "confidence": 0.73
+ },
+ "distutils.bcppcompiler": {
+  "score": 0.16,
+  "confidence": 0.94
+ },
+ "distutils.cmd": {
+  "score": 0.64,
+  "confidence": 0.7
+ },
+ "distutils.command.bdist_dumb": {
+  "score": 0.25,
+  "confidence": 0.88
+ },
+ "distutils.command.bdist_msi": {
+  "score": 0.33,
+  "confidence": 0.85
+ },
+ "distutils.command.bdist_packager": {
+  "score": 0.25,
+  "confidence": 0.88
+ },
+ "distutils.command.bdist_rpm": {
+  "score": 0.26,
+  "confidence": 0.88
+ },
+ "distutils.command.bdist_wininst": {
+  "score": 0.23,
+  "confidence": 0.89
+ },
+ "distutils.command.build_clib": {
+  "score": 0.32,
+  "confidence": 0.86
+ },
+ "distutils.command.build_scripts": {
+  "score": 0.37,
+  "confidence": 0.83
+ },
+ "distutils.command.config": {
+  "score": 0.33,
+  "confidence": 0.86
+ },
+ "distutils.command.install_data": {
+  "score": 0.37,
+  "confidence": 0.82
+ },
+ "distutils.command.install_headers": {
+  "score": 0.26,
+  "confidence": 0.88
+ },
+ "distutils.command.install_lib": {
+  "score": 0.36,
+  "confidence": 0.83
+ },
+ "distutils.command.install_scripts": {
+  "score": 0.38,
+  "confidence": 0.82
+ },
+ "distutils.cygwinccompiler": {
+  "score": 0.22,
+  "confidence": 0.89
+ },
+ "distutils.debug": {
+  "score": 0.49,
+  "confidence": 0.77
+ },
+ "distutils.dep_util": {
+  "score": 0.37,
+  "confidence": 0.83
+ },
+ "StringIO": {
+  "score": 3.07,
+  "confidence": 0.36
+ },
+ "encodings": {
+  "score": 1.93,
+  "confidence": 0.45
+ },
+ "binhex": {
+  "score": 0.59,
+  "confidence": 0.72
+ },
+ "commands": {
+  "score": 2.17,
+  "confidence": 0.24
+ },
+ "formatter": {
+  "score": 1.57,
+  "confidence": 0.48
+ },
+ "md5": {
+  "score": 3.66,
+  "confidence": 0.29
+ },
+ "sets": {
+  "score": 2.08,
+  "confidence": 0.26
+ },
+ "distutils.command.install": {
+  "score": 0.6,
+  "confidence": 0.71
+ },
+ "distutils.dist": {
+  "score": 0.71,
+  "confidence": 0.64
+ },
+ "ctypes.wintypes": {
+  "score": 0.84,
+  "confidence": 0.73
+ },
+ "urllib.response": {
+  "score": 1.76,
+  "confidence": 0.54
+ },
+ "cStringIO": {
+  "score": 0.87,
+  "confidence": 0.59
+ },
+ "distutils.core": {
+  "score": 1.58,
+  "confidence": 0.61
+ },
+ "distutils.spawn": {
+  "score": 0.9,
+  "confidence": 0.68
+ },
+ "distutils.util": {
+  "score": 0.6,
+  "confidence": 0.72
+ },
+ "distutils.version": {
+  "score": 1.01,
+  "confidence": 0.72
+ },
+ "lib2to3": {
+  "score": 0.97,
+  "confidence": 0.75
+ },
+ "macostools": {
+  "score": 1.31,
+  "confidence": 0.57
+ },
+ "macpath": {
+  "score": 0.45,
+  "confidence": 0.78
+ },
+ "parser": {
+  "score": 2.13,
+  "confidence": 0.29
+ },
+ "popen2": {
+  "score": 0.95,
+  "confidence": 0.66
+ },
+ "symbol": {
+  "score": 1.95,
+  "confidence": 0.36
+ },
+ "Bastion": {
+  "score": 0.94,
+  "confidence": 0.51
+ },
+ "CGIHTTPServer": {
+  "score": 1.21,
+  "confidence": 0.65
+ },
+ "distutils.command": {
+  "score": 0.76,
+  "confidence": 0.62
  }
 }

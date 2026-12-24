@@ -150,5 +150,57 @@
  "psrdnoise": {
   "score": 0.85,
   "confidence": 0.7
+ },
+ "Wavelet turbulence": {
+  "score": 0.65,
+  "confidence": 0.74
+ },
+ "Squirrel noise": {
+  "score": 0.66,
+  "confidence": 0.67
+ },
+ "Anisotropic noise": {
+  "score": 1.0,
+  "confidence": 0.76
+ },
+ "Better gradient noise": {
+  "score": 1.34,
+  "confidence": 0.56
+ },
+ "Local random-phase noise": {
+  "score": 0.79,
+  "confidence": 0.64
+ },
+ "Swiss turbulence": {
+  "score": 0.41,
+  "confidence": 0.8
+ },
+ "Texton noise": {
+  "score": 0.36,
+  "confidence": 0.82
+ },
+ "Jordan turbulence": {
+  "score": 0.48,
+  "confidence": 0.77
+ },
+ "Alligator noise": {
+  "score": 0.31,
+  "confidence": 0.84
+ },
+ "Bitangent noise": {
+  "score": 0.33,
+  "confidence": 0.85
+ },
+ "Cyclostationary Gabor noise": {
+  "score": 0.09,
+  "confidence": 0.96
+ },
+ "Lattice convolution noise": {
+  "score": 0.86,
+  "confidence": 0.72
+ },
+ "Uber noise": {
+  "score": 0.63,
+  "confidence": 0.68
  }
 }

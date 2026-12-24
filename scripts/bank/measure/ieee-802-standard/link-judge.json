@@ -63,5 +63,20 @@
   "title": "Precision_Time_Protocol",
   "verdict": "parent",
   "about": "PTP, IEEE 1588; 802.1AS is a profile of it"
+ },
+ "IEEE 802": {
+  "title": "IEEE_802",
+  "verdict": "own",
+  "about": "IEEE 802 LAN/MAN standards committee and project"
+ },
+ "IEEE 802.1AS": {
+  "title": "Precision_Time_Protocol",
+  "verdict": "parent",
+  "about": "Precision Time Protocol, which 802.1AS profiles"
+ },
+ "IEEE 802.11bn": {
+  "title": "Wi-Fi_8",
+  "verdict": "own",
+  "about": "Wi-Fi 8, IEEE 802.11bn wireless standard"
  }
 }

@@ -32,11 +32,6 @@ id: linux-network-interface-type · domain: os-systems · status: approved
 - Token Ring | IEEE 802.5 | Token ring network | 802.5 | 802.5 network (auto)
 - geneve | Generic Network Virtualization Encapsulation | Generic Networking Virtualization Encapsulation (auto)
 - AX.25 (auto)
-- 6pack (auto)
-- AP/VLAN (auto)
-- Cisco HDLC | cHDLC (auto)
-- P2P-device (auto)
-- bnep | Bluetooth Network Encapsulation Protocol (auto)
 - IrDA | Infrared Data Association (auto)
 
 ## Heisenbug
@@ -87,6 +82,11 @@ id: linux-network-interface-type · domain: os-systems · status: approved
 - L2TP Ethernet | l2tpeth (auto)
 - bpqether (auto)
 - HIPPI | High-Performance Parallel Interface (auto)
+- 6pack (auto)
+- AP/VLAN (auto)
+- Cisco HDLC | cHDLC (auto)
+- P2P-device (auto)
+- bnep | Bluetooth Network Encapsulation Protocol (auto)
 
 ## Bit Flip
 - eql

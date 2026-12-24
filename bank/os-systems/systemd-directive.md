@@ -70,17 +70,9 @@ id: systemd-directive · domain: os-systems · status: approved
 
 ## Memory leak
 - Timestamping (auto)
-- IOReadBandwidthMax (auto)
-- IOWriteBandwidthMax (auto)
 
 ## Race condition
 - Symlinks (auto)
-- BlockIODeviceWeight (auto)
-- BlockIOReadBandwidth (auto)
-- BlockIOWriteBandwidth (auto)
-- IOReadIOPSMax (auto)
-- IOWriteIOPSMax (auto)
-- StartupCPUShares (auto)
 
 ## Heisenbug
 - AcceptFileDescriptors (auto)
@@ -528,6 +520,14 @@ id: systemd-directive · domain: os-systems · status: approved
 - MountImage (auto)
 - IODeviceLatencyTargetSec (auto)
 - StartupBlockIOWeight (auto)
+- IOReadBandwidthMax (auto)
+- IOWriteBandwidthMax (auto)
+- BlockIODeviceWeight (auto)
+- BlockIOReadBandwidth (auto)
+- BlockIOWriteBandwidth (auto)
+- IOReadIOPSMax (auto)
+- IOWriteIOPSMax (auto)
+- StartupCPUShares (auto)
 
 ## Bit Flip
 - RemoveIPC

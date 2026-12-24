@@ -1,6 +1,6 @@
 # Recency: bluetooth-profile (Name a Bluetooth profile)
 
-55 answers (the owner's picks left out), compared with themselves two years ago. Nothing here edits the bank: `score.py --recency --apply` does, for the lines in section 1.
+90 answers (the owner's picks left out), compared with themselves two years ago. Nothing here edits the bank: `score.py --recency --apply` does, for the lines in section 1.
 
 ## 1. Lifted one tier by a confirmed rise (0; 0 would move in the bank)
 
@@ -14,8 +14,9 @@
 ## 4. Fallen (report only, by the owner's rule) (0)
 
 
-## 5. An article with tier-moving traffic and no Hacker News mention ever (0): the right article?
+## 5. An article with tier-moving traffic and no Hacker News mention ever (1): the right article?
 
+- **HCRP** — article Bluetooth, 47,980 readers a month; queries ['hcrp', 'hardcopy cable replacement profile']
 
 ## 6. Answers no query can find (1)
 

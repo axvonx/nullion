@@ -12,6 +12,9 @@ id: post-quantum-signature-scheme · domain: hardware-security-history · status
   note: Fast-Fourier Lattice-based Compact Signatures — the NTRU pick everyone reaches for after Dilithium.
 - Lamport (auto)
 
+## Memory leak
+- TESLA (auto)
+
 ## Race condition
 - LESS | Linear Equivalence Signature Scheme (auto)
 - pqNTRUSign (auto)
@@ -27,13 +30,6 @@ id: post-quantum-signature-scheme · domain: hardware-security-history · status
 - HORS | Hash to Obtain Random Subset (auto)
 - SFLASH (auto)
 - Stern signature scheme (auto)
-- Aigis-sig (auto)
-- FLASH (auto)
-- GMSS | Generalized Merkle Signature Scheme (auto)
-- GPV (auto)
-- MQ-Sign (auto)
-- QUARTZ (auto)
-- TESLA (auto)
 
 ## Heisenbug
 - CROSS | Codes and Restricted Objects Signature Scheme (auto)
@@ -122,6 +118,12 @@ id: post-quantum-signature-scheme · domain: hardware-security-history · status
 - SQIPrime (auto)
 - TTS | Tame Transformation Signature (auto)
 - enTTS | Enhanced Tame Transformation Signature (auto)
+- Aigis-sig (auto)
+- FLASH (auto)
+- GMSS | Generalized Merkle Signature Scheme (auto)
+- GPV (auto)
+- MQ-Sign (auto)
+- QUARTZ (auto)
 
 ## Bit Flip
 - SQIsign

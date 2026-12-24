@@ -462,5 +462,353 @@
  "/dev/stdout": {
   "score": 3.08,
   "confidence": 0.48
+ },
+ "/dev/xen/gntdev": {
+  "score": 0.22,
+  "confidence": 0.9
+ },
+ "/dev/xen/privcmd": {
+  "score": 0.23,
+  "confidence": 0.9
+ },
+ "/dev/xen/xenbus": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "/dev/X0R": {
+  "score": 1.31,
+  "confidence": 0.35
+ },
+ "/dev/capi20": {
+  "score": 0.33,
+  "confidence": 0.85
+ },
+ "/dev/infiniband/rdma_cm": {
+  "score": 0.25,
+  "confidence": 0.87
+ },
+ "/dev/nvme-fabrics": {
+  "score": 0.61,
+  "confidence": 0.7
+ },
+ "/dev/rawctl": {
+  "score": 0.5,
+  "confidence": 0.76
+ },
+ "/dev/ubi_ctrl": {
+  "score": 0.36,
+  "confidence": 0.83
+ },
+ "/dev/vcsu": {
+  "score": 0.71,
+  "confidence": 0.64
+ },
+ "/dev/acpi_thermal_rel": {
+  "score": 0.61,
+  "confidence": 0.7
+ },
+ "/dev/acrn_hsm": {
+  "score": 0.18,
+  "confidence": 0.91
+ },
+ "/dev/binderfs/binder-control": {
+  "score": 0.23,
+  "confidence": 0.89
+ },
+ "/dev/chsc": {
+  "score": 0.07,
+  "confidence": 0.98
+ },
+ "/dev/crypto/nx-gzip": {
+  "score": 0.23,
+  "confidence": 0.88
+ },
+ "/dev/dlm-monitor": {
+  "score": 0.27,
+  "confidence": 0.87
+ },
+ "/dev/dlm_plock": {
+  "score": 0.18,
+  "confidence": 0.92
+ },
+ "/dev/dxg": {
+  "score": 0.42,
+  "confidence": 0.82
+ },
+ "/dev/freefall": {
+  "score": 0.47,
+  "confidence": 0.8
+ },
+ "/dev/hmcdrv": {
+  "score": 0.3,
+  "confidence": 0.85
+ },
+ "/dev/hsmp": {
+  "score": 0.23,
+  "confidence": 0.9
+ },
+ "/dev/isst_interface": {
+  "score": 0.29,
+  "confidence": 0.88
+ },
+ "/dev/megaraid_sas_ioctl_node": {
+  "score": 0.22,
+  "confidence": 0.9
+ },
+ "/dev/opal-prd": {
+  "score": 0.17,
+  "confidence": 0.92
+ },
+ "/dev/papr-vpd": {
+  "score": 0.18,
+  "confidence": 0.93
+ },
+ "/dev/binder": {
+  "score": 1.04,
+  "confidence": 0.67
+ },
+ "/dev/zfs": {
+  "score": 1.07,
+  "confidence": 0.68
+ },
+ "/dev/dri/renderD128": {
+  "score": 1.31,
+  "confidence": 0.68
+ },
+ "/dev/snd/seq": {
+  "score": 0.9,
+  "confidence": 0.68
+ },
+ "/dev/vsock": {
+  "score": 1.01,
+  "confidence": 0.7
+ },
+ "/dev/alarm": {
+  "score": 0.68,
+  "confidence": 0.66
+ },
+ "/dev/ashmem": {
+  "score": 0.88,
+  "confidence": 0.68
+ },
+ "/dev/ion": {
+  "score": 0.49,
+  "confidence": 0.78
+ },
+ "/dev/nvidia-modeset": {
+  "score": 0.84,
+  "confidence": 0.76
+ },
+ "/dev/nvidia-uvm": {
+  "score": 0.98,
+  "confidence": 0.76
+ },
+ "/dev/vboxdrv": {
+  "score": 1.11,
+  "confidence": 0.76
+ },
+ "/dev/vboxguest": {
+  "score": 0.96,
+  "confidence": 0.78
+ },
+ "/dev/vmci": {
+  "score": 0.79,
+  "confidence": 0.75
+ },
+ "/dev/cpu_dma_latency": {
+  "score": 0.27,
+  "confidence": 0.88
+ },
+ "/dev/kfd": {
+  "score": 0.51,
+  "confidence": 0.74
+ },
+ "/dev/sev": {
+  "score": 0.33,
+  "confidence": 0.83
+ },
+ "/dev/sgx_enclave": {
+  "score": 0.27,
+  "confidence": 0.87
+ },
+ "/dev/snd/timer": {
+  "score": 1.24,
+  "confidence": 0.68
+ },
+ "/dev/ublk-control": {
+  "score": 0.4,
+  "confidence": 0.82
+ },
+ "/dev/udmabuf": {
+  "score": 0.44,
+  "confidence": 0.78
+ },
+ "/dev/vga_arbiter": {
+  "score": 0.39,
+  "confidence": 0.82
+ },
+ "/dev/vhci": {
+  "score": 0.63,
+  "confidence": 0.7
+ },
+ "/dev/cachefiles": {
+  "score": 0.56,
+  "confidence": 0.73
+ },
+ "/dev/cros_ec": {
+  "score": 0.59,
+  "confidence": 0.72
+ },
+ "/dev/dlm-control": {
+  "score": 0.27,
+  "confidence": 0.88
+ },
+ "/dev/dma_heap/system": {
+  "score": 0.42,
+  "confidence": 0.8
+ },
+ "/dev/ecryptfs": {
+  "score": 0.91,
+  "confidence": 0.55
+ },
+ "/dev/gpiomem": {
+  "score": 0.77,
+  "confidence": 0.72
+ },
+ "/dev/hwbinder": {
+  "score": 0.48,
+  "confidence": 0.78
+ },
+ "/dev/iommu": {
+  "score": 0.92,
+  "confidence": 0.68
+ },
+ "/dev/mpt2ctl": {
+  "score": 0.43,
+  "confidence": 0.8
+ },
+ "/dev/mpt3ctl": {
+  "score": 0.41,
+  "confidence": 0.81
+ },
+ "/dev/mshv": {
+  "score": 0.28,
+  "confidence": 0.88
+ },
+ "/dev/nitro_enclaves": {
+  "score": 0.29,
+  "confidence": 0.88
+ },
+ "/dev/ntsync": {
+  "score": 0.63,
+  "confidence": 0.72
+ },
+ "/dev/nvidia-uvm-tools": {
+  "score": 0.54,
+  "confidence": 0.73
+ },
+ "/dev/pkey": {
+  "score": 0.48,
+  "confidence": 0.77
+ },
+ "/dev/sev-guest": {
+  "score": 0.18,
+  "confidence": 0.92
+ },
+ "/dev/sgx_provision": {
+  "score": 0.18,
+  "confidence": 0.92
+ },
+ "/dev/sgx_vepc": {
+  "score": 0.16,
+  "confidence": 0.93
+ },
+ "/dev/tdx_guest": {
+  "score": 0.18,
+  "confidence": 0.92
+ },
+ "/dev/uleds": {
+  "score": 0.94,
+  "confidence": 0.53
+ },
+ "/dev/vboxdrvu": {
+  "score": 0.72,
+  "confidence": 0.73
+ },
+ "/dev/vboxnetctl": {
+  "score": 0.78,
+  "confidence": 0.72
+ },
+ "/dev/vchiq": {
+  "score": 0.42,
+  "confidence": 0.8
+ },
+ "/dev/vcio": {
+  "score": 0.79,
+  "confidence": 0.74
+ },
+ "/dev/vduse/control": {
+  "score": 0.18,
+  "confidence": 0.93
+ },
+ "/dev/vhost-scsi": {
+  "score": 0.63,
+  "confidence": 0.7
+ },
+ "/dev/xen/evtchn": {
+  "score": 0.36,
+  "confidence": 0.82
+ },
+ "/dev/xen/gntalloc": {
+  "score": 0.21,
+  "confidence": 0.9
+ },
+ "/dev/surface/aggregator": {
+  "score": 0.27,
+  "confidence": 0.86
+ },
+ "/dev/uv": {
+  "score": 0.53,
+  "confidence": 0.75
+ },
+ "/dev/vc-mem": {
+  "score": 0.5,
+  "confidence": 0.74
+ },
+ "/dev/vcsm": {
+  "score": 0.39,
+  "confidence": 0.82
+ },
+ "/dev/vcsm-cma": {
+  "score": 0.21,
+  "confidence": 0.9
+ },
+ "/dev/vmcp": {
+  "score": 0.31,
+  "confidence": 0.86
+ },
+ "/dev/vndbinder": {
+  "score": 0.39,
+  "confidence": 0.83
+ },
+ "/dev/wmi/dell-smbios": {
+  "score": 0.37,
+  "confidence": 0.84
+ },
+ "/dev/xen/hypercall": {
+  "score": 0.25,
+  "confidence": 0.89
+ },
+ "/dev/xen/xenbus_backend": {
+  "score": 0.2,
+  "confidence": 0.91
+ },
+ "/dev/xt_qtaguid": {
+  "score": 0.23,
+  "confidence": 0.89
+ },
+ "/dev/z90crypt": {
+  "score": 0.57,
+  "confidence": 0.74
  }
 }

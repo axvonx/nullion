@@ -790,5 +790,825 @@
  "1K ZX Chess": {
   "score": 0.63,
   "confidence": 0.68
+ },
+ "Chessmaster": {
+  "score": 2.1,
+  "confidence": 0.39
+ },
+ "Sargon": {
+  "score": 1.37,
+  "confidence": 0.64
+ },
+ "20Q": {
+  "score": 2.1,
+  "confidence": 0.57
+ },
+ "Tesseract": {
+  "score": 2.18,
+  "confidence": 0.6
+ },
+ "GNU Chess": {
+  "score": 1.88,
+  "confidence": 0.48
+ },
+ "Rybka": {
+  "score": 1.88,
+  "confidence": 0.63
+ },
+ "EURISKO": {
+  "score": 0.71,
+  "confidence": 0.66
+ },
+ "Stanley": {
+  "score": 1.29,
+  "confidence": 0.34
+ },
+ "ID3": {
+  "score": 1.95,
+  "confidence": 0.48
+ },
+ "C4.5": {
+  "score": 1.94,
+  "confidence": 0.45
+ },
+ "SpamAssassin": {
+  "score": 2.78,
+  "confidence": 0.54
+ },
+ "WolframAlpha": {
+  "score": 3.28,
+  "confidence": 0.3
+ },
+ "Babel Fish": {
+  "score": 2.81,
+  "confidence": 0.36
+ },
+ "OPS5": {
+  "score": 0.72,
+  "confidence": 0.63
+ },
+ "CALO": {
+  "score": 0.9,
+  "confidence": 0.7
+ },
+ "Chess Titans": {
+  "score": 1.72,
+  "confidence": 0.57
+ },
+ "Colossus Chess": {
+  "score": 1.24,
+  "confidence": 0.68
+ },
+ "Samuel Checkers-playing Program": {
+  "score": 1.26,
+  "confidence": 0.62
+ },
+ "Sjeng": {
+  "score": 1.01,
+  "confidence": 0.73
+ },
+ "AARON": {
+  "score": 1.03,
+  "confidence": 0.76
+ },
+ "WebCrow": {
+  "score": 0.39,
+  "confidence": 0.8
+ },
+ "CuneiForm": {
+  "score": 0.49,
+  "confidence": 0.76
+ },
+ "GNU Backgammon": {
+  "score": 1.02,
+  "confidence": 0.76
+ },
+ "GOCR": {
+  "score": 0.9,
+  "confidence": 0.71
+ },
+ "Kismet": {
+  "score": 1.24,
+  "confidence": 0.73
+ },
+ "Toledo Nanochess": {
+  "score": 0.63,
+  "confidence": 0.71
+ },
+ "Zillions of Games": {
+  "score": 0.98,
+  "confidence": 0.69
+ },
+ "EQP": {
+  "score": 0.51,
+  "confidence": 0.76
+ },
+ "Pocket Fritz": {
+  "score": 1.26,
+  "confidence": 0.68
+ },
+ "Speaktoit": {
+  "score": 0.94,
+  "confidence": 0.74
+ },
+ "Chess Champion 2175": {
+  "score": 1.07,
+  "confidence": 0.46
+ },
+ "Chess Player 2150": {
+  "score": 1.0,
+  "confidence": 0.5
+ },
+ "Fidelity Ultimate Chess Challenge": {
+  "score": 1.05,
+  "confidence": 0.64
+ },
+ "Fritz and Chesster": {
+  "score": 1.45,
+  "confidence": 0.53
+ },
+ "Kasparov Chessmate": {
+  "score": 1.74,
+  "confidence": 0.15
+ },
+ "Kasparov's Gambit": {
+  "score": 0.83,
+  "confidence": 0.6
+ },
+ "Virtual Chess 64": {
+  "score": 0.99,
+  "confidence": 0.49
+ },
+ "Virtual Kasparov": {
+  "score": 1.03,
+  "confidence": 0.6
+ },
+ "Crazy Stone": {
+  "score": 0.89,
+  "confidence": 0.58
+ },
+ "Dipmeter Advisor": {
+  "score": 0.25,
+  "confidence": 0.9
+ },
+ "DART": {
+  "score": 1.1,
+  "confidence": 0.61
+ },
+ "FOIL": {
+  "score": 0.71,
+  "confidence": 0.65
+ },
+ "Golem": {
+  "score": 0.81,
+  "confidence": 0.6
+ },
+ "Iamus": {
+  "score": 0.52,
+  "confidence": 0.74
+ },
+ "LOLITA": {
+  "score": 0.78,
+  "confidence": 0.62
+ },
+ "Lisp-based Intelligent Software Agents": {
+  "score": 0.4,
+  "confidence": 0.82
+ },
+ "Mindpixel": {
+  "score": 0.3,
+  "confidence": 0.86
+ },
+ "MontyLingua": {
+  "score": 0.42,
+  "confidence": 0.8
+ },
+ "Progol": {
+  "score": 0.84,
+  "confidence": 0.74
+ },
+ "Sigma knowledge engineering environment": {
+  "score": 0.32,
+  "confidence": 0.84
+ },
+ "Spike": {
+  "score": 1.22,
+  "confidence": 0.35
+ },
+ "SNARC": {
+  "score": 0.2,
+  "confidence": 0.92
+ },
+ "TAUM": {
+  "score": 0.35,
+  "confidence": 0.84
+ },
+ "Zappa": {
+  "score": 0.94,
+  "confidence": 0.52
+ },
+ "PROPHET": {
+  "score": 0.43,
+  "confidence": 0.81
+ },
+ "YAGO": {
+  "score": 1.08,
+  "confidence": 0.72
+ },
+ "Grandmaster Chess": {
+  "score": 2.44,
+  "confidence": 0.12
+ },
+ "Knowledge-Based Software Assistant": {
+  "score": 0.46,
+  "confidence": 0.78
+ },
+ "MAD-SLIP": {
+  "score": 0.54,
+  "confidence": 0.76
+ },
+ "MASON": {
+  "score": 0.91,
+  "confidence": 0.57
+ },
+ "Theorem Proving System": {
+  "score": 0.55,
+  "confidence": 0.74
+ },
+ "Ringo": {
+  "score": 0.65,
+  "confidence": 0.71
+ },
+ "The Eureka": {
+  "score": 1.4,
+  "confidence": 0.29
+ },
+ "ACRONYM": {
+  "score": 1.33,
+  "confidence": 0.36
+ },
+ "BACON": {
+  "score": 1.23,
+  "confidence": 0.38
+ },
+ "BlackBox": {
+  "score": 0.89,
+  "confidence": 0.57
+ },
+ "Boss": {
+  "score": 1.52,
+  "confidence": 0.24
+ },
+ "CARMEN": {
+  "score": 0.91,
+  "confidence": 0.53
+ },
+ "CHORAL": {
+  "score": 0.64,
+  "confidence": 0.68
+ },
+ "Chaff": {
+  "score": 0.9,
+  "confidence": 0.68
+ },
+ "DLV": {
+  "score": 0.59,
+  "confidence": 0.72
+ },
+ "Emily Howell": {
+  "score": 0.48,
+  "confidence": 0.77
+ },
+ "Eurotra": {
+  "score": 0.22,
+  "confidence": 0.9
+ },
+ "Freddy": {
+  "score": 0.91,
+  "confidence": 0.53
+ },
+ "FreeLing": {
+  "score": 0.89,
+  "confidence": 0.7
+ },
+ "Fuego": {
+  "score": 1.18,
+  "confidence": 0.6
+ },
+ "GIZA++": {
+  "score": 0.97,
+  "confidence": 0.68
+ },
+ "GRASP": {
+  "score": 1.16,
+  "confidence": 0.44
+ },
+ "Gecode": {
+  "score": 0.74,
+  "confidence": 0.64
+ },
+ "Glaurung": {
+  "score": 0.52,
+  "confidence": 0.76
+ },
+ "LAMA": {
+  "score": 1.24,
+  "confidence": 0.36
+ },
+ "LUNAR": {
+  "score": 0.72,
+  "confidence": 0.65
+ },
+ "LingPipe": {
+  "score": 0.8,
+  "confidence": 0.72
+ },
+ "METEO": {
+  "score": 0.78,
+  "confidence": 0.62
+ },
+ "MINSTREL": {
+  "score": 0.75,
+  "confidence": 0.71
+ },
+ "MOOS": {
+  "score": 1.0,
+  "confidence": 0.5
+ },
+ "MiniSat": {
+  "score": 1.09,
+  "confidence": 0.72
+ },
+ "Orocos": {
+  "score": 0.49,
+  "confidence": 0.76
+ },
+ "Quackle": {
+  "score": 0.78,
+  "confidence": 0.7
+ },
+ "Simplify": {
+  "score": 1.34,
+  "confidence": 0.32
+ },
+ "Stanford CoreNLP": {
+  "score": 1.74,
+  "confidence": 0.55
+ },
+ "TALE-SPIN": {
+  "score": 0.78,
+  "confidence": 0.7
+ },
+ "TLPlan": {
+  "score": 0.41,
+  "confidence": 0.82
+ },
+ "The Many Faces of Go": {
+  "score": 1.08,
+  "confidence": 0.65
+ },
+ "The Painting Fool": {
+  "score": 0.83,
+  "confidence": 0.75
+ },
+ "Waldmeister": {
+  "score": 0.51,
+  "confidence": 0.76
+ },
+ "Yices": {
+  "score": 0.59,
+  "confidence": 0.72
+ },
+ "Zen": {
+  "score": 1.64,
+  "confidence": 0.17
+ },
+ "clasp": {
+  "score": 1.26,
+  "confidence": 0.54
+ },
+ "POLITICS": {
+  "score": 0.65,
+  "confidence": 0.7
+ },
+ "Apache OpenNLP": {
+  "score": 1.14,
+  "confidence": 0.71
+ },
+ "Chess Tiger": {
+  "score": 1.18,
+  "confidence": 0.68
+ },
+ "Chess Genius": {
+  "score": 1.73,
+  "confidence": 0.54
+ },
+ "ChipTest": {
+  "score": 0.38,
+  "confidence": 0.8
+ },
+ "CoJACK": {
+  "score": 0.89,
+  "confidence": 0.55
+ },
+ "ConceptNet": {
+  "score": 1.59,
+  "confidence": 0.62
+ },
+ "Evi": {
+  "score": 2.13,
+  "confidence": 0.2
+ },
+ "Festival Speech Synthesis System": {
+  "score": 1.13,
+  "confidence": 0.72
+ },
+ "Fruit": {
+  "score": 1.54,
+  "confidence": 0.21
+ },
+ "HIARCS": {
+  "score": 0.73,
+  "confidence": 0.72
+ },
+ "HiTech": {
+  "score": 0.49,
+  "confidence": 0.78
+ },
+ "Houdini": {
+  "score": 1.48,
+  "confidence": 0.25
+ },
+ "Infobot": {
+  "score": 1.32,
+  "confidence": 0.34
+ },
+ "Junior": {
+  "score": 1.23,
+  "confidence": 0.42
+ },
+ "KnightCap": {
+  "score": 0.73,
+  "confidence": 0.64
+ },
+ "Kotok-McCarthy": {
+  "score": 1.25,
+  "confidence": 0.4
+ },
+ "MENACE": {
+  "score": 1.29,
+  "confidence": 0.72
+ },
+ "Microchess": {
+  "score": 1.2,
+  "confidence": 0.68
+ },
+ "Shredder": {
+  "score": 1.83,
+  "confidence": 0.07
+ },
+ "True Knowledge": {
+  "score": 1.18,
+  "confidence": 0.7
+ },
+ "Turochamp": {
+  "score": 0.86,
+  "confidence": 0.58
+ },
+ "Video Chess": {
+  "score": 1.42,
+  "confidence": 0.59
+ },
+ "Harpy": {
+  "score": 0.79,
+  "confidence": 0.62
+ },
+ "CleverPath Aion Business Rules Expert": {
+  "score": 0.42,
+  "confidence": 0.8
+ },
+ "Open Mind Common Sense": {
+  "score": 1.11,
+  "confidence": 0.69
+ },
+ "Fairy-Max": {
+  "score": 0.86,
+  "confidence": 0.7
+ },
+ "Geometry Expert": {
+  "score": 0.62,
+  "confidence": 0.7
+ },
+ "Larch Prover": {
+  "score": 0.28,
+  "confidence": 0.88
+ },
+ "MChess Pro": {
+  "score": 1.14,
+  "confidence": 0.6
+ },
+ "Melomics": {
+  "score": 0.4,
+  "confidence": 0.8
+ },
+ "Socrates II": {
+  "score": 0.61,
+  "confidence": 0.7
+ },
+ "CARINE": {
+  "score": 0.8,
+  "confidence": 0.6
+ },
+ "Hoyle Majestic Chess": {
+  "score": 0.94,
+  "confidence": 0.64
+ },
+ "Kasparov's Immortal": {
+  "score": 0.68,
+  "confidence": 0.68
+ },
+ "Aleph": {
+  "score": 0.38,
+  "confidence": 0.82
+ },
+ "Anusaaraka": {
+  "score": 0.49,
+  "confidence": 0.77
+ },
+ "CuckooChess": {
+  "score": 0.7,
+  "confidence": 0.63
+ },
+ "D3web": {
+  "score": 0.49,
+  "confidence": 0.75
+ },
+ "GIDEON": {
+  "score": 0.51,
+  "confidence": 0.76
+ },
+ "INGENIAS": {
+  "score": 0.59,
+  "confidence": 0.7
+ },
+ "IPPOLIT": {
+  "score": 0.56,
+  "confidence": 0.74
+ },
+ "Ikarus": {
+  "score": 0.66,
+  "confidence": 0.68
+ },
+ "IsaPlanner": {
+  "score": 0.4,
+  "confidence": 0.82
+ },
+ "Jonny": {
+  "score": 0.59,
+  "confidence": 0.72
+ },
+ "Naum": {
+  "score": 0.43,
+  "confidence": 0.8
+ },
+ "Nemesis": {
+  "score": 1.3,
+  "confidence": 0.34
+ },
+ "PROWLER": {
+  "score": 0.84,
+  "confidence": 0.58
+ },
+ "REBEL": {
+  "score": 0.56,
+  "confidence": 0.74
+ },
+ "SmarThink": {
+  "score": 0.48,
+  "confidence": 0.76
+ },
+ "Socrates": {
+  "score": 1.15,
+  "confidence": 0.45
+ },
+ "KODIAK": {
+  "score": 0.81,
+  "confidence": 0.59
+ },
+ "MARGIE": {
+  "score": 1.14,
+  "confidence": 0.42
+ },
+ "MOPTRANS": {
+  "score": 0.39,
+  "confidence": 0.78
+ },
+ "MUMBLE": {
+  "score": 1.54,
+  "confidence": 0.2
+ },
+ "QUALM": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ "MoGo": {
+  "score": 0.97,
+  "confidence": 0.74
+ },
+ "PUFF": {
+  "score": 0.69,
+  "confidence": 0.66
+ },
+ "MOLGEN": {
+  "score": 0.36,
+  "confidence": 0.82
+ },
+ "Drools": {
+  "score": 1.48,
+  "confidence": 0.65
+ },
+ "Z3": {
+  "score": 1.57,
+  "confidence": 0.62
+ },
+ "Nqthm": {
+  "score": 0.47,
+  "confidence": 0.77
+ },
+ "ROS": {
+  "score": 1.71,
+  "confidence": 0.55
+ },
+ "SHOP": {
+  "score": 0.71,
+  "confidence": 0.64
+ },
+ "FF": {
+  "score": 0.8,
+  "confidence": 0.62
+ },
+ "CLARAty": {
+  "score": 0.52,
+  "confidence": 0.74
+ },
+ "Fast Downward": {
+  "score": 0.66,
+  "confidence": 0.68
+ },
+ "ABSTRIPS": {
+  "score": 0.74,
+  "confidence": 0.64
+ },
+ "NOAH": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "HSP": {
+  "score": 0.55,
+  "confidence": 0.73
+ },
+ "Player/Stage": {
+  "score": 1.5,
+  "confidence": 0.62
+ },
+ "OpenCog": {
+  "score": 0.83,
+  "confidence": 0.78
+ },
+ "EPIC": {
+  "score": 0.74,
+  "confidence": 0.63
+ },
+ "NARS": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ "Apertium": {
+  "score": 1.03,
+  "confidence": 0.76
+ },
+ "KL-ONE": {
+  "score": 0.61,
+  "confidence": 0.7
+ },
+ "CONNIVER": {
+  "score": 0.51,
+  "confidence": 0.77
+ },
+ "Mac Hack": {
+  "score": 0.82,
+  "confidence": 0.6
+ },
+ "ChessV": {
+  "score": 0.6,
+  "confidence": 0.72
+ },
+ "CilkChess": {
+  "score": 0.69,
+  "confidence": 0.68
+ },
+ "Cog": {
+  "score": 1.07,
+  "confidence": 0.5
+ },
+ "Strelka": {
+  "score": 0.68,
+  "confidence": 0.67
+ },
+ "SystemOnTPTP": {
+  "score": 0.31,
+  "confidence": 0.86
+ },
+ "POP-2": {
+  "score": 0.44,
+  "confidence": 0.79
+ },
+ "Caïssa": {
+  "score": 1.34,
+  "confidence": 0.6
+ },
+ "Cyber Chess": {
+  "score": 0.99,
+  "confidence": 0.5
+ },
+ "OBJ": {
+  "score": 0.88,
+  "confidence": 0.53
+ },
+ "Silver Star Chess": {
+  "score": 0.63,
+  "confidence": 0.68
+ },
+ "Handtalk": {
+  "score": 0.49,
+  "confidence": 0.76
+ },
+ "MEXICA": {
+  "score": 0.4,
+  "confidence": 0.82
+ },
+ "NONLIN": {
+  "score": 0.55,
+  "confidence": 0.74
+ },
+ "O-Plan": {
+  "score": 0.51,
+  "confidence": 0.76
+ },
+ "PAM": {
+  "score": 0.51,
+  "confidence": 0.76
+ },
+ "PROMT": {
+  "score": 1.6,
+  "confidence": 0.18
+ },
+ "SAINT": {
+  "score": 0.41,
+  "confidence": 0.81
+ },
+ "SAM": {
+  "score": 0.94,
+  "confidence": 0.7
+ },
+ "SATPLAN": {
+  "score": 0.66,
+  "confidence": 0.66
+ },
+ "SETHEO": {
+  "score": 0.86,
+  "confidence": 0.58
+ },
+ "SIPE": {
+  "score": 0.4,
+  "confidence": 0.8
+ },
+ "Smodels": {
+  "score": 0.47,
+  "confidence": 0.78
+ },
+ "UCPOP": {
+  "score": 0.48,
+  "confidence": 0.75
+ },
+ "VISIONS": {
+  "score": 0.69,
+  "confidence": 0.68
+ },
+ "VLFeat": {
+  "score": 0.85,
+  "confidence": 0.7
+ },
+ "VXL": {
+  "score": 0.64,
+  "confidence": 0.7
+ },
+ "WISARD": {
+  "score": 0.33,
+  "confidence": 0.85
+ },
+ "Absity": {
+  "score": 0.38,
+  "confidence": 0.82
  }
 }

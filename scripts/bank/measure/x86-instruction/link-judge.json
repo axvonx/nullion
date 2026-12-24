@@ -18,5 +18,10 @@
   "title": "Advanced_Vector_Extensions",
   "verdict": "parent",
   "about": "AVX SIMD extension that includes VZEROUPPER instruction"
+ },
+ "CPUID": {
+  "title": "CPUID",
+  "verdict": "own",
+  "about": "x86 CPUID instruction for processor identification"
  }
 }

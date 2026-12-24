@@ -1046,5 +1046,709 @@
  "XorMon": {
   "score": 0.3,
   "confidence": 0.86
+ },
+ "Geneos": {
+  "score": 1.42,
+  "confidence": 0.69
+ },
+ "Grafterm": {
+  "score": 1.2,
+  "confidence": 0.38
+ },
+ "Guance": {
+  "score": 1.38,
+  "confidence": 0.3
+ },
+ "Hubble": {
+  "score": 1.17,
+  "confidence": 0.38
+ },
+ "Kamon": {
+  "score": 1.77,
+  "confidence": 0.35
+ },
+ "Kapacitor": {
+  "score": 1.81,
+  "confidence": 0.64
+ },
+ "Kiali": {
+  "score": 1.14,
+  "confidence": 0.72
+ },
+ "Langfuse": {
+  "score": 1.06,
+  "confidence": 0.76
+ },
+ "Muscula": {
+  "score": 0.69,
+  "confidence": 0.66
+ },
+ "NexClipper": {
+  "score": 0.39,
+  "confidence": 0.82
+ },
+ "Observatorium": {
+  "score": 0.81,
+  "confidence": 0.6
+ },
+ "Pydantic Logfire": {
+  "score": 0.75,
+  "confidence": 0.76
+ },
+ "Scouter": {
+  "score": 1.12,
+  "confidence": 0.45
+ },
+ "Server Density": {
+  "score": 0.6,
+  "confidence": 0.69
+ },
+ "Stagemonitor": {
+  "score": 1.07,
+  "confidence": 0.71
+ },
+ "Tencent Cloud Log Service": {
+  "score": 1.42,
+  "confidence": 0.71
+ },
+ "WhaTap": {
+  "score": 1.75,
+  "confidence": 0.32
+ },
+ "JavaMelody": {
+  "score": 1.03,
+  "confidence": 0.78
+ },
+ "Nagstamon": {
+  "score": 1.44,
+  "confidence": 0.71
+ },
+ "RealOpInsight": {
+  "score": 0.68,
+  "confidence": 0.66
+ },
+ "Robusta": {
+  "score": 1.38,
+  "confidence": 0.6
+ },
+ "swagger-stats": {
+  "score": 0.85,
+  "confidence": 0.74
+ },
+ "Capsa": {
+  "score": 1.46,
+  "confidence": 0.24
+ },
+ "Cedexis Radar": {
+  "score": 0.63,
+  "confidence": 0.68
+ },
+ "Checkmate": {
+  "score": 0.77,
+  "confidence": 0.58
+ },
+ "Netflix Atlas": {
+  "score": 2.02,
+  "confidence": 0.45
+ },
+ "Azure Log Analytics": {
+  "score": 2.64,
+  "confidence": 0.68
+ },
+ "BMC PATROL": {
+  "score": 1.62,
+  "confidence": 0.61
+ },
+ "CA Unicenter": {
+  "score": 1.62,
+  "confidence": 0.61
+ },
+ "Chronosphere": {
+  "score": 0.63,
+  "confidence": 0.7
+ },
+ "Coroot": {
+  "score": 1.35,
+  "confidence": 0.72
+ },
+ "Dapper": {
+  "score": 2.05,
+  "confidence": 0.33
+ },
+ "Google Cloud Trace": {
+  "score": 2.04,
+  "confidence": 0.66
+ },
+ "Grafana Mimir": {
+  "score": 2.34,
+  "confidence": 0.6
+ },
+ "Grafana Tempo": {
+  "score": 1.98,
+  "confidence": 0.66
+ },
+ "M3": {
+  "score": 2.81,
+  "confidence": 0.46
+ },
+ "Monarch": {
+  "score": 0.84,
+  "confidence": 0.6
+ },
+ "Open-Falcon": {
+  "score": 1.83,
+  "confidence": 0.54
+ },
+ "OpenObserve": {
+  "score": 1.44,
+  "confidence": 0.72
+ },
+ "Pixie": {
+  "score": 0.97,
+  "confidence": 0.52
+ },
+ "Thanos": {
+  "score": 1.91,
+  "confidence": 0.03
+ },
+ "Alibaba Cloud Simple Log Service": {
+  "score": 1.29,
+  "confidence": 0.76
+ },
+ "Axiom": {
+  "score": 1.1,
+  "confidence": 0.46
+ },
+ "BetterDB Monitor": {
+  "score": 0.3,
+  "confidence": 0.86
+ },
+ "BlueWave Uptime": {
+  "score": 0.25,
+  "confidence": 0.91
+ },
+ "Cloudprober": {
+  "score": 1.33,
+  "confidence": 0.68
+ },
+ "ConSol OMD": {
+  "score": 1.33,
+  "confidence": 0.66
+ },
+ "Dash0": {
+  "score": 1.1,
+  "confidence": 0.65
+ },
+ "ElastAlert": {
+  "score": 2.07,
+  "confidence": 0.69
+ },
+ "ExplorViz": {
+  "score": 0.53,
+  "confidence": 0.76
+ },
+ "Performance Monitor": {
+  "score": 3.41,
+  "confidence": 0.59
+ },
+ "Server Monitor": {
+  "score": 3.31,
+  "confidence": 0.45
+ },
+ "Airbrake": {
+  "score": 1.98,
+  "confidence": 0.41
+ },
+ "Collectl": {
+  "score": 1.76,
+  "confidence": 0.56
+ },
+ "FlowMon": {
+  "score": 1.07,
+  "confidence": 0.62
+ },
+ "IPAudit": {
+  "score": 0.57,
+  "confidence": 0.72
+ },
+ "Observer": {
+  "score": 1.79,
+  "confidence": 0.45
+ },
+ "Raritan PowerIQ": {
+  "score": 0.73,
+  "confidence": 0.73
+ },
+ "NetVizura NetFlow Analyzer": {
+  "score": 1.14,
+  "confidence": 0.7
+ },
+ "Prometheus Alertmanager": {
+  "score": 2.71,
+  "confidence": 0.6
+ },
+ "Circonus": {
+  "score": 1.48,
+  "confidence": 0.68
+ },
+ "Elastic APM": {
+  "score": 2.47,
+  "confidence": 0.64
+ },
+ "Papertrail": {
+  "score": 2.23,
+  "confidence": 0.68
+ },
+ "AWS X-Ray": {
+  "score": 2.2,
+  "confidence": 0.68
+ },
+ "Azure Application Insights": {
+  "score": 2.78,
+  "confidence": 0.68
+ },
+ "Cortex": {
+  "score": 1.27,
+  "confidence": 0.36
+ },
+ "Firebase Crashlytics": {
+  "score": 2.66,
+  "confidence": 0.54
+ },
+ "IBM Cloud Monitoring": {
+  "score": 1.64,
+  "confidence": 0.65
+ },
+ "OCI Monitoring": {
+  "score": 1.19,
+  "confidence": 0.77
+ },
+ "Site24x7": {
+  "score": 2.49,
+  "confidence": 0.68
+ },
+ "TrackJS": {
+  "score": 0.87,
+  "confidence": 0.74
+ },
+ "Blue Matador": {
+  "score": 0.65,
+  "confidence": 0.7
+ },
+ "Grafana Cloud": {
+  "score": 3.05,
+  "confidence": 0.65
+ },
+ "Netflix Vector": {
+  "score": 0.97,
+  "confidence": 0.52
+ },
+ "LogDNA": {
+  "score": 1.76,
+  "confidence": 0.6
+ },
+ "StatsD": {
+  "score": 2.87,
+  "confidence": 0.76
+ },
+ "GlassWire": {
+  "score": 2.06,
+  "confidence": 0.72
+ },
+ "NetMedic": {
+  "score": 0.75,
+  "confidence": 0.62
+ },
+ "NetFlow Tracker": {
+  "score": 1.77,
+  "confidence": 0.55
+ },
+ "Noction Flow Analyzer": {
+  "score": 0.35,
+  "confidence": 0.84
+ },
+ "PingPlotter": {
+  "score": 2.03,
+  "confidence": 0.66
+ },
+ "SysUptime": {
+  "score": 1.03,
+  "confidence": 0.63
+ },
+ "VisualPulse": {
+  "score": 0.31,
+  "confidence": 0.88
+ },
+ "sFlow-RT": {
+  "score": 0.98,
+  "confidence": 0.74
+ },
+ "API Status Check": {
+  "score": 2.31,
+  "confidence": 0.31
+ },
+ "AthTek NetWalk Enterprise Edition": {
+  "score": 0.6,
+  "confidence": 0.71
+ },
+ "Interface Traffic Indicator": {
+  "score": 1.15,
+  "confidence": 0.4
+ },
+ "Oracle Enterprise Manager Ops Center": {
+  "score": 0.66,
+  "confidence": 0.73
+ },
+ "WHSR Host Uptime Monitor": {
+  "score": 0.57,
+  "confidence": 0.72
+ },
+ "ntopng": {
+  "score": 1.72,
+  "confidence": 0.6
+ },
+ "vnStat": {
+  "score": 1.88,
+  "confidence": 0.68
+ },
+ "Glowroot": {
+  "score": 1.08,
+  "confidence": 0.76
+ },
+ "Librato": {
+  "score": 1.67,
+  "confidence": 0.6
+ },
+ "Logz.io": {
+  "score": 2.31,
+  "confidence": 0.66
+ },
+ "Raygun": {
+  "score": 1.46,
+  "confidence": 0.64
+ },
+ "Rollbar": {
+  "score": 2.06,
+  "confidence": 0.68
+ },
+ "VictoriaMetrics": {
+  "score": 1.97,
+  "confidence": 0.68
+ },
+ "Humio": {
+  "score": 1.55,
+  "confidence": 0.66
+ },
+ "Alibaba Cloud CloudMonitor": {
+  "score": 1.48,
+  "confidence": 0.68
+ },
+ "Amazon Managed Service for Prometheus": {
+  "score": 1.86,
+  "confidence": 0.65
+ },
+ "SigNoz": {
+  "score": 1.76,
+  "confidence": 0.59
+ },
+ "Stackify": {
+  "score": 1.81,
+  "confidence": 0.66
+ },
+ "Beszel": {
+  "score": 1.28,
+  "confidence": 0.55
+ },
+ "Borgmon": {
+  "score": 1.84,
+  "confidence": 0.46
+ },
+ "CAT": {
+  "score": 1.53,
+  "confidence": 0.2
+ },
+ "Canopy": {
+  "score": 1.24,
+  "confidence": 0.53
+ },
+ "DeepFlow": {
+  "score": 0.93,
+  "confidence": 0.68
+ },
+ "Errbit": {
+  "score": 0.93,
+  "confidence": 0.74
+ },
+ "Freshping": {
+  "score": 1.69,
+  "confidence": 0.64
+ },
+ "GlitchTip": {
+  "score": 1.07,
+  "confidence": 0.74
+ },
+ "HyperDX": {
+  "score": 0.67,
+  "confidence": 0.66
+ },
+ "MonALISA": {
+  "score": 0.59,
+  "confidence": 0.7
+ },
+ "NetIQ AppManager": {
+  "score": 0.94,
+  "confidence": 0.75
+ },
+ "Scuba": {
+  "score": 1.72,
+  "confidence": 0.36
+ },
+ "Spong": {
+  "score": 0.87,
+  "confidence": 0.6
+ },
+ "SunNet Manager": {
+  "score": 0.74,
+  "confidence": 0.71
+ },
+ "Supermon": {
+  "score": 0.64,
+  "confidence": 0.68
+ },
+ "AppOptics": {
+  "score": 1.54,
+  "confidence": 0.66
+ },
+ "Arize Phoenix": {
+  "score": 0.98,
+  "confidence": 0.75
+ },
+ "Aspecto": {
+  "score": 1.08,
+  "confidence": 0.43
+ },
+ "Aternity": {
+  "score": 2.0,
+  "confidence": 0.42
+ },
+ "CoreDash": {
+  "score": 0.87,
+  "confidence": 0.58
+ },
+ "CronAlive": {
+  "score": 0.61,
+  "confidence": 0.7
+ },
+ "DataBuff": {
+  "score": 0.25,
+  "confidence": 0.9
+ },
+ "DataV": {
+  "score": 1.06,
+  "confidence": 0.5
+ },
+ "NetFlow Auditor": {
+  "score": 1.32,
+  "confidence": 0.7
+ },
+ "OPNET Panorama": {
+  "score": 0.56,
+  "confidence": 0.74
+ },
+ "trafd": {
+  "score": 1.68,
+  "confidence": 0.15
+ },
+ "BitDive": {
+  "score": 0.25,
+  "confidence": 0.9
+ },
+ "Eye-on Bandwidth": {
+  "score": 0.95,
+  "confidence": 0.53
+ },
+ "IR Collaborate": {
+  "score": 0.52,
+  "confidence": 0.74
+ },
+ "NetQoS VoIP Monitor": {
+  "score": 0.71,
+  "confidence": 0.72
+ },
+ "Prognosis": {
+  "score": 0.88,
+  "confidence": 0.56
+ },
+ "SMARTHawk 4": {
+  "score": 0.48,
+  "confidence": 0.76
+ },
+ "WebMetrics": {
+  "score": 0.65,
+  "confidence": 0.67
+ },
+ "WebWalk": {
+  "score": 0.43,
+  "confidence": 0.79
+ },
+ "ACE Live VoIP Monitoring": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "Aggregate Network Manager": {
+  "score": 0.81,
+  "confidence": 0.6
+ },
+ "Allegro Network Multimeter": {
+  "score": 0.49,
+  "confidence": 0.77
+ },
+ "Visual Performance Manager": {
+  "score": 0.75,
+  "confidence": 0.62
+ },
+ "pingometer": {
+  "score": 0.93,
+  "confidence": 0.55
+ },
+ "Atera": {
+  "score": 1.4,
+  "confidence": 0.67
+ },
+ "Hard Disk Sentinel": {
+  "score": 1.5,
+  "confidence": 0.68
+ },
+ "IBM Director": {
+  "score": 1.07,
+  "confidence": 0.74
+ },
+ "SIPNMS": {
+  "score": 1.93,
+  "confidence": 0.06
+ },
+ "OSSMon": {
+  "score": 0.6,
+  "confidence": 0.71
+ },
+ "Mackerel": {
+  "score": 1.14,
+  "confidence": 0.66
+ },
+ "NeDi": {
+  "score": 1.34,
+  "confidence": 0.66
+ },
+ "Perses": {
+  "score": 1.99,
+  "confidence": 0.31
+ },
+ "Seq": {
+  "score": 1.47,
+  "confidence": 0.7
+ },
+ "traceroot": {
+  "score": 2.33,
+  "confidence": 0.3
+ },
+ "Epsagon": {
+  "score": 1.27,
+  "confidence": 0.75
+ },
+ "Flapjack": {
+  "score": 0.79,
+  "confidence": 0.62
+ },
+ "Helicone": {
+  "score": 0.81,
+  "confidence": 0.74
+ },
+ "Instrumental": {
+  "score": 1.2,
+  "confidence": 0.38
+ },
+ "Kieker": {
+  "score": 0.88,
+  "confidence": 0.74
+ },
+ "Kloudfuse": {
+  "score": 0.19,
+  "confidence": 0.92
+ },
+ "KubeEye": {
+  "score": 0.56,
+  "confidence": 0.74
+ },
+ "Kuberhealthy": {
+  "score": 0.86,
+  "confidence": 0.77
+ },
+ "Laminar": {
+  "score": 0.56,
+  "confidence": 0.73
+ },
+ "Langtrace": {
+  "score": 0.6,
+  "confidence": 0.72
+ },
+ "Latitude": {
+  "score": 0.73,
+  "confidence": 0.64
+ },
+ "Measure": {
+  "score": 1.17,
+  "confidence": 0.41
+ },
+ "Micromegas": {
+  "score": 0.77,
+  "confidence": 0.64
+ },
+ "Monitive": {
+  "score": 0.69,
+  "confidence": 0.68
+ },
+ "MyPerf4J": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ "MyScale Telemetry": {
+  "score": 0.35,
+  "confidence": 0.84
+ },
+ "OpenLIT": {
+  "score": 0.91,
+  "confidence": 0.56
+ },
+ "Opik": {
+  "score": 0.88,
+  "confidence": 0.58
+ },
+ "Opserver": {
+  "score": 1.33,
+  "confidence": 0.66
+ },
+ "Opstrace": {
+  "score": 1.3,
+  "confidence": 0.73
+ },
+ "coffeesaint": {
+  "score": 0.53,
+  "confidence": 0.74
+ },
+ "exit1.dev": {
+  "score": 0.28,
+  "confidence": 0.86
+ },
+ "Nagdash": {
+  "score": 0.78,
+  "confidence": 0.62
+ },
+ "qryn": {
+  "score": 1.33,
+  "confidence": 0.32
+ },
+ "servicepilot": {
+  "score": 1.17,
+  "confidence": 0.64
  }
 }

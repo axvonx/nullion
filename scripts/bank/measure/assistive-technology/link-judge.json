@@ -13,5 +13,25 @@
   "title": "Refreshable_braille_display",
   "verdict": "own",
   "about": "Tactile device displaying braille characters from computer output"
+ },
+ "TDD": {
+  "title": "Telecommunications_device_for_the_deaf",
+  "verdict": "own",
+  "about": "Text telephone device for deaf users"
+ },
+ "Closed captioning": {
+  "title": "Closed_captioning",
+  "verdict": "own",
+  "about": "Displaying audio as on-screen text captions"
+ },
+ "on-screen keyboard": {
+  "title": "Virtual_keyboard",
+  "verdict": "own",
+  "about": "Software on-screen keyboard (virtual keyboard)"
+ },
+ "TextAloud": {
+  "title": "Speech_synthesis",
+  "verdict": "parent",
+  "about": "Artificial production of human speech generally"
  }
 }

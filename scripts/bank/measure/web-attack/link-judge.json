@@ -28,5 +28,20 @@
   "title": "Samy_(computer_worm)",
   "verdict": "own",
   "about": "Samy, the first major XSS worm, on MySpace"
+ },
+ "Padding oracle attack": {
+  "title": "Padding_oracle_attack",
+  "verdict": "own",
+  "about": "Padding oracle attack on CBC encryption"
+ },
+ "R.U.D.Y.": {
+  "title": "Slowloris_(cyber_attack)",
+  "verdict": "parent",
+  "about": "Slowloris, a related slow HTTP denial-of-service attack"
+ },
+ "XML bomb": {
+  "title": "Billion_laughs_attack",
+  "verdict": "own",
+  "about": "Billion laughs XML entity expansion denial-of-service attack"
  }
 }

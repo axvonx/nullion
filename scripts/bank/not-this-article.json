@@ -14,6 +14,9 @@
   ],
   "Q3BSP": [
    "Binary_space_partitioning"
+  ],
+  "USX": [
+   "U.S._Steel"
   ]
  },
  "acpi-table": {
@@ -34,6 +37,16 @@
    "Microkernel"
   ]
  },
+ "assistive-technology": {
+  "TextAloud": [
+   "Speech_synthesis"
+  ]
+ },
+ "bluetooth-profile": {
+  "HCRP": [
+   "Bluetooth"
+  ]
+ },
  "bootloader": {
   "Chameleon": [
    "Hackintosh"
@@ -45,6 +58,9 @@
   ],
   "Uncontrolled recursion": [
    "Recursion_(computer_science)"
+  ],
+  "Y10K problem": [
+   "Time_formatting_and_storage_bugs"
   ]
  },
  "bug-tracker": {
@@ -59,23 +75,70 @@
   ]
  },
  "build-tool": {
+  "Blade": [
+   "Blade"
+  ],
   "Rake": [
    "Rake_(tool)"
+  ],
+  "qmake": [
+   "Qt_(software)"
   ]
  },
  "bus-standard": {
   "Centronics": [
    "Parallel_port"
+  ],
+  "IPMB": [
+   "Intelligent_Platform_Management_Interface"
   ]
  },
  "chatbot": {
+  "Rufus": [
+   "Rufus_(software)"
+  ],
   "YouChat": [
    "You.com"
+  ]
+ },
+ "ci-service": {
+  "Bamboo": [
+   "Atlassian"
+  ],
+  "CruiseControl.rb": [
+   "Ruby_on_Rails"
+  ]
+ },
+ "classic-ai-program": {
+  "Houdini": [
+   "Houdini_(software)"
+  ],
+  "Moses": [
+   "Moses"
+  ]
+ },
+ "cms": {
+  "FluxBB": [
+   "Comparison_of_Internet_forum_software"
+  ],
+  "Netlify CMS": [
+   "Netlify"
+  ],
+  "RedDot": [
+   "OpenText"
+  ],
+  "Vox": [
+   "Vox_(website)"
   ]
  },
  "color-space": {
   "PAL/SECAM": [
    "PAL"
+  ]
+ },
+ "column-encoding-scheme": {
+  "frame of reference": [
+   "Frame_of_reference"
   ]
  },
  "compiler": {
@@ -108,9 +171,18 @@
  "computer-port": {
   "Edison plug": [
    "NEMA_connector"
+  ],
+  "NEMA 5-15": [
+   "NEMA_connector"
   ]
  },
  "computing-benchmark": {
+  "BEIR": [
+   "Information_retrieval"
+  ],
+  "Epoch Capabilities Index": [
+   "Benchmark_(computing)"
+  ],
   "plow": [
    "Plough"
   ]
@@ -120,9 +192,17 @@
    "Byzantine_fault"
   ]
  },
+ "copy-protection": {
+  "Steamworks": [
+   "Steam_(service)"
+  ]
+ },
  "cpu-side-channel-attack": {
   "PortSmash": [
    "Side-channel_attack"
+  ],
+  "Transient Scheduler Attacks": [
+   "Transportation_Security_Administration"
   ]
  },
  "cryptographic-hardness-assumption": {
@@ -142,9 +222,18 @@
   ],
   "file descriptor table": [
    "File_descriptor"
+  ],
+  "inversion list": [
+   "Data_structure"
   ]
  },
  "database": {
+  "GraphDB": [
+   "Graph_database"
+  ],
+  "Qdrant": [
+   "Vector_database"
+  ],
   "Snowflake": [
    "Snowflake_Inc."
   ]
@@ -152,6 +241,9 @@
  "defunct-computer-company": {
   "GoldStar": [
    "LG_Electronics"
+  ],
+  "Olivetti OPE": [
+   "Olivetti"
   ],
   "Philips Semiconductor": [
    "NXP_Semiconductors"
@@ -166,6 +258,12 @@
   ]
  },
  "display-technology": {
+  "Electrofluidic display": [
+   "Electronic_paper"
+  ],
+  "LED": [
+   "Light-emitting_diode"
+  ],
   "electrophoretic display": [
    "Electronic_paper"
   ]
@@ -176,11 +274,57 @@
   ]
  },
  "domain-specific-language": {
+  "APT": [
+   "APT_(software)"
+  ],
+  "Antimony": [
+   "Antimony"
+  ],
+  "Atom": [
+   "Atom_(text_editor)"
+  ],
+  "Bicep": [
+   "Biceps"
+  ],
+  "BioNetGen Language": [
+   "Bangladesh"
+  ],
+  "Cairo": [
+   "Cairo"
+  ],
+  "Comet": [
+   "Comet"
+  ],
+  "Cuneiform": [
+   "Cuneiform"
+  ],
+  "Dockerfile": [
+   "Docker_(software)"
+  ],
+  "Easytrieve": [
+   "Computer_Associates"
+  ],
+  "Flux": [
+   "Flux"
+  ],
+  "Futhark": [
+   "Runes"
+  ],
   "GDScript": [
    "Godot_(game_engine)"
   ],
+  "GameMaker Language": [
+   "GameMaker"
+  ],
   "Gherkin": [
-   "Cucumber_(software)"
+   "Cucumber_(software)",
+   "Pickled_cucumber"
+  ],
+  "Kappa": [
+   "Kappa"
+  ],
+  "Lasso": [
+   "Lasso"
   ],
   "Mallard": [
    "Mallard"
@@ -197,17 +341,44 @@
   "Natural": [
    "Nature"
   ],
+  "Nickel": [
+   "Nickel"
+  ],
   "Ninja": [
    "Ninja"
   ],
   "Ox": [
    "Ox"
   ],
+  "Sigma": [
+   "Sigma"
+  ],
   "Soufflé": [
    "Soufflé"
   ],
+  "Strudel": [
+   "Strudel"
+  ],
+  "Stylus": [
+   "Stylus"
+  ],
+  "Tritium": [
+   "Tritium"
+  ],
+  "Turtle": [
+   "Turtle"
+  ],
+  "Vega": [
+   "Vega"
+  ],
+  "Vimscript": [
+   "Vim_(text_editor)"
+  ],
   "WinBatch": [
    "List_of_programming_languages_by_type"
+  ],
+  "Yul": [
+   "Montréal–Trudeau_International_Airport"
   ],
   "sisu": [
    "Sisu"
@@ -265,6 +436,9 @@
   "Enforce": [
    "Bohemia_Interactive"
   ],
+  "Enfusion": [
+   "DayZ_(video_game)"
+  ],
   "Glacier": [
    "IO_Interactive"
   ],
@@ -287,6 +461,11 @@
    "Wolfenstein_3D"
   ]
  },
+ "git-hosting-service": {
+  "Bonobo Git Server": [
+   "Bonobo"
+  ]
+ },
  "gpu-microarchitecture": {
   "Graphcore IPU": [
    "Graphcore"
@@ -300,26 +479,58 @@
    "Beam_search"
   ]
  },
+ "graphics-api": {
+  "Cairo": [
+   "Cairo"
+  ]
+ },
  "graphics-card": {
+  "GH200": [
+   "Grace_Hopper"
+  ],
+  "GeForce GT 325M": [
+   "List_of_Nvidia_graphics_processing_units"
+  ],
   "Intel Extreme Graphics": [
    "List_of_Intel_graphics_processing_units"
   ],
   "Iris Xe Graphics": [
    "Intel_Xe"
+  ],
+  "Mali-T760": [
+   "Mali_(processor)"
+  ],
+  "Ponte Vecchio": [
+   "Polyvinyl_chloride"
   ]
  },
  "hardware-description-language": {
   "Amaranth": [
    "Amaranth"
   ],
+  "Confluence": [
+   "Confluence"
+  ],
   "Dahlia": [
    "Dahlia"
+  ],
+  "Hawk": [
+   "Hawk"
   ],
   "Lava": [
    "Lava"
   ],
+  "Quokka": [
+   "Quokka"
+  ],
+  "Sapper": [
+   "Sapper"
+  ],
   "Spade": [
    "Spade"
+  ],
+  "SpectreHDL": [
+   "Hardware_description_language"
   ],
   "Tangram": [
    "Tangram"
@@ -338,12 +549,32 @@
    "QNX"
   ]
  },
+ "ide": {
+  "Decoda": [
+   "Unknown_Worlds_Entertainment"
+  ],
+  "Windsurf": [
+   "Windsurfing"
+  ]
+ },
  "ieee-802-standard": {
   "802.1AS": [
+   "Precision_Time_Protocol"
+  ],
+  "IEEE 802.1AS": [
    "Precision_Time_Protocol"
   ]
  },
  "image-file-format": {
+  "ERDAS IMAGINE": [
+   "Hexagon_AB"
+  ],
+  "OpenDocument Graphics (ODG)": [
+   "OpenDocument"
+  ],
+  "RAF": [
+   "Royal_Air_Force"
+  ],
   "WPG": [
    "Winnipeg"
   ]
@@ -362,6 +593,9 @@
   ]
  },
  "intel-microarchitecture": {
+  "Wildcat Lake": [
+   "Panther_Lake_(microprocessor)"
+  ],
   "Yonah": [
    "Intel_Core"
   ]
@@ -377,6 +611,9 @@
  "javascript-engine": {
   "Chakra": [
    "Microsoft_Edge"
+  ],
+  "QuickJS": [
+   "List_of_JavaScript_engines"
   ]
  },
  "keyboard-layout": {
@@ -385,6 +622,14 @@
   ],
   "Hangul 2-set": [
    "Keyboard_layout"
+  ],
+  "Portuguese keyboard layout": [
+   "List_of_QWERTY_keyboard_language_variants"
+  ]
+ },
+ "language-feature": {
+  "Map": [
+   "Map"
   ]
  },
  "linux-boot-parameter": {
@@ -481,6 +726,9 @@
   ]
  },
  "linux-sysctl-key": {
+  "kernel.ctrl-alt-del": [
+   "Control-Alt-Delete"
+  ],
   "kernel.io_uring_disabled": [
    "Io_uring"
   ],
@@ -498,6 +746,9 @@
   "pipe": [
    "Pipeline_(Unix)"
   ],
+  "syscall": [
+   "System_call"
+  ],
   "tee": [
    "Tee_(command)"
   ]
@@ -513,11 +764,26 @@
   ]
  },
  "markup-language": {
+  "C-HTML": [
+   "I-mode"
+  ],
+  "Halibut": [
+   "Halibut"
+  ],
   "Mallard": [
    "Mallard"
   ],
   "Muse": [
    "Muses"
+  ],
+  "OBML": [
+   "Opera_Mini"
+  ],
+  "Pillar": [
+   "Column"
+  ],
+  "Pollen": [
+   "Pollen"
   ],
   "wikitext": [
    "Wiki"
@@ -528,20 +794,81 @@
    "Greedy_algorithm"
   ]
  },
+ "media-player": {
+  "Creative MediaSource": [
+   "Creative_Technology"
+  ],
+  "DivX Player": [
+   "DivX"
+  ],
+  "Poweramp": [
+   "Media_player_software"
+  ]
+ },
  "microprocessor": {
+  "AMD K7": [
+   "Athlon"
+  ],
+  "AMD Llano": [
+   "List_of_AMD_processors_with_3D_graphics"
+  ],
+  "AMD Raphael": [
+   "Ryzen"
+  ],
+  "AMD Raven Ridge": [
+   "AMD_APU"
+  ],
+  "ARM2": [
+   "List_of_ARM_processors"
+  ],
+  "Beckton": [
+   "Xeon"
+  ],
   "Cortex-M3": [
    "ARM_Cortex-M"
   ],
+  "Huawei Kunpeng 920": [
+   "HiSilicon"
+  ],
+  "Hygon Dhyana": [
+   "Epyc"
+  ],
+  "Knights Corner": [
+   "Xeon_Phi"
+  ],
+  "Mendocino": [
+   "Celeron"
+  ],
+  "Pentium MMX": [
+   "Pentium_(original)"
+  ],
+  "PowerPC 750": [
+   "PowerPC_7xx"
+  ],
   "Stanford MIPS": [
    "MIPS_architecture"
+  ],
+  "Temash": [
+   "Jaguar_(microarchitecture)"
   ],
   "Xtensa": [
    "Tensilica"
   ]
  },
+ "mobile-operating-system": {
+  "HarmonyOS NEXT": [
+   "HarmonyOS_5"
+  ],
+  "Indus OS": [
+   "Indus_Appstore"
+  ]
+ },
  "monitoring-system": {
   "Sentry": [
    "Sentry_(monitoring_system)"
+  ],
+  "Thanos": [
+   "Thanos"
   ]
  },
  "multiplication-algorithm": {
@@ -556,6 +883,9 @@
   ]
  },
  "music-software": {
+  "Nanoloop": [
+   "Music_tracker"
+  ],
   "Reaper": [
    "Creeper_and_Reaper"
   ]
@@ -564,11 +894,17 @@
   "Bitcoin protocol": [
    "Bitcoin"
   ],
+  "DNS-Based Service Discovery (DNS-SD)": [
+   "Zero-configuration_networking"
+  ],
   "EAPOL": [
    "IEEE_802.1X"
   ],
   "Fibre Channel Protocol": [
    "Fibre_Channel"
+  ],
+  "LACP": [
+   "Link_aggregation"
   ]
  },
  "neural-network-architecture": {
@@ -592,6 +928,9 @@
   ]
  },
  "operating-system": {
+  "AmigaOS 4.1": [
+   "AmigaOS_4"
+  ],
   "Amoeba": [
    "Amoeba"
   ],
@@ -676,6 +1015,12 @@
   "Pearl": [
    "Pearl"
   ],
+  "Perception": [
+   "Perception"
+  ],
+  "Pluto": [
+   "Pluto"
+  ],
   "Prologue": [
    "Prologue"
   ],
@@ -685,8 +1030,14 @@
   "Regret": [
    "Regret"
   ],
+  "Regulus": [
+   "Regulus"
+  ],
   "Replicant": [
    "Replicant"
+  ],
+  "RxDOS": [
+   "DOS"
   ],
   "Shrine": [
    "Shrine"
@@ -716,17 +1067,73 @@
    "Zeta"
   ]
  },
+ "orm": {
+  "Ming": [
+   "Ming_dynasty"
+  ],
+  "Mongoose": [
+   "Mongoose"
+  ],
+  "Orator": [
+   "Public_speaking"
+  ],
+  "ROM-rb": [
+   "Read-only_memory"
+  ],
+  "Sequel": [
+   "Sequel"
+  ],
+  "Storm": [
+   "Storm"
+  ],
+  "Toucan": [
+   "Toucan"
+  ]
+ },
  "payment-system": {
   "Accel": [
    "Accel_(company)"
   ],
   "Mercado Pago": [
    "MercadoLibre"
+  ],
+  "Mobile Suica": [
+   "Suica"
+  ]
+ },
+ "penetration-testing-tool": {
+  "Cisco Global Exploiter": [
+   "Kali_Linux"
+  ],
+  "Crowbar": [
+   "Crowbar"
+  ],
+  "Ruler": [
+   "Ruler"
+  ],
+  "Sherlock": [
+   "Sherlock_(software)"
+  ],
+  "harpoon": [
+   "Harpoon"
+  ],
+  "sickle": [
+   "Sickle"
+  ]
+ },
+ "portable-media-player": {
+  "Talkgirl": [
+   "Talkboy"
   ]
  },
  "post-quantum-signature-scheme": {
   "ML-DSA": [
    "Lattice-based_cryptography"
+  ]
+ },
+ "process-vm": {
+  "QuickJS": [
+   "List_of_JavaScript_engines"
   ]
  },
  "programming-contest": {
@@ -755,6 +1162,9 @@
   ],
   "Artemis": [
    "Artemis"
+  ],
+  "Azure Bicep": [
+   "Biceps"
   ],
   "Beef": [
    "Beef"
@@ -801,6 +1211,12 @@
   "Dragon": [
    "Dragon"
   ],
+  "Easytrieve Plus": [
+   "Computer_Associates"
+  ],
+  "Elf": [
+   "Elf"
+  ],
   "Elvish": [
    "Elvish_languages"
   ],
@@ -822,6 +1238,9 @@
   "GDScript": [
    "Godot_(game_engine)"
   ],
+  "GEL": [
+   "Genius"
+  ],
   "GNU epsilon": [
    "Epsilon"
   ],
@@ -835,16 +1254,19 @@
    "Genus"
   ],
   "Gherkin": [
-   "Cucumber_(software)"
+   "Cucumber_(software)",
+   "Pickled_cucumber"
   ],
   "Green": [
    "Green"
   ],
   "Guppy": [
-   "Quantinuum"
+   "Quantinuum",
+   "Guppy"
   ],
   "Hare": [
-   "Hare"
+   "Hare",
+   "Slavey_language"
   ],
   "Helium": [
    "Helium"
@@ -903,6 +1325,9 @@
   "NWScript": [
    "Neverwinter_Nights_(2002_video_game)"
   ],
+  "Natural": [
+   "Nature"
+  ],
   "Nice": [
    "Nice"
   ],
@@ -911,6 +1336,9 @@
   ],
   "Odin": [
    "Odin"
+  ],
+  "Oils": [
+   "Oil"
   ],
   "Oolong": [
    "Oolong"
@@ -981,6 +1409,9 @@
   "SuperNova": [
    "Supernova"
   ],
+  "Taxi": [
+   "Taxi"
+  ],
   "Torino": [
    "Turin"
   ],
@@ -996,11 +1427,20 @@
   "Virgil": [
    "Virgil"
   ],
+  "WinBatch": [
+   "List_of_programming_languages_by_type"
+  ],
   "Wren": [
    "Wren"
   ],
   "Yellow": [
    "Yellow"
+  ],
+  "Yul": [
+   "Montréal–Trudeau_International_Airport"
+  ],
+  "fish": [
+   "Fish"
   ],
   "minus": [
    "Plus_and_minus_signs"
@@ -1025,7 +1465,15 @@
    "Zero-knowledge_proof"
   ]
  },
+ "python-stdlib-module": {
+  "symbol": [
+   "Symbol"
+  ]
+ },
  "removable-storage": {
+  "DEC RX50": [
+   "Digital_Equipment_Corporation"
+  ],
   "Quick Disk": [
    "History_of_the_floppy_disk"
   ]
@@ -1039,6 +1487,20 @@
   ],
   "Priority scheduling": [
    "Scheduling_(computing)"
+  ]
+ },
+ "serialization-format": {
+  "BAML": [
+   "Bank_of_America"
+  ],
+  "URL-encoded form data": [
+   "Percent-encoding"
+  ],
+  "USD": [
+   "United_States_dollar"
+  ],
+  "XFDF": [
+   "PDF"
   ]
  },
  "simd-extension": {
@@ -1056,11 +1518,23 @@
   ]
  },
  "social-network": {
+  "Bonfire": [
+   "Bonfire"
+  ],
   "Diaspora": [
    "Diaspora"
   ],
   "Gaydar": [
    "Gaydar"
+  ],
+  "Mamba": [
+   "Mamba"
+  ],
+  "Tea": [
+   "Tea"
+  ],
+  "Vox": [
+   "Vox_(website)"
   ]
  },
  "socket-address-family": {
@@ -1089,6 +1563,9 @@
   ]
  },
  "software-metric": {
+  "Temporal coupling": [
+   "Coupling_(computer_programming)"
+  ],
   "mutation score": [
    "Mutation_testing"
   ],
@@ -1101,17 +1578,44 @@
    "Sorting_algorithm"
   ]
  },
+ "spreadsheet-function": {
+  "ERFC": [
+   "Error_function"
+  ]
+ },
  "static-analysis-tool": {
+  "SAST Online": [
+   "List_of_tools_for_static_code_analysis"
+  ],
   "mypy": [
    "Python_(programming_language)"
+  ],
+  "pycodestyle": [
+   "Python_(programming_language)"
+  ]
+ },
+ "static-site-generator": {
+  "Magneto": [
+   "Magneto"
   ]
  },
  "storage-engine": {
   "ColumnStore": [
    "MariaDB"
+  ],
+  "Plasma": [
+   "Cyan_Worlds"
+  ]
+ },
+ "stream-processing-system": {
+  "Tremor": [
+   "Tremor"
   ]
  },
  "string-matching-algorithm": {
+  "Brute Force algorithm": [
+   "Algorithm"
+  ],
   "Burrows-Wheeler search": [
    "Burrows–Wheeler_transform"
   ]
@@ -1119,6 +1623,16 @@
  "supercomputer-pre-2000": {
   "Berkeley NOW": [
    "Computer_cluster"
+  ]
+ },
+ "system-on-chip": {
+  "Microchip PIC": [
+   "PIC_microcontrollers"
+  ]
+ },
+ "terminal-emulator": {
+  "Telemate": [
+   "Terminal_emulator"
   ]
  },
  "testing-technique": {
@@ -1142,19 +1656,40 @@
  "timekeeping-bug": {
   "Year 10,000 problem": [
    "Time_formatting_and_storage_bugs"
+  ],
+  "Year 2100 problem": [
+   "Time_formatting_and_storage_bugs"
   ]
  },
  "top-level-domain": {
+  ".movie": [
+   "Top-level_domain"
+  ],
   ".pizza": [
    "Generic_top-level_domain"
+  ],
+  "Montblanc": [
+   "Montblanc_(company)"
   ]
  },
  "typeface": {
+  "Aharoni": [
+   "List_of_typefaces_included_with_Microsoft_Windows"
+  ],
+  "Apple Garamond": [
+   "Typography_of_Apple_Inc."
+  ],
   "Batang": [
    "Ming_typefaces"
   ],
+  "Brill": [
+   "Brill_Publishers"
+  ],
   "Century Catalogue": [
    "Century_type_family"
+  ],
+  "Gadugi": [
+   "Cherokee_syllabary"
   ],
   "Liberation Mono": [
    "Liberation_fonts"
@@ -1172,6 +1707,9 @@
   ],
   "line": [
    "Line_(software)"
+  ],
+  "restore": [
+   "List_of_DOS_commands"
   ],
   "ssh": [
    "Secure_Shell"
@@ -1193,9 +1731,20 @@
    "OpenBSD"
   ]
  },
+ "video-codec": {
+  "Snow": [
+   "FFmpeg"
+  ],
+  "Tarkin": [
+   "Ogg"
+  ]
+ },
  "video-game-console": {
   "Atari Home Pong": [
    "Pong"
+  ],
+  "OnLive Game System": [
+   "OnLive"
   ]
  },
  "video-game-console-1990s": {
@@ -1203,14 +1752,45 @@
    "TurboGrafx-16"
   ]
  },
+ "web-attack": {
+  "R.U.D.Y.": [
+   "Slowloris_(cyber_attack)"
+  ]
+ },
  "web-browser": {
+  "Firefox Lite": [
+   "Firefox_for_Android"
+  ],
+  "Perk": [
+   "Perk_(company)"
+  ],
   "Tor Browser": [
    "Tor_(network)"
+  ],
+  "Vanadium": [
+   "GrapheneOS"
+  ]
+ },
+ "web-framework": {
+  "Snap Framework": [
+   "Snap_(software)"
   ]
  },
  "wiki": {
+  "Bloodhound": [
+   "Bloodhound"
+  ],
   "Confluence": [
    "Confluence"
+  ],
+  "Esolang Wiki": [
+   "Esoteric_programming_language"
+  ],
+  "FlexWiki": [
+   "History_of_wikis"
+  ],
+  "Foam": [
+   "Foam"
   ],
   "Fossil": [
    "Fossil"
@@ -1218,8 +1798,17 @@
   "Gamepedia": [
    "Curse_LLC"
   ],
+  "Giant Bomb": [
+   "Giant_Bomb"
+  ],
   "Gollum": [
    "Gollum"
+  ],
+  "Guru": [
+   "Guru"
+  ],
+  "Infogalactic": [
+   "Vox_Day"
   ],
   "JotSpot": [
    "Google_Sites"
@@ -1230,14 +1819,29 @@
   "Miraheze": [
    "Wiki_hosting_service"
   ],
+  "MyWikiBiz": [
+   "Conflict-of-interest_editing_on_Wikipedia"
+  ],
   "Obsidian": [
    "Obsidian"
   ],
   "Phriction": [
    "Phabricator"
   ],
+  "Pixiv Encyclopedia": [
+   "Pixiv"
+  ],
   "Roam Research": [
    "Roam"
+  ],
+  "TipiWiki": [
+   "List_of_wiki_software"
+  ],
+  "Tomboy": [
+   "Tomboy"
+  ],
+  "Trilium Notes": [
+   "Trillium"
   ]
  },
  "window-manager": {
@@ -1254,9 +1858,26 @@
    "Common_Desktop_Environment"
   ]
  },
+ "windows-version": {
+  "Windows 10": [
+   "Windows_10_version_history"
+  ],
+  "Windows 11": [
+   "Windows_11_version_history"
+  ]
+ },
  "x86-cpu-feature-flag": {
   "1 GB pages": [
    "Page_(computer_memory)"
+  ],
+  "AMD Secure Memory Encryption": [
+   "Zen_(first_generation)"
+  ],
+  "APX": [
+   "X86"
+  ],
+  "CX8": [
+   "X86-64"
   ],
   "RDCL_NO": [
    "Meltdown_(security_vulnerability)"

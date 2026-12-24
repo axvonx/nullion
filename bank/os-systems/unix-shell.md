@@ -15,6 +15,7 @@ id: unix-shell · domain: os-systems · status: approved
 - csh | 44bsd-csh | C shell (auto)
 - nushell | Nu (auto)
 - PowerShell | PowerShell on Linux | pwsh | PowerShell Core | MSH | Monad shell | Microsoft PowerShell (auto)
+- xs (auto)
 
 ## Memory leak
 - elvish | elvish shell (auto)
@@ -23,7 +24,6 @@ id: unix-shell · domain: os-systems · status: approved
 - hotwire | Hotwire shell (auto)
 - rc | Plan 9 rc | Plan 9 shell | rc shell (auto)
 - Eshell | Emacs shell eshell (auto)
-- Cicada (auto)
 
 ## Race condition
 - mksh | MirBSD Korn shell | MirOS Korn shell | MirBSD ksh | MirOS ksh (auto)
@@ -41,10 +41,8 @@ id: unix-shell · domain: os-systems · status: approved
 - Mash | Another Mash Shell (auto)
 - Inferno shell | Inferno sh (auto)
 - rash (auto)
-- ksh2020 (auto)
-- lash (auto)
-- xs (auto)
 - Qshell (auto)
+- Cicada (auto)
 
 ## Heisenbug
 - ksh93 | ast-ksh | Korn shell 93 | ksh93u+m (auto)
@@ -99,6 +97,8 @@ id: unix-shell · domain: os-systems · status: approved
 - ksh86 (auto)
 - tksh (auto)
 - wksh (auto)
+- ksh2020 (auto)
+- lash (auto)
 
 ## Bit Flip
 - Thompson shell | v6shell | https://github.com/JNeitzel/v6shell

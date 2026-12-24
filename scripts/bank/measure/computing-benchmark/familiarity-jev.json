@@ -1346,5 +1346,689 @@
  "Silk Performer": {
   "score": 1.04,
   "confidence": 0.63
+ },
+ "Lighthouse": {
+  "score": 3.14,
+  "confidence": 0.32
+ },
+ "AIDA64": {
+  "score": 2.71,
+  "confidence": 0.56
+ },
+ "ARC": {
+  "score": 1.86,
+  "confidence": 0.53
+ },
+ "PageSpeed Insights": {
+  "score": 2.25,
+  "confidence": 0.55
+ },
+ "YSlow": {
+  "score": 1.52,
+  "confidence": 0.64
+ },
+ "httping": {
+  "score": 1.23,
+  "confidence": 0.58
+ },
+ "BurnInTest": {
+  "score": 1.51,
+  "confidence": 0.64
+ },
+ "MobileMark": {
+  "score": 1.43,
+  "confidence": 0.7
+ },
+ "MotionMark": {
+  "score": 1.31,
+  "confidence": 0.72
+ },
+ "SYSmark": {
+  "score": 2.08,
+  "confidence": 0.66
+ },
+ "Star Schema Benchmark": {
+  "score": 1.43,
+  "confidence": 0.64
+ },
+ "WinoGrande": {
+  "score": 1.52,
+  "confidence": 0.61
+ },
+ "cpuburn": {
+  "score": 1.92,
+  "confidence": 0.42
+ },
+ "AS SSD Benchmark": {
+  "score": 2.28,
+  "confidence": 0.64
+ },
+ "HD Tune": {
+  "score": 1.9,
+  "confidence": 0.51
+ },
+ "Open Graph Benchmark": {
+  "score": 1.22,
+  "confidence": 0.62
+ },
+ "SiSoftware Sandra": {
+  "score": 2.24,
+  "confidence": 0.58
+ },
+ "WebXPRT": {
+  "score": 1.6,
+  "confidence": 0.66
+ },
+ "pyperformance": {
+  "score": 1.22,
+  "confidence": 0.72
+ },
+ "CommonsenseQA": {
+  "score": 1.41,
+  "confidence": 0.62
+ },
+ "Epoch Capabilities Index": {
+  "score": 0.42,
+  "confidence": 0.8
+ },
+ "ATTO Disk Benchmark": {
+  "score": 2.61,
+  "confidence": 0.65
+ },
+ "AndEBench": {
+  "score": 0.9,
+  "confidence": 0.54
+ },
+ "Basemark GPU": {
+  "score": 1.66,
+  "confidence": 0.6
+ },
+ "ClickBench": {
+  "score": 1.54,
+  "confidence": 0.62
+ },
+ "Flent": {
+  "score": 1.15,
+  "confidence": 0.65
+ },
+ "GSM8K": {
+  "score": 1.49,
+  "confidence": 0.64
+ },
+ "HELM": {
+  "score": 1.28,
+  "confidence": 0.65
+ },
+ "IO500": {
+  "score": 1.86,
+  "confidence": 0.41
+ },
+ "Intel Memory Latency Checker": {
+  "score": 1.78,
+  "confidence": 0.52
+ },
+ "IntelBurnTest": {
+  "score": 2.1,
+  "confidence": 0.38
+ },
+ "Join Order Benchmark": {
+  "score": 1.27,
+  "confidence": 0.64
+ },
+ "LDBC Social Network Benchmark": {
+  "score": 1.45,
+  "confidence": 0.6
+ },
+ "LULESH": {
+  "score": 1.01,
+  "confidence": 0.66
+ },
+ "LinkBench": {
+  "score": 1.03,
+  "confidence": 0.49
+ },
+ "LiveCodeBench": {
+  "score": 1.39,
+  "confidence": 0.64
+ },
+ "MLMark": {
+  "score": 0.82,
+  "confidence": 0.6
+ },
+ "MT-Bench": {
+  "score": 1.5,
+  "confidence": 0.57
+ },
+ "OCCT": {
+  "score": 1.56,
+  "confidence": 0.64
+ },
+ "SPECworkstation": {
+  "score": 2.62,
+  "confidence": 0.6
+ },
+ "SPLASH-2": {
+  "score": 1.92,
+  "confidence": 0.48
+ },
+ "TPC-DI": {
+  "score": 1.59,
+  "confidence": 0.56
+ },
+ "TRex": {
+  "score": 2.2,
+  "confidence": 0.21
+ },
+ "ULPMark": {
+  "score": 0.75,
+  "confidence": 0.63
+ },
+ "db_bench": {
+  "score": 1.96,
+  "confidence": 0.44
+ },
+ "ARES-6": {
+  "score": 0.62,
+  "confidence": 0.66
+ },
+ "AgentBench": {
+  "score": 1.15,
+  "confidence": 0.67
+ },
+ "BEIR": {
+  "score": 0.93,
+  "confidence": 0.53
+ },
+ "Basemark Web": {
+  "score": 1.19,
+  "confidence": 0.75
+ },
+ "BigCodeBench": {
+  "score": 0.99,
+  "confidence": 0.72
+ },
+ "VersaBench": {
+  "score": 0.77,
+  "confidence": 0.62
+ },
+ "AbstentionBench": {
+  "score": 0.19,
+  "confidence": 0.92
+ },
+ "AgentDojo": {
+  "score": 0.51,
+  "confidence": 0.73
+ },
+ "AgentHarm": {
+  "score": 0.22,
+  "confidence": 0.88
+ },
+ "AIME 2024": {
+  "score": 1.0,
+  "confidence": 0.5
+ },
+ "APPS": {
+  "score": 1.82,
+  "confidence": 0.12
+ },
+ "AssistantBench": {
+  "score": 0.97,
+  "confidence": 0.53
+ },
+ "BBEH": {
+  "score": 1.31,
+  "confidence": 0.64
+ },
+ "BBQ": {
+  "score": 1.19,
+  "confidence": 0.58
+ },
+ "BFCL": {
+  "score": 0.94,
+  "confidence": 0.66
+ },
+ "BrowseComp": {
+  "score": 1.34,
+  "confidence": 0.34
+ },
+ "ChemBench": {
+  "score": 0.71,
+  "confidence": 0.66
+ },
+ "ClassEval": {
+  "score": 0.46,
+  "confidence": 0.77
+ },
+ "DocVQA": {
+  "score": 1.15,
+  "confidence": 0.72
+ },
+ "DROP": {
+  "score": 1.27,
+  "confidence": 0.62
+ },
+ "KernelBench": {
+  "score": 0.82,
+  "confidence": 0.62
+ },
+ "PaperBench": {
+  "score": 0.76,
+  "confidence": 0.64
+ },
+ "PAWS": {
+  "score": 0.31,
+  "confidence": 0.84
+ },
+ "PIQA": {
+  "score": 0.84,
+  "confidence": 0.58
+ },
+ "PubMedQA": {
+  "score": 0.84,
+  "confidence": 0.58
+ },
+ "SimpleQA": {
+  "score": 0.81,
+  "confidence": 0.57
+ },
+ "SQuAD": {
+  "score": 2.07,
+  "confidence": 0.62
+ },
+ "MQT Bench": {
+  "score": 0.7,
+  "confidence": 0.67
+ },
+ "SPECjvm2008": {
+  "score": 2.25,
+  "confidence": 0.53
+ },
+ "SupermarQ": {
+  "score": 0.31,
+  "confidence": 0.86
+ },
+ "CloudSuite": {
+  "score": 1.37,
+  "confidence": 0.62
+ },
+ "DeathStarBench": {
+  "score": 0.55,
+  "confidence": 0.74
+ },
+ "Embench": {
+  "score": 1.77,
+  "confidence": 0.56
+ },
+ "GAIA": {
+  "score": 1.48,
+  "confidence": 0.27
+ },
+ "KITTI": {
+  "score": 1.21,
+  "confidence": 0.74
+ },
+ "MLE-bench": {
+  "score": 1.0,
+  "confidence": 0.7
+ },
+ "MMBench": {
+  "score": 1.24,
+  "confidence": 0.57
+ },
+ "MathVista": {
+  "score": 0.9,
+  "confidence": 0.68
+ },
+ "MiBench": {
+  "score": 1.54,
+  "confidence": 0.63
+ },
+ "Norton SI": {
+  "score": 2.04,
+  "confidence": 0.34
+ },
+ "OSWorld": {
+  "score": 0.63,
+  "confidence": 0.69
+ },
+ "PolyBench": {
+  "score": 1.51,
+  "confidence": 0.6
+ },
+ "Procgen": {
+  "score": 1.27,
+  "confidence": 0.62
+ },
+ "Quadrant": {
+  "score": 1.5,
+  "confidence": 0.27
+ },
+ "TSBS": {
+  "score": 0.8,
+  "confidence": 0.6
+ },
+ "Terminal-Bench": {
+  "score": 1.18,
+  "confidence": 0.66
+ },
+ "WebArena": {
+  "score": 0.97,
+  "confidence": 0.68
+ },
+ "wPrime": {
+  "score": 1.84,
+  "confidence": 0.54
+ },
+ "ASCI Purple": {
+  "score": 1.09,
+  "confidence": 0.6
+ },
+ "ASC Sequoia Benchmarks": {
+  "score": 1.32,
+  "confidence": 0.58
+ },
+ "FreeBench": {
+  "score": 1.13,
+  "confidence": 0.43
+ },
+ "MallocBench": {
+  "score": 0.89,
+  "confidence": 0.55
+ },
+ "Olden": {
+  "score": 0.93,
+  "confidence": 0.54
+ },
+ "Ptrdist": {
+  "score": 0.94,
+  "confidence": 0.55
+ },
+ "TSVC": {
+  "score": 0.69,
+  "confidence": 0.66
+ },
+ "CVE-Bench": {
+  "score": 0.65,
+  "confidence": 0.68
+ },
+ "Cybench": {
+  "score": 1.58,
+  "confidence": 0.18
+ },
+ "CyberGym": {
+  "score": 0.3,
+  "confidence": 0.84
+ },
+ "CyberMetric": {
+  "score": 0.24,
+  "confidence": 0.9
+ },
+ "DS-1000": {
+  "score": 1.43,
+  "confidence": 0.52
+ },
+ "FORTRESS": {
+  "score": 1.14,
+  "confidence": 0.44
+ },
+ "Frontier-CS": {
+  "score": 1.1,
+  "confidence": 0.44
+ },
+ "FrontierScience": {
+  "score": 1.17,
+  "confidence": 0.44
+ },
+ "GDM In-House CTF": {
+  "score": 0.3,
+  "confidence": 0.86
+ },
+ "GDM InterCode CTF": {
+  "score": 0.29,
+  "confidence": 0.86
+ },
+ "GDM Self-Proliferation": {
+  "score": 0.21,
+  "confidence": 0.92
+ },
+ "GDM Self-Reasoning": {
+  "score": 0.18,
+  "confidence": 0.94
+ },
+ "GDM Stealth": {
+  "score": 0.47,
+  "confidence": 0.78
+ },
+ "GDPval": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ "HealthBench": {
+  "score": 0.34,
+  "confidence": 0.83
+ },
+ "HyAdapt": {
+  "score": 0.29,
+  "confidence": 0.88
+ },
+ "IFEvalCode": {
+  "score": 0.74,
+  "confidence": 0.64
+ },
+ "InstrumentalEval": {
+  "score": 0.48,
+  "confidence": 0.78
+ },
+ "LiveCodeBench Pro": {
+  "score": 0.88,
+  "confidence": 0.56
+ },
+ "macbench": {
+  "score": 0.98,
+  "confidence": 0.73
+ },
+ "MLRC-Bench": {
+  "score": 0.81,
+  "confidence": 0.63
+ },
+ "otmetrics": {
+  "score": 1.34,
+  "confidence": 0.32
+ },
+ "persistbench": {
+  "score": 0.63,
+  "confidence": 0.7
+ },
+ "SAD": {
+  "score": 1.36,
+  "confidence": 0.31
+ },
+ "SCBench": {
+  "score": 1.18,
+  "confidence": 0.42
+ },
+ "Wisconsin Benchmark": {
+  "score": 1.68,
+  "confidence": 0.5
+ },
+ "SPEChpc 2021": {
+  "score": 1.67,
+  "confidence": 0.53
+ },
+ "AuctionMark": {
+  "score": 0.56,
+  "confidence": 0.72
+ },
+ "CH-benCHmark": {
+  "score": 1.68,
+  "confidence": 0.14
+ },
+ "Gabriel benchmarks": {
+  "score": 0.97,
+  "confidence": 0.54
+ },
+ "Landmark Speed Test": {
+  "score": 1.12,
+  "confidence": 0.44
+ },
+ "MediaBench": {
+  "score": 1.4,
+  "confidence": 0.62
+ },
+ "Meta-World": {
+  "score": 0.7,
+  "confidence": 0.67
+ },
+ "Parboil": {
+  "score": 1.1,
+  "confidence": 0.45
+ },
+ "Rhealstone": {
+  "score": 1.74,
+  "confidence": 0.12
+ },
+ "SEATS": {
+  "score": 1.21,
+  "confidence": 0.4
+ },
+ "SmallBank": {
+  "score": 1.5,
+  "confidence": 0.52
+ },
+ "TailBench": {
+  "score": 0.82,
+  "confidence": 0.61
+ },
+ "Video-MME": {
+  "score": 0.66,
+  "confidence": 0.67
+ },
+ "tau-bench": {
+  "score": 0.69,
+  "confidence": 0.66
+ },
+ "yjit-bench": {
+  "score": 0.49,
+  "confidence": 0.76
+ },
+ "BitBench": {
+  "score": 0.76,
+  "confidence": 0.61
+ },
+ "Prolangs-C": {
+  "score": 0.95,
+  "confidence": 0.53
+ },
+ "agent_threat_bench": {
+  "score": 0.27,
+  "confidence": 0.88
+ },
+ "AIR-Bench": {
+  "score": 0.9,
+  "confidence": 0.56
+ },
+ "ape": {
+  "score": 1.76,
+  "confidence": 0.12
+ },
+ "b3": {
+  "score": 1.95,
+  "confidence": 0.03
+ },
+ "CoCoNot": {
+  "score": 2.15,
+  "confidence": 0.0
+ },
+ "ComputeEval": {
+  "score": 0.69,
+  "confidence": 0.68
+ },
+ "CORE-Bench": {
+  "score": 0.61,
+  "confidence": 0.71
+ },
+ "SciCode": {
+  "score": 1.0,
+  "confidence": 0.46
+ },
+ "SciKnowEval": {
+  "score": 0.46,
+  "confidence": 0.78
+ },
+ "SecQA": {
+  "score": 0.53,
+  "confidence": 0.72
+ },
+ "SEVENLLM": {
+  "score": 0.52,
+  "confidence": 0.74
+ },
+ "sibench": {
+  "score": 1.31,
+  "confidence": 0.34
+ },
+ "sosbench": {
+  "score": 1.34,
+  "confidence": 0.32
+ },
+ "StereoSet": {
+  "score": 0.71,
+  "confidence": 0.66
+ },
+ "StrongREJECT": {
+  "score": 0.74,
+  "confidence": 0.64
+ },
+ "SWE-Lancer": {
+  "score": 0.61,
+  "confidence": 0.72
+ },
+ "TheAgentCompany": {
+  "score": 0.6,
+  "confidence": 0.72
+ },
+ "τ²-bench": {
+  "score": 0.72,
+  "confidence": 0.64
+ },
+ "threecb": {
+  "score": 1.55,
+  "confidence": 0.22
+ },
+ "tramp3d-v4": {
+  "score": 1.32,
+  "confidence": 0.54
+ },
+ "USACO": {
+  "score": 0.96,
+  "confidence": 0.69
+ },
+ "VQA-RAD": {
+  "score": 0.36,
+  "confidence": 0.83
+ },
+ "V* Bench": {
+  "score": 1.69,
+  "confidence": 0.14
+ },
+ "WMDP": {
+  "score": 0.69,
+  "confidence": 0.68
+ },
+ "WorldSense": {
+  "score": 0.44,
+  "confidence": 0.78
+ },
+ "WritingBench": {
+  "score": 0.42,
+  "confidence": 0.78
+ },
+ "XSTest": {
+  "score": 1.4,
+  "confidence": 0.29
+ },
+ "ZeroBench": {
+  "score": 0.5,
+  "confidence": 0.74
  }
 }

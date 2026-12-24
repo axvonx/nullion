@@ -33,5 +33,70 @@
   "title": "centronics",
   "verdict": "own",
   "about": "Centronics parallel printer port/connector"
+ },
+ "External PCI Express": {
+  "title": "external pcie",
+  "verdict": "parent",
+  "about": "external PCIe GPU enclosures/Thunderbolt eGPU connections"
+ },
+ "Game port": {
+  "title": "game port",
+  "verdict": "own",
+  "about": "old PC joystick/MIDI port on sound cards"
+ },
+ "NVLink": {
+  "title": "nvlink",
+  "verdict": "own",
+  "about": "Nvidia's GPU interconnect"
+ },
+ "RDRAM": {
+  "title": "rdram",
+  "verdict": "own",
+  "about": "Rambus RDRAM memory in old PCs, N64"
+ },
+ "Wireless USB": {
+  "title": "wireless usb",
+  "verdict": "parent",
+  "about": "wireless USB dongles, e.g. mouse receivers"
+ },
+ "USB Mass Storage Class": {
+  "title": "usb mass storage",
+  "verdict": "own",
+  "about": "USB mass storage devices like flash drives"
+ },
+ "PoweredUSB": {
+  "title": "powered usb",
+  "verdict": "namesake",
+  "about": "USB power delivery/powered USB hubs and ports"
+ },
+ "AC'97": {
+  "title": "ac97",
+  "verdict": "own",
+  "about": "AC97 audio codec in old motherboards"
+ },
+ "xHCI": {
+  "title": "xhci",
+  "verdict": "own",
+  "about": "USB 3 host controller xHCI"
+ },
+ "Infinity Fabric": {
+  "title": "infinity fabric",
+  "verdict": "own",
+  "about": "AMD's chiplet interconnect fabric"
+ },
+ "RGMII": {
+  "title": "rgmii",
+  "verdict": "own",
+  "about": "Ethernet MAC-PHY interface RGMII"
+ },
+ "S-100 bus": {
+  "title": "s-100 bus",
+  "verdict": "own",
+  "about": "S-100 bus of early microcomputers"
+ },
+ "AS-Interface": {
+  "title": "as-interface",
+  "verdict": "own",
+  "about": "AS-Interface industrial sensor bus"
  }
 }

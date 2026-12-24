@@ -1,6 +1,6 @@
 # Owner review queue
 
-Updated 2026-12-21 (0.27.0-alpha). Things only the owner can decide, most important first. Read and decide the sheets
+Updated 2026-12-24 (0.27.0-alpha). Things only the owner can decide, most important first. Read and decide the sheets
 in `npm run review` (http://127.0.0.1:4871: ticks, holds, objections and notes go straight into the sheet), or edit
 them by hand. Tick or delete items as they're done; tell Claude which ones passed and it does the mechanical part (pinning, approving, moving files,
 re-running the pipeline). Claude keeps this file current as part of every task (`docs/review-sheets.md`, "Keep the
@@ -109,6 +109,14 @@ rejected). These rulings, open since 2026-12-09, decide what the judges stay uns
 
 ## 0. Open decisions from the bank work
 
+- **After the Opus 5.6 sweep (2026-12-24), three things need you:**
+  - *Tiers of 13,171 answers from before the sweep.* 9,274 came in after the last full scoring (2026-12-05) and still
+    have a judge's first guess; 3,897 were scored, and their evidence has changed since. Four in five would become rarer.
+    Not applied (`score.py --recency --apply`; the sweep's own answers are scored).
+  - *113 older answers the new scopes question*, `design/accepted-audit/2026-12-22-draft-scopes/HELD.md`: 21 aren't
+    answers (Bootstrap as a web framework, STANAG-4591 as a video codec), 92 repeat another line (NVM Express, NVMe).
+  - *The seven new scopes themselves* are in force since your yes (2026-12-24); veto any line in `scripts/bank/scopes/`:
+    language-feature, design-pattern, video-codec, color-space, web-framework, bus-standard, x86-instruction.
 - **Aliases for confirmed lines (2026-12-14): add the ones you agree with by hand.** The alias pass over the approved
   categories proposed 66 aliases for confirmed lines; scripts may only propose there. The game's matcher and the
   Sonnet guard (Wikipedia evidence) kept 26: Mac XL → Macintosh XL (apple-macintosh-model); Mozilla Tinderbox →
@@ -227,7 +235,7 @@ owner name, 201 are borrowed copies, 252 are Endless-only props and 179 appear i
 
 - **Three aliases for confirmed lines (2026-12-17 Inbox drain):** a judge said each Inbox line is another name of a
   confirmed answer, and scripts never edit a confirmed line, so they wait for you in
-  `design/aliases/inbox-triage-proposals.md`: bounded stack → stack, Dyadic tree → binary tree, FOR TRANSIT → Fortran.
+  `design/aliases/inbox-triage-proposals.md` (56 more from the 2026-12-22 sweep): bounded stack → stack, Dyadic tree → binary tree, FOR TRANSIT → Fortran.
   Claude's read: the first two are fine; FOR TRANSIT was IBM 650's own Fortran translator (from memory), a separate
   answer rather than another name. Add the ones you agree with by hand.
 

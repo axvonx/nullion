@@ -6,6 +6,7 @@ id: media-player · domain: everyday-computing · status: approved
 - VLC | VLC media player | VideoLAN Client (auto)
 - iTunes | Apple iTunes | itunes app | Apple's Itunes (auto)
 - Windows Media Player | Windows Media Player (2022) | WMP | Media Player Windows | Windows Media Player Legacy | Microsoft Windows Media Player | wmplayer | wmplayer.exe | Microsoft Media Player (auto)
+- CD Player (auto)
 
 ## Null pointer exception
 - MPlayer | MPlayer movie player | MPlayer - The Movie Player for Linux | MPlayer - The Movie Player (auto)
@@ -32,7 +33,7 @@ id: media-player · domain: everyday-computing · status: approved
 - WinDVD | Corel WinDVD (auto)
 - Adobe Flash Player | Flash Player | Shockwave Flash | FutureSplash Player | Macromedia Flash Player (auto)
 - MX Player (auto)
-- CD Player (auto)
+- MPC-BE | Media Player Classic Black Edition (auto)
 
 ## Memory leak
 - Windows Media Center | WMC | Windows Media Centre (auto)
@@ -53,10 +54,6 @@ id: media-player · domain: everyday-computing · status: approved
 - DVBViewer (auto)
 - TotalMedia Theatre (auto)
 - WinDVD Pro | Corel WinDVD Pro (auto)
-- 5KPlayer (auto)
-- Infuse (auto)
-- MPC-BE | Media Player Classic Black Edition (auto)
-- JavaMod (auto)
 
 ## Race condition
 - DeaDBeeF (auto)
@@ -98,21 +95,10 @@ id: media-player · domain: everyday-computing · status: approved
 - ProgDVB (auto)
 - SageTV (auto)
 - SonicStage | Sony SonicStage (auto)
-- Audirvana (auto)
-- Baofeng Storm | Baofeng (auto)
-- BlackPlayer (auto)
 - Dopamine (auto)
-- Leawo Blu-ray Player (auto)
-- Neutron Music Player (auto)
-- PlayerPro (auto)
 - Poweramp (auto)
-- QQPlayer (auto)
-- Rocket Player (auto)
 - Screenbox (auto)
-- Swinsian (auto)
-- VOX (auto)
-- nPlayer (auto)
-- AmigaAmp (auto)
+- Doppler (auto)
 
 ## Heisenbug
 - moc | Music on Console | Mocp (auto)
@@ -223,7 +209,6 @@ id: media-player · domain: everyday-computing · status: approved
 - 1by1 (auto)
 - DeliPlayer (auto)
 - DeliTracker (auto)
-- Doppler (auto)
 - EaglePlayer (auto)
 - GoneMAD Music Player (auto)
 - HippoPlayer (auto)
@@ -241,6 +226,21 @@ id: media-player · domain: everyday-computing · status: approved
 - BZR Player (auto)
 - Mod4Win (auto)
 - Modo Computer Music Player (auto)
+- 5KPlayer (auto)
+- Infuse (auto)
+- JavaMod (auto)
+- Audirvana (auto)
+- Baofeng Storm | Baofeng (auto)
+- BlackPlayer (auto)
+- Leawo Blu-ray Player (auto)
+- Neutron Music Player (auto)
+- PlayerPro (auto)
+- QQPlayer (auto)
+- Rocket Player (auto)
+- Swinsian (auto)
+- VOX (auto)
+- nPlayer (auto)
+- AmigaAmp (auto)
 
 ## Bit Flip
 - SoundJam MP | SoundJam

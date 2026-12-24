@@ -105,9 +105,6 @@ id: defunct-computer-company · domain: hardware-security-history · status: app
 - Coleco | Coleco Industries (auto)
 - Micron Electronics (auto)
 - Vobis | Vobis Microcomputer (auto)
-- Essential Products (auto)
-- LEO Computers (auto)
-- Zuse KG (auto)
 
 ## Race condition
 - Ferranti | Ferranti Limited | Ferranti, Thompson and Ince | Ferranti Int'L (auto)
@@ -260,16 +257,6 @@ id: defunct-computer-company · domain: hardware-security-history · status: app
 - Daqri (auto)
 - Centaur Technology | CenTaur | VIA Centaur (auto)
 - VideoLogic (auto)
-- AdvanSys (auto)
-- Beehive International (auto)
-- Dansk Data Elektronik | DDE (auto)
-- Data Technology Corporation (auto)
-- Didaktik (auto)
-- Elwro (auto)
-- Momenta (auto)
-- Nuvia (auto)
-- Soft Machines (auto)
-- UltraStor (auto)
 
 ## Heisenbug
 - Cortina Systems | Cortina (auto)
@@ -890,6 +877,19 @@ id: defunct-computer-company · domain: hardware-security-history · status: app
 - Morrow Designs (auto)
 - SiByte (auto)
 - Supercomputer Systems Inc. | Supercomputer Systems (auto)
+- Essential Products (auto)
+- LEO Computers (auto)
+- Zuse KG (auto)
+- AdvanSys (auto)
+- Beehive International (auto)
+- Dansk Data Elektronik | DDE (auto)
+- Data Technology Corporation (auto)
+- Didaktik (auto)
+- Elwro (auto)
+- Momenta (auto)
+- Nuvia (auto)
+- Soft Machines (auto)
+- UltraStor (auto)
 
 ## Bit Flip
 - Foonly

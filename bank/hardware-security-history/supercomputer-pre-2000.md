@@ -5,6 +5,7 @@ id: supercomputer-pre-2000 · domain: hardware-security-history · status: appro
 ## Off-by-one
 - Cray-1 (auto)
 - Beowulf | Beowulf cluster | Beowulf class (auto)
+- Deep Blue | IBM Deep Blue (auto)
 
 ## Works on my machine
 - ILLIAC IV | ILLIAC 4 | Illiac Four
@@ -26,7 +27,6 @@ id: supercomputer-pre-2000 · domain: hardware-security-history · status: appro
 - Cray T90 | T90 (auto)
 - Cray SV1 | SV1 (auto)
 - CM-1 | Connection Machine 1 (auto)
-- Deep Blue | IBM Deep Blue (auto)
 
 ## Memory leak
 - Connection Machine CM-5 | CM-5/1056, (auto)
@@ -40,17 +40,6 @@ id: supercomputer-pre-2000 · domain: hardware-security-history · status: appro
 - Cray XMS (auto)
 - CDC Cyber | Control Data Cyber (auto)
 - IBM SP1 | Scalable POWERparallel 1 (auto)
-- BBN TC2000 (auto)
-- CDC Cyber 203 | Control Data Cyber 203 | Cyber 203 (auto)
-- Convex C3 (auto)
-- Convex C4 (auto)
-- Convex Exemplar | HP Exemplar (auto)
-- Dawning 1000 (auto)
-- PARAM 10000 (auto)
-- PASM | Partitionable SIMD MIMD (auto)
-- Shenwei I (auto)
-- Yinhe-I | Yinhe-1 (auto)
-- Yinhe-II | Yinhe-2 (auto)
 
 ## Heisenbug
 - Tera MTA | Cray MTA (auto)
@@ -158,6 +147,17 @@ id: supercomputer-pre-2000 · domain: hardware-security-history · status: appro
 - PACE (auto)
 - PS-3000 (auto)
 - QCDSP (auto)
+- BBN TC2000 (auto)
+- CDC Cyber 203 | Control Data Cyber 203 | Cyber 203 (auto)
+- Convex C3 (auto)
+- Convex C4 (auto)
+- Convex Exemplar | HP Exemplar (auto)
+- Dawning 1000 (auto)
+- PARAM 10000 (auto)
+- PASM | Partitionable SIMD MIMD (auto)
+- Shenwei I (auto)
+- Yinhe-I | Yinhe-1 (auto)
+- Yinhe-II | Yinhe-2 (auto)
 
 ## Bit Flip
 - Heterogeneous Element Processor | HEP

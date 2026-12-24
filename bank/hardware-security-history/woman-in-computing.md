@@ -40,7 +40,6 @@ id: woman-in-computing · domain: hardware-security-history · status: approved
 - Susan Kare (auto)
 - Nicole-Reine Lepaute | Nicole-Reine Etable de la Brière Lepaute (auto)
 - Mitchell Baker (auto)
-- Brenda Laurel (auto)
 
 ## Race condition
 - Sophie Wilson (auto)
@@ -148,19 +147,6 @@ id: woman-in-computing · domain: hardware-security-history · status: approved
 - Parisa Tabriz (auto)
 - Sheila Greibach (auto)
 - Tal Rabin | Tal D. Rabin | טל רבין (auto)
-- Allison Randal (auto)
-- Brenda Romero (auto)
-- Deborah Estrin (auto)
-- Dona Bailey (auto)
-- Judith Estrin (auto)
-- Katie Moussouris (auto)
-- Lea Verou (auto)
-- Pattie Maes (auto)
-- Susan Estrada (auto)
-- Susan Landau (auto)
-- Tanja Lange (auto)
-- Xia Peisu (auto)
-- Allison Parrish (auto)
 
 ## Heisenbug
 - Jane Cleland-Huang (auto)
@@ -319,6 +305,20 @@ id: woman-in-computing · domain: hardware-security-history · status: approved
 - Window Snyder (auto)
 - Holly Liu (auto)
 - Laura Nikolich (auto)
+- Brenda Laurel (auto)
+- Allison Randal (auto)
+- Brenda Romero (auto)
+- Deborah Estrin (auto)
+- Dona Bailey (auto)
+- Judith Estrin (auto)
+- Katie Moussouris (auto)
+- Lea Verou (auto)
+- Pattie Maes (auto)
+- Susan Estrada (auto)
+- Susan Landau (auto)
+- Tanja Lange (auto)
+- Xia Peisu (auto)
+- Allison Parrish (auto)
 
 ## Bit Flip
 - Kathleen Booth | Kathleen Britten

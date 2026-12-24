@@ -766,5 +766,621 @@
  "Information Presentation Facility": {
   "score": 0.93,
   "confidence": 0.52
+ },
+ "SRGS": {
+  "score": 0.22,
+  "confidence": 0.9
+ },
+ "Scaladoc": {
+  "score": 0.66,
+  "confidence": 0.68
+ },
+ "TSDoc": {
+  "score": 0.7,
+  "confidence": 0.73
+ },
+ "TwiML": {
+  "score": 0.58,
+  "confidence": 0.73
+ },
+ "WXML": {
+  "score": 0.47,
+  "confidence": 0.78
+ },
+ "ARINC 661": {
+  "score": 0.15,
+  "confidence": 0.94
+ },
+ "KDoc": {
+  "score": 0.79,
+  "confidence": 0.61
+ },
+ "MiniMessage": {
+  "score": 0.52,
+  "confidence": 0.76
+ },
+ "Blueprint": {
+  "score": 0.46,
+  "confidence": 0.75
+ },
+ "Cooklang": {
+  "score": 0.22,
+  "confidence": 0.9
+ },
+ "UXML": {
+  "score": 0.52,
+  "confidence": 0.76
+ },
+ "XLIFF": {
+  "score": 0.55,
+  "confidence": 0.74
+ },
+ "AmigaGuide": {
+  "score": 0.23,
+  "confidence": 0.9
+ },
+ "Aozora Bunko": {
+  "score": 0.23,
+  "confidence": 0.9
+ },
+ "BulletML": {
+  "score": 0.25,
+  "confidence": 0.9
+ },
+ "C-HTML": {
+  "score": 0.45,
+  "confidence": 0.78
+ },
+ "GestureML": {
+  "score": 0.13,
+  "confidence": 0.95
+ },
+ "IPF": {
+  "score": 0.45,
+  "confidence": 0.78
+ },
+ "Jira Formatting Notation": {
+  "score": 1.04,
+  "confidence": 0.72
+ },
+ "Unified Office Format": {
+  "score": 0.97,
+  "confidence": 0.55
+ },
+ "XBL": {
+  "score": 0.47,
+  "confidence": 0.78
+ },
+ "XOXO": {
+  "score": 0.57,
+  "confidence": 0.7
+ },
+ "EtText": {
+  "score": 1.53,
+  "confidence": 0.21
+ },
+ "FHTML": {
+  "score": 0.23,
+  "confidence": 0.91
+ },
+ "GolfML": {
+  "score": 0.38,
+  "confidence": 0.81
+ },
+ "Grutatext": {
+  "score": 0.34,
+  "confidence": 0.86
+ },
+ "Skriv": {
+  "score": 0.76,
+  "confidence": 0.6
+ },
+ "RTML": {
+  "score": 0.6,
+  "confidence": 0.68
+ },
+ "UOF": {
+  "score": 0.29,
+  "confidence": 0.86
+ },
+ "ReportML": {
+  "score": 0.43,
+  "confidence": 0.81
+ },
+ "Time Management Markup Language": {
+  "score": 0.53,
+  "confidence": 0.7
+ },
+ "OBML": {
+  "score": 0.46,
+  "confidence": 0.78
+ },
+ "AnIML": {
+  "score": 0.23,
+  "confidence": 0.9
+ },
+ "BeerXML": {
+  "score": 0.15,
+  "confidence": 0.94
+ },
+ "CCXML": {
+  "score": 0.18,
+  "confidence": 0.92
+ },
+ "Compiled Wireless Markup Language": {
+  "score": 0.43,
+  "confidence": 0.82
+ },
+ "DFXML": {
+  "score": 0.24,
+  "confidence": 0.9
+ },
+ "EML": {
+  "score": 0.23,
+  "confidence": 0.91
+ },
+ "Electronic Commerce Modeling Language": {
+  "score": 0.16,
+  "confidence": 0.92
+ },
+ "XCCDF": {
+  "score": 0.21,
+  "confidence": 0.9
+ },
+ "FicML": {
+  "score": 0.22,
+  "confidence": 0.9
+ },
+ "Fuzzy Markup Language": {
+  "score": 0.17,
+  "confidence": 0.92
+ },
+ "GXL": {
+  "score": 0.25,
+  "confidence": 0.88
+ },
+ "IMS VDEX": {
+  "score": 0.19,
+  "confidence": 0.91
+ },
+ "IPTC 7901": {
+  "score": 0.14,
+  "confidence": 0.95
+ },
+ "ISO-TimeML": {
+  "score": 0.19,
+  "confidence": 0.92
+ },
+ "Interscript": {
+  "score": 0.28,
+  "confidence": 0.89
+ },
+ "JSDL": {
+  "score": 0.35,
+  "confidence": 0.84
+ },
+ "MARIA XML": {
+  "score": 0.33,
+  "confidence": 0.86
+ },
+ "MSCML": {
+  "score": 0.16,
+  "confidence": 0.92
+ },
+ "JSDoc": {
+  "score": 0.98,
+  "confidence": 0.7
+ },
+ "SCRIPT": {
+  "score": 1.39,
+  "confidence": 0.55
+ },
+ "SpreadsheetML": {
+  "score": 0.74,
+  "confidence": 0.73
+ },
+ "XBRL": {
+  "score": 0.66,
+  "confidence": 0.74
+ },
+ "XHTML Basic": {
+  "score": 0.83,
+  "confidence": 0.74
+ },
+ "Compact HTML": {
+  "score": 1.23,
+  "confidence": 0.52
+ },
+ "EMMA": {
+  "score": 0.29,
+  "confidence": 0.86
+ },
+ "MXML": {
+  "score": 0.9,
+  "confidence": 0.8
+ },
+ "COLLADA": {
+  "score": 0.48,
+  "confidence": 0.77
+ },
+ "CFML": {
+  "score": 0.89,
+  "confidence": 0.8
+ },
+ "DrawingML": {
+  "score": 0.51,
+  "confidence": 0.76
+ },
+ "EmotionML": {
+  "score": 0.17,
+  "confidence": 0.92
+ },
+ "GuideML": {
+  "score": 0.34,
+  "confidence": 0.86
+ },
+ "Halibut": {
+  "score": 0.78,
+  "confidence": 0.62
+ },
+ "InkML": {
+  "score": 0.25,
+  "confidence": 0.88
+ },
+ "Maker Interchange Format": {
+  "score": 1.13,
+  "confidence": 0.42
+ },
+ "PresentationML": {
+  "score": 0.79,
+  "confidence": 0.62
+ },
+ "Rd": {
+  "score": 1.33,
+  "confidence": 0.32
+ },
+ "Remote Telescope Markup Language": {
+  "score": 0.18,
+  "confidence": 0.92
+ },
+ "S1000D": {
+  "score": 0.41,
+  "confidence": 0.8
+ },
+ "Scribble": {
+  "score": 0.75,
+  "confidence": 0.62
+ },
+ "TeXmacs": {
+  "score": 0.55,
+  "confidence": 0.74
+ },
+ "WordprocessingML": {
+  "score": 0.84,
+  "confidence": 0.74
+ },
+ "XBEL": {
+  "score": 0.4,
+  "confidence": 0.82
+ },
+ "MIF": {
+  "score": 0.46,
+  "confidence": 0.78
+ },
+ "RDF/XML": {
+  "score": 0.96,
+  "confidence": 0.77
+ },
+ "Office Open XML PresentationML": {
+  "score": 0.43,
+  "confidence": 0.8
+ },
+ "ChordPro": {
+  "score": 0.43,
+  "confidence": 0.8
+ },
+ "Commodity Product Markup Language": {
+  "score": 0.24,
+  "confidence": 0.9
+ },
+ "Common Alerting Protocol": {
+  "score": 0.45,
+  "confidence": 0.79
+ },
+ "Edge Side Includes": {
+  "score": 0.48,
+  "confidence": 0.78
+ },
+ "JSML": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "PNML": {
+  "score": 0.13,
+  "confidence": 0.95
+ },
+ "RDFa": {
+  "score": 0.86,
+  "confidence": 0.8
+ },
+ "SABLE": {
+  "score": 0.35,
+  "confidence": 0.84
+ },
+ "SAML": {
+  "score": 0.84,
+  "confidence": 0.7
+ },
+ "SCXML": {
+  "score": 0.44,
+  "confidence": 0.78
+ },
+ "TTML": {
+  "score": 0.65,
+  "confidence": 0.75
+ },
+ "Microsoft Office 2003 XML formats": {
+  "score": 0.64,
+  "confidence": 0.73
+ },
+ "QML": {
+  "score": 0.88,
+  "confidence": 0.8
+ },
+ "SPML": {
+  "score": 0.36,
+  "confidence": 0.82
+ },
+ "WSDL": {
+  "score": 1.5,
+  "confidence": 0.66
+ },
+ "eqn": {
+  "score": 0.8,
+  "confidence": 0.68
+ },
+ "mrkdwn": {
+  "score": 2.32,
+  "confidence": 0.51
+ },
+ "DIGITAL Standard Runoff": {
+  "score": 0.21,
+  "confidence": 0.91
+ },
+ "Ddoc": {
+  "score": 0.34,
+  "confidence": 0.86
+ },
+ "Epytext": {
+  "score": 0.51,
+  "confidence": 0.76
+ },
+ "MoinMoin markup": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "PHPDoc": {
+  "score": 1.06,
+  "confidence": 0.72
+ },
+ "Pango markup": {
+  "score": 0.45,
+  "confidence": 0.78
+ },
+ "WaterML": {
+  "score": 0.15,
+  "confidence": 0.94
+ },
+ "Waterloo SCRIPT": {
+  "score": 0.3,
+  "confidence": 0.84
+ },
+ "scdoc": {
+  "score": 0.46,
+  "confidence": 0.78
+ },
+ "tbl": {
+  "score": 0.82,
+  "confidence": 0.6
+ },
+ "LZX": {
+  "score": 0.26,
+  "confidence": 0.88
+ },
+ "Markdoc": {
+  "score": 0.64,
+  "confidence": 0.69
+ },
+ "NeXML": {
+  "score": 0.2,
+  "confidence": 0.9
+ },
+ "NewsML": {
+  "score": 0.45,
+  "confidence": 0.78
+ },
+ "Norg": {
+  "score": 0.38,
+  "confidence": 0.82
+ },
+ "PUB": {
+  "score": 0.74,
+  "confidence": 0.6
+ },
+ "Pollen": {
+  "score": 0.52,
+  "confidence": 0.74
+ },
+ "Quarkdown": {
+  "score": 0.69,
+  "confidence": 0.66
+ },
+ "QuickHelp": {
+  "score": 0.32,
+  "confidence": 0.82
+ },
+ "RealText": {
+  "score": 0.38,
+  "confidence": 0.82
+ },
+ "Skribilo": {
+  "score": 0.26,
+  "confidence": 0.89
+ },
+ "UseModWiki markup": {
+  "score": 0.39,
+  "confidence": 0.82
+ },
+ "VAX DOCUMENT": {
+  "score": 0.26,
+  "confidence": 0.88
+ },
+ "XRC": {
+  "score": 0.64,
+  "confidence": 0.68
+ },
+ "Yodl": {
+  "score": 0.4,
+  "confidence": 0.82
+ },
+ "ZUML": {
+  "score": 0.3,
+  "confidence": 0.86
+ },
+ "mzML": {
+  "score": 0.1,
+  "confidence": 0.96
+ },
+ "HeaderDoc": {
+  "score": 0.59,
+  "confidence": 0.7
+ },
+ "EDoc": {
+  "score": 0.42,
+  "confidence": 0.8
+ },
+ "Foswiki TML": {
+  "score": 0.26,
+  "confidence": 0.88
+ },
+ "PhpWiki markup": {
+  "score": 0.35,
+  "confidence": 0.84
+ },
+ "Pillar": {
+  "score": 0.41,
+  "confidence": 0.78
+ },
+ "TMX": {
+  "score": 0.4,
+  "confidence": 0.8
+ },
+ "USFM": {
+  "score": 0.21,
+  "confidence": 0.91
+ },
+ "Universal Subtitle Format": {
+  "score": 0.29,
+  "confidence": 0.86
+ },
+ "NLSML": {
+  "score": 0.17,
+  "confidence": 0.93
+ },
+ "NeuroML": {
+  "score": 0.11,
+  "confidence": 0.96
+ },
+ "PhyloXML": {
+  "score": 0.16,
+  "confidence": 0.94
+ },
+ "PLS": {
+  "score": 0.2,
+  "confidence": 0.9
+ },
+ "RDDL": {
+  "score": 0.18,
+  "confidence": 0.92
+ },
+ "Strategy Markup Language": {
+  "score": 0.15,
+  "confidence": 0.94
+ },
+ "TeXML": {
+  "score": 1.04,
+  "confidence": 0.45
+ },
+ "TrigML": {
+  "score": 0.21,
+  "confidence": 0.9
+ },
+ "VTML": {
+  "score": 0.26,
+  "confidence": 0.88
+ },
+ "WTVML": {
+  "score": 0.4,
+  "confidence": 0.82
+ },
+ "WXXM": {
+  "score": 1.37,
+  "confidence": 0.34
+ },
+ "WITSML": {
+  "score": 0.11,
+  "confidence": 0.96
+ },
+ "XACML": {
+  "score": 0.47,
+  "confidence": 0.78
+ },
+ "XML Events": {
+  "score": 0.81,
+  "confidence": 0.6
+ },
+ "XrML": {
+  "score": 0.35,
+  "confidence": 0.84
+ },
+ "SKiCal": {
+  "score": 0.46,
+  "confidence": 0.77
+ },
+ "Universal Document Output": {
+  "score": 1.7,
+  "confidence": 0.13
+ },
+ "Xupl": {
+  "score": 0.47,
+  "confidence": 0.76
+ },
+ "MCDL": {
+  "score": 0.12,
+  "confidence": 0.96
+ },
+ "SHOE": {
+  "score": 0.35,
+  "confidence": 0.85
+ },
+ "SPL": {
+  "score": 0.22,
+  "confidence": 0.9
+ },
+ "WADL": {
+  "score": 0.31,
+  "confidence": 0.85
+ },
+ "Xml:tm": {
+  "score": 2.64,
+  "confidence": 0.0
+ },
+ "PmWiki markup": {
+  "score": 0.5,
+  "confidence": 0.75
+ },
+ "EBU-TT": {
+  "score": 0.39,
+  "confidence": 0.81
  }
 }

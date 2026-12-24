@@ -18,5 +18,25 @@
   "title": "atime",
   "verdict": "namesake",
   "about": "file access time (atime) in filesystems"
+ },
+ "REG": {
+  "title": "regular language",
+  "verdict": "own",
+  "about": "regular languages in formal language theory"
+ },
+ "CFL": {
+  "title": "context-free languages",
+  "verdict": "own",
+  "about": "context-free languages in formal language theory"
+ },
+ "P parallel NP": {
+  "title": "p^np||",
+  "verdict": "namesake",
+  "about": "p^np|| is a regex/code fragment, not a name"
+ },
+ "NP/1": {
+  "title": "np/1",
+  "verdict": "own",
+  "about": "NP/1, NP with one bit of advice"
  }
 }

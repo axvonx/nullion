@@ -23,5 +23,50 @@
   "title": "p-code",
   "verdict": "own",
   "about": "Pascal compiler bytecode; p-code VM"
+ },
+ "QuickJS": {
+  "title": "quickjs",
+  "verdict": "own",
+  "about": "QuickJS embeddable JavaScript engine"
+ },
+ "Wasmer": {
+  "title": "wasmer",
+  "verdict": "own",
+  "about": "Wasmer WebAssembly runtime"
+ },
+ "Apple SWEET16": {
+  "title": "sweet16",
+  "verdict": "own",
+  "about": "Apple II SWEET16 pseudo-processor in Integer BASIC ROM"
+ },
+ "LibJS": {
+  "title": "libjs",
+  "verdict": "own",
+  "about": "SerenityOS/Ladybird JavaScript engine library"
+ },
+ "UCSD Pascal P-machine": {
+  "title": "ucsd pascal",
+  "verdict": "parent",
+  "about": "UCSD Pascal system and its p-code"
+ },
+ "AtomVM": {
+  "title": "atomvm",
+  "verdict": "own",
+  "about": "AtomVM Erlang VM for microcontrollers"
+ },
+ "QuakeC VM": {
+  "title": "quakec",
+  "verdict": "own",
+  "about": "QuakeC, Quake's game scripting language"
+ },
+ "Smalltalk-80": {
+  "title": "smalltalk-80",
+  "verdict": "parent",
+  "about": "Smalltalk-80 language and system"
+ },
+ "wazero": {
+  "title": "wazero",
+  "verdict": "own",
+  "about": "wazero Go WebAssembly runtime"
  }
 }

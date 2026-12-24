@@ -31,6 +31,8 @@ id: linux-tracing-tool · domain: os-systems · status: approved
 - SystemTap | stap (auto)
   note: The pre-eBPF kernel scripting tool everyone remembers from the DTrace vs. Linux era.
 - ptrace (auto)
+- perf trace (auto)
+- sotruss (auto)
 
 ## Memory leak
 - OProfile (auto)
@@ -41,9 +43,7 @@ id: linux-tracing-tool · domain: os-systems · status: approved
 - ACPICA Trace Facility (auto)
 - DTraceToolkit (auto)
 - Babeltrace (auto)
-- perf trace (auto)
-- go tool trace (auto)
-- sotruss (auto)
+- ViTE | Visual Trace Explorer (auto)
 
 ## Race condition
 - Tracee | Aqua Tracee (auto)
@@ -72,20 +72,8 @@ id: linux-tracing-tool · domain: os-systems · status: approved
 - Systrace (auto)
 - ETMv4 (auto)
 - Inspektor Gadget (auto)
-- EZTrace (auto)
-- FunctionTrace (auto)
-- Intel Trace Analyzer and Collector | ITAC (auto)
-- Java Flight Recorder | JFR (auto)
-- LTTV (auto)
 - NVIDIA Nsight Systems | Nsight Systems | nsys (auto)
-- TAU | Tuning and Analysis Utilities (auto)
-- Tracy | Tracy Profiler (auto)
-- ViTE | Visual Trace Explorer (auto)
-- dotnet-trace (auto)
-- latency-collector (auto)
-- libipt (auto)
 - lurk (auto)
-- Kindling (auto)
 
 ## Heisenbug
 - biolatpcts (auto)
@@ -303,6 +291,18 @@ id: linux-tracing-tool · domain: os-systems · status: approved
 - HUATUO (auto)
 - Retis (auto)
 - wachy (auto)
+- go tool trace (auto)
+- EZTrace (auto)
+- FunctionTrace (auto)
+- Intel Trace Analyzer and Collector | ITAC (auto)
+- Java Flight Recorder | JFR (auto)
+- LTTV (auto)
+- TAU | Tuning and Analysis Utilities (auto)
+- Tracy | Tracy Profiler (auto)
+- dotnet-trace (auto)
+- latency-collector (auto)
+- libipt (auto)
+- Kindling (auto)
 
 ## Bit Flip
 - mmiotrace

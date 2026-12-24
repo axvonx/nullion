@@ -13,6 +13,7 @@ id: version-control-system · domain: languages-tools · status: approved
 - CVS | Concurrent Versions System | Concurrent Versioning System (auto)
 - Subversion | svn | Apache Subversion (auto)
 - Mercurial | Mercurial SCM | hg (auto)
+- Dolt (auto)
 
 ## Memory leak
 - PVCS | Polytron Version Control System | PVCS Version Manager | Serena PVCS Version Manager (auto)
@@ -28,7 +29,7 @@ id: version-control-system · domain: languages-tools · status: approved
 - Pijul (auto)
 - DVC | Data version control | Data versioning (auto)
 - Monticello (auto)
-- Unity Asset Server (auto)
+- Pachyderm (auto)
 
 ## Race condition
 - Surround SCM | Seapine Surround (auto)
@@ -47,16 +48,8 @@ id: version-control-system · domain: languages-tools · status: approved
 - Vault (auto)
 - Alienbrain | Avid Alienbrain (auto)
 - Meta-CVS (auto)
-- DataLad (auto)
-- Dolt (auto)
-- Pachyderm (auto)
 - Quilt (auto)
-- SCLM | Software Configuration and Library Manager (auto)
-- SLM (auto)
-- SnowFS (auto)
-- StORE (auto)
-- TLIB (auto)
-- Xit (auto)
+- Grace (auto)
 
 ## Heisenbug
 - GNU arch | tla | Tom Lord's Arch (auto)
@@ -110,7 +103,6 @@ id: version-control-system · domain: languages-tools · status: approved
 - ENVY/Developer | ENVY (auto)
 - Game of Trees (auto)
 - GeoGig (auto)
-- Grace (auto)
 - ISPW (auto)
 - Kart (auto)
 - Lix (auto)
@@ -121,6 +113,14 @@ id: version-control-system · domain: languages-tools · status: approved
 - Stellation (auto)
 - Sturdy (auto)
 - shapeTools (auto)
+- Unity Asset Server (auto)
+- DataLad (auto)
+- SCLM | Software Configuration and Library Manager (auto)
+- SLM (auto)
+- SnowFS (auto)
+- StORE (auto)
+- TLIB (auto)
+- Xit (auto)
 
 ## Bit Flip
 - Vesta | Vesta (software configuration management)

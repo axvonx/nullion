@@ -13,5 +13,30 @@
   "title": "self-contained system",
   "verdict": "namesake",
   "about": "a generic self-contained system, not the architecture"
+ },
+ "Unikernel": {
+  "title": "unikernel",
+  "verdict": "own",
+  "about": "unikernel OS design: single-purpose library OS images"
+ },
+ "Functional core, imperative shell": {
+  "title": "functional core, imperative shell",
+  "verdict": "own",
+  "about": "functional core, imperative shell software design pattern"
+ },
+ "Hybrid transactional/analytical processing": {
+  "title": "htap",
+  "verdict": "own",
+  "about": "databases handling both transactional and analytical workloads"
+ },
+ "Exokernel": {
+  "title": "exokernel",
+  "verdict": "own",
+  "about": "exokernel OS architecture with minimal kernel abstractions"
+ },
+ "Multikernel": {
+  "title": "multikernel",
+  "verdict": "own",
+  "about": "multikernel OS design running separate kernels per core"
  }
 }

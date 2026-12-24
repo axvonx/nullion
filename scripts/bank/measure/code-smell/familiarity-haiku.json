@@ -115,5 +115,95 @@
  },
  "Reinventing the square wheel": {
   "score": 2.0
+ },
+ "N+1 Query Problem": {
+  "score": 3.0
+ },
+ "Ignored Test": {
+  "score": 3.0
+ },
+ "Redundant Print": {
+  "score": 1.0
+ },
+ "Hard-coded Secret": {
+  "score": 4.0
+ },
+ "Missing Default Case": {
+  "score": 1.0
+ },
+ "Gold Plating": {
+  "score": 2.0
+ },
+ "Broken Modularization": {
+  "score": 1.0
+ },
+ "Div Soup": {
+  "score": 1.0
+ },
+ "Internal Getter/Setter": {
+  "score": 0.0
+ },
+ "Is Returns More Than a Boolean": {
+  "score": 0.0
+ },
+ "Exception Handling": {
+  "score": 1.0
+ },
+ "Leaky Encapsulation": {
+  "score": 1.0
+ },
+ "Suspicious comment": {
+  "score": 2.0
+ },
+ "Glue Code": {
+  "score": 2.0
+ },
+ "Deficient Encapsulation": {
+  "score": 0.0
+ },
+ "Insufficient Modularization": {
+  "score": 0.0
+ },
+ "Missing Abstraction": {
+  "score": 1.0
+ },
+ "Name Suggests Boolean But Type Does Not": {
+  "score": 0.0
+ },
+ "Unutilized abstraction": {
+  "score": 1.0
+ },
+ "Magic Number Test": {
+  "score": 0.0
+ },
+ "Chatty I/O": {
+  "score": 1.0
+ },
+ "Extraneous Fetching": {
+  "score": 0.0
+ },
+ "Hardcoded Endpoints": {
+  "score": 1.0
+ },
+ "Says More Than It Does": {
+  "score": 0.0
+ },
+ "Says One But Contains Many": {
+  "score": 0.0
+ },
+ "Set Method Returns": {
+  "score": 0.0
+ },
+ "Does More Than It Says": {
+  "score": 0.0
+ },
+ "Use of HTTP without TLS": {
+  "score": 1.0
+ },
+ "Use of weak cryptography algorithms": {
+  "score": 1.0
+ },
+ "Unrelated Multi-Clause Function": {
+  "score": 0.0
  }
 }

@@ -13,5 +13,135 @@
   "title": "cloudflare d1",
   "verdict": "own",
   "about": "Cloudflare D1 serverless SQLite database"
+ },
+ "AlloyDB": {
+  "title": "alloydb",
+  "verdict": "own",
+  "about": "Google's managed PostgreSQL-compatible database"
+ },
+ "Aurora DSQL": {
+  "title": "aurora dsql",
+  "verdict": "own",
+  "about": "AWS Aurora DSQL distributed serverless SQL database"
+ },
+ "DragonflyDB": {
+  "title": "dragonflydb",
+  "verdict": "own",
+  "about": "DragonflyDB, Redis-compatible in-memory datastore"
+ },
+ "Riak KV": {
+  "title": "riak",
+  "verdict": "parent",
+  "about": "Riak distributed key-value database"
+ },
+ "ClickHouse Cloud": {
+  "title": "clickhouse cloud",
+  "verdict": "own",
+  "about": "managed ClickHouse service by ClickHouse Inc."
+ },
+ "turbopuffer": {
+  "title": "turbopuffer",
+  "verdict": "own",
+  "about": "turbopuffer serverless vector search database"
+ },
+ "Cloudflare Workers KV": {
+  "title": "workers kv",
+  "verdict": "own",
+  "about": "Cloudflare's Workers KV key-value store"
+ },
+ "FalkorDB": {
+  "title": "falkordb",
+  "verdict": "own",
+  "about": "FalkorDB graph database"
+ },
+ "kdb+": {
+  "title": "kdb+",
+  "verdict": "own",
+  "about": "kdb+ time-series database from KX"
+ },
+ "XTDB": {
+  "title": "xtdb",
+  "verdict": "own",
+  "about": "XTDB bitemporal SQL database"
+ },
+ "chDB": {
+  "title": "chdb",
+  "verdict": "own",
+  "about": "chDB embedded ClickHouse engine"
+ },
+ "CedarDB": {
+  "title": "cedardb",
+  "verdict": "own",
+  "about": "CedarDB, the Umbra-derived relational database"
+ },
+ "Dragonfly": {
+  "title": "dragonflydb",
+  "verdict": "own",
+  "about": "DragonflyDB, Redis-compatible in-memory datastore"
+ },
+ "InstantDB": {
+  "title": "instantdb",
+  "verdict": "own",
+  "about": "InstantDB realtime client-side database/backend"
+ },
+ "Kvrocks": {
+  "title": "kvrocks",
+  "verdict": "own",
+  "about": "Apache Kvrocks Redis-compatible disk-based store"
+ },
+ "LanceDB": {
+  "title": "lancedb",
+  "verdict": "own",
+  "about": "LanceDB vector database"
+ },
+ "MotherDuck": {
+  "title": "motherduck",
+  "verdict": "parent",
+  "about": "MotherDuck, managed DuckDB cloud service"
+ },
+ "Tinybird": {
+  "title": "tinybird",
+  "verdict": "parent",
+  "about": "Tinybird real-time analytics platform on ClickHouse"
+ },
+ "Zvec": {
+  "title": "zvec",
+  "verdict": "own",
+  "about": "Zvec, Alibaba's embedded vector database"
+ },
+ "PGlite": {
+  "title": "pglite",
+  "verdict": "own",
+  "about": "PGlite, WASM Postgres by ElectricSQL"
+ },
+ "CozoDB": {
+  "title": "cozodb",
+  "verdict": "own",
+  "about": "CozoDB embedded graph database with Datalog"
+ },
+ "ParadeDB": {
+  "title": "paradedb",
+  "verdict": "own",
+  "about": "ParadeDB Postgres search and analytics extension"
+ },
+ "SlateDB": {
+  "title": "slatedb",
+  "verdict": "own",
+  "about": "SlateDB embedded LSM store on object storage"
+ },
+ "Multigres": {
+  "title": "multigres",
+  "verdict": "own",
+  "about": "Multigres, Supabase's Vitess-like Postgres sharding project"
+ },
+ "OrioleDB": {
+  "title": "orioledb",
+  "verdict": "own",
+  "about": "OrioleDB Postgres storage engine extension"
+ },
+ "SpiralDB": {
+  "title": "spiraldb",
+  "verdict": "own",
+  "about": "SpiralDB, Vortex-backed data platform for ML"
  }
 }

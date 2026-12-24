@@ -52,9 +52,7 @@ id: gpu-microarchitecture · domain: hardware-security-history · status: approv
 - GCN 4 | Graphics Core Next 4 (auto)
 - Xe2-HPG (auto)
 - Xe2-LPG (auto)
-- AGX | Apple AGX (auto)
-- Permedia | 3Dlabs Permedia (auto)
-- Vivante GC | Vivante GCxxxx (auto)
+- Blackhole | Tenstorrent Blackhole (auto)
 
 ## Race condition
 - Knights Landing | KNL (auto)
@@ -95,17 +93,6 @@ id: gpu-microarchitecture · domain: hardware-security-history · status: approv
 - Xe-LPG (auto)
 - MIAOW | MIAOW GPU (auto)
 - Riva TNT2 | TNT2 (auto)
-- Apple6 | Apple GPU family 6 (auto)
-- Blackhole | Tenstorrent Blackhole (auto)
-- S3 Chrome | Chrome (auto)
-- Chunxiao (auto)
-- GLINT | 3Dlabs GLINT (auto)
-- Maleoon | Huawei Maleoon (auto)
-- PowerVR CLX2 | CLX2 (auto)
-- PowerVR MBX | MBX (auto)
-- VideoCore VI | VideoCore 6 (auto)
-- Vortex | Vortex GPGPU (auto)
-- Vérité | Rendition Vérité (auto)
 
 ## Heisenbug
 - Evergreen | R800 (auto)
@@ -178,6 +165,19 @@ id: gpu-microarchitecture · domain: hardware-security-history · status: approv
 - Quyuan (auto)
 - Simty (auto)
 - Glaze3D (auto)
+- AGX | Apple AGX (auto)
+- Permedia | 3Dlabs Permedia (auto)
+- Vivante GC | Vivante GCxxxx (auto)
+- Apple6 | Apple GPU family 6 (auto)
+- S3 Chrome | Chrome (auto)
+- Chunxiao (auto)
+- GLINT | 3Dlabs GLINT (auto)
+- Maleoon | Huawei Maleoon (auto)
+- PowerVR CLX2 | CLX2 (auto)
+- PowerVR MBX | MBX (auto)
+- VideoCore VI | VideoCore 6 (auto)
+- Vortex | Vortex GPGPU (auto)
+- Vérité | Rendition Vérité (auto)
 
 ## Bit Flip
 - Rankine

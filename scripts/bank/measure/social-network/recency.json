@@ -1,10 +1,10 @@
 {
  "measured": "2026-12-01",
  "since": "2024-12-01",
- "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "hn": "local copy of Hacker News, indexed 2026-12-22",
  "tide": {
-  "wiki": 0.587,
-  "hn": 0.84
+  "wiki": 0.582,
+  "hn": 0.831
  },
  "rises": {
   "Last.fm": {
@@ -22,6 +22,14 @@
   "Moltbook": {
    "how": "solo",
    "signals": "hn \"moltbook\": 0 in the two years to 2024-12, 811 since (811 of them in the last 12 months), by 0 people before and 622 since in 415 threads"
+  },
+  "Blacksky": {
+   "how": "both",
+   "signals": "hn \"blacksky + bluesky\": 0 in the two years to 2024-12, 120 since (88 of them in the last 12 months), by 0 people before and 70 since in 45 threads; wiki Blacksky: no recorded readers in 2024-11 under this or a former title, 1,468 a month now"
+  },
+  "RedNote": {
+   "how": "solo",
+   "signals": "hn \"rednote\": 0 in the two years to 2024-12, 264 since (29 of them in the last 12 months), by 0 people before and 217 since in 121 threads"
   }
  }
 }

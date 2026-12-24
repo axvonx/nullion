@@ -570,5 +570,613 @@
  "twin": {
   "score": 1.29,
   "confidence": 0.5
+ },
+ "Strangler Fig pattern": {
+  "score": 1.69,
+  "confidence": 0.6
+ },
+ "Hierarchical Model–View–Controller": {
+  "score": 1.52,
+  "confidence": 0.66
+ },
+ "Target–Action": {
+  "score": 1.57,
+  "confidence": 0.66
+ },
+ "Mixin": {
+  "score": 3.06,
+  "confidence": 0.43
+ },
+ "Acceptor-Connector": {
+  "score": 1.22,
+  "confidence": 0.57
+ },
+ "Content-Based Router": {
+  "score": 1.69,
+  "confidence": 0.57
+ },
+ "Creator": {
+  "score": 2.26,
+  "confidence": 0.34
+ },
+ "Fake Object": {
+  "score": 1.09,
+  "confidence": 0.74
+ },
+ "Federated Identity": {
+  "score": 1.42,
+  "confidence": 0.62
+ },
+ "Gatekeeper": {
+  "score": 1.09,
+  "confidence": 0.45
+ },
+ "Indirection": {
+  "score": 1.9,
+  "confidence": 0.46
+ },
+ "Message Filter": {
+  "score": 1.51,
+  "confidence": 0.57
+ },
+ "Message Translator": {
+  "score": 1.47,
+  "confidence": 0.54
+ },
+ "Microkernel": {
+  "score": 2.13,
+  "confidence": 0.68
+ },
+ "Process Manager": {
+  "score": 1.43,
+  "confidence": 0.51
+ },
+ "Recipient List": {
+  "score": 1.24,
+  "confidence": 0.57
+ },
+ "Resequencer": {
+  "score": 1.38,
+  "confidence": 0.59
+ },
+ "Revealing Module": {
+  "score": 2.0,
+  "confidence": 0.69
+ },
+ "Scatter-Gather": {
+  "score": 2.02,
+  "confidence": 0.44
+ },
+ "Splitter": {
+  "score": 1.69,
+  "confidence": 0.47
+ },
+ "Wire Tap": {
+  "score": 1.04,
+  "confidence": 0.5
+ },
+ "Asynchronous Request-Reply": {
+  "score": 2.03,
+  "confidence": 0.44
+ },
+ "Cache-Aside": {
+  "score": 2.7,
+  "confidence": 0.7
+ },
+ "Messaging Bridge": {
+  "score": 1.69,
+  "confidence": 0.49
+ },
+ "Action–Domain–Responder": {
+  "score": 1.31,
+  "confidence": 0.74
+ },
+ "Application Controller": {
+  "score": 2.04,
+  "confidence": 0.6
+ },
+ "Association Table Mapping": {
+  "score": 1.23,
+  "confidence": 0.64
+ },
+ "Blackboard": {
+  "score": 1.35,
+  "confidence": 0.68
+ },
+ "Broker": {
+  "score": 1.99,
+  "confidence": 0.48
+ },
+ "DAO Factory": {
+  "score": 2.23,
+  "confidence": 0.57
+ },
+ "Database Session State": {
+  "score": 1.2,
+  "confidence": 0.6
+ },
+ "Foreign Key Mapping": {
+  "score": 1.77,
+  "confidence": 0.46
+ },
+ "Generation Gap": {
+  "score": 0.58,
+  "confidence": 0.7
+ },
+ "Identity Field": {
+  "score": 0.93,
+  "confidence": 0.54
+ },
+ "Initialization-on-demand holder idiom": {
+  "score": 1.13,
+  "confidence": 0.74
+ },
+ "Interceptor": {
+  "score": 2.63,
+  "confidence": 0.6
+ },
+ "Layer Supertype": {
+  "score": 0.75,
+  "confidence": 0.62
+ },
+ "Message Broker": {
+  "score": 2.17,
+  "confidence": 0.36
+ },
+ "Aggregator": {
+  "score": 1.68,
+  "confidence": 0.6
+ },
+ "Distributed Tracing": {
+  "score": 1.33,
+  "confidence": 0.63
+ },
+ "Log Aggregation": {
+  "score": 1.04,
+  "confidence": 0.66
+ },
+ "Model–view–adapter": {
+  "score": 1.91,
+  "confidence": 0.43
+ },
+ "Multiton pattern": {
+  "score": 1.07,
+  "confidence": 0.82
+ },
+ "Non-Virtual Interface": {
+  "score": 1.35,
+  "confidence": 0.7
+ },
+ "Pessimistic Offline Lock": {
+  "score": 0.85,
+  "confidence": 0.57
+ },
+ "Proactor": {
+  "score": 1.34,
+  "confidence": 0.68
+ },
+ "Remote Facade": {
+  "score": 1.59,
+  "confidence": 0.64
+ },
+ "Row Data Gateway": {
+  "score": 1.72,
+  "confidence": 0.66
+ },
+ "Server Session State": {
+  "score": 1.57,
+  "confidence": 0.52
+ },
+ "Single Serving Visitor": {
+  "score": 0.39,
+  "confidence": 0.8
+ },
+ "Table Data Gateway": {
+  "score": 1.64,
+  "confidence": 0.62
+ },
+ "Two Step View": {
+  "score": 0.61,
+  "confidence": 0.68
+ },
+ "Transactional Inbox/Outbox": {
+  "score": 1.52,
+  "confidence": 0.63
+ },
+ "Test Double": {
+  "score": 2.0,
+  "confidence": 0.6
+ },
+ "Binding Properties": {
+  "score": 1.13,
+  "confidence": 0.67
+ },
+ "Canonical Protocol": {
+  "score": 0.7,
+  "confidence": 0.65
+ },
+ "Immutable Interface": {
+  "score": 0.74,
+  "confidence": 0.64
+ },
+ "Join pattern": {
+  "score": 1.01,
+  "confidence": 0.74
+ },
+ "Logic Centralization": {
+  "score": 0.79,
+  "confidence": 0.64
+ },
+ "Post/Redirect/Get": {
+  "score": 2.28,
+  "confidence": 0.62
+ },
+ "Compensating Transaction": {
+  "score": 1.69,
+  "confidence": 0.56
+ },
+ "Competing Consumers": {
+  "score": 1.76,
+  "confidence": 0.52
+ },
+ "Compound Components": {
+  "score": 1.6,
+  "confidence": 0.64
+ },
+ "Container/Presentational": {
+  "score": 2.11,
+  "confidence": 0.64
+ },
+ "Copy-and-swap": {
+  "score": 1.64,
+  "confidence": 0.61
+ },
+ "Database per Service": {
+  "score": 2.35,
+  "confidence": 0.55
+ },
+ "Dead Letter Channel": {
+  "score": 2.15,
+  "confidence": 0.52
+ },
+ "Expression Templates": {
+  "score": 0.82,
+  "confidence": 0.73
+ },
+ "Fresh Fixture": {
+  "score": 0.53,
+  "confidence": 0.76
+ },
+ "Gateway Offloading": {
+  "score": 0.8,
+  "confidence": 0.62
+ },
+ "Guaranteed Delivery": {
+  "score": 1.17,
+  "confidence": 0.44
+ },
+ "Humble Object": {
+  "score": 0.73,
+  "confidence": 0.72
+ },
+ "Routing Slip": {
+  "score": 1.22,
+  "confidence": 0.64
+ },
+ "Scoped Locking": {
+  "score": 2.06,
+  "confidence": 0.41
+ },
+ "Wrapper Facade": {
+  "score": 1.83,
+  "confidence": 0.5
+ },
+ "Delegation pattern": {
+  "score": 2.7,
+  "confidence": 0.52
+ },
+ "Layered Architecture": {
+  "score": 3.5,
+  "confidence": 0.48
+ },
+ "Retry": {
+  "score": 3.08,
+  "confidence": 0.6
+ },
+ "High Cohesion": {
+  "score": 1.77,
+  "confidence": 0.55
+ },
+ "Hooks Pattern": {
+  "score": 2.01,
+  "confidence": 0.43
+ },
+ "Information Expert": {
+  "score": 1.66,
+  "confidence": 0.58
+ },
+ "Low Coupling": {
+  "score": 2.02,
+  "confidence": 0.45
+ },
+ "Provider Pattern": {
+  "score": 1.76,
+  "confidence": 0.55
+ },
+ "Test Data Builder": {
+  "score": 1.21,
+  "confidence": 0.76
+ },
+ "Test Stub": {
+  "score": 1.66,
+  "confidence": 0.56
+ },
+ "Sidecar": {
+  "score": 2.32,
+  "confidence": 0.49
+ },
+ "Aggregate": {
+  "score": 1.53,
+  "confidence": 0.55
+ },
+ "Dispose pattern": {
+  "score": 2.05,
+  "confidence": 0.44
+ },
+ "Entity component system": {
+  "score": 2.31,
+  "confidence": 0.65
+ },
+ "Health Check": {
+  "score": 1.16,
+  "confidence": 0.6
+ },
+ "Lazy Load": {
+  "score": 3.58,
+  "confidence": 0.25
+ },
+ "Marker interface pattern": {
+  "score": 1.63,
+  "confidence": 0.6
+ },
+ "Mock Object": {
+  "score": 2.66,
+  "confidence": 0.5
+ },
+ "Module pattern": {
+  "score": 2.52,
+  "confidence": 0.59
+ },
+ "Query Object": {
+  "score": 1.55,
+  "confidence": 0.66
+ },
+ "Readers–Writer Lock": {
+  "score": 2.19,
+  "confidence": 0.47
+ },
+ "Connection Pool": {
+  "score": 2.6,
+  "confidence": 0.52
+ },
+ "Promise": {
+  "score": 3.37,
+  "confidence": 0.16
+ },
+ "Throttling": {
+  "score": 2.17,
+  "confidence": 0.37
+ },
+ "Sharding": {
+  "score": 2.13,
+  "confidence": 0.45
+ },
+ "Configurable Test Double": {
+  "score": 1.16,
+  "confidence": 0.45
+ },
+ "Hard-Coded Test Double": {
+  "score": 0.36,
+  "confidence": 0.84
+ },
+ "Choreography": {
+  "score": 1.74,
+  "confidence": 0.5
+ },
+ "Claim Check": {
+  "score": 1.35,
+  "confidence": 0.66
+ },
+ "Extension Interface": {
+  "score": 1.01,
+  "confidence": 0.51
+ },
+ "Materialized View": {
+  "score": 1.6,
+  "confidence": 0.56
+ },
+ "Sequential Convoy": {
+  "score": 0.68,
+  "confidence": 0.66
+ },
+ "Test-Specific Subclass": {
+  "score": 0.99,
+  "confidence": 0.68
+ },
+ "Thread-Safe Interface": {
+  "score": 1.11,
+  "confidence": 0.66
+ },
+ "Money": {
+  "score": 2.21,
+  "confidence": 0.18
+ },
+ "Version Number": {
+  "score": 0.74,
+  "confidence": 0.64
+ },
+ "Canonical Data Model": {
+  "score": 1.73,
+  "confidence": 0.54
+ },
+ "Class Table Inheritance": {
+  "score": 0.98,
+  "confidence": 0.73
+ },
+ "Coarse-Grained Lock": {
+  "score": 1.65,
+  "confidence": 0.53
+ },
+ "Concrete Table Inheritance": {
+  "score": 0.81,
+  "confidence": 0.6
+ },
+ "Dependent Mapping": {
+  "score": 0.5,
+  "confidence": 0.78
+ },
+ "Embedded Value": {
+  "score": 0.96,
+  "confidence": 0.52
+ },
+ "Form Template Method": {
+  "score": 1.99,
+  "confidence": 0.33
+ },
+ "Client-Side UI Composition": {
+  "score": 0.67,
+  "confidence": 0.67
+ },
+ "Record Set": {
+  "score": 1.06,
+  "confidence": 0.62
+ },
+ "Transform View": {
+  "score": 1.34,
+  "confidence": 0.33
+ },
+ "Twin pattern": {
+  "score": 0.6,
+  "confidence": 0.72
+ },
+ "Data Bus": {
+  "score": 0.76,
+  "confidence": 0.64
+ },
+ "Model 2": {
+  "score": 2.07,
+  "confidence": 0.58
+ },
+ "Presentation-abstraction-control": {
+  "score": 1.14,
+  "confidence": 0.75
+ },
+ "Quarantine": {
+  "score": 0.63,
+  "confidence": 0.68
+ },
+ "Static Content Hosting": {
+  "score": 0.73,
+  "confidence": 0.64
+ },
+ "Asynchronous Completion Token": {
+  "score": 0.68,
+  "confidence": 0.68
+ },
+ "Attorney-Client": {
+  "score": 0.8,
+  "confidence": 0.62
+ },
+ "Barton–Nackman trick": {
+  "score": 0.47,
+  "confidence": 0.77
+ },
+ "Component Configurator": {
+  "score": 0.81,
+  "confidence": 0.61
+ },
+ "Deployment Stamps": {
+  "score": 0.34,
+  "confidence": 0.86
+ },
+ "Dummy Object": {
+  "score": 1.28,
+  "confidence": 0.72
+ },
+ "Execute-Around Pointer": {
+  "score": 0.74,
+  "confidence": 0.64
+ },
+ "Forwarder-Receiver": {
+  "score": 1.41,
+  "confidence": 0.57
+ },
+ "Four-Phase Test": {
+  "score": 0.98,
+  "confidence": 0.52
+ },
+ "Nifty Counter": {
+  "score": 0.43,
+  "confidence": 0.78
+ },
+ "Policy-Based Design": {
+  "score": 1.61,
+  "confidence": 0.62
+ },
+ "Protected Variations": {
+  "score": 1.31,
+  "confidence": 0.68
+ },
+ "Pure Fabrication": {
+  "score": 1.23,
+  "confidence": 0.69
+ },
+ "Scheduler Agent Supervisor": {
+  "score": 0.97,
+  "confidence": 0.52
+ },
+ "Shared Fixture": {
+  "score": 0.82,
+  "confidence": 0.62
+ },
+ "Strategized Locking": {
+  "score": 0.95,
+  "confidence": 0.54
+ },
+ "Test Spy": {
+  "score": 1.48,
+  "confidence": 0.68
+ },
+ "Testcase Superclass": {
+  "score": 0.73,
+  "confidence": 0.66
+ },
+ "Valet Key": {
+  "score": 0.85,
+  "confidence": 0.57
+ },
+ "Compute Resource Consolidation": {
+  "score": 0.56,
+  "confidence": 0.76
+ },
+ "External Configuration Store": {
+  "score": 1.08,
+  "confidence": 0.62
+ },
+ "Gateway Aggregation": {
+  "score": 1.22,
+  "confidence": 0.57
+ },
+ "Gateway Routing": {
+  "score": 1.6,
+  "confidence": 0.43
+ },
+ "Health Endpoint Monitoring": {
+  "score": 0.73,
+  "confidence": 0.66
+ },
+ "Index Table": {
+  "score": 1.09,
+  "confidence": 0.59
  }
 }

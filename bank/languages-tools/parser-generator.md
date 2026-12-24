@@ -38,9 +38,6 @@ id: parser-generator · domain: languages-tools · status: approved
 - Parboiled (auto)
 - ASF+SDF (auto)
 - Brooker-Morris Compiler Compiler (auto)
-- META 5 (auto)
-- MKS Yacc (auto)
-- PCYACC (auto)
 
 ## Race condition
 - Coco/R | Coco (auto)
@@ -91,16 +88,6 @@ id: parser-generator · domain: languages-tools · status: approved
 - Ohm (auto)
 - Parse::RecDescent (auto)
 - Spoofax (auto)
-- Cocktail (auto)
-- Copper (auto)
-- parol (auto)
-- Rustemo (auto)
-- Visual Parse++ (auto)
-- brag (auto)
-- lalr-scm (auto)
-- tsPEG (auto)
-- Epsilon Grammar Studio (auto)
-- MyParser (auto)
 
 ## Heisenbug
 - JetPAG | Jet Parser Auto-Generator (auto)
@@ -217,6 +204,19 @@ id: parser-generator · domain: languages-tools · status: approved
 - Nez | nez [ 37 ] (auto)
 - parsepp (auto)
 - tacc (auto)
+- META 5 (auto)
+- MKS Yacc (auto)
+- PCYACC (auto)
+- Cocktail (auto)
+- Copper (auto)
+- parol (auto)
+- Rustemo (auto)
+- Visual Parse++ (auto)
+- brag (auto)
+- lalr-scm (auto)
+- tsPEG (auto)
+- Epsilon Grammar Studio (auto)
+- MyParser (auto)
 
 ## Bit Flip
 - S/SL | S/SL programming language

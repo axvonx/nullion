@@ -1,6 +1,6 @@
 # Recency: xr-headset (Name a VR or AR headset)
 
-49 answers (the owner's picks left out), compared with themselves two years ago. Nothing here edits the bank: `score.py --recency --apply` does, for the lines in section 1.
+157 answers (the owner's picks left out), compared with themselves two years ago. Nothing here edits the bank: `score.py --recency --apply` does, for the lines in section 1.
 
 ## 1. Lifted one tier by a confirmed rise (2; 0 would move in the bank)
 
@@ -11,10 +11,11 @@
 
 - **Meta smart glasses** (Null pointer exception today) — hn "meta ray-ban": 29 in the two years to 2024-12, 100 since (50 of them in the last 12 months), by 24 people before and 91 since in 76 threads
 
-## 3. Not a confirmed rise: one signal only, too few people, or a new name for a known thing (2)
+## 3. Not a confirmed rise: one signal only, too few people, or a new name for a known thing (3)
 
 - **Bigscreen Beyond** (Race condition today) — wiki Bigscreen_Beyond: no recorded readers in 2024-11 under this or a former title, 424 a month now (Hacker News does not agree)
 - **Samsung Galaxy Glasses** (Heisenbug today) — wiki Samsung_Galaxy_Glasses: no recorded readers in 2024-11 under this or a former title, 924 a month now (Hacker News does not agree)
+- **Viture** (Heisenbug today) — hn "viture + glasses": 19 in the two years to 2024-12, 59 since (16 of them in the last 12 months) (a context query, and Wikipedia does not agree)
 
 ## 4. Fallen (report only, by the owner's rule) (9)
 

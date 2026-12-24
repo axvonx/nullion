@@ -37,7 +37,9 @@ id: apple-macintosh-model · domain: hardware-security-history · status: approv
 - PowerBook G3 | PowerBook G3 Kanga (auto)
 - iBook (auto)
 - Power Macintosh G4 | G4 | Power Mac G4 | Power Mac G4 Graphite | Power Mac G4 Quicksilver (auto)
-- Power Macintosh G3 Blue and White | Blue and White G3 | B&W G3 (auto)
+- PowerBook G4 Aluminum | PowerBook G4 Aluminium (auto)
+- iMac with Retina 5K display | iMac Retina 5K (auto)
+- MacBook Neo (auto)
 
 ## Memory leak
 - Xserve | Apple Xserve (auto)
@@ -93,12 +95,6 @@ id: apple-macintosh-model · domain: hardware-security-history · status: approv
 - Macintosh Centris 610 | Centris 610 (auto)
 - Macintosh Centris 650 | Centris 650 (auto)
 - PowerBook 3400 (auto)
-- Power Mac G4 Digital Audio (auto)
-- PowerBook G3 Lombard | Lombard (auto)
-- PowerBook G3 Pismo | Pismo | PowerBook FireWire (auto)
-- PowerBook G4 Aluminum | PowerBook G4 Aluminium (auto)
-- iMac DV (auto)
-- iMac with Retina 5K display | iMac Retina 5K (auto)
 
 ## Race condition
 - Macintosh 512K | Mac 512K | 512K Mac | 512K | Mac 512 (auto)
@@ -167,18 +163,6 @@ id: apple-macintosh-model · domain: hardware-security-history · status: approv
 - iBook G3 Dual USB | iBook Dual USB (auto)
 - 12-inch MacBook | Retina MacBook (auto)
 - Macintosh NC | Mac NC (auto)
-- Power Mac G4 Mirrored Drive Doors | MDD | Power Mac G4 MDD (auto)
-- PowerBook G3 Wallstreet (auto)
-- PowerBook G4 12-inch | 12-inch PowerBook G4 (auto)
-- MacBook Neo (auto)
-- Performa 520 (auto)
-- Performa 5260/120 (auto)
-- Performa 5280/120 (auto)
-- Performa 5430 (auto)
-- Performa 5440 (auto)
-- Performa 600CD (auto)
-- Performa 6320CD (auto)
-- PowerBook 1400c (auto)
 
 ## Heisenbug
 - Macintosh Color Classic II | Color Classic II | Mac Color Classic II (auto)
@@ -253,6 +237,22 @@ id: apple-macintosh-model · domain: hardware-security-history · status: approv
 - Performa 631CD (auto)
 - Performa 638CD (auto)
 - Power Macintosh 6300/120 | Power Mac 6300/120 (auto)
+- Power Macintosh G3 Blue and White | Blue and White G3 | B&W G3 (auto)
+- Power Mac G4 Digital Audio (auto)
+- PowerBook G3 Lombard | Lombard (auto)
+- PowerBook G3 Pismo | Pismo | PowerBook FireWire (auto)
+- iMac DV (auto)
+- Power Mac G4 Mirrored Drive Doors | MDD | Power Mac G4 MDD (auto)
+- PowerBook G3 Wallstreet (auto)
+- PowerBook G4 12-inch | 12-inch PowerBook G4 (auto)
+- Performa 520 (auto)
+- Performa 5260/120 (auto)
+- Performa 5280/120 (auto)
+- Performa 5430 (auto)
+- Performa 5440 (auto)
+- Performa 600CD (auto)
+- Performa 6320CD (auto)
+- PowerBook 1400c (auto)
 
 ## Bit Flip
 - Macintosh XL

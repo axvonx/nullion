@@ -1079,5 +1079,75 @@
    "socket n",
    "intel"
   ]
+ ],
+ "Socket SP7": [
+  [
+   "socket sp7",
+   null
+  ],
+  [
+   "sp7",
+   "amd"
+  ],
+  [
+   "sp7",
+   "epyc"
+  ]
+ ],
+ "Socket SP8": [
+  [
+   "socket sp8",
+   null
+  ],
+  [
+   "sp8",
+   "amd"
+  ],
+  [
+   "sp8",
+   "epyc"
+  ]
+ ],
+ "LGA 9324": [
+  [
+   "lga 9324",
+   null
+  ],
+  [
+   "lga9324",
+   null
+  ],
+  [
+   "lga 9324",
+   "xeon"
+  ]
+ ],
+ "LGA 5964": [
+  [
+   "lga 5964",
+   null
+  ],
+  [
+   "lga5964",
+   null
+  ],
+  [
+   "lga 5964",
+   "xeon"
+  ]
+ ],
+ "LGA 4129": [
+  [
+   "lga 4129",
+   null
+  ],
+  [
+   "lga4129",
+   null
+  ],
+  [
+   "socket p+",
+   "lga4129"
+  ]
  ]
 }

@@ -3704,5 +3704,340 @@
    "eel wasm",
    "webassembly"
   ]
+ ],
+ "DICE": [
+  [
+   "dice",
+   "compiler"
+  ],
+  [
+   "dice",
+   "c"
+  ],
+  [
+   "dice",
+   "amiga"
+  ]
+ ],
+ "FORTRAN H": [
+  [
+   "fortran h",
+   "ibm"
+  ],
+  [
+   "fortran h",
+   "compiler"
+  ],
+  [
+   "fortran h",
+   "optimizing"
+  ]
+ ],
+ "Clash": [
+  [
+   "clash",
+   "haskell"
+  ],
+  [
+   "clash",
+   "fpga"
+  ],
+  [
+   "clash",
+   "hdl"
+  ]
+ ],
+ "Verilator": [
+  [
+   "verilator",
+   null
+  ]
+ ],
+ "Pacific C": [
+  [
+   "pacific c",
+   null
+  ],
+  [
+   "pacific c",
+   "compiler"
+  ]
+ ],
+ "sv2v": [
+  [
+   "sv2v",
+   null
+  ]
+ ],
+ "firtool": [
+  [
+   "firtool",
+   null
+  ],
+  [
+   "firtool",
+   "circt"
+  ],
+  [
+   "firtool",
+   "firrtl"
+  ]
+ ],
+ "LPython": [
+  [
+   "lpython",
+   null
+  ]
+ ],
+ "FLOW-MATIC": [
+  [
+   "flow-matic",
+   null
+  ],
+  [
+   "flowmatic",
+   null
+  ]
+ ],
+ "Petspeed": [
+  [
+   "petspeed",
+   null
+  ]
+ ],
+ "LegUp": [
+  [
+   "legup",
+   "hls"
+  ],
+  [
+   "legup",
+   "fpga"
+  ],
+  [
+   "legup",
+   "compiler"
+  ]
+ ],
+ "Whetstone Algol": [
+  [
+   "whetstone algol",
+   null
+  ],
+  [
+   "whetstone",
+   "algol"
+  ]
+ ],
+ "WATFOR": [
+  [
+   "watfor",
+   null
+  ]
+ ],
+ "Google Web Toolkit": [
+  [
+   "google web toolkit",
+   null
+  ],
+  [
+   "gwt",
+   "compiler"
+  ]
+ ],
+ "SmartPy": [
+  [
+   "smartpy",
+   null
+  ]
+ ],
+ "Civet": [
+  [
+   "civet",
+   "typescript"
+  ],
+  [
+   "civet",
+   "compiler"
+  ]
+ ],
+ "Mark Williams C": [
+  [
+   "mark williams c",
+   null
+  ],
+  [
+   "mwc",
+   "coherent"
+  ],
+  [
+   "mark williams",
+   "coherent"
+  ]
+ ],
+ "HiSoft C": [
+  [
+   "hisoft c",
+   null
+  ],
+  [
+   "hisoft",
+   "compiler"
+  ]
+ ],
+ "Mad Pascal": [
+  [
+   "mad pascal",
+   null
+  ],
+  [
+   "mad-pascal",
+   null
+  ]
+ ],
+ "PL/C": [
+  [
+   "pl/c",
+   "cornell"
+  ],
+  [
+   "pl/c",
+   "compiler"
+  ],
+  [
+   "plc",
+   "cornell"
+  ]
+ ],
+ "J2CL": [
+  [
+   "j2cl",
+   null
+  ]
+ ],
+ "FORTRAN G": [
+  [
+   "fortran g",
+   "ibm"
+  ],
+  [
+   "fortran g",
+   "compiler"
+  ]
+ ],
+ "Imba": [
+  [
+   "imba",
+   "javascript"
+  ],
+  [
+   "imba",
+   "compiler"
+  ],
+  [
+   "imba",
+   "imbalang"
+  ]
+ ],
+ "MATH-MATIC": [
+  [
+   "math-matic",
+   null
+  ],
+  [
+   "mathmatic",
+   "compiler"
+  ]
+ ],
+ "bsc": [
+  [
+   "bsc",
+   "bluespec"
+  ],
+  [
+   "bsc",
+   "haskell"
+  ],
+  [
+   "bsc",
+   "verilog"
+  ]
+ ],
+ "Austspeed": [
+  [
+   "austspeed",
+   null
+  ]
+ ],
+ "GHDL": [
+  [
+   "ghdl",
+   null
+  ]
+ ],
+ "NELIAC": [
+  [
+   "neliac",
+   null
+  ]
+ ],
+ "c4": [],
+ "Aiken": [
+  [
+   "aiken",
+   "cardano"
+  ],
+  [
+   "aiken",
+   "plutus"
+  ]
+ ],
+ "Vitis HLS": [
+  [
+   "vitis hls",
+   null
+  ],
+  [
+   "vivado hls",
+   null
+  ]
+ ],
+ "LiveScript": [
+  [
+   "livescript",
+   "compiler"
+  ],
+  [
+   "livescript",
+   "coffeescript"
+  ],
+  [
+   "livescript",
+   "javascript"
+  ]
+ ],
+ "Cairo": [
+  [
+   "cairo",
+   "starknet"
+  ],
+  [
+   "cairo",
+   "compiler"
+  ],
+  [
+   "cairo-lang",
+   null
+  ]
+ ],
+ "Mix Power C": [
+  [
+   "mix power c",
+   null
+  ],
+  [
+   "power c",
+   "mix"
+  ]
  ]
 }

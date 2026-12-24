@@ -1,6 +1,6 @@
 # Recency: cryptographic-hardness-assumption (Name a cryptographic hardness assumption)
 
-62 answers (the owner's picks left out), compared with themselves two years ago. Nothing here edits the bank: `score.py --recency --apply` does, for the lines in section 1.
+148 answers (the owner's picks left out), compared with themselves two years ago. Nothing here edits the bank: `score.py --recency --apply` does, for the lines in section 1.
 
 ## 1. Lifted one tier by a confirmed rise (0; 0 would move in the bank)
 
@@ -9,10 +9,11 @@
 
 - **integer factorization** (Off-by-one today) — hn "integer factorization": 39 in the two years to 2024-12, 60 since (48 of them in the last 12 months), by 34 people before and 56 since in 38 threads
 
-## 3. Not a confirmed rise: one signal only, too few people, or a new name for a known thing (2)
+## 3. Not a confirmed rise: one signal only, too few people, or a new name for a known thing (3)
 
 - **ECDLP** (Null pointer exception today) — hn "ecdlp": 20 in the two years to 2024-12, 40 since (28 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
 - **learning with errors** (Heisenbug today) — hn "lwe + cryptography": 7 in the two years to 2024-12, 23 since (12 of them in the last 12 months) (a context query, and Wikipedia does not agree)
+- **NTRU** (Memory leak today) — hn "ntru + lattice": 10 in the two years to 2024-12, 30 since (27 of them in the last 12 months) (a context query, and Wikipedia does not agree)
 
 ## 4. Fallen (report only, by the owner's rule) (0)
 

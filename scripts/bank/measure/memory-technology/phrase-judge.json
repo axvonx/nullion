@@ -8,5 +8,50 @@
   "title": "bubble memory",
   "verdict": "own",
   "about": "obsolete magnetic bubble memory technology"
+ },
+ "SIMM": {
+  "title": "simm",
+  "verdict": "own",
+  "about": "SIMM memory modules in old computers"
+ },
+ "eDRAM": {
+  "title": "edram",
+  "verdict": "own",
+  "about": "embedded DRAM on-chip cache memory"
+ },
+ "Mask ROM": {
+  "title": "mask rom",
+  "verdict": "own",
+  "about": "read-only memory programmed at manufacture via mask"
+ },
+ "HBM4": {
+  "title": "hbm4",
+  "verdict": "own",
+  "about": "HBM4 high-bandwidth memory for AI GPUs"
+ },
+ "LPDDR5X": {
+  "title": "lpddr5x",
+  "verdict": "own",
+  "about": "LPDDR5X low-power mobile/laptop RAM"
+ },
+ "PSRAM": {
+  "title": "psram",
+  "verdict": "own",
+  "about": "pseudo-static RAM in microcontrollers, ESP32 boards"
+ },
+ "CAMM2": {
+  "title": "camm2",
+  "verdict": "own",
+  "about": "CAMM2 compressed laptop/desktop memory module standard"
+ },
+ "HBM2E": {
+  "title": "hbm2e",
+  "verdict": "own",
+  "about": "HBM2E high-bandwidth memory on GPUs"
+ },
+ "HBM3E": {
+  "title": "hbm3e",
+  "verdict": "own",
+  "about": "HBM3E memory in Nvidia AI accelerators"
  }
 }

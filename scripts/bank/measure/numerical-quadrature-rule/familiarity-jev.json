@@ -254,5 +254,157 @@
  "exp–sinh quadrature": {
   "score": 0.43,
   "confidence": 0.78
+ },
+ "Cowper triangle rules": {
+  "score": 0.24,
+  "confidence": 0.9
+ },
+ "Gander–Gautschi adaptive Lobatto": {
+  "score": 0.26,
+  "confidence": 0.88
+ },
+ "Hardy's rule": {
+  "score": 0.35,
+  "confidence": 0.83
+ },
+ "Smolyak–Gauss–Patterson": {
+  "score": 0.18,
+  "confidence": 0.92
+ },
+ "Ooura–Mori quadrature": {
+  "score": 0.27,
+  "confidence": 0.88
+ },
+ "Bažant–Oh rules": {
+  "score": 0.13,
+  "confidence": 0.96
+ },
+ "Durand's rule": {
+  "score": 0.14,
+  "confidence": 0.96
+ },
+ "Longman's method": {
+  "score": 0.15,
+  "confidence": 0.95
+ },
+ "Shovelton's rule": {
+  "score": 0.26,
+  "confidence": 0.86
+ },
+ "WSABI": {
+  "score": 0.43,
+  "confidence": 0.8
+ },
+ "kernel herding": {
+  "score": 0.25,
+  "confidence": 0.89
+ },
+ "polynomial lattice rule": {
+  "score": 0.38,
+  "confidence": 0.82
+ },
+ "spherical-radial cubature rule": {
+  "score": 0.25,
+  "confidence": 0.88
+ },
+ "Rectangle rule": {
+  "score": 3.33,
+  "confidence": 0.26
+ },
+ "Riemann sum": {
+  "score": 3.38,
+  "confidence": 0.22
+ },
+ "Adaptive Simpson's method": {
+  "score": 2.48,
+  "confidence": 0.6
+ },
+ "Romberg's method": {
+  "score": 1.9,
+  "confidence": 0.68
+ },
+ "Corrected trapezoidal rule": {
+  "score": 1.36,
+  "confidence": 0.67
+ },
+ "Duffy transformation quadrature": {
+  "score": 0.33,
+  "confidence": 0.85
+ },
+ "Milne's rule": {
+  "score": 0.74,
+  "confidence": 0.76
+ },
+ "Chebyshev quadrature": {
+  "score": 0.84,
+  "confidence": 0.76
+ },
+ "Gregory's formula": {
+  "score": 0.63,
+  "confidence": 0.7
+ },
+ "Lebedev quadrature": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ "Patterson quadrature": {
+  "score": 0.54,
+  "confidence": 0.72
+ },
+ "Bayesian quadrature": {
+  "score": 0.67,
+  "confidence": 0.73
+ },
+ "Sparse grids": {
+  "score": 0.77,
+  "confidence": 0.72
+ },
+ "Levin method": {
+  "score": 0.36,
+  "confidence": 0.83
+ },
+ "Alpert quadrature": {
+  "score": 0.16,
+  "confidence": 0.93
+ },
+ "Gauss–Turán quadrature": {
+  "score": 0.24,
+  "confidence": 0.89
+ },
+ "Kapur–Rokhlin quadrature": {
+  "score": 0.17,
+  "confidence": 0.92
+ },
+ "McLaren's rule": {
+  "score": 0.4,
+  "confidence": 0.83
+ },
+ "Padua points cubature": {
+  "score": 0.1,
+  "confidence": 0.96
+ },
+ "Telles quadrature": {
+  "score": 0.42,
+  "confidence": 0.81
+ },
+ "adaptive Gauss–Hermite quadrature": {
+  "score": 0.72,
+  "confidence": 0.76
+ },
+ "kernel quadrature": {
+  "score": 0.46,
+  "confidence": 0.78
+ },
+ "Chebyshev–Radau quadrature": {
+  "score": 0.42,
+  "confidence": 0.8
+ },
+ "Woolhouse's Formulas": {
+  "score": 0.17,
+  "confidence": 0.94
+ },
+ "Recursive Monotone Stable Quadrature": {
+  "score": 0.17,
+  "confidence": 0.94
  }
 }

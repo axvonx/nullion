@@ -2102,5 +2102,589 @@
  "sched_rr_get_interval_time64": {
   "score": 0.26,
   "confidence": 0.87
+ },
+ "osf_exportfs": {
+  "score": 0.11,
+  "confidence": 0.95
+ },
+ "osf_fchflags": {
+  "score": 0.13,
+  "confidence": 0.94
+ },
+ "osf_fdatasync": {
+  "score": 0.39,
+  "confidence": 0.82
+ },
+ "osf_fpathconf": {
+  "score": 0.18,
+  "confidence": 0.92
+ },
+ "osf_fstat": {
+  "score": 0.33,
+  "confidence": 0.86
+ },
+ "osf_fstatfs": {
+  "score": 0.23,
+  "confidence": 0.9
+ },
+ "osf_fstatfs64": {
+  "score": 0.11,
+  "confidence": 0.96
+ },
+ "osf_fuser": {
+  "score": 0.18,
+  "confidence": 0.92
+ },
+ "osf_getaddressconf": {
+  "score": 0.1,
+  "confidence": 0.96
+ },
+ "osf_getfh": {
+  "score": 0.13,
+  "confidence": 0.94
+ },
+ "osf_getmnt": {
+  "score": 0.17,
+  "confidence": 0.93
+ },
+ "osf_kloadcall": {
+  "score": 0.11,
+  "confidence": 0.96
+ },
+ "osf_kmodcall": {
+  "score": 0.09,
+  "confidence": 0.98
+ },
+ "osf_memcntl": {
+  "score": 0.11,
+  "confidence": 0.96
+ },
+ "osf_msfs_syscall": {
+  "score": 0.05,
+  "confidence": 0.99
+ },
+ "osf_msleep": {
+  "score": 0.14,
+  "confidence": 0.94
+ },
+ "osf_mvalid": {
+  "score": 0.14,
+  "confidence": 0.92
+ },
+ "osf_mwakeup": {
+  "score": 0.12,
+  "confidence": 0.94
+ },
+ "osf_naccept": {
+  "score": 0.17,
+  "confidence": 0.93
+ },
+ "osf_ngetpeername": {
+  "score": 0.22,
+  "confidence": 0.9
+ },
+ "osf_ngetsockname": {
+  "score": 0.17,
+  "confidence": 0.93
+ },
+ "osf_nrecvfrom": {
+  "score": 0.17,
+  "confidence": 0.93
+ },
+ "osf_nrecvmsg": {
+  "score": 0.19,
+  "confidence": 0.92
+ },
+ "osf_nsendmsg": {
+  "score": 0.24,
+  "confidence": 0.9
+ },
+ "osf_old_creat": {
+  "score": 0.15,
+  "confidence": 0.94
+ },
+ "osf_getsysinfo": {
+  "score": 0.23,
+  "confidence": 0.9
+ },
+ "osf_mount": {
+  "score": 0.23,
+  "confidence": 0.92
+ },
+ "osf_select": {
+  "score": 0.4,
+  "confidence": 0.84
+ },
+ "osf_setsysinfo": {
+  "score": 0.14,
+  "confidence": 0.95
+ },
+ "osf_sigprocmask": {
+  "score": 0.27,
+  "confidence": 0.88
+ },
+ "osf_statfs": {
+  "score": 0.3,
+  "confidence": 0.86
+ },
+ "osf_usleep_thread": {
+  "score": 0.14,
+  "confidence": 0.94
+ },
+ "osf_utsname": {
+  "score": 0.28,
+  "confidence": 0.88
+ },
+ "riscv_hwprobe": {
+  "score": 0.12,
+  "confidence": 0.95
+ },
+ "atomic_barrier": {
+  "score": 0.24,
+  "confidence": 0.9
+ },
+ "cachectl": {
+  "score": 0.47,
+  "confidence": 0.77
+ },
+ "dipc": {
+  "score": 0.35,
+  "confidence": 0.84
+ },
+ "exec_with_loader": {
+  "score": 0.41,
+  "confidence": 0.8
+ },
+ "memory_ordering": {
+  "score": 0.19,
+  "confidence": 0.91
+ },
+ "multiplexer": {
+  "score": 0.77,
+  "confidence": 0.57
+ },
+ "osf_adjtime": {
+  "score": 0.25,
+  "confidence": 0.88
+ },
+ "osf_afs_syscall": {
+  "score": 0.07,
+  "confidence": 0.98
+ },
+ "osf_alt_plock": {
+  "score": 0.12,
+  "confidence": 0.96
+ },
+ "osf_alt_setsid": {
+  "score": 0.16,
+  "confidence": 0.93
+ },
+ "osf_alt_sigpending": {
+  "score": 0.08,
+  "confidence": 0.98
+ },
+ "osf_asynch_daemon": {
+  "score": 0.13,
+  "confidence": 0.96
+ },
+ "osf_audcntl": {
+  "score": 0.12,
+  "confidence": 0.96
+ },
+ "osf_audgen": {
+  "score": 0.11,
+  "confidence": 0.97
+ },
+ "osf_chflags": {
+  "score": 0.19,
+  "confidence": 0.92
+ },
+ "osf_execve": {
+  "score": 0.38,
+  "confidence": 0.84
+ },
+ "osf_settimeofday": {
+  "score": 0.3,
+  "confidence": 0.86
+ },
+ "osf_stat": {
+  "score": 0.41,
+  "confidence": 0.82
+ },
+ "osf_swapon": {
+  "score": 0.24,
+  "confidence": 0.9
+ },
+ "osf_syscall": {
+  "score": 0.23,
+  "confidence": 0.9
+ },
+ "osf_utimes": {
+  "score": 0.27,
+  "confidence": 0.87
+ },
+ "osf_wait4": {
+  "score": 0.31,
+  "confidence": 0.84
+ },
+ "futex_requeue": {
+  "score": 0.37,
+  "confidence": 0.82
+ },
+ "getxattrat": {
+  "score": 0.59,
+  "confidence": 0.71
+ },
+ "listns": {
+  "score": 2.08,
+  "confidence": 0.26
+ },
+ "listxattrat": {
+  "score": 0.48,
+  "confidence": 0.75
+ },
+ "map_shadow_stack": {
+  "score": 0.2,
+  "confidence": 0.92
+ },
+ "process_mrelease": {
+  "score": 0.36,
+  "confidence": 0.83
+ },
+ "profil": {
+  "score": 0.45,
+  "confidence": 0.78
+ },
+ "removexattrat": {
+  "score": 0.55,
+  "confidence": 0.74
+ },
+ "rseq_slice_yield": {
+  "score": 0.08,
+  "confidence": 0.97
+ },
+ "set_mempolicy_home_node": {
+  "score": 0.1,
+  "confidence": 0.96
+ },
+ "setxattrat": {
+  "score": 0.57,
+  "confidence": 0.72
+ },
+ "fchroot": {
+  "score": 0.94,
+  "confidence": 0.72
+ },
+ "uprobe": {
+  "score": 0.41,
+  "confidence": 0.81
+ },
+ "ftime": {
+  "score": 0.93,
+  "confidence": 0.55
+ },
+ "lock": {
+  "score": 1.39,
+  "confidence": 0.49
+ },
+ "ulimit": {
+  "score": 1.67,
+  "confidence": 0.5
+ },
+ "kern_features": {
+  "score": 0.25,
+  "confidence": 0.9
+ },
+ "old_adjtimex": {
+  "score": 0.31,
+  "confidence": 0.86
+ },
+ "osf_getdirentries": {
+  "score": 0.21,
+  "confidence": 0.92
+ },
+ "wait3": {
+  "score": 1.46,
+  "confidence": 0.64
+ },
+ "fchmodat2": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "osf_getitimer": {
+  "score": 0.29,
+  "confidence": 0.87
+ },
+ "osf_getrusage": {
+  "score": 0.31,
+  "confidence": 0.84
+ },
+ "osf_gettimeofday": {
+  "score": 0.31,
+  "confidence": 0.86
+ },
+ "osf_lstat": {
+  "score": 0.35,
+  "confidence": 0.84
+ },
+ "futex_wait": {
+  "score": 1.41,
+  "confidence": 0.62
+ },
+ "futex_wake": {
+  "score": 1.22,
+  "confidence": 0.62
+ },
+ "lsm_get_self_attr": {
+  "score": 0.15,
+  "confidence": 0.93
+ },
+ "lsm_list_modules": {
+  "score": 0.28,
+  "confidence": 0.88
+ },
+ "lsm_set_self_attr": {
+  "score": 0.22,
+  "confidence": 0.91
+ },
+ "mseal": {
+  "score": 0.53,
+  "confidence": 0.75
+ },
+ "osf_getfsstat": {
+  "score": 0.25,
+  "confidence": 0.9
+ },
+ "osf_gethostid": {
+  "score": 0.21,
+  "confidence": 0.9
+ },
+ "osf_getlogin": {
+  "score": 0.23,
+  "confidence": 0.88
+ },
+ "osf_mincore": {
+  "score": 0.24,
+  "confidence": 0.9
+ },
+ "osf_mremap": {
+  "score": 0.21,
+  "confidence": 0.9
+ },
+ "osf_nfssvc": {
+  "score": 0.11,
+  "confidence": 0.96
+ },
+ "osf_ntp_adjtime": {
+  "score": 0.11,
+  "confidence": 0.96
+ },
+ "osf_ntp_gettime": {
+  "score": 0.13,
+  "confidence": 0.96
+ },
+ "osf_pathconf": {
+  "score": 0.26,
+  "confidence": 0.88
+ },
+ "osf_plock": {
+  "score": 0.16,
+  "confidence": 0.92
+ },
+ "osf_priocntlset": {
+  "score": 0.14,
+  "confidence": 0.95
+ },
+ "osf_profil": {
+  "score": 0.17,
+  "confidence": 0.92
+ },
+ "osf_setitimer": {
+  "score": 0.22,
+  "confidence": 0.89
+ },
+ "osf_setlogin": {
+  "score": 0.11,
+  "confidence": 0.96
+ },
+ "osf_signal": {
+  "score": 0.32,
+  "confidence": 0.86
+ },
+ "osf_sigsendset": {
+  "score": 0.12,
+  "confidence": 0.95
+ },
+ "osf_sigstack": {
+  "score": 0.14,
+  "confidence": 0.94
+ },
+ "osf_sigwaitprim": {
+  "score": 0.13,
+  "confidence": 0.94
+ },
+ "osf_sstk": {
+  "score": 0.08,
+  "confidence": 0.98
+ },
+ "osf_statfs64": {
+  "score": 0.18,
+  "confidence": 0.92
+ },
+ "osf_subsys_info": {
+  "score": 0.17,
+  "confidence": 0.92
+ },
+ "osf_swapctl": {
+  "score": 0.12,
+  "confidence": 0.96
+ },
+ "osf_sysinfo": {
+  "score": 0.26,
+  "confidence": 0.87
+ },
+ "osf_table": {
+  "score": 0.18,
+  "confidence": 0.92
+ },
+ "osf_uadmin": {
+  "score": 0.15,
+  "confidence": 0.94
+ },
+ "osf_uswitch": {
+  "score": 0.1,
+  "confidence": 0.96
+ },
+ "osf_utc_adjtime": {
+  "score": 0.17,
+  "confidence": 0.92
+ },
+ "osf_utc_gettime": {
+  "score": 0.24,
+  "confidence": 0.89
+ },
+ "osf_waitid": {
+  "score": 0.23,
+  "confidence": 0.9
+ },
+ "execv": {
+  "score": 3.18,
+  "confidence": 0.59
+ },
+ "spill": {
+  "score": 0.36,
+  "confidence": 0.8
+ },
+ "swapcontext": {
+  "score": 0.66,
+  "confidence": 0.68
+ },
+ "timerfd": {
+  "score": 1.16,
+  "confidence": 0.7
+ },
+ "xtensa": {
+  "score": 0.1,
+  "confidence": 0.98
+ },
+ "osf_old_fstat": {
+  "score": 0.12,
+  "confidence": 0.95
+ },
+ "osf_old_getpgrp": {
+  "score": 0.08,
+  "confidence": 0.97
+ },
+ "osf_old_killpg": {
+  "score": 0.15,
+  "confidence": 0.93
+ },
+ "osf_old_lstat": {
+  "score": 0.14,
+  "confidence": 0.95
+ },
+ "osf_old_open": {
+  "score": 0.15,
+  "confidence": 0.94
+ },
+ "osf_old_sigaction": {
+  "score": 0.14,
+  "confidence": 0.95
+ },
+ "osf_old_sigblock": {
+  "score": 0.09,
+  "confidence": 0.97
+ },
+ "osf_old_sigreturn": {
+  "score": 0.08,
+  "confidence": 0.97
+ },
+ "osf_old_sigsetmask": {
+  "score": 0.12,
+  "confidence": 0.96
+ },
+ "osf_old_sigvec": {
+  "score": 0.1,
+  "confidence": 0.97
+ },
+ "osf_old_stat": {
+  "score": 0.21,
+  "confidence": 0.91
+ },
+ "osf_old_vadvise": {
+  "score": 0.08,
+  "confidence": 0.98
+ },
+ "osf_old_vtrace": {
+  "score": 0.1,
+  "confidence": 0.98
+ },
+ "osf_old_wait": {
+  "score": 0.14,
+  "confidence": 0.94
+ },
+ "osf_oldquota": {
+  "score": 0.12,
+  "confidence": 0.94
+ },
+ "osf_pid_block": {
+  "score": 0.11,
+  "confidence": 0.96
+ },
+ "osf_pid_unblock": {
+  "score": 0.12,
+  "confidence": 0.96
+ },
+ "osf_proplist_syscall": {
+  "score": 0.1,
+  "confidence": 0.97
+ },
+ "osf_reboot": {
+  "score": 0.32,
+  "confidence": 0.86
+ },
+ "osf_revoke": {
+  "score": 0.14,
+  "confidence": 0.94
+ },
+ "osf_sbrk": {
+  "score": 0.23,
+  "confidence": 0.9
+ },
+ "osf_security": {
+  "score": 0.15,
+  "confidence": 0.93
+ },
+ "osf_set_program_attributes": {
+  "score": 0.13,
+  "confidence": 0.94
+ },
+ "osf_set_speculative": {
+  "score": 0.06,
+  "confidence": 0.98
+ },
+ "osf_sethostid": {
+  "score": 0.14,
+  "confidence": 0.96
  }
 }

@@ -450,5 +450,581 @@
  "concentric twinax connector": {
   "score": 0.3,
   "confidence": 0.86
+ },
+ "Commodore 64 user port": {
+  "score": 0.35,
+  "confidence": 0.84
+ },
+ "IEC C7": {
+  "score": 1.24,
+  "confidence": 0.65
+ },
+ "Shugart floppy connector": {
+  "score": 0.44,
+  "confidence": 0.8
+ },
+ "GBIC": {
+  "score": 0.98,
+  "confidence": 0.66
+ },
+ "12V-2x6": {
+  "score": 0.94,
+  "confidence": 0.54
+ },
+ "ARM 20-pin JTAG": {
+  "score": 0.63,
+  "confidence": 0.68
+ },
+ "Atari SIO": {
+  "score": 0.32,
+  "confidence": 0.84
+ },
+ "Datasette port": {
+  "score": 0.42,
+  "confidence": 0.8
+ },
+ "Dreamcast controller port": {
+  "score": 0.62,
+  "confidence": 0.73
+ },
+ "EPS12V": {
+  "score": 0.99,
+  "confidence": 0.72
+ },
+ "Game Link port": {
+  "score": 1.05,
+  "confidence": 0.62
+ },
+ "GameCube controller port": {
+  "score": 0.97,
+  "confidence": 0.77
+ },
+ "IEC C5": {
+  "score": 1.19,
+  "confidence": 0.64
+ },
+ "NES controller port": {
+  "score": 1.13,
+  "confidence": 0.76
+ },
+ "Nintendo 64 controller port": {
+  "score": 1.08,
+  "confidence": 0.73
+ },
+ "PlayStation controller port": {
+  "score": 1.22,
+  "confidence": 0.7
+ },
+ "SNES controller port": {
+  "score": 1.15,
+  "confidence": 0.72
+ },
+ "Wii Nunchuk connector": {
+  "score": 0.87,
+  "confidence": 0.78
+ },
+ "AT power connector": {
+  "score": 1.43,
+  "confidence": 0.63
+ },
+ "ATX12V / EPS12V power connector": {
+  "score": 1.19,
+  "confidence": 0.69
+ },
+ "Floppy drive connector": {
+  "score": 1.74,
+  "confidence": 0.55
+ },
+ "2.5 mm TRS": {
+  "score": 1.43,
+  "confidence": 0.61
+ },
+ "Dock connector": {
+  "score": 2.94,
+  "confidence": 0.41
+ },
+ "6.35 mm jack": {
+  "score": 2.54,
+  "confidence": 0.4
+ },
+ "TRRS": {
+  "score": 1.76,
+  "confidence": 0.54
+ },
+ "D-Sub": {
+  "score": 2.72,
+  "confidence": 0.5
+ },
+ "AUI": {
+  "score": 0.58,
+  "confidence": 0.72
+ },
+ "DIN": {
+  "score": 1.91,
+  "confidence": 0.47
+ },
+ "TRS connector": {
+  "score": 2.06,
+  "confidence": 0.43
+ },
+ "3.5mm TRS": {
+  "score": 3.21,
+  "confidence": 0.26
+ },
+ "Pin header": {
+  "score": 1.75,
+  "confidence": 0.59
+ },
+ "TRRS connector": {
+  "score": 1.55,
+  "confidence": 0.62
+ },
+ "SCSI": {
+  "score": 2.35,
+  "confidence": 0.56
+ },
+ "4-pin PWM fan connector": {
+  "score": 1.36,
+  "confidence": 0.68
+ },
+ "FFC connector": {
+  "score": 0.91,
+  "confidence": 0.74
+ },
+ "PCIe 8-pin power connector": {
+  "score": 1.87,
+  "confidence": 0.52
+ },
+ "SATA power connector": {
+  "score": 1.83,
+  "confidence": 0.55
+ },
+ "ATX12V": {
+  "score": 1.08,
+  "confidence": 0.68
+ },
+ "FireWire 800": {
+  "score": 1.68,
+  "confidence": 0.62
+ },
+ "NEMA 5-15": {
+  "score": 0.68,
+  "confidence": 0.66
+ },
+ "8-pin DIN": {
+  "score": 1.42,
+  "confidence": 0.58
+ },
+ "AV Multi": {
+  "score": 1.56,
+  "confidence": 0.48
+ },
+ "DA-15": {
+  "score": 1.42,
+  "confidence": 0.59
+ },
+ "DB-15": {
+  "score": 2.09,
+  "confidence": 0.38
+ },
+ "DC-37": {
+  "score": 1.15,
+  "confidence": 0.42
+ },
+ "Euroblock": {
+  "score": 0.73,
+  "confidence": 0.64
+ },
+ "TNC": {
+  "score": 1.03,
+  "confidence": 0.48
+ },
+ "SMA": {
+  "score": 0.83,
+  "confidence": 0.61
+ },
+ "Enhanced mini-USB": {
+  "score": 0.64,
+  "confidence": 0.7
+ },
+ "FC connector": {
+  "score": 0.55,
+  "confidence": 0.72
+ },
+ "13W3": {
+  "score": 0.95,
+  "confidence": 0.52
+ },
+ "DB-19": {
+  "score": 1.17,
+  "confidence": 0.56
+ },
+ "GPMI": {
+  "score": 0.24,
+  "confidence": 0.89
+ },
+ "Mini-UHF": {
+  "score": 0.75,
+  "confidence": 0.64
+ },
+ "6P2C": {
+  "score": 0.68,
+  "confidence": 0.7
+ },
+ "FME": {
+  "score": 1.2,
+  "confidence": 0.4
+ },
+ "Hirose W.FL": {
+  "score": 0.46,
+  "confidence": 0.79
+ },
+ "RP-TNC": {
+  "score": 0.37,
+  "confidence": 0.84
+ },
+ "SMB": {
+  "score": 2.28,
+  "confidence": 0.2
+ },
+ "7/16 DIN": {
+  "score": 0.85,
+  "confidence": 0.6
+ },
+ "DockPort": {
+  "score": 1.4,
+  "confidence": 0.48
+ },
+ "GG45": {
+  "score": 0.47,
+  "confidence": 0.78
+ },
+ "Keystone module": {
+  "score": 1.25,
+  "confidence": 0.66
+ },
+ "Palm Universal Connector": {
+  "score": 0.79,
+  "confidence": 0.7
+ },
+ "PoweredUSB": {
+  "score": 0.83,
+  "confidence": 0.72
+ },
+ "CoaXPress": {
+  "score": 0.29,
+  "confidence": 0.86
+ },
+ "Gigabit Video Interface": {
+  "score": 0.21,
+  "confidence": 0.91
+ },
+ "Feature connector": {
+  "score": 0.92,
+  "confidence": 0.55
+ },
+ "HSSI": {
+  "score": 0.3,
+  "confidence": 0.86
+ },
+ "OpenLDI": {
+  "score": 0.22,
+  "confidence": 0.91
+ },
+ "Unified Display Interface": {
+  "score": 0.96,
+  "confidence": 0.52
+ },
+ "Amphenol 50-pin": {
+  "score": 0.49,
+  "confidence": 0.76
+ },
+ "IEEE 1284-C": {
+  "score": 0.58,
+  "confidence": 0.72
+ },
+ "Triax": {
+  "score": 0.42,
+  "confidence": 0.81
+ },
+ "1 MHz bus": {
+  "score": 0.37,
+  "confidence": 0.84
+ },
+ "Anderson Powerpole": {
+  "score": 0.61,
+  "confidence": 0.71
+ },
+ "Apple II game I/O connector": {
+  "score": 0.19,
+  "confidence": 0.91
+ },
+ "Atari ST ACSI port": {
+  "score": 0.24,
+  "confidence": 0.88
+ },
+ "BBC Micro Tube": {
+  "score": 0.21,
+  "confidence": 0.91
+ },
+ "Cortex Debug connector": {
+  "score": 0.3,
+  "confidence": 0.85
+ },
+ "DB-23": {
+  "score": 1.73,
+  "confidence": 0.43
+ },
+ "Econet port": {
+  "score": 0.29,
+  "confidence": 0.86
+ },
+ "FastPort": {
+  "score": 0.46,
+  "confidence": 0.79
+ },
+ "Grove connector": {
+  "score": 0.9,
+  "confidence": 0.76
+ },
+ "IBM data connector": {
+  "score": 0.9,
+  "confidence": 0.55
+ },
+ "IDC connector": {
+  "score": 1.09,
+  "confidence": 0.68
+ },
+ "MPO": {
+  "score": 0.53,
+  "confidence": 0.72
+ },
+ "Nintendo AV Multi Out": {
+  "score": 0.47,
+  "confidence": 0.78
+ },
+ "OCuLink": {
+  "score": 0.74,
+  "confidence": 0.74
+ },
+ "OSFP": {
+  "score": 0.37,
+  "confidence": 0.84
+ },
+ "PlayStation AV Multi Out": {
+  "score": 0.58,
+  "confidence": 0.7
+ },
+ "QSFP": {
+  "score": 1.13,
+  "confidence": 0.64
+ },
+ "Qwiic": {
+  "score": 0.47,
+  "confidence": 0.78
+ },
+ "RJ-21": {
+  "score": 0.79,
+  "confidence": 0.62
+ },
+ "SFP": {
+  "score": 1.56,
+  "confidence": 0.58
+ },
+ "STEMMA QT": {
+  "score": 0.69,
+  "confidence": 0.72
+ },
+ "Smart Connector": {
+  "score": 0.98,
+  "confidence": 0.48
+ },
+ "ATX auxiliary power connector": {
+  "score": 0.97,
+  "confidence": 0.7
+ },
+ "Berg floppy connector": {
+  "score": 0.9,
+  "confidence": 0.55
+ },
+ "Molex Mini-Fit Jr": {
+  "score": 0.71,
+  "confidence": 0.64
+ },
+ "Apple AAUI": {
+  "score": 0.63,
+  "confidence": 0.68
+ },
+ "Belling-Lee": {
+  "score": 0.38,
+  "confidence": 0.83
+ },
+ "HDI-45": {
+  "score": 0.66,
+  "confidence": 0.67
+ },
+ "LFH": {
+  "score": 0.63,
+  "confidence": 0.7
+ },
+ "MMCX": {
+  "score": 0.55,
+  "confidence": 0.73
+ },
+ "P&D": {
+  "score": 2.3,
+  "confidence": 0.16
+ },
+ "SpaceWire": {
+  "score": 0.13,
+  "confidence": 0.94
+ },
+ "SuperMHL": {
+  "score": 0.32,
+  "confidence": 0.84
+ },
+ "Hex-Bus": {
+  "score": 0.35,
+  "confidence": 0.86
+ },
+ "LEMO 00": {
+  "score": 0.38,
+  "confidence": 0.83
+ },
+ "DIN 1.0/2.3": {
+  "score": 0.89,
+  "confidence": 0.55
+ },
+ "MMJ": {
+  "score": 0.99,
+  "confidence": 0.66
+ },
+ "Motorola connector": {
+  "score": 0.45,
+  "confidence": 0.79
+ },
+ "Multimedia extension connector": {
+  "score": 1.12,
+  "confidence": 0.62
+ },
+ "Palm Multi-Connector": {
+  "score": 0.63,
+  "confidence": 0.69
+ },
+ "TERA": {
+  "score": 0.98,
+  "confidence": 0.5
+ },
+ "TagConnect": {
+  "score": 0.34,
+  "confidence": 0.82
+ },
+ "VESA Plug and Display": {
+  "score": 0.37,
+  "confidence": 0.84
+ },
+ "DiiVA": {
+  "score": 1.66,
+  "confidence": 0.34
+ },
+ "Video-in video-out": {
+  "score": 0.68,
+  "confidence": 0.66
+ },
+ "Digital Interface for Video and Audio": {
+  "score": 4.09,
+  "confidence": 0.0
+ },
+ "BS 6312": {
+  "score": 0.35,
+  "confidence": 0.86
+ },
+ "Cisco Smart Serial": {
+  "score": 0.65,
+  "confidence": 0.69
+ },
+ "DB-60": {
+  "score": 1.02,
+  "confidence": 0.49
+ },
+ "E2000": {
+  "score": 0.73,
+  "confidence": 0.62
+ },
+ "ESCON connector": {
+  "score": 0.32,
+  "confidence": 0.85
+ },
+ "FDDI MIC": {
+  "score": 0.21,
+  "confidence": 0.9
+ },
+ "HP-HIL": {
+  "score": 0.32,
+  "confidence": 0.85
+ },
+ "HTC ExtUSB": {
+  "score": 0.3,
+  "confidence": 0.86
+ },
+ "JST PH": {
+  "score": 1.06,
+  "confidence": 0.62
+ },
+ "JST XH": {
+  "score": 1.18,
+  "confidence": 0.72
+ },
+ "LFH-60": {
+  "score": 0.23,
+  "confidence": 0.89
+ },
+ "M34": {
+  "score": 0.87,
+  "confidence": 0.58
+ },
+ "MCIO": {
+  "score": 0.28,
+  "confidence": 0.88
+ },
+ "MT-RJ": {
+  "score": 0.71,
+  "confidence": 0.64
+ },
+ "MU connector": {
+  "score": 0.6,
+  "confidence": 0.72
+ },
+ "PDMI": {
+  "score": 1.3,
+  "confidence": 0.35
+ },
+ "SCA-80": {
+  "score": 0.36,
+  "confidence": 0.82
+ },
+ "SFF-8088": {
+  "score": 0.32,
+  "confidence": 0.86
+ },
+ "SFF-8643": {
+  "score": 0.47,
+  "confidence": 0.78
+ },
+ "SFF-8644": {
+  "score": 0.44,
+  "confidence": 0.78
+ },
+ "SlimSAS": {
+  "score": 0.76,
+  "confidence": 0.62
+ },
+ "Sun DIN-8": {
+  "score": 0.51,
+  "confidence": 0.76
+ },
+ "IEC 62700": {
+  "score": 0.19,
+  "confidence": 0.92
  }
 }

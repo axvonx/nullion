@@ -18,5 +18,10 @@
   "title": "sccs",
   "verdict": "own",
   "about": "SCCS, the old Unix source code control system"
+ },
+ "OSTree": {
+  "title": "ostree",
+  "verdict": "own",
+  "about": "OSTree, the content-addressed filesystem tree versioning tool"
  }
 }

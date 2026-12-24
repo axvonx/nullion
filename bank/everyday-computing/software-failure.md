@@ -57,6 +57,9 @@ id: software-failure · domain: everyday-computing · status: approved
 - 2010 McAfee faulty update incident | McAfee update outage 2010 (auto)
 - 2012 leap second bug | Leap second outage 2012 (auto)
 - Pac-Man kill screen (auto)
+- Donkey Kong kill screen (auto)
+- iPhone 1 January 1970 bug (auto)
+- Cloudflare leap second bug (auto)
 
 ## Memory leak
 - Qantas Flight 72 | QF72 | Qantas 72 | Qantas Airlines Flight 72 | Qantas Airways Flight 72 | QFA72 (auto)
@@ -74,11 +77,6 @@ id: software-failure · domain: everyday-computing · status: approved
 - Red Ring of Death | RROD (auto)
 - Mars Global Surveyor | Mars Global Surveyor loss (auto)
 - goto fail | CVE-2014-1266 (auto)
-- Donkey Kong kill screen (auto)
-- Far Lands (auto)
-- Intel Raptor Lake instability (auto)
-- Parity multisig wallet freeze (auto)
-- PlayStation 3 leap year bug | PS3 leap year bug (auto)
 
 ## Race condition
 - Northeast blackout of 2003 | Northeast blackout (auto)
@@ -116,16 +114,6 @@ id: software-failure · domain: everyday-computing · status: approved
 - USS Yorktown smart ship failure (auto)
 - Windows 95 49.7 day bug | 49.7 day bug (auto)
 - Y2K22 Exchange bug | Microsoft Exchange Y2K22 bug (auto)
-- BATS IPO failure (auto)
-- Bitcoin March 2013 chain fork (auto)
-- Facebook IPO Nasdaq glitch (auto)
-- Hakuto-R Mission 1 (auto)
-- Novopay (auto)
-- Phoenix pay system (auto)
-- ROCA vulnerability (auto)
-- Spirit rover flash memory anomaly (auto)
-- Virtual Case File (auto)
-- iPhone 1 January 1970 bug (auto)
 
 ## Heisenbug
 - Hertzbleed (auto)
@@ -164,10 +152,22 @@ id: software-failure · domain: everyday-computing · status: approved
 - Ryzen segfault bug (auto)
 - Skylake hyperthreading bug (auto)
 - Boeing 787 248-day bug (auto)
-- Cloudflare leap second bug (auto)
 - EVE Online boot.ini bug (auto)
 - Intel Atom C2000 clock failure (auto)
 - Zenbleed (auto)
+- Far Lands (auto)
+- Intel Raptor Lake instability (auto)
+- Parity multisig wallet freeze (auto)
+- PlayStation 3 leap year bug | PS3 leap year bug (auto)
+- BATS IPO failure (auto)
+- Bitcoin March 2013 chain fork (auto)
+- Facebook IPO Nasdaq glitch (auto)
+- Hakuto-R Mission 1 (auto)
+- Novopay (auto)
+- Phoenix pay system (auto)
+- ROCA vulnerability (auto)
+- Spirit rover flash memory anomaly (auto)
+- Virtual Case File (auto)
 
 ## Bit Flip
 - Excel gene name bug

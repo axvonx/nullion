@@ -502,5 +502,605 @@
  "Hardware Duty Cycling": {
   "score": 0.44,
   "confidence": 0.8
+ },
+ "cpb": {
+  "score": 1.28,
+  "confidence": 0.57
+ },
+ "nopl": {
+  "score": 0.49,
+  "confidence": 0.76
+ },
+ "shadow stack": {
+  "score": 1.07,
+  "confidence": 0.73
+ },
+ "amd_ssbd": {
+  "score": 1.03,
+  "confidence": 0.66
+ },
+ "arat": {
+  "score": 1.27,
+  "confidence": 0.66
+ },
+ "arch_capabilities": {
+  "score": 0.74,
+  "confidence": 0.64
+ },
+ "avic": {
+  "score": 0.95,
+  "confidence": 0.68
+ },
+ "avx512_vpopcntdq": {
+  "score": 0.76,
+  "confidence": 0.69
+ },
+ "avx512ifma": {
+  "score": 1.04,
+  "confidence": 0.72
+ },
+ "decodeassists": {
+  "score": 0.93,
+  "confidence": 0.55
+ },
+ "ept_ad": {
+  "score": 0.55,
+  "confidence": 0.74
+ },
+ "flush_l1d": {
+  "score": 1.22,
+  "confidence": 0.65
+ },
+ "ibrs_enhanced": {
+  "score": 1.0,
+  "confidence": 0.7
+ },
+ "ibt": {
+  "score": 1.52,
+  "confidence": 0.62
+ },
+ "md_clear": {
+  "score": 0.86,
+  "confidence": 0.56
+ },
+ "mds_no": {
+  "score": 0.88,
+  "confidence": 0.57
+ },
+ "nonstop_tsc": {
+  "score": 1.3,
+  "confidence": 0.62
+ },
+ "ospke": {
+  "score": 1.76,
+  "confidence": 0.15
+ },
+ "pause_filter": {
+  "score": 0.63,
+  "confidence": 0.71
+ },
+ "SEV-ES": {
+  "score": 0.68,
+  "confidence": 0.68
+ },
+ "SEV-SNP": {
+  "score": 0.55,
+  "confidence": 0.74
+ },
+ "SSB_NO": {
+  "score": 0.82,
+  "confidence": 0.6
+ },
+ "taa_no": {
+  "score": 0.58,
+  "confidence": 0.7
+ },
+ "TPR_SHADOW": {
+  "score": 0.61,
+  "confidence": 0.7
+ },
+ "TSC_KNOWN_FREQ": {
+  "score": 0.87,
+  "confidence": 0.56
+ },
+ "phe": {
+  "score": 0.42,
+  "confidence": 0.81
+ },
+ "ple": {
+  "score": 1.35,
+  "confidence": 0.64
+ },
+ "pln": {
+  "score": 0.9,
+  "confidence": 0.66
+ },
+ "posted_intr": {
+  "score": 0.67,
+  "confidence": 0.67
+ },
+ "shadow_vmcs": {
+  "score": 0.78,
+  "confidence": 0.62
+ },
+ "unrestricted_guest": {
+  "score": 0.77,
+  "confidence": 0.62
+ },
+ "x2AVIC": {
+  "score": 0.44,
+  "confidence": 0.78
+ },
+ "AMX-AVX512": {
+  "score": 1.02,
+  "confidence": 0.5
+ },
+ "AMX-FP8": {
+  "score": 0.58,
+  "confidence": 0.7
+ },
+ "PML": {
+  "score": 0.6,
+  "confidence": 0.72
+ },
+ "amd_dcm": {
+  "score": 0.4,
+  "confidence": 0.81
+ },
+ "cpuid_fault": {
+  "score": 1.06,
+  "confidence": 0.65
+ },
+ "lwp": {
+  "score": 0.67,
+  "confidence": 0.68
+ },
+ "rep_good": {
+  "score": 0.88,
+  "confidence": 0.58
+ },
+ "tsc_reliable": {
+  "score": 1.37,
+  "confidence": 0.54
+ },
+ "PTS": {
+  "score": 0.52,
+  "confidence": 0.74
+ },
+ "RTM_ALWAYS_ABORT": {
+  "score": 0.43,
+  "confidence": 0.8
+ },
+ "TSX_FORCE_ABORT": {
+  "score": 0.76,
+  "confidence": 0.62
+ },
+ "TSXLDTRK": {
+  "score": 0.46,
+  "confidence": 0.78
+ },
+ "VGIF": {
+  "score": 0.73,
+  "confidence": 0.66
+ },
+ "vmcb_clean": {
+  "score": 0.41,
+  "confidence": 0.82
+ },
+ "VPCLMULQDQ": {
+  "score": 1.24,
+  "confidence": 0.7
+ },
+ "LASS": {
+  "score": 0.46,
+  "confidence": 0.78
+ },
+ "MOVRS": {
+  "score": 0.52,
+  "confidence": 0.74
+ },
+ "PSCHANGE_MC_NO": {
+  "score": 0.37,
+  "confidence": 0.84
+ },
+ "VAES": {
+  "score": 1.86,
+  "confidence": 0.53
+ },
+ "VIRT_SSBD": {
+  "score": 0.67,
+  "confidence": 0.67
+ },
+ "VNMI": {
+  "score": 0.64,
+  "confidence": 0.68
+ },
+ "AMX-TF32": {
+  "score": 0.46,
+  "confidence": 0.78
+ },
+ "AVX10.2": {
+  "score": 0.83,
+  "confidence": 0.6
+ },
+ "LKGS": {
+  "score": 0.78,
+  "confidence": 0.61
+ },
+ "ace": {
+  "score": 0.97,
+  "confidence": 0.7
+ },
+ "amx_complex": {
+  "score": 0.48,
+  "confidence": 0.76
+ },
+ "amx_fp16": {
+  "score": 0.86,
+  "confidence": 0.68
+ },
+ "aperfmperf": {
+  "score": 0.58,
+  "confidence": 0.72
+ },
+ "arch_lbr": {
+  "score": 0.71,
+  "confidence": 0.67
+ },
+ "avx_ifma": {
+  "score": 0.97,
+  "confidence": 0.67
+ },
+ "avx_ne_convert": {
+  "score": 0.9,
+  "confidence": 0.57
+ },
+ "avx_vnni_int8": {
+  "score": 0.83,
+  "confidence": 0.69
+ },
+ "CAT_L3": {
+  "score": 0.69,
+  "confidence": 0.66
+ },
+ "CPPC": {
+  "score": 0.6,
+  "confidence": 0.69
+ },
+ "CQM": {
+  "score": 0.82,
+  "confidence": 0.7
+ },
+ "DTHERM": {
+  "score": 1.49,
+  "confidence": 0.6
+ },
+ "EPB": {
+  "score": 0.67,
+  "confidence": 0.68
+ },
+ "HWP": {
+  "score": 1.76,
+  "confidence": 0.55
+ },
+ "IDA": {
+  "score": 0.82,
+  "confidence": 0.59
+ },
+ "longrun": {
+  "score": 0.78,
+  "confidence": 0.63
+ },
+ "lrti": {
+  "score": 0.22,
+  "confidence": 0.9
+ },
+ "nrip_save": {
+  "score": 0.44,
+  "confidence": 0.8
+ },
+ "pdcm": {
+  "score": 0.64,
+  "confidence": 0.68
+ },
+ "CMOV": {
+  "score": 3.08,
+  "confidence": 0.6
+ },
+ "CX8": {
+  "score": 1.96,
+  "confidence": 0.45
+ },
+ "FXSR": {
+  "score": 2.41,
+  "confidence": 0.58
+ },
+ "PTI": {
+  "score": 1.96,
+  "confidence": 0.44
+ },
+ "amx_bf16": {
+  "score": 0.9,
+  "confidence": 0.7
+ },
+ "amx_int8": {
+  "score": 0.84,
+  "confidence": 0.68
+ },
+ "avx512_fp16": {
+  "score": 1.39,
+  "confidence": 0.64
+ },
+ "avx512_vbmi": {
+  "score": 1.11,
+  "confidence": 0.71
+ },
+ "avx512bw": {
+  "score": 1.89,
+  "confidence": 0.5
+ },
+ "avx512cd": {
+  "score": 1.59,
+  "confidence": 0.6
+ },
+ "avx512dq": {
+  "score": 1.6,
+  "confidence": 0.59
+ },
+ "flexpriority": {
+  "score": 0.68,
+  "confidence": 0.68
+ },
+ "fsgsbase": {
+  "score": 1.25,
+  "confidence": 0.66
+ },
+ "PGE": {
+  "score": 0.9,
+  "confidence": 0.66
+ },
+ "SEV": {
+  "score": 1.36,
+  "confidence": 0.66
+ },
+ "SPEC_CTRL": {
+  "score": 2.07,
+  "confidence": 0.43
+ },
+ "TSC_ADJUST": {
+  "score": 1.23,
+  "confidence": 0.66
+ },
+ "UMIP": {
+  "score": 1.38,
+  "confidence": 0.67
+ },
+ "VPID": {
+  "score": 1.23,
+  "confidence": 0.66
+ },
+ "arch_perfmon": {
+  "score": 1.24,
+  "confidence": 0.66
+ },
+ "bts": {
+  "score": 0.84,
+  "confidence": 0.6
+ },
+ "mba": {
+  "score": 0.44,
+  "confidence": 0.8
+ },
+ "pebs": {
+  "score": 1.03,
+  "confidence": 0.67
+ },
+ "sep": {
+  "score": 1.54,
+  "confidence": 0.52
+ },
+ "RNG": {
+  "score": 1.7,
+  "confidence": 0.46
+ },
+ "vmpl": {
+  "score": 0.23,
+  "confidence": 0.9
+ },
+ "xcrypt": {
+  "score": 0.67,
+  "confidence": 0.66
+ },
+ "xstore": {
+  "score": 0.56,
+  "confidence": 0.74
+ },
+ "FBSDP_NO": {
+  "score": 1.3,
+  "confidence": 0.38
+ },
+ "GDS_NO": {
+  "score": 0.43,
+  "confidence": 0.79
+ },
+ "PBRSB_NO": {
+  "score": 0.85,
+  "confidence": 0.58
+ },
+ "RFDS_NO": {
+  "score": 0.82,
+  "confidence": 0.6
+ },
+ "SBDR_SSDP_NO": {
+  "score": 0.26,
+  "confidence": 0.89
+ },
+ "Centaur MCR": {
+  "score": 0.25,
+  "confidence": 0.89
+ },
+ "Cyrix ARR": {
+  "score": 0.44,
+  "confidence": 0.82
+ },
+ "AMX-MOVRS": {
+  "score": 0.33,
+  "confidence": 0.84
+ },
+ "MSRLIST": {
+  "score": 0.41,
+  "confidence": 0.8
+ },
+ "RSBA": {
+  "score": 0.47,
+  "confidence": 0.76
+ },
+ "ace2_en": {
+  "score": 0.77,
+  "confidence": 0.62
+ },
+ "ace_en": {
+  "score": 0.89,
+  "confidence": 0.56
+ },
+ "extd_apicid": {
+  "score": 0.95,
+  "confidence": 0.68
+ },
+ "hwp_notify": {
+  "score": 0.97,
+  "confidence": 0.68
+ },
+ "misalignsse": {
+  "score": 0.94,
+  "confidence": 0.55
+ },
+ "phe_en": {
+  "score": 0.87,
+  "confidence": 0.57
+ },
+ "pmm_en": {
+  "score": 0.39,
+  "confidence": 0.8
+ },
+ "preemption_timer": {
+  "score": 0.38,
+  "confidence": 0.82
+ },
+ "ring3mwait": {
+  "score": 0.36,
+  "confidence": 0.84
+ },
+ "rng_en": {
+  "score": 1.1,
+  "confidence": 0.43
+ },
+ "xtopology": {
+  "score": 1.27,
+  "confidence": 0.6
+ },
+ "xtpr": {
+  "score": 1.05,
+  "confidence": 0.67
+ },
+ "RAO-INT": {
+  "score": 0.62,
+  "confidence": 0.7
+ },
+ "USER_MSR": {
+  "score": 0.8,
+  "confidence": 0.62
+ },
+ "ace2": {
+  "score": 0.77,
+  "confidence": 0.63
+ },
+ "CDP_L3": {
+  "score": 0.55,
+  "confidence": 0.72
+ },
+ "CMPccXADD": {
+  "score": 0.37,
+  "confidence": 0.82
+ },
+ "CXMMX": {
+  "score": 1.26,
+  "confidence": 0.57
+ },
+ "DEBUG_SWAP": {
+  "score": 0.32,
+  "confidence": 0.84
+ },
+ "DS_CPL": {
+  "score": 0.35,
+  "confidence": 0.83
+ },
+ "FlushByAsid": {
+  "score": 0.75,
+  "confidence": 0.64
+ },
+ "FRED": {
+  "score": 0.72,
+  "confidence": 0.64
+ },
+ "HFI": {
+  "score": 0.57,
+  "confidence": 0.72
+ },
+ "HWP_EPP": {
+  "score": 0.97,
+  "confidence": 0.7
+ },
+ "IPI_VIRT": {
+  "score": 0.5,
+  "confidence": 0.77
+ },
+ "LAM": {
+  "score": 0.39,
+  "confidence": 0.8
+ },
+ "LBRV": {
+  "score": 0.36,
+  "confidence": 0.84
+ },
+ "ept_mode_based_exec": {
+  "score": 0.41,
+  "confidence": 0.78
+ },
+ "overflow_recov": {
+  "score": 0.57,
+  "confidence": 0.72
+ },
+ "pbe": {
+  "score": 0.35,
+  "confidence": 0.84
+ },
+ "perfctr_core": {
+  "score": 0.46,
+  "confidence": 0.76
+ },
+ "pfthreshold": {
+  "score": 0.78,
+  "confidence": 0.6
+ },
+ "pmm": {
+  "score": 0.37,
+  "confidence": 0.82
+ },
+ "prefetchi": {
+  "score": 1.71,
+  "confidence": 0.49
+ },
+ "sgx_lc": {
+  "score": 0.58,
+  "confidence": 0.7
+ },
+ "sme_coherent": {
+  "score": 0.4,
+  "confidence": 0.8
+ },
+ "vm_page_flush": {
+  "score": 0.18,
+  "confidence": 0.92
  }
 }

@@ -1,0 +1,17 @@
+{
+ "Parasolid": {
+  "title": "parasolid",
+  "verdict": "parent",
+  "about": "Parasolid geometric modeling kernel used in CAD software"
+ },
+ "PCD": {
+  "title": "point cloud data",
+  "verdict": "namesake",
+  "about": "generic point cloud data, LiDAR scans; not PCD format"
+ },
+ "3D Tiles": {
+  "title": "3d tiles",
+  "verdict": "own",
+  "about": "Cesium's 3D Tiles streaming format for geospatial 3D data"
+ }
+}

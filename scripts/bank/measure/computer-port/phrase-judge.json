@@ -18,5 +18,40 @@
   "title": "edge connector",
   "verdict": "own",
   "about": "card-edge connector on PCBs, expansion cards, cartridges"
+ },
+ "TRRS connector": {
+  "title": "trrs",
+  "verdict": "own",
+  "about": "audio jack with tip-ring-ring-sleeve (headset connector)"
+ },
+ "12V-2x6": {
+  "title": "12v-2x6",
+  "verdict": "own",
+  "about": "12V-2x6 GPU power connector"
+ },
+ "Datasette port": {
+  "title": "datasette",
+  "verdict": "own",
+  "about": "Commodore cassette drive/tape port"
+ },
+ "TRRS": {
+  "title": "trrs",
+  "verdict": "own",
+  "about": "audio jack with tip-ring-ring-sleeve (headset connector)"
+ },
+ "PoweredUSB": {
+  "title": "powered usb",
+  "verdict": "namesake",
+  "about": "USB with extra power pins (PoweredUSB connector)"
+ },
+ "OCuLink": {
+  "title": "oculink",
+  "verdict": "own",
+  "about": "PCIe external cable connector, OCuLink"
+ },
+ "QSFP": {
+  "title": "qsfp",
+  "verdict": "own",
+  "about": "QSFP network transceiver port, 40/100G"
  }
 }

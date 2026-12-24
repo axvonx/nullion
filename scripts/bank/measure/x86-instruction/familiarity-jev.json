@@ -6722,5 +6722,133 @@
  "WAKEUP": {
   "score": 0.12,
   "confidence": 0.94
+ },
+ "PFSUB": {
+  "score": 0.21,
+  "confidence": 0.92
+ },
+ "PFSUBR": {
+  "score": 0.14,
+  "confidence": 0.95
+ },
+ "PI2FD": {
+  "score": 0.28,
+  "confidence": 0.88
+ },
+ "PI2FW": {
+  "score": 0.23,
+  "confidence": 0.88
+ },
+ "PMULHRWA": {
+  "score": 0.26,
+  "confidence": 0.88
+ },
+ "PSWAPD": {
+  "score": 0.27,
+  "confidence": 0.88
+ },
+ "INVLPGB": {
+  "score": 0.22,
+  "confidence": 0.9
+ },
+ "UD2": {
+  "score": 1.0,
+  "confidence": 0.66
+ },
+ "FCMOV": {
+  "score": 0.99,
+  "confidence": 0.72
+ },
+ "SCASQ": {
+  "score": 0.56,
+  "confidence": 0.72
+ },
+ "FEMMS": {
+  "score": 0.47,
+  "confidence": 0.78
+ },
+ "CLZERO": {
+  "score": 0.29,
+  "confidence": 0.86
+ },
+ "MCOMMIT": {
+  "score": 0.24,
+  "confidence": 0.9
+ },
+ "MONITORX": {
+  "score": 0.22,
+  "confidence": 0.9
+ },
+ "DECSTP": {
+  "score": 0.2,
+  "confidence": 0.92
+ },
+ "AADD": {
+  "score": 0.47,
+  "confidence": 0.8
+ },
+ "LKGS": {
+  "score": 0.18,
+  "confidence": 0.92
+ },
+ "UD0": {
+  "score": 0.46,
+  "confidence": 0.8
+ },
+ "UD1": {
+  "score": 0.46,
+  "confidence": 0.78
+ },
+ "PAVGUSB": {
+  "score": 0.25,
+  "confidence": 0.88
+ },
+ "PF2ID": {
+  "score": 0.33,
+  "confidence": 0.86
+ },
+ "PF2IW": {
+  "score": 0.21,
+  "confidence": 0.92
+ },
+ "PFACC": {
+  "score": 0.29,
+  "confidence": 0.87
+ },
+ "PFADD": {
+  "score": 0.22,
+  "confidence": 0.92
+ },
+ "PFMAX": {
+  "score": 0.24,
+  "confidence": 0.89
+ },
+ "PFMIN": {
+  "score": 0.24,
+  "confidence": 0.88
+ },
+ "PFMUL": {
+  "score": 0.27,
+  "confidence": 0.87
+ },
+ "PFNACC": {
+  "score": 0.11,
+  "confidence": 0.97
+ },
+ "PFPNACC": {
+  "score": 0.13,
+  "confidence": 0.95
+ },
+ "PFRCP": {
+  "score": 0.28,
+  "confidence": 0.88
+ },
+ "PFRCPIT1": {
+  "score": 0.15,
+  "confidence": 0.94
+ },
+ "PFRCPIT2": {
+  "score": 0.17,
+  "confidence": 0.93
  }
 }

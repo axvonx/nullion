@@ -1,10 +1,23 @@
 {
  "measured": "2026-12-01",
  "since": "2024-12-01",
- "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "hn": "local copy of Hacker News, indexed 2026-12-22",
  "tide": {
-  "wiki": 0.587,
-  "hn": 0.84
+  "wiki": 0.582,
+  "hn": 0.831
  },
- "rises": {}
+ "rises": {
+  "Trivy": {
+   "how": "solo",
+   "signals": "hn \"trivy\": 45 in the two years to 2024-12, 202 since (183 of them in the last 12 months), by 40 people before and 149 since in 113 threads"
+  },
+  "CodeRabbit": {
+   "how": "solo",
+   "signals": "hn \"coderabbit\": 51 in the two years to 2024-12, 336 since (218 of them in the last 12 months), by 19 people before and 212 since in 226 threads"
+  },
+  "Pyrefly": {
+   "how": "solo",
+   "signals": "hn \"pyrefly\": 0 in the two years to 2024-12, 234 since (112 of them in the last 12 months), by 0 people before and 131 since in 99 threads"
+  }
+ }
 }

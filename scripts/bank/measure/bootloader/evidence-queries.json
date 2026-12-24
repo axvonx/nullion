@@ -1146,5 +1146,133 @@
    "hpux.efi",
    null
   ]
+ ],
+ "osloader": [
+  [
+   "osloader",
+   "boot"
+  ],
+  [
+   "osloader.exe",
+   null
+  ]
+ ],
+ "Gumboot": [
+  [
+   "gumboot",
+   "bootloader"
+  ],
+  [
+   "gumboot",
+   "boot"
+  ]
+ ],
+ "SIBYL": [
+  [
+   "sibyl",
+   "bootloader"
+  ],
+  [
+   "sibyl",
+   "alpha"
+  ],
+  [
+   "sibyl",
+   "boot"
+  ]
+ ],
+ "towboot": [
+  [
+   "towboot",
+   null
+  ]
+ ],
+ "DELO": [
+  [
+   "delo",
+   "bootloader"
+  ],
+  [
+   "delo",
+   "sparc"
+  ],
+  [
+   "delo",
+   "linux"
+  ]
+ ],
+ "OpenBSD boot": [
+  [
+   "openbsd boot",
+   "bootloader"
+  ],
+  [
+   "openbsd biosboot",
+   null
+  ]
+ ],
+ "MXS Bootlets": [
+  [
+   "mxs bootlets",
+   null
+  ],
+  [
+   "mxs-bootlets",
+   null
+  ],
+  [
+   "bootlets",
+   "freescale"
+  ]
+ ],
+ "YAMON": [
+  [
+   "yamon",
+   null
+  ],
+  [
+   "yet another monitor",
+   "mips"
+  ]
+ ],
+ "Ataboot": [
+  [
+   "ataboot",
+   null
+  ]
+ ],
+ "Ranish Partition Manager": [
+  [
+   "ranish partition manager",
+   null
+  ],
+  [
+   "ranish partition",
+   null
+  ]
+ ],
+ "AFBoot-STM32": [
+  [
+   "afboot-stm32",
+   null
+  ],
+  [
+   "afboot",
+   "stm32"
+  ]
+ ],
+ "sash": [
+  [
+   "sash",
+   "boot"
+  ],
+  [
+   "sash",
+   "bootloader"
+  ],
+  [
+   "stand-alone shell",
+   "boot"
+  ]
  ]
 }

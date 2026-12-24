@@ -15,6 +15,8 @@ id: hardware-description-language · domain: hardware-security-history · status
 - SystemC (auto)
 - MyHDL (auto)
 - PyMTL3 (auto)
+- LOG/iC (auto)
+- PyGears (auto)
 
 ## Race condition
 - Bluespec | Bluespec BH | BSV | Bluespec SV | Bluespec SystemVerilog | Bluespec Haskell (auto)
@@ -118,10 +120,8 @@ id: hardware-description-language · domain: hardware-security-history · status
 - Blarney (auto)
 - Caisson (auto)
 - LARD (auto)
-- LOG/iC (auto)
 - Mitrion-C (auto)
 - PLPL (auto)
-- PyGears (auto)
 - SA-C (auto)
 - Sapper (auto)
 - SecVerilog (auto)

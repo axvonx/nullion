@@ -88,5 +88,95 @@
   "title": "bstr",
   "verdict": "own",
   "about": "Rust byte string crate"
+ },
+ "dioxus": {
+  "title": "dioxus",
+  "verdict": "own",
+  "about": "Rust GUI framework Dioxus"
+ },
+ "error-stack": {
+  "title": "error-stack",
+  "verdict": "own",
+  "about": "Rust error-handling crate error-stack"
+ },
+ "js-sandbox": {
+  "title": "js-sandbox",
+  "verdict": "namesake",
+  "about": "generic JavaScript sandboxing, not the crate"
+ },
+ "sudo-rs": {
+  "title": "sudo-rs",
+  "verdict": "own",
+  "about": "Rust rewrite of sudo"
+ },
+ "embedded-graphics": {
+  "title": "embedded-graphics",
+  "verdict": "own",
+  "about": "Rust embedded graphics library"
+ },
+ "Fyrox": {
+  "title": "fyrox",
+  "verdict": "own",
+  "about": "Fyrox Rust game engine"
+ },
+ "safetensors": {
+  "title": "safetensors",
+  "verdict": "own",
+  "about": "Hugging Face safe tensor file format"
+ },
+ "abi_stable": {
+  "title": "abi-stable",
+  "verdict": "own",
+  "about": "Rust stable ABI crate abi_stable"
+ },
+ "aes-ctr": {
+  "title": "aes-ctr",
+  "verdict": "parent",
+  "about": "AES counter mode encryption"
+ },
+ "blurhash": {
+  "title": "blurhash",
+  "verdict": "parent",
+  "about": "compact image placeholder hash algorithm"
+ },
+ "rkyv": {
+  "title": "rkyv",
+  "verdict": "own",
+  "about": "Rust zero-copy serialization library rkyv"
+ },
+ "tiny-server": {
+  "title": "tiny-server",
+  "verdict": "namesake",
+  "about": "generic small web server, various projects"
+ },
+ "xilem": {
+  "title": "xilem",
+  "verdict": "own",
+  "about": "Rust GUI toolkit Xilem"
+ },
+ "windows-core": {
+  "title": "windows-core",
+  "verdict": "parent",
+  "about": "Windows Rust bindings core crate"
+ },
+ "buttplug": {
+  "title": "buttplug",
+  "verdict": "own",
+  "about": "Buttplug intimate device control library"
+ },
+ "connectrpc": {
+  "title": "connectrpc",
+  "verdict": "parent",
+  "about": "Connect RPC protocol by Buf"
+ },
+ "cve-rs": {
+  "title": "cve-rs",
+  "verdict": "own",
+  "about": "Rust crate exploiting compiler bug for CVE"
+ },
+ "horrorshow": {
+  "title": "horrorshow",
+  "verdict": "own",
+  "about": "Rust HTML templating macro crate horrorshow"
  }
 }

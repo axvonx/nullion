@@ -58,5 +58,10 @@
   "title": "crowdsec",
   "verdict": "own",
   "about": "CrowdSec collaborative intrusion prevention tool"
+ },
+ "relayd": {
+  "title": "relayd",
+  "verdict": "own",
+  "about": "OpenBSD's relayd load balancer/proxy daemon"
  }
 }

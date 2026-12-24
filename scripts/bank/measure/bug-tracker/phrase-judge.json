@@ -23,5 +23,20 @@
   "title": "bugs.debian.org",
   "verdict": "own",
   "about": "Debian's bug tracker links in discussions"
+ },
+ "Gitee": {
+  "title": "gitee",
+  "verdict": "parent",
+  "about": "Gitee, Chinese code hosting platform"
+ },
+ "git-issue": {
+  "title": "git-issue",
+  "verdict": "namesake",
+  "about": "git issue, the git command/GitHub issues generally"
+ },
+ "OneDev": {
+  "title": "onedev",
+  "verdict": "parent",
+  "about": "OneDev, self-hosted Git server with issue tracking"
  }
 }

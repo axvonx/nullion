@@ -13,5 +13,15 @@
   "title": "forgejo actions",
   "verdict": "own",
   "about": "Forgejo's built-in GitHub-Actions-compatible CI feature"
+ },
+ "OneDev": {
+  "title": "onedev",
+  "verdict": "own",
+  "about": "OneDev, the self-hosted Git server with CI/CD"
+ },
+ "Garnix": {
+  "title": "garnix",
+  "verdict": "own",
+  "about": "Garnix, the Nix-based CI and hosting service"
  }
 }

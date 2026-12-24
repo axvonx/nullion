@@ -44,7 +44,6 @@ id: cryptographic-attack · domain: hardware-security-history · status: approve
 - Logjam (auto)
 - Cache timing attack (auto)
 - replay attack | repeat attack | playback attack | capture-replay attack (auto)
-- Grover's algorithm (auto)
 - Shor's algorithm (auto)
 
 ## Memory leak
@@ -59,6 +58,7 @@ id: cryptographic-attack · domain: hardware-security-history · status: approve
 - Traffic analysis (auto)
 - Bernstein's cache-timing attack (auto)
 - Nonce reuse attack (auto)
+- Grover's algorithm (auto)
 
 ## Race condition
 - evil maid attack | evil maid (auto)
@@ -85,24 +85,7 @@ id: cryptographic-attack · domain: hardware-security-history · status: approve
 - Identical-prefix collision attack (auto)
 - Lattice attack (auto)
 - Template attack (auto)
-- Smart's attack | SSSA attack (auto)
-- ALPACA (auto)
-- BIAS (auto)
-- BLUFFS | Bluetooth Forward and Future Secrecy attack (auto)
-- Castryck-Decru attack (auto)
-- Evict+Reload (auto)
-- Friedman test (auto)
-- KNOB attack | Key Negotiation of Bluetooth attack (auto)
-- Minerva (auto)
-- fast correlation attack | FCA (auto)
 - General number field sieve | GNFS (auto)
-- glitch attack (auto)
-- Guess-and-determine attack (auto)
-- Ineffective fault attack | IFA (auto)
-- Information set decoding | ISD (auto)
-- Persistent fault analysis | PFA (auto)
-- Primal attack (auto)
-- Safe-error attack (auto)
 
 ## Heisenbug
 - 3-subset meet-in-the-middle attack (auto)
@@ -212,6 +195,23 @@ id: cryptographic-attack · domain: hardware-security-history · status: approve
 - Partitioning oracle attack (auto)
 - Rodding (auto)
 - Statistical ineffective fault attack | SIFA (auto)
+- Smart's attack | SSSA attack (auto)
+- ALPACA (auto)
+- BIAS (auto)
+- BLUFFS | Bluetooth Forward and Future Secrecy attack (auto)
+- Castryck-Decru attack (auto)
+- Evict+Reload (auto)
+- Friedman test (auto)
+- KNOB attack | Key Negotiation of Bluetooth attack (auto)
+- Minerva (auto)
+- fast correlation attack | FCA (auto)
+- glitch attack (auto)
+- Guess-and-determine attack (auto)
+- Ineffective fault attack | IFA (auto)
+- Information set decoding | ISD (auto)
+- Persistent fault analysis | PFA (auto)
+- Primal attack (auto)
+- Safe-error attack (auto)
 
 ## Bit Flip
 - Bar mitzvah attack

@@ -250,5 +250,421 @@
  "minidb": {
   "score": 0.5,
   "confidence": 0.76
+ },
+ "SQLBoiler": {
+  "score": 1.22,
+  "confidence": 0.82
+ },
+ ".NET Persistence API": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "Batoo JPA": {
+  "score": 0.42,
+  "confidence": 0.8
+ },
+ "relate": {
+  "score": 1.36,
+  "confidence": 0.29
+ },
+ "CLSQL": {
+  "score": 0.35,
+  "confidence": 0.84
+ },
+ "NPoco": {
+  "score": 1.16,
+  "confidence": 0.81
+ },
+ "ROM-rb": {
+  "score": 0.79,
+  "confidence": 0.74
+ },
+ "RepoDb": {
+  "score": 1.09,
+  "confidence": 0.79
+ },
+ "Requery": {
+  "score": 0.79,
+  "confidence": 0.6
+ },
+ "Speedment": {
+  "score": 0.65,
+  "confidence": 0.76
+ },
+ "Sql2o": {
+  "score": 1.17,
+  "confidence": 0.79
+ },
+ "Squeryl": {
+  "score": 0.81,
+  "confidence": 0.8
+ },
+ "Sugar ORM": {
+  "score": 1.05,
+  "confidence": 0.79
+ },
+ "linq2db": {
+  "score": 1.21,
+  "confidence": 0.79
+ },
+ "Analogue": {
+  "score": 0.78,
+  "confidence": 0.62
+ },
+ "Atlas.Orm": {
+  "score": 0.6,
+  "confidence": 0.72
+ },
+ "CocoBase": {
+  "score": 0.51,
+  "confidence": 0.75
+ },
+ "Deepkit ORM": {
+  "score": 0.45,
+  "confidence": 0.79
+ },
+ "Floor": {
+  "score": 0.65,
+  "confidence": 0.66
+ },
+ "GLORP": {
+  "score": 0.58,
+  "confidence": 0.73
+ },
+ "Hanami Model": {
+  "score": 0.75,
+  "confidence": 0.74
+ },
+ "InstantObjects": {
+  "score": 0.57,
+  "confidence": 0.71
+ },
+ "Joist": {
+  "score": 0.45,
+  "confidence": 0.79
+ },
+ "Mito": {
+  "score": 0.75,
+  "confidence": 0.64
+ },
+ "Norm": {
+  "score": 1.4,
+  "confidence": 0.31
+ },
+ "Base One Foundation Component Library": {
+  "score": 0.39,
+  "confidence": 0.8
+ },
+ "Apache Empire-db": {
+  "score": 0.45,
+  "confidence": 0.78
+ },
+ "WebObjects": {
+  "score": 0.89,
+  "confidence": 0.76
+ },
+ "beego": {
+  "score": 1.03,
+  "confidence": 0.74
+ },
+ "Prisma Client Go": {
+  "score": 1.05,
+  "confidence": 0.77
+ },
+ "web2py": {
+  "score": 1.34,
+  "confidence": 0.7
+ },
+ "ActiveAndroid": {
+  "score": 0.98,
+  "confidence": 0.8
+ },
+ "Beam": {
+  "score": 1.87,
+  "confidence": 0.64
+ },
+ "DBFlow": {
+  "score": 1.1,
+  "confidence": 0.81
+ },
+ "GRDB.swift": {
+  "score": 1.07,
+  "confidence": 0.82
+ },
+ "Isar": {
+  "score": 0.98,
+  "confidence": 0.64
+ },
+ "JugglingDB": {
+  "score": 0.64,
+  "confidence": 0.74
+ },
+ "Ktorm": {
+  "score": 0.74,
+  "confidence": 0.8
+ },
+ "MongoMapper": {
+  "score": 1.19,
+  "confidence": 0.8
+ },
+ "PetaPoco": {
+  "score": 0.99,
+  "confidence": 0.82
+ },
+ "Typegoose": {
+  "score": 1.04,
+  "confidence": 0.8
+ },
+ "WatermelonDB": {
+  "score": 1.09,
+  "confidence": 0.78
+ },
+ "Castor": {
+  "score": 0.84,
+  "confidence": 0.72
+ },
+ "Class::DBI": {
+  "score": 1.34,
+  "confidence": 0.74
+ },
+ "Cycle ORM": {
+  "score": 0.78,
+  "confidence": 0.74
+ },
+ "DevExpress XPO": {
+  "score": 1.07,
+  "confidence": 0.84
+ },
+ "Granite": {
+  "score": 0.5,
+  "confidence": 0.78
+ },
+ "Idiorm": {
+  "score": 0.76,
+  "confidence": 0.78
+ },
+ "Korma": {
+  "score": 1.06,
+  "confidence": 0.46
+ },
+ "MagicalRecord": {
+  "score": 0.94,
+  "confidence": 0.8
+ },
+ "ODB": {
+  "score": 0.97,
+  "confidence": 0.66
+ },
+ "Orange ORM": {
+  "score": 0.5,
+  "confidence": 0.77
+ },
+ "Piccolo": {
+  "score": 1.1,
+  "confidence": 0.45
+ },
+ "QxOrm": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ "SqlSugar": {
+  "score": 1.06,
+  "confidence": 0.82
+ },
+ "TMS Aurelius": {
+  "score": 0.58,
+  "confidence": 0.72
+ },
+ "Telerik Data Access": {
+  "score": 1.01,
+  "confidence": 0.81
+ },
+ "mORMot": {
+  "score": 0.61,
+  "confidence": 0.7
+ },
+ "sqlite_orm": {
+  "score": 0.95,
+  "confidence": 0.76
+ },
+ "upper/db": {
+  "score": 0.86,
+  "confidence": 0.8
+ },
+ "DBvolution": {
+  "score": 0.57,
+  "confidence": 0.7
+ },
+ "FreeSql": {
+  "score": 1.0,
+  "confidence": 0.78
+ },
+ "Kodo": {
+  "score": 0.38,
+  "confidence": 0.82
+ },
+ "Orator": {
+  "score": 0.74,
+  "confidence": 0.64
+ },
+ "BeeORM": {
+  "score": 0.35,
+  "confidence": 0.83
+ },
+ "Bob": {
+  "score": 2.3,
+  "confidence": 0.13
+ },
+ "qbs": {
+  "score": 0.52,
+  "confidence": 0.76
+ },
+ "reform": {
+  "score": 1.38,
+  "confidence": 0.3
+ },
+ "rel": {
+  "score": 1.25,
+  "confidence": 0.38
+ },
+ "xUtils3": {
+  "score": 1.09,
+  "confidence": 0.77
+ },
+ "OpenRecord": {
+  "score": 0.51,
+  "confidence": 0.74
+ },
+ "Redbean": {
+  "score": 1.5,
+  "confidence": 0.69
+ },
+ "LiteSQL": {
+  "score": 0.29,
+  "confidence": 0.86
+ },
+ "go-firestorm": {
+  "score": 0.4,
+  "confidence": 0.82
+ },
+ "go-queryset": {
+  "score": 0.45,
+  "confidence": 0.8
+ },
+ "Java Persistence API": {
+  "score": 2.78,
+  "confidence": 0.48
+ },
+ "Django": {
+  "score": 3.65,
+  "confidence": 0.29
+ },
+ "Java Persistence API (JPA)": {
+  "score": 3.02,
+  "confidence": 0.4
+ },
+ "JPA": {
+  "score": 3.12,
+  "confidence": 0.55
+ },
+ "Drizzle ORM": {
+  "score": 1.22,
+  "confidence": 0.76
+ },
+ "Enterprise Objects Framework": {
+  "score": 0.77,
+  "confidence": 0.78
+ },
+ "RedBeanPHP": {
+  "score": 1.16,
+  "confidence": 0.8
+ },
+ "Beanie": {
+  "score": 1.0,
+  "confidence": 0.72
+ },
+ "Apache OJB": {
+  "score": 0.51,
+  "confidence": 0.76
+ },
+ "Drift": {
+  "score": 1.33,
+  "confidence": 0.53
+ },
+ "Exposed": {
+  "score": 1.26,
+  "confidence": 0.71
+ },
+ "SQLModel": {
+  "score": 1.68,
+  "confidence": 0.64
+ },
+ "Sequel": {
+  "score": 1.76,
+  "confidence": 0.71
+ },
+ "Slick": {
+  "score": 1.53,
+  "confidence": 0.68
+ },
+ "SwiftData": {
+  "score": 1.52,
+  "confidence": 0.7
+ },
+ "Apache Torque": {
+  "score": 0.82,
+  "confidence": 0.8
+ },
+ "CakePHP ORM": {
+  "score": 1.89,
+  "confidence": 0.68
+ },
+ "Paris": {
+  "score": 1.32,
+  "confidence": 0.33
+ },
+ "SubSonic": {
+  "score": 1.18,
+  "confidence": 0.78
+ },
+ "Bookshelf": {
+  "score": 1.37,
+  "confidence": 0.61
+ },
+ "DBIx::Class": {
+  "score": 1.47,
+  "confidence": 0.72
+ },
+ "Qcodo": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ "gorp": {
+  "score": 1.1,
+  "confidence": 0.76
+ },
+ "Pop": {
+  "score": 1.63,
+  "confidence": 0.4
+ },
+ "TopLink for Smalltalk": {
+  "score": 0.15,
+  "confidence": 0.94
+ },
+ "Rose::DB::Object": {
+  "score": 0.74,
+  "confidence": 0.78
+ },
+ "Spot2": {
+  "score": 0.54,
+  "confidence": 0.73
+ },
+ "Sutando": {
+  "score": 2.34,
+  "confidence": 0.18
+ },
+ "Toucan": {
+  "score": 0.47,
+  "confidence": 0.78
  }
 }

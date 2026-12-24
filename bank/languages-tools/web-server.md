@@ -43,10 +43,9 @@ id: web-server · domain: languages-tools · status: approved
 - IBM WebSphere Application Server (auto)
 - Oracle WebLogic Server | WLS (auto)
 - Windows httpd | Windows httpd 1.4 (auto)
-- Adobe JRun (auto)
-- Barracuda Web Server (auto)
 - Lotus Domino (auto)
-- uhttpd (auto)
+- FrankenPHP (auto)
+- MochiWeb (auto)
 
 ## Race condition
 - CivetWeb (auto)
@@ -77,18 +76,9 @@ id: web-server · domain: languages-tools · status: approved
 - Grizzly (auto)
 - Open Liberty (auto)
 - Payara Server (auto)
-- Bandit (auto)
-- Bjoern (auto)
-- ESPAsyncWebServer (auto)
 - Ferron (auto)
-- FrankenPHP (auto)
-- Inets httpd (auto)
-- Lotus Domino Go Webserver (auto)
-- MochiWeb (auto)
-- RomPager | Allegro RomPager (auto)
 - Static Web Server (auto)
 - Algernon (auto)
-- lwIP httpd (auto)
 
 ## Heisenbug
 - micro_httpd (auto)
@@ -175,6 +165,16 @@ id: web-server · domain: languages-tools · status: approved
 - RWS (auto)
 - WASD (auto)
 - TclHttpd (auto)
+- Adobe JRun (auto)
+- Barracuda Web Server (auto)
+- uhttpd (auto)
+- Bandit (auto)
+- Bjoern (auto)
+- ESPAsyncWebServer (auto)
+- Inets httpd (auto)
+- Lotus Domino Go Webserver (auto)
+- RomPager | Allegro RomPager (auto)
+- lwIP httpd (auto)
 
 ## Bit Flip
 - khttpd

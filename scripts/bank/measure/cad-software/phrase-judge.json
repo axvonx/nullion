@@ -33,5 +33,30 @@
   "title": "parasolid",
   "verdict": "own",
   "about": "Parasolid CAD geometric modeling kernel"
+ },
+ "CadQuery": {
+  "title": "cadquery",
+  "verdict": "own",
+  "about": "CadQuery, the Python parametric CAD library"
+ },
+ "build123d": {
+  "title": "build123d",
+  "verdict": "own",
+  "about": "build123d, the Python CAD library"
+ },
+ "Flux.ai": {
+  "title": "flux.ai",
+  "verdict": "own",
+  "about": "Flux.ai, the browser-based PCB design tool"
+ },
+ "Dune 3D": {
+  "title": "dune3d",
+  "verdict": "own",
+  "about": "Dune 3D, the open-source 3D CAD program"
+ },
+ "atopile": {
+  "title": "atopile",
+  "verdict": "own",
+  "about": "atopile, the code-based PCB design language"
  }
 }

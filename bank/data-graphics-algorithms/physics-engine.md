@@ -16,8 +16,8 @@ id: physics-engine · domain: data-graphics-algorithms · status: approved
 - Godot Physics (auto)
 - Unity Physics | DOTS Physics (auto)
 - MuJoCo | MuJoCo Physics | Multi-Joint dynamics with Contact | MuJoCo MJX (auto)
-- Arcade Physics | Phaser Arcade Physics (auto)
 - JBox2D (auto)
+- Motor2 (auto)
 
 ## Memory leak
 - Cannon.js | cannon-es (auto)
@@ -26,8 +26,7 @@ id: physics-engine · domain: data-graphics-algorithms · status: approved
 - LiquidFun (auto)
 - Ammo.js (auto)
 - PhysicsJS (auto)
-- APE | ActionScript Physics Engine (auto)
-- bevy_xpbd (auto)
+- Moby (auto)
 
 ## Race condition
 - Euphoria | NaturalMotion Euphoria (auto)
@@ -48,21 +47,6 @@ id: physics-engine · domain: data-graphics-algorithms · status: approved
 - Aether.Physics2D (auto)
 - Avian (auto)
 - VPhysics (auto)
-- NVIDIA Warp (auto)
-- ARCSim (auto)
-- Bounce (auto)
-- Box2DFlash (auto)
-- Fisix (auto)
-- Goblin Physics (auto)
-- Moby (auto)
-- Motor2 (auto)
-- NVIDIA APEX (auto)
-- NVIDIA Blast (auto)
-- NVIDIA Flow (auto)
-- Vega FEM (auto)
-- Velcro Physics (auto)
-- qu3e (auto)
-- verlet-js (auto)
 
 ## Heisenbug
 - Meqon | Meqon Game Dynamics (auto)
@@ -122,6 +106,22 @@ id: physics-engine · domain: data-graphics-algorithms · status: approved
 - True Axis (auto)
 - WOW-Engine (auto)
 - gradSim (auto)
+- Arcade Physics | Phaser Arcade Physics (auto)
+- APE | ActionScript Physics Engine (auto)
+- bevy_xpbd (auto)
+- NVIDIA Warp (auto)
+- ARCSim (auto)
+- Bounce (auto)
+- Box2DFlash (auto)
+- Fisix (auto)
+- Goblin Physics (auto)
+- NVIDIA APEX (auto)
+- NVIDIA Blast (auto)
+- NVIDIA Flow (auto)
+- Vega FEM (auto)
+- Velcro Physics (auto)
+- qu3e (auto)
+- verlet-js (auto)
 
 ## Bit Flip
 - Digital Molecular Matter

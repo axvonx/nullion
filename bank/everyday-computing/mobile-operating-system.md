@@ -65,11 +65,6 @@ id: mobile-operating-system · domain: everyday-computing · status: approved
 - OpenEZX (auto)
 - QtMoko (auto)
 - Nokia X software platform | Nokia X family (auto)
-- China Operating System (auto)
-- Indus OS (auto)
-- Mobile NixOS (auto)
-- Sirin OS (auto)
-- Volla OS (auto)
 
 ## Heisenbug
 - Mer | Mer (software distribution) (auto)
@@ -122,6 +117,11 @@ id: mobile-operating-system · domain: everyday-computing · status: approved
 - H5OS (auto)
 - MOAP (auto)
 - MoCor (auto)
+- China Operating System (auto)
+- Indus OS (auto)
+- Mobile NixOS (auto)
+- Sirin OS (auto)
+- Volla OS (auto)
 
 ## Bit Flip
 - Magic Cap

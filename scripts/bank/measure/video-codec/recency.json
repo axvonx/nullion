@@ -1,10 +1,15 @@
 {
  "measured": "2026-12-01",
  "since": "2024-12-01",
- "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "hn": "local copy of Hacker News, indexed 2026-12-22",
  "tide": {
-  "wiki": 0.587,
-  "hn": 0.84
+  "wiki": 0.582,
+  "hn": 0.831
  },
- "rises": {}
+ "rises": {
+  "AV2": {
+   "how": "both",
+   "signals": "hn \"av2 + av1\": 3 in the two years to 2024-12, 113 since (78 of them in the last 12 months), by 3 people before and 81 since in 38 threads; wiki AV2: no recorded readers in 2024-11 under this or a former title, 8,607 a month now"
+  }
+ }
 }

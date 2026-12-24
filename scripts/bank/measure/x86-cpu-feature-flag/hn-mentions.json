@@ -262,6 +262,10 @@
    "rdtscp",
    10
   ],
+  "RNG": [
+   "rdrand",
+   67
+  ],
   "SEV": [
    "amd sev",
    59
@@ -446,12 +450,20 @@
    "constant_tsc",
    1
   ],
+  "cpb": [
+   "core performance boost",
+   1
+  ],
   "cx16": [
    "cmpxchg16b",
    12
   ],
   "decodeassists": [
    "decodeassists",
+   1
+  ],
+  "extd_apicid": [
+   "extd_apicid",
    1
   ],
   "fma4": [
@@ -473,6 +485,10 @@
   "longrun": [
    "longrun",
    15
+  ],
+  "misalignsse": [
+   "misalignsse",
+   1
   ],
   "nonstop_tsc": [
    "nonstop_tsc",
@@ -513,6 +529,10 @@
   "sse4a": [
    "sse4a",
    3
+  ],
+  "tsc_reliable": [
+   "tsc_reliable",
+   1
   ],
   "unrestricted_guest": [
    "unrestricted guest",

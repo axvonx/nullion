@@ -17,9 +17,12 @@ id: linux-kernel-thread · domain: os-systems · status: approved
 - kjournald (auto)
 - pdflush | pdflush daemon (auto)
 - watchdog | watchdog/0 (auto)
+- kflushd (auto)
+- usb-storage (auto)
 
 ## Memory leak
-- kflushd (auto)
+- napi (auto)
+- vhost (auto)
 
 ## Race condition
 - bdi-default (auto)
@@ -27,25 +30,6 @@ id: linux-kernel-thread · domain: os-systems · status: approved
 - rcuc (auto)
 - rpciod (auto)
 - scsi_eh (auto)
-- ata_sff (auto)
-- bcache_allocator (auto)
-- bcache_gc (auto)
-- dmcrypt_write (auto)
-- edac-poller (auto)
-- f2fs_discard (auto)
-- f2fs_gc (auto)
-- kacpi_hotplug (auto)
-- kacpi_notify (auto)
-- kmpath_handlerd (auto)
-- kondemand (auto)
-- ksnapd (auto)
-- mmcqd (auto)
-- napi (auto)
-- nfsiod (auto)
-- nvme-wq (auto)
-- sync_supers (auto)
-- usb-storage (auto)
-- vhost (auto)
 
 ## Heisenbug
 - kdamond (auto)
@@ -135,6 +119,22 @@ id: linux-kernel-thread · domain: os-systems · status: approved
 - xen-balloon (auto)
 - xenbus (auto)
 - xenwatch (auto)
+- ata_sff (auto)
+- bcache_allocator (auto)
+- bcache_gc (auto)
+- dmcrypt_write (auto)
+- edac-poller (auto)
+- f2fs_discard (auto)
+- f2fs_gc (auto)
+- kacpi_hotplug (auto)
+- kacpi_notify (auto)
+- kmpath_handlerd (auto)
+- kondemand (auto)
+- ksnapd (auto)
+- mmcqd (auto)
+- nfsiod (auto)
+- nvme-wq (auto)
+- sync_supers (auto)
 
 ## Bit Flip
 - idle_inject | idle injection thread

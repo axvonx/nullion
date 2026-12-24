@@ -68,5 +68,10 @@
   "title": "silent data corruption",
   "verdict": "own",
   "about": "hardware faults silently corrupting data, e.g. CPU defects"
+ },
+ "Misaligned access": {
+  "title": "unaligned access",
+  "verdict": "own",
+  "about": "CPU/memory access at addresses not aligned to data size"
  }
 }

@@ -1068,5 +1068,145 @@
    "address ordered first fit",
    null
   ]
+ ],
+ "Heap Layers": [
+  [
+   "heap layers",
+   "allocator"
+  ],
+  [
+   "heaplayers",
+   "allocator"
+  ]
+ ],
+ "GSlice": [
+  [
+   "gslice",
+   null
+  ],
+  [
+   "glib slice allocator",
+   null
+  ]
+ ],
+ "bsdmalloc": [
+  [
+   "bsdmalloc",
+   null
+  ],
+  [
+   "bsd malloc",
+   "allocator"
+  ]
+ ],
+ "ThreadX byte pool": [
+  [
+   "threadx byte pool",
+   null
+  ],
+  [
+   "tx_byte_pool",
+   null
+  ]
+ ],
+ "MallocBinned2": [
+  [
+   "mallocbinned2",
+   null
+  ],
+  [
+   "malloc binned2",
+   "unreal"
+  ]
+ ],
+ "Cling": [
+  [
+   "cling",
+   "allocator"
+  ],
+  [
+   "cling",
+   "malloc"
+  ]
+ ],
+ "rlsf": [
+  [
+   "rlsf",
+   "allocator"
+  ],
+  [
+   "rlsf",
+   "tlsf"
+  ]
+ ],
+ "MallocBinned3": [
+  [
+   "mallocbinned3",
+   null
+  ],
+  [
+   "malloc binned3",
+   "unreal"
+  ]
+ ],
+ "lwIP mem pools": [
+  [
+   "lwip mem pools",
+   null
+  ],
+  [
+   "memp",
+   "lwip"
+  ],
+  [
+   "lwip memory pools",
+   null
+  ]
+ ],
+ "PostgreSQL generation context": [
+  [
+   "generation context",
+   "postgresql"
+  ],
+  [
+   "generation.c",
+   "postgresql"
+  ]
+ ],
+ "lol_alloc": [
+  [
+   "lol_alloc",
+   null
+  ],
+  [
+   "lol alloc",
+   "wasm"
+  ]
+ ],
+ "Lockless allocator": [
+  [
+   "lockless allocator",
+   null
+  ],
+  [
+   "llalloc",
+   "lockless"
+  ]
+ ],
+ "FreeRTOS heap_3": [
+  [
+   "heap3",
+   "freertos"
+  ]
+ ],
+ "MarkUs": [
+  [
+   "markus",
+   "allocator"
+  ],
+  [
+   "markus",
+   "use-after-free"
+  ]
  ]
 }

@@ -1,10 +1,10 @@
 {
  "measured": "2026-12-01",
  "since": "2024-12-01",
- "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "hn": "local copy of Hacker News, indexed 2026-12-22",
  "tide": {
-  "wiki": 0.587,
-  "hn": 0.84
+  "wiki": 0.582,
+  "hn": 0.831
  },
  "rises": {
   "macOS Tahoe": {
@@ -71,9 +71,25 @@
    "how": "both",
    "signals": "hn \"vibeos\": 0 in the two years to 2024-12, 33 since (33 of them in the last 12 months), by 0 people before and 26 since in 24 threads; wiki VibeOS: no recorded readers in 2024-11 under this or a former title, 401 a month now"
   },
+  "PebbleOS": {
+   "how": "solo",
+   "signals": "hn \"pebbleos\": 0 in the two years to 2024-12, 65 since (9 of them in the last 12 months), by 0 people before and 54 since in 22 threads"
+  },
   "Visopsys": {
    "how": "both",
    "signals": "hn \"visopsys\": 1 in the two years to 2024-12, 22 since (5 of them in the last 12 months), by 1 people before and 15 since in 7 threads; wiki Visopsys: 142 readers a month in 2024-11, 320 now"
+  },
+  "Omarchy": {
+   "how": "solo",
+   "signals": "hn \"omarchy\": 0 in the two years to 2024-12, 1,653 since (1,190 of them in the last 12 months), by 0 people before and 1,025 since in 592 threads"
+  },
+  "MicroVMS": {
+   "how": "solo",
+   "signals": "hn \"microvms\": 94 in the two years to 2024-12, 440 since (358 of them in the last 12 months), by 64 people before and 311 since in 281 threads"
+  },
+  "OPUS5": {
+   "how": "solo",
+   "signals": "hn \"opus5\": 0 in the two years to 2024-12, 93 since (93 of them in the last 12 months), by 0 people before and 70 since in 79 threads"
   }
  }
 }

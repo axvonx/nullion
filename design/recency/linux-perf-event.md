@@ -1,6 +1,6 @@
 # Recency: linux-perf-event (Name a Linux perf event)
 
-61 answers (the owner's picks left out), compared with themselves two years ago. Nothing here edits the bank: `score.py --recency --apply` does, for the lines in section 1.
+171 answers (the owner's picks left out), compared with themselves two years ago. Nothing here edits the bank: `score.py --recency --apply` does, for the lines in section 1.
 
 ## 1. Lifted one tier by a confirmed rise (0; 0 would move in the bank)
 
@@ -17,7 +17,7 @@
 ## 5. An article with tier-moving traffic and no Hacker News mention ever (0): the right article?
 
 
-## 6. Answers no query can find (0)
+## 6. Answers no query can find (7)
 
-(none)
+timer:timer_start, signal:signal_generate, BUS_ACCESS, MEM_ACCESS, ex_div_busy, ex_div_count, ex_ret_near_ret
 

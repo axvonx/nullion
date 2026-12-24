@@ -1,4 +1,9 @@
 {
+ "3d-model-file-format": {
+  "PCD": [
+   "point cloud data"
+  ]
+ },
  "approximate-nearest-neighbor-index": {
   "FANNG": [
    "fanng"
@@ -10,6 +15,9 @@
   ]
  },
  "arm-core": {
+  "Lightning": [
+   "apple lightning"
+  ],
   "StrongARM": [
    "strongarm"
   ]
@@ -17,19 +25,44 @@
  "bug-tracker": {
   "Bugs Everywhere": [
    "bugs everywhere"
+  ],
+  "git-issue": [
+   "git-issue"
   ]
  },
  "bus-standard": {
   "CEC": [
    "hdmi-cec"
+  ],
+  "External PCI Express": [
+   "external pcie"
+  ],
+  "PoweredUSB": [
+   "powered usb"
   ]
  },
  "character-encoding": {
   "Latin-Greek": [
    "latin-greek"
+  ],
+  "Teletext": [
+   "teletext"
+  ]
+ },
+ "chatbot": {
+  "Do-Much-More": [
+   "do-much-more"
+  ]
+ },
+ "classic-ai-program": {
+  "True Knowledge": [
+   "true knowledge"
   ]
  },
  "clustering-algorithm": {
+  "Scatter/Gather": [
+   "scatter/gather"
+  ],
   "X-means": [
    "x-means"
   ]
@@ -53,6 +86,14 @@
   ],
   "EXP": [
    "exponential time"
+  ],
+  "P parallel NP": [
+   "p^np||"
+  ]
+ },
+ "computer-port": {
+  "PoweredUSB": [
+   "powered usb"
   ]
  },
  "computing-benchmark": {
@@ -60,7 +101,15 @@
    "phoronix"
   ]
  },
+ "database": {
+  "Riak KV": [
+   "riak"
+  ]
+ },
  "defunct-computer-company": {
+  "Actix Systems": [
+   "actix"
+  ],
   "Apollo Computer": [
    "apollo computer"
   ],
@@ -76,6 +125,9 @@
   "Grid Systems": [
    "grid systems"
   ],
+  "Metaflow Technologies": [
+   "metaflow"
+  ],
   "Vector Graphic": [
    "vector graphic"
   ]
@@ -83,6 +135,33 @@
  "dependency-injection-framework": {
   "that-depends": [
    "that-depends"
+  ]
+ },
+ "display-technology": {
+  "Persistence of vision display": [
+   "persistence of vision"
+  ],
+  "QD-LED": [
+   "qled"
+  ],
+  "Stereoscopic": [
+   "stereoscopic 3d"
+  ]
+ },
+ "domain-specific-language": {
+  "C/AL": [
+   "c/side"
+  ],
+  "QL": [
+   "codeql"
+  ],
+  "WebML": [
+   "webml"
+  ]
+ },
+ "filesystem": {
+  "UCSD p-System filesystem": [
+   "ucsd p-system"
   ]
  },
  "game-ai-technique": {
@@ -101,6 +180,16 @@
    "git-version"
   ]
  },
+ "gradient-based-optimizer": {
+  "SWATS": [
+   "swats"
+  ]
+ },
+ "graphics-api": {
+  "Close to Metal": [
+   "close to metal"
+  ]
+ },
  "graphics-card": {
   "Mali": [
    "arm mali"
@@ -111,9 +200,20 @@
    "visualage"
   ]
  },
+ "ieee-802-standard": {
+  "IEEE 802.11bf": [
+   "wifi sensing"
+  ]
+ },
  "image-file-format": {
   "JBIG": [
    "jbig2"
+  ],
+  "PSP": [
+   "paint shop pro"
+  ],
+  "TheDraw Save File": [
+   "thedraw"
   ]
  },
  "instant-messenger": {
@@ -122,6 +222,9 @@
   ]
  },
  "instruction-set-architecture": {
+  "CDC 6000": [
+   "cdc 6600"
+  ],
   "CDC 6000 series": [
    "cdc 6600"
   ]
@@ -129,6 +232,17 @@
  "intel-microarchitecture": {
   "Willamette": [
    "willamette"
+  ]
+ },
+ "language-feature": {
+  "Arithmetic IF": [
+   "arithmetic if"
+  ],
+  "Concatenative programming": [
+   "concatenative language"
+  ],
+  "Error union": [
+   "error unions"
   ]
  },
  "linux-device-node": {
@@ -165,11 +279,19 @@
   ]
  },
  "named-graph": {
+  "Intrinsically Linked Graphs": [
+   "intrinsically linked"
+  ],
   "Ptolemaic graph": [
    "ptolemaic"
   ],
   "two-graph": [
    "two-graphs"
+  ]
+ },
+ "network-protocol": {
+  "WISPr": [
+   "wispr"
   ]
  },
  "non-cryptographic-hash-function": {
@@ -181,11 +303,26 @@
   "A/UX": [
    "a/ux"
   ],
+  "Debian GNU/Hurd": [
+   "debian"
+  ],
   "LinuX-gamers": [
    "linux-gamers"
   ],
+  "MicroVMS": [
+   "microvms"
+  ],
+  "OPUS5": [
+   "opus5"
+  ],
   "OS-9": [
    "os-9"
+  ],
+  "VM/IS": [
+   "vm/is"
+  ],
+  "VMS/As": [
+   "vms/as"
   ],
   "VS/9": [
    "vs/9"
@@ -203,6 +340,11 @@
   ],
   "Microsoft Pay": [
    "microsoft pay"
+  ]
+ },
+ "process-vm": {
+  "UCSD Pascal P-machine": [
+   "ucsd pascal"
   ]
  },
  "programming-language": {
@@ -235,6 +377,9 @@
   ],
   "SPARQL 1.1 Query Language": [
    "sparql"
+  ],
+  "Small-C": [
+   "small-c"
   ],
   "SmallBASIC": [
    "small basic"
@@ -269,6 +414,9 @@
   "event-listener": [
    "event-listener"
   ],
+  "js-sandbox": [
+   "js-sandbox"
+  ],
   "same-file": [
    "same-file"
   ],
@@ -277,6 +425,9 @@
   ],
   "supports-unicode": [
    "supports-unicode"
+  ],
+  "tiny-server": [
+   "tiny-server"
   ],
   "version-ranges": [
    "version-ranges"
@@ -288,12 +439,39 @@
    "write-json"
   ]
  },
+ "scheduling-algorithm": {
+  "Help-first scheduling": [
+   "help-first"
+  ]
+ },
+ "serialization-format": {
+  "HAR": [
+   "http archive"
+  ],
+  "MFER": [
+   "mfer"
+  ]
+ },
+ "software-failure": {
+  "1983 Soviet nuclear false alarm incident": [
+   "stanislav petrov"
+  ]
+ },
  "software-license": {
   "Affero General Public License v1.0 only": [
    "affero general public license"
   ],
   "Artistic License 1.0": [
    "artistic license"
+  ],
+  "Don't Be a Dick Public License": [
+   "don't be a dick"
+  ],
+  "GNU Affero General Public License v1.0": [
+   "affero general public license"
+  ],
+  "GNU Affero General Public License v3.0": [
+   "agpl"
   ]
  },
  "software-metric": {
@@ -304,7 +482,41 @@
    "essential complexity"
   ]
  },
+ "spreadsheet-function": {
+  "AI": [
+   "ai function"
+  ]
+ },
+ "state-management-library": {
+  "Microstates": [
+   "microstates"
+  ]
+ },
+ "static-analysis-tool": {
+  "Checkmarx CxSAST": [
+   "checkmarx"
+  ],
+  "Mariana Trench": [
+   "mariana trench"
+  ],
+  "diKTat": [
+   "diktat"
+  ]
+ },
+ "static-site-generator": {
+  "simple-static": [
+   "simple-static"
+  ]
+ },
+ "stream-processing-system": {
+  "Scramjet Cloud Platform": [
+   "scramjet"
+  ]
+ },
  "string-matching-algorithm": {
+  "Not So Naive algorithm": [
+   "not so naive"
+  ],
   "SA-IS": [
    "sa-is"
   ],
@@ -312,9 +524,29 @@
    "shift-or"
   ]
  },
+ "system-on-chip": {
+  "X2E-90-100": [
+   "snapdragon x2 elite"
+  ]
+ },
+ "tech-conference": {
+  "Beyond HOPE": [
+   "beyond hope"
+  ]
+ },
  "template-engine": {
   "HTML::Template": [
    "html::template"
+  ]
+ },
+ "test-framework": {
+  "gocheck": [
+   "go-check"
+  ]
+ },
+ "testing-technique": {
+  "Each choice testing": [
+   "each-choice"
   ]
  },
  "text-editor": {
@@ -352,6 +584,12 @@
   "Iosevka Term": [
    "iosevka"
   ],
+  "New Caledonia": [
+   "new caledonia"
+  ],
+  "Party LET": [
+   "party let"
+  ],
   "Recursive": [
    "recursive code"
   ]
@@ -359,6 +597,17 @@
  "version-control-system": {
   "RCS": [
    "revision control system"
+  ]
+ },
+ "web-browser": {
+  "Core Browser": [
+   "core browser"
+  ],
+  "ONE Browser": [
+   "one browser"
+  ],
+  "Via Browser": [
+   "via browser"
   ]
  },
  "web-framework": {
@@ -369,9 +618,19 @@
    "today-web"
   ]
  },
+ "web-server": {
+  "IBM WebSphere Application Server": [
+   "websphere"
+  ]
+ },
  "windows-version": {
   "Windows/386": [
    "windows/386"
+  ]
+ },
+ "x86-cpu-feature-flag": {
+  "RNG": [
+   "rdrand"
   ]
  },
  "xr-headset": {

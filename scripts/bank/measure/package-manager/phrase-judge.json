@@ -3,5 +3,20 @@
   "title": "pkg_add",
   "verdict": "own",
   "about": "OpenBSD's package installation command"
+ },
+ "APT-RPM": {
+  "title": "apt-rpm",
+  "verdict": "own",
+  "about": "APT's RPM port, used in ALT Linux"
+ },
+ "F-Droid": {
+  "title": "f-droid",
+  "verdict": "parent",
+  "about": "open-source Android app store and repository"
+ },
+ "MoonBit": {
+  "title": "moonbit",
+  "verdict": "parent",
+  "about": "MoonBit programming language and its toolchain"
  }
 }

@@ -60,7 +60,6 @@ id: database · domain: data-graphics-algorithms · status: approved
 - Amazon RDS | Relational Database Service | RDS | AWS RDS (auto)
 - PlanetScale | PlanetScale [ 24 ] (auto)
 - Firebase | Google Firebase (auto)
-- Couchbase Lite (auto)
 
 ## Memory leak
 - Couchbase | Couchbase Server | Membase (auto)
@@ -207,14 +206,11 @@ id: database · domain: data-graphics-algorithms · status: approved
 - Memcached | Memcache (auto)
 - PocketBase (auto)
 - TokuDB | Percona TokuDB (auto)
-- Bank Street Filer (auto)
-- Cardbox (auto)
-- Dameng (auto)
-- PFS:File (auto)
-- Postgres Pro (auto)
-- Zilliz Cloud (auto)
 - RRDtool (auto)
 - Isar (auto)
+- Couchbase Lite (auto)
+- WatermelonDB (auto)
+- PGlite (auto)
 
 ## Race condition
 - StarRocks (auto)
@@ -469,19 +465,7 @@ id: database · domain: data-graphics-algorithms · status: approved
 - Zvec (auto)
 - IBM Planning Analytics | TM1 | IBM TM1 | Cognos TM1 (auto)
 - Kexi (auto)
-- DB Master (auto)
-- DMS-1100 (auto)
-- HighGo | HighGo DB (auto)
-- RapidFile (auto)
-- ShenTong (auto)
-- VAX DBMS (auto)
 - Marqo | Marqo [ 43 ] (auto)
-- EDB Postgres Distributed (PGD) | PGD (auto)
-- WatermelonDB (auto)
-- Alpha Four (auto)
-- Masterfile (auto)
-- PC-File (auto)
-- PGlite (auto)
 
 ## Heisenbug
 - Hologres (auto)
@@ -981,6 +965,22 @@ id: database · domain: data-graphics-algorithms · status: approved
 - D3 (auto)
 - Symfoware (auto)
 - YashanDB (auto)
+- Bank Street Filer (auto)
+- Cardbox (auto)
+- Dameng (auto)
+- PFS:File (auto)
+- Postgres Pro (auto)
+- Zilliz Cloud (auto)
+- DB Master (auto)
+- DMS-1100 (auto)
+- HighGo | HighGo DB (auto)
+- RapidFile (auto)
+- ShenTong (auto)
+- VAX DBMS (auto)
+- EDB Postgres Distributed (PGD) | PGD (auto)
+- Alpha Four (auto)
+- Masterfile (auto)
+- PC-File (auto)
 
 ## Bit Flip
 - Integrated Data Store

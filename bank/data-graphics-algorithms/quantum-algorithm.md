@@ -23,9 +23,6 @@ id: quantum-algorithm · domain: data-graphics-algorithms · status: approved
 - Adiabatic quantum optimization | AQO (auto)
 - Quantum Adiabatic Algorithm | QA Q. Adiabatic (auto)
 - Approximate quantum Fourier transform | Approximate QFT (auto)
-- Quantum alternating operator ansatz (auto)
-- Quantum simulated annealing (auto)
-- Variational quantum classifier (auto)
 
 ## Race condition
 - Adiabatic quantum computation | AQC (auto)
@@ -52,18 +49,6 @@ id: quantum-algorithm · domain: data-graphics-algorithms · status: approved
 - Kerenidis–Prakash recommendation algorithm | Quantum recommendation systems algorithm (auto)
 - Quantum natural gradient | QNG (auto)
 - Taylor series Hamiltonian simulation (auto)
-- Bayesian phase estimation (auto)
-- Brassard-Høyer-Tapp collision algorithm (auto)
-- Farhi–Goldstone–Gutmann NAND tree algorithm | NAND tree algorithm (auto)
-- Faster amplitude estimation (auto)
-- Grover's fixed-point search (auto)
-- Hallgren's algorithm (auto)
-- Interaction picture simulation (auto)
-- Quantum kernel estimation (auto)
-- Quantum subspace expansion | QSE (auto)
-- Quantum-enhanced Markov chain Monte Carlo | QeMCMC (auto)
-- Recursive QAOA | RQAOA (auto)
-- q-means (auto)
 
 ## Heisenbug
 - Ambainis element distinctness algorithm (auto)
@@ -155,6 +140,21 @@ id: quantum-algorithm · domain: data-graphics-algorithms · status: approved
 - Variational fast forwarding | VFF (auto)
 - Warm-start QAOA | WS-QAOA (auto)
 - Yamakawa-Zhandry algorithm (auto)
+- Quantum alternating operator ansatz (auto)
+- Quantum simulated annealing (auto)
+- Variational quantum classifier (auto)
+- Bayesian phase estimation (auto)
+- Brassard-Høyer-Tapp collision algorithm (auto)
+- Farhi–Goldstone–Gutmann NAND tree algorithm | NAND tree algorithm (auto)
+- Faster amplitude estimation (auto)
+- Grover's fixed-point search (auto)
+- Hallgren's algorithm (auto)
+- Interaction picture simulation (auto)
+- Quantum kernel estimation (auto)
+- Quantum subspace expansion | QSE (auto)
+- Quantum-enhanced Markov chain Monte Carlo | QeMCMC (auto)
+- Recursive QAOA | RQAOA (auto)
+- q-means (auto)
 
 ## Bit Flip
 - Aharonov–Jones–Landau algorithm | AJL algorithm

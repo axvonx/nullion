@@ -8,5 +8,30 @@
   "title": "hyrums law",
   "verdict": "own",
   "about": "Hyrum's law: observable behavior gets depended upon by users"
+ },
+ "Kernighan's Law": {
+  "title": "kernighans law",
+  "verdict": "own",
+  "about": "Kernighan's debugging-is-twice-as-hard-as-writing law"
+ },
+ "Local-first software": {
+  "title": "local-first",
+  "verdict": "own",
+  "about": "local-first software movement: data on device, sync"
+ },
+ "Locality of behaviour": {
+  "title": "locality of behavior",
+  "verdict": "own",
+  "about": "Locality of Behaviour design principle (htmx essay)"
+ },
+ "Make illegal states unrepresentable": {
+  "title": "make invalid states unrepresentable",
+  "verdict": "own",
+  "about": "type-design principle: make invalid states unrepresentable"
+ },
+ "Parse, don't validate": {
+  "title": "parse, don't validate",
+  "verdict": "own",
+  "about": "Alexis King's type-driven design essay/principle"
  }
 }

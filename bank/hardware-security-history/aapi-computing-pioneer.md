@@ -34,13 +34,12 @@ id: aapi-computing-pioneer · domain: hardware-security-history · status: appro
 - Chenming Hu (auto)
 - Ajay Bhatt (auto)
 - Fei-Fei Li | Li Fei-Fei (auto)
+- Jeannette Wing (auto)
+- Jawed Karim (auto)
 
 ## Memory leak
 - Charles B. Wang (auto)
 - Harry Shum | Heung-Yeung Shum (auto)
-- Dawn Song (auto)
-- Jeannette Wing (auto)
-- Raja Koduri (auto)
 
 ## Race condition
 - Frances Yao (auto)
@@ -69,13 +68,6 @@ id: aapi-computing-pioneer · domain: hardware-security-history · status: appro
 - Kanwal Rekhi (auto)
 - Shang-Hua Teng (auto)
 - Suhas Patil (auto)
-- Jawed Karim (auto)
-- Baiju Bhatt (auto)
-- Justin Kan (auto)
-- Percy Liang (auto)
-- Shree Nayar (auto)
-- Subhash Khot (auto)
-- Tsu-Jae King Liu (auto)
 
 ## Heisenbug
 - Ravindra K. Ahuja | Ravindra Ahuja (auto)
@@ -180,6 +172,14 @@ id: aapi-computing-pioneer · domain: hardware-security-history · status: appro
 - Min Kao (auto)
 - Simon Sze | SM Sze (auto)
 - Kevin Lin (auto)
+- Dawn Song (auto)
+- Raja Koduri (auto)
+- Baiju Bhatt (auto)
+- Justin Kan (auto)
+- Percy Liang (auto)
+- Shree Nayar (auto)
+- Subhash Khot (auto)
+- Tsu-Jae King Liu (auto)
 
 ## Bit Flip
 - Nasir Ahmed | Nasir Ahmed (engineer)

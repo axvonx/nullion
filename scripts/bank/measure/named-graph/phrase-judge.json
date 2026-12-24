@@ -8,5 +8,30 @@
   "title": "two-graphs",
   "verdict": "namesake",
   "about": "plural of two-graph? mostly 'two graphs' in ordinary comparison phrases"
+ },
+ "causal graph": {
+  "title": "causal graph",
+  "verdict": "own",
+  "about": "causal graphs in causal inference/modeling"
+ },
+ "Delaunay triangulation": {
+  "title": "delaunay triangulation",
+  "verdict": "parent",
+  "about": "Delaunay triangulation in computational geometry/meshing"
+ },
+ "Hierarchical navigable small world": {
+  "title": "hnsw",
+  "verdict": "own",
+  "about": "HNSW approximate nearest neighbor vector index"
+ },
+ "Sea of nodes": {
+  "title": "sea of nodes",
+  "verdict": "own",
+  "about": "sea of nodes compiler IR (V8, HotSpot)"
+ },
+ "Intrinsically Linked Graphs": {
+  "title": "intrinsically linked",
+  "verdict": "namesake",
+  "about": "intrinsically linked as in ordinary adjectival phrase"
  }
 }

@@ -298,5 +298,265 @@
  "Collection Tree Protocol": {
   "score": 0.3,
   "confidence": 0.84
+ },
+ "MaxProp": {
+  "score": 0.31,
+  "confidence": 0.86
+ },
+ "OSPF-MDR": {
+  "score": 0.4,
+  "confidence": 0.8
+ },
+ "Open/R": {
+  "score": 1.17,
+  "confidence": 0.6
+ },
+ "PRoPHET": {
+  "score": 0.36,
+  "confidence": 0.82
+ },
+ "SPEED": {
+  "score": 0.98,
+  "confidence": 0.54
+ },
+ "Spray and Wait": {
+  "score": 0.43,
+  "confidence": 0.78
+ },
+ "Yggdrasil": {
+  "score": 0.65,
+  "confidence": 0.66
+ },
+ "IARP": {
+  "score": 0.32,
+  "confidence": 0.85
+ },
+ "IERP": {
+  "score": 0.5,
+  "confidence": 0.75
+ },
+ "MCEDAR": {
+  "score": 0.17,
+  "confidence": 0.92
+ },
+ "GeoTORA": {
+  "score": 0.29,
+  "confidence": 0.86
+ },
+ "Terminode Routing": {
+  "score": 0.5,
+  "confidence": 0.74
+ },
+ "FSPF": {
+  "score": 0.66,
+  "confidence": 0.68
+ },
+ "GGP": {
+  "score": 0.31,
+  "confidence": 0.84
+ },
+ "Netsukuku": {
+  "score": 0.19,
+  "confidence": 0.92
+ },
+ "PAROLI": {
+  "score": 0.17,
+  "confidence": 0.94
+ },
+ "MeshCore": {
+  "score": 0.23,
+  "confidence": 0.91
+ },
+ "PEGASIS": {
+  "score": 0.5,
+  "confidence": 0.75
+ },
+ "Rumor Routing": {
+  "score": 0.39,
+  "confidence": 0.81
+ },
+ "TEEN": {
+  "score": 0.74,
+  "confidence": 0.63
+ },
+ "A-STAR": {
+  "score": 2.0,
+  "confidence": 0.3
+ },
+ "APTEEN": {
+  "score": 0.24,
+  "confidence": 0.88
+ },
+ "BMX6": {
+  "score": 0.5,
+  "confidence": 0.75
+ },
+ "BMX7": {
+  "score": 0.42,
+  "confidence": 0.8
+ },
+ "BUBBLE Rap": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ "DGP": {
+  "score": 1.25,
+  "confidence": 0.4
+ },
+ "Firepath": {
+  "score": 0.44,
+  "confidence": 0.77
+ },
+ "GEDIR": {
+  "score": 1.38,
+  "confidence": 0.32
+ },
+ "GPCR": {
+  "score": 0.4,
+  "confidence": 0.81
+ },
+ "GyTAR": {
+  "score": 0.16,
+  "confidence": 0.94
+ },
+ "LOADng": {
+  "score": 0.35,
+  "confidence": 0.82
+ },
+ "MintRoute": {
+  "score": 0.3,
+  "confidence": 0.86
+ },
+ "OpenFabric": {
+  "score": 0.25,
+  "confidence": 0.88
+ },
+ "RAPID": {
+  "score": 0.94,
+  "confidence": 0.54
+ },
+ "SDRP": {
+  "score": 0.32,
+  "confidence": 0.84
+ },
+ "Spray and Focus": {
+  "score": 0.43,
+  "confidence": 0.8
+ },
+ "TTDD": {
+  "score": 0.23,
+  "confidence": 0.9
+ },
+ "VBF": {
+  "score": 0.35,
+  "confidence": 0.82
+ },
+ "VINES SRTP": {
+  "score": 0.25,
+  "confidence": 0.9
+ },
+ "cjdns": {
+  "score": 0.77,
+  "confidence": 0.72
+ },
+ "CTP": {
+  "score": 0.75,
+  "confidence": 0.62
+ },
+ "SCION": {
+  "score": 0.6,
+  "confidence": 0.71
+ },
+ "RIFT": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ "ADMR": {
+  "score": 0.25,
+  "confidence": 0.88
+ },
+ "AMRIS": {
+  "score": 0.11,
+  "confidence": 0.96
+ },
+ "ARA": {
+  "score": 0.45,
+  "confidence": 0.79
+ },
+ "CAMP": {
+  "score": 0.25,
+  "confidence": 0.88
+ },
+ "CEDAR": {
+  "score": 0.24,
+  "confidence": 0.9
+ },
+ "Hierarchical State Routing": {
+  "score": 0.64,
+  "confidence": 0.67
+ },
+ "LANMAR": {
+  "score": 0.29,
+  "confidence": 0.86
+ },
+ "PARO": {
+  "score": 0.24,
+  "confidence": 0.89
+ },
+ "RDMAR": {
+  "score": 0.17,
+  "confidence": 0.93
+ },
+ "PIM-SSM": {
+  "score": 0.86,
+  "confidence": 0.73
+ },
+ "AMRoute": {
+  "score": 0.37,
+  "confidence": 0.82
+ },
+ "GeoGRID": {
+  "score": 0.27,
+  "confidence": 0.87
+ },
+ "LISP": {
+  "score": 0.83,
+  "confidence": 0.59
+ },
+ "HELLO": {
+  "score": 2.29,
+  "confidence": 0.32
+ },
+ "SPIN": {
+  "score": 0.49,
+  "confidence": 0.77
+ },
+ "VINES RTP": {
+  "score": 0.2,
+  "confidence": 0.91
+ },
+ "APPN": {
+  "score": 0.31,
+  "confidence": 0.86
+ },
+ "BGP-SPF": {
+  "score": 0.68,
+  "confidence": 0.66
+ },
+ "Contact Graph Routing": {
+  "score": 0.27,
+  "confidence": 0.88
+ },
+ "ES-IS": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ "Epidemic routing": {
+  "score": 0.92,
+  "confidence": 0.7
+ },
+ "HEED": {
+  "score": 0.27,
+  "confidence": 0.88
  }
 }

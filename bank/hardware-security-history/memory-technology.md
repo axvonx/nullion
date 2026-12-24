@@ -42,7 +42,6 @@ id: memory-technology · domain: hardware-security-history · status: approved
 - DIMM | dual in-line memory module | 184-pin DIMM | DIMM 184-pin | 240-pin DIMM | DIMM 240-pin | 288-pin DIMM | DIMM 288-pin | UDIMM | UDIMMs | unbuffered DIMM (auto)
 - 3D NAND (auto)
 - SO-DIMM | Small outline DIMM (auto)
-- Triple-level cell (TLC) | triple-level cell (auto)
 
 ## Memory leak
 - High Bandwidth Memory | HBM | HBM2 | HBM3 | HBM ram (auto)
@@ -66,14 +65,7 @@ id: memory-technology · domain: hardware-security-history · status: approved
 - Floating-gate transistor | floating-gate | FGMOS (auto)
 - Registered memory | RDIMM | Registered DIMM (auto)
 - Battery-backed RAM (auto)
-- BEDO DRAM | Burst EDO DRAM (auto)
-- FPM DRAM (auto)
-- GDDR6X (auto)
-- HBM4 (auto)
 - LPDDR5X (auto)
-- PSRAM | Pseudo SRAM (auto)
-- RIMM (auto)
-- Quad-level cell (QLC) | quad-level cell (auto)
 
 ## Race condition
 - MRAM | magnetoresistive RAM | magnetoresistive random access memory | Magnetic Random Access Memory (auto)
@@ -113,17 +105,11 @@ id: memory-technology · domain: hardware-security-history · status: approved
 - DDR6 SDRAM | DDR6 (auto)
 - Ferroelectric flash memory (auto)
 - Memtransistor (auto)
-- 3D-RAM (auto)
-- Cached DRAM (auto)
-- LRDIMM | Load-reduced DIMM (auto)
-- SLDRAM | SyncLink DRAM (auto)
-- SOT-MRAM | Spin-orbit torque MRAM (auto)
-- Wide I/O (auto)
-- Single-level cell (SLC) | single-level cell (auto)
 - CAMM2 (auto)
-- GDDR2 (auto)
 - HBM2E (auto)
 - HBM3E (auto)
+- HBM4 (auto)
+- PSRAM | Pseudo SRAM (auto)
 
 ## Heisenbug
 - drum memory | magnetic drum | drum storage | magnetic drum memory (auto)
@@ -177,6 +163,20 @@ id: memory-technology · domain: hardware-security-history · status: approved
 - Penta-level cell (PLC) | penta-level cell (auto)
 - HBM-PIM (auto)
 - Multi-port Cache DRAM (auto)
+- Triple-level cell (TLC) | triple-level cell (auto)
+- BEDO DRAM | Burst EDO DRAM (auto)
+- FPM DRAM (auto)
+- GDDR6X (auto)
+- RIMM (auto)
+- Quad-level cell (QLC) | quad-level cell (auto)
+- 3D-RAM (auto)
+- Cached DRAM (auto)
+- LRDIMM | Load-reduced DIMM (auto)
+- SLDRAM | SyncLink DRAM (auto)
+- SOT-MRAM | Spin-orbit torque MRAM (auto)
+- Wide I/O (auto)
+- Single-level cell (SLC) | single-level cell (auto)
+- GDDR2 (auto)
 
 ## Bit Flip
 - core rope | Core rope memory

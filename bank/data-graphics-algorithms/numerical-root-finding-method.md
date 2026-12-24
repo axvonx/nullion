@@ -14,21 +14,11 @@ id: numerical-root-finding-method · domain: data-graphics-algorithms · status:
 
 ## Memory leak
 - Quasi-Newton methods (auto)
-- Homotopy continuation (auto)
-- DF-SANE | Derivative-free spectral algorithm for nonlinear equations (auto)
-- Chord method (auto)
 
 ## Race condition
 - Brent's method | Brent method | Brent's algorithm | Brent's root-finding method | brent | Brent–Dekker method | zeroin | Van Wijngaarden–Dekker–Brent method (auto)
 - Householder's methods (auto)
 - Chun's method (auto)
-- Vincent–Akritas–Strzeboński method | VAS method (auto)
-- Inexact Newton method (auto)
-- Quotient-difference algorithm | QD algorithm (auto)
-- Halley's irrational formula | Halley's irrational method (auto)
-- Davidenko's method (auto)
-- Newton homotopy (auto)
-- Chow–Yorke algorithm (auto)
 
 ## Heisenbug
 - Householder's method (auto)
@@ -110,6 +100,16 @@ id: numerical-root-finding-method · domain: data-graphics-algorithms · status:
 - Parameter homotopy (auto)
 - Pseudo-transient continuation | PTC (auto)
 - Total degree homotopy (auto)
+- Homotopy continuation (auto)
+- DF-SANE | Derivative-free spectral algorithm for nonlinear equations (auto)
+- Chord method (auto)
+- Vincent–Akritas–Strzeboński method | VAS method (auto)
+- Inexact Newton method (auto)
+- Quotient-difference algorithm | QD algorithm (auto)
+- Halley's irrational formula | Halley's irrational method (auto)
+- Davidenko's method (auto)
+- Newton homotopy (auto)
+- Chow–Yorke algorithm (auto)
 
 ## Bit Flip
 - splitting circle method

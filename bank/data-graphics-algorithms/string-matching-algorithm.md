@@ -12,11 +12,11 @@ id: string-matching-algorithm · domain: data-graphics-algorithms · status: app
 ## Null pointer exception
 - Rabin-Karp | Rabin–Karp algorithm | Rabin-Karp algorithm | Karp-Rabin | Rabin–Karp string matching | Karp-Rabin string matching | Rabin–Karp string-search algorithm (auto)
 - Boyer-Moore-Horspool | Boyer–Moore–Horspool algorithm | Horspool | Horspool algorithm | BMH | Horspool's algorithm for string matching (auto)
-- Fast Search (auto)
 
 ## Memory leak
 - Aho-Corasick | Aho–Corasick algorithm | Aho-Corasick algorithm | Corasick (auto)
 - Sellers algorithm (auto)
+- Fast Search (auto)
 
 ## Race condition
 - Galil–Giancarlo algorithm (auto)
@@ -26,12 +26,6 @@ id: string-matching-algorithm · domain: data-graphics-algorithms · status: app
 - Turbo-BM algorithm | Turbo Boyer-Moore algorithm (auto)
 - Fischer–Paterson | Fischer (auto)
 - Teddy (auto)
-- ABNDM | Automaton-based Nondeterministic DAWG Matching (auto)
-- DFC (auto)
-- EPSM (auto)
-- Generic SIMD (auto)
-- Tarhio-Ukkonen (auto)
-- Ukkonen cut-off (auto)
 
 ## Heisenbug
 - Apostolico-Giancarlo | Apostolico–Giancarlo algorithm | Apostolico-Giancarlo algorithm (auto)
@@ -123,6 +117,12 @@ id: string-matching-algorithm · domain: data-graphics-algorithms · status: app
 - Two-Way Nondeterministic DAWG Matching (auto)
 - Vishkin's algorithm | Vishkin's dueling algorithm (auto)
 - Weak Factor Recognition (auto)
+- ABNDM | Automaton-based Nondeterministic DAWG Matching (auto)
+- DFC (auto)
+- EPSM (auto)
+- Generic SIMD (auto)
+- Tarhio-Ukkonen (auto)
+- Ukkonen cut-off (auto)
 
 ## Bit Flip
 - Weiner's algorithm

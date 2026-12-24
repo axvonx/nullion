@@ -314,5 +314,137 @@
  "Zhu-Takaoka algorithm": {
   "score": 0.65,
   "confidence": 0.69
+ },
+ "Porat-Porat": {
+  "score": 0.61,
+  "confidence": 0.7
+ },
+ "RLFM-index": {
+  "score": 0.2,
+  "confidence": 0.91
+ },
+ "SSABS": {
+  "score": 0.93,
+  "confidence": 0.52
+ },
+ "SSEF": {
+  "score": 0.76,
+  "confidence": 0.64
+ },
+ "TVSBS": {
+  "score": 1.03,
+  "confidence": 0.5
+ },
+ "Two-Way Nondeterministic DAWG Matching": {
+  "score": 0.1,
+  "confidence": 0.96
+ },
+ "Vishkin's algorithm": {
+  "score": 0.35,
+  "confidence": 0.82
+ },
+ "Weak Factor Recognition": {
+  "score": 0.26,
+  "confidence": 0.88
+ },
+ "Fast Search": {
+  "score": 1.61,
+  "confidence": 0.54
+ },
+ "Sellers algorithm": {
+  "score": 0.97,
+  "confidence": 0.48
+ },
+ "Fischer–Paterson": {
+  "score": 0.46,
+  "confidence": 0.78
+ },
+ "Teddy": {
+  "score": 1.43,
+  "confidence": 0.3
+ },
+ "ABNDM": {
+  "score": 0.28,
+  "confidence": 0.88
+ },
+ "DFC": {
+  "score": 1.25,
+  "confidence": 0.55
+ },
+ "EPSM": {
+  "score": 1.5,
+  "confidence": 0.25
+ },
+ "Generic SIMD": {
+  "score": 0.42,
+  "confidence": 0.8
+ },
+ "Tarhio-Ukkonen": {
+  "score": 1.31,
+  "confidence": 0.7
+ },
+ "Ukkonen cut-off": {
+  "score": 0.24,
+  "confidence": 0.9
+ },
+ "Baeza-Yates-Perleberg": {
+  "score": 0.32,
+  "confidence": 0.84
+ },
+ "r-index": {
+  "score": 0.42,
+  "confidence": 0.8
+ },
+ "Abrahamson's algorithm": {
+  "score": 0.24,
+  "confidence": 0.9
+ },
+ "Alphabet-Friendly FM-index": {
+  "score": 0.24,
+  "confidence": 0.89
+ },
+ "Baeza-Yates-Navarro": {
+  "score": 0.52,
+  "confidence": 0.74
+ },
+ "Bidirectional FM-index": {
+  "score": 0.24,
+  "confidence": 0.89
+ },
+ "Breslauer-Galil": {
+  "score": 0.19,
+  "confidence": 0.92
+ },
+ "Chang-Marr": {
+  "score": 1.9,
+  "confidence": 0.31
+ },
+ "Clifford-Clifford": {
+  "score": 0.65,
+  "confidence": 0.64
+ },
+ "Extended Backward Oracle Matching": {
+  "score": 0.24,
+  "confidence": 0.9
+ },
+ "FDR": {
+  "score": 1.59,
+  "confidence": 0.18
+ },
+ "Fast Average Optimal Shift-Or": {
+  "score": 0.26,
+  "confidence": 0.88
+ },
+ "Forward SBNDM": {
+  "score": 0.28,
+  "confidence": 0.86
+ },
+ "LZ-index": {
+  "score": 0.41,
+  "confidence": 0.82
+ },
+ "MultiBDM": {
+  "score": 0.48,
+  "confidence": 0.76
  }
 }

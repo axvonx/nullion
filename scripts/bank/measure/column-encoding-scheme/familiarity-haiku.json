@@ -4,5 +4,32 @@
  },
  "Varint-SU": {
   "score": 0.0
+ },
+ "Plain": {
+  "score": 1.0
+ },
+ "Huffman coding": {
+  "score": 3.0
+ },
+ "Constant encoding": {
+  "score": 1.0
+ },
+ "Direct": {
+  "score": 0.0
+ },
+ "Short Repeat": {
+  "score": 0.0
+ },
+ "BUFF": {
+  "score": 0.0
+ },
+ "COMMONDELTA_COMP": {
+  "score": 0.0
+ },
+ "Mostly n": {
+  "score": 0.0
+ },
+ "decimal-byte-parts": {
+  "score": 0.0
  }
 }

@@ -338,5 +338,281 @@
  "parallel programming": {
   "score": 3.11,
   "confidence": 0.4
+ },
+ "Invariant-based": {
+  "score": 1.0,
+  "confidence": 0.7
+ },
+ "von Neumann languages": {
+  "score": 0.68,
+  "confidence": 0.66
+ },
+ "Attribute-oriented": {
+  "score": 0.84,
+  "confidence": 0.6
+ },
+ "Example-centric programming": {
+  "score": 0.5,
+  "confidence": 0.76
+ },
+ "Grammar-oriented programming": {
+  "score": 0.61,
+  "confidence": 0.71
+ },
+ "constraint imperative programming": {
+  "score": 0.39,
+  "confidence": 0.8
+ },
+ "Join calculus": {
+  "score": 0.23,
+  "confidence": 0.9
+ },
+ "Self-adjusting computation": {
+  "score": 0.24,
+  "confidence": 0.88
+ },
+ "Origami programming": {
+  "score": 0.21,
+  "confidence": 0.9
+ },
+ "Interaction nets": {
+  "score": 0.2,
+  "confidence": 0.9
+ },
+ "Ambient calculus": {
+  "score": 0.12,
+  "confidence": 0.94
+ },
+ "Intentional programming": {
+  "score": 0.46,
+  "confidence": 0.78
+ },
+ "API Calculus": {
+  "score": 0.25,
+  "confidence": 0.88
+ },
+ "Global-view Task parallelism": {
+  "score": 0.6,
+  "confidence": 0.7
+ },
+ "PEPA": {
+  "score": 0.12,
+  "confidence": 0.94
+ },
+ "Pattern calculus": {
+  "score": 0.33,
+  "confidence": 0.85
+ },
+ "Relativistic programming": {
+  "score": 0.29,
+  "confidence": 0.86
+ },
+ "Scientific community metaphor": {
+  "score": 0.57,
+  "confidence": 0.71
+ },
+ "fusion calculus": {
+  "score": 0.15,
+  "confidence": 0.93
+ },
+ "Context-oriented programming": {
+  "score": 0.39,
+  "confidence": 0.81
+ },
+ "Petri net": {
+  "score": 0.64,
+  "confidence": 0.7
+ },
+ "Algebra of communicating processes": {
+  "score": 0.49,
+  "confidence": 0.76
+ },
+ "Bidirectional programming": {
+  "score": 0.47,
+  "confidence": 0.78
+ },
+ "Data-oriented programming": {
+  "score": 1.74,
+  "confidence": 0.6
+ },
+ "Fork-join model": {
+  "score": 1.67,
+  "confidence": 0.59
+ },
+ "MapReduce": {
+  "score": 2.21,
+  "confidence": 0.58
+ },
+ "SPMD": {
+  "score": 1.24,
+  "confidence": 0.66
+ },
+ "Task parallelism": {
+  "score": 1.88,
+  "confidence": 0.52
+ },
+ "Bulk synchronous parallel": {
+  "score": 0.64,
+  "confidence": 0.68
+ },
+ "Spreadsheet programming": {
+  "score": 1.16,
+  "confidence": 0.78
+ },
+ "Applicative computing systems": {
+  "score": 0.59,
+  "confidence": 0.71
+ },
+ "Associative processing": {
+  "score": 0.72,
+  "confidence": 0.66
+ },
+ "Bayesian programming": {
+  "score": 0.77,
+  "confidence": 0.76
+ },
+ "Calculus of broadcasting systems": {
+  "score": 0.16,
+  "confidence": 0.93
+ },
+ "Coordination programming": {
+  "score": 0.73,
+  "confidence": 0.65
+ },
+ "Data-oriented design": {
+  "score": 1.51,
+  "confidence": 0.7
+ },
+ "Data parallelism": {
+  "score": 1.8,
+  "confidence": 0.53
+ },
+ "Interactive programming": {
+  "score": 1.27,
+  "confidence": 0.7
+ },
+ "Shared memory": {
+  "score": 1.62,
+  "confidence": 0.45
+ },
+ "SKI combinator calculus": {
+  "score": 0.29,
+  "confidence": 0.86
+ },
+ "Transaction logic": {
+  "score": 0.86,
+  "confidence": 0.56
+ },
+ "Agent-oriented programming": {
+  "score": 1.29,
+  "confidence": 0.75
+ },
+ "Automatic mutual exclusion": {
+  "score": 0.34,
+  "confidence": 0.86
+ },
+ "Attribute-oriented programming": {
+  "score": 0.67,
+  "confidence": 0.68
+ },
+ "Relational model": {
+  "score": 1.16,
+  "confidence": 0.67
+ },
+ "Scripting": {
+  "score": 3.08,
+  "confidence": 0.36
+ },
+ "Class-based": {
+  "score": 3.62,
+  "confidence": 0.24
+ },
+ "Higher-order programming": {
+  "score": 2.42,
+  "confidence": 0.59
+ },
+ "Parallel programming model": {
+  "score": 2.26,
+  "confidence": 0.57
+ },
+ "Visual programming": {
+  "score": 2.05,
+  "confidence": 0.66
+ },
+ "Concurrent computing": {
+  "score": 2.86,
+  "confidence": 0.46
+ },
+ "Parallel computing": {
+  "score": 2.7,
+  "confidence": 0.52
+ },
+ "Expression-oriented programming": {
+  "score": 1.33,
+  "confidence": 0.76
+ },
+ "Block-based programming": {
+  "score": 2.04,
+  "confidence": 0.66
+ },
+ "Applicative programming": {
+  "score": 1.29,
+  "confidence": 0.75
+ },
+ "Distributed programming": {
+  "score": 2.68,
+  "confidence": 0.64
+ },
+ "Unstructured programming": {
+  "score": 1.83,
+  "confidence": 0.52
+ },
+ "Object-based programming": {
+  "score": 2.25,
+  "confidence": 0.6
+ },
+ "Partitioned global address space": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ "Production system": {
+  "score": 1.13,
+  "confidence": 0.73
+ },
+ "Rule-based programming": {
+  "score": 1.76,
+  "confidence": 0.61
+ },
+ "Service-oriented programming": {
+  "score": 2.15,
+  "confidence": 0.42
+ },
+ "Point-free style": {
+  "score": 0.95,
+  "confidence": 0.8
+ },
+ "Programming by demonstration": {
+  "score": 0.81,
+  "confidence": 0.76
+ },
+ "Programming by example": {
+  "score": 0.91,
+  "confidence": 0.76
+ },
+ "Signal programming": {
+  "score": 0.7,
+  "confidence": 0.72
+ },
+ "Message passing": {
+  "score": 2.52,
+  "confidence": 0.57
+ },
+ "Structured concurrency": {
+  "score": 0.96,
+  "confidence": 0.74
+ },
+ "Natural language programming": {
+  "score": 0.86,
+  "confidence": 0.78
  }
 }

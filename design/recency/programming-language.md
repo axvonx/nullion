@@ -1,6 +1,6 @@
 # Recency: programming-language (Name a programming language)
 
-1866 answers (the owner's picks left out), compared with themselves two years ago. Nothing here edits the bank: `score.py --recency --apply` does, for the lines in section 1.
+2009 answers (the owner's picks left out), compared with themselves two years ago. Nothing here edits the bank: `score.py --recency --apply` does, for the lines in section 1.
 
 ## 1. Lifted one tier by a confirmed rise (1; 0 would move in the bank)
 
@@ -10,7 +10,7 @@
 
 - **Lean** (Null pointer exception today) — hn "lean + theorem": 226 in the two years to 2024-12, 763 since (576 of them in the last 12 months), by 173 people before and 541 since in 356 threads; wiki Lean_(proof_assistant): 7,157 readers a month in 2024-11, 49,519 now
 
-## 3. Not a confirmed rise: one signal only, too few people, or a new name for a known thing (44)
+## 3. Not a confirmed rise: one signal only, too few people, or a new name for a known thing (47)
 
 - **Ada 83** (Race condition today) — hn "ada 83": 5 in the two years to 2024-12, 29 since (16 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
 - **Altair BASIC** (Race condition today) — hn "altair basic": 13 in the two years to 2024-12, 34 since (11 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
@@ -28,12 +28,14 @@
 - **Google Apps Script** (Null pointer exception today) — wiki Google_Apps_Script: 2,928 readers a month in 2024-11, 5,902 now (Hacker News does not agree)
 - **Hermes** (Heisenbug today) — hn "hermes + language": 9 in the two years to 2024-12, 26 since (20 of them in the last 12 months) (a context query, and Wikipedia does not agree)
 - **Jim Tcl** (Race condition today) — hn "jimtcl": 10 in the two years to 2024-12, 34 since (19 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
+- **Lobster** (Race condition today) — hn "lobster + programming": 10 in the two years to 2024-12, 20 since (11 of them in the last 12 months) (a context query, and Wikipedia does not agree)
 - **Luna** (Heisenbug today) — hn "luna + language": 11 in the two years to 2024-12, 37 since (31 of them in the last 12 months) (a context query, and Wikipedia does not agree)
 - **MDL** (Heisenbug today) — hn "mdl + lisp": 6 in the two years to 2024-12, 21 since (3 of them in the last 12 months) (a context query, and Wikipedia does not agree)
 - **Metamath** (Race condition today) — hn "metamath": 52 in the two years to 2024-12, 88 since (70 of them in the last 12 months), by 31 people before and 40 since in 55 threads (under 50 people or 3x the people before, and Wikipedia does not agree)
 - **Modelica** (Memory leak today) — hn "modelica": 12 in the two years to 2024-12, 74 since (7 of them in the last 12 months), by 10 people before and 48 since in 17 threads (under 50 people or 3x the people before, and Wikipedia does not agree)
 - **MUMPS** (Race condition today) — hn "mumps + epic": 11 in the two years to 2024-12, 23 since (5 of them in the last 12 months) (a context query, and Wikipedia does not agree)
 - **Odin** (Heisenbug today) — hn "odin + programming": 84 in the two years to 2024-12, 247 since (155 of them in the last 12 months) (a context query, and Wikipedia does not agree)
+- **Oils** (Heisenbug today) — hn "oils for unix": 10 in the two years to 2024-12, 32 since (1 of them in the last 12 months) (a new name for a known thing: "oil shell" had 33 before and 14 since)
 - **OMeta** (Heisenbug today) — hn "ometa": 10 in the two years to 2024-12, 23 since (8 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
 - **Opa** (Heisenbug today) — hn "opa + web": 25 in the two years to 2024-12, 53 since (30 of them in the last 12 months) (a context query, and Wikipedia does not agree)
 - **ParaSail** (Heisenbug today) — hn "parasail": 7 in the two years to 2024-12, 20 since (9 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
@@ -55,9 +57,10 @@
 - **Verus** (Heisenbug today) — hn "verus + rust": 13 in the two years to 2024-12, 57 since (44 of them in the last 12 months) (a context query, and Wikipedia does not agree)
 - **WebGPU Shading Language** (Memory leak today) — wiki WebGPU_Shading_Language: no recorded readers in 2024-11 under this or a former title, 846 a month now (Hacker News does not agree)
 - **Wren** (Memory leak today) — hn "wren + language": 13 in the two years to 2024-12, 32 since (11 of them in the last 12 months) (a context query, and Wikipedia does not agree)
+- **xBase** (Memory leak today) — hn "xbase": 12 in the two years to 2024-12, 41 since (19 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
 - **XSLT** (Null pointer exception today) — hn "xslt": 582 in the two years to 2024-12, 1,816 since (272 of them in the last 12 months), by 374 people before and 843 since in 249 threads (under 50 people or 3x the people before, and Wikipedia does not agree)
 
-## 4. Fallen (report only, by the owner's rule) (32)
+## 4. Fallen (report only, by the owner's rule) (30)
 
 - **Solidity** (Null pointer exception today) — wiki Solidity: 5,623 -> 1,102 readers a month
 - **QBasic** (Memory leak today) — hn "qbasic": 1,160 -> 372
@@ -68,8 +71,6 @@
 - **Dhall** (Memory leak today) — hn "dhall": 184 -> 73
 - **Hyperscript** (Memory leak today) — hn "_hyperscript": 237 -> 62
 - **Pkl** (Memory leak today) — hn "pkl + configuration": 51 -> 18
-- **Groovy** (Memory leak today) — hn "groovy + gradle": 84 -> 35
-- **Apache Groovy** (Race condition today) — hn "groovy + gradle": 84 -> 35
 - **NIL** (Race condition today) — hn "nil + lisp": 195 -> 75
 - **vvvv** (Race condition today) — hn "vvvv": 69 -> 20
 - **SNOBOL** (Race condition today) — wiki SNOBOL: 17,033 -> 1,062 readers a month
@@ -92,10 +93,12 @@
 - **Pro*C** (Heisenbug today) — wiki Pro*C: 959 -> 192 readers a month
 - **TRAC** (Heisenbug today) — wiki TRAC_(programming_language): 450 -> 80 readers a month
 
-## 5. An article with tier-moving traffic and no Hacker News mention ever (0): the right article?
+## 5. An article with tier-moving traffic and no Hacker News mention ever (2): the right article?
 
+- **WinBatch** — article List_of_programming_languages_by_type, 6,487 readers a month; queries ['winbatch']
+- **Elf** — article Elf, 18,472 readers a month; queries ['elf + twelf']
 
-## 6. Answers no query can find (59)
+## 6. Answers no query can find (61)
 
-Py, Unicode, F, Q#, B, J, SR, P#, algebraic semantics, Visual Basic types, X#, Mobile BASIC, Plus, XC, Entry, family of programming languages, .QL, Ana, Bon, Cel, FOIL, MARK IV, Online Javascript IDE, Qu, Bla, Ox, Von Neumann and Goldstine graphing system, Boehm unnamed coding system, C2, Lean 3 file format, Lean 4 file format, Lean file format family, Cluster, PATH, Source, PRINT, Tink, Bogus, Spectator, Oz, S3, C3, Ch, T, E, K, Q, Dragon, Mama, Pythagoras, SuperNova, Torino, Qi, S2, Action!, @Formula, LEGO, Storyboard, Artemis
+Py, Unicode, F, Q#, B, J, SR, P#, algebraic semantics, Visual Basic types, X#, Mobile BASIC, Plus, XC, Entry, family of programming languages, .QL, Ana, Bon, Cel, FOIL, MARK IV, Online Javascript IDE, Qu, Bla, Ox, Von Neumann and Goldstine graphing system, Boehm unnamed coding system, C2, Lean 3 file format, Lean 4 file format, Lean file format family, Cluster, PATH, Source, PRINT, Tink, Bogus, Spectator, Oz, S3, C3, Ch, T, E, K, Q, Dragon, Mama, Pythagoras, SuperNova, Torino, Qi, S2, Action!, @Formula, LEGO, Storyboard, Artemis, L1 and L2, Business Rules!
 

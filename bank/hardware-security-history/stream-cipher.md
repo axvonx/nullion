@@ -16,6 +16,7 @@ id: stream-cipher · domain: hardware-security-history · status: approved
 ## Memory leak
 - Lorenz cipher | SZ40 | SZ42 | Tunny | Lorenz SZ40 | Lorentz Cipher | Lorentz Cypher | Lorenz Machine | Lorentz Machine | Lorenz cypher | Lorenz SZ42 | Lorenz SZ40/42 | Schlusselzusatz 40 | Tunny cipher (auto)
   note: The WWII German teleprinter Vernam cipher broken at Bletchley Park by Colossus.
+- Espresso (auto)
 
 ## Race condition
 - FISH (auto)
@@ -24,11 +25,6 @@ id: stream-cipher · domain: hardware-security-history · status: approved
 - A5/GMR-1 | GMR-1 (auto)
 - Geheimschreiber | T52 | Siemens T52 (auto)
 - Hagelin M-209 (auto)
-- Enocoro (auto)
-- FLIP (auto)
-- Kreyvium (auto)
-- SOBER-t32 (auto)
-- ZipCrypto | PKZIP encryption | Traditional PKWARE encryption (auto)
 
 ## Heisenbug
 - SNOW 2.0 | SNOW2 (auto)
@@ -120,7 +116,6 @@ id: stream-cipher · domain: hardware-security-history · status: approved
 - A2U2 (auto)
 - BMGL (auto)
 - Draco (auto)
-- Espresso (auto)
 - FiLIP (auto)
 - HERA (auto)
 - KW-37 (auto)
@@ -133,6 +128,11 @@ id: stream-cipher · domain: hardware-security-history · status: approved
 - TEA3 (auto)
 - Toyocrypt (auto)
 - ZK-Crypt (auto)
+- Enocoro (auto)
+- FLIP (auto)
+- Kreyvium (auto)
+- SOBER-t32 (auto)
+- ZipCrypto | PKZIP encryption | Traditional PKWARE encryption (auto)
 
 ## Bit Flip
 - Content Scramble System | CSS cipher

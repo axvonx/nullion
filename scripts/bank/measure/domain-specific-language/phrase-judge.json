@@ -48,5 +48,40 @@
   "title": "svg path",
   "verdict": "own",
   "about": "SVG path elements and their d attribute"
+ },
+ "C/AL": {
+  "title": "c/side",
+  "verdict": "namesake",
+  "about": "Cloudflare/C-side, the web security company, or C side"
+ },
+ "SNOBOL": {
+  "title": "snobol",
+  "verdict": "own",
+  "about": "SNOBOL string-processing programming language"
+ },
+ "QL": {
+  "title": "codeql",
+  "verdict": "parent",
+  "about": "GitHub's CodeQL code analysis tool and its query language"
+ },
+ "PuzzleScript": {
+  "title": "puzzlescript",
+  "verdict": "own",
+  "about": "PuzzleScript puzzle game engine and language"
+ },
+ "TidalCycles": {
+  "title": "tidalcycles",
+  "verdict": "own",
+  "about": "TidalCycles live coding music pattern language"
+ },
+ "WebML": {
+  "title": "webml",
+  "verdict": "namesake",
+  "about": "WebML, ML-in-browser machine learning web API"
+ },
+ "EdgeQL": {
+  "title": "edgeql",
+  "verdict": "own",
+  "about": "EdgeQL, EdgeDB's query language"
  }
 }

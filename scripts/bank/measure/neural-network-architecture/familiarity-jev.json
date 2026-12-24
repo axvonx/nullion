@@ -446,5 +446,1025 @@
  "Jordan network": {
   "score": 1.02,
   "confidence": 0.75
+ },
+ "FastSpeech": {
+  "score": 1.26,
+  "confidence": 0.73
+ },
+ "Gated Graph Neural Network": {
+  "score": 0.75,
+  "confidence": 0.76
+ },
+ "GhostNet": {
+  "score": 1.21,
+  "confidence": 0.74
+ },
+ "HRNet": {
+  "score": 1.19,
+  "confidence": 0.72
+ },
+ "HiFi-GAN": {
+  "score": 1.08,
+  "confidence": 0.74
+ },
+ "InfoGAN": {
+  "score": 1.09,
+  "confidence": 0.76
+ },
+ "Informer": {
+  "score": 1.63,
+  "confidence": 0.61
+ },
+ "Inverse autoregressive flow": {
+  "score": 0.62,
+  "confidence": 0.7
+ },
+ "LightGCN": {
+  "score": 0.8,
+  "confidence": 0.76
+ },
+ "MADALINE": {
+  "score": 0.5,
+  "confidence": 0.74
+ },
+ "MLP-Mixer": {
+  "score": 1.29,
+  "confidence": 0.72
+ },
+ "Masked autoregressive flow": {
+  "score": 0.86,
+  "confidence": 0.76
+ },
+ "NICE": {
+  "score": 0.7,
+  "confidence": 0.66
+ },
+ "Pix2pix": {
+  "score": 1.66,
+  "confidence": 0.62
+ },
+ "PointNet++": {
+  "score": 1.02,
+  "confidence": 0.78
+ },
+ "RealNVP": {
+  "score": 0.74,
+  "confidence": 0.74
+ },
+ "Relational Graph Convolutional Network": {
+  "score": 0.71,
+  "confidence": 0.74
+ },
+ "Res2Net": {
+  "score": 0.81,
+  "confidence": 0.76
+ },
+ "SRGAN": {
+  "score": 1.29,
+  "confidence": 0.73
+ },
+ "SegFormer": {
+  "score": 1.37,
+  "confidence": 0.71
+ },
+ "StarGAN": {
+  "score": 1.02,
+  "confidence": 0.78
+ },
+ "WaveRNN": {
+  "score": 0.9,
+  "confidence": 0.8
+ },
+ "Wide & Deep": {
+  "score": 2.0,
+  "confidence": 0.66
+ },
+ "LightTS": {
+  "score": 0.28,
+  "confidence": 0.87
+ },
+ "Temporal Fusion Transformer": {
+  "score": 0.74,
+  "confidence": 0.74
+ },
+ "Mask R-CNN": {
+  "score": 2.0,
+  "confidence": 0.7
+ },
+ "PointNet": {
+  "score": 1.2,
+  "confidence": 0.72
+ },
+ "RetinaNet": {
+  "score": 1.83,
+  "confidence": 0.7
+ },
+ "SSD": {
+  "score": 1.95,
+  "confidence": 0.65
+ },
+ "Tacotron": {
+  "score": 1.09,
+  "confidence": 0.76
+ },
+ "xLSTM": {
+  "score": 1.1,
+  "confidence": 0.75
+ },
+ "BEiT": {
+  "score": 1.42,
+  "confidence": 0.66
+ },
+ "Mask2Former": {
+  "score": 0.96,
+  "confidence": 0.76
+ },
+ "MaskFormer": {
+  "score": 1.36,
+  "confidence": 0.71
+ },
+ "MetaFormer": {
+  "score": 0.79,
+  "confidence": 0.72
+ },
+ "MobileViT": {
+  "score": 1.46,
+  "confidence": 0.7
+ },
+ "NFNet": {
+  "score": 0.88,
+  "confidence": 0.78
+ },
+ "PiT": {
+  "score": 0.61,
+  "confidence": 0.7
+ },
+ "Segmenter": {
+  "score": 1.03,
+  "confidence": 0.6
+ },
+ "SENet": {
+  "score": 1.84,
+  "confidence": 0.68
+ },
+ "Committee machine": {
+  "score": 0.55,
+  "confidence": 0.72
+ },
+ "Generative topographic map": {
+  "score": 0.41,
+  "confidence": 0.82
+ },
+ "LAMSTAR": {
+  "score": 0.14,
+  "confidence": 0.94
+ },
+ "Liquid neural network": {
+  "score": 0.8,
+  "confidence": 0.76
+ },
+ "Pulse-coupled neural network": {
+  "score": 0.42,
+  "confidence": 0.8
+ },
+ "Reservoir computing": {
+  "score": 0.91,
+  "confidence": 0.76
+ },
+ "Time-aware LSTM": {
+  "score": 0.73,
+  "confidence": 0.71
+ },
+ "Deep Stacking Network": {
+  "score": 0.57,
+  "confidence": 0.71
+ },
+ "Integral neural operator": {
+  "score": 0.21,
+  "confidence": 0.9
+ },
+ "Optical neural network": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ "Dehaene–Changeux model": {
+  "score": 0.21,
+  "confidence": 0.91
+ },
+ "Detection Transformer (DETR)": {
+  "score": 1.53,
+  "confidence": 0.65
+ },
+ "Flow-based generative model": {
+  "score": 1.15,
+  "confidence": 0.76
+ },
+ "Latent diffusion model": {
+  "score": 2.09,
+  "confidence": 0.61
+ },
+ "Neural field": {
+  "score": 0.81,
+  "confidence": 0.77
+ },
+ "Neural operators": {
+  "score": 0.45,
+  "confidence": 0.78
+ },
+ "Word2Vec": {
+  "score": 2.82,
+  "confidence": 0.48
+ },
+ "Linformer": {
+  "score": 0.86,
+  "confidence": 0.75
+ },
+ "Performer": {
+  "score": 1.42,
+  "confidence": 0.66
+ },
+ "RetNet": {
+  "score": 0.8,
+  "confidence": 0.74
+ },
+ "Sparse autoencoder": {
+  "score": 1.31,
+  "confidence": 0.7
+ },
+ "ACGAN": {
+  "score": 1.06,
+  "confidence": 0.76
+ },
+ "ALBERT": {
+  "score": 1.66,
+  "confidence": 0.58
+ },
+ "Autoformer": {
+  "score": 1.12,
+  "confidence": 0.74
+ },
+ "BigBird": {
+  "score": 1.41,
+  "confidence": 0.64
+ },
+ "CSPNet": {
+  "score": 0.9,
+  "confidence": 0.76
+ },
+ "CenterNet": {
+  "score": 1.37,
+  "confidence": 0.7
+ },
+ "DeBERTa": {
+  "score": 1.27,
+  "confidence": 0.7
+ },
+ "DeepFM": {
+  "score": 1.16,
+  "confidence": 0.72
+ },
+ "DeepLab": {
+  "score": 1.54,
+  "confidence": 0.66
+ },
+ "DeiT": {
+  "score": 1.45,
+  "confidence": 0.67
+ },
+ "DiscoGAN": {
+  "score": 0.67,
+  "confidence": 0.76
+ },
+ "Dual Path Network": {
+  "score": 0.91,
+  "confidence": 0.78
+ },
+ "ESRGAN": {
+  "score": 1.23,
+  "confidence": 0.74
+ },
+ "FCOS": {
+  "score": 0.83,
+  "confidence": 0.73
+ },
+ "Seq2seq": {
+  "score": 3.2,
+  "confidence": 0.56
+ },
+ "Diffusion model": {
+  "score": 3.23,
+  "confidence": 0.5
+ },
+ "YOLO": {
+  "score": 3.57,
+  "confidence": 0.52
+ },
+ "DeepLabv3+": {
+  "score": 1.23,
+  "confidence": 0.72
+ },
+ "MAE": {
+  "score": 1.91,
+  "confidence": 0.62
+ },
+ "Growing self-organizing map": {
+  "score": 0.44,
+  "confidence": 0.79
+ },
+ "McCulloch–Pitts neural network": {
+  "score": 0.58,
+  "confidence": 0.72
+ },
+ "Neuro-fuzzy": {
+  "score": 0.74,
+  "confidence": 0.76
+ },
+ "Quantum neural network": {
+  "score": 0.76,
+  "confidence": 0.78
+ },
+ "Sparse Distributed Memory": {
+  "score": 0.32,
+  "confidence": 0.85
+ },
+ "Mixture of experts": {
+  "score": 2.33,
+  "confidence": 0.64
+ },
+ "State space model": {
+  "score": 1.5,
+  "confidence": 0.62
+ },
+ "StyleGAN": {
+  "score": 2.23,
+  "confidence": 0.66
+ },
+ "XLNet": {
+  "score": 1.96,
+  "confidence": 0.65
+ },
+ "T5": {
+  "score": 2.24,
+  "confidence": 0.62
+ },
+ "BART": {
+  "score": 2.08,
+  "confidence": 0.63
+ },
+ "BigGAN": {
+  "score": 1.66,
+  "confidence": 0.62
+ },
+ "Conditional GAN": {
+  "score": 2.15,
+  "confidence": 0.66
+ },
+ "Conformer": {
+  "score": 1.65,
+  "confidence": 0.65
+ },
+ "CycleGAN": {
+  "score": 2.05,
+  "confidence": 0.69
+ },
+ "DCGAN": {
+  "score": 2.08,
+  "confidence": 0.68
+ },
+ "ELECTRA": {
+  "score": 1.73,
+  "confidence": 0.66
+ },
+ "Faster R-CNN": {
+  "score": 2.06,
+  "confidence": 0.7
+ },
+ "Fully convolutional network": {
+  "score": 1.85,
+  "confidence": 0.64
+ },
+ "Glow": {
+  "score": 1.27,
+  "confidence": 0.69
+ },
+ "APCNet": {
+  "score": 0.31,
+  "confidence": 0.86
+ },
+ "BiSeNetV1": {
+  "score": 0.81,
+  "confidence": 0.76
+ },
+ "BiSeNetV2": {
+  "score": 0.74,
+  "confidence": 0.76
+ },
+ "CCNet": {
+  "score": 0.64,
+  "confidence": 0.7
+ },
+ "CGNet": {
+  "score": 0.69,
+  "confidence": 0.74
+ },
+ "CoaT": {
+  "score": 0.62,
+  "confidence": 0.7
+ },
+ "ConViT": {
+  "score": 1.08,
+  "confidence": 0.75
+ },
+ "ConvMixer": {
+  "score": 1.3,
+  "confidence": 0.72
+ },
+ "CrossViT": {
+  "score": 0.85,
+  "confidence": 0.77
+ },
+ "CSPNeXt": {
+  "score": 1.21,
+  "confidence": 0.7
+ },
+ "DANet": {
+  "score": 0.92,
+  "confidence": 0.76
+ },
+ "DaViT": {
+  "score": 0.64,
+  "confidence": 0.7
+ },
+ "DDRNet": {
+  "score": 0.48,
+  "confidence": 0.77
+ },
+ "DLA": {
+  "score": 0.8,
+  "confidence": 0.74
+ },
+ "DPT": {
+  "score": 0.85,
+  "confidence": 0.76
+ },
+ "EdgeNeXt": {
+  "score": 0.7,
+  "confidence": 0.76
+ },
+ "EfficientFormer": {
+  "score": 0.84,
+  "confidence": 0.77
+ },
+ "efficientvim": {
+  "score": 0.19,
+  "confidence": 0.93
+ },
+ "EfficientViT": {
+  "score": 0.96,
+  "confidence": 0.76
+ },
+ "EMANet": {
+  "score": 0.25,
+  "confidence": 0.88
+ },
+ "emo": {
+  "score": 1.02,
+  "confidence": 0.46
+ },
+ "EncNet": {
+  "score": 0.55,
+  "confidence": 0.74
+ },
+ "ERFNet": {
+  "score": 0.52,
+  "confidence": 0.75
+ },
+ "FasterNet": {
+  "score": 0.99,
+  "confidence": 0.74
+ },
+ "FastFCN": {
+  "score": 0.53,
+  "confidence": 0.74
+ },
+ "Fast-SCNN": {
+  "score": 0.67,
+  "confidence": 0.74
+ },
+ "FastViT": {
+  "score": 1.11,
+  "confidence": 0.74
+ },
+ "FocalNet": {
+  "score": 0.61,
+  "confidence": 0.7
+ },
+ "GCNet": {
+  "score": 0.84,
+  "confidence": 0.76
+ },
+ "GCViT": {
+  "score": 0.67,
+  "confidence": 0.68
+ },
+ "Hiera": {
+  "score": 1.24,
+  "confidence": 0.72
+ },
+ "ICNet": {
+  "score": 0.47,
+  "confidence": 0.78
+ },
+ "InceptionNeXt": {
+  "score": 1.05,
+  "confidence": 0.74
+ },
+ "LowFormer": {
+  "score": 0.35,
+  "confidence": 0.83
+ },
+ "MambaOut": {
+  "score": 0.56,
+  "confidence": 0.72
+ },
+ "NaFlexViT": {
+  "score": 0.45,
+  "confidence": 0.79
+ },
+ "NesT": {
+  "score": 0.72,
+  "confidence": 0.74
+ },
+ "Next-ViT": {
+  "score": 0.7,
+  "confidence": 0.73
+ },
+ "NonLocalNet": {
+  "score": 1.14,
+  "confidence": 0.73
+ },
+ "OCRNet": {
+  "score": 0.98,
+  "confidence": 0.71
+ },
+ "PIDNet": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "PNASNet": {
+  "score": 0.95,
+  "confidence": 0.74
+ },
+ "PoolFormer": {
+  "score": 0.7,
+  "confidence": 0.74
+ },
+ "PVTv2": {
+  "score": 0.75,
+  "confidence": 0.72
+ },
+ "ResNeSt": {
+  "score": 0.78,
+  "confidence": 0.75
+ },
+ "Semantic FPN": {
+  "score": 0.68,
+  "confidence": 0.68
+ },
+ "Sequencer": {
+  "score": 1.25,
+  "confidence": 0.36
+ },
+ "SKNet": {
+  "score": 0.66,
+  "confidence": 0.73
+ },
+ "Twins": {
+  "score": 1.07,
+  "confidence": 0.45
+ },
+ "UPerNet": {
+  "score": 0.87,
+  "confidence": 0.74
+ },
+ "BCPNN": {
+  "score": 0.28,
+  "confidence": 0.87
+ },
+ "Deep Lambertian Networks": {
+  "score": 0.15,
+  "confidence": 0.92
+ },
+ "Extension neural network": {
+  "score": 0.26,
+  "confidence": 0.88
+ },
+ "Holographic associative memory": {
+  "score": 0.22,
+  "confidence": 0.9
+ },
+ "Hybrid Kohonen self-organizing map": {
+  "score": 0.32,
+  "confidence": 0.84
+ },
+ "Instantaneously trained neural networks": {
+  "score": 0.66,
+  "confidence": 0.66
+ },
+ "Lernmatrix": {
+  "score": 0.51,
+  "confidence": 0.77
+ },
+ "Outstar": {
+  "score": 0.21,
+  "confidence": 0.91
+ },
+ "SNARC": {
+  "score": 0.11,
+  "confidence": 0.95
+ },
+ "Leabra": {
+  "score": 0.26,
+  "confidence": 0.88
+ },
+ "Spatial neural network": {
+  "score": 0.49,
+  "confidence": 0.76
+ },
+ "RAMnets": {
+  "score": 0.3,
+  "confidence": 0.86
+ },
+ "Unorganised machine": {
+  "score": 0.26,
+  "confidence": 0.88
+ },
+ "CoDi": {
+  "score": 0.36,
+  "confidence": 0.82
+ },
+ "Neural modeling fields": {
+  "score": 0.52,
+  "confidence": 0.74
+ },
+ "S5": {
+  "score": 0.54,
+  "confidence": 0.75
+ },
+ "APPNP": {
+  "score": 0.4,
+  "confidence": 0.81
+ },
+ "AutoInt": {
+  "score": 0.59,
+  "confidence": 0.71
+ },
+ "BEGAN": {
+  "score": 0.97,
+  "confidence": 0.72
+ },
+ "Brain-State-in-a-Box": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "Branchformer": {
+  "score": 0.57,
+  "confidence": 0.72
+ },
+ "CaiT": {
+  "score": 0.66,
+  "confidence": 0.74
+ },
+ "ChebNet": {
+  "score": 0.61,
+  "confidence": 0.7
+ },
+ "Cognitron": {
+  "score": 0.3,
+  "confidence": 0.86
+ },
+ "ContextNet": {
+  "score": 0.23,
+  "confidence": 0.9
+ },
+ "DGCNN": {
+  "score": 0.72,
+  "confidence": 0.74
+ },
+ "DimeNet": {
+  "score": 0.47,
+  "confidence": 0.77
+ },
+ "E-Branchformer": {
+  "score": 0.36,
+  "confidence": 0.82
+ },
+ "FEDformer": {
+  "score": 0.46,
+  "confidence": 0.78
+ },
+ "FFJORD": {
+  "score": 0.55,
+  "confidence": 0.73
+ },
+ "Funnel Transformer": {
+  "score": 0.59,
+  "confidence": 0.7
+ },
+ "Fuzzy ARTMAP": {
+  "score": 0.37,
+  "confidence": 0.82
+ },
+ "Glow-TTS": {
+  "score": 0.97,
+  "confidence": 0.74
+ },
+ "Graph U-Net": {
+  "score": 0.75,
+  "confidence": 0.72
+ },
+ "Griffin": {
+  "score": 0.6,
+  "confidence": 0.71
+ },
+ "Heterogeneous Graph Transformer": {
+  "score": 0.74,
+  "confidence": 0.74
+ },
+ "Jasper": {
+  "score": 0.72,
+  "confidence": 0.64
+ },
+ "LeViT": {
+  "score": 0.86,
+  "confidence": 0.76
+ },
+ "MelGAN": {
+  "score": 1.17,
+  "confidence": 0.74
+ },
+ "PSPNet": {
+  "score": 1.12,
+  "confidence": 0.74
+ },
+ "PatchTST": {
+  "score": 0.67,
+  "confidence": 0.68
+ },
+ "Point Transformer": {
+  "score": 0.9,
+  "confidence": 0.74
+ },
+ "PointCNN": {
+  "score": 0.74,
+  "confidence": 0.76
+ },
+ "Principal Neighbourhood Aggregation": {
+  "score": 0.41,
+  "confidence": 0.8
+ },
+ "QuartzNet": {
+  "score": 0.74,
+  "confidence": 0.74
+ },
+ "SchNet": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ "Squeezeformer": {
+  "score": 0.79,
+  "confidence": 0.76
+ },
+ "TimesNet": {
+  "score": 0.72,
+  "confidence": 0.72
+ },
+ "VoVNet": {
+  "score": 0.84,
+  "confidence": 0.76
+ },
+ "VoxNet": {
+  "score": 0.88,
+  "confidence": 0.76
+ },
+ "DMNet": {
+  "score": 0.62,
+  "confidence": 0.7
+ },
+ "DNLNet": {
+  "score": 0.29,
+  "confidence": 0.86
+ },
+ "HardCoRe-NAS": {
+  "score": 0.26,
+  "confidence": 0.89
+ },
+ "HGNet": {
+  "score": 1.04,
+  "confidence": 0.48
+ },
+ "iFormer": {
+  "score": 0.63,
+  "confidence": 0.7
+ },
+ "ISANet": {
+  "score": 0.24,
+  "confidence": 0.9
+ },
+ "K-Net": {
+  "score": 0.57,
+  "confidence": 0.72
+ },
+ "PP-LCNetV2": {
+  "score": 0.71,
+  "confidence": 0.74
+ },
+ "PSANet": {
+  "score": 0.52,
+  "confidence": 0.76
+ },
+ "RDNet": {
+  "score": 0.83,
+  "confidence": 0.61
+ },
+ "RepGhost": {
+  "score": 0.93,
+  "confidence": 0.53
+ },
+ "RepViT": {
+  "score": 0.68,
+  "confidence": 0.74
+ },
+ "ReXNet": {
+  "score": 0.76,
+  "confidence": 0.76
+ },
+ "SAN": {
+  "score": 2.37,
+  "confidence": 0.2
+ },
+ "SegNeXt": {
+  "score": 0.94,
+  "confidence": 0.71
+ },
+ "SelecSLS": {
+  "score": 0.43,
+  "confidence": 0.8
+ },
+ "SETR": {
+  "score": 1.24,
+  "confidence": 0.7
+ },
+ "SHViT": {
+  "score": 1.52,
+  "confidence": 0.21
+ },
+ "StarNet": {
+  "score": 0.33,
+  "confidence": 0.83
+ },
+ "STDC": {
+  "score": 0.26,
+  "confidence": 0.88
+ },
+ "SwiftFormer": {
+  "score": 0.49,
+  "confidence": 0.77
+ },
+ "TinyViT": {
+  "score": 0.88,
+  "confidence": 0.78
+ },
+ "TinyNeXt": {
+  "score": 1.01,
+  "confidence": 0.74
+ },
+ "TNT": {
+  "score": 2.64,
+  "confidence": 0.0
+ },
+ "TResNet": {
+  "score": 0.82,
+  "confidence": 0.78
+ },
+ "Visformer": {
+  "score": 0.76,
+  "confidence": 0.71
+ },
+ "ViTamin": {
+  "score": 1.49,
+  "confidence": 0.24
+ },
+ "VOLO": {
+  "score": 1.57,
+  "confidence": 0.58
+ },
+ "VPD": {
+  "score": 0.31,
+  "confidence": 0.84
+ },
+ "XCiT": {
+  "score": 0.43,
+  "confidence": 0.8
+ },
+ "WaveGrad": {
+  "score": 0.7,
+  "confidence": 0.74
+ },
+ "iTransformer": {
+  "score": 0.89,
+  "confidence": 0.75
+ },
+ "xDeepFM": {
+  "score": 0.84,
+  "confidence": 0.73
+ },
+ "Crossformer": {
+  "score": 0.73,
+  "confidence": 0.73
+ },
+ "DLinear": {
+  "score": 0.6,
+  "confidence": 0.7
+ },
+ "ETSformer": {
+  "score": 0.36,
+  "confidence": 0.83
+ },
+ "FreTS": {
+  "score": 0.36,
+  "confidence": 0.82
+ },
+ "KANAD": {
+  "score": 1.95,
+  "confidence": 0.04
+ },
+ "Koopa": {
+  "score": 1.15,
+  "confidence": 0.4
+ },
+ "MICN": {
+  "score": 0.17,
+  "confidence": 0.92
+ },
+ "MSGNet": {
+  "score": 0.45,
+  "confidence": 0.77
+ },
+ "MultiPatchFormer": {
+  "score": 0.4,
+  "confidence": 0.81
+ },
+ "Nonstationary Transformer": {
+  "score": 0.42,
+  "confidence": 0.8
+ },
+ "PAttn": {
+  "score": 1.98,
+  "confidence": 0.34
+ },
+ "Pyraformer": {
+  "score": 0.48,
+  "confidence": 0.77
+ },
+ "SCINet": {
+  "score": 0.43,
+  "confidence": 0.8
+ },
+ "SegRNN": {
+  "score": 0.33,
+  "confidence": 0.84
+ },
+ "TSMixer": {
+  "score": 0.67,
+  "confidence": 0.74
+ },
+ "TiDE": {
+  "score": 0.58,
+  "confidence": 0.72
+ },
+ "TimeFilter": {
+  "score": 0.32,
+  "confidence": 0.86
+ },
+ "TimeMixer": {
+  "score": 0.62,
+  "confidence": 0.71
+ },
+ "TimeXer": {
+  "score": 0.44,
+  "confidence": 0.78
+ },
+ "WPMixer": {
+  "score": 0.36,
+  "confidence": 0.83
+ },
+ "CPUBone": {
+  "score": 0.21,
+  "confidence": 0.87
+ },
+ "CSATv2": {
+  "score": 0.53,
+  "confidence": 0.74
  }
 }

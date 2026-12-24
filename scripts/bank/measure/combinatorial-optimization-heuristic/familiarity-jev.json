@@ -762,5 +762,317 @@
  "Very large-scale neighborhood search": {
   "score": 0.78,
   "confidence": 0.74
+ },
+ "Campbell-Dudek-Smith heuristic": {
+  "score": 0.55,
+  "confidence": 0.74
+ },
+ "Coefficient diving": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "Distance induced neighborhood search": {
+  "score": 0.31,
+  "confidence": 0.86
+ },
+ "Feasibility jump": {
+  "score": 0.5,
+  "confidence": 0.75
+ },
+ "Fisher-Jaikumar algorithm": {
+  "score": 0.4,
+  "confidence": 0.81
+ },
+ "Guided diving": {
+  "score": 0.45,
+  "confidence": 0.77
+ },
+ "Guillotine algorithm": {
+  "score": 0.89,
+  "confidence": 0.74
+ },
+ "Hierarchical Bayesian optimization algorithm": {
+  "score": 0.43,
+  "confidence": 0.8
+ },
+ "Linkage tree genetic algorithm": {
+  "score": 0.41,
+  "confidence": 0.81
+ },
+ "Maximal rectangles": {
+  "score": 0.67,
+  "confidence": 0.67
+ },
+ "Most work remaining": {
+  "score": 1.14,
+  "confidence": 0.58
+ },
+ "MIMIC": {
+  "score": 0.33,
+  "confidence": 0.84
+ },
+ "Next-fit decreasing height": {
+  "score": 0.8,
+  "confidence": 0.72
+ },
+ "Novelty+": {
+  "score": 0.52,
+  "confidence": 0.75
+ },
+ "POPMUSIC": {
+  "score": 0.46,
+  "confidence": 0.78
+ },
+ "Palmer's heuristic": {
+  "score": 0.67,
+  "confidence": 0.67
+ },
+ "PartialCol": {
+  "score": 0.77,
+  "confidence": 0.64
+ },
+ "Petal algorithm": {
+  "score": 0.36,
+  "confidence": 0.8
+ },
+ "PAWS": {
+  "score": 0.45,
+  "confidence": 0.78
+ },
+ "Route-first cluster-second": {
+  "score": 1.07,
+  "confidence": 0.72
+ },
+ "Scaling and probabilistic smoothing": {
+  "score": 0.35,
+  "confidence": 0.83
+ },
+ "Shift-and-propagate": {
+  "score": 0.48,
+  "confidence": 0.78
+ },
+ "Univariate marginal distribution algorithm (UMDA)": {
+  "score": 0.59,
+  "confidence": 0.71
+ },
+ "probSAT": {
+  "score": 0.73,
+  "confidence": 0.71
+ },
+ "Step counting hill climbing": {
+  "score": 0.76,
+  "confidence": 0.62
+ },
+ "NEH heuristic": {
+  "score": 0.61,
+  "confidence": 0.7
+ },
+ "Novelty": {
+  "score": 0.88,
+  "confidence": 0.57
+ },
+ "Proximity search": {
+  "score": 1.11,
+  "confidence": 0.62
+ },
+ "Relaxation induced neighborhood search": {
+  "score": 0.65,
+  "confidence": 0.68
+ },
+ "Skyline algorithm": {
+  "score": 0.55,
+  "confidence": 0.71
+ },
+ "Smallest-last ordering": {
+  "score": 0.89,
+  "confidence": 0.74
+ },
+ "TabuCol": {
+  "score": 0.81,
+  "confidence": 0.7
+ },
+ "Welsh–Powell algorithm": {
+  "score": 1.05,
+  "confidence": 0.78
+ },
+ "Bacterial foraging optimization": {
+  "score": 0.6,
+  "confidence": 0.7
+ },
+ "Convex hull insertion": {
+  "score": 1.02,
+  "confidence": 0.72
+ },
+ "Cross-exchange": {
+  "score": 1.18,
+  "confidence": 0.7
+ },
+ "Gravitational search algorithm": {
+  "score": 0.77,
+  "confidence": 0.78
+ },
+ "Multilevel graph partitioning": {
+  "score": 1.38,
+  "confidence": 0.69
+ },
+ "Spectral bisection": {
+  "score": 1.06,
+  "confidence": 0.74
+ },
+ "Steady-state genetic algorithm": {
+  "score": 1.16,
+  "confidence": 0.72
+ },
+ "Survey propagation": {
+  "score": 0.62,
+  "confidence": 0.69
+ },
+ "CMA-ES": {
+  "score": 0.89,
+  "confidence": 0.78
+ },
+ "Hill climbing with learning": {
+  "score": 1.16,
+  "confidence": 0.65
+ },
+ "Secretary bird optimization algorithm": {
+  "score": 0.28,
+  "confidence": 0.87
+ },
+ "Stochastic tunneling": {
+  "score": 0.41,
+  "confidence": 0.81
+ },
+ "Dujiangyan Irrigation System": {
+  "score": 0.06,
+  "confidence": 0.99
+ },
+ "BRKGA": {
+  "score": 0.7,
+  "confidence": 0.76
+ },
+ "Robust tabu search": {
+  "score": 0.85,
+  "confidence": 0.7
+ },
+ "Space-filling curve heuristic": {
+  "score": 1.23,
+  "confidence": 0.7
+ },
+ "Variable neighbourhood descent": {
+  "score": 1.19,
+  "confidence": 0.76
+ },
+ "Probabilistic Incremental Program Evolution": {
+  "score": 0.24,
+  "confidence": 0.89
+ },
+ "Probability Collectives": {
+  "score": 0.52,
+  "confidence": 0.76
+ },
+ "Selfish Gene Algorithm": {
+  "score": 0.62,
+  "confidence": 0.7
+ },
+ "First Fit Decreasing": {
+  "score": 2.19,
+  "confidence": 0.68
+ },
+ "k-opt": {
+  "score": 2.24,
+  "confidence": 0.64
+ },
+ "Best-fit bin packing": {
+  "score": 2.55,
+  "confidence": 0.61
+ },
+ "Multi-start local search": {
+  "score": 1.63,
+  "confidence": 0.64
+ },
+ "Bayesian optimization algorithm": {
+  "score": 0.91,
+  "confidence": 0.8
+ },
+ "Best-fit decreasing": {
+  "score": 2.12,
+  "confidence": 0.68
+ },
+ "Shortest processing time (SPT)": {
+  "score": 2.02,
+  "confidence": 0.45
+ },
+ "Worst-fit": {
+  "score": 1.89,
+  "confidence": 0.43
+ },
+ "Earliest due date (EDD)": {
+  "score": 2.06,
+  "confidence": 0.58
+ },
+ "Longest processing time (LPT)": {
+  "score": 1.65,
+  "confidence": 0.62
+ },
+ "Chained Lin-Kernighan": {
+  "score": 0.7,
+  "confidence": 0.65
+ },
+ "Nearest insertion": {
+  "score": 1.9,
+  "confidence": 0.7
+ },
+ "Parallel tempering": {
+  "score": 1.43,
+  "confidence": 0.71
+ },
+ "Sweep algorithm": {
+  "score": 1.37,
+  "confidence": 0.63
+ },
+ "2-opt*": {
+  "score": 0.99,
+  "confidence": 0.72
+ },
+ "Adaptive Novelty+": {
+  "score": 0.46,
+  "confidence": 0.78
+ },
+ "Apparent tardiness cost": {
+  "score": 0.92,
+  "confidence": 0.66
+ },
+ "Bottom-left heuristic": {
+  "score": 1.16,
+  "confidence": 0.75
+ },
+ "Bottom-left-fill": {
+  "score": 0.98,
+  "confidence": 0.74
+ },
+ "Compact genetic algorithm": {
+  "score": 0.71,
+  "confidence": 0.75
+ },
+ "Critical ratio": {
+  "score": 1.69,
+  "confidence": 0.54
+ },
+ "DSatur": {
+  "score": 1.03,
+  "confidence": 0.8
+ },
+ "Extended compact genetic algorithm": {
+  "score": 0.47,
+  "confidence": 0.78
+ },
+ "Leiden algorithm": {
+  "score": 1.1,
+  "confidence": 0.7
+ },
+ "Local branching": {
+  "score": 0.96,
+  "confidence": 0.74
  }
 }

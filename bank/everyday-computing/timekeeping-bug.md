@@ -6,6 +6,7 @@ id: timekeeping-bug · domain: everyday-computing · status: approved
 - Year 2000 problem | Y2K | Millennium bug | Y2K bug | Y2K problem | Ytwok | Y2K computer bug | Millenium Bug | Y2K glitch | Y2K error | Century date change | Millennium computer bug (auto)
 - Year 2038 problem | Y2038 | Y2038 problem | 2038 problem | Y2K38 | Epochalypse | 2038 bug | 32-bit timestamp overflow | Unix epoch overflow | Unix 2038 problem | Y2.038k | Y2.038K bug | Y2K038 | Friday the 13th bug | Friday the thirteenth bug | Friday 13th bug | Friday 13 bug | Y2.038K problem | Unix 2038 | Unix Millennium Bug | 32-bit Unix time overflow | Unix Year 2038 problem | Y2K38 superbug | Cassandra TTL 2038 problem | MySQL TIMESTAMP 2038 limit (auto)
 - Patriot missile failure at Dhahran | Patriot missile Dhahran failure | Patriot missile bug (auto)
+- leap year bug (auto)
 
 ## Null pointer exception
 - Excel 1900 leap year bug | Excel 1900 date bug | Excel leap year bug (auto)
@@ -16,8 +17,11 @@ id: timekeeping-bug · domain: everyday-computing · status: approved
 - Zune leap-year freeze | Zune bug | Zune 30 bug | Zune leap year bug | Zune freeze | Zune 30 leap-year freeze | Zune 30 (auto)
 - 2106 problem | Y2106 | Y2106 problem (auto)
 - Year 2000 leap year problem (auto)
-- leap year bug (auto)
 - Year 2020 problem (auto)
+- Patriot missile failure (auto)
+- iOS New Year's alarm bug | iPhone New Year alarm bug (auto)
+- Unix billennium (auto)
+- Linux 208-day bug (auto)
 
 ## Memory leak
 - Year 0 problem (auto)
@@ -29,7 +33,6 @@ id: timekeeping-bug · domain: everyday-computing · status: approved
 - Azure leap day outage | Azure leap day outage 2012 (auto)
 - ISO week-year bug (auto)
 - jiffies wraparound | Linux 497-day jiffies wraparound (auto)
-- Patriot missile failure (auto)
 
 ## Race condition
 - Year 2010 problem | Y2K10 bug (auto)
@@ -39,22 +42,6 @@ id: timekeeping-bug · domain: everyday-computing · status: approved
 - Year 2011 problem | Y1C problem (auto)
 - HFS 2040 problem (auto)
 - Qantas Amadeus leap second outage (auto)
-- 2004 Los Angeles air traffic control outage | 2004 Los Angeles air traffic control shutdown (auto)
-- Deep Impact time overflow | Deep Impact spacecraft time overflow (auto)
-- HPE SSD 32,768-hour bug (auto)
-- HPE SSD 40,000-hour bug (auto)
-- Showa 100 problem (auto)
-- gpsd 2021 rollover bug | gpsd October 2021 rollover bug (auto)
-- iOS New Year's alarm bug | iPhone New Year alarm bug (auto)
-- Boeing 787 51-day bug (auto)
-- Crucial M4 5184-hour bug (auto)
-- TomTom leap year bug (auto)
-- Unix billennium (auto)
-- GPS week rollover (2038) | 2038 GPS week rollover (auto)
-- OpenVMS 10,000-day bug (auto)
-- Year 2040 problem (auto)
-- Year 2079 problem (auto)
-- iOS 6 Do Not Disturb bug (auto)
 
 ## Heisenbug
 - Y2K22 bug | Y2K22 | Y22K | Y2K22 problem (auto)
@@ -70,7 +57,6 @@ id: timekeeping-bug · domain: everyday-computing · status: approved
 - Year 2262 problem | Y2262 problem (auto)
 - 1989 32,768-day hospital bug (auto)
 - 2016 GPS 13-microsecond anomaly | 2016 GPS 13-microsecond error (auto)
-- Linux 208-day bug (auto)
 - New Zealand fuel pump leap day bug (auto)
 - SpamAssassin 2010 bug (auto)
 - Splunk 2020 timestamp bug (auto)
@@ -88,6 +74,20 @@ id: timekeeping-bug · domain: everyday-computing · status: approved
 - DATE75 (auto)
 - Honda clock bug (auto)
 - Year 292,277,026,596 problem (auto)
+- 2004 Los Angeles air traffic control outage | 2004 Los Angeles air traffic control shutdown (auto)
+- Deep Impact time overflow | Deep Impact spacecraft time overflow (auto)
+- HPE SSD 32,768-hour bug (auto)
+- HPE SSD 40,000-hour bug (auto)
+- Showa 100 problem (auto)
+- gpsd 2021 rollover bug | gpsd October 2021 rollover bug (auto)
+- Boeing 787 51-day bug (auto)
+- Crucial M4 5184-hour bug (auto)
+- TomTom leap year bug (auto)
+- GPS week rollover (2038) | 2038 GPS week rollover (auto)
+- OpenVMS 10,000-day bug (auto)
+- Year 2040 problem (auto)
+- Year 2079 problem (auto)
+- iOS 6 Do Not Disturb bug (auto)
 
 ## Bit Flip
 - Windows NT 49.7-day rollover

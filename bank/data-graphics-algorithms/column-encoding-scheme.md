@@ -14,7 +14,6 @@ id: column-encoding-scheme · domain: data-graphics-algorithms · status: approv
 - variable-byte encoding | VByte (auto)
 - Gorilla (auto)
 - Plain (auto)
-- Zigzag encoding (auto)
 - Varint encoding (auto)
 
 ## Memory leak
@@ -32,11 +31,7 @@ id: column-encoding-scheme · domain: data-graphics-algorithms · status: approv
 - BtrBlocks (auto)
 - DICT_FSST (auto)
 - Elias gamma coding | Elias gamma | gamma coding (auto)
-- Elias delta coding | Elias δ coding (auto)
-- Golomb coding (auto)
-- Byte shuffle (auto)
-- SentinelEncoding (auto)
-- SparseBoolEncoding (auto)
+- Zigzag encoding (auto)
 
 ## Heisenbug
 - T64 (auto)
@@ -102,6 +97,11 @@ id: column-encoding-scheme · domain: data-graphics-algorithms · status: approv
 - Mostly n (auto)
 - SubIntSplitEncoding (auto)
 - decimal-byte-parts (auto)
+- Elias delta coding | Elias δ coding (auto)
+- Golomb coding (auto)
+- Byte shuffle (auto)
+- SentinelEncoding (auto)
+- SparseBoolEncoding (auto)
 
 ## Bit Flip
 - Varint-G8IU

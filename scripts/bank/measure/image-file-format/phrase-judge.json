@@ -13,5 +13,35 @@
   "title": "macpaint",
   "verdict": "own",
   "about": "MacPaint classic Mac drawing app/format"
+ },
+ "DNG": {
+  "title": "digital negative",
+  "verdict": "own",
+  "about": "Adobe's DNG raw photo format"
+ },
+ "PSP": {
+  "title": "paint shop pro",
+  "verdict": "parent",
+  "about": "Paint Shop Pro image editor software"
+ },
+ "Lossless JPEG": {
+  "title": "lossless jpeg",
+  "verdict": "own",
+  "about": "lossless JPEG compression mode/variant"
+ },
+ "KTX2": {
+  "title": "ktx2",
+  "verdict": "own",
+  "about": "KTX2 GPU texture container format"
+ },
+ "Aseprite": {
+  "title": "aseprite",
+  "verdict": "parent",
+  "about": "Aseprite pixel art editor"
+ },
+ "TheDraw Save File": {
+  "title": "thedraw",
+  "verdict": "parent",
+  "about": "TheDraw ANSI art editor"
  }
 }

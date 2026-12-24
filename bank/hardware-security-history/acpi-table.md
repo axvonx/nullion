@@ -31,9 +31,6 @@ id: acpi-table · domain: hardware-security-history · status: approved
 - WDDT | Watchdog Descriptor Table (auto)
 - ACPI RAS Feature Table | 5.2.20. ACPI RAS Feature Table (auto)
 - CRAT | Component Resource Attribute Table (auto)
-- CDIT (auto)
-- RHCT | RISC-V Hart Capabilities Table (auto)
-- IBFT | iSCSI Boot Firmware Table (auto)
 
 ## Heisenbug
 - ERST | record serialization table | Error Record Serialization Table (auto)
@@ -111,6 +108,9 @@ id: acpi-table · domain: hardware-security-history · status: approved
 - XENV (auto)
 - IERS (auto)
 - IRDT (auto)
+- CDIT (auto)
+- RHCT | RISC-V Hart Capabilities Table (auto)
+- IBFT | iSCSI Boot Firmware Table (auto)
 
 ## Bit Flip
 - WPBT

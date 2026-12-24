@@ -8,5 +8,15 @@
   "title": "partial evaluation",
   "verdict": "own",
   "about": "program specialization technique; Futamura projections, compilers from interpreters"
+ },
+ "named return value optimization": {
+  "title": "nrvo",
+  "verdict": "own",
+  "about": "named return value optimization, C++ copy elision"
+ },
+ "niche optimization": {
+  "title": "niche optimization",
+  "verdict": "own",
+  "about": "Rust enum layout using invalid values; niche-filling"
  }
 }

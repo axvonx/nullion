@@ -25,6 +25,7 @@ id: dns-record-type · domain: os-systems · status: approved
 - EUI48 | MAC address (auto)
 - TLSA | TLS association | DANE | DNS-based Authentication of Named Entities (auto)
 - URI | uniform resource identifier | URI record (auto)
+- IPN (auto)
 
 ## Race condition
 - CAA | certification authority authorization | CA authorization | CAA record | DNS Certification Authority Authorization | Certificate Authority Authorization | DNS CAA (auto)
@@ -109,7 +110,6 @@ id: dns-record-type · domain: os-systems · status: approved
   note: RFC 1183's record mapping a name to an X.25 packet-switched network address.
 - DELEG (auto)
 - CLA (auto)
-- IPN (auto)
 
 ## Bit Flip
 - NULL

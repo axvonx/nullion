@@ -546,5 +546,365 @@
  "fgprof": {
   "score": 1.13,
   "confidence": 0.63
+ },
+ "memory_profiler": {
+  "score": 2.8,
+  "confidence": 0.48
+ },
+ "nvprof": {
+  "score": 1.55,
+  "confidence": 0.66
+ },
+ "ruby-prof": {
+  "score": 1.39,
+  "confidence": 0.74
+ },
+ "stackprof": {
+  "score": 1.53,
+  "confidence": 0.64
+ },
+ "uftrace": {
+  "score": 1.4,
+  "confidence": 0.62
+ },
+ "ANTS Performance Profiler": {
+  "score": 1.92,
+  "confidence": 0.67
+ },
+ "ATOM": {
+  "score": 2.75,
+  "confidence": 0.37
+ },
+ "Caliper": {
+  "score": 1.82,
+  "confidence": 0.53
+ },
+ "Clinic.js": {
+  "score": 0.51,
+  "confidence": 0.76
+ },
+ "Google-Wide Profiling": {
+  "score": 0.9,
+  "confidence": 0.68
+ },
+ "NVIDIA Nsight Graphics": {
+  "score": 1.31,
+  "confidence": 0.7
+ },
+ "PIX": {
+  "score": 1.31,
+  "confidence": 0.68
+ },
+ "Radeon GPU Profiler": {
+  "score": 0.79,
+  "confidence": 0.74
+ },
+ "SciTech .NET Memory Profiler": {
+  "score": 1.06,
+  "confidence": 0.74
+ },
+ "Simpleperf": {
+  "score": 1.42,
+  "confidence": 0.58
+ },
+ "Snapdragon Profiler": {
+  "score": 1.41,
+  "confidence": 0.6
+ },
+ "SpeedShop": {
+  "score": 1.5,
+  "confidence": 0.54
+ },
+ "Strobelight": {
+  "score": 1.16,
+  "confidence": 0.43
+ },
+ "easy_profiler": {
+  "score": 1.49,
+  "confidence": 0.55
+ },
+ "gProfiler": {
+  "score": 1.94,
+  "confidence": 0.48
+ },
+ "Vulkan Profiler": {
+  "score": 1.53,
+  "confidence": 0.65
+ },
+ "malt": {
+  "score": 1.25,
+  "confidence": 0.4
+ },
+ "micro-profiler": {
+  "score": 1.28,
+  "confidence": 0.6
+ },
+ "Omnitrace": {
+  "score": 0.94,
+  "confidence": 0.67
+ },
+ "Orbit": {
+  "score": 1.34,
+  "confidence": 0.52
+ },
+ "pLua": {
+  "score": 0.86,
+  "confidence": 0.57
+ },
+ "pyflame": {
+  "score": 1.21,
+  "confidence": 0.75
+ },
+ "traceshark": {
+  "score": 1.87,
+  "confidence": 0.48
+ },
+ "BitDive": {
+  "score": 0.59,
+  "confidence": 0.72
+ },
+ "PyLiveUpdate": {
+  "score": 0.24,
+  "confidence": 0.87
+ },
+ "Test & Performance Tools Platform": {
+  "score": 0.72,
+  "confidence": 0.73
+ },
+ "CUBE": {
+  "score": 1.26,
+  "confidence": 0.34
+ },
+ "Jumpshot": {
+  "score": 1.19,
+  "confidence": 0.42
+ },
+ "KUtrace": {
+  "score": 2.01,
+  "confidence": 0.35
+ },
+ "Optick": {
+  "score": 1.13,
+  "confidence": 0.42
+ },
+ "Remotery": {
+  "score": 0.69,
+  "confidence": 0.67
+ },
+ "ThreadScope": {
+  "score": 1.69,
+  "confidence": 0.6
+ },
+ "Very Sleepy": {
+  "score": 1.95,
+  "confidence": 0.32
+ },
+ "eprof": {
+  "score": 1.95,
+  "confidence": 0.42
+ },
+ "fprof": {
+  "score": 1.37,
+  "confidence": 0.61
+ },
+ "lockstat": {
+  "score": 1.61,
+  "confidence": 0.5
+ },
+ "perfmon2": {
+  "score": 1.83,
+  "confidence": 0.5
+ },
+ "pmu-tools": {
+  "score": 1.27,
+  "confidence": 0.63
+ },
+ "toplev": {
+  "score": 1.89,
+  "confidence": 0.37
+ },
+ "AlgoProf": {
+  "score": 0.48,
+  "confidence": 0.78
+ },
+ "Coz": {
+  "score": 2.27,
+  "confidence": 0.21
+ },
+ "DCPI": {
+  "score": 0.58,
+  "confidence": 0.72
+ },
+ "DJXPerf": {
+  "score": 0.69,
+  "confidence": 0.68
+ },
+ "Open SpeedShop": {
+  "score": 0.56,
+  "confidence": 0.74
+ },
+ "Paradyn": {
+  "score": 1.16,
+  "confidence": 0.65
+ },
+ "Android Studio Profiler": {
+  "score": 2.65,
+  "confidence": 0.52
+ },
+ "BoundsChecker": {
+  "score": 1.75,
+  "confidence": 0.55
+ },
+ "Dr. Memory": {
+  "score": 1.76,
+  "confidence": 0.57
+ },
+ "Eclipse MAT": {
+  "score": 2.44,
+  "confidence": 0.62
+ },
+ "tracemalloc": {
+  "score": 1.89,
+  "confidence": 0.65
+ },
+ "Amazon CodeGuru Profiler": {
+  "score": 1.4,
+  "confidence": 0.73
+ },
+ "Elastic Universal Profiling": {
+  "score": 1.09,
+  "confidence": 0.7
+ },
+ "Google Cloud Profiler": {
+  "score": 1.97,
+  "confidence": 0.68
+ },
+ "Unreal Insights": {
+  "score": 1.67,
+  "confidence": 0.6
+ },
+ "Kokkos Tools": {
+  "score": 0.69,
+  "confidence": 0.65
+ },
+ "memtrail": {
+  "score": 1.13,
+  "confidence": 0.6
+ },
+ "memtt": {
+  "score": 1.68,
+  "confidence": 0.16
+ },
+ "Performance Analyzer": {
+  "score": 0.9,
+  "confidence": 0.73
+ },
+ "Arm Streamline": {
+  "score": 1.33,
+  "confidence": 0.62
+ },
+ "Devel::NYTProf": {
+  "score": 1.81,
+  "confidence": 0.64
+ },
+ "Fil": {
+  "score": 2.92,
+  "confidence": 0.0
+ },
+ "FlameScope": {
+  "score": 1.03,
+  "confidence": 0.65
+ },
+ "NVIDIA Nsight Systems": {
+  "score": 1.98,
+  "confidence": 0.65
+ },
+ "PerfView": {
+  "score": 2.57,
+  "confidence": 0.64
+ },
+ "Perfetto": {
+  "score": 2.24,
+  "confidence": 0.54
+ },
+ "Poor man's profiler": {
+  "score": 1.82,
+  "confidence": 0.46
+ },
+ "SnakeViz": {
+  "score": 1.53,
+  "confidence": 0.66
+ },
+ "XHProf": {
+  "score": 1.96,
+  "confidence": 0.67
+ },
+ "Xperf": {
+  "score": 2.0,
+  "confidence": 0.47
+ },
+ "dotnet-trace": {
+  "score": 1.69,
+  "confidence": 0.6
+ },
+ "QPT": {
+  "score": 1.11,
+  "confidence": 0.45
+ },
+ "RAD Telemetry": {
+  "score": 0.76,
+  "confidence": 0.66
+ },
+ "honest-profiler": {
+  "score": 2.21,
+  "confidence": 0.56
+ },
+ "microprofile": {
+  "score": 0.81,
+  "confidence": 0.61
+ },
+ "mpiP": {
+  "score": 0.98,
+  "confidence": 0.66
+ },
+ "CARM": {
+  "score": 1.41,
+  "confidence": 0.28
+ },
+ "ELuaProfiler": {
+  "score": 0.51,
+  "confidence": 0.76
+ },
+ "Extra-P": {
+  "score": 1.17,
+  "confidence": 0.42
+ },
+ "Linaro Performance Reports": {
+  "score": 0.59,
+  "confidence": 0.71
+ },
+ "MAQAO": {
+  "score": 0.52,
+  "confidence": 0.76
+ },
+ "MERIC": {
+  "score": 1.89,
+  "confidence": 0.29
+ },
+ "OPARI2": {
+  "score": 0.23,
+  "confidence": 0.89
+ },
+ "loli_profiler": {
+  "score": 0.75,
+  "confidence": 0.62
+ },
+ "ofxTimeMeasurements": {
+  "score": 0.77,
+  "confidence": 0.74
+ },
+ "Radeon Compute Profiler": {
+  "score": 0.34,
+  "confidence": 0.84
  }
 }

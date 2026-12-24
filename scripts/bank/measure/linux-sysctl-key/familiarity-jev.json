@@ -722,5 +722,545 @@
  "kernel.numa_balancing_promote_rate_limit_MBps": {
   "score": 0.4,
   "confidence": 0.8
+ },
+ "kernel.random.entropy_avail": {
+  "score": 2.02,
+  "confidence": 0.45
+ },
+ "kernel.random.uuid": {
+  "score": 1.85,
+  "confidence": 0.45
+ },
+ "net.bridge.bridge-nf-call-ip6tables": {
+  "score": 0.92,
+  "confidence": 0.67
+ },
+ "net.ipv4.conf.all.accept_source_route": {
+  "score": 1.41,
+  "confidence": 0.62
+ },
+ "net.ipv4.conf.all.arp_announce": {
+  "score": 1.53,
+  "confidence": 0.6
+ },
+ "net.ipv4.conf.all.arp_ignore": {
+  "score": 1.33,
+  "confidence": 0.62
+ },
+ "net.ipv4.conf.all.log_martians": {
+  "score": 1.71,
+  "confidence": 0.53
+ },
+ "net.ipv4.conf.all.proxy_arp": {
+  "score": 0.92,
+  "confidence": 0.66
+ },
+ "net.ipv4.conf.all.send_redirects": {
+  "score": 2.17,
+  "confidence": 0.54
+ },
+ "net.ipv4.neigh.default.gc_thresh1": {
+  "score": 0.72,
+  "confidence": 0.66
+ },
+ "net.ipv6.bindv6only": {
+  "score": 1.41,
+  "confidence": 0.64
+ },
+ "net.ipv6.conf.all.use_tempaddr": {
+  "score": 1.05,
+  "confidence": 0.68
+ },
+ "net.netfilter.nf_conntrack_tcp_timeout_established": {
+  "score": 1.36,
+  "confidence": 0.62
+ },
+ "reboot-cmd": {
+  "score": 0.62,
+  "confidence": 0.7
+ },
+ "sched_schedstats": {
+  "score": 0.89,
+  "confidence": 0.67
+ },
+ "sched_util_clamp_min": {
+  "score": 0.82,
+  "confidence": 0.58
+ },
+ "shm_rmid_forced": {
+  "score": 1.25,
+  "confidence": 0.66
+ },
+ "fs.file-nr": {
+  "score": 2.42,
+  "confidence": 0.64
+ },
+ "fs.mqueue.msg_max": {
+  "score": 0.68,
+  "confidence": 0.66
+ },
+ "kernel.sched_autogroup_enabled": {
+  "score": 1.27,
+  "confidence": 0.68
+ },
+ "kernel.sched_rt_runtime_us": {
+  "score": 1.24,
+  "confidence": 0.68
+ },
+ "net.core.busy_poll": {
+  "score": 1.17,
+  "confidence": 0.66
+ },
+ "net.core.netdev_budget": {
+  "score": 1.38,
+  "confidence": 0.6
+ },
+ "net.ipv4.ip_unprivileged_port_start": {
+  "score": 1.91,
+  "confidence": 0.48
+ },
+ "net.ipv4.tcp_ecn": {
+  "score": 1.85,
+  "confidence": 0.51
+ },
+ "net.ipv4.tcp_window_scaling": {
+  "score": 2.21,
+  "confidence": 0.56
+ },
+ "net.ipv4.tcp_congestion_control": {
+  "score": 2.61,
+  "confidence": 0.7
+ },
+ "net.bridge.bridge-nf-call-iptables": {
+  "score": 1.53,
+  "confidence": 0.6
+ },
+ "net.ipv4.conf.all.rp_filter": {
+  "score": 2.26,
+  "confidence": 0.57
+ },
+ "net.ipv6.conf.all.accept_ra": {
+  "score": 1.38,
+  "confidence": 0.65
+ },
+ "net.ipv6.conf.all.disable_ipv6": {
+  "score": 2.42,
+  "confidence": 0.62
+ },
+ "net.ipv6.conf.all.forwarding": {
+  "score": 1.99,
+  "confidence": 0.47
+ },
+ "protected_hardlinks": {
+  "score": 1.41,
+  "confidence": 0.64
+ },
+ "protected_regular": {
+  "score": 1.24,
+  "confidence": 0.68
+ },
+ "sched_energy_aware": {
+  "score": 1.03,
+  "confidence": 0.67
+ },
+ "fs.inotify.max_user_instances": {
+  "score": 1.11,
+  "confidence": 0.7
+ },
+ "net.core.rmem_default": {
+  "score": 2.08,
+  "confidence": 0.5
+ },
+ "net.core.wmem_default": {
+  "score": 1.85,
+  "confidence": 0.5
+ },
+ "net.ipv4.icmp_echo_ignore_broadcasts": {
+  "score": 1.59,
+  "confidence": 0.57
+ },
+ "net.ipv4.ip_nonlocal_bind": {
+  "score": 1.53,
+  "confidence": 0.61
+ },
+ "net.ipv4.tcp_max_syn_backlog": {
+  "score": 2.46,
+  "confidence": 0.68
+ },
+ "net.ipv4.tcp_rmem": {
+  "score": 2.41,
+  "confidence": 0.64
+ },
+ "net.ipv4.tcp_wmem": {
+  "score": 2.21,
+  "confidence": 0.56
+ },
+ "vm.laptop_mode": {
+  "score": 1.32,
+  "confidence": 0.65
+ },
+ "fs.aio-nr": {
+  "score": 1.12,
+  "confidence": 0.67
+ },
+ "fs.lease-break-time": {
+  "score": 0.78,
+  "confidence": 0.6
+ },
+ "fs.leases-enable": {
+  "score": 0.86,
+  "confidence": 0.68
+ },
+ "fs.overflowuid": {
+  "score": 0.95,
+  "confidence": 0.66
+ },
+ "kernel.keys.gc_delay": {
+  "score": 0.77,
+  "confidence": 0.62
+ },
+ "kernel.random.boot_id": {
+  "score": 1.95,
+  "confidence": 0.46
+ },
+ "net.ipv4.tcp_max_tw_buckets": {
+  "score": 1.69,
+  "confidence": 0.55
+ },
+ "net.ipv4.tcp_notsent_lowat": {
+  "score": 0.7,
+  "confidence": 0.66
+ },
+ "net.ipv4.tcp_sack": {
+  "score": 2.4,
+  "confidence": 0.63
+ },
+ "net.ipv4.tcp_slow_start_after_idle": {
+  "score": 1.05,
+  "confidence": 0.66
+ },
+ "abi.sve_default_vector_length": {
+  "score": 0.15,
+  "confidence": 0.94
+ },
+ "dev.tty.legacy_tiocsti": {
+  "score": 0.33,
+  "confidence": 0.84
+ },
+ "fs.dir-notify-enable": {
+  "score": 0.84,
+  "confidence": 0.67
+ },
+ "fs.mqueue.msgsize_max": {
+  "score": 0.66,
+  "confidence": 0.66
+ },
+ "fs.mqueue.queues_max": {
+  "score": 0.67,
+  "confidence": 0.66
+ },
+ "fs.nfs.nlm_grace_period": {
+  "score": 0.43,
+  "confidence": 0.8
+ },
+ "fs.nfs.nlm_tcpport": {
+  "score": 0.57,
+  "confidence": 0.72
+ },
+ "kernel.keys.maxkeys": {
+  "score": 0.74,
+  "confidence": 0.63
+ },
+ "kernel.keys.root_maxbytes": {
+  "score": 0.62,
+  "confidence": 0.69
+ },
+ "kernel.seccomp.actions_avail": {
+  "score": 0.56,
+  "confidence": 0.73
+ },
+ "kernel.seccomp.actions_logged": {
+  "score": 0.6,
+  "confidence": 0.7
+ },
+ "net.core.bpf_jit_harden": {
+  "score": 0.8,
+  "confidence": 0.7
+ },
+ "net.core.busy_read": {
+  "score": 1.0,
+  "confidence": 0.64
+ },
+ "net.core.rps_sock_flow_entries": {
+  "score": 0.94,
+  "confidence": 0.67
+ },
+ "net.ipv4.conf.all.route_localnet": {
+  "score": 0.79,
+  "confidence": 0.6
+ },
+ "net.ipv4.neigh.default.base_reachable_time_ms": {
+  "score": 0.8,
+  "confidence": 0.6
+ },
+ "net.ipv6.anycast_src_echo_reply": {
+  "score": 0.24,
+  "confidence": 0.89
+ },
+ "net.ipv6.fib_multipath_hash_policy": {
+  "score": 0.62,
+  "confidence": 0.7
+ },
+ "net.ipv6.icmp.ratelimit": {
+  "score": 1.57,
+  "confidence": 0.6
+ },
+ "net.ipv6.ip_nonlocal_bind": {
+  "score": 1.24,
+  "confidence": 0.68
+ },
+ "net.ipv6.route.gc_thresh": {
+  "score": 0.7,
+  "confidence": 0.67
+ },
+ "net.mpls.platform_labels": {
+  "score": 0.33,
+  "confidence": 0.84
+ },
+ "net.mptcp.enabled": {
+  "score": 0.94,
+  "confidence": 0.69
+ },
+ "net.netfilter.nf_conntrack_acct": {
+  "score": 0.71,
+  "confidence": 0.65
+ },
+ "net.netfilter.nf_conntrack_checksum": {
+  "score": 0.9,
+  "confidence": 0.68
+ },
+ "net.netfilter.nf_conntrack_count": {
+  "score": 1.51,
+  "confidence": 0.6
+ },
+ "net.netfilter.nf_conntrack_events": {
+  "score": 1.0,
+  "confidence": 0.69
+ },
+ "net.netfilter.nf_conntrack_log_invalid": {
+  "score": 0.59,
+  "confidence": 0.72
+ },
+ "net.netfilter.nf_conntrack_tcp_be_liberal": {
+  "score": 0.53,
+  "confidence": 0.74
+ },
+ "net.netfilter.nf_conntrack_tcp_loose": {
+  "score": 1.08,
+  "confidence": 0.66
+ },
+ "net.netfilter.nf_conntrack_timestamp": {
+  "score": 0.58,
+  "confidence": 0.72
+ },
+ "net.sctp.auth_enable": {
+  "score": 0.4,
+  "confidence": 0.82
+ },
+ "net.sctp.hb_interval": {
+  "score": 0.5,
+  "confidence": 0.75
+ },
+ "net.sctp.rto_initial": {
+  "score": 0.39,
+  "confidence": 0.82
+ },
+ "net.unix.max_dgram_qlen": {
+  "score": 0.83,
+  "confidence": 0.59
+ },
+ "sunrpc.rpc_debug": {
+  "score": 0.62,
+  "confidence": 0.69
+ },
+ "sunrpc.tcp_slot_table_entries": {
+  "score": 0.32,
+  "confidence": 0.85
+ },
+ "sched_util_clamp_min_rt_default": {
+  "score": 0.4,
+  "confidence": 0.8
+ },
+ "max_rcu_stall_to_panic": {
+  "score": 0.41,
+  "confidence": 0.8
+ },
+ "mem_profiling": {
+  "score": 0.76,
+  "confidence": 0.62
+ },
+ "movable_gigantic_pages": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ "nmi_wd_lpm_factor": {
+  "score": 0.21,
+  "confidence": 0.92
+ },
+ "nr_trim_pages": {
+  "score": 0.3,
+  "confidence": 0.86
+ },
+ "unaligned-trap": {
+  "score": 1.34,
+  "confidence": 0.6
+ },
+ "debug.kprobes-optimization": {
+  "score": 0.59,
+  "confidence": 0.71
+ },
+ "dev.cdrom.autoclose": {
+  "score": 1.16,
+  "confidence": 0.65
+ },
+ "net.ipv6.auto_flowlabels": {
+  "score": 0.68,
+  "confidence": 0.67
+ },
+ "net.ipv6.flowlabel_consistency": {
+  "score": 0.27,
+  "confidence": 0.87
+ },
+ "net.ipv6.idgen_retries": {
+  "score": 0.63,
+  "confidence": 0.7
+ },
+ "net.ipv6.seg6_flowlabel": {
+  "score": 0.51,
+  "confidence": 0.76
+ },
+ "net.mptcp.add_addr_timeout": {
+  "score": 0.29,
+  "confidence": 0.86
+ },
+ "net.mptcp.checksum_enabled": {
+  "score": 0.49,
+  "confidence": 0.77
+ },
+ "net.mptcp.scheduler": {
+  "score": 0.46,
+  "confidence": 0.78
+ },
+ "net.sctp.addip_enable": {
+  "score": 0.33,
+  "confidence": 0.84
+ },
+ "vm.cmm_pages": {
+  "score": 1.04,
+  "confidence": 0.48
+ },
+ "vm.cmm_timeout": {
+  "score": 0.57,
+  "confidence": 0.73
+ },
+ "dev.cdrom.autoeject": {
+  "score": 1.34,
+  "confidence": 0.66
+ },
+ "dev.hpet.max-user-freq": {
+  "score": 0.35,
+  "confidence": 0.84
+ },
+ "dev.scsi.logging_level": {
+  "score": 0.91,
+  "confidence": 0.56
+ },
+ "user.max_cgroup_namespaces": {
+  "score": 0.4,
+  "confidence": 0.8
+ },
+ "user.max_mnt_namespaces": {
+  "score": 0.58,
+  "confidence": 0.7
+ },
+ "user.max_net_namespaces": {
+  "score": 0.95,
+  "confidence": 0.53
+ },
+ "user.max_pid_namespaces": {
+  "score": 0.67,
+  "confidence": 0.67
+ },
+ "user.max_uts_namespaces": {
+  "score": 0.85,
+  "confidence": 0.67
+ },
+ "abi.cp15_barrier": {
+  "score": 0.19,
+  "confidence": 0.9
+ },
+ "abi.riscv_v_default_allow": {
+  "score": 0.09,
+  "confidence": 0.96
+ },
+ "abi.setend": {
+  "score": 0.97,
+  "confidence": 0.52
+ },
+ "abi.sme_default_vector_length": {
+  "score": 0.14,
+  "confidence": 0.94
+ },
+ "abi.swp": {
+  "score": 1.7,
+  "confidence": 0.18
+ },
+ "abi.tagged_addr_disabled": {
+  "score": 0.48,
+  "confidence": 0.78
+ },
+ "dev.cdrom.check_media": {
+  "score": 0.89,
+  "confidence": 0.66
+ },
+ "dev.cdrom.info": {
+  "score": 1.01,
+  "confidence": 0.68
+ },
+ "dev.i915.oa_max_sample_rate": {
+  "score": 0.18,
+  "confidence": 0.92
+ },
+ "dev.i915.perf_stream_paranoid": {
+  "score": 0.36,
+  "confidence": 0.82
+ },
+ "fs.fuse.max_pages_limit": {
+  "score": 0.4,
+  "confidence": 0.8
+ },
+ "fs.xfs.error_level": {
+  "score": 0.38,
+  "confidence": 0.84
+ },
+ "fs.xfs.inherit_noatime": {
+  "score": 0.4,
+  "confidence": 0.82
+ },
+ "fs.xfs.panic_mask": {
+  "score": 0.27,
+  "confidence": 0.88
+ },
+ "fs.xfs.rotorstep": {
+  "score": 0.21,
+  "confidence": 0.9
+ },
+ "fs.xfs.xfssyncd_centisecs": {
+  "score": 0.37,
+  "confidence": 0.82
+ },
+ "net.core.dev_weight": {
+  "score": 0.78,
+  "confidence": 0.62
  }
 }

@@ -242,5 +242,141 @@
  "HRF": {
   "score": 0.73,
   "confidence": 0.64
+ },
+ "PLpc": {
+  "score": 0.95,
+  "confidence": 0.53
+ },
+ "POP model": {
+  "score": 1.44,
+  "confidence": 0.56
+ },
+ "Pomsets with preconditions": {
+  "score": 0.17,
+  "confidence": 0.92
+ },
+ "Promising 2.0": {
+  "score": 0.58,
+  "confidence": 0.72
+ },
+ "Promising-ARM": {
+  "score": 0.72,
+  "confidence": 0.65
+ },
+ "Strong release-acquire": {
+  "score": 1.13,
+  "confidence": 0.62
+ },
+ "Titanium memory model": {
+  "score": 1.23,
+  "confidence": 0.38
+ },
+ "Local DRF": {
+  "score": 1.39,
+  "confidence": 0.55
+ },
+ "view-based consistency": {
+  "score": 1.42,
+  "confidence": 0.59
+ },
+ "ARMv7": {
+  "score": 1.95,
+  "confidence": 0.46
+ },
+ "OpenMP memory model": {
+  "score": 1.82,
+  "confidence": 0.55
+ },
+ "z/Architecture memory model": {
+  "score": 0.67,
+  "confidence": 0.67
+ },
+ "UPC memory consistency model": {
+  "score": 1.02,
+  "confidence": 0.7
+ },
+ "RISC-V Ztso": {
+  "score": 1.12,
+  "confidence": 0.64
+ },
+ "Chapel memory consistency model": {
+  "score": 0.61,
+  "confidence": 0.7
+ },
+ "IBM 370 memory model": {
+  "score": 1.0,
+  "confidence": 0.68
+ },
+ "Kotlin memory model": {
+  "score": 1.55,
+  "confidence": 0.63
+ },
+ "MIPS memory model": {
+  "score": 1.54,
+  "confidence": 0.6
+ },
+ "Metal memory model": {
+  "score": 1.33,
+  "confidence": 0.55
+ },
+ "SYCL memory model": {
+  "score": 0.7,
+  "confidence": 0.72
+ },
+ "WeakestMO": {
+  "score": 1.91,
+  "confidence": 0.4
+ },
+ "WebGPU memory model": {
+  "score": 0.72,
+  "confidence": 0.71
+ },
+ "DRFrlx": {
+  "score": 1.31,
+  "confidence": 0.55
+ },
+ "Delayed consistency": {
+  "score": 1.57,
+  "confidence": 0.56
+ },
+ "z/Architecture storage model": {
+  "score": 0.72,
+  "confidence": 0.72
+ },
+ "Flowing model": {
+  "score": 1.01,
+  "confidence": 0.52
+ },
+ "DRFx": {
+  "score": 1.31,
+  "confidence": 0.57
+ },
+ "Dag consistency": {
+  "score": 0.68,
+  "confidence": 0.66
+ },
+ "GAM": {
+  "score": 1.9,
+  "confidence": 0.35
+ },
+ "MPI RMA memory model": {
+  "score": 0.99,
+  "confidence": 0.7
+ },
+ "Modular relaxed dependencies": {
+  "score": 0.71,
+  "confidence": 0.65
+ },
+ "ORC11": {
+  "score": 1.14,
+  "confidence": 0.4
+ },
+ "OpenSHMEM memory model": {
+  "score": 0.74,
+  "confidence": 0.62
+ },
+ "PA-RISC memory model": {
+  "score": 0.54,
+  "confidence": 0.74
  }
 }

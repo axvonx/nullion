@@ -462,5 +462,2377 @@
  "Fluctuat": {
   "score": 0.39,
   "confidence": 0.83
+ },
+ "Androguard": {
+  "score": 1.19,
+  "confidence": 0.78
+ },
+ "MobSF": {
+  "score": 1.69,
+  "confidence": 0.62
+ },
+ "Datree": {
+  "score": 1.52,
+  "confidence": 0.64
+ },
+ "Dart linter": {
+  "score": 1.54,
+  "confidence": 0.69
+ },
+ "Safety": {
+  "score": 2.31,
+  "confidence": 0.18
+ },
+ "Scrutinizer": {
+  "score": 1.11,
+  "confidence": 0.68
+ },
+ "elm-analyse": {
+  "score": 0.69,
+  "confidence": 0.72
+ },
+ "multilint": {
+  "score": 1.18,
+  "confidence": 0.66
+ },
+ "pydocstyle": {
+  "score": 1.55,
+  "confidence": 0.68
+ },
+ "ShipShape": {
+  "score": 0.73,
+  "confidence": 0.62
+ },
+ "Sobelow": {
+  "score": 0.85,
+  "confidence": 0.73
+ },
+ "CoffeeLint": {
+  "score": 1.27,
+  "confidence": 0.74
+ },
+ "Application Inspector": {
+  "score": 1.19,
+  "confidence": 0.8
+ },
+ "Bearer": {
+  "score": 0.57,
+  "confidence": 0.7
+ },
+ "Better Code Hub": {
+  "score": 1.34,
+  "confidence": 0.7
+ },
+ "BinSkim": {
+  "score": 1.38,
+  "confidence": 0.71
+ },
+ "CPD": {
+  "score": 1.66,
+  "confidence": 0.49
+ },
+ "Code Pathfinder": {
+  "score": 0.42,
+  "confidence": 0.8
+ },
+ "CodeFactor": {
+  "score": 2.3,
+  "confidence": 0.68
+ },
+ "CodeNarc": {
+  "score": 1.19,
+  "confidence": 0.78
+ },
+ "CodeScan": {
+  "score": 2.01,
+  "confidence": 0.43
+ },
+ "D-scanner": {
+  "score": 1.26,
+  "confidence": 0.54
+ },
+ "DeepScan": {
+  "score": 1.1,
+  "confidence": 0.6
+ },
+ "DevSkim": {
+  "score": 1.53,
+  "confidence": 0.7
+ },
+ "Dlint": {
+  "score": 2.04,
+  "confidence": 0.45
+ },
+ "AppScan": {
+  "score": 1.93,
+  "confidence": 0.63
+ },
+ "PHPStan": {
+  "score": 2.02,
+  "confidence": 0.74
+ },
+ "typescript-eslint": {
+  "score": 2.37,
+  "confidence": 0.62
+ },
+ "Ruff": {
+  "score": 2.29,
+  "confidence": 0.67
+ },
+ "ReSharper": {
+  "score": 2.88,
+  "confidence": 0.51
+ },
+ "OWASP Dependency-Check": {
+  "score": 1.94,
+  "confidence": 0.7
+ },
+ "Android Lint": {
+  "score": 2.4,
+  "confidence": 0.66
+ },
+ "ArchUnit": {
+  "score": 1.48,
+  "confidence": 0.7
+ },
+ "Axivion Bauhaus Suite": {
+  "score": 0.73,
+  "confidence": 0.76
+ },
+ "Checkmarx CxSAST": {
+  "score": 1.98,
+  "confidence": 0.7
+ },
+ "Codacy": {
+  "score": 2.59,
+  "confidence": 0.64
+ },
+ "Code Climate": {
+  "score": 2.94,
+  "confidence": 0.5
+ },
+ "DeepSource": {
+  "score": 1.94,
+  "confidence": 0.72
+ },
+ "Designite": {
+  "score": 0.84,
+  "confidence": 0.76
+ },
+ "Error Prone": {
+  "score": 2.13,
+  "confidence": 0.72
+ },
+ "GitLab SAST": {
+  "score": 2.29,
+  "confidence": 0.68
+ },
+ "JBMC": {
+  "score": 0.67,
+  "confidence": 0.74
+ },
+ "Jlint": {
+  "score": 1.89,
+  "confidence": 0.5
+ },
+ "Kiuwan": {
+  "score": 1.28,
+  "confidence": 0.76
+ },
+ "LDRA": {
+  "score": 1.01,
+  "confidence": 0.73
+ },
+ "LGTM": {
+  "score": 1.58,
+  "confidence": 0.42
+ },
+ "MegaLinter": {
+  "score": 1.85,
+  "confidence": 0.67
+ },
+ ".NET Analyzers": {
+  "score": 1.7,
+  "confidence": 0.6
+ },
+ "NodeJsScan": {
+  "score": 0.79,
+  "confidence": 0.74
+ },
+ "Nu Html Checker": {
+  "score": 1.16,
+  "confidence": 0.8
+ },
+ "Oversecured": {
+  "score": 0.74,
+  "confidence": 0.66
+ },
+ "PC-lint Plus": {
+  "score": 1.71,
+  "confidence": 0.6
+ },
+ "PHPMD": {
+  "score": 1.58,
+  "confidence": 0.68
+ },
+ "PHP_CodeSniffer": {
+  "score": 2.4,
+  "confidence": 0.67
+ },
+ "SQLFluff": {
+  "score": 1.56,
+  "confidence": 0.7
+ },
+ "Snyk": {
+  "score": 2.94,
+  "confidence": 0.47
+ },
+ "Stylelint": {
+  "score": 2.15,
+  "confidence": 0.7
+ },
+ "Super-Linter": {
+  "score": 1.98,
+  "confidence": 0.68
+ },
+ "SwiftLint": {
+  "score": 2.1,
+  "confidence": 0.76
+ },
+ "TrustInSoft Analyzer": {
+  "score": 0.66,
+  "confidence": 0.68
+ },
+ "Understand": {
+  "score": 1.7,
+  "confidence": 0.62
+ },
+ "go vet": {
+  "score": 2.48,
+  "confidence": 0.6
+ },
+ "autoflake": {
+  "score": 1.74,
+  "confidence": 0.68
+ },
+ "Credo": {
+  "score": 1.58,
+  "confidence": 0.66
+ },
+ "CSSLint": {
+  "score": 1.57,
+  "confidence": 0.69
+ },
+ "deno_lint": {
+  "score": 1.59,
+  "confidence": 0.68
+ },
+ "golint": {
+  "score": 2.25,
+  "confidence": 0.7
+ },
+ "ktlint": {
+  "score": 1.78,
+  "confidence": 0.71
+ },
+ "luacheck": {
+  "score": 1.41,
+  "confidence": 0.74
+ },
+ "OCLint": {
+  "score": 1.56,
+  "confidence": 0.7
+ },
+ "Phan": {
+  "score": 1.79,
+  "confidence": 0.7
+ },
+ "Prospector": {
+  "score": 0.66,
+  "confidence": 0.7
+ },
+ "Pyflakes": {
+  "score": 2.36,
+  "confidence": 0.7
+ },
+ "TFLint": {
+  "score": 1.4,
+  "confidence": 0.72
+ },
+ "TSLint": {
+  "score": 2.34,
+  "confidence": 0.65
+ },
+ "unimport": {
+  "score": 1.1,
+  "confidence": 0.74
+ },
+ "Vulture": {
+  "score": 1.58,
+  "confidence": 0.65
+ },
+ "yamllint": {
+  "score": 2.15,
+  "confidence": 0.69
+ },
+ "LDRA Testbed": {
+  "score": 0.83,
+  "confidence": 0.73
+ },
+ "lockfile-lint": {
+  "score": 1.2,
+  "confidence": 0.74
+ },
+ "markdownlint": {
+  "score": 1.71,
+  "confidence": 0.61
+ },
+ "Radon": {
+  "score": 1.62,
+  "confidence": 0.62
+ },
+ "Retire.js": {
+  "score": 1.33,
+  "confidence": 0.74
+ },
+ "Trivy": {
+  "score": 2.08,
+  "confidence": 0.62
+ },
+ "TruffleHog": {
+  "score": 1.43,
+  "confidence": 0.7
+ },
+ "Code Dx": {
+  "score": 1.11,
+  "confidence": 0.8
+ },
+ "GitHub Advanced Security": {
+  "score": 2.0,
+  "confidence": 0.62
+ },
+ "PHP Mess Detector": {
+  "score": 1.72,
+  "confidence": 0.6
+ },
+ "Resource Standard Metrics": {
+  "score": 0.22,
+  "confidence": 0.91
+ },
+ "SonarAnalyzer.CSharp": {
+  "score": 1.66,
+  "confidence": 0.62
+ },
+ "Veracode Static Analysis": {
+  "score": 2.13,
+  "confidence": 0.69
+ },
+ "Gitleaks": {
+  "score": 2.11,
+  "confidence": 0.68
+ },
+ "cargo-audit": {
+  "score": 1.71,
+  "confidence": 0.61
+ },
+ "Black Duck": {
+  "score": 1.68,
+  "confidence": 0.62
+ },
+ "CAST": {
+  "score": 1.72,
+  "confidence": 0.14
+ },
+ "Parasoft": {
+  "score": 1.67,
+  "confidence": 0.62
+ },
+ "SonarLint": {
+  "score": 3.09,
+  "confidence": 0.58
+ },
+ "MSVC Code Analysis": {
+  "score": 2.24,
+  "confidence": 0.67
+ },
+ "checkpatch": {
+  "score": 2.03,
+  "confidence": 0.64
+ },
+ "codespell": {
+  "score": 2.14,
+  "confidence": 0.64
+ },
+ "ERB Lint": {
+  "score": 1.08,
+  "confidence": 0.81
+ },
+ "Embold": {
+  "score": 0.84,
+  "confidence": 0.57
+ },
+ "FindSecBugs": {
+  "score": 2.09,
+  "confidence": 0.71
+ },
+ "FlowDroid": {
+  "score": 1.32,
+  "confidence": 0.67
+ },
+ "HLint": {
+  "score": 1.65,
+  "confidence": 0.7
+ },
+ "HTML-Validate": {
+  "score": 1.42,
+  "confidence": 0.66
+ },
+ "JET.jl": {
+  "score": 0.76,
+  "confidence": 0.76
+ },
+ "JFrog SAST": {
+  "score": 1.47,
+  "confidence": 0.7
+ },
+ "KubeLinter": {
+  "score": 1.41,
+  "confidence": 0.67
+ },
+ "gometalinter": {
+  "score": 1.75,
+  "confidence": 0.66
+ },
+ "PHP Insights": {
+  "score": 1.24,
+  "confidence": 0.8
+ },
+ "Parfait": {
+  "score": 0.87,
+  "confidence": 0.55
+ },
+ "PHP Inspections": {
+  "score": 1.4,
+  "confidence": 0.7
+ },
+ "PhpMetrics": {
+  "score": 1.05,
+  "confidence": 0.84
+ },
+ "Pronto": {
+  "score": 0.9,
+  "confidence": 0.58
+ },
+ "Psalm": {
+  "score": 1.89,
+  "confidence": 0.62
+ },
+ "Pyre": {
+  "score": 2.27,
+  "confidence": 0.66
+ },
+ "Roslynator": {
+  "score": 1.42,
+  "confidence": 0.72
+ },
+ "rpmlint": {
+  "score": 1.59,
+  "confidence": 0.63
+ },
+ "SLAM": {
+  "score": 1.17,
+  "confidence": 0.65
+ },
+ "SPARK Examiner": {
+  "score": 0.57,
+  "confidence": 0.73
+ },
+ "Sider": {
+  "score": 1.74,
+  "confidence": 0.57
+ },
+ "Sorbet": {
+  "score": 1.67,
+  "confidence": 0.64
+ },
+ "Sparrow": {
+  "score": 0.65,
+  "confidence": 0.69
+ },
+ "Spectral": {
+  "score": 1.58,
+  "confidence": 0.61
+ },
+ "OWASP LAPSE": {
+  "score": 0.57,
+  "confidence": 0.72
+ },
+ "OpenStaticAnalyzer": {
+  "score": 1.33,
+  "confidence": 0.68
+ },
+ "VisualCodeGrepper": {
+  "score": 1.11,
+  "confidence": 0.68
+ },
+ "cargo-udeps": {
+  "score": 1.26,
+  "confidence": 0.76
+ },
+ "cargo-semver-checks": {
+  "score": 0.82,
+  "confidence": 0.75
+ },
+ "cfn_nag": {
+  "score": 1.07,
+  "confidence": 0.77
+ },
+ "composer-dependency-analyser": {
+  "score": 1.2,
+  "confidence": 0.77
+ },
+ "deadcode": {
+  "score": 2.15,
+  "confidence": 0.29
+ },
+ "dephpend": {
+  "score": 1.09,
+  "confidence": 0.68
+ },
+ "ember-template-lint": {
+  "score": 0.83,
+  "confidence": 0.79
+ },
+ "es6-plato": {
+  "score": 0.64,
+  "confidence": 0.74
+ },
+ "Exakat": {
+  "score": 0.7,
+  "confidence": 0.66
+ },
+ "gochecknoglobals": {
+  "score": 0.85,
+  "confidence": 0.78
+ },
+ "graphql-schema-linter": {
+  "score": 0.69,
+  "confidence": 0.77
+ },
+ "ineffassign": {
+  "score": 1.07,
+  "confidence": 0.48
+ },
+ "lll": {
+  "score": 1.55,
+  "confidence": 0.24
+ },
+ "nakedret": {
+  "score": 0.75,
+  "confidence": 0.63
+ },
+ "phpcpd": {
+  "score": 1.27,
+  "confidence": 0.78
+ },
+ "phpdcd": {
+  "score": 1.1,
+  "confidence": 0.74
+ },
+ "Plato": {
+  "score": 1.38,
+  "confidence": 0.49
+ },
+ "rails_best_practices": {
+  "score": 1.07,
+  "confidence": 0.78
+ },
+ "reStructuredText Lint": {
+  "score": 0.61,
+  "confidence": 0.74
+ },
+ "ruby-lint": {
+  "score": 1.51,
+  "confidence": 0.68
+ },
+ "terraform-compliance": {
+  "score": 0.99,
+  "confidence": 0.8
+ },
+ "twig-lint": {
+  "score": 0.67,
+  "confidence": 0.68
+ },
+ "mlint": {
+  "score": 1.29,
+  "confidence": 0.79
+ },
+ "njsscan": {
+  "score": 1.15,
+  "confidence": 0.78
+ },
+ "phplint": {
+  "score": 1.59,
+  "confidence": 0.66
+ },
+ "puppet-lint": {
+  "score": 1.09,
+  "confidence": 0.7
+ },
+ "Reek": {
+  "score": 1.51,
+  "confidence": 0.7
+ },
+ "revive": {
+  "score": 1.8,
+  "confidence": 0.48
+ },
+ "Scalastyle": {
+  "score": 1.32,
+  "confidence": 0.74
+ },
+ "Solhint": {
+  "score": 0.91,
+  "confidence": 0.81
+ },
+ "standard": {
+  "score": 2.37,
+  "confidence": 0.1
+ },
+ "Tern": {
+  "score": 1.08,
+  "confidence": 0.45
+ },
+ "tfsec": {
+  "score": 1.61,
+  "confidence": 0.64
+ },
+ "ty": {
+  "score": 2.02,
+  "confidence": 0.29
+ },
+ "unparam": {
+  "score": 1.29,
+  "confidence": 0.6
+ },
+ "Axivion Suite": {
+  "score": 0.99,
+  "confidence": 0.8
+ },
+ "DesigniteJava": {
+  "score": 0.84,
+  "confidence": 0.78
+ },
+ "Lintian": {
+  "score": 1.2,
+  "confidence": 0.7
+ },
+ "Clair": {
+  "score": 1.58,
+  "confidence": 0.18
+ },
+ "mdl": {
+  "score": 1.75,
+  "confidence": 0.47
+ },
+ "Oxc": {
+  "score": 0.87,
+  "confidence": 0.58
+ },
+ "AWS CloudFormation Guard": {
+  "score": 0.98,
+  "confidence": 0.78
+ },
+ "AppScan Source": {
+  "score": 1.54,
+  "confidence": 0.68
+ },
+ "CAST AIP": {
+  "score": 0.92,
+  "confidence": 0.74
+ },
+ "DatabaseConsistency": {
+  "score": 0.58,
+  "confidence": 0.72
+ },
+ "LintHTML": {
+  "score": 0.9,
+  "confidence": 0.7
+ },
+ "Meziantou.Analyzer": {
+  "score": 0.61,
+  "confidence": 0.7
+ },
+ "Standard Ruby": {
+  "score": 1.22,
+  "confidence": 0.76
+ },
+ "Steep": {
+  "score": 0.62,
+  "confidence": 0.69
+ },
+ "TangleGuard": {
+  "score": 0.29,
+  "confidence": 0.86
+ },
+ "VeriFast": {
+  "score": 0.73,
+  "confidence": 0.7
+ },
+ "actionlint": {
+  "score": 1.1,
+  "confidence": 0.74
+ },
+ "ansible-lint": {
+  "score": 1.97,
+  "confidence": 0.51
+ },
+ "bashate": {
+  "score": 0.92,
+  "confidence": 0.74
+ },
+ "cargo-geiger": {
+  "score": 0.94,
+  "confidence": 0.76
+ },
+ "cfn-lint": {
+  "score": 1.56,
+  "confidence": 0.67
+ },
+ "Checkov": {
+  "score": 1.88,
+  "confidence": 0.7
+ },
+ "CodeChecker": {
+  "score": 1.84,
+  "confidence": 0.67
+ },
+ "Cookstyle": {
+  "score": 1.47,
+  "confidence": 0.68
+ },
+ "detect-secrets": {
+  "score": 1.42,
+  "confidence": 0.74
+ },
+ "Dialyxir": {
+  "score": 0.76,
+  "confidence": 0.79
+ },
+ "djLint": {
+  "score": 1.06,
+  "confidence": 0.8
+ },
+ "dockerfile_lint": {
+  "score": 1.33,
+  "confidence": 0.74
+ },
+ "dotenv-linter": {
+  "score": 0.92,
+  "confidence": 0.78
+ },
+ "dupl": {
+  "score": 1.48,
+  "confidence": 0.65
+ },
+ "errcheck": {
+  "score": 2.3,
+  "confidence": 0.62
+ },
+ "go-critic": {
+  "score": 1.69,
+  "confidence": 0.68
+ },
+ "goconst": {
+  "score": 1.42,
+  "confidence": 0.73
+ },
+ "gocyclo": {
+  "score": 1.58,
+  "confidence": 0.67
+ },
+ "jQAssistant": {
+  "score": 0.96,
+  "confidence": 0.82
+ },
+ "Mago": {
+  "score": 0.72,
+  "confidence": 0.64
+ },
+ "mccabe": {
+  "score": 1.95,
+  "confidence": 0.48
+ },
+ "wemake-python-styleguide": {
+  "score": 1.2,
+  "confidence": 0.79
+ },
+ "Xenon": {
+  "score": 0.59,
+  "confidence": 0.68
+ },
+ "angr": {
+  "score": 1.13,
+  "confidence": 0.69
+ },
+ "bundler-audit": {
+  "score": 1.44,
+  "confidence": 0.68
+ },
+ "Semmle": {
+  "score": 1.74,
+  "confidence": 0.68
+ },
+ "Verilator": {
+  "score": 0.89,
+  "confidence": 0.74
+ },
+ "EasyCodingStandard": {
+  "score": 1.03,
+  "confidence": 0.74
+ },
+ "NET Security Guard": {
+  "score": 0.47,
+  "confidence": 0.76
+ },
+ "HCL AppScan": {
+  "score": 1.58,
+  "confidence": 0.62
+ },
+ "Moose": {
+  "score": 1.09,
+  "confidence": 0.45
+ },
+ "buf": {
+  "score": 0.88,
+  "confidence": 0.53
+ },
+ "Boogie": {
+  "score": 0.87,
+  "confidence": 0.68
+ },
+ "ITS4": {
+  "score": 1.3,
+  "confidence": 0.64
+ },
+ "Static Driver Verifier": {
+  "score": 1.16,
+  "confidence": 0.64
+ },
+ "Trunk": {
+  "score": 0.65,
+  "confidence": 0.7
+ },
+ "yardstick": {
+  "score": 1.11,
+  "confidence": 0.44
+ },
+ "Aderyn": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ "AndroBugs": {
+  "score": 0.87,
+  "confidence": 0.8
+ },
+ "Mariana Trench": {
+  "score": 0.69,
+  "confidence": 0.66
+ },
+ "Mythril": {
+  "score": 0.94,
+  "confidence": 0.54
+ },
+ "NilAway": {
+  "score": 0.95,
+  "confidence": 0.79
+ },
+ "SmartCheck": {
+  "score": 0.89,
+  "confidence": 0.71
+ },
+ "Terrascan": {
+  "score": 1.55,
+  "confidence": 0.68
+ },
+ "Verible": {
+  "score": 0.77,
+  "confidence": 0.76
+ },
+ "sqlcheck": {
+  "score": 0.99,
+  "confidence": 0.5
+ },
+ "ChkTeX": {
+  "score": 1.12,
+  "confidence": 0.8
+ },
+ "Closure Linter": {
+  "score": 1.33,
+  "confidence": 0.76
+ },
+ "CodeRabbit": {
+  "score": 1.08,
+  "confidence": 0.67
+ },
+ "DeepCode": {
+  "score": 1.6,
+  "confidence": 0.66
+ },
+ "Dodgy": {
+  "score": 1.08,
+  "confidence": 0.64
+ },
+ "EVMLiSA": {
+  "score": 0.86,
+  "confidence": 0.6
+ },
+ "GPTScan": {
+  "score": 0.36,
+  "confidence": 0.81
+ },
+ "Gendarme": {
+  "score": 0.8,
+  "confidence": 0.77
+ },
+ "HTML Inspector": {
+  "score": 0.91,
+  "confidence": 0.67
+ },
+ "Refactoring Essentials": {
+  "score": 0.63,
+  "confidence": 0.71
+ },
+ "Roodi": {
+  "score": 1.42,
+  "confidence": 0.49
+ },
+ "StaticReviewer": {
+  "score": 0.32,
+  "confidence": 0.86
+ },
+ "Wintellect.Analyzers": {
+  "score": 0.53,
+  "confidence": 0.74
+ },
+ "churn-php": {
+  "score": 0.56,
+  "confidence": 0.73
+ },
+ "CK": {
+  "score": 2.07,
+  "confidence": 0.24
+ },
+ "clusterlint": {
+  "score": 0.97,
+  "confidence": 0.52
+ },
+ "Code Cracker": {
+  "score": 0.67,
+  "confidence": 0.68
+ },
+ "complexity-report": {
+  "score": 1.21,
+  "confidence": 0.55
+ },
+ "compose-lint": {
+  "score": 1.22,
+  "confidence": 0.55
+ },
+ "deal": {
+  "score": 1.19,
+  "confidence": 0.38
+ },
+ "deprecation-detector": {
+  "score": 0.68,
+  "confidence": 0.68
+ },
+ "diKTat": {
+  "score": 0.95,
+  "confidence": 0.72
+ },
+ "escomplex": {
+  "score": 1.3,
+  "confidence": 0.74
+ },
+ "flakeheaven": {
+  "score": 1.23,
+  "confidence": 0.7
+ },
+ "Foodcritic": {
+  "score": 0.72,
+  "confidence": 0.66
+ },
+ "gherkin-lint": {
+  "score": 0.36,
+  "confidence": 0.84
+ },
+ "Gixy": {
+  "score": 1.1,
+  "confidence": 0.43
+ },
+ "JSONLint": {
+  "score": 2.05,
+  "confidence": 0.45
+ },
+ "lualint": {
+  "score": 1.23,
+  "confidence": 0.76
+ },
+ "py-find-injection": {
+  "score": 0.5,
+  "confidence": 0.76
+ },
+ "pylama": {
+  "score": 1.49,
+  "confidence": 0.72
+ },
+ "pyroma": {
+  "score": 1.64,
+  "confidence": 0.41
+ },
+ "safesql": {
+  "score": 0.9,
+  "confidence": 0.69
+ },
+ "Solium": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ "Vera++": {
+  "score": 1.01,
+  "confidence": 0.76
+ },
+ "Vint": {
+  "score": 1.31,
+  "confidence": 0.34
+ },
+ "XO": {
+  "score": 1.31,
+  "confidence": 0.34
+ },
+ "Active Record Doctor": {
+  "score": 0.39,
+  "confidence": 0.81
+ },
+ "ArchUnitNET": {
+  "score": 0.84,
+  "confidence": 0.8
+ },
+ "BOON": {
+  "score": 0.86,
+  "confidence": 0.57
+ },
+ "Bootlint": {
+  "score": 0.88,
+  "confidence": 0.8
+ },
+ "CQual": {
+  "score": 0.64,
+  "confidence": 0.68
+ },
+ "CScout": {
+  "score": 1.01,
+  "confidence": 0.74
+ },
+ "CodeSecure": {
+  "score": 0.53,
+  "confidence": 0.72
+ },
+ "CodeThreat": {
+  "score": 0.44,
+  "confidence": 0.8
+ },
+ "Codiga": {
+  "score": 1.28,
+  "confidence": 0.78
+ },
+ "Credential Digger": {
+  "score": 0.97,
+  "confidence": 0.78
+ },
+ "DefenseCode ThunderScan": {
+  "score": 0.6,
+  "confidence": 0.71
+ },
+ "DelphiLint": {
+  "score": 0.61,
+  "confidence": 0.7
+ },
+ "DerScanner": {
+  "score": 0.82,
+  "confidence": 0.62
+ },
+ "Doop": {
+  "score": 0.65,
+  "confidence": 0.68
+ },
+ "DrNim": {
+  "score": 0.76,
+  "confidence": 0.64
+ },
+ "ESBMC": {
+  "score": 0.58,
+  "confidence": 0.72
+ },
+ "ESC/Java2": {
+  "score": 0.78,
+  "confidence": 0.73
+ },
+ "Enlightn": {
+  "score": 1.13,
+  "confidence": 0.45
+ },
+ "FSharpLint": {
+  "score": 0.76,
+  "confidence": 0.81
+ },
+ "Fasterer": {
+  "score": 0.71,
+  "confidence": 0.68
+ },
+ "FixInsight": {
+  "score": 0.75,
+  "confidence": 0.63
+ },
+ "Fluid Attacks": {
+  "score": 1.04,
+  "confidence": 0.76
+ },
+ "Fortitude": {
+  "score": 1.42,
+  "confidence": 0.26
+ },
+ "Goblint": {
+  "score": 0.77,
+  "confidence": 0.69
+ },
+ "Goodcheck": {
+  "score": 0.62,
+  "confidence": 0.68
+ },
+ "Graudit": {
+  "score": 1.05,
+  "confidence": 0.5
+ },
+ "HCL AppScan Source": {
+  "score": 1.63,
+  "confidence": 0.62
+ },
+ "HP Code Advisor": {
+  "score": 0.63,
+  "confidence": 0.69
+ },
+ "HTMLHint": {
+  "score": 1.4,
+  "confidence": 0.74
+ },
+ "Haxe Checkstyle": {
+  "score": 0.52,
+  "confidence": 0.76
+ },
+ "Imagix 4D": {
+  "score": 0.66,
+  "confidence": 0.72
+ },
+ "LiSA": {
+  "score": 0.9,
+  "confidence": 0.74
+ },
+ "MOPSA": {
+  "score": 0.7,
+  "confidence": 0.65
+ },
+ "MythX": {
+  "score": 0.82,
+  "confidence": 0.76
+ },
+ "Nagelfar": {
+  "score": 0.79,
+  "confidence": 0.64
+ },
+ "PHP Architecture Tester": {
+  "score": 0.48,
+  "confidence": 0.77
+ },
+ "PHPArkitect": {
+  "score": 0.8,
+  "confidence": 0.78
+ },
+ "PHPQA": {
+  "score": 0.72,
+  "confidence": 0.66
+ },
+ "Pascal Analyzer": {
+  "score": 0.32,
+  "confidence": 0.86
+ },
+ "PhASAR": {
+  "score": 0.76,
+  "confidence": 0.72
+ },
+ "Progpilot": {
+  "score": 0.73,
+  "confidence": 0.66
+ },
+ "Puma Scan": {
+  "score": 0.92,
+  "confidence": 0.53
+ },
+ "Putout": {
+  "score": 0.85,
+  "confidence": 0.74
+ },
+ "Qwiet AI": {
+  "score": 1.2,
+  "confidence": 0.74
+ },
+ "Regal": {
+  "score": 0.66,
+  "confidence": 0.66
+ },
+ "Roslyn Security Guard": {
+  "score": 0.73,
+  "confidence": 0.76
+ },
+ "Rudra": {
+  "score": 0.57,
+  "confidence": 0.72
+ },
+ "SVF": {
+  "score": 0.58,
+  "confidence": 0.72
+ },
+ "Saikuro": {
+  "score": 1.05,
+  "confidence": 0.48
+ },
+ "Skylos": {
+  "score": 0.37,
+  "confidence": 0.82
+ },
+ "SonarDelphi": {
+  "score": 0.95,
+  "confidence": 0.76
+ },
+ "SourceMeter": {
+  "score": 1.39,
+  "confidence": 0.74
+ },
+ "Spoon": {
+  "score": 0.85,
+  "confidence": 0.57
+ },
+ "Squale": {
+  "score": 1.18,
+  "confidence": 0.68
+ },
+ "Steampunk Spotter": {
+  "score": 0.24,
+  "confidence": 0.9
+ },
+ "Svace": {
+  "score": 1.0,
+  "confidence": 0.73
+ },
+ "Symfony Insight": {
+  "score": 1.18,
+  "confidence": 0.78
+ },
+ "TBmisra": {
+  "score": 1.0,
+  "confidence": 0.52
+ },
+ "Teamscale": {
+  "score": 1.13,
+  "confidence": 0.79
+ },
+ "WALA": {
+  "score": 0.84,
+  "confidence": 0.71
+ },
+ "WAP": {
+  "score": 1.43,
+  "confidence": 0.28
+ },
+ "WartRemover": {
+  "score": 1.18,
+  "confidence": 0.76
+ },
+ "Weeder": {
+  "score": 1.26,
+  "confidence": 0.61
+ },
+ "Wotan": {
+  "score": 0.39,
+  "confidence": 0.8
+ },
+ "Xanitizer": {
+  "score": 0.87,
+  "confidence": 0.58
+ },
+ "Xygeni": {
+  "score": 1.05,
+  "confidence": 0.48
+ },
+ "abapOpenChecks": {
+  "score": 0.4,
+  "confidence": 0.8
+ },
+ "abaplint": {
+  "score": 0.67,
+  "confidence": 0.75
+ },
+ "aligncheck": {
+  "score": 0.86,
+  "confidence": 0.55
+ },
+ "Ameba": {
+  "score": 1.02,
+  "confidence": 0.5
+ },
+ "awesome-lint": {
+  "score": 0.73,
+  "confidence": 0.66
+ },
+ "bodyclose": {
+  "score": 1.45,
+  "confidence": 0.64
+ },
+ "cwe_checker": {
+  "score": 1.01,
+  "confidence": 0.74
+ },
+ "deadnix": {
+  "score": 0.31,
+  "confidence": 0.86
+ },
+ "Deptrac": {
+  "score": 1.43,
+  "confidence": 0.72
+ },
+ "doc8": {
+  "score": 0.99,
+  "confidence": 0.7
+ },
+ "dotTEST": {
+  "score": 0.72,
+  "confidence": 0.64
+ },
+ "Dylint": {
+  "score": 1.62,
+  "confidence": 0.51
+ },
+ "elm-review": {
+  "score": 0.85,
+  "confidence": 0.82
+ },
+ "Elvis": {
+  "score": 1.64,
+  "confidence": 0.57
+ },
+ "Fixit": {
+  "score": 1.42,
+  "confidence": 0.53
+ },
+ "flay": {
+  "score": 1.27,
+  "confidence": 0.68
+ },
+ "flog": {
+  "score": 0.96,
+  "confidence": 0.66
+ },
+ "flowR": {
+  "score": 1.07,
+  "confidence": 0.48
+ },
+ "forbidden-apis": {
+  "score": 1.14,
+  "confidence": 0.72
+ },
+ "goodpractice": {
+  "score": 1.57,
+  "confidence": 0.44
+ },
+ "haml-lint": {
+  "score": 1.06,
+  "confidence": 0.8
+ },
+ "jinjalint": {
+  "score": 1.96,
+  "confidence": 0.32
+ },
+ "jscpd": {
+  "score": 1.16,
+  "confidence": 0.8
+ },
+ "KICS": {
+  "score": 1.31,
+  "confidence": 0.74
+ },
+ "kube-score": {
+  "score": 1.09,
+  "confidence": 0.74
+ },
+ "lacheck": {
+  "score": 1.04,
+  "confidence": 0.64
+ },
+ "Larastan": {
+  "score": 1.43,
+  "confidence": 0.72
+ },
+ "lintr": {
+  "score": 3.47,
+  "confidence": 0.2
+ },
+ "Lizard": {
+  "score": 0.78,
+  "confidence": 0.64
+ },
+ "lockbud": {
+  "score": 0.52,
+  "confidence": 0.73
+ },
+ "npm-groovy-lint": {
+  "score": 0.59,
+  "confidence": 0.71
+ },
+ "oelint-adv": {
+  "score": 0.63,
+  "confidence": 0.69
+ },
+ "parallel-lint": {
+  "score": 1.54,
+  "confidence": 0.65
+ },
+ "PHP_Depend": {
+  "score": 1.03,
+  "confidence": 0.81
+ },
+ "pfff": {
+  "score": 1.51,
+  "confidence": 0.55
+ },
+ "pgspot": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ "phpmnd": {
+  "score": 0.66,
+  "confidence": 0.77
+ },
+ "polylint": {
+  "score": 1.2,
+  "confidence": 0.69
+ },
+ "portlint": {
+  "score": 1.13,
+  "confidence": 0.64
+ },
+ "prealloc": {
+  "score": 0.45,
+  "confidence": 0.8
+ },
+ "protolint": {
+  "score": 1.28,
+  "confidence": 0.75
+ },
+ "pug-lint": {
+  "score": 1.17,
+  "confidence": 0.38
+ },
+ "pyanalyze": {
+  "score": 1.01,
+  "confidence": 0.79
+ },
+ "Pyrefly": {
+  "score": 0.61,
+  "confidence": 0.72
+ },
+ "pyscn": {
+  "score": 1.43,
+  "confidence": 0.53
+ },
+ "quick-lint-js": {
+  "score": 1.2,
+  "confidence": 0.76
+ },
+ "Qulice": {
+  "score": 1.88,
+  "confidence": 0.66
+ },
+ "refurb": {
+  "score": 1.24,
+  "confidence": 0.55
+ },
+ "remark-lint": {
+  "score": 1.22,
+  "confidence": 0.76
+ },
+ "RubyCritic": {
+  "score": 1.46,
+  "confidence": 0.73
+ },
+ "salt-lint": {
+  "score": 1.51,
+  "confidence": 0.59
+ },
+ "sass-lint": {
+  "score": 1.42,
+  "confidence": 0.73
+ },
+ "Scapegoat": {
+  "score": 0.55,
+  "confidence": 0.74
+ },
+ "scss-lint": {
+  "score": 1.47,
+  "confidence": 0.74
+ },
+ "slim-lint": {
+  "score": 1.71,
+  "confidence": 0.55
+ },
+ "sqlint": {
+  "score": 1.1,
+  "confidence": 0.64
+ },
+ "sqlvet": {
+  "score": 0.57,
+  "confidence": 0.72
+ },
+ "Squawk": {
+  "score": 0.91,
+  "confidence": 0.55
+ },
+ "statix": {
+  "score": 0.98,
+  "confidence": 0.52
+ },
+ "svls": {
+  "score": 1.92,
+  "confidence": 0.04
+ },
+ "tsqllint": {
+  "score": 1.18,
+  "confidence": 0.78
+ },
+ "unconvert": {
+  "score": 0.75,
+  "confidence": 0.62
+ },
+ "varcheck": {
+  "score": 1.22,
+  "confidence": 0.4
+ },
+ "Wily": {
+  "score": 1.32,
+  "confidence": 0.34
+ },
+ "WSL": {
+  "score": 0.58,
+  "confidence": 0.75
+ },
+ "Luanalysis ⚠️": {
+  "score": 1.03,
+  "confidence": 0.48
+ },
+ "SafeQL": {
+  "score": 0.74,
+  "confidence": 0.76
+ },
+ "Violations Lib": {
+  "score": 1.3,
+  "confidence": 0.53
+ },
+ "Visual Expert": {
+  "score": 0.91,
+  "confidence": 0.7
+ },
+ "diesel-guard": {
+  "score": 0.41,
+  "confidence": 0.81
+ },
+ "Corgea": {
+  "score": 1.21,
+  "confidence": 0.4
+ },
+ "Sparrow SAST": {
+  "score": 0.51,
+  "confidence": 0.77
+ },
+ "Packj": {
+  "score": 1.14,
+  "confidence": 0.45
+ },
+ "shellharden": {
+  "score": 0.79,
+  "confidence": 0.62
+ },
+ "AppChecker": {
+  "score": 0.59,
+  "confidence": 0.72
+ },
+ "CodeCenter": {
+  "score": 0.51,
+  "confidence": 0.76
+ },
+ "ApexSec Security Console": {
+  "score": 0.42,
+  "confidence": 0.79
+ },
+ "BlueClosure BC Detect": {
+  "score": 0.59,
+  "confidence": 0.71
+ },
+ "Codesake Dawn": {
+  "score": 0.99,
+  "confidence": 0.62
+ },
+ "Dockerlint": {
+  "score": 0.92,
+  "confidence": 0.56
+ },
+ "CodeSearchDiggity": {
+  "score": 0.33,
+  "confidence": 0.86
+ },
+ "OWASP O2 Platform": {
+  "score": 1.04,
+  "confidence": 0.74
+ },
+ "OWASP Orizon Project": {
+  "score": 0.29,
+  "confidence": 0.88
+ },
+ "PHP Semantic Versioning Checker": {
+  "score": 0.35,
+  "confidence": 0.82
+ },
+ "PITSS.CON": {
+  "score": 0.31,
+  "confidence": 0.84
+ },
+ "PT Application Inspector": {
+  "score": 0.82,
+  "confidence": 0.77
+ },
+ "Polymer Analyzer": {
+  "score": 0.69,
+  "confidence": 0.68
+ },
+ "Project Wallace CSS Analyzer": {
+  "score": 0.47,
+  "confidence": 0.78
+ },
+ "ScanMyCode CE": {
+  "score": 0.61,
+  "confidence": 0.7
+ },
+ "Sentinel Source": {
+  "score": 0.86,
+  "confidence": 0.58
+ },
+ "Sink Tank": {
+  "score": 0.67,
+  "confidence": 0.67
+ },
+ "SmartDec Scanner": {
+  "score": 0.77,
+  "confidence": 0.62
+ },
+ "Source Patrol": {
+  "score": 0.9,
+  "confidence": 0.7
+ },
+ "Thunderscan SAST": {
+  "score": 0.35,
+  "confidence": 0.84
+ },
+ "Ionide.Analyzers": {
+  "score": 0.93,
+  "confidence": 0.8
+ },
+ "metadata-json-lint": {
+  "score": 0.77,
+  "confidence": 0.72
+ },
+ "nargs": {
+  "score": 0.83,
+  "confidence": 0.6
+ },
+ "npm-package-json-lint": {
+  "score": 1.48,
+  "confidence": 0.69
+ },
+ "php7cc": {
+  "score": 0.58,
+  "confidence": 0.72
+ },
+ "PHPCA": {
+  "score": 1.7,
+  "confidence": 0.52
+ },
+ "phpcs-security-audit": {
+  "score": 1.0,
+  "confidence": 0.76
+ },
+ "phpsa": {
+  "score": 1.06,
+  "confidence": 0.71
+ },
+ "postcss-bem-linter": {
+  "score": 0.65,
+  "confidence": 0.76
+ },
+ "Java Pathfinder": {
+  "score": 1.24,
+  "confidence": 0.72
+ },
+ "T2 Temporal Prover": {
+  "score": 0.39,
+  "confidence": 0.82
+ },
+ "CAST Highlight": {
+  "score": 0.78,
+  "confidence": 0.62
+ },
+ "Hound CI": {
+  "score": 1.09,
+  "confidence": 0.72
+ },
+ "NeuroLint CLI": {
+  "score": 0.22,
+  "confidence": 0.92
+ },
+ "OWASP Noir": {
+  "score": 0.76,
+  "confidence": 0.61
+ },
+ "OpenTaint": {
+  "score": 0.49,
+  "confidence": 0.78
+ },
+ "Sigrid": {
+  "score": 0.99,
+  "confidence": 0.52
+ },
+ "Squore": {
+  "score": 0.9,
+  "confidence": 0.52
+ },
+ "StaticLint": {
+  "score": 0.7,
+  "confidence": 0.68
+ },
+ "gotype": {
+  "score": 1.7,
+  "confidence": 0.59
+ },
+ "CyberTest": {
+  "score": 0.27,
+  "confidence": 0.88
+ },
+ "Inkog": {
+  "score": 1.52,
+  "confidence": 0.22
+ },
+ "SecureAssist": {
+  "score": 0.36,
+  "confidence": 0.83
+ },
+ "Parasoft Test": {
+  "score": 1.35,
+  "confidence": 0.7
+ },
+ "Linux Driver Verification": {
+  "score": 0.52,
+  "confidence": 0.76
+ },
+ "MIRAI": {
+  "score": 0.47,
+  "confidence": 0.76
+ },
+ "Mygcc": {
+  "score": 0.79,
+  "confidence": 0.6
+ },
+ "OpenJML": {
+  "score": 0.87,
+  "confidence": 0.76
+ },
+ "RELAY": {
+  "score": 0.65,
+  "confidence": 0.68
+ },
+ "RacerX": {
+  "score": 0.78,
+  "confidence": 0.62
+ },
+ "SeaHorn": {
+  "score": 0.61,
+  "confidence": 0.68
+ },
+ "Ultimate Automizer": {
+  "score": 0.51,
+  "confidence": 0.74
+ },
+ "Warlock": {
+  "score": 1.0,
+  "confidence": 0.49
+ },
+ "Why3": {
+  "score": 0.53,
+  "confidence": 0.75
+ },
+ "aiT": {
+  "score": 0.55,
+  "confidence": 0.74
+ },
+ "klint": {
+  "score": 1.97,
+  "confidence": 0.32
+ },
+ "ggshield": {
+  "score": 1.28,
+  "confidence": 0.78
+ },
+ "laser": {
+  "score": 1.52,
+  "confidence": 0.26
+ },
+ "2LS": {
+  "score": 0.87,
+  "confidence": 0.57
+ },
+ "Amandroid": {
+  "score": 0.79,
+  "confidence": 0.6
+ },
+ "DroidSafe": {
+  "score": 0.67,
+  "confidence": 0.66
+ },
+ "IccTA": {
+  "score": 1.76,
+  "confidence": 0.46
+ },
+ "MadMax": {
+  "score": 1.0,
+  "confidence": 0.52
+ },
+ "Oyente": {
+  "score": 0.83,
+  "confidence": 0.59
+ },
+ "Periphery": {
+  "score": 0.62,
+  "confidence": 0.71
+ },
+ "QARK": {
+  "score": 0.9,
+  "confidence": 0.8
+ },
+ "SMACK": {
+  "score": 1.17,
+  "confidence": 0.42
+ },
+ "Securify": {
+  "score": 0.77,
+  "confidence": 0.76
+ },
+ "SpyGlass": {
+  "score": 0.76,
+  "confidence": 0.64
+ },
+ "Tailor": {
+  "score": 0.87,
+  "confidence": 0.54
+ },
+ "Vandal": {
+  "score": 0.79,
+  "confidence": 0.6
+ },
+ "svlint": {
+  "score": 0.81,
+  "confidence": 0.7
+ },
+ "AST Metrics": {
+  "score": 1.02,
+  "confidence": 0.67
+ },
+ "JLiSA": {
+  "score": 0.63,
+  "confidence": 0.71
+ },
+ "JSPrime": {
+  "score": 0.37,
+  "confidence": 0.82
+ },
+ "Jakstab": {
+  "score": 0.41,
+  "confidence": 0.82
+ },
+ "Kimün": {
+  "score": 1.26,
+  "confidence": 0.37
+ },
+ "LLMSmartAudit": {
+  "score": 0.15,
+  "confidence": 0.94
+ },
+ "MATE": {
+  "score": 1.13,
+  "confidence": 0.46
+ },
+ "MISS_HIT": {
+  "score": 1.38,
+  "confidence": 0.61
+ },
+ "Maian": {
+  "score": 0.61,
+  "confidence": 0.72
+ },
+ "Mando": {
+  "score": 0.95,
+  "confidence": 0.55
+ },
+ "Mando HGT": {
+  "score": 0.54,
+  "confidence": 0.76
+ },
+ "MetricFu": {
+  "score": 1.25,
+  "confidence": 0.68
+ },
+ "Offensive360": {
+  "score": 0.83,
+  "confidence": 0.6
+ },
+ "Osiris": {
+  "score": 0.68,
+  "confidence": 0.7
+ },
+ "PHP Assumptions": {
+  "score": 0.66,
+  "confidence": 0.68
+ },
+ "PT.PM": {
+  "score": 1.05,
+  "confidence": 0.47
+ },
+ "Parker": {
+  "score": 0.99,
+  "confidence": 0.52
+ },
+ "Pascal Expert": {
+  "score": 0.58,
+  "confidence": 0.7
+ },
+ "Perfloop": {
+  "score": 0.47,
+  "confidence": 0.77
+ },
+ "Perl::Analyzer": {
+  "score": 0.51,
+  "confidence": 0.76
+ },
+ "PhpDependencyAnalysis": {
+  "score": 0.65,
+  "confidence": 0.73
+ },
+ "PhpDeprecationDetector": {
+  "score": 0.43,
+  "confidence": 0.81
+ },
+ "Precaution": {
+  "score": 0.79,
+  "confidence": 0.61
+ },
+ "Primitive Erlang Security Tool (PEST)": {
+  "score": 0.26,
+  "confidence": 0.88
+ },
+ "Pyra": {
+  "score": 1.17,
+  "confidence": 0.44
+ },
+ "Qafoo Quality Analyzer": {
+  "score": 0.95,
+  "confidence": 0.73
+ },
+ "AzSK": {
+  "score": 0.6,
+  "confidence": 0.72
+ },
+ "Betterscan CE": {
+  "score": 0.81,
+  "confidence": 0.62
+ },
+ "BlockWatch": {
+  "score": 0.56,
+  "confidence": 0.72
+ },
+ "BugProve": {
+  "score": 0.55,
+  "confidence": 0.74
+ },
+ "CSharpEssentials": {
+  "score": 0.25,
+  "confidence": 0.88
+ },
+ "Clayton": {
+  "score": 0.51,
+  "confidence": 0.75
+ },
+ "CodeQue": {
+  "score": 0.61,
+  "confidence": 0.68
+ },
+ "Codeac": {
+  "score": 0.89,
+  "confidence": 0.58
+ },
+ "Codelyzer": {
+  "score": 1.45,
+  "confidence": 0.7
+ },
+ "Codety": {
+  "score": 0.93,
+  "confidence": 0.55
+ },
+ "CogniCrypt": {
+  "score": 0.46,
+  "confidence": 0.77
+ },
+ "Conkas": {
+  "score": 1.7,
+  "confidence": 0.38
+ },
+ "Dart Code Metrics": {
+  "score": 0.76,
+  "confidence": 0.79
+ },
+ "Docker Label Inspector": {
+  "score": 0.18,
+  "confidence": 0.93
+ },
+ "ENRE-cpp": {
+  "score": 0.73,
+  "confidence": 0.64
+ },
+ "ENRE-java": {
+  "score": 0.85,
+  "confidence": 0.59
+ },
+ "ENRE-py": {
+  "score": 1.64,
+  "confidence": 0.2
+ },
+ "ENRE-ts": {
+  "score": 1.9,
+  "confidence": 0.05
+ },
+ "Ethainter": {
+  "score": 1.07,
+  "confidence": 0.44
+ },
+ "Fallow": {
+  "score": 2.62,
+  "confidence": 0.03
+ },
+ "Fixinator": {
+  "score": 0.38,
+  "confidence": 0.82
+ },
+ "Fukuzatsu": {
+  "score": 0.6,
+  "confidence": 0.72
+ },
+ "HuntBugs": {
+  "score": 0.86,
+  "confidence": 0.57
+ },
+ "Infer#": {
+  "score": 1.86,
+  "confidence": 0.52
+ },
+ "InspectorTiger": {
+  "score": 0.33,
+  "confidence": 0.84
+ },
+ "QuantifiedCode": {
+  "score": 1.21,
+  "confidence": 0.76
+ },
+ "Querly": {
+  "score": 0.54,
+  "confidence": 0.73
+ },
+ "RSLint": {
+  "score": 0.72,
+  "confidence": 0.66
+ },
+ "Railroader": {
+  "score": 0.43,
+  "confidence": 0.78
+ },
+ "RefactorFirst": {
+  "score": 0.35,
+  "confidence": 0.84
+ },
+ "Rev-dep": {
+  "score": 0.96,
+  "confidence": 0.5
+ },
+ "SAST Online": {
+  "score": 0.95,
+  "confidence": 0.52
+ },
+ "SandiMeter": {
+  "score": 1.11,
+  "confidence": 0.43
+ },
+ "Similarity Tester": {
+  "score": 1.24,
+  "confidence": 0.64
+ },
+ "Skunk": {
+  "score": 0.95,
+  "confidence": 0.52
+ },
+ "SolAST": {
+  "score": 0.41,
+  "confidence": 0.8
+ },
+ "TSqlRules": {
+  "score": 0.71,
+  "confidence": 0.7
+ },
+ "Tencent Code Analysis": {
+  "score": 0.9,
+  "confidence": 0.74
+ },
+ "TscanCode": {
+  "score": 1.97,
+  "confidence": 0.35
+ },
+ "TypL": {
+  "score": 2.27,
+  "confidence": 0.17
+ },
+ "VSDiagnostics": {
+  "score": 1.76,
+  "confidence": 0.4
+ },
+ "VulHunter": {
+  "score": 0.72,
+  "confidence": 0.66
+ },
+ "ZPA": {
+  "score": 0.96,
+  "confidence": 0.53
+ },
+ "bellybutton": {
+  "score": 0.51,
+  "confidence": 0.72
+ },
+ "Cane": {
+  "score": 1.21,
+  "confidence": 0.41
+ },
+ "cargo-breaking": {
+  "score": 2.23,
+  "confidence": 0.19
+ },
+ "cargo-call-stack": {
+  "score": 0.89,
+  "confidence": 0.54
+ },
+ "cargo-unused-features": {
+  "score": 1.47,
+  "confidence": 0.64
+ },
+ "ciocheck": {
+  "score": 1.93,
+  "confidence": 0.34
+ },
+ "ckjm": {
+  "score": 0.67,
+  "confidence": 0.66
+ },
+ "cohesion": {
+  "score": 0.58,
+  "confidence": 0.71
+ },
+ "cyclocomp": {
+  "score": 0.58,
+  "confidence": 0.74
+ },
+ "DBCritic": {
+  "score": 0.72,
+  "confidence": 0.66
+ },
+ "Dingo Hunter": {
+  "score": 0.46,
+  "confidence": 0.78
+ },
+ "dogsled": {
+  "score": 0.39,
+  "confidence": 0.84
+ },
+ "eThor": {
+  "score": 0.8,
+  "confidence": 0.6
+ },
+ "errwrap": {
+  "score": 0.28,
+  "confidence": 0.87
+ },
+ "Ezno": {
+  "score": 1.79,
+  "confidence": 0.43
+ },
+ "flen": {
+  "score": 1.94,
+  "confidence": 0.29
+ },
+ "flint++": {
+  "score": 0.95,
+  "confidence": 0.53
+ },
+ "fta": {
+  "score": 1.14,
+  "confidence": 0.43
+ },
+ "glsec": {
+  "score": 0.7,
+  "confidence": 0.66
+ },
+ "go-consistent": {
+  "score": 1.08,
+  "confidence": 0.76
+ },
+ "gokart": {
+  "score": 0.48,
+  "confidence": 0.77
+ },
+ "goone": {
+  "score": 1.05,
+  "confidence": 0.48
+ },
+ "GoReporter": {
+  "score": 0.76,
+  "confidence": 0.62
+ },
+ "hegel": {
+  "score": 0.8,
+  "confidence": 0.59
+ },
+ "i-Code CNES for Fortran": {
+  "score": 0.16,
+  "confidence": 0.92
+ },
+ "i-Code CNES for Shell": {
+  "score": 0.37,
+  "confidence": 0.82
+ },
+ "iblessing": {
+  "score": 1.65,
+  "confidence": 0.16
+ },
+ "Imhotep": {
+  "score": 0.76,
+  "confidence": 0.64
+ },
+ "interfacer": {
+  "score": 0.83,
+  "confidence": 0.6
+ },
+ "krane": {
+  "score": 0.45,
+  "confidence": 0.82
+ },
+ "maligned": {
+  "score": 1.45,
+  "confidence": 0.25
+ },
+ "nestjs-doctor": {
+  "score": 0.5,
+  "confidence": 0.76
+ },
+ "paprika": {
+  "score": 0.52,
+  "confidence": 0.74
+ },
+ "pelusa": {
+  "score": 0.96,
+  "confidence": 0.51
+ },
+ "php7mar": {
+  "score": 0.39,
+  "confidence": 0.84
+ },
+ "promval": {
+  "score": 0.75,
+  "confidence": 0.62
+ },
+ "relint": {
+  "score": 1.31,
+  "confidence": 0.68
+ },
+ "rhabdomancer": {
+  "score": 0.12,
+  "confidence": 0.96
+ },
+ "shisho": {
+  "score": 0.67,
+  "confidence": 0.68
+ },
+ "steady": {
+  "score": 1.76,
+  "confidence": 0.14
+ },
+ "structcheck": {
+  "score": 0.53,
+  "confidence": 0.75
+ },
+ "tclchecker": {
+  "score": 0.56,
+  "confidence": 0.72
+ },
+ "teEther": {
+  "score": 1.09,
+  "confidence": 0.44
+ },
+ "thai-lint": {
+  "score": 1.42,
+  "confidence": 0.45
+ },
+ "todocheck": {
+  "score": 0.83,
+  "confidence": 0.62
+ },
+ "vestige": {
+  "score": 1.02,
+  "confidence": 0.48
+ },
+ "warnalyzer": {
+  "score": 0.97,
+  "confidence": 0.53
+ },
+ "weggli": {
+  "score": 1.05,
+  "confidence": 0.5
+ },
+ "zanadir": {
+  "score": 1.0,
+  "confidence": 0.51
+ },
+ "zarn": {
+  "score": 0.74,
+  "confidence": 0.63
  }
 }

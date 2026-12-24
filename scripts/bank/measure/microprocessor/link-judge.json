@@ -148,5 +148,285 @@
   "title": "Tensilica",
   "verdict": "parent",
   "about": "Tensilica, company that made Xtensa"
+ },
+ "Pentium II": {
+  "title": "Pentium_II",
+  "verdict": "own",
+  "about": "Intel Pentium II processor"
+ },
+ "Pentium III": {
+  "title": "Pentium_III",
+  "verdict": "own",
+  "about": "Intel Pentium III processor"
+ },
+ "AMD Bulldozer": {
+  "title": "Bulldozer_(microarchitecture)",
+  "verdict": "own",
+  "about": "AMD Bulldozer microarchitecture"
+ },
+ "Atom": {
+  "title": "Intel_Atom",
+  "verdict": "own",
+  "about": "Intel Atom processor line"
+ },
+ "Pentium 4": {
+  "title": "Pentium_4",
+  "verdict": "own",
+  "about": "Intel Pentium 4 processor"
+ },
+ "Athlon 64": {
+  "title": "Athlon_64",
+  "verdict": "own",
+  "about": "AMD Athlon 64 processor"
+ },
+ "Alder Lake": {
+  "title": "Alder_Lake",
+  "verdict": "own",
+  "about": "Intel Alder Lake microarchitecture and processors"
+ },
+ "Cell": {
+  "title": "Cell_(processor)",
+  "verdict": "own",
+  "about": "IBM Cell processor"
+ },
+ "Comet Lake": {
+  "title": "Comet_Lake",
+  "verdict": "own",
+  "about": "Intel Comet Lake processors"
+ },
+ "Ice Lake": {
+  "title": "Ice_Lake_(microprocessor)",
+  "verdict": "own",
+  "about": "Intel Ice Lake processors"
+ },
+ "Intel 80186": {
+  "title": "Intel_80186",
+  "verdict": "own",
+  "about": "Intel 80186 microprocessor"
+ },
+ "AMD K6": {
+  "title": "AMD_K6",
+  "verdict": "own",
+  "about": "AMD K6 processor"
+ },
+ "Intel Lunar Lake": {
+  "title": "Lunar_Lake",
+  "verdict": "own",
+  "about": "Intel Lunar Lake processors"
+ },
+ "Intel Meteor Lake": {
+  "title": "Meteor_Lake",
+  "verdict": "own",
+  "about": "Intel Meteor Lake processors"
+ },
+ "Motorola 68030": {
+  "title": "Motorola_68030",
+  "verdict": "own",
+  "about": "Motorola 68030 microprocessor"
+ },
+ "Pentium MMX": {
+  "title": "Pentium_(original)",
+  "verdict": "parent",
+  "about": "original Pentium, of which MMX is a variant"
+ },
+ "Pentium Pro": {
+  "title": "Pentium_Pro",
+  "verdict": "own",
+  "about": "Intel Pentium Pro processor"
+ },
+ "PowerPC 750": {
+  "title": "PowerPC_7xx",
+  "verdict": "parent",
+  "about": "PowerPC 7xx family including the 750"
+ },
+ "Raptor Lake": {
+  "title": "Raptor_Lake",
+  "verdict": "own",
+  "about": "Intel Raptor Lake processors"
+ },
+ "Rocket Lake": {
+  "title": "Rocket_Lake",
+  "verdict": "own",
+  "about": "Intel Rocket Lake processors"
+ },
+ "Sapphire Rapids": {
+  "title": "Sapphire_Rapids",
+  "verdict": "own",
+  "about": "Intel Sapphire Rapids Xeon processors"
+ },
+ "AMD K6-2": {
+  "title": "AMD_K6-2",
+  "verdict": "own",
+  "about": "AMD K6-2 processor"
+ },
+ "Intel Broadwell": {
+  "title": "Broadwell_(microarchitecture)",
+  "verdict": "own",
+  "about": "Intel Broadwell microarchitecture"
+ },
+ "Zen 2": {
+  "title": "Zen_2",
+  "verdict": "own",
+  "about": "AMD Zen 2 microarchitecture"
+ },
+ "Zen 3": {
+  "title": "Zen_3",
+  "verdict": "own",
+  "about": "AMD Zen 3 microarchitecture"
+ },
+ "Zen 4": {
+  "title": "Zen_4",
+  "verdict": "own",
+  "about": "AMD Zen 4 microarchitecture"
+ },
+ "Zen 5": {
+  "title": "Zen_5",
+  "verdict": "own",
+  "about": "AMD Zen 5 microarchitecture"
+ },
+ "Phenom II": {
+  "title": "Phenom_II",
+  "verdict": "own",
+  "about": "AMD Phenom II processors"
+ },
+ "Opteron": {
+  "title": "Opteron",
+  "verdict": "own",
+  "about": "AMD Opteron processor line"
+ },
+ "AMD Raven Ridge": {
+  "title": "AMD_APU",
+  "verdict": "parent",
+  "about": "AMD APU line, Raven Ridge is one"
+ },
+ "65C02": {
+  "title": "WDC_65C02",
+  "verdict": "own",
+  "about": "WDC 65C02 microprocessor"
+ },
+ "ARM2": {
+  "title": "List_of_ARM_processors",
+  "verdict": "parent",
+  "about": "List of ARM processors including ARM2"
+ },
+ "Arrow Lake": {
+  "title": "Arrow_Lake_(microprocessor)",
+  "verdict": "own",
+  "about": "Intel Arrow Lake processors"
+ },
+ "Cascade Lake": {
+  "title": "Cascade_Lake",
+  "verdict": "own",
+  "about": "Intel Cascade Lake processors"
+ },
+ "Coffee Lake": {
+  "title": "Coffee_Lake",
+  "verdict": "own",
+  "about": "Intel Coffee Lake processors"
+ },
+ "Emerald Rapids": {
+  "title": "Emerald_Rapids",
+  "verdict": "own",
+  "about": "Intel Emerald Rapids Xeon processors"
+ },
+ "Excavator": {
+  "title": "Excavator_(microarchitecture)",
+  "verdict": "own",
+  "about": "AMD Excavator microarchitecture"
+ },
+ "Loongson": {
+  "title": "Loongson",
+  "verdict": "own",
+  "about": "Loongson Chinese MIPS-based processor family"
+ },
+ "Granite Rapids": {
+  "title": "Granite_Rapids",
+  "verdict": "own",
+  "about": "Intel Granite Rapids Xeon processors"
+ },
+ "AMD K7": {
+  "title": "Athlon",
+  "verdict": "parent",
+  "about": "Athlon processor family, K7 is its architecture"
+ },
+ "Panther Lake": {
+  "title": "Panther_Lake_(microprocessor)",
+  "verdict": "own",
+  "about": "Intel Panther Lake processors"
+ },
+ "POWER10": {
+  "title": "Power10",
+  "verdict": "own",
+  "about": "IBM Power10 processor"
+ },
+ "Tiger Lake": {
+  "title": "Tiger_Lake",
+  "verdict": "own",
+  "about": "Intel Tiger Lake processors"
+ },
+ "Mendocino": {
+  "title": "Celeron",
+  "verdict": "parent",
+  "about": "Celeron line, Mendocino is one core"
+ },
+ "Intel P6": {
+  "title": "P6_(microarchitecture)",
+  "verdict": "own",
+  "about": "Intel P6 microarchitecture"
+ },
+ "AMD Raphael": {
+  "title": "Ryzen",
+  "verdict": "parent",
+  "about": "AMD Ryzen family, Raphael is one generation"
+ },
+ "Zen 6": {
+  "title": "Zen_6",
+  "verdict": "own",
+  "about": "AMD Zen 6 microarchitecture"
+ },
+ "Motorola 68060": {
+  "title": "Motorola_68060",
+  "verdict": "own",
+  "about": "Motorola 68060 microprocessor"
+ },
+ "Knights Corner": {
+  "title": "Xeon_Phi",
+  "verdict": "parent",
+  "about": "Xeon Phi family, Knights Corner is first generation"
+ },
+ "Temash": {
+  "title": "Jaguar_(microarchitecture)",
+  "verdict": "parent",
+  "about": "Jaguar microarchitecture, Temash is a chip using it"
+ },
+ "Nova Lake": {
+  "title": "Nova_Lake_(microprocessor)",
+  "verdict": "own",
+  "about": "Intel Nova Lake microprocessor architecture"
+ },
+ "eZ80": {
+  "title": "Zilog_eZ80",
+  "verdict": "own",
+  "about": "Zilog eZ80 microprocessor"
+ },
+ "Huawei Kunpeng 920": {
+  "title": "HiSilicon",
+  "verdict": "parent",
+  "about": "HiSilicon, Kunpeng chip maker"
+ },
+ "Hygon Dhyana": {
+  "title": "Epyc",
+  "verdict": "parent",
+  "about": "AMD Epyc server processor family"
+ },
+ "AMD Llano": {
+  "title": "List_of_AMD_processors_with_3D_graphics",
+  "verdict": "parent",
+  "about": "List of AMD processors with 3D graphics"
+ },
+ "Beckton": {
+  "title": "Xeon",
+  "verdict": "parent",
+  "about": "Intel Xeon processor family"
  }
 }

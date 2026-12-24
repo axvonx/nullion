@@ -24,10 +24,7 @@ id: concurrency-control-protocol · domain: data-graphics-algorithms · status: 
 - TLRW (auto)
 
 ## Memory leak
-- Backward-oriented optimistic concurrency control | BOCC (auto)
-- Forward-oriented optimistic concurrency control | FOCC (auto)
-- Multiversion optimistic concurrency control (auto)
-- Primary copy locking (auto)
+- Janus (auto)
 
 ## Race condition
 - Index locking | Index lock (auto)
@@ -36,16 +33,6 @@ id: concurrency-control-protocol · domain: data-graphics-algorithms · status: 
 - No-wait (auto)
 - Precision locking (auto)
 - Serialization graph testing | SGT (auto)
-- ARIES/IM | ARIES Index Management (auto)
-- 2PL-HP | two-phase locking high priority (auto)
-- Percolator (auto)
-- Precisely Serializable Snapshot Isolation (auto)
-- Rococo (auto)
-- Read/write priority ceiling protocol | RW-PCP (auto)
-- SLOG (auto)
-- Speculative concurrency control | SCC (auto)
-- Very Lightweight Locking | VLL (auto)
-- Escrow locking (auto)
 
 ## Heisenbug
 - TicToc (auto)
@@ -108,7 +95,6 @@ id: concurrency-control-protocol · domain: data-graphics-algorithms · status: 
 - IC3 (auto)
 - InvalSTM (auto)
 - JVSTM (auto)
-- Janus (auto)
 - MDCC (auto)
 - OLFIT | Optimistic Latch-Free Index Traversal (auto)
 - OPT-WAIT (auto)
@@ -117,6 +103,20 @@ id: concurrency-control-protocol · domain: data-graphics-algorithms · status: 
 - RSTM (auto)
 - TAPIR | Transactional Application Protocol for Inconsistent Replication (auto)
 - WAIT-50 (auto)
+- Backward-oriented optimistic concurrency control | BOCC (auto)
+- Forward-oriented optimistic concurrency control | FOCC (auto)
+- Multiversion optimistic concurrency control (auto)
+- Primary copy locking (auto)
+- ARIES/IM | ARIES Index Management (auto)
+- 2PL-HP | two-phase locking high priority (auto)
+- Percolator (auto)
+- Precisely Serializable Snapshot Isolation (auto)
+- Rococo (auto)
+- Read/write priority ceiling protocol | RW-PCP (auto)
+- SLOG (auto)
+- Speculative concurrency control | SCC (auto)
+- Very Lightweight Locking | VLL (auto)
+- Escrow locking (auto)
 
 ## Bit Flip
 - Lehman-Yao B-link protocol

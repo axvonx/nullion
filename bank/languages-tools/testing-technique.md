@@ -91,6 +91,12 @@ id: testing-technique · domain: languages-tools · status: approved
 - Checklist-based testing (auto)
 - Configuration testing (auto)
 - Localization testing | L10n testing (auto)
+- Selective regression testing (auto)
+- Authorization testing (auto)
+- Bug bash (auto)
+- Condition/decision coverage (auto)
+- Internationalization testing | i18n testing (auto)
+- Record and replay testing (auto)
 
 ## Memory leak
 - symbolic execution | symbolic execution testing | symbolic evaluation | symbex (auto)
@@ -106,15 +112,7 @@ id: testing-technique · domain: languages-tools · status: approved
 - Testing in production | TiP (auto)
 - Top-down integration testing | Top-down testing (auto)
 - Visual regression testing | Screenshot testing (auto)
-- Selective regression testing (auto)
-- A/A testing (auto)
-- Authorization testing (auto)
-- Bug bash (auto)
-- Condition/decision coverage (auto)
-- Hallway testing | hallway usability testing (auto)
-- Internationalization testing | i18n testing (auto)
-- Synthetic monitoring (auto)
-- Test suite minimization | test case minimization (auto)
+- Deterministic simulation testing | DST (auto)
 
 ## Race condition
 - modified condition/decision coverage | MC/DC | MCDC testing (auto)
@@ -148,15 +146,7 @@ id: testing-technique · domain: languages-tools · status: approved
 - Stateful fuzzing (auto)
 - Syntax testing (auto)
 - Traffic replay testing (auto)
-- Abuse case testing (auto)
-- Bounded exhaustive testing (auto)
-- Linearizability checking (auto)
-- Network partition testing (auto)
-- Probabilistic concurrency testing | PCT (auto)
-- Record and replay testing (auto)
-- Schedule fuzzing (auto)
-- Swarm testing (auto)
-- Tour-based testing (auto)
+- Synthetic monitoring (auto)
 
 ## Heisenbug
 - lazy systematic unit testing (auto)
@@ -201,7 +191,6 @@ id: testing-technique · domain: languages-tools · status: approved
 - All-uses coverage (auto)
 - Base choice testing (auto)
 - Context bounding (auto)
-- Deterministic simulation testing | DST (auto)
 - Differential query plans (auto)
 - Each choice testing (auto)
 - Equivalence modulo inputs | EMI (auto)
@@ -214,6 +203,17 @@ id: testing-technique · domain: languages-tools · status: approved
 - Stateless model checking | SMC (auto)
 - Tap compare (auto)
 - LCSAJ | Linear Code Sequence and Jump | LCSAJ coverage (auto)
+- A/A testing (auto)
+- Hallway testing | hallway usability testing (auto)
+- Test suite minimization | test case minimization (auto)
+- Abuse case testing (auto)
+- Bounded exhaustive testing (auto)
+- Linearizability checking (auto)
+- Network partition testing (auto)
+- Probabilistic concurrency testing | PCT (auto)
+- Schedule fuzzing (auto)
+- Swarm testing (auto)
+- Tour-based testing (auto)
 
 ## Bit Flip
 - X-machine testing | stream X-machine testing | Stream X-Machine

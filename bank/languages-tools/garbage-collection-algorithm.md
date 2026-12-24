@@ -32,9 +32,7 @@ id: garbage-collection-algorithm · domain: languages-tools · status: approved
 - Concurrent Mark Sweep (CMS) collector | Concurrent mark sweep collector | CMS collector (auto)
 - Tracing garbage collection | Tracing GC (auto)
 - Go's concurrent tri-color collector (auto)
-- CPython cycle collector (auto)
-- Lua incremental collector (auto)
-- Scavenger (auto)
+- SGen (auto)
 
 ## Race condition
 - Shenandoah | Shenandoah GC (auto)
@@ -55,16 +53,6 @@ id: garbage-collection-algorithm · domain: languages-tools · status: approved
 - Mostly parallel collection | Mostly parallel garbage collection (auto)
 - Older-first (auto)
 - Sticky mark bits (auto)
-- Generation scavenging | Ungar's generation scavenging (auto)
-- ART Concurrent Copying (auto)
-- Age-oriented collection (auto)
-- GHC nonmoving collector (auto)
-- Lazy reference counting (auto)
-- Lease-based garbage collection (auto)
-- Pauseless (auto)
-- RGenGC | Restricted generational GC (auto)
-- Reference listing (auto)
-- SGen (auto)
 
 ## Heisenbug
 - Immix | mark-region | Immix GC | mark-region GC (auto)
@@ -123,6 +111,18 @@ id: garbage-collection-algorithm · domain: languages-tools · status: approved
 - Stopless (auto)
 - optavgpause (auto)
 - optthruput (auto)
+- CPython cycle collector (auto)
+- Lua incremental collector (auto)
+- Scavenger (auto)
+- Generation scavenging | Ungar's generation scavenging (auto)
+- ART Concurrent Copying (auto)
+- Age-oriented collection (auto)
+- GHC nonmoving collector (auto)
+- Lazy reference counting (auto)
+- Lease-based garbage collection (auto)
+- Pauseless (auto)
+- RGenGC | Restricted generational GC (auto)
+- Reference listing (auto)
 
 ## Bit Flip
 - train algorithm | Mature Object Space

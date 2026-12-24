@@ -178,6 +178,10 @@
    "async-lock",
    5
   ],
+  "async-openai": [
+   "async-openai",
+   4
+  ],
   "async-std": [
    "async-std",
    10
@@ -462,9 +466,17 @@
    "defmt",
    7
   ],
+  "deno_core": [
+   "deno_core",
+   9
+  ],
   "derive-more": [
    "derive-more",
    32
+  ],
+  "dfdx": [
+   "dfdx",
+   3
   ],
   "diesel": [
    "diesel orm",
@@ -517,6 +529,10 @@
   "embassy-executor": [
    "embassy-executor",
    4
+  ],
+  "embedded-graphics": [
+   "embedded-graphics",
+   18
   ],
   "embedded-hal": [
    "embedded-hal",
@@ -898,6 +914,10 @@
    "libz-sys",
    1
   ],
+  "lightningcss": [
+   "lightningcss",
+   6
+  ],
   "lock_api": [
    "lock_api",
    3
@@ -1078,6 +1098,10 @@
    "ordered-float",
    4
   ],
+  "ordered-hash-map": [
+   "ordered-hash-map",
+   4
+  ],
   "out-reference": [
    "out-reference",
    12
@@ -1085,6 +1109,14 @@
   "owning_ref": [
    "owning_ref",
    2
+  ],
+  "oxc_allocator": [
+   "oxc_allocator",
+   2
+  ],
+  "oxc_parser": [
+   "oxc-parser",
+   3
   ],
   "oxigraph": [
    "oxigraph",
@@ -1230,6 +1262,10 @@
    "regex-automata",
    9
   ],
+  "relm4": [
+   "relm4",
+   13
+  ],
   "remove_dir_all": [
    "remove_dir_all",
    2
@@ -1289,6 +1325,10 @@
   "russh": [
    "russh",
    8
+  ],
+  "rust-bert": [
+   "rust-bert",
+   3
   ],
   "rust-crypto": [
    "rust-crypto",
@@ -1597,6 +1637,10 @@
   "svix": [
    "svix",
    15
+  ],
+  "swc_ecma_parser": [
+   "swc_ecma_parser",
+   1
   ],
   "syn": [
    "syn crate",
@@ -2137,6 +2181,10 @@
   "xdg-home": [
    "xdg_home",
    2
+  ],
+  "xilem": [
+   "xilem",
+   26
   ],
   "xml-rs": [
    "xml-rs",

@@ -742,5 +742,505 @@
  "Fractran": {
   "score": 0.88,
   "confidence": 0.76
+ },
+ "External memory model": {
+  "score": 1.81,
+  "confidence": 0.54
+ },
+ "General recursive functions": {
+  "score": 1.17,
+  "confidence": 0.72
+ },
+ "Linear context-free rewriting systems": {
+  "score": 0.32,
+  "confidence": 0.85
+ },
+ "Multidimensional Turing machine": {
+  "score": 0.91,
+  "confidence": 0.75
+ },
+ "Oblivious RAM": {
+  "score": 0.84,
+  "confidence": 0.71
+ },
+ "One-instruction set computer": {
+  "score": 1.39,
+  "confidence": 0.7
+ },
+ "Partial combinatory algebra": {
+  "score": 0.42,
+  "confidence": 0.79
+ },
+ "Positive range concatenation grammar": {
+  "score": 0.14,
+  "confidence": 0.94
+ },
+ "Rabin automaton": {
+  "score": 0.58,
+  "confidence": 0.72
+ },
+ "Streett automaton": {
+  "score": 0.47,
+  "confidence": 0.76
+ },
+ "Topological quantum computer": {
+  "score": 0.58,
+  "confidence": 0.72
+ },
+ "Visibly pushdown automaton": {
+  "score": 0.8,
+  "confidence": 0.7
+ },
+ "Weak Büchi automaton": {
+  "score": 0.39,
+  "confidence": 0.82
+ },
+ "sequential machine": {
+  "score": 1.49,
+  "confidence": 0.62
+ },
+ "Augmented marked graph": {
+  "score": 0.41,
+  "confidence": 0.8
+ },
+ "ω-automaton": {
+  "score": 0.89,
+  "confidence": 0.72
+ },
+ "Bird–Meertens formalism": {
+  "score": 0.24,
+  "confidence": 0.89
+ },
+ "Boson sampling": {
+  "score": 0.6,
+  "confidence": 0.74
+ },
+ "Bridging model": {
+  "score": 0.68,
+  "confidence": 0.64
+ },
+ "Double pushout graph rewriting": {
+  "score": 0.4,
+  "confidence": 0.8
+ },
+ "Generalized nondeterministic finite automaton": {
+  "score": 0.81,
+  "confidence": 0.72
+ },
+ "Globally asynchronous locally synchronous": {
+  "score": 0.77,
+  "confidence": 0.62
+ },
+ "Input/output automaton": {
+  "score": 1.2,
+  "confidence": 0.7
+ },
+ "Population protocol": {
+  "score": 0.72,
+  "confidence": 0.7
+ },
+ "Real RAM": {
+  "score": 1.14,
+  "confidence": 0.72
+ },
+ "Artificial neural network": {
+  "score": 4.27,
+  "confidence": 0.48
+ },
+ "Nondeterministic pushdown automaton": {
+  "score": 1.77,
+  "confidence": 0.55
+ },
+ "Deterministic automaton": {
+  "score": 2.62,
+  "confidence": 0.52
+ },
+ "Abstract machine": {
+  "score": 2.62,
+  "confidence": 0.45
+ },
+ "Recurrent neural network": {
+  "score": 3.18,
+  "confidence": 0.36
+ },
+ "Abstract rewriting system": {
+  "score": 1.25,
+  "confidence": 0.66
+ },
+ "Membrane computing": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "Nondeterministic Büchi automaton": {
+  "score": 0.66,
+  "confidence": 0.68
+ },
+ "Parity automaton": {
+  "score": 0.79,
+  "confidence": 0.72
+ },
+ "Post machine": {
+  "score": 1.25,
+  "confidence": 0.7
+ },
+ "Transition system": {
+  "score": 2.26,
+  "confidence": 0.6
+ },
+ "Alternating automaton": {
+  "score": 0.98,
+  "confidence": 0.74
+ },
+ "Fork–join model": {
+  "score": 2.83,
+  "confidence": 0.68
+ },
+ "General recursive function": {
+  "score": 1.21,
+  "confidence": 0.72
+ },
+ "Semi-Thue system": {
+  "score": 0.5,
+  "confidence": 0.75
+ },
+ "UML state machine": {
+  "score": 2.52,
+  "confidence": 0.64
+ },
+ "Arithmetic circuit": {
+  "score": 1.23,
+  "confidence": 0.72
+ },
+ "Asynchronous shared memory model": {
+  "score": 1.71,
+  "confidence": 0.53
+ },
+ "Communication complexity model": {
+  "score": 1.01,
+  "confidence": 0.72
+ },
+ "Discrete event model": {
+  "score": 2.41,
+  "confidence": 0.61
+ },
+ "Interactive proof system": {
+  "score": 1.03,
+  "confidence": 0.77
+ },
+ "Message passing model": {
+  "score": 2.95,
+  "confidence": 0.74
+ },
+ "Pregel model": {
+  "score": 1.78,
+  "confidence": 0.54
+ },
+ "Streaming model": {
+  "score": 2.04,
+  "confidence": 0.63
+ },
+ "Deterministic Büchi automaton": {
+  "score": 0.68,
+  "confidence": 0.66
+ },
+ "Quantum random-access machine": {
+  "score": 0.44,
+  "confidence": 0.8
+ },
+ "Splicing system": {
+  "score": 0.3,
+  "confidence": 0.85
+ },
+ "Synchronous reactive model": {
+  "score": 1.38,
+  "confidence": 0.63
+ },
+ "Type-2 Turing machine": {
+  "score": 0.53,
+  "confidence": 0.73
+ },
+ "Work-depth model": {
+  "score": 1.3,
+  "confidence": 0.67
+ },
+ "Accumulator machine": {
+  "score": 1.97,
+  "confidence": 0.46
+ },
+ "Communicating X-machine": {
+  "score": 0.23,
+  "confidence": 0.9
+ },
+ "Generalized Büchi automaton": {
+  "score": 0.67,
+  "confidence": 0.66
+ },
+ "Semi-deterministic Büchi automaton": {
+  "score": 0.22,
+  "confidence": 0.9
+ },
+ "range concatenation grammar": {
+  "score": 0.25,
+  "confidence": 0.88
+ },
+ "Peptide computing": {
+  "score": 0.25,
+  "confidence": 0.88
+ },
+ "Counter-free automaton": {
+  "score": 0.56,
+  "confidence": 0.73
+ },
+ "P′′": {
+  "score": 0.55,
+  "confidence": 0.76
+ },
+ "E-LOTOS": {
+  "score": 0.38,
+  "confidence": 0.83
+ },
+ "Abstract rewriting machine": {
+  "score": 0.75,
+  "confidence": 0.64
+ },
+ "Aperiodic finite-state automaton": {
+  "score": 0.58,
+  "confidence": 0.7
+ },
+ "Attributed graph grammar": {
+  "score": 0.38,
+  "confidence": 0.82
+ },
+ "Bigraph": {
+  "score": 0.65,
+  "confidence": 0.68
+ },
+ "CO-OPN": {
+  "score": 0.34,
+  "confidence": 0.83
+ },
+ "Circuits over sets of natural numbers": {
+  "score": 0.21,
+  "confidence": 0.91
+ },
+ "Cirquent calculus": {
+  "score": 0.1,
+  "confidence": 0.96
+ },
+ "Co-Büchi automaton": {
+  "score": 0.55,
+  "confidence": 0.72
+ },
+ "CoDi": {
+  "score": 0.63,
+  "confidence": 0.7
+ },
+ "Continuous automaton": {
+  "score": 0.64,
+  "confidence": 0.69
+ },
+ "Dualistic Petri nets": {
+  "score": 0.42,
+  "confidence": 0.8
+ },
+ "Recursive transition network": {
+  "score": 1.43,
+  "confidence": 0.67
+ },
+ "Unambiguous finite automaton": {
+  "score": 0.6,
+  "confidence": 0.72
+ },
+ "Life-like cellular automaton": {
+  "score": 2.53,
+  "confidence": 0.48
+ },
+ "Production system": {
+  "score": 1.97,
+  "confidence": 0.62
+ },
+ "Straight-line program": {
+  "score": 0.79,
+  "confidence": 0.7
+ },
+ "Wang tile": {
+  "score": 1.0,
+  "confidence": 0.76
+ },
+ "Abstract tile assembly model": {
+  "score": 0.3,
+  "confidence": 0.86
+ },
+ "Algebraic computation tree": {
+  "score": 0.66,
+  "confidence": 0.69
+ },
+ "Beeping model": {
+  "score": 1.17,
+  "confidence": 0.43
+ },
+ "CESK machine": {
+  "score": 0.69,
+  "confidence": 0.66
+ },
+ "CONGEST model": {
+  "score": 0.74,
+  "confidence": 0.64
+ },
+ "Cache-oblivious model": {
+  "score": 1.26,
+  "confidence": 0.64
+ },
+ "Congested clique": {
+  "score": 0.52,
+  "confidence": 0.74
+ },
+ "Dynamic dataflow": {
+  "score": 1.09,
+  "confidence": 0.69
+ },
+ "Heard-Of model": {
+  "score": 0.95,
+  "confidence": 0.54
+ },
+ "Heterochronous dataflow": {
+  "score": 0.56,
+  "confidence": 0.72
+ },
+ "Infinite-time Turing machine": {
+  "score": 0.43,
+  "confidence": 0.8
+ },
+ "Iterated immediate snapshot model": {
+  "score": 0.29,
+  "confidence": 0.86
+ },
+ "LOCAL model": {
+  "score": 1.49,
+  "confidence": 0.24
+ },
+ "Linear optical quantum computing": {
+  "score": 0.49,
+  "confidence": 0.77
+ },
+ "Malament–Hogarth spacetime computer": {
+  "score": 0.14,
+  "confidence": 0.94
+ },
+ "Ordinal Turing machine": {
+  "score": 0.2,
+  "confidence": 0.9
+ },
+ "Parameterized synchronous dataflow": {
+  "score": 0.4,
+  "confidence": 0.81
+ },
+ "Physarum machine": {
+  "score": 0.44,
+  "confidence": 0.78
+ },
+ "Quantum lambda calculus": {
+  "score": 0.29,
+  "confidence": 0.86
+ },
+ "Filtered-popping recursive transition network": {
+  "score": 0.29,
+  "confidence": 0.86
+ },
+ "General purpose analog computer": {
+  "score": 0.37,
+  "confidence": 0.82
+ },
+ "HBJ model": {
+  "score": 0.58,
+  "confidence": 0.74
+ },
+ "HighLife": {
+  "score": 1.04,
+  "confidence": 0.66
+ },
+ "Kappa calculus": {
+  "score": 0.37,
+  "confidence": 0.82
+ },
+ "Nobili cellular automata": {
+  "score": 1.25,
+  "confidence": 0.38
+ },
+ "One clean qubit model": {
+  "score": 0.47,
+  "confidence": 0.78
+ },
+ "Prioritized Petri net": {
+  "score": 0.91,
+  "confidence": 0.74
+ },
+ "Pure type system": {
+  "score": 0.8,
+  "confidence": 0.69
+ },
+ "Relational transducer": {
+  "score": 0.54,
+  "confidence": 0.75
+ },
+ "Seeds": {
+  "score": 0.87,
+  "confidence": 0.59
+ },
+ "System U": {
+  "score": 0.69,
+  "confidence": 0.66
+ },
+ "Wolfram's 2-state 3-symbol Turing machine": {
+  "score": 1.39,
+  "confidence": 0.64
+ },
+ "ZX-calculus": {
+  "score": 0.2,
+  "confidence": 0.9
+ },
+ "CARDIAC": {
+  "score": 0.6,
+  "confidence": 0.72
+ },
+ "LOTOS": {
+  "score": 0.5,
+  "confidence": 0.76
+ },
+ "Reo": {
+  "score": 0.33,
+  "confidence": 0.84
+ },
+ "McCarthy formalism": {
+  "score": 0.81,
+  "confidence": 0.62
+ },
+ "Q-systems": {
+  "score": 0.82,
+  "confidence": 0.6
+ },
+ "Single pushout graph rewriting": {
+  "score": 0.35,
+  "confidence": 0.84
+ },
+ "Tagged deterministic finite automaton": {
+  "score": 0.53,
+  "confidence": 0.74
+ },
+ "Storage modification machine": {
+  "score": 0.22,
+  "confidence": 0.9
+ },
+ "Scenario-aware dataflow": {
+  "score": 0.31,
+  "confidence": 0.84
+ },
+ "Sticker system": {
+  "score": 0.9,
+  "confidence": 0.55
+ },
+ "Three Instruction Machine": {
+  "score": 0.84,
+  "confidence": 0.59
  }
 }

@@ -15,8 +15,6 @@ id: fft-algorithm · domain: data-graphics-algorithms · status: approved
 ## Memory leak
 - Radix-3 (auto)
 - Split-radix | SRFFT (auto)
-- Nonuniform FFT (auto)
-- Sande-Tukey (auto)
 
 ## Race condition
 - Goertzel algorithm | Goertzel filter | Sliding Goertzel (auto)
@@ -28,18 +26,6 @@ id: fft-algorithm · domain: data-graphics-algorithms · status: approved
 - Generalized Goertzel algorithm (auto)
 - Radix-2^3 | Radix-2^3 FFT (auto)
 - Tangent FFT (auto)
-- Additive FFT (auto)
-- Bergland real FFT (auto)
-- Binary-exchange FFT (auto)
-- Dutt-Rokhlin algorithm (auto)
-- ECFFT | Elliptic curve FFT (auto)
-- FFAST | Fast Fourier Aliasing-based Sparse Transform (auto)
-- Gauss's FFT (auto)
-- Pencil decomposition FFT (auto)
-- Polar FFT (auto)
-- Pseudo-polar FFT (auto)
-- Radix-2/8 split-radix FFT (auto)
-- Slab decomposition FFT (auto)
 
 ## Heisenbug
 - Bailey's FFT algorithm | four-step FFT | Bailey's FFT | 4-step FFT (auto)
@@ -112,6 +98,20 @@ id: fft-algorithm · domain: data-graphics-algorithms · status: approved
 - Sorensen real-valued split-radix FFT (auto)
 - Split vector-radix FFT (auto)
 - Truncated Fourier transform | TFT (auto)
+- Nonuniform FFT (auto)
+- Sande-Tukey (auto)
+- Additive FFT (auto)
+- Bergland real FFT (auto)
+- Binary-exchange FFT (auto)
+- Dutt-Rokhlin algorithm (auto)
+- ECFFT | Elliptic curve FFT (auto)
+- FFAST | Fast Fourier Aliasing-based Sparse Transform (auto)
+- Gauss's FFT (auto)
+- Pencil decomposition FFT (auto)
+- Polar FFT (auto)
+- Pseudo-polar FFT (auto)
+- Radix-2/8 split-radix FFT (auto)
+- Slab decomposition FFT (auto)
 
 ## Bit Flip
 - Danielson-Lanczos algorithm | Danielson-Lanczos FFT

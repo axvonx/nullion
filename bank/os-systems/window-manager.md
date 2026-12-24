@@ -75,12 +75,6 @@ id: window-manager · domain: os-systems · status: approved
 - GNOME Kiosk (auto)
 - steamcompmgr | steamcompmgr [ citation needed ] (auto)
 - Treeland (auto)
-- catwm (auto)
-- deepin-wm | Deepin Window Manager (auto)
-- Hildon Desktop (auto)
-- CLFSWM (auto)
-- Guile WM (auto)
-- mcwm (auto)
 
 ## Heisenbug
 - CTWM | Claude's Tab Window Manager (auto)
@@ -172,6 +166,12 @@ id: window-manager · domain: os-systems · status: approved
 - FancyWM (auto)
 - katriawm (auto)
 - windowchef (auto)
+- catwm (auto)
+- deepin-wm | Deepin Window Manager (auto)
+- Hildon Desktop (auto)
+- CLFSWM (auto)
+- Guile WM (auto)
+- mcwm (auto)
 
 ## Bit Flip
 - Scwm | Scheme Configurable Window Manager

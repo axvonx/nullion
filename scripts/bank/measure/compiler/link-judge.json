@@ -138,5 +138,25 @@
   "title": "Mono_(software)",
   "verdict": "parent",
   "about": "Mono framework, which includes the mcs compiler"
+ },
+ "MinGW": {
+  "title": "MinGW",
+  "verdict": "own",
+  "about": "MinGW, Windows port of GNU compiler toolchain"
+ },
+ "Borland C++": {
+  "title": "Borland_C++",
+  "verdict": "own",
+  "about": "Borland C++ compiler and IDE product"
+ },
+ "Gleam": {
+  "title": "Gleam_(programming_language)",
+  "verdict": "own",
+  "about": "Gleam programming language and its compiler"
+ },
+ "V": {
+  "title": "V_(programming_language)",
+  "verdict": "own",
+  "about": "V programming language (vlang)"
  }
 }

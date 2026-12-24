@@ -274,5 +274,325 @@
  "Collide+Power": {
   "score": 0.8,
   "confidence": 0.6
+ },
+ "Collide+Probe": {
+  "score": 0.93,
+  "confidence": 0.55
+ },
+ "DRAMA": {
+  "score": 1.1,
+  "confidence": 0.45
+ },
+ "Half&Half": {
+  "score": 0.68,
+  "confidence": 0.64
+ },
+ "Hot Pixels": {
+  "score": 0.26,
+  "confidence": 0.88
+ },
+ "Jump Over ASLR": {
+  "score": 0.37,
+  "confidence": 0.82
+ },
+ "MemJam": {
+  "score": 0.31,
+  "confidence": 0.88
+ },
+ "Pathfinder": {
+  "score": 0.36,
+  "confidence": 0.81
+ },
+ "Prime+Scope": {
+  "score": 0.61,
+  "confidence": 0.7
+ },
+ "Reload+Refresh": {
+  "score": 1.56,
+  "confidence": 0.24
+ },
+ "SpectreRewind": {
+  "score": 0.44,
+  "confidence": 0.76
+ },
+ "AfterImage": {
+  "score": 0.33,
+  "confidence": 0.84
+ },
+ "BlindSide": {
+  "score": 0.48,
+  "confidence": 0.78
+ },
+ "Cache Games": {
+  "score": 1.61,
+  "confidence": 0.22
+ },
+ "CopyCat": {
+  "score": 0.46,
+  "confidence": 0.78
+ },
+ "EntryBleed": {
+  "score": 0.59,
+  "confidence": 0.72
+ },
+ "FLOP": {
+  "score": 0.63,
+  "confidence": 0.7
+ },
+ "Frontal attack": {
+  "score": 0.62,
+  "confidence": 0.7
+ },
+ "LadderLeak": {
+  "score": 0.62,
+  "confidence": 0.67
+ },
+ "Leaky Frontends": {
+  "score": 0.84,
+  "confidence": 0.58
+ },
+ "Leaky Way": {
+  "score": 0.95,
+  "confidence": 0.53
+ },
+ "Nemesis": {
+  "score": 0.26,
+  "confidence": 0.9
+ },
+ "NetCAT": {
+  "score": 0.22,
+  "confidence": 0.91
+ },
+ "SLAP": {
+  "score": 0.78,
+  "confidence": 0.62
+ },
+ "SgxPectre": {
+  "score": 0.92,
+  "confidence": 0.67
+ },
+ "Spook.js": {
+  "score": 0.52,
+  "confidence": 0.76
+ },
+ "Xlate": {
+  "score": 0.68,
+  "confidence": 0.68
+ },
+ "ÆPIC Leak": {
+  "score": 1.56,
+  "confidence": 0.5
+ },
+ "Data Bounce": {
+  "score": 0.56,
+  "confidence": 0.72
+ },
+ "EchoLoad": {
+  "score": 0.58,
+  "confidence": 0.73
+ },
+ "SysBumps": {
+  "score": 0.17,
+  "confidence": 0.92
+ },
+ "Speculative Store Bypass (CVE-2018-3639)": {
+  "score": 1.99,
+  "confidence": 0.6
+ },
+ "TSX Asynchronous Abort (TAA)": {
+  "score": 0.92,
+  "confidence": 0.72
+ },
+ "Kocher timing attack": {
+  "score": 2.68,
+  "confidence": 0.5
+ },
+ "Speculative buffer overflows": {
+  "score": 0.78,
+  "confidence": 0.6
+ },
+ "MDS attacks": {
+  "score": 2.07,
+  "confidence": 0.61
+ },
+ "Bernstein's AES cache-timing attack": {
+  "score": 1.79,
+  "confidence": 0.52
+ },
+ "Correlation power analysis": {
+  "score": 1.16,
+  "confidence": 0.68
+ },
+ "Load+Reload": {
+  "score": 1.47,
+  "confidence": 0.48
+ },
+ "ARMageddon": {
+  "score": 0.5,
+  "confidence": 0.76
+ },
+ "CIPHERLEAKS": {
+  "score": 1.06,
+  "confidence": 0.45
+ },
+ "CacheZoom": {
+  "score": 1.0,
+  "confidence": 0.52
+ },
+ "Controlled-channel attack": {
+  "score": 0.66,
+  "confidence": 0.66
+ },
+ "KyberSlash": {
+  "score": 0.36,
+  "confidence": 0.82
+ },
+ "Template attack": {
+  "score": 1.22,
+  "confidence": 0.67
+ },
+ "AEPIC Leak": {
+  "score": 0.82,
+  "confidence": 0.6
+ },
+ "Double Page Fault attack": {
+  "score": 0.63,
+  "confidence": 0.68
+ },
+ "SLAM": {
+  "score": 0.58,
+  "confidence": 0.71
+ },
+ "Spectre-LAM": {
+  "score": 0.56,
+  "confidence": 0.72
+ },
+ "Software Grand Exposure": {
+  "score": 1.03,
+  "confidence": 0.48
+ },
+ "MDSUM (CVE-2019-11091)": {
+  "score": 1.21,
+  "confidence": 0.66
+ },
+ "Dedup Est Machina": {
+  "score": 0.76,
+  "confidence": 0.63
+ },
+ "AnC": {
+  "score": 2.16,
+  "confidence": 0.0
+ },
+ "Branch Shadowing": {
+  "score": 0.75,
+  "confidence": 0.66
+ },
+ "Cache Template Attacks": {
+  "score": 1.2,
+  "confidence": 0.66
+ },
+ "CacheBleed": {
+  "score": 1.12,
+  "confidence": 0.63
+ },
+ "The Spy in the Sandbox": {
+  "score": 0.62,
+  "confidence": 0.7
+ },
+ "iLeakage": {
+  "score": 0.67,
+  "confidence": 0.7
+ },
+ "Flushgeist": {
+  "score": 0.47,
+  "confidence": 0.78
+ },
+ "Flush+Prefetch": {
+  "score": 1.36,
+  "confidence": 0.62
+ },
+ "CacheQuote": {
+  "score": 1.16,
+  "confidence": 0.4
+ },
+ "DrK": {
+  "score": 1.13,
+  "confidence": 0.42
+ },
+ "Post-Barrier Spectre": {
+  "score": 0.63,
+  "confidence": 0.68
+ },
+ "Prefetch+Prefetch": {
+  "score": 0.38,
+  "confidence": 0.8
+ },
+ "Prefetch+Reload": {
+  "score": 1.35,
+  "confidence": 0.53
+ },
+ "Prime+Prune+Probe": {
+  "score": 0.7,
+  "confidence": 0.66
+ },
+ "Simple Branch Prediction Analysis": {
+  "score": 1.21,
+  "confidence": 0.67
+ },
+ "Speculative interference attack": {
+  "score": 1.02,
+  "confidence": 0.49
+ },
+ "SpectreRSB (CVE-2018-15572)": {
+  "score": 1.22,
+  "confidence": 0.66
+ },
+ "LazyFP (CVE-2018-3665)": {
+  "score": 0.83,
+  "confidence": 0.7
+ },
+ "Bounds Check Bypass Store (CVE-2018-3693)": {
+  "score": 1.39,
+  "confidence": 0.6
+ },
+ "Native BHI": {
+  "score": 0.58,
+  "confidence": 0.73
+ },
+ "TagBleed": {
+  "score": 0.45,
+  "confidence": 0.78
+ },
+ "Binoculars": {
+  "score": 0.37,
+  "confidence": 0.82
+ },
+ "Hacky Racers": {
+  "score": 0.47,
+  "confidence": 0.8
+ },
+ "I See Dead µops": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "Lord of the Ring(s)": {
+  "score": 2.25,
+  "confidence": 0.0
+ },
+ "Medusa": {
+  "score": 0.3,
+  "confidence": 0.88
+ },
+ "TDXdown": {
+  "score": 0.43,
+  "confidence": 0.8
+ },
+ "Take A Way": {
+  "score": 1.75,
+  "confidence": 0.12
+ },
+ "TruSpy": {
+  "score": 0.62,
+  "confidence": 0.69
  }
 }

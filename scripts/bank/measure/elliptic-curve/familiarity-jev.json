@@ -334,5 +334,185 @@
  "GC512C": {
   "score": 1.34,
   "confidence": 0.33
+ },
+ "id-GostR3410-2001-CryptoPro-A-ParamSet": {
+  "score": 0.41,
+  "confidence": 0.8
+ },
+ "id-tc26-gost-3410-2012-256-paramSetA": {
+  "score": 0.28,
+  "confidence": 0.86
+ },
+ "secq256k1": {
+  "score": 1.84,
+  "confidence": 0.48
+ },
+ "BLS12-446": {
+  "score": 0.68,
+  "confidence": 0.68
+ },
+ "EcGFp5": {
+  "score": 0.77,
+  "confidence": 0.6
+ },
+ "Oakley-EC2N-3": {
+  "score": 0.63,
+  "confidence": 0.69
+ },
+ "Oakley-EC2N-4": {
+  "score": 0.62,
+  "confidence": 0.69
+ },
+ "do255e": {
+  "score": 0.79,
+  "confidence": 0.62
+ },
+ "do255s": {
+  "score": 1.12,
+  "confidence": 0.45
+ },
+ "jq255e": {
+  "score": 1.91,
+  "confidence": 0.37
+ },
+ "jq255s": {
+  "score": 1.43,
+  "confidence": 0.3
+ },
+ "NUMSP256D1": {
+  "score": 1.41,
+  "confidence": 0.52
+ },
+ "NUMSP256T1": {
+  "score": 1.31,
+  "confidence": 0.36
+ },
+ "NUMSP384D1": {
+  "score": 1.41,
+  "confidence": 0.52
+ },
+ "NUMSP384T1": {
+  "score": 1.52,
+  "confidence": 0.51
+ },
+ "NUMSP512D1": {
+  "score": 1.06,
+  "confidence": 0.48
+ },
+ "NUMSP512T1": {
+  "score": 0.99,
+  "confidence": 0.49
+ },
+ "wap-wsg-idm-ecid-wtls1": {
+  "score": 0.29,
+  "confidence": 0.88
+ },
+ "wap-wsg-idm-ecid-wtls8": {
+  "score": 0.42,
+  "confidence": 0.8
+ },
+ "wap-wsg-idm-ecid-wtls9": {
+  "score": 0.46,
+  "confidence": 0.78
+ },
+ "prime192v2": {
+  "score": 1.56,
+  "confidence": 0.59
+ },
+ "prime239v1": {
+  "score": 1.94,
+  "confidence": 0.46
+ },
+ "Bandersnatch": {
+  "score": 1.48,
+  "confidence": 0.26
+ },
+ "Ed-on-BLS12-377": {
+  "score": 0.5,
+  "confidence": 0.76
+ },
+ "Tweedledee": {
+  "score": 0.84,
+  "confidence": 0.57
+ },
+ "Tweedledum": {
+  "score": 0.71,
+  "confidence": 0.64
+ },
+ "secp112r1": {
+  "score": 1.02,
+  "confidence": 0.7
+ },
+ "BLS12-461": {
+  "score": 0.73,
+  "confidence": 0.64
+ },
+ "BLS24-479": {
+  "score": 0.72,
+  "confidence": 0.65
+ },
+ "BN-P638": {
+  "score": 0.72,
+  "confidence": 0.64
+ },
+ "FP256BN": {
+  "score": 1.61,
+  "confidence": 0.56
+ },
+ "FP512BN": {
+  "score": 0.87,
+  "confidence": 0.58
+ },
+ "Fp254BNb": {
+  "score": 1.24,
+  "confidence": 0.57
+ },
+ "GLS254": {
+  "score": 0.67,
+  "confidence": 0.67
+ },
+ "brainpoolP160t1": {
+  "score": 0.87,
+  "confidence": 0.71
+ },
+ "brainpoolP192t1": {
+  "score": 0.88,
+  "confidence": 0.7
+ },
+ "brainpoolP224t1": {
+  "score": 0.86,
+  "confidence": 0.68
+ },
+ "brainpoolP320t1": {
+  "score": 0.9,
+  "confidence": 0.7
+ },
+ "BLS48-581": {
+  "score": 0.9,
+  "confidence": 0.71
+ },
+ "BN462": {
+  "score": 0.94,
+  "confidence": 0.55
+ },
+ "CP6-782": {
+  "score": 0.7,
+  "confidence": 0.66
+ },
+ "Curve3617": {
+  "score": 1.5,
+  "confidence": 0.57
+ },
+ "Curve9767": {
+  "score": 1.03,
+  "confidence": 0.48
+ },
+ "MNT4-298": {
+  "score": 0.67,
+  "confidence": 0.68
+ },
+ "MNT6-298": {
+  "score": 0.57,
+  "confidence": 0.72
  }
 }

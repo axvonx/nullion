@@ -33,18 +33,12 @@ id: kubernetes-resource-kind · domain: os-systems · status: approved
 - SelfSubjectAccessReview (auto)
 - SubjectAccessReview | SAR (auto)
 - TokenReview (auto)
-- AuditSink (auto)
-- PodSecurityPolicy | PSP (auto)
 
 ## Race condition
 - CSIDriver | csi-driver-v1 (auto)
 - CertificateSigningRequest | CSR | certificate-signing-request-v1 (auto)
 - SelfSubjectReview (auto)
-- ClusterCIDR (auto)
-- PodSchedulingContext (auto)
-- ResourceClaimParameters (auto)
-- ResourceClassParameters (auto)
-- ThirdPartyResource | TPR (auto)
+- PodSecurityPolicy | PSP (auto)
 
 ## Heisenbug
 - MutatingAdmissionPolicyBinding | mutating-admission-policy-binding-v1 (auto)
@@ -97,6 +91,12 @@ id: kubernetes-resource-kind · domain: os-systems · status: approved
 - SelfSubjectRulesReview (auto)
 - EvictionRequest (auto)
 - InitializerConfiguration (auto)
+- AuditSink (auto)
+- ClusterCIDR (auto)
+- PodSchedulingContext (auto)
+- ResourceClaimParameters (auto)
+- ResourceClassParameters (auto)
+- ThirdPartyResource | TPR (auto)
 
 ## Bit Flip
 - ComponentStatus | component-status-v1

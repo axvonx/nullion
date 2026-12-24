@@ -26,6 +26,13 @@ id: lock · domain: os-systems · status: approved
 - counting semaphore
 - binary semaphore
 - Kernel mutex (auto)
+- DistributedMutex (auto)
+- RLock (auto)
+- ReentrantReadWriteLock (auto)
+- Kernel semaphore (auto)
+- ZooKeeper lock (auto)
+- Inode lock (auto)
+- Page table lock (auto)
 
 ## Memory leak
 - recursive mutex | reentrant lock | reentrant mutex | recursive lock | ReentrantLock | std::recursive_mutex
@@ -47,16 +54,7 @@ id: lock · domain: os-systems · status: approved
 - latch
 - intrinsic lock | monitor lock | Monitor | Monitor (synchronization)
 - named mutex
-- mtx_pool (auto)
-- Burns-Lamport algorithm (auto)
-- Chubby lock (auto)
-- DistributedMutex (auto)
-- MicroLock (auto)
-- RLock (auto)
-- ReentrantReadWriteLock (auto)
-- Kernel semaphore (auto)
-- reader-writer spinlock (auto)
-- timed mutex (auto)
+- ShedLock (auto)
 
 ## Race condition
 - MCS lock | mellor-crummey scott lock | Mellor-Crummey and Scott lock | mcs_spinlock
@@ -85,24 +83,6 @@ id: lock · domain: os-systems · status: approved
 - Ricart–Agrawala algorithm (auto)
 - Code locking (auto)
 - Wound-Wait | Wound/Wait Deadlock-Proof Mutex Design (auto)
-- BRAVO lock (auto)
-- Lamport's fast mutex (auto)
-- OSSpinLock (auto)
-- RTNL lock (auto)
-- ShedLock (auto)
-- Yang-Anderson lock (auto)
-- ZooKeeper lock (auto)
-- etcd lock (auto)
-- Fenced lock (auto)
-- File lease (auto)
-- Inode lock (auto)
-- Metadata lock (auto)
-- mmap_lock | mmap_sem (auto)
-- Opportunistic lock (auto)
-- os_unfair_lock (auto)
-- Page table lock (auto)
-- per-VMA lock (auto)
-- tasklist_lock (auto)
 
 ## Heisenbug
 - qrwlock | queued rwlock | queued read-write lock
@@ -188,6 +168,26 @@ id: lock · domain: os-systems · status: approved
 - Remote Core Locking | RCL (auto)
 - schema stability lock (auto)
 - tournament lock (auto)
+- mtx_pool (auto)
+- Burns-Lamport algorithm (auto)
+- Chubby lock (auto)
+- MicroLock (auto)
+- reader-writer spinlock (auto)
+- timed mutex (auto)
+- BRAVO lock (auto)
+- Lamport's fast mutex (auto)
+- OSSpinLock (auto)
+- RTNL lock (auto)
+- Yang-Anderson lock (auto)
+- etcd lock (auto)
+- Fenced lock (auto)
+- File lease (auto)
+- Metadata lock (auto)
+- mmap_lock | mmap_sem (auto)
+- Opportunistic lock (auto)
+- os_unfair_lock (auto)
+- per-VMA lock (auto)
+- tasklist_lock (auto)
 
 ## Bit Flip
 - Malthusian lock

@@ -16,11 +16,11 @@ id: consensus-protocol · domain: data-graphics-algorithms · status: approved
 - Nakamoto consensus | Nakamoto consensus protocol | Bitcoin consensus protocol | Nakamoto (auto)
 - Tendermint | Tendermint consensus | Tendermint BFT (auto)
 - Gasper (auto)
+- CRaft (auto)
 
 ## Memory leak
 - Hashgraph | Hashgraph consensus | Swirlds Hashgraph (auto)
 - Ben-Or Randomized Consensus | Ben-Or et al (auto)
-- ABCAST (auto)
 
 ## Race condition
 - MinBFT (auto)
@@ -40,14 +40,6 @@ id: consensus-protocol · domain: data-graphics-algorithms · status: approved
 - SPECTRE (auto)
 - TowerBFT (auto)
 - WPaxos | Wide-area Paxos (auto)
-- Accord (auto)
-- Alpenglow (auto)
-- BABE | Blind Assignment for Blockchain Extension (auto)
-- Clique | Clique PoA (auto)
-- FaB Paxos | Fast Byzantine Paxos (auto)
-- GRANDPA | GHOST-based Recursive Ancestor Deriving Prefix Agreement (auto)
-- S-Paxos (auto)
-- Shoal (auto)
 - Totem (auto)
 
 ## Heisenbug
@@ -140,7 +132,6 @@ id: consensus-protocol · domain: data-graphics-algorithms · status: approved
 - Thunderella (auto)
 - Turpin-Coan (auto)
 - Bracha's randomized consensus (auto)
-- CRaft (auto)
 - Cachin-Kursawe-Shoup (auto)
 - Damysus (auto)
 - Dumbo-NG (auto)
@@ -159,6 +150,15 @@ id: consensus-protocol · domain: data-graphics-algorithms · status: approved
 - Speeding Dumbo (auto)
 - Trans/Total (auto)
 - VABA | Validated Asynchronous Byzantine Agreement (auto)
+- ABCAST (auto)
+- Accord (auto)
+- Alpenglow (auto)
+- BABE | Blind Assignment for Blockchain Extension (auto)
+- Clique | Clique PoA (auto)
+- FaB Paxos | Fast Byzantine Paxos (auto)
+- GRANDPA | GHOST-based Recursive Ancestor Deriving Prefix Agreement (auto)
+- S-Paxos (auto)
+- Shoal (auto)
 
 ## Bit Flip
 - Synod | Synod protocol | Lamport Synod

@@ -42,7 +42,6 @@ id: video-game-console-1990s · domain: hardware-security-history · status: app
 - PC Engine GT | PC Engine GT TurboExpress PC Engine LT (auto)
 - Dendy (auto)
 - Pegasus (auto)
-- CPS Changer (auto)
 
 ## Heisenbug
 - Bandai Playdia | Playdia | プレイディア (auto)
@@ -61,6 +60,7 @@ id: video-game-console-1990s · domain: hardware-security-history · status: app
 - Game Axe (auto)
 - Game Master | Hartung Game Master (auto)
 - Koei PasoGo (auto)
+- CPS Changer (auto)
 
 ## Bit Flip
 - Casio Loopy | Loopy

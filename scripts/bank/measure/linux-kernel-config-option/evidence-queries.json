@@ -3268,5 +3268,541 @@
    "intel rapl",
    "powercap"
   ]
+ ],
+ "CONFIG_RSEQ": [
+  [
+   "restartable sequences",
+   null
+  ],
+  [
+   "rseq",
+   "kernel"
+  ],
+  [
+   "rseq",
+   "linux"
+  ]
+ ],
+ "CONFIG_HIGH_RES_TIMERS": [
+  [
+   "high resolution timers",
+   "kernel"
+  ],
+  [
+   "hrtimers",
+   null
+  ],
+  [
+   "high-resolution timers",
+   "linux"
+  ]
+ ],
+ "CONFIG_IKCONFIG": [
+  [
+   "ikconfig",
+   null
+  ],
+  [
+   "/proc/config.gz",
+   null
+  ],
+  [
+   "config.gz",
+   "kernel"
+  ]
+ ],
+ "CONFIG_BPF_JIT": [
+  [
+   "bpf jit",
+   null
+  ],
+  [
+   "ebpf jit",
+   null
+  ],
+  [
+   "bpf_jit",
+   null
+  ]
+ ],
+ "CONFIG_PM_DEVFREQ": [
+  [
+   "devfreq",
+   null
+  ],
+  [
+   "dev_freq",
+   "kernel"
+  ]
+ ],
+ "CONFIG_CPU_FREQ_GOV_ONDEMAND": [
+  [
+   "ondemand governor",
+   null
+  ],
+  [
+   "ondemand",
+   "cpufreq"
+  ]
+ ],
+ "CONFIG_DETECT_HUNG_TASK": [
+  [
+   "hung task",
+   "kernel"
+  ],
+  [
+   "khungtaskd",
+   null
+  ]
+ ],
+ "CONFIG_ARM64_PTR_AUTH": [
+  [
+   "pointer authentication",
+   "arm64"
+  ],
+  [
+   "arm64 pointer authentication",
+   null
+  ],
+  [
+   "ptr_auth",
+   "arm64"
+  ]
+ ],
+ "CONFIG_PREEMPT_DYNAMIC": [
+  [
+   "dynamic preemption",
+   "kernel"
+  ],
+  [
+   "preempt_dynamic",
+   null
+  ]
+ ],
+ "CONFIG_PSI": [
+  [
+   "pressure stall information",
+   null
+  ],
+  [
+   "psi",
+   "cgroup"
+  ],
+  [
+   "psi",
+   "pressure"
+  ]
+ ],
+ "CONFIG_MQ_IOSCHED_DEADLINE": [
+  [
+   "mq-deadline",
+   null
+  ],
+  [
+   "mq deadline",
+   "scheduler"
+  ]
+ ],
+ "CONFIG_VHOST": [
+  [
+   "vhost",
+   "virtio"
+  ],
+  [
+   "vhost",
+   "kvm"
+  ]
+ ],
+ "CONFIG_PARAVIRT": [
+  [
+   "paravirtualization",
+   "kernel"
+  ],
+  [
+   "paravirt",
+   "kernel"
+  ],
+  [
+   "paravirt_ops",
+   null
+  ]
+ ],
+ "CONFIG_CALL_DEPTH_TRACKING": [
+  [
+   "call depth tracking",
+   null
+  ],
+  [
+   "call_depth_tracking",
+   null
+  ]
+ ],
+ "CONFIG_STACKPROTECTOR": [
+  [
+   "stack protector",
+   "gcc"
+  ],
+  [
+   "stack protector",
+   "kernel"
+  ],
+  [
+   "stackprotector",
+   null
+  ]
+ ],
+ "CONFIG_MMC": [
+  [
+   "mmc",
+   "linux"
+  ],
+  [
+   "mmc",
+   "kernel"
+  ],
+  [
+   "mmc/sd",
+   null
+  ]
+ ],
+ "CONFIG_CPU_FREQ_GOV_SCHEDUTIL": [
+  [
+   "schedutil",
+   null
+  ]
+ ],
+ "CONFIG_VETH": [
+  [
+   "veth",
+   "container"
+  ],
+  [
+   "veth",
+   "network"
+  ],
+  [
+   "veth pair",
+   null
+  ],
+  [
+   "veth",
+   "namespace"
+  ]
+ ],
+ "CONFIG_SYN_COOKIES": [
+  [
+   "syn cookies",
+   null
+  ],
+  [
+   "syncookies",
+   null
+  ],
+  [
+   "syn cookie",
+   null
+  ]
+ ],
+ "CONFIG_DPLL": [
+  [
+   "dpll",
+   "kernel"
+  ],
+  [
+   "dpll",
+   "netlink"
+  ],
+  [
+   "dpll subsystem",
+   null
+  ]
+ ],
+ "CONFIG_KALLSYMS": [
+  [
+   "kallsyms",
+   null
+  ]
+ ],
+ "CONFIG_SHADOW_CALL_STACK": [
+  [
+   "shadow call stack",
+   null
+  ],
+  [
+   "shadowcallstack",
+   null
+  ],
+  [
+   "scs",
+   "shadow"
+  ]
+ ],
+ "CONFIG_BLK_DEV_DRBD": [
+  [
+   "drbd",
+   null
+  ]
+ ],
+ "CONFIG_X86_X32_ABI": [
+  [
+   "x32 abi",
+   null
+  ],
+  [
+   "x32",
+   "abi"
+  ],
+  [
+   "x32",
+   "kernel"
+  ]
+ ],
+ "CONFIG_MOST": [
+  [
+   "most",
+   "optolyzer"
+  ],
+  [
+   "most",
+   "automotive"
+  ],
+  [
+   "media oriented systems transport",
+   null
+  ]
+ ],
+ "CONFIG_DEBUG_PAGEALLOC": [
+  [
+   "debug_pagealloc",
+   null
+  ],
+  [
+   "debug pagealloc",
+   null
+  ]
+ ],
+ "CONFIG_X86_INTEL_MEMORY_PROTECTION_KEYS": [
+  [
+   "memory protection keys",
+   "intel"
+  ],
+  [
+   "protection keys",
+   "pku"
+  ],
+  [
+   "pkeys",
+   "linux"
+  ],
+  [
+   "pku",
+   "x86"
+  ]
+ ],
+ "CONFIG_RANDSTRUCT": [
+  [
+   "randstruct",
+   null
+  ],
+  [
+   "structure layout randomization",
+   null
+  ],
+  [
+   "struct layout randomization",
+   null
+  ]
+ ],
+ "CONFIG_BLK_DEV_ZONED": [
+  [
+   "zoned block devices",
+   null
+  ],
+  [
+   "blk_dev_zoned",
+   null
+  ],
+  [
+   "zoned block device",
+   null
+  ],
+  [
+   "zbd",
+   "zoned"
+  ]
+ ],
+ "CONFIG_X86_UMIP": [
+  [
+   "umip",
+   "x86"
+  ],
+  [
+   "user-mode instruction prevention",
+   null
+  ],
+  [
+   "umip",
+   "kernel"
+  ]
+ ],
+ "CONFIG_NET_SCH_NETEM": [
+  [
+   "netem",
+   null
+  ]
+ ],
+ "CONFIG_MACVLAN": [
+  [
+   "macvlan",
+   null
+  ]
+ ],
+ "CONFIG_BLK_INLINE_ENCRYPTION": [
+  [
+   "blk-crypto",
+   null
+  ],
+  [
+   "inline encryption",
+   "block"
+  ],
+  [
+   "inline encryption",
+   "kernel"
+  ]
+ ],
+ "CONFIG_INTEL_TDX_GUEST": [
+  [
+   "intel tdx guest",
+   null
+  ],
+  [
+   "tdx guest",
+   "linux"
+  ],
+  [
+   "tdx guest",
+   "kernel"
+  ]
+ ],
+ "CONFIG_IOMMUFD": [
+  [
+   "iommufd",
+   null
+  ]
+ ],
+ "CONFIG_I3C": [
+  [
+   "i3c",
+   "bus"
+  ],
+  [
+   "i3c",
+   "kernel"
+  ],
+  [
+   "i3c",
+   "linux"
+  ]
+ ],
+ "CONFIG_CFI_CLANG": [
+  [
+   "cfi",
+   "clang"
+  ],
+  [
+   "control flow integrity",
+   "kernel"
+  ],
+  [
+   "kcfi",
+   null
+  ]
+ ],
+ "CONFIG_VHOST_NET": [
+  [
+   "vhost-net",
+   null
+  ],
+  [
+   "vhost_net",
+   null
+  ]
+ ],
+ "CONFIG_X86_INTEL_PSTATE": [
+  [
+   "intel_pstate",
+   null
+  ],
+  [
+   "intel pstate",
+   null
+  ]
+ ],
+ "CONFIG_RETPOLINE": [
+  [
+   "retpoline",
+   null
+  ],
+  [
+   "retpolines",
+   null
+  ]
+ ],
+ "CONFIG_VIRTIO_BALLOON": [
+  [
+   "virtio-balloon",
+   null
+  ],
+  [
+   "virtio_balloon",
+   null
+  ],
+  [
+   "balloon",
+   "virtio"
+  ]
+ ],
+ "CONFIG_CPU_SRSO": [
+  [
+   "srso",
+   "amd"
+  ],
+  [
+   "srso mitigation",
+   null
+  ],
+  [
+   "srso",
+   "kernel"
+  ]
+ ],
+ "CONFIG_BLK_WBT": [
+  [
+   "writeback throttling",
+   null
+  ],
+  [
+   "blk-wbt",
+   null
+  ],
+  [
+   "wbt",
+   "block"
+  ]
+ ],
+ "CONFIG_MICROCODE": [
+  [
+   "microcode loading",
+   "kernel"
+  ],
+  [
+   "microcode",
+   "linux"
+  ],
+  [
+   "microcode",
+   "intel"
+  ]
  ]
 }

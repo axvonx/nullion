@@ -102,6 +102,7 @@ id: programming-language · domain: languages-tools · status: approved
 - ColdFusion | Macromedia ColdFusion (auto)
 - Luau | Roblox Lua (auto)
 - Visual Basic (auto)
+- Cairo (auto)
 
 ## Memory leak
 - Erlang
@@ -320,6 +321,12 @@ id: programming-language · domain: languages-tools · status: approved
 - Sass | syntactically awesome style sheets (auto)
 - MAD | GOM | MAD/I | Michigan Algorithm Decoder | Good Old Mad (auto)
 - xBase (auto)
+- LIGO (auto)
+- Pine Script (auto)
+- Vyper (auto)
+- Xonsh (auto)
+- Quil (auto)
+- Stax (auto)
 
 ## Race condition
 - APL
@@ -486,35 +493,14 @@ id: programming-language · domain: languages-tools · status: approved
 - Sequential Function Chart (auto)
 - Ur (auto)
 - Bigloo (auto)
-- ArnoldC (auto)
-- CJam (auto)
-- Cairo (auto)
-- Clarity (auto)
 - Grain (auto)
-- Inko (auto)
 - Jakt (auto)
-- Jelly (auto)
-- LIGO (auto)
-- Lobster (auto)
-- Michelson (auto)
 - MoonBit (auto)
-- Noir (auto)
-- Papyrus (auto)
-- Pine Script (auto)
-- Scilla (auto)
-- SourcePawn (auto)
 - Sway (auto)
 - TidalCycles | Tidal (auto)
 - Unison (auto)
-- Vale (auto)
-- Vyper (auto)
-- Xonsh (auto)
-- Yul (auto)
 - fish | fish shell (auto)
-- Hedy (auto)
 - Koka (auto)
-- Quil (auto)
-- Quipper (auto)
 
 ## Heisenbug
 - BCPL
@@ -2014,7 +2000,6 @@ id: programming-language · domain: languages-tools · status: approved
 - Oils | Oil shell (auto)
 - Produire (auto)
 - Pyth (auto)
-- Stax (auto)
 - Taxi (auto)
 - Underload (auto)
 - Velato (auto)
@@ -2024,6 +2009,21 @@ id: programming-language · domain: languages-tools · status: approved
 - BitBitJump (auto)
 - COLASL (auto)
 - Trefunge (auto)
+- ArnoldC (auto)
+- CJam (auto)
+- Clarity (auto)
+- Inko (auto)
+- Jelly (auto)
+- Lobster (auto)
+- Michelson (auto)
+- Noir (auto)
+- Papyrus (auto)
+- Scilla (auto)
+- SourcePawn (auto)
+- Vale (auto)
+- Yul (auto)
+- Hedy (auto)
+- Quipper (auto)
 
 ## Bit Flip
 - Plankalkül | plankalkul

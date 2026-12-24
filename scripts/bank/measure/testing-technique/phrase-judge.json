@@ -18,5 +18,40 @@
   "title": "differential testing",
   "verdict": "own",
   "about": "comparing outputs of implementations on same inputs to find bugs"
+ },
+ "Destructive testing": {
+  "title": "destructive testing",
+  "verdict": "own",
+  "about": "testing by pushing hardware or systems until they break"
+ },
+ "Testing in production": {
+  "title": "testing in production",
+  "verdict": "own",
+  "about": "running tests or experiments on live production systems"
+ },
+ "Synthetic monitoring": {
+  "title": "synthetic monitoring",
+  "verdict": "own",
+  "about": "scripted probes simulating user traffic to monitor uptime"
+ },
+ "Dynamic application security testing": {
+  "title": "dast",
+  "verdict": "own",
+  "about": "black-box security scanning of running web applications"
+ },
+ "Hardware-in-the-loop testing": {
+  "title": "hardware-in-the-loop",
+  "verdict": "own",
+  "about": "testing embedded hardware with simulated environment in loop"
+ },
+ "Deterministic simulation testing": {
+  "title": "deterministic simulation testing",
+  "verdict": "own",
+  "about": "reproducible fault-injection testing with deterministic simulated execution"
+ },
+ "Each choice testing": {
+  "title": "each-choice",
+  "verdict": "namesake",
+  "about": "ordinary phrase: each choice, e.g. Rust or CLI options"
  }
 }

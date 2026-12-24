@@ -18,10 +18,11 @@ id: join-algorithm · domain: data-graphics-algorithms · status: approved
 - shuffled hash join | shuffle hash join (auto)
 - Simple hash join (auto)
 - hash-merge join (auto)
-- hybrid join (auto)
+- Parallel hash join (auto)
 
 ## Memory leak
-- R-tree join (auto)
+- Minesweeper (auto)
+- Tetris (auto)
 
 ## Race condition
 - Partition-wise join (auto)
@@ -33,17 +34,6 @@ id: join-algorithm · domain: data-graphics-algorithms · status: approved
 - Handshake join (auto)
 - Hash teams (auto)
 - Rank join (auto)
-- Parallel hash join (auto)
-- TwigStack (auto)
-- Concise hash table join (auto)
-- Forward scan join (auto)
-- Staircase join (auto)
-- Jive join (auto)
-- Pass-Join (auto)
-- PathStack (auto)
-- Quickjoin (auto)
-- Invisible join (auto)
-- Plane-sweep join (auto)
 
 ## Heisenbug
 - piecewise merge join (auto)
@@ -99,7 +89,6 @@ id: join-algorithm · domain: data-graphics-algorithms · status: approved
 - MESHJOIN (auto)
 - MPJoin (auto)
 - MPMGJN (auto)
-- Minesweeper (auto)
 - PANDA (auto)
 - PPJoin (auto)
 - PPJoin+ (auto)
@@ -113,13 +102,24 @@ id: join-algorithm · domain: data-graphics-algorithms · status: approved
 - Slot index spatial join (auto)
 - Stack-Tree-Anc (auto)
 - TOUCH (auto)
-- Tetris (auto)
 - Timeline join (auto)
 - TreeTracker join (auto)
 - Trie-Join (auto)
 - diag-join (auto)
 - exclusion merge join (auto)
 - Size Separation Spatial Join | S3J (auto)
+- hybrid join (auto)
+- R-tree join (auto)
+- TwigStack (auto)
+- Concise hash table join (auto)
+- Forward scan join (auto)
+- Staircase join (auto)
+- Jive join (auto)
+- Pass-Join (auto)
+- PathStack (auto)
+- Quickjoin (auto)
+- Invisible join (auto)
+- Plane-sweep join (auto)
 
 ## Bit Flip
 - NPRR

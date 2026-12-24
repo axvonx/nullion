@@ -58,5 +58,70 @@
   "title": "vic-ii",
   "verdict": "own",
   "about": "Commodore 64 VIC-II video chip"
+ },
+ "Radeon RX 9070": {
+  "title": "rx 9070",
+  "verdict": "own",
+  "about": "AMD Radeon RX 9070 graphics card"
+ },
+ "Radeon RX 9070 XT": {
+  "title": "rx 9070 xt",
+  "verdict": "own",
+  "about": "AMD Radeon RX 9070 XT graphics card"
+ },
+ "H200": {
+  "title": "nvidia h200",
+  "verdict": "own",
+  "about": "Nvidia H200 datacenter GPU"
+ },
+ "Intel Arc B580": {
+  "title": "arc b580",
+  "verdict": "own",
+  "about": "Intel Arc B580 GPU"
+ },
+ "Apple M1 GPU": {
+  "title": "m1 gpu",
+  "verdict": "own",
+  "about": "Apple M1 chip's integrated GPU"
+ },
+ "MI300X": {
+  "title": "mi300x",
+  "verdict": "own",
+  "about": "AMD Instinct MI300X AI accelerator"
+ },
+ "AMD Instinct MI350X": {
+  "title": "mi350x",
+  "verdict": "own",
+  "about": "AMD Instinct MI350X AI accelerator"
+ },
+ "Arc Pro": {
+  "title": "intel arc pro",
+  "verdict": "own",
+  "about": "Intel Arc Pro workstation GPUs"
+ },
+ "AMD Instinct MI355X": {
+  "title": "mi355x",
+  "verdict": "own",
+  "about": "AMD Instinct MI355X AI accelerator"
+ },
+ "GH200": {
+  "title": "grace hopper",
+  "verdict": "own",
+  "about": "Nvidia Grace Hopper superchip (GH200)"
+ },
+ "GB200": {
+  "title": "gb200",
+  "verdict": "own",
+  "about": "Nvidia GB200 Grace Blackwell superchip"
+ },
+ "L40S": {
+  "title": "l40s",
+  "verdict": "own",
+  "about": "Nvidia L40S datacenter GPU"
+ },
+ "VirGL": {
+  "title": "virgl",
+  "verdict": "own",
+  "about": "VirGL virtual GPU for QEMU guests"
  }
 }

@@ -28,9 +28,6 @@ id: display-technology · domain: everyday-computing · status: approved
 - LCD projection | LCD front-projection (auto)
 - Quantum dot (auto)
 - 7-segment (auto)
-- Waveguide display (auto)
-- Neon lamp (auto)
-- Rear-projection display (auto)
 
 ## Memory leak
 - Autostereoscopic display | Autostereoscopy | glasses-free 3D | glassesless 3D (auto)
@@ -51,12 +48,7 @@ id: display-technology · domain: everyday-computing · status: approved
 - PVA | Patterned vertical alignment (auto)
 - Passive-matrix LCD (auto)
 - Shadow-mask CRT (auto)
-- Micro-OLED (auto)
-- NanoCell (auto)
 - Pepper's ghost (auto)
-- Persistence of vision display | POV display (auto)
-- Triluminos (auto)
-- Eight-segment display | 8-segment display (auto)
 
 ## Race condition
 - split-flap display | Solari board | split-flap | flap display | Solari departure board | Flapper board | Flap display board | Flip Display | Pragotron | Split-flap sign (auto)
@@ -105,16 +97,9 @@ id: display-technology · domain: everyday-computing · status: approved
 - Burroughs Self-Scan | Self-scan display (auto)
 - OCB | Optically compensated bend (auto)
 - PDLC | Polymer-dispersed liquid crystal (auto)
-- Diamondtron (auto)
-- Dual-cell LCD (auto)
-- Electrofluidic display (auto)
-- Laser beam scanning (auto)
-- Memory LCD (auto)
-- Photonic crystal display (auto)
-- QNED (auto)
-- SiPix (auto)
 - Tandem OLED (auto)
-- Plasmonic display | Plasmonic (auto)
+- Neon lamp (auto)
+- Rear-projection display (auto)
 
 ## Heisenbug
 - electrowetting | EWD (auto)
@@ -206,6 +191,21 @@ id: display-technology · domain: everyday-computing · status: approved
 - Trivision (auto)
 - Additron tube (auto)
 - Geer tube (auto)
+- Waveguide display (auto)
+- Micro-OLED (auto)
+- NanoCell (auto)
+- Persistence of vision display | POV display (auto)
+- Triluminos (auto)
+- Eight-segment display | 8-segment display (auto)
+- Diamondtron (auto)
+- Dual-cell LCD (auto)
+- Electrofluidic display (auto)
+- Laser beam scanning (auto)
+- Memory LCD (auto)
+- Photonic crystal display (auto)
+- QNED (auto)
+- SiPix (auto)
+- Plasmonic display | Plasmonic (auto)
 
 ## Bit Flip
 - Charactron

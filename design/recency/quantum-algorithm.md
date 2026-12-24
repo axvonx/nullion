@@ -1,6 +1,6 @@
 # Recency: quantum-algorithm (Name a quantum algorithm)
 
-59 answers (the owner's picks left out), compared with themselves two years ago. Nothing here edits the bank: `score.py --recency --apply` does, for the lines in section 1.
+142 answers (the owner's picks left out), compared with themselves two years ago. Nothing here edits the bank: `score.py --recency --apply` does, for the lines in section 1.
 
 ## 1. Lifted one tier by a confirmed rise (0; 0 would move in the bank)
 
@@ -17,7 +17,7 @@
 ## 5. An article with tier-moving traffic and no Hacker News mention ever (0): the right article?
 
 
-## 6. Answers no query can find (0)
+## 6. Answers no query can find (1)
 
-(none)
+Taylor series Hamiltonian simulation
 

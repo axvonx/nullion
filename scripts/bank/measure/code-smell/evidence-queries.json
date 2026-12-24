@@ -1590,5 +1590,603 @@
    "programming by exception",
    null
   ]
+ ],
+ "Wide Hierarchy": [
+  [
+   "wide hierarchy",
+   "smell"
+  ],
+  [
+   "wide hierarchy",
+   "architecture"
+  ]
+ ],
+ "Ambiguous Interface": [
+  [
+   "ambiguous interface",
+   "smell"
+  ],
+  [
+   "ambiguous interface",
+   "microservice"
+  ]
+ ],
+ "Data Transmission Without Compression": [
+  [
+   "data transmission without compression",
+   null
+  ],
+  [
+   "transmission without compression",
+   "smell"
+  ]
+ ],
+ "Multipath Hierarchy": [
+  [
+   "multipath hierarchy",
+   null
+  ],
+  [
+   "multipath hierarchy",
+   "smell"
+  ]
+ ],
+ "Use of weak cryptography algorithms": [
+  [
+   "use of weak cryptography algorithms",
+   null
+  ],
+  [
+   "weak cryptography algorithms",
+   "smell"
+  ]
+ ],
+ "No Caching": [
+  [
+   "no caching",
+   "smell"
+  ],
+  [
+   "no caching",
+   "performance"
+  ]
+ ],
+ "Leaky Encapsulation": [
+  [
+   "leaky encapsulation",
+   null
+  ]
+ ],
+ "Columns and DataType Not Explicitly Set": [
+  [
+   "columns and datatype not explicitly set",
+   null
+  ],
+  [
+   "datatype not explicitly set",
+   "columns"
+  ]
+ ],
+ "Megaservice": [
+  [
+   "megaservice",
+   null
+  ],
+  [
+   "mega service",
+   "microservice"
+  ]
+ ],
+ "Unnecessary Iteration": [
+  [
+   "unnecessary iteration",
+   "smell"
+  ],
+  [
+   "unnecessary iteration",
+   "performance"
+  ]
+ ],
+ "Jumble": [
+  [
+   "jumble",
+   "smell"
+  ],
+  [
+   "jumble",
+   "architecture"
+  ]
+ ],
+ "Missing Default Case": [
+  [
+   "missing default case",
+   null
+  ],
+  [
+   "missing default",
+   "switch"
+  ]
+ ],
+ "Dead Experimental Codepaths": [
+  [
+   "dead experimental codepaths",
+   null
+  ],
+  [
+   "dead experimental code paths",
+   null
+  ]
+ ],
+ "Training / evaluation mode improper toggling": [
+  [
+   "training evaluation mode improper toggling",
+   null
+  ],
+  [
+   "improper toggling",
+   "pytorch"
+  ],
+  [
+   "eval mode",
+   "toggling"
+  ]
+ ],
+ "Invalid IP Address Binding": [
+  [
+   "invalid ip address binding",
+   null
+  ],
+  [
+   "ip address binding",
+   "smell"
+  ]
+ ],
+ "Extraneous Fetching": [
+  [
+   "extraneous fetching",
+   null
+  ],
+  [
+   "extraneous fetching",
+   "antipattern"
+  ]
+ ],
+ "Set Method Returns": [
+  [
+   "set method returns",
+   null
+  ],
+  [
+   "set method returns",
+   "smell"
+  ]
+ ],
+ "In-Place APIs Misused": [
+  [
+   "in-place apis misused",
+   null
+  ],
+  [
+   "inplace apis misused",
+   null
+  ],
+  [
+   "in-place apis",
+   "pandas"
+  ]
+ ],
+ "Use of HTTP without TLS": [
+  [
+   "use of http without tls",
+   null
+  ],
+  [
+   "http without tls",
+   "smell"
+  ]
+ ],
+ "Chain Indexing": [
+  [
+   "chain indexing",
+   "pandas"
+  ],
+  [
+   "chain indexing",
+   "smell"
+  ]
+ ],
+ "Correction Cascades": [
+  [
+   "correction cascades",
+   null
+  ],
+  [
+   "correction cascade",
+   "machine"
+  ]
+ ],
+ "Busy Database": [
+  [
+   "busy database",
+   "antipattern"
+  ],
+  [
+   "busy database",
+   "performance"
+  ]
+ ],
+ "Hard-coded Secret": [
+  [
+   "hard-coded secret",
+   null
+  ],
+  [
+   "hardcoded secret",
+   null
+  ],
+  [
+   "hardcoded credentials",
+   null
+  ],
+  [
+   "hard-coded credentials",
+   null
+  ]
+ ],
+ "Retry Storm": [
+  [
+   "retry storm",
+   null
+  ],
+  [
+   "retry storms",
+   null
+  ]
+ ],
+ "Unnecessary Macros": [
+  [
+   "unnecessary macros",
+   null
+  ],
+  [
+   "unnecessary macros",
+   "elixir"
+  ]
+ ],
+ "Extraneous Connector": [
+  [
+   "extraneous connector",
+   null
+  ],
+  [
+   "extraneous connector",
+   "architecture"
+  ]
+ ],
+ "HashMap Usage": [
+  [
+   "hashmap usage",
+   "smell"
+  ],
+  [
+   "hashmap usage",
+   "python"
+  ]
+ ],
+ "Says One But Contains Many": [
+  [
+   "says one but contains many",
+   null
+  ],
+  [
+   "says one but contains many",
+   "smell"
+  ]
+ ],
+ "Suspicious comment": [
+  [
+   "suspicious comment",
+   "smell"
+  ],
+  [
+   "suspicious comments",
+   "smell"
+  ]
+ ],
+ "Unexploited Encapsulation": [
+  [
+   "unexploited encapsulation",
+   null
+  ],
+  [
+   "unexploited encapsulation",
+   "smell"
+  ]
+ ],
+ "Wrong cuts": [
+  [
+   "wrong cuts",
+   "microservice"
+  ],
+  [
+   "wrong cuts",
+   "antipattern"
+  ]
+ ],
+ "Hardcoded Endpoints": [
+  [
+   "hardcoded endpoints",
+   null
+  ],
+  [
+   "hard-coded endpoints",
+   null
+  ],
+  [
+   "hardcoded endpoint",
+   "microservice"
+  ]
+ ],
+ "Walking through a Minefield": [
+  [
+   "walking through a minefield",
+   null
+  ],
+  [
+   "walking through a minefield",
+   "smell"
+  ]
+ ],
+ "Tag soup": [
+  [
+   "tag soup",
+   null
+  ]
+ ],
+ "Dynamic Atom Creation": [
+  [
+   "dynamic atom creation",
+   null
+  ],
+  [
+   "dynamic atoms",
+   "elixir"
+  ]
+ ],
+ "Admin by Default": [
+  [
+   "admin by default",
+   null
+  ],
+  [
+   "admin by default",
+   "antipattern"
+  ]
+ ],
+ "Unnecessary Abstraction": [
+  [
+   "unnecessary abstraction",
+   null
+  ],
+  [
+   "unnecessary abstraction",
+   "elixir"
+  ]
+ ],
+ "Monolithic Persistence": [
+  [
+   "monolithic persistence",
+   null
+  ],
+  [
+   "monolithic persistence",
+   "antipattern"
+  ]
+ ],
+ "Connector Envy": [
+  [
+   "connector envy",
+   null
+  ],
+  [
+   "connector envy",
+   "architecture"
+  ]
+ ],
+ "Feature Concentration": [
+  [
+   "feature concentration",
+   "architecture"
+  ],
+  [
+   "feature concentration",
+   "smell"
+  ]
+ ],
+ "Get Method Does Not Return": [
+  [
+   "get method does not return",
+   null
+  ],
+  [
+   "get method does not return",
+   "smell"
+  ]
+ ],
+ "Glue Code": [
+  [
+   "glue code",
+   null
+  ]
+ ],
+ "Empty Password": [
+  [
+   "empty password",
+   "smell"
+  ],
+  [
+   "empty password",
+   "hardcoded"
+  ]
+ ],
+ "Dense Structure": [
+  [
+   "dense structure",
+   "architecture"
+  ],
+  [
+   "dense structure",
+   "smell"
+  ]
+ ],
+ "GenServer Envy": [
+  [
+   "genserver envy",
+   null
+  ],
+  [
+   "genserver envy",
+   "elixir"
+  ]
+ ],
+ "Does More Than It Says": [
+  [
+   "does more than it says",
+   null
+  ],
+  [
+   "does more than it says",
+   "smell"
+  ]
+ ],
+ "Says More Than It Does": [
+  [
+   "says more than it does",
+   null
+  ],
+  [
+   "says more than it does",
+   "smell"
+  ]
+ ],
+ "Generous Leftovers": [
+  [
+   "generous leftovers",
+   null
+  ],
+  [
+   "generous leftovers",
+   "smell"
+  ]
+ ],
+ "Unrestricted IP address": [
+  [
+   "unrestricted ip address",
+   null
+  ],
+  [
+   "unrestricted ip addresses",
+   "smell"
+  ]
+ ],
+ "Improper Instantiation": [
+  [
+   "improper instantiation",
+   "antipattern"
+  ],
+  [
+   "improper instantiation",
+   "performance"
+  ]
+ ],
+ "No API Versioning": [
+  [
+   "no api versioning",
+   null
+  ],
+  [
+   "no api versioning",
+   "microservice"
+  ]
+ ],
+ "Pipeline Jungles": [
+  [
+   "pipeline jungles",
+   null
+  ],
+  [
+   "pipeline jungle",
+   "machine"
+  ]
+ ],
+ "Wobbly Service Interaction": [
+  [
+   "wobbly service interaction",
+   null
+  ],
+  [
+   "wobbly service interactions",
+   null
+  ]
+ ],
+ "No API Gateway": [
+  [
+   "no api gateway",
+   null
+  ],
+  [
+   "no api gateway",
+   "microservice"
+  ]
+ ],
+ "Chatty I/O": [
+  [
+   "chatty i/o",
+   null
+  ],
+  [
+   "chatty io",
+   "antipattern"
+  ]
+ ],
+ "Unrelated Multi-Clause Function": [
+  [
+   "unrelated multi-clause function",
+   null
+  ],
+  [
+   "multi-clause function",
+   "elixir"
+  ]
+ ],
+ "Busy Front End": [
+  [
+   "busy front end",
+   null
+  ],
+  [
+   "busy frontend",
+   "antipattern"
+  ]
+ ],
+ "Unsupervised Process": [
+  [
+   "unsupervised process",
+   "elixir"
+  ],
+  [
+   "unsupervised processes",
+   "elixir"
+  ]
+ ],
+ "Undeclared Consumers": [
+  [
+   "undeclared consumers",
+   null
+  ],
+  [
+   "undeclared consumer",
+   "machine"
+  ]
  ]
 }

@@ -28,17 +28,10 @@ id: cpu-socket · domain: hardware-security-history · status: approved
 
 ## Memory leak
 - LGA 1851 | Socket 1851 | Socket V1 (auto)
-- Socket N (auto)
 
 ## Race condition
 - LGA 2066 | Socket 2066 | Socket R4 (auto)
 - LGA 1954 (auto)
-- Socket 0 (auto)
-- Socket FS1r2 | FS1r2 (auto)
-- Socket S1g2 | S1g2 (auto)
-- Socket S1g4 | S1g4 (auto)
-- G3 (auto)
-- Socket SP7 | SP7 (auto)
 
 ## Heisenbug
 - LGA 1248 | Socket 1248 (auto)
@@ -109,6 +102,13 @@ id: cpu-socket · domain: hardware-security-history · status: approved
 - LGA 5964 (auto)
 - LGA 9324 (auto)
 - Socket SP8 (auto)
+- Socket N (auto)
+- Socket 0 (auto)
+- Socket FS1r2 | FS1r2 (auto)
+- Socket S1g2 | S1g2 (auto)
+- Socket S1g4 | S1g4 (auto)
+- G3 (auto)
+- Socket SP7 | SP7 (auto)
 
 ## Bit Flip
 - PAC418

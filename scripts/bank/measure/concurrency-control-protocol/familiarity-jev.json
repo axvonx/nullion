@@ -246,5 +246,177 @@
  "commitment ordering": {
   "score": 1.51,
   "confidence": 0.64
+ },
+ "Bamboo": {
+  "score": 0.53,
+  "confidence": 0.72
+ },
+ "Caracal": {
+  "score": 0.31,
+  "confidence": 0.85
+ },
+ "Clock-SI": {
+  "score": 1.06,
+  "confidence": 0.65
+ },
+ "Detock": {
+  "score": 1.05,
+  "confidence": 0.5
+ },
+ "DrTM": {
+  "score": 0.88,
+  "confidence": 0.56
+ },
+ "Granola": {
+  "score": 0.51,
+  "confidence": 0.76
+ },
+ "IC3": {
+  "score": 0.29,
+  "confidence": 0.86
+ },
+ "InvalSTM": {
+  "score": 1.11,
+  "confidence": 0.45
+ },
+ "JVSTM": {
+  "score": 1.1,
+  "confidence": 0.6
+ },
+ "Janus": {
+  "score": 0.45,
+  "confidence": 0.8
+ },
+ "MDCC": {
+  "score": 1.02,
+  "confidence": 0.51
+ },
+ "OLFIT": {
+  "score": 0.32,
+  "confidence": 0.86
+ },
+ "OPT-WAIT": {
+  "score": 1.24,
+  "confidence": 0.41
+ },
+ "PWV": {
+  "score": 2.3,
+  "confidence": 0.17
+ },
+ "Plor": {
+  "score": 1.36,
+  "confidence": 0.33
+ },
+ "RSTM": {
+  "score": 1.98,
+  "confidence": 0.66
+ },
+ "TAPIR": {
+  "score": 0.47,
+  "confidence": 0.76
+ },
+ "WAIT-50": {
+  "score": 0.49,
+  "confidence": 0.77
+ },
+ "Backward-oriented optimistic concurrency control": {
+  "score": 0.61,
+  "confidence": 0.7
+ },
+ "Forward-oriented optimistic concurrency control": {
+  "score": 0.51,
+  "confidence": 0.76
+ },
+ "Multiversion optimistic concurrency control": {
+  "score": 1.92,
+  "confidence": 0.49
+ },
+ "Primary copy locking": {
+  "score": 1.4,
+  "confidence": 0.61
+ },
+ "Index locking": {
+  "score": 1.39,
+  "confidence": 0.62
+ },
+ "Altruistic locking": {
+  "score": 0.48,
+  "confidence": 0.76
+ },
+ "HyPer MVCC": {
+  "score": 1.61,
+  "confidence": 0.55
+ },
+ "No-wait": {
+  "score": 2.03,
+  "confidence": 0.58
+ },
+ "Precision locking": {
+  "score": 1.19,
+  "confidence": 0.41
+ },
+ "Serialization graph testing": {
+  "score": 1.69,
+  "confidence": 0.57
+ },
+ "ARIES/IM": {
+  "score": 0.79,
+  "confidence": 0.62
+ },
+ "2PL-HP": {
+  "score": 1.37,
+  "confidence": 0.59
+ },
+ "Percolator": {
+  "score": 1.39,
+  "confidence": 0.29
+ },
+ "Precisely Serializable Snapshot Isolation": {
+  "score": 1.23,
+  "confidence": 0.58
+ },
+ "Rococo": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ "Read/write priority ceiling protocol": {
+  "score": 0.77,
+  "confidence": 0.62
+ },
+ "SLOG": {
+  "score": 0.74,
+  "confidence": 0.64
+ },
+ "Speculative concurrency control": {
+  "score": 1.66,
+  "confidence": 0.59
+ },
+ "Very Lightweight Locking": {
+  "score": 0.76,
+  "confidence": 0.62
+ },
+ "Escrow locking": {
+  "score": 0.46,
+  "confidence": 0.8
+ },
+ "Cautious waiting": {
+  "score": 1.27,
+  "confidence": 0.62
+ },
+ "LSA": {
+  "score": 0.69,
+  "confidence": 0.66
+ },
+ "MaaT": {
+  "score": 0.75,
+  "confidence": 0.6
+ },
+ "Orthogonal key-value locking": {
+  "score": 0.2,
+  "confidence": 0.91
+ },
+ "Wait-depth limited": {
+  "score": 0.62,
+  "confidence": 0.7
  }
 }

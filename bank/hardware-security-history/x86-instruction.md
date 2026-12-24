@@ -75,7 +75,6 @@ id: x86-instruction · domain: hardware-security-history · status: approved
 - MCOMMIT | MCOMMIT Commit Stores To Memory (auto)
 - MONITORX | MONITORX Monitor a memory location for writes in user mode (auto)
 - DECSTP | Decrement x87 FPU Register Stack Pointer (auto)
-- AADD (auto)
 
 ## Heisenbug
 - AAA | ASCII adjust after addition (auto)
@@ -1090,6 +1089,7 @@ id: x86-instruction · domain: hardware-security-history · status: approved
 - PMULHRWA | A.188 PMULHRWA (auto)
 - PSWAPD | A.204 PSWAPD (auto)
 - INVLPGB | INVLPGB Invalidate TLB Entries with broadcast (auto)
+- AADD (auto)
 
 ## Bit Flip
 - XSUSLDTRK

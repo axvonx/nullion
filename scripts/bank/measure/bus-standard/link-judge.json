@@ -158,5 +158,55 @@
   "title": "Parallel_port",
   "verdict": "parent",
   "about": "Parallel port interface, including Centronics variant"
+ },
+ "IrDA": {
+  "title": "IrDA",
+  "verdict": "parent",
+  "about": "Infrared Data Association, the standards organization behind IrDA"
+ },
+ "MIDI": {
+  "title": "MIDI",
+  "verdict": "own",
+  "about": "MIDI musical instrument digital interface standard"
+ },
+ "RS-422": {
+  "title": "RS-422",
+  "verdict": "own",
+  "about": "RS-422 serial communication standard"
+ },
+ "DVI": {
+  "title": "Digital_Visual_Interface",
+  "verdict": "own",
+  "about": "DVI digital video connector and standard"
+ },
+ "JTAG": {
+  "title": "JTAG",
+  "verdict": "own",
+  "about": "JTAG IEEE 1149.1 testing and debugging interface"
+ },
+ "S/PDIF": {
+  "title": "S/PDIF",
+  "verdict": "own",
+  "about": "S/PDIF digital audio interconnect standard"
+ },
+ "MIL-STD-1553": {
+  "title": "MIL-STD-1553",
+  "verdict": "own",
+  "about": "MIL-STD-1553 avionics serial data bus"
+ },
+ "SAE J1939": {
+  "title": "SAE_J1939",
+  "verdict": "own",
+  "about": "SAE J1939 vehicle network bus standard"
+ },
+ "IPMB": {
+  "title": "Intelligent_Platform_Management_Interface",
+  "verdict": "parent",
+  "about": "IPMI, the management interface that uses IPMB"
+ },
+ "ARINC 429": {
+  "title": "ARINC_429",
+  "verdict": "own",
+  "about": "ARINC 429 avionics data bus standard"
  }
 }
