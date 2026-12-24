@@ -30,7 +30,9 @@ world, the canvas is clear and the real game shows through, with the real prompt
 2D or 3D, appears in it by itself. All it asks of the world is `IntroWorld` in `intro.ts`, so a new renderer has to
 provide only these:
 
-- `markCss()`: where the cursor's brackets are on screen (the light starts there, and the brackets leave from there);
+- `markCss()`: the room kept for the cursor at rest (the two lines stand on it);
+- `bracketsCss()`: the cursor's brackets exactly as drawn now (the light starts there, and the intro's own brackets leave
+  from them and land on them; any difference shows as doubled corners);
 - `sunk`: how far the world has slid up, so the two lines stay fixed to it as the cursor falls;
 - `diveTo(depth, tier, frames)` and `returnToTop()`.
 
@@ -53,6 +55,8 @@ To retime or restage it, storyboard in the animatic editor first (`art/animatic/
   stays readable at every moment, even on a phone.
 - Morphs, not cuts: the printed 7 pours into the title face, the caret opens into the game's cursor, the last line's
   letters turn over into the question. Moves wind up, overshoot a little and settle.
-- Little text at once; the player's own keys type the name (left alone it types itself after 1.6 s).
+- Little text at once; the player's own keys type the name. It waits, caret blinking, for the first key or tap (owner,
+  2026-12-24: it used to start by itself, and browsers keep a page silent until the player does something); 0.8 s after
+  their last one, the rest types itself.
 - Ready goes straight to the first prompt; about 20 s is fine because it can be skipped.
 - The feature trailer is separate (`pins/trailer.md`).

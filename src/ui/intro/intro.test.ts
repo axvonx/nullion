@@ -1,4 +1,5 @@
 // @vitest-environment happy-dom
+import { readFileSync } from 'node:fs';
 import { beforeAll, beforeEach, describe, expect, it } from 'vitest';
 import { PROMPTS_PER_DAY } from '../../core/layers';
 import { TIERS, TIER_IDS } from '../../core/tiers';
@@ -9,7 +10,7 @@ import { bankTestSet } from '../../test-support/bank-set';
 import { Hud } from '../hud';
 import { TUTORIAL_QUESTION, loadTutorialAnswerSet } from '../tutorial';
 import { NAME, ORDER, SHOTS, layoutFor, rowsOf } from './film';
-import { INTRO_ANSWER, introWords } from './intro';
+import { INTRO_ANSWER, SLICES, introWords } from './intro';
 
 const SET = await bankTestSet();
 
@@ -39,6 +40,7 @@ class FakeWorld {
   dives: unknown[][] = [];
   returns = 0;
   markCss = () => ({ top: 250, bottom: 320, left: 490, right: 534 });
+  bracketsCss = () => ({ top: 260, bottom: 310, left: 500, right: 524 });
   diveTo(...a: unknown[]) {
     this.dives.push(a);
     this.displayDepth = a[0] as number;
@@ -58,7 +60,8 @@ class FakeWorld {
   }
 }
 
-function setup() {
+/** `begun`: the player has pressed one key, so the intro is under way. */
+function setup(begun = true) {
   document.body.innerHTML = '<div id="app"></div>';
   const root = document.getElementById('app')!;
   const hud = new Hud(root);
@@ -82,6 +85,10 @@ function setup() {
     expect(done(), what).toBe(true);
   };
   const titleUp = () => !$('[data-el="titleScreen"]').hidden && root.classList.contains('on-title');
+  if (begun) {
+    step(0.3);
+    key('n');
+  }
   return { root, hud, world, game, step, $, key, until, titleUp, input: $<HTMLInputElement>('#guess'), ready: () => !$('.intro-ready').hidden };
 }
 
@@ -94,7 +101,17 @@ describe('the first-run intro', () => {
     expect(entry?.tier).toBe(INTRO_ANSWER.tier);
   });
 
-  it('plays by itself, dives for real, waits on Ready, then starts the day’s first prompt without the title', () => {
+  it('waits for the first key, however long that takes, then types the rest by itself', () => {
+    const h = setup(false);
+    h.step(60);
+    expect([h.world.dives.length, h.hud.worldShows, h.ready()]).toEqual([0, false, false]);
+    h.key('x');
+    h.until(h.ready, 'the Ready button shows');
+    h.key('Escape'); // done with it: it listens on the window
+    h.step(1);
+  });
+
+  it('plays from one key, dives for real, waits on Ready, then starts the day’s first prompt without the title', () => {
     const h = setup();
     expect(h.root.inert).toBe(true);
     let sawTitle = false;
@@ -121,9 +138,9 @@ describe('the first-run intro', () => {
     expect([h.game.phase.kind, h.input.disabled, h.input.value]).toEqual(['answering', false, '']);
   });
 
-  it('any key types the next letter, sooner than it would by itself', () => {
+  it('each key types the next letter, sooner than the rest would by itself', () => {
     const time = (keys: string) => {
-      const h = setup();
+      const h = setup(false);
       h.step(0.3);
       for (const k of keys) {
         h.key(k);
@@ -135,7 +152,7 @@ describe('the first-run intro', () => {
       h.step(1);
       return s;
     };
-    expect(time('qwertyu')).toBeLessThan(time('') - 1);
+    expect(time('qwertyu')).toBeLessThan(time('q') - 1);
   });
 
   it('leaves the browser its own keys, and keeps the menu shut from the moment it is expected', () => {
@@ -197,7 +214,20 @@ describe('the first-run intro', () => {
 });
 
 describe('the intro’s film', () => {
-  it('runs about 20 seconds when nobody touches it', () => {
+  it('allows for all of the Ready button’s slices, so the brackets never touch them', () => {
+    const css = readFileSync('src/style.css', 'utf8');
+    const reach = ['.ui-key--primary {', '.ui-key--primary:hover:not(:disabled) {'].map((sel) => {
+      const at = css.indexOf(`\n${sel}`);
+      expect(at, sel).toBeGreaterThan(0);
+      const rule = css.slice(at, css.indexOf('}', at));
+      const drops = [...rule.matchAll(/\b0 (\d+)px 0 0 /g)].map((m) => Number(m[1]));
+      expect(drops.length, sel).toBeGreaterThan(0);
+      return Math.max(...drops) + Number(/translateY\((-?\d+)px\)/.exec(rule)?.[1] ?? 0);
+    });
+    expect(SLICES).toBe(Math.max(...reach));
+  });
+
+  it('runs about 20 seconds once begun', () => {
     const timed = ORDER.map((id) => SHOTS[id].sec).filter(Number.isFinite).reduce((a, b) => a + b, 0);
     expect(timed).toBeGreaterThan(15);
     expect(timed).toBeLessThan(18); // plus the typing and the wait on Ready

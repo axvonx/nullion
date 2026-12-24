@@ -408,6 +408,8 @@ export class Scene {
   private realPointer: { x: number; y: number } | undefined;
   /** The cursor's current lean toward the real mouse (scene px, eased; see cursorNudge). */
   private nudge = { x: 0, y: 0 };
+  /** The cursor's brackets as last drawn, in scene px. */
+  private mark?: { cx: number; cy: number; rx: number; ry: number };
   /** Floating in-world toasts when a player clicks & logs a Field Manual character. */
   private manualToasts: { key: string; x: number; y: number; text: string; color: string; at: number; repeat?: boolean }[] = [];
   /** Snapshots: the photo of a prop taken when it is first logged (a frozen copy of its pixels), and when. */
@@ -811,7 +813,16 @@ export class Scene {
     return override === 'evolving' ? LAYER_ART[layerId].cursor : override;
   }
 
-  /** The cursor's bracket mark at rest, in CSS pixels of the (zoomed) page: the HUD frames it with the reveal's text. */
+  /** The cursor's brackets exactly as last drawn (at rest before that), in CSS pixels of the (zoomed) page: for lining things up with them. */
+  bracketsCss(): { top: number; bottom: number; left: number; right: number } {
+    const scale = pixelScale(window.innerWidth, window.innerHeight);
+    const form = this.formFor(layersFor(this.stackMode)[layerIndexAt(this.depth, this.stackMode)]!.id);
+    const m = this.mark ?? { ...markCenter(SPRITES[form], Math.round(this.W / 2), Math.round(this.cursorY)), rx: MARK_RX, ry: MARK_RY };
+    const left = this.canvas.getBoundingClientRect().left;
+    return { top: toCss((m.cy - m.ry) * scale), bottom: toCss((m.cy + m.ry) * scale), left: toCss(left + (m.cx - m.rx) * scale), right: toCss(left + (m.cx + m.rx) * scale) };
+  }
+
+  /** The room the cursor's bracket mark may take at rest, every form, edge and lean included, in CSS pixels of the (zoomed) page: the HUD frames it with the reveal's text. */
   markCss(): { top: number; bottom: number; left: number; right: number } {
     const scale = pixelScale(window.innerWidth, window.innerHeight);
     const form = this.formFor(layersFor(this.stackMode)[layerIndexAt(this.depth, this.stackMode)]!.id);
@@ -1017,6 +1028,7 @@ export class Scene {
     this.cross = undefined;
     this.tearUntil = 0;
     this.landThudStart = -Infinity;
+    this.mark = undefined;
   }
 
   /** How far the world has slid up from the top of the stack, in scene px. */
@@ -1924,6 +1936,7 @@ export class Scene {
     const tighten = this.lowTime ? -1 : 0;
     const rx = MARK_RX + breathe + morphBump + tighten;
     const ry = MARK_RY + breathe + morphBump + tighten;
+    this.mark = { cx, cy, rx, ry };
     // Crisp blocked-out dark backing matching the square corner brackets (no round radial halo).
     ctx.fillStyle = 'rgba(0,0,0,0.45)';
     ctx.fillRect(cx - rx - 2, cy - ry - 2, (rx + 2) * 2, (ry + 2) * 2);

@@ -8,6 +8,9 @@ player-facing release notes, when they exist, live in `writing/`.
 
 ## Unreleased
 
+- The intro waits for the player's first key or tap, with a blinking caret, so it is never silent. (patch)
+- The intro's brackets clear the Ready button's slices and line up exactly with the cursor's own; Skip reads over the world. (patch)
+
 ## 0.28.0-alpha — 2026-12-24
 
 - New players get a 20-second intro before their first game: they type the name, it turns out to be a line of C that prints 7, and the lights come up on the real game for one rare answer's dive. Ready starts the day's first prompt; Skip (Esc) goes to the title. It plays once per browser, and as one still page under reduced motion. (minor)

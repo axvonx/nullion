@@ -10,10 +10,12 @@
 .intro-skip {
   position: absolute; right: 12px; bottom: 10px; padding: 8px 10px;
   font-family: var(--body); font-size: 22px; line-height: 1; color: #8b8598; background: none; border: 0; cursor: pointer;
+  /* A black pixel edge, so it reads over the world too. */
+  text-shadow: 2px 0 #000, -2px 0 #000, 0 2px #000, 0 -2px #000, 2px 2px #000, -2px 2px #000, 2px -2px #000, -2px -2px #000;
 }
 .intro-skip:hover, .intro-skip:focus-visible { color: var(--ink); }
-/* On a phone the prompt fills the bottom of the screen. */
-.intro-skip.narrow.over-prompt { visibility: hidden; }
+/* On a phone the prompt (upright) or the tier list (on its side) fills that corner. */
+.intro-skip.covered { visibility: hidden; }
 
 /* The game's UI waits for the film to bring it in. */
 #app.in-intro :is(.bar, .layer-stack) { opacity: var(--intro-ui, 0); }

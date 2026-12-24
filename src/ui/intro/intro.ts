@@ -22,8 +22,10 @@ export const INTRO_ANSWER: { name: string; tier: TierId } = { name: 'BCPL', tier
 
 /** What the intro needs of the world. Nothing here says how the world is drawn, so its art can change freely. */
 export interface IntroWorld {
-  /** The cursor's brackets on screen, in CSS px of the (zoomed) page. */
+  /** The room kept for the cursor at rest, in CSS px of the (zoomed) page. */
   markCss(): { top: number; bottom: number; left: number; right: number };
+  /** The cursor's brackets exactly as drawn now, in the same px. */
+  bracketsCss(): { top: number; bottom: number; left: number; right: number };
   /** How far the world has slid up from the top of the stack, in scene px. */
   readonly sunk: number;
   diveTo(depth: number, tier: TierId, frames: number): void;
@@ -47,8 +49,7 @@ export interface IntroHost {
   done(): void;
 }
 
-/** Left alone this long, the name types itself; and this long after the player's last key, the rest of it. */
-const WAIT_S = 1.6;
+/** Nothing happens until the player's first key or tap (browsers allow no sound before one). This long after their last, the rest types itself. */
 const PAUSE_S = 0.8;
 /** Between self-typed letters; the one after "null" waits a beat longer. */
 const LETTER_S = 0.11;
@@ -56,6 +57,8 @@ const LETTER_S = 0.11;
 const TYPED_TAIL_S = 0.27;
 /** The light has opened enough to read the prompt: its clock starts here, seconds into `start`. */
 const PLAY_AT_S = 0.75;
+/** CSS px the Ready button's slices reach below its face, fanned out under the mouse (`.ui-key--primary` in style.css). */
+export const SLICES = 12;
 /** Frames the world draws behind the black before the film starts, so its first (slow) one isn't seen. */
 const WARM_FRAMES = 8;
 
@@ -83,7 +86,7 @@ export class Intro {
   private last = 0;
   private warm = 0;
   private typed: number[] = [];
-  private typeNextAt = WAIT_S;
+  private typeNextAt = Infinity;
   private answered = 0;
   private playing = false;
   private layout!: Layout;
@@ -311,7 +314,6 @@ export class Intro {
     this.readyBtn.style.top = `${toCss(buttonTop(this.layout) / this.ratio)}px`;
     this.prompt = this.boxOf(this.host.prompt);
     this.button = this.boxOf(this.readyBtn);
-    this.skipBtn.classList.toggle('narrow', this.layout.narrow);
   }
 
   /** An element's box at rest (unhidden, unscaled), in canvas px. */
@@ -329,19 +331,23 @@ export class Intro {
   private stage(): Stage {
     const { world } = this.host;
     const m = world.markCss();
+    const b = world.bracketsCss();
     const k = uiZoom() * this.ratio;
+    const [x, y, w, h] = this.button;
     const lean = NUDGE_MAX_X * this.layout.px; // markCss allows for the cursor leaning toward the mouse
     return {
       cursor: [m.left * k + lean, m.top * k, (m.right - m.left) * k - 2 * lean, (m.bottom - m.top) * k],
+      mark: [b.left * k, b.top * k, (b.right - b.left) * k, (b.bottom - b.top) * k],
       prompt: this.prompt,
       button: this.button,
+      buttonStack: [x, y, w, h + SLICES * k],
       sunk: world.sunk * this.layout.px,
     };
   }
 
   private draw() {
     const { ctx, layout } = this;
-    this.skipBtn.classList.toggle('over-prompt', this.shot === 'prompt' || this.shot === 'fall');
+    this.skipBtn.classList.toggle('covered', (layout.narrow && this.shot === 'prompt') || ((layout.narrow || layout.short) && this.shot === 'fall'));
     ctx.clearRect(0, 0, layout.W, layout.H);
     ctx.globalAlpha = 1;
     this.def.draw({ c: ctx, A: layout, words: this.words, at: this.stage(), typed: this.typed }, this.t);

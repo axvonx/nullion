@@ -24,9 +24,14 @@ export interface Words {
 
 /** Where the game's own things are right now, in canvas px. */
 export interface Stage {
+  /** The room kept for the cursor at rest: the two 7 lines stand on it. */
   cursor: Box;
+  /** The cursor's brackets exactly as the game draws them now: the intro's own leave from them and land on them. */
+  mark: Box;
   prompt: Box;
   button: Box;
+  /** The button with the slices stacked under it, which the brackets go around. */
+  buttonStack: Box;
   /** How far the world has slid up since the fall began. */
   sunk: number;
 }
@@ -36,6 +41,8 @@ export interface Layout {
   W: number;
   H: number;
   narrow: boolean;
+  /** A phone on its side: the prompt and the tier list fill the height. */
+  short: boolean;
   /** Canvas px per scene px: the brackets' unit. */
   px: number;
   /** How much larger the name is before the pull-back. */
@@ -66,6 +73,7 @@ export function layoutFor(screenW: number, screenH: number, ratio: number, scene
   const [above, apart] = narrow ? [76, 62] : [60, 68];
   return {
     W, H, narrow,
+    short: screenH < 500,
     px: scenePx * ratio,
     zoom: narrow ? 1.9 : 3.1,
     code: cell(narrow ? 1.8 : 3),
@@ -120,6 +128,11 @@ const middle = ([x, y, w, h]: Box) => [x + w / 2, y + h / 2] as const;
 /** The brackets' box around something, in scene px like the cursor's own. */
 const around = (A: Layout, [x, y, w, h]: Box, gap = 4): Box => [x - gap * A.px, y - gap * A.px, w + 2 * gap * A.px, h + 2 * gap * A.px];
 const thick = (A: Layout) => 2 * A.px;
+/** Brackets this near the cursor's own sit exactly on them: a wind-up or a bounce there would show as doubled corners. */
+const seated = (A: Layout, box: Box, mark: Box): Box => {
+  const off = [box[0] - mark[0], box[1] - mark[1], box[0] + box[2] - mark[0] - mark[2], box[1] + box[3] - mark[1] - mark[3]];
+  return off.every((d) => Math.abs(d) <= 14 * A.px) ? mark : box;
+};
 
 function black({ c, A }: Film) {
   c.fillStyle = '#000';
@@ -232,7 +245,7 @@ const OVER = [0.58, 1.06] as const;
 const ANSWER = [1.0, 1.2, 1.4, 1.6];
 
 export const SHOTS = {
-  /** Black. Any key or tap types the next letter of the name; left alone, it types itself. */
+  /** Black. The caret blinks until the first key or tap; each types the next letter of the name, and after a pause the rest types itself. */
   type: {
     sec: Infinity, black: true, cues: [],
     draw(f, t) {
@@ -240,7 +253,7 @@ export const SHOTS = {
       black(f);
       const { name, typed: place } = codeAt(A, A.zoom, 0);
       typed.forEach((at, i) => arrive(c, name[i]!, t - at));
-      caret(c, (q) => hop([place(0), ...typed.map((_, i) => place(i + 1))], typed, q), t);
+      caret(c, (q) => hop([place(0), ...typed.map((_, i) => place(i + 1))], typed, q), t, typed.length ? 0 : t);
       const gone = typed.length ? seg(t, typed[0]!, typed[0]! + 0.1) : 0;
       faint(c, seg(t, 0.15, 0.4) * (1 - gone), () => puts(c, centred(f.words.hint, A.W / 2, A.codeY + A.name * A.zoom * 6, A.hint, DIM)));
     },
@@ -329,16 +342,16 @@ export const SHOTS = {
       const { n, low } = bothLines(f);
       const end = low.end(n);
       const lit = seg(t, go - 0.06, go + 0.06);
-      parting(c, A.W, A.H, A.px, ...middle(at.cursor), clamp((t - go) / 0.74), { box: at.cursor, k: lit }); // the cursor itself shows first
+      parting(c, A.W, A.H, A.px, ...middle(at.mark), clamp((t - go) / 0.74), { box: around(A, at.mark, 2), k: lit }); // the cursor itself shows first
       worldLines(f);
       if (lit >= 1) return;
       const where = (q: number): Box => {
-        const r = travel(end, at.cursor, q, 0.34, 0.5);
+        const r = travel(end, at.mark, q, 0.34, 0.5);
         return clamp(q / 0.3) < 0.55 ? [r[0], r[1], end[2], end[3]] : r;
       };
       const hollow = seg(t, 0.16, 0.3);
       faint(c, 1 - hollow, () => caret(c, where, t));
-      faint(c, hollow * (1 - lit), () => corners(c, where(t), mix(thick(A) / 3, thick(A), clamp(spring(t - 0.12, 2.6, 0.5)))));
+      faint(c, hollow * (1 - lit), () => corners(c, seated(A, where(t), at.mark), mix(thick(A) / 3, thick(A), clamp(spring(t - 0.12, 2.6, 0.5)))));
     },
   },
   /** The real prompt opens, the brackets stretch out to it, and a rare answer is typed in. */
@@ -350,7 +363,7 @@ export const SHOTS = {
       panelLight(c, at.prompt, t - 0.02);
       const last = ANSWER.filter((k) => t >= k).at(-1);
       const thump = last === undefined ? 0 : A.px * Math.exp(-(t - last) / 0.05); // the brackets feel each key
-      const [x, y, w, h] = travel(at.cursor, around(A, at.prompt), t - 0.08, 0.5, 0.1);
+      const [x, y, w, h] = seated(A, travel(at.mark, around(A, at.prompt), t - 0.08, 0.5, 0.1), at.mark);
       corners(c, [x - thump, y - thump, w + 2 * thump, h + 2 * thump], thick(A));
     },
   },
@@ -360,16 +373,16 @@ export const SHOTS = {
     draw(f, t) {
       const { c, A, at } = f;
       worldLines(f);
-      faint(c, 1 - seg(t, 0.3, 0.42), () => corners(c, travel(around(A, at.prompt), at.cursor, t, 0.32, 0.1), thick(A)));
+      faint(c, 1 - seg(t, 0.3, 0.42), () => corners(c, seated(A, travel(around(A, at.prompt), at.mark, t, 0.32, 0.1), at.mark), thick(A)));
       const dim = smooth(seg(t, 1.2, 2.25));
       if (!dim) return;
-      const [x, y] = middle(at.cursor);
+      const [x, y] = middle(at.mark);
       const g = c.createRadialGradient(x, y, 0, x, y, Math.max(A.W, A.H) * mix(0.9, 0.12, dim));
       g.addColorStop(0, `rgba(0,0,0,${dim ** 4})`);
       g.addColorStop(1, `rgba(0,0,0,${dim})`);
       c.fillStyle = g;
       c.fillRect(0, 0, A.W, A.H);
-      faint(c, seg(t, 2, 2.25), () => corners(c, at.cursor, thick(A)));
+      faint(c, seg(t, 2, 2.25), () => corners(c, at.mark, thick(A)));
     },
   },
   /** Out of the black, the brackets close into the caret, which types the line and waits. */
@@ -381,7 +394,7 @@ export const SHOTS = {
       const { pairs, places } = lastLine(f);
       const T = spread(pairs.length, ...LASTLY);
       pairs.forEach(([L], i) => arrive(c, L, t - T[i]!));
-      const where = (q: number) => (q < T[0]! ? travel(at.cursor, places[0]!, q, 0.3, 0.3) : hop(places, T, q, 0.04));
+      const where = (q: number) => (q < T[0]! ? travel(at.mark, places[0]!, q, 0.3, 0.3) : hop(places, T, q, 0.04));
       const shut = seg(t, 0.04, 0.18);
       faint(c, 1 - shut, () => corners(c, where(t), mix(thick(A), thick(A) / 3, shut)));
       faint(c, shut, () => caret(c, where, t, Math.max(0, t - T.at(-1)! - 0.1)));
@@ -406,7 +419,7 @@ export const SHOTS = {
       black(f);
       puts(c, lastLine(f).pairs.map(([, b]) => b));
       panelLight(c, at.button, t - 0.04);
-      const near = around(A, at.button);
+      const near = around(A, at.buttonStack);
       const [x, y, w, h] = near;
       faint(c, seg(t, 0.14, 0.24), () => corners(c, mixBox([x - w * 0.25, y - h * 0.5, w * 1.5, h * 2], near, spring(t - 0.14, 2.6, 0.15)), thick(A)));
     },
@@ -426,7 +439,7 @@ export const SHOTS = {
         });
       }
       if (t < 0.6) for (const [, L] of lastLine(f).pairs) leave(c, L, t - (Math.abs(L.x + 4 * L.s - A.W / 2) / A.W) * 0.25);
-      faint(c, 1 - seg(t, 0.6, 0.75), () => corners(c, travel(around(A, at.button), at.cursor, t - 0.05, 0.6, 0.25), thick(A)));
+      faint(c, 1 - seg(t, 0.6, 0.75), () => corners(c, seated(A, travel(around(A, at.buttonStack), at.mark, t - 0.05, 0.6, 0.25), at.mark), thick(A)));
     },
   },
   /** Skipped: the dark opens on the title screen, without the words. */

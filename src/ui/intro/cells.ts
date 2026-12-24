@@ -257,10 +257,10 @@ export function caret(c: Ctx, where: (t: number) => Box, t: number, idle = 0) {
   c.fillStyle = AMBER;
   dot(c, ...now);
 }
-/** The cursor's four corner brackets around a box, `s` thick. */
+/** The cursor's four corner brackets around a box, `s` thick. Around the cursor itself they are the game's own (5 of 18 px), so the two meet exactly. */
 export function corners(c: Ctx, [x, y, w, h]: Box, s: number) {
   c.fillStyle = AMBER;
-  const l = s * 5;
+  const l = Math.max(s, Math.min(s * 5, Math.min(w, h) * (5 / 18)));
   for (const [a, b, u, v] of [[x, y, 1, 1], [x + w, y, -1, 1], [x, y + h, 1, -1], [x + w, y + h, -1, -1]] as const) {
     c.fillRect(Math.min(a, a + u * l), Math.min(b, b + v * s), l, s);
     c.fillRect(Math.min(a, a + u * s), Math.min(b, b + v * l), s, l);
