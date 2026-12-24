@@ -81,9 +81,11 @@ function build(layer, k, o, THREE, band) {
   const b = buildForm(layer, k, { ...o, make: () => ({ ...o.make(), post: null }) }, THREE, band, true), root = new THREE.Group(), forms = [a, b].map((q) => { const g = new THREE.Group(); g.add(q.obj); root.add(g); return g; }); a.live.alt = b.live;
   return { obj: root, tick: (t) => { const m = P3C.model ? 1 : 0; forms.forEach((g, i) => { g.visible = i === m; }); (m ? b : a).tick(t); } };
 }
+P3C.measured = (layer) => Object.fromEntries(Object.entries(P3C.L[layer].live).flatMap(([k, [v]]) => [[k, v], ...(v.alt ? [[k + ' model', v.alt]] : [])]).map(([k, v]) => [k, { box: [...v.box], full: v.box.full, foot: v.foot }]));
 P3C.hasForms = (layer, k) => !!P3C.L[layer].live[k]?.[0]?.alt;
 function buildForm(layer, k, o, THREE, band, alt = false) {
-  const L = P3C.L[layer], M = o.make(), G = M.G, inner = new THREE.Group(), outer = new THREE.Group(), pair = L.pairs?.[k], box = room(THREE, o, M, pair), foot = footprint(THREE, o, M, pair, box); outer.add(inner);
+  // SP_MEASURED: measured once, when the page is built (tools/props/measure.mjs); doing it here took most of the page's opening
+  const L = P3C.L[layer], M = o.make(), G = M.G, inner = new THREE.Group(), outer = new THREE.Group(), pair = L.pairs?.[k], had = window.SP_MEASURED?.[k + (alt ? ' model' : '')], box = had ? Object.assign([...had.box], { full: had.full }) : room(THREE, o, M, pair), foot = had?.foot ?? footprint(THREE, o, M, pair, box); outer.add(inner);
   const live = { k, o, M, box, foot, inner, outer, pair, parts: null, flat: !!M.post };
   let tex = null, plane = null;
   if (M.post) {

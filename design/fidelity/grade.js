@@ -481,11 +481,16 @@ function applyEffects(f, fx0, t, o, out) {
 
 // ---- keep palette: the scene's own colours, ordered dither, a 15-bit lookup per palette ----------------------------
 const PAL_CACHE = new WeakMap(); // palette array -> { lut, key }
-function nearestIn(pal, r, g, b) {
-  let best = 0, bd = 1e9;
-  for (let k = 0; k < pal.length; k++) { const p = pal[k], d = (p[0] - r) ** 2 * 0.3 + (p[1] - g) ** 2 * 0.59 + (p[2] - b) ** 2 * 0.11; if (d < bd) { bd = d; best = k; } }
-  return best;
+const newLut = () => ({ lut: new Int32Array(32768).fill(-1), dist: new Float64Array(32768).fill(1e9), seen: new Uint32Array(32768), key: null, size: 0 });
+/** The palette's nearest colour for a 15-bit key, kept per palette. A palette that has grown (paintHi appends) is only searched from where the last search stopped. */
+function nearestAt(pc, pal, key) {
+  if (pc.seen[key] === pal.length) return pc.lut[key];
+  const r = ((key >> 10) & 31) * 255 / 31, g = ((key >> 5) & 31) * 255 / 31, b = (key & 31) * 255 / 31; let best = Math.max(0, pc.lut[key]), bd = pc.dist[key];
+  for (let k = pc.seen[key]; k < pal.length; k++) { const p = pal[k], d = (p[0] - r) ** 2 * 0.3 + (p[1] - g) ** 2 * 0.59 + (p[2] - b) ** 2 * 0.11; if (d < bd) { bd = d; best = k; } }
+  pc.dist[key] = bd; pc.seen[key] = pal.length; return (pc.lut[key] = best);
 }
+// a graded colour depends on the colour alone, and a picture has few: each is worked out once and kept (by hash; a clash is worked out again)
+const MEMO = { sig: null, at: new Int32Array(65536), v: new Float32Array(65536 * 3) };
 /**
  * Grade a GW x GH canvas in place. o: { t, mask (1 = prop pixel: not graded, never in a region; or null), palette (array
  * of [r,g,b]; also the cache key, so keep the same array for the same shot), mat ({ ramp: per-pixel ramp id, names:
@@ -498,9 +503,10 @@ function applyGrade(canvas, G, o) {
   const g = canvas.getContext('2d', { willReadFrequently: true }), img = g.getImageData(0, 0, GW, GH), d = img.data;
   if (!o.palette?.length) throw new Error('grade: no palette');
   let pc = PAL_CACHE.get(o.palette);
-  if (!pc) { pc = { lut: new Int32Array(32768).fill(-1), key: null }; PAL_CACHE.set(o.palette, pc); }
+  if (!pc) { pc = newLut(); PAL_CACHE.set(o.palette, pc); }
+  if (pc.size !== o.palette.length) { pc.size = o.palette.length; pc.key = null; }
   const f = new Float32Array(GW * GH * 3);
-  for (let i = 0; i < GW * GH; i++) for (let c = 0; c < 3; c++) f[i * 3 + c] = d[i * 4 + c] / 255;
+  for (let i = 0, p = 0, j = 0; i < GW * GH; i++, p += 4, j += 3) { f[j] = d[p] / 255; f[j + 1] = d[p + 1] / 255; f[j + 2] = d[p + 2] / 255; }
   if (G.preset !== 'game' || !adjPlain(G)) {
     if (G.preset === 'tint' && !pc.key) { // the layer's key colour: the frame's saturation-weighted mean, at full value
       const s = [0, 0, 0]; let w = 0;
@@ -511,21 +517,27 @@ function applyGrade(canvas, G, o) {
       }
       const m = Math.max(...s, 1e-6); pc.key = w > 1e-3 ? s.map((v) => v / m) : [1, 1, 1];
     }
-    for (let i = 0; i < GW * GH; i++) {
-      if (o.mask?.[i]) continue;
-      const c = adjPixel(gradePixel(G.preset, f[i * 3], f[i * 3 + 1], f[i * 3 + 2], pc.key, G.adj.dim), G.adj);
-      f[i * 3] = c[0]; f[i * 3 + 1] = c[1]; f[i * 3 + 2] = c[2];
+    const sig = JSON.stringify([G.preset, G.adj, pc.key]), { at, v } = MEMO, mask = o.mask; if (MEMO.sig !== sig) { MEMO.sig = sig; at.fill(-1); }
+    for (let i = 0, p = 0, j = 0; i < GW * GH; i++, p += 4, j += 3) {
+      if (mask?.[i]) continue;
+      const q = (d[p] << 16) | (d[p + 1] << 8) | d[p + 2], h = Math.imul(q, 0x9E3779B1) >>> 16, m = h * 3;
+      if (at[h] !== q) { const c = adjPixel(gradePixel(G.preset, f[j], f[j + 1], f[j + 2], pc.key, G.adj.dim), G.adj); at[h] = q; v[m] = c[0]; v[m + 1] = c[1]; v[m + 2] = c[2]; }
+      f[j] = v[m]; f[j + 1] = v[m + 1]; f[j + 2] = v[m + 2];
     }
   }
   const out = { notes: {}, regions: {} };
   applyEffects(f, G.fx, o.t ?? 0, o, out);
-  const pal = o.palette, lut = pc.lut;
+  const pal = o.palette, { lut, seen } = pc, np = pal.length;
+  if (G.keep && !out.glow) { for (let y = 0, i = 0, p = 0; y < GH; y++) for (let x = 0; x < GW; x++, i += 3, p += 4) { // the common case, in one go
+    const b = BAYER[(y & 3) * 4 + (x & 3)] * 0.11, r = Math.round((f[i] + b) * 31), gg = Math.round((f[i + 1] + b) * 31), bl = Math.round((f[i + 2] + b) * 31), key = ((r < 0 ? 0 : r > 31 ? 31 : r) << 10) | ((gg < 0 ? 0 : gg > 31 ? 31 : gg) << 5) | (bl < 0 ? 0 : bl > 31 ? 31 : bl), c = pal[seen[key] === np ? lut[key] : nearestAt(pc, pal, key)];
+    d[p] = c[0]; d[p + 1] = c[1]; d[p + 2] = c[2]; }
+    g.putImageData(img, 0, 0); return out; }
   for (let y = 0; y < GH; y++) for (let x = 0; x < GW; x++) {
     const i = y * GW + x, p = i * 4;
     if (G.keep) {
       const b = BAYER[(y & 3) * 4 + (x & 3)] * 0.11, q = (v) => Math.max(0, Math.min(31, Math.round((v + b) * 31)));
       const key = (q(f[i * 3]) << 10) | (q(f[i * 3 + 1]) << 5) | q(f[i * 3 + 2]);
-      let k = lut[key]; if (k < 0) { k = lut[key] = nearestIn(pal, ((key >> 10) & 31) * 255 / 31, ((key >> 5) & 31) * 255 / 31, (key & 31) * 255 / 31); }
+      const k = nearestAt(pc, pal, key);
       const c = pal[k]; d[p] = c[0]; d[p + 1] = c[1]; d[p + 2] = c[2];
     } else for (let c = 0; c < 3; c++) d[p + c] = Math.round(clamp01(f[i * 3 + c]) * 255);
     if (out.glow) for (let c = 0; c < 3; c++) d[p + c] = Math.min(255, d[p + c] + Math.round(sampleLow(out.glow, x, y, c) * G.fx.bloom.strength * 255));
@@ -558,14 +570,14 @@ function coarsen(src, w, h, palette, keep) {
     acc[j * 3] += src[i]; acc[j * 3 + 1] += src[i + 1]; acc[j * 3 + 2] += src[i + 2]; n[j]++;
   }
   let pc = PAL_CACHE.get(palette);
-  if (keep && !pc) { pc = { lut: new Int32Array(32768).fill(-1), key: null }; PAL_CACHE.set(palette, pc); }
+  if (keep && !pc) { pc = newLut(); PAL_CACHE.set(palette, pc); }
   for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) {
     const j = y * w + x, p = j * 4; if (!n[j]) throw new Error(`coarsen: pixel ${x},${y} got no source`);
     const r = acc[j * 3] / n[j] / 255, g = acc[j * 3 + 1] / n[j] / 255, b = acc[j * 3 + 2] / n[j] / 255;
     if (keep) {
       const o = BAYER[(y & 3) * 4 + (x & 3)] * 0.11, q = (v) => Math.max(0, Math.min(31, Math.round((v + o) * 31)));
       const key = (q(r) << 10) | (q(g) << 5) | q(b);
-      let k = pc.lut[key]; if (k < 0) k = pc.lut[key] = nearestIn(palette, ((key >> 10) & 31) * 255 / 31, ((key >> 5) & 31) * 255 / 31, (key & 31) * 255 / 31);
+      const k = nearestAt(pc, palette, key);
       const c = palette[k]; d[p] = c[0]; d[p + 1] = c[1]; d[p + 2] = c[2];
     } else { d[p] = Math.round(r * 255); d[p + 1] = Math.round(g * 255); d[p + 2] = Math.round(b * 255); }
     d[p + 3] = 255;

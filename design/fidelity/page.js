@@ -101,17 +101,31 @@ function visPreData(d, n, mask, v) {
     d[p] = Math.min(255, (L + (r - L) * k) * m); d[p + 1] = Math.min(255, (L + (gg - L) * k) * m); d[p + 2] = Math.min(255, (L + (b - L) * k) * m);
   }
 }
-/** Add a W x H x 3 field to a finer frame, blended between its pixels. scale(i): the share a finer pixel takes. */
-function addSmooth(d, w, h, a, scale) {
-  const fn = typeof scale === 'function' ? scale : null, X0 = new Int32Array(w), AX = new Float32Array(w);
+/** Add a W x H x 3 field to a finer frame, blended between its pixels, times k; where `mask` is set, times km. Only where the field has something. */
+function addSmooth(d, w, h, a, k, mask = null, km = k) {
+  const X0 = new Int32Array(w), AX = new Float32Array(w), lo = new Int32Array(H).fill(W), hi = new Int32Array(H).fill(-1), W3 = W * 3;
+  for (let y = 0; y < H; y++) { const r = y * W3; let x = 0; while (x < W3 && !a[r + x]) x++; if (x === W3) continue; lo[y] = (x / 3) | 0; x = W3 - 1; while (!a[r + x]) x--; hi[y] = (x / 3) | 0; }
   for (let x = 0; x < w; x++) { const fx = Math.max(0, Math.min(W - 1.001, ((x + 0.5) * W) / w - 0.5)); X0[x] = fx | 0; AX[x] = fx - X0[x]; }
   for (let y = 0; y < h; y++) {
-    const fy = Math.max(0, Math.min(H - 1.001, ((y + 0.5) * H) / h - 0.5)), y0 = fy | 0, ay = fy - y0;
+    const fy = Math.max(0, Math.min(H - 1.001, ((y + 0.5) * H) / h - 0.5)), y0 = fy | 0, ay = fy - y0, l = Math.min(lo[y0], lo[y0 + 1]) - 1, r = Math.max(hi[y0], hi[y0 + 1]); if (r < 0) continue;
     for (let x = 0; x < w; x++) {
-      const j = (y0 * W + X0[x]) * 3, ax = AX[x], p = (y * w + x) * 4, k = fn ? fn(y * w + x) : scale;
-      for (let c = 0; c < 3; c++) { const q = (a[j + c] * (1 - ax) + a[j + 3 + c] * ax) * (1 - ay) + (a[j + W * 3 + c] * (1 - ax) + a[j + W * 3 + 3 + c] * ax) * ay; if (q) d[p + c] = d[p + c] + q * k; }
+      const x0 = X0[x]; if (x0 < l) continue; if (x0 > r) break;
+      const j = (y0 * W + x0) * 3, n = j + W3, ax = AX[x], bx = 1 - ax, by = 1 - ay, p = (y * w + x) * 4, s = mask && mask[y * w + x] ? km : k;
+      const q0 = (a[j] * bx + a[j + 3] * ax) * by + (a[n] * bx + a[n + 3] * ax) * ay, q1 = (a[j + 1] * bx + a[j + 4] * ax) * by + (a[n + 1] * bx + a[n + 4] * ax) * ay, q2 = (a[j + 2] * bx + a[j + 5] * ax) * by + (a[n + 2] * bx + a[n + 5] * ax) * ay;
+      if (q0) d[p] = d[p] + q0 * s; if (q1) d[p + 1] = d[p + 1] + q1 * s; if (q2) d[p + 2] = d[p + 2] + q2 * s;
     }
   }
+}
+/** A gaussian over a W x H x 3 field, across then down, in place; only round what is not black. */
+function blurField(a, BK) {
+  const { r, k } = BK, b = new Float32Array(a.length), W3 = W * 3, row = new Float64Array(W3), some = new Uint8Array(H);
+  for (let y = 0; y < H; y++) { const o = y * W3; let any = false;
+    for (let x = 0; x < W; x++) { const s = o + x * 3, c0 = a[s], c1 = a[s + 1], c2 = a[s + 2]; if (!c0 && !c1 && !c2) continue; if (!any) { any = true; row.fill(0); }
+      for (let t = Math.min(W - 1, x + r); t >= 0 && t >= x - r; t--) { const q = k[x - t + r], i = t * 3; row[i] += c0 * q; row[i + 1] += c1 * q; row[i + 2] += c2 * q; } }
+    if (any) { some[y] = 1; b.set(row, o); } }
+  for (let y = 0; y < H; y++) { let any = false;
+    for (let n = -r; n <= r; n++) { const yy = y + n; if (yy < 0 || yy >= H || !some[yy]) continue; if (!any) { any = true; row.fill(0); } const q = k[n + r], o = yy * W3; for (let i = 0; i < W3; i++) row[i] += b[o + i] * q; }
+    if (any) a.set(row, y * W3); else a.fill(0, y * W3, (y + 1) * W3); }
 }
 const BKS = new Map();
 const bkernel = (sigma) => { const q = Math.round(sigma * 10); if (!BKS.has(q)) { const r = Math.ceil(sigma * 3), k = []; let s = 0; for (let i = -r; i <= r; i++) { const x = Math.exp(-(i * i) / (2 * sigma * sigma)); k.push(x); s += x; } BKS.set(q, { r, k: k.map((x) => x / s) }); } return BKS.get(q); };
@@ -123,12 +137,9 @@ function visPost(canvas, mask, v) {
   if (canvas.width !== W || canvas.height !== H) throw new Error(`props visibility wants a ${W}x${H} frame, got ${canvas.width}x${canvas.height}`);
   const g = canvas.getContext('2d', { willReadFrequently: true }), img = g.getImageData(0, 0, W, H), d = img.data;
   if (v.bloom > 0) {
-    const BK = bkernel(v.radius), a = new Float32Array(W * H * 3), b = new Float32Array(W * H * 3);
+    const BK = bkernel(v.radius), a = new Float32Array(W * H * 3);
     for (let i = 0; i < W * H; i++) if (mask[i]) { const s = mask[i] === 2 ? v.critter : 1; for (let c = 0; c < 3; c++) a[i * 3 + c] = (d[i * 4 + c] / 255) * s; }
-    const pass = (src, dst, dx, dy) => { for (let y = 0; y < H; y++) for (let x = 0; x < W; x++) { let r0 = 0, g0 = 0, b0 = 0;
-      for (let k = -BK.r; k <= BK.r; k++) { const xx = x + k * dx, yy = y + k * dy; if (xx < 0 || yy < 0 || xx >= W || yy >= H) continue; const j = (yy * W + xx) * 3, w = BK.k[k + BK.r]; r0 += src[j] * w; g0 += src[j + 1] * w; b0 += src[j + 2] * w; }
-      const i = (y * W + x) * 3; dst[i] = r0; dst[i + 1] = g0; dst[i + 2] = b0; } };
-    pass(a, b, 1, 0); pass(b, a, 0, 1);
+    blurField(a, BK);
     for (let i = 0; i < W * H; i++) { const k = (mask[i] ? 0.37 : 1) * v.bloom * 255; for (let c = 0; c < 3; c++) d[i * 4 + c] = Math.min(255, d[i * 4 + c] + a[i * 3 + c] * k); }
   }
   if (v.outline > 0) { // a 1 px ring just outside each prop and critter
@@ -148,18 +159,15 @@ function visPost(canvas, mask, v) {
 function visPostHi(canvas, mask, v, width) {
   const w = canvas.width, h = canvas.height, g = canvas.getContext('2d', { willReadFrequently: true }), img = g.getImageData(0, 0, w, h), d = img.data;
   if (v.bloom > 0) {
-    const BK = bkernel(v.radius), a = new Float32Array(W * H * 3), b = new Float32Array(W * H * 3), n = new Uint16Array(W * H);
-    for (let y = 0; y < h; y++) { const yy = Math.floor((y * H) / h) * W; for (let x = 0; x < w; x++) { const j = yy + Math.floor((x * W) / w), i = y * w + x; n[j]++; if (mask[i]) { const s = mask[i] === 2 ? v.critter : 1; for (let c = 0; c < 3; c++) a[j * 3 + c] += (d[i * 4 + c] / 255) * s; } } }
-    for (let j = 0; j < W * H; j++) for (let c = 0; c < 3; c++) a[j * 3 + c] /= n[j];
-    const pass = (src, dst, dx, dy) => { for (let y = 0; y < H; y++) for (let x = 0; x < W; x++) { let r0 = 0, g0 = 0, b0 = 0;
-      for (let k = -BK.r; k <= BK.r; k++) { const xx = x + k * dx, yy = y + k * dy; if (xx < 0 || yy < 0 || xx >= W || yy >= H) continue; const j = (yy * W + xx) * 3, q = BK.k[k + BK.r]; r0 += src[j] * q; g0 += src[j + 1] * q; b0 += src[j + 2] * q; }
-      const i = (y * W + x) * 3; dst[i] = r0; dst[i + 1] = g0; dst[i + 2] = b0; } };
-    pass(a, b, 1, 0); pass(b, a, 0, 1);
-    addSmooth(d, w, h, a, (i) => (mask[i] ? 0.37 : 1) * v.bloom * 255);
+    const BK = bkernel(v.radius), a = new Float32Array(W * H * 3), n = new Uint16Array(W * H), cx = Int32Array.from({ length: w }, (_, x) => Math.floor((x * W) / w));
+    for (let y = 0, i = 0; y < h; y++) { const yy = Math.floor((y * H) / h) * W; for (let x = 0; x < w; x++, i++) { const j = yy + cx[x]; n[j]++; if (mask[i]) { const s = mask[i] === 2 ? v.critter : 1; for (let c = 0; c < 3; c++) a[j * 3 + c] += (d[i * 4 + c] / 255) * s; } } }
+    for (let j = 0; j < W * H; j++) for (let c = 0; c < 3; c++) if (a[j * 3 + c]) a[j * 3 + c] /= n[j];
+    blurField(a, BK);
+    addSmooth(d, w, h, a, v.bloom * 255, mask, 0.37 * v.bloom * 255);
   }
   if (v.outline > 0 && width > 0) {
-    const src = d.slice();
-    for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) {
+    const src = v.oc === 'own' ? d.slice() : null, rows = new Uint8Array(h); for (let y = 0; y < h; y++) if (mask.subarray(y * w, (y + 1) * w).some((q) => q)) rows.fill(1, Math.max(0, y - width), Math.min(h, y + width + 1));
+    for (let y = 0; y < h; y++) if (rows[y]) for (let x = 0; x < w; x++) {
       const i = y * w + x; if (mask[i]) continue;
       let n = -1; for (let r = 1; r <= width && n < 0; r++) { if (x + r < w && mask[i + r]) n = i + r; else if (x >= r && mask[i - r]) n = i - r; else if (y + r < h && mask[i + r * w]) n = i + r * w; else if (y >= r && mask[i - r * w]) n = i - r * w; }
       if (n < 0) continue;
@@ -350,6 +358,7 @@ function layerSection(host, layer, ids) {
       } else {
         const stg = st.stage === 'props3d' ? 'props' : st.stage;
         ex = r.draw(stg, r.sc.thumbs[st.shot], t, undim && stg === 'props' ? NO_DIM : undefined);
+        if (window.SP_MASK_ONLY) return; // blinkcheck.mjs only asks where things are (T3.lastPropMask)
         if (stg === 'p3') { pmask = (layer === 'libraries' ? P3B : T3).lastPropMask(); visPre(r.main, pmask, visFor(layer)); } // Libraries is engine.js's: its critters come through props3t-bridge.js
         if (G && stg === 'p3') { // the props page (round 18, owner: "don't wash everything out during color grading"): the kit
           // already dimmed the set piece without its props, so the grade adds no darkening of its own, and it re-snaps to the
@@ -730,9 +739,8 @@ function layerSection(host, layer, ids) {
     const c = (r.hiCv ??= document.createElement('canvas')); if (c.width !== w || c.height !== h) { c.width = w; c.height = h; r.hiPal = null; }
     const g = c.getContext('2d', { willReadFrequently: true }); g.putImageData(new ImageData(d, w, h), 0, 0);
     if (live) { // the colours the grade snaps back to: all those drawn so far at this size (a new array only when one is new, so its lookup is kept)
-      const pal = (r.hiPal ??= { set: new Set(), arr: [] }), n0 = pal.set.size; let last = -1;
-      for (let i = 0; i < w * h; i++) { const q = (d[i * 4] << 16) | (d[i * 4 + 1] << 8) | d[i * 4 + 2]; if (q !== last) { pal.set.add(q); last = q; } }
-      if (pal.set.size !== n0) pal.arr = [...pal.set].map((q) => [(q >> 16) & 255, (q >> 8) & 255, q & 255]);
+      const pal = (r.hiPal ??= { set: new Uint8Array(1 << 21), arr: [] }), { set, arr } = pal; let last = -1; // a bit for each colour there is; the list only grows
+      for (let i = 0; i < w * h; i++) { const q = (d[i * 4] << 16) | (d[i * 4 + 1] << 8) | d[i * 4 + 2]; if (q !== last) { last = q; if (!(set[q >> 3] & (1 << (q & 7)))) { set[q >> 3] |= 1 << (q & 7); arr.push([d[i * 4], d[i * 4 + 1], d[i * 4 + 2]]); } } }
       const mat = matFor(st.shot, { ramp: r.F.ramp, names: r.names }); let ramp = null;
       if (mat) { ramp = new Int16Array(w * h); for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) ramp[y * w + x] = mat.ramp[Math.floor((y * H) / h) * W + Math.floor((x * W) / w)]; }
       gradeSize(w, h); try { applyGrade(c, G, { t, mask: null, palette: pal.arr, mat: mat && { ramp, names: mat.names } }); } finally { gradeSize(W, H); }

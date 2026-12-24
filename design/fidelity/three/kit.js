@@ -494,6 +494,7 @@ export function frame(scene, camera, img, o) {
   const S = stage(SCALE), { r, post } = S, fl = o.fl ?? {}, sw = S.w ?? W, sh = S.h ?? H;
   // a game pixel's finer source: the finer pixel at its centre (identity at scale 1); rows of the targets run bottom-up
   const cx = (x) => (sw === W ? x : Math.min(sw - 1, Math.floor(((x + 0.5) * sw) / W))), cy = (y) => (sh === H ? y : Math.min(sh - 1, Math.floor(((y + 0.5) * sh) / H)));
+  const CX = (S.cx ??= Int32Array.from({ length: W }, (_, x) => cx(x))), CY = (S.cy ??= Int32Array.from({ length: H }, (_, y) => cy(y)));
   HI = null;
   const t0 = performance.now();
   const meshes = [];
@@ -502,8 +503,9 @@ export function frame(scene, camera, img, o) {
     m.userData.mat ??= m.material;
     m.material = Array.isArray(m.userData.mat) ? m.userData.mat.map((x) => variant(x, fl)) : variant(m.userData.mat, fl);
   }
-  r.shadowMap.needsUpdate = true;
-  r.setRenderTarget(S.rtColor); r.setClearColor(0x000000, 1); r.render(scene, camera);
+  const only = !!globalThis.SP_MASK_ONLY && !o.mask; // a check that only asks where things are (blinkcheck.mjs): no colour, no light, no shadow
+  if (!only) { r.shadowMap.needsUpdate = true;
+  r.setRenderTarget(S.rtColor); r.setClearColor(0x000000, 1); r.render(scene, camera); }
   const bandOf = (x) => { const b = x.userData.band; if (b === undefined) throw new Error('three kit: a material without a band'); return b + (x.userData.prop ? (x.userData.own ? 192 : x.userData.critter ? 128 : 64) : 0); };
   // a picture on a plane (userData.cut): only where it has something counts as the critter
   const idFor = (x, m) => { if (!x.userData.cut) return S.idMat(bandOf(x) + fxb(m), x.side); const c = (x.userData.cutId ??= new THREE.ShaderMaterial({ uniforms: { band: { value: 0 }, map: { value: x.map } }, vertexShader: 'varying vec2 vU; void main() { vU = uv; gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.0); }', fragmentShader: 'uniform float band; uniform sampler2D map; varying vec2 vU; void main() { if (texture2D(map, vU).a < 0.5) discard; gl_FragColor = vec4(0.5, 0.5, 1.0, band / 255.0); }' })); c.uniforms.band.value = bandOf(x) + fxb(m); return c; };
@@ -513,30 +515,31 @@ export function frame(scene, camera, img, o) {
   r.setRenderTarget(S.rtId); r.setClearColor(0x808080, 0); r.render(scene, camera);
   scene.fog = fog;
   for (const m of meshes) m.material = m.userData.mat;
-  // the props' pixels (game size), for the page's bloom: read from the id pass when the scene holds any prop
-  PROPMASK = null; FXMASK = null; let hiProp = null, hiFx = null; // the finer frame's own masks (fullscreen)
-  if (meshes.some((m) => (Array.isArray(m.userData.mat) ? m.userData.mat : [m.userData.mat]).some((x) => x.userData.prop))) {
-    const ib = (S.ibuf ??= new Uint8Array(sw * sh * 4)); r.readRenderTargetPixels(S.rtId, 0, 0, sw, sh, ib);
-    PROPMASK = new Uint8Array(W * H); FXMASK = new Uint8Array(W * H);
-    for (let y = 0; y < H; y++) for (let x = 0; x < W; x++) { const a = ib[((sh - 1 - cy(y)) * sw + cx(x)) * 4 + 3]; const i = y * W + x; PROPMASK[i] = a >= 128 ? 2 : a >= 64 ? 1 : 0; FXMASK[i] = a & 32 ? (a >= 64 ? 1 : 2) : 0; }
-    if (sw !== W) { hiProp = new Uint8Array(sw * sh); hiFx = new Uint8Array(sw * sh); for (let y = 0; y < sh; y++) for (let x = 0; x < sw; x++) { const a = ib[((sh - 1 - y) * sw + x) * 4 + 3], i = y * sw + x; hiProp[i] = a >= 128 ? 2 : a >= 64 ? 1 : 0; hiFx[i] = a & 32 ? (a >= 64 ? 1 : 2) : 0; } } // 1 a prop, 2 a critter; fx: 1 a marked prop, 2 an indicator
-  }
   const U = post.uniforms;
   U.tPal.value = o.pal.tex; U.invProj.value.copy(camera.projectionMatrixInverse);
   for (const k of ['spread', 'grain', 'edge', 'crease', 'ao']) if (o[k] !== undefined) U[k].value = o[k];
   const dim = typeof DIM === 'function' ? DIM() : 'game';
   U.s2.value = (o.s2 ?? !!fl.s2) && dim !== 'off' ? 1 : 0; U.s2map.value = S2STYLE === 'rich' ? 1 : 0; U.richDim.value = RICHDIM;
+  if (!only) { r.setRenderTarget(S.rtOut); r.render(S.postScene, S.postCam); }
+  // every picture is drawn before the first is read back: reading waits for the graphics chip, so it waits once
+  let ids = null; const readId = () => { if (!ids) { ids = S.ibuf ??= new Uint8Array(sw * sh * 4); r.readRenderTargetPixels(S.rtId, 0, 0, sw, sh, ids); } return ids; };
+  // the props' pixels (game size), for the page's bloom: read from the id pass when the scene holds any prop
+  PROPMASK = null; FXMASK = null; let hiProp = null, hiFx = null; // the finer frame's own masks (fullscreen)
+  if (meshes.some((m) => (Array.isArray(m.userData.mat) ? m.userData.mat : [m.userData.mat]).some((x) => x.userData.prop))) {
+    const ib = readId();
+    PROPMASK = new Uint8Array(W * H); FXMASK = new Uint8Array(W * H);
+    for (let y = 0, i = 0; y < H; y++) for (let x = 0, o = (sh - 1 - CY[y]) * sw; x < W; x++, i++) { const a = ib[(o + CX[x]) * 4 + 3]; PROPMASK[i] = a >= 128 ? 2 : a >= 64 ? 1 : 0; FXMASK[i] = a & 32 ? (a >= 64 ? 1 : 2) : 0; }
+    if (sw !== W) { hiProp = new Uint8Array(sw * sh); hiFx = new Uint8Array(sw * sh); for (let y = 0; y < sh; y++) for (let x = 0; x < sw; x++) { const a = ib[((sh - 1 - y) * sw + x) * 4 + 3], i = y * sw + x; hiProp[i] = a >= 128 ? 2 : a >= 64 ? 1 : 0; hiFx[i] = a & 32 ? (a >= 64 ? 1 : 2) : 0; } } // 1 a prop, 2 a critter; fx: 1 a marked prop, 2 an indicator
+  }
   if (TARGET) { // the band of every pixel, as the engine's ramp id
-    const map = idsFor(o.pal, TARGET), ramp = TARGET.F.ramp, mask = o.mask, ib = (S.ibuf ??= new Uint8Array(sw * sh * 4));
-    r.readRenderTargetPixels(S.rtId, 0, 0, sw, sh, ib);
+    const map = idsFor(o.pal, TARGET), ramp = TARGET.F.ramp, mask = o.mask, ib = readId();
     for (let y = 0; y < H; y++) for (let x = 0; x < W; x++) {
       const i = y * W + x; if (mask?.[i]) continue;
-      const id = map[ib[((sh - 1 - cy(y)) * sw + cx(x)) * 4 + 3] & 31]; if (id < 0) throw new Error('three kit: a pixel with an unknown band'); ramp[i] = id;
+      const id = map[ib[((sh - 1 - CY[y]) * sw + CX[x]) * 4 + 3] & 31]; if (id < 0) throw new Error('three kit: a pixel with an unknown band'); ramp[i] = id;
     }
     ramp.kitIds = true;
   }
-  r.setRenderTarget(S.rtOut); r.render(S.postScene, S.postCam);
-  r.readRenderTargetPixels(S.rtOut, 0, 0, sw, sh, S.buf);
+  if (!only) r.readRenderTargetPixels(S.rtOut, 0, 0, sw, sh, S.buf);
   r.setRenderTarget(null);
   const d = img.data, mask = o.mask;
   if (sw !== W) { // keep the finer frame for the page, top row first; the game-size img takes each pixel's centre
@@ -545,7 +548,7 @@ export function frame(scene, camera, img, o) {
     HI = { w: sw, h: sh, data: hd, prop: hiProp, fx: hiFx, lo: null };
     for (let y = 0; y < H; y++) for (let x = 0; x < W; x++) {
       if (mask?.[y * W + x]) continue;
-      const a = (cy(y) * sw + cx(x)) * 4, b = (y * W + x) * 4; d[b] = hd[a]; d[b + 1] = hd[a + 1]; d[b + 2] = hd[a + 2]; d[b + 3] = 255;
+      const a = (CY[y] * sw + CX[x]) * 4, b = (y * W + x) * 4; d[b] = hd[a]; d[b + 1] = hd[a + 1]; d[b + 2] = hd[a + 2]; d[b + 3] = 255;
     }
   }
   const shade = TARGET?.shadows?.length ? TARGET.shadows : null;

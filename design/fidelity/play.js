@@ -102,11 +102,12 @@ function drawCard(b) {
     fit(c, cw, chh); c.getContext('2d').drawImage(r.canvas, -at((x0 + x1) / 2, cw, r.canvas.width), -at((y0 + y1) / 2, chh, r.canvas.height)); b.dataset.fine = r.canvas.width + ' ' + n; }
   finally { Object.assign(S, keepS); L.cur = cur0; }
 }
+let scrolled = -Infinity, cardAt = -Infinity; addEventListener('scroll', () => { scrolled = performance.now(); }, { passive: true, capture: true });
 let lastFine = -Infinity, lookKey = '';
 function loopFine(ms) { requestAnimationFrame(loopFine); if (window.SP_FULL_ON || document.hidden) return;
   const s = pxOf(), key = [sec.clientWidth, innerHeight, dprOf(), s.px, s.outline].join(); if (key !== lookKey) { lookKey = key; for (const b of ui.querySelectorAll('.pl-t')) stale.add(b); }
   try { const r = viewer.getBoundingClientRect(); if (ms - lastFine >= 1000 / s.fps - 1 && r.bottom > 0 && r.top < innerHeight) { lastFine = ms; drawFine(ms / 1000); }
-    else { const b = [...stale].find((x) => near.has(x)); if (b) { stale.delete(b); drawCard(b); } } }
+    else if (ms - cardAt > 40) { const l = [...stale], b = l.find((x) => near.has(x)) ?? (ms - scrolled > 300 ? l[0] : null); if (b) { cardAt = ms; stale.delete(b); drawCard(b); } } } // the cards near the screen first, the rest while nobody scrolls, so that scrolling meets drawn cards
   catch (e) { window.SP_ERRORS.push('fine: ' + e.message); throw e; } }
 window.SP_PLAYER = { out, showDay, solo, act, S, L, props, all, deal, cur: () => cur, clock, still: (o, pr) => { S.solo = false; S.next = S.back = null; S.hold = true; S.out = o; S.props = pr; } };
 addEventListener('message', (e) => { if (e.source !== window.parent || ALONE) return; const m = e.data; if (m?.nullion !== 'hello' && m?.nullion !== 'say') return; if (m.nullion === 'say') { $('.pl-foot span').textContent = m.text; return; } // the tabs keep the day and the notes

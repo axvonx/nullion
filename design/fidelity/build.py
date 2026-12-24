@@ -1,3 +1,4 @@
+import sys
 # Build the Lavish page (index.html) or a one-scene preview, inlining everything (Lavish can't load sibling files).
 #   python3 -I build.py                          -> index.html, every scene in ORDER, plus the fire lab
 #   python3 -I build.py --only ring-3/b --out P  -> a page with just that version (or a whole layer: --only ring-3)
@@ -120,8 +121,13 @@ if a.props3t:
         if a.play: # the critter page's drawings, who they are, and where they stand
             import subprocess, tempfile
             with tempfile.TemporaryDirectory() as td:
-                subprocess.run(['node', str(d / 'props3t/critters/build.mjs'), layer, td + '/s.js'], check=True, stdout=subprocess.DEVNULL); js.append(pathlib.Path(td + '/s.js').read_text().replace('</script', '<\\/script'))
-            _m = json.loads((d / 'props3t/critters/manifest.json').read_text()); js.append('window.SP_ROSTER = ' + json.dumps({layer: [c for c in _m[layer] if not c.get('prop')]}, ensure_ascii=False) + '; window.SP_POOL = ' + json.dumps(_m['pool']) + '; window.SP_REACH = {...window.SP_REACH, ...' + json.dumps({k: v for f in sorted((d / 'props3t/critters/reach').glob(layer + '-*.json')) for k, v in json.loads(f.read_text()).items()}) + '}; window.SP_NEAR = ' + json.dumps({k: v for f in sorted((d / 'props3t/critters/near').glob(layer + '-*.json')) for k, v in json.loads(f.read_text()).items()}) + ';')
+                subprocess.run(['node', str(d / 'props3t/critters/build.mjs'), layer, td + '/s.js'], check=True, stdout=subprocess.DEVNULL); _s = pathlib.Path(td + '/s.js').read_text(); js.append(_s.replace('</script', '<\\/script'))
+            _m = json.loads((d / 'props3t/critters/manifest.json').read_text()); js.append('window.SP_ROSTER = ' + json.dumps({layer: [c for c in _m[layer] if not c.get('prop')]}, ensure_ascii=False) + '; window.SP_POOL = ' + json.dumps(_m['pool']) + ';')
+            # what each critter takes up over its loop, measured once (tools/props/measure.mjs) and kept until a drawing, a pair or the measuring changes; without it the page measures on opening, which took seconds
+            import hashlib
+            _c = (d / 'props3t-critters.js').read_text(); _key = hashlib.sha256((_s + _c[_c.index('/** The room a drawing takes'):_c.index('/** A dark or tinted room')] + (d / 'props3t' / f'{layer}.play.js').read_text()).encode()).hexdigest()
+            _mf = d / 'props3t/critters/measured' / f'{layer}.json'; _have = json.loads(_mf.read_text()) if _mf.exists() else {}; measure = None if _have.get('key') == _key else (_mf, _key)
+            if not measure: js.append('window.SP_MEASURED = ' + json.dumps(_have['m']) + ';')
             js.append((d / 'props3t' / f'{layer}.play.js').read_text())
     _ts = json.loads((d / 'titles-settled.json').read_text())['titles']
     js.append('window.SP_MODE = "props"; window.SP_TITLE = ' + json.dumps({k: v for k, v in _ts.items() if v}) + ';')
@@ -159,6 +165,10 @@ if a.only and not a.index:
     pathlib.Path(a.out).write_text(page)
     if a.play: (d / 'layers.html').write_text((d / 'play-shell.html').read_text())  # the tabs: one page, a file for each layer beside it (layer-<layer>.html)
     print('built', a.out, len(page), 'bytes')
+    if a.play and measure: # a drawing changed: measure on the page just built, then build again with the numbers in it
+        measure[0].parent.mkdir(exist_ok=True); subprocess.run([str(d / 'tools/props/slot.sh'), 'node', str(d / 'tools/props/measure.mjs'), str(pathlib.Path(a.out).resolve()), str(measure[0]), measure[1]], check=True)
+        if json.loads(measure[0].read_text())['key'] != measure[1]: raise SystemExit('measured something else')
+        subprocess.run([sys.executable, '-I', *sys.argv], check=True)
 else:
     # a full page goes to --out when given (a scratch copy for checks), else to the owner's index.html
     dest = pathlib.Path(a.out) if a.out and not a.index else d / 'index.html'

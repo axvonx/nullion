@@ -127,6 +127,7 @@ function built(scene, vid, layer, kit) {
       m.material = Array.isArray(m.material) ? m.material.map(mark) : mark(m.material);
     });
     const pivot = new THREE.Group(); pivot.add(obj); pivot.visible = false; pivot.name = 'prop ' + d.id + (d.count ? ' ' + k : ''); scene.add(pivot);
+    const move = pivot.updateMatrixWorld; pivot.updateMatrixWorld = function (force) { if (this.visible) move.call(this, force); }; // what is not out costs nothing
     if (!d.size) { // the prop's own size (metres, w h d), measured once, unturned
       const b = boxOf(THREE, obj), s = b.getSize(new THREE.Vector3());
       d.size = [s.x, s.y, s.z];
