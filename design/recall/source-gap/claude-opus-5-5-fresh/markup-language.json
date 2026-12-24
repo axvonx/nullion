@@ -1,0 +1,507 @@
+{
+ "cid": "markup-language",
+ "model": "claude-opus-5-5",
+ "run": "fresh",
+ "gaps": [
+  {
+   "kind": "Industry and science XML vocabularies",
+   "why": "The harvested categories are generic markup categories, and domain standards bodies' vocabularies (finance, chemistry, biology, geodata, news) are filed under their own fields or under XML-based standards, not under markup languages.",
+   "answers": [
+    {
+     "name": "XBRL",
+     "aliases": [
+      "eXtensible Business Reporting Language"
+     ]
+    },
+    {
+     "name": "FpML",
+     "aliases": [
+      "Financial products Markup Language"
+     ]
+    },
+    {
+     "name": "Chemical Markup Language",
+     "aliases": [
+      "CML",
+      "ChemML"
+     ]
+    },
+    {
+     "name": "SBML",
+     "aliases": [
+      "Systems Biology Markup Language"
+     ]
+    },
+    {
+     "name": "CellML",
+     "aliases": []
+    },
+    {
+     "name": "PMML",
+     "aliases": [
+      "Predictive Model Markup Language"
+     ]
+    },
+    {
+     "name": "GPX",
+     "aliases": [
+      "GPS Exchange Format"
+     ]
+    },
+    {
+     "name": "NewsML",
+     "aliases": [
+      "NewsML-G2"
+     ]
+    },
+    {
+     "name": "NITF",
+     "aliases": [
+      "News Industry Text Format"
+     ]
+    },
+    {
+     "name": "COLLADA",
+     "aliases": [
+      "DAE"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:XML-based standards",
+     "path": "",
+     "why": "lists domain XML vocabularies by name"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Industry-specific XML-based standards",
+     "path": "",
+     "why": "finance, news and science vocabularies"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/List_of_file_formats.links.txt",
+     "path": "",
+     "why": "links many XML-based domain formats"
+    }
+   ]
+  },
+  {
+   "kind": "In-source documentation comment markup",
+   "why": "Pandoc has no readers for doc-comment syntaxes and Wikipedia files them under documentation generators, so per-language comment markups are missed.",
+   "answers": [
+    {
+     "name": "Javadoc",
+     "aliases": [
+      "Javadoc markup"
+     ]
+    },
+    {
+     "name": "JSDoc",
+     "aliases": []
+    },
+    {
+     "name": "RDoc",
+     "aliases": [
+      "RDoc markup"
+     ]
+    },
+    {
+     "name": "YARD",
+     "aliases": [
+      "YARD tags"
+     ]
+    },
+    {
+     "name": "PHPDoc",
+     "aliases": []
+    },
+    {
+     "name": "Epytext",
+     "aliases": []
+    },
+    {
+     "name": "Ddoc",
+     "aliases": [
+      "D documentation comments"
+     ]
+    },
+    {
+     "name": "EDoc",
+     "aliases": [
+      "Erlang EDoc"
+     ]
+    },
+    {
+     "name": "RakuDoc",
+     "aliases": [
+      "Pod6",
+      "Pod 6"
+     ]
+    },
+    {
+     "name": "TomDoc",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_documentation_generators",
+     "path": "",
+     "why": "table of doc generators and their comment markup"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/linguist-languages.yml",
+     "path": "",
+     "why": "lists RDoc, Pod 6 and similar as named languages"
+    }
+   ]
+  },
+  {
+   "kind": "Mainframe-era formatters and roff preprocessors and macro packages",
+   "why": "Pre-web IBM and Unix formatting languages predate the Wikipedia categories, and pandoc covers only man, ms and mdoc.",
+   "answers": [
+    {
+     "name": "SCRIPT/VS",
+     "aliases": [
+      "SCRIPT",
+      "IBM SCRIPT"
+     ]
+    },
+    {
+     "name": "IBM Generalized Markup Language",
+     "aliases": [
+      "IBM GML"
+     ]
+    },
+    {
+     "name": "BookMaster",
+     "aliases": []
+    },
+    {
+     "name": "PUB",
+     "aliases": [
+      "PUB document compiler"
+     ]
+    },
+    {
+     "name": "eqn",
+     "aliases": [
+      "neqn"
+     ]
+    },
+    {
+     "name": "tbl",
+     "aliases": []
+    },
+    {
+     "name": "pic",
+     "aliases": []
+    },
+    {
+     "name": "grap",
+     "aliases": []
+    },
+    {
+     "name": "me macros",
+     "aliases": [
+      "-me",
+      "groff_me"
+     ]
+    },
+    {
+     "name": "mm macros",
+     "aliases": [
+      "-mm",
+      "groff_mm"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/man-pages-names.txt",
+     "path": "",
+     "why": "enumerates eqn, tbl, pic, groff_me, groff_mm"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/foldoc-Dictionary.txt",
+     "path": "",
+     "why": "historical entries for SCRIPT, GML, PUB"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/jargon",
+     "path": "",
+     "why": "Unix-era formatter jargon"
+    }
+   ]
+  },
+  {
+   "kind": "UI, voice and mobile-platform markup",
+   "why": "Vendor and platform vocabularies for interfaces, telephony and early mobile web sit in UI and speech categories, not the harvested markup categories.",
+   "answers": [
+    {
+     "name": "VoiceXML",
+     "aliases": [
+      "VXML"
+     ]
+    },
+    {
+     "name": "SSML",
+     "aliases": [
+      "Speech Synthesis Markup Language"
+     ]
+    },
+    {
+     "name": "CCXML",
+     "aliases": [
+      "Call Control XML"
+     ]
+    },
+    {
+     "name": "XUL",
+     "aliases": [
+      "XML User Interface Language"
+     ]
+    },
+    {
+     "name": "MXML",
+     "aliases": []
+    },
+    {
+     "name": "FXML",
+     "aliases": []
+    },
+    {
+     "name": "UIML",
+     "aliases": []
+    },
+    {
+     "name": "WML",
+     "aliases": [
+      "Wireless Markup Language"
+     ]
+    },
+    {
+     "name": "HDML",
+     "aliases": [
+      "Handheld Device Markup Language"
+     ]
+    },
+    {
+     "name": "AIML",
+     "aliases": [
+      "Artificial Intelligence Markup Language"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:User interface markup languages",
+     "path": "",
+     "why": "enumerates XUL, MXML, UIML, FXML"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/User_interface_markup_language",
+     "path": "",
+     "why": "list of UI markup languages"
+    }
+   ]
+  },
+  {
+   "kind": "Wiki engine syntaxes beyond pandoc's readers",
+   "why": "Pandoc reads only a few wiki dialects, and each engine's own syntax is documented in its engine's article rather than a markup category.",
+   "answers": [
+    {
+     "name": "MoinMoin markup",
+     "aliases": [
+      "MoinMoin wiki syntax"
+     ]
+    },
+    {
+     "name": "PmWiki markup",
+     "aliases": []
+    },
+    {
+     "name": "Trac wiki markup",
+     "aliases": [
+      "Trac WikiFormatting"
+     ]
+    },
+    {
+     "name": "TiddlyWiki markup",
+     "aliases": [
+      "WikiText",
+      "TiddlyWiki WikiText"
+     ]
+    },
+    {
+     "name": "Wikidot syntax",
+     "aliases": []
+    },
+    {
+     "name": "XWiki syntax",
+     "aliases": []
+    },
+    {
+     "name": "Foswiki TML",
+     "aliases": [
+      "Topic Markup Language"
+     ]
+    },
+    {
+     "name": "Oddmuse markup",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_wiki_software",
+     "path": "",
+     "why": "enumerates wiki engines with their syntaxes"
+    },
+    {
+     "kind": "url",
+     "ref": "http://www.wikicreole.org/wiki/WikiEngines",
+     "path": "",
+     "why": "lists engine-specific markups compared against Creole"
+    }
+   ]
+  },
+  {
+   "kind": "Subtitle and caption markup",
+   "why": "Caption formats are filed under video and subtitle formats, which none of the harvested categories or pandoc's formats cover.",
+   "answers": [
+    {
+     "name": "TTML",
+     "aliases": [
+      "DFXP",
+      "Timed Text Markup Language"
+     ]
+    },
+    {
+     "name": "WebVTT",
+     "aliases": [
+      "VTT"
+     ]
+    },
+    {
+     "name": "SAMI",
+     "aliases": [
+      "Synchronized Accessible Media Interchange"
+     ]
+    },
+    {
+     "name": "SubStation Alpha",
+     "aliases": [
+      "SSA",
+      "ASS",
+      "Advanced SubStation Alpha"
+     ]
+    },
+    {
+     "name": "Universal Subtitle Format",
+     "aliases": [
+      "USF"
+     ]
+    },
+    {
+     "name": "EBU-TT",
+     "aliases": [
+      "EBU Timed Text"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Subtitle file formats",
+     "path": "",
+     "why": "enumerates caption formats"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Subtitles#Subtitle_formats",
+     "path": "",
+     "why": "table of subtitle formats"
+    }
+   ]
+  },
+  {
+   "kind": "Recent or niche lightweight and document markup",
+   "why": "Newer and niche-community markups often lack a Wikipedia category entry and a pandoc reader.",
+   "answers": [
+    {
+     "name": "Gemtext",
+     "aliases": [
+      "text/gemini",
+      "Gemini markup"
+     ]
+    },
+    {
+     "name": "Norg",
+     "aliases": [
+      "Neorg markup"
+     ]
+    },
+    {
+     "name": "Markdoc",
+     "aliases": []
+    },
+    {
+     "name": "Scribble",
+     "aliases": [
+      "Racket Scribble"
+     ]
+    },
+    {
+     "name": "Pollen",
+     "aliases": [
+      "Pollen markup"
+     ]
+    },
+    {
+     "name": "Setext",
+     "aliases": []
+    },
+    {
+     "name": "Halibut",
+     "aliases": []
+    },
+    {
+     "name": "AsciiMath",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/linguist-languages.yml",
+     "path": "",
+     "why": "registry with recent markup languages such as Gemini and Norg"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Lightweight_markup_language",
+     "path": "",
+     "why": "comparison table of lightweight markups"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/pldb.json",
+     "path": "",
+     "why": "PLDB tags many niche markups"
+    }
+   ]
+  }
+ ]
+}

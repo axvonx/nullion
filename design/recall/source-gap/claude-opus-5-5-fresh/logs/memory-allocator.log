@@ -2,3 +2,30 @@
 You've hit your 5-hour limit · resets 1am (America/Chicago) · out of usage credits
 stderr: CLI error {"subtype": "success", "api_error_status": 429, "terminal_reason": "api_error", "result": "You've hit your 5-hour limit · resets 1am (America/Chicago) · out of usage credits"}; usage: 0 in, 0 out
 !!! attempt 1 failed: opus exited 1: CLI error {"subtype": "success", "api_error_status": 429, "terminal_reason": "api_error", "result": "You've hit your 5-hour limit · resets 1am (America/Chicago) · out of usage credits"}; usage: 0 in, 0 out
+--- opus call, 39s, exit 0, prompt 9013 chars, stdout 6009 chars
+{"name": "DieHard", "aliases": []},
+{"name": "IsoAlloc", "aliases": ["isoalloc"]},
+{"name": "FreeGuard", "aliases": []},
+{"name": "Guarder", "aliases": []},
+{"name": "SlimGuard", "aliases": []},
+{"name": "Cling", "aliases": []},
+{"name": "kalloc_type", "aliases": ["XNU kalloc_type"]},
+{"name": "zalloc", "aliases": ["XNU zone allocator"]}],
+"sources": [
+{"kind": "github", "ref": "daanx/mimalloc-bench", "path": "build-bench-env.sh", "why": "includes secure allocators"},
+{"kind": "local", "ref": "src/xnu", "path": "osfmk/kern", "why": "zalloc.c, kalloc.c"}]},
+{"kind": "lesser-known fit and buddy algorithms", "why": "Code trees name the algorithms they implement, not the textbook strategy variants.", "answers": [
+{"name": "worst-fit", "aliases": ["worst fit"]},
+{"name": "quick-fit", "aliases": ["quick fit"]},
+{"name": "Fibonacci buddy system", "aliases": ["Fibonacci buddy"]},
+{"name": "weighted buddy system", "aliases": ["weighted buddy"]},
+{"name": "binary buddy system", "aliases": ["binary buddy"]},
+{"name": "half-fit", "aliases": ["Half-Fit"]},
+{"name": "bump allocator", "aliases": ["bump pointer allocator", "linear allocator"]},
+{"name": "stack allocator", "aliases": ["LIFO allocator"]},
+{"name": "slab allocation", "aliases": ["slab allocator"]}],
+"sources": [
+{"kind": "wiki", "ref": "Category:Memory management algorithms", "path": "", "why": "lists allocation algorithms"},
+{"kind": "local", "ref": "refs/foldoc-Dictionary.txt", "path": "", "why": "buddy and fit entries"}]}
+]}
+stderr: usage: 6984 in, 4221 out

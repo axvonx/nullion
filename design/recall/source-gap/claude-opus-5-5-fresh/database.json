@@ -1,0 +1,476 @@
+{
+ "cid": "database",
+ "model": "claude-opus-5-5",
+ "run": "fresh",
+ "gaps": [
+  {
+   "kind": "Chinese and other national-market DBMSs",
+   "why": "English Wikipedia categories and US-centric connector lists rarely cover products sold mainly in China, Russia or Japan.",
+   "answers": [
+    {
+     "name": "OceanBase",
+     "aliases": []
+    },
+    {
+     "name": "openGauss",
+     "aliases": []
+    },
+    {
+     "name": "GaussDB",
+     "aliases": [
+      "Huawei GaussDB"
+     ]
+    },
+    {
+     "name": "PolarDB",
+     "aliases": [
+      "Alibaba PolarDB"
+     ]
+    },
+    {
+     "name": "KingbaseES",
+     "aliases": [
+      "Kingbase"
+     ]
+    },
+    {
+     "name": "Dameng",
+     "aliases": [
+      "DM",
+      "DM8",
+      "Dameng Database"
+     ]
+    },
+    {
+     "name": "GBase",
+     "aliases": [
+      "GBase 8s",
+      "GBase 8a"
+     ]
+    },
+    {
+     "name": "YashanDB",
+     "aliases": []
+    },
+    {
+     "name": "Postgres Pro",
+     "aliases": [
+      "PostgresPro"
+     ]
+    },
+    {
+     "name": "Symfoware",
+     "aliases": [
+      "Fujitsu Symfoware"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.modb.pro/dbRank",
+     "path": "",
+     "why": "ranks Chinese domestic databases"
+    },
+    {
+     "kind": "url",
+     "ref": "https://db-engines.com/en/ranking",
+     "path": "",
+     "why": "global DBMS ranking with regional vendors"
+    }
+   ]
+  },
+  {
+   "kind": "Vector databases",
+   "why": "They appeared mostly after 2019 and are thinly categorised on Wikipedia and absent from older connector plugin lists.",
+   "answers": [
+    {
+     "name": "Milvus",
+     "aliases": []
+    },
+    {
+     "name": "Qdrant",
+     "aliases": []
+    },
+    {
+     "name": "Weaviate",
+     "aliases": []
+    },
+    {
+     "name": "Pinecone",
+     "aliases": []
+    },
+    {
+     "name": "Chroma",
+     "aliases": [
+      "ChromaDB"
+     ]
+    },
+    {
+     "name": "LanceDB",
+     "aliases": []
+    },
+    {
+     "name": "Marqo",
+     "aliases": []
+    },
+    {
+     "name": "Zilliz Cloud",
+     "aliases": [
+      "Zilliz"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://db-engines.com/en/ranking/vector+dbms",
+     "path": "",
+     "why": "enumerates vector DBMSs"
+    }
+   ]
+  },
+  {
+   "kind": "Time-series databases",
+   "why": "The harvested categories cover relational and NoSQL in general, but no time-series category, so many TSDBs are missed.",
+   "answers": [
+    {
+     "name": "InfluxDB",
+     "aliases": [
+      "Influx"
+     ]
+    },
+    {
+     "name": "TimescaleDB",
+     "aliases": [
+      "Timescale"
+     ]
+    },
+    {
+     "name": "QuestDB",
+     "aliases": []
+    },
+    {
+     "name": "VictoriaMetrics",
+     "aliases": []
+    },
+    {
+     "name": "OpenTSDB",
+     "aliases": []
+    },
+    {
+     "name": "TDengine",
+     "aliases": []
+    },
+    {
+     "name": "Apache IoTDB",
+     "aliases": [
+      "IoTDB"
+     ]
+    },
+    {
+     "name": "KairosDB",
+     "aliases": []
+    },
+    {
+     "name": "M3DB",
+     "aliases": [
+      "M3"
+     ]
+    },
+    {
+     "name": "GridDB",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "xephonhq/awesome-time-series-database",
+     "path": "README.md",
+     "why": "curated TSDB list"
+    },
+    {
+     "kind": "url",
+     "ref": "https://db-engines.com/en/ranking/time+series+dbms",
+     "path": "",
+     "why": "enumerates TSDBs"
+    }
+   ]
+  },
+  {
+   "kind": "Pre-relational mainframe hierarchical and network DBMSs",
+   "why": "They predate the relational and NoSQL framing of the harvested lists and rarely sit in those categories.",
+   "answers": [
+    {
+     "name": "IMS",
+     "aliases": [
+      "IBM IMS",
+      "Information Management System"
+     ]
+    },
+    {
+     "name": "IDMS",
+     "aliases": [
+      "CA IDMS"
+     ]
+    },
+    {
+     "name": "ADABAS",
+     "aliases": [
+      "Adabas"
+     ]
+    },
+    {
+     "name": "Model 204",
+     "aliases": [
+      "M204"
+     ]
+    },
+    {
+     "name": "Integrated Data Store",
+     "aliases": [
+      "IDS"
+     ]
+    },
+    {
+     "name": "System 2000",
+     "aliases": [
+      "S2K"
+     ]
+    },
+    {
+     "name": "TOTAL",
+     "aliases": [
+      "Cincom TOTAL"
+     ]
+    },
+    {
+     "name": "DMS 1100",
+     "aliases": [
+      "DMS-1100"
+     ]
+    },
+    {
+     "name": "Pick",
+     "aliases": [
+      "Pick operating system",
+      "Pick database"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/foldoc-Dictionary.txt",
+     "path": "",
+     "why": "old computing dictionary covering legacy DBMSs"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Navigational databases",
+     "path": "",
+     "why": "hierarchical and network DBMSs"
+    }
+   ]
+  },
+  {
+   "kind": "1980s-90s desktop database applications",
+   "why": "The relational lists favour server products and skip DOS, Mac and Amiga end-user database packages.",
+   "answers": [
+    {
+     "name": "Lotus Approach",
+     "aliases": [
+      "Approach"
+     ]
+    },
+    {
+     "name": "Q&A",
+     "aliases": [
+      "Symantec Q&A"
+     ]
+    },
+    {
+     "name": "Reflex",
+     "aliases": [
+      "Borland Reflex"
+     ]
+    },
+    {
+     "name": "DataEase",
+     "aliases": []
+    },
+    {
+     "name": "Superbase",
+     "aliases": []
+    },
+    {
+     "name": "Alpha Four",
+     "aliases": [
+      "Alpha Software"
+     ]
+    },
+    {
+     "name": "PC-File",
+     "aliases": []
+    },
+    {
+     "name": "4th Dimension",
+     "aliases": [
+      "4D"
+     ]
+    },
+    {
+     "name": "Bento",
+     "aliases": []
+    },
+    {
+     "name": "Panorama",
+     "aliases": [
+      "ProVUE Panorama"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Desktop database application development tools",
+     "path": "",
+     "why": "desktop DB packages"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/foldoc-Dictionary.txt",
+     "path": "",
+     "why": "period product entries"
+    }
+   ]
+  },
+  {
+   "kind": "Mobile and JavaScript embedded databases",
+   "why": "They are app-side libraries, rarely categorised as DBMSs on Wikipedia, and have no server connector.",
+   "answers": [
+    {
+     "name": "Realm",
+     "aliases": [
+      "Realm Database",
+      "MongoDB Realm"
+     ]
+    },
+    {
+     "name": "ObjectBox",
+     "aliases": []
+    },
+    {
+     "name": "Couchbase Lite",
+     "aliases": []
+    },
+    {
+     "name": "PouchDB",
+     "aliases": []
+    },
+    {
+     "name": "RxDB",
+     "aliases": []
+    },
+    {
+     "name": "LokiJS",
+     "aliases": []
+    },
+    {
+     "name": "NeDB",
+     "aliases": []
+    },
+    {
+     "name": "Isar",
+     "aliases": [
+      "Isar Database"
+     ]
+    },
+    {
+     "name": "IndexedDB",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/awesome-javascript",
+     "path": "",
+     "why": "lists JS databases"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/awesome",
+     "path": "",
+     "why": "awesome lists incl. database sections"
+    }
+   ]
+  },
+  {
+   "kind": "Branded cloud database services",
+   "why": "Hosted services sold under their own name often lack their own Wikipedia category entries or connectors.",
+   "answers": [
+    {
+     "name": "Azure Cosmos DB",
+     "aliases": [
+      "Cosmos DB",
+      "DocumentDB"
+     ]
+    },
+    {
+     "name": "Google Cloud Firestore",
+     "aliases": [
+      "Firestore"
+     ]
+    },
+    {
+     "name": "Firebase Realtime Database",
+     "aliases": []
+    },
+    {
+     "name": "Amazon Neptune",
+     "aliases": [
+      "Neptune"
+     ]
+    },
+    {
+     "name": "Amazon DocumentDB",
+     "aliases": []
+    },
+    {
+     "name": "Amazon Keyspaces",
+     "aliases": []
+    },
+    {
+     "name": "Amazon Timestream",
+     "aliases": [
+      "Timestream"
+     ]
+    },
+    {
+     "name": "Neon",
+     "aliases": [
+      "Neon Postgres"
+     ]
+    },
+    {
+     "name": "PlanetScale",
+     "aliases": []
+    },
+    {
+     "name": "Turso",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://db-engines.com/en/ranking",
+     "path": "",
+     "why": "includes hosted DBMS services"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,492 @@
+{
+ "cid": "sigint-codename",
+ "model": "claude-opus-5-5",
+ "run": "fresh",
+ "gaps": [
+  {
+   "kind": "Shadow Brokers exploits, implants and frameworks",
+   "why": "The wiki categories list only the few tools famous enough to get their own article (EternalBlue, DoublePulsar), not the dozens of exploits and implants in the 2016–2017 dumps.",
+   "answers": [
+    {
+     "name": "EternalChampion",
+     "aliases": [
+      "ETERNALCHAMPION"
+     ]
+    },
+    {
+     "name": "EternalSynergy",
+     "aliases": [
+      "ETERNALSYNERGY"
+     ]
+    },
+    {
+     "name": "EmeraldThread",
+     "aliases": [
+      "EMERALDTHREAD"
+     ]
+    },
+    {
+     "name": "EsteemAudit",
+     "aliases": [
+      "ESTEEMAUDIT"
+     ]
+    },
+    {
+     "name": "ExplodingCan",
+     "aliases": [
+      "EXPLODINGCAN"
+     ]
+    },
+    {
+     "name": "EnglishmanDentist",
+     "aliases": [
+      "ENGLISHMANDENTIST"
+     ]
+    },
+    {
+     "name": "DanderSpritz",
+     "aliases": [
+      "DANDERSPRITZ"
+     ]
+    },
+    {
+     "name": "PeddleCheap",
+     "aliases": [
+      "PEDDLECHEAP"
+     ]
+    },
+    {
+     "name": "DarkPulsar",
+     "aliases": [
+      "DARKPULSAR"
+     ]
+    },
+    {
+     "name": "ErraticGopher",
+     "aliases": [
+      "ERRATICGOPHER"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/The_Shadow_Brokers",
+     "path": "",
+     "why": "article lists the leaked tool names"
+    },
+    {
+     "kind": "github",
+     "ref": "misterch0c/shadowbroker",
+     "path": "windows",
+     "why": "mirror of the Lost in Translation dump, named by tool"
+    }
+   ]
+  },
+  {
+   "kind": "Equation Group firewall exploits (2016 dump)",
+   "why": "The August 2016 firewall leak named Cisco, Fortinet and Juniper exploits that have no wiki articles or category entries.",
+   "answers": [
+    {
+     "name": "ExtraBacon",
+     "aliases": [
+      "EXTRABACON"
+     ]
+    },
+    {
+     "name": "EpicBanana",
+     "aliases": [
+      "EPICBANANA"
+     ]
+    },
+    {
+     "name": "BenignCertain",
+     "aliases": [
+      "BENIGNCERTAIN"
+     ]
+    },
+    {
+     "name": "BananaGlee",
+     "aliases": [
+      "BANANAGLEE"
+     ]
+    },
+    {
+     "name": "EligibleBachelor",
+     "aliases": [
+      "ELIGIBLEBACHELOR"
+     ]
+    },
+    {
+     "name": "Egregious Blunder",
+     "aliases": [
+      "EGREGIOUSBLUNDER"
+     ]
+    },
+    {
+     "name": "Polarsneeze",
+     "aliases": [
+      "POLARSNEEZE"
+     ]
+    },
+    {
+     "name": "Falsemorel",
+     "aliases": [
+      "FALSEMOREL"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "x0rz/EQGRP",
+     "path": "Firewall",
+     "why": "the leaked firewall toolkit, named by directory"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/The_Shadow_Brokers",
+     "path": "",
+     "why": "names the 2016 firewall exploits"
+    }
+   ]
+  },
+  {
+   "kind": "GCHQ JTRIG tools and techniques",
+   "why": "The JTRIG tool names come from one leaked internal wiki page and get no articles or category entries of their own.",
+   "answers": [
+    {
+     "name": "Angry Pirate",
+     "aliases": [
+      "ANGRY PIRATE",
+      "ANGRYPIRATE"
+     ]
+    },
+    {
+     "name": "Gateway",
+     "aliases": [
+      "GATEWAY"
+     ]
+    },
+    {
+     "name": "Underpass",
+     "aliases": [
+      "UNDERPASS"
+     ]
+    },
+    {
+     "name": "Spring Bishop",
+     "aliases": [
+      "SPRING BISHOP"
+     ]
+    },
+    {
+     "name": "Changeling",
+     "aliases": [
+      "CHANGELING"
+     ]
+    },
+    {
+     "name": "Rolling Thunder",
+     "aliases": [
+      "ROLLING THUNDER"
+     ]
+    },
+    {
+     "name": "Clean Sweep",
+     "aliases": [
+      "CLEAN SWEEP"
+     ]
+    },
+    {
+     "name": "Predators Face",
+     "aliases": [
+      "PREDATORS FACE"
+     ]
+    },
+    {
+     "name": "Silverlord",
+     "aliases": [
+      "SILVERLORD"
+     ]
+    },
+    {
+     "name": "Scrapheap Challenge",
+     "aliases": [
+      "SCRAPHEAP CHALLENGE"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Joint_Threat_Research_Intelligence_Group",
+     "path": "",
+     "why": "lists JTRIG tools"
+    },
+    {
+     "kind": "url",
+     "ref": "https://theintercept.com/document/2014/07/14/jtrig-tools-techniques/",
+     "path": "",
+     "why": "the leaked JTRIG tools catalog"
+    }
+   ]
+  },
+  {
+   "kind": "QUANTUM family and TURBINE-era implants",
+   "why": "Sub-tools of QUANTUM and the TAO implants are only named inside Snowden slides and are absent from the categories and the ANT catalog list.",
+   "answers": [
+    {
+     "name": "QUANTUMHAND",
+     "aliases": [
+      "Quantumhand"
+     ]
+    },
+    {
+     "name": "QUANTUMCOOKIE",
+     "aliases": [
+      "Quantumcookie"
+     ]
+    },
+    {
+     "name": "QUANTUMDNS",
+     "aliases": [
+      "Quantumdns"
+     ]
+    },
+    {
+     "name": "QUANTUMBOT",
+     "aliases": [
+      "Quantumbot"
+     ]
+    },
+    {
+     "name": "QUANTUMCOPPER",
+     "aliases": [
+      "Quantumcopper"
+     ]
+    },
+    {
+     "name": "QUANTUMSQUIRREL",
+     "aliases": [
+      "Quantumsquirrel"
+     ]
+    },
+    {
+     "name": "UNITEDRAKE",
+     "aliases": [
+      "United Rake"
+     ]
+    },
+    {
+     "name": "STRAITBIZARRE",
+     "aliases": [
+      "Straitbizarre"
+     ]
+    },
+    {
+     "name": "VALIDATOR",
+     "aliases": [
+      "Validator"
+     ]
+    },
+    {
+     "name": "SALVAGERABBIT",
+     "aliases": [
+      "Salvagerabbit"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Tailored_Access_Operations",
+     "path": "",
+     "why": "mentions QUANTUM and TURBINE tools"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.eff.org/nsa-spying/nsadocs",
+     "path": "",
+     "why": "indexes the leaked documents that name them"
+    }
+   ]
+  },
+  {
+   "kind": "GCHQ Karma Police-era databases and tools",
+   "why": "The GCHQ components named alongside Karma Police in the 2015 leaks sit inside one article and are not separate category members.",
+   "answers": [
+    {
+     "name": "Black Hole",
+     "aliases": [
+      "BLACK HOLE"
+     ]
+    },
+    {
+     "name": "Mutant Broth",
+     "aliases": [
+      "MUTANT BROTH"
+     ]
+    },
+    {
+     "name": "Social Anthropoid",
+     "aliases": [
+      "SOCIAL ANTHROPOID"
+     ]
+    },
+    {
+     "name": "Memory Hole",
+     "aliases": [
+      "MEMORY HOLE"
+     ]
+    },
+    {
+     "name": "Marbled Gecko",
+     "aliases": [
+      "MARBLED GECKO"
+     ]
+    },
+    {
+     "name": "Infinite Monkeys",
+     "aliases": [
+      "INFINITE MONKEYS"
+     ]
+    },
+    {
+     "name": "Samuel Pepys",
+     "aliases": [
+      "SAMUEL PEPYS"
+     ]
+    },
+    {
+     "name": "Auto Assoc",
+     "aliases": [
+      "AUTO ASSOC"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Karma_Police_(surveillance_programme)",
+     "path": "",
+     "why": "names the linked GCHQ systems"
+    }
+   ]
+  },
+  {
+   "kind": "NSA metadata and content repositories",
+   "why": "Backend databases such as MARINA and NUCLEON are named only in passing inside other program articles.",
+   "answers": [
+    {
+     "name": "MARINA",
+     "aliases": [
+      "Marina"
+     ]
+    },
+    {
+     "name": "NUCLEON",
+     "aliases": [
+      "Nucleon"
+     ]
+    },
+    {
+     "name": "TRAFFICTHIEF",
+     "aliases": [
+      "Trafficthief"
+     ]
+    },
+    {
+     "name": "ICREACH",
+     "aliases": [
+      "IC Reach"
+     ]
+    },
+    {
+     "name": "FASCIA",
+     "aliases": [
+      "Fascia"
+     ]
+    },
+    {
+     "name": "ANCHORY",
+     "aliases": [
+      "Anchory"
+     ]
+    },
+    {
+     "name": "Treasure Map",
+     "aliases": [
+      "TREASUREMAP"
+     ]
+    },
+    {
+     "name": "PRESSUREWAVE",
+     "aliases": [
+      "Pressurewave"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Global_surveillance_disclosures_(2013%E2%80%93present)",
+     "path": "",
+     "why": "names many backend systems"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_government_mass_surveillance_projects",
+     "path": "",
+     "why": "a partial list to search"
+    }
+   ]
+  },
+  {
+   "kind": "Crypto-attack infrastructure systems",
+   "why": "Systems behind Bullrun appear only in decryption slides and in the Der Spiegel 2014 crypto documents, not in the wiki categories.",
+   "answers": [
+    {
+     "name": "LONGHAUL",
+     "aliases": [
+      "Longhaul"
+     ]
+    },
+    {
+     "name": "CORALREEF",
+     "aliases": [
+      "Coral Reef"
+     ]
+    },
+    {
+     "name": "VALIDATOR",
+     "aliases": []
+    },
+    {
+     "name": "PICARESQUE",
+     "aliases": [
+      "Picaresque"
+     ]
+    },
+    {
+     "name": "CAPTIVATEDAUDIENCE",
+     "aliases": []
+    },
+    {
+     "name": "Cheesy Name",
+     "aliases": [
+      "CHEESYNAME"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Bullrun_(decryption_program)",
+     "path": "",
+     "why": "names the related systems"
+    }
+   ]
+  }
+ ]
+}

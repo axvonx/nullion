@@ -1,0 +1,287 @@
+{
+ "cid": "http-status-code",
+ "model": "claude-opus-5-5",
+ "run": "fresh",
+ "gaps": [
+  {
+   "kind": "codes typed by superseded reason phrases",
+   "why": "MDN titles each page with the current RFC 9110 reason phrase, so older phrases from RFC 2616, RFC 7231 and RFC 4918 that players still type are missing as names.",
+   "answers": [
+    {
+     "name": "413 Content Too Large",
+     "aliases": [
+      "413",
+      "Payload Too Large",
+      "Request Entity Too Large"
+     ]
+    },
+    {
+     "name": "414 URI Too Long",
+     "aliases": [
+      "414",
+      "Request-URI Too Long",
+      "Request-URI Too Large"
+     ]
+    },
+    {
+     "name": "416 Range Not Satisfiable",
+     "aliases": [
+      "416",
+      "Requested Range Not Satisfiable"
+     ]
+    },
+    {
+     "name": "422 Unprocessable Content",
+     "aliases": [
+      "422",
+      "Unprocessable Entity"
+     ]
+    },
+    {
+     "name": "302 Found",
+     "aliases": [
+      "302",
+      "Moved Temporarily"
+     ]
+    },
+    {
+     "name": "408 Request Timeout",
+     "aliases": [
+      "408",
+      "Request Time-out"
+     ]
+    },
+    {
+     "name": "504 Gateway Timeout",
+     "aliases": [
+      "504",
+      "Gateway Time-out"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/iana-http-status-codes.csv",
+     "path": "",
+     "why": "registry with current phrases and RFC references"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/List_of_HTTP_status_codes.json",
+     "path": "",
+     "why": "lists former reason phrases next to current ones"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.rfc-editor.org/rfc/rfc2616.html#section-10",
+     "path": "",
+     "why": "original RFC 2616 reason phrases"
+    }
+   ]
+  },
+  {
+   "kind": "deprecated, unused or historic registry entries",
+   "why": "MDN documents codes that are in current use and gives no page, or only a thin deprecated note, to registry entries such as 305, 306 and the historic 510.",
+   "answers": [
+    {
+     "name": "305 Use Proxy",
+     "aliases": [
+      "305"
+     ]
+    },
+    {
+     "name": "306 (Unused)",
+     "aliases": [
+      "306",
+      "Switch Proxy",
+      "Unused"
+     ]
+    },
+    {
+     "name": "510 Not Extended",
+     "aliases": [
+      "510"
+     ]
+    },
+    {
+     "name": "102 Processing",
+     "aliases": [
+      "102"
+     ]
+    },
+    {
+     "name": "418 (Unused)",
+     "aliases": [
+      "418",
+      "I'm a teapot",
+      "I'm a Teapot"
+     ]
+    },
+    {
+     "name": "226 IM Used",
+     "aliases": [
+      "226"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/iana-http-status-codes.csv",
+     "path": "",
+     "why": "includes reserved and unused entries"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.rfc-editor.org/rfc/rfc9110.html#name-status-codes",
+     "path": "",
+     "why": "RFC 9110 section 15 covers 305 and 306"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.rfc-editor.org/rfc/rfc2774.html#section-7",
+     "path": "",
+     "why": "defines 510 Not Extended"
+    }
+   ]
+  },
+  {
+   "kind": "WebDAV extension codes",
+   "why": "MDN treats the WebDAV codes from RFC 4918 and RFC 5842 as niche, so they may be missing or reached only through a WebDAV context.",
+   "answers": [
+    {
+     "name": "207 Multi-Status",
+     "aliases": [
+      "207"
+     ]
+    },
+    {
+     "name": "208 Already Reported",
+     "aliases": [
+      "208"
+     ]
+    },
+    {
+     "name": "423 Locked",
+     "aliases": [
+      "423"
+     ]
+    },
+    {
+     "name": "424 Failed Dependency",
+     "aliases": [
+      "424",
+      "Method Failure"
+     ]
+    },
+    {
+     "name": "507 Insufficient Storage",
+     "aliases": [
+      "507"
+     ]
+    },
+    {
+     "name": "508 Loop Detected",
+     "aliases": [
+      "508"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.rfc-editor.org/rfc/rfc4918.html#section-11",
+     "path": "",
+     "why": "WebDAV status code definitions"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.rfc-editor.org/rfc/rfc5842.html#section-7",
+     "path": "",
+     "why": "defines 208 and 508"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/iana-http-status-codes.csv",
+     "path": "",
+     "why": "registry rows citing RFC 4918 and RFC 5842"
+    }
+   ]
+  },
+  {
+   "kind": "codes from later extension RFCs",
+   "why": "Codes from standalone extension RFCs appear on MDN late or sparsely, so a single-directory listing may lag the registry.",
+   "answers": [
+    {
+     "name": "421 Misdirected Request",
+     "aliases": [
+      "421"
+     ]
+    },
+    {
+     "name": "428 Precondition Required",
+     "aliases": [
+      "428"
+     ]
+    },
+    {
+     "name": "429 Too Many Requests",
+     "aliases": [
+      "429"
+     ]
+    },
+    {
+     "name": "431 Request Header Fields Too Large",
+     "aliases": [
+      "431"
+     ]
+    },
+    {
+     "name": "511 Network Authentication Required",
+     "aliases": [
+      "511"
+     ]
+    },
+    {
+     "name": "425 Too Early",
+     "aliases": [
+      "425"
+     ]
+    },
+    {
+     "name": "103 Early Hints",
+     "aliases": [
+      "103"
+     ]
+    },
+    {
+     "name": "451 Unavailable For Legal Reasons",
+     "aliases": [
+      "451"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.rfc-editor.org/rfc/rfc6585.html",
+     "path": "",
+     "why": "defines 428, 429, 431 and 511"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/iana-http-status-codes.csv",
+     "path": "",
+     "why": "registry rows citing extension RFCs 6585, 7725, 8297 and 8470"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/rfc-index.xml",
+     "path": "",
+     "why": "indexes the extension RFCs"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,479 @@
+{
+ "cid": "state-management-library",
+ "model": "claude-opus-5-5",
+ "run": "fresh",
+ "gaps": [
+  {
+   "kind": "Flux-era implementations (2014-2016)",
+   "why": "Current awesome lists were pruned of retired projects, so the dozens of competing Flux libraries from React's early years have dropped out.",
+   "answers": [
+    {
+     "name": "Marty.js",
+     "aliases": [
+      "Marty",
+      "martyjs"
+     ]
+    },
+    {
+     "name": "McFly",
+     "aliases": [
+      "mcfly"
+     ]
+    },
+    {
+     "name": "NuclearJS",
+     "aliases": [
+      "Nuclear",
+      "nuclear-js"
+     ]
+    },
+    {
+     "name": "Fluxible",
+     "aliases": [
+      "fluxible"
+     ]
+    },
+    {
+     "name": "DeLorean",
+     "aliases": [
+      "delorean.js",
+      "Delorean"
+     ]
+    },
+    {
+     "name": "Fluxxor",
+     "aliases": [
+      "fluxxor"
+     ]
+    },
+    {
+     "name": "Flummox",
+     "aliases": [
+      "flummox"
+     ]
+    },
+    {
+     "name": "Alt",
+     "aliases": [
+      "Alt.js",
+      "altjs"
+     ]
+    },
+    {
+     "name": "Lux.js",
+     "aliases": [
+      "lux"
+     ]
+    },
+    {
+     "name": "Cerebral",
+     "aliases": [
+      "cerebraljs",
+      "Cerebral.js"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "voronianski/flux-comparison",
+     "path": "README.md",
+     "why": "enumerates Flux implementations side by side"
+    }
+   ]
+  },
+  {
+   "kind": "Server-state and data caches",
+   "why": "The awesome lists file these under data fetching or GraphQL rather than state management, so a state-management filter drops them.",
+   "answers": [
+    {
+     "name": "TanStack Query",
+     "aliases": [
+      "React Query",
+      "Vue Query",
+      "react-query"
+     ]
+    },
+    {
+     "name": "SWR",
+     "aliases": [
+      "swr",
+      "useSWR"
+     ]
+    },
+    {
+     "name": "Apollo Client",
+     "aliases": [
+      "Apollo",
+      "@apollo/client"
+     ]
+    },
+    {
+     "name": "Relay",
+     "aliases": [
+      "Relay Modern",
+      "react-relay"
+     ]
+    },
+    {
+     "name": "urql",
+     "aliases": [
+      "URQL",
+      "Graphcache"
+     ]
+    },
+    {
+     "name": "RTK Query",
+     "aliases": [
+      "rtk-query"
+     ]
+    },
+    {
+     "name": "Pinia Colada",
+     "aliases": [
+      "@pinia/colada"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/awesome-react/README.md",
+     "path": "",
+     "why": "data-fetching and GraphQL sections"
+    },
+    {
+     "kind": "local",
+     "ref": "src/awesome-vue/README.md",
+     "path": "",
+     "why": "HTTP requests and GraphQL sections"
+    }
+   ]
+  },
+  {
+   "kind": "Angular stores",
+   "why": "The harvested lists cover React, Vue and generic JS, and no Angular list is harvested.",
+   "answers": [
+    {
+     "name": "NGXS",
+     "aliases": [
+      "ngxs",
+      "@ngxs/store"
+     ]
+    },
+    {
+     "name": "NgRx",
+     "aliases": [
+      "ngrx",
+      "@ngrx/store"
+     ]
+    },
+    {
+     "name": "NgRx ComponentStore",
+     "aliases": [
+      "@ngrx/component-store",
+      "ComponentStore"
+     ]
+    },
+    {
+     "name": "NgRx SignalStore",
+     "aliases": [
+      "@ngrx/signals",
+      "SignalStore"
+     ]
+    },
+    {
+     "name": "Elf",
+     "aliases": [
+      "@ngneat/elf",
+      "ngneat elf"
+     ]
+    },
+    {
+     "name": "Akita",
+     "aliases": [
+      "@datorama/akita"
+     ]
+    },
+    {
+     "name": "RxAngular State",
+     "aliases": [
+      "@rx-angular/state"
+     ]
+    },
+    {
+     "name": "angular-redux",
+     "aliases": [
+      "@angular-redux/store",
+      "ng-redux"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "PatrickJS/awesome-angular",
+     "path": "README.md",
+     "why": "state management section"
+    }
+   ]
+  },
+  {
+   "kind": "Compile-to-JS functional stores (ClojureScript, Elm-likes, F#)",
+   "why": "The lists are JavaScript-centric and skip ClojureScript, F# and Elm-family ecosystems.",
+   "answers": [
+    {
+     "name": "re-frame",
+     "aliases": [
+      "reframe"
+     ]
+    },
+    {
+     "name": "Om",
+     "aliases": [
+      "om"
+     ]
+    },
+    {
+     "name": "Om Next",
+     "aliases": [
+      "om.next"
+     ]
+    },
+    {
+     "name": "Fulcro",
+     "aliases": [
+      "fulcro"
+     ]
+    },
+    {
+     "name": "Keechma",
+     "aliases": [
+      "keechma"
+     ]
+    },
+    {
+     "name": "Citrus",
+     "aliases": [
+      "citrus"
+     ]
+    },
+    {
+     "name": "Elmish",
+     "aliases": [
+      "Fable.Elmish"
+     ]
+    },
+    {
+     "name": "Hyperapp",
+     "aliases": [
+      "hyperapp"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "razum2um/awesome-clojure",
+     "path": "README.md",
+     "why": "ClojureScript front-end and state sections"
+    },
+    {
+     "kind": "github",
+     "ref": "sporto/awesome-elm",
+     "path": "README.md",
+     "why": "Elm Architecture ports and related libraries"
+    }
+   ]
+  },
+  {
+   "kind": "Recent signal and store libraries (2023+)",
+   "why": "These appeared after most awesome-list entries were written and are rarely added to curated lists yet.",
+   "answers": [
+    {
+     "name": "TanStack Store",
+     "aliases": [
+      "@tanstack/store"
+     ]
+    },
+    {
+     "name": "alien-signals",
+     "aliases": [
+      "alien signals"
+     ]
+    },
+    {
+     "name": "signal-polyfill",
+     "aliases": [
+      "TC39 Signals polyfill"
+     ]
+    },
+    {
+     "name": "XState Store",
+     "aliases": [
+      "@xstate/store"
+     ]
+    },
+    {
+     "name": "Zedux",
+     "aliases": [
+      "zedux"
+     ]
+    },
+    {
+     "name": "Preact Signals",
+     "aliases": [
+      "@preact/signals"
+     ]
+    },
+    {
+     "name": "Legend-State",
+     "aliases": [
+      "Legend State",
+      "@legendapp/state"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://github.com/topics/signals",
+     "path": "",
+     "why": "lists signal libraries by stars"
+    }
+   ]
+  },
+  {
+   "kind": "JavaScript state machine libraries",
+   "why": "The wiki category lists automata theory rather than libraries, and the awesome lists rarely file FSM libraries under state management.",
+   "answers": [
+    {
+     "name": "XState",
+     "aliases": [
+      "xstate"
+     ]
+    },
+    {
+     "name": "Robot",
+     "aliases": [
+      "robot3"
+     ]
+    },
+    {
+     "name": "javascript-state-machine",
+     "aliases": [
+      "JS state machine"
+     ]
+    },
+    {
+     "name": "Machina.js",
+     "aliases": [
+      "machina"
+     ]
+    },
+    {
+     "name": "Zag",
+     "aliases": [
+      "zag.js",
+      "@zag-js"
+     ]
+    },
+    {
+     "name": "@xstate/fsm",
+     "aliases": [
+      "xstate fsm"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://github.com/topics/state-machine?l=javascript",
+     "path": "",
+     "why": "JS state machine repos"
+    }
+   ]
+  },
+  {
+   "kind": "Mobile client stores (Flutter, Swift, Kotlin)",
+   "why": "All the harvested sources are web-JavaScript lists, so native and Flutter client-state libraries are absent.",
+   "answers": [
+    {
+     "name": "Riverpod",
+     "aliases": [
+      "riverpod"
+     ]
+    },
+    {
+     "name": "Provider",
+     "aliases": [
+      "provider"
+     ]
+    },
+    {
+     "name": "BLoC",
+     "aliases": [
+      "flutter_bloc",
+      "bloc"
+     ]
+    },
+    {
+     "name": "GetX",
+     "aliases": [
+      "get"
+     ]
+    },
+    {
+     "name": "The Composable Architecture",
+     "aliases": [
+      "TCA"
+     ]
+    },
+    {
+     "name": "ReSwift",
+     "aliases": [
+      "reswift"
+     ]
+    },
+    {
+     "name": "Mavericks",
+     "aliases": [
+      "MvRx"
+     ]
+    },
+    {
+     "name": "Orbit MVI",
+     "aliases": [
+      "Orbit"
+     ]
+    },
+    {
+     "name": "MVIKotlin",
+     "aliases": [
+      "mvikotlin"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "Solido/awesome-flutter",
+     "path": "README.md",
+     "why": "state management section"
+    },
+    {
+     "kind": "github",
+     "ref": "matteocrippa/awesome-swift",
+     "path": "README.md",
+     "why": "architecture/state sections"
+    },
+    {
+     "kind": "github",
+     "ref": "KotlinBy/awesome-kotlin",
+     "path": "README.md",
+     "why": "Android architecture libraries"
+    }
+   ]
+  }
+ ]
+}

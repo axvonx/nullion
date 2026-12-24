@@ -1,0 +1,391 @@
+{
+ "cid": "dns-record-type",
+ "model": "claude-opus-5-5",
+ "run": "fresh",
+ "gaps": [
+  {
+   "kind": "registry-only types with no live spec or implementation",
+   "why": "The Wikipedia links file yields only types that have their own linked article, and dnspython implements no rdata module for placeholder or stub types, so registry rows that exist only as numbers are missed.",
+   "answers": [
+    {
+     "name": "EID",
+     "aliases": [
+      "endpoint identifier"
+     ]
+    },
+    {
+     "name": "NIMLOC",
+     "aliases": [
+      "Nimrod locator"
+     ]
+    },
+    {
+     "name": "ATMA",
+     "aliases": [
+      "ATM address"
+     ]
+    },
+    {
+     "name": "SINK",
+     "aliases": [
+      "kitchen sink record"
+     ]
+    },
+    {
+     "name": "UINFO",
+     "aliases": []
+    },
+    {
+     "name": "UID",
+     "aliases": []
+    },
+    {
+     "name": "GID",
+     "aliases": []
+    },
+    {
+     "name": "UNSPEC",
+     "aliases": []
+    },
+    {
+     "name": "TALINK",
+     "aliases": [
+      "trust anchor link"
+     ]
+    },
+    {
+     "name": "DOA",
+     "aliases": [
+      "digital object architecture"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/iana-dns-parameters.csv",
+     "path": "",
+     "why": "full IANA RR TYPE registry, every row"
+    },
+    {
+     "kind": "github",
+     "ref": "miekg/dns",
+     "path": "types.go",
+     "why": "Type constants enumerate stub types"
+    }
+   ]
+  },
+  {
+   "kind": "recent IANA registrations",
+   "why": "These types were registered after the Wikipedia article and the dnspython release snapshot were written, so neither source lists them.",
+   "answers": [
+    {
+     "name": "HHIT",
+     "aliases": []
+    },
+    {
+     "name": "BRID",
+     "aliases": []
+    },
+    {
+     "name": "DSYNC",
+     "aliases": []
+    },
+    {
+     "name": "WALLET",
+     "aliases": []
+    },
+    {
+     "name": "RESINFO",
+     "aliases": [
+      "resolver information"
+     ]
+    },
+    {
+     "name": "CLA",
+     "aliases": []
+    },
+    {
+     "name": "IPN",
+     "aliases": []
+    },
+    {
+     "name": "NXNAME",
+     "aliases": []
+    },
+    {
+     "name": "AMTRELAY",
+     "aliases": [
+      "AMT relay"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/iana-dns-parameters.csv",
+     "path": "",
+     "why": "registry includes newest assignments"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+     "path": "",
+     "why": "live registry"
+    }
+   ]
+  },
+  {
+   "kind": "pre-DNSSEC and side-channel security types",
+   "why": "Wikipedia folds superseded or auxiliary security types into table text without links, and dnspython dropped or never had modules for several of them.",
+   "answers": [
+    {
+     "name": "KEY",
+     "aliases": []
+    },
+    {
+     "name": "SIG",
+     "aliases": []
+    },
+    {
+     "name": "NXT",
+     "aliases": [
+      "next domain"
+     ]
+    },
+    {
+     "name": "DLV",
+     "aliases": [
+      "DNSSEC lookaside validation"
+     ]
+    },
+    {
+     "name": "TA",
+     "aliases": [
+      "trust authorities"
+     ]
+    },
+    {
+     "name": "RKEY",
+     "aliases": []
+    },
+    {
+     "name": "CERT",
+     "aliases": [
+      "certificate record"
+     ]
+    },
+    {
+     "name": "IPSECKEY",
+     "aliases": []
+    },
+    {
+     "name": "HIP",
+     "aliases": [
+      "host identity protocol"
+     ]
+    },
+    {
+     "name": "DHCID",
+     "aliases": []
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "rthalley/dnspython",
+     "path": "dns/rdatatype.py",
+     "why": "RdataType enum lists all known types"
+    },
+    {
+     "kind": "github",
+     "ref": "miekg/dns",
+     "path": "types.go",
+     "why": "Type constants"
+    }
+   ]
+  },
+  {
+   "kind": "DNSSEC automation and certificate-binding types",
+   "why": "These newer RFC types for parent-child sync and key publication have no dedicated Wikipedia articles to link, so the links-only extraction drops them.",
+   "answers": [
+    {
+     "name": "CDS",
+     "aliases": [
+      "child DS"
+     ]
+    },
+    {
+     "name": "CDNSKEY",
+     "aliases": [
+      "child DNSKEY"
+     ]
+    },
+    {
+     "name": "CSYNC",
+     "aliases": [
+      "child-to-parent synchronization"
+     ]
+    },
+    {
+     "name": "NSEC3PARAM",
+     "aliases": []
+    },
+    {
+     "name": "OPENPGPKEY",
+     "aliases": []
+    },
+    {
+     "name": "SMIMEA",
+     "aliases": []
+    },
+    {
+     "name": "ZONEMD",
+     "aliases": [
+      "zone message digest"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/iana-dns-parameters.csv",
+     "path": "",
+     "why": "registry rows"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/rfc-index.xml",
+     "path": "",
+     "why": "RFC titles naming the types"
+    }
+   ]
+  },
+  {
+   "kind": "RFC 1035-era mailbox and routing types",
+   "why": "Early experimental mailbox and routing types appear only as unlinked table rows on Wikipedia, so the links file skips them.",
+   "answers": [
+    {
+     "name": "MB",
+     "aliases": [
+      "mailbox"
+     ]
+    },
+    {
+     "name": "MG",
+     "aliases": [
+      "mail group"
+     ]
+    },
+    {
+     "name": "MINFO",
+     "aliases": [
+      "mailbox information"
+     ]
+    },
+    {
+     "name": "AFSDB",
+     "aliases": [
+      "AFS database"
+     ]
+    },
+    {
+     "name": "RP",
+     "aliases": [
+      "responsible person"
+     ]
+    },
+    {
+     "name": "RT",
+     "aliases": [
+      "route through"
+     ]
+    },
+    {
+     "name": "PX",
+     "aliases": []
+    },
+    {
+     "name": "KX",
+     "aliases": [
+      "key exchanger"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "rthalley/dnspython",
+     "path": "dns/rdatatype.py",
+     "why": "enum includes MB, MG, MINFO"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/iana-dns-parameters.csv",
+     "path": "",
+     "why": "registry rows"
+    }
+   ]
+  },
+  {
+   "kind": "ILNP and link-layer addressing types",
+   "why": "Niche identifier and locator address types have no Wikipedia articles, and the list's links point elsewhere.",
+   "answers": [
+    {
+     "name": "NID",
+     "aliases": [
+      "node identifier"
+     ]
+    },
+    {
+     "name": "L32",
+     "aliases": []
+    },
+    {
+     "name": "L64",
+     "aliases": []
+    },
+    {
+     "name": "LP",
+     "aliases": [
+      "locator pointer"
+     ]
+    },
+    {
+     "name": "EUI48",
+     "aliases": []
+    },
+    {
+     "name": "EUI64",
+     "aliases": []
+    },
+    {
+     "name": "APL",
+     "aliases": [
+      "address prefix list"
+     ]
+    },
+    {
+     "name": "NSAP-PTR",
+     "aliases": [
+      "NSAP_PTR"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "miekg/dns",
+     "path": "types.go",
+     "why": "Type constants"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/iana-dns-parameters.csv",
+     "path": "",
+     "why": "registry rows"
+    }
+   ]
+  }
+ ]
+}
