@@ -97,7 +97,9 @@ function buildForm(layer, k, o, THREE, band, alt = false) {
   const words = []; if (!M.post) G.traverse((q) => { if (q.isSprite) words.push(q); }); // a sprite is not in the scene's picture of who is where: a plane turned to the eye stands in for it
   for (const q of words) { const m = new THREE.Mesh(new THREE.PlaneGeometry(1, 1), new THREE.MeshBasicMaterial({ map: q.material.map, alphaTest: 0.5, side: THREE.DoubleSide })); m.userData.noShadow = true; m.material.userData.cut = true; m.rotation.y = yawOf(o); q.layers.disableAll(); q.add(m); q.userData.word = m; }
   const tone = toneOf(layer, k); claim(outer, band, tone);
-  const run = (u) => { tickAlone(M, u); for (const q of words) q.userData.word.material.color.copy(q.material.color); if (!plane) claim(G, band, tone); };
+  const walk = L.walk?.who[k] ?? null; live.walk = walk; // what it only had to walk on its card goes: here it walks on the scene's own floor
+  for (const hex of walk?.hide ?? []) { let n = 0; G.traverse((m) => { if (m.isMesh && m.material.color?.getHexString() === hex) { m.layers.disableAll(); m.visible = false; m.userData.noShadow = true; n++; } }); if (!n) throw new Error(`critters: ${k} has no ground of colour ${hex} to hide`); }
+  const run = (u) => { tickAlone(M, u); walk?.after?.(M, u); for (const q of words) q.userData.word.material.color.copy(q.material.color); if (!plane) claim(G, band, tone); };
   const snap = (u) => { if (!plane) return; M.G.updateMatrixWorld(true); const g = tex.image.getContext('2d'); g.clearRect(0, 0, 150, 120); g.drawImage(M.post(picture(THREE, G, o.half, o.cy), u), 0, 0); tex.needsUpdate = true; };
   live.pose = (e, t) => { // e: this critter's place in the state, or null (the inspector): it just plays
     const h = (box[3] - box[2]); inner.position.set(0, 0, 0); inner.scale.setScalar(1); bits.forEach((b) => { b.visible = false; });
@@ -105,7 +107,7 @@ function buildForm(layer, k, o, THREE, band, alt = false) {
     let awake = 1; if (pair) awake = e?.asleep ? 0 : e?.ev === 'wake' ? k1 : e?.ev === 'sleep' ? 1 - k1 : 1;
     // going back to being a prop: first its act winds down to where the prop begins, the shorter way round, so nothing jumps
     let down = null; if (pair && e?.ev === 'sleep') { const r = pair.rest ?? 0, u = (Math.max(0, e.ev0 - (e.at ?? e.ev0)) / o.secs) % 1, to = r - u > 0.5 ? r - 1 : u - r > 0.5 ? r + 1 : r; if (dt < WIND) { down = u + (to - u) * st(0, WIND, dt); awake = 1; } else awake = 1 - Math.min(1, (dt - WIND) / (d - WIND)); }
-    const now = down !== null ? ((down % 1) + 1) % 1 : pair && awake < 1 ? (pair.rest ?? 0) : L.loop?.[k] ? L.loop[k](T, o) : (T / o.secs) % 1; run(now);
+    const now = down !== null ? ((down % 1) + 1) % 1 : pair && awake < 1 ? (pair.rest ?? 0) : L.loop?.[k] ? L.loop[k](T, o) : (T * (walk?.pace ?? 1) / o.secs) % 1; run(now);
     const puff = (q, up, x = 0, y = 0) => bits.forEach((b, i) => { if (q <= 0 || q >= 1) return; const a = i / bits.length * 6.283 + 0.3, r = h * (0.18 + 0.45 * Math.sqrt(q)); b.visible = true; b.position.set(x + Math.cos(a) * r, y + h * (up ? 0.25 + 0.9 * q * (0.5 + (i % 3) * 0.3) : 0.05 + 0.16 * Math.sin(q * 3.14)), Math.sin(a) * r * 0.5); b.scale.setScalar(h * 0.075 * (1 - q)); b.rotation.set(q * 5 + i, q * 4, 0); });
     // a pair's creature that comes to its prop: it takes shape in a puff of cubes a little way off, and goes the same way (never just blinks out, wherever it stands)
     if (pair) pair.pose(M, awake, t, { ...live, puff: (o) => { const p = outer.worldToLocal(o.getWorldPosition(new THREE.Vector3())); puff(e?.ev === 'sleep' ? 1 - awake / 0.24 : awake / 0.24, e?.ev === 'sleep', p.x, p.y); } });
@@ -136,6 +138,26 @@ function stand(spot, floor, camera, THREE, live, size, step = 0, dx = 0, dy = 0)
   const inX = Math.max(0, 5 - e0) - Math.max(0, e1 - 295), inY = -Math.max(0, t1 - 167); if (spot.px && step < 4 && (Math.abs(inX) > 0.5 || inY < -0.5)) return stand(spot, floor, camera, THREE, live, size, step + 1, dx + inX, dy + inY); // near the picture's edge it stands further in
   return { at: [p.x, p.y, -p.z], yaw: yaw / (Math.PI / 180), u, px: { x: (x0 + x1) / 2, y: t1, w: x1 - x0, h: t1 - t0 } };
 }
+/** A critter that walks goes somewhere (owner, 2026-12-24: "why doesn't the possum walk though? it just stays in place. make animals that should move, do so across the screen").
+ * A layer's `walk`: { like: the place whose size they have, lanes: [{ id, z, x: [from, to] or none for the picture's edges, start, r, side, not }], who: { critter: { d(u), heading, pace, hide, after } } }.
+ *   d(u)     how far it has gone at moment u of its loop, in the drawing's units: as far as its feet push it, so they grip the floor
+ *   heading  which way it faces in its drawing (a turn about the upright, 0 = along x); pace: how much faster than its card; hide: colours of the card's own ground
+ *   r        the lane is a round: there along one row, a half turn of radius r, and back along the other, always in sight
+ *   side, not   the side of the places it belongs to (their first letter); the critter that has this floor to itself
+ * It starts at its place, goes along its lane, out of sight at the end (past the picture's edge, or behind something) and comes in again at the other end. Two on one day have a lane each. */
+function walkOn(e, L, S, live, camera, THREE, size, t) {
+  const W = L.walk, w = live.walk, c = (e.walk_ ??= (() => {
+    const free = W.lanes.filter((l) => !S.out.some((q) => q !== e && !q.gone && q.ev !== 'leave' && (q.lane === l.id || q.k === l.not))), lane = (!S.solo && free.find((l) => l.side && l.side === e.spot?.[0])) || free[0]; if (!lane) throw new Error(`critters: no lane left for ${e.k}`); e.lane = lane.id;
+    const y = L.floor, at = (x) => new THREE.Vector3(x, y, -lane.z), ndc = (x) => at(x).project(camera).x, u = stand(W.like, y, camera, THREE, live, size).u, reach = Math.max(-live.box[0], live.box[1], -live.box.full[0], live.box.full[1]) * u, xOf = (q) => (q - ndc(0)) / (ndc(1) - ndc(0));
+    const [a, b] = lane.x ?? [xOf(-1) - reach * 1.1, xOf(1) + reach * 1.1], spot = S.solo || !e.spot ? null : L.spots.find((s) => s.id === e.spot), x0 = spot?.px && !lane.x ? xOf(spot.px[0] / 150 - 1) : a + (b - a) * (lane.start ?? 0.3);
+    return { lane, u, a, b, x0, step: w.d(1) - w.d(0) }; })());
+  const T = Math.max(0, t - (e.at ?? 0)) * (w.pace ?? 1) / live.o.secs, gone = (Math.floor(T) * c.step + w.d(T % 1) - w.d(0)) * c.u, r = c.lane.r ?? 0, len = c.b - c.a, span = r ? 2 * (len + Math.PI * r) : len, s = (((c.x0 - c.a + gone) % span) + span) % span;
+  let x = c.a + s, z = c.lane.z - r, a = 0; // a: which way it goes, 0 = to the right, turning away from the eye
+  if (r && s > len) { const h = Math.PI * r, q = s - len; if (q < h) { a = q / r; x = c.b + r * Math.sin(a); z = c.lane.z - r * Math.cos(a); } else if (q < h + len) { a = Math.PI; x = c.b - (q - h); z = c.lane.z + r; } else { a = (q - len) / r; x = c.a + r * Math.sin(a); z = c.lane.z - r * Math.cos(a); } }
+  const p = new THREE.Vector3(x, L.floor, -z), q = p.clone().project(camera), m = (camera.projectionMatrix.elements[5] * 85) / -p.clone().applyMatrix4(camera.matrixWorldInverse).z * c.u, B = live.box;
+  e.px = { x: (q.x + 1) * 150 + m * (B[0] + B[1]) / 2, y: (1 - q.y) * 85 - m * Math.min(0, B[2]) * 0.5, w: m * (B[1] - B[0]), h: m * (B[3] - B[2]) };
+  return { u: c.u, path: () => ({ at: [x, L.floor + 0.002, z], yaw: live.flat ? 0 : (a - (w.heading ?? 0)) * 180 / Math.PI }) };
+}
 P3.choose = ({ vid, layer, items, seats, camera, t, THREE, scene, kit }) => {
   const L = P3C.L[layer], S = P3C.state[layer]; if (!L || L.vid !== vid) return null;
   const show = {}; L.cur = {};
@@ -145,6 +167,7 @@ P3.choose = ({ vid, layer, items, seats, camera, t, THREE, scene, kit }) => {
     if (e.gone || (e.ev === 'arrive' && t < e.ev0)) continue;
     if (L.mine?.[e.k]) { const n = S.solo ? 9 : L.mine[e.k].day ?? 1, a = seats.filter((s) => s.mount === 'roam' && s.only?.includes(e.k)); show[e.k] = Array.isArray(n) ? a.filter((s) => n.includes(s.id)) : a.slice(0, Math.min(n, items[e.k].inst.length)); continue; } // the game's own keep their routes
     const live0 = L.live[e.k]?.[0], live = (P3C.model && live0?.alt) || live0; if (!live) throw new Error(`critters: ${e.k} is not built`);
+    if (live.walk) { if (e.form !== live) { e.form = live; e.walk_ = null; } const p = walkOn(e, L, S, live, camera, THREE, (e.big ?? 1) * (L.size?.[e.k] ?? 1), t); live.outer.scale.setScalar(p.u); L.cur[e.k] = e; show[e.k] = [{ id: e.lane, mount: 'roam', path: p.path }]; continue; }
     const spot = L.own?.[e.k] ?? L.spots.find((s) => s.id === e.spot); if (!spot) throw new Error(`critters: no spot ${e.spot}`);
     if (e.form !== live) { e.form = live; e.at_ = null; }
     const p = (e.at_ ??= stand(spot, L.floor, camera, THREE, live, (e.big ?? 1) * (L.size?.[e.k] ?? 1)));

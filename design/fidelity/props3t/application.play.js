@@ -41,10 +41,21 @@ const PAIRS = {
 const hash = (n) => { const v = Math.sin(n * 127.1 + 11.7) * 43758.5453; return v - Math.floor(v); };
 P3C.layer('application', { vid: VID, own: { 'billboard-internet': { id: 'big', px: [234, 114], w: 96, h: 76, clears: ['dock', 'edge', 'ridge'] } },
   loop: { 'billboard-internet': (T, o) => { const c = o.secs / 3, i = Math.floor(T / c); return (Math.floor(hash(i + (window.SP_PLAYER?.cur().day ?? 0) * 31) * 3) + (T / c - i)) / 3; } },
-  mine: { 'crit-songbird': {}, 'crit-butterfly': {} }, title: 'Application', still: { 'hermit-window': 0.1, 'marmot-internet': 0.1, 'kitsune-browser': 0.1, 'mojibake-fish-libraries': 0.1, 'billboard-internet': 0.3 }, floor: 0.04, critters: window.SP_ROSTER.application, pairs: PAIRS, spots: [
+  mine: { 'crit-songbird': {}, 'crit-butterfly': {} }, title: 'Application', still: { 'hermit-window': 0.1, 'marmot-internet': 0.1, 'kitsune-browser': 0.1, 'mojibake-fish-libraries': 0.1, 'billboard-internet': 0.3 }, floor: 0.04, critters: window.SP_ROSTER.application, pairs: PAIRS, 
+  // who walks across the square, and the rows they walk on: between the near and the far places, then behind the far ones
+  walk: { like: { id: 'l1', px: [60, 140], w: 50, h: 38 }, lanes: [4.1, 7.2, 8.0, 8.8, 9.6].map((z, i) => ({ id: 'row' + (i + 1), z, start: 0.3 })), who: {
+    'possum-internet': { heading: 0.15, pace: 1.3, hide: ['dcefff'], d: (u) => 4.08 * u }, // six strides of 0.34 a side
+    'private-fox-browser': { heading: -0.05, hide: ['c4cde0'], d: (u) => 1.26 * u }, // its prints stay behind it on the ground
+    'squeezebox-internet': { heading: 0.12, pace: 1.5, d: (u) => 1.36 * u },
+    'full-windsock-internet': { heading: 0.2, hide: ['dcefff'], d: (u) => 3.2 * u },
+    'frozen-snail-application': { heading: -0.25, pace: 1.2, d: (u) => 0.62 * Math.min(1, u / 0.2) + [0.68, 0.76, 0.84].reduce((v, a) => v + 0.41333 * st(a - 0.036, a + 0.036, u), 0) + 0.62 * Math.max(0, (u - 0.88) / 0.12) }, // stops when it freezes
+    'ant-libraries': { heading: 0, pace: 1.4, hide: ['3a2630'], d: (u) => 0.76 * st(0.6, 0.72, u) }, // its second walk went back on the card; now it goes on
+    'hoop-snake-browser': { heading: 0, d: (u) => 6.28318 * 0.7 * st(0.02, 0.46, u), after: (M, u) => { const a = -6.28318 * st(0.02, 0.46, u), x = 0.5 * Math.sin(st(0.02, 0.52, u) * 6.28318), y = 0.9; M.G.rotation.z = a; M.G.position.set(x - x * Math.cos(a) + y * Math.sin(a), y - x * Math.sin(a) - y * Math.cos(a), 0); } }, // one whole turn of its hoop, before it lets go
+  } },
+  spots: [
   // three on each side of the cursor's lane (x 128 to 172): two further back, one nearer between them
-  { id: 'l1', px: [27, 140], w: 50, h: 38 }, { id: 'l2', px: [99, 140], w: 50, h: 38 }, { id: 'l3', px: [62, 168], w: 58, h: 41 },
-  { id: 'r1', px: [201, 140], w: 50, h: 38 }, { id: 'r2', px: [273, 140], w: 50, h: 38 }, { id: 'r3', px: [238, 168], w: 58, h: 41 } ] });
+  { id: 'l1', px: [27, 133], w: 47, h: 36 }, { id: 'l2', px: [99, 133], w: 47, h: 36 }, { id: 'l3', px: [62, 168], w: 58, h: 41 },
+  { id: 'r1', px: [201, 133], w: 47, h: 36 }, { id: 'r2', px: [273, 133], w: 47, h: 36 }, { id: 'r3', px: [238, 168], w: 58, h: 41 } ] });
 const D = (id, name, how, k, o) => P3.def(id, { layer: 'application', name, game: name, how, mount: 'floor', build: P3C.asProp(k, o) });
 D('app-trash', 'Trash bin', 'A teal bin with its lid on. It can wake up: then it is Bin bot.', 'bin-bot-application', { size: 1.95, rest: 0.97, pair: PAIRS['bin-bot-application'], turn: -0.4 });
 D('app-bell', 'Push Chime', 'A golden bell on a small wooden stand. The bell bird comes and wears it.', 'bell-bird-application', { size: 2.7, pair: PAIRS['bell-bird-application'], turn: -0.2 });
