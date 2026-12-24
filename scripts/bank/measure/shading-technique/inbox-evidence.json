@@ -135,9 +135,7 @@
    "under": "named by claude-opus-5-5-r1; also called BSSRDF dipole, Jensen dipole",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
-  }
- ],
- "Dipole diffusion": [
+  },
   {
    "source": "model memory",
    "under": "named by claude-opus-5-6-r1; also called Jensen dipole, dipole approximation",
@@ -225,14 +223,6 @@
   {
    "source": "https://en.wikipedia.org/wiki/Shadow_mapping",
    "text": "Forward shadow mapping",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "Global Illumination Based on Surfels": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Global_illumination",
-   "text": "Global Illumination Based on Surfels",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
@@ -836,6 +826,12 @@
   {
    "source": "https://en.wikipedia.org/wiki/Global_illumination",
    "text": "surfels",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Global_illumination",
+   "text": "Global Illumination Based on Surfels",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }

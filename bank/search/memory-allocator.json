@@ -60,8 +60,6 @@
  "Sequential fit": "sequential fit memory allocation algorithm",
  "wee_alloc": "wee_alloc Rust WebAssembly allocator",
  "bsdmalloc": "bsdmalloc memory allocator",
- "heap_5": "FreeRTOS heap_5 memory allocator",
- "newlib nano-malloc": "newlib nano-malloc memory allocator",
  "Cling": "Cling memory allocator C heap",
  "FreeRTOS heap_3": "FreeRTOS heap_3 memory allocator",
  "GSlice": "GLib GSlice memory allocator",
@@ -140,7 +138,6 @@
  "PostgreSQL generation context": "PostgreSQL GenerationContext memory allocator",
  "lol_alloc": "lol_alloc WebAssembly allocator",
  "lwIP mem pools": "lwIP memory pools allocator",
- "ptmalloc3": "ptmalloc3 memory allocator glibc",
  "rlsf": "rlsf real-time TLSF Rust allocator",
  "Mesh": "Mesh memory allocator compaction"
 }

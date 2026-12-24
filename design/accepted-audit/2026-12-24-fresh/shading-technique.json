@@ -1,0 +1,19 @@
+{
+ "since": "e4d86daa402eb551b51c156c3549f92fb2de24f1",
+ "new": 11,
+ "flags": [
+  {
+   "name": "Dipole diffusion",
+   "v": "same",
+   "why": "Jensen's dipole diffusion model is the dipole approximation for subsurface scattering",
+   "of": "Dipole approximation"
+  },
+  {
+   "name": "Global Illumination Based on Surfels",
+   "v": "same",
+   "why": "GIBS is the surfel-based global illumination technique",
+   "of": "Surfel global illumination"
+  }
+ ],
+ "applied": true
+}

@@ -39,7 +39,6 @@ id: conflict-free-replicated-data-type · domain: data-graphics-algorithms · st
 - Recursive resets map (auto)
 - Remove-wins map (auto)
 - Flag (auto)
-- Pure operation-based CRDT (auto)
 
 ## Heisenbug
 - Riak DT map | Riak data type map (auto)
@@ -80,11 +79,10 @@ id: conflict-free-replicated-data-type · domain: data-graphics-algorithms · st
 - Lexicographic counter (auto)
 - OD-Flag (auto)
 - OE-Flag (auto)
-- Pure op-based CRDT (auto)
-- Riak EMCNTR (auto)
+- Pure op-based CRDT | Pure operation-based CRDT (auto)
+- Riak EMCNTR | EMCounter (auto)
 - Sync9 (auto)
 - AWLWWMap (auto)
-- EMCounter (auto)
 - IVar (auto)
 - RGATreeSplit (auto)
 

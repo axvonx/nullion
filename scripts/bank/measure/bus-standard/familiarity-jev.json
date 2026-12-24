@@ -330,5 +330,1133 @@
  "IPMB": {
   "score": 0.44,
   "confidence": 0.78
+ },
+ "EtherCAT": {
+  "score": 0.78,
+  "confidence": 0.73
+ },
+ "FlexRay": {
+  "score": 0.69,
+  "confidence": 0.72
+ },
+ "JTAG": {
+  "score": 1.45,
+  "confidence": 0.66
+ },
+ "MicroTCA": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ "PictBridge": {
+  "score": 0.81,
+  "confidence": 0.78
+ },
+ "PoweredUSB": {
+  "score": 0.56,
+  "confidence": 0.74
+ },
+ "RS-449": {
+  "score": 0.61,
+  "confidence": 0.68
+ },
+ "S/PDIF": {
+  "score": 1.51,
+  "confidence": 0.67
+ },
+ "SPI-3": {
+  "score": 0.88,
+  "confidence": 0.58
+ },
+ "Springboard expansion slot": {
+  "score": 0.66,
+  "confidence": 0.68
+ },
+ "UCIe": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ "USB On-The-Go": {
+  "score": 2.09,
+  "confidence": 0.4
+ },
+ "AC'97": {
+  "score": 1.45,
+  "confidence": 0.63
+ },
+ "Fibre Channel over Ethernet": {
+  "score": 0.95,
+  "confidence": 0.69
+ },
+ "xHCI": {
+  "score": 1.04,
+  "confidence": 0.69
+ },
+ "ACSI": {
+  "score": 0.31,
+  "confidence": 0.86
+ },
+ "Commodore user port": {
+  "score": 0.27,
+  "confidence": 0.88
+ },
+ "Parallel Bus Interface": {
+  "score": 0.63,
+  "confidence": 0.7
+ },
+ "SASI": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "mSATA": {
+  "score": 1.72,
+  "confidence": 0.57
+ },
+ "ADAT Lightpipe": {
+  "score": 0.45,
+  "confidence": 0.78
+ },
+ "APbus": {
+  "score": 0.34,
+  "confidence": 0.83
+ },
+ "Zorro III": {
+  "score": 0.27,
+  "confidence": 0.87
+ },
+ "Bus and Tag": {
+  "score": 0.82,
+  "confidence": 0.57
+ },
+ "CEBus": {
+  "score": 0.5,
+  "confidence": 0.76
+ },
+ "JEIDA memory card": {
+  "score": 0.52,
+  "confidence": 0.75
+ },
+ "Low Pin Count (LPC)": {
+  "score": 1.02,
+  "confidence": 0.72
+ },
+ "Modbus": {
+  "score": 1.44,
+  "confidence": 0.68
+ },
+ "NVLink": {
+  "score": 1.53,
+  "confidence": 0.64
+ },
+ "PC/104": {
+  "score": 0.89,
+  "confidence": 0.76
+ },
+ "PCI-X": {
+  "score": 1.56,
+  "confidence": 0.64
+ },
+ "RDRAM": {
+  "score": 1.56,
+  "confidence": 0.6
+ },
+ "RS-422": {
+  "score": 1.16,
+  "confidence": 0.74
+ },
+ "SATA Express": {
+  "score": 1.05,
+  "confidence": 0.74
+ },
+ "ST-506": {
+  "score": 0.64,
+  "confidence": 0.68
+ },
+ "STD Bus": {
+  "score": 0.42,
+  "confidence": 0.8
+ },
+ "Scalable Coherent Interface (SCI)": {
+  "score": 0.35,
+  "confidence": 0.84
+ },
+ "U.2": {
+  "score": 0.97,
+  "confidence": 0.71
+ },
+ "USB Attached SCSI": {
+  "score": 0.94,
+  "confidence": 0.72
+ },
+ "Wireless USB": {
+  "score": 1.26,
+  "confidence": 0.72
+ },
+ "PCI-104": {
+  "score": 0.58,
+  "confidence": 0.72
+ },
+ "Parallel SCSI": {
+  "score": 1.73,
+  "confidence": 0.56
+ },
+ "ST-506/ST-412": {
+  "score": 0.46,
+  "confidence": 0.78
+ },
+ "DVI": {
+  "score": 3.4,
+  "confidence": 0.23
+ },
+ "USB Mass Storage Class": {
+  "score": 1.95,
+  "confidence": 0.4
+ },
+ "ATAPI": {
+  "score": 1.9,
+  "confidence": 0.52
+ },
+ "Attachment Unit Interface (AUI)": {
+  "score": 0.71,
+  "confidence": 0.65
+ },
+ "Camera Serial Interface (CSI)": {
+  "score": 1.01,
+  "confidence": 0.74
+ },
+ "DeviceNet": {
+  "score": 0.82,
+  "confidence": 0.76
+ },
+ "Display Serial Interface": {
+  "score": 1.58,
+  "confidence": 0.62
+ },
+ "CoaXPress": {
+  "score": 0.38,
+  "confidence": 0.81
+ },
+ "Coherent Accelerator Processor Interface": {
+  "score": 0.23,
+  "confidence": 0.9
+ },
+ "Commodore Serial Bus": {
+  "score": 0.67,
+  "confidence": 0.75
+ },
+ "ESCON": {
+  "score": 0.38,
+  "confidence": 0.82
+ },
+ "ESDI": {
+  "score": 0.72,
+  "confidence": 0.71
+ },
+ "Fireplane": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "Front Panel Data Port": {
+  "score": 0.53,
+  "confidence": 0.72
+ },
+ "HP-HIL": {
+  "score": 0.39,
+  "confidence": 0.81
+ },
+ "HP-HIO bus": {
+  "score": 0.29,
+  "confidence": 0.87
+ },
+ "HP Precision Bus": {
+  "score": 0.24,
+  "confidence": 0.9
+ },
+ "HP-IL": {
+  "score": 0.26,
+  "confidence": 0.88
+ },
+ "HiSLIP": {
+  "score": 0.26,
+  "confidence": 0.88
+ },
+ "IPI": {
+  "score": 0.74,
+  "confidence": 0.64
+ },
+ "Infinity Fabric": {
+  "score": 1.04,
+  "confidence": 0.74
+ },
+ "Intel High Definition Audio": {
+  "score": 1.54,
+  "confidence": 0.58
+ },
+ "Intel Ultra Path Interconnect": {
+  "score": 0.88,
+  "confidence": 0.68
+ },
+ "Micro Channel Architecture (MCA)": {
+  "score": 0.94,
+  "confidence": 0.72
+ },
+ "MIL-STD-1553": {
+  "score": 0.6,
+  "confidence": 0.72
+ },
+ "MASSBUS": {
+  "score": 0.33,
+  "confidence": 0.84
+ },
+ "MVIP": {
+  "score": 0.28,
+  "confidence": 0.86
+ },
+ "NUMAlink": {
+  "score": 0.37,
+  "confidence": 0.83
+ },
+ "Processor Direct Slot": {
+  "score": 0.5,
+  "confidence": 0.75
+ },
+ "PXI": {
+  "score": 0.56,
+  "confidence": 0.72
+ },
+ "Palm Multi-Connector": {
+  "score": 0.47,
+  "confidence": 0.78
+ },
+ "Palm Universal Connector": {
+  "score": 0.58,
+  "confidence": 0.72
+ },
+ "External PCI Express": {
+  "score": 1.0,
+  "confidence": 0.65
+ },
+ "Front-side bus": {
+  "score": 2.77,
+  "confidence": 0.48
+ },
+ "IrDA": {
+  "score": 1.57,
+  "confidence": 0.64
+ },
+ "M.2": {
+  "score": 2.54,
+  "confidence": 0.57
+ },
+ "MIDI": {
+  "score": 2.11,
+  "confidence": 0.59
+ },
+ "NVM Express": {
+  "score": 2.93,
+  "confidence": 0.64
+ },
+ "Parallel port": {
+  "score": 3.7,
+  "confidence": 0.24
+ },
+ "SCSI Parallel Interface": {
+  "score": 2.21,
+  "confidence": 0.38
+ },
+ "TOSLINK": {
+  "score": 1.42,
+  "confidence": 0.72
+ },
+ "USB4": {
+  "score": 2.94,
+  "confidence": 0.4
+ },
+ "eSATA": {
+  "score": 2.66,
+  "confidence": 0.54
+ },
+ "iSCSI": {
+  "score": 1.96,
+  "confidence": 0.48
+ },
+ "Game port": {
+  "score": 1.65,
+  "confidence": 0.56
+ },
+ "Zorro II": {
+  "score": 0.33,
+  "confidence": 0.84
+ },
+ "Atari SIO": {
+  "score": 0.47,
+  "confidence": 0.78
+ },
+ "CAMAC": {
+  "score": 0.4,
+  "confidence": 0.81
+ },
+ "Camera Link": {
+  "score": 0.69,
+  "confidence": 0.74
+ },
+ "Direct Media Interface": {
+  "score": 0.7,
+  "confidence": 0.66
+ },
+ "ExpressCard": {
+  "score": 1.39,
+  "confidence": 0.72
+ },
+ "FASTBUS": {
+  "score": 0.35,
+  "confidence": 0.84
+ },
+ "Fibre Channel": {
+  "score": 1.9,
+  "confidence": 0.5
+ },
+ "Futurebus": {
+  "score": 0.38,
+  "confidence": 0.82
+ },
+ "GIO": {
+  "score": 0.57,
+  "confidence": 0.72
+ },
+ "HIPPI": {
+  "score": 0.49,
+  "confidence": 0.76
+ },
+ "Intel QuickPath Interconnect": {
+  "score": 1.2,
+  "confidence": 0.7
+ },
+ "PROFIBUS": {
+  "score": 0.78,
+  "confidence": 0.74
+ },
+ "RMII": {
+  "score": 0.55,
+  "confidence": 0.72
+ },
+ "RS-423": {
+  "score": 0.7,
+  "confidence": 0.66
+ },
+ "RGMII": {
+  "score": 0.5,
+  "confidence": 0.76
+ },
+ "S-100 bus": {
+  "score": 1.01,
+  "confidence": 0.76
+ },
+ "SAE J1939": {
+  "score": 0.72,
+  "confidence": 0.72
+ },
+ "SMD": {
+  "score": 0.43,
+  "confidence": 0.81
+ },
+ "SS-50 Bus": {
+  "score": 0.3,
+  "confidence": 0.87
+ },
+ "SSA": {
+  "score": 0.68,
+  "confidence": 0.64
+ },
+ "STD-32": {
+  "score": 0.56,
+  "confidence": 0.72
+ },
+ "STEbus": {
+  "score": 0.35,
+  "confidence": 0.84
+ },
+ "SpaceWire": {
+  "score": 0.28,
+  "confidence": 0.87
+ },
+ "Synchronous Backplane Interconnect": {
+  "score": 0.26,
+  "confidence": 0.88
+ },
+ "U.3": {
+  "score": 0.37,
+  "confidence": 0.82
+ },
+ "UltraSPARC Port Architecture": {
+  "score": 0.36,
+  "confidence": 0.84
+ },
+ "Unified Media Interface": {
+  "score": 0.3,
+  "confidence": 0.85
+ },
+ "VAXBI": {
+  "score": 0.27,
+  "confidence": 0.88
+ },
+ "VXIbus": {
+  "score": 0.45,
+  "confidence": 0.78
+ },
+ "VPX": {
+  "score": 0.54,
+  "confidence": 0.75
+ },
+ "VXS": {
+  "score": 0.24,
+  "confidence": 0.88
+ },
+ "Wishbone": {
+  "score": 0.67,
+  "confidence": 0.68
+ },
+ "CBM Bus": {
+  "score": 0.44,
+  "confidence": 0.78
+ },
+ "FBUS": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "GIO64": {
+  "score": 0.29,
+  "confidence": 0.86
+ },
+ "HP GSC bus": {
+  "score": 0.21,
+  "confidence": 0.9
+ },
+ "PC/104-Plus": {
+  "score": 0.52,
+  "confidence": 0.75
+ },
+ "PCI/104-Express": {
+  "score": 0.61,
+  "confidence": 0.7
+ },
+ "VXI": {
+  "score": 0.41,
+  "confidence": 0.8
+ },
+ "Intelligent Peripheral Interface": {
+  "score": 0.94,
+  "confidence": 0.52
+ },
+ "Serial Storage Architecture": {
+  "score": 0.8,
+  "confidence": 0.68
+ },
+ "AS-Interface": {
+  "score": 0.49,
+  "confidence": 0.77
+ },
+ "Advanced Communications Riser (ACR)": {
+  "score": 0.46,
+  "confidence": 0.78
+ },
+ "Advanced Mezzanine Card (AMC)": {
+  "score": 0.63,
+  "confidence": 0.69
+ },
+ "Advanced Telecommunications Computing Architecture (ATCA)": {
+  "score": 0.52,
+  "confidence": 0.75
+ },
+ "Audio/Modem Riser (AMR)": {
+  "score": 0.59,
+  "confidence": 0.7
+ },
+ "CC-Link": {
+  "score": 0.62,
+  "confidence": 0.7
+ },
+ "CE-ATA": {
+  "score": 0.51,
+  "confidence": 0.76
+ },
+ "Communications and Networking Riser (CNR)": {
+  "score": 0.49,
+  "confidence": 0.76
+ },
+ "CompactPCI Serial": {
+  "score": 0.47,
+  "confidence": 0.78
+ },
+ "Compact Camera Port 2": {
+  "score": 0.23,
+  "confidence": 0.9
+ },
+ "Digital Current Loop Interface": {
+  "score": 0.44,
+  "confidence": 0.8
+ },
+ "Display Data Channel": {
+  "score": 0.92,
+  "confidence": 0.76
+ },
+ "EBus": {
+  "score": 1.08,
+  "confidence": 0.48
+ },
+ "EIA-530": {
+  "score": 0.56,
+  "confidence": 0.73
+ },
+ "Enclosure Services Interface": {
+  "score": 0.54,
+  "confidence": 0.76
+ },
+ "Foundation Fieldbus": {
+  "score": 0.25,
+  "confidence": 0.88
+ },
+ "IEC 61883": {
+  "score": 0.6,
+  "confidence": 0.71
+ },
+ "INTERBUS": {
+  "score": 0.56,
+  "confidence": 0.74
+ },
+ "IO-Link": {
+  "score": 0.44,
+  "confidence": 0.8
+ },
+ "LAN eXtensions for Instrumentation": {
+  "score": 0.38,
+  "confidence": 0.82
+ },
+ "Avalon": {
+  "score": 0.92,
+  "confidence": 0.53
+ },
+ "C-bus": {
+  "score": 1.11,
+  "confidence": 0.48
+ },
+ "CCIX": {
+  "score": 0.29,
+  "confidence": 0.86
+ },
+ "ECB bus": {
+  "score": 0.55,
+  "confidence": 0.74
+ },
+ "FICON": {
+  "score": 0.63,
+  "confidence": 0.7
+ },
+ "Gen-Z": {
+  "score": 0.7,
+  "confidence": 0.66
+ },
+ "Omnibus": {
+  "score": 1.0,
+  "confidence": 0.51
+ },
+ "Open Core Protocol": {
+  "score": 0.44,
+  "confidence": 0.8
+ },
+ "Processor Local Bus": {
+  "score": 0.56,
+  "confidence": 0.72
+ },
+ "Shugart bus": {
+  "score": 0.55,
+  "confidence": 0.72
+ },
+ "TileLink": {
+  "score": 0.58,
+  "confidence": 0.73
+ },
+ "Advanced System Bus (ASB)": {
+  "score": 0.54,
+  "confidence": 0.75
+ },
+ "Coherent Hub Interface": {
+  "score": 0.38,
+  "confidence": 0.81
+ },
+ "ACCESS.bus": {
+  "score": 0.53,
+  "confidence": 0.74
+ },
+ "ARINC 429": {
+  "score": 0.5,
+  "confidence": 0.76
+ },
+ "ARINC 629": {
+  "score": 0.28,
+  "confidence": 0.86
+ },
+ "CoreConnect": {
+  "score": 0.47,
+  "confidence": 0.78
+ },
+ "Cyphal": {
+  "score": 0.38,
+  "confidence": 0.82
+ },
+ "TURBOchannel": {
+  "score": 0.28,
+  "confidence": 0.87
+ },
+ "DSSI": {
+  "score": 0.58,
+  "confidence": 0.72
+ },
+ "DockPort": {
+  "score": 1.16,
+  "confidence": 0.44
+ },
+ "D2B": {
+  "score": 0.26,
+  "confidence": 0.88
+ },
+ "GSC": {
+  "score": 0.25,
+  "confidence": 0.88
+ },
+ "Gunning Transceiver Logic": {
+  "score": 0.41,
+  "confidence": 0.8
+ },
+ "IEEE 1355": {
+  "score": 0.65,
+  "confidence": 0.66
+ },
+ "Local Interconnect Network": {
+  "score": 0.95,
+  "confidence": 0.73
+ },
+ "MBus": {
+  "score": 0.87,
+  "confidence": 0.58
+ },
+ "NMEA 2000": {
+  "score": 0.4,
+  "confidence": 0.8
+ },
+ "PICMG 1.0": {
+  "score": 0.43,
+  "confidence": 0.8
+ },
+ "PICMG 1.3": {
+  "score": 0.26,
+  "confidence": 0.88
+ },
+ "Pmod interface": {
+  "score": 0.65,
+  "confidence": 0.74
+ },
+ "SDI-12": {
+  "score": 0.34,
+  "confidence": 0.85
+ },
+ "SENT": {
+  "score": 0.51,
+  "confidence": 0.76
+ },
+ "SGPIO": {
+  "score": 0.95,
+  "confidence": 0.55
+ },
+ "SBP-2": {
+  "score": 0.58,
+  "confidence": 0.72
+ },
+ "SDVO": {
+  "score": 0.29,
+  "confidence": 0.88
+ },
+ "TDM bus": {
+  "score": 0.98,
+  "confidence": 0.64
+ },
+ "Train Communication Network": {
+  "score": 0.3,
+  "confidence": 0.85
+ },
+ "UALink": {
+  "score": 0.3,
+  "confidence": 0.86
+ },
+ "VESA Digital Flat Panel": {
+  "score": 0.75,
+  "confidence": 0.7
+ },
+ "Wiegand": {
+  "score": 1.05,
+  "confidence": 0.7
+ },
+ "ATA over Ethernet": {
+  "score": 0.64,
+  "confidence": 0.68
+ },
+ "Channel I/O": {
+  "score": 0.91,
+  "confidence": 0.65
+ },
+ "Foundation Fieldbus H1": {
+  "score": 0.18,
+  "confidence": 0.92
+ },
+ "General-Purpose Serial Interface": {
+  "score": 0.48,
+  "confidence": 0.76
+ },
+ "PICMG 1.1": {
+  "score": 0.44,
+  "confidence": 0.78
+ },
+ "PICMG 1.2": {
+  "score": 0.33,
+  "confidence": 0.85
+ },
+ "Synchronous Serial Interface": {
+  "score": 0.71,
+  "confidence": 0.66
+ },
+ "1 MHz bus": {
+  "score": 0.84,
+  "confidence": 0.61
+ },
+ "Acorn Tube": {
+  "score": 0.15,
+  "confidence": 0.94
+ },
+ "Intel Hub Architecture": {
+  "score": 0.79,
+  "confidence": 0.61
+ },
+ "Inter-Chip USB": {
+  "score": 1.04,
+  "confidence": 0.46
+ },
+ "Local Bus 98": {
+  "score": 0.75,
+  "confidence": 0.64
+ },
+ "MOST Bus": {
+  "score": 0.59,
+  "confidence": 0.72
+ },
+ "RXAUI": {
+  "score": 0.19,
+  "confidence": 0.92
+ },
+ "Reflective Memory (RFM2)": {
+  "score": 0.26,
+  "confidence": 0.88
+ },
+ "Runway bus": {
+  "score": 0.44,
+  "confidence": 0.8
+ },
+ "STANAG 3910": {
+  "score": 0.12,
+  "confidence": 0.96
+ },
+ "Serial FPDP": {
+  "score": 0.15,
+  "confidence": 0.94
+ },
+ "JBus": {
+  "score": 0.22,
+  "confidence": 0.9
+ },
+ "UNI/O": {
+  "score": 0.23,
+  "confidence": 0.88
+ },
+ "UPA": {
+  "score": 0.53,
+  "confidence": 0.76
+ },
+ "XIO": {
+  "score": 0.7,
+  "confidence": 0.68
+ },
+ "Zoomed Video port": {
+  "score": 0.27,
+  "confidence": 0.87
+ },
+ "AMD Horus": {
+  "score": 0.34,
+  "confidence": 0.82
+ },
+ "Analog Expansion Bus": {
+  "score": 0.63,
+  "confidence": 0.7
+ },
+ "AppleBus": {
+  "score": 0.52,
+  "confidence": 0.76
+ },
+ "Asus Media Bus": {
+  "score": 0.39,
+  "confidence": 0.78
+ },
+ "Europe Card Bus": {
+  "score": 0.45,
+  "confidence": 0.78
+ },
+ "NESA": {
+  "score": 0.36,
+  "confidence": 0.82
+ },
+ "Simple Bus Architecture": {
+  "score": 0.76,
+  "confidence": 0.62
+ },
+ "Dual Independent Bus": {
+  "score": 0.61,
+  "confidence": 0.71
+ },
+ "Serial Storage Architecture (SSA)": {
+  "score": 0.46,
+  "confidence": 0.78
+ },
+ "Acorn System Bus": {
+  "score": 0.31,
+  "confidence": 0.84
+ },
+ "FPGA Mezzanine Card Plus": {
+  "score": 0.4,
+  "confidence": 0.81
+ },
+ "ISO 11783": {
+  "score": 0.16,
+  "confidence": 0.92
+ },
+ "ISO 11992": {
+  "score": 0.12,
+  "confidence": 0.95
+ },
+ "Intel Communications Streaming Architecture": {
+  "score": 0.3,
+  "confidence": 0.86
+ },
+ "LANC": {
+  "score": 1.07,
+  "confidence": 0.47
+ },
+ "Look-Aside Interface": {
+  "score": 0.19,
+  "confidence": 0.9
+ },
+ "M-Module": {
+  "score": 0.7,
+  "confidence": 0.66
+ },
+ "M-PHY": {
+  "score": 0.87,
+  "confidence": 0.72
+ },
+ "NFC-WI": {
+  "score": 0.18,
+  "confidence": 0.94
+ },
+ "PSI5": {
+  "score": 0.21,
+  "confidence": 0.9
+ },
+ "SERCOS interface": {
+  "score": 0.52,
+  "confidence": 0.74
+ },
+ "ServerNet": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "UEXT": {
+  "score": 0.67,
+  "confidence": 0.66
+ },
+ "UniPro": {
+  "score": 0.46,
+  "confidence": 0.78
+ },
+ "V-by-One US": {
+  "score": 0.27,
+  "confidence": 0.88
+ },
+ "VLYNQ": {
+  "score": 0.22,
+  "confidence": 0.9
+ },
+ "VirtualLink": {
+  "score": 0.72,
+  "confidence": 0.75
+ },
+ "RSGMII": {
+  "score": 0.35,
+  "confidence": 0.83
+ },
+ "IFSP": {
+  "score": 0.53,
+  "confidence": 0.76
+ },
+ "JESD204B": {
+  "score": 0.41,
+  "confidence": 0.8
+ },
+ "PICMG 2.11": {
+  "score": 0.24,
+  "confidence": 0.89
+ },
+ "PICMG 2.12": {
+  "score": 0.23,
+  "confidence": 0.9
+ },
+ "PICMG 2.14": {
+  "score": 0.19,
+  "confidence": 0.91
+ },
+ "PICMG 2.15": {
+  "score": 0.21,
+  "confidence": 0.9
+ },
+ "PICMG 2.2": {
+  "score": 0.31,
+  "confidence": 0.86
+ },
+ "PICMG 2.3": {
+  "score": 0.31,
+  "confidence": 0.86
+ },
+ "GSC/HSC": {
+  "score": 0.4,
+  "confidence": 0.84
+ },
+ "SuperMHL": {
+  "score": 0.4,
+  "confidence": 0.8
+ },
+ "Thunderlink": {
+  "score": 0.91,
+  "confidence": 0.53
+ },
+ "AXIe": {
+  "score": 0.28,
+  "confidence": 0.86
+ },
+ "Apple Communications Slot": {
+  "score": 0.23,
+  "confidence": 0.9
+ },
+ "BiSS interface": {
+  "score": 0.41,
+  "confidence": 0.8
+ },
+ "Bus SCS": {
+  "score": 1.97,
+  "confidence": 0.35
+ },
+ "byteflight": {
+  "score": 0.35,
+  "confidence": 0.86
+ },
+ "CNVi": {
+  "score": 0.39,
+  "confidence": 0.82
+ },
+ "CRUVI FPGA card": {
+  "score": 0.47,
+  "confidence": 0.74
+ },
+ "ccTalk": {
+  "score": 0.3,
+  "confidence": 0.85
+ },
+ "Channel Link": {
+  "score": 0.7,
+  "confidence": 0.65
+ },
+ "Commercial Standard Digital Bus": {
+  "score": 0.19,
+  "confidence": 0.93
+ },
+ "CompactPCI PlusIO": {
+  "score": 0.23,
+  "confidence": 0.9
+ },
+ "DCEbus": {
+  "score": 0.62,
+  "confidence": 0.7
+ },
+ "Digital Control Bus": {
+  "score": 1.01,
+  "confidence": 0.49
+ },
+ "Digital Storage Systems Interconnect": {
+  "score": 1.09,
+  "confidence": 0.45
+ },
+ "EnergyBus": {
+  "score": 0.42,
+  "confidence": 0.81
+ },
+ "ExpEther": {
+  "score": 0.36,
+  "confidence": 0.82
+ },
+ "FMC": {
+  "score": 0.44,
+  "confidence": 0.78
+ },
+ "GeoPort": {
+  "score": 0.28,
+  "confidence": 0.87
+ },
+ "H.100": {
+  "score": 0.71,
+  "confidence": 0.62
+ },
+ "HIL bus": {
+  "score": 0.66,
+  "confidence": 0.66
+ },
+ "Hex-Bus": {
+  "score": 0.51,
+  "confidence": 0.72
+ },
+ "IEBus": {
+  "score": 0.37,
+  "confidence": 0.82
+ },
+ "Single Wire Protocol": {
+  "score": 0.48,
+  "confidence": 0.77
+ },
+ "XMI": {
+  "score": 0.83,
+  "confidence": 0.61
+ },
+ "AMBA Low Power Interface": {
+  "score": 0.42,
+  "confidence": 0.8
+ },
+ "Advanced Trace Bus (ATB)": {
+  "score": 0.35,
+  "confidence": 0.84
+ },
+ "Distributed Translation Interface": {
+  "score": 0.22,
+  "confidence": 0.91
+ },
+ "Generic Flash Bus": {
+  "score": 0.57,
+  "confidence": 0.7
+ },
+ "Standard Disk Interconnect": {
+  "score": 1.02,
+  "confidence": 0.46
  }
 }

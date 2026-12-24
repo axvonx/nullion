@@ -44,7 +44,7 @@ id: markup-language · domain: languages-tools · status: approved
 - GraphML (auto)
 - OpenDocument | ODT | OpenOffice.org XML | OpenDocument Format | ODF | ISO 26300 | OASIS OpenDocument | ISO/IEC 26300 | Open Document Format for Office Applications (auto)
 - XAML | Extensible Application Markup Language | XOML (auto)
-- XWiki (auto)
+- XWiki | XWiki syntax (auto)
 - SMIL | Synchronized Multimedia Integration Language (auto)
 - SBML | Systems Biology Markup Language (auto)
 - Collaborative Application Markup Language | CAML (auto)
@@ -126,7 +126,6 @@ id: markup-language · domain: languages-tools · status: approved
 - MiniMessage (auto)
 - Blueprint (auto)
 - Cooklang (auto)
-- IBM GML (auto)
 - UXML (auto)
 - XLIFF | XML Localization Interchange File Format (auto)
 
@@ -257,7 +256,7 @@ id: markup-language · domain: languages-tools · status: approved
 - News Industry Text Format | NITF (auto)
 - Doxygen markup (auto)
 - RDoc markup | RDoc (auto)
-- GML (auto)
+- GML | IBM GML (auto)
 - JSPWiki markup (auto)
 - PukiWiki markup | PukiWiki (auto)
 - UBBCode | UBB (auto)
@@ -355,7 +354,6 @@ id: markup-language · domain: languages-tools · status: approved
 - Universal Subtitle Format | USF (auto)
 - WaterML (auto)
 - Waterloo SCRIPT (auto)
-- XWiki syntax (auto)
 - scdoc (auto)
 - tbl (auto)
 

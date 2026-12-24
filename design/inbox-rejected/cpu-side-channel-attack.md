@@ -194,3 +194,7 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 ## 2026-12-24
 
 - Spectre-STC (suggested: heisenbug) — No known Spectre-STC; likely a garbled Spectre-STL (store-to-load).
+
+## 2026-12-24, taken out of play by accepted-audit.py
+
+- AMD Prefetch Attacks through Power and Time | AMD Prefetch Attacks via Power and Time — Paper title describing attacks, not an attack name

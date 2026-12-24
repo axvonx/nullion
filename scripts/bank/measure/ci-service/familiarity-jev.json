@@ -242,5 +242,265 @@
  "AnthillPro": {
   "score": 0.54,
   "confidence": 0.74
+ },
+ "Gitee Go": {
+  "score": 1.07,
+  "confidence": 0.76
+ },
+ "Harbormaster": {
+  "score": 0.4,
+  "confidence": 0.8
+ },
+ "IBM Cloud Continuous Delivery": {
+  "score": 0.99,
+  "confidence": 0.8
+ },
+ "JetBrains Space Automation": {
+  "score": 0.76,
+  "confidence": 0.78
+ },
+ "Kokoro": {
+  "score": 0.32,
+  "confidence": 0.85
+ },
+ "Launchpad build farm": {
+  "score": 0.77,
+  "confidence": 0.73
+ },
+ "PHP Censor": {
+  "score": 0.73,
+  "confidence": 0.8
+ },
+ "Unity Build Automation": {
+  "score": 1.1,
+  "confidence": 0.78
+ },
+ "debci": {
+  "score": 0.43,
+  "confidence": 0.78
+ },
+ "Continua CI": {
+  "score": 1.16,
+  "confidence": 0.79
+ },
+ "Jaypore CI": {
+  "score": 0.4,
+  "confidence": 0.82
+ },
+ "LayerCI": {
+  "score": 0.23,
+  "confidence": 0.9
+ },
+ "continuousphp": {
+  "score": 0.43,
+  "confidence": 0.8
+ },
+ "NimbleCI": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "Capawesome Cloud": {
+  "score": 0.44,
+  "confidence": 0.78
+ },
+ "IBM Rational Team Concert": {
+  "score": 0.96,
+  "confidence": 0.8
+ },
+ "Crow CI": {
+  "score": 1.7,
+  "confidence": 0.54
+ },
+ "OpenMake Meister": {
+  "score": 0.45,
+  "confidence": 0.79
+ },
+ "RWX": {
+  "score": 0.18,
+  "confidence": 0.92
+ },
+ "Sail CI": {
+  "score": 2.08,
+  "confidence": 0.6
+ },
+ "dsari": {
+  "score": 0.54,
+  "confidence": 0.73
+ },
+ "flow.ci": {
+  "score": 0.91,
+  "confidence": 0.79
+ },
+ "CDS": {
+  "score": 1.64,
+  "confidence": 0.18
+ },
+ "EAS Build": {
+  "score": 0.8,
+  "confidence": 0.76
+ },
+ "Evergreen": {
+  "score": 0.66,
+  "confidence": 0.68
+ },
+ "Azure DevOps": {
+  "score": 3.34,
+  "confidence": 0.54
+ },
+ "Codefresh": {
+  "score": 1.5,
+  "confidence": 0.72
+ },
+ "Harness": {
+  "score": 1.83,
+  "confidence": 0.7
+ },
+ "Azure DevOps Server": {
+  "score": 2.38,
+  "confidence": 0.62
+ },
+ "Jenkins X": {
+  "score": 1.98,
+  "confidence": 0.65
+ },
+ "Xcode Server": {
+  "score": 1.28,
+  "confidence": 0.77
+ },
+ "OpenShift Pipelines": {
+  "score": 1.15,
+  "confidence": 0.8
+ },
+ "Abstruse CI": {
+  "score": 0.27,
+  "confidence": 0.84
+ },
+ "Earthly CI": {
+  "score": 0.6,
+  "confidence": 0.71
+ },
+ "Kraken CI": {
+  "score": 0.4,
+  "confidence": 0.82
+ },
+ "Screwdriver": {
+  "score": 0.82,
+  "confidence": 0.7
+ },
+ "Vela": {
+  "score": 0.79,
+  "confidence": 0.71
+ },
+ "Magnum CI": {
+  "score": 0.37,
+  "confidence": 0.82
+ },
+ "Probo.CI": {
+  "score": 0.98,
+  "confidence": 0.78
+ },
+ "Scrutinizer CI": {
+  "score": 1.17,
+  "confidence": 0.79
+ },
+ "Expo Application Services": {
+  "score": 0.92,
+  "confidence": 0.76
+ },
+ "KernelCI": {
+  "score": 0.97,
+  "confidence": 0.74
+ },
+ "LUCI": {
+  "score": 1.1,
+  "confidence": 0.69
+ },
+ "0-day CI": {
+  "score": 0.29,
+  "confidence": 0.88
+ },
+ "Alibaba Cloud Flow": {
+  "score": 0.52,
+  "confidence": 0.76
+ },
+ "BK-CI": {
+  "score": 0.94,
+  "confidence": 0.8
+ },
+ "BuildHive": {
+  "score": 0.38,
+  "confidence": 0.82
+ },
+ "CKI": {
+  "score": 2.23,
+  "confidence": 0.0
+ },
+ "CODING CI": {
+  "score": 1.25,
+  "confidence": 0.36
+ },
+ "CruiseControl.rb": {
+  "score": 1.01,
+  "confidence": 0.79
+ },
+ "Hercules CI": {
+  "score": 0.55,
+  "confidence": 0.73
+ },
+ "Ionic Appflow": {
+  "score": 0.87,
+  "confidence": 0.78
+ },
+ "OneDev": {
+  "score": 0.63,
+  "confidence": 0.74
+ },
+ "Cuirass": {
+  "score": 0.37,
+  "confidence": 0.83
+ },
+ "Draco.NET": {
+  "score": 0.25,
+  "confidence": 0.88
+ },
+ "ElectricCommander": {
+  "score": 0.38,
+  "confidence": 0.83
+ },
+ "Gaia": {
+  "score": 0.44,
+  "confidence": 0.81
+ },
+ "Garnix": {
+  "score": 0.58,
+  "confidence": 0.74
+ },
+ "Luntbuild": {
+  "score": 1.79,
+  "confidence": 0.39
+ },
+ "OCI DevOps Build": {
+  "score": 0.74,
+  "confidence": 0.78
+ },
+ "OCaml-CI": {
+  "score": 0.53,
+  "confidence": 0.74
+ },
+ "OfBorg": {
+  "score": 0.57,
+  "confidence": 0.72
+ },
+ "Parabuild": {
+  "score": 0.67,
+  "confidence": 0.67
+ },
+ "PostgreSQL Buildfarm": {
+  "score": 0.3,
+  "confidence": 0.86
+ },
+ "Radicle CI": {
+  "score": 0.24,
+  "confidence": 0.9
  }
 }

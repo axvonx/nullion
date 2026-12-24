@@ -1,0 +1,49 @@
+{
+ "since": "e4d86daa402eb551b51c156c3549f92fb2de24f1",
+ "new": 15,
+ "flags": [
+  {
+   "name": "Brickell's method",
+   "v": "same",
+   "why": "Same Brickell modular multiplication method",
+   "of": "Brickell's modular multiplication"
+  },
+  {
+   "name": "Cantor-Kaltofen multiplication",
+   "v": "same",
+   "why": "Same Cantor–Kaltofen algorithm, different wording",
+   "of": "Cantor–Kaltofen algorithm"
+  },
+  {
+   "name": "Line multiplication",
+   "v": "same",
+   "why": "Line multiplication is the Japanese stick method",
+   "of": "Japanese stick multiplication"
+  },
+  {
+   "name": "Log-antilog table multiplication",
+   "v": "same",
+   "why": "Same logarithm-table multiplication method",
+   "of": "Logarithm multiplication"
+  },
+  {
+   "name": "Nikhilam sutra",
+   "v": "same",
+   "why": "Same Vedic Nikhilam method",
+   "of": "Nikhilam method"
+  },
+  {
+   "name": "Shoup's multiplication",
+   "v": "same",
+   "why": "Possessive spelling of the same method",
+   "of": "Shoup multiplication"
+  },
+  {
+   "name": "Three-prime FFT multiplication",
+   "v": "same",
+   "why": "Same three-prime number-theoretic transform method",
+   "of": "Three-prime NTT multiplication"
+  }
+ ],
+ "applied": true
+}

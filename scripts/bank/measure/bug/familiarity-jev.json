@@ -526,5 +526,205 @@
  "Storage violation": {
   "score": 1.95,
   "confidence": 0.39
+ },
+ "Dangling else": {
+  "score": 2.44,
+  "confidence": 0.21
+ },
+ "Fall-through bug": {
+  "score": 2.86,
+  "confidence": 0.4
+ },
+ "Infinite recursion": {
+  "score": 3.51,
+  "confidence": 0.11
+ },
+ "Operator precedence error": {
+  "score": 1.42,
+  "confidence": 0.51
+ },
+ "Signed integer overflow": {
+  "score": 2.35,
+  "confidence": 0.29
+ },
+ "Runtime error": {
+  "score": 3.25,
+  "confidence": 0.16
+ },
+ "Stack underflow": {
+  "score": 2.02,
+  "confidence": 0.39
+ },
+ "Aging-related bug": {
+  "score": 0.96,
+  "confidence": 0.67
+ },
+ "Integer truncation": {
+  "score": 2.31,
+  "confidence": 0.29
+ },
+ "Invalid free": {
+  "score": 2.68,
+  "confidence": 0.36
+ },
+ "Reference counting bug": {
+  "score": 2.13,
+  "confidence": 0.57
+ },
+ "Unreachable code": {
+  "score": 2.52,
+  "confidence": 0.15
+ },
+ "Y2K22": {
+  "score": 1.05,
+  "confidence": 0.5
+ },
+ "Alloc-dealloc mismatch": {
+  "score": 2.55,
+  "confidence": 0.43
+ },
+ "Double encoding": {
+  "score": 1.09,
+  "confidence": 0.48
+ },
+ "Endianness bug": {
+  "score": 2.11,
+  "confidence": 0.47
+ },
+ "Goroutine leak": {
+  "score": 1.6,
+  "confidence": 0.61
+ },
+ "Misaligned access": {
+  "score": 1.82,
+  "confidence": 0.44
+ },
+ "Reference count leak": {
+  "score": 2.41,
+  "confidence": 0.48
+ },
+ "Stuck-at fault": {
+  "score": 0.66,
+  "confidence": 0.69
+ },
+ "Uncontrolled format string": {
+  "score": 1.77,
+  "confidence": 0.48
+ },
+ "Y10K problem": {
+  "score": 1.53,
+  "confidence": 0.54
+ },
+ "Atomicity violation": {
+  "score": 1.61,
+  "confidence": 0.52
+ },
+ "Double fetch": {
+  "score": 1.09,
+  "confidence": 0.45
+ },
+ "Lost update": {
+  "score": 1.95,
+  "confidence": 0.38
+ },
+ "Lost wakeup": {
+  "score": 1.82,
+  "confidence": 0.44
+ },
+ "Order violation": {
+  "score": 1.1,
+  "confidence": 0.46
+ },
+ "Sign extension bug": {
+  "score": 1.9,
+  "confidence": 0.44
+ },
+ "Signedness bug": {
+  "score": 2.27,
+  "confidence": 0.5
+ },
+ "Spurious wakeup": {
+  "score": 1.68,
+  "confidence": 0.48
+ },
+ "Starvation": {
+  "score": 2.39,
+  "confidence": 0.34
+ },
+ "use-after-return": {
+  "score": 2.14,
+  "confidence": 0.34
+ },
+ "use-after-scope": {
+  "score": 2.61,
+  "confidence": 0.41
+ },
+ "Year 2036 problem": {
+  "score": 1.08,
+  "confidence": 0.49
+ },
+ "Cache stampede": {
+  "score": 1.81,
+  "confidence": 0.45
+ },
+ "Dirty read": {
+  "score": 1.74,
+  "confidence": 0.41
+ },
+ "Leap second bug": {
+  "score": 1.53,
+  "confidence": 0.57
+ },
+ "Lock inversion": {
+  "score": 1.3,
+  "confidence": 0.56
+ },
+ "Soft error": {
+  "score": 1.85,
+  "confidence": 0.44
+ },
+ "Stale closure": {
+  "score": 2.45,
+  "confidence": 0.45
+ },
+ "Static initialization order fiasco": {
+  "score": 0.9,
+  "confidence": 0.68
+ },
+ "Strict aliasing violation": {
+  "score": 1.16,
+  "confidence": 0.62
+ },
+ "Write hole": {
+  "score": 0.86,
+  "confidence": 0.57
+ },
+ "Write skew": {
+  "score": 0.61,
+  "confidence": 0.71
+ },
+ "Year 2100 problem": {
+  "score": 3.18,
+  "confidence": 0.0
+ },
+ "Lock convoy": {
+  "score": 1.43,
+  "confidence": 0.52
+ },
+ "Memory ordering bug": {
+  "score": 1.73,
+  "confidence": 0.5
+ },
+ "Sleeping in atomic context": {
+  "score": 1.26,
+  "confidence": 0.39
+ },
+ "Stack clash": {
+  "score": 1.21,
+  "confidence": 0.58
+ },
+ "Missing memory barrier": {
+  "score": 1.06,
+  "confidence": 0.63
  }
 }

@@ -74,7 +74,6 @@ id: cpu-side-channel-attack · domain: hardware-security-history · status: appr
 - iLeakage (auto)
 - Flushgeist | Flushgeist: Cache Leaks from Beyond the Flush (auto)
 - Flush+Prefetch (auto)
-- AMD Prefetch Attacks through Power and Time | AMD Prefetch Attacks via Power and Time (auto)
 - CacheQuote (auto)
 - DrK (auto)
 - Post-Barrier Spectre (auto)

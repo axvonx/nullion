@@ -77,7 +77,7 @@
    "when": "2026-12-21"
   }
  ],
- "Brickell's method": [
+ "Brickell's modular multiplication": [
   {
    "source": "model memory",
    "under": "named by claude-opus-5-5-fresh; also called Brickell modular multiplication",
@@ -93,20 +93,18 @@
    "when": "2026-12-22"
   }
  ],
- "Cantor-Kaltofen multiplication": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-fresh; also called Cantor's additive FFT multiplication",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-24"
-  }
- ],
  "Cantor–Kaltofen algorithm": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-fresh; also called Cantor's additive FFT multiplication",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Chinese rod multiplication": [
@@ -241,6 +239,18 @@
    "under": "named by claude-opus-5-6-r1; also called Japanese multiplication, line multiplication, stick multiplication",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Chinese stick method, Japanese multiplication, stick multiplication",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-fresh, claude-opus-5-5-r1; also called Chinese stick method, Chinese stick multiplication, Japanese multiplication, stick multiplication",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Karatsuba": [
@@ -259,40 +269,24 @@
    "when": "2026-12-07"
   }
  ],
- "Line multiplication": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1; also called Chinese stick method, Japanese multiplication, stick multiplication",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-fresh, claude-opus-5-5-r1; also called Chinese stick method, Chinese stick multiplication, Japanese multiplication, stick multiplication",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-24"
-  }
- ],
- "Log-antilog table multiplication": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called exp-log tables, log table multiplication, logarithm table method",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called exp-log tables, log table multiplication, logarithm table method",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-24"
-  }
- ],
  "Logarithm multiplication": [
   {
    "source": "model memory",
    "under": "named by claude-opus-5-6-r1; also called log tables, multiplication by logarithms",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called exp-log tables, log table multiplication, logarithm table method",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called exp-log tables, log table multiplication, logarithm table method",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Logarithm table multiplication": [
@@ -339,9 +333,7 @@
    "under": "named by claude-opus-5-6-r1; also called Nikhilam Sutra, Nikhilam multiplication",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
-  }
- ],
- "Nikhilam sutra": [
+  },
   {
    "source": "model memory",
    "under": "named by claude-opus-5-5-r1; also called Nikhilam multiplication, all from 9 and the last from 10",
@@ -445,18 +437,10 @@
    "when": "2026-12-06"
   }
  ],
- "Shoup's multiplication": [
+ "Shoup multiplication": [
   {
    "source": "model memory",
    "under": "named by claude-opus-5-5-fresh; also called Shoup modular multiplication, Shoup's trick",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-24"
-  }
- ],
- "Three-prime FFT multiplication": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-fresh; also called Pollard FFT multiplication, three-prime NTT",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-24"
   }
@@ -467,6 +451,12 @@
    "under": "named by claude-opus-5-6-r1; also called multi-modular NTT, three primes FFT, three-prime FFT",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-fresh; also called Pollard FFT multiplication, three-prime NTT",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Toom–Cook multiplication": [

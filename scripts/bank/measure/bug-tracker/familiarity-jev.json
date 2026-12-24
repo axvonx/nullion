@@ -238,5 +238,301 @@
  "ChiliProject": {
   "score": 1.69,
   "confidence": 0.64
+ },
+ "Azure DevOps Server": {
+  "score": 2.17,
+  "confidence": 0.61
+ },
+ "SourceForge": {
+  "score": 3.11,
+  "confidence": 0.34
+ },
+ "Azure DevOps Services": {
+  "score": 2.58,
+  "confidence": 0.57
+ },
+ "Forgejo": {
+  "score": 0.95,
+  "confidence": 0.76
+ },
+ "OpenProject": {
+  "score": 2.0,
+  "confidence": 0.72
+ },
+ "Phabricator": {
+  "score": 2.23,
+  "confidence": 0.68
+ },
+ "GLPI": {
+  "score": 1.82,
+  "confidence": 0.54
+ },
+ "StarTeam": {
+  "score": 1.25,
+  "confidence": 0.76
+ },
+ "BugTracker.NET": {
+  "score": 1.58,
+  "confidence": 0.62
+ },
+ "TestTrack": {
+  "score": 1.73,
+  "confidence": 0.6
+ },
+ "Microsoft Connect": {
+  "score": 1.86,
+  "confidence": 0.5
+ },
+ "Plane": {
+  "score": 1.19,
+  "confidence": 0.4
+ },
+ "Radar": {
+  "score": 1.34,
+  "confidence": 0.31
+ },
+ "Yandex Tracker": {
+  "score": 1.37,
+  "confidence": 0.74
+ },
+ "ZenTao": {
+  "score": 1.31,
+  "confidence": 0.76
+ },
+ "phpBugTracker": {
+  "score": 0.71,
+  "confidence": 0.64
+ },
+ "Apache Bloodhound": {
+  "score": 0.75,
+  "confidence": 0.78
+ },
+ "Axosoft": {
+  "score": 1.11,
+  "confidence": 0.7
+ },
+ "Fossil": {
+  "score": 1.14,
+  "confidence": 0.76
+ },
+ "Assembla Tickets": {
+  "score": 1.36,
+  "confidence": 0.76
+ },
+ "Gitee": {
+  "score": 1.71,
+  "confidence": 0.6
+ },
+ "GForge": {
+  "score": 1.18,
+  "confidence": 0.75
+ },
+ "Jira Studio": {
+  "score": 2.52,
+  "confidence": 0.15
+ },
+ "OTRS": {
+  "score": 1.65,
+  "confidence": 0.64
+ },
+ "Artemis": {
+  "score": 0.65,
+  "confidence": 0.7
+ },
+ "TeamForge": {
+  "score": 1.41,
+  "confidence": 0.73
+ },
+ "Omnitracker": {
+  "score": 0.69,
+  "confidence": 0.67
+ },
+ "PTC Integrity": {
+  "score": 0.95,
+  "confidence": 0.75
+ },
+ "CMVC": {
+  "score": 0.76,
+  "confidence": 0.63
+ },
+ "ClearDDTS": {
+  "score": 0.79,
+  "confidence": 0.62
+ },
+ "Issuezilla": {
+  "score": 3.11,
+  "confidence": 0.48
+ },
+ "Jitterbug": {
+  "score": 1.07,
+  "confidence": 0.48
+ },
+ "Pitz": {
+  "score": 1.49,
+  "confidence": 0.23
+ },
+ "Visual Intercept": {
+  "score": 0.66,
+  "confidence": 0.65
+ },
+ "eTraxis": {
+  "score": 0.61,
+  "confidence": 0.7
+ },
+ "Countersoft Gemini": {
+  "score": 0.59,
+  "confidence": 0.72
+ },
+ "JTrac": {
+  "score": 0.98,
+  "confidence": 0.74
+ },
+ "OneDev": {
+  "score": 1.06,
+  "confidence": 0.78
+ },
+ "PingCode": {
+  "score": 1.39,
+  "confidence": 0.75
+ },
+ "Product Studio": {
+  "score": 0.45,
+  "confidence": 0.79
+ },
+ "TAPD": {
+  "score": 1.96,
+  "confidence": 0.48
+ },
+ "git-dit": {
+  "score": 0.46,
+  "confidence": 0.77
+ },
+ "Bontq": {
+  "score": 0.83,
+  "confidence": 0.58
+ },
+ "BuGit": {
+  "score": 1.27,
+  "confidence": 0.32
+ },
+ "BugClipper": {
+  "score": 0.58,
+  "confidence": 0.72
+ },
+ "PyDitz": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ "dist-bugs": {
+  "score": 0.6,
+  "confidence": 0.72
+ },
+ "git-case": {
+  "score": 0.3,
+  "confidence": 0.88
+ },
+ "ssb-issues": {
+  "score": 0.46,
+  "confidence": 0.78
+ },
+ "Backlog": {
+  "score": 1.89,
+  "confidence": 0.5
+ },
+ "Gogs Issues": {
+  "score": 1.03,
+  "confidence": 0.77
+ },
+ "iTracker": {
+  "score": 0.81,
+  "confidence": 0.6
+ },
+ "PVCS Tracker": {
+  "score": 0.72,
+  "confidence": 0.7
+ },
+ "Pagure Issues": {
+  "score": 1.05,
+  "confidence": 0.77
+ },
+ "SD": {
+  "score": 0.46,
+  "confidence": 0.76
+ },
+ "TeamTrack": {
+  "score": 1.35,
+  "confidence": 0.72
+ },
+ "The Bug Genie": {
+  "score": 0.89,
+  "confidence": 0.72
+ },
+ "HP Quality Center": {
+  "score": 1.67,
+  "confidence": 0.62
+ },
+ "Bugify": {
+  "score": 0.55,
+  "confidence": 0.74
+ },
+ "Bugster": {
+  "score": 0.73,
+  "confidence": 0.66
+ },
+ "CDETS": {
+  "score": 0.52,
+  "confidence": 0.76
+ },
+ "DoneDone": {
+  "score": 0.59,
+  "confidence": 0.74
+ },
+ "Huly": {
+  "score": 1.2,
+  "confidence": 0.74
+ },
+ "Sifter": {
+  "score": 0.74,
+  "confidence": 0.64
+ },
+ "Taiga": {
+  "score": 1.62,
+  "confidence": 0.66
+ },
+ "WebIssues": {
+  "score": 0.84,
+  "confidence": 0.72
+ },
+ "git-issue": {
+  "score": 1.19,
+  "confidence": 0.57
+ },
+ "Yodiz": {
+  "score": 0.6,
+  "confidence": 0.71
+ },
+ "FusionForge": {
+  "score": 0.92,
+  "confidence": 0.74
+ },
+ "Helix ALM": {
+  "score": 0.95,
+  "confidence": 0.8
+ },
+ "Endeavour Software Project Management": {
+  "score": 0.63,
+  "confidence": 0.7
+ },
+ "TrackerSuite.Net": {
+  "score": 0.67,
+  "confidence": 0.74
+ },
+ "Faveo Helpdesk": {
+  "score": 1.05,
+  "confidence": 0.8
+ },
+ "Bugsted": {
+  "score": 0.72,
+  "confidence": 0.64
  }
 }

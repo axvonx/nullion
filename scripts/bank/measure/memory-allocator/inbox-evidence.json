@@ -169,6 +169,18 @@
    "under": "named by claude-opus-5-6-r1; also called heap_5",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
+  },
+  {
+   "source": "github:FreeRTOS/FreeRTOS-Kernel portable/MemMang",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called FreeRTOS heap_5",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
   }
  ],
  "GSlice": [
@@ -587,20 +599,6 @@
    "when": "2026-12-22"
   }
  ],
- "heap_5": [
-  {
-   "source": "github:FreeRTOS/FreeRTOS-Kernel portable/MemMang",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1; also called FreeRTOS heap_5",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
  "isoalloc": [
   {
    "source": "model memory",
@@ -783,9 +781,7 @@
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
-  }
- ],
- "newlib nano-malloc": [
+  },
   {
    "source": "model memory",
    "under": "named by claude-opus-5-6-r1; also called nano malloc, nano-mallocr, newlib-nano malloc",
@@ -833,7 +829,7 @@
    "when": "2026-12-24"
   }
  ],
- "ptmalloc3": [
+ "ptmalloc": [
   {
    "source": "model memory",
    "under": "named by claude-opus-5-5-fresh",

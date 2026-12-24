@@ -21,9 +21,7 @@
    "under": "named by claude-opus-5-6-r1; also called LAX VCSU shutdown, Southern California ATC radio failure",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
-  }
- ],
- "2004 Los Angeles air traffic control shutdown": [
+  },
   {
    "source": "model memory",
    "under": "named by claude-opus-5-6-fresh; also called LAX 49.7-day bug, VCSU 49.7-day bug",
@@ -83,9 +81,7 @@
    "under": "named by claude-opus-5-6-r1; also called January 2016 GPS timing glitch, SVN 23 timing error",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
-  }
- ],
- "2016 GPS 13-microsecond error": [
+  },
   {
    "source": "model memory",
    "under": "named by claude-opus-5-6-fresh; also called GPS 13.7 microsecond bug, SVN 23 timing error",
@@ -197,20 +193,18 @@
    "when": "2026-12-24"
   }
  ],
- "Deep Impact spacecraft time overflow": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-fresh; also called Deep Impact clock bug, Deep Impact probe loss",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-24"
-  }
- ],
  "Deep Impact time overflow": [
   {
    "source": "model memory",
    "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called 2013 Deep Impact loss, Deep Impact 2013 clock bug, Deep Impact spacecraft clock bug, Deep Impact time tag rollover",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh; also called Deep Impact clock bug, Deep Impact probe loss",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Domain/OS 1997 clock rollover": [
@@ -361,9 +355,7 @@
    "text": "Computer bug",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
-  }
- ],
- "Japanese era change problem": [
+  },
   {
    "source": "model memory",
    "under": "named by claude-opus-5-5-fresh; also called 2019 era change, Heisei 31 problem, Reiwa problem",
@@ -377,14 +369,6 @@
    "under": "named by claude-opus-5-6-r1; also called 208.5-day uptime bug, sched_clock overflow",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
-  }
- ],
- "Linux 497-day jiffies wraparound": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-fresh; also called 497-day uptime bug, jiffies rollover",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-24"
   }
  ],
  "Motorola Oncore leap second bug": [
@@ -737,9 +721,7 @@
    "under": "named by claude-opus-5-6-r1; also called gpsd 1024-week bug, gpsd October 2021 bug",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
-  }
- ],
- "gpsd October 2021 rollover bug": [
+  },
   {
    "source": "model memory",
    "under": "named by claude-opus-5-6-fresh; also called gpsd 1024-week bug, gpsd bug",
@@ -777,9 +759,7 @@
    "under": "named by claude-opus-5-6-r1; also called iPhone 2011 alarm bug, iPhone New Year alarm glitch",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
-  }
- ],
- "iPhone New Year alarm bug": [
+  },
   {
    "source": "model memory",
    "under": "named by claude-opus-5-6-fresh; also called 2011 iPhone alarm bug, iOS 4 alarm bug",
@@ -793,6 +773,12 @@
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh; also called 497-day uptime bug, jiffies rollover",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "leap year bug": [

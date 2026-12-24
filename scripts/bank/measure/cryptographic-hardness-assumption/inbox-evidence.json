@@ -131,6 +131,14 @@
    "when": "2026-12-22"
   }
  ],
+ "Diffie-Hellman inversion problem": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh; also called InvCDH, inverse CDH",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Diffie-Hellman problem": [
   {
    "source": "https://nglaeser.github.io/crypto-glossary/assumptions",
@@ -260,14 +268,6 @@
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
-  }
- ],
- "Inverse Diffie-Hellman": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-fresh; also called InvCDH, inverse CDH",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-24"
   }
  ],
  "KEA3": [

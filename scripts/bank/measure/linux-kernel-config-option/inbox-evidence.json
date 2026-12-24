@@ -115,9 +115,7 @@
    "under": "named by claude-opus-5-6-r1; also called AMD SME, AMD_MEM_ENCRYPT, SME",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
-  }
- ],
- "AMD memory encryption": [
+  },
   {
    "source": "model memory",
    "under": "named by claude-opus-5-5-r1; also called SME, Secure Memory Encryption",
@@ -955,14 +953,6 @@
    "when": "2026-12-22"
   }
  ],
- "CONFIG_IIO": [
-  {
-   "source": "https://github.com/torvalds/linux/drivers",
-   "text": "iio",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
  "CONFIG_IKCONFIG": [
   {
    "source": "github:torvalds/linux init/Kconfig",
@@ -1771,20 +1761,6 @@
    "when": "2026-12-24"
   }
  ],
- "CONFIG_X86_USER_SHADOW_STACK": [
-  {
-   "source": "github:torvalds/linux arch/x86/Kconfig",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1; also called CET shadow stack, shadow stack",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
  "CONFIG_X86_X32_ABI": [
   {
    "source": "github:torvalds/linux arch/x86/Kconfig",
@@ -2187,6 +2163,14 @@
   {
    "source": "https://github.com/torvalds/linux/drivers",
    "text": "i2c",
+   "via": "gap-finds.py lists",
+   "when": "2026-12-22"
+  }
+ ],
+ "IIO Framework": [
+  {
+   "source": "https://github.com/torvalds/linux/drivers",
+   "text": "iio",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }
@@ -2855,6 +2839,12 @@
   {
    "source": "model memory",
    "under": "named by claude-opus-5-6-r1; also called X86 userspace shadow stack, user shadow stack",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called CET shadow stack, shadow stack",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
   }

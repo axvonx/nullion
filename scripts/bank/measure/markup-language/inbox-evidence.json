@@ -338,6 +338,20 @@
    "when": "2026-12-07"
   }
  ],
+ "GML": [
+  {
+   "source": "local:refs/pldb.json",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh; also called GML (IBM), Generalized Markup Language",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "GXL": [
   {
    "source": "https://en.wikipedia.org/wiki/GXL",
@@ -408,20 +422,6 @@
    "text": "HeaderDoc",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
-  }
- ],
- "IBM GML": [
-  {
-   "source": "local:refs/pldb.json",
-   "under": "a list naming it",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-24"
-  },
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-fresh; also called GML (IBM), Generalized Markup Language",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-24"
   }
  ],
  "IMS VDEX": [
@@ -1700,7 +1700,7 @@
    "when": "2026-12-22"
   }
  ],
- "XWiki syntax": [
+ "XWiki": [
   {
    "source": "model memory",
    "under": "named by claude-opus-5-5-fresh",
