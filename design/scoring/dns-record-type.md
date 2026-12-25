@@ -1,16 +1,16 @@
 # Scoring: dns-record-type (Name a DNS record type)
 
-92 answers (Bit Flip and Works on my machine left out); 5 routed to Haiku (Jev confidence < 0.4). Head: familiarity >= {'off-by-one': 4.4, 'npe': 2.0}. Tail by evidence: strong (5000, 30, None), some (1500, 10, 20) (clicks/month, Stack Exchange questions, distro families); Hacker News people {'strong': 99, 'some': 18}.
+93 answers (Bit Flip and Works on my machine left out); 5 routed to Haiku (Jev confidence < 0.4). Head: familiarity >= {'off-by-one': 4.4, 'npe': 2.0}. Tail by evidence: strong (5000, 30, None), some (1500, 10, 20) (clicks/month, Stack Exchange questions, distro families); Hacker News people {'strong': 99, 'some': 18}.
 
 | tier | new | bank today | of the new, confirmed lines that disagree |
 |---|---|---|---|
 | off-by-one | 2 (2%) | 2 | 0 |
-| npe | 8 (9%) | 8 | 0 |
-| leak | 5 (5%) | 4 | 0 |
+| npe | 8 (9%) | 9 | 0 |
+| leak | 6 (6%) | 5 | 0 |
 | race | 4 (4%) | 4 | 0 |
-| heisenbug | 73 (79%) | 74 | 0 |
+| heisenbug | 73 (78%) | 73 | 0 |
 
-Same tier as today: 91/92 (99%).
+Same tier as today: 92/93 (99%).
 
 ## Off-by-one (2)
 
@@ -20,9 +20,9 @@ A 5.4 [0c 269q 0f 0s 0p], CNAME 4.5 [3802c 1740q 0f 0s 249p]
 
 MX 4.3 [1166c 1002q 0f 0s 121p], TXT 3.8 [1270c 1589q 0f 0s 109p], NS 3.3 [0c 1027q 0f 0s 41p], PTR 3.1 [0c 56873q 0f 0s 27p], AAAA 3.1 [0c 0q 1f 0s 210p], SPF 2.7 [16543c 1515q 0f 0s 31p], SOA 2.7 [1531c 1996q 0f 0s 13p], SRV 2.6 [1628c 489q 1f 0s 43p]
 
-## Memory leak (5)
+## Memory leak (6)
 
-HTTPS 1.6 [36764c 28890q 0f 0s 29p], TLSA 0.9 [6729c 13q 0f 0s 35p], URI 0.7 [0c 6238q 0f 0s 0p], IPN 0.7 [0c 2729q 0f 0s 0p], EUI48 0.2 [0c 2001q 0f 0s 2p]
+HTTPS 1.6 [36764c 28890q 0f 0s 29p], TLSA 0.9 [6729c 13q 0f 0s 35p], LOC 0.9 [128c 12647q 0f 0s 0p], URI 0.7 [0c 6238q 0f 0s 0p], IPN 0.7 [0c 2729q 0f 0s 0p], EUI48 0.2 [0c 2001q 0f 0s 2p]
 
 ## Race condition (4)
 

@@ -36,7 +36,6 @@ id: lock · domain: os-systems · status: approved
 - Inode lock (auto)
 - Page table lock (auto)
 - Sleeping lock | Sleeping locks (auto)
-- RCU | read-copy-update (auto)
 
 ## Memory leak
 - recursive mutex | reentrant lock | reentrant mutex | recursive lock | ReentrantLock | std::recursive_mutex
@@ -139,7 +138,7 @@ id: lock · domain: os-systems · status: approved
 - Naimi–Trehel algorithm (auto)
 - Szymański's algorithm (auto)
 - Raymond's algorithm (auto)
-- Lamport's distributed mutual exclusion algorithm (auto)
+- Lamport's distributed mutual exclusion algorithm | Lamport's mutual exclusion algorithm (auto)
 - multiple granularity locking | MGL (auto)
 - room synchronization | room sync (auto)
 - fissile lock (auto)
@@ -180,17 +179,18 @@ id: lock · domain: os-systems · status: approved
 - etcd lock (auto)
 - Fenced lock (auto)
 - File lease (auto)
-- Metadata lock (auto)
+- Metadata lock | MDL (auto)
 - mmap_lock | mmap_sem (auto)
 - Opportunistic lock (auto)
-- os_unfair_lock (auto)
-- per-VMA lock (auto)
+- os_unfair_lock | unfair lock (auto)
+- per-VMA lock | VMA lock (auto)
 - tasklist_lock (auto)
 - Funnel (auto)
 - Index locking | Index lock (auto)
 - Ricart–Agrawala algorithm (auto)
 - Code locking (auto)
 - Wound-Wait | Wound/Wait Deadlock-Proof Mutex Design (auto)
+- RCU | read-copy-update (auto)
 
 ## Bit Flip
 - Malthusian lock

@@ -265,9 +265,6 @@ id: typeface · domain: data-graphics-algorithms · status: approved
 - Twitter Color Emoji | Twemoji (auto)
 - Bell | Bell MT (auto)
 - Antiqua | Antiqua script (auto)
-- Theano Modern | Theano Modern [OTF or TTF available] (auto)
-- URW Classico | URW Classico [OTF or TTF available] (auto)
-- Weise QT | Weise QT [OTF or TTF only] (auto)
 
 ## Heisenbug
 - Annotation Mono (auto)
@@ -3690,6 +3687,9 @@ id: typeface · domain: data-graphics-algorithms · status: approved
 - QT USA Uncial | QT USA Uncial [OTF or TTF only] (auto)
 - QT Vaga Round | QT Vaga Round [OTF or TTF only] (auto)
 - QT West End | QT West End [OTF or TTF only] (auto)
+- Theano Modern | Theano Modern [OTF or TTF available] (auto)
+- URW Classico | URW Classico [OTF or TTF available] (auto)
+- Weise QT | Weise QT [OTF or TTF only] (auto)
 
 ## Bit Flip
 - Adobe Blank

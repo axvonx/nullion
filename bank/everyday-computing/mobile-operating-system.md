@@ -16,7 +16,6 @@ id: mobile-operating-system · domain: everyday-computing · status: approved
 - HarmonyOS | HarmonyOS 5 | Huawei HarmonyOS | HMOS | HongMeng OS | HongMeng | Huawei Ark OS (auto)
 - Windows CE | Windows CE 5.0 | Windows Embedded CE 6.0 | Windows Embedded Compact 7 | Pocket PC | Pocket PC 2000 | Pocket PC 2002 | Windows Embedded CE | Windows CE 4.2 | Windows Pocket PC 2000 | Windows Pocket PC 2002 | Windows CE 1.0 | Windows CE 2.0 | Windows CE 3.0 | Windows CE 2.1 | Windows CE 2.11 | Windows CE 2.12 | WinCE | Windows Embedded Compact | Microsoft Windows CE | Pegasus | Microsoft Chelan | Windows Chelan | Windows Embedded Compact 4.2 | Windows Embedded Compact 3.0 | Windows Embedded Compact 3 | Windows Embedded Compact 2.0 (auto)
 - /e/ | /e/ (operating system) | eelo (auto)
-- Newton OS (auto)
 
 ## Memory leak
 - Fire OS | Amazon Fire OS (auto)
@@ -119,6 +118,7 @@ id: mobile-operating-system · domain: everyday-computing · status: approved
 - OpenEZX (auto)
 - QtMoko (auto)
 - Nokia X software platform | Nokia X family (auto)
+- Newton OS (auto)
 
 ## Bit Flip
 - Magic Cap

@@ -101,7 +101,6 @@ id: network-protocol · domain: os-systems · status: approved
 - Wi-Fi Protected Access | WPA (auto)
 - DICOM | Digital Imaging and Communications in Medicine | Digital Imaging & Communications in Medicine | ISO 12052 (auto)
 - Simple Mail Access Protocol | SMAP (auto)
-- Gopher (auto)
 
 ## Memory leak
 - CoAP | Constrained Application Protocol (auto)
@@ -249,6 +248,7 @@ id: network-protocol · domain: os-systems · status: approved
 - XMLA | XML for Analysis (auto)
 - HTTP Digest Authentication | RFC 2069 | HTTP Digest (auto)
 - VNET | IBM VNET (auto)
+- Gopher (auto)
 
 ## Race condition
 - IEEE 802.15.4 | 802.15.4 | low-rate wireless personal area network | LR-WPAN (auto)

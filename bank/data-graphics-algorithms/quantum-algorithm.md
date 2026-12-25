@@ -108,7 +108,7 @@ id: quantum-algorithm · domain: data-graphics-algorithms · status: approved
 - Yamakawa-Zhandry algorithm (auto)
 - Quantum alternating operator ansatz (auto)
 - Quantum simulated annealing (auto)
-- Variational quantum classifier (auto)
+- Variational quantum classifier | VQC (auto)
 - Bayesian phase estimation (auto)
 - Brassard-Høyer-Tapp collision algorithm (auto)
 - Farhi–Goldstone–Gutmann NAND tree algorithm | NAND tree algorithm | NAND tree evaluation algorithm (auto)

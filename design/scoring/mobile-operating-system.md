@@ -1,16 +1,16 @@
 # Scoring: mobile-operating-system (Name a smartphone or mobile operating system)
 
-107 answers (Bit Flip and Works on my machine left out); 2 routed to Haiku (Jev confidence < 0.4). Head: familiarity >= {'off-by-one': 4.4, 'npe': 2.0}. Tail by evidence: strong (5000, 30, None), some (1500, 10, 20) (clicks/month, Stack Exchange questions, distro families); Hacker News people {'strong': 99, 'some': 18}.
+108 answers (Bit Flip and Works on my machine left out); 2 routed to Haiku (Jev confidence < 0.4). Head: familiarity >= {'off-by-one': 4.4, 'npe': 2.0}. Tail by evidence: strong (5000, 30, None), some (1500, 10, 20) (clicks/month, Stack Exchange questions, distro families); Hacker News people {'strong': 99, 'some': 18}.
 
 | tier | new | bank today | of the new, confirmed lines that disagree |
 |---|---|---|---|
 | off-by-one | 2 (2%) | 2 | 0 |
-| npe | 9 (8%) | 9 | 0 |
-| leak | 20 (19%) | 23 | 0 |
-| race | 13 (12%) | 23 | 0 |
-| heisenbug | 63 (59%) | 50 | 0 |
+| npe | 9 (8%) | 10 | 0 |
+| leak | 20 (19%) | 20 | 0 |
+| race | 13 (12%) | 13 | 0 |
+| heisenbug | 64 (59%) | 63 | 0 |
 
-Same tier as today: 92/107 (86%).
+Same tier as today: 107/108 (99%).
 
 ## Off-by-one (2)
 
@@ -28,9 +28,9 @@ Symbian 1.9 [7491c 908q 0f 0s 218p], Fire OS 1.8 [7776c 29q 0f 0s 11p], Graphene
 
 BlackBerry OS 2.0 [2531c 0q 0f 0s 0p], OpenHarmony 1.4 [3904c 0q 0f 0s 24p], HarmonyOS NEXT 1.1 [0c 0q 0f 0s 33p], S60 1.1 [2231c 0q 0f 0s 0p], CalyxOS 1.0 [2694c 0q 0f 0s 98p], Plasma Mobile 0.9 [1497c 0q 13f 0s 55p], Droidian 0.8 [0c 0q 0f 0s 19p], Openmoko Linux 0.7 [97c 2q 0f 0s 23p], Series 30 0.5 [2902c 0q 0f 0s 1p], IodéOS 0.5 [1390c 0q 0f 0s 18p], Mobian 0.4 [1427c 4q 0f 0s 54p], GEOS 0.4 [1484c 0q 42f 0s 0p], DivestOS 0.3 [1498c 0q 0f 0s 28p]
 
-## Heisenbug (63)
+## Heisenbug (64)
 
-PixelExperience 1.9 [691c 0q 0f 0s 0p], Paranoid Android 1.6 [546c 0q 0f 0s 0p], crDroid 1.5 [1283c 0q 0f 0s 11p], China Operating System 1.2 [42c 0q 0f 0s 0p], AOKP 1.1 [274c 0q 0f 0s 0p], SavaJe 1.1 [65c 0q 0f 0s 0p], Resurrection Remix OS 1.1 [352c 0q 0f 0s 0p], EPOC 1.0 [957c 0q 0f 0s 1p], BlackBerry Tablet OS 1.0 [288c 0q 0f 0s 0p], Familiar Linux 1.0* [112c 0q 0f 0s 9p], Series 60 1.0 [0c 0q 0f 0s 0p], AliOS 1.0 [558c 1q 0f 0s 2p], Replicant 0.9 [957c 0q 0f 0s 0p], Moblin 0.8 [381c 0q 0f 0s 14p], MoCor 0.8 [0c 0q 0f 0s 1p], Mobilinux 0.8 [0c 0q 0f 0s 0p], DebianN900 0.7 [0c 0q 0f 0s 0p], NITDroid 0.7 [0c 0q 0f 0s 0p], OmniROM 0.7 [441c 0q 0f 0s 0p], PenPoint OS 0.7 [204c 0q 0f 0s 2p], Open webOS 0.7 [0c 0q 0f 0s 1p], SlimRoms 0.7 [133c 0q 0f 0s 0p], Nokia Asha platform 0.7 [436c 0q 0f 0s 0p], LiMo 0.6 [0c 0q 2f 0s 0p], BharOS 0.6 [1245c 0q 0f 0s 0p], OPhone 0.6 [157c 0q 0f 0s 0p], CopperheadOS 0.6 [1188c 0q 0f 0s 15p], LuneOS 0.6 [550c 0q 0f 0s 3p], Baidu Yi 0.6 [37c 0q 0f 0s 0p], Smart Feature OS 0.6 [0c 0q 0f 0s 0p], Kin OS 0.5 [0c 0q 0f 0s 0p], BREW 0.5 [0c 0q 1f 0s 1p], Nokia X software platform 0.5 [0c 0q 0f 0s 0p], Indus OS 0.5 [0c 0q 0f 0s 0p], Nemo Mobile 0.5 [0c 0q 0f 0s 3p], Aurora OS 0.5 [605c 0q 0f 0s 0p], Mobile NixOS 0.4 [0c 0q 0f 0s 4p], Qt Extended 0.4 [0c 0q 0f 0s 1p], OpenZaurus 0.4 [111c 0q 0f 0s 2p], MotoMagx 0.4 [132c 0q 0f 0s 0p], Mer 0.4 [0c 0q 0f 0s 0p], Capyloon 0.4 [0c 0q 0f 0s 1p], LeWa OS 0.4 [70c 0q 0f 0s 0p], SHR 0.4 [57c 0q 0f 0s 0p], REX OS 0.4 [136c 0q 0f 0s 0p], Volla OS 0.4 [0c 0q 0f 0s 6p], Hiptop OS 0.4 [0c 0q 0f 0s 0p], Series 90 0.4 [211c 0q 0f 0s 0p], OpenEZX 0.3 [0c 0q 0f 0s 1p], Series 80 0.3 [251c 0q 0f 0s 0p], Cherry OS 0.3 [98c 0q 0f 0s 0p], Access Linux Platform 0.3 [157c 0q 0f 0s 0p], JingOS 0.3 [0c 0q 0f 0s 0p], Maemo Leste 0.3 [0c 0q 0f 0s 8p], QtMoko 0.3 [0c 0q 0f 0s 2p], Fira OS 0.3 [0c 0q 0f 0s 0p], Uhuru Mobile 0.2 [0c 0q 0f 0s 0p], H5OS 0.2 [0c 0q 0f 0s 0p], MontaVista MotoMAGX 0.2 [0c 0q 0f 0s 0p], Sirin OS 0.2 [0c 0q 0f 0s 0p] ...
+PixelExperience 1.9 [691c 0q 0f 0s 0p], Paranoid Android 1.6 [546c 0q 0f 0s 0p], crDroid 1.5 [1283c 0q 0f 0s 11p], China Operating System 1.2 [42c 0q 0f 0s 0p], AOKP 1.1 [274c 0q 0f 0s 0p], SavaJe 1.1 [65c 0q 0f 0s 0p], Resurrection Remix OS 1.1 [352c 0q 0f 0s 0p], EPOC 1.0 [957c 0q 0f 0s 1p], BlackBerry Tablet OS 1.0 [288c 0q 0f 0s 0p], Familiar Linux 1.0* [112c 0q 0f 0s 9p], Series 60 1.0 [0c 0q 0f 0s 0p], AliOS 1.0 [558c 1q 0f 0s 2p], Replicant 0.9 [957c 0q 0f 0s 0p], Moblin 0.8 [381c 0q 0f 0s 14p], MoCor 0.8 [0c 0q 0f 0s 1p], Mobilinux 0.8 [0c 0q 0f 0s 0p], Newton OS 0.8 [633c 0q 0f 0s 0p], DebianN900 0.7 [0c 0q 0f 0s 0p], NITDroid 0.7 [0c 0q 0f 0s 0p], OmniROM 0.7 [441c 0q 0f 0s 0p], PenPoint OS 0.7 [204c 0q 0f 0s 2p], Open webOS 0.7 [0c 0q 0f 0s 1p], SlimRoms 0.7 [133c 0q 0f 0s 0p], Nokia Asha platform 0.7 [436c 0q 0f 0s 0p], LiMo 0.6 [0c 0q 2f 0s 0p], BharOS 0.6 [1245c 0q 0f 0s 0p], OPhone 0.6 [157c 0q 0f 0s 0p], CopperheadOS 0.6 [1188c 0q 0f 0s 15p], LuneOS 0.6 [550c 0q 0f 0s 3p], Baidu Yi 0.6 [37c 0q 0f 0s 0p], Smart Feature OS 0.6 [0c 0q 0f 0s 0p], Kin OS 0.5 [0c 0q 0f 0s 0p], BREW 0.5 [0c 0q 1f 0s 1p], Nokia X software platform 0.5 [0c 0q 0f 0s 0p], Indus OS 0.5 [0c 0q 0f 0s 0p], Nemo Mobile 0.5 [0c 0q 0f 0s 3p], Aurora OS 0.5 [605c 0q 0f 0s 0p], Qt Extended 0.4 [0c 0q 0f 0s 1p], Mobile NixOS 0.4 [0c 0q 0f 0s 4p], OpenZaurus 0.4 [111c 0q 0f 0s 2p], MotoMagx 0.4 [132c 0q 0f 0s 0p], Mer 0.4 [0c 0q 0f 0s 0p], Capyloon 0.4 [0c 0q 0f 0s 1p], LeWa OS 0.4 [70c 0q 0f 0s 0p], SHR 0.4 [57c 0q 0f 0s 0p], REX OS 0.4 [136c 0q 0f 0s 0p], Hiptop OS 0.4 [0c 0q 0f 0s 0p], Volla OS 0.4 [0c 0q 0f 0s 6p], Series 90 0.4 [211c 0q 0f 0s 0p], OpenEZX 0.3 [0c 0q 0f 0s 1p], Series 80 0.3 [251c 0q 0f 0s 0p], Cherry OS 0.3 [98c 0q 0f 0s 0p], Access Linux Platform 0.3 [157c 0q 0f 0s 0p], Maemo Leste 0.3 [0c 0q 0f 0s 8p], JingOS 0.3 [0c 0q 0f 0s 0p], QtMoko 0.3 [0c 0q 0f 0s 2p], Fira OS 0.3 [0c 0q 0f 0s 0p], Uhuru Mobile 0.2 [0c 0q 0f 0s 0p], H5OS 0.2 [0c 0q 0f 0s 0p], MontaVista MotoMAGX 0.2 [0c 0q 0f 0s 0p] ...
 
 ## Recency: lifted one tier by a rise in the last two years
 

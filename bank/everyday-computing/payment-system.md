@@ -57,7 +57,6 @@ id: payment-system · domain: everyday-computing · status: approved
 - PayPass (auto)
 - V PAY (auto)
 - x402 | x402 protocol (auto)
-- DigiCash | Ecash (auto)
 
 ## Memory leak
 - Worldpay | worldpay us | worldpay online payments | worldpayvantiv | worldpayxml | Worldpay Group | Worldpay, Inc. (auto)
@@ -100,7 +99,7 @@ id: payment-system · domain: everyday-computing · status: approved
 - jPOS (auto)
 
 ## Race condition
-- Payeezy (auto)
+- Payeezy | First Data Payeezy (auto)
 - Bambora | beanstream | bamboraapac (auto)
 - Paysafe | netbanx (auto)
 - Paystack (auto)
@@ -110,7 +109,7 @@ id: payment-system · domain: everyday-computing · status: approved
 - Fortumo (auto)
 - ISO 20022 (auto)
 - JazzCash | MobiCash (auto)
-- RuPay (auto)
+- RuPay | RuPay card (auto)
 - MobiKwik (auto)
 - BharatPe (auto)
 - bKash (auto)
@@ -141,7 +140,7 @@ id: payment-system · domain: everyday-computing · status: approved
 - FeliCa (auto)
 - Digital rupee | eRupee (auto)
 - Agentic Commerce Protocol | ACP (auto)
-- L402 (auto)
+- L402 | LSAT (auto)
 - Lynx (auto)
 - OMNY | One Metro New York (auto)
 - Opus card | Opus | Carte Opus | Montreal Metro OPUS card (auto)
@@ -284,7 +283,7 @@ id: payment-system · domain: everyday-computing · status: approved
 - Shetab | Shetab Banking System (auto)
 - BEFTN | Bangladesh Electronic Funds Transfer Network (auto)
 - SPFS | System for Transfer of Financial Messages (auto)
-- STET-CORE (auto)
+- STET-CORE | CORE (auto)
 - SFMS | Structured Financial Messaging System (auto)
 - MEPS+ | MAS Electronic Payment System | MEPS (auto)
 - Bharat Connect | BBPS | Bharat Bill Payment System (auto)
@@ -313,7 +312,7 @@ id: payment-system · domain: everyday-computing · status: approved
 - Upay (auto)
 - Vcash (auto)
 - Payanywhere (auto)
-- Wizzit (auto)
+- Wizzit | WIZZIT Bank (auto)
 - LevelUp (auto)
 - Spice Money (auto)
 - Bangla QR (auto)
@@ -648,7 +647,7 @@ id: payment-system · domain: everyday-computing · status: approved
 - BankAxept (auto)
 - Cyclos (auto)
 - DuitNow (auto)
-- EMVCo QR (auto)
+- EMVCo QR | EMV QRCPS (auto)
 - ICOCA | イコカ (auto)
 - Mastercard Agent Pay (auto)
 - NetCash (auto)
@@ -796,6 +795,7 @@ id: payment-system · domain: everyday-computing · status: approved
 - TrueMoney (auto)
 - Ualá (auto)
 - Viva Wallet | Viva Wallet Group (auto)
+- DigiCash | Ecash (auto)
 
 ## Bit Flip
 - Mondex

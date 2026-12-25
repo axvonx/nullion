@@ -30,7 +30,6 @@ id: window-manager · domain: os-systems · status: approved
 - dwm | dwm wm | dynamic window manager | sxmo-dwm (auto)
 - Niri (auto)
 - subtle (auto)
-- ratpoison (auto)
 
 ## Memory leak
 - Way Cooler (auto)
@@ -53,6 +52,7 @@ id: window-manager · domain: os-systems · status: approved
 - LeftWM (auto)
 - Weston (auto)
 - sxwm (auto)
+- ratpoison | Rat poison wm (auto)
 
 ## Heisenbug
 - CTWM | Claude's Tab Window Manager (auto)
@@ -145,7 +145,7 @@ id: window-manager · domain: os-systems · status: approved
 - catwm (auto)
 - deepin-wm | Deepin Window Manager (auto)
 - Hildon Desktop (auto)
-- CLFSWM (auto)
+- CLFSWM | Common Lisp Full Screen Window Manager (auto)
 - Guile WM (auto)
 - mcwm (auto)
 - TinyWM (auto)

@@ -101,13 +101,13 @@ id: testing-technique · domain: languages-tools · status: approved
 - Visual regression testing | Screenshot testing (auto)
 - Concurrency testing | Concurrent testing (auto)
 - Static application security testing | SAST (auto)
-- mutation testing | mutation analysis | mutation test (auto)
 
 ## Memory leak
 - symbolic execution | symbolic execution testing | symbolic evaluation | symbex (auto)
 - model checking | property checking (auto)
 - Category partition testing | categories (auto)
 - Deterministic simulation testing | DST (auto)
+- mutation testing | mutation analysis | mutation test (auto)
 
 ## Race condition
 - modified condition/decision coverage | MC/DC | MCDC testing (auto)

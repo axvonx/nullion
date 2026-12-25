@@ -35,7 +35,6 @@ id: frontend-ui-library · domain: languages-tools · status: approved
 - Element UI (auto)
 - Semi Design (auto)
 - Ionic | Ionic Framework (auto)
-- MooTools (auto)
 
 ## Memory leak
 - Nuxt | Nuxt.js (auto)
@@ -133,6 +132,7 @@ id: frontend-ui-library · domain: languages-tools · status: approved
 - Materialize | Materialize CSS (auto)
 - Lightbox (auto)
 - Cappuccino (auto)
+- MooTools (auto)
 
 ## Race condition
 - Inferno | Inferno.js (auto)
@@ -212,7 +212,7 @@ id: frontend-ui-library · domain: languages-tools · status: approved
 - Rambler (auto)
 - Ray by WeWork | Ray (auto)
 - Reshaped (auto)
-- SAP Fundamental (auto)
+- SAP Fundamental | Fundamental Styles (auto)
 - Scania Digital Design System (auto)
 - Semrush Intergalactic Design System | Intergalactic (auto)
 - Singapore Government Design System | SGDS (auto)

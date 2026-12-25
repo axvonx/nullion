@@ -182,7 +182,7 @@ id: fuzzer · domain: hardware-security-history · status: approved
 - JBroFuzz (auto)
 - malybuzz (auto)
 - spiderpig-pdffuzzer (auto)
-- taof (auto)
+- taof | The Art of Fuzzing (auto)
 - tftp-fuzz (auto)
 - uniofuzz (auto)
 - WSFuzzer (auto)

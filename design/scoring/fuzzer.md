@@ -5,12 +5,12 @@
 | tier | new | bank today | of the new, confirmed lines that disagree |
 |---|---|---|---|
 | off-by-one | 2 (1%) | 2 | 0 |
-| npe | 19 (7%) | 14 | 0 |
-| leak | 4 (2%) | 8 | 0 |
-| race | 8 (3%) | 53 | 0 |
-| heisenbug | 222 (87%) | 178 | 0 |
+| npe | 19 (7%) | 19 | 0 |
+| leak | 4 (2%) | 4 | 0 |
+| race | 8 (3%) | 8 | 0 |
+| heisenbug | 222 (87%) | 222 | 0 |
 
-Same tier as today: 195/255 (76%).
+Same tier as today: 255/255 (100%).
 
 ## Off-by-one (2)
 
@@ -30,6 +30,6 @@ Echidna 1.9 [0c 0q 3f 3208s 0p], Jazzer 1.8 [0c 0q 2f 1276s 0p], Domato 1.5 [0c 
 
 ## Heisenbug (222)
 
-LibAFL 1.9 [0c 0q 0f 0s 4p], zzuf 1.9 [0c 0q 18f 448s 0p], VUzzer 1.9 [0c 0q 0f 0s 0p], boofuzz 1.9 [0c 8q 3f 0s 0p], afl-compiler-fuzzer 1.9 [0c 0q 0f 0s 0p], tlsfuzzer 1.9 [0c 0q 1f 640s 0p], Redqueen 1.8 [0c 0q 0f 0s 0p], Eclipser 1.8 [0c 0q 0f 0s 0p], Fuzzinator 1.8 [0c 0q 0f 0s 0p], cargo-fuzz 1.8 [0c 0q 4f 0s 0p], KernelFuzzer 1.8 [0c 0q 0f 0s 0p], FuzzNG 1.8 [0c 0q 0f 0s 0p], Defensics 1.7 [0c 0q 0f 0s 2p], crashme 1.7 [0c 0q 5f 0s 0p], Driller 1.6 [0c 0q 0f 0s 0p], AFL-Pin 1.6 [0c 0q 0f 0s 0p], Shellphish Fuzzer 1.6 [0c 0q 0f 0s 0p], Mutiny Fuzzing Framework 1.6 [0c 0q 0f 0s 0p], APIFuzzer 1.6 [0c 0q 0f 0s 0p], AFLGo 1.6 [0c 0q 0f 0s 0p], beSTORM 1.6 [0c 0q 0f 0s 0p], DIFUZE 1.6 [0c 0q 0f 0s 0p], SQLancer 1.6 [0c 0q 1f 0s 3p], Crowbar 1.6 [0c 0q 0f 0s 0p], AFLFast 1.6 [0c 0q 0f 0s 0p], AFLNet 1.6 [0c 0q 0f 0s 1p], JBroFuzz 1.5 [0c 0q 1f 0s 0p], FairFuzz 1.5 [0c 0q 0f 0s 0p], Mutiny 1.5 [0c 0q 0f 0s 0p], SQLsmith 1.5 [0c 0q 5f 0s 1p], Angora 1.5 [0c 0q 0f 0s 0p], MEUZZ 1.5 [0c 0q 0f 0s 0p], Jazzer.js 1.4 [0c 0q 0f 0s 0p], KRACE 1.4 [0c 0q 0f 0s 0p], NEUZZ 1.4 [0c 0q 0f 0s 0p], uniofuzz 1.4 [0c 0q 1f 0s 0p], capfuzz 1.4 [0c 0q 1f 64s 0p], ConFuzzius 1.4 [0c 0q 0f 0s 0p], jsfunfuzz 1.4 [0c 0q 0f 0s 1p], JQF 1.4 [0c 0q 0f 0s 0p], Go native fuzzing 1.4 [0c 0q 0f 0s 0p], CollAFL 1.4 [0c 0q 0f 0s 0p], Grizzly 1.3 [0c 0q 0f 0s 0p], Fuzzotron 1.3 [0c 0q 0f 0s 0p], ContractFuzzer 1.3 [0c 0q 0f 0s 0p], Fuzz4All 1.3 [0c 0q 0f 0s 0p], easyfuzzer 1.3 [0c 0q 1f 0s 0p], Razzer 1.3 [0c 0q 0f 0s 0p], SGFuzz 1.3 [0c 0q 0f 0s 0p], MiniFuzz 1.3 [0c 0q 0f 0s 0p], HyperCube 1.3 [0c 0q 4f 0s 0p], python-afl 1.2 [0c 0q 0f 0s 1p], T-Fuzz 1.2 [0c 0q 0f 0s 0p], Fluffy 1.2 [0c 0q 1f 0s 0p], Skyfire 1.2 [0c 0q 0f 0s 0p], IOCTL Fuzzer 1.2 [0c 0q 0f 0s 0p], Matryoshka 1.2 [0c 0q 0f 0s 0p], GraphicsFuzz 1.2 [0c 0q 0f 0s 0p], WINNIE 1.2 [0c 0q 0f 0s 0p], EvoMaster 1.2 [0c 0q 0f 0s 0p] ...
+LibAFL 1.9 [0c 0q 0f 0s 4p], zzuf 1.9 [0c 0q 18f 448s 0p], VUzzer 1.9 [0c 0q 0f 0s 0p], boofuzz 1.9 [0c 8q 3f 0s 0p], afl-compiler-fuzzer 1.9 [0c 0q 0f 0s 0p], tlsfuzzer 1.9 [0c 0q 1f 640s 0p], Redqueen 1.8 [0c 0q 0f 0s 0p], Eclipser 1.8 [0c 0q 0f 0s 0p], cargo-fuzz 1.8 [0c 0q 4f 0s 0p], Fuzzinator 1.8 [0c 0q 0f 0s 0p], KernelFuzzer 1.8 [0c 0q 0f 0s 0p], FuzzNG 1.8 [0c 0q 0f 0s 0p], Defensics 1.7 [0c 0q 0f 0s 2p], crashme 1.7 [0c 0q 5f 0s 0p], Driller 1.6 [0c 0q 0f 0s 0p], Mutiny Fuzzing Framework 1.6 [0c 0q 0f 0s 0p], AFL-Pin 1.6 [0c 0q 0f 0s 0p], Shellphish Fuzzer 1.6 [0c 0q 0f 0s 0p], APIFuzzer 1.6 [0c 0q 0f 0s 0p], AFLGo 1.6 [0c 0q 0f 0s 0p], DIFUZE 1.6 [0c 0q 0f 0s 0p], beSTORM 1.6 [0c 0q 0f 0s 0p], SQLancer 1.6 [0c 0q 1f 0s 3p], AFLFast 1.6 [0c 0q 0f 0s 0p], AFLNet 1.6 [0c 0q 0f 0s 1p], Crowbar 1.6 [0c 0q 0f 0s 0p], JBroFuzz 1.5 [0c 0q 1f 0s 0p], FairFuzz 1.5 [0c 0q 0f 0s 0p], Mutiny 1.5 [0c 0q 0f 0s 0p], SQLsmith 1.5 [0c 0q 5f 0s 1p], Angora 1.5 [0c 0q 0f 0s 0p], MEUZZ 1.5 [0c 0q 0f 0s 0p], KRACE 1.4 [0c 0q 0f 0s 0p], Jazzer.js 1.4 [0c 0q 0f 0s 0p], NEUZZ 1.4 [0c 0q 0f 0s 0p], uniofuzz 1.4 [0c 0q 1f 0s 0p], capfuzz 1.4 [0c 0q 1f 64s 0p], jsfunfuzz 1.4 [0c 0q 0f 0s 1p], ConFuzzius 1.4 [0c 0q 0f 0s 0p], JQF 1.4 [0c 0q 0f 0s 0p], Go native fuzzing 1.4 [0c 0q 0f 0s 0p], CollAFL 1.4 [0c 0q 0f 0s 0p], Grizzly 1.3 [0c 0q 0f 0s 0p], Fuzzotron 1.3 [0c 0q 0f 0s 0p], ContractFuzzer 1.3 [0c 0q 0f 0s 0p], easyfuzzer 1.3 [0c 0q 1f 0s 0p], Fuzz4All 1.3 [0c 0q 0f 0s 0p], Razzer 1.3 [0c 0q 0f 0s 0p], SGFuzz 1.3 [0c 0q 0f 0s 0p], HyperCube 1.3 [0c 0q 4f 0s 0p], MiniFuzz 1.3 [0c 0q 0f 0s 0p], python-afl 1.2 [0c 0q 0f 0s 1p], T-Fuzz 1.2 [0c 0q 0f 0s 0p], Skyfire 1.2 [0c 0q 0f 0s 0p], Fluffy 1.2 [0c 0q 1f 0s 0p], IOCTL Fuzzer 1.2 [0c 0q 0f 0s 0p], Matryoshka 1.2 [0c 0q 0f 0s 0p], WINNIE 1.2 [0c 0q 0f 0s 0p], GraphicsFuzz 1.2 [0c 0q 0f 0s 0p], EvoMaster 1.2 [0c 0q 0f 0s 0p] ...
 
 `*` = Haiku's level (Jev's confidence was low); `^` = lifted into Null pointer exception by evidence {'clicks': 30000, 'se': 1000, 'stars': 20000}. [clicks/month, Stack Exchange questions, distro families, GitHub stars, Hacker News people]

@@ -48,7 +48,6 @@ id: test-framework · domain: languages-tools · status: approved
 - MOxUnit (auto)
 - PRUnit (auto)
 - Speclj (auto)
-- QuickCheck | Haskell QuickCheck (auto)
 
 ## Memory leak
 - Hspec | hspec-core (auto)
@@ -135,6 +134,7 @@ id: test-framework · domain: languages-tools · status: approved
 - Expectations (auto)
 - TestStand | NI TestStand (auto)
 - Athena | https://athena-oss.github.io/ (auto)
+- QuickCheck | Haskell QuickCheck (auto)
 
 ## Race condition
 - SmallCheck (auto)

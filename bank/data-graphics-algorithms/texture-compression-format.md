@@ -22,7 +22,6 @@ id: texture-compression-format · domain: data-graphics-algorithms · status: ap
 ## Race condition
 - Basis Universal | BasisU (auto)
 - Color Cell Compression | CCC (auto)
-- PowerVR VQ (auto)
 
 ## Heisenbug
 - S2TC | Super Simple Texture Compression (auto)
@@ -72,6 +71,7 @@ id: texture-compression-format · domain: data-graphics-algorithms · status: ap
 - PACKMAN | PACKMAN texture compression (auto)
 - UASTC HDR (auto)
 - Xbox 360 CTX1 (auto)
+- PowerVR VQ (auto)
 
 ## Bit Flip
 - FXT1

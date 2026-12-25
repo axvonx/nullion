@@ -39,6 +39,7 @@ id: video-codec · domain: data-graphics-algorithms · status: approved
 - RemoteFX | RFX | Microsoft RemoteFX (auto)
 - PyroWave (auto)
 - R10K | AV_CODEC_ID_R10K (auto)
+- Blackbird | Blackbird FORscene | Blackbird FORscene video codec | Firebird | Firebird [ 65 ] Original FORscene video codec (auto)
 
 ## Heisenbug
 - 4X Movie | 4XM (auto)
@@ -248,7 +249,6 @@ id: video-codec · domain: data-graphics-algorithms · status: approved
 - Turing codec (auto)
 - VDOWave (auto)
 - AVIzlib LCL (auto)
-- Blackbird | Blackbird FORscene | Blackbird FORscene video codec | Firebird | Firebird [ 65 ] Original FORscene video codec (auto)
 - CAI Format (auto)
 - FFavs (auto)
 - FastCodec (auto)

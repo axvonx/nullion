@@ -88,7 +88,6 @@ id: design-principle · domain: languages-tools · status: approved
 - Rule of Three | Apply the Rule of three (auto)
 - Parse, don't validate (auto)
 - Local-first software (auto)
-- Broken Windows | OpenSource: Joy of Programming - The Broken Window Theory (auto)
 
 ## Race condition
 - Gall's law (auto)
@@ -155,6 +154,7 @@ id: design-principle · domain: languages-tools · status: approved
 - Rule of repair (auto)
 - Rule of silence (auto)
 - Zero-overhead principle (auto)
+- Broken Windows | OpenSource: Joy of Programming - The Broken Window Theory (auto)
 
 ## Bit Flip
 - Mechanical sympathy

@@ -19,7 +19,6 @@ id: game-engine · domain: data-graphics-algorithms · status: approved
 - Quake engine (auto)
 - Roblox | Dynablocks | Dynablox | LuoBu (auto)
 - GDevelop | Game Develop (auto)
-- SCUMM (auto)
 
 ## Memory leak
 - Construct | Construct 3 | Construct 2 | Scirra Construct | Construct (game engine) (auto)
@@ -105,6 +104,7 @@ id: game-engine · domain: data-graphics-algorithms · status: approved
 - HaxePunk (auto)
 - KorGE (auto)
 - Citrus Engine | Citrus (auto)
+- SCUMM (auto)
 
 ## Heisenbug
 - Groovie (auto)

@@ -22,7 +22,6 @@ id: hypervisor · domain: hardware-security-history · status: approved
 - Proxmox Virtual Environment | PVE (auto)
 - Microsoft Hyper-V Server (auto)
 - Proxmox VE | Proxmox (auto)
-- bhyve | FreeBSD bhyve (auto)
 
 ## Memory leak
 - Windows Virtual PC | Virtual PC | Microsoft Virtual PC | Connectix Virtual PC | Virtual PC 2007 (auto)
@@ -172,6 +171,7 @@ id: hypervisor · domain: hardware-security-history · status: approved
 - EmbeddedXEN (auto)
 - UTM (auto)
 - BitVisor (auto)
+- bhyve | FreeBSD bhyve (auto)
 
 ## Bit Flip
 - Denali

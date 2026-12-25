@@ -29,7 +29,6 @@ id: combinatorial-optimization-heuristic · domain: data-graphics-algorithms · 
 - Earliest due date (EDD) | earliest due date (auto)
 - Best-fit bin packing (auto)
 - Backtracking Search Algorithm | BSA (auto)
-- firefly algorithm (auto)
 
 ## Memory leak
 - Differential Evolution (auto)
@@ -279,6 +278,7 @@ id: combinatorial-optimization-heuristic · domain: data-graphics-algorithms · 
 - Nearest insertion (auto)
 - Parallel tempering | replica exchange (auto)
 - Sweep algorithm (auto)
+- firefly algorithm (auto)
 
 ## Bit Flip
 - min-conflicts heuristic

@@ -9118,5 +9118,3753 @@
  "IBM 1130 DMS": {
   "score": 0.25,
   "confidence": 0.88
+ },
+ "Unikraft": {
+  "score": 0.65,
+  "confidence": 0.68
+ },
+ "OP-TEE": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "2BSD": {
+  "score": 0.26,
+  "confidence": 0.88
+ },
+ "3BSD": {
+  "score": 0.77,
+  "confidence": 0.6
+ },
+ "4BSD": {
+  "score": 1.04,
+  "confidence": 0.64
+ },
+ "Rump kernel": {
+  "score": 0.37,
+  "confidence": 0.82
+ },
+ "Asterinas": {
+  "score": 0.51,
+  "confidence": 0.76
+ },
+ "MicroVMS": {
+  "score": 0.6,
+  "confidence": 0.73
+ },
+ "Mimosa": {
+  "score": 0.44,
+  "confidence": 0.76
+ },
+ "OPUS5": {
+  "score": 0.32,
+  "confidence": 0.86
+ },
+ "Onix": {
+  "score": 0.73,
+  "confidence": 0.64
+ },
+ "PotatOS": {
+  "score": 0.57,
+  "confidence": 0.7
+ },
+ "Tilck": {
+  "score": 0.87,
+  "confidence": 0.67
+ },
+ "Tribblix": {
+  "score": 0.35,
+  "confidence": 0.83
+ },
+ "IBM 7040/7044 Operating System": {
+  "score": 0.1,
+  "confidence": 0.96
+ },
+ "HT-11": {
+  "score": 0.21,
+  "confidence": 0.9
+ },
+ "Managarm": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "Micrium OS": {
+  "score": 0.64,
+  "confidence": 0.7
+ },
+ "RCA TSOS": {
+  "score": 0.16,
+  "confidence": 0.93
+ },
+ "TI-RTOS Kernel": {
+  "score": 0.77,
+  "confidence": 0.72
+ },
+ "UniProton": {
+  "score": 0.31,
+  "confidence": 0.84
+ },
+ "VM/IX": {
+  "score": 0.45,
+  "confidence": 0.78
+ },
+ "μC/OS-II": {
+  "score": 1.15,
+  "confidence": 0.68
+ },
+ "539kernel": {
+  "score": 0.43,
+  "confidence": 0.8
+ },
+ "AUSAM": {
+  "score": 0.54,
+  "confidence": 0.71
+ },
+ "Debian": {
+  "score": 3.39,
+  "confidence": 0.54
+ },
+ "Manjaro": {
+  "score": 2.12,
+  "confidence": 0.66
+ },
+ "Omarchy": {
+  "score": 0.43,
+  "confidence": 0.77
+ },
+ "IX": {
+  "score": 1.99,
+  "confidence": 0.27
+ },
+ "SUNIX": {
+  "score": 2.16,
+  "confidence": 0.19
+ },
+ "Plan 9": {
+  "score": 1.44,
+  "confidence": 0.6
+ },
+ "Windows Mobile 6": {
+  "score": 1.71,
+  "confidence": 0.54
+ },
+ "PebbleOS": {
+  "score": 0.82,
+  "confidence": 0.76
+ },
+ "Pop!_OS": {
+  "score": 1.9,
+  "confidence": 0.7
+ },
+ "Mbed OS": {
+  "score": 1.03,
+  "confidence": 0.75
+ },
+ "Unraid": {
+  "score": 1.42,
+  "confidence": 0.68
+ },
+ "Emerald": {
+  "score": 0.46,
+  "confidence": 0.8
+ },
+ "OmniOS": {
+  "score": 0.76,
+  "confidence": 0.73
+ },
+ "System/32": {
+  "score": 1.2,
+  "confidence": 0.6
+ },
+ "Zeus": {
+  "score": 0.72,
+  "confidence": 0.64
+ },
+ "Pintos": {
+  "score": 1.63,
+  "confidence": 0.5
+ },
+ "Quasar": {
+  "score": 0.39,
+  "confidence": 0.8
+ },
+ "Serena": {
+  "score": 0.68,
+  "confidence": 0.63
+ },
+ "Exokernel": {
+  "score": 1.03,
+  "confidence": 0.5
+ },
+ "Junos OS": {
+  "score": 1.01,
+  "confidence": 0.74
+ },
+ "Mongoose OS": {
+  "score": 0.75,
+  "confidence": 0.75
+ },
+ "IodeOS": {
+  "score": 0.39,
+  "confidence": 0.82
+ },
+ "Pluto": {
+  "score": 1.13,
+  "confidence": 0.42
+ },
+ "Urbit": {
+  "score": 0.8,
+  "confidence": 0.72
+ },
+ "colorForth": {
+  "score": 0.32,
+  "confidence": 0.84
+ },
+ "ANALIX": {
+  "score": 0.39,
+  "confidence": 0.8
+ },
+ "AOS Lite": {
+  "score": 0.26,
+  "confidence": 0.87
+ },
+ "AOS Reno": {
+  "score": 0.29,
+  "confidence": 0.87
+ },
+ "ARMOS": {
+  "score": 0.31,
+  "confidence": 0.86
+ },
+ "ATOS": {
+  "score": 1.05,
+  "confidence": 0.48
+ },
+ "AVM/EF": {
+  "score": 0.31,
+  "confidence": 0.86
+ },
+ "AdaOS": {
+  "score": 0.28,
+  "confidence": 0.88
+ },
+ "Aero": {
+  "score": 0.84,
+  "confidence": 0.59
+ },
+ "Agnix": {
+  "score": 0.33,
+  "confidence": 0.84
+ },
+ "Aksel": {
+  "score": 0.32,
+  "confidence": 0.84
+ },
+ "Aleph": {
+  "score": 0.58,
+  "confidence": 0.7
+ },
+ "Amethyst": {
+  "score": 0.33,
+  "confidence": 0.86
+ },
+ "AmigaOS XL": {
+  "score": 0.4,
+  "confidence": 0.8
+ },
+ "Amithlon": {
+  "score": 0.43,
+  "confidence": 0.79
+ },
+ "Angel": {
+  "score": 0.44,
+  "confidence": 0.78
+ },
+ "AquariusOS": {
+  "score": 0.22,
+  "confidence": 0.92
+ },
+ "Aqueous": {
+  "score": 0.45,
+  "confidence": 0.79
+ },
+ "AquilaOS": {
+  "score": 0.3,
+  "confidence": 0.88
+ },
+ "Arax OS": {
+  "score": 0.24,
+  "confidence": 0.9
+ },
+ "Arcrascent OS": {
+  "score": 0.21,
+  "confidence": 0.92
+ },
+ "ArcticCore": {
+  "score": 0.26,
+  "confidence": 0.88
+ },
+ "Ares": {
+  "score": 0.47,
+  "confidence": 0.76
+ },
+ "ArvernsOS": {
+  "score": 0.19,
+  "confidence": 0.94
+ },
+ "AscendereOS": {
+  "score": 0.11,
+  "confidence": 0.97
+ },
+ "AspireOS": {
+  "score": 0.21,
+  "confidence": 0.92
+ },
+ "OS/4 for 9000 series": {
+  "score": 0.29,
+  "confidence": 0.86
+ },
+ "SRI-NOSC Unix": {
+  "score": 0.42,
+  "confidence": 0.82
+ },
+ "IX/370": {
+  "score": 0.68,
+  "confidence": 0.66
+ },
+ "Ultrix-11": {
+  "score": 0.33,
+  "confidence": 0.84
+ },
+ "Novell \"SuperNOS": {
+  "score": 0.48,
+  "confidence": 0.76
+ },
+ "Interdata 7/32 Unix": {
+  "score": 0.22,
+  "confidence": 0.9
+ },
+ "nsys kernel": {
+  "score": 0.27,
+  "confidence": 0.9
+ },
+ "V7M": {
+  "score": 0.45,
+  "confidence": 0.78
+ },
+ "Aleph kernel": {
+  "score": 0.42,
+  "confidence": 0.8
+ },
+ "ICL Direct Machine Environment": {
+  "score": 0.12,
+  "confidence": 0.95
+ },
+ "MicroEmpix": {
+  "score": 1.39,
+  "confidence": 0.3
+ },
+ "ND-COSMOS": {
+  "score": 0.31,
+  "confidence": 0.88
+ },
+ "VP/MS": {
+  "score": 1.05,
+  "confidence": 0.47
+ },
+ "MERLIN": {
+  "score": 0.28,
+  "confidence": 0.86
+ },
+ "MOSIX": {
+  "score": 0.4,
+  "confidence": 0.82
+ },
+ "μC/OS-III": {
+  "score": 0.82,
+  "confidence": 0.73
+ },
+ "10biForthOS": {
+  "score": 0.13,
+  "confidence": 0.94
+ },
+ "1tgr Rust OS": {
+  "score": 0.59,
+  "confidence": 0.72
+ },
+ "9ferno": {
+  "score": 0.71,
+  "confidence": 0.64
+ },
+ "ABCenix": {
+  "score": 0.73,
+  "confidence": 0.63
+ },
+ "AL/1": {
+  "score": 0.41,
+  "confidence": 0.82
+ },
+ "ALMOS": {
+  "score": 0.46,
+  "confidence": 0.79
+ },
+ "ALMOS-MKH": {
+  "score": 0.19,
+  "confidence": 0.91
+ },
+ "AMBOSS": {
+  "score": 0.27,
+  "confidence": 0.86
+ },
+ "AMOS/L": {
+  "score": 0.28,
+  "confidence": 0.88
+ },
+ "COQOS": {
+  "score": 1.04,
+  "confidence": 0.45
+ },
+ "COS-PSA": {
+  "score": 0.23,
+  "confidence": 0.9
+ },
+ "COS/MT": {
+  "score": 0.36,
+  "confidence": 0.82
+ },
+ "CP/A": {
+  "score": 1.06,
+  "confidence": 0.68
+ },
+ "CP/CSS": {
+  "score": 0.63,
+  "confidence": 0.68
+ },
+ "CP/K": {
+  "score": 1.61,
+  "confidence": 0.53
+ },
+ "CP/KC": {
+  "score": 1.32,
+  "confidence": 0.56
+ },
+ "CP/L": {
+  "score": 1.6,
+  "confidence": 0.56
+ },
+ "CP/Z": {
+  "score": 1.21,
+  "confidence": 0.66
+ },
+ "CPC-OS": {
+  "score": 0.36,
+  "confidence": 0.82
+ },
+ "CPIX": {
+  "score": 0.32,
+  "confidence": 0.85
+ },
+ "CPM-FDE": {
+  "score": 0.3,
+  "confidence": 0.86
+ },
+ "CSOC": {
+  "score": 0.54,
+  "confidence": 0.72
+ },
+ "CX/RT": {
+  "score": 0.37,
+  "confidence": 0.84
+ },
+ "CX/SX": {
+  "score": 0.49,
+  "confidence": 0.75
+ },
+ "CXOs": {
+  "score": 0.63,
+  "confidence": 0.7
+ },
+ "Cal TSS": {
+  "score": 0.32,
+  "confidence": 0.86
+ },
+ "CatK": {
+  "score": 0.65,
+  "confidence": 0.66
+ },
+ "Cedille": {
+  "score": 0.33,
+  "confidence": 0.84
+ },
+ "Chios": {
+  "score": 0.71,
+  "confidence": 0.63
+ },
+ "ChoacuryOS": {
+  "score": 0.25,
+  "confidence": 0.89
+ },
+ "ClassiOS": {
+  "score": 0.71,
+  "confidence": 0.62
+ },
+ "Clicker32": {
+  "score": 0.34,
+  "confidence": 0.85
+ },
+ "CombOS": {
+  "score": 0.24,
+  "confidence": 0.91
+ },
+ "Concurrent CP/M-80": {
+  "score": 0.38,
+  "confidence": 0.83
+ },
+ "Consensys Unix": {
+  "score": 0.59,
+  "confidence": 0.7
+ },
+ "Crocos": {
+  "score": 0.52,
+  "confidence": 0.76
+ },
+ "CuBit": {
+  "score": 0.47,
+  "confidence": 0.76
+ },
+ "CuriOS": {
+  "score": 0.67,
+  "confidence": 0.7
+ },
+ "Cute!": {
+  "score": 0.82,
+  "confidence": 0.6
+ },
+ "CyanOS": {
+  "score": 0.24,
+  "confidence": 0.9
+ },
+ "DAC": {
+  "score": 0.75,
+  "confidence": 0.64
+ },
+ "DCC-IX": {
+  "score": 1.13,
+  "confidence": 0.43
+ },
+ "DCP": {
+  "score": 0.51,
+  "confidence": 0.74
+ },
+ "DECtape Library System": {
+  "score": 0.06,
+  "confidence": 0.98
+ },
+ "DEX Extensible operating system": {
+  "score": 0.62,
+  "confidence": 0.71
+ },
+ "DG SOS": {
+  "score": 0.26,
+  "confidence": 0.88
+ },
+ "DIPOS": {
+  "score": 0.49,
+  "confidence": 0.74
+ },
+ "DISTRIX": {
+  "score": 0.55,
+  "confidence": 0.72
+ },
+ "DL-DOS": {
+  "score": 0.45,
+  "confidence": 0.78
+ },
+ "DMERT": {
+  "score": 1.02,
+  "confidence": 0.5
+ },
+ "DOS-PSA": {
+  "score": 0.57,
+  "confidence": 0.7
+ },
+ "DOS/ES": {
+  "score": 2.15,
+  "confidence": 0.21
+ },
+ "DOS/RV": {
+  "score": 1.46,
+  "confidence": 0.27
+ },
+ "DSD": {
+  "score": 0.39,
+  "confidence": 0.8
+ },
+ "Daintree": {
+  "score": 0.35,
+  "confidence": 0.82
+ },
+ "Dancy": {
+  "score": 0.35,
+  "confidence": 0.82
+ },
+ "Darbat": {
+  "score": 0.68,
+  "confidence": 0.62
+ },
+ "DawnOS": {
+  "score": 0.21,
+  "confidence": 0.92
+ },
+ "Dennix": {
+  "score": 1.03,
+  "confidence": 0.47
+ },
+ "Astral": {
+  "score": 0.43,
+  "confidence": 0.76
+ },
+ "Atari Unix": {
+  "score": 0.19,
+  "confidence": 0.9
+ },
+ "AurOS": {
+  "score": 0.4,
+  "confidence": 0.8
+ },
+ "BCU880": {
+  "score": 0.2,
+  "confidence": 0.92
+ },
+ "BKY": {
+  "score": 0.38,
+  "confidence": 0.82
+ },
+ "BOS1810": {
+  "score": 0.38,
+  "confidence": 0.83
+ },
+ "BRL Unix": {
+  "score": 0.47,
+  "confidence": 0.76
+ },
+ "BROS": {
+  "score": 1.57,
+  "confidence": 0.19
+ },
+ "BRiX": {
+  "score": 0.52,
+  "confidence": 0.77
+ },
+ "BS-M": {
+  "score": 1.08,
+  "confidence": 0.46
+ },
+ "BS3": {
+  "score": 0.1,
+  "confidence": 0.96
+ },
+ "BS600": {
+  "score": 0.36,
+  "confidence": 0.85
+ },
+ "Baget RTOS": {
+  "score": 0.65,
+  "confidence": 0.68
+ },
+ "BagrOS-4000": {
+  "score": 0.15,
+  "confidence": 0.96
+ },
+ "Banan-OS": {
+  "score": 0.33,
+  "confidence": 0.84
+ },
+ "Beelzebub": {
+  "score": 0.66,
+  "confidence": 0.68
+ },
+ "Biscuit": {
+  "score": 0.65,
+  "confidence": 0.66
+ },
+ "BleskOS": {
+  "score": 0.22,
+  "confidence": 0.89
+ },
+ "Blue Jay": {
+  "score": 0.56,
+  "confidence": 0.71
+ },
+ "BoneOS": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "BonnyDOS/286": {
+  "score": 0.19,
+  "confidence": 0.92
+ },
+ "BoxOS": {
+  "score": 0.33,
+  "confidence": 0.82
+ },
+ "Bunnix": {
+  "score": 0.37,
+  "confidence": 0.84
+ },
+ "CAOS": {
+  "score": 0.38,
+  "confidence": 0.82
+ },
+ "CCOS": {
+  "score": 0.64,
+  "confidence": 0.68
+ },
+ "Digix": {
+  "score": 0.41,
+  "confidence": 0.81
+ },
+ "DilOS": {
+  "score": 0.43,
+  "confidence": 0.8
+ },
+ "Distaff": {
+  "score": 0.24,
+  "confidence": 0.9
+ },
+ "DiyOS": {
+  "score": 0.37,
+  "confidence": 0.84
+ },
+ "DreamOS": {
+  "score": 0.32,
+  "confidence": 0.86
+ },
+ "Dynacube": {
+  "score": 0.22,
+  "confidence": 0.92
+ },
+ "E1 Distributed OS": {
+  "score": 0.39,
+  "confidence": 0.82
+ },
+ "E2 Linux": {
+  "score": 0.82,
+  "confidence": 0.58
+ },
+ "EDIX": {
+  "score": 0.37,
+  "confidence": 0.84
+ },
+ "EDOS-MSO": {
+  "score": 0.25,
+  "confidence": 0.9
+ },
+ "EIEX": {
+  "score": 1.21,
+  "confidence": 0.41
+ },
+ "ENIX": {
+  "score": 0.45,
+  "confidence": 0.8
+ },
+ "ETOS": {
+  "score": 0.53,
+  "confidence": 0.74
+ },
+ "EUROS RTOS": {
+  "score": 0.46,
+  "confidence": 0.77
+ },
+ "Ekush OS": {
+  "score": 0.37,
+  "confidence": 0.83
+ },
+ "Enterprise OS": {
+  "score": 0.73,
+  "confidence": 0.64
+ },
+ "Enterprise Storage OS": {
+  "score": 0.39,
+  "confidence": 0.82
+ },
+ "Esix Unix": {
+  "score": 0.7,
+  "confidence": 0.66
+ },
+ "Eurix/Generics Unix": {
+  "score": 0.27,
+  "confidence": 0.87
+ },
+ "Excelsior": {
+  "score": 0.75,
+  "confidence": 0.65
+ },
+ "ExectOS": {
+  "score": 0.4,
+  "confidence": 0.82
+ },
+ "FACOM MCP": {
+  "score": 0.19,
+  "confidence": 0.9
+ },
+ "FACOM MONITOR": {
+  "score": 0.17,
+  "confidence": 0.92
+ },
+ "FOR:PRO": {
+  "score": 0.58,
+  "confidence": 0.7
+ },
+ "FRANK OS": {
+  "score": 0.29,
+  "confidence": 0.86
+ },
+ "FROST": {
+  "score": 0.52,
+  "confidence": 0.75
+ },
+ "FTX": {
+  "score": 0.55,
+  "confidence": 0.71
+ },
+ "FlachsOS": {
+  "score": 0.33,
+  "confidence": 0.82
+ },
+ "FlorenceOS": {
+  "score": 0.2,
+  "confidence": 0.93
+ },
+ "Fomos": {
+  "score": 0.39,
+  "confidence": 0.82
+ },
+ "Fontac Monitor": {
+  "score": 0.49,
+  "confidence": 0.74
+ },
+ "ForthOS": {
+  "score": 0.31,
+  "confidence": 0.84
+ },
+ "Fotix": {
+  "score": 1.17,
+  "confidence": 0.43
+ },
+ "Foton": {
+  "score": 0.7,
+  "confidence": 0.64
+ },
+ "Free95": {
+  "score": 0.69,
+  "confidence": 0.68
+ },
+ "FreeOSEK": {
+  "score": 0.37,
+  "confidence": 0.82
+ },
+ "Freeunix": {
+  "score": 0.78,
+  "confidence": 0.6
+ },
+ "Fudge": {
+  "score": 0.32,
+  "confidence": 0.85
+ },
+ "Funk": {
+  "score": 0.74,
+  "confidence": 0.64
+ },
+ "Fusion OS": {
+  "score": 0.4,
+  "confidence": 0.8
+ },
+ "GAMMA-11": {
+  "score": 0.26,
+  "confidence": 0.9
+ },
+ "GOS/VS": {
+  "score": 0.27,
+  "confidence": 0.88
+ },
+ "GeekOS": {
+  "score": 0.51,
+  "confidence": 0.76
+ },
+ "Genesis": {
+  "score": 1.08,
+  "confidence": 0.45
+ },
+ "Genix": {
+  "score": 0.84,
+  "confidence": 0.6
+ },
+ "GiX": {
+  "score": 1.03,
+  "confidence": 0.49
+ },
+ "Ginger OS": {
+  "score": 0.29,
+  "confidence": 0.85
+ },
+ "Gloire": {
+  "score": 0.34,
+  "confidence": 0.82
+ },
+ "Gnuppix GNU/Hurd-L4": {
+  "score": 0.31,
+  "confidence": 0.86
+ },
+ "Gopher OS": {
+  "score": 0.33,
+  "confidence": 0.84
+ },
+ "Gramado": {
+  "score": 0.37,
+  "confidence": 0.82
+ },
+ "Gubernatrix": {
+  "score": 0.24,
+  "confidence": 0.88
+ },
+ "HCR Unix": {
+  "score": 0.64,
+  "confidence": 0.68
+ },
+ "HEP-UPX": {
+  "score": 0.25,
+  "confidence": 0.9
+ },
+ "HP-RT": {
+  "score": 0.45,
+  "confidence": 0.78
+ },
+ "HPBSD": {
+  "score": 0.68,
+  "confidence": 0.66
+ },
+ "Hitachi OSF/1-MJ": {
+  "score": 0.15,
+  "confidence": 0.94
+ },
+ "Hiweed": {
+  "score": 0.49,
+  "confidence": 0.75
+ },
+ "Hoho": {
+  "score": 0.56,
+  "confidence": 0.74
+ },
+ "Honor Band OS": {
+  "score": 0.32,
+  "confidence": 0.86
+ },
+ "Hoshi": {
+  "score": 0.45,
+  "confidence": 0.76
+ },
+ "Hurricane": {
+  "score": 0.75,
+  "confidence": 0.64
+ },
+ "HypnoticOS": {
+  "score": 0.27,
+  "confidence": 0.84
+ },
+ "IBM 1410/7010 Operating System": {
+  "score": 0.13,
+  "confidence": 0.95
+ },
+ "IBOX": {
+  "score": 0.5,
+  "confidence": 0.76
+ },
+ "ICOS": {
+  "score": 0.62,
+  "confidence": 0.68
+ },
+ "IDA": {
+  "score": 0.55,
+  "confidence": 0.74
+ },
+ "IM/370": {
+  "score": 0.42,
+  "confidence": 0.81
+ },
+ "INOS": {
+  "score": 0.85,
+  "confidence": 0.61
+ },
+ "IOP OS": {
+  "score": 0.38,
+  "confidence": 0.78
+ },
+ "IOS U": {
+  "score": 1.85,
+  "confidence": 0.31
+ },
+ "IS/1": {
+  "score": 0.51,
+  "confidence": 0.75
+ },
+ "IS/M": {
+  "score": 0.64,
+  "confidence": 0.68
+ },
+ "ITOS": {
+  "score": 0.73,
+  "confidence": 0.64
+ },
+ "IanOS": {
+  "score": 0.19,
+  "confidence": 0.92
+ },
+ "Idylla OS": {
+  "score": 0.23,
+  "confidence": 0.88
+ },
+ "Iguana/Wombat OS": {
+  "score": 0.29,
+  "confidence": 0.86
+ },
+ "Iiumos": {
+  "score": 1.07,
+  "confidence": 0.46
+ },
+ "Illumian": {
+  "score": 0.33,
+  "confidence": 0.85
+ },
+ "Interim OS": {
+  "score": 0.32,
+  "confidence": 0.85
+ },
+ "IronWare": {
+  "score": 0.33,
+  "confidence": 0.86
+ },
+ "Ironclad": {
+  "score": 0.35,
+  "confidence": 0.84
+ },
+ "J/MultiJob": {
+  "score": 0.27,
+  "confidence": 0.88
+ },
+ "JAMB": {
+  "score": 0.52,
+  "confidence": 0.73
+ },
+ "JS-OS": {
+  "score": 0.38,
+  "confidence": 0.8
+ },
+ "JSD/OS": {
+  "score": 0.3,
+  "confidence": 0.84
+ },
+ "JSLK": {
+  "score": 0.45,
+  "confidence": 0.77
+ },
+ "JaeOS": {
+  "score": 0.22,
+  "confidence": 0.92
+ },
+ "Jimix OS": {
+  "score": 0.32,
+  "confidence": 0.82
+ },
+ "JonOS": {
+  "score": 0.23,
+  "confidence": 0.9
+ },
+ "K8918-OS": {
+  "score": 0.19,
+  "confidence": 0.88
+ },
+ "KI-TELNEX": {
+  "score": 0.51,
+  "confidence": 0.76
+ },
+ "KLIKA-OS": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "Kitten": {
+  "score": 0.79,
+  "confidence": 0.59
+ },
+ "Klinux": {
+  "score": 0.89,
+  "confidence": 0.53
+ },
+ "Kora OS": {
+  "score": 0.24,
+  "confidence": 0.91
+ },
+ "Kosar OS": {
+  "score": 0.25,
+  "confidence": 0.88
+ },
+ "KripayaOS": {
+  "score": 0.2,
+  "confidence": 0.93
+ },
+ "Kwast": {
+  "score": 0.29,
+  "confidence": 0.84
+ },
+ "L4Ka::Hazelnut": {
+  "score": 0.34,
+  "confidence": 0.85
+ },
+ "LAP": {
+  "score": 1.03,
+  "confidence": 0.46
+ },
+ "LAP6-DIAL": {
+  "score": 0.21,
+  "confidence": 0.92
+ },
+ "LF OS": {
+  "score": 1.37,
+  "confidence": 0.31
+ },
+ "LSX": {
+  "score": 0.51,
+  "confidence": 0.76
+ },
+ "Lambda OS": {
+  "score": 0.3,
+  "confidence": 0.86
+ },
+ "Lateral": {
+  "score": 0.54,
+  "confidence": 0.73
+ },
+ "LemonOS": {
+  "score": 0.24,
+  "confidence": 0.91
+ },
+ "Lenovo RTOS": {
+  "score": 0.25,
+  "confidence": 0.88
+ },
+ "Lilos": {
+  "score": 1.16,
+  "confidence": 0.57
+ },
+ "LionsOS": {
+  "score": 0.44,
+  "confidence": 0.8
+ },
+ "LiteBox": {
+  "score": 0.31,
+  "confidence": 0.86
+ },
+ "LorenOS": {
+  "score": 0.28,
+  "confidence": 0.85
+ },
+ "LowEST Kernel OS": {
+  "score": 0.81,
+  "confidence": 0.6
+ },
+ "Lycoris Desktop": {
+  "score": 0.55,
+  "confidence": 0.72
+ },
+ "Lyre": {
+  "score": 0.41,
+  "confidence": 0.81
+ },
+ "M3": {
+  "score": 1.12,
+  "confidence": 0.44
+ },
+ "MAI Basic Four": {
+  "score": 0.26,
+  "confidence": 0.87
+ },
+ "MARK series": {
+  "score": 0.46,
+  "confidence": 0.76
+ },
+ "MARTOS": {
+  "score": 0.57,
+  "confidence": 0.7
+ },
+ "MARTOS-K": {
+  "score": 0.37,
+  "confidence": 0.8
+ },
+ "MAX": {
+  "score": 0.49,
+  "confidence": 0.76
+ },
+ "MAXION/OS": {
+  "score": 0.31,
+  "confidence": 0.84
+ },
+ "MDOS/MIDAS": {
+  "score": 0.25,
+  "confidence": 0.88
+ },
+ "MEOS": {
+  "score": 0.49,
+  "confidence": 0.75
+ },
+ "MFA-CPA": {
+  "score": 0.36,
+  "confidence": 0.81
+ },
+ "MINIX4RT": {
+  "score": 0.38,
+  "confidence": 0.82
+ },
+ "MINTIA": {
+  "score": 0.56,
+  "confidence": 0.74
+ },
+ "MJCS": {
+  "score": 0.3,
+  "confidence": 0.86
+ },
+ "MOOS": {
+  "score": 0.66,
+  "confidence": 0.67
+ },
+ "MOROS": {
+  "score": 0.53,
+  "confidence": 0.74
+ },
+ "MOS VP": {
+  "score": 0.32,
+  "confidence": 0.85
+ },
+ "MP-RAS": {
+  "score": 0.28,
+  "confidence": 0.88
+ },
+ "MP/AOS": {
+  "score": 0.23,
+  "confidence": 0.9
+ },
+ "MP/OS": {
+  "score": 0.43,
+  "confidence": 0.79
+ },
+ "MPE III": {
+  "score": 0.28,
+  "confidence": 0.86
+ },
+ "MPE-A": {
+  "score": 0.31,
+  "confidence": 0.85
+ },
+ "MPE-B": {
+  "score": 0.28,
+  "confidence": 0.86
+ },
+ "MPE-C": {
+  "score": 0.34,
+  "confidence": 0.83
+ },
+ "MR": {
+  "score": 0.93,
+  "confidence": 0.55
+ },
+ "MSB-OS": {
+  "score": 0.4,
+  "confidence": 0.8
+ },
+ "MSS": {
+  "score": 1.23,
+  "confidence": 0.41
+ },
+ "MULTI-8": {
+  "score": 0.24,
+  "confidence": 0.88
+ },
+ "MUTOS": {
+  "score": 0.68,
+  "confidence": 0.65
+ },
+ "MZOS": {
+  "score": 0.29,
+  "confidence": 0.86
+ },
+ "Mach-US": {
+  "score": 0.42,
+  "confidence": 0.81
+ },
+ "Magic-1 Minix": {
+  "score": 0.51,
+  "confidence": 0.76
+ },
+ "Mako": {
+  "score": 0.38,
+  "confidence": 0.8
+ },
+ "ManRiX": {
+  "score": 1.04,
+  "confidence": 0.46
+ },
+ "Manticore": {
+  "score": 0.48,
+  "confidence": 0.78
+ },
+ "MartUX": {
+  "score": 0.38,
+  "confidence": 0.82
+ },
+ "OS/Z": {
+  "score": 0.53,
+  "confidence": 0.73
+ },
+ "OS2005": {
+  "score": 0.6,
+  "confidence": 0.69
+ },
+ "OS67": {
+  "score": 0.41,
+  "confidence": 0.81
+ },
+ "OSC245": {
+  "score": 0.32,
+  "confidence": 0.86
+ },
+ "OSD/BC": {
+  "score": 0.5,
+  "confidence": 0.78
+ },
+ "OSEKturbo": {
+  "score": 0.3,
+  "confidence": 0.88
+ },
+ "OSF/1 AD": {
+  "score": 0.23,
+  "confidence": 0.89
+ },
+ "OSII": {
+  "score": 0.44,
+  "confidence": 0.77
+ },
+ "OSIV/ESPIII": {
+  "score": 0.23,
+  "confidence": 0.89
+ },
+ "OSIV/F2": {
+  "score": 0.31,
+  "confidence": 0.84
+ },
+ "OSIV/X8": {
+  "score": 0.24,
+  "confidence": 0.89
+ },
+ "OSSO": {
+  "score": 0.44,
+  "confidence": 0.8
+ },
+ "OS periment": {
+  "score": 0.86,
+  "confidence": 0.56
+ },
+ "OctaOS": {
+  "score": 0.26,
+  "confidence": 0.88
+ },
+ "Octox": {
+  "score": 0.28,
+  "confidence": 0.87
+ },
+ "On Time RTOS-32": {
+  "score": 0.46,
+  "confidence": 0.78
+ },
+ "Onem OS": {
+  "score": 0.46,
+  "confidence": 0.77
+ },
+ "Onyx": {
+  "score": 0.99,
+  "confidence": 0.5
+ },
+ "OpenCatamount": {
+  "score": 0.36,
+  "confidence": 0.83
+ },
+ "OpenComRTOS/Virtuoso Next": {
+  "score": 0.13,
+  "confidence": 0.94
+ },
+ "Oric DOS": {
+  "score": 0.17,
+  "confidence": 0.92
+ },
+ "Orion": {
+  "score": 0.79,
+  "confidence": 0.62
+ },
+ "Osker": {
+  "score": 1.23,
+  "confidence": 0.38
+ },
+ "Ostin": {
+  "score": 1.03,
+  "confidence": 0.47
+ },
+ "P4": {
+  "score": 0.77,
+  "confidence": 0.6
+ },
+ "MollenOS": {
+  "score": 0.47,
+  "confidence": 0.76
+ },
+ "Mosys": {
+  "score": 0.47,
+  "confidence": 0.77
+ },
+ "Mu": {
+  "score": 0.9,
+  "confidence": 0.55
+ },
+ "Mulplix": {
+  "score": 0.62,
+  "confidence": 0.68
+ },
+ "Multiplix": {
+  "score": 0.45,
+  "confidence": 0.79
+ },
+ "MyXomycota": {
+  "score": 0.09,
+  "confidence": 0.99
+ },
+ "MysticOS": {
+  "score": 0.15,
+  "confidence": 0.94
+ },
+ "NDIX": {
+  "score": 1.04,
+  "confidence": 0.5
+ },
+ "L4-embedded": {
+  "score": 0.32,
+  "confidence": 0.84
+ },
+ "NanOS": {
+  "score": 0.31,
+  "confidence": 0.83
+ },
+ "NexNix": {
+  "score": 1.3,
+  "confidence": 0.32
+ },
+ "Night Kernel": {
+  "score": 0.48,
+  "confidence": 0.76
+ },
+ "NitrOS-9": {
+  "score": 0.52,
+  "confidence": 0.75
+ },
+ "NixBSD": {
+  "score": 1.33,
+  "confidence": 0.57
+ },
+ "Node Replicated Kernel": {
+  "score": 0.14,
+  "confidence": 0.94
+ },
+ "NonStop-UX": {
+  "score": 0.31,
+  "confidence": 0.85
+ },
+ "Novix": {
+  "score": 0.36,
+  "confidence": 0.82
+ },
+ "OMOS": {
+  "score": 0.73,
+  "confidence": 0.64
+ },
+ "ORK+": {
+  "score": 1.01,
+  "confidence": 0.5
+ },
+ "ORVYL": {
+  "score": 0.2,
+  "confidence": 0.92
+ },
+ "OS/78": {
+  "score": 0.32,
+  "confidence": 0.86
+ },
+ "OS/K": {
+  "score": 0.51,
+  "confidence": 0.76
+ },
+ "OS/M": {
+  "score": 0.61,
+  "confidence": 0.7
+ },
+ "OS/PCP": {
+  "score": 0.39,
+  "confidence": 0.83
+ },
+ "OS/RW": {
+  "score": 0.35,
+  "confidence": 0.84
+ },
+ "MaslOS 2": {
+  "score": 0.74,
+  "confidence": 0.63
+ },
+ "Mattise": {
+  "score": 0.56,
+  "confidence": 0.74
+ },
+ "MazzanetOS": {
+  "score": 0.2,
+  "confidence": 0.94
+ },
+ "McOS Re": {
+  "score": 1.65,
+  "confidence": 0.18
+ },
+ "Medos-2": {
+  "score": 0.42,
+  "confidence": 0.8
+ },
+ "Melon": {
+  "score": 0.6,
+  "confidence": 0.7
+ },
+ "Menix": {
+  "score": 1.11,
+  "confidence": 0.47
+ },
+ "Merlon": {
+  "score": 0.44,
+  "confidence": 0.78
+ },
+ "Meshix": {
+  "score": 0.34,
+  "confidence": 0.82
+ },
+ "Metta": {
+  "score": 0.53,
+  "confidence": 0.74
+ },
+ "MichalOS": {
+  "score": 0.5,
+  "confidence": 0.78
+ },
+ "Micro/RSTS": {
+  "score": 0.31,
+  "confidence": 0.86
+ },
+ "Micro/RSX": {
+  "score": 0.47,
+  "confidence": 0.76
+ },
+ "MicroBe OS": {
+  "score": 1.07,
+  "confidence": 0.47
+ },
+ "MicroMPX": {
+  "score": 0.32,
+  "confidence": 0.85
+ },
+ "MicroMore": {
+  "score": 0.94,
+  "confidence": 0.53
+ },
+ "MicroPythonOS": {
+  "score": 0.49,
+  "confidence": 0.78
+ },
+ "Mikado": {
+  "score": 0.61,
+  "confidence": 0.69
+ },
+ "MiniDOS": {
+  "score": 0.41,
+  "confidence": 0.8
+ },
+ "Minirighi": {
+  "score": 0.61,
+  "confidence": 0.7
+ },
+ "Minix-vmd": {
+  "score": 0.4,
+  "confidence": 0.8
+ },
+ "Model 10PT OS": {
+  "score": 0.22,
+  "confidence": 0.92
+ },
+ "Model 10T OS": {
+  "score": 0.18,
+  "confidence": 0.94
+ },
+ "Model 30T OS": {
+  "score": 0.16,
+  "confidence": 0.94
+ },
+ "Mojo OS": {
+  "score": 0.38,
+  "confidence": 0.82
+ },
+ "PC-BLIS": {
+  "score": 0.35,
+  "confidence": 0.82
+ },
+ "PCUNIX/PCNX": {
+  "score": 0.34,
+  "confidence": 0.83
+ },
+ "PCVMS": {
+  "score": 0.59,
+  "confidence": 0.72
+ },
+ "PICOS18": {
+  "score": 0.43,
+  "confidence": 0.8
+ },
+ "PNX": {
+  "score": 0.45,
+  "confidence": 0.78
+ },
+ "POK": {
+  "score": 0.62,
+  "confidence": 0.7
+ },
+ "PacBSD": {
+  "score": 0.62,
+  "confidence": 0.7
+ },
+ "PatchworkOS": {
+  "score": 0.21,
+  "confidence": 0.92
+ },
+ "PathOS": {
+  "score": 0.33,
+  "confidence": 0.87
+ },
+ "PatienceOS": {
+  "score": 0.23,
+  "confidence": 0.9
+ },
+ "Pedigree": {
+  "score": 0.81,
+  "confidence": 0.62
+ },
+ "PetrOS": {
+  "score": 0.46,
+  "confidence": 0.77
+ },
+ "PhOS/PhosphurOS": {
+  "score": 0.25,
+  "confidence": 0.9
+ },
+ "PilOS": {
+  "score": 0.33,
+  "confidence": 0.83
+ },
+ "PlantOS": {
+  "score": 0.22,
+  "confidence": 0.91
+ },
+ "Playbit": {
+  "score": 0.3,
+  "confidence": 0.84
+ },
+ "Plexus System": {
+  "score": 0.22,
+  "confidence": 0.93
+ },
+ "Poplar": {
+  "score": 0.45,
+  "confidence": 0.76
+ },
+ "PoulpyOS": {
+  "score": 0.28,
+  "confidence": 0.86
+ },
+ "Preventa": {
+  "score": 0.42,
+  "confidence": 0.79
+ },
+ "ProOSEK": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "ProOSEK/TIME": {
+  "score": 0.16,
+  "confidence": 0.92
+ },
+ "Project_DragonFly_VOS": {
+  "score": 0.64,
+  "confidence": 0.7
+ },
+ "PuddingOS": {
+  "score": 0.23,
+  "confidence": 0.9
+ },
+ "Punix": {
+  "score": 0.57,
+  "confidence": 0.72
+ },
+ "redshirt": {
+  "score": 0.77,
+  "confidence": 0.6
+ },
+ "Reenix": {
+  "score": 1.6,
+  "confidence": 0.22
+ },
+ "Resea": {
+  "score": 0.79,
+  "confidence": 0.62
+ },
+ "RetrOS-32": {
+  "score": 0.25,
+  "confidence": 0.86
+ },
+ "RezOS": {
+  "score": 0.25,
+  "confidence": 0.88
+ },
+ "RhinOS": {
+  "score": 0.34,
+  "confidence": 0.81
+ },
+ "Rustboot": {
+  "score": 0.38,
+  "confidence": 0.82
+ },
+ "RustyHermut": {
+  "score": 0.32,
+  "confidence": 0.84
+ },
+ "Rux": {
+  "score": 0.51,
+  "confidence": 0.76
+ },
+ "RxDOS": {
+  "score": 0.27,
+  "confidence": 0.88
+ },
+ "SAX OS": {
+  "score": 0.25,
+  "confidence": 0.86
+ },
+ "SCOMP": {
+  "score": 0.42,
+  "confidence": 0.81
+ },
+ "SCP-IBE": {
+  "score": 0.36,
+  "confidence": 0.82
+ },
+ "SCP/M": {
+  "score": 0.76,
+  "confidence": 0.62
+ },
+ "SECOS": {
+  "score": 0.4,
+  "confidence": 0.83
+ },
+ "SEPIA": {
+  "score": 0.35,
+  "confidence": 0.82
+ },
+ "SIDIX": {
+  "score": 0.53,
+  "confidence": 0.73
+ },
+ "SIOS": {
+  "score": 1.32,
+  "confidence": 0.36
+ },
+ "SORIX": {
+  "score": 0.83,
+  "confidence": 0.58
+ },
+ "SPP-UX": {
+  "score": 0.85,
+  "confidence": 0.56
+ },
+ "SPSYS": {
+  "score": 0.5,
+  "confidence": 0.76
+ },
+ "SRT8": {
+  "score": 0.48,
+  "confidence": 0.76
+ },
+ "STSS": {
+  "score": 0.56,
+  "confidence": 0.74
+ },
+ "SYS-PSA": {
+  "score": 0.3,
+  "confidence": 0.84
+ },
+ "SYSMIC": {
+  "score": 0.19,
+  "confidence": 0.9
+ },
+ "PyroOS": {
+  "score": 0.22,
+  "confidence": 0.92
+ },
+ "QNIX": {
+  "score": 0.42,
+  "confidence": 0.81
+ },
+ "Quantix-OS": {
+  "score": 0.14,
+  "confidence": 0.95
+ },
+ "Quilt OS": {
+  "score": 0.31,
+  "confidence": 0.88
+ },
+ "RACS": {
+  "score": 0.48,
+  "confidence": 0.74
+ },
+ "RC 4000 Monitor System": {
+  "score": 0.34,
+  "confidence": 0.85
+ },
+ "REAL": {
+  "score": 0.98,
+  "confidence": 0.52
+ },
+ "REAL/IX": {
+  "score": 0.51,
+  "confidence": 0.74
+ },
+ "RMOS": {
+  "score": 0.42,
+  "confidence": 0.82
+ },
+ "RSX-15": {
+  "score": 0.39,
+  "confidence": 0.81
+ },
+ "RSX-20F": {
+  "score": 0.32,
+  "confidence": 0.84
+ },
+ "RSX180": {
+  "score": 0.28,
+  "confidence": 0.87
+ },
+ "RT-MINIX": {
+  "score": 0.49,
+  "confidence": 0.76
+ },
+ "RT/EMT": {
+  "score": 0.51,
+  "confidence": 0.76
+ },
+ "RTA-OS": {
+  "score": 0.46,
+  "confidence": 0.79
+ },
+ "RTA-OSEK": {
+  "score": 0.39,
+  "confidence": 0.82
+ },
+ "RTOS-UH": {
+  "score": 0.27,
+  "confidence": 0.87
+ },
+ "RTS/8": {
+  "score": 0.48,
+  "confidence": 0.76
+ },
+ "RTUX": {
+  "score": 1.09,
+  "confidence": 0.43
+ },
+ "RX/V": {
+  "score": 0.66,
+  "confidence": 0.68
+ },
+ "RYMOS": {
+  "score": 0.6,
+  "confidence": 0.71
+ },
+ "RadioOS": {
+  "score": 0.26,
+  "confidence": 0.87
+ },
+ "Realme Wearable OS": {
+  "score": 0.55,
+  "confidence": 0.74
+ },
+ "Reaver OS": {
+  "score": 0.4,
+  "confidence": 0.81
+ },
+ "RedLeaf": {
+  "score": 0.45,
+  "confidence": 0.79
+ },
+ "Sartoris": {
+  "score": 0.46,
+  "confidence": 0.8
+ },
+ "ScorchOS": {
+  "score": 0.22,
+  "confidence": 0.9
+ },
+ "SeaOS": {
+  "score": 0.28,
+  "confidence": 0.86
+ },
+ "SegfaultOS": {
+  "score": 0.6,
+  "confidence": 0.66
+ },
+ "SepaeOS": {
+  "score": 0.48,
+  "confidence": 0.78
+ },
+ "Share/43": {
+  "score": 0.31,
+  "confidence": 0.86
+ },
+ "Share/7": {
+  "score": 0.5,
+  "confidence": 0.78
+ },
+ "Shookos": {
+  "score": 0.33,
+  "confidence": 0.84
+ },
+ "Silcos": {
+  "score": 0.69,
+  "confidence": 0.68
+ },
+ "Simple OS": {
+  "score": 0.52,
+  "confidence": 0.75
+ },
+ "Simultaneous Operating System": {
+  "score": 0.68,
+  "confidence": 0.67
+ },
+ "SingOS": {
+  "score": 0.27,
+  "confidence": 0.86
+ },
+ "SivelkiriaOS": {
+  "score": 0.21,
+  "confidence": 0.88
+ },
+ "Snowdrop OS": {
+  "score": 0.32,
+  "confidence": 0.82
+ },
+ "Solar OS": {
+  "score": 0.91,
+  "confidence": 0.55
+ },
+ "Sombrero": {
+  "score": 0.53,
+  "confidence": 0.74
+ },
+ "SpecOS": {
+  "score": 0.29,
+  "confidence": 0.85
+ },
+ "Sphinx": {
+  "score": 0.41,
+  "confidence": 0.8
+ },
+ "SqueakNOS": {
+  "score": 0.21,
+  "confidence": 0.9
+ },
+ "SqueakOS": {
+  "score": 0.44,
+  "confidence": 0.78
+ },
+ "StarBSD": {
+  "score": 0.45,
+  "confidence": 0.8
+ },
+ "StardustOS": {
+  "score": 0.14,
+  "confidence": 0.95
+ },
+ "Starina": {
+  "score": 0.48,
+  "confidence": 0.78
+ },
+ "StarlungOS": {
+  "score": 0.21,
+  "confidence": 0.89
+ },
+ "SteinsOS": {
+  "score": 0.3,
+  "confidence": 0.83
+ },
+ "Stellix": {
+  "score": 0.51,
+  "confidence": 0.74
+ },
+ "StreamOS": {
+  "score": 0.24,
+  "confidence": 0.92
+ },
+ "Sugar-UX": {
+  "score": 0.64,
+  "confidence": 0.7
+ },
+ "SuperDOS": {
+  "score": 0.42,
+  "confidence": 0.81
+ },
+ "SvarDOS": {
+  "score": 0.32,
+  "confidence": 0.84
+ },
+ "SynestiaOS": {
+  "score": 0.1,
+  "confidence": 0.96
+ },
+ "Synthesis": {
+  "score": 0.74,
+  "confidence": 0.61
+ },
+ "TC/IX": {
+  "score": 0.28,
+  "confidence": 0.88
+ },
+ "TCL RTOS": {
+  "score": 0.46,
+  "confidence": 0.78
+ },
+ "TDOS": {
+  "score": 0.54,
+  "confidence": 0.73
+ },
+ "THU uCore OS Plus": {
+  "score": 0.61,
+  "confidence": 0.7
+ },
+ "TMach": {
+  "score": 0.53,
+  "confidence": 0.72
+ },
+ "TNIX": {
+  "score": 0.93,
+  "confidence": 0.54
+ },
+ "TOPPERS/OSEK": {
+  "score": 0.6,
+  "confidence": 0.72
+ },
+ "TOS/M": {
+  "score": 0.56,
+  "confidence": 0.74
+ },
+ "TXDS": {
+  "score": 0.23,
+  "confidence": 0.9
+ },
+ "TYMCOM-X": {
+  "score": 0.28,
+  "confidence": 0.86
+ },
+ "TacOS": {
+  "score": 2.12,
+  "confidence": 0.0
+ },
+ "TachyonOS": {
+  "score": 0.23,
+  "confidence": 0.9
+ },
+ "Tape Director": {
+  "score": 0.32,
+  "confidence": 0.86
+ },
+ "THIX": {
+  "score": 0.45,
+  "confidence": 0.79
+ },
+ "Thor OS": {
+  "score": 0.28,
+  "confidence": 0.85
+ },
+ "Thoroughbred/OS": {
+  "score": 0.4,
+  "confidence": 0.79
+ },
+ "Tifflin": {
+  "score": 0.44,
+  "confidence": 0.76
+ },
+ "TomOS": {
+  "score": 0.22,
+  "confidence": 0.88
+ },
+ "Torsion": {
+  "score": 0.67,
+  "confidence": 0.66
+ },
+ "TravorOS": {
+  "score": 0.22,
+  "confidence": 0.9
+ },
+ "TriangleOS": {
+  "score": 0.22,
+  "confidence": 0.93
+ },
+ "Trinix": {
+  "score": 0.67,
+  "confidence": 0.68
+ },
+ "Trion": {
+  "score": 0.35,
+  "confidence": 0.85
+ },
+ "Trioz OSEK RTOS": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "Trusted IRIX/B": {
+  "score": 0.27,
+  "confidence": 0.86
+ },
+ "Tupai": {
+  "score": 0.41,
+  "confidence": 0.81
+ },
+ "Tyndur": {
+  "score": 0.68,
+  "confidence": 0.66
+ },
+ "TypOS": {
+  "score": 0.8,
+  "confidence": 0.6
+ },
+ "Tysos": {
+  "score": 1.02,
+  "confidence": 0.48
+ },
+ "UHC Unix": {
+  "score": 0.83,
+  "confidence": 0.6
+ },
+ "UMAX 4.3": {
+  "score": 0.44,
+  "confidence": 0.8
+ },
+ "UMAX V": {
+  "score": 0.49,
+  "confidence": 0.76
+ },
+ "UNIX/TS": {
+  "score": 2.42,
+  "confidence": 0.19
+ },
+ "UTEK": {
+  "score": 0.59,
+  "confidence": 0.7
+ },
+ "UTS/M": {
+  "score": 0.47,
+  "confidence": 0.76
+ },
+ "UTS/VM": {
+  "score": 0.48,
+  "confidence": 0.76
+ },
+ "UZIX": {
+  "score": 0.65,
+  "confidence": 0.68
+ },
+ "Uinxed-Kernel": {
+  "score": 1.77,
+  "confidence": 0.39
+ },
+ "Ultibo Core": {
+  "score": 0.28,
+  "confidence": 0.88
+ },
+ "Ultra": {
+  "score": 0.67,
+  "confidence": 0.68
+ },
+ "UltraLegacy": {
+  "score": 0.43,
+  "confidence": 0.78
+ },
+ "Uni Orion OS": {
+  "score": 0.18,
+  "confidence": 0.94
+ },
+ "UniPlus+ System V": {
+  "score": 0.36,
+  "confidence": 0.84
+ },
+ "WMCS": {
+  "score": 0.4,
+  "confidence": 0.82
+ },
+ "WingOS": {
+  "score": 0.45,
+  "confidence": 0.8
+ },
+ "Winix": {
+  "score": 0.66,
+  "confidence": 0.66
+ },
+ "WrmOS": {
+  "score": 0.37,
+  "confidence": 0.83
+ },
+ "XDI": {
+  "score": 0.47,
+  "confidence": 0.77
+ },
+ "XDOS": {
+  "score": 0.2,
+  "confidence": 0.9
+ },
+ "XENUS": {
+  "score": 1.02,
+  "confidence": 0.5
+ },
+ "XEOS": {
+  "score": 0.69,
+  "confidence": 0.64
+ },
+ "XJ380 OS": {
+  "score": 0.2,
+  "confidence": 0.91
+ },
+ "XOmB": {
+  "score": 0.92,
+  "confidence": 0.54
+ },
+ "XenevaOS": {
+  "score": 0.32,
+  "confidence": 0.82
+ },
+ "Yamit": {
+  "score": 0.28,
+  "confidence": 0.87
+ },
+ "YaxOS": {
+  "score": 0.24,
+  "confidence": 0.88
+ },
+ "ZENY Unix": {
+  "score": 0.31,
+  "confidence": 0.84
+ },
+ "ZachOS": {
+  "score": 0.14,
+  "confidence": 0.94
+ },
+ "ZeldaOS": {
+  "score": 0.24,
+  "confidence": 0.9
+ },
+ "Zot OS": {
+  "score": 0.25,
+  "confidence": 0.88
+ },
+ "ZygOS": {
+  "score": 0.4,
+  "confidence": 0.78
+ },
+ "ackOS": {
+  "score": 0.43,
+  "confidence": 0.78
+ },
+ "Anillo OS": {
+  "score": 0.35,
+  "confidence": 0.84
+ },
+ "awooOS": {
+  "score": 0.3,
+  "confidence": 0.84
+ },
+ "bcos": {
+  "score": 0.49,
+  "confidence": 0.76
+ },
+ "bkernel": {
+  "score": 0.55,
+  "confidence": 0.73
+ },
+ "cavOS": {
+  "score": 0.19,
+  "confidence": 0.94
+ },
+ "clive": {
+  "score": 0.52,
+  "confidence": 0.74
+ },
+ "UNICOS/MAX": {
+  "score": 0.27,
+  "confidence": 0.87
+ },
+ "UNICOS/mk": {
+  "score": 0.22,
+  "confidence": 0.9
+ },
+ "UNICOS/mp": {
+  "score": 0.23,
+  "confidence": 0.9
+ },
+ "Unite RTOS": {
+  "score": 0.51,
+  "confidence": 0.74
+ },
+ "Unleashed": {
+  "score": 0.51,
+  "confidence": 0.77
+ },
+ "V/386": {
+  "score": 1.16,
+  "confidence": 0.59
+ },
+ "V2_OS": {
+  "score": 0.27,
+  "confidence": 0.86
+ },
+ "V7/x86": {
+  "score": 0.94,
+  "confidence": 0.52
+ },
+ "VEKOS": {
+  "score": 0.85,
+  "confidence": 0.57
+ },
+ "VM/XA MA": {
+  "score": 0.47,
+  "confidence": 0.78
+ },
+ "VM/XA SF": {
+  "score": 0.44,
+  "confidence": 0.8
+ },
+ "VM/XA SP": {
+  "score": 0.4,
+  "confidence": 0.82
+ },
+ "VME/B": {
+  "score": 0.39,
+  "confidence": 0.8
+ },
+ "VMEexec": {
+  "score": 0.26,
+  "confidence": 0.87
+ },
+ "VMS/As": {
+  "score": 0.91,
+  "confidence": 0.55
+ },
+ "VMS/ES": {
+  "score": 0.54,
+  "confidence": 0.73
+ },
+ "VOS2": {
+  "score": 0.36,
+  "confidence": 0.82
+ },
+ "VRX/E": {
+  "score": 0.24,
+  "confidence": 0.9
+ },
+ "VSPworks": {
+  "score": 0.3,
+  "confidence": 0.83
+ },
+ "Valix": {
+  "score": 0.43,
+  "confidence": 0.78
+ },
+ "Vanadinite": {
+  "score": 0.31,
+  "confidence": 0.86
+ },
+ "Vinix": {
+  "score": 0.7,
+  "confidence": 0.66
+ },
+ "VirtualLogix C5": {
+  "score": 0.19,
+  "confidence": 0.92
+ },
+ "Virtuoso RTOS": {
+  "score": 0.32,
+  "confidence": 0.84
+ },
+ "WISDOM": {
+  "score": 0.55,
+  "confidence": 0.75
+ },
+ "clix OS": {
+  "score": 0.64,
+  "confidence": 0.68
+ },
+ "Conifer": {
+  "score": 0.33,
+  "confidence": 0.86
+ },
+ "d264b": {
+  "score": 0.52,
+  "confidence": 0.73
+ },
+ "DGOS": {
+  "score": 0.35,
+  "confidence": 0.85
+ },
+ "DNX RTOS": {
+  "score": 0.28,
+  "confidence": 0.88
+ },
+ "doesmu": {
+  "score": 0.7,
+  "confidence": 0.63
+ },
+ "drex": {
+  "score": 0.36,
+  "confidence": 0.85
+ },
+ "duckOS": {
+  "score": 0.33,
+  "confidence": 0.84
+ },
+ "eXpOS": {
+  "score": 0.38,
+  "confidence": 0.83
+ },
+ "eduOS-rs": {
+  "score": 0.55,
+  "confidence": 0.73
+ },
+ "eggos": {
+  "score": 0.66,
+  "confidence": 0.7
+ },
+ "ev3OSEK": {
+  "score": 0.24,
+  "confidence": 0.89
+ },
+ "fdpp": {
+  "score": 0.28,
+  "confidence": 0.87
+ },
+ "fsaos": {
+  "score": 0.52,
+  "confidence": 0.74
+ },
+ "hhuOS": {
+  "score": 0.28,
+  "confidence": 0.86
+ },
+ "Kerla": {
+  "score": 1.02,
+  "confidence": 0.49
+ },
+ "langOS": {
+  "score": 0.42,
+  "confidence": 0.8
+ },
+ "mKernel": {
+  "score": 0.59,
+  "confidence": 0.71
+ },
+ "mattOS": {
+  "score": 0.19,
+  "confidence": 0.92
+ },
+ "μVelOSity": {
+  "score": 0.32,
+  "confidence": 0.87
+ },
+ "mkfreeOS": {
+  "score": 0.25,
+  "confidence": 0.9
+ },
+ "MoreBSD": {
+  "score": 0.47,
+  "confidence": 0.78
+ },
+ "NanoByte OS": {
+  "score": 0.28,
+  "confidence": 0.87
+ },
+ "nxtOSEK": {
+  "score": 0.37,
+  "confidence": 0.82
+ },
+ "ominOS": {
+  "score": 0.78,
+  "confidence": 0.6
+ },
+ "OpenOSEK": {
+  "score": 0.46,
+  "confidence": 0.78
+ },
+ "osCAN": {
+  "score": 0.62,
+  "confidence": 0.72
+ },
+ "penOS": {
+  "score": 0.24,
+  "confidence": 0.92
+ },
+ "plain-OS": {
+  "score": 0.9,
+  "confidence": 0.57
+ },
+ "pranaOS": {
+  "score": 0.23,
+  "confidence": 0.92
+ },
+ "purgatorio": {
+  "score": 0.47,
+  "confidence": 0.78
+ },
+ "QWORD": {
+  "score": 0.29,
+  "confidence": 0.84
+ },
+ "r3": {
+  "score": 0.84,
+  "confidence": 0.54
+ },
+ "racaOS": {
+  "score": 0.28,
+  "confidence": 0.86
+ },
+ "rkernel": {
+  "score": 0.88,
+  "confidence": 0.56
+ },
+ "rou2exOS": {
+  "score": 0.37,
+  "confidence": 0.8
+ },
+ "rxv64": {
+  "score": 0.33,
+  "confidence": 0.83
+ },
+ "smiddyOS": {
+  "score": 0.31,
+  "confidence": 0.86
+ },
+ "swift-project1": {
+  "score": 0.35,
+  "confidence": 0.83
+ },
+ "EB tresos AutoCore OS": {
+  "score": 0.25,
+  "confidence": 0.9
+ },
+ "ultronOS": {
+  "score": 0.21,
+  "confidence": 0.91
+ },
+ "Wanix": {
+  "score": 1.75,
+  "confidence": 0.12
+ },
+ "xMach": {
+  "score": 0.83,
+  "confidence": 0.6
+ },
+ "yhos": {
+  "score": 1.16,
+  "confidence": 0.4
+ },
+ "COS/30": {
+  "score": 0.26,
+  "confidence": 0.89
+ },
+ "COS/DS": {
+  "score": 0.41,
+  "confidence": 0.8
+ },
+ "CAP OS": {
+  "score": 0.39,
+  "confidence": 0.82
+ },
+ "Chorus/MIX": {
+  "score": 0.31,
+  "confidence": 0.86
+ },
+ "DOS MiniFlex": {
+  "score": 0.18,
+  "confidence": 0.94
+ },
+ "IS/3": {
+  "score": 0.58,
+  "confidence": 0.72
+ },
+ "Equinox OS": {
+  "score": 0.5,
+  "confidence": 0.78
+ },
+ "Ethereal": {
+  "score": 0.28,
+  "confidence": 0.86
+ },
+ "EwokOS": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "Fern-Night": {
+  "score": 0.64,
+  "confidence": 0.66
+ },
+ "GUK": {
+  "score": 0.32,
+  "confidence": 0.86
+ },
+ "GreenteaOS": {
+  "score": 0.25,
+  "confidence": 0.88
+ },
+ "HalideOS": {
+  "score": 0.35,
+  "confidence": 0.84
+ },
+ "KiddieOS": {
+  "score": 0.3,
+  "confidence": 0.86
+ },
+ "Lateralus OS": {
+  "score": 0.33,
+  "confidence": 0.82
+ },
+ "MaslOS": {
+  "score": 1.87,
+  "confidence": 0.36
+ },
+ "NESOS": {
+  "score": 0.46,
+  "confidence": 0.78
+ },
+ "Northport": {
+  "score": 0.48,
+  "confidence": 0.76
+ },
+ "OSRTOS": {
+  "score": 1.31,
+  "confidence": 0.54
+ },
+ "Ovation": {
+  "score": 0.61,
+  "confidence": 0.7
+ },
+ "Pagh-OS": {
+  "score": 0.79,
+  "confidence": 0.64
+ },
+ "ParvaOS": {
+  "score": 0.21,
+  "confidence": 0.92
+ },
+ "Planet Kernel": {
+  "score": 0.52,
+  "confidence": 0.74
+ },
+ "PouplyOS": {
+  "score": 0.26,
+  "confidence": 0.86
+ },
+ "Proka OS": {
+  "score": 0.21,
+  "confidence": 0.89
+ },
+ "PyOS": {
+  "score": 0.4,
+  "confidence": 0.82
+ },
+ "Runtime.js": {
+  "score": 0.42,
+  "confidence": 0.78
+ },
+ "SayoriOS": {
+  "score": 0.24,
+  "confidence": 0.9
+ },
+ "Stanix": {
+  "score": 1.01,
+  "confidence": 0.52
+ },
+ "Twilight OS": {
+  "score": 0.24,
+  "confidence": 0.88
+ },
+ "DahliaOS": {
+  "score": 0.18,
+  "confidence": 0.9
+ },
+ "LAP3": {
+  "score": 0.45,
+  "confidence": 0.79
+ },
+ "LAP4": {
+  "score": 0.61,
+  "confidence": 0.71
+ },
+ "LAP6": {
+  "score": 0.51,
+  "confidence": 0.74
+ },
+ "OSII/VM": {
+  "score": 0.4,
+  "confidence": 0.82
+ },
+ "OSIV/F4 MSP": {
+  "score": 0.3,
+  "confidence": 0.88
+ },
+ "OSIV/MSP-EX": {
+  "score": 0.14,
+  "confidence": 0.94
+ },
+ "OSIV/X8 FSP": {
+  "score": 0.17,
+  "confidence": 0.92
+ },
+ "OpenSXCE": {
+  "score": 0.31,
+  "confidence": 0.86
+ },
+ "SanOS": {
+  "score": 0.27,
+  "confidence": 0.88
+ },
+ "UNIX RTR": {
+  "score": 0.77,
+  "confidence": 0.59
+ },
+ "VME2900/OpenVME": {
+  "score": 0.12,
+  "confidence": 0.96
+ },
+ "Fiasco.OC": {
+  "score": 0.43,
+  "confidence": 0.78
+ },
+ "Arrakis": {
+  "score": 0.76,
+  "confidence": 0.62
+ },
+ "ClickOS": {
+  "score": 0.38,
+  "confidence": 0.8
+ },
+ "Corey": {
+  "score": 0.87,
+  "confidence": 0.56
+ },
+ "Diversi-DOS": {
+  "score": 0.27,
+  "confidence": 0.9
+ },
+ "Drawbridge": {
+  "score": 0.33,
+  "confidence": 0.85
+ },
+ "Hermit": {
+  "score": 0.49,
+  "confidence": 0.77
+ },
+ "Kinibi": {
+  "score": 0.3,
+  "confidence": 0.88
+ },
+ "STARCOS": {
+  "score": 0.62,
+  "confidence": 0.7
+ },
+ "scmRTOS": {
+  "score": 0.27,
+  "confidence": 0.86
+ },
+ "AlmeidaOS": {
+  "score": 0.2,
+  "confidence": 0.9
+ },
+ "Animal": {
+  "score": 1.2,
+  "confidence": 0.42
+ },
+ "AurixOS": {
+  "score": 0.25,
+  "confidence": 0.88
+ },
+ "Charlotte": {
+  "score": 0.6,
+  "confidence": 0.71
+ },
+ "lytlnyblOS": {
+  "score": 0.81,
+  "confidence": 0.57
+ },
+ "myOS": {
+  "score": 0.34,
+  "confidence": 0.86
+ },
+ "mya": {
+  "score": 0.45,
+  "confidence": 0.78
+ },
+ "nopeos": {
+  "score": 0.7,
+  "confidence": 0.64
+ },
+ "OneOS": {
+  "score": 0.29,
+  "confidence": 0.86
+ },
+ "orange_slice": {
+  "score": 0.62,
+  "confidence": 0.69
+ },
+ "quickOS": {
+  "score": 0.32,
+  "confidence": 0.86
+ },
+ "unox-os": {
+  "score": 0.65,
+  "confidence": 0.66
+ },
+ "willOS": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "HermitCore": {
+  "score": 0.31,
+  "confidence": 0.86
+ },
+ "RSX-11S": {
+  "score": 0.44,
+  "confidence": 0.78
+ },
+ "DISPAK": {
+  "score": 0.32,
+  "confidence": 0.86
+ },
+ "Dubna monitor system": {
+  "score": 0.18,
+  "confidence": 0.92
+ },
+ "MultiDOS": {
+  "score": 0.3,
+  "confidence": 0.86
+ },
+ "OS RV": {
+  "score": 0.49,
+  "confidence": 0.76
+ },
+ "RAFOS": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "ArceOS": {
+  "score": 0.65,
+  "confidence": 0.68
+ },
+ "CardOS": {
+  "score": 0.43,
+  "confidence": 0.8
+ },
+ "Comware": {
+  "score": 0.58,
+  "confidence": 0.71
+ },
+ "DragonOS": {
+  "score": 0.35,
+  "confidence": 0.86
+ },
+ "MyDOS": {
+  "score": 0.53,
+  "confidence": 0.76
+ },
+ "QSEE": {
+  "score": 0.17,
+  "confidence": 0.92
+ },
+ "TencentOS Tiny": {
+  "score": 0.46,
+  "confidence": 0.77
+ },
+ "Basekernel": {
+  "score": 0.43,
+  "confidence": 0.78
+ },
+ "Bottlerocket OS": {
+  "score": 0.72,
+  "confidence": 0.72
+ },
+ "DreamOS64": {
+  "score": 0.13,
+  "confidence": 0.95
+ },
+ "Felix OS": {
+  "score": 0.49,
+  "confidence": 0.74
+ },
+ "HaLVM": {
+  "score": 0.15,
+  "confidence": 0.94
+ },
+ "L4Re": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "LING": {
+  "score": 0.12,
+  "confidence": 0.96
+ },
+ "Sculpt OS": {
+  "score": 0.42,
+  "confidence": 0.79
+ },
+ "ZeppOS": {
+  "score": 0.51,
+  "confidence": 0.76
+ },
+ "4.2BSD": {
+  "score": 1.14,
+  "confidence": 0.66
+ },
+ "AmigaOS 3.1": {
+  "score": 0.81,
+  "confidence": 0.78
+ },
+ "Drone OS": {
+  "score": 0.31,
+  "confidence": 0.87
+ },
+ "EXEC (UNIVAC)": {
+  "score": 0.16,
+  "confidence": 0.94
+ },
+ "Kronos": {
+  "score": 0.79,
+  "confidence": 0.62
+ },
+ "MontaVista Linux": {
+  "score": 0.74,
+  "confidence": 0.74
+ },
+ "32V Unix": {
+  "score": 0.46,
+  "confidence": 0.78
+ },
+ "1BSD": {
+  "score": 0.3,
+  "confidence": 0.85
+ },
+ "2.11BSD": {
+  "score": 0.65,
+  "confidence": 0.68
+ },
+ "2.9BSD": {
+  "score": 0.53,
+  "confidence": 0.74
+ },
+ "4.1c BSD": {
+  "score": 0.93,
+  "confidence": 0.66
+ },
+ "4.3BSD Reno": {
+  "score": 0.65,
+  "confidence": 0.68
+ },
+ "4.3BSD Tahoe": {
+  "score": 0.53,
+  "confidence": 0.74
+ },
+ "AmigaOS 3.2": {
+  "score": 0.61,
+  "confidence": 0.75
+ },
+ "AmigaOS 3.5": {
+  "score": 0.66,
+  "confidence": 0.76
+ },
+ "AmigaOS 4.1": {
+  "score": 0.52,
+  "confidence": 0.75
+ },
+ "BOS": {
+  "score": 1.08,
+  "confidence": 0.44
+ },
+ "C64 OS": {
+  "score": 0.58,
+  "confidence": 0.72
+ },
+ "Compaq DOS": {
+  "score": 0.65,
+  "confidence": 0.69
+ },
+ "Cthulhu OS": {
+  "score": 0.26,
+  "confidence": 0.9
+ },
+ "DangerOS": {
+  "score": 0.36,
+  "confidence": 0.84
+ },
+ "Dell UNIX": {
+  "score": 0.68,
+  "confidence": 0.64
+ },
+ "Fiasco": {
+  "score": 0.63,
+  "confidence": 0.68
+ },
+ "GDOS": {
+  "score": 0.4,
+  "confidence": 0.81
+ },
+ "HP OSF/1": {
+  "score": 0.5,
+  "confidence": 0.76
+ },
+ "MPE II": {
+  "score": 0.33,
+  "confidence": 0.83
+ },
+ "MPE V": {
+  "score": 0.25,
+  "confidence": 0.88
+ },
+ "MVS/370": {
+  "score": 0.86,
+  "confidence": 0.69
+ },
+ "Real-Time UNIX": {
+  "score": 0.93,
+  "confidence": 0.55
+ },
+ "RetroBSD": {
+  "score": 0.36,
+  "confidence": 0.83
+ },
+ "Ridge Operating System": {
+  "score": 0.25,
+  "confidence": 0.86
+ },
+ "RustOS": {
+  "score": 0.75,
+  "confidence": 0.63
+ },
+ "SafeRTOS": {
+  "score": 0.35,
+  "confidence": 0.82
+ },
+ "Trampoline": {
+  "score": 0.4,
+  "confidence": 0.82
+ },
+ "Trusty": {
+  "score": 0.59,
+  "confidence": 0.71
+ },
+ "VM/ESA": {
+  "score": 0.62,
+  "confidence": 0.68
+ },
+ "VM/SP": {
+  "score": 0.67,
+  "confidence": 0.67
+ },
+ "Windows Mobile 5": {
+  "score": 1.46,
+  "confidence": 0.62
+ },
+ "Mer": {
+  "score": 0.69,
+  "confidence": 0.66
+ },
+ "Apollo Domain/OS": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "DG DOS": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "32V": {
+  "score": 0.24,
+  "confidence": 0.88
+ },
+ "DPCX": {
+  "score": 0.28,
+  "confidence": 0.85
+ },
+ "BCC Minix": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ "BSD Net/1": {
+  "score": 0.39,
+  "confidence": 0.8
+ },
+ "BSD Net/2": {
+  "score": 0.89,
+  "confidence": 0.66
+ },
+ "Basic Executive System": {
+  "score": 0.68,
+  "confidence": 0.68
+ },
+ "C Executive": {
+  "score": 0.47,
+  "confidence": 0.78
+ },
+ "CAL": {
+  "score": 0.72,
+  "confidence": 0.68
+ },
+ "CAPS-11": {
+  "score": 0.29,
+  "confidence": 0.88
+ },
+ "CAPS-8": {
+  "score": 0.25,
+  "confidence": 0.92
+ },
+ "COS-310/350": {
+  "score": 0.84,
+  "confidence": 0.56
+ },
+ "CactusOS": {
+  "score": 0.19,
+  "confidence": 0.94
+ },
+ "Caracal": {
+  "score": 0.82,
+  "confidence": 0.59
+ },
+ "ChaiOS": {
+  "score": 0.34,
+  "confidence": 0.82
+ },
+ "CloudiumOS": {
+  "score": 0.11,
+  "confidence": 0.96
+ },
+ "CodeZero": {
+  "score": 0.39,
+  "confidence": 0.82
+ },
+ "Concentrix": {
+  "score": 0.26,
+  "confidence": 0.86
+ },
+ "Convergent Linux Platform": {
+  "score": 0.27,
+  "confidence": 0.88
+ },
+ "ConvexOS": {
+  "score": 0.38,
+  "confidence": 0.81
+ },
+ "Core-OS-RISC-V": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ "Cyjon": {
+  "score": 0.39,
+  "confidence": 0.79
+ },
+ "DBOS": {
+  "score": 0.44,
+  "confidence": 0.76
+ },
+ "Desktop-VMS": {
+  "score": 0.7,
+  "confidence": 0.62
+ },
+ "DiscOS": {
+  "score": 0.45,
+  "confidence": 0.78
+ },
+ "DiscoBSD": {
+  "score": 0.32,
+  "confidence": 0.86
+ },
+ "Dux": {
+  "score": 0.5,
+  "confidence": 0.74
+ },
+ "DYNIX/ptx": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "NestOS": {
+  "score": 0.4,
+  "confidence": 0.8
+ },
+ "OSE": {
+  "score": 0.33,
+  "confidence": 0.84
+ },
+ "PDP-7 Unix": {
+  "score": 0.86,
+  "confidence": 0.58
+ },
+ "VOS": {
+  "score": 0.67,
+  "confidence": 0.68
+ },
+ "GEOS-SE": {
+  "score": 0.3,
+  "confidence": 0.85
+ },
+ "MontaVista Mobilinux": {
+  "score": 0.38,
+  "confidence": 0.82
+ },
+ "Pink": {
+  "score": 0.57,
+  "confidence": 0.72
+ },
+ "Cisco IOS XR": {
+  "score": 0.8,
+  "confidence": 0.74
+ },
+ "DOS XL": {
+  "score": 0.2,
+  "confidence": 0.92
+ },
+ "RTLinux": {
+  "score": 0.71,
+  "confidence": 0.7
+ },
+ "ITRON": {
+  "score": 0.87,
+  "confidence": 0.68
+ },
+ "TSS": {
+  "score": 0.69,
+  "confidence": 0.67
+ },
+ "4.3BSD Quasijarus": {
+  "score": 0.28,
+  "confidence": 0.86
+ },
+ "9atom": {
+  "score": 0.34,
+  "confidence": 0.85
+ },
+ "9legacy": {
+  "score": 0.52,
+  "confidence": 0.74
+ },
+ "ACP/TPF": {
+  "score": 0.28,
+  "confidence": 0.87
+ },
+ "AOS/RT32": {
+  "score": 0.18,
+  "confidence": 0.92
+ },
+ "ARIX Unix": {
+  "score": 1.68,
+  "confidence": 0.43
+ },
+ "AlliedWare": {
+  "score": 0.2,
+  "confidence": 0.92
+ },
+ "Altos System V": {
+  "score": 0.6,
+  "confidence": 0.72
+ },
+ "AmigaOS 3.9": {
+  "score": 0.55,
+  "confidence": 0.72
+ },
+ "Aura": {
+  "score": 0.87,
+  "confidence": 0.57
+ },
+ "AuraOS": {
+  "score": 0.3,
+  "confidence": 0.88
+ },
+ "Avana": {
+  "score": 0.38,
+  "confidence": 0.84
+ },
+ "Axid OS": {
+  "score": 0.3,
+  "confidence": 0.84
+ },
+ "EP/IX": {
+  "score": 0.79,
+  "confidence": 0.62
+ },
+ "ERCOS": {
+  "score": 0.72,
+  "confidence": 0.66
+ },
+ "FlingOS": {
+  "score": 0.21,
+  "confidence": 0.92
+ },
+ "FrameOS": {
+  "score": 0.24,
+  "confidence": 0.92
+ },
+ "FreeDarwin": {
+  "score": 0.88,
+  "confidence": 0.68
+ },
+ "GRiD-OS": {
+  "score": 0.25,
+  "confidence": 0.88
+ },
+ "HEP/OS": {
+  "score": 0.25,
+  "confidence": 0.9
+ },
+ "HP-1000/RTE": {
+  "score": 0.19,
+  "confidence": 0.92
+ },
+ "Hubris": {
+  "score": 0.89,
+  "confidence": 0.53
+ },
+ "Hydrogen OS": {
+  "score": 0.5,
+  "confidence": 0.76
+ },
+ "IAS": {
+  "score": 0.31,
+  "confidence": 0.87
+ },
+ "Infinity OS": {
+  "score": 0.3,
+  "confidence": 0.88
+ },
+ "JTRON": {
+  "score": 0.6,
+  "confidence": 0.69
+ },
+ "KaihongOS": {
+  "score": 0.74,
+  "confidence": 0.64
+ },
+ "KataOS": {
+  "score": 0.33,
+  "confidence": 0.84
+ },
+ "L4/Alpha": {
+  "score": 0.52,
+  "confidence": 0.76
+ },
+ "L4/MIPS": {
+  "score": 0.34,
+  "confidence": 0.83
+ },
+ "L4Ka::Pistachio": {
+  "score": 0.44,
+  "confidence": 0.8
+ },
+ "LCOS": {
+  "score": 0.31,
+  "confidence": 0.86
+ },
+ "LEO I OS": {
+  "score": 0.13,
+  "confidence": 0.94
+ },
+ "LeOS": {
+  "score": 0.9,
+  "confidence": 0.54
+ },
+ "Linux on IBM Z": {
+  "score": 0.93,
+  "confidence": 0.7
+ },
+ "Little Kernel": {
+  "score": 0.98,
+  "confidence": 0.52
+ },
+ "Lua RTOS": {
+  "score": 0.37,
+  "confidence": 0.82
+ },
+ "MICROSAR OS": {
+  "score": 1.1,
+  "confidence": 0.66
+ },
+ "MP/M-80": {
+  "score": 0.22,
+  "confidence": 0.9
+ },
+ "MPE IV": {
+  "score": 0.27,
+  "confidence": 0.86
+ },
+ "MPX-32": {
+  "score": 0.15,
+  "confidence": 0.94
+ },
+ "MST Unix": {
+  "score": 0.66,
+  "confidence": 0.68
+ },
+ "MacMINIX": {
+  "score": 0.5,
+  "confidence": 0.76
+ },
+ "Mach386": {
+  "score": 0.58,
+  "confidence": 0.72
+ },
+ "MeetiX": {
+  "score": 0.31,
+  "confidence": 0.87
+ },
+ "MentOS": {
+  "score": 0.54,
+  "confidence": 0.72
+ },
+ "µC/OS": {
+  "score": 1.17,
+  "confidence": 0.7
+ },
+ "Micronix": {
+  "score": 0.68,
+  "confidence": 0.69
+ },
+ "Mimiker": {
+  "score": 0.5,
+  "confidence": 0.78
+ },
+ "MuditaOS": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "Munal-OS": {
+  "score": 0.35,
+  "confidence": 0.82
+ },
+ "Mungi": {
+  "score": 0.65,
+  "confidence": 0.67
+ },
+ "Mycelium": {
+  "score": 0.4,
+  "confidence": 0.82
+ },
+ "NDOS": {
+  "score": 0.53,
+  "confidence": 0.74
+ },
+ "NetDOS": {
+  "score": 0.32,
+  "confidence": 0.84
+ },
+ "Nightingale": {
+  "score": 0.35,
+  "confidence": 0.84
+ },
+ "OKL4": {
+  "score": 0.4,
+  "confidence": 0.8
+ },
+ "OS/MFT": {
+  "score": 0.52,
+  "confidence": 0.74
+ },
+ "OS/MP": {
+  "score": 0.57,
+  "confidence": 0.72
+ },
+ "OS/MVT": {
+  "score": 0.64,
+  "confidence": 0.67
+ },
+ "OSF/MK": {
+  "score": 0.29,
+  "confidence": 0.86
+ },
+ "OSIV/F4": {
+  "score": 0.33,
+  "confidence": 0.83
+ },
+ "Oniro": {
+  "score": 0.39,
+  "confidence": 0.8
+ },
+ "ST-DOS": {
+  "score": 0.36,
+  "confidence": 0.84
+ },
+ "SafaOS": {
+  "score": 0.22,
+  "confidence": 0.89
+ },
+ "SavaJe": {
+  "score": 0.53,
+  "confidence": 0.72
+ },
+ "Serpent OS": {
+  "score": 0.48,
+  "confidence": 0.77
+ },
+ "System/88 OS": {
+  "score": 0.19,
+  "confidence": 0.92
+ },
+ "TI System V": {
+  "score": 0.66,
+  "confidence": 0.69
+ },
+ "TUD:OS": {
+  "score": 0.35,
+  "confidence": 0.84
+ },
+ "Topix": {
+  "score": 0.47,
+  "confidence": 0.78
+ },
+ "Twizzler": {
+  "score": 0.47,
+  "confidence": 0.74
+ },
+ "Ultrix-32M": {
+  "score": 0.28,
+  "confidence": 0.87
+ },
+ "Unison RTOS": {
+  "score": 0.23,
+  "confidence": 0.9
+ },
+ "Unisys UNIX": {
+  "score": 0.67,
+  "confidence": 0.66
+ },
+ "VM/IS": {
+  "score": 0.75,
+  "confidence": 0.62
+ },
+ "VSE/ESA": {
+  "score": 0.6,
+  "confidence": 0.7
+ },
+ "Valkyrie": {
+  "score": 0.68,
+  "confidence": 0.68
+ },
+ "Vanadium OS": {
+  "score": 0.44,
+  "confidence": 0.8
+ },
+ "Viewpoint/GlobalView": {
+  "score": 0.41,
+  "confidence": 0.8
+ },
+ "VxWorks AE653": {
+  "score": 0.55,
+  "confidence": 0.73
+ },
+ "Wendin-DOS": {
+  "score": 0.79,
+  "confidence": 0.6
+ },
+ "WiNGS": {
+  "score": 0.58,
+  "confidence": 0.72
+ },
+ "Wollongong Unix": {
+  "score": 0.2,
+  "confidence": 0.9
+ },
+ "XOK": {
+  "score": 0.62,
+  "confidence": 0.7
+ },
+ "XTS-200": {
+  "score": 0.32,
+  "confidence": 0.84
+ },
+ "XTS-300": {
+  "score": 0.27,
+  "confidence": 0.88
+ },
+ "ZealOS": {
+  "score": 0.27,
+  "confidence": 0.88
+ },
+ "Open UNIX": {
+  "score": 0.7,
+  "confidence": 0.66
+ },
+ "OpenRTOS": {
+  "score": 0.44,
+  "confidence": 0.8
+ },
+ "PS/8": {
+  "score": 0.42,
+  "confidence": 0.78
+ },
+ "Paragon DOS": {
+  "score": 0.29,
+  "confidence": 0.86
+ },
+ "Paragon OSF/1": {
+  "score": 0.31,
+  "confidence": 0.84
+ },
+ "Perception": {
+  "score": 0.67,
+  "confidence": 0.64
+ },
+ "Pidi OS": {
+  "score": 0.59,
+  "confidence": 0.7
+ },
+ "Plan 42": {
+  "score": 1.11,
+  "confidence": 0.43
+ },
+ "PlusOS": {
+  "score": 0.3,
+  "confidence": 0.84
+ },
+ "Pocket OS": {
+  "score": 0.43,
+  "confidence": 0.8
+ },
+ "QUNIX": {
+  "score": 0.52,
+  "confidence": 0.74
+ },
+ "RISC OS 2": {
+  "score": 0.45,
+  "confidence": 0.78
+ },
+ "RISC OS 3": {
+  "score": 0.55,
+  "confidence": 0.72
+ },
+ "RISC OS 4": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ "RISC OS 6": {
+  "score": 0.36,
+  "confidence": 0.83
+ },
+ "RSX-11D": {
+  "score": 0.4,
+  "confidence": 0.81
+ },
+ "RSX-11M": {
+  "score": 0.55,
+  "confidence": 0.73
+ },
+ "RSX-11M-PLUS": {
+  "score": 0.41,
+  "confidence": 0.8
+ },
+ "Rainbow": {
+  "score": 0.69,
+  "confidence": 0.64
+ },
+ "Regulus": {
+  "score": 0.23,
+  "confidence": 0.91
+ },
+ "Retro Rocket": {
+  "score": 0.33,
+  "confidence": 0.82
+ },
+ "Rhombus": {
+  "score": 0.45,
+  "confidence": 0.76
+ },
+ "Rumprun": {
+  "score": 0.39,
+  "confidence": 0.81
+ },
+ "Sciopta RTOS": {
+  "score": 0.14,
+  "confidence": 0.93
+ },
+ "SINTRAN I": {
+  "score": 0.2,
+  "confidence": 0.92
+ },
+ "eTRON": {
+  "score": 1.18,
+  "confidence": 0.42
+ },
+ "embOS": {
+  "score": 0.68,
+  "confidence": 0.73
+ },
+ "intermezzOS": {
+  "score": 0.29,
+  "confidence": 0.86
+ },
+ "maestro": {
+  "score": 0.49,
+  "confidence": 0.76
+ },
+ "μITRON": {
+  "score": 0.7,
+  "confidence": 0.64
+ },
+ "rCore": {
+  "score": 0.64,
+  "confidence": 0.7
+ },
+ "Tachyon": {
+  "score": 0.5,
+  "confidence": 0.78
+ },
+ "BOS II": {
+  "score": 0.4,
+  "confidence": 0.8
+ },
+ "BOS/VS": {
+  "score": 0.25,
+  "confidence": 0.9
+ },
+ "DOS-C": {
+  "score": 0.61,
+  "confidence": 0.7
+ },
+ "Interactive 386/ix": {
+  "score": 0.41,
+  "confidence": 0.8
+ },
+ "L3": {
+  "score": 0.7,
+  "confidence": 0.64
  }
 }

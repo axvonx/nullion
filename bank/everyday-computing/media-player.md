@@ -48,6 +48,7 @@ id: media-player · domain: everyday-computing · status: approved
 - Nuclear | Nuclear Music Player (auto)
 - Gramophone | record player | Talking machine | The Phonograph | Vinyl player (auto)
 - MacAmp | Macast | MacCast (auto)
+- Pulsar (auto)
 
 ## Race condition
 - DeaDBeeF (auto)
@@ -86,7 +87,6 @@ id: media-player · domain: everyday-computing · status: approved
 - Screenbox (auto)
 - Doppler (auto)
 - Miro | Miro (video software) | Democracy Player | DTV (auto)
-- Pulsar (auto)
 
 ## Heisenbug
 - moc | Music on Console | Mocp (auto)

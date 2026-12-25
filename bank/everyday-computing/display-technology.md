@@ -30,12 +30,12 @@ id: display-technology · domain: everyday-computing · status: approved
 - 7-segment (auto)
 - Laser projection | Laser | laser projector (auto)
 - 9-segment | Nine-segment (auto)
-- Nixie tube | Nixie | nixie display (auto)
 
 ## Memory leak
 - Hologram (auto)
 - Pepper's ghost (auto)
 - Magic lantern | lanterna magica (auto)
+- Nixie tube | Nixie | nixie display (auto)
 
 ## Race condition
 - split-flap display | Solari board | split-flap | flap display | Solari departure board | Flapper board | Flap display board | Flip Display | Pragotron | Split-flap sign (auto)
@@ -50,7 +50,7 @@ id: display-technology · domain: everyday-computing · status: approved
 - Transflective LCD (auto)
 - Electroluminescence (auto)
 - Tandem OLED (auto)
-- Neon lamp (auto)
+- Neon lamp | neon glow lamp | Neon bulb | Neon indicator (auto)
 - Rear-projection display | Rear-projection (auto)
 - Autostereoscopic display | Autostereoscopy | glasses-free 3D | glassesless 3D (auto)
 - Mechanical television | Mechanical TV | mechanical scan television | Electromechanical television (auto)
@@ -102,7 +102,7 @@ id: display-technology · domain: everyday-computing · status: approved
 - Nimo tube | Nimo (auto)
 - magic eye tube | Magic eye | tuning indicator | electron-ray indicator tube | cat's eye | tuning eye | Cat eye tube | Tuning eye tube (auto)
 - phosphorescent organic light-emitting diode | PHOLED (auto)
-- Crystal LED (auto)
+- Crystal LED | Crystal LED display (auto)
 - WOLED | White OLED (auto)
 - D-ILA | Direct-drive image light amplifier (auto)
 - electrophoretic display | EPD (auto)

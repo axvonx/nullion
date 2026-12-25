@@ -25,7 +25,7 @@ id: elliptic-curve · domain: hardware-security-history · status: approved
 - BW6-761 (auto)
 - FRP256v1 (auto)
 - SM2 | sm2p256v1 | curveSM2 | 0x00,0x29 (auto)
-- Ed448 (auto)
+- Ed448 | Edwards448 (auto)
 - c2pnb163v1 (auto)
 - sect193r1 (auto)
 - E-382 (auto)

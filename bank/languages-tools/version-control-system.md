@@ -14,7 +14,6 @@ id: version-control-system · domain: languages-tools · status: approved
 - Subversion | svn | Apache Subversion (auto)
 - Mercurial | Mercurial SCM | hg (auto)
 - Dolt (auto)
-- Darcs (auto)
 
 ## Memory leak
 - PVCS | Polytron Version Control System | PVCS Version Manager | Serena PVCS Version Manager (auto)
@@ -35,6 +34,7 @@ id: version-control-system · domain: languages-tools · status: approved
 - lakeFS (auto)
 - IBM Rational Team Concert | Rational Team Concert | RTC (auto)
 - OSTree | libostree (auto)
+- Darcs | Darcs Advanced Revision Control System | David's Advanced Revision Control System (auto)
 
 ## Race condition
 - Surround SCM | Seapine Surround (auto)

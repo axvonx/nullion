@@ -31,7 +31,6 @@ id: clustering-algorithm · domain: data-graphics-algorithms · status: approved
 - Information bottleneck method | IB method (auto)
 - CACTUS (auto)
 - SAMBA | Statistical-Algorithmic Method for Bicluster Analysis (auto)
-- Dirichlet Process Mixture Model | DPMM (auto)
 
 ## Heisenbug
 - Elkan's k-means | Elkan k-means (auto)
@@ -217,6 +216,7 @@ id: clustering-algorithm · domain: data-graphics-algorithms · status: approved
 - OPTICS-Xi (auto)
 - Quick Shift (auto)
 - Adaptive Resonance Theory | ART (auto)
+- Dirichlet Process Mixture Model | DPMM (auto)
 
 ## Bit Flip
 - BIRCH | Balanced Iterative Reducing and Clustering using Hierarchies

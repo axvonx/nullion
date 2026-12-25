@@ -23,7 +23,7 @@ id: timekeeping-bug · domain: everyday-computing · status: approved
 - Zune leap-year freeze | Zune bug | Zune 30 bug | Zune leap year bug | Zune freeze | Zune 30 leap-year freeze | Zune 30 (auto)
 - 2106 problem | Y2106 | Y2106 problem (auto)
 - Year 2020 problem (auto)
-- Patriot missile failure (auto)
+- Patriot missile failure | Dhahran Patriot missile bug (auto)
 - iOS New Year's alarm bug | iPhone New Year alarm bug (auto)
 - Unix billennium | Unix billennium bug | S1G bug (auto)
 - Linux 208-day bug (auto)

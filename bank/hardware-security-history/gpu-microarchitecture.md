@@ -30,7 +30,6 @@ id: gpu-microarchitecture · domain: hardware-security-history · status: approv
 - Mali (auto)
 - Xe (auto)
 - Arm Mali (auto)
-- Larrabee | Intel Larrabee | Intel Larrabee GPU (auto)
 
 ## Memory leak
 - Feynman | NVIDIA Feynman | Nvidia feynmann (auto)
@@ -175,6 +174,7 @@ id: gpu-microarchitecture · domain: hardware-security-history · status: approv
 - Xe-HP (auto)
 - Xe-LPG (auto)
 - MIAOW | MIAOW GPU (auto)
+- Larrabee | Intel Larrabee | Intel Larrabee GPU (auto)
 
 ## Bit Flip
 - Rankine

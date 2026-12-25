@@ -13,7 +13,6 @@ id: complexity-class · domain: data-graphics-algorithms · status: approved
 - SO (auto)
 - CSPACE (auto)
 - P^NP (auto)
-- MIP* | MIP with quantum provers (auto)
 
 ## Memory leak
 - CSL | context-sensitive languages (auto)
@@ -491,6 +490,7 @@ id: complexity-class · domain: data-graphics-algorithms · status: approved
 - ⊕SAC^1 | parity SAC1 (auto)
 - FO (auto)
 - MaxNP (auto)
+- MIP* | MIP with quantum provers (auto)
 
 ## Bit Flip
 - BQP_CTC

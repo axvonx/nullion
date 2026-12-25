@@ -36,7 +36,6 @@ lead: windows, windows nt
 - Windows Phone | Winphone | Microsoft Windows Phone (auto)
 - Windows NT | WinNT | Windows NT Server (auto)
 - Windows 3.11 | WFW (auto)
-- Longhorn (auto)
 
 ## Memory leak
 - Windows 10 Mobile | W10M | Windows Phone 10 | Microsoft Windows 10 Mobile | Windows 10 for phone | Windows 10 on smartphones and small tablets | Windows 10 for smartphones and small tablets | Windows 10 for phones and small tablets | Windows 10 for phones and small devices | Windows 10 for Phones | Windows 10 Phone | WP10 (auto)
@@ -59,9 +58,10 @@ lead: windows, windows nt
 - Windows IoT (auto)
 - Windows Mobile 6 (auto)
 - Windows Small Business Server 2008 | SBS 2008 (auto)
-- Pocket PC (auto)
+- Pocket PC | PPC (auto)
 - Windows 9x | 9x | Win9x | Microsoft Windows 9x | Microsoft Windows 95/98/ME | MS Windows 9x | Windows 4.x | Windows 9x Series | Windows 95/98/ME (auto)
 - Windows Phone 7.8 | WP7.8 (auto)
+- Windows 10 IoT | Windows 10 IoT Core (auto)
 
 ## Race condition
 - Windows 10X (auto)
@@ -70,7 +70,6 @@ lead: windows, windows nt
 - Windows Embedded Standard | WES (auto)
 - Windows Embedded 8 | WES8 | Windows Embedded Standard 8 (auto)
 - Windows Storage Server | Storage Server (auto)
-- Windows 10 IoT | Windows 10 IoT Core (auto)
 
 ## Heisenbug
 - Windows Mobile 6.0 | WM6 | WM6.0 (auto)
@@ -112,8 +111,8 @@ lead: windows, windows nt
 - Cascades (auto)
 - Cedar (auto)
 - Windows Small Business Server 2011 Essentials | SBS 2011 Essentials (auto)
-- Handheld PC 2000 (auto)
-- Handheld PC Professional (auto)
+- Handheld PC 2000 | HPC 2000 (auto)
+- Handheld PC Professional | HPC Pro (auto)
 - Windows Embedded POSReady 2009 | POSReady 2009 (auto)
 - Crossbow (auto)
 - Merlin (auto)
@@ -160,6 +159,7 @@ lead: windows, windows nt
 - Windows Thin PC (auto)
 - Windows Embedded NavReady | NavReady (auto)
 - Windows Server, version 1709 | Windows Server 1709 (auto)
+- Longhorn (auto)
 
 ## Bit Flip
 - Windows Embedded Automotive

@@ -39,7 +39,6 @@ id: copy-protection · domain: everyday-computing · status: approved
 - Uplay | Ubisoft Connect | Ubisoft Game Launcher (auto)
 - EA Online Pass | Online pass (auto)
 - Activation Lock | iCloud Activation Lock (auto)
-- Lenslok (auto)
 
 ## Race condition
 - FlexNet Publisher | FlexNet | FlexLM (auto)
@@ -261,6 +260,7 @@ id: copy-protection · domain: everyday-computing · status: approved
 - Sony ARccOS | Sony ARccOS Protection (auto)
 - Verimatrix (auto)
 - FinalCode | Fasoo FinalCode (auto)
+- Lenslok (auto)
 
 ## Bit Flip
 - Video Encoded Invisible Light | VEIL

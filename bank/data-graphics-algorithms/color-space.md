@@ -39,8 +39,6 @@ id: color-space · domain: data-graphics-algorithms · status: approved
 - RYB | Red Yellow Blue | RYB color | RYB colour | RYB colour model | RYB colour space (auto)
 - Pantone Matching System | Pantone (auto)
 - RAL | RAL Classic | RAL color chart | RAL color standard | RAL colour | RAL colour system (auto)
-- DaVinci Intermediate OETF | colour.models.oetf_DaVinciIntermediate (auto)
-- Extended Linear sRGB (auto)
 
 ## Heisenbug
 - Best RGB (auto)
@@ -220,6 +218,8 @@ id: color-space · domain: data-graphics-algorithms · status: approved
 - Hybrid log-gamma | HLG | ARIB STD-B67 | colour.models.oetf_ARIBSTDB67 | BT.2100 HLG | colour.models.oetf_BT2100_HLG (auto)
 - BT.470 525 | colour.models.RGB_COLOURSPACE_BT470_525 (auto)
 - BT.470 625 | colour.models.RGB_COLOURSPACE_BT470_625 | PAL/SECAM | pal_secam (auto)
+- DaVinci Intermediate OETF | colour.models.oetf_DaVinciIntermediate (auto)
+- Extended Linear sRGB (auto)
 
 ## Bit Flip
 - CIE RGB | CIE 1931 RGB

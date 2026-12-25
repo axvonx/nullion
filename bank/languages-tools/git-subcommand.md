@@ -43,7 +43,6 @@ id: git-subcommand · domain: languages-tools · status: approved
 - stage | git-stage (auto)
 - switch | git-switch (auto)
 - worktree | git-worktree (auto)
-- rerere | git-rerere (auto)
 
 ## Memory leak
 - difftool | git-difftool (auto)
@@ -69,6 +68,7 @@ id: git-subcommand · domain: languages-tools · status: approved
 - am | git-am (auto)
 - bundle | git-bundle (auto)
 - fast-import | git-fast-import (auto)
+- rerere | git-rerere (auto)
 
 ## Race condition
 - send-email | git-send-email (auto)
@@ -88,7 +88,6 @@ id: git-subcommand · domain: languages-tools · status: approved
 - credential-store | git-credential-store (auto)
 - diff-files | git-diff-files (auto)
 - merge-tree | git-merge-tree (auto)
-- scalar (auto)
 
 ## Heisenbug
 - archimport | git-archimport (auto)
@@ -175,6 +174,7 @@ id: git-subcommand · domain: languages-tools · status: approved
 - fast-export | git-fast-export (auto)
 - stripspace | git-stripspace (auto)
   note: Normalizes whitespace and strips comment lines from commit messages and patches.
+- scalar (auto)
 
 ## Bit Flip
 - whatchanged | git-whatchanged

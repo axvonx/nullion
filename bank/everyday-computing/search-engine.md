@@ -25,7 +25,6 @@ id: search-engine · domain: everyday-computing · status: approved
 - WebCrawler | WebCrawler Search (auto)
 - Indeed (auto)
 - Not Evil (auto)
-- Archie (auto)
 
 ## Memory leak
 - Kagi | Kagi Search | kagi.com (auto)
@@ -59,7 +58,6 @@ id: search-engine · domain: everyday-computing · status: approved
 - Grams (auto)
 - Powerset (auto)
 - FAST Search & Transfer | FAST Search | FAST Search and Transfer (auto)
-- Mail.ru Search | go.mail.ru (auto)
 
 ## Race condition
 - Searx (auto)
@@ -91,6 +89,7 @@ id: search-engine · domain: everyday-computing · status: approved
 - Sesam (auto)
 - Wiby (auto)
 - SearchFox (auto)
+- Archie (auto)
 
 ## Heisenbug
 - Najdi.si | Najdi (auto)
@@ -449,6 +448,7 @@ id: search-engine · domain: everyday-computing · status: approved
 - Secret Search Engine Labs (auto)
 - eTBLAST (auto)
 - SavvySearch (auto)
+- Mail.ru Search | go.mail.ru (auto)
 
 ## Bit Flip
 - Veronica

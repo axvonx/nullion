@@ -955,6 +955,21 @@
    "title": "Linda (coordination language)",
    "wikidata": []
   },
+  "Literate programming": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "lead": "<b>Literate programming</b> (<b>LP</b>) is a programming paradigm introduced in 1984 by Donald Knuth in which a computer program is given as an explanation of how it works in a natural language, such as English, interspersed (embedded) with snippets of macros and traditional source code, from which compilable source code can be generated. The approach is used in scientific computing and in data science routinely for reproducible research and open access purposes. Literate programming tools are used by millions of programmers today.",
+   "missing": false,
+   "qid": "Q607703",
+   "redirects": {
+    "Literate Program": [],
+    "Literate Programming": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "Literate programming",
+   "wikidata": []
+  },
   "Logic programming": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -2700,6 +2715,13 @@
    "redirect": true,
    "to": "Prototype-based programming"
   },
+  "Literate Program": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": true,
+   "to": "Literate programming"
+  },
   "Logic program": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -3325,6 +3347,13 @@
    "redirect": false,
    "to": "Unit"
   },
+  "VPL": {
+   "disambiguation": true,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": false,
+   "to": "VPL"
+  },
   "Value-level": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -3347,6 +3376,13 @@
    "rcats": [],
    "redirect": false,
    "to": null
+  },
+  "block coding": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": true,
+   "to": "Visual programming language"
   },
   "chemical abstract machine": {
    "disambiguation": false,

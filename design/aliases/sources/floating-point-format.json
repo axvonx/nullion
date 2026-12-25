@@ -927,6 +927,13 @@
    "redirect": true,
    "to": "Half-precision floating-point format"
   },
+  "16-bit posit": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "256-bit binary floating-point format": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -973,6 +980,13 @@
    "redirect": true,
    "to": "Single-precision floating-point format"
   },
+  "32-bit posit": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "64-bit binary floating-point format": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -1010,6 +1024,13 @@
    "redirect": true,
    "to": "Double-precision floating-point format"
   },
+  "64-bit posit": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "68881 extended precision": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -1038,6 +1059,13 @@
    "redirect": true,
    "to": "Minifloat"
   },
+  "8-bit posit": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "80-bit extended": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -1062,6 +1090,13 @@
   "ARM FP16 alternative": {
    "disambiguation": false,
    "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "ARM alternative FP16": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
    "rcats": [],
    "redirect": false,
    "to": null
@@ -1171,6 +1206,13 @@
    "redirect": true,
    "to": "Hexadecimal floating point"
   },
+  "HiF8": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Hybrid FP8": {
    "disambiguation": false,
    "fetched": "2026-12-24",
@@ -1212,6 +1254,13 @@
    "rcats": [],
    "redirect": true,
    "to": "Half-precision floating-point format"
+  },
+  "IEEE decimal256": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "IEEE decimal32": {
    "disambiguation": false,

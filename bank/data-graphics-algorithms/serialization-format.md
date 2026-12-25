@@ -36,7 +36,6 @@ id: serialization-format · domain: data-graphics-algorithms · status: approved
 - EDI | Electronic Data Interchange (auto)
 - multipart/form-data | form-data (auto)
 - GGUF (auto)
-- S-expressions | S-expression | sexp | Lisp s-expression | Canonical S-expressions (auto)
 
 ## Memory leak
 - Cap'n Proto | Capnp (auto)
@@ -92,6 +91,7 @@ id: serialization-format · domain: data-graphics-algorithms · status: approved
 - BAML | Binary Application Markup Language (auto)
 - DGML | Directed Graph Markup Language (auto)
 - hOCR (auto)
+- S-expressions | S-expression | sexp | Lisp s-expression | Canonical S-expressions (auto)
 
 ## Race condition
 - Fast Infoset (auto)

@@ -29,7 +29,6 @@ id: unix-signal · domain: os-systems · status: approved
 - SIGCONT | CONT (auto)
 - SIGSTOP | STOP (auto)
 - SIGTRAP | TRAP | trace trap (auto)
-- SIGSTKFLT | STKFLT (auto)
 
 ## Race condition
 - SIGLIBRT | LIBRT (auto)
@@ -80,6 +79,7 @@ id: unix-signal · domain: os-systems · status: approved
 - SIGSHUTDN (auto)
 - SIGWINDOW (auto)
 - SIGSELECT (auto)
+- SIGSTKFLT | STKFLT (auto)
 
 ## Bit Flip
 - SIGDANGER

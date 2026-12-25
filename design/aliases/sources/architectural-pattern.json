@@ -21,6 +21,34 @@
    "title": "Action–domain–responder",
    "wikidata": []
   },
+  "Active record pattern": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "lead": "In software engineering, the <b>active record pattern</b> is an architectural pattern. It is found in software that stores in-memory object data in relational databases. It was named by Martin Fowler in his 2003 book <i>Patterns of Enterprise Application Architecture</i>. The interface of an object conforming to this pattern would include functions such as Insert, Update, and Delete, plus properties that correspond more or less directly to the columns in the underlying database table.",
+   "missing": false,
+   "qid": "Q344181",
+   "redirects": {
+    "Active Record": [],
+    "Active Record Pattern": [
+     "Redirects from other capitalisations"
+    ],
+    "Active record": [],
+    "Active record Pattern": [
+     "Redirects from other capitalisations"
+    ],
+    "Active record design pattern": [],
+    "ActiveRecord": [],
+    "ActiveRecord (Castle)": [],
+    "ActiveRecord (Rails)": [],
+    "Architectural pattern, Active Record": [],
+    "Castle ActiveRecord": [],
+    "PHP ActiveRecord": []
+   },
+   "title": "Active record pattern",
+   "wikidata": [
+    "active record"
+   ]
+  },
   "Actor model": {
    "disambiguation": false,
    "fetched": "2026-12-20",
@@ -356,6 +384,24 @@
    },
    "title": "Lambda architecture",
    "wikidata": []
+  },
+  "Message broker": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "lead": "A <b>message broker</b> (also known as an <b>integration broker</b> or <b>interface engine</b>) is an intermediary computer program module that translates a message from the formal messaging protocol of the sender to the formal messaging protocol of the receiver. Message brokers are elements in telecommunication or computer networks where software applications communicate by exchanging formally defined messages. Message brokers are a building block of message-oriented middleware (MOM) but are typically not a replacement for traditional middleware like MOM and remote procedure call (RPC).",
+   "missing": false,
+   "qid": "Q6821765",
+   "redirects": {
+    "List of message broker software": [
+     "Redirects to sections"
+    ],
+    "Queue manager": []
+   },
+   "title": "Message broker",
+   "wikidata": [
+    "integration broker",
+    "event bus"
+   ]
   },
   "Message bus": {
    "disambiguation": false,
@@ -1053,6 +1099,13 @@
    "redirect": false,
    "to": "ADR"
   },
+  "Active record design pattern": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": true,
+   "to": "Active record pattern"
+  },
   "Actor": {
    "disambiguation": false,
    "fetched": "2026-12-20",
@@ -1095,6 +1148,13 @@
    ],
    "redirect": true,
    "to": "Actor"
+  },
+  "Architectural pattern, Active Record": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": true,
+   "to": "Active record pattern"
   },
   "Async request-reply": {
    "disambiguation": false,
@@ -1141,6 +1201,13 @@
    "rcats": [],
    "redirect": false,
    "to": "CIF"
+  },
+  "Castle ActiveRecord": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": true,
+   "to": "Active record pattern"
   },
   "Client server communication": {
    "disambiguation": false,
@@ -1538,6 +1605,13 @@
    "redirect": true,
    "to": "Presentation–abstraction–control"
   },
+  "PHP ActiveRecord": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": true,
+   "to": "Active record pattern"
+  },
   "Passive replication": {
    "disambiguation": false,
    "fetched": "2026-12-22",
@@ -1676,6 +1750,13 @@
    ],
    "redirect": true,
    "to": "Publish–subscribe pattern"
+  },
+  "Queue manager": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": true,
+   "to": "Message broker"
   },
   "RAG": {
    "disambiguation": true,
@@ -1997,6 +2078,13 @@
    "redirect": false,
    "to": null
   },
+  "application shell": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "boundary–control–entity": {
    "disambiguation": false,
    "fetched": "2026-12-20",
@@ -2018,6 +2106,13 @@
    "redirect": false,
    "to": null
   },
+  "event bus": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "function as a service": {
    "disambiguation": false,
    "fetched": "2026-12-20",
@@ -2028,6 +2123,20 @@
   "inbox pattern": {
    "disambiguation": false,
    "fetched": "2026-12-20",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "integration broker": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "interface engine": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
    "rcats": [],
    "redirect": false,
    "to": null
@@ -2053,6 +2162,13 @@
    "redirect": false,
    "to": null
   },
+  "miniservices": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "model–view–binder": {
    "disambiguation": false,
    "fetched": "2026-12-20",
@@ -2069,6 +2185,13 @@
    ],
    "redirect": true,
    "to": "Multitier architecture"
+  },
+  "outbox pattern": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "peer to peer network": {
    "disambiguation": false,

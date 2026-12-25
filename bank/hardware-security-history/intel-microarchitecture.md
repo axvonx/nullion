@@ -39,7 +39,6 @@ id: intel-microarchitecture · domain: hardware-security-history · status: appr
 - Haswell | HSW | Intel Haswell (auto)
 - Sapphire Rapids | SPR (auto)
 - Nova Lake | NVL (auto)
-- Cannon Lake | CNL (auto)
 
 ## Memory leak
 - Meteor Lake | MTL | Intel Meteor Lake | Meteor Lake-H | Meteor Lake-PS | Meteor Lake-U15 | Meteor Lake-U9 (auto)
@@ -146,6 +145,7 @@ id: intel-microarchitecture · domain: hardware-security-history · status: appr
 - Lincroft (auto)
 - Lakemont (auto)
 - Mendocino (auto)
+- Cannon Lake | CNL (auto)
 
 ## Bit Flip
 - Larrabee

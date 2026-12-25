@@ -15,7 +15,6 @@ id: dns-record-type · domain: os-systems · status: approved
 - PTR | pointer | reverse | reverse pointer | PTR record (auto)
 - TXT | text | text record | TXT record (auto)
 - SPF | sender policy framework | SPF record | Sender Policy Framework record (auto)
-- LOC | location | geo location | LOC record (auto)
 
 ## Memory leak
 - HTTPS | HTTPS binding | HTTPS RR | HTTPS record (auto)
@@ -23,6 +22,7 @@ id: dns-record-type · domain: os-systems · status: approved
 - TLSA | TLS association | DANE | DNS-based Authentication of Named Entities (auto)
 - URI | uniform resource identifier | URI record (auto)
 - IPN (auto)
+- LOC | location | geo location | LOC record (auto)
 
 ## Race condition
 - CAA | certification authority authorization | CA authorization | CAA record | DNS Certification Authority Authorization | Certificate Authority Authorization | DNS CAA (auto)

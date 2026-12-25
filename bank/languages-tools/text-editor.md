@@ -70,7 +70,7 @@ id: text-editor · domain: languages-tools · status: approved
 - xi-editor (auto)
 - TeXstudio | TexmakerX (auto)
 - Texmaker (auto)
-- Write! (auto)
+- Write! | Write! App (auto)
 
 ## Race condition
 - NEdit | Nirvana Editor (auto)
@@ -238,7 +238,7 @@ id: text-editor · domain: languages-tools · status: approved
 - RPED (auto)
 - ttt-editor (auto)
 - CANDE (auto)
-- Enter TeX (auto)
+- Enter TeX | LaTeXila | GNOME-LaTeX (auto)
 - MIFES (auto)
 - Mery (auto)
 - Runestone (auto)
@@ -272,7 +272,7 @@ id: text-editor · domain: languages-tools · status: approved
 - hecto (auto)
 - Macromedia HomeSite | HomeSite | Allaire HomeSite | Adobe HomeSite (auto)
 - Leo | Literate Editor with Outlines (auto)
-- Atari Assembler Editor (auto)
+- Atari Assembler Editor | Assembler Editor (auto)
 - Sysedit | System Configuration Editor | Sysedit.exe (auto)
 - Edwood (auto)
 - Lem (auto)

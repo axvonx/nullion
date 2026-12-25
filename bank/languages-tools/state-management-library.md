@@ -20,12 +20,11 @@ id: state-management-library · domain: languages-tools · status: approved
 - Vuex | Vuex.js (auto)
 - Pinia | Pinia.js | Vue Pinia (auto)
 - Flux | vue-flux | Facebook Flux (auto)
-- RTK Query (auto)
+- RTK Query | Redux Toolkit Query (auto)
 - Reflux (auto)
 - GetX (auto)
 - BLoC | Business Logic Component (auto)
 - rebloc (auto)
-- The Elm Architecture | Elm Architecture (auto)
 
 ## Memory leak
 - Relay | Relay Modern (auto)
@@ -63,6 +62,7 @@ id: state-management-library · domain: languages-tools · status: approved
 - Om Next (auto)
 - ng-redux (auto)
 - use-between (auto)
+- The Elm Architecture | Elm Architecture (auto)
 
 ## Heisenbug
 - Fulcro (auto)

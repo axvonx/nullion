@@ -27,7 +27,6 @@ id: parsing-algorithm · domain: data-graphics-algorithms · status: approved
 - LR (auto)
 - SLL (auto)
 - LALR(k) (auto)
-- Pratt parsing | Pratt parser | Pratt | TDOP | Top-down operator precedence (auto)
 
 ## Memory leak
 - packrat parser | packrat parsing | Packrat | left-recursive packrat (auto)
@@ -41,7 +40,7 @@ id: parsing-algorithm · domain: data-graphics-algorithms · status: approved
 - tail recursive parser (auto)
 - Pika parsing | Pika parser (auto)
 - Unger's parsing method | Unger parser | Unger parsing (auto)
-- Valiant's algorithm (auto)
+- Valiant's algorithm | Valiant parsing (auto)
 - Frost-Hafiz-Callaghan parsing (auto)
 - bounded-context parsing (auto)
 - augmented transition network parsing | ATN parsing | ATN parser | ATN (auto)
@@ -94,10 +93,11 @@ id: parsing-algorithm · domain: data-graphics-algorithms · status: approved
 - Burke–Fisher error repair (auto)
 - Scannerless parsing | lexerless parsing | Scannerless parser (auto)
 - Aycock–Horspool algorithm | Aycock–Horspool (auto)
-- Graham–Harrison–Ruzzo algorithm (auto)
+- Graham–Harrison–Ruzzo algorithm | GHR algorithm | GHR parsing (auto)
 - Samelson–Bauer algorithm | Bauer-Samelson algorithm (auto)
 - head-corner parsing (auto)
 - probabilistic CYK | probabilistic CKY (auto)
+- Pratt parsing | Pratt parser | Pratt | TDOP | Top-down operator precedence (auto)
 
 ## Bit Flip
 - parsing with derivatives | Derivative parsing | Brzozowski derivative parsing

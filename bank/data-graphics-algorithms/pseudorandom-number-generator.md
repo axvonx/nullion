@@ -29,7 +29,6 @@ id: pseudorandom-number-generator · domain: data-graphics-algorithms · status:
 ## Race condition
 - Xorshift* (auto)
 - Rule 30 (auto)
-- ChaCha8Rand (auto)
 
 ## Heisenbug
 - Tausworthe generator | taus | taus113 | taus88 | Tausworthe | taus2 | gsl_rng_taus2 (auto)
@@ -286,6 +285,7 @@ id: pseudorandom-number-generator · domain: data-graphics-algorithms · status:
 - LFSR113 (auto)
 - Mother of All (auto)
 - PCG64 DXSM (auto)
+- ChaCha8Rand (auto)
 
 ## Bit Flip
 - R250

@@ -87,7 +87,6 @@ id: software-metric · domain: languages-tools · status: approved
 - Maintainability rating (auto)
 - Requirements coverage (auto)
 - Time to first byte (TTFB) | time to first byte | TTFB (auto)
-- Weissman score (auto)
 
 ## Memory leak
 - Cumulative Layout Shift (CLS) | Cumulative Layout Shift (auto)
@@ -100,6 +99,7 @@ id: software-metric · domain: languages-tools · status: approved
 - Largest Contentful Paint (LCP) | largest contentful paint | LCP (auto)
 - Interaction to Next Paint (INP) | Interaction to Next Paint (auto)
 - COCOMO | Constructive Cost Model | COCOMO II (auto)
+- Weissman score (auto)
 
 ## Heisenbug
 - number of arguments | NARGS (auto)

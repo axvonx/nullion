@@ -302,5 +302,141 @@
  "preserve whole object": {
   "score": 1.45,
   "confidence": 0.64
+ },
+ "Encapsulate Downcast": {
+  "score": 1.24,
+  "confidence": 0.72
+ },
+ "Inline Singleton": {
+  "score": 2.0,
+  "confidence": 0.64
+ },
+ "Move Accumulation to Collecting Parameter": {
+  "score": 1.11,
+  "confidence": 0.68
+ },
+ "Move Accumulation to Visitor": {
+  "score": 1.19,
+  "confidence": 0.66
+ },
+ "Move Creation Knowledge to Factory": {
+  "score": 1.98,
+  "confidence": 0.36
+ },
+ "Move Embellishment to Decorator": {
+  "score": 1.43,
+  "confidence": 0.29
+ },
+ "Replace Conditional Dispatcher with Command": {
+  "score": 1.67,
+  "confidence": 0.58
+ },
+ "Replace Constructors with Creation Methods": {
+  "score": 1.84,
+  "confidence": 0.51
+ },
+ "Unify Interfaces with Adapter": {
+  "score": 2.3,
+  "confidence": 0.48
+ },
+ "Introduce Foreign Key": {
+  "score": 1.86,
+  "confidence": 0.43
+ },
+ "Change Bidirectional Association to Unidirectional": {
+  "score": 2.77,
+  "confidence": 0.4
+ },
+ "Change Unidirectional Association to Bidirectional": {
+  "score": 2.34,
+  "confidence": 0.51
+ },
+ "Hide Method": {
+  "score": 2.48,
+  "confidence": 0.19
+ },
+ "Introduce Foreign Method": {
+  "score": 1.46,
+  "confidence": 0.53
+ },
+ "Replace Delegation with Inheritance": {
+  "score": 2.43,
+  "confidence": 0.55
+ },
+ "Replace Hard-Coded Notification with Observer": {
+  "score": 2.0,
+  "confidence": 0.43
+ },
+ "Replace Implicit Language with Interpreter": {
+  "score": 1.32,
+  "confidence": 0.58
+ },
+ "Replace Implicit Tree with Composite": {
+  "score": 1.28,
+  "confidence": 0.66
+ },
+ "Replace Parameter with Method Call": {
+  "score": 2.35,
+  "confidence": 0.52
+ },
+ "Replace State-Altering Conditionals with State": {
+  "score": 1.21,
+  "confidence": 0.68
+ },
+ "Split Temporary Variable": {
+  "score": 2.98,
+  "confidence": 0.39
+ },
+ "Replace Parameter with Method": {
+  "score": 2.41,
+  "confidence": 0.56
+ },
+ "Move Column": {
+  "score": 1.59,
+  "confidence": 0.46
+ },
+ "Introduce Local Extension": {
+  "score": 1.21,
+  "confidence": 0.62
+ },
+ "Introduce Polymorphic Creation with Factory Method": {
+  "score": 1.92,
+  "confidence": 0.48
+ },
+ "Replace Array with Object": {
+  "score": 3.02,
+  "confidence": 0.4
+ },
+ "Replace Conditional Logic with Strategy": {
+  "score": 2.76,
+  "confidence": 0.43
+ },
+ "Replace One/Many Distinctions with Composite": {
+  "score": 1.62,
+  "confidence": 0.54
+ },
+ "Encapsulate Table with View": {
+  "score": 1.37,
+  "confidence": 0.62
+ },
+ "Compose Method": {
+  "score": 2.46,
+  "confidence": 0.49
+ },
+ "Extract Adapter": {
+  "score": 2.48,
+  "confidence": 0.54
+ },
+ "Duplicate Observed Data": {
+  "score": 1.3,
+  "confidence": 0.38
+ },
+ "Encapsulate Classes with Factory": {
+  "score": 1.78,
+  "confidence": 0.49
+ },
+ "Encapsulate Composite with Builder": {
+  "score": 0.78,
+  "confidence": 0.62
  }
 }

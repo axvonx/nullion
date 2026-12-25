@@ -589,6 +589,92 @@
    "title": "Simics",
    "wikidata": []
   },
+  "SoftICE": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "lead": "<b>SoftICE</b> is a kernel mode debugger for DOS and Windows up to Windows NT. It is designed to run underneath Windows, so that the operating system is unaware of its presence. Unlike an application debugger, SoftICE is capable of suspending all operations in Windows when instructed. Due to its low-level capabilities, SoftICE is also popular as a software cracking tool.",
+   "missing": false,
+   "qid": "Q2294840",
+   "redirects": {
+    "Compuware SoftICE": [
+     "Redirects to related topics"
+    ],
+    "Compuware SoftICE Driver Suite": [
+     "Redirects to related topics"
+    ],
+    "Compuware VSI": [
+     "Redirects from abbreviations",
+     "Redirects to related topics"
+    ],
+    "Compuware Visual SoftICE": [
+     "Redirects to related topics"
+    ],
+    "Kernel mode debugger": [],
+    "NuMega SoftICE": [
+     "Redirects to related topics"
+    ],
+    "NuMega SoftICE for DOS": [
+     "Redirects to related topics"
+    ],
+    "NuMega SoftICE for NetWare": [
+     "Redirects to related topics"
+    ],
+    "NuMega SoftICE/95": [
+     "Redirects to related topics"
+    ],
+    "NuMega SoftICE/NT": [
+     "Redirects to related topics"
+    ],
+    "NuMega SoftICE/W": [
+     "Redirects to related topics"
+    ],
+    "RR0D": [
+     "Redirects to sections"
+    ],
+    "Rasta Ring 0 Debugger": [
+     "Redirects to sections"
+    ],
+    "Soft-ICE": [],
+    "SoftICE 4.0": [
+     "Redirects to related topics"
+    ],
+    "SoftICE 4.05": [
+     "Redirects to related topics"
+    ],
+    "SoftICE Driver Suite": [
+     "Redirects to related topics"
+    ],
+    "SoftICE Driver Suite 2.6": [
+     "Redirects to related topics"
+    ],
+    "SoftICE for DOS": [
+     "Redirects to related topics"
+    ],
+    "SoftICE for NetWare": [
+     "Redirects to related topics"
+    ],
+    "SoftICE/95": [
+     "Redirects to related topics"
+    ],
+    "SoftICE/NT": [
+     "Redirects to related topics"
+    ],
+    "SoftICE/W": [
+     "Redirects to related topics"
+    ],
+    "SoftIce": [
+     "Redirects from other capitalisations"
+    ],
+    "Softice": [
+     "Redirects from other capitalisations"
+    ],
+    "Visual SoftICE": [
+     "Redirects to related topics"
+    ]
+   },
+   "title": "SoftICE",
+   "wikidata": []
+  },
   "Turbo Debugger": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -914,9 +1000,23 @@
    "redirect": false,
    "to": null
   },
+  "Kernel mode debugger": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": true,
+   "to": "SoftICE"
+  },
   "Linaro DDT": {
    "disambiguation": false,
    "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Linux crash utility": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
    "rcats": [],
    "redirect": false,
    "to": null
@@ -933,6 +1033,13 @@
   "MS Script Debugger": {
    "disambiguation": false,
    "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Managed Debugger": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
    "rcats": [],
    "redirect": false,
    "to": null

@@ -5,12 +5,12 @@
 | tier | new | bank today | of the new, confirmed lines that disagree |
 |---|---|---|---|
 | off-by-one | 2 (1%) | 2 | 0 |
-| npe | 14 (6%) | 15 | 0 |
-| leak | 2 (1%) | 12 | 0 |
-| race | 9 (4%) | 75 | 0 |
-| heisenbug | 191 (88%) | 114 | 0 |
+| npe | 14 (6%) | 14 | 0 |
+| leak | 2 (1%) | 2 | 0 |
+| race | 9 (4%) | 9 | 0 |
+| heisenbug | 191 (88%) | 191 | 0 |
 
-Same tier as today: 139/218 (64%).
+Same tier as today: 218/218 (100%).
 
 ## Off-by-one (2)
 
@@ -30,6 +30,6 @@ Baconian cipher 1.9 [3044c 0q 0f 0s 0p], Hill cipher 1.7 [1711c 0q 0f 0s 0p], Bo
 
 ## Heisenbug (191)
 
-Commercial Enigma 1.8 [0c 0q 0f 0s 0p], Keyword cipher 1.8 [0c 0q 0f 0s 0p], Cipher runes 1.7 [809c 0q 0f 0s 0p], Autokey cipher 1.7 [1012c 0q 11f 0s 2p], The Alphabet Cipher 1.6 [247c 0q 0f 0s 0p], Enigma M4 1.5 [0c 0q 8f 0s 4p], Homophonic substitution cipher 1.5 [0c 0q 0f 0s 0p], WWII 'Fish' ciphers 1.3 [0c 0q 0f 0s 0p], ADFGVX 1.3 [0c 0q 0f 0s 2p], Double transposition cipher 1.3 [0c 0q 0f 0s 0p], Beaufort cipher 1.3 [460c 0q 0f 0s 0p], Trithemius cipher 1.3 [1397c 0q 0f 0s 0p], Running key cipher 1.3 [511c 0q 0f 0s 0p], ADFGX 1.3 [0c 0q 0f 0s 0p], Jefferson wheel cipher 1.3 [660c 0q 0f 0s 0p], Four-square cipher 1.2 [467c 0q 0f 0s 0p], Alberti cipher disc 1.2 [0c 0q 0f 0s 0p], Alberti cipher 1.2 [718c 0q 0f 0s 0p], US Army Cipher Disk 1.2 [0c 0q 0f 0s 0p], Cardan grille 1.1 [708c 0q 0f 0s 3p], Bifid cipher 1.1 [661c 0q 0f 0s 0p], Turning grille 1.1 [0c 0q 0f 0s 0p], BID/60 1.1 [25c 0q 0f 0s 1p], PURPLE 1.1 [0c 0q 1f 0s 0p], Slidex 1.1 [0c 0q 0f 0s 1p], Straddling checkerboard 1.0 [291c 0q 0f 0s 0p], Route cipher 1.0 [0c 0q 0f 0s 0p], Yachta 1.0 [0c 0q 0f 0s 0p], Quagmire II 1.0 [0c 0q 0f 0s 0p], M-209 1.0 [633c 0q 0f 0s 0p], Enigma D 1.0* [0c 0q 0f 0s 0p], Enigma E 1.0* [0c 0q 0f 0s 0p], Enigma K 1.0* [0c 0q 0f 0s 0p], Null cipher 1.0 [787c 0q 2f 0s 0p], Progressive Key 1.0 [0c 0q 0f 0s 0p], Seriated Playfair 1.0 [0c 0q 0f 0s 0p], Enigma II 1.0 [0c 0q 0f 0s 0p], Great Cipher 1.0 [1048c 0q 0f 0s 0p], Abwehr Enigma 0.9 [0c 0q 0f 0s 0p], Morbit cipher 0.9 [0c 0q 0f 0s 0p], Siemens T-52 0.9 [0c 0q 0f 0s 1p], Nihilist cipher 0.9 [812c 0q 0f 0s 0p], Lorenz SZ40/42 0.9 [0c 0q 0f 0s 0p], KL-47 0.9 [0c 0q 0f 0s 0p], C-52 0.9 [699c 0q 0f 0s 0p], Nomenclator 0.9 [0c 0q 0f 0s 0p], Trifid cipher 0.9 [504c 0q 0f 0s 0p], KL-7 0.9 [500c 0q 0f 0s 0p], Koch rotor machine 0.9 [0c 0q 0f 0s 0p], KL-43 0.8 [0c 0q 0f 0s 0p], CORAL 0.8 [0c 0q 0f 0s 0p], Lacida 0.8 [36c 0q 0f 0s 0p], Gronsfeld cipher 0.8 [0c 0q 0f 0s 0p], OMI-Nistri 0.8 [0c 0q 0f 0s 0p], Quagmire I 0.8 [0c 0q 0f 0s 0p], Two-square cipher 0.8 [214c 0q 0f 0s 0p], Bazeries cylinder 0.8 [0c 0q 0f 0s 0p], Übchi 0.8 [0c 0q 0f 0s 0p], Typex 0.8 [1063c 0q 0f 0s 0p], C-36 0.8 [313c 0q 0f 0s 0p] ...
+Commercial Enigma 1.8 [0c 0q 0f 0s 0p], Keyword cipher 1.8 [0c 0q 0f 0s 0p], Cipher runes 1.7 [809c 0q 0f 0s 0p], Autokey cipher 1.7 [1012c 0q 11f 0s 2p], The Alphabet Cipher 1.6 [247c 0q 0f 0s 0p], Enigma M4 1.5 [0c 0q 8f 0s 4p], Homophonic substitution cipher 1.5 [0c 0q 0f 0s 0p], WWII 'Fish' ciphers 1.3 [0c 0q 0f 0s 0p], ADFGVX 1.3 [0c 0q 0f 0s 2p], Double transposition cipher 1.3 [0c 0q 0f 0s 0p], Beaufort cipher 1.3 [460c 0q 0f 0s 0p], Trithemius cipher 1.3 [1397c 0q 0f 0s 0p], Running key cipher 1.3 [511c 0q 0f 0s 0p], ADFGX 1.3 [0c 0q 0f 0s 0p], Jefferson wheel cipher 1.3 [660c 0q 0f 0s 0p], Four-square cipher 1.2 [467c 0q 0f 0s 0p], Alberti cipher disc 1.2 [0c 0q 0f 0s 0p], Alberti cipher 1.2 [718c 0q 0f 0s 0p], US Army Cipher Disk 1.2 [0c 0q 0f 0s 0p], Cardan grille 1.1 [708c 0q 0f 0s 3p], Bifid cipher 1.1 [661c 0q 0f 0s 0p], Turning grille 1.1 [0c 0q 0f 0s 0p], BID/60 1.1 [25c 0q 0f 0s 1p], PURPLE 1.1 [0c 0q 1f 0s 0p], Slidex 1.1 [0c 0q 0f 0s 1p], Straddling checkerboard 1.0 [291c 0q 0f 0s 0p], Route cipher 1.0 [0c 0q 0f 0s 0p], Yachta 1.0 [0c 0q 0f 0s 0p], Quagmire II 1.0 [0c 0q 0f 0s 0p], M-209 1.0 [633c 0q 0f 0s 0p], Enigma D 1.0* [0c 0q 0f 0s 0p], Enigma E 1.0* [0c 0q 0f 0s 0p], Enigma K 1.0* [0c 0q 0f 0s 0p], Null cipher 1.0 [787c 0q 2f 0s 0p], Enigma II 1.0 [0c 0q 0f 0s 0p], Progressive Key 1.0 [0c 0q 0f 0s 0p], Seriated Playfair 1.0 [0c 0q 0f 0s 0p], Great Cipher 1.0 [1048c 0q 0f 0s 0p], Abwehr Enigma 0.9 [0c 0q 0f 0s 0p], Morbit cipher 0.9 [0c 0q 0f 0s 0p], Siemens T-52 0.9 [0c 0q 0f 0s 1p], Nihilist cipher 0.9 [812c 0q 0f 0s 0p], Lorenz SZ40/42 0.9 [0c 0q 0f 0s 0p], KL-47 0.9 [0c 0q 0f 0s 0p], C-52 0.9 [699c 0q 0f 0s 0p], Nomenclator 0.9 [0c 0q 0f 0s 0p], Trifid cipher 0.9 [504c 0q 0f 0s 0p], KL-7 0.9 [500c 0q 0f 0s 0p], Koch rotor machine 0.9 [0c 0q 0f 0s 0p], CORAL 0.8 [0c 0q 0f 0s 0p], KL-43 0.8 [0c 0q 0f 0s 0p], Lacida 0.8 [36c 0q 0f 0s 0p], Gronsfeld cipher 0.8 [0c 0q 0f 0s 0p], OMI-Nistri 0.8 [0c 0q 0f 0s 0p], Quagmire I 0.8 [0c 0q 0f 0s 0p], Two-square cipher 0.8 [214c 0q 0f 0s 0p], Bazeries cylinder 0.8 [0c 0q 0f 0s 0p], Übchi 0.8 [0c 0q 0f 0s 0p], Typex 0.8 [1063c 0q 0f 0s 0p], C-36 0.8 [313c 0q 0f 0s 0p] ...
 
 `*` = Haiku's level (Jev's confidence was low); `^` = lifted into Null pointer exception by evidence {'clicks': 30000, 'se': 1000, 'stars': 20000}. [clicks/month, Stack Exchange questions, distro families, GitHub stars, Hacker News people]

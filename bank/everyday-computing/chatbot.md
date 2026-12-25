@@ -47,19 +47,18 @@ id: chatbot · domain: everyday-computing · status: approved
 - Aider (auto)
 - Duck.ai | DuckDuckGo AI Chat (auto)
 - Gemini Code Assist (auto)
-- Chai (auto)
 - Qwen | Qwen Chat (auto)
 - Devin AI | Devin (auto)
 - ChatGLM | GLM | General Language Model (auto)
 - Kagi Assistant (auto)
 - Lumo | Proton Lumo (auto)
 - Vicuna (auto)
-- Alice AI | Yandex Alice | Алиса | Alice Neural Network | Alisa | Alisa by Yandex | Alice by Yandex (auto)
 - OpenAI Codex | Codex (auto)
 - OpenClaw | Clawdbot | Moltbot | Clawd (auto)
 - Muse Spark (auto)
 - Claude Cowork | Cowork (auto)
 - Tay | Tay (chatbot) (auto)
+- Evi (auto)
 
 ## Memory leak
 - Chai AI | Chai Research (auto)
@@ -87,6 +86,7 @@ id: chatbot · domain: everyday-computing · status: approved
 - Rabbit R1 (auto)
 - Lenny (auto)
 - OpenCode (auto)
+- Alice AI | Yandex Alice | Алиса | Alice Neural Network | Alisa | Alisa by Yandex | Alice by Yandex (auto)
 
 ## Heisenbug
 - PARRY (auto)
@@ -158,7 +158,7 @@ id: chatbot · domain: everyday-computing · status: approved
 - Emma (auto)
 - GitLab Duo Chat | Duo Chat (auto)
 - JUPITER (auto)
-- SUSI.AI (auto)
+- SUSI.AI | SUSI (auto)
 - Suzette (auto)
 - Tess (auto)
 - Youper (auto)
@@ -192,7 +192,6 @@ id: chatbot · domain: everyday-computing · status: approved
 - BlackBerry Assistant (auto)
 - BuddhaBot (auto)
 - Duer | Baidu Duer | DuerOS (auto)
-- Evi (auto)
 - Jasper Chat (auto)
 - Mya (auto)
 - Negobot | Lolita | Lolita chatbot (auto)
@@ -213,6 +212,7 @@ id: chatbot · domain: everyday-computing · status: approved
 - Nomi | Nomi AI (auto)
 - Rinna (auto)
 - Wysa | Wysa AI (auto)
+- Chai (auto)
 
 ## Bit Flip
 - Robot Monk Xian'er

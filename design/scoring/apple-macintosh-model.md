@@ -1,16 +1,16 @@
 # Scoring: apple-macintosh-model (Name an Apple Macintosh model)
 
-238 answers (Bit Flip and Works on my machine left out); 4 routed to Haiku (Jev confidence < 0.4). Head: familiarity >= {'off-by-one': 4.4, 'npe': 2.0}. Tail by evidence: strong (5000, 30, None), some (1500, 10, 20) (clicks/month, Stack Exchange questions, distro families); Hacker News people {'strong': 99, 'some': 18}.
+241 answers (Bit Flip and Works on my machine left out); 4 routed to Haiku (Jev confidence < 0.4). Head: familiarity >= {'off-by-one': 4.4, 'npe': 2.0}. Tail by evidence: strong (5000, 30, None), some (1500, 10, 20) (clicks/month, Stack Exchange questions, distro families); Hacker News people {'strong': 99, 'some': 18}.
 
 | tier | new | bank today | of the new, confirmed lines that disagree |
 |---|---|---|---|
-| off-by-one | 5 (2%) | 4 | 0 |
+| off-by-one | 5 (2%) | 5 | 0 |
 | npe | 24 (10%) | 25 | 0 |
-| leak | 2 (1%) | 59 | 0 |
-| race | 7 (3%) | 78 | 0 |
-| heisenbug | 200 (84%) | 72 | 0 |
+| leak | 2 (1%) | 2 | 0 |
+| race | 8 (3%) | 9 | 0 |
+| heisenbug | 202 (84%) | 200 | 0 |
 
-Same tier as today: 104/238 (44%).
+Same tier as today: 238/241 (99%).
 
 ## Off-by-one (5)
 
@@ -24,13 +24,13 @@ Mac mini 4.1 [0c 173q 0f 0s 1692p], iBook 4.0* [0c 14q 0f 0s 117p], iMac G3 3.0*
 
 iMac G4 2.0 [14696c 0q 0f 0s 38p], Xserve 1.4 [2606c 49q 0f 0s 87p]
 
-## Race condition (7)
+## Race condition (8)
 
-Macintosh 512K 1.9 [3280c 0q 0f 0s 5p], Mac mini Server 1.8 [0c 0q 0f 0s 19p], Power Mac G4 Cube 1.7 [2863c 0q 0f 0s 24p], Macintosh Color Classic 1.7 [2289c 0q 0f 0s 1p], Macintosh Classic II 1.3 [2229c 0q 0f 0s 1p], Macintosh Portable 1.2 [2213c 0q 0f 0s 11p], Twentieth Anniversary Macintosh 0.8 [1844c 0q 0f 0s 3p]
+Macintosh 512K 1.9 [3280c 0q 0f 0s 5p], Mac mini Server 1.8 [0c 0q 0f 0s 19p], Power Mac G4 Cube 1.7 [2863c 0q 0f 0s 24p], Macintosh Color Classic 1.7 [2289c 0q 0f 0s 1p], Macintosh SE/30 1.6 [2133c 0q 0f 0s 0p], Macintosh Classic II 1.3 [2229c 0q 0f 0s 1p], Macintosh Portable 1.2 [2213c 0q 0f 0s 11p], Twentieth Anniversary Macintosh 0.8 [1844c 0q 0f 0s 3p]
 
-## Heisenbug (200)
+## Heisenbug (202)
 
-PowerBook G4 12-inch 1.9 [0c 0q 0f 0s 4p], Macintosh IIx 1.8 [864c 0q 0f 0s 1p], PowerBook 140 1.8 [661c 0q 0f 0s 0p], PowerBook G4 Aluminum 17 1.8 [0c 0q 0f 0s 1p], Macintosh LC 1.8 [1313c 0q 0f 0s 9p], Power Macintosh G3 Blue and White 1.7 [0c 0q 0f 0s 3p], PowerBook G3 Pismo 1.7 [0c 0q 0f 0s 1p], PowerBook 160 1.7 [338c 0q 0f 0s 1p], PowerBook 150 1.7 [347c 0q 0f 0s 0p], PowerBook 170 1.6 [0c 0q 0f 0s 4p], Macintosh IIci 1.6 [930c 0q 0f 0s 7p], iMac DV 1.6 [0c 0q 0f 0s 3p], PowerBook 180 1.6 [476c 0q 0f 0s 0p], PowerBook 100 1.6 [1397c 0q 0f 0s 10p], Macintosh IIcx 1.6 [802c 0q 0f 0s 1p], PowerBook 1400 1.6 [0c 0q 0f 0s 0p], Macintosh IIsi 1.6 [681c 0q 0f 0s 4p], PowerBook 520 1.5 [0c 0q 0f 0s 1p], PowerBook 145 1.5 [0c 0q 0f 0s 1p], iBook SE 1.5 [0c 0q 0f 0s 1p], PowerBook 165 1.5 [0c 0q 0f 0s 0p], Power Macintosh 6100 1.5 [0c 0q 0f 0s 4p], Macintosh IIfx 1.5 [1149c 0q 0f 0s 2p], PowerBook G3 Wallstreet 1.5 [0c 0q 0f 0s 0p], Power Macintosh 9600 1.5 [695c 0q 0f 0s 1p], PowerBook 5300 1.5 [0c 0q 0f 0s 6p], Performa 200 1.5 [0c 0q 0f 0s 0p], Performa 400 1.5 [0c 0q 0f 0s 0p], PowerBook G3 Lombard 1.5 [0c 0q 0f 0s 0p], Power Macintosh 7600 1.4 [215c 0q 0f 0s 0p], Power Mac G4 Mirrored Drive Doors 1.4 [0c 0q 0f 0s 1p], Power Macintosh 6400 1.4 [379c 0q 0f 0s 0p], Power Macintosh G3 Minitower 1.4 [0c 0q 0f 0s 0p], Macintosh LC II 1.4 [0c 0q 0f 0s 3p], PowerBook 1400c 1.4 [0c 0q 0f 0s 0p], Power Macintosh 7200 1.4 [515c 0q 0f 0s 2p], iBook G3 Dual USB 1.4 [0c 0q 0f 0s 0p], Performa 6400 1.4 [0c 0q 0f 0s 2p], PowerBook 180c 1.4 [0c 0q 0f 0s 1p], Performa 450 1.3 [0c 0q 0f 0s 0p], Power Macintosh 7100 1.3 [0c 0q 0f 0s 2p], PowerBook 5300c 1.3 [0c 0q 0f 0s 6p], Performa 520 1.3 [0c 0q 0f 0s 0p], Macintosh LC III 1.3 [0c 0q 0f 0s 1p], Performa 550 1.3 [0c 0q 0f 0s 2p], Power Macintosh 7500 1.3 [0c 0q 0f 0s 0p], Performa 460 1.3 [0c 0q 0f 0s 0p], PowerBook 165c 1.3 [0c 0q 0f 0s 0p], Performa 630 1.3 [0c 0q 0f 0s 3p], Quadra 700 1.3 [0c 0q 0f 0s 9p], Power Macintosh 8500 1.3 [368c 0q 0f 0s 0p], PowerBook 190 1.3 [265c 0q 0f 0s 0p], PowerBook 2400c 1.3 [0c 0q 0f 0s 1p], Quadra 800 1.3 [0c 0q 0f 0s 2p], Performa 600CD 1.2 [0c 0q 0f 0s 1p], PowerBook 540 1.2 [0c 0q 0f 0s 0p], Power Macintosh 8100 1.2 [0c 0q 0f 0s 0p], Power Macintosh 5400 1.2 [790c 0q 0f 0s 0p], Power Macintosh 7300 1.2 [352c 0q 0f 0s 1p], PowerBook 145B 1.2 [0c 0q 0f 0s 1p] ...
+PowerBook G4 12-inch 1.9 [0c 0q 0f 0s 4p], Macintosh IIx 1.8 [864c 0q 0f 0s 1p], PowerBook 140 1.8 [661c 0q 0f 0s 0p], PowerBook G4 Aluminum 17 1.8 [0c 0q 0f 0s 1p], Macintosh LC 1.8 [1313c 0q 0f 0s 9p], Power Macintosh G3 Blue and White 1.7 [0c 0q 0f 0s 3p], PowerBook G3 Pismo 1.7 [0c 0q 0f 0s 1p], PowerBook 160 1.7 [338c 0q 0f 0s 1p], PowerBook 150 1.7 [347c 0q 0f 0s 0p], PowerBook 170 1.6 [0c 0q 0f 0s 4p], Macintosh IIci 1.6 [930c 0q 0f 0s 7p], iMac DV 1.6 [0c 0q 0f 0s 3p], PowerBook 180 1.6 [476c 0q 0f 0s 0p], PowerBook 100 1.6 [1397c 0q 0f 0s 10p], Macintosh IIcx 1.6 [802c 0q 0f 0s 1p], PowerBook 1400 1.6 [0c 0q 0f 0s 0p], Macintosh IIsi 1.6 [681c 0q 0f 0s 4p], PowerBook 520 1.5 [0c 0q 0f 0s 1p], iBook SE 1.5 [0c 0q 0f 0s 1p], PowerBook 145 1.5 [0c 0q 0f 0s 1p], Power Macintosh 6100 1.5 [0c 0q 0f 0s 4p], PowerBook 165 1.5 [0c 0q 0f 0s 0p], Macintosh IIfx 1.5 [1149c 0q 0f 0s 2p], PowerBook G3 Wallstreet 1.5 [0c 0q 0f 0s 0p], Power Macintosh 9600 1.5 [695c 0q 0f 0s 1p], PowerBook 5300 1.5 [0c 0q 0f 0s 6p], Performa 200 1.5 [0c 0q 0f 0s 0p], Performa 400 1.5 [0c 0q 0f 0s 0p], PowerBook G3 Lombard 1.5 [0c 0q 0f 0s 0p], Power Macintosh 7600 1.4 [215c 0q 0f 0s 0p], Power Mac G4 Mirrored Drive Doors 1.4 [0c 0q 0f 0s 1p], Power Macintosh 6400 1.4 [379c 0q 0f 0s 0p], Macintosh LC II 1.4 [0c 0q 0f 0s 3p], Power Macintosh G3 Minitower 1.4 [0c 0q 0f 0s 0p], PowerBook 1400c 1.4 [0c 0q 0f 0s 0p], Power Macintosh 7200 1.4 [515c 0q 0f 0s 2p], Performa 6400 1.4 [0c 0q 0f 0s 2p], iBook G3 Dual USB 1.4 [0c 0q 0f 0s 0p], PowerBook 180c 1.4 [0c 0q 0f 0s 1p], Power Macintosh 7100 1.3 [0c 0q 0f 0s 2p], Performa 450 1.3 [0c 0q 0f 0s 0p], Macintosh LC III 1.3 [0c 0q 0f 0s 1p], Performa 520 1.3 [0c 0q 0f 0s 0p], PowerBook 5300c 1.3 [0c 0q 0f 0s 6p], Power Macintosh 7500 1.3 [0c 0q 0f 0s 0p], Performa 550 1.3 [0c 0q 0f 0s 2p], Performa 460 1.3 [0c 0q 0f 0s 0p], PowerBook 165c 1.3 [0c 0q 0f 0s 0p], Performa 630 1.3 [0c 0q 0f 0s 3p], Quadra 700 1.3 [0c 0q 0f 0s 9p], Power Macintosh 8500 1.3 [368c 0q 0f 0s 0p], PowerBook 190 1.3 [265c 0q 0f 0s 0p], PowerBook 2400c 1.3 [0c 0q 0f 0s 1p], Quadra 800 1.3 [0c 0q 0f 0s 2p], Performa 600CD 1.2 [0c 0q 0f 0s 1p], Power Macintosh 8100 1.2 [0c 0q 0f 0s 0p], PowerBook 540 1.2 [0c 0q 0f 0s 0p], Power Macintosh 5400 1.2 [790c 0q 0f 0s 0p], Power Macintosh 7300 1.2 [352c 0q 0f 0s 1p], PowerBook 145B 1.2 [0c 0q 0f 0s 1p] ...
 
 ## Recency: lifted one tier by a rise in the last two years
 

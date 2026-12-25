@@ -436,6 +436,13 @@
    "redirect": true,
    "to": "Coordinate descent"
   },
+  "DBD": {
+   "disambiguation": true,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": false,
+   "to": "DBD"
+  },
   "DLS": {
    "disambiguation": true,
    "fetched": "2026-12-21",
@@ -781,6 +788,13 @@
    "redirect": false,
    "to": null
   },
+  "Positive-Negative Momentum": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Preconditioned Stochastic Gradient Descent": {
    "disambiguation": false,
    "fetched": "2026-12-22",
@@ -829,6 +843,13 @@
    "rcats": [],
    "redirect": true,
    "to": "Rprop"
+  },
+  "SGD with decoupled weight decay": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "Semi-Stochastic Gradient Descent": {
    "disambiguation": false,
@@ -905,6 +926,20 @@
   "Super Self-Adaptive Backpropagation": {
    "disambiguation": false,
    "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Switching from Adam to SGD": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Variational Adam": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
    "rcats": [],
    "redirect": false,
    "to": null

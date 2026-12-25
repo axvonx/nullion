@@ -14,7 +14,6 @@ id: numerical-quadrature-rule · domain: data-graphics-algorithms · status: app
 - Rectangle rule | left Riemann sum | right Riemann sum (auto)
 - Riemann sum (auto)
 - Adaptive Simpson's method | Adaptive Simpson quadrature (auto)
-- tanh–sinh quadrature | tanh-sinh quadrature | Double-exponential quadrature | Double Exponential Integration (auto)
 
 ## Race condition
 - Sobol' sequence | LPτ sequence | Sobol (auto)
@@ -111,6 +110,7 @@ id: numerical-quadrature-rule · domain: data-graphics-algorithms · status: app
 - Sparse grids (auto)
 - Levin method (auto)
 - Stroud's cube rules (auto)
+- tanh–sinh quadrature | tanh-sinh quadrature | Double-exponential quadrature | Double Exponential Integration (auto)
 
 ## Bit Flip
 - Bode's rule

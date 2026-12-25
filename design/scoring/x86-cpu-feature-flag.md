@@ -4,13 +4,13 @@
 
 | tier | new | bank today | of the new, confirmed lines that disagree |
 |---|---|---|---|
-| off-by-one | 2 (1%) | 3 | 0 |
-| npe | 44 (16%) | 42 | 0 |
-| leak | 1 (0%) | 35 | 0 |
-| race | 12 (4%) | 77 | 0 |
-| heisenbug | 216 (79%) | 118 | 0 |
+| off-by-one | 2 (1%) | 2 | 0 |
+| npe | 44 (16%) | 44 | 0 |
+| leak | 1 (0%) | 1 | 0 |
+| race | 12 (4%) | 12 | 0 |
+| heisenbug | 216 (79%) | 216 | 0 |
 
-Same tier as today: 167/275 (61%).
+Same tier as today: 275/275 (100%).
 
 ## Off-by-one (2)
 
@@ -30,6 +30,6 @@ CX8 2.0 [0c 0q 0f 0s 29p], VAES 1.9 [0c 0q 0f 0s 41p], Enhanced SpeedStep 1.8 [3
 
 ## Heisenbug (216)
 
-PTI 2.0 [0c 0q 0f 0s 4p], PCLMULQDQ 1.9 [394c 0q 0f 0s 12p], AVX512VL 1.9 [0c 0q 0f 0s 3p], avx512bw 1.9 [0c 0q 0f 0s 4p], 1 GB pages 1.8 [0c 0q 0f 0s 5p], RDTSCP 1.8 [0c 0q 0f 0s 10p], HWP 1.8 [0c 0q 0f 0s 0p], pcid 1.8 [0c 0q 0f 0s 3p], EPT 1.7 [0c 0q 0f 0s 0p], prefetchi 1.7 [0c 0q 0f 0s 0p], RNG 1.7 [0c 0q 0f 0s 0p], monitor 1.7 [0c 0q 2f 0s 0p], SHA extensions 1.7 [0c 0q 0f 0s 0p], IBRS 1.7 [0c 0q 0f 0s 2p], Processor Serial Number 1.6 [0c 0q 0f 0s 0p], SMEP 1.6 [0c 0q 0f 0s 6p], avx512dq 1.6 [0c 0q 0f 0s 1p], ADX 1.6 [101c 0q 0f 0s 3p], avx512cd 1.6 [0c 0q 0f 0s 1p], Thermal Monitor 2 1.6 [0c 0q 0f 0s 0p], HLE 1.6 [0c 0q 0f 0s 0p], sse4a 1.6 [0c 0q 0f 0s 3p], SMAP 1.6 [314c 0q 0f 0s 0p], TXT 1.5 [521c 0q 0f 0s 4p], sep 1.5 [0c 0q 0f 0s 0p], STIBP 1.5 [0c 0q 0f 0s 2p], Machine Check Architecture 1.5 [111c 0q 0f 0s 0p], ibt 1.5 [0c 0q 0f 0s 0p], XSAVEOPT 1.5 [0c 0q 0f 0s 3p], Virtual 8086 Mode Extensions 1.5 [485c 0q 0f 0s 0p], DTHERM 1.5 [0c 0q 0f 0s 0p], CLFLUSHOPT 1.4 [0c 0q 0f 0s 3p], SSBD 1.4 [0c 0q 0f 0s 3p], Control-flow Enforcement Technology 1.4 [0c 0q 0f 0s 0p], AMX 1.4 [799c 0q 0f 0s 7p], avx512_fp16 1.4 [0c 0q 0f 0s 3p], UMIP 1.4 [0c 0q 0f 0s 1p], tsc_reliable 1.4 [0c 0q 0f 0s 1p], LA57 1.4 [486c 0q 0f 0s 6p], ple 1.4 [0c 0q 0f 0s 0p], PAT 1.3 [138c 0q 0f 0s 0p], TSC-deadline timer 1.3 [0c 0q 0f 0s 0p], IBPB 1.3 [0c 0q 0f 0s 5p], nonstop_tsc 1.3 [0c 0q 0f 0s 1p], PKU 1.3 [0c 0q 0f 0s 0p], cpb 1.3 [160c 0q 0f 0s 0p], arat 1.3 [0c 0q 0f 0s 0p], xtopology 1.3 [0c 0q 0f 0s 0p], CXMMX 1.3 [0c 0q 0f 0s 0p], fsgsbase 1.2 [0c 0q 0f 0s 2p], RDPID 1.2 [0c 0q 0f 0s 1p], arch_perfmon 1.2 [0c 0q 0f 0s 0p], PSE-36 1.2 [0c 0q 0f 0s 2p], VPCLMULQDQ 1.2 [0c 0q 0f 0s 1p], TSC_ADJUST 1.2 [0c 0q 0f 0s 0p], VPID 1.2 [0c 0q 0f 0s 0p], fma4 1.2 [0c 0q 0f 0s 1p], flush_l1d 1.2 [0c 0q 0f 0s 0p], Intel Processor Trace 1.2 [0c 0q 1f 0s 6p], XOP 1.2 [178c 0q 0f 0s 1p] ...
+PTI 2.0 [0c 0q 0f 0s 4p], PCLMULQDQ 1.9 [394c 0q 0f 0s 12p], AVX512VL 1.9 [0c 0q 0f 0s 3p], avx512bw 1.9 [0c 0q 0f 0s 4p], 1 GB pages 1.8 [0c 0q 0f 0s 5p], RDTSCP 1.8 [0c 0q 0f 0s 10p], pcid 1.8 [0c 0q 0f 0s 3p], HWP 1.8 [0c 0q 0f 0s 0p], EPT 1.7 [0c 0q 0f 0s 0p], prefetchi 1.7 [0c 0q 0f 0s 0p], monitor 1.7 [0c 0q 2f 0s 0p], RNG 1.7 [0c 0q 0f 0s 0p], SHA extensions 1.7 [0c 0q 0f 0s 0p], IBRS 1.7 [0c 0q 0f 0s 2p], SMEP 1.6 [0c 0q 0f 0s 6p], Processor Serial Number 1.6 [0c 0q 0f 0s 0p], avx512dq 1.6 [0c 0q 0f 0s 1p], ADX 1.6 [101c 0q 0f 0s 3p], HLE 1.6 [0c 0q 0f 0s 0p], avx512cd 1.6 [0c 0q 0f 0s 1p], Thermal Monitor 2 1.6 [0c 0q 0f 0s 0p], sse4a 1.6 [0c 0q 0f 0s 3p], SMAP 1.6 [314c 0q 0f 0s 0p], TXT 1.5 [521c 0q 0f 0s 4p], STIBP 1.5 [0c 0q 0f 0s 2p], sep 1.5 [0c 0q 0f 0s 0p], Machine Check Architecture 1.5 [111c 0q 0f 0s 0p], ibt 1.5 [0c 0q 0f 0s 0p], XSAVEOPT 1.5 [0c 0q 0f 0s 3p], Virtual 8086 Mode Extensions 1.5 [485c 0q 0f 0s 0p], DTHERM 1.5 [0c 0q 0f 0s 0p], CLFLUSHOPT 1.4 [0c 0q 0f 0s 3p], SSBD 1.4 [0c 0q 0f 0s 3p], Control-flow Enforcement Technology 1.4 [0c 0q 0f 0s 0p], AMX 1.4 [799c 0q 0f 0s 7p], avx512_fp16 1.4 [0c 0q 0f 0s 3p], UMIP 1.4 [0c 0q 0f 0s 1p], tsc_reliable 1.4 [0c 0q 0f 0s 1p], LA57 1.4 [486c 0q 0f 0s 6p], ple 1.4 [0c 0q 0f 0s 0p], PAT 1.3 [138c 0q 0f 0s 0p], TSC-deadline timer 1.3 [0c 0q 0f 0s 0p], IBPB 1.3 [0c 0q 0f 0s 5p], nonstop_tsc 1.3 [0c 0q 0f 0s 1p], PKU 1.3 [0c 0q 0f 0s 0p], cpb 1.3 [160c 0q 0f 0s 0p], xtopology 1.3 [0c 0q 0f 0s 0p], arat 1.3 [0c 0q 0f 0s 0p], CXMMX 1.3 [0c 0q 0f 0s 0p], RDPID 1.2 [0c 0q 0f 0s 1p], fsgsbase 1.2 [0c 0q 0f 0s 2p], PSE-36 1.2 [0c 0q 0f 0s 2p], VPCLMULQDQ 1.2 [0c 0q 0f 0s 1p], arch_perfmon 1.2 [0c 0q 0f 0s 0p], fma4 1.2 [0c 0q 0f 0s 1p], TSC_ADJUST 1.2 [0c 0q 0f 0s 0p], VPID 1.2 [0c 0q 0f 0s 0p], flush_l1d 1.2 [0c 0q 0f 0s 0p], Intel Processor Trace 1.2 [0c 0q 1f 0s 6p], XOP 1.2 [178c 0q 0f 0s 1p] ...
 
 `*` = Haiku's level (Jev's confidence was low); `^` = lifted into Null pointer exception by evidence {'clicks': 30000, 'se': 1000, 'stars': 20000}. [clicks/month, Stack Exchange questions, distro families, GitHub stars, Hacker News people]

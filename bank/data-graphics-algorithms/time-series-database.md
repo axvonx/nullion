@@ -19,7 +19,6 @@ id: time-series-database · domain: data-graphics-algorithms · status: approved
 - RRDtool | rrd | Round Robin Database (auto)
 - Amazon Managed Service for Prometheus | Amazon Managed Prometheus (auto)
 - RedisTimeSeries | https://oss.redislabs.com/redistimeseries (auto)
-- kdb+ | kdb (auto)
 
 ## Memory leak
 - KairosDB (auto)
@@ -96,7 +95,7 @@ id: time-series-database · domain: data-graphics-algorithms · status: approved
 - Exaquantum (auto)
 - FlashDB (auto)
 - InfoPlus.21 | IP.21 | Aspen InfoPlus.21 (auto)
-- KWDB (auto)
+- KWDB | KaiwuDB (auto)
 - LittleTable (auto)
 - MarketStore (auto)
 - OneTick (auto)
@@ -114,6 +113,7 @@ id: time-series-database · domain: data-graphics-algorithms · status: approved
 - Heroic | Spotify Heroic (auto)
 - Argus (auto)
 - Informix TimeSeries | IBM Informix TimeSeries (auto)
+- kdb+ | kdb (auto)
 
 ## Bit Flip
 - FAME | FAME (database)

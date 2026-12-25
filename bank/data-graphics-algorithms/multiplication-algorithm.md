@@ -12,7 +12,6 @@ id: multiplication-algorithm · domain: data-graphics-algorithms · status: appr
 - Russian peasant multiplication | Russian peasant | peasant multiplication | Russian multiplication | doubling and halving (auto)
 - Shift-and-add algorithm | Shift-and-add algorithms (auto)
 - grid method | Box method | matrix method | Box multiplication | Grid multiplication (auto)
-- Harvey-van der Hoeven algorithm (auto)
 
 ## Memory leak
 - Trachtenberg system | Trachtenberg | Trachtenberg speed system (auto)
@@ -114,6 +113,7 @@ id: multiplication-algorithm · domain: data-graphics-algorithms · status: appr
 - Preparata–Sarwate algorithm (auto)
 - Blakley's algorithm | Blakley's method (auto)
 - Braun multiplier | Braun array multiplier (auto)
+- Harvey-van der Hoeven algorithm (auto)
 
 ## Bit Flip
 - Genaille–Lucas rulers

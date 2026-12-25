@@ -420,6 +420,7 @@ id: language-feature · domain: languages-tools · status: approved
 - strictfp (auto)
 - Void safety | null safety (auto)
 - XML literals (auto)
+- Select | select statement (auto)
 
 ## Race condition
 - derive macro | custom derive (auto)
@@ -468,7 +469,6 @@ id: language-feature · domain: languages-tools · status: approved
 - COMEFROM (auto)
 - Digraphs and trigraphs (auto)
 - Fixed-point combinator | fixpoint combinator (auto)
-- Error set type (auto)
 
 ## Heisenbug
 - attribute macro (auto)
@@ -639,7 +639,6 @@ id: language-feature · domain: languages-tools · status: approved
 - resume (auto)
 - suspend (auto)
 - Template for (auto)
-- Select | select statement (auto)
 - Array slicing (auto)
 - Structured Exception Handling (SEH) | Microsoft-specific exception handling mechanisms (auto)
 - Hoisting | Variable hoisting (auto)
@@ -673,6 +672,7 @@ id: language-feature · domain: languages-tools · status: approved
 - Nullary constructor | No-arg constructor (auto)
 - PL/I preprocessor (auto)
 - Predication | Predicated execution (auto)
+- Error set type (auto)
 
 ## Bit Flip
 - macro hygiene

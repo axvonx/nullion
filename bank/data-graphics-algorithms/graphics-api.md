@@ -21,7 +21,6 @@ id: graphics-api · domain: data-graphics-algorithms · status: approved
 - raylib (auto)
 - SFML | Simple and Fast Multimedia Library (auto)
 - LWJGL | Lightweight Java Game Library (auto)
-- Glide | 3dfx Glide | Glide API (auto)
 
 ## Memory leak
 - WebGPU | wgpu | WebGPU API (auto)
@@ -149,6 +148,7 @@ id: graphics-api · domain: data-graphics-algorithms · status: approved
 - Rendition Verite | Verite (auto)
 - M3G | Mobile 3D Graphics API | JSR-184 | Java Mobile 3D Graphics | Mobile 3D Graphics API for J2ME | Mobile 3D Graphics API for Java ME | Mobile 3D Graphics for J2ME (auto)
 - RenderMan Interface Specification | RISpec | RenderMan Interface (auto)
+- Glide | 3dfx Glide | Glide API (auto)
 
 ## Bit Flip
 - deko3d

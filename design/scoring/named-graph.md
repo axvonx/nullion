@@ -1,16 +1,16 @@
 # Scoring: named-graph (Name a named graph or graph family)
 
-912 answers (Bit Flip and Works on my machine left out); 56 routed to Haiku (Jev confidence < 0.4). Head: familiarity >= {'off-by-one': 4.4, 'npe': 2.0}. Tail by evidence: strong (5000, 30, None), some (1500, 10, 20) (clicks/month, Stack Exchange questions, distro families); Hacker News people {'strong': 99, 'some': 18}.
+913 answers (Bit Flip and Works on my machine left out); 56 routed to Haiku (Jev confidence < 0.4). Head: familiarity >= {'off-by-one': 4.4, 'npe': 2.0}. Tail by evidence: strong (5000, 30, None), some (1500, 10, 20) (clicks/month, Stack Exchange questions, distro families); Hacker News people {'strong': 99, 'some': 18}.
 
 | tier | new | bank today | of the new, confirmed lines that disagree |
 |---|---|---|---|
-| off-by-one | 13 (1%) | 8 | 0 |
-| npe | 98 (11%) | 82 | 0 |
-| leak | 6 (1%) | 64 | 0 |
-| race | 14 (2%) | 230 | 0 |
-| heisenbug | 781 (86%) | 528 | 0 |
+| off-by-one | 13 (1%) | 13 | 0 |
+| npe | 98 (11%) | 98 | 0 |
+| leak | 6 (1%) | 6 | 0 |
+| race | 14 (2%) | 14 | 0 |
+| heisenbug | 782 (86%) | 782 | 0 |
 
-Same tier as today: 618/912 (68%).
+Same tier as today: 913/913 (100%).
 
 ## Off-by-one (13)
 
@@ -28,8 +28,8 @@ Treap 1.9 [0c 31q 0f 0s 8p], Clos network 1.8 [0c 193q 0f 0s 4p], Binomial heap 
 
 causal graph 2.0 [0c 0q 0f 0s 20p], Delaunay triangulation 1.9 [0c 0q 0f 0s 19p], Leftist tree 1.8 [0c 10q 0f 0s 0p], Cayley graph 1.6 [2804c 0q 0f 0s 4p], Range tree 1.5 [0c 23q 0f 0s 0p], Hasse diagram 1.5 [2203c 0q 0f 0s 2p], Deterministic acyclic finite state automaton 1.2 [0c 18q 0f 0s 3p], cactus graph 1.2 [549c 24q 0f 0s 1p], Min-max heap 1.2 [0c 23q 0f 0s 6p], Finger tree 1.2 [0c 16q 0f 0s 0p], Unit distance graph 1.1 [3282c 0q 0f 0s 0p], Term graph 1.0 [0c 0q 2f 3302s 0p], Sea of nodes 1.0* [0c 0q 0f 0s 34p], cograph 1.0 [2220c 0q 0f 0s 0p]
 
-## Heisenbug (781)
+## Heisenbug (782)
 
-R*-tree 2.0 [0c 0q 0f 0s 14p], Steiner tree 2.0 [0c 0q 0f 0s 2p], collaboration graph 2.0 [0c 0q 0f 0s 0p], Banyan network 1.9 [0c 0q 0f 0s 0p], perfect graph 1.9 [439c 0q 0f 0s 1p], Les Misérables co-appearance network 1.9 [0c 0q 0f 0s 0p], Les Misérables graph 1.9 [0c 0q 0f 0s 0p], Hexagonal grid graphs 1.9 [0c 0q 0f 0s 0p], dominator tree 1.9 [874c 0q 0f 0s 0p], Complete multipartite graph 1.9 [0c 0q 0f 0s 0p], implication graph 1.9 [111c 0q 0f 0s 0p], Phylogenetic tree 1.9 [0c 0q 0f 0s 0p], Points-to graph 1.9 [0c 0q 0f 0s 0p], omega network 1.9 [0c 0q 0f 0s 0p], trellis graph 1.9 [0c 0q 5f 0s 0p], Min/max k-d tree 1.9 [0c 0q 0f 0s 0p], H-tree 1.8 [0c 0q 1f 0s 0p], Triangular Lattice 1.8 [0c 0q 0f 0s 0p], Left-leaning red–black tree 1.8 [0c 0q 0f 0s 0p], R+ tree 1.8 [0c 0q 0f 0s 0p], Causal map 1.8 [0c 0q 0f 0s 0p], Exponential tree 1.8 [0c 0q 0f 0s 0p], Propositional directed acyclic graph 1.8 [85c 0q 0f 0s 0p], Threaded binary tree 1.8 [0c 0q 0f 0s 0p], Visibility graph 1.8 [0c 0q 0f 0s 0p], Kleinberg small-world graph 1.8 [0c 0q 0f 0s 0p], Graphical model 1.8 [0c 0q 0f 0s 0p], chordal graph 1.8 [797c 0q 0f 0s 2p], oriented graph 1.8 [0c 0q 0f 0s 3p], hexagonal lattice graph 1.7 [0c 0q 0f 0s 0p], Topological graph 1.7 [0c 0q 0f 0s 0p], 2-Regular Graph 1.7 [0c 0q 0f 0s 0p], Trace tree 1.7 [0c 0q 0f 0s 0p], series–parallel graph 1.7 [402c 0q 0f 0s 0p], polytree 1.7 [328c 0q 0f 0s 17p], starlike tree 1.7 [111c 0q 0f 0s 0p], Markov random field 1.7 [0c 0q 0f 0s 2p], Weight-balanced tree 1.7 [0c 0q 0f 0s 0p], Nearest neighbor graph 1.7 [0c 0q 0f 0s 0p], R-MAT 1.7 [0c 0q 2f 0s 0p], AND–OR tree 1.7 [0c 0q 0f 0s 0p], interval graph 1.7 [0c 0q 0f 0s 1p], icosahedral graph 1.7 [0c 0q 0f 0s 0p], dual graph 1.7 [1046c 0q 0f 0s 0p], Unicyclic Graphs 1.7 [0c 0q 0f 0s 0p], BCube 1.6 [0c 0q 0f 0s 0p], triangle-free graph 1.6 [414c 0q 0f 0s 0p], factor graph 1.6 [0c 0q 0f 0s 0p], T-tree 1.6 [0c 0q 0f 0s 0p], butterfly graph 1.6 [157c 0q 0f 0s 0p], circle graph 1.6 [0c 0q 0f 0s 0p], unit disk graph 1.6 [0c 0q 0f 0s 0p], Skip graph 1.6 [0c 0q 0f 0s 0p], random regular graph 1.6 [0c 0q 0f 0s 0p], pancake graph 1.6 [240c 0q 0f 0s 0p], Geometric Graphs 1.6 [0c 0q 0f 0s 1p], clique graph 1.6 [0c 0q 0f 0s 0p], intersection graph 1.6 [0c 0q 0f 0s 0p], truncated octahedron 1.6 [0c 0q 0f 0s 0p], Conceptual graph 1.6 [293c 0q 0f 0s 0p] ...
+Steiner tree 2.0 [0c 0q 0f 0s 2p], R*-tree 2.0 [0c 0q 0f 0s 14p], collaboration graph 2.0 [0c 0q 0f 0s 0p], Banyan network 1.9 [0c 0q 0f 0s 0p], perfect graph 1.9 [439c 0q 0f 0s 1p], Les Misérables co-appearance network 1.9 [0c 0q 0f 0s 0p], Les Misérables graph 1.9 [0c 0q 0f 0s 0p], Hexagonal grid graphs 1.9 [0c 0q 0f 0s 0p], dominator tree 1.9 [874c 0q 0f 0s 0p], Complete multipartite graph 1.9 [0c 0q 0f 0s 0p], implication graph 1.9 [111c 0q 0f 0s 0p], Phylogenetic tree 1.9 [0c 0q 0f 0s 0p], Points-to graph 1.9 [0c 0q 0f 0s 0p], trellis graph 1.9 [0c 0q 5f 0s 0p], Min/max k-d tree 1.9 [0c 0q 0f 0s 0p], omega network 1.9 [0c 0q 0f 0s 0p], H-tree 1.8 [0c 0q 1f 0s 0p], Left-leaning red–black tree 1.8 [0c 0q 0f 0s 0p], R+ tree 1.8 [0c 0q 0f 0s 0p], Triangular Lattice 1.8 [0c 0q 0f 0s 0p], Causal map 1.8 [0c 0q 0f 0s 0p], Exponential tree 1.8 [0c 0q 0f 0s 0p], Propositional directed acyclic graph 1.8 [85c 0q 0f 0s 0p], Threaded binary tree 1.8 [0c 0q 0f 0s 0p], Kleinberg small-world graph 1.8 [0c 0q 0f 0s 0p], Visibility graph 1.8 [0c 0q 0f 0s 0p], Graphical model 1.8 [0c 0q 0f 0s 0p], chordal graph 1.8 [797c 0q 0f 0s 2p], oriented graph 1.8 [0c 0q 0f 0s 3p], hexagonal lattice graph 1.7 [0c 0q 0f 0s 0p], Topological graph 1.7 [0c 0q 0f 0s 0p], Trace tree 1.7 [0c 0q 0f 0s 0p], 2-Regular Graph 1.7 [0c 0q 0f 0s 0p], series–parallel graph 1.7 [402c 0q 0f 0s 0p], polytree 1.7 [328c 0q 0f 0s 17p], starlike tree 1.7 [111c 0q 0f 0s 0p], Markov random field 1.7 [0c 0q 0f 0s 2p], Weight-balanced tree 1.7 [0c 0q 0f 0s 0p], R-MAT 1.7 [0c 0q 2f 0s 0p], AND–OR tree 1.7 [0c 0q 0f 0s 0p], Nearest neighbor graph 1.7 [0c 0q 0f 0s 0p], interval graph 1.7 [0c 0q 0f 0s 1p], icosahedral graph 1.7 [0c 0q 0f 0s 0p], dual graph 1.7 [1046c 0q 0f 0s 0p], Unicyclic Graphs 1.7 [0c 0q 0f 0s 0p], BCube 1.6 [0c 0q 0f 0s 0p], triangle-free graph 1.6 [414c 0q 0f 0s 0p], factor graph 1.6 [0c 0q 0f 0s 0p], T-tree 1.6 [0c 0q 0f 0s 0p], butterfly graph 1.6 [157c 0q 0f 0s 0p], circle graph 1.6 [0c 0q 0f 0s 0p], unit disk graph 1.6 [0c 0q 0f 0s 0p], random regular graph 1.6 [0c 0q 0f 0s 0p], Skip graph 1.6 [0c 0q 0f 0s 0p], pancake graph 1.6 [240c 0q 0f 0s 0p], intersection graph 1.6 [0c 0q 0f 0s 0p], Geometric Graphs 1.6 [0c 0q 0f 0s 1p], clique graph 1.6 [0c 0q 0f 0s 0p], truncated octahedron 1.6 [0c 0q 0f 0s 0p], Conceptual graph 1.6 [293c 0q 0f 0s 0p] ...
 
 `*` = Haiku's level (Jev's confidence was low); `^` = lifted into Null pointer exception by evidence {'clicks': 30000, 'se': 1000, 'stars': 20000}. [clicks/month, Stack Exchange questions, distro families, GitHub stars, Hacker News people]

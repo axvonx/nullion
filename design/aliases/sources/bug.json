@@ -2051,6 +2051,13 @@
    "redirect": true,
    "to": "Heap overflow"
   },
+  "Hibernate Query Language injection": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Horizontal Authorization": {
    "disambiguation": false,
    "fetched": "2026-12-20",
@@ -2315,6 +2322,13 @@
    "rcats": [],
    "redirect": false,
    "to": "SAS"
+  },
+  "SEU": {
+   "disambiguation": true,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": false,
+   "to": "SEU"
   },
   "SIOF": {
    "disambiguation": false,
@@ -2742,6 +2756,13 @@
    "redirect": false,
    "to": null
   },
+  "carriage return line feed injection": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "code injection vulnerability": {
    "disambiguation": false,
    "fetched": "2026-12-20",
@@ -2887,6 +2908,13 @@
    "redirect": false,
    "to": null
   },
+  "poison pill": {
+   "disambiguation": true,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": false,
+   "to": "Poison pill"
+  },
   "regular expression denial of service": {
    "disambiguation": false,
    "fetched": "2026-12-20",
@@ -2916,6 +2944,16 @@
    "rcats": [],
    "redirect": false,
    "to": null
+  },
+  "single event upset": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [
+    "Redirects from alternative hyphenations",
+    "Redirects from moves"
+   ],
+   "redirect": true,
+   "to": "Single-event upset"
   },
   "software aging": {
    "disambiguation": false,

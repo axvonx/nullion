@@ -49,7 +49,6 @@ id: x86-instruction · domain: hardware-security-history · status: approved
 - PUSHA | PUSHAD | push all (auto)
 - PUSHF | PUSHFD | PUSHFQ | push flags (auto)
 - REP | REPE | REPNE | REPNZ | REPZ (auto)
-- LOADALL (auto)
 
 ## Memory leak
 - RDTSC | read time stamp counter (auto)
@@ -1085,6 +1084,7 @@ id: x86-instruction · domain: hardware-security-history · status: approved
 - CLZERO | CLZERO Zero out full cache line (auto)
 - MCOMMIT | MCOMMIT Commit Stores To Memory (auto)
 - MONITORX | MONITORX Monitor a memory location for writes in user mode (auto)
+- LOADALL (auto)
 
 ## Bit Flip
 - XSUSLDTRK

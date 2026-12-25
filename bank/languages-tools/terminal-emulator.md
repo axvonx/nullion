@@ -44,7 +44,6 @@ id: terminal-emulator · domain: languages-tools · status: approved
 - eDEX-UI | eDEX (auto)
 - Termius | https://termius.com (auto)
 - Minicom (auto)
-- st | suckless st | simple terminal | st-rs-git | st-rs | https://codeberg.org/ideasman42/st-rs (auto)
 
 ## Memory leak
 - Console2 (auto)
@@ -183,6 +182,7 @@ id: terminal-emulator · domain: languages-tools · status: approved
 - Deepin Terminal (GTK) | https://github.com/martyr-deepin/deepin-terminal-gtk (auto)
 - iSH (auto)
 - Cathode (auto)
+- st | suckless st | simple terminal | st-rs-git | st-rs | https://codeberg.org/ideasman42/st-rs (auto)
 
 ## Bit Flip
 - x3270

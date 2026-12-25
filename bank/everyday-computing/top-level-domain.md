@@ -88,7 +88,6 @@ id: top-level-domain · domain: everyday-computing · status: approved
 - .studio (auto)
 - .xxx | dot XXX (auto)
 - .organic (auto)
-- su (auto)
 
 ## Memory leak
 - .ovh (auto)
@@ -332,6 +331,7 @@ id: top-level-domain · domain: everyday-computing · status: approved
 - .vista (auto)
 - .yandex (auto)
 - .zero (auto)
+- su (auto)
 
 ## Race condition
 - .arpa | Address and Routing Parameter Area (auto)

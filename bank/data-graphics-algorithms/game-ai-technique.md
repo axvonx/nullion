@@ -58,7 +58,6 @@ id: game-ai-technique · domain: data-graphics-algorithms · status: approved
 - Path following (auto)
 - occupancy map | occupancy grid (auto)
 - Tactical waypoints (auto)
-- goal-oriented action planning | GOAP (auto)
 
 ## Memory leak
 - negamax (auto)
@@ -160,7 +159,7 @@ id: game-ai-technique · domain: data-graphics-algorithms · status: approved
 - Generative agents (auto)
 - RAVE | Rapid Action Value Estimation (auto)
 - History heuristic (auto)
-- AI level of detail (auto)
+- AI level of detail | AI LOD (auto)
 - Arrive (auto)
 - Evade (auto)
 - Futility pruning (auto)
@@ -208,7 +207,7 @@ id: game-ai-technique · domain: data-graphics-algorithms · status: approved
 - Lemke-Howson algorithm (auto)
 - Lifelong Planning A* (auto)
 - Mass AI (auto)
-- Rainbow DQN (auto)
+- Rainbow DQN | Rainbow (auto)
 - Belief-Desire-Intention | BDI (auto)
 - Endgame solving (auto)
 - Fuzzy state machine (auto)
@@ -216,6 +215,7 @@ id: game-ai-technique · domain: data-graphics-algorithms · status: approved
 - Narrative planning (auto)
 - Regret matching (auto)
 - Smart objects (auto)
+- goal-oriented action planning | GOAP (auto)
 
 ## Bit Flip
 - proof-number search | PNS

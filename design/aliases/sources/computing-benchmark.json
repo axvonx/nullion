@@ -1030,6 +1030,13 @@
    "redirect": false,
    "to": null
   },
+  "AIDA32": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": true,
+   "to": "AIDA64"
+  },
   "ASC Purple": {
    "disambiguation": false,
    "fetched": "2026-12-22",
@@ -1056,6 +1063,13 @@
   "Ahl's Simple Benchmark": {
    "disambiguation": false,
    "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Artillery.io": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
    "rcats": [],
    "redirect": false,
    "to": null
@@ -1200,6 +1214,27 @@
    "redirect": false,
    "to": "ECI"
   },
+  "EEMBC AndEBench": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "EEMBC ULPMark": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "EVEREST": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Everest": {
    "disambiguation": false,
    "fetched": "2026-12-22",
@@ -1273,6 +1308,13 @@
    "redirect": true,
    "to": "HPC Challenge Benchmark"
   },
+  "Hammerora": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Holistic Evaluation of Language Models": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -1288,6 +1330,13 @@
    ],
    "redirect": true,
    "to": "Commercial Processing Workload"
+  },
+  "IBT": {
+   "disambiguation": true,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": false,
+   "to": "IBT"
   },
   "IOZone Filesystem Benchmark": {
    "disambiguation": false,
@@ -1462,6 +1511,13 @@
    "redirect": false,
    "to": "OSB"
   },
+  "OpenMessaging Benchmark": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "OpenText LoadRunner": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -1497,12 +1553,26 @@
    "redirect": false,
    "to": null
   },
+  "PassMark BurnInTest": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Physical Interaction Question Answering": {
    "disambiguation": false,
    "fetched": "2026-12-22",
    "rcats": [],
    "redirect": false,
    "to": null
+  },
+  "Polygraph": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": false,
+   "to": "Polygraph"
   },
   "Primate Labs": {
    "disambiguation": false,
@@ -1602,6 +1672,13 @@
    "redirect": false,
    "to": null
   },
+  "SmartBear LoadNinja": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Specmark": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -1609,9 +1686,23 @@
    "redirect": true,
    "to": "Standard Performance Evaluation Corporation"
   },
+  "Stanford Parallel Applications for Shared Memory": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Stanford Question Answering Dataset": {
    "disambiguation": false,
    "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "TPC Data Integration": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
    "rcats": [],
    "redirect": false,
    "to": null
@@ -1736,6 +1827,13 @@
   "τ-bench": {
    "disambiguation": false,
    "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "∞Bench": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
    "rcats": [],
    "redirect": false,
    "to": null

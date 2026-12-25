@@ -28,19 +28,18 @@ id: programming-paradigm · domain: languages-tools · status: approved
 - concurrent programming | Concurrent | Concurrency (auto)
 - parallel programming (auto)
 - Scripting (auto)
-- Block-based programming (auto)
+- Block-based programming | block coding (auto)
 - MapReduce (auto)
 - Class-based (auto)
 - Higher-order programming | Higher-order (auto)
 - Parallel programming model (auto)
-- Visual programming (auto)
+- Visual programming | VPL (auto)
 - Concurrent computing (auto)
 - Parallel computing (auto)
 - Distributed programming (auto)
 - Object-based programming | Object-based (auto)
 - Service-oriented programming | Service-oriented (auto)
 - Message passing (auto)
-- literate programming (auto)
 
 ## Memory leak
 - constraint programming | constraint (auto)
@@ -60,6 +59,7 @@ id: programming-paradigm · domain: languages-tools · status: approved
 - Structured concurrency (auto)
 - nondeterministic programming | Nondeterministic (auto)
 - quantum programming | Quantum program | Quantum computing (auto)
+- literate programming | Literate Program (auto)
 
 ## Race condition
 - communicating sequential processes | CSP (auto)
@@ -83,7 +83,6 @@ id: programming-paradigm · domain: languages-tools · status: approved
 - SKI combinator calculus | SKI calculus (auto)
 - Interaction nets (auto)
 - stack-oriented programming | Stack-based | stack-based programming | Stack language | Stack-oriented language | Stacked based programming (auto)
-- Tuple spaces | Linda | Linda tuple spaces (auto)
 
 ## Heisenbug
 - concurrent constraint logic programming | CCLP (auto)
@@ -109,7 +108,7 @@ id: programming-paradigm · domain: languages-tools · status: approved
 - adaptive object-oriented programming (auto)
 - bigraphical programming (auto)
 - chemical programming model | chemical abstract machine | CHAM (auto)
-- functional logic programming (auto)
+- functional logic programming | FLP (auto)
 - concurrent logic programming (auto)
 - inductive programming | Inductive (auto)
 - multi-stage programming | staged programming | MSP | Multistaged programming (auto)
@@ -170,6 +169,7 @@ id: programming-paradigm · domain: languages-tools · status: approved
 - Programming by example | by example | PBE | demonstrational programming (auto)
 - Signal programming (auto)
 - Context-oriented programming (auto)
+- Tuple spaces | Linda | Linda tuple spaces (auto)
 
 ## Bit Flip
 - choreographic programming

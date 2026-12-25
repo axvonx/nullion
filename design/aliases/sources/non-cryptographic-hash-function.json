@@ -400,6 +400,13 @@
    "redirect": false,
    "to": null
   },
+  "CAN CRC": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "CCITT CRC": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -537,6 +544,13 @@
    "redirect": false,
    "to": null
   },
+  "Modbus CRC": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Murmur one-at-a-time": {
    "disambiguation": false,
    "fetched": "2026-12-22",
@@ -628,6 +642,13 @@
    "redirect": true,
    "to": "SYSV checksum"
   },
+  "T10-DIF CRC": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Toeplitz hashing": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -641,6 +662,13 @@
    "rcats": [],
    "redirect": true,
    "to": "SYSV checksum"
+  },
+  "XMODEM CRC": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "Zobris hashing": {
    "disambiguation": false,

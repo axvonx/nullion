@@ -75,7 +75,6 @@ id: neural-network-architecture · domain: data-graphics-algorithms · status: a
 - SSD | Single Shot MultiBox Detector | Single Shot Detector (auto)
 - Jasper (auto)
 - Mamba | Mamba SSM | mamba model | Mamba-2 (auto)
-- MViTv2 | Multiscale Vision Transformer v2 (auto)
 
 ## Heisenbug
 - differentiable neural computer | DNC (auto)
@@ -379,6 +378,7 @@ id: neural-network-architecture · domain: data-graphics-algorithms · status: a
 - Linformer (auto)
 - Performer (auto)
 - RetNet | Retentive Network (auto)
+- MViTv2 | Multiscale Vision Transformer v2 (auto)
 
 ## Bit Flip
 - compositional pattern-producing network | CPPN

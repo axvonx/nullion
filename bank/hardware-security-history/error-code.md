@@ -31,6 +31,7 @@ id: error-code · domain: hardware-security-history · status: approved
 ## Memory leak
 - Adler-32 | Adler checksum (auto)
 - X-Code (auto)
+- bivariate bicycle code | BB code (auto)
 
 ## Race condition
 - low-density parity-check code | LDPC | LDPC code | low-density parity-check | Gallager codes | Gallager code (auto)
@@ -129,7 +130,7 @@ id: error-code · domain: hardware-security-history · status: approved
 - Knuth balanced code (auto)
 - Punctured convolutional code (auto)
 - Recursive systematic convolutional code (auto)
-- Tail-biting convolutional code (auto)
+- Tail-biting convolutional code | TBCC (auto)
 - Two-rail code (auto)
 - HEDGES (auto)
 - Helberg code (auto)
@@ -141,11 +142,10 @@ id: error-code · domain: hardware-security-history · status: approved
 - Tenengolts code (auto)
 - watermark code (auto)
 - Zipper code (auto)
-- bivariate bicycle code (auto)
 - cat code (auto)
 - oFEC (auto)
 - spinal codes (auto)
-- Chipkill (auto)
+- Chipkill | ECC Chipkill | Advanced ECC (auto)
 - CRC-16/MODBUS | Modbus CRC (auto)
 - ISO 7064 MOD 97-10 | ISO/IEC 7064 MOD 97-10 | MOD 97-10 (auto)
 - Varshamov-Tenengolts code | VT code (auto)
@@ -177,7 +177,7 @@ id: error-code · domain: hardware-security-history · status: approved
 - Row-Diagonal Parity | RDP (auto)
 - STAR code (auto)
 - cFEC (auto)
-- color code (auto)
+- color code | Colour code | Colour codes (auto)
 - random linear network coding | RLNC (auto)
 - toric code (auto)
 - Linear code (auto)

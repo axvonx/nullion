@@ -16,7 +16,6 @@ id: parser-generator · domain: languages-tools · status: approved
 - Lrama (auto)
 - peg/leg (auto)
 - CSLY (auto)
-- Lemon | Lemon parser generator | Lemon parser (auto)
 
 ## Memory leak
 - Lark | Lark parser (auto)
@@ -50,7 +49,6 @@ id: parser-generator · domain: languages-tools · status: approved
 - Parboiled (auto)
 - KDevelop-PG-Qt (auto)
 - cpp-peglib | peglib (auto)
-- Atlas Compiler Compiler | Tony Brooker and the Atlas Compiler Compiler (auto)
 
 ## Heisenbug
 - JetPAG | Jet Parser Auto-Generator (auto)
@@ -215,6 +213,8 @@ id: parser-generator · domain: languages-tools · status: approved
 - Langium (auto)
 - Ohm | Ohm.js (auto)
 - Spoofax | Spoofax Language Workbench (auto)
+- Lemon | Lemon parser generator | Lemon parser (auto)
+- Atlas Compiler Compiler | Tony Brooker and the Atlas Compiler Compiler (auto)
 
 ## Bit Flip
 - S/SL | S/SL programming language

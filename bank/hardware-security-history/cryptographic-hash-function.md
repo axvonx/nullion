@@ -112,7 +112,7 @@ id: cryptographic-hash-function · domain: hardware-security-history · status: 
 - LAKE (auto)
 - LASH (auto)
 - Lesamnta-LW (auto)
-- MDC-4 (auto)
+- MDC-4 | Modification Detection Code 4 (auto)
 - Reinforced Concrete (auto)
 - SPONGENT (auto)
 - SWIFFTX (auto)

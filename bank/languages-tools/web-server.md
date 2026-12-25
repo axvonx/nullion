@@ -52,6 +52,8 @@ id: web-server · domain: languages-tools · status: approved
 - Open Liberty (auto)
 - Granian (auto)
 - Hunchentoot (auto)
+- Adobe JRun | JRun (auto)
+- Virtuoso Universal Server | Virtuoso | OpenLink Virtuoso (auto)
 
 ## Race condition
 - CivetWeb (auto)
@@ -152,7 +154,6 @@ id: web-server · domain: languages-tools · status: approved
 - RWS (auto)
 - WASD (auto)
 - TclHttpd (auto)
-- Adobe JRun | JRun (auto)
 - Barracuda Web Server (auto)
 - uhttpd (auto)
 - Bandit (auto)
@@ -174,7 +175,6 @@ id: web-server · domain: languages-tools · status: approved
 - Orion Application Server | Orion (auto)
 - SAP NetWeaver Application Server | SAP NetWeaver AS | SAP Web Application Server | SAP Web AS (auto)
 - IBM WebSphere Application Server Community Edition | WASCE | WebSphere Application Server Community Edition | Gluecode (auto)
-- Virtuoso Universal Server | Virtuoso | OpenLink Virtuoso (auto)
 - Grizzly (auto)
 - Payara Server (auto)
 - Virata-EmWeb (auto)

@@ -38,7 +38,6 @@ id: classic-ai-program · domain: hardware-security-history · status: approved
 - SpamAssassin | Apache SpamAssassin (auto)
 - WolframAlpha (auto)
 - Babel Fish | AltaVista Babel Fish (auto)
-- Mark V. Shaney | Mark V Shaney (auto)
 
 ## Memory leak
 - ACL2 | A Computational Logic for Applicative Common Lisp (auto)
@@ -78,6 +77,7 @@ id: classic-ai-program · domain: hardware-security-history · status: approved
 - Zappa (auto)
 - Drools | JBoss Rules (auto)
 - FF | Fast-Forward (auto)
+- Experiments in Musical Intelligence | EMI (auto)
 
 ## Race condition
 - Dr. Sbaitso | Dr Sbaitso | Sbaitso | Doctor SBAITSO (auto)
@@ -105,7 +105,6 @@ id: classic-ai-program · domain: hardware-security-history · status: approved
 - AARON (auto)
 - Player/Stage | Player Project (auto)
 - Apertium (auto)
-- Experiments in Musical Intelligence | EMI (auto)
 
 ## Heisenbug
 - KingsRow (auto)
@@ -420,6 +419,7 @@ id: classic-ai-program · domain: hardware-security-history · status: approved
 - Theorem Proving System | TPS (auto)
 - Ringo (auto)
 - The Eureka (auto)
+- Mark V. Shaney | Mark V Shaney (auto)
 
 ## Bit Flip
 - DAYDREAMER

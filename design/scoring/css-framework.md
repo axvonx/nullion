@@ -5,12 +5,12 @@
 | tier | new | bank today | of the new, confirmed lines that disagree |
 |---|---|---|---|
 | off-by-one | 2 (1%) | 2 | 0 |
-| npe | 6 (3%) | 7 | 0 |
-| leak | 26 (12%) | 32 | 0 |
-| race | 13 (6%) | 72 | 0 |
-| heisenbug | 173 (79%) | 107 | 0 |
+| npe | 6 (3%) | 6 | 0 |
+| leak | 26 (12%) | 26 | 0 |
+| race | 13 (6%) | 13 | 0 |
+| heisenbug | 173 (79%) | 173 | 0 |
 
-Same tier as today: 138/220 (63%).
+Same tier as today: 220/220 (100%).
 
 ## Off-by-one (2)
 
@@ -30,6 +30,6 @@ PatternFly 1.6 [0c 22q 0f 0s 1p], Windi CSS 1.6 [0c 12q 0f 0s 0p], Pico CSS 1.4 
 
 ## Heisenbug (173)
 
-Less Framework 1.9 [0c 0q 0f 0s 0p], axist 1.8 [0c 0q 0f 0s 1p], minimal 1.7 [0c 0q 0f 0s 0p], Tabler 1.6 [0c 0q 1f 0s 2p], Mu 1.5 [0c 0q 0f 0s 4p], Primer CSS 1.5 [0c 0q 1f 0s 1p], Bolt 1.5 [0c 0q 0f 0s 0p], Blueprint 1.4 [0c 0q 0f 0s 0p], Layui 1.4 [0c 0q 0f 0s 0p], Skeleton 1.4 [0c 0q 2f 0s 0p], Lightning Design System 1.2 [0c 0q 0f 0s 7p], Spectre.css 1.2 [0c 7q 1f 0s 0p], Compass 1.2 [0c 0q 2f 0s 0p], Ratchet 1.2 [0c 0q 4f 0s 0p], YUI CSS 1.2 [299c 0q 0f 0s 0p], Shoelace 1.2 [0c 0q 0f 0s 0p], Siimple 1.2 [0c 0q 0f 0s 0p], Wing 1.2 [0c 0q 0f 0s 0p], min 1.2 [0c 0q 0f 0s 0p], Simple.css 1.1 [0c 0q 0f 0s 4p], Bahunya 1.1 [0c 0q 0f 0s 0p], Cutestrap 1.1 [0c 0q 0f 0s 0p], Base 1.1 [0c 0q 0f 0s 0p], GOV.UK Frontend 1.1 [0c 0q 0f 0s 1p], WeUI 1.1 [0c 0q 0f 0s 0p], Downstyler 1.1 [0c 0q 0f 0s 0p], fluidity 1.1 [0c 0q 1f 0s 0p], Photon 1.1 [0c 0q 5f 0s 0p], DSFR 1.1 [0c 0q 0f 0s 0p], minimal-stylesheet 1.1 [0c 0q 0f 0s 0p], Mi.css 1.1 [0c 0q 0f 0s 0p], Tiny.css 1.1 [0c 3q 0f 0s 0p], Paper 1.0 [0c 0q 6f 0s 0p], GOV.UK Elements 1.0 [0c 0q 0f 0s 0p], Bootflat 1.0 [0c 3q 0f 0s 0p], Milligram 1.0 [0c 0q 0f 0s 1p], HyperUI 1.0 [0c 0q 0f 0s 4p], Preline UI 1.0 [0c 0q 0f 0s 0p], Boosted 1.0* [0c 0q 0f 0s 0p], Mini.css 1.0 [0c 4q 0f 0s 0p], github-markdown-css 1.0 [0c 0q 0f 0s 3p], cardinal 1.0 [0c 0q 8f 0s 0p], Papier 1.0 [0c 0q 0f 0s 0p], MVP.css 1.0 [0c 0q 0f 0s 0p], 1140 1.0 [0c 0q 0f 0s 0p], Basscss 1.0 [0c 0q 0f 0s 1p], SPCSS 1.0 [0c 0q 0f 0s 0p], Topcoat 0.9 [0c 0q 0f 0s 0p], Spectrum CSS 0.9 [0c 0q 0f 0s 3p], Chota 0.9 [0c 0q 0f 0s 1p], skeleton-plus 0.9 [0c 0q 0f 0s 0p], Vanilla Framework 0.9 [0c 0q 0f 0s 0p], vital 0.9 [0c 0q 1f 0s 0p], Emastic 0.9 [0c 0q 0f 0s 0p], Preface 0.9 [0c 0q 0f 0s 0p], Golden Grid System 0.9 [0c 2q 0f 0s 0p], scooter 0.9 [0c 0q 7f 0s 0p], motherplate 0.9 [0c 0q 0f 0s 0p], tent 0.9 [0c 0q 0f 0s 0p], Amaze UI 0.9 [0c 0q 0f 0s 0p] ...
+Less Framework 1.9 [0c 0q 0f 0s 0p], axist 1.8 [0c 0q 0f 0s 1p], minimal 1.7 [0c 0q 0f 0s 0p], Tabler 1.6 [0c 0q 1f 0s 2p], Mu 1.5 [0c 0q 0f 0s 4p], Primer CSS 1.5 [0c 0q 1f 0s 1p], Bolt 1.5 [0c 0q 0f 0s 0p], Blueprint 1.4 [0c 0q 0f 0s 0p], Skeleton 1.4 [0c 0q 2f 0s 0p], Layui 1.4 [0c 0q 0f 0s 0p], Lightning Design System 1.2 [0c 0q 0f 0s 7p], Spectre.css 1.2 [0c 7q 1f 0s 0p], Compass 1.2 [0c 0q 2f 0s 0p], Ratchet 1.2 [0c 0q 4f 0s 0p], YUI CSS 1.2 [299c 0q 0f 0s 0p], Shoelace 1.2 [0c 0q 0f 0s 0p], Siimple 1.2 [0c 0q 0f 0s 0p], Wing 1.2 [0c 0q 0f 0s 0p], min 1.2 [0c 0q 0f 0s 0p], Simple.css 1.1 [0c 0q 0f 0s 4p], Bahunya 1.1 [0c 0q 0f 0s 0p], Cutestrap 1.1 [0c 0q 0f 0s 0p], GOV.UK Frontend 1.1 [0c 0q 0f 0s 1p], Base 1.1 [0c 0q 0f 0s 0p], Downstyler 1.1 [0c 0q 0f 0s 0p], WeUI 1.1 [0c 0q 0f 0s 0p], Photon 1.1 [0c 0q 5f 0s 0p], fluidity 1.1 [0c 0q 1f 0s 0p], DSFR 1.1 [0c 0q 0f 0s 0p], Mi.css 1.1 [0c 0q 0f 0s 0p], Tiny.css 1.1 [0c 3q 0f 0s 0p], minimal-stylesheet 1.1 [0c 0q 0f 0s 0p], Paper 1.0 [0c 0q 6f 0s 0p], GOV.UK Elements 1.0 [0c 0q 0f 0s 0p], Bootflat 1.0 [0c 3q 0f 0s 0p], Milligram 1.0 [0c 0q 0f 0s 1p], HyperUI 1.0 [0c 0q 0f 0s 4p], Boosted 1.0* [0c 0q 0f 0s 0p], Preline UI 1.0 [0c 0q 0f 0s 0p], Mini.css 1.0 [0c 4q 0f 0s 0p], MVP.css 1.0 [0c 0q 0f 0s 0p], github-markdown-css 1.0 [0c 0q 0f 0s 3p], cardinal 1.0 [0c 0q 8f 0s 0p], Papier 1.0 [0c 0q 0f 0s 0p], 1140 1.0 [0c 0q 0f 0s 0p], Basscss 1.0 [0c 0q 0f 0s 1p], SPCSS 1.0 [0c 0q 0f 0s 0p], Spectrum CSS 0.9 [0c 0q 0f 0s 3p], Chota 0.9 [0c 0q 0f 0s 1p], skeleton-plus 0.9 [0c 0q 0f 0s 0p], Topcoat 0.9 [0c 0q 0f 0s 0p], Vanilla Framework 0.9 [0c 0q 0f 0s 0p], vital 0.9 [0c 0q 1f 0s 0p], Golden Grid System 0.9 [0c 2q 0f 0s 0p], Emastic 0.9 [0c 0q 0f 0s 0p], Preface 0.9 [0c 0q 0f 0s 0p], scooter 0.9 [0c 0q 7f 0s 0p], motherplate 0.9 [0c 0q 0f 0s 0p], tent 0.9 [0c 0q 0f 0s 0p], Amaze UI 0.9 [0c 0q 0f 0s 0p] ...
 
 `*` = Haiku's level (Jev's confidence was low); `^` = lifted into Null pointer exception by evidence {'clicks': 30000, 'se': 1000, 'stars': 20000}. [clicks/month, Stack Exchange questions, distro families, GitHub stars, Hacker News people]

@@ -23,7 +23,6 @@ id: lossless-compression-algorithm · domain: data-graphics-algorithms · status
 - dictionary coder (auto)
 - LZW | Lempel-Ziv-Welch | x-compress | Ziv-Lempel-Welch | Lempel-Ziv-Welch data compression | LZW compression (auto)
   note: The GIF/TIFF dictionary coder everyone remembers from the Unisys patent drama.
-- PAQ | PAQ8 (auto)
 
 ## Memory leak
 - byte-pair encoding | BPE | digram coding | Byte pair compression (auto)
@@ -298,6 +297,7 @@ id: lossless-compression-algorithm · domain: data-graphics-algorithms · status
 - packJPG (auto)
 - Simple-8b (auto)
 - Simple-9 (auto)
+- PAQ | PAQ8 (auto)
 
 ## Bit Flip
 - LZS | LZS (Lempel-Ziv-Stac) | Lempel-Ziv-Stac

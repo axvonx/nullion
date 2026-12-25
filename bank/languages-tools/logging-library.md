@@ -66,7 +66,7 @@ id: logging-library · domain: languages-tools · status: approved
 - log4c (auto)
 - XCGLogger (auto)
 - Kermit (auto)
-- Logging Application Block (auto)
+- Logging Application Block | Enterprise Library Logging Application Block (auto)
 - NSLogger (auto)
 - fmtlog (auto)
 - log.c (auto)

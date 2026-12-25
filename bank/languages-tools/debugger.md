@@ -24,7 +24,7 @@ id: debugger · domain: languages-tools · status: approved
 - DEBUG | DEBUG.EXE | Dos debug (auto)
 - CodeView | Microsoft CodeView | MS CodeView (auto)
 - ADB (auto)
-- crash (auto)
+- crash | Linux crash utility (auto)
 - Chrome DevTools | Chrome Developer Tools (auto)
 - Firefox Developer Tools | Firefox DevTools (auto)
 - Cheat Engine (auto)
@@ -32,7 +32,6 @@ id: debugger · domain: languages-tools · status: approved
 - Debugging Tools for Windows | Windows Debugging Tools (auto)
 - Dr. Watson | drwtsn32 | Doctor Watson | Dr.watson postmortem debugger | Drwtsn32.exe | Dwwin.exe | Drwatson.exe | Dwwin (auto)
 - ndb (auto)
-- SoftICE (auto)
 
 ## Memory leak
 - cgdb (auto)
@@ -163,7 +162,7 @@ id: debugger · domain: languages-tools · status: approved
 - MULTI | Green Hills MULTI (auto)
 - OpenVMS Debugger | VMS Debugger (auto)
 - PIX | PIX for Windows (auto)
-- SOS (auto)
+- SOS | Son of Strike (auto)
 - No$GBA (auto)
 - ProDG (auto)
 - RemedyBG (auto)
@@ -177,6 +176,7 @@ id: debugger · domain: languages-tools · status: approved
 - CDB | Microsoft Console Debugger (auto)
 - Intel Distribution for GDB | Intel GDB (auto)
 - NTSD | NT Symbolic Debugger (auto)
+- SoftICE | NuMega SoftICE (auto)
 
 ## Bit Flip
 - acid

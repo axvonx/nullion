@@ -5,12 +5,12 @@
 | tier | new | bank today | of the new, confirmed lines that disagree |
 |---|---|---|---|
 | off-by-one | 2 (0%) | 2 | 0 |
-| npe | 7 (2%) | 9 | 0 |
-| leak | 13 (3%) | 43 | 0 |
-| race | 41 (10%) | 116 | 0 |
-| heisenbug | 340 (84%) | 233 | 0 |
+| npe | 7 (2%) | 7 | 0 |
+| leak | 13 (3%) | 13 | 0 |
+| race | 41 (10%) | 41 | 0 |
+| heisenbug | 340 (84%) | 340 | 0 |
 
-Same tier as today: 276/403 (68%).
+Same tier as today: 403/403 (100%).
 
 ## Off-by-one (2)
 
@@ -30,7 +30,7 @@ Cubase 1.8 [3339c 0q 0f 0s 66p], BandLab 1.7 [2704c 0q 0f 0s 9p], Studio Pro 1.6
 
 ## Heisenbug (340)
 
-Cross-platform Audio Creation Tool 1.9 [0c 0q 0f 0s 0p], Adobe Audition 1.8 [1398c 9q 9f 15s 0p], Cakewalk 1.7 [615c 0q 3f 0s 0p], DefleMask 1.6 [0c 0q 1f 0s 1p], Patatap 1.6 [0c 0q 0f 0s 0p], BeepBox 1.6 [0c 0q 0f 0s 3p], Reason 1.6 [1407c 0q 0f 0s 6p], Online Sequencer 1.6 [0c 0q 0f 0s 0p], Incredibox 1.5 [0c 0q 0f 0s 0p], Reaper 1.5 [0c 0q 0f 0s 1p], Soundtrap 1.5 [675c 0q 0f 0s 1p], Mario Paint 1.5 [0c 0q 0f 0s 0p], VirtualDJ 1.4 [615c 0q 1f 0s 5p], MPC Beats 1.4 [0c 0q 0f 0s 0p], Deluxe Music Construction Set 1.4 [81c 0q 0f 0s 0p], Maschine 1.4 [558c 0q 0f 0s 0p], Music Construction Set 1.4 [105c 0q 0f 0s 0p], Sibelius 1.4 [1384c 0q 0f 0s 0p], Guitar Pro 1.4 [493c 0q 2f 0s 0p], Serum 1.4 [0c 0q 0f 0s 0p], Caustic 1.4 [0c 0q 0f 0s 0p], Magix Music Maker 1.4 [425c 0q 0f 0s 0p], EarSketch 1.4 [52c 0q 0f 0s 0p], Sound Forge 1.3 [1444c 0q 0f 0s 6p], WavePad Audio Editor 1.3 [83c 0q 0f 0s 0p], Sylenth1 1.3 [0c 0q 0f 0s 1p], Noteflight 1.3 [138c 0q 0f 0s 0p], The Music Studio 1.3 [0c 0q 0f 0s 0p], djay 1.3 [380c 0q 0f 0s 0p], Acid Pro 1.3 [1310c 0q 0f 0s 3p], Adobe Soundbooth 1.2 [120c 0q 0f 0s 6p], Mixcraft 1.2 [351c 0q 0f 0s 0p], Audiotool 1.2 [318c 0q 0f 0s 6p], n-Track Studio 1.2 [246c 0q 5f 0s 0p], Notion 1.2 [181c 0q 0f 0s 0p], MusE 1.2 [483c 0q 0f 0s 0p], NSynth 1.2 [0c 0q 0f 0s 0p], Synth1 1.2 [467c 0q 0f 0s 1p], Massive 1.2 [250c 0q 0f 0s 1p], Anvil Studio 1.2 [173c 0q 2f 0s 0p], Logic Express 1.2 [0c 0q 0f 0s 0p], Music-X 1.2 [0c 0q 0f 0s 0p], Finale 1.1 [829c 0q 0f 0s 0p], Jeskola Buzz 1.1 [300c 0q 2f 0s 4p], Battery 1.1 [0c 0q 2f 0s 0p], Arturia Minimoog V 1.1 [0c 0q 0f 0s 1p], GoldWave 1.1 [0c 0q 1f 0s 0p], PxTone 1.1 [0c 0q 0f 0s 0p], Seq24 1.1 [114c 0q 11f 0s 0p], FamiTracker 1.1 [0c 0q 2f 0s 4p], Flat.io 1.1 [0c 0q 2f 0s 0p], Jam Session 1.1 [11c 0q 0f 0s 0p], Strudel 1.1 [0c 0q 0f 0s 0p], WaveLab 1.1 [142c 0q 0f 0s 1p], eJay 1.1 [558c 0q 0f 0s 2p], Cubasis 1.1 [0c 0q 0f 0s 2p], SimTunes 1.1 [0c 0q 0f 0s 1p], iMaschine 1.1 [0c 0q 0f 0s 0p], Music 2000 1.1 [0c 0q 0f 0s 0p], LUNA 1.1 [0c 0q 4f 0s 0p] ...
+Cross-platform Audio Creation Tool 1.9 [0c 0q 0f 0s 0p], Adobe Audition 1.8 [1398c 9q 9f 15s 0p], Cakewalk 1.7 [615c 0q 3f 0s 0p], DefleMask 1.6 [0c 0q 1f 0s 1p], Patatap 1.6 [0c 0q 0f 0s 0p], BeepBox 1.6 [0c 0q 0f 0s 3p], Reason 1.6 [1407c 0q 0f 0s 6p], Online Sequencer 1.6 [0c 0q 0f 0s 0p], Incredibox 1.5 [0c 0q 0f 0s 0p], Reaper 1.5 [0c 0q 0f 0s 1p], Soundtrap 1.5 [675c 0q 0f 0s 1p], Mario Paint 1.5 [0c 0q 0f 0s 0p], VirtualDJ 1.4 [615c 0q 1f 0s 5p], MPC Beats 1.4 [0c 0q 0f 0s 0p], Deluxe Music Construction Set 1.4 [81c 0q 0f 0s 0p], Maschine 1.4 [558c 0q 0f 0s 0p], Music Construction Set 1.4 [105c 0q 0f 0s 0p], Sibelius 1.4 [1384c 0q 0f 0s 0p], Guitar Pro 1.4 [493c 0q 2f 0s 0p], Caustic 1.4 [0c 0q 0f 0s 0p], Serum 1.4 [0c 0q 0f 0s 0p], Magix Music Maker 1.4 [425c 0q 0f 0s 0p], EarSketch 1.4 [52c 0q 0f 0s 0p], Sound Forge 1.3 [1444c 0q 0f 0s 6p], WavePad Audio Editor 1.3 [83c 0q 0f 0s 0p], Sylenth1 1.3 [0c 0q 0f 0s 1p], Noteflight 1.3 [138c 0q 0f 0s 0p], The Music Studio 1.3 [0c 0q 0f 0s 0p], djay 1.3 [380c 0q 0f 0s 0p], Acid Pro 1.3 [1310c 0q 0f 0s 3p], Adobe Soundbooth 1.2 [120c 0q 0f 0s 6p], Mixcraft 1.2 [351c 0q 0f 0s 0p], Audiotool 1.2 [318c 0q 0f 0s 6p], n-Track Studio 1.2 [246c 0q 5f 0s 0p], Notion 1.2 [181c 0q 0f 0s 0p], MusE 1.2 [483c 0q 0f 0s 0p], NSynth 1.2 [0c 0q 0f 0s 0p], Synth1 1.2 [467c 0q 0f 0s 1p], Massive 1.2 [250c 0q 0f 0s 1p], Anvil Studio 1.2 [173c 0q 2f 0s 0p], Music-X 1.2 [0c 0q 0f 0s 0p], Logic Express 1.2 [0c 0q 0f 0s 0p], Finale 1.1 [829c 0q 0f 0s 0p], Jeskola Buzz 1.1 [300c 0q 2f 0s 4p], Battery 1.1 [0c 0q 2f 0s 0p], Arturia Minimoog V 1.1 [0c 0q 0f 0s 1p], GoldWave 1.1 [0c 0q 1f 0s 0p], PxTone 1.1 [0c 0q 0f 0s 0p], Seq24 1.1 [114c 0q 11f 0s 0p], FamiTracker 1.1 [0c 0q 2f 0s 4p], Flat.io 1.1 [0c 0q 2f 0s 0p], Jam Session 1.1 [11c 0q 0f 0s 0p], Strudel 1.1 [0c 0q 0f 0s 0p], WaveLab 1.1 [142c 0q 0f 0s 1p], eJay 1.1 [558c 0q 0f 0s 2p], Cubasis 1.1 [0c 0q 0f 0s 2p], SimTunes 1.1 [0c 0q 0f 0s 1p], Music 2000 1.1 [0c 0q 0f 0s 0p], LUNA 1.1 [0c 0q 4f 0s 0p], iMaschine 1.1 [0c 0q 0f 0s 0p] ...
 
 ## Recency: lifted one tier by a rise in the last two years
 

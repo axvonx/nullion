@@ -20,7 +20,7 @@ id: image-file-format · domain: everyday-computing · status: approved
 - RAW (auto)
 - OS/2 Icon (ICO) | OS/2 Icon (auto)
 - D-GRAPH (auto)
-- XBM | X BitMap (auto)
+- RW2 | Panasonic RW2 | Panasonic | Panasonic RW2 (RAW) | .raw .rw2 (auto)
 
 ## Memory leak
 - WMF | Windows Metafile | Windows Metafile (WMF) | Metafile (auto)
@@ -64,7 +64,6 @@ id: image-file-format · domain: everyday-computing · status: approved
 - EPS | Encapsulated PostScript | EPT | Eps file | *.eps | Adobe EPS | Adobe Encapsulated PostScript (auto)
 - TGA | Targa | Truevision TGA | Truevision Graphics Adapter | .icb | .vda | .vst | TrueVision Targa format | TrueVision Targa | Truevision Targa File Format | Truevision Targa file | Tga file | TGA (Truevision TARGA) | TGA -- TARGA Image File Format (auto)
 - DNG | Digital Negative | Digital Negative Specification | DNG file | Adobe DNG | Adobe DNG (Digital Negative) | .raw .rwl .dng (auto)
-- WinFax SPD | WinFax Fax Image (auto)
 
 ## Heisenbug
 - PICT | PICtor PIC | PICtor PIC image format | .pct | Apple Macintosh QuickDraw/PICT file | QuickDraw/PICT | Macintosh PICT Image (auto)
@@ -614,7 +613,6 @@ id: image-file-format · domain: everyday-computing · status: approved
 - MINC | Medical Imaging NetCDF (auto)
 - PKM (auto)
 - PVR | PowerVR texture (auto)
-- RW2 | Panasonic RW2 | Panasonic | Panasonic RW2 (RAW) | .raw .rw2 (auto)
 - SRW | Samsung RAW (auto)
 - Spectrum 512 (auto)
 - TPL | Nintendo Wii TPL (auto)
@@ -783,6 +781,8 @@ id: image-file-format · domain: everyday-computing · status: approved
 - OpenDocument Image (ODI) | application/vnd.oasis.opendocument.image (auto)
 - GEM Metafile (auto)
 - PFM | Portable Float Map (auto)
+- XBM | X BitMap (auto)
+- WinFax SPD | WinFax Fax Image (auto)
 
 ## Bit Flip
 - Farbfeld

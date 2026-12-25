@@ -27,7 +27,6 @@ id: supercomputer-pre-2000 · domain: hardware-security-history · status: appro
 - Cray SV1 | SV1 (auto)
 - Beowulf | Beowulf cluster | Beowulf class (auto)
 - Cray XMS (auto)
-- ILLIAC IV | ILLIAC 4 | Illiac Four (auto)
 
 ## Heisenbug
 - Tera MTA | Cray MTA (auto)
@@ -55,7 +54,7 @@ id: supercomputer-pre-2000 · domain: hardware-security-history · status: appro
 - Cray-4 | Cray IV (auto)
 - Cosmic Cube | Caltech Cosmic Cube (auto)
 - Berkeley NOW | Network of Workstations (auto)
-- Avalon (auto)
+- Avalon | Avalon Beowulf (auto)
 - Cedar (auto)
 - Meiko CS-2 | CS-2 (auto)
 - Stone SouperComputer (auto)
@@ -135,7 +134,7 @@ id: supercomputer-pre-2000 · domain: hardware-security-history · status: appro
 - PACE (auto)
 - PS-3000 (auto)
 - QCDSP (auto)
-- BBN TC2000 (auto)
+- BBN TC2000 | TC2000 (auto)
 - CDC Cyber 203 | Control Data Cyber 203 | Cyber 203 (auto)
 - Convex C3 (auto)
 - Convex C4 (auto)
@@ -155,6 +154,7 @@ id: supercomputer-pre-2000 · domain: hardware-security-history · status: appro
 - IBM System/360 Model 195 | 360/195 | IBM 360/195 | S/360 Model 195 (auto)
 - CDC Cyber | Control Data Cyber (auto)
 - IBM SP1 | Scalable POWERparallel 1 (auto)
+- ILLIAC IV | ILLIAC 4 | Illiac Four (auto)
 
 ## Bit Flip
 - Heterogeneous Element Processor | HEP

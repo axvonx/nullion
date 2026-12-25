@@ -100,7 +100,6 @@ id: linux-system-call · domain: os-systems · status: approved
 - readdir (auto)
 - syscall (auto)
 - execv (auto)
-- futex (auto)
 
 ## Memory leak
 - seccomp | secure computing (auto)
@@ -116,6 +115,7 @@ id: linux-system-call · domain: os-systems · status: approved
 - memory_ordering (auto)
 - xtensa (auto)
 - ulimit (auto)
+- futex (auto)
 
 ## Race condition
 - socketpair (auto)

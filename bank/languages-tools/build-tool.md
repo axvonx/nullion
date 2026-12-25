@@ -88,6 +88,7 @@ id: build-tool · domain: languages-tools · status: approved
 - FTJam (auto)
 - GPRbuild (auto)
 - netsurf-buildsystem (auto)
+- Visual Build | Visual Build Professional (auto)
 
 ## Heisenbug
 - remake (auto)
@@ -142,7 +143,6 @@ id: build-tool · domain: languages-tools · status: approved
 - Sharpmake (auto)
 - Siso (auto)
 - Tundra (auto)
-- Visual Build | Visual Build Professional (auto)
 - catkin (auto)
 - clearmake (auto)
 - erlang.mk (auto)

@@ -186,6 +186,32 @@
    "title": "JMP (x86 instruction)",
    "wikidata": []
   },
+  "LOADALL": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "lead": "<b>LOADALL</b> is the common name for two different undocumented machine instructions of Intel 80286 and Intel 80386 processors, which allow access to areas of the internal processor state that are normally outside of the IA-32 API scope, like <i>descriptor cache registers</i>. The LOADALL for 286 processors is encoded 0Fh 05h, while the LOADALL for 386 processors is 0Fh 07h.",
+   "missing": false,
+   "qid": "Q2580393",
+   "redirects": {
+    "0Fh 05h": [
+     "Redirects to sections"
+    ],
+    "0Fh 07h": [
+     "Redirects to sections"
+    ],
+    "286 LOADALL": [
+     "Redirects to sections"
+    ],
+    "386 LOADALL": [
+     "Redirects to sections"
+    ],
+    "LOADALLD": [
+     "Redirects to sections"
+    ]
+   },
+   "title": "LOADALL",
+   "wikidata": []
+  },
   "MOVAPD": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -471,6 +497,13 @@
    ],
    "redirect": true,
    "to": "Memory barrier"
+  },
+  "Halt and Catch Fire": {
+   "disambiguation": true,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": false,
+   "to": "Halt and Catch Fire"
   },
   "Load Kernel GS Base": {
    "disambiguation": false,

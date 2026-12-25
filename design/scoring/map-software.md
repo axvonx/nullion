@@ -4,13 +4,13 @@
 
 | tier | new | bank today | of the new, confirmed lines that disagree |
 |---|---|---|---|
-| off-by-one | 6 (1%) | 5 | 0 |
-| npe | 33 (5%) | 29 | 0 |
-| leak | 87 (12%) | 104 | 0 |
-| race | 37 (5%) | 196 | 0 |
-| heisenbug | 535 (77%) | 364 | 0 |
+| off-by-one | 6 (1%) | 6 | 0 |
+| npe | 33 (5%) | 33 | 0 |
+| leak | 87 (12%) | 87 | 0 |
+| race | 37 (5%) | 37 | 0 |
+| heisenbug | 535 (77%) | 535 | 0 |
 
-Same tier as today: 480/698 (69%).
+Same tier as today: 698/698 (100%).
 
 ## Off-by-one (6)
 
@@ -30,14 +30,14 @@ Wikimapia 1.8 [1993c 20q 0f 0s 2p], Sygic 1.7 [493c 27q 0f 0s 6p], GNOME Maps 1.
 
 ## Heisenbug (535)
 
-Libre Map Project 1.9 [0c 0q 0f 0s 0p], Transit 1.9 [678c 0q 1f 0s 0p], Felt 1.9 [0c 0q 1f 0s 0p], Petal Maps 1.8 [533c 0q 0f 0s 0p], OsmAPP 1.7 [0c 0q 0f 0s 5p], OS Maps 1.7 [0c 0q 0f 0s 4p], Baidu Maps 1.7 [1443c 0q 0f 0s 2p], Google Map Maker 1.7 [583c 0q 0f 0s 0p], leafmap 1.7 [0c 0q 0f 0s 0p], Stadia Maps 1.6 [0c 0q 0f 0s 5p], Wikiloc 1.6 [192c 0q 0f 0s 4p], Yandex Navigator 1.6 [0c 0q 0f 0s 0p], FATMAP 1.6 [0c 0q 0f 0s 9p], 2GIS 1.6 [769c 0q 2f 0s 1p], AutoNavi 1.6 [749c 0q 0f 0s 1p], Street Atlas USA 1.6 [0c 0q 0f 0s 0p], ArcView 1.6 [172c 0q 0f 0s 1p], Folium 1.6 [0c 0q 2f 0s 0p], ArcGIS Engine 1.6 [0c 0q 0f 0s 0p], Gaia GPS 1.5 [593c 0q 0f 0s 9p], RQGIS 1.5 [0c 0q 0f 0s 0p], ViaMichelin 1.5 [302c 0q 0f 0s 0p], Navigon 1.5 [0c 0q 0f 0s 2p], MapmyIndia 1.5 [820c 0q 0f 0s 1p], Microsoft Streets & Trips 1.5 [0c 0q 0f 0s 1p], OnOSM 1.5 [0c 0q 0f 0s 1p], Thunderforest 1.5 [0c 3q 0f 0s 1p], Locus Map 1.5 [266c 0q 0f 0s 0p], Naver Maps 1.4 [0c 0q 0f 0s 5p], giscoR 1.4 [0c 0q 0f 0s 0p], Shapely 1.4 [0c 0q 0f 0s 0p], lonboard 1.4 [0c 0q 0f 0s 1p], Naver Map 1.4 [0c 0q 0f 0s 5p], CalTopo 1.4 [0c 0q 0f 0s 16p], OneBusAway 1.4 [0c 0q 0f 0s 7p], Terrafly 1.4 [47c 0q 0f 0s 0p], Multimap 1.3 [75c 0q 0f 0s 12p], Encarta Virtual Globe 1.3 [0c 0q 0f 0s 0p], Navitel 1.3 [0c 0q 0f 0s 0p], ows4R 1.3 [0c 0q 0f 0s 0p], Nearmap 1.3 [772c 0q 0f 0s 0p], Tencent Maps 1.3 [184c 0q 0f 0s 0p], DeLorme 1.3 [417c 0q 0f 0s 4p], WorldMap 1.3 [40c 0q 0f 0s 0p], ArcGIS Earth 1.3 [0c 0q 0f 0s 0p], rgeoda 1.3 [0c 0q 0f 0s 0p], NAVITIME 1.3 [0c 0q 0f 0s 4p], mapedit 1.3 [0c 7q 0f 0s 0p], Global Mapper 1.3 [245c 0q 0f 0s 0p], Karta GPS 1.3 [88c 0q 0f 0s 1p], osmapi 1.3 [0c 0q 0f 0s 0p], HERE Maps JavaScript API 1.2 [0c 0q 0f 0s 0p], Fiona 1.2 [0c 0q 3f 0s 0p], Overpass Turbo 1.2 [0c 0q 0f 0s 0p], iD 1.2 [0c 0q 0f 0s 0p], DeepMap 1.2 [0c 0q 0f 0s 0p], CityEngine 1.2 [173c 0q 0f 0s 1p], Navionics 1.2 [0c 0q 0f 0s 3p], Vespucci 1.2 [0c 0q 1f 0s 0p], Liveuamap 1.2 [918c 0q 0f 0s 15p] ...
+Libre Map Project 1.9 [0c 0q 0f 0s 0p], Transit 1.9 [678c 0q 1f 0s 0p], Felt 1.9 [0c 0q 1f 0s 0p], Petal Maps 1.8 [533c 0q 0f 0s 0p], OsmAPP 1.7 [0c 0q 0f 0s 5p], OS Maps 1.7 [0c 0q 0f 0s 4p], Baidu Maps 1.7 [1443c 0q 0f 0s 2p], Google Map Maker 1.7 [583c 0q 0f 0s 0p], leafmap 1.7 [0c 0q 0f 0s 0p], Stadia Maps 1.6 [0c 0q 0f 0s 5p], Wikiloc 1.6 [192c 0q 0f 0s 4p], FATMAP 1.6 [0c 0q 0f 0s 9p], Yandex Navigator 1.6 [0c 0q 0f 0s 0p], 2GIS 1.6 [769c 0q 2f 0s 1p], AutoNavi 1.6 [749c 0q 0f 0s 1p], Street Atlas USA 1.6 [0c 0q 0f 0s 0p], ArcView 1.6 [172c 0q 0f 0s 1p], Folium 1.6 [0c 0q 2f 0s 0p], ArcGIS Engine 1.6 [0c 0q 0f 0s 0p], Gaia GPS 1.5 [593c 0q 0f 0s 9p], RQGIS 1.5 [0c 0q 0f 0s 0p], ViaMichelin 1.5 [302c 0q 0f 0s 0p], Navigon 1.5 [0c 0q 0f 0s 2p], MapmyIndia 1.5 [820c 0q 0f 0s 1p], Microsoft Streets & Trips 1.5 [0c 0q 0f 0s 1p], OnOSM 1.5 [0c 0q 0f 0s 1p], Thunderforest 1.5 [0c 3q 0f 0s 1p], Locus Map 1.5 [266c 0q 0f 0s 0p], giscoR 1.4 [0c 0q 0f 0s 0p], Naver Maps 1.4 [0c 0q 0f 0s 5p], Shapely 1.4 [0c 0q 0f 0s 0p], lonboard 1.4 [0c 0q 0f 0s 1p], Naver Map 1.4 [0c 0q 0f 0s 5p], CalTopo 1.4 [0c 0q 0f 0s 16p], OneBusAway 1.4 [0c 0q 0f 0s 7p], Terrafly 1.4 [47c 0q 0f 0s 0p], Multimap 1.3 [75c 0q 0f 0s 12p], ows4R 1.3 [0c 0q 0f 0s 0p], Encarta Virtual Globe 1.3 [0c 0q 0f 0s 0p], Navitel 1.3 [0c 0q 0f 0s 0p], Nearmap 1.3 [772c 0q 0f 0s 0p], Tencent Maps 1.3 [184c 0q 0f 0s 0p], DeLorme 1.3 [417c 0q 0f 0s 4p], WorldMap 1.3 [40c 0q 0f 0s 0p], ArcGIS Earth 1.3 [0c 0q 0f 0s 0p], rgeoda 1.3 [0c 0q 0f 0s 0p], NAVITIME 1.3 [0c 0q 0f 0s 4p], mapedit 1.3 [0c 7q 0f 0s 0p], Global Mapper 1.3 [245c 0q 0f 0s 0p], Karta GPS 1.3 [88c 0q 0f 0s 1p], osmapi 1.3 [0c 0q 0f 0s 0p], Fiona 1.2 [0c 0q 3f 0s 0p], Overpass Turbo 1.2 [0c 0q 0f 0s 0p], HERE Maps JavaScript API 1.2 [0c 0q 0f 0s 0p], iD 1.2 [0c 0q 0f 0s 0p], DeepMap 1.2 [0c 0q 0f 0s 0p], CityEngine 1.2 [173c 0q 0f 0s 1p], Navionics 1.2 [0c 0q 0f 0s 3p], Vespucci 1.2 [0c 0q 1f 0s 0p], Liveuamap 1.2 [918c 0q 0f 0s 15p] ...
 
 ## Recency: lifted one tier by a rise in the last two years
 
 - CoMaps: Memory leak -> Null pointer exception — hn "comaps": 0 in the two years to 2024-12, 372 since (285 of them in the last 12 months), by 0 people before and 214 since in 78 threads; wiki CoMaps: no recorded readers in 2024-11 under this or a former title, 1,900 a month now
 - StreetComplete: Memory leak -> Null pointer exception — hn "streetcomplete": 111 in the two years to 2024-12, 172 since (155 of them in the last 12 months), by 85 people before and 116 since in 33 threads
+- ICEBlock: Memory leak -> Null pointer exception — hn "iceblock": 1 in the two years to 2024-12, 175 since (28 of them in the last 12 months), by 1 people before and 136 since in 81 threads; wiki ICEBlock: no recorded readers in 2024-11 under this or a former title, 560 a month now
 - Panoramax: Race condition -> Memory leak — hn "panoramax": 15 in the two years to 2024-12, 37 since (30 of them in the last 12 months), by 4 people before and 22 since in 22 threads; wiki Panoramax: no recorded readers in 2024-11 under this or a former title, 349 a month now
 - Komoot: Race condition -> Memory leak — hn "komoot": 45 in the two years to 2024-12, 129 since (51 of them in the last 12 months), by 38 people before and 98 since in 44 threads; wiki Komoot: 569 readers a month in 2024-11, 1,197 now
-- ICEBlock: Memory leak -> Null pointer exception — hn "iceblock": 1 in the two years to 2024-12, 175 since (28 of them in the last 12 months), by 1 people before and 136 since in 81 threads; wiki ICEBlock: no recorded readers in 2024-11 under this or a former title, 560 a month now
 
 `*` = Haiku's level (Jev's confidence was low); `^` = lifted into Null pointer exception by evidence {'clicks': 30000, 'se': 1000, 'stars': 20000}. [clicks/month, Stack Exchange questions, distro families, GitHub stars, Hacker News people]

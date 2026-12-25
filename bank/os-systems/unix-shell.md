@@ -37,7 +37,7 @@ id: unix-shell · domain: os-systems · status: approved
 - brush (auto)
 - Closh (auto)
 - execline (auto)
-- Qshell (auto)
+- Qshell | ISeries QSHELL | Qshell Scripting Language for IBM i (auto)
 - Cicada (auto)
 - Oh | https://github.com/michaelmacinnis/oh (auto)
 

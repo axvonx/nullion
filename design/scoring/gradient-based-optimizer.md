@@ -5,12 +5,12 @@
 | tier | new | bank today | of the new, confirmed lines that disagree |
 |---|---|---|---|
 | off-by-one | 2 (1%) | 2 | 0 |
-| npe | 9 (5%) | 8 | 0 |
-| leak | 3 (2%) | 7 | 0 |
-| race | 6 (3%) | 34 | 0 |
-| heisenbug | 162 (89%) | 131 | 0 |
+| npe | 9 (5%) | 9 | 0 |
+| leak | 3 (2%) | 3 | 0 |
+| race | 6 (3%) | 6 | 0 |
+| heisenbug | 162 (89%) | 162 | 0 |
 
-Same tier as today: 139/182 (76%).
+Same tier as today: 182/182 (100%).
 
 ## Off-by-one (2)
 
@@ -30,6 +30,6 @@ conjugate gradient 2.0 [4216c 0q 0f 0s 0p], BFGS 2.0 [3369c 0q 0f 0s 10p], Gauss
 
 ## Heisenbug (162)
 
-Yogi 1.8 [0c 0q 0f 0s 0p], AMSGrad 1.8 [0c 0q 0f 0s 0p], Cautious AdamW 1.7 [0c 0q 0f 0s 0p], Projected gradient descent 1.7 [0c 0q 0f 0s 1p], SGDW 1.7 [0c 0q 0f 0s 0p], ACProp 1.7 [0c 0q 0f 0s 0p], AdEMAMix 1.7 [0c 0q 0f 0s 0p], NAdam 1.7 [0c 0q 0f 0s 1p], AdaNorm 1.6 [0c 0q 0f 0s 0p], CAME 1.6 [0c 0q 0f 0s 0p], coordinate descent 1.5 [660c 0q 0f 0s 4p], Subgradient method 1.5 [0c 0q 0f 0s 0p], Padam 1.5 [0c 0q 0f 0s 1p], Rprop 1.4 [98c 0q 0f 0s 0p], AdaGrad-Norm 1.4 [0c 0q 0f 0s 0p], Adadelta 1.4 [0c 0q 0f 0s 0p], Signum 1.4 [0c 0q 0f 0s 0p], AdamP 1.2 [0c 0q 0f 0s 0p], AccSGD 1.2 [0c 0q 0f 0s 0p], proximal gradient descent 1.2 [486c 0q 0f 0s 0p], nonlinear conjugate gradient 1.2 [362c 0q 0f 0s 0p], Lookahead 1.2 [0c 0q 0f 0s 0p], SVRG 1.2 [89c 0q 0f 0s 0p], Adamax 1.2 [0c 0q 0f 0s 0p], ROSE 1.2 [0c 0q 1f 0s 0p], DP-Adam 1.2 [0c 0q 0f 0s 0p], LazyAdam 1.2 [0c 0q 0f 0s 0p], AdaBelief 1.2 [0c 0q 0f 0s 0p], ALI-G 1.2 [0c 0q 0f 0s 10p], Dion 1.2 [0c 0q 1f 0s 0p], GSAM 1.1 [0c 0q 0f 0s 0p], RACS 1.1 [0c 0q 2f 0s 0p], FTRL 1.1 [0c 0q 0f 0s 0p], Adafactor 1.1 [0c 0q 0f 0s 1p], SAG 1.1 [0c 0q 0f 0s 0p], RAdam 1.1 [0c 0q 3f 0s 0p], natural gradient 1.1 [0c 0q 0f 0s 0p], Dual averaging 1.1 [0c 0q 0f 0s 0p], Full-matrix Adagrad 1.1 [0c 0q 0f 0s 1p], Paged AdamW 1.0 [0c 0q 0f 0s 0p], ASGD 1.0 [0c 0q 0f 0s 0p], LOMO 1.0 [0c 0q 0f 0s 0p], Local SGD 1.0 [0c 0q 0f 0s 1p], AdaBound 1.0 [0c 0q 0f 0s 0p], SNSM 1.0 [0c 0q 0f 0s 0p], SAGA 1.0 [0c 0q 0f 0s 0p], LaProp 1.0* [0c 0q 0f 0s 2p], SparseAdam 1.0 [0c 0q 0f 0s 1p], SPAM 0.9 [0c 0q 0f 0s 0p], signSGD 0.9 [0c 0q 0f 0s 1p], ADOPT 0.9 [0c 0q 0f 0s 0p], SARA 0.9 [0c 0q 1f 0s 0p], FedAdam 0.9 [0c 0q 0f 0s 0p], Sharpness-Aware Minimization 0.9 [0c 0q 0f 0s 0p], Adam-mini 0.9 [0c 0q 0f 0s 0p], Apollo 0.9 [0c 0q 4f 0s 0p], AdaPNM 0.9 [0c 0q 0f 0s 0p], AvaGrad 0.9 [0c 0q 0f 0s 0p], Exponentiated gradient 0.9 [0c 0q 0f 0s 0p], Kron 0.8 [0c 0q 0f 0s 0p] ...
+Yogi 1.8 [0c 0q 0f 0s 0p], AMSGrad 1.8 [0c 0q 0f 0s 0p], Cautious AdamW 1.7 [0c 0q 0f 0s 0p], ACProp 1.7 [0c 0q 0f 0s 0p], Projected gradient descent 1.7 [0c 0q 0f 0s 1p], SGDW 1.7 [0c 0q 0f 0s 0p], AdEMAMix 1.7 [0c 0q 0f 0s 0p], NAdam 1.7 [0c 0q 0f 0s 1p], AdaNorm 1.6 [0c 0q 0f 0s 0p], CAME 1.6 [0c 0q 0f 0s 0p], coordinate descent 1.5 [660c 0q 0f 0s 4p], Subgradient method 1.5 [0c 0q 0f 0s 0p], Padam 1.5 [0c 0q 0f 0s 1p], Rprop 1.4 [98c 0q 0f 0s 0p], AdaGrad-Norm 1.4 [0c 0q 0f 0s 0p], Adadelta 1.4 [0c 0q 0f 0s 0p], Signum 1.4 [0c 0q 0f 0s 0p], AdamP 1.2 [0c 0q 0f 0s 0p], AccSGD 1.2 [0c 0q 0f 0s 0p], proximal gradient descent 1.2 [486c 0q 0f 0s 0p], nonlinear conjugate gradient 1.2 [362c 0q 0f 0s 0p], Lookahead 1.2 [0c 0q 0f 0s 0p], SVRG 1.2 [89c 0q 0f 0s 0p], Adamax 1.2 [0c 0q 0f 0s 0p], ROSE 1.2 [0c 0q 1f 0s 0p], AdaBelief 1.2 [0c 0q 0f 0s 0p], ALI-G 1.2 [0c 0q 0f 0s 10p], DP-Adam 1.2 [0c 0q 0f 0s 0p], LazyAdam 1.2 [0c 0q 0f 0s 0p], Dion 1.2 [0c 0q 1f 0s 0p], GSAM 1.1 [0c 0q 0f 0s 0p], RACS 1.1 [0c 0q 2f 0s 0p], FTRL 1.1 [0c 0q 0f 0s 0p], Adafactor 1.1 [0c 0q 0f 0s 1p], RAdam 1.1 [0c 0q 3f 0s 0p], SAG 1.1 [0c 0q 0f 0s 0p], natural gradient 1.1 [0c 0q 0f 0s 0p], Dual averaging 1.1 [0c 0q 0f 0s 0p], Full-matrix Adagrad 1.1 [0c 0q 0f 0s 1p], Paged AdamW 1.0 [0c 0q 0f 0s 0p], ASGD 1.0 [0c 0q 0f 0s 0p], LOMO 1.0 [0c 0q 0f 0s 0p], AdaBound 1.0 [0c 0q 0f 0s 0p], SNSM 1.0 [0c 0q 0f 0s 0p], Local SGD 1.0 [0c 0q 0f 0s 1p], LaProp 1.0* [0c 0q 0f 0s 2p], SAGA 1.0 [0c 0q 0f 0s 0p], SparseAdam 1.0 [0c 0q 0f 0s 1p], SPAM 0.9 [0c 0q 0f 0s 0p], signSGD 0.9 [0c 0q 0f 0s 1p], ADOPT 0.9 [0c 0q 0f 0s 0p], SARA 0.9 [0c 0q 1f 0s 0p], FedAdam 0.9 [0c 0q 0f 0s 0p], Sharpness-Aware Minimization 0.9 [0c 0q 0f 0s 0p], Adam-mini 0.9 [0c 0q 0f 0s 0p], Apollo 0.9 [0c 0q 4f 0s 0p], AdaPNM 0.9 [0c 0q 0f 0s 0p], AvaGrad 0.9 [0c 0q 0f 0s 0p], Exponentiated gradient 0.9 [0c 0q 0f 0s 0p], Kron 0.8 [0c 0q 0f 0s 0p] ...
 
 `*` = Haiku's level (Jev's confidence was low); `^` = lifted into Null pointer exception by evidence {'clicks': 30000, 'se': 1000, 'stars': 20000}. [clicks/month, Stack Exchange questions, distro families, GitHub stars, Hacker News people]

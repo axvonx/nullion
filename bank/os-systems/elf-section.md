@@ -33,7 +33,6 @@ id: elf-section · domain: os-systems · status: approved
 - .sbss (auto)
 - .sdata (auto)
 - .stack (auto)
-- .note.GNU-stack (auto)
 
 ## Memory leak
 - .group (auto)
@@ -47,9 +46,6 @@ id: elf-section · domain: os-systems · status: approved
 - .conflict (auto)
 - .line (auto)
 - __versions (auto)
-
-## Race condition
-- .reginfo (auto)
 
 ## Heisenbug
 - .gnu.hash (auto)
@@ -234,6 +230,8 @@ id: elf-section · domain: os-systems · status: approved
 - .riscv.attributes (auto)
 - .stabstr (auto)
 - .text.unlikely (auto)
+- .note.GNU-stack (auto)
+- .reginfo (auto)
 
 ## Bit Flip
 - .tm_clone_table

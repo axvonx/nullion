@@ -734,6 +734,20 @@
    "title": "Enhanced Versatile Disc",
    "wikidata": []
   },
+  "Flexplay": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "lead": "<b>Flexplay</b> is a trademark for a discontinued DVD-compatible optical video disc format with a time-limited (usually 48-hour) playback. They are often described as \"self-destructing\", although the disc merely turns black or dark red and does not physically disintegrate. The technology launched in August 2003 as a joint-venture with Disney's Buena Vista Home Entertainment under the name <b>eZ-D</b>. The Flexplay concept was invented by two professors, Yannis Bakos and Erik Brynjolfsson, who founded Flexplay Technologies in 1999. The technology was developed by Flexplay Technologies and General Electric.",
+   "missing": false,
+   "qid": "Q264006",
+   "redirects": {
+    "48DVD": [],
+    "EZ-D": [],
+    "SpectraDisc": []
+   },
+   "title": "Flexplay",
+   "wikidata": []
+  },
   "Floptical": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -1598,6 +1612,13 @@
    "redirect": true,
    "to": "CD-ROM"
   },
+  "48DVD": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": true,
+   "to": "Flexplay"
+  },
   "48x CD-ROM": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -1810,6 +1831,13 @@
    "redirect": true,
    "to": "Video CD"
   },
+  "CD magneto-optical": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "CD recording": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -1919,6 +1947,13 @@
    "rcats": [],
    "redirect": true,
    "to": "Capacitance Electronic Disc"
+  },
+  "CF-2": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": true,
+   "to": "CompactFlash"
   },
   "CH DVD": {
    "disambiguation": false,
@@ -2356,6 +2391,13 @@
    "redirect": true,
    "to": "Floptical"
   },
+  "GameCube mini DVD": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "HD DVD China": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -2458,6 +2500,13 @@
    "rcats": [],
    "redirect": true,
    "to": "Super Audio CD"
+  },
+  "IBM 3348": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "IBM XDF": {
    "disambiguation": false,
@@ -2665,6 +2714,13 @@
    "redirect": true,
    "to": "M-DISC"
   },
+  "MCA DiscoVision": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": true,
+   "to": "DiscoVision"
+  },
   "MPEG-4 DST": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -2845,6 +2901,13 @@
    "redirect": true,
    "to": "DVD+R DL"
   },
+  "Orb": {
+   "disambiguation": true,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": false,
+   "to": "Orb"
+  },
   "PC CD-ROM": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -2929,6 +2992,16 @@
    "redirect": false,
    "to": null
   },
+  "REV": {
+   "disambiguation": true,
+   "fetched": "2026-12-24",
+   "rcats": [
+    "Redirects from ambiguous terms",
+    "Redirects from other capitalisations"
+   ],
+   "redirect": true,
+   "to": "Rev"
+  },
   "RSVCD": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -2970,6 +3043,13 @@
    "rcats": [],
    "redirect": false,
    "to": "SDD"
+  },
+  "SQ400": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "SVOD": {
    "disambiguation": true,
@@ -3033,6 +3113,13 @@
    "rcats": [],
    "redirect": true,
    "to": "Professional Disc"
+  },
+  "SpectraDisc": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": true,
+   "to": "Flexplay"
   },
   "Stacked Volumetric Optical Disk": {
    "disambiguation": false,
@@ -3202,6 +3289,13 @@
    "rcats": [],
    "redirect": false,
    "to": "Yellow Book"
+  },
+  "eZ-D": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": true,
+   "to": "Flexplay"
   },
   "laser video disc": {
    "disambiguation": false,

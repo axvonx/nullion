@@ -24,7 +24,6 @@ id: cpu-side-channel-attack · domain: hardware-security-history · status: appr
 ## Race condition
 - Speculative Return Stack Overflow | SRSO | Inception (auto)
 - Medusa (auto)
-- Spectre v3a | __[CVE-2018-3640 (auto)
 
 ## Heisenbug
 - VMSCAPE (auto)
@@ -162,6 +161,7 @@ id: cpu-side-channel-attack · domain: hardware-security-history · status: appr
 - Prime+Scope (auto)
 - Reload+Refresh (auto)
 - SpectreRewind (auto)
+- Spectre v3a | __[CVE-2018-3640 (auto)
 
 ## Bit Flip
 - NetSpectre

@@ -114,6 +114,7 @@ id: bug · domain: languages-tools · status: approved
 - silent data corruption | SDC (auto)
 - Spurious wakeup (auto)
 - Misaligned access | unaligned access | Misaligned pointer (auto)
+- Year 2100 problem (auto)
 
 ## Heisenbug
 - Mandelbug
@@ -139,7 +140,7 @@ id: bug · domain: languages-tools · status: approved
 - DLL preloading | binary planting (auto)
 - HTTP request smuggling | HTTP response smuggling | HTTP smuggling | HRS | CWE-444 (auto)
 - Reflection injection | unsafe reflection (auto)
-- HQL injection (auto)
+- HQL injection | Hibernate Query Language injection (auto)
 - XPath injection (auto)
 - XQuery injection (auto)
 - Mismatched memory management routines (auto)
@@ -149,7 +150,7 @@ id: bug · domain: languages-tools · status: approved
 - Stale file descriptor (auto)
 - EL injection | expression language injection (auto)
 - Intent spoofing (auto)
-- CRLF injection (auto)
+- CRLF injection | carriage return line feed injection (auto)
 - Eval injection (auto)
 - Deserialization of untrusted data | PHP object injection | insecure deserialization (auto)
 - Open redirect | cross-site redirect | cross-domain redirect | unvalidated redirect (auto)
@@ -164,7 +165,6 @@ id: bug · domain: languages-tools · status: approved
 - Beaujolais effect (auto)
 - Cupertino effect | Auto incorrect (auto)
 - Fandango on core (auto)
-- Year 2100 problem (auto)
 - Lock convoy (auto)
 - Memory ordering bug (auto)
 - Sleeping in atomic context | Sleep in atomic context (auto)
@@ -188,7 +188,7 @@ id: bug · domain: languages-tools · status: approved
 - Bridging fault (auto)
 - Halloween Problem (auto)
 - Paper cut bug (auto)
-- Poison message (auto)
+- Poison message | poison pill (auto)
 - Z-fighting | z-buffer fighting (auto)
 - Uncontrolled format string (auto)
 - Y10K problem | Year 10,000 problem (auto)

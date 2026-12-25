@@ -194,6 +194,7 @@ id: data-structure · domain: data-graphics-algorithms · status: approved
 - Sea of nodes (auto)
 - Succinct data structure | Succint data structure (auto)
 - persistent data structure | persistant data structure (auto)
+- Memtable | memory table (auto)
 
 ## Heisenbug
 - skew heap
@@ -496,7 +497,6 @@ id: data-structure · domain: data-graphics-algorithms · status: approved
 - lwq (auto)
 - parman (auto)
 - seq_buf (auto)
-- Memtable | memory table (auto)
 - Augmented red-black tree | augmented rbtree (auto)
 - IVF index | inverted file index (auto)
 - MPSC queue | multi-producer single-consumer queue (auto)

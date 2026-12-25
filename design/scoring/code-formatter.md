@@ -5,12 +5,12 @@
 | tier | new | bank today | of the new, confirmed lines that disagree |
 |---|---|---|---|
 | off-by-one | 1 (0%) | 1 | 0 |
-| npe | 27 (10%) | 23 | 0 |
-| leak | 10 (4%) | 22 | 0 |
-| race | 31 (11%) | 70 | 0 |
-| heisenbug | 212 (75%) | 165 | 0 |
+| npe | 27 (10%) | 27 | 0 |
+| leak | 10 (4%) | 10 | 0 |
+| race | 31 (11%) | 31 | 0 |
+| heisenbug | 212 (75%) | 212 | 0 |
 
-Same tier as today: 220/281 (78%).
+Same tier as today: 281/281 (100%).
 
 ## Off-by-one (1)
 
@@ -30,6 +30,6 @@ Ruff 1.9 [0c 0q 0f 0s 20p], gofumpt 1.8 [0c 0q 8f 4113s 7p], CodeMaid 1.8 [0c 14
 
 ## Heisenbug (212)
 
-prettier-java 2.0 [0c 0q 0f 0s 0p], MBeautifier 2.0 [0c 0q 0f 0s 0p], Spotless 1.9 [0c 0q 1f 0s 0p], darker 1.9 [0c 0q 1f 686s 0p], iStyle 1.8 [0c 0q 1f 186s 0p], dockfmt 1.8 [0c 0q 2f 443s 0p], ghokin 1.8 [0c 0q 0f 0s 0p], htmlbeautifier 1.7 [0c 0q 0f 0s 0p], Laravel Pint 1.7 [0c 8q 4f 0s 0p], hindent 1.7 [0c 0q 3f 581s 0p], BSD indent 1.7 [0c 0q 0f 0s 0p], fantomas 1.6 [0c 6q 3f 839s 4p], phpcbf 1.6 [0c 0q 0f 0s 2p], docformatter 1.6 [0c 0q 1f 601s 1p], phptidy 1.6 [0c 0q 7f 0s 0p], jsonpp 1.6 [0c 0q 2f 0s 1p], buildifier 1.5 [0c 0q 0f 0s 2p], dartfmt 1.5 [0c 8q 0f 0s 0p], mdformat 1.5 [0c 0q 9f 831s 2p], phpCB 1.5 [0c 0q 0f 0s 0p], SPAG 1.5 [0c 0q 0f 0s 0p], refmt 1.5 [0c 0q 1f 25s 0p], formatter-maven-plugin 1.5 [0c 0q 0f 0s 0p], sqlfmt 1.5 [0c 0q 3f 550s 1p], xmlformatter 1.5 [0c 0q 1f 3s 0p], palantir-java-format 1.5 [0c 0q 1f 939s 1p], nufmt 1.4 [0c 0q 3f 242s 0p], OpenTofu fmt 1.4 [0c 0q 0f 0s 2p], CSScomb 1.4 [0c 9q 0f 0s 1p], ruby-beautify 1.4 [0c 0q 1f 0s 0p], ufmt 1.4 [0c 0q 2f 110s 0p], dfmt 1.4 [0c 0q 0f 0s 0p], SQL Prompt 1.3 [0c 0q 0f 0s 0p], hackfmt 1.3 [0c 0q 0f 0s 0p], djlint 1.3 [0c 0q 2f 966s 5p], Smart Indenter 1.3 [0c 0q 0f 0s 0p], markdownfmt 1.3 [0c 0q 2f 0s 0p], conform.nvim 1.3 [0c 0q 0f 0s 1p], phpfmt 1.3 [0c 0q 0f 0s 0p], NArrange 1.3 [0c 0q 1f 0s 0p], crlfmt 1.3 [0c 0q 0f 0s 0p], formatR 1.2 [0c 7q 12f 260s 0p], sqlformat 1.2 [0c 0q 0f 0s 0p], Polystyle 1.2 [0c 0q 0f 0s 0p], ocamlformat 1.2 [0c 2q 4f 733s 5p], phpStylist 1.2 [0c 0q 1f 0s 0p], purty 1.2 [0c 0q 0f 0s 0p], Floskell 1.2 [0c 0q 2f 184s 0p], fnlfmt 1.2 [0c 0q 7f 0s 0p], blade-formatter 1.2 [0c 0q 2f 546s 0p], jsonnetfmt 1.2 [0c 0q 1f 0s 0p], reorder-python-imports 1.2 [0c 0q 1f 0s 1p], prettier-plugin-java 1.2 [0c 0q 1f 0s 0p], erlfmt 1.2 [0c 0q 5f 468s 0p], rufo 1.2 [0c 0q 1f 938s 0p], brunette 1.2 [0c 0q 0f 0s 0p], add-trailing-comma 1.1 [0c 0q 0f 0s 0p], ocp-indent 1.1 [0c 0q 3f 0s 0p], format-all 1.1 [0c 0q 0f 0s 0p], Unibeautify 1.1 [0c 0q 0f 0s 0p] ...
+MBeautifier 2.0 [0c 0q 0f 0s 0p], prettier-java 2.0 [0c 0q 0f 0s 0p], Spotless 1.9 [0c 0q 1f 0s 0p], darker 1.9 [0c 0q 1f 686s 0p], iStyle 1.8 [0c 0q 1f 186s 0p], dockfmt 1.8 [0c 0q 2f 443s 0p], ghokin 1.8 [0c 0q 0f 0s 0p], htmlbeautifier 1.7 [0c 0q 0f 0s 0p], Laravel Pint 1.7 [0c 8q 4f 0s 0p], hindent 1.7 [0c 0q 3f 581s 0p], BSD indent 1.7 [0c 0q 0f 0s 0p], fantomas 1.6 [0c 6q 3f 839s 4p], phpcbf 1.6 [0c 0q 0f 0s 2p], docformatter 1.6 [0c 0q 1f 601s 1p], phptidy 1.6 [0c 0q 7f 0s 0p], jsonpp 1.6 [0c 0q 2f 0s 1p], buildifier 1.5 [0c 0q 0f 0s 2p], dartfmt 1.5 [0c 8q 0f 0s 0p], mdformat 1.5 [0c 0q 9f 831s 2p], SPAG 1.5 [0c 0q 0f 0s 0p], phpCB 1.5 [0c 0q 0f 0s 0p], formatter-maven-plugin 1.5 [0c 0q 0f 0s 0p], refmt 1.5 [0c 0q 1f 25s 0p], sqlfmt 1.5 [0c 0q 3f 550s 1p], xmlformatter 1.5 [0c 0q 1f 3s 0p], palantir-java-format 1.5 [0c 0q 1f 939s 1p], nufmt 1.4 [0c 0q 3f 242s 0p], OpenTofu fmt 1.4 [0c 0q 0f 0s 2p], CSScomb 1.4 [0c 9q 0f 0s 1p], ruby-beautify 1.4 [0c 0q 1f 0s 0p], ufmt 1.4 [0c 0q 2f 110s 0p], dfmt 1.4 [0c 0q 0f 0s 0p], hackfmt 1.3 [0c 0q 0f 0s 0p], SQL Prompt 1.3 [0c 0q 0f 0s 0p], djlint 1.3 [0c 0q 2f 966s 5p], markdownfmt 1.3 [0c 0q 2f 0s 0p], Smart Indenter 1.3 [0c 0q 0f 0s 0p], conform.nvim 1.3 [0c 0q 0f 0s 1p], phpfmt 1.3 [0c 0q 0f 0s 0p], NArrange 1.3 [0c 0q 1f 0s 0p], crlfmt 1.3 [0c 0q 0f 0s 0p], formatR 1.2 [0c 7q 12f 260s 0p], ocamlformat 1.2 [0c 2q 4f 733s 5p], phpStylist 1.2 [0c 0q 1f 0s 0p], Polystyle 1.2 [0c 0q 0f 0s 0p], sqlformat 1.2 [0c 0q 0f 0s 0p], purty 1.2 [0c 0q 0f 0s 0p], fnlfmt 1.2 [0c 0q 7f 0s 0p], Floskell 1.2 [0c 0q 2f 184s 0p], blade-formatter 1.2 [0c 0q 2f 546s 0p], jsonnetfmt 1.2 [0c 0q 1f 0s 0p], reorder-python-imports 1.2 [0c 0q 1f 0s 1p], erlfmt 1.2 [0c 0q 5f 468s 0p], prettier-plugin-java 1.2 [0c 0q 1f 0s 0p], rufo 1.2 [0c 0q 1f 938s 0p], brunette 1.2 [0c 0q 0f 0s 0p], add-trailing-comma 1.1 [0c 0q 0f 0s 0p], ocp-indent 1.1 [0c 0q 3f 0s 0p], format-all 1.1 [0c 0q 0f 0s 0p], Unibeautify 1.1 [0c 0q 0f 0s 0p] ...
 
 `*` = Haiku's level (Jev's confidence was low); `^` = lifted into Null pointer exception by evidence {'clicks': 30000, 'se': 1000, 'stars': 20000}. [clicks/month, Stack Exchange questions, distro families, GitHub stars, Hacker News people]

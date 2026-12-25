@@ -1,16 +1,16 @@
 # Scoring: process-vm (Name a bytecode virtual machine)
 
-202 answers (Bit Flip and Works on my machine left out); 3 routed to Haiku (Jev confidence < 0.4). Head: familiarity >= {'off-by-one': 4.4, 'npe': 2.0}. Tail by evidence: strong (5000, 30, None), some (1500, 10, 20) (clicks/month, Stack Exchange questions, distro families); Hacker News people {'strong': 99, 'some': 18}.
+203 answers (Bit Flip and Works on my machine left out); 3 routed to Haiku (Jev confidence < 0.4). Head: familiarity >= {'off-by-one': 4.4, 'npe': 2.0}. Tail by evidence: strong (5000, 30, None), some (1500, 10, 20) (clicks/month, Stack Exchange questions, distro families); Hacker News people {'strong': 99, 'some': 18}.
 
 | tier | new | bank today | of the new, confirmed lines that disagree |
 |---|---|---|---|
 | off-by-one | 1 (0%) | 1 | 0 |
-| npe | 18 (9%) | 16 | 0 |
-| leak | 30 (15%) | 20 | 0 |
-| race | 32 (16%) | 74 | 0 |
-| heisenbug | 121 (60%) | 91 | 0 |
+| npe | 18 (9%) | 18 | 0 |
+| leak | 30 (15%) | 30 | 0 |
+| race | 32 (16%) | 33 | 0 |
+| heisenbug | 122 (60%) | 121 | 0 |
 
-Same tier as today: 141/202 (70%).
+Same tier as today: 202/203 (100%).
 
 ## Off-by-one (1)
 
@@ -28,9 +28,9 @@ SpiderMonkey 2.0 [1766c 314q 42f 0s 127p], GraalVM 2.0 [1621c 850q 6f 0s 238p], 
 
 Rhino 1.9 [507c 0q 23f 0s 5p], YARV 1.8 [387c 24q 1f 0s 10p], Smalltalk-80 1.7 [0c 0q 0f 0s 45p], Wasmer 1.4 [0c 1q 10f 0s 61p], Z-machine 1.4 [1248c 6q 7f 0s 55p], Chakra 1.4 [430c 20q 3f 0s 1p], GNU Guile 1.3 [1422c 0q 50f 0s 0p], p-code machine 1.3 [1272c 0q 0f 0s 88p], Warren Abstract Machine 1.2 [214c 17q 0f 0s 0p], wasmi 1.1 [0c 0q 2f 2354s 16p], Squirrel 1.1 [979c 0q 22f 0s 0p], AngelScript 1.0 [849c 27q 20f 0s 14p], IJVM 1.0 [0c 21q 0f 0s 1p], CircuitPython 0.9 [575c 0q 0f 0s 49p], wazero 0.9 [0c 0q 7f 0s 32p], QuakeC VM 0.9 [0c 0q 0f 0s 21p], SCUMM 0.8 [0c 0q 0f 0s 21p], Espruino 0.8 [158c 17q 1f 0s 21p], TinyVM 0.8 [15c 0q 1f 3328s 0p], WAVM 0.7 [0c 0q 2f 2794s 1p], LibJS 0.7 [0c 0q 0f 0s 22p], QuickJS-NG 0.7 [0c 0q 22f 0s 21p], AtomVM 0.7 [0c 0q 2f 0s 20p], JamVM 0.7 [43c 28q 7f 0s 1p], HashLink 0.7 [0c 11q 10f 912s 2p], Jinitiator 0.6 [12c 11q 0f 0s 0p], Unladen Swallow 0.6 [447c 7q 0f 0s 20p], MagLev 0.6 [16c 10q 0f 0s 0p], Zing 0.6 [0c 12q 0f 0s 3p], MoarVM 0.5 [198c 14q 19f 0s 6p], Gravity 0.5 [83c 0q 7f 4597s 0p], Apple SWEET16 0.3 [0c 0q 0f 0s 22p]
 
-## Heisenbug (121)
+## Heisenbug (122)
 
-P-Code 1.6 [0c 0q 0f 0s 0p], V8's Ignition 1.6 [0c 0q 9f 0s 0p], Kaffe 1.3 [30c 0q 3f 0s 3p], WasmEdge 1.3 [0c 0q 17f 0s 11p], Squeak 1.3 [870c 0q 9f 0s 4p], Self 1.2 [793c 0q 0f 0s 0p], classic BPF 1.2 [0c 0q 0f 0s 8p], Microsoft Java Virtual Machine 1.1 [227c 0q 0f 0s 5p], Microsoft P-code 1.1 [0c 0q 0f 0s 0p], Pawn AMX 1.1 [0c 0q 0f 0s 0p], Inferno 1.1 [0c 0q 7f 0s 0p], Hermes 1.1 [163c 0q 0f 0s 0p], Blackdown Java 1.0 [25c 0q 0f 0s 0p], UCSD Pascal P-machine 1.0 [0c 0q 0f 0s 0p], ocamlrun 1.0 [0c 0q 0f 0s 3p], Quake III VM 1.0 [0c 0q 0f 0s 1p], Guile VM 1.0 [0c 0q 0f 0s 0p], SECD machine 1.0 [698c 0q 0f 0s 4p], Stackless Python 1.0 [560c 0q 0f 0s 0p], Solana sBPF 1.0 [0c 0q 0f 0s 0p], Intcode 1.0 [0c 0q 0f 0s 7p], mruby/c 0.9 [0c 0q 0f 0s 6p], Move VM 0.9 [0c 0q 0f 0s 0p], Sun CVM 0.9 [0c 0q 0f 0s 0p], Emacs Lisp bytecode 0.9 [0c 0q 0f 0s 1p], MSJVM 0.9 [0c 0q 0f 0s 7p], Cintcode 0.9 [0c 0q 0f 0s 0p], Bitcoin Script interpreter 0.9 [0c 0q 0f 0s 5p], Cog 0.9 [89c 0q 0f 0s 0p], Cairo VM 0.9 [0c 0q 0f 0s 0p], Racket BC 0.8 [0c 0q 0f 0s 4p], Java Card VM 0.8 [0c 0q 0f 0s 2p], Swam 0.8 [0c 0q 0f 0s 0p], Adventure Game Interpreter 0.8 [0c 0q 0f 0s 0p], K virtual machine 0.8 [148c 0q 0f 0s 0p], SCI 0.8 [0c 0q 0f 0s 0p], TrueType bytecode interpreter 0.8 [0c 0q 0f 0s 0p], CACAO 0.8 [0c 0q 0f 0s 0p], SUPER-CHIP 0.8 [0c 0q 0f 0s 0p], JerryScript 0.8 [58c 0q 7f 0s 4p], SQLite VDBE 0.8 [0c 0q 0f 0s 8p], Apache Harmony 0.7 [108c 0q 4f 0s 0p], Janet 0.7 [0c 3q 0f 0s 0p], UnrealScript VM 0.7 [0c 0q 0f 0s 8p], rbpf 0.7 [0c 0q 0f 0s 0p], Transterpreter 0.7 [0c 0q 0f 0s 0p], Berry 0.7 [0c 0q 0f 0s 0p], G-machine 0.7 [0c 0q 0f 0s 0p], phoneME 0.7 [122c 0q 0f 0s 0p], JamaicaVM 0.7 [44c 2q 0f 0s 1p], Mac OS Runtime for Java 0.7 [28c 0q 0f 0s 0p], GraalWasm 0.7 [0c 0q 0f 0s 2p], WAMR 0.7 [0c 0q 1f 0s 9p], Jikes RVM 0.7 [71c 0q 1f 0s 17p], LeJOS 0.7 [74c 0q 1f 0s 6p], YAP 0.7 [0c 0q 0f 0s 1p], Wagon 0.7 [0c 0q 1f 0s 0p], Spin interpreter 0.7 [0c 0q 0f 0s 0p], Squeak Cog 0.7 [0c 0q 0f 0s 0p], evmone 0.7 [0c 0q 2f 0s 0p] ...
+P-Code 1.6 [0c 0q 0f 0s 0p], V8's Ignition 1.6 [0c 0q 9f 0s 0p], Kaffe 1.3 [30c 0q 3f 0s 3p], WasmEdge 1.3 [0c 0q 17f 0s 11p], Squeak 1.3 [870c 0q 9f 0s 4p], Self 1.2 [793c 0q 0f 0s 0p], classic BPF 1.2 [0c 0q 0f 0s 8p], Microsoft Java Virtual Machine 1.1 [227c 0q 0f 0s 5p], Pawn AMX 1.1 [0c 0q 0f 0s 0p], Microsoft P-code 1.1 [0c 0q 0f 0s 0p], Inferno 1.1 [0c 0q 7f 0s 0p], Hermes 1.1 [163c 0q 0f 0s 0p], Blackdown Java 1.0 [25c 0q 0f 0s 0p], ocamlrun 1.0 [0c 0q 0f 0s 3p], UCSD Pascal P-machine 1.0 [0c 0q 0f 0s 0p], Quake III VM 1.0 [0c 0q 0f 0s 1p], Guile VM 1.0 [0c 0q 0f 0s 0p], SECD machine 1.0 [698c 0q 0f 0s 4p], Stackless Python 1.0 [560c 0q 0f 0s 0p], Solana sBPF 1.0 [0c 0q 0f 0s 0p], Intcode 1.0 [0c 0q 0f 0s 7p], mruby/c 0.9 [0c 0q 0f 0s 6p], Move VM 0.9 [0c 0q 0f 0s 0p], Emacs Lisp bytecode 0.9 [0c 0q 0f 0s 1p], Sun CVM 0.9 [0c 0q 0f 0s 0p], Cintcode 0.9 [0c 0q 0f 0s 0p], MSJVM 0.9 [0c 0q 0f 0s 7p], Bitcoin Script interpreter 0.9 [0c 0q 0f 0s 5p], Cog 0.9 [89c 0q 0f 0s 0p], GDScript VM 0.9 [0c 0q 0f 0s 0p], Cairo VM 0.9 [0c 0q 0f 0s 0p], Racket BC 0.8 [0c 0q 0f 0s 4p], Java Card VM 0.8 [0c 0q 0f 0s 2p], Swam 0.8 [0c 0q 0f 0s 0p], Adventure Game Interpreter 0.8 [0c 0q 0f 0s 0p], K virtual machine 0.8 [148c 0q 0f 0s 0p], TrueType bytecode interpreter 0.8 [0c 0q 0f 0s 0p], SCI 0.8 [0c 0q 0f 0s 0p], SUPER-CHIP 0.8 [0c 0q 0f 0s 0p], CACAO 0.8 [0c 0q 0f 0s 0p], JerryScript 0.8 [58c 0q 7f 0s 4p], SQLite VDBE 0.8 [0c 0q 0f 0s 8p], Apache Harmony 0.7 [108c 0q 4f 0s 0p], rbpf 0.7 [0c 0q 0f 0s 0p], Janet 0.7 [0c 3q 0f 0s 0p], UnrealScript VM 0.7 [0c 0q 0f 0s 8p], Transterpreter 0.7 [0c 0q 0f 0s 0p], Berry 0.7 [0c 0q 0f 0s 0p], G-machine 0.7 [0c 0q 0f 0s 0p], phoneME 0.7 [122c 0q 0f 0s 0p], JamaicaVM 0.7 [44c 2q 0f 0s 1p], Mac OS Runtime for Java 0.7 [28c 0q 0f 0s 0p], GraalWasm 0.7 [0c 0q 0f 0s 2p], WAMR 0.7 [0c 0q 1f 0s 9p], Jikes RVM 0.7 [71c 0q 1f 0s 17p], LeJOS 0.7 [74c 0q 1f 0s 6p], YAP 0.7 [0c 0q 0f 0s 1p], Wagon 0.7 [0c 0q 1f 0s 0p], evmone 0.7 [0c 0q 2f 0s 0p], Spin interpreter 0.7 [0c 0q 0f 0s 0p] ...
 
 ## Recency: lifted one tier by a rise in the last two years
 

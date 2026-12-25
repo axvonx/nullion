@@ -57,10 +57,10 @@ id: architectural-pattern · domain: languages-tools · status: approved
 - Sharding (auto)
 - Component-based architecture (auto)
 - Dataflow architecture (auto)
-- Active Record (auto)
+- Active Record | Active record design pattern (auto)
 - Single-page application | SPA (auto)
-- Message broker (auto)
-- App shell (auto)
+- Message broker | integration broker | interface engine (auto)
+- App shell | application shell (auto)
 - Hybrid kernel (auto)
 - Monolithic kernel (auto)
 - Retrieval-augmented generation | RAG (auto)
@@ -96,7 +96,6 @@ id: architectural-pattern · domain: languages-tools · status: approved
 - Shared-everything architecture (auto)
 - Decompose by subdomain (auto)
 - Data lakehouse | lakehouse (auto)
-- strangler fig pattern | Strangler pattern | Strangler fig (auto)
 
 ## Memory leak
 - passive view | Passive View pattern (auto)
@@ -113,6 +112,7 @@ id: architectural-pattern · domain: languages-tools · status: approved
 - Multikernel (auto)
 - Hybrid transactional/analytical processing | HTAP (auto)
 - Naked Objects (auto)
+- strangler fig pattern | Strangler pattern | Strangler fig (auto)
 
 ## Heisenbug
 - space-based architecture | Space-based (auto)
@@ -166,7 +166,7 @@ id: architectural-pattern · domain: languages-tools · status: approved
 - Nanokernel (auto)
 - Table Module (auto)
 - Data fabric (auto)
-- Data warehouse bus architecture (auto)
+- Data warehouse bus architecture | Kimball bus architecture (auto)
 - Separation kernel (auto)
 - VIPER | View Interactor Presenter Entity Router (auto)
 - delta architecture (auto)

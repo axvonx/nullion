@@ -375,6 +375,29 @@
     "Emacs family of text editors"
    ]
   },
+  "Enter TeX": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "lead": "<b>Enter TeX</b> (formerly <i>LaTeXila</i> and <i>GNOME LaTeX</i>) is a TeX/LaTeX editor to edit TeX/LaTeX documents. It runs on Linux systems with the GTK library installed.",
+   "missing": false,
+   "qid": "Q3954443",
+   "redirects": {
+    "GNOME LaTeX": [
+     "Redirects from moves"
+    ],
+    "GNOME-LaTeX": [
+     "Redirects from moves"
+    ],
+    "LaTeXila": [
+     "Redirects from moves"
+    ],
+    "Latexila": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "Enter TeX",
+   "wikidata": []
+  },
   "Epsilon (text editor)": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -1039,6 +1062,21 @@
    "qid": "Q7072242",
    "redirects": {},
    "title": "O26 (text editor)",
+   "wikidata": []
+  },
+  "ORVYL and WYLBUR": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "lead": "<b>ORVYL</b> is a time-sharing monitor developed by Stanford University for IBM System/360 and System/370 computers in 1967–68. ORVYL was one of the first time-sharing systems to be made available for IBM computers. <b>Wylbur</b> is a text editor and word processor program designed to work either without ORVYL, or in conjunction with ORVYL.",
+   "missing": false,
+   "qid": "Q7072951",
+   "redirects": {
+    "ORVYL": [],
+    "Orvyl": [],
+    "WYLBUR": [],
+    "Wylbur": []
+   },
+   "title": "ORVYL and WYLBUR",
    "wikidata": []
   },
   "PSPad": {
@@ -2001,6 +2039,13 @@
    "redirect": true,
    "to": "TextEdit"
   },
+  "Assembler Editor": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "BBEdit Light": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -2215,6 +2260,15 @@
    "redirect": false,
    "to": null
   },
+  "GNOME-LaTeX": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [
+    "Redirects from moves"
+   ],
+   "redirect": true,
+   "to": "Enter TeX"
+  },
   "GVim": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -2338,6 +2392,15 @@
    "redirect": false,
    "to": null
   },
+  "LaTeXila": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [
+    "Redirects from moves"
+   ],
+   "redirect": true,
+   "to": "Enter TeX"
+  },
   "Leonine Editor with Outlines": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -2398,6 +2461,15 @@
    "rcats": [],
    "redirect": true,
    "to": "Windows Notepad"
+  },
+  "MS Word": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [
+    "Redirects from abbreviations"
+   ],
+   "redirect": true,
+   "to": "Microsoft Word"
   },
   "Microsoft Visual Studio Code": {
    "disambiguation": false,
@@ -2460,6 +2532,13 @@
    ],
    "redirect": true,
    "to": "Notepad++"
+  },
+  "ORVYL": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": true,
+   "to": "ORVYL and WYLBUR"
   },
   "Open Komodo": {
    "disambiguation": false,

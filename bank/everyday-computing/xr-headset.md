@@ -35,7 +35,6 @@ id: xr-headset · domain: everyday-computing · status: approved
 - Vuzix | Vuzix Blade | Vuzix M400 (auto)
 - Xreal | Nreal | Xreal Air | Nreal Light (auto)
 - Sony SmartEyeglass (auto)
-- Joint Helmet Mounted Cueing System (auto)
 
 ## Race condition
 - Nintendo Labo VR | Nintendo Labo | Labo VR | Nintendo Labo - Toy-Con 04: VR Kit | Nintendo Labo VR Kit (auto)
@@ -174,6 +173,7 @@ id: xr-headset · domain: everyday-computing · status: approved
 - LEEP (auto)
 - VR-1 | Virtual Research VR-1 (auto)
 - Nolo Sonic (auto)
+- Joint Helmet Mounted Cueing System (auto)
 
 ## Bit Flip
 - OQPNVG

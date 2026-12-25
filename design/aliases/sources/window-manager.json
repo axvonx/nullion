@@ -422,6 +422,22 @@
    "title": "Qvwm",
    "wikidata": []
   },
+  "Ratpoison": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "lead": "<b>ratpoison</b> is a tiling window manager for the X Window System primarily developed by Shawn Betts. The user interface and much of their functionality are inspired by the GNU Screen terminal multiplexer. While ratpoison is written in C, Betts' StumpWM re-implements a similar window manager in Common Lisp.",
+   "missing": false,
+   "qid": "Q2333757",
+   "redirects": {
+    "Rat poison wm": [
+     "Redirects from alternative names"
+    ]
+   },
+   "title": "Ratpoison",
+   "wikidata": [
+    "Ratpoison"
+   ]
+  },
   "Sawfish (window manager)": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -702,6 +718,13 @@
    "redirect": false,
    "to": null
   },
+  "Common Lisp Full Screen Window Manager": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "CompComm": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -898,6 +921,15 @@
    "rcats": [],
    "redirect": false,
    "to": null
+  },
+  "Rat poison wm": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [
+    "Redirects from alternative names"
+   ],
+   "redirect": true,
+   "to": "Ratpoison"
   },
   "Sawfish WM": {
    "disambiguation": false,

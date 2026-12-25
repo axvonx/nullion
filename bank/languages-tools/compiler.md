@@ -202,6 +202,7 @@ id: compiler · domain: languages-tools · status: approved
 - HLSL2GLSL (auto)
 - shc | Shell Script Compiler (auto)
 - GNU Guile | Guile (auto)
+- KCL | KCLVM (auto)
 
 ## Heisenbug
 - Gerbil | Gerbil Scheme (auto)
@@ -454,7 +455,6 @@ id: compiler · domain: languages-tools · status: approved
 - Bytecoder (auto)
 - Ciao Prolog | Ciao (auto)
 - Guile Hoot (auto)
-- KCL | KCLVM (auto)
 - Virgil (auto)
 - Wa | Wa (凹语言) | Wa/凹语言(English) (auto)
 - wasm2lua (auto)

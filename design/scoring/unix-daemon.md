@@ -5,12 +5,12 @@
 | tier | new | bank today | of the new, confirmed lines that disagree |
 |---|---|---|---|
 | off-by-one | 4 (0%) | 4 | 0 |
-| npe | 86 (7%) | 80 | 0 |
-| leak | 71 (6%) | 76 | 0 |
-| race | 93 (7%) | 131 | 0 |
-| heisenbug | 1032 (80%) | 995 | 0 |
+| npe | 86 (7%) | 86 | 0 |
+| leak | 71 (6%) | 71 | 0 |
+| race | 93 (7%) | 93 | 0 |
+| heisenbug | 1032 (80%) | 1032 | 0 |
 
-Same tier as today: 1222/1286 (95%).
+Same tier as today: 1286/1286 (100%).
 
 ## Off-by-one (4)
 
@@ -30,6 +30,6 @@ avahi-daemon 1.9 [1376c 0q 49f 0s 0p], bird 1.9 [0c 0q 23f 0s 0p], transmission-
 
 ## Heisenbug (1032)
 
-dhcpleased 2.0 [0c 0q 0f 0s 0p], Upstart 2.0 [521c 0q 4f 0s 0p], spamd 1.9 [0c 9q 2f 0s 0p], varnishd 1.9 [0c 0q 0f 0s 0p], courieresmtpd 1.9 [0c 0q 0f 0s 0p], identd 1.9 [0c 0q 0f 0s 3p], clamd 1.9 [0c 0q 0f 0s 2p], cups-lpd 1.9 [0c 0q 0f 0s 0p], kauditd 1.9 [0c 0q 0f 0s 0p], klogd 1.8 [0c 0q 0f 0s 1p], libvirtd 1.8 [0c 0q 0f 0s 10p], in.rlogind 1.8 [0c 0q 0f 0s 2p], nfsuserd 1.8 [0c 0q 0f 0s 0p], mountd 1.8 [0c 0q 0f 0s 2p], lxdm 1.8 [0c 7q 18f 0s 1p], clamav-daemon 1.8 [0c 0q 0f 0s 2p], automountd 1.8 [0c 0q 0f 0s 0p], nmbd 1.8 [0c 0q 0f 0s 1p], lxd 1.8 [0c 0q 0f 0s 0p], systemd-timedated 1.7 [0c 0q 1f 0s 0p], apt-cacher-ng 1.7 [0c 0q 9f 0s 2p], in.lpd 1.7 [0c 0q 0f 0s 0p], zabbix_agent2 1.7 [0c 0q 0f 0s 0p], cfingerd 1.6 [0c 0q 1f 0s 0p], smbiod 1.6 [0c 0q 0f 0s 0p], srcpd 1.6 [0c 0q 3f 0s 0p], unscd 1.6 [0c 0q 5f 0s 0p], cf-execd 1.6 [0c 0q 0f 0s 0p], pagedaemon 1.6 [0c 0q 0f 0s 0p], oidentd 1.6 [0c 0q 18f 39s 1p], ldapd 1.6 [0c 0q 0f 0s 0p], backupd 1.6 [0c 0q 1f 0s 0p], softwareupdated 1.6 [0c 0q 0f 0s 0p], nscd 1.6 [0c 0q 0f 0s 13p], rdnssd 1.6 [0c 0q 0f 0s 0p], hald 1.6 [0c 0q 0f 0s 0p], smartd 1.5 [0c 5q 0f 0s 0p], atftpd 1.5 [0c 0q 1f 0s 0p], kdc 1.5 [0c 0q 0f 0s 0p], mDNSResponder 1.5 [0c 0q 11f 0s 17p], amd 1.5 [0c 0q 0f 0s 1p], bootpd 1.5 [0c 0q 0f 0s 1p], valkey-server 1.5 [0c 0q 0f 0s 5p], mailutils-pop3d 1.5 [0c 0q 0f 0s 0p], npppd 1.5 [0c 0q 0f 0s 0p], tcpsvd 1.5 [0c 0q 0f 0s 0p], prometheus-process-exporter 1.5 [0c 5q 5f 0s 0p], in.daytimed 1.5 [0c 0q 0f 0s 0p], system_installd 1.5 [0c 0q 0f 0s 0p], prometheus-snmp-exporter 1.5 [0c 0q 4f 0s 2p], systemd-hostnamed 1.5 [0c 0q 0f 0s 2p], udisksd 1.5 [0c 0q 0f 0s 0p], sogod 1.4 [0c 0q 11f 0s 0p], logd 1.4 [0c 0q 0f 0s 0p], shairport-sync 1.4 [0c 0q 12f 0s 6p], usernoted 1.4 [0c 0q 0f 0s 3p], goiardi 1.4 [0c 0q 2f 0s 0p], powerd 1.4 [0c 0q 2f 0s 0p], nsd 1.4 [0c 0q 0f 576s 0p], dnsproxy 1.4 [0c 0q 0f 0s 0p] ...
+dhcpleased 2.0 [0c 0q 0f 0s 0p], Upstart 2.0 [521c 0q 4f 0s 0p], spamd 1.9 [0c 9q 2f 0s 0p], varnishd 1.9 [0c 0q 0f 0s 0p], courieresmtpd 1.9 [0c 0q 0f 0s 0p], identd 1.9 [0c 0q 0f 0s 3p], clamd 1.9 [0c 0q 0f 0s 2p], cups-lpd 1.9 [0c 0q 0f 0s 0p], kauditd 1.9 [0c 0q 0f 0s 0p], klogd 1.8 [0c 0q 0f 0s 1p], libvirtd 1.8 [0c 0q 0f 0s 10p], nfsuserd 1.8 [0c 0q 0f 0s 0p], in.rlogind 1.8 [0c 0q 0f 0s 2p], mountd 1.8 [0c 0q 0f 0s 2p], lxdm 1.8 [0c 7q 18f 0s 1p], clamav-daemon 1.8 [0c 0q 0f 0s 2p], automountd 1.8 [0c 0q 0f 0s 0p], nmbd 1.8 [0c 0q 0f 0s 1p], lxd 1.8 [0c 0q 0f 0s 0p], systemd-timedated 1.7 [0c 0q 1f 0s 0p], apt-cacher-ng 1.7 [0c 0q 9f 0s 2p], zabbix_agent2 1.7 [0c 0q 0f 0s 0p], in.lpd 1.7 [0c 0q 0f 0s 0p], cfingerd 1.6 [0c 0q 1f 0s 0p], smbiod 1.6 [0c 0q 0f 0s 0p], srcpd 1.6 [0c 0q 3f 0s 0p], unscd 1.6 [0c 0q 5f 0s 0p], cf-execd 1.6 [0c 0q 0f 0s 0p], pagedaemon 1.6 [0c 0q 0f 0s 0p], oidentd 1.6 [0c 0q 18f 39s 1p], ldapd 1.6 [0c 0q 0f 0s 0p], backupd 1.6 [0c 0q 1f 0s 0p], softwareupdated 1.6 [0c 0q 0f 0s 0p], nscd 1.6 [0c 0q 0f 0s 13p], rdnssd 1.6 [0c 0q 0f 0s 0p], hald 1.6 [0c 0q 0f 0s 0p], smartd 1.5 [0c 5q 0f 0s 0p], atftpd 1.5 [0c 0q 1f 0s 0p], kdc 1.5 [0c 0q 0f 0s 0p], mDNSResponder 1.5 [0c 0q 11f 0s 17p], amd 1.5 [0c 0q 0f 0s 1p], bootpd 1.5 [0c 0q 0f 0s 1p], valkey-server 1.5 [0c 0q 0f 0s 5p], mailutils-pop3d 1.5 [0c 0q 0f 0s 0p], npppd 1.5 [0c 0q 0f 0s 0p], tcpsvd 1.5 [0c 0q 0f 0s 0p], prometheus-process-exporter 1.5 [0c 5q 5f 0s 0p], in.daytimed 1.5 [0c 0q 0f 0s 0p], system_installd 1.5 [0c 0q 0f 0s 0p], prometheus-snmp-exporter 1.5 [0c 0q 4f 0s 2p], systemd-hostnamed 1.5 [0c 0q 0f 0s 2p], udisksd 1.5 [0c 0q 0f 0s 0p], sogod 1.4 [0c 0q 11f 0s 0p], logd 1.4 [0c 0q 0f 0s 0p], shairport-sync 1.4 [0c 0q 12f 0s 6p], usernoted 1.4 [0c 0q 0f 0s 3p], goiardi 1.4 [0c 0q 2f 0s 0p], powerd 1.4 [0c 0q 2f 0s 0p], nsd 1.4 [0c 0q 0f 576s 0p], dnsproxy 1.4 [0c 0q 0f 0s 0p] ...
 
 `*` = Haiku's level (Jev's confidence was low); `^` = lifted into Null pointer exception by evidence {'clicks': 30000, 'se': 1000, 'stars': 20000}. [clicks/month, Stack Exchange questions, distro families, GitHub stars, Hacker News people]

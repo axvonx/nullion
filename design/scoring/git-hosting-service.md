@@ -5,12 +5,12 @@
 | tier | new | bank today | of the new, confirmed lines that disagree |
 |---|---|---|---|
 | off-by-one | 2 (2%) | 2 | 0 |
-| npe | 12 (10%) | 10 | 0 |
-| leak | 30 (25%) | 41 | 0 |
-| race | 15 (13%) | 41 | 0 |
-| heisenbug | 59 (50%) | 24 | 0 |
+| npe | 12 (10%) | 12 | 0 |
+| leak | 30 (25%) | 30 | 0 |
+| race | 15 (13%) | 15 | 0 |
+| heisenbug | 59 (50%) | 59 | 0 |
 
-Same tier as today: 73/118 (62%).
+Same tier as today: 118/118 (100%).
 
 ## Off-by-one (2)
 
@@ -30,7 +30,7 @@ Gitee 1.7 [757c 0q 0f 0s 24p], Savannah 1.3 [0c 0q 0f 0s 57p], Framagit 1.2 [0c 
 
 ## Heisenbug (59)
 
-Backlog 1.4 [0c 0q 0f 0s 0p], Coding.net 1.3 [0c 0q 0f 0s 3p], Beanstalk 1.3 [0c 0q 0f 0s 0p], GitCode 1.3 [0c 0q 0f 0s 3p], GitVerse 1.2 [0c 0q 0f 0s 1p], JetBrains Space 1.2 [0c 8q 1f 0s 4p], Alibaba Cloud Codeup 1.1 [0c 0q 0f 0s 0p], OSDN 1.1 [134c 0q 0f 0s 4p], Codesion 1.1 [0c 0q 0f 0s 0p], Perforce Helix 1.1 [0c 0q 2f 0s 0p], Vervis 1.1 [0c 0q 0f 0s 0p], JihuLab 1.0* [0c 0q 0f 0s 0p], SourceForge.JP 1.0 [0c 0q 0f 0s 0p], OpenDev 1.0 [0c 0q 1f 0s 4p], Amazon CodeCatalyst 0.9 [0c 0q 0f 0s 3p], 0xacab 0.9 [0c 0q 0f 0s 3p], Disroot 0.9 [0c 0q 0f 0s 16p], IBM Cloud Git Repos and Issue Tracking 0.9 [0c 0q 0f 0s 0p], Pagure 0.9 [0c 0q 5f 0s 16p], OW2 0.8 [98c 0q 0f 0s 0p], Fedora Hosted 0.8 [0c 0q 0f 0s 0p], Huawei Cloud CodeArts Repo 0.8 [0c 0q 0f 0s 0p], GitHub AE 0.8 [0c 0q 0f 0s 0p], Codebase 0.8 [0c 0q 0f 0s 0p], tildegit 0.8 [0c 0q 0f 0s 1p], CollabNet TeamForge 0.8 [178c 9q 0f 0s 1p], Perforce Helix TeamHub 0.8 [0c 0q 0f 0s 0p], CloudForge 0.8 [112c 0q 0f 0s 1p], Girocco 0.8 [0c 0q 0f 0s 0p], GitCafe 0.7 [0c 0q 0f 0s 1p], SourceCraft 0.7 [0c 0q 0f 0s 0p], Radicle 0.7 [0c 0q 6f 0s 0p], Alioth 0.7 [0c 0q 2f 0s 2p], git.debian.org 0.7 [0c 0q 0f 0s 0p], Planio 0.7 [0c 0q 0f 0s 0p], Codehaus 0.6 [0c 0q 0f 0s 2p], GerritForge 0.6 [0c 0q 0f 0s 2p], GitGud 0.6 [0c 0q 1f 0s 10p], OCI DevOps 0.6 [0c 0q 0f 0s 0p], Perforce Git Fusion 0.6 [0c 0q 0f 0s 0p], Perforce TeamHub 0.6 [0c 0q 0f 0s 0p], Savane 0.6 [0c 0q 1f 0s 0p], IBM Bluemix DevOps Services 0.6 [0c 0q 0f 0s 0p], Mozdev.org 0.6 [0c 0q 0f 0s 2p], Gna! 0.6 [88c 0q 0f 0s 0p], BerliOS 0.6 [0c 0q 0f 0s 0p], FusionForge 0.5 [0c 0q 2f 0s 1p], Ourproject.org 0.4 [143c 0q 0f 0s 0p], Apache Allura 0.4 [285c 0q 0f 0s 0p], Gitopia 0.4 [0c 0q 0f 0s 1p], Gitano 0.4 [0c 0q 1f 0s 0p], Kiln 0.4 [0c 0q 6f 0s 0p], NotABug 0.4 [0c 0q 0f 0s 12p], git.postgresql.org 0.3 [0c 0q 0f 0s 13p], repositoryhosting.com 0.3 [0c 0q 0f 0s 0p], RocketGit 0.2 [0c 0q 0f 0s 3p], GitPrep 0.2 [0c 0q 0f 0s 0p], Oracle Visual Builder Studio 0.2 [0c 0q 0f 0s 0p], git-ssb 0.1 [0c 0q 0f 0s 2p]
+Backlog 1.4 [0c 0q 0f 0s 0p], Coding.net 1.3 [0c 0q 0f 0s 3p], Beanstalk 1.3 [0c 0q 0f 0s 0p], GitCode 1.3 [0c 0q 0f 0s 3p], GitVerse 1.2 [0c 0q 0f 0s 1p], JetBrains Space 1.2 [0c 8q 1f 0s 4p], Alibaba Cloud Codeup 1.1 [0c 0q 0f 0s 0p], OSDN 1.1 [134c 0q 0f 0s 4p], Codesion 1.1 [0c 0q 0f 0s 0p], Perforce Helix 1.1 [0c 0q 2f 0s 0p], Vervis 1.1 [0c 0q 0f 0s 0p], JihuLab 1.0* [0c 0q 0f 0s 0p], SourceForge.JP 1.0 [0c 0q 0f 0s 0p], OpenDev 1.0 [0c 0q 1f 0s 4p], Amazon CodeCatalyst 0.9 [0c 0q 0f 0s 3p], 0xacab 0.9 [0c 0q 0f 0s 3p], Disroot 0.9 [0c 0q 0f 0s 16p], Pagure 0.9 [0c 0q 5f 0s 16p], IBM Cloud Git Repos and Issue Tracking 0.9 [0c 0q 0f 0s 0p], OW2 0.8 [98c 0q 0f 0s 0p], Fedora Hosted 0.8 [0c 0q 0f 0s 0p], GitHub AE 0.8 [0c 0q 0f 0s 0p], Codebase 0.8 [0c 0q 0f 0s 0p], Huawei Cloud CodeArts Repo 0.8 [0c 0q 0f 0s 0p], tildegit 0.8 [0c 0q 0f 0s 1p], CollabNet TeamForge 0.8 [178c 9q 0f 0s 1p], Perforce Helix TeamHub 0.8 [0c 0q 0f 0s 0p], CloudForge 0.8 [112c 0q 0f 0s 1p], Girocco 0.8 [0c 0q 0f 0s 0p], GitCafe 0.7 [0c 0q 0f 0s 1p], Radicle 0.7 [0c 0q 6f 0s 0p], Alioth 0.7 [0c 0q 2f 0s 2p], SourceCraft 0.7 [0c 0q 0f 0s 0p], git.debian.org 0.7 [0c 0q 0f 0s 0p], Planio 0.7 [0c 0q 0f 0s 0p], Codehaus 0.6 [0c 0q 0f 0s 2p], GerritForge 0.6 [0c 0q 0f 0s 2p], GitGud 0.6 [0c 0q 1f 0s 10p], Perforce Git Fusion 0.6 [0c 0q 0f 0s 0p], OCI DevOps 0.6 [0c 0q 0f 0s 0p], Savane 0.6 [0c 0q 1f 0s 0p], IBM Bluemix DevOps Services 0.6 [0c 0q 0f 0s 0p], Perforce TeamHub 0.6 [0c 0q 0f 0s 0p], Mozdev.org 0.6 [0c 0q 0f 0s 2p], Gna! 0.6 [88c 0q 0f 0s 0p], BerliOS 0.6 [0c 0q 0f 0s 0p], FusionForge 0.5 [0c 0q 2f 0s 1p], Ourproject.org 0.4 [143c 0q 0f 0s 0p], Apache Allura 0.4 [285c 0q 0f 0s 0p], Gitano 0.4 [0c 0q 1f 0s 0p], Gitopia 0.4 [0c 0q 0f 0s 1p], Kiln 0.4 [0c 0q 6f 0s 0p], NotABug 0.4 [0c 0q 0f 0s 12p], git.postgresql.org 0.3 [0c 0q 0f 0s 13p], repositoryhosting.com 0.3 [0c 0q 0f 0s 0p], RocketGit 0.2 [0c 0q 0f 0s 3p], GitPrep 0.2 [0c 0q 0f 0s 0p], Oracle Visual Builder Studio 0.2 [0c 0q 0f 0s 0p], git-ssb 0.1 [0c 0q 0f 0s 2p]
 
 ## Recency: lifted one tier by a rise in the last two years
 

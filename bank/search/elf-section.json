@@ -1,7 +1,7 @@
 {
  ".text": "ELF .text section executable code",
  ".data": "ELF .data section initialized data",
- ".note.GNU-stack": "ELF .note.GNU-stack section executable stack",
+ "the shelf": "the shelf ELF section",
  ".symtab": "ELF .symtab symbol table section",
  ".got": "ELF .got global offset table section",
  ".plt": "ELF .plt procedure linkage table section",
@@ -24,6 +24,7 @@
  ".sbss": "ELF .sbss section MIPS small bss",
  ".sdata": "ELF .sdata section MIPS small data",
  ".stack": "ELF .stack section",
+ ".note.GNU-stack": "ELF .note.GNU-stack section executable stack",
  ".group": "ELF .group COMDAT section group",
  ".eeprom": "avr-gcc .eeprom section ELF",
  ".maps": "libbpf .maps section BPF maps ELF",

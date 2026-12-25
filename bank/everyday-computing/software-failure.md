@@ -134,7 +134,7 @@ id: software-failure · domain: everyday-computing · status: approved
 - Hakuto-R Mission 1 (auto)
 - Novopay (auto)
 - Phoenix pay system (auto)
-- ROCA vulnerability (auto)
+- ROCA vulnerability | Return of Coppersmith's Attack (auto)
 - Spirit rover flash memory anomaly (auto)
 - Virtual Case File (auto)
 - A2LL (auto)

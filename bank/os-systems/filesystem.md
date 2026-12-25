@@ -32,7 +32,6 @@ id: filesystem · domain: os-systems · status: approved
 - ext | first extended file system (auto)
 - DFS (auto)
 - Extended file system (auto)
-- ReiserFS | Reiser3 (auto)
 
 ## Memory leak
 - SquashFS (auto)
@@ -53,6 +52,7 @@ id: filesystem · domain: os-systems · status: approved
 - initramfs | initial RAM file system (auto)
 - LittleFS | Little File System (auto)
 - mqueue | POSIX message queue (auto)
+- ReiserFS | Reiser3 (auto)
 
 ## Race condition
 - GFS2 | Global File System 2 | Global File System | Global file system two (auto)

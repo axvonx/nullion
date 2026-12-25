@@ -3032,6 +3032,13 @@
    "redirect": false,
    "to": "CORE"
   },
+  "Carta": {
+   "disambiguation": true,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": false,
+   "to": "Carta"
+  },
   "Carte Opus": {
    "disambiguation": false,
    "fetched": "2026-12-22",
@@ -3109,6 +3116,13 @@
    "redirect": false,
    "to": null
   },
+  "EMV QRCPS": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "EPS": {
    "disambiguation": true,
    "fetched": "2026-12-22",
@@ -3152,6 +3166,13 @@
    "rcats": [],
    "redirect": false,
    "to": "Euro Banking Association"
+  },
+  "First Data Payeezy": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "Flexus": {
    "disambiguation": false,
@@ -3637,6 +3658,20 @@
    "redirect": true,
    "to": "ORCA card"
   },
+  "PASMO area": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": true,
+   "to": "Pasmo"
+  },
+  "PASMO region": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": true,
+   "to": "Pasmo"
+  },
   "PASSMO": {
    "disambiguation": false,
    "fetched": "2026-12-22",
@@ -3888,6 +3923,13 @@
    "redirect": true,
    "to": "MetroCard"
   },
+  "SingleRide Ticket": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": true,
+   "to": "MetroCard"
+  },
   "SingleRide ticket": {
    "disambiguation": false,
    "fetched": "2026-12-22",
@@ -4103,6 +4145,13 @@
   "Técély": {
    "disambiguation": false,
    "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "UK Open Banking": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
    "rcats": [],
    "redirect": false,
    "to": null

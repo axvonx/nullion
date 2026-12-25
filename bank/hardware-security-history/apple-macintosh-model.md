@@ -34,7 +34,6 @@ id: apple-macintosh-model · domain: hardware-security-history · status: approv
 - iMac with Retina 5K display | iMac Retina 5K (auto)
 - MacBook Neo (auto)
 - 12-inch MacBook | Retina MacBook (auto)
-- Macintosh SE/30 (auto)
 
 ## Memory leak
 - Xserve | Apple Xserve (auto)
@@ -48,8 +47,7 @@ id: apple-macintosh-model · domain: hardware-security-history · status: approv
 - Macintosh Portable | macprtb | Mac Portable | Apple Macintosh Portable (auto)
 - Twentieth Anniversary Macintosh | 20th Anniversary Macintosh | Twentieth Anniversary Mac | 20th Anniversary Mac | TAM | Macintosh 20th Anniversary | 20th Anniversary (auto)
 - Mac mini Server (auto)
-- Performa 5400/160 (auto)
-- Performa 5400/180 (auto)
+- Macintosh SE/30 (auto)
 
 ## Heisenbug
 - Macintosh Color Classic II | Color Classic II | Mac Color Classic II (auto)
@@ -252,6 +250,8 @@ id: apple-macintosh-model · domain: hardware-security-history · status: approv
 - PowerBook 520c (auto)
 - iBook G3 Dual USB | iBook Dual USB (auto)
 - Macintosh NC | Mac NC (auto)
+- Performa 5400/160 (auto)
+- Performa 5400/180 (auto)
 
 ## Bit Flip
 - Macintosh XL

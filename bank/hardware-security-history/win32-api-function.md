@@ -300,7 +300,6 @@ id: win32-api-function · domain: hardware-security-history · status: approved
 - GetDiskFreeSpace | GetDiskFreeSpaceA | GetDiskFreeSpaceW (auto)
 - RemoveDirectory | RemoveDirectoryA | RemoveDirectoryW (auto)
 - SetFileAttributes | SetFileAttributesA | SetFileAttributesW (auto)
-- PulseEvent (auto)
 
 ## Memory leak
 - getaddrinfo (auto)
@@ -3434,6 +3433,7 @@ id: win32-api-function · domain: hardware-security-history · status: approved
 - ExAllocatePoolWithTag (auto)
 - KeQueryPerformanceCounter (auto)
 - AddConsoleAliasA (auto)
+- PulseEvent (auto)
 
 ## Bit Flip
 - CryptProtectData

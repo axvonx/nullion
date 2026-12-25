@@ -5,12 +5,12 @@
 | tier | new | bank today | of the new, confirmed lines that disagree |
 |---|---|---|---|
 | off-by-one | 2 (1%) | 2 | 0 |
-| npe | 12 (8%) | 11 | 0 |
-| leak | 22 (14%) | 17 | 0 |
-| race | 9 (6%) | 49 | 0 |
-| heisenbug | 113 (72%) | 79 | 0 |
+| npe | 12 (8%) | 12 | 0 |
+| leak | 22 (14%) | 22 | 0 |
+| race | 9 (6%) | 9 | 0 |
+| heisenbug | 113 (72%) | 113 | 0 |
 
-Same tier as today: 109/158 (69%).
+Same tier as today: 158/158 (100%).
 
 ## Off-by-one (2)
 
@@ -30,6 +30,6 @@ MyRocks 1.9 [105c 0q 0f 0s 20p], Microsoft Access Database Engine 1.4 [0c 12q 0f
 
 ## Heisenbug (113)
 
-PostgreSQL heap 1.9 [0c 0q 0f 0s 3p], MMAPv1 1.8 [0c 0q 0f 0s 0p], FASTER 1.7 [0c 1q 1f 0s 0p], WiscKey 1.7 [0c 0q 0f 0s 1p], Archive 1.7 [0c 0q 1f 0s 0p], Jet 1.7 [0c 0q 0f 0s 2p], MergeTree 1.6 [0c 0q 0f 0s 16p], Prometheus TSDB 1.6 [0c 0q 0f 0s 0p], Gorilla 1.5 [0c 0q 9f 0s 0p], Bitcask 1.4 [203c 0q 0f 0s 13p], DocDB 1.4 [0c 0q 0f 0s 0p], KVell 1.4 [0c 0q 0f 0s 0p], X-Engine 1.3 [0c 0q 3f 0s 0p], redb 1.3 [0c 0q 0f 0s 0p], Stasis 1.2 [0c 0q 2f 0s 0p], SILT 1.2 [0c 0q 0f 0s 0p], HyperLevelDB 1.2 [0c 0q 1f 0s 0p], SDBM 1.2 [0c 0q 1f 0s 1p], MERGE 1.1 [0c 0q 0f 0s 0p], TSM 1.1 [0c 0q 0f 0s 0p], MDBM 1.1 [0c 0q 0f 0s 0p], Falcon 1.1 [10c 0q 11f 0s 0p], VertiPaq 1.1 [0c 0q 0f 0s 1p], Gemini 1.1 [0c 0q 0f 0s 0p], TempTable 1.0 [0c 0q 0f 0s 0p], moss 1.0 [0c 0q 3f 346s 0p], cdb 1.0 [0c 0q 0f 0s 1p], Redwood 1.0 [0c 0q 1f 0s 0p], Whisper 1.0* [0c 0q 6f 0s 0p], sled 1.0* [0c 0q 1f 0s 0p], Borland Database Engine 1.0 [268c 0q 0f 0s 2p], Persistit 0.9 [0c 0q 0f 0s 0p], TDB 0.9 [0c 0q 0f 0s 6p], Spider 0.9 [0c 0q 6f 0s 0p], BabuDB 0.9 [0c 0q 0f 0s 0p], DeltaTree 0.9 [0c 0q 0f 0s 0p], Neo4j native store 0.9 [0c 0q 0f 0s 0p], Pogreb 0.9 [0c 0q 0f 0s 0p], Magma 0.9 [0c 0q 7f 0s 0p], NuDB 0.9 [0c 0q 1f 0s 0p], Persy 0.9 [0c 0q 0f 0s 0p], Masstree 0.9 [0c 0q 0f 0s 2p], HanoiDB 0.9 [0c 0q 0f 0s 0p], memtx 0.9 [0c 0q 0f 0s 0p], ScaleDB 0.8 [0c 0q 0f 0s 0p], Plasma 0.8 [0c 0q 6f 0s 0p], MVStore 0.8 [0c 0q 0f 0s 0p], PebblesDB 0.8 [0c 0q 0f 0s 0p], Sophia 0.8 [0c 0q 3f 0s 0p], MongoRocks 0.8 [0c 0q 0f 0s 0p], C-ISAM 0.8 [0c 0q 0f 0s 1p], libmdbx 0.8 [0c 0q 4f 0s 2p], NutsDB 0.8 [0c 0q 0f 0s 0p], Speedb 0.8 [0c 0q 1f 0s 0p], IonDB 0.8 [0c 0q 0f 0s 0p], zheap 0.7 [0c 0q 0f 0s 3p], Metakit 0.7 [0c 0q 8f 0s 1p], TerarkDB 0.7 [0c 0q 0f 0s 2p], Shore Storage Manager 0.7 [0c 0q 1f 0s 0p], Citus columnar 0.7 [0c 0q 0f 0s 1p] ...
+PostgreSQL heap 1.9 [0c 0q 0f 0s 3p], MMAPv1 1.8 [0c 0q 0f 0s 0p], FASTER 1.7 [0c 1q 1f 0s 0p], Archive 1.7 [0c 0q 1f 0s 0p], WiscKey 1.7 [0c 0q 0f 0s 1p], Jet 1.7 [0c 0q 0f 0s 2p], MergeTree 1.6 [0c 0q 0f 0s 16p], Prometheus TSDB 1.6 [0c 0q 0f 0s 0p], Gorilla 1.5 [0c 0q 9f 0s 0p], Bitcask 1.4 [203c 0q 0f 0s 13p], DocDB 1.4 [0c 0q 0f 0s 0p], KVell 1.4 [0c 0q 0f 0s 0p], X-Engine 1.3 [0c 0q 3f 0s 0p], redb 1.3 [0c 0q 0f 0s 0p], Stasis 1.2 [0c 0q 2f 0s 0p], SILT 1.2 [0c 0q 0f 0s 0p], HyperLevelDB 1.2 [0c 0q 1f 0s 0p], SDBM 1.2 [0c 0q 1f 0s 1p], TSM 1.1 [0c 0q 0f 0s 0p], MERGE 1.1 [0c 0q 0f 0s 0p], MDBM 1.1 [0c 0q 0f 0s 0p], Falcon 1.1 [10c 0q 11f 0s 0p], Gemini 1.1 [0c 0q 0f 0s 0p], VertiPaq 1.1 [0c 0q 0f 0s 1p], TempTable 1.0 [0c 0q 0f 0s 0p], moss 1.0 [0c 0q 3f 346s 0p], cdb 1.0 [0c 0q 0f 0s 1p], Redwood 1.0 [0c 0q 1f 0s 0p], sled 1.0* [0c 0q 1f 0s 0p], Whisper 1.0* [0c 0q 6f 0s 0p], Borland Database Engine 1.0 [268c 0q 0f 0s 2p], Spider 0.9 [0c 0q 6f 0s 0p], BabuDB 0.9 [0c 0q 0f 0s 0p], DeltaTree 0.9 [0c 0q 0f 0s 0p], Persistit 0.9 [0c 0q 0f 0s 0p], TDB 0.9 [0c 0q 0f 0s 6p], Neo4j native store 0.9 [0c 0q 0f 0s 0p], Pogreb 0.9 [0c 0q 0f 0s 0p], NuDB 0.9 [0c 0q 1f 0s 0p], Magma 0.9 [0c 0q 7f 0s 0p], Persy 0.9 [0c 0q 0f 0s 0p], HanoiDB 0.9 [0c 0q 0f 0s 0p], Masstree 0.9 [0c 0q 0f 0s 2p], memtx 0.9 [0c 0q 0f 0s 0p], ScaleDB 0.8 [0c 0q 0f 0s 0p], Plasma 0.8 [0c 0q 6f 0s 0p], Sophia 0.8 [0c 0q 3f 0s 0p], MVStore 0.8 [0c 0q 0f 0s 0p], PebblesDB 0.8 [0c 0q 0f 0s 0p], C-ISAM 0.8 [0c 0q 0f 0s 1p], MongoRocks 0.8 [0c 0q 0f 0s 0p], libmdbx 0.8 [0c 0q 4f 0s 2p], NutsDB 0.8 [0c 0q 0f 0s 0p], Speedb 0.8 [0c 0q 1f 0s 0p], IonDB 0.8 [0c 0q 0f 0s 0p], zheap 0.7 [0c 0q 0f 0s 3p], Metakit 0.7 [0c 0q 8f 0s 1p], TerarkDB 0.7 [0c 0q 0f 0s 2p], Shore Storage Manager 0.7 [0c 0q 1f 0s 0p], Citus columnar 0.7 [0c 0q 0f 0s 1p] ...
 
 `*` = Haiku's level (Jev's confidence was low); `^` = lifted into Null pointer exception by evidence {'clicks': 30000, 'se': 1000, 'stars': 20000}. [clicks/month, Stack Exchange questions, distro families, GitHub stars, Hacker News people]

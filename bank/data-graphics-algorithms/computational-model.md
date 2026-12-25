@@ -41,13 +41,13 @@ id: computational-model · domain: data-graphics-algorithms · status: approved
 - Fork–join model (auto)
 - UML state machine | UML statechart (auto)
 - Life-like cellular automaton (auto)
-- Langton's ant (auto)
 
 ## Memory leak
 - Lindenmayer system | L-system | L-systems | Lindenmayer systems | Graftal | Graftals (auto)
 - sorting network | comparator network | Sort network | Comparison network | Sorting net (auto)
 - combinatory logic (auto)
 - CoDi (auto)
+- Langton's ant | Langton ant (auto)
 
 ## Race condition
 - communicating sequential processes | CSP (auto)

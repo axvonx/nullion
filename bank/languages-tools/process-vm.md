@@ -94,7 +94,6 @@ id: process-vm · domain: languages-tools · status: approved
 - Zing | Azul Zing (auto)
 - wazero (auto)
 - IJVM (auto)
-- GDScript VM (auto)
 
 ## Heisenbug
 - Glulx (auto)
@@ -218,6 +217,7 @@ id: process-vm · domain: languages-tools · status: approved
 - UCSD Pascal P-machine | p-code of UCSD Pascal implementation of the Pascal language (auto)
 - Microsoft P-code (auto)
 - phoneME (auto)
+- GDScript VM (auto)
 
 ## Bit Flip
 - SWEET16

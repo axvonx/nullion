@@ -20,7 +20,6 @@ id: memory-consistency-model · domain: os-systems · status: approved
 - weak ordering | Weak Memory Ordering (WMO) | WMO | Weak consistency (auto)
 - release-acquire model | Acquire release (auto)
 - RC11 | Repaired C11 (auto)
-- Alpha memory model | DEC Alpha memory model | DEC Alpha (auto)
 
 ## Memory leak
 - ARMv7 (auto)
@@ -103,6 +102,7 @@ id: memory-consistency-model · domain: os-systems · status: approved
 - z/Architecture memory model | s390x memory model (auto)
 - UPC memory consistency model | A Proposal for a UPC Memory Consistency Model (auto)
 - RISC-V Ztso | RISC-V TSO (auto)
+- Alpha memory model | DEC Alpha memory model | DEC Alpha (auto)
 
 ## Bit Flip
 - entry consistency

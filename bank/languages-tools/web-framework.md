@@ -159,6 +159,7 @@ id: web-framework · domain: languages-tools · status: approved
 - Web Dynpro | Dynpro (auto)
 - Apache Wink | Wink toolkit (auto)
 - WCF Data Services | ADO.NET Data Services | Astoria (auto)
+- Analog (auto)
 
 ## Race condition
 - Knockback.js | knockback (auto)
@@ -179,7 +180,6 @@ id: web-framework · domain: languages-tools · status: approved
 - ToscaWidgets (auto)
 - Mojito (auto)
 - Qcodo (auto)
-- Analog (auto)
 
 ## Heisenbug
 - mrhttp (auto)

@@ -37,7 +37,6 @@ id: home-computer-1980s · domain: hardware-security-history · status: approved
 - Amiga 2000 (auto)
 - TRS-80 Model 4 (auto)
 - Atari 1200XL | 1200XL (auto)
-- Jupiter Ace (auto)
 
 ## Memory leak
 - Apple I | apple1 | Apple Computer 1 | 666.66 | Apple I Computer (auto)
@@ -331,6 +330,7 @@ id: home-computer-1980s · domain: hardware-security-history · status: approved
 - Amstrad CPC 6128 (auto)
 - Amstrad CPC 664 (auto)
 - Franklin Ace 1000 (auto)
+- Jupiter Ace (auto)
 
 ## Bit Flip
 - Elwro 800 Junior | elwro800

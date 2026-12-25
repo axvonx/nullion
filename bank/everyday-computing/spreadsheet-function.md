@@ -138,7 +138,6 @@ id: spreadsheet-function · domain: everyday-computing · status: approved
 - IFS (auto)
 - VAR (auto)
 - LEFTB (auto)
-- DATEDIF (auto)
 
 ## Memory leak
 - COLUMNS (auto)
@@ -529,6 +528,7 @@ id: spreadsheet-function · domain: everyday-computing · status: approved
 - FORECAST.ETS.STAT (auto)
 - MULTIPLE.OPERATIONS (auto)
 - NETWORKDAYS.INTL (auto)
+- DATEDIF (auto)
 
 ## Bit Flip
 - DOLLARFR

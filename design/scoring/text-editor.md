@@ -5,12 +5,12 @@
 | tier | new | bank today | of the new, confirmed lines that disagree |
 |---|---|---|---|
 | off-by-one | 7 (3%) | 7 | 0 |
-| npe | 23 (9%) | 21 | 0 |
+| npe | 23 (9%) | 23 | 0 |
 | leak | 26 (10%) | 26 | 0 |
-| race | 26 (10%) | 51 | 0 |
-| heisenbug | 174 (68%) | 151 | 0 |
+| race | 26 (10%) | 26 | 0 |
+| heisenbug | 174 (68%) | 174 | 0 |
 
-Same tier as today: 225/256 (88%).
+Same tier as today: 256/256 (100%).
 
 ## Off-by-one (7)
 
@@ -30,7 +30,7 @@ iA Writer 1.8 [387c 0q 1f 0s 56p], KWrite 1.7 [281c 7q 4f 0s 26p], Mousepad 1.7 
 
 ## Heisenbug (174)
 
-pico 1.9 [972c 0q 3f 0s 0p], le 1.9 [0c 0q 0f 58s 0p], Epsilon 1.8 [118c 0q 0f 0s 0p], Sysedit 1.8 [53c 0q 0f 0s 0p], SimpleText 1.6 [180c 0q 1f 6s 0p], NoteTab 1.6 [0c 0q 0f 0s 1p], VZ Editor 1.6 [39c 0q 0f 0s 0p], Pulsar 1.6 [0c 0q 0f 0s 0p], Jedit X 1.5 [0c 0q 0f 0s 0p], VEDIT 1.5 [61c 0q 0f 0s 3p], sam 1.5 [932c 0q 0f 0s 0p], jed 1.4 [226c 0q 0f 65s 0p], se 1.4 [10c 0q 0f 40s 0p], ISPF editor 1.4 [0c 0q 0f 0s 1p], Edwood 1.4 [0c 0q 3f 455s 1p], l3afpad 1.4 [0c 0q 15f 80s 0p], Tinypad 1.4 [0c 0q 0f 0s 0p], Panic Nova 1.4 [0c 0q 0f 0s 0p], bim 1.4 [0c 0q 0f 294s 0p], JOE 1.3 [433c 0q 0f 70s 0p], WZ Editor 1.3 [0c 0q 0f 0s 0p], Elvis 1.3 [293c 3q 0f 0s 0p], mg 1.3 [0c 0q 0f 0s 0p], vile 1.3 [256c 0q 16f 0s 0p], Cream 1.3 [0c 0q 10f 0s 0p], ConTEXT 1.3 [0c 0q 3f 1s 0p], Multi-Edit 1.2 [155c 0q 0f 0s 11p], VimR 1.2 [0c 0q 1f 0s 0p], EDIX 1.2 [0c 0q 0f 0s 0p], Metapad 1.2 [141c 0q 1f 0s 10p], Sodium 1.2 [0c 0q 0f 0s 0p], EDT 1.2 [50c 0q 0f 0s 0p], Acode 1.2 [0c 0q 0f 0s 0p], WinEdt 1.1 [115c 0q 1f 0s 0p], xyzzy 1.1 [0c 0q 1f 0s 0p], Lem 1.1 [0c 0q 0f 0s 0p], Enter TeX 1.1 [212c 0q 19f 0s 0p], Crimson Editor 1.1 [67c 0q 0f 0s 0p], ED (CP/M) 1.1 [0c 0q 0f 0s 0p], Chocolat 1.1 [0c 0q 0f 0s 0p], levee 1.1 [0c 0q 3f 0s 0p], Programmer's File Editor 1.1 [71c 0q 0f 0s 0p], nvi 1.1 [590c 0q 5f 201s 3p], xnedit 1.1 [0c 0q 7f 131s 3p], aee 1.1 [0c 0q 0f 0s 0p], Macromedia HomeSite 1.1 [212c 0q 0f 0s 2p], Editra 1.1 [46c 0q 4f 0s 1p], Fresh 1.1 [0c 0q 0f 0s 0p], RJ TextEd 1.0 [48c 0q 0f 0s 0p], Norton Editor 1.0 [0c 0q 0f 0s 0p], TECO 1.0 [969c 1q 7f 203s 0p], Stevie 1.0 [330c 0q 0f 0s 0p], Meadow 1.0 [0c 0q 0f 0s 0p], Yudit 1.0 [27c 0q 14f 0s 0p], Vigor 1.0 [0c 0q 5f 0s 0p], Scribes 1.0 [18c 0q 2f 0s 0p], qemacs 1.0 [0c 0q 13f 246s 3p], Eddie 1.0 [0c 0q 5f 0s 0p], ex 1.0* [1458c 0q 0f 0s 0p], Apostrophe 1.0* [250c 0q 10f 0s 0p] ...
+pico 1.9 [972c 0q 3f 0s 0p], le 1.9 [0c 0q 0f 58s 0p], Epsilon 1.8 [118c 0q 0f 0s 0p], Sysedit 1.8 [53c 0q 0f 0s 0p], SimpleText 1.6 [180c 0q 1f 6s 0p], NoteTab 1.6 [0c 0q 0f 0s 1p], VZ Editor 1.6 [39c 0q 0f 0s 0p], Pulsar 1.6 [0c 0q 0f 0s 0p], Jedit X 1.5 [0c 0q 0f 0s 0p], VEDIT 1.5 [61c 0q 0f 0s 3p], sam 1.5 [932c 0q 0f 0s 0p], jed 1.4 [226c 0q 0f 65s 0p], se 1.4 [10c 0q 0f 40s 0p], ISPF editor 1.4 [0c 0q 0f 0s 1p], l3afpad 1.4 [0c 0q 15f 80s 0p], Edwood 1.4 [0c 0q 3f 455s 1p], Tinypad 1.4 [0c 0q 0f 0s 0p], Panic Nova 1.4 [0c 0q 0f 0s 0p], bim 1.4 [0c 0q 0f 294s 0p], JOE 1.3 [433c 0q 0f 70s 0p], WZ Editor 1.3 [0c 0q 0f 0s 0p], Elvis 1.3 [293c 3q 0f 0s 0p], mg 1.3 [0c 0q 0f 0s 0p], vile 1.3 [256c 0q 16f 0s 0p], Cream 1.3 [0c 0q 10f 0s 0p], ConTEXT 1.3 [0c 0q 3f 1s 0p], Multi-Edit 1.2 [155c 0q 0f 0s 11p], VimR 1.2 [0c 0q 1f 0s 0p], EDIX 1.2 [0c 0q 0f 0s 0p], Metapad 1.2 [141c 0q 1f 0s 10p], Sodium 1.2 [0c 0q 0f 0s 0p], EDT 1.2 [50c 0q 0f 0s 0p], Acode 1.2 [0c 0q 0f 0s 0p], WinEdt 1.1 [115c 0q 1f 0s 0p], xyzzy 1.1 [0c 0q 1f 0s 0p], Lem 1.1 [0c 0q 0f 0s 0p], Enter TeX 1.1 [212c 0q 19f 0s 0p], Crimson Editor 1.1 [67c 0q 0f 0s 0p], ED (CP/M) 1.1 [0c 0q 0f 0s 0p], levee 1.1 [0c 0q 3f 0s 0p], Chocolat 1.1 [0c 0q 0f 0s 0p], Programmer's File Editor 1.1 [71c 0q 0f 0s 0p], nvi 1.1 [590c 0q 5f 201s 3p], xnedit 1.1 [0c 0q 7f 131s 3p], aee 1.1 [0c 0q 0f 0s 0p], Macromedia HomeSite 1.1 [212c 0q 0f 0s 2p], Editra 1.1 [46c 0q 4f 0s 1p], Fresh 1.1 [0c 0q 0f 0s 0p], RJ TextEd 1.0 [48c 0q 0f 0s 0p], Norton Editor 1.0 [0c 0q 0f 0s 0p], TECO 1.0 [969c 1q 7f 203s 0p], Stevie 1.0 [330c 0q 0f 0s 0p], Meadow 1.0 [0c 0q 0f 0s 0p], Yudit 1.0 [27c 0q 14f 0s 0p], Vigor 1.0 [0c 0q 5f 0s 0p], Scribes 1.0 [18c 0q 2f 0s 0p], qemacs 1.0 [0c 0q 13f 246s 3p], Eddie 1.0 [0c 0q 5f 0s 0p], ex 1.0* [1458c 0q 0f 0s 0p], Apostrophe 1.0* [250c 0q 10f 0s 0p] ...
 
 ## Recency: lifted one tier by a rise in the last two years
 
