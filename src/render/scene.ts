@@ -6,7 +6,7 @@ import { look, reducedMotion } from '../looks';
 import { enforce } from '../core/enforce';
 import { FONT, SEAM_H, hash, type Art, type Band } from './art-common';
 import { LAYER_ART_V4, ensureWorldV4, prewarmNextBand, setActiveTopicV4, setEntityWarp } from './art-v4';
-import { Collectibles, type ManualTarget } from './collectibles';
+import { type Box, Collectibles, type ManualTarget } from './collectibles';
 import { CritterSystem } from './critters';
 import { MANUAL_RARITIES, entryForCast, manualEntryById, manualStore } from '../game/manual';
 import { tagsForQuestion } from './v4/topics';
@@ -128,6 +128,8 @@ export interface Backdrop {
   readonly arrived: boolean;
   /** Work out a dive to a depth, `least` ms long or longer. */
   plan(to: number, least: number): Passage;
+  /** Where its props and critters stand in the picture, in scene pixels: what a tier reaction acts on. */
+  things(): readonly Box[];
   /** What is at a point of the canvas, if anything. */
   hit(sx: number, sy: number): BackdropHit | undefined;
   /** Paint the world for this frame over the whole canvas. False: not ready for this depth, the 2D world draws. */
@@ -586,7 +588,7 @@ export class Scene {
       this.H = 0;
       return;
     }
-    const scale = pixelScale(vw, vh);
+    const scale = pixelScale(vw, vh, window.devicePixelRatio);
     const nextW = Math.ceil(vw / scale);
     // One spare row below the viewport: the sub-pixel slide moves the canvas up by under a scene pixel.
     const rows = Math.ceil(vh / scale);
@@ -680,7 +682,7 @@ export class Scene {
     const vh = window.innerHeight;
     const key = `${this.stackMode}|${this.worldSeed}|${this.scatterSeed}|${W}|${vw}|${vh}|${this.uiReserveRightCss}|${activeEvents().join(',')}`;
     if (this.cachedWorldSpec && key === this.cachedWorldSpecKey) return this.cachedWorldSpec;
-    const scale = pixelScale(vw, vh);
+    const scale = pixelScale(vw, vh, window.devicePixelRatio);
     const cx = Math.round(W / 2);
     // The console card is 520 CSS px wide at most, zoomed with the page on big screens.
     const consoleHalf = Math.ceil(Math.min(520 * uiZoom(), vw - 32) / 2 / scale) + 3;
@@ -730,7 +732,7 @@ export class Scene {
     },
   ) {
     if (on) {
-      const scale = pixelScale(window.innerWidth, window.innerHeight);
+      const scale = pixelScale(window.innerWidth, window.innerHeight, window.devicePixelRatio);
       const next = {
         span: opts?.span ? { top: Math.floor(opts.span.top / scale) - SPAN_PAD, bottom: Math.ceil(opts.span.bottom / scale) + SPAN_PAD } : null,
         maxBlock: opts?.maxBlock ?? 8,
@@ -864,7 +866,7 @@ export class Scene {
 
   /** The cursor's brackets exactly as last drawn (at rest before that), in CSS pixels of the (zoomed) page: for lining things up with them. */
   bracketsCss(): { top: number; bottom: number; left: number; right: number } {
-    const scale = pixelScale(window.innerWidth, window.innerHeight);
+    const scale = pixelScale(window.innerWidth, window.innerHeight, window.devicePixelRatio);
     const form = this.formFor(layersFor(this.stackMode)[layerIndexAt(this.depth, this.stackMode)]!.id);
     const m = this.mark ?? { ...markCenter(SPRITES[form], Math.round(this.W / 2), Math.round(this.cursorY)), rx: MARK_RX, ry: MARK_RY };
     const left = this.canvas.getBoundingClientRect().left;
@@ -873,7 +875,7 @@ export class Scene {
 
   /** The room the cursor's bracket mark may take at rest, every form, edge and lean included, in CSS pixels of the (zoomed) page: the HUD frames it with the reveal's text. */
   markCss(): { top: number; bottom: number; left: number; right: number } {
-    const scale = pixelScale(window.innerWidth, window.innerHeight);
+    const scale = pixelScale(window.innerWidth, window.innerHeight, window.devicePixelRatio);
     const form = this.formFor(layersFor(this.stackMode)[layerIndexAt(this.depth, this.stackMode)]!.id);
     const m = markExtentY(form, this.cursorY);
     const x = markExtentX(form, Math.round(this.W / 2));
@@ -901,7 +903,7 @@ export class Scene {
         y: toCss(rect.top + (sceneY / this.H) * rect.height),
       };
     }
-    const scale = pixelScale(window.innerWidth, window.innerHeight);
+    const scale = pixelScale(window.innerWidth, window.innerHeight, window.devicePixelRatio);
     return { x: toCss(sceneX * scale), y: toCss(sceneY * scale) };
   }
 
@@ -1112,7 +1114,7 @@ export class Scene {
    */
   triggerTitleGlitch(ev: TitleGlitchEvent, keepOut: readonly { left: number; top: number; right: number; bottom: number }[] = []) {
     // The ghosts keep off the cursor's bracket and the given screen areas (the HUD's start card), in scene px.
-    const scale = pixelScale(window.innerWidth, window.innerHeight);
+    const scale = pixelScale(window.innerWidth, window.innerHeight, window.devicePixelRatio);
     const c = this.canvas.getBoundingClientRect();
     const form = this.formFor(layersFor(this.stackMode)[layerIndexAt(this.depth, this.stackMode)]!.id);
     const mx = markExtentX(form, Math.round(this.W / 2));
@@ -1459,6 +1461,7 @@ export class Scene {
     this.backdropOn = this.backdrop?.draw(ctx, { W, H, depth: this.depth, dt, frozen: this.fx.freeze || this.fx.hang, reduced, mode: this.stackMode, dive: this.dive?.way && { way: this.dive.way, p: Math.min(1, (f.now - this.dive.start) / this.dive.dur) } }) ?? false;
     if (this.backdropOn) {
       this.subPx = 0; // the backdrop moves its own picture: the canvas itself stays put
+      for (const reaction of this.backdrop!.things()) this.collectibles.addProp({ reaction });
       sound.setHum(null);
       return;
     }
@@ -1538,6 +1541,7 @@ export class Scene {
       jiggle: this.fx.jiggle,
       reactionStart: this.reaction?.start,
       pages: this.rf.pages,
+      settled: !this.backdropOn || this.backdrop!.arrived,
     });
 
     // 3c. Title-screen background reflections: mini "nullion" ghosts, localized palette drops, tears, voids, drips.

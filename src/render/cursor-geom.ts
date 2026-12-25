@@ -15,18 +15,27 @@ const MARK_EDGE = 3;
 
 export type CursorForm = 'arrow' | 'ibeam' | 'block' | 'underscore' | 'bioscell' | 'bit';
 
+/** Scene rows on a usual screen: the owner's pick on the density slider (2026-12-25: 6 real pixels each in a 977-high window at 2x). */
+const ROWS = 326;
+/** Never finer than this on a screen that could show the coarser grid of before: the cursor gets too small, and old 1x laptops too slow. */
+const LEAST = 2.5;
+
 /**
- * Integer screen pixels per scene pixel: the scene is about 270 scene pixels tall on any screen (x3 at 800 px tall,
- * x4 at 1080, x5 at 1440, x8 at 4K), so the world reads the same size everywhere; capped by width (at least 240
- * scene pixels across) so phones and portrait tablets keep a wide-enough world; never below 2.
+ * CSS pixels per scene pixel, always a whole number of the screen's real pixels (`dpr` of them to a CSS pixel), so every
+ * scene pixel is the same size. About 326 scene rows on any screen, so the world reads the same size everywhere; capped by
+ * width (at least 240 scene pixels across) so phones and portrait tablets keep a wide-enough world; never below 2.
  */
-export function pixelScale(viewportW: number, viewportH: number): number {
-  return Math.max(2, Math.min(Math.round(viewportH / 270), Math.floor(viewportW / 240)));
+export function pixelScale(viewportW: number, viewportH: number, dpr = 1): number {
+  const coarse = Math.max(2, Math.min(Math.round(viewportH / 270), Math.floor(viewportW / 240)));
+  const want = (viewportH * dpr) / ROWS;
+  const low = Math.floor(want);
+  const real = want > Math.sqrt(low * (low + 1)) ? low + 1 : low; // the nearer by ratio: a step finer is as big as a step coarser
+  return Math.min(coarse, Math.max(real, Math.ceil(Math.min(LEAST, coarse) * dpr)) / dpr);
 }
 
 /** The scene's resting cursor row, in scene pixels, for a viewport. */
-export function cursorRow(viewportW: number, viewportH: number): number {
-  const scale = pixelScale(viewportW, viewportH);
+export function cursorRow(viewportW: number, viewportH: number, dpr = 1): number {
+  const scale = pixelScale(viewportW, viewportH, dpr);
   return Math.round(Math.ceil(viewportH / scale) * CURSOR_FRAC);
 }
 

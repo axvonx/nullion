@@ -11,6 +11,8 @@ player-facing release notes, when they exist, live in `writing/`.
 - The nine ways down between the daily's rooms have more texture and detail: furnished floors, a real clockwork, clear ice, a shaft with level numbers. (patch)
 - The reveal waits for the room: a dive's cursor, camera, landing sound and reveal share one clock, and the long ways down are about a third to a half shorter. (patch)
 - Closing the reveal no longer flashes a square of the shaft you just left. (patch)
+- The world is drawn in finer pixels on most laptop and desktop screens; phones are unchanged. (patch)
+- Memory leak, Race condition and Heisenbug copy and shake the 3D rooms' own props again, instead of random squares of the picture. (patch)
 
 ## 0.29.0-alpha — 2026-12-25
 

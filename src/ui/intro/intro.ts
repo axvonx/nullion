@@ -308,7 +308,7 @@ export class Intro {
     const r = this.el.getBoundingClientRect();
     const [w, h] = [r.width || window.innerWidth, r.height || window.innerHeight];
     this.ratio = Math.min(2, window.devicePixelRatio || 1);
-    this.layout = layoutFor(w, h, this.ratio, pixelScale(window.innerWidth, window.innerHeight));
+    this.layout = layoutFor(w, h, this.ratio, pixelScale(window.innerWidth, window.innerHeight, window.devicePixelRatio));
     this.canvas.width = this.layout.W;
     this.canvas.height = this.layout.H;
     this.readyBtn.style.top = `${toCss(buttonTop(this.layout) / this.ratio)}px`;

@@ -2,6 +2,7 @@ import { enforce } from '../../core/enforce';
 import type { LayerId } from '../../core/layers';
 import { layerIndexAt, layersFor } from '../../core/modes';
 import type { StackMode } from '../../core/layers';
+import type { Box } from '../collectibles';
 import type { Backdrop, BackdropHit, Passage } from '../scene';
 import { CROSSINGS, type Crossing } from './crossings';
 import type { Framing } from './files';
@@ -43,6 +44,8 @@ const BLEND_PACE = 0.55;
 /** Seconds in which a dive gathers speed, and comes to rest. */
 const SET_OFF = 0.22;
 const SETTLE = 0.3;
+/** The largest share of the picture a thing may cover and still be shaken or copied by a reaction. */
+const MOST_OF = 0.12;
 /** Upright phones: the share of the screen the picture fills; the answer box has the rest. */
 const PHONE_AREA = 0.74;
 const PHONE_DARK = '#07070b';
@@ -473,6 +476,13 @@ export class Dive implements Backdrop {
     const at = (critter: boolean) => seen.filter((s) => s.critter === critter && x >= s.x - 2 && x <= s.x + s.w + 2 && y >= s.y - 2 && y <= s.y + s.h + 2).at(-1);
     const s = at(true) ?? at(false);
     return s && { key: s.key, layer: p.id, x: s.x + this.origin.x, y: s.y + this.origin.y, w: s.w, h: s.h };
+  }
+
+  /** What a reaction can act on: everyone and everything in view that is not most of the picture. None while rooms change. */
+  things(): Box[] {
+    if (this.at < 0 || this.at % 1 > 0.5) return [];
+    const seen = this.places.get(this.stack[Math.floor(this.at)]!.id)?.room?.seen ?? [];
+    return seen.filter((s) => s.w * s.h < this.wide * this.high * MOST_OF).map((s) => ({ x: Math.round(s.x + this.origin.x), y: Math.round(s.y + this.origin.y), w: Math.round(s.w), h: Math.round(s.h) }));
   }
 
   /** Picture rows from the top of the stack to a camera place. */

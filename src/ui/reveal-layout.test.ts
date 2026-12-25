@@ -19,12 +19,12 @@ const VIEWPORTS = [
 
 describe('reveal layout', () => {
   for (const [vw, vh] of VIEWPORTS)
-    for (const railed of [false, true])
-      it(`never overlaps at ${vw}×${vh}${railed ? ' with the debug rail' : ''}`, () => {
+    for (const [railed, dpr] of [[false, 1], [true, 1], [false, 2]] as const)
+      it(`never overlaps at ${vw}×${vh}${railed ? ' with the debug rail' : ''}${dpr > 1 ? ` at ${dpr}x` : ''}`, () => {
         const bad: string[] = [];
-        const scale = pixelScale(vw, vh);
+        const scale = pixelScale(vw, vh, dpr);
         for (const layer of LAYERS) {
-          const m = markExtentY(LAYER_ART[layer.id].cursor, cursorRow(vw, vh));
+          const m = markExtentY(LAYER_ART[layer.id].cursor, cursorRow(vw, vh, dpr));
           const mark = { top: m.top * scale, bottom: m.bottom * scale };
           const reveals = [
             ...TIER_IDS.map((id) => ({ name: TIERS[id].name, answer: LONG_ANSWER, line: LONG_LINE })),
