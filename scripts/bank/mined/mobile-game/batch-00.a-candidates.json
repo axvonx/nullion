@@ -4,124 +4,85 @@
    "name": "3D Brick Breaker Revolution",
    "aliases": [],
    "judge": "heisenbug",
-   "lines": [
-    1
-   ]
+   "evidence": "3D Brick Breaker Revolution (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Age of Empires: Castle Siege",
    "aliases": [],
    "judge": "race",
-   "lines": [
-    2
-   ]
+   "evidence": "Age of Empires: Castle Siege (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Akane the Kunoichi",
    "aliases": [],
    "judge": "heisenbug",
-   "lines": [
-    3
-   ]
+   "evidence": "Akane the Kunoichi (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Akinator",
    "aliases": [],
-   "judge": "leak",
-   "lines": [
-    4
-   ]
+   "judge": "npe",
+   "evidence": "Akinator (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Alien Hive",
    "aliases": [],
    "judge": "heisenbug",
-   "lines": [
-    5
-   ]
+   "evidence": "Alien Hive (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Amazing Alex",
    "aliases": [],
    "judge": "race",
-   "lines": [
-    6,
-    570
-   ]
+   "evidence": "Amazing Alex (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Amazing Princess Sarah",
    "aliases": [],
    "judge": "heisenbug",
-   "lines": [
-    7
-   ]
+   "evidence": "Amazing Princess Sarah (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Angry Birds",
    "aliases": [],
    "judge": "off-by-one",
-   "lines": [
-    8,
-    373,
-    571
-   ]
+   "evidence": "Angry Birds (video game) (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Angry Birds Epic",
    "aliases": [],
-   "judge": "race",
-   "lines": [
-    9,
-    575
-   ]
+   "judge": "leak",
+   "evidence": "Angry Birds Epic (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Angry Birds Go!",
    "aliases": [],
    "judge": "leak",
-   "lines": [
-    10,
-    579
-   ]
+   "evidence": "Angry Birds Go! (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Angry Birds Rio",
    "aliases": [],
    "judge": "npe",
-   "lines": [
-    11,
-    374,
-    584
-   ]
+   "evidence": "Angry Birds Rio (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Angry Birds Seasons",
    "aliases": [],
    "judge": "npe",
-   "lines": [
-    12,
-    375,
-    585
-   ]
+   "evidence": "Angry Birds Seasons (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Angry Birds Space",
    "aliases": [],
    "judge": "npe",
-   "lines": [
-    13,
-    586
-   ]
+   "evidence": "Angry Birds Space (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Angry Birds Star Wars",
    "aliases": [],
    "judge": "npe",
-   "lines": [
-    14,
-    587
-   ]
+   "evidence": "Angry Birds Star Wars (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Angry Birds Star Wars II",
@@ -129,45 +90,31 @@
     "Angry Birds Star Wars 2"
    ],
    "judge": "leak",
-   "lines": [
-    15,
-    588
-   ]
+   "evidence": "Angry Birds Star Wars II (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Angry Birds Stella",
    "aliases": [],
    "judge": "race",
-   "lines": [
-    16,
-    589
-   ]
+   "evidence": "Angry Birds Stella (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Angry Birds Transformers",
    "aliases": [],
    "judge": "race",
-   "lines": [
-    17,
-    590
-   ]
+   "evidence": "Angry Birds Transformers (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Ascend: Hand of Kul",
    "aliases": [],
    "judge": "heisenbug",
-   "lines": [
-    18
-   ]
+   "evidence": "Ascend: Hand of Kul (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Asphalt 5",
    "aliases": [],
    "judge": "race",
-   "lines": [
-    19,
-    379
-   ]
+   "evidence": "Asphalt 5 (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Asphalt 7: Heat",
@@ -175,35 +122,27 @@
     "Asphalt 7"
    ],
    "judge": "race",
-   "lines": [
-    20
-   ]
+   "evidence": "Asphalt 7: Heat (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Asphalt 8: Airborne",
    "aliases": [
     "Asphalt 8"
    ],
-   "judge": "leak",
-   "lines": [
-    21
-   ]
+   "judge": "npe",
+   "evidence": "Asphalt 8: Airborne (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Asphalt Overdrive",
    "aliases": [],
-   "judge": "heisenbug",
-   "lines": [
-    22
-   ]
+   "judge": "race",
+   "evidence": "Asphalt Overdrive (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Asphalt Xtreme",
    "aliases": [],
    "judge": "race",
-   "lines": [
-    23
-   ]
+   "evidence": "Asphalt Xtreme (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Assassin's Creed: Altaïr's Chronicles",
@@ -211,125 +150,89 @@
     "Altair's Chronicles"
    ],
    "judge": "race",
-   "lines": [
-    24,
-    237
-   ]
+   "evidence": "Assassin's Creed: Altaïr's Chronicles (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Babel Rising",
    "aliases": [],
    "judge": "heisenbug",
-   "lines": [
-    25
-   ]
+   "evidence": "Babel Rising (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Bad Piggies",
    "aliases": [],
    "judge": "leak",
-   "lines": [
-    26,
-    599
-   ]
+   "evidence": "Bad Piggies (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Badland",
    "aliases": [],
    "judge": "race",
-   "lines": [
-    27,
-    600
-   ]
+   "evidence": "Badland (video game) (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Battleloot Adventure",
    "aliases": [],
    "judge": "heisenbug",
-   "lines": [
-    28
-   ]
+   "evidence": "Battleloot Adventure (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Bee Leader",
    "aliases": [],
    "judge": "heisenbug",
-   "lines": [
-    29
-   ]
+   "evidence": "Bee Leader (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Bejeweled",
    "aliases": [],
    "judge": "npe",
-   "lines": [
-    30,
-    240,
-    836,
-    837
-   ]
+   "evidence": "Bejeweled (video game) (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Bejeweled 3",
    "aliases": [],
    "judge": "race",
-   "lines": [
-    31,
-    241,
-    839
-   ]
+   "evidence": "Bejeweled 3 (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Boulder Dash-XL",
    "aliases": [
-    "Boulder Dash"
+    "Boulder Dash XL"
    ],
-   "judge": "race",
-   "lines": [
-    32
-   ]
+   "judge": "heisenbug",
+   "evidence": "Boulder Dash-XL (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Brain Exercise with Dr. Kawashima",
    "aliases": [],
    "judge": "heisenbug",
-   "lines": [
-    33,
-    251
-   ]
+   "evidence": "Brain Exercise with Dr. Kawashima (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Brave Frontier",
    "aliases": [],
    "judge": "race",
-   "lines": [
-    34
-   ]
+   "evidence": "Brave Frontier (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Brick Breaker",
-   "aliases": [],
+   "aliases": [
+    "BrickBreaker"
+   ],
    "judge": "leak",
-   "lines": [
-    35
-   ]
+   "evidence": "3D Brick Breaker Revolution (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Brothers: A Tale of Two Sons",
    "aliases": [],
    "judge": "race",
-   "lines": [
-    36
-   ]
+   "evidence": "Brothers: A Tale of Two Sons (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Cabals: Magic & Battle Cards",
    "aliases": [],
    "judge": "heisenbug",
-   "lines": [
-    37,
-    613
-   ]
+   "evidence": "Cabals: Magic & Battle Cards (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Candy Crush Saga",
@@ -337,265 +240,189 @@
     "Candy Crush"
    ],
    "judge": "off-by-one",
-   "lines": [
-    38
-   ]
+   "evidence": "Candy Crush Saga (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "CarneyVale: Showtime",
    "aliases": [],
    "judge": "heisenbug",
-   "lines": [
-    39
-   ]
+   "evidence": "CarneyVale: Showtime (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Castlevania Puzzle: Encore of the Night",
    "aliases": [],
    "judge": "heisenbug",
-   "lines": [
-    40
-   ]
+   "evidence": "Castlevania Puzzle: Encore of the Night (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Chameleon Run",
    "aliases": [],
    "judge": "heisenbug",
-   "lines": [
-    41
-   ]
+   "evidence": "Chameleon Run (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Chicken Invaders",
    "aliases": [],
    "judge": "race",
-   "lines": [
-    42
-   ]
+   "evidence": "Chicken Invaders (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Civilization Revolution",
    "aliases": [],
    "judge": "race",
-   "lines": [
-    43
-   ]
+   "evidence": "Civilization Revolution (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Coin Master",
    "aliases": [],
-   "judge": "leak",
-   "lines": [
-    44
-   ]
+   "judge": "npe",
+   "evidence": "Coin Master (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Collapse!",
    "aliases": [],
    "judge": "heisenbug",
-   "lines": [
-    45
-   ]
+   "evidence": "Collapse! (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Contre Jour",
    "aliases": [],
-   "judge": "race",
-   "lines": [
-    46
-   ]
+   "judge": "heisenbug",
+   "evidence": "Contre Jour (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Cooking Fever",
    "aliases": [],
    "judge": "race",
-   "lines": [
-    47
-   ]
+   "evidence": "Cooking Fever (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Crimsonland",
    "aliases": [],
    "judge": "heisenbug",
-   "lines": [
-    48,
-    627
-   ]
+   "evidence": "Crimsonland (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Cro-Mag Rally",
    "aliases": [],
    "judge": "heisenbug",
-   "lines": [
-    49
-   ]
+   "evidence": "Cro-Mag Rally (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Crossy Road",
    "aliases": [],
-   "judge": "leak",
-   "lines": [
-    50
-   ]
+   "judge": "npe",
+   "evidence": "Crossy Road (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Cut the Rope",
    "aliases": [],
-   "judge": "npe",
-   "lines": [
-    51,
-    52,
-    396
-   ]
+   "judge": "leak",
+   "evidence": "Cut the Rope (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Dark Lands",
    "aliases": [],
    "judge": "heisenbug",
-   "lines": [
-    53
-   ]
+   "evidence": "Dark Lands (video game) (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Darklings",
    "aliases": [],
    "judge": "heisenbug",
-   "lines": [
-    54
-   ]
+   "evidence": "Darklings (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
-   "name": "Dead Space",
+   "name": "Dead Space (mobile game)",
    "aliases": [
-    "Dead Space Mobile"
+    "Dead Space"
    ],
    "judge": "race",
-   "lines": [
-    55
-   ]
+   "evidence": "Dead Space (mobile game) (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Dead Trigger 2",
    "aliases": [],
    "judge": "race",
-   "lines": [
-    56
-   ]
+   "evidence": "Dead Trigger 2 (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Doodle God",
    "aliases": [],
    "judge": "race",
-   "lines": [
-    57,
-    271,
-    400
-   ]
+   "evidence": "Doodle God (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Doodle Jump",
    "aliases": [],
    "judge": "leak",
-   "lines": [
-    58,
-    272
-   ]
+   "evidence": "Doodle Jump (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Dragon Mania Legends",
    "aliases": [],
-   "judge": "race",
-   "lines": [
-    59
-   ]
+   "judge": "heisenbug",
+   "evidence": "Dragon Mania Legends (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Droplitz",
    "aliases": [],
    "judge": "heisenbug",
-   "lines": [
-    60
-   ]
+   "evidence": "Droplitz (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "DuckTales: Remastered",
    "aliases": [],
    "judge": "race",
-   "lines": [
-    61
-   ]
+   "evidence": "DuckTales: Remastered (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Dungeon Hunter 5",
    "aliases": [],
    "judge": "race",
-   "lines": [
-    62
-   ]
+   "evidence": "Dungeon Hunter 5 (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Earthworm Jim",
    "aliases": [],
    "judge": "race",
-   "lines": [
-    63
-   ]
-  },
-  {
-   "name": "Earthworm Jim HD",
-   "aliases": [],
-   "judge": "heisenbug",
-   "lines": [
-    64
-   ]
+   "evidence": "Earthworm Jim (video game) (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Enigmo",
    "aliases": [],
    "judge": "heisenbug",
-   "lines": [
-    65
-   ]
+   "evidence": "Enigmo (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Expeditions: Conquistador",
    "aliases": [],
    "judge": "heisenbug",
-   "lines": [
-    66
-   ]
+   "evidence": "Expeditions: Conquistador (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Fairway Solitaire",
    "aliases": [],
    "judge": "heisenbug",
-   "lines": [
-    67
-   ]
+   "evidence": "Fairway Solitaire (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Family Guy: The Quest for Stuff",
    "aliases": [],
    "judge": "race",
-   "lines": [
-    68
-   ]
+   "evidence": "Family Guy: The Quest for Stuff (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Farm Frenzy",
    "aliases": [],
    "judge": "race",
-   "lines": [
-    69
-   ]
+   "evidence": "Farm Frenzy (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
-   "name": "FarmVille 2: Country Escape",
+   "name": "Farmville 2: Country Escape",
    "aliases": [],
    "judge": "race",
-   "lines": [
-    70
-   ]
+   "evidence": "Farmville 2: Country Escape (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Fast & Furious 6",
@@ -603,26 +430,19 @@
     "Fast and Furious 6"
    ],
    "judge": "race",
-   "lines": [
-    71,
-    287
-   ]
+   "evidence": "Fast & Furious 6 (video game) (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Feed Me Oil",
    "aliases": [],
    "judge": "heisenbug",
-   "lines": [
-    72
-   ]
+   "evidence": "Feed Me Oil (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Final Fantasy",
    "aliases": [],
    "judge": "leak",
-   "lines": [
-    73
-   ]
+   "evidence": "Final Fantasy (video game) (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Final Fantasy III",
@@ -630,17 +450,13 @@
     "Final Fantasy 3"
    ],
    "judge": "race",
-   "lines": [
-    74
-   ]
+   "evidence": "Final Fantasy III (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Fishdom",
    "aliases": [],
    "judge": "race",
-   "lines": [
-    75
-   ]
+   "evidence": "Fishdom (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Five Nights at Freddy's",
@@ -648,66 +464,49 @@
     "FNAF"
    ],
    "judge": "npe",
-   "lines": [
-    76
-   ]
+   "evidence": "Five Nights at Freddy's (video game) (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Flight Control",
    "aliases": [],
    "judge": "race",
-   "lines": [
-    77
-   ]
+   "evidence": "Flight Control (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Flow Free",
    "aliases": [],
-   "judge": "race",
-   "lines": [
-    78
-   ]
+   "judge": "leak",
+   "evidence": "Flow Free (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Fragger",
    "aliases": [],
    "judge": "heisenbug",
-   "lines": [
-    79
-   ]
+   "evidence": "Fragger (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Frogger",
    "aliases": [],
    "judge": "leak",
-   "lines": [
-    80
-   ]
+   "evidence": "Frogger (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Frozen Bubble",
    "aliases": [],
    "judge": "race",
-   "lines": [
-    81
-   ]
+   "evidence": "Frozen Bubble (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Fruit Ninja",
    "aliases": [],
    "judge": "npe",
-   "lines": [
-    82,
-    409
-   ]
+   "evidence": "Fruit Ninja (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Full House Poker",
    "aliases": [],
    "judge": "heisenbug",
-   "lines": [
-    83
-   ]
+   "evidence": "Full House Poker (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "GT Racing 2: The Real Car Experience",
@@ -715,158 +514,120 @@
     "GT Racing 2"
    ],
    "judge": "heisenbug",
-   "lines": [
-    84
-   ]
+   "evidence": "GT Racing 2: The Real Car Experience (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Galaga Legions DX",
    "aliases": [],
    "judge": "heisenbug",
-   "lines": [
-    85
-   ]
+   "evidence": "Galaga Legions DX (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Galaxy Trucker",
    "aliases": [],
-   "judge": "heisenbug",
-   "lines": [
-    86
-   ]
+   "judge": "race",
+   "evidence": "Galaxy Trucker (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Game Dev Story",
    "aliases": [],
-   "judge": "race",
-   "lines": [
-    87
-   ]
+   "judge": "leak",
+   "evidence": "Game Dev Story (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Gangstar",
    "aliases": [],
    "judge": "race",
-   "lines": [
-    88,
-    293
-   ]
+   "evidence": "Gangstar (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "GeoDefense",
    "aliases": [],
    "judge": "heisenbug",
-   "lines": [
-    89
-   ]
+   "evidence": "GeoDefense (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "GeoDefense Swarm",
    "aliases": [],
    "judge": "heisenbug",
-   "lines": [
-    90
-   ]
+   "evidence": "GeoDefense Swarm (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Geometry Dash",
    "aliases": [],
    "judge": "npe",
-   "lines": [
-    91
-   ]
+   "evidence": "Geometry Dash (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Gerbil Physics",
    "aliases": [],
    "judge": "heisenbug",
-   "lines": [
-    92
-   ]
+   "evidence": "Gerbil Physics (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Godville",
    "aliases": [],
    "judge": "heisenbug",
-   "lines": [
-    93
-   ]
+   "evidence": "Godville (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Gradius II",
-   "aliases": [],
-   "judge": "heisenbug",
-   "lines": [
-    94
-   ]
+   "aliases": [
+    "Gradius 2"
+   ],
+   "judge": "race",
+   "evidence": "Gradius II (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Grand Theft Auto: San Andreas",
    "aliases": [
+    "GTA: San Andreas",
     "GTA San Andreas"
    ],
    "judge": "npe",
-   "lines": [
-    95
-   ]
+   "evidence": "Grand Theft Auto: San Andreas (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Gravity Guy",
    "aliases": [],
-   "judge": "heisenbug",
-   "lines": [
-    96,
-    412
-   ]
+   "judge": "race",
+   "evidence": "Gravity Guy (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Halo: Spartan Assault",
    "aliases": [],
-   "judge": "heisenbug",
-   "lines": [
-    97
-   ]
+   "judge": "race",
+   "evidence": "Halo: Spartan Assault (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Halo: Spartan Strike",
    "aliases": [],
    "judge": "heisenbug",
-   "lines": [
-    98
-   ]
+   "evidence": "Halo: Spartan Strike (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Hill Climb Racing",
    "aliases": [],
-   "judge": "leak",
-   "lines": [
-    99,
-    670
-   ]
+   "judge": "npe",
+   "evidence": "Hill Climb Racing (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Hitman Go",
    "aliases": [],
    "judge": "race",
-   "lines": [
-    100
-   ]
+   "evidence": "Hitman Go (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Hugo Troll Race",
    "aliases": [],
    "judge": "heisenbug",
-   "lines": [
-    101
-   ]
+   "evidence": "Hugo Troll Race (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "I Love Katamari",
    "aliases": [],
    "judge": "heisenbug",
-   "lines": [
-    102
-   ]
+   "evidence": "I Love Katamari (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "I Maed a Gam3 w1th Z0mb1es 1n It!!!1",
@@ -874,49 +635,37 @@
     "I Made a Game with Zombies in It"
    ],
    "judge": "heisenbug",
-   "lines": [
-    103
-   ]
+   "evidence": "I Maed a Gam3 w1th Z0mb1es 1n It!!!1 (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Ilomilo",
    "aliases": [],
    "judge": "heisenbug",
-   "lines": [
-    104
-   ]
+   "evidence": "Ilomilo (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Imperia Online",
    "aliases": [],
    "judge": "heisenbug",
-   "lines": [
-    105
-   ]
+   "evidence": "Imperia Online (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Infinite Flight",
    "aliases": [],
    "judge": "race",
-   "lines": [
-    106
-   ]
+   "evidence": "Infinite Flight (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Jack Lumber",
    "aliases": [],
    "judge": "heisenbug",
-   "lines": [
-    107
-   ]
+   "evidence": "Jack Lumber (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Jetpack Joyride",
    "aliases": [],
    "judge": "leak",
-   "lines": [
-    108
-   ]
+   "evidence": "Jetpack Joyride (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Kaptain Brawe: A Brawe New World",
@@ -924,202 +673,153 @@
     "Kaptain Brawe"
    ],
    "judge": "heisenbug",
-   "lines": [
-    109
-   ]
+   "evidence": "Kaptain Brawe: A Brawe New World (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Kinectimals",
    "aliases": [],
    "judge": "heisenbug",
-   "lines": [
-    110
-   ]
+   "evidence": "Kinectimals (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "King of Dragon Pass",
    "aliases": [],
-   "judge": "heisenbug",
-   "lines": [
-    111
-   ]
+   "judge": "race",
+   "evidence": "King of Dragon Pass (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "King's Bounty: Legions",
    "aliases": [],
    "judge": "heisenbug",
-   "lines": [
-    112
-   ]
+   "evidence": "King's Bounty: Legions (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Land Air Sea Warfare",
    "aliases": [],
    "judge": "heisenbug",
-   "lines": [
-    113
-   ]
+   "evidence": "Land Air Sea Warfare (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Lara Croft Go",
    "aliases": [],
    "judge": "race",
-   "lines": [
-    114
-   ]
+   "evidence": "Lara Croft Go (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Lara Croft: Relic Run",
    "aliases": [],
-   "judge": "heisenbug",
-   "lines": [
-    115
-   ]
+   "judge": "race",
+   "evidence": "Lara Croft: Relic Run (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Lego Legacy: Heroes Unboxed",
    "aliases": [],
    "judge": "heisenbug",
-   "lines": [
-    116
-   ]
+   "evidence": "Lego Legacy: Heroes Unboxed (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Leo's Fortune",
    "aliases": [],
-   "judge": "heisenbug",
-   "lines": [
-    117
-   ]
+   "judge": "race",
+   "evidence": "Leo's Fortune (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Looney Tunes Dash",
    "aliases": [],
    "judge": "heisenbug",
-   "lines": [
-    118
-   ]
+   "evidence": "Looney Tunes Dash (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Lost Echo",
    "aliases": [],
    "judge": "heisenbug",
-   "lines": [
-    119
-   ]
+   "evidence": "Lost Echo (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Ludo King",
    "aliases": [],
    "judge": "leak",
-   "lines": [
-    120
-   ]
+   "evidence": "Ludo King (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Majesty: The Fantasy Kingdom Sim",
-   "aliases": [],
+   "aliases": [
+    "Majesty"
+   ],
    "judge": "heisenbug",
-   "lines": [
-    121,
-    416
-   ]
+   "evidence": "Majesty: The Fantasy Kingdom Sim (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Mass Effect Infiltrator",
    "aliases": [],
    "judge": "race",
-   "lines": [
-    122
-   ]
+   "evidence": "Mass Effect Infiltrator (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Mega Dead Pixel",
    "aliases": [],
    "judge": "heisenbug",
-   "lines": [
-    123
-   ]
+   "evidence": "Mega Dead Pixel (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Mega Run",
    "aliases": [],
    "judge": "heisenbug",
-   "lines": [
-    124
-   ]
+   "evidence": "Mega Run (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
-   "name": "Microsoft Minesweeper",
+   "name": "Minesweeper",
    "aliases": [
-    "Minesweeper"
+    "Microsoft Minesweeper"
    ],
    "judge": "npe",
-   "lines": [
-    125
-   ]
+   "evidence": "Microsoft Minesweeper (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
-   "name": "Microsoft Solitaire",
+   "name": "Solitaire",
    "aliases": [
-    "Solitaire"
+    "Microsoft Solitaire"
    ],
    "judge": "npe",
-   "lines": [
-    126
-   ]
+   "evidence": "Fairway Solitaire (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Microsoft Solitaire Collection",
    "aliases": [],
-   "judge": "race",
-   "lines": [
-    127
-   ]
+   "judge": "leak",
+   "evidence": "Microsoft Solitaire Collection (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Microsoft Ultimate Word Games",
    "aliases": [],
    "judge": "heisenbug",
-   "lines": [
-    128
-   ]
+   "evidence": "Microsoft Ultimate Word Games (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Minecraft",
-   "aliases": [
-    "Minecraft Pocket Edition"
-   ],
+   "aliases": [],
    "judge": "off-by-one",
-   "lines": [
-    129
-   ]
+   "evidence": "Minecraft (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Mirror's Edge",
    "aliases": [],
    "judge": "race",
-   "lines": [
-    130
-   ]
+   "evidence": "Mirror's Edge (mobile) (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Modern Combat",
    "aliases": [],
    "judge": "race",
-   "lines": [
-    131
-   ]
+   "evidence": "Modern Combat (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Modern Combat 4: Zero Hour",
    "aliases": [
     "Modern Combat 4"
    ],
-   "judge": "heisenbug",
-   "lines": [
-    132
-   ]
+   "judge": "race",
+   "evidence": "Modern Combat 4: Zero Hour (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Modern Combat 5: Blackout",
@@ -1127,49 +827,37 @@
     "Modern Combat 5"
    ],
    "judge": "race",
-   "lines": [
-    133
-   ]
+   "evidence": "Modern Combat 5: Blackout (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Monopoly",
    "aliases": [],
-   "judge": "leak",
-   "lines": [
-    134
-   ]
+   "judge": "npe",
+   "evidence": "Monopoly video games (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Monument Valley",
    "aliases": [],
    "judge": "leak",
-   "lines": [
-    135
-   ]
+   "evidence": "Monument Valley (video game) (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Ms. Splosion Man",
    "aliases": [],
    "judge": "heisenbug",
-   "lines": [
-    136
-   ]
+   "evidence": "Ms. Splosion Man (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "My Little Pony: Magic Princess",
    "aliases": [],
    "judge": "race",
-   "lines": [
-    137
-   ]
+   "evidence": "My Little Pony: Magic Princess (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "My Talking Tom",
    "aliases": [],
-   "judge": "leak",
-   "lines": [
-    138
-   ]
+   "judge": "npe",
+   "evidence": "My Talking Tom (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "N.O.V.A. 3",
@@ -1177,81 +865,57 @@
     "NOVA 3"
    ],
    "judge": "race",
-   "lines": [
-    139
-   ]
+   "evidence": "N.O.V.A. 3 (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "NBA Jam",
    "aliases": [],
    "judge": "race",
-   "lines": [
-    140
-   ]
+   "evidence": "NBA Jam (2010 video game) (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Need for Speed: Hot Pursuit",
-   "aliases": [
-    "NFS Hot Pursuit"
-   ],
+   "aliases": [],
    "judge": "leak",
-   "lines": [
-    141,
-    323
-   ]
+   "evidence": "Need for Speed: Hot Pursuit (2010 video game) (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Need for Speed: Undercover",
-   "aliases": [
-    "NFS Undercover"
-   ],
+   "aliases": [],
    "judge": "race",
-   "lines": [
-    142,
-    424
-   ]
+   "evidence": "Need for Speed: Undercover (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Nemo's Reef",
    "aliases": [],
    "judge": "heisenbug",
-   "lines": [
-    143
-   ]
+   "evidence": "Nemo's Reef (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Node.Hack",
    "aliases": [],
    "judge": "heisenbug",
-   "lines": [
-    144
-   ]
+   "evidence": "Node.Hack (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Order & Chaos 2: Redemption",
    "aliases": [],
    "judge": "heisenbug",
-   "lines": [
-    145
-   ]
+   "evidence": "Order & Chaos 2: Redemption (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Order & Chaos Online",
    "aliases": [
-    "Order and Chaos"
+    "Order and Chaos Online"
    ],
    "judge": "race",
-   "lines": [
-    146
-   ]
+   "evidence": "Order & Chaos Online (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Osu!",
    "aliases": [],
    "judge": "leak",
-   "lines": [
-    147
-   ]
+   "evidence": "Osu! (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Pac-Man",
@@ -1259,76 +923,59 @@
     "Pacman"
    ],
    "judge": "npe",
-   "lines": [
-    148
-   ]
+   "evidence": "Pac-Man (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Pac-Man Championship Edition DX",
    "aliases": [],
    "judge": "heisenbug",
-   "lines": [
-    149
-   ]
+   "evidence": "Pac-Man Championship Edition DX (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Piano Tiles",
    "aliases": [],
-   "judge": "leak",
-   "lines": [
-    150
-   ]
+   "judge": "npe",
+   "evidence": "Piano Tiles (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Pixel Gun 3D",
    "aliases": [],
    "judge": "race",
-   "lines": [
-    151
-   ]
+   "evidence": "Pixel Gun 3D (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Plague Inc.",
-   "aliases": [],
+   "aliases": [
+    "Plague Inc"
+   ],
    "judge": "leak",
-   "lines": [
-    152
-   ]
+   "evidence": "Plague Inc. (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Plants vs. Zombies",
    "aliases": [
-    "PvZ"
+    "Plants vs Zombies"
    ],
    "judge": "npe",
-   "lines": [
-    153
-   ]
+   "evidence": "Plants vs. Zombies (video game) (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Platypus",
    "aliases": [],
    "judge": "heisenbug",
-   "lines": [
-    154,
-    431
-   ]
+   "evidence": "Platypus (video game) (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Pocket God",
    "aliases": [],
    "judge": "race",
-   "lines": [
-    155
-   ]
+   "evidence": "Pocket God (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Pocket Tanks",
    "aliases": [],
    "judge": "race",
-   "lines": [
-    156
-   ]
+   "evidence": "Pocket Tanks (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Pro Evolution Soccer 2012",
@@ -1336,181 +983,137 @@
     "PES 2012"
    ],
    "judge": "race",
-   "lines": [
-    157
-   ]
+   "evidence": "Pro Evolution Soccer 2012 (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Prune",
    "aliases": [],
    "judge": "heisenbug",
-   "lines": [
-    158
-   ]
+   "evidence": "Prune (video game) (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Puzzle Quest 2",
    "aliases": [],
    "judge": "heisenbug",
-   "lines": [
-    159
-   ]
+   "evidence": "Puzzle Quest 2 (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "QuizUp",
    "aliases": [],
    "judge": "race",
-   "lines": [
-    160
-   ]
+   "evidence": "QuizUp (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Real Racing 2",
    "aliases": [],
    "judge": "race",
-   "lines": [
-    161
-   ]
+   "evidence": "Real Racing 2 (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Reaper: Tale of a Pale Swordsman",
    "aliases": [],
    "judge": "heisenbug",
-   "lines": [
-    162
-   ]
+   "evidence": "Reaper: Tale of a Pale Swordsman (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Rocket Riot",
    "aliases": [],
    "judge": "heisenbug",
-   "lines": [
-    163
-   ]
+   "evidence": "Rocket Riot (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Rune Legend",
    "aliases": [],
    "judge": "heisenbug",
-   "lines": [
-    164
-   ]
+   "evidence": "Rune Legend (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Rush Royale",
    "aliases": [],
    "judge": "race",
-   "lines": [
-    165
-   ]
+   "evidence": "Rush Royale (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Ruzzle",
    "aliases": [],
    "judge": "race",
-   "lines": [
-    166
-   ]
+   "evidence": "Ruzzle (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Siberian Strike",
    "aliases": [],
    "judge": "heisenbug",
-   "lines": [
-    167,
-    343,
-    443
-   ]
+   "evidence": "Siberian Strike (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Sid Meier's Pirates!",
    "aliases": [],
    "judge": "race",
-   "lines": [
-    168,
-    169
-   ]
+   "evidence": "Sid Meier's Pirates! (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Six-Guns",
    "aliases": [],
    "judge": "heisenbug",
-   "lines": [
-    170
-   ]
+   "evidence": "Six-Guns (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Skulls of the Shogun",
    "aliases": [],
    "judge": "heisenbug",
-   "lines": [
-    171
-   ]
+   "evidence": "Skulls of the Shogun (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Slotomania",
    "aliases": [],
    "judge": "race",
-   "lines": [
-    172
-   ]
+   "evidence": "Slotomania (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Smash Champs",
    "aliases": [],
    "judge": "heisenbug",
-   "lines": [
-    173
-   ]
+   "evidence": "Smash Champs (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Snake Rewind",
    "aliases": [],
    "judge": "race",
-   "lines": [
-    174,
-    766
-   ]
+   "evidence": "Snake Rewind (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Snap Attack",
    "aliases": [],
    "judge": "heisenbug",
-   "lines": [
-    175
-   ]
+   "evidence": "Snap Attack (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Sniper Fury",
    "aliases": [],
    "judge": "heisenbug",
-   "lines": [
-    176
-   ]
+   "evidence": "Sniper Fury (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Sonic Dash",
    "aliases": [],
    "judge": "leak",
-   "lines": [
-    177
-   ]
+   "evidence": "Sonic Dash (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Sonic the Hedgehog 4: Episode I",
-   "aliases": [],
+   "aliases": [
+    "Sonic 4 Episode 1"
+   ],
    "judge": "race",
-   "lines": [
-    178
-   ]
+   "evidence": "Sonic the Hedgehog 4: Episode I (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Sonic the Hedgehog 4: Episode II",
-   "aliases": [],
-   "judge": "heisenbug",
-   "lines": [
-    179
-   ]
+   "aliases": [
+    "Sonic 4 Episode 2"
+   ],
+   "judge": "race",
+   "evidence": "Sonic the Hedgehog 4: Episode II (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Spectral Souls: Resurrection of the Ethereal Empires",
@@ -1518,42 +1121,31 @@
     "Spectral Souls"
    ],
    "judge": "heisenbug",
-   "lines": [
-    180
-   ]
+   "evidence": "Spectral Souls: Resurrection of the Ethereal Empires (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Spider-Man Unlimited",
    "aliases": [],
    "judge": "race",
-   "lines": [
-    181
-   ]
+   "evidence": "Spider-Man Unlimited (video game) (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Spider-Man: Toxic City",
    "aliases": [],
    "judge": "heisenbug",
-   "lines": [
-    182,
-    351
-   ]
+   "evidence": "Spider-Man: Toxic City (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Spy Mouse",
    "aliases": [],
    "judge": "heisenbug",
-   "lines": [
-    183
-   ]
+   "evidence": "Spy Mouse (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Star Wars Commander",
    "aliases": [],
    "judge": "race",
-   "lines": [
-    184
-   ]
+   "evidence": "Star Wars Commander (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Star Wars: Tiny Death Star",
@@ -1561,92 +1153,67 @@
     "Tiny Death Star"
    ],
    "judge": "race",
-   "lines": [
-    185
-   ]
+   "evidence": "Star Wars: Tiny Death Star (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Strata",
    "aliases": [],
    "judge": "heisenbug",
-   "lines": [
-    186
-   ]
+   "evidence": "Strata (video game) (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Subway Surfers",
    "aliases": [],
    "judge": "npe",
-   "lines": [
-    187
-   ]
+   "evidence": "Subway Surfers (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Survivalcraft",
    "aliases": [],
    "judge": "race",
-   "lines": [
-    188
-   ]
+   "evidence": "Survivalcraft (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Swing Copters",
    "aliases": [],
    "judge": "race",
-   "lines": [
-    189
-   ]
+   "evidence": "Swing Copters (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Techno Kitten Adventure",
    "aliases": [],
    "judge": "heisenbug",
-   "lines": [
-    190
-   ]
+   "evidence": "Techno Kitten Adventure (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Temple Run",
    "aliases": [],
    "judge": "npe",
-   "lines": [
-    191,
-    192
-   ]
+   "evidence": "Temple Run (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Temple Run 2",
    "aliases": [],
    "judge": "npe",
-   "lines": [
-    193
-   ]
+   "evidence": "Temple Run 2 (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Terraria",
    "aliases": [],
-   "judge": "leak",
-   "lines": [
-    194
-   ]
+   "judge": "npe",
+   "evidence": "Terraria (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Tetris",
    "aliases": [],
    "judge": "npe",
-   "lines": [
-    195,
-    454,
-    540
-   ]
+   "evidence": "Tetris (Electronic Arts) (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Tetris Blitz",
    "aliases": [],
    "judge": "race",
-   "lines": [
-    196
-   ]
+   "evidence": "Tetris Blitz (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "The Amazing Spider-Man",
@@ -1654,25 +1221,19 @@
     "Amazing Spider-Man"
    ],
    "judge": "race",
-   "lines": [
-    197
-   ]
+   "evidence": "The Amazing Spider-Man (2012 video game) (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "The Clockwork Man",
    "aliases": [],
    "judge": "heisenbug",
-   "lines": [
-    198
-   ]
+   "evidence": "The Clockwork Man (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "The Last Door",
    "aliases": [],
    "judge": "heisenbug",
-   "lines": [
-    199
-   ]
+   "evidence": "The Last Door (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "The Lords of Midnight",
@@ -1680,9 +1241,7 @@
     "Lords of Midnight"
    ],
    "judge": "heisenbug",
-   "lines": [
-    200
-   ]
+   "evidence": "The Lords of Midnight (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "The Moron Test",
@@ -1690,9 +1249,7 @@
     "Moron Test"
    ],
    "judge": "race",
-   "lines": [
-    201
-   ]
+   "evidence": "The Moron Test (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "The Oregon Trail",
@@ -1700,20 +1257,15 @@
     "Oregon Trail"
    ],
    "judge": "leak",
-   "lines": [
-    202,
-    360
-   ]
+   "evidence": "The Oregon Trail (2009 video game) (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "The Sims 3",
-   "aliases": [],
+   "aliases": [
+    "Sims 3"
+   ],
    "judge": "leak",
-   "lines": [
-    203,
-    460,
-    1069
-   ]
+   "evidence": "The Sims 3 (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "The Sims FreePlay",
@@ -1721,27 +1273,23 @@
     "Sims FreePlay"
    ],
    "judge": "leak",
-   "lines": [
-    204,
-    1073
-   ]
+   "evidence": "The Sims FreePlay (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "The Sims Medieval",
-   "aliases": [],
-   "judge": "heisenbug",
-   "lines": [
-    205,
-    1074
-   ]
+   "aliases": [
+    "Sims Medieval"
+   ],
+   "judge": "race",
+   "evidence": "The Sims Medieval (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "The Witcher Battle Arena",
-   "aliases": [],
+   "aliases": [
+    "Witcher Battle Arena"
+   ],
    "judge": "heisenbug",
-   "lines": [
-    206
-   ]
+   "evidence": "The Witcher Battle Arena (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Threes",
@@ -1749,17 +1297,13 @@
     "Threes!"
    ],
    "judge": "race",
-   "lines": [
-    207
-   ]
+   "evidence": "Threes (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Tiki Towers",
    "aliases": [],
    "judge": "heisenbug",
-   "lines": [
-    208
-   ]
+   "evidence": "Tiki Towers (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Time Viking!!!!!AndSpaceRaptor",
@@ -1767,109 +1311,85 @@
     "Time Viking"
    ],
    "judge": "heisenbug",
-   "lines": [
-    209
-   ]
+   "evidence": "Time Viking!!!!!AndSpaceRaptor (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Tiny Troopers",
    "aliases": [],
    "judge": "heisenbug",
-   "lines": [
-    210,
-    796
-   ]
+   "evidence": "Tiny Troopers (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Toki Tori",
    "aliases": [],
    "judge": "heisenbug",
-   "lines": [
-    211
-   ]
+   "evidence": "Toki Tori (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Tom Clancy's Splinter Cell: Conviction",
    "aliases": [
-    "Splinter Cell Conviction"
+    "Splinter Cell: Conviction"
    ],
    "judge": "race",
-   "lines": [
-    212,
-    362
-   ]
+   "evidence": "Tom Clancy's Splinter Cell: Conviction (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Toy Defense",
    "aliases": [],
    "judge": "heisenbug",
-   "lines": [
-    213
-   ]
+   "evidence": "Toy Defense (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Toy Soldiers: Cold War",
    "aliases": [],
    "judge": "heisenbug",
-   "lines": [
-    214
-   ]
+   "evidence": "Toy Soldiers: Cold War (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Trivia Crack",
    "aliases": [],
    "judge": "leak",
-   "lines": [
-    215
-   ]
+   "evidence": "Trivia Crack (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "TurnOn",
    "aliases": [],
    "judge": "heisenbug",
-   "lines": [
-    216
-   ]
+   "evidence": "TurnOn (video game) (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Unkilled",
    "aliases": [],
    "judge": "heisenbug",
-   "lines": [
-    217
-   ]
+   "evidence": "Unkilled (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Uno",
    "aliases": [],
-   "judge": "leak",
-   "lines": [
-    218
-   ]
+   "judge": "npe",
+   "evidence": "Uno (video game) (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Warspear Online",
    "aliases": [],
    "judge": "heisenbug",
-   "lines": [
-    219
-   ]
+   "evidence": "Warspear Online (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Where's My Perry?",
-   "aliases": [],
+   "aliases": [
+    "Where's My Perry"
+   ],
    "judge": "heisenbug",
-   "lines": [
-    220
-   ]
+   "evidence": "Where's My Perry? (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Where's My Water?",
-   "aliases": [],
+   "aliases": [
+    "Where's My Water"
+   ],
    "judge": "leak",
-   "lines": [
-    221
-   ]
+   "evidence": "Where's My Water? (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Word Brain",
@@ -1877,49 +1397,37 @@
     "WordBrain"
    ],
    "judge": "race",
-   "lines": [
-    222
-   ]
+   "evidence": "Word Brain (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Wordfeud",
    "aliases": [],
    "judge": "race",
-   "lines": [
-    223
-   ]
+   "evidence": "Wordfeud (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Words with Friends",
    "aliases": [],
    "judge": "npe",
-   "lines": [
-    224
-   ]
+   "evidence": "Words with Friends (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "World Cricket Championship",
    "aliases": [],
    "judge": "race",
-   "lines": [
-    225
-   ]
+   "evidence": "World Cricket Championship (mobile game series) (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Zaz",
    "aliases": [],
    "judge": "heisenbug",
-   "lines": [
-    226
-   ]
+   "evidence": "Zaz (video game) (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
-   "name": "Zombies",
+   "name": "Zombies!!!",
    "aliases": [],
    "judge": "heisenbug",
-   "lines": [
-    227
-   ]
+   "evidence": "Plants vs. Zombies (video game) (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Zuma's Revenge!",
@@ -1927,46 +1435,35 @@
     "Zuma's Revenge"
    ],
    "judge": "race",
-   "lines": [
-    228
-   ]
+   "evidence": "Zuma's Revenge! (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Zynga Poker",
    "aliases": [],
-   "judge": "race",
-   "lines": [
-    229
-   ]
+   "judge": "leak",
+   "evidence": "Zynga Poker (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Age of Empires II",
    "aliases": [
     "Age of Empires 2"
    ],
-   "judge": "race",
-   "lines": [
-    230
-   ]
+   "judge": "leak",
+   "evidence": "Age of Empires II (Wikipedia Category:J2ME games (article titles))"
   },
   {
    "name": "Aquastax",
    "aliases": [],
    "judge": "heisenbug",
-   "lines": [
-    231
-   ]
+   "evidence": "Aquastax (Wikipedia Category:J2ME games (article titles))"
   },
   {
    "name": "Asphalt 3: Street Rules",
    "aliases": [
     "Asphalt 3"
    ],
-   "judge": "heisenbug",
-   "lines": [
-    232,
-    377
-   ]
+   "judge": "race",
+   "evidence": "Asphalt 3: Street Rules (Wikipedia Category:J2ME games (article titles))"
   },
   {
    "name": "Asphalt 4: Elite Racing",
@@ -1974,10 +1471,7 @@
     "Asphalt 4"
    ],
    "judge": "race",
-   "lines": [
-    233,
-    378
-   ]
+   "evidence": "Asphalt 4: Elite Racing (Wikipedia Category:J2ME games (article titles))"
   },
   {
    "name": "Asphalt 6: Adrenaline",
@@ -1985,178 +1479,127 @@
     "Asphalt 6"
    ],
    "judge": "race",
-   "lines": [
-    234,
-    380
-   ]
+   "evidence": "Asphalt 6: Adrenaline (Wikipedia Category:J2ME games (article titles))"
   },
   {
    "name": "Asphalt: Urban GT",
-   "aliases": [],
+   "aliases": [
+    "Asphalt Urban GT"
+   ],
    "judge": "race",
-   "lines": [
-    235,
-    381,
-    503
-   ]
+   "evidence": "Asphalt: Urban GT (Wikipedia Category:J2ME games (article titles))"
   },
   {
    "name": "Asphalt: Urban GT 2",
-   "aliases": [],
-   "judge": "heisenbug",
-   "lines": [
-    236,
-    382,
-    504
-   ]
+   "aliases": [
+    "Urban GT 2"
+   ],
+   "judge": "race",
+   "evidence": "Asphalt: Urban GT 2 (Wikipedia Category:J2ME games (article titles))"
   },
   {
    "name": "Avatar: The Game",
    "aliases": [],
    "judge": "race",
-   "lines": [
-    238,
-    383
-   ]
+   "evidence": "Avatar: The Game (Wikipedia Category:J2ME games (article titles))"
   },
   {
    "name": "Barbarian: The Ultimate Warrior",
    "aliases": [],
    "judge": "heisenbug",
-   "lines": [
-    239
-   ]
+   "evidence": "Barbarian: The Ultimate Warrior (Wikipedia Category:J2ME games (article titles))"
   },
   {
    "name": "Bejeweled Twist",
    "aliases": [],
-   "judge": "heisenbug",
-   "lines": [
-    242,
-    385,
-    842
-   ]
+   "judge": "race",
+   "evidence": "Bejeweled Twist (Wikipedia Category:J2ME games (article titles))"
   },
   {
    "name": "Biniax",
    "aliases": [],
    "judge": "heisenbug",
-   "lines": [
-    243
-   ]
+   "evidence": "Biniax (Wikipedia Category:J2ME games (article titles))"
   },
   {
    "name": "Bionic Commando Rearmed",
    "aliases": [],
    "judge": "heisenbug",
-   "lines": [
-    244
-   ]
+   "evidence": "Bionic Commando Rearmed (Wikipedia Category:J2ME games (article titles))"
   },
   {
    "name": "Bionicle Heroes",
    "aliases": [],
    "judge": "heisenbug",
-   "lines": [
-    245,
-    608
-   ]
+   "evidence": "Bionicle Heroes (Wikipedia Category:J2ME games (article titles))"
   },
   {
    "name": "Block Breaker Deluxe",
    "aliases": [],
    "judge": "race",
-   "lines": [
-    246,
-    386
-   ]
+   "evidence": "Block Breaker Deluxe (Wikipedia Category:J2ME games (article titles))"
   },
   {
    "name": "Bomb Jack",
    "aliases": [],
    "judge": "heisenbug",
-   "lines": [
-    247
-   ]
+   "evidence": "Bomb Jack (Wikipedia Category:J2ME games (article titles))"
   },
   {
    "name": "Bookworm",
    "aliases": [],
    "judge": "race",
-   "lines": [
-    248
-   ]
+   "evidence": "Bookworm (video game) (Wikipedia Category:J2ME games (article titles))"
   },
   {
    "name": "BotFighters",
    "aliases": [],
    "judge": "heisenbug",
-   "lines": [
-    249
-   ]
+   "evidence": "BotFighters (Wikipedia Category:J2ME games (article titles))"
   },
   {
    "name": "Bounce",
    "aliases": [],
-   "judge": "race",
-   "lines": [
-    250,
-    388,
-    480,
-    505,
-    610,
-    848
-   ]
+   "judge": "leak",
+   "evidence": "Bounce (video game series) (Wikipedia Category:J2ME games (article titles))"
   },
   {
    "name": "Brothers in Arms: Art of War",
    "aliases": [],
    "judge": "heisenbug",
-   "lines": [
-    252
-   ]
+   "evidence": "Brothers in Arms: Art of War (Wikipedia Category:J2ME games (article titles))"
   },
   {
    "name": "Burning Tires 3D",
-   "aliases": [],
+   "aliases": [
+    "Burning Tires"
+   ],
    "judge": "heisenbug",
-   "lines": [
-    253,
-    390
-   ]
+   "evidence": "Burning Tires 3D (Wikipedia Category:J2ME games (article titles))"
   },
   {
    "name": "Cake Mania",
    "aliases": [],
    "judge": "race",
-   "lines": [
-    254,
-    614
-   ]
+   "evidence": "Cake Mania (Wikipedia Category:J2ME games (article titles))"
   },
   {
    "name": "California Games",
    "aliases": [],
-   "judge": "heisenbug",
-   "lines": [
-    255
-   ]
+   "judge": "race",
+   "evidence": "California Games (Wikipedia Category:J2ME games (article titles))"
   },
   {
    "name": "Cars",
    "aliases": [],
-   "judge": "heisenbug",
-   "lines": [
-    256
-   ]
+   "judge": "race",
+   "evidence": "Cars (video game) (Wikipedia Category:J2ME games (article titles))"
   },
   {
    "name": "Castle of Magic",
    "aliases": [],
    "judge": "heisenbug",
-   "lines": [
-    257
-   ]
+   "evidence": "Castle of Magic (Wikipedia Category:J2ME games (article titles))"
   },
   {
    "name": "Castlevania: Order of Shadows",
@@ -2164,51 +1607,37 @@
     "Order of Shadows"
    ],
    "judge": "heisenbug",
-   "lines": [
-    258
-   ]
+   "evidence": "Castlevania: Order of Shadows (Wikipedia Category:J2ME games (article titles))"
   },
   {
    "name": "Championship Manager 2010",
    "aliases": [],
    "judge": "heisenbug",
-   "lines": [
-    259
-   ]
+   "evidence": "Championship Manager 2010 (Wikipedia Category:J2ME games (article titles))"
   },
   {
    "name": "Chuck Norris: Bring On the Pain",
    "aliases": [],
    "judge": "heisenbug",
-   "lines": [
-    260
-   ]
+   "evidence": "Chuck Norris: Bring On the Pain (Wikipedia Category:J2ME games (article titles))"
   },
   {
    "name": "Chuzzle",
    "aliases": [],
    "judge": "heisenbug",
-   "lines": [
-    261
-   ]
+   "evidence": "Chuzzle (Wikipedia Category:J2ME games (article titles))"
   },
   {
    "name": "Colin McRae Rally 2005",
    "aliases": [],
-   "judge": "heisenbug",
-   "lines": [
-    262,
-    392,
-    507
-   ]
+   "judge": "race",
+   "evidence": "Colin McRae Rally 2005 (Wikipedia Category:J2ME games (article titles))"
   },
   {
    "name": "Colin McRae: Dirt",
    "aliases": [],
-   "judge": "heisenbug",
-   "lines": [
-    263
-   ]
+   "judge": "race",
+   "evidence": "Colin McRae: Dirt (Wikipedia Category:J2ME games (article titles))"
   },
   {
    "name": "Command & Conquer 3: Tiberium Wars",
@@ -2216,261 +1645,191 @@
     "Tiberium Wars"
    ],
    "judge": "race",
-   "lines": [
-    264
-   ]
+   "evidence": "Command & Conquer 3: Tiberium Wars (Wikipedia Category:J2ME games (article titles))"
   },
   {
    "name": "Crazy Penguin Catapult",
    "aliases": [],
    "judge": "heisenbug",
-   "lines": [
-    265
-   ]
+   "evidence": "Crazy Penguin Catapult (Wikipedia Category:J2ME games (article titles))"
   },
   {
    "name": "Critter Crunch",
    "aliases": [],
    "judge": "heisenbug",
-   "lines": [
-    266
-   ]
+   "evidence": "Critter Crunch (Wikipedia Category:J2ME games (article titles))"
   },
   {
    "name": "Cubis 2",
    "aliases": [],
    "judge": "heisenbug",
-   "lines": [
-    267
-   ]
+   "evidence": "Cubis 2 (Wikipedia Category:J2ME games (article titles))"
   },
   {
    "name": "Diamond Rush",
    "aliases": [],
    "judge": "heisenbug",
-   "lines": [
-    268
-   ]
+   "evidence": "Diamond Rush (Wikipedia Category:J2ME games (article titles))"
   },
   {
    "name": "Diner Dash: Flo on the Go",
-   "aliases": [
-    "Diner Dash"
-   ],
+   "aliases": [],
    "judge": "race",
-   "lines": [
-    269
-   ]
+   "evidence": "Diner Dash: Flo on the Go (Wikipedia Category:J2ME games (article titles))"
   },
   {
    "name": "Donald Trump's Real Estate Tycoon",
    "aliases": [],
    "judge": "heisenbug",
-   "lines": [
-    270,
-    399,
-    510
-   ]
+   "evidence": "Donald Trump's Real Estate Tycoon (Wikipedia Category:J2ME games (article titles))"
   },
   {
    "name": "Doom II RPG",
    "aliases": [
     "Doom 2 RPG"
    ],
-   "judge": "heisenbug",
-   "lines": [
-    273
-   ]
+   "judge": "race",
+   "evidence": "Doom II RPG (Wikipedia Category:J2ME games (article titles))"
   },
   {
    "name": "Doom RPG",
    "aliases": [],
    "judge": "race",
-   "lines": [
-    274,
-    401
-   ]
+   "evidence": "Doom RPG (Wikipedia Category:J2ME games (article titles))"
   },
   {
    "name": "Driver: L.A. Undercover",
    "aliases": [],
    "judge": "heisenbug",
-   "lines": [
-    275
-   ]
+   "evidence": "Driver: L.A. Undercover (Wikipedia Category:J2ME games (article titles))"
   },
   {
    "name": "Driver: San Francisco",
    "aliases": [],
-   "judge": "heisenbug",
-   "lines": [
-    276
-   ]
+   "judge": "race",
+   "evidence": "Driver: San Francisco (Wikipedia Category:J2ME games (article titles))"
   },
   {
    "name": "Ducati Extreme",
    "aliases": [],
    "judge": "heisenbug",
-   "lines": [
-    277
-   ]
+   "evidence": "Ducati Extreme (Wikipedia Category:J2ME games (article titles))"
   },
   {
    "name": "Empire Earth",
    "aliases": [],
-   "judge": "heisenbug",
-   "lines": [
-    278
-   ]
+   "judge": "race",
+   "evidence": "Empire Earth (mobile game) (Wikipedia Category:J2ME games (article titles))"
   },
   {
    "name": "FIFA 06",
    "aliases": [],
    "judge": "race",
-   "lines": [
-    279
-   ]
+   "evidence": "FIFA 06 (Wikipedia Category:J2ME games (article titles))"
   },
   {
    "name": "FIFA 07",
    "aliases": [],
    "judge": "race",
-   "lines": [
-    280
-   ]
+   "evidence": "FIFA 07 (Wikipedia Category:J2ME games (article titles))"
   },
   {
    "name": "FIFA 08",
    "aliases": [],
    "judge": "race",
-   "lines": [
-    281,
-    402
-   ]
+   "evidence": "FIFA 08 (Wikipedia Category:J2ME games (article titles))"
   },
   {
    "name": "FIFA 09",
    "aliases": [],
    "judge": "race",
-   "lines": [
-    282,
-    403
-   ]
+   "evidence": "FIFA 09 (Wikipedia Category:J2ME games (article titles))"
   },
   {
    "name": "FIFA 10",
    "aliases": [],
    "judge": "race",
-   "lines": [
-    283
-   ]
+   "evidence": "FIFA 10 (Wikipedia Category:J2ME games (article titles))"
   },
   {
    "name": "FIFA 11",
    "aliases": [],
    "judge": "race",
-   "lines": [
-    284
-   ]
+   "evidence": "FIFA 11 (Wikipedia Category:J2ME games (article titles))"
   },
   {
    "name": "FIFA 12",
    "aliases": [],
    "judge": "race",
-   "lines": [
-    285
-   ]
+   "evidence": "FIFA 12 (Wikipedia Category:J2ME games (article titles))"
   },
   {
    "name": "FIFA 13",
    "aliases": [],
    "judge": "race",
-   "lines": [
-    286
-   ]
+   "evidence": "FIFA 13 (Wikipedia Category:J2ME games (article titles))"
   },
   {
    "name": "Fast Five",
    "aliases": [],
    "judge": "heisenbug",
-   "lines": [
-    288
-   ]
+   "evidence": "Fast Five (video game) (Wikipedia Category:J2ME games (article titles))"
   },
   {
    "name": "Feeding Frenzy",
    "aliases": [],
    "judge": "race",
-   "lines": [
-    289
-   ]
+   "evidence": "Feeding Frenzy (video game) (Wikipedia Category:J2ME games (article titles))"
   },
   {
    "name": "Ferrari GT 3: World Track",
    "aliases": [],
    "judge": "heisenbug",
-   "lines": [
-    290,
-    406
-   ]
+   "evidence": "Ferrari GT 3: World Track (Wikipedia Category:J2ME games (article titles))"
   },
   {
    "name": "Final Fight",
    "aliases": [],
-   "judge": "heisenbug",
-   "lines": [
-    291
-   ]
+   "judge": "race",
+   "evidence": "Final Fight (video game) (Wikipedia Category:J2ME games (article titles))"
   },
   {
    "name": "Galaxy on Fire 2",
-   "aliases": [
-    "Galaxy on Fire"
-   ],
+   "aliases": [],
    "judge": "race",
-   "lines": [
-    292
-   ]
+   "evidence": "Galaxy on Fire 2 (Wikipedia Category:J2ME games (article titles))"
   },
   {
    "name": "Gangstar: Crime City",
    "aliases": [],
    "judge": "heisenbug",
-   "lines": [
-    294
-   ]
+   "evidence": "Gangstar: Crime City (Wikipedia Category:J2ME games (article titles))"
   },
   {
    "name": "Gangstar: Miami Vindication",
-   "aliases": [],
+   "aliases": [
+    "Miami Vindication"
+   ],
    "judge": "heisenbug",
-   "lines": [
-    295
-   ]
+   "evidence": "Gangstar: Miami Vindication (Wikipedia Category:J2ME games (article titles))"
   },
   {
    "name": "Gish",
    "aliases": [],
    "judge": "heisenbug",
-   "lines": [
-    296
-   ]
+   "evidence": "Gish (video game) (Wikipedia Category:J2ME games (article titles))"
   },
   {
    "name": "God of War: Betrayal",
    "aliases": [],
    "judge": "race",
-   "lines": [
-    297
-   ]
+   "evidence": "God of War: Betrayal (Wikipedia Category:J2ME games (article titles))"
   },
   {
    "name": "Goody",
    "aliases": [],
    "judge": "heisenbug",
-   "lines": [
-    298
-   ]
+   "evidence": "Goody (video game) (Wikipedia Category:J2ME games (article titles))"
   },
   {
    "name": "Guitar Hero Mobile",
@@ -2478,66 +1837,49 @@
     "Guitar Hero"
    ],
    "judge": "leak",
-   "lines": [
-    299
-   ]
+   "evidence": "Guitar Hero Mobile series (Wikipedia Category:J2ME games (article titles))"
   },
   {
    "name": "Guitar Rock Tour",
    "aliases": [],
    "judge": "heisenbug",
-   "lines": [
-    300
-   ]
+   "evidence": "Guitar Rock Tour (Wikipedia Category:J2ME games (article titles))"
   },
   {
    "name": "Guitar Rock Tour 2",
    "aliases": [],
    "judge": "heisenbug",
-   "lines": [
-    301
-   ]
+   "evidence": "Guitar Rock Tour 2 (Wikipedia Category:J2ME games (article titles))"
   },
   {
    "name": "Happy Feet",
    "aliases": [],
    "judge": "heisenbug",
-   "lines": [
-    302
-   ]
+   "evidence": "Happy Feet (video game) (Wikipedia Category:J2ME games (article titles))"
   },
   {
    "name": "Hero of Sparta",
    "aliases": [],
    "judge": "heisenbug",
-   "lines": [
-    303,
-    413
-   ]
+   "evidence": "Hero of Sparta (Wikipedia Category:J2ME games (article titles))"
   },
   {
    "name": "Honeycomb Beat",
    "aliases": [],
    "judge": "heisenbug",
-   "lines": [
-    304
-   ]
+   "evidence": "Honeycomb Beat (Wikipedia Category:J2ME games (article titles))"
   },
   {
    "name": "Hugo: Black Diamond Fever",
    "aliases": [],
    "judge": "heisenbug",
-   "lines": [
-    305
-   ]
+   "evidence": "Hugo: Black Diamond Fever (Wikipedia Category:J2ME games (article titles))"
   },
   {
    "name": "Hugo: The Evil Mirror",
    "aliases": [],
    "judge": "heisenbug",
-   "lines": [
-    306
-   ]
+   "evidence": "Hugo: The Evil Mirror (Wikipedia Category:J2ME games (article titles))"
   },
   {
    "name": "IHRA Drag Racing",
@@ -2545,35 +1887,27 @@
     "IHRA Drag Racing: Multiplayer"
    ],
    "judge": "heisenbug",
-   "lines": [
-    307,
-    921
-   ]
+   "evidence": "IHRA Drag Racing: Multiplayer (Wikipedia Category:J2ME games (article titles))"
   },
   {
    "name": "Jawbreaker",
    "aliases": [],
-   "judge": "heisenbug",
-   "lines": [
-    308
-   ]
+   "judge": "race",
+   "evidence": "Jawbreaker (Windows Mobile game) (Wikipedia Category:J2ME games (article titles))"
   },
   {
    "name": "Jet Set Radio",
-   "aliases": [],
+   "aliases": [
+    "Jet Grind Radio"
+   ],
    "judge": "race",
-   "lines": [
-    309,
-    926
-   ]
+   "evidence": "Jet Set Radio (Wikipedia Category:J2ME games (article titles))"
   },
   {
    "name": "Juiced: Eliminator",
    "aliases": [],
    "judge": "heisenbug",
-   "lines": [
-    310
-   ]
+   "evidence": "Juiced: Eliminator (Wikipedia Category:J2ME games (article titles))"
   },
   {
    "name": "Lego Batman: The Videogame",
@@ -2581,28 +1915,22 @@
     "Lego Batman"
    ],
    "judge": "race",
-   "lines": [
-    311
-   ]
+   "evidence": "Lego Batman: The Videogame (Wikipedia Category:J2ME games (article titles))"
   },
   {
    "name": "Lego Star Wars II: The Original Trilogy",
    "aliases": [
-    "Lego Star Wars II"
+    "Lego Star Wars II",
+    "Lego Star Wars 2"
    ],
    "judge": "race",
-   "lines": [
-    312,
-    691
-   ]
+   "evidence": "Lego Star Wars II: The Original Trilogy (Wikipedia Category:J2ME games (article titles))"
   },
   {
    "name": "Lemmings",
    "aliases": [],
    "judge": "leak",
-   "lines": [
-    313
-   ]
+   "evidence": "Lemmings (video game) (Wikipedia Category:J2ME games (article titles))"
   },
   {
    "name": "Lemony Snicket's A Series of Unfortunate Events",
@@ -2610,49 +1938,37 @@
     "A Series of Unfortunate Events"
    ],
    "judge": "heisenbug",
-   "lines": [
-    314
-   ]
+   "evidence": "Lemony Snicket's A Series of Unfortunate Events (video game) (Wikipedia Category:J2ME games (article titles))"
   },
   {
    "name": "Luxor",
    "aliases": [],
-   "judge": "heisenbug",
-   "lines": [
-    315
-   ]
+   "judge": "race",
+   "evidence": "Luxor (video game) (Wikipedia Category:J2ME games (article titles))"
   },
   {
    "name": "Magnetic Joe",
    "aliases": [],
    "judge": "heisenbug",
-   "lines": [
-    316
-   ]
+   "evidence": "Magnetic Joe (Wikipedia Category:J2ME games (article titles))"
   },
   {
    "name": "Marble Madness",
    "aliases": [],
-   "judge": "heisenbug",
-   "lines": [
-    317
-   ]
+   "judge": "race",
+   "evidence": "Marble Madness (Wikipedia Category:J2ME games (article titles))"
   },
   {
    "name": "Metal Gear Acid",
    "aliases": [],
-   "judge": "heisenbug",
-   "lines": [
-    318
-   ]
+   "judge": "race",
+   "evidence": "Metal Gear Acid (Wikipedia Category:J2ME games (article titles))"
   },
   {
    "name": "Metal Gear Acid 2",
    "aliases": [],
    "judge": "heisenbug",
-   "lines": [
-    319
-   ]
+   "evidence": "Metal Gear Acid 2 (Wikipedia Category:J2ME games (article titles))"
   },
   {
    "name": "Miami Nights: Singles in the City",
@@ -2660,25 +1976,23 @@
     "Miami Nights"
    ],
    "judge": "heisenbug",
-   "lines": [
-    320
-   ]
+   "evidence": "Miami Nights: Singles in the City (Wikipedia Category:J2ME games (article titles))"
   },
   {
    "name": "Monty Python's Cow Tossing",
-   "aliases": [],
+   "aliases": [
+    "Cow Tossing"
+   ],
    "judge": "heisenbug",
-   "lines": [
-    321
-   ]
+   "evidence": "Monty Python's Cow Tossing (Wikipedia Category:J2ME games (article titles))"
   },
   {
    "name": "Ms. Pac-Man",
-   "aliases": [],
-   "judge": "race",
-   "lines": [
-    322
-   ]
+   "aliases": [
+    "Ms Pacman"
+   ],
+   "judge": "leak",
+   "evidence": "Ms. Pac-Man (Wikipedia Category:J2ME games (article titles))"
   },
   {
    "name": "Need for Speed: Shift",
@@ -2686,9 +2000,7 @@
     "NFS Shift"
    ],
    "judge": "race",
-   "lines": [
-    324
-   ]
+   "evidence": "Need for Speed: Shift (Wikipedia Category:J2ME games (article titles))"
   },
   {
    "name": "New York Nights 2: Friends For Life",
@@ -2696,73 +2008,55 @@
     "New York Nights"
    ],
    "judge": "heisenbug",
-   "lines": [
-    325
-   ]
+   "evidence": "New York Nights 2: Friends For Life (Wikipedia Category:J2ME games (article titles))"
   },
   {
    "name": "Night at the Museum: Battle of the Smithsonian",
    "aliases": [],
    "judge": "heisenbug",
-   "lines": [
-    326
-   ]
+   "evidence": "Night at the Museum: Battle of the Smithsonian (video game) (Wikipedia Category:J2ME games (article titles))"
   },
   {
    "name": "Pac-Man Championship Edition",
    "aliases": [],
-   "judge": "heisenbug",
-   "lines": [
-    327
-   ]
+   "judge": "race",
+   "evidence": "Pac-Man Championship Edition DX (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Pac-Man Plus",
    "aliases": [],
    "judge": "heisenbug",
-   "lines": [
-    328
-   ]
+   "evidence": "Pac-Man Plus (Wikipedia Category:J2ME games (article titles))"
   },
   {
    "name": "Paris Nights",
    "aliases": [],
    "judge": "heisenbug",
-   "lines": [
-    329
-   ]
+   "evidence": "Paris Nights (Wikipedia Category:J2ME games (article titles))"
   },
   {
    "name": "Peggle",
    "aliases": [],
-   "judge": "race",
-   "lines": [
-    330
-   ]
+   "judge": "leak",
+   "evidence": "Peggle (Wikipedia Category:J2ME games (article titles))"
   },
   {
    "name": "Postal Babes",
    "aliases": [],
    "judge": "heisenbug",
-   "lines": [
-    331
-   ]
+   "evidence": "Postal Babes (Wikipedia Category:J2ME games (article titles))"
   },
   {
    "name": "Prince of Persia",
    "aliases": [],
    "judge": "leak",
-   "lines": [
-    332
-   ]
+   "evidence": "Prince of Persia (2008 video game) (Wikipedia Category:J2ME games (article titles))"
   },
   {
    "name": "Prism: Light the Way",
    "aliases": [],
    "judge": "heisenbug",
-   "lines": [
-    333
-   ]
+   "evidence": "Prism: Light the Way (Wikipedia Category:J2ME games (article titles))"
   },
   {
    "name": "Q*bert",
@@ -2770,148 +2064,105 @@
     "Qbert"
    ],
    "judge": "race",
-   "lines": [
-    334
-   ]
+   "evidence": "Q*bert (Wikipedia Category:J2ME games (article titles))"
   },
   {
    "name": "Race Driver: Grid",
    "aliases": [],
    "judge": "heisenbug",
-   "lines": [
-    335
-   ]
+   "evidence": "Race Driver: Grid (Wikipedia Category:J2ME games (article titles))"
   },
   {
    "name": "Ratchet & Clank: Going Mobile",
    "aliases": [],
    "judge": "heisenbug",
-   "lines": [
-    336
-   ]
+   "evidence": "Ratchet & Clank: Going Mobile (Wikipedia Category:J2ME games (article titles))"
   },
   {
    "name": "Ridge Racer",
    "aliases": [],
    "judge": "race",
-   "lines": [
-    337
-   ]
+   "evidence": "Ridge Racer (1993 video game) (Wikipedia Category:J2ME games (article titles))"
   },
   {
    "name": "Ridge Racer Drift",
    "aliases": [],
    "judge": "heisenbug",
-   "lines": [
-    338
-   ]
+   "evidence": "Ridge Racer Drift (Wikipedia Category:J2ME games (article titles))"
   },
   {
    "name": "SWAT Elite Troops",
    "aliases": [],
    "judge": "heisenbug",
-   "lines": [
-    339,
-    754
-   ]
+   "evidence": "SWAT Elite Troops (Wikipedia Category:J2ME games (article titles))"
   },
   {
    "name": "Saints Row 2",
    "aliases": [],
    "judge": "race",
-   "lines": [
-    340
-   ]
+   "evidence": "Saints Row 2 (mobile) (Wikipedia Category:J2ME games (article titles))"
   },
   {
    "name": "Samurai Romanesque",
    "aliases": [],
    "judge": "heisenbug",
-   "lines": [
-    341
-   ]
+   "evidence": "Samurai Romanesque (Wikipedia Category:J2ME games (article titles))"
   },
   {
    "name": "Shrek Forever After",
    "aliases": [],
    "judge": "heisenbug",
-   "lines": [
-    342
-   ]
+   "evidence": "Shrek Forever After (video game) (Wikipedia Category:J2ME games (article titles))"
   },
   {
    "name": "SimCity",
    "aliases": [],
    "judge": "leak",
-   "lines": [
-    344,
-    444
-   ]
+   "evidence": "SimCity (1989 video game) (Wikipedia Category:J2ME games (article titles))"
   },
   {
    "name": "Snood 2: On Vacation",
    "aliases": [
-    "Snood"
+    "Snood 2"
    ],
    "judge": "heisenbug",
-   "lines": [
-    345
-   ]
+   "evidence": "Snood 2: On Vacation (Wikipedia Category:J2ME games (article titles))"
   },
   {
    "name": "Sonic & Sega All-Stars Racing",
    "aliases": [],
    "judge": "race",
-   "lines": [
-    346
-   ]
+   "evidence": "Sonic & Sega All-Stars Racing (Wikipedia Category:J2ME games (article titles))"
   },
   {
    "name": "Sonic Advance",
    "aliases": [],
-   "judge": "heisenbug",
-   "lines": [
-    347,
-    446,
-    536
-   ]
+   "judge": "race",
+   "evidence": "Sonic Advance (Wikipedia Category:J2ME games (article titles))"
   },
   {
    "name": "Sonic Jump",
    "aliases": [],
    "judge": "race",
-   "lines": [
-    348
-   ]
+   "evidence": "Sonic Jump (Wikipedia Category:J2ME games (article titles))"
   },
   {
    "name": "Sonic Runners Adventure",
    "aliases": [],
    "judge": "heisenbug",
-   "lines": [
-    349
-   ]
+   "evidence": "Sonic Runners Adventure (Wikipedia Category:J2ME games (article titles))"
   },
   {
    "name": "Space Impact",
    "aliases": [],
    "judge": "leak",
-   "lines": [
-    350,
-    447,
-    499,
-    537,
-    773,
-    1036
-   ]
+   "evidence": "Space Impact (Wikipedia Category:J2ME games (article titles))"
   },
   {
    "name": "Splatterhouse",
    "aliases": [],
    "judge": "heisenbug",
-   "lines": [
-    352
-   ]
+   "evidence": "Splatterhouse (Wikipedia Category:J2ME games (article titles))"
   },
   {
    "name": "Star Wars: The Force Unleashed",
@@ -2919,45 +2170,33 @@
     "The Force Unleashed"
    ],
    "judge": "race",
-   "lines": [
-    353,
-    451,
-    775
-   ]
+   "evidence": "Star Wars: The Force Unleashed (Wikipedia Category:J2ME games (article titles))"
   },
   {
    "name": "Street Fighter Alpha",
    "aliases": [],
-   "judge": "heisenbug",
-   "lines": [
-    354
-   ]
+   "judge": "race",
+   "evidence": "Street Fighter Alpha (Wikipedia Category:J2ME games (article titles))"
   },
   {
    "name": "Street Fighter II",
    "aliases": [
     "Street Fighter 2"
    ],
-   "judge": "race",
-   "lines": [
-    355
-   ]
+   "judge": "leak",
+   "evidence": "Street Fighter II (Wikipedia Category:J2ME games (article titles))"
   },
   {
    "name": "Super Bomberman",
    "aliases": [],
-   "judge": "heisenbug",
-   "lines": [
-    356
-   ]
+   "judge": "race",
+   "evidence": "Super Bomberman (Wikipedia Category:J2ME games (article titles))"
   },
   {
    "name": "Texas Hold'em King",
    "aliases": [],
    "judge": "heisenbug",
-   "lines": [
-    357
-   ]
+   "evidence": "Texas Hold'em King (Wikipedia Category:J2ME games (article titles))"
   },
   {
    "name": "The Elder Scrolls Travels",
@@ -2965,11 +2204,7 @@
     "Elder Scrolls Travels"
    ],
    "judge": "heisenbug",
-   "lines": [
-    358,
-    456,
-    541
-   ]
+   "evidence": "The Elder Scrolls Travels (Wikipedia Category:J2ME games (article titles))"
   },
   {
    "name": "The Legend of Spyro: The Eternal Night",
@@ -2977,58 +2212,45 @@
     "The Eternal Night"
    ],
    "judge": "heisenbug",
-   "lines": [
-    359
-   ]
+   "evidence": "The Legend of Spyro: The Eternal Night (Wikipedia Category:J2ME games (article titles))"
   },
   {
    "name": "The Sims 2",
-   "aliases": [],
-   "judge": "race",
-   "lines": [
-    361,
-    1064
-   ]
+   "aliases": [
+    "Sims 2"
+   ],
+   "judge": "leak",
+   "evidence": "The Sims 2 (Wikipedia Category:J2ME games (article titles))"
   },
   {
    "name": "Tomb Raider: Anniversary",
    "aliases": [],
-   "judge": "heisenbug",
-   "lines": [
-    363
-   ]
+   "judge": "race",
+   "evidence": "Tomb Raider: Anniversary (Wikipedia Category:J2ME games (article titles))"
   },
   {
    "name": "Tony Hawk's Underground",
    "aliases": [],
    "judge": "race",
-   "lines": [
-    364
-   ]
+   "evidence": "Tony Hawk's Underground (Wikipedia Category:J2ME games (article titles))"
   },
   {
    "name": "Top Trumps: Doctor Who",
    "aliases": [],
    "judge": "heisenbug",
-   "lines": [
-    365
-   ]
+   "evidence": "Top Trumps: Doctor Who (Wikipedia Category:J2ME games (article titles))"
   },
   {
    "name": "Topolon",
    "aliases": [],
    "judge": "heisenbug",
-   "lines": [
-    366
-   ]
+   "evidence": "Topolon (Wikipedia Category:J2ME games (article titles))"
   },
   {
    "name": "Ultimate Mortal Kombat 3",
    "aliases": [],
    "judge": "race",
-   "lines": [
-    367
-   ]
+   "evidence": "Ultimate Mortal Kombat 3 (Wikipedia Category:J2ME games (article titles))"
   },
   {
    "name": "Wallace & Gromit: The Curse of the Were-Rabbit",
@@ -3036,291 +2258,203 @@
     "The Curse of the Were-Rabbit"
    ],
    "judge": "heisenbug",
-   "lines": [
-    368
-   ]
+   "evidence": "Wallace & Gromit: The Curse of the Were-Rabbit (video game) (Wikipedia Category:J2ME games (article titles))"
   },
   {
    "name": "Wolfenstein RPG",
    "aliases": [],
-   "judge": "heisenbug",
-   "lines": [
-    369
-   ]
+   "judge": "race",
+   "evidence": "Wolfenstein RPG (Wikipedia Category:J2ME games (article titles))"
   },
   {
    "name": "Worms Golf",
    "aliases": [],
    "judge": "heisenbug",
-   "lines": [
-    370
-   ]
+   "evidence": "Worms Golf (Wikipedia Category:J2ME games (article titles))"
   },
   {
    "name": "Zuma",
    "aliases": [],
    "judge": "leak",
-   "lines": [
-    371
-   ]
+   "evidence": "Zuma's Revenge! (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Age of Empires III",
    "aliases": [
     "Age of Empires 3"
    ],
-   "judge": "race",
-   "lines": [
-    372
-   ]
+   "judge": "leak",
+   "evidence": "Age of Empires III (Wikipedia Category:Symbian games (article titles))"
   },
   {
    "name": "Ashen",
    "aliases": [],
    "judge": "heisenbug",
-   "lines": [
-    376,
-    479,
-    502
-   ]
+   "evidence": "Ashen (2004 video game) (Wikipedia Category:Symbian games (article titles))"
   },
   {
    "name": "Bejeweled 2",
    "aliases": [],
    "judge": "race",
-   "lines": [
-    384,
-    838
-   ]
+   "evidence": "Bejeweled 2 (Wikipedia Category:Symbian games (article titles))"
   },
   {
    "name": "Boom Blox",
    "aliases": [],
    "judge": "heisenbug",
-   "lines": [
-    387
-   ]
+   "evidence": "Boom Blox (Wikipedia Category:Symbian games (article titles))"
   },
   {
    "name": "Brain Challenge",
    "aliases": [],
-   "judge": "heisenbug",
-   "lines": [
-    389
-   ]
+   "judge": "race",
+   "evidence": "Brain Challenge (Wikipedia Category:Symbian games (article titles))"
   },
   {
    "name": "Call of Duty",
    "aliases": [],
    "judge": "npe",
-   "lines": [
-    391,
-    506
-   ]
+   "evidence": "Call of Duty (video game) (Wikipedia Category:Symbian games (article titles))"
   },
   {
    "name": "Crash Bandicoot Nitro Kart 3D",
-   "aliases": [],
+   "aliases": [
+    "Crash Nitro Kart 3D"
+   ],
    "judge": "heisenbug",
-   "lines": [
-    393
-   ]
+   "evidence": "Crash Bandicoot Nitro Kart 3D (Wikipedia Category:Symbian games (article titles))"
   },
   {
    "name": "Crash Nitro Kart",
    "aliases": [],
    "judge": "race",
-   "lines": [
-    394,
-    508
-   ]
+   "evidence": "Crash Nitro Kart (GBA video game) (Wikipedia Category:Symbian games (article titles))"
   },
   {
    "name": "Creebies",
    "aliases": [],
    "judge": "heisenbug",
-   "lines": [
-    395,
-    481
-   ]
+   "evidence": "Creebies (Wikipedia Category:Symbian games (article titles))"
   },
   {
    "name": "Dance Fabulous",
    "aliases": [],
    "judge": "heisenbug",
-   "lines": [
-    397,
-    482,
-    509
-   ]
+   "evidence": "Dance Fabulous (Wikipedia Category:Symbian games (article titles))"
   },
   {
    "name": "Dirk Dagger and the Fallen Idol",
    "aliases": [],
    "judge": "heisenbug",
-   "lines": [
-    398,
-    483
-   ]
+   "evidence": "Dirk Dagger and the Fallen Idol (Wikipedia Category:Symbian games (article titles))"
   },
   {
    "name": "FIFA Football 2004",
    "aliases": [
     "FIFA 2004"
    ],
-   "judge": "heisenbug",
-   "lines": [
-    404,
-    512
-   ]
+   "judge": "race",
+   "evidence": "FIFA Football 2004 (Wikipedia Category:Symbian games (article titles))"
   },
   {
    "name": "FIFA Football 2005",
    "aliases": [
     "FIFA 2005"
    ],
-   "judge": "heisenbug",
-   "lines": [
-    405,
-    513
-   ]
+   "judge": "race",
+   "evidence": "FIFA Football 2005 (Wikipedia Category:Symbian games (article titles))"
   },
   {
    "name": "Ferrari GT: Evolution",
    "aliases": [],
    "judge": "heisenbug",
-   "lines": [
-    407
-   ]
+   "evidence": "Ferrari GT: Evolution (Wikipedia Category:Symbian games (article titles))"
   },
   {
    "name": "Flashback",
    "aliases": [],
-   "judge": "heisenbug",
-   "lines": [
-    408
-   ]
+   "judge": "race",
+   "evidence": "Flashback (1992 video game) (Wikipedia Category:Symbian games (article titles))"
   },
   {
    "name": "GLtron",
    "aliases": [],
    "judge": "heisenbug",
-   "lines": [
-    410
-   ]
+   "evidence": "GLtron (Wikipedia Category:Symbian games (article titles))"
   },
   {
    "name": "Glimmerati",
    "aliases": [],
    "judge": "heisenbug",
-   "lines": [
-    411,
-    484,
-    515,
-    664
-   ]
+   "evidence": "Glimmerati (Wikipedia Category:Symbian games (article titles))"
   },
   {
    "name": "High Seize",
    "aliases": [],
    "judge": "heisenbug",
-   "lines": [
-    414,
-    485,
-    516,
-    669
-   ]
+   "evidence": "High Seize (Wikipedia Category:Symbian games (article titles))"
   },
   {
    "name": "Karnaaj Rally",
    "aliases": [],
    "judge": "heisenbug",
-   "lines": [
-    415
-   ]
+   "evidence": "Karnaaj Rally (Wikipedia Category:Symbian games (article titles))"
   },
   {
    "name": "Marcel Desailly Pro Soccer",
    "aliases": [],
    "judge": "heisenbug",
-   "lines": [
-    417,
-    517
-   ]
+   "evidence": "Marcel Desailly Pro Soccer (Wikipedia Category:Symbian games (article titles))"
   },
   {
    "name": "Metal Gear Solid Mobile",
    "aliases": [],
    "judge": "race",
-   "lines": [
-    418
-   ]
+   "evidence": "Metal Gear Solid Mobile (Wikipedia Category:Symbian games (article titles))"
   },
   {
    "name": "Midnight Pool",
    "aliases": [],
-   "judge": "heisenbug",
-   "lines": [
-    419
-   ]
+   "judge": "race",
+   "evidence": "Midnight Pool (Wikipedia Category:Symbian games (article titles))"
   },
   {
    "name": "Mile High Pinball",
    "aliases": [],
    "judge": "heisenbug",
-   "lines": [
-    420,
-    486,
-    518
-   ]
+   "evidence": "Mile High Pinball (Wikipedia Category:Symbian games (article titles))"
   },
   {
    "name": "Monopoly Here and Now",
    "aliases": [],
-   "judge": "heisenbug",
-   "lines": [
-    421,
-    519
-   ]
+   "judge": "race",
+   "evidence": "Monopoly Here and Now (video game) (Wikipedia Category:Symbian games (article titles))"
   },
   {
    "name": "MotoGP: Ultimate Racing Technology",
    "aliases": [
     "MotoGP"
    ],
-   "judge": "heisenbug",
-   "lines": [
-    422,
-    520
-   ]
+   "judge": "race",
+   "evidence": "MotoGP: Ultimate Racing Technology (Wikipedia Category:Symbian games (article titles))"
   },
   {
    "name": "NCAA Football 2004",
    "aliases": [],
    "judge": "heisenbug",
-   "lines": [
-    423,
-    521
-   ]
+   "evidence": "NCAA Football 2004 (Wikipedia Category:Symbian games (article titles))"
   },
   {
    "name": "One",
    "aliases": [],
    "judge": "heisenbug",
-   "lines": [
-    425,
-    487,
-    522
-   ]
+   "evidence": "One (2005 video game) (Wikipedia Category:Symbian games (article titles))"
   },
   {
    "name": "Operation Shadow",
    "aliases": [],
    "judge": "heisenbug",
-   "lines": [
-    426,
-    523
-   ]
+   "evidence": "Operation Shadow (Wikipedia Category:Symbian games (article titles))"
   },
   {
    "name": "Pandemonium!",
@@ -3328,21 +2462,13 @@
     "Pandemonium"
    ],
    "judge": "heisenbug",
-   "lines": [
-    427,
-    524
-   ]
+   "evidence": "Pandemonium! (video game) (Wikipedia Category:Symbian games (article titles))"
   },
   {
    "name": "Pathway to Glory",
    "aliases": [],
    "judge": "heisenbug",
-   "lines": [
-    428,
-    488,
-    525,
-    725
-   ]
+   "evidence": "Pathway to Glory (Wikipedia Category:Symbian games (article titles))"
   },
   {
    "name": "Pathway to Glory: Ikusa Islands",
@@ -3350,20 +2476,13 @@
     "Ikusa Islands"
    ],
    "judge": "heisenbug",
-   "lines": [
-    429,
-    489,
-    526,
-    726
-   ]
+   "evidence": "Pathway to Glory: Ikusa Islands (Wikipedia Category:Symbian games (article titles))"
   },
   {
    "name": "Petz",
    "aliases": [],
    "judge": "heisenbug",
-   "lines": [
-    430
-   ]
+   "evidence": "Petz (Wikipedia Category:Symbian games (article titles))"
   },
   {
    "name": "Pocket Kingdom: Own the World",
@@ -3371,134 +2490,89 @@
     "Pocket Kingdom"
    ],
    "judge": "heisenbug",
-   "lines": [
-    432,
-    490,
-    527
-   ]
+   "evidence": "Pocket Kingdom: Own the World (Wikipedia Category:Symbian games (article titles))"
   },
   {
    "name": "Prey",
    "aliases": [],
    "judge": "race",
-   "lines": [
-    433
-   ]
+   "evidence": "Prey (2006 video game) (Wikipedia Category:Symbian games (article titles))"
   },
   {
    "name": "Qwak",
    "aliases": [],
    "judge": "heisenbug",
-   "lines": [
-    434
-   ]
+   "evidence": "Qwak (Wikipedia Category:Symbian games (article titles))"
   },
   {
    "name": "Rayman 3: Hoodlum Havoc",
    "aliases": [
     "Rayman 3"
    ],
-   "judge": "heisenbug",
-   "lines": [
-    435,
-    528
-   ]
+   "judge": "race",
+   "evidence": "Rayman 3: Hoodlum Havoc (Wikipedia Category:Symbian games (article titles))"
   },
   {
    "name": "Red Faction",
    "aliases": [],
    "judge": "race",
-   "lines": [
-    436,
-    529
-   ]
+   "evidence": "Red Faction (video game) (Wikipedia Category:Symbian games (article titles))"
   },
   {
    "name": "Requiem of Hell",
    "aliases": [],
    "judge": "heisenbug",
-   "lines": [
-    437,
-    491,
-    530
-   ]
+   "evidence": "Requiem of Hell (Wikipedia Category:Symbian games (article titles))"
   },
   {
    "name": "Reset Generation",
    "aliases": [],
    "judge": "heisenbug",
-   "lines": [
-    438,
-    492,
-    744
-   ]
+   "evidence": "Reset Generation (Wikipedia Category:Symbian games (article titles))"
   },
   {
    "name": "Resident Evil: Degeneration",
    "aliases": [],
    "judge": "race",
-   "lines": [
-    439
-   ]
+   "evidence": "Resident Evil: Degeneration (Wikipedia Category:Symbian games (article titles))"
   },
   {
    "name": "Rifts: Promise of Power",
    "aliases": [],
    "judge": "heisenbug",
-   "lines": [
-    440,
-    493,
-    531
-   ]
+   "evidence": "Rifts: Promise of Power (Wikipedia Category:Symbian games (article titles))"
   },
   {
    "name": "SSX Out of Bounds",
    "aliases": [],
    "judge": "heisenbug",
-   "lines": [
-    441,
-    494,
-    532,
-    1026
-   ]
+   "evidence": "SSX Out of Bounds (Wikipedia Category:Symbian games (article titles))"
   },
   {
    "name": "Sega Rally Championship",
    "aliases": [
     "Sega Rally"
    ],
-   "judge": "heisenbug",
-   "lines": [
-    442,
-    533
-   ]
+   "judge": "race",
+   "evidence": "Sega Rally Championship (Wikipedia Category:Symbian games (article titles))"
   },
   {
    "name": "Snakes",
    "aliases": [],
-   "judge": "race",
-   "lines": [
-    445,
-    497,
-    535
-   ]
+   "judge": "heisenbug",
+   "evidence": "Snakes (N-Gage game) (Wikipedia Category:Symbian games (article titles))"
   },
   {
    "name": "Spider-Man 2",
    "aliases": [],
    "judge": "race",
-   "lines": [
-    448,
-    538
-   ]
+   "evidence": "Spider-Man 2 (2004 video game) (Wikipedia Category:Symbian games (article titles))"
   },
   {
    "name": "Spore Origins",
    "aliases": [],
    "judge": "race",
-   "lines": [
-    449
-   ]
+   "evidence": "Spore Origins (Wikipedia Category:Symbian games (article titles))"
   },
   {
    "name": "Star Wars: Episode III – Revenge of the Sith",
@@ -3506,27 +2580,19 @@
     "Revenge of the Sith"
    ],
    "judge": "race",
-   "lines": [
-    450
-   ]
+   "evidence": "Star Wars: Episode III – Revenge of the Sith (video game) (Wikipedia Category:Symbian games (article titles))"
   },
   {
    "name": "Stormlord",
    "aliases": [],
    "judge": "heisenbug",
-   "lines": [
-    452
-   ]
+   "evidence": "Stormlord (Wikipedia Category:Symbian games (article titles))"
   },
   {
    "name": "System Rush",
    "aliases": [],
    "judge": "heisenbug",
-   "lines": [
-    453,
-    500,
-    539
-   ]
+   "evidence": "System Rush (Wikipedia Category:Symbian games (article titles))"
   },
   {
    "name": "The Adventures of Tintin: The Secret of the Unicorn",
@@ -3534,9 +2600,7 @@
     "The Adventures of Tintin"
    ],
    "judge": "heisenbug",
-   "lines": [
-    455
-   ]
+   "evidence": "The Adventures of Tintin: The Secret of the Unicorn (video game) (Wikipedia Category:Symbian games (article titles))"
   },
   {
    "name": "The Elder Scrolls Travels: Shadowkey",
@@ -3544,135 +2608,93 @@
     "Shadowkey"
    ],
    "judge": "race",
-   "lines": [
-    457,
-    542
-   ]
+   "evidence": "The Elder Scrolls Travels: Shadowkey (Wikipedia Category:Symbian games (article titles))"
   },
   {
    "name": "The King of Fighters EX2: Howling Blood",
    "aliases": [
-    "KOF EX2"
+    "King of Fighters EX2"
    ],
    "judge": "heisenbug",
-   "lines": [
-    458,
-    544
-   ]
+   "evidence": "The King of Fighters EX2: Howling Blood (Wikipedia Category:Symbian games (article titles))"
   },
   {
    "name": "The Settlers IV",
    "aliases": [
-    "The Settlers"
+    "The Settlers 4"
    ],
    "judge": "race",
-   "lines": [
-    459
-   ]
+   "evidence": "The Settlers IV (Wikipedia Category:Symbian games (article titles))"
   },
   {
    "name": "The Sims Bustin' Out",
-   "aliases": [
-    "Bustin' Out"
-   ],
-   "judge": "heisenbug",
-   "lines": [
-    461,
-    545,
-    1071
-   ]
+   "aliases": [],
+   "judge": "race",
+   "evidence": "The Sims Bustin' Out (Wikipedia Category:Symbian games (article titles))"
   },
   {
    "name": "Tiger Woods PGA Tour 2004",
    "aliases": [],
    "judge": "heisenbug",
-   "lines": [
-    462,
-    546
-   ]
+   "evidence": "Tiger Woods PGA Tour 2004 (Wikipedia Category:Symbian games (article titles))"
   },
   {
    "name": "Tom Clancy's Splinter Cell",
    "aliases": [
     "Splinter Cell"
    ],
-   "judge": "race",
-   "lines": [
-    463,
-    548
-   ]
+   "judge": "leak",
+   "evidence": "Tom Clancy's Splinter Cell: Conviction (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Tom Clancy's Splinter Cell: Chaos Theory",
    "aliases": [
     "Chaos Theory"
    ],
-   "judge": "heisenbug",
-   "lines": [
-    464,
-    549
-   ]
+   "judge": "race",
+   "evidence": "Tom Clancy's Splinter Cell: Chaos Theory (Wikipedia Category:Symbian games (article titles))"
   },
   {
    "name": "Tomb Raider",
    "aliases": [],
    "judge": "leak",
-   "lines": [
-    465,
-    550
-   ]
+   "evidence": "Tomb Raider: Anniversary (Wikipedia Category:J2ME games (article titles))"
   },
   {
    "name": "Tomb Raider: Underworld",
    "aliases": [],
-   "judge": "heisenbug",
-   "lines": [
-    466
-   ]
+   "judge": "race",
+   "evidence": "Tomb Raider: Underworld (Wikipedia Category:Symbian games (article titles))"
   },
   {
    "name": "Tony Hawk's Pro Skater",
    "aliases": [],
-   "judge": "race",
-   "lines": [
-    467,
-    551
-   ]
+   "judge": "leak",
+   "evidence": "Tony Hawk's Pro Skater (Wikipedia Category:Symbian games (article titles))"
   },
   {
    "name": "Transformers: Dark of the Moon",
    "aliases": [],
    "judge": "heisenbug",
-   "lines": [
-    468
-   ]
+   "evidence": "Transformers: Dark of the Moon (video game) (Wikipedia Category:Symbian games (article titles))"
   },
   {
    "name": "V-Rally",
    "aliases": [],
-   "judge": "heisenbug",
-   "lines": [
-    469
-   ]
+   "judge": "race",
+   "evidence": "V-Rally (video game) (Wikipedia Category:Symbian games (article titles))"
   },
   {
    "name": "Virtua Tennis",
    "aliases": [],
    "judge": "race",
-   "lines": [
-    470,
-    554
-   ]
+   "evidence": "Virtua Tennis (video game) (Wikipedia Category:Symbian games (article titles))"
   },
   {
    "name": "WWE Aftershock",
    "aliases": [],
    "judge": "heisenbug",
-   "lines": [
-    471,
-    555,
-    1130
-   ]
+   "evidence": "WWE Aftershock (Wikipedia Category:Symbian games (article titles))"
   },
   {
    "name": "Warhammer 40,000: Glory in Death",
@@ -3680,46 +2702,33 @@
     "Glory in Death"
    ],
    "judge": "heisenbug",
-   "lines": [
-    472,
-    556
-   ]
+   "evidence": "Warhammer 40,000: Glory in Death (Wikipedia Category:Symbian games (article titles))"
   },
   {
    "name": "World Series of Poker: Pro Challenge",
    "aliases": [
     "World Series of Poker"
    ],
-   "judge": "heisenbug",
-   "lines": [
-    473
-   ]
+   "judge": "race",
+   "evidence": "World Series of Poker: Pro Challenge (Wikipedia Category:Symbian games (article titles))"
   },
   {
    "name": "Worms",
    "aliases": [],
    "judge": "leak",
-   "lines": [
-    474
-   ]
+   "evidence": "Worms Golf (Wikipedia Category:J2ME games (article titles))"
   },
   {
    "name": "Worms World Party",
    "aliases": [],
    "judge": "race",
-   "lines": [
-    475,
-    557
-   ]
+   "evidence": "Worms World Party (Wikipedia Category:Symbian games (article titles))"
   },
   {
    "name": "X-Men Legends",
    "aliases": [],
    "judge": "heisenbug",
-   "lines": [
-    476,
-    558
-   ]
+   "evidence": "X-Men Legends (Wikipedia Category:Symbian games (article titles))"
   },
   {
    "name": "X-Men Legends II: Rise of Apocalypse",
@@ -3727,28 +2736,19 @@
     "X-Men Legends II"
    ],
    "judge": "heisenbug",
-   "lines": [
-    477,
-    559
-   ]
+   "evidence": "X-Men Legends II: Rise of Apocalypse (Wikipedia Category:Symbian games (article titles))"
   },
   {
    "name": "Xanadu Next",
    "aliases": [],
    "judge": "heisenbug",
-   "lines": [
-    478,
-    560
-   ]
+   "evidence": "Xanadu Next (Wikipedia Category:Symbian games (article titles))"
   },
   {
    "name": "Snake",
    "aliases": [],
    "judge": "off-by-one",
-   "lines": [
-    495,
-    764
-   ]
+   "evidence": "Snake Rewind (Wikipedia Category:Windows Phone games (article titles))"
   },
   {
    "name": "Snake II",
@@ -3756,141 +2756,133 @@
     "Snake 2"
    ],
    "judge": "leak",
-   "lines": [
-    496,
-    765
-   ]
+   "evidence": "Snake II (Wikipedia Category:Nokia games (article titles))"
   },
   {
    "name": "Snakes Subsonic",
    "aliases": [],
    "judge": "heisenbug",
-   "lines": [
-    498,
-    767
-   ]
+   "evidence": "Snakes Subsonic (Wikipedia Category:Nokia games (article titles))"
   },
   {
    "name": "Driver 3",
    "aliases": [
     "Driv3r"
    ],
-   "judge": "heisenbug",
-   "lines": [
-    511
-   ]
+   "judge": "race",
+   "evidence": "Driver 3 (Wikipedia Category:N-Gage games (article titles))"
   },
   {
-   "name": "Xyanide",
+   "name": "Gekido Advance: Kintaro's Revenge",
+   "aliases": [
+    "Gekido"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Gekido Advance: Kintaro's Revenge (Wikipedia Category:N-Gage games (article titles))"
+  },
+  {
+   "name": "Tiger Woods PGA Tour 2005",
    "aliases": [],
    "judge": "heisenbug",
-   "lines": [
-    561
-   ]
+   "evidence": "Tiger Woods PGA Tour 2005 (Wikipedia Category:N-Gage games (article titles))"
+  },
+  {
+   "name": "UEFA Euro 2004",
+   "aliases": [
+    "Euro 2004"
+   ],
+   "judge": "heisenbug",
+   "evidence": "UEFA Euro 2004 (video game) (Wikipedia Category:N-Gage games (article titles))"
+  },
+  {
+   "name": "1000 Heroz",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "1000 Heroz (Wikipedia Category:Video games developed in Finland (article titles))"
   },
   {
    "name": "Angry Birds 2",
    "aliases": [],
    "judge": "npe",
-   "lines": [
-    572
-   ]
+   "evidence": "Angry Birds 2 (Wikipedia Category:Video games developed in Finland (article titles))"
   },
   {
    "name": "Angry Birds Action!",
-   "aliases": [],
+   "aliases": [
+    "Angry Birds Action"
+   ],
    "judge": "heisenbug",
-   "lines": [
-    573
-   ]
+   "evidence": "Angry Birds Action! (Wikipedia Category:Video games developed in Finland (article titles))"
   },
   {
    "name": "Angry Birds Blast",
    "aliases": [],
-   "judge": "heisenbug",
-   "lines": [
-    574
-   ]
+   "judge": "race",
+   "evidence": "Angry Birds Blast (Wikipedia Category:Video games developed in Finland (article titles))"
   },
   {
    "name": "Angry Birds Evolution",
    "aliases": [],
-   "judge": "heisenbug",
-   "lines": [
-    576
-   ]
+   "judge": "race",
+   "evidence": "Angry Birds Evolution (Wikipedia Category:Video games developed in Finland (article titles))"
   },
   {
    "name": "Angry Birds Fight!",
-   "aliases": [],
+   "aliases": [
+    "Angry Birds Fight"
+   ],
    "judge": "heisenbug",
-   "lines": [
-    577
-   ]
+   "evidence": "Angry Birds Fight! (Wikipedia Category:Video games developed in Finland (article titles))"
   },
   {
    "name": "Angry Birds Friends",
    "aliases": [],
    "judge": "race",
-   "lines": [
-    578
-   ]
+   "evidence": "Angry Birds Friends (Wikipedia Category:Video games developed in Finland (article titles))"
   },
   {
    "name": "Angry Birds Island",
    "aliases": [],
    "judge": "heisenbug",
-   "lines": [
-    580
-   ]
+   "evidence": "Angry Birds Island (Wikipedia Category:Video games developed in Finland (article titles))"
   },
   {
    "name": "Angry Birds Journey",
    "aliases": [],
    "judge": "heisenbug",
-   "lines": [
-    581
-   ]
+   "evidence": "Angry Birds Journey (Wikipedia Category:Video games developed in Finland (article titles))"
   },
   {
    "name": "Angry Birds Pop!",
-   "aliases": [],
+   "aliases": [
+    "Angry Birds Pop"
+   ],
    "judge": "race",
-   "lines": [
-    582
-   ]
+   "evidence": "Angry Birds Pop! (Wikipedia Category:Video games developed in Finland (article titles))"
   },
   {
    "name": "Angry Birds Reloaded",
    "aliases": [],
    "judge": "heisenbug",
-   "lines": [
-    583
-   ]
+   "evidence": "Angry Birds Reloaded (Wikipedia Category:Video games developed in Finland (article titles))"
   },
   {
    "name": "Ant Raid",
    "aliases": [],
    "judge": "heisenbug",
-   "lines": [
-    592
-   ]
+   "evidence": "Ant Raid (Wikipedia Category:Video games developed in Finland (article titles))"
   },
   {
    "name": "Antimatter Dimensions",
    "aliases": [],
    "judge": "race",
-   "lines": [
-    593
-   ]
+   "evidence": "Antimatter Dimensions (Wikipedia Category:Video games developed in Finland (article titles))"
   },
   {
    "name": "Azkend",
    "aliases": [],
    "judge": "heisenbug",
-   "lines": [
-    596
-   ]
+   "evidence": "Azkend (Wikipedia Category:Video games developed in Finland (article titles))"
   },
   {
    "name": "Azkend 2: The World Beneath",
@@ -3898,73 +2890,55 @@
     "Azkend 2"
    ],
    "judge": "heisenbug",
-   "lines": [
-    597
-   ]
+   "evidence": "Azkend 2: The World Beneath (Wikipedia Category:Video games developed in Finland (article titles))"
   },
   {
    "name": "Baba Is You",
    "aliases": [],
-   "judge": "race",
-   "lines": [
-    598
-   ]
+   "judge": "leak",
+   "evidence": "Baba Is You (Wikipedia Category:Video games developed in Finland (article titles))"
   },
   {
    "name": "Badland 2",
    "aliases": [],
    "judge": "heisenbug",
-   "lines": [
-    601
-   ]
+   "evidence": "Badland 2 (Wikipedia Category:Video games developed in Finland (article titles))"
   },
   {
    "name": "Battle Bay",
    "aliases": [],
    "judge": "heisenbug",
-   "lines": [
-    604
-   ]
+   "evidence": "Battle Bay (Wikipedia Category:Video games developed in Finland (article titles))"
   },
   {
    "name": "Best Fiends",
    "aliases": [],
    "judge": "race",
-   "lines": [
-    606
-   ]
+   "evidence": "Best Fiends (Wikipedia Category:Video games developed in Finland (article titles))"
   },
   {
    "name": "Boom Beach",
    "aliases": [],
    "judge": "leak",
-   "lines": [
-    609
-   ]
+   "evidence": "Boom Beach (Wikipedia Category:Video games developed in Finland (article titles))"
   },
   {
    "name": "Brawl Stars",
    "aliases": [],
    "judge": "leak",
-   "lines": [
-    611
-   ]
+   "evidence": "Brawl Stars (Wikipedia Category:Video games developed in Finland (article titles))"
   },
   {
    "name": "Clash Royale",
    "aliases": [],
    "judge": "npe",
-   "lines": [
-    620
-   ]
+   "evidence": "Clash Royale (Wikipedia Category:Video games developed in Finland (article titles))"
   },
   {
    "name": "Clash of Clans",
    "aliases": [],
    "judge": "npe",
-   "lines": [
-    621
-   ]
+   "evidence": "Clash of Clans (Wikipedia Category:Video games developed in Finland (article titles))"
   },
   {
    "name": "Crayon Physics Deluxe",
@@ -3972,149 +2946,127 @@
     "Crayon Physics"
    ],
    "judge": "race",
-   "lines": [
-    626
-   ]
+   "evidence": "Crayon Physics Deluxe (Wikipedia Category:Video games developed in Finland (article titles))"
   },
   {
    "name": "Critical Ops",
    "aliases": [],
    "judge": "race",
-   "lines": [
-    628
-   ]
+   "evidence": "Critical Ops (Wikipedia Category:Video games developed in Finland (article titles))"
   },
   {
-   "name": "De Blob",
+   "name": "de Blob",
    "aliases": [],
-   "judge": "heisenbug",
-   "lines": [
-    632
-   ]
+   "judge": "race",
+   "evidence": "De Blob (Wikipedia Category:Video games developed in Finland (article titles))"
   },
   {
    "name": "Death Rally",
    "aliases": [],
+   "judge": "race",
+   "evidence": "Death Rally (Wikipedia Category:Video games developed in Finland (article titles))"
+  },
+  {
+   "name": "Distraint",
+   "aliases": [],
    "judge": "heisenbug",
-   "lines": [
-    634
-   ]
+   "evidence": "Distraint (video game) (Wikipedia Category:Video games developed in Finland (article titles))"
   },
   {
    "name": "DrawRace",
    "aliases": [],
    "judge": "heisenbug",
-   "lines": [
-    640
-   ]
+   "evidence": "DrawRace (Wikipedia Category:Video games developed in Finland (article titles))"
   },
   {
    "name": "DrawRace 2",
    "aliases": [],
    "judge": "heisenbug",
-   "lines": [
-    641
-   ]
+   "evidence": "DrawRace 2 (Wikipedia Category:Video games developed in Finland (article titles))"
   },
   {
    "name": "Everdale",
    "aliases": [],
-   "judge": "heisenbug",
-   "lines": [
-    650
-   ]
+   "judge": "race",
+   "evidence": "Everdale (Wikipedia Category:Video games developed in Finland (article titles))"
   },
   {
    "name": "Furmins",
    "aliases": [],
    "judge": "heisenbug",
-   "lines": [
-    660
-   ]
+   "evidence": "Furmins (Wikipedia Category:Video games developed in Finland (article titles))"
+  },
+  {
+   "name": "Furry Legends",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Furry Legends (Wikipedia Category:Video games developed in Finland (article titles))"
   },
   {
    "name": "Habbo",
    "aliases": [
     "Habbo Hotel"
    ],
-   "judge": "race",
-   "lines": [
-    666
-   ]
+   "judge": "leak",
+   "evidence": "Habbo (Wikipedia Category:Video games developed in Finland (article titles))"
   },
   {
    "name": "Hay Day",
    "aliases": [],
    "judge": "leak",
-   "lines": [
-    668
-   ]
+   "evidence": "Hay Day (Wikipedia Category:Video games developed in Finland (article titles))"
   },
   {
    "name": "Hungribles",
    "aliases": [],
    "judge": "heisenbug",
-   "lines": [
-    671
-   ]
+   "evidence": "Hungribles (Wikipedia Category:Video games developed in Finland (article titles))"
   },
   {
-   "name": "iAssociate",
+   "name": "IAssociate",
    "aliases": [],
    "judge": "heisenbug",
-   "lines": [
-    672
-   ]
+   "evidence": "IAssociate (Wikipedia Category:Video games developed in Finland (article titles))"
   },
   {
    "name": "Icebreaker: A Viking Voyage",
-   "aliases": [],
+   "aliases": [
+    "Icebreaker"
+   ],
    "judge": "heisenbug",
-   "lines": [
-    673
-   ]
+   "evidence": "Icebreaker: A Viking Voyage (Wikipedia Category:Video games developed in Finland (article titles))"
   },
   {
    "name": "Jolly Jam",
    "aliases": [],
    "judge": "heisenbug",
-   "lines": [
-    677
-   ]
+   "evidence": "Jolly Jam (Wikipedia Category:Video games developed in Finland (article titles))"
   },
   {
    "name": "Juice Cubes",
    "aliases": [],
    "judge": "heisenbug",
-   "lines": [
-    679
-   ]
+   "evidence": "Juice Cubes (Wikipedia Category:Video games developed in Finland (article titles))"
   },
   {
    "name": "Jydge",
    "aliases": [],
    "judge": "heisenbug",
-   "lines": [
-    680
-   ]
+   "evidence": "Jydge (Wikipedia Category:Video games developed in Finland (article titles))"
   },
   {
    "name": "Knights of Pen & Paper 2",
    "aliases": [
-    "Knights of Pen and Paper"
+    "Knights of Pen and Paper 2"
    ],
-   "judge": "heisenbug",
-   "lines": [
-    683
-   ]
+   "judge": "race",
+   "evidence": "Knights of Pen & Paper 2 (Wikipedia Category:Video games developed in Finland (article titles))"
   },
   {
    "name": "Legend of Grimrock",
    "aliases": [],
    "judge": "race",
-   "lines": [
-    688
-   ]
+   "evidence": "Legend of Grimrock (Wikipedia Category:Video games developed in Finland (article titles))"
   },
   {
    "name": "Love Rocks Starring Shakira",
@@ -4122,33 +3074,31 @@
     "Love Rocks"
    ],
    "judge": "heisenbug",
-   "lines": [
-    694
-   ]
+   "evidence": "Love Rocks Starring Shakira (Wikipedia Category:Video games developed in Finland (article titles))"
+  },
+  {
+   "name": "Max Payne",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Max Payne (video game) (Wikipedia Category:Video games developed in Finland (article titles))"
   },
   {
    "name": "Merge Mansion",
    "aliases": [],
    "judge": "race",
-   "lines": [
-    701
-   ]
+   "evidence": "Merge Mansion (Wikipedia Category:Video games developed in Finland (article titles))"
   },
   {
    "name": "Minigore",
    "aliases": [],
    "judge": "heisenbug",
-   "lines": [
-    702
-   ]
+   "evidence": "Minigore (Wikipedia Category:Video games developed in Finland (article titles))"
   },
   {
    "name": "Monster Trucks Nitro",
    "aliases": [],
    "judge": "heisenbug",
-   "lines": [
-    703
-   ]
+   "evidence": "Monster Trucks Nitro (Wikipedia Category:Video games developed in Finland (article titles))"
   },
   {
    "name": "Need for Speed: Carbon",
@@ -4156,17 +3106,19 @@
     "NFS Carbon"
    ],
    "judge": "race",
-   "lines": [
-    707
-   ]
+   "evidence": "Need for Speed: Carbon (Wikipedia Category:Video games developed in Finland (article titles))"
+  },
+  {
+   "name": "Neon Chrome",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Neon Chrome (Wikipedia Category:Video games developed in Finland (article titles))"
   },
   {
    "name": "Nibblers",
    "aliases": [],
    "judge": "heisenbug",
-   "lines": [
-    711
-   ]
+   "evidence": "Nibblers (video game) (Wikipedia Category:Video games developed in Finland (article titles))"
   },
   {
    "name": "Nutty Fluffies Rollercoaster",
@@ -4174,9 +3126,7 @@
     "Nutty Fluffies"
    ],
    "judge": "heisenbug",
-   "lines": [
-    717
-   ]
+   "evidence": "Nutty Fluffies Rollercoaster (Wikipedia Category:Video games developed in Finland (article titles))"
   },
   {
    "name": "Oceanhorn 2: Knights of the Lost Realm",
@@ -4184,9 +3134,7 @@
     "Oceanhorn 2"
    ],
    "judge": "heisenbug",
-   "lines": [
-    718
-   ]
+   "evidence": "Oceanhorn 2: Knights of the Lost Realm (Wikipedia Category:Video games developed in Finland (article titles))"
   },
   {
    "name": "Oceanhorn: Monster of Uncharted Seas",
@@ -4194,41 +3142,25 @@
     "Oceanhorn"
    ],
    "judge": "race",
-   "lines": [
-    719
-   ]
+   "evidence": "Oceanhorn 2: Knights of the Lost Realm (Wikipedia Category:Video games developed in Finland (article titles))"
   },
   {
    "name": "Pako 2",
    "aliases": [],
    "judge": "heisenbug",
-   "lines": [
-    723
-   ]
+   "evidence": "Pako 2 (Wikipedia Category:Video games developed in Finland (article titles))"
   },
   {
    "name": "Pako Caravan",
    "aliases": [],
    "judge": "heisenbug",
-   "lines": [
-    724
-   ]
+   "evidence": "Pako Caravan (Wikipedia Category:Video games developed in Finland (article titles))"
   },
   {
    "name": "Plunder Pirates",
    "aliases": [],
    "judge": "heisenbug",
-   "lines": [
-    732
-   ]
-  },
-  {
-   "name": "Retry",
-   "aliases": [],
-   "judge": "heisenbug",
-   "lines": [
-    746
-   ]
+   "evidence": "Plunder Pirates (Wikipedia Category:Video games developed in Finland (article titles))"
   },
   {
    "name": "Rimelands: Hammer of Thor",
@@ -4236,43 +3168,39 @@
     "Rimelands"
    ],
    "judge": "heisenbug",
-   "lines": [
-    749
-   ]
+   "evidence": "Rimelands: Hammer of Thor (Wikipedia Category:Video games developed in Finland (article titles))"
   },
   {
    "name": "Shadow Cities",
    "aliases": [],
    "judge": "heisenbug",
-   "lines": [
-    758
-   ]
+   "evidence": "Shadow Cities (Wikipedia Category:Video games developed in Finland (article titles))"
   },
   {
    "name": "Sky Punks",
    "aliases": [],
    "judge": "heisenbug",
-   "lines": [
-    763
-   ]
+   "evidence": "Sky Punks (Wikipedia Category:Video games developed in Finland (article titles))"
   },
   {
-   "name": "Sonic Rumble Party",
+   "name": "Sonic Rumble",
    "aliases": [
-    "Sonic Rumble"
+    "Sonic Rumble Party"
    ],
    "judge": "race",
-   "lines": [
-    768
-   ]
+   "evidence": "Sonic Rumble Party (Wikipedia Category:Video games developed in Finland (article titles))"
   },
   {
    "name": "Soosiz",
    "aliases": [],
    "judge": "heisenbug",
-   "lines": [
-    769
-   ]
+   "evidence": "Soosiz (Wikipedia Category:Video games developed in Finland (article titles))"
+  },
+  {
+   "name": "South Park 10: The Game",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "South Park 10: The Game (Wikipedia Category:Video games developed in Finland (article titles))"
   },
   {
    "name": "South Park: Phone Destroyer",
@@ -4280,33 +3208,25 @@
     "Phone Destroyer"
    ],
    "judge": "race",
-   "lines": [
-    771
-   ]
+   "evidence": "South Park: Phone Destroyer (Wikipedia Category:Video games developed in Finland (article titles))"
   },
   {
    "name": "Squad Busters",
    "aliases": [],
    "judge": "race",
-   "lines": [
-    774
-   ]
+   "evidence": "Squad Busters (Wikipedia Category:Video games developed in Finland (article titles))"
   },
   {
    "name": "Swordigo",
    "aliases": [],
-   "judge": "heisenbug",
-   "lines": [
-    785
-   ]
+   "judge": "race",
+   "evidence": "Swordigo (Wikipedia Category:Video games developed in Finland (article titles))"
   },
   {
    "name": "The Croods",
    "aliases": [],
    "judge": "heisenbug",
-   "lines": [
-    789
-   ]
+   "evidence": "The Croods (video game) (Wikipedia Category:Video games developed in Finland (article titles))"
   },
   {
    "name": "The Walking Dead: No Man's Land",
@@ -4314,233 +3234,125 @@
     "No Man's Land"
    ],
    "judge": "race",
-   "lines": [
-    794
-   ]
+   "evidence": "The Walking Dead: No Man's Land (Wikipedia Category:Video games developed in Finland (article titles))"
   },
   {
    "name": "Tiny Thief",
    "aliases": [],
    "judge": "heisenbug",
-   "lines": [
-    795
-   ]
+   "evidence": "Tiny Thief (Wikipedia Category:Video games developed in Finland (article titles))"
   },
   {
    "name": "Tower Bloxx",
    "aliases": [],
    "judge": "race",
-   "lines": [
-    797
-   ]
+   "evidence": "Tower Bloxx (Wikipedia Category:Video games developed in Finland (article titles))"
   },
   {
    "name": "Trials Frontier",
    "aliases": [],
-   "judge": "heisenbug",
-   "lines": [
-    802,
-    1104
-   ]
+   "judge": "race",
+   "evidence": "Trials Frontier (Wikipedia Category:Video games developed in Finland (article titles))"
   },
   {
    "name": "Turbo Dismount",
    "aliases": [],
    "judge": "race",
-   "lines": [
-    813
-   ]
-  },
-  {
-   "name": "Unstoppable Gorg",
-   "aliases": [],
-   "judge": "heisenbug",
-   "lines": [
-    816
-   ]
+   "evidence": "Turbo Dismount (Wikipedia Category:Video games developed in Finland (article titles))"
   },
   {
    "name": "Word Monsters",
    "aliases": [],
    "judge": "heisenbug",
-   "lines": [
-    823
-   ]
+   "evidence": "Word Monsters (Wikipedia Category:Video games developed in Finland (article titles))"
   },
   {
    "name": "Zen Bound",
    "aliases": [],
    "judge": "heisenbug",
-   "lines": [
-    826
-   ]
+   "evidence": "Zen Bound (Wikipedia Category:Video games developed in Finland (article titles))"
   },
   {
    "name": "Bejeweled Blitz",
    "aliases": [],
    "judge": "leak",
-   "lines": [
-    840
-   ]
+   "evidence": "Bejeweled Blitz (Wikipedia Category:Video game franchises introduced in 2000 (article titles))"
   },
   {
    "name": "Bejeweled Stars",
    "aliases": [],
    "judge": "heisenbug",
-   "lines": [
-    841
-   ]
+   "evidence": "Bejeweled Stars (Wikipedia Category:Video game franchises introduced in 2000 (article titles))"
   },
   {
    "name": "Big Buck Hunter",
    "aliases": [],
    "judge": "race",
-   "lines": [
-    844
-   ]
+   "evidence": "Big Buck Hunter (Wikipedia Category:Video game franchises introduced in 2000 (article titles))"
   },
   {
    "name": "Deus Ex Go",
    "aliases": [],
-   "judge": "heisenbug",
-   "lines": [
-    864
-   ]
+   "judge": "race",
+   "evidence": "Deus Ex Go (Wikipedia Category:Video game franchises introduced in 2000 (article titles))"
   },
   {
    "name": "Deus Ex: The Fall",
    "aliases": [],
    "judge": "race",
-   "lines": [
-    869
-   ]
-  },
-  {
-   "name": "Empire: Total War",
-   "aliases": [],
-   "judge": "race",
-   "lines": [
-    876
-   ]
-  },
-  {
-   "name": "F1",
-   "aliases": [],
-   "judge": "race",
-   "lines": [
-    882
-   ]
+   "evidence": "Deus Ex: The Fall (Wikipedia Category:Video game franchises introduced in 2000 (article titles))"
   },
   {
    "name": "F1 2009",
    "aliases": [],
    "judge": "heisenbug",
-   "lines": [
-    885
-   ]
+   "evidence": "F1 2009 (video game) (Wikipedia Category:Video game franchises introduced in 2000 (article titles))"
   },
   {
    "name": "F1 2011",
    "aliases": [],
    "judge": "heisenbug",
-   "lines": [
-    887
-   ]
+   "evidence": "F1 2011 (video game) (Wikipedia Category:Video game franchises introduced in 2000 (article titles))"
   },
   {
-   "name": "F1 2016",
+   "name": "F1 Race Stars",
    "aliases": [],
    "judge": "heisenbug",
-   "lines": [
-    892
-   ]
-  },
-  {
-   "name": "F1 Manager",
-   "aliases": [],
-   "judge": "heisenbug",
-   "lines": [
-    904
-   ]
+   "evidence": "F1 Race Stars (Wikipedia Category:Video game franchises introduced in 2000 (article titles))"
   },
   {
    "name": "Medieval II: Total War",
    "aliases": [
-    "Medieval 2 Total War"
+    "Medieval 2: Total War"
    ],
    "judge": "race",
-   "lines": [
-    947
-   ]
-  },
-  {
-   "name": "Medieval II: Total War: Kingdoms",
-   "aliases": [],
-   "judge": "heisenbug",
-   "lines": [
-    948
-   ]
-  },
-  {
-   "name": "NHL 2K",
-   "aliases": [],
-   "judge": "heisenbug",
-   "lines": [
-    958,
-    960
-   ]
-  },
-  {
-   "name": "NHL 2K11",
-   "aliases": [],
-   "judge": "heisenbug",
-   "lines": [
-    962
-   ]
+   "evidence": "Medieval II: Total War (Wikipedia Category:Video game franchises introduced in 2000 (article titles))"
   },
   {
    "name": "One Piece Bounty Rush",
-   "aliases": [
-    "Bounty Rush"
-   ],
+   "aliases": [],
    "judge": "race",
-   "lines": [
-    973
-   ]
+   "evidence": "One Piece Bounty Rush (Wikipedia Category:Video game franchises introduced in 2000 (article titles))"
   },
   {
    "name": "One Piece Treasure Cruise",
-   "aliases": [
-    "Treasure Cruise"
-   ],
-   "judge": "race",
-   "lines": [
-    976
-   ]
-  },
-  {
-   "name": "Project Gotham Racing",
    "aliases": [],
-   "judge": "heisenbug",
-   "lines": [
-    1005
-   ]
+   "judge": "race",
+   "evidence": "One Piece Treasure Cruise (Wikipedia Category:Video game franchises introduced in 2000 (article titles))"
   },
   {
    "name": "Rome: Total War",
-   "aliases": [],
+   "aliases": [
+    "Rome Total War"
+   ],
    "judge": "leak",
-   "lines": [
-    1013
-   ]
+   "evidence": "Rome: Total War (Wikipedia Category:Video game franchises introduced in 2000 (article titles))"
   },
   {
    "name": "Rome: Total War: Alexander",
    "aliases": [],
    "judge": "heisenbug",
-   "lines": [
-    1014
-   ]
+   "evidence": "Rome: Total War: Alexander (Wikipedia Category:Video game franchises introduced in 2000 (article titles))"
   },
   {
    "name": "Rome: Total War: Barbarian Invasion",
@@ -4548,211 +3360,57 @@
     "Barbarian Invasion"
    ],
    "judge": "race",
-   "lines": [
-    1015
-   ]
-  },
-  {
-   "name": "SSX",
-   "aliases": [],
-   "judge": "race",
-   "lines": [
-    1021
-   ]
-  },
-  {
-   "name": "The Sims",
-   "aliases": [],
-   "judge": "npe",
-   "lines": [
-    1062
-   ]
+   "evidence": "Rome: Total War: Barbarian Invasion (Wikipedia Category:Video game franchises introduced in 2000 (article titles))"
   },
   {
    "name": "The Sims 2: Castaway",
-   "aliases": [],
+   "aliases": [
+    "The Sims 2 Castaway"
+   ],
    "judge": "heisenbug",
-   "lines": [
-    1068
-   ]
+   "evidence": "The Sims 2: Castaway (Wikipedia Category:Video game franchises introduced in 2000 (article titles))"
   },
   {
    "name": "The Sims Mobile",
-   "aliases": [],
+   "aliases": [
+    "Sims Mobile"
+   ],
    "judge": "leak",
-   "lines": [
-    1075
-   ]
+   "evidence": "The Sims Mobile (Wikipedia Category:Video game franchises introduced in 2000 (article titles))"
   },
   {
    "name": "Total War Battles: Shogun",
    "aliases": [],
    "judge": "heisenbug",
-   "lines": [
-    1087
-   ]
+   "evidence": "Total War Battles: Shogun (Wikipedia Category:Video game franchises introduced in 2000 (article titles))"
   },
   {
    "name": "WWE 2K",
    "aliases": [],
    "judge": "race",
-   "lines": [
-    1115,
-    1116
-   ]
+   "evidence": "WWE 2K (Wikipedia Category:Video game franchises introduced in 2000 (article titles))"
   },
   {
    "name": "WWE Immortals",
    "aliases": [],
    "judge": "race",
-   "lines": [
-    1135
-   ]
+   "evidence": "WWE Immortals (Wikipedia Category:Video game franchises introduced in 2000 (article titles))"
   },
   {
    "name": "WWE SuperCard",
    "aliases": [],
    "judge": "race",
-   "lines": [
-    1149
-   ]
+   "evidence": "WWE SuperCard (Wikipedia Category:Video game franchises introduced in 2000 (article titles))"
   }
  ],
- "drop": {
-  "out-of-scope": [
-   501,
-   514,
-   534,
-   543,
-   547,
-   552,
-   553,
-   "562-569",
-   591,
-   594,
-   595,
-   "602-603",
-   605,
-   607,
-   612,
-   "615-619",
-   "622-624",
-   "629-631",
-   633,
-   "635-639",
-   "642-649",
-   "651-659",
-   "661-663",
-   665,
-   667,
-   "674-676",
-   678,
-   "681-682",
-   "684-687",
-   "689-690",
-   "692-693",
-   "695-700",
-   "704-706",
-   "708-710",
-   "712-716",
-   "720-722",
-   "727-731",
-   "733-743",
-   745,
-   "747-748",
-   "750-753",
-   "755-757",
-   "759-762",
-   770,
-   772,
-   "776-784",
-   "786-788",
-   "790-793",
-   "798-801",
-   803,
-   "805-812",
-   "814-815",
-   "817-822",
-   824,
-   825,
-   827,
-   828,
-   829,
-   831,
-   832,
-   834,
-   835,
-   "845-847",
-   "849-863",
-   "865-868",
-   "870-875",
-   "877-881",
-   883,
-   884,
-   886,
-   "888-891",
-   "893-903",
-   "905-920",
-   "922-924",
-   "928-938",
-   940,
-   941,
-   943,
-   945,
-   946,
-   "949-957",
-   959,
-   961,
-   "963-972",
-   974,
-   975,
-   "977-1004",
-   "1006-1012",
-   "1016-1020",
-   "1022-1025",
-   "1027-1033",
-   "1037-1055",
-   "1058-1061",
-   1063,
-   "1065-1067",
-   1070,
-   1072,
-   "1076-1086",
-   "1088-1103",
-   "1105-1108",
-   "1110-1114",
-   "1117-1129",
-   "1131-1134",
-   "1136-1148",
-   "1150-1192"
-  ],
-  "not-a-kind": [
-   830,
-   833,
-   843,
-   925,
-   927,
-   939,
-   942,
-   944,
-   1109
-  ],
-  "noise": [
-   625,
-   1034,
-   1035,
-   1056,
-   1057
-  ]
- },
  "womm_candidates": [
   "Space Impact",
-  "Doodle Jump",
-  "Snake II"
+  "Snake II",
+  "Bounce"
  ],
  "bitflip_candidates": [
-  "Tower Bloxx",
   "BotFighters",
-  "Snakes Subsonic"
+  "Monty Python's Cow Tossing",
+  "Tower Bloxx"
  ]
 }

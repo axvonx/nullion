@@ -172,11 +172,97 @@ Bit Flip:
 | search | pending |  |
 | report | pending |  |
 
+## cs-book
+_Name a famous book about computer science or programming_
+
+Works on my machine:
+- [ ] Structure and Interpretation of Computer Programs
+- [ ] Compilers: Principles, Techniques, and Tools
+- [ ] The Mythical Man-Month
+- [ ] Gödel, Escher, Bach
+- [ ] other: 
+
+Bit Flip:
+- [ ] The Preparation of Programs for an Electronic Digital Computer
+- [ ] A Commentary on the UNIX Operating System
+- [ ] Why's (poignant) Guide to Ruby
+- [ ] Jewels of Stringology
+- [ ] Calendrical Calculations
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 51 |
+| harvest | done | 0 |
+| filter | done | 128 |
+| compare | done | 0 |
+| escalate | done | 11 |
+| merge | done | 47 |
+| aliases | done | 27 |
+| recall | failed | 23 |
+| links | pending |  |
+| precision | pending |  |
+| search | pending |  |
+| report | pending |  |
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-12-25 11:44 UTC (Sonnet; its 67 unsure to Opus, which answered 61; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (11): A Discipline of Programming, The Annotated Turing, The Design of the UNIX Operating System, Superintelligence: Paths, Dangers, Strategies, Computer Power and Human Reason, Cybernetics: Or Control and Communication in the Animal and the Machine, The Elements of Computing Systems, Algorithms to Live By, Computer Lib/Dream Machines, The Computer and the Brain, Fluid Concepts and Creative Analogies.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/cs-book.md: 58.
+- Left for you in the Inbox: 6 (6 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+## cs-book
+_Name a famous book about computer science or programming_
+
+Works on my machine:
+- [ ] Structure and Interpretation of Computer Programs
+- [ ] Compilers: Principles, Techniques, and Tools
+- [ ] The Mythical Man-Month
+- [ ] Gödel, Escher, Bach
+- [ ] other: 
+
+Bit Flip:
+- [ ] The Preparation of Programs for an Electronic Digital Computer
+- [ ] A Commentary on the UNIX Operating System
+- [ ] Why's (poignant) Guide to Ruby
+- [ ] Jewels of Stringology
+- [ ] Calendrical Calculations
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 51 |
+| harvest | done | 0 |
+| filter | done | 128 |
+| compare | done | 0 |
+| escalate | done | 11 |
+| merge | done | 47 |
+| aliases | done | 20 |
+| recall | failed | 27 |
+| links | done | 0 |
+| precision | pending |  |
+| search | done | 1 |
+| report | pending |  |
+
 ## Pipeline report
 
-Generated 2026-12-25 05:50 UTC by scripts/bank/pipeline.py (stages built by pipeline v1). Status stays `draft`: approval is the owner's call.
+Generated 2026-12-25 11:48 UTC by scripts/bank/pipeline.py (stages built by pipeline v1). Status stays `draft`: approval is the owner's call.
 
-**INCOMPLETE RUN: stage recall failed: GATE FAILED: head recall: head 23/34 well-known probe answers playable (68%, bar 80% for claude-sonnet-5-5); all depths 72/146 (49%); 74 Inbox-only, 0 added to the Inbox; misses: A Discipline of Programming, The Science of Programming, The Annotated Turing, Data Structures and Algorithms, The Design**
+**INCOMPLETE RUN: stage recall failed: GATE FAILED: head recall: head 25/34 well-known probe answers playable (74%, bar 80% for claude-sonnet-5-5); all depths 84/154 (55%); 69 Inbox-only, 1 added to the Inbox; misses: The Science of Programming, Data Structures and Algorithms, The Design and Analysis of Computer Algorithms, Information T**
 
 Needs a human look:
 - scripts/bank/plans/cs-book.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)
@@ -188,8 +274,8 @@ Needs a human look:
 |---|---|---|
 | filter kept | PASS | pass A kept 113, pass B kept 116 of 1159 harvested lines |
 | obvious coverage | PASS | 37/37 obvious answers accepted |
-| head recall | FAIL | head 23/34 well-known probe answers playable (68%, bar 80% for claude-sonnet-5-5); all depths 72/146 (49%); 74 Inbox-only, 0 added to the Inbox; misses: A Discipline of Programming, The Science of Programming, The Annotated Turing, Data Structures and Algorithms, The Design and Analysis of Computer Algorithms, Information Theory, Inference, and Learning Algorithms, Purely Functional Data Structures, Computability and Logic, Computer Networks, Engineering a Compiler, Modern Compiler Implementation in ML, Advanced Compiler Design and Implementation ... (design/recall/cs-book-probe.md): below 80%; promote the Inbox lines into tiers (or fix the plan's sources), then rerun with --from recall |
-| answer count | PASS | 138 tiered answers (roadmap admission test: at least 40) |
+| head recall | FAIL | head 25/34 well-known probe answers playable (74%, bar 80% for claude-sonnet-5-5); all depths 84/154 (55%); 69 Inbox-only, 1 added to the Inbox; misses: The Science of Programming, Data Structures and Algorithms, The Design and Analysis of Computer Algorithms, Information Theory, Inference, and Learning Algorithms, Purely Functional Data Structures, Computability and Logic, Computer Networks, Engineering a Compiler, Modern Compiler Implementation in ML, Advanced Compiler Design and Implementation, Computer Networking: A Top-Down Approach, Structured Computer Organization ... (design/recall/cs-book-probe.md): below 80%; promote the Inbox lines into tiers (or fix the plan's sources), then rerun with --from recall |
+| answer count | PASS | 150 tiered answers (roadmap admission test: at least 40) |
 | overlap with existing categories | PASS | no existing category shares 10% of its answers |
 | picks (owner) | PASS | 1 Bit Flip, 1 Works on my machine in the file; approval needs exactly 1 Bit Flip (Works on my machine: none or more): choose from the shortlists below |
 | source kinds the card promises | PASS | every promised kind has a source, or the card promises none |
@@ -202,13 +288,13 @@ Needs a human look:
 | Works on my machine | 1 | 0 |
 | Null pointer exception | 26 | 26 |
 | Memory leak | 24 | 24 |
-| Race condition | 47 | 47 |
-| Heisenbug | 37 | 37 |
+| Race condition | 52 | 52 |
+| Heisenbug | 44 | 44 |
 | Bit Flip | 1 | 0 |
 
-Inbox (never accepted in play): 75.
+Inbox (never accepted in play): 72.
 
-Source gaps (report only, adopting a source is the owner's call): 94 listed answers the bank lacks; 15 proposed sources exist (design/source-audit/cs-book.md).
+Source gaps (report only, adopting a source is the owner's call): 82 listed answers the bank lacks; 15 proposed sources exist (design/source-audit/cs-book.md).
 
 ### Preliminary picks (confirm or swap)
 
@@ -255,8 +341,8 @@ Bit Flip:
 | compare | done | 0 |
 | escalate | done | 11 |
 | merge | done | 47 |
-| aliases | done | 27 |
-| recall | failed | 23 |
+| aliases | done | 20 |
+| recall | failed | 12 |
 | links | pending |  |
 | precision | pending |  |
 | search | pending |  |

@@ -1,0 +1,252 @@
+{
+ ".NET Passport": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-25"
+  }
+ ],
+ "3D Builder": [
+  {
+   "source": "batch-01.txt line 866",
+   "text": "3D Builder",
+   "under": "Wikipedia page: List of Microsoft software (list entries)",
+   "via": "score-candidates.py (low confidence after escalation)",
+   "when": "2026-12-25"
+  }
+ ],
+ "3D Scan": [
+  {
+   "source": "batch-01.txt line 867",
+   "text": "3D Scan (requires a Kinect for Xbox One sensor)",
+   "under": "Wikipedia page: List of Microsoft software (list entries)",
+   "via": "score-candidates.py (low confidence after escalation)",
+   "when": "2026-12-25"
+  }
+ ],
+ "Age of Empires: World Domination": [
+  {
+   "source": "batch-01.txt line 26",
+   "text": "Age of Empires: World Domination",
+   "under": "Wikipedia Category:Microsoft games (article titles)",
+   "via": "score-candidates.py (low confidence after escalation)",
+   "when": "2026-12-25"
+  }
+ ],
+ "Crimson Skies": [
+  {
+   "source": "batch-01.txt line 120",
+   "text": "Crimson Skies",
+   "under": "Wikipedia Category:Microsoft games (article titles)",
+   "via": "score-candidates.py (low confidence after escalation)",
+   "when": "2026-12-25"
+  },
+  {
+   "source": "batch-01.txt line 121",
+   "text": "Crimson Skies (video game)",
+   "under": "Wikipedia Category:Microsoft games (article titles)",
+   "via": "score-candidates.py (low confidence after escalation)",
+   "when": "2026-12-25"
+  },
+  {
+   "source": "batch-01.txt line 122",
+   "text": "Crimson Skies: High Road to Revenge",
+   "under": "Wikipedia Category:Microsoft games (article titles)",
+   "via": "score-candidates.py (low confidence after escalation)",
+   "when": "2026-12-25"
+  }
+ ],
+ "Deep Zoom": [
+  {
+   "source": "batch-00.txt line 476",
+   "text": "Deep Zoom",
+   "under": "Wikipedia Category:Windows Live (article titles)",
+   "via": "score-candidates.py (low confidence after escalation)",
+   "when": "2026-12-25"
+  }
+ ],
+ "HomeOS": [
+  {
+   "source": "batch-01.txt line 964",
+   "text": "HomeOS",
+   "under": "Wikipedia page: List of Microsoft software (list entries)",
+   "via": "score-candidates.py (low confidence after escalation)",
+   "when": "2026-12-25"
+  }
+ ],
+ "Live Search": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-25"
+  }
+ ],
+ "Live Tiles": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-25"
+  }
+ ],
+ "Make Compatible": [
+  {
+   "source": "batch-00.txt line 729",
+   "text": "Make Compatible",
+   "under": "Wikipedia Category:Windows components (article titles)",
+   "via": "score-candidates.py (low confidence after escalation)",
+   "when": "2026-12-25"
+  }
+ ],
+ "Microsoft Mathematics": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-25"
+  }
+ ],
+ "Microsoft Office Groove": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-25"
+  }
+ ],
+ "Microsoft Photo Story": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-25"
+  }
+ ],
+ "Microsoft Sort": [
+  {
+   "source": "batch-00.txt line 75",
+   "text": "Microsoft Sort",
+   "under": "Wikipedia Category:Discontinued Microsoft products (article titles)",
+   "via": "score-candidates.py (low confidence after escalation)",
+   "when": "2026-12-25"
+  }
+ ],
+ "Microsoft Tag": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-25"
+  }
+ ],
+ "Microsoft Wireless Display Adapter": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-25"
+  }
+ ],
+ "RoundTable": [
+  {
+   "source": "batch-00.txt line 287",
+   "text": "Microsoft RoundTable",
+   "under": "Wikipedia Category:Microsoft hardware (article titles)",
+   "via": "score-candidates.py (low confidence after escalation)",
+   "when": "2026-12-25"
+  }
+ ],
+ "SkiFree": [
+  {
+   "source": "batch-01.txt line 546",
+   "text": "SkiFree",
+   "under": "Wikipedia Category:Microsoft games (article titles)",
+   "via": "score-candidates.py (low confidence after escalation)",
+   "when": "2026-12-25"
+  }
+ ],
+ "SkyDrive": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-25"
+  }
+ ],
+ "Surface Pro (1st generation)": [
+  {
+   "source": "batch-00.txt line 334",
+   "text": "Surface Pro (1st generation)",
+   "under": "Wikipedia Category:Microsoft hardware (article titles)",
+   "via": "score-candidates.py (low confidence after escalation)",
+   "when": "2026-12-25"
+  },
+  {
+   "source": "batch-00.txt line 336",
+   "text": "Surface Pro 10",
+   "under": "Wikipedia Category:Microsoft hardware (article titles)",
+   "via": "score-candidates.py (low confidence after escalation)",
+   "when": "2026-12-25"
+  },
+  {
+   "source": "batch-00.txt line 338",
+   "text": "Surface Pro 2",
+   "under": "Wikipedia Category:Microsoft hardware (article titles)",
+   "via": "score-candidates.py (low confidence after escalation)",
+   "when": "2026-12-25"
+  }
+ ],
+ "Ultra-mobile PC": [
+  {
+   "source": "batch-00.txt line 351",
+   "text": "Ultra-mobile PC",
+   "under": "Wikipedia Category:Microsoft hardware (article titles)",
+   "via": "score-candidates.py (low confidence after escalation)",
+   "when": "2026-12-25"
+  }
+ ],
+ "Visual Studio LightSwitch": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-25"
+  }
+ ],
+ "Windows Defender": [
+  {
+   "source": "batch-01.txt line 1196",
+   "text": "Windows Defender",
+   "under": "Wikipedia page: List of Microsoft software (list entries)",
+   "via": "score-candidates.py (low confidence after escalation)",
+   "when": "2026-12-25"
+  }
+ ],
+ "Windows Defender Application Guard": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-25"
+  }
+ ],
+ "Windows Flip 3D": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-25"
+  }
+ ],
+ "Windows Thin PC": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-25"
+  }
+ ],
+ "Windows Timeline": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-25"
+  }
+ ],
+ "Xbox Live Vision": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-25"
+  }
+ ]
+}

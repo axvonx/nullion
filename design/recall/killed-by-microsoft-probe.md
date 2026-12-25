@@ -1,0 +1,145 @@
+# Head-recall probe: killed-by-microsoft (Name a Microsoft product, service or device that Microsoft has discontinued (any Windows version, app, game, console or gadget))
+
+Head (77 probe answers with >= 1000 monthly Wikipedia views; probe written by claude-sonnet-5-5): 91% playable, bar 80%. All depths: 111 of 125 real probe answers are playable (89%); 0 only in the Inbox; 14 new ones added to the Inbox (1 more the judge was unsure of, not counted); 1 probe answers judged not members (out of scope or not real).
+
+## Misses by sub-kind
+- Apps and consumer software: Microsoft Photo Story, Microsoft Mathematics, Microsoft Office Groove
+- Consoles, devices and gadgets: Microsoft Wireless Display Adapter
+- Developer tools and frameworks: Visual Studio LightSwitch
+- Games and game services: Chip's Challenge, Xbox Live Vision
+- Named features: Live Tiles, Windows Flip 3D, Windows Timeline, Windows Defender Application Guard
+- Online services: SkyDrive, Live Search, .NET Passport, Microsoft Tag
+- Windows and other operating systems: Windows Thin PC
+
+## Inbox only (rejected in play until promoted)
+
+## Judged
+- Windows Thin PC (×1): **to the Inbox** as Windows Thin PC (heisenbug): A locked-down Windows 7 variant for thin clients, no longer sold and past extended support.
+- Microsoft Wireless Display Adapter (×1): **to the Inbox** (judge unsure) as Microsoft Wireless Display Adapter (race): The original adapter was succeeded by the 4K model, and it needs checking whether the line or this name is still sold.
+- SkyDrive (×1): **to the Inbox** as SkyDrive (leak): Microsoft's cloud storage service was renamed OneDrive, so the old name counts.
+- Live Search (×1): **to the Inbox** as Live Search (race): Microsoft's search engine was replaced by Bing in 2009.
+- .NET Passport (×1): **to the Inbox** as .NET Passport (race): The sign-in service was renamed Windows Live ID and later Microsoft account.
+- Microsoft Tag (×1): **to the Inbox** as Microsoft Tag (heisenbug): Microsoft's colour barcode service was shut down in 2015.
+- Microsoft Photo Story (×1): **to the Inbox** as Microsoft Photo Story (heisenbug): A photo slideshow application that Microsoft no longer offers.
+- Microsoft Mathematics (×1): **to the Inbox** as Microsoft Mathematics (heisenbug): Microsoft's educational maths and graphing program has been discontinued.
+- Microsoft Office Groove (×1): **to the Inbox** as Microsoft Office Groove (race): The collaboration app was renamed SharePoint Workspace and later retired.
+- Chip's Challenge (×1): not an answer: It is an Epyx game that Microsoft distributed in an Entertainment Pack but never owned.
+- Xbox Live Vision (×1): **to the Inbox** as Xbox Live Vision (race): The Xbox 360 camera accessory is discontinued.
+- Visual Studio LightSwitch (×1): **to the Inbox** as Visual Studio LightSwitch (race): Microsoft discontinued this rapid application development tool.
+- Live Tiles (×1): **to the Inbox** as Live Tiles (leak): This Start screen and Start menu feature was removed in Windows 11.
+- Windows Flip 3D (×1): **to the Inbox** as Windows Flip 3D (race): The 3D window switcher from Vista and Windows 7 was removed in Windows 8.
+- Windows Timeline (×1): **to the Inbox** as Windows Timeline (race): The activity history feature of Windows 10 was retired and is absent from Windows 11.
+- Windows Defender Application Guard (×1): **to the Inbox** as Windows Defender Application Guard (heisenbug): Microsoft deprecated this browser isolation feature and removed it in Windows 11 24H2.
+
+## Covered
+- Windows XP
+- Windows Vista
+- Windows 7
+- Windows 95
+- MS-DOS
+- Windows Phone
+- Windows 98
+- Windows 2000
+- Windows ME
+- Windows 8
+- Windows 10
+- Windows 3.1
+- Windows NT
+- Windows CE
+- Windows Mobile
+- Windows 8.1
+- Windows RT
+- Windows 10 Mobile
+- Xenix
+- Windows 1.0
+- Windows 2.0
+- Windows for Workgroups
+- Windows Home Server
+- Windows Fundamentals for Legacy PCs
+- Windows Server 2003
+- Zune
+- Xbox 360
+- Kinect
+- Xbox One
+- Microsoft Band
+- Surface RT
+- Surface Duo
+- Nokia Lumia
+- HoloLens
+- SideWinder
+- Microsoft Kin
+- SPOT watch
+- Actimates
+- Microsoft Surface 3
+- Microsoft LifeCam
+- Skype
+- MSN Messenger
+- Hotmail
+- Mixer
+- Groove Music
+- Skype for Business
+- MSN TV
+- Windows Live Spaces
+- Windows Live OneCare
+- Windows Live Mesh
+- MSN Groups
+- Microsoft Kaizala
+- Xbox Fitness
+- Internet Explorer
+- Encarta
+- Microsoft Bob
+- Windows Movie Maker
+- Microsoft Money
+- Microsoft Works
+- Wunderlist
+- Edge Legacy
+- Outlook Express
+- Windows Live Mail
+- Microsoft Security Essentials
+- Atom
+- Microsoft Paint 3D
+- WordPad
+- Sunrise
+- Microsoft Office Picture Manager
+- InfoPath
+- Windows Live Writer
+- Windows Journal
+- Microsoft Expression Web
+- Photosynth
+- 3D Pinball
+- Games for Windows Live
+- Minecraft Earth
+- Project Spark
+- Microsoft Flight
+- Microsoft Entertainment Pack
+- Microsoft Combat Flight Simulator
+- Microsoft Train Simulator
+- Silverlight
+- Visual Basic 6
+- FrontPage
+- XNA
+- Visual SourceSafe
+- Visual FoxPro
+- QBasic
+- Team Foundation Server
+- Xamarin.Forms
+- Visual J++
+- J#
+- Popfly
+- Visual InterDev
+- Microsoft Robotics Developer Studio
+- Visual Studio Online
+- Clippy
+- Cortana
+- Windows Media Center
+- Desktop Gadgets
+- Charms bar
+- Windows Aero
+- Windows Subsystem for Android
+- Windows Mixed Reality
+- Windows SideShow
+- Windows To Go
+- Active Desktop
+- Windows Easy Transfer
+- Windows DVD Maker
+- Windows Meeting Space

@@ -1,0 +1,120 @@
+# Head-recall probe: cdn (Name a CDN (content delivery network) provider or service)
+
+Head (8 probe answers with >= 1000 monthly Wikipedia views; probe written by claude-sonnet-5-5): 100% playable, bar 80%. All depths: 61 of 88 real probe answers are playable (69%); 0 only in the Inbox; 27 new ones added to the Inbox (5 more the judge was unsure of, not counted); 12 probe answers judged not members (out of scope or not real).
+
+## Misses by sub-kind
+- cloud-provider CDN products: Oracle Cloud CDN, IBM Cloud CDN, Azure CDN from Verizon, Azure CDN from Akamai, Google Media CDN, Amazon CloudFront Functions CDN, Selectel CDN, UCloud CDN, Qiniu CDN, Upyun
+- commercial CDN providers: Section.io, Fastly Compute CDN, Telefonica CDN, Zenlayer CDN, Edgecast Uplynk, Cedexis, Conversant CDN
+- in-house content delivery networks: Microsoft Connected Cache, Akamai NetSession, Amazon Prime Video CDN, YouTube CDN, Twitch CDN, Blizzard CDN, Xbox Live CDN, PlayStation CDN, Epic Games CDN, Disney Streaming CDN, Edge Connect Twitter, AT&T CDN, Telia CDN, Riot Games Patcher CDN
+- public library and free CDNs: jQuery CDN, Skypack, esm.sh, Yandex CDN libraries, Staticfile CDN, BootCDN, cdnjs.com, Cloudflare cdnjs, Statically, Fontawesome CDN, jspm CDN, CDNJS China, Polyfill.io, WordPress.com Photon, Mozilla CDN
+
+## Inbox only (rejected in play until promoted)
+
+## Judged
+- Section.io (×1): **to the Inbox** as Section.io (heisenbug): Section sold a Varnish-based developer CDN and edge delivery service.
+- Fastly Compute CDN (×1): not an answer: Fastly Compute is an edge compute product, not a CDN, like the excluded Cloudflare Workers.
+- Telefonica CDN (×1): **to the Inbox** as Telefónica CDN (heisenbug): Telefónica has operated and sold its own CDN service.
+- Zenlayer CDN (×1): **to the Inbox** as Zenlayer CDN (heisenbug): Zenlayer is an edge cloud provider that sells CDN service.
+- Edgecast Uplynk (×1): not an answer: Uplynk is a video streaming and encoding platform, not a CDN.
+- Cedexis (×1): not an answer: Cedexis was a multi-CDN traffic steering and load-balancing service, not a CDN itself.
+- Conversant CDN (×1): **to the Inbox** as Conversant CDN (heisenbug): Singapore-based Conversant sold CDN services.
+- Oracle Cloud CDN (×1): **to the Inbox** (judge unsure) as Oracle Cloud CDN (race): It is unclear whether Oracle has offered a distinct CDN product under this name.
+- IBM Cloud CDN (×1): **to the Inbox** as IBM Cloud CDN (race): IBM Cloud has offered a named CDN product built on Akamai.
+- Azure CDN from Verizon (×1): **to the Inbox** as Azure CDN from Verizon (race): It was a documented Azure CDN tier running on Verizon's Edgecast network.
+- Azure CDN from Akamai (×1): **to the Inbox** as Azure CDN from Akamai (race): It was a documented Azure CDN tier running on Akamai's network.
+- Google Media CDN (×1): **to the Inbox** as Media CDN (race): Media CDN is Google Cloud's CDN product for media delivery.
+- Amazon CloudFront Functions CDN (×1): not an answer: CloudFront Functions is an edge compute feature, not a CDN, like the excluded Lambda@Edge.
+- Selectel CDN (×1): **to the Inbox** as Selectel CDN (heisenbug): Russian provider Selectel sells a CDN service.
+- UCloud CDN (×1): **to the Inbox** as UCloud CDN (heisenbug): Chinese cloud provider UCloud sells a named CDN product.
+- Qiniu CDN (×1): **to the Inbox** as Qiniu CDN (heisenbug): Qiniu is a Chinese provider that sells CDN service.
+- Upyun (×1): **to the Inbox** as Upyun (heisenbug): Upyun is a Chinese CDN and cloud storage provider.
+- jQuery CDN (×1): **to the Inbox** as jQuery CDN (leak): It is the official public library CDN at code.jquery.com.
+- Skypack (×1): **to the Inbox** as Skypack (race): Skypack was a public CDN serving npm packages as ES modules.
+- esm.sh (×1): **to the Inbox** as esm.sh (race): esm.sh is a public CDN for npm packages as ES modules.
+- Yandex CDN libraries (×1): **to the Inbox** as Yandex Hosted Libraries (heisenbug): Yandex has hosted popular JavaScript libraries on a public CDN.
+- Staticfile CDN (×1): **to the Inbox** as Staticfile CDN (heisenbug): Staticfile is a Chinese public library CDN.
+- BootCDN (×1): **to the Inbox** as BootCDN (heisenbug): BootCDN is a Chinese public CDN for front-end libraries.
+- cdnjs.com (×1): the model's name 'cdnjs' is already in the bank: It is the cdnjs public library CDN written with its site domain.
+- Cloudflare cdnjs (×1): the model's name 'cdnjs' is already in the bank: cdnjs is the public library CDN run with Cloudflare.
+- Statically (×1): **to the Inbox** as Statically (race): Statically is a free public CDN for open-source files, images and static assets.
+- Fontawesome CDN (×1): **to the Inbox** as Font Awesome CDN (leak): Font Awesome offers a named CDN that serves its icon library.
+- jspm CDN (×1): **to the Inbox** as jspm CDN (heisenbug): jspm runs a public CDN that serves npm packages as JavaScript modules.
+- CDNJS China (×1): **to the Inbox** (judge unsure) as CDNJS China (heisenbug): I cannot confirm a distinct CDN or mirror service under this name.
+- Polyfill.io (×1): **to the Inbox** as Polyfill.io (race): It was a public service delivering JavaScript polyfills over a CDN.
+- WordPress.com Photon (×1): **to the Inbox** as Photon (heisenbug): Photon is Automattic's image CDN for WordPress.com and Jetpack sites.
+- Mozilla CDN (×1): **to the Inbox** (judge unsure) as Mozilla CDN (heisenbug): Mozilla serves assets from CDN hostnames, but it is unclear whether this is a documented named CDN.
+- Microsoft Connected Cache (×1): **to the Inbox** as Microsoft Connected Cache (heisenbug): It is Microsoft's documented content cache network for delivering updates and apps from near the user.
+- Akamai NetSession (×1): **to the Inbox** as Akamai NetSession (heisenbug): NetSession is the peer-assisted delivery client that formed part of Akamai's CDN offering.
+- Amazon Prime Video CDN (×1): not an answer: Prime Video is a streaming service with no separately named, documented CDN product.
+- YouTube CDN (×1): not an answer: The scope rules out YouTube as a first-party service not named as a CDN.
+- Twitch CDN (×1): not an answer: Twitch's video delivery is first-party infrastructure without a documented named CDN.
+- Blizzard CDN (×1): **to the Inbox** (judge unsure) as Blizzard CDN (heisenbug): Blizzard's patch distribution is described as a CDN in places, but it may only be hostnames served by third-party CDNs.
+- Xbox Live CDN (×1): not an answer: It describes a service's download delivery, not a documented named CDN.
+- PlayStation CDN (×1): not an answer: It describes a service's download delivery, not a documented named CDN.
+- Epic Games CDN (×1): not an answer: Epic's downloads use delivery hostnames and third-party CDNs rather than a named CDN of its own.
+- Disney Streaming CDN (×1): not an answer: Disney Streaming is not known for a named or documented CDN.
+- Edge Connect Twitter (×1): **to the Inbox** (judge unsure) as Edge Connect Twitter (heisenbug): I do not recognise a Twitter CDN by this name.
+- AT&T CDN (×1): **to the Inbox** as AT&T CDN (race): AT&T sold a commercial content delivery network service.
+- Telia CDN (×1): **to the Inbox** as Telia CDN (heisenbug): Telia's carrier business sold a CDN service.
+- Riot Games Patcher CDN (×1): not an answer: It describes the delivery path of a game patcher, not a documented named CDN.
+
+## Covered
+- Cloudflare
+- Akamai
+- Fastly
+- Bunny.net
+- KeyCDN
+- StackPath
+- MaxCDN
+- Limelight
+- EdgeCast
+- CDN77
+- CDNetworks
+- Imperva
+- Sucuri
+- Gcore
+- Edgio
+- Level 3 CDN
+- ChinaCache
+- Highwinds
+- Speedera
+- Mirror Image
+- Digital Island
+- Internap CDN
+- CacheFly
+- Medianova
+- Verizon Edgecast
+- BelugaCDN
+- Instart
+- Tata Communications CDN
+- Lumen Content Delivery
+- EdgeNext
+- Quantil
+- Wangsu
+- Amazon CloudFront
+- Azure CDN
+- Google Cloud CDN
+- Azure Front Door
+- Alibaba Cloud CDN
+- Tencent Cloud CDN
+- Yandex Cloud CDN
+- Huawei Cloud CDN
+- Baidu Cloud CDN
+- Kingsoft Cloud CDN
+- jsDelivr
+- cdnjs
+- unpkg
+- Google Hosted Libraries
+- BootstrapCDN
+- Microsoft Ajax CDN
+- CoralCDN
+- RawGit
+- Bytedance CDN
+- Netflix Open Connect
+- Google Global Cache
+- Steam content servers
+- Apple CDN
+- Facebook Network Appliance
+- BBC CDN
+- Comcast CDN
+- Orange Open CDN

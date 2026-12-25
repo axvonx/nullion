@@ -1,0 +1,1533 @@
+[
+ {
+  "name": "motherboard",
+  "aliases": [
+   "mainboard",
+   "system board",
+   "logic board",
+   "mobo"
+  ],
+  "sub_kind": "core boards and processors",
+  "depth": "common"
+ },
+ {
+  "name": "CPU",
+  "aliases": [
+   "processor",
+   "central processing unit",
+   "microprocessor"
+  ],
+  "sub_kind": "core boards and processors",
+  "depth": "common"
+ },
+ {
+  "name": "daughterboard",
+  "aliases": [
+   "daughter board",
+   "daughtercard"
+  ],
+  "sub_kind": "core boards and processors",
+  "depth": "mid"
+ },
+ {
+  "name": "backplane",
+  "aliases": [
+   "passive backplane"
+  ],
+  "sub_kind": "core boards and processors",
+  "depth": "mid"
+ },
+ {
+  "name": "expansion board",
+  "aliases": [
+   "add-in board",
+   "add-on board"
+  ],
+  "sub_kind": "core boards and processors",
+  "depth": "mid"
+ },
+ {
+  "name": "slot processor module",
+  "aliases": [
+   "Slot 1 cartridge",
+   "Slot A cartridge"
+  ],
+  "sub_kind": "core boards and processors",
+  "depth": "deep"
+ },
+ {
+  "name": "CPU upgrade board",
+  "aliases": [
+   "processor upgrade card",
+   "CPU accelerator card"
+  ],
+  "sub_kind": "core boards and processors",
+  "depth": "deep"
+ },
+ {
+  "name": "passive backplane PC",
+  "aliases": [
+   "passive backplane system board",
+   "single board computer backplane"
+  ],
+  "sub_kind": "core boards and processors",
+  "depth": "deep"
+ },
+ {
+  "name": "RAM",
+  "aliases": [
+   "memory",
+   "random access memory",
+   "random-access memory",
+   "memory stick",
+   "RAM stick"
+  ],
+  "sub_kind": "memory",
+  "depth": "common"
+ },
+ {
+  "name": "DIMM",
+  "aliases": [
+   "dual in-line memory module"
+  ],
+  "sub_kind": "memory",
+  "depth": "common"
+ },
+ {
+  "name": "DRAM",
+  "aliases": [
+   "dynamic RAM",
+   "dynamic random access memory"
+  ],
+  "sub_kind": "memory",
+  "depth": "common"
+ },
+ {
+  "name": "SIMM",
+  "aliases": [
+   "single in-line memory module"
+  ],
+  "sub_kind": "memory",
+  "depth": "mid"
+ },
+ {
+  "name": "ROM chip",
+  "aliases": [
+   "ROM",
+   "read-only memory",
+   "read only memory"
+  ],
+  "sub_kind": "memory",
+  "depth": "mid"
+ },
+ {
+  "name": "BIOS chip",
+  "aliases": [
+   "BIOS ROM",
+   "BIOS flash chip",
+   "CMOS chip"
+  ],
+  "sub_kind": "memory",
+  "depth": "mid"
+ },
+ {
+  "name": "cache chip",
+  "aliases": [
+   "L2 cache chip",
+   "external cache",
+   "cache memory chip"
+  ],
+  "sub_kind": "memory",
+  "depth": "mid"
+ },
+ {
+  "name": "SO-DIMM",
+  "aliases": [
+   "SODIMM",
+   "small outline DIMM"
+  ],
+  "sub_kind": "memory",
+  "depth": "mid"
+ },
+ {
+  "name": "video RAM",
+  "aliases": [
+   "VRAM",
+   "video memory"
+  ],
+  "sub_kind": "memory",
+  "depth": "mid"
+ },
+ {
+  "name": "SRAM",
+  "aliases": [
+   "static RAM",
+   "static random access memory"
+  ],
+  "sub_kind": "memory",
+  "depth": "mid"
+ },
+ {
+  "name": "EEPROM",
+  "aliases": [
+   "electrically erasable programmable ROM"
+  ],
+  "sub_kind": "memory",
+  "depth": "deep"
+ },
+ {
+  "name": "COAST module",
+  "aliases": [
+   "cache on a stick",
+   "CELP module"
+  ],
+  "sub_kind": "memory",
+  "depth": "deep"
+ },
+ {
+  "name": "RIMM",
+  "aliases": [
+   "Rambus inline memory module",
+   "RDRAM module"
+  ],
+  "sub_kind": "memory",
+  "depth": "deep"
+ },
+ {
+  "name": "EPROM",
+  "aliases": [
+   "erasable programmable ROM"
+  ],
+  "sub_kind": "memory",
+  "depth": "deep"
+ },
+ {
+  "name": "SPD chip",
+  "aliases": [
+   "serial presence detect chip",
+   "SPD EEPROM"
+  ],
+  "sub_kind": "memory",
+  "depth": "deep"
+ },
+ {
+  "name": "DIP RAM chip",
+  "aliases": [
+   "DIP memory chip",
+   "DRAM DIP"
+  ],
+  "sub_kind": "memory",
+  "depth": "deep"
+ },
+ {
+  "name": "CAMM module",
+  "aliases": [
+   "CAMM",
+   "compression attached memory module"
+  ],
+  "sub_kind": "memory",
+  "depth": "deep"
+ },
+ {
+  "name": "graphics card",
+  "aliases": [
+   "GPU",
+   "video card",
+   "graphics processing unit",
+   "graphics adapter",
+   "display adapter",
+   "video adapter",
+   "graphic card"
+  ],
+  "sub_kind": "expansion cards",
+  "depth": "common"
+ },
+ {
+  "name": "sound card",
+  "aliases": [
+   "audio card",
+   "soundcard",
+   "audio interface card"
+  ],
+  "sub_kind": "expansion cards",
+  "depth": "common"
+ },
+ {
+  "name": "network card",
+  "aliases": [
+   "NIC",
+   "network interface card",
+   "network adapter",
+   "Ethernet card",
+   "LAN card"
+  ],
+  "sub_kind": "expansion cards",
+  "depth": "common"
+ },
+ {
+  "name": "Wi-Fi card",
+  "aliases": [
+   "wireless card",
+   "WLAN card",
+   "wifi adapter",
+   "wireless adapter"
+  ],
+  "sub_kind": "expansion cards",
+  "depth": "common"
+ },
+ {
+  "name": "modem card",
+  "aliases": [
+   "modem",
+   "internal modem"
+  ],
+  "sub_kind": "expansion cards",
+  "depth": "mid"
+ },
+ {
+  "name": "capture card",
+  "aliases": [
+   "video capture card",
+   "TV tuner card",
+   "TV tuner"
+  ],
+  "sub_kind": "expansion cards",
+  "depth": "mid"
+ },
+ {
+  "name": "RAID controller",
+  "aliases": [
+   "RAID card",
+   "RAID controller card"
+  ],
+  "sub_kind": "expansion cards",
+  "depth": "mid"
+ },
+ {
+  "name": "riser card",
+  "aliases": [
+   "riser",
+   "riser board"
+  ],
+  "sub_kind": "expansion cards",
+  "depth": "mid"
+ },
+ {
+  "name": "expansion card",
+  "aliases": [
+   "add-in card",
+   "PCIe card",
+   "add-on card"
+  ],
+  "sub_kind": "expansion cards",
+  "depth": "common"
+ },
+ {
+  "name": "USB expansion card",
+  "aliases": [
+   "USB card",
+   "USB controller card"
+  ],
+  "sub_kind": "expansion cards",
+  "depth": "mid"
+ },
+ {
+  "name": "SCSI controller",
+  "aliases": [
+   "SCSI card",
+   "SCSI adapter",
+   "SCSI host adapter"
+  ],
+  "sub_kind": "expansion cards",
+  "depth": "mid"
+ },
+ {
+  "name": "Bluetooth card",
+  "aliases": [
+   "Bluetooth adapter"
+  ],
+  "sub_kind": "expansion cards",
+  "depth": "mid"
+ },
+ {
+  "name": "I/O card",
+  "aliases": [
+   "multi I/O card",
+   "serial port card",
+   "parallel port card"
+  ],
+  "sub_kind": "expansion cards",
+  "depth": "mid"
+ },
+ {
+  "name": "physics processing unit card",
+  "aliases": [
+   "PPU",
+   "PhysX card"
+  ],
+  "sub_kind": "expansion cards",
+  "depth": "deep"
+ },
+ {
+  "name": "3D accelerator card",
+  "aliases": [
+   "Voodoo card",
+   "3D graphics accelerator"
+  ],
+  "sub_kind": "expansion cards",
+  "depth": "deep"
+ },
+ {
+  "name": "MIDI interface card",
+  "aliases": [
+   "MPU-401 card"
+  ],
+  "sub_kind": "expansion cards",
+  "depth": "deep"
+ },
+ {
+  "name": "ISDN adapter",
+  "aliases": [
+   "ISDN card"
+  ],
+  "sub_kind": "expansion cards",
+  "depth": "deep"
+ },
+ {
+  "name": "FireWire card",
+  "aliases": [
+   "IEEE 1394 card"
+  ],
+  "sub_kind": "expansion cards",
+  "depth": "deep"
+ },
+ {
+  "name": "CGA card",
+  "aliases": [
+   "Color Graphics Adapter",
+   "EGA card",
+   "VGA card",
+   "MDA card",
+   "Hercules card"
+  ],
+  "sub_kind": "expansion cards",
+  "depth": "deep"
+ },
+ {
+  "name": "HBA",
+  "aliases": [
+   "host bus adapter",
+   "Fibre Channel HBA"
+  ],
+  "sub_kind": "expansion cards",
+  "depth": "deep"
+ },
+ {
+  "name": "Thunderbolt card",
+  "aliases": [
+   "Thunderbolt add-in card"
+  ],
+  "sub_kind": "expansion cards",
+  "depth": "deep"
+ },
+ {
+  "name": "NVMe adapter card",
+  "aliases": [
+   "M.2 adapter card",
+   "M.2 to PCIe adapter"
+  ],
+  "sub_kind": "expansion cards",
+  "depth": "deep"
+ },
+ {
+  "name": "chipset",
+  "aliases": [
+   "motherboard chipset",
+   "PCH",
+   "platform controller hub"
+  ],
+  "sub_kind": "chips",
+  "depth": "common"
+ },
+ {
+  "name": "northbridge",
+  "aliases": [
+   "north bridge",
+   "memory controller hub",
+   "MCH"
+  ],
+  "sub_kind": "chips",
+  "depth": "mid"
+ },
+ {
+  "name": "southbridge",
+  "aliases": [
+   "south bridge",
+   "I/O controller hub",
+   "ICH"
+  ],
+  "sub_kind": "chips",
+  "depth": "mid"
+ },
+ {
+  "name": "Super I/O",
+  "aliases": [
+   "Super IO",
+   "SIO chip",
+   "Super I/O chip"
+  ],
+  "sub_kind": "chips",
+  "depth": "deep"
+ },
+ {
+  "name": "clock generator",
+  "aliases": [
+   "clock chip",
+   "clock synthesizer",
+   "clock generator chip"
+  ],
+  "sub_kind": "chips",
+  "depth": "deep"
+ },
+ {
+  "name": "TPM",
+  "aliases": [
+   "trusted platform module",
+   "TPM chip"
+  ],
+  "sub_kind": "chips",
+  "depth": "mid"
+ },
+ {
+  "name": "real-time clock",
+  "aliases": [
+   "RTC",
+   "RTC chip",
+   "real time clock"
+  ],
+  "sub_kind": "chips",
+  "depth": "mid"
+ },
+ {
+  "name": "math coprocessor",
+  "aliases": [
+   "FPU chip",
+   "floating-point unit chip",
+   "numeric coprocessor",
+   "x87",
+   "8087"
+  ],
+  "sub_kind": "chips",
+  "depth": "deep"
+ },
+ {
+  "name": "audio codec",
+  "aliases": [
+   "audio codec chip",
+   "Realtek codec",
+   "AC97 codec",
+   "HD Audio codec"
+  ],
+  "sub_kind": "chips",
+  "depth": "mid"
+ },
+ {
+  "name": "Ethernet controller",
+  "aliases": [
+   "LAN chip",
+   "network controller chip",
+   "NIC chip"
+  ],
+  "sub_kind": "chips",
+  "depth": "mid"
+ },
+ {
+  "name": "embedded controller",
+  "aliases": [
+   "EC",
+   "EC chip"
+  ],
+  "sub_kind": "chips",
+  "depth": "deep"
+ },
+ {
+  "name": "hardware monitor chip",
+  "aliases": [
+   "hardware monitoring chip",
+   "sensor chip",
+   "H/W monitor"
+  ],
+  "sub_kind": "chips",
+  "depth": "deep"
+ },
+ {
+  "name": "DMA controller",
+  "aliases": [
+   "8237",
+   "DMA chip"
+  ],
+  "sub_kind": "chips",
+  "depth": "deep"
+ },
+ {
+  "name": "interrupt controller",
+  "aliases": [
+   "PIC",
+   "8259",
+   "programmable interrupt controller"
+  ],
+  "sub_kind": "chips",
+  "depth": "deep"
+ },
+ {
+  "name": "keyboard controller",
+  "aliases": [
+   "8042",
+   "KBC"
+  ],
+  "sub_kind": "chips",
+  "depth": "deep"
+ },
+ {
+  "name": "UART",
+  "aliases": [
+   "universal asynchronous receiver-transmitter",
+   "16550",
+   "serial controller chip"
+  ],
+  "sub_kind": "chips",
+  "depth": "deep"
+ },
+ {
+  "name": "programmable interval timer",
+  "aliases": [
+   "PIT",
+   "8253",
+   "8254"
+  ],
+  "sub_kind": "chips",
+  "depth": "deep"
+ },
+ {
+  "name": "USB controller chip",
+  "aliases": [
+   "USB host controller",
+   "xHCI controller"
+  ],
+  "sub_kind": "chips",
+  "depth": "deep"
+ },
+ {
+  "name": "SATA controller chip",
+  "aliases": [
+   "SATA controller",
+   "AHCI controller"
+  ],
+  "sub_kind": "chips",
+  "depth": "mid"
+ },
+ {
+  "name": "BMC",
+  "aliases": [
+   "baseboard management controller"
+  ],
+  "sub_kind": "chips",
+  "depth": "deep"
+ },
+ {
+  "name": "PCIe switch",
+  "aliases": [
+   "PLX chip",
+   "PCIe bridge",
+   "PCI bridge"
+  ],
+  "sub_kind": "chips",
+  "depth": "deep"
+ },
+ {
+  "name": "hard drive",
+  "aliases": [
+   "HDD",
+   "hard disk",
+   "hard disk drive",
+   "hard disc",
+   "disk drive",
+   "hard disk drive"
+  ],
+  "sub_kind": "storage drives",
+  "depth": "common"
+ },
+ {
+  "name": "SSD",
+  "aliases": [
+   "solid state drive",
+   "solid-state drive",
+   "solid state disk"
+  ],
+  "sub_kind": "storage drives",
+  "depth": "common"
+ },
+ {
+  "name": "optical drive",
+  "aliases": [
+   "CD drive",
+   "DVD drive",
+   "CD-ROM drive",
+   "Blu-ray drive",
+   "disc drive",
+   "CD-ROM",
+   "DVD-ROM",
+   "disk drive optical"
+  ],
+  "sub_kind": "storage drives",
+  "depth": "common"
+ },
+ {
+  "name": "floppy drive",
+  "aliases": [
+   "floppy disk drive",
+   "FDD",
+   "floppy disk",
+   "floppy"
+  ],
+  "sub_kind": "storage drives",
+  "depth": "common"
+ },
+ {
+  "name": "NVMe drive",
+  "aliases": [
+   "NVMe SSD",
+   "M.2 SSD",
+   "M.2 drive",
+   "NVMe"
+  ],
+  "sub_kind": "storage drives",
+  "depth": "common"
+ },
+ {
+  "name": "tape drive",
+  "aliases": [
+   "tape streamer",
+   "DAT drive",
+   "QIC drive"
+  ],
+  "sub_kind": "storage drives",
+  "depth": "mid"
+ },
+ {
+  "name": "Zip drive",
+  "aliases": [
+   "Iomega Zip",
+   "internal Zip drive"
+  ],
+  "sub_kind": "storage drives",
+  "depth": "mid"
+ },
+ {
+  "name": "SSHD",
+  "aliases": [
+   "hybrid drive",
+   "solid state hybrid drive"
+  ],
+  "sub_kind": "storage drives",
+  "depth": "mid"
+ },
+ {
+  "name": "CD burner",
+  "aliases": [
+   "CD writer",
+   "DVD burner",
+   "DVD writer"
+  ],
+  "sub_kind": "storage drives",
+  "depth": "mid"
+ },
+ {
+  "name": "card reader",
+  "aliases": [
+   "internal card reader",
+   "memory card reader"
+  ],
+  "sub_kind": "storage drives",
+  "depth": "mid"
+ },
+ {
+  "name": "Optane drive",
+  "aliases": [
+   "Intel Optane",
+   "Optane memory"
+  ],
+  "sub_kind": "storage drives",
+  "depth": "deep"
+ },
+ {
+  "name": "MFM drive",
+  "aliases": [
+   "ST-506 drive",
+   "RLL drive"
+  ],
+  "sub_kind": "storage drives",
+  "depth": "deep"
+ },
+ {
+  "name": "IDE drive",
+  "aliases": [
+   "PATA drive",
+   "ATA drive",
+   "IDE hard drive"
+  ],
+  "sub_kind": "storage drives",
+  "depth": "mid"
+ },
+ {
+  "name": "SCSI drive",
+  "aliases": [
+   "SCSI hard drive",
+   "SCSI disk"
+  ],
+  "sub_kind": "storage drives",
+  "depth": "deep"
+ },
+ {
+  "name": "SuperDisk drive",
+  "aliases": [
+   "LS-120 drive",
+   "LS-120"
+  ],
+  "sub_kind": "storage drives",
+  "depth": "deep"
+ },
+ {
+  "name": "Jaz drive",
+  "aliases": [
+   "Iomega Jaz"
+  ],
+  "sub_kind": "storage drives",
+  "depth": "deep"
+ },
+ {
+  "name": "magneto-optical drive",
+  "aliases": [
+   "MO drive",
+   "magneto optical drive"
+  ],
+  "sub_kind": "storage drives",
+  "depth": "deep"
+ },
+ {
+  "name": "eMMC module",
+  "aliases": [
+   "eMMC",
+   "eMMC storage"
+  ],
+  "sub_kind": "storage drives",
+  "depth": "deep"
+ },
+ {
+  "name": "HD DVD drive",
+  "aliases": [
+   "HD-DVD drive"
+  ],
+  "sub_kind": "storage drives",
+  "depth": "deep"
+ },
+ {
+  "name": "power supply",
+  "aliases": [
+   "PSU",
+   "power supply unit",
+   "power unit"
+  ],
+  "sub_kind": "power and board electronics",
+  "depth": "common"
+ },
+ {
+  "name": "CMOS battery",
+  "aliases": [
+   "BIOS battery",
+   "coin cell battery",
+   "CR2032",
+   "motherboard battery",
+   "RTC battery",
+   "button cell"
+  ],
+  "sub_kind": "power and board electronics",
+  "depth": "common"
+ },
+ {
+  "name": "capacitor",
+  "aliases": [
+   "cap",
+   "electrolytic capacitor",
+   "MLCC",
+   "condenser"
+  ],
+  "sub_kind": "power and board electronics",
+  "depth": "common"
+ },
+ {
+  "name": "VRM",
+  "aliases": [
+   "voltage regulator module",
+   "voltage regulator",
+   "power delivery"
+  ],
+  "sub_kind": "power and board electronics",
+  "depth": "mid"
+ },
+ {
+  "name": "resistor",
+  "aliases": [
+   "SMD resistor"
+  ],
+  "sub_kind": "power and board electronics",
+  "depth": "mid"
+ },
+ {
+  "name": "inductor",
+  "aliases": [
+   "choke",
+   "coil",
+   "power choke"
+  ],
+  "sub_kind": "power and board electronics",
+  "depth": "mid"
+ },
+ {
+  "name": "MOSFET",
+  "aliases": [
+   "transistor",
+   "power MOSFET",
+   "FET"
+  ],
+  "sub_kind": "power and board electronics",
+  "depth": "mid"
+ },
+ {
+  "name": "crystal oscillator",
+  "aliases": [
+   "quartz crystal",
+   "crystal",
+   "oscillator",
+   "xtal"
+  ],
+  "sub_kind": "power and board electronics",
+  "depth": "deep"
+ },
+ {
+  "name": "diode",
+  "aliases": [
+   "rectifier diode",
+   "Schottky diode",
+   "Zener diode"
+  ],
+  "sub_kind": "power and board electronics",
+  "depth": "mid"
+ },
+ {
+  "name": "transformer",
+  "aliases": [
+   "PSU transformer"
+  ],
+  "sub_kind": "power and board electronics",
+  "depth": "mid"
+ },
+ {
+  "name": "fuse",
+  "aliases": [
+   "PSU fuse",
+   "polyfuse"
+  ],
+  "sub_kind": "power and board electronics",
+  "depth": "mid"
+ },
+ {
+  "name": "LED",
+  "aliases": [
+   "light emitting diode",
+   "motherboard LED",
+   "power LED"
+  ],
+  "sub_kind": "power and board electronics",
+  "depth": "mid"
+ },
+ {
+  "name": "power switch",
+  "aliases": [
+   "power button",
+   "front panel power switch",
+   "reset switch"
+  ],
+  "sub_kind": "power and board electronics",
+  "depth": "common"
+ },
+ {
+  "name": "PC speaker",
+  "aliases": [
+   "internal speaker",
+   "beeper",
+   "buzzer",
+   "system speaker",
+   "motherboard speaker"
+  ],
+  "sub_kind": "power and board electronics",
+  "depth": "mid"
+ },
+ {
+  "name": "PWM controller",
+  "aliases": [
+   "PWM chip",
+   "phase controller"
+  ],
+  "sub_kind": "power and board electronics",
+  "depth": "deep"
+ },
+ {
+  "name": "DrMOS",
+  "aliases": [
+   "smart power stage",
+   "power stage"
+  ],
+  "sub_kind": "power and board electronics",
+  "depth": "deep"
+ },
+ {
+  "name": "bridge rectifier",
+  "aliases": [
+   "rectifier"
+  ],
+  "sub_kind": "power and board electronics",
+  "depth": "deep"
+ },
+ {
+  "name": "varistor",
+  "aliases": [
+   "MOV",
+   "metal oxide varistor"
+  ],
+  "sub_kind": "power and board electronics",
+  "depth": "deep"
+ },
+ {
+  "name": "voltage regulator IC",
+  "aliases": [
+   "linear regulator",
+   "LDO",
+   "7805"
+  ],
+  "sub_kind": "power and board electronics",
+  "depth": "deep"
+ },
+ {
+  "name": "thermistor",
+  "aliases": [
+   "NTC thermistor",
+   "temperature sensor"
+  ],
+  "sub_kind": "power and board electronics",
+  "depth": "deep"
+ },
+ {
+  "name": "PFC circuit",
+  "aliases": [
+   "power factor correction",
+   "PFC choke"
+  ],
+  "sub_kind": "power and board electronics",
+  "depth": "deep"
+ },
+ {
+  "name": "POST code display",
+  "aliases": [
+   "debug LED",
+   "Q-code display",
+   "diagnostic LED"
+  ],
+  "sub_kind": "power and board electronics",
+  "depth": "deep"
+ },
+ {
+  "name": "heatsink",
+  "aliases": [
+   "heat sink",
+   "CPU heatsink",
+   "heat spreader"
+  ],
+  "sub_kind": "cooling",
+  "depth": "common"
+ },
+ {
+  "name": "case fan",
+  "aliases": [
+   "fan",
+   "computer fan",
+   "cooling fan",
+   "system fan",
+   "chassis fan"
+  ],
+  "sub_kind": "cooling",
+  "depth": "common"
+ },
+ {
+  "name": "CPU cooler",
+  "aliases": [
+   "CPU fan",
+   "processor cooler",
+   "CPU heatsink fan",
+   "HSF",
+   "air cooler"
+  ],
+  "sub_kind": "cooling",
+  "depth": "common"
+ },
+ {
+  "name": "heat pipe",
+  "aliases": [
+   "heatpipe",
+   "heat pipes"
+  ],
+  "sub_kind": "cooling",
+  "depth": "mid"
+ },
+ {
+  "name": "water block",
+  "aliases": [
+   "waterblock",
+   "CPU block",
+   "CPU water block"
+  ],
+  "sub_kind": "cooling",
+  "depth": "mid"
+ },
+ {
+  "name": "pump",
+  "aliases": [
+   "water pump",
+   "coolant pump",
+   "liquid cooling pump"
+  ],
+  "sub_kind": "cooling",
+  "depth": "mid"
+ },
+ {
+  "name": "radiator",
+  "aliases": [
+   "rad",
+   "liquid cooling radiator"
+  ],
+  "sub_kind": "cooling",
+  "depth": "mid"
+ },
+ {
+  "name": "AIO cooler",
+  "aliases": [
+   "all-in-one liquid cooler",
+   "liquid cooler",
+   "AIO",
+   "water cooler",
+   "liquid cooling"
+  ],
+  "sub_kind": "cooling",
+  "depth": "common"
+ },
+ {
+  "name": "reservoir",
+  "aliases": [
+   "coolant reservoir",
+   "water reservoir",
+   "res"
+  ],
+  "sub_kind": "cooling",
+  "depth": "deep"
+ },
+ {
+  "name": "vapor chamber",
+  "aliases": [
+   "vapour chamber"
+  ],
+  "sub_kind": "cooling",
+  "depth": "deep"
+ },
+ {
+  "name": "Peltier cooler",
+  "aliases": [
+   "thermoelectric cooler",
+   "TEC",
+   "Peltier module"
+  ],
+  "sub_kind": "cooling",
+  "depth": "deep"
+ },
+ {
+  "name": "chipset fan",
+  "aliases": [
+   "northbridge fan",
+   "chipset cooler"
+  ],
+  "sub_kind": "cooling",
+  "depth": "deep"
+ },
+ {
+  "name": "GPU cooler",
+  "aliases": [
+   "graphics card cooler",
+   "GPU fan",
+   "VGA cooler"
+  ],
+  "sub_kind": "cooling",
+  "depth": "mid"
+ },
+ {
+  "name": "VRM heatsink",
+  "aliases": [
+   "MOSFET heatsink",
+   "VRM heat sink"
+  ],
+  "sub_kind": "cooling",
+  "depth": "deep"
+ },
+ {
+  "name": "fan controller",
+  "aliases": [
+   "fan hub",
+   "fan splitter"
+  ],
+  "sub_kind": "cooling",
+  "depth": "deep"
+ },
+ {
+  "name": "M.2 heatsink",
+  "aliases": [
+   "SSD heatsink",
+   "NVMe heatsink"
+  ],
+  "sub_kind": "cooling",
+  "depth": "deep"
+ },
+ {
+  "name": "backplate",
+  "aliases": [
+   "cooler backplate",
+   "GPU backplate"
+  ],
+  "sub_kind": "cooling",
+  "depth": "deep"
+ },
+ {
+  "name": "blower fan",
+  "aliases": [
+   "radial fan",
+   "centrifugal fan",
+   "blower"
+  ],
+  "sub_kind": "cooling",
+  "depth": "deep"
+ },
+ {
+  "name": "thermal sensor",
+  "aliases": [
+   "temperature probe",
+   "thermal probe"
+  ],
+  "sub_kind": "cooling",
+  "depth": "deep"
+ },
+ {
+  "name": "fan shroud",
+  "aliases": [
+   "cooler shroud"
+  ],
+  "sub_kind": "cooling",
+  "depth": "deep"
+ },
+ {
+  "name": "CPU socket",
+  "aliases": [
+   "processor socket",
+   "socket",
+   "LGA socket",
+   "PGA socket",
+   "ZIF socket"
+  ],
+  "sub_kind": "internal connections",
+  "depth": "mid"
+ },
+ {
+  "name": "PCIe slot",
+  "aliases": [
+   "PCI Express slot",
+   "PCI-E slot",
+   "PCIe x16 slot",
+   "expansion slot",
+   "PCI slot"
+  ],
+  "sub_kind": "internal connections",
+  "depth": "common"
+ },
+ {
+  "name": "DIMM slot",
+  "aliases": [
+   "RAM slot",
+   "memory slot",
+   "memory socket"
+  ],
+  "sub_kind": "internal connections",
+  "depth": "common"
+ },
+ {
+  "name": "SATA port",
+  "aliases": [
+   "SATA connector",
+   "SATA header"
+  ],
+  "sub_kind": "internal connections",
+  "depth": "mid"
+ },
+ {
+  "name": "SATA cable",
+  "aliases": [
+   "SATA data cable",
+   "SATA lead"
+  ],
+  "sub_kind": "internal connections",
+  "depth": "common"
+ },
+ {
+  "name": "front-panel header",
+  "aliases": [
+   "front panel connector",
+   "front panel header",
+   "F_PANEL",
+   "system panel header"
+  ],
+  "sub_kind": "internal connections",
+  "depth": "mid"
+ },
+ {
+  "name": "jumper",
+  "aliases": [
+   "jumper pins",
+   "CMOS jumper",
+   "clear CMOS jumper",
+   "shunt"
+  ],
+  "sub_kind": "internal connections",
+  "depth": "mid"
+ },
+ {
+  "name": "DIP switch",
+  "aliases": [
+   "DIP switches",
+   "dip switch bank"
+  ],
+  "sub_kind": "internal connections",
+  "depth": "deep"
+ },
+ {
+  "name": "ribbon cable",
+  "aliases": [
+   "IDE cable",
+   "PATA cable",
+   "IDE ribbon",
+   "flat cable",
+   "floppy cable"
+  ],
+  "sub_kind": "internal connections",
+  "depth": "mid"
+ },
+ {
+  "name": "M.2 slot",
+  "aliases": [
+   "M.2 socket",
+   "M2 slot",
+   "NVMe slot"
+  ],
+  "sub_kind": "internal connections",
+  "depth": "mid"
+ },
+ {
+  "name": "ISA slot",
+  "aliases": [
+   "ISA bus slot",
+   "industry standard architecture slot"
+  ],
+  "sub_kind": "internal connections",
+  "depth": "mid"
+ },
+ {
+  "name": "AGP slot",
+  "aliases": [
+   "accelerated graphics port slot",
+   "AGP"
+  ],
+  "sub_kind": "internal connections",
+  "depth": "mid"
+ },
+ {
+  "name": "power connector",
+  "aliases": [
+   "24-pin connector",
+   "ATX power connector",
+   "ATX connector",
+   "8-pin EPS connector",
+   "EPS12V connector",
+   "molex connector",
+   "Molex",
+   "4-pin Molex"
+  ],
+  "sub_kind": "internal connections",
+  "depth": "mid"
+ },
+ {
+  "name": "PCIe power connector",
+  "aliases": [
+   "6-pin PCIe power",
+   "PCIe 8-pin",
+   "12VHPWR",
+   "12V-2x6"
+  ],
+  "sub_kind": "internal connections",
+  "depth": "mid"
+ },
+ {
+  "name": "fan header",
+  "aliases": [
+   "CPU_FAN header",
+   "fan connector",
+   "chassis fan header"
+  ],
+  "sub_kind": "internal connections",
+  "depth": "mid"
+ },
+ {
+  "name": "USB header",
+  "aliases": [
+   "internal USB header",
+   "USB 2.0 header",
+   "USB 3.0 header"
+  ],
+  "sub_kind": "internal connections",
+  "depth": "mid"
+ },
+ {
+  "name": "audio header",
+  "aliases": [
+   "HD audio header",
+   "front panel audio header",
+   "AAFP"
+  ],
+  "sub_kind": "internal connections",
+  "depth": "deep"
+ },
+ {
+  "name": "RGB header",
+  "aliases": [
+   "ARGB header",
+   "addressable RGB header",
+   "LED header",
+   "12V RGB header"
+  ],
+  "sub_kind": "internal connections",
+  "depth": "deep"
+ },
+ {
+  "name": "PCI slot",
+  "aliases": [
+   "conventional PCI slot",
+   "PCI bus slot"
+  ],
+  "sub_kind": "internal connections",
+  "depth": "mid"
+ },
+ {
+  "name": "VESA local bus slot",
+  "aliases": [
+   "VLB slot",
+   "VL-bus slot"
+  ],
+  "sub_kind": "internal connections",
+  "depth": "deep"
+ },
+ {
+  "name": "EISA slot",
+  "aliases": [
+   "EISA bus slot"
+  ],
+  "sub_kind": "internal connections",
+  "depth": "deep"
+ },
+ {
+  "name": "CPU power header",
+  "aliases": [
+   "EPS header",
+   "ATX12V connector",
+   "4-pin ATX12V"
+  ],
+  "sub_kind": "internal connections",
+  "depth": "deep"
+ },
+ {
+  "name": "serial header",
+  "aliases": [
+   "COM header",
+   "internal serial port header"
+  ],
+  "sub_kind": "internal connections",
+  "depth": "deep"
+ },
+ {
+  "name": "TPM header",
+  "aliases": [
+   "TPM connector"
+  ],
+  "sub_kind": "internal connections",
+  "depth": "deep"
+ },
+ {
+  "name": "BIOS socket",
+  "aliases": [
+   "BIOS chip socket",
+   "PLCC socket"
+  ],
+  "sub_kind": "internal connections",
+  "depth": "deep"
+ },
+ {
+  "name": "floppy connector",
+  "aliases": [
+   "floppy header",
+   "FDD header"
+  ],
+  "sub_kind": "internal connections",
+  "depth": "deep"
+ },
+ {
+  "name": "CNR slot",
+  "aliases": [
+   "communications network riser slot",
+   "AMR slot",
+   "ACR slot"
+  ],
+  "sub_kind": "internal connections",
+  "depth": "deep"
+ },
+ {
+  "name": "SAS cable",
+  "aliases": [
+   "mini-SAS cable",
+   "SFF-8087 cable"
+  ],
+  "sub_kind": "internal connections",
+  "depth": "deep"
+ },
+ {
+  "name": "U.2 connector",
+  "aliases": [
+   "U.2 port",
+   "SFF-8639",
+   "OCuLink"
+  ],
+  "sub_kind": "internal connections",
+  "depth": "deep"
+ }
+]

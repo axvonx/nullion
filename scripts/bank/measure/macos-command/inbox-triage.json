@@ -1,0 +1,500 @@
+{
+ "DeRez": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:44 UTC",
+   "why": "Apple resource decompiler in Command Line Tools."
+  }
+ ],
+ "PlistBuddy": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:44 UTC",
+   "why": "Apple plist editor in /usr/libexec."
+  }
+ ],
+ "Rez": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:44 UTC",
+   "why": "Apple resource compiler in Command Line Tools."
+  }
+ ],
+ "SplitForks": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:44 UTC",
+   "why": "Apple developer tool splitting resource forks, shipped with Command Line Tools."
+  }
+ ],
+ "apfs.util": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:44 UTC",
+   "why": "Apple filesystem utility inside apfs.fs; PATH not required."
+  }
+ ],
+ "asystem": [
+  {
+   "first_why": "No macOS command by this name that I can confirm.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-25 11:44 UTC",
+   "why": "Unknown name; no lookup or source shows macOS ships it."
+  }
+ ],
+ "atos": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:44 UTC",
+   "why": "Apple tool converting addresses to symbol names."
+  }
+ ],
+ "atsutil": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:44 UTC",
+   "why": "Apple Type Services font utility."
+  }
+ ],
+ "authopen": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:44 UTC",
+   "why": "Apple privileged file-opening helper command."
+  }
+ ],
+ "bitcode_strip": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:44 UTC",
+   "why": "Apple tool removing bitcode from Mach-O files."
+  }
+ ],
+ "certtool": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:44 UTC",
+   "why": "Apple certificate tool; distinct from GnuTLS's non-standard namesake."
+  }
+ ],
+ "codesign_allocate": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:44 UTC",
+   "why": "Apple cctools helper for code signature space, shipped with developer tools."
+  }
+ ],
+ "createhomedir": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:44 UTC",
+   "why": "macOS command that creates home directories."
+  }
+ ],
+ "csreq": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:44 UTC",
+   "why": "Apple code signing requirement tool."
+  }
+ ],
+ "dscacheutil": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:44 UTC",
+   "why": "Directory Services cache utility."
+  }
+ ],
+ "dsconfigad": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:44 UTC",
+   "why": "Active Directory binding tool on macOS."
+  }
+ ],
+ "dseditgroup": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:44 UTC",
+   "why": "Directory Services group editing tool."
+  }
+ ],
+ "dsimport": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:44 UTC",
+   "why": "Directory Services import tool."
+  }
+ ],
+ "dsymutil": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:44 UTC",
+   "why": "Apple debug-symbol linker in Command Line Tools; not standard on Linux."
+  }
+ ],
+ "dyld_info": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:44 UTC",
+   "why": "Apple tool inspecting dyld information in Mach-O binaries."
+  }
+ ],
+ "fsck_apfs": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:44 UTC",
+   "why": "APFS checker shipped with macOS."
+  }
+ ],
+ "fsck_hfs": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:44 UTC",
+   "why": "Apple's HFS filesystem checker, shipped with macOS."
+  }
+ ],
+ "heap": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:44 UTC",
+   "why": "macOS memory diagnostic listing heap allocations."
+  }
+ ],
+ "hfs.util": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:44 UTC",
+   "why": "Apple filesystem utility inside hfs.fs; PATH not required."
+  }
+ ],
+ "ibtool": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:44 UTC",
+   "why": "Apple Interface Builder tool with its own /usr/bin command name."
+  }
+ ],
+ "instruments": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:44 UTC",
+   "why": "macOS provided the instruments command; deprecated in favour of xctrace."
+  }
+ ],
+ "kextcache": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:44 UTC",
+   "why": "Builds kernel extension caches on macOS."
+  }
+ ],
+ "kextfind": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:44 UTC",
+   "why": "Apple kernel extension search tool shipped in macOS."
+  }
+ ],
+ "kextstat": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:44 UTC",
+   "why": "Lists loaded kernel extensions on macOS."
+  }
+ ],
+ "kextunload": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:44 UTC",
+   "why": "Unloads kernel extensions on macOS."
+  }
+ ],
+ "kextutil": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:44 UTC",
+   "why": "Apple tool for loading and diagnosing kernel extensions."
+  }
+ ],
+ "lsregister": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:44 UTC",
+   "why": "Launch Services registration tool shipped with macOS."
+  }
+ ],
+ "malloc_history": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:44 UTC",
+   "why": "macOS tool showing a process's malloc allocation history."
+  }
+ ],
+ "mcxquery": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:44 UTC",
+   "why": "Queries managed client preferences on macOS."
+  }
+ ],
+ "mdmclient": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:44 UTC",
+   "why": "Apple MDM client command."
+  }
+ ],
+ "mkbom": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:44 UTC",
+   "why": "Creates bill-of-materials files on macOS."
+  }
+ ],
+ "mount_apfs": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:44 UTC",
+   "why": "APFS mount command shipped with macOS."
+  }
+ ],
+ "natpmp": [
+  {
+   "first_why": "Cannot confirm macOS ships a command with this name.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 11:44 UTC",
+   "why": "NAT-PMP is a protocol; its client natpmpc is third-party, and macOS uses dns-sd."
+  }
+ ],
+ "newfs_apfs": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:44 UTC",
+   "why": "APFS formatter shipped with macOS."
+  }
+ ],
+ "newfs_hfs": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:44 UTC",
+   "why": "Apple's HFS formatter, shipped with macOS."
+  }
+ ],
+ "nicl": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:44 UTC",
+   "why": "Removed NetInfo command-line tool."
+  }
+ ],
+ "niutil": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:44 UTC",
+   "why": "Removed NetInfo utility from Mac OS X."
+  }
+ ],
+ "osacompile": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:44 UTC",
+   "why": "Compiles AppleScript; ships with macOS."
+  }
+ ],
+ "osalang": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:44 UTC",
+   "why": "Lists installed OSA languages on macOS."
+  }
+ ],
+ "productsign": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:44 UTC",
+   "why": "Signs installer packages on macOS."
+  }
+ ],
+ "sandbox-exec": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:44 UTC",
+   "why": "Apple sandbox launcher shipped with macOS."
+  }
+ ],
+ "scselect": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:44 UTC",
+   "why": "Switches network locations on macOS."
+  }
+ ],
+ "sharing": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:44 UTC",
+   "why": "macOS command managing file share points."
+  }
+ ],
+ "stringdups": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:44 UTC",
+   "why": "macOS diagnostic reporting duplicate strings in process memory."
+  }
+ ],
+ "sudo_mdm": [
+  {
+   "first_why": "No known command by this name.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-25 11:44 UTC",
+   "why": "Unknown name; no lookup or source shows macOS ships it."
+  }
+ ],
+ "swift-build": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 11:44 UTC",
+   "why": "Swift Package Manager command, cross-platform and used on Linux."
+  }
+ ],
+ "syslog": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:44 UTC",
+   "why": "Apple System Log command-line utility; not a standard Linux command."
+  }
+ ],
+ "vtool": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:44 UTC",
+   "why": "Apple Mach-O version load command tool in Command Line Tools."
+  }
+ ],
+ "xar": [
+  {
+   "first_why": "Ships with macOS, but open-source archiver also packaged on Linux.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:44 UTC",
+   "why": "Ships as /usr/bin/xar, underlies Apple .pkg files; optional, not standard, on Linux."
+  }
+ ]
+}

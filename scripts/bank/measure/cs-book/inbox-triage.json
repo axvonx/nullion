@@ -1,0 +1,878 @@
+{
+ "A Discipline of Programming": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:44 UTC",
+   "why": "Dijkstra's classic programming book; scope lists it as an example."
+  }
+ ],
+ "A Philosophy of Software Design": [
+  {
+   "first_why": "Real Ousterhout book; own article unconfirmed.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 11:44 UTC",
+   "why": "Real book, but no own article known; only author Ousterhout has one."
+  }
+ ],
+ "Accelerate": [
+  {
+   "first_why": "Real book; evidence article is a namesake.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 11:44 UTC",
+   "why": "Lookup is the physics topic; no own article known for the book."
+  }
+ ],
+ "Advanced Compiler Design and Implementation": [
+  {
+   "first_why": "Muchnick's real book; own article unconfirmed.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 11:44 UTC",
+   "why": "Real book, but no own Wikipedia article known or found."
+  }
+ ],
+ "Agile Software Development, Principles, Patterns, and Practices": [
+  {
+   "first_why": "Real Martin book; own article unconfirmed.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 11:44 UTC",
+   "why": "Real Martin book, but no own article known or found."
+  }
+ ],
+ "Algorithms to Live By": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:44 UTC",
+   "why": "Explanatory computer science book with its own article."
+  }
+ ],
+ "Automate the Boring Stuff with Python": [
+  {
+   "first_why": "Popular book, but own Wikipedia article unconfirmed.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 11:44 UTC",
+   "why": "Popular book, but no own Wikipedia article known; fame makes no exception."
+  }
+ ],
+ "But How Do It Know?": [
+  {
+   "first_why": "Real Scott book; own article unconfirmed.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 11:44 UTC",
+   "why": "Real Scott book, but no own article known or found."
+  }
+ ],
+ "Computability and Logic": [
+  {
+   "first_why": "Real logic textbook; own article unconfirmed.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 11:44 UTC",
+   "why": "Logic textbook; no own Wikipedia article known or found."
+  }
+ ],
+ "Computer Lib/Dream Machines": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:44 UTC",
+   "why": "Ted Nelson's computing book with its own article."
+  }
+ ],
+ "Computer Networking: A Top-Down Approach": [
+  {
+   "first_why": "Kurose and Ross textbook; own article unconfirmed.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 11:44 UTC",
+   "why": "Real textbook, but no own Wikipedia article known or found."
+  }
+ ],
+ "Computer Networks": [
+  {
+   "first_why": "Tanenbaum textbook; evidence points only to a namesake journal.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 11:44 UTC",
+   "why": "Lookup finds only the journal; no article known for Tanenbaum's book."
+  }
+ ],
+ "Computer Power and Human Reason": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:44 UTC",
+   "why": "Weizenbaum's book on computing and AI, with its own article."
+  }
+ ],
+ "Computer Vision: Algorithms and Applications": [
+  {
+   "first_why": "Szeliski's real textbook; own article unconfirmed.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 11:44 UTC",
+   "why": "Real textbook, but no own Wikipedia article known or found."
+  }
+ ],
+ "Computers and Thought": [
+  {
+   "first_why": "Early AI anthology; own article unconfirmed.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 11:44 UTC",
+   "why": "Real AI anthology, but no own article found; the award is separate."
+  }
+ ],
+ "Continuous Delivery": [
+  {
+   "first_why": "Evidence is the topic article, not the book.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 11:44 UTC",
+   "why": "Article covers the practice, not the Humble and Farley book."
+  }
+ ],
+ "Cybernetics: Or Control and Communication in the Animal and the Machine": [
+  {
+   "first_why": "Has an article, but cybernetics is borderline computer science.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:44 UTC",
+   "why": "Own article; foundational book on control, communication and computing machines."
+  }
+ ],
+ "Data Structures and Algorithms": [
+  {
+   "first_why": "Generic title shared by several books; article unconfirmed.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 11:44 UTC",
+   "why": "Generic title shared by several books; no own article known."
+  }
+ ],
+ "Effective C++": [
+  {
+   "first_why": "Real Meyers book; own article unconfirmed.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 11:44 UTC",
+   "why": "Real book, but no own Wikipedia article known; covered under Scott Meyers."
+  }
+ ],
+ "Eloquent JavaScript": [
+  {
+   "first_why": "Real book; own Wikipedia article unconfirmed.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 11:44 UTC",
+   "why": "Real book, but no own Wikipedia article known."
+  }
+ ],
+ "Engineering a Compiler": [
+  {
+   "first_why": "Real compiler textbook; own article unconfirmed.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 11:44 UTC",
+   "why": "Real textbook, but no own Wikipedia article known or found."
+  }
+ ],
+ "Expert C Programming": [
+  {
+   "first_why": "Real van der Linden book; own article unconfirmed.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-25 11:44 UTC",
+   "why": "Real van der Linden book; cannot tell whether it has its own article."
+  }
+ ],
+ "Extreme Programming Explained": [
+  {
+   "first_why": "Real Beck book; own article unconfirmed.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-25 11:44 UTC",
+   "why": "Notable Beck book; cannot tell own article from redirect to extreme programming."
+  }
+ ],
+ "Facts and Fallacies of Software Engineering": [
+  {
+   "first_why": "Real Glass book; own article unconfirmed.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 11:44 UTC",
+   "why": "Real Glass book, but no own article known or found."
+  }
+ ],
+ "Fluent Python": [
+  {
+   "first_why": "Ramalho's real book; own article unconfirmed.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 11:44 UTC",
+   "why": "Real book, but no own Wikipedia article known."
+  }
+ ],
+ "Fluid Concepts and Creative Analogies": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:44 UTC",
+   "why": "Hofstadter's book on AI models, with its own article."
+  }
+ ],
+ "Information Theory, Inference, and Learning Algorithms": [
+  {
+   "first_why": "MacKay's real textbook; own article unconfirmed.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 11:44 UTC",
+   "why": "Real textbook, but no own article known; covered under its author, MacKay."
+  }
+ ],
+ "JavaScript: The Definitive Guide": [
+  {
+   "first_why": "Real O'Reilly book; own article unconfirmed.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-25 11:44 UTC",
+   "why": "Real book; cannot tell whether it has its own Wikipedia article."
+  }
+ ],
+ "Land of Lisp": [
+  {
+   "first_why": "Real Lisp book; own article unconfirmed.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 11:44 UTC",
+   "why": "Real book, but no own Wikipedia article known."
+  }
+ ],
+ "Learn You a Haskell for Great Good!": [
+  {
+   "first_why": "Published Haskell book; own article unconfirmed.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 11:44 UTC",
+   "why": "Real book, but no own Wikipedia article known."
+  }
+ ],
+ "Learning Python": [
+  {
+   "first_why": "Real O'Reilly book; own article unconfirmed.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 11:44 UTC",
+   "why": "Real book, but no own Wikipedia article known."
+  }
+ ],
+ "Linux Device Drivers": [
+  {
+   "first_why": "Real O'Reilly book; own article unconfirmed.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 11:44 UTC",
+   "why": "Real O'Reilly book, but no own Wikipedia article known or found."
+  }
+ ],
+ "Modern Compiler Implementation in ML": [
+  {
+   "first_why": "Appel's real textbook; own article unconfirmed.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 11:44 UTC",
+   "why": "Real textbook, but no own Wikipedia article known or found."
+  }
+ ],
+ "Operating Systems: Three Easy Pieces": [
+  {
+   "first_why": "Real free textbook; own article unconfirmed.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 11:44 UTC",
+   "why": "Real textbook, but no own Wikipedia article known or found."
+  }
+ ],
+ "Pattern Languages of Program Design": [
+  {
+   "first_why": "Book series; own article unconfirmed.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 11:44 UTC",
+   "why": "Book series from PLoP conferences; no own article known."
+  }
+ ],
+ "Pattern Recognition and Machine Learning": [
+  {
+   "first_why": "Bishop's real textbook; own article unconfirmed.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 11:44 UTC",
+   "why": "Real textbook, but no own Wikipedia article known or found."
+  }
+ ],
+ "Patterns of Enterprise Application Architecture": [
+  {
+   "first_why": "Real Fowler book; own article unconfirmed.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-25 11:44 UTC",
+   "why": "Notable Fowler book; cannot tell own article from redirect to author."
+  }
+ ],
+ "Programming Language Pragmatics": [
+  {
+   "first_why": "Scott's real textbook; own article unconfirmed.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 11:44 UTC",
+   "why": "Real textbook, but no own Wikipedia article known."
+  }
+ ],
+ "Programming in Lua": [
+  {
+   "first_why": "Real Lua book; own article unconfirmed.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 11:44 UTC",
+   "why": "Real book, but no own article known; only the language has one."
+  }
+ ],
+ "Programming in Scala": [
+  {
+   "first_why": "Real Scala book; own article unconfirmed.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 11:44 UTC",
+   "why": "Real book, but no own article known; only the language has one."
+  }
+ ],
+ "Purely Functional Data Structures": [
+  {
+   "first_why": "Okasaki's real book; own article unconfirmed.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 11:44 UTC",
+   "why": "Wikipedia covers the topic, not Okasaki's book, in its own article."
+  }
+ ],
+ "Python Crash Course": [
+  {
+   "first_why": "Popular book, but own Wikipedia article unconfirmed.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 11:44 UTC",
+   "why": "Popular book, but no own Wikipedia article known; fame makes no exception."
+  }
+ ],
+ "Rapid Development": [
+  {
+   "first_why": "Real McConnell book; own article unconfirmed.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 11:44 UTC",
+   "why": "Real McConnell book, but no own article known or found."
+  }
+ ],
+ "Reinforcement Learning: An Introduction": [
+  {
+   "first_why": "Sutton and Barto textbook; own article unconfirmed.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 11:44 UTC",
+   "why": "Real textbook, but no own Wikipedia article known or found."
+  }
+ ],
+ "Release It!": [
+  {
+   "first_why": "Real Nygard book; own article unconfirmed.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 11:44 UTC",
+   "why": "Real Nygard book, but no own article known or found."
+  }
+ ],
+ "Site Reliability Engineering": [
+  {
+   "first_why": "Evidence is the topic article, not the Google book.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 11:44 UTC",
+   "why": "Article covers the discipline, not the Google book."
+  }
+ ],
+ "Smalltalk Best Practice Patterns": [
+  {
+   "first_why": "Real Beck book; own article unconfirmed.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 11:44 UTC",
+   "why": "Real Beck book, but no own Wikipedia article known."
+  }
+ ],
+ "Software Architecture in Practice": [
+  {
+   "first_why": "Real textbook; own article unconfirmed.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 11:44 UTC",
+   "why": "Real textbook, but no own article known or found."
+  }
+ ],
+ "Software Craftsmanship": [
+  {
+   "first_why": "Evidence is the topic article, not McBreen's book.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 11:44 UTC",
+   "why": "Article covers the software craftsmanship topic, not McBreen's book."
+  }
+ ],
+ "Software Engineering: A Practitioner's Approach": [
+  {
+   "first_why": "Only the author's article is evidenced.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 11:44 UTC",
+   "why": "Title leads to author Roger Pressman's article; author article does not count."
+  }
+ ],
+ "Software Tools": [
+  {
+   "first_why": "Real Kernighan and Plauger book; own article unconfirmed.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-25 11:44 UTC",
+   "why": "Notable Kernighan and Plauger book; own article unclear."
+  }
+ ],
+ "Structured Computer Organization": [
+  {
+   "first_why": "Tanenbaum textbook; own article unconfirmed.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 11:44 UTC",
+   "why": "Real Tanenbaum textbook, but no own Wikipedia article known or found."
+  }
+ ],
+ "Structured Design": [
+  {
+   "first_why": "Evidence points to a topic article, not the book.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 11:44 UTC",
+   "why": "Lookup leads to the structured analysis topic article, not the book."
+  }
+ ],
+ "Structured Programming": [
+  {
+   "first_why": "Real Dahl-Dijkstra-Hoare book, but evidence is the topic article.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 11:44 UTC",
+   "why": "Article covers the paradigm, not the Dahl-Dijkstra-Hoare book."
+  }
+ ],
+ "Superintelligence: Paths, Dangers, Strategies": [
+  {
+   "first_why": "Has an article, but AI risk philosophy is borderline CS.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:44 UTC",
+   "why": "Own article; explanatory book whose main subject is artificial intelligence."
+  }
+ ],
+ "The Annotated Turing": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:44 UTC",
+   "why": "Petzold's explanatory book on Turing's paper, with its own article."
+  }
+ ],
+ "The Art of Readable Code": [
+  {
+   "first_why": "Real book; own article unconfirmed.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 11:44 UTC",
+   "why": "Real book, but no own Wikipedia article known."
+  }
+ ],
+ "The Computer and the Brain": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:44 UTC",
+   "why": "Von Neumann's computing book with its own article."
+  }
+ ],
+ "The Design and Analysis of Computer Algorithms": [
+  {
+   "first_why": "Aho, Hopcroft and Ullman textbook; own article unconfirmed.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 11:44 UTC",
+   "why": "Real textbook, but no own Wikipedia article known or found."
+  }
+ ],
+ "The Design and Implementation of the FreeBSD Operating System": [
+  {
+   "first_why": "Real systems book; own article unconfirmed.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 11:44 UTC",
+   "why": "Real book, but no own Wikipedia article known or found."
+  }
+ ],
+ "The Design of the UNIX Operating System": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:44 UTC",
+   "why": "Bach's well-known Unix internals book, with its own article."
+  }
+ ],
+ "The DevOps Handbook": [
+  {
+   "first_why": "Real book; own article unconfirmed.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 11:44 UTC",
+   "why": "Real book, but no own article known or found."
+  }
+ ],
+ "The Elements of Computing Systems": [
+  {
+   "first_why": "Real Nisan and Schocken book; own article unconfirmed.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:44 UTC",
+   "why": "Nisan and Schocken's Nand to Tetris textbook; recalled as having its own article."
+  }
+ ],
+ "The Elements of Statistical Learning": [
+  {
+   "first_why": "Real statistics and learning textbook; own article unconfirmed.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 11:44 UTC",
+   "why": "Real textbook, but no own Wikipedia article known or found."
+  }
+ ],
+ "The Go Programming Language": [
+  {
+   "first_why": "Donovan and Kernighan book; own article unconfirmed.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 11:44 UTC",
+   "why": "Real book, but no own article known; title points to the language."
+  }
+ ],
+ "The Java Programming Language": [
+  {
+   "first_why": "Real Java book; own article unconfirmed.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 11:44 UTC",
+   "why": "Real book, but no own article known; title points to the language."
+  }
+ ],
+ "The Little Schemer": [
+  {
+   "first_why": "Evidence points only to the author's article.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 11:44 UTC",
+   "why": "Lookup leads only to author Daniel P. Friedman's article, which does not count."
+  }
+ ],
+ "The Nature of Code": [
+  {
+   "first_why": "Real Shiffman book; own article unconfirmed.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 11:44 UTC",
+   "why": "Real Shiffman book, but no own article known or found."
+  }
+ ],
+ "The Psychology of Computer Programming": [
+  {
+   "first_why": "Classic book, but only the author's article is evidenced.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 11:44 UTC",
+   "why": "Title leads to author Gerald Weinberg's article; author article does not count."
+  }
+ ],
+ "The Science of Programming": [
+  {
+   "first_why": "Gries's real textbook; own Wikipedia article unconfirmed.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 11:44 UTC",
+   "why": "Real textbook, but no own Wikipedia article known or found by lookup."
+  }
+ ],
+ "Understanding the Linux Kernel": [
+  {
+   "first_why": "Real O'Reilly book; own article unconfirmed.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 11:44 UTC",
+   "why": "Real O'Reilly book, but no own Wikipedia article known or found."
+  }
+ ],
+ "What Computers Can't Do": [
+  {
+   "first_why": "Evidence points to an article on the author's views.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 11:44 UTC",
+   "why": "Title leads to article on Dreyfus's views, not the book itself."
+  }
+ ],
+ "Windows Internals": [
+  {
+   "first_why": "Real book series; own article unconfirmed.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 11:44 UTC",
+   "why": "Real book series, but no own Wikipedia article known or found."
+  }
+ ],
+ "Writing Solid Code": [
+  {
+   "first_why": "Real Maguire book; own article unconfirmed.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-25 11:44 UTC",
+   "why": "Real Maguire book; cannot tell whether it has its own article."
+  }
+ ],
+ "You Don't Know JS": [
+  {
+   "first_why": "Book series; own Wikipedia article unconfirmed.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 11:44 UTC",
+   "why": "Book series; no own Wikipedia article known."
+  }
+ ]
+}

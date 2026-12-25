@@ -1,0 +1,1017 @@
+{
+ "subkinds": [
+  {
+   "name": "preinstalled phone games",
+   "answers": [
+    {
+     "name": "Snake",
+     "aliases": [
+      "Nokia Snake",
+      "snake game"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Space Impact",
+     "aliases": [
+      "Nokia Space Impact"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Snake II",
+     "aliases": [
+      "Snake 2"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Bounce",
+     "aliases": [
+      "Nokia Bounce"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Rapid Roll",
+     "aliases": [
+      "Rapidroll"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Snake Xenzia",
+     "aliases": [
+      "Xenzia"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Bounce Tales",
+     "aliases": [
+      "Bounce Tales Nokia"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Pairs",
+     "aliases": [
+      "Nokia Pairs",
+      "Pairs II"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Bantumi",
+     "aliases": [
+      "Bantumi Nokia"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Link5",
+     "aliases": [
+      "Link 5"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Snake III",
+     "aliases": [
+      "Snake 3"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Nokia games",
+     "why": "Nokia-bundled and Nokia-made games"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Mobile games",
+     "why": "general mobile game members"
+    }
+   ]
+  },
+  {
+   "name": "feature-phone and early mobile downloads",
+   "answers": [
+    {
+     "name": "Gravity Defied",
+     "aliases": [
+      "Trial Racing"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Diamond Rush",
+     "aliases": [
+      "Gameloft Diamond Rush"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Tower Bloxx",
+     "aliases": [
+      "Tower Bloxx Deluxe"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Brain Challenge",
+     "aliases": [
+      "Gameloft Brain Challenge"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Asphalt: Urban GT",
+     "aliases": [
+      "Asphalt Urban GT",
+      "Asphalt Urban"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Ancient Empires",
+     "aliases": [
+      "Ancient Empires II",
+      "Ancient Empires 2"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Doom RPG",
+     "aliases": [
+      "Doom II RPG"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Wolfenstein RPG",
+     "aliases": [
+      "Wolf RPG"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Great Big War Game",
+     "aliases": [
+      "GBWG"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Pandemonium!",
+     "aliases": [
+      "Pandemonium",
+      "Pandemonium N-Gage"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "System Rush",
+     "aliases": [
+      "System Rush N-Gage"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Pocket Kingdom: Own the World",
+     "aliases": [
+      "Pocket Kingdom"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Bubble Bash",
+     "aliases": [
+      "Bubble Bash mobile"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:J2ME games",
+     "why": "Java ME phone games"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Symbian games",
+     "why": "Symbian phone games"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:N-Gage games",
+     "why": "N-Gage phone games"
+    }
+   ]
+  },
+  {
+   "name": "phone-first smartphone games",
+   "answers": [
+    {
+     "name": "Angry Birds",
+     "aliases": [
+      "Angry Birds Classic"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Candy Crush Saga",
+     "aliases": [
+      "Candy Crush"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Flappy Bird",
+     "aliases": [
+      "Flappy"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Subway Surfers",
+     "aliases": [
+      "Subway Surfer"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Temple Run",
+     "aliases": [
+      "Temple Run 2"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Fruit Ninja",
+     "aliases": [
+      "Fruit Ninja Classic"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Clash of Clans",
+     "aliases": [
+      "CoC",
+      "Clash Of Clans"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Doodle Jump",
+     "aliases": [
+      "Doodle Jumper"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Cut the Rope",
+     "aliases": [
+      "Cut Rope"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "2048",
+     "aliases": [
+      "2048 game"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Plague Inc.",
+     "aliases": [
+      "Plague Inc",
+      "Plague Incorporated"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "My Talking Tom",
+     "aliases": [
+      "Talking Tom"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Jetpack Joyride",
+     "aliases": [
+      "Jetpack Joy Ride"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Monument Valley",
+     "aliases": [
+      "Monument Valley 2"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Tiny Wings",
+     "aliases": [
+      "Tiny Wing"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Infinity Blade",
+     "aliases": [
+      "Infinity Blade II"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Alto's Adventure",
+     "aliases": [
+      "Altos Adventure",
+      "Alto's Odyssey"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Crossy Road",
+     "aliases": [
+      "Crossy Roads"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Hill Climb Racing",
+     "aliases": [
+      "Hill Climb"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Geometry Dash",
+     "aliases": [
+      "GD geometry"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Words with Friends",
+     "aliases": [
+      "Words With Friends"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Draw Something",
+     "aliases": [
+      "Draw Something Zynga"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Threes",
+     "aliases": [
+      "Threes!"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Canabalt",
+     "aliases": [
+      "Canabalt game"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Super Hexagon",
+     "aliases": [
+      "Hexagon Terry"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Ridiculous Fishing",
+     "aliases": [
+      "Ridiculous Fishing A Tale of Redemption"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Superbrothers: Sword & Sworcery EP",
+     "aliases": [
+      "Sword and Sworcery",
+      "Sword & Sworcery"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Letterpress",
+     "aliases": [
+      "Letterpress game"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Device 6",
+     "aliases": [
+      "Device6"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Zombies, Run!",
+     "aliases": [
+      "Zombies Run",
+      "Zombies, Run"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Space Invaders Infinity Gene",
+     "aliases": [
+      "Infinity Gene"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:IOS games",
+     "why": "iOS game articles"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Android (operating system) games",
+     "why": "Android game articles"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Mobile games",
+     "why": "mobile game articles"
+    }
+   ]
+  },
+  {
+   "name": "live-service mobile games",
+   "answers": [
+    {
+     "name": "Clash Royale",
+     "aliases": [
+      "Clash Royal"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Brawl Stars",
+     "aliases": [
+      "Brawlstars"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Genshin Impact",
+     "aliases": [
+      "Genshin"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Honkai: Star Rail",
+     "aliases": [
+      "Honkai Star Rail",
+      "HSR"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Free Fire",
+     "aliases": [
+      "Garena Free Fire"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Mobile Legends: Bang Bang",
+     "aliases": [
+      "Mobile Legends",
+      "MLBB"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Honor of Kings",
+     "aliases": [
+      "King of Glory"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Marvel Snap",
+     "aliases": [
+      "Marvel Snap game"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "League of Legends: Wild Rift",
+     "aliases": [
+      "Wild Rift",
+      "LoL Wild Rift"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Raid: Shadow Legends",
+     "aliases": [
+      "Raid Shadow Legends"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Rise of Kingdoms",
+     "aliases": [
+      "Rise of Kingdoms Lost Crusade"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Fate/Grand Order",
+     "aliases": [
+      "FGO",
+      "Fate Grand Order"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Coin Master",
+     "aliases": [
+      "Coinmaster"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Royal Match",
+     "aliases": [
+      "Royal Match game"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Diablo Immortal",
+     "aliases": [
+      "Diablo Immortals"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Arena of Valor",
+     "aliases": [
+      "AoV"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Puzzle & Dragons",
+     "aliases": [
+      "Puzzle and Dragons",
+      "PAD"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Monster Strike",
+     "aliases": [
+      "Monst"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Arknights",
+     "aliases": [
+      "Arknights game"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Blue Archive",
+     "aliases": [
+      "Blue Archive game"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Azur Lane",
+     "aliases": [
+      "Azurlane"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Uma Musume Pretty Derby",
+     "aliases": [
+      "Uma Musume"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Summoners War",
+     "aliases": [
+      "Summoners War Sky Arena"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Lords Mobile",
+     "aliases": [
+      "Lords Mobile game"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Gacha games",
+     "why": "gacha mobile titles"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Supercell games",
+     "why": "Supercell phone games"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Tencent games",
+     "why": "Tencent mobile titles"
+    }
+   ]
+  },
+  {
+   "name": "ports and cross-platform releases",
+   "answers": [
+    {
+     "name": "Tetris",
+     "aliases": [
+      "Tetris mobile"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Among Us",
+     "aliases": [
+      "Amongus"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Minecraft",
+     "aliases": [
+      "Minecraft Pocket Edition",
+      "Minecraft PE"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Plants vs. Zombies",
+     "aliases": [
+      "Plants vs Zombies",
+      "PvZ"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Fortnite",
+     "aliases": [
+      "Fortnite Mobile"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Roblox",
+     "aliases": [
+      "Roblox mobile"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Wordle",
+     "aliases": [
+      "NYT Wordle"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Stardew Valley",
+     "aliases": [
+      "Stardew"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Terraria",
+     "aliases": [
+      "Terraria mobile"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Grand Theft Auto: San Andreas",
+     "aliases": [
+      "GTA San Andreas",
+      "GTA SA"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Resident Evil 4",
+     "aliases": [
+      "RE4",
+      "Resident Evil 4 Remake"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Pac-Man",
+     "aliases": [
+      "Pacman"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Sonic the Hedgehog",
+     "aliases": [
+      "Sonic mobile",
+      "Sonic 1 mobile"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Hearthstone",
+     "aliases": [
+      "Hearthstone Heroes of Warcraft"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Balatro",
+     "aliases": [
+      "Balatro mobile"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Vampire Survivors",
+     "aliases": [
+      "Vampire Survivor"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Chrono Trigger",
+     "aliases": [
+      "Chrono Trigger mobile"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Slay the Spire",
+     "aliases": [
+      "StS"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Papers, Please",
+     "aliases": [
+      "Papers Please"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Limbo",
+     "aliases": [
+      "Playdead Limbo"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Alien: Isolation",
+     "aliases": [
+      "Alien Isolation"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Civilization VI",
+     "aliases": [
+      "Civ 6",
+      "Civilization 6"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Assassin's Creed Mirage",
+     "aliases": [
+      "AC Mirage",
+      "Assassins Creed Mirage"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Death Stranding",
+     "aliases": [
+      "Death Stranding Director's Cut"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Android (operating system) games",
+     "why": "includes many ported titles"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:IOS games",
+     "why": "includes many ported titles"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Video games with cross-platform play",
+     "why": "cross-platform titles to check for phone release"
+    }
+   ]
+  },
+  {
+   "name": "mobile editions of franchises",
+   "answers": [
+    {
+     "name": "Pokémon Go",
+     "aliases": [
+      "Pokemon Go",
+      "Pokemon GO"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Call of Duty: Mobile",
+     "aliases": [
+      "COD Mobile",
+      "CODM",
+      "Call of Duty Mobile"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "PUBG Mobile",
+     "aliases": [
+      "PUBG",
+      "PlayerUnknown's Battlegrounds Mobile"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Super Mario Run",
+     "aliases": [
+      "Mario Run"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Mario Kart Tour",
+     "aliases": [
+      "MKT"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Animal Crossing: Pocket Camp",
+     "aliases": [
+      "Pocket Camp",
+      "Animal Crossing Pocket Camp"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Pokémon Unite",
+     "aliases": [
+      "Pokemon Unite"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Pokémon TCG Pocket",
+     "aliases": [
+      "Pokemon TCG Pocket",
+      "TCG Pocket"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Monster Hunter Now",
+     "aliases": [
+      "MH Now"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Fallout Shelter",
+     "aliases": [
+      "Fallout Shelter mobile"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Fire Emblem Heroes",
+     "aliases": [
+      "FEH"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Harry Potter: Wizards Unite",
+     "aliases": [
+      "Wizards Unite",
+      "Harry Potter Wizards Unite"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Minecraft Earth",
+     "aliases": [
+      "Minecraft Earth AR"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Warcraft Rumble",
+     "aliases": [
+      "Warcraft Rumble mobile"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Apex Legends Mobile",
+     "aliases": [
+      "Apex Mobile"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Pikmin Bloom",
+     "aliases": [
+      "Pikmin Bloom Niantic"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "The Simpsons: Tapped Out",
+     "aliases": [
+      "Simpsons Tapped Out",
+      "Tapped Out"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Dr. Mario World",
+     "aliases": [
+      "Dr Mario World"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Pokémon Masters EX",
+     "aliases": [
+      "Pokemon Masters",
+      "Pokemon Masters EX"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Pokémon video games",
+     "why": "Pokémon phone titles among members"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Mobile games",
+     "why": "mobile editions and spin-offs"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:IOS games",
+     "why": "iOS franchise editions"
+    }
+   ]
+  }
+ ],
+ "writer": "claude-sonnet-5-5"
+}

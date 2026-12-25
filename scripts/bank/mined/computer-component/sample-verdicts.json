@@ -1,0 +1,102 @@
+{
+ "Schottky diode": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Discrete diode soldered on motherboards (VRM, power); electronic component list. Deep tier plausible."
+ },
+ "decoupling capacitor": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named capacitor kind on boards; capacitor is in scope. Bypass capacitor is an alias. Tier plausible."
+ },
+ "CMOS RAM": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Chip on the motherboard holding BIOS settings; aliases cover CMOS. Memory leak tier plausible."
+ },
+ "flash memory controller": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Chip on an SSD inside the case; Wikipedia article exists. Tier plausible."
+ },
+ "backplane": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Named in scope spec core boards. The spec lists it as a sub-kind, and it is a specialist term for desktops, so Race condition is more fitting than leak."
+ },
+ "FPGA": {
+  "member": true,
+  "tier_ok": true,
+  "why": "FPGA cards and chips sit in desktop cases (accelerator cards); a chip kind. Tier plausible."
+ },
+ "disk restore card": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Historical expansion card with a Wikipedia article; obscure so deep tier fits."
+ },
+ "ZIF socket": {
+  "member": true,
+  "tier_ok": true,
+  "why": "CPU socket kind found on motherboards; Wikipedia category lists Zero insertion force. Deep tier OK."
+ },
+ "programmable interval timer": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Intel 8253/8254 chip on PC motherboards; Wikipedia article exists. Heisenbug fits."
+ },
+ "cache chip": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Discrete cache chip is explicitly in scope. Tier plausible."
+ },
+ "bus controller": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Chip kind on boards, named in kernel sources. Race tier plausible."
+ },
+ "keyboard controller": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Chip (8042) on motherboards; Wikipedia article in the Motherboard category. Tier plausible."
+ },
+ "DPU": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Data processing unit is a SmartNIC card in servers and desktops; Wikipedia lists it as an integrated circuit. Deep tier fits."
+ },
+ "Zip drive": {
+  "member": false,
+  "tier_ok": true,
+  "why": "A brand and product (Iomega); the kind is removable disk drive, and many Zip drives were external. Not a kind of part."
+ },
+ "baseboard management controller": {
+  "member": false,
+  "tier_ok": true,
+  "why": "Server-board feature; the evidence is for memory management controller, not a BMC. Not typical of desktop cases, and unsure it counts."
+ },
+ "Zener diode": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Discrete diode soldered on boards; listed in the electronic component article. Deep tier fits."
+ },
+ "polymer capacitor": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Capacitor kind found on motherboards and graphics cards; Wikipedia article exists. Tier plausible."
+ },
+ "EPROM": {
+  "member": true,
+  "tier_ok": true,
+  "why": "ROM chip kind once used for BIOS in desktops; Wikipedia article exists. Tier plausible."
+ },
+ "CMOS battery": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named in the scope spec as an example; a member. Commonly known, so npe fits."
+ },
+ "flexible flat cable": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Internal cable kind, in scope under internal connections; Wikipedia article exists. Tier plausible."
+ }
+}

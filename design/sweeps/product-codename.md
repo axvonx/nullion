@@ -1,0 +1,1351 @@
+# Precision sweep: product-codename
+
+1342 unconfirmed answers judged; 56 moved to the Inbox. Put one back by moving its line to its tier and dropping `(suggested: ...)` (or run promote-inbox.py --any-source).
+
+## Moved to the Inbox
+
+- Neo (Memory leak): 'Neo' is the marketed part of the public name MacBook Neo, which is a release name, not an internal codename. The internal codename in the source is J700.
+- Project Q (Memory leak): No source line and no reliable recall of a Project Q codename for a product. Unsure it exists, so false.
+- Kalamata (Race condition): Apple silicon chip-family codename. Chip codenames are out of scope, as with Hummingbird.
+- Sequoia (Race condition): Public marketed name of macOS 15 (out of scope); the codename listed for macOS 15 is Glow, and the HFS Plus b-tree reference is an unrelated internal label.
+- Project Needlemouse (Race condition): Development name of a Sonic the Hedgehog 4 video game, which is a game title rather than an OS, console or tech product. Outside the scope.
+- Tiger (Race condition): Tiger is the marketed Mac OS X 10.4 name, which is a public release name and out of scope. The listed TigerMerlot and TigerAtlanta entries are build names, not the answer 'Tiger'.
+- Beyond (Race condition): No line names 'Beyond'. The evidence cites beyond0lte, which is a different string and cannot be used to derive this entry. Not supported by the batch lines.
+- Hima (Race condition): No line names 'Hima'. The only supporting lines are himaul and himawl, which are separate strings and not variants of this exact name in the batch.
+- Oberon (Race condition): The only supporting line names a Linux smart card HOWTO document, which is not an OS, console or tech product. The public Oberon OS name is not a codename.
+- Deckard (Race condition): No source line names it, and I cannot verify a tech-product codename 'Deckard' from my own knowledge. The disambiguation page does not establish the codename, so I am unsure it exists.
+- Project Jupiter (Race condition): No source line names it, and I cannot confirm it as a known internal codename from the evidence or memory, so I am unsure it exists.
+- Chakra (Race condition): Chakra is a public open-source Linux distribution name, which the scope excludes. The evidence is only a namesake article and no line lists it as a codename.
+- D (Heisenbug): A single letter taken from LineageOS device file names (I001D, Z00D) is a model-number suffix, not a codename for a product. It is a fragment, not a name.
+- Kirin (Heisenbug): Kirin is HiSilicon's public chip family name. Chip and core codenames are out of scope, and the device-file evidence does not show it naming a specific product. Its tier is also too deep for a widely known chip name.
+- Darcy (Heisenbug): The only source line is mdarcy (and mdarcy_tab). Darcy is a stripped variant of that m-prefixed codename, not a name that appears in any source, and the Wikipedia page is a namesake.
+- Spike (Heisenbug): The cited Quadra 700 rows name Evo 200 and IIce, not Spike. Existence is not shown by the evidence.
+- Cyclone (Heisenbug): The cited Quadra 840AV rows name Typhoon and Quadra 1000, not Cyclone. Existence is not shown by the evidence.
+- Spartacus (Heisenbug): The cited Twentieth Anniversary Macintosh rows name Pomona and Smoke and Mirrors, not Spartacus. Existence is not shown by the evidence.
+- iMusic (Heisenbug): No batch line names it; the evidence is an unverified filter citation, so it cannot be kept under the rule that entries must come from batch lines.
+- Scandium (Heisenbug): Listed as the codename for the Apple Watch Blood Oxygen feature. That names a feature, not an operating system, console or product, so it falls outside the scope.
+- Burrito (Heisenbug): Listed only as the codename for the Apple Watch sleep-tracking feature, which is a feature rather than an OS, console, or product. Out of scope.
+- Everest (Heisenbug): The only source line uses Everest as an Apple CPU core codename (Apple A16/A17 cores), which is out of scope; the Mount Everest article is a namesake.
+- Hawk (Heisenbug): No line names bare Hawk; the evidence shows only compounds (KittyHawk, BraveHawk 200 DC3), and Hawk II is a version variant.
+- Hummingbird (Heisenbug): Explicitly out of scope: Samsung mobile processor and chip/core codenames are excluded (line shows Sun StorEdge L1000 but the scope names Hummingbird as a chip codename).
+- Hurricane (Heisenbug): Chip core codename (Apple A10 Hurricane cores); chip and core codenames are out of scope.
+- Jade (Heisenbug): The bare name is ambiguous. In the source it appears as Jade C-Chop, an Apple chip die codename, which is out of scope. The Mac SE/30 codename is Green Jade, a variant name, so the bare entry does not stand as a product codename.
+- Khepri (Heisenbug): Codename for IBM two-way processors per the source. This is a chip or core codename, which is out of scope.
+- M2 (Heisenbug): Primarily the Apple M2 chip name, which is out of scope; the device-level evidence only uses it as a chip-based label.
+- Mac ± (Heisenbug): The cited source lines name Fat Mac and Little Big Mac, not Mac ±; no evidence shown for this entry, and I am unsure it exists as cited.
+- Morgan (Heisenbug): Source line names it as the codename for the AMD Duron processor, which is a chip codename and is out of scope.
+- Othello (Heisenbug): Source line: Othello – Sun cPCI 500 MHz USIIe CPU. This names a processor, which falls under the out-of-scope chip and core codenames.
+- Sunfire (Heisenbug): Neither cited line names Sunfire as a codename. Cherrystone and Daktari are the codenames, and Sun Fire is a marketed product line name. Sunfire+ is a variant.
+- Topcat (Heisenbug): Named for the microSPARC IIi chip plus cache module, so it is a chip/core codename, which the scope excludes.
+- Vulcan (Heisenbug): The list gives Vulcan as the name of a CPU (Cortet is its codename). Chip names are out of scope, and the Everest entry only links to a Vulcan website.
+- Zephyr (Heisenbug): Core microarchitecture codename within Apple's A10 Fusion chips. Chip and core codenames are out of scope.
+- Cayman (Heisenbug): Codename of the Apple A10 Fusion chip itself. Chip codenames are out of scope.
+- Chagall (Heisenbug): No source line names it. The filter cites only chagalllte, so the existence of this entry is unverified.
+- Crown (Heisenbug): No source line names it. The filter cites only crownlte, so the existence of this entry is unverified.
+- Klimt (Heisenbug): No source line names it. The filter cites only klimtwifi, so the existence of this entry is unverified.
+- Lentis (Heisenbug): No source line names it. The filter cites only lentislte, so the existence of this entry is unverified.
+- Mondrian (Heisenbug): No batch line names it. The only support is an unverified filter citing the file name mondrianwifi, and the Wikipedia hit is the painter Piet Mondrian. Not confirmed as a codename.
+- Zero (Heisenbug): No batch line names it. It is only a fragment of the file name zerofltexx, flagged unverified, and is a common English word. Not an attested codename.
+- Classic (Heisenbug): The source lines give Macintosh Classic and Macintosh Classic II as retail names, with codenames Civic and Apollo. Classic alone is a public release name, which is out of scope, and the heisenbug tier is wrong for a well-known retail name.
+- Firetruck (Heisenbug): Source line ties it to Sun UltraSPARC, which points to a CPU chip codename. Chip codenames are out of scope.
+- Sonoma (Heisenbug): Sonoma is the marketed macOS 14 release name, which is out of scope. The Centrino codename is a chip-platform name. It is also widely known, so heisenbug is the wrong tier.
+- Vortex (Heisenbug): Source lines name it as a core in the Apple A12 Bionic. Core and microarchitecture codenames are out of scope.
+- Cube (Heisenbug): Cube is the shortened public name of the Power Mac G4 Cube, a retail product name and out of scope. Rubicon and Trinity are the codenames. It is a common word and well known, so heisenbug is wrong.
+- Niagara (Heisenbug): Source line describes it as a Sun UltraSPARC 8-processor CPU codename. Chip codenames are out of scope.
+- Project Mercury (Heisenbug): The only evidence is the NASA program article, a space program rather than a tech product codename. Unsure it is a computing codename.
+- Project Pegasus (Heisenbug): Only a disambiguation page, which points to the Pegasus spyware or unrelated uses. No evidence of a tech product codename.
+- Alchemy (Heisenbug): Evidence is only a generic article. No source confirms a tech product codename, so unsure it exists as one.
+- Centaurus (Heisenbug): Evidence is only the astronomical constellation article. No source confirms a computing codename, so unsure it exists.
+- Project Siena (Heisenbug): No source line and no article. Unsure it exists as a tech product codename. The alias is only a spelling variant.
+- Iris (Heisenbug): Evidence is only a disambiguation page. Iris is a common word and a marketed GPU brand, not a confirmed codename.
+- Project Brainwave (Heisenbug): No source line names it, and I can't confirm it is an internal codename for an OS or console. It is a public Microsoft FPGA AI platform name, so it falls outside the scope's OS, console and device codename focus. Heisenbug is a plausible tier for an obscure name.
+- Project Olympus (Heisenbug): No source line names it. It is a publicly announced Microsoft open-hardware datacenter server design, not a pre-release internal codename for an OS or console. Heisenbug is a plausible tier for a name this obscure to the trivia audience.
+
+## Kept
+
+- Longhorn
+- Chicago
+- Project Natal
+- Dolphin
+- Revolution
+- Whistler
+- Xenon
+- Millennium
+- Metro
+- Sydney
+- Cheetah
+- Copland
+- Puma
+- NX
+- Project Reality
+- Project Morpheus
+- Memphis
+- Cairo
+- Durango
+- Threshold
+- Redstone
+- Yukon
+- Avalon
+- Indigo
+- Monad
+- Scorpio (tier doubted: Xbox One X console codename in scope, but it was widely publicised, so it sits closer to npe than a deep tier.)
+- Scarlett (tier doubted: Xbox Series X|S console codename in scope; widely known to gamers, so the deep tier is too high.)
+- Blue
+- Mango
+- Midori
+- Spartan (tier doubted: Project Spartan, the development codename for Microsoft Edge, a software product in scope. Widely reported, so closer to npe.)
+- Roslyn
+- Pink
+- Mars
+- Titan
+- iTV
+- Carl Sagan
+- Nitro
+- Purple
+- Rhapsody
+- Marklar
+- Marzipan
+- Interface Manager
+- Katana
+- Oak
+- Orbis (tier doubted: PS4 development codename (source line 'Orbis – PlayStation 4'). The scope's race example, not memory leak.)
+- Project Café
+- Winchester
+- Swing
+- Prospero
+- Project Ara
+- WinFS
+- Blackcomb
+- Vienna
+- Whidbey
+- Anaconda
+- Lockhart (tier doubted: Development codename for the Xbox Series S (source line 'Lockhart'). Real and in scope, but the scope's heisenbug example, not race.)
+- DirectX Box
+- Janus
+- Sparta
+- Snowball
+- Detroit
+- Nashville
+- Daytona (tier doubted: Listed as a Microsoft codename and as an Apple codename. The scope spec's own examples place Daytona at heisenbug, not race.)
+- Wolfpack
+- Neptune
+- Freestyle
+- Harmony
+- Aurora
+- Sun Valley
+- Hudson Valley
+- Vanadium
+- Vibranium
+- Manganese
+- Iron
+- Cobalt
+- Nickel
+- Copper
+- Germanium
+- Talisker
+- Merlin
+- Apollo
+- Red Dog
+- Anaheim
+- Hydra
+- Morro
+- O'Hare
+- Panther
+- Pinball
+- Protogon
+- Viridian
+- Cascadia
+- Shiloh
+- Katmai
+- Denali
+- Hekaton
+- Catapult
+- Geneva
+- Falcon
+- Thunder
+- Cassini
+- Phoenix
+- Everett
+- Orcas
+- Monaco
+- Astoria
+- Atlas
+- Hailstorm
+- Volta
+- Centennial
+- Opus
+- Oslo
+- Blackbird
+- Honolulu
+- Kumo
+- Mira
+- Origami
+- Palladium
+- Pong
+- Spacewar
+- Akita
+- Angler
+- Bacon
+- Barbet
+- Bluejay
+- Blueline
+- Bramble
+- Bullhead
+- Caiman
+- Cheeseburger
+- Coral
+- Crosshatch
+- Dumpling
+- Enchilada
+- Felix
+- Flame
+- Flounder
+- Fugu
+- Guacamole
+- Hammerhead
+- Hotdog
+- Husky
+- Instant Noodle
+- Komodo
+- Lemonade
+- Lynx
+- Maguro
+- Mako
+- Manta
+- Marlin
+- Mustang
+- Oriole
+- Raven
+- Redfin
+- Sailfish
+- Sargo
+- Shamu
+- Shiba
+- Sunfish
+- Taimen
+- Walleye
+- Fat Mac
+- Aladdin
+- Wallstreet
+- Lombard
+- Pismo (tier doubted: Apple codename for the PowerBook G3 (FireWire), per the Apple codenames list. The scope spec places Pismo in the heisenbug tier, not race.)
+- Mercury
+- Piltdown Man
+- Yosemite
+- Sawtooth
+- Yikes!
+- Solarium
+- Madrid
+- Greymatter
+- Mozart
+- Tempo
+- Allegro
+- Gershwin
+- Alpine
+- Jasper
+- Kodiak
+- Pinot
+- Merlot
+- Zinfandel
+- Syrah
+- Ubiquity
+- SuperMario
+- Skia
+- Broadway
+- 19H1
+- Astro
+- Bender
+- Blue Box
+- Candy (tier doubted: Internal codename for the Atari 400 in the computer codenames list; obscure enough to sit at heisenbug rather than race.)
+- Colleen (tier doubted: Internal codename for the Atari 800 in the computer codenames list; obscure enough to sit at heisenbug rather than race.)
+- Dollhouse
+- Galileo
+- K2
+- Lorraine
+- Midway
+- Monterey
+- Nevada
+- NuKernel
+- Pippin
+- Project Atlantis
+- Project Chess
+- Starfire
+- Yellow Box
+- Sagit
+- Handy
+- Dream
+- Courier
+- Andromeda
+- Project Soli
+- Project Starline
+- Project Glass
+- Ellewood
+- Brooklin
+- Edinburgh
+- Edmonton
+- Count
+- Helix
+- Jastro
+- Winball
+- Razzle
+- Impala
+- Triton
+- Asteroid
+- Odyssey
+- Mantis
+- Symphony
+- Slalom
+- Emerald
+- Diamond
+- Springboard
+- Lonestar
+- Bobcat
+- Eiger
+- Mönch
+- Quattro
+- Vail
+- Cougar
+- Centro
+- Fiji
+- Cascades
+- Quebec
+- Santorini
+- Titanium
+- Zinc
+- Gallium
+- Dilithium
+- Selenium
+- Bromine
+- Krypton
+- Rubidium
+- Pegasus
+- Alder
+- Birch
+- Cedar
+- Jameson
+- McKendric
+- Macallan
+- Yamazaki
+- Chelan
+- Rapier
+- Ozone
+- Magneto
+- Crossbow
+- 6 on 6
+- Maldives
+- Photon
+- Tahiti
+- Tokyo
+- Zurich
+- Barcelona
+- Beihai
+- Cornerstone
+- Frosting
+- Jupiter
+- Neon
+- Piton
+- Rincon
+- Stimpy
+- Sphinx
+- Plato
+- Rosetta (tier doubted: Listed in the Microsoft codenames list, so it is a valid codename. But 'Rosetta' is widely known as Apple's public translation layer, so it likely sits at npe rather than heisenbug.)
+- Picasso
+- Kilimanjaro
+- Juneau
+- Crescent
+- Helsinki
+- Seattle
+- Aris
+- Dallas
+- Hermes
+- Viper
+- Normandy
+- Stirling
+- Escher
+- Zamboni
+- Boston
+- Cuervo
+- Aspen
+- Hatteras
+- Ocracoke
+- Currituck
+- Bodie
+- Tuscany
+- Eaglestone
+- KittyHawk
+- Rainier
+- Camano
+- Rosario
+- Cider
+- Fusion
+- Jolt
+- Lightning
+- Project 7
+- Clarity
+- Jakarta
+- Godot
+- Albany
+- Bandit
+- Barney
+- Betty
+- Budapest
+- Bullet
+- Cirrus
+- Tsunami
+- Danube
+- Dino
+- Deco
+- Greenwich
+- Istanbul
+- Maestro
+- Ren
+- Rigel
+- Tahoe (tier doubted: Listed as a Microsoft codename, but macOS 26 Tahoe is a public release name that many people would recall first, so it is likely easier than heisenbug.)
+- Utopia
+- Acropolis
+- Aero Diamond
+- Alexandria
+- Argo
+- Atlanta
+- Baraboo
+- Concur
+- Dorado
+- Eldorado
+- Ibiza
+- Kratos
+- Marvel
+- Media2Go
+- Milan
+- Softsled
+- Springfield
+- Wolverine
+- Amber
+- Addison
+- Hannah
+- Akari
+- Akatsuki
+- Akershus
+- Albus
+- Anne
+- Armani
+- Aston
+- Athene
+- Audi
+- Aura
+- Avicii
+- Axolotl
+- Baracus
+- Bardock
+- Bathena
+- Beast
+- Beckham
+- Berkeley
+- Berlin
+- Billie
+- Blazer
+- Borneo
+- Bronco
+- Capricorn
+- Castor
+- Cedric
+- Cepheus
+- Chaozu
+- Charlotte
+- Chef
+- Cheryl
+- Chiron
+- Comet
+- Condor
+- Corvette
+- Crackling
+- Cupid
+- Deadpool
+- Deb
+- Denver
+- Devon
+- Dipper
+- Discovery
+- Dodge
+- Dogo
+- Dopinder
+- Dragon
+- Dre
+- Dubai
+- Ebba
+- Elish
+- Ellis
+- Enuma
+- Equuleus
+- Ether
+- Evert
+- Fairlady
+- Figo
+- Fogo
+- Frankel
+- Fuxi
+- Gemini
+- Ghost
+- Giulia
+- Gohan
+- Griffin
+- Grus
+- Gunnar
+- Ham
+- Harpia
+- Hawao
+- Hayabusa
+- Heart
+- Huashan
+- Hummer
+- Hydrogen
+- Infiniti
+- Ingot
+- Ivy
+- Jalebi
+- Jasmine
+- Jason
+- Jaws
+- Karin
+- Kenzo
+- Kingdom
+- Kipper
+- Kiwi
+- Kuntao
+- Lake
+- Lancelot
+- Land
+- Lavender
+- Lettuce
+- Lexus
+- Libra
+- Lithium
+- Luigi
+- Lux
+- Lyriq
+- Manaus
+- Martini
+- Maserati
+- Mata
+- Mayfly
+- Mermaid
+- Messi
+- Miami
+- Mido
+- Mint
+- Monet
+- Montana
+- Nabu
+- Natrium
+- Nicepool
+- Nicki
+- Nuwa
+- Obiwan
+- Ocean
+- Onyx
+- Oppen
+- Oscar
+- Osprey
+- Otus
+- Paella
+- Parker
+- Payton
+- Peach
+- Peregrine
+- Perseus
+- Piccolo
+- Pioneer
+- Platina
+- Polaris
+- Pollux
+- Pyrite
+- Quartz
+- Racer
+- Rango
+- Renoir
+- Rhode
+- River
+- Roth
+- Sabrina
+- Sake
+- Salami
+- Sif
+- Sirius
+- Socrates
+- Stallion
+- Sumire
+- Sunstone
+- Surnia
+- Surya
+- Suzu
+- Suzuran
+- Tangorpro
+- Taoshan
+- Targa
+- Tegu
+- Tenshi
+- Thea
+- Thor
+- Thyme
+- Tifa
+- Tissot
+- Tokay
+- Toro
+- Trident
+- Troika
+- Tsubasa
+- Tulip
+- Tungsten
+- Twolip
+- Umi
+- Unicorn
+- Ursa
+- Vayu
+- Vela
+- Venus
+- Victara
+- Violet
+- Voyager
+- Wade
+- Waffle
+- Wayne
+- Whyred
+- Xueying
+- Yuga
+- Zangya
+- Zeus
+- Zippo
+- Zizhan
+- Durian
+- Pogo
+- Wilma
+- Double Exposure
+- NuMustang
+- Rio
+- New Orleans
+- Haywire
+- Gizmo
+- Cortland
+- Tenspeed
+- Mr. T (tier doubted: Apple internal codename for the Macintosh Plus, in both the Apple codenames list and the computer technology code names list. Well known to Mac historians, so it is likely npe or race rather than heisenbug.)
+- Chablis
+- Fafnir
+- Freeport
+- Little Big Mac
+- Paris
+- Atlantic
+- Pacific
+- Weed Whacker
+- Stealth
+- Erickson
+- Brazil
+- Spock
+- Malibu
+- Dragonkid
+- Foster Farms
+- Hook
+- Optimus
+- Civic
+- Slice
+- Speedbump
+- Crusader
+- Tempest
+- Wombat
+- Eclipse
+- Zydeco
+- Peter Pan
+- Northern Lights
+- Bismol
+- Lanai
+- Marble
+- Son of Pismo
+- Columbus
+- Life Savers
+- Kihei
+- Kiva
+- Horizon
+- Tessera
+- Hero
+- Fino
+- Kaleidoscope
+- Twiggy
+- Asahi
+- Colt 45
+- Tim
+- Road Warrior
+- Brooks
+- Dart LC
+- Converse
+- Hokusai
+- Jedi
+- Omega
+- Epic
+- Hooper
+- DBLite
+- Cinnamon
+- Ansel
+- Yeager
+- AJ
+- Kanga
+- Ivory
+- Halo
+- Tanzania
+- Frosty
+- Bongo
+- Chimera
+- Elixir
+- Hacksaw
+- Gazelle
+- Catalyst
+- TNT
+- Cold Fusion
+- Kansas
+- PowerExpress
+- Artemis
+- Gossamer
+- El Capitan (tier doubted: Internal codename for a G3 Blue & White enclosure, listed in the Apple codenames source. It is also the public name of macOS 10.11, so it is widely known and a deep heisenbug tier is probably too hard; npe or leak fits better.)
+- Stumpy
+- Silk
+- Clockwork
+- Mystic
+- Nichrome
+- Rubicon
+- Cypher
+- Cyberpup
+- Funnelweb
+- Golden Gate (tier doubted: Apple codename for eWorld 1.1 in the source list. The same name is also the better-known macOS 11 Big Sur codename, so it is likely npe or leak rather than heisenbug.)
+- CarCraft
+- Verduras
+- SuperPrawn
+- Killer Bees
+- Mesa
+- Pearl
+- Ferrari
+- Lisbon
+- Dulcimer
+- Project Alaska
+- Garta
+- Franc
+- Luck
+- Campos
+- Seymour
+- Gobi
+- Firenze
+- Fuse
+- Alexander
+- Warhol
+- Matador
+- Serenity
+- Tantor
+- Suntory
+- Jindo
+- Jingle
+- Theremin
+- Harmonica
+- Harpsichord
+- Cinar
+- Emet
+- Fatsa
+- Gebze
+- Peace
+- Yager
+- Archer
+- Satellite
+- Starlinks
+- Antares
+- Big Deal
+- SixPack
+- Terminator
+- Furnishings 2000
+- 7Up
+- Cube-E
+- Jirocho
+- Danook
+- Thag
+- Marconi
+- Unity
+- Buster
+- Son of Buster
+- Ides of Buster
+- Orient Express
+- Bride of Buster
+- Ric Ford Release
+- Veronica
+- Minuet
+- Fortissimo
+- Moonlight
+- Limelight
+- Heavenly
+- Snowbird
+- Oktoberfest
+- Little Bear
+- Big Bear
+- Sugar Bowl
+- Timberline
+- Kirkwood
+- Northstar
+- Wildcat
+- Apex
+- Baker
+- Telluride
+- Hoodoo
+- Sundance
+- Brighton
+- Innsbruck
+- Sochi
+- Okemo
+- Stowe
+- Donner
+- Monarch
+- Boulder
+- Castlerock
+- Dillon
+- Eagle
+- Frisco
+- Genoa
+- Whitetail
+- Butler
+- Corry
+- Dubois
+- Erie
+- Franklin
+- Greensburg
+- Tigris
+- Bursa
+- Dalaman
+- Azul
+- Sky
+- Dawn
+- Crystal
+- Rave
+- Bell
+- Cyan
+- Bunsen
+- Gonzo
+- Hera
+- Beaker
+- Red
+- Green
+- Blackrider
+- Chardonnay
+- Barolo
+- Gala
+- Fuji
+- Lobo
+- Liberty
+- Jazz
+- Rome
+- Sunburst
+- Glow
+- Cheer
+- Fizz
+- Poppy
+- Enterprise
+- Tigger
+- Tilden
+- Noble
+- Angora
+- Fern
+- Gilmore
+- Union
+- Bugle
+- Clementine
+- Florence
+- Gold
+- Topaz
+- Bass
+- Coyote
+- Dixon
+- Eaton
+- Francis
+- Grant
+- Hope
+- Starlight
+- Sapphire
+- Charisma
+- Lotus
+- SkiHill
+- Bucket
+- Bondi
+- Bahar
+- Fish
+- Goldfish
+- Blowfish
+- Catfish
+- Dogfish
+- Electric
+- Firefish
+- Ghostfish
+- Fortune
+- Beluga
+- Catamaran
+- Emperor
+- Ferry
+- Glory
+- Grace
+- Hunter
+- Kincaid
+- Lighthouse
+- Moonstone
+- Nepali
+- Orchid
+- Borealis
+- Constellation
+- StarBoard
+- Holly Hand Grenade
+- Tundra
+- Ironwood
+- Killer Rabbit
+- Turbo File System
+- Gala Tea
+- Figment
+- Jackson Pollock
+- Stark
+- Lexington
+- Stockholm
+- Breakout
+- 4Course
+- Rock Lobster
+- Bali
+- Bantam
+- Bart
+- Batman
+- Batphone
+- Beetle
+- Big Electric Cat
+- Bigfish
+- Bigmac
+- BigTop
+- Bimini
+- Blackbeard
+- Blackjack
+- Bladerunner
+- Blaze
+- Bluedog
+- Blueringer
+- Blugu
+- Braun
+- BraveHawk
+- BreadboxA
+- Brick
+- Brimstone
+- Bullfrog
+- Bullwinkle
+- Burnaby
+- Calais
+- Calvin
+- Camelot
+- Campfire
+- Campus
+- Canary
+- Carmel
+- Carrera
+- Casanova
+- Cheeze Whiz
+- Chels
+- Cherrystone
+- Chilliwack
+- Chinook
+- Chrichton
+- Chrysalis
+- Colossus
+- Columbia
+- Combo
+- Companion
+- Cornbread
+- Corona
+- Crane
+- Crescendo
+- Crypto
+- Cuba
+- Curley
+- Daktari
+- Dark Matter
+- Decaf
+- Deepcove
+- dejaVu
+- Delorean
+- Deuterium
+- Diana
+- Diesel
+- Dilbert
+- Dinnerbox
+- Dove
+- Dover
+- DragonHawk
+- Dublin
+- Duracell
+- Duraflame
+- Eagle Ridge
+- Echo Lake
+- Edison
+- Egret
+- Eight Ball
+- Einstein
+- ELB
+- Electron
+- Elf
+- Elmer
+- Emerald Bay
+- Encompass
+- Energizer
+- Equinox
+- Espresso
+- Esprit
+- ET
+- Europa
+- Eveready
+- Fairbanks
+- Fast Eddy
+- Fat Timba
+- Fernie
+- FFB
+- Fireball
+- Flamingo
+- Flapjack
+- Flipflop
+- Flyweight
+- Fred
+- Freon (tier doubted: Internal codename for the Microsoft Xbox, a game console. Listed in the Wikipedia codename list; in scope. Console codenames are better known to gaming-history fans, so leak or race fits better than heisenbug.)
+- Freshchoice
+- Frogger
+- Full Monty
+- Fullmoon
+- Galactica
+- Galaxy
+- Galiano
+- Galibaldi
+- Garfield
+- Gemini-64
+- Genesis
+- Genie
+- Godzilla
+- Golem
+- Green Thumb
+- Grizzly
+- Grover
+- Gryphon
+- Guava
+- Guinness
+- Gumbi
+- Gypsy
+- Halfdome
+- Hamlet
+- Hawaii
+- Heckel
+- Hercules
+- Hobbes
+- Hobo
+- Houdini
+- Hulk Hogan
+- Hyperbolic
+- Ibis
+- ICE-T
+- Ice Cream
+- Ironsides
+- Javelin
+- Jeckle
+- Jeeves
+- Jet
+- StoreX
+- John
+- JOT
+- Jumanji
+- Janak
+- Kahlua
+- Kangaroo
+- Kauai
+- Kelowna
+- Keystone
+- Klingon
+- Kona
+- Kong
+- Krakatoa
+- Krans
+- Krups
+- Lady Kenmore
+- Ladner
+- LCA
+- Leadville
+- Leary
+- Legend
+- Lego
+- Leo
+- Lightweight
+- Lilac
+- Liquid Sky
+- Littleneck
+- Logo
+- Lollie
+- Love Shack
+- Luna
+- Lunchbox
+- Luzon
+- M64
+- Macintosh IIvm
+- Macintosh IIxi
+- Mad Hatter
+- Madison
+- Mafalda
+- Magnum
+- Mai Tai
+- Mamba
+- Mammoth
+- Mantaray
+- Marblehead
+- Mark Twain
+- Marcato
+- Matterhorn
+- Maxcat
+- Meerkat
+- Menagine
+- Midas
+- Midnight Run
+- Mikey
+- Minnow
+- Mohawk
+- Monte Carlo
+- Moonshine
+- Moosehead
+- Moriarty
+- Moses
+- Mount Prospect
+- Moxie
+- Mr. Coffee
+- Mucho Grande
+- Mulligan
+- Nachos
+- Navigator
+- Nell
+- Neutron
+- Niagra
+- Nighthawk
+- Nodewarrior
+- NoDo
+- Nordica
+- North
+- Nova96
+- Offcampus
+- Orbit
+- Orca
+- Orion
+- Osmium
+- Osoyoos
+- Otter
+- Owens
+- Panda
+- Paul
+- PBox
+- Peanuts
+- Peju
+- Penguin
+- Perestroika
+- Perigree
+- Piglet
+- Pike's Peak
+- Pineapple
+- Ping-Pong
+- Pipeline HD
+- Pizza
+- Plano
+- Platinum
+- Pluto
+- Pooh
+- Powderhorn
+- Power Surge
+- Powerware
+- Prelude
+- Project A
+- Project Alabama (tier doubted: Line: Project Alabama – Avowed (Obsidian RPG). A game codename is an in-scope software product, but it was publicly reported during development, so it sits closer to npe than heisenbug.)
+- Project K
+- Project R
+- Project X
+- Propeller
+- Proton
+- Puffin
+- Pulsar
+- P9
+- Q88
+- Q97
+- QED
+- Quadro
+- Quahog
+- Quark
+- Quasar
+- Quesnel
+- Quicksilver (tier doubted: Apple's internal codename for the Power Mac G4, a computer, which is in scope. Mac enthusiasts know it widely, so heisenbug looks too deep; npe or race fits better.)
+- Radiance
+- Raisin
+- Rambo
+- Raptor
+- Razor
+- Red Pill
+- Renault
+- Replacements
+- Rialto
+- Richmond
+- Ringo
+- Riviera
+- Roadracer
+- Roadrunner
+- Roam
+- Rochester
+- Rocky
+- Romeo
+- Royale
+- Salem
+- Santa Fe
+- Sara
+- Scorpion
+- Scud
+- Sea Lion
+- Seam
+- Seawolf
+- Serengeti
+- Shadow
+- ShakaZulu
+- Shark
+- Shasta
+- Sheffield
+- Sherlock
+- Sherman
+- Sherry
+- Shiner
+- Sibyl
+- Skyhawk
+- Slipstream
+- Snapshot
+- Snark
+- Sobeck
+- Solarnet
+- Space Cadet
+- Space Monkey
+- Space Mountain
+- Sparkle
+- Sparkler
+- Speedracer
+- Speedway
+- SPIFF
+- Splash Mountain
+- Sport16
+- Sport20
+- Sport8
+- Spud
+- Sputnik
+- Spuzzum
+- Squeaky
+- Staccato
+- Starbucks
+- Starburst
+- Starcat
+- Stinger
+- Stingrack
+- Stingrock
+- Stonehenge
+- Strange Cargo
+- Sumatra
+- Summit
+- Sunbox
+- SunDragon
+- Sunergy
+- SunFiler
+- Sunflower
+- Sunlight
+- Sunrack
+- Sunrise
+- Super II
+- Superior
+- T-Rex
+- Tabasco
+- Tactical Domestic Simulator (tier doubted: Development codename for The Sims in the code-name list; a software product, so in scope. It is better known than heisenbug implies, so npe or leak fits better.)
+- Tadpole
+- Talon
+- Tango
+- Tarzan
+- Tazmax
+- Tazmo
+- Teddy
+- Thunder Mountain
+- Tiger Mountain
+- Timba
+- Toddy
+- Tofino
+- Togo
+- Tonga
+- Topdog
+- Tornado
+- Trail
+- Tribble
+- TurboGX
+- TwinPeaks
+- Ucluelet
+- UltraLight
+- Underdog
+- Union Bay
+- Unisun
+- Valkyrie
+- Vancouver
+- Vega
+- Vegas
+- Venus in Furs
+- Vernon
+- Viros
+- Visa
+- VLC
+- VLX
+- Walkaround
+- Wallop
+- Wally
+- Walrus
+- Warm Springs
+- Watney
+- Wave3
+- White Rabbit
+- Whopper
+- Wilbur
+- Wildfire
+- Wiley
+- Wyoming
+- Wyvern
+- Xena
+- XO
+- Yaeger
+- Yoda
+- Zebra
+- Zelda
+- Zippy
+- Zircon
+- Zeotrope
+- Zulu
+- Bangkk
+- Benz
+- Cas
+- Channel
+- Guam
+- Judy
+- Laurel
+- Pstar
+- Serrano
+- Barracuda
+- CADET
+- IIb
+- IIp
+- Tuppen
+- East Fork
+- Shell Update Release
+- Solution Server
+- SQLNT
+- SQL95
+- Bale
+- Piloti
+- Pista
+- Sphynx
+- Seed
+- Python
+- Dagwood
+- Discus
+- SunDials
+- Starbuck
+- Pico
+- Sholes
+- Passion
+- Project Oxford

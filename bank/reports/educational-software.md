@@ -451,24 +451,154 @@ Your file tier and the scored tier differ by more than one (your file wins; wort
 
 In the bank file but not scored: none
 
+## educational-software
+_Name a classic educational game or learning program (like Oregon Trail or Duolingo)_
+
+Works on my machine:
+- [ ] Zoombinis
+- [ ] Lemonade Stand
+- [ ] Mario Teaches Typing
+- [ ] Number Munchers
+- [ ] The Yukon Trail
+- [ ] other: 
+
+Bit Flip:
+- [ ] Rocky's Boots
+- [ ] Captain Novolin
+- [ ] Agent USA
+- [ ] Odell Lake
+- [ ] Moptown Parade
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 195 |
+| harvest | done | 2 |
+| filter | done | 227 |
+| compare | done | 0 |
+| escalate | done | 38 |
+| merge | done | 36 |
+| aliases | done | 72 |
+| recall | failed | 53 |
+| links | pending |  |
+| precision | pending |  |
+| search | pending |  |
+| report | pending |  |
+
+## educational-software
+_Name a classic educational game or learning program (like Oregon Trail or Duolingo)_
+
+Works on my machine:
+- [ ] Zoombinis
+- [ ] Lemonade Stand
+- [ ] Mario Teaches Typing
+- [ ] Number Munchers
+- [ ] The Yukon Trail
+- [ ] other: 
+
+Bit Flip:
+- [ ] Rocky's Boots
+- [ ] Captain Novolin
+- [ ] Agent USA
+- [ ] Odell Lake
+- [ ] Moptown Parade
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 195 |
+| harvest | done | 2 |
+| filter | done | 227 |
+| compare | done | 0 |
+| escalate | done | 38 |
+| merge | done | 36 |
+| aliases | done | 72 |
+| recall | failed | 31 |
+| links | pending |  |
+| precision | pending |  |
+| search | pending |  |
+| report | pending |  |
+
+## educational-software
+_Name a classic educational game or learning program (like Oregon Trail or Duolingo)_
+
+Works on my machine:
+- [ ] Zoombinis
+- [ ] Lemonade Stand
+- [ ] Mario Teaches Typing
+- [ ] Number Munchers
+- [ ] The Yukon Trail
+- [ ] other: 
+
+Bit Flip:
+- [ ] Rocky's Boots
+- [ ] Captain Novolin
+- [ ] Agent USA
+- [ ] Odell Lake
+- [ ] Moptown Parade
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 195 |
+| harvest | done | 2 |
+| filter | done | 227 |
+| compare | done | 0 |
+| escalate | done | 38 |
+| merge | done | 36 |
+| aliases | done | 72 |
+| recall | failed | 13 |
+| links | pending |  |
+| precision | pending |  |
+| search | pending |  |
+| report | pending |  |
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-12-25 12:12 UTC (Sonnet; its 15 unsure to Opus, which answered 11; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (71): Headline Harry and the Great Paper Race, Crosscountry USA, Algebra Blaster, Phoenix Quest, Math Workshop, Millie's Math House, Bailey's Book House, Kid Phonics, Alphabet Zoo, Mickey's ABC's, Starfall, Endless Alphabet, Dr. Seuss's ABC, Kidspiration, Teach Your Monster to Read, TypingClub, Typing.com, keybr, RapidTyping, Type to Learn, Typer Shark, Master of Typing, Stamina Typing Tutor, TypingMaster, All the Right Type, UltraKey, Bitsbox, Daisy the Dinosaur, Turtle Academy, Babbel, Busuu, Pimsleur, Brilliant, Photomath, Mango Languages, Socratic, Mimo, Sololearn, freeCodeCamp, Tandem, HelloTalk, Rocket Languages, Fluenz, Transparent Language, Drops, LingoDeer, Mondly, Elevate, Peak, CogniFit, BrainHQ, Brain Age 2, Brain Challenge, Brain Age: Concentration Training, Mind Games, Fit Brains, Brain Age Express, Little Man Computer, MARS, SPIM, CPU Sim, Ripes, Venus, CircuitVerse, Python Tutor, VisuAlgo, Algodoo, Interactive Physics, Crocodile Clips, Cisco Packet Tracer, Falstad Circuit Simulator.
+- Folded into an existing answer as an alias (3): Math Munchers -> Number Munchers, Kid Pix Studio Deluxe -> Kid Pix, Scratch Desktop -> Scratch.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/educational-software.md: 8.
+- Left for you in the Inbox: 4 (4 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+## Precision sample
+
+20/20 sampled answers are members (100%); 17/20 also have an acceptable tier. Not members: none.
+
 ## Pipeline report
 
-Generated 2026-12-25 05:23 UTC by scripts/bank/pipeline.py (stages built by pipeline v1). Status stays `draft`: approval is the owner's call.
-
-**INCOMPLETE RUN: stage recall failed: GATE FAILED: obvious coverage: the game's matcher rejects 2 obvious names or aliases (approval would fail src/data/obvious.test.ts): ['MIT Scratch', 'Scratch programming']: add the alias to its answer, or drop it from scripts/bank/obvious-draft/educational-software.json if it is ambiguous or not wha**
+Generated 2026-12-25 12:32 UTC by scripts/bank/pipeline.py (stages built by pipeline v1). Status stays `draft`: approval is the owner's call.
 
 Needs a human look:
 - scripts/bank/plans/educational-software.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)
 - Bit Flip / Works on my machine are PRELIMINARY (Rocky's Boots; I.M. Meen): the owner confirms or swaps them (reasons and contenders in the report)
-- scripts/bank/obvious-draft/educational-software.json was drafted by an LLM: glance at it (approval moves it to scripts/bank/obvious/)
 
 ### Gates
 
 | gate | result | detail |
 |---|---|---|
 | filter kept | PASS | pass A kept 521, pass B kept 480 of 2397 harvested lines |
-| obvious coverage | FAIL | the game's matcher rejects 2 obvious names or aliases (approval would fail src/data/obvious.test.ts): ['MIT Scratch', 'Scratch programming']: add the alias to its answer, or drop it from scripts/bank/obvious-draft/educational-software.json if it is ambiguous or not what players type, then rerun with --from recall |
-| answer count | PASS | 408 tiered answers (roadmap admission test: at least 40) |
+| obvious coverage | PASS | 23/23 obvious answers accepted; skipped: Scratch (its names match 2 different answers) |
+| head recall | PASS | head 39/42 well-known probe answers playable (93%, bar 80% for claude-sonnet-5-5); all depths 168/172 (98%); 4 Inbox-only, 0 added to the Inbox; misses: The Market Trail, Number Crunchers, Mystery Math Island, Fun with Spelling, Sesame Street Learning, Reading Rabbit, Blockly, Mindstorms Education, Brain Training Wii, Nand2Tetris (design/recall/educational-software-probe.md) |
+| link coverage | PASS | 229/510 answers have an article (229 found now) (45%); score.py looks up the rest itself |
+| precision | PASS | 20/20 sampled answers are members (100%), 17/20 with acceptable tier |
+| answer count | PASS | 510 tiered answers (roadmap admission test: at least 40) |
 | overlap with existing categories | PASS | no existing category shares 10% of its answers |
 | picks (owner) | PASS | 1 Bit Flip, 1 Works on my machine in the file; approval needs exactly 1 Bit Flip (Works on my machine: none or more): choose from the shortlists below |
 | source kinds the card promises | PASS | every promised kind has a source, or the card promises none |
@@ -479,13 +609,15 @@ Needs a human look:
 |---|---|---|
 | Off-by-one | 4 | 4 |
 | Works on my machine | 1 | 0 |
-| Null pointer exception | 16 | 16 |
-| Memory leak | 35 | 35 |
-| Race condition | 69 | 69 |
-| Heisenbug | 282 | 282 |
+| Null pointer exception | 19 | 19 |
+| Memory leak | 45 | 45 |
+| Race condition | 97 | 97 |
+| Heisenbug | 343 | 343 |
 | Bit Flip | 1 | 0 |
 
-Inbox (never accepted in play): 28.
+Inbox (never accepted in play): 9.
+
+Source gaps (report only, adopting a source is the owner's call): 21 listed answers the bank lacks; 20 proposed sources exist (design/source-audit/educational-software.md).
 
 ### Preliminary picks (confirm or swap)
 
@@ -534,9 +666,9 @@ Bit Flip:
 | compare | done | 0 |
 | escalate | done | 38 |
 | merge | done | 36 |
-| aliases | done | 72 |
-| recall | failed | 53 |
-| links | pending |  |
-| precision | pending |  |
-| search | pending |  |
-| report | pending |  |
+| aliases | done | 63 |
+| recall | done | 25 |
+| links | done | 1 |
+| precision | done | 8 |
+| search | done | 1 |
+| report | running |  |

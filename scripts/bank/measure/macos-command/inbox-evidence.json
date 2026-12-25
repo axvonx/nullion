@@ -330,6 +330,13 @@
    "when": "2026-12-25"
   }
  ],
+ "rosetta": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-25"
+  }
+ ],
  "sandbox-exec": [
   {
    "source": "model memory",

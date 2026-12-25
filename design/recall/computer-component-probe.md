@@ -1,0 +1,176 @@
+# Head-recall probe: computer-component (Name a physical component or part found inside a desktop computer case)
+
+Head (63 probe answers with >= 1000 monthly Wikipedia views; probe written by claude-sonnet-5-5): 90% playable, bar 80%. All depths: 121 of 155 real probe answers are playable (78%); 34 only in the Inbox; 0 new ones added to the Inbox (0 more the judge was unsure of, not counted); 3 probe answers judged not members (out of scope or not real).
+
+## Misses by sub-kind
+- cooling: reservoir, VRM heatsink, M.2 heatsink, backplate, blower fan
+- core boards and processors: slot processor module, CPU upgrade board, passive backplane PC
+- expansion cards: physics processing unit card, 3D accelerator card, MIDI interface card, ISDN adapter, FireWire card, Thunderbolt card, NVMe adapter card
+- internal connections: fan header, USB header, audio header, RGB header, serial header, TPM header, BIOS socket, SAS cable
+- memory: SO-DIMM, RIMM, SPD chip, DIP RAM chip
+- power and board electronics: PWM controller, DrMOS, PFC circuit, POST code display
+- storage drives: MFM drive, IDE drive, eMMC module, HD DVD drive, Optane drive, Jaz drive
+
+## Inbox only (rejected in play until promoted)
+- slot processor module
+- CPU upgrade board
+- SO-DIMM
+- RIMM
+- SPD chip
+- DIP RAM chip
+- physics processing unit card
+- 3D accelerator card
+- MIDI interface card
+- ISDN adapter
+- FireWire card
+- Thunderbolt card
+- NVMe adapter card
+- MFM drive
+- IDE drive
+- eMMC module
+- HD DVD drive
+- PWM controller
+- DrMOS
+- PFC circuit
+- POST code display
+- reservoir
+- VRM heatsink
+- M.2 heatsink
+- backplate
+- blower fan
+- fan header
+- USB header
+- audio header
+- RGB header
+- serial header
+- TPM header
+- BIOS socket
+- SAS cable
+
+## Judged
+- passive backplane PC (×1): not an answer: This names a type of computer system, not a part inside a case; the backplane itself would be the component.
+- Optane drive (×1): not an answer: Optane is an Intel brand, and the scope excludes brand and product names in favour of the kind of part, such as SSD.
+- Jaz drive (×1): not an answer: Jaz is an Iomega product name, and the scope excludes brand and product names; the kind of part is a removable disk drive.
+
+## Covered
+- motherboard
+- CPU
+- daughterboard
+- backplane
+- expansion board
+- RAM
+- DIMM
+- DRAM
+- SIMM
+- ROM chip
+- BIOS chip
+- cache chip
+- video RAM
+- SRAM
+- EEPROM
+- COAST module
+- EPROM
+- CAMM module
+- graphics card
+- sound card
+- network card
+- Wi-Fi card
+- modem card
+- capture card
+- RAID controller
+- riser card
+- expansion card
+- USB expansion card
+- SCSI controller
+- Bluetooth card
+- I/O card
+- CGA card
+- HBA
+- chipset
+- northbridge
+- southbridge
+- Super I/O
+- clock generator
+- TPM
+- real-time clock
+- math coprocessor
+- audio codec
+- Ethernet controller
+- embedded controller
+- hardware monitor chip
+- DMA controller
+- interrupt controller
+- keyboard controller
+- UART
+- programmable interval timer
+- USB controller chip
+- SATA controller chip
+- BMC
+- PCIe switch
+- hard drive
+- SSD
+- optical drive
+- floppy drive
+- NVMe drive
+- tape drive
+- Zip drive
+- SSHD
+- CD burner
+- card reader
+- SCSI drive
+- SuperDisk drive
+- magneto-optical drive
+- power supply
+- CMOS battery
+- capacitor
+- VRM
+- resistor
+- inductor
+- MOSFET
+- crystal oscillator
+- diode
+- transformer
+- fuse
+- LED
+- power switch
+- PC speaker
+- bridge rectifier
+- varistor
+- voltage regulator IC
+- thermistor
+- heatsink
+- case fan
+- CPU cooler
+- heat pipe
+- water block
+- pump
+- radiator
+- AIO cooler
+- vapor chamber
+- Peltier cooler
+- chipset fan
+- GPU cooler
+- fan controller
+- thermal sensor
+- fan shroud
+- CPU socket
+- PCIe slot
+- DIMM slot
+- SATA port
+- SATA cable
+- front-panel header
+- jumper
+- DIP switch
+- ribbon cable
+- M.2 slot
+- ISA slot
+- AGP slot
+- power connector
+- PCIe power connector
+- PCI slot
+- VESA local bus slot
+- EISA slot
+- CPU power header
+- floppy connector
+- CNR slot
+- U.2 connector

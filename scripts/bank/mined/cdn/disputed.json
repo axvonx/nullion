@@ -1,0 +1,224 @@
+[
+ {
+  "name": "unpkg",
+  "a": {
+   "name": "unpkg",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Google Hosted Libraries",
+  "a": {
+   "name": "Google Hosted Libraries",
+   "aliases": [
+    "Google Ajax CDN"
+   ],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Microsoft Ajax CDN",
+  "a": {
+   "name": "Microsoft Ajax CDN",
+   "aliases": [
+    "ASP.NET Ajax CDN"
+   ],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "BootstrapCDN",
+  "a": {
+   "name": "BootstrapCDN",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "RawGit",
+  "a": {
+   "name": "RawGit",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "CoralCDN",
+  "a": {
+   "name": "CoralCDN",
+   "aliases": [
+    "Coral Content Distribution Network",
+    "Coral Cache"
+   ],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Google Global Cache",
+  "a": {
+   "name": "Google Global Cache",
+   "aliases": [
+    "GGC"
+   ],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Steam content servers",
+  "a": {
+   "name": "Steam content servers",
+   "aliases": [
+    "Steam",
+    "Steam CDN"
+   ],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Apple CDN",
+  "a": {
+   "name": "Apple CDN",
+   "aliases": [
+    "Apple Content Delivery Network"
+   ],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "StackPath",
+  "a": {
+   "name": "StackPath",
+   "aliases": [
+    "StackPath CDN"
+   ],
+   "judge": "race",
+   "evidence": "StackPath (Wikipedia Category:Content delivery networks (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Speedera",
+  "a": {
+   "name": "Speedera",
+   "aliases": [
+    "Speedera Networks"
+   ],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Digital Island",
+  "a": {
+   "name": "Digital Island",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Yandex CDN",
+  "a": {
+   "name": "Yandex CDN",
+   "aliases": [
+    "Yandex Cloud CDN"
+   ],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "GlobalConnect",
+  "a": {
+   "name": "GlobalConnect",
+   "aliases": [
+    "GlobalConnect CDN"
+   ],
+   "judge": "heisenbug",
+   "evidence": "GlobalConnect (Wikipedia page: Content delivery network (list entries))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "NYI FTW",
+  "a": {
+   "name": "NYI FTW",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "NYI FTW (src/wptagent/internal/optimization_checks.py (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Naver CDN",
+  "a": {
+   "name": "Naver CDN",
+   "aliases": [
+    "Naver"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Naver (src/wptagent/internal/optimization_checks.py (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Broadpeak",
+  "a": null,
+  "b": {
+   "name": "Broadpeak",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Broadpeak (Wikipedia page: Content delivery network (list entries))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Velocix",
+  "a": null,
+  "b": {
+   "name": "Velocix",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Velocix (spin-off Nokia) (Wikipedia page: Content delivery network (list entries))"
+  },
+  "batch": "batch-00.txt"
+ }
+]

@@ -1,0 +1,61 @@
+{
+ "bitflip": {
+  "name": "CoralCDN",
+  "why": "oddity: Michael Freedman's academic peer-to-peer CDN, launched in 2004 on PlanetLab, let anyone put a site behind it by adding .nyud.net to the hostname in a URL, and it became a popular way to reach sites knocked over by the Slashdot effect."
+ },
+ "womm": [],
+ "womm_none": "No candidate is a joke or an overused show-off answer with a quip that writes itself; Netflix Open Connect and jsDelivr are sincere answers, and Bunny.net and Limelight are ordinary providers.",
+ "contenders": {
+  "bitflip": [
+   {
+    "name": "Speedera",
+    "why": "other: Akamai sued its rival Speedera in 2002, accusing it of improperly accessing Akamai's confidential performance test data held by Keynote Systems, then agreed in 2005 to buy the company, ending the litigation."
+   },
+   {
+    "name": "RawGit",
+    "why": "cautionary: The free service that served raw GitHub files with proper content types announced its shutdown in October 2018, with its creator citing its abuse to distribute malware."
+   }
+  ],
+  "womm": []
+ },
+ "bitflip_judge": {
+  "current": {
+   "member": true,
+   "member_why": "A named public content delivery network: a distributed set of cooperating web caches run on PlanetLab, listed in scope under public library and free CDNs.",
+   "verdict": "pass",
+   "kind": "oddity",
+   "famous_for": "Michael Freedman's academic peer-to-peer CDN, launched in 2004 on PlanetLab, let anyone put a site behind it by adding .nyud.net to the hostname in a URL, and it became a popular way to reach sites knocked over by the Slashdot effect.",
+   "why": "The case against: it is a defunct research project, some may call it a P2P proxy, and old Slashdot readers may remember it. But it is a CDN by name and design, the URL trick is a real story, and players reach for commercial names or jsDelivr-style library CDNs instead."
+  },
+  "contenders": [
+   {
+    "name": "CoralCDN",
+    "member": true,
+    "member_why": "A free public CDN made of cooperating distributed web caches.",
+    "kind": "oddity",
+    "famous_for": "Michael Freedman's academic peer-to-peer CDN, launched in 2004 on PlanetLab, let anyone put a site behind it by adding .nyud.net to the hostname in a URL, and it became a popular way to reach sites knocked over by the Slashdot effect.",
+    "why": "Long defunct and never commercial, so almost nobody types it, but veterans of the Slashdot era recognise the .nyud.net trick at once."
+   },
+   {
+    "name": "Speedera",
+    "member": true,
+    "member_why": "A defunct commercial CDN provider, named in scope.",
+    "kind": "other",
+    "famous_for": "Akamai sued its rival Speedera in 2002, accusing it of improperly accessing Akamai's confidential performance test data held by Keynote Systems, then agreed in 2005 to buy the company, ending the litigation.",
+    "why": "It vanished into Akamai in 2005, so only people who followed the early CDN industry would think of it."
+   },
+   {
+    "name": "RawGit",
+    "member": true,
+    "member_why": "A defunct public CDN-backed service for serving GitHub files, named in scope as a public library CDN.",
+    "kind": "cautionary",
+    "famous_for": "The free service that served raw GitHub files with proper content types announced its shutdown in October 2018, with its creator citing its abuse to distribute malware.",
+    "why": "Players who think of free CDNs usually type jsDelivr, cdnjs or unpkg; RawGit is gone, though some web developers still remember it."
+   }
+  ],
+  "recommended": "CoralCDN",
+  "tricky": false,
+  "tricky_why": ""
+ },
+ "womm_dropped": []
+}

@@ -1,0 +1,133 @@
+[
+ {
+  "name": "Nexcess CDN",
+  "aliases": [
+   "Nexcess"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "CacheFly",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Cloudflare",
+  "aliases": [
+   "Cloudflare CDN",
+   "Cloudflare Polish",
+   "CF"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "Zycada",
+  "aliases": [
+   "Zycada Networks"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "MainStreaming",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Baidu CDN",
+  "aliases": [
+   "Yunjiasu",
+   "Baidu Yunjiasu"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "RawGit",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Digital Island",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "QUIC.cloud",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "JuraganCDN",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "CenterServ",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Wangsu",
+  "aliases": [
+   "Wangsu Science & Technology",
+   "ChinaNetCenter"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Blue Hat Network",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Advanced Hosters CDN",
+  "aliases": [
+   "Advanced Hosters"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Akamai",
+  "aliases": [
+   "Akamai Technologies",
+   "Akamai CDN",
+   "Akamai China CDN",
+   "Akamai ImageManager"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "ProCDN",
+  "aliases": [
+   "ProCDN.net"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Shift8 CDN",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "BelugaCDN",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Facebook Network Appliance",
+  "aliases": [
+   "FNA",
+   "Facebook CDN",
+   "Meta CDN",
+   "fbcdn"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Fastly",
+  "aliases": [
+   "Fastly IO",
+   "Fastly CDN"
+  ],
+  "tier": "Off-by-one"
+ }
+]

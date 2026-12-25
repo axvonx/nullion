@@ -1,0 +1,135 @@
+[
+ {
+  "name": "Windows Server for Itanium-based Systems",
+  "aliases": [
+   "Windows Server for Itanium"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Microsoft Commerce Server",
+  "aliases": [
+   "Commerce Server"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Smart Display",
+  "aliases": [
+   "Windows Powered Smart Display"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Windows Marketplace for Mobile",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Windows 10 S",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "MS-DOS Editor",
+  "aliases": [
+   "edit.com"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Microsoft Anti-Virus",
+  "aliases": [
+   "MSAV"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Midtown Madness",
+  "aliases": [
+   "Midtown Madness 2",
+   "Midtown Madness 3"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Surface 3",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Internet Explorer for Mac",
+  "aliases": [
+   "IE for Mac"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Desktop Cleanup Wizard",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Zune",
+  "aliases": [
+   "Zune HD",
+   "Zune 30",
+   "Zune 80",
+   "Zune 120",
+   "Zune software",
+   "Zune Social",
+   "Zune desktop software",
+   "Microsoft Zune",
+   "Zune player"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "Mahjong Titans",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Windows Phone Store",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Microsoft Diagnostics",
+  "aliases": [
+   "MSD"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "MSN Video Player",
+  "aliases": [
+   "MSN Video"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "System Center Essentials",
+  "aliases": [
+   "SCE"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Microsoft Download Manager",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Chess Titans",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Windows Genuine Advantage",
+  "aliases": [
+   "WGA"
+  ],
+  "tier": "Race condition"
+ }
+]

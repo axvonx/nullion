@@ -174,11 +174,64 @@ Bit Flip:
 | search | pending |  |
 | report | pending |  |
 
+## game-graphics-setting
+_Name a graphics setting in a PC game's video options menu (e.g. anti-aliasing, V-Sync)_
+
+Works on my machine:
+- [ ] anisotropic filtering
+- [ ] chromatic aberration
+- [ ] ambient occlusion
+- [ ] other: 
+
+Bit Flip:
+- [ ] TressFX
+- [ ] integer scaling
+- [ ] alpha to coverage
+- [ ] anaglyph 3D
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 15 |
+| harvest | done | 1 |
+| filter | done | 57 |
+| compare | done | 0 |
+| escalate | done | 9 |
+| merge | done | 30 |
+| aliases | done | 14 |
+| recall | failed | 50 |
+| links | pending |  |
+| precision | pending |  |
+| search | pending |  |
+| report | pending |  |
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-12-25 11:47 UTC (Sonnet; its 28 unsure to Opus, which answered 28; precision check 6/10, second sample 7/10; below 90%: every accepted line reviewed (47 more, 4 more flagged); flagged (rejected): Fluid motion frames (From memory: AMD's driver-app frame generation (AFMF), which is out of scope as a driver-only option.); Pixelation filter (No source, and unsure it is an established named setting; reads as a generic description.); Target frame rate (Another name for the fps limit or frame cap setting.); Safe area (Screen-margin or HUD calibration, an interface option rather than a graphics setting.); Letterbox (Unsure it is a named menu setting rather than a display presentation or aspect-ratio effect; the article (Letter box) is a namesake.); Color space (A generic imaging concept; menus offer it rarely, mainly as part of HDR or console output settings, and I am unsure it is a PC game setting under this name.); Ray traced global illumination (A ray-traced variant of global illumination and ray tracing, both already covered by the scope; not a distinct entry.); Shader model (A GPU/API capability version, closer to a spec. The menu setting is shader quality, and the HLSL article does not show it is a setting.); Frame pacing (No source; it is mainly a performance property, and I am not sure it is an established PC menu setting.); Auto HDR (No source. It is a Windows/Xbox system-level feature, not a game video-menu option, and in-game HDR is a separate entry.); Shader cache (No source. It is mainly a driver setting or background engine process, and I am not sure of it as a game graphics option.))
+
+- Accepted into their suggested tiers as (auto), no source names them (56): Level of detail, Water quality, Terrain quality, Cloud quality, Texture streaming, Shadow cascades, Shadow distance, Decal quality, Crowd density, Virtual texturing, Nanite, Cloth simulation quality, Skin shading quality, Shader quality, CSAA, TXAA, CMAA, EQAA, NVIDIA Image Scaling, Mipmap bias, TAAU, Ray traced shadows, Ray traced reflections, GTAO, VXAO, Contact hardening shadows, Soft shadows, Lumen, Displacement mapping, Planar reflections, Cube map reflections, Screen space global illumination, Dynamic lighting, Specular highlights, Caustics, Camera shake, Colorblind mode, Radial blur, Screen distortion, Rain effects, Blood effects, Saturation, Temporal upscaling, Checkerboard rendering, Maximum pre-rendered frames, Double buffering, Xe Low Latency, Multithreaded rendering, Aspect ratio, Monitor selection, Paper white, Graphics API, Graphics adapter, Texture compression, Overscan, Colour filter.
+- Folded into an existing answer as an alias (11): Gamma-correct anti-aliasing -> anti-aliasing, Screen space lens flare -> lens flare, Per-object motion blur -> motion blur, Screen space subsurface scattering -> subsurface scattering, XeSS Frame Generation -> frame generation, Low latency mode -> NVIDIA Reflex, Menu frame rate limit -> fps limit, Tear control -> V-Sync, HDR peak brightness -> HDR, Vertical FOV -> field of view, NVIDIA Image Sharpening -> NVIDIA Image Scaling.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/game-graphics-setting.md: 22.
+- Left for you in the Inbox: 0 (0 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+## Precision sample
+
+17/20 sampled answers are members (85%); 15/20 also have an acceptable tier. Not members: Graphics API (Some games offer DX11/DX12/Vulkan selection, but a generic 'Graphics API' is not a graphics setting kind; it's a software concept/ambiguous. Not a named setting.), Overscan (A display/TV and console setting rather than a typical PC game video option; more a display property.), Rain effects (A specific effect, rarely a standalone setting; mostly part of weather/effects quality, not a named kind.).
+
+## Precision sample
+
+19/20 sampled answers are members (95%); 19/20 also have an acceptable tier. Not members: Aspect ratio (A display geometry option, nearer to a resolution and display format than a graphics effect, and it is excluded as a display resolution or hardware spec.).
+
 ## Pipeline report
 
-Generated 2026-12-25 07:20 UTC by scripts/bank/pipeline.py (stages built by pipeline v1). Status stays `draft`: approval is the owner's call.
-
-**INCOMPLETE RUN: stage recall failed: GATE FAILED: head recall: head 39/60 well-known probe answers playable (65%, bar 80% for claude-sonnet-5-5); all depths 107/195 (55%); 88 Inbox-only, 0 added to the Inbox; misses: Level of detail, Water quality, Terrain quality, Cloud quality, Texture streaming, Shadow cascade count, Shadow distance**
+Generated 2026-12-25 11:49 UTC by scripts/bank/pipeline.py (stages built by pipeline v1). Status stays `draft`: approval is the owner's call.
 
 Needs a human look:
 - scripts/bank/plans/game-graphics-setting.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)
@@ -190,9 +243,11 @@ Needs a human look:
 |---|---|---|
 | filter kept | PASS | pass A kept 83, pass B kept 83 of 464 harvested lines |
 | obvious coverage | PASS | 46/46 obvious answers accepted; skipped: Effects quality (its names match 2 different answers); Sharpening (its names match 2 different answers) |
-| head recall | FAIL | head 39/60 well-known probe answers playable (65%, bar 80% for claude-sonnet-5-5); all depths 107/195 (55%); 88 Inbox-only, 0 added to the Inbox; misses: Level of detail, Water quality, Terrain quality, Cloud quality, Texture streaming, Shadow cascade count, Shadow distance, Decal quality, Crowd density, Virtual texture, Nanite, Cloth simulation quality ... (design/recall/game-graphics-setting-probe.md): below 80%; promote the Inbox lines into tiers (or fix the plan's sources), then rerun with --from recall |
-| answer count | PASS | 90 tiered answers (roadmap admission test: at least 40) |
-| overlap with existing categories | PASS | shading-technique: 21/90 (23%) already score there, e.g. shadow quality, ray tracing, anisotropic filtering, global illumination, ambient occlusion; image-filter: 12/90 (13%) already score there, e.g. anisotropic filtering, sharpening, motion blur, gamma, bloom |
+| head recall | PASS | head 52/60 well-known probe answers playable (87%, bar 80% for claude-sonnet-5-5); all depths 173/187 (93%); 0 Inbox-only, 14 added to the Inbox; misses: Texture filtering quality, SMAA T2x, Edge smoothing, Ray traced global illumination, Shader model, Ambient light, Cinematic bars, Pixelation filter, DLSS Super Resolution, DLSS Quality mode, Upscaling sharpness, Dynamic resolution target fps ... (design/recall/game-graphics-setting-probe.md) |
+| link coverage | WARN | 16/146 answers have an article (16 found now) (11%); score.py looks up the rest itself |
+| precision | PASS | first sample 85%: 3 flagged moved to the Inbox (Graphics API, Overscan, Rain effects); 19/20 sampled answers are members (95%), 19/20 with acceptable tier |
+| answer count | PASS | 143 tiered answers (roadmap admission test: at least 40) |
+| overlap with existing categories | PASS | shading-technique: 26/143 (18%) already score there, e.g. shadow quality, ray tracing, anisotropic filtering, global illumination, ambient occlusion |
 | picks (owner) | PASS | 1 Bit Flip, 0 Works on my machine in the file; approval needs exactly 1 Bit Flip (Works on my machine: none or more): choose from the shortlists below |
 | source kinds the card promises | PASS | every promised kind has a source, or the card promises none |
 
@@ -202,15 +257,15 @@ Needs a human look:
 |---|---|---|
 | Off-by-one | 6 | 6 |
 | Works on my machine | 0 | 0 |
-| Null pointer exception | 15 | 15 |
-| Memory leak | 25 | 25 |
-| Race condition | 24 | 24 |
-| Heisenbug | 19 | 19 |
+| Null pointer exception | 17 | 17 |
+| Memory leak | 37 | 37 |
+| Race condition | 39 | 39 |
+| Heisenbug | 43 | 43 |
 | Bit Flip | 1 | 0 |
 
-Inbox (never accepted in play): 89.
+Inbox (never accepted in play): 24.
 
-Source gaps (report only, adopting a source is the owner's call): 110 listed answers the bank lacks; 19 proposed sources exist (design/source-audit/game-graphics-setting.md).
+Source gaps (report only, adopting a source is the owner's call): 42 listed answers the bank lacks; 19 proposed sources exist (design/source-audit/game-graphics-setting.md).
 
 ### Preliminary picks (confirm or swap)
 
@@ -256,9 +311,9 @@ Bit Flip:
 | compare | done | 0 |
 | escalate | done | 9 |
 | merge | done | 30 |
-| aliases | done | 14 |
-| recall | failed | 50 |
-| links | pending |  |
-| precision | pending |  |
-| search | pending |  |
-| report | pending |  |
+| aliases | done | 23 |
+| recall | done | 29 |
+| links | done | 0 |
+| precision | done | 20 |
+| search | done | 1 |
+| report | running |  |

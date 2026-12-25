@@ -1,5 +1,5 @@
 {
- "Essential Phone": [
+ "F(x)tec Pro1": [
   {
    "source": "model memory",
    "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
@@ -48,6 +48,13 @@
    "when": "2026-12-25"
   }
  ],
+ "LG Velvet": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-25"
+  }
+ ],
  "Legion Phone": [
   {
    "source": "model memory",
@@ -55,7 +62,7 @@
    "when": "2026-12-25"
   }
  ],
- "Librem 5": [
+ "Librem": [
   {
    "source": "model memory",
    "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
@@ -76,21 +83,7 @@
    "when": "2026-12-25"
   }
  ],
- "Nokia Asha": [
-  {
-   "source": "model memory",
-   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
-   "when": "2026-12-25"
-  }
- ],
  "Orange SPV": [
-  {
-   "source": "model memory",
-   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
-   "when": "2026-12-25"
-  }
- ],
- "Palm Centro": [
   {
    "source": "model memory",
    "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
@@ -160,21 +153,7 @@
    "when": "2026-12-25"
   }
  ],
- "Teenage Engineering Phone": [
-  {
-   "source": "model memory",
-   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
-   "when": "2026-12-25"
-  }
- ],
  "Ulefone Armor": [
-  {
-   "source": "model memory",
-   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
-   "when": "2026-12-25"
-  }
- ],
- "Vertu": [
   {
    "source": "model memory",
    "via": "pipeline.py recall (claude-sonnet-5-5's probe)",

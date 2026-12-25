@@ -1,0 +1,744 @@
+{
+ "Alchemy": [
+  {
+   "first_why": "Cannot confirm codename use.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:45 UTC",
+   "why": "Adobe's name for its C/C++-to-Flash compiler before release as FlasCC"
+  }
+ ],
+ "Andromeda": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:45 UTC",
+   "why": "Google's Android/Chrome OS merger codename; also a Microsoft device codename."
+  }
+ ],
+ "Ariel": [
+  {
+   "first_why": "Mostly known as a PS5-related chip codename.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 11:45 UTC",
+   "why": "PS5-related chip codename; chip codenames are out of scope."
+  }
+ ],
+ "Centaurus": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:45 UTC",
+   "why": "Microsoft's codename for the dual-screen device announced as Surface Neo."
+  }
+ ],
+ "Chakra": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:45 UTC",
+   "why": "Microsoft's codename for the Internet Explorer 9 JavaScript engine."
+  }
+ ],
+ "Chicago Office": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 11:45 UTC",
+   "why": "Phrase combining a codename and a product, not a codename."
+  }
+ ],
+ "Courier": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:45 UTC",
+   "why": "Microsoft's cancelled dual-screen tablet, known by its codename."
+  }
+ ],
+ "Deckard": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:45 UTC",
+   "why": "Valve's development codename for the Steam Frame headset."
+  }
+ ],
+ "Dream": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:45 UTC",
+   "why": "Codename of the HTC Dream, the first Android phone."
+  }
+ ],
+ "Handy": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:45 UTC",
+   "why": "Development name of the Atari Lynx handheld."
+  }
+ ],
+ "Iris": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:45 UTC",
+   "why": "Google's internal codename for a cancelled AR headset."
+  }
+ ],
+ "Jaguar Project Alpine": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 11:45 UTC",
+   "why": "Garbled phrase, not a recognizable codename."
+  }
+ ],
+ "Lampshade": [
+  {
+   "first_why": "Cannot confirm codename use.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-25 11:45 UTC",
+   "why": "No product known; lookup is only the light fixture."
+  }
+ ],
+ "Mantle": [
+  {
+   "first_why": "Known as AMD's graphics API; codename use unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 11:45 UTC",
+   "why": "AMD's public graphics API name, not a known development codename."
+  }
+ ],
+ "Passion": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:45 UTC",
+   "why": "Codename of the Nexus One."
+  }
+ ],
+ "Pavilion": [
+  {
+   "first_why": "Known as HP's retail line; codename use unconfirmed.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 11:45 UTC",
+   "why": "HP retail PC line, not a development codename"
+  }
+ ],
+ "Project Ara": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:45 UTC",
+   "why": "Google's cancelled modular smartphone, known by its development name."
+  }
+ ],
+ "Project Ayanami": [
+  {
+   "first_why": "Cannot confirm which product used it.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-25 11:45 UTC",
+   "why": "No product known and no source."
+  }
+ ],
+ "Project Banjo": [
+  {
+   "first_why": "Cannot confirm which product used it.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-25 11:45 UTC",
+   "why": "No product known and no source."
+  }
+ ],
+ "Project Brainwave": [
+  {
+   "first_why": "Publicly announced Microsoft AI acceleration platform; codename status unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:45 UTC",
+   "why": "Microsoft's project name for its FPGA AI accelerator, later offered through Azure"
+  }
+ ],
+ "Project Butter": [
+  {
+   "first_why": "Android performance initiative, not clearly a product codename.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 11:45 UTC",
+   "why": "Public name of an Android performance initiative, not a product codename"
+  }
+ ],
+ "Project Chameleon": [
+  {
+   "first_why": "Generic name; no confident product attribution.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-25 11:45 UTC",
+   "why": "No source or known product tied to this name"
+  }
+ ],
+ "Project Crimson": [
+  {
+   "first_why": "No confident link to a specific tech product.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-25 11:45 UTC",
+   "why": "Article is a New Zealand conservation project; no tech product known"
+  }
+ ],
+ "Project Dune": [
+  {
+   "first_why": "No confident link to a specific tech product.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-25 11:45 UTC",
+   "why": "No source or known product tied to this name"
+  }
+ ],
+ "Project Echo": [
+  {
+   "first_why": "Cannot confirm a specific product codename.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 11:45 UTC",
+   "why": "NASA balloon satellite project's public name; Amazon Echo's codename was Doppler."
+  }
+ ],
+ "Project Elysium": [
+  {
+   "first_why": "No confident link to a specific tech product.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-25 11:45 UTC",
+   "why": "No source or known product tied to this name"
+  }
+ ],
+ "Project Emerald": [
+  {
+   "first_why": "Cannot confirm which product used it.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-25 11:45 UTC",
+   "why": "No specific product known and no source."
+  }
+ ],
+ "Project Fuel": [
+  {
+   "first_why": "Cannot confirm which product used it.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-25 11:45 UTC",
+   "why": "No product known and no source."
+  }
+ ],
+ "Project Gamma": [
+  {
+   "first_why": "Cannot confirm which product used it.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-25 11:45 UTC",
+   "why": "No specific product known and no source."
+  }
+ ],
+ "Project Glass": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:45 UTC",
+   "why": "Development name of Google Glass."
+  }
+ ],
+ "Project Indy": [
+  {
+   "first_why": "Cannot confirm a matching tech product codename.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-25 11:45 UTC",
+   "why": "Lookup is a racing team; no tech product known."
+  }
+ ],
+ "Project Jupiter": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:45 UTC",
+   "why": "Sega's Jupiter was a cancelled cartridge-based Saturn variant codename."
+  }
+ ],
+ "Project Loon": [
+  {
+   "first_why": "Balloon internet project whose name became the company's public name.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 11:45 UTC",
+   "why": "Publicly marketed project name that became the company name, Loon"
+  }
+ ],
+ "Project Mainline": [
+  {
+   "first_why": "Android modular-update program with a public name.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 11:45 UTC",
+   "why": "Public name of Android's modular update programme, not a pre-release codename"
+  }
+ ],
+ "Project Mercury": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:45 UTC",
+   "why": "Sega's development codename for the Game Gear."
+  }
+ ],
+ "Project Mobius": [
+  {
+   "first_why": "No confident product attribution.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-25 11:45 UTC",
+   "why": "No source or known product tied to this name"
+  }
+ ],
+ "Project Oasis": [
+  {
+   "first_why": "Generic name; no confident product attribution.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-25 11:45 UTC",
+   "why": "Possibly Windows Mixed Reality related; not confirmed by any source"
+  }
+ ],
+ "Project Olympus": [
+  {
+   "first_why": "Microsoft open server design; public project name rather than internal codename.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:45 UTC",
+   "why": "Microsoft cloud server design project; Olympus was also Motorola Atrix's codename"
+  }
+ ],
+ "Project Oxford": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:45 UTC",
+   "why": "Microsoft's development codename for what became Cognitive Services."
+  }
+ ],
+ "Project Pegasus": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:45 UTC",
+   "why": "Pegasus was Microsoft's codename for Windows CE 1.0."
+  }
+ ],
+ "Project Phoenix": [
+  {
+   "first_why": "Ambiguous; no specific product confirmed.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-25 11:45 UTC",
+   "why": "Widely reused project name; no specific product codename confirmed."
+  }
+ ],
+ "Project Portal": [
+  {
+   "first_why": "Cannot confirm which product used it.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-25 11:45 UTC",
+   "why": "No specific product known and no source."
+  }
+ ],
+ "Project Q": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:45 UTC",
+   "why": "Sony's pre-release name for PlayStation Portal."
+  }
+ ],
+ "Project Rain": [
+  {
+   "first_why": "Cannot confirm which product used it.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-25 11:45 UTC",
+   "why": "No product known and no source."
+  }
+ ],
+ "Project Rainbow": [
+  {
+   "first_why": "Cannot confirm a product codename; namesake is an intelligence program.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 11:45 UTC",
+   "why": "Known as a U-2 radar-reduction military project; military codenames are out."
+  }
+ ],
+ "Project Rift": [
+  {
+   "first_why": "Cannot confirm which product used it.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-25 11:45 UTC",
+   "why": "No product codename known; Oculus Rift is a retail name."
+  }
+ ],
+ "Project Sidekick": [
+  {
+   "first_why": "Cannot confirm which product used it.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 11:45 UTC",
+   "why": "Public name of a NASA-Microsoft HoloLens project, not a product's codename."
+  }
+ ],
+ "Project Siena": [
+  {
+   "first_why": "Microsoft app-building tool publicly released in beta under this name.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:45 UTC",
+   "why": "Microsoft's beta-stage name for the app builder that preceded PowerApps"
+  }
+ ],
+ "Project Sim": [
+  {
+   "first_why": "Cannot confirm which product used it.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-25 11:45 UTC",
+   "why": "No product known and no source."
+  }
+ ],
+ "Project Soli": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:45 UTC",
+   "why": "Google ATAP development name for radar sensing, shipped as Motion Sense."
+  }
+ ],
+ "Project Spark": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 11:45 UTC",
+   "why": "Released public name of a Microsoft game-creation product."
+  }
+ ],
+ "Project Spectre": [
+  {
+   "first_why": "No confident product attribution.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-25 11:45 UTC",
+   "why": "No source or known product tied to this name"
+  }
+ ],
+ "Project Starfish": [
+  {
+   "first_why": "No confident link to a specific tech product.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 11:45 UTC",
+   "why": "Lookup points to a 1962 nuclear test; military projects are out"
+  }
+ ],
+ "Project Starline": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:45 UTC",
+   "why": "Development name of Google Beam."
+  }
+ ],
+ "Project Stratus": [
+  {
+   "first_why": "Generic name; no confident product attribution.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-25 11:45 UTC",
+   "why": "No source or known product tied to this name"
+  }
+ ],
+ "Project Sylph": [
+  {
+   "first_why": "Cannot confirm which product used it.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 11:45 UTC",
+   "why": "Released Xbox 360 game title, not a codename."
+  }
+ ],
+ "Project Treble": [
+  {
+   "first_why": "Publicly announced Android architecture initiative, not clearly a product codename.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 11:45 UTC",
+   "why": "Public name of an Android architecture initiative, not a pre-release codename"
+  }
+ ],
+ "Project Wave": [
+  {
+   "first_why": "Cannot confirm which product used it.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-25 11:45 UTC",
+   "why": "No specific product known and no source."
+  }
+ ],
+ "Prospero": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:45 UTC",
+   "why": "PlayStation 5 development codename."
+  }
+ ],
+ "Sholes": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:45 UTC",
+   "why": "Codename of the Motorola Droid."
+  }
+ ],
+ "Sinclair": [
+  {
+   "first_why": "No confident codename use known.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 11:45 UTC",
+   "why": "Computer maker and brand name, not a development codename."
+  }
+ ],
+ "Sonic Boom": [
+  {
+   "first_why": "Cannot confirm codename use.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 11:45 UTC",
+   "why": "Released Sonic game and franchise title, not a development codename."
+  }
+ ],
+ "Sonoma Valley": [
+  {
+   "first_why": "Not confident any product used this codename.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-25 11:45 UTC",
+   "why": "No product known; lookup is only the place."
+  }
+ ],
+ "Taco": [
+  {
+   "first_why": "Cannot confirm which product used it.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-25 11:45 UTC",
+   "why": "No product known; lookup is only the food."
+  }
+ ],
+ "Tiger Tail": [
+  {
+   "first_why": "Not confident any product used this codename.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-25 11:45 UTC",
+   "why": "No product known; lookup is an unrelated Seminole leader."
+  }
+ ],
+ "Ultra 64": [
+  {
+   "of": "Project Reality",
+   "outcome": "aliased to Project Reality",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 11:45 UTC",
+   "why": "Pre-release name of the Nintendo 64, same product."
+  }
+ ],
+ "WinFS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:45 UTC",
+   "why": "Listed Microsoft codename for the cancelled Windows storage system."
+  }
+ ],
+ "Zeke": [
+  {
+   "first_why": "No confident tie to a specific product codename.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-25 11:45 UTC",
+   "why": "No product known; lookup is only the given name."
+  }
+ ]
+}

@@ -1,0 +1,496 @@
+[
+ {
+  "n": 1,
+  "name": "Sony Interactive Entertainment",
+  "a": null,
+  "b": {
+   "name": "Sony Interactive Entertainment",
+   "judge": "leak",
+   "aliases": [],
+   "evidence": "Sony Interactive Entertainment (Wikipedia page: List of video game publishers (list entries))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 2,
+  "name": "Square Electronic Arts",
+  "a": null,
+  "b": {
+   "name": "Square Electronic Arts",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "Square Electronic Arts (Wikipedia page: List of video game publishers (list entries))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 3,
+  "name": "Starwave",
+  "a": null,
+  "b": {
+   "name": "Starwave",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "Starwave (Wikipedia page: List of video game publishers (list entries))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 4,
+  "name": "Team Shanghai Alice",
+  "a": null,
+  "b": {
+   "name": "Team Shanghai Alice",
+   "judge": "race",
+   "aliases": [],
+   "evidence": "Team Shanghai Alice (Wikipedia page: List of video game publishers (list entries))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 5,
+  "name": "Twilight Frontier",
+  "a": null,
+  "b": {
+   "name": "Twilight Frontier",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "Twilight Frontier (Wikipedia page: List of video game publishers (list entries))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 6,
+  "name": "Universal Entertainment Corporation",
+  "a": null,
+  "b": {
+   "name": "Universal Entertainment Corporation",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "Universal Entertainment Corporation (Wikipedia page: List of video game publishers (list entries))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 7,
+  "name": "Vivarium",
+  "a": null,
+  "b": {
+   "name": "Vivarium",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "Vivarium Inc. (Wikipedia page: List of video game publishers (list entries))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 8,
+  "name": "Acclaim Studios Austin",
+  "a": {
+   "name": "Acclaim Studios Austin",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Acclaim Studios Austin (Wikipedia page: List of video game developers (list entries))"
+  },
+  "b": null,
+  "batch": "batch-03.txt"
+ },
+ {
+  "n": 9,
+  "name": "Double Helix Games",
+  "a": {
+   "name": "Double Helix Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Amazon Game Studios, Orange County (formerly Double Helix Games) (Wikipedia page: List of video game developers (list entries))"
+  },
+  "b": null,
+  "batch": "batch-03.txt"
+ },
+ {
+  "n": 10,
+  "name": "Behaviour Santiago",
+  "a": {
+   "name": "Behaviour Santiago",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Behaviour Santiago (Wikipedia page: List of video game developers (list entries))"
+  },
+  "b": null,
+  "batch": "batch-03.txt"
+ },
+ {
+  "n": 11,
+  "name": "Midway Studios – Newcastle",
+  "a": {
+   "name": "Midway Studios – Newcastle",
+   "aliases": [
+    "Midway Studios Newcastle"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Midway Studios – Newcastle (Wikipedia page: List of video game developers (list entries))"
+  },
+  "b": null,
+  "batch": "batch-03.txt"
+ },
+ {
+  "n": 12,
+  "name": "NetEase",
+  "a": {
+   "name": "NetEase",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "NetEase (Wikipedia page: List of video game developers (list entries))"
+  },
+  "b": null,
+  "batch": "batch-03.txt"
+ },
+ {
+  "n": 13,
+  "name": "Rockstar Dundee",
+  "a": {
+   "name": "Rockstar Dundee",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Rockstar Dundee (Wikipedia page: List of video game developers (list entries))"
+  },
+  "b": null,
+  "batch": "batch-03.txt"
+ },
+ {
+  "n": 14,
+  "name": "Ubisoft Leamington",
+  "a": {
+   "name": "Ubisoft Leamington",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ubisoft Leamington (Wikipedia page: List of video game developers (list entries))"
+  },
+  "b": null,
+  "batch": "batch-03.txt"
+ },
+ {
+  "n": 15,
+  "name": "Wargaming Chicago-Baltimore",
+  "a": {
+   "name": "Wargaming Chicago-Baltimore",
+   "aliases": [
+    "Day 1 Studios",
+    "Meyer/Glass Interactive",
+    "Wargaming West Corporation"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Wargaming Chicago-Baltimore (formerly Meyer/Glass Interactive, Day 1 Studios, and Wargaming West Corporation) (Wikipedia page: List of video game developers (list entries))"
+  },
+  "b": null,
+  "batch": "batch-03.txt"
+ },
+ {
+  "n": 16,
+  "name": "Wargaming Seattle",
+  "a": {
+   "name": "Wargaming Seattle",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wargaming Seattle (Wikipedia page: List of video game developers (list entries))"
+  },
+  "b": null,
+  "batch": "batch-03.txt"
+ },
+ {
+  "n": 17,
+  "name": "Compiere",
+  "a": {
+   "name": "Compiere",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Compiere (Wikipedia page: List of ERP software packages (list entries))"
+  },
+  "b": null,
+  "batch": "batch-03.txt"
+ },
+ {
+  "n": 18,
+  "name": "Kuali",
+  "a": {
+   "name": "Kuali",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Kuali – ERP for higher education institutions (Wikipedia page: List of ERP software packages (list entries))"
+  },
+  "b": null,
+  "batch": "batch-03.txt"
+ },
+ {
+  "n": 19,
+  "name": "Aonix",
+  "a": {
+   "name": "Aonix",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Eclipse w/ AonixADT (Wikipedia page: Comparison of integrated development environments (list entries))"
+  },
+  "b": null,
+  "batch": "batch-03.txt"
+ },
+ {
+  "n": 20,
+  "name": "Bantam Software",
+  "a": {
+   "name": "Bantam Software",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Bantam Software (src/mame-hash/hash/ibm5150.xml (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-03.txt"
+ },
+ {
+  "n": 21,
+  "name": "Gemini Marketing",
+  "a": {
+   "name": "Gemini Marketing",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Gemini Marketing (src/mame-hash/hash/ibm5150.xml (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-03.txt"
+ },
+ {
+  "n": 22,
+  "name": "Melody Hall Publishing Corp.",
+  "a": {
+   "name": "Melody Hall Publishing Corp.",
+   "aliases": [
+    "Melody Hall"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Melody Hall Publishing Corp. (src/mame-hash/hash/ibm5150.xml (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-03.txt"
+ },
+ {
+  "n": 23,
+  "name": "Psygnosis",
+  "a": {
+   "name": "Psygnosis",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Psygnosis (src/mame-hash/hash/ibm5150.xml (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-03.txt"
+ },
+ {
+  "n": 24,
+  "name": "Ram-Tek",
+  "a": {
+   "name": "Ram-Tek",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ram-Tek (src/mame-hash/hash/ibm5150.xml (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-03.txt"
+ },
+ {
+  "n": 25,
+  "name": "SICOS",
+  "a": {
+   "name": "SICOS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SICOS (src/mame-hash/hash/ibm5150.xml (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-03.txt"
+ },
+ {
+  "n": 26,
+  "name": "Tasc",
+  "a": {
+   "name": "Tasc",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Tasc (src/mame-hash/hash/ibm5150.xml (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-03.txt"
+ },
+ {
+  "n": 27,
+  "name": "Walt Disney Computer Software",
+  "a": {
+   "name": "Walt Disney Computer Software",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Walt Disney Computer Software (src/mame-hash/hash/ibm5150.xml (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-03.txt"
+ },
+ {
+  "n": 28,
+  "name": "Climax Entertainment",
+  "a": null,
+  "b": {
+   "name": "Climax Entertainment",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Climax Entertainment (Wikipedia page: List of video game developers (list entries))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "n": 29,
+  "name": "DeNA",
+  "a": null,
+  "b": {
+   "name": "DeNA",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "DeNA (Wikipedia page: List of video game developers (list entries))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "n": 30,
+  "name": "Game Studio",
+  "a": null,
+  "b": {
+   "name": "Game Studio",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Game Studio (Wikipedia page: List of video game developers (list entries))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "n": 31,
+  "name": "Codeanywhere",
+  "a": null,
+  "b": {
+   "name": "Codeanywhere",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Codeanywhere (discontinued) (Wikipedia page: Comparison of integrated development environments (list entries))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "n": 32,
+  "name": "16 Blitz",
+  "a": null,
+  "b": {
+   "name": "16 Blitz",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "16 Blitz (src/mame-hash/hash/ibm5150.xml (registry lines))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "n": 33,
+  "name": "Apogee Software",
+  "a": null,
+  "b": {
+   "name": "Apogee Software",
+   "aliases": [
+    "Apogee"
+   ],
+   "judge": "race",
+   "evidence": "Apogee Software (src/mame-hash/hash/ibm5150.xml (registry lines))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "n": 34,
+  "name": "Geoff. Brayford & Associates",
+  "a": null,
+  "b": {
+   "name": "Geoff. Brayford & Associates",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites Geoff. Brayford &amp; Associates Pty (src/mame-hash/hash/ibm5150.xml (registry lines))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "n": 35,
+  "name": "Melody Hall Publishing",
+  "a": null,
+  "b": {
+   "name": "Melody Hall Publishing",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Melody Hall Publishing Corp. (src/mame-hash/hash/ibm5150.xml (registry lines))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "n": 36,
+  "name": "Smash16",
+  "a": null,
+  "b": {
+   "name": "Smash16",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Smash16 (src/mame-hash/hash/ibm5150.xml (registry lines))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "n": 37,
+  "name": "Cognetics",
+  "a": null,
+  "b": {
+   "name": "Cognetics",
+   "aliases": [
+    "Cognetics Corporation"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Thomas M. Disch and Cognetics Corporation (src/mame-hash/hash/ibm5150.xml (registry lines))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "n": 38,
+  "name": "Atari Games Midway",
+  "a": {
+   "name": "Atari Games Midway",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-04.txt"
+ },
+ {
+  "n": 39,
+  "name": "Europress Software",
+  "a": {
+   "name": "Europress Software",
+   "aliases": [
+    "EuroPress Publications"
+   ],
+   "judge": "heisenbug",
+   "evidence": "EuroPress Publications (src/mame-hash/hash/ibm5170.xml (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-04.txt"
+ },
+ {
+  "n": 40,
+  "name": "Kixx",
+  "a": {
+   "name": "Kixx",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Kixx (src/mame-hash/hash/ibm5170.xml (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-04.txt"
+ }
+]

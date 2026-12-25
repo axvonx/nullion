@@ -1,0 +1,898 @@
+{
+ "Ambient light": [
+  {
+   "first_why": "Vague; unclear as a distinct menu setting.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 6/10, second sample 7/10; below 90%: every accepted line reviewed (47 more, 4 more flagged); flagged (rejected): Fluid motion frames (From memory: AMD's driver-app frame generation (AFMF), which is out of scope as a driver-only option.); Pixelation filter (No source, and unsure it is an established named setting; reads as a generic description.); Target frame rate (Another name for the fps limit or frame cap setting.); Safe area (Screen-margin or HUD calibration, an interface option rather than a graphics setting.); Letterbox (Unsure it is a named menu setting rather than a display presentation or aspect-ratio effect; the article (Letter box) is a namesake.); Color space (A generic imaging concept; menus offer it rarely, mainly as part of HDR or console output settings, and I am unsure it is a PC game setting under this name.); Ray traced global illumination (A ray-traced variant of global illumination and ray tracing, both already covered by the scope; not a distinct entry.); Shader model (A GPU/API capability version, closer to a spec. The menu setting is shader quality, and the HLSL article does not show it is a setting.); Frame pacing (No source; it is mainly a performance property, and I am not sure it is an established PC menu setting.); Auto HDR (No source. It is a Windows/Xbox system-level feature, not a game video-menu option, and in-game HDR is a separate entry.); Shader cache (No source. It is mainly a driver setting or background engine process, and I am not sure of it as a game graphics option.)",
+   "verdict": "reject",
+   "when": "2026-12-25 11:47 UTC",
+   "why": "Vague lighting term, not a recognised distinct menu setting"
+  }
+ ],
+ "Aspect ratio": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 7/10; below 90%: every accepted line reviewed (47 more, 4 more flagged); flagged (rejected): Fluid motion frames (From memory: AMD's driver-app frame generation (AFMF), which is out of scope as a driver-only option.); Pixelation filter (No source, and unsure it is an established named setting; reads as a generic description.); Target frame rate (Another name for the fps limit or frame cap setting.); Safe area (Screen-margin or HUD calibration, an interface option rather than a graphics setting.); Letterbox (Unsure it is a named menu setting rather than a display presentation or aspect-ratio effect; the article (Letter box) is a namesake.); Color space (A generic imaging concept; menus offer it rarely, mainly as part of HDR or console output settings, and I am unsure it is a PC game setting under this name.); Ray traced global illumination (A ray-traced variant of global illumination and ray tracing, both already covered by the scope; not a distinct entry.); Shader model (A GPU/API capability version, closer to a spec. The menu setting is shader quality, and the HLSL article does not show it is a setting.); Frame pacing (No source; it is mainly a performance property, and I am not sure it is an established PC menu setting.); Auto HDR (No source. It is a Windows/Xbox system-level feature, not a game video-menu option, and in-game HDR is a separate entry.); Shader cache (No source. It is mainly a driver setting or background engine process, and I am not sure of it as a game graphics option.)",
+   "verdict": "accept",
+   "when": "2026-12-25 11:47 UTC",
+   "why": "Common display option, distinct from resolution."
+  }
+ ],
+ "Auto HDR": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 6/10, second sample 7/10; below 90%: every accepted line reviewed (47 more, 4 more flagged); flagged (rejected): Fluid motion frames (From memory: AMD's driver-app frame generation (AFMF), which is out of scope as a driver-only option.); Pixelation filter (No source, and unsure it is an established named setting; reads as a generic description.); Target frame rate (Another name for the fps limit or frame cap setting.); Safe area (Screen-margin or HUD calibration, an interface option rather than a graphics setting.); Letterbox (Unsure it is a named menu setting rather than a display presentation or aspect-ratio effect; the article (Letter box) is a namesake.); Color space (A generic imaging concept; menus offer it rarely, mainly as part of HDR or console output settings, and I am unsure it is a PC game setting under this name.); Ray traced global illumination (A ray-traced variant of global illumination and ray tracing, both already covered by the scope; not a distinct entry.); Shader model (A GPU/API capability version, closer to a spec. The menu setting is shader quality, and the HLSL article does not show it is a setting.); Frame pacing (No source; it is mainly a performance property, and I am not sure it is an established PC menu setting.); Auto HDR (No source. It is a Windows/Xbox system-level feature, not a game video-menu option, and in-game HDR is a separate entry.); Shader cache (No source. It is mainly a driver setting or background engine process, and I am not sure of it as a game graphics option.)",
+   "verdict": "reject",
+   "when": "2026-12-25 11:47 UTC",
+   "why": "the precision check: No source. It is a Windows/Xbox system-level feature, not a game video-menu option, and in-game HDR is a separate entry."
+  }
+ ],
+ "Black frame insertion": [
+  {
+   "first_why": "Mostly monitor or emulator option; rare in games.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 6/10, second sample 7/10; below 90%: every accepted line reviewed (47 more, 4 more flagged); flagged (rejected): Fluid motion frames (From memory: AMD's driver-app frame generation (AFMF), which is out of scope as a driver-only option.); Pixelation filter (No source, and unsure it is an established named setting; reads as a generic description.); Target frame rate (Another name for the fps limit or frame cap setting.); Safe area (Screen-margin or HUD calibration, an interface option rather than a graphics setting.); Letterbox (Unsure it is a named menu setting rather than a display presentation or aspect-ratio effect; the article (Letter box) is a namesake.); Color space (A generic imaging concept; menus offer it rarely, mainly as part of HDR or console output settings, and I am unsure it is a PC game setting under this name.); Ray traced global illumination (A ray-traced variant of global illumination and ray tracing, both already covered by the scope; not a distinct entry.); Shader model (A GPU/API capability version, closer to a spec. The menu setting is shader quality, and the HLSL article does not show it is a setting.); Frame pacing (No source; it is mainly a performance property, and I am not sure it is an established PC menu setting.); Auto HDR (No source. It is a Windows/Xbox system-level feature, not a game video-menu option, and in-game HDR is a separate entry.); Shader cache (No source. It is mainly a driver setting or background engine process, and I am not sure of it as a game graphics option.)",
+   "verdict": "reject",
+   "when": "2026-12-25 11:47 UTC",
+   "why": "Monitor or emulator feature, not a PC game menu setting"
+  }
+ ],
+ "Blood effects": [
+  {
+   "first_why": "Usually a content or gameplay option.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 7/10; below 90%: every accepted line reviewed (47 more, 4 more flagged); flagged (rejected): Fluid motion frames (From memory: AMD's driver-app frame generation (AFMF), which is out of scope as a driver-only option.); Pixelation filter (No source, and unsure it is an established named setting; reads as a generic description.); Target frame rate (Another name for the fps limit or frame cap setting.); Safe area (Screen-margin or HUD calibration, an interface option rather than a graphics setting.); Letterbox (Unsure it is a named menu setting rather than a display presentation or aspect-ratio effect; the article (Letter box) is a namesake.); Color space (A generic imaging concept; menus offer it rarely, mainly as part of HDR or console output settings, and I am unsure it is a PC game setting under this name.); Ray traced global illumination (A ray-traced variant of global illumination and ray tracing, both already covered by the scope; not a distinct entry.); Shader model (A GPU/API capability version, closer to a spec. The menu setting is shader quality, and the HLSL article does not show it is a setting.); Frame pacing (No source; it is mainly a performance property, and I am not sure it is an established PC menu setting.); Auto HDR (No source. It is a Windows/Xbox system-level feature, not a game video-menu option, and in-game HDR is a separate entry.); Shader cache (No source. It is mainly a driver setting or background engine process, and I am not sure of it as a game graphics option.)",
+   "verdict": "accept",
+   "when": "2026-12-25 11:47 UTC",
+   "why": "Blood detail or effects option appears in some video menus"
+  }
+ ],
+ "CMAA": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 7/10; below 90%: every accepted line reviewed (47 more, 4 more flagged); flagged (rejected): Fluid motion frames (From memory: AMD's driver-app frame generation (AFMF), which is out of scope as a driver-only option.); Pixelation filter (No source, and unsure it is an established named setting; reads as a generic description.); Target frame rate (Another name for the fps limit or frame cap setting.); Safe area (Screen-margin or HUD calibration, an interface option rather than a graphics setting.); Letterbox (Unsure it is a named menu setting rather than a display presentation or aspect-ratio effect; the article (Letter box) is a namesake.); Color space (A generic imaging concept; menus offer it rarely, mainly as part of HDR or console output settings, and I am unsure it is a PC game setting under this name.); Ray traced global illumination (A ray-traced variant of global illumination and ray tracing, both already covered by the scope; not a distinct entry.); Shader model (A GPU/API capability version, closer to a spec. The menu setting is shader quality, and the HLSL article does not show it is a setting.); Frame pacing (No source; it is mainly a performance property, and I am not sure it is an established PC menu setting.); Auto HDR (No source. It is a Windows/Xbox system-level feature, not a game video-menu option, and in-game HDR is a separate entry.); Shader cache (No source. It is mainly a driver setting or background engine process, and I am not sure of it as a game graphics option.)",
+   "verdict": "accept",
+   "when": "2026-12-25 11:47 UTC",
+   "why": "Intel anti-aliasing technique offered in some games."
+  }
+ ],
+ "CSAA": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 7/10; below 90%: every accepted line reviewed (47 more, 4 more flagged); flagged (rejected): Fluid motion frames (From memory: AMD's driver-app frame generation (AFMF), which is out of scope as a driver-only option.); Pixelation filter (No source, and unsure it is an established named setting; reads as a generic description.); Target frame rate (Another name for the fps limit or frame cap setting.); Safe area (Screen-margin or HUD calibration, an interface option rather than a graphics setting.); Letterbox (Unsure it is a named menu setting rather than a display presentation or aspect-ratio effect; the article (Letter box) is a namesake.); Color space (A generic imaging concept; menus offer it rarely, mainly as part of HDR or console output settings, and I am unsure it is a PC game setting under this name.); Ray traced global illumination (A ray-traced variant of global illumination and ray tracing, both already covered by the scope; not a distinct entry.); Shader model (A GPU/API capability version, closer to a spec. The menu setting is shader quality, and the HLSL article does not show it is a setting.); Frame pacing (No source; it is mainly a performance property, and I am not sure it is an established PC menu setting.); Auto HDR (No source. It is a Windows/Xbox system-level feature, not a game video-menu option, and in-game HDR is a separate entry.); Shader cache (No source. It is mainly a driver setting or background engine process, and I am not sure of it as a game graphics option.)",
+   "verdict": "accept",
+   "when": "2026-12-25 11:47 UTC",
+   "why": "NVIDIA anti-aliasing mode offered in game menus."
+  }
+ ],
+ "Camera shake": [
+  {
+   "first_why": "Sits in graphics, gameplay or accessibility menus depending on game.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 7/10; below 90%: every accepted line reviewed (47 more, 4 more flagged); flagged (rejected): Fluid motion frames (From memory: AMD's driver-app frame generation (AFMF), which is out of scope as a driver-only option.); Pixelation filter (No source, and unsure it is an established named setting; reads as a generic description.); Target frame rate (Another name for the fps limit or frame cap setting.); Safe area (Screen-margin or HUD calibration, an interface option rather than a graphics setting.); Letterbox (Unsure it is a named menu setting rather than a display presentation or aspect-ratio effect; the article (Letter box) is a namesake.); Color space (A generic imaging concept; menus offer it rarely, mainly as part of HDR or console output settings, and I am unsure it is a PC game setting under this name.); Ray traced global illumination (A ray-traced variant of global illumination and ray tracing, both already covered by the scope; not a distinct entry.); Shader model (A GPU/API capability version, closer to a spec. The menu setting is shader quality, and the HLSL article does not show it is a setting.); Frame pacing (No source; it is mainly a performance property, and I am not sure it is an established PC menu setting.); Auto HDR (No source. It is a Windows/Xbox system-level feature, not a game video-menu option, and in-game HDR is a separate entry.); Shader cache (No source. It is mainly a driver setting or background engine process, and I am not sure of it as a game graphics option.)",
+   "verdict": "accept",
+   "when": "2026-12-25 11:47 UTC",
+   "why": "Common camera effect toggle, often listed beside motion blur in video menus"
+  }
+ ],
+ "Caustics": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 7/10; below 90%: every accepted line reviewed (47 more, 4 more flagged); flagged (rejected): Fluid motion frames (From memory: AMD's driver-app frame generation (AFMF), which is out of scope as a driver-only option.); Pixelation filter (No source, and unsure it is an established named setting; reads as a generic description.); Target frame rate (Another name for the fps limit or frame cap setting.); Safe area (Screen-margin or HUD calibration, an interface option rather than a graphics setting.); Letterbox (Unsure it is a named menu setting rather than a display presentation or aspect-ratio effect; the article (Letter box) is a namesake.); Color space (A generic imaging concept; menus offer it rarely, mainly as part of HDR or console output settings, and I am unsure it is a PC game setting under this name.); Ray traced global illumination (A ray-traced variant of global illumination and ray tracing, both already covered by the scope; not a distinct entry.); Shader model (A GPU/API capability version, closer to a spec. The menu setting is shader quality, and the HLSL article does not show it is a setting.); Frame pacing (No source; it is mainly a performance property, and I am not sure it is an established PC menu setting.); Auto HDR (No source. It is a Windows/Xbox system-level feature, not a game video-menu option, and in-game HDR is a separate entry.); Shader cache (No source. It is mainly a driver setting or background engine process, and I am not sure of it as a game graphics option.)",
+   "verdict": "accept",
+   "when": "2026-12-25 11:47 UTC",
+   "why": "Caustics toggle appears in some game menus."
+  }
+ ],
+ "Checkerboard rendering": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 7/10; below 90%: every accepted line reviewed (47 more, 4 more flagged); flagged (rejected): Fluid motion frames (From memory: AMD's driver-app frame generation (AFMF), which is out of scope as a driver-only option.); Pixelation filter (No source, and unsure it is an established named setting; reads as a generic description.); Target frame rate (Another name for the fps limit or frame cap setting.); Safe area (Screen-margin or HUD calibration, an interface option rather than a graphics setting.); Letterbox (Unsure it is a named menu setting rather than a display presentation or aspect-ratio effect; the article (Letter box) is a namesake.); Color space (A generic imaging concept; menus offer it rarely, mainly as part of HDR or console output settings, and I am unsure it is a PC game setting under this name.); Ray traced global illumination (A ray-traced variant of global illumination and ray tracing, both already covered by the scope; not a distinct entry.); Shader model (A GPU/API capability version, closer to a spec. The menu setting is shader quality, and the HLSL article does not show it is a setting.); Frame pacing (No source; it is mainly a performance property, and I am not sure it is an established PC menu setting.); Auto HDR (No source. It is a Windows/Xbox system-level feature, not a game video-menu option, and in-game HDR is a separate entry.); Shader cache (No source. It is mainly a driver setting or background engine process, and I am not sure of it as a game graphics option.)",
+   "verdict": "accept",
+   "when": "2026-12-25 11:47 UTC",
+   "why": "Named rendering technique offered as a menu option."
+  }
+ ],
+ "Cinematic bars": [
+  {
+   "first_why": "Letterbox toggle exists, but may count as gameplay or interface.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 6/10, second sample 7/10; below 90%: every accepted line reviewed (47 more, 4 more flagged); flagged (rejected): Fluid motion frames (From memory: AMD's driver-app frame generation (AFMF), which is out of scope as a driver-only option.); Pixelation filter (No source, and unsure it is an established named setting; reads as a generic description.); Target frame rate (Another name for the fps limit or frame cap setting.); Safe area (Screen-margin or HUD calibration, an interface option rather than a graphics setting.); Letterbox (Unsure it is a named menu setting rather than a display presentation or aspect-ratio effect; the article (Letter box) is a namesake.); Color space (A generic imaging concept; menus offer it rarely, mainly as part of HDR or console output settings, and I am unsure it is a PC game setting under this name.); Ray traced global illumination (A ray-traced variant of global illumination and ray tracing, both already covered by the scope; not a distinct entry.); Shader model (A GPU/API capability version, closer to a spec. The menu setting is shader quality, and the HLSL article does not show it is a setting.); Frame pacing (No source; it is mainly a performance property, and I am not sure it is an established PC menu setting.); Auto HDR (No source. It is a Windows/Xbox system-level feature, not a game video-menu option, and in-game HDR is a separate entry.); Shader cache (No source. It is mainly a driver setting or background engine process, and I am not sure of it as a game graphics option.)",
+   "verdict": "reject",
+   "when": "2026-12-25 11:47 UTC",
+   "why": "Letterbox toggle is usually an interface or gameplay option"
+  }
+ ],
+ "Cloth simulation quality": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 7/10; below 90%: every accepted line reviewed (47 more, 4 more flagged); flagged (rejected): Fluid motion frames (From memory: AMD's driver-app frame generation (AFMF), which is out of scope as a driver-only option.); Pixelation filter (No source, and unsure it is an established named setting; reads as a generic description.); Target frame rate (Another name for the fps limit or frame cap setting.); Safe area (Screen-margin or HUD calibration, an interface option rather than a graphics setting.); Letterbox (Unsure it is a named menu setting rather than a display presentation or aspect-ratio effect; the article (Letter box) is a namesake.); Color space (A generic imaging concept; menus offer it rarely, mainly as part of HDR or console output settings, and I am unsure it is a PC game setting under this name.); Ray traced global illumination (A ray-traced variant of global illumination and ray tracing, both already covered by the scope; not a distinct entry.); Shader model (A GPU/API capability version, closer to a spec. The menu setting is shader quality, and the HLSL article does not show it is a setting.); Frame pacing (No source; it is mainly a performance property, and I am not sure it is an established PC menu setting.); Auto HDR (No source. It is a Windows/Xbox system-level feature, not a game video-menu option, and in-game HDR is a separate entry.); Shader cache (No source. It is mainly a driver setting or background engine process, and I am not sure of it as a game graphics option.)",
+   "verdict": "accept",
+   "when": "2026-12-25 11:47 UTC",
+   "why": "Cloth quality or simulation appears in menus."
+  }
+ ],
+ "Cloud quality": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 7/10; below 90%: every accepted line reviewed (47 more, 4 more flagged); flagged (rejected): Fluid motion frames (From memory: AMD's driver-app frame generation (AFMF), which is out of scope as a driver-only option.); Pixelation filter (No source, and unsure it is an established named setting; reads as a generic description.); Target frame rate (Another name for the fps limit or frame cap setting.); Safe area (Screen-margin or HUD calibration, an interface option rather than a graphics setting.); Letterbox (Unsure it is a named menu setting rather than a display presentation or aspect-ratio effect; the article (Letter box) is a namesake.); Color space (A generic imaging concept; menus offer it rarely, mainly as part of HDR or console output settings, and I am unsure it is a PC game setting under this name.); Ray traced global illumination (A ray-traced variant of global illumination and ray tracing, both already covered by the scope; not a distinct entry.); Shader model (A GPU/API capability version, closer to a spec. The menu setting is shader quality, and the HLSL article does not show it is a setting.); Frame pacing (No source; it is mainly a performance property, and I am not sure it is an established PC menu setting.); Auto HDR (No source. It is a Windows/Xbox system-level feature, not a game video-menu option, and in-game HDR is a separate entry.); Shader cache (No source. It is mainly a driver setting or background engine process, and I am not sure of it as a game graphics option.)",
+   "verdict": "accept",
+   "when": "2026-12-25 11:47 UTC",
+   "why": "Common menu option."
+  }
+ ],
+ "Color space": [
+  {
+   "first_why": "Occasional display option; uncommon in games.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 6/10, second sample 7/10; below 90%: every accepted line reviewed (47 more, 4 more flagged); flagged (rejected): Fluid motion frames (From memory: AMD's driver-app frame generation (AFMF), which is out of scope as a driver-only option.); Pixelation filter (No source, and unsure it is an established named setting; reads as a generic description.); Target frame rate (Another name for the fps limit or frame cap setting.); Safe area (Screen-margin or HUD calibration, an interface option rather than a graphics setting.); Letterbox (Unsure it is a named menu setting rather than a display presentation or aspect-ratio effect; the article (Letter box) is a namesake.); Color space (A generic imaging concept; menus offer it rarely, mainly as part of HDR or console output settings, and I am unsure it is a PC game setting under this name.); Ray traced global illumination (A ray-traced variant of global illumination and ray tracing, both already covered by the scope; not a distinct entry.); Shader model (A GPU/API capability version, closer to a spec. The menu setting is shader quality, and the HLSL article does not show it is a setting.); Frame pacing (No source; it is mainly a performance property, and I am not sure it is an established PC menu setting.); Auto HDR (No source. It is a Windows/Xbox system-level feature, not a game video-menu option, and in-game HDR is a separate entry.); Shader cache (No source. It is mainly a driver setting or background engine process, and I am not sure of it as a game graphics option.)",
+   "verdict": "reject",
+   "when": "2026-12-25 11:47 UTC",
+   "why": "the precision check: A generic imaging concept; menus offer it rarely, mainly as part of HDR or console output settings, and I am unsure it is a PC game setting under this name."
+  }
+ ],
+ "Colorblind mode": [
+  {
+   "first_why": "Often an accessibility or interface option rather than graphics.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 7/10; below 90%: every accepted line reviewed (47 more, 4 more flagged); flagged (rejected): Fluid motion frames (From memory: AMD's driver-app frame generation (AFMF), which is out of scope as a driver-only option.); Pixelation filter (No source, and unsure it is an established named setting; reads as a generic description.); Target frame rate (Another name for the fps limit or frame cap setting.); Safe area (Screen-margin or HUD calibration, an interface option rather than a graphics setting.); Letterbox (Unsure it is a named menu setting rather than a display presentation or aspect-ratio effect; the article (Letter box) is a namesake.); Color space (A generic imaging concept; menus offer it rarely, mainly as part of HDR or console output settings, and I am unsure it is a PC game setting under this name.); Ray traced global illumination (A ray-traced variant of global illumination and ray tracing, both already covered by the scope; not a distinct entry.); Shader model (A GPU/API capability version, closer to a spec. The menu setting is shader quality, and the HLSL article does not show it is a setting.); Frame pacing (No source; it is mainly a performance property, and I am not sure it is an established PC menu setting.); Auto HDR (No source. It is a Windows/Xbox system-level feature, not a game video-menu option, and in-game HDR is a separate entry.); Shader cache (No source. It is mainly a driver setting or background engine process, and I am not sure of it as a game graphics option.)",
+   "verdict": "accept",
+   "when": "2026-12-25 11:47 UTC",
+   "why": "Many PC games place colorblind mode in video or display settings"
+  }
+ ],
+ "Colour filter": [
+  {
+   "first_why": "Colourblind or colour filter options may be accessibility rather than graphics settings.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 7/10; below 90%: every accepted line reviewed (47 more, 4 more flagged); flagged (rejected): Fluid motion frames (From memory: AMD's driver-app frame generation (AFMF), which is out of scope as a driver-only option.); Pixelation filter (No source, and unsure it is an established named setting; reads as a generic description.); Target frame rate (Another name for the fps limit or frame cap setting.); Safe area (Screen-margin or HUD calibration, an interface option rather than a graphics setting.); Letterbox (Unsure it is a named menu setting rather than a display presentation or aspect-ratio effect; the article (Letter box) is a namesake.); Color space (A generic imaging concept; menus offer it rarely, mainly as part of HDR or console output settings, and I am unsure it is a PC game setting under this name.); Ray traced global illumination (A ray-traced variant of global illumination and ray tracing, both already covered by the scope; not a distinct entry.); Shader model (A GPU/API capability version, closer to a spec. The menu setting is shader quality, and the HLSL article does not show it is a setting.); Frame pacing (No source; it is mainly a performance property, and I am not sure it is an established PC menu setting.); Auto HDR (No source. It is a Windows/Xbox system-level feature, not a game video-menu option, and in-game HDR is a separate entry.); Shader cache (No source. It is mainly a driver setting or background engine process, and I am not sure of it as a game graphics option.)",
+   "verdict": "accept",
+   "when": "2026-12-25 11:47 UTC",
+   "why": "Colour filter options appear in some PC games' video or display settings."
+  }
+ ],
+ "Contact hardening shadows": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 7/10; below 90%: every accepted line reviewed (47 more, 4 more flagged); flagged (rejected): Fluid motion frames (From memory: AMD's driver-app frame generation (AFMF), which is out of scope as a driver-only option.); Pixelation filter (No source, and unsure it is an established named setting; reads as a generic description.); Target frame rate (Another name for the fps limit or frame cap setting.); Safe area (Screen-margin or HUD calibration, an interface option rather than a graphics setting.); Letterbox (Unsure it is a named menu setting rather than a display presentation or aspect-ratio effect; the article (Letter box) is a namesake.); Color space (A generic imaging concept; menus offer it rarely, mainly as part of HDR or console output settings, and I am unsure it is a PC game setting under this name.); Ray traced global illumination (A ray-traced variant of global illumination and ray tracing, both already covered by the scope; not a distinct entry.); Shader model (A GPU/API capability version, closer to a spec. The menu setting is shader quality, and the HLSL article does not show it is a setting.); Frame pacing (No source; it is mainly a performance property, and I am not sure it is an established PC menu setting.); Auto HDR (No source. It is a Windows/Xbox system-level feature, not a game video-menu option, and in-game HDR is a separate entry.); Shader cache (No source. It is mainly a driver setting or background engine process, and I am not sure of it as a game graphics option.)",
+   "verdict": "accept",
+   "when": "2026-12-25 11:47 UTC",
+   "why": "Shadow technique offered in some menus."
+  }
+ ],
+ "Crowd density": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 7/10; below 90%: every accepted line reviewed (47 more, 4 more flagged); flagged (rejected): Fluid motion frames (From memory: AMD's driver-app frame generation (AFMF), which is out of scope as a driver-only option.); Pixelation filter (No source, and unsure it is an established named setting; reads as a generic description.); Target frame rate (Another name for the fps limit or frame cap setting.); Safe area (Screen-margin or HUD calibration, an interface option rather than a graphics setting.); Letterbox (Unsure it is a named menu setting rather than a display presentation or aspect-ratio effect; the article (Letter box) is a namesake.); Color space (A generic imaging concept; menus offer it rarely, mainly as part of HDR or console output settings, and I am unsure it is a PC game setting under this name.); Ray traced global illumination (A ray-traced variant of global illumination and ray tracing, both already covered by the scope; not a distinct entry.); Shader model (A GPU/API capability version, closer to a spec. The menu setting is shader quality, and the HLSL article does not show it is a setting.); Frame pacing (No source; it is mainly a performance property, and I am not sure it is an established PC menu setting.); Auto HDR (No source. It is a Windows/Xbox system-level feature, not a game video-menu option, and in-game HDR is a separate entry.); Shader cache (No source. It is mainly a driver setting or background engine process, and I am not sure of it as a game graphics option.)",
+   "verdict": "accept",
+   "when": "2026-12-25 11:47 UTC",
+   "why": "Menu option in open-world and sports games."
+  }
+ ],
+ "Cube map reflections": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 7/10; below 90%: every accepted line reviewed (47 more, 4 more flagged); flagged (rejected): Fluid motion frames (From memory: AMD's driver-app frame generation (AFMF), which is out of scope as a driver-only option.); Pixelation filter (No source, and unsure it is an established named setting; reads as a generic description.); Target frame rate (Another name for the fps limit or frame cap setting.); Safe area (Screen-margin or HUD calibration, an interface option rather than a graphics setting.); Letterbox (Unsure it is a named menu setting rather than a display presentation or aspect-ratio effect; the article (Letter box) is a namesake.); Color space (A generic imaging concept; menus offer it rarely, mainly as part of HDR or console output settings, and I am unsure it is a PC game setting under this name.); Ray traced global illumination (A ray-traced variant of global illumination and ray tracing, both already covered by the scope; not a distinct entry.); Shader model (A GPU/API capability version, closer to a spec. The menu setting is shader quality, and the HLSL article does not show it is a setting.); Frame pacing (No source; it is mainly a performance property, and I am not sure it is an established PC menu setting.); Auto HDR (No source. It is a Windows/Xbox system-level feature, not a game video-menu option, and in-game HDR is a separate entry.); Shader cache (No source. It is mainly a driver setting or background engine process, and I am not sure of it as a game graphics option.)",
+   "verdict": "accept",
+   "when": "2026-12-25 11:47 UTC",
+   "why": "Cubemap reflection option appears in some menus."
+  }
+ ],
+ "Decal quality": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 7/10; below 90%: every accepted line reviewed (47 more, 4 more flagged); flagged (rejected): Fluid motion frames (From memory: AMD's driver-app frame generation (AFMF), which is out of scope as a driver-only option.); Pixelation filter (No source, and unsure it is an established named setting; reads as a generic description.); Target frame rate (Another name for the fps limit or frame cap setting.); Safe area (Screen-margin or HUD calibration, an interface option rather than a graphics setting.); Letterbox (Unsure it is a named menu setting rather than a display presentation or aspect-ratio effect; the article (Letter box) is a namesake.); Color space (A generic imaging concept; menus offer it rarely, mainly as part of HDR or console output settings, and I am unsure it is a PC game setting under this name.); Ray traced global illumination (A ray-traced variant of global illumination and ray tracing, both already covered by the scope; not a distinct entry.); Shader model (A GPU/API capability version, closer to a spec. The menu setting is shader quality, and the HLSL article does not show it is a setting.); Frame pacing (No source; it is mainly a performance property, and I am not sure it is an established PC menu setting.); Auto HDR (No source. It is a Windows/Xbox system-level feature, not a game video-menu option, and in-game HDR is a separate entry.); Shader cache (No source. It is mainly a driver setting or background engine process, and I am not sure of it as a game graphics option.)",
+   "verdict": "accept",
+   "when": "2026-12-25 11:47 UTC",
+   "why": "Common quality setting."
+  }
+ ],
+ "Displacement mapping": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 7/10; below 90%: every accepted line reviewed (47 more, 4 more flagged); flagged (rejected): Fluid motion frames (From memory: AMD's driver-app frame generation (AFMF), which is out of scope as a driver-only option.); Pixelation filter (No source, and unsure it is an established named setting; reads as a generic description.); Target frame rate (Another name for the fps limit or frame cap setting.); Safe area (Screen-margin or HUD calibration, an interface option rather than a graphics setting.); Letterbox (Unsure it is a named menu setting rather than a display presentation or aspect-ratio effect; the article (Letter box) is a namesake.); Color space (A generic imaging concept; menus offer it rarely, mainly as part of HDR or console output settings, and I am unsure it is a PC game setting under this name.); Ray traced global illumination (A ray-traced variant of global illumination and ray tracing, both already covered by the scope; not a distinct entry.); Shader model (A GPU/API capability version, closer to a spec. The menu setting is shader quality, and the HLSL article does not show it is a setting.); Frame pacing (No source; it is mainly a performance property, and I am not sure it is an established PC menu setting.); Auto HDR (No source. It is a Windows/Xbox system-level feature, not a game video-menu option, and in-game HDR is a separate entry.); Shader cache (No source. It is mainly a driver setting or background engine process, and I am not sure of it as a game graphics option.)",
+   "verdict": "accept",
+   "when": "2026-12-25 11:47 UTC",
+   "why": "Offered as a toggle in some games."
+  }
+ ],
+ "Double buffering": [
+  {
+   "first_why": "Often a buffering value rather than its own setting.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 7/10; below 90%: every accepted line reviewed (47 more, 4 more flagged); flagged (rejected): Fluid motion frames (From memory: AMD's driver-app frame generation (AFMF), which is out of scope as a driver-only option.); Pixelation filter (No source, and unsure it is an established named setting; reads as a generic description.); Target frame rate (Another name for the fps limit or frame cap setting.); Safe area (Screen-margin or HUD calibration, an interface option rather than a graphics setting.); Letterbox (Unsure it is a named menu setting rather than a display presentation or aspect-ratio effect; the article (Letter box) is a namesake.); Color space (A generic imaging concept; menus offer it rarely, mainly as part of HDR or console output settings, and I am unsure it is a PC game setting under this name.); Ray traced global illumination (A ray-traced variant of global illumination and ray tracing, both already covered by the scope; not a distinct entry.); Shader model (A GPU/API capability version, closer to a spec. The menu setting is shader quality, and the HLSL article does not show it is a setting.); Frame pacing (No source; it is mainly a performance property, and I am not sure it is an established PC menu setting.); Auto HDR (No source. It is a Windows/Xbox system-level feature, not a game video-menu option, and in-game HDR is a separate entry.); Shader cache (No source. It is mainly a driver setting or background engine process, and I am not sure of it as a game graphics option.)",
+   "verdict": "accept",
+   "when": "2026-12-25 11:47 UTC",
+   "why": "Buffering option offered in some games' video menus, alongside triple buffering"
+  }
+ ],
+ "Dynamic lighting": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 7/10; below 90%: every accepted line reviewed (47 more, 4 more flagged); flagged (rejected): Fluid motion frames (From memory: AMD's driver-app frame generation (AFMF), which is out of scope as a driver-only option.); Pixelation filter (No source, and unsure it is an established named setting; reads as a generic description.); Target frame rate (Another name for the fps limit or frame cap setting.); Safe area (Screen-margin or HUD calibration, an interface option rather than a graphics setting.); Letterbox (Unsure it is a named menu setting rather than a display presentation or aspect-ratio effect; the article (Letter box) is a namesake.); Color space (A generic imaging concept; menus offer it rarely, mainly as part of HDR or console output settings, and I am unsure it is a PC game setting under this name.); Ray traced global illumination (A ray-traced variant of global illumination and ray tracing, both already covered by the scope; not a distinct entry.); Shader model (A GPU/API capability version, closer to a spec. The menu setting is shader quality, and the HLSL article does not show it is a setting.); Frame pacing (No source; it is mainly a performance property, and I am not sure it is an established PC menu setting.); Auto HDR (No source. It is a Windows/Xbox system-level feature, not a game video-menu option, and in-game HDR is a separate entry.); Shader cache (No source. It is mainly a driver setting or background engine process, and I am not sure of it as a game graphics option.)",
+   "verdict": "accept",
+   "when": "2026-12-25 11:47 UTC",
+   "why": "Common toggle in PC game menus."
+  }
+ ],
+ "EQAA": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 7/10; below 90%: every accepted line reviewed (47 more, 4 more flagged); flagged (rejected): Fluid motion frames (From memory: AMD's driver-app frame generation (AFMF), which is out of scope as a driver-only option.); Pixelation filter (No source, and unsure it is an established named setting; reads as a generic description.); Target frame rate (Another name for the fps limit or frame cap setting.); Safe area (Screen-margin or HUD calibration, an interface option rather than a graphics setting.); Letterbox (Unsure it is a named menu setting rather than a display presentation or aspect-ratio effect; the article (Letter box) is a namesake.); Color space (A generic imaging concept; menus offer it rarely, mainly as part of HDR or console output settings, and I am unsure it is a PC game setting under this name.); Ray traced global illumination (A ray-traced variant of global illumination and ray tracing, both already covered by the scope; not a distinct entry.); Shader model (A GPU/API capability version, closer to a spec. The menu setting is shader quality, and the HLSL article does not show it is a setting.); Frame pacing (No source; it is mainly a performance property, and I am not sure it is an established PC menu setting.); Auto HDR (No source. It is a Windows/Xbox system-level feature, not a game video-menu option, and in-game HDR is a separate entry.); Shader cache (No source. It is mainly a driver setting or background engine process, and I am not sure of it as a game graphics option.)",
+   "verdict": "accept",
+   "when": "2026-12-25 11:47 UTC",
+   "why": "AMD anti-aliasing mode offered in some game menus."
+  }
+ ],
+ "Enhanced Sync": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 6/10, second sample 7/10; below 90%: every accepted line reviewed (47 more, 4 more flagged); flagged (rejected): Fluid motion frames (From memory: AMD's driver-app frame generation (AFMF), which is out of scope as a driver-only option.); Pixelation filter (No source, and unsure it is an established named setting; reads as a generic description.); Target frame rate (Another name for the fps limit or frame cap setting.); Safe area (Screen-margin or HUD calibration, an interface option rather than a graphics setting.); Letterbox (Unsure it is a named menu setting rather than a display presentation or aspect-ratio effect; the article (Letter box) is a namesake.); Color space (A generic imaging concept; menus offer it rarely, mainly as part of HDR or console output settings, and I am unsure it is a PC game setting under this name.); Ray traced global illumination (A ray-traced variant of global illumination and ray tracing, both already covered by the scope; not a distinct entry.); Shader model (A GPU/API capability version, closer to a spec. The menu setting is shader quality, and the HLSL article does not show it is a setting.); Frame pacing (No source; it is mainly a performance property, and I am not sure it is an established PC menu setting.); Auto HDR (No source. It is a Windows/Xbox system-level feature, not a game video-menu option, and in-game HDR is a separate entry.); Shader cache (No source. It is mainly a driver setting or background engine process, and I am not sure of it as a game graphics option.)",
+   "verdict": "reject",
+   "when": "2026-12-25 11:47 UTC",
+   "why": "AMD driver option, not a game menu setting."
+  }
+ ],
+ "Fast Sync": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 6/10, second sample 7/10; below 90%: every accepted line reviewed (47 more, 4 more flagged); flagged (rejected): Fluid motion frames (From memory: AMD's driver-app frame generation (AFMF), which is out of scope as a driver-only option.); Pixelation filter (No source, and unsure it is an established named setting; reads as a generic description.); Target frame rate (Another name for the fps limit or frame cap setting.); Safe area (Screen-margin or HUD calibration, an interface option rather than a graphics setting.); Letterbox (Unsure it is a named menu setting rather than a display presentation or aspect-ratio effect; the article (Letter box) is a namesake.); Color space (A generic imaging concept; menus offer it rarely, mainly as part of HDR or console output settings, and I am unsure it is a PC game setting under this name.); Ray traced global illumination (A ray-traced variant of global illumination and ray tracing, both already covered by the scope; not a distinct entry.); Shader model (A GPU/API capability version, closer to a spec. The menu setting is shader quality, and the HLSL article does not show it is a setting.); Frame pacing (No source; it is mainly a performance property, and I am not sure it is an established PC menu setting.); Auto HDR (No source. It is a Windows/Xbox system-level feature, not a game video-menu option, and in-game HDR is a separate entry.); Shader cache (No source. It is mainly a driver setting or background engine process, and I am not sure of it as a game graphics option.)",
+   "verdict": "reject",
+   "when": "2026-12-25 11:47 UTC",
+   "why": "NVIDIA driver control panel option, not a game setting."
+  }
+ ],
+ "Flip model presentation": [
+  {
+   "first_why": "Presentation detail rarely exposed in game menus.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 6/10, second sample 7/10; below 90%: every accepted line reviewed (47 more, 4 more flagged); flagged (rejected): Fluid motion frames (From memory: AMD's driver-app frame generation (AFMF), which is out of scope as a driver-only option.); Pixelation filter (No source, and unsure it is an established named setting; reads as a generic description.); Target frame rate (Another name for the fps limit or frame cap setting.); Safe area (Screen-margin or HUD calibration, an interface option rather than a graphics setting.); Letterbox (Unsure it is a named menu setting rather than a display presentation or aspect-ratio effect; the article (Letter box) is a namesake.); Color space (A generic imaging concept; menus offer it rarely, mainly as part of HDR or console output settings, and I am unsure it is a PC game setting under this name.); Ray traced global illumination (A ray-traced variant of global illumination and ray tracing, both already covered by the scope; not a distinct entry.); Shader model (A GPU/API capability version, closer to a spec. The menu setting is shader quality, and the HLSL article does not show it is a setting.); Frame pacing (No source; it is mainly a performance property, and I am not sure it is an established PC menu setting.); Auto HDR (No source. It is a Windows/Xbox system-level feature, not a game video-menu option, and in-game HDR is a separate entry.); Shader cache (No source. It is mainly a driver setting or background engine process, and I am not sure of it as a game graphics option.)",
+   "verdict": "reject",
+   "when": "2026-12-25 11:47 UTC",
+   "why": "Presentation API detail, not named in game menus"
+  }
+ ],
+ "Fluid motion frames": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 6/10, second sample 7/10; below 90%: every accepted line reviewed (47 more, 4 more flagged); flagged (rejected): Fluid motion frames (From memory: AMD's driver-app frame generation (AFMF), which is out of scope as a driver-only option.); Pixelation filter (No source, and unsure it is an established named setting; reads as a generic description.); Target frame rate (Another name for the fps limit or frame cap setting.); Safe area (Screen-margin or HUD calibration, an interface option rather than a graphics setting.); Letterbox (Unsure it is a named menu setting rather than a display presentation or aspect-ratio effect; the article (Letter box) is a namesake.); Color space (A generic imaging concept; menus offer it rarely, mainly as part of HDR or console output settings, and I am unsure it is a PC game setting under this name.); Ray traced global illumination (A ray-traced variant of global illumination and ray tracing, both already covered by the scope; not a distinct entry.); Shader model (A GPU/API capability version, closer to a spec. The menu setting is shader quality, and the HLSL article does not show it is a setting.); Frame pacing (No source; it is mainly a performance property, and I am not sure it is an established PC menu setting.); Auto HDR (No source. It is a Windows/Xbox system-level feature, not a game video-menu option, and in-game HDR is a separate entry.); Shader cache (No source. It is mainly a driver setting or background engine process, and I am not sure of it as a game graphics option.)",
+   "verdict": "reject",
+   "when": "2026-12-25 11:47 UTC",
+   "why": "the precision check: From memory: AMD's driver-app frame generation (AFMF), which is out of scope as a driver-only option."
+  }
+ ],
+ "Frame latency waitable object": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 6/10, second sample 7/10; below 90%: every accepted line reviewed (47 more, 4 more flagged); flagged (rejected): Fluid motion frames (From memory: AMD's driver-app frame generation (AFMF), which is out of scope as a driver-only option.); Pixelation filter (No source, and unsure it is an established named setting; reads as a generic description.); Target frame rate (Another name for the fps limit or frame cap setting.); Safe area (Screen-margin or HUD calibration, an interface option rather than a graphics setting.); Letterbox (Unsure it is a named menu setting rather than a display presentation or aspect-ratio effect; the article (Letter box) is a namesake.); Color space (A generic imaging concept; menus offer it rarely, mainly as part of HDR or console output settings, and I am unsure it is a PC game setting under this name.); Ray traced global illumination (A ray-traced variant of global illumination and ray tracing, both already covered by the scope; not a distinct entry.); Shader model (A GPU/API capability version, closer to a spec. The menu setting is shader quality, and the HLSL article does not show it is a setting.); Frame pacing (No source; it is mainly a performance property, and I am not sure it is an established PC menu setting.); Auto HDR (No source. It is a Windows/Xbox system-level feature, not a game video-menu option, and in-game HDR is a separate entry.); Shader cache (No source. It is mainly a driver setting or background engine process, and I am not sure of it as a game graphics option.)",
+   "verdict": "reject",
+   "when": "2026-12-25 11:47 UTC",
+   "why": "Programming API object, not a player setting."
+  }
+ ],
+ "Frame pacing": [
+  {
+   "first_why": "Rarely a menu control under this name.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 6/10, second sample 7/10; below 90%: every accepted line reviewed (47 more, 4 more flagged); flagged (rejected): Fluid motion frames (From memory: AMD's driver-app frame generation (AFMF), which is out of scope as a driver-only option.); Pixelation filter (No source, and unsure it is an established named setting; reads as a generic description.); Target frame rate (Another name for the fps limit or frame cap setting.); Safe area (Screen-margin or HUD calibration, an interface option rather than a graphics setting.); Letterbox (Unsure it is a named menu setting rather than a display presentation or aspect-ratio effect; the article (Letter box) is a namesake.); Color space (A generic imaging concept; menus offer it rarely, mainly as part of HDR or console output settings, and I am unsure it is a PC game setting under this name.); Ray traced global illumination (A ray-traced variant of global illumination and ray tracing, both already covered by the scope; not a distinct entry.); Shader model (A GPU/API capability version, closer to a spec. The menu setting is shader quality, and the HLSL article does not show it is a setting.); Frame pacing (No source; it is mainly a performance property, and I am not sure it is an established PC menu setting.); Auto HDR (No source. It is a Windows/Xbox system-level feature, not a game video-menu option, and in-game HDR is a separate entry.); Shader cache (No source. It is mainly a driver setting or background engine process, and I am not sure of it as a game graphics option.)",
+   "verdict": "reject",
+   "when": "2026-12-25 11:47 UTC",
+   "why": "the precision check: No source; it is mainly a performance property, and I am not sure it is an established PC menu setting."
+  }
+ ],
+ "GTAO": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 7/10; below 90%: every accepted line reviewed (47 more, 4 more flagged); flagged (rejected): Fluid motion frames (From memory: AMD's driver-app frame generation (AFMF), which is out of scope as a driver-only option.); Pixelation filter (No source, and unsure it is an established named setting; reads as a generic description.); Target frame rate (Another name for the fps limit or frame cap setting.); Safe area (Screen-margin or HUD calibration, an interface option rather than a graphics setting.); Letterbox (Unsure it is a named menu setting rather than a display presentation or aspect-ratio effect; the article (Letter box) is a namesake.); Color space (A generic imaging concept; menus offer it rarely, mainly as part of HDR or console output settings, and I am unsure it is a PC game setting under this name.); Ray traced global illumination (A ray-traced variant of global illumination and ray tracing, both already covered by the scope; not a distinct entry.); Shader model (A GPU/API capability version, closer to a spec. The menu setting is shader quality, and the HLSL article does not show it is a setting.); Frame pacing (No source; it is mainly a performance property, and I am not sure it is an established PC menu setting.); Auto HDR (No source. It is a Windows/Xbox system-level feature, not a game video-menu option, and in-game HDR is a separate entry.); Shader cache (No source. It is mainly a driver setting or background engine process, and I am not sure of it as a game graphics option.)",
+   "verdict": "accept",
+   "when": "2026-12-25 11:47 UTC",
+   "why": "Ambient occlusion technique selectable in menus."
+  }
+ ],
+ "Gamma-correct anti-aliasing": [
+  {
+   "first_why": "Rarely exposed; may be a modifier of anti-aliasing.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "anti-aliasing",
+   "outcome": "aliased to anti-aliasing",
+   "run": "precision check 6/10, second sample 7/10; below 90%: every accepted line reviewed (47 more, 4 more flagged); flagged (rejected): Fluid motion frames (From memory: AMD's driver-app frame generation (AFMF), which is out of scope as a driver-only option.); Pixelation filter (No source, and unsure it is an established named setting; reads as a generic description.); Target frame rate (Another name for the fps limit or frame cap setting.); Safe area (Screen-margin or HUD calibration, an interface option rather than a graphics setting.); Letterbox (Unsure it is a named menu setting rather than a display presentation or aspect-ratio effect; the article (Letter box) is a namesake.); Color space (A generic imaging concept; menus offer it rarely, mainly as part of HDR or console output settings, and I am unsure it is a PC game setting under this name.); Ray traced global illumination (A ray-traced variant of global illumination and ray tracing, both already covered by the scope; not a distinct entry.); Shader model (A GPU/API capability version, closer to a spec. The menu setting is shader quality, and the HLSL article does not show it is a setting.); Frame pacing (No source; it is mainly a performance property, and I am not sure it is an established PC menu setting.); Auto HDR (No source. It is a Windows/Xbox system-level feature, not a game video-menu option, and in-game HDR is a separate entry.); Shader cache (No source. It is mainly a driver setting or background engine process, and I am not sure of it as a game graphics option.)",
+   "verdict": "alias",
+   "when": "2026-12-25 11:47 UTC",
+   "why": "Gamma-correct modifier of anti-aliasing, not a separate setting"
+  }
+ ],
+ "Graphics API": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 7/10; below 90%: every accepted line reviewed (47 more, 4 more flagged); flagged (rejected): Fluid motion frames (From memory: AMD's driver-app frame generation (AFMF), which is out of scope as a driver-only option.); Pixelation filter (No source, and unsure it is an established named setting; reads as a generic description.); Target frame rate (Another name for the fps limit or frame cap setting.); Safe area (Screen-margin or HUD calibration, an interface option rather than a graphics setting.); Letterbox (Unsure it is a named menu setting rather than a display presentation or aspect-ratio effect; the article (Letter box) is a namesake.); Color space (A generic imaging concept; menus offer it rarely, mainly as part of HDR or console output settings, and I am unsure it is a PC game setting under this name.); Ray traced global illumination (A ray-traced variant of global illumination and ray tracing, both already covered by the scope; not a distinct entry.); Shader model (A GPU/API capability version, closer to a spec. The menu setting is shader quality, and the HLSL article does not show it is a setting.); Frame pacing (No source; it is mainly a performance property, and I am not sure it is an established PC menu setting.); Auto HDR (No source. It is a Windows/Xbox system-level feature, not a game video-menu option, and in-game HDR is a separate entry.); Shader cache (No source. It is mainly a driver setting or background engine process, and I am not sure of it as a game graphics option.)",
+   "verdict": "accept",
+   "when": "2026-12-25 11:47 UTC",
+   "why": "Menus commonly let players pick DirectX or Vulkan."
+  }
+ ],
+ "Graphics adapter": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 7/10; below 90%: every accepted line reviewed (47 more, 4 more flagged); flagged (rejected): Fluid motion frames (From memory: AMD's driver-app frame generation (AFMF), which is out of scope as a driver-only option.); Pixelation filter (No source, and unsure it is an established named setting; reads as a generic description.); Target frame rate (Another name for the fps limit or frame cap setting.); Safe area (Screen-margin or HUD calibration, an interface option rather than a graphics setting.); Letterbox (Unsure it is a named menu setting rather than a display presentation or aspect-ratio effect; the article (Letter box) is a namesake.); Color space (A generic imaging concept; menus offer it rarely, mainly as part of HDR or console output settings, and I am unsure it is a PC game setting under this name.); Ray traced global illumination (A ray-traced variant of global illumination and ray tracing, both already covered by the scope; not a distinct entry.); Shader model (A GPU/API capability version, closer to a spec. The menu setting is shader quality, and the HLSL article does not show it is a setting.); Frame pacing (No source; it is mainly a performance property, and I am not sure it is an established PC menu setting.); Auto HDR (No source. It is a Windows/Xbox system-level feature, not a game video-menu option, and in-game HDR is a separate entry.); Shader cache (No source. It is mainly a driver setting or background engine process, and I am not sure of it as a game graphics option.)",
+   "verdict": "accept",
+   "when": "2026-12-25 11:47 UTC",
+   "why": "Video menus often offer a GPU adapter selector."
+  }
+ ],
+ "HDR peak brightness": [
+  {
+   "of": "HDR",
+   "outcome": "aliased to HDR",
+   "run": "precision check 6/10, second sample 7/10; below 90%: every accepted line reviewed (47 more, 4 more flagged); flagged (rejected): Fluid motion frames (From memory: AMD's driver-app frame generation (AFMF), which is out of scope as a driver-only option.); Pixelation filter (No source, and unsure it is an established named setting; reads as a generic description.); Target frame rate (Another name for the fps limit or frame cap setting.); Safe area (Screen-margin or HUD calibration, an interface option rather than a graphics setting.); Letterbox (Unsure it is a named menu setting rather than a display presentation or aspect-ratio effect; the article (Letter box) is a namesake.); Color space (A generic imaging concept; menus offer it rarely, mainly as part of HDR or console output settings, and I am unsure it is a PC game setting under this name.); Ray traced global illumination (A ray-traced variant of global illumination and ray tracing, both already covered by the scope; not a distinct entry.); Shader model (A GPU/API capability version, closer to a spec. The menu setting is shader quality, and the HLSL article does not show it is a setting.); Frame pacing (No source; it is mainly a performance property, and I am not sure it is an established PC menu setting.); Auto HDR (No source. It is a Windows/Xbox system-level feature, not a game video-menu option, and in-game HDR is a separate entry.); Shader cache (No source. It is mainly a driver setting or background engine process, and I am not sure of it as a game graphics option.)",
+   "verdict": "alias",
+   "when": "2026-12-25 11:47 UTC",
+   "why": "HDR calibration slider."
+  }
+ ],
+ "Letterbox": [
+  {
+   "first_why": "Letterbox or black bars toggle exists in some games, but uncommon.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 6/10, second sample 7/10; below 90%: every accepted line reviewed (47 more, 4 more flagged); flagged (rejected): Fluid motion frames (From memory: AMD's driver-app frame generation (AFMF), which is out of scope as a driver-only option.); Pixelation filter (No source, and unsure it is an established named setting; reads as a generic description.); Target frame rate (Another name for the fps limit or frame cap setting.); Safe area (Screen-margin or HUD calibration, an interface option rather than a graphics setting.); Letterbox (Unsure it is a named menu setting rather than a display presentation or aspect-ratio effect; the article (Letter box) is a namesake.); Color space (A generic imaging concept; menus offer it rarely, mainly as part of HDR or console output settings, and I am unsure it is a PC game setting under this name.); Ray traced global illumination (A ray-traced variant of global illumination and ray tracing, both already covered by the scope; not a distinct entry.); Shader model (A GPU/API capability version, closer to a spec. The menu setting is shader quality, and the HLSL article does not show it is a setting.); Frame pacing (No source; it is mainly a performance property, and I am not sure it is an established PC menu setting.); Auto HDR (No source. It is a Windows/Xbox system-level feature, not a game video-menu option, and in-game HDR is a separate entry.); Shader cache (No source. It is mainly a driver setting or background engine process, and I am not sure of it as a game graphics option.)",
+   "verdict": "reject",
+   "when": "2026-12-25 11:47 UTC",
+   "why": "the precision check: Unsure it is a named menu setting rather than a display presentation or aspect-ratio effect; the article (Letter box) is a namesake."
+  }
+ ],
+ "Level of detail": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 7/10; below 90%: every accepted line reviewed (47 more, 4 more flagged); flagged (rejected): Fluid motion frames (From memory: AMD's driver-app frame generation (AFMF), which is out of scope as a driver-only option.); Pixelation filter (No source, and unsure it is an established named setting; reads as a generic description.); Target frame rate (Another name for the fps limit or frame cap setting.); Safe area (Screen-margin or HUD calibration, an interface option rather than a graphics setting.); Letterbox (Unsure it is a named menu setting rather than a display presentation or aspect-ratio effect; the article (Letter box) is a namesake.); Color space (A generic imaging concept; menus offer it rarely, mainly as part of HDR or console output settings, and I am unsure it is a PC game setting under this name.); Ray traced global illumination (A ray-traced variant of global illumination and ray tracing, both already covered by the scope; not a distinct entry.); Shader model (A GPU/API capability version, closer to a spec. The menu setting is shader quality, and the HLSL article does not show it is a setting.); Frame pacing (No source; it is mainly a performance property, and I am not sure it is an established PC menu setting.); Auto HDR (No source. It is a Windows/Xbox system-level feature, not a game video-menu option, and in-game HDR is a separate entry.); Shader cache (No source. It is mainly a driver setting or background engine process, and I am not sure of it as a game graphics option.)",
+   "verdict": "accept",
+   "when": "2026-12-25 11:47 UTC",
+   "why": "Common menu option controlling model detail by distance."
+  }
+ ],
+ "Low latency mode": [
+  {
+   "first_why": "Driver term, though some games use it for latency options.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "NVIDIA Reflex",
+   "outcome": "aliased to NVIDIA Reflex",
+   "run": "precision check 6/10, second sample 7/10; below 90%: every accepted line reviewed (47 more, 4 more flagged); flagged (rejected): Fluid motion frames (From memory: AMD's driver-app frame generation (AFMF), which is out of scope as a driver-only option.); Pixelation filter (No source, and unsure it is an established named setting; reads as a generic description.); Target frame rate (Another name for the fps limit or frame cap setting.); Safe area (Screen-margin or HUD calibration, an interface option rather than a graphics setting.); Letterbox (Unsure it is a named menu setting rather than a display presentation or aspect-ratio effect; the article (Letter box) is a namesake.); Color space (A generic imaging concept; menus offer it rarely, mainly as part of HDR or console output settings, and I am unsure it is a PC game setting under this name.); Ray traced global illumination (A ray-traced variant of global illumination and ray tracing, both already covered by the scope; not a distinct entry.); Shader model (A GPU/API capability version, closer to a spec. The menu setting is shader quality, and the HLSL article does not show it is a setting.); Frame pacing (No source; it is mainly a performance property, and I am not sure it is an established PC menu setting.); Auto HDR (No source. It is a Windows/Xbox system-level feature, not a game video-menu option, and in-game HDR is a separate entry.); Shader cache (No source. It is mainly a driver setting or background engine process, and I am not sure of it as a game graphics option.)",
+   "verdict": "alias",
+   "when": "2026-12-25 11:47 UTC",
+   "why": "In-game low latency option is generally Reflex"
+  }
+ ],
+ "Lumen": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 7/10; below 90%: every accepted line reviewed (47 more, 4 more flagged); flagged (rejected): Fluid motion frames (From memory: AMD's driver-app frame generation (AFMF), which is out of scope as a driver-only option.); Pixelation filter (No source, and unsure it is an established named setting; reads as a generic description.); Target frame rate (Another name for the fps limit or frame cap setting.); Safe area (Screen-margin or HUD calibration, an interface option rather than a graphics setting.); Letterbox (Unsure it is a named menu setting rather than a display presentation or aspect-ratio effect; the article (Letter box) is a namesake.); Color space (A generic imaging concept; menus offer it rarely, mainly as part of HDR or console output settings, and I am unsure it is a PC game setting under this name.); Ray traced global illumination (A ray-traced variant of global illumination and ray tracing, both already covered by the scope; not a distinct entry.); Shader model (A GPU/API capability version, closer to a spec. The menu setting is shader quality, and the HLSL article does not show it is a setting.); Frame pacing (No source; it is mainly a performance property, and I am not sure it is an established PC menu setting.); Auto HDR (No source. It is a Windows/Xbox system-level feature, not a game video-menu option, and in-game HDR is a separate entry.); Shader cache (No source. It is mainly a driver setting or background engine process, and I am not sure of it as a game graphics option.)",
+   "verdict": "accept",
+   "when": "2026-12-25 11:47 UTC",
+   "why": "Unreal lighting feature exposed in game menus."
+  }
+ ],
+ "Maximum pre-rendered frames": [
+  {
+   "first_why": "Mostly driver or config; some game menus offer it.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 7/10; below 90%: every accepted line reviewed (47 more, 4 more flagged); flagged (rejected): Fluid motion frames (From memory: AMD's driver-app frame generation (AFMF), which is out of scope as a driver-only option.); Pixelation filter (No source, and unsure it is an established named setting; reads as a generic description.); Target frame rate (Another name for the fps limit or frame cap setting.); Safe area (Screen-margin or HUD calibration, an interface option rather than a graphics setting.); Letterbox (Unsure it is a named menu setting rather than a display presentation or aspect-ratio effect; the article (Letter box) is a namesake.); Color space (A generic imaging concept; menus offer it rarely, mainly as part of HDR or console output settings, and I am unsure it is a PC game setting under this name.); Ray traced global illumination (A ray-traced variant of global illumination and ray tracing, both already covered by the scope; not a distinct entry.); Shader model (A GPU/API capability version, closer to a spec. The menu setting is shader quality, and the HLSL article does not show it is a setting.); Frame pacing (No source; it is mainly a performance property, and I am not sure it is an established PC menu setting.); Auto HDR (No source. It is a Windows/Xbox system-level feature, not a game video-menu option, and in-game HDR is a separate entry.); Shader cache (No source. It is mainly a driver setting or background engine process, and I am not sure of it as a game graphics option.)",
+   "verdict": "accept",
+   "when": "2026-12-25 11:47 UTC",
+   "why": "Some games expose pre-rendered or buffered frames in video settings"
+  }
+ ],
+ "Menu frame rate limit": [
+  {
+   "of": "fps limit",
+   "outcome": "aliased to fps limit",
+   "run": "precision check 6/10, second sample 7/10; below 90%: every accepted line reviewed (47 more, 4 more flagged); flagged (rejected): Fluid motion frames (From memory: AMD's driver-app frame generation (AFMF), which is out of scope as a driver-only option.); Pixelation filter (No source, and unsure it is an established named setting; reads as a generic description.); Target frame rate (Another name for the fps limit or frame cap setting.); Safe area (Screen-margin or HUD calibration, an interface option rather than a graphics setting.); Letterbox (Unsure it is a named menu setting rather than a display presentation or aspect-ratio effect; the article (Letter box) is a namesake.); Color space (A generic imaging concept; menus offer it rarely, mainly as part of HDR or console output settings, and I am unsure it is a PC game setting under this name.); Ray traced global illumination (A ray-traced variant of global illumination and ray tracing, both already covered by the scope; not a distinct entry.); Shader model (A GPU/API capability version, closer to a spec. The menu setting is shader quality, and the HLSL article does not show it is a setting.); Frame pacing (No source; it is mainly a performance property, and I am not sure it is an established PC menu setting.); Auto HDR (No source. It is a Windows/Xbox system-level feature, not a game video-menu option, and in-game HDR is a separate entry.); Shader cache (No source. It is mainly a driver setting or background engine process, and I am not sure of it as a game graphics option.)",
+   "verdict": "alias",
+   "when": "2026-12-25 11:47 UTC",
+   "why": "Frame cap applied to menus."
+  }
+ ],
+ "Mipmap bias": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 7/10; below 90%: every accepted line reviewed (47 more, 4 more flagged); flagged (rejected): Fluid motion frames (From memory: AMD's driver-app frame generation (AFMF), which is out of scope as a driver-only option.); Pixelation filter (No source, and unsure it is an established named setting; reads as a generic description.); Target frame rate (Another name for the fps limit or frame cap setting.); Safe area (Screen-margin or HUD calibration, an interface option rather than a graphics setting.); Letterbox (Unsure it is a named menu setting rather than a display presentation or aspect-ratio effect; the article (Letter box) is a namesake.); Color space (A generic imaging concept; menus offer it rarely, mainly as part of HDR or console output settings, and I am unsure it is a PC game setting under this name.); Ray traced global illumination (A ray-traced variant of global illumination and ray tracing, both already covered by the scope; not a distinct entry.); Shader model (A GPU/API capability version, closer to a spec. The menu setting is shader quality, and the HLSL article does not show it is a setting.); Frame pacing (No source; it is mainly a performance property, and I am not sure it is an established PC menu setting.); Auto HDR (No source. It is a Windows/Xbox system-level feature, not a game video-menu option, and in-game HDR is a separate entry.); Shader cache (No source. It is mainly a driver setting or background engine process, and I am not sure of it as a game graphics option.)",
+   "verdict": "accept",
+   "when": "2026-12-25 11:47 UTC",
+   "why": "Mipmap or LOD bias slider appears in some menus."
+  }
+ ],
+ "Monitor selection": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 7/10; below 90%: every accepted line reviewed (47 more, 4 more flagged); flagged (rejected): Fluid motion frames (From memory: AMD's driver-app frame generation (AFMF), which is out of scope as a driver-only option.); Pixelation filter (No source, and unsure it is an established named setting; reads as a generic description.); Target frame rate (Another name for the fps limit or frame cap setting.); Safe area (Screen-margin or HUD calibration, an interface option rather than a graphics setting.); Letterbox (Unsure it is a named menu setting rather than a display presentation or aspect-ratio effect; the article (Letter box) is a namesake.); Color space (A generic imaging concept; menus offer it rarely, mainly as part of HDR or console output settings, and I am unsure it is a PC game setting under this name.); Ray traced global illumination (A ray-traced variant of global illumination and ray tracing, both already covered by the scope; not a distinct entry.); Shader model (A GPU/API capability version, closer to a spec. The menu setting is shader quality, and the HLSL article does not show it is a setting.); Frame pacing (No source; it is mainly a performance property, and I am not sure it is an established PC menu setting.); Auto HDR (No source. It is a Windows/Xbox system-level feature, not a game video-menu option, and in-game HDR is a separate entry.); Shader cache (No source. It is mainly a driver setting or background engine process, and I am not sure of it as a game graphics option.)",
+   "verdict": "accept",
+   "when": "2026-12-25 11:47 UTC",
+   "why": "Common display menu option choosing the output monitor."
+  }
+ ],
+ "Multithreaded rendering": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 7/10; below 90%: every accepted line reviewed (47 more, 4 more flagged); flagged (rejected): Fluid motion frames (From memory: AMD's driver-app frame generation (AFMF), which is out of scope as a driver-only option.); Pixelation filter (No source, and unsure it is an established named setting; reads as a generic description.); Target frame rate (Another name for the fps limit or frame cap setting.); Safe area (Screen-margin or HUD calibration, an interface option rather than a graphics setting.); Letterbox (Unsure it is a named menu setting rather than a display presentation or aspect-ratio effect; the article (Letter box) is a namesake.); Color space (A generic imaging concept; menus offer it rarely, mainly as part of HDR or console output settings, and I am unsure it is a PC game setting under this name.); Ray traced global illumination (A ray-traced variant of global illumination and ray tracing, both already covered by the scope; not a distinct entry.); Shader model (A GPU/API capability version, closer to a spec. The menu setting is shader quality, and the HLSL article does not show it is a setting.); Frame pacing (No source; it is mainly a performance property, and I am not sure it is an established PC menu setting.); Auto HDR (No source. It is a Windows/Xbox system-level feature, not a game video-menu option, and in-game HDR is a separate entry.); Shader cache (No source. It is mainly a driver setting or background engine process, and I am not sure of it as a game graphics option.)",
+   "verdict": "accept",
+   "when": "2026-12-25 11:47 UTC",
+   "why": "Rendering toggle present in several games' video options."
+  }
+ ],
+ "NVIDIA G-Sync Pulsar": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 6/10, second sample 7/10; below 90%: every accepted line reviewed (47 more, 4 more flagged); flagged (rejected): Fluid motion frames (From memory: AMD's driver-app frame generation (AFMF), which is out of scope as a driver-only option.); Pixelation filter (No source, and unsure it is an established named setting; reads as a generic description.); Target frame rate (Another name for the fps limit or frame cap setting.); Safe area (Screen-margin or HUD calibration, an interface option rather than a graphics setting.); Letterbox (Unsure it is a named menu setting rather than a display presentation or aspect-ratio effect; the article (Letter box) is a namesake.); Color space (A generic imaging concept; menus offer it rarely, mainly as part of HDR or console output settings, and I am unsure it is a PC game setting under this name.); Ray traced global illumination (A ray-traced variant of global illumination and ray tracing, both already covered by the scope; not a distinct entry.); Shader model (A GPU/API capability version, closer to a spec. The menu setting is shader quality, and the HLSL article does not show it is a setting.); Frame pacing (No source; it is mainly a performance property, and I am not sure it is an established PC menu setting.); Auto HDR (No source. It is a Windows/Xbox system-level feature, not a game video-menu option, and in-game HDR is a separate entry.); Shader cache (No source. It is mainly a driver setting or background engine process, and I am not sure of it as a game graphics option.)",
+   "verdict": "reject",
+   "when": "2026-12-25 11:47 UTC",
+   "why": "Monitor hardware feature, not a game menu setting."
+  }
+ ],
+ "NVIDIA Image Scaling": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 7/10; below 90%: every accepted line reviewed (47 more, 4 more flagged); flagged (rejected): Fluid motion frames (From memory: AMD's driver-app frame generation (AFMF), which is out of scope as a driver-only option.); Pixelation filter (No source, and unsure it is an established named setting; reads as a generic description.); Target frame rate (Another name for the fps limit or frame cap setting.); Safe area (Screen-margin or HUD calibration, an interface option rather than a graphics setting.); Letterbox (Unsure it is a named menu setting rather than a display presentation or aspect-ratio effect; the article (Letter box) is a namesake.); Color space (A generic imaging concept; menus offer it rarely, mainly as part of HDR or console output settings, and I am unsure it is a PC game setting under this name.); Ray traced global illumination (A ray-traced variant of global illumination and ray tracing, both already covered by the scope; not a distinct entry.); Shader model (A GPU/API capability version, closer to a spec. The menu setting is shader quality, and the HLSL article does not show it is a setting.); Frame pacing (No source; it is mainly a performance property, and I am not sure it is an established PC menu setting.); Auto HDR (No source. It is a Windows/Xbox system-level feature, not a game video-menu option, and in-game HDR is a separate entry.); Shader cache (No source. It is mainly a driver setting or background engine process, and I am not sure of it as a game graphics option.)",
+   "verdict": "accept",
+   "when": "2026-12-25 11:47 UTC",
+   "why": "NVIDIA upscaler selectable in game menus."
+  }
+ ],
+ "NVIDIA Image Sharpening": [
+  {
+   "first_why": "Mainly a driver feature; in-game presence uncertain.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "NVIDIA Image Scaling",
+   "outcome": "aliased to NVIDIA Image Scaling",
+   "run": "precision check 6/10, second sample 7/10; below 90%: every accepted line reviewed (47 more, 4 more flagged); flagged (rejected): Fluid motion frames (From memory: AMD's driver-app frame generation (AFMF), which is out of scope as a driver-only option.); Pixelation filter (No source, and unsure it is an established named setting; reads as a generic description.); Target frame rate (Another name for the fps limit or frame cap setting.); Safe area (Screen-margin or HUD calibration, an interface option rather than a graphics setting.); Letterbox (Unsure it is a named menu setting rather than a display presentation or aspect-ratio effect; the article (Letter box) is a namesake.); Color space (A generic imaging concept; menus offer it rarely, mainly as part of HDR or console output settings, and I am unsure it is a PC game setting under this name.); Ray traced global illumination (A ray-traced variant of global illumination and ray tracing, both already covered by the scope; not a distinct entry.); Shader model (A GPU/API capability version, closer to a spec. The menu setting is shader quality, and the HLSL article does not show it is a setting.); Frame pacing (No source; it is mainly a performance property, and I am not sure it is an established PC menu setting.); Auto HDR (No source. It is a Windows/Xbox system-level feature, not a game video-menu option, and in-game HDR is a separate entry.); Shader cache (No source. It is mainly a driver setting or background engine process, and I am not sure of it as a game graphics option.)",
+   "verdict": "alias",
+   "when": "2026-12-25 11:47 UTC",
+   "why": "Driver sharpening feature, folded into NVIDIA Image Scaling"
+  }
+ ],
+ "Nanite": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 7/10; below 90%: every accepted line reviewed (47 more, 4 more flagged); flagged (rejected): Fluid motion frames (From memory: AMD's driver-app frame generation (AFMF), which is out of scope as a driver-only option.); Pixelation filter (No source, and unsure it is an established named setting; reads as a generic description.); Target frame rate (Another name for the fps limit or frame cap setting.); Safe area (Screen-margin or HUD calibration, an interface option rather than a graphics setting.); Letterbox (Unsure it is a named menu setting rather than a display presentation or aspect-ratio effect; the article (Letter box) is a namesake.); Color space (A generic imaging concept; menus offer it rarely, mainly as part of HDR or console output settings, and I am unsure it is a PC game setting under this name.); Ray traced global illumination (A ray-traced variant of global illumination and ray tracing, both already covered by the scope; not a distinct entry.); Shader model (A GPU/API capability version, closer to a spec. The menu setting is shader quality, and the HLSL article does not show it is a setting.); Frame pacing (No source; it is mainly a performance property, and I am not sure it is an established PC menu setting.); Auto HDR (No source. It is a Windows/Xbox system-level feature, not a game video-menu option, and in-game HDR is a separate entry.); Shader cache (No source. It is mainly a driver setting or background engine process, and I am not sure of it as a game graphics option.)",
+   "verdict": "accept",
+   "when": "2026-12-25 11:47 UTC",
+   "why": "Unreal geometry feature toggleable in some game menus."
+  }
+ ],
+ "Overscan": [
+  {
+   "first_why": "Mostly a console or TV screen-area calibration; rare in PC menus.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 7/10; below 90%: every accepted line reviewed (47 more, 4 more flagged); flagged (rejected): Fluid motion frames (From memory: AMD's driver-app frame generation (AFMF), which is out of scope as a driver-only option.); Pixelation filter (No source, and unsure it is an established named setting; reads as a generic description.); Target frame rate (Another name for the fps limit or frame cap setting.); Safe area (Screen-margin or HUD calibration, an interface option rather than a graphics setting.); Letterbox (Unsure it is a named menu setting rather than a display presentation or aspect-ratio effect; the article (Letter box) is a namesake.); Color space (A generic imaging concept; menus offer it rarely, mainly as part of HDR or console output settings, and I am unsure it is a PC game setting under this name.); Ray traced global illumination (A ray-traced variant of global illumination and ray tracing, both already covered by the scope; not a distinct entry.); Shader model (A GPU/API capability version, closer to a spec. The menu setting is shader quality, and the HLSL article does not show it is a setting.); Frame pacing (No source; it is mainly a performance property, and I am not sure it is an established PC menu setting.); Auto HDR (No source. It is a Windows/Xbox system-level feature, not a game video-menu option, and in-game HDR is a separate entry.); Shader cache (No source. It is mainly a driver setting or background engine process, and I am not sure of it as a game graphics option.)",
+   "verdict": "accept",
+   "when": "2026-12-25 11:47 UTC",
+   "why": "Overscan or safe-area adjustment appears in some PC games' display menus."
+  }
+ ],
+ "Paper white": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 7/10; below 90%: every accepted line reviewed (47 more, 4 more flagged); flagged (rejected): Fluid motion frames (From memory: AMD's driver-app frame generation (AFMF), which is out of scope as a driver-only option.); Pixelation filter (No source, and unsure it is an established named setting; reads as a generic description.); Target frame rate (Another name for the fps limit or frame cap setting.); Safe area (Screen-margin or HUD calibration, an interface option rather than a graphics setting.); Letterbox (Unsure it is a named menu setting rather than a display presentation or aspect-ratio effect; the article (Letter box) is a namesake.); Color space (A generic imaging concept; menus offer it rarely, mainly as part of HDR or console output settings, and I am unsure it is a PC game setting under this name.); Ray traced global illumination (A ray-traced variant of global illumination and ray tracing, both already covered by the scope; not a distinct entry.); Shader model (A GPU/API capability version, closer to a spec. The menu setting is shader quality, and the HLSL article does not show it is a setting.); Frame pacing (No source; it is mainly a performance property, and I am not sure it is an established PC menu setting.); Auto HDR (No source. It is a Windows/Xbox system-level feature, not a game video-menu option, and in-game HDR is a separate entry.); Shader cache (No source. It is mainly a driver setting or background engine process, and I am not sure of it as a game graphics option.)",
+   "verdict": "accept",
+   "when": "2026-12-25 11:47 UTC",
+   "why": "HDR calibration slider found in many game menus."
+  }
+ ],
+ "Per-object motion blur": [
+  {
+   "of": "motion blur",
+   "outcome": "aliased to motion blur",
+   "run": "precision check 6/10, second sample 7/10; below 90%: every accepted line reviewed (47 more, 4 more flagged); flagged (rejected): Fluid motion frames (From memory: AMD's driver-app frame generation (AFMF), which is out of scope as a driver-only option.); Pixelation filter (No source, and unsure it is an established named setting; reads as a generic description.); Target frame rate (Another name for the fps limit or frame cap setting.); Safe area (Screen-margin or HUD calibration, an interface option rather than a graphics setting.); Letterbox (Unsure it is a named menu setting rather than a display presentation or aspect-ratio effect; the article (Letter box) is a namesake.); Color space (A generic imaging concept; menus offer it rarely, mainly as part of HDR or console output settings, and I am unsure it is a PC game setting under this name.); Ray traced global illumination (A ray-traced variant of global illumination and ray tracing, both already covered by the scope; not a distinct entry.); Shader model (A GPU/API capability version, closer to a spec. The menu setting is shader quality, and the HLSL article does not show it is a setting.); Frame pacing (No source; it is mainly a performance property, and I am not sure it is an established PC menu setting.); Auto HDR (No source. It is a Windows/Xbox system-level feature, not a game video-menu option, and in-game HDR is a separate entry.); Shader cache (No source. It is mainly a driver setting or background engine process, and I am not sure of it as a game graphics option.)",
+   "verdict": "alias",
+   "when": "2026-12-25 11:47 UTC",
+   "why": "Variant of motion blur."
+  }
+ ],
+ "Physically based rendering": [
+  {
+   "first_why": "Rendering model, rarely if ever a player toggle.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 6/10, second sample 7/10; below 90%: every accepted line reviewed (47 more, 4 more flagged); flagged (rejected): Fluid motion frames (From memory: AMD's driver-app frame generation (AFMF), which is out of scope as a driver-only option.); Pixelation filter (No source, and unsure it is an established named setting; reads as a generic description.); Target frame rate (Another name for the fps limit or frame cap setting.); Safe area (Screen-margin or HUD calibration, an interface option rather than a graphics setting.); Letterbox (Unsure it is a named menu setting rather than a display presentation or aspect-ratio effect; the article (Letter box) is a namesake.); Color space (A generic imaging concept; menus offer it rarely, mainly as part of HDR or console output settings, and I am unsure it is a PC game setting under this name.); Ray traced global illumination (A ray-traced variant of global illumination and ray tracing, both already covered by the scope; not a distinct entry.); Shader model (A GPU/API capability version, closer to a spec. The menu setting is shader quality, and the HLSL article does not show it is a setting.); Frame pacing (No source; it is mainly a performance property, and I am not sure it is an established PC menu setting.); Auto HDR (No source. It is a Windows/Xbox system-level feature, not a game video-menu option, and in-game HDR is a separate entry.); Shader cache (No source. It is mainly a driver setting or background engine process, and I am not sure of it as a game graphics option.)",
+   "verdict": "reject",
+   "when": "2026-12-25 11:47 UTC",
+   "why": "Engine rendering model, not a menu option players adjust"
+  }
+ ],
+ "Pixelation filter": [
+  {
+   "first_why": "Retro filter option; rarity and naming uncertain.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 6/10, second sample 7/10; below 90%: every accepted line reviewed (47 more, 4 more flagged); flagged (rejected): Fluid motion frames (From memory: AMD's driver-app frame generation (AFMF), which is out of scope as a driver-only option.); Pixelation filter (No source, and unsure it is an established named setting; reads as a generic description.); Target frame rate (Another name for the fps limit or frame cap setting.); Safe area (Screen-margin or HUD calibration, an interface option rather than a graphics setting.); Letterbox (Unsure it is a named menu setting rather than a display presentation or aspect-ratio effect; the article (Letter box) is a namesake.); Color space (A generic imaging concept; menus offer it rarely, mainly as part of HDR or console output settings, and I am unsure it is a PC game setting under this name.); Ray traced global illumination (A ray-traced variant of global illumination and ray tracing, both already covered by the scope; not a distinct entry.); Shader model (A GPU/API capability version, closer to a spec. The menu setting is shader quality, and the HLSL article does not show it is a setting.); Frame pacing (No source; it is mainly a performance property, and I am not sure it is an established PC menu setting.); Auto HDR (No source. It is a Windows/Xbox system-level feature, not a game video-menu option, and in-game HDR is a separate entry.); Shader cache (No source. It is mainly a driver setting or background engine process, and I am not sure of it as a game graphics option.)",
+   "verdict": "reject",
+   "when": "2026-12-25 11:47 UTC",
+   "why": "the precision check: No source, and unsure it is an established named setting; reads as a generic description."
+  }
+ ],
+ "Planar reflections": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 7/10; below 90%: every accepted line reviewed (47 more, 4 more flagged); flagged (rejected): Fluid motion frames (From memory: AMD's driver-app frame generation (AFMF), which is out of scope as a driver-only option.); Pixelation filter (No source, and unsure it is an established named setting; reads as a generic description.); Target frame rate (Another name for the fps limit or frame cap setting.); Safe area (Screen-margin or HUD calibration, an interface option rather than a graphics setting.); Letterbox (Unsure it is a named menu setting rather than a display presentation or aspect-ratio effect; the article (Letter box) is a namesake.); Color space (A generic imaging concept; menus offer it rarely, mainly as part of HDR or console output settings, and I am unsure it is a PC game setting under this name.); Ray traced global illumination (A ray-traced variant of global illumination and ray tracing, both already covered by the scope; not a distinct entry.); Shader model (A GPU/API capability version, closer to a spec. The menu setting is shader quality, and the HLSL article does not show it is a setting.); Frame pacing (No source; it is mainly a performance property, and I am not sure it is an established PC menu setting.); Auto HDR (No source. It is a Windows/Xbox system-level feature, not a game video-menu option, and in-game HDR is a separate entry.); Shader cache (No source. It is mainly a driver setting or background engine process, and I am not sure of it as a game graphics option.)",
+   "verdict": "accept",
+   "when": "2026-12-25 11:47 UTC",
+   "why": "Reflection option in some menus."
+  }
+ ],
+ "Radial blur": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 7/10; below 90%: every accepted line reviewed (47 more, 4 more flagged); flagged (rejected): Fluid motion frames (From memory: AMD's driver-app frame generation (AFMF), which is out of scope as a driver-only option.); Pixelation filter (No source, and unsure it is an established named setting; reads as a generic description.); Target frame rate (Another name for the fps limit or frame cap setting.); Safe area (Screen-margin or HUD calibration, an interface option rather than a graphics setting.); Letterbox (Unsure it is a named menu setting rather than a display presentation or aspect-ratio effect; the article (Letter box) is a namesake.); Color space (A generic imaging concept; menus offer it rarely, mainly as part of HDR or console output settings, and I am unsure it is a PC game setting under this name.); Ray traced global illumination (A ray-traced variant of global illumination and ray tracing, both already covered by the scope; not a distinct entry.); Shader model (A GPU/API capability version, closer to a spec. The menu setting is shader quality, and the HLSL article does not show it is a setting.); Frame pacing (No source; it is mainly a performance property, and I am not sure it is an established PC menu setting.); Auto HDR (No source. It is a Windows/Xbox system-level feature, not a game video-menu option, and in-game HDR is a separate entry.); Shader cache (No source. It is mainly a driver setting or background engine process, and I am not sure of it as a game graphics option.)",
+   "verdict": "accept",
+   "when": "2026-12-25 11:47 UTC",
+   "why": "Named post-processing blur toggled in some games' graphics menus."
+  }
+ ],
+ "Rain effects": [
+  {
+   "first_why": "Plausible effects toggle, but uncommon and loosely named.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 7/10; below 90%: every accepted line reviewed (47 more, 4 more flagged); flagged (rejected): Fluid motion frames (From memory: AMD's driver-app frame generation (AFMF), which is out of scope as a driver-only option.); Pixelation filter (No source, and unsure it is an established named setting; reads as a generic description.); Target frame rate (Another name for the fps limit or frame cap setting.); Safe area (Screen-margin or HUD calibration, an interface option rather than a graphics setting.); Letterbox (Unsure it is a named menu setting rather than a display presentation or aspect-ratio effect; the article (Letter box) is a namesake.); Color space (A generic imaging concept; menus offer it rarely, mainly as part of HDR or console output settings, and I am unsure it is a PC game setting under this name.); Ray traced global illumination (A ray-traced variant of global illumination and ray tracing, both already covered by the scope; not a distinct entry.); Shader model (A GPU/API capability version, closer to a spec. The menu setting is shader quality, and the HLSL article does not show it is a setting.); Frame pacing (No source; it is mainly a performance property, and I am not sure it is an established PC menu setting.); Auto HDR (No source. It is a Windows/Xbox system-level feature, not a game video-menu option, and in-game HDR is a separate entry.); Shader cache (No source. It is mainly a driver setting or background engine process, and I am not sure of it as a game graphics option.)",
+   "verdict": "accept",
+   "when": "2026-12-25 11:47 UTC",
+   "why": "Rain and weather effects quality appears in some games' graphics menus"
+  }
+ ],
+ "Ray traced global illumination": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 6/10, second sample 7/10; below 90%: every accepted line reviewed (47 more, 4 more flagged); flagged (rejected): Fluid motion frames (From memory: AMD's driver-app frame generation (AFMF), which is out of scope as a driver-only option.); Pixelation filter (No source, and unsure it is an established named setting; reads as a generic description.); Target frame rate (Another name for the fps limit or frame cap setting.); Safe area (Screen-margin or HUD calibration, an interface option rather than a graphics setting.); Letterbox (Unsure it is a named menu setting rather than a display presentation or aspect-ratio effect; the article (Letter box) is a namesake.); Color space (A generic imaging concept; menus offer it rarely, mainly as part of HDR or console output settings, and I am unsure it is a PC game setting under this name.); Ray traced global illumination (A ray-traced variant of global illumination and ray tracing, both already covered by the scope; not a distinct entry.); Shader model (A GPU/API capability version, closer to a spec. The menu setting is shader quality, and the HLSL article does not show it is a setting.); Frame pacing (No source; it is mainly a performance property, and I am not sure it is an established PC menu setting.); Auto HDR (No source. It is a Windows/Xbox system-level feature, not a game video-menu option, and in-game HDR is a separate entry.); Shader cache (No source. It is mainly a driver setting or background engine process, and I am not sure of it as a game graphics option.)",
+   "verdict": "reject",
+   "when": "2026-12-25 11:47 UTC",
+   "why": "the precision check: A ray-traced variant of global illumination and ray tracing, both already covered by the scope; not a distinct entry."
+  }
+ ],
+ "Ray traced reflections": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 7/10; below 90%: every accepted line reviewed (47 more, 4 more flagged); flagged (rejected): Fluid motion frames (From memory: AMD's driver-app frame generation (AFMF), which is out of scope as a driver-only option.); Pixelation filter (No source, and unsure it is an established named setting; reads as a generic description.); Target frame rate (Another name for the fps limit or frame cap setting.); Safe area (Screen-margin or HUD calibration, an interface option rather than a graphics setting.); Letterbox (Unsure it is a named menu setting rather than a display presentation or aspect-ratio effect; the article (Letter box) is a namesake.); Color space (A generic imaging concept; menus offer it rarely, mainly as part of HDR or console output settings, and I am unsure it is a PC game setting under this name.); Ray traced global illumination (A ray-traced variant of global illumination and ray tracing, both already covered by the scope; not a distinct entry.); Shader model (A GPU/API capability version, closer to a spec. The menu setting is shader quality, and the HLSL article does not show it is a setting.); Frame pacing (No source; it is mainly a performance property, and I am not sure it is an established PC menu setting.); Auto HDR (No source. It is a Windows/Xbox system-level feature, not a game video-menu option, and in-game HDR is a separate entry.); Shader cache (No source. It is mainly a driver setting or background engine process, and I am not sure of it as a game graphics option.)",
+   "verdict": "accept",
+   "when": "2026-12-25 11:47 UTC",
+   "why": "Distinct menu toggle in many games."
+  }
+ ],
+ "Ray traced shadows": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 7/10; below 90%: every accepted line reviewed (47 more, 4 more flagged); flagged (rejected): Fluid motion frames (From memory: AMD's driver-app frame generation (AFMF), which is out of scope as a driver-only option.); Pixelation filter (No source, and unsure it is an established named setting; reads as a generic description.); Target frame rate (Another name for the fps limit or frame cap setting.); Safe area (Screen-margin or HUD calibration, an interface option rather than a graphics setting.); Letterbox (Unsure it is a named menu setting rather than a display presentation or aspect-ratio effect; the article (Letter box) is a namesake.); Color space (A generic imaging concept; menus offer it rarely, mainly as part of HDR or console output settings, and I am unsure it is a PC game setting under this name.); Ray traced global illumination (A ray-traced variant of global illumination and ray tracing, both already covered by the scope; not a distinct entry.); Shader model (A GPU/API capability version, closer to a spec. The menu setting is shader quality, and the HLSL article does not show it is a setting.); Frame pacing (No source; it is mainly a performance property, and I am not sure it is an established PC menu setting.); Auto HDR (No source. It is a Windows/Xbox system-level feature, not a game video-menu option, and in-game HDR is a separate entry.); Shader cache (No source. It is mainly a driver setting or background engine process, and I am not sure of it as a game graphics option.)",
+   "verdict": "accept",
+   "when": "2026-12-25 11:47 UTC",
+   "why": "Distinct menu toggle in many games."
+  }
+ ],
+ "Safe area": [
+  {
+   "first_why": "Screen calibration that may count as interface.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 6/10, second sample 7/10; below 90%: every accepted line reviewed (47 more, 4 more flagged); flagged (rejected): Fluid motion frames (From memory: AMD's driver-app frame generation (AFMF), which is out of scope as a driver-only option.); Pixelation filter (No source, and unsure it is an established named setting; reads as a generic description.); Target frame rate (Another name for the fps limit or frame cap setting.); Safe area (Screen-margin or HUD calibration, an interface option rather than a graphics setting.); Letterbox (Unsure it is a named menu setting rather than a display presentation or aspect-ratio effect; the article (Letter box) is a namesake.); Color space (A generic imaging concept; menus offer it rarely, mainly as part of HDR or console output settings, and I am unsure it is a PC game setting under this name.); Ray traced global illumination (A ray-traced variant of global illumination and ray tracing, both already covered by the scope; not a distinct entry.); Shader model (A GPU/API capability version, closer to a spec. The menu setting is shader quality, and the HLSL article does not show it is a setting.); Frame pacing (No source; it is mainly a performance property, and I am not sure it is an established PC menu setting.); Auto HDR (No source. It is a Windows/Xbox system-level feature, not a game video-menu option, and in-game HDR is a separate entry.); Shader cache (No source. It is mainly a driver setting or background engine process, and I am not sure of it as a game graphics option.)",
+   "verdict": "reject",
+   "when": "2026-12-25 11:47 UTC",
+   "why": "the precision check: Screen-margin or HUD calibration, an interface option rather than a graphics setting."
+  }
+ ],
+ "Saturation": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 7/10; below 90%: every accepted line reviewed (47 more, 4 more flagged); flagged (rejected): Fluid motion frames (From memory: AMD's driver-app frame generation (AFMF), which is out of scope as a driver-only option.); Pixelation filter (No source, and unsure it is an established named setting; reads as a generic description.); Target frame rate (Another name for the fps limit or frame cap setting.); Safe area (Screen-margin or HUD calibration, an interface option rather than a graphics setting.); Letterbox (Unsure it is a named menu setting rather than a display presentation or aspect-ratio effect; the article (Letter box) is a namesake.); Color space (A generic imaging concept; menus offer it rarely, mainly as part of HDR or console output settings, and I am unsure it is a PC game setting under this name.); Ray traced global illumination (A ray-traced variant of global illumination and ray tracing, both already covered by the scope; not a distinct entry.); Shader model (A GPU/API capability version, closer to a spec. The menu setting is shader quality, and the HLSL article does not show it is a setting.); Frame pacing (No source; it is mainly a performance property, and I am not sure it is an established PC menu setting.); Auto HDR (No source. It is a Windows/Xbox system-level feature, not a game video-menu option, and in-game HDR is a separate entry.); Shader cache (No source. It is mainly a driver setting or background engine process, and I am not sure of it as a game graphics option.)",
+   "verdict": "accept",
+   "when": "2026-12-25 11:47 UTC",
+   "why": "Colour adjustment slider found in video menus."
+  }
+ ],
+ "Screen distortion": [
+  {
+   "first_why": "Vague effect name; menu use uncertain.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 7/10; below 90%: every accepted line reviewed (47 more, 4 more flagged); flagged (rejected): Fluid motion frames (From memory: AMD's driver-app frame generation (AFMF), which is out of scope as a driver-only option.); Pixelation filter (No source, and unsure it is an established named setting; reads as a generic description.); Target frame rate (Another name for the fps limit or frame cap setting.); Safe area (Screen-margin or HUD calibration, an interface option rather than a graphics setting.); Letterbox (Unsure it is a named menu setting rather than a display presentation or aspect-ratio effect; the article (Letter box) is a namesake.); Color space (A generic imaging concept; menus offer it rarely, mainly as part of HDR or console output settings, and I am unsure it is a PC game setting under this name.); Ray traced global illumination (A ray-traced variant of global illumination and ray tracing, both already covered by the scope; not a distinct entry.); Shader model (A GPU/API capability version, closer to a spec. The menu setting is shader quality, and the HLSL article does not show it is a setting.); Frame pacing (No source; it is mainly a performance property, and I am not sure it is an established PC menu setting.); Auto HDR (No source. It is a Windows/Xbox system-level feature, not a game video-menu option, and in-game HDR is a separate entry.); Shader cache (No source. It is mainly a driver setting or background engine process, and I am not sure of it as a game graphics option.)",
+   "verdict": "accept",
+   "when": "2026-12-25 11:47 UTC",
+   "why": "Distortion effect toggles appear in several games' graphics menus"
+  }
+ ],
+ "Screen space global illumination": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 7/10; below 90%: every accepted line reviewed (47 more, 4 more flagged); flagged (rejected): Fluid motion frames (From memory: AMD's driver-app frame generation (AFMF), which is out of scope as a driver-only option.); Pixelation filter (No source, and unsure it is an established named setting; reads as a generic description.); Target frame rate (Another name for the fps limit or frame cap setting.); Safe area (Screen-margin or HUD calibration, an interface option rather than a graphics setting.); Letterbox (Unsure it is a named menu setting rather than a display presentation or aspect-ratio effect; the article (Letter box) is a namesake.); Color space (A generic imaging concept; menus offer it rarely, mainly as part of HDR or console output settings, and I am unsure it is a PC game setting under this name.); Ray traced global illumination (A ray-traced variant of global illumination and ray tracing, both already covered by the scope; not a distinct entry.); Shader model (A GPU/API capability version, closer to a spec. The menu setting is shader quality, and the HLSL article does not show it is a setting.); Frame pacing (No source; it is mainly a performance property, and I am not sure it is an established PC menu setting.); Auto HDR (No source. It is a Windows/Xbox system-level feature, not a game video-menu option, and in-game HDR is a separate entry.); Shader cache (No source. It is mainly a driver setting or background engine process, and I am not sure of it as a game graphics option.)",
+   "verdict": "accept",
+   "when": "2026-12-25 11:47 UTC",
+   "why": "SSGI is a menu option in several games."
+  }
+ ],
+ "Screen space lens flare": [
+  {
+   "of": "lens flare",
+   "outcome": "aliased to lens flare",
+   "run": "precision check 6/10, second sample 7/10; below 90%: every accepted line reviewed (47 more, 4 more flagged); flagged (rejected): Fluid motion frames (From memory: AMD's driver-app frame generation (AFMF), which is out of scope as a driver-only option.); Pixelation filter (No source, and unsure it is an established named setting; reads as a generic description.); Target frame rate (Another name for the fps limit or frame cap setting.); Safe area (Screen-margin or HUD calibration, an interface option rather than a graphics setting.); Letterbox (Unsure it is a named menu setting rather than a display presentation or aspect-ratio effect; the article (Letter box) is a namesake.); Color space (A generic imaging concept; menus offer it rarely, mainly as part of HDR or console output settings, and I am unsure it is a PC game setting under this name.); Ray traced global illumination (A ray-traced variant of global illumination and ray tracing, both already covered by the scope; not a distinct entry.); Shader model (A GPU/API capability version, closer to a spec. The menu setting is shader quality, and the HLSL article does not show it is a setting.); Frame pacing (No source; it is mainly a performance property, and I am not sure it is an established PC menu setting.); Auto HDR (No source. It is a Windows/Xbox system-level feature, not a game video-menu option, and in-game HDR is a separate entry.); Shader cache (No source. It is mainly a driver setting or background engine process, and I am not sure of it as a game graphics option.)",
+   "verdict": "alias",
+   "when": "2026-12-25 11:47 UTC",
+   "why": "Screen-space variant of lens flare."
+  }
+ ],
+ "Screen space subsurface scattering": [
+  {
+   "of": "subsurface scattering",
+   "outcome": "aliased to subsurface scattering",
+   "run": "precision check 6/10, second sample 7/10; below 90%: every accepted line reviewed (47 more, 4 more flagged); flagged (rejected): Fluid motion frames (From memory: AMD's driver-app frame generation (AFMF), which is out of scope as a driver-only option.); Pixelation filter (No source, and unsure it is an established named setting; reads as a generic description.); Target frame rate (Another name for the fps limit or frame cap setting.); Safe area (Screen-margin or HUD calibration, an interface option rather than a graphics setting.); Letterbox (Unsure it is a named menu setting rather than a display presentation or aspect-ratio effect; the article (Letter box) is a namesake.); Color space (A generic imaging concept; menus offer it rarely, mainly as part of HDR or console output settings, and I am unsure it is a PC game setting under this name.); Ray traced global illumination (A ray-traced variant of global illumination and ray tracing, both already covered by the scope; not a distinct entry.); Shader model (A GPU/API capability version, closer to a spec. The menu setting is shader quality, and the HLSL article does not show it is a setting.); Frame pacing (No source; it is mainly a performance property, and I am not sure it is an established PC menu setting.); Auto HDR (No source. It is a Windows/Xbox system-level feature, not a game video-menu option, and in-game HDR is a separate entry.); Shader cache (No source. It is mainly a driver setting or background engine process, and I am not sure of it as a game graphics option.)",
+   "verdict": "alias",
+   "when": "2026-12-25 11:47 UTC",
+   "why": "Screen-space variant of subsurface scattering."
+  }
+ ],
+ "Shader cache": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 6/10, second sample 7/10; below 90%: every accepted line reviewed (47 more, 4 more flagged); flagged (rejected): Fluid motion frames (From memory: AMD's driver-app frame generation (AFMF), which is out of scope as a driver-only option.); Pixelation filter (No source, and unsure it is an established named setting; reads as a generic description.); Target frame rate (Another name for the fps limit or frame cap setting.); Safe area (Screen-margin or HUD calibration, an interface option rather than a graphics setting.); Letterbox (Unsure it is a named menu setting rather than a display presentation or aspect-ratio effect; the article (Letter box) is a namesake.); Color space (A generic imaging concept; menus offer it rarely, mainly as part of HDR or console output settings, and I am unsure it is a PC game setting under this name.); Ray traced global illumination (A ray-traced variant of global illumination and ray tracing, both already covered by the scope; not a distinct entry.); Shader model (A GPU/API capability version, closer to a spec. The menu setting is shader quality, and the HLSL article does not show it is a setting.); Frame pacing (No source; it is mainly a performance property, and I am not sure it is an established PC menu setting.); Auto HDR (No source. It is a Windows/Xbox system-level feature, not a game video-menu option, and in-game HDR is a separate entry.); Shader cache (No source. It is mainly a driver setting or background engine process, and I am not sure of it as a game graphics option.)",
+   "verdict": "reject",
+   "when": "2026-12-25 11:47 UTC",
+   "why": "the precision check: No source. It is mainly a driver setting or background engine process, and I am not sure of it as a game graphics option."
+  }
+ ],
+ "Shader model": [
+  {
+   "first_why": "A few older menus offer it; mostly an API version.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 6/10, second sample 7/10; below 90%: every accepted line reviewed (47 more, 4 more flagged); flagged (rejected): Fluid motion frames (From memory: AMD's driver-app frame generation (AFMF), which is out of scope as a driver-only option.); Pixelation filter (No source, and unsure it is an established named setting; reads as a generic description.); Target frame rate (Another name for the fps limit or frame cap setting.); Safe area (Screen-margin or HUD calibration, an interface option rather than a graphics setting.); Letterbox (Unsure it is a named menu setting rather than a display presentation or aspect-ratio effect; the article (Letter box) is a namesake.); Color space (A generic imaging concept; menus offer it rarely, mainly as part of HDR or console output settings, and I am unsure it is a PC game setting under this name.); Ray traced global illumination (A ray-traced variant of global illumination and ray tracing, both already covered by the scope; not a distinct entry.); Shader model (A GPU/API capability version, closer to a spec. The menu setting is shader quality, and the HLSL article does not show it is a setting.); Frame pacing (No source; it is mainly a performance property, and I am not sure it is an established PC menu setting.); Auto HDR (No source. It is a Windows/Xbox system-level feature, not a game video-menu option, and in-game HDR is a separate entry.); Shader cache (No source. It is mainly a driver setting or background engine process, and I am not sure of it as a game graphics option.)",
+   "verdict": "reject",
+   "when": "2026-12-25 11:47 UTC",
+   "why": "the precision check: A GPU/API capability version, closer to a spec. The menu setting is shader quality, and the HLSL article does not show it is a setting."
+  }
+ ],
+ "Shader quality": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 7/10; below 90%: every accepted line reviewed (47 more, 4 more flagged); flagged (rejected): Fluid motion frames (From memory: AMD's driver-app frame generation (AFMF), which is out of scope as a driver-only option.); Pixelation filter (No source, and unsure it is an established named setting; reads as a generic description.); Target frame rate (Another name for the fps limit or frame cap setting.); Safe area (Screen-margin or HUD calibration, an interface option rather than a graphics setting.); Letterbox (Unsure it is a named menu setting rather than a display presentation or aspect-ratio effect; the article (Letter box) is a namesake.); Color space (A generic imaging concept; menus offer it rarely, mainly as part of HDR or console output settings, and I am unsure it is a PC game setting under this name.); Ray traced global illumination (A ray-traced variant of global illumination and ray tracing, both already covered by the scope; not a distinct entry.); Shader model (A GPU/API capability version, closer to a spec. The menu setting is shader quality, and the HLSL article does not show it is a setting.); Frame pacing (No source; it is mainly a performance property, and I am not sure it is an established PC menu setting.); Auto HDR (No source. It is a Windows/Xbox system-level feature, not a game video-menu option, and in-game HDR is a separate entry.); Shader cache (No source. It is mainly a driver setting or background engine process, and I am not sure of it as a game graphics option.)",
+   "verdict": "accept",
+   "when": "2026-12-25 11:47 UTC",
+   "why": "Common quality setting."
+  }
+ ],
+ "Shadow cascades": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 7/10; below 90%: every accepted line reviewed (47 more, 4 more flagged); flagged (rejected): Fluid motion frames (From memory: AMD's driver-app frame generation (AFMF), which is out of scope as a driver-only option.); Pixelation filter (No source, and unsure it is an established named setting; reads as a generic description.); Target frame rate (Another name for the fps limit or frame cap setting.); Safe area (Screen-margin or HUD calibration, an interface option rather than a graphics setting.); Letterbox (Unsure it is a named menu setting rather than a display presentation or aspect-ratio effect; the article (Letter box) is a namesake.); Color space (A generic imaging concept; menus offer it rarely, mainly as part of HDR or console output settings, and I am unsure it is a PC game setting under this name.); Ray traced global illumination (A ray-traced variant of global illumination and ray tracing, both already covered by the scope; not a distinct entry.); Shader model (A GPU/API capability version, closer to a spec. The menu setting is shader quality, and the HLSL article does not show it is a setting.); Frame pacing (No source; it is mainly a performance property, and I am not sure it is an established PC menu setting.); Auto HDR (No source. It is a Windows/Xbox system-level feature, not a game video-menu option, and in-game HDR is a separate entry.); Shader cache (No source. It is mainly a driver setting or background engine process, and I am not sure of it as a game graphics option.)",
+   "verdict": "accept",
+   "when": "2026-12-25 11:47 UTC",
+   "why": "Shadow cascade setting appears in PC menus."
+  }
+ ],
+ "Shadow distance": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 7/10; below 90%: every accepted line reviewed (47 more, 4 more flagged); flagged (rejected): Fluid motion frames (From memory: AMD's driver-app frame generation (AFMF), which is out of scope as a driver-only option.); Pixelation filter (No source, and unsure it is an established named setting; reads as a generic description.); Target frame rate (Another name for the fps limit or frame cap setting.); Safe area (Screen-margin or HUD calibration, an interface option rather than a graphics setting.); Letterbox (Unsure it is a named menu setting rather than a display presentation or aspect-ratio effect; the article (Letter box) is a namesake.); Color space (A generic imaging concept; menus offer it rarely, mainly as part of HDR or console output settings, and I am unsure it is a PC game setting under this name.); Ray traced global illumination (A ray-traced variant of global illumination and ray tracing, both already covered by the scope; not a distinct entry.); Shader model (A GPU/API capability version, closer to a spec. The menu setting is shader quality, and the HLSL article does not show it is a setting.); Frame pacing (No source; it is mainly a performance property, and I am not sure it is an established PC menu setting.); Auto HDR (No source. It is a Windows/Xbox system-level feature, not a game video-menu option, and in-game HDR is a separate entry.); Shader cache (No source. It is mainly a driver setting or background engine process, and I am not sure of it as a game graphics option.)",
+   "verdict": "accept",
+   "when": "2026-12-25 11:47 UTC",
+   "why": "Common shadow option."
+  }
+ ],
+ "Skin shading quality": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 7/10; below 90%: every accepted line reviewed (47 more, 4 more flagged); flagged (rejected): Fluid motion frames (From memory: AMD's driver-app frame generation (AFMF), which is out of scope as a driver-only option.); Pixelation filter (No source, and unsure it is an established named setting; reads as a generic description.); Target frame rate (Another name for the fps limit or frame cap setting.); Safe area (Screen-margin or HUD calibration, an interface option rather than a graphics setting.); Letterbox (Unsure it is a named menu setting rather than a display presentation or aspect-ratio effect; the article (Letter box) is a namesake.); Color space (A generic imaging concept; menus offer it rarely, mainly as part of HDR or console output settings, and I am unsure it is a PC game setting under this name.); Ray traced global illumination (A ray-traced variant of global illumination and ray tracing, both already covered by the scope; not a distinct entry.); Shader model (A GPU/API capability version, closer to a spec. The menu setting is shader quality, and the HLSL article does not show it is a setting.); Frame pacing (No source; it is mainly a performance property, and I am not sure it is an established PC menu setting.); Auto HDR (No source. It is a Windows/Xbox system-level feature, not a game video-menu option, and in-game HDR is a separate entry.); Shader cache (No source. It is mainly a driver setting or background engine process, and I am not sure of it as a game graphics option.)",
+   "verdict": "accept",
+   "when": "2026-12-25 11:47 UTC",
+   "why": "Some games offer a skin shading option."
+  }
+ ],
+ "Soft shadows": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 7/10; below 90%: every accepted line reviewed (47 more, 4 more flagged); flagged (rejected): Fluid motion frames (From memory: AMD's driver-app frame generation (AFMF), which is out of scope as a driver-only option.); Pixelation filter (No source, and unsure it is an established named setting; reads as a generic description.); Target frame rate (Another name for the fps limit or frame cap setting.); Safe area (Screen-margin or HUD calibration, an interface option rather than a graphics setting.); Letterbox (Unsure it is a named menu setting rather than a display presentation or aspect-ratio effect; the article (Letter box) is a namesake.); Color space (A generic imaging concept; menus offer it rarely, mainly as part of HDR or console output settings, and I am unsure it is a PC game setting under this name.); Ray traced global illumination (A ray-traced variant of global illumination and ray tracing, both already covered by the scope; not a distinct entry.); Shader model (A GPU/API capability version, closer to a spec. The menu setting is shader quality, and the HLSL article does not show it is a setting.); Frame pacing (No source; it is mainly a performance property, and I am not sure it is an established PC menu setting.); Auto HDR (No source. It is a Windows/Xbox system-level feature, not a game video-menu option, and in-game HDR is a separate entry.); Shader cache (No source. It is mainly a driver setting or background engine process, and I am not sure of it as a game graphics option.)",
+   "verdict": "accept",
+   "when": "2026-12-25 11:47 UTC",
+   "why": "Common shadow toggle."
+  }
+ ],
+ "Specular highlights": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 7/10; below 90%: every accepted line reviewed (47 more, 4 more flagged); flagged (rejected): Fluid motion frames (From memory: AMD's driver-app frame generation (AFMF), which is out of scope as a driver-only option.); Pixelation filter (No source, and unsure it is an established named setting; reads as a generic description.); Target frame rate (Another name for the fps limit or frame cap setting.); Safe area (Screen-margin or HUD calibration, an interface option rather than a graphics setting.); Letterbox (Unsure it is a named menu setting rather than a display presentation or aspect-ratio effect; the article (Letter box) is a namesake.); Color space (A generic imaging concept; menus offer it rarely, mainly as part of HDR or console output settings, and I am unsure it is a PC game setting under this name.); Ray traced global illumination (A ray-traced variant of global illumination and ray tracing, both already covered by the scope; not a distinct entry.); Shader model (A GPU/API capability version, closer to a spec. The menu setting is shader quality, and the HLSL article does not show it is a setting.); Frame pacing (No source; it is mainly a performance property, and I am not sure it is an established PC menu setting.); Auto HDR (No source. It is a Windows/Xbox system-level feature, not a game video-menu option, and in-game HDR is a separate entry.); Shader cache (No source. It is mainly a driver setting or background engine process, and I am not sure of it as a game graphics option.)",
+   "verdict": "accept",
+   "when": "2026-12-25 11:47 UTC",
+   "why": "Specular toggle appears in some menus."
+  }
+ ],
+ "TAAU": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 7/10; below 90%: every accepted line reviewed (47 more, 4 more flagged); flagged (rejected): Fluid motion frames (From memory: AMD's driver-app frame generation (AFMF), which is out of scope as a driver-only option.); Pixelation filter (No source, and unsure it is an established named setting; reads as a generic description.); Target frame rate (Another name for the fps limit or frame cap setting.); Safe area (Screen-margin or HUD calibration, an interface option rather than a graphics setting.); Letterbox (Unsure it is a named menu setting rather than a display presentation or aspect-ratio effect; the article (Letter box) is a namesake.); Color space (A generic imaging concept; menus offer it rarely, mainly as part of HDR or console output settings, and I am unsure it is a PC game setting under this name.); Ray traced global illumination (A ray-traced variant of global illumination and ray tracing, both already covered by the scope; not a distinct entry.); Shader model (A GPU/API capability version, closer to a spec. The menu setting is shader quality, and the HLSL article does not show it is a setting.); Frame pacing (No source; it is mainly a performance property, and I am not sure it is an established PC menu setting.); Auto HDR (No source. It is a Windows/Xbox system-level feature, not a game video-menu option, and in-game HDR is a separate entry.); Shader cache (No source. It is mainly a driver setting or background engine process, and I am not sure of it as a game graphics option.)",
+   "verdict": "accept",
+   "when": "2026-12-25 11:47 UTC",
+   "why": "Temporal upscaler offered in some game menus."
+  }
+ ],
+ "TXAA": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 7/10; below 90%: every accepted line reviewed (47 more, 4 more flagged); flagged (rejected): Fluid motion frames (From memory: AMD's driver-app frame generation (AFMF), which is out of scope as a driver-only option.); Pixelation filter (No source, and unsure it is an established named setting; reads as a generic description.); Target frame rate (Another name for the fps limit or frame cap setting.); Safe area (Screen-margin or HUD calibration, an interface option rather than a graphics setting.); Letterbox (Unsure it is a named menu setting rather than a display presentation or aspect-ratio effect; the article (Letter box) is a namesake.); Color space (A generic imaging concept; menus offer it rarely, mainly as part of HDR or console output settings, and I am unsure it is a PC game setting under this name.); Ray traced global illumination (A ray-traced variant of global illumination and ray tracing, both already covered by the scope; not a distinct entry.); Shader model (A GPU/API capability version, closer to a spec. The menu setting is shader quality, and the HLSL article does not show it is a setting.); Frame pacing (No source; it is mainly a performance property, and I am not sure it is an established PC menu setting.); Auto HDR (No source. It is a Windows/Xbox system-level feature, not a game video-menu option, and in-game HDR is a separate entry.); Shader cache (No source. It is mainly a driver setting or background engine process, and I am not sure of it as a game graphics option.)",
+   "verdict": "accept",
+   "when": "2026-12-25 11:47 UTC",
+   "why": "NVIDIA temporal anti-aliasing offered in several games."
+  }
+ ],
+ "Target frame rate": [
+  {
+   "first_why": "Could be frame cap or dynamic resolution target.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 6/10, second sample 7/10; below 90%: every accepted line reviewed (47 more, 4 more flagged); flagged (rejected): Fluid motion frames (From memory: AMD's driver-app frame generation (AFMF), which is out of scope as a driver-only option.); Pixelation filter (No source, and unsure it is an established named setting; reads as a generic description.); Target frame rate (Another name for the fps limit or frame cap setting.); Safe area (Screen-margin or HUD calibration, an interface option rather than a graphics setting.); Letterbox (Unsure it is a named menu setting rather than a display presentation or aspect-ratio effect; the article (Letter box) is a namesake.); Color space (A generic imaging concept; menus offer it rarely, mainly as part of HDR or console output settings, and I am unsure it is a PC game setting under this name.); Ray traced global illumination (A ray-traced variant of global illumination and ray tracing, both already covered by the scope; not a distinct entry.); Shader model (A GPU/API capability version, closer to a spec. The menu setting is shader quality, and the HLSL article does not show it is a setting.); Frame pacing (No source; it is mainly a performance property, and I am not sure it is an established PC menu setting.); Auto HDR (No source. It is a Windows/Xbox system-level feature, not a game video-menu option, and in-game HDR is a separate entry.); Shader cache (No source. It is mainly a driver setting or background engine process, and I am not sure of it as a game graphics option.)",
+   "verdict": "reject",
+   "when": "2026-12-25 11:47 UTC",
+   "why": "the precision check: Another name for the fps limit or frame cap setting."
+  }
+ ],
+ "Tear control": [
+  {
+   "first_why": "Unclear as a menu option name.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "V-Sync",
+   "outcome": "aliased to V-Sync",
+   "run": "precision check 6/10, second sample 7/10; below 90%: every accepted line reviewed (47 more, 4 more flagged); flagged (rejected): Fluid motion frames (From memory: AMD's driver-app frame generation (AFMF), which is out of scope as a driver-only option.); Pixelation filter (No source, and unsure it is an established named setting; reads as a generic description.); Target frame rate (Another name for the fps limit or frame cap setting.); Safe area (Screen-margin or HUD calibration, an interface option rather than a graphics setting.); Letterbox (Unsure it is a named menu setting rather than a display presentation or aspect-ratio effect; the article (Letter box) is a namesake.); Color space (A generic imaging concept; menus offer it rarely, mainly as part of HDR or console output settings, and I am unsure it is a PC game setting under this name.); Ray traced global illumination (A ray-traced variant of global illumination and ray tracing, both already covered by the scope; not a distinct entry.); Shader model (A GPU/API capability version, closer to a spec. The menu setting is shader quality, and the HLSL article does not show it is a setting.); Frame pacing (No source; it is mainly a performance property, and I am not sure it is an established PC menu setting.); Auto HDR (No source. It is a Windows/Xbox system-level feature, not a game video-menu option, and in-game HDR is a separate entry.); Shader cache (No source. It is mainly a driver setting or background engine process, and I am not sure of it as a game graphics option.)",
+   "verdict": "alias",
+   "when": "2026-12-25 11:47 UTC",
+   "why": "Loose name for tearing control, which is V-Sync"
+  }
+ ],
+ "Temporal upscaling": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 7/10; below 90%: every accepted line reviewed (47 more, 4 more flagged); flagged (rejected): Fluid motion frames (From memory: AMD's driver-app frame generation (AFMF), which is out of scope as a driver-only option.); Pixelation filter (No source, and unsure it is an established named setting; reads as a generic description.); Target frame rate (Another name for the fps limit or frame cap setting.); Safe area (Screen-margin or HUD calibration, an interface option rather than a graphics setting.); Letterbox (Unsure it is a named menu setting rather than a display presentation or aspect-ratio effect; the article (Letter box) is a namesake.); Color space (A generic imaging concept; menus offer it rarely, mainly as part of HDR or console output settings, and I am unsure it is a PC game setting under this name.); Ray traced global illumination (A ray-traced variant of global illumination and ray tracing, both already covered by the scope; not a distinct entry.); Shader model (A GPU/API capability version, closer to a spec. The menu setting is shader quality, and the HLSL article does not show it is a setting.); Frame pacing (No source; it is mainly a performance property, and I am not sure it is an established PC menu setting.); Auto HDR (No source. It is a Windows/Xbox system-level feature, not a game video-menu option, and in-game HDR is a separate entry.); Shader cache (No source. It is mainly a driver setting or background engine process, and I am not sure of it as a game graphics option.)",
+   "verdict": "accept",
+   "when": "2026-12-25 11:47 UTC",
+   "why": "Upscaling option offered in game graphics menus."
+  }
+ ],
+ "Terrain quality": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 7/10; below 90%: every accepted line reviewed (47 more, 4 more flagged); flagged (rejected): Fluid motion frames (From memory: AMD's driver-app frame generation (AFMF), which is out of scope as a driver-only option.); Pixelation filter (No source, and unsure it is an established named setting; reads as a generic description.); Target frame rate (Another name for the fps limit or frame cap setting.); Safe area (Screen-margin or HUD calibration, an interface option rather than a graphics setting.); Letterbox (Unsure it is a named menu setting rather than a display presentation or aspect-ratio effect; the article (Letter box) is a namesake.); Color space (A generic imaging concept; menus offer it rarely, mainly as part of HDR or console output settings, and I am unsure it is a PC game setting under this name.); Ray traced global illumination (A ray-traced variant of global illumination and ray tracing, both already covered by the scope; not a distinct entry.); Shader model (A GPU/API capability version, closer to a spec. The menu setting is shader quality, and the HLSL article does not show it is a setting.); Frame pacing (No source; it is mainly a performance property, and I am not sure it is an established PC menu setting.); Auto HDR (No source. It is a Windows/Xbox system-level feature, not a game video-menu option, and in-game HDR is a separate entry.); Shader cache (No source. It is mainly a driver setting or background engine process, and I am not sure of it as a game graphics option.)",
+   "verdict": "accept",
+   "when": "2026-12-25 11:47 UTC",
+   "why": "Standard quality setting."
+  }
+ ],
+ "Texture compression": [
+  {
+   "first_why": "Some games offer a texture compression toggle, but it is uncommon.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 7/10; below 90%: every accepted line reviewed (47 more, 4 more flagged); flagged (rejected): Fluid motion frames (From memory: AMD's driver-app frame generation (AFMF), which is out of scope as a driver-only option.); Pixelation filter (No source, and unsure it is an established named setting; reads as a generic description.); Target frame rate (Another name for the fps limit or frame cap setting.); Safe area (Screen-margin or HUD calibration, an interface option rather than a graphics setting.); Letterbox (Unsure it is a named menu setting rather than a display presentation or aspect-ratio effect; the article (Letter box) is a namesake.); Color space (A generic imaging concept; menus offer it rarely, mainly as part of HDR or console output settings, and I am unsure it is a PC game setting under this name.); Ray traced global illumination (A ray-traced variant of global illumination and ray tracing, both already covered by the scope; not a distinct entry.); Shader model (A GPU/API capability version, closer to a spec. The menu setting is shader quality, and the HLSL article does not show it is a setting.); Frame pacing (No source; it is mainly a performance property, and I am not sure it is an established PC menu setting.); Auto HDR (No source. It is a Windows/Xbox system-level feature, not a game video-menu option, and in-game HDR is a separate entry.); Shader cache (No source. It is mainly a driver setting or background engine process, and I am not sure of it as a game graphics option.)",
+   "verdict": "accept",
+   "when": "2026-12-25 11:47 UTC",
+   "why": "Texture compression toggle appeared in older games' video menus"
+  }
+ ],
+ "Texture streaming": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 7/10; below 90%: every accepted line reviewed (47 more, 4 more flagged); flagged (rejected): Fluid motion frames (From memory: AMD's driver-app frame generation (AFMF), which is out of scope as a driver-only option.); Pixelation filter (No source, and unsure it is an established named setting; reads as a generic description.); Target frame rate (Another name for the fps limit or frame cap setting.); Safe area (Screen-margin or HUD calibration, an interface option rather than a graphics setting.); Letterbox (Unsure it is a named menu setting rather than a display presentation or aspect-ratio effect; the article (Letter box) is a namesake.); Color space (A generic imaging concept; menus offer it rarely, mainly as part of HDR or console output settings, and I am unsure it is a PC game setting under this name.); Ray traced global illumination (A ray-traced variant of global illumination and ray tracing, both already covered by the scope; not a distinct entry.); Shader model (A GPU/API capability version, closer to a spec. The menu setting is shader quality, and the HLSL article does not show it is a setting.); Frame pacing (No source; it is mainly a performance property, and I am not sure it is an established PC menu setting.); Auto HDR (No source. It is a Windows/Xbox system-level feature, not a game video-menu option, and in-game HDR is a separate entry.); Shader cache (No source. It is mainly a driver setting or background engine process, and I am not sure of it as a game graphics option.)",
+   "verdict": "accept",
+   "when": "2026-12-25 11:47 UTC",
+   "why": "Offered as a toggle or quality option in many games."
+  }
+ ],
+ "Ultrawide support": [
+  {
+   "first_why": "More often a feature than a named setting.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 6/10, second sample 7/10; below 90%: every accepted line reviewed (47 more, 4 more flagged); flagged (rejected): Fluid motion frames (From memory: AMD's driver-app frame generation (AFMF), which is out of scope as a driver-only option.); Pixelation filter (No source, and unsure it is an established named setting; reads as a generic description.); Target frame rate (Another name for the fps limit or frame cap setting.); Safe area (Screen-margin or HUD calibration, an interface option rather than a graphics setting.); Letterbox (Unsure it is a named menu setting rather than a display presentation or aspect-ratio effect; the article (Letter box) is a namesake.); Color space (A generic imaging concept; menus offer it rarely, mainly as part of HDR or console output settings, and I am unsure it is a PC game setting under this name.); Ray traced global illumination (A ray-traced variant of global illumination and ray tracing, both already covered by the scope; not a distinct entry.); Shader model (A GPU/API capability version, closer to a spec. The menu setting is shader quality, and the HLSL article does not show it is a setting.); Frame pacing (No source; it is mainly a performance property, and I am not sure it is an established PC menu setting.); Auto HDR (No source. It is a Windows/Xbox system-level feature, not a game video-menu option, and in-game HDR is a separate entry.); Shader cache (No source. It is mainly a driver setting or background engine process, and I am not sure of it as a game graphics option.)",
+   "verdict": "reject",
+   "when": "2026-12-25 11:47 UTC",
+   "why": "Game feature description, not a named setting"
+  }
+ ],
+ "VR render mode": [
+  {
+   "first_why": "VR mode toggles exist, but unclear this names a standard graphics setting.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 6/10, second sample 7/10; below 90%: every accepted line reviewed (47 more, 4 more flagged); flagged (rejected): Fluid motion frames (From memory: AMD's driver-app frame generation (AFMF), which is out of scope as a driver-only option.); Pixelation filter (No source, and unsure it is an established named setting; reads as a generic description.); Target frame rate (Another name for the fps limit or frame cap setting.); Safe area (Screen-margin or HUD calibration, an interface option rather than a graphics setting.); Letterbox (Unsure it is a named menu setting rather than a display presentation or aspect-ratio effect; the article (Letter box) is a namesake.); Color space (A generic imaging concept; menus offer it rarely, mainly as part of HDR or console output settings, and I am unsure it is a PC game setting under this name.); Ray traced global illumination (A ray-traced variant of global illumination and ray tracing, both already covered by the scope; not a distinct entry.); Shader model (A GPU/API capability version, closer to a spec. The menu setting is shader quality, and the HLSL article does not show it is a setting.); Frame pacing (No source; it is mainly a performance property, and I am not sure it is an established PC menu setting.); Auto HDR (No source. It is a Windows/Xbox system-level feature, not a game video-menu option, and in-game HDR is a separate entry.); Shader cache (No source. It is mainly a driver setting or background engine process, and I am not sure of it as a game graphics option.)",
+   "verdict": "reject",
+   "when": "2026-12-25 11:47 UTC",
+   "why": "Generic description, not an established named setting"
+  }
+ ],
+ "VXAO": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 7/10; below 90%: every accepted line reviewed (47 more, 4 more flagged); flagged (rejected): Fluid motion frames (From memory: AMD's driver-app frame generation (AFMF), which is out of scope as a driver-only option.); Pixelation filter (No source, and unsure it is an established named setting; reads as a generic description.); Target frame rate (Another name for the fps limit or frame cap setting.); Safe area (Screen-margin or HUD calibration, an interface option rather than a graphics setting.); Letterbox (Unsure it is a named menu setting rather than a display presentation or aspect-ratio effect; the article (Letter box) is a namesake.); Color space (A generic imaging concept; menus offer it rarely, mainly as part of HDR or console output settings, and I am unsure it is a PC game setting under this name.); Ray traced global illumination (A ray-traced variant of global illumination and ray tracing, both already covered by the scope; not a distinct entry.); Shader model (A GPU/API capability version, closer to a spec. The menu setting is shader quality, and the HLSL article does not show it is a setting.); Frame pacing (No source; it is mainly a performance property, and I am not sure it is an established PC menu setting.); Auto HDR (No source. It is a Windows/Xbox system-level feature, not a game video-menu option, and in-game HDR is a separate entry.); Shader cache (No source. It is mainly a driver setting or background engine process, and I am not sure of it as a game graphics option.)",
+   "verdict": "accept",
+   "when": "2026-12-25 11:47 UTC",
+   "why": "NVIDIA voxel ambient occlusion offered in games."
+  }
+ ],
+ "Vertical FOV": [
+  {
+   "of": "field of view",
+   "outcome": "aliased to field of view",
+   "run": "precision check 6/10, second sample 7/10; below 90%: every accepted line reviewed (47 more, 4 more flagged); flagged (rejected): Fluid motion frames (From memory: AMD's driver-app frame generation (AFMF), which is out of scope as a driver-only option.); Pixelation filter (No source, and unsure it is an established named setting; reads as a generic description.); Target frame rate (Another name for the fps limit or frame cap setting.); Safe area (Screen-margin or HUD calibration, an interface option rather than a graphics setting.); Letterbox (Unsure it is a named menu setting rather than a display presentation or aspect-ratio effect; the article (Letter box) is a namesake.); Color space (A generic imaging concept; menus offer it rarely, mainly as part of HDR or console output settings, and I am unsure it is a PC game setting under this name.); Ray traced global illumination (A ray-traced variant of global illumination and ray tracing, both already covered by the scope; not a distinct entry.); Shader model (A GPU/API capability version, closer to a spec. The menu setting is shader quality, and the HLSL article does not show it is a setting.); Frame pacing (No source; it is mainly a performance property, and I am not sure it is an established PC menu setting.); Auto HDR (No source. It is a Windows/Xbox system-level feature, not a game video-menu option, and in-game HDR is a separate entry.); Shader cache (No source. It is mainly a driver setting or background engine process, and I am not sure of it as a game graphics option.)",
+   "verdict": "alias",
+   "when": "2026-12-25 11:47 UTC",
+   "why": "Vertical FOV is a variant of the field of view setting."
+  }
+ ],
+ "Virtual texturing": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 7/10; below 90%: every accepted line reviewed (47 more, 4 more flagged); flagged (rejected): Fluid motion frames (From memory: AMD's driver-app frame generation (AFMF), which is out of scope as a driver-only option.); Pixelation filter (No source, and unsure it is an established named setting; reads as a generic description.); Target frame rate (Another name for the fps limit or frame cap setting.); Safe area (Screen-margin or HUD calibration, an interface option rather than a graphics setting.); Letterbox (Unsure it is a named menu setting rather than a display presentation or aspect-ratio effect; the article (Letter box) is a namesake.); Color space (A generic imaging concept; menus offer it rarely, mainly as part of HDR or console output settings, and I am unsure it is a PC game setting under this name.); Ray traced global illumination (A ray-traced variant of global illumination and ray tracing, both already covered by the scope; not a distinct entry.); Shader model (A GPU/API capability version, closer to a spec. The menu setting is shader quality, and the HLSL article does not show it is a setting.); Frame pacing (No source; it is mainly a performance property, and I am not sure it is an established PC menu setting.); Auto HDR (No source. It is a Windows/Xbox system-level feature, not a game video-menu option, and in-game HDR is a separate entry.); Shader cache (No source. It is mainly a driver setting or background engine process, and I am not sure of it as a game graphics option.)",
+   "verdict": "accept",
+   "when": "2026-12-25 11:47 UTC",
+   "why": "Offered as a menu option in some games."
+  }
+ ],
+ "Water quality": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 7/10; below 90%: every accepted line reviewed (47 more, 4 more flagged); flagged (rejected): Fluid motion frames (From memory: AMD's driver-app frame generation (AFMF), which is out of scope as a driver-only option.); Pixelation filter (No source, and unsure it is an established named setting; reads as a generic description.); Target frame rate (Another name for the fps limit or frame cap setting.); Safe area (Screen-margin or HUD calibration, an interface option rather than a graphics setting.); Letterbox (Unsure it is a named menu setting rather than a display presentation or aspect-ratio effect; the article (Letter box) is a namesake.); Color space (A generic imaging concept; menus offer it rarely, mainly as part of HDR or console output settings, and I am unsure it is a PC game setting under this name.); Ray traced global illumination (A ray-traced variant of global illumination and ray tracing, both already covered by the scope; not a distinct entry.); Shader model (A GPU/API capability version, closer to a spec. The menu setting is shader quality, and the HLSL article does not show it is a setting.); Frame pacing (No source; it is mainly a performance property, and I am not sure it is an established PC menu setting.); Auto HDR (No source. It is a Windows/Xbox system-level feature, not a game video-menu option, and in-game HDR is a separate entry.); Shader cache (No source. It is mainly a driver setting or background engine process, and I am not sure of it as a game graphics option.)",
+   "verdict": "accept",
+   "when": "2026-12-25 11:47 UTC",
+   "why": "Standard quality setting."
+  }
+ ],
+ "Xe Low Latency": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 7/10; below 90%: every accepted line reviewed (47 more, 4 more flagged); flagged (rejected): Fluid motion frames (From memory: AMD's driver-app frame generation (AFMF), which is out of scope as a driver-only option.); Pixelation filter (No source, and unsure it is an established named setting; reads as a generic description.); Target frame rate (Another name for the fps limit or frame cap setting.); Safe area (Screen-margin or HUD calibration, an interface option rather than a graphics setting.); Letterbox (Unsure it is a named menu setting rather than a display presentation or aspect-ratio effect; the article (Letter box) is a namesake.); Color space (A generic imaging concept; menus offer it rarely, mainly as part of HDR or console output settings, and I am unsure it is a PC game setting under this name.); Ray traced global illumination (A ray-traced variant of global illumination and ray tracing, both already covered by the scope; not a distinct entry.); Shader model (A GPU/API capability version, closer to a spec. The menu setting is shader quality, and the HLSL article does not show it is a setting.); Frame pacing (No source; it is mainly a performance property, and I am not sure it is an established PC menu setting.); Auto HDR (No source. It is a Windows/Xbox system-level feature, not a game video-menu option, and in-game HDR is a separate entry.); Shader cache (No source. It is mainly a driver setting or background engine process, and I am not sure of it as a game graphics option.)",
+   "verdict": "accept",
+   "when": "2026-12-25 11:47 UTC",
+   "why": "Intel latency feature offered in game menus, like Reflex."
+  }
+ ],
+ "XeSS Frame Generation": [
+  {
+   "of": "frame generation",
+   "outcome": "aliased to frame generation",
+   "run": "precision check 6/10, second sample 7/10; below 90%: every accepted line reviewed (47 more, 4 more flagged); flagged (rejected): Fluid motion frames (From memory: AMD's driver-app frame generation (AFMF), which is out of scope as a driver-only option.); Pixelation filter (No source, and unsure it is an established named setting; reads as a generic description.); Target frame rate (Another name for the fps limit or frame cap setting.); Safe area (Screen-margin or HUD calibration, an interface option rather than a graphics setting.); Letterbox (Unsure it is a named menu setting rather than a display presentation or aspect-ratio effect; the article (Letter box) is a namesake.); Color space (A generic imaging concept; menus offer it rarely, mainly as part of HDR or console output settings, and I am unsure it is a PC game setting under this name.); Ray traced global illumination (A ray-traced variant of global illumination and ray tracing, both already covered by the scope; not a distinct entry.); Shader model (A GPU/API capability version, closer to a spec. The menu setting is shader quality, and the HLSL article does not show it is a setting.); Frame pacing (No source; it is mainly a performance property, and I am not sure it is an established PC menu setting.); Auto HDR (No source. It is a Windows/Xbox system-level feature, not a game video-menu option, and in-game HDR is a separate entry.); Shader cache (No source. It is mainly a driver setting or background engine process, and I am not sure of it as a game graphics option.)",
+   "verdict": "alias",
+   "when": "2026-12-25 11:47 UTC",
+   "why": "Intel's version of frame generation."
+  }
+ ]
+}

@@ -1,0 +1,501 @@
+{
+ "AppFlowy": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:43 UTC",
+   "why": "AppFlowy is an open-source Notion-like workspace."
+  }
+ ],
+ "Backlog": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:43 UTC",
+   "why": "Backlog is Nulab's project management and issue tracking tool."
+  }
+ ],
+ "Bitrix24": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:43 UTC",
+   "why": "Bitrix24 is a team collaboration and project management platform."
+  }
+ ],
+ "Celoxis": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:43 UTC",
+   "why": "Celoxis is project management software."
+  }
+ ],
+ "Chanty": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:43 UTC",
+   "why": "Team chat app with task management."
+  }
+ ],
+ "Cisco Webex Teams": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:43 UTC",
+   "why": "Cisco's team chat app, formerly Cisco Spark; not video-calling-only."
+  }
+ ],
+ "Coda Brain": [
+  {
+   "first_why": "An AI search feature of Coda rather than a separate tool.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 11:43 UTC",
+   "why": "AI search feature of Coda, not a separate collaboration tool"
+  }
+ ],
+ "Convo": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:43 UTC",
+   "why": "Enterprise social and team collaboration app."
+  }
+ ],
+ "Element": [
+  {
+   "first_why": "Matrix client used by organisations, but also a general messenger.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:43 UTC",
+   "why": "Matrix client, formerly Riot, sold as team chat and collaboration for organisations"
+  }
+ ],
+ "Fizzy": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:43 UTC",
+   "why": "Fizzy is 37signals' kanban issue tracking tool."
+  }
+ ],
+ "Focalboard": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:43 UTC",
+   "why": "Focalboard is an open-source task board from Mattermost."
+  }
+ ],
+ "GanttProject": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:43 UTC",
+   "why": "GanttProject is a desktop project management app."
+  }
+ ],
+ "Gitea Issues": [
+  {
+   "first_why": "Code host issue feature; scope names only GitHub and GitLab examples.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:43 UTC",
+   "why": "Code host's named issue tracker, parallel to GitHub Issues in scope"
+  }
+ ],
+ "Glip": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:43 UTC",
+   "why": "Team messaging and tasks app, later RingCentral's."
+  }
+ ],
+ "HacknPlan": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:43 UTC",
+   "why": "HacknPlan is a project management tool for game developers."
+  }
+ ],
+ "Height": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:43 UTC",
+   "why": "Height was a project management and task tracking app, now defunct."
+  }
+ ],
+ "Hive": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:43 UTC",
+   "why": "Hive is a project management and collaboration platform."
+  }
+ ],
+ "Jira Service Management": [
+  {
+   "first_why": "Service desk product; may be separate from Jira or out of scope.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:43 UTC",
+   "why": "Separate Atlassian product; teams track requests and incidents as tickets"
+  }
+ ],
+ "Jira Work Management": [
+  {
+   "of": "Jira",
+   "outcome": "aliased to Jira",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-25 11:43 UTC",
+   "why": "Atlassian's business-team variant of Jira, formerly Jira Core."
+  }
+ ],
+ "KanbanFlow": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:43 UTC",
+   "why": "KanbanFlow is a task board app."
+  }
+ ],
+ "Kanbanchi": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:43 UTC",
+   "why": "Kanbanchi is a task board app for Google Workspace."
+  }
+ ],
+ "Kanbanize": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:43 UTC",
+   "why": "Kanbanize is a kanban project management tool, renamed Businessmap."
+  }
+ ],
+ "Kantata": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:43 UTC",
+   "why": "Kantata, formerly Mavenlink, is professional services project management software."
+  }
+ ],
+ "LeanKit": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:43 UTC",
+   "why": "LeanKit is a kanban board product, later Planview AgilePlace."
+  }
+ ],
+ "Nozbe": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:43 UTC",
+   "why": "Nozbe is a team task and project management app."
+  }
+ ],
+ "Nuclino": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:43 UTC",
+   "why": "Nuclino is a team workspace app."
+  }
+ ],
+ "Outline": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:43 UTC",
+   "why": "Outline is a team knowledge base and collaborative workspace."
+  }
+ ],
+ "Paymo": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:43 UTC",
+   "why": "Paymo is a project management and time tracking app."
+  }
+ ],
+ "Plane": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:43 UTC",
+   "why": "Plane is an open-source issue tracker and project management tool."
+  }
+ ],
+ "Planka": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:43 UTC",
+   "why": "Planka is an open-source kanban board."
+  }
+ ],
+ "Planview": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:43 UTC",
+   "why": "Planview is a project and portfolio management software vendor and suite."
+  }
+ ],
+ "Project Online": [
+  {
+   "first_why": "Microsoft's cloud Project Server; may be a Microsoft Project variant.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:43 UTC",
+   "why": "Distinct Microsoft cloud project and portfolio management service, separate from the Project desktop app"
+  }
+ ],
+ "Pumble": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:43 UTC",
+   "why": "Team chat app from the makers of Clockify."
+  }
+ ],
+ "Rally": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:43 UTC",
+   "why": "Rally is an agile project management tool."
+  }
+ ],
+ "Redbooth": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:43 UTC",
+   "why": "Redbooth, formerly Teambox, is a task and collaboration app."
+  }
+ ],
+ "Restyaboard": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:43 UTC",
+   "why": "Restyaboard is an open-source kanban board."
+  }
+ ],
+ "Revolt": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 11:43 UTC",
+   "why": "Discord-like community chat; Discord is ruled out."
+  }
+ ],
+ "Ryver": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:43 UTC",
+   "why": "Team chat app with built-in task boards."
+  }
+ ],
+ "Slite": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:43 UTC",
+   "why": "Slite is a team knowledge workspace app."
+  }
+ ],
+ "Sourcehut todo": [
+  {
+   "first_why": "todo.sr.ht is a code host ticket tracker; scope fit unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:43 UTC",
+   "why": "todo.sr.ht is SourceHut's named ticket tracker, parallel to GitHub Issues"
+  }
+ ],
+ "Taskade": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:43 UTC",
+   "why": "Taskade is a team task and workspace app."
+  }
+ ],
+ "Tasks.org": [
+  {
+   "first_why": "Mainly a personal to-do app; team use is marginal.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 11:43 UTC",
+   "why": "Personal open-source to-do app, not a team work tool"
+  }
+ ],
+ "TickTick": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:43 UTC",
+   "why": "TickTick is a to-do app with shared team lists and boards."
+  }
+ ],
+ "Troop Messenger": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:43 UTC",
+   "why": "Business team messaging app."
+  }
+ ],
+ "Twist": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:43 UTC",
+   "why": "Doist's threaded team chat app."
+  }
+ ],
+ "VersionOne": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:43 UTC",
+   "why": "VersionOne was an agile project management tool."
+  }
+ ],
+ "Vikunja": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:43 UTC",
+   "why": "Vikunja is an open-source task and project management app."
+  }
+ ],
+ "WeCom": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:43 UTC",
+   "why": "Tencent's workplace chat and collaboration app."
+  }
+ ],
+ "Zenhub": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:43 UTC",
+   "why": "Zenhub is a project management tool integrated with GitHub."
+  }
+ ],
+ "Zenkit": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:43 UTC",
+   "why": "Zenkit is a project management and task board app."
+  }
+ ],
+ "Zoho Cliq": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:43 UTC",
+   "why": "Zoho's team chat app."
+  }
+ ],
+ "Zoho Connect": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:43 UTC",
+   "why": "Zoho Connect is a team collaboration platform."
+  }
+ ],
+ "nTask": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 11:43 UTC",
+   "why": "nTask is a task and project management app."
+  }
+ ]
+}

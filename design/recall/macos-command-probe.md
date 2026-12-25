@@ -1,104 +1,54 @@
 # Head-recall probe: macos-command (Name a Mac-only Terminal command (one that ships with macOS and isn't standard on Linux))
 
-Head (24 probe answers with >= 1000 monthly Wikipedia views; probe written by claude-sonnet-5-5): 62% playable, bar 80%. All depths: 87 of 141 real probe answers are playable (62%); 53 only in the Inbox; 1 new ones added to the Inbox (0 more the judge was unsure of, not counted); 29 probe answers judged not members (out of scope or not real).
+Head (24 probe answers with >= 1000 monthly Wikipedia views; probe written by claude-sonnet-5-5): 71% playable, bar 80%. All depths: 137 of 140 real probe answers are playable (98%); 2 only in the Inbox; 1 new ones added to the Inbox (2 more the judge was unsure of, not counted); 28 probe answers judged not members (out of scope or not real).
 
 ## Misses by sub-kind
-- desktop, files and media: SplitForks, DeRez, Rez, ibtool, chflags
-- developer and diagnostic tools: instruments, heap, malloc_history, dyld_info, dsymutil, atos, codesign_allocate, swift-build, stringdups, vtool, bitcode_strip, nm, lsof, lipo-info, metal, top
-- disks, boot and backup: fsck_hfs, newfs_hfs, mount_apfs, newfs_apfs, fsck_apfs, hfs.util, apfs.util, diskarbitration, diskimages-helper
-- network: scselect, natpmp, mDNSResponder, netstat, arp, pfctl, ifconfig, traceroute6, wifivelocityd, nsupdate, sntp
-- security and management: certtool, sandbox-exec, kextcache, csreq, authopen, sudo_mdm, authorizationdb, openssl, requirement, keychain, trustd
-- services, users, logs and automation: dseditgroup, dscacheutil, dsconfigad, dsimport, createhomedir, sharing, osacompile, osalang, nicl, niutil, asystem, syslog, mcxquery, launchd
-- settings, power and system information: PlistBuddy, kextstat, atsutil, lsregister, mdmclient, machine, iostat
-- software, installation and kernel extensions: kextunload, mkbom, productsign, kextfind, kextutil, xar, pax, rosetta, installer_app, bom, mas
+- desktop, files and media: chflags
+- developer and diagnostic tools: nm, lsof, swift-build, lipo-info, metal, top
+- disks, boot and backup: diskarbitration, diskimages-helper
+- network: mDNSResponder, netstat, arp, pfctl, natpmp, ifconfig, traceroute6, wifivelocityd, nsupdate, sntp
+- security and management: sudo_mdm, authorizationdb, openssl, requirement, keychain, trustd
+- services, users, logs and automation: asystem, launchd
+- settings, power and system information: machine, iostat
+- software, installation and kernel extensions: pax, rosetta, installer_app, bom, mas
 
 ## Inbox only (rejected in play until promoted)
-- SplitForks
-- DeRez
-- Rez
-- ibtool
-- fsck_hfs
-- newfs_hfs
-- mount_apfs
-- newfs_apfs
-- fsck_apfs
-- hfs.util
-- apfs.util
-- PlistBuddy
-- kextstat
-- atsutil
-- lsregister
-- mdmclient
-- dseditgroup
-- dscacheutil
-- dsconfigad
-- dsimport
-- createhomedir
-- sharing
-- osacompile
-- osalang
-- nicl
-- niutil
 - asystem
-- syslog
-- mcxquery
-- scselect
-- natpmp
-- certtool
-- sandbox-exec
-- kextcache
-- csreq
-- authopen
 - sudo_mdm
-- kextunload
-- mkbom
-- productsign
-- kextfind
-- kextutil
-- instruments
-- heap
-- malloc_history
-- dyld_info
-- dsymutil
-- atos
-- codesign_allocate
-- swift-build
-- stringdups
-- vtool
-- bitcode_strip
 
 ## Judged
-- chflags (×1): not an answer: It is a standard BSD command, which the scope excludes even though Linux lacks it.
-- diskarbitration (×1): not an answer: Disk Arbitration is a macOS framework and daemon (diskarbitrationd), not a command.
-- diskimages-helper (×1): not an answer: It is an internal helper process of the DiskImages framework that users do not run as a command.
-- machine (×1): not an answer: machine is an old BSD command for printing the machine type, so it is not Apple-specific.
-- iostat (×1): not an answer: It is a standard Unix command also used on Linux.
-- launchd (×1): not an answer: It is the system daemon that users do not run as a command; launchctl is the command.
-- mDNSResponder (×1): not an answer: It is a daemon, not a command users run.
-- netstat (×1): not an answer: It is a standard Unix command also found on Linux.
-- arp (×1): not an answer: It is a standard Unix command also found on Linux.
-- pfctl (×1): not an answer: It is the control tool for OpenBSD's packet filter, a BSD command.
-- ifconfig (×1): not an answer: It is a standard Unix and BSD command also found on Linux.
-- traceroute6 (×1): not an answer: It is a standard networking command from BSD that also exists on Linux.
-- wifivelocityd (×1): not an answer: It is an Apple Wi-Fi daemon, not a command users run.
-- nsupdate (×1): not an answer: It is a cross-platform BIND utility.
-- sntp (×1): not an answer: It is a cross-platform client from the NTP distribution.
-- authorizationdb (×1): not an answer: It is a subcommand of security, not a command of its own.
-- openssl (×1): not an answer: It is a cross-platform tool that is standard on Linux.
-- requirement (×1): not an answer: It is a code-signing concept, and the related command is csreq.
-- keychain (×1): not an answer: Keychain is macOS's credential store, managed with the security command, not a shipped command.
+- chflags (×1): not an answer: It is a standard BSD command found across FreeBSD, OpenBSD and NetBSD, so it is not Apple-specific.
+- diskarbitration (×1): not an answer: DiskArbitration is a framework, and its daemon diskarbitrationd is not a command users run.
+- diskimages-helper (×1): not an answer: It is an internal helper process of the DiskImages framework, not a command users type.
+- machine (×1): not an answer: The machine command comes from BSD and also exists on other BSD systems, so it is not Apple-specific.
+- iostat (×1): not an answer: It is a standard Unix command also available on Linux.
+- launchd (×1): not an answer: It is the system's init daemon, which users control through launchctl rather than run as a command.
+- mDNSResponder (×1): not an answer: It is a background daemon, not a command users run.
+- netstat (×1): not an answer: It is a standard networking command also found on Linux.
+- arp (×1): not an answer: It is a standard networking command also found on Linux.
+- pfctl (×1): not an answer: It is the control tool for OpenBSD's packet filter, shared with other BSD systems.
+- natpmp (×1): **to the Inbox** (judge unsure) as natpmp (heisenbug): NAT-PMP is an Apple-designed protocol, but I cannot confirm a macOS command with this exact name.
+- ifconfig (×1): not an answer: It is a standard Unix networking command also available on Linux.
+- traceroute6 (×1): not an answer: It is a standard IPv6 networking command also found on BSD and Linux.
+- wifivelocityd (×1): not an answer: It is a background daemon, not a command users run.
+- nsupdate (×1): not an answer: It is a BIND utility that is standard on Linux.
+- sntp (×1): not an answer: It is the cross-platform client from the NTP reference distribution.
+- authorizationdb (×1): not an answer: It is a subcommand argument of the security tool, not a command of its own.
+- openssl (×1): not an answer: It is a cross-platform tool standard on Linux.
+- requirement (×1): not an answer: It is a code-signing concept handled by codesign and csreq, not a command.
+- keychain (×1): not an answer: Keychain is macOS's credential store, accessed from the shell through the security command.
 - trustd (×1): not an answer: It is a certificate trust daemon, not a command users run.
-- xar (×1): **to the Inbox** as xar (heisenbug): This archiver ships with macOS, underpins Apple's .pkg format and is not standard on Linux.
 - pax (×1): not an answer: It is a POSIX standard archive utility.
-- rosetta (×1): not an answer: Rosetta is Apple's binary translation layer, not a command users type.
-- installer_app (×1): not an answer: It refers to the Installer GUI app, whereas the command is installer.
-- bom (×1): not an answer: BOM is a file format handled by mkbom and lsbom, not a command.
-- mas (×1): not an answer: It is a third-party Mac App Store CLI that does not ship with macOS.
-- nm (×1): not an answer: It is a standard Unix symbol-listing command also found on Linux.
-- lsof (×1): not an answer: It is a cross-platform Unix utility that is standard on Linux too.
-- lipo-info (×1): the model's name 'lipo' is already in the bank: It is the lipo command with its -info flag, and the scope counts flagged forms as the base command.
-- metal (×1): not an answer: Apple's Metal shader compiler comes only with full Xcode and has no macOS command name of its own.
-- top (×1): not an answer: It is a cross-platform command that the scope explicitly excludes.
+- rosetta (×1): **to the Inbox** (judge unsure) as rosetta (race): Rosetta is mainly a translation layer, installed via softwareupdate, and I cannot confirm it counts as a command users type.
+- installer_app (×1): not an answer: This refers to the GUI Installer app rather than a Terminal command, which is named installer.
+- bom (×1): not an answer: BOM is a bill-of-materials file format, handled by lsbom and mkbom, not a command.
+- mas (×1): not an answer: It is a third-party Mac App Store CLI that does not ship with macOS, and the scope rules it out.
+- nm (×1): not an answer: It is a standard Unix symbol-listing tool that Linux also has.
+- lsof (×1): not an answer: It is a cross-platform Unix tool that is common on Linux.
+- swift-build (×1): **to the Inbox** as swift-build (heisenbug): It is Apple's Swift Package Manager build command, shipped in the Command Line Tools and not standard on Linux, matching the lldb ruling.
+- lipo-info (×1): the model's name 'lipo' is already in the bank: It is lipo with its -info flag, and the scope counts a base command with any flags.
+- metal (×1): not an answer: The Metal shader compiler comes with full Xcode and has no macOS command name of its own, running through xcrun.
+- top (×1): not an answer: The scope explicitly rules it out as cross-platform.
 
 ## Covered
 - open
@@ -120,6 +70,10 @@ Head (24 probe answers with >= 1000 monthly Wikipedia views; probe written by cl
 - GetFileInfo
 - afinfo
 - mdimport
+- SplitForks
+- DeRez
+- Rez
+- ibtool
 - diskutil
 - hdiutil
 - tmutil
@@ -127,6 +81,13 @@ Head (24 probe answers with >= 1000 monthly Wikipedia views; probe written by cl
 - nvram
 - fdesetup
 - asr
+- fsck_hfs
+- newfs_hfs
+- mount_apfs
+- newfs_apfs
+- fsck_apfs
+- hfs.util
+- apfs.util
 - drutil
 - defaults
 - caffeinate
@@ -137,11 +98,16 @@ Head (24 probe answers with >= 1000 monthly Wikipedia views; probe written by cl
 - scutil
 - systemsetup
 - ioreg
+- PlistBuddy
 - powermetrics
+- kextstat
 - vm_stat
 - hostinfo
+- atsutil
+- lsregister
 - ipconfig
 - purge
+- mdmclient
 - dot_clean
 - launchctl
 - osascript
@@ -150,11 +116,24 @@ Head (24 probe answers with >= 1000 monthly Wikipedia views; probe written by cl
 - shortcuts
 - sysadminctl
 - automator
+- dseditgroup
+- dscacheutil
+- dsconfigad
+- dsimport
+- createhomedir
+- sharing
+- osacompile
+- osalang
+- nicl
+- niutil
+- syslog
+- mcxquery
 - networksetup
 - airport
 - networkQuality
 - dns-sd
 - wdutil
+- scselect
 - nettop
 - security
 - codesign
@@ -164,15 +143,26 @@ Head (24 probe answers with >= 1000 monthly Wikipedia views; probe written by cl
 - profiles
 - systemkeychain
 - srm
+- certtool
+- sandbox-exec
+- kextcache
+- csreq
+- authopen
 - softwareupdate
 - installer
 - pkgutil
 - kextload
+- kextunload
 - kmutil
 - pkgbuild
 - productbuild
 - lsbom
+- mkbom
 - systemextensionsctl
+- productsign
+- kextfind
+- kextutil
+- xar
 - xcode-select
 - xcrun
 - xcodebuild
@@ -185,5 +175,15 @@ Head (24 probe answers with >= 1000 monthly Wikipedia views; probe written by cl
 - vmmap
 - leaks
 - xctrace
+- instruments
+- heap
+- malloc_history
 - spindump
+- dyld_info
+- dsymutil
+- atos
+- codesign_allocate
 - swift
+- stringdups
+- vtool
+- bitcode_strip

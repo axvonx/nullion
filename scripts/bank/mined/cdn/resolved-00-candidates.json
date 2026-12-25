@@ -1,0 +1,190 @@
+{
+ "cdn": [
+  {
+   "name": "unpkg",
+   "aliases": [],
+   "judge": "npe",
+   "why": "Public library CDN, in scope",
+   "n": [
+    1
+   ]
+  },
+  {
+   "name": "Google Hosted Libraries",
+   "aliases": [
+    "Google Ajax CDN"
+   ],
+   "judge": "leak",
+   "why": "Public library CDN, in scope",
+   "n": [
+    2
+   ]
+  },
+  {
+   "name": "Microsoft Ajax CDN",
+   "aliases": [
+    "ASP.NET Ajax CDN"
+   ],
+   "judge": "race",
+   "why": "Public library CDN, in scope",
+   "n": [
+    3
+   ]
+  },
+  {
+   "name": "BootstrapCDN",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Public library CDN, in scope",
+   "n": [
+    4
+   ]
+  },
+  {
+   "name": "RawGit",
+   "aliases": [],
+   "judge": "race",
+   "why": "Defunct library CDN, in scope",
+   "n": [
+    5
+   ]
+  },
+  {
+   "name": "CoralCDN",
+   "aliases": [
+    "Coral Content Distribution Network",
+    "Coral Cache"
+   ],
+   "judge": "heisenbug",
+   "why": "Defunct free CDN, in scope",
+   "n": [
+    6
+   ]
+  },
+  {
+   "name": "Google Global Cache",
+   "aliases": [
+    "GGC"
+   ],
+   "judge": "race",
+   "why": "Documented in-house cache network",
+   "n": [
+    7
+   ]
+  },
+  {
+   "name": "Steam content servers",
+   "aliases": [
+    "Steam",
+    "Steam CDN"
+   ],
+   "judge": "race",
+   "why": "In-house CDN, in scope",
+   "n": [
+    8
+   ]
+  },
+  {
+   "name": "Apple CDN",
+   "aliases": [
+    "Apple Content Delivery Network"
+   ],
+   "judge": "race",
+   "why": "In-house CDN, in scope",
+   "n": [
+    9
+   ]
+  },
+  {
+   "name": "StackPath",
+   "aliases": [],
+   "judge": "race",
+   "why": "Former commercial CDN provider",
+   "n": [
+    10
+   ]
+  },
+  {
+   "name": "Speedera",
+   "aliases": [
+    "Speedera Networks"
+   ],
+   "judge": "heisenbug",
+   "why": "Defunct CDN, in scope",
+   "n": [
+    11
+   ]
+  },
+  {
+   "name": "Digital Island",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Defunct CDN, in scope",
+   "n": [
+    12
+   ]
+  },
+  {
+   "name": "Yandex CDN",
+   "aliases": [
+    "Yandex Cloud CDN"
+   ],
+   "judge": "race",
+   "why": "Cloud CDN product, in scope",
+   "n": [
+    13
+   ]
+  },
+  {
+   "name": "GlobalConnect",
+   "aliases": [
+    "GlobalConnect CDN"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Telecom; CDN offering uncertain",
+   "n": [
+    14
+   ]
+  },
+  {
+   "name": "NYI FTW",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Only a CDN-detection registry line",
+   "n": [
+    15
+   ]
+  },
+  {
+   "name": "Naver CDN",
+   "aliases": [
+    "Naver Cloud CDN"
+   ],
+   "judge": "heisenbug",
+   "why": "Naver sells CDN service",
+   "n": [
+    16
+   ]
+  },
+  {
+   "name": "Broadpeak",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Known video CDN vendor",
+   "n": [
+    17
+   ]
+  },
+  {
+   "name": "Velocix",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Known CDN vendor",
+   "n": [
+    18
+   ]
+  }
+ ]
+}

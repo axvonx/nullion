@@ -80,13 +80,6 @@
    "when": "2026-12-24"
   }
  ],
- "Coda Brain": [
-  {
-   "source": "model memory",
-   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
-   "when": "2026-12-24"
-  }
- ],
  "Convo": [
   {
    "source": "model memory",
@@ -244,14 +237,14 @@
    "when": "2026-12-24"
   }
  ],
- "Jira Service Management": [
+ "Jira": [
   {
    "source": "model memory",
    "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
    "when": "2026-12-24"
   }
  ],
- "Jira Work Management": [
+ "Jira Service Management": [
   {
    "source": "model memory",
    "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
@@ -418,13 +411,6 @@
    "when": "2026-12-24"
   }
  ],
- "Revolt": [
-  {
-   "source": "model memory",
-   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
-   "when": "2026-12-24"
-  }
- ],
  "Ryver": [
   {
    "source": "model memory",
@@ -447,13 +433,6 @@
   }
  ],
  "Taskade": [
-  {
-   "source": "model memory",
-   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
-   "when": "2026-12-24"
-  }
- ],
- "Tasks.org": [
   {
    "source": "model memory",
    "via": "pipeline.py recall (claude-sonnet-5-5's probe)",

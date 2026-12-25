@@ -1,0 +1,102 @@
+{
+ "Actroid": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real Japanese android line (Kokoro/Osaka Univ.), listed on Humanoid robot page; race fits."
+ },
+ "Kiva": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real Kiva warehouse robots (Amazon Robotics); named in the scope's sub-kinds; race fits."
+ },
+ "REMUS": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real REMUS AUV line (Woods Hole/Hydroid), named underwater research vehicle; deep tier plausible."
+ },
+ "Scooba": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real iRobot floor-washing robot brand, like Braava; race is plausible."
+ },
+ "Unimate": {
+  "member": true,
+  "tier_ok": true,
+  "why": "First industrial robot, in Robot Hall of Fame; the scope lists it as a leak-tier example."
+ },
+ "Stanford Cart": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Historic research robot named in scope; heisenbug is the scope's own tier."
+ },
+ "Dante II": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real CMU eight-legged volcano-exploring robot (1994); obscure, so heisenbug fits."
+ },
+ "YAM": {
+  "member": true,
+  "tier_ok": true,
+  "why": "I2RT YAM is a real robot arm, listed in mujoco_menagerie; very obscure."
+ },
+ "Flexiv Rizon": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real Flexiv Rizon industrial arm line in mujoco_menagerie; obscure."
+ },
+ "HOAP": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Fujitsu HOAP humanoid robot line, listed on Humanoid robot page; obscure."
+ },
+ "ROBODOC": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real surgical orthopedic robot (Integrated Surgical Systems), medical robot kind; race fits."
+ },
+ "ANYmal": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Real ANYbotics quadruped, well known in robotics; but not nearly as known as Spot or Atlas, so leak is too common and race fits better."
+ },
+ "Berkeley Humanoid": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real research humanoid from UC Berkeley, listed in mujoco_menagerie; deep tier."
+ },
+ "LORAX": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real Space robots category article (Lunar Orbital Robotic Assembly eXperiment? a built robot); obscure, so heisenbug fits."
+ },
+ "Spot": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Boston Dynamics Spot, listed in scope as an off-by-one example; npe is plausible but fits close."
+ },
+ "WidowX": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real Trossen WidowX robot arm line, in mujoco_menagerie; race plausible."
+ },
+ "VIPER": {
+  "member": true,
+  "tier_ok": true,
+  "why": "NASA's VIPER lunar rover was built (though cancelled in 2024), and it is a rover; unsure of finishing status, obscure tier fits."
+ },
+ "Hilare": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real LAAS-CNRS mobile research robot (1977), historic; heisenbug fits."
+ },
+ "Zhurong": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real Chinese Mars rover (2021), individual rover; tier is plausible, though it could be race."
+ },
+ "Elmer and Elsie": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Grey Walter's real tortoise robots (1948), historic research machines; deep tier plausible."
+ }
+}

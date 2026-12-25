@@ -1,0 +1,102 @@
+{
+ "Axosoft": {
+  "member": true,
+  "why": "Real issue tracker/project tool (OnTime), listed in PM and issue-tracker comparisons.",
+  "tier_ok": true
+ },
+ "Wunderlist": {
+  "member": true,
+  "why": "Defunct task management app, in Wikipedia task/PM categories. Task-tracking tool; tier leak plausible.",
+  "tier_ok": true
+ },
+ "MetaTeam": {
+  "member": true,
+  "why": "Altova MetaTeam, a team collaboration/project tool listed in collaborative software list.",
+  "tier_ok": true
+ },
+ "Gitter": {
+  "member": true,
+  "why": "Developer team chat app (GitLab/Matrix), team chat counts. Race tier plausible.",
+  "tier_ok": true
+ },
+ "RationalPlan": {
+  "member": true,
+  "why": "Project management software in Wikipedia category and comparison.",
+  "tier_ok": true
+ },
+ "PLANTA Project": {
+  "member": true,
+  "why": "Project management software in category and comparison; alias PLANTA is a short abbreviation of the entry.",
+  "tier_ok": true
+ },
+ "SOGo": {
+  "member": false,
+  "why": "Groupware centered on email, calendar and contacts; not project/task tracking or team chat. Source line stresses mail/calendar compatibility.",
+  "tier_ok": false
+ },
+ "phpGroupWare": {
+  "member": true,
+  "why": "Groupware listed in the project management comparison; includes project and task tracking.",
+  "tier_ok": true
+ },
+ "Cisco Webex Teams": {
+  "member": true,
+  "why": "Real team collaboration/chat app (later Webex App); not video-only, from memory but certain it exists. Race tier plausible.",
+  "tier_ok": true
+ },
+ "NetPoint": {
+  "member": true,
+  "why": "Microsoft-based PM software listed in PM category and comparison.",
+  "tier_ok": true
+ },
+ "Symphony": {
+  "member": true,
+  "why": "Symphony Communication, a secure team messaging/collaboration platform in collaborative software categories.",
+  "tier_ok": true
+ },
+ "Twproject": {
+  "member": true,
+  "why": "Project management software in category and comparison.",
+  "tier_ok": true
+ },
+ "Zulip": {
+  "member": true,
+  "why": "Team chat app, named in spec as a race example.",
+  "tier_ok": true
+ },
+ "OmniPlan": {
+  "member": true,
+  "why": "Project management app for Apple platforms, in category and comparison.",
+  "tier_ok": true
+ },
+ "Elium": {
+  "member": true,
+  "why": "Collaborative knowledge-sharing wiki/workspace listed in collaborative software list; team workspace.",
+  "tier_ok": true
+ },
+ "LibrePlan": {
+  "member": true,
+  "why": "Open-source project management web app in categories and comparison.",
+  "tier_ok": true
+ },
+ "SAP StreamWork": {
+  "member": true,
+  "why": "Defunct SAP team collaboration and decision-making tool in collaborative software categories.",
+  "tier_ok": true
+ },
+ "EGroupware": {
+  "member": true,
+  "why": "Collaboration suite with project management, listed in PM comparison as eGroupWare.",
+  "tier_ok": true
+ },
+ "Azure DevOps": {
+  "member": true,
+  "why": "Microsoft's work tracking/boards and PM platform, in PM and task management categories (TFS/VSTS are its earlier names). Fairly known, so tier npe/leak better than plain NPE but acceptable.",
+  "tier_ok": true
+ },
+ "PHProjekt": {
+  "member": true,
+  "why": "Project management/groupware software in category and comparison.",
+  "tier_ok": true
+ }
+}

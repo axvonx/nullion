@@ -1,0 +1,793 @@
+{
+ "software-company": [
+  {
+   "name": "Agatsuma Entertainment",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Toy maker's game publishing arm"
+  },
+  {
+   "name": "Apogee Software",
+   "aliases": [
+    "Apogee Entertainment"
+   ],
+   "judge": "race",
+   "why": "Known shareware game publisher"
+  },
+  {
+   "name": "K2",
+   "aliases": [
+    "K2 LLC"
+   ],
+   "judge": "heisenbug",
+   "why": "Japanese game developer"
+  },
+  {
+   "name": "Skybound Game Studios",
+   "aliases": [
+    "Skybound Games"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Game arm, no source line"
+  },
+  {
+   "name": "Towa Chiki",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Software focus uncertain"
+  },
+  {
+   "name": "Wemade Max",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Korean game company"
+  },
+  {
+   "name": "2K Australia",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Game development studio"
+  },
+  {
+   "name": "2K China",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Game development studio"
+  },
+  {
+   "name": "2K Czech",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Game development studio"
+  },
+  {
+   "name": "2K Los Angeles",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Game studio"
+  },
+  {
+   "name": "2K Marin",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Game development studio"
+  },
+  {
+   "name": "Activision Blizzard",
+   "aliases": [],
+   "judge": "npe",
+   "why": "Major game publisher"
+  },
+  {
+   "name": "BBC Multimedia",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Broadcaster's software label"
+  },
+  {
+   "name": "Bit Corporation",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Made games and consoles"
+  },
+  {
+   "name": "Blizzard Albany",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Blizzard game studio"
+  },
+  {
+   "name": "Blizzard Boston",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Blizzard game studio"
+  },
+  {
+   "name": "Capcom Vancouver",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Game development studio"
+  },
+  {
+   "name": "Eidos Hungary",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Game development studio"
+  },
+  {
+   "name": "Electronic Arts Victor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "EA's Japanese game venture"
+  },
+  {
+   "name": "Fox Video Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Named game publishing label"
+  },
+  {
+   "name": "KISS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Japanese game software brand"
+  },
+  {
+   "name": "Marigul Management",
+   "aliases": [
+    "Marigul"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Managed and funded game developers"
+  },
+  {
+   "name": "Paradox Development Studio",
+   "aliases": [],
+   "judge": "race",
+   "why": "Grand strategy game developer"
+  },
+  {
+   "name": "Paramount Digital Entertainment",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Mixed games and online content"
+  },
+  {
+   "name": "PlayStation Studios",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Sony's game software studios"
+  },
+  {
+   "name": "Square Enix Montreal",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Game development studio"
+  },
+  {
+   "name": "Sunsoft",
+   "aliases": [
+    "Sun Corporation"
+   ],
+   "judge": "race",
+   "why": "Named game publishing brand"
+  },
+  {
+   "name": "Tokyo Laboratory",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Obscure; little known about firm"
+  },
+  {
+   "name": "Traveller's Tales",
+   "aliases": [],
+   "judge": "race",
+   "why": "Game developer, Lego titles"
+  },
+  {
+   "name": "WB Games Boston",
+   "aliases": [
+    "Turbine"
+   ],
+   "judge": "heisenbug",
+   "why": "Named game studio, formerly Turbine"
+  },
+  {
+   "name": "WB Games Montréal",
+   "aliases": [
+    "WB Games Montreal"
+   ],
+   "judge": "heisenbug",
+   "why": "Named game studio"
+  },
+  {
+   "name": "WB Games New York",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Named game studio"
+  },
+  {
+   "name": "Activision Blizzard",
+   "aliases": [],
+   "judge": "npe",
+   "why": "Major game publisher"
+  },
+  {
+   "name": "Compiere",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Open-source ERP vendor"
+  },
+  {
+   "name": "OTRS AG",
+   "aliases": [
+    "OTRS"
+   ],
+   "judge": "heisenbug",
+   "why": "Help desk software vendor"
+  },
+  {
+   "name": "Yodlee",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "Software platform or data service"
+  },
+  {
+   "name": "Zammad",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Help desk software company"
+  },
+  {
+   "name": "SuccessFactors",
+   "aliases": [
+    "SAP SuccessFactors"
+   ],
+   "judge": "race",
+   "why": "HR software vendor, SAP-owned"
+  },
+  {
+   "name": "Kronos Incorporated",
+   "aliases": [
+    "Kronos"
+   ],
+   "judge": "race",
+   "why": "Workforce management software vendor"
+  },
+  {
+   "name": "Argus Press Software",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Software label of print publisher"
+  },
+  {
+   "name": "Dinamic Software",
+   "aliases": [
+    "Dinamic"
+   ],
+   "judge": "heisenbug",
+   "why": "Spanish game developer"
+  },
+  {
+   "name": "Faster Than Light",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Small ZX Spectrum game label"
+  },
+  {
+   "name": "funk",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Listed publisher; identity unclear"
+  },
+  {
+   "name": "Home Entertainment Suppliers",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Distributor that also published games"
+  },
+  {
+   "name": "SIMS Co., Ltd.",
+   "aliases": [
+    "SIMS Co."
+   ],
+   "judge": "heisenbug",
+   "why": "Japanese game developer"
+  },
+  {
+   "name": "Spike Chunsoft",
+   "aliases": [],
+   "judge": "race",
+   "why": "Japanese game developer and publisher"
+  },
+  {
+   "name": "Square Enix",
+   "aliases": [],
+   "judge": "npe",
+   "why": "Major game publisher"
+  },
+  {
+   "name": "Vivarium Inc.",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Japanese game developer, Seaman"
+  },
+  {
+   "name": "Apogee Software",
+   "aliases": [
+    "Apogee"
+   ],
+   "judge": "race",
+   "why": "Shareware game publisher"
+  },
+  {
+   "name": "Electronic Arts Square",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Short-lived EA joint venture"
+  },
+  {
+   "name": "Electronic Arts Victor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Short-lived EA joint venture"
+  },
+  {
+   "name": "Natsume Atari",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Japanese game developer"
+  },
+  {
+   "name": "Square Electronic Arts",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Game publishing joint venture"
+  },
+  {
+   "name": "Vivarium",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Japanese game developer"
+  },
+  {
+   "name": "Acclaim Studios Austin",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Named game studio"
+  },
+  {
+   "name": "Double Helix Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Named game studio"
+  },
+  {
+   "name": "Behaviour Santiago",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Named game studio"
+  },
+  {
+   "name": "Midway Studios – Newcastle",
+   "aliases": [
+    "Midway Studios Newcastle"
+   ],
+   "judge": "heisenbug",
+   "why": "Named game studio"
+  },
+  {
+   "name": "NetEase",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Mainly a game company"
+  },
+  {
+   "name": "Rockstar Dundee",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Named game studio"
+  },
+  {
+   "name": "Ubisoft Leamington",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Named game studio"
+  },
+  {
+   "name": "Wargaming Chicago-Baltimore",
+   "aliases": [
+    "Day 1 Studios",
+    "Meyer/Glass Interactive",
+    "Wargaming West Corporation"
+   ],
+   "judge": "heisenbug",
+   "why": "Named game studio"
+  },
+  {
+   "name": "Wargaming Seattle",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Named game studio"
+  },
+  {
+   "name": "Compiere",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "ERP software vendor"
+  },
+  {
+   "name": "Kuali",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Foundation turned company"
+  },
+  {
+   "name": "Aonix",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Developer tool vendor"
+  },
+  {
+   "name": "Bantam Software",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Software publishing imprint"
+  },
+  {
+   "name": "Gemini Marketing",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Unclear whether software firm"
+  },
+  {
+   "name": "Melody Hall Publishing Corp.",
+   "aliases": [
+    "Melody Hall",
+    "Melody Hall Publishing"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Obscure publisher, focus unclear"
+  },
+  {
+   "name": "Psygnosis",
+   "aliases": [],
+   "judge": "race",
+   "why": "Well-known game publisher"
+  },
+  {
+   "name": "Ram-Tek",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Identity unclear"
+  },
+  {
+   "name": "SICOS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Identity unclear"
+  },
+  {
+   "name": "Tasc",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Identity unclear"
+  },
+  {
+   "name": "Walt Disney Computer Software",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Disney's software publisher"
+  },
+  {
+   "name": "Climax Entertainment",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Japanese game developer"
+  },
+  {
+   "name": "DeNA",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "Mobile games versus online services"
+  },
+  {
+   "name": "Game Studio",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Real studio, generic name"
+  },
+  {
+   "name": "Codeanywhere",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Cloud IDE, service-like"
+  },
+  {
+   "name": "16 Blitz",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Identity unclear"
+  },
+  {
+   "name": "Apogee Software",
+   "aliases": [
+    "Apogee"
+   ],
+   "judge": "race",
+   "why": "Shareware game publisher"
+  },
+  {
+   "name": "Geoff. Brayford & Associates",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Evidence unverified, focus unclear"
+  },
+  {
+   "name": "Smash16",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "May be a label"
+  },
+  {
+   "name": "Cognetics",
+   "aliases": [
+    "Cognetics Corporation"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Possibly consultancy"
+  },
+  {
+   "name": "Europress Software",
+   "aliases": [
+    "EuroPress Publications"
+   ],
+   "judge": "heisenbug",
+   "why": "Software publisher"
+  },
+  {
+   "name": "Kixx",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Budget reissue label"
+  },
+  {
+   "name": "Philips Interactive Media",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Philips software publishing subsidiary"
+  },
+  {
+   "name": "The Hit Squad",
+   "aliases": [
+    "Hit Squad"
+   ],
+   "judge": "heisenbug",
+   "why": "Ocean's budget game label"
+  },
+  {
+   "name": "Advanced Learning Technology",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Only a registry publisher credit"
+  },
+  {
+   "name": "Boone Corporation",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Obscure Apple II publisher credit"
+  },
+  {
+   "name": "David Data",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Obscure Apple II publisher credit"
+  },
+  {
+   "name": "Focus Media",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Ambiguous name, thin evidence"
+  },
+  {
+   "name": "Highlands Computer Services",
+   "aliases": [
+    "Highlands Computers"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Software focus unconfirmed"
+  },
+  {
+   "name": "L & S Computerware",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Crossword Magic's software publisher"
+  },
+  {
+   "name": "Leland Corporation",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Arcade maker, hardware and games"
+  },
+  {
+   "name": "MarshWare",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Only a registry publisher credit"
+  },
+  {
+   "name": "Methods and Solutions",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Only a registry publisher credit"
+  },
+  {
+   "name": "Micro Learn",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Only a registry publisher credit"
+  },
+  {
+   "name": "Micro Magic",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Ambiguous name, thin evidence"
+  },
+  {
+   "name": "Microcomputer Workshops Courseware",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Educational courseware publisher"
+  },
+  {
+   "name": "Micrograms Publishing",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "May be mainly print publisher"
+  },
+  {
+   "name": "Micromax",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Name collides with phone maker"
+  },
+  {
+   "name": "Mind Systems",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Only a registry publisher credit"
+  },
+  {
+   "name": "Queue, Inc.",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Educational software publisher"
+  },
+  {
+   "name": "Ritam Corporation",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Made Monty Plays Scrabble"
+  },
+  {
+   "name": "Riverbank Software",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Obscure Apple II publisher credit"
+  },
+  {
+   "name": "Simulations Canada",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Computer wargame publisher"
+  },
+  {
+   "name": "Strategic Games Publications",
+   "aliases": [
+    "SPG"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Software versus tabletop focus unclear"
+  },
+  {
+   "name": "Victoria Learning Systems",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Only a registry publisher credit"
+  },
+  {
+   "name": "WINGS for Learning",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Educational software publisher"
+  },
+  {
+   "name": "GT Software",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Identity of firm unclear"
+  },
+  {
+   "name": "GiliSoft",
+   "aliases": [
+    "Gili Soft"
+   ],
+   "judge": "heisenbug",
+   "why": "Desktop utility software maker"
+  },
+  {
+   "name": "Reed Software",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Only a registry publisher credit"
+  },
+  {
+   "name": "Argon Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Obscure Apple II publisher credit"
+  },
+  {
+   "name": "Progame",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Only a registry publisher credit"
+  },
+  {
+   "name": "Starcraft",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Japanese publisher; collides with game"
+  }
+ ]
+}

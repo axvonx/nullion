@@ -169,11 +169,93 @@ Bit Flip:
 | search | pending |  |
 | report | pending |  |
 
+## macos-command
+_Name a Mac-only Terminal command (one that ships with macOS and isn't standard on Linux)_
+
+Works on my machine:
+- [ ] caffeinate
+- [ ] say
+- [ ] pbcopy
+- [ ] mdfind
+- [ ] other: 
+
+Bit Flip:
+- [ ] SafeEjectGPU
+- [ ] wait4path
+- [ ] SystemStarter
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 27 |
+| harvest | done | 7 |
+| filter | done | 70 |
+| compare | done | 0 |
+| escalate | done | 10 |
+| merge | done | 25 |
+| aliases | done | 17 |
+| recall | failed | 37 |
+| links | pending |  |
+| precision | pending |  |
+| search | pending |  |
+| report | pending |  |
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-12-25 11:44 UTC (Sonnet; its 4 unsure to Opus, which answered 2; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (50): SplitForks, DeRez, Rez, ibtool, fsck_hfs, newfs_hfs, mount_apfs, newfs_apfs, fsck_apfs, hfs.util, apfs.util, PlistBuddy, kextstat, atsutil, lsregister, mdmclient, dseditgroup, dscacheutil, dsconfigad, dsimport, createhomedir, sharing, osacompile, osalang, nicl, niutil, syslog, mcxquery, scselect, certtool, sandbox-exec, kextcache, csreq, authopen, kextunload, mkbom, productsign, kextfind, kextutil, instruments, heap, malloc_history, dyld_info, dsymutil, atos, codesign_allocate, stringdups, vtool, bitcode_strip, xar.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/macos-command.md: 2.
+- Left for you in the Inbox: 2 (2 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+## macos-command
+_Name a Mac-only Terminal command (one that ships with macOS and isn't standard on Linux)_
+
+Works on my machine:
+- [ ] caffeinate
+- [ ] say
+- [ ] pbcopy
+- [ ] mdfind
+- [ ] other: 
+
+Bit Flip:
+- [ ] SafeEjectGPU
+- [ ] wait4path
+- [ ] SystemStarter
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 27 |
+| harvest | done | 7 |
+| filter | done | 70 |
+| compare | done | 0 |
+| escalate | done | 10 |
+| merge | done | 25 |
+| aliases | done | 19 |
+| recall | failed | 32 |
+| links | done | 0 |
+| precision | pending |  |
+| search | done | 1 |
+| report | pending |  |
+
 ## Pipeline report
 
-Generated 2026-12-25 06:44 UTC by scripts/bank/pipeline.py (stages built by pipeline v1). Status stays `draft`: approval is the owner's call.
+Generated 2026-12-25 11:49 UTC by scripts/bank/pipeline.py (stages built by pipeline v1). Status stays `draft`: approval is the owner's call.
 
-**INCOMPLETE RUN: stage recall failed: GATE FAILED: head recall: head 15/24 well-known probe answers playable (62%, bar 80% for claude-sonnet-5-5); all depths 87/141 (62%); 53 Inbox-only, 1 added to the Inbox; misses: SplitForks, DeRez, Rez, ibtool, fsck_hfs, newfs_hfs, mount_apfs, newfs_apfs, fsck_apfs, hfs.util, apfs.util, PlistBuddy .**
+**INCOMPLETE RUN: stage recall failed: GATE FAILED: head recall: head 17/24 well-known probe answers playable (71%, bar 80% for claude-sonnet-5-5); all depths 137/140 (98%); 2 Inbox-only, 1 added to the Inbox; misses: asystem, sudo_mdm, natpmp, rosetta, swift-build, lipo-info (design/recall/macos-command-probe.md): below 80%; promote the**
 
 Needs a human look:
 - scripts/bank/plans/macos-command.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)
@@ -185,9 +267,9 @@ Needs a human look:
 |---|---|---|
 | filter kept | PASS | pass A kept 116, pass B kept 96 of 1363 harvested lines |
 | obvious coverage | PASS | 24/24 obvious answers accepted |
-| head recall | FAIL | head 15/24 well-known probe answers playable (62%, bar 80% for claude-sonnet-5-5); all depths 87/141 (62%); 53 Inbox-only, 1 added to the Inbox; misses: SplitForks, DeRez, Rez, ibtool, fsck_hfs, newfs_hfs, mount_apfs, newfs_apfs, fsck_apfs, hfs.util, apfs.util, PlistBuddy ... (design/recall/macos-command-probe.md): below 80%; promote the Inbox lines into tiers (or fix the plan's sources), then rerun with --from recall |
-| answer count | PASS | 119 tiered answers (roadmap admission test: at least 40) |
-| overlap with existing categories | WARN | unix-command: 69/119 (58%) already score there, e.g. diskutil, open, pbcopy, say, airport (a near-duplicate day: keep it only as a deliberate narrower or sibling category) |
+| head recall | FAIL | head 17/24 well-known probe answers playable (71%, bar 80% for claude-sonnet-5-5); all depths 137/140 (98%); 2 Inbox-only, 1 added to the Inbox; misses: asystem, sudo_mdm, natpmp, rosetta, swift-build, lipo-info (design/recall/macos-command-probe.md): below 80%; promote the Inbox lines into tiers (or fix the plan's sources), then rerun with --from recall |
+| answer count | PASS | 169 tiered answers (roadmap admission test: at least 40) |
+| overlap with existing categories | WARN | unix-command: 70/169 (41%) already score there, e.g. diskutil, open, pbcopy, say, airport (a near-duplicate day: keep it only as a deliberate narrower or sibling category) |
 | picks (owner) | PASS | 1 Bit Flip, 0 Works on my machine in the file; approval needs exactly 1 Bit Flip (Works on my machine: none or more): choose from the shortlists below |
 | source kinds the card promises | PASS | every promised kind has a source, or the card promises none |
 
@@ -198,14 +280,14 @@ Needs a human look:
 | Off-by-one | 4 | 4 |
 | Works on my machine | 0 | 0 |
 | Null pointer exception | 15 | 15 |
-| Memory leak | 22 | 22 |
-| Race condition | 40 | 40 |
-| Heisenbug | 37 | 37 |
+| Memory leak | 23 | 23 |
+| Race condition | 55 | 55 |
+| Heisenbug | 71 | 71 |
 | Bit Flip | 1 | 0 |
 
-Inbox (never accepted in play): 54.
+Inbox (never accepted in play): 5.
 
-Source gaps (report only, adopting a source is the owner's call): 85 listed answers the bank lacks; 20 proposed sources exist (design/source-audit/macos-command.md).
+Source gaps (report only, adopting a source is the owner's call): 34 listed answers the bank lacks; 20 proposed sources exist (design/source-audit/macos-command.md).
 
 ### Preliminary picks (confirm or swap)
 
@@ -250,8 +332,8 @@ Bit Flip:
 | compare | done | 0 |
 | escalate | done | 10 |
 | merge | done | 25 |
-| aliases | done | 17 |
-| recall | failed | 37 |
+| aliases | done | 19 |
+| recall | failed | 27 |
 | links | pending |  |
 | precision | pending |  |
 | search | pending |  |

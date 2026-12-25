@@ -1,0 +1,184 @@
+# Head-recall probe: software-company (Name a company known mainly for its software)
+
+Head (74 probe answers with >= 1000 monthly Wikipedia views; probe written by claude-sonnet-5-5): 58% playable, bar 80%. All depths: 93 of 161 real probe answers are playable (58%); 68 only in the Inbox; 0 new ones added to the Inbox (1 more the judge was unsure of, not counted); 6 probe answers judged not members (out of scope or not real).
+
+## Misses by sub-kind
+- consumer and desktop software makers: Avast, Kaspersky, Nuance, Ashton-Tate, MicroPro, Software Publishing Corporation, Xtree Company, Roxio, Macromedia, Quark, Aldus, Dropbox
+- developer tool vendors: GitLab, Docker, HashiCorp, Postman, Sublime HQ, Metrowerks, Rational Software, Embarcadero, Delphi Developers, Digitalk, Symantec Think, Lattice Inc, Microway, Absoft, Green Hills Software, Parasoft, Zortech, Macromedia Dev, Perforce, Sonatype, Telerik, ActiveState, Turbo Pascal, Kodak
+- enterprise and business software vendors: Snowflake, Splunk, Informatica, Sybase, Informix, Veritas Software, Citrix, Palantir, Tableau, MongoDB, BMC Software, Cognos, Business Objects, Tibco, MicroStrategy, Teradata, Great Plains Software
+- game studios and publishers: Magnetic Scrolls, Papyrus Design Group
+- operating system, open-source and embedded software vendors: Wind River, Be Inc, Mandriva, MontaVista, Lynx Software Technologies, Mentor Graphics, Enea, Express Logic, Accelerated Technology, Integrated Systems Inc, Cygnus Solutions, Turbolinux, Slackware Linux Inc, MySQL AB, Sleepycat Software, Trolltech, VA Linux, Corel Linux, Linuxcare, Digital Research Europe
+
+## Inbox only (rejected in play until promoted)
+- Avast
+- Kaspersky
+- Nuance
+- Ashton-Tate
+- MicroPro
+- Software Publishing Corporation
+- Xtree Company
+- Roxio
+- Macromedia
+- Quark
+- Aldus
+- Snowflake
+- Splunk
+- Informatica
+- Sybase
+- Informix
+- Veritas Software
+- Citrix
+- Palantir
+- Tableau
+- MongoDB
+- BMC Software
+- Cognos
+- Business Objects
+- Tibco
+- MicroStrategy
+- Teradata
+- Great Plains Software
+- GitLab
+- Docker
+- HashiCorp
+- Postman
+- Sublime HQ
+- Metrowerks
+- Rational Software
+- Embarcadero
+- Delphi Developers
+- Digitalk
+- Symantec Think
+- Lattice Inc
+- Microway
+- Absoft
+- Green Hills Software
+- Parasoft
+- Zortech
+- Macromedia Dev
+- Perforce
+- Sonatype
+- Telerik
+- ActiveState
+- Wind River
+- Be Inc
+- Mandriva
+- MontaVista
+- Lynx Software Technologies
+- Mentor Graphics
+- Enea
+- Express Logic
+- Accelerated Technology
+- Integrated Systems Inc
+- Cygnus Solutions
+- Turbolinux
+- Slackware Linux Inc
+- MySQL AB
+- Sleepycat Software
+- Trolltech
+- Magnetic Scrolls
+- Papyrus Design Group
+
+## Judged
+- Dropbox (×1): not an answer: It is known mainly for its online file storage and sync service, which the scope rules out.
+- Turbo Pascal (×1): not an answer: It is a Borland product, not a company.
+- Kodak (×1): not an answer: It is known mainly for film, cameras and imaging hardware.
+- VA Linux (×1): not an answer: VA Linux Systems was known mainly for selling Linux servers and workstations, so it is a hardware-first firm.
+- Corel Linux (×1): not an answer: It is Corel's Linux distribution, a product rather than a company.
+- Linuxcare (×1): not an answer: It was known mainly as a Linux support and consulting firm, and service firms are out.
+- Digital Research Europe (×1): **to the Inbox** (judge unsure) as Digital Research Europe (heisenbug): It appears to be Digital Research's European arm, but I cannot confirm it counts as a distinct named software maker.
+
+## Covered
+- Microsoft
+- Adobe
+- Lotus
+- Corel
+- Symantec
+- WordPerfect Corporation
+- Intuit
+- McAfee
+- Norton
+- Autodesk
+- VisiCorp
+- Quarterdeck
+- Broderbund Software
+- Spinnaker Software
+- Central Point Software
+- Fifth Generation Systems
+- Oracle
+- SAP
+- Salesforce
+- Atlassian
+- VMware
+- Workday
+- ServiceNow
+- PeopleSoft
+- Siebel Systems
+- HubSpot
+- Zoom
+- Computer Associates
+- JD Edwards
+- Baan
+- Software AG
+- Progress Software
+- Borland
+- JetBrains
+- Watcom
+- Zend
+- Canonical
+- Red Hat
+- SUSE
+- Novell
+- Mozilla
+- Digital Research
+- QNX Software Systems
+- Caldera
+- Santa Cruz Operation
+- Xamarin
+- Microware Systems
+- Electronic Arts
+- Activision
+- Ubisoft
+- Blizzard
+- Valve
+- Infocom
+- Sega
+- Rockstar Games
+- Take-Two Interactive
+- Epic Games
+- Bethesda
+- id Software
+- Square Enix
+- Capcom
+- Konami
+- Bandai Namco
+- Sierra On-Line
+- LucasArts
+- Origin Systems
+- Westwood Studios
+- Maxis
+- Atari
+- Brøderbund
+- MicroProse
+- Interplay
+- Bungie
+- CD Projekt
+- Naughty Dog
+- Mojang
+- Riot Games
+- Gearbox Software
+- Looking Glass Studios
+- Ion Storm
+- 3D Realms
+- Cinemaware
+- Level 9
+- Bullfrog Productions
+- Psygnosis
+- Ocean Software
+- Ultimate Play the Game
+- Electronic Arts Victor
+- Accolade
+- Spectrum HoloByte
+- Dynamix
+- Sir-Tech
+- Cyan Worlds

@@ -1,0 +1,72 @@
+{
+ "bitflip": {
+  "name": "Wisdom Tree",
+  "why": "oddity: It published Super 3D Noah's Ark, an unlicensed SNES game built on the Wolfenstein 3D engine whose cartridge needs an official game plugged into its top to run."
+ },
+ "womm": [],
+ "womm_none": "No candidate is clearly typed with a grin and quippable without also being a sincere or knowledge-showing answer.",
+ "contenders": {
+  "bitflip": [
+   {
+    "name": "Imagine Software",
+    "why": "cautionary: Its 1984 financial collapse was caught on camera by a BBC crew filming the documentary series Commercial Breaks, while its hyped 'megagames' such as Bandersnatch went unreleased."
+   },
+   {
+    "name": "38 Studios",
+    "why": "cautionary: Founded by baseball pitcher Curt Schilling, it went bankrupt in 2012 after receiving a $75 million loan guarantee from Rhode Island, having shipped only Kingdoms of Amalur: Reckoning."
+   }
+  ],
+  "womm": [
+   {
+    "name": "McAfee",
+    "kind": "joke",
+    "why": "A player might type it with a grin over its hard-to-remove reputation and its notorious founder, though many would also give it sincerely."
+   },
+   {
+    "name": "SCO",
+    "kind": "joke",
+    "why": "A Linux-savvy player might type it to quip that it was known more for lawsuits than software, though getting the joke takes field knowledge."
+   }
+  ]
+ },
+ "bitflip_judge": {
+  "current": {
+   "member": true,
+   "member_why": "A video game developer and publisher, spun out of Color Dreams, whose products are software",
+   "verdict": "pass",
+   "kind": "oddity",
+   "famous_for": "It published the Christian game Super 3D Noah's Ark, built on the Wolfenstein 3D engine and sold in the US without a Nintendo licence as a cartridge that needs an official SNES game plugged into its top to run.",
+   "why": "The strongest case against it is that it is a small religious publisher many players will not know by name, but the Noah's Ark game is widely retold and recognised on reveal. Players asked for software companies type big vendors and studios, not a Bible-game label."
+  },
+  "contenders": [
+   {
+    "name": "Wisdom Tree",
+    "member": true,
+    "member_why": "Video game developer and publisher",
+    "kind": "oddity",
+    "famous_for": "It published Super 3D Noah's Ark, an unlicensed SNES game built on the Wolfenstein 3D engine whose cartridge needs an official game plugged into its top to run.",
+    "why": "People remember the game far more than the publisher's name, so almost nobody types it."
+   },
+   {
+    "name": "Imagine Software",
+    "member": true,
+    "member_why": "British home computer game developer and publisher of the early 1980s",
+    "kind": "cautionary",
+    "famous_for": "Its 1984 financial collapse was caught on camera by a BBC crew filming the documentary series Commercial Breaks, while its hyped 'megagames' such as Bandersnatch went unreleased.",
+    "why": "It is a short-lived Liverpool firm known mostly to British retro gamers, and the name was later reused as an Ocean label."
+   },
+   {
+    "name": "38 Studios",
+    "member": true,
+    "member_why": "Video game developer",
+    "kind": "cautionary",
+    "famous_for": "Founded by baseball pitcher Curt Schilling, it went bankrupt in 2012 after receiving a $75 million loan guarantee from Rhode Island, having shipped only Kingdoms of Amalur: Reckoning.",
+    "why": "Players recall Schilling or the scandal more readily than the studio's name, though it is the best known of the three."
+   }
+  ],
+  "recommended": "Wisdom Tree",
+  "tricky": false,
+  "tricky_why": ""
+ },
+ "womm_dropped": []
+}

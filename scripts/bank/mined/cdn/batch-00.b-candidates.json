@@ -1,0 +1,865 @@
+{
+ "cdn": [
+  {
+   "name": "Akamai",
+   "aliases": [
+    "Akamai Technologies",
+    "Akamai China CDN"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Akamai Technologies (Wikipedia Category:Content delivery networks (article titles))"
+  },
+  {
+   "name": "Amazon CloudFront",
+   "aliases": [
+    "CloudFront",
+    "AWS CloudFront"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Amazon CloudFront (Wikipedia Category:Content delivery networks (article titles))"
+  },
+  {
+   "name": "Cloudflare",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Cloudflare (Wikipedia Category:Content delivery networks (article titles))"
+  },
+  {
+   "name": "Fastly",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Fastly (Wikipedia Category:Content delivery networks (article titles))"
+  },
+  {
+   "name": "jsDelivr",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "JSDelivr (Wikipedia Category:Content delivery networks (article titles))"
+  },
+  {
+   "name": "cdnjs",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Cdnjs (Wikipedia Category:Content delivery networks (article titles))"
+  },
+  {
+   "name": "Google Cloud CDN",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Google Cloud CDN (Wikipedia page: Content delivery network (list entries))"
+  },
+  {
+   "name": "Azure CDN",
+   "aliases": [
+    "Microsoft Azure CDN"
+   ],
+   "judge": "npe",
+   "evidence": "Microsoft (Wikipedia Category:Cloud computing providers (article titles))"
+  },
+  {
+   "name": "Azure Front Door",
+   "aliases": [
+    "Microsoft Azure Front Door"
+   ],
+   "judge": "leak",
+   "evidence": "Microsoft Azure Front Door (Wikipedia page: Content delivery network (list entries))"
+  },
+  {
+   "name": "Netflix Open Connect",
+   "aliases": [
+    "Open Connect",
+    "Netflix",
+    "Netflix CDN"
+   ],
+   "judge": "leak",
+   "evidence": "Open Connect (Wikipedia Category:Content delivery networks (article titles))"
+  },
+  {
+   "name": "Bunny.net",
+   "aliases": [
+    "BunnyCDN",
+    "Bunny CDN"
+   ],
+   "judge": "leak",
+   "evidence": "Bunny.net (Wikipedia page: Content delivery network (list entries))"
+  },
+  {
+   "name": "Limelight",
+   "aliases": [
+    "Limelight Networks",
+    "Edgio"
+   ],
+   "judge": "leak",
+   "evidence": "Edgio (Wikipedia Category:Content delivery networks (article titles))"
+  },
+  {
+   "name": "MaxCDN",
+   "aliases": [
+    "NetDNA",
+    "StackPath",
+    "StackPath CDN"
+   ],
+   "judge": "leak",
+   "evidence": "StackPath (Wikipedia Category:Content delivery networks (article titles))"
+  },
+  {
+   "name": "KeyCDN",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "KeyCDN (Wikipedia page: Content delivery network (list entries))"
+  },
+  {
+   "name": "EdgeCast",
+   "aliases": [
+    "Verizon Digital Media Services",
+    "EdgeCast Cloud Services"
+   ],
+   "judge": "race",
+   "evidence": "Edgecast (Wikipedia Category:Content delivery networks (article titles))"
+  },
+  {
+   "name": "CDNetworks",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "CDNetworks (Wikipedia Category:Content delivery networks (article titles))"
+  },
+  {
+   "name": "CacheFly",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "CacheFly (Wikipedia Category:Content delivery networks (article titles))"
+  },
+  {
+   "name": "ChinaCache",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ChinaCache (Wikipedia Category:Content delivery networks (article titles))"
+  },
+  {
+   "name": "DDoS-Guard",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "DDoS-Guard (Wikipedia Category:Content delivery networks (article titles))"
+  },
+  {
+   "name": "Gcore",
+   "aliases": [
+    "G-Core",
+    "G-Core Labs",
+    "G-Core CDN",
+    "Gcore CDN"
+   ],
+   "judge": "race",
+   "evidence": "Gcore (Wikipedia Category:Content delivery networks (article titles))"
+  },
+  {
+   "name": "Instart Logic",
+   "aliases": [
+    "Instart"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Instart (Wikipedia Category:Content delivery networks (article titles))"
+  },
+  {
+   "name": "Level 3 CDN",
+   "aliases": [
+    "Level 3",
+    "Lumen",
+    "Lumen CDN",
+    "CenturyLink CDN",
+    "Level 3 Communications",
+    "Lumen Technologies"
+   ],
+   "judge": "race",
+   "evidence": "Level 3 Communications (Wikipedia Category:Content delivery networks (article titles))"
+  },
+  {
+   "name": "MetaCDN",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MetaCDN (Wikipedia Category:Content delivery networks (article titles))"
+  },
+  {
+   "name": "Wangsu",
+   "aliases": [
+    "ChinaNetCenter",
+    "Wangsu Science & Technology"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Wangsu Science & Technology (Wikipedia Category:Content delivery networks (article titles))"
+  },
+  {
+   "name": "Yottaa",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Yottaa (Wikipedia Category:Content delivery networks (article titles))"
+  },
+  {
+   "name": "Imperva",
+   "aliases": [
+    "Incapsula",
+    "Imperva CDN"
+   ],
+   "judge": "leak",
+   "evidence": "Incapsula (Wikipedia Category:Internet security (article titles))"
+  },
+  {
+   "name": "Cloudinary",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Cloudinary (Wikipedia page: Content delivery network (list entries))"
+  },
+  {
+   "name": "ImageEngine",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ImageEngine (Wikipedia page: Content delivery network (list entries))"
+  },
+  {
+   "name": "Imgix",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Imgix (Wikipedia page: Content delivery network (list entries))"
+  },
+  {
+   "name": "PageCDN",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PageCDN (Wikipedia page: Content delivery network (list entries))"
+  },
+  {
+   "name": "Tinify CDN",
+   "aliases": [
+    "Tinify"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Tinify CDN (Wikipedia page: Content delivery network (list entries))"
+  },
+  {
+   "name": "BlazingCDN",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "BlazingCDN (Wikipedia page: Content delivery network (list entries))"
+  },
+  {
+   "name": "Broadpeak",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Broadpeak (Wikipedia page: Content delivery network (list entries))"
+  },
+  {
+   "name": "Go-Fast CDN",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Go-Fast CDN (Wikipedia page: Content delivery network (list entries))"
+  },
+  {
+   "name": "Velocix",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Velocix (spin-off Nokia) (Wikipedia page: Content delivery network (list entries))"
+  },
+  {
+   "name": "5centsCDN",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "5centsCDN (Wikipedia page: Content delivery network (list entries))"
+  },
+  {
+   "name": "Alibaba Cloud CDN",
+   "aliases": [
+    "Aliyun CDN"
+   ],
+   "judge": "leak",
+   "evidence": "Alibaba Cloud (Wikipedia Category:Cloud computing providers (article titles))"
+  },
+  {
+   "name": "Baidu CDN",
+   "aliases": [
+    "Yunjiasu"
+   ],
+   "judge": "race",
+   "evidence": "Baidu CDN (Wikipedia page: Content delivery network (list entries))"
+  },
+  {
+   "name": "BaishanCloud",
+   "aliases": [
+    "EdgeNext",
+    "Baishan Cloud"
+   ],
+   "judge": "heisenbug",
+   "evidence": "BaishanCloud EdgeNext (Wikipedia page: Content delivery network (list entries))"
+  },
+  {
+   "name": "BelugaCDN",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "BelugaCDN (Wikipedia page: Content delivery network (list entries))"
+  },
+  {
+   "name": "BytePlus CDN",
+   "aliases": [
+    "BytePlus",
+    "ByteDance CDN"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ByteDance BytePlus (Wikipedia page: Content delivery network (list entries))"
+  },
+  {
+   "name": "CDN77",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "CDN77 (Wikipedia page: Content delivery network (list entries))"
+  },
+  {
+   "name": "CDNTR",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CDNTR (Wikipedia page: Content delivery network (list entries))"
+  },
+  {
+   "name": "CDNsun",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CDNsun (Wikipedia page: Content delivery network (list entries))"
+  },
+  {
+   "name": "Comcast Technology Solutions",
+   "aliases": [
+    "Comcast CDN"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Comcast Technology Solutions (Wikipedia page: Content delivery network (list entries))"
+  },
+  {
+   "name": "Huawei Cloud CDN",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Huawei Cloud (Wikipedia page: Content delivery network (list entries))"
+  },
+  {
+   "name": "Jet-Stream",
+   "aliases": [
+    "Jet-Stream Cloud",
+    "StreamZilla",
+    "Jet-Stream StreamZilla"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Jet-Stream Cloud (Wikipedia page: Content delivery network (list entries))"
+  },
+  {
+   "name": "Kingsoft Cloud CDN",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Kingsoft Cloud (Wikipedia page: Content delivery network (list entries))"
+  },
+  {
+   "name": "MainStreaming",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MainStreaming (Wikipedia page: Content delivery network (list entries))"
+  },
+  {
+   "name": "Medianova",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Medianova (Wikipedia page: Content delivery network (list entries))"
+  },
+  {
+   "name": "Mediatriple",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Mediatriple (Wikipedia page: Content delivery network (list entries))"
+  },
+  {
+   "name": "Netskrt",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Netskrt (Wikipedia page: Content delivery network (list entries))"
+  },
+  {
+   "name": "NGENIX",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ngenix (Wikipedia page: Content delivery network (list entries))"
+  },
+  {
+   "name": "Ora Streaming",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ora Streaming (Varnish Software Group) (Wikipedia page: Content delivery network (list entries))"
+  },
+  {
+   "name": "OVHcloud CDN",
+   "aliases": [
+    "OVH CDN"
+   ],
+   "judge": "race",
+   "evidence": "OVH CDN (src/wptagent/internal/optimization_checks.py (registry lines))"
+  },
+  {
+   "name": "ProCDN",
+   "aliases": [
+    "ProCDN.net"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ProCDN.net (Wikipedia page: Content delivery network (list entries))"
+  },
+  {
+   "name": "Qwilt",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Qwilt (Wikipedia page: Content delivery network (list entries))"
+  },
+  {
+   "name": "Tata Communications CDN",
+   "aliases": [
+    "Tata Communications"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Tata Communications (Wikipedia page: Content delivery network (list entries))"
+  },
+  {
+   "name": "Tencent Cloud CDN",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Tencent Cloud (Wikipedia Category:Cloud computing providers (article titles))"
+  },
+  {
+   "name": "Aryaka",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Aryaka (Wikipedia page: Content delivery network (list entries))"
+  },
+  {
+   "name": "CenterServ",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CenterServ (Wikipedia page: Content delivery network (list entries))"
+  },
+  {
+   "name": "Internap",
+   "aliases": [
+    "INAP",
+    "Internap CDN"
+   ],
+   "judge": "heisenbug",
+   "evidence": "INAP (Wikipedia page: Content delivery network (list entries))"
+  },
+  {
+   "name": "LeaseWeb CDN",
+   "aliases": [
+    "LeaseWeb"
+   ],
+   "judge": "heisenbug",
+   "evidence": "LeaseWeb (Wikipedia page: Content delivery network (list entries))"
+  },
+  {
+   "name": "OnApp CDN",
+   "aliases": [
+    "OnApp",
+    "Virtuozzo OnApp CDN"
+   ],
+   "judge": "heisenbug",
+   "evidence": "OnApp (Wikipedia Category:Cloud computing providers (article titles))"
+  },
+  {
+   "name": "Orange CDN",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Orange CDN (Wikipedia page: Content delivery network (list entries))"
+  },
+  {
+   "name": "Hola SparkCDN",
+   "aliases": [
+    "SparkCDN"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Hola SparkCDN (Wikipedia page: Content delivery network (list entries))"
+  },
+  {
+   "name": "Warpcache",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Warpcache (Wikipedia page: Content delivery network (list entries))"
+  },
+  {
+   "name": "TF1 CDN",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "TF1 (Wikipedia page: Content delivery network (list entries))"
+  },
+  {
+   "name": "BBC CDN",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "BBC (Wikipedia page: Content delivery network (list entries))"
+  },
+  {
+   "name": "Advanced Hosters CDN",
+   "aliases": [
+    "Advanced Hosters"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Advanced Hosters CDN (src/wptagent/internal/optimization_checks.py (registry lines))"
+  },
+  {
+   "name": "Airee",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Airee (src/wptagent/internal/optimization_checks.py (registry lines))"
+  },
+  {
+   "name": "ArvanCloud",
+   "aliases": [
+    "ArvanCloud CDN"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ArvanCloud (src/wptagent/internal/optimization_checks.py (registry lines))"
+  },
+  {
+   "name": "Azion",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Azion (src/wptagent/internal/optimization_checks.py (registry lines))"
+  },
+  {
+   "name": "BO.LT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "BO.LT (src/wptagent/internal/optimization_checks.py (registry lines))"
+  },
+  {
+   "name": "Baleen",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Baleen (src/wptagent/internal/optimization_checks.py (registry lines))"
+  },
+  {
+   "name": "Bison Grid",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Bison Grid (src/wptagent/internal/optimization_checks.py (registry lines))"
+  },
+  {
+   "name": "BitGravity",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "BitGravity (src/wptagent/internal/optimization_checks.py (registry lines))"
+  },
+  {
+   "name": "Blue Hat Network",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Blue Hat Network (src/wptagent/internal/optimization_checks.py (registry lines))"
+  },
+  {
+   "name": "CDNvideo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CDNvideo (src/wptagent/internal/optimization_checks.py (registry lines))"
+  },
+  {
+   "name": "Caspowa",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Caspowa (src/wptagent/internal/optimization_checks.py (registry lines))"
+  },
+  {
+   "name": "Cotendo",
+   "aliases": [
+    "Cotendo CDN"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Cotendo CDN (src/wptagent/internal/optimization_checks.py (registry lines))"
+  },
+  {
+   "name": "DigitalOcean Spaces CDN",
+   "aliases": [
+    "Spaces CDN"
+   ],
+   "judge": "race",
+   "evidence": "DigitalOcean Spaces CDN (src/wptagent/internal/optimization_checks.py (registry lines))"
+  },
+  {
+   "name": "Erstream",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Erstream (src/wptagent/internal/optimization_checks.py (registry lines))"
+  },
+  {
+   "name": "Facebook Network Appliance",
+   "aliases": [
+    "FNA",
+    "Facebook CDN"
+   ],
+   "judge": "race",
+   "evidence": "CDN (src/wptagent/internal/optimization_checks.py (registry lines))"
+  },
+  {
+   "name": "GoCache",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "GoCache (src/wptagent/internal/optimization_checks.py (registry lines))"
+  },
+  {
+   "name": "HiberniaCDN",
+   "aliases": [
+    "Hibernia CDN"
+   ],
+   "judge": "heisenbug",
+   "evidence": "HiberniaCDN (src/wptagent/internal/optimization_checks.py (registry lines))"
+  },
+  {
+   "name": "Highwinds",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Highwinds (src/wptagent/internal/optimization_checks.py (registry lines))"
+  },
+  {
+   "name": "Hosting4CDN",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Hosting4CDN (src/wptagent/internal/optimization_checks.py (registry lines))"
+  },
+  {
+   "name": "Hyosung ITX",
+   "aliases": [
+    "HyosungITX"
+   ],
+   "judge": "heisenbug",
+   "evidence": "HyosungITX (src/wptagent/internal/optimization_checks.py (registry lines))"
+  },
+  {
+   "name": "JuraganCDN",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "JuraganCDN (src/wptagent/internal/optimization_checks.py (registry lines))"
+  },
+  {
+   "name": "KINX CDN",
+   "aliases": [
+    "KINX"
+   ],
+   "judge": "heisenbug",
+   "evidence": "KINX CDN (src/wptagent/internal/optimization_checks.py (registry lines))"
+  },
+  {
+   "name": "MediaCloud",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MediaCloud (src/wptagent/internal/optimization_checks.py (registry lines))"
+  },
+  {
+   "name": "MerlinCDN",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MerlinCDN (src/wptagent/internal/optimization_checks.py (registry lines))"
+  },
+  {
+   "name": "Mirror Image",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Mirror Image (src/wptagent/internal/optimization_checks.py (registry lines))"
+  },
+  {
+   "name": "Myra Security CDN",
+   "aliases": [
+    "Myra Security"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Myra Security CDN (src/wptagent/internal/optimization_checks.py (registry lines))"
+  },
+  {
+   "name": "NOC.org",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "NOC.org (src/wptagent/internal/optimization_checks.py (registry lines))"
+  },
+  {
+   "name": "Nexcess CDN",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nexcess CDN (src/wptagent/internal/optimization_checks.py (registry lines))"
+  },
+  {
+   "name": "Optimal CDN",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Optimal CDN (src/wptagent/internal/optimization_checks.py (registry lines))"
+  },
+  {
+   "name": "PUSHR",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PUSHR (src/wptagent/internal/optimization_checks.py (registry lines))"
+  },
+  {
+   "name": "PageRain",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PageRain (src/wptagent/internal/optimization_checks.py (registry lines))"
+  },
+  {
+   "name": "Parspack CDN",
+   "aliases": [
+    "Parspack"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Parspack CDN (src/wptagent/internal/optimization_checks.py (registry lines))"
+  },
+  {
+   "name": "Pressable CDN",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Pressable CDN (src/wptagent/internal/optimization_checks.py (registry lines))"
+  },
+  {
+   "name": "QUIC.cloud",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "QUIC.cloud (src/wptagent/internal/optimization_checks.py (registry lines))"
+  },
+  {
+   "name": "ReSRC.it",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ReSRC.it (src/wptagent/internal/optimization_checks.py (registry lines))"
+  },
+  {
+   "name": "Reflected Networks",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Reflected Networks (src/wptagent/internal/optimization_checks.py (registry lines))"
+  },
+  {
+   "name": "Rev Software",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Rev Software (src/wptagent/internal/optimization_checks.py (registry lines))"
+  },
+  {
+   "name": "RocketCDN",
+   "aliases": [
+    "Rocket CDN"
+   ],
+   "judge": "race",
+   "evidence": "Rocket CDN (src/wptagent/internal/optimization_checks.py (registry lines))"
+  },
+  {
+   "name": "Shift8 CDN",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Shift8 CDN (src/wptagent/internal/optimization_checks.py (registry lines))"
+  },
+  {
+   "name": "SimpleCDN",
+   "aliases": [
+    "Simple CDN"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Simple CDN (src/wptagent/internal/optimization_checks.py (registry lines))"
+  },
+  {
+   "name": "Singular CDN",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Singular CDN (src/wptagent/internal/optimization_checks.py (registry lines))"
+  },
+  {
+   "name": "Sirv CDN",
+   "aliases": [
+    "Sirv"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Sirv CDN (src/wptagent/internal/optimization_checks.py (registry lines))"
+  },
+  {
+   "name": "Sucuri",
+   "aliases": [
+    "Sucuri Firewall",
+    "Sucuri CDN"
+   ],
+   "judge": "leak",
+   "evidence": "Sucuri Firewall (src/wptagent/internal/optimization_checks.py (registry lines))"
+  },
+  {
+   "name": "SwiftCDN",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SwiftCDN (src/wptagent/internal/optimization_checks.py (registry lines))"
+  },
+  {
+   "name": "SwiftyCDN",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SwiftyCDN (src/wptagent/internal/optimization_checks.py (registry lines))"
+  },
+  {
+   "name": "TRBCDN",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "TRBCDN (src/wptagent/internal/optimization_checks.py (registry lines))"
+  },
+  {
+   "name": "Transparent Edge",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Transparent Edge (src/wptagent/internal/optimization_checks.py (registry lines))"
+  },
+  {
+   "name": "UnicornCDN",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "UnicornCDN (src/wptagent/internal/optimization_checks.py (registry lines))"
+  },
+  {
+   "name": "Universal CDN",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Universal CDN (src/wptagent/internal/optimization_checks.py (registry lines))"
+  },
+  {
+   "name": "VegaCDN",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "VegaCDN (src/wptagent/internal/optimization_checks.py (registry lines))"
+  },
+  {
+   "name": "VoxCDN",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "VoxCDN (src/wptagent/internal/optimization_checks.py (registry lines))"
+  },
+  {
+   "name": "XLabs Security",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "XLabs Security (src/wptagent/internal/optimization_checks.py (registry lines))"
+  },
+  {
+   "name": "Zenedge",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Zenedge (src/wptagent/internal/optimization_checks.py (registry lines))"
+  },
+  {
+   "name": "Zycada",
+   "aliases": [
+    "Zycada Networks"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Zycada Networks (src/wptagent/internal/optimization_checks.py (registry lines))"
+  }
+ ],
+ "womm_candidates": [
+  "Netflix Open Connect",
+  "Bunny.net",
+  "jsDelivr"
+ ],
+ "bitflip_candidates": [
+  "BBC CDN",
+  "Cotendo",
+  "Netskrt"
+ ]
+}

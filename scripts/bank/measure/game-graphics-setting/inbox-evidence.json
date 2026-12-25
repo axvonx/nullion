@@ -188,13 +188,6 @@
    "when": "2026-12-25"
   }
  ],
- "Fluid motion frames": [
-  {
-   "source": "model memory",
-   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
-   "when": "2026-12-25"
-  }
- ],
  "Frame latency waitable object": [
   {
    "source": "model memory",
@@ -216,17 +209,16 @@
    "when": "2026-12-25"
   }
  ],
- "Gamma-correct anti-aliasing": [
-  {
-   "source": "model memory",
-   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
-   "when": "2026-12-25"
-  }
- ],
  "Graphics API": [
   {
    "source": "model memory",
    "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-25"
+  },
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "pipeline.py precision (flagged by the reviewer)",
    "when": "2026-12-25"
   }
  ],
@@ -237,14 +229,14 @@
    "when": "2026-12-25"
   }
  ],
- "HDR peak brightness": [
+ "HDR": [
   {
    "source": "model memory",
    "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
    "when": "2026-12-25"
   }
  ],
- "Letterbox": [
+ "Letterboxing": [
   {
    "source": "model memory",
    "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
@@ -252,13 +244,6 @@
   }
  ],
  "Level of detail": [
-  {
-   "source": "model memory",
-   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
-   "when": "2026-12-25"
-  }
- ],
- "Low latency mode": [
   {
    "source": "model memory",
    "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
@@ -273,13 +258,6 @@
   }
  ],
  "Maximum pre-rendered frames": [
-  {
-   "source": "model memory",
-   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
-   "when": "2026-12-25"
-  }
- ],
- "Menu frame rate limit": [
   {
    "source": "model memory",
    "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
@@ -307,13 +285,6 @@
    "when": "2026-12-25"
   }
  ],
- "NVIDIA G-Sync Pulsar": [
-  {
-   "source": "model memory",
-   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
-   "when": "2026-12-25"
-  }
- ],
  "NVIDIA Image Scaling": [
   {
    "source": "model memory",
@@ -321,7 +292,7 @@
    "when": "2026-12-25"
   }
  ],
- "NVIDIA Image Sharpening": [
+ "NVIDIA Reflex": [
   {
    "source": "model memory",
    "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
@@ -335,28 +306,27 @@
    "when": "2026-12-25"
   }
  ],
+ "Nvidia G-Sync Pulsar": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-25"
+  }
+ ],
  "Overscan": [
   {
    "source": "model memory",
    "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
    "when": "2026-12-25"
+  },
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "pipeline.py precision (flagged by the reviewer)",
+   "when": "2026-12-25"
   }
  ],
  "Paper white": [
-  {
-   "source": "model memory",
-   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
-   "when": "2026-12-25"
-  }
- ],
- "Per-object motion blur": [
-  {
-   "source": "model memory",
-   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
-   "when": "2026-12-25"
-  }
- ],
- "Physically based rendering": [
   {
    "source": "model memory",
    "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
@@ -389,12 +359,11 @@
    "source": "model memory",
    "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
    "when": "2026-12-25"
-  }
- ],
- "Ray traced global illumination": [
+  },
   {
    "source": "model memory",
-   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "pipeline.py precision (flagged by the reviewer)",
    "when": "2026-12-25"
   }
  ],
@@ -406,6 +375,20 @@
   }
  ],
  "Ray traced shadows": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-25"
+  }
+ ],
+ "Ray-traced global illumination": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-25"
+  }
+ ],
+ "SMAA T2x": [
   {
    "source": "model memory",
    "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
@@ -434,20 +417,6 @@
   }
  ],
  "Screen space global illumination": [
-  {
-   "source": "model memory",
-   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
-   "when": "2026-12-25"
-  }
- ],
- "Screen space lens flare": [
-  {
-   "source": "model memory",
-   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
-   "when": "2026-12-25"
-  }
- ],
- "Screen space subsurface scattering": [
   {
    "source": "model memory",
    "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
@@ -531,13 +500,6 @@
    "when": "2026-12-25"
   }
  ],
- "Tear control": [
-  {
-   "source": "model memory",
-   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
-   "when": "2026-12-25"
-  }
- ],
  "Temporal upscaling": [
   {
    "source": "model memory",
@@ -573,6 +535,13 @@
    "when": "2026-12-25"
   }
  ],
+ "V-Sync": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-25"
+  }
+ ],
  "VR render mode": [
   {
    "source": "model memory",
@@ -588,13 +557,6 @@
   }
  ],
  "VXGI": [
-  {
-   "source": "model memory",
-   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
-   "when": "2026-12-25"
-  }
- ],
- "Vertical FOV": [
   {
    "source": "model memory",
    "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
@@ -622,7 +584,7 @@
    "when": "2026-12-25"
   }
  ],
- "XeSS Frame Generation": [
+ "anti-aliasing": [
   {
    "source": "model memory",
    "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
@@ -636,6 +598,48 @@
    "under": "Wikipedia page: Video post-processing (list entries)",
    "via": "score-candidates.py (low confidence after escalation)",
    "when": "2026-12-24"
+  }
+ ],
+ "field of view": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-25"
+  }
+ ],
+ "fps limit": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-25"
+  }
+ ],
+ "frame generation": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-25"
+  }
+ ],
+ "lens flare": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-25"
+  }
+ ],
+ "motion blur": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-25"
+  }
+ ],
+ "subsurface scattering": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-25"
   }
  ]
 }

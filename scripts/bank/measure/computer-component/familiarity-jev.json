@@ -1,0 +1,886 @@
+{
+ "APU": {
+  "score": 2.19,
+  "confidence": 0.36
+ },
+ "BIOS chip": {
+  "score": 2.65,
+  "confidence": 0.51
+ },
+ "water block": {
+  "score": 1.3,
+  "confidence": 0.74
+ },
+ "heat pipe": {
+  "score": 1.81,
+  "confidence": 0.57
+ },
+ "northbridge": {
+  "score": 1.46,
+  "confidence": 0.6
+ },
+ "riser card": {
+  "score": 1.03,
+  "confidence": 0.76
+ },
+ "RAID controller": {
+  "score": 1.61,
+  "confidence": 0.6
+ },
+ "SIPP": {
+  "score": 1.86,
+  "confidence": 0.07
+ },
+ "read-and-write head": {
+  "score": 2.23,
+  "confidence": 0.34
+ },
+ "card reader": {
+  "score": 1.92,
+  "confidence": 0.54
+ },
+ "Platform Controller Hub": {
+  "score": 0.96,
+  "confidence": 0.66
+ },
+ "AGP slot": {
+  "score": 1.88,
+  "confidence": 0.5
+ },
+ "PCI-X slot": {
+  "score": 1.38,
+  "confidence": 0.66
+ },
+ "ISA slot": {
+  "score": 1.13,
+  "confidence": 0.72
+ },
+ "Micro Channel slot": {
+  "score": 0.68,
+  "confidence": 0.68
+ },
+ "keyboard controller": {
+  "score": 0.56,
+  "confidence": 0.72
+ },
+ "ASIC": {
+  "score": 0.91,
+  "confidence": 0.7
+ },
+ "FPGA": {
+  "score": 0.85,
+  "confidence": 0.74
+ },
+ "DSP": {
+  "score": 0.79,
+  "confidence": 0.7
+ },
+ "system on a chip": {
+  "score": 1.66,
+  "confidence": 0.52
+ },
+ "DMA controller": {
+  "score": 0.88,
+  "confidence": 0.58
+ },
+ "host bus adapter": {
+  "score": 1.01,
+  "confidence": 0.72
+ },
+ "video display controller": {
+  "score": 0.6,
+  "confidence": 0.7
+ },
+ "gate driver": {
+  "score": 0.26,
+  "confidence": 0.88
+ },
+ "12VHPWR": {
+  "score": 0.84,
+  "confidence": 0.7
+ },
+ "disk controller": {
+  "score": 1.71,
+  "confidence": 0.53
+ },
+ "sound chip": {
+  "score": 1.14,
+  "confidence": 0.68
+ },
+ "real-time clock": {
+  "score": 1.68,
+  "confidence": 0.57
+ },
+ "secure cryptoprocessor": {
+  "score": 1.48,
+  "confidence": 0.64
+ },
+ "MOSFET": {
+  "score": 1.34,
+  "confidence": 0.66
+ },
+ "low-dropout regulator": {
+  "score": 0.89,
+  "confidence": 0.68
+ },
+ "backplane": {
+  "score": 1.34,
+  "confidence": 0.62
+ },
+ "SATA port": {
+  "score": 2.69,
+  "confidence": 0.53
+ },
+ "sound card": {
+  "score": 2.93,
+  "confidence": 0.41
+ },
+ "daughterboard": {
+  "score": 1.02,
+  "confidence": 0.73
+ },
+ "expansion slot": {
+  "score": 2.74,
+  "confidence": 0.5
+ },
+ "ribbon cable": {
+  "score": 2.83,
+  "confidence": 0.5
+ },
+ "push button": {
+  "score": 3.12,
+  "confidence": 0.25
+ },
+ "thermistor": {
+  "score": 1.04,
+  "confidence": 0.74
+ },
+ "inductor": {
+  "score": 1.0,
+  "confidence": 0.75
+ },
+ "sensor": {
+  "score": 1.96,
+  "confidence": 0.5
+ },
+ "printed circuit board": {
+  "score": 4.45,
+  "confidence": 0.42
+ },
+ "cache chip": {
+  "score": 2.29,
+  "confidence": 0.29
+ },
+ "capture card": {
+  "score": 1.05,
+  "confidence": 0.78
+ },
+ "baseboard management controller": {
+  "score": 0.73,
+  "confidence": 0.62
+ },
+ "hardware monitoring chip": {
+  "score": 1.22,
+  "confidence": 0.68
+ },
+ "AI accelerator": {
+  "score": 1.79,
+  "confidence": 0.5
+ },
+ "SATA cable": {
+  "score": 3.01,
+  "confidence": 0.42
+ },
+ "modem card": {
+  "score": 1.72,
+  "confidence": 0.59
+ },
+ "math coprocessor": {
+  "score": 0.96,
+  "confidence": 0.68
+ },
+ "RAM": {
+  "score": 5.7,
+  "confidence": 0.72
+ },
+ "motherboard": {
+  "score": 5.54,
+  "confidence": 0.66
+ },
+ "CPU": {
+  "score": 6.22,
+  "confidence": 0.74
+ },
+ "hard drive": {
+  "score": 5.91,
+  "confidence": 0.76
+ },
+ "SSD": {
+  "score": 5.04,
+  "confidence": 0.47
+ },
+ "case fan": {
+  "score": 5.12,
+  "confidence": 0.5
+ },
+ "heatsink": {
+  "score": 4.13,
+  "confidence": 0.47
+ },
+ "floppy drive": {
+  "score": 2.9,
+  "confidence": 0.34
+ },
+ "SRAM": {
+  "score": 1.74,
+  "confidence": 0.44
+ },
+ "VRAM": {
+  "score": 3.16,
+  "confidence": 0.24
+ },
+ "flash memory chip": {
+  "score": 3.03,
+  "confidence": 0.28
+ },
+ "graphics card": {
+  "score": 5.24,
+  "confidence": 0.57
+ },
+ "power supply": {
+  "score": 4.54,
+  "confidence": 0.52
+ },
+ "network card": {
+  "score": 3.51,
+  "confidence": 0.43
+ },
+ "wireless network card": {
+  "score": 2.45,
+  "confidence": 0.53
+ },
+ "CMOS battery": {
+  "score": 2.86,
+  "confidence": 0.45
+ },
+ "PC speaker": {
+  "score": 2.39,
+  "confidence": 0.48
+ },
+ "capacitor": {
+  "score": 2.48,
+  "confidence": 0.49
+ },
+ "resistor": {
+  "score": 1.6,
+  "confidence": 0.58
+ },
+ "diode": {
+  "score": 1.14,
+  "confidence": 0.66
+ },
+ "transistor": {
+  "score": 2.02,
+  "confidence": 0.4
+ },
+ "integrated circuit": {
+  "score": 4.31,
+  "confidence": 0.11
+ },
+ "LED": {
+  "score": 2.76,
+  "confidence": 0.44
+ },
+ "microcontroller": {
+  "score": 1.42,
+  "confidence": 0.59
+ },
+ "connector": {
+  "score": 2.51,
+  "confidence": 0.46
+ },
+ "accelerator card": {
+  "score": 2.12,
+  "confidence": 0.38
+ },
+ "CPU cooler": {
+  "score": 4.51,
+  "confidence": 0.54
+ },
+ "pump": {
+  "score": 1.5,
+  "confidence": 0.65
+ },
+ "AIO cooler": {
+  "score": 2.41,
+  "confidence": 0.6
+ },
+ "optical drive": {
+  "score": 3.77,
+  "confidence": 0.11
+ },
+ "chipset": {
+  "score": 2.54,
+  "confidence": 0.55
+ },
+ "PCIe slot": {
+  "score": 3.06,
+  "confidence": 0.39
+ },
+ "expansion card": {
+  "score": 3.19,
+  "confidence": 0.35
+ },
+ "DIMM": {
+  "score": 3.2,
+  "confidence": 0.51
+ },
+ "ROM chip": {
+  "score": 2.63,
+  "confidence": 0.42
+ },
+ "CPU socket": {
+  "score": 2.36,
+  "confidence": 0.52
+ },
+ "tape drive": {
+  "score": 0.89,
+  "confidence": 0.68
+ },
+ "clock generator": {
+  "score": 0.9,
+  "confidence": 0.7
+ },
+ "registered memory": {
+  "score": 1.1,
+  "confidence": 0.64
+ },
+ "High Bandwidth Memory": {
+  "score": 0.49,
+  "confidence": 0.76
+ },
+ "PROM": {
+  "score": 1.93,
+  "confidence": 0.37
+ },
+ "EEPROM": {
+  "score": 1.66,
+  "confidence": 0.54
+ },
+ "flash memory controller": {
+  "score": 1.55,
+  "confidence": 0.6
+ },
+ "CMOS RAM": {
+  "score": 1.85,
+  "confidence": 0.53
+ },
+ "PCI slot": {
+  "score": 3.01,
+  "confidence": 0.52
+ },
+ "M.2 slot": {
+  "score": 2.44,
+  "confidence": 0.62
+ },
+ "interrupt controller": {
+  "score": 1.11,
+  "confidence": 0.6
+ },
+ "embedded controller": {
+  "score": 0.53,
+  "confidence": 0.74
+ },
+ "PMIC": {
+  "score": 0.74,
+  "confidence": 0.64
+ },
+ "UART": {
+  "score": 0.89,
+  "confidence": 0.56
+ },
+ "polymer capacitor": {
+  "score": 0.89,
+  "confidence": 0.72
+ },
+ "film capacitor": {
+  "score": 0.8,
+  "confidence": 0.71
+ },
+ "trimmer": {
+  "score": 0.58,
+  "confidence": 0.7
+ },
+ "bleeder resistor": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "zero-ohm link": {
+  "score": 0.83,
+  "confidence": 0.7
+ },
+ "varistor": {
+  "score": 0.6,
+  "confidence": 0.7
+ },
+ "ferrite core": {
+  "score": 0.93,
+  "confidence": 0.72
+ },
+ "transient-voltage-suppression diode": {
+  "score": 0.62,
+  "confidence": 0.7
+ },
+ "opto-isolator": {
+  "score": 0.61,
+  "confidence": 0.72
+ },
+ "voltage reference": {
+  "score": 0.37,
+  "confidence": 0.83
+ },
+ "ceramic resonator": {
+  "score": 0.6,
+  "confidence": 0.7
+ },
+ "resettable fuse": {
+  "score": 0.74,
+  "confidence": 0.72
+ },
+ "relay": {
+  "score": 0.55,
+  "confidence": 0.74
+ },
+ "Hall-effect sensor": {
+  "score": 0.88,
+  "confidence": 0.73
+ },
+ "Zener diode": {
+  "score": 0.67,
+  "confidence": 0.67
+ },
+ "photodiode": {
+  "score": 0.54,
+  "confidence": 0.75
+ },
+ "seven-segment display": {
+  "score": 1.28,
+  "confidence": 0.72
+ },
+ "safety capacitor": {
+  "score": 0.58,
+  "confidence": 0.71
+ },
+ "filter capacitor": {
+  "score": 1.36,
+  "confidence": 0.65
+ },
+ "coupling capacitor": {
+  "score": 0.62,
+  "confidence": 0.7
+ },
+ "voltage selector switch": {
+  "score": 1.01,
+  "confidence": 0.76
+ },
+ "inrush current limiter": {
+  "score": 0.26,
+  "confidence": 0.89
+ },
+ "vapor chamber": {
+  "score": 0.83,
+  "confidence": 0.7
+ },
+ "PCI bridge": {
+  "score": 0.87,
+  "confidence": 0.67
+ },
+ "radio card": {
+  "score": 0.95,
+  "confidence": 0.76
+ },
+ "magneto-optical drive": {
+  "score": 0.72,
+  "confidence": 0.66
+ },
+ "floptical drive": {
+  "score": 0.76,
+  "confidence": 0.64
+ },
+ "floppy drive emulator": {
+  "score": 0.69,
+  "confidence": 0.74
+ },
+ "floppy disk controller": {
+  "score": 0.77,
+  "confidence": 0.64
+ },
+ "Berg connector": {
+  "score": 1.11,
+  "confidence": 0.7
+ },
+ "CPU shim": {
+  "score": 0.62,
+  "confidence": 0.7
+ },
+ "air duct": {
+  "score": 1.02,
+  "confidence": 0.75
+ },
+ "heat spreader": {
+  "score": 1.54,
+  "confidence": 0.64
+ },
+ "thermosiphon": {
+  "score": 0.33,
+  "confidence": 0.84
+ },
+ "EISA slot": {
+  "score": 0.73,
+  "confidence": 0.63
+ },
+ "VESA Local Bus slot": {
+  "score": 0.62,
+  "confidence": 0.68
+ },
+ "Zorro slot": {
+  "score": 0.1,
+  "confidence": 0.96
+ },
+ "Processor Direct Slot": {
+  "score": 0.28,
+  "confidence": 0.88
+ },
+ "Advanced Communications Riser": {
+  "score": 0.2,
+  "confidence": 0.92
+ },
+ "multifunction card": {
+  "score": 0.91,
+  "confidence": 0.7
+ },
+ "disk restore card": {
+  "score": 0.81,
+  "confidence": 0.58
+ },
+ "ZIF socket": {
+  "score": 1.39,
+  "confidence": 0.64
+ },
+ "DPU": {
+  "score": 0.46,
+  "confidence": 0.78
+ },
+ "Peripheral Interface Adapter": {
+  "score": 0.35,
+  "confidence": 0.84
+ },
+ "RAMDAC": {
+  "score": 0.5,
+  "confidence": 0.74
+ },
+ "operational amplifier": {
+  "score": 0.63,
+  "confidence": 0.69
+ },
+ "clock port": {
+  "score": 0.09,
+  "confidence": 0.97
+ },
+ "feature connector": {
+  "score": 0.61,
+  "confidence": 0.71
+ },
+ "U.2 connector": {
+  "score": 0.96,
+  "confidence": 0.73
+ },
+ "ceramic capacitor": {
+  "score": 1.21,
+  "confidence": 0.68
+ },
+ "Bluetooth module": {
+  "score": 1.55,
+  "confidence": 0.69
+ },
+ "USB controller": {
+  "score": 1.12,
+  "confidence": 0.68
+ },
+ "Mini PCIe slot": {
+  "score": 1.17,
+  "confidence": 0.7
+ },
+ "edge connector": {
+  "score": 1.73,
+  "confidence": 0.57
+ },
+ "pin header": {
+  "score": 1.75,
+  "confidence": 0.55
+ },
+ "flexible flat cable": {
+  "score": 1.58,
+  "confidence": 0.63
+ },
+ "DIP switch": {
+  "score": 1.05,
+  "confidence": 0.69
+ },
+ "electrolytic capacitor": {
+  "score": 1.44,
+  "confidence": 0.66
+ },
+ "tantalum capacitor": {
+  "score": 0.89,
+  "confidence": 0.73
+ },
+ "decoupling capacitor": {
+  "score": 1.29,
+  "confidence": 0.64
+ },
+ "potentiometer": {
+  "score": 0.69,
+  "confidence": 0.66
+ },
+ "rectifier": {
+  "score": 0.84,
+  "confidence": 0.73
+ },
+ "thyristor": {
+  "score": 0.38,
+  "confidence": 0.82
+ },
+ "crystal oscillator": {
+  "score": 1.52,
+  "confidence": 0.62
+ },
+ "fuse": {
+  "score": 0.86,
+  "confidence": 0.7
+ },
+ "JFET": {
+  "score": 0.43,
+  "confidence": 0.8
+ },
+ "Schottky diode": {
+  "score": 0.52,
+  "confidence": 0.74
+ },
+ "programmable logic device": {
+  "score": 0.47,
+  "confidence": 0.78
+ },
+ "CPLD": {
+  "score": 0.37,
+  "confidence": 0.82
+ },
+ "resistor network": {
+  "score": 0.72,
+  "confidence": 0.65
+ },
+ "transformer": {
+  "score": 1.51,
+  "confidence": 0.52
+ },
+ "Peltier cooler": {
+  "score": 0.81,
+  "confidence": 0.74
+ },
+ "CPU power connector": {
+  "score": 1.53,
+  "confidence": 0.64
+ },
+ "PCIe power connector": {
+  "score": 1.7,
+  "confidence": 0.59
+ },
+ "TV tuner card": {
+  "score": 1.31,
+  "confidence": 0.76
+ },
+ "fan controller": {
+  "score": 1.1,
+  "confidence": 0.76
+ },
+ "USB card": {
+  "score": 1.68,
+  "confidence": 0.62
+ },
+ "watchdog timer": {
+  "score": 0.45,
+  "confidence": 0.78
+ },
+ "Zip drive": {
+  "score": 1.68,
+  "confidence": 0.57
+ },
+ "power connector": {
+  "score": 2.85,
+  "confidence": 0.43
+ },
+ "SCSI cable": {
+  "score": 1.18,
+  "confidence": 0.7
+ },
+ "DIMM slot": {
+  "score": 3.23,
+  "confidence": 0.31
+ },
+ "radiator": {
+  "score": 1.91,
+  "confidence": 0.46
+ },
+ "jumper": {
+  "score": 2.01,
+  "confidence": 0.47
+ },
+ "front-panel header": {
+  "score": 1.37,
+  "confidence": 0.68
+ },
+ "bus controller": {
+  "score": 1.25,
+  "confidence": 0.62
+ },
+ "ZNS SSD": {
+  "score": 0.49,
+  "confidence": 0.76
+ },
+ "southbridge": {
+  "score": 1.44,
+  "confidence": 0.63
+ },
+ "IDE connector": {
+  "score": 1.5,
+  "confidence": 0.64
+ },
+ "Super I/O": {
+  "score": 0.64,
+  "confidence": 0.68
+ },
+ "COAST module": {
+  "score": 0.24,
+  "confidence": 0.89
+ },
+ "SIMM": {
+  "score": 1.75,
+  "confidence": 0.53
+ },
+ "CAMM": {
+  "score": 0.45,
+  "confidence": 0.78
+ },
+ "AGP Inline Memory Module": {
+  "score": 0.25,
+  "confidence": 0.9
+ },
+ "UniDIMM": {
+  "score": 1.02,
+  "confidence": 0.5
+ },
+ "FB-DIMM": {
+  "score": 0.66,
+  "confidence": 0.68
+ },
+ "EOS memory": {
+  "score": 0.41,
+  "confidence": 0.8
+ },
+ "dual-ported RAM": {
+  "score": 0.45,
+  "confidence": 0.79
+ },
+ "EPROM": {
+  "score": 1.16,
+  "confidence": 0.67
+ },
+ "hybrid drive": {
+  "score": 1.31,
+  "confidence": 0.7
+ },
+ "system management controller": {
+  "score": 0.63,
+  "confidence": 0.68
+ },
+ "ATM card": {
+  "score": 0.48,
+  "confidence": 0.76
+ },
+ "Zorro card": {
+  "score": 0.77,
+  "confidence": 0.64
+ },
+ "serial card": {
+  "score": 0.71,
+  "confidence": 0.66
+ },
+ "programmable interval timer": {
+  "score": 0.71,
+  "confidence": 0.64
+ },
+ "Thunderbolt controller": {
+  "score": 0.7,
+  "confidence": 0.66
+ },
+ "time card": {
+  "score": 0.22,
+  "confidence": 0.92
+ },
+ "PCIe switch": {
+  "score": 0.85,
+  "confidence": 0.7
+ },
+ "processor card": {
+  "score": 1.2,
+  "confidence": 0.43
+ },
+ "80-column card": {
+  "score": 0.2,
+  "confidence": 0.92
+ },
+ "Apple Communication Slot": {
+  "score": 0.36,
+  "confidence": 0.82
+ },
+ "converged network adapter": {
+  "score": 0.65,
+  "confidence": 0.68
+ },
+ "TURBOchannel slot": {
+  "score": 0.21,
+  "confidence": 0.9
+ },
+ "network processor": {
+  "score": 0.67,
+  "confidence": 0.68
+ },
+ "floppy drive connector": {
+  "score": 1.23,
+  "confidence": 0.67
+ },
+ "SCSI connector": {
+  "score": 1.09,
+  "confidence": 0.72
+ },
+ "ADD card": {
+  "score": 1.43,
+  "confidence": 0.3
+ },
+ "data acquisition card": {
+  "score": 0.71,
+  "confidence": 0.73
+ },
+ "niobium capacitor": {
+  "score": 0.59,
+  "confidence": 0.7
+ },
+ "microswitch": {
+  "score": 1.07,
+  "confidence": 0.69
+ },
+ "NVDIMM": {
+  "score": 0.55,
+  "confidence": 0.73
+ }
+}

@@ -1,4 +1,41 @@
 {
+ "3D accelerator card": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-25"
+  }
+ ],
+ "AIO cooler": [
+  {
+   "source": "batch-00.txt line 48",
+   "text": "Water cooling",
+   "under": "Wikipedia Category:Computer hardware cooling (article titles)",
+   "via": "precision-sweep.py (flagged by the reviewer)",
+   "when": "2026-12-25"
+  },
+  {
+   "source": "batch-03.txt line 335",
+   "text": "Liquid cooling",
+   "under": "Wikipedia page: Computer cooling (list entries)",
+   "via": "precision-sweep.py (flagged by the reviewer)",
+   "when": "2026-12-25"
+  }
+ ],
+ "BIOS socket": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-25"
+  }
+ ],
+ "CPU upgrade card": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-25"
+  }
+ ],
  "CXL memory expander": [
   {
    "source": "unknown",
@@ -6,11 +43,81 @@
    "when": "2026-12-24"
   }
  ],
+ "DIP RAM chip": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-25"
+  }
+ ],
  "Darlington transistor": [
   {
    "source": "unknown",
    "via": "score-candidates.py (low confidence after escalation)",
    "when": "2026-12-24"
+  }
+ ],
+ "DrMOS": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-25"
+  }
+ ],
+ "FireWire card": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-25"
+  }
+ ],
+ "HD DVD drive": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-25"
+  }
+ ],
+ "IDE drive": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-25"
+  }
+ ],
+ "ISDN adapter": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-25"
+  }
+ ],
+ "LIF socket": [
+  {
+   "source": "unknown",
+   "via": "pipeline.py precision (flagged by the reviewer)",
+   "when": "2026-12-25"
+  }
+ ],
+ "M.2 heatsink": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-25"
+  }
+ ],
+ "MFM drive": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-25"
+  }
+ ],
+ "MIDI interface card": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-25"
   }
  ],
  "NPU": [
@@ -22,11 +129,120 @@
    "when": "2026-12-24"
   }
  ],
+ "NVMe adapter card": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-25"
+  }
+ ],
+ "NuBus slot": [
+  {
+   "source": "batch-00.txt line 1274",
+   "text": "NuBus",
+   "under": "Wikipedia Category:Motherboard (article titles)",
+   "via": "pipeline.py precision (flagged by the reviewer)",
+   "when": "2026-12-25"
+  },
+  {
+   "source": "batch-01.txt line 829",
+   "text": "NuBus",
+   "under": "Wikipedia Category:Computer buses (article titles)",
+   "via": "pipeline.py precision (flagged by the reviewer)",
+   "when": "2026-12-25"
+  },
+  {
+   "source": "batch-02.txt line 1137",
+   "text": "NuBus (Apple Macintosh)",
+   "under": "Wikipedia page: Expansion card (list entries)",
+   "via": "pipeline.py precision (flagged by the reviewer)",
+   "when": "2026-12-25"
+  }
+ ],
+ "PFC circuit": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-25"
+  }
+ ],
+ "POST code display": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-25"
+  }
+ ],
+ "PWM controller": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-25"
+  }
+ ],
+ "RGB header": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-25"
+  }
+ ],
+ "RIMM": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-25"
+  }
+ ],
+ "SAS cable": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-25"
+  }
+ ],
+ "SBus slot": [
+  {
+   "source": "batch-00.txt line 1326",
+   "text": "SBus",
+   "under": "Wikipedia Category:Motherboard (article titles)",
+   "via": "pipeline.py precision (flagged by the reviewer)",
+   "when": "2026-12-25"
+  },
+  {
+   "source": "batch-01.txt line 877",
+   "text": "SBus",
+   "under": "Wikipedia Category:Computer buses (article titles)",
+   "via": "pipeline.py precision (flagged by the reviewer)",
+   "when": "2026-12-25"
+  },
+  {
+   "source": "batch-02.txt line 1135",
+   "text": "SBus (1990s SPARC-based Sun computers)",
+   "under": "Wikipedia page: Expansion card (list entries)",
+   "via": "pipeline.py precision (flagged by the reviewer)",
+   "when": "2026-12-25"
+  }
+ ],
  "SFP module": [
   {
    "source": "unknown",
    "via": "score-candidates.py (low confidence after escalation)",
    "when": "2026-12-24"
+  }
+ ],
+ "SO-DIMM": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-25"
+  }
+ ],
+ "SPD chip": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-25"
   }
  ],
  "System Controller Hub": [
@@ -36,6 +252,34 @@
    "under": "Wikipedia Category:Chipsets (article titles)",
    "via": "score-candidates.py (low confidence after escalation)",
    "when": "2026-12-24"
+  }
+ ],
+ "TPM header": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-25"
+  }
+ ],
+ "Thunderbolt card": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-25"
+  }
+ ],
+ "USB header": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-25"
+  }
+ ],
+ "VRM heatsink": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-25"
   }
  ],
  "address latch": [
@@ -52,6 +296,20 @@
    "when": "2026-12-24"
   }
  ],
+ "audio header": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-25"
+  }
+ ],
+ "backplate": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-25"
+  }
+ ],
  "blind mate connector": [
   {
    "source": "batch-02.txt line 103",
@@ -61,11 +319,74 @@
    "when": "2026-12-24"
   }
  ],
+ "blitter": [
+  {
+   "source": "batch-01.txt line 61",
+   "text": "Blitter",
+   "under": "Wikipedia Category:Integrated circuits (article titles)",
+   "via": "precision-sweep.py (flagged by the reviewer)",
+   "when": "2026-12-25"
+  },
+  {
+   "source": "batch-02.txt line 944",
+   "text": "Blitter",
+   "under": "Wikipedia Category:Graphics chips (article titles)",
+   "via": "precision-sweep.py (flagged by the reviewer)",
+   "when": "2026-12-25"
+  }
+ ],
+ "bubble memory": [
+  {
+   "source": "batch-00.txt line 99",
+   "text": "Bubble memory",
+   "under": "Wikipedia Category:Computer memory (article titles)",
+   "via": "pipeline.py precision (flagged by the reviewer)",
+   "when": "2026-12-25"
+  }
+ ],
  "bus arbiter": [
   {
    "source": "unknown",
    "via": "score-candidates.py (low confidence after escalation)",
    "when": "2026-12-24"
+  }
+ ],
+ "carrier board": [
+  {
+   "source": "unknown",
+   "via": "pipeline.py precision (flagged by the reviewer)",
+   "when": "2026-12-25"
+  }
+ ],
+ "centrifugal fan": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "pipeline.py precision (flagged by the reviewer)",
+   "when": "2026-12-25"
+  }
+ ],
+ "eMMC module": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-25"
+  }
+ ],
+ "electric motor": [
+  {
+   "source": "batch-02.txt line 237",
+   "text": "Electric motor",
+   "under": "Wikipedia Category:Electrical components (article titles)",
+   "via": "precision-sweep.py (flagged by the reviewer)",
+   "when": "2026-12-25"
+  }
+ ],
+ "fan header": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-25"
   }
  ],
  "fan speed sensor": [
@@ -82,6 +403,22 @@
    "when": "2026-12-24"
   }
  ],
+ "laser diode": [
+  {
+   "source": "batch-00.txt line 683",
+   "text": "Laser diode",
+   "under": "Wikipedia Category:Computer storage devices (article titles)",
+   "via": "pipeline.py precision (flagged by the reviewer)",
+   "when": "2026-12-25"
+  },
+  {
+   "source": "batch-03.txt line 45",
+   "text": "Laser diode",
+   "under": "Wikipedia page: Electronic component (list entries)",
+   "via": "pipeline.py precision (flagged by the reviewer)",
+   "when": "2026-12-25"
+  }
+ ],
  "magnetic-core memory": [
   {
    "source": "batch-00.txt line 301",
@@ -89,6 +426,22 @@
    "under": "Wikipedia Category:Computer memory (article titles)",
    "via": "score-candidates.py (low confidence after escalation)",
    "when": "2026-12-24"
+  }
+ ],
+ "memory controller": [
+  {
+   "source": "batch-00.txt line 318",
+   "text": "Memory controller",
+   "under": "Wikipedia Category:Computer memory (article titles)",
+   "via": "precision-sweep.py (flagged by the reviewer)",
+   "when": "2026-12-25"
+  },
+  {
+   "source": "batch-01.txt line 328",
+   "text": "Memory controller",
+   "under": "Wikipedia Category:Integrated circuits (article titles)",
+   "via": "precision-sweep.py (flagged by the reviewer)",
+   "when": "2026-12-25"
   }
  ],
  "memory management unit": [
@@ -100,6 +453,13 @@
    "when": "2026-12-24"
   }
  ],
+ "physics processing unit card": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-25"
+  }
+ ],
  "power cable": [
   {
    "source": "batch-02.txt line 595",
@@ -109,6 +469,36 @@
    "when": "2026-12-24"
   }
  ],
+ "reservoir": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-25"
+  }
+ ],
+ "serial header": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-25"
+  }
+ ],
+ "slot processor module": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-25"
+  }
+ ],
+ "socket": [
+  {
+   "source": "batch-03.txt line 256",
+   "text": "Socket",
+   "under": "Wikipedia page: Electronic component (list entries)",
+   "via": "precision-sweep.py (flagged by the reviewer)",
+   "when": "2026-12-25"
+  }
+ ],
  "solenoid": [
   {
    "source": "batch-03.txt line 189",
@@ -116,6 +506,45 @@
    "under": "Wikipedia page: Electronic component (list entries)",
    "via": "score-candidates.py (low confidence after escalation)",
    "when": "2026-12-24"
+  }
+ ],
+ "supercapacitor": [
+  {
+   "source": "batch-02.txt line 740",
+   "text": "Supercapacitor",
+   "under": "Wikipedia Category:Electrical components (article titles)",
+   "via": "pipeline.py precision (flagged by the reviewer)",
+   "when": "2026-12-25"
+  },
+  {
+   "source": "batch-03.txt line 154",
+   "text": "Supercapacitor (Electric double-layer capacitor)",
+   "under": "Wikipedia page: Electronic component (list entries)",
+   "via": "pipeline.py precision (flagged by the reviewer)",
+   "when": "2026-12-25"
+  }
+ ],
+ "thermal cutoff": [
+  {
+   "source": "batch-02.txt line 775",
+   "text": "Thermal cutoff",
+   "under": "Wikipedia Category:Electrical components (article titles)",
+   "via": "pipeline.py precision (flagged by the reviewer)",
+   "when": "2026-12-25"
+  }
+ ],
+ "video decoder chip": [
+  {
+   "source": "unknown",
+   "via": "precision-sweep.py (flagged by the reviewer)",
+   "when": "2026-12-25"
+  }
+ ],
+ "video encoder chip": [
+  {
+   "source": "unknown",
+   "via": "precision-sweep.py (flagged by the reviewer)",
+   "when": "2026-12-25"
   }
  ]
 }

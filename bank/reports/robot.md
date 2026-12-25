@@ -209,11 +209,61 @@ Bit Flip:
 | search | pending |  |
 | report | pending |  |
 
+## robot
+_Name a real, physical robot (a specific built machine or model, not a fictional character or a software bot)_
+
+Works on my machine:
+- [ ] Shakey
+- [ ] Unimate
+- [ ] BigDog
+- [ ] Sojourner
+- [ ] other: 
+
+Bit Flip:
+- [ ] Elektro
+- [ ] Raibert Hopper
+- [ ] PrOP-M
+- [ ] Freddy
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 188 |
+| harvest | done | 1 |
+| filter | done | 77 |
+| compare | done | 0 |
+| escalate | done | 13 |
+| merge | done | 26 |
+| aliases | done | 32 |
+| recall | failed | 18 |
+| links | pending |  |
+| precision | pending |  |
+| search | pending |  |
+| report | pending |  |
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-12-25 11:43 UTC (Sonnet; its 0 unsure to Opus, which answered 0; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (38): YuMi, Motoman, Versatran, IRB 6, Famulus, Cincinnati Milacron T3, Moxi, ROBODOC, CyberKnife, HelpMate, ZEUS, Proteus, Relay, Mako, Cog, Elmer and Elsie, Johns Hopkins Beast, Genghis, Dante II, Hilare, Boss, QRIO, Ameca, Figure 01, HRP-2, WildCat, T-HR3, Honda P2, WABIAN, Vector, Jibo, Robosapien, Automower, Hexbug, Romo, Kuri, MiP, VIPER.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/robot.md: 1.
+- Left for you in the Inbox: 0 (0 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+## Precision sample
+
+20/20 sampled answers are members (100%); 19/20 also have an acceptable tier. Not members: none.
+
 ## Pipeline report
 
-Generated 2026-12-25 05:44 UTC by scripts/bank/pipeline.py (stages built by pipeline v1). Status stays `draft`: approval is the owner's call.
-
-**INCOMPLETE RUN: stage recall failed: GATE FAILED: head recall: head 10/14 well-known probe answers playable (71%, bar 80% for claude-sonnet-5-5); all depths 73/112 (65%); 38 Inbox-only, 1 added to the Inbox; misses: YuMi, Motoman, Versatran, IRB 6, Famulus, Cincinnati Milacron T3, Moxi, ROBODOC, CyberKnife, HelpMate, ZEUS, Proteus ... **
+Generated 2026-12-25 11:47 UTC by scripts/bank/pipeline.py (stages built by pipeline v1). Status stays `draft`: approval is the owner's call.
 
 Needs a human look:
 - scripts/bank/plans/robot.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)
@@ -225,9 +275,11 @@ Needs a human look:
 |---|---|---|
 | filter kept | PASS | pass A kept 155, pass B kept 144 of 683 harvested lines |
 | obvious coverage | PASS | 25/25 obvious answers accepted |
-| head recall | FAIL | head 10/14 well-known probe answers playable (71%, bar 80% for claude-sonnet-5-5); all depths 73/112 (65%); 38 Inbox-only, 1 added to the Inbox; misses: YuMi, Motoman, Versatran, IRB 6, Famulus, Cincinnati Milacron T3, Moxi, ROBODOC, CyberKnife, HelpMate, ZEUS, Proteus ... (design/recall/robot-probe.md): below 80%; promote the Inbox lines into tiers (or fix the plan's sources), then rerun with --from recall |
-| answer count | PASS | 159 tiered answers (roadmap admission test: at least 40) |
-| overlap with existing categories | PASS | common-password: 29/159 (18%) already score there, e.g. spot, pepper, optimus, atlas, spirit |
+| head recall | PASS | head 14/14 well-known probe answers playable (100%, bar 80% for claude-sonnet-5-5); all depths 111/111 (100%); 0 Inbox-only, 0 added to the Inbox; misses:  (design/recall/robot-probe.md) |
+| link coverage | WARN | 71/197 answers have an article (71 found now) (36%); score.py looks up the rest itself |
+| precision | PASS | 20/20 sampled answers are members (100%), 19/20 with acceptable tier |
+| answer count | PASS | 197 tiered answers (roadmap admission test: at least 40) |
+| overlap with existing categories | PASS | common-password: 34/197 (17%) already score there, e.g. spot, pepper, optimus, atlas, spirit |
 | picks (owner) | PASS | 1 Bit Flip, 0 Works on my machine in the file; approval needs exactly 1 Bit Flip (Works on my machine: none or more): choose from the shortlists below |
 | source kinds the card promises | PASS | every promised kind has a source, or the card promises none |
 
@@ -238,14 +290,14 @@ Needs a human look:
 | Off-by-one | 3 | 3 |
 | Works on my machine | 0 | 0 |
 | Null pointer exception | 9 | 9 |
-| Memory leak | 23 | 23 |
-| Race condition | 38 | 38 |
-| Heisenbug | 85 | 85 |
+| Memory leak | 27 | 27 |
+| Race condition | 54 | 54 |
+| Heisenbug | 103 | 103 |
 | Bit Flip | 1 | 0 |
 
-Inbox (never accepted in play): 39.
+Inbox (never accepted in play): 0.
 
-Source gaps (report only, adopting a source is the owner's call): 39 listed answers the bank lacks; 17 proposed sources exist (design/source-audit/robot.md).
+Source gaps (report only, adopting a source is the owner's call): 1 listed answers the bank lacks; 17 proposed sources exist (design/source-audit/robot.md).
 
 ### Preliminary picks (confirm or swap)
 
@@ -292,9 +344,9 @@ Bit Flip:
 | compare | done | 0 |
 | escalate | done | 13 |
 | merge | done | 26 |
-| aliases | done | 32 |
-| recall | failed | 18 |
-| links | pending |  |
-| precision | pending |  |
-| search | pending |  |
-| report | pending |  |
+| aliases | done | 23 |
+| recall | done | 11 |
+| links | done | 0 |
+| precision | done | 9 |
+| search | done | 1 |
+| report | running |  |

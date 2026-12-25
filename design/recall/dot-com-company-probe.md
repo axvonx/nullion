@@ -1,0 +1,173 @@
+# Head-recall probe: dot-com-company (Name an internet company from the late-1990s dot-com bubble (founded or IPO'd 1995-2001), whether it crashed or survived)
+
+Head (53 probe answers with >= 1000 monthly Wikipedia views; probe written by claude-sonnet-5-5): 87% playable, bar 80%. All depths: 140 of 141 real probe answers are playable (99%); 0 only in the Inbox; 1 new ones added to the Inbox (2 more the judge was unsure of, not counted); 13 probe answers judged not members (out of scope or not real).
+
+## Misses by sub-kind
+- community and hosting: Blue Mountain Arts
+- delivery and grocery: Pizza.com
+- internet software, infrastructure services and access: VA Linux, Cobalt Networks, Macromedia, Covad, Northpoint Communications, Rhythms NetConnections
+- marketplaces and online services: Webvan Group, NetSol Technologies
+- media and entertainment: Mp3.com Inc, Motley Fool, Gemstar
+- portals and search: HotBot, MetaCrawler, Dogpile, WebCrawler, MSN
+
+## Inbox only (rejected in play until promoted)
+
+## Judged
+- Pizza.com (×1): **to the Inbox** (judge unsure) as Pizza.com (heisenbug): The domain is known for its 2008 sale, but I cannot confirm a company under this name from the bubble era.
+- HotBot (×1): not an answer: It was a search engine product of Wired's HotWired, not a company.
+- MetaCrawler (×1): not an answer: It was a university-built metasearch site later owned by Go2net, not a company.
+- Dogpile (×1): **to the Inbox** as Dogpile (leak): A metasearch web business started in 1996 and later bought by Go2net.
+- WebCrawler (×1): not an answer: It began in 1994 as a university project and was a search product owned by AOL and then Excite, not a company.
+- MSN (×1): not an answer: It is a Microsoft service, not a company.
+- Blue Mountain Arts (×1): not an answer: It is a card publisher founded in 1971 with no IPO in the window, despite its popular e-card site.
+- Webvan Group (×1): the model's name 'Webvan' is already in the bank: Webvan Group was the corporate name of the online grocer that IPO'd in 1999.
+- NetSol Technologies (×1): **to the Inbox** (judge unsure) as NetSol Technologies (heisenbug): It is a software firm listed in 1999, but whether it counts as an internet business is unclear.
+- Mp3.com Inc (×1): the model's name 'MP3.com' is already in the bank: An online music company that IPO'd in 1999.
+- Motley Fool (×1): not an answer: It was founded in 1993 and had no IPO in the window.
+- Gemstar (×1): not an answer: It made TV programme guide and VCR technology and was not an internet business.
+- VA Linux (×1): not an answer: At its 1999 IPO it was a maker of Linux computer hardware, which is excluded.
+- Cobalt Networks (×1): not an answer: It was a server appliance hardware maker.
+- Macromedia (×1): not an answer: It was founded in 1992 and IPO'd in 1993, before the window.
+- Covad (×1): not an answer: It was a DSL telecom carrier, which is excluded.
+- Northpoint Communications (×1): not an answer: It was a DSL telecom carrier, which is excluded.
+- Rhythms NetConnections (×1): not an answer: It was a DSL telecom carrier, which is excluded.
+
+## Covered
+- Amazon
+- Pets.com
+- eToys
+- Boo.com
+- Buy.com
+- Value America
+- Beenz
+- Garden.com
+- MotherNature.com
+- Cyberian Outpost
+- Egghead.com
+- Fogdog
+- Furniture.com
+- Living.com
+- Pop.com
+- Bluefly
+- Drugstore.com
+- PlanetRx
+- Chemdex
+- Cdnow
+- Onsale
+- Beyond.com
+- Webvan
+- Kozmo.com
+- HomeGrocer
+- UrbanFetch
+- Peapod
+- Streamline.com
+- ShopLink
+- Pink Dot
+- Cybershop
+- NetGrocer
+- EthnicGrocer
+- Yahoo
+- Google
+- AOL
+- Excite
+- Lycos
+- Ask Jeeves
+- Infoseek
+- AltaVista
+- Netscape
+- GoTo.com
+- LookSmart
+- Inktomi
+- Northern Light
+- About.com
+- Snap.com
+- Go2Net
+- iWon
+- Baidu
+- GeoCities
+- theGlobe.com
+- Tripod
+- Xoom
+- Angelfire
+- Classmates.com
+- SixDegrees.com
+- iVillage
+- Excite@Home
+- EarthLink
+- Homestead
+- FortuneCity
+- Bolt.com
+- Talk City
+- Women.com
+- Juno Online
+- NetZero
+- Friends Reunited
+- Rackspace
+- Exodus Communications
+- eBay
+- PayPal
+- Priceline
+- Flooz
+- VerticalNet
+- E*Trade
+- Expedia
+- Travelocity
+- Ariba
+- CarsDirect
+- Autobytel
+- Monster.com
+- HotJobs
+- CareerBuilder
+- WebMD
+- Commerce One
+- FreeMarkets
+- Ventro
+- NetBank
+- Lending Tree
+- Bidz
+- uBid
+- Half.com
+- govWorks
+- Mortgage.com
+- Napster
+- Broadcast.com
+- TheStreet.com
+- Salon
+- Pixelon
+- MP3.com
+- RealNetworks
+- Kibu.com
+- Digital Entertainment Network
+- CNET
+- Drudge Report
+- Scour
+- Atom Films
+- Icebox
+- Pseudo Programs
+- Launch Media
+- Emusic
+- iFilm
+- Shockwave.com
+- Quokka Sports
+- MarketWatch
+- Slate
+- theknot
+- Akamai
+- DoubleClick
+- InfoSpace
+- VeriSign
+- Network Solutions
+- Red Hat
+- Razorfish
+- Scient
+- Viant
+- MarchFirst
+- USWeb
+- Digital Island
+- PSINet
+- UUNet
+- Vignette
+- BroadVision
+- Intraware
+- Digex
+- Tucows

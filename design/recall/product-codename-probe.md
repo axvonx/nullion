@@ -1,30 +1,28 @@
 # Head-recall probe: product-codename (Name the internal codename of an operating system or game console (e.g. Longhorn, Revolution), not a chip architecture or public release name)
 
-Head (44 probe answers with >= 1000 monthly Wikipedia views; probe written by claude-sonnet-5-5): 75% playable, bar 80%. All depths: 109 of 177 real probe answers are playable (62%); 66 only in the Inbox; 2 new ones added to the Inbox (1 more the judge was unsure of, not counted); 12 probe answers judged not members (out of scope or not real).
+Head (44 probe answers with >= 1000 monthly Wikipedia views; probe written by claude-sonnet-5-5): 82% playable, bar 80%. All depths: 114 of 170 real probe answers are playable (67%); 56 only in the Inbox; 0 new ones added to the Inbox (0 more the judge was unsure of, not counted); 20 probe answers judged not members (out of scope or not real).
 
 ## Misses by sub-kind
-- computers, phones and other devices: Sholes, Passion, Dream, Lampshade, Taco, Alchemy, Pavilion, Surface Courier, Project Andromeda, Project Centaurus, Project Sienna, Project Crimson, Project Elysium, Project Oasis, Project Stratus, Project Chameleon, Project Spectre, Project Iris, Project Starfish, Project Dune, Mirrored Drive Doors, Cortana
-- console add-ons and peripherals: Project Sidekick, Project Sylph, Project Mercury, Project Pegasus, Project Gamma, Project Phoenix, Project Echo, Project Q, Project Ayanami, Project Portal, Project Wave, Project Jupiter, Project Spark, Project Rift, Project Sim, Project Rain, Project Fuel, Project Dolphin 2, Project Kinect, Project Cafe Controller, Project Dualshock, Project Revolution
-- game consoles and handhelds: Prospero, Ariel, Project Ultra 64, Project Banjo, Project Emerald, Project Indy, Project Deckard, Lynx Handy, Project Rainbow, Sonic Boom, Saturn Dolphin, Project Dolphin, Jaguar Project Alpine, Ridge Racer
-- operating systems and their updates: Zeke, Sonoma Valley, Mantle, Sinclair, Tiger Tail, Chicago 95
-- other software products: Chicago Office, Project Mobius, Project Siena, Project Oxford, Project Brainwave, Project Olympus, Project Ara, Project Treble, Project Mainline, Project Butter, Project Soli, Project Starline, Project Glass, Project Loon, WinFS, Aero, Chakra, Ribbon, Project Fi
+- computers, phones and other devices: Spartacus, Cube, Lampshade, Taco, Alchemy, Niagara, Sunfire, Project Centaurus, Project Sienna, Project Crimson, Project Elysium, Project Oasis, Project Stratus, Project Zephyr, Project Chameleon, Project Spectre, Project Iris, Project Starfish, Project Dune, Project Zero, Mirrored Drive Doors, Cortana, Pavilion
+- console add-ons and peripherals: Project Sidekick, Project Sylph, Project Mercury, Project Pegasus, Project Gamma, Project Phoenix, Project Echo, Project Q, Project Ayanami, Project Portal, Project Neo, Project Wave, Project Jupiter, Project Rift, Project Sim, Project Rain, Project Fuel, Project Dolphin 2, Project Kinect, Project Cafe Controller, Project Dualshock, Project Revolution, Project Spark
+- game consoles and handhelds: Ariel, Oberon, Project Banjo, Project Emerald, Project Indy, Project Deckard, Jaguar Project Alpine, Project Rainbow, Vortex, Saturn Dolphin, Project Dolphin, Ridge Racer, Sonic Boom
+- operating systems and their updates: Zeke, Sonoma Valley, Sinclair, Tiger Tail, Chicago 95, Mantle
+- other software products: Chakra, Project Mobius, Project Siena, Project Brainwave, Project Olympus, Project Mainline, Chicago Office, Aero, Ribbon, Project Treble, Project Butter, Project Fi, Project Loon
 
 ## Inbox only (rejected in play until promoted)
 - Zeke
 - Sonoma Valley
-- Mantle
 - Sinclair
 - Tiger Tail
-- Prospero
 - Ariel
-- Project Ultra 64
+- Oberon
 - Project Banjo
 - Project Emerald
 - Project Indy
 - Project Deckard
-- Lynx Handy
+- Jaguar Project Alpine
 - Project Rainbow
-- Sonic Boom
+- Vortex
 - Project Sidekick
 - Project Sylph
 - Project Mercury
@@ -35,66 +33,63 @@ Head (44 probe answers with >= 1000 monthly Wikipedia views; probe written by cl
 - Project Q
 - Project Ayanami
 - Project Portal
+- Project Neo
 - Project Wave
 - Project Jupiter
-- Project Spark
 - Project Rift
 - Project Sim
 - Project Rain
 - Project Fuel
-- Sholes
-- Passion
-- Dream
+- Spartacus
+- Cube
 - Lampshade
 - Taco
 - Alchemy
-- Pavilion
-- Surface Courier
-- Project Andromeda
+- Niagara
+- Sunfire
 - Project Centaurus
 - Project Sienna
 - Project Crimson
 - Project Elysium
 - Project Oasis
 - Project Stratus
+- Project Zephyr
 - Project Chameleon
 - Project Spectre
 - Project Iris
 - Project Starfish
 - Project Dune
-- Chicago Office
+- Project Zero
+- Chakra
 - Project Mobius
 - Project Siena
-- Project Oxford
 - Project Brainwave
 - Project Olympus
-- Project Ara
-- Project Treble
 - Project Mainline
-- Project Butter
-- Project Soli
-- Project Starline
-- Project Glass
-- Project Loon
 
 ## Judged
-- Chicago 95 (×1): not an answer: Chicago was the codename and 95 the release name; Chicago95 is a later desktop theme.
-- Saturn Dolphin (×1): not an answer: It mashes Sega's Saturn with the GameCube codename Dolphin and names no product.
-- Project Dolphin (×1): the model's name 'Dolphin' is already in the bank: Dolphin was the GameCube's development codename, accepted with or without "Project".
-- Jaguar Project Alpine (×1): **to the Inbox** (judge unsure) as Jaguar Project Alpine (heisenbug): Alpine is associated with Atari Jaguar development hardware, but this phrase is not a codename I can confirm.
-- Ridge Racer (×1): not an answer: It is a released Namco racing game, not a development codename.
-- Project Dolphin 2 (×1): not an answer: The GameCube's successor was codenamed Revolution, and this is not an established codename.
-- Project Kinect (×1): not an answer: Kinect is the retail name; its codename was Project Natal.
-- Project Cafe Controller (×1): not an answer: Project Café was the Wii U codename, but adding "Controller" does not make a named codename.
-- Project Dualshock (×1): not an answer: DualShock is a retail controller name, not a codename.
+- Chicago 95 (×1): not an answer: It blends the codename Chicago with Windows 95 (Chicago95 is a desktop theme), and is not itself a development codename.
+- Mantle (×1): not an answer: Mantle was the public name of AMD's graphics API.
+- Saturn Dolphin (×1): not an answer: It mixes Sega's Saturn with the GameCube codename Dolphin and names no known project.
+- Project Dolphin (×1): the model's name 'Dolphin' is already in the bank: Dolphin was the GameCube's development codename.
+- Ridge Racer (×1): not an answer: It is a Namco racing game title.
+- Sonic Boom (×1): not an answer: It is a released Sonic franchise title.
+- Project Dolphin 2 (×1): not an answer: No console or operating system is known to have had this codename.
+- Project Kinect (×1): not an answer: Kinect is the retail name, and its development codename was Project Natal.
+- Project Cafe Controller (×1): not an answer: Project Café was the Wii U codename, and adding Controller is a description rather than a codename.
+- Project Dualshock (×1): not an answer: DualShock is Sony's retail controller name, not a project codename.
 - Project Revolution (×1): the model's name 'Revolution' is already in the bank: Revolution was the Wii's development codename.
-- Mirrored Drive Doors (×1): not an answer: It is a descriptive model designation for a released Power Mac G4, not a development codename.
-- Cortana (×1): not an answer: Although it began as a codename, Cortana is the public release name of Microsoft's assistant.
-- WinFS (×1): **to the Inbox** as WinFS (leak): It was the code name of Microsoft's cancelled Longhorn-era storage system.
-- Aero (×1): not an answer: Windows Aero is the marketed name of the Vista and 7 visual style.
-- Chakra (×1): **to the Inbox** as Chakra (race): Microsoft introduced IE9's new JavaScript engine under the code name Chakra, which stayed in use after launch.
-- Ribbon (×1): not an answer: It is the public name of an Office interface element.
-- Project Fi (×1): not an answer: It was the public brand of Google's mobile service, later renamed Google Fi.
+- Project Spark (×1): not an answer: It is the public release name of a Microsoft game-creation title.
+- Mirrored Drive Doors (×1): not an answer: It is a descriptive model name for a Power Mac G4, not its internal codename.
+- Cortana (×1): not an answer: Although used during development, Cortana was also the name the assistant was released under.
+- Pavilion (×1): not an answer: Pavilion is HP's retail PC line.
+- Chicago Office (×1): not an answer: It is not a known codename, only Chicago combined with Office.
+- Aero (×1): not an answer: Aero is the marketed name of the Windows Vista interface design.
+- Ribbon (×1): not an answer: The Ribbon is a user-interface element in Office.
+- Project Treble (×1): not an answer: It is the publicly announced name of an Android architecture initiative, not a product's internal codename.
+- Project Butter (×1): not an answer: It is the publicly announced name of an Android performance initiative, not a product's internal codename.
+- Project Fi (×1): not an answer: Project Fi was the public release name of Google's mobile service.
+- Project Loon (×1): not an answer: It was the public name of Google's balloon internet venture, later shortened to Loon.
 
 ## Covered
 - Longhorn
@@ -142,46 +137,45 @@ Head (44 probe answers with >= 1000 monthly Wikipedia views; probe written by cl
 - Anaconda
 - Scorpio
 - Project Atlantis
-- Oberon
+- Prospero
 - Trinity
+- Project Ultra 64
 - Pico
 - Mars
+- Lynx Handy
 - Jaguar Project Panther
-- Vortex
 - Brooklyn
 - Keystone
 - Project Natal
 - Project Morpheus
 - Project Gemini
-- Project Neo
 - Sawtooth
 - Pismo
 - Purple
+- Sholes
+- Passion
+- Dream
 - Lombard
 - Wallstreet
 - Kanga
-- Spartacus
 - Gossamer
 - Mystic
 - Yikes
-- Cube
 - Venus
 - Bandit
 - Pippin
-- Niagara
-- Sunfire
 - Fusion
+- Surface Courier
+- Project Andromeda
 - Project Astoria
 - Project Pioneer
 - Project Aurora
 - Project Orion
-- Project Zephyr
 - Project Liberty
 - Project Hailstorm
 - Project Valkyrie
 - Project Genesis
 - Project Mustang
-- Project Zero
 - Whidbey
 - Yukon
 - Avalon
@@ -196,11 +190,17 @@ Head (44 probe answers with >= 1000 monthly Wikipedia views; probe written by cl
 - Hekaton
 - Sparkle
 - Longhorn Server
+- WinFS
 - Jupiter
 - Roslyn
 - Project Astro
 - Spartan
 - Metro
 - Project Greenwich
+- Project Oxford
 - Project Tango
+- Project Ara
 - Project Volta
+- Project Soli
+- Project Starline
+- Project Glass

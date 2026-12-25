@@ -1,0 +1,254 @@
+{
+ "Essential Phone": [
+  {
+   "first_why": "Essential's only phone, a single model; line status doubtful.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 6/10; below 90%: every accepted line reviewed (1 more, 0 more flagged); flagged (rejected): Essential Phone (A single model (PH-1), despite the source categories and article.); Palm Centro (A single Palm smartphone model, not a line or series.); Nokia Asha (Chiefly Series 40 feature phones, excluded by scope, though the source category lists some as smartphones.); Motorola A (A model-number prefix spanning varied handsets, including feature phones, not a named smartphone line; no source.); Librem 5 (A single Purism phone model, not a line; the article confirms only that the device exists.); Siemens SX (A model prefix (SX1, SX45), not a marketed product line; no source.); Jolla Phone (Name of a specific Jolla handset, not a product line or series; no source.)",
+   "verdict": "reject",
+   "when": "2026-12-25 11:45 UTC",
+   "why": "the precision check: A single model (PH-1), despite the source categories and article."
+  }
+ ],
+ "Gionee Elife": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 6/10; below 90%: every accepted line reviewed (1 more, 0 more flagged); flagged (rejected): Essential Phone (A single model (PH-1), despite the source categories and article.); Palm Centro (A single Palm smartphone model, not a line or series.); Nokia Asha (Chiefly Series 40 feature phones, excluded by scope, though the source category lists some as smartphones.); Motorola A (A model-number prefix spanning varied handsets, including feature phones, not a named smartphone line; no source.); Librem 5 (A single Purism phone model, not a line; the article confirms only that the device exists.); Siemens SX (A model prefix (SX1, SX45), not a marketed product line; no source.); Jolla Phone (Name of a specific Jolla handset, not a product line or series; no source.)",
+   "verdict": "accept",
+   "when": "2026-12-25 11:45 UTC",
+   "why": "Gionee's named smartphone series."
+  }
+ ],
+ "HP iPAQ Voice Messenger": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 6/10; below 90%: every accepted line reviewed (1 more, 0 more flagged); flagged (rejected): Essential Phone (A single model (PH-1), despite the source categories and article.); Palm Centro (A single Palm smartphone model, not a line or series.); Nokia Asha (Chiefly Series 40 feature phones, excluded by scope, though the source category lists some as smartphones.); Motorola A (A model-number prefix spanning varied handsets, including feature phones, not a named smartphone line; no source.); Librem 5 (A single Purism phone model, not a line; the article confirms only that the device exists.); Siemens SX (A model prefix (SX1, SX45), not a marketed product line; no source.); Jolla Phone (Name of a specific Jolla handset, not a product line or series; no source.)",
+   "verdict": "reject",
+   "when": "2026-12-25 11:45 UTC",
+   "why": "A single iPAQ model, not a product line."
+  }
+ ],
+ "Jolla Phone": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 6/10; below 90%: every accepted line reviewed (1 more, 0 more flagged); flagged (rejected): Essential Phone (A single model (PH-1), despite the source categories and article.); Palm Centro (A single Palm smartphone model, not a line or series.); Nokia Asha (Chiefly Series 40 feature phones, excluded by scope, though the source category lists some as smartphones.); Motorola A (A model-number prefix spanning varied handsets, including feature phones, not a named smartphone line; no source.); Librem 5 (A single Purism phone model, not a line; the article confirms only that the device exists.); Siemens SX (A model prefix (SX1, SX45), not a marketed product line; no source.); Jolla Phone (Name of a specific Jolla handset, not a product line or series; no source.)",
+   "verdict": "reject",
+   "when": "2026-12-25 11:45 UTC",
+   "why": "the precision check: Name of a specific Jolla handset, not a product line or series; no source."
+  }
+ ],
+ "Kyocera DuraForce": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 6/10; below 90%: every accepted line reviewed (1 more, 0 more flagged); flagged (rejected): Essential Phone (A single model (PH-1), despite the source categories and article.); Palm Centro (A single Palm smartphone model, not a line or series.); Nokia Asha (Chiefly Series 40 feature phones, excluded by scope, though the source category lists some as smartphones.); Motorola A (A model-number prefix spanning varied handsets, including feature phones, not a named smartphone line; no source.); Librem 5 (A single Purism phone model, not a line; the article confirms only that the device exists.); Siemens SX (A model prefix (SX1, SX45), not a marketed product line; no source.); Jolla Phone (Name of a specific Jolla handset, not a product line or series; no source.)",
+   "verdict": "accept",
+   "when": "2026-12-25 11:45 UTC",
+   "why": "Kyocera's rugged smartphone line."
+  }
+ ],
+ "Legion Phone": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 6/10; below 90%: every accepted line reviewed (1 more, 0 more flagged); flagged (rejected): Essential Phone (A single model (PH-1), despite the source categories and article.); Palm Centro (A single Palm smartphone model, not a line or series.); Nokia Asha (Chiefly Series 40 feature phones, excluded by scope, though the source category lists some as smartphones.); Motorola A (A model-number prefix spanning varied handsets, including feature phones, not a named smartphone line; no source.); Librem 5 (A single Purism phone model, not a line; the article confirms only that the device exists.); Siemens SX (A model prefix (SX1, SX45), not a marketed product line; no source.); Jolla Phone (Name of a specific Jolla handset, not a product line or series; no source.)",
+   "verdict": "accept",
+   "when": "2026-12-25 11:45 UTC",
+   "why": "Lenovo's gaming smartphone line."
+  }
+ ],
+ "Librem 5": [
+  {
+   "first_why": "Purism's only phone; a single model rather than a line.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 6/10; below 90%: every accepted line reviewed (1 more, 0 more flagged); flagged (rejected): Essential Phone (A single model (PH-1), despite the source categories and article.); Palm Centro (A single Palm smartphone model, not a line or series.); Nokia Asha (Chiefly Series 40 feature phones, excluded by scope, though the source category lists some as smartphones.); Motorola A (A model-number prefix spanning varied handsets, including feature phones, not a named smartphone line; no source.); Librem 5 (A single Purism phone model, not a line; the article confirms only that the device exists.); Siemens SX (A model prefix (SX1, SX45), not a marketed product line; no source.); Jolla Phone (Name of a specific Jolla handset, not a product line or series; no source.)",
+   "verdict": "reject",
+   "when": "2026-12-25 11:45 UTC",
+   "why": "the precision check: A single Purism phone model, not a line; the article confirms only that the device exists."
+  }
+ ],
+ "Microsoft Kin": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 6/10; below 90%: every accepted line reviewed (1 more, 0 more flagged); flagged (rejected): Essential Phone (A single model (PH-1), despite the source categories and article.); Palm Centro (A single Palm smartphone model, not a line or series.); Nokia Asha (Chiefly Series 40 feature phones, excluded by scope, though the source category lists some as smartphones.); Motorola A (A model-number prefix spanning varied handsets, including feature phones, not a named smartphone line; no source.); Librem 5 (A single Purism phone model, not a line; the article confirms only that the device exists.); Siemens SX (A model prefix (SX1, SX45), not a marketed product line; no source.); Jolla Phone (Name of a specific Jolla handset, not a product line or series; no source.)",
+   "verdict": "accept",
+   "when": "2026-12-25 11:45 UTC",
+   "why": "Scope rules Microsoft Kin in."
+  }
+ ],
+ "Motorola A": [
+  {
+   "first_why": "Motorola A series mixes smartphones and feature phones; awkward name.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 6/10; below 90%: every accepted line reviewed (1 more, 0 more flagged); flagged (rejected): Essential Phone (A single model (PH-1), despite the source categories and article.); Palm Centro (A single Palm smartphone model, not a line or series.); Nokia Asha (Chiefly Series 40 feature phones, excluded by scope, though the source category lists some as smartphones.); Motorola A (A model-number prefix spanning varied handsets, including feature phones, not a named smartphone line; no source.); Librem 5 (A single Purism phone model, not a line; the article confirms only that the device exists.); Siemens SX (A model prefix (SX1, SX45), not a marketed product line; no source.); Jolla Phone (Name of a specific Jolla handset, not a product line or series; no source.)",
+   "verdict": "reject",
+   "when": "2026-12-25 11:45 UTC",
+   "why": "the precision check: A model-number prefix spanning varied handsets, including feature phones, not a named smartphone line; no source."
+  }
+ ],
+ "Nokia Asha": [
+  {
+   "first_why": "Asha was mostly feature phones, though sometimes marketed as smartphones.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 6/10; below 90%: every accepted line reviewed (1 more, 0 more flagged); flagged (rejected): Essential Phone (A single model (PH-1), despite the source categories and article.); Palm Centro (A single Palm smartphone model, not a line or series.); Nokia Asha (Chiefly Series 40 feature phones, excluded by scope, though the source category lists some as smartphones.); Motorola A (A model-number prefix spanning varied handsets, including feature phones, not a named smartphone line; no source.); Librem 5 (A single Purism phone model, not a line; the article confirms only that the device exists.); Siemens SX (A model prefix (SX1, SX45), not a marketed product line; no source.); Jolla Phone (Name of a specific Jolla handset, not a product line or series; no source.)",
+   "verdict": "reject",
+   "when": "2026-12-25 11:45 UTC",
+   "why": "the precision check: Chiefly Series 40 feature phones, excluded by scope, though the source category lists some as smartphones."
+  }
+ ],
+ "Orange SPV": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 6/10; below 90%: every accepted line reviewed (1 more, 0 more flagged); flagged (rejected): Essential Phone (A single model (PH-1), despite the source categories and article.); Palm Centro (A single Palm smartphone model, not a line or series.); Nokia Asha (Chiefly Series 40 feature phones, excluded by scope, though the source category lists some as smartphones.); Motorola A (A model-number prefix spanning varied handsets, including feature phones, not a named smartphone line; no source.); Librem 5 (A single Purism phone model, not a line; the article confirms only that the device exists.); Siemens SX (A model prefix (SX1, SX45), not a marketed product line; no source.); Jolla Phone (Name of a specific Jolla handset, not a product line or series; no source.)",
+   "verdict": "accept",
+   "when": "2026-12-25 11:45 UTC",
+   "why": "Orange's branded line of Windows Mobile smartphones."
+  }
+ ],
+ "Palm Centro": [
+  {
+   "first_why": "Real Palm smartphone, but arguably a single model rather than a line.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 6/10; below 90%: every accepted line reviewed (1 more, 0 more flagged); flagged (rejected): Essential Phone (A single model (PH-1), despite the source categories and article.); Palm Centro (A single Palm smartphone model, not a line or series.); Nokia Asha (Chiefly Series 40 feature phones, excluded by scope, though the source category lists some as smartphones.); Motorola A (A model-number prefix spanning varied handsets, including feature phones, not a named smartphone line; no source.); Librem 5 (A single Purism phone model, not a line; the article confirms only that the device exists.); Siemens SX (A model prefix (SX1, SX45), not a marketed product line; no source.); Jolla Phone (Name of a specific Jolla handset, not a product line or series; no source.)",
+   "verdict": "reject",
+   "when": "2026-12-25 11:45 UTC",
+   "why": "the precision check: A single Palm smartphone model, not a line or series."
+  }
+ ],
+ "Palm Pre": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 6/10; below 90%: every accepted line reviewed (1 more, 0 more flagged); flagged (rejected): Essential Phone (A single model (PH-1), despite the source categories and article.); Palm Centro (A single Palm smartphone model, not a line or series.); Nokia Asha (Chiefly Series 40 feature phones, excluded by scope, though the source category lists some as smartphones.); Motorola A (A model-number prefix spanning varied handsets, including feature phones, not a named smartphone line; no source.); Librem 5 (A single Purism phone model, not a line; the article confirms only that the device exists.); Siemens SX (A model prefix (SX1, SX45), not a marketed product line; no source.); Jolla Phone (Name of a specific Jolla handset, not a product line or series; no source.)",
+   "verdict": "accept",
+   "when": "2026-12-25 11:45 UTC",
+   "why": "Scope lists Palm Pre as a discontinued line."
+  }
+ ],
+ "PinePhone": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 6/10; below 90%: every accepted line reviewed (1 more, 0 more flagged); flagged (rejected): Essential Phone (A single model (PH-1), despite the source categories and article.); Palm Centro (A single Palm smartphone model, not a line or series.); Nokia Asha (Chiefly Series 40 feature phones, excluded by scope, though the source category lists some as smartphones.); Motorola A (A model-number prefix spanning varied handsets, including feature phones, not a named smartphone line; no source.); Librem 5 (A single Purism phone model, not a line; the article confirms only that the device exists.); Siemens SX (A model prefix (SX1, SX45), not a marketed product line; no source.); Jolla Phone (Name of a specific Jolla handset, not a product line or series; no source.)",
+   "verdict": "accept",
+   "when": "2026-12-25 11:45 UTC",
+   "why": "Pine64's Linux smartphone line; scope names it."
+  }
+ ],
+ "Punkt": [
+  {
+   "first_why": "Brand mostly of minimalist feature phones, with some smartphones.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 6/10; below 90%: every accepted line reviewed (1 more, 0 more flagged); flagged (rejected): Essential Phone (A single model (PH-1), despite the source categories and article.); Palm Centro (A single Palm smartphone model, not a line or series.); Nokia Asha (Chiefly Series 40 feature phones, excluded by scope, though the source category lists some as smartphones.); Motorola A (A model-number prefix spanning varied handsets, including feature phones, not a named smartphone line; no source.); Librem 5 (A single Purism phone model, not a line; the article confirms only that the device exists.); Siemens SX (A model prefix (SX1, SX45), not a marketed product line; no source.); Jolla Phone (Name of a specific Jolla handset, not a product line or series; no source.)",
+   "verdict": "reject",
+   "when": "2026-12-25 11:45 UTC",
+   "why": "Maker name alone; its phones are mostly feature phones, smartphones are the MC line."
+  }
+ ],
+ "Realme Number": [
+  {
+   "first_why": "Real Realme series, but \"Number\" is a loose label players rarely type.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 6/10; below 90%: every accepted line reviewed (1 more, 0 more flagged); flagged (rejected): Essential Phone (A single model (PH-1), despite the source categories and article.); Palm Centro (A single Palm smartphone model, not a line or series.); Nokia Asha (Chiefly Series 40 feature phones, excluded by scope, though the source category lists some as smartphones.); Motorola A (A model-number prefix spanning varied handsets, including feature phones, not a named smartphone line; no source.); Librem 5 (A single Purism phone model, not a line; the article confirms only that the device exists.); Siemens SX (A model prefix (SX1, SX45), not a marketed product line; no source.); Jolla Phone (Name of a specific Jolla handset, not a product line or series; no source.)",
+   "verdict": "accept",
+   "when": "2026-12-25 11:45 UTC",
+   "why": "Realme's official numbered series, marketed as the Number Series; a named line."
+  }
+ ],
+ "SHIFTphone": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 6/10; below 90%: every accepted line reviewed (1 more, 0 more flagged); flagged (rejected): Essential Phone (A single model (PH-1), despite the source categories and article.); Palm Centro (A single Palm smartphone model, not a line or series.); Nokia Asha (Chiefly Series 40 feature phones, excluded by scope, though the source category lists some as smartphones.); Motorola A (A model-number prefix spanning varied handsets, including feature phones, not a named smartphone line; no source.); Librem 5 (A single Purism phone model, not a line; the article confirms only that the device exists.); Siemens SX (A model prefix (SX1, SX45), not a marketed product line; no source.); Jolla Phone (Name of a specific Jolla handset, not a product line or series; no source.)",
+   "verdict": "accept",
+   "when": "2026-12-25 11:45 UTC",
+   "why": "SHIFT's German modular smartphone line."
+  }
+ ],
+ "Siemens SX": [
+  {
+   "first_why": "Siemens SX mixes few smartphones and PDA phones; line status unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 6/10; below 90%: every accepted line reviewed (1 more, 0 more flagged); flagged (rejected): Essential Phone (A single model (PH-1), despite the source categories and article.); Palm Centro (A single Palm smartphone model, not a line or series.); Nokia Asha (Chiefly Series 40 feature phones, excluded by scope, though the source category lists some as smartphones.); Motorola A (A model-number prefix spanning varied handsets, including feature phones, not a named smartphone line; no source.); Librem 5 (A single Purism phone model, not a line; the article confirms only that the device exists.); Siemens SX (A model prefix (SX1, SX45), not a marketed product line; no source.); Jolla Phone (Name of a specific Jolla handset, not a product line or series; no source.)",
+   "verdict": "reject",
+   "when": "2026-12-25 11:45 UTC",
+   "why": "the precision check: A model prefix (SX1, SX45), not a marketed product line; no source."
+  }
+ ],
+ "Surface Duo": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 6/10; below 90%: every accepted line reviewed (1 more, 0 more flagged); flagged (rejected): Essential Phone (A single model (PH-1), despite the source categories and article.); Palm Centro (A single Palm smartphone model, not a line or series.); Nokia Asha (Chiefly Series 40 feature phones, excluded by scope, though the source category lists some as smartphones.); Motorola A (A model-number prefix spanning varied handsets, including feature phones, not a named smartphone line; no source.); Librem 5 (A single Purism phone model, not a line; the article confirms only that the device exists.); Siemens SX (A model prefix (SX1, SX45), not a marketed product line; no source.); Jolla Phone (Name of a specific Jolla handset, not a product line or series; no source.)",
+   "verdict": "accept",
+   "when": "2026-12-25 11:45 UTC",
+   "why": "Microsoft's dual-screen Android phone line, Duo and Duo 2."
+  }
+ ],
+ "Tecno Camon": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 6/10; below 90%: every accepted line reviewed (1 more, 0 more flagged); flagged (rejected): Essential Phone (A single model (PH-1), despite the source categories and article.); Palm Centro (A single Palm smartphone model, not a line or series.); Nokia Asha (Chiefly Series 40 feature phones, excluded by scope, though the source category lists some as smartphones.); Motorola A (A model-number prefix spanning varied handsets, including feature phones, not a named smartphone line; no source.); Librem 5 (A single Purism phone model, not a line; the article confirms only that the device exists.); Siemens SX (A model prefix (SX1, SX45), not a marketed product line; no source.); Jolla Phone (Name of a specific Jolla handset, not a product line or series; no source.)",
+   "verdict": "accept",
+   "when": "2026-12-25 11:45 UTC",
+   "why": "Tecno's named camera-focused smartphone series."
+  }
+ ],
+ "Teenage Engineering Phone": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 6/10; below 90%: every accepted line reviewed (1 more, 0 more flagged); flagged (rejected): Essential Phone (A single model (PH-1), despite the source categories and article.); Palm Centro (A single Palm smartphone model, not a line or series.); Nokia Asha (Chiefly Series 40 feature phones, excluded by scope, though the source category lists some as smartphones.); Motorola A (A model-number prefix spanning varied handsets, including feature phones, not a named smartphone line; no source.); Librem 5 (A single Purism phone model, not a line; the article confirms only that the device exists.); Siemens SX (A model prefix (SX1, SX45), not a marketed product line; no source.); Jolla Phone (Name of a specific Jolla handset, not a product line or series; no source.)",
+   "verdict": "reject",
+   "when": "2026-12-25 11:45 UTC",
+   "why": "No such smartphone line exists."
+  }
+ ],
+ "Ulefone Armor": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 6/10; below 90%: every accepted line reviewed (1 more, 0 more flagged); flagged (rejected): Essential Phone (A single model (PH-1), despite the source categories and article.); Palm Centro (A single Palm smartphone model, not a line or series.); Nokia Asha (Chiefly Series 40 feature phones, excluded by scope, though the source category lists some as smartphones.); Motorola A (A model-number prefix spanning varied handsets, including feature phones, not a named smartphone line; no source.); Librem 5 (A single Purism phone model, not a line; the article confirms only that the device exists.); Siemens SX (A model prefix (SX1, SX45), not a marketed product line; no source.); Jolla Phone (Name of a specific Jolla handset, not a product line or series; no source.)",
+   "verdict": "accept",
+   "when": "2026-12-25 11:45 UTC",
+   "why": "Ulefone's rugged smartphone series."
+  }
+ ],
+ "Vertu": [
+  {
+   "first_why": "Luxury phone brand spanning feature phones and smartphones.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 6/10; below 90%: every accepted line reviewed (1 more, 0 more flagged); flagged (rejected): Essential Phone (A single model (PH-1), despite the source categories and article.); Palm Centro (A single Palm smartphone model, not a line or series.); Nokia Asha (Chiefly Series 40 feature phones, excluded by scope, though the source category lists some as smartphones.); Motorola A (A model-number prefix spanning varied handsets, including feature phones, not a named smartphone line; no source.); Librem 5 (A single Purism phone model, not a line; the article confirms only that the device exists.); Siemens SX (A model prefix (SX1, SX45), not a marketed product line; no source.); Jolla Phone (Name of a specific Jolla handset, not a product line or series; no source.)",
+   "verdict": "reject",
+   "when": "2026-12-25 11:45 UTC",
+   "why": "Manufacturer name alone; its lines are Signature, Constellation, Ti, Aster."
+  }
+ ],
+ "Volla Phone": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 6/10; below 90%: every accepted line reviewed (1 more, 0 more flagged); flagged (rejected): Essential Phone (A single model (PH-1), despite the source categories and article.); Palm Centro (A single Palm smartphone model, not a line or series.); Nokia Asha (Chiefly Series 40 feature phones, excluded by scope, though the source category lists some as smartphones.); Motorola A (A model-number prefix spanning varied handsets, including feature phones, not a named smartphone line; no source.); Librem 5 (A single Purism phone model, not a line; the article confirms only that the device exists.); Siemens SX (A model prefix (SX1, SX45), not a marketed product line; no source.); Jolla Phone (Name of a specific Jolla handset, not a product line or series; no source.)",
+   "verdict": "accept",
+   "when": "2026-12-25 11:45 UTC",
+   "why": "Volla's privacy-focused smartphone line."
+  }
+ ],
+ "YotaPhone": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 6/10; below 90%: every accepted line reviewed (1 more, 0 more flagged); flagged (rejected): Essential Phone (A single model (PH-1), despite the source categories and article.); Palm Centro (A single Palm smartphone model, not a line or series.); Nokia Asha (Chiefly Series 40 feature phones, excluded by scope, though the source category lists some as smartphones.); Motorola A (A model-number prefix spanning varied handsets, including feature phones, not a named smartphone line; no source.); Librem 5 (A single Purism phone model, not a line; the article confirms only that the device exists.); Siemens SX (A model prefix (SX1, SX45), not a marketed product line; no source.); Jolla Phone (Name of a specific Jolla handset, not a product line or series; no source.)",
+   "verdict": "accept",
+   "when": "2026-12-25 11:45 UTC",
+   "why": "Yota's dual-screen smartphone line."
+  }
+ ]
+}

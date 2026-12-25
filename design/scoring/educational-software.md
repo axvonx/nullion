@@ -1,0 +1,35 @@
+# Scoring: educational-software (Name a classic educational game or learning program (like Oregon Trail or Duolingo))
+
+508 answers (Bit Flip and Works on my machine left out); 61 routed to Haiku (Jev confidence < 0.4). Head: familiarity >= {'off-by-one': 4.4, 'npe': 2.0}. Tail by evidence: strong (5000, 30, None), some (1500, 10, 20) (clicks/month, Stack Exchange questions, distro families); Hacker News people {'strong': 99, 'some': 18}.
+
+| tier | new | bank today | of the new, confirmed lines that disagree |
+|---|---|---|---|
+| off-by-one | 6 (1%) | 4 | 0 |
+| npe | 59 (12%) | 19 | 0 |
+| leak | 17 (3%) | 45 | 0 |
+| race | 21 (4%) | 97 | 0 |
+| heisenbug | 405 (80%) | 343 | 0 |
+
+Same tier as today: 349/508 (69%).
+
+## Off-by-one (6)
+
+Scratch 6.0* [38309c 293q 20f 0s 0p], The Oregon Trail 5.2 [1236c 0q 0f 0s 0p], Mavis Beacon Teaches Typing 5.0* [6133c 0q 0f 0s 0p], Duolingo 5.0 [0c 0q 0f 0s 0p], Khan Academy 5.0 [0c 111q 0f 0s 0p], Codecademy 4.5 [0c 0q 0f 0s 0p]
+
+## Null pointer exception (59)
+
+Carmen Sandiego 4.3 [0c 0q 0f 0s 0p], Code.org 4.0* [4112c 107q 0f 0s 0p], Kahoot! 4.0* [0c 0q 0f 0s 0p], Rosetta Stone 4.0* [0c 77q 0f 0s 0p], freeCodeCamp 4.0* [0c 0q 0f 0s 0p], Alice 3.0* [243c 26q 0f 0s 0p], Quizlet 3.0* [0c 0q 0f 0s 0p], Codewars 3.0* [0c 0q 1f 0s 0p], The Magic School Bus 3.0* [0c 0q 0f 0s 0p], Typing Tutor 3.0* [0c 0q 0f 0s 0p], keybr 3.0* [0c 0q 0f 0s 0p], Hooked on Phonics 3.0 [0c 0q 0f 0s 0p], Zoombinis 3.0 [1755c 0q 0f 0s 0p], Brilliant 2.9 [0c 0q 1f 0s 0p], JumpStart 2.9 [2436c 8q 0f 0s 0p], Anki 2.9 [0c 217q 22f 33710s 0p], Reader Rabbit 2.9 [2508c 0q 0f 0s 0p], Math Blaster 2.9 [1297c 0q 0f 0s 0p], Lemonade Stand 2.8 [629c 0q 0f 0s 0p], Sololearn 2.8 [0c 0q 0f 0s 0p], TypingMaster 2.8 [0c 0q 0f 0s 0p], CodinGame 2.8 [0c 0q 0f 0s 0p], Minecraft Education 2.7 [0c 0q 2f 0s 0p], Typing.com 2.6 [0c 0q 0f 0s 0p], Math Rabbit 2.6 [245c 0q 0f 0s 0p], CodeCombat 2.6 [0c 0q 0f 0s 0p], Lumosity 2.5 [0c 0q 0f 0s 0p], Brain Age 2.5 [2155c 0q 0f 0s 0p], Typespeed 2.5 [0c 0q 19f 0s 0p], Mario Teaches Typing 2.5 [1852c 0q 0f 0s 0p], Logo 2.5 [104c 3256q 11f 0s 0p], Accelerated Reader 2.5 [1881c 0q 0f 0s 0p], TypingClub 2.5 [0c 0q 0f 0s 0p], Karel 2.4 [792c 47q 0f 0s 0p], Typer Shark 2.4 [0c 0q 0f 0s 0p], The ClueFinders 2.4 [2444c 0q 0f 0s 0p], Photomath 2.4 [0c 0q 0f 0s 0p], Lightbot 2.4 [0c 0q 0f 0s 0p], Where in the World is Carmen Sandiego? Treasures of Knowledge 2.4 [0c 0q 0f 0s 0p], Type to Learn 2.3 [0c 0q 0f 0s 0p], Tynker 2.3 [368c 0q 0f 0s 0p], Master of Typing 2.3 [0c 0q 0f 0s 0p], Number Munchers 2.3 [831c 0q 0f 0s 0p], Memrise 2.3 [0c 0q 0f 0s 0p], Dr. Brain 2.2 [431c 0q 0f 0s 0p], MathFacts in a Flash 2.2 [0c 0q 0f 0s 0p], Desmos 2.2 [0c 6q 0f 0s 0p], Python Tutor 2.2 [0c 0q 1f 0s 0p], Babbel 2.2 [0c 0q 0f 0s 0p], VisuAlgo 2.1 [0c 0q 0f 0s 0p], RapidTyping 2.1 [0c 0q 0f 0s 0p], Tux Typing 2.1 [0c 0q 18f 0s 0p], Writer Rabbit 2.1 [94c 0q 0f 0s 0p], Fun School 2.1 [193c 0q 0f 0s 0p], Brain Age: Concentration Training 2.1 [0c 0q 0f 0s 0p], GNU Typist 2.0 [0c 0q 27f 0s 0p], Tux Math 2.0 [0c 0q 16f 0s 0p], Snap! 2.0* [1073c 339q 0f 0s 0p], Math Rescue 2.0 [178c 0q 0f 0s 0p]
+
+## Memory leak (17)
+
+Kid Pix 2.0 [5534c 0q 0f 0s 0p], Swift Playgrounds 1.9 [457c 1340q 0f 0s 0p], Little Man Computer 1.8 [1758c 94q 0f 0s 0p], Microsoft Small Basic 1.8 [484c 81q 4f 254s 0p], MIT App Inventor 1.7 [3741c 669q 0f 0s 0p], GeoGebra 1.7 [0c 58q 20f 0s 0p], BlueJ 1.6 [675c 1095q 9f 0s 0p], MARS 1.5 [0c 46q 12f 0s 0p], NetLogo 1.3 [666c 4168q 6f 0s 0p], Greenfoot 1.3 [199c 129q 5f 0s 0p], Liberty's Kids 1.1 [7324c 0q 0f 0s 0p], Mission Control 1.1 [0c 60q 0f 0s 0p], A.D.A.M. The Inside Story 1.1 [62c 182q 2f 0s 0p], Thonny 1.0 [1634c 171q 17f 4023s 0p], SPIM 0.9 [0c 223q 12f 0s 0p], Jay Jay the Jet Plane 0.5 [5885c 0q 0f 0s 0p], Digital 0.0* [0c 0q 7f 6217s 0p]
+
+## Race condition (21)
+
+ScratchJr 2.0 [1731c 0q 0f 0s 0p], Mario Is Missing! 1.9 [3544c 0q 0f 0s 0p], KTouch 1.8 [0c 0q 32f 0s 0p], Living Books 1.7 [1538c 0q 0f 0s 0p], Cisco Packet Tracer 1.7 [0c 16q 3f 0s 0p], Tux Paint 1.6 [0c 0q 30f 0s 0p], DragonBox 1.5 [0c 0q 21f 0s 0p], Colobot 1.4 [0c 0q 14f 1269s 0p], GCompris 1.4 [510c 0q 31f 0s 0p], Kalzium 1.3 [0c 0q 30f 0s 0p], KLettres 1.2 [0c 0q 29f 0s 0p], KBruch 1.2 [0c 0q 30f 0s 0p], Ripes 1.1 [0c 0q 6f 3561s 0p], Kanagram 1.0* [0c 0q 31f 0s 0p], KHangMan 1.0* [0c 0q 31f 11s 0p], Flowgorithm 1.0 [1786c 13q 1f 0s 0p], Kiten 0.9 [0c 0q 30f 0s 0p], JFLAP 0.9 [203c 23q 2f 0s 0p], KTuberling 0.9 [0c 0q 29f 0s 0p], Artikulate 0.8 [0c 0q 25f 0s 0p], Hello, Mario! 0.0* [2047c 0q 0f 0s 0p]
+
+## Heisenbug (405)
+
+Prodigy 2.0 [0c 0q 0f 0s 0p], Dora the Explorer 2.0 [389c 0q 0f 0s 0p], Khanmigo 2.0 [0c 0q 0f 0s 0p], Typequick 2.0 [0c 0q 0f 0s 0p], Accelerated Math 1.9 [0c 0q 0f 0s 0p], All-Star Typing 1.9 [0c 0q 0f 0s 0p], Drops 1.9 [0c 0q 2f 0s 0p], Reading Blaster 1.9 [658c 0q 0f 0s 0p], Mario's Time Machine 1.9 [1487c 0q 0f 0s 0p], Mixed-Up Mother Goose 1.9 [484c 0q 0f 0s 0p], Mimo 1.9 [0c 0q 0f 0s 0p], Busuu 1.9 [0c 0q 0f 0s 0p], Ratatype 1.9 [0c 0q 0f 0s 0p], Thinkin' Things 1.9 [317c 0q 0f 0s 0p], Fluenz 1.9 [0c 0q 0f 0s 0p], Brain Challenge 1.9 [0c 0q 0f 0s 0p], Mondly 1.8 [0c 0q 0f 0s 0p], Compu-Math: Fractions 1.8 [0c 0q 0f 0s 0p], Brain Age 2 1.8 [0c 0q 0f 0s 0p], Crosscountry USA 1.8 [0c 0q 0f 0s 0p], ABCmouse 1.8 [0c 0q 0f 0s 0p], Super Solvers 1.8 [0c 0q 0f 0s 0p], Disney Learning 1.8 [0c 0q 0f 0s 0p], Mixed-Up Fairy Tales 1.8 [187c 0q 0f 0s 0p], Socratic 1.8 [0c 0q 0f 0s 0p], The Treehouse 1.8 [0c 0q 0f 0s 0p], Sonic's Schoolhouse 1.8 [1448c 0q 0f 0s 0p], The Amazon Trail 1.8 [1383c 0q 0f 0s 0p], SuperMemo 1.8 [0c 0q 0f 0s 0p], Mario's Early Years! 1.8 [605c 0q 0f 0s 0p], CodeMonkey 1.7 [0c 0q 0f 0s 0p], Turtle Academy 1.7 [0c 0q 0f 0s 0p], LingoDeer 1.7 [0c 0q 0f 0s 0p], Big Brain Academy 1.7 [891c 0q 0f 0s 0p], Arthur's 1st Grade 1.7 [587c 0q 0f 0s 0p], Mnemosyne 1.7 [0c 0q 12f 610s 0p], Meister Cody 1.7 [17c 0q 0f 0s 0p], Gizmos & Gadgets! 1.7 [1038c 0q 0f 0s 0p], Word Rescue 1.7 [235c 0q 0f 0s 0p], Starfall 1.7 [0c 0q 0f 0s 0p], Pimsleur 1.7 [0c 0q 0f 0s 0p], Kahootz 1.7 [172c 0q 0f 0s 0p], Stickybear 1.7 [136c 0q 0f 0s 0p], Pencil Code 1.7 [66c 0q 0f 0s 0p], Richard Scarry's Busytown 1.6 [707c 0q 0f 0s 0p], Mighty Math 1.6 [42c 0q 0f 0s 0p], SpongeBob SquarePants Typing 1.6 [0c 0q 0f 0s 0p], Ready to Read with Pooh 1.6 [0c 0q 0f 0s 0p], Carmen Sandiego's ThinkQuick Challenge 1.6 [200c 0q 0f 0s 0p], Fisher-Price Kindergarten 1.6 [0c 0q 0f 0s 0p], EcoQuest 1.6 [515c 0q 0f 0s 0p], Mathletics 1.6 [0c 0q 0f 0s 0p], Disney's Activity Center 1.6 [0c 0q 0f 0s 0p], Math Workshop 1.6 [47c 0q 0f 0s 0p], Algebra Blaster 1.6 [0c 0q 0f 0s 0p], Logisim 1.6 [0c 0q 9f 0s 0p], GeoSafari 1.6 [317c 0q 0f 0s 0p], Cram.com 1.6 [0c 0q 0f 0s 0p], Dr. Seuss's ABC 1.6 [0c 0q 0f 0s 0p], My First Alphabet 1.6 [0c 0q 0f 0s 0p] ...
+
+`*` = Haiku's level (Jev's confidence was low); `^` = lifted into Null pointer exception by evidence {'clicks': 30000, 'se': 1000, 'stars': 20000}. [clicks/month, Stack Exchange questions, distro families, GitHub stars, Hacker News people]

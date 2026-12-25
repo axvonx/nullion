@@ -1,0 +1,102 @@
+{
+ "vignette": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Vignette is a common post-processing option in game menus; Video post-processing list. Leak tier plausible."
+ },
+ "FidelityFX CACAO": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real AMD FidelityFX ambient occlusion effect listed on GPUOpen; occasionally exposed as an option. Deep tier fits."
+ },
+ "Temporal upscaling": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named upscaling technique (TAAU/TSR family) covered by the upscaling sub-kind; fits leak tier."
+ },
+ "fps limit": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Explicit In example (fps limit or frame cap); npe fits."
+ },
+ "Planar reflections": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Reflection quality technique offered in some game menus; real named technique; deep tier plausible."
+ },
+ "alpha to coverage": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named antialiasing technique for transparent foliage, sometimes a menu option (transparency AA); Wikipedia article exists."
+ },
+ "SMAA": {
+  "member": true,
+  "tier_ok": true,
+  "why": "SMAA is listed as a heisenbug example in the scope; aliases are the same entry."
+ },
+ "Shader quality": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Generic quality control found in many game menus; fits quality controls; leak is acceptable."
+ },
+ "path tracing": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named in scope as a lighting technique; Wikipedia article; offered in games like Cyberpunk and Alan Wake 2."
+ },
+ "Paper white": {
+  "member": true,
+  "tier_ok": true,
+  "why": "HDR paper white brightness is a real HDR calibration setting in many games; display option; deep tier fits."
+ },
+ "FSR": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Upscaler in scope, with versions as aliases; leak is acceptable."
+ },
+ "VXAO": {
+  "member": true,
+  "tier_ok": true,
+  "why": "NVIDIA voxel ambient occlusion offered in some games (Rise of the Tomb Raider); deep tier fits."
+ },
+ "Xe Low Latency": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Intel's XeLL latency reduction option, a Reflex-like menu feature in games; deep tier fits."
+ },
+ "integer scaling": {
+  "member": true,
+  "tier_ok": true,
+  "why": "A scaling mode in some game video menus, mostly pixel-art games; it governs rendering rather than resolution; deep tier fits."
+ },
+ "draw distance": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed in the quality controls sub-kind; very common option; npe fits."
+ },
+ "Skin shading quality": {
+  "member": true,
+  "tier_ok": true,
+  "why": "A specific quality option seen in some game menus (subsurface skin shading); deep tier fits."
+ },
+ "gamma": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Gamma is an In option; a slider in many menus; leak is plausible, though many might name it as npe."
+ },
+ "Aspect ratio": {
+  "member": false,
+  "tier_ok": false,
+  "why": "A display geometry option, nearer to a resolution and display format than a graphics effect, and it is excluded as a display resolution or hardware spec."
+ },
+ "scanlines": {
+  "member": true,
+  "tier_ok": true,
+  "why": "A CRT filter option offered in retro-styled games' video menus; the Video post-processing list names it; leak plausible."
+ },
+ "ambient occlusion": {
+  "member": true,
+  "tier_ok": true,
+  "why": "In scope and a Wikipedia article; leak tier matches the examples."
+ }
+}

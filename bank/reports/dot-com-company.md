@@ -394,26 +394,187 @@ Your file tier and the scored tier differ by more than one (your file wins; wort
 
 In the bank file but not scored: none
 
+## dot-com-company
+_Name an internet company from the late-1990s dot-com bubble (founded or IPO'd 1995-2001), whether it crashed or survived_
+
+Works on my machine:
+- [ ] Webvan
+- [ ] Kozmo.com
+- [ ] Boo.com
+- [ ] GeoCities
+- [ ] AltaVista
+- [ ] Flooz
+- [ ] Ask Jeeves
+- [ ] other: 
+
+Bit Flip:
+- [ ] govWorks
+- [ ] Pixelon
+- [ ] MyLackey.com
+- [ ] Flooz
+- [ ] Beenz.com
+- [ ] Blacksocks
+- [ ] Mirabilis
+- [ ] Jubii
+- [ ] Yoyodyne
+- [ ] Viaweb
+- [ ] Cyberian Outpost
+- [ ] theGlobe.com
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 64 |
+| harvest | done | 1 |
+| filter | done | 167 |
+| compare | done | 0 |
+| escalate | done | 61 |
+| merge | done | 33 |
+| aliases | done | 63 |
+| recall | failed | 46 |
+| links | pending |  |
+| precision | pending |  |
+| search | pending |  |
+| report | pending |  |
+
+## dot-com-company
+_Name an internet company from the late-1990s dot-com bubble (founded or IPO'd 1995-2001), whether it crashed or survived_
+
+Works on my machine:
+- [ ] Webvan
+- [ ] Kozmo.com
+- [ ] Boo.com
+- [ ] GeoCities
+- [ ] AltaVista
+- [ ] Flooz
+- [ ] Ask Jeeves
+- [ ] other: 
+
+Bit Flip:
+- [ ] govWorks
+- [ ] Pixelon
+- [ ] MyLackey.com
+- [ ] Flooz
+- [ ] Beenz.com
+- [ ] Blacksocks
+- [ ] Mirabilis
+- [ ] Jubii
+- [ ] Yoyodyne
+- [ ] Viaweb
+- [ ] Cyberian Outpost
+- [ ] theGlobe.com
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 64 |
+| harvest | done | 1 |
+| filter | done | 167 |
+| compare | done | 0 |
+| escalate | done | 61 |
+| merge | done | 33 |
+| aliases | done | 63 |
+| recall | failed | 35 |
+| links | pending |  |
+| precision | pending |  |
+| search | pending |  |
+| report | pending |  |
+
+## dot-com-company
+_Name an internet company from the late-1990s dot-com bubble (founded or IPO'd 1995-2001), whether it crashed or survived_
+
+Works on my machine:
+- [ ] Webvan
+- [ ] Kozmo.com
+- [ ] Boo.com
+- [ ] GeoCities
+- [ ] AltaVista
+- [ ] Flooz
+- [ ] Ask Jeeves
+- [ ] other: 
+
+Bit Flip:
+- [ ] govWorks
+- [ ] Pixelon
+- [ ] MyLackey.com
+- [ ] Flooz
+- [ ] Beenz.com
+- [ ] Blacksocks
+- [ ] Mirabilis
+- [ ] Jubii
+- [ ] Yoyodyne
+- [ ] Viaweb
+- [ ] Cyberian Outpost
+- [ ] theGlobe.com
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 64 |
+| harvest | done | 1 |
+| filter | done | 167 |
+| compare | done | 0 |
+| escalate | done | 61 |
+| merge | done | 33 |
+| aliases | done | 63 |
+| recall | failed | 12 |
+| links | pending |  |
+| precision | pending |  |
+| search | pending |  |
+| report | pending |  |
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-12-25 12:12 UTC (Sonnet; its 4 unsure to Opus, which answered 4; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (57): Garden.com, Fogdog, Furniture.com, Living.com, Pop.com, Bluefly, PlanetRx, Onsale, Beyond.com, Streamline.com, ShopLink, NetGrocer, EthnicGrocer.com, Northern Light, About.com, Snap.com, Angelfire, SixDegrees.com, iVillage, FortuneCity, Bolt.com, Talk City, Women.com, Juno Online Services, NetZero, Friends Reunited, Rackspace, Exodus Communications, Travelocity, Ariba, CarsDirect, Autobytel, FreeMarkets, NetBank, Bidz.com, uBid, Mortgage.com, CNET, Drudge Report, AtomFilms, Icebox.com, iFilm, Shockwave.com, Quokka Sports, The Knot, Network Solutions, Razorfish, Scient, Viant, marchFIRST, USWeb, Digital Island, PSINet, UUNET, BroadVision, Intraware, Tucows.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/dot-com-company.md: 8.
+- Left for you in the Inbox: 0 (0 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+## Precision sample
+
+16/20 sampled answers are members (80%); 16/20 also have an acceptable tier. Not members: Q-go (Q-go is a Spanish search/customer-service software firm founded around 2000, but it is enterprise search software, not clearly a dot-com bubble internet company; unsure it fits.), OFX (OFX (OzForex) was founded in 1998 in Australia but is a currency-transfer business, and the source line is only a disambiguation; its IPO was in 2013, so it is a weak fit.), Musinsa (Korean fashion retailer that started as an online community in 2001 but only became a store later, which does not give a clear fit with the window.), Cyworld (Cyworld was founded in 1999 in South Korea as a social network, so it technically fits the window, but it is mostly a product rather than a clear bubble company.).
+
+## Precision sample
+
+18/20 sampled answers are members (90%); 18/20 also have an acceptable tier. Not members: Sportasy (Sportasy was a Yahoo acquisition (fantasy sports software, 1999-ish), an obscure startup; Yahoo list names it. Borderline, but it was a small fantasy sports company founded in the window; acceptable as an internet business.), Check Point (Check Point is a network security firm (firewalls); IPO'd 1996 but it is networking/security hardware-software, not an internet-business dot-com in the scope sense.).
+
 ## Pipeline report
 
-Generated 2026-12-25 05:35 UTC by scripts/bank/pipeline.py (stages built by pipeline v1). Status stays `draft`: approval is the owner's call.
-
-**INCOMPLETE RUN: stage recall failed: GATE FAILED: obvious coverage: the game's matcher rejects 1 obvious names or aliases (approval would fail src/data/obvious.test.ts): ['Infoseek Corp']: add the alias to its answer, or drop it from scripts/bank/obvious-draft/dot-com-company.json if it is ambiguous or not what players type, then rerun**
+Generated 2026-12-25 12:32 UTC by scripts/bank/pipeline.py (stages built by pipeline v1). Status stays `draft`: approval is the owner's call.
 
 Needs a human look:
 - scripts/bank/plans/dot-com-company.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)
 - 1 aliases claimed by two candidates were kept on one only: Excite@Home (of Excite, kept by Excite@Home)
 - Bit Flip / Works on my machine are PRELIMINARY (Pixelon; no Works on my machine): the owner confirms or swaps them (reasons and contenders in the report)
-- scripts/bank/obvious-draft/dot-com-company.json was drafted by an LLM: glance at it (approval moves it to scripts/bank/obvious/)
 
 ### Gates
 
 | gate | result | detail |
 |---|---|---|
 | filter kept | PASS | pass A kept 455, pass B kept 420 of 3577 harvested lines |
-| obvious coverage | FAIL | the game's matcher rejects 1 obvious names or aliases (approval would fail src/data/obvious.test.ts): ['Infoseek Corp']: add the alias to its answer, or drop it from scripts/bank/obvious-draft/dot-com-company.json if it is ambiguous or not what players type, then rerun with --from recall |
-| answer count | PASS | 363 tiered answers (roadmap admission test: at least 40) |
-| overlap with existing categories | PASS | online-shopping-site: 64/363 (18%) already score there, e.g. ebay, pets.com, amazon, webvan, rakuten; search-engine: 50/363 (14%) already score there, e.g. yahoo, google, ask jeeves, lycos, excite |
+| obvious coverage | PASS | 30/30 obvious answers accepted; skipped: Excite (its names match 2 different answers); Infoseek (its names match 2 different answers) |
+| head recall | PASS | head 46/53 well-known probe answers playable (87%, bar 80% for claude-sonnet-5-5); all depths 140/141 (99%); 0 Inbox-only, 1 added to the Inbox; misses: Pizza.com, Dogpile, Webvan Group, NetSol Technologies, Mp3.com Inc (design/recall/dot-com-company-probe.md) |
+| link coverage | PASS | 191/442 answers have an article (191 found now) (43%); score.py looks up the rest itself |
+| precision | PASS | first sample 80%: 4 flagged moved to the Inbox (Q-go, OFX, Musinsa, Cyworld); 18/20 sampled answers are members (90%), 18/20 with acceptable tier |
+| answer count | PASS | 438 tiered answers (roadmap admission test: at least 40) |
+| overlap with existing categories | PASS | online-shopping-site: 72/438 (16%) already score there, e.g. ebay, pets.com, amazon, webvan, rakuten; search-engine: 52/438 (12%) already score there, e.g. yahoo, google, ask jeeves, lycos, excite |
 | picks (owner) | PASS | 1 Bit Flip, 0 Works on my machine in the file; approval needs exactly 1 Bit Flip (Works on my machine: none or more): choose from the shortlists below |
 | source kinds the card promises | PASS | every promised kind has a source, or the card promises none |
 
@@ -423,13 +584,15 @@ Needs a human look:
 |---|---|---|
 | Off-by-one | 6 | 6 |
 | Works on my machine | 0 | 0 |
-| Null pointer exception | 28 | 28 |
-| Memory leak | 73 | 73 |
-| Race condition | 107 | 107 |
-| Heisenbug | 148 | 148 |
+| Null pointer exception | 29 | 29 |
+| Memory leak | 79 | 79 |
+| Race condition | 137 | 137 |
+| Heisenbug | 186 | 186 |
 | Bit Flip | 1 | 0 |
 
-Inbox (never accepted in play): 16.
+Inbox (never accepted in play): 7.
+
+Source gaps (report only, adopting a source is the owner's call): 18 listed answers the bank lacks; 17 proposed sources exist (design/source-audit/dot-com-company.md).
 
 ### Preliminary picks (confirm or swap)
 
@@ -487,9 +650,9 @@ Bit Flip:
 | compare | done | 0 |
 | escalate | done | 61 |
 | merge | done | 33 |
-| aliases | done | 63 |
-| recall | failed | 46 |
-| links | pending |  |
-| precision | pending |  |
-| search | pending |  |
-| report | pending |  |
+| aliases | done | 51 |
+| recall | done | 26 |
+| links | done | 1 |
+| precision | done | 20 |
+| search | done | 1 |
+| report | running |  |

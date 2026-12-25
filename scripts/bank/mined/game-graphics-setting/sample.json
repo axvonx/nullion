@@ -1,0 +1,149 @@
+[
+ {
+  "name": "vignette",
+  "aliases": [
+   "vignetting",
+   "screen vignette"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "FidelityFX CACAO",
+  "aliases": [
+   "CACAO"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Temporal upscaling",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "fps limit",
+  "aliases": [
+   "frame cap",
+   "frame rate limit",
+   "max fps",
+   "fps cap",
+   "frame limiter",
+   "frame limit",
+   "frame rate cap",
+   "max frame rate",
+   "Menu frame rate limit",
+   "Frame rate cap in menus"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Planar reflections",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "alpha to coverage",
+  "aliases": [
+   "alpha antialiasing"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "SMAA",
+  "aliases": [
+   "SMAAPass",
+   "subpixel morphological anti-aliasing",
+   "enhanced subpixel morphological antialiasing"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Shader quality",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "path tracing",
+  "aliases": [
+   "full ray tracing",
+   "ray tracing overdrive"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Paper white",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "FSR",
+  "aliases": [
+   "FidelityFX Super Resolution",
+   "fsr2",
+   "FSR Upscaling",
+   "FSR Redstone",
+   "FSR 3",
+   "FSR 4",
+   "AMD FSR"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "VXAO",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Xe Low Latency",
+  "aliases": [
+   "Intel Xe Low Latency"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "integer scaling",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "draw distance",
+  "aliases": [
+   "view distance",
+   "render distance",
+   "viewing distance"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Skin shading quality",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "gamma",
+  "aliases": [
+   "gamma correction",
+   "gamma slider"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Aspect ratio",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "scanlines",
+  "aliases": [
+   "scanline filter"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "ambient occlusion",
+  "aliases": [
+   "AO",
+   "ambient occlusion quality"
+  ],
+  "tier": "Memory leak"
+ }
+]

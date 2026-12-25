@@ -1,0 +1,262 @@
+[
+ {
+  "name": "Windows XP",
+  "aliases": [
+   "XP",
+   "Windows 5.1",
+   "Whistler"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Windows Vista",
+  "aliases": [
+   "Vista"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Windows 7",
+  "aliases": [
+   "Win7",
+   "Windows Seven"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Windows 95",
+  "aliases": [
+   "Win95",
+   "Windows Chicago"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "MS-DOS",
+  "aliases": [
+   "DOS",
+   "MSDOS",
+   "Microsoft DOS"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Windows Phone",
+  "aliases": [
+   "Windows Phone 7",
+   "Windows Phone 8",
+   "WP8"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Windows 98",
+  "aliases": [
+   "Win98",
+   "Windows 98 SE",
+   "Windows 98 Second Edition"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Windows 2000",
+  "aliases": [
+   "Win2k",
+   "Windows 2K",
+   "Win2000"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Windows ME",
+  "aliases": [
+   "Windows Millennium",
+   "Windows Millennium Edition",
+   "WinME"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Windows 8",
+  "aliases": [
+   "Win8",
+   "Windows Eight"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Windows 10",
+  "aliases": [
+   "Win10",
+   "Windows Ten"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Windows 3.1",
+  "aliases": [
+   "Windows 3.11",
+   "Win3.1",
+   "Windows 3"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Windows NT",
+  "aliases": [
+   "Windows NT 4.0",
+   "NT 4.0",
+   "NT4",
+   "Windows NT 3.51"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Windows CE",
+  "aliases": [
+   "WinCE",
+   "Windows Embedded Compact",
+   "Pocket PC"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Zune",
+  "aliases": [
+   "Microsoft Zune",
+   "Zune HD",
+   "Zune player"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Xbox 360",
+  "aliases": [
+   "X360",
+   "360",
+   "Xbox360"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Kinect",
+  "aliases": [
+   "Xbox Kinect",
+   "Project Natal",
+   "Kinect sensor"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Xbox One",
+  "aliases": [
+   "XB1",
+   "XBO",
+   "Xbox One S",
+   "Xbox One X"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Skype",
+  "aliases": [
+   "Skype for Windows"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "MSN Messenger",
+  "aliases": [
+   "Windows Live Messenger",
+   "WLM",
+   "MSN",
+   "Messenger"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Hotmail",
+  "aliases": [
+   "Windows Live Hotmail",
+   "MSN Hotmail"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Mixer",
+  "aliases": [
+   "Beam",
+   "Microsoft Mixer"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Internet Explorer",
+  "aliases": [
+   "IE",
+   "IE6",
+   "IE11",
+   "MSIE",
+   "Internet Explorer 6"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Encarta",
+  "aliases": [
+   "Microsoft Encarta",
+   "MSN Encarta"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Microsoft Bob",
+  "aliases": [
+   "Bob"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Windows Movie Maker",
+  "aliases": [
+   "Movie Maker",
+   "Windows Live Movie Maker"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Silverlight",
+  "aliases": [
+   "Microsoft Silverlight",
+   "Moonlight"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Visual Basic 6",
+  "aliases": [
+   "VB6",
+   "Visual Basic 6.0",
+   "VB 6"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Clippy",
+  "aliases": [
+   "Clippit",
+   "Office Assistant",
+   "Microsoft Clippy",
+   "Clippy the paperclip"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Cortana",
+  "aliases": [
+   "Microsoft Cortana",
+   "Cortana assistant"
+  ],
+  "tier": "npe"
+ }
+]

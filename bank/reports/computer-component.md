@@ -267,26 +267,194 @@ Your file tier and the scored tier differ by more than one (your file wins; wort
 
 In the bank file but not scored: none
 
+## computer-component
+_Name a physical component or part found inside a desktop computer case_
+
+Works on my machine:
+- [ ] northbridge
+- [ ] CMOS battery
+- [ ] VRM
+- [ ] southbridge
+- [ ] VRAM
+- [ ] voltage regulator module
+- [ ] math coprocessor
+- [ ] northbridge placeholder
+- [ ] capacitor
+- [ ] MOSFET
+- [ ] TPM
+- [ ] real-time clock
+- [ ] Trusted Platform Module
+- [ ] FPGA
+- [ ] voltage regulator
+- [ ] PC speaker
+- [ ] chipset
+- [ ] DMA controller
+- [ ] other: 
+
+Bit Flip:
+- [ ] COAST module
+- [ ] Slotket
+- [ ] CPU shim
+- [ ] slotket
+- [ ] clock port
+- [ ] RAMDAC
+- [ ] disk restore card
+- [ ] feature connector
+- [ ] zero-ohm link
+- [ ] blitter
+- [ ] bleeder resistor
+- [ ] ferrite bead
+- [ ] inrush current limiter
+- [ ] Hall-effect sensor
+- [ ] keyboard controller
+- [ ] shunt resistor
+- [ ] floppy controller
+- [ ] floppy disk controller
+- [ ] interrupt controller
+- [ ] programmable interrupt controller
+- [ ] CMOS RAM
+- [ ] UART
+- [ ] hot-swap controller
+- [ ] VGA feature connector
+- [ ] Zorro card
+- [ ] watchdog timer
+- [ ] Zorro board
+- [ ] watchdog card
+- [ ] programmable interval timer
+- [ ] Zip drive
+- [ ] time card
+- [ ] radio tuner card
+- [ ] crystal oscillator
+- [ ] DMA controller
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 218 |
+| harvest | done | 29 |
+| filter | done | 341 |
+| compare | done | 0 |
+| escalate | done | 85 |
+| merge | done | 43 |
+| aliases | done | 35 |
+| recall | failed | 46 |
+| links | pending |  |
+| precision | pending |  |
+| search | pending |  |
+| report | pending |  |
+
+## computer-component
+_Name a physical component or part found inside a desktop computer case_
+
+Works on my machine:
+- [ ] northbridge
+- [ ] CMOS battery
+- [ ] VRM
+- [ ] southbridge
+- [ ] VRAM
+- [ ] voltage regulator module
+- [ ] math coprocessor
+- [ ] northbridge placeholder
+- [ ] capacitor
+- [ ] MOSFET
+- [ ] TPM
+- [ ] real-time clock
+- [ ] Trusted Platform Module
+- [ ] FPGA
+- [ ] voltage regulator
+- [ ] PC speaker
+- [ ] chipset
+- [ ] DMA controller
+- [ ] other: 
+
+Bit Flip:
+- [ ] COAST module
+- [ ] Slotket
+- [ ] CPU shim
+- [ ] slotket
+- [ ] clock port
+- [ ] RAMDAC
+- [ ] disk restore card
+- [ ] feature connector
+- [ ] zero-ohm link
+- [ ] blitter
+- [ ] bleeder resistor
+- [ ] ferrite bead
+- [ ] inrush current limiter
+- [ ] Hall-effect sensor
+- [ ] keyboard controller
+- [ ] shunt resistor
+- [ ] floppy controller
+- [ ] floppy disk controller
+- [ ] interrupt controller
+- [ ] programmable interrupt controller
+- [ ] CMOS RAM
+- [ ] UART
+- [ ] hot-swap controller
+- [ ] VGA feature connector
+- [ ] Zorro card
+- [ ] watchdog timer
+- [ ] Zorro board
+- [ ] watchdog card
+- [ ] programmable interval timer
+- [ ] Zip drive
+- [ ] time card
+- [ ] radio tuner card
+- [ ] crystal oscillator
+- [ ] DMA controller
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 218 |
+| harvest | done | 29 |
+| filter | done | 341 |
+| compare | done | 0 |
+| escalate | done | 85 |
+| merge | done | 43 |
+| aliases | done | 35 |
+| recall | done | 17 |
+| links | done | 0 |
+| precision | failed | 26 |
+| search | pending |  |
+| report | pending |  |
+
+## Precision sample
+
+15/20 sampled answers are members (75%); 15/20 also have an acceptable tier. Not members: thermal cutoff (A thermal fuse is a generic electrical component, not something specifically identified inside a PC case. It is only a generic electronics list entry, with no link to PC internals.), supercapacitor (Supercapacitors are generic electronic parts, not a typical desktop PC component, and the evidence gives no PC link. Capacitor is already covered by the scope.), laser diode (A laser diode is a generic electronic component inside the optical drive, not a separate desktop-case part. It is a sub-part of another part.), SBus slot (SBus was in Sun SPARC workstations rather than desktop PCs. It is a bus, though the slot is an internal expansion slot. The spec lists PCIe slot as a slot kind and historical parts are accepted, so this is borderline; the answer is the bus rather than the part, so rejected.), NuBus slot (NuBus is a bus standard (Apple Macintosh). The answer names a bus rather than the kind of part, so it is rejected, though NuBus expansion slots do exist inside Mac cases.).
+
+## Precision sample
+
+18/20 sampled answers are members (90%); 17/20 also have an acceptable tier. Not members: Zip drive (A brand and product (Iomega); the kind is removable disk drive, and many Zip drives were external. Not a kind of part.), baseboard management controller (Server-board feature; the evidence is for memory management controller, not a BMC. Not typical of desktop cases, and unsure it counts.).
+
 ## Pipeline report
 
-Generated 2026-12-25 05:27 UTC by scripts/bank/pipeline.py (stages built by pipeline v1). Status stays `draft`: approval is the owner's call.
-
-**INCOMPLETE RUN: stage recall failed: GATE FAILED: obvious coverage: the game's matcher rejects 6 obvious names or aliases (approval would fail src/data/obvious.test.ts): ['motherboard chipset', 'cap', 'MLCC', 'condenser', 'CPU heatsink', 'PCIe x16 slot']: add the alias to its answer, or drop it from scripts/bank/obvious-draft/computer-**
+Generated 2026-12-25 12:32 UTC by scripts/bank/pipeline.py (stages built by pipeline v1). Status stays `draft`: approval is the owner's call.
 
 Needs a human look:
 - scripts/bank/plans/computer-component.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)
 - 7 aliases claimed by two candidates were kept on one only: boot ROM (of ROM chip, kept by BIOS chip); advanced communications riser (of riser card, kept by Advanced Communications Riser); flash ROM (of flash memory chip, kept by ROM chip); expansion slot (of PCI slot, kept by expansion slot); ACR slot (of Advanced Communications Riser, kept by riser card); rectifier (of diode, kept by rectifier); Zorro board (of Zorro card, kept by expansion card)
 - Bit Flip / Works on my machine are PRELIMINARY (Slotket; no Works on my machine): the owner confirms or swaps them (reasons and contenders in the report)
-- scripts/bank/obvious-draft/computer-component.json was drafted by an LLM: glance at it (approval moves it to scripts/bank/obvious/)
 
 ### Gates
 
 | gate | result | detail |
 |---|---|---|
 | filter kept | PASS | pass A kept 583, pass B kept 558 of 10535 harvested lines |
-| obvious coverage | FAIL | the game's matcher rejects 6 obvious names or aliases (approval would fail src/data/obvious.test.ts): ['motherboard chipset', 'cap', 'MLCC', 'condenser', 'CPU heatsink', 'PCIe x16 slot']: add the alias to its answer, or drop it from scripts/bank/obvious-draft/computer-component.json if it is ambiguous or not what players type, then rerun with --from recall |
-| answer count | PASS | 237 tiered answers (roadmap admission test: at least 40) |
-| overlap with existing categories | PASS | electronic-component: 43/237 (18%) already score there, e.g. cmos battery, pc speaker, capacitor, resistor, diode; memory-technology: 30/237 (13%) already score there, e.g. ram, hard drive, ssd, floppy drive, sram |
+| obvious coverage | PASS | 27/27 obvious answers accepted; skipped: chipset (its names match 2 different answers); capacitor (its names match 3 different answers); heatsink (its names match 2 different answers); PCIe slot (its names match 3 different answers) |
+| head recall | PASS | head 57/63 well-known probe answers playable (90%, bar 80% for claude-sonnet-5-5); all depths 121/155 (78%); 34 Inbox-only, 0 added to the Inbox; misses: slot processor module, CPU upgrade board, SO-DIMM, RIMM, SPD chip, DIP RAM chip, physics processing unit card, 3D accelerator card, MIDI interface card, ISDN adapter, FireWire card, Thunderbolt card ... (design/recall/computer-component-probe.md) |
+| link coverage | WARN | 72/227 answers have an article (1 found now) (32%); score.py looks up the rest itself |
+| precision | PASS | first sample 80%: 5 flagged moved to the Inbox (thermal cutoff, supercapacitor, laser diode, SBus slot, NuBus slot); 18/20 sampled answers are members (90%), 17/20 with acceptable tier |
+| answer count | PASS | 222 tiered answers (roadmap admission test: at least 40) |
+| overlap with existing categories | PASS | electronic-component: 40/222 (18%) already score there, e.g. cmos battery, pc speaker, capacitor, resistor, diode; memory-technology: 29/222 (13%) already score there, e.g. ram, hard drive, ssd, floppy drive, sram |
 | picks (owner) | PASS | 1 Bit Flip, 0 Works on my machine in the file; approval needs exactly 1 Bit Flip (Works on my machine: none or more): choose from the shortlists below |
 | source kinds the card promises | PASS | every promised kind has a source, or the card promises none |
 
@@ -296,13 +464,15 @@ Needs a human look:
 |---|---|---|
 | Off-by-one | 3 | 3 |
 | Works on my machine | 0 | 0 |
-| Null pointer exception | 25 | 25 |
-| Memory leak | 51 | 51 |
-| Race condition | 64 | 64 |
-| Heisenbug | 93 | 93 |
+| Null pointer exception | 26 | 26 |
+| Memory leak | 47 | 47 |
+| Race condition | 61 | 61 |
+| Heisenbug | 84 | 84 |
 | Bit Flip | 1 | 0 |
 
-Inbox (never accepted in play): 15.
+Inbox (never accepted in play): 63.
+
+Source gaps (report only, adopting a source is the owner's call): 37 listed answers the bank lacks; 21 proposed sources exist (design/source-audit/computer-component.md).
 
 ### Preliminary picks (confirm or swap)
 
@@ -394,8 +564,8 @@ Bit Flip:
 | escalate | done | 85 |
 | merge | done | 43 |
 | aliases | done | 35 |
-| recall | failed | 46 |
-| links | pending |  |
-| precision | pending |  |
-| search | pending |  |
-| report | pending |  |
+| recall | done | 11 |
+| links | done | 0 |
+| precision | done | 23 |
+| search | done | 4 |
+| report | running |  |

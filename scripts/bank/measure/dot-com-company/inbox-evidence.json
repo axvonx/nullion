@@ -1,4 +1,32 @@
 {
+ "About.com": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-25"
+  }
+ ],
+ "Angelfire": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-25"
+  }
+ ],
+ "Ariba": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-25"
+  }
+ ],
+ "AtomFilms": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-25"
+  }
+ ],
  "AtomicPark.com": [
   {
    "source": "batch-00.txt line 197",
@@ -6,6 +34,13 @@
    "under": "Wikipedia Category:Online retailers of the United States (article titles)",
    "via": "score-candidates.py (low confidence after escalation)",
    "when": "2026-12-24"
+  }
+ ],
+ "Autobytel": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-25"
   }
  ],
  "BBQGuys": [
@@ -17,6 +52,20 @@
    "when": "2026-12-24"
   }
  ],
+ "Beyond.com": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-25"
+  }
+ ],
+ "Bidz.com": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-25"
+  }
+ ],
  "BirthdayExpress.com": [
   {
    "source": "batch-00.txt line 237",
@@ -24,6 +73,13 @@
    "under": "Wikipedia Category:Online retailers of the United States (article titles)",
    "via": "score-candidates.py (low confidence after escalation)",
    "when": "2026-12-24"
+  }
+ ],
+ "Bluefly": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-25"
   }
  ],
  "Boats.com": [
@@ -35,6 +91,64 @@
    "when": "2026-12-24"
   }
  ],
+ "Bolt.com": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-25"
+  }
+ ],
+ "BroadVision": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-25"
+  }
+ ],
+ "CNET": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-25"
+  }
+ ],
+ "CarsDirect": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-25"
+  }
+ ],
+ "Cybershop": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-25"
+  }
+ ],
+ "Cyworld": [
+  {
+   "source": "batch-02.txt line 547",
+   "text": "Cyworld",
+   "under": "Wikipedia page: List of social networking services (list entries)",
+   "via": "pipeline.py precision (flagged by the reviewer)",
+   "when": "2026-12-25"
+  }
+ ],
+ "Digital Island": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-25"
+  }
+ ],
+ "Dogpile": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-25"
+  }
+ ],
  "DrinkExchange": [
   {
    "source": "batch-00.txt line 35",
@@ -42,6 +156,20 @@
    "under": "Wikipedia Category:Dot-com bubble (article titles)",
    "via": "score-candidates.py (low confidence after escalation)",
    "when": "2026-12-24"
+  }
+ ],
+ "Drudge Report": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-25"
+  }
+ ],
+ "Egghead.com": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-25"
   }
  ],
  "Encompass": [
@@ -53,6 +181,13 @@
    "when": "2026-12-24"
   }
  ],
+ "EthnicGrocer.com": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-25"
+  }
+ ],
  "Etraveli Group": [
   {
    "source": "batch-01.txt line 717",
@@ -60,6 +195,41 @@
    "under": "Wikipedia Category:Internet search engines (article titles)",
    "via": "score-candidates.py (low confidence after escalation)",
    "when": "2026-12-24"
+  }
+ ],
+ "Exodus Communications": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-25"
+  }
+ ],
+ "Fogdog": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-25"
+  }
+ ],
+ "FortuneCity": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-25"
+  }
+ ],
+ "FreeMarkets": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-25"
+  }
+ ],
+ "Friends Reunited": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-25"
   }
  ],
  "Funagain Games": [
@@ -71,6 +241,20 @@
    "when": "2026-12-24"
   }
  ],
+ "Furniture.com": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-25"
+  }
+ ],
+ "Garden.com": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-25"
+  }
+ ],
  "Global Electronic Music Marketplace": [
   {
    "source": "batch-00.txt line 414",
@@ -80,6 +264,13 @@
    "when": "2026-12-24"
   }
  ],
+ "Go2Net": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-25"
+  }
+ ],
  "GoAntiques": [
   {
    "source": "batch-00.txt line 416",
@@ -87,6 +278,34 @@
    "under": "Wikipedia Category:Online retailers of the United States (article titles)",
    "via": "score-candidates.py (low confidence after escalation)",
    "when": "2026-12-24"
+  }
+ ],
+ "Homestead": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-25"
+  }
+ ],
+ "Icebox.com": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-25"
+  }
+ ],
+ "Intraware": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-25"
+  }
+ ],
+ "Juno Online Services": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-25"
   }
  ],
  "Justdial": [
@@ -105,6 +324,13 @@
    "when": "2026-12-24"
   }
  ],
+ "Living.com": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-25"
+  }
+ ],
  "LongIsland.com": [
   {
    "source": "batch-01.txt line 320",
@@ -112,6 +338,13 @@
    "under": "Wikipedia Category:Web portals (article titles)",
    "via": "score-candidates.py (low confidence after escalation)",
    "when": "2026-12-24"
+  }
+ ],
+ "Mortgage.com": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-25"
   }
  ],
  "Musinsa": [
@@ -128,6 +361,20 @@
    "under": "Wikipedia Category:Online clothing retailers (article titles)",
    "via": "score-candidates.py (low confidence after escalation)",
    "when": "2026-12-24"
+  },
+  {
+   "source": "batch-00.txt line 1054",
+   "text": "Musinsa",
+   "under": "Wikipedia Category:Online retailers (article titles)",
+   "via": "pipeline.py precision (flagged by the reviewer)",
+   "when": "2026-12-25"
+  },
+  {
+   "source": "batch-01.txt line 61",
+   "text": "Musinsa",
+   "under": "Wikipedia Category:Online clothing retailers (article titles)",
+   "via": "pipeline.py precision (flagged by the reviewer)",
+   "when": "2026-12-25"
   }
  ],
  "MyQuest": [
@@ -139,6 +386,92 @@
    "when": "2026-12-24"
   }
  ],
+ "NetBank": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-25"
+  }
+ ],
+ "NetGrocer": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-25"
+  }
+ ],
+ "NetSol Technologies": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-25"
+  }
+ ],
+ "NetZero": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-25"
+  }
+ ],
+ "Network Solutions": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-25"
+  }
+ ],
+ "Northern Light": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-25"
+  }
+ ],
+ "OFX": [
+  {
+   "source": "batch-01.txt line 1328",
+   "text": "OFX (company)",
+   "under": "Wikipedia Category:Online payments (article titles)",
+   "via": "pipeline.py precision (flagged by the reviewer)",
+   "when": "2026-12-25"
+  }
+ ],
+ "Onsale": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-25"
+  }
+ ],
+ "PSINet": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-25"
+  }
+ ],
+ "Pink Dot": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-25"
+  }
+ ],
+ "Pizza.com": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-25"
+  }
+ ],
+ "PlanetRx": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-25"
+  }
+ ],
  "PointCast": [
   {
    "source": "batch-01.txt line 398",
@@ -148,6 +481,148 @@
    "when": "2026-12-24"
   }
  ],
+ "Pop.com": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-25"
+  }
+ ],
+ "Q-go": [
+  {
+   "source": "batch-01.txt line 1001",
+   "text": "Q-go",
+   "under": "Wikipedia Category:Internet search engines (article titles)",
+   "via": "pipeline.py precision (flagged by the reviewer)",
+   "when": "2026-12-25"
+  }
+ ],
+ "Quokka Sports": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-25"
+  }
+ ],
+ "Rackspace": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-25"
+  }
+ ],
+ "Razorfish": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-25"
+  }
+ ],
+ "Scient": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-25"
+  }
+ ],
+ "Shockwave.com": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-25"
+  }
+ ],
+ "ShopLink": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-25"
+  }
+ ],
+ "SixDegrees.com": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-25"
+  }
+ ],
+ "Slate": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-25"
+  }
+ ],
+ "Snap.com": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-25"
+  }
+ ],
+ "Streamline.com": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-25"
+  }
+ ],
+ "Talk City": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-25"
+  }
+ ],
+ "The Knot": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-25"
+  }
+ ],
+ "Travelocity": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-25"
+  }
+ ],
+ "Tucows": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-25"
+  }
+ ],
+ "USWeb": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-25"
+  }
+ ],
+ "UUNET": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-25"
+  }
+ ],
+ "Viant": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-25"
+  }
+ ],
+ "Women.com": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-25"
+  }
+ ],
  "Yellowpages.com": [
   {
    "source": "batch-00.txt line 873",
@@ -155,6 +630,34 @@
    "under": "Wikipedia Category:Online retailers of the United States (article titles)",
    "via": "score-candidates.py (low confidence after escalation)",
    "when": "2026-12-24"
+  }
+ ],
+ "iFilm": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-25"
+  }
+ ],
+ "iVillage": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-25"
+  }
+ ],
+ "marchFIRST": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-25"
+  }
+ ],
+ "uBid": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-25"
   }
  ]
 }

@@ -1,0 +1,502 @@
+[
+ {
+  "n": 1,
+  "name": "Sun Corporation",
+  "a": null,
+  "b": {
+   "name": "Sun Corporation",
+   "aliases": [
+    "Sunsoft"
+   ],
+   "judge": "race",
+   "evidence": "Sun Corporation (Wikipedia Category:Video game publishers (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 2,
+  "name": "Taxan",
+  "a": null,
+  "b": {
+   "name": "Taxan",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Taxan (Wikipedia Category:Video game publishers (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 3,
+  "name": "The Fighter Collection",
+  "a": null,
+  "b": {
+   "name": "The Fighter Collection",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "The Fighter Collection (Wikipedia Category:Video game publishers (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 4,
+  "name": "Tokyo Laboratory",
+  "a": null,
+  "b": {
+   "name": "Tokyo Laboratory",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Tokyo Laboratory (Wikipedia Category:Video game publishers (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 5,
+  "name": "Traveller's Tales",
+  "a": null,
+  "b": {
+   "name": "Traveller's Tales",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Traveller's Tales (Wikipedia Category:Video game publishers (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 6,
+  "name": "WB Games Boston",
+  "a": null,
+  "b": {
+   "name": "WB Games Boston",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "WB Games Boston (Wikipedia Category:Video game publishers (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 7,
+  "name": "WB Games Montréal",
+  "a": null,
+  "b": {
+   "name": "WB Games Montréal",
+   "aliases": [
+    "WB Games Montreal"
+   ],
+   "judge": "heisenbug",
+   "evidence": "WB Games Montréal (Wikipedia Category:Video game publishers (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 8,
+  "name": "WB Games New York",
+  "a": null,
+  "b": {
+   "name": "WB Games New York",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "WB Games New York (Wikipedia Category:Video game publishers (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 9,
+  "name": "Activision Blizzard",
+  "a": {
+   "name": "Activision Blizzard",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Acquisition of Activision Blizzard by Microsoft (Wikipedia Category:Former Vivendi subsidiaries (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 10,
+  "name": "Compiere",
+  "a": {
+   "name": "Compiere",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Compiere (Wikipedia Category:Customer relationship management software (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 11,
+  "name": "OTRS",
+  "a": {
+   "name": "OTRS",
+   "aliases": [
+    "OTRS AG"
+   ],
+   "judge": "race",
+   "evidence": "OTRS (Wikipedia Category:Customer relationship management software (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 12,
+  "name": "Yodlee",
+  "a": {
+   "name": "Yodlee",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Yodlee (Wikipedia Category:Customer relationship management software (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 13,
+  "name": "Zammad",
+  "a": {
+   "name": "Zammad",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Zammad (Wikipedia Category:Customer relationship management software (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 14,
+  "name": "SuccessFactors",
+  "a": {
+   "name": "SuccessFactors",
+   "aliases": [
+    "SAP SuccessFactors"
+   ],
+   "judge": "race",
+   "evidence": "SAP SuccessFactors (Wikipedia Category:Human resource management software (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 15,
+  "name": "Kronos Incorporated",
+  "a": null,
+  "b": {
+   "name": "Kronos Incorporated",
+   "aliases": [
+    "Kronos"
+   ],
+   "judge": "leak",
+   "evidence": "Kronos Incorporated (Wikipedia Category:Human resource management software (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 16,
+  "name": "Agatsuma Entertainment",
+  "a": {
+   "name": "Agatsuma Entertainment",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Agatsuma Entertainment (Wikipedia page: List of video game publishers (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 17,
+  "name": "Argus Press",
+  "a": {
+   "name": "Argus Press",
+   "aliases": [
+    "Argus Press Software"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Argus Press (Wikipedia page: List of video game publishers (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 18,
+  "name": "Dinamic Software",
+  "a": {
+   "name": "Dinamic Software",
+   "aliases": [
+    "Dinamic"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Dinamic Multimedia (Wikipedia page: List of video game publishers (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 19,
+  "name": "Enterbrain",
+  "a": {
+   "name": "Enterbrain",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Enterbrain (Wikipedia page: List of video game publishers (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 20,
+  "name": "Epoch Co.",
+  "a": {
+   "name": "Epoch Co.",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Epoch Co. (Wikipedia page: List of video game publishers (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 21,
+  "name": "Faster Than Light",
+  "a": {
+   "name": "Faster Than Light",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Faster Than Light (Wikipedia page: List of video game publishers (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 22,
+  "name": "funk",
+  "a": {
+   "name": "funk",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "funk (Wikipedia page: List of video game publishers (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 23,
+  "name": "Home Entertainment Suppliers",
+  "a": {
+   "name": "Home Entertainment Suppliers",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Home Entertainment Suppliers (Wikipedia page: List of video game publishers (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 24,
+  "name": "Micro Genius",
+  "a": {
+   "name": "Micro Genius",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Micro Genius (Wikipedia page: List of video game publishers (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 25,
+  "name": "Parker Brothers",
+  "a": {
+   "name": "Parker Brothers",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 26,
+  "name": "Pony Canyon",
+  "a": {
+   "name": "Pony Canyon",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Pony Canyon (Wikipedia page: List of video game publishers (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 27,
+  "name": "Radica Games",
+  "a": {
+   "name": "Radica Games",
+   "aliases": [
+    "Radica"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Radica Games (Wikipedia page: List of video game publishers (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 28,
+  "name": "SIMS Co., Ltd.",
+  "a": {
+   "name": "SIMS Co., Ltd.",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SIMS Co., Ltd. (Wikipedia page: List of video game publishers (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 29,
+  "name": "Skybound Entertainment",
+  "a": {
+   "name": "Skybound Entertainment",
+   "aliases": [
+    "Skybound Games"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Skybound Entertainment (Wikipedia page: List of video game publishers (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 30,
+  "name": "Spike Chunsoft",
+  "a": {
+   "name": "Spike Chunsoft",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Spike Chunsoft (Wikipedia page: List of video game publishers (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 31,
+  "name": "Square Enix",
+  "a": {
+   "name": "Square Enix",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Square Enix (Wikipedia page: List of video game publishers (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 32,
+  "name": "VAP",
+  "a": {
+   "name": "VAP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "VAP (Wikipedia page: List of video game publishers (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 33,
+  "name": "Vivarium Inc.",
+  "a": {
+   "name": "Vivarium Inc.",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Vivarium Inc. (Wikipedia page: List of video game publishers (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 34,
+  "name": "Apogee Software",
+  "a": null,
+  "b": {
+   "name": "Apogee Software",
+   "aliases": [
+    "Apogee"
+   ],
+   "judge": "race",
+   "evidence": "Apogee Software (Wikipedia page: List of video game publishers (list entries))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 35,
+  "name": "Electronic Arts Square",
+  "a": null,
+  "b": {
+   "name": "Electronic Arts Square",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "Electronic Arts Square (Wikipedia page: List of video game publishers (list entries))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 36,
+  "name": "Electronic Arts Victor",
+  "a": null,
+  "b": {
+   "name": "Electronic Arts Victor",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "Electronic Arts Victor (Wikipedia page: List of video game publishers (list entries))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 37,
+  "name": "MediaWorks",
+  "a": null,
+  "b": {
+   "name": "MediaWorks",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "MediaWorks (Wikipedia page: List of video game publishers (list entries))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 38,
+  "name": "Media Factory",
+  "a": null,
+  "b": {
+   "name": "Media Factory",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "Media Factory (Wikipedia page: List of video game publishers (list entries))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 39,
+  "name": "Natsume Atari",
+  "a": null,
+  "b": {
+   "name": "Natsume Atari",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "Natsume Atari (Wikipedia page: List of video game publishers (list entries))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 40,
+  "name": "SIMS Co.",
+  "a": null,
+  "b": {
+   "name": "SIMS Co.",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "SIMS Co., Ltd. (Wikipedia page: List of video game publishers (list entries))"
+  },
+  "batch": "batch-02.txt"
+ }
+]

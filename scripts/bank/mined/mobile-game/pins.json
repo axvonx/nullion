@@ -1,0 +1,67 @@
+{
+ "bitflip": {
+  "name": "Boyfriend Maker",
+  "why": "cautionary: Apple pulled this dating sim, rated for ages 4 and up, from the App Store in 2012 after its chatbot boyfriend sent players sexual and otherwise disturbing replies."
+ },
+ "womm": [
+  {
+   "name": "Raid: Shadow Legends",
+   "kind": "joke",
+   "why": "Players type it with a grin because its relentless YouTuber sponsorships are a meme, so the game can ask how much they were paid to say it.",
+   "sceptic": "Strongest case against: players might type it sincerely as a real mobile RPG, but it's mostly reached for because of the ubiquitous sponsorship meme, which needs no field knowledge, and the quip writes itself ('how much did they pay you to say that?'), so the case did not hold."
+  }
+ ],
+ "womm_none": "",
+ "contenders": {
+  "bitflip": [
+   {
+    "name": "BotFighters",
+    "why": "first: Launched in Sweden by It's Alive in 2001, it is widely cited as the first commercial location-based mobile game, with players shooting each other's robots by text message based on their phones' real-world positions."
+   },
+   {
+    "name": "Samurai Romanesque",
+    "why": "first: Released in Japan for i-mode phones in the early 2000s, it was one of the earliest massively multiplayer games for mobile phones and fed real weather data into its game world."
+   }
+  ],
+  "womm": []
+ },
+ "bitflip_judge": {
+  "current": {
+   "member": true,
+   "member_why": "A named dating-sim game by 36 You, officially released on iOS and Android, so a phone-first smartphone game.",
+   "verdict": "pass",
+   "kind": "cautionary",
+   "famous_for": "Apple pulled this dating sim, rated for ages 4 and up, from the App Store in 2012 after its chatbot boyfriend sent players sexual and otherwise disturbing replies.",
+   "why": "Strongest case against: it was a short-lived novelty app that could pass for merely obscure. But it is a real phone game, players almost never type it, and a chatbot boyfriend going off the rails a decade before the AI companion boom is a story that lands on reveal."
+  },
+  "contenders": [
+   {
+    "name": "Boyfriend Maker",
+    "member": true,
+    "member_why": "A named dating-sim game officially released on iOS and Android.",
+    "kind": "cautionary",
+    "famous_for": "Apple pulled this dating sim, rated for ages 4 and up, from the App Store in 2012 after its chatbot boyfriend sent players sexual and otherwise disturbing replies.",
+    "why": "A briefly viral 2012 app that was pulled; players reach for hits such as Angry Birds or Candy Crush Saga instead."
+   },
+   {
+    "name": "BotFighters",
+    "member": true,
+    "member_why": "A named commercial mobile phone game, played by SMS on ordinary feature phones.",
+    "kind": "first",
+    "famous_for": "Launched in Sweden by It's Alive in 2001, it is widely cited as the first commercial location-based mobile game, with players shooting each other's robots by text message based on their phones' real-world positions.",
+    "why": "It predates smartphones and app stores and ran in only a few countries, so players name Pokémon Go or Ingress for location games and not this ancestor."
+   },
+   {
+    "name": "Samurai Romanesque",
+    "member": true,
+    "member_why": "A named Java game for NTT DoCoMo i-mode feature phones in Japan.",
+    "kind": "first",
+    "famous_for": "Released in Japan for i-mode phones in the early 2000s, it was one of the earliest massively multiplayer games for mobile phones and fed real weather data into its game world.",
+    "why": "It was a Japan-only i-mode title from before smartphones, so very few players outside Japan have heard of it."
+   }
+  ],
+  "recommended": "Boyfriend Maker",
+  "tricky": false
+ },
+ "womm_dropped": []
+}

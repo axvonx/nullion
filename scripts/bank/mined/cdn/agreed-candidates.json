@@ -1,0 +1,750 @@
+{
+ "cdn": [
+  {
+   "name": "Akamai",
+   "aliases": [
+    "Akamai Technologies",
+    "Akamai CDN",
+    "Akamai China CDN",
+    "Akamai ImageManager"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Cloudflare",
+   "aliases": [
+    "Cloudflare CDN",
+    "Cloudflare Polish"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Amazon CloudFront",
+   "aliases": [
+    "CloudFront",
+    "AWS CloudFront"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Fastly",
+   "aliases": [
+    "Fastly IO",
+    "Fastly CDN"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "jsDelivr",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "cdnjs",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Google Cloud CDN",
+   "aliases": [
+    "Google CDN"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Azure CDN",
+   "aliases": [
+    "Microsoft Azure CDN"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Azure Front Door",
+   "aliases": [
+    "Microsoft Azure Front Door"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Netflix Open Connect",
+   "aliases": [
+    "Open Connect",
+    "Netflix",
+    "Netflix CDN"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Facebook Network Appliance",
+   "aliases": [
+    "FNA",
+    "Facebook CDN",
+    "Meta CDN",
+    "fbcdn"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "BBC CDN",
+   "aliases": [
+    "BBC",
+    "BIDI"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TF1 CDN",
+   "aliases": [
+    "TF1"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Limelight",
+   "aliases": [
+    "Limelight Networks",
+    "Edgio"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "EdgeCast",
+   "aliases": [
+    "Verizon Digital Media Services",
+    "Verizon EdgeCast",
+    "EdgeCast Cloud Services"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Level 3 CDN",
+   "aliases": [
+    "Level 3",
+    "Level 3 Communications",
+    "Lumen",
+    "Lumen Technologies",
+    "CenturyLink CDN",
+    "Lumen CDN"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "MaxCDN",
+   "aliases": [
+    "NetDNA",
+    "StackPath",
+    "StackPath CDN"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Bunny.net",
+   "aliases": [
+    "BunnyCDN",
+    "Bunny CDN"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "KeyCDN",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "CDN77",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "CDNetworks",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Wangsu",
+   "aliases": [
+    "Wangsu Science & Technology",
+    "ChinaNetCenter"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "ChinaCache",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CacheFly",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Gcore",
+   "aliases": [
+    "G-Core Labs",
+    "Gcore CDN",
+    "G-Core CDN"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "DDoS-Guard",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Imperva",
+   "aliases": [
+    "Incapsula",
+    "Imperva CDN"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Sucuri",
+   "aliases": [
+    "Sucuri Firewall",
+    "Sucuri CDN"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Instart",
+   "aliases": [
+    "Instart Logic"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MetaCDN",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Yottaa",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mirror Image",
+   "aliases": [
+    "Mirror Image Internet"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Highwinds",
+   "aliases": [
+    "Highwinds CDN"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Cloudinary",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Imgix",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "ImageEngine",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PageCDN",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Tinify CDN",
+   "aliases": [
+    "Tinify"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "BlazingCDN",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Go-Fast CDN",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "5centsCDN",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Alibaba Cloud CDN",
+   "aliases": [
+    "Alibaba CDN",
+    "Aliyun CDN",
+    "Taobao CDN"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Tencent Cloud CDN",
+   "aliases": [
+    "Tencent CDN"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Baidu CDN",
+   "aliases": [
+    "Yunjiasu",
+    "Baidu Yunjiasu"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Huawei Cloud CDN",
+   "aliases": [
+    "Huawei CDN"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Kingsoft Cloud CDN",
+   "aliases": [
+    "Kingsoft CDN"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "BytePlus CDN",
+   "aliases": [
+    "ByteDance CDN",
+    "BytePlus"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "OVHcloud CDN",
+   "aliases": [
+    "OVH CDN"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "DigitalOcean Spaces CDN",
+   "aliases": [
+    "Spaces CDN"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "BaishanCloud",
+   "aliases": [
+    "EdgeNext"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "BelugaCDN",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CDNTR",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CDNsun",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Comcast Technology Solutions",
+   "aliases": [
+    "Comcast CDN"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Jet-Stream",
+   "aliases": [
+    "Jet-Stream Cloud",
+    "Jet-Stream StreamZilla",
+    "StreamZilla"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MainStreaming",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Medianova",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mediatriple",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Netskrt",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "NGENIX",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Ora Streaming",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ProCDN",
+   "aliases": [
+    "ProCDN.net"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Qwilt",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Tata Communications CDN",
+   "aliases": [
+    "Tata Communications"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Aryaka",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CenterServ",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Internap",
+   "aliases": [
+    "INAP",
+    "Internap CDN"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LeaseWeb CDN",
+   "aliases": [
+    "LeaseWeb"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "OnApp CDN",
+   "aliases": [
+    "OnApp",
+    "Virtuozzo OnApp CDN"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Orange CDN",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Hola SparkCDN",
+   "aliases": [
+    "SparkCDN"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Warpcache",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Advanced Hosters CDN",
+   "aliases": [
+    "Advanced Hosters"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Airee",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ArvanCloud",
+   "aliases": [
+    "ArvanCloud CDN"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Azion",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "BO.LT",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Baleen",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Bison Grid",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "BitGravity",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Blue Hat Network",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CDNvideo",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Caspowa",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Cotendo",
+   "aliases": [
+    "Cotendo CDN"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Erstream",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "GoCache",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "HiberniaCDN",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Hosting4CDN",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "HyosungITX",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "JuraganCDN",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "KINX CDN",
+   "aliases": [
+    "KINX"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MediaCloud",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MerlinCDN",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Myra Security CDN",
+   "aliases": [
+    "Myra",
+    "Myra Security"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "NOC.org",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Nexcess CDN",
+   "aliases": [
+    "Nexcess"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Optimal CDN",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PUSHR",
+   "aliases": [
+    "PUSHR CDN"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PageRain",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Parspack CDN",
+   "aliases": [
+    "Parspack"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Pressable CDN",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "QUIC.cloud",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ReSRC.it",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Reflected Networks",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Rev Software",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Rocket CDN",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Shift8 CDN",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SimpleCDN",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Singular CDN",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sirv CDN",
+   "aliases": [
+    "Sirv"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SwiftCDN",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SwiftyCDN",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TRBCDN",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Transparent Edge",
+   "aliases": [
+    "Transparent CDN"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "UnicornCDN",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Universal CDN",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "VegaCDN",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "VoxCDN",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "XLabs Security",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Zenedge",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Zycada",
+   "aliases": [
+    "Zycada Networks"
+   ],
+   "judge": "heisenbug"
+  }
+ ]
+}

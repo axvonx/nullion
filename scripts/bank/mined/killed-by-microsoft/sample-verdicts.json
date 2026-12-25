@@ -1,0 +1,102 @@
+{
+ "Windows Server for Itanium-based Systems": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real discontinued Windows Server edition listed in List of Microsoft Windows versions; deep-specialist tier fits."
+ },
+ "Microsoft Commerce Server": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Discontinued Microsoft server product with a Wikipedia article; obscure."
+ },
+ "Smart Display": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Windows Powered Smart Display was a discontinued Microsoft device platform (Windows CE based)."
+ },
+ "Windows Marketplace for Mobile": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Discontinued Windows Mobile app store, in the Discontinued versions category."
+ },
+ "Windows 10 S": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Retired Windows 10 edition (replaced by S mode), listed as a Windows version; plausible specialist tier."
+ },
+ "MS-DOS Editor": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named Windows/DOS component (edit.com) that was removed in 64-bit Windows; named feature, obscure."
+ },
+ "Microsoft Anti-Virus": {
+  "member": true,
+  "tier_ok": true,
+  "why": "MSAV, discontinued DOS antivirus tool in the Discontinued Microsoft products category."
+ },
+ "Midtown Madness": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Microsoft-published game series that is no longer sold; the sequels are aliases of the one entry."
+ },
+ "Surface 3": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Discontinued Surface device model; named devices are an exception to the old-release exclusion."
+ },
+ "Internet Explorer for Mac": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Discontinued Microsoft browser for Mac, in the Discontinued Microsoft products category; a distinct product from the Windows IE."
+ },
+ "Desktop Cleanup Wizard": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Removed Windows XP named feature, listed under Windows components."
+ },
+ "Zune": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Discontinued Microsoft media player brand; the scope spec lists it as off-by-one."
+ },
+ "Mahjong Titans": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Windows Vista/7 game, removed in Windows 8; a named retired feature."
+ },
+ "Windows Phone Store": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Shut-down app store for Windows Phone, a discontinued service."
+ },
+ "Microsoft Diagnostics": {
+  "member": true,
+  "tier_ok": true,
+  "why": "MSD, a discontinued DOS diagnostic tool in the Discontinued Microsoft products category."
+ },
+ "MSN Video Player": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Discontinued MSN video software with a Wikipedia article; obscure."
+ },
+ "System Center Essentials": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Discontinued System Center product for midsize businesses; obscure."
+ },
+ "Microsoft Download Manager": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Discontinued download tool in the Discontinued Microsoft products category."
+ },
+ "Chess Titans": {
+  "member": true,
+  "tier_ok": false,
+  "why": "A Vista/7 game that many people remember, so a leak tier is plausible but race fits slightly better than leak; it sits closer to Mahjong Titans, which is race."
+ },
+ "Windows Genuine Advantage": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Discontinued Windows anti-piracy program/feature, listed under Windows components; specialist-level recall."
+ }
+}

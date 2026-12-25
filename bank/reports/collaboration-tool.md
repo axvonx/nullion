@@ -263,11 +263,66 @@ Bit Flip:
 | search | pending |  |
 | report | pending |  |
 
+## collaboration-tool
+_Name a project management or team task-tracking tool (e.g. a task board, issue tracker or team workspace)_
+
+Works on my machine:
+- [ ] Redmine
+- [ ] Phabricator
+- [ ] Lotus Notes
+- [ ] Trac
+- [ ] Basecamp
+- [ ] Google Wave
+- [ ] HipChat
+- [ ] other: 
+
+Bit Flip:
+- [ ] MacProject
+- [ ] BSCW
+- [ ] TaskJuggler
+- [ ] eRoom
+- [ ] Grove.io
+- [ ] Lotus QuickPlace
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 28 |
+| harvest | done | 1 |
+| filter | done | 173 |
+| compare | done | 0 |
+| escalate | done | 20 |
+| merge | done | 33 |
+| aliases | done | 31 |
+| recall | failed | 33 |
+| links | pending |  |
+| precision | pending |  |
+| search | pending |  |
+| report | pending |  |
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-12-25 11:43 UTC (Sonnet; its 7 unsure to Opus, which answered 7; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (49): nTask, GanttProject, Planview, Redbooth, Bitrix24, Hive, Paymo, Celoxis, Kantata, Project Online, Zenkit, Kanbanize, KanbanFlow, TickTick, Focalboard, Planka, Taskade, Nozbe, Kanbanchi, LeanKit, Fizzy, Vikunja, Restyaboard, Plane, Height, Gitea Issues, Zenhub, Rally, VersionOne, HacknPlan, Backlog, Jira Service Management, Sourcehut todo, Slite, Nuclino, Zoho Connect, Outline, AppFlowy, Cisco Webex Teams, Twist, Element, Ryver, Chanty, Glip, Zoho Cliq, Pumble, Convo, Troop Messenger, WeCom.
+- Folded into an existing answer as an alias (1): Jira Work Management -> Jira.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/collaboration-tool.md: 3.
+- Left for you in the Inbox: 0 (0 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+## Precision sample
+
+19/20 sampled answers are members (95%); 19/20 also have an acceptable tier. Not members: SOGo (Groupware centered on email, calendar and contacts; not project/task tracking or team chat. Source line stresses mail/calendar compatibility.).
+
 ## Pipeline report
 
-Generated 2026-12-25 05:42 UTC by scripts/bank/pipeline.py (stages built by pipeline v1). Status stays `draft`: approval is the owner's call.
-
-**INCOMPLETE RUN: stage recall failed: GATE FAILED: head recall: head 32/45 well-known probe answers playable (71%, bar 80% for claude-sonnet-5-5); all depths 79/132 (60%); 53 Inbox-only, 0 added to the Inbox; misses: nTask, GanttProject, Planview, Redbooth, Bitrix24, Hive, Paymo, Celoxis, Kantata, Project Online, Zenkit, Kanbanize ... (**
+Generated 2026-12-25 11:48 UTC by scripts/bank/pipeline.py (stages built by pipeline v1). Status stays `draft`: approval is the owner's call.
 
 Needs a human look:
 - scripts/bank/plans/collaboration-tool.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)
@@ -279,9 +334,11 @@ Needs a human look:
 |---|---|---|
 | filter kept | PASS | pass A kept 307, pass B kept 315 of 2181 harvested lines |
 | obvious coverage | PASS | 23/23 obvious answers accepted |
-| head recall | FAIL | head 32/45 well-known probe answers playable (71%, bar 80% for claude-sonnet-5-5); all depths 79/132 (60%); 53 Inbox-only, 0 added to the Inbox; misses: nTask, GanttProject, Planview, Redbooth, Bitrix24, Hive, Paymo, Celoxis, Kantata, Project Online, Zenkit, Kanbanize ... (design/recall/collaboration-tool-probe.md): below 80%; promote the Inbox lines into tiers (or fix the plan's sources), then rerun with --from recall |
-| answer count | PASS | 209 tiered answers (roadmap admission test: at least 40) |
-| overlap with existing categories | PASS | self-hosted-app: 27/209 (13%) already score there, e.g. redmine, mattermost, rocket.chat, nextcloud, kanboard; bug-tracker: 26/209 (12%) already score there, e.g. jira, azure devops, linear, redmine, shortcut; instant-messenger: 23/209 (11%) already score there, e.g. slack, microsoft teams, google chat, flock, stride |
+| head recall | PASS | head 36/45 well-known probe answers playable (80%, bar 80% for claude-sonnet-5-5); all depths 130/130 (100%); 0 Inbox-only, 0 added to the Inbox; misses: Jira Software (design/recall/collaboration-tool-probe.md) |
+| link coverage | PASS | 142/258 answers have an article (142 found now) (55%); score.py looks up the rest itself |
+| precision | PASS | 19/20 sampled answers are members (95%), 19/20 with acceptable tier |
+| answer count | PASS | 258 tiered answers (roadmap admission test: at least 40) |
+| overlap with existing categories | PASS | bug-tracker: 32/258 (12%) already score there, e.g. jira, azure devops, linear, redmine, shortcut; self-hosted-app: 30/258 (12%) already score there, e.g. redmine, mattermost, rocket.chat, nextcloud, kanboard |
 | picks (owner) | PASS | 1 Bit Flip, 0 Works on my machine in the file; approval needs exactly 1 Bit Flip (Works on my machine: none or more): choose from the shortlists below |
 | source kinds the card promises | PASS | every promised kind has a source, or the card promises none |
 
@@ -293,13 +350,13 @@ Needs a human look:
 | Works on my machine | 0 | 0 |
 | Null pointer exception | 12 | 12 |
 | Memory leak | 21 | 21 |
-| Race condition | 41 | 41 |
-| Heisenbug | 128 | 128 |
+| Race condition | 54 | 54 |
+| Heisenbug | 164 | 164 |
 | Bit Flip | 1 | 0 |
 
-Inbox (never accepted in play): 53.
+Inbox (never accepted in play): 0.
 
-Source gaps (report only, adopting a source is the owner's call): 73 listed answers the bank lacks; 12 proposed sources exist (design/source-audit/collaboration-tool.md).
+Source gaps (report only, adopting a source is the owner's call): 22 listed answers the bank lacks; 12 proposed sources exist (design/source-audit/collaboration-tool.md).
 
 ### Preliminary picks (confirm or swap)
 
@@ -352,9 +409,9 @@ Bit Flip:
 | compare | done | 0 |
 | escalate | done | 20 |
 | merge | done | 33 |
-| aliases | done | 31 |
-| recall | failed | 33 |
-| links | pending |  |
-| precision | pending |  |
-| search | pending |  |
-| report | pending |  |
+| aliases | done | 47 |
+| recall | done | 22 |
+| links | done | 0 |
+| precision | done | 8 |
+| search | done | 1 |
+| report | running |  |

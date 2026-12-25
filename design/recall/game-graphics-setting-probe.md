@@ -1,128 +1,60 @@
 # Head-recall probe: game-graphics-setting (Name a graphics setting in a PC game's video options menu (e.g. anti-aliasing, V-Sync))
 
-Head (60 probe answers with >= 1000 monthly Wikipedia views; probe written by claude-sonnet-5-5): 65% playable, bar 80%. All depths: 107 of 195 real probe answers are playable (55%); 88 only in the Inbox; 0 new ones added to the Inbox (1 more the judge was unsure of, not counted); 6 probe answers judged not members (out of scope or not real).
+Head (60 probe answers with >= 1000 monthly Wikipedia views; probe written by claude-sonnet-5-5): 87% playable, bar 80%. All depths: 173 of 187 real probe answers are playable (93%); 0 only in the Inbox; 14 new ones added to the Inbox (7 more the judge was unsure of, not counted); 8 probe answers judged not members (out of scope or not real).
 
 ## Misses by sub-kind
-- anti-aliasing and filtering: CSAA, TXAA, CMAA, EQAA, Gamma correct anti-aliasing, Nvidia Image Scaling, Mipmap bias, Temporal anti-aliasing upsampling, Texture filtering quality, SMAA T2x, Edge smoothing
-- display and view options: Aspect ratio, Monitor selection, HDR peak brightness, Paper white, Ultrawide support, Graphics API, Graphics adapter, Color space, Safe area, VR render mode, Auto HDR, Vertical FOV, Texture compression, Shader cache, Overscan, Colour filter, Letterbox, Gamma calibration, Interface scale in menu
-- frame pacing and latency: Low latency mode, Fast sync, Enhanced sync, Pre-rendered frames, Frame rate cap in menus, Double buffering, Frame pacing, Intel Xe Low Latency, Target frame rate, Render thread, Nvidia G-Sync Pulsar, Black frame insertion, Flip model presentation, Frame latency waitable, Tear control, Half refresh rate vsync, Reflex Boost, Unlimited frame rate
-- lighting and shading techniques: Ray traced shadows, Ray traced reflections, Ray traced global illumination, GTAO, VXAO, Contact hardening shadows, Soft shadows, Lumen, Displacement mapping, Planar reflections, Cube map reflections, Screen space global illumination, Dynamic lighting, Specular highlights, Physically based rendering, Shader model, Ambient light, Caustics
-- post-processing and camera effects: Camera shake, Color blind mode, Screen space lens flare, Cinematic bars, Per-object motion blur, Radial blur, Screen distortion, Rain effects, Blood effects, Color saturation, Screen space subsurface, Pixelation filter, Sepia
-- quality controls: Level of detail, Water quality, Terrain quality, Cloud quality, Texture streaming, Shadow cascade count, Shadow distance, Decal quality, Crowd density, Virtual texture, Nanite, Cloth simulation quality, Skin shading quality, Shader quality
-- upscaling and frame generation: Temporal upscaling, Checkerboard rendering, Intel Xe Frame Generation, Nvidia Image Sharpening, Fluid motion frames, PSSR, DLSS Super Resolution, DLSS Quality mode, Upscaling sharpness, Dynamic resolution target fps, Resolution upscaling method, Lossless Scaling, Super sampling resolution, Virtual Super Resolution, Dynamic render scale, Resolution scaling mode
+- anti-aliasing and filtering: Texture filtering quality, SMAA T2x, Edge smoothing
+- display and view options: Ultrawide support, Color space, Safe area, VR render mode, Auto HDR, Gamma calibration, Shader cache, Letterbox, Interface scale in menu
+- frame pacing and latency: Fast sync, Enhanced sync, Half refresh rate vsync, Frame pacing, Reflex Boost, Unlimited frame rate, Target frame rate, Nvidia G-Sync Pulsar, Black frame insertion, Flip model presentation, Frame latency waitable
+- lighting and shading techniques: Ray traced global illumination, Physically based rendering, Shader model, Ambient light
+- post-processing and camera effects: Cinematic bars, Sepia, Pixelation filter
+- upscaling and frame generation: Fluid motion frames, PSSR, DLSS Super Resolution, DLSS Quality mode, Upscaling sharpness, Dynamic resolution target fps, Resolution upscaling method, Lossless Scaling, Super sampling resolution, Virtual Super Resolution, Dynamic render scale, Resolution scaling mode
 
 ## Inbox only (rejected in play until promoted)
-- Level of detail
-- Water quality
-- Terrain quality
-- Cloud quality
-- Texture streaming
-- Shadow cascade count
-- Shadow distance
-- Decal quality
-- Crowd density
-- Virtual texture
-- Nanite
-- Cloth simulation quality
-- Skin shading quality
-- Shader quality
-- CSAA
-- TXAA
-- CMAA
-- EQAA
-- Gamma correct anti-aliasing
-- Nvidia Image Scaling
-- Mipmap bias
-- Temporal anti-aliasing upsampling
-- Ray traced shadows
-- Ray traced reflections
-- Ray traced global illumination
-- GTAO
-- VXAO
-- Contact hardening shadows
-- Soft shadows
-- Lumen
-- Displacement mapping
-- Planar reflections
-- Cube map reflections
-- Screen space global illumination
-- Dynamic lighting
-- Specular highlights
-- Physically based rendering
-- Shader model
-- Ambient light
-- Caustics
-- Camera shake
-- Color blind mode
-- Screen space lens flare
-- Cinematic bars
-- Per-object motion blur
-- Radial blur
-- Screen distortion
-- Rain effects
-- Blood effects
-- Color saturation
-- Screen space subsurface
-- Pixelation filter
-- Temporal upscaling
-- Checkerboard rendering
-- Intel Xe Frame Generation
-- Nvidia Image Sharpening
-- Low latency mode
-- Fast sync
-- Enhanced sync
-- Pre-rendered frames
-- Frame rate cap in menus
-- Double buffering
-- Frame pacing
-- Intel Xe Low Latency
-- Target frame rate
-- Render thread
-- Nvidia G-Sync Pulsar
-- Black frame insertion
-- Flip model presentation
-- Frame latency waitable
-- Tear control
-- Aspect ratio
-- Monitor selection
-- HDR peak brightness
-- Paper white
-- Ultrawide support
-- Graphics API
-- Graphics adapter
-- Color space
-- Safe area
-- VR render mode
-- Auto HDR
-- Vertical FOV
-- Texture compression
-- Shader cache
-- Overscan
-- Colour filter
-- Letterbox
 
 ## Judged
-- Texture filtering quality (×1): the model's name 'anisotropic filtering' is already in the bank: The scope counts texture filtering as anisotropic filtering.
-- SMAA T2x (×1): the model's name 'SMAA' is already in the bank: SMAA T2x is a named temporal variant of SMAA offered in game menus.
-- Edge smoothing (×1): the model's name 'anti-aliasing' is already in the bank: It is a plain-language menu label for anti-aliasing.
-- Sepia (×1): not an answer: Sepia is a value of a colour filter, not a setting.
-- Fluid motion frames (×1): **to the Inbox** (judge unsure) as Fluid motion frames (race): AMD uses the name for both a driver-only feature and the frame generation technology in FSR 3.
-- PSSR (×1): not an answer: PlayStation Spectral Super Resolution is a PS5 Pro upscaler, not a PC menu option.
-- DLSS Super Resolution (×1): the model's name 'DLSS' is already in the bank: It is the upscaling component of DLSS.
-- DLSS Quality mode (×1): the model's name 'DLSS' is already in the bank: It names the DLSS mode selector found in game menus.
-- Upscaling sharpness (×1): the model's name 'sharpening' is already in the bank: It is the sharpening control that accompanies upscalers such as FSR.
-- Dynamic resolution target fps (×1): the model's name 'dynamic resolution scaling' is already in the bank: It is the menu control setting the frame rate target for dynamic resolution.
-- Resolution upscaling method (×1): the model's name 'upscaling' is already in the bank: It is the menu control that selects the upscaler.
-- Lossless Scaling (×1): not an answer: It is a separate third-party application, not a game menu option.
-- Super sampling resolution (×1): the model's name 'SSAA' is already in the bank: It refers to the supersampling control, which sets internal rendering resolution.
+- Texture filtering quality (×1): the model's name 'Anisotropic filtering' is already in the bank: The scope counts texture filtering as anisotropic filtering.
+- SMAA T2x (×1): **to the Inbox** as SMAA T2x (heisenbug): It is a named temporal SMAA variant offered in game anti-aliasing menus.
+- Edge smoothing (×1): the model's name 'Anti-aliasing' is already in the bank: Some games use this menu label for anti-aliasing.
+- Ray traced global illumination (×1): **to the Inbox** as Ray-traced global illumination (race): It is a named lighting option in many ray-tracing menus.
+- Physically based rendering (×1): not an answer: It is an engine shading approach, not a player-facing menu option.
+- Shader model (×1): **to the Inbox** (judge unsure) as Shader model (heisenbug): It is mainly an API capability level, but some older games may have let players select it.
+- Ambient light (×1): **to the Inbox** (judge unsure) as Ambient light (race): It is a lighting term whose use as a distinct graphics menu option is unclear.
+- Cinematic bars (×1): **to the Inbox** as Cinematic bars (heisenbug): Some PC games offer a display toggle for letterbox bars.
+- Sepia (×1): not an answer: It is a colour filter value, not a graphics setting.
+- Pixelation filter (×1): **to the Inbox** as Pixelation filter (heisenbug): Some games offer a toggle or slider for a pixelation visual effect.
+- Fluid motion frames (×1): not an answer: AMD Fluid Motion Frames is enabled in the driver app, not a game menu.
+- PSSR (×1): not an answer: It is a PS5 Pro console upscaler, not a PC game setting.
+- DLSS Super Resolution (×1): the model's name 'DLSS' is already in the bank: It is the upscaling component of DLSS offered in game menus.
+- DLSS Quality mode (×1): the model's name 'DLSS' is already in the bank: It is the menu control for DLSS's upscaling mode.
+- Upscaling sharpness (×1): the model's name 'Sharpening' is already in the bank: It is a sharpness slider offered alongside upscalers.
+- Dynamic resolution target fps (×1): the model's name 'Dynamic resolution scaling' is already in the bank: It is the menu control that sets the frame-rate target for dynamic resolution.
+- Resolution upscaling method (×1): the model's name 'Upscaling' is already in the bank: It is the menu selector for which upscaler renders the image.
+- Lossless Scaling (×1): not an answer: It is a standalone third-party application, not an in-game option.
+- Super sampling resolution (×1): the model's name 'Supersampling' is already in the bank: Supersampling controls the internal rendering resolution as a form of anti-aliasing.
 - Virtual Super Resolution (×1): not an answer: It is an AMD driver feature, not a game menu option.
-- Dynamic render scale (×1): the model's name 'dynamic resolution scaling' is already in the bank: It is another label for dynamic resolution scaling.
-- Resolution scaling mode (×1): the model's name 'render scale' is already in the bank: The scope counts resolution scaling as a graphics setting.
-- Half refresh rate vsync (×1): the model's name 'V-Sync' is already in the bank: It is a variant of V-Sync offered in some game menus.
-- Reflex Boost (×1): the model's name 'NVIDIA Reflex' is already in the bank: Boost is a mode of the NVIDIA Reflex setting.
-- Unlimited frame rate (×1): not an answer: Unlimited is a value of the frame rate limit, not a setting.
-- Gamma calibration (×1): the model's name 'gamma' is already in the bank: It is the gamma adjustment screen in video settings.
-- Interface scale in menu (×1): not an answer: The scope excludes interface and HUD scale options.
+- Dynamic render scale (×1): the model's name 'Dynamic resolution scaling' is already in the bank: It is another name for automatically adjusting render scale.
+- Resolution scaling mode (×1): the model's name 'Render scale' is already in the bank: It controls how resolution scaling is applied to rendering.
+- Fast sync (×1): **to the Inbox** (judge unsure) as Fast Sync (heisenbug): It is chiefly an NVIDIA control panel mode, and its presence in game menus is uncertain.
+- Enhanced sync (×1): **to the Inbox** (judge unsure) as Enhanced Sync (heisenbug): It is chiefly an AMD driver feature, and its presence in game menus is uncertain.
+- Half refresh rate vsync (×1): the model's name 'V-Sync' is already in the bank: It is a half-rate variant of V-Sync offered in some game menus.
+- Frame pacing (×1): **to the Inbox** as Frame pacing (race): Some PC games offer a frame pacing toggle in their video settings.
+- Reflex Boost (×1): the model's name 'NVIDIA Reflex' is already in the bank: On + Boost is a mode of the NVIDIA Reflex menu setting, so it maps to Reflex.
+- Unlimited frame rate (×1): not an answer: It is a value of the frame rate limit setting, not a setting itself.
+- Target frame rate (×1): **to the Inbox** as Target frame rate (leak): Games expose a target FPS control, often to drive dynamic resolution or cap frames.
+- Nvidia G-Sync Pulsar (×1): **to the Inbox** (judge unsure) as Nvidia G-Sync Pulsar (heisenbug): It is a real monitor backlight-strobing technology, but it is unclear whether any game menu offers it as a setting.
+- Black frame insertion (×1): **to the Inbox** as Black frame insertion (race): It is a motion clarity option offered in the video menus of some PC games and ports.
+- Flip model presentation (×1): **to the Inbox** as Flip model presentation (heisenbug): Some PC games, such as Special K-supported or emulator titles, expose DXGI flip-model presentation as a display toggle.
+- Frame latency waitable (×1): **to the Inbox** (judge unsure) as Frame latency waitable object (heisenbug): It is a DXGI swap chain feature, but it is unclear whether any game menu offers it.
+- Ultrawide support (×1): **to the Inbox** as Ultrawide support (leak): Some games offer an ultrawide toggle in display settings that changes rendering aspect rather than naming a resolution.
+- Color space (×1): **to the Inbox** as Color space (race): Some games let players select the output colour space in display settings.
+- Safe area (×1): **to the Inbox** as Safe area (race): Safe area or safe zone calibration appears in many games' display settings.
+- VR render mode (×1): **to the Inbox** as VR render mode (heisenbug): VR-capable PC games offer a stereo rendering mode choice in graphics settings.
+- Auto HDR (×1): **to the Inbox** (judge unsure) as Auto HDR (race): It is a Windows and Xbox system feature, and it is unclear whether game menus offer it.
+- Gamma calibration (×1): the model's name 'Gamma' is already in the bank: It is the gamma setting presented as a calibration screen.
+- Shader cache (×1): **to the Inbox** as Shader cache (race): Some PC games expose a shader cache toggle or size option in graphics settings.
+- Letterbox (×1): **to the Inbox** as Letterboxing (race): Some games offer a toggle for letterbox black bars in video settings.
+- Interface scale in menu (×1): not an answer: The scope excludes interface options such as HUD or UI scale.
 
 ## Covered
 - Texture quality
@@ -132,11 +64,25 @@ Head (60 probe answers with >= 1000 monthly Wikipedia views; probe written by cl
 - Effects quality
 - Model detail
 - Foliage density
+- Level of detail
+- Water quality
+- Terrain quality
 - Reflection quality
 - Lighting quality
 - Volumetric fog
+- Cloud quality
+- Texture streaming
+- Shadow cascade count
+- Shadow distance
+- Decal quality
+- Crowd density
+- Virtual texture
+- Nanite
 - Hair quality
+- Cloth simulation quality
+- Skin shading quality
 - Mesh quality
+- Shader quality
 - Post-processing quality
 - Anti-aliasing
 - Anisotropic filtering
@@ -146,11 +92,19 @@ Head (60 probe answers with >= 1000 monthly Wikipedia views; probe written by cl
 - SMAA
 - SSAA
 - Trilinear filtering
+- CSAA
+- TXAA
 - DLAA
 - MLAA
+- CMAA
+- EQAA
 - Alpha to coverage
+- Gamma correct anti-aliasing
 - Sharpening
 - FidelityFX CAS
+- Nvidia Image Scaling
+- Mipmap bias
+- Temporal anti-aliasing upsampling
 - Ray tracing
 - Ambient occlusion
 - SSAO
@@ -161,14 +115,28 @@ Head (60 probe answers with >= 1000 monthly Wikipedia views; probe written by cl
 - Tessellation
 - Subsurface scattering
 - Parallax occlusion mapping
+- Ray traced shadows
+- Ray traced reflections
 - Ray traced ambient occlusion
 - VXGI
+- GTAO
+- VXAO
 - PCSS
+- Contact hardening shadows
+- Soft shadows
 - Variable rate shading
+- Lumen
+- Displacement mapping
+- Planar reflections
+- Cube map reflections
 - Screen space shadows
+- Screen space global illumination
 - Ray reconstruction
+- Dynamic lighting
 - Normal mapping
+- Specular highlights
 - God rays
+- Caustics
 - Motion blur
 - Bloom
 - Depth of field
@@ -176,15 +144,25 @@ Head (60 probe answers with >= 1000 monthly Wikipedia views; probe written by cl
 - Chromatic aberration
 - Lens flare
 - Vignette
+- Camera shake
 - Color grading
+- Color blind mode
 - Tone mapping
 - Auto exposure
 - Sun shafts
 - Lens distortion
 - Scanlines
+- Screen space lens flare
 - Bokeh
+- Per-object motion blur
+- Radial blur
+- Screen distortion
+- Rain effects
+- Blood effects
 - Dithering
+- Color saturation
 - Sharpness
+- Screen space subsurface
 - DLSS
 - FSR
 - Render scale
@@ -196,8 +174,12 @@ Head (60 probe answers with >= 1000 monthly Wikipedia views; probe written by cl
 - Multi frame generation
 - MetalFX
 - Spatial upscaling
+- Temporal upscaling
+- Checkerboard rendering
+- Intel Xe Frame Generation
 - DLSS Ray Reconstruction
 - FSR Frame Generation
+- Nvidia Image Sharpening
 - V-Sync
 - FPS limit
 - Nvidia Reflex
@@ -206,6 +188,13 @@ Head (60 probe answers with >= 1000 monthly Wikipedia views; probe written by cl
 - Triple buffering
 - Adaptive sync
 - AMD Anti-Lag
+- Low latency mode
+- Pre-rendered frames
+- Frame rate cap in menus
+- Double buffering
+- Intel Xe Low Latency
+- Render thread
+- Tear control
 - Fullscreen
 - Windowed
 - Borderless
@@ -216,5 +205,15 @@ Head (60 probe answers with >= 1000 monthly Wikipedia views; probe written by cl
 - Contrast
 - Refresh rate
 - Display mode
+- Aspect ratio
+- Monitor selection
+- HDR peak brightness
+- Paper white
+- Graphics API
+- Graphics adapter
 - Stereoscopic 3D
+- Vertical FOV
 - Display scaling
+- Texture compression
+- Overscan
+- Colour filter

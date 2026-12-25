@@ -1,0 +1,207 @@
+# Head-recall probe: educational-software (Name a classic educational game or learning program (like Oregon Trail or Duolingo))
+
+Head (42 probe answers with >= 1000 monthly Wikipedia views; probe written by claude-sonnet-5-5): 93% playable, bar 80%. All depths: 168 of 172 real probe answers are playable (98%); 4 only in the Inbox; 0 new ones added to the Inbox (5 more the judge was unsure of, not counted); 11 probe answers judged not members (out of scope or not real).
+
+## Misses by sub-kind
+- brain and knowledge training games: Professor Layton, Dual N-Back, Brain Training Wii
+- consumer learning and study apps: Coursera
+- creative and programming learning: Blockly, Mindstorms Education, Bee-Bot
+- maths, logic and science games: Cosmic Osmo
+- reading, language and early learning: Fun with Spelling, Sesame Street Learning, Reading Rabbit, Duck Duck Moose
+- school and history adventures: The Market Trail, Number Crunchers, Mystery Math Island, Gold Rush!
+- teaching simulators: Nand2Tetris, Virtual Lab, Stellarium, Celestia
+- typing tutors: Typing of the Dead
+
+## Inbox only (rejected in play until promoted)
+- The Market Trail
+- Number Crunchers
+- Mystery Math Island
+- Fun with Spelling
+
+## Judged
+- Gold Rush! (×1): not an answer: Sierra's 1988 historical adventure game was made mainly to entertain.
+- Cosmic Osmo (×1): not an answer: Cyan's children's exploration game was made mainly to entertain rather than teach.
+- Sesame Street Learning (×1): **to the Inbox** (judge unsure) as Sesame Street Learning (race): There are many Sesame Street learning titles, but it is unclear whether this names a specific program or series.
+- Reading Rabbit (×1): the model's name 'Reader Rabbit' is already in the bank: This is a common slip for Reader Rabbit, the children's reading series.
+- Duck Duck Moose (×1): not an answer: It is a developer of children's apps, and the scope asks for a program rather than a company.
+- Typing of the Dead (×1): not an answer: The scope rules it out as a zombie shooter made mainly to entertain.
+- Blockly (×1): **to the Inbox** (judge unsure) as Blockly (leak): It is a library for building block-based editors, though players may mean the educational Blockly Games.
+- Mindstorms Education (×1): **to the Inbox** (judge unsure) as LEGO Mindstorms Education (race): The name covers both a robotics kit and its teaching software, so a reviewer should decide.
+- Bee-Bot (×1): not an answer: It is a programmable floor robot, and dedicated devices are out of scope.
+- Coursera (×1): not an answer: The scope rules it out as a course platform.
+- Professor Layton (×1): not an answer: It is a puzzle adventure series made mainly to entertain.
+- Dual N-Back (×1): not an answer: It is a cognitive training task implemented by many programs, not one named program.
+- Brain Training Wii (×1): **to the Inbox** (judge unsure) as Brain Training Wii (race): It may mean Big Brain Academy: Wii Degree or a Brain Training title, but the intended program is unclear.
+- Nand2Tetris (×1): **to the Inbox** (judge unsure) as Nand2Tetris (heisenbug): It is a course with its own teaching simulators, so it falls between a course and a learning program.
+- Virtual Lab (×1): not an answer: It is a generic term for a kind of software rather than a specific program.
+- Stellarium (×1): not an answer: It is a general-purpose planetarium program, not one made mainly to teach.
+- Celestia (×1): not an answer: It is a general-purpose space simulator, not one made mainly to teach.
+
+## Covered
+- The Oregon Trail
+- Where in the World Is Carmen Sandiego?
+- The Yukon Trail
+- The Oregon Trail II
+- The Amazon Trail
+- Where in Time Is Carmen Sandiego?
+- Where in Europe Is Carmen Sandiego?
+- Lemonade Stand
+- Odell Lake
+- The Secret Island of Dr. Quandary
+- Gizmos & Gadgets!
+- Headline Harry
+- Cross Country USA
+- Africa Trail
+- Number Munchers
+- Math Blaster
+- The Logical Journey of the Zoombinis
+- Treasure MathStorm!
+- Rocky's Boots
+- Robot Odyssey
+- Midnight Rescue!
+- Super Solvers
+- Operation Neptune
+- Math Rescue
+- Math Munchers
+- Algebra Blaster
+- Spellbound
+- Phoenix Quest
+- Super Solvers Gizmos & Gadgets
+- Math Workshop
+- Millie's Math House
+- Geometry Pad
+- PhET
+- DragonBox
+- Prodigy
+- Reader Rabbit
+- JumpStart
+- Living Books
+- Word Munchers
+- Bailey's Book House
+- Kid Phonics
+- Stickybear
+- Alphabet Zoo
+- Mickey's ABC's
+- Blue's Clues
+- Starfall
+- ABCmouse
+- Endless Alphabet
+- Hooked on Phonics
+- Dr. Seuss's ABC
+- Reader Rabbit's Toddler
+- Magic School Bus
+- Kidspiration
+- Disney's Animated Storybook
+- Teach Your Monster to Read
+- Mavis Beacon Teaches Typing
+- Typing Tutor
+- Mario Teaches Typing
+- Tux Typing
+- TypingClub
+- Typing.com
+- Keybr
+- Rapid Typing
+- Type to Learn
+- Typer Shark
+- Kiran's Typing Tutor
+- GNU Typist
+- Master of Typing
+- Stamina Typing Tutor
+- TypingMaster
+- All the Right Type
+- UltraKey
+- Scratch
+- Kid Pix
+- Logo
+- Minecraft Education
+- Alice
+- Code.org
+- Tynker
+- Lightbot
+- Kodu
+- Tux Paint
+- GCompris
+- Hopscotch
+- Snap!
+- MicroWorlds
+- StarLogo
+- Squeak Etoys
+- BlueJ
+- Greenfoot
+- Scratch Jr
+- Bitsbox
+- Swift Playgrounds
+- Daisy the Dinosaur
+- Hackety Hack
+- Kid Pix Studio Deluxe
+- Turtle Academy
+- Pencil Code
+- Karel
+- Scratch Desktop
+- CodeCombat
+- Codeacademy
+- Duolingo
+- Khan Academy
+- Quizlet
+- Rosetta Stone
+- Anki
+- Codecademy
+- Babbel
+- Memrise
+- Busuu
+- Pimsleur
+- Brilliant
+- Photomath
+- Mango Languages
+- Kahoot!
+- Socratic
+- Mimo
+- SoloLearn
+- freeCodeCamp
+- Mnemosyne
+- SuperMemo
+- Cram
+- Brainscape
+- Tandem
+- HelloTalk
+- Rocket Languages
+- Fluenz
+- Transparent Language
+- Drops
+- Lingodeer
+- Mondly
+- Elevate
+- Brain Age
+- Big Brain Academy
+- Lumosity
+- Peak
+- CogniFit
+- BrainHQ
+- Dr Kawashima's Brain Training
+- Brain Age 2
+- Brain Challenge
+- Brain Age Concentration Training
+- Mind Games
+- Fit Brains
+- Nintendo Brain Age Express
+- Logisim
+- PhET Interactive Simulations
+- Little Man Computer
+- MARS MIPS simulator
+- SPIM
+- CPU Sim
+- Digital
+- Ripes
+- Venus RISC-V
+- CircuitVerse
+- Visual Logic
+- Python Tutor
+- VisuAlgo
+- Algodoo
+- Interactive Physics
+- Crocodile Clips
+- Cisco Packet Tracer
+- Gizmos
+- Falstad Circuit Simulator
+- Edison
+- Open Roberta

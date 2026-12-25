@@ -1,0 +1,241 @@
+# Precision sweep: computer-component
+
+232 unconfirmed answers judged; 7 moved to the Inbox. Put one back by moving its line to its tier and dropping `(suggested: ...)` (or run promote-inbox.py --any-source).
+
+## Moved to the Inbox
+
+- memory controller (Memory leak): Mostly an on-die functional block of modern CPUs, which the scope excludes. The discrete form is the historical northbridge, already covered by chipset.
+- electric motor (Memory leak): Generic machine kind; scope lists case fans, not motors, and 'motor' is a too-generic alias. Tier is moot.
+- liquid cooling (Memory leak): A cooling method, not a physical part. Components such as the pump, radiator and water block are in scope instead. Tier is moot.
+- socket (Race condition): Bare 'socket' is ambiguous (electrical, network) and is a truncation of 'CPU socket'. Not a standalone named kind inside the case.
+- video decoder chip (Heisenbug): Descriptive phrase for a function ('video decoder' chip), not a named kind. The 'decoder chip' alias is too generic. Source line only shows the phrase.
+- video encoder chip (Heisenbug): Descriptive phrase for a function ('video encoder' chip), not a named kind. The 'encoder chip' and 'encoding chip' aliases are too generic. Source lines only show the phrase.
+- blitter (Heisenbug): Blitter names a functional block that normally sits inside a graphics chip, which the scope excludes. Separate blitter chips (Atari STE) are instances, and the alias blitter chip is not a distinct kind.
+
+## Kept
+
+- RAM
+- motherboard
+- CPU
+- hard drive
+- SSD
+- case fan
+- heatsink
+- floppy drive
+- SRAM
+- VRAM
+- flash memory chip
+- graphics card (tier doubted: In scope (GPU alias); Wikipedia 'Graphics card' article and category lines exist; the spec lists GPU as an off-by-one example, not npe.)
+- power supply (tier doubted: In scope (PSU alias); Wikipedia 'Power supply' article exists; the spec lists power supply as an off-by-one example, not npe.)
+- network card
+- wireless network card
+- CMOS battery (tier doubted: Board-mounted battery in scope; Wikipedia category lines and the BIOS memory article exist; the spec places CMOS battery at leak, not npe.)
+- PC speaker
+- capacitor (tier doubted: Board electronic component in scope; Wikipedia 'Capacitor' article exists; the spec places capacitor at leak, not npe.)
+- resistor
+- diode
+- transistor
+- integrated circuit
+- LED
+- microcontroller
+- connector
+- accelerator card (tier doubted: It is a named kind of expansion card (FPGA, crypto, compute cards) and in scope. Its recognition is specialist-level, so race fits better than npe.)
+- CPU cooler
+- pump (tier doubted: A pump in a liquid-cooling loop is a cooling part, so it is in scope. Recognition is mostly limited to water-cooling builders, so race fits better than npe.)
+- optical drive
+- chipset
+- PCIe slot
+- expansion card
+- DIMM
+- ROM chip
+- CPU socket (tier doubted: CPU socket is in scope under internal connections. The spec lists it as a race example, so Memory leak does not match. The aliases 'Socket 3/5/7' are specific socket models, though they are kinds of socket.)
+- tape drive
+- clock generator (tier doubted: Clock generator is a listed chip sub-kind and in scope. The spec lists it as a heisenbug example, so Memory leak is too easy.)
+- registered memory
+- High Bandwidth Memory
+- PROM
+- EEPROM
+- flash memory controller
+- CMOS RAM
+- PCI slot
+- M.2 slot
+- interrupt controller (tier doubted: Discrete PIC chips such as the 8259 are in scope, but the APIC is an on-die block. The term is deep internals, closer to heisenbug than leak.)
+- embedded controller
+- PMIC
+- UART (tier doubted: Discrete 8250/16550 UART chips are in scope. As a PC-internal part it is specialist knowledge, closer to race or heisenbug than leak.)
+- disk controller
+- sound chip
+- real-time clock
+- secure cryptoprocessor
+- MOSFET
+- low-dropout regulator (tier doubted: Regulator chip soldered to boards is in scope. The alias list merges distinct kinds (LDO, buck converter, VRM), and the LDO itself is specialist knowledge, closer to race.)
+- backplane
+- SATA port
+- sound card (tier doubted: Expansion card in scope and well known. The scope spec lists sound card as an npe example, not a leak one.)
+- daughterboard
+- expansion slot
+- ribbon cable
+- push button
+- supercapacitor
+- thermistor
+- inductor
+- sensor
+- printed circuit board
+- cache chip
+- capture card
+- baseboard management controller
+- hardware monitoring chip
+- AI accelerator
+- SATA cable
+- modem card
+- math coprocessor (tier doubted: A separate math coprocessor chip is in scope, but the scope's own example tiers it as heisenbug, not leak.)
+- APU
+- BIOS chip
+- water block
+- heat pipe
+- northbridge
+- riser card
+- RAID controller
+- SIPP
+- read-and-write head
+- laser diode
+- card reader
+- Platform Controller Hub
+- AGP slot
+- PCI-X slot
+- ISA slot
+- Micro Channel slot
+- keyboard controller
+- ASIC
+- FPGA
+- DSP
+- system on a chip (tier doubted: Soldered chip, in scope; desktops such as Apple Silicon Mac minis use SoCs. Listed in Category:Integrated circuits. Race is too deep for a name most people know; npe fits better.)
+- DMA controller
+- host bus adapter
+- video display controller
+- gate driver
+- 12VHPWR
+- Bluetooth module
+- USB controller
+- Mini PCIe slot
+- edge connector
+- pin header
+- flexible flat cable
+- DIP switch
+- electrolytic capacitor
+- tantalum capacitor
+- decoupling capacitor
+- potentiometer
+- rectifier
+- thyristor
+- crystal oscillator (tier doubted: Explicitly in scope as a crystal oscillator, but the scope spec's examples place it at heisenbug, not race. Bank tier is too high.)
+- fuse
+- JFET
+- Schottky diode
+- programmable logic device
+- CPLD
+- resistor network
+- transformer
+- Peltier cooler
+- CPU power connector
+- PCIe power connector
+- TV tuner card
+- fan controller
+- USB card
+- watchdog timer
+- Zip drive
+- power connector
+- SCSI cable
+- DIMM slot
+- radiator (tier doubted: Cooling hardware explicitly in scope. Well-known to PC builders, comparable to heatsink and case fan, so npe is more likely than race.)
+- jumper
+- front-panel header
+- bus controller
+- ZNS SSD
+- southbridge (tier doubted: Scope lists southbridge as an in-scope chipset example with a race tier, not heisenbug. Wikipedia Chipsets category evidence supports membership.)
+- IDE connector (tier doubted: Internal connector kind (in scope). Parallel ATA evidence is for the interface, but IDE connector is the physical part name. Widely known to older builders, so heisenbug is too deep.)
+- Super I/O
+- COAST module
+- SIMM (tier doubted: Named memory module kind in scope and in Wikipedia Computer memory category. Known to many hardware people, so heisenbug is too deep, closer to leak.)
+- CAMM
+- AGP Inline Memory Module
+- UniDIMM
+- FB-DIMM
+- EOS memory
+- dual-ported RAM
+- EPROM (tier doubted: Named ROM chip kind in scope, listed in Wikipedia Computer memory category. Familiar to many electronics people, so heisenbug is too deep; race or leak fits better.)
+- hybrid drive
+- magneto-optical drive
+- floptical drive
+- floppy drive emulator
+- floppy disk controller
+- Berg connector
+- CPU shim
+- air duct
+- heat spreader
+- thermosiphon
+- EISA slot
+- VESA Local Bus slot
+- NuBus slot
+- Zorro slot
+- Processor Direct Slot
+- Advanced Communications Riser
+- multifunction card
+- disk restore card
+- ZIF socket
+- DPU
+- Peripheral Interface Adapter
+- RAMDAC
+- operational amplifier
+- clock port
+- feature connector
+- U.2 connector
+- SBus slot
+- ceramic capacitor
+- polymer capacitor
+- film capacitor
+- trimmer
+- bleeder resistor
+- zero-ohm link
+- varistor
+- ferrite core
+- transient-voltage-suppression diode
+- opto-isolator
+- voltage reference
+- ceramic resonator
+- resettable fuse
+- thermal cutoff
+- relay
+- Hall-effect sensor
+- Zener diode
+- photodiode
+- seven-segment display
+- safety capacitor
+- filter capacitor (tier doubted: Named PSU capacitor with source line support, and the bulk and reservoir aliases are the same kind. Well known among PC builders, so heisenbug is too deep; race or leak fits better.)
+- coupling capacitor
+- voltage selector switch
+- inrush current limiter
+- vapor chamber (tier doubted: Cooling part named in the Computer cooling Wikipedia page, which the filter cites. Enthusiasts know it well, so heisenbug is too deep; npe or race fits better.)
+- PCI bridge
+- radio card
+- system management controller
+- ATM card
+- Zorro card
+- serial card (tier doubted: Named expansion card kind with kernel source lines and a synchronous-serial alias. Hobbyists know it, so heisenbug is too deep; race fits better.)
+- programmable interval timer
+- Thunderbolt controller
+- time card
+- PCIe switch
+- processor card
+- 80-column card
+- Apple Communication Slot
+- converged network adapter
+- TURBOchannel slot
+- network processor
+- floppy drive connector
+- SCSI connector
+- ADD card
+- data acquisition card
+- niobium capacitor
+- microswitch
+- NVDIMM

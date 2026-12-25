@@ -1,0 +1,307 @@
+[
+ {
+  "name": "Microsoft",
+  "aliases": [
+   "MS",
+   "Microsoft Corporation",
+   "Micro-soft"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Adobe",
+  "aliases": [
+   "Adobe Systems",
+   "Adobe Inc"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Lotus",
+  "aliases": [
+   "Lotus Development",
+   "Lotus Development Corporation"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Corel",
+  "aliases": [
+   "Corel Corporation",
+   "Corel Corp"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Symantec",
+  "aliases": [
+   "Symantec Corporation"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "WordPerfect Corporation",
+  "aliases": [
+   "WordPerfect",
+   "Satellite Software International"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Intuit",
+  "aliases": [
+   "Intuit Inc"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "McAfee",
+  "aliases": [
+   "Network Associates",
+   "McAfee Associates"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Autodesk",
+  "aliases": [
+   "Autodesk Inc"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Oracle",
+  "aliases": [
+   "Oracle Corporation",
+   "Oracle Corp"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "SAP",
+  "aliases": [
+   "SAP SE",
+   "SAP AG"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Salesforce",
+  "aliases": [
+   "Salesforce.com",
+   "Salesforce Inc"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Atlassian",
+  "aliases": [
+   "Atlassian Corporation"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "VMware",
+  "aliases": [
+   "VMware Inc"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Workday",
+  "aliases": [
+   "Workday Inc"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "ServiceNow",
+  "aliases": [
+   "Service-now",
+   "ServiceNow Inc"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Borland",
+  "aliases": [
+   "Borland International",
+   "Inprise",
+   "Borland Software"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "JetBrains",
+  "aliases": [
+   "Jet Brains"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Canonical",
+  "aliases": [
+   "Canonical Ltd",
+   "Ubuntu"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Red Hat",
+  "aliases": [
+   "RedHat",
+   "Red Hat Inc"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "SUSE",
+  "aliases": [
+   "Novell SUSE",
+   "SuSE Linux"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Novell",
+  "aliases": [
+   "Novell Inc",
+   "NetWare"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Mozilla",
+  "aliases": [
+   "Mozilla Corporation"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Electronic Arts",
+  "aliases": [
+   "EA",
+   "EA Games",
+   "EA Sports"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Activision",
+  "aliases": [
+   "Activision Blizzard",
+   "Activision Publishing"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Ubisoft",
+  "aliases": [
+   "Ubi Soft",
+   "Ubisoft Entertainment"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Blizzard",
+  "aliases": [
+   "Blizzard Entertainment",
+   "Blizzard Ent"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Valve",
+  "aliases": [
+   "Valve Corporation",
+   "Valve Software"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Infocom",
+  "aliases": [
+   "Infocom Inc"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Sega",
+  "aliases": [
+   "Sega Sammy",
+   "Sega Corporation"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Rockstar Games",
+  "aliases": [
+   "Rockstar",
+   "Rockstar North"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Take-Two Interactive",
+  "aliases": [
+   "Take-Two",
+   "Take 2",
+   "Take Two"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Epic Games",
+  "aliases": [
+   "Epic"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Bethesda",
+  "aliases": [
+   "Bethesda Softworks",
+   "Bethesda Game Studios"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "id Software",
+  "aliases": [
+   "id",
+   "iD Software"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Square Enix",
+  "aliases": [
+   "Squaresoft",
+   "Square",
+   "Enix"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Capcom",
+  "aliases": [
+   "Capcom Co"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Konami",
+  "aliases": [
+   "Konami Holdings"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Bandai Namco",
+  "aliases": [
+   "Namco",
+   "Namco Bandai"
+  ],
+  "tier": "npe"
+ }
+]

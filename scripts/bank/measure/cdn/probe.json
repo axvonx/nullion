@@ -1,0 +1,913 @@
+[
+ {
+  "name": "Cloudflare",
+  "aliases": [
+   "CF",
+   "Cloudflare CDN"
+  ],
+  "sub_kind": "commercial CDN providers",
+  "depth": "common"
+ },
+ {
+  "name": "Akamai",
+  "aliases": [
+   "Akamai Technologies",
+   "Akamai CDN"
+  ],
+  "sub_kind": "commercial CDN providers",
+  "depth": "common"
+ },
+ {
+  "name": "Fastly",
+  "aliases": [
+   "Fastly CDN"
+  ],
+  "sub_kind": "commercial CDN providers",
+  "depth": "common"
+ },
+ {
+  "name": "Bunny.net",
+  "aliases": [
+   "Bunny CDN",
+   "BunnyCDN",
+   "Bunny"
+  ],
+  "sub_kind": "commercial CDN providers",
+  "depth": "common"
+ },
+ {
+  "name": "KeyCDN",
+  "aliases": [
+   "Key CDN"
+  ],
+  "sub_kind": "commercial CDN providers",
+  "depth": "common"
+ },
+ {
+  "name": "StackPath",
+  "aliases": [
+   "Stack Path"
+  ],
+  "sub_kind": "commercial CDN providers",
+  "depth": "common"
+ },
+ {
+  "name": "MaxCDN",
+  "aliases": [
+   "Max CDN",
+   "NetDNA"
+  ],
+  "sub_kind": "commercial CDN providers",
+  "depth": "common"
+ },
+ {
+  "name": "Limelight",
+  "aliases": [
+   "Limelight Networks",
+   "Edgio"
+  ],
+  "sub_kind": "commercial CDN providers",
+  "depth": "common"
+ },
+ {
+  "name": "EdgeCast",
+  "aliases": [
+   "Edgecast Networks",
+   "Verizon Digital Media Services",
+   "Verizon Media CDN"
+  ],
+  "sub_kind": "commercial CDN providers",
+  "depth": "mid"
+ },
+ {
+  "name": "CDN77",
+  "aliases": [
+   "CDN 77",
+   "DataCamp CDN"
+  ],
+  "sub_kind": "commercial CDN providers",
+  "depth": "mid"
+ },
+ {
+  "name": "CDNetworks",
+  "aliases": [
+   "CDN Networks"
+  ],
+  "sub_kind": "commercial CDN providers",
+  "depth": "mid"
+ },
+ {
+  "name": "Imperva",
+  "aliases": [
+   "Incapsula",
+   "Imperva Incapsula"
+  ],
+  "sub_kind": "commercial CDN providers",
+  "depth": "mid"
+ },
+ {
+  "name": "Sucuri",
+  "aliases": [
+   "Sucuri CDN",
+   "Sucuri Firewall"
+  ],
+  "sub_kind": "commercial CDN providers",
+  "depth": "mid"
+ },
+ {
+  "name": "Gcore",
+  "aliases": [
+   "G-Core Labs",
+   "G-Core",
+   "Gcore CDN"
+  ],
+  "sub_kind": "commercial CDN providers",
+  "depth": "mid"
+ },
+ {
+  "name": "Edgio",
+  "aliases": [
+   "Edgio CDN"
+  ],
+  "sub_kind": "commercial CDN providers",
+  "depth": "mid"
+ },
+ {
+  "name": "Level 3 CDN",
+  "aliases": [
+   "Level 3",
+   "Lumen CDN",
+   "CenturyLink CDN",
+   "Lumen"
+  ],
+  "sub_kind": "commercial CDN providers",
+  "depth": "mid"
+ },
+ {
+  "name": "ChinaCache",
+  "aliases": [
+   "China Cache"
+  ],
+  "sub_kind": "commercial CDN providers",
+  "depth": "mid"
+ },
+ {
+  "name": "Highwinds",
+  "aliases": [
+   "Highwinds Network Group",
+   "Highwinds CDN"
+  ],
+  "sub_kind": "commercial CDN providers",
+  "depth": "deep"
+ },
+ {
+  "name": "Speedera",
+  "aliases": [
+   "Speedera Networks"
+  ],
+  "sub_kind": "commercial CDN providers",
+  "depth": "deep"
+ },
+ {
+  "name": "Mirror Image",
+  "aliases": [
+   "Mirror Image Internet"
+  ],
+  "sub_kind": "commercial CDN providers",
+  "depth": "deep"
+ },
+ {
+  "name": "Digital Island",
+  "aliases": [
+   "DigitalIsland"
+  ],
+  "sub_kind": "commercial CDN providers",
+  "depth": "deep"
+ },
+ {
+  "name": "Internap CDN",
+  "aliases": [
+   "Internap",
+   "INAP CDN"
+  ],
+  "sub_kind": "commercial CDN providers",
+  "depth": "deep"
+ },
+ {
+  "name": "CacheFly",
+  "aliases": [
+   "Cache Fly"
+  ],
+  "sub_kind": "commercial CDN providers",
+  "depth": "mid"
+ },
+ {
+  "name": "Medianova",
+  "aliases": [
+   "Medianova CDN"
+  ],
+  "sub_kind": "commercial CDN providers",
+  "depth": "deep"
+ },
+ {
+  "name": "Section.io",
+  "aliases": [
+   "Section",
+   "Section CDN"
+  ],
+  "sub_kind": "commercial CDN providers",
+  "depth": "deep"
+ },
+ {
+  "name": "Verizon Edgecast",
+  "aliases": [
+   "Edgecast Verizon"
+  ],
+  "sub_kind": "commercial CDN providers",
+  "depth": "deep"
+ },
+ {
+  "name": "BelugaCDN",
+  "aliases": [
+   "Beluga CDN"
+  ],
+  "sub_kind": "commercial CDN providers",
+  "depth": "deep"
+ },
+ {
+  "name": "Instart",
+  "aliases": [
+   "Instart Logic"
+  ],
+  "sub_kind": "commercial CDN providers",
+  "depth": "deep"
+ },
+ {
+  "name": "Fastly Compute CDN",
+  "aliases": [
+   "Compute@Edge CDN"
+  ],
+  "sub_kind": "commercial CDN providers",
+  "depth": "deep"
+ },
+ {
+  "name": "Telefonica CDN",
+  "aliases": [
+   "Telefonica Open Gateway CDN"
+  ],
+  "sub_kind": "commercial CDN providers",
+  "depth": "deep"
+ },
+ {
+  "name": "Tata Communications CDN",
+  "aliases": [
+   "Tata CDN"
+  ],
+  "sub_kind": "commercial CDN providers",
+  "depth": "deep"
+ },
+ {
+  "name": "Lumen Content Delivery",
+  "aliases": [
+   "Lumen CDN service"
+  ],
+  "sub_kind": "commercial CDN providers",
+  "depth": "deep"
+ },
+ {
+  "name": "Zenlayer CDN",
+  "aliases": [
+   "Zenlayer"
+  ],
+  "sub_kind": "commercial CDN providers",
+  "depth": "deep"
+ },
+ {
+  "name": "Edgecast Uplynk",
+  "aliases": [
+   "Uplynk"
+  ],
+  "sub_kind": "commercial CDN providers",
+  "depth": "deep"
+ },
+ {
+  "name": "Cedexis",
+  "aliases": [
+   "Cedexis CDN"
+  ],
+  "sub_kind": "commercial CDN providers",
+  "depth": "deep"
+ },
+ {
+  "name": "Conversant CDN",
+  "aliases": [
+   "Conversant"
+  ],
+  "sub_kind": "commercial CDN providers",
+  "depth": "deep"
+ },
+ {
+  "name": "EdgeNext",
+  "aliases": [
+   "Edge Next",
+   "EdgeNext CDN"
+  ],
+  "sub_kind": "commercial CDN providers",
+  "depth": "deep"
+ },
+ {
+  "name": "Quantil",
+  "aliases": [
+   "Quantil CDN",
+   "ChinaNetCenter",
+   "Wangsu"
+  ],
+  "sub_kind": "commercial CDN providers",
+  "depth": "deep"
+ },
+ {
+  "name": "Wangsu",
+  "aliases": [
+   "Wangsu Science & Technology",
+   "ChinaNetCenter CDN"
+  ],
+  "sub_kind": "commercial CDN providers",
+  "depth": "deep"
+ },
+ {
+  "name": "Amazon CloudFront",
+  "aliases": [
+   "CloudFront",
+   "AWS CloudFront",
+   "Cloud Front"
+  ],
+  "sub_kind": "cloud-provider CDN products",
+  "depth": "common"
+ },
+ {
+  "name": "Azure CDN",
+  "aliases": [
+   "Microsoft Azure CDN",
+   "Azure Content Delivery Network"
+  ],
+  "sub_kind": "cloud-provider CDN products",
+  "depth": "common"
+ },
+ {
+  "name": "Google Cloud CDN",
+  "aliases": [
+   "GCP CDN",
+   "Cloud CDN",
+   "Google CDN"
+  ],
+  "sub_kind": "cloud-provider CDN products",
+  "depth": "common"
+ },
+ {
+  "name": "Azure Front Door",
+  "aliases": [
+   "Front Door",
+   "Microsoft Front Door"
+  ],
+  "sub_kind": "cloud-provider CDN products",
+  "depth": "mid"
+ },
+ {
+  "name": "Alibaba Cloud CDN",
+  "aliases": [
+   "Alibaba CDN",
+   "Aliyun CDN"
+  ],
+  "sub_kind": "cloud-provider CDN products",
+  "depth": "mid"
+ },
+ {
+  "name": "Tencent Cloud CDN",
+  "aliases": [
+   "Tencent CDN"
+  ],
+  "sub_kind": "cloud-provider CDN products",
+  "depth": "mid"
+ },
+ {
+  "name": "Yandex Cloud CDN",
+  "aliases": [
+   "Yandex CDN"
+  ],
+  "sub_kind": "cloud-provider CDN products",
+  "depth": "mid"
+ },
+ {
+  "name": "Oracle Cloud CDN",
+  "aliases": [
+   "Oracle CDN",
+   "Oracle Dyn CDN"
+  ],
+  "sub_kind": "cloud-provider CDN products",
+  "depth": "deep"
+ },
+ {
+  "name": "Huawei Cloud CDN",
+  "aliases": [
+   "Huawei CDN"
+  ],
+  "sub_kind": "cloud-provider CDN products",
+  "depth": "deep"
+ },
+ {
+  "name": "Baidu Cloud CDN",
+  "aliases": [
+   "Baidu CDN",
+   "Baidu AI Cloud CDN"
+  ],
+  "sub_kind": "cloud-provider CDN products",
+  "depth": "deep"
+ },
+ {
+  "name": "IBM Cloud CDN",
+  "aliases": [
+   "IBM CDN"
+  ],
+  "sub_kind": "cloud-provider CDN products",
+  "depth": "deep"
+ },
+ {
+  "name": "Azure CDN from Verizon",
+  "aliases": [
+   "Azure Verizon CDN"
+  ],
+  "sub_kind": "cloud-provider CDN products",
+  "depth": "deep"
+ },
+ {
+  "name": "Azure CDN from Akamai",
+  "aliases": [
+   "Azure Akamai CDN"
+  ],
+  "sub_kind": "cloud-provider CDN products",
+  "depth": "deep"
+ },
+ {
+  "name": "Google Media CDN",
+  "aliases": [
+   "Media CDN"
+  ],
+  "sub_kind": "cloud-provider CDN products",
+  "depth": "deep"
+ },
+ {
+  "name": "Amazon CloudFront Functions CDN",
+  "aliases": [
+   "CloudFront Edge"
+  ],
+  "sub_kind": "cloud-provider CDN products",
+  "depth": "deep"
+ },
+ {
+  "name": "Selectel CDN",
+  "aliases": [
+   "Selectel"
+  ],
+  "sub_kind": "cloud-provider CDN products",
+  "depth": "deep"
+ },
+ {
+  "name": "Kingsoft Cloud CDN",
+  "aliases": [
+   "Ksyun CDN"
+  ],
+  "sub_kind": "cloud-provider CDN products",
+  "depth": "deep"
+ },
+ {
+  "name": "UCloud CDN",
+  "aliases": [
+   "UCloud"
+  ],
+  "sub_kind": "cloud-provider CDN products",
+  "depth": "deep"
+ },
+ {
+  "name": "Qiniu CDN",
+  "aliases": [
+   "Qiniu"
+  ],
+  "sub_kind": "cloud-provider CDN products",
+  "depth": "deep"
+ },
+ {
+  "name": "Upyun",
+  "aliases": [
+   "UPYUN CDN"
+  ],
+  "sub_kind": "cloud-provider CDN products",
+  "depth": "deep"
+ },
+ {
+  "name": "jsDelivr",
+  "aliases": [
+   "JS Delivr",
+   "js delivr"
+  ],
+  "sub_kind": "public library and free CDNs",
+  "depth": "common"
+ },
+ {
+  "name": "cdnjs",
+  "aliases": [
+   "cdn js",
+   "CDNJS"
+  ],
+  "sub_kind": "public library and free CDNs",
+  "depth": "common"
+ },
+ {
+  "name": "unpkg",
+  "aliases": [
+   "UNPKG"
+  ],
+  "sub_kind": "public library and free CDNs",
+  "depth": "common"
+ },
+ {
+  "name": "Google Hosted Libraries",
+  "aliases": [
+   "Google Libraries API",
+   "Google CDN libraries",
+   "ajax.googleapis.com"
+  ],
+  "sub_kind": "public library and free CDNs",
+  "depth": "common"
+ },
+ {
+  "name": "BootstrapCDN",
+  "aliases": [
+   "Bootstrap CDN"
+  ],
+  "sub_kind": "public library and free CDNs",
+  "depth": "common"
+ },
+ {
+  "name": "Microsoft Ajax CDN",
+  "aliases": [
+   "Microsoft CDN",
+   "ASP.NET CDN",
+   "Ajax CDN"
+  ],
+  "sub_kind": "public library and free CDNs",
+  "depth": "mid"
+ },
+ {
+  "name": "CoralCDN",
+  "aliases": [
+   "Coral CDN",
+   "Coral Content Distribution Network"
+  ],
+  "sub_kind": "public library and free CDNs",
+  "depth": "mid"
+ },
+ {
+  "name": "jQuery CDN",
+  "aliases": [
+   "code.jquery.com",
+   "jQuery CDN"
+  ],
+  "sub_kind": "public library and free CDNs",
+  "depth": "mid"
+ },
+ {
+  "name": "Skypack",
+  "aliases": [
+   "Skypack CDN"
+  ],
+  "sub_kind": "public library and free CDNs",
+  "depth": "mid"
+ },
+ {
+  "name": "esm.sh",
+  "aliases": [
+   "esm sh"
+  ],
+  "sub_kind": "public library and free CDNs",
+  "depth": "deep"
+ },
+ {
+  "name": "RawGit",
+  "aliases": [
+   "Raw Git",
+   "rawgit.com"
+  ],
+  "sub_kind": "public library and free CDNs",
+  "depth": "deep"
+ },
+ {
+  "name": "Yandex CDN libraries",
+  "aliases": [
+   "Yandex Libraries CDN"
+  ],
+  "sub_kind": "public library and free CDNs",
+  "depth": "deep"
+ },
+ {
+  "name": "Staticfile CDN",
+  "aliases": [
+   "staticfile.org",
+   "Staticfile"
+  ],
+  "sub_kind": "public library and free CDNs",
+  "depth": "deep"
+ },
+ {
+  "name": "BootCDN",
+  "aliases": [
+   "Boot CDN"
+  ],
+  "sub_kind": "public library and free CDNs",
+  "depth": "deep"
+ },
+ {
+  "name": "cdnjs.com",
+  "aliases": [
+   "cdnjs com"
+  ],
+  "sub_kind": "public library and free CDNs",
+  "depth": "deep"
+ },
+ {
+  "name": "Cloudflare cdnjs",
+  "aliases": [
+   "cdnjs Cloudflare"
+  ],
+  "sub_kind": "public library and free CDNs",
+  "depth": "deep"
+ },
+ {
+  "name": "Statically",
+  "aliases": [
+   "statically.io"
+  ],
+  "sub_kind": "public library and free CDNs",
+  "depth": "deep"
+ },
+ {
+  "name": "Fontawesome CDN",
+  "aliases": [
+   "Font Awesome CDN",
+   "FontAwesome Kit CDN"
+  ],
+  "sub_kind": "public library and free CDNs",
+  "depth": "deep"
+ },
+ {
+  "name": "jspm CDN",
+  "aliases": [
+   "jspm",
+   "ga.jspm.io"
+  ],
+  "sub_kind": "public library and free CDNs",
+  "depth": "deep"
+ },
+ {
+  "name": "Bytedance CDN",
+  "aliases": [
+   "Bytecdn",
+   "cdn.bytedance"
+  ],
+  "sub_kind": "public library and free CDNs",
+  "depth": "deep"
+ },
+ {
+  "name": "CDNJS China",
+  "aliases": [
+   "Baomitu CDN",
+   "cdn.baomitu.com"
+  ],
+  "sub_kind": "public library and free CDNs",
+  "depth": "deep"
+ },
+ {
+  "name": "Polyfill.io",
+  "aliases": [
+   "polyfill io"
+  ],
+  "sub_kind": "public library and free CDNs",
+  "depth": "deep"
+ },
+ {
+  "name": "WordPress.com Photon",
+  "aliases": [
+   "Jetpack Site Accelerator",
+   "Photon CDN"
+  ],
+  "sub_kind": "public library and free CDNs",
+  "depth": "deep"
+ },
+ {
+  "name": "Mozilla CDN",
+  "aliases": [
+   "Mozilla Download CDN"
+  ],
+  "sub_kind": "public library and free CDNs",
+  "depth": "deep"
+ },
+ {
+  "name": "Netflix Open Connect",
+  "aliases": [
+   "Open Connect",
+   "Netflix",
+   "Netflix CDN",
+   "Netflix OCA",
+   "Open Connect Appliance"
+  ],
+  "sub_kind": "in-house content delivery networks",
+  "depth": "common"
+ },
+ {
+  "name": "Google Global Cache",
+  "aliases": [
+   "GGC",
+   "Google Cache",
+   "Google CDN"
+  ],
+  "sub_kind": "in-house content delivery networks",
+  "depth": "mid"
+ },
+ {
+  "name": "Steam content servers",
+  "aliases": [
+   "Steam",
+   "Steam CDN",
+   "Steam Content Delivery",
+   "Steampipe"
+  ],
+  "sub_kind": "in-house content delivery networks",
+  "depth": "mid"
+ },
+ {
+  "name": "Apple CDN",
+  "aliases": [
+   "Apple's CDN",
+   "Apple Content Delivery",
+   "Apple Cache"
+  ],
+  "sub_kind": "in-house content delivery networks",
+  "depth": "mid"
+ },
+ {
+  "name": "Facebook Network Appliance",
+  "aliases": [
+   "FNA",
+   "Meta FNA",
+   "Facebook CDN",
+   "Meta CDN",
+   "Facebook Edge"
+  ],
+  "sub_kind": "in-house content delivery networks",
+  "depth": "deep"
+ },
+ {
+  "name": "Microsoft Connected Cache",
+  "aliases": [
+   "Connected Cache",
+   "Delivery Optimization Cache",
+   "Microsoft CDN"
+  ],
+  "sub_kind": "in-house content delivery networks",
+  "depth": "deep"
+ },
+ {
+  "name": "Akamai NetSession",
+  "aliases": [
+   "NetSession",
+   "NetSession Interface"
+  ],
+  "sub_kind": "in-house content delivery networks",
+  "depth": "deep"
+ },
+ {
+  "name": "Amazon Prime Video CDN",
+  "aliases": [
+   "Prime Video CDN",
+   "Amazon Video CDN"
+  ],
+  "sub_kind": "in-house content delivery networks",
+  "depth": "deep"
+ },
+ {
+  "name": "YouTube CDN",
+  "aliases": [
+   "Google Video CDN"
+  ],
+  "sub_kind": "in-house content delivery networks",
+  "depth": "deep"
+ },
+ {
+  "name": "Twitch CDN",
+  "aliases": [
+   "Twitch video CDN"
+  ],
+  "sub_kind": "in-house content delivery networks",
+  "depth": "deep"
+ },
+ {
+  "name": "Blizzard CDN",
+  "aliases": [
+   "Battle.net CDN",
+   "Blizzard Content Delivery"
+  ],
+  "sub_kind": "in-house content delivery networks",
+  "depth": "deep"
+ },
+ {
+  "name": "Xbox Live CDN",
+  "aliases": [
+   "Xbox CDN"
+  ],
+  "sub_kind": "in-house content delivery networks",
+  "depth": "deep"
+ },
+ {
+  "name": "PlayStation CDN",
+  "aliases": [
+   "PSN CDN",
+   "Sony CDN"
+  ],
+  "sub_kind": "in-house content delivery networks",
+  "depth": "deep"
+ },
+ {
+  "name": "Epic Games CDN",
+  "aliases": [
+   "Epic CDN"
+  ],
+  "sub_kind": "in-house content delivery networks",
+  "depth": "deep"
+ },
+ {
+  "name": "Disney Streaming CDN",
+  "aliases": [
+   "Disney+ CDN"
+  ],
+  "sub_kind": "in-house content delivery networks",
+  "depth": "deep"
+ },
+ {
+  "name": "Edge Connect Twitter",
+  "aliases": [
+   "Twitter CDN",
+   "Twimg CDN"
+  ],
+  "sub_kind": "in-house content delivery networks",
+  "depth": "deep"
+ },
+ {
+  "name": "BBC CDN",
+  "aliases": [
+   "BBC iPlayer CDN"
+  ],
+  "sub_kind": "in-house content delivery networks",
+  "depth": "deep"
+ },
+ {
+  "name": "Comcast CDN",
+  "aliases": [
+   "Comcast Content Delivery"
+  ],
+  "sub_kind": "in-house content delivery networks",
+  "depth": "deep"
+ },
+ {
+  "name": "AT&T CDN",
+  "aliases": [
+   "AT&T Content Delivery",
+   "ATT CDN"
+  ],
+  "sub_kind": "in-house content delivery networks",
+  "depth": "deep"
+ },
+ {
+  "name": "Orange Open CDN",
+  "aliases": [
+   "Orange CDN",
+   "Orange Content Delivery"
+  ],
+  "sub_kind": "in-house content delivery networks",
+  "depth": "deep"
+ },
+ {
+  "name": "Telia CDN",
+  "aliases": [
+   "Telia Content Delivery"
+  ],
+  "sub_kind": "in-house content delivery networks",
+  "depth": "deep"
+ },
+ {
+  "name": "Riot Games Patcher CDN",
+  "aliases": [
+   "Riot Patch CDN"
+  ],
+  "sub_kind": "in-house content delivery networks",
+  "depth": "deep"
+ }
+]

@@ -4,6 +4,12 @@
    "source": "model memory",
    "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
    "when": "2026-12-25"
+  },
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "precision-sweep.py (flagged by the reviewer)",
+   "when": "2026-12-25"
   }
  ],
  "Andromeda": [
@@ -29,10 +35,62 @@
    "when": "2026-12-25"
   }
  ],
+ "Beryllium": [
+  {
+   "source": "batch-00.txt line 86",
+   "text": "beryllium",
+   "under": "LineageOS/lineage_wiki/_data/devices (file names)",
+   "via": "pipeline.py precision (flagged by the reviewer)",
+   "when": "2026-12-25"
+  }
+ ],
+ "Beyond": [
+  {
+   "source": "unknown",
+   "via": "precision-sweep.py (flagged by the reviewer)",
+   "when": "2026-12-25"
+  }
+ ],
+ "Bonito": [
+  {
+   "source": "batch-00.txt line 96",
+   "text": "bonito",
+   "under": "LineageOS/lineage_wiki/_data/devices (file names)",
+   "via": "pipeline.py precision (flagged by the reviewer)",
+   "when": "2026-12-25"
+  }
+ ],
+ "Burrito": [
+  {
+   "source": "unknown",
+   "via": "precision-sweep.py (flagged by the reviewer)",
+   "when": "2026-12-25"
+  }
+ ],
+ "Cayman": [
+  {
+   "source": "unknown",
+   "via": "precision-sweep.py (flagged by the reviewer)",
+   "when": "2026-12-25"
+  }
+ ],
  "Centaurus": [
   {
    "source": "model memory",
    "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-25"
+  },
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "precision-sweep.py (flagged by the reviewer)",
+   "when": "2026-12-25"
+  }
+ ],
+ "Chagall": [
+  {
+   "source": "unknown",
+   "via": "precision-sweep.py (flagged by the reviewer)",
    "when": "2026-12-25"
   }
  ],
@@ -41,12 +99,11 @@
    "source": "model memory",
    "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
    "when": "2026-12-25"
-  }
- ],
- "Chicago Office": [
+  },
   {
    "source": "model memory",
-   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "precision-sweep.py (flagged by the reviewer)",
    "when": "2026-12-25"
   }
  ],
@@ -54,6 +111,11 @@
   {
    "source": "unknown",
    "via": "score-candidates.py (low confidence after escalation)",
+   "when": "2026-12-25"
+  },
+  {
+   "source": "unknown",
+   "via": "precision-sweep.py (flagged by the reviewer)",
    "when": "2026-12-25"
   }
  ],
@@ -64,10 +126,46 @@
    "when": "2026-12-25"
   }
  ],
+ "Crown": [
+  {
+   "source": "unknown",
+   "via": "precision-sweep.py (flagged by the reviewer)",
+   "when": "2026-12-25"
+  }
+ ],
  "Cube": [
   {
    "source": "model memory",
    "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-25"
+  },
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "precision-sweep.py (flagged by the reviewer)",
+   "when": "2026-12-25"
+  }
+ ],
+ "Cyclone": [
+  {
+   "source": "unknown",
+   "via": "precision-sweep.py (flagged by the reviewer)",
+   "when": "2026-12-25"
+  }
+ ],
+ "D": [
+  {
+   "source": "batch-00.txt line 774",
+   "text": "D",
+   "under": "Wikipedia page: List of Microsoft codenames (list entries)",
+   "via": "precision-sweep.py (flagged by the reviewer)",
+   "when": "2026-12-25"
+  },
+  {
+   "source": "batch-02.txt line 209",
+   "text": "D",
+   "under": "Wikipedia page: List of computer technology code names (list entries)",
+   "via": "precision-sweep.py (flagged by the reviewer)",
    "when": "2026-12-25"
   }
  ],
@@ -78,10 +176,25 @@
    "when": "2026-12-25"
   }
  ],
+ "Darcy": [
+  {
+   "source": "batch-00.txt line 348",
+   "text": "mdarcy",
+   "under": "LineageOS/lineage_wiki/_data/devices (file names)",
+   "via": "precision-sweep.py (flagged by the reviewer)",
+   "when": "2026-12-25"
+  }
+ ],
  "Deckard": [
   {
    "source": "model memory",
    "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-25"
+  },
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "precision-sweep.py (flagged by the reviewer)",
    "when": "2026-12-25"
   }
  ],
@@ -99,10 +212,38 @@
    "when": "2026-12-25"
   }
  ],
+ "Everest": [
+  {
+   "source": "unknown",
+   "via": "precision-sweep.py (flagged by the reviewer)",
+   "when": "2026-12-25"
+  }
+ ],
  "Firetruck": [
   {
    "source": "unknown",
    "via": "score-candidates.py (low confidence after escalation)",
+   "when": "2026-12-25"
+  },
+  {
+   "source": "unknown",
+   "via": "precision-sweep.py (flagged by the reviewer)",
+   "when": "2026-12-25"
+  }
+ ],
+ "Flo": [
+  {
+   "source": "batch-00.txt line 182",
+   "text": "flo",
+   "under": "LineageOS/lineage_wiki/_data/devices (file names)",
+   "via": "pipeline.py precision (flagged by the reviewer)",
+   "when": "2026-12-25"
+  },
+  {
+   "source": "batch-00.txt line 185",
+   "text": "flox",
+   "under": "LineageOS/lineage_wiki/_data/devices (file names)",
+   "via": "pipeline.py precision (flagged by the reviewer)",
    "when": "2026-12-25"
   }
  ],
@@ -113,10 +254,60 @@
    "when": "2026-12-25"
   }
  ],
+ "Hawk": [
+  {
+   "source": "unknown",
+   "via": "precision-sweep.py (flagged by the reviewer)",
+   "when": "2026-12-25"
+  }
+ ],
+ "Hima": [
+  {
+   "source": "batch-00.txt line 246",
+   "text": "himaul",
+   "under": "LineageOS/lineage_wiki/_data/devices (file names)",
+   "via": "precision-sweep.py (flagged by the reviewer)",
+   "when": "2026-12-25"
+  },
+  {
+   "source": "batch-00.txt line 247",
+   "text": "himawl",
+   "under": "LineageOS/lineage_wiki/_data/devices (file names)",
+   "via": "precision-sweep.py (flagged by the reviewer)",
+   "when": "2026-12-25"
+  }
+ ],
+ "Hummingbird": [
+  {
+   "source": "unknown",
+   "via": "precision-sweep.py (flagged by the reviewer)",
+   "when": "2026-12-25"
+  }
+ ],
+ "Hurricane": [
+  {
+   "source": "unknown",
+   "via": "precision-sweep.py (flagged by the reviewer)",
+   "when": "2026-12-25"
+  }
+ ],
  "Iris": [
   {
    "source": "model memory",
    "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-25"
+  },
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "precision-sweep.py (flagged by the reviewer)",
+   "when": "2026-12-25"
+  }
+ ],
+ "Jade": [
+  {
+   "source": "unknown",
+   "via": "precision-sweep.py (flagged by the reviewer)",
    "when": "2026-12-25"
   }
  ],
@@ -127,6 +318,45 @@
    "when": "2026-12-25"
   }
  ],
+ "Kalamata": [
+  {
+   "source": "unknown",
+   "via": "precision-sweep.py (flagged by the reviewer)",
+   "when": "2026-12-25"
+  }
+ ],
+ "Khepri": [
+  {
+   "source": "unknown",
+   "via": "precision-sweep.py (flagged by the reviewer)",
+   "when": "2026-12-25"
+  }
+ ],
+ "Kirin": [
+  {
+   "source": "batch-00.txt line 289",
+   "text": "kirin",
+   "under": "LineageOS/lineage_wiki/_data/devices (file names)",
+   "via": "precision-sweep.py (flagged by the reviewer)",
+   "when": "2026-12-25"
+  }
+ ],
+ "Klimt": [
+  {
+   "source": "unknown",
+   "via": "precision-sweep.py (flagged by the reviewer)",
+   "when": "2026-12-25"
+  }
+ ],
+ "Kugo": [
+  {
+   "source": "batch-00.txt line 305",
+   "text": "kugo",
+   "under": "LineageOS/lineage_wiki/_data/devices (file names)",
+   "via": "pipeline.py precision (flagged by the reviewer)",
+   "when": "2026-12-25"
+  }
+ ],
  "Lampshade": [
   {
    "source": "model memory",
@@ -134,10 +364,38 @@
    "when": "2026-12-25"
   }
  ],
- "Mantle": [
+ "Lentis": [
   {
-   "source": "model memory",
-   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "source": "unknown",
+   "via": "precision-sweep.py (flagged by the reviewer)",
+   "when": "2026-12-25"
+  }
+ ],
+ "M2": [
+  {
+   "source": "unknown",
+   "via": "precision-sweep.py (flagged by the reviewer)",
+   "when": "2026-12-25"
+  }
+ ],
+ "Mac ±": [
+  {
+   "source": "unknown",
+   "via": "precision-sweep.py (flagged by the reviewer)",
+   "when": "2026-12-25"
+  }
+ ],
+ "Mondrian": [
+  {
+   "source": "unknown",
+   "via": "precision-sweep.py (flagged by the reviewer)",
+   "when": "2026-12-25"
+  }
+ ],
+ "Morgan": [
+  {
+   "source": "unknown",
+   "via": "precision-sweep.py (flagged by the reviewer)",
    "when": "2026-12-25"
   }
  ],
@@ -146,12 +404,24 @@
    "source": "model memory",
    "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
    "when": "2026-12-25"
+  },
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "precision-sweep.py (flagged by the reviewer)",
+   "when": "2026-12-25"
   }
  ],
  "Niagara": [
   {
    "source": "model memory",
    "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-25"
+  },
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "precision-sweep.py (flagged by the reviewer)",
    "when": "2026-12-25"
   }
  ],
@@ -160,16 +430,22 @@
    "source": "model memory",
    "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
    "when": "2026-12-25"
-  }
- ],
- "Passion": [
+  },
   {
    "source": "model memory",
-   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "precision-sweep.py (flagged by the reviewer)",
    "when": "2026-12-25"
   }
  ],
- "Pavilion": [
+ "Othello": [
+  {
+   "source": "unknown",
+   "via": "precision-sweep.py (flagged by the reviewer)",
+   "when": "2026-12-25"
+  }
+ ],
+ "Passion": [
   {
    "source": "model memory",
    "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
@@ -227,12 +503,11 @@
    "source": "model memory",
    "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
    "when": "2026-12-25"
-  }
- ],
- "Project Butter": [
+  },
   {
    "source": "model memory",
-   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "precision-sweep.py (flagged by the reviewer)",
    "when": "2026-12-25"
   }
  ],
@@ -311,12 +586,11 @@
    "source": "model memory",
    "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
    "when": "2026-12-25"
-  }
- ],
- "Project Loon": [
+  },
   {
    "source": "model memory",
-   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "precision-sweep.py (flagged by the reviewer)",
    "when": "2026-12-25"
   }
  ],
@@ -332,12 +606,25 @@
    "source": "model memory",
    "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
    "when": "2026-12-25"
+  },
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "precision-sweep.py (flagged by the reviewer)",
+   "when": "2026-12-25"
   }
  ],
  "Project Mobius": [
   {
    "source": "model memory",
    "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-25"
+  }
+ ],
+ "Project Needlemouse": [
+  {
+   "source": "unknown",
+   "via": "precision-sweep.py (flagged by the reviewer)",
    "when": "2026-12-25"
   }
  ],
@@ -353,6 +640,12 @@
    "source": "model memory",
    "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
    "when": "2026-12-25"
+  },
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "precision-sweep.py (flagged by the reviewer)",
+   "when": "2026-12-25"
   }
  ],
  "Project Oxford": [
@@ -366,6 +659,12 @@
   {
    "source": "model memory",
    "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-25"
+  },
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "precision-sweep.py (flagged by the reviewer)",
    "when": "2026-12-25"
   }
  ],
@@ -388,6 +687,12 @@
    "source": "model memory",
    "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
    "when": "2026-12-25"
+  },
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "precision-sweep.py (flagged by the reviewer)",
+   "when": "2026-12-25"
   }
  ],
  "Project Rain": [
@@ -398,6 +703,13 @@
   }
  ],
  "Project Rainbow": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-25"
+  }
+ ],
+ "Project Reality": [
   {
    "source": "model memory",
    "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
@@ -423,6 +735,12 @@
    "source": "model memory",
    "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
    "when": "2026-12-25"
+  },
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "precision-sweep.py (flagged by the reviewer)",
+   "when": "2026-12-25"
   }
  ],
  "Project Sim": [
@@ -433,13 +751,6 @@
   }
  ],
  "Project Soli": [
-  {
-   "source": "model memory",
-   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
-   "when": "2026-12-25"
-  }
- ],
- "Project Spark": [
   {
    "source": "model memory",
    "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
@@ -475,13 +786,6 @@
   }
  ],
  "Project Sylph": [
-  {
-   "source": "model memory",
-   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
-   "when": "2026-12-25"
-  }
- ],
- "Project Treble": [
   {
    "source": "model memory",
    "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
@@ -527,12 +831,35 @@
    "when": "2026-12-25"
   }
  ],
+ "Santoni": [
+  {
+   "source": "batch-00.txt line 472",
+   "text": "santoni",
+   "under": "LineageOS/lineage_wiki/_data/devices (file names)",
+   "via": "pipeline.py precision (flagged by the reviewer)",
+   "when": "2026-12-25"
+  }
+ ],
+ "Scandium": [
+  {
+   "source": "unknown",
+   "via": "precision-sweep.py (flagged by the reviewer)",
+   "when": "2026-12-25"
+  }
+ ],
  "Seed": [
   {
    "source": "batch-00.txt line 475",
    "text": "seed",
    "under": "LineageOS/lineage_wiki/_data/devices (file names)",
    "via": "score-candidates.py (low confidence after escalation)",
+   "when": "2026-12-25"
+  }
+ ],
+ "Sequoia": [
+  {
+   "source": "unknown",
+   "via": "precision-sweep.py (flagged by the reviewer)",
    "when": "2026-12-25"
   }
  ],
@@ -568,17 +895,15 @@
    "when": "2026-12-25"
   }
  ],
- "Sonic Boom": [
-  {
-   "source": "model memory",
-   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
-   "when": "2026-12-25"
-  }
- ],
  "Sonoma": [
   {
    "source": "unknown",
    "via": "score-candidates.py (low confidence after escalation)",
+   "when": "2026-12-25"
+  },
+  {
+   "source": "unknown",
+   "via": "precision-sweep.py (flagged by the reviewer)",
    "when": "2026-12-25"
   }
  ],
@@ -589,12 +914,27 @@
    "when": "2026-12-25"
   }
  ],
+ "Spartacus": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "precision-sweep.py (flagged by the reviewer)",
+   "when": "2026-12-25"
+  }
+ ],
  "Sphynx": [
   {
    "source": "batch-00.txt line 486",
    "text": "sphynx",
    "under": "LineageOS/lineage_wiki/_data/devices (file names)",
    "via": "score-candidates.py (low confidence after escalation)",
+   "when": "2026-12-25"
+  }
+ ],
+ "Spike": [
+  {
+   "source": "unknown",
+   "via": "precision-sweep.py (flagged by the reviewer)",
    "when": "2026-12-25"
   }
  ],
@@ -612,6 +952,14 @@
    "when": "2026-12-25"
   }
  ],
+ "Sunfire": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "precision-sweep.py (flagged by the reviewer)",
+   "when": "2026-12-25"
+  }
+ ],
  "Swing": [
   {
    "source": "unknown",
@@ -626,6 +974,13 @@
    "when": "2026-12-25"
   }
  ],
+ "Tiger": [
+  {
+   "source": "unknown",
+   "via": "precision-sweep.py (flagged by the reviewer)",
+   "when": "2026-12-25"
+  }
+ ],
  "Tiger Tail": [
   {
    "source": "model memory",
@@ -633,10 +988,10 @@
    "when": "2026-12-25"
   }
  ],
- "Ultra 64": [
+ "Topcat": [
   {
-   "source": "model memory",
-   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "source": "unknown",
+   "via": "precision-sweep.py (flagged by the reviewer)",
    "when": "2026-12-25"
   }
  ],
@@ -644,6 +999,19 @@
   {
    "source": "model memory",
    "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-25"
+  },
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "precision-sweep.py (flagged by the reviewer)",
+   "when": "2026-12-25"
+  }
+ ],
+ "Vulcan": [
+  {
+   "source": "unknown",
+   "via": "precision-sweep.py (flagged by the reviewer)",
    "when": "2026-12-25"
   }
  ],
@@ -658,6 +1026,29 @@
   {
    "source": "model memory",
    "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-25"
+  }
+ ],
+ "Zephyr": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "precision-sweep.py (flagged by the reviewer)",
+   "when": "2026-12-25"
+  }
+ ],
+ "Zero": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "precision-sweep.py (flagged by the reviewer)",
+   "when": "2026-12-25"
+  }
+ ],
+ "iMusic": [
+  {
+   "source": "unknown",
+   "via": "precision-sweep.py (flagged by the reviewer)",
    "when": "2026-12-25"
   }
  ]

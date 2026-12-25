@@ -1,0 +1,1198 @@
+{
+ "subkinds": [
+  {
+   "name": "Windows and other operating systems",
+   "answers": [
+    {
+     "name": "Windows XP",
+     "aliases": [
+      "XP",
+      "Windows 5.1",
+      "Whistler"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Windows Vista",
+     "aliases": [
+      "Vista"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Windows 7",
+     "aliases": [
+      "Win7",
+      "Windows Seven"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Windows 95",
+     "aliases": [
+      "Win95",
+      "Windows Chicago"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "MS-DOS",
+     "aliases": [
+      "DOS",
+      "MSDOS",
+      "Microsoft DOS"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Windows Phone",
+     "aliases": [
+      "Windows Phone 7",
+      "Windows Phone 8",
+      "WP8"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Windows 98",
+     "aliases": [
+      "Win98",
+      "Windows 98 SE",
+      "Windows 98 Second Edition"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Windows 2000",
+     "aliases": [
+      "Win2k",
+      "Windows 2K",
+      "Win2000"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Windows ME",
+     "aliases": [
+      "Windows Millennium",
+      "Windows Millennium Edition",
+      "WinME"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Windows 8",
+     "aliases": [
+      "Win8",
+      "Windows Eight"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Windows 10",
+     "aliases": [
+      "Win10",
+      "Windows Ten"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Windows 3.1",
+     "aliases": [
+      "Windows 3.11",
+      "Win3.1",
+      "Windows 3"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Windows NT",
+     "aliases": [
+      "Windows NT 4.0",
+      "NT 4.0",
+      "NT4",
+      "Windows NT 3.51"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Windows CE",
+     "aliases": [
+      "WinCE",
+      "Windows Embedded Compact",
+      "Pocket PC"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Windows Mobile",
+     "aliases": [
+      "Windows Mobile 6",
+      "Pocket PC 2003",
+      "Windows Mobile 6.5"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Windows 8.1",
+     "aliases": [
+      "Win8.1",
+      "Windows Blue"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Windows RT",
+     "aliases": [
+      "Windows 8 RT",
+      "Windows RT 8.1"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Windows 10 Mobile",
+     "aliases": [
+      "Windows Phone 10",
+      "W10M"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Xenix",
+     "aliases": [
+      "Microsoft Xenix",
+      "SCO Xenix"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Windows 1.0",
+     "aliases": [
+      "Windows 1",
+      "Windows 1.01"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Windows 2.0",
+     "aliases": [
+      "Windows 2",
+      "Windows/386"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Windows for Workgroups",
+     "aliases": [
+      "Windows 3.11 for Workgroups",
+      "WFW"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Windows Home Server",
+     "aliases": [
+      "WHS",
+      "Windows Home Server 2011"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Windows Fundamentals for Legacy PCs",
+     "aliases": [
+      "WinFLP",
+      "Windows FLP"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Windows Thin PC",
+     "aliases": [
+      "WinTPC",
+      "Windows ThinPC"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Windows Server 2003",
+     "aliases": [
+      "Server 2003",
+      "Win2003",
+      "Windows .NET Server"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_Microsoft_Windows_versions",
+     "why": "lists every Windows version"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Windows CE",
+     "why": "Windows CE family members"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Microsoft operating systems",
+     "why": "Microsoft OS pages including retired ones"
+    }
+   ]
+  },
+  {
+   "name": "Consoles, devices and gadgets",
+   "answers": [
+    {
+     "name": "Zune",
+     "aliases": [
+      "Microsoft Zune",
+      "Zune HD",
+      "Zune player"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Xbox 360",
+     "aliases": [
+      "X360",
+      "360",
+      "Xbox360"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Kinect",
+     "aliases": [
+      "Xbox Kinect",
+      "Project Natal",
+      "Kinect sensor"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Xbox One",
+     "aliases": [
+      "XB1",
+      "XBO",
+      "Xbox One S",
+      "Xbox One X"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Microsoft Band",
+     "aliases": [
+      "MS Band",
+      "Band 2"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Surface RT",
+     "aliases": [
+      "Surface 2",
+      "Surface with Windows RT"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Surface Duo",
+     "aliases": [
+      "Surface Duo 2",
+      "Microsoft Duo"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Nokia Lumia",
+     "aliases": [
+      "Lumia",
+      "Lumia 920",
+      "Lumia 950",
+      "Microsoft Lumia"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "HoloLens",
+     "aliases": [
+      "Microsoft HoloLens",
+      "HoloLens 2"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "SideWinder",
+     "aliases": [
+      "Microsoft SideWinder",
+      "SideWinder joystick",
+      "SideWinder gamepad"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Microsoft Kin",
+     "aliases": [
+      "Kin One",
+      "Kin Two",
+      "Kin phone"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "SPOT watch",
+     "aliases": [
+      "Microsoft SPOT",
+      "Smart Watch SPOT",
+      "MSN Direct watch"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Actimates",
+     "aliases": [
+      "Barney Actimates",
+      "Microsoft Actimates",
+      "Actimates Interactive Barney"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Microsoft Surface 3",
+     "aliases": [
+      "Surface 3"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Microsoft LifeCam",
+     "aliases": [
+      "LifeCam",
+      "LifeCam webcam"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Microsoft Wireless Display Adapter",
+     "aliases": [
+      "Wireless Display Adapter",
+      "Miracast adapter Microsoft"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Microsoft hardware",
+     "why": "Microsoft hardware articles"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Xbox 360",
+     "why": "Xbox 360 hardware and accessories"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Microsoft Surface",
+     "why": "Surface devices incl. retired ones"
+    }
+   ]
+  },
+  {
+   "name": "Online services",
+   "answers": [
+    {
+     "name": "Skype",
+     "aliases": [
+      "Skype for Windows"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "MSN Messenger",
+     "aliases": [
+      "Windows Live Messenger",
+      "WLM",
+      "MSN",
+      "Messenger"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Hotmail",
+     "aliases": [
+      "Windows Live Hotmail",
+      "MSN Hotmail"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Mixer",
+     "aliases": [
+      "Beam",
+      "Microsoft Mixer"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Groove Music",
+     "aliases": [
+      "Xbox Music",
+      "Zune Music Pass",
+      "Groove"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "SkyDrive",
+     "aliases": [
+      "Windows Live SkyDrive",
+      "Live Folders"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Live Search",
+     "aliases": [
+      "MSN Search",
+      "Windows Live Search"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Skype for Business",
+     "aliases": [
+      "Lync",
+      "Microsoft Lync",
+      "Office Communicator"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "MSN TV",
+     "aliases": [
+      "WebTV",
+      "MSN TV 2"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Windows Live Spaces",
+     "aliases": [
+      "MSN Spaces",
+      "Live Spaces"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Windows Live OneCare",
+     "aliases": [
+      "OneCare",
+      "Live OneCare"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Windows Live Mesh",
+     "aliases": [
+      "Live Mesh",
+      "Windows Live Sync",
+      "FolderShare"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": ".NET Passport",
+     "aliases": [
+      "Microsoft Passport",
+      "Passport Network"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Microsoft Tag",
+     "aliases": [
+      "High Capacity Color Barcode",
+      "Microsoft HCCB"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "MSN Groups",
+     "aliases": [
+      "MSN Communities",
+      "MSN Chat"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Microsoft Kaizala",
+     "aliases": [
+      "Kaizala"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Xbox Fitness",
+     "aliases": [
+      "Xbox One Fitness"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:MSN",
+     "why": "MSN services"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Windows Live",
+     "why": "Windows Live services"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Microsoft websites",
+     "why": "Microsoft web services"
+    }
+   ]
+  },
+  {
+   "name": "Apps and consumer software",
+   "answers": [
+    {
+     "name": "Internet Explorer",
+     "aliases": [
+      "IE",
+      "IE6",
+      "IE11",
+      "MSIE",
+      "Internet Explorer 6"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Encarta",
+     "aliases": [
+      "Microsoft Encarta",
+      "MSN Encarta"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Microsoft Bob",
+     "aliases": [
+      "Bob"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Windows Movie Maker",
+     "aliases": [
+      "Movie Maker",
+      "Windows Live Movie Maker"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Microsoft Money",
+     "aliases": [
+      "Money",
+      "MS Money"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Microsoft Works",
+     "aliases": [
+      "Works",
+      "MS Works"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Wunderlist",
+     "aliases": [
+      "Wunderlist app"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Edge Legacy",
+     "aliases": [
+      "Microsoft Edge Legacy",
+      "EdgeHTML",
+      "Project Spartan",
+      "Spartan"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Outlook Express",
+     "aliases": [
+      "Windows Mail Express",
+      "OE"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Windows Live Mail",
+     "aliases": [
+      "Windows Live Essentials Mail",
+      "Live Mail"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Microsoft Security Essentials",
+     "aliases": [
+      "MSE",
+      "Morro"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Atom",
+     "aliases": [
+      "Atom editor",
+      "Atom text editor"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Microsoft Paint 3D",
+     "aliases": [
+      "Paint 3D"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "WordPad",
+     "aliases": [
+      "Windows WordPad",
+      "Microsoft WordPad"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Sunrise",
+     "aliases": [
+      "Sunrise Calendar"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Microsoft Office Picture Manager",
+     "aliases": [
+      "Picture Manager",
+      "Office Picture Manager"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "InfoPath",
+     "aliases": [
+      "Microsoft InfoPath",
+      "Office InfoPath"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Windows Live Writer",
+     "aliases": [
+      "Live Writer",
+      "Open Live Writer"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Windows Journal",
+     "aliases": [
+      "Journal"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Microsoft Expression Web",
+     "aliases": [
+      "Expression Web",
+      "Expression Studio"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Microsoft Photo Story",
+     "aliases": [
+      "Photo Story 3",
+      "Photo Story"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Microsoft Mathematics",
+     "aliases": [
+      "Microsoft Math",
+      "Math Add-in"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Microsoft Office Groove",
+     "aliases": [
+      "Groove Workspace",
+      "Office Groove",
+      "SharePoint Workspace"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Photosynth",
+     "aliases": [
+      "Microsoft Photosynth"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Discontinued Microsoft software",
+     "why": "retired Microsoft software"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Windows Live",
+     "why": "retired Windows Live apps"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_Microsoft_software",
+     "why": "list of Microsoft software"
+    }
+   ]
+  },
+  {
+   "name": "Games and game services",
+   "answers": [
+    {
+     "name": "3D Pinball",
+     "aliases": [
+      "Space Cadet",
+      "3D Pinball Space Cadet",
+      "Pinball Space Cadet"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Games for Windows Live",
+     "aliases": [
+      "GFWL",
+      "Games for Windows - Live",
+      "Games for Windows"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Minecraft Earth",
+     "aliases": [
+      "Minecraft AR"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Project Spark",
+     "aliases": [
+      "Spark"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Microsoft Flight",
+     "aliases": [
+      "Flight",
+      "Microsoft Flight free-to-play"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Microsoft Entertainment Pack",
+     "aliases": [
+      "Windows Entertainment Pack",
+      "Best of Windows Entertainment Pack"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Microsoft Combat Flight Simulator",
+     "aliases": [
+      "Combat Flight Simulator",
+      "CFS"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Microsoft Train Simulator",
+     "aliases": [
+      "Train Simulator MS",
+      "MSTS"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Chip's Challenge",
+     "aliases": [
+      "Chips Challenge"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Xbox Live Vision",
+     "aliases": [
+      "Live Vision camera"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Microsoft games",
+     "why": "Microsoft-published games"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Games for Windows",
+     "why": "GFWL titles and platform"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Xbox 360 Live Arcade games",
+     "why": "Xbox-era game services"
+    }
+   ]
+  },
+  {
+   "name": "Developer tools and frameworks",
+   "answers": [
+    {
+     "name": "Silverlight",
+     "aliases": [
+      "Microsoft Silverlight",
+      "Moonlight"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Visual Basic 6",
+     "aliases": [
+      "VB6",
+      "Visual Basic 6.0",
+      "VB 6"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "FrontPage",
+     "aliases": [
+      "Microsoft FrontPage",
+      "MS FrontPage"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "XNA",
+     "aliases": [
+      "XNA Game Studio",
+      "XNA Framework",
+      "XNA Studio"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Visual SourceSafe",
+     "aliases": [
+      "VSS",
+      "SourceSafe"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Visual FoxPro",
+     "aliases": [
+      "VFP",
+      "FoxPro",
+      "Microsoft FoxPro"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "QBasic",
+     "aliases": [
+      "QuickBasic",
+      "Microsoft QuickBasic",
+      "QB45"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Team Foundation Server",
+     "aliases": [
+      "TFS",
+      "Visual Studio Team Foundation Server"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Xamarin.Forms",
+     "aliases": [
+      "Xamarin",
+      "Xamarin Forms"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Visual J++",
+     "aliases": [
+      "J++",
+      "Visual J plus plus",
+      "Microsoft J++"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "J#",
+     "aliases": [
+      "Visual J#",
+      "J sharp"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Popfly",
+     "aliases": [
+      "Microsoft Popfly"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Visual InterDev",
+     "aliases": [
+      "InterDev",
+      "Microsoft InterDev"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Microsoft Robotics Developer Studio",
+     "aliases": [
+      "Robotics Studio",
+      "MRDS"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Visual Studio LightSwitch",
+     "aliases": [
+      "LightSwitch"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Visual Studio Online",
+     "aliases": [
+      "VSO",
+      "Visual Studio Team Services",
+      "VSTS"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Microsoft development tools",
+     "why": "Microsoft dev tools"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Microsoft programming languages",
+     "why": "Microsoft languages incl. J++ and J#"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Discontinued Microsoft software",
+     "why": "retired software incl. dev tools"
+    }
+   ]
+  },
+  {
+   "name": "Named features",
+   "answers": [
+    {
+     "name": "Clippy",
+     "aliases": [
+      "Clippit",
+      "Office Assistant",
+      "Microsoft Clippy",
+      "Clippy the paperclip"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Cortana",
+     "aliases": [
+      "Microsoft Cortana",
+      "Cortana assistant"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Windows Media Center",
+     "aliases": [
+      "Media Center",
+      "WMC",
+      "Windows Vista Media Center"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Desktop Gadgets",
+     "aliases": [
+      "Windows Sidebar",
+      "Windows Gadgets",
+      "Sidebar gadgets"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Charms bar",
+     "aliases": [
+      "Charms",
+      "Windows 8 charms"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Windows Aero",
+     "aliases": [
+      "Aero Glass",
+      "Aero",
+      "Windows Aero Glass"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Live Tiles",
+     "aliases": [
+      "Windows Live Tiles"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Windows Subsystem for Android",
+     "aliases": [
+      "WSA",
+      "Android apps on Windows"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Windows Mixed Reality",
+     "aliases": [
+      "WMR",
+      "Windows MR headsets"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Windows Flip 3D",
+     "aliases": [
+      "Flip 3D",
+      "Windows 3D Flip"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Windows SideShow",
+     "aliases": [
+      "SideShow"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Windows To Go",
+     "aliases": [
+      "WTG"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Active Desktop",
+     "aliases": [
+      "Windows Active Desktop"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Windows Easy Transfer",
+     "aliases": [
+      "WET",
+      "Files and Settings Transfer Wizard"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Windows DVD Maker",
+     "aliases": [
+      "DVD Maker"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Windows Meeting Space",
+     "aliases": [
+      "Meeting Space"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Windows Timeline",
+     "aliases": [
+      "Timeline"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Windows Defender Application Guard",
+     "aliases": [
+      "WDAG",
+      "Application Guard"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Windows components",
+     "why": "Windows components and features"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Discontinued Microsoft software",
+     "why": "retired features and software"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Features_new_to_Windows_8",
+     "why": "Charms and Live Tiles context"
+    }
+   ]
+  }
+ ],
+ "writer": "claude-sonnet-5-5"
+}

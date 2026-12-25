@@ -1,0 +1,6191 @@
+{
+ "mobile-game": [
+  {
+   "name": "3D Brick Breaker Revolution",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Age of Empires: Castle Siege",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Akane the Kunoichi",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Akinator",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Alien Hive",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Amazing Alex",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Amazing Princess Sarah",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Angry Birds",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Angry Birds Epic",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Angry Birds Go!",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Angry Birds Rio",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Angry Birds Seasons",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Angry Birds Space",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Angry Birds Star Wars",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Angry Birds Star Wars II",
+   "aliases": [
+    "Angry Birds Star Wars 2"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Angry Birds Stella",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Angry Birds Transformers",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Ascend: Hand of Kul",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Asphalt 5",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Asphalt 7: Heat",
+   "aliases": [
+    "Asphalt 7"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Asphalt 8: Airborne",
+   "aliases": [
+    "Asphalt 8"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Asphalt Overdrive",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Asphalt Xtreme",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Assassin's Creed: Altaïr's Chronicles",
+   "aliases": [
+    "Altair's Chronicles"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Babel Rising",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Bad Piggies",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Badland",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Battleloot Adventure",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Bee Leader",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Bejeweled",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Bejeweled 3",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Boulder Dash-XL",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Brain Exercise with Dr. Kawashima",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Brave Frontier",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Brick Breaker",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Brothers: A Tale of Two Sons",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Cabals: Magic & Battle Cards",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Candy Crush Saga",
+   "aliases": [
+    "Candy Crush"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "CarneyVale: Showtime",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Castlevania Puzzle: Encore of the Night",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Chameleon Run",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Chicken Invaders",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Civilization Revolution",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Coin Master",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Collapse!",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Contre Jour",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Cooking Fever",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Crimsonland",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Cro-Mag Rally",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Crossy Road",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Cut the Rope",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Dark Lands",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Darklings",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Dead Space (mobile game)",
+   "aliases": [
+    "Dead Space",
+    "Dead Space mobile"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Dead Trigger 2",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Doodle God",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Doodle Jump",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Dragon Mania Legends",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Droplitz",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DuckTales: Remastered",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Dungeon Hunter 5",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Earthworm Jim",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Enigmo",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Expeditions: Conquistador",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Fairway Solitaire",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Family Guy: The Quest for Stuff",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Farm Frenzy",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Farmville 2: Country Escape",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Fast & Furious 6",
+   "aliases": [
+    "Fast and Furious 6",
+    "Fast & Furious 6: The Game"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Feed Me Oil",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Final Fantasy",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Final Fantasy III",
+   "aliases": [
+    "Final Fantasy 3"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Fishdom",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Five Nights at Freddy's",
+   "aliases": [
+    "FNAF"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Flight Control",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Flow Free",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Fragger",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Frogger",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Frozen Bubble",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Fruit Ninja",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Full House Poker",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "GT Racing 2: The Real Car Experience",
+   "aliases": [
+    "GT Racing 2"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Galaga Legions DX",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Galaxy Trucker",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Game Dev Story",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Gangstar",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "GeoDefense",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "GeoDefense Swarm",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Geometry Dash",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Gerbil Physics",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Godville",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Gradius II",
+   "aliases": [
+    "Gradius 2"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Grand Theft Auto: San Andreas",
+   "aliases": [
+    "GTA: San Andreas",
+    "GTA San Andreas",
+    "GTA: SA"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Gravity Guy",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Halo: Spartan Assault",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Halo: Spartan Strike",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Hill Climb Racing",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Hitman Go",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Hugo Troll Race",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "I Love Katamari",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "I Maed a Gam3 w1th Z0mb1es 1n It!!!1",
+   "aliases": [
+    "I Made a Game with Zombies in It"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Ilomilo",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Imperia Online",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Infinite Flight",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Jack Lumber",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Jetpack Joyride",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Kaptain Brawe: A Brawe New World",
+   "aliases": [
+    "Kaptain Brawe"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Kinectimals",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "King of Dragon Pass",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "King's Bounty: Legions",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Land Air Sea Warfare",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Lara Croft Go",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Lara Croft: Relic Run",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Lego Legacy: Heroes Unboxed",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Leo's Fortune",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Looney Tunes Dash",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Lost Echo",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Ludo King",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Majesty: The Fantasy Kingdom Sim",
+   "aliases": [
+    "Majesty"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mass Effect Infiltrator",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Mega Dead Pixel",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mega Run",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Minesweeper",
+   "aliases": [
+    "Microsoft Minesweeper"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Solitaire",
+   "aliases": [
+    "Microsoft Solitaire"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Microsoft Solitaire Collection",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Microsoft Ultimate Word Games",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Minecraft",
+   "aliases": [
+    "Minecraft Pocket Edition"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Mirror's Edge",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Modern Combat",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Modern Combat 4: Zero Hour",
+   "aliases": [
+    "Modern Combat 4"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Modern Combat 5: Blackout",
+   "aliases": [
+    "Modern Combat 5"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Monopoly",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Monument Valley",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Ms. Splosion Man",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "My Little Pony: Magic Princess",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "My Talking Tom",
+   "aliases": [
+    "Talking Tom"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "N.O.V.A. 3",
+   "aliases": [
+    "NOVA 3"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "NBA Jam",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Need for Speed: Hot Pursuit",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Need for Speed: Undercover",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Nemo's Reef",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Node.Hack",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Order & Chaos 2: Redemption",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Order & Chaos Online",
+   "aliases": [
+    "Order and Chaos Online"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Osu!",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Pac-Man",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Pac-Man Championship Edition DX",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Piano Tiles",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Pixel Gun 3D",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Plague Inc.",
+   "aliases": [
+    "Plague Inc"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Plants vs. Zombies",
+   "aliases": [
+    "Plants vs Zombies",
+    "PvZ"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Platypus",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Pocket God",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Pocket Tanks",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Pro Evolution Soccer 2012",
+   "aliases": [
+    "PES 2012"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Prune",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Puzzle Quest 2",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "QuizUp",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Real Racing 2",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Reaper: Tale of a Pale Swordsman",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Rocket Riot",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Rune Legend",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Rush Royale",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Ruzzle",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Siberian Strike",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sid Meier's Pirates!",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Six-Guns",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Skulls of the Shogun",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Slotomania",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Smash Champs",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Snake Rewind",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Snap Attack",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sniper Fury",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Sonic Dash",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Sonic the Hedgehog 4: Episode I",
+   "aliases": [
+    "Sonic 4 Episode 1"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Sonic the Hedgehog 4: Episode II",
+   "aliases": [
+    "Sonic 4 Episode 2"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Spectral Souls: Resurrection of the Ethereal Empires",
+   "aliases": [
+    "Spectral Souls"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Spider-Man Unlimited",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Spider-Man: Toxic City",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Spy Mouse",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Star Wars Commander",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Star Wars: Tiny Death Star",
+   "aliases": [
+    "Tiny Death Star"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Strata",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Subway Surfers",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Survivalcraft",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Swing Copters",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Techno Kitten Adventure",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Temple Run",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Temple Run 2",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Terraria",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Tetris",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Tetris Blitz",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "The Amazing Spider-Man",
+   "aliases": [
+    "Amazing Spider-Man"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "The Clockwork Man",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "The Last Door",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "The Lords of Midnight",
+   "aliases": [
+    "Lords of Midnight"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "The Moron Test",
+   "aliases": [
+    "Moron Test"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "The Oregon Trail",
+   "aliases": [
+    "Oregon Trail"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "The Sims 3",
+   "aliases": [
+    "Sims 3"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "The Sims FreePlay",
+   "aliases": [
+    "Sims FreePlay"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "The Sims Medieval",
+   "aliases": [
+    "Sims Medieval"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "The Witcher Battle Arena",
+   "aliases": [
+    "Witcher Battle Arena"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Threes",
+   "aliases": [
+    "Threes!"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Tiki Towers",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Time Viking!!!!!AndSpaceRaptor",
+   "aliases": [
+    "Time Viking"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Tiny Troopers",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Toki Tori",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Tom Clancy's Splinter Cell: Conviction",
+   "aliases": [
+    "Splinter Cell: Conviction"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Toy Defense",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Toy Soldiers: Cold War",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Trivia Crack",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "TurnOn",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Unkilled",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Uno",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Warspear Online",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Where's My Perry?",
+   "aliases": [
+    "Where's My Perry"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Where's My Water?",
+   "aliases": [
+    "Where's My Water"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Word Brain",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Wordfeud",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Words with Friends",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "World Cricket Championship",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Zaz",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Zombies!!!",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Zuma's Revenge!",
+   "aliases": [
+    "Zuma's Revenge"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Zynga Poker",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Age of Empires II",
+   "aliases": [
+    "Age of Empires 2"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Aquastax",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Asphalt 3: Street Rules",
+   "aliases": [
+    "Asphalt 3"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Asphalt 4: Elite Racing",
+   "aliases": [
+    "Asphalt 4"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Asphalt 6: Adrenaline",
+   "aliases": [
+    "Asphalt 6"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Asphalt: Urban GT",
+   "aliases": [
+    "Asphalt Urban GT"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Asphalt: Urban GT 2",
+   "aliases": [
+    "Urban GT 2"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Avatar: The Game",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Barbarian: The Ultimate Warrior",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Bejeweled Twist",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Biniax",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Bionic Commando Rearmed",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Bionicle Heroes",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Block Breaker Deluxe",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Bomb Jack",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Bookworm",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "BotFighters",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Bounce",
+   "aliases": [
+    "Nokia Bounce"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Brothers in Arms: Art of War",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Burning Tires 3D",
+   "aliases": [
+    "Burning Tires"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Cake Mania",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "California Games",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Cars",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Castle of Magic",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Castlevania: Order of Shadows",
+   "aliases": [
+    "Order of Shadows"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Championship Manager 2010",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Chuck Norris: Bring On the Pain",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Chuzzle",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Colin McRae Rally 2005",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Colin McRae: Dirt",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Command & Conquer 3: Tiberium Wars",
+   "aliases": [
+    "Tiberium Wars"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Crazy Penguin Catapult",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Critter Crunch",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Cubis 2",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Diamond Rush",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Diner Dash: Flo on the Go",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Donald Trump's Real Estate Tycoon",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Doom II RPG",
+   "aliases": [
+    "Doom 2 RPG"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Doom RPG",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Driver: L.A. Undercover",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Driver: San Francisco",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Ducati Extreme",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Empire Earth",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "FIFA 06",
+   "aliases": [
+    "FIFA 2006"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "FIFA 07",
+   "aliases": [
+    "FIFA 2007"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "FIFA 08",
+   "aliases": [
+    "FIFA 2008"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "FIFA 09",
+   "aliases": [
+    "FIFA 2009"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "FIFA 10",
+   "aliases": [
+    "FIFA 2010"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "FIFA 11",
+   "aliases": [
+    "FIFA 2011"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "FIFA 12",
+   "aliases": [
+    "FIFA 2012"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "FIFA 13",
+   "aliases": [
+    "FIFA 2013"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Fast Five",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Feeding Frenzy",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Ferrari GT 3: World Track",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Final Fight",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Galaxy on Fire 2",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Gangstar: Crime City",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Gangstar: Miami Vindication",
+   "aliases": [
+    "Miami Vindication"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Gish",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "God of War: Betrayal",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Goody",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Guitar Hero Mobile",
+   "aliases": [
+    "Guitar Hero"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Guitar Rock Tour",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Guitar Rock Tour 2",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Happy Feet",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Hero of Sparta",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Honeycomb Beat",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Hugo: Black Diamond Fever",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Hugo: The Evil Mirror",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IHRA Drag Racing",
+   "aliases": [
+    "IHRA Drag Racing: Multiplayer"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Jawbreaker",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Jet Set Radio",
+   "aliases": [
+    "Jet Grind Radio"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Juiced: Eliminator",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Lego Batman: The Videogame",
+   "aliases": [
+    "Lego Batman"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Lego Star Wars II: The Original Trilogy",
+   "aliases": [
+    "Lego Star Wars II",
+    "Lego Star Wars 2"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Lemmings",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Lemony Snicket's A Series of Unfortunate Events",
+   "aliases": [
+    "A Series of Unfortunate Events"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Luxor",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Magnetic Joe",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Marble Madness",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Metal Gear Acid",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Metal Gear Acid 2",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Miami Nights: Singles in the City",
+   "aliases": [
+    "Miami Nights"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Monty Python's Cow Tossing",
+   "aliases": [
+    "Cow Tossing"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Ms. Pac-Man",
+   "aliases": [
+    "Ms Pacman"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Need for Speed: Shift",
+   "aliases": [
+    "NFS Shift"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "New York Nights 2: Friends For Life",
+   "aliases": [
+    "New York Nights"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Night at the Museum: Battle of the Smithsonian",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Pac-Man Championship Edition",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Pac-Man Plus",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Paris Nights",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Peggle",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Postal Babes",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Prince of Persia",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Prism: Light the Way",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Q*bert",
+   "aliases": [
+    "Qbert"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Race Driver: Grid",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Ratchet & Clank: Going Mobile",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Ridge Racer",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Ridge Racer Drift",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SWAT Elite Troops",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Saints Row 2",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Samurai Romanesque",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Shrek Forever After",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SimCity",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Snood 2: On Vacation",
+   "aliases": [
+    "Snood 2",
+    "Snood"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sonic & Sega All-Stars Racing",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Sonic Advance",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Sonic Jump",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Sonic Runners Adventure",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Space Impact",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Splatterhouse",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Star Wars: The Force Unleashed",
+   "aliases": [
+    "The Force Unleashed"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Street Fighter Alpha",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Street Fighter II",
+   "aliases": [
+    "Street Fighter 2"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Super Bomberman",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Texas Hold'em King",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "The Elder Scrolls Travels",
+   "aliases": [
+    "Elder Scrolls Travels"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "The Legend of Spyro: The Eternal Night",
+   "aliases": [
+    "The Eternal Night"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "The Sims 2",
+   "aliases": [
+    "Sims 2"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Tomb Raider: Anniversary",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Tony Hawk's Underground",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Top Trumps: Doctor Who",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Topolon",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Ultimate Mortal Kombat 3",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Wallace & Gromit: The Curse of the Were-Rabbit",
+   "aliases": [
+    "The Curse of the Were-Rabbit"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Wolfenstein RPG",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Worms Golf",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Zuma",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Age of Empires III",
+   "aliases": [
+    "Age of Empires 3"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Ashen",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Bejeweled 2",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Boom Blox",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Brain Challenge",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Call of Duty",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Crash Bandicoot Nitro Kart 3D",
+   "aliases": [
+    "Crash Nitro Kart 3D"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Crash Nitro Kart",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Creebies",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Dance Fabulous",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Dirk Dagger and the Fallen Idol",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FIFA Football 2004",
+   "aliases": [
+    "FIFA 2004"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "FIFA Football 2005",
+   "aliases": [
+    "FIFA 2005"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Ferrari GT: Evolution",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Flashback",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "GLtron",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Glimmerati",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "High Seize",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Karnaaj Rally",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Marcel Desailly Pro Soccer",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Metal Gear Solid Mobile",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Midnight Pool",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Mile High Pinball",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Monopoly Here and Now",
+   "aliases": [
+    "Monopoly Here & Now"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "MotoGP: Ultimate Racing Technology",
+   "aliases": [
+    "MotoGP"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "NCAA Football 2004",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "One",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Operation Shadow",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Pandemonium!",
+   "aliases": [
+    "Pandemonium"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Pathway to Glory",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Pathway to Glory: Ikusa Islands",
+   "aliases": [
+    "Ikusa Islands"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Petz",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Pocket Kingdom: Own the World",
+   "aliases": [
+    "Pocket Kingdom"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Prey",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Qwak",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Rayman 3: Hoodlum Havoc",
+   "aliases": [
+    "Rayman 3"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Red Faction",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Requiem of Hell",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Reset Generation",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Resident Evil: Degeneration",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Rifts: Promise of Power",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SSX Out of Bounds",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sega Rally Championship",
+   "aliases": [
+    "Sega Rally"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Snakes",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Spider-Man 2",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Spore Origins",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Star Wars: Episode III – Revenge of the Sith",
+   "aliases": [
+    "Revenge of the Sith"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Stormlord",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "System Rush",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "The Adventures of Tintin: The Secret of the Unicorn",
+   "aliases": [
+    "The Adventures of Tintin"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "The Elder Scrolls Travels: Shadowkey",
+   "aliases": [
+    "Shadowkey"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "The King of Fighters EX2: Howling Blood",
+   "aliases": [
+    "King of Fighters EX2"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "The Settlers IV",
+   "aliases": [
+    "The Settlers 4"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "The Sims Bustin' Out",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Tiger Woods PGA Tour 2004",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Tom Clancy's Splinter Cell",
+   "aliases": [
+    "Splinter Cell"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Tom Clancy's Splinter Cell: Chaos Theory",
+   "aliases": [
+    "Chaos Theory",
+    "Splinter Cell: Chaos Theory"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Tomb Raider",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Tomb Raider: Underworld",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Tony Hawk's Pro Skater",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Transformers: Dark of the Moon",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "V-Rally",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Virtua Tennis",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "WWE Aftershock",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Warhammer 40,000: Glory in Death",
+   "aliases": [
+    "Glory in Death"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "World Series of Poker: Pro Challenge",
+   "aliases": [
+    "World Series of Poker"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Worms",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Worms World Party",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "X-Men Legends",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "X-Men Legends II: Rise of Apocalypse",
+   "aliases": [
+    "X-Men Legends II"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Xanadu Next",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Snake",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Snake II",
+   "aliases": [
+    "Snake 2"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Snakes Subsonic",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Driver 3",
+   "aliases": [
+    "Driv3r"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Tiger Woods PGA Tour 2005",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "UEFA Euro 2004",
+   "aliases": [
+    "Euro 2004"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "1000 Heroz",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Angry Birds 2",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Angry Birds Action!",
+   "aliases": [
+    "Angry Birds Action"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Angry Birds Blast",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Angry Birds Evolution",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Angry Birds Fight!",
+   "aliases": [
+    "Angry Birds Fight"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Angry Birds Friends",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Angry Birds Island",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Angry Birds Journey",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Angry Birds Pop!",
+   "aliases": [
+    "Angry Birds Pop"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Angry Birds Reloaded",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Ant Raid",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Antimatter Dimensions",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Azkend",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Azkend 2: The World Beneath",
+   "aliases": [
+    "Azkend 2"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Baba Is You",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Badland 2",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Battle Bay",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Best Fiends",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Boom Beach",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Brawl Stars",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Clash Royale",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Clash of Clans",
+   "aliases": [
+    "CoC"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Crayon Physics Deluxe",
+   "aliases": [
+    "Crayon Physics"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Critical Ops",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "de Blob",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Death Rally",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Distraint",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DrawRace",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DrawRace 2",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Everdale",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Furmins",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Habbo",
+   "aliases": [
+    "Habbo Hotel"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Hay Day",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Hungribles",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IAssociate",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Icebreaker: A Viking Voyage",
+   "aliases": [
+    "Icebreaker"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Jolly Jam",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Juice Cubes",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Jydge",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Knights of Pen & Paper 2",
+   "aliases": [
+    "Knights of Pen and Paper 2"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Legend of Grimrock",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Love Rocks Starring Shakira",
+   "aliases": [
+    "Love Rocks"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Max Payne",
+   "aliases": [
+    "Max Payne Mobile"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Merge Mansion",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Minigore",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Monster Trucks Nitro",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Need for Speed: Carbon",
+   "aliases": [
+    "NFS Carbon"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Neon Chrome",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Nibblers",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Nutty Fluffies Rollercoaster",
+   "aliases": [
+    "Nutty Fluffies"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Oceanhorn 2: Knights of the Lost Realm",
+   "aliases": [
+    "Oceanhorn 2"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Oceanhorn: Monster of Uncharted Seas",
+   "aliases": [
+    "Oceanhorn"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Pako 2",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Pako Caravan",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Plunder Pirates",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Rimelands: Hammer of Thor",
+   "aliases": [
+    "Rimelands"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Shadow Cities",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sky Punks",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sonic Rumble",
+   "aliases": [
+    "Sonic Rumble Party"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Soosiz",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "South Park 10: The Game",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "South Park: Phone Destroyer",
+   "aliases": [
+    "Phone Destroyer"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Squad Busters",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Swordigo",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "The Croods",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "The Walking Dead: No Man's Land",
+   "aliases": [
+    "No Man's Land"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Tiny Thief",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Tower Bloxx",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Trials Frontier",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Turbo Dismount",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Word Monsters",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Zen Bound",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Bejeweled Blitz",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Bejeweled Stars",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Big Buck Hunter",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Deus Ex Go",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Deus Ex: The Fall",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "F1 2009",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "F1 2011",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Medieval II: Total War",
+   "aliases": [
+    "Medieval 2: Total War"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "One Piece Bounty Rush",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "One Piece Treasure Cruise",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Rome: Total War",
+   "aliases": [
+    "Rome Total War"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Rome: Total War: Alexander",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Rome: Total War: Barbarian Invasion",
+   "aliases": [
+    "Barbarian Invasion"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "The Sims 2: Castaway",
+   "aliases": [
+    "The Sims 2 Castaway"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "The Sims Mobile",
+   "aliases": [
+    "Sims Mobile"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Total War Battles: Shogun",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "WWE 2K",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "WWE Immortals",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "WWE SuperCard",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "4 Pics 1 Word",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "AFK Journey",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Ace Racer",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Action Taimanin",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "AdVenture Capitalist",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Agar.io",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Age of Empires: Castle Siege",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Aglet",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Aion 2",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Airport City",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Alchemy Stars",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Angry Birds Action!",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Angry Birds Blast",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Angry Birds Evolution",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Angry Birds Go!",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Angry Birds Star Wars II",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Angry Birds Transformers",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Animal Crossing: Pocket Camp",
+   "aliases": [
+    "Pocket Camp"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Another Eden",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Apex Legends Mobile",
+   "aliases": [
+    "Apex Legends"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Asphalt 8: Airborne",
+   "aliases": [
+    "Asphalt 8"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Asphalt Legends",
+   "aliases": [
+    "Asphalt 9",
+    "Asphalt 9: Legends",
+    "Asphalt Legends Unite"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Azur Lane",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "BanG Dream! Girls Band Party!",
+   "aliases": [
+    "BanG Dream",
+    "Girls Band Party"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Batman: Arkham Origins",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Beecarbonize",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Bingo Blitz",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Bit City",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Bleach: Brave Souls",
+   "aliases": [
+    "Brave Souls"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Blendoku",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Blitz Brigade",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Blocksworld",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Blue Archive",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Blue Protocol: Star Resonance",
+   "aliases": [
+    "Star Resonance"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Boyfriend Maker",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Bravely Default: Brilliant Lights",
+   "aliases": [
+    "Brilliant Lights"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Brawl Stars",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Brawlhalla",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Britney Spears: American Dream",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Brothers in Arms 2: Global Front",
+   "aliases": [
+    "Brothers in Arms 2"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Bungo and Alchemist",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CSR Classics",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CSR Racing",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Call of Duty: Mobile",
+   "aliases": [
+    "COD Mobile",
+    "CODM"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Call of Duty: Warzone Mobile",
+   "aliases": [
+    "Warzone Mobile"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Candy Crush Saga",
+   "aliases": [
+    "Candy Crush"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "CardMon Hero",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Catalyst Black",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Chess with Friends",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Choices: Stories You Play",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Clash Royale",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Clash of Clans",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Clay Jam",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Clicker Heroes",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Coin Master",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Command & Conquer: Rivals",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Cookie Run",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Cookie Run: Kingdom",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Covet Fashion",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Crazy Taxi: City Rush",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Crush Crush",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Cyber Hunter",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Cytus",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "D4DJ",
+   "aliases": [
+    "D4DJ Groovy Mix"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Dan the Man",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Danganronpa: Unlimited Battle",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Dead Effect",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Deemo",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Delta Force",
+   "aliases": [
+    "Delta Force Mobile"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Destiny: Rising",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Diep.io",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Disgaea RPG",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Disney Speedstorm",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Dissidia Duellum Final Fantasy",
+   "aliases": [
+    "Dissidia Duellum"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Dissidia Final Fantasy Opera Omnia",
+   "aliases": [
+    "Opera Omnia"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DomiNations",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Dota Underlords",
+   "aliases": [
+    "Underlords"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Dragalia Lost",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Dragon City",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Dragon Coins",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Dragon Quest Champions",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Dragon Quest Walk",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Duet Night Abyss",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Dungeon Defenders",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Dungeon Keeper",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "eFootball",
+   "aliases": [
+    "PES",
+    "Pro Evolution Soccer",
+    "Winning Eleven",
+    "eFootball PES 2020",
+    "PES 2020",
+    "PES 2008",
+    "PES 2009",
+    "PES 2010",
+    "PES 2011",
+    "PES 2012",
+    "PES 2013",
+    "PES 2014",
+    "PES 2017",
+    "PES 2018",
+    "PES 2019"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Eggy Party",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Emperors SaGa",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Empires & Allies",
+   "aliases": [
+    "Empires and Allies"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Everdale",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Fallout Shelter",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Family Guy: The Quest for Stuff",
+   "aliases": [
+    "The Quest for Stuff"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "FarmVille",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "FarmVille 2: Country Escape",
+   "aliases": [
+    "Country Escape"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Final Fantasy Agito",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Final Fantasy All the Bravest",
+   "aliases": [
+    "All the Bravest"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Final Fantasy Awakening",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Final Fantasy Brave Exvius",
+   "aliases": [
+    "Brave Exvius"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Final Fantasy Grandmasters",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Final Fantasy Record Keeper",
+   "aliases": [
+    "Record Keeper"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Final Fantasy VII: Ever Crisis",
+   "aliases": [
+    "Ever Crisis"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Final Fantasy XV: A New Empire",
+   "aliases": [
+    "A New Empire"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Fire Emblem Heroes",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Fire Emblem Shadows",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Fortnite",
+   "aliases": [
+    "Fortnite Battle Royale",
+    "Fortnite Creative"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Futurama: Worlds of Tomorrow",
+   "aliases": [
+    "Worlds of Tomorrow"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Gakuen Idolmaster",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Game of Thrones: Kingsroad",
+   "aliases": [
+    "Kingsroad"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Game of War: Fire Age",
+   "aliases": [
+    "Game of War"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Gangstar Vegas",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Genshin Impact",
+   "aliases": [
+    "Genshin"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Girls' Frontline",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Girls' Frontline 2: Exilium",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Girls' Frontline: Neural Cloud",
+   "aliases": [
+    "Neural Cloud"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Goddess of Victory: Nikke",
+   "aliases": [
+    "Nikke"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Godus",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Goose Goose Duck",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Growtopia",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Guardian Cross",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Gwent: The Witcher Card Game",
+   "aliases": [
+    "Gwent"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Hackers",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Harry Potter: Hogwarts Mystery",
+   "aliases": [
+    "Hogwarts Mystery"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Harry Potter: Wizards Unite",
+   "aliases": [
+    "Wizards Unite"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Hatsune Miku: Colorful Stage!",
+   "aliases": [
+    "Colorful Stage",
+    "Project Sekai"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Hearthstone",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Heroes of Dragon Age",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Highrise",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Hill Climb Racing",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Hit It Rich!",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Honkai Impact 3rd",
+   "aliases": [
+    "Honkai Impact"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Honkai: Star Rail",
+   "aliases": [
+    "Star Rail",
+    "HSR"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Hortensia Saga",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Hugo Retro Mania",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Hugo Troll Race",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Indestructible",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Infinity Nikki",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Ingress",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Iron Man 3: The Official Game",
+   "aliases": [
+    "Iron Man 3"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Jelly Splash",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "JoJo's Bizarre Adventure: Diamond Records",
+   "aliases": [
+    "Diamond Records"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "JoJo's Pitter Patter Pop!",
+   "aliases": [
+    "Pitter Patter Pop"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Jolly Jam",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Juice Cubes",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Jurassic Park Builder",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Kantai Collection",
+   "aliases": [
+    "KanColle"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Kards",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Katamari Amore",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Kemono Friends",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Kim Kardashian: Hollywood",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "King Arthur: Legends Rise",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "King of Crabs",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "King's Raid",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Kingdom Conquest",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Kingdom Conquest II",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Kingdom Rush",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Kingdoms of Camelot",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Knighthood",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Lara Croft: Relic Run",
+   "aliases": [
+    "Relic Run"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Last Period",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "League of Legends: Wild Rift",
+   "aliases": [
+    "Wild Rift"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Leap Day",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Legends of Runeterra",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Lego Tower",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Let's Hunt Monsters",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Letterpress",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Little Tail Story",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Lost in Harmony",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Love Live! Hasunosora Girls' High School Idol Club",
+   "aliases": [
+    "Link! Like! Love Live!"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Love Live! School Idol Festival",
+   "aliases": [
+    "School Idol Festival"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Love and Deepspace",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Madden NFL Mobile",
+   "aliases": [
+    "Madden Mobile"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Magic Duels",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Magic: The Gathering Arena",
+   "aliases": [
+    "MTG Arena",
+    "Magic Arena"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Mahjong Soul",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "MapleStory",
+   "aliases": [
+    "MapleStory M"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Mario Kart Tour",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Marvel Avengers Academy",
+   "aliases": [
+    "Avengers Academy"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Marvel Snap",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Mekorama",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Merc Storia",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Middle Manager of Justice",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Million Arthur",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Minecraft Earth",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Minions Paradise",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mobile Legends: Bang Bang",
+   "aliases": [
+    "Mobile Legends",
+    "MLBB"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Mobile Strike",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Monolisk",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Monster Hunter Now",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Monster Strike",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Munzee",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "My Little Pony: Magic Princess",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Neko Atsume",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Neverness to Everness",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Ni no Kuni: Cross Worlds",
+   "aliases": [
+    "Cross Worlds"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Nier Reincarnation",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Octopath Traveler: Champions of the Continent",
+   "aliases": [
+    "Champions of the Continent"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Once Human",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "One Piece Treasure Cruise",
+   "aliases": [
+    "Treasure Cruise"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Overkill 2",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PUBG Mobile",
+   "aliases": [
+    "PUBG",
+    "Battlegrounds Mobile India",
+    "BGMI"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Paradise Island",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Parallel Kingdom",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Path to Nowhere",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Pearl's Peril",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Persona 5: The Phantom X",
+   "aliases": [
+    "The Phantom X"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "PewDiePie's Tuber Simulator",
+   "aliases": [
+    "Tuber Simulator"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Phoenix 2",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Pikmin Bloom",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "PinOut",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Plants vs. Zombies 2",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Plunder Pirates",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Pocket Mortys",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Pokémon Café ReMix",
+   "aliases": [
+    "Pokémon Café Mix"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Pokémon Duel",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Pokémon Friends",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Pokémon Go",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Pokémon Masters EX",
+   "aliases": [
+    "Pokémon Masters"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Pokémon Quest",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Pokémon Shuffle",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Pokémon Trading Card Game Pocket",
+   "aliases": [
+    "Pokémon TCG Pocket",
+    "TCG Pocket"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Pokémon Unite",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Pokémon: Magikarp Jump",
+   "aliases": [
+    "Magikarp Jump"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Princess Connect! Re:Dive",
+   "aliases": [
+    "Princess Connect"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Prodigy Math Game",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Punishing: Gray Raven",
+   "aliases": [
+    "Gray Raven"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Quiz RPG: The World of Mystic Wiz",
+   "aliases": [
+    "World of Mystic Wiz"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Raid: Shadow Legends",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Raven 2",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Real Racing 3",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Rec Room",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Retry",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Rocket League Sideswipe",
+   "aliases": [
+    "Sideswipe"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "RollerCoaster Tycoon 4 Mobile",
+   "aliases": [
+    "RollerCoaster Tycoon 4"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Rules of Survival",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Rush Royale",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Sega Heroes",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Seven Knights",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Shachibato! President, It's Time for Battle!",
+   "aliases": [
+    "Shachibato"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Shadow Era",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Shadow Fight 2",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Shadowverse",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Shining Nikki",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sky Punks",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sky: Children of the Light",
+   "aliases": [
+    "Children of the Light"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Slither.io",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Slotomania",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Smash Hit",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Snake Rewind",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "SolForge",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sonic Boom Dash",
+   "aliases": [
+    "Sonic Dash 2: Sonic Boom",
+    "Sonic Dash 2"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Sonic Dash",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Sonic Forces: Speed Battle",
+   "aliases": [
+    "Sonic Forces",
+    "Speed Battle"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Sonic Runners",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Squad Busters",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Star Ocean: Anamnesis",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Star Wars Commander",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Star Wars: Tiny Death Star",
+   "aliases": [
+    "Tiny Death Star"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Stella Sora",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Stronghold Kingdoms",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Subway Surfers",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Super Mario Run",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Sword Art Online: Integral Factor",
+   "aliases": [
+    "Integral Factor"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Tales of Phantasia",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Teamfight Tactics",
+   "aliases": [
+    "TFT"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Tears of Themis",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Temple Run",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Temple Run 2",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Terminator Genisys: Future War",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "The Battle Cats",
+   "aliases": [
+    "Battle Cats"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "The Blockheads",
+   "aliases": [
+    "Blockheads"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "The Drowning",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "The Elder Scrolls: Blades",
+   "aliases": [
+    "Elder Scrolls Blades"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "The Elder Scrolls: Legends",
+   "aliases": [
+    "Elder Scrolls Legends"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "The Girl in Twilight",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "The Idolmaster Cinderella Girls",
+   "aliases": [
+    "Cinderella Girls"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "The Idolmaster Cinderella Girls: Starlight Stage",
+   "aliases": [
+    "Starlight Stage",
+    "Deresute"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "The Idolmaster Million Live!",
+   "aliases": [
+    "Million Live"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "The Idolmaster SideM",
+   "aliases": [
+    "SideM"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "The Simpsons: Tapped Out",
+   "aliases": [
+    "Tapped Out"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "The Sims FreePlay",
+   "aliases": [
+    "Sims FreePlay"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "The Sims Mobile",
+   "aliases": [
+    "Sims Mobile"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "The Walking Dead: Survivors",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "The Witcher Battle Arena",
+   "aliases": [
+    "Witcher Battle Arena"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "The Witcher: Monster Slayer",
+   "aliases": [
+    "Monster Slayer"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "The X-Files: Deep State",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Tokyo 7th Sisters",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Tokyo Afterschool Summoners",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Tomb Raider Reloaded",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Top Eleven Football Manager",
+   "aliases": [
+    "Top Eleven"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Touhou LostWord",
+   "aliases": [
+    "LostWord"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Touken Ranbu",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Tower of Fantasy",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Township",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Trickcal: Chibi Go",
+   "aliases": [
+    "Trickcal"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Triple Town",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Turbo Dismount",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Ultima Forever: Quest for the Avatar",
+   "aliases": [
+    "Ultima Forever"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Uncharted: Fortune Hunter",
+   "aliases": [
+    "Fortune Hunter"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Usagi Shima",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "VRChat",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "VS. Racing 2",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Vainglory",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Valorant Mobile",
+   "aliases": [
+    "Valorant"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Viridi",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "WWE Immortals",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "War Commander: Rogue Assault",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "War Thunder Mobile",
+   "aliases": [
+    "War Thunder"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "War of the Visions: Final Fantasy Brave Exvius",
+   "aliases": [
+    "War of the Visions"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Warframe",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Warhammer Quest",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Where Winds Meet",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "White Cat Project",
+   "aliases": [
+    "Shironeko Project"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Word Streak with Friends",
+   "aliases": [
+    "Word Streak"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "World of Tanks Blitz",
+   "aliases": [
+    "World of Tanks"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "World of Warships Blitz",
+   "aliases": [
+    "World of Warships"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Wuthering Waves",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Yu-Gi-Oh! Duel Links",
+   "aliases": [
+    "Duel Links"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Yu-Gi-Oh! Master Duel",
+   "aliases": [
+    "Master Duel"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Zenless Zone Zero",
+   "aliases": [
+    "ZZZ"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Zenonia 3",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Zombie Cafe",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "2006 FIFA World Cup",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "2010 FIFA World Cup South Africa",
+   "aliases": [
+    "2010 FIFA World Cup"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Critical Ops",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "EA Sports FC Mobile",
+   "aliases": [
+    "EA Sports FC",
+    "FC Mobile",
+    "FIFA Mobile",
+    "EA FC Mobile",
+    "FIFA",
+    "FIFA 06",
+    "FIFA 07",
+    "FIFA 08",
+    "FIFA 09",
+    "FIFA 10",
+    "FIFA 11",
+    "FIFA 12",
+    "FIFA 13",
+    "FIFA 14",
+    "FIFA 15",
+    "FIFA 16",
+    "FIFA Football 2004",
+    "FIFA Football 2005"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "GeoGuessr",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Magic Chess: Go Go",
+   "aliases": [
+    "Magic Chess"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "NBA 2K",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "New State Mobile",
+   "aliases": [
+    "PUBG: New State"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "ScarFall - The Royale Combat",
+   "aliases": [
+    "ScarFall"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Among Us",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Ark: Survival Evolved",
+   "aliases": [
+    "Ark Mobile"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Crash Nitro Kart",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Dadish",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Dead by Daylight Mobile",
+   "aliases": [
+    "Dead by Daylight"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Metal Slug 3",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Minecraft",
+   "aliases": [
+    "Minecraft Pocket Edition"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Need for Speed: Underground",
+   "aliases": [
+    "NFS Underground"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Old School RuneScape",
+   "aliases": [
+    "OSRS"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Prince of Persia: The Sands of Time",
+   "aliases": [
+    "The Sands of Time"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Pure Chess",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Skullgirls",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Sonic Advance",
+   "aliases": [
+    "SonicN"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Stickman Soccer",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Survivalcraft",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Terraria",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "The Sims Bustin' Out",
+   "aliases": [
+    "Sims Bustin' Out"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Tom Clancy's Splinter Cell",
+   "aliases": [
+    "Splinter Cell",
+    "Splinter Cell: Chaos Theory",
+    "Splinter Cell: Pandora Tomorrow"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Uno",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Among Us",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Animal Crossing: Pocket Camp",
+   "aliases": [
+    "Pocket Camp"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Avatar: The Game",
+   "aliases": [
+    "James Cameron's Avatar",
+    "James Cameron's Avatar: The Game"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Club Penguin",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Cozy Grove",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Dream Daddy: A Dad Dating Simulator",
+   "aliases": [
+    "Dream Daddy"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "GeoGuessr",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Hello Kitty Island Adventure",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Minecraft",
+   "aliases": [
+    "Minecraft Pocket Edition",
+    "Minecraft PE"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Old School RuneScape",
+   "aliases": [
+    "OSRS"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Saints Row 2",
+   "aliases": [
+    "Saints Row 2 (mobile)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Stardew Valley",
+   "aliases": [
+    "Stardew"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "The Elder Scrolls IV: Oblivion",
+   "aliases": [
+    "Oblivion",
+    "Oblivion Mobile"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "The Sims 2",
+   "aliases": [
+    "The Sims 2 Mobile"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Warframe",
+   "aliases": [
+    "Warframe Mobile"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Youtubers Life",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "60 Seconds!",
+   "aliases": [
+    "60 Seconds",
+    "60 Seconds! Atomic Adventure"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Agar.io",
+   "aliases": [
+    "Agario"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Age of Zombies",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Alien: Isolation",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Another World",
+   "aliases": [
+    "Out of This World"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Ao Oni",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Apex Legends Mobile",
+   "aliases": [
+    "Apex Legends"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Ark: Survival Evolved",
+   "aliases": [
+    "Ark Mobile",
+    "ARK Mobile",
+    "ARK"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Baldi's Basics in Education and Learning",
+   "aliases": [
+    "Baldi's Basics"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Bendy and the Ink Machine",
+   "aliases": [
+    "Bendy"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Call of Duty: Mobile",
+   "aliases": [
+    "COD Mobile",
+    "CODM"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Call of Duty: Warzone Mobile",
+   "aliases": [
+    "Warzone Mobile",
+    "Call of Duty: Warzone",
+    "Warzone"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Cataclysm: Dark Days Ahead",
+   "aliases": [
+    "Cataclysm DDA",
+    "CDDA"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Cyber Hunter",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Dead by Daylight Mobile",
+   "aliases": [
+    "Dead by Daylight"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Don't Starve",
+   "aliases": [
+    "Don't Starve: Pocket Edition"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Eggy Party",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Endling: Extinction is Forever",
+   "aliases": [
+    "Endling"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Fall Guys",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "FAU-G",
+   "aliases": [
+    "Fearless and United Guards"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Final Fantasy VII: The First Soldier",
+   "aliases": [
+    "The First Soldier"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Five Nights at Freddy's",
+   "aliases": [
+    "FNaF",
+    "FNAF"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Five Nights at Freddy's 2",
+   "aliases": [
+    "FNaF 2",
+    "FNAF 2"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Five Nights at Freddy's 3",
+   "aliases": [
+    "FNaF 3",
+    "FNAF 3"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Five Nights at Freddy's 4",
+   "aliases": [
+    "FNaF 4",
+    "FNAF 4"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Five Nights at Freddy's: Help Wanted",
+   "aliases": [
+    "FNaF Help Wanted",
+    "FNAF Help Wanted"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Five Nights at Freddy's: Sister Location",
+   "aliases": [
+    "Sister Location"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Fortnite",
+   "aliases": [
+    "Fortnite Battle Royale"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Free Fire",
+   "aliases": [
+    "Garena Free Fire"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Friday the 13th: Killer Puzzle",
+   "aliases": [
+    "Killer Puzzle"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Frostpunk: Beyond the Ice",
+   "aliases": [
+    "Frostpunk",
+    "Frostpunk Mobile"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Hole.io",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Identity V",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Indus Battle Royale",
+   "aliases": [
+    "Indus"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Into the Dead",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "King of Crabs",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LifeAfter",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Metal Gear",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Metal Gear Solid Mobile",
+   "aliases": [
+    "Metal Gear Solid"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Minecraft Earth",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Minecraft: Story Mode",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Minigore",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Modern Combat 5: Blackout",
+   "aliases": [
+    "Modern Combat 5",
+    "Modern Combat"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "NEO Scavenger",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Naraka: Bladepoint Mobile",
+   "aliases": [
+    "Naraka: Bladepoint",
+    "Naraka",
+    "Naraka Mobile"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "New State Mobile",
+   "aliases": [
+    "PUBG: New State"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Once Human",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "One Hour One Life",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Organ Trail",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Pixel Gun 3D",
+   "aliases": [
+    "Pixel Gun"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Radiation Island",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Resident Evil 2",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Resident Evil 4",
+   "aliases": [
+    "RE4"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Return to Mysterious Island",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Rules of Survival",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ScarFall",
+   "aliases": [
+    "ScarFall - The Royale Combat"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Snaky Cat",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sonic Rumble Party",
+   "aliases": [
+    "Sonic Rumble"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Subnautica",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Subnautica: Below Zero",
+   "aliases": [
+    "Below Zero"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Surviv.io",
+   "aliases": [
+    "Surviv"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Survivalcraft",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Terraria",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "The Blockheads",
+   "aliases": [
+    "Blockheads"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "The Oregon Trail",
+   "aliases": [
+    "Oregon Trail"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "The Sims 2: Castaway",
+   "aliases": [
+    "Sims 2 Castaway"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "This War of Mine",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Tomb Raider",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Trap Adventure 2",
+   "aliases": [
+    "Trap Adventure"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Undawn",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "White Day: A Labyrinth Named School",
+   "aliases": [
+    "White Day"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Zombie Highway",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ZombsRoyale.io",
+   "aliases": [
+    "ZombsRoyale",
+    "Zombs Royale"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "BTS World",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Balatro",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Call of Duty 4: Modern Warfare",
+   "aliases": [
+    "Call of Duty 4",
+    "COD4"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Cannon Fodder",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Death Stranding",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Genshin Impact",
+   "aliases": [
+    "Genshin"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Golden Axe",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Grand Theft Auto III",
+   "aliases": [
+    "GTA III",
+    "GTA 3"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Grand Theft Auto: San Andreas",
+   "aliases": [
+    "GTA San Andreas",
+    "San Andreas"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Grand Theft Auto: Vice City",
+   "aliases": [
+    "GTA Vice City",
+    "Vice City"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Hades",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Hitman: World of Assassination",
+   "aliases": [
+    "Hitman 3",
+    "Hitman World of Assassination"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Lego Builder's Journey",
+   "aliases": [
+    "Builder's Journey"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Life Is Strange",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Mega Man",
+   "aliases": [
+    "Mega Man Mobile"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Out Run",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Pokémon Go",
+   "aliases": [
+    "Pokemon Go"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Pro Evolution Soccer",
+   "aliases": [
+    "PES",
+    "PES 2018 Mobile",
+    "eFootball"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Rainbow Islands",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Resident Evil Village",
+   "aliases": [
+    "RE Village"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Return to Monkey Island",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Sensible Soccer",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sonic the Hedgehog",
+   "aliases": [
+    "Sonic 1",
+    "Sonic"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Sonic the Hedgehog 2",
+   "aliases": [
+    "Sonic 2"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Star Wars: Knights of the Old Republic",
+   "aliases": [
+    "KOTOR",
+    "Knights of the Old Republic"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Street Fighter II",
+   "aliases": [
+    "Street Fighter 2"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "The Lord of the Rings: The Two Towers",
+   "aliases": [
+    "The Two Towers"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "The Secret of Monkey Island",
+   "aliases": [
+    "Monkey Island",
+    "Secret of Monkey Island"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Valorant Mobile",
+   "aliases": [
+    "Valorant"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Vampire Survivors",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Subway Surfers",
+   "aliases": [
+    "Subway Surfer"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Candy Crush Saga",
+   "aliases": [
+    "Candy Crush"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "My Talking Tom",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Hill Climb Racing",
+   "aliases": [
+    "Hill Climb"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Ludo King",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Roblox",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Pou",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Temple Run 2",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Clash of Clans",
+   "aliases": [
+    "CoC"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "8 Ball Pool",
+   "aliases": [
+    "Eight Ball Pool"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "My Talking Angela",
+   "aliases": [
+    "Talking Angela"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Temple Run",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Zombie Tsunami",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Sniper 3D",
+   "aliases": [
+    "Sniper 3D Assassin"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Fruit Ninja",
+   "aliases": [
+    "Fruit Ninja Classic"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Slither.io",
+   "aliases": [
+    "Slitherio"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Worms Zone.io",
+   "aliases": [
+    "Worms Zone"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "My Talking Tom 2",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Minion Rush",
+   "aliases": [
+    "Despicable Me: Minion Rush"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Mobile Legends: Bang Bang",
+   "aliases": [
+    "Mobile Legends",
+    "MLBB"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Magic Tiles 3",
+   "aliases": [
+    "Magic Tiles"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Talking Tom Cat",
+   "aliases": [
+    "Talking Tom"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Talking Tom Gold Run",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Dr. Driving",
+   "aliases": [
+    "Dr Driving"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Tiles Hop: EDM Rush",
+   "aliases": [
+    "Tiles Hop"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Traffic Rider",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Candy Crush Soda Saga",
+   "aliases": [
+    "Candy Crush Soda"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "My Talking Tom Friends",
+   "aliases": [
+    "Talking Tom Friends"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Brawl Stars",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Geometry Dash",
+   "aliases": [
+    "Geometry Dash Lite"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Hitman Sniper",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Stickman Legends",
+   "aliases": [
+    "Stickman Legends Offline Games"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Shadow of Death: Dark Knight",
+   "aliases": [
+    "Shadow of Death"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Evertale",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Shadow Knight: Ninja Fighting",
+   "aliases": [
+    "Shadow Knight"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Live or Die: Survival",
+   "aliases": [
+    "Live or Die: Survival Pro"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "True Skate",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "League of Stickman",
+   "aliases": [
+    "League of Stickman 2020"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Monument Valley",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "RFS - Real Flight Simulator",
+   "aliases": [
+    "Real Flight Simulator",
+    "RFS"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Bloons TD 6",
+   "aliases": [
+    "BTD6",
+    "Bloons Tower Defense 6"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Empire Warrior: Tower Defense",
+   "aliases": [
+    "Empire Warrior"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Zombie Age 3",
+   "aliases": [
+    "Zombie Age 3 Premium: Survival"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mini World",
+   "aliases": [
+    "Mini World: Block Art"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Dragon Ball Z: Dokkan Battle",
+   "aliases": [
+    "Dokkan Battle",
+    "Dokkan"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Sonic Dash",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Helix Jump",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Gardenscapes",
+   "aliases": [
+    "Gardenscapes: New Acres"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Homescapes",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Super Mario Run",
+   "aliases": [
+    "Mario Run"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Township",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Knives Out",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Angry Birds 2",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Honor of Kings",
+   "aliases": [
+    "Arena of Valor",
+    "King of Glory"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "QQ Speed Mobile",
+   "aliases": [
+    "Speed Drifters",
+    "Garena Speed Drifters",
+    "QQ Speed"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Rise Up",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "War Robots",
+   "aliases": [
+    "Walking War Robots"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Mario Kart Tour",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Ice Age Village",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "EA Sports FC Mobile",
+   "aliases": [
+    "FIFA Mobile",
+    "EA FC Mobile",
+    "FC Mobile"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Tiao Yi Tiao",
+   "aliases": [
+    "Jump Jump",
+    "跳一跳"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Drag Racing",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Junior Three Kingdoms",
+   "aliases": [
+    "Young Three Kingdoms"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "One Piece Treasure Cruise",
+   "aliases": [
+    "Treasure Cruise"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "White Cat Project",
+   "aliases": [
+    "Shironeko Project"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Love Nikki-Dress Up Queen",
+   "aliases": [
+    "Love Nikki"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Mr Love: Queen's Choice",
+   "aliases": [
+    "Love and Producer"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "The Battle Cats",
+   "aliases": [
+    "Battle Cats"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Disney Tsum Tsum",
+   "aliases": [
+    "Tsum Tsum",
+    "LINE: Disney Tsum Tsum"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Puzzle & Dragons",
+   "aliases": [
+    "Puzzle and Dragons",
+    "PAD",
+    "PazuDora"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "The Simpsons: Tapped Out",
+   "aliases": [
+    "Tapped Out"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Marvel: Avengers Alliance",
+   "aliases": [
+    "Avengers Alliance"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Angry Birds Friends",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Seven Knights",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Fate/Grand Order",
+   "aliases": [
+    "FGO",
+    "Fate Grand Order"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Gods of Boom",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Final Fantasy XV: A New Empire",
+   "aliases": [
+    "A New Empire"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Clash Royale",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Flappy Bird",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "LINE Rangers",
+   "aliases": [],
+   "judge": "heisenbug"
+  }
+ ]
+}

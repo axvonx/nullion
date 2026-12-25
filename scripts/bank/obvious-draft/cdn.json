@@ -1,0 +1,140 @@
+[
+ {
+  "name": "Cloudflare",
+  "aliases": [
+   "CF",
+   "Cloudflare CDN"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Akamai",
+  "aliases": [
+   "Akamai Technologies",
+   "Akamai CDN"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Fastly",
+  "aliases": [
+   "Fastly CDN"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Bunny.net",
+  "aliases": [
+   "Bunny CDN",
+   "BunnyCDN",
+   "Bunny"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "KeyCDN",
+  "aliases": [
+   "Key CDN"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "StackPath",
+  "aliases": [
+   "Stack Path"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "MaxCDN",
+  "aliases": [
+   "Max CDN",
+   "NetDNA"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Limelight",
+  "aliases": [
+   "Limelight Networks",
+   "Edgio"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Amazon CloudFront",
+  "aliases": [
+   "CloudFront",
+   "AWS CloudFront",
+   "Cloud Front"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Azure CDN",
+  "aliases": [
+   "Microsoft Azure CDN",
+   "Azure Content Delivery Network"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Google Cloud CDN",
+  "aliases": [
+   "GCP CDN",
+   "Cloud CDN",
+   "Google CDN"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "jsDelivr",
+  "aliases": [
+   "JS Delivr",
+   "js delivr"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "cdnjs",
+  "aliases": [
+   "cdn js",
+   "CDNJS"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "unpkg",
+  "aliases": [
+   "UNPKG"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Google Hosted Libraries",
+  "aliases": [
+   "Google Libraries API",
+   "Google CDN libraries",
+   "ajax.googleapis.com"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "BootstrapCDN",
+  "aliases": [
+   "Bootstrap CDN"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Netflix Open Connect",
+  "aliases": [
+   "Open Connect",
+   "Netflix",
+   "Netflix CDN",
+   "Netflix OCA",
+   "Open Connect Appliance"
+  ],
+  "tier": "npe"
+ }
+]

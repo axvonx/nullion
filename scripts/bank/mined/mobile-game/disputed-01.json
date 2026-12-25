@@ -1,0 +1,428 @@
+[
+ {
+  "n": 1,
+  "name": "Island Saver",
+  "a": null,
+  "b": {
+   "name": "Island Saver",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "Island Saver (Wikipedia Category:Free-to-play video games (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 2,
+  "name": "Lady Popular",
+  "a": null,
+  "b": {
+   "name": "Lady Popular",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "Lady Popular (Wikipedia Category:Free-to-play video games (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 3,
+  "name": "Maguss",
+  "a": null,
+  "b": {
+   "name": "Maguss",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "Maguss (Wikipedia Category:Free-to-play video games (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 4,
+  "name": "Omega Strikers",
+  "a": null,
+  "b": {
+   "name": "Omega Strikers",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "Omega Strikers (Wikipedia Category:Free-to-play video games (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 5,
+  "name": "Pokémon TCG Online",
+  "a": null,
+  "b": {
+   "name": "Pokémon TCG Online",
+   "judge": "race",
+   "aliases": [],
+   "evidence": "Pokémon TCG Online (Wikipedia Category:Free-to-play video games (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 6,
+  "name": "Pretty Pet Salon",
+  "a": null,
+  "b": {
+   "name": "Pretty Pet Salon",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "Pretty Pet Salon (Wikipedia Category:Free-to-play video games (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 7,
+  "name": "Rise of Mana",
+  "a": null,
+  "b": {
+   "name": "Rise of Mana",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "Rise of Mana (Wikipedia Category:Free-to-play video games (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 8,
+  "name": "Battlegrounds Mobile India",
+  "a": null,
+  "b": {
+   "name": "Battlegrounds Mobile India",
+   "aliases": [
+    "BGMI"
+   ],
+   "judge": "race",
+   "evidence": "Battlegrounds Mobile India (Wikipedia Category:Esports games (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 9,
+  "name": "Disney Dreamlight Valley",
+  "a": null,
+  "b": {
+   "name": "Disney Dreamlight Valley",
+   "judge": "race",
+   "aliases": [],
+   "evidence": "Disney Dreamlight Valley (Wikipedia Category:Video games with cross-platform play (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 10,
+  "name": "Garou: Mark of the Wolves",
+  "a": null,
+  "b": {
+   "name": "Garou: Mark of the Wolves",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "Garou: Mark of the Wolves (Wikipedia Category:Video games with cross-platform play (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 11,
+  "name": "Rayman 3",
+  "a": null,
+  "b": {
+   "name": "Rayman 3",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "Rayman 3: Hoodlum Havoc (Wikipedia Category:Video games with cross-platform play (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 12,
+  "name": "Risk of Rain",
+  "a": null,
+  "b": {
+   "name": "Risk of Rain",
+   "judge": "race",
+   "aliases": [],
+   "evidence": "Risk of Rain (Wikipedia Category:Video games with cross-platform play (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 13,
+  "name": "Tiger Woods PGA Tour 2004",
+  "a": null,
+  "b": {
+   "name": "Tiger Woods PGA Tour 2004",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "Tiger Woods PGA Tour 2004 (Wikipedia Category:Video games with cross-platform play (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 14,
+  "name": "Splinter Cell: Chaos Theory",
+  "a": null,
+  "b": {
+   "name": "Splinter Cell: Chaos Theory",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "Tom Clancy's Splinter Cell: Chaos Theory (Wikipedia Category:Video games with cross-platform play (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 15,
+  "name": "Splinter Cell: Pandora Tomorrow",
+  "a": null,
+  "b": {
+   "name": "Splinter Cell: Pandora Tomorrow",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "Tom Clancy's Splinter Cell: Pandora Tomorrow (Wikipedia Category:Video games with cross-platform play (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 16,
+  "name": "Battlegrounds Mobile India",
+  "a": {
+   "name": "Battlegrounds Mobile India",
+   "aliases": [
+    "BGMI"
+   ],
+   "judge": "leak",
+   "evidence": "Battlegrounds Mobile India (Wikipedia Category:Survival video games (article titles))"
+  },
+  "b": {
+   "name": "PUBG Mobile",
+   "aliases": [
+    "PUBG",
+    "PUBG: Battlegrounds",
+    "Battlegrounds Mobile India",
+    "BGMI"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Battlegrounds Mobile India (Wikipedia Category:Survival video games (article titles))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 17,
+  "name": "Out There",
+  "a": {
+   "name": "Out There",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Out There (video game) (Wikipedia Category:Survival video games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 18,
+  "name": "PUBG Mobile",
+  "a": {
+   "name": "PUBG Mobile",
+   "aliases": [
+    "PUBG",
+    "PUBG: Battlegrounds",
+    "PlayerUnknown's Battlegrounds"
+   ],
+   "judge": "off-by-one",
+   "evidence": "PUBG (franchise) (Wikipedia Category:Survival video games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 19,
+  "name": "Sheltered",
+  "a": {
+   "name": "Sheltered",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Sheltered (video game) (Wikipedia Category:Survival video games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 20,
+  "name": "Survival Island 3",
+  "a": {
+   "name": "Survival Island 3",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Survival Island 3 (Wikipedia Category:Survival video games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 21,
+  "name": "The Survivalists",
+  "a": {
+   "name": "The Survivalists",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "The Survivalists (Wikipedia Category:Survival video games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 22,
+  "name": "Quake",
+  "a": {
+   "name": "Quake",
+   "aliases": [
+    "Quake Mobile"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Quake (video game) (Wikipedia Category:Golden Joystick Award winners (article titles))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 23,
+  "name": "Black Desert Mobile",
+  "a": null,
+  "b": {
+   "name": "Black Desert Mobile",
+   "aliases": [
+    "Black Desert Online",
+    "Black Desert"
+   ],
+   "judge": "race",
+   "evidence": "Black Desert Online (Wikipedia Category:Video games with customizable avatars (article titles))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 24,
+  "name": "Final Fantasy XIV Mobile",
+  "a": null,
+  "b": {
+   "name": "Final Fantasy XIV Mobile",
+   "aliases": [
+    "Final Fantasy XIV",
+    "FFXIV"
+   ],
+   "judge": "race",
+   "evidence": "Final Fantasy XIV (Wikipedia Category:Video games with customizable avatars (article titles))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 25,
+  "name": "The Godfather",
+  "a": null,
+  "b": {
+   "name": "The Godfather",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "The Godfather (2006 video game) (Wikipedia Category:Video games with customizable avatars (article titles))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 26,
+  "name": "Cattails",
+  "a": null,
+  "b": {
+   "name": "Cattails",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Cattails (video game) (Wikipedia Category:Survival video games (article titles))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 27,
+  "name": "Metal Gear 2: Solid Snake",
+  "a": null,
+  "b": {
+   "name": "Metal Gear 2: Solid Snake",
+   "aliases": [
+    "Metal Gear 2"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Metal Gear 2: Solid Snake (Wikipedia Category:Survival video games (article titles))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 28,
+  "name": "Resident Evil 3",
+  "a": null,
+  "b": {
+   "name": "Resident Evil 3",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Resident Evil 3 (2020 video game) (Wikipedia Category:Survival video games (article titles))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 29,
+  "name": "Cocoon",
+  "a": null,
+  "b": {
+   "name": "Cocoon",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Cocoon (video game) (Wikipedia Category:Golden Joystick Award winners (article titles))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 30,
+  "name": "Cult of the Lamb",
+  "a": null,
+  "b": {
+   "name": "Cult of the Lamb",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Cult of the Lamb (Wikipedia Category:Golden Joystick Award winners (article titles))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 31,
+  "name": "Death's Door",
+  "a": null,
+  "b": {
+   "name": "Death's Door",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Death's Door (video game) (Wikipedia Category:Golden Joystick Award winners (article titles))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 32,
+  "name": "Manic Miner",
+  "a": null,
+  "b": {
+   "name": "Manic Miner",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Manic Miner (Wikipedia Category:Golden Joystick Award winners (article titles))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 33,
+  "name": "The Lords of Midnight",
+  "a": null,
+  "b": {
+   "name": "The Lords of Midnight",
+   "aliases": [
+    "Lords of Midnight"
+   ],
+   "judge": "heisenbug",
+   "evidence": "The Lords of Midnight (Wikipedia Category:Golden Joystick Award winners (article titles))"
+  },
+  "batch": "batch-02.txt"
+ }
+]

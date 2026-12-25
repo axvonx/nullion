@@ -1,20 +1,18 @@
 # Head-recall probe: cs-book (Name a famous book about computer science or programming)
 
-Head (34 probe answers with >= 1000 monthly Wikipedia views; probe written by claude-sonnet-5-5): 68% playable, bar 80%. All depths: 72 of 146 real probe answers are playable (49%); 74 only in the Inbox; 0 new ones added to the Inbox (1 more the judge was unsure of, not counted); 19 probe answers judged not members (out of scope or not real).
+Head (34 probe answers with >= 1000 monthly Wikipedia views; probe written by claude-sonnet-5-5): 74% playable, bar 80%. All depths: 84 of 154 real probe answers are playable (55%); 69 only in the Inbox; 1 new ones added to the Inbox (2 more the judge was unsure of, not counted); 10 probe answers judged not members (out of scope or not real).
 
 ## Misses by sub-kind
-- AI and other CS field books: Pattern Recognition and Machine Learning, The Elements of Statistical Learning, Superintelligence, Reinforcement Learning: An Introduction, Computers and Thought, Computer Vision: Algorithms and Applications, What Computers Can't Do, Computer Power and Human Reason, Cybernetics: Or Control and Communication in the Animal and the Machine, Gödel's Proof
-- explanatory books on computing: The Nature of Code, The Elements of Computing Systems, Algorithms to Live By, Computer Lib/Dream Machines, The Computer and the Brain, Fluid Concepts and Creative Analogies, The Soul of a New Machine, But How Do It Know?, The Annotated C# Standard, Turing's Cathedral, The Mind's I, I Am a Strange Loop, The Cuckoo's Egg
+- AI and other CS field books: Pattern Recognition and Machine Learning, The Elements of Statistical Learning, Reinforcement Learning: An Introduction, Computers and Thought, Computer Vision: Algorithms and Applications, What Computers Can't Do, Gödel's Proof
+- explanatory books on computing: But How Do It Know?, The Nature of Code, The Annotated C# Standard, The Soul of a New Machine, Turing's Cathedral, The Mind's I, I Am a Strange Loop, The Cuckoo's Egg
 - programming craft and software design: Patterns of Enterprise Application Architecture, Extreme Programming Explained, Software Tools, Structured Design, Writing Solid Code, A Philosophy of Software Design, The Art of Readable Code, Software Craftsmanship, Pattern Languages of Program Design, Smalltalk Best Practice Patterns, Effective C++, Expert C Programming, Structured Programming
 - programming languages: JavaScript: The Definitive Guide, Learning Python, The Java Programming Language, The Go Programming Language, The Little Schemer, Learn You a Haskell for Great Good!, Land of Lisp, Programming in Lua, Programming in Scala, Programming Language Pragmatics, Fluent Python, Python Crash Course, Automate the Boring Stuff with Python, Eloquent JavaScript, You Don't Know JS
-- software engineering and projects: Rapid Development, Accelerate, The DevOps Handbook, Site Reliability Engineering, Continuous Delivery, Release It!, Agile Software Development, Principles, Patterns, and Practices, Software Engineering: A Practitioner's Approach, Facts and Fallacies of Software Engineering, The Psychology of Computer Programming, Software Architecture in Practice, The Design of Everyday Things, Software Engineering, The Unicorn Project, Agile Estimating and Planning, User Stories Applied, Scrum: The Art of Doing Twice the Work in Half the Time, Lean Software Development, Software Estimation: Demystifying the Black Art, The Lean Startup, Building Microservices, Code and Other Laws of Cyberspace
-- systems textbooks: Computer Networks, Engineering a Compiler, Modern Compiler Implementation in ML, Advanced Compiler Design and Implementation, Computer Networking: A Top-Down Approach, Structured Computer Organization, The Design of the UNIX Operating System, The Design and Implementation of the FreeBSD Operating System, Linux Device Drivers, Understanding the Linux Kernel, Operating Systems: Three Easy Pieces, Windows Internals
-- theory, algorithms and foundations: A Discipline of Programming, The Science of Programming, The Annotated Turing, Data Structures and Algorithms, The Design and Analysis of Computer Algorithms, Information Theory, Inference, and Learning Algorithms, Purely Functional Data Structures, Computability and Logic, Algorithms
+- software engineering and projects: Rapid Development, Accelerate, The DevOps Handbook, Site Reliability Engineering, Continuous Delivery, Release It!, Agile Software Development, Principles, Patterns, and Practices, Software Engineering: A Practitioner's Approach, Facts and Fallacies of Software Engineering, The Psychology of Computer Programming, Agile Estimating and Planning, User Stories Applied, Software Estimation: Demystifying the Black Art, Software Architecture in Practice, Building Microservices, The Design of Everyday Things, Software Engineering, The Unicorn Project, Scrum: The Art of Doing Twice the Work in Half the Time, The Lean Startup, Code and Other Laws of Cyberspace
+- systems textbooks: Computer Networks, Engineering a Compiler, Modern Compiler Implementation in ML, Advanced Compiler Design and Implementation, Computer Networking: A Top-Down Approach, Structured Computer Organization, The Design and Implementation of the FreeBSD Operating System, Linux Device Drivers, Understanding the Linux Kernel, Operating Systems: Three Easy Pieces, Windows Internals
+- theory, algorithms and foundations: The Science of Programming, Data Structures and Algorithms, The Design and Analysis of Computer Algorithms, Information Theory, Inference, and Learning Algorithms, Purely Functional Data Structures, Computability and Logic, Algorithms
 
 ## Inbox only (rejected in play until promoted)
-- A Discipline of Programming
 - The Science of Programming
-- The Annotated Turing
 - Data Structures and Algorithms
 - The Design and Analysis of Computer Algorithms
 - Information Theory, Inference, and Learning Algorithms
@@ -26,7 +24,6 @@ Head (34 probe answers with >= 1000 monthly Wikipedia views; probe written by cl
 - Advanced Compiler Design and Implementation
 - Computer Networking: A Top-Down Approach
 - Structured Computer Organization
-- The Design of the UNIX Operating System
 - The Design and Implementation of the FreeBSD Operating System
 - Linux Device Drivers
 - Understanding the Linux Kernel
@@ -34,13 +31,10 @@ Head (34 probe answers with >= 1000 monthly Wikipedia views; probe written by cl
 - Windows Internals
 - Pattern Recognition and Machine Learning
 - The Elements of Statistical Learning
-- Superintelligence
 - Reinforcement Learning: An Introduction
 - Computers and Thought
 - Computer Vision: Algorithms and Applications
 - What Computers Can't Do
-- Computer Power and Human Reason
-- Cybernetics: Or Control and Communication in the Animal and the Machine
 - JavaScript: The Definitive Guide
 - Learning Python
 - The Java Programming Language
@@ -79,35 +73,29 @@ Head (34 probe answers with >= 1000 monthly Wikipedia views; probe written by cl
 - Software Engineering: A Practitioner's Approach
 - Facts and Fallacies of Software Engineering
 - The Psychology of Computer Programming
+- Agile Estimating and Planning
+- User Stories Applied
+- Software Estimation: Demystifying the Black Art
 - Software Architecture in Practice
+- Building Microservices
+- But How Do It Know?
 - The Nature of Code
-- The Elements of Computing Systems
-- Algorithms to Live By
-- Computer Lib/Dream Machines
-- The Computer and the Brain
-- Fluid Concepts and Creative Analogies
+- The Annotated C# Standard
 
 ## Judged
-- Algorithms (×1): not an answer: A bare topic, which the scope rules out, and the books sharing the title have no known article of their own.
+- Algorithms (×1): **to the Inbox** as Algorithms (leak): Algorithms by Sedgewick and Wayne is a published textbook with its own Wikipedia article under that title, so this reads as a book title, not just the topic.
 - Gödel's Proof (×1): not an answer: Nagel and Newman's book is about mathematical logic, not computer science or programming.
-- The Design of Everyday Things (×1): not an answer: It is about product design and cognitive psychology, not computing.
-- Software Engineering (×1): not an answer: A bare topic, which the scope rules out.
-- The Unicorn Project (×1): not an answer: It is a novel, which the scope rules out.
-- Agile Estimating and Planning (×1): not an answer: Mike Cohn's book has no known Wikipedia article of its own.
-- User Stories Applied (×1): not an answer: Mike Cohn's book has no known Wikipedia article of its own.
-- Scrum: The Art of Doing Twice the Work in Half the Time (×1): not an answer: It is a general management book with no known article of its own.
-- Lean Software Development (×1): not an answer: The known article covers the methodology, not the Poppendiecks' book.
-- Software Estimation: Demystifying the Black Art (×1): not an answer: McConnell's book has no known Wikipedia article of its own.
-- The Lean Startup (×1): not an answer: It is about entrepreneurship, not computer science or programming.
-- Building Microservices (×1): not an answer: Sam Newman's book has no known Wikipedia article of its own.
-- Code and Other Laws of Cyberspace (×1): not an answer: Lessig's book is about law and internet regulation, not computer science.
-- The Soul of a New Machine (×1): not an answer: The scope explicitly rules it out as journalism.
-- But How Do It Know? (×1): **to the Inbox** (judge unsure) as But How Do It Know? (heisenbug): J. Clark Scott's book explains how computers work, but I cannot confirm it has its own article.
-- The Annotated C# Standard (×1): not an answer: It has no known Wikipedia article of its own.
-- Turing's Cathedral (×1): not an answer: It is a history of people and early computing, which the scope rules out.
-- The Mind's I (×1): not an answer: It is an anthology on philosophy of mind, not a computer science book.
-- I Am a Strange Loop (×1): not an answer: It is about consciousness and the self, not computer science.
-- The Cuckoo's Egg (×1): not an answer: The scope explicitly rules it out as memoir.
+- The Design of Everyday Things (×1): not an answer: Norman's book is about general product design and cognitive psychology, not computing.
+- Software Engineering (×1): **to the Inbox** (judge unsure) as Software Engineering (race): This is a bare topic as typed, though Sommerville's textbook has that title and I cannot confirm it has its own article.
+- The Unicorn Project (×1): not an answer: It is a novel, which the scope excludes.
+- Scrum: The Art of Doing Twice the Work in Half the Time (×1): **to the Inbox** (judge unsure) as Scrum: The Art of Doing Twice the Work in Half the Time (heisenbug): Sutherland's book is largely a general management book, and I cannot confirm it has its own article.
+- The Lean Startup (×1): not an answer: It is a business and entrepreneurship book, not a computing one.
+- Code and Other Laws of Cyberspace (×1): not an answer: Lessig's book is about law and internet regulation, not computer science or programming.
+- The Soul of a New Machine (×1): not an answer: The scope explicitly excludes it as narrative journalism.
+- Turing's Cathedral (×1): not an answer: Dyson's book is a history of people and early computing, which the scope excludes.
+- The Mind's I (×1): not an answer: Hofstadter and Dennett's anthology is about philosophy of mind, not computer science or programming.
+- I Am a Strange Loop (×1): not an answer: It is about consciousness and the self, not computer science or programming.
+- The Cuckoo's Egg (×1): not an answer: The scope explicitly excludes it as memoir.
 
 ## Covered
 - The Art of Computer Programming
@@ -121,8 +109,10 @@ Head (34 probe answers with >= 1000 monthly Wikipedia views; probe written by cl
 - Computers and Intractability
 - Hacker's Delight
 - Algorithms + Data Structures = Programs
+- A Discipline of Programming
 - Types and Programming Languages
 - Introduction to Automata Theory, Languages, and Computation
+- The Annotated Turing
 - The Emperor's New Mind
 - Operating System Concepts
 - Modern Operating Systems
@@ -131,15 +121,19 @@ Head (34 probe answers with >= 1000 monthly Wikipedia views; probe written by cl
 - Computer Architecture: A Quantitative Approach
 - Computer Systems: A Programmer's Perspective
 - Operating Systems: Design and Implementation
+- The Design of the UNIX Operating System
 - Lions' Commentary on UNIX 6th Edition
 - Advanced Programming in the Unix Environment
 - TCP/IP Illustrated
 - Artificial Intelligence: A Modern Approach
 - Perceptrons
 - Deep Learning
+- Superintelligence
 - The Society of Mind
+- Computer Power and Human Reason
 - Life 3.0
 - Human Compatible
+- Cybernetics: Or Control and Communication in the Animal and the Machine
 - The C Programming Language
 - Programming Perl
 - The C++ Programming Language
@@ -176,9 +170,15 @@ Head (34 probe answers with >= 1000 monthly Wikipedia views; probe written by cl
 - Peopleware
 - The Cathedral and the Bazaar
 - Death March
+- Lean Software Development
 - Programming the Universe
 - Code: The Hidden Language of Computer Hardware and Software
 - Gödel, Escher, Bach: An Eternal Golden Braid
+- The Elements of Computing Systems
+- Algorithms to Live By
 - The Pattern on the Stone
 - The Information
 - The New Hacker's Dictionary
+- Computer Lib/Dream Machines
+- The Computer and the Brain
+- Fluid Concepts and Creative Analogies

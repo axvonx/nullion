@@ -1,0 +1,1352 @@
+{
+ "subkinds": [
+  {
+   "name": "consumer and desktop software makers",
+   "answers": [
+    {
+     "name": "Microsoft",
+     "aliases": [
+      "MS",
+      "Microsoft Corporation",
+      "Micro-soft"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Adobe",
+     "aliases": [
+      "Adobe Systems",
+      "Adobe Inc"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Lotus",
+     "aliases": [
+      "Lotus Development",
+      "Lotus Development Corporation"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Corel",
+     "aliases": [
+      "Corel Corporation",
+      "Corel Corp"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Symantec",
+     "aliases": [
+      "Symantec Corporation"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "WordPerfect Corporation",
+     "aliases": [
+      "WordPerfect",
+      "Satellite Software International"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Intuit",
+     "aliases": [
+      "Intuit Inc"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "McAfee",
+     "aliases": [
+      "Network Associates",
+      "McAfee Associates"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Norton",
+     "aliases": [
+      "Norton Utilities",
+      "Peter Norton Computing"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Autodesk",
+     "aliases": [
+      "Autodesk Inc"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Avast",
+     "aliases": [
+      "Avast Software",
+      "Alwil Software"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Kaspersky",
+     "aliases": [
+      "Kaspersky Lab"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Dropbox",
+     "aliases": [
+      "Dropbox Inc"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Nuance",
+     "aliases": [
+      "Nuance Communications",
+      "ScanSoft"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Ashton-Tate",
+     "aliases": [
+      "Ashton Tate"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "VisiCorp",
+     "aliases": [
+      "Personal Software",
+      "Software Arts"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Quarterdeck",
+     "aliases": [
+      "Quarterdeck Office Systems"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "MicroPro",
+     "aliases": [
+      "MicroPro International",
+      "WordStar International"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Software Publishing Corporation",
+     "aliases": [
+      "Software Publishing Corp",
+      "SPC"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Broderbund Software",
+     "aliases": [
+      "Broderbund"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Spinnaker Software",
+     "aliases": [
+      "Spinnaker"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Central Point Software",
+     "aliases": [
+      "Central Point",
+      "PC Tools"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Fifth Generation Systems",
+     "aliases": [
+      "Fifth Generation"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Xtree Company",
+     "aliases": [
+      "XTree",
+      "Executive Systems"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Roxio",
+     "aliases": [
+      "Roxio Inc"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Macromedia",
+     "aliases": [
+      "Macromedia Inc"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Quark",
+     "aliases": [
+      "Quark Inc",
+      "QuarkXPress"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Aldus",
+     "aliases": [
+      "Aldus Corporation"
+     ],
+     "depth": "mid"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Software companies of the United States",
+     "why": "Broad list of US software firms"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Defunct software companies of the United States",
+     "why": "Defunct vendors like Ashton-Tate"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Software companies of Canada",
+     "why": "Corel and other Canadian makers"
+    }
+   ]
+  },
+  {
+   "name": "enterprise and business software vendors",
+   "answers": [
+    {
+     "name": "Oracle",
+     "aliases": [
+      "Oracle Corporation",
+      "Oracle Corp"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "SAP",
+     "aliases": [
+      "SAP SE",
+      "SAP AG"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Salesforce",
+     "aliases": [
+      "Salesforce.com",
+      "Salesforce Inc"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Atlassian",
+     "aliases": [
+      "Atlassian Corporation"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "VMware",
+     "aliases": [
+      "VMware Inc"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Workday",
+     "aliases": [
+      "Workday Inc"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "ServiceNow",
+     "aliases": [
+      "Service-now",
+      "ServiceNow Inc"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Snowflake",
+     "aliases": [
+      "Snowflake Inc"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Splunk",
+     "aliases": [
+      "Splunk Inc"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "PeopleSoft",
+     "aliases": [
+      "PeopleSoft Inc"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Siebel Systems",
+     "aliases": [
+      "Siebel"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Informatica",
+     "aliases": [
+      "Informatica Corporation"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Sybase",
+     "aliases": [
+      "Sybase Inc"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Informix",
+     "aliases": [
+      "Informix Software"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Veritas Software",
+     "aliases": [
+      "Veritas",
+      "VERITAS Software"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Citrix",
+     "aliases": [
+      "Citrix Systems"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Palantir",
+     "aliases": [
+      "Palantir Technologies"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Tableau",
+     "aliases": [
+      "Tableau Software"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "MongoDB",
+     "aliases": [
+      "MongoDB Inc",
+      "10gen"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "HubSpot",
+     "aliases": [
+      "HubSpot Inc"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Zoom",
+     "aliases": [
+      "Zoom Video Communications"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "BMC Software",
+     "aliases": [
+      "BMC"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Computer Associates",
+     "aliases": [
+      "CA Technologies",
+      "CA Inc",
+      "CA"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "JD Edwards",
+     "aliases": [
+      "J.D. Edwards",
+      "JDE"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Baan",
+     "aliases": [
+      "Baan Company"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Cognos",
+     "aliases": [
+      "Cognos Inc"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Business Objects",
+     "aliases": [
+      "BusinessObjects"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Tibco",
+     "aliases": [
+      "TIBCO Software"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Software AG",
+     "aliases": [
+      "Software AG Darmstadt"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Progress Software",
+     "aliases": [
+      "Progress"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "MicroStrategy",
+     "aliases": [
+      "Strategy Inc"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Teradata",
+     "aliases": [
+      "Teradata Corporation"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Great Plains Software",
+     "aliases": [
+      "Great Plains"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Enterprise software companies",
+     "why": "Enterprise vendors"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Customer relationship management software companies",
+     "why": "CRM vendors"
+    },
+    {
+     "kind": "wikilist",
+     "ref": "List of the largest software companies",
+     "why": "Ranked software vendors"
+    }
+   ]
+  },
+  {
+   "name": "developer tool vendors",
+   "answers": [
+    {
+     "name": "Borland",
+     "aliases": [
+      "Borland International",
+      "Inprise",
+      "Borland Software"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "JetBrains",
+     "aliases": [
+      "Jet Brains"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "GitLab",
+     "aliases": [
+      "GitLab Inc"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Docker",
+     "aliases": [
+      "Docker Inc",
+      "dotCloud"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "HashiCorp",
+     "aliases": [
+      "Hashicorp Inc"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Postman",
+     "aliases": [
+      "Postman Inc"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Sublime HQ",
+     "aliases": [
+      "Sublime Text"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Watcom",
+     "aliases": [
+      "Watcom International",
+      "Sybase Watcom"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Metrowerks",
+     "aliases": [
+      "Metrowerks Corporation",
+      "CodeWarrior"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Rational Software",
+     "aliases": [
+      "Rational",
+      "Rational Software Corporation"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Embarcadero",
+     "aliases": [
+      "Embarcadero Technologies"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Delphi Developers",
+     "aliases": [
+      "CodeGear"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Digitalk",
+     "aliases": [
+      "Digitalk Inc"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Symantec Think",
+     "aliases": [
+      "THINK Technologies",
+      "Lightspeed"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Lattice Inc",
+     "aliases": [
+      "Lattice C"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Microway",
+     "aliases": [
+      "Microway Inc",
+      "NDP Fortran"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Absoft",
+     "aliases": [
+      "Absoft Corporation"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Green Hills Software",
+     "aliases": [
+      "Green Hills"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Parasoft",
+     "aliases": [
+      "Parasoft Corporation"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Zortech",
+     "aliases": [
+      "Zortech Ltd"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Turbo Pascal",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "Macromedia Dev",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "Perforce",
+     "aliases": [
+      "Perforce Software"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Sonatype",
+     "aliases": [
+      "Sonatype Inc"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Telerik",
+     "aliases": [
+      "Telerik AD"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Zend",
+     "aliases": [
+      "Zend Technologies"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "ActiveState",
+     "aliases": [
+      "ActiveState Software"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Kodak",
+     "aliases": [],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Software development companies",
+     "why": "Dev tool firms"
+    },
+    {
+     "kind": "wikilist",
+     "ref": "Comparison of integrated development environments",
+     "why": "IDE vendors"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Compiler companies",
+     "why": "Compiler vendors"
+    }
+   ]
+  },
+  {
+   "name": "operating system, open-source and embedded software vendors",
+   "answers": [
+    {
+     "name": "Canonical",
+     "aliases": [
+      "Canonical Ltd",
+      "Ubuntu"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Red Hat",
+     "aliases": [
+      "RedHat",
+      "Red Hat Inc"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "SUSE",
+     "aliases": [
+      "Novell SUSE",
+      "SuSE Linux"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Novell",
+     "aliases": [
+      "Novell Inc",
+      "NetWare"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Mozilla",
+     "aliases": [
+      "Mozilla Corporation"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Digital Research",
+     "aliases": [
+      "DRI",
+      "Digital Research Inc"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Wind River",
+     "aliases": [
+      "Wind River Systems"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "QNX Software Systems",
+     "aliases": [
+      "QNX",
+      "Quantum Software Systems"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Be Inc",
+     "aliases": [
+      "Be Incorporated",
+      "BeOS"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Caldera",
+     "aliases": [
+      "Caldera Systems",
+      "SCO Group",
+      "Caldera International"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Santa Cruz Operation",
+     "aliases": [
+      "SCO",
+      "The Santa Cruz Operation"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Mandriva",
+     "aliases": [
+      "Mandrakesoft",
+      "Mandrake"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Xamarin",
+     "aliases": [
+      "Xamarin Inc"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "MontaVista",
+     "aliases": [
+      "MontaVista Software"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Lynx Software Technologies",
+     "aliases": [
+      "LynuxWorks",
+      "Lynx"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Mentor Graphics",
+     "aliases": [
+      "Mentor Embedded"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Enea",
+     "aliases": [
+      "Enea AB",
+      "OSE"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Express Logic",
+     "aliases": [
+      "ThreadX"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Microware Systems",
+     "aliases": [
+      "Microware",
+      "OS-9"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Accelerated Technology",
+     "aliases": [
+      "Nucleus"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Integrated Systems Inc",
+     "aliases": [
+      "pSOS",
+      "ISI"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Cygnus Solutions",
+     "aliases": [
+      "Cygnus Support",
+      "Cygnus"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "VA Linux",
+     "aliases": [
+      "VA Software",
+      "Andover.net"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Corel Linux",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "Turbolinux",
+     "aliases": [
+      "Turbolinux Inc"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Slackware Linux Inc",
+     "aliases": [
+      "Slackware"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Linuxcare",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "MySQL AB",
+     "aliases": [
+      "MySQL"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Sleepycat Software",
+     "aliases": [
+      "Sleepycat"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Trolltech",
+     "aliases": [
+      "Qt Company",
+      "The Qt Company"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Digital Research Europe",
+     "aliases": [],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Linux companies",
+     "why": "Linux and OS vendors"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Embedded systems",
+     "why": "Embedded related; verify members"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Open-source software companies",
+     "why": "Open-source vendors"
+    }
+   ]
+  },
+  {
+   "name": "game studios and publishers",
+   "answers": [
+    {
+     "name": "Electronic Arts",
+     "aliases": [
+      "EA",
+      "EA Games",
+      "EA Sports"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Activision",
+     "aliases": [
+      "Activision Blizzard",
+      "Activision Publishing"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Ubisoft",
+     "aliases": [
+      "Ubi Soft",
+      "Ubisoft Entertainment"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Blizzard",
+     "aliases": [
+      "Blizzard Entertainment",
+      "Blizzard Ent"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Valve",
+     "aliases": [
+      "Valve Corporation",
+      "Valve Software"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Infocom",
+     "aliases": [
+      "Infocom Inc"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Sega",
+     "aliases": [
+      "Sega Sammy",
+      "Sega Corporation"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Rockstar Games",
+     "aliases": [
+      "Rockstar",
+      "Rockstar North"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Take-Two Interactive",
+     "aliases": [
+      "Take-Two",
+      "Take 2",
+      "Take Two"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Epic Games",
+     "aliases": [
+      "Epic"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Bethesda",
+     "aliases": [
+      "Bethesda Softworks",
+      "Bethesda Game Studios"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "id Software",
+     "aliases": [
+      "id",
+      "iD Software"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Square Enix",
+     "aliases": [
+      "Squaresoft",
+      "Square",
+      "Enix"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Capcom",
+     "aliases": [
+      "Capcom Co"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Konami",
+     "aliases": [
+      "Konami Holdings"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Bandai Namco",
+     "aliases": [
+      "Namco",
+      "Bandai",
+      "Namco Bandai"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Sierra On-Line",
+     "aliases": [
+      "Sierra Entertainment",
+      "Sierra"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "LucasArts",
+     "aliases": [
+      "Lucasfilm Games"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Origin Systems",
+     "aliases": [
+      "Origin"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Westwood Studios",
+     "aliases": [
+      "Westwood"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Maxis",
+     "aliases": [
+      "Maxis Software"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Atari",
+     "aliases": [
+      "Atari Inc",
+      "Atari Games"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Brøderbund",
+     "aliases": [
+      "Broderbund",
+      "Brodebund"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "MicroProse",
+     "aliases": [
+      "Micro Prose"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Interplay",
+     "aliases": [
+      "Interplay Entertainment"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Bungie",
+     "aliases": [
+      "Bungie Studios"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "CD Projekt",
+     "aliases": [
+      "CD Projekt Red",
+      "CDPR"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Naughty Dog",
+     "aliases": [
+      "Naughty Dog Inc"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Mojang",
+     "aliases": [
+      "Mojang Studios",
+      "Mojang AB"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Riot Games",
+     "aliases": [
+      "Riot"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Gearbox Software",
+     "aliases": [
+      "Gearbox"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Looking Glass Studios",
+     "aliases": [
+      "Looking Glass",
+      "Blue Sky Productions"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Ion Storm",
+     "aliases": [
+      "Ion Storm Inc"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "3D Realms",
+     "aliases": [
+      "Apogee Software",
+      "Apogee"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Cinemaware",
+     "aliases": [
+      "Cinemaware Inc"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Magnetic Scrolls",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "Level 9",
+     "aliases": [
+      "Level 9 Computing"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Bullfrog Productions",
+     "aliases": [
+      "Bullfrog"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Psygnosis",
+     "aliases": [
+      "Psygnosis Ltd"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Ocean Software",
+     "aliases": [
+      "Ocean"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Ultimate Play the Game",
+     "aliases": [
+      "Ultimate",
+      "Rare"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Electronic Arts Victor",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "Accolade",
+     "aliases": [
+      "Accolade Inc"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Spectrum HoloByte",
+     "aliases": [
+      "Spectrum Holobyte"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Dynamix",
+     "aliases": [
+      "Dynamix Inc"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Sir-Tech",
+     "aliases": [
+      "Sir-Tech Software",
+      "Sirtech"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Papyrus Design Group",
+     "aliases": [
+      "Papyrus"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Cyan Worlds",
+     "aliases": [
+      "Cyan",
+      "Cyan Inc"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Video game publishers",
+     "why": "Publishers"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Video game companies of the United States",
+     "why": "US studios"
+    },
+    {
+     "kind": "wikilist",
+     "ref": "List of video game developers",
+     "why": "Developer list"
+    }
+   ]
+  }
+ ],
+ "writer": "claude-sonnet-5-5"
+}

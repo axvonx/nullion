@@ -1,0 +1,122 @@
+[
+ {
+  "name": "Axosoft",
+  "aliases": [
+   "OnTime"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Wunderlist",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "MetaTeam",
+  "aliases": [
+   "Altova MetaTeam"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Gitter",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "RationalPlan",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "PLANTA Project",
+  "aliases": [
+   "PLANTA"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "SOGo",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "phpGroupWare",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Cisco Webex Teams",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "NetPoint",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Symphony",
+  "aliases": [
+   "Symphony Communication"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Twproject",
+  "aliases": [
+   "Teamwork Open Source"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Zulip",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "OmniPlan",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Elium",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "LibrePlan",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "SAP StreamWork",
+  "aliases": [
+   "StreamWork"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "EGroupware",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Azure DevOps",
+  "aliases": [
+   "Azure DevOps Server",
+   "Team Foundation Server",
+   "Azure Boards",
+   "TFS",
+   "Microsoft Team Foundation Server",
+   "VSTS",
+   "Visual Studio Team Services"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "PHProjekt",
+  "aliases": [],
+  "tier": "Heisenbug"
+ }
+]

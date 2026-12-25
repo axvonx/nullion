@@ -1,0 +1,139 @@
+# Head-recall probe: mobile-game (Name a game that was released for phones (feature phone, iOS or Android), including ports)
+
+Head (66 probe answers with >= 1000 monthly Wikipedia views; probe written by claude-sonnet-5-5): 80% playable, bar 80%. All depths: 86 of 122 real probe answers are playable (70%); 36 only in the Inbox; 0 new ones added to the Inbox (0 more the judge was unsure of, not counted); 0 probe answers judged not members (out of scope or not real).
+
+## Misses by sub-kind
+- feature-phone and early mobile downloads: Gravity Defied, Ancient Empires, Great Big War Game, Bubble Bash
+- live-service mobile games: Rise of Kingdoms, Royal Match, Diablo Immortal, Arknights, Uma Musume Pretty Derby, Summoners War, Lords Mobile
+- mobile editions of franchises: Warcraft Rumble, Dr. Mario World
+- phone-first smartphone games: Tiny Wings, Infinity Blade, Alto's Adventure, Draw Something, Canabalt, Super Hexagon, Ridiculous Fishing, Superbrothers: Sword & Sworcery EP, Device 6, Zombies, Run!, Space Invaders Infinity Gene
+- ports and cross-platform releases: Chrono Trigger, Slay the Spire, Papers, Please, Limbo, Civilization VI, Assassin's Creed Mirage
+- preinstalled phone games: Rapid Roll, Snake Xenzia, Pairs, Bantumi, Link5, Snake III
+
+## Inbox only (rejected in play until promoted)
+- Rapid Roll
+- Snake Xenzia
+- Pairs
+- Bantumi
+- Link5
+- Snake III
+- Gravity Defied
+- Ancient Empires
+- Great Big War Game
+- Bubble Bash
+- Tiny Wings
+- Infinity Blade
+- Alto's Adventure
+- Draw Something
+- Canabalt
+- Super Hexagon
+- Ridiculous Fishing
+- Superbrothers: Sword & Sworcery EP
+- Device 6
+- Zombies, Run!
+- Space Invaders Infinity Gene
+- Rise of Kingdoms
+- Royal Match
+- Diablo Immortal
+- Arknights
+- Uma Musume Pretty Derby
+- Summoners War
+- Lords Mobile
+- Chrono Trigger
+- Slay the Spire
+- Papers, Please
+- Limbo
+- Civilization VI
+- Assassin's Creed Mirage
+- Warcraft Rumble
+- Dr. Mario World
+
+## Judged
+
+## Covered
+- Snake
+- Space Impact
+- Snake II
+- Bounce
+- Bounce Tales
+- Diamond Rush
+- Tower Bloxx
+- Brain Challenge
+- Asphalt: Urban GT
+- Doom RPG
+- Wolfenstein RPG
+- Pandemonium!
+- System Rush
+- Pocket Kingdom: Own the World
+- Angry Birds
+- Candy Crush Saga
+- Flappy Bird
+- Subway Surfers
+- Temple Run
+- Fruit Ninja
+- Clash of Clans
+- Doodle Jump
+- Cut the Rope
+- 2048
+- Plague Inc.
+- My Talking Tom
+- Jetpack Joyride
+- Monument Valley
+- Crossy Road
+- Hill Climb Racing
+- Geometry Dash
+- Words with Friends
+- Threes
+- Letterpress
+- Clash Royale
+- Brawl Stars
+- Genshin Impact
+- Honkai: Star Rail
+- Free Fire
+- Mobile Legends: Bang Bang
+- Honor of Kings
+- Marvel Snap
+- League of Legends: Wild Rift
+- Raid: Shadow Legends
+- Fate/Grand Order
+- Coin Master
+- Arena of Valor
+- Puzzle & Dragons
+- Monster Strike
+- Blue Archive
+- Azur Lane
+- Tetris
+- Among Us
+- Minecraft
+- Plants vs. Zombies
+- Fortnite
+- Roblox
+- Wordle
+- Stardew Valley
+- Terraria
+- Grand Theft Auto: San Andreas
+- Resident Evil 4
+- Pac-Man
+- Sonic the Hedgehog
+- Hearthstone
+- Balatro
+- Vampire Survivors
+- Alien: Isolation
+- Death Stranding
+- Pokémon Go
+- Call of Duty: Mobile
+- PUBG Mobile
+- Super Mario Run
+- Mario Kart Tour
+- Animal Crossing: Pocket Camp
+- Pokémon Unite
+- Pokémon TCG Pocket
+- Monster Hunter Now
+- Fallout Shelter
+- Fire Emblem Heroes
+- Harry Potter: Wizards Unite
+- Minecraft Earth
+- Apex Legends Mobile
+- Pikmin Bloom
+- The Simpsons: Tapped Out
+- Pokémon Masters EX

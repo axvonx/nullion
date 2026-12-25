@@ -1,0 +1,313 @@
+{
+ "mobile-game": [
+  {
+   "name": "Island Saver",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Released on iOS and Android",
+   "n": [
+    1
+   ]
+  },
+  {
+   "name": "Lady Popular",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Browser game with phone app",
+   "n": [
+    2
+   ]
+  },
+  {
+   "name": "Maguss",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Mobile spellcasting game",
+   "n": [
+    3
+   ]
+  },
+  {
+   "name": "Omega Strikers",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Had iOS and Android release",
+   "n": [
+    4
+   ]
+  },
+  {
+   "name": "Pokémon TCG Online",
+   "aliases": [
+    "Pokémon Trading Card Game Online"
+   ],
+   "judge": "race",
+   "why": "iPad and Android versions",
+   "n": [
+    5
+   ]
+  },
+  {
+   "name": "Pretty Pet Salon",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Released on iOS",
+   "n": [
+    6
+   ]
+  },
+  {
+   "name": "Rise of Mana",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "iOS and Android title",
+   "n": [
+    7
+   ]
+  },
+  {
+   "name": "PUBG Mobile",
+   "aliases": [
+    "PUBG",
+    "PUBG: Battlegrounds",
+    "PlayerUnknown's Battlegrounds",
+    "Battlegrounds Mobile India",
+    "BGMI"
+   ],
+   "judge": "off-by-one",
+   "why": "BGMI is its Indian edition",
+   "n": [
+    8,
+    16,
+    18
+   ]
+  },
+  {
+   "name": "Disney Dreamlight Valley",
+   "aliases": [],
+   "judge": "race",
+   "why": "Apple Arcade edition on iOS",
+   "n": [
+    9
+   ]
+  },
+  {
+   "name": "Garou: Mark of the Wolves",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Official iOS and Android port",
+   "n": [
+    10
+   ]
+  },
+  {
+   "name": "Rayman 3",
+   "aliases": [
+    "Rayman 3: Hoodlum Havoc"
+   ],
+   "judge": "heisenbug",
+   "why": "Gameloft phone version",
+   "n": [
+    11
+   ]
+  },
+  {
+   "name": "Risk of Rain",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "Mobile port recalled, unverified",
+   "n": [
+    12
+   ]
+  },
+  {
+   "name": "Tiger Woods PGA Tour 2004",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "N-Gage and phone versions",
+   "n": [
+    13
+   ]
+  },
+  {
+   "name": "Splinter Cell: Chaos Theory",
+   "aliases": [
+    "Tom Clancy's Splinter Cell: Chaos Theory"
+   ],
+   "judge": "heisenbug",
+   "why": "N-Gage and Java versions",
+   "n": [
+    14
+   ]
+  },
+  {
+   "name": "Splinter Cell: Pandora Tomorrow",
+   "aliases": [
+    "Tom Clancy's Splinter Cell: Pandora Tomorrow"
+   ],
+   "judge": "heisenbug",
+   "why": "Gameloft phone version",
+   "n": [
+    15
+   ]
+  },
+  {
+   "name": "Out There",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "iOS and Android release",
+   "n": [
+    17
+   ]
+  },
+  {
+   "name": "Sheltered",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Has mobile port",
+   "n": [
+    19
+   ]
+  },
+  {
+   "name": "Survival Island 3",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Phone survival game",
+   "n": [
+    20
+   ]
+  },
+  {
+   "name": "The Survivalists",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Apple Arcade release",
+   "n": [
+    21
+   ]
+  },
+  {
+   "name": "Quake",
+   "aliases": [
+    "Quake Mobile"
+   ],
+   "judge": "leak",
+   "why": "Official Quake Mobile port",
+   "n": [
+    22
+   ]
+  },
+  {
+   "name": "Black Desert Mobile",
+   "aliases": [
+    "Black Desert"
+   ],
+   "judge": "race",
+   "why": "Official mobile edition",
+   "n": [
+    23
+   ]
+  },
+  {
+   "name": "Final Fantasy XIV Mobile",
+   "aliases": [
+    "FFXIV Mobile"
+   ],
+   "judge": "race",
+   "why": "Mobile edition launched in China",
+   "n": [
+    24
+   ]
+  },
+  {
+   "name": "The Godfather",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Had a Java phone version",
+   "n": [
+    25
+   ]
+  },
+  {
+   "name": "Cattails",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Mobile release uncertain",
+   "n": [
+    26
+   ]
+  },
+  {
+   "name": "Metal Gear 2: Solid Snake",
+   "aliases": [
+    "Metal Gear 2"
+   ],
+   "judge": "heisenbug",
+   "why": "Japanese mobile phone port",
+   "n": [
+    27
+   ]
+  },
+  {
+   "name": "Resident Evil 3",
+   "aliases": [],
+   "judge": "race",
+   "why": "2025 iPhone release",
+   "n": [
+    28
+   ]
+  },
+  {
+   "name": "Cocoon",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Mobile release uncertain",
+   "n": [
+    29
+   ]
+  },
+  {
+   "name": "Cult of the Lamb",
+   "aliases": [],
+   "judge": "race",
+   "why": "Apple Arcade edition",
+   "n": [
+    30
+   ]
+  },
+  {
+   "name": "Death's Door",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Mobile release uncertain",
+   "n": [
+    31
+   ]
+  },
+  {
+   "name": "Manic Miner",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Official mobile phone versions",
+   "n": [
+    32
+   ]
+  },
+  {
+   "name": "The Lords of Midnight",
+   "aliases": [
+    "Lords of Midnight"
+   ],
+   "judge": "heisenbug",
+   "why": "iOS and Android remake",
+   "n": [
+    33
+   ]
+  }
+ ]
+}

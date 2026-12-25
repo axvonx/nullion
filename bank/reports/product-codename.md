@@ -1389,11 +1389,139 @@ Bit Flip:
 | search | pending |  |
 | report | pending |  |
 
+## product-codename
+_Name the internal codename of an operating system or game console (e.g. Longhorn, Revolution), not a chip architecture or public release name_
+
+Works on my machine:
+- [ ] Longhorn
+- [ ] Chicago
+- [ ] Whistler
+- [ ] Cairo
+- [ ] Copland
+- [ ] Rhapsody
+- [ ] Pink
+- [ ] Memphis
+- [ ] Xenon
+- [ ] Winchester
+- [ ] Yellow Box
+- [ ] Yukon
+- [ ] other: 
+
+Bit Flip:
+- [ ] Razzle
+- [ ] Cheeseburger
+- [ ] Zamboni
+- [ ] Red Dog
+- [ ] Carl Sagan
+- [ ] Holly Hand Grenade
+- [ ] Piltdown Man
+- [ ] Son of Buster
+- [ ] Lorraine
+- [ ] Star Trek
+- [ ] Project Needlemouse
+- [ ] B52 Rock Lobster
+- [ ] Zydeco
+- [ ] Wolfpack
+- [ ] Yoda
+- [ ] Zelda
+- [ ] Zippy
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 1 |
+| harvest | done | 1 |
+| filter | done | 541 |
+| compare | done | 0 |
+| escalate | done | 45 |
+| merge | done | 73 |
+| aliases | done | 228 |
+| recall | failed | 44 |
+| links | pending |  |
+| precision | pending |  |
+| search | pending |  |
+| report | pending |  |
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-12-25 11:45 UTC (Sonnet; its 43 unsure to Opus, which answered 18; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (25): Prospero, Deckard, Handy, Project Mercury, Project Pegasus, Project Q, Project Jupiter, Sholes, Passion, Dream, Alchemy, Courier, Andromeda, Centaurus, Project Siena, Iris, Project Oxford, Project Brainwave, Project Olympus, Project Ara, Project Soli, Project Starline, Project Glass, WinFS, Chakra.
+- Folded into an existing answer as an alias (1): Ultra 64 -> Project Reality.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/product-codename.md: 17.
+- Left for you in the Inbox: 25 (25 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+## product-codename
+_Name the internal codename of an operating system or game console (e.g. Longhorn, Revolution), not a chip architecture or public release name_
+
+Works on my machine:
+- [ ] Longhorn
+- [ ] Chicago
+- [ ] Whistler
+- [ ] Cairo
+- [ ] Copland
+- [ ] Rhapsody
+- [ ] Pink
+- [ ] Memphis
+- [ ] Xenon
+- [ ] Winchester
+- [ ] Yellow Box
+- [ ] Yukon
+- [ ] other: 
+
+Bit Flip:
+- [ ] Razzle
+- [ ] Cheeseburger
+- [ ] Zamboni
+- [ ] Red Dog
+- [ ] Carl Sagan
+- [ ] Holly Hand Grenade
+- [ ] Piltdown Man
+- [ ] Son of Buster
+- [ ] Lorraine
+- [ ] Star Trek
+- [ ] Project Needlemouse
+- [ ] B52 Rock Lobster
+- [ ] Zydeco
+- [ ] Wolfpack
+- [ ] Yoda
+- [ ] Zelda
+- [ ] Zippy
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 1 |
+| harvest | done | 1 |
+| filter | done | 541 |
+| compare | done | 0 |
+| escalate | done | 45 |
+| merge | done | 73 |
+| aliases | done | 107 |
+| recall | done | 27 |
+| links | done | 1 |
+| precision | failed | 19 |
+| search | done | 1 |
+| report | pending |  |
+
+## Precision sample
+
+19/20 sampled answers are members (95%); 19/20 also have an acceptable tier. Not members: Niagra (Misspelling of Niagara. Niagara is also best known as a Sun chip microarchitecture codename.).
+
 ## Pipeline report
 
-Generated 2026-12-25 06:59 UTC by scripts/bank/pipeline.py (stages built by pipeline v1). Status stays `draft`: approval is the owner's call.
-
-**INCOMPLETE RUN: stage recall failed: GATE FAILED: head recall: head 33/44 well-known probe answers playable (75%, bar 80% for claude-sonnet-5-5); all depths 109/177 (62%); 66 Inbox-only, 2 added to the Inbox; misses: Zeke, Sonoma Valley, Mantle, Sinclair, Tiger Tail, Prospero, Ariel, Project Ultra 64, Project Banjo, Project Emerald, Pr**
+Generated 2026-12-25 12:33 UTC by scripts/bank/pipeline.py (stages built by pipeline v1). Status stays `draft`: approval is the owner's call.
 
 Needs a human look:
 - Bit Flip is TRICKY: Star Trek passes and is the confirmed pick. Carl Sagan is at least as strong, because its lawsuit and the BHA rename are more widely retold and funnier at reveal time. The owner should decide whether the Mac-on-Intel 'first' beats the Sagan lawsuit story.
@@ -1405,9 +1533,11 @@ Needs a human look:
 |---|---|---|
 | filter kept | PASS | pass A kept 1598, pass B kept 1565 of 3178 harvested lines |
 | obvious coverage | PASS | 23/23 obvious answers accepted |
-| head recall | FAIL | head 33/44 well-known probe answers playable (75%, bar 80% for claude-sonnet-5-5); all depths 109/177 (62%); 66 Inbox-only, 2 added to the Inbox; misses: Zeke, Sonoma Valley, Mantle, Sinclair, Tiger Tail, Prospero, Ariel, Project Ultra 64, Project Banjo, Project Emerald, Project Indy, Project Deckard ... (design/recall/product-codename-probe.md): below 80%; promote the Inbox lines into tiers (or fix the plan's sources), then rerun with --from recall |
-| answer count | PASS | 1323 tiered answers (roadmap admission test: at least 40) |
-| overlap with existing categories | WARN | common-password: 520/1323 (39%) already score there, e.g. longhorn, chicago, dolphin, whistler, metro (a near-duplicate day: keep it only as a deliberate narrower or sibling category) |
+| head recall | PASS | head 36/44 well-known probe answers playable (82%, bar 80% for claude-sonnet-5-5); all depths 114/170 (67%); 56 Inbox-only, 0 added to the Inbox; misses: Zeke, Sonoma Valley, Sinclair, Tiger Tail, Ariel, Oberon, Project Banjo, Project Emerald, Project Indy, Project Deckard, Jaguar Project Alpine, Project Rainbow ... (design/recall/product-codename-probe.md) |
+| link coverage | WARN | 299/1287 answers have an article (0 found now) (23%); score.py looks up the rest itself |
+| precision | PASS | 19/20 sampled answers are members (95%), 19/20 with acceptable tier |
+| answer count | PASS | 1287 tiered answers (roadmap admission test: at least 40) |
+| overlap with existing categories | WARN | common-password: 502/1287 (39%) already score there, e.g. longhorn, chicago, dolphin, whistler, metro (a near-duplicate day: keep it only as a deliberate narrower or sibling category) |
 | picks (owner) | PASS | 1 Bit Flip, 0 Works on my machine in the file; approval needs exactly 1 Bit Flip (Works on my machine: none or more): choose from the shortlists below |
 | source kinds the card promises | PASS | every promised kind has a source, or the card promises none |
 
@@ -1418,14 +1548,14 @@ Needs a human look:
 | Off-by-one | 5 | 5 |
 | Works on my machine | 0 | 0 |
 | Null pointer exception | 11 | 11 |
-| Memory leak | 34 | 34 |
-| Race condition | 165 | 165 |
-| Heisenbug | 1107 | 1107 |
+| Memory leak | 36 | 36 |
+| Race condition | 164 | 164 |
+| Heisenbug | 1070 | 1070 |
 | Bit Flip | 1 | 0 |
 
-Inbox (never accepted in play): 68.
+Inbox (never accepted in play): 95.
 
-Source gaps (report only, adopting a source is the owner's call): 84 listed answers the bank lacks; 8 proposed sources exist (design/source-audit/product-codename.md).
+Source gaps (report only, adopting a source is the owner's call): 80 listed answers the bank lacks; 8 proposed sources exist (design/source-audit/product-codename.md).
 
 ### Preliminary picks (confirm or swap)
 
@@ -1493,9 +1623,9 @@ Bit Flip:
 | compare | done | 0 |
 | escalate | done | 45 |
 | merge | done | 73 |
-| aliases | done | 228 |
-| recall | failed | 44 |
-| links | pending |  |
-| precision | pending |  |
-| search | pending |  |
-| report | pending |  |
+| aliases | done | 107 |
+| recall | done | 26 |
+| links | done | 1 |
+| precision | done | 15 |
+| search | done | 2 |
+| report | running |  |

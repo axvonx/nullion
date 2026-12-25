@@ -1,0 +1,512 @@
+{
+ "mobile-game": [
+  {
+   "name": "Gekido Advance: Kintaro's Revenge",
+   "aliases": [
+    "Gekido"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "N-Gage release uncertain"
+  },
+  {
+   "name": "Furry Legends",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Phone release uncertain"
+  },
+  {
+   "name": "F1 Race Stars",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Had an iOS release"
+  },
+  {
+   "name": "Earthworm Jim",
+   "aliases": [
+    "Earthworm Jim HD"
+   ],
+   "judge": "race",
+   "why": "Official phone releases"
+  },
+  {
+   "name": "Virtua Cop",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "Phone release uncertain"
+  },
+  {
+   "name": "Xyanide",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Phone version uncertain"
+  },
+  {
+   "name": "Army Attack",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Mobile version uncertain"
+  },
+  {
+   "name": "Dysmantle",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Mobile release uncertain"
+  },
+  {
+   "name": "Fester Mudd: Curse of the Gold",
+   "aliases": [
+    "Fester Mudd"
+   ],
+   "judge": "heisenbug",
+   "why": "Released on mobile"
+  },
+  {
+   "name": "Pixel Piracy",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Mobile port uncertain"
+  },
+  {
+   "name": "Retry",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Rovio mobile game"
+  },
+  {
+   "name": "Tesla vs Lovecraft",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "iOS and Android ports"
+  },
+  {
+   "name": "Wreckfest",
+   "aliases": [],
+   "judge": "race",
+   "why": "Official mobile port"
+  },
+  {
+   "name": "Zombie Lane",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Phone release uncertain"
+  },
+  {
+   "name": "Empire: Total War",
+   "aliases": [
+    "Total War: Empire"
+   ],
+   "judge": "race",
+   "why": "Feral mobile port"
+  },
+  {
+   "name": "F1 2016",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "iOS and Android release"
+  },
+  {
+   "name": "Icewind Dale",
+   "aliases": [
+    "Icewind Dale: Enhanced Edition"
+   ],
+   "judge": "race",
+   "why": "Enhanced Edition on mobile"
+  },
+  {
+   "name": "Medieval II: Total War",
+   "aliases": [
+    "Medieval II: Total War: Kingdoms",
+    "Total War: Medieval II"
+   ],
+   "judge": "race",
+   "why": "Feral mobile port"
+  },
+  {
+   "name": "The Sims",
+   "aliases": [
+    "The Sims 3"
+   ],
+   "judge": "npe",
+   "why": "Many phone editions"
+  },
+  {
+   "name": "Black Desert Mobile",
+   "aliases": [
+    "Black Desert",
+    "Black Desert Online"
+   ],
+   "judge": "race",
+   "why": "Official mobile edition"
+  },
+  {
+   "name": "Ragnarok M: Eternal Love",
+   "aliases": [
+    "Ragnarok",
+    "Ragnarok Mobile",
+    "Ragnarok Online"
+   ],
+   "judge": "race",
+   "why": "Official mobile edition"
+  },
+  {
+   "name": "Shenmue City",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Japanese mobile social game"
+  },
+  {
+   "name": "Turf",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Location-based phone game"
+  },
+  {
+   "name": "Vikings: War of Clans",
+   "aliases": [],
+   "judge": "race",
+   "why": "Mobile strategy game"
+  },
+  {
+   "name": "Age of Empires II",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "Old mobile version uncertain"
+  },
+  {
+   "name": "CrossFire",
+   "aliases": [
+    "CrossFire: Legends"
+   ],
+   "judge": "race",
+   "why": "Legends is mobile edition"
+  },
+  {
+   "name": "Auto Chess",
+   "aliases": [
+    "Dota Auto Chess"
+   ],
+   "judge": "race",
+   "why": "Standalone mobile release"
+  },
+  {
+   "name": "Exiles of Embermark",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Full release uncertain"
+  },
+  {
+   "name": "FIFA",
+   "aliases": [
+    "FIFA Mobile",
+    "FIFA 06",
+    "FIFA 07",
+    "FIFA 08",
+    "FIFA 09",
+    "FIFA 10",
+    "FIFA 11",
+    "FIFA 12",
+    "FIFA 13",
+    "FIFA 14",
+    "FIFA 15",
+    "FIFA 16"
+   ],
+   "judge": "npe",
+   "why": "Many phone editions"
+  },
+  {
+   "name": "Tetris",
+   "aliases": [],
+   "judge": "npe",
+   "why": "Many official phone releases"
+  },
+  {
+   "name": "Tom Clancy's Rainbow Six: Vegas",
+   "aliases": [
+    "Rainbow Six: Vegas"
+   ],
+   "judge": "heisenbug",
+   "why": "Gameloft mobile version"
+  },
+  {
+   "name": "Alien Breed",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Team17 iOS release"
+  },
+  {
+   "name": "Guitar Hero",
+   "aliases": [
+    "Guitar Hero 5",
+    "Guitar Hero: Warriors of Rock"
+   ],
+   "judge": "leak",
+   "why": "Official phone editions"
+  },
+  {
+   "name": "Street Fighter X Tekken",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Had an iOS version"
+  },
+  {
+   "name": "The Lord of the Rings: The Return of the King",
+   "aliases": [
+    "The Return of the King"
+   ],
+   "judge": "race",
+   "why": "Java phone version"
+  },
+  {
+   "name": "Crossout Mobile",
+   "aliases": [
+    "Crossout"
+   ],
+   "judge": "heisenbug",
+   "why": "Official mobile edition"
+  },
+  {
+   "name": "Desperate Housewives: The Game",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Free-to-play mobile release"
+  },
+  {
+   "name": "Eternal",
+   "aliases": [
+    "Eternal Card Game"
+   ],
+   "judge": "heisenbug",
+   "why": "Card game on mobile"
+  },
+  {
+   "name": "Fall Guys",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Mobile release in 2024"
+  },
+  {
+   "name": "Island Saver",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Released on iOS and Android"
+  },
+  {
+   "name": "Lady Popular",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Browser game with phone app"
+  },
+  {
+   "name": "Maguss",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Mobile spellcasting game"
+  },
+  {
+   "name": "Omega Strikers",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Had iOS and Android release"
+  },
+  {
+   "name": "Pokémon TCG Online",
+   "aliases": [
+    "Pokémon Trading Card Game Online"
+   ],
+   "judge": "race",
+   "why": "iPad and Android versions"
+  },
+  {
+   "name": "Pretty Pet Salon",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Released on iOS"
+  },
+  {
+   "name": "Rise of Mana",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "iOS and Android title"
+  },
+  {
+   "name": "PUBG Mobile",
+   "aliases": [
+    "PUBG",
+    "PUBG: Battlegrounds",
+    "PlayerUnknown's Battlegrounds",
+    "Battlegrounds Mobile India",
+    "BGMI"
+   ],
+   "judge": "off-by-one",
+   "why": "BGMI is its Indian edition"
+  },
+  {
+   "name": "Disney Dreamlight Valley",
+   "aliases": [],
+   "judge": "race",
+   "why": "Apple Arcade edition on iOS"
+  },
+  {
+   "name": "Garou: Mark of the Wolves",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Official iOS and Android port"
+  },
+  {
+   "name": "Rayman 3",
+   "aliases": [
+    "Rayman 3: Hoodlum Havoc"
+   ],
+   "judge": "heisenbug",
+   "why": "Gameloft phone version"
+  },
+  {
+   "name": "Risk of Rain",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "Mobile port recalled, unverified"
+  },
+  {
+   "name": "Tiger Woods PGA Tour 2004",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "N-Gage and phone versions"
+  },
+  {
+   "name": "Splinter Cell: Chaos Theory",
+   "aliases": [
+    "Tom Clancy's Splinter Cell: Chaos Theory"
+   ],
+   "judge": "heisenbug",
+   "why": "N-Gage and Java versions"
+  },
+  {
+   "name": "Splinter Cell: Pandora Tomorrow",
+   "aliases": [
+    "Tom Clancy's Splinter Cell: Pandora Tomorrow"
+   ],
+   "judge": "heisenbug",
+   "why": "Gameloft phone version"
+  },
+  {
+   "name": "Out There",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "iOS and Android release"
+  },
+  {
+   "name": "Sheltered",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Has mobile port"
+  },
+  {
+   "name": "Survival Island 3",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Phone survival game"
+  },
+  {
+   "name": "The Survivalists",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Apple Arcade release"
+  },
+  {
+   "name": "Quake",
+   "aliases": [
+    "Quake Mobile"
+   ],
+   "judge": "leak",
+   "why": "Official Quake Mobile port"
+  },
+  {
+   "name": "Black Desert Mobile",
+   "aliases": [
+    "Black Desert"
+   ],
+   "judge": "race",
+   "why": "Official mobile edition"
+  },
+  {
+   "name": "Final Fantasy XIV Mobile",
+   "aliases": [
+    "FFXIV Mobile"
+   ],
+   "judge": "race",
+   "why": "Mobile edition launched in China"
+  },
+  {
+   "name": "The Godfather",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Had a Java phone version"
+  },
+  {
+   "name": "Cattails",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Mobile release uncertain"
+  },
+  {
+   "name": "Metal Gear 2: Solid Snake",
+   "aliases": [
+    "Metal Gear 2"
+   ],
+   "judge": "heisenbug",
+   "why": "Japanese mobile phone port"
+  },
+  {
+   "name": "Resident Evil 3",
+   "aliases": [],
+   "judge": "race",
+   "why": "2025 iPhone release"
+  },
+  {
+   "name": "Cocoon",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Mobile release uncertain"
+  },
+  {
+   "name": "Cult of the Lamb",
+   "aliases": [],
+   "judge": "race",
+   "why": "Apple Arcade edition"
+  },
+  {
+   "name": "Death's Door",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Mobile release uncertain"
+  },
+  {
+   "name": "Manic Miner",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Official mobile phone versions"
+  },
+  {
+   "name": "The Lords of Midnight",
+   "aliases": [
+    "Lords of Midnight"
+   ],
+   "judge": "heisenbug",
+   "why": "iOS and Android remake"
+  }
+ ]
+}

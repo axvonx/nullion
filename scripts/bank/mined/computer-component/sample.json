@@ -1,0 +1,175 @@
+[
+ {
+  "name": "Schottky diode",
+  "aliases": [
+   "hot carrier diode"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "decoupling capacitor",
+  "aliases": [
+   "bypass capacitor",
+   "buffer capacitor"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "CMOS RAM",
+  "aliases": [
+   "CMOS",
+   "CMOS chip",
+   "nonvolatile BIOS memory",
+   "CMOS memory",
+   "parameter RAM",
+   "PRAM",
+   "NVRAM",
+   "non-volatile random-access memory",
+   "nvSRAM",
+   "non-volatile RAM",
+   "non-volatile memory"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "flash memory controller",
+  "aliases": [
+   "SSD controller",
+   "flash controller",
+   "NVMe controller"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "backplane",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "FPGA",
+  "aliases": [
+   "field-programmable gate array",
+   "FPGA card",
+   "FPGA chip",
+   "FPGA board"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "disk restore card",
+  "aliases": [
+   "restore card",
+   "recovery card"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "ZIF socket",
+  "aliases": [
+   "zero insertion force",
+   "ZIF"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "programmable interval timer",
+  "aliases": [
+   "PIT timer",
+   "programmable timer",
+   "PIT",
+   "interval timer",
+   "timer chip"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "cache chip",
+  "aliases": [
+   "cache memory"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "bus controller",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "keyboard controller",
+  "aliases": [
+   "KBC",
+   "8042"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "DPU",
+  "aliases": [
+   "data processing unit"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Zip drive",
+  "aliases": [
+   "Iomega Zip drive"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "baseboard management controller",
+  "aliases": [
+   "BMC",
+   "management controller",
+   "management processor",
+   "embedded management processor"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Zener diode",
+  "aliases": [
+   "Zener"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "polymer capacitor",
+  "aliases": [
+   "solid capacitor",
+   "OS-CON"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "EPROM",
+  "aliases": [
+   "REPROM",
+   "EPROM chip"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "CMOS battery",
+  "aliases": [
+   "RTC battery",
+   "battery",
+   "backup battery",
+   "BIOS battery",
+   "coin cell battery",
+   "CR2032",
+   "motherboard battery",
+   "button cell"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "flexible flat cable",
+  "aliases": [
+   "FFC cable",
+   "FFC",
+   "flat flex cable"
+  ],
+  "tier": "Race condition"
+ }
+]
