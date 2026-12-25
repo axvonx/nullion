@@ -11,3 +11,5 @@ Differs from rtl (flat paper, one blue, a line drawn): deep space with three wal
 Dropped: a magnet and iron filings (the toy workshop above has a magnet), crystals that grow (the next room is a crystal cave), automatic doors (one more hatch).
 
 Revision (owner: let it keep falling and tunnel through the ground, with a deliberate glitch): the globe no longer sinks into the gate. It stops above the floor, glitches, and passes to the other side slice by slice; the version before is in first/.
+
+Second revision (owner: it seems like a 2D overlay; make it go through the ground): one globe falls through the real slab, which opens in cells and closes again. The version before is in second/.
