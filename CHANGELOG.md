@@ -8,6 +8,8 @@ player-facing release notes, when they exist, live in `writing/`.
 
 ## Unreleased
 
+## 0.29.0-alpha — 2026-12-25
+
 - The Field Manual takes in the 3D rooms: 279 new pages (their words are an agent's, for now), pages for every prop that stands in a room, plates of everything as the rooms show it, and three more rarities: epic, legendary and error. The Daily volume lists what the rooms hold and whatever you have already logged. (minor)
 - The intro waits for the player's first key or tap, with a blinking caret, so it is never silent. (patch)
 - The intro's brackets clear the Ready button's slices and line up exactly with the cursor's own; Skip reads over the world. (patch)
