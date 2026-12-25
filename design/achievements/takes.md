@@ -22,6 +22,10 @@ Not real:
 
 The room's own light is about a fifth lower than in G, in all seven tiers. `archive/round-3/` is the page before G2.
 
+The owner, on this: "works great, the light is just a little bright but if you give me sliders (plural, one per rarity, since i do like the astounding brightness of bit flip) I can fine tune and we can wrap up and close out"
+
+The page is now G2 alone with five sliders; the older looks and their pictures are in `archive/round-5/`. The numbers live in `3d/src/light.js` (100 is the brightness the owner saw); type the picks in there and run `node build.mjs`, which writes `next.html` beside the page. The strip dims to 40 % of its colour at 0, so it still reads as lit.
+
 ## The hybrid of D and G
 
 The owner's answer to round two (2026-12-25): "can we actually hybridize D and G? I'm thinking we can use the frame around the cursor to be like a bottom to top filled up stack of colors, starting off empty for the first two. And by the frame around the cursor I mean like a background thinner layer/glow behind the main outline right now, and lighting up in segments from bottom to top until the bit flip rarity is painted in a rainbow of light. Try that."

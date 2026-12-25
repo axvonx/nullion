@@ -1,0 +1,4 @@
+// levels.mjs: the row at several brightnesses, for judging where the sliders start
+import { open } from '/Users/axvon/nullion/.lavish/fidelity/dive/cdp.mjs'; import fs from 'node:fs';
+const D='/Users/axvon/nullion/.lavish/achievements/3d/out/',b=await open(D+'test.html',true);
+try{ for(const v of [0,25,50,70,85,100,150]){ const u=await b.ev(`(()=>{for(const k in ACH.LIGHT)ACH.LIGHT[k]=${v};show('g2',{seven:[0,1,2,3,4,5,6],cols:7,w:2.2},1284,198,3,2,Array(7).fill(9));const c=document.querySelector('canvas'),k=document.createElement('canvas');k.width=c.width*3;k.height=c.height*3;const g=k.getContext('2d');g.imageSmoothingEnabled=false;g.drawImage(c,0,0,k.width,k.height);return k.toDataURL()})()`); fs.writeFileSync(D+`l${v}.png`,Buffer.from(u.split(',')[1],'base64')); } console.log('errors',b.errs.slice(0,3)); } finally{ await b.close(); }
