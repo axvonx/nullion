@@ -330,6 +330,8 @@ export class Scene {
   private roomReaction: RoomReaction | undefined;
   /** The hint slot already spent (see drawManualOverlay). */
   private hinted = -1;
+  /** No hint before this moment. */
+  private hintFrom = 0;
   private dive: Dive | undefined;
   private queue: Dive[] = [];
   private queueAt = 0;
@@ -601,7 +603,8 @@ export class Scene {
     }
     // Now and then a hint: a sheen and a glint on something not logged here yet, less often once the player knows.
     const slot = Math.floor(now / 7000);
-    if (this.vignette.on || this.rf.banner || this.dive || slot === this.hinted || now % 7000 < 1000) return;
+    if (this.vignette.on || this.dive) this.hintFrom = now + 4000; // the room has its own ending to play first
+    if (now < this.hintFrom || this.rf.banner || slot === this.hinted || now % 7000 < 1000) return;
     this.hinted = slot;
     if (hash(slot * 53 + 11) >= (manualStore.foundCount() < 3 ? 0.55 : 0.22)) return;
     const fresh = world.seen().filter((s) => {

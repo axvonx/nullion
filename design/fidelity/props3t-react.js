@@ -8,7 +8,7 @@
 // skips the way there. Everything here is worked out again for each picture, so nothing is left behind in the scene.
 {
 const R3 = (window.P3R = { want: {}, rooms: new WeakMap() }), TAU = Math.PI * 2;
-const HIGH = 4, EVERY = 1.2, DROP = 0.32, FREE = 0.22, TURN = 0.6, SPREAD = 0.7; // copies on a prop at most; seconds
+const HIGH = 4, EVERY = 1.2, DROP = 0.32, FREE = 0.22, TURN = 0.6, SPREAD = 0.7, REST = 0.9; // copies on a prop at most; seconds (REST: how long it stays to be looked at once let go)
 const c01 = (x) => Math.max(0, Math.min(1, x)), rnd = (n) => { const s = Math.sin(n * 127.1 + 11.7) * 43758.5453; return s - Math.floor(s); };
 const back = (x) => { const k = c01(x) - 1; return 1 + 2.2 * k * k * k + 1.2 * k * k; }; // comes to rest from a little past
 /** What is really to be seen of it now: hidden parts and parts shrunk to nothing are not. */
@@ -53,7 +53,7 @@ function stacks(ctx, S) {
 function leak(ctx, S, on, t) {
   const THREE = ctx.kit.K.THREE;
   if (on && !S.leak) S.leak = { at: t, off: null, list: stacks(ctx, S) };
-  const L = S.leak; if (!L) return; if (!on && L.off === null) L.off = t; if (on && L.off !== null) { clear(L); S.leak = null; return leak(ctx, S, on, t); }
+  const L = S.leak; if (!L) return; if (!on && L.off === null) L.off = t + REST; if (on && L.off !== null) { clear(L); S.leak = null; return leak(ctx, S, on, t); }
   let left = 0;
   for (const s of L.list) for (let n = 0; n < s.most; n++) {
     const born = L.at + 0.12 * s.k + n * (n < 2 ? 0.42 : EVERY) + (n > 1 ? -EVERY : 0); let c = s.copies[n];
@@ -71,7 +71,7 @@ const clear = (L) => { for (const s of L.list) for (const c of s.copies) { c?.re
 function flip(ctx, S, on, done, t) {
   const THREE = ctx.kit.K.THREE;
   if (on && !S.flip) S.flip = { at: done ? -Infinity : t, off: null, who: new Map() };
-  const F = S.flip; if (!F) return; if (!on && F.off === null) F.off = t; if (on && F.off !== null) { F.off = null; F.at = t; }
+  const F = S.flip; if (!F) return; if (!on && F.off === null) F.off = t + REST; if (on && F.off !== null) { F.off = null; F.at = t; }
   let busy = on; const v = new THREE.Vector3(), e = new THREE.Vector3(), Q = new THREE.Quaternion(), ax = new THREE.Vector3();
   for (const it of Object.values(ctx.items)) for (const n of it.inst) { const p = n.pivot; if (!p.visible) continue;
     let w = F.who.get(p); if (!w) { const inv = new THREE.Matrix4().copy(p.matrixWorld).invert(), b = sizeOf(THREE, p, inv); if (b.isEmpty()) continue;

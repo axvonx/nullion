@@ -117,6 +117,7 @@ export class ReactionPaint {
       this.leakPending = false;
       this.leaks.length = 0;
     }
+    if (!f.settled) this.leaks.length = 0; // copies of a place the camera has left would hang in the way down
     if (this.leakPending && f.settled) {
       this.leakPending = false;
       if (this.leakShot.width !== W || this.leakShot.height !== H) {
