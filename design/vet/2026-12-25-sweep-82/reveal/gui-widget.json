@@ -1,0 +1,142 @@
+{
+ "model": "claude-sonnet-5-6",
+ "input": "af63bdf0174579e5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "objects_to": [
+    {
+     "answer": "Toolglass",
+     "why": "A research interaction technique, not a component any UI library ships."
+    },
+    {
+     "answer": "Magic lens",
+     "why": "An HCI see-through filter concept, not a toolkit or framework control."
+    },
+    {
+     "answer": "Hyperbolic tree",
+     "why": "A visualisation technique more than a component, though it is a stretch rather than clearly wrong."
+    },
+    {
+     "answer": "heads-up display",
+     "why": "A game or vehicle overlay concept, not a component in a UI library."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "Feed",
+     "why": "A content stream or page pattern, not a control."
+    },
+    {
+     "answer": "tour",
+     "why": "An onboarding walkthrough flow, not a widget."
+    },
+    {
+     "answer": "Skip link",
+     "why": "A web accessibility link pattern, not a desktop control."
+    },
+    {
+     "answer": "back to top",
+     "why": "A web page link behaviour, not a toolkit control."
+    },
+    {
+     "answer": "mega menu",
+     "why": "A website navigation layout, not a Qt, GTK or Win32 element."
+    },
+    {
+     "answer": "skeleton screen",
+     "why": "A loading placeholder design, nothing you interact with."
+    },
+    {
+     "answer": "Dialogue wheel",
+     "why": "A game design mechanic, not a desktop toolkit control."
+    },
+    {
+     "answer": "Piano keyboard",
+     "why": "A domain-specific custom control, or a physical instrument, not a basic toolkit element."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "Feed",
+     "why": "It is a stream of content, not a widget."
+    },
+    {
+     "answer": "tour",
+     "why": "A guided walkthrough is a process, not a widget."
+    },
+    {
+     "answer": "skeleton screen",
+     "why": "A loading design pattern, not an interactive widget."
+    },
+    {
+     "answer": "Toolglass",
+     "why": "An experimental interaction technique, not a standard WIMP widget."
+    },
+    {
+     "answer": "Magic lens",
+     "why": "A research visualisation technique, not a standard widget."
+    },
+    {
+     "answer": "Hyperbolic tree",
+     "why": "An information visualisation method rather than a toolkit widget."
+    },
+    {
+     "answer": "Dialogue wheel",
+     "why": "A video game interface mechanic, not a WIMP widget."
+    },
+    {
+     "answer": "Query builder",
+     "why": "A whole composite tool, not a single widget."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "Scrolled window",
+     "why": "That is just a window that scrolls, not something you click or adjust in settings."
+    },
+    {
+     "answer": "Repeater",
+     "why": "Sounds like network hardware or a behind-the-scenes thing, nothing you click."
+    },
+    {
+     "answer": "Rebar",
+     "why": "Sounds like construction steel, and I never adjust one."
+    },
+    {
+     "answer": "Org chart",
+     "why": "A company diagram, not a setting control."
+    },
+    {
+     "answer": "Gantt chart",
+     "why": "A project planning diagram, not something in a settings menu."
+    },
+    {
+     "answer": "Feed",
+     "why": "That is the content you scroll, not a control."
+    },
+    {
+     "answer": "skeleton screen",
+     "why": "A loading placeholder that cannot be clicked."
+    },
+    {
+     "answer": "Image",
+     "why": "A picture is just content, not a widget."
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

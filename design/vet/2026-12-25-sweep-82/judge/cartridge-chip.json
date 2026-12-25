@@ -1,0 +1,40 @@
+{
+ "model": "claude-sonnet-5-6",
+ "input": "6c05b2aa35ddf3c4",
+ "rejected": [
+  {
+   "guess": "mode 7",
+   "verdict": "fair",
+   "why": "Mode 7 is a graphics mode of the SNES console's PPU, not a chip or mapper in a cartridge."
+  }
+ ],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "matches",
+   "note": "Reads it as special chips or mappers in cartridges; the NES/SNES focus is expectation, not a limit."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "matches",
+   "note": "Mappers and coprocessors on cartridge boards for any platform."
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "relation": "matches",
+   "note": "Memory mapping or extra processing inside a cartridge."
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist",
+   "relation": "wider",
+   "note": "Would also offer bare mapper numbers, which the scope excludes, though every typed guess was a name."
+  }
+ ],
+ "surprises": [],
+ "clarity": 1,
+ "issue": "Readings fit, but a few bank entries draw mild, sound doubts: MSU-1 is a modern enhancement specification rather than an original cartridge chip, and NROM is a board with no bank switching.",
+ "reword": null,
+ "sourcing": "curated",
+ "sourcing_why": "Members are real named parts, but they must be assembled from emulator sources, hardware wikis and several consoles' documentation, with no single authoritative registry.",
+ "structure": "The Accepts line admits lockout chips and names CIC, but the scope spec rejects them, so the line should drop both."
+}

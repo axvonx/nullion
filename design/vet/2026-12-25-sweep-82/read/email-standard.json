@@ -1,0 +1,63 @@
+{
+ "prompt": "Name an email standard or anti-spam scheme",
+ "model": "claude-sonnet-5-6",
+ "input": "860a1074dc55ff3f",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Name any email-related standard or protocol, or any technique for stopping spam, with the focus on sender authentication DNS records but also the mail protocols.",
+   "answers": [
+    "SPF",
+    "DKIM",
+    "DMARC",
+    "SMTP",
+    "IMAP",
+    "greylisting"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Name a mail protocol or format standard (RFC-type things count) or an anti-spam mechanism, taken fairly broadly.",
+   "answers": [
+    "SMTP",
+    "POP3",
+    "IMAP",
+    "SPF",
+    "DKIM",
+    "MIME"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Name a protocol or standard used in email, or a method of filtering spam, including textbook techniques.",
+   "answers": [
+    "SMTP",
+    "POP3",
+    "IMAP",
+    "MIME",
+    "PGP",
+    "bayesian filtering"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name anything to do with how email works or how spam gets blocked, including everyday things like filters and captchas.",
+   "answers": [
+    "IMAP",
+    "POP3",
+    "SMTP",
+    "spam filter",
+    "captcha",
+    "blacklist"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Only email authentication or anti-spam schemes (SPF, DKIM, DMARC, ARC, BIMI, greylisting), with 'email standard' meaning a standard aimed at deliverability and trust, excluding SMTP and IMAP.",
+  "Any email standard at all, including message formats, extensions and RFC numbers (MIME, RFC 5322, STARTTLS, vCard, iCalendar).",
+  "Email encryption and signing standards count as email standards (PGP, S/MIME, MTA-STS, DANE).",
+  "Anti-spam laws or regulations count as 'schemes' (CAN-SPAM, GDPR, CASL).",
+  "Anti-spam products and services count as 'schemes' (SpamAssassin, Spamhaus, Akismet, Rspamd).",
+  "Anti-spam schemes in general, not limited to email, such as CAPTCHAs, honeypots, rate limiting or proof-of-work (Hashcash)."
+ ]
+}

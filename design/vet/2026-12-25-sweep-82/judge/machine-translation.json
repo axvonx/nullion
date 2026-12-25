@@ -1,0 +1,66 @@
+{
+ "model": "claude-sonnet-5-6",
+ "input": "5e2286964ec32719",
+ "rejected": [
+  {
+   "guess": "chatgpt",
+   "verdict": "fair",
+   "why": "A general chatbot that can translate is not ordinarily called a machine translation system, and the Accepts line says so."
+  },
+  {
+   "guess": "SYSTRAN's rival METEO",
+   "verdict": "fair",
+   "why": "This is a descriptive phrase rather than a name; METEO System is already banked, so just confirm that plain \"METEO\" matches it."
+  }
+ ],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "narrower",
+   "note": "Usable software and services; objects to Tensor2Tensor, Fairseq, CTranslate2, Georgetown-IBM experiment, EUROTRA, Caitra, Moses for Mere Mortals and Distributed Language Translation."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "matches",
+   "note": "Settles on human-language translators; the reveal complaints concern general libraries, runtimes, projects and wrappers in the bank."
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "relation": "matches",
+   "note": "Includes historic and research systems; objects only to general toolkits, an inference engine, helper scripts and a CAT tool."
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist",
+   "relation": "narrower",
+   "note": "Translator apps and sites; objects to Tensor2Tensor, Fairseq, CTranslate2, Georgetown-IBM experiment, EUROTRA, Moses, AN/GSQ-16 and Caitra."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "Tensor2Tensor",
+   "objection": "All four readers: it is a general deep learning library, not a translation system."
+  },
+  {
+   "answer": "Fairseq",
+   "objection": "All four readers: it is a general sequence modelling toolkit, not a translator."
+  },
+  {
+   "answer": "CTranslate2",
+   "objection": "All four readers: it is an inference engine that runs models, not a translation system."
+  },
+  {
+   "answer": "Caitra",
+   "objection": "Developer, engineer, student and gamer: it is a computer-assisted tool for human translators."
+  },
+  {
+   "answer": "Moses for Mere Mortals",
+   "objection": "Developer, engineer and student: it is a set of helper scripts for Moses, not a distinct system."
+  }
+ ],
+ "clarity": 2,
+ "issue": "The bank counts general ML libraries, an inference runtime, helper scripts and a translator-assistance tool as translation systems, and app-minded players also do not expect research projects or demonstrations.",
+ "reword": "Name a machine translation system (app, engine or research system)",
+ "sourcing": "curated",
+ "sourcing_why": "The systems are real and named, but no authoritative registry covers commercial, open-source and historical ones, so the list has to be assembled from many places.",
+ "structure": "fine"
+}

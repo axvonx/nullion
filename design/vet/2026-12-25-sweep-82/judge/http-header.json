@@ -1,0 +1,53 @@
+{
+ "model": "claude-sonnet-5-6",
+ "input": "ab25f5b222fc1151",
+ "rejected": [
+  {
+   "guess": "GET",
+   "verdict": "fair",
+   "why": "GET is a request method, not a header field name."
+  }
+ ],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "wider",
+   "note": "Treats any custom X- header as fair game, while the scope drops vendor-internal ones; the Accepts line covers this and nothing was rejected."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "narrower",
+   "note": "Leans to headers defined by HTTP itself, so extension-protocol and unofficial fields feel marginal, though they are still HTTP header fields."
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "relation": "matches",
+   "note": "A named request or response header field."
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist",
+   "relation": "narrower",
+   "note": "Thinks mainly of what travels with a web page request; the reveal objections are to unfamiliar-sounding names that are real headers."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "SOAPAction",
+   "objection": "Engineer: belongs to SOAP layered on HTTP, not to HTTP itself."
+  },
+  {
+   "answer": "OData-Version",
+   "objection": "Engineer: an OData application-protocol field, not core HTTP."
+  },
+  {
+   "answer": "EDIINT-Features",
+   "objection": "Engineer: belongs to EDI messaging over HTTP, not the protocol itself."
+  }
+ ],
+ "clarity": 1,
+ "issue": "Some players picture only core, familiar web headers, so extension-protocol fields in the reveal may look marginal, although they are valid HTTP headers.",
+ "reword": null,
+ "sourcing": "enumerable",
+ "sourcing_why": "The IANA HTTP field name registry and MDN's header reference define the members.",
+ "structure": "fine"
+}

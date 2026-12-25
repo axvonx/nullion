@@ -1,0 +1,126 @@
+{
+ "model": "claude-sonnet-5-6",
+ "input": "a1f39a05dfcf3a25",
+ "players": [
+  {
+   "who": "web or app developer",
+   "objects_to": [
+    {
+     "answer": "Savvy Games Group",
+     "why": "An investment holding group, not a company that itself mainly sells software."
+    },
+    {
+     "answer": "Yogscast Games",
+     "why": "The label of a YouTube entertainment group, which I associate with video content."
+    },
+    {
+     "answer": "Don Bluth Entertainment",
+     "why": "Known as an animation studio, not a software vendor."
+    },
+    {
+     "answer": "RedOctane",
+     "why": "Known for Guitar Hero and its plastic controllers, so much of the business was hardware."
+    },
+    {
+     "answer": "Incredible Technologies",
+     "why": "Makes arcade and casino cabinets such as Golden Tee, so it sells machines."
+    },
+    {
+     "answer": "Ravensburger Interactive",
+     "why": "A side label of a puzzle and board game maker."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "Cinematronics",
+     "why": "An arcade machine maker that shipped its own vector hardware and cabinets."
+    },
+    {
+     "answer": "Taito",
+     "why": "Built arcade boards and cabinets as much as games."
+    },
+    {
+     "answer": "Centuri",
+     "why": "An arcade cabinet manufacturer and distributor."
+    },
+    {
+     "answer": "Kee Games",
+     "why": "Atari's arcade machine offshoot, which made cabinets."
+    },
+    {
+     "answer": "RedOctane",
+     "why": "A peripheral maker as much as a publisher."
+    },
+    {
+     "answer": "Incredible Technologies",
+     "why": "Ships its own gaming and arcade machines."
+    },
+    {
+     "answer": "PlayStation Studios",
+     "why": "A division of a console maker, not an independent software house."
+    },
+    {
+     "answer": "Savvy Games Group",
+     "why": "An investment vehicle, not a software house."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "PlayStation Studios",
+     "why": "PlayStation means a console to me, and hardware names are excluded."
+    },
+    {
+     "answer": "Taito",
+     "why": "I associate it with arcade machines."
+    },
+    {
+     "answer": "RedOctane",
+     "why": "Known for guitar controllers, which are hardware."
+    },
+    {
+     "answer": "Philips Interactive Media",
+     "why": "Philips is known for electronics."
+    },
+    {
+     "answer": "Don Bluth Entertainment",
+     "why": "That is an animation studio, not a software company."
+    },
+    {
+     "answer": "Ravensburger Interactive",
+     "why": "Ravensburger is known for puzzles and board games."
+    },
+    {
+     "answer": "Savvy Games Group",
+     "why": "An investor in game companies rather than a software maker."
+    },
+    {
+     "answer": "Yogscast Games",
+     "why": "Yogscast is known for YouTube videos."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist",
+   "objects_to": [
+    {
+     "answer": "Savvy Games Group",
+     "why": "It's a Saudi investment group that owns game companies, not a maker of things I play."
+    },
+    {
+     "answer": "Don Bluth Entertainment",
+     "why": "I know it for animated films, not programs or games it built as its main thing."
+    }
+   ],
+   "bothered": "none"
+  }
+ ]
+}

@@ -77,7 +77,7 @@ id: killed-by-google · domain: everyday-computing · status: approved
 - Streams (auto)
 
 ## Race condition
-- Daydream View | Google Daydream (auto)
+- Daydream View | Google Daydream | Daydream (auto)
 - Google Friend Connect | Friend Connect (auto)
 - Google Surveys | Google Consumer Surveys (auto)
 - Google Goggles | Goggles (auto)

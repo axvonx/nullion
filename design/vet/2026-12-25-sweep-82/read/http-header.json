@@ -1,0 +1,61 @@
+{
+ "prompt": "Name an HTTP header",
+ "model": "claude-sonnet-5-6",
+ "input": "37e29aa25c218e20",
+ "players": [
+  {
+   "who": "web or app developer",
+   "reads_as": "Any request or response header field name, standard ones first, with custom X- headers also fair game.",
+   "answers": [
+    "Content-Type",
+    "Authorization",
+    "Accept",
+    "User-Agent",
+    "Cache-Control",
+    "Set-Cookie"
+   ]
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "reads_as": "A field name from the HTTP protocol itself, leaning towards the ones needed to frame and route a message by hand on a small device.",
+   "answers": [
+    "Content-Length",
+    "Host",
+    "Content-Type",
+    "Connection",
+    "Transfer-Encoding",
+    "User-Agent"
+   ]
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "reads_as": "A named header line from an HTTP request or response, as listed in a networking textbook.",
+   "answers": [
+    "Host",
+    "Content-Type",
+    "Content-Length",
+    "User-Agent",
+    "Connection",
+    "Last-Modified"
+   ]
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist",
+   "reads_as": "Something that gets sent along with a web page request, recalled loosely from browser tools and error pages, and possibly confused with methods or status codes.",
+   "answers": [
+    "user agent",
+    "cookie",
+    "referer",
+    "content type",
+    "host",
+    "GET"
+   ]
+  }
+ ],
+ "other_readings": [
+  "An HTTP request method or verb such as GET or POST, mistaken for the 'header' at the top of a request.",
+  "The first line or status line of a message, such as 'HTTP/1.1 200 OK' or '404 Not Found'.",
+  "Only standard registered headers count, excluding custom or vendor ones such as X-Forwarded-For.",
+  "HTTP/2 and HTTP/3 pseudo-headers such as :method, :path, :authority or :status."
+ ]
+}

@@ -1,0 +1,106 @@
+{
+ "model": "claude-sonnet-5-6",
+ "input": "fdcfc916a7f2382e",
+ "players": [
+  {
+   "who": "web or app developer",
+   "objects_to": [
+    {
+     "answer": "Operation Match",
+     "why": "A 1960s punch-card matching service, not an app or website."
+    },
+    {
+     "answer": "Project TACT",
+     "why": "A 1960s computer-matching venture that predates websites and apps."
+    },
+    {
+     "answer": "Contact",
+     "why": "Reads as the 1960s punch-card matcher, not an app or site."
+    },
+    {
+     "answer": "Dateline",
+     "why": "A postal computer-dating agency, not an app or website."
+    },
+    {
+     "answer": "OUTeverywhere",
+     "why": "A gay social and events network rather than a dating service."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "Operation Match",
+     "why": "Mail-in questionnaires run on a mainframe, so not online dating."
+    },
+    {
+     "answer": "Project TACT",
+     "why": "Offline computer matching from the 1960s, not an online service."
+    },
+    {
+     "answer": "Contact",
+     "why": "If it is the punch-card matcher, it was never online."
+    },
+    {
+     "answer": "Dateline",
+     "why": "Worked by post and was not an online service."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "Squirt.org",
+     "why": "A cruising and hookup site, not romantic matchmaking."
+    },
+    {
+     "answer": "Sniffies",
+     "why": "A map for anonymous hookups, not matchmaking."
+    },
+    {
+     "answer": "Adult FriendFinder",
+     "why": "A casual sex network rather than a romance service."
+    },
+    {
+     "answer": "Fling",
+     "why": "Built for casual sex, not romantic matches."
+    },
+    {
+     "answer": "OUTeverywhere",
+     "why": "A social and events community, not a matchmaking service."
+    },
+    {
+     "answer": "Project TACT",
+     "why": "A historical punch-card service, not an app or site."
+    },
+    {
+     "answer": "Operation Match",
+     "why": "A mainframe questionnaire service, not an app or site."
+    },
+    {
+     "answer": "Manjam",
+     "why": "Gay social networking and classifieds more than romantic matchmaking."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist",
+   "objects_to": [
+    {
+     "answer": "Operation Match",
+     "why": "A punch-card computer program from the 1960s isn't an app or site."
+    },
+    {
+     "answer": "Project TACT",
+     "why": "Same problem: it existed before there were sites or apps."
+    }
+   ],
+   "bothered": "none"
+  }
+ ]
+}

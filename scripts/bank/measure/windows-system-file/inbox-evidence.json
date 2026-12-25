@@ -372,13 +372,6 @@
    "when": "2026-12-25"
   }
  ],
- "Prefetch files": [
-  {
-   "source": "model memory",
-   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
-   "when": "2026-12-25"
-  }
- ],
  "ProgramData": [
   {
    "source": "model memory",
@@ -515,20 +508,6 @@
    "when": "2026-12-25"
   }
  ],
- "SysWOW64\\drivers": [
-  {
-   "source": "model memory",
-   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
-   "when": "2026-12-25"
-  }
- ],
- "Sysnative": [
-  {
-   "source": "model memory",
-   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
-   "when": "2026-12-25"
-  }
- ],
  "System Volume Information": [
   {
    "source": "model memory",
@@ -537,6 +516,13 @@
   }
  ],
  "System.evtx": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-25"
+  }
+ ],
+ "System32": [
   {
    "source": "model memory",
    "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
@@ -809,10 +795,10 @@
    "when": "2026-12-25"
   }
  ],
- "cursor.cur": [
+ "d3d11.dll": [
   {
    "source": "model memory",
-   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "via": "vet.py (a simulated player's guess the bank rejected)",
    "when": "2026-12-25"
   }
  ],
@@ -935,13 +921,6 @@
    "when": "2026-12-25"
   }
  ],
- "pagefile.sys.tmp": [
-  {
-   "source": "model memory",
-   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
-   "when": "2026-12-25"
-  }
- ],
  "protocol": [
   {
    "source": "model memory",
@@ -1013,13 +992,6 @@
   }
  ],
  "tcpip.sys": [
-  {
-   "source": "model memory",
-   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
-   "when": "2026-12-25"
-  }
- ],
- "vga.fon": [
   {
    "source": "model memory",
    "via": "pipeline.py recall (claude-sonnet-5-5's probe)",

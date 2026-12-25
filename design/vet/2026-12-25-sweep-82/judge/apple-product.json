@@ -1,0 +1,55 @@
+{
+ "model": "claude-sonnet-5-6",
+ "input": "b6bcafd0e257cea7",
+ "rejected": [
+  {
+   "guess": "xcode",
+   "verdict": "scope-out",
+   "why": "Xcode is an Apple developer product and not a Mac, so \"product\" sensibly includes it, but the scope excludes software."
+  },
+  {
+   "guess": "testflight",
+   "verdict": "scope-out",
+   "why": "TestFlight is a named Apple offering that a broad reading of \"product\" includes, but the scope excludes software and services."
+  },
+  {
+   "guess": "Swift",
+   "verdict": "fair",
+   "why": "A programming language is a stretch for \"an Apple product\", even under a broad reading."
+  }
+ ],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "wider",
+   "note": "Counts software, services and developer tools as products."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "wider",
+   "note": "Possibly includes chips, though the reveal also shows a stricter device sense that balks at cloth and knitwear."
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "relation": "wider",
+   "note": "Includes programming languages and software."
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist",
+   "relation": "wider",
+   "note": "Includes services as well as consumer gadgets."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "Xserve",
+   "objection": "Tech-savvy gamer: it is a rack server running Mac OS X, effectively a Mac under another name."
+  }
+ ],
+ "clarity": 2,
+ "issue": "\"Product\" invites software and services such as Xcode and TestFlight, which the hardware-only scope rejects.",
+ "reword": "Name an Apple hardware product that isn't a Mac",
+ "sourcing": "curated",
+ "sourcing_why": "The members are real named products, but no single authoritative list covers all current, historical and accessory hardware.",
+ "structure": "fine"
+}

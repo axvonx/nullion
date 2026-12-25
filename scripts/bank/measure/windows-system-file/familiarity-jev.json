@@ -3814,5 +3814,429 @@
  "batang.ttc": {
   "score": 1.43,
   "confidence": 0.29
+ },
+ "storport.sys": {
+  "score": 1.38,
+  "confidence": 0.59
+ },
+ "fltMgr.sys": {
+  "score": 1.25,
+  "confidence": 0.63
+ },
+ "clfs.sys": {
+  "score": 0.91,
+  "confidence": 0.55
+ },
+ "WdFilter.sys": {
+  "score": 0.91,
+  "confidence": 0.56
+ },
+ "win32u.dll": {
+  "score": 1.4,
+  "confidence": 0.58
+ },
+ "bootstat.dat": {
+  "score": 1.02,
+  "confidence": 0.63
+ },
+ "boot.sdi": {
+  "score": 0.53,
+  "confidence": 0.76
+ },
+ "winpeshl.exe": {
+  "score": 0.89,
+  "confidence": 0.7
+ },
+ "BOOTNXT": {
+  "score": 1.12,
+  "confidence": 0.43
+ },
+ "DOSX.EXE": {
+  "score": 1.28,
+  "confidence": 0.56
+ },
+ "networks": {
+  "score": 1.25,
+  "confidence": 0.38
+ },
+ "BBI": {
+  "score": 0.66,
+  "confidence": 0.68
+ },
+ "$AttrDef": {
+  "score": 0.55,
+  "confidence": 0.75
+ },
+ "$UpCase": {
+  "score": 0.76,
+  "confidence": 0.64
+ },
+ "setuperr.log": {
+  "score": 1.01,
+  "confidence": 0.47
+ },
+ "setupact.log": {
+  "score": 0.82,
+  "confidence": 0.62
+ },
+ "ntuser.dat.LOG1": {
+  "score": 0.75,
+  "confidence": 0.63
+ },
+ "drivers.cab": {
+  "score": 1.69,
+  "confidence": 0.48
+ },
+ "BOOTSECT.BAK": {
+  "score": 1.36,
+  "confidence": 0.58
+ },
+ "bootsqm.dat": {
+  "score": 0.66,
+  "confidence": 0.68
+ },
+ "Windows Logon Sound.wav": {
+  "score": 1.65,
+  "confidence": 0.53
+ },
+ "Azul.jpg": {
+  "score": 0.94,
+  "confidence": 0.54
+ },
+ "cga40woa.fon": {
+  "score": 0.57,
+  "confidence": 0.73
+ },
+ "Clouds.bmp": {
+  "score": 2.21,
+  "confidence": 0.19
+ },
+ "Setup.bmp": {
+  "score": 1.2,
+  "confidence": 0.38
+ },
+ "LocalLow": {
+  "score": 0.3,
+  "confidence": 0.88
+ },
+ "chimes.wav": {
+  "score": 2.58,
+  "confidence": 0.12
+ },
+ "chord.wav": {
+  "score": 1.7,
+  "confidence": 0.35
+ },
+ "notify.wav": {
+  "score": 2.32,
+  "confidence": 0.26
+ },
+ "Windows Error.wav": {
+  "score": 1.98,
+  "confidence": 0.34
+ },
+ "Windows Ding.wav": {
+  "score": 1.94,
+  "confidence": 0.31
+ },
+ "img0.jpg": {
+  "score": 0.61,
+  "confidence": 0.7
+ },
+ "The Microsoft Sound.wav": {
+  "score": 1.77,
+  "confidence": 0.34
+ },
+ "Windows Shutdown.wav": {
+  "score": 2.03,
+  "confidence": 0.38
+ },
+ "Windows XP Startup.wav": {
+  "score": 2.03,
+  "confidence": 0.34
+ },
+ "NotoSansHK-VF.ttf": {
+  "score": 0.49,
+  "confidence": 0.76
+ },
+ "NotoSerifHK-VF.ttf": {
+  "score": 0.36,
+  "confidence": 0.84
+ },
+ "NotoSansJP-VF.ttf": {
+  "score": 0.44,
+  "confidence": 0.8
+ },
+ "NotoSerifJP-VF.ttf": {
+  "score": 0.37,
+  "confidence": 0.81
+ },
+ "NotoSansKR-VF.ttf": {
+  "score": 0.35,
+  "confidence": 0.82
+ },
+ "NotoSerifKR-VF.ttf": {
+  "score": 0.33,
+  "confidence": 0.84
+ },
+ "NotoSansSC-VF.ttf": {
+  "score": 0.22,
+  "confidence": 0.9
+ },
+ "NotoSerifSC-VF.ttf": {
+  "score": 0.25,
+  "confidence": 0.85
+ },
+ "NotoSansTC-VF.ttf": {
+  "score": 0.3,
+  "confidence": 0.84
+ },
+ "NotoSerifTC-VF.ttf": {
+  "score": 0.28,
+  "confidence": 0.89
+ },
+ "SansSerifCollection.ttf": {
+  "score": 1.59,
+  "confidence": 0.2
+ },
+ "LsaIso.exe": {
+  "score": 0.76,
+  "confidence": 0.62
+ },
+ "ntkrnlmp.exe": {
+  "score": 1.98,
+  "confidence": 0.41
+ },
+ "win32kfull.sys": {
+  "score": 1.39,
+  "confidence": 0.58
+ },
+ "ci.dll": {
+  "score": 1.22,
+  "confidence": 0.65
+ },
+ "tcpip.sys": {
+  "score": 2.17,
+  "confidence": 0.46
+ },
+ "ndis.sys": {
+  "score": 1.77,
+  "confidence": 0.5
+ },
+ "amsi.dll": {
+  "score": 1.82,
+  "confidence": 0.52
+ },
+ "dxgkrnl.sys": {
+  "score": 1.16,
+  "confidence": 0.68
+ },
+ "bootmgfw.efi": {
+  "score": 1.65,
+  "confidence": 0.55
+ },
+ "memtest.exe": {
+  "score": 0.63,
+  "confidence": 0.68
+ },
+ "bootvid.dll": {
+  "score": 1.15,
+  "confidence": 0.66
+ },
+ "DOSSHELL.EXE": {
+  "score": 2.04,
+  "confidence": 0.42
+ },
+ "UsrClass.dat": {
+  "score": 1.5,
+  "confidence": 0.59
+ },
+ "Amcache.hve": {
+  "score": 0.9,
+  "confidence": 0.56
+ },
+ "control.ini": {
+  "score": 2.36,
+  "confidence": 0.23
+ },
+ "System.evtx": {
+  "score": 1.25,
+  "confidence": 0.57
+ },
+ "Application.evtx": {
+  "score": 1.2,
+  "confidence": 0.4
+ },
+ "Security.evtx": {
+  "score": 1.73,
+  "confidence": 0.43
+ },
+ "WIN386.SWP": {
+  "score": 1.95,
+  "confidence": 0.36
+ },
+ "$UsnJrnl": {
+  "score": 0.8,
+  "confidence": 0.6
+ },
+ "IconCache.db": {
+  "score": 1.38,
+  "confidence": 0.62
+ },
+ "$Bitmap": {
+  "score": 1.21,
+  "confidence": 0.38
+ },
+ "$MFTMirr": {
+  "score": 0.81,
+  "confidence": 0.61
+ },
+ "WindowsUpdate.log": {
+  "score": 1.25,
+  "confidence": 0.58
+ },
+ "Minidump": {
+  "score": 1.43,
+  "confidence": 0.51
+ },
+ "SoftwareDistribution": {
+  "score": 1.35,
+  "confidence": 0.54
+ },
+ "Logs": {
+  "score": 0.54,
+  "confidence": 0.72
+ },
+ "CatRoot": {
+  "score": 0.61,
+  "confidence": 0.72
+ },
+ "Tasks": {
+  "score": 1.25,
+  "confidence": 0.5
+ },
+ "RuntimeBroker.exe": {
+  "score": 1.73,
+  "confidence": 0.53
+ },
+ "WmiPrvSE.exe": {
+  "score": 1.73,
+  "confidence": 0.52
+ },
+ "audiodg.exe": {
+  "score": 1.46,
+  "confidence": 0.6
+ },
+ "ntfs.sys": {
+  "score": 2.52,
+  "confidence": 0.63
+ },
+ "d3d9.dll": {
+  "score": 2.95,
+  "confidence": 0.32
+ },
+ "BCD": {
+  "score": 1.93,
+  "confidence": 0.44
+ },
+ "SAM": {
+  "score": 1.43,
+  "confidence": 0.28
+ },
+ "MEMORY.DMP": {
+  "score": 1.05,
+  "confidence": 0.47
+ },
+ "$Recycle.Bin": {
+  "score": 1.86,
+  "confidence": 0.45
+ },
+ "Prefetch": {
+  "score": 1.48,
+  "confidence": 0.58
+ },
+ "drivers": {
+  "score": 2.87,
+  "confidence": 0.02
+ },
+ "Documents and Settings": {
+  "score": 1.23,
+  "confidence": 0.55
+ },
+ "DriverStore": {
+  "score": 1.11,
+  "confidence": 0.61
+ },
+ "Windows.old": {
+  "score": 0.77,
+  "confidence": 0.64
+ },
+ "WindowsApps": {
+  "score": 1.01,
+  "confidence": 0.49
+ },
+ "Roaming": {
+  "score": 0.52,
+  "confidence": 0.73
+ },
+ "Bliss.bmp": {
+  "score": 2.66,
+  "confidence": 0.12
+ },
+ "tada.wav": {
+  "score": 2.43,
+  "confidence": 0.12
+ },
+ "ding.wav": {
+  "score": 2.65,
+  "confidence": 0.05
+ },
+ "d3d11.dll": {
+  "score": 3.13,
+  "confidence": 0.25
+ },
+ "3D Maze.scr": {
+  "score": 1.73,
+  "confidence": 0.41
+ },
+ "sihost.exe": {
+  "score": 1.72,
+  "confidence": 0.56
+ },
+ "taskhostw.exe": {
+  "score": 1.82,
+  "confidence": 0.5
+ },
+ "fontdrvhost.exe": {
+  "score": 1.25,
+  "confidence": 0.64
+ },
+ "smartscreen.exe": {
+  "score": 2.22,
+  "confidence": 0.36
+ },
+ "Zapotec.bmp": {
+  "score": 0.6,
+  "confidence": 0.74
+ },
+ "Winnt.bmp": {
+  "score": 1.0,
+  "confidence": 0.54
+ },
+ "Arcade.bmp": {
+  "score": 1.39,
+  "confidence": 0.5
+ },
+ "aero_arrow.cur": {
+  "score": 1.47,
+  "confidence": 0.55
+ },
+ "tahomabd.ttf": {
+  "score": 1.91,
+  "confidence": 0.4
+ },
+ "Report.wer": {
+  "score": 0.8,
+  "confidence": 0.6
  }
 }

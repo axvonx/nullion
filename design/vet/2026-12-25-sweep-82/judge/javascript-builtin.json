@@ -1,0 +1,78 @@
+{
+ "model": "claude-sonnet-5-6",
+ "input": "f74ce4da59a0fb89",
+ "rejected": [
+  {
+   "guess": "console.log",
+   "verdict": "scope-out",
+   "why": "Most people treat it as built into JavaScript, but it is host-defined rather than ECMAScript."
+  },
+  {
+   "guess": "setTimeout",
+   "verdict": "scope-out",
+   "why": "It is a global in every common engine and widely taken as JavaScript, but it is defined by the host."
+  },
+  {
+   "guess": "alert",
+   "verdict": "scope-out",
+   "why": "A casual reading of \"JavaScript built-in\" covers this no-import browser global, which the scope excludes as a host API."
+  },
+  {
+   "guess": "var",
+   "verdict": "fair",
+   "why": "It is a declaration keyword, not a built-in."
+  },
+  {
+   "guess": "if",
+   "verdict": "fair",
+   "why": "It is a statement keyword, not a built-in."
+  },
+  {
+   "guess": "document.write",
+   "verdict": "fair",
+   "why": "It is a DOM method on a browser object, not part of the JavaScript language."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "wider",
+   "note": "Leans on ECMAScript but might allow browser or Node globals."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "wider",
+   "note": "Loosely counts host globals such as console.log and setTimeout."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Thinks of MDN's objects, constructors and functions, and balks at bare data properties."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "wider",
+   "note": "Includes keywords and browser APIs."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "length",
+   "objection": "CS student and engineer: it is a data property, not an object, function or method."
+  },
+  {
+   "answer": "size",
+   "objection": "CS student and engineer: it is an accessor property on Map and Set, not a function or object."
+  },
+  {
+   "answer": "byteLength",
+   "objection": "CS student and engineer: it is a property of buffers and views, not a function or object."
+  }
+ ],
+ "clarity": 2,
+ "issue": "Players read \"JavaScript built-in\" as including host globals such as console.log, setTimeout and alert, which the ECMAScript-only scope rejects.",
+ "reword": "Name a JavaScript built-in (language spec only, no browser or Node APIs)",
+ "sourcing": "enumerable",
+ "sourcing_why": "ECMA-262 and ECMA-402 list every built-in object, function and property.",
+ "structure": "fine"
+}

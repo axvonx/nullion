@@ -1,0 +1,71 @@
+{
+ "model": "claude-sonnet-5-6",
+ "input": "7c8a7e6064b5828b",
+ "rejected": [
+  {
+   "guess": "caesar",
+   "verdict": "scope-out",
+   "why": "The Caesar cipher makes him a sensible 'famous codemaker from history', but the scope excludes people whose notable work was not cryptography and treats him as a cipher user."
+  },
+  {
+   "guess": "enigma guy turing",
+   "verdict": "fair",
+   "why": "This is a descriptive phrase rather than a clean name, and plain 'Turing' is accepted."
+  },
+  {
+   "guess": "ada lovelace",
+   "verdict": "fair",
+   "why": "She did no notable work designing or breaking ciphers."
+  }
+ ],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "matches",
+   "note": "Leans modern but allows historical figures, with no real narrowing of membership."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "matches",
+   "note": "Designers and breakers of ciphers, with a preference for familiar algorithm authors."
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Limits it to researchers with textbook algorithms or theory, so wartime staff such as Joan Clarke, Joseph Rochefort, Betty Webb and Jean Argles fall outside."
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist",
+   "relation": "matches",
+   "note": "Codemakers and codebreakers from any era matches the scope."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "John Adye",
+   "objection": "An intelligence agency director is not someone who designed or broke ciphers."
+  },
+  {
+   "answer": "Peter Marychurch",
+   "objection": "Running GCHQ is not cryptographic work."
+  },
+  {
+   "answer": "Betty Webb",
+   "objection": "Wartime intercept cataloguing and paraphrasing is not making or breaking ciphers."
+  },
+  {
+   "answer": "XiaoFeng Wang",
+   "objection": "A systems security researcher is not a cryptographer."
+  },
+  {
+   "answer": "Charles Barbier",
+   "objection": "A tactile writing system is not a cryptographic one."
+  }
+ ],
+ "clarity": 2,
+ "issue": "The prompt is read about as scoped, but the bank includes intelligence administrators, support staff and security or writing-system figures that players do not accept as cryptographers.",
+ "reword": "Name a cryptographer (cipher maker or breaker)",
+ "sourcing": "curated",
+ "sourcing_why": "Members are real named people, but no authoritative registry exists and category lists mix in agency staff and adjacent researchers that need hand vetting.",
+ "structure": "fine"
+}

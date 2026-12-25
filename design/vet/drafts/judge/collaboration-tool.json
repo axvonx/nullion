@@ -1,0 +1,76 @@
+{
+ "model": "claude-sonnet-5-6",
+ "input": "0acba36df4c75dff",
+ "rejected": [
+  {
+   "guess": "bugzilla",
+   "verdict": "scope-out",
+   "why": "The prompt says \"issue tracker\", and Bugzilla is a well-known one that teams use to track work, but the scope rules it a pure bug tracker."
+  },
+  {
+   "guess": "gitlab",
+   "verdict": "scope-out",
+   "why": "A player naming GitLab under \"issue tracker\" means its built-in issues and boards, but the scope refuses the bare code-host name."
+  },
+  {
+   "guess": "mantis",
+   "verdict": "scope-out",
+   "why": "MantisBT is an issue tracker in the plain sense of the prompt, but the scope excludes it as bug-only."
+  },
+  {
+   "guess": "discord",
+   "verdict": "scope-out",
+   "why": "Hobby and mod teams use it as a team workspace and Slack is accepted, but the scope rules it community chat."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "narrower",
+   "note": "Trackers, boards and perhaps all-in-one workspaces, but not chat or messaging."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "narrower",
+   "note": "Trackers and planning tools only, not chat, intranets or whiteboards, though pure bug trackers count."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Task-organising tools such as boards and trackers, not chat or social networks."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "narrower",
+   "note": "Shared to-do lists and boards, so pure chat does not count, although Discord was tried as a group hub."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "Microsoft Lync",
+   "objection": "All four: it is instant messaging and calls, with no task tracking or board."
+  },
+  {
+   "answer": "HipChat",
+   "objection": "Developer and hobbyist: pure chat with no tickets, sprints or to-do list."
+  },
+  {
+   "answer": "Slack",
+   "objection": "Developer and engineer: work is discussed there but not tracked there."
+  },
+  {
+   "answer": "Rocket.Chat",
+   "objection": "CS student: team chat does not organise tasks."
+  },
+  {
+   "answer": "Wire",
+   "objection": "Engineer and hobbyist: an encrypted messenger with no work items or planning."
+  }
+ ],
+ "clarity": 3,
+ "issue": "Players read the prompt as task and issue tracking, while the scope and bank also count pure team chat and other collaboration apps.",
+ "reword": "Name a team collaboration app (e.g. team chat, a task board, project tracker or shared workspace)",
+ "sourcing": "curated",
+ "sourcing_why": "The members are real named products, but no registry defines them, so they must be assembled from several category lists.",
+ "structure": "Shaky: it merges project tracking with team chat and general collaboration software, which players see as separate kinds."
+}

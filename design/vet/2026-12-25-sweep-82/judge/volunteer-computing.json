@@ -1,0 +1,51 @@
+{
+ "model": "claude-sonnet-5-6",
+ "input": "94d8c5f12c52c14f",
+ "rejected": [],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "narrower",
+   "note": "Leans to research projects, so art, rendering and puzzle efforts look out of place."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "matches",
+   "note": "Donated idle cycles, platforms and projects both count."
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "relation": "matches",
+   "note": "Public-resource computing matches the scope, with a slightly stricter line against commercial and grid-flavoured efforts."
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist",
+   "relation": "narrower",
+   "note": "Expects programs that help science, though the prompt and scope do not require it."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "Electric Sheep",
+   "objection": "Science-only reading (gamer, developer): it is an art screensaver, not research."
+  },
+  {
+   "answer": "SheepIt Renderfarm",
+   "objection": "Science-only reading (gamer, developer): it renders users' Blender projects."
+  },
+  {
+   "answer": "Renderfarm.fi",
+   "objection": "Science-only reading (gamer): it renders animations, not research."
+  },
+  {
+   "answer": "Big and Ugly Rendering Project",
+   "objection": "Science-only reading (gamer): it is distributed rendering, not science."
+  }
+ ],
+ "clarity": 1,
+ "issue": "Some players assume volunteer computing means scientific research, so a few rendering, art and crypto-linked entries look odd at the reveal.",
+ "reword": null,
+ "sourcing": "curated",
+ "sourcing_why": "BOINC's project list and Wikipedia cover much of it, but standalone and defunct projects must be assembled from many places.",
+ "structure": "fine"
+}

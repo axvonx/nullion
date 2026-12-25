@@ -90,6 +90,16 @@
    "verdict": "unsure",
    "when": "2026-12-25 11:45 UTC",
    "why": "No known actor by this name; possibly a garble of Equation Group."
+  },
+  {
+   "first_why": "Cannot confirm a threat actor by this name.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 1/1",
+   "verdict": "unsure",
+   "when": "2026-12-25 13:14 UTC",
+   "why": "No known actor by this name; possibly a garble of Equation Group."
   }
  ],
  "FIN11": [
@@ -441,6 +451,15 @@
    "verdict": "reject",
    "when": "2026-12-25 11:45 UTC",
    "why": "Security research team issuing unofficial patches."
+  }
+ ],
+ "fail0verflow": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 1/1",
+   "verdict": "accept",
+   "when": "2026-12-25 13:14 UTC",
+   "why": "Real hacking group known for PS3 and Wii U console exploits."
   }
  ]
 }

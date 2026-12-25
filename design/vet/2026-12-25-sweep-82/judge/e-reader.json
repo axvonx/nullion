@@ -1,0 +1,61 @@
+{
+ "model": "claude-sonnet-5-6",
+ "input": "06597b430a98f89f",
+ "rejected": [
+  {
+   "guess": "ipad",
+   "verdict": "fair",
+   "why": "A general-purpose tablet is not an e-reader in ordinary usage, even though e-books can be read on it."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "narrower",
+   "note": "Means dedicated book readers, so doubts writing-first slates, hybrid tablets and disc-based reference players."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "narrower",
+   "note": "Requires e-ink, so excludes historical LCD readers that the scope includes."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "wider",
+   "note": "Mostly matches, including notetakers, but would try tablets or apps when stuck."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "narrower",
+   "note": "Means Kindle-like book readers, not handwriting notepads, PDAs or tablet hybrids."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "reMarkable",
+   "objection": "Gamer and web developer: a writing tablet more than an e-reader."
+  },
+  {
+   "answer": "Supernote",
+   "objection": "Gamer and web developer: a handwriting notebook, not a book reader."
+  },
+  {
+   "answer": "Data Discman",
+   "objection": "All four in some form: a disc-based reference player, not what they call an e-reader."
+  },
+  {
+   "answer": "Rocket eBook",
+   "objection": "Engineer: an LCD device, so not an e-ink reader."
+  },
+  {
+   "answer": "Pocket eDGe",
+   "objection": "Web developer: a tablet and netbook hybrid, not a dedicated reader."
+  }
+ ],
+ "clarity": 2,
+ "issue": "Many players take \"e-reader\" to mean a Kindle-like book reader, while the bank also includes handwriting-first e-paper notepads and some borderline early handhelds.",
+ "reword": "Name an e-reader (e-paper notepads count)",
+ "sourcing": "curated",
+ "sourcing_why": "The product lines are real and named, but no authoritative registry exists, so they must be assembled from wiki categories, vendor pages and historical accounts.",
+ "structure": "fine"
+}

@@ -1182,3 +1182,15 @@ Bit Flip:
 | precision | done | 10 |
 | search | done | 4 |
 | report | running |  |
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-12-25 13:20 UTC (Sonnet; its 1 unsure to Opus, which answered 1; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (38): Rapid Roll, Snake Xenzia, Pairs II, Bantumi, Link5, Snake III, Gravity Defied, Ancient Empires, Great Big War Game, Bubble Bash, Tiny Wings, Infinity Blade, Alto's Adventure, Draw Something, Canabalt, Super Hexagon, Ridiculous Fishing, Superbrothers: Sword & Sworcery EP, Device 6, Zombies, Run!, Space Invaders Infinity Gene, Rise of Kingdoms, Royal Match, Diablo Immortal, Arknights, Umamusume: Pretty Derby, Summoners War, Lords Mobile, Chrono Trigger, Slay the Spire, Papers, Please, Limbo, Civilization VI, Assassin's Creed Mirage, Warcraft Rumble, Dr. Mario World, Doom, Chess.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/mobile-game.md: 0.
+- Left for you in the Inbox: 0 (0 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

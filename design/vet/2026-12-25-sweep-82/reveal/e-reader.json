@@ -1,0 +1,130 @@
+{
+ "model": "claude-sonnet-5-6",
+ "input": "99c11765cbf7dd5b",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "objects_to": [
+    {
+     "answer": "Franklin eBookMan",
+     "why": "A handheld PDA that could read e-books, not a dedicated e-reader."
+    },
+    {
+     "answer": "EnTourage eDGe",
+     "why": "A dual-screen tablet and netbook hybrid, not a dedicated reader."
+    },
+    {
+     "answer": "Pocket eDGe",
+     "why": "The smaller version of that hybrid tablet, so a general-purpose device."
+    },
+    {
+     "answer": "reMarkable",
+     "why": "A note-taking and writing tablet more than an e-reader."
+    },
+    {
+     "answer": "Supernote",
+     "why": "A digital notebook for handwriting, not primarily for reading books."
+    },
+    {
+     "answer": "Sony Digital Paper",
+     "why": "A PDF annotation slate for office documents, not an e-reader."
+    },
+    {
+     "answer": "Pandigital Novel",
+     "why": "Essentially a cheap colour Android tablet marketed as a reader."
+    },
+    {
+     "answer": "Data Discman",
+     "why": "A CD-based electronic reference player, not what I mean by an e-reader."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "Data Discman",
+     "why": "An LCD disc player for electronic books, with no e-ink."
+    },
+    {
+     "answer": "Franklin eBookMan",
+     "why": "An LCD PDA, not an e-ink reader."
+    },
+    {
+     "answer": "Rocket eBook",
+     "why": "An early reader with a backlit LCD, not e-ink."
+    },
+    {
+     "answer": "SoftBook",
+     "why": "LCD-based, so it is not an e-ink device."
+    },
+    {
+     "answer": "Gemstar eBook",
+     "why": "The LCD successor to the Rocket and SoftBook, not e-ink."
+    },
+    {
+     "answer": "Pandigital Novel",
+     "why": "An LCD Android tablet."
+    },
+    {
+     "answer": "eBookwise",
+     "why": "An LCD reader derived from the Gemstar hardware."
+    },
+    {
+     "answer": "goReader",
+     "why": "An LCD textbook tablet, not e-paper."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "Data Discman",
+     "why": "A disc-based electronic dictionary-style player isn't something I'd call an e-book reading device today."
+    }
+   ],
+   "bothered": "none"
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "reMarkable",
+     "why": "It's a digital notepad for writing, not a Kindle-type gadget."
+    },
+    {
+     "answer": "Supernote",
+     "why": "Another handwriting notebook rather than a book reader."
+    },
+    {
+     "answer": "Sony Digital Paper",
+     "why": "A big work tablet for marking up PDFs, not Kindle-like."
+    },
+    {
+     "answer": "Fujitsu Quaderno",
+     "why": "An electronic paper notepad, not a book reader."
+    },
+    {
+     "answer": "EnTourage eDGe",
+     "why": "A clunky two-screen tablet computer, not like a Kindle."
+    },
+    {
+     "answer": "Franklin eBookMan",
+     "why": "That's more of a PDA organiser."
+    },
+    {
+     "answer": "Data Discman",
+     "why": "A portable disc player with a keyboard, nothing like a Kindle."
+    },
+    {
+     "answer": "iFlytek AINote",
+     "why": "An AI note-taking tablet, not an e-reader."
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

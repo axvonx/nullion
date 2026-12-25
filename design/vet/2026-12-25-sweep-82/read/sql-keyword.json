@@ -1,0 +1,61 @@
+{
+ "prompt": "Name a SQL keyword",
+ "model": "claude-sonnet-5-6",
+ "input": "db79ce38b509e321",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Name any reserved word from SQL as I write it in queries, counting clause and command words like SELECT or JOIN and probably not function names or data types.",
+   "answers": [
+    "SELECT",
+    "FROM",
+    "WHERE",
+    "JOIN",
+    "INSERT",
+    "UPDATE"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Name a word that is part of the SQL language, mostly the basic statements I remember from occasional SQLite or database use.",
+   "answers": [
+    "select",
+    "insert",
+    "delete",
+    "where",
+    "create",
+    "drop"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Name any keyword in standard SQL, including DDL, DML, DCL and transaction words from my database course.",
+   "answers": [
+    "SELECT",
+    "WHERE",
+    "GROUP BY",
+    "HAVING",
+    "CREATE",
+    "GRANT"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name one of those capital-letter command words from database code, like the ones seen in SQL injection jokes.",
+   "answers": [
+    "SELECT",
+    "DROP",
+    "TABLE",
+    "DELETE",
+    "FROM",
+    "WHERE"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Only strictly reserved words in the ANSI/ISO SQL standard, excluding non-reserved and vendor-specific words.",
+  "Any keyword in any SQL dialect (MySQL, PostgreSQL, T-SQL, SQLite), including things like LIMIT, TOP or PRAGMA.",
+  "Statements or clauses counted as units, so multi-word forms like ORDER BY, LEFT JOIN or INSERT INTO are answers.",
+  "Anything built into SQL, including function names like COUNT or SUM and data types like VARCHAR or INT."
+ ]
+}

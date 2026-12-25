@@ -1,0 +1,62 @@
+{
+ "prompt": "Name an internet slang acronym",
+ "model": "claude-sonnet-5-6",
+ "input": "5f49ef6707ec3220",
+ "players": [
+  {
+   "who": "web or app developer",
+   "reads_as": "Name any abbreviation people type in chats, forums or comments, taken broadly enough to include dev-flavoured ones like IMO or TL;DR but not technical acronyms like API.",
+   "answers": [
+    "lol",
+    "brb",
+    "imo",
+    "tldr",
+    "afaik",
+    "lgtm"
+   ]
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "reads_as": "Name an initialism used as online shorthand, leaning toward old Usenet and forum staples and excluding protocol or hardware acronyms.",
+   "answers": [
+    "LOL",
+    "RTFM",
+    "AFAIK",
+    "IIRC",
+    "BTW",
+    "YMMV"
+   ]
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "reads_as": "Name a casual texting or internet abbreviation, strictly formed from initials if being careful, though everyday slang would come out first.",
+   "answers": [
+    "lol",
+    "brb",
+    "omg",
+    "idk",
+    "btw",
+    "fyi"
+   ]
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist, not a programmer",
+   "reads_as": "Name any short chat slang, including gaming terms, without worrying whether it is technically an acronym.",
+   "answers": [
+    "lol",
+    "gg",
+    "afk",
+    "brb",
+    "lmao",
+    "glhf"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Any internet slang abbreviation counts, including non-initialisms and clippings such as pls, thx or sus.",
+  "Only true acronyms pronounced as words count, such as YOLO, FOMO, GOAT or AFK said aloud as letters being excluded.",
+  "Narrowed to gaming chat shorthand such as GG, AFK, NPC or OP.",
+  "Narrowed to tech forum and developer shorthand such as RTFM, PEBKAC, LGTM or IANAL.",
+  "Narrowed to current social media and Gen Z slang such as FR, NGL, ISTG or IYKYK."
+ ]
+}

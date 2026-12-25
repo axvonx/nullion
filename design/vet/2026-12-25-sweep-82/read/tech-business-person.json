@@ -1,0 +1,62 @@
+{
+ "prompt": "Name a tech company founder or CEO",
+ "model": "claude-sonnet-5-6",
+ "input": "60f6a20113455a97",
+ "players": [
+  {
+   "who": "web or app developer",
+   "reads_as": "Name any well-known person who founded or currently runs a tech company, famous ones counting just as well as current CEOs, though I'd try some less obvious dev-tool people for points.",
+   "answers": [
+    "bill gates",
+    "steve jobs",
+    "zuckerberg",
+    "sam altman",
+    "guillermo rauch",
+    "dhh"
+   ]
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "reads_as": "Name a founder or CEO of a tech company, past or present, and I'd lean toward chip and hardware people.",
+   "answers": [
+    "jensen huang",
+    "lisa su",
+    "gordon moore",
+    "robert noyce",
+    "pat gelsinger",
+    "eben upton"
+   ]
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "reads_as": "Name any person who founded or led a tech company, including historical computing figures.",
+   "answers": [
+    "bill gates",
+    "steve jobs",
+    "larry page",
+    "sergey brin",
+    "grace hopper",
+    "ken olsen"
+   ]
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist",
+   "reads_as": "Name a famous tech boss, and game companies and PC hardware brands count as tech.",
+   "answers": [
+    "elon musk",
+    "gabe newell",
+    "jensen",
+    "lisa su",
+    "tim sweeney",
+    "palmer luckey"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Only people who currently hold a founder or CEO role, excluding former CEOs and deceased founders.",
+  "Narrow 'tech' to software and internet companies, excluding hardware, chip and electronics makers.",
+  "Widen 'tech' to include video game studios and publishers.",
+  "Widen 'tech' to any technology-driven company, such as electric cars, aerospace, biotech or fintech.",
+  "Include older electronics and business-machine founders, such as those of Sony, IBM or HP."
+ ]
+}

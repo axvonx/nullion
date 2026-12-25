@@ -1,0 +1,71 @@
+{
+ "model": "claude-sonnet-5-6",
+ "input": "6bb80c057667e800",
+ "rejected": [
+  {
+   "guess": "airdrop",
+   "verdict": "scope-out",
+   "why": "Players commonly call AirDrop a wireless technology, but the scope excludes vendor features built on Wi-Fi and Bluetooth."
+  },
+  {
+   "guess": "gps",
+   "verdict": "scope-out",
+   "why": "GPS is plainly wireless and non-cellular, but the scope excludes satellite services."
+  },
+  {
+   "guess": "lightspeed",
+   "verdict": "scope-out",
+   "why": "Logitech Lightspeed is a named non-cellular wireless technology, but the scope excludes proprietary peripheral links."
+  }
+ ],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "narrower",
+   "note": "Data communication standards or protocols, mostly device-exposed; objects to power transfer and physical techniques such as Microwave transmission, Tropospheric scatter, Meteor burst communications, Microwave power transmission, Resonant inductive coupling, Rezence, SAE J2954 and Cota."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "narrower",
+   "note": "Data link protocols and PHYs; objects to Microwave power transmission, Resonant inductive coupling, SAE J2954, AirFuel, Power Matters Alliance, Ki Cordless Kitchen, Cota and Tropospheric scatter."
+  },
+  {
+   "who": "CS student",
+   "relation": "narrower",
+   "note": "Networking technologies only; objects to Qi, Rezence, AirFuel, SAE J2954, Power Matters Alliance, Cota, Microwave power transmission and Resonant inductive coupling."
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist",
+   "relation": "wider",
+   "note": "Includes brand-name features and proprietary dongle links, which the scope excludes."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "Microwave power transmission",
+   "objection": "Developer, engineer and student readings: it sends power, not data, and is not a standard."
+  },
+  {
+   "answer": "Resonant inductive coupling",
+   "objection": "Developer, engineer and student readings: a physics principle, not a protocol or networking technology."
+  },
+  {
+   "answer": "Tropospheric scatter",
+   "objection": "Developer and engineer readings: a radio propagation mode, not a standard or protocol."
+  },
+  {
+   "answer": "SAE J2954",
+   "objection": "Developer, engineer and student readings: an EV charging specification, not a communication standard."
+  },
+  {
+   "answer": "Power Matters Alliance",
+   "objection": "Engineer and student readings: an industry organisation, not a technology."
+  }
+ ],
+ "clarity": 2,
+ "issue": "The prompt does not signal that brand features and satellite services are out or that wireless charging is in, so sensible guesses are rejected and data-link readers question the power and propagation entries.",
+ "reword": "Name a wireless data or charging standard (not cellular or a brand feature)",
+ "sourcing": "curated",
+ "sourcing_why": "The members are real named technologies, but they are spread across IEEE, industry alliances, ISO and proprietary specifications with no single registry.",
+ "structure": "fine"
+}

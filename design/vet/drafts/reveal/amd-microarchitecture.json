@@ -1,0 +1,126 @@
+{
+ "model": "claude-sonnet-5-6",
+ "input": "29c2bf1822654ab1",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "objects_to": [
+    {
+     "answer": "Family 11h",
+     "why": "That's an AMD internal family number, not a generation or core codename anyone would name."
+    }
+   ],
+   "bothered": "none"
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "Vishera",
+     "why": "A die/product codename for Piledriver-based FX chips, not a core design."
+    },
+    {
+     "answer": "Zeppelin",
+     "why": "The name of a die used in first-gen Ryzen and EPYC; the core is Zen."
+    },
+    {
+     "answer": "Barcelona",
+     "why": "A quad-core Opteron die codename; the core is K10."
+    },
+    {
+     "answer": "Llano",
+     "why": "An APU product codename, not a microarchitecture."
+    },
+    {
+     "answer": "Raven Ridge",
+     "why": "An APU die combining Zen cores and Vega graphics, not a core design."
+    },
+    {
+     "answer": "Thunderbird",
+     "why": "An Athlon core revision and product codename of K7."
+    },
+    {
+     "answer": "Magny-Cours",
+     "why": "A multi-die Opteron package of K10 cores."
+    },
+    {
+     "answer": "Mendocino",
+     "why": "An APU product codename using Zen 2 cores."
+    }
+   ],
+   "bothered": "strong"
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "Llano",
+     "why": "That's an APU chip name, not a core design discussed in architecture material."
+    },
+    {
+     "answer": "Raven Ridge",
+     "why": "A chip codename, not a K-number or Zen generation."
+    },
+    {
+     "answer": "Paris",
+     "why": "Just a Sempron core codename named after a city, not an architecture."
+    },
+    {
+     "answer": "Dublin",
+     "why": "A mobile chip codename, not a microarchitecture."
+    },
+    {
+     "answer": "Sparta",
+     "why": "A single-core Sempron die name, not a design."
+    },
+    {
+     "answer": "Egypt",
+     "why": "An Opteron server codename; the architecture is K8."
+    },
+    {
+     "answer": "Zeppelin",
+     "why": "A die name; the architecture is Zen."
+    },
+    {
+     "answer": "Pluto",
+     "why": "An early Athlon process-shrink codename, not a separate architecture."
+    }
+   ],
+   "bothered": "strong"
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "K6-2",
+     "why": "That's a 1990s processor model, long before FX or Ryzen."
+    },
+    {
+     "answer": "K5",
+     "why": "A mid-90s chip, nowhere near the Ryzen or FX era."
+    },
+    {
+     "answer": "K6",
+     "why": "Predates the FX and Ryzen era."
+    },
+    {
+     "answer": "K6-III",
+     "why": "An old Socket 7 processor model, not from the era I meant."
+    },
+    {
+     "answer": "Argon",
+     "why": "The original Athlon core codename from 1999, way before FX."
+    },
+    {
+     "answer": "Spitfire",
+     "why": "An early Duron codename, outside the Ryzen/FX era."
+    },
+    {
+     "answer": "Thunderbird",
+     "why": "A 2000-era Athlon, not Ryzen or FX."
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

@@ -1,0 +1,125 @@
+{
+ "model": "claude-sonnet-5-6",
+ "input": "233120d9aef33d18",
+ "players": [
+  {
+   "who": "web or app developer",
+   "objects_to": [
+    {
+     "answer": "shannon",
+     "why": "Information-theory measure, not a data size like bytes and their multiples."
+    },
+    {
+     "answer": "nat",
+     "why": "A logarithmic entropy unit, not something you size data in."
+    },
+    {
+     "answer": "hartley",
+     "why": "Information-theory unit, not a storage size."
+    },
+    {
+     "answer": "deciban",
+     "why": "A weight-of-evidence measure from statistics, not a data size."
+    },
+    {
+     "answer": "centiban",
+     "why": "Evidence-scoring unit from codebreaking, not data size."
+    },
+    {
+     "answer": "qubit",
+     "why": "A quantum computing element, not a data-size unit."
+    },
+    {
+     "answer": "cobit",
+     "why": "A quantum information resource, not a size anyone measures data in."
+    },
+    {
+     "answer": "XMMWORD",
+     "why": "An assembler operand-size keyword for SIMD registers, not a data-size unit I'd recognise."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "deciban",
+     "why": "Statistical weight of evidence, not a storage or word-size unit."
+    },
+    {
+     "answer": "centiban",
+     "why": "Evidence measure, not a digital storage unit."
+    },
+    {
+     "answer": "hartley",
+     "why": "Information-theory unit, not a storage or word grouping."
+    },
+    {
+     "answer": "nat",
+     "why": "Entropy unit based on natural log, not a digital storage size."
+    },
+    {
+     "answer": "shannon",
+     "why": "Measures entropy, not storage or word width."
+    },
+    {
+     "answer": "millishannon",
+     "why": "A fraction of an entropy unit, meaningless as a storage or word size."
+    },
+    {
+     "answer": "cobit",
+     "why": "Quantum communication resource, not a machine storage grouping."
+    },
+    {
+     "answer": "rebit",
+     "why": "A theoretical real-amplitude quantum state, not a hardware data unit."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "objects_to": [],
+   "bothered": "none"
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist",
+   "objects_to": [
+    {
+     "answer": "shannon",
+     "why": "That's theory stuff, not a file or drive size."
+    },
+    {
+     "answer": "hartley",
+     "why": "Never shows up as a size on a download or drive."
+    },
+    {
+     "answer": "deciban",
+     "why": "Sounds like a statistics or sound thing, not a size."
+    },
+    {
+     "answer": "qubit",
+     "why": "It's a quantum computer part, not a file size."
+    },
+    {
+     "answer": "word",
+     "why": "A CPU chunk, not how files or drives are measured."
+    },
+    {
+     "answer": "XMMWORD",
+     "why": "Looks like programmer code, not a storage size."
+    },
+    {
+     "answer": "paragraph",
+     "why": "That's a piece of writing, not a data size."
+    },
+    {
+     "answer": "nickel",
+     "why": "That's a coin or a metal; how is it a file size?"
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

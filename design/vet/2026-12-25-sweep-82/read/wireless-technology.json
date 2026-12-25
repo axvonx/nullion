@@ -1,0 +1,62 @@
+{
+ "prompt": "Name a wireless technology (not cellular)",
+ "model": "claude-sonnet-5-6",
+ "input": "a22973849e4fa1b2",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Name any wireless communication standard or protocol that isn't a mobile network generation, mostly the ones a phone or laptop API exposes.",
+   "answers": [
+    "wifi",
+    "bluetooth",
+    "nfc",
+    "ble",
+    "airdrop",
+    "gps"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Name a non-cellular radio or wireless link protocol, leaning toward the low-power IoT stacks and PHY standards I'd put on a board.",
+   "answers": [
+    "wifi",
+    "ble",
+    "zigbee",
+    "lora",
+    "thread",
+    "uwb"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Name a wireless networking technology or IEEE 802 standard outside the cellular family.",
+   "answers": [
+    "wifi",
+    "bluetooth",
+    "802.11",
+    "nfc",
+    "wimax",
+    "zigbee"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name anything that connects gadgets without a cable, other than phone signal, including brand-name features.",
+   "answers": [
+    "wifi",
+    "bluetooth",
+    "nfc",
+    "infrared",
+    "rfid",
+    "lightspeed"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Any technology that works without wires, including non-data ones such as wireless charging (Qi) or wireless power transfer.",
+  "Only radio-based technologies, which excludes optical links like infrared (IrDA) and Li-Fi.",
+  "Only short-range personal or local area networking, which excludes satellite, GPS, broadcast radio and long-range links.",
+  "Broad sense including broadcast and positioning systems such as FM radio, DAB, TV, GPS and satellite.",
+  "Vendor or product features and dongle protocols count, such as AirDrop, AirPlay, Miracast, Chromecast, Logitech Lightspeed or HyperSpeed."
+ ]
+}

@@ -1,0 +1,58 @@
+{
+ "model": "claude-sonnet-5-6",
+ "input": "49f476393ca44451",
+ "rejected": [
+  {
+   "guess": "graph api",
+   "verdict": "scope-out",
+   "why": "Microsoft Graph is literally a Microsoft API, so a web developer would feel cheated by the cloud-service exclusion."
+  },
+  {
+   "guess": "visual c++ redistributable",
+   "verdict": "fair",
+   "why": "It is an installer package for runtime libraries, not a named API or framework."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "wider",
+   "note": "Includes cloud APIs such as Graph and open-source developer tooling such as TypeScript tooling."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "matches",
+   "note": "Leads with native, driver and graphics layers but still counts .NET."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "matches",
+   "note": "Treats APIs, frameworks and libraries loosely as one family, which fits the scope."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "different",
+   "note": "Reads it as runtime components seen in installers and driver settings, not things developers build against."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "Visual Basic Extension",
+   "objection": "Developer, engineer and student readings: it is a component file format, not an API or framework."
+  },
+  {
+   "answer": "Fahrenheit",
+   "objection": "Developer, engineer and student readings: a cancelled graphics API project that never became a usable API."
+  },
+  {
+   "answer": "Cross-platform Audio Creation Tool",
+   "objection": "Engineer and student readings: it is named and known as an authoring tool, despite its runtime library."
+  }
+ ],
+ "clarity": 2,
+ "issue": "\"Microsoft API\" invites cloud APIs such as Microsoft Graph, while the scope limits answers to Windows-platform and .NET programming technologies.",
+ "reword": "Name a Windows or .NET API or framework",
+ "sourcing": "curated",
+ "sourcing_why": "Members are real named technologies, but no single authoritative list covers current and retired ones, so they must be assembled from docs and wiki categories.",
+ "structure": "fine"
+}

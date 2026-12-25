@@ -1,0 +1,138 @@
+{
+ "model": "claude-sonnet-5-6",
+ "input": "24db75b09749c00f",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "objects_to": [
+    {
+     "answer": "Microwave transmission",
+     "why": "A physical transmission technique, not a named standard or protocol."
+    },
+    {
+     "answer": "Tropospheric scatter",
+     "why": "A radio propagation phenomenon and method, not a communication standard."
+    },
+    {
+     "answer": "Microwave power transmission",
+     "why": "Sends power, not data, so it isn't a communication protocol."
+    },
+    {
+     "answer": "Resonant inductive coupling",
+     "why": "A physics principle for coupling energy, not a protocol."
+    },
+    {
+     "answer": "Cota",
+     "why": "Wireless charging product, not a communication standard."
+    },
+    {
+     "answer": "Rezence",
+     "why": "A charging standard, not communication."
+    },
+    {
+     "answer": "SAE J2954",
+     "why": "Electric vehicle wireless charging spec, not a communication standard."
+    },
+    {
+     "answer": "Meteor burst communications",
+     "why": "A propagation technique, not a protocol any device exposes."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "Microwave power transmission",
+     "why": "Power beaming, not a data link."
+    },
+    {
+     "answer": "Cota",
+     "why": "Over-the-air charging, not a link protocol."
+    },
+    {
+     "answer": "SAE J2954",
+     "why": "EV charging power transfer standard, not a data link."
+    },
+    {
+     "answer": "AirFuel",
+     "why": "A wireless charging alliance and standard, not a radio link protocol."
+    },
+    {
+     "answer": "Resonant inductive coupling",
+     "why": "A physical principle for power transfer, not a protocol or PHY."
+    },
+    {
+     "answer": "Power Matters Alliance",
+     "why": "An industry body for charging, not a link protocol."
+    },
+    {
+     "answer": "Ki Cordless Kitchen",
+     "why": "Powers kitchen appliances; it's a charging standard."
+    },
+    {
+     "answer": "Tropospheric scatter",
+     "why": "A propagation mode, not a protocol or PHY standard."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "Microwave power transmission",
+     "why": "Transmits energy, not network data."
+    },
+    {
+     "answer": "Resonant inductive coupling",
+     "why": "An electromagnetics principle, not a networking technology."
+    },
+    {
+     "answer": "Qi",
+     "why": "Wireless charging, not networking."
+    },
+    {
+     "answer": "Rezence",
+     "why": "Charging standard, not networking."
+    },
+    {
+     "answer": "SAE J2954",
+     "why": "Vehicle charging standard, not networking or IEEE 802."
+    },
+    {
+     "answer": "Power Matters Alliance",
+     "why": "A charging organisation, not a networking technology."
+    },
+    {
+     "answer": "Cota",
+     "why": "Power delivery, not networking."
+    },
+    {
+     "answer": "AirFuel",
+     "why": "Charging, not networking."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "Tropospheric scatter",
+     "why": "That's how radio waves bounce in the atmosphere, not something connecting gadgets."
+    },
+    {
+     "answer": "Meteor burst communications",
+     "why": "Bouncing signals off meteor trails isn't a gadget connection feature."
+    },
+    {
+     "answer": "Power Matters Alliance",
+     "why": "It's a group of companies, not a way to connect anything."
+    }
+   ],
+   "bothered": "none"
+  }
+ ]
+}

@@ -1,0 +1,63 @@
+{
+ "prompt": "Name a smartwatch or fitness tracker line",
+ "model": "claude-sonnet-5-6",
+ "input": "2c9a715a3b5cd8d9",
+ "players": [
+  {
+   "who": "web or app developer",
+   "reads_as": "Name a wearable product line, brand or series, such as Apple Watch or Fitbit, that tracks fitness or acts as a smartwatch, with brand names probably accepted too.",
+   "answers": [
+    "apple watch",
+    "galaxy watch",
+    "fitbit",
+    "pixel watch",
+    "garmin",
+    "pebble"
+   ]
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "reads_as": "Name any watch or band product family, leaning toward ones with interesting hardware or hackable firmware as well as the mainstream ones.",
+   "answers": [
+    "pebble",
+    "pinetime",
+    "apple watch",
+    "garmin fenix",
+    "bangle.js",
+    "amazfit"
+   ]
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "reads_as": "Name a well-known smartwatch or tracker, where a brand or a model line both seem fine.",
+   "answers": [
+    "apple watch",
+    "fitbit",
+    "galaxy watch",
+    "garmin",
+    "pixel watch",
+    "mi band"
+   ]
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist",
+   "reads_as": "Name watches and fitness bands you can buy, including sport and budget lines, with sub-series likely counting separately.",
+   "answers": [
+    "apple watch",
+    "fitbit charge",
+    "galaxy watch",
+    "garmin forerunner",
+    "mi band",
+    "whoop"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Manufacturers or brands only (Apple, Samsung, Garmin) rather than product lines.",
+  "Specific series within a brand (Fitbit Versa, Garmin Venu, Galaxy Fit), each counted as its own answer.",
+  "Specific models or generations (Apple Watch Ultra 2, Charge 6) as separate answers.",
+  "Wider field of any wearable health tracker, including screenless bands and smart rings (Whoop, Oura).",
+  "Narrower field of app-running smartwatches only, excluding basic fitness bands.",
+  "Historical or discontinued lines count too (Pebble, Jawbone UP, Microsoft Band, Sony SmartWatch)."
+ ]
+}

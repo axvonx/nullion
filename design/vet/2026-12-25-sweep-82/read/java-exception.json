@@ -1,0 +1,60 @@
+{
+ "prompt": "Name a Java exception or error",
+ "model": "claude-sonnet-5-6",
+ "input": "abff92757a173c11",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Name any Java throwable class, most likely one I've seen in a stack trace, with no distinction between Exception and Error.",
+   "answers": [
+    "NullPointerException",
+    "IllegalArgumentException",
+    "ClassNotFoundException",
+    "ArrayIndexOutOfBoundsException",
+    "IOException",
+    "ConcurrentModificationException"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "List Java exception or error class names, which I recall mostly from school or from crashing tools and JVM logs.",
+   "answers": [
+    "NullPointerException",
+    "OutOfMemoryError",
+    "StackOverflowError",
+    "IOException",
+    "segfault",
+    "InterruptedException"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Name a class under Throwable, either an Exception or an Error, and textbook checked and unchecked examples all count.",
+   "answers": [
+    "NullPointerException",
+    "ArithmeticException",
+    "ArrayIndexOutOfBoundsException",
+    "FileNotFoundException",
+    "StackOverflowError",
+    "ClassCastException"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name an error that shows up when a Java program such as Minecraft crashes, including messages that may not be actual class names.",
+   "answers": [
+    "null pointer",
+    "out of memory",
+    "java.lang.NullPointerException",
+    "exit code 1",
+    "stack overflow",
+    "could not create the java virtual machine"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Narrow: only standard JDK throwable classes, excluding third-party and framework ones such as Spring or Hibernate exceptions.",
+  "Wide: any throwable from any Java library, framework or Android, including custom ones.",
+  "Wide: any error seen when running or building Java, including compiler messages such as \"cannot find symbol\" and launcher messages."
+ ]
+}

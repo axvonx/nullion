@@ -1,0 +1,62 @@
+{
+ "prompt": "Name a PowerShell cmdlet",
+ "model": "claude-sonnet-5-6",
+ "input": "c49250a65330552e",
+ "players": [
+  {
+   "who": "web or app developer",
+   "reads_as": "Name any command you can run in PowerShell, and I'd count the familiar aliases like ls or cd as fair game even though they aren't strictly cmdlets.",
+   "answers": [
+    "Get-ChildItem",
+    "ls",
+    "cd",
+    "Set-ExecutionPolicy",
+    "Invoke-WebRequest",
+    "Get-Process"
+   ]
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "reads_as": "Name a real Verb-Noun PowerShell command, probably one used for inspecting or administering a Windows machine.",
+   "answers": [
+    "Get-Process",
+    "Get-Service",
+    "Get-ChildItem",
+    "Get-PnpDevice",
+    "Get-WmiObject",
+    "Get-CimInstance"
+   ]
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "reads_as": "Name a built-in cmdlet in its Verb-Noun form, the PowerShell equivalent of basic shell commands.",
+   "answers": [
+    "Get-ChildItem",
+    "Get-Help",
+    "Get-Command",
+    "Set-Location",
+    "Write-Host",
+    "Get-Member"
+   ]
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist",
+   "reads_as": "Name something you type into PowerShell to do a thing, without knowing that 'cmdlet' excludes ordinary commands and programs.",
+   "answers": [
+    "ipconfig",
+    "sfc /scannow",
+    "Get-AppxPackage",
+    "Set-ExecutionPolicy",
+    "ping",
+    "cd"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Any command typeable at a PowerShell prompt, including external programs such as ipconfig, ping, winget or sfc.",
+  "Built-in aliases such as ls, dir, cat, iwr or irm count as answers for the cmdlets they stand for.",
+  "Strictly compiled cmdlets only, excluding script functions such as Get-NetAdapter or Clear-Host.",
+  "Only cmdlets that ship with PowerShell itself, excluding those from add-on modules such as Active Directory, Azure or Exchange.",
+  "Any Verb-Noun cmdlet from any module, including Windows, third-party and cloud modules."
+ ]
+}

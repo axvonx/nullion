@@ -1,0 +1,40 @@
+{
+ "model": "claude-sonnet-5-6",
+ "input": "079911643e849b99",
+ "rejected": [
+  {
+   "guess": "random",
+   "verdict": "fair",
+   "why": "No Go standard library package is named random; the packages are math/rand, math/rand/v2 and crypto/rand, so this is a generic word guess."
+  }
+ ],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "matches",
+   "note": "The server and CLI lean is only a preference about what to guess, not a limit on membership."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "matches",
+   "note": "Accepts any standard library package and merely favours low-level ones."
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "relation": "matches",
+   "note": "Importable without installing anything corresponds to the standard library."
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist, not a programmer",
+   "relation": "matches",
+   "note": "Built-in add-ons is a loose but correct sense, and the board game doubt does not persist."
+  }
+ ],
+ "surprises": [],
+ "clarity": 0,
+ "issue": "",
+ "reword": null,
+ "sourcing": "enumerable",
+ "sourcing_why": "pkg.go.dev/std and the golang/go source tree list every standard library package for a release.",
+ "structure": "fine"
+}

@@ -476,6 +476,15 @@
    "why": "Solaris and System V mounted filesystem table."
   }
  ],
+ "modprobe.conf": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 1/1",
+   "verdict": "accept",
+   "when": "2026-12-25 13:14 UTC",
+   "why": "Historical top-level module-init-tools config, /etc/modprobe.conf, used by Red Hat systems."
+  }
+ ],
  "mount.conf": [
   {
    "outcome": "rejected",

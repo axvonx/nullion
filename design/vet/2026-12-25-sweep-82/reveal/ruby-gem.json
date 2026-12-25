@@ -1,0 +1,68 @@
+{
+ "model": "claude-sonnet-5-6",
+ "input": "8edb7d108f562c48",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "objects_to": [],
+   "bothered": "none"
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "objects_to": [],
+   "bothered": "none"
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "date",
+     "why": "I think of this as part of Ruby's standard library that you just require, not a gem you add."
+    },
+    {
+     "answer": "pp",
+     "why": "Pretty-printing is built into Ruby, so why does it count as a gem?"
+    },
+    {
+     "answer": "securerandom",
+     "why": "That's standard library in every tutorial, not something distributed separately as far as I know."
+    },
+    {
+     "answer": "chef",
+     "why": "I know it as an infrastructure tool you run, not a library or framework for your code."
+    },
+    {
+     "answer": "fluentd",
+     "why": "It's a log collector service, not a Ruby library I'd use from a program."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "git",
+     "why": "Git is its own version control program, so how is it a Ruby add-on?"
+    },
+    {
+     "answer": "openssl",
+     "why": "That's the general encryption software everything uses, not something for Ruby."
+    },
+    {
+     "answer": "zlib",
+     "why": "I know zlib as a compression library that ships with games, not a Ruby thing."
+    },
+    {
+     "answer": "csv",
+     "why": "CSV is a spreadsheet file format, not an add-on."
+    },
+    {
+     "answer": "json",
+     "why": "JSON is a data format used by mods and config files, not a Ruby add-on."
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

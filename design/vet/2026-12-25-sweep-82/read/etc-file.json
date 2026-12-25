@@ -1,0 +1,61 @@
+{
+ "prompt": "Name a file in /etc",
+ "model": "claude-sonnet-5-6",
+ "input": "9686e4d7a71e78b4",
+ "players": [
+  {
+   "who": "web or app developer",
+   "reads_as": "Name any file (or well-known config entry) that lives under /etc on a Unix-like system, and I'd lean to the ones I've edited while setting up servers, counting things like nginx.conf even though it sits in a subfolder.",
+   "answers": [
+    "hosts",
+    "passwd",
+    "nginx.conf",
+    "fstab",
+    "resolv.conf",
+    "environment"
+   ]
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "reads_as": "Name a standard Linux configuration file under /etc, subdirectory paths allowed, and rarer ones will probably score more.",
+   "answers": [
+    "fstab",
+    "passwd",
+    "shadow",
+    "inittab",
+    "modprobe.conf",
+    "ld.so.conf"
+   ]
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "reads_as": "Name one of the classic Unix system files stored in /etc, as described in an operating systems course.",
+   "answers": [
+    "passwd",
+    "shadow",
+    "group",
+    "hosts",
+    "fstab",
+    "sudoers"
+   ]
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist",
+   "reads_as": "Name a file I've seen in the Linux /etc folder from following guides, maybe including the Windows drivers\\etc hosts file I've edited to block or redirect sites.",
+   "answers": [
+    "hosts",
+    "passwd",
+    "fstab",
+    "sudoers",
+    "resolv.conf",
+    "grub"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Files in Windows' C:\\Windows\\System32\\drivers\\etc folder (hosts, lmhosts, services, protocol, networks).",
+  "Only regular files directly in /etc, excluding anything inside subdirectories such as ssh/sshd_config or apt/sources.list.",
+  "Any entry under /etc, including directories such as apt, ssh, cron.d or systemd.",
+  "Files in macOS's /etc (/private/etc), such as paths, zshrc or hosts."
+ ]
+}

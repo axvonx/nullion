@@ -1,0 +1,55 @@
+{
+ "model": "claude-sonnet-5-6",
+ "input": "ead1d5948d83534a",
+ "rejected": [],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "narrower",
+   "note": "Cold reading matches, but at the reveal 'killed' excludes pure renames and architecture or design labels."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "narrower",
+   "note": "Takes the answer to be actual OS, software or hardware that ended, not renamed folders, services or strategy labels."
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Takes 'product' and 'discontinued' to exclude renamed-but-alive items, folders, design styles and concepts."
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist",
+   "relation": "narrower",
+   "note": "Takes it as dead things, so renames and a visual style do not count."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "Office Online",
+   "objection": "All four readers' sense of discontinued: it was only renamed and is still running."
+  },
+  {
+   "answer": "Team Foundation Server",
+   "objection": "Developer, engineer, student and gamer: it lives on as Azure DevOps Server."
+  },
+  {
+   "answer": "My Documents",
+   "objection": "All four: a renamed folder that still exists, not a discontinued product."
+  },
+  {
+   "answer": "Metro",
+   "objection": "All four: a design language name, not a product, service or device."
+  },
+  {
+   "answer": "Windows DNA",
+   "objection": "Developer, engineer and student: an architecture marketing label, not something shipped or used."
+  }
+ ],
+ "clarity": 2,
+ "issue": "The bank counts renamed items, features and umbrella labels, while players read 'discontinued product' as something that actually went away.",
+ "reword": "Name a Microsoft product, device or feature that has been retired or renamed (old Windows versions count)",
+ "sourcing": "curated",
+ "sourcing_why": "The members are real and named, but no single authoritative list covers retired products, renames and removed features, so they must be assembled from many places.",
+ "structure": "fine"
+}

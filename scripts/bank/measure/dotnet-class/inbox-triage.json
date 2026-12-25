@@ -755,6 +755,15 @@
    "why": "Public abstract class in System.Security.Cryptography."
   }
  ],
+ "SerialPort": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 1/1",
+   "verdict": "accept",
+   "when": "2026-12-25 13:14 UTC",
+   "why": "System.IO.Ports.SerialPort: .NET Framework class library type, maintained in dotnet/runtime."
+  }
+ ],
  "SmtpClient": [
   {
    "outcome": "accepted",

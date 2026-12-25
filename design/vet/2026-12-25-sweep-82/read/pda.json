@@ -1,0 +1,65 @@
+{
+ "prompt": "Name a PDA or handheld computer",
+ "model": "claude-sonnet-5-6",
+ "input": "67fd4a6e8cd6efe2",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Name any handheld organizer or pocket computer from the PDA era, probably counting old brands and product lines and maybe not modern smartphones.",
+   "answers": [
+    "palm pilot",
+    "blackberry",
+    "ipaq",
+    "newton",
+    "palm treo",
+    "pocket pc"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Name a specific handheld computing device, classic PDAs first, with pocket computers like Psion or HP's palmtops fair game and phones mostly excluded.",
+   "answers": [
+    "palm pilot",
+    "psion 5",
+    "newton",
+    "hp 200lx",
+    "zaurus",
+    "ipaq"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Name a PDA device or brand as a textbook would list it in a history of mobile computing.",
+   "answers": [
+    "palmpilot",
+    "apple newton",
+    "blackberry",
+    "ipaq",
+    "palm",
+    "pocket pc"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name any handheld gadget computer, leaning toward retro organizers but possibly stretching to handheld gaming PCs like the Steam Deck.",
+   "answers": [
+    "palm pilot",
+    "blackberry",
+    "steam deck",
+    "newton",
+    "gameboy",
+    "rog ally"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Narrow: only true PDAs (stylus or keyboard organizers), excluding smartphones, game consoles and calculators.",
+  "Wider: any handheld computing device, including smartphones such as the iPhone or Android phones.",
+  "Modern handheld PCs such as the Steam Deck, ROG Ally, GPD or OQO.",
+  "Handheld game consoles such as the Game Boy or PSP counted as handheld computers.",
+  "Programmable calculators and 1980s BASIC pocket computers such as the TI-89, Sharp PC-1500 or HP-41C.",
+  "Rugged industrial handhelds and barcode terminals such as Symbol or Zebra devices.",
+  "PDA operating systems or platforms such as Palm OS, Windows CE or EPOC, answered in place of devices.",
+  "Fictional in-game PDAs such as those in Doom 3, Subnautica or the Pip-Boy."
+ ]
+}

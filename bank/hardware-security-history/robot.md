@@ -33,6 +33,7 @@ id: robot · domain: hardware-security-history · status: draft
 - Stanley (auto)
 - Cozmo | Anki Cozmo | cozmo robot (auto)
 - Kiva | Kiva robot | kiva systems | amazon kiva (auto)
+- TurtleBot (auto)
 
 ## Memory leak
 - DARwIn-OP | DARwIn | ROBOTIS OP | ROBOTIS OP3 | OP3 (auto)
@@ -142,7 +143,7 @@ id: robot · domain: hardware-security-history · status: draft
 - Famulus (auto)
 - Cincinnati Milacron T3 | Milacron T3 (auto)
 - HelpMate | HelpMate Robotics (auto)
-- Johns Hopkins Beast (auto)
+- Johns Hopkins Beast | JHU Beast (auto)
 - Genghis (auto)
 - Dante II (auto)
 - Hilare (auto)

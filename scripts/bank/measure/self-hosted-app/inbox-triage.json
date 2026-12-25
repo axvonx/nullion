@@ -658,6 +658,17 @@
    "verdict": "alias",
    "when": "2026-12-25 12:24 UTC",
    "why": "Former name of the project that became GNU social"
+  },
+  {
+   "first_why": "Became GNU social; may duplicate that answer.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "GNU social",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 13:16 UTC",
+   "why": "Former name of the project that became GNU social"
   }
  ],
  "Subsonic": [
@@ -667,6 +678,18 @@
    "verdict": "accept",
    "when": "2026-12-25 12:24 UTC",
    "why": "Self-hosted music streaming server."
+  }
+ ],
+ "Supabase": [
+  {
+   "first_why": "Self-hostable, but a developer backend platform; scope excludes platform components.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 13:16 UTC",
+   "why": "Developer backend platform built on PostgreSQL; scope excludes infrastructure and platform components, not end-user app."
   }
  ],
  "Tdarr": [

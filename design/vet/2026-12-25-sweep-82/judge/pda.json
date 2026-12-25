@@ -1,0 +1,86 @@
+{
+ "model": "claude-sonnet-5-6",
+ "input": "b0ce00afa5c08fed",
+ "rejected": [
+  {
+   "guess": "blackberry",
+   "verdict": "bank-gap",
+   "why": "Pre-2007 BlackBerry handhelds were PDA devices and pre-2007 PDA-phone hybrids are in scope; only later smartphones are excluded."
+  },
+  {
+   "guess": "pocket pc",
+   "verdict": "fair",
+   "why": "It names a Microsoft platform and a generic device class, not a device or product line."
+  },
+  {
+   "guess": "palm",
+   "verdict": "bank-gap",
+   "why": "Palm is the best-known PDA product line and brand, and players use it to mean those devices."
+  },
+  {
+   "guess": "steam deck",
+   "verdict": "scope-out",
+   "why": "It is literally a handheld computer, but the scope rules it out as a game console."
+  },
+  {
+   "guess": "gameboy",
+   "verdict": "fair",
+   "why": "A dedicated game console is neither a PDA nor a handheld computer in the usual sense."
+  },
+  {
+   "guess": "rog ally",
+   "verdict": "scope-out",
+   "why": "It is a handheld Windows PC, which the prompt's wording invites but the console exclusion rejects."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "matches",
+   "note": "PDA-era organisers, pocket computers and product lines, without modern smartphones."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "narrower",
+   "note": "Mostly excludes phones, so would object to IBM Simon, T-Mobile Sidekick, Sony Ericsson P800, T-Mobile MDA and HTC Universal."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Limits it to historical PDAs, so would object to uConsole, Beepy, GPD MicroPC, Ockel Sirius B and Zebra TC51."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "wider",
+   "note": "Stretches 'handheld computer' to handheld gaming PCs such as the Steam Deck."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "Zebra TC51",
+   "objection": "Engineer and textbook readers: a post-2007 Android touch computer in smartphone form, not a PDA."
+  },
+  {
+   "answer": "T-Mobile Sidekick",
+   "objection": "Developer, engineer and textbook readers: a messaging phone, not a PDA or handheld computer."
+  },
+  {
+   "answer": "Ockel Sirius B",
+   "objection": "Developer and textbook readers: a modern mini PC, not a PDA-era handheld."
+  },
+  {
+   "answer": "AlphaSmart Dana",
+   "objection": "Developer, engineer and gamer readers: a word-processing keyboard, not a handheld."
+  },
+  {
+   "answer": "IBM Simon",
+   "objection": "Engineer reader: a phone, usually cited as the first smartphone."
+  }
+ ],
+ "clarity": 2,
+ "issue": "'Handheld computer' invites modern handheld gaming PCs such as the Steam Deck and ROG Ally, which the scope rejects.",
+ "reword": "Name a classic PDA or palmtop computer",
+ "sourcing": "curated",
+ "sourcing_why": "The devices are real and named, but no authoritative registry lists them, so they must be assembled from many sources.",
+ "structure": "fine"
+}

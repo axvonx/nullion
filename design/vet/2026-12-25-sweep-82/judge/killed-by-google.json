@@ -1,0 +1,61 @@
+{
+ "model": "claude-sonnet-5-6",
+ "input": "6a28c63b2a34e1c6",
+ "rejected": [
+  {
+   "guess": "daydream",
+   "verdict": "bank-gap",
+   "why": "Google's Daydream VR platform was discontinued and is in scope, but the bank matches only Daydream View and lacks the bare name or platform."
+  }
+ ],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "wider",
+   "note": "Includes APIs and developer endpoints, which the scope excludes."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "matches",
+   "note": "Discontinued Google services, devices and platforms fit the scope."
+  },
+  {
+   "who": "CS student",
+   "relation": "narrower",
+   "note": "Thinks mainly of well-known apps and services, and at the reveal rejects hardware, frameworks and languages."
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist",
+   "relation": "narrower",
+   "note": "Limits products to consumer offerings, while the scope also includes enterprise and developer ones."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "AngularJS",
+   "objection": "CS student and gamer: a developer framework, not an app, service or consumer product."
+  },
+  {
+   "answer": "Noop Programming Language",
+   "objection": "CS student and gamer: a programming language experiment, not an app or consumer product."
+  },
+  {
+   "answer": "Google Search Appliance",
+   "objection": "Gamer: enterprise server hardware, not a consumer product."
+  },
+  {
+   "answer": "Google Cloud IoT Core",
+   "objection": "Gamer: a business and developer cloud service, not a consumer product."
+  },
+  {
+   "answer": "Google Chromecast",
+   "objection": "CS student: a hardware dongle, not an app or service."
+  }
+ ],
+ "clarity": 1,
+ "issue": "Some players picture consumer apps and services, so developer, enterprise and hardware answers mildly surprise them, although \"product\" reasonably covers these.",
+ "reword": null,
+ "sourcing": "enumerable",
+ "sourcing_why": "Killed by Google and Wikipedia's list of discontinued Google products define the members.",
+ "structure": "fine"
+}

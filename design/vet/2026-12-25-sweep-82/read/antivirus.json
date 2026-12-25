@@ -1,0 +1,62 @@
+{
+ "prompt": "Name an antivirus program",
+ "model": "claude-sonnet-5-6",
+ "input": "324ce547910ab991",
+ "players": [
+  {
+   "who": "web or app developer",
+   "reads_as": "Name any consumer or endpoint security product that scans for malware, with suites and built-ins like Defender counting.",
+   "answers": [
+    "norton",
+    "mcafee",
+    "avast",
+    "windows defender",
+    "kaspersky",
+    "malwarebytes"
+   ]
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "reads_as": "Name a malware scanner, including open-source and server-side tools and OS built-ins, not just retail Windows products.",
+   "answers": [
+    "clamav",
+    "defender",
+    "kaspersky",
+    "norton",
+    "sophos",
+    "eset"
+   ]
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "reads_as": "Name a well-known antivirus product, mostly the household brands, since the textbooks discuss the concept more than specific programs.",
+   "answers": [
+    "norton",
+    "mcafee",
+    "avast",
+    "avg",
+    "kaspersky",
+    "bitdefender"
+   ]
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist",
+   "reads_as": "Name any antivirus or anti-malware app you might install on or remove from a gaming PC, good or bloatware.",
+   "answers": [
+    "avast",
+    "avg",
+    "malwarebytes",
+    "defender",
+    "mcafee",
+    "norton"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Wider: any anti-malware or security tool counts, including spyware removers, rootkit scanners and cleanup utilities such as AdwCleaner or Spybot.",
+  "Narrower: only dedicated installable antivirus programs count, excluding OS built-ins such as Defender or XProtect.",
+  "Enterprise: endpoint protection or EDR platforms such as CrowdStrike Falcon or SentinelOne count as antivirus.",
+  "Company name versus product: a vendor name such as Symantec or Trend Micro is accepted as naming its program.",
+  "Historical: defunct or early antivirus programs such as Dr. Solomon's or McAfee VirusScan count."
+ ]
+}

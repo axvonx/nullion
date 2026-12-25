@@ -1,0 +1,96 @@
+{
+ "model": "claude-sonnet-5-6",
+ "input": "a100022f4ebb375c",
+ "rejected": [
+  {
+   "guess": "KB",
+   "verdict": "bank-gap",
+   "why": "The scope lists KB as an accepted alias of kilobyte, which is in the bank."
+  },
+  {
+   "guess": "MB",
+   "verdict": "bank-gap",
+   "why": "The scope lists MB as an accepted alias of megabyte, which is in the bank."
+  },
+  {
+   "guess": "GB",
+   "verdict": "bank-gap",
+   "why": "The scope lists GB as an accepted alias of gigabyte, which is in the bank."
+  },
+  {
+   "guess": "TB",
+   "verdict": "bank-gap",
+   "why": "The scope lists TB as an accepted alias of terabyte, which is in the bank."
+  },
+  {
+   "guess": "gb",
+   "verdict": "bank-gap",
+   "why": "The scope explicitly says typed gb is accepted."
+  },
+  {
+   "guess": "mb",
+   "verdict": "bank-gap",
+   "why": "The scope explicitly says typed mb is accepted."
+  },
+  {
+   "guess": "tb",
+   "verdict": "bank-gap",
+   "why": "The scope explicitly says typed tb is accepted."
+  },
+  {
+   "guess": "kb",
+   "verdict": "bank-gap",
+   "why": "The scope explicitly says typed kb is accepted."
+  }
+ ],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "narrower",
+   "note": "Holds 'information' to mean data size in bits, bytes and their multiples."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "narrower",
+   "note": "Limits it to digital storage and word-size units, leaving out information theory and quantum units."
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "relation": "matches",
+   "note": "Includes both information-theory and storage units."
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist",
+   "relation": "narrower",
+   "note": "Thinks of file and drive sizes; the passing doubt about speed units does not show up in any guess."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "shannon",
+   "objection": "Data-size and storage readers: an information-theory measure, not a storage size."
+  },
+  {
+   "answer": "nat",
+   "objection": "Data-size and word-width readers: an entropy unit, not something data is sized in."
+  },
+  {
+   "answer": "hartley",
+   "objection": "Data-size and storage readers: a theory unit, not a storage or word grouping."
+  },
+  {
+   "answer": "deciban",
+   "objection": "Data-size and storage readers: a weight-of-evidence measure, not a data size."
+  },
+  {
+   "answer": "qubit",
+   "objection": "File and drive size reader: a quantum computer element, not a size."
+  }
+ ],
+ "clarity": 1,
+ "issue": "Some players read this as data-size units only and may mildly question the theory units, which are still literally units of information, while the rejected symbols are a matcher alias gap that rewording would not fix.",
+ "reword": null,
+ "sourcing": "curated",
+ "sourcing_why": "SI and IEC define the prefixes, but the architecture, information-theory, quantum and historical units must be assembled from many places.",
+ "structure": "fine"
+}

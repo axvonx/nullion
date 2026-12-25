@@ -1,0 +1,64 @@
+{
+ "model": "claude-sonnet-5-6",
+ "input": "e65379001ec3892d",
+ "rejected": [
+  {
+   "guess": "discordrb",
+   "verdict": "scope-out",
+   "why": "It is a real published gem, so the prompt invites it, but it falls outside the top-download cap."
+  },
+  {
+   "guess": "gosu",
+   "verdict": "scope-out",
+   "why": "It is a real published game library gem that falls outside the top-download cap."
+  },
+  {
+   "guess": "rgss",
+   "verdict": "fair",
+   "why": "RGSS is RPG Maker's built-in Ruby scripting system, not a RubyGems package."
+  },
+  {
+   "guess": "homebrew",
+   "verdict": "fair",
+   "why": "Homebrew is a package manager written in Ruby, not a gem."
+  }
+ ],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "matches",
+   "note": "Reads it as a published RubyGems package; every typed guess is a high-download gem."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "matches",
+   "note": "Reads it as a Ruby package, including tooling and config-management gems."
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Limits gems to libraries and frameworks, leaving out standalone tools and services shipped as gems."
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist",
+   "relation": "wider",
+   "note": "Treats any Ruby add-on or related software as eligible, including obscure gems and non-gems."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "chef",
+   "objection": "CS student: an infrastructure tool you run, not a library or framework."
+  },
+  {
+   "answer": "fluentd",
+   "objection": "CS student: a log collector service, not a library used from a program."
+  }
+ ],
+ "clarity": 2,
+ "issue": "The prompt invites any published gem, but only high-download gems score, so real niche gems such as discordrb and gosu are turned away.",
+ "reword": "Name a popular Ruby gem (software package)",
+ "sourcing": "enumerable",
+ "sourcing_why": "RubyGems.org is an authoritative registry with download counts, so a top-N cut defines the members.",
+ "structure": "fine"
+}

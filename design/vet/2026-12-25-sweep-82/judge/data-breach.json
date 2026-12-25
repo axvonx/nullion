@@ -1,0 +1,71 @@
+{
+ "model": "claude-sonnet-5-6",
+ "input": "62e460828eceac90",
+ "rejected": [
+  {
+   "guess": "Sony",
+   "verdict": "bank-gap",
+   "why": "The scope says the organisation name alone suffices, and Sony has two banked breaches (PlayStation Network and Sony Pictures), so the bare name should match."
+  },
+  {
+   "guess": "PSN",
+   "verdict": "bank-gap",
+   "why": "It is the standard abbreviation for the banked Sony PlayStation Network breach and needs an alias."
+  },
+  {
+   "guess": "rockstar gta 6 leak",
+   "verdict": "bank-gap",
+   "why": "The 2022 Rockstar intrusion is a named theft and leak of confidential company data, comparable to the Sony Pictures hack and Nintendo data leak already included."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "narrower",
+   "note": "Expects a company or service hit by a security incident that exposed data, not journalistic document leaks or consent scandals."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "matches",
+   "note": "A famous breach by victim or incident name, including supply-chain cases, is in line with the scope."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Expects an organisation's personal or sensitive records, so exposés of internal dealings or strategy feel outside."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "narrower",
+   "note": "Expects a company hacked with users' accounts or info leaked."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "Cambridge Analytica",
+   "objection": "All four readers: it was misuse of data gathered through an app, not a break-in or leak, which the Accepts line itself excludes."
+  },
+  {
+   "answer": "Uber Files",
+   "objection": "Developer, student and gamer: a leak of internal lobbying documents, not exposed user or personal records."
+  },
+  {
+   "answer": "Climatic Research Unit email controversy",
+   "objection": "Developer, student and gamer: remembered as a climate science scandal, not a company or records breach."
+  },
+  {
+   "answer": "LuxLeaks",
+   "objection": "Developer and student: an insider's tax-ruling exposé, not a breach of a service or of personal records."
+  },
+  {
+   "answer": "Snowden NSA leaks",
+   "objection": "Developer and gamer: a whistleblower disclosure of classified files, not a company hacked with user data taken."
+  }
+ ],
+ "clarity": 2,
+ "issue": "Many players read \"data breach\" as an organisation losing people's data, while the bank also holds journalistic and whistleblower document leaks and the Cambridge Analytica misuse case.",
+ "reword": "Name a data breach or major data leak",
+ "sourcing": "curated",
+ "sourcing_why": "The incidents are real and named, but no authoritative registry covers them all, so they must be assembled from breach lists, categories and post-mortems.",
+ "structure": "fine"
+}

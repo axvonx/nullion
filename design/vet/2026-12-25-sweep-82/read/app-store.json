@@ -1,0 +1,62 @@
+{
+ "prompt": "Name an app store or game store",
+ "model": "claude-sonnet-5-6",
+ "input": "68b7fd00bb994f4c",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Name a marketplace where software or games are distributed, mostly the places I could publish an app to, including extension and package-ish marketplaces only if pushed.",
+   "answers": [
+    "app store",
+    "google play",
+    "steam",
+    "microsoft store",
+    "chrome web store",
+    "itch.io"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Name any storefront for downloading software or games, taken plainly, with Linux software centres as a slightly cheeky extra.",
+   "answers": [
+    "play store",
+    "apple app store",
+    "steam",
+    "f-droid",
+    "snap store",
+    "flathub"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Name a digital distribution platform for applications or games, the well-known consumer ones.",
+   "answers": [
+    "apple app store",
+    "google play store",
+    "steam",
+    "microsoft store",
+    "epic games store",
+    "amazon appstore"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name somewhere you buy or download games or apps, leaning heavily toward PC and console game stores.",
+   "answers": [
+    "steam",
+    "epic",
+    "gog",
+    "itch",
+    "ps store",
+    "eshop"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Physical retail shops that sell games, such as GameStop or GAME.",
+  "Only digital game stores, treating 'app store' as just a lead-in, including key resellers such as Humble Bundle, Green Man Gaming or Fanatical.",
+  "Package managers and repositories, such as apt, Homebrew or npm, counted as app stores.",
+  "Add-on and extension marketplaces, such as the VS Code Marketplace or Chrome Web Store, counted as app stores.",
+  "Apple's specific product 'App Store' as the only meaning of 'app store', so a player might think the generic answer is already given."
+ ]
+}

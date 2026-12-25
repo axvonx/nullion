@@ -1,0 +1,63 @@
+{
+ "prompt": "Name a data breach",
+ "model": "claude-sonnet-5-6",
+ "input": "9eb71e95419383aa",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Name a well-known security incident where data was leaked or stolen, identified by the company or service that got hit, likely leaning toward ones that affected developers or users of web services.",
+   "answers": [
+    "equifax",
+    "yahoo",
+    "linkedin",
+    "adobe",
+    "lastpass",
+    "target"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Name a famous breach, usually by victim organisation, though I might also count a named incident like SolarWinds even if it was more of a supply-chain attack.",
+   "answers": [
+    "Equifax",
+    "Target",
+    "OPM",
+    "SolarWinds",
+    "Yahoo",
+    "Sony"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Name a notable historical incident where an organisation's personal or sensitive records were exposed, the kind used as a case study in a security or ethics course.",
+   "answers": [
+    "Equifax",
+    "Yahoo",
+    "Target",
+    "Cambridge Analytica",
+    "Ashley Madison",
+    "Marriott"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name a time a company got hacked and people's accounts or info leaked, with gaming companies coming to mind first.",
+   "answers": [
+    "PSN",
+    "equifax",
+    "ashley madison",
+    "yahoo",
+    "twitch leak",
+    "rockstar gta 6 leak"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Name a specific incident by its popular name rather than the victim, e.g. Cloudbleed, Collection #1, Panama Papers.",
+  "Broadly any major hack or cyberattack, including ransomware or worms where data theft was incidental or absent (WannaCry, Colonial Pipeline, Stuxnet).",
+  "Any leak of confidential material, including source code, game builds or internal documents, not only personal data.",
+  "Deliberate whistleblower or insider disclosures count, e.g. Snowden NSA leaks or WikiLeaks.",
+  "Data misuse without an intrusion counts, e.g. Cambridge Analytica.",
+  "Name a type or cause of breach, e.g. phishing, SQL injection, misconfigured S3 bucket."
+ ]
+}

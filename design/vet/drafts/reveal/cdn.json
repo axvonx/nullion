@@ -1,0 +1,130 @@
+{
+ "model": "claude-sonnet-5-6",
+ "input": "a1f23114ac127dcf",
+ "players": [
+  {
+   "who": "web or app developer",
+   "objects_to": [
+    {
+     "answer": "Facebook Network Appliance",
+     "why": "Meta's in-house edge cache hardware, not a CDN you can use."
+    },
+    {
+     "answer": "BBC CDN",
+     "why": "A broadcaster's internal delivery system, not a provider or service for others."
+    },
+    {
+     "answer": "TF1 CDN",
+     "why": "A TV network's own delivery setup, not a CDN product."
+    },
+    {
+     "answer": "Netflix Open Connect",
+     "why": "A private CDN that only serves Netflix."
+    },
+    {
+     "answer": "Steam content servers",
+     "why": "Valve's download servers for its own store, not a CDN service."
+    },
+    {
+     "answer": "Broadpeak",
+     "why": "Mainly sells video delivery technology for operators to run themselves."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "unpkg",
+     "why": "A developer convenience for npm files that rides on someone else's network."
+    },
+    {
+     "answer": "cdnjs",
+     "why": "A library hosting project, not a delivery network of its own."
+    },
+    {
+     "answer": "BootstrapCDN",
+     "why": "Just hosted front-end files on another company's CDN."
+    },
+    {
+     "answer": "Google Hosted Libraries",
+     "why": "A set of hosted scripts, not a network."
+    },
+    {
+     "answer": "RawGit",
+     "why": "A small proxy for GitHub files, not infrastructure."
+    },
+    {
+     "answer": "Cloudinary",
+     "why": "An image and video processing API that resells CDN delivery."
+    },
+    {
+     "answer": "Imgix",
+     "why": "An image transformation service sitting on top of a CDN."
+    },
+    {
+     "answer": "ReSRC.it",
+     "why": "An image resizing tool, not a distribution network."
+    }
+   ],
+   "bothered": "strong"
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "Cloudinary",
+     "why": "It's a media management service that uses CDNs, not one itself."
+    },
+    {
+     "answer": "Imgix",
+     "why": "It processes images; the delivery is done by a CDN underneath."
+    },
+    {
+     "answer": "ReSRC.it",
+     "why": "Resizing images isn't what a CDN is."
+    },
+    {
+     "answer": "Tinify CDN",
+     "why": "Sounds like an image compression tool with delivery added on."
+    },
+    {
+     "answer": "Aryaka",
+     "why": "It's known for enterprise WAN and SD-WAN, not content delivery to the public."
+    },
+    {
+     "answer": "RawGit",
+     "why": "It was a proxy for GitHub files relying on another CDN."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist, not a programmer",
+   "objects_to": [
+    {
+     "answer": "Facebook Network Appliance",
+     "why": "That's a box Facebook uses for itself, not a company that delivers other people's stuff."
+    },
+    {
+     "answer": "BBC CDN",
+     "why": "The BBC makes the content; it isn't a delivery company for others."
+    },
+    {
+     "answer": "TF1 CDN",
+     "why": "A TV channel isn't a CDN company."
+    },
+    {
+     "answer": "Cloudinary",
+     "why": "Seems to be an image editing and hosting tool for site builders."
+    },
+    {
+     "answer": "ReSRC.it",
+     "why": "An image resizer, not something that delivers sites or downloads."
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

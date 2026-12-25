@@ -313,3 +313,15 @@ Bit Flip:
 | precision | done | 9 |
 | search | done | 5 |
 | report | running |  |
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-12-25 13:18 UTC (Sonnet; its 5 unsure to Opus, which answered 5; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (23): MineID, NFDI AAI, Higgins, Windows CardSpace, Australian Access Federation, Arcot A-OK, Active Directory Lightweight Directory Services, Oracle Access Manager, SuperTokens, Google Cloud IAM, AWS Directory Service, Oracle Cloud Infrastructure IAM, IBM Cloud IAM, Alibaba Cloud Resource Access Management, Login with Amazon, Aruba ClearPass, Network Policy Server, Cisco Secure Access Control Server, RSA ID Plus, One Identity, Omada Identity, Silverfort, Apache Syncope.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/identity-provider.md: 1.
+- Left for you in the Inbox: 0 (0 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

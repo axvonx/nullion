@@ -1,0 +1,41 @@
+{
+ "model": "claude-sonnet-5-6",
+ "input": "5547bd97dbea51ab",
+ "players": [
+  {
+   "who": "web or app developer",
+   "objects_to": [
+    {
+     "answer": "Jakarta",
+     "why": "Jakarta was an umbrella for Java subprojects, now retired, and the name today means Jakarta EE under Eclipse, not an Apache software project."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "Jakarta",
+     "why": "It was an umbrella grouping of projects, not a piece of software I could run or link against."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "Jakarta",
+     "why": "I know it as Jakarta EE, which belongs to the Eclipse Foundation, not Apache."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist, not a programmer",
+   "objects_to": [],
+   "bothered": "none"
+  }
+ ]
+}

@@ -8,6 +8,16 @@
    "redirect": false,
    "to": null
   },
+  "Flags": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [
+    "Redirects from moves",
+    "Redirects from plurals"
+   ],
+   "redirect": true,
+   "to": "Flag"
+  },
   "InternalsVisibleTo": {
    "disambiguation": false,
    "fetched": "2026-12-25",
@@ -22,12 +32,28 @@
    "redirect": false,
    "to": null
   },
+  "MRES": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "MethodImpl": {
    "disambiguation": false,
    "fetched": "2026-12-25",
    "rcats": [],
    "redirect": false,
    "to": null
+  },
+  "Obsolete": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [
+    "Redirects from related words"
+   ],
+   "redirect": true,
+   "to": "Obsolescence"
   },
   "PBKDF2": {
    "disambiguation": false,
@@ -42,6 +68,20 @@
    "rcats": [],
    "redirect": true,
    "to": "Parallel Extensions"
+  },
+  "SAEA": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Serializable": {
+   "disambiguation": true,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": false,
+   "to": "Serializable"
   },
   "UTF-16": {
    "disambiguation": false,

@@ -1,0 +1,67 @@
+{
+ "model": "claude-sonnet-5-6",
+ "input": "9ab3429c66efde09",
+ "rejected": [
+  {
+   "guess": "spam filter",
+   "verdict": "fair",
+   "why": "It is a generic restatement of the category, not a named scheme or technique."
+  },
+  {
+   "guess": "captcha",
+   "verdict": "scope-out",
+   "why": "\"Anti-spam scheme\" can sensibly mean anti-spam in general, but the scope limits it to email and lists CAPTCHA as out."
+  },
+  {
+   "guess": "blacklist",
+   "verdict": "bank-gap",
+   "why": "Blacklisting senders is an established email anti-spam technique, and it should match DNSBL or a blocklisting entry."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "matches",
+   "note": "Covers mail protocols, authentication and anti-spam techniques, with an emphasis on DNS records."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "matches",
+   "note": "Reads it as mail protocols, formats and anti-spam mechanisms, taken broadly."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "matches",
+   "note": "Reads it as email protocols and standards or spam-filtering methods."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "wider",
+   "note": "Includes generic filters, CAPTCHAs and blacklists as everyday spam blocking."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "PST",
+   "objection": "Engineer, developer and student: a proprietary Outlook storage file, not an email standard."
+  },
+  {
+   "answer": "EMSI",
+   "objection": "Engineer, developer and student: a FidoNet modem session handshake, not an email standard."
+  },
+  {
+   "answer": "Application Configuration Access Protocol",
+   "objection": "Engineer, developer and student: a general settings-sync protocol, not specifically a mail standard."
+  },
+  {
+   "answer": "Mixminion",
+   "objection": "Engineer, developer and student: an anonymous remailer implementation and network, not a standard or anti-spam technique."
+  }
+ ],
+ "clarity": 2,
+ "issue": "\"Anti-spam scheme\" does not say it is limited to email techniques, so CAPTCHA-style guesses get turned away, and a few non-standard bank entries draw membership objections at the reveal.",
+ "reword": "Name an email standard or email anti-spam technique",
+ "sourcing": "curated",
+ "sourcing_why": "RFCs cover many of the standards, but legacy formats and anti-spam techniques have to be assembled from many places.",
+ "structure": "fine"
+}

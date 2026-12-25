@@ -1,0 +1,118 @@
+{
+ "model": "claude-sonnet-5-6",
+ "input": "277c008e2f4f3d9f",
+ "players": [
+  {
+   "who": "web or app developer",
+   "objects_to": [
+    {
+     "answer": "Interak",
+     "why": "The Interak is a British kit computer, not from the USSR or a Warsaw Pact country."
+    },
+    {
+     "answer": "TIM-S",
+     "why": "It is Yugoslav, from the Mihajlo Pupin Institute, and Yugoslavia was not in the Warsaw Pact."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "Interak",
+     "why": "British machine, so not an Eastern Bloc computer line."
+    },
+    {
+     "answer": "TIM-S",
+     "why": "Yugoslavia was non-aligned, outside the Eastern Bloc."
+    },
+    {
+     "answer": "Elwro",
+     "why": "That is the Polish manufacturer, not a specific computer line."
+    },
+    {
+     "answer": "Robotron",
+     "why": "A company name covering everything from typewriter-era office gear to mainframes, not one line."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "Interak",
+     "why": "It is British, so not from the Soviet sphere."
+    },
+    {
+     "answer": "TIM-S",
+     "why": "A Yugoslav machine is outside the Soviet sphere."
+    },
+    {
+     "answer": "Pentagon",
+     "why": "An amateur-built Spectrum clone is not a historically notable pioneering machine."
+    },
+    {
+     "answer": "Scorpion ZS-256",
+     "why": "A late Spectrum clone, not the kind of machine computing histories cover."
+    },
+    {
+     "answer": "Profi",
+     "why": "Another late hobbyist Spectrum clone with no pioneering role."
+    },
+    {
+     "answer": "LC80",
+     "why": "A small single-board trainer is hardly a landmark computer."
+    },
+    {
+     "answer": "PMI-80",
+     "why": "A school training board, not a pioneering machine."
+    },
+    {
+     "answer": "Elektronika D3-28",
+     "why": "It reads as a programmable desktop calculator rather than a notable computer."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist",
+   "objects_to": [
+    {
+     "answer": "BESM",
+     "why": "A room-filling scientific mainframe, not a home computer or game machine."
+    },
+    {
+     "answer": "Strela",
+     "why": "A 1950s vacuum-tube mainframe has nothing to do with home micros."
+    },
+    {
+     "answer": "Setun",
+     "why": "A ternary research computer, not something anyone played games on at home."
+    },
+    {
+     "answer": "ES EVM",
+     "why": "An IBM-style mainframe series for institutions."
+    },
+    {
+     "answer": "M-20",
+     "why": "An early valve mainframe, far from a home computer."
+    },
+    {
+     "answer": "Ural",
+     "why": "A big early institutional machine, not a micro."
+    },
+    {
+     "answer": "5E26",
+     "why": "A military missile-defence computer, not a home or gaming machine."
+    },
+    {
+     "answer": "Argon-16",
+     "why": "A spacecraft onboard computer, not a home micro."
+    }
+   ],
+   "bothered": "strong"
+  }
+ ]
+}

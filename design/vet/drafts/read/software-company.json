@@ -1,0 +1,63 @@
+{
+ "prompt": "Name a company known mainly for its software",
+ "model": "claude-sonnet-5-6",
+ "input": "c3315ba9dcb4484e",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Name a company whose business is mostly selling software or SaaS rather than hardware or ads, so I'd reach for the big vendors and dev-tool makers and probably hesitate over Google and Apple.",
+   "answers": [
+    "microsoft",
+    "adobe",
+    "atlassian",
+    "salesforce",
+    "jetbrains",
+    "oracle"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Name a firm that is a software house as opposed to a chip or box maker, including OS, RTOS, EDA and tooling vendors.",
+   "answers": [
+    "microsoft",
+    "oracle",
+    "red hat",
+    "wind river",
+    "synopsys",
+    "vmware"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Name a well-known software company, so the household names come first and anything known for hardware is excluded.",
+   "answers": [
+    "Microsoft",
+    "Oracle",
+    "Adobe",
+    "SAP",
+    "Salesforce",
+    "IBM"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name a company famous for programs or apps I use, which might well include game publishers and studios.",
+   "answers": [
+    "microsoft",
+    "adobe",
+    "valve",
+    "ea",
+    "ubisoft",
+    "mozilla"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Game developers and publishers count as software companies (Valve, EA, Nintendo's software side).",
+  "Only traditional packaged or enterprise software vendors count, excluding web services such as search, social media and streaming.",
+  "Any tech company whose main product is code counts, including internet services like Google, Meta, Netflix or Uber.",
+  "Includes non-profit foundations and open-source organisations that ship software (Mozilla, Apache), loosely treated as companies.",
+  "Includes historical or defunct software firms (Borland, Lotus, Netscape).",
+  "Companies with large hardware lines still count if the player thinks of them for software (Apple, Google, IBM, Nintendo)."
+ ]
+}

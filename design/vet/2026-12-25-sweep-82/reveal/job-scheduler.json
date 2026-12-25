@@ -1,0 +1,98 @@
+{
+ "model": "claude-sonnet-5-6",
+ "input": "d32512a0deca176d",
+ "players": [
+  {
+   "who": "web or app developer",
+   "objects_to": [
+    {
+     "answer": "JCL",
+     "why": "It's a language for describing mainframe jobs, not a tool that schedules them."
+    },
+    {
+     "answer": "Supervisor Monitoring Scheduler",
+     "why": "Sounds like a process monitor that keeps services running, not something that runs tasks on a schedule or from a queue."
+    },
+    {
+     "answer": "Run:ai",
+     "why": "It's a GPU resource platform for AI clusters, which feels like infrastructure allocation more than running tasks."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "Hangfire",
+     "why": "A .NET background job library inside an app, which doesn't dispatch batch jobs onto machines."
+    },
+    {
+     "answer": "Celery beat",
+     "why": "Only a periodic trigger that pushes messages to a Python task queue, not a workload manager."
+    },
+    {
+     "answer": "APScheduler",
+     "why": "An in-process Python timer library, not cluster or system software."
+    },
+    {
+     "answer": "node-cron",
+     "why": "A JavaScript timer library inside one app."
+    },
+    {
+     "answer": "Azure Logic Apps",
+     "why": "A SaaS integration workflow builder, not a batch job dispatcher."
+    },
+    {
+     "answer": "Azure Data Factory",
+     "why": "A data integration and ETL service, not a workload manager for machines."
+    },
+    {
+     "answer": "MySQL Event Scheduler",
+     "why": "It fires SQL statements inside a database and dispatches nothing to machines."
+    },
+    {
+     "answer": "Agenda",
+     "why": "A Node.js job library backed by a database, not a cluster scheduler."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "JCL",
+     "why": "It's a job control language, not a system that schedules."
+    },
+    {
+     "answer": "node-cron",
+     "why": "A programming library for timers, not a scheduling system."
+    },
+    {
+     "answer": "rufus-scheduler",
+     "why": "A Ruby library used inside a program, not a system that manages jobs."
+    },
+    {
+     "answer": "Azure Logic Apps",
+     "why": "A workflow automation and integration builder, not a job scheduler."
+    },
+    {
+     "answer": "Azure Data Factory",
+     "why": "A data pipeline service, not a scheduler or cluster manager."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist non-programmer",
+   "objects_to": [
+    {
+     "answer": "JCL",
+     "why": "It's a language you write job instructions in, not a program that runs things for you."
+    }
+   ],
+   "bothered": "none"
+  }
+ ]
+}

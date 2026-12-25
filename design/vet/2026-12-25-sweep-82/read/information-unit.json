@@ -1,0 +1,64 @@
+{
+ "prompt": "Name a unit of information",
+ "model": "claude-sonnet-5-6",
+ "input": "a8cf80441e2564cd",
+ "players": [
+  {
+   "who": "web or app developer",
+   "reads_as": "They take it to mean data-size units like bits, bytes and their multiples, probably not thinking of information-theory units.",
+   "answers": [
+    "byte",
+    "bit",
+    "KB",
+    "MB",
+    "GB",
+    "TB"
+   ]
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "reads_as": "They read it as digital storage and word-size units, including sub-byte and machine-specific groupings as well as binary prefixes.",
+   "answers": [
+    "bit",
+    "byte",
+    "nibble",
+    "word",
+    "dword",
+    "KiB"
+   ]
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "reads_as": "They read it as including information-theory units from Shannon entropy as well as the usual storage units.",
+   "answers": [
+    "bit",
+    "byte",
+    "nat",
+    "shannon",
+    "hartley",
+    "nibble"
+   ]
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist",
+   "reads_as": "They think it means file and drive sizes like the ones on downloads and storage, and might wonder whether speed units count.",
+   "answers": [
+    "byte",
+    "bit",
+    "gb",
+    "mb",
+    "tb",
+    "kb"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Units of data as transmitted or structured, such as packet, frame, segment, datagram or message.",
+  "Units of storage or memory organisation, such as block, sector, page, cache line or cluster.",
+  "Information-theory units only (bit/shannon, nat, hartley/ban/dit, deciban), excluding storage multiples.",
+  "Quantum or non-binary units, such as qubit, trit or qutrit.",
+  "Text or encoding units, such as character, code unit, code point or symbol.",
+  "Transmission or rate units, such as baud, symbol or bps.",
+  "Loose everyday or linguistic units of meaning, such as fact, word, sentence, datum, record or meme."
+ ]
+}

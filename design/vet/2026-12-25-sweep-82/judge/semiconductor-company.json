@@ -1,0 +1,47 @@
+{
+ "model": "claude-sonnet-5-6",
+ "input": "077afe80609caa78",
+ "rejected": [],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "matches",
+   "note": "Any chip designer or fabricator, led by household names."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "matches",
+   "note": "Active fabless, foundry, IDM and IP vendors all fit the scope."
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "relation": "matches",
+   "note": "Slightly stricter on absorbed firms than the scope, which keeps subsidiaries and brands that still trade."
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist",
+   "relation": "matches",
+   "note": "Focuses on consumer-device chip firms but excludes no kind the scope includes."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "Xilinx",
+   "objection": "Absorbed into AMD and its products now carry the AMD name, so it reads as no longer in business (CS student)."
+  },
+  {
+   "answer": "Lite-On Semiconductor",
+   "objection": "Acquired by Diodes Incorporated and no longer operating as its own company (CS student)."
+  },
+  {
+   "answer": "Silicon Box",
+   "objection": "An advanced packaging house, not a chip designer or manufacturer (CS student)."
+  }
+ ],
+ "clarity": 1,
+ "issue": "The prompt reads as intended, but a few acquired or packaging-only bank entries can strike players as not being semiconductor companies still in business.",
+ "reword": null,
+ "sourcing": "curated",
+ "sourcing_why": "The companies are real and named, but no single registry lists all active chip designers and makers, and their status changes with acquisitions.",
+ "structure": "fine"
+}

@@ -1,0 +1,66 @@
+{
+ "model": "claude-sonnet-5-6",
+ "input": "5009a8a5fd122b6e",
+ "rejected": [
+  {
+   "guess": "supabase",
+   "verdict": "bank-gap",
+   "why": "A self-hostable, open-source backend app of the same kind as PocketBase, Appwrite-style tools and NocoDB, which the scope's awesome-selfhosted reference covers; its bundled Postgres does not make it mere infrastructure."
+  },
+  {
+   "guess": "jenkins",
+   "verdict": "scope-out",
+   "why": "A self-hosted CI server with its own web UI is a sensible reading of \"self-hosted app\", but the scope excludes CI and general infrastructure."
+  }
+ ],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "wider",
+   "note": "Allows databases and CI, which the scope excludes; also leans toward open source, which the scope does not require."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "matches",
+   "note": "A purposeful service on your own box with plain infrastructure borderline, though the stress on a service makes client and static front ends look wrong."
+  },
+  {
+   "who": "CS student",
+   "relation": "wider",
+   "note": "Stretches to classic server software and CI such as Jenkins."
+  },
+  {
+   "who": "gamer and hobbyist",
+   "relation": "wider",
+   "note": "Core homelab sense matches, but may include game servers, which the scope excludes."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "Kodi",
+   "objection": "All four readings: a media player run on the playback device, not an app hosted on your server."
+  },
+  {
+   "answer": "Element",
+   "objection": "Server-app reading: a Matrix client, which the scope's own client-app exclusion rules out."
+  },
+  {
+   "answer": "Calibre",
+   "objection": "Server-app reading: chiefly a desktop e-book manager, despite its optional content server."
+  },
+  {
+   "answer": "Joplin",
+   "objection": "Server-app reading: a desktop and mobile notes client, with the sync server a separate component."
+  },
+  {
+   "answer": "CyberChef",
+   "objection": "Service or daemon reading: a static in-browser tool with no real server side."
+  }
+ ],
+ "clarity": 2,
+ "issue": "\"Self-hosted app\" does not signal that server infrastructure such as CI is excluded, and the bank also holds client or desktop programs that players do not see as self-hosted.",
+ "reword": "Name a self-hosted app (not server infrastructure)",
+ "sourcing": "enumerable",
+ "sourcing_why": "The awesome-selfhosted list, with a machine-readable data repository, defines the core membership.",
+ "structure": "fine"
+}

@@ -1,0 +1,118 @@
+{
+ "model": "claude-sonnet-5-6",
+ "input": "deefeb4978a6eb74",
+ "players": [
+  {
+   "who": "web or app developer",
+   "objects_to": [
+    {
+     "answer": "GEOS",
+     "why": "That's a graphical operating environment, not a library you build a UI with."
+    },
+    {
+     "answer": "OPEN LOOK",
+     "why": "It's a look-and-feel specification; OLIT and XView are the toolkits that implement it."
+    },
+    {
+     "answer": "GEM",
+     "why": "I know it as a desktop environment, not a framework."
+    },
+    {
+     "answer": "Microwindows",
+     "why": "It's a small windowing system more than an app UI framework."
+    },
+    {
+     "answer": "Presentation Manager",
+     "why": "It's OS/2's windowing subsystem, not a toolkit I'd pick."
+    },
+    {
+     "answer": "Win32",
+     "why": "It's the whole Windows API, only part of which is UI."
+    },
+    {
+     "answer": "Mac Catalyst",
+     "why": "It's a way to run iPad apps on the Mac, using UIKit as the real toolkit."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "Flutter",
+     "why": "It's a cross-platform app framework that renders its own UI, not a native widget library."
+    },
+    {
+     "answer": "Flet",
+     "why": "It's a Python wrapper for building Flutter apps with a web-app style model."
+    },
+    {
+     "answer": "Uno Platform",
+     "why": "It's a cross-platform and web app platform, not a widget library."
+    },
+    {
+     "answer": "Compose Multiplatform",
+     "why": "It's a declarative app framework, not a native widget set."
+    },
+    {
+     "answer": "Mac Catalyst",
+     "why": "It's a porting technology, not a widget library."
+    },
+    {
+     "answer": ".NET MAUI",
+     "why": "It's an app framework layered over the native toolkits."
+    },
+    {
+     "answer": "GEOS",
+     "why": "That's an operating environment."
+    },
+    {
+     "answer": "OPEN LOOK",
+     "why": "It's a GUI style specification, not code that draws controls."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "OPEN LOOK",
+     "why": "Textbooks describe it as a GUI standard, not a widget toolkit."
+    },
+    {
+     "answer": "GEOS",
+     "why": "It's an operating system or environment."
+    },
+    {
+     "answer": "GEM",
+     "why": "It's a desktop environment from the Atari ST and DOS era."
+    },
+    {
+     "answer": "Mac Catalyst",
+     "why": "It's a porting layer, not a set of widgets."
+    },
+    {
+     "answer": "Presentation Manager",
+     "why": "I'd call it OS/2's windowing system."
+    },
+    {
+     "answer": "Microwindows",
+     "why": "It's a windowing system, not a widget toolkit."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist non-programmer",
+   "objects_to": [
+    {
+     "answer": "Zune",
+     "why": "Isn't that Microsoft's old music player?"
+    }
+   ],
+   "bothered": "none"
+  }
+ ]
+}

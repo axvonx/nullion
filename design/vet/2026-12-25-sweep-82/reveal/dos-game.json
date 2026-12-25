@@ -1,0 +1,98 @@
+{
+ "model": "claude-sonnet-5-6",
+ "input": "12a7cce0f4a7cc0a",
+ "players": [
+  {
+   "who": "web or app developer",
+   "objects_to": [
+    {
+     "answer": "Hands of Necromancy",
+     "why": "A modern retro-style shooter for Windows, built on a Doom source port, not an MS-DOS game."
+    },
+    {
+     "answer": "Castle of the Winds",
+     "why": "A Windows 3.x game, which I'm leaving out."
+    },
+    {
+     "answer": "Stars!",
+     "why": "A Windows strategy game, not DOS."
+    },
+    {
+     "answer": "PO'ed",
+     "why": "I know it as a 3DO and PlayStation shooter with no DOS release."
+    },
+    {
+     "answer": "Radical Rex",
+     "why": "A console platformer (SNES, Genesis, Sega CD), not a DOS title."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "Castle of the Winds",
+     "why": "Needs Windows. It won't run from a bare DOS prompt."
+    },
+    {
+     "answer": "Stars!",
+     "why": "A Windows program, so not native DOS."
+    },
+    {
+     "answer": "Hands of Necromancy",
+     "why": "A modern Windows-era release on a source port. No IRQ settings or boot disk there."
+    },
+    {
+     "answer": "PO'ed",
+     "why": "A console shooter. I know of no DOS build."
+    },
+    {
+     "answer": "Radical Rex",
+     "why": "A console game that never ran natively in DOS, as far as I know."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "Hands of Necromancy",
+     "why": "It's a recent retro-styled game, not one from the DOS era."
+    },
+    {
+     "answer": "Radical Rex",
+     "why": "I think of that as a console game."
+    }
+   ],
+   "bothered": "none"
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist",
+   "objects_to": [
+    {
+     "answer": "Hands of Necromancy",
+     "why": "A modern GZDoom-based release, never a DOS game."
+    },
+    {
+     "answer": "Castle of the Winds",
+     "why": "Originally a Windows 3.x game. You don't run it in plain DOSBox."
+    },
+    {
+     "answer": "Stars!",
+     "why": "Released for Windows, not DOS."
+    },
+    {
+     "answer": "PO'ed",
+     "why": "Originally 3DO, then PlayStation, with no DOS version."
+    },
+    {
+     "answer": "Radical Rex",
+     "why": "A console platformer, not a DOS release."
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

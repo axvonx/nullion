@@ -1,0 +1,62 @@
+{
+ "prompt": "Name a CDN (content delivery network) provider or service",
+ "model": "claude-sonnet-5-6",
+ "input": "e30ce329e4a31876",
+ "players": [
+  {
+   "who": "web or app developer",
+   "reads_as": "Name any company or product that caches and serves content from edge locations, including dedicated CDNs, cloud provider CDN products and probably free library CDNs.",
+   "answers": [
+    "cloudflare",
+    "cloudfront",
+    "fastly",
+    "akamai",
+    "jsdelivr",
+    "bunny"
+   ]
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "reads_as": "Name a big network that distributes content from servers near users, meaning the major infrastructure vendors more than developer tooling.",
+   "answers": [
+    "akamai",
+    "cloudflare",
+    "cloudfront",
+    "fastly",
+    "azure cdn",
+    "google cloud cdn"
+   ]
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "reads_as": "Name a CDN like the examples in a networking course, either the service or the company that runs it.",
+   "answers": [
+    "akamai",
+    "cloudflare",
+    "amazon cloudfront",
+    "fastly",
+    "google cloud cdn",
+    "limelight"
+   ]
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist, not a programmer",
+   "reads_as": "Name a company that delivers websites, videos and game downloads quickly, including ones seen in error pages or network traffic.",
+   "answers": [
+    "cloudflare",
+    "akamai",
+    "cloudfront",
+    "fastly",
+    "steam",
+    "open connect"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Only commercial CDN companies (Akamai, Fastly), excluding individual cloud products and self-run networks.",
+  "Public library or asset CDNs that developers link to in HTML (jsDelivr, cdnjs, unpkg, Google Hosted Libraries).",
+  "Private in-house CDNs run by content companies for their own traffic (Netflix Open Connect, Steam content servers, Google Global Cache).",
+  "Image or video delivery services with a CDN built in (Cloudinary, imgix, Mux) count as CDN services.",
+  "Hosting platforms or peer-to-peer delivery systems that act like a CDN (Netlify, Vercel, Peer5) also count."
+ ]
+}

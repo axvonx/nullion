@@ -1,0 +1,130 @@
+{
+ "model": "claude-sonnet-5-6",
+ "input": "3afbea4f1b4f5d5d",
+ "players": [
+  {
+   "who": "web or app developer",
+   "objects_to": [
+    {
+     "answer": "Electric Jukebox",
+     "why": "That was a hardware gadget with music bundled, not an app or service in its own right."
+    },
+    {
+     "answer": "GhostTunes",
+     "why": "It was mainly a download and album store, not on-demand streaming."
+    },
+    {
+     "answer": "Endel",
+     "why": "It generates soundscapes for focus and sleep rather than streaming songs."
+    },
+    {
+     "answer": "Brain.fm",
+     "why": "It is a focus tool with functional audio, not a music streaming service."
+    },
+    {
+     "answer": "This Is My Jam",
+     "why": "It was a social site for sharing one favourite song, with playback borrowed from elsewhere."
+    },
+    {
+     "answer": "PeopleSound",
+     "why": "It was an early download and artist promotion site, not streaming on demand."
+    },
+    {
+     "answer": "Soundtrack Your Brand",
+     "why": "It is business background music, not a consumer service."
+    },
+    {
+     "answer": "Cloud Cover Music",
+     "why": "It is licensed music for businesses, not a consumer app."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "Electric Jukebox",
+     "why": "That is a device you buy, not the streaming service."
+    },
+    {
+     "answer": "This Is My Jam",
+     "why": "A song-sharing page is not something that streams music to you as a service."
+    },
+    {
+     "answer": "Hype Machine",
+     "why": "It indexes tracks posted on music blogs, so it is more aggregator than streaming service."
+    },
+    {
+     "answer": "Endel",
+     "why": "It synthesizes ambient sound, which is not streaming music."
+    },
+    {
+     "answer": "Brain.fm",
+     "why": "It is a productivity audio app, not a music service."
+    },
+    {
+     "answer": "GhostTunes",
+     "why": "I understand it as a music store selling downloads."
+    },
+    {
+     "answer": "Murfie",
+     "why": "It stored and streamed CDs you owned, which is more a locker than a music service."
+    },
+    {
+     "answer": "PeopleSound",
+     "why": "It was a download and promo site for unsigned acts, not a streaming service."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "Electric Jukebox",
+     "why": "It is a physical product, not an online platform."
+    },
+    {
+     "answer": "This Is My Jam",
+     "why": "It was a social sharing site, not a streaming platform."
+    },
+    {
+     "answer": "Endel",
+     "why": "Generated soundscapes are not what people mean by music streaming."
+    },
+    {
+     "answer": "GhostTunes",
+     "why": "It was a digital music store rather than a streaming platform."
+    },
+    {
+     "answer": "PeopleSound",
+     "why": "It was an old download site, not a well-known streaming platform."
+    },
+    {
+     "answer": "Playlist.com",
+     "why": "It was a playlist widget linking to files hosted elsewhere, not really a streaming service."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist",
+   "objects_to": [
+    {
+     "answer": "Electric Jukebox",
+     "why": "That is a gadget, not a place to stream songs from."
+    },
+    {
+     "answer": "Endel",
+     "why": "It makes adaptive noise, so you can't go there to play songs."
+    },
+    {
+     "answer": "GhostTunes",
+     "why": "It was a shop for buying music, not for streaming it."
+    }
+   ],
+   "bothered": "none"
+  }
+ ]
+}

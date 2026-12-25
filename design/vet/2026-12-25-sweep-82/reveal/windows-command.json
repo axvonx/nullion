@@ -1,0 +1,138 @@
+{
+ "model": "claude-sonnet-5-6",
+ "input": "101cc7140cbe7c44",
+ "players": [
+  {
+   "who": "web or app developer",
+   "objects_to": [
+    {
+     "answer": "NMBIND",
+     "why": "Obscure NIC binding tool from a resource kit or OEM kit, but still a command; it only feels like a stretch because it never ships with Windows."
+    },
+    {
+     "answer": "fakemous",
+     "why": "A DOS-era accessibility driver file, not something I'd type into a modern cmd or PowerShell."
+    },
+    {
+     "answer": "vsafe",
+     "why": "A DOS resident antivirus program, gone long before Windows terminals as I know them."
+    },
+    {
+     "answer": "msav",
+     "why": "MS-DOS antivirus, not a Windows command."
+    },
+    {
+     "answer": "memmaker",
+     "why": "An MS-DOS memory optimiser, not a Windows command."
+    },
+    {
+     "answer": "interlnk",
+     "why": "An MS-DOS file transfer driver, not Windows."
+    },
+    {
+     "answer": "smartdrv",
+     "why": "A DOS disk cache driver, not a Windows terminal command."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "msbackup",
+     "why": "MS-DOS 6 backup program, not a built-in Windows command."
+    },
+    {
+     "answer": "memmaker",
+     "why": "MS-DOS utility that was never part of Windows."
+    },
+    {
+     "answer": "msav",
+     "why": "DOS antivirus, not a Windows utility."
+    },
+    {
+     "answer": "interlnk",
+     "why": "DOS-only link driver."
+    },
+    {
+     "answer": "curl",
+     "why": "Third-party open-source tool, although Windows now bundles it."
+    },
+    {
+     "answer": "subinacl",
+     "why": "Separate Resource Kit download, not built in."
+    },
+    {
+     "answer": "ImageX",
+     "why": "Ships in the deployment kit, not in Windows."
+    },
+    {
+     "answer": "PortQry",
+     "why": "A separate download, not built in."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "MSTSC",
+     "why": "Launches the Remote Desktop GUI; it isn't a command-prompt counterpart to shell commands."
+    },
+    {
+     "answer": "DisplaySwitch",
+     "why": "Opens a projection overlay, a GUI program."
+    },
+    {
+     "answer": "cleanmgr",
+     "why": "Disk Cleanup is a graphical app."
+    },
+    {
+     "answer": "SyncAppvPublishingServer",
+     "why": "An App-V script or component, not a shell command like ls or cp."
+    },
+    {
+     "answer": "Eventquery.vbs",
+     "why": "That is a VBScript file, not a command."
+    },
+    {
+     "answer": "CSCcmd",
+     "why": "A separately downloaded admin tool, not part of the command prompt."
+    },
+    {
+     "answer": "smartdrv",
+     "why": "A DOS cache driver, not a command in the Unix-counterpart sense."
+    },
+    {
+     "answer": "dtrace",
+     "why": "I know it as a Unix tracing tool, so it seems odd as a Windows command."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist",
+   "objects_to": [
+    {
+     "answer": "memmaker",
+     "why": "Old MS-DOS tool; you can't run it on Windows."
+    },
+    {
+     "answer": "fakemous",
+     "why": "A DOS driver file, not something to type to fix or open things."
+    },
+    {
+     "answer": "interlnk",
+     "why": "DOS-only, not Windows."
+    },
+    {
+     "answer": "msav",
+     "why": "DOS antivirus, not Windows."
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

@@ -1,0 +1,102 @@
+{
+ "model": "claude-sonnet-5-6",
+ "input": "9c253346a648aa8a",
+ "players": [
+  {
+   "who": "web or app developer",
+   "objects_to": [
+    {
+     "answer": "Magdalen Berns",
+     "why": "Known as a GNOME contributor and science communicator, not as a project's creator or lead."
+    },
+    {
+     "answer": "Jan-Christoph Borchardt",
+     "why": "A design lead within a project, not its creator or lead maintainer."
+    },
+    {
+     "answer": "Chris Wright",
+     "why": "A company technology executive, not someone I'd tie to creating or leading a particular project."
+    }
+   ],
+   "bothered": "none"
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "Julia Silge",
+     "why": "R text-analysis packages and data science writing aren't significant FOSS in my systems sense."
+    },
+    {
+     "answer": "Mine Çetinkaya-Rundel",
+     "why": "Known for statistics teaching and open textbooks, not a software project I'd count."
+    },
+    {
+     "answer": "Richard McElreath",
+     "why": "A companion package for a statistics book is not a significant FOSS project."
+    },
+    {
+     "answer": "Grant Sanderson",
+     "why": "A maths YouTuber with an animation library is far from systems software."
+    },
+    {
+     "answer": "Magdalen Berns",
+     "why": "A contributor, not the person behind a significant project."
+    },
+    {
+     "answer": "Jan-Christoph Borchardt",
+     "why": "Design work on an application is not being behind a FOSS project."
+    },
+    {
+     "answer": "Dianne Cook",
+     "why": "Statistical graphics research is not the kind of project I mean."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "Magdalen Berns",
+     "why": "Not a famous programmer who started a project."
+    },
+    {
+     "answer": "Jan-Christoph Borchardt",
+     "why": "A designer on a project, not a programmer who started one."
+    },
+    {
+     "answer": "Chris Wright",
+     "why": "An executive role isn't starting a project."
+    },
+    {
+     "answer": "Michael Kerrisk",
+     "why": "He is known for documentation and a book, and maintaining man pages isn't starting a software project."
+    },
+    {
+     "answer": "Norman Matloff",
+     "why": "I'd call him a professor and textbook author, not a project founder."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist",
+   "objects_to": [
+    {
+     "answer": "Magdalen Berns",
+     "why": "I can't see any free software she is famous for making."
+    },
+    {
+     "answer": "Michael Tiemann",
+     "why": "Sounds like a business figure rather than someone famous for making software."
+    },
+    {
+     "answer": "Chris Wright",
+     "why": "Being a company's technology boss isn't making free software."
+    }
+   ],
+   "bothered": "none"
+  }
+ ]
+}

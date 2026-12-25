@@ -109,6 +109,7 @@ id: etc-file · domain: os-systems · status: approved
 - ld.so.conf.d (auto)
 - auto_home (auto)
 - mailname (auto)
+- modprobe.conf (auto)
 
 ## Memory leak
 - defaults (auto)

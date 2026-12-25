@@ -590,3 +590,15 @@ Bit Flip:
 | precision | done | 11 |
 | search | done | 8 |
 | report | running |  |
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-12-25 13:19 UTC (Sonnet; its 26 unsure to Opus, which answered 25; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (72): Alan Cox, Arun Mehta, Christopher Blizzard, Geoffrey Knauth, Henri Bal, Jorge Stolfi, Mia Hubert, Peter Norvig, Peter Rousseeuw, Dong Yu, Bert Bos, Michael Lesk, Douglas McIlroy, Peter O'Hearn, John Romero, Mark Shuttleworth, Rob Landley, Linus Walleij, Thomas Gleixner, Jonathan Corbet, Christoph Hellwig, Stephen Rothwell, José Valim, Andrew Kelley, Brett Cannon, Raymond Hettinger, Evan Czaplicki, Mitchell Hashimoto, Sindre Sorhus, Daniel Colascione, Stefan Monnier, Ian Lance Taylor, Ulrich Drepper, Jim Meyering, Chet Ramey, Bruno Haible, Lasse Collin, Mark Adler, Igor Pavlov, Jordan Walke, Miško Hevery, Adam Wathan, Taylor Otwell, TJ Holowaychuk, Rich Harris, Sebastian Markbåge, Andrew Clark, Guillermo Rauch, Ryan Florence, Michael Jackson, Yehuda Katz, Jordan Sissel, Jeff Atwood, Gerald Combs, Theo Schlossnagle, Willy Tarreau, Damien Miller, Tatu Ylönen, Van Jacobson, Bruce Momjian, Marc Lehmann, Lain Bailey, Juan Linietsky, Lars Knoll, Federico Mena-Quintero, Owen Taylor, Gerald Pfeifer, Jon Lech Johansen, Lars Gustäbel, Eelco Dolstra, Mike Pall, Aaron Seigo.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/open-source-developer.md: 10.
+- Left for you in the Inbox: 1 (1 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

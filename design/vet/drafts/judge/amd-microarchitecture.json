@@ -1,0 +1,61 @@
+{
+ "model": "claude-sonnet-5-6",
+ "input": "5767fc040cd15446",
+ "rejected": [
+  {
+   "guess": "Vermeer",
+   "verdict": "scope-out",
+   "why": "It is a well-known AMD chip codename and the Accepts line invites die codenames, but the scope excludes it as a product-line name built on shared dies."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "matches",
+   "note": "Accepts generation and core codenames without separating architecture from chip."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "narrower",
+   "note": "Counts core designs only, excluding die and product codenames such as Zeppelin, Llano and Vishera."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Counts architecture-level designs (K-numbers, Zen generations, named core families), not APU, server or die codenames."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "wider",
+   "note": "Includes product-line codenames such as Vermeer, while also assuming only the FX and Ryzen eras despite the prompt setting no era."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "Zeppelin",
+   "objection": "Engineer and student: a die name; the microarchitecture is Zen."
+  },
+  {
+   "answer": "Llano",
+   "objection": "Engineer and student: an APU chip codename, not a core design."
+  },
+  {
+   "answer": "Raven Ridge",
+   "objection": "Engineer and student: an APU die combining Zen cores and Vega graphics, not a microarchitecture."
+  },
+  {
+   "answer": "Barcelona",
+   "objection": "Engineer: a quad-core Opteron die; the microarchitecture is K10."
+  },
+  {
+   "answer": "Vishera",
+   "objection": "Engineer: an FX die codename; the microarchitecture is Piledriver."
+  }
+ ],
+ "clarity": 2,
+ "issue": "\"Microarchitecture\" reads as a core design, but the bank also scores die, APU and server chip codenames and still rejects some well-known chip codenames such as Vermeer.",
+ "reword": "Name an AMD CPU architecture or core/die codename",
+ "sourcing": "curated",
+ "sourcing_why": "The members are real named designs and silicon, but no single authoritative list covers them, so they must be assembled from many sources.",
+ "structure": "The line between counted die codenames and excluded product-line codenames is too fine for players to infer."
+}

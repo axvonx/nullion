@@ -39,6 +39,13 @@
    "when": "2026-12-24"
   }
  ],
+ "BlackBerry": [
+  {
+   "source": "model memory",
+   "via": "vet.py (a simulated player's guess the bank rejected)",
+   "when": "2026-12-25"
+  }
+ ],
  "BlackBerry 950": [
   {
    "source": "batch-00.txt line 14",
@@ -424,6 +431,13 @@
    "under": "named by claude-opus-5-6-r1; also called SPV M5000",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-24"
+  }
+ ],
+ "Palm": [
+  {
+   "source": "model memory",
+   "via": "vet.py (a simulated player's guess the bank rejected)",
+   "when": "2026-12-25"
   }
  ],
  "Palm Tungsten T3": [

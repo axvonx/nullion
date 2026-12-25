@@ -1,0 +1,60 @@
+{
+ "prompt": "Name a keyboard key",
+ "model": "claude-sonnet-5-6",
+ "input": "517f2b093230d55e",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Name any key on a standard computer keyboard, and since rarer scores more, I'd skip past the letters toward named keys, including the ones I handle in keyboard events.",
+   "answers": [
+    "esc",
+    "tab",
+    "enter",
+    "backtick",
+    "meta",
+    "scroll lock"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Name a physical key on a PC keyboard, including legacy and oddball ones on a full-size or older layout, not musical or cryptographic keys.",
+   "answers": [
+    "esc",
+    "sysrq",
+    "scroll lock",
+    "pause/break",
+    "num lock",
+    "menu"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Name a key on a computer keyboard, though I briefly wonder about database keys before the word \"keyboard\" rules that out.",
+   "answers": [
+    "enter",
+    "shift",
+    "ctrl",
+    "alt",
+    "caps lock",
+    "insert"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name any key on my PC keyboard, with gaming binds coming to mind first and then the weird ones for more points.",
+   "answers": [
+    "w",
+    "space",
+    "shift",
+    "tilde",
+    "print screen",
+    "scroll lock"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Mac or other platform-specific keys (command, option, fn, Windows key) counted as part of a wider field.",
+  "Keys from specialised or historical keyboards (Space Cadet, Sun, terminal or media keys such as hyper, compose, mute).",
+  "Any character printed on a keycap, including letters, digits and punctuation symbols, not only named function or modifier keys."
+ ]
+}

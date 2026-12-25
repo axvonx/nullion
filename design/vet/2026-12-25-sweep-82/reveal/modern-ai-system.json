@@ -1,0 +1,146 @@
+{
+ "model": "claude-sonnet-5-6",
+ "input": "8421d1f9e8c7c793",
+ "players": [
+  {
+   "who": "web or app developer",
+   "objects_to": [
+    {
+     "answer": "Eugene Goostman",
+     "why": "It's a pre-2012 scripted chatbot (dating to 2001), not something released from 2012 on."
+    },
+    {
+     "answer": "Alice",
+     "why": "The name reads as the old A.L.I.C.E. chatbot from the 1990s, which predates 2012."
+    },
+    {
+     "answer": "OpenClaw",
+     "why": "It's an open-source agent framework that runs other companies' models, not a model or really an AI product of its own."
+    },
+    {
+     "answer": "AutoGPT",
+     "why": "It's a wrapper script around GPT, not an AI model or product in its own right."
+    },
+    {
+     "answer": "Watson Health",
+     "why": "It was a business division and product umbrella, not an AI system."
+    },
+    {
+     "answer": "Cursor",
+     "why": "It's a code editor that plugs in other people's models."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "Cursor",
+     "why": "That's an editor that calls models, not an AI model or system of its own."
+    },
+    {
+     "answer": "Watson Health",
+     "why": "It was an IBM business unit, not a named system."
+    },
+    {
+     "answer": "IBM watsonx",
+     "why": "It's a platform for building and deploying models, which is closer to a framework."
+    },
+    {
+     "answer": "AlphaChip",
+     "why": "It is a named system, but it looks like a chip at first glance; it is really a chip layout method."
+    },
+    {
+     "answer": "Eugene Goostman",
+     "why": "It dates from 2001, so it is not a system since 2012."
+    },
+    {
+     "answer": "Apple Intelligence",
+     "why": "It's a marketing umbrella for OS features, not one named system."
+    },
+    {
+     "answer": "Claude Code",
+     "why": "It's a command-line harness around Claude, not a separate AI system."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "Eugene Goostman",
+     "why": "It's a 2001 rule-based chatbot, neither deep learning nor from after 2012."
+    },
+    {
+     "answer": "Braina",
+     "why": "A minor desktop voice assistant is not a deep-learning landmark."
+    },
+    {
+     "answer": "Woebot",
+     "why": "It's a mostly scripted therapy chatbot app, not a landmark model."
+    },
+    {
+     "answer": "Cursor",
+     "why": "It's a code editor, not a model or landmark AI system."
+    },
+    {
+     "answer": "FaceApp",
+     "why": "It's a consumer photo filter app, not a landmark."
+    },
+    {
+     "answer": "Velvet AI",
+     "why": "It's an app nobody would call a deep-learning landmark."
+    },
+    {
+     "answer": "Cepheus",
+     "why": "It solved poker with regret minimisation, with no deep learning involved."
+    },
+    {
+     "answer": "Watson Health",
+     "why": "It was a business division, not a model."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist",
+   "objects_to": [
+    {
+     "answer": "Word2Vec",
+     "why": "It's a word-embedding technique, not an app or bot you can mess with."
+    },
+    {
+     "answer": "GloVe",
+     "why": "It's a set of word vectors, not an app or bot."
+    },
+    {
+     "answer": "U-Net",
+     "why": "It's a network architecture, not something you use."
+    },
+    {
+     "answer": "ResNet",
+     "why": "It's a neural net design for researchers, not an app or bot."
+    },
+    {
+     "answer": "VGG",
+     "why": "It's an old image-classifier architecture, not an app."
+    },
+    {
+     "answer": "Inception",
+     "why": "It's a network architecture, and the name reads as the movie."
+    },
+    {
+     "answer": "MobileNet",
+     "why": "It's a building block inside apps, not an AI you talk to."
+    },
+    {
+     "answer": "Watson Health",
+     "why": "It's a corporate healthcare division, not an AI app or bot."
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

@@ -35,7 +35,7 @@ id: tech-business-person · domain: hardware-security-history · status: approve
 - Lisa Su | Lisa T. Su | Dr. Lisa Su (auto)
 - Nolan Bushnell | Bushnell (auto)
 - Drew Houston | Andrew W. Houston | Andrew Houston (auto)
-- Jensen Huang | Jen-Hsun Huang (auto)
+- Jensen Huang | Jen-Hsun Huang | Jensen (auto)
 - Pat Gelsinger | Gelsinger | Patrick Gelsinger (auto)
 - David Filo | Filo (auto)
 - Travis Kalanick | Kalanick (auto)
@@ -114,6 +114,9 @@ id: tech-business-person · domain: hardware-security-history · status: approve
 - Mark Hurd (auto)
 - Mike Lazaridis | Michael Lazaridis (auto)
 - Patrick Collison (auto)
+- Guillermo Rauch (auto)
+- David Heinemeier Hansson | dhh (auto)
+- Palmer Luckey (auto)
 
 ## Memory leak
 - Konrad Zuse | Zuse (auto)
@@ -203,7 +206,7 @@ id: tech-business-person · domain: hardware-security-history · status: approve
 - Charles Geschke | Chuck Geschke (auto)
 - John Warnock | John Edward Warnock | John E. Warnock (auto)
 - Binny Bansal (auto)
-- Jay Chaudhry (auto)
+- Jay Chaudhry | Jay Chaudhary (auto)
 - Ding Lei | William Ding (auto)
 - Liu Qiangdong | Richard Liu (auto)
 - Frank Wang | Wang Tao (auto)
@@ -255,7 +258,7 @@ id: tech-business-person · domain: hardware-security-history · status: approve
 - Edwin H. Land | Edwin Land (auto)
 - Mitch Kapor | Mitchell Kapor (auto)
 - Gary Kildall (auto)
-- Clive Sinclair (auto)
+- Clive Sinclair | Sir Clive Sinclair (auto)
 - Ginni Rometty | Virginia Rometty (auto)
 - Jack Tramiel | Jacek Trzmiel (auto)
 - Koo In-hwoi (auto)
@@ -414,9 +417,9 @@ id: tech-business-person · domain: hardware-security-history · status: approve
 - Dai Wei (auto)
 - Charles Sporck (auto)
 - Susan Estrada (auto)
-- Tarah Wheeler (auto)
+- Tarah Wheeler | Tarah Marie Wheeler (auto)
 - Sumit Jain (auto)
-- Edward Ginzton (auto)
+- Edward Ginzton | Edward Leonard Ginzton | Edward L. Ginzton | E. L. Ginzton (auto)
 - Avishai Abrahami (auto)
 - Barry Lam (auto)
 - Dov Moran (auto)
@@ -460,6 +463,7 @@ id: tech-business-person · domain: hardware-security-history · status: approve
 - Sam Palmisano | Samuel Palmisano (auto)
 - Sim Wong Hoo (auto)
 - T. J. Rodgers (auto)
+- Eben Upton (auto)
 
 ## Bit Flip
 - Ramalinga Raju | B. Ramalinga Raju

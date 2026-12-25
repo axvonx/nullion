@@ -1,0 +1,65 @@
+{
+ "prompt": "Name an Apple product that isn't a Mac",
+ "model": "claude-sonnet-5-6",
+ "input": "f425e574d08e2a71",
+ "players": [
+  {
+   "who": "web or app developer",
+   "reads_as": "Name any Apple hardware, software or service that isn't in the Mac computer line, and I'd count developer tools like Xcode and Swift as products too.",
+   "answers": [
+    "iphone",
+    "ipad",
+    "apple watch",
+    "xcode",
+    "vision pro",
+    "testflight"
+   ]
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "reads_as": "Name an Apple device or piece of hardware other than a Mac computer, past or present, possibly including its chips.",
+   "answers": [
+    "iphone",
+    "ipad",
+    "airtag",
+    "homepod",
+    "newton",
+    "apple II"
+   ]
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "reads_as": "Name anything Apple has made other than the Macintosh, including historic machines and programming languages or software.",
+   "answers": [
+    "iPhone",
+    "iPad",
+    "iPod",
+    "Apple II",
+    "Swift",
+    "Lisa"
+   ]
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist",
+   "reads_as": "Name an Apple gadget or service that isn't a computer in the Mac family, mostly consumer stuff I could buy.",
+   "answers": [
+    "iphone",
+    "ipad",
+    "ipod",
+    "airpods",
+    "apple watch",
+    "apple tv"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Hardware devices only, excluding software and services.",
+  "Any Apple offering, including software, operating systems and apps (iOS, Safari, Logic Pro, Final Cut).",
+  "Subscriptions and services count as products (iCloud, Apple Music, Apple TV+, Apple Pay).",
+  "Only currently sold products, excluding discontinued ones (iPod, Newton, Pippin).",
+  "Historic products included, among them pre-Mac and non-Mac computers (Apple I, Apple II, Apple III, Lisa).",
+  "Accessories and peripherals count (Apple Pencil, Magic Mouse, AirTag, MagSafe charger).",
+  "Components and silicon count as products (M-series, A-series chips).",
+  "\"Mac\" is read broadly to exclude everything Mac-branded, including macOS, Mac mini and MacBook, while a narrow reading might treat MacBook or iMac as not \"a Mac\"."
+ ]
+}

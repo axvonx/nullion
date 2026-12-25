@@ -1,0 +1,55 @@
+{
+ "model": "claude-sonnet-5-6",
+ "input": "7d47c6ede137d496",
+ "rejected": [],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "matches",
+   "note": "Internet businesses in the window, failed or surviving, with a natural lean toward web services."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "matches",
+   "note": "Mostly dot-coms plus internet infrastructure; the tentative networking allowance could stray into excluded hardware and telecom."
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Leans to well-known dot-coms, and at the reveal resists infrastructure, ISP and enterprise software firms."
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist",
+   "relation": "narrower",
+   "note": "Reads 'internet company' as a website company, excluding behind-the-scenes infrastructure and business software."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "OpenText",
+   "objection": "Gamer and CS student: an enterprise document software vendor, not a website or dot-com."
+  },
+  {
+   "answer": "Pink Dot",
+   "objection": "All readings: an older local delivery store, not a company built on the internet."
+  },
+  {
+   "answer": "PSINet",
+   "objection": "Gamer and CS student: an internet provider and infrastructure firm, not a website or dot-com."
+  },
+  {
+   "answer": "AboveNet",
+   "objection": "Gamer and CS student: network infrastructure, not a website or dot-com."
+  },
+  {
+   "answer": "Check Point",
+   "objection": "Gamer: a firewall and security product vendor, not a website company."
+  }
+ ],
+ "clarity": 1,
+ "issue": "Some players take 'internet company' to mean a consumer website or dot-com, so a few infrastructure, software and old-retailer bank entries draw mild objections at the reveal.",
+ "reword": null,
+ "sourcing": "curated",
+ "sourcing_why": "The companies are real and dated, but no registry defines which were internet businesses of the bubble, so the list must be assembled from many sources.",
+ "structure": "fine"
+}

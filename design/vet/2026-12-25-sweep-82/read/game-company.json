@@ -1,0 +1,62 @@
+{
+ "prompt": "Name a video game company",
+ "model": "claude-sonnet-5-6",
+ "input": "a2ca75b1796715d7",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Name any company that makes or publishes video games, and I'd take big publishers and studios alike, favouring a few indie ones to score rarer points.",
+   "answers": [
+    "nintendo",
+    "valve",
+    "ubisoft",
+    "ea",
+    "blizzard",
+    "supergiant"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Name a company known for games, which I'd read broadly to include console makers and older or technically notable studios.",
+   "answers": [
+    "nintendo",
+    "sega",
+    "atari",
+    "id software",
+    "valve",
+    "sony"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Name any game developer or publisher, starting with the household names and then ones tied to programming history.",
+   "answers": [
+    "nintendo",
+    "ea",
+    "ubisoft",
+    "activision",
+    "id software",
+    "atari"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name any studio or publisher, and obscure but real ones should score more, so I'd move past the giants quickly.",
+   "answers": [
+    "nintendo",
+    "fromsoft",
+    "capcom",
+    "larian",
+    "devolver",
+    "team cherry"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Publishers only: companies that release and sell games, not the studios that build them.",
+  "Developers or studios only: the teams that actually make games, including small indies.",
+  "Console or platform makers count as video game companies (Sony, Microsoft), even though gaming is only one division for them.",
+  "Defunct or historical companies count, as well as those operating today (Atari, Midway, Interplay).",
+  "Companies related to games but not making them, such as engine makers, storefronts or gaming hardware brands (Unity, Razer, GameStop)."
+ ]
+}

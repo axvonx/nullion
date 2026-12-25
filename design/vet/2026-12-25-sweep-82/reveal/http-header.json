@@ -1,0 +1,80 @@
+{
+ "model": "claude-sonnet-5-6",
+ "input": "5ec7561be9d0b542",
+ "players": [
+  {
+   "who": "web or app developer",
+   "objects_to": [],
+   "bothered": "none"
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "SOAPAction",
+     "why": "Belongs to SOAP layered on top of HTTP, not to HTTP itself."
+    },
+    {
+     "answer": "OData-Version",
+     "why": "An OData application protocol field, not part of HTTP."
+    },
+    {
+     "answer": "OSLC-Core-Version",
+     "why": "Versioning for an integration spec that only rides on HTTP."
+    },
+    {
+     "answer": "EDIINT-Features",
+     "why": "Belongs to EDI messaging over HTTP, not the protocol itself."
+    },
+    {
+     "answer": "X-Powered-By",
+     "why": "Unofficial server software advertising, nothing HTTP defines."
+    },
+    {
+     "answer": "X-Requested-With",
+     "why": "A JavaScript library convention rather than a protocol field."
+    },
+    {
+     "answer": "PICS-Label",
+     "why": "A content-rating scheme's metadata, not HTTP proper."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "objects_to": [],
+   "bothered": "none"
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist",
+   "objects_to": [
+    {
+     "answer": "If",
+     "why": "Looks like a programming keyword, not something sent with a web page."
+    },
+    {
+     "answer": "Depth",
+     "why": "Sounds like a graphics or file setting, not part of a page request."
+    },
+    {
+     "answer": "Overwrite",
+     "why": "Sounds like a file action or command."
+    },
+    {
+     "answer": "Destination",
+     "why": "Sounds like a generic network address field, not a header."
+    },
+    {
+     "answer": "Public",
+     "why": "Reads like a value you'd see inside Cache-Control."
+    },
+    {
+     "answer": "Width",
+     "why": "Seems like an image or HTML attribute."
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "model": "claude-sonnet-5-6",
+ "input": "3bd9b5a29089941d",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "objects_to": [
+    {
+     "answer": "notmuch",
+     "why": "It indexes, searches and tags mail you already have; by itself it doesn't send or receive, so it's a backend tool more than a client."
+    }
+   ],
+   "bothered": "none"
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "notmuch",
+     "why": "Strictly a mail indexer and tag database that frontends sit on top of, not a mail program you'd send with."
+    }
+   ],
+   "bothered": "none"
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "Courier",
+     "why": "I know Courier as a mail transfer and IMAP server, which is server software, not something you read mail in."
+    },
+    {
+     "answer": "notmuch",
+     "why": "It's a mail indexing and search tool that needs a separate client to be an email app."
+    },
+    {
+     "answer": "Zimbra",
+     "why": "It's mainly a mail and collaboration server suite, even though it ships a web client."
+    },
+    {
+     "answer": "Open-Xchange",
+     "why": "It's groupware server software that providers run, not the app or service a user picks."
+    },
+    {
+     "answer": "SOGo",
+     "why": "It's a groupware server; the webmail is only one part of it."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "notmuch",
+     "why": "It's a search and tagging tool for stored mail, not somewhere you have an account or an app you just check mail in."
+    },
+    {
+     "answer": "PROFS",
+     "why": "That was a whole mainframe office system, with email as just one feature."
+    },
+    {
+     "answer": "All-in-One",
+     "why": "It reads like an office suite, not an email app or provider."
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

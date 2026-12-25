@@ -1,0 +1,62 @@
+{
+ "prompt": "Name an email client or service",
+ "model": "claude-sonnet-5-6",
+ "input": "ee9a412cf20ac10a",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Name any program or provider people use to send and receive email, though I might drift toward transactional sending services like SendGrid since I wire those into apps.",
+   "answers": [
+    "gmail",
+    "outlook",
+    "thunderbird",
+    "apple mail",
+    "protonmail",
+    "sendgrid"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Name a mail program or mail provider, and I'd happily include old terminal clients, possibly wondering whether mail servers count.",
+   "answers": [
+    "mutt",
+    "thunderbird",
+    "outlook",
+    "gmail",
+    "alpine",
+    "neomutt"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Name an app or webmail service for reading email, with server software and protocols being something else.",
+   "answers": [
+    "gmail",
+    "outlook",
+    "yahoo mail",
+    "thunderbird",
+    "apple mail",
+    "pine"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name anywhere you can have an email account or any app you check mail in.",
+   "answers": [
+    "gmail",
+    "outlook",
+    "yahoo",
+    "hotmail",
+    "protonmail",
+    "thunderbird"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Only client software (desktop, mobile or terminal apps) and webmail interfaces, not address providers.",
+  "Only hosted email providers where you get an address, such as Gmail or Fastmail.",
+  "Email sending services for developers or marketers, such as SendGrid, Mailgun, Amazon SES or Mailchimp.",
+  "Mail server software or hosting, such as Postfix, Exim or Microsoft Exchange, read as an email 'service'.",
+  "Historical or discontinued clients and services count too, such as Eudora, Pine or AOL Mail."
+ ]
+}

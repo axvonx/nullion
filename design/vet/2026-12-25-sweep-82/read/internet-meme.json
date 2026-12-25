@@ -1,0 +1,61 @@
+{
+ "prompt": "Name an internet meme",
+ "model": "claude-sonnet-5-6",
+ "input": "48f507cb359a2db5",
+ "players": [
+  {
+   "who": "web or app developer",
+   "reads_as": "Name any well-known internet meme, whether an image macro, viral video, catchphrase or character, probably favouring classics and dev-friendly ones.",
+   "answers": [
+    "rickroll",
+    "doge",
+    "distracted boyfriend",
+    "this is fine",
+    "success kid",
+    "drake"
+   ]
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "reads_as": "Name any meme I recognise from the internet, and I'd reach mostly for older forum-era ones.",
+   "answers": [
+    "rickroll",
+    "all your base",
+    "lolcats",
+    "dancing baby",
+    "badger badger badger",
+    "this is fine"
+   ]
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "reads_as": "Name any popular meme format or viral joke by its common name, with nothing limiting it to computing.",
+   "answers": [
+    "doge",
+    "rickroll",
+    "distracted boyfriend",
+    "pepe",
+    "stonks",
+    "trollface"
+   ]
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist",
+   "reads_as": "Name any meme at all, including gaming memes, current brainrot and old classics.",
+   "answers": [
+    "rickroll",
+    "doge",
+    "leeroy jenkins",
+    "the cake is a lie",
+    "arrow to the knee",
+    "skibidi toilet"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Because this is a computing-trivia game, only tech or programmer memes count (e.g. \"it works on my machine\", \"exit vim\").",
+  "Only meme formats or image-macro templates count, not viral videos, phrases or people.",
+  "Only classic early-internet memes (roughly pre-2012) count, not current trends.",
+  "\"Meme\" in Dawkins' sense of any culturally transmitted idea that spread on the internet, such as a copypasta, challenge or hoax."
+ ]
+}

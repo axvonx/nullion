@@ -1,0 +1,126 @@
+{
+ "model": "claude-sonnet-5-6",
+ "input": "4f0bd518006a5823",
+ "players": [
+  {
+   "who": "web or app developer",
+   "objects_to": [
+    {
+     "answer": "ASL",
+     "why": "As 'age/sex/location' it passes, but it mostly reads as American Sign Language, which isn't chat slang."
+    },
+    {
+     "answer": "NSA",
+     "why": "That's the security agency; 'no strings attached' is dating-ad shorthand at best."
+    },
+    {
+     "answer": "AU",
+     "why": "Fandom jargon for alternate universe, or a country code, not general chat shorthand."
+    },
+    {
+     "answer": "ATP",
+     "why": "Reads as a protocol or biology term; 'at this point' is a stretch."
+    },
+    {
+     "answer": "PEBKAC",
+     "why": "Helpdesk jargon joke, not something people type as shorthand in chats."
+    },
+    {
+     "answer": "ACAB",
+     "why": "A political slogan, not internet shorthand."
+    },
+    {
+     "answer": "PICNIC",
+     "why": "Support-desk joke acronym, not chat abbreviation."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "ACAB",
+     "why": "An offline political slogan that predates the net, not online shorthand."
+    },
+    {
+     "answer": "PICNIC",
+     "why": "A helpdesk in-joke label for a fault, not something you write as shorthand."
+    },
+    {
+     "answer": "ID10T",
+     "why": "A leetish pun with digits, not an initialism."
+    },
+    {
+     "answer": "BOFH",
+     "why": "A character or persona name (Bastard Operator From Hell), not message shorthand."
+    },
+    {
+     "answer": "SYBAU",
+     "why": "Recent video-app slang, nothing like the forum staples I meant."
+    },
+    {
+     "answer": "GOAT",
+     "why": "Sports and pop-culture praise more than online shorthand."
+    },
+    {
+     "answer": "FWB",
+     "why": "An offline relationship term, not online shorthand."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "ID10T",
+     "why": "It's a pun spelled with digits, not formed from initials."
+    },
+    {
+     "answer": "ACAB",
+     "why": "A protest slogan, not a texting abbreviation."
+    },
+    {
+     "answer": "BOFH",
+     "why": "A name from a sysadmin story series, not texting shorthand."
+    },
+    {
+     "answer": "PEBKAC",
+     "why": "Tech-support jargon, not casual texting."
+    },
+    {
+     "answer": "LART",
+     "why": "Sysadmin jargon for a punishing tool, not a texting abbreviation."
+    },
+    {
+     "answer": "TPTB",
+     "why": "Fine as initials, but HAND and LART-style entries feel like jargon; this one is just a phrase for management, not texting."
+    },
+    {
+     "answer": "NSA",
+     "why": "That's a government agency to me, not internet slang."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist, not a programmer",
+   "objects_to": [
+    {
+     "answer": "NSA",
+     "why": "That's the spy agency, not chat slang."
+    },
+    {
+     "answer": "ACAB",
+     "why": "It's a political slogan, not chat slang."
+    },
+    {
+     "answer": "BOFH",
+     "why": "That's a nickname for a type of sysadmin, not something you say in chat."
+    }
+   ],
+   "bothered": "none"
+  }
+ ]
+}

@@ -1,0 +1,61 @@
+{
+ "prompt": "Name a dating app or site",
+ "model": "claude-sonnet-5-6",
+ "input": "feb4eb5c594739b2",
+ "players": [
+  {
+   "who": "web or app developer",
+   "reads_as": "Any consumer dating service, app or website, mainstream or niche, with no technical angle.",
+   "answers": [
+    "tinder",
+    "bumble",
+    "hinge",
+    "okcupid",
+    "grindr",
+    "match.com"
+   ]
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "reads_as": "Any online dating service they have heard of, leaning on the big and older web ones, and not a calendar or timestamp sense of \"dating\".",
+   "answers": [
+    "tinder",
+    "match",
+    "okcupid",
+    "eharmony",
+    "bumble",
+    "plenty of fish"
+   ]
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "reads_as": "Name a romantic matchmaking app or site, with all well-known ones counting.",
+   "answers": [
+    "tinder",
+    "bumble",
+    "hinge",
+    "okcupid",
+    "grindr",
+    "coffee meets bagel"
+   ]
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist",
+   "reads_as": "Any dating app or site, including ones known from ads, memes and internet culture.",
+   "answers": [
+    "tinder",
+    "bumble",
+    "hinge",
+    "grindr",
+    "pof",
+    "farmers only"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Niche or identity-specific dating services only count as well as mainstream ones (e.g. Grindr, Her, JDate, FarmersOnly), a wider field.",
+  "Friend-finding or hookup and affair sites count as dating (e.g. Bumble BFF, Ashley Madison, AdultFriendFinder), a wider field.",
+  "General social platforms with dating features count (e.g. Facebook Dating).",
+  "Only apps, or only websites, count, a narrower field."
+ ]
+}

@@ -1,0 +1,61 @@
+{
+ "prompt": "Name a mobile network standard",
+ "model": "claude-sonnet-5-6",
+ "input": "f5e791afedab76c5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Name a cellular network technology or generation that phones connect over, taking generation labels like 4G as valid and not fussing over formal standard names, with Wi-Fi excluded.",
+   "answers": [
+    "5G",
+    "4G",
+    "LTE",
+    "3G",
+    "GSM",
+    "EDGE"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Name a cellular air-interface or standard (3GPP or 3GPP2 style, including IoT variants), where formal names count more than marketing generations but I'd expect both to be accepted.",
+   "answers": [
+    "LTE",
+    "GSM",
+    "UMTS",
+    "NR",
+    "CDMA2000",
+    "NB-IoT"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Name a mobile cellular standard from any generation, as listed in a networking textbook's 1G to 5G overview.",
+   "answers": [
+    "GSM",
+    "LTE",
+    "CDMA",
+    "UMTS",
+    "GPRS",
+    "EDGE"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name what shows up as your phone's signal type, so the G labels and the letters in the status bar.",
+   "answers": [
+    "5g",
+    "4g",
+    "lte",
+    "3g",
+    "edge",
+    "hspa+"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Only generation labels count (1G, 2G, 3G, 4G, 5G), treating each generation as the \"standard\".",
+  "Only formal named standards count (GSM, UMTS, LTE, NR, CDMA2000), and bare generations like 4G are categories rather than answers.",
+  "Any wireless standard a mobile device uses, widening to Wi-Fi (802.11), Bluetooth and NFC.",
+  "Standards bodies or specification families that define mobile networks (3GPP, 3GPP2, IMT-2000)."
+ ]
+}

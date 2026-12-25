@@ -1,0 +1,62 @@
+{
+ "prompt": "Name a program that came with Windows",
+ "model": "claude-sonnet-5-6",
+ "input": "468c27eced25575b",
+ "players": [
+  {
+   "who": "web or app developer",
+   "reads_as": "Name any application or tool that shipped bundled with any version of Microsoft Windows out of the box, including classic accessories and games but probably not Office.",
+   "answers": [
+    "notepad",
+    "paint",
+    "calc",
+    "internet explorer",
+    "edge",
+    "minesweeper"
+   ]
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "reads_as": "Name an executable that is included in a stock Windows install, where command-line and admin utilities count as much as GUI accessories.",
+   "answers": [
+    "notepad",
+    "cmd",
+    "regedit",
+    "task manager",
+    "hyperterminal",
+    "powershell"
+   ]
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "reads_as": "Name a piece of software preinstalled with Windows, mostly the familiar user-facing apps.",
+   "answers": [
+    "notepad",
+    "paint",
+    "calculator",
+    "wordpad",
+    "command prompt",
+    "internet explorer"
+   ]
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist",
+   "reads_as": "Name anything that came preinstalled on a Windows PC, with a nostalgic pull towards the old built-in games and accessories.",
+   "answers": [
+    "minesweeper",
+    "solitaire",
+    "pinball",
+    "paint",
+    "notepad",
+    "movie maker"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Only classic or retro programs from older versions (95 to XP), since \"came\" is past tense and suggests ones that are gone.",
+  "Any version counts, including modern Store apps and features such as Xbox, Photos, Snipping Tool or Copilot.",
+  "Third-party or OEM software preloaded on a Windows PC, such as trial antivirus, Candy Crush or WinZip.",
+  "Microsoft software sold with or bundled alongside Windows, such as Word, Excel, Works or Office.",
+  "Background components or services that are technically programs, such as explorer.exe, svchost or Windows Defender."
+ ]
+}

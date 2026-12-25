@@ -1,0 +1,63 @@
+{
+ "prompt": "Name an internet service provider",
+ "model": "claude-sonnet-5-6",
+ "input": "42957aad45c1cd7a",
+ "players": [
+  {
+   "who": "web or app developer",
+   "reads_as": "Name a company that sells internet access, though they might drift toward hosting or cloud companies before settling on consumer ISPs.",
+   "answers": [
+    "comcast",
+    "verizon",
+    "at&t",
+    "spectrum",
+    "cox",
+    "google fiber"
+   ]
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "reads_as": "Name a company that provides network connectivity, meaning access ISPs, possibly including backbone or transit carriers they know from traceroutes.",
+   "answers": [
+    "comcast",
+    "att",
+    "verizon",
+    "lumen",
+    "cogent",
+    "starlink"
+   ]
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "reads_as": "Name any ISP, including large tier 1 networks from a networking textbook as well as home providers.",
+   "answers": [
+    "comcast",
+    "at&t",
+    "verizon",
+    "level 3",
+    "sprint",
+    "ntt"
+   ]
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist",
+   "reads_as": "Name a company you can buy home internet from, led by their own country's providers and the ones gamers praise or complain about.",
+   "answers": [
+    "comcast",
+    "spectrum",
+    "verizon fios",
+    "att",
+    "starlink",
+    "cox"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Only providers in the player's own country (e.g. BT, Virgin Media, Deutsche Telekom, Jio), rather than worldwide.",
+  "Historical dial-up and online services such as AOL, CompuServe, EarthLink or NetZero.",
+  "Tier 1 backbone or transit carriers only, such as Lumen, Cogent, Arelion or NTT.",
+  "Mobile carriers providing cellular data, such as T-Mobile or Vodafone.",
+  "Brand names versus parent companies, such as Xfinity for Comcast or Fios for Verizon.",
+  "A provider of online services in the wider sense, such as hosting, cloud, email or DNS (AWS, Cloudflare, GoDaddy)."
+ ]
+}

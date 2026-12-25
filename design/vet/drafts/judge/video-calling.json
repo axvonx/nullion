@@ -1,0 +1,67 @@
+{
+ "model": "claude-sonnet-5-6",
+ "input": "17aa087dd961f6f2",
+ "rejected": [
+  {
+   "guess": "slack",
+   "verdict": "scope-out",
+   "why": "Slack is widely used for internet calls and huddles, so the prompt's \"used to make\" includes it, but the scope excludes chat apps with calls added."
+  },
+  {
+   "guess": "signal",
+   "verdict": "scope-out",
+   "why": "Signal makes internet voice and video calls, but the scope excludes text messengers."
+  },
+  {
+   "guess": "whatsapp",
+   "verdict": "scope-out",
+   "why": "WhatsApp is among the most common ways to call over the internet, but the scope excludes text messengers."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "wider",
+   "note": "Counts any app whose users can call, including Slack."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "wider",
+   "note": "Treats Signal and WhatsApp as calling programs."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "wider",
+   "note": "Treats WhatsApp as a well-known VoIP application."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "wider",
+   "note": "Explicitly includes messengers."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "Nautilus",
+   "objection": "All four readers: it is the GNOME file manager, which makes no calls."
+  },
+  {
+   "answer": "TokBox",
+   "objection": "Developer, engineer and student: it was a developer video API platform, not a calling app."
+  },
+  {
+   "answer": "Voxeet",
+   "objection": "Developer: it is known as a voice and video SDK, not an end-user app."
+  },
+  {
+   "answer": "Yate",
+   "objection": "Developer: it is a telephony engine for building servers, which is infrastructure rather than a calling app."
+  }
+ ],
+ "clarity": 3,
+ "issue": "\"Used to make voice or video calls\" invites messengers and chat apps such as WhatsApp, Signal and Slack, while the scope admits only products mainly built for calls or meetings.",
+ "reword": "Name an app built mainly for voice or video calls or meetings (not a messenger)",
+ "sourcing": "curated",
+ "sourcing_why": "Members are real named products, but no registry defines them and \"main purpose\" has to be checked across many sources.",
+ "structure": "fine"
+}

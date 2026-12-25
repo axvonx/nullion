@@ -1,0 +1,76 @@
+{
+ "model": "claude-sonnet-5-6",
+ "input": "8f33912d986bb8f6",
+ "rejected": [
+  {
+   "guess": "vista codename is longhorn so blackcomb",
+   "verdict": "fair",
+   "why": "A sentence rather than a single answer, and it leads with the prompt's own example; Blackcomb typed alone would be a valid codename."
+  },
+  {
+   "guess": "mountain lion",
+   "verdict": "fair",
+   "why": "OS X Mountain Lion was the marketed release name, which the prompt explicitly excludes."
+  },
+  {
+   "guess": "jaunty jackalope",
+   "verdict": "fair",
+   "why": "It is Ubuntu's publicly announced release name, not an internal codename."
+  },
+  {
+   "guess": "neo",
+   "verdict": "bank-gap",
+   "why": "Neo was the development codename of the PS4 Pro, a console model squarely within scope."
+  }
+ ],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "narrower",
+   "note": "Limits products to OSes and consoles, while the scope also takes devices and other software."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "narrower",
+   "note": "Counts only OS or console platforms, including kernel, build and devkit names, not individual computers, phones or services."
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Thinks of OS and console release histories only."
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist",
+   "relation": "narrower",
+   "note": "Thinks of consoles first, with Windows as the fallback."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "Whidbey",
+   "objection": "Visual Studio 2005 and .NET 2.0, not an OS or console (every OS-or-console reader)."
+  },
+  {
+   "answer": "Twiggy",
+   "objection": "An Apple floppy drive, not an OS or console (every OS-or-console reader)."
+  },
+  {
+   "answer": "Project Oxford",
+   "objection": "A set of Microsoft AI APIs, not an OS or console (all four players)."
+  },
+  {
+   "answer": "Pismo",
+   "objection": "A PowerBook laptop, not an OS or console (all four players)."
+  },
+  {
+   "answer": "Husky",
+   "objection": "A single Pixel phone's device codename, not an OS or console (web developer, engineer, gamer)."
+  }
+ ],
+ "clarity": 2,
+ "issue": "The prompt asks for OS or console codenames, but the bank also accepts laptops, phones, developer tools, services and wearables, which all four players object to at the reveal.",
+ "reword": "Name a development codename of a tech product, software or hardware (e.g. Longhorn, Revolution), not a chip or release name",
+ "sourcing": "curated",
+ "sourcing_why": "The codenames are real and documented, but no single registry covers them across vendors and product types.",
+ "structure": "Per-device phone codenames from the only listed harvest source (LineageOS) risk swamping the deep tiers with names unlike the OS and console head."
+}

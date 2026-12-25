@@ -6,7 +6,7 @@ id: antivirus · domain: everyday-computing · status: approved
 - Avast Antivirus | Avast | Avast One | Avast Free Antivirus (auto)
 - Kaspersky Anti-Virus | Kaspersky | Kaspersky Internet Security | Kaspersky Lab | AntiViral Toolkit Pro | Kaspersky Rescue Disk (auto)
 - McAfee | McAfee Antivirus | McAfee VirusScan | McAfee Total Protection | VirusScan (auto)
-- Microsoft Defender Antivirus | Windows Defender | Microsoft Defender | Windows Security (auto)
+- Microsoft Defender Antivirus | Windows Defender | Microsoft Defender | Windows Security | Defender (auto)
 - Norton AntiVirus | Norton | Norton 360 | Norton Internet Security | Norton Security | Symantec | Symantec AntiVirus for Macintosh (auto)
 - Malwarebytes | Malwarebytes Anti-Malware | MBAM | Malwarebytes Premium (auto)
 

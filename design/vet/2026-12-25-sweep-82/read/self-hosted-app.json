@@ -1,0 +1,62 @@
+{
+ "prompt": "Name a self-hosted app",
+ "model": "claude-sonnet-5-6",
+ "input": "04e3e7ebc26a6edf",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Name any open-source server application you can host yourself instead of using a SaaS, mostly web apps and dev tooling, maybe including databases or CI.",
+   "answers": [
+    "nextcloud",
+    "gitlab",
+    "gitea",
+    "n8n",
+    "plausible",
+    "supabase"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Name something you run on your own box or home server, a service or daemon with a purpose, though plain infrastructure like nginx feels borderline.",
+   "answers": [
+    "home assistant",
+    "pihole",
+    "nextcloud",
+    "jellyfin",
+    "gitea",
+    "grafana"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Name a program you install and run on your own server rather than using a company's hosted version, possibly stretching to classic server software.",
+   "answers": [
+    "nextcloud",
+    "wordpress",
+    "gitlab",
+    "jellyfin",
+    "mastodon",
+    "jenkins"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name a homelab app, the kind of thing people run on a NAS or Raspberry Pi to replace Netflix, Google Photos or ad blockers, maybe also game servers.",
+   "answers": [
+    "plex",
+    "jellyfin",
+    "pihole",
+    "home assistant",
+    "immich",
+    "nextcloud"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Narrow: only web apps with a browser UI in the r/selfhosted sense, excluding databases, web servers and daemons.",
+  "Wide: any server software you can run yourself, including nginx, postgres, redis, docker or a VPN.",
+  "Self-hosted replacements for a well-known cloud service only (e.g. for Google Drive, Slack or Spotify).",
+  "Game or voice servers count as apps (Minecraft server, TeamSpeak, Mumble).",
+  "Compiler-style sense of 'self-hosted': software written in or able to build itself (gcc, rustc, go)."
+ ]
+}

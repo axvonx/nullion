@@ -1,0 +1,97 @@
+{
+ "model": "claude-sonnet-5-6",
+ "input": "68f81093f5a8180f",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "objects_to": [
+    {
+     "answer": "Samsung Art Mode",
+     "why": "A TV display mode for showing art, not a screensaver I'd name from a computer."
+    },
+    {
+     "answer": "Chromecast Ambient Mode",
+     "why": "An idle slideshow feature on a streaming device, not a screensaver in my sense."
+    },
+    {
+     "answer": "Fire TV Ambient Experience",
+     "why": "A smart-TV ambient dashboard, not a Windows or Mac style screensaver."
+    },
+    {
+     "answer": "Samsung Ambient Mode",
+     "why": "A TV feature for blending into the wall, not a screensaver."
+    },
+    {
+     "answer": "Windows Energy",
+     "why": "Sounds like a wallpaper or power setting rather than a screensaver I'd recognise."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "Samsung Art Mode",
+     "why": "A TV firmware display mode, not a screensaver program or module."
+    },
+    {
+     "answer": "Samsung Ambient Mode",
+     "why": "A TV operating mode, not a screensaver module."
+    },
+    {
+     "answer": "Fire TV Ambient Experience",
+     "why": "A streaming platform feature, not a Windows, X11 or Mac screensaver."
+    },
+    {
+     "answer": "Chromecast Ambient Mode",
+     "why": "A device idle mode, not a screensaver program in my sense."
+    },
+    {
+     "answer": "Roku City",
+     "why": "A streaming box's idle scene, outside Windows, X11 and Mac."
+    },
+    {
+     "answer": "DVD Screensaver",
+     "why": "A generic DVD player idle logo, not a specific program on a computer."
+    },
+    {
+     "answer": "Apple TV Aerial",
+     "why": "A set-top box feature, not a Windows, X11 or old Mac module."
+    },
+    {
+     "answer": "After Dark",
+     "why": "It is a screensaver suite that hosts modules, not one module, though it is closely related."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "Samsung Art Mode",
+     "why": "A TV art display setting, not a screensaver."
+    },
+    {
+     "answer": "Samsung Ambient Mode",
+     "why": "A TV feature, not a particular screensaver."
+    },
+    {
+     "answer": "Fire TV Ambient Experience",
+     "why": "A smart-TV idle experience, not a screensaver I'd name."
+    },
+    {
+     "answer": "Chromecast Ambient Mode",
+     "why": "A casting device's idle mode, not a particular screensaver."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [],
+   "bothered": "none"
+  }
+ ]
+}

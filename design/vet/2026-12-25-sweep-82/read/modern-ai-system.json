@@ -1,0 +1,64 @@
+{
+ "prompt": "Name an AI system from 2012 on",
+ "model": "claude-sonnet-5-6",
+ "input": "ce30f114ba149d84",
+ "players": [
+  {
+   "who": "web or app developer",
+   "reads_as": "Name any AI product or model released from 2012 onward, which I'd mostly narrow to the LLMs, chatbots and coding assistants I use or hear about.",
+   "answers": [
+    "chatgpt",
+    "claude",
+    "gemini",
+    "copilot",
+    "llama",
+    "midjourney"
+   ]
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "reads_as": "Name a notable AI system since 2012, which I'd take as any named model or system, including the deep-learning landmarks, but not chips or frameworks.",
+   "answers": [
+    "alexnet",
+    "alphago",
+    "chatgpt",
+    "claude",
+    "watson",
+    "alphafold"
+   ]
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "reads_as": "Name a landmark AI model or system from the deep-learning era, starting with 2012's AlexNet.",
+   "answers": [
+    "AlexNet",
+    "AlphaGo",
+    "GPT-3",
+    "AlphaFold",
+    "ResNet",
+    "BERT"
+   ]
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist",
+   "reads_as": "Name an AI app or bot I've heard of or messed with since 2012, mostly chatbots, image generators and voice assistants.",
+   "answers": [
+    "chatgpt",
+    "gemini",
+    "grok",
+    "midjourney",
+    "dalle",
+    "alexa"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Only chatbots or LLMs (ChatGPT, Claude, Gemini).",
+  "Any AI-powered consumer product, including voice assistants (Alexa, Cortana), recommenders and self-driving systems (Tesla Autopilot).",
+  "Specific model names or versions rather than product brands (GPT-4, Llama 3, Stable Diffusion).",
+  "Game-playing or research milestone systems only (AlphaGo, OpenAI Five, AlphaStar, AlphaFold).",
+  "Neural network architectures count as systems (ResNet, Transformer, GAN).",
+  "AI tools and agents built on models (Cursor, GitHub Copilot, Perplexity, Devin).",
+  "Fictional AI from films or games released 2012 or later (Ultron, EDI-like characters)."
+ ]
+}

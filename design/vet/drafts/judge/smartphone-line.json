@@ -1,0 +1,63 @@
+{
+ "model": "claude-sonnet-5-6",
+ "input": "a65d13c2e6d2a609",
+ "rejected": [
+  {
+   "guess": "librem 5",
+   "verdict": "fair",
+   "why": "It is a single Purism model, not a phone line or series, although one-off names like IBM Simon scoring makes the line less consistent."
+  },
+  {
+   "guess": "n900",
+   "verdict": "fair",
+   "why": "It is a specific model. The line is the Nokia N series, which the bank has."
+  },
+  {
+   "guess": "xperia play",
+   "verdict": "fair",
+   "why": "It is a single model within the Xperia line, and the prompt asks for a line or series."
+  }
+ ],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "matches",
+   "note": "Reads it as any smartphone family, past or present."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "matches",
+   "note": "Reads it as phone series and leans to open or historic ones, though typed two single models."
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "relation": "matches",
+   "note": "Includes old lines, and the loose view of brand names caused no misses."
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist",
+   "relation": "matches",
+   "note": "Reads it as phone lines, with one single-model guess."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "IBM Simon",
+   "objection": "Developer, engineer and gamer readings: it was one device, not a line or series."
+  },
+  {
+   "answer": "G'zOne",
+   "objection": "Developer, engineer and gamer readings: it is mainly a rugged feature-phone line, though it did include some smartphones."
+  },
+  {
+   "answer": "Kyocera Honey Bee",
+   "objection": "Developer and engineer readings: it is mainly a feature-phone line, not a smartphone line."
+  }
+ ],
+ "clarity": 1,
+ "issue": "Players read the prompt as intended, but a few bank entries (a one-off device and mostly feature-phone lines) mildly strain \"smartphone line\".",
+ "reword": null,
+ "sourcing": "curated",
+ "sourcing_why": "The lines are real and named, but no authoritative registry lists them, so they must be assembled from many sources.",
+ "structure": "fine"
+}

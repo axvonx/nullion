@@ -1,0 +1,59 @@
+{
+ "prompt": "Name an Android version",
+ "model": "claude-sonnet-5-6",
+ "input": "6c6a2e40f74cde79",
+ "players": [
+  {
+   "who": "web or app developer",
+   "reads_as": "Name any Android OS release, by dessert codename or version number, probably thinking of the ones I've targeted as API levels.",
+   "answers": [
+    "Lollipop",
+    "Oreo",
+    "Marshmallow",
+    "Pie",
+    "Android 14",
+    "KitKat"
+   ]
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "reads_as": "Name a release of the Android platform, codename or number, leaning toward the ones I've met in BSP or AOSP builds.",
+   "answers": [
+    "KitKat",
+    "Lollipop",
+    "Oreo",
+    "Android 10",
+    "Android 12",
+    "Nougat"
+   ]
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "reads_as": "Name any Android version, and the famous sweet-themed codenames are the obvious thing to list.",
+   "answers": [
+    "KitKat",
+    "Jelly Bean",
+    "Lollipop",
+    "Ice Cream Sandwich",
+    "Gingerbread",
+    "Marshmallow"
+   ]
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist",
+   "reads_as": "Name any version of Android I've had on a phone or heard of, by number or snack name.",
+   "answers": [
+    "android 14",
+    "android 15",
+    "kitkat",
+    "lollipop",
+    "oreo",
+    "jelly bean"
+   ]
+  }
+ ],
+ "other_readings": [
+  "A variant or distribution of Android, such as LineageOS, GrapheneOS, Fire OS or One UI (\"version\" as fork or flavour).",
+  "A form-factor edition such as Wear OS, Android TV, Android Auto or Android Go (\"version\" as edition)."
+ ]
+}

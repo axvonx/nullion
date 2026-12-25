@@ -333,6 +333,15 @@
    "why": "Long-distance relationship; common initialism in forums, texting and social media."
   }
  ],
+ "LGTM": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 2/2",
+   "verdict": "accept",
+   "when": "2026-12-25 13:15 UTC",
+   "why": "\"Looks good to me\", common online in code reviews and chat."
+  }
+ ],
  "LMFAO": [
   {
    "of": "LMAO",
@@ -658,6 +667,13 @@
    "verdict": "alias",
    "when": "2026-12-25 11:49 UTC",
    "why": "Intensified variant of WTF."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 2/2",
+   "verdict": "accept",
+   "when": "2026-12-25 13:15 UTC",
+   "why": "Widely used online initialism for \"what the actual fuck\", distinct from WTF."
   }
  ],
  "WTB": [

@@ -1,0 +1,63 @@
+{
+ "prompt": "Name a cloud storage or file sync service",
+ "model": "claude-sonnet-5-6",
+ "input": "fe57462cda6e1631",
+ "players": [
+  {
+   "who": "web or app developer",
+   "reads_as": "Name a service that stores or syncs files in the cloud; they lean toward consumer drive apps first but would accept object storage like S3 as fair game.",
+   "answers": [
+    "dropbox",
+    "google drive",
+    "s3",
+    "onedrive",
+    "icloud",
+    "box"
+   ]
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "reads_as": "Name any product that keeps files in the cloud or keeps them in step across machines, including self-hosted and peer-to-peer sync tools.",
+   "answers": [
+    "dropbox",
+    "google drive",
+    "syncthing",
+    "nextcloud",
+    "onedrive",
+    "s3"
+   ]
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "reads_as": "Name a well-known online file storage service, mostly the consumer ones, with developer storage as a possible stretch.",
+   "answers": [
+    "google drive",
+    "dropbox",
+    "onedrive",
+    "icloud",
+    "aws s3",
+    "mega"
+   ]
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist",
+   "reads_as": "Name an app or site where you upload, back up or share files, including game save syncing.",
+   "answers": [
+    "google drive",
+    "dropbox",
+    "onedrive",
+    "mega",
+    "icloud",
+    "steam cloud"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Object or blob storage for developers (S3, Azure Blob, Google Cloud Storage, R2, Backblaze B2).",
+  "Consumer drive and sync apps only (Dropbox, Google Drive, OneDrive, iCloud), excluding raw infrastructure storage.",
+  "Self-hosted or peer-to-peer file sync tools that are software rather than a hosted service (Syncthing, Nextcloud, ownCloud, Resilio, rsync).",
+  "Cloud backup services (Backblaze, Carbonite, CrashPlan, iDrive).",
+  "File transfer or sharing sites (WeTransfer, MediaFire).",
+  "Narrow-content sync services such as game saves or photos (Steam Cloud, Google Photos)."
+ ]
+}

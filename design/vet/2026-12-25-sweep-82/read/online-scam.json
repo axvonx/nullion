@@ -1,0 +1,61 @@
+{
+ "prompt": "Name a type of online scam",
+ "model": "claude-sonnet-5-6",
+ "input": "31a4e9c13a1e4ee8",
+ "players": [
+  {
+   "who": "web or app developer",
+   "reads_as": "Name any kind of internet-based fraud or con; I'd include security-flavoured attacks like phishing variants, but not specific named incidents.",
+   "answers": [
+    "phishing",
+    "smishing",
+    "spear phishing",
+    "tech support scam",
+    "romance scam",
+    "rug pull"
+   ]
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "reads_as": "Name a common category of fraud carried out online, meaning social-engineering cons more than technical exploits.",
+   "answers": [
+    "phishing",
+    "nigerian prince",
+    "tech support scam",
+    "romance scam",
+    "ransomware",
+    "fake invoice"
+   ]
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "reads_as": "Name a type of online fraud or social engineering attack, widened to the terms from a security chapter.",
+   "answers": [
+    "phishing",
+    "spear phishing",
+    "whaling",
+    "pharming",
+    "vishing",
+    "scareware"
+   ]
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist",
+   "reads_as": "Name ways people get ripped off online, including game-trading and crypto cons.",
+   "answers": [
+    "phishing",
+    "catfishing",
+    "rug pull",
+    "pump and dump",
+    "fake giveaway",
+    "trade scam"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Social engineering or cyberattack techniques in general (pretexting, baiting, pharming, malware), not only money-taking scams.",
+  "Narrower: named classic scam schemes such as Nigerian prince/419, pig butchering or grandparent scam, rather than delivery methods like phishing.",
+  "Gaming and marketplace scams specifically (item duping tricks, fake middleman, chargeback, API key scam).",
+  "Crypto and investment fraud specifically (rug pull, honeypot, Ponzi, pump and dump)."
+ ]
+}

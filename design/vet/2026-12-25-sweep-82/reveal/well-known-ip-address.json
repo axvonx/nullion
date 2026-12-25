@@ -1,0 +1,158 @@
+{
+ "model": "claude-sonnet-5-6",
+ "input": "cd7dbde31fdef2bb",
+ "players": [
+  {
+   "who": "web or app developer",
+   "objects_to": [
+    {
+     "answer": "192.168.0.0/16",
+     "why": "That's a CIDR block, not a literal address."
+    },
+    {
+     "answer": "10.0.0.0/8",
+     "why": "A whole private range isn't one IP."
+    },
+    {
+     "answer": "0.0.0.0/0",
+     "why": "That's the default route or 'anywhere' rule, a range rather than an address."
+    },
+    {
+     "answer": "::/0",
+     "why": "Route notation for everything, not an address."
+    },
+    {
+     "answer": "2001:db8::/32",
+     "why": "A documentation prefix, not something you type as an address."
+    },
+    {
+     "answer": "198.18.0.0/15",
+     "why": "A benchmarking block, not an IP."
+    },
+    {
+     "answer": "100.64.0.0/10",
+     "why": "The carrier-grade NAT range is a subnet, not an address."
+    },
+    {
+     "answer": "fc00::/7",
+     "why": "An address-family prefix, not an address."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "192.168.0.0/16",
+     "why": "That's a network block, not an address."
+    },
+    {
+     "answer": "172.16.0.0/12",
+     "why": "A private range in prefix notation, not a single address."
+    },
+    {
+     "answer": "2002::/16",
+     "why": "The 6to4 prefix is an allocation, not an address."
+    },
+    {
+     "answer": "3fff::/20",
+     "why": "A documentation prefix, not an address."
+    },
+    {
+     "answer": "5f00::/16",
+     "why": "An SRv6 SID block, not an address."
+    },
+    {
+     "answer": "64:ff9b::/96",
+     "why": "A translation prefix, not an address until a host is embedded in it."
+    },
+    {
+     "answer": "3ffe::/16",
+     "why": "A returned 6bone allocation block, not an address."
+    },
+    {
+     "answer": "10.244.0.0/16",
+     "why": "Just a common Kubernetes pod subnet, a configurable range rather than an address."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "::1",
+     "why": "It's IPv6, and I was naming IPv4 addresses."
+    },
+    {
+     "answer": "2001:4860:4860::8888",
+     "why": "An IPv6 resolver address isn't an IPv4 address."
+    },
+    {
+     "answer": "2606:4700:4700::1111",
+     "why": "IPv6, not IPv4."
+    },
+    {
+     "answer": "fe80::/10",
+     "why": "An IPv6 prefix, not IPv4."
+    },
+    {
+     "answer": "ff02::1",
+     "why": "IPv6 multicast, not IPv4."
+    },
+    {
+     "answer": "2001:db8::/32",
+     "why": "An IPv6 documentation block."
+    },
+    {
+     "answer": "210.2.4.8",
+     "why": "A regional DNS resolver that is neither reserved nor textbook-famous."
+    },
+    {
+     "answer": "10.244.0.0/16",
+     "why": "A tool's default pod network, not a reserved range from networking class."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist",
+   "objects_to": [
+    {
+     "answer": "192.168.0.0/16",
+     "why": "You can't type a whole range with a slash into a router page or server box as an IP."
+    },
+    {
+     "answer": "0.0.0.0/0",
+     "why": "That's a routing rule, not an IP I'd enter."
+    },
+    {
+     "answer": "ff00::/8",
+     "why": "A multicast prefix never goes in a DNS or server field."
+    },
+    {
+     "answer": "203.0.113.0/24",
+     "why": "A documentation-only block that nobody connects to."
+    },
+    {
+     "answer": "240.0.0.0/4",
+     "why": "A reserved block you can't use anywhere."
+    },
+    {
+     "answer": "224.0.0.5",
+     "why": "A routing protocol's multicast group, not something anyone types in."
+    },
+    {
+     "answer": "2001:20::/28",
+     "why": "An obscure protocol prefix, not an IP for any box."
+    },
+    {
+     "answer": "192.175.48.0/24",
+     "why": "A special-purpose network block, not an address you enter."
+    }
+   ],
+   "bothered": "strong"
+  }
+ ]
+}

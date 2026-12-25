@@ -1,0 +1,93 @@
+{
+ "model": "claude-sonnet-5-6",
+ "input": "1ff9c3f46bd0dbc1",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "objects_to": [
+    {
+     "answer": "Mixmaster anonymous remailer",
+     "why": "An anonymity tool, neither an email standard nor a way to stop spam."
+    },
+    {
+     "answer": "Mixminion",
+     "why": "Anonymous remailer software and network, not an email standard or anti-spam technique."
+    },
+    {
+     "answer": "EMSI",
+     "why": "A FidoNet modem handshake, not an email protocol."
+    },
+    {
+     "answer": "BinkP",
+     "why": "A FidoNet transfer protocol, outside what I'd call email."
+    },
+    {
+     "answer": "Application Configuration Access Protocol",
+     "why": "A general settings-sync protocol, not a mail protocol."
+    },
+    {
+     "answer": "PST",
+     "why": "Outlook's proprietary data file, not a standard or protocol."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "Mixmaster anonymous remailer",
+     "why": "An anonymity system, not a mail standard or anti-spam mechanism."
+    },
+    {
+     "answer": "Mixminion",
+     "why": "A remailer implementation for anonymity, not a standard for email or spam."
+    },
+    {
+     "answer": "EMSI",
+     "why": "A modem session handshake between FidoNet mailers, not a mail format or protocol in the email sense."
+    },
+    {
+     "answer": "PST",
+     "why": "A vendor's storage file, not an RFC-type standard."
+    },
+    {
+     "answer": "Application Configuration Access Protocol",
+     "why": "A generic configuration protocol, not a mail one."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "Mixmaster anonymous remailer",
+     "why": "It provides anonymity, not email standardisation or spam filtering."
+    },
+    {
+     "answer": "Mixminion",
+     "why": "An anonymity network, not an email standard or filtering method."
+    },
+    {
+     "answer": "PST",
+     "why": "A proprietary file type from one product, not a standard."
+    },
+    {
+     "answer": "Application Configuration Access Protocol",
+     "why": "It stores application settings and isn't specifically email."
+    },
+    {
+     "answer": "EMSI",
+     "why": "A modem handshake, not something used in email."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [],
+   "bothered": "none"
+  }
+ ]
+}

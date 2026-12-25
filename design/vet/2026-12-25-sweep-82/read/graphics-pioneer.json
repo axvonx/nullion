@@ -1,0 +1,62 @@
+{
+ "prompt": "Name a computer graphics pioneer",
+ "model": "claude-sonnet-5-6",
+ "input": "64f6fb1248bd4018",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Name a notable person who helped invent computer graphics, mostly the famous names from 3D rendering history plus game-engine or web-era figures if the classics run out.",
+   "answers": [
+    "Ivan Sutherland",
+    "Ed Catmull",
+    "Carmack",
+    "Ken Perlin",
+    "Phong",
+    "Jim Blinn"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Name a researcher or engineer who laid the foundations of computer graphics, including display hardware and rasterisation algorithms.",
+   "answers": [
+    "Sutherland",
+    "Bresenham",
+    "Catmull",
+    "David Evans",
+    "Jim Clark",
+    "Gouraud"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Name a person credited with a foundational graphics technique or system, especially ones with an algorithm named after them.",
+   "answers": [
+    "Ivan Sutherland",
+    "Phong",
+    "Gouraud",
+    "Bresenham",
+    "Catmull",
+    "Blinn"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name someone famous for pushing graphics forward, which they widen to include game programmers, GPU company heads and Pixar people.",
+   "answers": [
+    "John Carmack",
+    "Ed Catmull",
+    "Tim Sweeney",
+    "Jensen Huang",
+    "Ivan Sutherland",
+    "John Lasseter"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Wider: anyone who advanced visual effects or CGI in film, including artists and directors such as Lasseter or Phil Tippett.",
+  "Game graphics pioneers: programmers known for breakthrough game rendering, such as Carmack or Michael Abrash.",
+  "Computer art pioneers: artists who made early works with computers, such as Vera Molnar, John Whitney or Manfred Mohr.",
+  "Graphical user interface or interactive-display pioneers, such as Douglas Engelbart or Susan Kare.",
+  "Companies or labs rather than people, such as Evans & Sutherland, SGI or Pixar."
+ ]
+}

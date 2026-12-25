@@ -1,0 +1,97 @@
+{
+ "model": "claude-sonnet-5-6",
+ "input": "9ca7d68947852858",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "objects_to": [
+    {
+     "answer": "List",
+     "why": "It's an interface, not a class."
+    },
+    {
+     "answer": "Set",
+     "why": "Interface. HashSet is the class."
+    },
+    {
+     "answer": "Iterator",
+     "why": "Interface, not a class."
+    },
+    {
+     "answer": "Comparator",
+     "why": "A functional interface you implement, not a class."
+    },
+    {
+     "answer": "Predicate",
+     "why": "Functional interface, not a class."
+    },
+    {
+     "answer": "ResultSet",
+     "why": "JDBC interface; the driver supplies the class."
+    },
+    {
+     "answer": "SuppressWarnings",
+     "why": "It's an annotation, not a class."
+    },
+    {
+     "answer": "StringTemplate.Processor",
+     "why": "A preview interface that was withdrawn, so it doesn't ship with current JDKs."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "BlockingQueue",
+     "why": "Interface. ArrayBlockingQueue is the class."
+    },
+    {
+     "answer": "Callable",
+     "why": "Threading interface, not a class."
+    },
+    {
+     "answer": "Executor",
+     "why": "Interface; ThreadPoolExecutor is the class."
+    },
+    {
+     "answer": "AutoCloseable",
+     "why": "An interface contract, not a class."
+    },
+    {
+     "answer": "DataOutput",
+     "why": "I/O interface, not a class."
+    },
+    {
+     "answer": "InterruptibleChannel",
+     "why": "Interface, not a class."
+    },
+    {
+     "answer": "SuppressWarnings",
+     "why": "A compiler annotation, not a class."
+    },
+    {
+     "answer": "StringTemplate.Processor",
+     "why": "Withdrawn preview feature, not part of the Java SE standard API."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "SuppressWarnings",
+     "why": "That's an @ annotation, not a class or a list-like interface."
+    }
+   ],
+   "bothered": "none"
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [],
+   "bothered": "none"
+  }
+ ]
+}

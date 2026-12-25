@@ -10,7 +10,7 @@ id: powershell-cmdlet · domain: languages-tools · status: approved
 - Select-Object | select (auto)
 - Invoke-WebRequest | iwr (auto)
 - Get-Content | cat | type (auto)
-- Set-Location | chdir (auto)
+- Set-Location | chdir | cd | sl (auto)
 - ForEach-Object | foreach (auto)
 - Get-Command | gcm (auto)
 - Remove-Item | rmdir | del | erase (auto)

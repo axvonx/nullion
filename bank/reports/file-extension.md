@@ -1547,3 +1547,15 @@ Bit Flip:
 | precision | done | 7 |
 | search | done | 12 |
 | report | running |  |
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-12-25 13:18 UTC (Sonnet; its 15 unsure to Opus, which answered 13; precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (33 more, 5 more flagged); flagged (rejected): Intel HEX (The article confirms a format, but the entry is a format name, which the scope excludes; the valid answer would be an entry named .hex.); .mermaid (Linguist line shows it exists, but it is diagram markup, a document or graphics format rather than a program or config.); .scrbl (Linguist line shows it exists, but it is Racket Scribble documentation markup, a document format.); .svx (Linguist line shows it (mdsvex), but it is a Markdown-based markup document, excluded like .md and .html.); .meta4 (Linguist line and Metalink article: an XML download-description file, not a program, system or configuration file.); .diff (Harvested registry and Wikipedia list lines show it exists, but it is a text change listing fed to patch, not a program, script, installer, system or config file.); .ma (Its established use is Maya ASCII scene, a 3D format that is excluded; the Mathematica use in Linguist is marginal.); .puml (Linguist line shows it exists, but it is PlantUML diagram markup, a diagram/document format.); .vbhtml (Linguist line shows it exists, but it is a Razor web-page template, and web page formats count as documents.); .msg (Established use is the Outlook email message, a document format; the ROS message-definition use in Linguist is secondary.); .mmd (Linguist line shows it exists, but it is Mermaid diagram markup, a diagram/document format rather than a program or system file.))
+
+- Accepted into their suggested tiers as (auto), no source names them (42): .3ds, .fea, .pytb, .reek, .patch, .asc, .dot, .OutJob, .PrjPCB, .darcspatch, .dpatch, .iuml, .mdpolicy, .numpy, .numpyw, .numsc, .plantuml, .xbe, .gadget, .jse, .vbe, .framework, .bundle, .rlib, .vxd, .war, .appx, .xpi, .crx, .flatpak, .aab, .mpkg, .whl, .gem, .nupkg, .ova, .ovf, .nrg, .d64, .toast, .cat, .lock.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/file-extension.md: 13.
+- Left for you in the Inbox: 2 (2 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

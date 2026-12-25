@@ -1,0 +1,59 @@
+{
+ "model": "claude-sonnet-5-6",
+ "input": "f181954e90fde610",
+ "rejected": [
+  {
+   "guess": "kuka",
+   "verdict": "fair",
+   "why": "KUKA is a maker, and the prompt asks for a specific machine or model."
+  },
+  {
+   "guess": "turtlebot",
+   "verdict": "bank-gap",
+   "why": "TurtleBot is a real, well-known research and education robot line that is squarely in scope."
+  },
+  {
+   "guess": "tombstone",
+   "verdict": "scope-out",
+   "why": "Tombstone is a real, built BattleBots machine that is commonly called a robot, but the scope excludes remote-controlled combat machines."
+  }
+ ],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "matches",
+   "note": "Leans to famous robots; at the reveal doubts building kits and crewed-station arms."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "matches",
+   "note": "Specific physical models including industrial, research and space, with mild doubts about kits and show machines."
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "relation": "matches",
+   "note": "Historical and current real robots, with mild doubts about kits and instrument-like systems."
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist",
+   "relation": "wider",
+   "note": "Includes combat-show robots, which the scope excludes."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "LEGO Mindstorms",
+   "objection": "All four readers: it is a kit for building robots, not a specific built robot."
+  },
+  {
+   "answer": "LEGO Spike Prime",
+   "objection": "All four readers: it is an education building set, not a robot."
+  }
+ ],
+ "clarity": 2,
+ "issue": "The prompt invites combat-show robots that the scope rejects, and its \"specific built machine or model\" wording makes the accepted building kits look out of place.",
+ "reword": "Name a real robot, by name or model (not fiction, software, drones or combat bots)",
+ "sourcing": "curated",
+ "sourcing_why": "The robots are real and named, but no single registry covers industrial, research, consumer and space machines.",
+ "structure": "fine"
+}

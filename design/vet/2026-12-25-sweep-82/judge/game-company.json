@@ -1,0 +1,66 @@
+{
+ "model": "claude-sonnet-5-6",
+ "input": "bced393580c0b696",
+ "rejected": [
+  {
+   "guess": "supergiant",
+   "verdict": "bank-gap",
+   "why": "Supergiant Games is in scope and already banked; the common short name \"Supergiant\" is missing as an alias."
+  },
+  {
+   "guess": "fromsoft",
+   "verdict": "bank-gap",
+   "why": "FromSoftware is in scope and already banked; the common short name \"FromSoft\" is missing as an alias."
+  }
+ ],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "matches",
+   "note": "Any developer or publisher, large or indie, which is the scope."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "matches",
+   "note": "Includes console makers and older studios, all of which the scope allows."
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "relation": "matches",
+   "note": "Any developer or publisher; starting with household names is only a guessing order."
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist",
+   "relation": "matches",
+   "note": "Any studio or publisher, with obscure real ones welcome."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "Sweet Baby Inc.",
+   "objection": "Any developer-or-publisher reading: it is a narrative consultancy that neither develops nor publishes games in its own right."
+  },
+  {
+   "answer": "Walnut Creek CDROM",
+   "objection": "Any developer-or-publisher reading: it is known as a shareware and open-source disc distributor, not a game company."
+  },
+  {
+   "answer": "Playmates Toys",
+   "objection": "Any developer-or-publisher reading: it is the toy maker, while the games label was Playmates Interactive."
+  },
+  {
+   "answer": "Team Silent",
+   "objection": "Company-or-studio reading: it was an internal Konami project team, not a company or established studio."
+  },
+  {
+   "answer": "Micro Genius",
+   "objection": "Company reading: it is chiefly known as a Famicom-clone console brand, not a developer or publisher."
+  }
+ ],
+ "clarity": 2,
+ "issue": "The prompt is read as intended, but players will notice that the short names \"FromSoft\" and \"Supergiant\" are rejected and that a few banked entries are not game developers or publishers, which needs bank fixes more than new wording.",
+ "reword": "Name a video game developer or publisher",
+ "sourcing": "curated",
+ "sourcing_why": "The companies are real and named, but no authoritative registry exists, so the list has to be assembled and checked across many sources.",
+ "structure": "fine"
+}

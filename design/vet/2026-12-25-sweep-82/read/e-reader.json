@@ -1,0 +1,62 @@
+{
+ "prompt": "Name an e-reader",
+ "model": "claude-sonnet-5-6",
+ "input": "37071051461f1030",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Name a dedicated e-reading device, brand or model, though I might briefly wonder if reading apps count and would stick to hardware.",
+   "answers": [
+    "kindle",
+    "kobo",
+    "nook",
+    "kindle paperwhite",
+    "remarkable",
+    "boox"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Name an e-ink reading device, by product line or maker, including open or hackable ones but not phone apps.",
+   "answers": [
+    "kindle",
+    "kobo",
+    "pocketbook",
+    "boox",
+    "remarkable",
+    "pinenote"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Name something you read e-books on, mainly devices, though large e-ink note tablets used for PDFs count and I might try an app if stuck.",
+   "answers": [
+    "kindle",
+    "nook",
+    "kobo",
+    "remarkable",
+    "ipad",
+    "boox"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name a Kindle-like gadget, brand or model.",
+   "answers": [
+    "kindle",
+    "nook",
+    "kobo",
+    "paperwhite",
+    "kindle oasis",
+    "sony reader"
+   ]
+  }
+ ],
+ "other_readings": [
+  "E-book reading software or apps (Calibre, Apple Books, Google Play Books, KOReader, Moon+ Reader).",
+  "Any device you can read e-books on, including tablets and phones (iPad, Fire tablet).",
+  "E-ink devices broadly, including note-taking tablets (reMarkable, Supernote, Boox).",
+  "Specific models only, rather than brands (Paperwhite, Clara, Libra, Nook GlowLight).",
+  "Electronic card or ID readers, reading 'e-reader' as hardware that reads electronic data (Nintendo e-Reader for Game Boy Advance)."
+ ]
+}

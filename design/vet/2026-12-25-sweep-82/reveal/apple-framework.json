@@ -1,0 +1,125 @@
+{
+ "model": "claude-sonnet-5-6",
+ "input": "e6085bebb088fa56",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "objects_to": [
+    {
+     "answer": "App Store Connect API",
+     "why": "A REST web service for managing apps, not something you import."
+    },
+    {
+     "answer": "App Store Server API",
+     "why": "A server-side HTTP API, not an SDK framework."
+    },
+    {
+     "answer": "Apple Music API",
+     "why": "A web API; the importable framework is MusicKit."
+    },
+    {
+     "answer": "Apple Pay on the Web",
+     "why": "A JavaScript web integration, not an iOS or macOS framework."
+    },
+    {
+     "answer": "MapKit JS",
+     "why": "A JavaScript library for websites, not an importable Apple SDK framework."
+    },
+    {
+     "answer": "CloudKit JS",
+     "why": "A web JavaScript library, not a native framework."
+    },
+    {
+     "answer": "TVML",
+     "why": "A markup language, not a framework."
+    },
+    {
+     "answer": "Bonjour",
+     "why": "A networking technology and protocol set; there is no import Bonjour."
+    }
+   ],
+   "bothered": "strong"
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "App Store Connect API",
+     "why": "A cloud REST service, not a system framework."
+    },
+    {
+     "answer": "App Store Server API",
+     "why": "A remote HTTP endpoint, nothing that ships in the OS."
+    },
+    {
+     "answer": "Apple Music API",
+     "why": "A web service, not a system framework."
+    },
+    {
+     "answer": "Apple Pay on the Web",
+     "why": "A browser payment integration, not a system framework."
+    },
+    {
+     "answer": "MapKit JS",
+     "why": "A website JavaScript library, not part of the system."
+    },
+    {
+     "answer": "CloudKit JS",
+     "why": "A JavaScript client for the web, not a system framework."
+    },
+    {
+     "answer": "TVML",
+     "why": "A markup language."
+    },
+    {
+     "answer": "Bonjour",
+     "why": "It is zero-configuration networking, a protocol implementation rather than a framework."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "Bonjour",
+     "why": "A networking protocol technology, not a software framework."
+    },
+    {
+     "answer": "Grand Central Dispatch",
+     "why": "Known as a concurrency technology or runtime library, not a framework."
+    },
+    {
+     "answer": "OpenGL",
+     "why": "An open graphics API standard from outside Apple, not Apple's framework."
+    },
+    {
+     "answer": "OpenCL",
+     "why": "An open standard now run by Khronos, thought of as a compute API rather than an Apple framework."
+    },
+    {
+     "answer": "TVML",
+     "why": "A markup language."
+    },
+    {
+     "answer": "App Store Connect API",
+     "why": "A web API, not a software framework."
+    },
+    {
+     "answer": "Apple Events",
+     "why": "An inter-process messaging mechanism, not a framework."
+    },
+    {
+     "answer": "Apple Pay on the Web",
+     "why": "A web payment feature, not a framework."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [],
+   "bothered": "none"
+  }
+ ]
+}

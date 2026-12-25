@@ -1,0 +1,59 @@
+{
+ "prompt": "Name a Node.js core module",
+ "model": "claude-sonnet-5-6",
+ "input": "8041c10b6e84e0b1",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Name a built-in module that ships with Node.js and that you can require or import without installing from npm.",
+   "answers": [
+    "fs",
+    "path",
+    "http",
+    "events",
+    "crypto",
+    "util"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Name one of Node's built-in standard library modules, leaning toward the OS-facing ones like files, processes and sockets.",
+   "answers": [
+    "fs",
+    "os",
+    "net",
+    "child_process",
+    "buffer",
+    "stream"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Name a module in Node's standard library, narrowed to the ones that show up in introductory server tutorials.",
+   "answers": [
+    "http",
+    "fs",
+    "path",
+    "url",
+    "events",
+    "os"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name some important built-in piece or popular package of Node.js, without being sure what separates a core module from an npm install.",
+   "answers": [
+    "fs",
+    "http",
+    "express",
+    "npm",
+    "path",
+    "discord.js"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Any popular Node.js package or framework that feels central, such as express or lodash (\"core\" read as essential).",
+  "A component of the Node.js runtime itself, such as V8 or libuv (\"core module\" read as an internal building block)."
+ ]
+}

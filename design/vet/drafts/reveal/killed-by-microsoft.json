@@ -1,0 +1,158 @@
+{
+ "model": "claude-sonnet-5-6",
+ "input": "9ecfc1bf8f6c336b",
+ "players": [
+  {
+   "who": "web or app developer",
+   "objects_to": [
+    {
+     "answer": "My Documents",
+     "why": "It was just renamed to Documents; the folder never went away."
+    },
+    {
+     "answer": "Team Foundation Server",
+     "why": "Renamed to Azure DevOps Server and still shipping."
+    },
+    {
+     "answer": "Office Online",
+     "why": "A rebrand only; Office for the web is very much alive."
+    },
+    {
+     "answer": "Surface Hub",
+     "why": "That's a product line, and I don't think of the whole thing as one of Microsoft's killed products."
+    },
+    {
+     "answer": "Windows Speech Recognition",
+     "why": "Replaced by voice access, which feels like a swap more than a famous kill."
+    },
+    {
+     "answer": "Metro",
+     "why": "That was a design language and codename that got renamed, not a product."
+    },
+    {
+     "answer": "Windows DNA",
+     "why": "A marketing architecture label, not something you could ship or use."
+    },
+    {
+     "answer": "Windows Open Services Architecture",
+     "why": "An architecture umbrella, not a product."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "My Documents",
+     "why": "A shell folder that was renamed, not a discontinued OS, software or device."
+    },
+    {
+     "answer": "Metro",
+     "why": "A design language name, not software or hardware."
+    },
+    {
+     "answer": "Windows DNA",
+     "why": "A marketing architecture, nothing you could install."
+    },
+    {
+     "answer": "Windows Open Services Architecture",
+     "why": "An API strategy label rather than a product."
+    },
+    {
+     "answer": "Surface Hub",
+     "why": "The bare line name isn't a discontinued device; specific models are what got retired."
+    },
+    {
+     "answer": "Team Foundation Server",
+     "why": "It lives on as Azure DevOps Server."
+    },
+    {
+     "answer": "Office Online",
+     "why": "Renamed, still running."
+    },
+    {
+     "answer": "Tay",
+     "why": "A short-lived chatbot experiment, not really an OS, software product or device."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "My Documents",
+     "why": "That's a folder, and it still exists as Documents."
+    },
+    {
+     "answer": "Metro",
+     "why": "It's a design style that was renamed, not a product."
+    },
+    {
+     "answer": "Office Online",
+     "why": "I can still use it, just under another name."
+    },
+    {
+     "answer": "Team Foundation Server",
+     "why": "It was renamed, not retired."
+    },
+    {
+     "answer": "Windows DNA",
+     "why": "Sounds like a concept or buzzword, not a product."
+    },
+    {
+     "answer": "Surface Hub",
+     "why": "I thought that was still a thing Microsoft has."
+    },
+    {
+     "answer": "IBM BASIC",
+     "why": "That sounds like IBM's product, not Microsoft's."
+    },
+    {
+     "answer": "MonoDevelop",
+     "why": "I know it as an open-source Mono project, not a Microsoft product."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist",
+   "objects_to": [
+    {
+     "answer": "My Documents",
+     "why": "That's just my folder with a new name."
+    },
+    {
+     "answer": "Minesweeper Flags",
+     "why": "No objection to games, but this is a mode tied to Messenger and feels like a feature rather than its own thing."
+    },
+    {
+     "answer": "Metro",
+     "why": "That's a look, not a thing Microsoft killed."
+    },
+    {
+     "answer": "Office Online",
+     "why": "It's still around with a different name."
+    },
+    {
+     "answer": "Surface Hub",
+     "why": "The Surface line isn't dead as far as I've seen."
+    },
+    {
+     "answer": "Xbox One",
+     "why": "It counts as old, but it feels odd calling it dead when games still run on it."
+    },
+    {
+     "answer": "MonoDevelop",
+     "why": "Not really a Microsoft thing to me."
+    },
+    {
+     "answer": "Team Foundation Server",
+     "why": "Just renamed, so why is it on a dead list?"
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

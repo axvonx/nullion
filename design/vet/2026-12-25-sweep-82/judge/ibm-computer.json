@@ -1,0 +1,47 @@
+{
+ "model": "claude-sonnet-5-6",
+ "input": "dbdb62fd64c7eee5",
+ "rejected": [],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "matches",
+   "note": "Any IBM-made or IBM-branded computer; counting Watson agrees with the scope's Jeopardy! system."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "matches",
+   "note": "Any model or family; the lean to mainframes and midrange is a preference, not a limit."
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Favours historically notable machines, but that filters on fame rather than on what counts as an IBM computer."
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist",
+   "relation": "narrower",
+   "note": "Favours PCs, laptops and newsworthy supercomputers, though all their guesses scored."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "IBM System/370-XA",
+   "objection": "All readers: it is an architecture extension, not a computer."
+  },
+  {
+   "answer": "IBM Deep Thunder",
+   "objection": "Engineer and developer: it is a weather forecasting project, not a computer model."
+  },
+  {
+   "answer": "IBM 603",
+   "objection": "Engineer and gamer: it is a punched-card electronic multiplier, not a computer."
+  }
+ ],
+ "clarity": 1,
+ "issue": "The prompt reads as intended, but a few bank entries (an architecture, a forecasting project, a card multiplier) are not computers and draw mild objections that rewording would not fix.",
+ "reword": null,
+ "sourcing": "curated",
+ "sourcing_why": "The machines are real and named, but no single authoritative list covers every IBM model, line and one-off system.",
+ "structure": "fine"
+}

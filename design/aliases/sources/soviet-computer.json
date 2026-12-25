@@ -1,5 +1,15 @@
 {
  "articles": {
+  "AKAT-1": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "lead": "<b>AKAT-1</b> is a historic analog computer.",
+   "missing": false,
+   "qid": "Q9137119",
+   "redirects": {},
+   "title": "AKAT-1",
+   "wikidata": []
+  },
   "Dubna 48K": {
    "disambiguation": false,
    "fetched": "2026-12-25",
@@ -50,6 +60,23 @@
    "wikidata": [
     "Electronika MC 1504"
    ]
+  },
+  "Elwro": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "lead": "<b>Elwro</b> was a Polish company that manufactured mainframe and microcomputers from 1959 until 1989. Its plant was in Wrocław. Computer models included Odra mainframe systems, and the Elwro 800 Junior microcomputer for education.",
+   "missing": false,
+   "qid": "Q3051868",
+   "redirects": {
+    "ELWAT": [
+     "Redirects connected to a Wikidata item",
+     "Redirects to an article without mention",
+     "Redirects with history"
+    ],
+    "Elwro 804 Junior": []
+   },
+   "title": "Elwro",
+   "wikidata": []
   },
   "HRS-100": {
    "disambiguation": false,
@@ -192,6 +219,18 @@
     "Oric-1"
    ]
   },
+  "PMI-80": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "lead": "The <b>PMI-80</b> was a single-board microcomputer produced by Tesla Piešťany, Czechoslovakia, since 1982. It was based on the MHB 8080A CPU (a Tesla clone of the Intel 8080), clocked at 1.111 MHz. Instead of a raster graphic display output and classical keyboard, it had a calculator-style nine-digit seven-segment red LED display and a 25-key calculator-type keypad with hexadecimal and function keys (including hardware <b>RE</b>set and <b>I</b>nterrupt). The PMI-80 had 1 KiB of ROM (expandable to 2 KiB) and fixed 1 KiB of RWM. Eight (expandable to 32) I/O lines were provided for user along with complete system bus. Connected could be e.g., a card with a DAC of 0–12 V range.",
+   "missing": false,
+   "qid": "Q7119740",
+   "redirects": {},
+   "title": "PMI-80",
+   "wikidata": [
+    "Tesla PMI-80"
+   ]
+  },
   "PS-2000": {
    "disambiguation": false,
    "fetched": "2026-12-25",
@@ -212,6 +251,16 @@
    "title": "SAPI-1",
    "wikidata": []
   },
+  "SAPO (computer)": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "lead": "The <b>SAPO</b> (short for <i><b>Samočinný počítač</b></i>, “automatic computer”) was the first Czechoslovak computer. It operated in the years 1957–1960 in <i>Výzkumný ústav matematických strojů</i>, part of the Czechoslovak Academy of Sciences. The computer was the first fault-tolerant computer – it had three parallel arithmetic logic units, which decided on the correct result by voting, an example of triple modular redundancy (if all three results were different, the operation was repeated).",
+   "missing": false,
+   "qid": "Q7388701",
+   "redirects": {},
+   "title": "SAPO (computer)",
+   "wikidata": []
+  },
   "Scorpion ZS-256": {
    "disambiguation": false,
    "fetched": "2026-12-25",
@@ -226,6 +275,17 @@
   }
  },
  "names": {
+  "ELWAT": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [
+    "Redirects connected to a Wikidata item",
+    "Redirects to an article without mention",
+    "Redirects with history"
+   ],
+   "redirect": true,
+   "to": "Elwro"
+  },
   "Electronica MC 1504": {
    "disambiguation": false,
    "fetched": "2026-12-25",
@@ -234,6 +294,16 @@
    ],
    "redirect": true,
    "to": "Elektronika MS 1504"
+  },
+  "Electronika": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [
+    "Redirects from alternative transliterations",
+    "Redirects from moves"
+   ],
+   "redirect": true,
+   "to": "Elektronika"
   },
   "Electronika 100": {
    "disambiguation": false,
@@ -300,6 +370,13 @@
    "redirect": false,
    "to": null
   },
+  "Elwro 804 Junior": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": true,
+   "to": "Elwro"
+  },
   "Elwro Odra": {
    "disambiguation": false,
    "fetched": "2026-12-25",
@@ -313,6 +390,13 @@
    "rcats": [],
    "redirect": true,
    "to": "HRS-100"
+  },
+  "Poly 880": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "Robotron A5105": {
    "disambiguation": false,
@@ -331,6 +415,13 @@
    "redirect": true,
    "to": "Soft drink"
   },
+  "Samočinný počítač": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Scorpion": {
    "disambiguation": false,
    "fetched": "2026-12-25",
@@ -339,6 +430,13 @@
    "to": "Scorpion"
   },
   "Scorpion 256": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Tesla PMI-80": {
    "disambiguation": false,
    "fetched": "2026-12-25",
    "rcats": [],
@@ -384,6 +482,13 @@
    ],
    "redirect": true,
    "to": "HRS-100"
+  },
+  "Электроника": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   }
  }
 }

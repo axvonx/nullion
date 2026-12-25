@@ -1,0 +1,101 @@
+{
+ "model": "claude-sonnet-5-6",
+ "input": "f328f598bc8f0011",
+ "rejected": [
+  {
+   "guess": "casio",
+   "verdict": "fair",
+   "why": "A maker alone does not name a calculator."
+  },
+  {
+   "guess": "windows calculator",
+   "verdict": "scope-out",
+   "why": "It is literally named a calculator, but software is excluded."
+  },
+  {
+   "guess": "desmos",
+   "verdict": "scope-out",
+   "why": "A widely used online graphing calculator, excluded as software."
+  },
+  {
+   "guess": "wolfram alpha",
+   "verdict": "scope-out",
+   "why": "Some players use it as a calculator, and the scope excludes it as software."
+  },
+  {
+   "guess": "google calculator",
+   "verdict": "scope-out",
+   "why": "A sensible app reading that the scope excludes."
+  },
+  {
+   "guess": "bc",
+   "verdict": "scope-out",
+   "why": "A command-line calculator, natural in a computing game, excluded as software."
+  },
+  {
+   "guess": "dc",
+   "verdict": "scope-out",
+   "why": "A command-line desk calculator, excluded as software."
+  },
+  {
+   "guess": "difference engine",
+   "verdict": "scope-out",
+   "why": "A mechanical calculating machine under a historical reading, excluded as a computer."
+  },
+  {
+   "guess": "abacus",
+   "verdict": "scope-out",
+   "why": "Commonly seen as an early calculator, but explicitly excluded."
+  }
+ ],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "wider",
+   "note": "Includes apps and programs; also doubts slide rules and manual aids at the reveal."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "wider",
+   "note": "Includes command-line tools alongside classic hardware."
+  },
+  {
+   "who": "CS student",
+   "relation": "wider",
+   "note": "Includes software tools as well as handheld and mechanical machines."
+  },
+  {
+   "who": "gamer and hobbyist",
+   "relation": "wider",
+   "note": "Includes phone and PC apps; also doubts slide rules and reference aids at the reveal."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "Napier's bones",
+   "objection": "Calculator as a device or app: these are numbered rods, a manual aid."
+  },
+  {
+   "answer": "Specula Melitensis Encyclica",
+   "objection": "Calculator as a calculating device: this reads as a scholarly instrument compendium or book."
+  },
+  {
+   "answer": "Organum Mathematicum",
+   "objection": "Calculator as a calculating device: this is a box of reference rods and tables."
+  },
+  {
+   "answer": "Pickett N600",
+   "objection": "Calculator as an electronic or machine model: this is a slide rule."
+  },
+  {
+   "answer": "E6-B flight computer",
+   "objection": "Calculator as an electronic or machine model: this is a pilot's circular slide rule."
+  }
+ ],
+ "clarity": 2,
+ "issue": "Players commonly count calculator apps and command-line tools, which the scope rejects, and some do not see manual calculating aids as calculators.",
+ "reword": "Name a calculator model (a physical one, not an app)",
+ "sourcing": "curated",
+ "sourcing_why": "Models are real and named, but no single registry covers all makers and eras, so the list must be assembled from many sources.",
+ "structure": "fine"
+}

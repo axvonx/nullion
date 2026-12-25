@@ -1,0 +1,126 @@
+{
+ "model": "claude-sonnet-5-6",
+ "input": "4fbc766190daf785",
+ "players": [
+  {
+   "who": "web or app developer",
+   "objects_to": [
+    {
+     "answer": "Fishtest",
+     "why": "It's the Stockfish open-source testing framework, mainly a developer tool for the engine, not a research project in the @home/BOINC mould."
+    },
+    {
+     "answer": "Gridcoin",
+     "why": "It's a cryptocurrency that rewards BOINC work, not a project you donate computing power to."
+    },
+    {
+     "answer": "Electric Sheep",
+     "why": "It's a generative art screensaver, not research."
+    },
+    {
+     "answer": "SheepIt Renderfarm",
+     "why": "It's a shared render farm for Blender users' artwork, not science."
+    },
+    {
+     "answer": "Golem@home",
+     "why": "If it means the Golem robot-evolution project it's fine, but it reads like the Golem paid compute marketplace, which is selling power rather than donating it."
+    },
+    {
+     "answer": "The Puzzle",
+     "why": "It's unclear what research this is; it sounds like a prize puzzle hunt."
+    },
+    {
+     "answer": "Eternity II",
+     "why": "Brute-forcing a commercial prize puzzle isn't research."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "Gridcoin",
+     "why": "It's a cryptocurrency layered on BOINC, not a computing effort or platform that runs work units."
+    },
+    {
+     "answer": "Mersenne.ru",
+     "why": "It's a statistics and database site about Mersenne factoring, not a distributed computing effort itself."
+    },
+    {
+     "answer": "Science United",
+     "why": "It's an account manager front end for BOINC, though arguably part of the platform; it isn't a project that computes anything."
+    },
+    {
+     "answer": "WUProp@Home",
+     "why": "It's non-CPU-intensive and only collects statistics about work units, so it doesn't use idle cycles in the usual sense."
+    }
+   ],
+   "bothered": "none"
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "Gridcoin",
+     "why": "It's a blockchain cryptocurrency, not a public-resource computing system."
+    },
+    {
+     "answer": "Charity Engine",
+     "why": "It sells volunteers' capacity commercially with prize draws, which is closer to a commercial grid or cloud service."
+    },
+    {
+     "answer": "Entropia",
+     "why": "It was a commercial enterprise desktop grid company, which textbooks class as grid computing."
+    },
+    {
+     "answer": "SZTAKI Desktop Grid",
+     "why": "It's framed as desktop grid infrastructure, though it did run a public volunteer project."
+    },
+    {
+     "answer": "AlmereGrid",
+     "why": "It's a city grid, which sounds like grid computing rather than public-resource computing."
+    },
+    {
+     "answer": "EDGeS@Home",
+     "why": "It's a bridge to European grid infrastructure, so it blurs into grid computing."
+    },
+    {
+     "answer": "Intel Philanthropic Peer-to-Peer Program",
+     "why": "It's a corporate sponsorship programme, not a computing system."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist",
+   "objects_to": [
+    {
+     "answer": "Gridcoin",
+     "why": "It's a crypto coin, not a program that does the science."
+    },
+    {
+     "answer": "SheepIt Renderfarm",
+     "why": "It renders people's Blender projects rather than helping science."
+    },
+    {
+     "answer": "Electric Sheep",
+     "why": "It's an art screensaver, not science."
+    },
+    {
+     "answer": "Renderfarm.fi",
+     "why": "It's for rendering animations, not research."
+    },
+    {
+     "answer": "Big and Ugly Rendering Project",
+     "why": "It's distributed rendering, not science."
+    },
+    {
+     "answer": "Mersenne.ru",
+     "why": "It's a website with stats, not a program you leave running."
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

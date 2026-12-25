@@ -1,0 +1,62 @@
+{
+ "prompt": "Name a cryptographer",
+ "model": "claude-sonnet-5-6",
+ "input": "a08e9a31a74a4ca0",
+ "players": [
+  {
+   "who": "web or app developer",
+   "reads_as": "Name a famous person known for cryptography, mostly modern public-key and security figures, though Turing and other history names count.",
+   "answers": [
+    "turing",
+    "rivest",
+    "diffie",
+    "schneier",
+    "shamir",
+    "adleman"
+   ]
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "reads_as": "Name someone who designed or broke ciphers, leaning toward authors of algorithms they have used (AES, RSA, ChaCha) plus wartime codebreakers.",
+   "answers": [
+    "shannon",
+    "turing",
+    "djb",
+    "rivest",
+    "daemen",
+    "schneier"
+   ]
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "reads_as": "Name a researcher credited with a textbook cryptographic algorithm, protocol or theory.",
+   "answers": [
+    "rivest",
+    "shamir",
+    "adleman",
+    "diffie",
+    "hellman",
+    "merkle"
+   ]
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist",
+   "reads_as": "Name a famous codemaker or codebreaker from any era, including history and puzzle lore.",
+   "answers": [
+    "alan turing",
+    "caesar",
+    "satoshi",
+    "vigenere",
+    "enigma guy turing",
+    "ada lovelace"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Codebreakers or cryptanalysts count as well as cipher designers (e.g. Turing, Elizebeth Friedman).",
+  "Only modern academic cryptographers, excluding classical and historical cipher inventors (e.g. Caesar, Vigenère).",
+  "Any historical person associated with a cipher, even if not a cryptographer by profession (e.g. Julius Caesar, Thomas Jefferson).",
+  "Fictional cryptographers count (e.g. Robert Langdon, Lawrence Waterhouse, Alice and Bob).",
+  "Pseudonymous or crypto-scene figures count, reading 'crypto' as cryptocurrency (e.g. Satoshi Nakamoto, Vitalik Buterin)."
+ ]
+}

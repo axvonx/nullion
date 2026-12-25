@@ -1,0 +1,61 @@
+{
+ "model": "claude-sonnet-5-6",
+ "input": "bce0aadf677e47df",
+ "rejected": [
+  {
+   "guess": ".hex",
+   "verdict": "bank-gap",
+   "why": "Intel HEX is an established extension for compiled firmware and program images, which falls under the scope's compiled binaries."
+  }
+ ],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "narrower",
+   "note": "Executable, installable or binary system files; leaves out source code and most text-based project or config files."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "narrower",
+   "note": "Binaries, libraries, drivers and firmware on any OS; not source, templates or editor settings."
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Executable, compiled, system-level and probably script files; not markup or data formats."
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist",
+   "relation": "narrower",
+   "note": "Files you run or install, or find in system folders; not developer source files."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": ".java",
+   "objection": "Web or app developer: plain source code, not something you run or install."
+  },
+  {
+   "answer": ".svelte",
+   "objection": "Systems engineer: front-end source code, not a binary, library, driver or firmware."
+  },
+  {
+   "answer": ".cpp",
+   "objection": "Tech-savvy gamer: developer source code, not a file you run, install or find in system folders."
+  },
+  {
+   "answer": ".h",
+   "objection": "Web or app developer: a source header, neither executable nor installable."
+  },
+  {
+   "answer": ".sparql",
+   "objection": "Tech-savvy gamer: a database query, not a program file like .exe."
+  }
+ ],
+ "clarity": 3,
+ "issue": "The prompt and its .exe example suggest runnable, installable and OS files, while the bank also accepts source code, templates, project files and configuration formats.",
+ "reword": "Name a file extension for code, programs or system files (.exe, .py, .ini)",
+ "sourcing": "curated",
+ "sourcing_why": "The extensions are real and documented, but no single registry defines this set, so it has to be assembled and filtered from several lists.",
+ "structure": "fine"
+}

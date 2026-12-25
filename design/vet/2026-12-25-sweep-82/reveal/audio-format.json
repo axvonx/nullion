@@ -1,0 +1,150 @@
+{
+ "model": "claude-sonnet-5-6",
+ "input": "6602348fd23a1835",
+ "players": [
+  {
+   "who": "web or app developer",
+   "objects_to": [
+    {
+     "answer": "Dolby Atmos",
+     "why": "A spatial audio technology and brand, not a format or codec I'd serve or record."
+    },
+    {
+     "answer": "General MIDI",
+     "why": "An instrument mapping standard, not an audio format or codec."
+    },
+    {
+     "answer": "MIDI Sample Dump Standard",
+     "why": "A protocol for transferring samples between devices, not a file format or codec."
+    },
+    {
+     "answer": "MIDI",
+     "why": "Note and control instructions, not encoded audio."
+    },
+    {
+     "answer": "SoundFont",
+     "why": "An instrument sample bank, not something you encode audio in."
+    },
+    {
+     "answer": "Sony 360 Reality Audio",
+     "why": "A branded immersive music experience rather than a codec."
+    },
+    {
+     "answer": "Auro-3D",
+     "why": "A surround speaker and mixing system, not a format I'd call a codec."
+    },
+    {
+     "answer": "WavTokenizer",
+     "why": "An ML model that turns audio into tokens, not an audio format."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "General MIDI",
+     "why": "A patch map for synths, not an encoding or file format."
+    },
+    {
+     "answer": "MIDI Sample Dump Standard",
+     "why": "A SysEx transfer protocol, not an encoding or file format."
+    },
+    {
+     "answer": "Dolby Atmos",
+     "why": "An object-based surround system carried inside other codecs."
+    },
+    {
+     "answer": "Auro-3D",
+     "why": "A speaker layout and playback system, not an encoding in itself."
+    },
+    {
+     "answer": "Sony 360 Reality Audio",
+     "why": "A service and brand built on MPEG-H, not its own encoding."
+    },
+    {
+     "answer": "MIDI",
+     "why": "A control protocol carrying note events, not audio encoding."
+    },
+    {
+     "answer": "LPCNet",
+     "why": "A neural vocoder model, not a defined encoding or file format."
+    },
+    {
+     "answer": "SpeechTokenizer",
+     "why": "A research model for speech tokens, not a codec I'd implement as a format."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "General MIDI",
+     "why": "Standardises instrument numbers; it doesn't store or compress audio."
+    },
+    {
+     "answer": "MIDI",
+     "why": "Stores performance instructions, not digital audio."
+    },
+    {
+     "answer": "RTTTL",
+     "why": "A text notation for ringtone notes, not digital audio."
+    },
+    {
+     "answer": "SoundFont",
+     "why": "An instrument bank for synthesis, not a standard way of storing a recording."
+    },
+    {
+     "answer": "Dolby Atmos",
+     "why": "A surround sound technology, not a storage or compression format."
+    },
+    {
+     "answer": "Auro-3D",
+     "why": "A speaker configuration system, not a way of compressing audio."
+    },
+    {
+     "answer": "MIDI Sample Dump Standard",
+     "why": "A transfer protocol rather than a storage format."
+    },
+    {
+     "answer": "WavTokenizer",
+     "why": "A research model, not a standard format."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist",
+   "objects_to": [
+    {
+     "answer": "MIDI Sample Dump Standard",
+     "why": "An old way of sending samples between gear, not a sound file or a headphone tech."
+    },
+    {
+     "answer": "TETRA ACELP",
+     "why": "A police and emergency radio voice codec, nothing to do with my music, games or headphones."
+    },
+    {
+     "answer": "FS-1016",
+     "why": "A military voice coding standard, not a sound file I'd run into."
+    },
+    {
+     "answer": "NIST SPHERE",
+     "why": "A speech research corpus format, not something in a music library or game."
+    },
+    {
+     "answer": "HTK",
+     "why": "A speech recognition toolkit's file, not a sound file in my world."
+    },
+    {
+     "answer": "LPCNet",
+     "why": "A neural network project, not a file type or headphone setting."
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

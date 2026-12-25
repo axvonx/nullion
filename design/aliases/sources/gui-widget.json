@@ -76,6 +76,77 @@
     "computer menu"
    ]
   },
+  "Tab (interface)": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "lead": "In interface design, a <b>tab</b> is a graphical user interface object that allows multiple documents or panels to be contained within a single window, using tabs as a navigational widget for switching between sets of documents. It is an interface style most commonly associated with web browsers, web applications, text editors, and preference panels, with window managers and tiling window managers.",
+   "missing": false,
+   "qid": "Q849450",
+   "redirects": {
+    "Browser tab": [],
+    "New Tab": [
+     "Redirects mentioned in hatnotes",
+     "Redirects to related topics"
+    ],
+    "New tab": [
+     "Redirects connected to a Wikidata item",
+     "Redirects mentioned in hatnotes",
+     "Redirects to related topics"
+    ],
+    "Pinned tab": [],
+    "Property sheet": [],
+    "Tab (GUI)": [
+     "Redirects from moves"
+    ],
+    "Tab (browser)": [
+     "Redirects from alternative names"
+    ],
+    "Tab (gui)": [
+     "Redirects from other capitalisations"
+    ],
+    "Tab hoarding": [
+     "Redirects to sections"
+    ],
+    "Tab stack": [
+     "Redirects to related topics"
+    ],
+    "Tab stacking": [
+     "Redirects to related topics"
+    ],
+    "Tab view": [
+     "Redirects to related topics"
+    ],
+    "Tabbed": [],
+    "Tabbed Browsing": [
+     "Redirects from other capitalisations"
+    ],
+    "Tabbed Document Interface": [
+     "Redirects from other capitalisations"
+    ],
+    "Tabbed browser": [],
+    "Tabbed browsing": [
+     "Redirects connected to a Wikidata item",
+     "Redirects with possibilities"
+    ],
+    "Tabbed document interface": [],
+    "Tabbed interface": [
+     "Redirects from alternative names"
+    ],
+    "Tabbed sheet": [
+     "Redirects to related topics"
+    ],
+    "Tabbed user interface": [],
+    "Tabbed view": [
+     "Redirects to related topics"
+    ],
+    "Tabs (GUI)": [],
+    "Tabs (gui)": []
+   },
+   "title": "Tab (interface)",
+   "wikidata": [
+    "tabs"
+   ]
+  },
   "Taskbar": {
    "disambiguation": false,
    "fetched": "2026-12-25",
@@ -137,12 +208,29 @@
    "redirect": true,
    "to": "Taskbar"
   },
+  "Gantt": {
+   "disambiguation": true,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": false,
+   "to": "Gantt"
+  },
   "IP address field": {
    "disambiguation": false,
    "fetched": "2026-12-25",
    "rcats": [],
    "redirect": false,
    "to": null
+  },
+  "LED": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [
+    "Redirects from initialisms",
+    "Redirects mentioned in hatnotes"
+   ],
+   "redirect": true,
+   "to": "Light-emitting diode"
   },
   "Miller columns": {
    "disambiguation": false,
@@ -158,6 +246,13 @@
    "redirect": true,
    "to": "Taskbar"
   },
+  "Quick Launch": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": true,
+   "to": "Taskbar"
+  },
   "Quick launch": {
    "disambiguation": false,
    "fetched": "2026-12-25",
@@ -166,6 +261,20 @@
    "to": "Taskbar"
   },
   "Quick launch bar": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": true,
+   "to": "Taskbar"
+  },
+  "SysTray": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": true,
+   "to": "Taskbar"
+  },
+  "System Tray": {
    "disambiguation": false,
    "fetched": "2026-12-25",
    "rcats": [],
@@ -305,12 +414,26 @@
    "redirect": false,
    "to": null
   },
+  "tree table": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "volume unit meter": {
    "disambiguation": false,
    "fetched": "2026-12-25",
    "rcats": [],
    "redirect": true,
    "to": "VU meter"
+  },
+  "waveform": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": false,
+   "to": "Waveform"
   }
  }
 }

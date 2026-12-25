@@ -1,0 +1,69 @@
+{
+ "model": "claude-sonnet-5-6",
+ "input": "42fb2f3f501fef15",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "objects_to": [
+    {
+     "answer": "offsetof",
+     "why": "It's a macro from stddef.h that takes a type and a member name, so it doesn't feel like a function."
+    },
+    {
+     "answer": "va_arg",
+     "why": "It takes a type as an argument, so it reads as varargs macro magic rather than a function."
+    },
+    {
+     "answer": "va_start",
+     "why": "It's a varargs setup macro, not something I'd call a library function."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "canonicalize",
+     "why": "ISO C's floating-point function is canonicalizef/canonicalizel or canonicalize with pointer arguments, and the bare name suggests GNU's canonicalize_file_name. It is in C23, though, so this is only a brief double-take."
+    },
+    {
+     "answer": "offsetof",
+     "why": "ISO C specifies it as a macro, not a function."
+    },
+    {
+     "answer": "va_arg",
+     "why": "It is specified as a macro that takes a type name, so it can't be a function."
+    },
+    {
+     "answer": "va_start",
+     "why": "It is a macro only, not a libc function."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "offsetof",
+     "why": "It was taught as a macro in stddef.h, not a function."
+    },
+    {
+     "answer": "va_arg",
+     "why": "It's a macro from stdarg.h, and you pass it a type."
+    },
+    {
+     "answer": "va_start",
+     "why": "The textbook calls it a macro for variadic functions, not a function."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [],
+   "bothered": "none"
+  }
+ ]
+}

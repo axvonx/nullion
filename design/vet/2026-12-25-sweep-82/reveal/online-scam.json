@@ -1,0 +1,146 @@
+{
+ "model": "claude-sonnet-5-6",
+ "input": "078e3c6efd1bacd3",
+ "players": [
+  {
+   "who": "web or app developer",
+   "objects_to": [
+    {
+     "answer": "diploma mill",
+     "why": "It's a bogus institution, mostly an offline-era business, not a kind of online scam."
+    },
+    {
+     "answer": "Telephone slamming",
+     "why": "Switching someone's phone carrier without consent is telecom fraud with nothing internet about it."
+    },
+    {
+     "answer": "locksmith scam",
+     "why": "An in-person overcharging con; finding the locksmith online doesn't make it an online scam."
+    },
+    {
+     "answer": "blessing scam",
+     "why": "A face-to-face street con involving a bag of valuables."
+    },
+    {
+     "answer": "identity theft",
+     "why": "It's a crime or an outcome of scams, not itself a type of online scam."
+    },
+    {
+     "answer": "SMS pumping",
+     "why": "It's telecom traffic abuse against businesses; borderline as a scam, though it exploits web forms."
+    },
+    {
+     "answer": "black money scam",
+     "why": "An in-person con with stained banknotes."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "Click fraud",
+     "why": "Automated abuse of ad billing, not a con played on a person."
+    },
+    {
+     "answer": "Ad fraud",
+     "why": "A technical exploit of ad systems, not social engineering."
+    },
+    {
+     "answer": "pharming",
+     "why": "DNS or hosts-file tampering is a technical attack, not a con."
+    },
+    {
+     "answer": "SMS pumping",
+     "why": "Bots inflating message traffic; nobody is being talked into anything."
+    },
+    {
+     "answer": "identity theft",
+     "why": "It's what a fraudster does with stolen data, not a category of online con."
+    },
+    {
+     "answer": "account takeover",
+     "why": "A compromise outcome, often from credential stuffing, not a scam."
+    },
+    {
+     "answer": "Telephone slamming",
+     "why": "A carrier billing abuse by phone, not online."
+    },
+    {
+     "answer": "blessing scam",
+     "why": "A street con done in person."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "locksmith scam",
+     "why": "In-person service overcharging is neither online fraud nor a security-chapter attack."
+    },
+    {
+     "answer": "blessing scam",
+     "why": "A purely face-to-face con."
+    },
+    {
+     "answer": "Telephone slamming",
+     "why": "A telecom regulatory violation, not online fraud or social engineering."
+    },
+    {
+     "answer": "diploma mill",
+     "why": "A fake school is an organisation, not an online fraud technique."
+    },
+    {
+     "answer": "microcap stock fraud",
+     "why": "A securities crime category that need not involve the internet."
+    },
+    {
+     "answer": "fortune telling fraud",
+     "why": "An old in-person con, not an online one."
+    },
+    {
+     "answer": "moving scam",
+     "why": "A physical removals con where movers hold goods hostage."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist",
+   "objects_to": [
+    {
+     "answer": "blessing scam",
+     "why": "That happens on the street, not online."
+    },
+    {
+     "answer": "Telephone slamming",
+     "why": "Phone company switching isn't getting ripped off online."
+    },
+    {
+     "answer": "locksmith scam",
+     "why": "Some guy overcharging at your door isn't an online scam."
+    },
+    {
+     "answer": "black money scam",
+     "why": "It needs an in-person demonstration with fake notes."
+    },
+    {
+     "answer": "fortune telling fraud",
+     "why": "A psychic con, not an internet one as named."
+    },
+    {
+     "answer": "SIM closure fraud",
+     "why": "An obscure company-shutting-down or business trick that doesn't read as ripping people off online."
+    },
+    {
+     "answer": "diploma mill",
+     "why": "It's a sketchy school, not really a scam type people mean online."
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

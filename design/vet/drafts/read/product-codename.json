@@ -1,0 +1,64 @@
+{
+ "prompt": "Name the internal codename of an operating system or game console (e.g. Longhorn, Revolution), not a chip architecture or public release name",
+ "model": "claude-sonnet-5-6",
+ "input": "bd101ecee397edfe",
+ "players": [
+  {
+   "who": "web or app developer",
+   "reads_as": "Name the secret pre-release name of any OS or console, mostly the famous Windows, macOS, Android and Nintendo ones, with Android dessert names counted only if they were internal and not the public marketing names.",
+   "answers": [
+    "whistler",
+    "vista codename is longhorn so blackcomb",
+    "dolphin",
+    "cheetah",
+    "project natal",
+    "scarlett"
+   ]
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "reads_as": "Name an internal project name for an OS or console platform, not a CPU microarchitecture, so kernel and Windows build codenames and console devkit names count.",
+   "answers": [
+    "cairo",
+    "chicago",
+    "whistler",
+    "memphis",
+    "durango",
+    "copland"
+   ]
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "reads_as": "Name a development codename from OS history or a console, drawn from half-remembered release histories such as Windows, Mac OS and Ubuntu.",
+   "answers": [
+    "chicago",
+    "whistler",
+    "rhapsody",
+    "mountain lion",
+    "jaunty jackalope",
+    "dolphin"
+   ]
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist",
+   "reads_as": "Name the codename a console had before launch, such as the ones leaked or announced in gaming news, with Windows codenames as a fallback.",
+   "answers": [
+    "dolphin",
+    "project cafe",
+    "scorpio",
+    "scarlett",
+    "natal",
+    "neo"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Codenames of console hardware revisions or mid-generation models (e.g. Scorpio, Neo, Mariko) count as consoles.",
+  "Codenames of individual OS updates or versions (service packs, macOS wine or big cat names, Windows 10 Redstone) count, not only whole operating systems.",
+  "Publicly announced or publicly used codenames (Ubuntu animal names, Debian Toy Story names, Android Cupcake-style names) count as internal codenames.",
+  "Android internal dessert or post-dessert codenames (e.g. Tiramisu, Vanilla Ice Cream) count even though they resemble release names.",
+  "Console peripherals or add-ons (e.g. Natal, Move's Gem) count as part of a game console.",
+  "Handheld consoles (e.g. Nitro, Indy) are included, or a player may think only home consoles count.",
+  "Mobile, embedded and console system software codenames count as operating systems, not only desktop OSes."
+ ]
+}

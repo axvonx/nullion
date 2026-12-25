@@ -1,0 +1,61 @@
+{
+ "prompt": "Name a semiconductor company still in business",
+ "model": "claude-sonnet-5-6",
+ "input": "0fa2e0bf426038d6",
+ "players": [
+  {
+   "who": "web or app developer",
+   "reads_as": "Any company known for chips, whether it designs or fabricates them, so I'd go with the big household names and not fuss over fabless versus foundry.",
+   "answers": [
+    "intel",
+    "amd",
+    "nvidia",
+    "qualcomm",
+    "tsmc",
+    "arm"
+   ]
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "reads_as": "Any active chip maker, fabless, foundry, IDM or IP vendor, and I'd reach past the obvious toward the parts vendors I work with because they should score more.",
+   "answers": [
+    "TI",
+    "STMicro",
+    "NXP",
+    "Microchip",
+    "Infineon",
+    "Renesas"
+   ]
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "reads_as": "A company that designs or manufactures processors, memory or other chips and hasn't gone under or been absorbed.",
+   "answers": [
+    "Intel",
+    "AMD",
+    "NVIDIA",
+    "TSMC",
+    "ARM",
+    "Texas Instruments"
+   ]
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist",
+   "reads_as": "Any company that makes the chips in PCs, consoles and phones, including memory brands and big firms like Samsung.",
+   "answers": [
+    "nvidia",
+    "amd",
+    "intel",
+    "samsung",
+    "micron",
+    "tsmc"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Only companies that fabricate their own silicon (foundries and IDMs), excluding fabless designers like Nvidia, AMD and Qualcomm.",
+  "Only companies whose main business is semiconductors, excluding conglomerates and system makers like Samsung, Apple, Google and Amazon.",
+  "Wider: any company that designs chips, including in-house silicon at Apple, Google, Amazon and Tesla.",
+  "Wider: the whole semiconductor industry, including equipment, materials, EDA and IP firms such as ASML, Applied Materials, Synopsys and Arm."
+ ]
+}

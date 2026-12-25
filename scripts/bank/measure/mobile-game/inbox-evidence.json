@@ -41,6 +41,11 @@
    "source": "model memory",
    "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
    "when": "2026-12-25"
+  },
+  {
+   "source": "model memory",
+   "via": "vet.py (a simulated player's guess the bank rejected)",
+   "when": "2026-12-25"
   }
  ],
  "Bounce Tales": [
@@ -70,6 +75,13 @@
    "text": "Cattails (video game)",
    "under": "Wikipedia Category:Survival video games (article titles)",
    "via": "score-candidates.py (low confidence after escalation)",
+   "when": "2026-12-25"
+  }
+ ],
+ "Chess": [
+  {
+   "source": "model memory",
+   "via": "vet.py (a simulated player's guess the bank rejected)",
    "when": "2026-12-25"
   }
  ],
@@ -116,6 +128,13 @@
   {
    "source": "model memory",
    "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-25"
+  }
+ ],
+ "Doom": [
+  {
+   "source": "model memory",
+   "via": "vet.py (a simulated player's guess the bank rejected)",
    "when": "2026-12-25"
   }
  ],

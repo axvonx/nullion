@@ -309,6 +309,15 @@
    "why": "ES EVM personal computer model."
   }
  ],
+ "Elektronika": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 1/1",
+   "verdict": "accept",
+   "when": "2026-12-25 13:16 UTC",
+   "why": "Soviet computer brand mapping to Elektronika 60 and others; scope allows bare brands."
+  }
+ ],
  "Elektronika 100": [
   {
    "outcome": "accepted",
@@ -772,6 +781,16 @@
    "run": "precision check 9/10; flagged (rejected): Yerevan (The ES EVM page hit and the city article do not show a computer of this name; likely a production site, and I am unsure any such model exists.)",
    "verdict": "unsure",
    "when": "2026-12-25 12:26 UTC",
+   "why": "Probably a translated name, perhaps Shkolnik; the underlying machine is not identified."
+  },
+  {
+   "first_why": "Possibly a translation of Shkolnik; no distinct machine confirmed.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 1/1",
+   "verdict": "unsure",
+   "when": "2026-12-25 13:16 UTC",
    "why": "Probably a translated name, perhaps Shkolnik; the underlying machine is not identified."
   }
  ],

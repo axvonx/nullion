@@ -1,0 +1,61 @@
+{
+ "model": "claude-sonnet-5-6",
+ "input": "0353bca4c9649684",
+ "rejected": [
+  {
+   "guess": "Game Porting Toolkit",
+   "verdict": "fair",
+   "why": "It is a set of porting and translation tools, not a framework or API technology, and the scope excludes developer tools."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "narrower",
+   "note": "Means importable native SDK frameworks, so rejects web services, JavaScript libraries, markup and protocol technologies."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "narrower",
+   "note": "Means system frameworks shipped in the OS, so rejects the cloud and web APIs."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Means Apple-made software frameworks, so questions open standards, protocols and web APIs."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "wider",
+   "note": "Blurs frameworks with developer tools, languages and features."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "App Store Connect API",
+   "objection": "A REST web service for managing apps, not a framework."
+  },
+  {
+   "answer": "App Store Server API",
+   "objection": "A server-side HTTP API that does not ship in any SDK or OS."
+  },
+  {
+   "answer": "Apple Pay on the Web",
+   "objection": "A browser payment integration, not an Apple framework."
+  },
+  {
+   "answer": "MapKit JS",
+   "objection": "A JavaScript library for websites, not an importable native framework."
+  },
+  {
+   "answer": "TVML",
+   "objection": "A markup language, not a framework."
+  }
+ ],
+ "clarity": 2,
+ "issue": "Players read \"framework\" as a native library shipped in Apple's SDKs, but the bank also accepts web service APIs, JavaScript libraries, a markup language and other API technologies.",
+ "reword": "Name an Apple developer framework or API",
+ "sourcing": "enumerable",
+ "sourcing_why": "Apple's developer documentation technology index and Documentation Archive list the members.",
+ "structure": "fine"
+}

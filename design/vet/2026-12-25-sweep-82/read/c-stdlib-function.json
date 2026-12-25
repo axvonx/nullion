@@ -1,0 +1,61 @@
+{
+ "prompt": "Name a C standard library function",
+ "model": "claude-sonnet-5-6",
+ "input": "f63d73b373a27af3",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Any function from C's standard library, which they loosely take to include anything they remember from stdio.h, string.h or stdlib.h, maybe POSIX bits too.",
+   "answers": [
+    "printf",
+    "scanf",
+    "malloc",
+    "free",
+    "strlen",
+    "strcpy"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "A function specified by ISO C (libc), excluding POSIX calls and syscalls, and they may skip past the obvious ones to score rarer answers.",
+   "answers": [
+    "memcpy",
+    "memset",
+    "snprintf",
+    "memmove",
+    "strtoul",
+    "setjmp"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Any function declared in the standard headers taught in class, such as stdio.h, stdlib.h, string.h and math.h.",
+   "answers": [
+    "printf",
+    "scanf",
+    "malloc",
+    "strcmp",
+    "fopen",
+    "sqrt"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name some built-in command from the C language, which they guess at from snippets seen in mods, tutorials or memes and may confuse with keywords or C++.",
+   "answers": [
+    "printf",
+    "print",
+    "scanf",
+    "main",
+    "cout",
+    "include"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Any function that ships with a C compiler or Unix libc, including POSIX and OS calls such as open, fork, read or strdup.",
+  "Strictly ISO C functions only, excluding POSIX, compiler extensions and function-like macros such as assert or va_start.",
+  "Any built-in part of the C language, including keywords, operators like sizeof, or preprocessor directives.",
+  "C-family reading that lumps in the C++ standard library, such as std::sort or cout."
+ ]
+}

@@ -1,0 +1,158 @@
+{
+ "model": "claude-sonnet-5-6",
+ "input": "524298982ae8e73a",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "objects_to": [
+    {
+     "answer": "FORTRAN",
+     "why": "That's a programming language name, not something I'd write as a SQL command or clause."
+    },
+    {
+     "answer": "PASCAL",
+     "why": "Another language name, not a query word."
+    },
+    {
+     "answer": "SQLSTATE",
+     "why": "It's a status code variable, not a command or clause word."
+    },
+    {
+     "answer": "MESSAGE_OCTET_LENGTH",
+     "why": "A diagnostics field name that I'd never write in a query."
+    },
+    {
+     "answer": "DATETIME_INTERVAL_PRECISION",
+     "why": "Looks like a metadata column name, not a keyword I'd type."
+    },
+    {
+     "answer": "CURRENT_TIMESTAMP",
+     "why": "I think of it as a function or value, not a command or clause word."
+    },
+    {
+     "answer": "NFKC",
+     "why": "A Unicode normalization form, not a query command."
+    },
+    {
+     "answer": "CSV",
+     "why": "A file format option, not a clause."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "FORTRAN",
+     "why": "That's a different programming language, not part of SQL."
+    },
+    {
+     "answer": "PASCAL",
+     "why": "Also a different language."
+    },
+    {
+     "answer": "ADA",
+     "why": "Ada is a programming language I know from embedded work, not SQL."
+    },
+    {
+     "answer": "CSV",
+     "why": "That's a file format."
+    },
+    {
+     "answer": "NFKC",
+     "why": "That's Unicode normalization, not SQL."
+    },
+    {
+     "answer": "MESSAGE_OCTET_LENGTH",
+     "why": "Looks like a variable or field name, not a word of the language."
+    },
+    {
+     "answer": "CHARACTER_SET_NAME",
+     "why": "Looks like a column name in some system table."
+    },
+    {
+     "answer": "STDIN",
+     "why": "That's the standard input stream, not a SQL word to me."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "MESSAGE_LENGTH",
+     "why": "A diagnostics item name. I wouldn't expect it to be a keyword in the language I studied."
+    },
+    {
+     "answer": "CROSS JOIN",
+     "why": "That's two keywords forming a join operator, not one keyword."
+    },
+    {
+     "answer": "CALLED ON NULL INPUT",
+     "why": "That's a whole phrase, not a keyword."
+    },
+    {
+     "answer": "ALTER SYSTEM",
+     "why": "A vendor statement made of two words, not a standard keyword."
+    },
+    {
+     "answer": "DISTRIBUTE BY",
+     "why": "A Hive clause, not standard SQL."
+    },
+    {
+     "answer": "LATERAL VIEW",
+     "why": "Hive syntax, not standard SQL."
+    },
+    {
+     "answer": "HOLDLOCK",
+     "why": "A SQL Server table hint, not standard SQL."
+    },
+    {
+     "answer": "ZEROFILL",
+     "why": "A MySQL-only column attribute, not standard SQL."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "FORTRAN",
+     "why": "That's an old programming language, not a database command."
+    },
+    {
+     "answer": "PASCAL",
+     "why": "Also a programming language."
+    },
+    {
+     "answer": "CSV",
+     "why": "That's a spreadsheet file type."
+    },
+    {
+     "answer": "YEAR",
+     "why": "It's just a unit of time, not a command."
+    },
+    {
+     "answer": "NAME",
+     "why": "Sounds like a column in someone's table, not a command."
+    },
+    {
+     "answer": "PASSWORD",
+     "why": "That's the thing the injection jokes try to steal, not a command."
+    },
+    {
+     "answer": "MESSAGE_OCTET_LENGTH",
+     "why": "Looks like an internal variable, not a command word."
+    },
+    {
+     "answer": "FAMILY",
+     "why": "An ordinary English word that doesn't look like a database command."
+    }
+   ],
+   "bothered": "strong"
+  }
+ ]
+}

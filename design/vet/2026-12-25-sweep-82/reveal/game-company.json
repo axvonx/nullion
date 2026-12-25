@@ -1,0 +1,142 @@
+{
+ "model": "claude-sonnet-5-6",
+ "input": "2c016644aa44fa23",
+ "players": [
+  {
+   "who": "web or app developer",
+   "objects_to": [
+    {
+     "answer": "Tiltfactor Laboratory",
+     "why": "That's a university research lab, not a company that makes or sells games as a business."
+    },
+    {
+     "answer": "WisdomTools Enterprises",
+     "why": "It reads as an e-learning and training software firm, not a game company."
+    },
+    {
+     "answer": "Walnut Creek CDROM",
+     "why": "It sold shareware and open-source CD-ROMs. Distributing discs doesn't make it a game publisher."
+    },
+    {
+     "answer": "Sweet Baby Inc.",
+     "why": "It's a narrative consultancy that works on other studios' games."
+    },
+    {
+     "answer": "Playmates Toys",
+     "why": "That's a toy company."
+    },
+    {
+     "answer": "Team Silent",
+     "why": "It was an internal Konami team, not a company."
+    },
+    {
+     "answer": "Sega AM2",
+     "why": "It's a department inside Sega, not a company."
+    },
+    {
+     "answer": "Outerra",
+     "why": "It's known for a planet-rendering engine, not for making or publishing games."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "Tiltfactor Laboratory",
+     "why": "It's an academic design lab, not a company."
+    },
+    {
+     "answer": "Walnut Creek CDROM",
+     "why": "I know it for FreeBSD, Slackware and shareware archives, not for games."
+    },
+    {
+     "answer": "WisdomTools Enterprises",
+     "why": "A training software company isn't known for games."
+    },
+    {
+     "answer": "Micro Genius",
+     "why": "That's a Famicom-clone console brand, not a company name."
+    },
+    {
+     "answer": "Playmates Toys",
+     "why": "It's known for toys, not games."
+    },
+    {
+     "answer": "Team Silent",
+     "why": "It was a team within Konami, not a company."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "Tiltfactor Laboratory",
+     "why": "A university lab is neither a commercial developer nor a publisher."
+    },
+    {
+     "answer": "Walnut Creek CDROM",
+     "why": "It was a software distributor known for Unix and shareware discs."
+    },
+    {
+     "answer": "WisdomTools Enterprises",
+     "why": "It looks like an educational technology firm, not a game developer."
+    },
+    {
+     "answer": "Sweet Baby Inc.",
+     "why": "It consults on writing rather than developing or publishing."
+    },
+    {
+     "answer": "Playmates Toys",
+     "why": "It's a toy maker."
+    },
+    {
+     "answer": "Team Silent",
+     "why": "It's a Konami internal team, not a developer company of its own."
+    },
+    {
+     "answer": "Sega AM1",
+     "why": "It's a division of Sega, which is the actual company."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist",
+   "objects_to": [
+    {
+     "answer": "Sweet Baby Inc.",
+     "why": "It's a story consulting company, not a studio or publisher in the usual sense."
+    },
+    {
+     "answer": "Playmates Toys",
+     "why": "That's the toy company. Its game label was Playmates Interactive."
+    },
+    {
+     "answer": "Tiltfactor Laboratory",
+     "why": "A college research lab isn't a game studio in my sense."
+    },
+    {
+     "answer": "Walnut Creek CDROM",
+     "why": "It burned shareware collections onto discs, which isn't being a game publisher."
+    },
+    {
+     "answer": "WisdomTools Enterprises",
+     "why": "It sounds like corporate training software."
+    },
+    {
+     "answer": "Micro Genius",
+     "why": "That's a knockoff console brand, not a studio or publisher."
+    },
+    {
+     "answer": "Outerra",
+     "why": "It's an engine and terrain tech outfit, not really a game studio."
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

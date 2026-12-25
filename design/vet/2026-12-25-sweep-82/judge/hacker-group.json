@@ -1,0 +1,61 @@
+{
+ "model": "claude-sonnet-5-6",
+ "input": "8a25cb7ed724d613",
+ "rejected": [
+  {
+   "guess": "fail0verflow",
+   "verdict": "bank-gap",
+   "why": "A named hacking group known for console security breaks (Wii, PS3, Switch), which fits the scope's community hacker crews."
+  }
+ ],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "narrower",
+   "note": "Means breach-news crews and collectives, and leaves out hacker community clubs."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "matches",
+   "note": "Leans toward historic and research crews but excludes nothing the scope includes."
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "relation": "matches",
+   "note": "APTs, historic groups and activist collectives are exactly the scope."
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist",
+   "relation": "wider",
+   "note": "May also count cracking-scene teams, which the scope does not clearly include."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "Celeb Jihad",
+   "objection": "web or app developer: a leaked-image and gossip website, not a hacking crew."
+  },
+  {
+   "answer": "Project Sauron",
+   "objection": "web or app developer: a malware platform and campaign name; the group is Strider."
+  },
+  {
+   "answer": "Jewish Internet Defense Force",
+   "objection": "web or app developer: an online advocacy campaign, not a hacking collective."
+  },
+  {
+   "answer": "DCLeaks",
+   "objection": "web or app developer: a leak website used as a front, not a hacking group."
+  },
+  {
+   "answer": "Chaos Computer Club",
+   "objection": "web or app developer: a registered hacker community club, which this reading excludes."
+  }
+ ],
+ "clarity": 2,
+ "issue": "The prompt is mostly read as scoped, but the bank counts leak sites, campaigns and a malware name that players do not accept as hacker groups.",
+ "reword": "Name a hacker group (crew, collective or APT)",
+ "sourcing": "curated",
+ "sourcing_why": "The groups are real and named, and MITRE ATT&CK covers many threat actors, but hacktivists, historic crews and criminal gangs must be assembled from many sources.",
+ "structure": "fine"
+}

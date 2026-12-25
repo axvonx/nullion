@@ -1,0 +1,53 @@
+{
+ "model": "claude-sonnet-5-6",
+ "input": "f474f776f7475506",
+ "rejected": [
+  {
+   "guess": "chrome web store",
+   "verdict": "scope-out",
+   "why": "It has 'Store' in its name and long sold apps and games as well as extensions, so a player can reasonably count it, but the scope excludes browser extension stores."
+  }
+ ],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "wider",
+   "note": "Centres on places one can publish to, and lets in extension and package-style marketplaces at the margin."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "matches",
+   "note": "Any storefront for software or games; Linux software centres are in scope."
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "relation": "matches",
+   "note": "Consumer app and game distribution platforms; the lean to well-known ones is about familiarity, not membership."
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist",
+   "relation": "matches",
+   "note": "Leans to PC and console stores without excluding mobile ones."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "Sega Channel",
+   "objection": "Storefront reading: it was a cable subscription service, not a store."
+  },
+  {
+   "answer": "Xbox Live Arcade",
+   "objection": "Storefront reading: it was a label or section within the Xbox store, not its own store."
+  },
+  {
+   "answer": "Universal-Updater",
+   "objection": "Storefront reading: it is a homebrew download and update utility more than a store."
+  }
+ ],
+ "clarity": 2,
+ "issue": "Players may count the Chrome Web Store, which the scope rejects, and the reveal includes a few subscription services, store sections and utilities that do not read as stores.",
+ "reword": "Name an app store or game store (not browser add-ons or packages)",
+ "sourcing": "curated",
+ "sourcing_why": "The stores are real and named, but no authoritative registry lists them all across platforms and eras.",
+ "structure": "fine"
+}

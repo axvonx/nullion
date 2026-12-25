@@ -1,0 +1,158 @@
+{
+ "model": "claude-sonnet-5-6",
+ "input": "ffb679ae45919698",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "objects_to": [
+    {
+     "answer": "Snowden NSA leaks",
+     "why": "A whistleblower leaking classified documents, not a company or service getting hit with user data stolen."
+    },
+    {
+     "answer": "Cambridge Analytica",
+     "why": "A data misuse and consent scandal; Cambridge Analytica wasn't the service that got breached."
+    },
+    {
+     "answer": "Panama Papers",
+     "why": "A journalistic leak of a law firm's files about offshore finance, usually discussed as an exposé and not a web security incident."
+    },
+    {
+     "answer": "Uber Files",
+     "why": "Leaked internal documents about lobbying, not a security incident exposing user data."
+    },
+    {
+     "answer": "FinCEN Files",
+     "why": "Leaked government suspicious activity reports for journalism, not a hacked service."
+    },
+    {
+     "answer": "Climatic Research Unit email controversy",
+     "why": "Remembered as a climate science controversy, not a service breach."
+    },
+    {
+     "answer": "Pandora Papers",
+     "why": "A document leak to journalists about offshore wealth, not a company's users being compromised."
+    },
+    {
+     "answer": "LuxLeaks",
+     "why": "A tax-ruling exposé leaked by an insider, not a data breach of a service."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "Cambridge Analytica",
+     "why": "Data harvested through an app under platform rules; nobody broke in."
+    },
+    {
+     "answer": "Snowden NSA leaks",
+     "why": "An insider whistleblowing disclosure, not a breach named for a victim in the usual sense."
+    },
+    {
+     "answer": "Panama Papers",
+     "why": "Known as a document leak and journalism project, not a breach of a named victim."
+    },
+    {
+     "answer": "Paradise Papers",
+     "why": "Named for a press investigation, not a breached organisation."
+    },
+    {
+     "answer": "Pandora Papers",
+     "why": "A collection of files from many firms given to journalists, not a breach."
+    },
+    {
+     "answer": "Uber Files",
+     "why": "A lobbying document leak, not a breach."
+    },
+    {
+     "answer": "Compilation of Many Breaches",
+     "why": "A repackaged credential dump, not a breach of any victim."
+    },
+    {
+     "answer": "Clearview AI",
+     "why": "Best known for scraping faces; the name brings to mind a privacy scandal more than its minor breach."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "Climatic Research Unit email controversy",
+     "why": "Researchers' emails and a scientific controversy, not exposed personal records."
+    },
+    {
+     "answer": "Panama Papers",
+     "why": "Exposed offshore financial dealings in the public interest; studied as a leak or journalism case more than a records breach."
+    },
+    {
+     "answer": "LuxLeaks",
+     "why": "Corporate tax rulings, not personal or sensitive records of individuals."
+    },
+    {
+     "answer": "Uber Files",
+     "why": "Internal lobbying communications, not people's records."
+    },
+    {
+     "answer": "Football Leaks",
+     "why": "Contracts and dealings exposed as an exposé, not an organisation's personal records breach."
+    },
+    {
+     "answer": "Abu Dhabi Secrets",
+     "why": "A leak about an influence campaign, not a records exposure."
+    },
+    {
+     "answer": "Surkov leaks",
+     "why": "A political email leak revealing strategy, not a personal-records incident."
+    },
+    {
+     "answer": "Essar leaks",
+     "why": "Internal emails about corporate influence, not exposed records."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "Snowden NSA leaks",
+     "why": "A government whistleblower, not a company hacked with accounts leaking."
+    },
+    {
+     "answer": "Panama Papers",
+     "why": "Rich people's offshore money files, not anyone's accounts."
+    },
+    {
+     "answer": "Pandora Papers",
+     "why": "Another financial exposé, not a hack of user accounts."
+    },
+    {
+     "answer": "Cambridge Analytica",
+     "why": "Misuse of Facebook data for politics, not a hack."
+    },
+    {
+     "answer": "Podesta emails",
+     "why": "One political figure's emails phished, not a company's user info."
+    },
+    {
+     "answer": "Climatic Research Unit email controversy",
+     "why": "A climate email scandal, not a company getting hacked."
+    },
+    {
+     "answer": "Uber Files",
+     "why": "Lobbying documents, not leaked accounts."
+    },
+    {
+     "answer": "Sarah Palin email hack",
+     "why": "One person's inbox, not a company breach."
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

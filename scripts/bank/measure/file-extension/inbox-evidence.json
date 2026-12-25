@@ -84,15 +84,6 @@
    "when": "2026-12-24"
   }
  ],
- ".diff": [
-  {
-   "source": "batch-01.txt line 349",
-   "text": ".diff",
-   "under": "src/linguist/lib/linguist/languages.yml (registry lines)",
-   "via": "score-candidates.py (low confidence after escalation)",
-   "when": "2026-12-24"
-  }
- ],
  ".dot": [
   {
    "source": "batch-01.txt line 365",
@@ -107,13 +98,6 @@
    "source": "batch-01.txt line 367",
    "text": ".dpatch",
    "under": "src/linguist/lib/linguist/languages.yml (registry lines)",
-   "via": "score-candidates.py (low confidence after escalation)",
-   "when": "2026-12-24"
-  }
- ],
- ".efe": [
-  {
-   "source": "unknown",
    "via": "score-candidates.py (low confidence after escalation)",
    "when": "2026-12-24"
   }
@@ -178,15 +162,6 @@
    "when": "2026-12-24"
   }
  ],
- ".ma": [
-  {
-   "source": "batch-01.txt line 823",
-   "text": ".ma",
-   "under": "src/linguist/lib/linguist/languages.yml (registry lines)",
-   "via": "score-candidates.py (low confidence after escalation)",
-   "when": "2026-12-24"
-  }
- ],
  ".mdpolicy": [
   {
    "source": "batch-01.txt line 857",
@@ -196,46 +171,10 @@
    "when": "2026-12-24"
   }
  ],
- ".mermaid": [
-  {
-   "source": "batch-01.txt line 862",
-   "text": ".mermaid",
-   "under": "src/linguist/lib/linguist/languages.yml (registry lines)",
-   "via": "score-candidates.py (low confidence after escalation)",
-   "when": "2026-12-24"
-  }
- ],
- ".meta4": [
-  {
-   "source": "batch-01.txt line 864",
-   "text": ".meta4",
-   "under": "src/linguist/lib/linguist/languages.yml (registry lines)",
-   "via": "score-candidates.py (low confidence after escalation)",
-   "when": "2026-12-24"
-  }
- ],
- ".mmd": [
-  {
-   "source": "batch-01.txt line 892",
-   "text": ".mmd",
-   "under": "src/linguist/lib/linguist/languages.yml (registry lines)",
-   "via": "score-candidates.py (low confidence after escalation)",
-   "when": "2026-12-24"
-  }
- ],
  ".mpkg": [
   {
    "source": "model memory",
    "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
-   "when": "2026-12-24"
-  }
- ],
- ".msg": [
-  {
-   "source": "batch-01.txt line 913",
-   "text": ".msg",
-   "under": "src/linguist/lib/linguist/languages.yml (registry lines)",
-   "via": "score-candidates.py (low confidence after escalation)",
    "when": "2026-12-24"
   }
  ],
@@ -303,26 +242,10 @@
    "when": "2026-12-24"
   }
  ],
- ".pgm": [
-  {
-   "source": "unknown",
-   "via": "score-candidates.py (low confidence after escalation)",
-   "when": "2026-12-24"
-  }
- ],
  ".plantuml": [
   {
    "source": "batch-01.txt line 1069",
    "text": ".plantuml",
-   "under": "src/linguist/lib/linguist/languages.yml (registry lines)",
-   "via": "score-candidates.py (low confidence after escalation)",
-   "when": "2026-12-24"
-  }
- ],
- ".puml": [
-  {
-   "source": "batch-01.txt line 1129",
-   "text": ".puml",
    "under": "src/linguist/lib/linguist/languages.yml (registry lines)",
    "via": "score-candidates.py (low confidence after escalation)",
    "when": "2026-12-24"
@@ -353,27 +276,9 @@
    "when": "2026-12-24"
   }
  ],
- ".scrbl": [
-  {
-   "source": "batch-01.txt line 1267",
-   "text": ".scrbl",
-   "under": "src/linguist/lib/linguist/languages.yml (registry lines)",
-   "via": "score-candidates.py (low confidence after escalation)",
-   "when": "2026-12-24"
-  }
- ],
  ".sick": [
   {
    "source": "unknown",
-   "via": "score-candidates.py (low confidence after escalation)",
-   "when": "2026-12-24"
-  }
- ],
- ".svx": [
-  {
-   "source": "batch-01.txt line 1382",
-   "text": ".svx",
-   "under": "src/linguist/lib/linguist/languages.yml (registry lines)",
    "via": "score-candidates.py (low confidence after escalation)",
    "when": "2026-12-24"
   }
@@ -389,15 +294,6 @@
   {
    "source": "model memory",
    "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
-   "when": "2026-12-24"
-  }
- ],
- ".vbhtml": [
-  {
-   "source": "batch-02.txt line 94",
-   "text": ".vbhtml",
-   "under": "src/linguist/lib/linguist/languages.yml (registry lines)",
-   "via": "score-candidates.py (low confidence after escalation)",
    "when": "2026-12-24"
   }
  ],

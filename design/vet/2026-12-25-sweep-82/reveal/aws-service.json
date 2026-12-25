@@ -1,0 +1,117 @@
+{
+ "model": "claude-sonnet-5-6",
+ "input": "2eb7deb2997e06c3",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "objects_to": [
+    {
+     "answer": "Amazon Linux",
+     "why": "It's a Linux distribution you run on a service, not a service."
+    },
+    {
+     "answer": "AWS Deep Learning AMIs",
+     "why": "Prebuilt machine images for EC2, not a product I'd call a service."
+    },
+    {
+     "answer": "AWS Blockchain Templates",
+     "why": "Just deployment templates."
+    },
+    {
+     "answer": "Kiro",
+     "why": "An IDE from AWS, not an AWS service."
+    },
+    {
+     "answer": "Amazon Nova",
+     "why": "A family of AI models you use through Bedrock."
+    },
+    {
+     "answer": "Amazon Fulfillment Web Service",
+     "why": "That's Amazon's retail logistics API, not AWS."
+    },
+    {
+     "answer": "AWS Support",
+     "why": "A support plan, not a cloud product."
+    },
+    {
+     "answer": "AWS Snow Family",
+     "why": "A product category covering Snowball and Snowcone, not one service."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "Amazon Fulfillment Web Service",
+     "why": "Warehouse and shipping API from the retail side, not a cloud offering."
+    },
+    {
+     "answer": "Amazon Flexible Payments Service",
+     "why": "A payments product, which reads as Amazon commerce rather than cloud."
+    },
+    {
+     "answer": "Alexa Top Sites",
+     "why": "A web traffic ranking under the Alexa Internet brand, not cloud infrastructure."
+    },
+    {
+     "answer": "AWS Blockchain Templates",
+     "why": "Template files, not an offering in its own right."
+    },
+    {
+     "answer": "AWS Pricing Calculator",
+     "why": "A website for estimating costs."
+    },
+    {
+     "answer": "AWS Console Mobile Application",
+     "why": "A phone app for managing services, not a service."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "AWS Management Console",
+     "why": "It's the web interface to the services, not a service itself."
+    },
+    {
+     "answer": "AWS Console Mobile Application",
+     "why": "A client app."
+    },
+    {
+     "answer": "Amazon Linux",
+     "why": "An operating system, not a cloud service."
+    },
+    {
+     "answer": "Kiro",
+     "why": "A code editor, not a cloud service."
+    },
+    {
+     "answer": "Amazon Nova",
+     "why": "An AI model, not a service."
+    },
+    {
+     "answer": "AWS Pricing Calculator",
+     "why": "A cost estimating tool."
+    },
+    {
+     "answer": "AWS Support",
+     "why": "Customer help, not compute, storage or a database."
+    },
+    {
+     "answer": "Amazon Fulfillment Web Service",
+     "why": "Sounds like Amazon's shipping business, not its cloud."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [],
+   "bothered": "none"
+  }
+ ]
+}

@@ -1,0 +1,62 @@
+{
+ "prompt": "Name an Apple framework",
+ "model": "claude-sonnet-5-6",
+ "input": "4e1911b024dd571f",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Name any framework Apple ships in its SDKs for building apps on iOS or macOS, things you would `import`, and not third-party or web frameworks.",
+   "answers": [
+    "SwiftUI",
+    "UIKit",
+    "Foundation",
+    "CoreData",
+    "AppKit",
+    "Combine"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Name an Apple system framework, leaning toward the lower-level ones for drivers, graphics, compute and hardware access rather than the UI kits.",
+   "answers": [
+    "IOKit",
+    "CoreFoundation",
+    "Metal",
+    "Accelerate",
+    "DriverKit",
+    "Hypervisor"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Name a software framework made by Apple for developers, recalling the famous ones and possibly stretching to older layers like Cocoa.",
+   "answers": [
+    "Cocoa",
+    "SwiftUI",
+    "UIKit",
+    "Core Data",
+    "Metal",
+    "Core ML"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name some Apple developer tech or toolkit heard about in keynotes and game news, with a fuzzy line between frameworks, languages and features.",
+   "answers": [
+    "Metal",
+    "ARKit",
+    "SwiftUI",
+    "HealthKit",
+    "CarPlay",
+    "Game Porting Toolkit"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Any Apple developer technology, loosely including languages and tools such as Swift, Objective-C or Xcode.",
+  "Only public frameworks importable from the current SDKs, excluding private and deprecated ones such as Carbon or QuickTime.",
+  "Any Apple framework past or present, including legacy and private ones such as Carbon, OpenDoc or SpringBoardServices.",
+  "Umbrella layers or environments such as Cocoa, Cocoa Touch or Core Services counted as frameworks alongside individual ones.",
+  "Open-source projects from Apple that are called frameworks but are not SDK frameworks, such as WebKit, ResearchKit or MLX."
+ ]
+}

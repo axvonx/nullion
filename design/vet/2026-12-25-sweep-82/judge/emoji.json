@@ -1,0 +1,40 @@
+{
+ "model": "claude-sonnet-5-6",
+ "input": "5b09dd2ba75c5e48",
+ "rejected": [
+  {
+   "guess": "smiley face",
+   "verdict": "bank-gap",
+   "why": "It is a very common everyday name for a smiling emoji and the scope allows common aliases, so it should map to one entry such as slightly smiling face or smiling face."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "matches",
+   "note": "Any standard Unicode emoji, by name or shortcode."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "matches",
+   "note": "Any emoji by description; the lean toward chat and commit favourites does not limit membership."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "matches",
+   "note": "Any one emoji by Unicode name, any category."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "matches",
+   "note": "Any phone or Discord emoji, nicknames included, with no custom emotes evident in the guesses or reveal."
+  }
+ ],
+ "surprises": [],
+ "clarity": 0,
+ "issue": "",
+ "reword": null,
+ "sourcing": "enumerable",
+ "sourcing_why": "The Unicode emoji data files and CLDR short names define every member.",
+ "structure": "fine"
+}

@@ -1,0 +1,60 @@
+{
+ "prompt": "Name a GUI widget",
+ "model": "claude-sonnet-5-6",
+ "input": "83a6e70acc3a513d",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Name any UI control or component from a toolkit or HTML/framework library, counting containers and fancier components as widgets too.",
+   "answers": [
+    "button",
+    "checkbox",
+    "dropdown",
+    "text input",
+    "slider",
+    "radio button"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Name a classic desktop toolkit control of the Qt, GTK or Win32 kind, the basic interactive elements on a screen or panel.",
+   "answers": [
+    "button",
+    "label",
+    "checkbox",
+    "slider",
+    "text box",
+    "progress bar"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Name a standard WIMP or toolkit widget as listed in an HCI or Java/Tkinter chapter, including windows, menus and other containers.",
+   "answers": [
+    "button",
+    "scrollbar",
+    "menu",
+    "text field",
+    "checkbox",
+    "listbox"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name something you click or adjust in a settings menu, though \"widget\" may also make them think of phone or desktop widgets like a clock or weather tile.",
+   "answers": [
+    "button",
+    "slider",
+    "checkbox",
+    "drop down menu",
+    "scroll bar",
+    "clock"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Home-screen or desktop mini-apps (clock, weather, calendar, battery, as on Android, iOS or Windows gadgets).",
+  "Embeddable web page widgets (chat bubble, social feed, weather box, comment section).",
+  "Name a specific widget by its toolkit class name (QPushButton, GtkEntry, TextView, RecyclerView)."
+ ]
+}

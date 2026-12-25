@@ -1,0 +1,86 @@
+{
+ "model": "claude-sonnet-5-6",
+ "input": "c00226805ad50e84",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "objects_to": [
+    {
+     "answer": "iWork",
+     "why": "It's a suite name, not an application, and it was originally sold separately."
+    },
+    {
+     "answer": "iLife",
+     "why": "It's a bundle of apps, not an app itself."
+    },
+    {
+     "answer": "Control Panel",
+     "why": "It's a generic kind of settings module (or the Windows thing), not a specific Mac application."
+    },
+    {
+     "answer": "Dashboard",
+     "why": "It was a system feature hosting widgets more than an application."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "iWork",
+     "why": "A product suite, not a piece of software in the base install, and long a paid add-on."
+    },
+    {
+     "answer": "iLife",
+     "why": "A marketing bundle, not a program."
+    },
+    {
+     "answer": "Control Panel",
+     "why": "A category of settings modules, not one named program."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "iWork",
+     "why": "It's a collection of applications, not an application."
+    },
+    {
+     "answer": "iLife",
+     "why": "It's a collection of applications, not an application."
+    },
+    {
+     "answer": "Control Panel",
+     "why": "That sounds like Windows or a generic settings component, not a Mac app."
+    },
+    {
+     "answer": "Dashboard",
+     "why": "It reads as a macOS feature or screen rather than a program."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "iWork",
+     "why": "That's the name of the office package, not an app, and you used to have to buy it."
+    },
+    {
+     "answer": "iLife",
+     "why": "That's the name of a bundle, not an app you could open."
+    },
+    {
+     "answer": "Control Panel",
+     "why": "That's a settings bit, or a Windows thing, not an app."
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

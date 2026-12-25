@@ -1,0 +1,47 @@
+{
+ "model": "claude-sonnet-5-6",
+ "input": "8005e11ea02da76a",
+ "rejected": [],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "narrower",
+   "note": "Reads it as keys on a standard computer keyboard, so teletype, keypunch and mainframe keys feel outside it."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "narrower",
+   "note": "Limits it to PC keyboards, including legacy PC keys, while the scope covers every platform."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "matches",
+   "note": "Any key on a computer keyboard."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "narrower",
+   "note": "Thinks of keys on their own PC keyboard."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "Sun Props",
+   "objection": "PC-keyboard reader: that's a Sun workstation key, not a PC key."
+  },
+  {
+   "answer": "PA1",
+   "objection": "PC-keyboard reader: that's a mainframe terminal key, not a PC key."
+  },
+  {
+   "answer": "FIGS",
+   "objection": "Standard-computer-keyboard reader: that's a teletype shift key, not a computer keyboard key."
+  }
+ ],
+ "clarity": 1,
+ "issue": "Some players assume a PC or standard keyboard and balk at workstation, terminal and teletype keys, though these are still keyboard keys (separately, the bank's group entries \"Arrow keys\" and \"Function key\" are not single keys).",
+ "reword": null,
+ "sourcing": "curated",
+ "sourcing_why": "USB HID, X11 keysyms and OS key tables list many keys, but historical and platform-specific keys must be assembled from many hardware sources.",
+ "structure": "fine"
+}

@@ -1,0 +1,55 @@
+{
+ "model": "claude-sonnet-5-6",
+ "input": "d42e18edfd9c0c87",
+ "rejected": [],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "narrower",
+   "note": "Takes 'address' as a single literal address, so CIDR blocks and default-route notation do not count."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "narrower",
+   "note": "Accepts special, broadcast and IPv6 addresses, but not prefixes or network blocks."
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Takes 'IP' as mainly IPv4, so IPv6 entries feel foreign, although the prompt does not limit the version."
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist",
+   "relation": "narrower",
+   "note": "Takes it as a single address you would type into a router, DNS or server field, not a range."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "192.168.0.0/16",
+   "objection": "All four types can see this as a range; the developer, engineer and gamer say it is not an address."
+  },
+  {
+   "answer": "10.0.0.0/8",
+   "objection": "Developer: a whole private range is not one IP."
+  },
+  {
+   "answer": "0.0.0.0/0",
+   "objection": "Developer and gamer: this is a default route or routing rule, not an address."
+  },
+  {
+   "answer": "64:ff9b::/96",
+   "objection": "Engineer: a translation prefix is not an address until a host is embedded in it."
+  },
+  {
+   "answer": "ff00::/8",
+   "objection": "Gamer: a multicast prefix is not an IP anyone enters."
+  }
+ ],
+ "clarity": 2,
+ "issue": "The prompt asks for an IP address, but the bank also counts CIDR blocks and prefixes, which players see as ranges rather than addresses.",
+ "reword": "Name a well-known IP address (reserved ranges count)",
+ "sourcing": "curated",
+ "sourcing_why": "IANA registries list the reserved blocks, but resolvers, router and tool defaults, and what counts as well known must be assembled from many vendor and project sources.",
+ "structure": "fine"
+}

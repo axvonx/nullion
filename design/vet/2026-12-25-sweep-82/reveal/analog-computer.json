@@ -1,0 +1,146 @@
+{
+ "model": "claude-sonnet-5-6",
+ "input": "0e7bbbd31d68575d",
+ "players": [
+  {
+   "who": "web or app developer",
+   "objects_to": [
+    {
+     "answer": "Turing Tumble",
+     "why": "It's a recent educational toy, not an old or historical machine."
+    },
+    {
+     "answer": "Pace count beads",
+     "why": "It's just a string of beads for keeping a tally; nothing gets computed."
+    },
+    {
+     "answer": "Forbes Log",
+     "why": "It's a ship's speed-measuring instrument, not a computing device."
+    },
+    {
+     "answer": "Armillary sphere",
+     "why": "It reads as a model of the sky or a decoration, not something that computes."
+    },
+    {
+     "answer": "Drift Sight",
+     "why": "It sounds like an aiming or viewing sight, not a calculator."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "Turing Tumble",
+     "why": "A marble-driven digital logic toy is neither an analog computer nor a calculator."
+    },
+    {
+     "answer": "Dr. Nim",
+     "why": "A game-playing toy with discrete flip-flops, not analog or a calculator."
+    },
+    {
+     "answer": "Matchbox Educable Noughts and Crosses Engine",
+     "why": "It's a machine-learning demonstration made of matchboxes and beads, not a calculating device."
+    },
+    {
+     "answer": "Digi-Comp II",
+     "why": "It's a digital marble logic toy. It can do arithmetic, but it's a stretch as a calculator."
+    },
+    {
+     "answer": "Pace count beads",
+     "why": "A manual tally aid with no calculating mechanism."
+    },
+    {
+     "answer": "Forbes Log",
+     "why": "It's a speed sensor; it measures and doesn't compute a solution."
+    },
+    {
+     "answer": "Armillary sphere",
+     "why": "An observational or demonstration instrument, not a computer."
+    },
+    {
+     "answer": "Drift Sight",
+     "why": "An optical measuring sight; the computing happens elsewhere."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "Turing Tumble",
+     "why": "It's a modern toy from long after electronic computers, not history of computing."
+    },
+    {
+     "answer": "Digi-Comp I",
+     "why": "A 1960s educational toy made in the electronic computer era."
+    },
+    {
+     "answer": "Digi-Comp II",
+     "why": "Another 1960s teaching toy, not a predecessor of electronic computers."
+    },
+    {
+     "answer": "Dr. Nim",
+     "why": "A 1960s game toy, not a pre-electronic computing device."
+    },
+    {
+     "answer": "Heathkit EC-1",
+     "why": "It's an electronic computer kit from around 1960."
+    },
+    {
+     "answer": "EAI PACE",
+     "why": "An electronic analog computer from the digital era, not a pre-electronic device."
+    },
+    {
+     "answer": "Pace count beads",
+     "why": "Counting steps on a cord isn't a computing device from the textbook."
+    },
+    {
+     "answer": "Forbes Log",
+     "why": "A nautical speed instrument, not part of computing history."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist",
+   "objects_to": [
+    {
+     "answer": "Heathkit EC-1",
+     "why": "It's an electronic vacuum-tube kit, neither hand-cranked nor non-electronic."
+    },
+    {
+     "answer": "EAI PACE",
+     "why": "A big electronic analog computer, not a mechanical gadget."
+    },
+    {
+     "answer": "Boeing B-29 Central Fire Control System",
+     "why": "An aircraft gun-control system with electrics, not a calculating gadget."
+    },
+    {
+     "answer": "Strasbourg astronomical clock",
+     "why": "It's a huge cathedral clock, not a calculating gadget."
+    },
+    {
+     "answer": "Su Song's astronomical clock tower",
+     "why": "A whole clock tower is a building-sized timepiece, not a calculator."
+    },
+    {
+     "answer": "Armillary sphere",
+     "why": "Looks like a globe-style sky model; it doesn't calculate."
+    },
+    {
+     "answer": "Forbes Log",
+     "why": "It measures a ship's speed rather than calculating anything."
+    },
+    {
+     "answer": "Pace count beads",
+     "why": "Just beads for counting steps, not a calculating gadget."
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

@@ -1,0 +1,62 @@
+{
+ "prompt": "Name an enterprise identity, directory or single sign-on software product or service (not a protocol)",
+ "model": "claude-sonnet-5-6",
+ "input": "9869e6a6648e1c00",
+ "players": [
+  {
+   "who": "web or app developer",
+   "reads_as": "Name a product or service my company or app would use for logins and SSO, including customer-auth services like Auth0 as well as workforce directories, but not SAML or OAuth.",
+   "answers": [
+    "okta",
+    "auth0",
+    "azure ad",
+    "keycloak",
+    "cognito",
+    "google workspace"
+   ]
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "reads_as": "Name the thing IT runs that holds user accounts and lets you log in once, mostly directory servers, not LDAP or Kerberos themselves.",
+   "answers": [
+    "active directory",
+    "openldap",
+    "freeipa",
+    "okta",
+    "entra id",
+    "edirectory"
+   ]
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "reads_as": "Name a piece of software that manages identities or provides single sign-on for an organisation, excluding protocols such as LDAP, Kerberos and SAML.",
+   "answers": [
+    "Active Directory",
+    "OpenLDAP",
+    "Okta",
+    "Keycloak",
+    "Azure AD",
+    "Shibboleth"
+   ]
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist",
+   "reads_as": "Name the work or school login system, or any 'sign in once' service, though I might wonder whether 'Sign in with Google' counts.",
+   "answers": [
+    "active directory",
+    "okta",
+    "google",
+    "microsoft",
+    "duo",
+    "onelogin"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Consumer social login buttons (Sign in with Google, Apple, Facebook, Steam) count as single sign-on services.",
+  "Broader identity and access management, including MFA tools (Duo, RSA SecurID), privileged access (CyberArk) and identity governance (SailPoint).",
+  "Customer or developer authentication services (Auth0, Cognito, Firebase Auth, Clerk) count, not just workforce products.",
+  "Password managers with business SSO features (LastPass, 1Password) count.",
+  "Narrowly, only directory servers (Active Directory, OpenLDAP, 389 Directory Server), read from 'directory'."
+ ]
+}

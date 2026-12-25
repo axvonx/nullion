@@ -1,0 +1,63 @@
+{
+ "prompt": "Name a file that ships with Windows or MS-DOS (a core system file such as a DLL, EXE, driver, boot or config file)",
+ "model": "claude-sonnet-5-6",
+ "input": "c107be1cc09c48f2",
+ "players": [
+  {
+   "who": "web or app developer",
+   "reads_as": "Name any recognisable file that comes with Windows or DOS, mostly the famous system files and executables I've seen in errors or the terminal, and I wouldn't count third-party things.",
+   "answers": [
+    "kernel32.dll",
+    "cmd.exe",
+    "explorer.exe",
+    "hosts",
+    "notepad.exe",
+    "autoexec.bat"
+   ]
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "reads_as": "Name an OS-supplied low-level file, so I lean towards kernel, boot, driver and DOS config files rather than bundled apps.",
+   "answers": [
+    "ntoskrnl.exe",
+    "hal.dll",
+    "io.sys",
+    "config.sys",
+    "bootmgr",
+    "ntdll.dll"
+   ]
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "reads_as": "Name a specific file that is part of Windows or MS-DOS, preferably one with a full name and extension that sounds like a core system component.",
+   "answers": [
+    "kernel32.dll",
+    "autoexec.bat",
+    "config.sys",
+    "command.com",
+    "ntoskrnl.exe",
+    "user32.dll"
+   ]
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist",
+   "reads_as": "Name any file in the Windows folder or from old DOS that I know from Task Manager, crash screens or tweaking guides, including built-in programs.",
+   "answers": [
+    "system32",
+    "explorer.exe",
+    "svchost.exe",
+    "d3d11.dll",
+    "pagefile.sys",
+    "regedit"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Any file at all included with Windows, including bundled apps, games, wallpapers, sounds and fonts (e.g. sol.exe, bliss.bmp, tada.wav).",
+  "Only core OS files such as kernel, boot, driver and config files, excluding bundled utilities like notepad.exe.",
+  "A command name counts as a file, so DOS commands (dir, format, edit) or tools like ping and ipconfig are valid, even though some are internal to command.com.",
+  "A file that Windows creates at run or install time counts as shipping with it (pagefile.sys, hiberfil.sys, registry hives, NTUSER.DAT).",
+  "A folder or system location counts as an answer (System32, WinSxS, Registry).",
+  "A file type or extension is enough (.dll, .sys, .ini) rather than a specific filename."
+ ]
+}

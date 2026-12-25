@@ -74,6 +74,18 @@
    "why": "Real FidoNet mail transfer protocol; legacy mail transport, comparable to UUCP mail"
   }
  ],
+ "Blacklist": [
+  {
+   "first_why": "Blacklisting is a real anti-spam technique, but generic; owner should decide.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 0/1; flagged (rejected): Blacklist (Generic access-control/filtering term rather than a named email standard or scheme; the email-specific form is DNSBL (DNS blacklist). The only evidence is model memory and a general 'Blacklisting' article.)",
+   "verdict": "reject",
+   "when": "2026-12-25 13:14 UTC",
+   "why": "the precision check: Generic access-control/filtering term rather than a named email standard or scheme; the email-specific form is DNSBL (DNS blacklist). The only evidence is model memory and a general 'Blacklisting' article."
+  }
+ ],
  "CHUNKING": [
   {
    "outcome": "accepted",

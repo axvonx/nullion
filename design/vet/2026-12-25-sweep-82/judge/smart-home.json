@@ -1,0 +1,55 @@
+{
+ "model": "claude-sonnet-5-6",
+ "input": "a0d508348245884e",
+ "rejected": [],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "narrower",
+   "note": "Consumer products, hubs and software platforms; objects to bare protocols, networks and non-control gadgets."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "matches",
+   "note": "Includes protocols, hubs and hobby firmware, while noting the wording strictly does not cover them."
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Mostly consumer IoT products and ecosystems; leaves out protocols, DIY software and commercial-install gear."
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist",
+   "relation": "narrower",
+   "note": "Gadgets and the apps or assistants that control them, not wireless protocols."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "Zigbee",
+   "objection": "Gamer: it is the radio language gadgets use, not a gadget or app."
+  },
+  {
+   "answer": "Z-Wave",
+   "objection": "Gamer: a wireless protocol, not a gadget or the app that controls one."
+  },
+  {
+   "answer": "Thread",
+   "objection": "Gamer: a network protocol, not a device or assistant."
+  },
+  {
+   "answer": "European Home Systems Protocol",
+   "objection": "CS student and gamer: a communication standard, not a product."
+  },
+  {
+   "answer": "OpenTherm",
+   "objection": "Web developer and gamer: a heating signalling protocol, not a consumer product or platform."
+  }
+ ],
+ "clarity": 2,
+ "issue": "The prompt says \"device or platform\" but the bank also counts protocols and standards, which three of the four players saw as not belonging.",
+ "reword": "Name a smart home device, platform or protocol",
+ "sourcing": "curated",
+ "sourcing_why": "The members are real named products, platforms and standards, but no single registry covers them, so they must be assembled from integration lists, wikis and vendor sources.",
+ "structure": "fine"
+}

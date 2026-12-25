@@ -1,0 +1,62 @@
+{
+ "prompt": "Name a C++ standard library component",
+ "model": "claude-sonnet-5-6",
+ "input": "c4fa0659d1fbd25c",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Name anything that ships with standard C++, mostly the STL containers and utilities they half-remember from school or a little native work, not language keywords or third-party libraries.",
+   "answers": [
+    "vector",
+    "string",
+    "map",
+    "cout",
+    "sort",
+    "unordered_map"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Name any facility in the std namespace or its headers, including classes, templates, algorithms and concurrency primitives, probably showing off beyond the basic containers.",
+   "answers": [
+    "std::vector",
+    "std::array",
+    "unique_ptr",
+    "std::atomic",
+    "span",
+    "std::mutex"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Name an STL item, likely thinking first of data structures and algorithms as the textbook's categories of containers, iterators and algorithms.",
+   "answers": [
+    "vector",
+    "stack",
+    "queue",
+    "map",
+    "set",
+    "iterator"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name something that comes built into C++, which they vaguely take to mean a library or command seen in a hello-world snippet or modding code.",
+   "answers": [
+    "iostream",
+    "cout",
+    "cin",
+    "string",
+    "math",
+    "stdio"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Name a header of the standard library (<vector>, <algorithm>, <iostream>), not the things declared inside it.",
+  "Name a broad part or sub-library (containers, algorithms, iterators, I/O streams, STL, threading support) rather than a specific class or function.",
+  "Name only STL items (containers, iterators, algorithms, functors), excluding streams, strings, threads and the C library.",
+  "Count C library facilities inherited by C++ (printf, malloc, <cstring>) as standard library components.",
+  "Name a standard library implementation (libstdc++, libc++, MSVC STL) as a 'standard library'."
+ ]
+}

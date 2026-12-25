@@ -1102,3 +1102,15 @@ Bit Flip:
 | precision | done | 8 |
 | search | done | 7 |
 | report | running |  |
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-12-25 13:19 UTC (Sonnet; its 7 unsure to Opus, which answered 4; precision check 9/10; flagged (rejected): SysWOW64\drivers (Memory only; a path variant of the 'drivers' folder name, not a distinct answer.))
+
+- Accepted into their suggested tiers as (auto), no source names them (106): 3D Maze.scr, NotoSansHK-VF.ttf, NotoSerifHK-VF.ttf, NotoSansJP-VF.ttf, NotoSerifJP-VF.ttf, NotoSansKR-VF.ttf, NotoSerifKR-VF.ttf, NotoSansSC-VF.ttf, NotoSerifSC-VF.ttf, NotoSansTC-VF.ttf, NotoSerifTC-VF.ttf, SansSerifCollection.ttf, sihost.exe, taskhostw.exe, fontdrvhost.exe, RuntimeBroker.exe, WmiPrvSE.exe, audiodg.exe, LsaIso.exe, smartscreen.exe, ntfs.sys, d3d9.dll, ntkrnlmp.exe, tcpip.sys, win32kfull.sys, ci.dll, storport.sys, ndis.sys, fltMgr.sys, clfs.sys, amsi.dll, WdFilter.sys, dxgkrnl.sys, win32u.dll, BCD, bootmgfw.efi, bootstat.dat, memtest.exe, bootvid.dll, boot.sdi, winpeshl.exe, BOOTNXT, DOSSHELL.EXE, DOSX.EXE, SAM, UsrClass.dat, networks, Amcache.hve, BBI, control.ini, MEMORY.DMP, System.evtx, Application.evtx, Security.evtx, WIN386.SWP, $Recycle.Bin, $UsnJrnl, IconCache.db, $Bitmap, $MFTMirr, $AttrDef, $UpCase, setuperr.log, setupact.log, WindowsUpdate.log, Minidump, ntuser.dat.LOG1, drivers.cab, BOOTSECT.BAK, bootsqm.dat, Prefetch, drivers, Documents and Settings, SoftwareDistribution, DriverStore, Logs, CatRoot, Windows.old, Tasks, WindowsApps, Roaming, LocalLow, Bliss.bmp, tada.wav, chimes.wav, ding.wav, chord.wav, notify.wav, Windows Logon Sound.wav, Windows Error.wav, Windows Ding.wav, Azul.jpg, img0.jpg, cga40woa.fon, Clouds.bmp, Setup.bmp, Zapotec.bmp, Winnt.bmp, Arcade.bmp, The Microsoft Sound.wav, Windows Shutdown.wav, Windows XP Startup.wav, aero_arrow.cur, tahomabd.ttf, Report.wer, d3d11.dll.
+- Folded into an existing answer as an alias (2): Sysnative -> System32, Prefetch files -> Prefetch.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/windows-system-file.md: 4.
+- Left for you in the Inbox: 3 (3 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

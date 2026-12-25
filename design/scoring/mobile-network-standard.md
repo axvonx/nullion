@@ -6,11 +6,11 @@
 |---|---|---|---|
 | off-by-one | 6 (7%) | 6 | 0 |
 | npe | 14 (17%) | 14 | 0 |
-| leak | 1 (1%) | 5 | 0 |
-| race | 3 (4%) | 11 | 0 |
-| heisenbug | 60 (71%) | 48 | 0 |
+| leak | 1 (1%) | 1 | 0 |
+| race | 3 (4%) | 3 | 0 |
+| heisenbug | 60 (71%) | 60 | 0 |
 
-Same tier as today: 72/84 (86%).
+Same tier as today: 84/84 (100%).
 
 ## Off-by-one (6)
 
@@ -30,6 +30,6 @@ HSDPA 1.9 [0c 12q 0f 0s 0p], NB-IoT 1.6 [1669c 17q 0f 0s 0p], GSM-R 0.5 [1658c 0
 
 ## Heisenbug (60)
 
-2.75G 1.9 [0c 0q 0f 0s 0p], 3.9G 1.9 [0c 0q 0f 0s 0p], TD-LTE 1.8 [0c 0q 0f 0s 0p], EV-DO 1.8 [647c 0q 0f 0s 0p], 5G NSA 1.7 [0c 0q 0f 0s 0p], CDMA2000 1.6 [1347c 0q 0f 0s 0p], HSPA+ 1.6 [0c 0q 0f 0s 0p], CDMA2000 1x 1.5 [0c 0q 0f 0s 0p], HSUPA 1.5 [0c 0q 0f 0s 0p], LTE-M 1.3 [1052c 0q 0f 0s 0p], cdmaOne 1.2 [778c 0q 0f 0s 0p], 1.5G 1.2 [0c 0q 0f 0s 0p], DC-HSPA+ 1.2 [0c 0q 0f 0s 0p], AMPS 1.2 [0c 0q 0f 0s 0p], 5G-Advanced 1.0 [0c 0q 0f 0s 0p], 1xEV-DV 1.0 [0c 0q 0f 0s 0p], 3.75G 1.0 [0c 0q 0f 0s 0p], B-Netz 0.9 [31c 0q 0f 0s 0p], LTE-Advanced Pro 0.9 [0c 0q 0f 0s 0p], iDEN 0.8 [0c 0q 0f 0s 0p], TACS 0.8 [0c 0q 0f 0s 0p], Radiocom 2000 0.8 [92c 0q 0f 0s 0p], D-AMPS 0.7 [0c 0q 0f 0s 0p], 5G RedCap 0.7 [0c 0q 0f 0s 0p], CSD 0.7 [0c 0q 0f 0s 0p], WiMAX 2 0.7 [0c 0q 0f 0s 0p], NMT 0.7 [790c 0q 0f 0s 0p], RTMI 0.7 [36c 0q 0f 0s 0p], AMR radiotelephone network 0.7 [0c 0q 0f 0s 0p], C-V2X 0.7 [0c 0q 0f 0s 0p], DataTAC 0.6 [186c 0q 0f 0s 0p], CDMA2000 1X Advanced 0.6 [0c 0q 0f 0s 0p], Mobitex 0.6 [464c 0q 0f 0s 0p], UMTS-TDD 0.6 [0c 0q 0f 0s 0p], TD-SCDMA 0.6 [0c 0q 0f 0s 0p], MTD 0.6 [56c 0q 0f 0s 0p], Hicap 0.6 [40c 0q 0f 0s 0p], C-Netz 0.6 [131c 0q 0f 0s 0p], OLT 0.6 [38c 0q 0f 0s 0p], EC-GSM-IoT 0.5 [0c 0q 0f 0s 0p], PDC 0.5 [147c 0q 0f 0s 0p], 0G 0.5 [0c 0q 0f 0s 0p], TD-CDMA 0.5 [0c 0q 0f 0s 0p], NAMPS 0.5 [0c 0q 0f 0s 0p], HSCSD 0.5 [0c 0q 0f 0s 0p], WiBro 0.5 [79c 0q 0f 0s 0p], PHS 0.5 [0c 0q 0f 0s 0p], LTE-R 0.5 [0c 0q 0f 0s 0p], RTMS 0.4 [0c 0q 0f 0s 0p], UMB 0.4 [0c 0q 0f 0s 0p], iBurst 0.4 [0c 0q 0f 0s 0p], MulteFire 0.4 [17c 0q 0f 0s 0p], CDPD 0.3 [0c 0q 3f 0s 0p], ETACS 0.3 [0c 0q 0f 0s 0p], JTACS 0.3 [0c 0q 0f 0s 0p], Autoradiopuhelin 0.3 [30c 0q 0f 0s 0p], Flash-OFDM 0.2 [0c 0q 0f 0s 0p], FRMCS 0.2 [896c 0q 0f 0s 0p], Altai 0.1 [0c 0q 0f 0s 0p], XGP 0.0* [0c 0q 0f 0s 0p]
+2.75G 1.9 [0c 0q 0f 0s 0p], 3.9G 1.9 [0c 0q 0f 0s 0p], TD-LTE 1.8 [0c 0q 0f 0s 0p], EV-DO 1.8 [647c 0q 0f 0s 0p], 5G NSA 1.7 [0c 0q 0f 0s 0p], CDMA2000 1.6 [1347c 0q 0f 0s 0p], HSPA+ 1.6 [0c 0q 0f 0s 0p], CDMA2000 1x 1.5 [0c 0q 0f 0s 0p], HSUPA 1.5 [0c 0q 0f 0s 0p], LTE-M 1.3 [1052c 0q 0f 0s 0p], cdmaOne 1.2 [778c 0q 0f 0s 0p], 1.5G 1.2 [0c 0q 0f 0s 0p], DC-HSPA+ 1.2 [0c 0q 0f 0s 0p], AMPS 1.2 [0c 0q 0f 0s 0p], 5G-Advanced 1.0 [0c 0q 0f 0s 0p], 1xEV-DV 1.0 [0c 0q 0f 0s 0p], 3.75G 1.0 [0c 0q 0f 0s 0p], B-Netz 0.9 [31c 0q 0f 0s 0p], LTE-Advanced Pro 0.9 [0c 0q 0f 0s 0p], iDEN 0.8 [0c 0q 0f 0s 0p], TACS 0.8 [0c 0q 0f 0s 0p], Radiocom 2000 0.8 [92c 0q 0f 0s 0p], D-AMPS 0.7 [0c 0q 0f 0s 0p], WiMAX 2 0.7 [0c 0q 0f 0s 0p], 5G RedCap 0.7 [0c 0q 0f 0s 0p], CSD 0.7 [0c 0q 0f 0s 0p], NMT 0.7 [790c 0q 0f 0s 0p], RTMI 0.7 [36c 0q 0f 0s 0p], AMR radiotelephone network 0.7 [0c 0q 0f 0s 0p], C-V2X 0.7 [0c 0q 0f 0s 0p], DataTAC 0.6 [186c 0q 0f 0s 0p], CDMA2000 1X Advanced 0.6 [0c 0q 0f 0s 0p], Mobitex 0.6 [464c 0q 0f 0s 0p], UMTS-TDD 0.6 [0c 0q 0f 0s 0p], TD-SCDMA 0.6 [0c 0q 0f 0s 0p], MTD 0.6 [56c 0q 0f 0s 0p], Hicap 0.6 [40c 0q 0f 0s 0p], C-Netz 0.6 [131c 0q 0f 0s 0p], OLT 0.6 [38c 0q 0f 0s 0p], EC-GSM-IoT 0.5 [0c 0q 0f 0s 0p], PDC 0.5 [147c 0q 0f 0s 0p], 0G 0.5 [0c 0q 0f 0s 0p], NAMPS 0.5 [0c 0q 0f 0s 0p], TD-CDMA 0.5 [0c 0q 0f 0s 0p], HSCSD 0.5 [0c 0q 0f 0s 0p], WiBro 0.5 [79c 0q 0f 0s 0p], PHS 0.5 [0c 0q 0f 0s 0p], LTE-R 0.5 [0c 0q 0f 0s 0p], RTMS 0.4 [0c 0q 0f 0s 0p], UMB 0.4 [0c 0q 0f 0s 0p], iBurst 0.4 [0c 0q 0f 0s 0p], MulteFire 0.4 [17c 0q 0f 0s 0p], CDPD 0.3 [0c 0q 3f 0s 0p], ETACS 0.3 [0c 0q 0f 0s 0p], JTACS 0.3 [0c 0q 0f 0s 0p], Autoradiopuhelin 0.3 [30c 0q 0f 0s 0p], Flash-OFDM 0.2 [0c 0q 0f 0s 0p], FRMCS 0.2 [896c 0q 0f 0s 0p], Altai 0.1 [0c 0q 0f 0s 0p], XGP 0.0* [0c 0q 0f 0s 0p]
 
 `*` = Haiku's level (Jev's confidence was low); `^` = lifted into Null pointer exception by evidence {'clicks': 30000, 'se': 1000, 'stars': 20000}. [clicks/month, Stack Exchange questions, distro families, GitHub stars, Hacker News people]

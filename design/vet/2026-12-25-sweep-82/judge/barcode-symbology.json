@@ -1,0 +1,61 @@
+{
+ "model": "claude-sonnet-5-6",
+ "input": "45d63d2012407db2",
+ "rejected": [
+  {
+   "guess": "isbn",
+   "verdict": "scope-out",
+   "why": "People commonly call the barcode on a book an ISBN barcode, but the scope treats ISBN as a numbering system carried by EAN-13. The scope's sub-kinds line listing ISBN-13 as EAN usage also leaves this ambiguous, and an alias or nudge toward EAN would avoid the cheated feeling."
+  }
+ ],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "narrower",
+   "note": "Means data-carrying symbologies, so objects to ARTag, ArUco, RUNE-Tag, Flattermarken and other film, document or mail control marks."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "narrower",
+   "note": "Means symbologies a barcode scanner decodes, so objects to ARTag, ArUco, AprilTag, RUNE-Tag, Flattermarken and Cauzin Softstrip."
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Means barcode standards, so objects to fiducials, Flattermarken, Cauzin Softstrip and DataGlyph, but also loosely tries ISBN."
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist",
+   "relation": "wider",
+   "note": "Counts identifiers such as ISBN as scannable code types, and mildly doubts Flattermarken and Cauzin Softstrip."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "ArUco",
+   "objection": "A camera pose-tracking fiducial, not a barcode type (developer, engineer, student)."
+  },
+  {
+   "answer": "ARTag",
+   "objection": "An augmented reality marker, not a barcode symbology (developer, engineer, student)."
+  },
+  {
+   "answer": "AprilTag",
+   "objection": "A robotics localisation fiducial that scanners do not list (engineer, student)."
+  },
+  {
+   "answer": "Flattermarken",
+   "objection": "Bindery collation marks that encode no data (all four players)."
+  },
+  {
+   "answer": "Cauzin Softstrip",
+   "objection": "A paper storage format for loading software, not a barcode type (engineer, student, gamer)."
+  }
+ ],
+ "clarity": 2,
+ "issue": "Players may have ISBN rejected despite calling it a barcode, and the reveal includes fiducial markers and control marks that several do not consider barcode types.",
+ "reword": "Name a barcode symbology (1D or 2D)",
+ "sourcing": "curated",
+ "sourcing_why": "ISO, GS1, postal and library lists such as Zint cover many members, but no single registry covers the historical and proprietary ones.",
+ "structure": "fine"
+}

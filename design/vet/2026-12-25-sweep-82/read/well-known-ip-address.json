@@ -1,0 +1,63 @@
+{
+ "prompt": "Name a well-known IP address",
+ "model": "claude-sonnet-5-6",
+ "input": "035fc068116ad5ae",
+ "players": [
+  {
+   "who": "web or app developer",
+   "reads_as": "Name any IP address a developer would recognise, mostly loopback, private defaults and public DNS resolvers, typed as literal addresses.",
+   "answers": [
+    "127.0.0.1",
+    "0.0.0.0",
+    "8.8.8.8",
+    "192.168.1.1",
+    "1.1.1.1",
+    "169.254.169.254"
+   ]
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "reads_as": "Name an address with a special or conventional meaning, including reserved, broadcast and factory-default ones, and possibly IPv6.",
+   "answers": [
+    "127.0.0.1",
+    "192.168.0.1",
+    "255.255.255.255",
+    "0.0.0.0",
+    "192.168.4.1",
+    "::1"
+   ]
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "reads_as": "Name a famous or reserved IPv4 address from networking class, with loopback and private ranges counting.",
+   "answers": [
+    "127.0.0.1",
+    "192.168.0.1",
+    "10.0.0.1",
+    "255.255.255.255",
+    "8.8.8.8",
+    "0.0.0.0"
+   ]
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist",
+   "reads_as": "Name an IP you have typed into a router page, DNS setting or game server box.",
+   "answers": [
+    "192.168.1.1",
+    "192.168.0.1",
+    "8.8.8.8",
+    "127.0.0.1",
+    "1.1.1.1",
+    "8.8.4.4"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Only public internet addresses of well-known services (DNS resolvers such as 8.8.8.8, 1.1.1.1, 9.9.9.9), excluding private and reserved ones.",
+  "Only special-purpose or reserved addresses with a standard meaning (loopback, broadcast, unspecified, link-local, multicast).",
+  "Address blocks or ranges count too, e.g. 10.0.0.0/8 or 192.168.x.x.",
+  "IPv6 addresses count as well, e.g. ::1 or 2001:4860:4860::8888.",
+  "A hostname or nickname can stand in for the address, e.g. localhost or \"Google DNS\".",
+  "Addresses famous from pop culture or internet jokes, e.g. 127.0.0.1 as \"home\" or the impossible IPs shown in films."
+ ]
+}

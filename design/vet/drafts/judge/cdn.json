@@ -1,0 +1,55 @@
+{
+ "model": "claude-sonnet-5-6",
+ "input": "8945547ddefeb50e",
+ "rejected": [],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "narrower",
+   "note": "Includes dedicated, cloud and library CDNs, but at the reveal treats private in-house delivery systems as not being a provider or service."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "narrower",
+   "note": "Means major delivery infrastructure vendors, not developer tooling, library hosting or services layered on another CDN."
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "relation": "matches",
+   "note": "Service or operating company; the objections concern borderline bank members more than the sense of the prompt."
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist, not a programmer",
+   "relation": "matches",
+   "note": "Includes game download and in-house networks such as Steam and Open Connect, with mild doubts about some broadcaster and hardware entries."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "Cloudinary",
+   "objection": "CS student: a media management service that uses CDNs rather than being one."
+  },
+  {
+   "answer": "Imgix",
+   "objection": "Systems engineer: an image transformation service sitting on top of a CDN."
+  },
+  {
+   "answer": "unpkg",
+   "objection": "Systems engineer: developer tooling for npm files that rides on another company's network."
+  },
+  {
+   "answer": "BootstrapCDN",
+   "objection": "Systems engineer: front-end files hosted on another company's CDN, not a delivery network."
+  },
+  {
+   "answer": "Netflix Open Connect",
+   "objection": "Web developer: a private network serving only Netflix, not a provider or service for others."
+  }
+ ],
+ "clarity": 2,
+ "issue": "\"Provider or service\" suggests something that delivers for others, so in-house networks surprise some players, while image-processing services in the bank (Cloudinary, Imgix, ReSRC.it) read as CDN users rather than CDNs.",
+ "reword": "Name a CDN (content delivery network), whether commercial, free or in-house",
+ "sourcing": "curated",
+ "sourcing_why": "Members are real named networks, but no authoritative registry lists them, so they must be assembled from many sources.",
+ "structure": "fine"
+}

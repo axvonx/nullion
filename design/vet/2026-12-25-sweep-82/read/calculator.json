@@ -1,0 +1,65 @@
+{
+ "prompt": "Name a calculator",
+ "model": "claude-sonnet-5-6",
+ "input": "7aaca0d935acca6e",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Name any calculator, which I'd take loosely as a physical brand or model or a calculator app or program, leaning toward ones I know from school or my devices.",
+   "answers": [
+    "ti-84",
+    "casio",
+    "windows calculator",
+    "desmos",
+    "wolfram alpha",
+    "google calculator"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Name a specific calculator, probably a classic hardware model or a command-line tool, since this is a computing game.",
+   "answers": [
+    "hp-48",
+    "hp-12c",
+    "ti-89",
+    "bc",
+    "dc",
+    "casio fx-991"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Name a calculator in the computing sense, including handheld models, software tools and maybe historical mechanical machines.",
+   "answers": [
+    "ti-84",
+    "ti-89",
+    "pascaline",
+    "difference engine",
+    "abacus",
+    "bc"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name a calculator model or app, mostly the ones from school or my phone and PC.",
+   "answers": [
+    "ti-84",
+    "casio",
+    "ti-83",
+    "desmos",
+    "windows calculator",
+    "ti nspire"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Calculator brands or manufacturers only (Casio, Texas Instruments, HP, Sharp).",
+  "Specific handheld hardware models only, such as TI-84 Plus or HP-35.",
+  "Calculator software, apps or websites only (Windows Calculator, Desmos, GNOME Calculator).",
+  "Command-line or programming calculator tools (bc, dc, qalc, a Python REPL).",
+  "Historical mechanical or early computing devices (abacus, slide rule, Pascaline, Curta, Arithmometer).",
+  "Specialised online calculators by purpose (mortgage, BMI, subnet, tip calculator).",
+  "Types of calculator (scientific, graphing, financial, programmer, RPN).",
+  "A person who calculates, such as a human computer or a famous mental calculator."
+ ]
+}

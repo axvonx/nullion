@@ -1,0 +1,51 @@
+{
+ "model": "claude-sonnet-5-6",
+ "input": "731b27eb67286c9b",
+ "rejected": [],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "matches",
+   "note": "Recalls mostly x86 and generic registers, but that reflects what they know, not a limit on what counts."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "narrower",
+   "note": "Counts architecturally visible registers on real ISAs and doubts textbook or internal latches such as instruction register and memory data register."
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Centres on fetch-decode-execute and coursework registers, so timers, performance counters and refresh registers feel outside."
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist",
+   "relation": "matches",
+   "note": "Has a vague but compatible sense of a CPU register; the reveal doubts mostly come from unfamiliar names."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "memory data register",
+   "objection": "Engineer: a textbook or microarchitectural latch, not an architecturally named register on a real ISA."
+  },
+  {
+   "answer": "instruction register",
+   "objection": "Engineer: internal to the pipeline or teaching model and not architecturally visible."
+  },
+  {
+   "answer": "time CSR",
+   "objection": "CS student: a system timer exposed for reading, not a register of the CPU model they studied."
+  },
+  {
+   "answer": "hpmcounter",
+   "objection": "CS student: performance monitoring hardware, not a register in the coursework CPU model."
+  }
+ ],
+ "clarity": 1,
+ "issue": "Some players picture only textbook or only architecturally visible registers, so a few internal latches or counter CSRs at the reveal may seem slightly off.",
+ "reword": null,
+ "sourcing": "curated",
+ "sourcing_why": "Each ISA manual lists its own registers, but the cross-ISA set, roles and textbook registers have to be assembled and merged by hand.",
+ "structure": "fine"
+}

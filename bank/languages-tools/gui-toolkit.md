@@ -23,6 +23,7 @@ id: gui-toolkit · domain: languages-tools · status: approved
 - Lazarus LCL | Lazarus | Lazarus (software) | LCL | Lazarus Component Library (auto)
 - .NET MAUI | MAUI | Multi-platform App UI | dotnet MAUI (auto)
 - Slint (auto)
+- React Native (auto)
 
 ## Memory leak
 - FLTK | pyfltk | Fast Light Toolkit (auto)
@@ -127,7 +128,7 @@ id: gui-toolkit · domain: languages-tools · status: approved
 - Carbon (auto)
 - VCL | Visual Component Library (auto)
 - Flet (auto)
-- Toga (auto)
+- Toga | BeeWare Toga (auto)
 - libui | libui-ng (auto)
 - Haiku Interface Kit | Interface Kit (auto)
 - iced (auto)

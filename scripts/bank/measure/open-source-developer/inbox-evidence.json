@@ -124,15 +124,6 @@
    "when": "2026-12-25"
   }
  ],
- "David R. Hanson": [
-  {
-   "source": "batch-00.txt line 635",
-   "text": "David Hanson (computer scientist)",
-   "under": "Wikipedia Category:Google employees (article titles)",
-   "via": "score-candidates.py (low confidence after escalation)",
-   "when": "2026-12-25"
-  }
- ],
  "Dong Yu": [
   {
    "source": "batch-00.txt line 350",
@@ -200,13 +191,6 @@
    "when": "2026-12-25"
   }
  ],
- "Hannu Mallat": [
-  {
-   "source": "model memory",
-   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
-   "when": "2026-12-25"
-  }
- ],
  "Henri Bal": [
   {
    "source": "batch-00.txt line 103",
@@ -241,22 +225,6 @@
   {
    "source": "model memory",
    "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
-   "when": "2026-12-25"
-  }
- ],
- "John Bridges": [
-  {
-   "source": "batch-00.txt line 130",
-   "text": "John Bridges (software developer)",
-   "under": "Wikipedia Category:Free software programmers (article titles)",
-   "via": "score-candidates.py (low confidence after escalation)",
-   "when": "2026-12-25"
-  },
-  {
-   "source": "batch-00.txt line 458",
-   "text": "John Bridges (software developer)",
-   "under": "Wikipedia Category:Programming language designers (article titles)",
-   "via": "score-candidates.py (low confidence after escalation)",
    "when": "2026-12-25"
   }
  ],
@@ -299,15 +267,6 @@
   {
    "source": "batch-00.txt line 142",
    "text": "Jorge Stolfi",
-   "under": "Wikipedia Category:Free software programmers (article titles)",
-   "via": "score-candidates.py (low confidence after escalation)",
-   "when": "2026-12-25"
-  }
- ],
- "Joseph N. Hall": [
-  {
-   "source": "batch-00.txt line 144",
-   "text": "Joseph N. Hall",
    "under": "Wikipedia Category:Free software programmers (article titles)",
    "via": "score-candidates.py (low confidence after escalation)",
    "when": "2026-12-25"
@@ -362,22 +321,6 @@
    "when": "2026-12-25"
   }
  ],
- "Liz Henry": [
-  {
-   "source": "batch-00.txt line 168",
-   "text": "Liz Henry",
-   "under": "Wikipedia Category:Free software programmers (article titles)",
-   "via": "score-candidates.py (low confidence after escalation)",
-   "when": "2026-12-25"
-  }
- ],
- "Marc Andreessen": [
-  {
-   "source": "model memory",
-   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
-   "when": "2026-12-25"
-  }
- ],
  "Marc Lehmann": [
   {
    "source": "model memory",
@@ -419,13 +362,6 @@
   {
    "source": "unknown",
    "via": "score-candidates.py (low confidence after escalation)",
-   "when": "2026-12-25"
-  }
- ],
- "Mike Gerdts": [
-  {
-   "source": "model memory",
-   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
    "when": "2026-12-25"
   }
  ],
@@ -510,6 +446,11 @@
    "source": "model memory",
    "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
    "when": "2026-12-25"
+  },
+  {
+   "source": "model memory",
+   "via": "vet.py (a simulated player's guess the bank rejected)",
+   "when": "2026-12-25"
   }
  ],
  "Rob Landley": [
@@ -530,24 +471,6 @@
   {
    "source": "model memory",
    "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
-   "when": "2026-12-25"
-  }
- ],
- "Shirley Wu": [
-  {
-   "source": "batch-00.txt line 259",
-   "text": "Shirley Wu",
-   "under": "Wikipedia Category:Free software programmers (article titles)",
-   "via": "score-candidates.py (low confidence after escalation)",
-   "when": "2026-12-25"
-  }
- ],
- "Simon Phipps": [
-  {
-   "source": "batch-00.txt line 261",
-   "text": "Simon Phipps (programmer)",
-   "under": "Wikipedia Category:Free software programmers (article titles)",
-   "via": "score-candidates.py (low confidence after escalation)",
    "when": "2026-12-25"
   }
  ],
@@ -632,15 +555,6 @@
   {
    "source": "model memory",
    "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
-   "when": "2026-12-25"
-  }
- ],
- "Ýmir Vigfússon": [
-  {
-   "source": "batch-00.txt line 295",
-   "text": "Ýmir Vigfússon",
-   "under": "Wikipedia Category:Free software programmers (article titles)",
-   "via": "score-candidates.py (low confidence after escalation)",
    "when": "2026-12-25"
   }
  ]

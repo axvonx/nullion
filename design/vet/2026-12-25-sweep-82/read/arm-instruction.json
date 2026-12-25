@@ -1,0 +1,61 @@
+{
+ "prompt": "Name an ARM instruction",
+ "model": "claude-sonnet-5-6",
+ "input": "bac36153813825c5",
+ "players": [
+  {
+   "who": "web or app developer",
+   "reads_as": "Name any assembly mnemonic for ARM processors, which I half-remember from generic assembly, so I'll guess the basic ones and not distinguish ARM from x86.",
+   "answers": [
+    "mov",
+    "add",
+    "ldr",
+    "str",
+    "jmp",
+    "sub"
+   ]
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "reads_as": "Name any mnemonic from any ARM instruction set (A32, Thumb, A64, including extensions), with rarer ones worth more, though I'll warm up with the common ones.",
+   "answers": [
+    "ldr",
+    "str",
+    "bl",
+    "wfi",
+    "dmb",
+    "ldrex"
+   ]
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "reads_as": "Name an ARM assembly opcode like the ones in my computer organisation textbook.",
+   "answers": [
+    "ADD",
+    "LDR",
+    "STR",
+    "MOV",
+    "CMP",
+    "B"
+   ]
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist non-programmer",
+   "reads_as": "Name a command an ARM chip understands, or possibly an ARM feature or extension, since I don't really know what counts as an instruction.",
+   "answers": [
+    "add",
+    "load",
+    "store",
+    "move",
+    "NEON",
+    "jump"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Name an ARM instruction set or extension (A32, A64, Thumb, NEON, SVE) rather than a single mnemonic.",
+  "Include assembler pseudo-instructions and directives (e.g. ADR, LDR =value, NOP) as instructions.",
+  "Narrow to classic 32-bit ARM (A32/Thumb) only, excluding AArch64.",
+  "Narrow to AArch64 only, as used in Apple Silicon and modern phones."
+ ]
+}

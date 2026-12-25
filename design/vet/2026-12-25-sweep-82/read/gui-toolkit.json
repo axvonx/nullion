@@ -1,0 +1,63 @@
+{
+ "prompt": "Name a GUI toolkit",
+ "model": "claude-sonnet-5-6",
+ "input": "658c737d1f6de438",
+ "players": [
+  {
+   "who": "web or app developer",
+   "reads_as": "Name a library or framework for building graphical user interfaces, which I'd stretch to include desktop, mobile and cross-platform app frameworks, though probably not pure web CSS kits.",
+   "answers": [
+    "Qt",
+    "electron",
+    "GTK",
+    "flutter",
+    "WPF",
+    "react native"
+   ]
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "reads_as": "Name a native widget library for drawing windows and controls, mainly the classic desktop ones plus embedded graphics libraries, not web frameworks.",
+   "answers": [
+    "Qt",
+    "GTK",
+    "LVGL",
+    "wxWidgets",
+    "Tk",
+    "imgui"
+   ]
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "reads_as": "Name a toolkit of widgets for programming GUIs, the sort mentioned in a course or textbook, including older Java and Unix ones.",
+   "answers": [
+    "Swing",
+    "Tkinter",
+    "Qt",
+    "GTK",
+    "JavaFX",
+    "AWT"
+   ]
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist non-programmer",
+   "reads_as": "Name one of those things programs or Linux desktops are built with to make their windows and buttons, and I might drift into desktop environments or engine UI tools since I only half know the term.",
+   "answers": [
+    "Qt",
+    "GTK",
+    "imgui",
+    "electron",
+    "KDE",
+    "gnome"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Narrow: only classic native desktop widget toolkits (Qt, GTK, wxWidgets, Tk), excluding web and mobile frameworks.",
+  "Broad: any UI framework, including web front-end frameworks and component libraries (React, Vue, Bootstrap).",
+  "Include immediate-mode and game or embedded UI libraries (Dear ImGui, Nuklear, Scaleform, LVGL).",
+  "Include platform-native UI APIs (Win32, Cocoa/AppKit, UIKit, SwiftUI, Jetpack Compose).",
+  "Confused sense: a desktop environment or window system (KDE, GNOME, X11).",
+  "Confused sense: a visual GUI builder or design tool (Qt Designer, Glade, Visual Basic, Figma)."
+ ]
+}

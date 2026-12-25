@@ -1,0 +1,84 @@
+{
+ "model": "claude-sonnet-5-6",
+ "input": "15c8d96fefee7792",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "objects_to": [],
+   "bothered": "none"
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "binder1st",
+     "why": "Removed in C++17, so it's no longer a standard library facility."
+    },
+    {
+     "answer": "binder2nd",
+     "why": "Removed in C++17 along with the old binders."
+    },
+    {
+     "answer": "mem_fun_ref",
+     "why": "Removed in C++17 and replaced by mem_fn."
+    },
+    {
+     "answer": "pointer_to_unary_function",
+     "why": "A pre-C++11 adaptor that was removed in C++17."
+    },
+    {
+     "answer": "pointer_to_binary_function",
+     "why": "A pre-C++11 adaptor that was removed in C++17."
+    },
+    {
+     "answer": "raw_storage_iterator",
+     "why": "Deprecated in C++17 and removed in C++20."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "cin",
+     "why": "That's iostream input, not a container, iterator or algorithm in the STL."
+    },
+    {
+     "answer": "fstream",
+     "why": "File I/O isn't what the textbook calls the STL."
+    },
+    {
+     "answer": "thread",
+     "why": "Concurrency support is a separate thing from the STL."
+    },
+    {
+     "answer": "mutex",
+     "why": "A locking primitive, not a data structure or algorithm."
+    },
+    {
+     "answer": "regex",
+     "why": "Text matching is its own library, not an STL category."
+    },
+    {
+     "answer": "std::filesystem::exists",
+     "why": "A filesystem query, not an STL algorithm over iterators."
+    },
+    {
+     "answer": "std::chrono::steady_clock",
+     "why": "A clock belongs to time utilities, not the STL."
+    },
+    {
+     "answer": "runtime_error",
+     "why": "An exception class, not a container, iterator or algorithm."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [],
+   "bothered": "none"
+  }
+ ]
+}

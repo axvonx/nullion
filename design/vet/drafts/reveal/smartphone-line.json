@@ -1,0 +1,65 @@
+{
+ "model": "claude-sonnet-5-6",
+ "input": "8b104fc2c2b669d5",
+ "players": [
+  {
+   "who": "web or app developer",
+   "objects_to": [
+    {
+     "answer": "IBM Simon",
+     "why": "A single one-off device, not a brand line or family."
+    },
+    {
+     "answer": "Openmoko",
+     "why": "I know it as an open-source phone project and software stack, not a handset line."
+    },
+    {
+     "answer": "G'zOne",
+     "why": "Mostly rugged flip feature phones, so it doesn't read as a smartphone family."
+    },
+    {
+     "answer": "Kyocera Honey Bee",
+     "why": "Known mainly as feature phones, not a smartphone line."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "IBM Simon",
+     "why": "Historically great, but it was one model, not a series."
+    },
+    {
+     "answer": "Kyocera Honey Bee",
+     "why": "Mostly feature handsets, so calling it a smartphone series is a stretch."
+    },
+    {
+     "answer": "G'zOne",
+     "why": "Primarily a rugged feature-phone line."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "objects_to": [],
+   "bothered": "none"
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist",
+   "objects_to": [
+    {
+     "answer": "IBM Simon",
+     "why": "That's one phone, not a phone line."
+    },
+    {
+     "answer": "G'zOne",
+     "why": "I think of it as tough flip phones, not smartphones."
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

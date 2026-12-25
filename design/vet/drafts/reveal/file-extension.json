@@ -1,0 +1,158 @@
+{
+ "model": "claude-sonnet-5-6",
+ "input": "336bf1b0eb23e46e",
+ "players": [
+  {
+   "who": "web or app developer",
+   "objects_to": [
+    {
+     "answer": ".java",
+     "why": "Plain source code, not something you run or install."
+    },
+    {
+     "answer": ".svelte",
+     "why": "A component source file that has to be built first."
+    },
+    {
+     "answer": ".yml",
+     "why": "A text config file, not a program or binary."
+    },
+    {
+     "answer": ".haml",
+     "why": "An HTML templating language."
+    },
+    {
+     "answer": ".csproj",
+     "why": "A project file for the build, not an executable."
+    },
+    {
+     "answer": ".sparql",
+     "why": "A database query, not a system file."
+    },
+    {
+     "answer": ".http",
+     "why": "A text file of test requests."
+    },
+    {
+     "answer": ".sublime-keymap",
+     "why": "An editor's keybinding preferences."
+    }
+   ],
+   "bothered": "strong"
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": ".haml",
+     "why": "A web markup template, nothing binary or firmware about it."
+    },
+    {
+     "answer": ".liquid",
+     "why": "A web page template."
+    },
+    {
+     "answer": ".yml",
+     "why": "Human-readable configuration, not a binary."
+    },
+    {
+     "answer": ".svelte",
+     "why": "Front-end source code."
+    },
+    {
+     "answer": ".java",
+     "why": "Source; the .class or .jar is the built artifact."
+    },
+    {
+     "answer": ".agda",
+     "why": "Proof-language source."
+    },
+    {
+     "answer": ".sparql",
+     "why": "Query text."
+    },
+    {
+     "answer": ".sublime-keymap",
+     "why": "Editor preferences, not a system file."
+    }
+   ],
+   "bothered": "strong"
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": ".yml",
+     "why": "Data serialisation, neither executable nor compiled."
+    },
+    {
+     "answer": ".haml",
+     "why": "Markup, not a program file."
+    },
+    {
+     "answer": ".cson",
+     "why": "A data format."
+    },
+    {
+     "answer": ".hocon",
+     "why": "A configuration format."
+    },
+    {
+     "answer": ".pub",
+     "why": "A public key or a document, nothing that executes."
+    },
+    {
+     "answer": ".http",
+     "why": "Saved requests, not a program or system file."
+    },
+    {
+     "answer": ".evtx",
+     "why": "A Windows event log, which is recorded data."
+    },
+    {
+     "answer": ".urdf",
+     "why": "An XML description of a robot."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist",
+   "objects_to": [
+    {
+     "answer": ".agda",
+     "why": "Code for some academic language, not a file I'd run or install."
+    },
+    {
+     "answer": ".coq",
+     "why": "Proof source, not a program file like .exe."
+    },
+    {
+     "answer": ".java",
+     "why": "Source code; the thing you run is the .jar."
+    },
+    {
+     "answer": ".haml",
+     "why": "Website template stuff."
+    },
+    {
+     "answer": ".sparql",
+     "why": "A database query."
+    },
+    {
+     "answer": ".thrift",
+     "why": "A developer's interface definition."
+    },
+    {
+     "answer": ".svelte",
+     "why": "Web source code."
+    },
+    {
+     "answer": ".tfvars",
+     "why": "Settings values for a server deployment tool."
+    }
+   ],
+   "bothered": "strong"
+  }
+ ]
+}

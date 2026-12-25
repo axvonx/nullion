@@ -1,0 +1,61 @@
+{
+ "prompt": "Name an AMD CPU microarchitecture",
+ "model": "claude-sonnet-5-6",
+ "input": "25d2fed4b5e30961",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Name any AMD processor generation or core codename, most likely the Zen family, and I'd not fuss over the difference between an architecture name and a chip codename.",
+   "answers": [
+    "Zen",
+    "Zen 2",
+    "Zen 3",
+    "Zen 4",
+    "Zen 5",
+    "Bulldozer"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Name a specific AMD core design (not a product line or die codename), including older x86 families and low-power cores.",
+   "answers": [
+    "Zen 4",
+    "Zen 2",
+    "Bulldozer",
+    "K8",
+    "Piledriver",
+    "Jaguar"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Name an AMD core design such as those cited in architecture courses or articles, where K-numbers and Zen generations both count.",
+   "answers": [
+    "Zen",
+    "K8",
+    "Bulldozer",
+    "Zen 2",
+    "K10",
+    "Zen 3"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name an AMD CPU generation or codename from the Ryzen or FX era, and possibly chip codenames like Vermeer.",
+   "answers": [
+    "Zen 3",
+    "Zen 4",
+    "Zen 5",
+    "Zen 2",
+    "Bulldozer",
+    "Vermeer"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Chip or die codenames (Vermeer, Raphael, Matisse) counted as microarchitectures.",
+  "Product lines or brands (Ryzen, Threadripper, EPYC, Athlon, Phenom) taken as the answer.",
+  "Only x86 cores, excluding AMD's non-x86 designs such as Am29000 or K12 (ARM).",
+  "Variant cores such as Zen+, Zen 4c or 3D V-Cache parts counted as separate answers."
+ ]
+}

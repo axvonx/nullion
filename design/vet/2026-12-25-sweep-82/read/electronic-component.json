@@ -1,0 +1,62 @@
+{
+ "prompt": "Name an electronic component",
+ "model": "claude-sonnet-5-6",
+ "input": "8d3546bce4697c28",
+ "players": [
+  {
+   "who": "web or app developer",
+   "reads_as": "They take it as naming any basic hardware part from a circuit or a computer, mostly the school-level circuit parts they remember, possibly drifting into PC parts.",
+   "answers": [
+    "resistor",
+    "capacitor",
+    "transistor",
+    "diode",
+    "LED",
+    "inductor"
+   ]
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "reads_as": "They read it strictly as a discrete or integrated part you would place on a PCB and list in a BOM, not a whole module or PC part.",
+   "answers": [
+    "resistor",
+    "cap",
+    "inductor",
+    "MOSFET",
+    "diode",
+    "op amp"
+   ]
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "reads_as": "They read it as a circuit element from a physics or digital logic course, perhaps including logic building blocks.",
+   "answers": [
+    "transistor",
+    "resistor",
+    "capacitor",
+    "diode",
+    "logic gate",
+    "flip-flop"
+   ]
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist",
+   "reads_as": "They read it broadly, mixing soldering or Arduino parts with PC hardware they have handled.",
+   "answers": [
+    "resistor",
+    "capacitor",
+    "LED",
+    "transistor",
+    "GPU",
+    "motherboard"
+   ]
+  }
+ ],
+ "other_readings": [
+  "PC or computer hardware parts such as CPU, RAM, GPU, PSU.",
+  "Only discrete passive and active parts, excluding ICs, modules and electromechanical items.",
+  "Any part on a circuit board, including switches, relays, connectors, fuses, crystals, batteries and transformers.",
+  "Specific chips or part numbers such as 555, 7805 or ATmega328.",
+  "Digital logic or architecture building blocks such as logic gates, flip-flops, multiplexers and ALUs."
+ ]
+}

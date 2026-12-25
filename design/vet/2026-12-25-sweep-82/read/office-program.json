@@ -1,0 +1,61 @@
+{
+ "prompt": "Name a Microsoft Office program",
+ "model": "claude-sonnet-5-6",
+ "input": "8ea893a8a3eaa51a",
+ "players": [
+  {
+   "who": "web or app developer",
+   "reads_as": "Name any application that is part of the Microsoft Office / Microsoft 365 suite, which I'd stretch to include things like Teams and OneNote but not VS Code or Visual Studio.",
+   "answers": [
+    "word",
+    "excel",
+    "powerpoint",
+    "outlook",
+    "onenote",
+    "access"
+   ]
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "reads_as": "Name a program in the classic desktop Office bundle, including the older or less common ones that have shipped with it.",
+   "answers": [
+    "excel",
+    "word",
+    "outlook",
+    "powerpoint",
+    "visio",
+    "access"
+   ]
+  },
+  {
+   "who": "CS student",
+   "reads_as": "Name one of the productivity applications in Microsoft Office, mostly the ones I've used for coursework.",
+   "answers": [
+    "word",
+    "powerpoint",
+    "excel",
+    "onenote",
+    "teams",
+    "access"
+   ]
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist",
+   "reads_as": "Name an app that comes with Office, and I'd try obscure or discontinued ones like Publisher or FrontPage to score more.",
+   "answers": [
+    "word",
+    "excel",
+    "powerpoint",
+    "outlook",
+    "publisher",
+    "onenote"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Only the desktop apps in the traditional Office suite (Word, Excel, PowerPoint, Outlook, Access, Publisher), excluding services.",
+  "Anything under the Microsoft 365 brand, including cloud services and web apps such as Teams, OneDrive, SharePoint, Forms, Planner or Copilot.",
+  "Any program ever sold as part of the Office family in any edition or era, including discontinued ones such as FrontPage, InfoPath, Binder, Picture Manager or Lync.",
+  "Any office-type program made by Microsoft, even if sold separately, such as Visio, Project or Works."
+ ]
+}

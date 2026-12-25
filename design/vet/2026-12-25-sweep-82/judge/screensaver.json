@@ -1,0 +1,45 @@
+{
+ "model": "claude-sonnet-5-6",
+ "input": "d5a7a5c82aba7963",
+ "rejected": [
+  {
+   "guess": "xscreensaver",
+   "verdict": "scope-out",
+   "why": "Players commonly call XScreenSaver a screensaver, and it is also a collection, but the scope excludes it as a host, even though the comparable suite After Dark is accepted."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "narrower",
+   "note": "Means mostly classic desktop savers and rejects TV and streaming ambient modes at the reveal."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "narrower",
+   "note": "Limits it to Windows, X11/Linux and old Mac programs, while the scope also covers TVs and set-top boxes."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Means a particular computer screensaver and does not count TV idle features."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "wider",
+   "note": "Also includes wallpaper-style apps, which the scope excludes."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "Samsung Art Mode",
+   "objection": "Desktop-computer reading: it is a TV art display mode, not a screensaver."
+  }
+ ],
+ "clarity": 2,
+ "issue": "XScreenSaver is turned away as a framework although players treat it as a screensaver, and TV ambient or art modes strike desktop-minded players as non-members.",
+ "reword": "Name a screensaver (one saver, not the software that runs them)",
+ "sourcing": "curated",
+ "sourcing_why": "The members are real named savers, but they must be gathered from OS releases, collections, commercial products and device features.",
+ "structure": "fine"
+}

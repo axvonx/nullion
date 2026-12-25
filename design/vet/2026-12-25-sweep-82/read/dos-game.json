@@ -1,0 +1,61 @@
+{
+ "prompt": "Name an MS-DOS game",
+ "model": "claude-sonnet-5-6",
+ "input": "d0764b6980d6f4d0",
+ "players": [
+  {
+   "who": "web or app developer",
+   "reads_as": "Name any video game that ran under MS-DOS on old PCs, including famous ones later ported elsewhere, probably leaving aside the Windows-era titles.",
+   "answers": [
+    "doom",
+    "oregon trail",
+    "prince of persia",
+    "wolfenstein 3d",
+    "commander keen",
+    "lemmings"
+   ]
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "reads_as": "Name a game that ran natively in DOS, the kind that needed CONFIG.SYS tweaking, Sound Blaster IRQ settings or a boot disk, and I would also count the little BASIC games shipped with DOS.",
+   "answers": [
+    "doom",
+    "gorillas",
+    "nibbles",
+    "duke nukem",
+    "x-wing",
+    "wing commander"
+   ]
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "reads_as": "Name a classic old PC game from the DOS era, with a loose sense of which retro games were actually DOS rather than arcade or console.",
+   "answers": [
+    "doom",
+    "oregon trail",
+    "prince of persia",
+    "wolfenstein",
+    "pacman",
+    "tetris"
+   ]
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist",
+   "reads_as": "Name any PC game originally released for DOS, the sort you now play through DOSBox or GOG, and deeper cuts would be nice.",
+   "answers": [
+    "doom",
+    "duke nukem 3d",
+    "keen",
+    "monkey island",
+    "xcom",
+    "jazz jackrabbit"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Only games exclusive to or originally made for MS-DOS, excluding ports from arcade, Apple II, Amiga or other systems.",
+  "Any game that had a DOS version, including ports such as Pac-Man, Tetris or SimCity.",
+  "Only games bundled with MS-DOS or its QBasic samples, such as Gorillas and Nibbles.",
+  "Games that run on any DOS-compatible system (PC DOS, DR-DOS, FreeDOS), including modern homebrew."
+ ]
+}

@@ -270,6 +270,16 @@
    "verdict": "unsure",
    "when": "2026-12-25 07:37 UTC",
    "why": "No source; cannot confirm a fire control computer under this exact designation."
+  },
+  {
+   "first_why": "Cannot confirm a fire control computer by this designation.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 13:14 UTC",
+   "why": "No source; cannot confirm a fire control computer under this exact designation."
   }
  ],
  "Morland's adding machine": [
@@ -466,6 +476,15 @@
    "verdict": "accept",
    "when": "2026-12-25 07:37 UTC",
    "why": "C. H. Webb's Adder is a real dial adding device."
+  }
+ ],
+ "babbage machine": [
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-25 13:14 UTC",
+   "why": "Vague phrase covering both Difference and Analytical Engines, not one named machine."
   }
  ]
 }

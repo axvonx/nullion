@@ -1,0 +1,106 @@
+{
+ "model": "claude-sonnet-5-6",
+ "input": "26fc661fab45d4be",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "objects_to": [
+    {
+     "answer": "LIVE_SYSTEM_DUMP",
+     "why": "A diagnostic dump taken while the system keeps running, so no blue screen appears."
+    },
+    {
+     "answer": "TELEMETRY_ASSERTS_LIVEDUMP",
+     "why": "A background telemetry dump, not a crash screen anyone sees."
+    },
+    {
+     "answer": "SMB_SERVER_LIVEDUMP",
+     "why": "A live dump is logged silently and isn't a BSOD."
+    },
+    {
+     "answer": "WINSOCK_DETECTED_HUNG_CLOSESOCKET_LIVEDUMP",
+     "why": "Sounds like a diagnostic report about a socket, not a blue screen."
+    },
+    {
+     "answer": "BLUETOOTH_ERROR_RECOVERY_LIVEDUMP",
+     "why": "It's a recovery log, so the machine didn't crash."
+    },
+    {
+     "answer": "VIDEO_TDR_APPLICATION_BLOCKED",
+     "why": "Reads as an app being blocked after a GPU reset, not a blue screen."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "LIVE_SYSTEM_DUMP",
+     "why": "It has a bugcheck-style code but captures a live dump without stopping the system."
+    },
+    {
+     "answer": "DRIVER_VERIFIER_DETECTED_VIOLATION_LIVEDUMP",
+     "why": "A live dump code, not a kernel stop."
+    },
+    {
+     "answer": "PDC_WATCHDOG_TIMEOUT_LIVEDUMP",
+     "why": "The non-halting variant of a stop, so it doesn't bugcheck the machine."
+    },
+    {
+     "answer": "BUGCODE_NDIS_DRIVER_LIVE_DUMP",
+     "why": "Live dump only, execution continues."
+    },
+    {
+     "answer": "CLUSTER_CSVFS_LIVEDUMP",
+     "why": "A cluster diagnostic capture, not a stop."
+    },
+    {
+     "answer": "USER_MODE_HEALTH_MONITOR_LIVEDUMP",
+     "why": "A live dump for user-mode health monitoring, outside kernel-mode stops."
+    },
+    {
+     "answer": "WVR_LIVEDUMP_APP_IO_TIMEOUT",
+     "why": "Storage Replica live dump for an I/O timeout, not a system halt."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "LIVE_SYSTEM_DUMP",
+     "why": "The name says the system is live, so it isn't a blue screen."
+    },
+    {
+     "answer": "TELEMETRY_ASSERTS_LIVEDUMP",
+     "why": "Looks like telemetry logging rather than a crash."
+    },
+    {
+     "answer": "DEVICE_DIAGNOSTIC_LOG_LIVEDUMP",
+     "why": "A diagnostic log isn't an error shown on a BSOD."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "DEVICE_DIAGNOSTIC_LOG_LIVEDUMP",
+     "why": "That's a log, not a blue screen message."
+    },
+    {
+     "answer": "TELEMETRY_ASSERTS_LIVEDUMP",
+     "why": "Sounds like background data collection, not a crash."
+    },
+    {
+     "answer": "LIVE_SYSTEM_DUMP",
+     "why": "If the system is still live, it didn't blue screen."
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

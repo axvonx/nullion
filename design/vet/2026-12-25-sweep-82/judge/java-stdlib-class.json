@@ -1,0 +1,66 @@
+{
+ "model": "claude-sonnet-5-6",
+ "input": "a307ed75637aa8ad",
+ "rejected": [
+  {
+   "guess": "NullPointerException",
+   "verdict": "scope-out",
+   "why": "It is a public class in java.lang, so \"Java standard library class\" plainly includes it; only the deferred exception category rules it out."
+  },
+  {
+   "guess": "OutOfMemoryError",
+   "verdict": "scope-out",
+   "why": "It is a public class in java.lang that any literal reading includes; the prompt gives no hint that errors are excluded."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "narrower",
+   "note": "Takes \"class\" mostly literally at the reveal, objecting to interfaces and annotations."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "narrower",
+   "note": "Means concrete or abstract classes, not interfaces or annotations."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "matches",
+   "note": "Loosely includes interfaces; only quibbles with annotations."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "wider",
+   "note": "Includes exceptions and errors, the Java names they know best from crash logs."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "SuppressWarnings",
+   "objection": "Developer, engineer and student readings: it is an annotation, not a class."
+  },
+  {
+   "answer": "List",
+   "objection": "Developer reading: it is an interface, not a class."
+  },
+  {
+   "answer": "BlockingQueue",
+   "objection": "Engineer reading: it is an interface; ArrayBlockingQueue is the class."
+  },
+  {
+   "answer": "Callable",
+   "objection": "Engineer reading: it is an interface, not a class."
+  },
+  {
+   "answer": "AutoCloseable",
+   "objection": "Engineer reading: it is an interface contract, not a class."
+  }
+ ],
+ "clarity": 2,
+ "issue": "The prompt says \"class\" but the scope also counts interfaces, enums, records and annotations, and silently excludes exception and error classes that players sensibly guess.",
+ "reword": "Name a Java standard library class or interface (no exceptions)",
+ "sourcing": "enumerable",
+ "sourcing_why": "The Java SE API docs' All Classes and Interfaces list defines every member.",
+ "structure": "fine"
+}

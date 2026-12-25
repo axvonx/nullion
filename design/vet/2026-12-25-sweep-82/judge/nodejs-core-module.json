@@ -1,0 +1,71 @@
+{
+ "model": "claude-sonnet-5-6",
+ "input": "443425e487aa12e1",
+ "rejected": [
+  {
+   "guess": "express",
+   "verdict": "fair",
+   "why": "A third-party npm package, not a Node.js core module."
+  },
+  {
+   "guess": "npm",
+   "verdict": "fair",
+   "why": "A package manager bundled with Node installs, not a loadable core module."
+  },
+  {
+   "guess": "discord.js",
+   "verdict": "fair",
+   "why": "A third-party npm library."
+  }
+ ],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "matches",
+   "note": "Built-in, requireable without npm, which is the scope's sense."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "matches",
+   "note": "The OS-facing lean is a preference for what to type, not a limit on membership."
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "relation": "matches",
+   "note": "Standard library sense; the tutorial focus is about familiarity, though they reject private underscore modules at the reveal."
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist",
+   "relation": "wider",
+   "note": "Includes popular npm packages and tools that the scope excludes."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "smalloc",
+   "objection": "Developer reading: removed from Node long ago, so it is not a current or merely deprecated core module."
+  },
+  {
+   "answer": "_linklist",
+   "objection": "Developer reading: a removed internal helper, not a public built-in module."
+  },
+  {
+   "answer": "freelist",
+   "objection": "Systems reading: an internal allocation helper no longer exposed to require."
+  },
+  {
+   "answer": "_http_common",
+   "objection": "Developer reading: private shared code behind http, not a module of its own."
+  },
+  {
+   "answer": "_tls_common",
+   "objection": "Systems reading: private TLS internals; the public module is tls."
+  }
+ ],
+ "clarity": 2,
+ "issue": "Players read \"core module\" as a public built-in module, but the bank also lists removed and underscore-prefixed internal files (the hobbyist also takes in npm packages).",
+ "reword": "Name a built-in Node.js module (not an npm package)",
+ "sourcing": "enumerable",
+ "sourcing_why": "The nodejs.org API index and module.builtinModules define the members, with deprecation records covering legacy ones.",
+ "structure": "fine"
+}

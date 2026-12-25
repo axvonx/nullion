@@ -5,7 +5,7 @@ id: electronic-component · domain: hardware-security-history · status: approve
 ## Off-by-one
 - transistor | trancitor | transistors (auto)
 - resistor | resistors | Axial-lead resistor | An array of axial-lead resistors (auto)
-- capacitor | condenser | capacitors (auto)
+- capacitor | condenser | capacitors | cap (auto)
 
 ## Null pointer exception
 - diode | Fleming valve | thermionic diode (auto)

@@ -1,0 +1,62 @@
+{
+ "prompt": "Name a person who created or leads a well-known free or open-source software project",
+ "model": "claude-sonnet-5-6",
+ "input": "41cf8ea3eeec09c7",
+ "players": [
+  {
+   "who": "web or app developer",
+   "reads_as": "Name the creator or lead maintainer of any open-source project I know, including languages, frameworks and tools, with past creators counting too.",
+   "answers": [
+    "linus torvalds",
+    "evan you",
+    "guido",
+    "dan abramov",
+    "dhh",
+    "rich harris"
+   ]
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "reads_as": "Name a person behind a significant FOSS project, which I take to mean mostly kernels, compilers and low-level tools.",
+   "answers": [
+    "linus",
+    "stallman",
+    "greg kroah-hartman",
+    "fabrice bellard",
+    "theo de raadt",
+    "chris lattner"
+   ]
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "reads_as": "Name a famous programmer who started a well-known free or open-source project, favouring the historical figures.",
+   "answers": [
+    "Linus Torvalds",
+    "Richard Stallman",
+    "Guido van Rossum",
+    "Larry Wall",
+    "Donald Knuth",
+    "Bjarne Stroustrup"
+   ]
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist",
+   "reads_as": "Name someone famous for making free software I've heard of, such as Linux, emulators, mods or popular apps.",
+   "answers": [
+    "linus torvalds",
+    "stallman",
+    "notch",
+    "gaben",
+    "ton roosendaal",
+    "eben upton"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Only current leaders count: the person must head the project today, so former or deceased creators are excluded.",
+  "Creators only versus maintainers: \"leads\" may or may not admit prominent core maintainers who are not the overall head.",
+  "\"Free\" read as free of charge, admitting creators of freeware or closed-source free programs and games.",
+  "\"Free software\" read strictly in the FSF/GNU sense, narrowing to copyleft and GNU-associated figures.",
+  "Project read as including open standards, open hardware or open content (e.g. Arduino, Wikipedia), not only software code."
+ ]
+}

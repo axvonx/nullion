@@ -1,0 +1,71 @@
+{
+ "model": "claude-sonnet-5-6",
+ "input": "a5a39d034628ded7",
+ "rejected": [
+  {
+   "guess": "op amp computer",
+   "verdict": "scope-out",
+   "why": "An op-amp analog computer is squarely an analog computer under the prompt, and the Accepts line bars only electronic digital ones, but the scope admits only listed electronic analog machines and no generic kinds."
+  },
+  {
+   "guess": "enigma",
+   "verdict": "fair",
+   "why": "Enigma is a cipher machine, not an analog computer or calculating device."
+  },
+  {
+   "guess": "babbage machine",
+   "verdict": "bank-gap",
+   "why": "It is a loose name for Babbage's Difference or Analytical Engine, both in scope, so it should match as an alias or prompt for which engine."
+  }
+ ],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "wider",
+   "note": "Loosely admits any famous historical machine that computed without modern digital electronics, which could include electromechanical ones."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "wider",
+   "note": "Includes any op-amp analog computer, while the scope admits only explicitly listed electronic ones."
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Limits the set to pre-electronic-era history, excluding later toys and electronic analog computers."
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist",
+   "relation": "narrower",
+   "note": "Limits the set to hand-held or hand-cranked non-electronic gadgets."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "Heathkit EC-1",
+   "objection": "Gamer and CS student: an electronic kit, not a mechanical or pre-electronic device."
+  },
+  {
+   "answer": "EAI PACE",
+   "objection": "Gamer and CS student: a large electronic analog computer from the digital era."
+  },
+  {
+   "answer": "Turing Tumble",
+   "objection": "CS student: a modern educational toy, not a pre-electronic computing device."
+  },
+  {
+   "answer": "Strasbourg astronomical clock",
+   "objection": "Gamer: a building-sized cathedral clock, not a calculating gadget."
+  },
+  {
+   "answer": "Dr. Nim",
+   "objection": "CS student: a 1960s game toy, not a pre-electronic computing device."
+  }
+ ],
+ "clarity": 2,
+ "issue": "Players split over whether electronic analog machines, modern logic toys and non-calculating instruments belong, and a generic op-amp computer is rejected although the prompt and Accepts line invite it.",
+ "reword": "Name a specific analog computer or mechanical calculating aid (any era)",
+ "sourcing": "curated",
+ "sourcing_why": "Members are real named devices, but no single authoritative registry exists and they must be gathered from many histories and collections.",
+ "structure": "Category harvesting has let in measuring and observing instruments (Forbes Log, Drift Sight) that need a membership check."
+}

@@ -29,7 +29,7 @@ id: hacker-group · domain: hardware-security-history · status: approved
 - Hacktivismo (auto)
 - ShinyHunters (auto)
 - 29A (auto)
-- FIN8 (auto)
+- FIN8 | Syssphinx (auto)
 - Celeb Jihad (auto)
 - ADM (auto)
 - Inner Circle (auto)
@@ -74,7 +74,7 @@ id: hacker-group · domain: hardware-security-history · status: approved
 - Bangladesh Black Hat Hackers | BD Black Hats (auto)
 - Crime Boys (auto)
 - Croatian Revolution Hackers (auto)
-- Cyber Jihad Movement (auto)
+- Cyber Jihad Movement | Cyber Jihad (auto)
 - Deface Peru (auto)
 - Derp | Derp (hacker group) (auto)
 - GoldenJackal (auto)
@@ -208,7 +208,7 @@ id: hacker-group · domain: hardware-security-history · status: approved
 - Project Sauron | Strider (auto)
 - Electronic Disturbance Theater | EDT (auto)
 - Cadet Blizzard | DEV-0586 (auto)
-- Helith (auto)
+- Helith | Helith Network (auto)
 - Jabaroot (auto)
 - Team Jorge (auto)
 - GnosticPlayers (auto)
@@ -244,6 +244,7 @@ id: hacker-group · domain: hardware-security-history · status: approved
 - Silence (auto)
 - TeamTNT (auto)
 - XakNet (auto)
+- fail0verflow (auto)
 
 ## Bit Flip
 - Goatse Security | GoatSec

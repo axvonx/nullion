@@ -1,0 +1,61 @@
+{
+ "model": "claude-sonnet-5-6",
+ "input": "7f1bc58ccbdd8331",
+ "rejected": [
+  {
+   "guess": "pacman",
+   "verdict": "fair",
+   "why": "Pac-Man was first released in 1980, so it is not before 1980 under any reading of the prompt."
+  }
+ ],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "matches",
+   "note": "Any video game on any platform first released in 1979 or earlier."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "matches",
+   "note": "Includes mainframe, minicomputer and lab games alongside commercial titles; 'electronic game' is slightly loose but harmless here."
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "relation": "matches",
+   "note": "Computer or video games before 1980, with historical firsts counting."
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist",
+   "relation": "narrower",
+   "note": "Thinks of arcade and Atari-era games, so would question lab exhibits, mainframe program contests, demos and screenless machines."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "Touch Me",
+   "objection": "Gamer: a lights-and-buttons memory game with no video display is not a video game."
+  },
+  {
+   "answer": "Bertie the Brain",
+   "objection": "Gamer: a light-bulb exhibition machine is not a video game in the arcade or Atari sense."
+  },
+  {
+   "answer": "Darwin",
+   "objection": "Gamer: a mainframe contest between programs is not an arcade or console video game."
+  },
+  {
+   "answer": "Bouncing Ball",
+   "objection": "Gamer: a computer display demo you don't really play is not a game."
+  },
+  {
+   "answer": "Cathode-ray tube amusement device",
+   "objection": "Gamer: an unreleased 1947 analog patent gadget is not an arcade or Atari-era video game."
+  }
+ ],
+ "clarity": 1,
+ "issue": "The prompt reads as intended, but a few edge entries (Touch Me, Bouncing Ball) strain 'video game', and Math Gran Prix and Air Raid appear to be post-1979 bank errors to check and remove.",
+ "reword": null,
+ "sourcing": "curated",
+ "sourcing_why": "The games are real and named, but pre-1980 arcade, console, mainframe and lab titles must be assembled and dated from many sources.",
+ "structure": "fine"
+}

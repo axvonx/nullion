@@ -1,0 +1,81 @@
+{
+ "model": "claude-sonnet-5-6",
+ "input": "41487c0313b41590",
+ "rejected": [
+  {
+   "guess": "cap",
+   "verdict": "bank-gap",
+   "why": "This is the standard engineering shorthand for capacitor, which the scope accepts, so it needs to be an alias."
+  },
+  {
+   "guess": "logic gate",
+   "verdict": "scope-out",
+   "why": "Digital logic courses call gates components, but the scope excludes them as abstract."
+  },
+  {
+   "guess": "flip-flop",
+   "verdict": "scope-out",
+   "why": "It is a sensible digital-logic component, but the scope excludes logic building blocks in favour of discrete physical parts."
+  },
+  {
+   "guess": "GPU",
+   "verdict": "scope-out",
+   "why": "It is commonly called a computer component, but the scope excludes complex chips and PC hardware."
+  },
+  {
+   "guess": "motherboard",
+   "verdict": "scope-out",
+   "why": "The PC-parts reading includes it, but the scope excludes whole boards and PC hardware."
+  }
+ ],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "wider",
+   "note": "Basic circuit parts, with possible drift into PC hardware, though all typed guesses were in scope."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "narrower",
+   "note": "Board-level BOM parts only, so they object to Buchholz relay, circuit breaker, thermostat, telegraph sounder, Water resistor, Ignitron, Vircator and Neutron tube."
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Functional circuit elements, so they object to BNC connector, banana connector, Pin header, IC socket, ZIF socket, X-ray tube, Geiger-Müller tube and telegraph sounder, while also wrongly including logic blocks."
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist",
+   "relation": "wider",
+   "note": "Includes PC hardware such as GPU and motherboard alongside soldering parts."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "telegraph sounder",
+   "objection": "All four readings: it is a telegraph instrument, not a circuit part."
+  },
+  {
+   "answer": "Buchholz relay",
+   "objection": "Engineer, developer and hobbyist: it is power-transformer protection equipment."
+  },
+  {
+   "answer": "Water resistor",
+   "objection": "Engineer, developer and hobbyist: it is test or plant equipment, not a component placed in a circuit."
+  },
+  {
+   "answer": "thermostat",
+   "objection": "Engineer and developer: it is a control device or appliance."
+  },
+  {
+   "answer": "Pin header",
+   "objection": "CS student: it is connection hardware, not a circuit element."
+  }
+ ],
+ "clarity": 2,
+ "issue": "Some players include PC hardware or logic blocks that are turned away, and the bank's equipment-like entries stretch past the board-level parts players picture.",
+ "reword": "Name a discrete circuit component (not PC hardware)",
+ "sourcing": "curated",
+ "sourcing_why": "Component types are real and named, but no single authoritative list covers them, so they must be assembled from categories, catalogues and standards.",
+ "structure": "fine"
+}

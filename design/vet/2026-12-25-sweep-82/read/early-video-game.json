@@ -1,0 +1,62 @@
+{
+ "prompt": "Name a video game made before 1980",
+ "model": "claude-sonnet-5-6",
+ "input": "3056351904e8d240",
+ "players": [
+  {
+   "who": "web or app developer",
+   "reads_as": "Name any video game, on any platform including arcade, that was first released in 1979 or earlier, and I'd go straight to the famous ones.",
+   "answers": [
+    "pong",
+    "space invaders",
+    "asteroids",
+    "breakout",
+    "pacman",
+    "adventure"
+   ]
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "reads_as": "Name an electronic game from before 1980, including mainframe, minicomputer and early lab games, not just commercial arcade and console titles.",
+   "answers": [
+    "spacewar",
+    "pong",
+    "adventure",
+    "zork",
+    "lunar lander",
+    "tennis for two"
+   ]
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "reads_as": "Name a computer or video game predating 1980, with the historical firsts from computing history counting.",
+   "answers": [
+    "pong",
+    "spacewar!",
+    "space invaders",
+    "tennis for two",
+    "oxo",
+    "zork"
+   ]
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist",
+   "reads_as": "Name an old arcade or Atari-era game that came out before 1980, keeping to games I'm fairly sure of by date.",
+   "answers": [
+    "pong",
+    "space invaders",
+    "asteroids",
+    "breakout",
+    "galaxian",
+    "combat"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Only commercially released games (arcade, console or home computer), excluding lab demos and mainframe hobby programs.",
+  "Only games with an actual video (raster or vector) display, excluding text-only games such as Zork, Oregon Trail or Hunt the Wumpus.",
+  "Any computer game counts, including text, teletype and calculator games, even without a video display.",
+  "Dedicated consoles and handheld electronic games count, such as Magnavox Odyssey titles, Home Pong or Mattel Football.",
+  "A series or franchise whose first entry predates 1980 counts, even if the player types the series name or a later version."
+ ]
+}

@@ -1,0 +1,39 @@
+{
+ "model": "claude-sonnet-5-6",
+ "input": "c9ad2a6570d702f9",
+ "rejected": [],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "matches",
+   "note": "Any ASF software project, leaning on web and Java ones."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "matches",
+   "note": "ASF-hosted software, favouring server and lower-level projects."
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "relation": "matches",
+   "note": "Any Apache project, leaning on big data."
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist, not a programmer",
+   "relation": "matches",
+   "note": "Software made by the Apache people."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "Jakarta",
+   "objection": "Readers of any stripe: Jakarta was an umbrella for Java subprojects, not a software project, and the name now suggests Eclipse's Jakarta EE."
+  }
+ ],
+ "clarity": 1,
+ "issue": "The prompt reads as intended, but the bank's Jakarta entry is a retired umbrella grouping that some players will mildly dispute.",
+ "reword": null,
+ "sourcing": "enumerable",
+ "sourcing_why": "The ASF's projects.apache.org listing, the Attic and the Incubator records define the members.",
+ "structure": "fine"
+}

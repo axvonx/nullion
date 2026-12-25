@@ -1,0 +1,63 @@
+{
+ "prompt": "Name an audio file format or codec",
+ "model": "claude-sonnet-5-6",
+ "input": "b65b5b5cf567243d",
+ "players": [
+  {
+   "who": "web or app developer",
+   "reads_as": "Name any audio format or codec, mostly the ones you'd serve or record in a browser or app, counting containers like ogg or webm loosely.",
+   "answers": [
+    "mp3",
+    "wav",
+    "aac",
+    "ogg",
+    "opus",
+    "flac"
+   ]
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "reads_as": "Name an audio encoding or file format, including raw and telephony or Bluetooth codecs, not hardware interfaces like I2S.",
+   "answers": [
+    "PCM",
+    "wav",
+    "mp3",
+    "G.711",
+    "SBC",
+    "opus"
+   ]
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "reads_as": "Name any standard way of storing or compressing digital audio, with lossy, lossless and container formats all counting.",
+   "answers": [
+    "mp3",
+    "wav",
+    "flac",
+    "aac",
+    "ogg vorbis",
+    "midi"
+   ]
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist",
+   "reads_as": "Name a type of sound file or audio tech you'd see in a music library, game files or Bluetooth headphone settings.",
+   "answers": [
+    "mp3",
+    "wav",
+    "flac",
+    "ogg",
+    "aptx",
+    "ldac"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Only file formats or extensions as seen on disk (.mp3, .wav, .m4a), leaving out codecs that have no file of their own.",
+  "Only codecs, meaning compression algorithms or software such as LAME, Opus or AAC, not containers.",
+  "Surround or cinema audio formats such as Dolby Atmos, Dolby Digital or DTS.",
+  "Sequenced or tracker music formats that hold notes rather than recorded sound, such as MIDI, MOD or XM.",
+  "Voice and telephony codecs as their own field, such as G.711, G.729 or AMR.",
+  "Physical or consumer media formats such as CD audio, MiniDisc or DSD/SACD."
+ ]
+}

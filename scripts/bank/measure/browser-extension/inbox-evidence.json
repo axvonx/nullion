@@ -652,6 +652,13 @@
    "when": "2026-12-25"
   }
  ],
+ "Lighthouse": [
+  {
+   "source": "model memory",
+   "via": "vet.py (a simulated player's guess the bank rejected)",
+   "when": "2026-12-25"
+  }
+ ],
  "Lightshot": [
   {
    "source": "model memory",

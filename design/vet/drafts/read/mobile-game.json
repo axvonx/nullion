@@ -1,0 +1,61 @@
+{
+ "prompt": "Name a game that was released for phones (feature phone, iOS or Android), including ports",
+ "model": "claude-sonnet-5-6",
+ "input": "1118fffb1f962a90",
+ "players": [
+  {
+   "who": "web or app developer",
+   "reads_as": "Name any game that has ever shipped on a mobile phone, whether born there or ported, so I'll start with the famous App Store hits and throw in a classic or two.",
+   "answers": [
+    "angry birds",
+    "flappy bird",
+    "candy crush",
+    "snake",
+    "fruit ninja",
+    "minecraft"
+   ]
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "reads_as": "Any phone game counts, including old feature-phone and Java ones, so I'll think back to what ran on my Nokia before moving to smartphone titles and ports.",
+   "answers": [
+    "snake",
+    "space impact",
+    "bantumi",
+    "doom",
+    "tetris",
+    "angry birds"
+   ]
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "reads_as": "Any game available on a phone is fine, so I'll list well-known mobile titles and notice that ports of console or PC games are allowed too.",
+   "answers": [
+    "snake",
+    "tetris",
+    "2048",
+    "angry birds",
+    "among us",
+    "chess"
+   ]
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist",
+   "reads_as": "Pretty much any game with a mobile version counts, so ports are fair game and I might try less obvious ones to score more.",
+   "answers": [
+    "genshin",
+    "stardew valley",
+    "gta san andreas",
+    "pubg mobile",
+    "monument valley",
+    "balatro"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Only games originally made for phones (mobile-native), with players overlooking that ports count.",
+  "A game series or franchise name (e.g. 'final fantasy', 'gta') is enough, even if the specific entry isn't named.",
+  "Traditional or generic games such as chess, sudoku or solitaire count, not just specific titled products.",
+  "Spin-offs or mobile-only versions of console franchises (e.g. 'mario kart tour') count as distinct answers from the parent title."
+ ]
+}

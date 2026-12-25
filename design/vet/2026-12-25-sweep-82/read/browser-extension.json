@@ -1,0 +1,61 @@
+{
+ "prompt": "Name a browser extension",
+ "model": "claude-sonnet-5-6",
+ "input": "b6e18279937436bf",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Name any add-on you install into a web browser, and I'd include dev tools extensions alongside popular everyday ones, perhaps skipping the obvious to score rarity.",
+   "answers": [
+    "ublock origin",
+    "react devtools",
+    "vue devtools",
+    "redux devtools",
+    "wappalyzer",
+    "lighthouse"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Name a specific add-on for Chrome or Firefox, and I'd start with the privacy and utility ones I actually run.",
+   "answers": [
+    "ublock origin",
+    "noscript",
+    "privacy badger",
+    "https everywhere",
+    "vimium",
+    "bitwarden"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Name a well-known plugin you add to a browser, mostly the ones I have installed or heard classmates mention.",
+   "answers": [
+    "adblock",
+    "grammarly",
+    "ublock",
+    "honey",
+    "lastpass",
+    "dark reader"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name a Chrome or Firefox extension, including ones for YouTube, Twitch, shopping and gaming sites.",
+   "answers": [
+    "ublock",
+    "sponsorblock",
+    "bttv",
+    "return youtube dislike",
+    "7tv",
+    "tampermonkey"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Name a file extension that a browser opens or renders, such as .html or .svg.",
+  "Name the package file format of a browser extension, such as .crx or .xpi.",
+  "Name a proprietary browser plug-in in the older sense, such as Flash, Java applet or Silverlight.",
+  "Name a vendor-specific addition to web standards or an engine API that extends what a browser supports, such as a WebGL extension."
+ ]
+}

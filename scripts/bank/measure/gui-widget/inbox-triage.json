@@ -53,6 +53,15 @@
    "why": "Established compound list widget with checkboxes."
   }
  ],
+ "Clock": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 1/1",
+   "verdict": "accept",
+   "when": "2026-12-25 13:14 UTC",
+   "why": "Named widget kind: Athena Clock, Android AnalogClock/TextClock, desktop clock widgets."
+  }
+ ],
  "Color well": [
   {
    "outcome": "accepted",

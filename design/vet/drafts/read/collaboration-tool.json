@@ -1,0 +1,63 @@
+{
+ "prompt": "Name a project management or team task-tracking tool (e.g. a task board, issue tracker or team workspace)",
+ "model": "claude-sonnet-5-6",
+ "input": "7063245e6efd0362",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Name any software a team uses to track tickets, tasks or sprints, mostly issue trackers and boards, possibly stretching to all-in-one workspaces like Notion.",
+   "answers": [
+    "jira",
+    "trello",
+    "linear",
+    "asana",
+    "github issues",
+    "notion"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Name a bug or issue tracker or work-planning tool, leaning toward older engineering-oriented trackers and ones tied to code hosting.",
+   "answers": [
+    "jira",
+    "bugzilla",
+    "redmine",
+    "trac",
+    "gitlab",
+    "mantis"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Name a tool for organising a software team's tasks, such as a kanban board or issue tracker, including the ones met in class projects and software engineering courses.",
+   "answers": [
+    "trello",
+    "jira",
+    "asana",
+    "github projects",
+    "monday",
+    "ms project"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name an app where a group keeps a to-do list or board, broadly enough to count the shared tools used for mod teams, guilds or hobby projects.",
+   "answers": [
+    "trello",
+    "notion",
+    "asana",
+    "monday.com",
+    "clickup",
+    "discord"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Classic project planning and scheduling software (Gantt charts, resources), such as MS Project or Primavera, rather than task boards.",
+  "Any team workspace or collaboration suite, including chat and docs tools such as Slack, Teams or Confluence.",
+  "Personal or shared to-do list apps such as Todoist or Microsoft To Do count as task tracking.",
+  "Help desk or ticketing systems such as Zendesk or ServiceNow count as issue trackers.",
+  "Generic tools used as trackers, such as Excel, Google Sheets or a physical whiteboard with sticky notes.",
+  "A project management method such as Kanban, Scrum or Agile, misreading \"tool\" as technique."
+ ]
+}

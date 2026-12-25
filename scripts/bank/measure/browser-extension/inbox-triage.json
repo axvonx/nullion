@@ -389,6 +389,15 @@
    "why": "Virginia Tech library toolbar extension, adopted by hundreds of libraries; long-standing reputation."
   }
  ],
+ "Lighthouse": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 1/1",
+   "verdict": "accept",
+   "when": "2026-12-25 13:14 UTC",
+   "why": "Google's Lighthouse auditing extension in the Chrome Web Store has a large user base."
+  }
+ ],
  "Lightshot": [
   {
    "outcome": "accepted",

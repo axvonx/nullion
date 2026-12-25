@@ -1,0 +1,78 @@
+{
+ "model": "claude-sonnet-5-6",
+ "input": "2fa381f5cea0b4a9",
+ "players": [
+  {
+   "who": "web or app developer",
+   "objects_to": [
+    {
+     "answer": "Taiwan Semiconductor Company Limited",
+     "why": "Reads like TSMC listed twice under its long name."
+    },
+    {
+     "answer": "Xilinx",
+     "why": "AMD bought it, so it isn't its own company anymore."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "Xilinx",
+     "why": "Absorbed into AMD in 2022; it survives only as a product line."
+    },
+    {
+     "answer": "Lite-On Semiconductor",
+     "why": "Acquired by Diodes Incorporated in 2020, so it no longer operates as its own company."
+    },
+    {
+     "answer": "InvenSense",
+     "why": "Bought by TDK in 2017; it's now a TDK subsidiary and brand."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "Xilinx",
+     "why": "Absorbed by AMD, which my reading explicitly rules out."
+    },
+    {
+     "answer": "Lite-On Semiconductor",
+     "why": "Absorbed by Diodes Incorporated."
+    },
+    {
+     "answer": "InvenSense",
+     "why": "Absorbed by TDK."
+    },
+    {
+     "answer": "Silicon Box",
+     "why": "It does advanced packaging rather than designing or manufacturing the chips themselves."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist",
+   "objects_to": [
+    {
+     "answer": "Xilinx",
+     "why": "Isn't that just part of AMD now?"
+    },
+    {
+     "answer": "Taiwan Semiconductor Company Limited",
+     "why": "That looks like TSMC again."
+    },
+    {
+     "answer": "Arm",
+     "why": "It licenses designs and doesn't really make the chips in my phone or console."
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

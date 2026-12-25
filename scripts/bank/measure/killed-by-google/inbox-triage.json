@@ -15,6 +15,13 @@
    "verdict": "not asked",
    "when": "2026-12-25 12:05 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 13:15 UTC",
+   "why": ""
   }
  ],
  "AdSense for Feeds": [
@@ -215,6 +222,16 @@
    "why": "Standalone Chrome extension, discontinued."
   }
  ],
+ "Daydream": [
+  {
+   "of": "Daydream View",
+   "outcome": "aliased to Daydream View",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 13:15 UTC",
+   "why": "Short name for Google's discontinued Daydream VR line, including the View headset."
+  }
+ ],
  "Doppl": [
   {
    "outcome": "accepted",
@@ -354,6 +371,13 @@
    "verdict": "not asked",
    "when": "2026-12-25 12:05 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 13:15 UTC",
+   "why": ""
   }
  ],
  "G Suite Training": [
@@ -411,6 +435,16 @@
    "run": "precision check 9/10; flagged (rejected): Google Nearby Notifications (A feature of Android's Nearby rather than a whole product; the scope excludes features despite the Killed by Google listing.)",
    "verdict": "unsure",
    "when": "2026-12-25 12:05 UTC",
+   "why": "Real product, but no source here shows it was shut down."
+  },
+  {
+   "first_why": "Shutdown status as a whole product is uncertain.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-25 13:15 UTC",
    "why": "Real product, but no source here shows it was shut down."
   }
  ],
@@ -681,6 +715,13 @@
    "verdict": "not asked",
    "when": "2026-12-25 12:05 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 13:15 UTC",
+   "why": ""
   }
  ],
  "Google Now": [
@@ -885,6 +926,13 @@
    "verdict": "not asked",
    "when": "2026-12-25 12:05 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 13:15 UTC",
+   "why": ""
   }
  ],
  "Google Specialized Search": [
@@ -914,6 +962,13 @@
    "run": "precision check 9/10; flagged (rejected): Google Nearby Notifications (A feature of Android's Nearby rather than a whole product; the scope excludes features despite the Killed by Google listing.)",
    "verdict": "not asked",
    "when": "2026-12-25 12:05 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 13:15 UTC",
    "why": ""
   }
  ],
@@ -1538,6 +1593,13 @@
    "run": "precision check 9/10; flagged (rejected): Google Nearby Notifications (A feature of Android's Nearby rather than a whole product; the scope excludes features despite the Killed by Google listing.)",
    "verdict": "not asked",
    "when": "2026-12-25 12:05 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "nothing accepted",
+   "verdict": "not asked",
+   "when": "2026-12-25 13:15 UTC",
    "why": ""
   }
  ],

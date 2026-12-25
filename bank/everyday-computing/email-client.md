@@ -5,7 +5,7 @@ id: email-client · domain: everyday-computing · status: approved
 ## Off-by-one
 - Apple Mail | Mail.app | macOS Mail (auto)
 - Gmail | Google Mail (auto)
-- Yahoo Mail | Yahoo! Mail | Ymail (auto)
+- Yahoo Mail | Yahoo! Mail | Ymail | Yahoo (auto)
 - Outlook | Microsoft Outlook | Outlook for Windows | MS Outlook (auto)
 - Outlook.com | Live Mail (auto)
 - Hotmail | MSN Hotmail | Windows Live Hotmail (auto)

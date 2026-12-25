@@ -190,6 +190,16 @@
    "verdict": "unsure",
    "when": "2026-12-25 12:35 UTC",
    "why": "Unknown firm; no source, lookup or evidence of what it made."
+  },
+  {
+   "first_why": "Cannot confirm this firm or what it mainly did.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 1/1",
+   "verdict": "unsure",
+   "when": "2026-12-25 13:20 UTC",
+   "why": "Unknown firm; no source, lookup or evidence of what it made."
   }
  ],
  "GitLab": [
@@ -553,6 +563,15 @@
    "verdict": "reject",
    "when": "2026-12-25 12:35 UTC",
    "why": "Product-line phrase mixing Symantec and THINK, not a company name."
+  }
+ ],
+ "Synopsys": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 1/1",
+   "verdict": "accept",
+   "when": "2026-12-25 13:20 UTC",
+   "why": "Synopsys is known mainly for electronic design automation software and semiconductor IP."
   }
  ],
  "TIBCO Software": [

@@ -1,0 +1,61 @@
+{
+ "model": "claude-sonnet-5-6",
+ "input": "8c4c2e3a0d0ea14c",
+ "rejected": [
+  {
+   "guess": "clock",
+   "verdict": "bank-gap",
+   "why": "A clock is a named on-screen element (Android AnalogClock and TextClock, clock widgets and controls), and the scope includes elements a person only reads."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "matches",
+   "note": "Controls and components including containers and composites, which is the scope."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "narrower",
+   "note": "Holds to classic desktop toolkit controls, excluding web page patterns, game HUD parts and specialist composites."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Holds to standard WIMP and toolkit widgets, excluding content patterns, research and game elements."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "narrower",
+   "note": "Mostly settings-menu controls, with a side pull toward home-screen widgets."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "Feed",
+   "objection": "Textbook student: a stream of content, not a widget."
+  },
+  {
+   "answer": "skeleton screen",
+   "objection": "Gamer: a loading placeholder that cannot be clicked or adjusted."
+  },
+  {
+   "answer": "Skip link",
+   "objection": "Systems engineer: a web accessibility link pattern, not a toolkit control."
+  },
+  {
+   "answer": "Dialogue wheel",
+   "objection": "Textbook student: a game design mechanic, not a WIMP widget."
+  },
+  {
+   "answer": "Gantt chart",
+   "objection": "Gamer: a project planning diagram, not something you adjust in a settings menu."
+  }
+ ],
+ "clarity": 1,
+ "issue": "Some players take \"widget\" to mean basic clickable toolkit controls, so a few content patterns and composites in the deep tiers draw mild objections.",
+ "reword": null,
+ "sourcing": "curated",
+ "sourcing_why": "Widgets are real named things, but no single authority lists them, so they must be assembled from toolkits, platforms and design systems.",
+ "structure": "fine"
+}

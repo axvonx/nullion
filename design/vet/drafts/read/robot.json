@@ -1,0 +1,66 @@
+{
+ "prompt": "Name a real, physical robot (a specific built machine or model, not a fictional character or a software bot)",
+ "model": "claude-sonnet-5-6",
+ "input": "c4cc089f72201f3c",
+ "players": [
+  {
+   "who": "web or app developer",
+   "reads_as": "Name any famous real robot, mostly consumer products and viral machines they've seen in tech news, not software bots like crawlers or chatbots.",
+   "answers": [
+    "roomba",
+    "spot",
+    "atlas",
+    "asimo",
+    "optimus",
+    "sophia"
+   ]
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "reads_as": "Name a specific physical robot model, including industrial arms, research platforms and space rovers, ideally something less obvious than a Roomba.",
+   "answers": [
+    "spot",
+    "kuka",
+    "ur5",
+    "curiosity",
+    "unimate",
+    "turtlebot"
+   ]
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "reads_as": "Name a real robot, with a lean towards historically important ones from AI and robotics courses as well as current famous ones.",
+   "answers": [
+    "shakey",
+    "asimo",
+    "stanley",
+    "roomba",
+    "atlas",
+    "unimate"
+   ]
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist",
+   "reads_as": "Name any real robot they know from YouTube, toys, combat robot shows, space missions or the news.",
+   "answers": [
+    "roomba",
+    "asimo",
+    "spot",
+    "curiosity",
+    "aibo",
+    "tombstone"
+   ]
+  }
+ ],
+ "other_readings": [
+  "A maker or brand counts as an answer (Boston Dynamics, KUKA, iRobot) even without a specific model.",
+  "A generic type of robot counts (robot arm, robot vacuum, drone, humanoid).",
+  "Spacecraft, rovers and probes count as robots (Perseverance, Voyager, Sojourner).",
+  "Drones, self-driving cars and other autonomous vehicles count as robots (Waymo, DJI Phantom).",
+  "Appliances and machines such as CNC mills or 3D printers count as robots.",
+  "Toy and kit robots count (Furby, Lego Mindstorms, Cozmo, Big Trak).",
+  "Remote-controlled combat robots from BattleBots or Robot Wars count, though they are not autonomous.",
+  "Early automata and animatronics count as real robots (Elektro, the Mechanical Turk, Disney animatronics).",
+  "Only autonomous or programmable machines count, excluding teleoperated ones such as da Vinci or combat bots."
+ ]
+}

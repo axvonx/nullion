@@ -1,0 +1,57 @@
+{
+ "model": "claude-sonnet-5-6",
+ "input": "10508296a4903612",
+ "rejected": [
+  {
+   "guess": "7zip",
+   "verdict": "fair",
+   "why": "7-Zip is primarily an archiver; its bundled file manager is secondary to compression, so it fails the main-job test."
+  }
+ ],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "matches",
+   "note": "Any desktop or terminal program for browsing and managing files, with OS defaults most salient."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "matches",
+   "note": "Leans Linux and terminal but explicitly allows desktop managers."
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "relation": "matches",
+   "note": "Takes the application sense; the doubt about an OS component does not affect the guesses."
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist",
+   "relation": "matches",
+   "note": "PC or phone file-browsing apps, which is within scope."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "MultiEx Commander",
+   "objection": "All four readers: it is a game-archive extractor, not a manager of the filesystem."
+  },
+  {
+   "answer": "File System Visualizer",
+   "objection": "All four readers: it mainly visualizes the tree rather than managing files."
+  },
+  {
+   "answer": "WinSCP",
+   "objection": "All four readers: it is primarily a file transfer client."
+  },
+  {
+   "answer": "PC Tools",
+   "objection": "All four readers: it is a utility suite in which only PC Shell manages files."
+  }
+ ],
+ "clarity": 1,
+ "issue": "Players read the prompt as intended, but a few deep-tier bank entries (archive extractor, visualizer, transfer client, utility suite) stretch the category and draw mild objections.",
+ "reword": null,
+ "sourcing": "curated",
+ "sourcing_why": "The members are real named programs, but no authoritative registry is complete, so they must be assembled from Wikipedia lists, categories and historical sources.",
+ "structure": "fine"
+}

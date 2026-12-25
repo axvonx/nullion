@@ -1,0 +1,66 @@
+{
+ "model": "claude-sonnet-5-6",
+ "input": "a50d48be56111ff0",
+ "rejected": [
+  {
+   "guess": "math",
+   "verdict": "scope-out",
+   "why": "The C++ standard library does include the C math facilities through <cmath>, so a player counting headers or C-inherited parts will feel cheated."
+  },
+  {
+   "guess": "stdio",
+   "verdict": "scope-out",
+   "why": "<cstdio> is formally part of the C++ standard library, but the scope excludes both C-inherited names and headers with no matching std:: symbol."
+  }
+ ],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "matches",
+   "note": "Leans on containers but accepts anything shipped with standard C++ except keywords and third-party code."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "matches",
+   "note": "Reads it as any std:: facility; the complaint about removed adaptors is mild, and the scope counts them deliberately."
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Treats the standard library as the STL: containers, iterators and algorithms."
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist",
+   "relation": "wider",
+   "note": "Includes headers and C-inherited libraries seen in code snippets."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "cin",
+   "objection": "STL-only reading (CS student): stream input is not a container, iterator or algorithm."
+  },
+  {
+   "answer": "thread",
+   "objection": "STL-only reading (CS student): concurrency support is outside the STL."
+  },
+  {
+   "answer": "regex",
+   "objection": "STL-only reading (CS student): text matching is not an STL category."
+  },
+  {
+   "answer": "std::filesystem::exists",
+   "objection": "STL-only reading (CS student): a filesystem query is not an STL algorithm."
+  },
+  {
+   "answer": "std::chrono::steady_clock",
+   "objection": "STL-only reading (CS student): a clock is a time utility, not part of the STL."
+  }
+ ],
+ "clarity": 2,
+ "issue": "\"Component\" invites headers and C-inherited libraries such as math and stdio, which the scope rejects.",
+ "reword": "Name a C++ standard library class, function or object (not C's)",
+ "sourcing": "enumerable",
+ "sourcing_why": "The C++ standard and the cppreference Symbol index define the std:: names.",
+ "structure": "fine"
+}

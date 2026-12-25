@@ -1,0 +1,61 @@
+{
+ "model": "claude-sonnet-5-6",
+ "input": "0ff6c650b21499f8",
+ "rejected": [
+  {
+   "guess": "ransomware",
+   "verdict": "fair",
+   "why": "It is extortion malware rather than a con, the scope excludes it, and the player's own reading favoured social-engineering cons over technical exploits."
+  }
+ ],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "narrower",
+   "note": "Reads 'online' as internet-based, so would object to Telephone slamming, blessing scam, locksmith scam and black money scam; SMS pumping is borderline."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "narrower",
+   "note": "Wants cons played on people, so would object to Click fraud, Ad fraud, SMS pumping, pharming, Telephone slamming and blessing scam."
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "relation": "matches",
+   "note": "Online fraud plus social engineering fits the scope; the reveal objections are mainly to offline entries in the bank."
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist",
+   "relation": "matches",
+   "note": "Ways of being ripped off online, including game and crypto cons, fits the scope."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "blessing scam",
+   "objection": "All readings: a face-to-face street con, not online, phone or text."
+  },
+  {
+   "answer": "locksmith scam",
+   "objection": "Online-scam reading: the con is in-person overcharging, even if the victim found the locksmith online."
+  },
+  {
+   "answer": "Telephone slamming",
+   "objection": "Internet-based reading: unauthorised carrier switching is telecom abuse, not an online scam."
+  },
+  {
+   "answer": "black money scam",
+   "objection": "Online-scam reading: it depends on an in-person demonstration with stained notes."
+  },
+  {
+   "answer": "Click fraud",
+   "objection": "Social-engineering reading: automated ad-billing abuse with no person being conned."
+  }
+ ],
+ "clarity": 2,
+ "issue": "Players read 'online scam' as an internet con aimed at people, while the bank also holds phone-only abuses, in-person cons and automated billing fraud.",
+ "reword": "Name a type of online or phone scam",
+ "sourcing": "curated",
+ "sourcing_why": "Scam types are real and named, but must be assembled from consumer-protection guidance, references and papers, with no single authoritative registry.",
+ "structure": "fine"
+}

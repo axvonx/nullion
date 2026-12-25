@@ -1,0 +1,55 @@
+{
+ "model": "claude-sonnet-5-6",
+ "input": "848a48a13a95150c",
+ "rejected": [],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "wider",
+   "note": "Also counts internet radio and video-based music apps, which the scope partly excludes, though no guess was affected."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "matches",
+   "note": "Company streaming services, mainstream first; the smart-speaker angle does not change membership."
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "relation": "matches",
+   "note": "The plain sense of an online music streaming platform."
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist",
+   "relation": "matches",
+   "note": "Includes free, indie and audiophile services, as the scope does."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "Electric Jukebox",
+   "objection": "All four readers: it is a hardware gadget with bundled music, not a streaming service by that description."
+  },
+  {
+   "answer": "GhostTunes",
+   "objection": "All four readers: it was mainly a download store, which is not a streaming service."
+  },
+  {
+   "answer": "Endel",
+   "objection": "All four readers: it generates soundscapes and does not stream songs."
+  },
+  {
+   "answer": "This Is My Jam",
+   "objection": "Developer, engineer and student: it was a song-sharing social site with playback borrowed from elsewhere."
+  },
+  {
+   "answer": "PeopleSound",
+   "objection": "Developer, engineer and student: it was a download and artist promotion site, not a streaming service."
+  }
+ ],
+ "clarity": 2,
+ "issue": "The prompt reads as intended, but the reveal includes hardware, download-store, song-sharing and generative-sound entries that players rightly do not count as music streaming services, so the fix belongs mainly in the bank.",
+ "reword": "Name a music streaming service (app or website)",
+ "sourcing": "curated",
+ "sourcing_why": "The services are real and named, but no authoritative registry exists, so they must be assembled from category pages and other lists.",
+ "structure": "fine"
+}

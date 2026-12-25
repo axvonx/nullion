@@ -1,0 +1,94 @@
+{
+ "model": "claude-sonnet-5-6",
+ "input": "ee391b746b43c813",
+ "players": [
+  {
+   "who": "web or app developer",
+   "objects_to": [
+    {
+     "answer": "Nanite",
+     "why": "It's an Unreal Engine geometry system, not a toggle or slider I'd see in a menu."
+    },
+    {
+     "answer": "Blood effects",
+     "why": "That's a content or gore option, usually under gameplay rather than video."
+    },
+    {
+     "answer": "Camera shake",
+     "why": "It's a gameplay or accessibility comfort setting, not graphics."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "Nanite",
+     "why": "Engine-internal geometry technology that games don't normally expose as an option."
+    },
+    {
+     "answer": "Blood effects",
+     "why": "A content choice, not a rendering or display option."
+    },
+    {
+     "answer": "Camera shake",
+     "why": "It moves the game camera as a gameplay effect and isn't a GPU or display option."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "Monitor selection",
+     "why": "Picking a screen isn't a graphics technique."
+    },
+    {
+     "answer": "Graphics adapter",
+     "why": "It's a hardware choice, not a rendering technique."
+    },
+    {
+     "answer": "fullscreen",
+     "why": "A window mode, not a rendering technique."
+    },
+    {
+     "answer": "borderless windowed",
+     "why": "Window management, not graphics rendering."
+    },
+    {
+     "answer": "graphics preset",
+     "why": "A bundle of settings, not a technique."
+    },
+    {
+     "answer": "AMD Anti-Lag",
+     "why": "It reduces input latency and renders nothing."
+    },
+    {
+     "answer": "Colorblind mode",
+     "why": "An accessibility option rather than a rendering technique I'd study."
+    },
+    {
+     "answer": "Blood effects",
+     "why": "That's game content, not a rendering technique."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist",
+   "objects_to": [
+    {
+     "answer": "Nanite",
+     "why": "It's engine tech that I don't get as its own switch in the video menu."
+    },
+    {
+     "answer": "EQAA",
+     "why": "That's an AMD driver panel mode, not something in a game's video menu."
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

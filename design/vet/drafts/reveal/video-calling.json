@@ -1,0 +1,86 @@
+{
+ "model": "claude-sonnet-5-6",
+ "input": "010131c89dedb928",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "objects_to": [
+    {
+     "answer": "TokBox",
+     "why": "It was a developer video API platform (OpenTok), the kind of thing I left out."
+    },
+    {
+     "answer": "Voxeet",
+     "why": "Best known as a voice and video SDK and API for developers, not an end-user app."
+    },
+    {
+     "answer": "Vonage",
+     "why": "I think of it mainly as a communications API company, though it has had consumer and business calling."
+    },
+    {
+     "answer": "Yate",
+     "why": "It's a telephony engine for building servers, more underlying tech than an app."
+    },
+    {
+     "answer": "Nautilus",
+     "why": "I know it as the GNOME file manager, which doesn't make calls."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "Nautilus",
+     "why": "That's the GNOME file manager, not a VoIP or video calling program."
+    },
+    {
+     "answer": "TokBox",
+     "why": "A developer API platform, not a calling program."
+    },
+    {
+     "answer": "EchoLink",
+     "why": "Amateur radio linking over the internet is arguably VoIP, but it is really a radio gateway system."
+    },
+    {
+     "answer": "HamSphere",
+     "why": "It's a simulated ham radio service, not really a calling program."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "Nautilus",
+     "why": "That's a file manager, not a VoIP app."
+    },
+    {
+     "answer": "Omegle",
+     "why": "It was a random stranger chat website, not what I'd call a VoIP application."
+    },
+    {
+     "answer": "TokBox",
+     "why": "It was a developer platform rather than a calling application."
+    },
+    {
+     "answer": "HamSphere",
+     "why": "A virtual ham radio is not a VoIP app in the textbook sense."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "Nautilus",
+     "why": "Isn't that the Linux file browser? You can't voice chat on it."
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

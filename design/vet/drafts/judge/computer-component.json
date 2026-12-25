@@ -1,0 +1,55 @@
+{
+ "model": "claude-sonnet-5-6",
+ "input": "41472d3e354e38df",
+ "rejected": [],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "narrower",
+   "note": "Thinks of the parts you spec or install when building a PC, not board-level electronics."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "matches",
+   "note": "Takes it down to chips and connectors, as the scope does; brackets are a negligible extra."
+  },
+  {
+   "who": "CS student",
+   "relation": "narrower",
+   "note": "Thinks of the hardware units listed in an architecture or intro course."
+  },
+  {
+   "who": "gamer and hobbyist",
+   "relation": "narrower",
+   "note": "Thinks of build parts, cooling and accessories that can be seen or handled in a modern PC."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "zero-ohm link",
+   "objection": "PC-build and course readings: a circuit-board manufacturing detail, not a computer component."
+  },
+  {
+   "answer": "transistor",
+   "objection": "PC-build reading: not a part you can pick out or install in a tower."
+  },
+  {
+   "answer": "bleeder resistor",
+   "objection": "Course reading: internal power-supply circuitry, not a computer hardware component."
+  },
+  {
+   "answer": "operational amplifier",
+   "objection": "PC-build reading: a circuit-level electronic part, not a PC part."
+  },
+  {
+   "answer": "safety capacitor",
+   "objection": "Course reading: power-electronics circuitry, not a listed computer component."
+  }
+ ],
+ "clarity": 1,
+ "issue": "Some players picture build-level PC parts while the bank also goes down to board-level electronics, though those are still literally parts inside the case.",
+ "reword": null,
+ "sourcing": "curated",
+ "sourcing_why": "The parts are real and named, but no single registry or standard lists everything found inside a desktop case.",
+ "structure": "fine"
+}

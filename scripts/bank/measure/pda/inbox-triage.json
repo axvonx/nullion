@@ -8,6 +8,15 @@
    "why": "SQFMI's Linux handheld computer."
   }
  ],
+ "BlackBerry": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 2/2",
+   "verdict": "accept",
+   "when": "2026-12-25 13:15 UTC",
+   "why": "RIM's pre-2007 BlackBerry handhelds, like the 950, served as PDAs."
+  }
+ ],
  "Casio B.O.S.S.": [
   {
    "first_why": "Casio organiser line; scope excludes non-programmable electronic organisers.",
@@ -296,6 +305,15 @@
    "verdict": "accept",
    "when": "2026-12-25 12:18 UTC",
    "why": "Pre-2007 Windows Mobile PDA phone."
+  }
+ ],
+ "Palm": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 2/2",
+   "verdict": "accept",
+   "when": "2026-12-25 13:15 UTC",
+   "why": "Palm is a well-known PDA product line, commonly named that way."
   }
  ],
  "Palm Tungsten T3": [

@@ -1,0 +1,76 @@
+{
+ "model": "claude-sonnet-5-6",
+ "input": "bd13119d7e291bc1",
+ "rejected": [
+  {
+   "guess": "electron",
+   "verdict": "scope-out",
+   "why": "Developers commonly call Electron a desktop GUI framework, but the scope excludes it as a web-runtime shell, and the Accepts line's ban on web front-end libraries does not clearly cover it."
+  },
+  {
+   "guess": "react native",
+   "verdict": "bank-gap",
+   "why": "It is not a web library, drives native widgets, and runs on desktop through React Native for Windows and macOS, so it meets the scope's desktop condition."
+  },
+  {
+   "guess": "KDE",
+   "verdict": "fair",
+   "why": "KDE as typed here means a desktop environment built on Qt, not a toolkit."
+  },
+  {
+   "guess": "gnome",
+   "verdict": "fair",
+   "why": "GNOME is a desktop environment built on GTK, not a toolkit."
+  }
+ ],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "wider",
+   "note": "Stretches to mobile and app frameworks generally, including Electron and React Native."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "narrower",
+   "note": "Holds 'toolkit' to native widget libraries, which leaves out Flutter, Flet, Uno Platform, Compose Multiplatform, .NET MAUI and Mac Catalyst."
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "relation": "matches",
+   "note": "Classic programming widget toolkits, consistent with the scope."
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist non-programmer",
+   "relation": "wider",
+   "note": "May drift into desktop environments and game engine UI tools."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "GEOS",
+   "objection": "Developer, embedded and student readers: it is an operating environment, not a toolkit."
+  },
+  {
+   "answer": "OPEN LOOK",
+   "objection": "Developer, embedded and student readers: it is a GUI look-and-feel specification; XView and OLIT are the toolkits."
+  },
+  {
+   "answer": "Mac Catalyst",
+   "objection": "All three technical readers: it is a porting layer for UIKit apps, not a toolkit of its own."
+  },
+  {
+   "answer": "Flutter",
+   "objection": "Embedded engineer's narrower reading: a self-rendering app framework, not a native widget library."
+  },
+  {
+   "answer": ".NET MAUI",
+   "objection": "Embedded engineer's narrower reading: an app framework layered over native toolkits."
+  }
+ ],
+ "clarity": 2,
+ "issue": "The prompt does not say that web-based desktop frameworks such as Electron are excluded, so a developer can have a sensible guess turned away.",
+ "reword": "Name a desktop GUI toolkit (not web-based)",
+ "sourcing": "curated",
+ "sourcing_why": "The toolkits are real and named, but no authoritative registry exists, so the list must be assembled from many places.",
+ "structure": "fine"
+}

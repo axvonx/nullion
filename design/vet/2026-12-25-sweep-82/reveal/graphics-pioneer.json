@@ -1,0 +1,102 @@
+{
+ "model": "claude-sonnet-5-6",
+ "input": "6878136c8d0609b1",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "objects_to": [
+    {
+     "answer": "Douglas Engelbart",
+     "why": "He pioneered interaction and the mouse, not computer graphics."
+    },
+    {
+     "answer": "Steve Wozniak",
+     "why": "He is known for building Apple computers, not for inventing computer graphics."
+    },
+    {
+     "answer": "Isaac Jacob Schoenberg",
+     "why": "He was a mathematician who worked on spline theory, not a graphics person."
+    },
+    {
+     "answer": "Benoit Mandelbrot",
+     "why": "He is a fractal mathematician; graphics only visualised his work."
+    },
+    {
+     "answer": "Bernhard Kerbl",
+     "why": "Gaussian splatting is very recent work, too new to make someone a pioneer of the field."
+    },
+    {
+     "answer": "Ben Mildenhall",
+     "why": "NeRF is a 2020 research result, not helping invent computer graphics."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "Douglas Engelbart",
+     "why": "His foundations are in interactive computing and HCI, not graphics."
+    },
+    {
+     "answer": "Isaac Jacob Schoenberg",
+     "why": "He did pure spline mathematics, not graphics research or engineering."
+    },
+    {
+     "answer": "Benoit Mandelbrot",
+     "why": "Fractal geometry is mathematics, not a foundation of graphics hardware or rendering."
+    },
+    {
+     "answer": "Matthew Tancik",
+     "why": "A recent neural rendering researcher did not lay the foundations."
+    },
+    {
+     "answer": "Bernhard Kerbl",
+     "why": "Gaussian splatting from 2023 is not foundational-era work."
+    },
+    {
+     "answer": "Georgios Kopanas",
+     "why": "A 2023 technique does not make him a founder of the field."
+    },
+    {
+     "answer": "Ben Mildenhall",
+     "why": "NeRF builds on the field rather than founding it."
+    },
+    {
+     "answer": "Johan Andersson",
+     "why": "A modern game-engine architect, not someone who laid the foundations."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "Steve Wozniak",
+     "why": "No foundational graphics technique or system is what he is credited with."
+    },
+    {
+     "answer": "Douglas Engelbart",
+     "why": "He is credited with the mouse and NLS, which are interaction rather than graphics."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "Douglas Engelbart",
+     "why": "He is the mouse guy, not a graphics guy."
+    },
+    {
+     "answer": "Isaac Jacob Schoenberg",
+     "why": "A maths professor working on curves did not push graphics forward in any direct sense."
+    }
+   ],
+   "bothered": "none"
+  }
+ ]
+}

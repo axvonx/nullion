@@ -1,0 +1,74 @@
+{
+ "model": "claude-sonnet-5-6",
+ "input": "3ec6f54f843df9c1",
+ "rejected": [
+  {
+   "guess": "guillermo rauch",
+   "verdict": "bank-gap",
+   "why": "Founder and CEO of Vercel, squarely in scope."
+  },
+  {
+   "guess": "dhh",
+   "verdict": "bank-gap",
+   "why": "David Heinemeier Hansson is a co-owner and CTO of 37signals, widely credited as a Basecamp co-founder, so he and the alias should be accepted."
+  },
+  {
+   "guess": "eben upton",
+   "verdict": "bank-gap",
+   "why": "Raspberry Pi co-founder and CEO, a hardware company leader."
+  },
+  {
+   "guess": "grace hopper",
+   "verdict": "fair",
+   "why": "A computing pioneer who neither founded nor was CEO of a tech company."
+  },
+  {
+   "guess": "jensen",
+   "verdict": "bank-gap",
+   "why": "Jensen Huang is in scope and widely known by this name alone, so it needs an alias."
+  },
+  {
+   "guess": "palmer luckey",
+   "verdict": "bank-gap",
+   "why": "Founder of Oculus and co-founder of Anduril, both technology companies."
+  }
+ ],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "matches",
+   "note": "Founders and CEOs, past or present; the dev-tool preference is only strategy."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "matches",
+   "note": "Leaning toward chip and hardware people does not narrow membership."
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "relation": "matches",
+   "note": "Includes historical figures, but only those who founded or led a company."
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist",
+   "relation": "wider",
+   "note": "Counts game companies generally, while the scope excludes game-only studios."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "Lee Jae-yong",
+   "objection": "Systems engineer: he is Samsung's executive chairman, not its founder or a holder of the CEO title."
+  },
+  {
+   "answer": "Rob Malda",
+   "objection": "Web developer and gamer: he created and edited Slashdot, a news site, and is not seen as a tech company boss."
+  }
+ ],
+ "clarity": 1,
+ "issue": "The prompt reads as intended, apart from slight fuzziness over whether game studios and small web publications count as tech companies.",
+ "reword": null,
+ "sourcing": "curated",
+ "sourcing_why": "Members are real, named people, but no single registry lists all tech founders and CEOs, so they must be assembled from many sources.",
+ "structure": "fine"
+}

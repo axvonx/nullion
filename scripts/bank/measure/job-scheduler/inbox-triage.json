@@ -95,6 +95,16 @@
    "why": "Mainframe workload automation scheduler."
   }
  ],
+ "Celery": [
+  {
+   "of": "Celery beat",
+   "outcome": "aliased to Celery beat",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 13:15 UTC",
+   "why": "Scope rules bare Celery is accepted as an alias of Celery beat."
+  }
+ ],
  "Cloud Composer": [
   {
    "outcome": "accepted",

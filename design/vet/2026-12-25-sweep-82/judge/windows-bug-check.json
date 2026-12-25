@@ -1,0 +1,61 @@
+{
+ "model": "claude-sonnet-5-6",
+ "input": "b7879faf50a10b2a",
+ "rejected": [
+  {
+   "guess": "kernel panic",
+   "verdict": "fair",
+   "why": "It is the Unix/Linux/macOS term for a fatal crash, not the name of a Windows bug check."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "narrower",
+   "note": "Takes a stop code to be one shown on a blue screen, so non-halting live dump codes fall outside; also does not expect hex, which is harmless."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "narrower",
+   "note": "Limits the category to bug checks that actually stop the kernel, excluding live dump codes."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Expects errors seen on a BSOD, so diagnostic and live dump codes do not belong."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "narrower",
+   "note": "Expects messages seen after a blue screen, not background diagnostic captures."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "BLUETOOTH_ERROR_RECOVERY_LIVEDUMP",
+   "objection": "Developer: a recovery capture where the machine did not crash, so it is not a BSOD."
+  },
+  {
+   "answer": "CLUSTER_CSVFS_LIVEDUMP",
+   "objection": "Engineer: a cluster diagnostic capture, not a kernel stop."
+  },
+  {
+   "answer": "CLUSTER_CSV_STATE_TRANSITION_INTERVAL_LIVEDUMP",
+   "objection": "Engineer: the system keeps running, so this is not a stop code."
+  },
+  {
+   "answer": "UNEXPECTED_REVOCATION_LIVEDUMP",
+   "objection": "Gamer: a background diagnostic dump with no blue screen."
+  },
+  {
+   "answer": "WVR_LIVEDUMP_STATE_FAILURE",
+   "objection": "CS student: a live dump is not an error shown on a BSOD."
+  }
+ ],
+ "clarity": 2,
+ "issue": "The prompt says stop code (BSOD), but the bank also includes live dump codes that never halt the system or show a blue screen, and all four players object to them.",
+ "reword": "Name a Windows bug check (BSOD or live dump code)",
+ "sourcing": "enumerable",
+ "sourcing_why": "Microsoft's Bug Check Code Reference and bugcodes.h define the members.",
+ "structure": "The scope contradicts itself by defining a bug check as system-halting while admitting live dump codes; dropping them from the bank would let the original prompt stand."
+}

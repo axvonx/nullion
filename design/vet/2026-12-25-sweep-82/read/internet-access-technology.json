@@ -1,0 +1,61 @@
+{
+ "prompt": "Name an internet access technology",
+ "model": "claude-sonnet-5-6",
+ "input": "07282aafc1049324",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Name a way of getting a connection to the internet, which they take as consumer and mobile connection types, not protocols or providers.",
+   "answers": [
+    "fiber",
+    "cable",
+    "DSL",
+    "5G",
+    "wifi",
+    "satellite"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Name a physical or link-level access method for the last mile, and they'd happily include specific standards and IoT or cellular links.",
+   "answers": [
+    "DSL",
+    "DOCSIS",
+    "GPON",
+    "LTE",
+    "ethernet",
+    "satellite"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Name one of the access network types from the networking textbook's chapter on residential, enterprise and wireless access.",
+   "answers": [
+    "DSL",
+    "cable",
+    "FTTH",
+    "dial-up",
+    "ethernet",
+    "wifi"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name a type of internet connection you could get at home or on your phone, the kind you'd compare for speed and ping.",
+   "answers": [
+    "fiber",
+    "cable",
+    "dsl",
+    "satellite",
+    "5g",
+    "dial up"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Named commercial services or ISPs that provide access, such as Starlink or Comcast.",
+  "Only last-mile wired broadband to the home, excluding wireless, cellular and in-home links.",
+  "Any technology used to get online, including local links and hardware such as Wi-Fi, Ethernet, Bluetooth tethering or a modem.",
+  "Protocols used to establish or authenticate an access session, such as PPP or PPPoE."
+ ]
+}

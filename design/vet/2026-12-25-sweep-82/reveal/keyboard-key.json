@@ -1,0 +1,146 @@
+{
+ "model": "claude-sonnet-5-6",
+ "input": "89c2bac9d6fdacb1",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "objects_to": [
+    {
+     "answer": "MULT PCH",
+     "why": "That's a keypunch control, not a key on a standard computer keyboard."
+    },
+    {
+     "answer": "WRU",
+     "why": "A teleprinter key, not something on a computer keyboard."
+    },
+    {
+     "answer": "LTRS",
+     "why": "A teletype shift code key, not a standard computer key."
+    },
+    {
+     "answer": "FIGS",
+     "why": "Same teletype territory, not a computer keyboard."
+    },
+    {
+     "answer": "Arrow keys",
+     "why": "That's a group of keys, not a key."
+    },
+    {
+     "answer": "Function key",
+     "why": "A category of keys rather than a particular one."
+    },
+    {
+     "answer": "iTouch",
+     "why": "Sounds like a Logitech product feature, not a standard key."
+    },
+    {
+     "answer": "PF1",
+     "why": "A mainframe terminal key, not on a standard keyboard."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "MULT PCH",
+     "why": "Keypunch key, not a PC keyboard."
+    },
+    {
+     "answer": "WRU",
+     "why": "Teletype key, never part of a PC layout."
+    },
+    {
+     "answer": "Here Is",
+     "why": "Teletype and terminal answerback key, not PC."
+    },
+    {
+     "answer": "Closed Apple",
+     "why": "Apple II key, not a PC keyboard."
+    },
+    {
+     "answer": "RUN/STOP",
+     "why": "Commodore key, not PC."
+    },
+    {
+     "answer": "FCTN",
+     "why": "TI-99/4A key, not PC."
+    },
+    {
+     "answer": "Field Exit",
+     "why": "IBM midrange terminal key, not a PC layout."
+    },
+    {
+     "answer": "Sun Props",
+     "why": "Sun workstation key, not a PC keyboard."
+    }
+   ],
+   "bothered": "strong"
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "MULT PCH",
+     "why": "A card punch isn't a computer keyboard."
+    },
+    {
+     "answer": "WRU",
+     "why": "That's a teletype signal key, not a computer key."
+    },
+    {
+     "answer": "Arrow keys",
+     "why": "Plural set, not one key."
+    },
+    {
+     "answer": "Function key",
+     "why": "That's a class of keys, not a specific key."
+    },
+    {
+     "answer": "iTouch",
+     "why": "Looks like a brand name, not a key."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "MULT PCH",
+     "why": "Keypunch machine stuff isn't on any PC keyboard."
+    },
+    {
+     "answer": "WRU",
+     "why": "Teletype key, not on my PC keyboard."
+    },
+    {
+     "answer": "PA1",
+     "why": "Mainframe terminal key, not a PC key."
+    },
+    {
+     "answer": "Field Exit",
+     "why": "Old business terminal key, not a PC one."
+    },
+    {
+     "answer": "Closed Apple",
+     "why": "That's an old Apple computer, not a PC."
+    },
+    {
+     "answer": "RUN/STOP",
+     "why": "Commodore 64 key, not a PC keyboard."
+    },
+    {
+     "answer": "Sun Copy",
+     "why": "Workstation key, not on a PC."
+    },
+    {
+     "answer": "Atari key",
+     "why": "Belongs to Atari machines, not my PC."
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

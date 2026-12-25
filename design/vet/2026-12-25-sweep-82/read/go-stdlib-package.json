@@ -1,0 +1,61 @@
+{
+ "prompt": "Name a Go standard library package",
+ "model": "claude-sonnet-5-6",
+ "input": "818e3db788af5f67",
+ "players": [
+  {
+   "who": "web or app developer",
+   "reads_as": "Name a package that ships with Go (no third-party modules), mostly the ones I'd import in a server or CLI.",
+   "answers": [
+    "fmt",
+    "net/http",
+    "encoding/json",
+    "os",
+    "strings",
+    "context"
+   ]
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "reads_as": "Name any package in Go's standard library, and I lean toward the low-level ones like syscalls, memory and concurrency.",
+   "answers": [
+    "fmt",
+    "os",
+    "syscall",
+    "unsafe",
+    "sync",
+    "encoding/binary"
+   ]
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "reads_as": "Name something you can import in Go without installing anything, probably from the examples I've seen in tutorials or books.",
+   "answers": [
+    "fmt",
+    "math",
+    "strings",
+    "os",
+    "time",
+    "sort"
+   ]
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist, not a programmer",
+   "reads_as": "Name one of the built-in add-ons for the Go programming language (at first I might wonder if it means the board game), so I guess obvious programming words.",
+   "answers": [
+    "math",
+    "time",
+    "random",
+    "http",
+    "string",
+    "json"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Sub-packages such as path/filepath or crypto/sha256 count as separate answers, possibly by last element only (filepath, sha256).",
+  "Wider: Go-team packages outside the standard library, such as golang.org/x/... (x/net, x/sync), might be thought to count.",
+  "Wider: any well-known Go library, such as gin or cobra, if 'standard' is read as 'commonly used'.",
+  "Non-programmer misreading: 'Go' as the board game, with 'standard library' meaning a standard reference collection of Go books or software."
+ ]
+}

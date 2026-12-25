@@ -1,0 +1,130 @@
+{
+ "model": "claude-sonnet-5-6",
+ "input": "1837cbdc4af25a6c",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "objects_to": [
+    {
+     "answer": "VxD",
+     "why": "An old Windows 9x virtual device driver model, not a developer framework or library I would build an app with."
+    },
+    {
+     "answer": "Windows Display Driver Model",
+     "why": "A graphics driver architecture for hardware vendors, not an app-building API."
+    },
+    {
+     "answer": "Broadcast Driver Architecture",
+     "why": "TV tuner driver plumbing, not something an app is built on."
+    },
+    {
+     "answer": "Fahrenheit",
+     "why": "A cancelled 1990s graphics API initiative that never became a usable product."
+    },
+    {
+     "answer": ".NET My Services",
+     "why": "A shelved set of hosted consumer services that developers never really got to build on."
+    },
+    {
+     "answer": "Microsoft Agent",
+     "why": "It reads to me as the Clippy-style animated character feature, though it did have a control."
+    },
+    {
+     "answer": "Visual Basic Extension",
+     "why": "VBX is a control file format for old VB add-ins, not a Microsoft API or framework."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "Fahrenheit",
+     "why": "A cancelled graphics API project that never shipped as an interface."
+    },
+    {
+     "answer": ".NET My Services",
+     "why": "A web service offering that was scrapped, not a programming library."
+    },
+    {
+     "answer": "Visual Basic Extension",
+     "why": "That is a component format, not a Microsoft API or library."
+    },
+    {
+     "answer": "Windows Open Services Architecture",
+     "why": "An umbrella architecture and marketing label rather than an interface you call."
+    },
+    {
+     "answer": "Cross-platform Audio Creation Tool",
+     "why": "XACT is named as an authoring tool, even though it has a runtime library."
+    }
+   ],
+   "bothered": "none"
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "Cross-platform Audio Creation Tool",
+     "why": "The name says it is a tool, not a platform or interface."
+    },
+    {
+     "answer": "Visual Basic Extension",
+     "why": "A file or component format, not a software platform or API."
+    },
+    {
+     "answer": "Fahrenheit",
+     "why": "A project that was abandoned before there was any platform or interface."
+    },
+    {
+     "answer": "I/O completion port",
+     "why": "It is an operating system mechanism or kernel object rather than an API or framework."
+    },
+    {
+     "answer": "Overlapped I/O",
+     "why": "It is an I/O technique, not a named platform or interface."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "Language Integrated Query",
+     "why": "A C# language feature for programmers, not something a game or program installs."
+    },
+    {
+     "answer": "ASP.NET MVC",
+     "why": "Website-building stuff, nothing I see in installers or driver settings."
+    },
+    {
+     "answer": "Entity Framework",
+     "why": "A database coding library, not a runtime my games ask for."
+    },
+    {
+     "answer": "Roslyn",
+     "why": "That is a compiler for developers, not something programs need me to install."
+    },
+    {
+     "answer": "Blazor",
+     "why": "A web development framework, unrelated to running games."
+    },
+    {
+     "answer": "Semantic Kernel",
+     "why": "An AI developer toolkit, not a runtime or driver component."
+    },
+    {
+     "answer": "SQL Server Management Objects",
+     "why": "Database administration programming, not what I think of as stuff games need."
+    },
+    {
+     "answer": "Visual Studio Tools for Office",
+     "why": "Sounds like developer tooling for Office add-ins rather than something a game needs."
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

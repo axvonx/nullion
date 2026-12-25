@@ -1,0 +1,50 @@
+{
+ "model": "claude-sonnet-5-6",
+ "input": "53d56a6cde0e9660",
+ "rejected": [
+  {
+   "guess": "bantumi",
+   "verdict": "bank-gap",
+   "why": "Bantumi was a preinstalled Nokia game, squarely within the scope's preinstalled phone games."
+  },
+  {
+   "guess": "doom",
+   "verdict": "bank-gap",
+   "why": "Doom had official phone releases, including id's iOS port, so it counts as a port."
+  },
+  {
+   "guess": "chess",
+   "verdict": "bank-gap",
+   "why": "Phone chess games were officially released and bundled, and the bank already takes generic titles such as Solitaire and Minesweeper."
+  }
+ ],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "matches",
+   "note": "Any game shipped on a phone, native or ported."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "matches",
+   "note": "Includes feature-phone, Java and smartphone titles plus ports."
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "relation": "matches",
+   "note": "Any phone-available game, with ports allowed."
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist",
+   "relation": "matches",
+   "note": "Any game with a mobile version, ports included."
+  }
+ ],
+ "surprises": [],
+ "clarity": 0,
+ "issue": "",
+ "reword": null,
+ "sourcing": "curated",
+ "sourcing_why": "Members are real named releases, but no single registry covers feature-phone, carrier-store, iOS and Android titles, including delisted ones.",
+ "structure": "fine"
+}

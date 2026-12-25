@@ -1,0 +1,130 @@
+{
+ "model": "claude-sonnet-5-6",
+ "input": "74eb849c7ce22cbe",
+ "players": [
+  {
+   "who": "web or app developer",
+   "objects_to": [
+    {
+     "answer": "LEGO Mindstorms",
+     "why": "It's a building kit you make robots from, not one robot"
+    },
+    {
+     "answer": "LEGO Spike Prime",
+     "why": "An educational kit, not a robot"
+    },
+    {
+     "answer": "Arduino Robot",
+     "why": "Sounds like a DIY board or kit, not a famous robot"
+    },
+    {
+     "answer": "Mobile Servicing System",
+     "why": "A space station arm system, reads as equipment rather than a robot"
+    },
+    {
+     "answer": "Canadarm",
+     "why": "A crane-like arm that astronauts steer, not what I'd call a robot"
+    },
+    {
+     "answer": "CyberKnife",
+     "why": "A radiation therapy machine, medical equipment"
+    },
+    {
+     "answer": "SPHERES",
+     "why": "Sounds like a satellite experiment, not a robot"
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "Elektro",
+     "why": "A 1939 show automaton with canned, voice-triggered tricks, not a robot in the engineering sense"
+    },
+    {
+     "answer": "AIdol",
+     "why": "A barely working demo humanoid known for falling over, though still hardware"
+    },
+    {
+     "answer": "LEGO Mindstorms",
+     "why": "A kit, not a specific robot model"
+    },
+    {
+     "answer": "LEGO Spike Prime",
+     "why": "An education kit, not a robot model"
+    },
+    {
+     "answer": "REMUS",
+     "why": "An AUV is fine, but the line with Seaglider blurs into vehicles rather than robots"
+    },
+    {
+     "answer": "CyberKnife",
+     "why": "A radiotherapy system that happens to use a KUKA arm; the product is a treatment machine"
+    },
+    {
+     "answer": "Automower",
+     "why": "A product line name for mowers rather than a specific model"
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "LEGO Mindstorms",
+     "why": "A kit for building robots, not a particular robot"
+    },
+    {
+     "answer": "LEGO Spike Prime",
+     "why": "A classroom kit, not a robot"
+    },
+    {
+     "answer": "Seaglider",
+     "why": "An underwater glider seems like an instrument or vehicle, not a robot"
+    },
+    {
+     "answer": "CyberKnife",
+     "why": "A radiation treatment system, not what courses call a robot"
+    },
+    {
+     "answer": "SPHERES",
+     "why": "Reads as a satellite testbed rather than a robot"
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist",
+   "objects_to": [
+    {
+     "answer": "LEGO Mindstorms",
+     "why": "That's a kit you build robots with, not a robot"
+    },
+    {
+     "answer": "LEGO Spike Prime",
+     "why": "Also just a building set"
+    },
+    {
+     "answer": "CyberKnife",
+     "why": "A hospital radiation machine, not a robot to me"
+    },
+    {
+     "answer": "Seaglider",
+     "why": "Sounds like an underwater drone or sensor, not a robot"
+    },
+    {
+     "answer": "Automower",
+     "why": "A lawnmower brand line, though it does drive itself"
+    },
+    {
+     "answer": "SPHERES",
+     "why": "Little floating satellites, not robots I'd name"
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

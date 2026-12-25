@@ -1,0 +1,55 @@
+{
+ "model": "claude-sonnet-5-6",
+ "input": "09f7c8cfddafbf42",
+ "rejected": [],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "matches",
+   "note": "Any game that ran under MS-DOS, including ones later ported elsewhere; 'probably' leaving out Windows-era titles agrees with the scope."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "matches",
+   "note": "Native DOS games, including the bundled BASIC ones; the hardware-setup colour does not restrict membership."
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "relation": "matches",
+   "note": "Classic DOS-era PC games; the loose sense of platform history does not change the set."
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist",
+   "relation": "matches",
+   "note": "'Originally released for DOS' is slightly tighter on wording, but this player typed and accepted multiplatform titles."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "Castle of the Winds",
+   "objection": "Every DOS reading: it is a Windows 3.x game with no DOS release, which the scope explicitly excludes."
+  },
+  {
+   "answer": "Stars!",
+   "objection": "Every DOS reading: it was released for Windows, not MS-DOS."
+  },
+  {
+   "answer": "Hands of Necromancy",
+   "objection": "Every DOS reading: it is a modern source-port-based game, which the scope excludes."
+  },
+  {
+   "answer": "PO'ed",
+   "objection": "Every DOS reading: it was a 3DO and PlayStation shooter with no DOS release."
+  },
+  {
+   "answer": "Radical Rex",
+   "objection": "Every DOS reading: it is a console platformer with no known DOS release."
+  }
+ ],
+ "clarity": 2,
+ "issue": "The prompt reads as intended, but the bank includes Windows-only, console-only and modern titles that players will recognise as not MS-DOS games.",
+ "reword": "Name a game released for MS-DOS",
+ "sourcing": "curated",
+ "sourcing_why": "The games are real and named, but no authoritative registry of DOS releases exists, so membership must be assembled and checked across many sources.",
+ "structure": "The category is sound, but harvesting from broad categories (first-person shooters, side-scrolling platformers, shareware) lets in non-DOS games, so those entries need a platform check; rewording alone will not fix this."
+}

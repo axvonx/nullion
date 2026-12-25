@@ -1,0 +1,62 @@
+{
+ "prompt": "Name a machine translation system",
+ "model": "claude-sonnet-5-6",
+ "input": "443bb7b9e5bbde93",
+ "players": [
+  {
+   "who": "web or app developer",
+   "reads_as": "Name any software or service that automatically translates text between human languages, mostly the consumer apps and cloud APIs they might integrate.",
+   "answers": [
+    "google translate",
+    "deepl",
+    "aws translate",
+    "azure translator",
+    "chatgpt",
+    "bing translator"
+   ]
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "reads_as": "Name a translator between human languages, though they briefly wonder whether it means a compiler or binary translator before settling on natural language.",
+   "answers": [
+    "google translate",
+    "deepl",
+    "babelfish",
+    "systran",
+    "bing translator",
+    "moses"
+   ]
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "reads_as": "Name an MT system in the NLP sense, including historic and research systems and models as well as products.",
+   "answers": [
+    "google translate",
+    "GNMT",
+    "systran",
+    "moses",
+    "SYSTRAN's rival METEO",
+    "deepl"
+   ]
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist",
+   "reads_as": "Name a translator app or website, the kind used to read foreign game text or chat.",
+   "answers": [
+    "google translate",
+    "deepl",
+    "bing translator",
+    "papago",
+    "yandex translate",
+    "babelfish"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Translators of machine code: binary translation or emulation layers such as Rosetta 2, QEMU or Prism.",
+  "Compilers or assemblers, reading it as a system that translates source into machine language.",
+  "Narrower: only statistical or neural research engines and toolkits such as Moses, Marian or OpenNMT, not consumer apps.",
+  "Wider: general LLMs such as ChatGPT or Claude used for translation.",
+  "Wider: speech or hardware translators such as Pocketalk or live-translating earbuds."
+ ]
+}

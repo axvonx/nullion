@@ -10,6 +10,9 @@ id: soviet-computer · domain: hardware-security-history · status: approved
 - Setun | Setun-70 | Сетунь | Setun ternary computer
   note: true, false, and of course you said the ternary one.
 
+## Null pointer exception
+- Elektronika (auto)
+
 ## Memory leak
 - M-2 | Fast Universal Digital Computer M-2 (auto)
 
@@ -83,7 +86,7 @@ id: soviet-computer · domain: hardware-security-history · status: approved
 - Pravetz 16 (auto)
 - Apogey BK-01 (auto)
 - Partner 01.01 (auto)
-- Poly-Computer 880 (auto)
+- Poly-Computer 880 | Poly 880 (auto)
 - Tesla PMD 80 (auto)
 - SAPI-1 (auto)
 - K-202 (auto)
@@ -167,11 +170,11 @@ id: soviet-computer · domain: hardware-security-history · status: approved
 - MERA 400 (auto)
 - MESz-1 (auto)
 - Odra 1204 (auto)
-- PMI-80 (auto)
+- PMI-80 | Tesla PMI-80 (auto)
 - Profi (auto)
 - Robotron 300 (auto)
 - Robotron A 7150 (auto)
-- SAPO (auto)
+- SAPO | Samočinný počítač (auto)
 - SM-1800 (auto)
 - SM-3 (auto)
 - Videoton R-10 (auto)

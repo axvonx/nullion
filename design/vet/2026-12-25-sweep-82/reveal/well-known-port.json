@@ -1,0 +1,110 @@
+{
+ "model": "claude-sonnet-5-6",
+ "input": "588151b2f197bb24",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "objects_to": [
+    {
+     "answer": "123",
+     "why": "NTP runs over UDP, so it isn't a TCP port I'd name."
+    },
+    {
+     "answer": "51820",
+     "why": "WireGuard is UDP only."
+    },
+    {
+     "answer": "33434",
+     "why": "It's the traceroute UDP probe range, not a TCP service."
+    },
+    {
+     "answer": "4789",
+     "why": "VXLAN is UDP encapsulation, not a TCP service."
+    },
+    {
+     "answer": "26",
+     "why": "No conventional service sits there."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "26",
+     "why": "IANA lists it as unassigned, so it has no well-known service."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "27017",
+     "why": "MongoDB's port is far above 1023."
+    },
+    {
+     "answer": "6379",
+     "why": "Redis is outside the well-known range."
+    },
+    {
+     "answer": "3389",
+     "why": "RDP is above 1023."
+    },
+    {
+     "answer": "11211",
+     "why": "Memcached is above 1023."
+    },
+    {
+     "answer": "51820",
+     "why": "It's in the dynamic/private range, nowhere near well-known."
+    },
+    {
+     "answer": "9092",
+     "why": "Kafka's default is above 1023."
+    },
+    {
+     "answer": "33434",
+     "why": "It's a traceroute probe number above 1023, not a textbook service port."
+    },
+    {
+     "answer": "26",
+     "why": "It isn't a standard protocol's port."
+    }
+   ],
+   "bothered": "strong"
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "101",
+     "why": "The old host name server never shows up in router or game setup guides."
+    },
+    {
+     "answer": "103",
+     "why": "An obsolete OSI-era gateway port isn't something anyone forwards."
+    },
+    {
+     "answer": "107",
+     "why": "Remote Telnet Service isn't in any setup guide I'd read."
+    },
+    {
+     "answer": "129",
+     "why": "A password generator protocol isn't a port you see in home networking."
+    },
+    {
+     "answer": "242",
+     "why": "Nothing I'd configure on a router uses it."
+    },
+    {
+     "answer": "26",
+     "why": "I don't know of any game or guide that uses it."
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

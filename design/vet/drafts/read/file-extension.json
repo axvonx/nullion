@@ -1,0 +1,64 @@
+{
+ "prompt": "Name a file extension for programs, installers or system files (like .exe)",
+ "model": "claude-sonnet-5-6",
+ "input": "2d01ddd29a1fecd9",
+ "players": [
+  {
+   "who": "web or app developer",
+   "reads_as": "Name extensions of executable, installable or binary system files, mostly on Windows, macOS and mobile, probably excluding source code and ordinary documents.",
+   "answers": [
+    ".dll",
+    ".msi",
+    ".apk",
+    ".dmg",
+    ".ipa",
+    ".bat"
+   ]
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "reads_as": "Name extensions for binaries, libraries, drivers and firmware images across any OS, so I'd happily go beyond Windows.",
+   "answers": [
+    ".dll",
+    ".sys",
+    ".so",
+    ".bin",
+    ".elf",
+    ".hex"
+   ]
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "reads_as": "Name file extensions for executable or compiled or system-level files, with .exe setting the pattern and scripts probably counting.",
+   "answers": [
+    ".dll",
+    ".bat",
+    ".sh",
+    ".jar",
+    ".msi",
+    ".o"
+   ]
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist",
+   "reads_as": "Name the Windows-style files you run, install or find in system folders, plus the installers on phones and Macs.",
+   "answers": [
+    ".dll",
+    ".msi",
+    ".bat",
+    ".apk",
+    ".sys",
+    ".iso"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Windows only: extensions found in Windows for programs, installers and system files.",
+  "Strictly directly runnable files (.exe, .com, .bat, .app), excluding libraries, drivers and config.",
+  "Installers and packages only, across platforms (.msi, .pkg, .deb, .rpm, .apk).",
+  "Executable in the security sense: anything that can run code if opened, including scripts and malware carriers (.scr, .vbs, .ps1, .js).",
+  "System files broadly, including configuration, log and driver files (.ini, .cfg, .log, .dat, .inf).",
+  "Compiled build outputs and intermediates (.o, .obj, .lib, .a, .class, .pyc).",
+  "Disk images and firmware used to install systems (.iso, .img, .rom, .bin)."
+ ]
+}

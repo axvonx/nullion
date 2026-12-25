@@ -1,0 +1,52 @@
+{
+ "model": "claude-sonnet-5-6",
+ "input": "4a14960acc5840bd",
+ "players": [
+  {
+   "who": "web or app developer",
+   "objects_to": [],
+   "bothered": "none"
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "Polishing Cloth",
+     "why": "A piece of fabric, not a device or hardware."
+    },
+    {
+     "answer": "iPod Socks",
+     "why": "Knitted sleeves are merchandise, not hardware."
+    },
+    {
+     "answer": "iPhone Leather Wallet",
+     "why": "A leather card holder is an accessory, not a device."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "objects_to": [],
+   "bothered": "none"
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist",
+   "objects_to": [
+    {
+     "answer": "Xserve",
+     "why": "It's a rack server running Mac OS X, which feels like a Mac computer by another name."
+    },
+    {
+     "answer": "Polishing Cloth",
+     "why": "A cloth isn't a gadget or a service."
+    },
+    {
+     "answer": "iPod Socks",
+     "why": "Socks for an iPod aren't a gadget."
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

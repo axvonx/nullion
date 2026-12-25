@@ -1,0 +1,65 @@
+{
+ "model": "claude-sonnet-5-6",
+ "input": "9a533bd94fff9450",
+ "rejected": [
+  {
+   "guess": "jmp",
+   "verdict": "fair",
+   "why": "JMP is an x86 mnemonic, not an ARM one; ARM uses B."
+  },
+  {
+   "guess": "load",
+   "verdict": "fair",
+   "why": "An English description of an operation, not a mnemonic; the ARM mnemonic is LDR."
+  },
+  {
+   "guess": "store",
+   "verdict": "fair",
+   "why": "An English description of an operation, not a mnemonic; the ARM mnemonic is STR."
+  },
+  {
+   "guess": "move",
+   "verdict": "fair",
+   "why": "The assembly mnemonic is MOV; 'move' is not written in ARM assembly."
+  },
+  {
+   "guess": "NEON",
+   "verdict": "fair",
+   "why": "NEON names a SIMD extension, not a single instruction."
+  },
+  {
+   "guess": "jump",
+   "verdict": "fair",
+   "why": "A generic term, not an ARM mnemonic; ARM calls it a branch (B)."
+  }
+ ],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "matches",
+   "note": "Wants an ARM mnemonic; the x86 guess reflects a knowledge gap, not a different reading."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "matches",
+   "note": "Any mnemonic from A32, Thumb or A64, extensions included, is exactly the scope."
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "relation": "matches",
+   "note": "Textbook ARM assembly mnemonics are all in scope."
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist non-programmer",
+   "relation": "wider",
+   "note": "Also allows features or extensions and plain-English operation names."
+  }
+ ],
+ "surprises": [],
+ "clarity": 1,
+ "issue": "A non-programmer may not know that an instruction means a specific assembly mnemonic rather than a feature or a plain-English operation.",
+ "reword": null,
+ "sourcing": "enumerable",
+ "sourcing_why": "The Arm Architecture Reference Manual and the A64 and A32/T32 instruction set references list every mnemonic.",
+ "structure": "fine"
+}

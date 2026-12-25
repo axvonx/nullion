@@ -1,0 +1,66 @@
+{
+ "model": "claude-sonnet-5-6",
+ "input": "a109ebabe2c55537",
+ "rejected": [
+  {
+   "guess": "Jensen Huang",
+   "verdict": "scope-out",
+   "why": "Players widely call the Nvidia co-founder a GPU pioneer, especially with Priem and Malachowsky accepted, but the scope excludes him as an executive."
+  },
+  {
+   "guess": "John Lasseter",
+   "verdict": "scope-out",
+   "why": "He is commonly called a computer animation pioneer for early Pixar CGI, but the scope excludes directors without technical credit."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "matches",
+   "note": "Technical inventors of graphics, with game-engine figures included; the reveal objections are mild and concern borderline or recent names."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "narrower",
+   "note": "Limits the answer to foundational-era graphics research and engineering, excluding recent work, pure maths and interaction."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "matches",
+   "note": "Named techniques and systems, in line with the scope's technical-credit test."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "wider",
+   "note": "Includes GPU company heads and Pixar creative leaders."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "Douglas Engelbart",
+   "objection": "Systems engineer: an interaction and HCI pioneer, not a graphics one."
+  },
+  {
+   "answer": "Steve Wozniak",
+   "objection": "CS student: known for building Apple computers, not for a foundational graphics technique."
+  },
+  {
+   "answer": "Isaac Jacob Schoenberg",
+   "objection": "Systems engineer: a pure spline mathematician, not a graphics researcher or engineer."
+  },
+  {
+   "answer": "Benoit Mandelbrot",
+   "objection": "Systems engineer: fractal mathematics is not a foundation of rendering or graphics hardware."
+  },
+  {
+   "answer": "Ben Mildenhall",
+   "objection": "Systems engineer: recent neural rendering builds on the field rather than founding it."
+  }
+ ],
+ "clarity": 2,
+ "issue": "\"Pioneer\" lets hobbyists offer famous GPU executives and Pixar directors, while the scope requires personal technical credit.",
+ "reword": "Name a computer graphics pioneer (on the technical side)",
+ "sourcing": "open-ended",
+ "sourcing_why": "Whether a contribution is landmark enough to make someone a pioneer is a judgement call, and no registry defines the members.",
+ "structure": "fine"
+}

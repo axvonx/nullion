@@ -1,0 +1,61 @@
+{
+ "model": "claude-sonnet-5-6",
+ "input": "404897379d5f3202",
+ "rejected": [
+  {
+   "guess": "Elektronika",
+   "verdict": "bank-gap",
+   "why": "The scope accepts a bare brand that maps to bank entries, and Elektronika covers the BK, 60, 85, 100 and D3-28."
+  }
+ ],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "matches",
+   "note": "Any Soviet or Warsaw Pact computer model or family, clones included."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "matches",
+   "note": "Mainframes, minis and micros count and bare chips do not, as in the scope."
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Leans to historically notable pioneering machines, though this is mostly a notability preference rather than a membership limit."
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist",
+   "relation": "narrower",
+   "note": "Thinks of home micros and Spectrum clones, while the scope also includes mainframes, minis and military computers."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "BESM",
+   "objection": "Gamer and hobbyist: a room-filling scientific mainframe, not a home computer."
+  },
+  {
+   "answer": "Strela",
+   "objection": "Gamer and hobbyist: a 1950s vacuum-tube mainframe, not a home micro."
+  },
+  {
+   "answer": "ES EVM",
+   "objection": "Gamer and hobbyist: an institutional mainframe series, not a home computer."
+  },
+  {
+   "answer": "5E26",
+   "objection": "Gamer and hobbyist: a military missile-defence computer, not a home or gaming machine."
+  },
+  {
+   "answer": "Argon-16",
+   "objection": "Gamer and hobbyist: a spacecraft onboard computer, not a home micro."
+  }
+ ],
+ "clarity": 1,
+ "issue": "Some players picture mainly home micros or landmark machines, although the plain word \"computer\" rightly covers everything in the scope.",
+ "reword": null,
+ "sourcing": "curated",
+ "sourcing_why": "The machines are real and named, but no single authoritative registry lists them, so they must be assembled from many sources.",
+ "structure": "fine"
+}

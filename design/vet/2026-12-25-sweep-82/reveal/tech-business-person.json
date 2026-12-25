@@ -1,0 +1,49 @@
+{
+ "model": "claude-sonnet-5-6",
+ "input": "be4670c512aa3e50",
+ "players": [
+  {
+   "who": "web or app developer",
+   "objects_to": [
+    {
+     "answer": "Astro Teller",
+     "why": "He's best known for running X, an Alphabet division, so it isn't obvious he counts as a company founder or CEO."
+    },
+    {
+     "answer": "Rob Malda",
+     "why": "I know him as the creator of Slashdot, a community news site, not as a tech company boss."
+    }
+   ],
+   "bothered": "none"
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "Lee Jae-yong",
+     "why": "He chairs Samsung but never founded it or held the CEO title."
+    },
+    {
+     "answer": "Astro Teller",
+     "why": "Heading a research lab inside Alphabet isn't the same as being CEO of a tech company."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "objects_to": [],
+   "bothered": "none"
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist",
+   "objects_to": [
+    {
+     "answer": "Rob Malda",
+     "why": "He ran Slashdot as its editor, which doesn't make him a tech boss to me."
+    }
+   ],
+   "bothered": "none"
+  }
+ ]
+}

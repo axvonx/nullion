@@ -1,0 +1,61 @@
+{
+ "prompt": "Name an Apache Software Foundation project",
+ "model": "claude-sonnet-5-6",
+ "input": "dd5d254a5af0bae7",
+ "players": [
+  {
+   "who": "web or app developer",
+   "reads_as": "Name any software project under the Apache Software Foundation, and I'd reach first for the ones I've met in web stacks and Java builds, counting the HTTP server simply as \"Apache\".",
+   "answers": [
+    "kafka",
+    "tomcat",
+    "maven",
+    "cassandra",
+    "spark",
+    "httpd"
+   ]
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "reads_as": "Name an ASF-hosted project, and I'd favour the server, infrastructure and lower-level ones I've run or linked against.",
+   "answers": [
+    "httpd",
+    "nuttx",
+    "subversion",
+    "kafka",
+    "zookeeper",
+    "arrow"
+   ]
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "reads_as": "Name an Apache project, especially the well-known distributed systems and big data ones from courses.",
+   "answers": [
+    "hadoop",
+    "spark",
+    "kafka",
+    "cassandra",
+    "zookeeper",
+    "hbase"
+   ]
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist, not a programmer",
+   "reads_as": "Name something made by the Apache people, which I know mostly as the web server and OpenOffice.",
+   "answers": [
+    "apache http server",
+    "openoffice",
+    "tomcat",
+    "guacamole",
+    "hadoop",
+    "subversion"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Only current top-level projects count, excluding retired (Attic) and incubating ones.",
+  "Any project ever under the ASF counts, including retired, incubating and donated-then-departed ones.",
+  "Sub-projects and components (e.g. Log4j, PDFBox sub-modules, Spark SQL) count as projects in their own right.",
+  "Anything with \"Apache\" in its name or released under the Apache License counts (e.g. Android, Kubernetes), a mistaken but plausible widening."
+ ]
+}

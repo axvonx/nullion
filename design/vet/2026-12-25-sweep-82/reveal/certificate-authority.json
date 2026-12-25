@@ -1,0 +1,94 @@
+{
+ "model": "claude-sonnet-5-6",
+ "input": "f1a592cffe68079f",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "objects_to": [
+    {
+     "answer": "PKIoverheid",
+     "why": "That's the Dutch government's PKI scheme, not somewhere I'd get an HTTPS cert."
+    },
+    {
+     "answer": "India CCA",
+     "why": "It's a regulator that licenses CAs and runs the national root; it doesn't issue site certs."
+    },
+    {
+     "answer": "ANSSI",
+     "why": "That's France's cybersecurity agency, not a TLS cert provider."
+    },
+    {
+     "answer": "AOL",
+     "why": "AOL is an internet service and media company; I've never seen it as an HTTPS issuer."
+    },
+    {
+     "answer": "DigiNotar",
+     "why": "It was hacked, distrusted and went bankrupt, so browsers don't trust it."
+    },
+    {
+     "answer": "CNNIC",
+     "why": "Browsers distrusted it, and it's known to me as China's domain registry."
+    },
+    {
+     "answer": "Government of Taiwan GRCA",
+     "why": "A government internal root for its own agencies, not a CA I'd use for a site."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "RapidSSL",
+     "why": "It's a reseller-style product brand issuing under another company's root, not a root CA in the trust store."
+    },
+    {
+     "answer": "ZeroSSL",
+     "why": "Its certs chain to Sectigo's roots; it has no root of its own in the store."
+    },
+    {
+     "answer": "Certainly",
+     "objection": "",
+     "why": "Fastly's CA is a real public root, but I'd check it; it has its own roots, so the worry is only that it looks like a word."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "objects_to": [],
+   "bothered": "none"
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "ANSSI",
+     "why": "That's a French government security agency, not a company that gives sites a padlock."
+    },
+    {
+     "answer": "India CCA",
+     "why": "Sounds like a government regulator, not a certificate company."
+    },
+    {
+     "answer": "Government of Taiwan GRCA",
+     "why": "A government isn't a padlock company."
+    },
+    {
+     "answer": "PKIoverheid",
+     "why": "Looks like a government system, not a company."
+    },
+    {
+     "answer": "Krajowa Izba Rozliczeniowa",
+     "why": "It's a Polish bank clearing house, so why is a banking body here?"
+    },
+    {
+     "answer": "AOL",
+     "why": "AOL was dial-up and email, not certificates."
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

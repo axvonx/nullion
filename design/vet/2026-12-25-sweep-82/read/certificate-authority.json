@@ -1,0 +1,61 @@
+{
+ "prompt": "Name a certificate authority",
+ "model": "claude-sonnet-5-6",
+ "input": "67cb990fb0f063bf",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Name an organization that issues TLS/SSL certificates that browsers trust, mostly the ones I've used for HTTPS on sites, not internal or self-run CAs.",
+   "answers": [
+    "lets encrypt",
+    "digicert",
+    "cloudflare",
+    "godaddy",
+    "sectigo",
+    "comodo"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Name a public root CA whose certificate would sit in a device's trust store, though I might also wonder whether vendor roots like cloud IoT ones count.",
+   "answers": [
+    "digicert",
+    "globalsign",
+    "lets encrypt",
+    "verisign",
+    "entrust",
+    "amazon"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Name a trusted third party in a public key infrastructure that signs certificates, with textbook examples being fine, including historical ones.",
+   "answers": [
+    "verisign",
+    "lets encrypt",
+    "digicert",
+    "comodo",
+    "godaddy",
+    "thawte"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name a company that gives websites the padlock, or the names I've seen in certificate popups and antivirus or hosting ads.",
+   "answers": [
+    "verisign",
+    "lets encrypt",
+    "godaddy",
+    "norton",
+    "digicert",
+    "comodo"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Name a CA software or tool used to run your own authority (e.g. step-ca, EJBCA, AD Certificate Services, OpenSSL, easy-rsa).",
+  "Name a body that issues professional IT certifications (e.g. CompTIA, Cisco), taking 'certificate' as a credential.",
+  "Name any signer of certificates, including code-signing or platform vendor authorities (e.g. Apple, Microsoft).",
+  "Name a government or national root CA (e.g. a country's eID or national PKI authority)."
+ ]
+}

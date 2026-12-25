@@ -1,0 +1,138 @@
+{
+ "model": "claude-sonnet-5-6",
+ "input": "a371e67413bd0c9a",
+ "players": [
+  {
+   "who": "web or app developer",
+   "objects_to": [
+    {
+     "answer": "DX film edge barcode",
+     "why": "It's an application-specific film marking, not a symbology I'd pick in a scanning library."
+    },
+    {
+     "answer": "Patch Code",
+     "why": "It's a document-separator mark for scanners, more a control pattern than a barcode type."
+    },
+    {
+     "answer": "Facing Identification Mark",
+     "why": "It's a mail orientation mark that tells sorters which way the envelope faces, not a data barcode."
+    },
+    {
+     "answer": "Flattermarken",
+     "why": "Those are printer's collation marks on book spines and encode no data."
+    },
+    {
+     "answer": "ARTag",
+     "why": "It's an augmented reality fiducial marker for pose tracking, not a barcode."
+    },
+    {
+     "answer": "ArUco",
+     "why": "It's an OpenCV marker for camera pose estimation, which I wouldn't call a barcode."
+    },
+    {
+     "answer": "RUNE-Tag",
+     "why": "It's a computer vision fiducial made of dots, not a barcode."
+    },
+    {
+     "answer": "Pharmazentralnummer",
+     "why": "It's a German drug identification number, carried in Code 39, not its own symbology."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "ARTag",
+     "why": "A vision fiducial that no barcode scanner manual lists as a symbology."
+    },
+    {
+     "answer": "ArUco",
+     "why": "A camera tracking marker decoded by vision software, not a scanner symbology."
+    },
+    {
+     "answer": "AprilTag",
+     "why": "A robotics fiducial for localisation, not a barcode symbology."
+    },
+    {
+     "answer": "RUNE-Tag",
+     "why": "A fiducial marker, not something in a scanner configuration manual."
+    },
+    {
+     "answer": "Flattermarken",
+     "why": "Bindery collation marks that carry nothing a scanner decodes."
+    },
+    {
+     "answer": "Facing Identification Mark",
+     "why": "An orientation indicator for mail sorting, not a symbology."
+    },
+    {
+     "answer": "Cauzin Softstrip",
+     "why": "A paper data storage format for loading programs, not a barcode symbology."
+    },
+    {
+     "answer": "Pharmazentralnummer",
+     "why": "It's a numbering scheme; the symbology is Code 39, listed in manuals as Code 32-style PZN variants."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "ARTag",
+     "why": "That's an augmented reality marker, not a barcode standard."
+    },
+    {
+     "answer": "ArUco",
+     "why": "That's a computer vision library's marker, not a barcode standard."
+    },
+    {
+     "answer": "AprilTag",
+     "why": "It's a robotics fiducial, not a barcode standard."
+    },
+    {
+     "answer": "Flattermarken",
+     "why": "Collation marks don't encode data, so there's no barcode standard there."
+    },
+    {
+     "answer": "Facing Identification Mark",
+     "why": "It only signals mail orientation and class, with no encoded message like a barcode."
+    },
+    {
+     "answer": "Pharmazentralnummer",
+     "why": "It's an identifier number, like a product ID, not a way of encoding bars."
+    },
+    {
+     "answer": "Cauzin Softstrip",
+     "why": "It's a way of storing files on paper, not a barcode standard."
+    },
+    {
+     "answer": "DataGlyph",
+     "why": "It's a technique for hiding data in printed textures rather than a barcode standard."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist",
+   "objects_to": [
+    {
+     "answer": "Flattermarken",
+     "why": "Little marks for stacking book pages in order aren't something you scan as a code."
+    },
+    {
+     "answer": "Facing Identification Mark",
+     "why": "It's just the stripes that tell the post office which way up a letter is."
+    },
+    {
+     "answer": "Cauzin Softstrip",
+     "why": "That was a way of printing software in magazines, not a code on packaging or tickets."
+    }
+   ],
+   "bothered": "none"
+  }
+ ]
+}

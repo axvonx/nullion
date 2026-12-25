@@ -1,0 +1,64 @@
+{
+ "prompt": "Name a program that came with a Mac",
+ "model": "claude-sonnet-5-6",
+ "input": "1651a415038e529c",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Name any application that shipped preinstalled on a Mac (macOS or classic Mac OS), probably sticking to Apple's own apps and utilities more than command-line tools.",
+   "answers": [
+    "safari",
+    "terminal",
+    "xcode",
+    "garageband",
+    "imovie",
+    "textedit"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Name software bundled with macOS, which I'd happily widen to Unix utilities and system tools that ship in the base install.",
+   "answers": [
+    "terminal",
+    "disk utility",
+    "activity monitor",
+    "console",
+    "vim",
+    "ssh"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Name a preinstalled Mac application, counting familiar built-in apps and maybe a few developer tools or shell programs.",
+   "answers": [
+    "safari",
+    "finder",
+    "terminal",
+    "textedit",
+    "preview",
+    "calculator"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name an app that was already on a Mac when you got it, including old-school ones and bundled games from years back.",
+   "answers": [
+    "safari",
+    "garageband",
+    "imovie",
+    "photo booth",
+    "chess",
+    "itunes"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Classic Mac OS only, read nostalgically from the past tense \"came\" (MacPaint, MacWrite, HyperCard, SimpleText).",
+  "Only software bundled with the original 1984 Macintosh (MacPaint, MacWrite).",
+  "Only current macOS built-in apps, excluding discontinued ones like iTunes or iPhoto.",
+  "Third-party software bundled with some Mac models (Kid Pix, AppleWorks-era bundles, Bugdom, Nanosaur, Internet Explorer).",
+  "Any program including command-line binaries and daemons shipped with the OS (bash, zsh, grep, curl, launchd).",
+  "Only graphical Apple apps, excluding system components such as Finder or the Dock.",
+  "A game that came preinstalled on a Mac, if \"program\" is taken loosely as something fun you remember."
+ ]
+}

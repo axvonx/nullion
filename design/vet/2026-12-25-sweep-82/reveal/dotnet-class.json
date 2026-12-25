@@ -1,0 +1,64 @@
+{
+ "model": "claude-sonnet-5-6",
+ "input": "893d7a8e2c6fe9a7",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "objects_to": [
+    {
+     "answer": "Int32",
+     "why": "It's a struct, a primitive value type, not a class."
+    },
+    {
+     "answer": "DateTime",
+     "why": "Well known to be a struct, not a class."
+    },
+    {
+     "answer": "Span",
+     "why": "A ref struct, about as far from a class as a .NET type gets."
+    },
+    {
+     "answer": "CancellationToken",
+     "why": "A struct; CancellationTokenSource is the class."
+    },
+    {
+     "answer": "ValueTask",
+     "why": "A struct made specifically to avoid being a class like Task."
+    },
+    {
+     "answer": "TimeSpan",
+     "why": "A struct, not a class."
+    },
+    {
+     "answer": "ValueTuple",
+     "why": "The point of it is being the value-type counterpart to the Tuple class."
+    },
+    {
+     "answer": "Void",
+     "why": "A struct standing for the absence of a return value, not a class anyone uses."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "objects_to": [],
+   "bothered": "none"
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "Void",
+     "why": "In coursework void is a keyword meaning no return value, not a class."
+    }
+   ],
+   "bothered": "none"
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [],
+   "bothered": "none"
+  }
+ ]
+}

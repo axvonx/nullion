@@ -1,0 +1,66 @@
+{
+ "model": "claude-sonnet-5-6",
+ "input": "997c975d44e29616",
+ "rejected": [
+  {
+   "guess": "3000",
+   "verdict": "scope-out",
+   "why": "It is a famous web dev-server default (Node, Rails, Grafana), but it is an application's convention rather than a standard service; its IANA assignment (HBCI) is not what players mean."
+  },
+  {
+   "guess": "27015",
+   "verdict": "bank-gap",
+   "why": "The Source engine and Steam game server port is as widely known as 25565, which the bank accepts, and fits the scope's widely known registered ports."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "wider",
+   "note": "Includes dev-server conventions such as 3000 and leans TCP-only, so objects to UDP entries that the scope allows."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "matches",
+   "note": "Takes the IANA system range as the core without excluding famous higher ports."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Reads 'well-known' as the formal 0–1023 range, excluding every registered port."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "matches",
+   "note": "Familiar router, game and service ports fit the scope; the reveal objections are mostly about obscurity."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "3389",
+   "objection": "CS student: RDP is above 1023, so it is not a well-known port."
+  },
+  {
+   "answer": "6379",
+   "objection": "CS student: Redis is in the registered range, not the well-known range."
+  },
+  {
+   "answer": "27017",
+   "objection": "CS student: MongoDB's port is far above 1023."
+  },
+  {
+   "answer": "25565",
+   "objection": "CS student: Minecraft's port is not a well-known port."
+  },
+  {
+   "answer": "26",
+   "objection": "Engineer: IANA lists it as unassigned, so it has no well-known service."
+  }
+ ],
+ "clarity": 2,
+ "issue": "'Well-known port' is the formal term for 0–1023, while the bank also takes selected higher ports, and popular dev and game ports such as 3000 and 27015 are turned away.",
+ "reword": "Name a port number used by a well-known network service",
+ "sourcing": "curated",
+ "sourcing_why": "IANA enumerates the 0–1023 assignments, but which higher ports are widely known enough must be assembled by judgement.",
+ "structure": "fine"
+}

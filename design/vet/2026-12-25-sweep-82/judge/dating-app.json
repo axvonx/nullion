@@ -1,0 +1,55 @@
+{
+ "model": "claude-sonnet-5-6",
+ "input": "75690edc0db05caf",
+ "rejected": [],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "matches",
+   "note": "Any consumer dating app or site. The reveal objections are to pre-web computer matchers, which the scope includes but the prompt's wording does not suggest."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "matches",
+   "note": "Any online dating service. Only the mail-in and punch-card services fall outside that sense."
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Takes dating to mean romantic matchmaking, so rejects hookup and cruising services that the scope includes."
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist",
+   "relation": "matches",
+   "note": "Any dating app or site. Only the pre-app, pre-web matchers look out of place."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "Operation Match",
+   "objection": "App-or-site reading: a 1960s mail-in, punch-card matching service is neither."
+  },
+  {
+   "answer": "Dateline",
+   "objection": "Online-service reading: a postal computer-dating agency was never online."
+  },
+  {
+   "answer": "Sniffies",
+   "objection": "Romantic-matchmaking reading: an anonymous hookup map is not dating."
+  },
+  {
+   "answer": "Squirt.org",
+   "objection": "Romantic-matchmaking reading: a cruising and hookup site is not dating."
+  },
+  {
+   "answer": "Adult FriendFinder",
+   "objection": "Romantic-matchmaking reading: a casual sex network is not a dating service."
+  }
+ ],
+ "clarity": 2,
+ "issue": "The bank includes offline-era computer matchers and hookup or cruising services, which some players do not accept as a \"dating app or site\".",
+ "reword": "Name a dating or hookup service (apps, sites, early computer matching)",
+ "sourcing": "curated",
+ "sourcing_why": "The services are real and named, but no authoritative registry lists them, so they must be gathered from many sources.",
+ "structure": "fine"
+}

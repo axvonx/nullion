@@ -1,0 +1,55 @@
+{
+ "model": "claude-sonnet-5-6",
+ "input": "f7a9de0b8529dee2",
+ "rejected": [],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "matches",
+   "note": "Leans toward browser formats but sets no limit; the sound objections are to non-formats such as instrument maps, protocols, speaker systems and models."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "matches",
+   "note": "Encodings and file formats including raw, telephony and Bluetooth; treating MIDI as out conflicts with the scope."
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Means storage or compression of digital audio, so note-event formats and instrument banks (MIDI, RTTTL, SoundFont, General MIDI) fall outside, although they typed midi."
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist",
+   "relation": "wider",
+   "note": "Allows 'audio tech' as well as sound files; the objections to radio and research formats are mostly about obscurity."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "General MIDI",
+   "objection": "An instrument patch map, not a file format or codec (all technical readers)."
+  },
+  {
+   "answer": "MIDI Sample Dump Standard",
+   "objection": "A SysEx transfer protocol, not a format or codec (developer, engineer, student)."
+  },
+  {
+   "answer": "Auro-3D",
+   "objection": "A speaker layout and surround playback system, not a format or codec as the developer, engineer or student reads it."
+  },
+  {
+   "answer": "Dolby Atmos",
+   "objection": "A surround technology carried inside other codecs, not itself a format or codec."
+  },
+  {
+   "answer": "SoundFont",
+   "objection": "A synthesis instrument bank, not a way of storing or compressing a recording (student, developer)."
+  }
+ ],
+ "clarity": 2,
+ "issue": "The prompt is mostly read as intended, but the reveal includes items that are not formats or codecs (General MIDI, Sample Dump Standard, surround brands) and note-based formats that some readers do not count as audio, so the bank needs pruning more than the prompt needs rewording.",
+ "reword": "Name an audio file format or codec (MIDI and tracker files count)",
+ "sourcing": "curated",
+ "sourcing_why": "Members are real named formats and codecs, but no single registry covers codecs, containers, tracker, game and telephony formats.",
+ "structure": "fine"
+}

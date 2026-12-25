@@ -1,4 +1,44 @@
 {
+ "GB": [
+  {
+   "of": "gigabyte",
+   "outcome": "aliased to gigabyte",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 13:15 UTC",
+   "why": "Standard symbol for gigabyte, listed as alias in scope."
+  }
+ ],
+ "KB": [
+  {
+   "of": "kilobyte",
+   "outcome": "aliased to kilobyte",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 13:15 UTC",
+   "why": "Standard symbol for kilobyte, listed as alias in scope."
+  }
+ ],
+ "MB": [
+  {
+   "of": "megabyte",
+   "outcome": "aliased to megabyte",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 13:15 UTC",
+   "why": "Standard symbol for megabyte, listed as alias in scope."
+  }
+ ],
+ "TB": [
+  {
+   "of": "terabyte",
+   "outcome": "aliased to terabyte",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-25 13:15 UTC",
+   "why": "Standard symbol for terabyte, listed as alias in scope."
+  }
+ ],
  "XMMWORD": [
   {
    "first_why": "Assembler operand type; unit versus data type unclear.",

@@ -1,0 +1,62 @@
+{
+ "prompt": "Name an internet company from the late-1990s dot-com bubble (founded or IPO'd 1995-2001), whether it crashed or survived",
+ "model": "claude-sonnet-5-6",
+ "input": "7ac84ac9b0e35cc6",
+ "players": [
+  {
+   "who": "web or app developer",
+   "reads_as": "Name any company whose business was the internet and that was founded or went public around 1995-2001, flops and survivors alike, leaning toward websites and web services.",
+   "answers": [
+    "amazon",
+    "ebay",
+    "pets.com",
+    "google",
+    "webvan",
+    "geocities"
+   ]
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "reads_as": "Name a company from the bubble era that was tied to the internet, probably mostly dot-coms, though networking and infrastructure firms feel like they might count too.",
+   "answers": [
+    "amazon",
+    "pets.com",
+    "netscape",
+    "yahoo",
+    "akamai",
+    "webvan"
+   ]
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "reads_as": "Name a well-known dot-com from the history of the bubble, either a famous success or a famous cautionary failure.",
+   "answers": [
+    "Amazon",
+    "Google",
+    "eBay",
+    "Pets.com",
+    "Yahoo",
+    "PayPal"
+   ]
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist",
+   "reads_as": "Name any website company that got big or blew up around 2000, including sites I remember using or have heard jokes about.",
+   "answers": [
+    "amazon",
+    "ebay",
+    "yahoo",
+    "napster",
+    "newgrounds",
+    "pets.com"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Narrow: only consumer-facing '.com' web businesses (online retail, portals, content), excluding hardware, software and networking vendors.",
+  "Wide: any tech company that rode the bubble, including infrastructure, telecom, networking and software firms such as Cisco, Nortel or Red Hat.",
+  "'Internet company' includes ISPs and access providers such as AOL, EarthLink or NetZero.",
+  "Strict dates: the company must have been founded or IPO'd within 1995-2001, which rules out older firms like AOL or Yahoo's 1994 founding unless the IPO counts.",
+  "Loose dates: any internet company prominent during the bubble, regardless of when it was founded or listed."
+ ]
+}

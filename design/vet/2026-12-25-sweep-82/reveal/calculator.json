@@ -1,0 +1,118 @@
+{
+ "model": "claude-sonnet-5-6",
+ "input": "626fd848d315bc6d",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "objects_to": [
+    {
+     "answer": "Napier's bones",
+     "why": "Numbered rods you read sums off by hand, not a calculator device or app."
+    },
+    {
+     "answer": "Addiator",
+     "why": "A sliding-strip adding aid, not what I'd call a calculator."
+    },
+    {
+     "answer": "Pickett N600",
+     "why": "That's a slide rule, not a calculator."
+    },
+    {
+     "answer": "Specula Melitensis Encyclica",
+     "why": "Sounds like a book or an obscure instrument set, not a calculator."
+    },
+    {
+     "answer": "Organum Mathematicum",
+     "why": "A box of reference rods and tables, not a calculator."
+    },
+    {
+     "answer": "E6-B flight computer",
+     "why": "It's a pilot's flight computer, a circular slide rule."
+    },
+    {
+     "answer": "Dataman",
+     "why": "A kids' maths learning toy, not really a calculator."
+    },
+    {
+     "answer": "Dalton Adding Machine",
+     "why": "An adding machine is office machinery, not a calculator as I meant it."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "Specula Melitensis Encyclica",
+     "why": "A multi-purpose scholarly instrument or treatise, hardly a calculator model or tool."
+    },
+    {
+     "answer": "Organum Mathematicum",
+     "why": "A cabinet of lookup tablets, not a calculating device in the hardware sense."
+    },
+    {
+     "answer": "Napier's bones",
+     "why": "A manual multiplication aid, not a hardware calculator or a CLI tool."
+    },
+    {
+     "answer": "Genaille–Lucas rulers",
+     "why": "Printed rulers for reading off products, not a calculator."
+    },
+    {
+     "answer": "Sharp PC-1500",
+     "why": "That's a pocket computer running BASIC, not a calculator."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "Specula Melitensis Encyclica",
+     "why": "It reads as a compendium of astronomical and reference instruments, not a calculator."
+    }
+   ],
+   "bothered": "none"
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "Napier's bones",
+     "why": "Just numbered sticks, not a calculator model or app."
+    },
+    {
+     "answer": "Specula Melitensis Encyclica",
+     "why": "Sounds like an old book, not a calculator."
+    },
+    {
+     "answer": "Organum Mathematicum",
+     "why": "A box of maths tables isn't a calculator."
+    },
+    {
+     "answer": "Pickett N600",
+     "why": "A slide rule is a different thing from a calculator."
+    },
+    {
+     "answer": "Coggeshall slide rule",
+     "why": "A carpenter's measuring rule, not a calculator."
+    },
+    {
+     "answer": "E6-B flight computer",
+     "why": "It's called a flight computer and is a paper-style dial for pilots."
+    },
+    {
+     "answer": "Dalton Adding Machine",
+     "why": "An old adding machine isn't a calculator model I'd mean."
+    },
+    {
+     "answer": "Dataman",
+     "why": "It's an educational toy."
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

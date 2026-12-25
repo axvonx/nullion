@@ -1,0 +1,1060 @@
+{
+ "$AttrDef": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): SysWOW64\\drivers (Memory only; a path variant of the 'drivers' folder name, not a distinct answer.)",
+   "verdict": "accept",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "NTFS attribute definition metadata file."
+  }
+ ],
+ "$Bitmap": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): SysWOW64\\drivers (Memory only; a path variant of the 'drivers' folder name, not a distinct answer.)",
+   "verdict": "accept",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "NTFS metadata file."
+  }
+ ],
+ "$MFTMirr": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): SysWOW64\\drivers (Memory only; a path variant of the 'drivers' folder name, not a distinct answer.)",
+   "verdict": "accept",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "NTFS master file table mirror."
+  }
+ ],
+ "$Recycle.Bin": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): SysWOW64\\drivers (Memory only; a path variant of the 'drivers' folder name, not a distinct answer.)",
+   "verdict": "accept",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "Recycle Bin system folder."
+  }
+ ],
+ "$UpCase": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): SysWOW64\\drivers (Memory only; a path variant of the 'drivers' folder name, not a distinct answer.)",
+   "verdict": "accept",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "NTFS uppercase table metadata file."
+  }
+ ],
+ "$UsnJrnl": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): SysWOW64\\drivers (Memory only; a path variant of the 'drivers' folder name, not a distinct answer.)",
+   "verdict": "accept",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "NTFS change journal metadata file."
+  }
+ ],
+ "3D Maze.scr": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): SysWOW64\\drivers (Memory only; a path variant of the 'drivers' folder name, not a distinct answer.)",
+   "verdict": "accept",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "Windows 95/98 screensaver file."
+  }
+ ],
+ "Amcache.hve": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): SysWOW64\\drivers (Memory only; a path variant of the 'drivers' folder name, not a distinct answer.)",
+   "verdict": "accept",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "Application compatibility registry hive Windows creates."
+  }
+ ],
+ "Application.evtx": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): SysWOW64\\drivers (Memory only; a path variant of the 'drivers' folder name, not a distinct answer.)",
+   "verdict": "accept",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "Application event log file."
+  }
+ ],
+ "Arcade.bmp": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): SysWOW64\\drivers (Memory only; a path variant of the 'drivers' folder name, not a distinct answer.)",
+   "verdict": "accept",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "Windows 3.x wallpaper bitmap."
+  }
+ ],
+ "Azul.jpg": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): SysWOW64\\drivers (Memory only; a path variant of the 'drivers' folder name, not a distinct answer.)",
+   "verdict": "accept",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "Windows XP wallpaper file."
+  }
+ ],
+ "BBI": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): SysWOW64\\drivers (Memory only; a path variant of the 'drivers' folder name, not a distinct answer.)",
+   "verdict": "accept",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "Registry hive file in System32\\config."
+  }
+ ],
+ "BCD": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): SysWOW64\\drivers (Memory only; a path variant of the 'drivers' folder name, not a distinct answer.)",
+   "verdict": "accept",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "Boot Configuration Data store file."
+  }
+ ],
+ "BOOTNXT": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): SysWOW64\\drivers (Memory only; a path variant of the 'drivers' folder name, not a distinct answer.)",
+   "verdict": "accept",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "Boot file in the system drive root, Windows 8 onward."
+  }
+ ],
+ "BOOTSECT.BAK": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): SysWOW64\\drivers (Memory only; a path variant of the 'drivers' folder name, not a distinct answer.)",
+   "verdict": "accept",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "Boot sector backup Windows Setup creates."
+  }
+ ],
+ "Bliss.bmp": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): SysWOW64\\drivers (Memory only; a path variant of the 'drivers' folder name, not a distinct answer.)",
+   "verdict": "accept",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "Windows XP default wallpaper file."
+  }
+ ],
+ "CatRoot": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): SysWOW64\\drivers (Memory only; a path variant of the 'drivers' folder name, not a distinct answer.)",
+   "verdict": "accept",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "Catalog signature folder in System32."
+  }
+ ],
+ "Clouds.bmp": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): SysWOW64\\drivers (Memory only; a path variant of the 'drivers' folder name, not a distinct answer.)",
+   "verdict": "accept",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "Windows 95 wallpaper bitmap."
+  }
+ ],
+ "DOSSHELL.EXE": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): SysWOW64\\drivers (Memory only; a path variant of the 'drivers' folder name, not a distinct answer.)",
+   "verdict": "accept",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "MS-DOS Shell program shipped with MS-DOS."
+  }
+ ],
+ "DOSX.EXE": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): SysWOW64\\drivers (Memory only; a path variant of the 'drivers' folder name, not a distinct answer.)",
+   "verdict": "accept",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "DOS extender shipped with Windows 3.x."
+  }
+ ],
+ "Documents and Settings": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): SysWOW64\\drivers (Memory only; a path variant of the 'drivers' folder name, not a distinct answer.)",
+   "verdict": "accept",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "Legacy user profiles system folder."
+  }
+ ],
+ "DriverStore": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): SysWOW64\\drivers (Memory only; a path variant of the 'drivers' folder name, not a distinct answer.)",
+   "verdict": "accept",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "Driver package store folder in System32."
+  }
+ ],
+ "IconCache.db": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): SysWOW64\\drivers (Memory only; a path variant of the 'drivers' folder name, not a distinct answer.)",
+   "verdict": "accept",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "Icon cache file Windows creates."
+  }
+ ],
+ "LocalLow": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): SysWOW64\\drivers (Memory only; a path variant of the 'drivers' folder name, not a distinct answer.)",
+   "verdict": "accept",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "AppData\\LocalLow is a Windows-created folder."
+  }
+ ],
+ "Logs": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): SysWOW64\\drivers (Memory only; a path variant of the 'drivers' folder name, not a distinct answer.)",
+   "verdict": "accept",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "C:\\Windows\\Logs system folder."
+  }
+ ],
+ "LsaIso.exe": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): SysWOW64\\drivers (Memory only; a path variant of the 'drivers' folder name, not a distinct answer.)",
+   "verdict": "accept",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "Credential Guard isolated LSA process."
+  }
+ ],
+ "MEMORY.DMP": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): SysWOW64\\drivers (Memory only; a path variant of the 'drivers' folder name, not a distinct answer.)",
+   "verdict": "accept",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "Kernel crash dump file, explicitly in scope."
+  }
+ ],
+ "Minidump": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): SysWOW64\\drivers (Memory only; a path variant of the 'drivers' folder name, not a distinct answer.)",
+   "verdict": "accept",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "Crash dump folder under C:\\Windows."
+  }
+ ],
+ "NotoSansHK-VF.ttf": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): SysWOW64\\drivers (Memory only; a path variant of the 'drivers' folder name, not a distinct answer.)",
+   "verdict": "accept",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "Noto CJK font shipped with recent Windows 11."
+  }
+ ],
+ "NotoSansJP-VF.ttf": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): SysWOW64\\drivers (Memory only; a path variant of the 'drivers' folder name, not a distinct answer.)",
+   "verdict": "accept",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "Noto CJK font shipped with recent Windows 11."
+  }
+ ],
+ "NotoSansKR-VF.ttf": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): SysWOW64\\drivers (Memory only; a path variant of the 'drivers' folder name, not a distinct answer.)",
+   "verdict": "accept",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "Noto CJK font shipped with recent Windows 11."
+  }
+ ],
+ "NotoSansSC-VF.ttf": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): SysWOW64\\drivers (Memory only; a path variant of the 'drivers' folder name, not a distinct answer.)",
+   "verdict": "accept",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "Noto CJK font shipped with recent Windows 11."
+  }
+ ],
+ "NotoSansTC-VF.ttf": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): SysWOW64\\drivers (Memory only; a path variant of the 'drivers' folder name, not a distinct answer.)",
+   "verdict": "accept",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "Noto CJK font shipped with recent Windows 11."
+  }
+ ],
+ "NotoSerifHK-VF.ttf": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): SysWOW64\\drivers (Memory only; a path variant of the 'drivers' folder name, not a distinct answer.)",
+   "verdict": "accept",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "Noto CJK font shipped with recent Windows 11."
+  }
+ ],
+ "NotoSerifJP-VF.ttf": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): SysWOW64\\drivers (Memory only; a path variant of the 'drivers' folder name, not a distinct answer.)",
+   "verdict": "accept",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "Noto CJK font shipped with recent Windows 11."
+  }
+ ],
+ "NotoSerifKR-VF.ttf": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): SysWOW64\\drivers (Memory only; a path variant of the 'drivers' folder name, not a distinct answer.)",
+   "verdict": "accept",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "Noto CJK font shipped with recent Windows 11."
+  }
+ ],
+ "NotoSerifSC-VF.ttf": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): SysWOW64\\drivers (Memory only; a path variant of the 'drivers' folder name, not a distinct answer.)",
+   "verdict": "accept",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "Noto CJK font shipped with recent Windows 11."
+  }
+ ],
+ "NotoSerifTC-VF.ttf": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): SysWOW64\\drivers (Memory only; a path variant of the 'drivers' folder name, not a distinct answer.)",
+   "verdict": "accept",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "Noto CJK font shipped with recent Windows 11."
+  }
+ ],
+ "Prefetch": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): SysWOW64\\drivers (Memory only; a path variant of the 'drivers' folder name, not a distinct answer.)",
+   "verdict": "accept",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "Windows prefetch system folder."
+  }
+ ],
+ "Prefetch files": [
+  {
+   "of": "Prefetch",
+   "outcome": "aliased to Prefetch",
+   "run": "precision check 9/10; flagged (rejected): SysWOW64\\drivers (Memory only; a path variant of the 'drivers' folder name, not a distinct answer.)",
+   "verdict": "alias",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "Refers to the contents of the Prefetch folder."
+  }
+ ],
+ "Report.wer": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): SysWOW64\\drivers (Memory only; a path variant of the 'drivers' folder name, not a distinct answer.)",
+   "verdict": "accept",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "Windows Error Reporting creates Report.wer files."
+  }
+ ],
+ "Ripple.wav": [
+  {
+   "first_why": "Ripple is known as a wallpaper; the .wav is doubtful.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 9/10; flagged (rejected): SysWOW64\\drivers (Memory only; a path variant of the 'drivers' folder name, not a distinct answer.)",
+   "verdict": "unsure",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "No source; cannot confirm any Windows version shipped a sound by this name."
+  }
+ ],
+ "Roaming": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): SysWOW64\\drivers (Memory only; a path variant of the 'drivers' folder name, not a distinct answer.)",
+   "verdict": "accept",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "AppData\\Roaming is a Windows-created folder."
+  }
+ ],
+ "RuntimeBroker.exe": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): SysWOW64\\drivers (Memory only; a path variant of the 'drivers' folder name, not a distinct answer.)",
+   "verdict": "accept",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "Windows permissions broker process."
+  }
+ ],
+ "SAM": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): SysWOW64\\drivers (Memory only; a path variant of the 'drivers' folder name, not a distinct answer.)",
+   "verdict": "accept",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "Registry hive file, explicitly in scope."
+  }
+ ],
+ "SansSerifCollection.ttf": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): SysWOW64\\drivers (Memory only; a path variant of the 'drivers' folder name, not a distinct answer.)",
+   "verdict": "accept",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "Windows 11 system font file."
+  }
+ ],
+ "Security.evtx": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): SysWOW64\\drivers (Memory only; a path variant of the 'drivers' folder name, not a distinct answer.)",
+   "verdict": "accept",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "Security event log file."
+  }
+ ],
+ "Setup.bmp": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): SysWOW64\\drivers (Memory only; a path variant of the 'drivers' folder name, not a distinct answer.)",
+   "verdict": "accept",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "Bitmap Windows 9x places in the Windows folder."
+  }
+ ],
+ "SoftwareDistribution": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): SysWOW64\\drivers (Memory only; a path variant of the 'drivers' folder name, not a distinct answer.)",
+   "verdict": "accept",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "Windows Update system folder."
+  }
+ ],
+ "SysWOW64\\drivers": [
+  {
+   "first_why": "A subfolder path; owner should decide whether paths count separately.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (rejected): SysWOW64\\drivers (Memory only; a path variant of the 'drivers' folder name, not a distinct answer.)",
+   "verdict": "reject",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "the precision check: Memory only; a path variant of the 'drivers' folder name, not a distinct answer."
+  }
+ ],
+ "Sysnative": [
+  {
+   "first_why": "Virtual alias to System32 for 32-bit processes, not a real folder.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "System32",
+   "outcome": "aliased to System32",
+   "run": "precision check 9/10; flagged (rejected): SysWOW64\\drivers (Memory only; a path variant of the 'drivers' folder name, not a distinct answer.)",
+   "verdict": "alias",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "WOW64 virtual name that redirects 32-bit processes to the real System32 folder."
+  }
+ ],
+ "System.evtx": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): SysWOW64\\drivers (Memory only; a path variant of the 'drivers' folder name, not a distinct answer.)",
+   "verdict": "accept",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "System event log file."
+  }
+ ],
+ "Tasks": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): SysWOW64\\drivers (Memory only; a path variant of the 'drivers' folder name, not a distinct answer.)",
+   "verdict": "accept",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "System32\\Tasks is a Windows folder holding scheduled tasks."
+  }
+ ],
+ "The Microsoft Sound.wav": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): SysWOW64\\drivers (Memory only; a path variant of the 'drivers' folder name, not a distinct answer.)",
+   "verdict": "accept",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "Windows 95 startup sound file."
+  }
+ ],
+ "UsrClass.dat": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): SysWOW64\\drivers (Memory only; a path variant of the 'drivers' folder name, not a distinct answer.)",
+   "verdict": "accept",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "Per-user class registry hive Windows creates."
+  }
+ ],
+ "WIN386.SWP": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): SysWOW64\\drivers (Memory only; a path variant of the 'drivers' folder name, not a distinct answer.)",
+   "verdict": "accept",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "Windows 3.x and 9x swap file."
+  }
+ ],
+ "WdFilter.sys": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): SysWOW64\\drivers (Memory only; a path variant of the 'drivers' folder name, not a distinct answer.)",
+   "verdict": "accept",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "Built-in Defender filter driver."
+  }
+ ],
+ "Windows Ding.wav": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): SysWOW64\\drivers (Memory only; a path variant of the 'drivers' folder name, not a distinct answer.)",
+   "verdict": "accept",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "Shipped in the Windows Media folder."
+  }
+ ],
+ "Windows Error.wav": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): SysWOW64\\drivers (Memory only; a path variant of the 'drivers' folder name, not a distinct answer.)",
+   "verdict": "accept",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "Shipped in the Windows Media folder."
+  }
+ ],
+ "Windows Logon Sound.wav": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): SysWOW64\\drivers (Memory only; a path variant of the 'drivers' folder name, not a distinct answer.)",
+   "verdict": "accept",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "Shipped Windows logon sound file."
+  }
+ ],
+ "Windows Shutdown.wav": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): SysWOW64\\drivers (Memory only; a path variant of the 'drivers' folder name, not a distinct answer.)",
+   "verdict": "accept",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "Shipped Windows shutdown sound file."
+  }
+ ],
+ "Windows Startup.wav": [
+  {
+   "first_why": "Not certain this exact filename shipped.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 9/10; flagged (rejected): SysWOW64\\drivers (Memory only; a path variant of the 'drivers' folder name, not a distinct answer.)",
+   "verdict": "unsure",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "Plausible beside Windows XP Startup.wav, but cannot confirm this exact filename shipped."
+  }
+ ],
+ "Windows XP Startup.wav": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): SysWOW64\\drivers (Memory only; a path variant of the 'drivers' folder name, not a distinct answer.)",
+   "verdict": "accept",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "Windows XP startup sound file."
+  }
+ ],
+ "Windows.old": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): SysWOW64\\drivers (Memory only; a path variant of the 'drivers' folder name, not a distinct answer.)",
+   "verdict": "accept",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "Folder Windows creates during upgrades."
+  }
+ ],
+ "WindowsApps": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): SysWOW64\\drivers (Memory only; a path variant of the 'drivers' folder name, not a distinct answer.)",
+   "verdict": "accept",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "Folder Windows creates for packaged apps and execution aliases."
+  }
+ ],
+ "WindowsUpdate.log": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): SysWOW64\\drivers (Memory only; a path variant of the 'drivers' folder name, not a distinct answer.)",
+   "verdict": "accept",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "Windows Update log file."
+  }
+ ],
+ "Winnt.bmp": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): SysWOW64\\drivers (Memory only; a path variant of the 'drivers' folder name, not a distinct answer.)",
+   "verdict": "accept",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "Windows NT wallpaper bitmap."
+  }
+ ],
+ "WmiPrvSE.exe": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): SysWOW64\\drivers (Memory only; a path variant of the 'drivers' folder name, not a distinct answer.)",
+   "verdict": "accept",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "WMI Provider Host executable."
+  }
+ ],
+ "Zapotec.bmp": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): SysWOW64\\drivers (Memory only; a path variant of the 'drivers' folder name, not a distinct answer.)",
+   "verdict": "accept",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "Shipped Windows wallpaper bitmap."
+  }
+ ],
+ "aero_arrow.cur": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): SysWOW64\\drivers (Memory only; a path variant of the 'drivers' folder name, not a distinct answer.)",
+   "verdict": "accept",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "Shipped Aero cursor file."
+  }
+ ],
+ "amsi.dll": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): SysWOW64\\drivers (Memory only; a path variant of the 'drivers' folder name, not a distinct answer.)",
+   "verdict": "accept",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "Antimalware Scan Interface DLL."
+  }
+ ],
+ "audiodg.exe": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): SysWOW64\\drivers (Memory only; a path variant of the 'drivers' folder name, not a distinct answer.)",
+   "verdict": "accept",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "Audio Device Graph Isolation executable."
+  }
+ ],
+ "boot.sdi": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): SysWOW64\\drivers (Memory only; a path variant of the 'drivers' folder name, not a distinct answer.)",
+   "verdict": "accept",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "Windows boot ramdisk image file."
+  }
+ ],
+ "bootmgfw.efi": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): SysWOW64\\drivers (Memory only; a path variant of the 'drivers' folder name, not a distinct answer.)",
+   "verdict": "accept",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "UEFI Windows Boot Manager file."
+  }
+ ],
+ "bootsqm.dat": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): SysWOW64\\drivers (Memory only; a path variant of the 'drivers' folder name, not a distinct answer.)",
+   "verdict": "accept",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "Boot telemetry file in the drive root."
+  }
+ ],
+ "bootstat.dat": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): SysWOW64\\drivers (Memory only; a path variant of the 'drivers' folder name, not a distinct answer.)",
+   "verdict": "accept",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "Boot status data file."
+  }
+ ],
+ "bootvid.dll": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): SysWOW64\\drivers (Memory only; a path variant of the 'drivers' folder name, not a distinct answer.)",
+   "verdict": "accept",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "Boot video driver DLL."
+  }
+ ],
+ "cga40woa.fon": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): SysWOW64\\drivers (Memory only; a path variant of the 'drivers' folder name, not a distinct answer.)",
+   "verdict": "accept",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "Shipped console raster font."
+  }
+ ],
+ "chimes.wav": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): SysWOW64\\drivers (Memory only; a path variant of the 'drivers' folder name, not a distinct answer.)",
+   "verdict": "accept",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "Classic Windows sound file."
+  }
+ ],
+ "chord.wav": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): SysWOW64\\drivers (Memory only; a path variant of the 'drivers' folder name, not a distinct answer.)",
+   "verdict": "accept",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "Classic Windows sound file."
+  }
+ ],
+ "ci.dll": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): SysWOW64\\drivers (Memory only; a path variant of the 'drivers' folder name, not a distinct answer.)",
+   "verdict": "accept",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "Code Integrity library."
+  }
+ ],
+ "clfs.sys": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): SysWOW64\\drivers (Memory only; a path variant of the 'drivers' folder name, not a distinct answer.)",
+   "verdict": "accept",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "Common Log File System driver."
+  }
+ ],
+ "control.ini": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): SysWOW64\\drivers (Memory only; a path variant of the 'drivers' folder name, not a distinct answer.)",
+   "verdict": "accept",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "Windows 3.x Control Panel configuration file."
+  }
+ ],
+ "cursor.cur": [
+  {
+   "first_why": "Generic name; no known shipped cursor by it.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (rejected): SysWOW64\\drivers (Memory only; a path variant of the 'drivers' folder name, not a distinct answer.)",
+   "verdict": "reject",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "Generic placeholder; shipped cursors have specific names such as arrow_m.cur."
+  }
+ ],
+ "d3d11.dll": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): SysWOW64\\drivers (Memory only; a path variant of the 'drivers' folder name, not a distinct answer.)",
+   "verdict": "accept",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "Direct3D 11 system DLL."
+  }
+ ],
+ "d3d9.dll": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): SysWOW64\\drivers (Memory only; a path variant of the 'drivers' folder name, not a distinct answer.)",
+   "verdict": "accept",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "Direct3D 9 library shipped with Windows."
+  }
+ ],
+ "ding.wav": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): SysWOW64\\drivers (Memory only; a path variant of the 'drivers' folder name, not a distinct answer.)",
+   "verdict": "accept",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "Classic Windows sound file."
+  }
+ ],
+ "drivers": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): SysWOW64\\drivers (Memory only; a path variant of the 'drivers' folder name, not a distinct answer.)",
+   "verdict": "accept",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "System32\\drivers system folder."
+  }
+ ],
+ "drivers.cab": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): SysWOW64\\drivers (Memory only; a path variant of the 'drivers' folder name, not a distinct answer.)",
+   "verdict": "accept",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "Driver cabinet shipped with Windows."
+  }
+ ],
+ "dxgkrnl.sys": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): SysWOW64\\drivers (Memory only; a path variant of the 'drivers' folder name, not a distinct answer.)",
+   "verdict": "accept",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "DirectX graphics kernel driver."
+  }
+ ],
+ "fltMgr.sys": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): SysWOW64\\drivers (Memory only; a path variant of the 'drivers' folder name, not a distinct answer.)",
+   "verdict": "accept",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "Filter Manager driver."
+  }
+ ],
+ "fontdrvhost.exe": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): SysWOW64\\drivers (Memory only; a path variant of the 'drivers' folder name, not a distinct answer.)",
+   "verdict": "accept",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "Usermode Font Driver Host."
+  }
+ ],
+ "img0.jpg": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): SysWOW64\\drivers (Memory only; a path variant of the 'drivers' folder name, not a distinct answer.)",
+   "verdict": "accept",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "Default wallpaper file in Windows 10 and 11."
+  }
+ ],
+ "memtest.exe": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): SysWOW64\\drivers (Memory only; a path variant of the 'drivers' folder name, not a distinct answer.)",
+   "verdict": "accept",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "Windows Memory Diagnostic boot executable."
+  }
+ ],
+ "msdos.ini": [
+  {
+   "first_why": "Cannot confirm this file ships with Windows or MS-DOS.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 9/10; flagged (rejected): SysWOW64\\drivers (Memory only; a path variant of the 'drivers' folder name, not a distinct answer.)",
+   "verdict": "unsure",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "No source; MSDOS.SYS is known, but no shipped msdos.ini I can confirm."
+  }
+ ],
+ "ndis.sys": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): SysWOW64\\drivers (Memory only; a path variant of the 'drivers' folder name, not a distinct answer.)",
+   "verdict": "accept",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "Network driver interface library driver."
+  }
+ ],
+ "networks": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): SysWOW64\\drivers (Memory only; a path variant of the 'drivers' folder name, not a distinct answer.)",
+   "verdict": "accept",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "Config file in System32\\drivers\\etc."
+  }
+ ],
+ "notify.wav": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): SysWOW64\\drivers (Memory only; a path variant of the 'drivers' folder name, not a distinct answer.)",
+   "verdict": "accept",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "Shipped Windows sound file."
+  }
+ ],
+ "ntfs.sys": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): SysWOW64\\drivers (Memory only; a path variant of the 'drivers' folder name, not a distinct answer.)",
+   "verdict": "accept",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "NTFS file system driver."
+  }
+ ],
+ "ntkrnlmp.exe": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): SysWOW64\\drivers (Memory only; a path variant of the 'drivers' folder name, not a distinct answer.)",
+   "verdict": "accept",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "Multiprocessor kernel image on Windows media."
+  }
+ ],
+ "ntuser.dat.LOG1": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): SysWOW64\\drivers (Memory only; a path variant of the 'drivers' folder name, not a distinct answer.)",
+   "verdict": "accept",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "Registry transaction log, a distinct file from NTUSER.DAT."
+  }
+ ],
+ "pagefile.sys.tmp": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (rejected): SysWOW64\\drivers (Memory only; a path variant of the 'drivers' folder name, not a distinct answer.)",
+   "verdict": "reject",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "Not a known Windows file; appears made up."
+  }
+ ],
+ "setupact.log": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): SysWOW64\\drivers (Memory only; a path variant of the 'drivers' folder name, not a distinct answer.)",
+   "verdict": "accept",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "Windows Setup action log."
+  }
+ ],
+ "setuperr.log": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): SysWOW64\\drivers (Memory only; a path variant of the 'drivers' folder name, not a distinct answer.)",
+   "verdict": "accept",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "Windows Setup error log."
+  }
+ ],
+ "sihost.exe": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): SysWOW64\\drivers (Memory only; a path variant of the 'drivers' folder name, not a distinct answer.)",
+   "verdict": "accept",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "Shell Infrastructure Host in System32."
+  }
+ ],
+ "smartscreen.exe": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): SysWOW64\\drivers (Memory only; a path variant of the 'drivers' folder name, not a distinct answer.)",
+   "verdict": "accept",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "Windows SmartScreen executable."
+  }
+ ],
+ "storport.sys": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): SysWOW64\\drivers (Memory only; a path variant of the 'drivers' folder name, not a distinct answer.)",
+   "verdict": "accept",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "Storage port driver."
+  }
+ ],
+ "tada.wav": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): SysWOW64\\drivers (Memory only; a path variant of the 'drivers' folder name, not a distinct answer.)",
+   "verdict": "accept",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "Classic Windows sound file."
+  }
+ ],
+ "tahomabd.ttf": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): SysWOW64\\drivers (Memory only; a path variant of the 'drivers' folder name, not a distinct answer.)",
+   "verdict": "accept",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "Tahoma Bold font file shipped with Windows."
+  }
+ ],
+ "taskhostw.exe": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): SysWOW64\\drivers (Memory only; a path variant of the 'drivers' folder name, not a distinct answer.)",
+   "verdict": "accept",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "Host Process for Windows Tasks."
+  }
+ ],
+ "tcpip.sys": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): SysWOW64\\drivers (Memory only; a path variant of the 'drivers' folder name, not a distinct answer.)",
+   "verdict": "accept",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "TCP/IP driver."
+  }
+ ],
+ "vga.fon": [
+  {
+   "first_why": "Known VGA fonts have other names, such as vgasys.fon.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (rejected): SysWOW64\\drivers (Memory only; a path variant of the 'drivers' folder name, not a distinct answer.)",
+   "verdict": "reject",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "Shipped VGA fonts are vgasys.fon, vgaoem.fon and vgafix.fon; this looks like a garbled name."
+  }
+ ],
+ "win32kfull.sys": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): SysWOW64\\drivers (Memory only; a path variant of the 'drivers' folder name, not a distinct answer.)",
+   "verdict": "accept",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "Win32 kernel-mode driver."
+  }
+ ],
+ "win32u.dll": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): SysWOW64\\drivers (Memory only; a path variant of the 'drivers' folder name, not a distinct answer.)",
+   "verdict": "accept",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "Win32 system call stub DLL."
+  }
+ ],
+ "winpeshl.exe": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (rejected): SysWOW64\\drivers (Memory only; a path variant of the 'drivers' folder name, not a distinct answer.)",
+   "verdict": "accept",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "Windows PE shell launcher in System32."
+  }
+ ]
+}

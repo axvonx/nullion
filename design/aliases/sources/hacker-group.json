@@ -174,6 +174,16 @@
    "title": "GlobalHell",
    "wikidata": []
   },
+  "GnosticPlayers": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "lead": "<b>GnosticPlayers</b> is a computer hacking group, which is believed to have been formed in 2019 and gained notability for hacking Zynga, Canva, and several other online services.",
+   "missing": false,
+   "qid": "Q85763766",
+   "redirects": {},
+   "title": "GnosticPlayers",
+   "wikidata": []
+  },
   "GoldenJackal": {
    "disambiguation": false,
    "fetched": "2026-12-25",
@@ -222,6 +232,16 @@
    "title": "Hackweiser",
    "wikidata": []
   },
+  "Helith": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "lead": "<b>Helith Network</b> (or just \"Helith\") is a hacker collective active since 1999 and is a globally spread community. It is suspected that Helith is affiliated to specialists in the field of malware and network security.",
+   "missing": false,
+   "qid": "Q5706167",
+   "redirects": {},
+   "title": "Helith",
+   "wikidata": []
+  },
   "Iranian Cyber Army": {
    "disambiguation": false,
    "fetched": "2026-12-25",
@@ -255,6 +275,11 @@
    "redirects": {},
    "title": "Israeli Elite Force",
    "wikidata": []
+  },
+  "Jabaroot": {
+   "fetched": "2026-12-25",
+   "missing": true,
+   "title": "Jabaroot"
   },
   "Legion Hacktivist Group": {
    "disambiguation": false,
@@ -555,6 +580,22 @@
    "title": "Tapandegan",
    "wikidata": []
   },
+  "Team Jorge": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "lead": "<b>Team Jorge</b> is the name given to an outfit of Israeli contractors specialized in the use of malign cyber activities including hacking, sabotage, and bot farm-run social media disinformation campaigns to manipulate the outcomes of elections. One of the organization's primary tools is a software package called <b>Advanced Impact Media Solutions</b>, or <b>Aims</b>.",
+   "missing": false,
+   "qid": "Q116785957",
+   "redirects": {
+    "Advanced Impact Media Solutions": []
+   },
+   "title": "Team Jorge",
+   "wikidata": [
+    "DemoMan International Ltd.",
+    "Advanced Impact Media Solutions",
+    "Aims"
+   ]
+  },
   "Team Xecuter": {
    "disambiguation": false,
    "fetched": "2026-12-25",
@@ -698,6 +739,23 @@
    "redirect": true,
    "to": "SiegedSec"
   },
+  "Advanced Impact Media Solutions": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": true,
+   "to": "Team Jorge"
+  },
+  "Aims": {
+   "disambiguation": true,
+   "fetched": "2026-12-25",
+   "rcats": [
+    "Redirects from ambiguous terms",
+    "Redirects from other capitalisations"
+   ],
+   "redirect": true,
+   "to": "AIMS"
+  },
   "Ashiyane": {
    "disambiguation": false,
    "fetched": "2026-12-25",
@@ -805,12 +863,26 @@
    "redirect": false,
    "to": null
   },
+  "H4G": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Hacktivismo Declaration": {
    "disambiguation": false,
    "fetched": "2026-12-25",
    "rcats": [],
    "redirect": true,
    "to": "Hacktivismo"
+  },
+  "Helith Network": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "ISHD": {
    "disambiguation": false,
@@ -1027,6 +1099,13 @@
    "rcats": [],
    "redirect": true,
    "to": "Stargazer Goblin"
+  },
+  "Syssphinx": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": false,
+   "to": "Syssphinx"
   },
   "TA473": {
    "disambiguation": false,

@@ -1,0 +1,154 @@
+{
+ "model": "claude-sonnet-5-6",
+ "input": "5a19473528c9f452",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "objects_to": [
+    {
+     "answer": "Starlink",
+     "why": "That's a provider or service; the connection type is satellite."
+    },
+    {
+     "answer": "Amazon Leo",
+     "why": "A company's satellite service, not a type of connection."
+    },
+    {
+     "answer": "Project Loon",
+     "why": "A defunct Google project, not a connection type."
+    },
+    {
+     "answer": "Facebook Aquila",
+     "why": "An experimental drone, not a way anyone got online."
+    },
+    {
+     "answer": "DOCSIS",
+     "why": "A protocol standard; the connection type is cable."
+    },
+    {
+     "answer": "V.92",
+     "why": "A modem protocol; the answer is dial-up."
+    },
+    {
+     "answer": "Frame Relay",
+     "why": "A WAN protocol, not a consumer connection type."
+    },
+    {
+     "answer": "Teledesic",
+     "why": "A company whose network never launched."
+    }
+   ],
+   "bothered": "strong"
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "Amazon Leo",
+     "why": "An operator's constellation, not an access method or standard."
+    },
+    {
+     "answer": "OneWeb",
+     "why": "An operator; the access method is LEO satellite."
+    },
+    {
+     "answer": "Guowang",
+     "why": "A constellation deployment, not a link technology."
+    },
+    {
+     "answer": "Qianfan",
+     "why": "A constellation deployment, not a link technology."
+    },
+    {
+     "answer": "Teledesic",
+     "why": "A cancelled venture, not a technology."
+    },
+    {
+     "answer": "Project Loon",
+     "why": "A project; the technology would be high-altitude platform radio."
+    },
+    {
+     "answer": "Facebook Aquila",
+     "why": "An aircraft programme, not a physical or link layer."
+    },
+    {
+     "answer": "Starlink",
+     "why": "A branded service rather than a standard or access method."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "Project Loon",
+     "why": "A company experiment, not an access network type."
+    },
+    {
+     "answer": "Facebook Aquila",
+     "why": "A drone project, not a kind of access network."
+    },
+    {
+     "answer": "Teledesic",
+     "why": "A company that never delivered service, not a network type."
+    },
+    {
+     "answer": "Amazon Leo",
+     "why": "A provider; the textbook type is satellite."
+    },
+    {
+     "answer": "OneWeb",
+     "why": "A provider, not an access network type."
+    },
+    {
+     "answer": "Guowang",
+     "why": "A specific constellation, not a category."
+    },
+    {
+     "answer": "Frame Relay",
+     "why": "Textbooks treat it as a wide-area packet-switching technology, not residential, enterprise or wireless access."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "Project Loon",
+     "why": "Balloon experiment that got shut down; you couldn't sign up for it as a home plan."
+    },
+    {
+     "answer": "Facebook Aquila",
+     "why": "A test drone, never an internet connection you could get."
+    },
+    {
+     "answer": "Teledesic",
+     "why": "It never launched, so nobody could connect with it."
+    },
+    {
+     "answer": "Guowang",
+     "why": "A satellite network name, not a type of connection."
+    },
+    {
+     "answer": "DOCSIS",
+     "why": "That's the standard inside a cable modem; the connection is just cable."
+    },
+    {
+     "answer": "Frame Relay",
+     "why": "Sounds like business network plumbing, not something you'd get at home."
+    },
+    {
+     "answer": "SMDS",
+     "why": "An old carrier data service for businesses, not a home or phone connection."
+    },
+    {
+     "answer": "PON",
+     "why": "That's how the provider wires up fibre; what you buy is fibre."
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

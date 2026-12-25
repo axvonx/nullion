@@ -38,6 +38,7 @@ id: internet-acronym · domain: everyday-computing · status: approved
 - IIRC | If I recall correctly (auto)
 - ELI5 | Explain like I'm five (auto)
 - TLA | three letter acronym (auto)
+- LGTM | looks good to me (auto)
 
 ## Null pointer exception
 - IANAL | I am not a lawyer | I am not a lawyer but (auto)
@@ -89,10 +90,10 @@ id: internet-acronym · domain: everyday-computing · status: approved
 - JK | just kidding (auto)
 - NP | no problem (auto)
 - YMMV | Your mileage may vary (auto)
-- OTOH (auto)
+- OTOH | on the other hand (auto)
 - IKR | I know right (auto)
 - GLHF | Good luck have fun (auto)
-- GGWP (auto)
+- GGWP | good game well played (auto)
 - LFG | Looking for group (auto)
 - ICYMI | In case you missed it (auto)
 - TBT | Throwback Thursday (auto)
@@ -123,16 +124,17 @@ id: internet-acronym · domain: everyday-computing · status: approved
 - WTW (auto)
 - DAE | Does anyone else (auto)
 - PICNIC | problem in chair not in computer (auto)
+- WTAF | what the actual fuck (auto)
 
 ## Memory leak
 - DTF | down to fuck (auto)
 
 ## Heisenbug
 - ATFQ (auto)
-- BTDTGTTS (auto)
+- BTDTGTTS | been there done that got the t-shirt (auto)
 - CWOT | Complete waste of time (auto)
 - GBTW (auto)
-- IDTS (auto)
+- IDTS | I don't think so (auto)
 - IYDMMA (auto)
 - JFTR | just for the record (auto)
 - TTBOMK | to the best of my knowledge (auto)
@@ -176,6 +178,3 @@ id: internet-acronym · domain: everyday-computing · status: approved
 ## Bit Flip
 - YOYOW
   note: "You own your own words" was the founding principle of The WELL, the online community Stewart Brand and Larry Brilliant started in 1985.
-
-## Inbox
-- WTAF (suggested: npe)

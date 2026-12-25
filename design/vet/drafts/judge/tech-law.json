@@ -1,0 +1,76 @@
+{
+ "model": "claude-sonnet-5-6",
+ "input": "e69875330f0582f3",
+ "rejected": [
+  {
+   "guess": "ADA",
+   "verdict": "fair",
+   "why": "A general disability rights statute with no computer or internet provisions in its text; its web application comes from later rules and case law."
+  },
+  {
+   "guess": "RoHS",
+   "verdict": "fair",
+   "why": "It restricts hazardous substances in electrical equipment and is not about computing, data or the internet."
+  },
+  {
+   "guess": "net neutrality",
+   "verdict": "fair",
+   "why": "A policy principle rather than a named piece of legislation."
+  },
+  {
+   "guess": "Article 13",
+   "verdict": "bank-gap",
+   "why": "The well-known named provision of the EU Copyright Directive (final Article 17) should be accepted as an alias of Copyright Directive."
+  }
+ ],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "narrower",
+   "note": "Leans to rules in force that someone must comply with, so failed bills and funding acts feel off."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "wider",
+   "note": "Stretches to general product regulation for devices, such as RoHS."
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "relation": "matches",
+   "note": "Computing law from any country, including famous bills."
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist",
+   "relation": "narrower",
+   "note": "Thinks of internet laws and bills, especially ones that caused online uproar."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "Sarbanes-Oxley",
+   "objection": "Internet-law reading: it is a corporate accounting law."
+  },
+  {
+   "answer": "Product Liability Directive",
+   "objection": "Internet-law reading: it is a general defective-goods law."
+  },
+  {
+   "answer": "Omnibus Crime Control and Safe Streets Act",
+   "objection": "Internet-law reading: it is a 1968 crime and wiretap law."
+  },
+  {
+   "answer": "Economic Espionage Act",
+   "objection": "Internet-law reading: it is a trade secret theft law."
+  },
+  {
+   "answer": "High Performance Computing Act",
+   "objection": "Governing-rules reading: it is a funding programme that regulates no one."
+  }
+ ],
+ "clarity": 1,
+ "issue": "Some players lean to internet rules or laws in force, so a few broad or funding statutes in the deep tiers look marginal, though common guesses are unaffected apart from the missing Article 13 alias.",
+ "reword": null,
+ "sourcing": "curated",
+ "sourcing_why": "Members are real named instruments, but they must be assembled from many national registers and category lists.",
+ "structure": "fine"
+}

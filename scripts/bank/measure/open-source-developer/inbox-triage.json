@@ -1,0 +1,827 @@
+{
+ "Aaron Seigo": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "Longtime KDE developer who led the Plasma desktop project."
+  }
+ ],
+ "Adam Wathan": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "Creator of Tailwind CSS."
+  }
+ ],
+ "Alan Cox": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "Major Linux kernel developer and former maintainer."
+  }
+ ],
+ "Andrew Clark": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "Redux co-creator and React core maintainer."
+  }
+ ],
+ "Andrew Kelley": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "Created Zig."
+  }
+ ],
+ "Arun Mehta": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "Created eLocutor, free accessibility software for people with disabilities."
+  }
+ ],
+ "Bert Bos": [
+  {
+   "first_why": "Known for CSS; Argo browser's free status unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "Wrote Argo browser and maintains W3C's open-source HTML-XML-utils."
+  }
+ ],
+ "Brett Cannon": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "Longtime CPython core developer."
+  }
+ ],
+ "Bruce Momjian": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "PostgreSQL core team member and longtime developer."
+  }
+ ],
+ "Bruno Haible": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "Created CLISP; maintains gnulib and other GNU libraries."
+  }
+ ],
+ "Chet Ramey": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "Maintainer of GNU Bash and Readline."
+  }
+ ],
+ "Christoph Hellwig": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "Prominent Linux kernel maintainer."
+  }
+ ],
+ "Christopher Blizzard": [
+  {
+   "first_why": "Mozilla and Red Hat figure; authored or maintained role unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "Mozilla developer and evangelist, Red Hat engineer; listed free software programmer."
+  }
+ ],
+ "Damien Miller": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "Lead OpenSSH maintainer."
+  }
+ ],
+ "Daniel Colascione": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "Wrote Emacs's portable dumper."
+  }
+ ],
+ "David R. Hanson": [
+  {
+   "first_why": "Co-wrote lcc, whose license is not clearly free.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "lcc's licence restricts commercial use, so not free software."
+  }
+ ],
+ "Dong Yu": [
+  {
+   "first_why": "Linked to CNTK, but known mainly for speech research.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "Co-created and led CNTK, Microsoft's open-source deep learning toolkit."
+  }
+ ],
+ "Douglas McIlroy": [
+  {
+   "first_why": "Unix tools author; originally proprietary Bell Labs software.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "Wrote original Unix diff, sort, join; later released as open source."
+  }
+ ],
+ "Eelco Dolstra": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "Created Nix, the functional package manager; long-time project lead."
+  }
+ ],
+ "Evan Czaplicki": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "Created Elm."
+  }
+ ],
+ "Federico Mena-Quintero": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "GNOME co-founder."
+  }
+ ],
+ "Geoffrey Knauth": [
+  {
+   "first_why": "FSF officer with some GNU Objective-C work; notability as developer unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "GNU Objective-C contributor, listed free software programmer and FSF president."
+  }
+ ],
+ "Gerald Combs": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "Creator of Wireshark."
+  }
+ ],
+ "Gerald Pfeifer": [
+  {
+   "first_why": "GCC and Wine involvement; creator or maintainer role unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "Long-time GCC maintainer, steering committee member and release manager."
+  }
+ ],
+ "Guillermo Rauch": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "Creator of Socket.IO and co-creator of Next.js."
+  }
+ ],
+ "Hannu Mallat": [
+  {
+   "first_why": "Minor driver authorship; notable lead role unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "Minor driver contributor; no notable project role."
+  }
+ ],
+ "Henri Bal": [
+  {
+   "first_why": "Academic known for Orca; free software role unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "Co-created the Amsterdam Compiler Kit and Orca, later released as free software."
+  }
+ ],
+ "Ian Lance Taylor": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "Wrote gold linker and Taylor UUCP."
+  }
+ ],
+ "Igor Pavlov": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "Creator of 7-Zip."
+  }
+ ],
+ "Jeff Atwood": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "Co-founded and co-develops open-source Discourse."
+  }
+ ],
+ "Jim Meyering": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "Maintainer of GNU coreutils."
+  }
+ ],
+ "John Bridges": [
+  {
+   "first_why": "Known for PCPaint and GRASP; open-source status unclear.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "Known for PCPaint and GRASP, proprietary commercial graphics software."
+  }
+ ],
+ "John Romero": [
+  {
+   "first_why": "Known for commercial games, later source-released.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "Co-created Doom and Quake, whose source was released under GPL."
+  }
+ ],
+ "Jon Lech Johansen": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "Co-authored DeCSS and other free software."
+  }
+ ],
+ "Jonathan Corbet": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "Linux documentation maintainer and kernel developer."
+  }
+ ],
+ "Jordan Sissel": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "Creator of Logstash and fpm."
+  }
+ ],
+ "Jordan Walke": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "Creator of React."
+  }
+ ],
+ "Jorge Stolfi": [
+  {
+   "first_why": "Computer scientist; no notable free software project confirmed.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "Wrote freely released software and libraries; listed free software programmer."
+  }
+ ],
+ "Joseph N. Hall": [
+  {
+   "first_why": "Perl author; notable maintained project not confirmed.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "Known as Effective Perl Programming author; no notable maintained project."
+  }
+ ],
+ "José Valim": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "Created Elixir."
+  }
+ ],
+ "Juan Linietsky": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "Co-creator of Godot."
+  }
+ ],
+ "Lain Bailey": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "Creator of OBS Studio."
+  }
+ ],
+ "Lars Gustäbel": [
+  {
+   "first_why": "Wrote Python's tarfile module; unclear whether notable enough.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "Real person; authored and long maintained Python's standard library tarfile module, a major project part."
+  }
+ ],
+ "Lars Knoll": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "KHTML developer and Qt chief maintainer."
+  }
+ ],
+ "Lasse Collin": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "Created XZ Utils."
+  }
+ ],
+ "Linus Walleij": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "Linux GPIO and pin control maintainer."
+  }
+ ],
+ "Liz Henry": [
+  {
+   "first_why": "Known for writing and community work; project role unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "Blogger and Mozilla bug/release manager; no created or led project."
+  }
+ ],
+ "Marc Andreessen": [
+  {
+   "first_why": "Mosaic's licence wasn't clearly open source; known mainly as investor.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "Mosaic's licence was not open source; known as Netscape founder and investor."
+  }
+ ],
+ "Marc Lehmann": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "Author of libev and rxvt-unicode."
+  }
+ ],
+ "Mark Adler": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "Co-author of zlib."
+  }
+ ],
+ "Mark Shuttleworth": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "Scope rules him in for his own Debian development."
+  }
+ ],
+ "Mia Hubert": [
+  {
+   "first_why": "Statistician linked to LIBRA library; free licensing unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "Co-authored LIBRA and R robust statistics packages; Wikipedia lists under R people."
+  }
+ ],
+ "Michael Jackson": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "Developer Michael Jackson co-created React Router and unpkg."
+  }
+ ],
+ "Michael Lesk": [
+  {
+   "first_why": "Wrote Lex and uucp, originally proprietary Bell Labs software.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "Created Lex, tbl and uucp; Unix versions later released as open source."
+  }
+ ],
+ "Mike Gerdts": [
+  {
+   "first_why": "Solaris and illumos contributor; notable project role unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "Solaris/illumos contributor without a notable creator or lead role."
+  }
+ ],
+ "Mike Pall": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "Creator and longtime maintainer of LuaJIT."
+  }
+ ],
+ "Mitchell Hashimoto": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "Created Vagrant, Terraform's origins, and Ghostty."
+  }
+ ],
+ "Miško Hevery": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "Creator of AngularJS."
+  }
+ ],
+ "Owen Taylor": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "Longtime GTK maintainer."
+  }
+ ],
+ "Pablo Machón": [
+  {
+   "first_why": "No notable project confirmed.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "Listed free software programmer, but project not identifiable from the evidence."
+  }
+ ],
+ "Peter Norvig": [
+  {
+   "first_why": "Published open code, but known mainly for AI and management.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "Authored open-source AIMA code, JScheme and pytudes."
+  }
+ ],
+ "Peter O'Hearn": [
+  {
+   "first_why": "Co-led Infer, but known mainly for theory.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "Co-created Infer, Facebook's open-source static analyzer."
+  }
+ ],
+ "Peter Rousseeuw": [
+  {
+   "first_why": "Statistician; personal free software authorship unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "Co-authored R's cluster package and robust statistics software."
+  }
+ ],
+ "Raymond Hettinger": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "CPython core developer, author of itertools and more."
+  }
+ ],
+ "Rich Harris": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "Creator of Svelte and Rollup."
+  }
+ ],
+ "Rob Landley": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "Created Toybox and formerly maintained BusyBox."
+  }
+ ],
+ "Ryan Florence": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "Co-creator of React Router and Remix."
+  }
+ ],
+ "Sebastian Markbåge": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "React core team lead architect."
+  }
+ ],
+ "Shirley Wu": [
+  {
+   "first_why": "Data visualization developer; notable project role unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "Data visualization designer; no notable free software project led."
+  }
+ ],
+ "Simon Phipps": [
+  {
+   "first_why": "Known mainly as advocate and executive; authored software unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "Known as open-source advocate and executive, not for authored software."
+  }
+ ],
+ "Sindre Sorhus": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "Maintains many widely used npm packages."
+  }
+ ],
+ "Stefan Monnier": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "Former GNU Emacs lead maintainer."
+  }
+ ],
+ "Stephen Rothwell": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "Maintains linux-next."
+  }
+ ],
+ "TJ Holowaychuk": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "Creator of Express."
+  }
+ ],
+ "Tatu Ylönen": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "Creator of SSH, whose early release was free software."
+  }
+ ],
+ "Taylor Otwell": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "Creator of Laravel."
+  }
+ ],
+ "Theo Schlossnagle": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "Authored open-source projects such as mod_backhand; led OmniOS."
+  }
+ ],
+ "Thomas Gleixner": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "Linux maintainer and real-time preemption lead."
+  }
+ ],
+ "Ulrich Drepper": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "Long-time lead maintainer of glibc."
+  }
+ ],
+ "Van Jacobson": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "Co-authored tcpdump and traceroute."
+  }
+ ],
+ "Willy Tarreau": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "Creator of HAProxy."
+  }
+ ],
+ "Yehuda Katz": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "Ember.js co-creator."
+  }
+ ],
+ "Ýmir Vigfússon": [
+  {
+   "first_why": "Academic; notable free software project not confirmed.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "Academic and security entrepreneur; no notable free software project known."
+  }
+ ]
+}

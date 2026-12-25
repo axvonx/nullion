@@ -1,0 +1,154 @@
+{
+ "model": "claude-sonnet-5-6",
+ "input": "9f32ec70b085134e",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "objects_to": [
+    {
+     "answer": "OLT",
+     "why": "Reads as Optical Line Terminal, fibre network equipment, not a cellular technology."
+    },
+    {
+     "answer": "IEEE 802.20",
+     "why": "A wireless broadband draft standard that phones never connected over as a cellular network."
+    },
+    {
+     "answer": "MulteFire",
+     "why": "LTE in unlicensed spectrum for private deployments, which feels closer to a Wi-Fi alternative than a phone network generation."
+    },
+    {
+     "answer": "iBurst",
+     "why": "A fixed or portable wireless broadband system for modems, not something phones connected to as cellular."
+    },
+    {
+     "answer": "Altai",
+     "why": "A Soviet pre-cellular radiotelephone system, not a cellular network."
+    },
+    {
+     "answer": "Mobitex",
+     "why": "A data-only radio network for pagers and terminals, not a phone network generation."
+    },
+    {
+     "answer": "DataTAC",
+     "why": "A data-only radio network for terminals and pagers, not something phones connect over."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "OLT",
+     "why": "To me OLT is the optical line terminal in a PON, not an air interface. The Nordic radiotelephone meaning is pre-cellular and badly ambiguous."
+    },
+    {
+     "answer": "Altai",
+     "why": "Pre-cellular trunked radiotelephone, not a cellular standard."
+    },
+    {
+     "answer": "MTD",
+     "why": "Swedish pre-cellular manual or semi-automatic radiotelephony, not cellular."
+    },
+    {
+     "answer": "Autoradiopuhelin",
+     "why": "Finnish car radiotelephone network from before cellular."
+    },
+    {
+     "answer": "B-Netz",
+     "why": "Pre-cellular German car phone network."
+    },
+    {
+     "answer": "AMR radiotelephone network",
+     "why": "A pre-cellular radiotelephone system, and AMR to me means the speech codec."
+    },
+    {
+     "answer": "Mobitex",
+     "why": "A packet data radio network, not a 3GPP or 3GPP2 style cellular standard."
+    },
+    {
+     "answer": "0G",
+     "why": "A retrospective label for pre-cellular radiotelephony, so by definition not a cellular standard."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "OLT",
+     "why": "In my textbook OLT is an optical line terminal for fibre access."
+    },
+    {
+     "answer": "0G",
+     "why": "The overview starts at 1G, and 0G is pre-cellular."
+    },
+    {
+     "answer": "Altai",
+     "why": "A radiotelephone system from before cellular, outside 1G to 5G."
+    },
+    {
+     "answer": "B-Netz",
+     "why": "A pre-cellular car phone network, not 1G or later."
+    },
+    {
+     "answer": "MTD",
+     "why": "A pre-cellular radiotelephone system."
+    },
+    {
+     "answer": "IEEE 802.20",
+     "why": "An IEEE 802 wireless broadband standard, not a mobile cellular generation."
+    },
+    {
+     "answer": "Mobitex",
+     "why": "A data radio network, not a cellular generation."
+    },
+    {
+     "answer": "Autoradiopuhelin",
+     "why": "A pre-cellular car radiophone service."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "OLT",
+     "why": "That is fibre internet hardware, not something in my phone's status bar."
+    },
+    {
+     "answer": "Mobitex",
+     "why": "A pager and data terminal network, not a phone signal type."
+    },
+    {
+     "answer": "DataTAC",
+     "why": "A network for data terminals, never a phone signal indicator."
+    },
+    {
+     "answer": "IEEE 802.20",
+     "why": "A standards document number, not a signal type on any phone."
+    },
+    {
+     "answer": "C-V2X",
+     "why": "Car-to-everything communication, not my phone's signal."
+    },
+    {
+     "answer": "FRMCS",
+     "why": "A railway communication system, not a phone signal type."
+    },
+    {
+     "answer": "GSM-R",
+     "why": "The railway version of GSM for train operations, not something my phone shows."
+    },
+    {
+     "answer": "MulteFire",
+     "why": "A private-network technology that never shows up as a phone signal label."
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

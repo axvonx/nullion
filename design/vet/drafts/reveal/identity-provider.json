@@ -1,0 +1,146 @@
+{
+ "model": "claude-sonnet-5-6",
+ "input": "f833c7919ea00c12",
+ "players": [
+  {
+   "who": "web or app developer",
+   "objects_to": [
+    {
+     "answer": "Network Information Service",
+     "why": "An old Unix network lookup protocol and service, not something my app would use for logins or SSO."
+    },
+    {
+     "answer": "Hesiod",
+     "why": "A DNS-based name service, not a login or SSO product."
+    },
+    {
+     "answer": "FreeRADIUS",
+     "why": "A RADIUS server for Wi-Fi and VPN authentication, not app login or SSO."
+    },
+    {
+     "answer": "Cisco Identity Services Engine",
+     "why": "Network access control for devices, despite having 'identity' in the name."
+    },
+    {
+     "answer": "Samba",
+     "why": "I know it as file and print sharing, not something my app logs users in with."
+    },
+    {
+     "answer": "RACF",
+     "why": "Mainframe access control, not a sign-on service I'd plug an app into."
+    },
+    {
+     "answer": "ACF2",
+     "why": "Mainframe resource security, not identity or SSO for apps."
+    },
+    {
+     "answer": "AWS IAM",
+     "why": "Controls permissions on AWS resources; it's not where my app's users log in."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "Google Sign-In",
+     "why": "A consumer login button, not something IT runs to hold accounts."
+    },
+    {
+     "answer": "Sign in with Apple",
+     "why": "Consumer federated login; no IT department runs it."
+    },
+    {
+     "answer": "Microsoft account",
+     "why": "That's a personal account, not the company's directory."
+    },
+    {
+     "answer": "Firebase Authentication",
+     "why": "A backend for app developers' users, not IT's account system."
+    },
+    {
+     "answer": "Clerk",
+     "why": "A drop-in login component for web apps, not an enterprise directory or SSO that IT runs."
+    },
+    {
+     "answer": "Supabase Auth",
+     "why": "Part of an app backend, not an organisation's account server."
+    },
+    {
+     "answer": "MIT Kerberos",
+     "why": "That's just Kerberos, which I took to be ruled out as a protocol."
+    },
+    {
+     "answer": "FreeRADIUS",
+     "why": "It checks network access against accounts held elsewhere; it isn't the directory or the SSO."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "Network Information Service",
+     "why": "I'd file NIS with the directory protocols, like LDAP, which were excluded."
+    },
+    {
+     "answer": "Google Sign-In",
+     "why": "Consumer social login, not identity management for an organisation."
+    },
+    {
+     "answer": "Sign in with Apple",
+     "why": "A consumer sign-in feature, not an organisation's identity system."
+    },
+    {
+     "answer": "Microsoft account",
+     "why": "A personal user account, not identity management or enterprise SSO software."
+    },
+    {
+     "answer": "Samba",
+     "why": "Primarily an SMB file and print sharing implementation."
+    },
+    {
+     "answer": "FreeRADIUS",
+     "why": "A network authentication server that neither manages identities nor provides SSO."
+    },
+    {
+     "answer": "Cisco Identity Services Engine",
+     "why": "It's network access control, a different category."
+    },
+    {
+     "answer": "Hesiod",
+     "why": "A naming system over DNS, not identity management or SSO software."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist",
+   "objects_to": [
+    {
+     "answer": "AWS IAM",
+     "why": "That's cloud permission settings, not a work or school login."
+    },
+    {
+     "answer": "FreeRADIUS",
+     "why": "That's for getting onto Wi-Fi or a VPN, not signing in once to everything."
+    },
+    {
+     "answer": "Samba",
+     "why": "That's how I share folders with Windows machines."
+    },
+    {
+     "answer": "Cisco Identity Services Engine",
+     "why": "Sounds like it polices which devices get on the network, not a login system."
+    },
+    {
+     "answer": "SailPoint",
+     "why": "It manages who's allowed to have what access; you don't sign in through it."
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

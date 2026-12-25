@@ -1,0 +1,61 @@
+{
+ "prompt": "Name a webcomic",
+ "model": "claude-sonnet-5-6",
+ "input": "4acedee93f73ee99",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Name any well-known webcomic, meaning an online comic strip, and I'd lean toward the nerdy and programming ones since this is a computing game.",
+   "answers": [
+    "xkcd",
+    "commitstrip",
+    "monkeyuser",
+    "dilbert",
+    "turnoff.us",
+    "the oatmeal"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Name a comic published on the web, probably a techie one, though any long-running one should count.",
+   "answers": [
+    "xkcd",
+    "userfriendly",
+    "dilbert",
+    "smbc",
+    "phd comics",
+    "megatokyo"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Name any webcomic, with math, science and CS humour coming to mind first.",
+   "answers": [
+    "xkcd",
+    "smbc",
+    "phd comics",
+    "commitstrip",
+    "abstruse goose",
+    "dinosaur comics"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name any comic I read online, including gaming strips and Webtoon series.",
+   "answers": [
+    "penny arcade",
+    "xkcd",
+    "ctrl alt del",
+    "cyanide and happiness",
+    "homestuck",
+    "lore olympus"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Only computing or tech-themed webcomics count (xkcd, User Friendly, CommitStrip), because the game is about computing.",
+  "Any comic originally published online, of any genre, including Webtoon and Tapas serials and manhwa.",
+  "Comics readable online count too, including newspaper strips such as Dilbert or Garfield.",
+  "Webcomic creators or hosting platforms (Webtoon, Tapas, ComicFury) might be offered as answers by someone who reads it loosely."
+ ]
+}

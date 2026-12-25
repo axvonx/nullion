@@ -59,6 +59,21 @@
    "title": "AdNauseam",
    "wikidata": []
   },
+  "AllPeers": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "lead": "<b>AllPeers</b> was a free software browser extension for Mozilla Firefox.",
+   "missing": false,
+   "qid": "Q3651709",
+   "redirects": {
+    "All Peers": [],
+    "Allpeers": [
+     "Redirects from other capitalisations"
+    ]
+   },
+   "title": "AllPeers",
+   "wikidata": []
+  },
   "BeeLine Reader": {
    "disambiguation": false,
    "fetched": "2026-12-25",
@@ -92,6 +107,118 @@
    "title": "Bitwarden",
    "wikidata": []
   },
+  "ChatZilla": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "lead": "<b>ChatZilla</b> is an IRC client that is part of SeaMonkey. It was previously an extension for Mozilla-based browsers such as Firefox, introduced in 2000. It is cross-platform open source software which has been noted for its consistent appearance across platforms, CSS appearance customization and scripting.",
+   "missing": false,
+   "qid": "Q724128",
+   "redirects": {
+    "Ambassador (browser extension)": [],
+    "Chatzilla": [
+     "Redirects from other capitalisations"
+    ],
+    "Mozilla IRC chat": []
+   },
+   "title": "ChatZilla",
+   "wikidata": []
+  },
+  "Chinese language": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "lead": "<b>Chinese</b> (spoken: simplified Chinese: <span lang=\"zh-Hans\">汉语</span>; traditional Chinese: <span lang=\"zh-Hant\">漢語</span>; pinyin: <i><span lang=\"zh-Latn-pinyin\">Hànyǔ</span></i>, written: <span lang=\"zh\">中文</span>; <i><span lang=\"zh-Latn-pinyin\">Zhōngwén</span></i>) is a collection of language varieties containing almost all Sinitic languages in the Sino-Tibetan language family except Macro-Bai languages, natively spoken by the Han Chinese and some ethnic minorities in Greater China, as well as by communities of the overseas Chinese. Approximately 1.39 billion people, or 17% of the global population, speak one of the varieties of Chinese as their first language.",
+   "missing": false,
+   "qid": "Q7850",
+   "redirects": {
+    "Chinese (Taiwan)": [],
+    "Chinese (language group)": [
+     "Redirects from moves"
+    ],
+    "Chinese (language)": [
+     "Redirects from predictable disambiguation"
+    ],
+    "Chinese Language": [
+     "Redirects from other capitalisations"
+    ],
+    "Chinese language dispute": [],
+    "Chinese language(s)": [],
+    "Chinese lanugage": [
+     "Redirects from misspellings"
+    ],
+    "Chinese macrolanguage": [],
+    "Chinese morphology": [],
+    "Chinese-language": [
+     "Redirects from adjectives"
+    ],
+    "Han Chinese language": [],
+    "Huáyu": [
+     "Redirects from titles with diacritics"
+    ],
+    "Hànyu": [],
+    "Hànyǔ": [
+     "Redirects from Mandarin Chinese-language terms",
+     "Redirects to English-language terms"
+    ],
+    "ISO 639:chi": [
+     "Redirects from ISO 639"
+    ],
+    "ISO 639:zh": [
+     "Redirects from ISO 639-1"
+    ],
+    "ISO 639:zho": [
+     "Redirects from ISO 639",
+     "Redirects from merges"
+    ],
+    "Linguistic History of China": [],
+    "Loanwords in Chinese": [
+     "Redirects to sections"
+    ],
+    "The chinese language": [],
+    "Zhong wen": [],
+    "ZhongWen": [],
+    "Zhongwen": [
+     "Redirects from Chinese-language terms",
+     "Redirects from titles without diacritics",
+     "Redirects to English-language terms"
+    ],
+    "Zhongwén": [
+     "Redirects from titles with diacritics"
+    ],
+    "Zhōngwén": [
+     "Redirects from Chinese-language terms",
+     "Redirects to English-language terms"
+    ],
+    "中国語": [
+     "Redirects from Chinese-language terms",
+     "Redirects to undetermined-language terms"
+    ],
+    "中国话": [
+     "Redirects from Chinese-language terms",
+     "Redirects to undetermined-language terms"
+    ],
+    "中國話": [
+     "Redirects from Chinese-language terms",
+     "Redirects to undetermined-language terms"
+    ],
+    "中文": [
+     "Redirects from Chinese-language terms",
+     "Redirects to English-language terms"
+    ],
+    "汉语": [
+     "Redirects from Chinese-language terms",
+     "Redirects to English-language terms"
+    ],
+    "漢語": [
+     "Redirects from Chinese-language terms",
+     "Redirects to English-language terms"
+    ]
+   },
+   "title": "Chinese language",
+   "wikidata": [
+    "Chinese language",
+    "Chinese languages"
+   ]
+  },
   "Chrome Remote Desktop": {
    "disambiguation": false,
    "fetched": "2026-12-25",
@@ -105,6 +232,18 @@
    "wikidata": [
     "Chromoting"
    ]
+  },
+  "CoScripter": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "lead": "<b>CoScripter</b> (formerly <b>Koala</b>) is a discontinued a browser-based macro recorder developed by IBM Research. Implemented as an extension for the Mozilla Firefox browser, it records user actions and saves them in semi-natural language scripts. The scripts made are saved in a central wiki for sharing with other users. CoScripter aims at end-users through the use of programming by demonstration, a technique to create automated tasks without using a programming language.",
+   "missing": false,
+   "qid": "Q5137545",
+   "redirects": {
+    "Koala (browser extension)": []
+   },
+   "title": "CoScripter",
+   "wikidata": []
   },
   "ColorZilla": {
    "disambiguation": false,
@@ -175,6 +314,35 @@
    "title": "FireFTP",
    "wikidata": []
   },
+  "Firesheep": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "lead": "<b>Firesheep</b> was an extension for the Firefox web browser to hijack sessions. It used a packet sniffer to intercept unencrypted session cookies from websites such as Facebook and Twitter. The plugin eavesdropped on Wi-Fi communications, listening for session cookies. When it detected a session cookie, the tool used this cookie to obtain the identity belonging to that session. The collected identities (victims) are displayed in a side bar in Firefox. By clicking on a victim's name, the victim's session is taken over by the attacker.",
+   "missing": false,
+   "qid": "Q1418986",
+   "redirects": {
+    "BlackSheep": []
+   },
+   "title": "Firesheep",
+   "wikidata": []
+  },
+  "FlashGot": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "lead": "<b>FlashGot</b> was an add-on for Firefox that allowed interoperability between the Firefox browser and external download managers.  It is no longer compatible with later versions of Firefox.  It is not itself a download manager but is designed to allow the Firefox interface to be extended to connect to the selected external download manager.  This avoided launching the download manager as an independent application and cutting and pasting the across the links of the files that need to be downloaded.  Forked browsers like Pale Moon and Waterfox are also supported.",
+   "missing": false,
+   "qid": "Q944696",
+   "redirects": {
+    "Flashgot": [
+     "Redirects from other capitalisations"
+    ],
+    "Grabit (browser extension)": [
+     "Redirects to sections"
+    ]
+   },
+   "title": "FlashGot",
+   "wikidata": []
+  },
   "Flashblock": {
    "disambiguation": false,
    "fetched": "2026-12-25",
@@ -200,6 +368,16 @@
     ]
    },
    "title": "FoxyTunes",
+   "wikidata": []
+  },
+  "Google Browser Sync": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "lead": "<b>Google Browser Sync</b> was a Mozilla Firefox extension released as freeware from Google. It debuted in Google Labs on June 8, 2006, and in June 2008, was discontinued. It allowed users of Mozilla Firefox up to versions 2.x to synchronize their web browser settings across multiple computers via the Internet.",
+   "missing": false,
+   "qid": "Q1189015",
+   "redirects": {},
+   "title": "Google Browser Sync",
    "wikidata": []
   },
   "Google Toolbar": {
@@ -273,6 +451,52 @@
    "title": "IMacros",
    "wikidata": []
   },
+  "Karma": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "lead": "<b>Karma</b> (<span></span>, from Sanskrit: <span lang=\"sa\">कर्म</span>, <span>IPA:</span> <span lang=\"sa-Latn-fonipa\">[ˈkɐɾmɐ]</span> <span></span>; Pali: <i lang=\"pi\">kamma</i>) is an ancient Indian concept that refers to an action, work, or deed, and its effect or consequences. In Indian religions, the term more specifically refers to a principle of cause and effect, often descriptively called the <b>principle of karma</b>, wherein individuals' intent and actions (cause) influence their future (effect): Good intent and good deeds contribute to good karma and happier rebirths, while bad intent and bad deeds contribute to bad karma and worse rebirths. In some scriptures, however, there is no link between rebirth and karma.",
+   "missing": false,
+   "qid": "Q132196",
+   "redirects": {
+    "Action (Buddhism)": [],
+    "Chowdarie": [],
+    "Good karma": [],
+    "Karma law": [],
+    "Karma: Western Interpretation": [],
+    "Karmaphala": [],
+    "Karmas": [
+     "Redirects from plurals"
+    ],
+    "Karmatic": [],
+    "Karmic": [
+     "Redirects from adjectives"
+    ],
+    "Musuhi": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "Nithya Karma": [
+     "Redirects connected to a Wikidata item"
+    ],
+    "The Karmic": [],
+    "Карма": [
+     "Redirects from Bulgarian-language terms",
+     "Redirects from Macedonian-language terms",
+     "Redirects from Russian-language terms",
+     "Redirects from Serbian-language terms",
+     "Redirects from Ukrainian-language terms",
+     "Redirects to undetermined-language terms"
+    ],
+    "कर्म": [
+     "Redirects from Sanskrit-language terms",
+     "Redirects to undetermined-language terms"
+    ]
+   },
+   "title": "Karma",
+   "wikidata": [
+    "torture-/+",
+    "AE,i"
+   ]
+  },
   "LanguageTool": {
    "disambiguation": false,
    "fetched": "2026-12-25",
@@ -310,6 +534,16 @@
     "Marvasol": []
    },
    "title": "LastPass",
+   "wikidata": []
+  },
+  "LibX": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "lead": "<b>LibX</b> was a free, open-source scholars' extension for the Internet Explorer browser (and formerly for Firefox) that lets people use services offered by their library. Users can search their library catalog(s) and databases through a search bar or through a context menu. The context menu is adaptive (changing depending on what the user selected) and configurable (allowing the user to include any configured resource). LibX supports the catalogs of all major vendors. In addition, any resource that can be searched using an http GET request can be included, similar to Firefox's smart keywords.",
+   "missing": false,
+   "qid": "Q9368107",
+   "redirects": {},
+   "title": "LibX",
    "wikidata": []
   },
   "List of recommended Mozilla WebExtensions": {
@@ -447,6 +681,30 @@
    "title": "NoScript",
    "wikidata": []
   },
+  "NordPass": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "lead": "<b>NordPass</b> is a proprietary password manager launched in 2019. It allows its users to organize their passwords and secure notes by keeping them in a single encrypted vault. NordPass, which operates on a freemium business model, was developed by the VPN service NordVPN.",
+   "missing": false,
+   "qid": "Q104862851",
+   "redirects": {},
+   "title": "NordPass",
+   "wikidata": []
+  },
+  "Operator (extension)": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "lead": "<b>Operator</b> was an extension for the Mozilla Firefox web browser. It parses and acts upon a number of microformats, as well as validating them.",
+   "missing": false,
+   "qid": "Q3354090",
+   "redirects": {
+    "Operator extension": [
+     "Redirects from modifications"
+    ]
+   },
+   "title": "Operator (extension)",
+   "wikidata": []
+  },
   "Pentadactyl": {
    "disambiguation": false,
    "fetched": "2026-12-25",
@@ -521,6 +779,23 @@
    "title": "RoboForm",
    "wikidata": []
   },
+  "ScrapBook": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "lead": "<b>ScrapBook</b> is an extension for the Mozilla Firefox web browser which adds enhanced scrapbooking, page saving, bookmarking, and notetaking functionality.",
+   "missing": false,
+   "qid": "Q1968512",
+   "redirects": {
+    "ScrapBook X": [
+     "Redirects to sections"
+    ],
+    "WebScrapBook": [
+     "Redirects to sections"
+    ]
+   },
+   "title": "ScrapBook",
+   "wikidata": []
+  },
   "Social Blade": {
    "disambiguation": false,
    "fetched": "2026-12-25",
@@ -545,6 +820,16 @@
     "social blade",
     "socialblade"
    ]
+  },
+  "Stop Tony Meow": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "lead": "<b>Stop Tony Meow</b> is a discontinued browser extension which replaces photos of former Australian prime minister Tony Abbott with images of cats and kittens on websites. Initially created for Google Chrome, the extension was expanded to Safari and Firefox later in 2014. The extension was created by developers and designers Dan Nolan, Ben Taylor and Matt Kelsh.",
+   "missing": false,
+   "qid": "Q22091667",
+   "redirects": {},
+   "title": "Stop Tony Meow",
+   "wikidata": []
   },
   "Streamus": {
    "disambiguation": false,
@@ -601,6 +886,16 @@
    "title": "TunnelBear",
    "wikidata": []
   },
+  "UProxy": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "lead": "<b>uProxy</b> was an extension for Chrome and Firefox, which allowed users to access the Internet via a web proxy. This project has been superseded by Snowflake (software). The extension works by enabling a user to share their Internet connection with someone else. Google Ideas provided funding for the development which was carried out by the University of Washington and Brave New Software — the same organization behind the anti-censorship tool Lantern. The extension is intended to allow users to get more secure access to the Internet without being monitored. It is free/libre software under Apache license 2.0. The software has been discontinued, stating on their website \" uProxy was an open source project led by the University of Washington and seeded by Jigsaw. Although the project is no longer supported, the code is still available on GitHub.\"",
+   "missing": false,
+   "qid": "Q15099626",
+   "redirects": {},
+   "title": "UProxy",
+   "wikidata": []
+  },
   "Vimperator": {
    "disambiguation": false,
    "fetched": "2026-12-25",
@@ -630,9 +925,43 @@
    "redirects": {},
    "title": "Wipr",
    "wikidata": []
+  },
+  "Yahoo Axis": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "lead": "<b>Yahoo Axis</b> was a desktop web browser extension and mobile browser for iOS devices created and developed by Yahoo.",
+   "missing": false,
+   "qid": "Q8046838",
+   "redirects": {
+    "Axis (browser)": [],
+    "Yahoo axis": [
+     "Redirects from miscapitalisations"
+    ],
+    "Yahoo browser": [],
+    "Yahoo! Axis": [
+     "Redirects from moves",
+     "Redirects from stylizations"
+    ]
+   },
+   "title": "Yahoo Axis",
+   "wikidata": []
   }
  },
  "names": {
+  "AE,i": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Action": {
+   "disambiguation": true,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": false,
+   "to": "Action"
+  },
   "Active Browsing": {
    "disambiguation": false,
    "fetched": "2026-12-25",
@@ -647,6 +976,20 @@
    "redirect": false,
    "to": null
   },
+  "Ambassador": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": false,
+   "to": "Ambassador"
+  },
+  "Axis": {
+   "disambiguation": true,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": false,
+   "to": "Axis"
+  },
   "BetaFish AdBlocker": {
    "disambiguation": false,
    "fetched": "2026-12-25",
@@ -655,6 +998,13 @@
    ],
    "redirect": true,
    "to": "AdBlock"
+  },
+  "BlackSheep": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": true,
+   "to": "Firesheep"
   },
   "CRD": {
    "disambiguation": true,
@@ -676,6 +1026,13 @@
    "rcats": [],
    "redirect": false,
    "to": null
+  },
+  "Chowdarie": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": true,
+   "to": "Karma"
   },
   "Chromoting": {
    "disambiguation": false,
@@ -705,6 +1062,13 @@
    "redirect": true,
    "to": "NoScript"
   },
+  "Good karma": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": true,
+   "to": "Karma"
+  },
   "Google Compute": {
    "disambiguation": false,
    "fetched": "2026-12-25",
@@ -713,6 +1077,16 @@
    ],
    "redirect": true,
    "to": "Google Toolbar"
+  },
+  "Google Lighthouse": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [
+    "Redirects from long names",
+    "Redirects from moves"
+   ],
+   "redirect": true,
+   "to": "Lighthouse (software)"
   },
   "Google Toolbar for Firefox": {
    "disambiguation": false,
@@ -742,6 +1116,50 @@
    "redirect": true,
    "to": "Greasemonkey"
   },
+  "Karma law": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": true,
+   "to": "Karma"
+  },
+  "Karma: Western Interpretation": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": true,
+   "to": "Karma"
+  },
+  "Karmaphala": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": true,
+   "to": "Karma"
+  },
+  "Karmatic": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": true,
+   "to": "Karma"
+  },
+  "Karmic": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [
+    "Redirects from adjectives"
+   ],
+   "redirect": true,
+   "to": "Karma"
+  },
+  "Koala": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": false,
+   "to": "Koala"
+  },
   "LanguageTool Premium": {
    "disambiguation": false,
    "fetched": "2026-12-25",
@@ -765,12 +1183,37 @@
    "redirect": true,
    "to": "LastPass"
   },
+  "Mime Cuvalo": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [
+    "Redirects from titles without diacritics"
+   ],
+   "redirect": true,
+   "to": "FireFTP"
+  },
   "Mime Čuvalo": {
    "disambiguation": false,
    "fetched": "2026-12-25",
    "rcats": [],
    "redirect": true,
    "to": "FireFTP"
+  },
+  "Mozilla IRC chat": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": true,
+   "to": "ChatZilla"
+  },
+  "Musuhi": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [
+    "Redirects connected to a Wikidata item"
+   ],
+   "redirect": true,
+   "to": "Karma"
   },
   "Netflix Party": {
    "disambiguation": false,
@@ -788,12 +1231,28 @@
    "redirect": true,
    "to": "NewsGuard"
   },
+  "Nithya Karma": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [
+    "Redirects connected to a Wikidata item"
+   ],
+   "redirect": true,
+   "to": "Karma"
+  },
   "NoScript Security Suite": {
    "disambiguation": false,
    "fetched": "2026-12-25",
    "rcats": [],
    "redirect": true,
    "to": "NoScript"
+  },
+  "Phantom Wallet": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "Philip Chee": {
    "disambiguation": false,
@@ -826,12 +1285,47 @@
    "redirect": false,
    "to": null
   },
+  "StumbleUpon": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": false,
+   "to": "StumbleUpon"
+  },
   "TST": {
    "disambiguation": true,
    "fetched": "2026-12-25",
    "rcats": [],
    "redirect": false,
    "to": "TST"
+  },
+  "The Karmic": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": true,
+   "to": "Karma"
+  },
+  "Yahoo browser": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": true,
+   "to": "Yahoo Axis"
+  },
+  "principle of karma": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "torture-/+": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "user script": {
    "disambiguation": false,
@@ -841,6 +1335,30 @@
    ],
    "redirect": true,
    "to": "Userscript"
+  },
+  "Карма": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [
+    "Redirects from Bulgarian-language terms",
+    "Redirects from Macedonian-language terms",
+    "Redirects from Russian-language terms",
+    "Redirects from Serbian-language terms",
+    "Redirects from Ukrainian-language terms",
+    "Redirects to undetermined-language terms"
+   ],
+   "redirect": true,
+   "to": "Karma"
+  },
+  "कर्म": {
+   "disambiguation": false,
+   "fetched": "2026-12-25",
+   "rcats": [
+    "Redirects from Sanskrit-language terms",
+    "Redirects to undetermined-language terms"
+   ],
+   "redirect": true,
+   "to": "Karma"
   }
  }
 }

@@ -8,15 +8,11 @@ queue current").
 
 ## Review sheets, most important first
 
-1. **`REVIEW-picks.md`: 91 built drafts from rounds 2 and 4 (2026-12-06), 82 approved and swept (2026-12-25), the unticked need you.** Each
-   item is one draft with its pinned Bit Flip (Opus judge) and Works on my machine (none by default). Ticked = approve
-   as it stands; a swap goes in the item's owner line (`owner: Bit Flip <contender>`). The 8 that need you: 7 whose
-   pick record a plan redraft cleared (the bank's picks stand, no runners-up shown) and computer-pre-1960, whose bank
-   pick differs from the pipeline's. A Sonnet membership check of all 91 Bit Flips: 77 yes, 12 borderline, 2 no;
-   Claude checked the 2 (camping is in ruby-gem's scope as a Bit Flip; IANA lists 33434 for traceroute) and calls the
-   borderlines fair (`design/bitflip/membership-drafts-2026-12-06.json`). Tell Claude when done: it applies swaps and
-   flips the ticked ones to approved. **Not on it:** 15 drafts below the head-recall bar and 10 with plan or
-   obvious-list failures (stopped drafts; Claude's question in the session).
+1. **`REVIEW-picks.md`: 29 built drafts (2026-12-25), 19 ticked to approve, 10 need you.** Each item is one draft with its
+   pinned Bit Flip and Works on my machine. Ticked = approve as it stands; a swap goes in the item's owner line (`owner: Bit Flip
+   <contender>`). Two of the 10 need a reword first (`product-codename`, `collaboration-tool`: simulated players misread them);
+   the other 8 are left from the last sheet: a plan redraft cleared the pick record of 7, and computer-pre-1960's bank pick
+   differs from the pipeline's. The 82 you approved from that sheet are swept, audited and rescored.
 2. **`REVIEW-categories.md`: round 4, 166 new category proposals (2026-12-05), 99 ticked, 1 held.** Aimed at the repeat
    target (a 100-day gap, about 700 approved), the everyday-computing lane (52 of the 100) and the platform peers the
    Linux/x86 trenches lack. Tick, then tell Claude: it builds the ticked ones. Round 2's 45 and the 77 unheld
@@ -81,6 +77,16 @@ queue current").
 - **macos-command: should a name the Inbox judge rejected stop counting as a miss in the head-recall check?** The check puts it
   back in the Inbox and counts it again, so reruns cannot pass (71%; `natpmp` is no command on this Mac). The cost: a
   wrong rejection no longer shows as a miss. Claude recommends yes, with those names listed in each report.
+
+## Three approved prompts players misread (2026-12-25)
+
+From the player reading of the 82 (`design/vet/2026-12-25-sweep-82`); the other 79 read as their scope. Claude recommends each reword:
+
+- **calculator:** players typed Windows Calculator, Desmos, WolframAlpha and bc, which the scope turns away. Reword: "Name a
+  calculator model (a physical one, not an app)".
+- **electronic-component:** players typed GPU, motherboard and logic gate. Reword: "Name a component on a circuit board (e.g. a
+  resistor), not PC hardware".
+- **microsoft-api:** players typed Graph API. Reword: "Name a Windows or .NET API or framework".
 
 ## Three drafts just under the recall bar (2026-12-07)
 

@@ -1,0 +1,134 @@
+{
+ "model": "claude-sonnet-5-6",
+ "input": "843794adfe7af22a",
+ "players": [
+  {
+   "who": "web or app developer",
+   "objects_to": [
+    {
+     "answer": "Hyperbowl Plus! Edition",
+     "why": "Came with the paid Plus! add-on, not with Windows out of the box."
+    },
+    {
+     "answer": "Russian Square",
+     "why": "A Plus! for Windows XP extra that you had to buy."
+    },
+    {
+     "answer": "Windows File Recovery",
+     "why": "A separate Microsoft Store download, not bundled."
+    },
+    {
+     "answer": "Tinker",
+     "why": "An optional Vista Ultimate Extra downloaded afterwards."
+    },
+    {
+     "answer": "Hold 'Em",
+     "why": "A Vista Ultimate Extra download, not in the box."
+    },
+    {
+     "answer": "Lose Your Marbles",
+     "why": "I associate it with the Plus! pack, not Windows itself."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "Hyperbowl Plus! Edition",
+     "why": "Add-on pack content, not part of a stock install."
+    },
+    {
+     "answer": "Russian Square",
+     "why": "Plus! pack game, absent from stock Windows."
+    },
+    {
+     "answer": "Windows File Recovery",
+     "why": "Has to be fetched from the Store."
+    },
+    {
+     "answer": "Tinker",
+     "why": "Optional Ultimate Extra, not stock."
+    },
+    {
+     "answer": "Hold 'Em",
+     "why": "Optional Ultimate Extra, not stock."
+    },
+    {
+     "answer": "ftype",
+     "why": "A cmd.exe internal command with no executable of its own."
+    },
+    {
+     "answer": "Briefcase",
+     "why": "A shell folder feature, not an executable I could launch."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "SULFNBK.EXE",
+     "why": "An obscure internal helper file, not an app anyone would use."
+    },
+    {
+     "answer": "MSCDEX",
+     "why": "A DOS CD-ROM driver extension, not a user-facing app."
+    },
+    {
+     "answer": "regsvr32",
+     "why": "A plumbing command for registering DLLs, not really an app."
+    },
+    {
+     "answer": "Exe2bin",
+     "why": "A low-level developer conversion utility, far from a familiar app."
+    },
+    {
+     "answer": "Windows Update Standalone Installer",
+     "why": "A background system component rather than software you open to do something."
+    },
+    {
+     "answer": "ftype",
+     "why": "That is a shell command for file associations, not a piece of software."
+    },
+    {
+     "answer": "Hyperbowl Plus! Edition",
+     "why": "Sold in an add-on pack, so not preinstalled."
+    },
+    {
+     "answer": "Windows File Recovery",
+     "why": "You have to download it, so it is not preinstalled."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist",
+   "objects_to": [
+    {
+     "answer": "Hyperbowl Plus! Edition",
+     "why": "That was from the Plus! pack you paid for."
+    },
+    {
+     "answer": "Russian Square",
+     "why": "Also a Plus! extra, not something the PC just had."
+    },
+    {
+     "answer": "Windows File Recovery",
+     "why": "Never preinstalled; you grab it from the Store."
+    },
+    {
+     "answer": "Tinker",
+     "why": "An Ultimate Extra you had to download."
+    },
+    {
+     "answer": "Hold 'Em",
+     "why": "An Ultimate Extra download rather than a built-in game."
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

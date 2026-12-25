@@ -1,0 +1,102 @@
+{
+ "model": "claude-sonnet-5-6",
+ "input": "1bb799cf0d902468",
+ "players": [
+  {
+   "who": "web or app developer",
+   "objects_to": [
+    {
+     "answer": "Sega Channel",
+     "why": "A cable TV game subscription, not a marketplace anyone could publish an app to in the usual sense."
+    },
+    {
+     "answer": "GameLine",
+     "why": "A dial-up download service for the Atari 2600, not a software marketplace."
+    },
+    {
+     "answer": "Ubisoft Connect",
+     "why": "One publisher's launcher and account service, not somewhere I could publish."
+    },
+    {
+     "answer": "Xbox Live Arcade",
+     "why": "A label or section within the Xbox store, not its own marketplace."
+    },
+    {
+     "answer": "Universal-Updater",
+     "why": "A homebrew download and update tool for the 3DS, more utility than marketplace."
+    },
+    {
+     "answer": "GameTap",
+     "why": "A subscription game-streaming library, not a marketplace."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "Sega Channel",
+     "why": "A cable subscription service rather than a storefront."
+    },
+    {
+     "answer": "GameTap",
+     "why": "A subscription library, not a store."
+    }
+   ],
+   "bothered": "none"
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "Sega Channel",
+     "why": "A cable broadcast subscription, not a digital distribution platform as I mean it."
+    },
+    {
+     "answer": "Universal-Updater",
+     "why": "A homebrew updater utility, not a distribution platform."
+    },
+    {
+     "answer": "Homebrew Browser",
+     "why": "An unofficial downloader for hacked Wiis, not a consumer platform."
+    },
+    {
+     "answer": "Xbox Live Arcade",
+     "why": "A category of games on Xbox, not a platform itself."
+    },
+    {
+     "answer": "Xbox Live Indie Games",
+     "why": "A section of the Xbox marketplace, not a separate platform."
+    },
+    {
+     "answer": "Ubisoft Connect",
+     "why": "I think of it as a launcher and account service more than a store."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist",
+   "objects_to": [
+    {
+     "answer": "Xbox Live Arcade",
+     "why": "That was a line of games inside the Xbox marketplace, not a store."
+    },
+    {
+     "answer": "Xbox Live Indie Games",
+     "why": "A tab in the Xbox store, not a store of its own."
+    },
+    {
+     "answer": "Sega Channel",
+     "why": "A cable subscription where you didn't really buy or keep games from a store."
+    },
+    {
+     "answer": "Universal-Updater",
+     "why": "A homebrew updating tool, not somewhere I'd say I get games from a store."
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

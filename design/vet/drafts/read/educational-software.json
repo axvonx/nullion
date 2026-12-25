@@ -1,0 +1,63 @@
+{
+ "prompt": "Name a classic educational game or learning program (like Oregon Trail or Duolingo)",
+ "model": "claude-sonnet-5-6",
+ "input": "23701b1373156321",
+ "players": [
+  {
+   "who": "web or app developer",
+   "reads_as": "Name any well-known game or app that teaches you something, mostly childhood classics plus modern learning apps, including coding ones.",
+   "answers": [
+    "oregon trail",
+    "duolingo",
+    "carmen sandiego",
+    "mavis beacon",
+    "scratch",
+    "codecademy"
+   ]
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "reads_as": "Name an educational computer program or game, leaning toward old-school PC and Apple II titles and programming-puzzle learning tools.",
+   "answers": [
+    "oregon trail",
+    "carmen sandiego",
+    "logo",
+    "number munchers",
+    "reader rabbit",
+    "rocky's boots"
+   ]
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "reads_as": "Name software made to teach, with a tilt toward programming education and study apps.",
+   "answers": [
+    "duolingo",
+    "scratch",
+    "khan academy",
+    "logo",
+    "codecademy",
+    "alice"
+   ]
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist",
+   "reads_as": "Name a nostalgic edutainment game from school computers or a popular learning app.",
+   "answers": [
+    "oregon trail",
+    "math blaster",
+    "carmen sandiego",
+    "reader rabbit",
+    "mavis beacon",
+    "jumpstart"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Only retro edutainment software from the 1980s and 1990s, excluding modern apps like Duolingo.",
+  "Only programs or games that teach computing or programming (Scratch, Logo, Human Resource Machine).",
+  "Any learning platform or website counts, including Khan Academy, Coursera or Wikipedia-style courses.",
+  "Includes non-computer educational games or toys (Speak & Spell, LeapFrog devices, board games).",
+  "Includes mainstream games with incidental educational value (Minecraft Education, Kerbal Space Program, Civilization).",
+  "Includes educational TV-style or console tie-ins such as Brain Age or Big Brain Academy."
+ ]
+}

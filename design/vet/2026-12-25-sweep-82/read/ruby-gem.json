@@ -1,0 +1,60 @@
+{
+ "prompt": "Name a Ruby gem",
+ "model": "claude-sonnet-5-6",
+ "input": "0d615914166c3285",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Name any published Ruby library on RubyGems, most likely one I've put in a Gemfile, with Rails itself counting.",
+   "answers": [
+    "rails",
+    "devise",
+    "sidekiq",
+    "rspec",
+    "puma",
+    "nokogiri"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Name a package for the Ruby language, and I'll reach for the few I've met through tooling and config management.",
+   "answers": [
+    "rails",
+    "bundler",
+    "rake",
+    "nokogiri",
+    "puppet",
+    "chef"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Name a Ruby library or framework distributed as a gem, sticking to the famous ones from tutorials.",
+   "answers": [
+    "rails",
+    "sinatra",
+    "rspec",
+    "rake",
+    "bundler",
+    "devise"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name a Ruby add-on if I know one, though I might first think it means a gemstone or a ruby item in a game.",
+   "answers": [
+    "rails",
+    "jekyll",
+    "discordrb",
+    "gosu",
+    "rgss",
+    "homebrew"
+   ]
+  }
+ ],
+ "other_readings": [
+  "A gemstone sense: name a type or famous specimen of ruby (e.g. pigeon blood, star ruby).",
+  "A game item sense: a ruby-like gem or item from a video game, such as Pokémon Ruby or an in-game jewel.",
+  "Narrower: only third-party gems, excluding those that ship with Ruby such as rake, bundler or json."
+ ]
+}

@@ -1,0 +1,62 @@
+{
+ "prompt": "Name a volunteer computing project",
+ "model": "claude-sonnet-5-6",
+ "input": "6f8f170def6a2b29",
+ "players": [
+  {
+   "who": "web or app developer",
+   "reads_as": "Name a project where members of the public donate their spare computing power to research, mostly thinking of the @home family and BOINC, not open-source projects that volunteers code for.",
+   "answers": [
+    "SETI@home",
+    "folding@home",
+    "BOINC",
+    "GIMPS",
+    "rosetta@home",
+    "distributed.net"
+   ]
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "reads_as": "Name a distributed computing effort that runs on donated idle CPU/GPU cycles, counting both the platform and individual projects on it.",
+   "answers": [
+    "seti@home",
+    "F@H",
+    "BOINC",
+    "GIMPS",
+    "distributed.net",
+    "einstein@home"
+   ]
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "reads_as": "Name a volunteer computing system as described in distributed systems chapters, meaning public-resource computing rather than grid or cloud computing.",
+   "answers": [
+    "SETI@home",
+    "Folding@home",
+    "BOINC",
+    "GIMPS",
+    "Einstein@Home",
+    "distributed.net"
+   ]
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist",
+   "reads_as": "Name one of those programs you leave running on your PC or console to help science with your idle GPU, though some might briefly wonder if it includes crowdsourcing games like Foldit.",
+   "answers": [
+    "folding@home",
+    "seti@home",
+    "boinc",
+    "rosetta@home",
+    "world community grid",
+    "primegrid"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Any computing project built by volunteers, i.e. open-source software such as Linux, Apache or Firefox.",
+  "Human volunteer computing or citizen science where people do the work themselves, such as Foldit, Galaxy Zoo or reCAPTCHA-style efforts.",
+  "Volunteer-run infrastructure or community tech projects, such as Wikipedia, OpenStreetMap, Project Gutenberg or Tor relays.",
+  "Narrower: only individual science projects, excluding platforms such as BOINC or World Community Grid.",
+  "Broader: any donated-resource distributed network, including mining pools, render farms or Tor/BitTorrent nodes."
+ ]
+}

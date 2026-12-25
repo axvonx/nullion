@@ -1,0 +1,61 @@
+{
+ "prompt": "Name a smartphone product line or series (e.g. iPhone, Galaxy), current or discontinued",
+ "model": "claude-sonnet-5-6",
+ "input": "dd97a6ca595b5b27",
+ "players": [
+  {
+   "who": "web or app developer",
+   "reads_as": "Name any smartphone brand line or family, past or present, and obscure ones probably score more, though I'd think of devices I've tested on first.",
+   "answers": [
+    "pixel",
+    "galaxy",
+    "iphone",
+    "oneplus",
+    "nexus",
+    "xperia"
+   ]
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "reads_as": "Name a phone series, and I'd lean toward hackable, open or historically interesting handsets to score rarer points.",
+   "answers": [
+    "pinephone",
+    "librem 5",
+    "fairphone",
+    "nexus",
+    "openmoko",
+    "n900"
+   ]
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "reads_as": "Name well-known smartphone lines, including old ones like BlackBerry, without worrying much about whether a brand name counts as a series.",
+   "answers": [
+    "iphone",
+    "galaxy",
+    "pixel",
+    "blackberry",
+    "lumia",
+    "moto g"
+   ]
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist",
+   "reads_as": "Name phone lines, so I'd go for gaming phones and a few old favourites to get rarer answers.",
+   "answers": [
+    "rog phone",
+    "redmagic",
+    "razer phone",
+    "black shark",
+    "poco",
+    "xperia play"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Brand or manufacturer names (Samsung, Nokia, Huawei, BlackBerry) count as answers, not just named product lines.",
+  "Specific models (iPhone 15, Galaxy S24, N95) count as answers.",
+  "Sub-series within a brand (Galaxy S, Galaxy Note, Galaxy Z Fold, Redmi Note) count as separate answers from the parent line.",
+  "Early PDA-phones and pre-iPhone smartphones (Treo, Communicator, Windows Mobile devices) are included, or the player assumes only modern touchscreen phones count."
+ ]
+}

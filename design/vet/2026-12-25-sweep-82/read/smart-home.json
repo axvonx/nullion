@@ -1,0 +1,63 @@
+{
+ "prompt": "Name a smart home device or platform",
+ "model": "claude-sonnet-5-6",
+ "input": "a6916865a837c320",
+ "players": [
+  {
+   "who": "web or app developer",
+   "reads_as": "Name any consumer smart home product, hub, ecosystem or software platform, counting both brands and gadgets, though I lean toward platforms I could build integrations for.",
+   "answers": [
+    "alexa",
+    "google home",
+    "homekit",
+    "home assistant",
+    "smartthings",
+    "nest"
+   ]
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "reads_as": "Name a connected-home device product or platform, and I'd widen it to the protocols, hubs and hobby firmware that run them, though strictly those aren't devices or platforms.",
+   "answers": [
+    "home assistant",
+    "esphome",
+    "zigbee",
+    "matter",
+    "tasmota",
+    "hue"
+   ]
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "reads_as": "Name a well-known IoT consumer product or ecosystem, mostly big-brand examples I'd recognise.",
+   "answers": [
+    "alexa",
+    "google home",
+    "nest",
+    "apple homekit",
+    "smartthings",
+    "ring"
+   ]
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist",
+   "reads_as": "Name any smart gadget or the app/assistant that controls it, brand or product name.",
+   "answers": [
+    "alexa",
+    "google home",
+    "philips hue",
+    "ring",
+    "nest",
+    "govee"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Name a type of smart home device generically (smart bulb, thermostat, smart plug, video doorbell), not a brand or product.",
+  "Name only specific product models (Echo Dot, Nest Hub, HomePod), excluding ecosystems.",
+  "Name only platforms or hubs that control other devices (Home Assistant, SmartThings, openHAB), though 'device or platform' invites both.",
+  "Name a manufacturer or brand that sells smart home gear (Amazon, TP-Link, Aqara).",
+  "Widen to smart home standards and protocols (Matter, Zigbee, Z-Wave, Thread) as 'platforms'.",
+  "Widen to voice assistants (Alexa, Siri, Google Assistant) as the platform of a smart home."
+ ]
+}

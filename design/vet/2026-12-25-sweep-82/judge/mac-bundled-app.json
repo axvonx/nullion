@@ -1,0 +1,59 @@
+{
+ "model": "claude-sonnet-5-6",
+ "input": "2e006d986860073f",
+ "rejected": [
+  {
+   "guess": "xcode",
+   "verdict": "fair",
+   "why": "It is normally a separate download and the scope rules it out; its past inclusion as an optional installer on OS X discs is only a marginal case."
+  },
+  {
+   "guess": "vim",
+   "verdict": "scope-out",
+   "why": "It is a program that ships with macOS, but the scope excludes command-line tools and the prompt does not signal that."
+  },
+  {
+   "guess": "ssh",
+   "verdict": "scope-out",
+   "why": "It is a program in the base install, excluded only by the unstated graphical-app rule."
+  }
+ ],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "matches",
+   "note": "Preinstalled applications, leaning to Apple's own graphical apps."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "wider",
+   "note": "Includes Unix utilities and command-line tools in the base install."
+  },
+  {
+   "who": "CS student",
+   "relation": "wider",
+   "note": "Allows some developer tools and shell programs alongside built-in apps."
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist",
+   "relation": "matches",
+   "note": "Apps already on the machine, old and new; bundled games are only a slight stretch toward third-party titles."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "iWork",
+   "objection": "All four readings: it is a suite name, not a program."
+  },
+  {
+   "answer": "iLife",
+   "objection": "All four readings: it is a bundle of apps, not a program you can open."
+  }
+ ],
+ "clarity": 2,
+ "issue": "\"Program\" invites command-line tools such as vim and ssh, which the graphical-app scope rejects, and the bank also lists the suite names iWork and iLife as if they were programs.",
+ "reword": "Name an app that came with a Mac",
+ "sourcing": "curated",
+ "sourcing_why": "The apps are real and named, but no single registry covers every Mac OS release and hardware bundle since 1984.",
+ "structure": "fine"
+}

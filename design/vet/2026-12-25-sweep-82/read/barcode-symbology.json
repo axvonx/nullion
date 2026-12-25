@@ -1,0 +1,62 @@
+{
+ "prompt": "Name a barcode type",
+ "model": "claude-sonnet-5-6",
+ "input": "2b15592acd5ef293",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Name a barcode symbology, including 2D codes like QR, probably the ones I've seen in scanning libraries or on products.",
+   "answers": [
+    "qr",
+    "upc",
+    "ean13",
+    "code 128",
+    "data matrix",
+    "pdf417"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Name a specific symbology a scanner can decode, linear or 2D, as listed in a scanner's configuration manual.",
+   "answers": [
+    "code 39",
+    "code 128",
+    "upc-a",
+    "data matrix",
+    "qr",
+    "itf"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Name a barcode standard, with UPC as the textbook check-digit example and QR as the error-correction example.",
+   "answers": [
+    "upc",
+    "qr code",
+    "ean",
+    "isbn",
+    "code 39",
+    "data matrix"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name any kind of scannable code I've seen on packaging, tickets or phones, loosely counting things like ISBN.",
+   "answers": [
+    "qr code",
+    "upc",
+    "isbn",
+    "ean",
+    "micro qr",
+    "aztec"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Only linear 1D barcodes count, so QR, Data Matrix and other 2D codes are excluded.",
+  "Broad categories are wanted, such as 1D, 2D, linear, matrix or stacked, not named symbologies.",
+  "Any machine-readable visual code counts, including proprietary ones like Snapcode, Spotify Codes or App Clip Codes.",
+  "Product numbering schemes printed as barcodes count, such as ISBN, ISSN or GTIN.",
+  "Postal barcodes such as POSTNET or Intelligent Mail are included as their own niche of types."
+ ]
+}

@@ -1,0 +1,63 @@
+{
+ "prompt": "Name an app or service used to make voice or video calls over the internet",
+ "model": "claude-sonnet-5-6",
+ "input": "143722138bbf4adc",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Name any consumer or work app or service whose users can make internet voice or video calls, leaving out underlying tech like WebRTC or developer APIs like Twilio because it says app or service.",
+   "answers": [
+    "zoom",
+    "google meet",
+    "teams",
+    "slack",
+    "discord",
+    "facetime"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Name a VoIP or video calling program, which I'd take to include softphones and self-hostable ones alongside the mainstream apps.",
+   "answers": [
+    "zoom",
+    "teams",
+    "skype",
+    "signal",
+    "whatsapp",
+    "jitsi"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Name a well-known VoIP application, with Skype as the classic textbook example, and not a protocol such as SIP or RTP.",
+   "answers": [
+    "skype",
+    "zoom",
+    "discord",
+    "whatsapp",
+    "facetime",
+    "google meet"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name anything you can voice or video chat on, including gaming voice chat programs and messengers.",
+   "answers": [
+    "discord",
+    "teamspeak",
+    "skype",
+    "mumble",
+    "ventrilo",
+    "facetime"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Only dedicated calling or conferencing apps count, not messengers or social apps where calling is a side feature.",
+  "Any app with a call feature counts, including social media such as Instagram, Snapchat, Telegram or Messenger.",
+  "Business VoIP phone services and providers that reach real phone numbers, such as Vonage, Google Voice or RingCentral.",
+  "Voice-only game chat tools or built-in console party chat, such as TeamSpeak or Xbox party chat.",
+  "Discontinued services such as Skype, Google Hangouts or Ventrilo may or may not be expected to count.",
+  "Underlying protocols or technologies such as VoIP, SIP or WebRTC, read loosely as a \"service\"."
+ ]
+}

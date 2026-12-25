@@ -1,0 +1,63 @@
+{
+ "prompt": "Name a register found inside a CPU (a named register on any processor architecture)",
+ "model": "claude-sonnet-5-6",
+ "input": "72e3ed603cac96ed",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Name any CPU register, which they narrow to the few x86 and generic ones remembered from a systems class or a debugger.",
+   "answers": [
+    "program counter",
+    "stack pointer",
+    "eax",
+    "instruction register",
+    "accumulator",
+    "rax"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Any architecturally named register on any ISA, including control and status registers, so they reach across x86, ARM, RISC-V and microcontrollers.",
+   "answers": [
+    "PC",
+    "SP",
+    "LR",
+    "CR3",
+    "rax",
+    "CPSR"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Name one of the registers from the von Neumann model or fetch-decode-execute cycle, or from their MIPS or x86 coursework.",
+   "answers": [
+    "PC",
+    "IR",
+    "MAR",
+    "MDR",
+    "accumulator",
+    "status register"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name a part inside the CPU called a register, which they know only vaguely and may confuse with cache or other chip components.",
+   "answers": [
+    "program counter",
+    "accumulator",
+    "instruction register",
+    "stack pointer",
+    "eax",
+    "flags"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Register classes or roles count as names (general-purpose register, floating-point register, vector register, flags register).",
+  "Only specific mnemonic names on a real architecture count (RAX, R0, x31, CR0), not generic roles.",
+  "Only the textbook conceptual registers of a generic CPU count (PC, IR, MAR, MDR, ACC).",
+  "Internal microarchitectural registers not visible to programmers count too (pipeline registers, MAR, MDR, shadow registers).",
+  "Model-specific, system and debug registers are included (MSRs such as EFER, DR7, satp, SCTLR).",
+  "Registers on GPUs, DSPs, virtual machines or historical and 8-bit chips count (6502 A, X, Y; Z80 HL; JVM pc)."
+ ]
+}

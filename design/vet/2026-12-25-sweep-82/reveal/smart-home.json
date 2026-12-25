@@ -1,0 +1,142 @@
+{
+ "model": "claude-sonnet-5-6",
+ "input": "2d4262cb9ddd2429",
+ "players": [
+  {
+   "who": "web or app developer",
+   "objects_to": [
+    {
+     "answer": "LonWorks",
+     "why": "A building and industrial control networking protocol, not a consumer smart home product or platform."
+    },
+    {
+     "answer": "HomeRF",
+     "why": "A defunct wireless networking standard, not a product, hub or software platform."
+    },
+    {
+     "answer": "CEBus",
+     "why": "An old wiring and communication standard, not something you buy or build integrations for."
+    },
+    {
+     "answer": "DECT ULE",
+     "why": "A radio protocol, not a smart home product or platform."
+    },
+    {
+     "answer": "OpenTherm",
+     "why": "A boiler-to-thermostat signalling protocol, not a consumer product or platform."
+    },
+    {
+     "answer": "Amazon Sidewalk",
+     "why": "A shared low-bandwidth network, not a smart home product, hub or platform."
+    },
+    {
+     "answer": "Amazon Dash Button",
+     "why": "A one-press reordering button for shopping, not a home control device."
+    },
+    {
+     "answer": "HomeLink Wireless Control System",
+     "why": "A car-mounted RF garage remote, not a smart home product."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "Amazon Dash Button",
+     "why": "A connected shopping button, not a connected-home control device."
+    },
+    {
+     "answer": "HomeLink Wireless Control System",
+     "why": "A vehicle's RF transmitter for garage doors, with no connected-home networking."
+    },
+    {
+     "answer": "Jibo",
+     "why": "A social companion robot, not a home device platform in the control sense."
+    },
+    {
+     "answer": "Nabaztag",
+     "why": "An internet-connected rabbit notifier, a connected gadget but not a home device."
+    }
+   ],
+   "bothered": "none"
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "LonWorks",
+     "why": "An industrial and building networking protocol, not an IoT consumer product or ecosystem."
+    },
+    {
+     "answer": "xPL Protocol",
+     "why": "A hobbyist messaging protocol, not a consumer product."
+    },
+    {
+     "answer": "Very Simple Control Protocol",
+     "why": "A protocol specification, not a consumer product or ecosystem."
+    },
+    {
+     "answer": "European Home Systems Protocol",
+     "why": "A communication standard, not a product you would buy."
+    },
+    {
+     "answer": "ESPurna",
+     "why": "Replacement firmware for hobbyists, not a consumer product or ecosystem."
+    },
+    {
+     "answer": "OpenMQTTGateway",
+     "why": "DIY bridge software, not a consumer IoT product."
+    },
+    {
+     "answer": "HomeOS",
+     "why": "A research prototype, not a consumer product."
+    },
+    {
+     "answer": "AMX",
+     "why": "Professional AV and control gear for commercial installs, not a consumer IoT product."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist",
+   "objects_to": [
+    {
+     "answer": "LonWorks",
+     "why": "That's a building network protocol, not a gadget or an app."
+    },
+    {
+     "answer": "HomeRF",
+     "why": "A dead wireless standard, not something that is or controls a gadget."
+    },
+    {
+     "answer": "CEBus",
+     "why": "A wiring standard, not a gadget, app or assistant."
+    },
+    {
+     "answer": "European Home Systems Protocol",
+     "why": "It's a protocol, not a product name."
+    },
+    {
+     "answer": "Zigbee",
+     "why": "It's the radio language gadgets use, not a gadget or app."
+    },
+    {
+     "answer": "Z-Wave",
+     "why": "A wireless protocol, not a gadget or the app that controls one."
+    },
+    {
+     "answer": "Thread",
+     "why": "A network protocol, not a device or assistant."
+    },
+    {
+     "answer": "OpenTherm",
+     "why": "A heating signal protocol, not a smart gadget or app."
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

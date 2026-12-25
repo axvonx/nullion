@@ -734,5 +734,12 @@
    "via": "gap-finds.py source-gap",
    "when": "2026-12-24"
   }
+ ],
+ "fail0verflow": [
+  {
+   "source": "model memory",
+   "via": "vet.py (a simulated player's guess the bank rejected)",
+   "when": "2026-12-25"
+  }
  ]
 }

@@ -1,0 +1,64 @@
+{
+ "model": "claude-sonnet-5-6",
+ "input": "120786615705adb0",
+ "rejected": [
+  {
+   "guess": "rich harris",
+   "verdict": "bank-gap",
+   "why": "He created Svelte and Rollup, both well-known open-source projects, so he is squarely in scope."
+  },
+  {
+   "guess": "notch",
+   "verdict": "fair",
+   "why": "He is known for Minecraft, which is proprietary, not for leading a free or open-source project."
+  },
+  {
+   "guess": "gaben",
+   "verdict": "fair",
+   "why": "Gabe Newell is an executive known for proprietary software and platforms."
+  },
+  {
+   "guess": "eben upton",
+   "verdict": "fair",
+   "why": "He is known for co-creating the Raspberry Pi hardware and leading its company, not for writing or maintaining a free software project."
+  }
+ ],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "matches",
+   "note": "Creators and maintainers across all kinds of project, past ones included."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "narrower",
+   "note": "Leans to kernels, compilers and low-level tools, and would question statistics-package and teaching-library authors such as Grant Sanderson."
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Leans to famous historical founders, and would question non-founders such as Jan-Christoph Borchardt."
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist",
+   "relation": "wider",
+   "note": "The guesses of Notch, Gabe Newell and Eben Upton stretch to people famous for proprietary software or hardware."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "Jan-Christoph Borchardt",
+   "objection": "CS student and systems engineer: a project designer, not someone who started or wrote a project."
+  },
+  {
+   "answer": "Grant Sanderson",
+   "objection": "Systems engineer: a maths video maker with an animation library is outside systems software."
+  }
+ ],
+ "clarity": 1,
+ "issue": "Some players narrow the category to founders or systems software and question peripheral contributors in the deep tier, though the common guesses match the scope.",
+ "reword": null,
+ "sourcing": "open-ended",
+ "sourcing_why": "\"Well-known\" and having a notable creator or maintainer role are judgement calls that no registry settles.",
+ "structure": "fine"
+}

@@ -1,0 +1,64 @@
+{
+ "prompt": "Name a JavaScript built-in",
+ "model": "claude-sonnet-5-6",
+ "input": "0ab498f678727456",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Name anything built into the JavaScript language, which I'd take broadly to include global objects, functions and their methods, though I'd probably lean on ECMAScript globals and maybe slip in browser or Node things.",
+   "answers": [
+    "Array",
+    "Math",
+    "Promise",
+    "JSON",
+    "Map",
+    "parseInt"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Name a standard object or function that comes with JavaScript without importing anything, and I'd loosely count things like console.log even though that's from the host environment.",
+   "answers": [
+    "Math",
+    "Array",
+    "String",
+    "console.log",
+    "setTimeout",
+    "parseInt"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Name a predefined object, constructor or function provided by the JavaScript language itself, as in MDN's list of standard built-in objects.",
+   "answers": [
+    "Object",
+    "Array",
+    "String",
+    "Number",
+    "Math",
+    "Date"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name some command or word that JavaScript already has, and I'd guess at whatever code words I've seen in mods, scripts or the browser console, including keywords.",
+   "answers": [
+    "alert",
+    "console.log",
+    "function",
+    "var",
+    "if",
+    "document.write"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Only the standard built-in objects defined by ECMAScript (Array, Map, Promise), excluding methods and host APIs.",
+  "Only built-in global functions (parseInt, isNaN, encodeURIComponent).",
+  "Built-in methods on objects and prototypes (map, filter, push, JSON.parse).",
+  "Anything available without imports in a browser, including Web APIs (document, window, fetch, localStorage, setTimeout).",
+  "Anything built into Node.js, including core modules (fs, path, http) and globals like process and require.",
+  "Language features in general, including keywords, operators and syntax (typeof, await, const).",
+  "Built-in data types, primitives included (string, number, boolean, symbol, bigint, undefined, null)."
+ ]
+}

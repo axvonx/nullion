@@ -36,10 +36,10 @@
    "when": "2026-12-25"
   }
  ],
- "Belgian Signature Law": [
+ "Article 13": [
   {
-   "source": "unknown",
-   "via": "score-candidates.py (low confidence after escalation)",
+   "source": "model memory",
+   "via": "vet.py (a simulated player's guess the bank rejected)",
    "when": "2026-12-25"
   }
  ],
@@ -92,15 +92,6 @@
    "when": "2026-12-25"
   }
  ],
- "EU international calls regulation": [
-  {
-   "source": "batch-00.txt line 299",
-   "text": "European Union international calls regulations",
-   "under": "Wikipedia Category:European Union regulations (article titles)",
-   "via": "score-candidates.py (low confidence after escalation)",
-   "when": "2026-12-25"
-  }
- ],
  "Enforcement Directive": [
   {
    "source": "model memory",
@@ -123,6 +114,13 @@
   }
  ],
  "Free Flow of Non-Personal Data Regulation": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-25"
+  }
+ ],
+ "GDPR": [
   {
    "source": "model memory",
    "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
@@ -214,13 +212,6 @@
   }
  ],
  "Terrorist Content Online Regulation": [
-  {
-   "source": "model memory",
-   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
-   "when": "2026-12-25"
-  }
- ],
- "UK GDPR": [
   {
    "source": "model memory",
    "via": "pipeline.py recall (claude-sonnet-5-5's probe)",

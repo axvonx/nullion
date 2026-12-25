@@ -1,0 +1,45 @@
+{
+ "model": "claude-sonnet-5-6",
+ "input": "cd3aef7d912e38a7",
+ "rejected": [
+  {
+   "guess": "synopsys",
+   "verdict": "bank-gap",
+   "why": "Synopsys is known mainly for EDA software, which falls under developer and business software; its semiconductor IP line does not make it a chip maker."
+  },
+  {
+   "guess": "IBM",
+   "verdict": "fair",
+   "why": "IBM is a mixed hardware, software and services firm, not known mainly for software, and the player's own reading excluded firms known for hardware."
+  }
+ ],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "matches",
+   "note": "Software and SaaS vendors rather than hardware or ad businesses, as the scope has it."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "matches",
+   "note": "Software houses including OS, RTOS, EDA and tooling vendors, all within scope."
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "relation": "matches",
+   "note": "Well-known software companies with hardware firms excluded; the IBM guess was a borderline try, not a different sense."
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist",
+   "relation": "matches",
+   "note": "Makers of programs and apps, including game studios and publishers."
+  }
+ ],
+ "surprises": [],
+ "clarity": 1,
+ "issue": "The prompt reads as intended, but a few fringe bank entries (Savvy Games Group, Don Bluth Entertainment) draw mild, reasonable membership objections, and Synopsys is missing.",
+ "reword": null,
+ "sourcing": "curated",
+ "sourcing_why": "The companies are real and named, but no authoritative registry defines which are known mainly for software, so the list has to be assembled from many places.",
+ "structure": "fine"
+}

@@ -1,0 +1,65 @@
+{
+ "prompt": "Name a piece of legislation about computers or the internet",
+ "model": "claude-sonnet-5-6",
+ "input": "c77211324cbb9662",
+ "players": [
+  {
+   "who": "web or app developer",
+   "reads_as": "Name a law or regulation that governs computers, the internet or online data, mostly ones I have had to comply with, so privacy and accessibility rules count and so do EU regulations.",
+   "answers": [
+    "GDPR",
+    "CCPA",
+    "COPPA",
+    "DMCA",
+    "HIPAA",
+    "ADA"
+   ]
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "reads_as": "Name a tech law, and I would stretch it to product and security regulation that touches devices, not just websites.",
+   "answers": [
+    "DMCA",
+    "GDPR",
+    "Cyber Resilience Act",
+    "CFAA",
+    "RoHS",
+    "CHIPS Act"
+   ]
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "reads_as": "Name a computing law of the kind covered in an ethics or professional practice module, from any country, including bills that became famous.",
+   "answers": [
+    "Computer Misuse Act",
+    "Data Protection Act",
+    "GDPR",
+    "CFAA",
+    "DMCA",
+    "Patriot Act"
+   ]
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist",
+   "reads_as": "Name an internet law or bill I remember from online uproar, and proposed or failed bills count as much as passed ones.",
+   "answers": [
+    "SOPA",
+    "PIPA",
+    "DMCA",
+    "net neutrality",
+    "Article 13",
+    "COPPA"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Only enacted laws count, so failed or pending bills such as SOPA or KOSA are excluded.",
+  "Any proposed or enacted bill counts, including ones that never passed.",
+  "Widened to any legal rule, including EU regulations and directives, treaties, executive orders and court-made rules.",
+  "Narrowed to US federal acts, since \"legislation\" evokes Congress to an American player.",
+  "Narrowed to the player's own country's laws, for example UK, EU or Indian acts.",
+  "Narrowed to internet and online laws such as speech, copyright and platform rules, leaving out computer crime or hardware rules.",
+  "Widened to any law affecting tech, such as antitrust, export controls, semiconductor funding or e-waste rules.",
+  "Policies or principles such as net neutrality are accepted as answers even though they are not a specific piece of legislation."
+ ]
+}

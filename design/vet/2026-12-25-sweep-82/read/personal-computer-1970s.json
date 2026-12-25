@@ -1,0 +1,62 @@
+{
+ "prompt": "Name a personal computer from the 1970s",
+ "model": "claude-sonnet-5-6",
+ "input": "d901dadc77f4796c",
+ "players": [
+  {
+   "who": "web or app developer",
+   "reads_as": "Name a specific home or personal computer model released between 1970 and 1979, mostly the famous early ones, with little worry about exact release dates.",
+   "answers": [
+    "apple II",
+    "altair",
+    "commodore pet",
+    "trs-80",
+    "apple 1",
+    "atari 800"
+   ]
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "reads_as": "Name a 1970s microcomputer model, including kits and single-board machines, though not minicomputers or bare CPUs.",
+   "answers": [
+    "Altair 8800",
+    "Apple II",
+    "IMSAI 8080",
+    "KIM-1",
+    "TRS-80",
+    "PET 2001"
+   ]
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "reads_as": "Name one of the historically significant early personal computers from the history-of-computing chapter, possibly counting research machines like the Xerox Alto.",
+   "answers": [
+    "Altair 8800",
+    "Apple I",
+    "Apple II",
+    "Xerox Alto",
+    "Commodore PET",
+    "TRS-80"
+   ]
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist",
+   "reads_as": "Name a retro home computer from the 70s, leaning toward ones they know from retro gaming, while excluding consoles and possibly slipping in early-80s machines.",
+   "answers": [
+    "apple 2",
+    "commodore pet",
+    "atari 400",
+    "atari 800",
+    "trs80",
+    "altair"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Name a manufacturer or brand that made personal computers in the 1970s (Apple, Commodore, Tandy) rather than a model.",
+  "Count only complete, ready-to-use consumer machines, excluding kits and single-board trainers.",
+  "Count any computer used by one person in the 1970s, including workstations, desktop programmable calculators and intelligent terminals (Xerox Alto, HP 9830, IBM 5100, Datapoint 2200).",
+  "Read \"personal computer\" as IBM PC-compatible, which finds nothing valid from the 1970s and leads to wrong guesses like the IBM PC (1981).",
+  "Count only machines first released in 1970-1979, as opposed to any machine in common use during the decade."
+ ]
+}

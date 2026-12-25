@@ -1,0 +1,60 @@
+{
+ "prompt": "Name a Java standard library class",
+ "model": "claude-sonnet-5-6",
+ "input": "12c2a6be478e792f",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Name any class that ships with the JDK (java.* mostly), with no package needed, and obvious everyday ones are fine though obscure ones might score more.",
+   "answers": [
+    "String",
+    "ArrayList",
+    "HashMap",
+    "Optional",
+    "LocalDateTime",
+    "CompletableFuture"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Name a class from the Java SE standard API, probably the I/O, threading and memory ones I remember, excluding third-party libraries.",
+   "answers": [
+    "Thread",
+    "ByteBuffer",
+    "InputStream",
+    "Math",
+    "System",
+    "AtomicInteger"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Name a built-in Java class, especially the data structures and basics from coursework, and I might loosely include interfaces like List.",
+   "answers": [
+    "Scanner",
+    "ArrayList",
+    "LinkedList",
+    "HashMap",
+    "Stack",
+    "PriorityQueue"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name some built-in Java thing, which I only know from Minecraft crash logs and error messages, so I guess at names that sound official.",
+   "answers": [
+    "NullPointerException",
+    "String",
+    "OutOfMemoryError",
+    "Math",
+    "System",
+    "Random"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Interfaces, enums, records and annotations count as 'classes' too (List, Runnable, TimeUnit), versus strictly concrete or abstract classes only.",
+  "Any type shipped in the JDK, including javax.*, Swing/AWT and jdk.* classes (JFrame), versus only the core java.* packages such as java.lang and java.util.",
+  "Name a package or library within the standard library (java.util, Swing, Collections) instead of a single class."
+ ]
+}

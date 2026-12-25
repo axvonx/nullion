@@ -287,6 +287,15 @@
    "why": "Toyota's teleoperated humanoid."
   }
  ],
+ "TurtleBot": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 1/1",
+   "verdict": "accept",
+   "when": "2026-12-25 13:19 UTC",
+   "why": "TurtleBot is a real, widely used physical research and education robot line."
+  }
+ ],
  "VIPER": [
   {
    "outcome": "accepted",

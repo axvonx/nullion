@@ -1,0 +1,45 @@
+{
+ "model": "claude-sonnet-5-6",
+ "input": "6ad938d3402e98ad",
+ "rejected": [
+  {
+   "guess": "dancing baby",
+   "verdict": "bank-gap",
+   "why": "Dancing Baby is a well-documented early viral animation and internet meme, squarely in scope."
+  },
+  {
+   "guess": "arrow to the knee",
+   "verdict": "bank-gap",
+   "why": "This is the usual wording of the Skyrim meme; the bank has \"Arrow in the knee\" but the matcher lacks this alias."
+  }
+ ],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "matches",
+   "note": "Any well-known meme of any kind; favouring classics and dev memes is a preference, not a limit."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "matches",
+   "note": "Any internet meme; leaning on forum-era ones is only a recall habit."
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "relation": "matches",
+   "note": "Any popular format or viral joke, not limited to computing."
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist",
+   "relation": "matches",
+   "note": "Any meme, including gaming, recent and classic ones."
+  }
+ ],
+ "surprises": [],
+ "clarity": 2,
+ "issue": "The prompt reads as scoped, but common guesses (Dancing Baby, \"arrow to the knee\") are rejected, and the bank includes non-memes such as Photobombing, Bisexual lighting and Throwback Thursday.",
+ "reword": "Name a specific internet meme",
+ "sourcing": "curated",
+ "sourcing_why": "Members are real, named memes, but no authoritative registry is complete, so they must be assembled from Know Your Meme, Wikipedia and similar sources.",
+ "structure": "fine"
+}

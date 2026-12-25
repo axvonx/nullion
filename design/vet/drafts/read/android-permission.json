@@ -1,0 +1,61 @@
+{
+ "prompt": "Name an Android manifest permission (e.g. INTERNET or android.permission.CAMERA)",
+ "model": "claude-sonnet-5-6",
+ "input": "73c21d0fdd2e9a69",
+ "players": [
+  {
+   "who": "web or app developer",
+   "reads_as": "Name a permission constant you declare with uses-permission in AndroidManifest.xml, mostly the common runtime and network ones.",
+   "answers": [
+    "INTERNET",
+    "CAMERA",
+    "ACCESS_FINE_LOCATION",
+    "READ_EXTERNAL_STORAGE",
+    "RECORD_AUDIO",
+    "POST_NOTIFICATIONS"
+   ]
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "reads_as": "Name any Android permission string, leaning toward ones that gate hardware and radios.",
+   "answers": [
+    "CAMERA",
+    "BLUETOOTH",
+    "NFC",
+    "ACCESS_FINE_LOCATION",
+    "VIBRATE",
+    "WAKE_LOCK"
+   ]
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "reads_as": "Name a capability an app must declare to the OS, recalled from the examples and the obvious phone features.",
+   "answers": [
+    "INTERNET",
+    "CAMERA",
+    "READ_CONTACTS",
+    "ACCESS_FINE_LOCATION",
+    "SEND_SMS",
+    "WRITE_EXTERNAL_STORAGE"
+   ]
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist",
+   "reads_as": "Name the things an app asks to access, as seen in install pop-ups and phone settings, written in constant style like the examples.",
+   "answers": [
+    "LOCATION",
+    "MICROPHONE",
+    "CONTACTS",
+    "STORAGE",
+    "NOTIFICATIONS",
+    "SMS"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Permission groups or Settings toggle labels (Location, Microphone, Phone, Nearby devices) rather than exact manifest constants.",
+  "Any permission-related name in a manifest, including protection levels or tags such as uses-permission, signature or dangerous.",
+  "Special or privileged permissions granted through Settings or root, such as SYSTEM_ALERT_WINDOW or WRITE_SECURE_SETTINGS, as a deliberately obscure subset to score higher.",
+  "Vendor, library or custom permissions declared by apps or Google services, such as com.android.vending.BILLING, beyond the android.permission namespace."
+ ]
+}

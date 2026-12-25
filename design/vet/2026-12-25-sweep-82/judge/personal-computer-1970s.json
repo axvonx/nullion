@@ -1,0 +1,61 @@
+{
+ "model": "claude-sonnet-5-6",
+ "input": "ae03111e141858a7",
+ "rejected": [
+  {
+   "guess": "Xerox Alto",
+   "verdict": "scope-out",
+   "why": "Computing histories widely call the Alto an early personal computer, so a textbook reader will feel cheated, although the scope excludes it as a research workstation that was not sold."
+  }
+ ],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "narrower",
+   "note": "Means home or personal computer models, not chip-maker evaluation boards or course trainers."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "matches",
+   "note": "Includes kits and single-board machines and excludes minicomputers and bare CPUs."
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "relation": "wider",
+   "note": "May count research machines such as the Alto, while also rejecting evaluation and trainer boards at the reveal."
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist",
+   "relation": "narrower",
+   "note": "Means retro home computers, not development boards, trainers or office systems."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "Intel SDK-85",
+   "objection": "Web developer, CS student, gamer: an engineers' development kit, not a personal computer."
+  },
+  {
+   "answer": "Intel SDK-80",
+   "objection": "Web developer, CS student, gamer: a processor evaluation board, not a personal computer."
+  },
+  {
+   "answer": "MEK6800D2",
+   "objection": "Web developer, CS student, gamer: a Motorola evaluation kit, not a home computer."
+  },
+  {
+   "answer": "Heathkit ET-3400",
+   "objection": "Web developer, CS student, gamer: an electronics course trainer, not a personal computer."
+  },
+  {
+   "answer": "Signetics Instructor 50",
+   "objection": "Web developer, CS student, gamer: a tool for teaching a chip, not a home computer."
+  }
+ ],
+ "clarity": 2,
+ "issue": "Most players picture home or personal computers, but the bank also counts evaluation and trainer boards, and the Alto, which some consider a personal computer, is rejected.",
+ "reword": "Name a home or hobby computer from the 1970s (kits and bare boards count)",
+ "sourcing": "curated",
+ "sourcing_why": "The machines are real and named, but no authoritative registry defines 1970s personal computers, so they must be assembled from many sources.",
+ "structure": "fine"
+}

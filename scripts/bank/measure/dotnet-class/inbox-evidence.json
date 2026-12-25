@@ -1345,6 +1345,13 @@
    "when": "2026-12-06"
   }
  ],
+ "SerialPort": [
+  {
+   "source": "model memory",
+   "via": "vet.py (a simulated player's guess the bank rejected)",
+   "when": "2026-12-25"
+  }
+ ],
  "SmtpClient": [
   {
    "source": "github:dotnet/runtime src/libraries/System.Net.Mail/ref/System.Net.Mail.cs",

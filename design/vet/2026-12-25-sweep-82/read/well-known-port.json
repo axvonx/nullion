@@ -1,0 +1,61 @@
+{
+ "prompt": "Name a well-known port number",
+ "model": "claude-sonnet-5-6",
+ "input": "e69d12c5dd55a5b7",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Name a TCP port that services conventionally use, mostly web, database and dev-server ports I deal with daily.",
+   "answers": [
+    "80",
+    "443",
+    "3000",
+    "22",
+    "5432",
+    "8080"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Name a network port number with a well-known service assignment, probably the IANA sense of 0–1023 but I won't police that strictly.",
+   "answers": [
+    "22",
+    "23",
+    "80",
+    "53",
+    "123",
+    "1883"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Name a standard protocol's port from the well-known range 0–1023, as listed in a networking textbook.",
+   "answers": [
+    "80",
+    "443",
+    "21",
+    "25",
+    "22",
+    "53"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name a port number I've seen in router port-forwarding, game servers or setup guides.",
+   "answers": [
+    "25565",
+    "80",
+    "443",
+    "8080",
+    "27015",
+    "3389"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Strictly the IANA 'well-known ports' range (0–1023), excluding registered ports such as 3306, 8080 or 25565.",
+  "Any port number famous for any reason, including game, database, dev-server or malware/meme ports such as 31337.",
+  "Physical connector ports identified by number, such as USB 3.0 or COM1.",
+  "Hardware I/O port addresses or legacy port numbers, such as x86 0x60 or 0x3F8, or LPT1."
+ ]
+}

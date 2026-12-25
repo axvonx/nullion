@@ -1,0 +1,150 @@
+{
+ "model": "claude-sonnet-5-6",
+ "input": "4237a405e327b0c2",
+ "players": [
+  {
+   "who": "web or app developer",
+   "objects_to": [
+    {
+     "answer": "SOPA",
+     "why": "Never passed, so it governs nothing and I never had to comply with it."
+    },
+    {
+     "answer": "PIPA",
+     "why": "A failed bill, not a law or regulation in force."
+    },
+    {
+     "answer": "Brooks Act",
+     "why": "Federal computer purchasing rules, not something that governs computers or online data as I mean it."
+    },
+    {
+     "answer": "National Quantum Initiative Act",
+     "why": "Funds research and regulates nothing."
+    },
+    {
+     "answer": "High Performance Computing Act",
+     "why": "A funding programme, not rules anyone complies with."
+    },
+    {
+     "answer": "Omnibus Crime Control and Safe Streets Act",
+     "why": "A 1968 crime and wiretap law, not a computer or internet law."
+    },
+    {
+     "answer": "CLASSICS Act",
+     "why": "It is about royalties for old sound recordings."
+    },
+    {
+     "answer": "Benjamin Franklin True Patriot Act",
+     "why": "An unpassed civil liberties bill that governs nothing online."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "Omnibus Crime Control and Safe Streets Act",
+     "why": "General crime legislation from before the internet, not a tech law."
+    },
+    {
+     "answer": "CLASSICS Act",
+     "why": "Music royalties, not technology regulation."
+    },
+    {
+     "answer": "Music Modernization Act",
+     "why": "A music licensing law, even if streaming is involved."
+    },
+    {
+     "answer": "Right to Financial Privacy Act",
+     "why": "About government access to bank records, not devices or tech."
+    },
+    {
+     "answer": "CIPSEA",
+     "why": "Confidentiality rules for government statistics, not a tech law."
+    },
+    {
+     "answer": "Sarbanes-Oxley",
+     "why": "Corporate accounting law that only touches IT indirectly."
+    },
+    {
+     "answer": "Daniel Anderl Judicial Security and Privacy Act",
+     "why": "Protects judges' personal details, which is not tech regulation."
+    },
+    {
+     "answer": "Political Advertising Regulation",
+     "why": "Rules about election ads rather than technology or product security."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "Omnibus Crime Control and Safe Streets Act",
+     "why": "A general policing law, not the computing law an ethics module covers."
+    },
+    {
+     "answer": "CLASSICS Act",
+     "why": "About old sound recordings, not computing."
+    },
+    {
+     "answer": "CIPSEA",
+     "why": "A government statistics law, not computing law."
+    },
+    {
+     "answer": "Right to Financial Privacy Act",
+     "why": "A banking records law with nothing specifically computing about it."
+    },
+    {
+     "answer": "Benjamin Franklin True Patriot Act",
+     "why": "An obscure bill about civil liberties, neither famous nor about computing."
+    },
+    {
+     "answer": "EU roaming regulation",
+     "why": "Mobile phone tariffs, not computing or the internet as a professional practice topic."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist",
+   "objects_to": [
+    {
+     "answer": "Omnibus Crime Control and Safe Streets Act",
+     "why": "A 1968 crime law, so how is it an internet law?"
+    },
+    {
+     "answer": "Right to Financial Privacy Act",
+     "why": "That is about bank records, not the internet."
+    },
+    {
+     "answer": "Driver's Privacy Protection Act",
+     "why": "DMV records are not an internet thing."
+    },
+    {
+     "answer": "CIPSEA",
+     "why": "Government statistics confidentiality is not an internet law."
+    },
+    {
+     "answer": "Brooks Act",
+     "why": "Government computer buying rules from the 1960s are not about the internet."
+    },
+    {
+     "answer": "Product Liability Directive",
+     "why": "A general defective goods law, not an internet law."
+    },
+    {
+     "answer": "Sarbanes-Oxley",
+     "why": "That is a corporate accounting law."
+    },
+    {
+     "answer": "Economic Espionage Act",
+     "why": "Trade secret theft law, not an internet law."
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

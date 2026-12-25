@@ -1,0 +1,61 @@
+{
+ "prompt": "Name a graphics setting in a PC game's video options menu (e.g. anti-aliasing, V-Sync)",
+ "model": "claude-sonnet-5-6",
+ "input": "91133964ecdcd949",
+ "players": [
+  {
+   "who": "web or app developer",
+   "reads_as": "Name any toggle or slider you'd find in a game's graphics or video settings menu, probably the common ones, including display basics like resolution.",
+   "answers": [
+    "resolution",
+    "vsync",
+    "anti aliasing",
+    "texture quality",
+    "shadows",
+    "brightness"
+   ]
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "reads_as": "Name a rendering or display option a PC game exposes, leaning toward ones with a clear technical meaning for the GPU or display.",
+   "answers": [
+    "vsync",
+    "antialiasing",
+    "anisotropic filtering",
+    "resolution",
+    "refresh rate",
+    "triple buffering"
+   ]
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "reads_as": "Name a graphics technique that can be switched or tuned in a game's options, so rendering terms count.",
+   "answers": [
+    "anti-aliasing",
+    "v-sync",
+    "ambient occlusion",
+    "texture filtering",
+    "shadow quality",
+    "ray tracing"
+   ]
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist",
+   "reads_as": "Name any setting from the video menu I tweak to get more FPS or better looks, and obscure ones probably score more.",
+   "answers": [
+    "motion blur",
+    "dlss",
+    "fov",
+    "ambient occlusion",
+    "render scale",
+    "chromatic aberration"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Narrow: only settings that affect rendering quality, excluding display options such as resolution, window mode, brightness or monitor selection.",
+  "Wide: anything in the video or display menu, including HUD, gamma, FOV, frame cap, HDR and colourblind mode.",
+  "Values or variants of a setting count as answers (e.g. FXAA, MSAA, TAA, borderless windowed, Ultra).",
+  "GPU driver control-panel settings (Nvidia or AMD) are treated as graphics settings even though they are not in the game's menu."
+ ]
+}

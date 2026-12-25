@@ -1,0 +1,125 @@
+{
+ "model": "claude-sonnet-5-6",
+ "input": "f21c17df3b4d7818",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "objects_to": [
+    {
+     "answer": "transistor",
+     "why": "Tiny bit buried inside chips, not a part you spec or install in a tower."
+    },
+    {
+     "answer": "resistor",
+     "why": "Board-level speck, not hardware you'd name when building a PC."
+    },
+    {
+     "answer": "zero-ohm link",
+     "why": "That's a circuit-board detail, not a PC component."
+    },
+    {
+     "answer": "Schottky diode",
+     "why": "Electronics-class part, far below the level of PC hardware."
+    },
+    {
+     "answer": "floppy drive emulator",
+     "why": "A niche retro-mod gadget rather than a normal thing inside a PC tower."
+    },
+    {
+     "answer": "Apple Communication Slot",
+     "why": "An old Mac-only slot, not something in a PC tower."
+    },
+    {
+     "answer": "TURBOchannel slot",
+     "why": "DEC workstation hardware, not a PC."
+    },
+    {
+     "answer": "Zorro slot",
+     "why": "That's inside an Amiga, not a PC tower."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "objects_to": [],
+   "bothered": "none"
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "zero-ohm link",
+     "why": "A manufacturing jumper on a PCB, not a computer component in any architecture course."
+    },
+    {
+     "answer": "ferrite core",
+     "why": "An electrical noise suppressor, not a listed hardware component."
+    },
+    {
+     "answer": "bleeder resistor",
+     "why": "Power-supply circuit detail, not a computer hardware component."
+    },
+    {
+     "answer": "CPU shim",
+     "why": "A spacer accessory, not a functional hardware component."
+    },
+    {
+     "answer": "air duct",
+     "why": "Case plastic for airflow, not computer hardware in the course sense."
+    },
+    {
+     "answer": "push button",
+     "why": "A generic switch, not an architectural component of the computer."
+    },
+    {
+     "answer": "Zener diode",
+     "why": "Basic electronics, not a unit of computer organisation."
+    },
+    {
+     "answer": "safety capacitor",
+     "why": "A power-electronics part that no intro computing course lists."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "transistor",
+     "why": "You can't open your rig and see or pick out a transistor; it's inside the chips."
+    },
+    {
+     "answer": "integrated circuit",
+     "why": "Generic electronics term, not a build part or accessory."
+    },
+    {
+     "answer": "zero-ohm link",
+     "why": "Nobody calls that a thing in their PC."
+    },
+    {
+     "answer": "thyristor",
+     "why": "Deep electronics inside the PSU, not something you find as a part of your rig."
+    },
+    {
+     "answer": "operational amplifier",
+     "why": "A chip-level circuit part, not a PC part."
+    },
+    {
+     "answer": "TURBOchannel slot",
+     "why": "Old workstation stuff that wouldn't be in any gaming rig."
+    },
+    {
+     "answer": "ATM card",
+     "why": "Sounds like a bank card, and I wouldn't expect one inside my PC."
+    },
+    {
+     "answer": "Apple Communication Slot",
+     "why": "Old Mac slot, not part of a PC build."
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

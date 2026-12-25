@@ -1,0 +1,40 @@
+{
+ "model": "claude-sonnet-5-6",
+ "input": "5e0790323989b229",
+ "rejected": [
+  {
+   "guess": "npm run build",
+   "verdict": "bank-gap",
+   "why": "The scope explicitly normalises \"npm run build\" to run, which is in the bank, so the matcher should strip the script argument and accept it."
+  }
+ ],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "matches",
+   "note": "Reads it as any npm subcommand; the doubt about script names is settled by normalising them to run."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "matches",
+   "note": "Same sense of subcommand, with only casual knowledge of the set."
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "relation": "matches",
+   "note": "Limits recall to familiar commands but not what counts as one."
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist, not a programmer",
+   "relation": "matches",
+   "note": "Full pasted npm lines normalise to the intended subcommand."
+  }
+ ],
+ "surprises": [],
+ "clarity": 0,
+ "issue": "",
+ "reword": null,
+ "sourcing": "enumerable",
+ "sourcing_why": "The npm CLI's command directory and docs index, plus those of older releases, define the members.",
+ "structure": "fine"
+}

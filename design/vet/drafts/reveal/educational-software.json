@@ -1,0 +1,134 @@
+{
+ "model": "claude-sonnet-5-6",
+ "input": "9df09508ef2addd8",
+ "players": [
+  {
+   "who": "web or app developer",
+   "objects_to": [
+    {
+     "answer": "Sesame Street",
+     "why": "That's a TV show, not a game or app."
+    },
+    {
+     "answer": "Photomath",
+     "why": "It solves your homework from a photo; it's more solver than learning game."
+    },
+    {
+     "answer": "Algebrator",
+     "why": "An algebra solver tool, not a learning game or app in the classic sense."
+    },
+    {
+     "answer": "Desmos",
+     "why": "A graphing calculator is a tool, not something built as a game or course."
+    },
+    {
+     "answer": "MicroMUSE",
+     "why": "An online multiuser world, not a game or app like Oregon Trail or Duolingo."
+    },
+    {
+     "answer": "Star Wars: Pit Droids",
+     "why": "A commercial puzzle game, not really teaching anything."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "Sesame Street",
+     "why": "A TV franchise, not a computer program."
+    },
+    {
+     "answer": "Blue's Clues",
+     "why": "Names a TV show rather than a specific program."
+    },
+    {
+     "answer": "Desmos",
+     "why": "A graphing calculator, a utility rather than an educational game or puzzle tool."
+    },
+    {
+     "answer": "Photomath",
+     "why": "A homework solver, not a learning program."
+    },
+    {
+     "answer": "Art Alive!",
+     "why": "A console paint toy, with nothing really being taught."
+    },
+    {
+     "answer": "Star Wars: Pit Droids",
+     "why": "An ordinary puzzle game, not an educational title."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "Sesame Street",
+     "why": "It's a television show, not software."
+    },
+    {
+     "answer": "Blue's Clues",
+     "why": "The name is a TV series, not a piece of teaching software."
+    },
+    {
+     "answer": "Art Alive!",
+     "why": "A creativity toy rather than software made to teach."
+    },
+    {
+     "answer": "Star Wars: Pit Droids",
+     "why": "Made as an entertainment puzzle game, not for instruction."
+    },
+    {
+     "answer": "Desmos",
+     "why": "A calculator is a math tool, though classrooms use it."
+    },
+    {
+     "answer": "Photomath",
+     "why": "It hands out solutions more than it teaches."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist",
+   "objects_to": [
+    {
+     "answer": "Sesame Street",
+     "why": "That's a TV show, not a game."
+    },
+    {
+     "answer": "Desmos",
+     "why": "It's a graphing calculator, not edutainment or a learning app like Duolingo."
+    },
+    {
+     "answer": "Falstad Circuit Simulator",
+     "why": "An engineering simulator, not a school edutainment game or popular learning app."
+    },
+    {
+     "answer": "SPIM",
+     "why": "A processor emulator for coursework, not a game or popular app."
+    },
+    {
+     "answer": "CPU Sim",
+     "why": "A niche simulator tool, nothing like Oregon Trail."
+    },
+    {
+     "answer": "Photomath",
+     "why": "A homework solver rather than a learning game."
+    },
+    {
+     "answer": "The Geometer's Sketchpad",
+     "why": "Classroom math software, more drafting tool than game."
+    },
+    {
+     "answer": "MicroMUSE",
+     "why": "A text MUD server, not an edutainment game."
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

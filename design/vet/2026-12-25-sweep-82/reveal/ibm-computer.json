@@ -1,0 +1,146 @@
+{
+ "model": "claude-sonnet-5-6",
+ "input": "ef5914f52d1ed375",
+ "players": [
+  {
+   "who": "web or app developer",
+   "objects_to": [
+    {
+     "answer": "IBM System/370-XA",
+     "why": "That's an architecture extension, not a computer."
+    },
+    {
+     "answer": "IBM Deep Thunder",
+     "why": "It's a weather forecasting project, not a machine IBM made as a computer."
+    },
+    {
+     "answer": "IBM eServer",
+     "why": "It's a brand umbrella for server lines, not a computer."
+    },
+    {
+     "answer": "Fermi",
+     "why": "It's a supercomputer at another institution under its own name, and nothing about it says IBM computer to me."
+    },
+    {
+     "answer": "IBM 603",
+     "why": "It's an electronic multiplier for punched cards, not a computer."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "IBM System/370-XA",
+     "why": "It's an architecture mode, not a computer model or family."
+    },
+    {
+     "answer": "IBM Deep Thunder",
+     "why": "It's a forecasting application and research project, not a model."
+    },
+    {
+     "answer": "IBM 603",
+     "why": "A plug-in electronic multiplier is a unit record machine, not a computer."
+    },
+    {
+     "answer": "IBM 604",
+     "why": "It's a calculating punch, not a stored-program computer."
+    },
+    {
+     "answer": "IBM Watson",
+     "why": "It's a software system and brand running on Power servers, not a computer model."
+    },
+    {
+     "answer": "IBM PureSystems",
+     "why": "It's a product line of integrated bundles and software, not a computer architecture or family in its own right."
+    },
+    {
+     "answer": "IBM eServer",
+     "why": "It's a marketing brand spanning unrelated families."
+    },
+    {
+     "answer": "IBM System Cluster 1350",
+     "why": "It's a packaged cluster of servers, not a computer model."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "IBM SurePOS",
+     "why": "A retail point-of-sale terminal isn't a historically notable machine."
+    },
+    {
+     "answer": "IBM Network Station",
+     "why": "A minor thin client isn't something from architecture or history chapters."
+    },
+    {
+     "answer": "IBM Aptiva",
+     "why": "It's an ordinary home PC line with no historical significance."
+    },
+    {
+     "answer": "IBM NetVista",
+     "why": "It's a routine business desktop brand, not a landmark machine."
+    },
+    {
+     "answer": "ThinkPad R series",
+     "why": "A budget laptop line isn't a history-chapter machine."
+    },
+    {
+     "answer": "IBM System x3650",
+     "why": "A commodity rack server isn't historically notable."
+    },
+    {
+     "answer": "IBM System/370-XA",
+     "why": "It's an architecture, not a machine."
+    },
+    {
+     "answer": "IBM Displaywriter System",
+     "why": "It's an office word processor, not one of the notable computers."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist",
+   "objects_to": [
+    {
+     "answer": "IBM 603",
+     "why": "A punched-card multiplier isn't a PC, laptop or computer from the news."
+    },
+    {
+     "answer": "IBM 604",
+     "why": "That's a calculating punch, not a computer as I meant it."
+    },
+    {
+     "answer": "IBM Relay Calculator",
+     "why": "A relay calculator is neither a consumer nor a famous computer."
+    },
+    {
+     "answer": "AN/ASQ-155",
+     "why": "It's a military aircraft bombing and navigation system."
+    },
+    {
+     "answer": "IBM SurePOS",
+     "why": "It's a shop checkout terminal."
+    },
+    {
+     "answer": "IBM System/370-XA",
+     "why": "It's an architecture, not a computer."
+    },
+    {
+     "answer": "IBM 3790",
+     "why": "It's an obscure business communication system, nothing like a PC or a news supercomputer."
+    },
+    {
+     "answer": "IBM 1710",
+     "why": "It's an industrial process control system, far from consumer or famous machines."
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

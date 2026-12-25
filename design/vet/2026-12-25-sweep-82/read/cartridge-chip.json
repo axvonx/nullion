@@ -1,0 +1,61 @@
+{
+ "prompt": "Name a cartridge enhancement chip or mapper",
+ "model": "claude-sonnet-5-6",
+ "input": "a745a5078e02f9c9",
+ "players": [
+  {
+   "who": "web or app developer",
+   "reads_as": "Name a special chip or memory-mapper found inside old game cartridges, probably from the NES or SNES era, and I'd mostly be reaching for famous names I've heard in retro-gaming videos.",
+   "answers": [
+    "super fx",
+    "mmc3",
+    "mode 7",
+    "mmc1",
+    "sa-1",
+    "mmc5"
+   ]
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "reads_as": "Name a bank-switching mapper or coprocessor put on a console cartridge board to extend the host hardware, on any platform (NES, SNES, Game Boy and so on).",
+   "answers": [
+    "MMC1",
+    "MMC3",
+    "MBC5",
+    "SuperFX",
+    "SA-1",
+    "VRC6"
+   ]
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "reads_as": "Name a chip in a game cartridge that does memory mapping or extra processing, though textbooks barely cover this, so I rely on general gaming knowledge.",
+   "answers": [
+    "super fx",
+    "MMC3",
+    "MMC1",
+    "DSP-1",
+    "MBC1",
+    "SA-1"
+   ]
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist",
+   "reads_as": "Name one of the extra chips that let old cartridge games, especially SNES and NES ones, do things the console couldn't, or a mapper number or name from emulators.",
+   "answers": [
+    "Super FX",
+    "SA-1",
+    "MMC3",
+    "DSP-1",
+    "VRC6",
+    "MMC5"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Only enhancement chips as coprocessors (Super FX, SA-1, DSP, SVP), excluding plain bank-switching mappers.",
+  "Only NES/Famicom mappers, possibly answered by iNES mapper number or board name (mapper 4, UxROM, CNROM).",
+  "Include non-Nintendo cartridge hardware such as Sega, Atari 2600 bankswitching schemes (F8, DPC), Game Boy MBCs or C64 cartridge chips.",
+  "Include other on-cartridge hardware that enhances a game, such as real-time clocks, extra sound chips, save chips or rumble."
+ ]
+}

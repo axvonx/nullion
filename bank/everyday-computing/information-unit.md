@@ -5,11 +5,11 @@ id: information-unit · domain: everyday-computing · status: approved
 ## Off-by-one
 - bit | binary digit | bits | binit | cbit (auto)
 - byte | B | bytes (auto)
-- kilobyte | kbyte | kilo | kilobytes | kilooctet (auto)
-- megabyte | mbyte | mega | megabytes | mégaoctet (auto)
-- gigabyte | gbyte | giga | gigabytes | gig | gigaoctet (auto)
+- kilobyte | kbyte | kilo | kilobytes | kilooctet | KB (auto)
+- megabyte | mbyte | mega | megabytes | mégaoctet | MB (auto)
+- gigabyte | gbyte | giga | gigabytes | gig | gigaoctet | GB (auto)
 - nibble | nybble | nyble | half byte (auto)
-- terabyte | tbyte | tera | terabytes | téraoctet (auto)
+- terabyte | tbyte | tera | terabytes | téraoctet | TB (auto)
 
 ## Null pointer exception
 - kibibyte | KiB | kibi | kibibytes | kibioctet (auto)

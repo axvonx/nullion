@@ -5,12 +5,12 @@
 | tier | new | bank today | of the new, confirmed lines that disagree |
 |---|---|---|---|
 | off-by-one | 7 (3%) | 7 | 0 |
-| npe | 22 (11%) | 21 | 0 |
-| leak | 13 (6%) | 27 | 0 |
-| race | 17 (8%) | 37 | 0 |
-| heisenbug | 146 (71%) | 113 | 0 |
+| npe | 22 (11%) | 22 | 0 |
+| leak | 13 (6%) | 13 | 0 |
+| race | 17 (8%) | 17 | 0 |
+| heisenbug | 146 (71%) | 146 | 0 |
 
-Same tier as today: 163/205 (80%).
+Same tier as today: 205/205 (100%).
 
 ## Off-by-one (7)
 
@@ -30,6 +30,6 @@ mu4e 1.8 [0c 13q 1f 0s 0p], notmuch 1.8 [0c 15q 25f 0s 0p], GMX Mail 1.7 [4692c 
 
 ## Heisenbug (146)
 
-Hey 2.0 [1137c 0q 0f 0s 0p], Web.de 2.0 [962c 0q 0f 0s 0p], Eudora 2.0 [1255c 0q 0f 0s 0p], Nextcloud Mail 2.0 [0c 0q 2f 0s 0p], Mailbox 1.9 [228c 0q 1f 1s 0p], QQ Mail 1.9 [0c 0q 0f 0s 0p], rmail 1.9 [0c 2q 2f 0s 0p], Foxmail 1.8 [397c 0q 2f 0s 0p], K-9 Mail 1.7 [801c 4q 0f 0s 0p], eM Client 1.7 [781c 0q 2f 0s 0p], Windows Messaging 1.7 [85c 0q 0f 0s 0p], Netscape Messenger 1.7 [168c 0q 0f 0s 0p], Aqua Mail 1.7 [0c 0q 0f 0s 0p], Yandex Mail 1.7 [1108c 0q 0f 0s 0p], Riseup 1.6 [1024c 0q 0f 0s 0p], BlueMail 1.6 [0c 0q 3f 0s 0p], Mailbird 1.6 [492c 0q 1f 0s 0p], T-Online 1.6 [498c 0q 0f 0s 0p], Airmail 1.6 [77c 0q 0f 0s 0p], Onet Poczta 1.6 [0c 0q 0f 0s 0p], Canary Mail 1.6 [231c 0q 0f 0s 0p], NetEase Mail 1.6 [0c 0q 0f 0s 0p], Xfinity Email 1.6 [0c 0q 0f 0s 0p], Nylas Mail 1.6 [100c 0q 0f 0s 0p], VM 1.5 [0c 0q 0f 0s 0p], Samsung Email 1.5 [0c 0q 0f 0s 0p], exmh 1.5 [0c 0q 5f 0s 0p], AT&T Mail 1.4 [0c 0q 0f 0s 0p], Edison Mail 1.4 [0c 0q 0f 0s 0p], UOL Mail 1.4 [0c 0q 0f 0s 0p], Microsoft Mail 1.4 [403c 0q 0f 0s 0p], Pegasus Mail 1.4 [349c 0q 0f 0s 0p], Mew 1.4 [73c 0q 0f 0s 0p], cc:Mail 1.4 [0c 0q 0f 0s 0p], FairEmail 1.4 [0c 0q 0f 0s 0p], Runbox 1.4 [0c 0q 1f 0s 0p], Mozilla Mail & Newsgroups 1.4 [69c 0q 0f 0s 0p], Opera Mail 1.4 [0c 3q 0f 0s 0p], MailTime 1.4 [18c 0q 0f 0s 0p], Sparrow 1.3 [190c 0q 0f 0s 0p], IMP 1.3 [108c 0q 0f 0s 0p], Guerrilla Mail 1.3 [1150c 0q 0f 0s 0p], Postbox 1.3 [1098c 0q 2f 0s 0p], Hushmail 1.3 [559c 0q 0f 0s 0p], Newton Mail 1.3 [212c 0q 0f 0s 0p], Acompli 1.3 [132c 0q 0f 0s 0p], IncrediMail 1.3 [0c 0q 0f 0s 0p], Microsoft Entourage 1.3 [233c 0q 0f 0s 0p], Mailpile 1.3 [126c 0q 1f 0s 0p], Naver Mail 1.3 [0c 0q 0f 0s 0p], SnappyMail 1.2 [0c 0q 3f 0s 0p], Notion Mail 1.2 [0c 0q 1f 0s 0p], Nine 1.2 [0c 0q 0f 0s 0p], The Bat! 1.2 [304c 2q 1f 0s 0p], Mimestream 1.2 [0c 0q 1f 0s 0p], AL-Mail 1.2 [0c 0q 0f 0s 0p], GroupWise 1.2 [651c 0q 0f 0s 0p], MyMail 1.2 [441c 0q 0f 0s 0p], Shortwave 1.2 [0c 0q 13f 0s 0p], Mailfence 1.2 [1113c 0q 0f 0s 0p] ...
+Hey 2.0 [1137c 0q 0f 0s 0p], Web.de 2.0 [962c 0q 0f 0s 0p], Eudora 2.0 [1255c 0q 0f 0s 0p], Nextcloud Mail 2.0 [0c 0q 2f 0s 0p], Mailbox 1.9 [228c 0q 1f 1s 0p], QQ Mail 1.9 [0c 0q 0f 0s 0p], rmail 1.9 [0c 2q 2f 0s 0p], Foxmail 1.8 [397c 0q 2f 0s 0p], K-9 Mail 1.7 [801c 4q 0f 0s 0p], eM Client 1.7 [781c 0q 2f 0s 0p], Windows Messaging 1.7 [85c 0q 0f 0s 0p], Netscape Messenger 1.7 [168c 0q 0f 0s 0p], Aqua Mail 1.7 [0c 0q 0f 0s 0p], Yandex Mail 1.7 [1108c 0q 0f 0s 0p], Riseup 1.6 [1024c 0q 0f 0s 0p], BlueMail 1.6 [0c 0q 3f 0s 0p], Mailbird 1.6 [492c 0q 1f 0s 0p], T-Online 1.6 [498c 0q 0f 0s 0p], Airmail 1.6 [77c 0q 0f 0s 0p], Onet Poczta 1.6 [0c 0q 0f 0s 0p], Canary Mail 1.6 [231c 0q 0f 0s 0p], NetEase Mail 1.6 [0c 0q 0f 0s 0p], Xfinity Email 1.6 [0c 0q 0f 0s 0p], Nylas Mail 1.6 [100c 0q 0f 0s 0p], VM 1.5 [0c 0q 0f 0s 0p], Samsung Email 1.5 [0c 0q 0f 0s 0p], exmh 1.5 [0c 0q 5f 0s 0p], AT&T Mail 1.4 [0c 0q 0f 0s 0p], Edison Mail 1.4 [0c 0q 0f 0s 0p], UOL Mail 1.4 [0c 0q 0f 0s 0p], Microsoft Mail 1.4 [403c 0q 0f 0s 0p], Pegasus Mail 1.4 [349c 0q 0f 0s 0p], Mew 1.4 [73c 0q 0f 0s 0p], FairEmail 1.4 [0c 0q 0f 0s 0p], Runbox 1.4 [0c 0q 1f 0s 0p], cc:Mail 1.4 [0c 0q 0f 0s 0p], Mozilla Mail & Newsgroups 1.4 [69c 0q 0f 0s 0p], Opera Mail 1.4 [0c 3q 0f 0s 0p], MailTime 1.4 [18c 0q 0f 0s 0p], Sparrow 1.3 [190c 0q 0f 0s 0p], IMP 1.3 [108c 0q 0f 0s 0p], Guerrilla Mail 1.3 [1150c 0q 0f 0s 0p], Postbox 1.3 [1098c 0q 2f 0s 0p], Hushmail 1.3 [559c 0q 0f 0s 0p], Newton Mail 1.3 [212c 0q 0f 0s 0p], Acompli 1.3 [132c 0q 0f 0s 0p], IncrediMail 1.3 [0c 0q 0f 0s 0p], Microsoft Entourage 1.3 [233c 0q 0f 0s 0p], Mailpile 1.3 [126c 0q 1f 0s 0p], Naver Mail 1.3 [0c 0q 0f 0s 0p], SnappyMail 1.2 [0c 0q 3f 0s 0p], Nine 1.2 [0c 0q 0f 0s 0p], Notion Mail 1.2 [0c 0q 1f 0s 0p], The Bat! 1.2 [304c 2q 1f 0s 0p], Mimestream 1.2 [0c 0q 1f 0s 0p], AL-Mail 1.2 [0c 0q 0f 0s 0p], GroupWise 1.2 [651c 0q 0f 0s 0p], MyMail 1.2 [441c 0q 0f 0s 0p], Shortwave 1.2 [0c 0q 13f 0s 0p], Mailfence 1.2 [1113c 0q 0f 0s 0p] ...
 
 `*` = Haiku's level (Jev's confidence was low); `^` = lifted into Null pointer exception by evidence {'clicks': 30000, 'se': 1000, 'stars': 20000}. [clicks/month, Stack Exchange questions, distro families, GitHub stars, Hacker News people]

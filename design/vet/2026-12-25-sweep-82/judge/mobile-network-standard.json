@@ -1,0 +1,61 @@
+{
+ "model": "claude-sonnet-5-6",
+ "input": "05f1aa207581b861",
+ "rejected": [
+  {
+   "guess": "NR",
+   "verdict": "bank-gap",
+   "why": "NR (New Radio) is the 3GPP name of the 5G air interface; the bank has 5G NR but not the bare alias."
+  }
+ ],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "matches",
+   "note": "Cellular technologies and generation labels, Wi-Fi excluded, as in the scope."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "matches",
+   "note": "Formal 3GPP/3GPP2 standards including IoT variants, with generations also accepted."
+  },
+  {
+   "who": "CS student",
+   "relation": "matches",
+   "note": "Cellular standards from 1G onward; objections to pre-cellular and non-cellular entries agree with the scope's cellular limit."
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist",
+   "relation": "narrower",
+   "note": "Phone status-bar signal labels only; would object to OLT, Mobitex, DataTAC, IEEE 802.20, C-V2X, FRMCS, GSM-R, MulteFire, iBurst, Flash-OFDM, LTE-R, CSD, 0G, Altai, B-Netz, MTD, Autoradiopuhelin and AMR radiotelephone network."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "0G",
+   "objection": "All readers of a cellular prompt: 0G is by definition pre-cellular."
+  },
+  {
+   "answer": "B-Netz",
+   "objection": "CS student and engineer: a pre-cellular German car phone network."
+  },
+  {
+   "answer": "Altai",
+   "objection": "Developer, engineer and CS student: a Soviet pre-cellular radiotelephone system."
+  },
+  {
+   "answer": "Mobitex",
+   "objection": "All four players: a packet data radio network for pagers and terminals, not a phone network standard or generation."
+  },
+  {
+   "answer": "IEEE 802.20",
+   "objection": "Developer, CS student and hobbyist: an IEEE wireless broadband standard that phones never used as a cellular network."
+  }
+ ],
+ "clarity": 2,
+ "issue": "The bank includes pre-cellular radiotelephone systems and non-cellular data radio networks that players, and the scope's own cellular limit, do not count.",
+ "reword": "Name a cellular network standard or generation",
+ "sourcing": "curated",
+ "sourcing_why": "3GPP and 3GPP2 define the modern standards, but analog, regional and proprietary systems and generation labels must be assembled from many places.",
+ "structure": "fine"
+}

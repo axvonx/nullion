@@ -1,0 +1,130 @@
+{
+ "model": "claude-sonnet-5-6",
+ "input": "a07c34cdb8af8a7e",
+ "players": [
+  {
+   "who": "web or app developer",
+   "objects_to": [
+    {
+     "answer": "Airalo",
+     "why": "An eSIM marketplace that resells travel data, not what I'd call an ISP."
+    },
+    {
+     "answer": "Travel Wifi",
+     "why": "Rents out pocket hotspots for trips, not an internet provider as such."
+    },
+    {
+     "answer": "InterCon Systems Corporation",
+     "why": "I understand it as a networking software maker, not a seller of internet access."
+    },
+    {
+     "answer": "Nodo50",
+     "why": "An activist hosting and services collective, not a consumer access company."
+    },
+    {
+     "answer": "TracFone",
+     "why": "A prepaid phone brand; I'd call it a mobile reseller."
+    },
+    {
+     "answer": "Connexion by Boeing",
+     "why": "An in-flight connectivity service for airlines, not an ISP you sign up with."
+    },
+    {
+     "answer": "Japan Computer Access Network",
+     "why": "Sounds like an old online community service rather than an internet provider."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "Airalo",
+     "why": "Runs no access network; it just sells other carriers' data eSIMs."
+    },
+    {
+     "answer": "Travel Wifi",
+     "why": "A hotspot rental outfit riding on other people's networks."
+    },
+    {
+     "answer": "InterCon Systems Corporation",
+     "why": "I know it as a TCP/IP software vendor, not a network operator."
+    },
+    {
+     "answer": "Nodo50",
+     "why": "Hosting and mail for activists isn't providing network connectivity."
+    },
+    {
+     "answer": "TracFone",
+     "why": "A virtual operator reselling airtime, with no network of its own."
+    },
+    {
+     "answer": "Tello",
+     "why": "A small phone-plan reseller, not an access provider in my sense."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "Airalo",
+     "why": "It's an eSIM store, not an ISP in the access hierarchy."
+    },
+    {
+     "answer": "InterCon Systems Corporation",
+     "why": "Looks like a software company, not an ISP."
+    },
+    {
+     "answer": "Travel Wifi",
+     "why": "Renting a hotspot device doesn't make a company an ISP."
+    },
+    {
+     "answer": "Nodo50",
+     "why": "Seems to be a hosting collective rather than an ISP."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist",
+   "objects_to": [
+    {
+     "answer": "Airalo",
+     "why": "Travel eSIMs aren't home internet."
+    },
+    {
+     "answer": "Travel Wifi",
+     "why": "A rented pocket hotspot for holidays isn't a home connection."
+    },
+    {
+     "answer": "Connexion by Boeing",
+     "why": "That was internet on planes."
+    },
+    {
+     "answer": "Gogo Inflight Internet",
+     "why": "You can't buy it for your house."
+    },
+    {
+     "answer": "TracFone",
+     "why": "Prepaid phones, not home internet."
+    },
+    {
+     "answer": "Tello",
+     "why": "A cheap phone plan, not something I'd game on at home."
+    },
+    {
+     "answer": "The Cloud",
+     "why": "Public Wi-Fi hotspots, not a home provider."
+    },
+    {
+     "answer": "IBAHN",
+     "why": "Hotel internet, sold to hotels rather than households."
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

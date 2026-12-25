@@ -1,0 +1,89 @@
+{
+ "model": "claude-sonnet-5-6",
+ "input": "db6e925b2d8b6128",
+ "players": [
+  {
+   "who": "web or app developer",
+   "objects_to": [
+    {
+     "answer": "BIND_ACCESSIBILITY_SERVICE",
+     "why": "I put this in android:permission on my service so only the system can bind. I don't request it with uses-permission."
+    },
+    {
+     "answer": "BIND_INPUT_METHOD",
+     "why": "It protects a keyboard service. It isn't something the app declares it uses."
+    },
+    {
+     "answer": "BIND_NOTIFICATION_LISTENER_SERVICE",
+     "why": "It's a guard on a service tag, not a uses-permission entry."
+    },
+    {
+     "answer": "BIND_DEVICE_ADMIN",
+     "why": "It goes on a receiver to restrict who can call it, not in my requested list."
+    },
+    {
+     "answer": "BIND_WALLPAPER",
+     "why": "A live wallpaper requires it of its caller. The app never asks for it."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "objects_to": [],
+   "bothered": "none"
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "BIND_ACCESSIBILITY_SERVICE",
+     "why": "This seems to restrict who can connect to the app, not give the app a capability."
+    },
+    {
+     "answer": "BIND_QUICK_SETTINGS_TILE",
+     "why": "It reads as a lock on the app's own component, not a capability it declares it needs."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist",
+   "objects_to": [
+    {
+     "answer": "BIND_APPWIDGET",
+     "why": "I've never been asked to allow 'binding'. It sounds like internal plumbing, not access to something."
+    },
+    {
+     "answer": "BIND_PRINT_SERVICE",
+     "why": "This isn't an app asking to access anything in a pop-up or in settings."
+    },
+    {
+     "answer": "BRICK",
+     "why": "No app asks me for permission to brick my phone. It looks like a joke entry."
+    },
+    {
+     "answer": "MASTER_CLEAR",
+     "why": "I've never seen an app request this. It sounds like a factory reset command."
+    },
+    {
+     "answer": "FORCE_BACK",
+     "why": "It sounds like a button action, not something an app asks to access."
+    },
+    {
+     "answer": "USER_ACTIVITY",
+     "why": "It reads like an event or a stat, not an access request."
+    },
+    {
+     "answer": "BROADCAST_PACKAGE_REMOVED",
+     "why": "It sounds like a system message about an uninstall, not a permission I'd grant."
+    },
+    {
+     "answer": "CAMERA_OPEN_CLOSE_LISTENER",
+     "why": "It looks like a code class name, not an app permission."
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

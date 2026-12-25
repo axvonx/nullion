@@ -1,0 +1,82 @@
+{
+ "model": "claude-sonnet-5-6",
+ "input": "4a686e9df0fbc54b",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "objects_to": [
+    {
+     "answer": "Yahoo Axis",
+     "why": "It was pitched as a browser, on mobile a standalone one, with the desktop extension only a companion."
+    },
+    {
+     "answer": "Google Sidewiki",
+     "why": "It was an annotation service built into Google Toolbar, not really an extension in its own right."
+    },
+    {
+     "answer": "Chrome Remote Desktop",
+     "why": "I think of it as a Google remote-access service that began as a Chrome app, which is a different thing from an extension."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "Wipr",
+     "why": "It's a Safari content blocker, not a Chrome or Firefox add-on."
+    },
+    {
+     "answer": "Yahoo Axis",
+     "why": "That was a browser product more than an add-on."
+    },
+    {
+     "answer": "Chrome Remote Desktop",
+     "why": "It's a remote desktop service with a host install, originally a Chrome app."
+    },
+    {
+     "answer": "Google Sidewiki",
+     "why": "It was a Google Toolbar feature, not a separate add-on."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "Yahoo Axis",
+     "why": "I'd call that a browser, not a plugin for one."
+    },
+    {
+     "answer": "Chrome Remote Desktop",
+     "why": "It sounds like a standalone remote desktop program."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "Wipr",
+     "why": "It's for Safari, and the question in my head was Chrome or Firefox."
+    },
+    {
+     "answer": "Yahoo Axis",
+     "why": "Wasn't that Yahoo's own browser?"
+    },
+    {
+     "answer": "Chrome Remote Desktop",
+     "why": "I think of it as an app or service for controlling another PC."
+    },
+    {
+     "answer": "Google Sidewiki",
+     "why": "It was a sidebar feature of Google Toolbar rather than its own extension."
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

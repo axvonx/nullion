@@ -1,0 +1,57 @@
+{
+ "model": "claude-sonnet-5-6",
+ "input": "4f401a534f539d16",
+ "rejected": [
+  {
+   "guess": "lgtm",
+   "verdict": "bank-gap",
+   "why": "LGTM (\"looks good to me\") is an initialism popularised online in code review and chat, so the scope includes it and it is not a technical acronym like HTTP."
+  }
+ ],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "matches",
+   "note": "Online initialisms including dev-flavoured ones, excluding technical acronyms."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "matches",
+   "note": "Leans toward Usenet and forum staples but does not clearly exclude newer initialisms."
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Holds a casual-texting sense that leaves out jargon labels and slogans."
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist, not a programmer",
+   "relation": "wider",
+   "note": "Accepts any short chat slang, whether or not it is formed from initials."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "ACAB",
+   "objection": "CS student: a protest slogan of offline origin, not a texting or internet abbreviation."
+  },
+  {
+   "answer": "BOFH",
+   "objection": "CS student: a character name from a sysadmin story series, not texting shorthand."
+  },
+  {
+   "answer": "LART",
+   "objection": "CS student: sysadmin jargon for a punishment tool, not a texting abbreviation."
+  },
+  {
+   "answer": "PEBKAC",
+   "objection": "CS student: a tech-support label, not casual texting shorthand."
+  }
+ ],
+ "clarity": 1,
+ "issue": "A few deep-tier entries (offline slogan, sysadmin jargon) stretch the casual chat-shorthand sense some players bring, though only mildly.",
+ "reword": null,
+ "sourcing": "curated",
+ "sourcing_why": "The members are real, attested initialisms, but no authoritative registry defines them, so they must be assembled from many slang lists and references.",
+ "structure": "fine"
+}

@@ -1,0 +1,66 @@
+{
+ "model": "claude-sonnet-5-6",
+ "input": "567dcf5c85f22511",
+ "rejected": [
+  {
+   "guess": "cloudflare",
+   "verdict": "fair",
+   "why": "Cloudflare's site certificates come from partner CAs, and its Origin CA is not publicly trusted, so it is not a public certificate authority."
+  },
+  {
+   "guess": "norton",
+   "verdict": "bank-gap",
+   "why": "The scope accepts Norton as a brand alias of Symantec/DigiCert (Norton SSL), so the bare brand name a player types should match."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "narrower",
+   "note": "Thinks of CAs that browsers trust for HTTPS today, leaning away from distrusted, national and legacy roots."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "narrower",
+   "note": "Thinks of operators with their own root in a trust store, not retail or reseller-style brands."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "matches",
+   "note": "A trusted third party that signs certificates, historical examples included."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "narrower",
+   "note": "Thinks of companies that give websites the padlock, not government or national bodies."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "RapidSSL",
+   "objection": "Engineer: a product brand issuing under another company's root, not a root CA."
+  },
+  {
+   "answer": "ZeroSSL",
+   "objection": "Engineer: chains to Sectigo's roots and has no root of its own."
+  },
+  {
+   "answer": "India CCA",
+   "objection": "Developer and hobbyist: a government regulator running a national root, not an issuer of site certificates."
+  },
+  {
+   "answer": "PKIoverheid",
+   "objection": "Developer and hobbyist: a government PKI scheme, not an HTTPS certificate company."
+  },
+  {
+   "answer": "Government of Taiwan GRCA",
+   "objection": "Developer and hobbyist: a government's internal root, not a company that secures websites."
+  }
+ ],
+ "clarity": 1,
+ "issue": "Some players picture current commercial HTTPS issuers, so government roots and sub-brands at the reveal mildly surprise them.",
+ "reword": null,
+ "sourcing": "enumerable",
+ "sourcing_why": "Mozilla and CCADB included and removed root records define the members, though brand and former-name aliases need hand assembly.",
+ "structure": "fine"
+}

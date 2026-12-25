@@ -1,0 +1,62 @@
+{
+ "prompt": "Name an IBM computer",
+ "model": "claude-sonnet-5-6",
+ "input": "202fa2a09d253e10",
+ "players": [
+  {
+   "who": "web or app developer",
+   "reads_as": "Any computer IBM made or branded, mostly famous ones, so I'd mix the PC line, ThinkPads and the headline machines without fussing over whether Watson counts.",
+   "answers": [
+    "thinkpad",
+    "ibm pc",
+    "deep blue",
+    "watson",
+    "as400",
+    "system/360"
+   ]
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "reads_as": "Any IBM computer model or family, leaning to mainframes, midrange and classic architectures, with each family counting as one answer.",
+   "answers": [
+    "system/360",
+    "z16",
+    "as/400",
+    "rs/6000",
+    "pc/at",
+    "1401"
+   ]
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "reads_as": "A historically notable IBM machine of the kind that appears in architecture and history chapters.",
+   "answers": [
+    "system/360",
+    "ibm 701",
+    "7030 stretch",
+    "ibm 704",
+    "deep blue",
+    "ibm pc"
+   ]
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist",
+   "reads_as": "A consumer or famous IBM computer, mainly PCs and laptops, plus the supercomputers known from the news.",
+   "answers": [
+    "thinkpad",
+    "ibm pc",
+    "deep blue",
+    "watson",
+    "pc jr",
+    "ps/2"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Only IBM personal computers (PC, XT, AT, PCjr, PS/2, PS/1, Aptiva, ThinkPad), excluding mainframes and servers.",
+  "Only mainframes and large business systems (700/7000 series, System/360, System/370, zSeries).",
+  "Only famous named one-off machines or supercomputers (Deep Blue, Watson, Stretch, Blue Gene, Summit, Roadrunner).",
+  "A specific model number rather than a product line (5150, 1401, 5100), with family names possibly seen as too broad.",
+  "Any IBM computing hardware, including pre-electronic or electromechanical calculators and tabulators (Harvard Mark I/ASCC, SSEC, 604)."
+ ]
+}

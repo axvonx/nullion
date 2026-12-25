@@ -1,0 +1,55 @@
+{
+ "model": "claude-sonnet-5-6",
+ "input": "ff5209762388537a",
+ "rejected": [
+  {
+   "guess": "print",
+   "verdict": "fair",
+   "why": "C has no standard library function named print."
+  },
+  {
+   "guess": "main",
+   "verdict": "fair",
+   "why": "main is defined by the user's program, not provided by the library."
+  },
+  {
+   "guess": "cout",
+   "verdict": "fair",
+   "why": "cout is a C++ stream object, neither C nor a function."
+  },
+  {
+   "guess": "include",
+   "verdict": "fair",
+   "why": "#include is a preprocessor directive, not a library function."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "wider",
+   "note": "Loosely allows POSIX extras, though every typed guess was ISO C."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "matches",
+   "note": "ISO C functions without POSIX or syscalls, the same as the scope."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "matches",
+   "note": "Standard-header functions as taught, which is a familiar subset of the scope's sense rather than a different boundary."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "wider",
+   "note": "Mixes in keywords, directives and C++, though those rejections are plainly fair."
+  }
+ ],
+ "surprises": [],
+ "clarity": 1,
+ "issue": "Some players don't think of function-like macros such as offsetof, va_arg and va_start as functions, but this causes only mild doubt at the reveal and the Accepts line covers it.",
+ "reword": null,
+ "sourcing": "enumerable",
+ "sourcing_why": "The ISO C standard, including its library summary annex, lists every library function and function-like macro.",
+ "structure": "fine"
+}

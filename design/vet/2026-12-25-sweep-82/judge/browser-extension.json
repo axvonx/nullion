@@ -1,0 +1,57 @@
+{
+ "model": "claude-sonnet-5-6",
+ "input": "300a1f454eccfbf3",
+ "rejected": [
+  {
+   "guess": "lighthouse",
+   "verdict": "bank-gap",
+   "why": "Google's Lighthouse is a real Chrome Web Store extension well above the user floor, and its also being built into DevTools does not remove the separately installed add-on."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "matches",
+   "note": "Any installable browser add-on, developer tools included."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "narrower",
+   "note": "Limits to Chrome or Firefox add-ons, so would object to Wipr (Safari only)."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "matches",
+   "note": "Favouring familiar names is a guessing strategy, not a narrower membership rule."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "narrower",
+   "note": "Limits to Chrome or Firefox extensions, so would object to Wipr (Safari only)."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "Yahoo Axis",
+   "objection": "All four simulated players: it reads as Yahoo's browser, with the desktop extension only one form of it."
+  },
+  {
+   "answer": "Chrome Remote Desktop",
+   "objection": "All four simulated players: it reads as a remote-access service or app, not an extension."
+  },
+  {
+   "answer": "Google Sidewiki",
+   "objection": "Developer, engineer and gamer: it was a feature of Google Toolbar rather than its own extension."
+  },
+  {
+   "answer": "Wipr",
+   "objection": "Engineer and gamer, reading Chrome or Firefox only: it is a Safari content blocker."
+  }
+ ],
+ "clarity": 1,
+ "issue": "The prompt is read as intended apart from a mild Chrome-or-Firefox slant, and the reveal complaints are mostly about a few borderline bank entries.",
+ "reword": null,
+ "sourcing": "curated",
+ "sourcing_why": "Extensions are real, named items listed in several galleries, but removed ones and the notability floor require assembly from many sources.",
+ "structure": "fine"
+}

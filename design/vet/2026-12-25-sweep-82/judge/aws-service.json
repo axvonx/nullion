@@ -1,0 +1,61 @@
+{
+ "model": "claude-sonnet-5-6",
+ "input": "ab48badf21bfce07",
+ "rejected": [
+  {
+   "guess": "freertos",
+   "verdict": "scope-out",
+   "why": "Amazon markets it as FreeRTOS (formerly Amazon FreeRTOS) within its AWS IoT line, so an embedded engineer would reasonably count it, but the scope excludes open-source software that AWS does not run as a service."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "matches",
+   "note": "Takes it as any AWS product, though at the reveal would drop images, templates, models, support and categories."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "matches",
+   "note": "Takes it as any AWS cloud offering, including IoT and hardware-adjacent ones."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Takes 'service' as a cloud service you use, not a console, app, operating system, editor, model, calculator or support plan. Would object to AWS Management Console, AWS Console Mobile Application, Amazon Linux, Kiro, Amazon Nova, AWS Pricing Calculator, AWS Support and Amazon Fulfillment Web Service."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "wider",
+   "note": "Might stretch to any Amazon tech product mentioned alongside servers."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "Amazon Linux",
+   "objection": "CS student and web developer: it is an operating system, not a service."
+  },
+  {
+   "answer": "AWS Management Console",
+   "objection": "CS student: it is the web interface to the services, not a service itself."
+  },
+  {
+   "answer": "AWS Support",
+   "objection": "CS student and web developer: it is a support plan, not a cloud service."
+  },
+  {
+   "answer": "Kiro",
+   "objection": "CS student and web developer: it is a code editor, not an AWS service."
+  },
+  {
+   "answer": "Amazon Fulfillment Web Service",
+   "objection": "Engineer, CS student and web developer: it sounds like Amazon's retail logistics, not AWS."
+  }
+ ],
+ "clarity": 2,
+ "issue": "The prompt says 'service' while the bank also accepts AWS products such as an operating system, an editor, AI models, apps and a support plan.",
+ "reword": "Name an AWS product or service",
+ "sourcing": "curated",
+ "sourcing_why": "AWS lists its current offerings, but retired, renamed and legacy ones have to be assembled from SDKs, announcements and other pages.",
+ "structure": "fine"
+}

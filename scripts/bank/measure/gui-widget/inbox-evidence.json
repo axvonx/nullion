@@ -39,6 +39,13 @@
    "when": "2026-12-24"
   }
  ],
+ "Clock": [
+  {
+   "source": "model memory",
+   "via": "vet.py (a simulated player's guess the bank rejected)",
+   "when": "2026-12-25"
+  }
+ ],
  "Color well": [
   {
    "source": "model memory",

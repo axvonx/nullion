@@ -1,0 +1,64 @@
+{
+ "prompt": "Name a Microsoft product, service or device that Microsoft has discontinued (any Windows version, app, game, console or gadget)",
+ "model": "claude-sonnet-5-6",
+ "input": "a35f8f321ee6ca1c",
+ "players": [
+  {
+   "who": "web or app developer",
+   "reads_as": "Name anything Microsoft has killed off, and as a developer I lean toward browsers, web plugins and dev tools alongside the famous consumer flops.",
+   "answers": [
+    "internet explorer",
+    "silverlight",
+    "zune",
+    "windows phone",
+    "frontpage",
+    "atom"
+   ]
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "reads_as": "Name any discontinued Microsoft OS, software or hardware, and I'd go to old operating systems and devices first.",
+   "answers": [
+    "ms-dos",
+    "windows xp",
+    "windows ce",
+    "kinect",
+    "zune",
+    "windows 7"
+   ]
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "reads_as": "Name any retired Microsoft product, so I'd list old Windows versions and well-known dead apps I've heard or read about.",
+   "answers": [
+    "ms-dos",
+    "windows 95",
+    "internet explorer",
+    "windows vista",
+    "clippy",
+    "skype"
+   ]
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist",
+   "reads_as": "Name a dead Microsoft thing, mostly consoles, gadgets and apps I used or saw mocked.",
+   "answers": [
+    "zune",
+    "kinect",
+    "xbox 360",
+    "windows phone",
+    "mixer",
+    "windows 7"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Only products that were cancelled or killed as whole lines (Zune, Kinect), not superseded versions such as Windows XP or Xbox 360.",
+  "Superseded or end-of-support versions count too, so any old Windows, Office or Xbox release is valid.",
+  "'Discontinued' means no longer sold, which includes things still supported or usable.",
+  "'Discontinued' means end of support, which excludes things no longer sold but still updated.",
+  "Features or bundled components such as Clippy, Cortana or Paint 3D count as products.",
+  "Unreleased or cancelled projects such as Courier or Longhorn might count as discontinued.",
+  "Acquired products Microsoft later shut down, such as Skype, Wunderlist or Mixer, may or may not count as Microsoft products."
+ ]
+}

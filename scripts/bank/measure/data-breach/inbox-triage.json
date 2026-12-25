@@ -369,6 +369,15 @@
    "why": "2023 PharMerica breach exposed data of about 5.8 million people."
   }
  ],
+ "PlayStation Network breach": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 3/3",
+   "verdict": "accept",
+   "when": "2026-12-25 13:14 UTC",
+   "why": "The 2011 PlayStation Network breach exposed personal data of about 77 million accounts."
+  }
+ ],
  "PowerSchool": [
   {
    "outcome": "accepted",
@@ -394,6 +403,15 @@
    "verdict": "accept",
    "when": "2026-12-25 07:48 UTC",
    "why": "2024 password compilation, distinct from RockYou and RockYou2021."
+  }
+ ],
+ "Rockstar Games": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 3/3",
+   "verdict": "accept",
+   "when": "2026-12-25 13:14 UTC",
+   "why": "2022 Rockstar intrusion leaked GTA VI footage and confidential data; named by victim."
   }
  ],
  "SK Telecom": [
@@ -430,6 +448,18 @@
    "verdict": "accept",
    "when": "2026-12-25 07:48 UTC",
    "why": "2022 leak of Shanghai police records on about a billion people."
+  }
+ ],
+ "Sony": [
+  {
+   "first_why": "Bare Sony could mean the Pictures hack or PlayStation Network breach.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 3/3",
+   "verdict": "accept",
+   "when": "2026-12-25 13:14 UTC",
+   "why": "Victim organization name alone suffices per scope; Sony breached in 2011 and 2014."
   }
  ],
  "Tea app": [

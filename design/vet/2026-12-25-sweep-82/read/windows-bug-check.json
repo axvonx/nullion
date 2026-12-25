@@ -1,0 +1,60 @@
+{
+ "prompt": "Name a Windows stop code (BSOD)",
+ "model": "claude-sonnet-5-6",
+ "input": "ff7025c14f008865",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Name any Windows blue screen error, usually the all-caps constant or a memorable phrase from the blue screen, not a hex number or an HTTP-style status code.",
+   "answers": [
+    "IRQL_NOT_LESS_OR_EQUAL",
+    "PAGE_FAULT_IN_NONPAGED_AREA",
+    "CRITICAL_PROCESS_DIED",
+    "SYSTEM_SERVICE_EXCEPTION",
+    "KERNEL_SECURITY_CHECK_FAILURE",
+    "MEMORY_MANAGEMENT"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Name a bugcheck code, where either the symbolic name or the hex value should count, limited to kernel-mode stops.",
+   "answers": [
+    "IRQL_NOT_LESS_OR_EQUAL",
+    "0x50",
+    "0x7B",
+    "DPC_WATCHDOG_VIOLATION",
+    "WHEA_UNCORRECTABLE_ERROR",
+    "0x9F"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Name one of the error names or codes shown on a BSOD, recalled from their own crashes and OS reading more than from textbooks.",
+   "answers": [
+    "page fault in nonpaged area",
+    "irql not less or equal",
+    "memory management",
+    "kernel panic",
+    "0x0000007B",
+    "critical process died"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name one of the error messages they've seen or googled after a blue screen, often from driver, overclocking or RAM trouble.",
+   "answers": [
+    "irql not less or equal",
+    "whea uncorrectable error",
+    "video tdr failure",
+    "page fault in nonpaged area",
+    "memory management",
+    "clock watchdog timeout"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Only the hex bugcheck number (e.g. 0x0000000A) counts as a stop code, not the symbolic name.",
+  "Any error code Windows shows on or around a crash, including NTSTATUS values like 0xc000021a or boot and recovery errors like 0xc000000f.",
+  "The faulting file named on the blue screen (e.g. nvlddmkm.sys, ntoskrnl.exe) counts as part of the stop code."
+ ]
+}

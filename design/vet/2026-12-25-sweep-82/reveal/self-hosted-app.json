@@ -1,0 +1,122 @@
+{
+ "model": "claude-sonnet-5-6",
+ "input": "6f30265ab395f5ab",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "objects_to": [
+    {
+     "answer": "Kodi",
+     "why": "It's a media player app that runs on the client device, not a server you host in place of SaaS."
+    },
+    {
+     "answer": "Blue Iris",
+     "why": "Proprietary Windows desktop camera software, not an open-source server app."
+    },
+    {
+     "answer": "XenForo",
+     "why": "Commercial closed-source forum software, not open source."
+    },
+    {
+     "answer": "WHMCS",
+     "why": "Paid proprietary hosting billing software, not open source."
+    },
+    {
+     "answer": "Calibre",
+     "why": "Mainly a desktop e-book manager, even though it has a content server."
+    },
+    {
+     "answer": "Gitorious",
+     "why": "Defunct for years, so it's hardly something you'd host instead of SaaS today."
+    },
+    {
+     "answer": "Plex",
+     "why": "Proprietary with a company account behind it, not an open-source server app."
+    },
+    {
+     "answer": "CyberChef",
+     "why": "A static client-side web tool, not really a server application."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "CyberChef",
+     "why": "A static page that runs in the browser, with no service or daemon."
+    },
+    {
+     "answer": "draw.io",
+     "why": "A browser diagram editor, not something running as a service with a job."
+    },
+    {
+     "answer": "Element",
+     "why": "It's a Matrix client; the server is Synapse or Conduit."
+    },
+    {
+     "answer": "Kodi",
+     "why": "A living-room media player front end, not a daemon."
+    },
+    {
+     "answer": "SquirrelMail",
+     "why": "Just a webmail front end to a mail server, not the service itself."
+    },
+    {
+     "answer": "Joplin",
+     "why": "A note-taking client app; the sync server is a separate thing."
+    },
+    {
+     "answer": "Jami",
+     "why": "A peer-to-peer messaging client with no server to host."
+    },
+    {
+     "answer": "Calibre",
+     "why": "Desktop e-book management program, not a service."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "Kodi",
+     "why": "A media player you run on the device in front of you, not on a server."
+    },
+    {
+     "answer": "Jami",
+     "why": "Peer-to-peer client software with no server of your own."
+    },
+    {
+     "answer": "Element",
+     "why": "A chat client that connects to a server, not the server."
+    },
+    {
+     "answer": "Calibre",
+     "why": "An ordinary desktop program for managing e-books."
+    },
+    {
+     "answer": "Joplin",
+     "why": "A desktop and mobile notes app, not server software."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "Kodi",
+     "why": "That's the player on your TV box, not the server on your NAS."
+    },
+    {
+     "answer": "Element",
+     "why": "It's just the chat app you log in with, not something you host on the homelab."
+    }
+   ],
+   "bothered": "none"
+  }
+ ]
+}

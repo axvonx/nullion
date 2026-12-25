@@ -1,0 +1,62 @@
+{
+ "prompt": "Name a Microsoft API or framework",
+ "model": "claude-sonnet-5-6",
+ "input": "9ec0cad4458c64fc",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Name any Microsoft developer technology, mostly the frameworks, libraries and cloud APIs I would build an app with, including open-source ones like TypeScript tooling.",
+   "answers": [
+    ".net",
+    "asp.net",
+    "blazor",
+    "entity framework",
+    "wpf",
+    "graph api"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Name a Microsoft programming interface or library, which to me means the native Windows, driver and graphics layers first, though .NET still counts.",
+   "answers": [
+    "win32",
+    "wdf",
+    "com",
+    "directx",
+    "winusb",
+    ".net"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Name a well-known Microsoft software platform or interface, and I would not fuss over the difference between an API, a framework and a library.",
+   "answers": [
+    ".net",
+    "win32",
+    "directx",
+    "mfc",
+    "asp.net",
+    "com"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name Microsoft stuff that games and programs need to run, the things I see in installers and driver settings.",
+   "answers": [
+    "directx",
+    "direct3d",
+    ".net framework",
+    "xinput",
+    "directsound",
+    "visual c++ redistributable"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Web/cloud APIs only: Microsoft service endpoints such as Microsoft Graph or Azure REST APIs.",
+  "Windows native APIs only: Win32-era interfaces such as GDI, COM or Winsock, excluding frameworks.",
+  "Frameworks only, in the app or UI sense: .NET, WPF, WinUI, MAUI and similar.",
+  "Wider: any Microsoft developer technology, including languages, SDKs, runtimes and tools such as C# or Visual Studio.",
+  "Individual API functions, such as CreateFile or MessageBox, instead of named API sets."
+ ]
+}

@@ -1,0 +1,62 @@
+{
+ "prompt": "Name an analog computer or mechanical calculating device",
+ "model": "claude-sonnet-5-6",
+ "input": "5e42a38844199334",
+ "players": [
+  {
+   "who": "web or app developer",
+   "reads_as": "Name any old-school gadget or machine that computed things without modern digital electronics, loosely lumping in anything famous and historical.",
+   "answers": [
+    "abacus",
+    "slide rule",
+    "difference engine",
+    "antikythera mechanism",
+    "pascaline",
+    "analytical engine"
+   ]
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "reads_as": "Name either a true analog computer (continuous physical quantities, including op-amp machines) or a mechanical calculator, and I'd happily include navigation and fire-control hardware.",
+   "answers": [
+    "slide rule",
+    "differential analyzer",
+    "curta",
+    "planimeter",
+    "norden bombsight",
+    "op amp computer"
+   ]
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "reads_as": "Name a pre-electronic-digital computing device from the history-of-computing chapter.",
+   "answers": [
+    "difference engine",
+    "analytical engine",
+    "pascaline",
+    "abacus",
+    "antikythera mechanism",
+    "leibniz stepped reckoner"
+   ]
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist",
+   "reads_as": "Name a cool old hand-cranked or non-electronic calculating gadget, the kind seen in museums, videos or games.",
+   "answers": [
+    "abacus",
+    "slide rule",
+    "curta",
+    "antikythera mechanism",
+    "enigma",
+    "babbage machine"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Strictly analog computers only (continuous quantities), plus separately mechanical digital calculators, so electronic analog machines count and abacus is arguably neither.",
+  "Narrow 'mechanical calculating device' to gear-driven calculators (adding machines, arithmometer, comptometer), excluding manual aids like the abacus or Napier's bones.",
+  "Broad 'calculating device' including any manual aid to reckoning: abacus, counting rods, quipu, Napier's bones, nomogram, tally stick.",
+  "Specific commercial models or brands count as answers (Curta, Marchant, Friden, Brunsviga, Monroe).",
+  "Wider field of historical computing machines, including electromechanical ones like the Bombe, Harvard Mark I or Zuse Z3."
+ ]
+}

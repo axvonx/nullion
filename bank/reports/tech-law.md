@@ -321,3 +321,15 @@ Bit Flip:
 | precision | done | 10 |
 | search | done | 11 |
 | report | running |  |
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-12-25 13:19 UTC (Sonnet; its 6 unsure to Opus, which answered 6; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (30): American Innovation and Competitiveness Act, Homeland Security Act, Decreto 2628/02, Decreto 724/06, Telecommunications Act of 1996, Foreign Intelligence Surveillance Act, NetzDG, FCC Open Internet Order, Personal Information Protection Law, Terrorist Content Online Regulation, Free Flow of Non-Personal Data Regulation, ePrivacy Regulation, Cybersecurity Law of the People's Republic of China, Platform-to-Business Regulation, Data Security Law of the People's Republic of China, Law Enforcement Directive, Directive on Attacks Against Information Systems, Enforcement Directive, American Privacy Rights Act, SB 1047, Lawful Access to Encrypted Data Act, Cybersecurity Act of 2012, Algorithmic Accountability Act, Online Harms Act, Save the Internet Act, Open App Markets Act, STOP CSAM Act, American Innovation and Choice Online Act, Consumer Privacy Protection Act, Article 13.
+- Folded into an existing answer as an alias (1): UK GDPR -> GDPR.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/tech-law.md: 2.
+- Left for you in the Inbox: 0 (0 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

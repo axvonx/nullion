@@ -1,0 +1,106 @@
+{
+ "model": "claude-sonnet-5-6",
+ "input": "330fd54faad40526",
+ "players": [
+  {
+   "who": "web or app developer",
+   "objects_to": [
+    {
+     "answer": "Math Gran Prix",
+     "why": "Atari 2600 release from 1982, so it isn't before 1980."
+    },
+    {
+     "answer": "Air Raid",
+     "why": "The Atari 2600 Air Raid I know is from around 1982, too late."
+    },
+    {
+     "answer": "Bertie the Brain",
+     "why": "A 1950 tic-tac-toe machine that showed moves with light bulbs, with no video display."
+    },
+    {
+     "answer": "Touch Me",
+     "why": "A lights-and-sounds memory game with no video screen."
+    },
+    {
+     "answer": "Darwin",
+     "why": "A contest between programs on a mainframe, with nothing on a video screen."
+    },
+    {
+     "answer": "Bouncing Ball",
+     "why": "A Whirlwind display demo, not really a game."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "Math Gran Prix",
+     "why": "Released in 1982, outside the date range."
+    },
+    {
+     "answer": "Air Raid",
+     "why": "The known cartridge dates to about 1982."
+    },
+    {
+     "answer": "Bouncing Ball",
+     "why": "A Whirlwind demonstration program rather than a game."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "Math Gran Prix",
+     "why": "It's a 1982 release, so it doesn't predate 1980."
+    },
+    {
+     "answer": "Air Raid",
+     "why": "The Atari cartridge by that name is from the early 1980s."
+    },
+    {
+     "answer": "Bouncing Ball",
+     "why": "Textbook history treats it as a graphics demo, not a game."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist",
+   "objects_to": [
+    {
+     "answer": "Math Gran Prix",
+     "why": "That's a 1982 Atari cartridge."
+    },
+    {
+     "answer": "Air Raid",
+     "why": "The rare Atari 2600 cart is from 1982."
+    },
+    {
+     "answer": "Bertie the Brain",
+     "why": "A light-bulb exhibition machine, not a video game in the arcade or Atari sense."
+    },
+    {
+     "answer": "Cathode-ray tube amusement device",
+     "why": "A 1947 patent for an analog gadget that was never released."
+    },
+    {
+     "answer": "Touch Me",
+     "why": "A memory game with buttons and lights, no video."
+    },
+    {
+     "answer": "Darwin",
+     "why": "A programmers' mainframe contest, nothing like an arcade or console game."
+    },
+    {
+     "answer": "Bouncing Ball",
+     "why": "A computer demo you don't really play."
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

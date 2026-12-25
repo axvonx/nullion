@@ -1,0 +1,84 @@
+{
+ "model": "claude-sonnet-5-6",
+ "input": "a28e821fee34b186",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "objects_to": [],
+   "bothered": "none"
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "add",
+     "why": "A bare method name like this only means something on a Set; it isn't a standard object or a function I can call on its own."
+    },
+    {
+     "answer": "with",
+     "why": "It reads as the with statement, which is a keyword, not an object or function."
+    },
+    {
+     "answer": "length",
+     "why": "That's a property holding a number, not an object or function."
+    },
+    {
+     "answer": "byteLength",
+     "why": "A property on buffers and views, not an object or function."
+    },
+    {
+     "answer": "size",
+     "why": "A property of Map and Set, not an object or function."
+    },
+    {
+     "answer": "buffer",
+     "why": "Just a property on typed arrays; on its own it's not a built-in I'd name."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "add",
+     "why": "MDN lists Set.prototype.add under Set. A bare 'add' isn't a standard built-in object or global function."
+    },
+    {
+     "answer": "with",
+     "why": "'with' is a statement keyword in MDN, and the bare word doesn't identify the Array method."
+    },
+    {
+     "answer": "delete",
+     "why": "'delete' is an operator, not a built-in object or function."
+    },
+    {
+     "answer": "length",
+     "why": "An instance property name, not an object, constructor or function."
+    },
+    {
+     "answer": "size",
+     "why": "An accessor property on Set and Map, not a function or object I'd name."
+    },
+    {
+     "answer": "buffer",
+     "why": "A property of TypedArray and DataView, and could be mistaken for Node's Buffer."
+    },
+    {
+     "answer": "blink",
+     "why": "A deprecated Annex B HTML wrapper on String, named bare. It's a legacy browser method rather than a built-in in its own right."
+    },
+    {
+     "answer": "byteLength",
+     "why": "A property, not a constructor or function."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [],
+   "bothered": "none"
+  }
+ ]
+}

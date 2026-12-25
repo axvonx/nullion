@@ -1,0 +1,61 @@
+{
+ "prompt": "Name a music streaming service",
+ "model": "claude-sonnet-5-6",
+ "input": "b44d10077f132fd6",
+ "players": [
+  {
+   "who": "web or app developer",
+   "reads_as": "Any consumer app or service for streaming music on demand, with internet radio and video-based music apps counted if they feel like music services.",
+   "answers": [
+    "spotify",
+    "apple music",
+    "youtube music",
+    "soundcloud",
+    "tidal",
+    "deezer"
+   ]
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "reads_as": "Name a company's service that streams music to you, the mainstream subscription ones first, plus whatever they've seen on smart speakers or receivers.",
+   "answers": [
+    "spotify",
+    "apple music",
+    "amazon music",
+    "pandora",
+    "tidal",
+    "youtube music"
+   ]
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "reads_as": "Any well-known online music streaming platform, with no technical twist intended.",
+   "answers": [
+    "spotify",
+    "apple music",
+    "youtube music",
+    "soundcloud",
+    "pandora",
+    "amazon music"
+   ]
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist",
+   "reads_as": "Anywhere you can stream songs, including free, indie and audiophile options.",
+   "answers": [
+    "spotify",
+    "yt music",
+    "soundcloud",
+    "apple music",
+    "bandcamp",
+    "tidal"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Self-hosted or open-source music streaming servers, such as Navidrome, Jellyfin or Subsonic.",
+  "Internet radio or radio-style services, such as Pandora, iHeartRadio, TuneIn or SomaFM, rather than on-demand catalogues.",
+  "Defunct or historical streaming services, such as Grooveshark, Rdio or Google Play Music.",
+  "Regional services outside the Western market, such as JioSaavn, Gaana, QQ Music, Anghami or Yandex Music."
+ ]
+}

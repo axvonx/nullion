@@ -1,0 +1,63 @@
+{
+ "prompt": "Name a file manager",
+ "model": "claude-sonnet-5-6",
+ "input": "85ebadf2e4f9a4f0",
+ "players": [
+  {
+   "who": "web or app developer",
+   "reads_as": "Name any program for browsing and managing files and folders, desktop GUI or terminal, though I'd mostly think of the OS defaults and a few I've used.",
+   "answers": [
+    "finder",
+    "explorer",
+    "nautilus",
+    "total commander",
+    "ranger",
+    "dolphin"
+   ]
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "reads_as": "Name a file manager, which I'd take as a Linux or terminal tool for navigating the filesystem, not a filesystem itself, with desktop ones also allowed.",
+   "answers": [
+    "mc",
+    "ranger",
+    "nnn",
+    "thunar",
+    "nautilus",
+    "dolphin"
+   ]
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "reads_as": "Name an application that lets a user browse, copy and delete files, although I might briefly wonder if it means the OS component that manages files.",
+   "answers": [
+    "file explorer",
+    "finder",
+    "nautilus",
+    "dolphin",
+    "thunar",
+    "norton commander"
+   ]
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist",
+   "reads_as": "Name an app for browsing and moving files around on a PC or phone, like File Explorer or a replacement for it.",
+   "answers": [
+    "file explorer",
+    "finder",
+    "7zip",
+    "total commander",
+    "files",
+    "es file explorer"
+   ]
+  }
+ ],
+ "other_readings": [
+  "The operating system's file-management subsystem or filesystem layer (e.g. ext4, NTFS).",
+  "A mobile file manager app specifically (e.g. ES File Explorer, Solid Explorer, Files by Google).",
+  "A web or server-side file manager (e.g. cPanel File Manager, elFinder, FileBrowser).",
+  "Archive tools that double as file browsers (e.g. 7-Zip, WinRAR) counted as file managers.",
+  "A package or asset/document management system that manages files (e.g. SharePoint, Dropbox).",
+  "The historical Windows program literally called File Manager (winfile.exe)."
+ ]
+}

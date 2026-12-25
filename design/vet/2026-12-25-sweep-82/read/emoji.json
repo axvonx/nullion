@@ -1,0 +1,60 @@
+{
+ "prompt": "Name an emoji",
+ "model": "claude-sonnet-5-6",
+ "input": "45ce0cf8968670da",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Name any single emoji from the standard Unicode set, probably by its common name or Slack/GitHub shortcode, with nothing narrowing it to developer ones.",
+   "answers": [
+    "joy",
+    "fire",
+    "rocket",
+    "thumbsup",
+    "eyes",
+    "sparkles"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Name any emoji by its description, taken as general pop culture, perhaps leaning toward ones seen in commit messages and chat.",
+   "answers": [
+    "smiley face",
+    "thumbs up",
+    "poop",
+    "fire",
+    "skull",
+    "bug"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Name one emoji, most likely by its official-ish Unicode name, any category counting.",
+   "answers": [
+    "face with tears of joy",
+    "heart",
+    "thumbs up",
+    "crying face",
+    "fire",
+    "skull"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Type the name of any emoji you use on Discord or your phone, possibly including ones known by nickname.",
+   "answers": [
+    "skull",
+    "sob",
+    "joy",
+    "clown",
+    "100",
+    "eggplant"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Type the actual emoji character from a keyboard or picker rather than its name.",
+  "Include custom or server emotes (Discord or Twitch, such as KEKW or Pog) as emoji.",
+  "Include text emoticons such as :) or :D and kaomoji as emoji."
+ ]
+}

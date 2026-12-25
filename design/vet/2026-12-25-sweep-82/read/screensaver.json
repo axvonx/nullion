@@ -1,0 +1,63 @@
+{
+ "prompt": "Name a screensaver",
+ "model": "claude-sonnet-5-6",
+ "input": "6896d354d1bf2f35",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Name any screensaver I remember, mostly the classic Windows or Mac ones, though I might also count well-known third-party ones.",
+   "answers": [
+    "flying toasters",
+    "3d pipes",
+    "3d maze",
+    "starfield",
+    "mystify",
+    "bubbles"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Name a specific screensaver program or module, from Windows, X11/Linux or old Mac, possibly including distributed-computing ones.",
+   "answers": [
+    "xscreensaver",
+    "pipes",
+    "flying toasters",
+    "seti@home",
+    "xmatrix",
+    "starfield"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Name a particular screensaver, probably a famous Windows one or one I have heard of from computing history.",
+   "answers": [
+    "3d pipes",
+    "dvd logo",
+    "starfield",
+    "bubbles",
+    "seti@home",
+    "ribbons"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name any screensaver look or product I've seen, including console, TV and DVD player ones and wallpaper-style apps.",
+   "answers": [
+    "dvd logo",
+    "pipes",
+    "3d maze",
+    "flying toasters",
+    "bubbles",
+    "aquarium"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Name a screensaver software product or suite (After Dark, XScreenSaver, Wallpaper Engine) rather than an individual animation.",
+  "Name a module within a specific collection, such as an After Dark or XScreenSaver hack.",
+  "Name only a built-in operating system screensaver (Windows, macOS), excluding third-party ones.",
+  "Name any idle-screen animation on a device, including DVD players, game consoles, TVs and streaming boxes (bouncing DVD logo, Apple TV Aerial).",
+  "Name a generic type or theme of screensaver (aquarium, fireplace, slideshow, clock, blank screen).",
+  "Name a physical screen protector or other thing that saves a screen (a mistaken or joke reading)."
+ ]
+}

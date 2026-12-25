@@ -1,0 +1,36 @@
+{
+ "model": "claude-sonnet-5-6",
+ "input": "0c5e4ca11a3f006b",
+ "players": [
+  {
+   "who": "web or app developer",
+   "objects_to": [],
+   "bothered": "none"
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "objects_to": [],
+   "bothered": "none"
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "Snow Cone v2",
+     "why": "Looks like a revision of Snow Cone, not a separate sweet-named version."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist",
+   "objects_to": [
+    {
+     "answer": "Snow Cone v2",
+     "why": "That's Snow Cone again with a 'v2' stuck on. I'd call it 12L, an update rather than its own snack name."
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

@@ -1,0 +1,61 @@
+{
+ "prompt": "Name an npm command",
+ "model": "claude-sonnet-5-6",
+ "input": "885af97573f96faf",
+ "players": [
+  {
+   "who": "web or app developer",
+   "reads_as": "Name any npm CLI subcommand (the word after `npm`), though they might briefly wonder whether a script like `npm run dev` counts as its own answer.",
+   "answers": [
+    "install",
+    "run",
+    "init",
+    "start",
+    "ci",
+    "publish"
+   ]
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "reads_as": "Name a subcommand of the Node package manager, which they know only casually, mostly from installing tooling or following READMEs.",
+   "answers": [
+    "npm install",
+    "npm start",
+    "npm run build",
+    "npm init",
+    "npm update",
+    "npm uninstall"
+   ]
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "reads_as": "Name something you type after `npm` in a terminal, sticking to the ones seen in tutorials and coursework.",
+   "answers": [
+    "npm install",
+    "npm start",
+    "npm init",
+    "npm run",
+    "npm test",
+    "npm update"
+   ]
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist, not a programmer",
+   "reads_as": "Name a command you paste into a terminal that starts with npm, as seen in setup guides for bots, mods or self-hosted tools.",
+   "answers": [
+    "npm install",
+    "npm start",
+    "npm i",
+    "npm run build",
+    "npm install -g",
+    "npm update"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Any full command line beginning with npm, including flags and arguments, such as `npm install -g` or `npm audit fix`.",
+  "Package.json script names run through npm, such as `npm run dev` or `npm run build`, counted as distinct commands.",
+  "A command-line executable installed from an npm package, such as `tsc`, `eslint` or `nodemon`.",
+  "`npx`, a companion tool shipped with npm, offered as an npm command."
+ ]
+}

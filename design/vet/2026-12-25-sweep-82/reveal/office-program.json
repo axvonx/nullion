@@ -1,0 +1,154 @@
+{
+ "model": "claude-sonnet-5-6",
+ "input": "957308448d1130f8",
+ "players": [
+  {
+   "who": "web or app developer",
+   "objects_to": [
+    {
+     "answer": "Digital Certificate for VBA Projects",
+     "why": "A certificate-signing utility, not an application in the suite."
+    },
+    {
+     "answer": "Save My Settings Wizard",
+     "why": "A setup helper wizard, not an Office app."
+    },
+    {
+     "answer": "Microsoft Office Application Recovery",
+     "why": "A crash-recovery tool, not something you'd name as an app."
+    },
+    {
+     "answer": "Microsoft Office Language Preferences",
+     "why": "A settings dialog, not an application."
+    },
+    {
+     "answer": "Office Telemetry Log",
+     "why": "An admin log or diagnostic file view, not a suite app."
+    },
+    {
+     "answer": "Microsoft Office Diagnostics",
+     "why": "A troubleshooting utility, not a program in the suite."
+    },
+    {
+     "answer": "Office Upload Center",
+     "why": "A background sync status tool, not an app in the suite."
+    },
+    {
+     "answer": "Microsoft Query",
+     "why": "An embedded data-import helper rather than a suite application."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "Power Apps",
+     "why": "A cloud low-code platform, never part of the desktop Office bundle."
+    },
+    {
+     "answer": "Power Automate",
+     "why": "A cloud workflow service, not a desktop Office program."
+    },
+    {
+     "answer": "Clipchamp",
+     "why": "An acquired video editor, not part of classic desktop Office."
+    },
+    {
+     "answer": "Viva Engage",
+     "why": "The renamed Yammer web service, not a desktop Office program."
+    },
+    {
+     "answer": "Kaizala",
+     "why": "A standalone mobile messaging app, not in any desktop bundle."
+    },
+    {
+     "answer": "Stream",
+     "why": "A web video service, not a desktop program."
+    },
+    {
+     "answer": "Digital Certificate for VBA Projects",
+     "why": "A small signing utility, not a program you'd call part of the lineup."
+    },
+    {
+     "answer": "Microsoft Office Language Preferences",
+     "why": "A configuration panel, not a program in the bundle."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "CS student",
+   "objects_to": [
+    {
+     "answer": "Digital Certificate for VBA Projects",
+     "why": "That's a certificate tool, not a productivity app."
+    },
+    {
+     "answer": "Save My Settings Wizard",
+     "why": "A wizard for moving settings isn't a productivity application."
+    },
+    {
+     "answer": "Microsoft Office Application Recovery",
+     "why": "It's a repair utility, you don't do any work in it."
+    },
+    {
+     "answer": "Microsoft Office Language Preferences",
+     "why": "Just a settings window."
+    },
+    {
+     "answer": "Office Telemetry Dashboard",
+     "why": "An IT admin monitoring tool, not a productivity app."
+    },
+    {
+     "answer": "Office Telemetry Log",
+     "why": "A diagnostic log, not an application for doing work."
+    },
+    {
+     "answer": "Microsoft Office Diagnostics",
+     "why": "A troubleshooter, not a productivity program."
+    },
+    {
+     "answer": "Office Upload Center",
+     "why": "An upload status popup, not an Office program you'd use for coursework."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist",
+   "objects_to": [
+    {
+     "answer": "Microsoft Office Language Preferences",
+     "why": "That's a settings dialog, not an app."
+    },
+    {
+     "answer": "Digital Certificate for VBA Projects",
+     "why": "A certificate generator tool is a stretch as an app."
+    },
+    {
+     "answer": "Office Telemetry Log",
+     "why": "A log viewer for admins feels like padding."
+    },
+    {
+     "answer": "Save My Settings Wizard",
+     "why": "A wizard isn't an app."
+    },
+    {
+     "answer": "Microsoft Office Application Recovery",
+     "why": "A crash helper, not an app that comes to mind as part of Office."
+    },
+    {
+     "answer": "Power Automate",
+     "why": "A separate Power Platform service rather than an Office app."
+    },
+    {
+     "answer": "Power Apps",
+     "why": "A separate development platform, not something that is an Office app."
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

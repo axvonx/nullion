@@ -272,6 +272,18 @@
    "why": "RISC OS native GUI toolkit."
   }
  ],
+ "React Native": [
+  {
+   "first_why": "Mainly mobile; desktop via Windows/macOS ports, web-style React model; owner should rule.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 1/1",
+   "verdict": "accept",
+   "when": "2026-12-25 13:15 UTC",
+   "why": "Renders native widgets, not HTML; runs on desktop via React Native Windows and macOS."
+  }
+ ],
  "Relm4": [
   {
    "first_why": "Elm-style framework over GTK4; may count as GTK.",

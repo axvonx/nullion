@@ -1,0 +1,90 @@
+{
+ "model": "claude-sonnet-5-6",
+ "input": "477dce1d2df1340f",
+ "players": [
+  {
+   "who": "web or app developer",
+   "objects_to": [
+    {
+     "answer": "BlueScreen",
+     "why": "It's a joke screensaver, not a utility you'd debug anything with."
+    },
+    {
+     "answer": "FAT32 for Windows NT 4.0",
+     "why": "That reads like a file system driver, not a tool."
+    },
+    {
+     "answer": "NTFS for Windows 98",
+     "why": "It's a driver for an old OS, not a utility."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "FAT32 for Windows NT 4.0",
+     "why": "It's a file system driver, not a tool."
+    },
+    {
+     "answer": "NTFS for Windows 98",
+     "why": "It's a file system driver product, not a suite utility."
+    },
+    {
+     "answer": "BlueScreen",
+     "why": "A screensaver is a novelty, not a diagnostic tool."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "BlueScreen",
+     "why": "A screensaver doesn't look inside the operating system."
+    },
+    {
+     "answer": "FAT32 for Windows NT 4.0",
+     "why": "That's a file system driver, not a tool for inspecting Windows."
+    },
+    {
+     "answer": "NTFS for Windows 98",
+     "why": "That adds file system support, so it isn't an inspection tool."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist",
+   "objects_to": [
+    {
+     "answer": "BlueScreen",
+     "why": "It's a prank screensaver, not something that troubleshoots a PC."
+    },
+    {
+     "answer": "ZoomIt",
+     "why": "It's for zooming and drawing during presentations, not finding malware or hogs."
+    },
+    {
+     "answer": "FAT32 for Windows NT 4.0",
+     "why": "That's an old driver, not a troubleshooting program."
+    },
+    {
+     "answer": "NTFS for Windows 98",
+     "why": "It's a driver for reading disks, not a troubleshooting program."
+    },
+    {
+     "answer": "Hex2dec",
+     "why": "A number converter doesn't troubleshoot anything."
+    },
+    {
+     "answer": "NTCrash",
+     "why": "Something for crashing the system sounds like the opposite of a fix."
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

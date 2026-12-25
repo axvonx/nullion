@@ -1,0 +1,64 @@
+{
+ "prompt": "Name a hacker group",
+ "model": "claude-sonnet-5-6",
+ "input": "4d2c75673bdd3f58",
+ "players": [
+  {
+   "who": "web or app developer",
+   "reads_as": "Name any well-known hacking collective or crew, mostly the ones from tech news and breach headlines, not individual hackers or hacker community clubs.",
+   "answers": [
+    "anonymous",
+    "lulzsec",
+    "lapsus$",
+    "shinyhunters",
+    "lazarus",
+    "scattered spider"
+   ]
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "reads_as": "Name a hacker crew, leaning toward the historic phreaking and security-research groups as well as notorious modern ones.",
+   "answers": [
+    "cDc",
+    "l0pht",
+    "CCC",
+    "anonymous",
+    "LoD",
+    "MoD"
+   ]
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "reads_as": "Name a known hacking group, including state-backed APTs and famous historical or activist collectives.",
+   "answers": [
+    "anonymous",
+    "lulzsec",
+    "chaos computer club",
+    "lazarus group",
+    "equation group",
+    "fancy bear"
+   ]
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist",
+   "reads_as": "Name a hacker group I've heard of, especially ones that hit game companies or consoles, possibly including cracking and console homebrew scene teams.",
+   "answers": [
+    "anonymous",
+    "lizard squad",
+    "lulzsec",
+    "lapsus$",
+    "fail0verflow",
+    "team xecuter"
+   ]
+  }
+ ],
+ "other_readings": [
+  "State-sponsored APT units only (e.g. Fancy Bear, APT41).",
+  "Criminal ransomware gangs (e.g. LockBit, REvil, Cl0p).",
+  "Hacktivist collectives only (e.g. Anonymous, LulzSec).",
+  "Hacker clubs, hackerspaces or communities (e.g. CCC, TMRC, Homebrew Computer Club).",
+  "Security research teams or CTF teams (e.g. Project Zero, PPP).",
+  "Warez, cracking or demoscene groups (e.g. Razor 1911, Fairlight).",
+  "Fictional hacker groups from games, film or TV (e.g. fsociety, DedSec)."
+ ]
+}

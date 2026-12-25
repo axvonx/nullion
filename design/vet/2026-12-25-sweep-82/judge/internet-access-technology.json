@@ -1,0 +1,55 @@
+{
+ "model": "claude-sonnet-5-6",
+ "input": "d13de14fddafbce2",
+ "rejected": [],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "narrower",
+   "note": "Consumer and mobile connection types, so company constellations, experimental projects, modem standards and business WAN services fall outside."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "narrower",
+   "note": "Physical or link-level access methods, including standards and cellular, but not named operators or ventures."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Textbook access network types, not specific constellations, company projects or wide-area packet services."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "narrower",
+   "note": "Connections one could actually get at home or on a phone."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "Facebook Aquila",
+   "objection": "All four readings: an experimental drone programme, not an access technology anyone could connect with."
+  },
+  {
+   "answer": "Teledesic",
+   "objection": "All four readings: a venture that never delivered service, not a technology."
+  },
+  {
+   "answer": "Project Loon",
+   "objection": "Developer, engineer and student: a company project; the technology is high-altitude platform radio."
+  },
+  {
+   "answer": "Amazon Leo",
+   "objection": "Developer, engineer and student: a company's satellite service; the technology is LEO satellite."
+  },
+  {
+   "answer": "Frame Relay",
+   "objection": "Developer, student and gamer: a business wide-area packet service, not a home or mobile connection type."
+  }
+ ],
+ "clarity": 2,
+ "issue": "Players read \"technology\" as a type or standard of connection, while the bank also counts named constellations, company projects and unlaunched ventures.",
+ "reword": "Name an internet access technology (named satellite or balloon networks count)",
+ "sourcing": "curated",
+ "sourcing_why": "Standards bodies list many of the DSL, PON and cellular members, but no single registry also covers constellations, projects and historical services.",
+ "structure": "fine"
+}

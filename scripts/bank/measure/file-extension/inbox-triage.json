@@ -1,0 +1,560 @@
+{
+ ".3ds": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (33 more, 5 more flagged); flagged (rejected): Intel HEX (The article confirms a format, but the entry is a format name, which the scope excludes; the valid answer would be an entry named .hex.); .mermaid (Linguist line shows it exists, but it is diagram markup, a document or graphics format rather than a program or config.); .scrbl (Linguist line shows it exists, but it is Racket Scribble documentation markup, a document format.); .svx (Linguist line shows it (mdsvex), but it is a Markdown-based markup document, excluded like .md and .html.); .meta4 (Linguist line and Metalink article: an XML download-description file, not a program, system or configuration file.); .diff (Harvested registry and Wikipedia list lines show it exists, but it is a text change listing fed to patch, not a program, script, installer, system or config file.); .ma (Its established use is Maya ASCII scene, a 3D format that is excluded; the Mathematica use in Linguist is marginal.); .puml (Linguist line shows it exists, but it is PlantUML diagram markup, a diagram/document format.); .vbhtml (Linguist line shows it exists, but it is a Razor web-page template, and web page formats count as documents.); .msg (Established use is the Outlook email message, a document format; the ROS message-definition use in Linguist is secondary.); .mmd (Linguist line shows it exists, but it is Mermaid diagram markup, a diagram/document format rather than a program or system file.)",
+   "verdict": "accept",
+   "when": "2026-12-25 13:18 UTC",
+   "why": "Nintendo 3DS cartridge/ROM program format, despite also being a 3D model format."
+  }
+ ],
+ ".OutJob": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (33 more, 5 more flagged); flagged (rejected): Intel HEX (The article confirms a format, but the entry is a format name, which the scope excludes; the valid answer would be an entry named .hex.); .mermaid (Linguist line shows it exists, but it is diagram markup, a document or graphics format rather than a program or config.); .scrbl (Linguist line shows it exists, but it is Racket Scribble documentation markup, a document format.); .svx (Linguist line shows it (mdsvex), but it is a Markdown-based markup document, excluded like .md and .html.); .meta4 (Linguist line and Metalink article: an XML download-description file, not a program, system or configuration file.); .diff (Harvested registry and Wikipedia list lines show it exists, but it is a text change listing fed to patch, not a program, script, installer, system or config file.); .ma (Its established use is Maya ASCII scene, a 3D format that is excluded; the Mathematica use in Linguist is marginal.); .puml (Linguist line shows it exists, but it is PlantUML diagram markup, a diagram/document format.); .vbhtml (Linguist line shows it exists, but it is a Razor web-page template, and web page formats count as documents.); .msg (Established use is the Outlook email message, a document format; the ROS message-definition use in Linguist is secondary.); .mmd (Linguist line shows it exists, but it is Mermaid diagram markup, a diagram/document format rather than a program or system file.)",
+   "verdict": "accept",
+   "when": "2026-12-25 13:18 UTC",
+   "why": "Altium Designer output job configuration file."
+  }
+ ],
+ ".PrjPCB": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (33 more, 5 more flagged); flagged (rejected): Intel HEX (The article confirms a format, but the entry is a format name, which the scope excludes; the valid answer would be an entry named .hex.); .mermaid (Linguist line shows it exists, but it is diagram markup, a document or graphics format rather than a program or config.); .scrbl (Linguist line shows it exists, but it is Racket Scribble documentation markup, a document format.); .svx (Linguist line shows it (mdsvex), but it is a Markdown-based markup document, excluded like .md and .html.); .meta4 (Linguist line and Metalink article: an XML download-description file, not a program, system or configuration file.); .diff (Harvested registry and Wikipedia list lines show it exists, but it is a text change listing fed to patch, not a program, script, installer, system or config file.); .ma (Its established use is Maya ASCII scene, a 3D format that is excluded; the Mathematica use in Linguist is marginal.); .puml (Linguist line shows it exists, but it is PlantUML diagram markup, a diagram/document format.); .vbhtml (Linguist line shows it exists, but it is a Razor web-page template, and web page formats count as documents.); .msg (Established use is the Outlook email message, a document format; the ROS message-definition use in Linguist is secondary.); .mmd (Linguist line shows it exists, but it is Mermaid diagram markup, a diagram/document format rather than a program or system file.)",
+   "verdict": "accept",
+   "when": "2026-12-25 13:18 UTC",
+   "why": "Altium Designer PCB project configuration file."
+  }
+ ],
+ ".aab": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (33 more, 5 more flagged); flagged (rejected): Intel HEX (The article confirms a format, but the entry is a format name, which the scope excludes; the valid answer would be an entry named .hex.); .mermaid (Linguist line shows it exists, but it is diagram markup, a document or graphics format rather than a program or config.); .scrbl (Linguist line shows it exists, but it is Racket Scribble documentation markup, a document format.); .svx (Linguist line shows it (mdsvex), but it is a Markdown-based markup document, excluded like .md and .html.); .meta4 (Linguist line and Metalink article: an XML download-description file, not a program, system or configuration file.); .diff (Harvested registry and Wikipedia list lines show it exists, but it is a text change listing fed to patch, not a program, script, installer, system or config file.); .ma (Its established use is Maya ASCII scene, a 3D format that is excluded; the Mathematica use in Linguist is marginal.); .puml (Linguist line shows it exists, but it is PlantUML diagram markup, a diagram/document format.); .vbhtml (Linguist line shows it exists, but it is a Razor web-page template, and web page formats count as documents.); .msg (Established use is the Outlook email message, a document format; the ROS message-definition use in Linguist is secondary.); .mmd (Linguist line shows it exists, but it is Mermaid diagram markup, a diagram/document format rather than a program or system file.)",
+   "verdict": "accept",
+   "when": "2026-12-25 13:18 UTC",
+   "why": "Android App Bundle publishing package."
+  }
+ ],
+ ".appx": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (33 more, 5 more flagged); flagged (rejected): Intel HEX (The article confirms a format, but the entry is a format name, which the scope excludes; the valid answer would be an entry named .hex.); .mermaid (Linguist line shows it exists, but it is diagram markup, a document or graphics format rather than a program or config.); .scrbl (Linguist line shows it exists, but it is Racket Scribble documentation markup, a document format.); .svx (Linguist line shows it (mdsvex), but it is a Markdown-based markup document, excluded like .md and .html.); .meta4 (Linguist line and Metalink article: an XML download-description file, not a program, system or configuration file.); .diff (Harvested registry and Wikipedia list lines show it exists, but it is a text change listing fed to patch, not a program, script, installer, system or config file.); .ma (Its established use is Maya ASCII scene, a 3D format that is excluded; the Mathematica use in Linguist is marginal.); .puml (Linguist line shows it exists, but it is PlantUML diagram markup, a diagram/document format.); .vbhtml (Linguist line shows it exists, but it is a Razor web-page template, and web page formats count as documents.); .msg (Established use is the Outlook email message, a document format; the ROS message-definition use in Linguist is secondary.); .mmd (Linguist line shows it exists, but it is Mermaid diagram markup, a diagram/document format rather than a program or system file.)",
+   "verdict": "accept",
+   "when": "2026-12-25 13:18 UTC",
+   "why": "Windows app package installer extension."
+  }
+ ],
+ ".asc": [
+  {
+   "first_why": "ASCII-armored keys, AsciiDoc or scripts; mixed uses.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (33 more, 5 more flagged); flagged (rejected): Intel HEX (The article confirms a format, but the entry is a format name, which the scope excludes; the valid answer would be an entry named .hex.); .mermaid (Linguist line shows it exists, but it is diagram markup, a document or graphics format rather than a program or config.); .scrbl (Linguist line shows it exists, but it is Racket Scribble documentation markup, a document format.); .svx (Linguist line shows it (mdsvex), but it is a Markdown-based markup document, excluded like .md and .html.); .meta4 (Linguist line and Metalink article: an XML download-description file, not a program, system or configuration file.); .diff (Harvested registry and Wikipedia list lines show it exists, but it is a text change listing fed to patch, not a program, script, installer, system or config file.); .ma (Its established use is Maya ASCII scene, a 3D format that is excluded; the Mathematica use in Linguist is marginal.); .puml (Linguist line shows it exists, but it is PlantUML diagram markup, a diagram/document format.); .vbhtml (Linguist line shows it exists, but it is a Razor web-page template, and web page formats count as documents.); .msg (Established use is the Outlook email message, a document format; the ROS message-definition use in Linguist is secondary.); .mmd (Linguist line shows it exists, but it is Mermaid diagram markup, a diagram/document format rather than a program or system file.)",
+   "verdict": "accept",
+   "when": "2026-12-25 13:18 UTC",
+   "why": "Adventure Game Studio script source, also armored key files; listed in Linguist."
+  }
+ ],
+ ".bundle": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (33 more, 5 more flagged); flagged (rejected): Intel HEX (The article confirms a format, but the entry is a format name, which the scope excludes; the valid answer would be an entry named .hex.); .mermaid (Linguist line shows it exists, but it is diagram markup, a document or graphics format rather than a program or config.); .scrbl (Linguist line shows it exists, but it is Racket Scribble documentation markup, a document format.); .svx (Linguist line shows it (mdsvex), but it is a Markdown-based markup document, excluded like .md and .html.); .meta4 (Linguist line and Metalink article: an XML download-description file, not a program, system or configuration file.); .diff (Harvested registry and Wikipedia list lines show it exists, but it is a text change listing fed to patch, not a program, script, installer, system or config file.); .ma (Its established use is Maya ASCII scene, a 3D format that is excluded; the Mathematica use in Linguist is marginal.); .puml (Linguist line shows it exists, but it is PlantUML diagram markup, a diagram/document format.); .vbhtml (Linguist line shows it exists, but it is a Razor web-page template, and web page formats count as documents.); .msg (Established use is the Outlook email message, a document format; the ROS message-definition use in Linguist is secondary.); .mmd (Linguist line shows it exists, but it is Mermaid diagram markup, a diagram/document format rather than a program or system file.)",
+   "verdict": "accept",
+   "when": "2026-12-25 13:18 UTC",
+   "why": "macOS loadable code bundle extension."
+  }
+ ],
+ ".cat": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (33 more, 5 more flagged); flagged (rejected): Intel HEX (The article confirms a format, but the entry is a format name, which the scope excludes; the valid answer would be an entry named .hex.); .mermaid (Linguist line shows it exists, but it is diagram markup, a document or graphics format rather than a program or config.); .scrbl (Linguist line shows it exists, but it is Racket Scribble documentation markup, a document format.); .svx (Linguist line shows it (mdsvex), but it is a Markdown-based markup document, excluded like .md and .html.); .meta4 (Linguist line and Metalink article: an XML download-description file, not a program, system or configuration file.); .diff (Harvested registry and Wikipedia list lines show it exists, but it is a text change listing fed to patch, not a program, script, installer, system or config file.); .ma (Its established use is Maya ASCII scene, a 3D format that is excluded; the Mathematica use in Linguist is marginal.); .puml (Linguist line shows it exists, but it is PlantUML diagram markup, a diagram/document format.); .vbhtml (Linguist line shows it exists, but it is a Razor web-page template, and web page formats count as documents.); .msg (Established use is the Outlook email message, a document format; the ROS message-definition use in Linguist is secondary.); .mmd (Linguist line shows it exists, but it is Mermaid diagram markup, a diagram/document format rather than a program or system file.)",
+   "verdict": "accept",
+   "when": "2026-12-25 13:18 UTC",
+   "why": "Windows security catalog system file."
+  }
+ ],
+ ".crx": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (33 more, 5 more flagged); flagged (rejected): Intel HEX (The article confirms a format, but the entry is a format name, which the scope excludes; the valid answer would be an entry named .hex.); .mermaid (Linguist line shows it exists, but it is diagram markup, a document or graphics format rather than a program or config.); .scrbl (Linguist line shows it exists, but it is Racket Scribble documentation markup, a document format.); .svx (Linguist line shows it (mdsvex), but it is a Markdown-based markup document, excluded like .md and .html.); .meta4 (Linguist line and Metalink article: an XML download-description file, not a program, system or configuration file.); .diff (Harvested registry and Wikipedia list lines show it exists, but it is a text change listing fed to patch, not a program, script, installer, system or config file.); .ma (Its established use is Maya ASCII scene, a 3D format that is excluded; the Mathematica use in Linguist is marginal.); .puml (Linguist line shows it exists, but it is PlantUML diagram markup, a diagram/document format.); .vbhtml (Linguist line shows it exists, but it is a Razor web-page template, and web page formats count as documents.); .msg (Established use is the Outlook email message, a document format; the ROS message-definition use in Linguist is secondary.); .mmd (Linguist line shows it exists, but it is Mermaid diagram markup, a diagram/document format rather than a program or system file.)",
+   "verdict": "accept",
+   "when": "2026-12-25 13:18 UTC",
+   "why": "Chrome extension installer package."
+  }
+ ],
+ ".d64": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (33 more, 5 more flagged); flagged (rejected): Intel HEX (The article confirms a format, but the entry is a format name, which the scope excludes; the valid answer would be an entry named .hex.); .mermaid (Linguist line shows it exists, but it is diagram markup, a document or graphics format rather than a program or config.); .scrbl (Linguist line shows it exists, but it is Racket Scribble documentation markup, a document format.); .svx (Linguist line shows it (mdsvex), but it is a Markdown-based markup document, excluded like .md and .html.); .meta4 (Linguist line and Metalink article: an XML download-description file, not a program, system or configuration file.); .diff (Harvested registry and Wikipedia list lines show it exists, but it is a text change listing fed to patch, not a program, script, installer, system or config file.); .ma (Its established use is Maya ASCII scene, a 3D format that is excluded; the Mathematica use in Linguist is marginal.); .puml (Linguist line shows it exists, but it is PlantUML diagram markup, a diagram/document format.); .vbhtml (Linguist line shows it exists, but it is a Razor web-page template, and web page formats count as documents.); .msg (Established use is the Outlook email message, a document format; the ROS message-definition use in Linguist is secondary.); .mmd (Linguist line shows it exists, but it is Mermaid diagram markup, a diagram/document format rather than a program or system file.)",
+   "verdict": "accept",
+   "when": "2026-12-25 13:18 UTC",
+   "why": "Commodore 64 disk image."
+  }
+ ],
+ ".darcspatch": [
+  {
+   "first_why": "Darcs patch file; same question as .patch.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (33 more, 5 more flagged); flagged (rejected): Intel HEX (The article confirms a format, but the entry is a format name, which the scope excludes; the valid answer would be an entry named .hex.); .mermaid (Linguist line shows it exists, but it is diagram markup, a document or graphics format rather than a program or config.); .scrbl (Linguist line shows it exists, but it is Racket Scribble documentation markup, a document format.); .svx (Linguist line shows it (mdsvex), but it is a Markdown-based markup document, excluded like .md and .html.); .meta4 (Linguist line and Metalink article: an XML download-description file, not a program, system or configuration file.); .diff (Harvested registry and Wikipedia list lines show it exists, but it is a text change listing fed to patch, not a program, script, installer, system or config file.); .ma (Its established use is Maya ASCII scene, a 3D format that is excluded; the Mathematica use in Linguist is marginal.); .puml (Linguist line shows it exists, but it is PlantUML diagram markup, a diagram/document format.); .vbhtml (Linguist line shows it exists, but it is a Razor web-page template, and web page formats count as documents.); .msg (Established use is the Outlook email message, a document format; the ROS message-definition use in Linguist is secondary.); .mmd (Linguist line shows it exists, but it is Mermaid diagram markup, a diagram/document format rather than a program or system file.)",
+   "verdict": "accept",
+   "when": "2026-12-25 13:18 UTC",
+   "why": "Darcs source patch extension in Linguist; treated like .patch."
+  }
+ ],
+ ".diff": [
+  {
+   "first_why": "Patch scripts are text data; program or script status is debatable.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (33 more, 5 more flagged); flagged (rejected): Intel HEX (The article confirms a format, but the entry is a format name, which the scope excludes; the valid answer would be an entry named .hex.); .mermaid (Linguist line shows it exists, but it is diagram markup, a document or graphics format rather than a program or config.); .scrbl (Linguist line shows it exists, but it is Racket Scribble documentation markup, a document format.); .svx (Linguist line shows it (mdsvex), but it is a Markdown-based markup document, excluded like .md and .html.); .meta4 (Linguist line and Metalink article: an XML download-description file, not a program, system or configuration file.); .diff (Harvested registry and Wikipedia list lines show it exists, but it is a text change listing fed to patch, not a program, script, installer, system or config file.); .ma (Its established use is Maya ASCII scene, a 3D format that is excluded; the Mathematica use in Linguist is marginal.); .puml (Linguist line shows it exists, but it is PlantUML diagram markup, a diagram/document format.); .vbhtml (Linguist line shows it exists, but it is a Razor web-page template, and web page formats count as documents.); .msg (Established use is the Outlook email message, a document format; the ROS message-definition use in Linguist is secondary.); .mmd (Linguist line shows it exists, but it is Mermaid diagram markup, a diagram/document format rather than a program or system file.)",
+   "verdict": "reject",
+   "when": "2026-12-25 13:18 UTC",
+   "why": "the precision check: Harvested registry and Wikipedia list lines show it exists, but it is a text change listing fed to patch, not a program, script, installer, system or config file."
+  }
+ ],
+ ".dot": [
+  {
+   "first_why": "Graphviz source or Word template; classification ambiguous.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (33 more, 5 more flagged); flagged (rejected): Intel HEX (The article confirms a format, but the entry is a format name, which the scope excludes; the valid answer would be an entry named .hex.); .mermaid (Linguist line shows it exists, but it is diagram markup, a document or graphics format rather than a program or config.); .scrbl (Linguist line shows it exists, but it is Racket Scribble documentation markup, a document format.); .svx (Linguist line shows it (mdsvex), but it is a Markdown-based markup document, excluded like .md and .html.); .meta4 (Linguist line and Metalink article: an XML download-description file, not a program, system or configuration file.); .diff (Harvested registry and Wikipedia list lines show it exists, but it is a text change listing fed to patch, not a program, script, installer, system or config file.); .ma (Its established use is Maya ASCII scene, a 3D format that is excluded; the Mathematica use in Linguist is marginal.); .puml (Linguist line shows it exists, but it is PlantUML diagram markup, a diagram/document format.); .vbhtml (Linguist line shows it exists, but it is a Razor web-page template, and web page formats count as documents.); .msg (Established use is the Outlook email message, a document format; the ROS message-definition use in Linguist is secondary.); .mmd (Linguist line shows it exists, but it is Mermaid diagram markup, a diagram/document format rather than a program or system file.)",
+   "verdict": "accept",
+   "when": "2026-12-25 13:18 UTC",
+   "why": "Graphviz DOT language source; Word template use does not disqualify it."
+  }
+ ],
+ ".dpatch": [
+  {
+   "first_why": "Debian dpatch patch script; same question as patches.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (33 more, 5 more flagged); flagged (rejected): Intel HEX (The article confirms a format, but the entry is a format name, which the scope excludes; the valid answer would be an entry named .hex.); .mermaid (Linguist line shows it exists, but it is diagram markup, a document or graphics format rather than a program or config.); .scrbl (Linguist line shows it exists, but it is Racket Scribble documentation markup, a document format.); .svx (Linguist line shows it (mdsvex), but it is a Markdown-based markup document, excluded like .md and .html.); .meta4 (Linguist line and Metalink article: an XML download-description file, not a program, system or configuration file.); .diff (Harvested registry and Wikipedia list lines show it exists, but it is a text change listing fed to patch, not a program, script, installer, system or config file.); .ma (Its established use is Maya ASCII scene, a 3D format that is excluded; the Mathematica use in Linguist is marginal.); .puml (Linguist line shows it exists, but it is PlantUML diagram markup, a diagram/document format.); .vbhtml (Linguist line shows it exists, but it is a Razor web-page template, and web page formats count as documents.); .msg (Established use is the Outlook email message, a document format; the ROS message-definition use in Linguist is secondary.); .mmd (Linguist line shows it exists, but it is Mermaid diagram markup, a diagram/document format rather than a program or system file.)",
+   "verdict": "accept",
+   "when": "2026-12-25 13:18 UTC",
+   "why": "Debian dpatch files are executable patch scripts used in packaging."
+  }
+ ],
+ ".efe": [
+  {
+   "first_why": "Ensoniq instrument files or other uses; unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (33 more, 5 more flagged); flagged (rejected): Intel HEX (The article confirms a format, but the entry is a format name, which the scope excludes; the valid answer would be an entry named .hex.); .mermaid (Linguist line shows it exists, but it is diagram markup, a document or graphics format rather than a program or config.); .scrbl (Linguist line shows it exists, but it is Racket Scribble documentation markup, a document format.); .svx (Linguist line shows it (mdsvex), but it is a Markdown-based markup document, excluded like .md and .html.); .meta4 (Linguist line and Metalink article: an XML download-description file, not a program, system or configuration file.); .diff (Harvested registry and Wikipedia list lines show it exists, but it is a text change listing fed to patch, not a program, script, installer, system or config file.); .ma (Its established use is Maya ASCII scene, a 3D format that is excluded; the Mathematica use in Linguist is marginal.); .puml (Linguist line shows it exists, but it is PlantUML diagram markup, a diagram/document format.); .vbhtml (Linguist line shows it exists, but it is a Razor web-page template, and web page formats count as documents.); .msg (Established use is the Outlook email message, a document format; the ROS message-definition use in Linguist is secondary.); .mmd (Linguist line shows it exists, but it is Mermaid diagram markup, a diagram/document format rather than a program or system file.)",
+   "verdict": "reject",
+   "when": "2026-12-25 13:18 UTC",
+   "why": "Known use is Ensoniq sampler instrument files, an audio format."
+  }
+ ],
+ ".fea": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (33 more, 5 more flagged); flagged (rejected): Intel HEX (The article confirms a format, but the entry is a format name, which the scope excludes; the valid answer would be an entry named .hex.); .mermaid (Linguist line shows it exists, but it is diagram markup, a document or graphics format rather than a program or config.); .scrbl (Linguist line shows it exists, but it is Racket Scribble documentation markup, a document format.); .svx (Linguist line shows it (mdsvex), but it is a Markdown-based markup document, excluded like .md and .html.); .meta4 (Linguist line and Metalink article: an XML download-description file, not a program, system or configuration file.); .diff (Harvested registry and Wikipedia list lines show it exists, but it is a text change listing fed to patch, not a program, script, installer, system or config file.); .ma (Its established use is Maya ASCII scene, a 3D format that is excluded; the Mathematica use in Linguist is marginal.); .puml (Linguist line shows it exists, but it is PlantUML diagram markup, a diagram/document format.); .vbhtml (Linguist line shows it exists, but it is a Razor web-page template, and web page formats count as documents.); .msg (Established use is the Outlook email message, a document format; the ROS message-definition use in Linguist is secondary.); .mmd (Linguist line shows it exists, but it is Mermaid diagram markup, a diagram/document format rather than a program or system file.)",
+   "verdict": "accept",
+   "when": "2026-12-25 13:18 UTC",
+   "why": "Adobe OpenType feature file, a source code file."
+  }
+ ],
+ ".flatpak": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (33 more, 5 more flagged); flagged (rejected): Intel HEX (The article confirms a format, but the entry is a format name, which the scope excludes; the valid answer would be an entry named .hex.); .mermaid (Linguist line shows it exists, but it is diagram markup, a document or graphics format rather than a program or config.); .scrbl (Linguist line shows it exists, but it is Racket Scribble documentation markup, a document format.); .svx (Linguist line shows it (mdsvex), but it is a Markdown-based markup document, excluded like .md and .html.); .meta4 (Linguist line and Metalink article: an XML download-description file, not a program, system or configuration file.); .diff (Harvested registry and Wikipedia list lines show it exists, but it is a text change listing fed to patch, not a program, script, installer, system or config file.); .ma (Its established use is Maya ASCII scene, a 3D format that is excluded; the Mathematica use in Linguist is marginal.); .puml (Linguist line shows it exists, but it is PlantUML diagram markup, a diagram/document format.); .vbhtml (Linguist line shows it exists, but it is a Razor web-page template, and web page formats count as documents.); .msg (Established use is the Outlook email message, a document format; the ROS message-definition use in Linguist is secondary.); .mmd (Linguist line shows it exists, but it is Mermaid diagram markup, a diagram/document format rather than a program or system file.)",
+   "verdict": "accept",
+   "when": "2026-12-25 13:18 UTC",
+   "why": "Flatpak single-file bundle installer."
+  }
+ ],
+ ".framework": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (33 more, 5 more flagged); flagged (rejected): Intel HEX (The article confirms a format, but the entry is a format name, which the scope excludes; the valid answer would be an entry named .hex.); .mermaid (Linguist line shows it exists, but it is diagram markup, a document or graphics format rather than a program or config.); .scrbl (Linguist line shows it exists, but it is Racket Scribble documentation markup, a document format.); .svx (Linguist line shows it (mdsvex), but it is a Markdown-based markup document, excluded like .md and .html.); .meta4 (Linguist line and Metalink article: an XML download-description file, not a program, system or configuration file.); .diff (Harvested registry and Wikipedia list lines show it exists, but it is a text change listing fed to patch, not a program, script, installer, system or config file.); .ma (Its established use is Maya ASCII scene, a 3D format that is excluded; the Mathematica use in Linguist is marginal.); .puml (Linguist line shows it exists, but it is PlantUML diagram markup, a diagram/document format.); .vbhtml (Linguist line shows it exists, but it is a Razor web-page template, and web page formats count as documents.); .msg (Established use is the Outlook email message, a document format; the ROS message-definition use in Linguist is secondary.); .mmd (Linguist line shows it exists, but it is Mermaid diagram markup, a diagram/document format rather than a program or system file.)",
+   "verdict": "accept",
+   "when": "2026-12-25 13:18 UTC",
+   "why": "macOS framework bundle containing a library."
+  }
+ ],
+ ".gadget": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (33 more, 5 more flagged); flagged (rejected): Intel HEX (The article confirms a format, but the entry is a format name, which the scope excludes; the valid answer would be an entry named .hex.); .mermaid (Linguist line shows it exists, but it is diagram markup, a document or graphics format rather than a program or config.); .scrbl (Linguist line shows it exists, but it is Racket Scribble documentation markup, a document format.); .svx (Linguist line shows it (mdsvex), but it is a Markdown-based markup document, excluded like .md and .html.); .meta4 (Linguist line and Metalink article: an XML download-description file, not a program, system or configuration file.); .diff (Harvested registry and Wikipedia list lines show it exists, but it is a text change listing fed to patch, not a program, script, installer, system or config file.); .ma (Its established use is Maya ASCII scene, a 3D format that is excluded; the Mathematica use in Linguist is marginal.); .puml (Linguist line shows it exists, but it is PlantUML diagram markup, a diagram/document format.); .vbhtml (Linguist line shows it exists, but it is a Razor web-page template, and web page formats count as documents.); .msg (Established use is the Outlook email message, a document format; the ROS message-definition use in Linguist is secondary.); .mmd (Linguist line shows it exists, but it is Mermaid diagram markup, a diagram/document format rather than a program or system file.)",
+   "verdict": "accept",
+   "when": "2026-12-25 13:18 UTC",
+   "why": "Windows Sidebar gadget installer package."
+  }
+ ],
+ ".gem": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (33 more, 5 more flagged); flagged (rejected): Intel HEX (The article confirms a format, but the entry is a format name, which the scope excludes; the valid answer would be an entry named .hex.); .mermaid (Linguist line shows it exists, but it is diagram markup, a document or graphics format rather than a program or config.); .scrbl (Linguist line shows it exists, but it is Racket Scribble documentation markup, a document format.); .svx (Linguist line shows it (mdsvex), but it is a Markdown-based markup document, excluded like .md and .html.); .meta4 (Linguist line and Metalink article: an XML download-description file, not a program, system or configuration file.); .diff (Harvested registry and Wikipedia list lines show it exists, but it is a text change listing fed to patch, not a program, script, installer, system or config file.); .ma (Its established use is Maya ASCII scene, a 3D format that is excluded; the Mathematica use in Linguist is marginal.); .puml (Linguist line shows it exists, but it is PlantUML diagram markup, a diagram/document format.); .vbhtml (Linguist line shows it exists, but it is a Razor web-page template, and web page formats count as documents.); .msg (Established use is the Outlook email message, a document format; the ROS message-definition use in Linguist is secondary.); .mmd (Linguist line shows it exists, but it is Mermaid diagram markup, a diagram/document format rather than a program or system file.)",
+   "verdict": "accept",
+   "when": "2026-12-25 13:18 UTC",
+   "why": "RubyGems package."
+  }
+ ],
+ ".iuml": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (33 more, 5 more flagged); flagged (rejected): Intel HEX (The article confirms a format, but the entry is a format name, which the scope excludes; the valid answer would be an entry named .hex.); .mermaid (Linguist line shows it exists, but it is diagram markup, a document or graphics format rather than a program or config.); .scrbl (Linguist line shows it exists, but it is Racket Scribble documentation markup, a document format.); .svx (Linguist line shows it (mdsvex), but it is a Markdown-based markup document, excluded like .md and .html.); .meta4 (Linguist line and Metalink article: an XML download-description file, not a program, system or configuration file.); .diff (Harvested registry and Wikipedia list lines show it exists, but it is a text change listing fed to patch, not a program, script, installer, system or config file.); .ma (Its established use is Maya ASCII scene, a 3D format that is excluded; the Mathematica use in Linguist is marginal.); .puml (Linguist line shows it exists, but it is PlantUML diagram markup, a diagram/document format.); .vbhtml (Linguist line shows it exists, but it is a Razor web-page template, and web page formats count as documents.); .msg (Established use is the Outlook email message, a document format; the ROS message-definition use in Linguist is secondary.); .mmd (Linguist line shows it exists, but it is Mermaid diagram markup, a diagram/document format rather than a program or system file.)",
+   "verdict": "accept",
+   "when": "2026-12-25 13:18 UTC",
+   "why": "PlantUML include source file."
+  }
+ ],
+ ".jse": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (33 more, 5 more flagged); flagged (rejected): Intel HEX (The article confirms a format, but the entry is a format name, which the scope excludes; the valid answer would be an entry named .hex.); .mermaid (Linguist line shows it exists, but it is diagram markup, a document or graphics format rather than a program or config.); .scrbl (Linguist line shows it exists, but it is Racket Scribble documentation markup, a document format.); .svx (Linguist line shows it (mdsvex), but it is a Markdown-based markup document, excluded like .md and .html.); .meta4 (Linguist line and Metalink article: an XML download-description file, not a program, system or configuration file.); .diff (Harvested registry and Wikipedia list lines show it exists, but it is a text change listing fed to patch, not a program, script, installer, system or config file.); .ma (Its established use is Maya ASCII scene, a 3D format that is excluded; the Mathematica use in Linguist is marginal.); .puml (Linguist line shows it exists, but it is PlantUML diagram markup, a diagram/document format.); .vbhtml (Linguist line shows it exists, but it is a Razor web-page template, and web page formats count as documents.); .msg (Established use is the Outlook email message, a document format; the ROS message-definition use in Linguist is secondary.); .mmd (Linguist line shows it exists, but it is Mermaid diagram markup, a diagram/document format rather than a program or system file.)",
+   "verdict": "accept",
+   "when": "2026-12-25 13:18 UTC",
+   "why": "Encoded JScript script file."
+  }
+ ],
+ ".lock": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (33 more, 5 more flagged); flagged (rejected): Intel HEX (The article confirms a format, but the entry is a format name, which the scope excludes; the valid answer would be an entry named .hex.); .mermaid (Linguist line shows it exists, but it is diagram markup, a document or graphics format rather than a program or config.); .scrbl (Linguist line shows it exists, but it is Racket Scribble documentation markup, a document format.); .svx (Linguist line shows it (mdsvex), but it is a Markdown-based markup document, excluded like .md and .html.); .meta4 (Linguist line and Metalink article: an XML download-description file, not a program, system or configuration file.); .diff (Harvested registry and Wikipedia list lines show it exists, but it is a text change listing fed to patch, not a program, script, installer, system or config file.); .ma (Its established use is Maya ASCII scene, a 3D format that is excluded; the Mathematica use in Linguist is marginal.); .puml (Linguist line shows it exists, but it is PlantUML diagram markup, a diagram/document format.); .vbhtml (Linguist line shows it exists, but it is a Razor web-page template, and web page formats count as documents.); .msg (Established use is the Outlook email message, a document format; the ROS message-definition use in Linguist is secondary.); .mmd (Linguist line shows it exists, but it is Mermaid diagram markup, a diagram/document format rather than a program or system file.)",
+   "verdict": "accept",
+   "when": "2026-12-25 13:18 UTC",
+   "why": "Lock files used by programs and package managers."
+  }
+ ],
+ ".ma": [
+  {
+   "first_why": "Maya ASCII is a 3D scene; other uses unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (33 more, 5 more flagged); flagged (rejected): Intel HEX (The article confirms a format, but the entry is a format name, which the scope excludes; the valid answer would be an entry named .hex.); .mermaid (Linguist line shows it exists, but it is diagram markup, a document or graphics format rather than a program or config.); .scrbl (Linguist line shows it exists, but it is Racket Scribble documentation markup, a document format.); .svx (Linguist line shows it (mdsvex), but it is a Markdown-based markup document, excluded like .md and .html.); .meta4 (Linguist line and Metalink article: an XML download-description file, not a program, system or configuration file.); .diff (Harvested registry and Wikipedia list lines show it exists, but it is a text change listing fed to patch, not a program, script, installer, system or config file.); .ma (Its established use is Maya ASCII scene, a 3D format that is excluded; the Mathematica use in Linguist is marginal.); .puml (Linguist line shows it exists, but it is PlantUML diagram markup, a diagram/document format.); .vbhtml (Linguist line shows it exists, but it is a Razor web-page template, and web page formats count as documents.); .msg (Established use is the Outlook email message, a document format; the ROS message-definition use in Linguist is secondary.); .mmd (Linguist line shows it exists, but it is Mermaid diagram markup, a diagram/document format rather than a program or system file.)",
+   "verdict": "reject",
+   "when": "2026-12-25 13:18 UTC",
+   "why": "the precision check: Its established use is Maya ASCII scene, a 3D format that is excluded; the Mathematica use in Linguist is marginal."
+  }
+ ],
+ ".mdpolicy": [
+  {
+   "first_why": "Obscure policy file; exact use uncertain.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (33 more, 5 more flagged); flagged (rejected): Intel HEX (The article confirms a format, but the entry is a format name, which the scope excludes; the valid answer would be an entry named .hex.); .mermaid (Linguist line shows it exists, but it is diagram markup, a document or graphics format rather than a program or config.); .scrbl (Linguist line shows it exists, but it is Racket Scribble documentation markup, a document format.); .svx (Linguist line shows it (mdsvex), but it is a Markdown-based markup document, excluded like .md and .html.); .meta4 (Linguist line and Metalink article: an XML download-description file, not a program, system or configuration file.); .diff (Harvested registry and Wikipedia list lines show it exists, but it is a text change listing fed to patch, not a program, script, installer, system or config file.); .ma (Its established use is Maya ASCII scene, a 3D format that is excluded; the Mathematica use in Linguist is marginal.); .puml (Linguist line shows it exists, but it is PlantUML diagram markup, a diagram/document format.); .vbhtml (Linguist line shows it exists, but it is a Razor web-page template, and web page formats count as documents.); .msg (Established use is the Outlook email message, a document format; the ROS message-definition use in Linguist is secondary.); .mmd (Linguist line shows it exists, but it is Mermaid diagram markup, a diagram/document format rather than a program or system file.)",
+   "verdict": "accept",
+   "when": "2026-12-25 13:18 UTC",
+   "why": "XML policy definition file in Linguist; fits configuration files."
+  }
+ ],
+ ".mermaid": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (33 more, 5 more flagged); flagged (rejected): Intel HEX (The article confirms a format, but the entry is a format name, which the scope excludes; the valid answer would be an entry named .hex.); .mermaid (Linguist line shows it exists, but it is diagram markup, a document or graphics format rather than a program or config.); .scrbl (Linguist line shows it exists, but it is Racket Scribble documentation markup, a document format.); .svx (Linguist line shows it (mdsvex), but it is a Markdown-based markup document, excluded like .md and .html.); .meta4 (Linguist line and Metalink article: an XML download-description file, not a program, system or configuration file.); .diff (Harvested registry and Wikipedia list lines show it exists, but it is a text change listing fed to patch, not a program, script, installer, system or config file.); .ma (Its established use is Maya ASCII scene, a 3D format that is excluded; the Mathematica use in Linguist is marginal.); .puml (Linguist line shows it exists, but it is PlantUML diagram markup, a diagram/document format.); .vbhtml (Linguist line shows it exists, but it is a Razor web-page template, and web page formats count as documents.); .msg (Established use is the Outlook email message, a document format; the ROS message-definition use in Linguist is secondary.); .mmd (Linguist line shows it exists, but it is Mermaid diagram markup, a diagram/document format rather than a program or system file.)",
+   "verdict": "reject",
+   "when": "2026-12-25 13:18 UTC",
+   "why": "the precision check: Linguist line shows it exists, but it is diagram markup, a document or graphics format rather than a program or config."
+  }
+ ],
+ ".meta4": [
+  {
+   "first_why": "Metalink download description; kind unclear under scope.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (33 more, 5 more flagged); flagged (rejected): Intel HEX (The article confirms a format, but the entry is a format name, which the scope excludes; the valid answer would be an entry named .hex.); .mermaid (Linguist line shows it exists, but it is diagram markup, a document or graphics format rather than a program or config.); .scrbl (Linguist line shows it exists, but it is Racket Scribble documentation markup, a document format.); .svx (Linguist line shows it (mdsvex), but it is a Markdown-based markup document, excluded like .md and .html.); .meta4 (Linguist line and Metalink article: an XML download-description file, not a program, system or configuration file.); .diff (Harvested registry and Wikipedia list lines show it exists, but it is a text change listing fed to patch, not a program, script, installer, system or config file.); .ma (Its established use is Maya ASCII scene, a 3D format that is excluded; the Mathematica use in Linguist is marginal.); .puml (Linguist line shows it exists, but it is PlantUML diagram markup, a diagram/document format.); .vbhtml (Linguist line shows it exists, but it is a Razor web-page template, and web page formats count as documents.); .msg (Established use is the Outlook email message, a document format; the ROS message-definition use in Linguist is secondary.); .mmd (Linguist line shows it exists, but it is Mermaid diagram markup, a diagram/document format rather than a program or system file.)",
+   "verdict": "reject",
+   "when": "2026-12-25 13:18 UTC",
+   "why": "the precision check: Linguist line and Metalink article: an XML download-description file, not a program, system or configuration file."
+  }
+ ],
+ ".mmd": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (33 more, 5 more flagged); flagged (rejected): Intel HEX (The article confirms a format, but the entry is a format name, which the scope excludes; the valid answer would be an entry named .hex.); .mermaid (Linguist line shows it exists, but it is diagram markup, a document or graphics format rather than a program or config.); .scrbl (Linguist line shows it exists, but it is Racket Scribble documentation markup, a document format.); .svx (Linguist line shows it (mdsvex), but it is a Markdown-based markup document, excluded like .md and .html.); .meta4 (Linguist line and Metalink article: an XML download-description file, not a program, system or configuration file.); .diff (Harvested registry and Wikipedia list lines show it exists, but it is a text change listing fed to patch, not a program, script, installer, system or config file.); .ma (Its established use is Maya ASCII scene, a 3D format that is excluded; the Mathematica use in Linguist is marginal.); .puml (Linguist line shows it exists, but it is PlantUML diagram markup, a diagram/document format.); .vbhtml (Linguist line shows it exists, but it is a Razor web-page template, and web page formats count as documents.); .msg (Established use is the Outlook email message, a document format; the ROS message-definition use in Linguist is secondary.); .mmd (Linguist line shows it exists, but it is Mermaid diagram markup, a diagram/document format rather than a program or system file.)",
+   "verdict": "reject",
+   "when": "2026-12-25 13:18 UTC",
+   "why": "the precision check: Linguist line shows it exists, but it is Mermaid diagram markup, a diagram/document format rather than a program or system file."
+  }
+ ],
+ ".mpkg": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (33 more, 5 more flagged); flagged (rejected): Intel HEX (The article confirms a format, but the entry is a format name, which the scope excludes; the valid answer would be an entry named .hex.); .mermaid (Linguist line shows it exists, but it is diagram markup, a document or graphics format rather than a program or config.); .scrbl (Linguist line shows it exists, but it is Racket Scribble documentation markup, a document format.); .svx (Linguist line shows it (mdsvex), but it is a Markdown-based markup document, excluded like .md and .html.); .meta4 (Linguist line and Metalink article: an XML download-description file, not a program, system or configuration file.); .diff (Harvested registry and Wikipedia list lines show it exists, but it is a text change listing fed to patch, not a program, script, installer, system or config file.); .ma (Its established use is Maya ASCII scene, a 3D format that is excluded; the Mathematica use in Linguist is marginal.); .puml (Linguist line shows it exists, but it is PlantUML diagram markup, a diagram/document format.); .vbhtml (Linguist line shows it exists, but it is a Razor web-page template, and web page formats count as documents.); .msg (Established use is the Outlook email message, a document format; the ROS message-definition use in Linguist is secondary.); .mmd (Linguist line shows it exists, but it is Mermaid diagram markup, a diagram/document format rather than a program or system file.)",
+   "verdict": "accept",
+   "when": "2026-12-25 13:18 UTC",
+   "why": "macOS installer meta-package."
+  }
+ ],
+ ".msg": [
+  {
+   "first_why": "Outlook message document or ROS message definition source.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (33 more, 5 more flagged); flagged (rejected): Intel HEX (The article confirms a format, but the entry is a format name, which the scope excludes; the valid answer would be an entry named .hex.); .mermaid (Linguist line shows it exists, but it is diagram markup, a document or graphics format rather than a program or config.); .scrbl (Linguist line shows it exists, but it is Racket Scribble documentation markup, a document format.); .svx (Linguist line shows it (mdsvex), but it is a Markdown-based markup document, excluded like .md and .html.); .meta4 (Linguist line and Metalink article: an XML download-description file, not a program, system or configuration file.); .diff (Harvested registry and Wikipedia list lines show it exists, but it is a text change listing fed to patch, not a program, script, installer, system or config file.); .ma (Its established use is Maya ASCII scene, a 3D format that is excluded; the Mathematica use in Linguist is marginal.); .puml (Linguist line shows it exists, but it is PlantUML diagram markup, a diagram/document format.); .vbhtml (Linguist line shows it exists, but it is a Razor web-page template, and web page formats count as documents.); .msg (Established use is the Outlook email message, a document format; the ROS message-definition use in Linguist is secondary.); .mmd (Linguist line shows it exists, but it is Mermaid diagram markup, a diagram/document format rather than a program or system file.)",
+   "verdict": "reject",
+   "when": "2026-12-25 13:18 UTC",
+   "why": "the precision check: Established use is the Outlook email message, a document format; the ROS message-definition use in Linguist is secondary."
+  }
+ ],
+ ".nrg": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (33 more, 5 more flagged); flagged (rejected): Intel HEX (The article confirms a format, but the entry is a format name, which the scope excludes; the valid answer would be an entry named .hex.); .mermaid (Linguist line shows it exists, but it is diagram markup, a document or graphics format rather than a program or config.); .scrbl (Linguist line shows it exists, but it is Racket Scribble documentation markup, a document format.); .svx (Linguist line shows it (mdsvex), but it is a Markdown-based markup document, excluded like .md and .html.); .meta4 (Linguist line and Metalink article: an XML download-description file, not a program, system or configuration file.); .diff (Harvested registry and Wikipedia list lines show it exists, but it is a text change listing fed to patch, not a program, script, installer, system or config file.); .ma (Its established use is Maya ASCII scene, a 3D format that is excluded; the Mathematica use in Linguist is marginal.); .puml (Linguist line shows it exists, but it is PlantUML diagram markup, a diagram/document format.); .vbhtml (Linguist line shows it exists, but it is a Razor web-page template, and web page formats count as documents.); .msg (Established use is the Outlook email message, a document format; the ROS message-definition use in Linguist is secondary.); .mmd (Linguist line shows it exists, but it is Mermaid diagram markup, a diagram/document format rather than a program or system file.)",
+   "verdict": "accept",
+   "when": "2026-12-25 13:18 UTC",
+   "why": "Nero disc image."
+  }
+ ],
+ ".numpy": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (33 more, 5 more flagged); flagged (rejected): Intel HEX (The article confirms a format, but the entry is a format name, which the scope excludes; the valid answer would be an entry named .hex.); .mermaid (Linguist line shows it exists, but it is diagram markup, a document or graphics format rather than a program or config.); .scrbl (Linguist line shows it exists, but it is Racket Scribble documentation markup, a document format.); .svx (Linguist line shows it (mdsvex), but it is a Markdown-based markup document, excluded like .md and .html.); .meta4 (Linguist line and Metalink article: an XML download-description file, not a program, system or configuration file.); .diff (Harvested registry and Wikipedia list lines show it exists, but it is a text change listing fed to patch, not a program, script, installer, system or config file.); .ma (Its established use is Maya ASCII scene, a 3D format that is excluded; the Mathematica use in Linguist is marginal.); .puml (Linguist line shows it exists, but it is PlantUML diagram markup, a diagram/document format.); .vbhtml (Linguist line shows it exists, but it is a Razor web-page template, and web page formats count as documents.); .msg (Established use is the Outlook email message, a document format; the ROS message-definition use in Linguist is secondary.); .mmd (Linguist line shows it exists, but it is Mermaid diagram markup, a diagram/document format rather than a program or system file.)",
+   "verdict": "accept",
+   "when": "2026-12-25 13:18 UTC",
+   "why": "NumPy-flavoured Python source extension registered in Linguist."
+  }
+ ],
+ ".numpyw": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (33 more, 5 more flagged); flagged (rejected): Intel HEX (The article confirms a format, but the entry is a format name, which the scope excludes; the valid answer would be an entry named .hex.); .mermaid (Linguist line shows it exists, but it is diagram markup, a document or graphics format rather than a program or config.); .scrbl (Linguist line shows it exists, but it is Racket Scribble documentation markup, a document format.); .svx (Linguist line shows it (mdsvex), but it is a Markdown-based markup document, excluded like .md and .html.); .meta4 (Linguist line and Metalink article: an XML download-description file, not a program, system or configuration file.); .diff (Harvested registry and Wikipedia list lines show it exists, but it is a text change listing fed to patch, not a program, script, installer, system or config file.); .ma (Its established use is Maya ASCII scene, a 3D format that is excluded; the Mathematica use in Linguist is marginal.); .puml (Linguist line shows it exists, but it is PlantUML diagram markup, a diagram/document format.); .vbhtml (Linguist line shows it exists, but it is a Razor web-page template, and web page formats count as documents.); .msg (Established use is the Outlook email message, a document format; the ROS message-definition use in Linguist is secondary.); .mmd (Linguist line shows it exists, but it is Mermaid diagram markup, a diagram/document format rather than a program or system file.)",
+   "verdict": "accept",
+   "when": "2026-12-25 13:18 UTC",
+   "why": "NumPy windowed Python script extension registered in Linguist."
+  }
+ ],
+ ".numsc": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (33 more, 5 more flagged); flagged (rejected): Intel HEX (The article confirms a format, but the entry is a format name, which the scope excludes; the valid answer would be an entry named .hex.); .mermaid (Linguist line shows it exists, but it is diagram markup, a document or graphics format rather than a program or config.); .scrbl (Linguist line shows it exists, but it is Racket Scribble documentation markup, a document format.); .svx (Linguist line shows it (mdsvex), but it is a Markdown-based markup document, excluded like .md and .html.); .meta4 (Linguist line and Metalink article: an XML download-description file, not a program, system or configuration file.); .diff (Harvested registry and Wikipedia list lines show it exists, but it is a text change listing fed to patch, not a program, script, installer, system or config file.); .ma (Its established use is Maya ASCII scene, a 3D format that is excluded; the Mathematica use in Linguist is marginal.); .puml (Linguist line shows it exists, but it is PlantUML diagram markup, a diagram/document format.); .vbhtml (Linguist line shows it exists, but it is a Razor web-page template, and web page formats count as documents.); .msg (Established use is the Outlook email message, a document format; the ROS message-definition use in Linguist is secondary.); .mmd (Linguist line shows it exists, but it is Mermaid diagram markup, a diagram/document format rather than a program or system file.)",
+   "verdict": "accept",
+   "when": "2026-12-25 13:18 UTC",
+   "why": "NumPy-related source extension registered in Linguist."
+  }
+ ],
+ ".nupkg": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (33 more, 5 more flagged); flagged (rejected): Intel HEX (The article confirms a format, but the entry is a format name, which the scope excludes; the valid answer would be an entry named .hex.); .mermaid (Linguist line shows it exists, but it is diagram markup, a document or graphics format rather than a program or config.); .scrbl (Linguist line shows it exists, but it is Racket Scribble documentation markup, a document format.); .svx (Linguist line shows it (mdsvex), but it is a Markdown-based markup document, excluded like .md and .html.); .meta4 (Linguist line and Metalink article: an XML download-description file, not a program, system or configuration file.); .diff (Harvested registry and Wikipedia list lines show it exists, but it is a text change listing fed to patch, not a program, script, installer, system or config file.); .ma (Its established use is Maya ASCII scene, a 3D format that is excluded; the Mathematica use in Linguist is marginal.); .puml (Linguist line shows it exists, but it is PlantUML diagram markup, a diagram/document format.); .vbhtml (Linguist line shows it exists, but it is a Razor web-page template, and web page formats count as documents.); .msg (Established use is the Outlook email message, a document format; the ROS message-definition use in Linguist is secondary.); .mmd (Linguist line shows it exists, but it is Mermaid diagram markup, a diagram/document format rather than a program or system file.)",
+   "verdict": "accept",
+   "when": "2026-12-25 13:18 UTC",
+   "why": "NuGet package for libraries."
+  }
+ ],
+ ".ova": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (33 more, 5 more flagged); flagged (rejected): Intel HEX (The article confirms a format, but the entry is a format name, which the scope excludes; the valid answer would be an entry named .hex.); .mermaid (Linguist line shows it exists, but it is diagram markup, a document or graphics format rather than a program or config.); .scrbl (Linguist line shows it exists, but it is Racket Scribble documentation markup, a document format.); .svx (Linguist line shows it (mdsvex), but it is a Markdown-based markup document, excluded like .md and .html.); .meta4 (Linguist line and Metalink article: an XML download-description file, not a program, system or configuration file.); .diff (Harvested registry and Wikipedia list lines show it exists, but it is a text change listing fed to patch, not a program, script, installer, system or config file.); .ma (Its established use is Maya ASCII scene, a 3D format that is excluded; the Mathematica use in Linguist is marginal.); .puml (Linguist line shows it exists, but it is PlantUML diagram markup, a diagram/document format.); .vbhtml (Linguist line shows it exists, but it is a Razor web-page template, and web page formats count as documents.); .msg (Established use is the Outlook email message, a document format; the ROS message-definition use in Linguist is secondary.); .mmd (Linguist line shows it exists, but it is Mermaid diagram markup, a diagram/document format rather than a program or system file.)",
+   "verdict": "accept",
+   "when": "2026-12-25 13:18 UTC",
+   "why": "Open Virtual Appliance, packaged virtual machine disk image."
+  }
+ ],
+ ".ovf": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (33 more, 5 more flagged); flagged (rejected): Intel HEX (The article confirms a format, but the entry is a format name, which the scope excludes; the valid answer would be an entry named .hex.); .mermaid (Linguist line shows it exists, but it is diagram markup, a document or graphics format rather than a program or config.); .scrbl (Linguist line shows it exists, but it is Racket Scribble documentation markup, a document format.); .svx (Linguist line shows it (mdsvex), but it is a Markdown-based markup document, excluded like .md and .html.); .meta4 (Linguist line and Metalink article: an XML download-description file, not a program, system or configuration file.); .diff (Harvested registry and Wikipedia list lines show it exists, but it is a text change listing fed to patch, not a program, script, installer, system or config file.); .ma (Its established use is Maya ASCII scene, a 3D format that is excluded; the Mathematica use in Linguist is marginal.); .puml (Linguist line shows it exists, but it is PlantUML diagram markup, a diagram/document format.); .vbhtml (Linguist line shows it exists, but it is a Razor web-page template, and web page formats count as documents.); .msg (Established use is the Outlook email message, a document format; the ROS message-definition use in Linguist is secondary.); .mmd (Linguist line shows it exists, but it is Mermaid diagram markup, a diagram/document format rather than a program or system file.)",
+   "verdict": "accept",
+   "when": "2026-12-25 13:18 UTC",
+   "why": "Virtual machine descriptor, a system configuration file."
+  }
+ ],
+ ".patch": [
+  {
+   "first_why": "Patch files are text data; program or script status is debatable.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (33 more, 5 more flagged); flagged (rejected): Intel HEX (The article confirms a format, but the entry is a format name, which the scope excludes; the valid answer would be an entry named .hex.); .mermaid (Linguist line shows it exists, but it is diagram markup, a document or graphics format rather than a program or config.); .scrbl (Linguist line shows it exists, but it is Racket Scribble documentation markup, a document format.); .svx (Linguist line shows it (mdsvex), but it is a Markdown-based markup document, excluded like .md and .html.); .meta4 (Linguist line and Metalink article: an XML download-description file, not a program, system or configuration file.); .diff (Harvested registry and Wikipedia list lines show it exists, but it is a text change listing fed to patch, not a program, script, installer, system or config file.); .ma (Its established use is Maya ASCII scene, a 3D format that is excluded; the Mathematica use in Linguist is marginal.); .puml (Linguist line shows it exists, but it is PlantUML diagram markup, a diagram/document format.); .vbhtml (Linguist line shows it exists, but it is a Razor web-page template, and web page formats count as documents.); .msg (Established use is the Outlook email message, a document format; the ROS message-definition use in Linguist is secondary.); .mmd (Linguist line shows it exists, but it is Mermaid diagram markup, a diagram/document format rather than a program or system file.)",
+   "verdict": "accept",
+   "when": "2026-12-25 13:18 UTC",
+   "why": "Established source patch extension; input script for the patch command."
+  }
+ ],
+ ".pgm": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (33 more, 5 more flagged); flagged (rejected): Intel HEX (The article confirms a format, but the entry is a format name, which the scope excludes; the valid answer would be an entry named .hex.); .mermaid (Linguist line shows it exists, but it is diagram markup, a document or graphics format rather than a program or config.); .scrbl (Linguist line shows it exists, but it is Racket Scribble documentation markup, a document format.); .svx (Linguist line shows it (mdsvex), but it is a Markdown-based markup document, excluded like .md and .html.); .meta4 (Linguist line and Metalink article: an XML download-description file, not a program, system or configuration file.); .diff (Harvested registry and Wikipedia list lines show it exists, but it is a text change listing fed to patch, not a program, script, installer, system or config file.); .ma (Its established use is Maya ASCII scene, a 3D format that is excluded; the Mathematica use in Linguist is marginal.); .puml (Linguist line shows it exists, but it is PlantUML diagram markup, a diagram/document format.); .vbhtml (Linguist line shows it exists, but it is a Razor web-page template, and web page formats count as documents.); .msg (Established use is the Outlook email message, a document format; the ROS message-definition use in Linguist is secondary.); .mmd (Linguist line shows it exists, but it is Mermaid diagram markup, a diagram/document format rather than a program or system file.)",
+   "verdict": "reject",
+   "when": "2026-12-25 13:18 UTC",
+   "why": "Netpbm grayscale image format."
+  }
+ ],
+ ".plantuml": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (33 more, 5 more flagged); flagged (rejected): Intel HEX (The article confirms a format, but the entry is a format name, which the scope excludes; the valid answer would be an entry named .hex.); .mermaid (Linguist line shows it exists, but it is diagram markup, a document or graphics format rather than a program or config.); .scrbl (Linguist line shows it exists, but it is Racket Scribble documentation markup, a document format.); .svx (Linguist line shows it (mdsvex), but it is a Markdown-based markup document, excluded like .md and .html.); .meta4 (Linguist line and Metalink article: an XML download-description file, not a program, system or configuration file.); .diff (Harvested registry and Wikipedia list lines show it exists, but it is a text change listing fed to patch, not a program, script, installer, system or config file.); .ma (Its established use is Maya ASCII scene, a 3D format that is excluded; the Mathematica use in Linguist is marginal.); .puml (Linguist line shows it exists, but it is PlantUML diagram markup, a diagram/document format.); .vbhtml (Linguist line shows it exists, but it is a Razor web-page template, and web page formats count as documents.); .msg (Established use is the Outlook email message, a document format; the ROS message-definition use in Linguist is secondary.); .mmd (Linguist line shows it exists, but it is Mermaid diagram markup, a diagram/document format rather than a program or system file.)",
+   "verdict": "accept",
+   "when": "2026-12-25 13:18 UTC",
+   "why": "PlantUML diagram source file."
+  }
+ ],
+ ".puml": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (33 more, 5 more flagged); flagged (rejected): Intel HEX (The article confirms a format, but the entry is a format name, which the scope excludes; the valid answer would be an entry named .hex.); .mermaid (Linguist line shows it exists, but it is diagram markup, a document or graphics format rather than a program or config.); .scrbl (Linguist line shows it exists, but it is Racket Scribble documentation markup, a document format.); .svx (Linguist line shows it (mdsvex), but it is a Markdown-based markup document, excluded like .md and .html.); .meta4 (Linguist line and Metalink article: an XML download-description file, not a program, system or configuration file.); .diff (Harvested registry and Wikipedia list lines show it exists, but it is a text change listing fed to patch, not a program, script, installer, system or config file.); .ma (Its established use is Maya ASCII scene, a 3D format that is excluded; the Mathematica use in Linguist is marginal.); .puml (Linguist line shows it exists, but it is PlantUML diagram markup, a diagram/document format.); .vbhtml (Linguist line shows it exists, but it is a Razor web-page template, and web page formats count as documents.); .msg (Established use is the Outlook email message, a document format; the ROS message-definition use in Linguist is secondary.); .mmd (Linguist line shows it exists, but it is Mermaid diagram markup, a diagram/document format rather than a program or system file.)",
+   "verdict": "reject",
+   "when": "2026-12-25 13:18 UTC",
+   "why": "the precision check: Linguist line shows it exists, but it is PlantUML diagram markup, a diagram/document format."
+  }
+ ],
+ ".pytb": [
+  {
+   "first_why": "Python traceback text, essentially log output.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (33 more, 5 more flagged); flagged (rejected): Intel HEX (The article confirms a format, but the entry is a format name, which the scope excludes; the valid answer would be an entry named .hex.); .mermaid (Linguist line shows it exists, but it is diagram markup, a document or graphics format rather than a program or config.); .scrbl (Linguist line shows it exists, but it is Racket Scribble documentation markup, a document format.); .svx (Linguist line shows it (mdsvex), but it is a Markdown-based markup document, excluded like .md and .html.); .meta4 (Linguist line and Metalink article: an XML download-description file, not a program, system or configuration file.); .diff (Harvested registry and Wikipedia list lines show it exists, but it is a text change listing fed to patch, not a program, script, installer, system or config file.); .ma (Its established use is Maya ASCII scene, a 3D format that is excluded; the Mathematica use in Linguist is marginal.); .puml (Linguist line shows it exists, but it is PlantUML diagram markup, a diagram/document format.); .vbhtml (Linguist line shows it exists, but it is a Razor web-page template, and web page formats count as documents.); .msg (Established use is the Outlook email message, a document format; the ROS message-definition use in Linguist is secondary.); .mmd (Linguist line shows it exists, but it is Mermaid diagram markup, a diagram/document format rather than a program or system file.)",
+   "verdict": "accept",
+   "when": "2026-12-25 13:18 UTC",
+   "why": "Python traceback output in Linguist; log-type file like .log and .dmp."
+  }
+ ],
+ ".reek": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (33 more, 5 more flagged); flagged (rejected): Intel HEX (The article confirms a format, but the entry is a format name, which the scope excludes; the valid answer would be an entry named .hex.); .mermaid (Linguist line shows it exists, but it is diagram markup, a document or graphics format rather than a program or config.); .scrbl (Linguist line shows it exists, but it is Racket Scribble documentation markup, a document format.); .svx (Linguist line shows it (mdsvex), but it is a Markdown-based markup document, excluded like .md and .html.); .meta4 (Linguist line and Metalink article: an XML download-description file, not a program, system or configuration file.); .diff (Harvested registry and Wikipedia list lines show it exists, but it is a text change listing fed to patch, not a program, script, installer, system or config file.); .ma (Its established use is Maya ASCII scene, a 3D format that is excluded; the Mathematica use in Linguist is marginal.); .puml (Linguist line shows it exists, but it is PlantUML diagram markup, a diagram/document format.); .vbhtml (Linguist line shows it exists, but it is a Razor web-page template, and web page formats count as documents.); .msg (Established use is the Outlook email message, a document format; the ROS message-definition use in Linguist is secondary.); .mmd (Linguist line shows it exists, but it is Mermaid diagram markup, a diagram/document format rather than a program or system file.)",
+   "verdict": "accept",
+   "when": "2026-12-25 13:18 UTC",
+   "why": "Reek code smell detector configuration file."
+  }
+ ],
+ ".rlib": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (33 more, 5 more flagged); flagged (rejected): Intel HEX (The article confirms a format, but the entry is a format name, which the scope excludes; the valid answer would be an entry named .hex.); .mermaid (Linguist line shows it exists, but it is diagram markup, a document or graphics format rather than a program or config.); .scrbl (Linguist line shows it exists, but it is Racket Scribble documentation markup, a document format.); .svx (Linguist line shows it (mdsvex), but it is a Markdown-based markup document, excluded like .md and .html.); .meta4 (Linguist line and Metalink article: an XML download-description file, not a program, system or configuration file.); .diff (Harvested registry and Wikipedia list lines show it exists, but it is a text change listing fed to patch, not a program, script, installer, system or config file.); .ma (Its established use is Maya ASCII scene, a 3D format that is excluded; the Mathematica use in Linguist is marginal.); .puml (Linguist line shows it exists, but it is PlantUML diagram markup, a diagram/document format.); .vbhtml (Linguist line shows it exists, but it is a Razor web-page template, and web page formats count as documents.); .msg (Established use is the Outlook email message, a document format; the ROS message-definition use in Linguist is secondary.); .mmd (Linguist line shows it exists, but it is Mermaid diagram markup, a diagram/document format rather than a program or system file.)",
+   "verdict": "accept",
+   "when": "2026-12-25 13:18 UTC",
+   "why": "Rust static library format."
+  }
+ ],
+ ".scrbl": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (33 more, 5 more flagged); flagged (rejected): Intel HEX (The article confirms a format, but the entry is a format name, which the scope excludes; the valid answer would be an entry named .hex.); .mermaid (Linguist line shows it exists, but it is diagram markup, a document or graphics format rather than a program or config.); .scrbl (Linguist line shows it exists, but it is Racket Scribble documentation markup, a document format.); .svx (Linguist line shows it (mdsvex), but it is a Markdown-based markup document, excluded like .md and .html.); .meta4 (Linguist line and Metalink article: an XML download-description file, not a program, system or configuration file.); .diff (Harvested registry and Wikipedia list lines show it exists, but it is a text change listing fed to patch, not a program, script, installer, system or config file.); .ma (Its established use is Maya ASCII scene, a 3D format that is excluded; the Mathematica use in Linguist is marginal.); .puml (Linguist line shows it exists, but it is PlantUML diagram markup, a diagram/document format.); .vbhtml (Linguist line shows it exists, but it is a Razor web-page template, and web page formats count as documents.); .msg (Established use is the Outlook email message, a document format; the ROS message-definition use in Linguist is secondary.); .mmd (Linguist line shows it exists, but it is Mermaid diagram markup, a diagram/document format rather than a program or system file.)",
+   "verdict": "reject",
+   "when": "2026-12-25 13:18 UTC",
+   "why": "the precision check: Linguist line shows it exists, but it is Racket Scribble documentation markup, a document format."
+  }
+ ],
+ ".sick": [
+  {
+   "first_why": "No established use known.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (33 more, 5 more flagged); flagged (rejected): Intel HEX (The article confirms a format, but the entry is a format name, which the scope excludes; the valid answer would be an entry named .hex.); .mermaid (Linguist line shows it exists, but it is diagram markup, a document or graphics format rather than a program or config.); .scrbl (Linguist line shows it exists, but it is Racket Scribble documentation markup, a document format.); .svx (Linguist line shows it (mdsvex), but it is a Markdown-based markup document, excluded like .md and .html.); .meta4 (Linguist line and Metalink article: an XML download-description file, not a program, system or configuration file.); .diff (Harvested registry and Wikipedia list lines show it exists, but it is a text change listing fed to patch, not a program, script, installer, system or config file.); .ma (Its established use is Maya ASCII scene, a 3D format that is excluded; the Mathematica use in Linguist is marginal.); .puml (Linguist line shows it exists, but it is PlantUML diagram markup, a diagram/document format.); .vbhtml (Linguist line shows it exists, but it is a Razor web-page template, and web page formats count as documents.); .msg (Established use is the Outlook email message, a document format; the ROS message-definition use in Linguist is secondary.); .mmd (Linguist line shows it exists, but it is Mermaid diagram markup, a diagram/document format rather than a program or system file.)",
+   "verdict": "unsure",
+   "when": "2026-12-25 13:18 UTC",
+   "why": "No known use, and no source or lookup behind it."
+  }
+ ],
+ ".svx": [
+  {
+   "first_why": "Svelte mdsvex markdown component, but also an audio format.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (33 more, 5 more flagged); flagged (rejected): Intel HEX (The article confirms a format, but the entry is a format name, which the scope excludes; the valid answer would be an entry named .hex.); .mermaid (Linguist line shows it exists, but it is diagram markup, a document or graphics format rather than a program or config.); .scrbl (Linguist line shows it exists, but it is Racket Scribble documentation markup, a document format.); .svx (Linguist line shows it (mdsvex), but it is a Markdown-based markup document, excluded like .md and .html.); .meta4 (Linguist line and Metalink article: an XML download-description file, not a program, system or configuration file.); .diff (Harvested registry and Wikipedia list lines show it exists, but it is a text change listing fed to patch, not a program, script, installer, system or config file.); .ma (Its established use is Maya ASCII scene, a 3D format that is excluded; the Mathematica use in Linguist is marginal.); .puml (Linguist line shows it exists, but it is PlantUML diagram markup, a diagram/document format.); .vbhtml (Linguist line shows it exists, but it is a Razor web-page template, and web page formats count as documents.); .msg (Established use is the Outlook email message, a document format; the ROS message-definition use in Linguist is secondary.); .mmd (Linguist line shows it exists, but it is Mermaid diagram markup, a diagram/document format rather than a program or system file.)",
+   "verdict": "reject",
+   "when": "2026-12-25 13:18 UTC",
+   "why": "the precision check: Linguist line shows it (mdsvex), but it is a Markdown-based markup document, excluded like .md and .html."
+  }
+ ],
+ ".toast": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (33 more, 5 more flagged); flagged (rejected): Intel HEX (The article confirms a format, but the entry is a format name, which the scope excludes; the valid answer would be an entry named .hex.); .mermaid (Linguist line shows it exists, but it is diagram markup, a document or graphics format rather than a program or config.); .scrbl (Linguist line shows it exists, but it is Racket Scribble documentation markup, a document format.); .svx (Linguist line shows it (mdsvex), but it is a Markdown-based markup document, excluded like .md and .html.); .meta4 (Linguist line and Metalink article: an XML download-description file, not a program, system or configuration file.); .diff (Harvested registry and Wikipedia list lines show it exists, but it is a text change listing fed to patch, not a program, script, installer, system or config file.); .ma (Its established use is Maya ASCII scene, a 3D format that is excluded; the Mathematica use in Linguist is marginal.); .puml (Linguist line shows it exists, but it is PlantUML diagram markup, a diagram/document format.); .vbhtml (Linguist line shows it exists, but it is a Razor web-page template, and web page formats count as documents.); .msg (Established use is the Outlook email message, a document format; the ROS message-definition use in Linguist is secondary.); .mmd (Linguist line shows it exists, but it is Mermaid diagram markup, a diagram/document format rather than a program or system file.)",
+   "verdict": "accept",
+   "when": "2026-12-25 13:18 UTC",
+   "why": "Roxio Toast disc image."
+  }
+ ],
+ ".vbe": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (33 more, 5 more flagged); flagged (rejected): Intel HEX (The article confirms a format, but the entry is a format name, which the scope excludes; the valid answer would be an entry named .hex.); .mermaid (Linguist line shows it exists, but it is diagram markup, a document or graphics format rather than a program or config.); .scrbl (Linguist line shows it exists, but it is Racket Scribble documentation markup, a document format.); .svx (Linguist line shows it (mdsvex), but it is a Markdown-based markup document, excluded like .md and .html.); .meta4 (Linguist line and Metalink article: an XML download-description file, not a program, system or configuration file.); .diff (Harvested registry and Wikipedia list lines show it exists, but it is a text change listing fed to patch, not a program, script, installer, system or config file.); .ma (Its established use is Maya ASCII scene, a 3D format that is excluded; the Mathematica use in Linguist is marginal.); .puml (Linguist line shows it exists, but it is PlantUML diagram markup, a diagram/document format.); .vbhtml (Linguist line shows it exists, but it is a Razor web-page template, and web page formats count as documents.); .msg (Established use is the Outlook email message, a document format; the ROS message-definition use in Linguist is secondary.); .mmd (Linguist line shows it exists, but it is Mermaid diagram markup, a diagram/document format rather than a program or system file.)",
+   "verdict": "accept",
+   "when": "2026-12-25 13:18 UTC",
+   "why": "Encoded VBScript script file."
+  }
+ ],
+ ".vbhtml": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (33 more, 5 more flagged); flagged (rejected): Intel HEX (The article confirms a format, but the entry is a format name, which the scope excludes; the valid answer would be an entry named .hex.); .mermaid (Linguist line shows it exists, but it is diagram markup, a document or graphics format rather than a program or config.); .scrbl (Linguist line shows it exists, but it is Racket Scribble documentation markup, a document format.); .svx (Linguist line shows it (mdsvex), but it is a Markdown-based markup document, excluded like .md and .html.); .meta4 (Linguist line and Metalink article: an XML download-description file, not a program, system or configuration file.); .diff (Harvested registry and Wikipedia list lines show it exists, but it is a text change listing fed to patch, not a program, script, installer, system or config file.); .ma (Its established use is Maya ASCII scene, a 3D format that is excluded; the Mathematica use in Linguist is marginal.); .puml (Linguist line shows it exists, but it is PlantUML diagram markup, a diagram/document format.); .vbhtml (Linguist line shows it exists, but it is a Razor web-page template, and web page formats count as documents.); .msg (Established use is the Outlook email message, a document format; the ROS message-definition use in Linguist is secondary.); .mmd (Linguist line shows it exists, but it is Mermaid diagram markup, a diagram/document format rather than a program or system file.)",
+   "verdict": "reject",
+   "when": "2026-12-25 13:18 UTC",
+   "why": "the precision check: Linguist line shows it exists, but it is a Razor web-page template, and web page formats count as documents."
+  }
+ ],
+ ".vxd": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (33 more, 5 more flagged); flagged (rejected): Intel HEX (The article confirms a format, but the entry is a format name, which the scope excludes; the valid answer would be an entry named .hex.); .mermaid (Linguist line shows it exists, but it is diagram markup, a document or graphics format rather than a program or config.); .scrbl (Linguist line shows it exists, but it is Racket Scribble documentation markup, a document format.); .svx (Linguist line shows it (mdsvex), but it is a Markdown-based markup document, excluded like .md and .html.); .meta4 (Linguist line and Metalink article: an XML download-description file, not a program, system or configuration file.); .diff (Harvested registry and Wikipedia list lines show it exists, but it is a text change listing fed to patch, not a program, script, installer, system or config file.); .ma (Its established use is Maya ASCII scene, a 3D format that is excluded; the Mathematica use in Linguist is marginal.); .puml (Linguist line shows it exists, but it is PlantUML diagram markup, a diagram/document format.); .vbhtml (Linguist line shows it exists, but it is a Razor web-page template, and web page formats count as documents.); .msg (Established use is the Outlook email message, a document format; the ROS message-definition use in Linguist is secondary.); .mmd (Linguist line shows it exists, but it is Mermaid diagram markup, a diagram/document format rather than a program or system file.)",
+   "verdict": "accept",
+   "when": "2026-12-25 13:18 UTC",
+   "why": "Windows 9x virtual device driver."
+  }
+ ],
+ ".war": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (33 more, 5 more flagged); flagged (rejected): Intel HEX (The article confirms a format, but the entry is a format name, which the scope excludes; the valid answer would be an entry named .hex.); .mermaid (Linguist line shows it exists, but it is diagram markup, a document or graphics format rather than a program or config.); .scrbl (Linguist line shows it exists, but it is Racket Scribble documentation markup, a document format.); .svx (Linguist line shows it (mdsvex), but it is a Markdown-based markup document, excluded like .md and .html.); .meta4 (Linguist line and Metalink article: an XML download-description file, not a program, system or configuration file.); .diff (Harvested registry and Wikipedia list lines show it exists, but it is a text change listing fed to patch, not a program, script, installer, system or config file.); .ma (Its established use is Maya ASCII scene, a 3D format that is excluded; the Mathematica use in Linguist is marginal.); .puml (Linguist line shows it exists, but it is PlantUML diagram markup, a diagram/document format.); .vbhtml (Linguist line shows it exists, but it is a Razor web-page template, and web page formats count as documents.); .msg (Established use is the Outlook email message, a document format; the ROS message-definition use in Linguist is secondary.); .mmd (Linguist line shows it exists, but it is Mermaid diagram markup, a diagram/document format rather than a program or system file.)",
+   "verdict": "accept",
+   "when": "2026-12-25 13:18 UTC",
+   "why": "Java web application archive package, like .jar."
+  }
+ ],
+ ".whl": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (33 more, 5 more flagged); flagged (rejected): Intel HEX (The article confirms a format, but the entry is a format name, which the scope excludes; the valid answer would be an entry named .hex.); .mermaid (Linguist line shows it exists, but it is diagram markup, a document or graphics format rather than a program or config.); .scrbl (Linguist line shows it exists, but it is Racket Scribble documentation markup, a document format.); .svx (Linguist line shows it (mdsvex), but it is a Markdown-based markup document, excluded like .md and .html.); .meta4 (Linguist line and Metalink article: an XML download-description file, not a program, system or configuration file.); .diff (Harvested registry and Wikipedia list lines show it exists, but it is a text change listing fed to patch, not a program, script, installer, system or config file.); .ma (Its established use is Maya ASCII scene, a 3D format that is excluded; the Mathematica use in Linguist is marginal.); .puml (Linguist line shows it exists, but it is PlantUML diagram markup, a diagram/document format.); .vbhtml (Linguist line shows it exists, but it is a Razor web-page template, and web page formats count as documents.); .msg (Established use is the Outlook email message, a document format; the ROS message-definition use in Linguist is secondary.); .mmd (Linguist line shows it exists, but it is Mermaid diagram markup, a diagram/document format rather than a program or system file.)",
+   "verdict": "accept",
+   "when": "2026-12-25 13:18 UTC",
+   "why": "Python wheel installable package."
+  }
+ ],
+ ".xbe": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (33 more, 5 more flagged); flagged (rejected): Intel HEX (The article confirms a format, but the entry is a format name, which the scope excludes; the valid answer would be an entry named .hex.); .mermaid (Linguist line shows it exists, but it is diagram markup, a document or graphics format rather than a program or config.); .scrbl (Linguist line shows it exists, but it is Racket Scribble documentation markup, a document format.); .svx (Linguist line shows it (mdsvex), but it is a Markdown-based markup document, excluded like .md and .html.); .meta4 (Linguist line and Metalink article: an XML download-description file, not a program, system or configuration file.); .diff (Harvested registry and Wikipedia list lines show it exists, but it is a text change listing fed to patch, not a program, script, installer, system or config file.); .ma (Its established use is Maya ASCII scene, a 3D format that is excluded; the Mathematica use in Linguist is marginal.); .puml (Linguist line shows it exists, but it is PlantUML diagram markup, a diagram/document format.); .vbhtml (Linguist line shows it exists, but it is a Razor web-page template, and web page formats count as documents.); .msg (Established use is the Outlook email message, a document format; the ROS message-definition use in Linguist is secondary.); .mmd (Linguist line shows it exists, but it is Mermaid diagram markup, a diagram/document format rather than a program or system file.)",
+   "verdict": "accept",
+   "when": "2026-12-25 13:18 UTC",
+   "why": "Original Xbox executable format."
+  }
+ ],
+ ".xpi": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (33 more, 5 more flagged); flagged (rejected): Intel HEX (The article confirms a format, but the entry is a format name, which the scope excludes; the valid answer would be an entry named .hex.); .mermaid (Linguist line shows it exists, but it is diagram markup, a document or graphics format rather than a program or config.); .scrbl (Linguist line shows it exists, but it is Racket Scribble documentation markup, a document format.); .svx (Linguist line shows it (mdsvex), but it is a Markdown-based markup document, excluded like .md and .html.); .meta4 (Linguist line and Metalink article: an XML download-description file, not a program, system or configuration file.); .diff (Harvested registry and Wikipedia list lines show it exists, but it is a text change listing fed to patch, not a program, script, installer, system or config file.); .ma (Its established use is Maya ASCII scene, a 3D format that is excluded; the Mathematica use in Linguist is marginal.); .puml (Linguist line shows it exists, but it is PlantUML diagram markup, a diagram/document format.); .vbhtml (Linguist line shows it exists, but it is a Razor web-page template, and web page formats count as documents.); .msg (Established use is the Outlook email message, a document format; the ROS message-definition use in Linguist is secondary.); .mmd (Linguist line shows it exists, but it is Mermaid diagram markup, a diagram/document format rather than a program or system file.)",
+   "verdict": "accept",
+   "when": "2026-12-25 13:18 UTC",
+   "why": "Mozilla add-on installer package."
+  }
+ ],
+ ".zrx": [
+  {
+   "first_why": "Possibly ABAP or ZX-related; use unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (33 more, 5 more flagged); flagged (rejected): Intel HEX (The article confirms a format, but the entry is a format name, which the scope excludes; the valid answer would be an entry named .hex.); .mermaid (Linguist line shows it exists, but it is diagram markup, a document or graphics format rather than a program or config.); .scrbl (Linguist line shows it exists, but it is Racket Scribble documentation markup, a document format.); .svx (Linguist line shows it (mdsvex), but it is a Markdown-based markup document, excluded like .md and .html.); .meta4 (Linguist line and Metalink article: an XML download-description file, not a program, system or configuration file.); .diff (Harvested registry and Wikipedia list lines show it exists, but it is a text change listing fed to patch, not a program, script, installer, system or config file.); .ma (Its established use is Maya ASCII scene, a 3D format that is excluded; the Mathematica use in Linguist is marginal.); .puml (Linguist line shows it exists, but it is PlantUML diagram markup, a diagram/document format.); .vbhtml (Linguist line shows it exists, but it is a Razor web-page template, and web page formats count as documents.); .msg (Established use is the Outlook email message, a document format; the ROS message-definition use in Linguist is secondary.); .mmd (Linguist line shows it exists, but it is Mermaid diagram markup, a diagram/document format rather than a program or system file.)",
+   "verdict": "unsure",
+   "when": "2026-12-25 13:18 UTC",
+   "why": "No confirmed use, and no source or lookup behind it."
+  }
+ ],
+ "Intel HEX": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (33 more, 5 more flagged); flagged (rejected): Intel HEX (The article confirms a format, but the entry is a format name, which the scope excludes; the valid answer would be an entry named .hex.); .mermaid (Linguist line shows it exists, but it is diagram markup, a document or graphics format rather than a program or config.); .scrbl (Linguist line shows it exists, but it is Racket Scribble documentation markup, a document format.); .svx (Linguist line shows it (mdsvex), but it is a Markdown-based markup document, excluded like .md and .html.); .meta4 (Linguist line and Metalink article: an XML download-description file, not a program, system or configuration file.); .diff (Harvested registry and Wikipedia list lines show it exists, but it is a text change listing fed to patch, not a program, script, installer, system or config file.); .ma (Its established use is Maya ASCII scene, a 3D format that is excluded; the Mathematica use in Linguist is marginal.); .puml (Linguist line shows it exists, but it is PlantUML diagram markup, a diagram/document format.); .vbhtml (Linguist line shows it exists, but it is a Razor web-page template, and web page formats count as documents.); .msg (Established use is the Outlook email message, a document format; the ROS message-definition use in Linguist is secondary.); .mmd (Linguist line shows it exists, but it is Mermaid diagram markup, a diagram/document format rather than a program or system file.)",
+   "verdict": "reject",
+   "when": "2026-12-25 13:18 UTC",
+   "why": "the precision check: The article confirms a format, but the entry is a format name, which the scope excludes; the valid answer would be an entry named .hex."
+  }
+ ]
+}

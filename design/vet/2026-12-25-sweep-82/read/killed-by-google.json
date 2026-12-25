@@ -1,0 +1,63 @@
+{
+ "prompt": "Name a Google product that was shut down",
+ "model": "claude-sonnet-5-6",
+ "input": "6f2f78cd2882fc02",
+ "players": [
+  {
+   "who": "web or app developer",
+   "reads_as": "Any Google product or service that got discontinued, including consumer apps and developer tools or APIs, as in the 'Killed by Google' list.",
+   "answers": [
+    "google reader",
+    "google+",
+    "stadia",
+    "inbox",
+    "hangouts",
+    "firebase dynamic links"
+   ]
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "reads_as": "Any discontinued Google thing, hardware included, so they would mix consumer services with devices and IoT platforms.",
+   "answers": [
+    "stadia",
+    "google glass",
+    "iot core",
+    "reader",
+    "nexus",
+    "daydream"
+   ]
+  },
+  {
+   "who": "CS student",
+   "reads_as": "Name any well-known Google app or service that no longer exists, mostly the famous ones they have heard about.",
+   "answers": [
+    "google+",
+    "google glass",
+    "stadia",
+    "google reader",
+    "hangouts",
+    "google wave"
+   ]
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist",
+   "reads_as": "Any Google consumer product that was killed off, with gaming and gadgets coming to mind first.",
+   "answers": [
+    "stadia",
+    "google+",
+    "google play music",
+    "hangouts",
+    "chromecast",
+    "google glass"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Only whole standalone products count, not features or APIs inside a product that still exists.",
+  "Developer tools, APIs, frameworks and programming projects (e.g. Google Code, GWT) count as products.",
+  "Hardware devices and product lines (e.g. Nexus, Pixelbook, Chromecast) count as products even if replaced by a successor.",
+  "Renamed or merged products (e.g. Allo into Messages, Play Music into YouTube Music) count as shut down, or a strict reader says they do not.",
+  "Products Google acquired and then closed (e.g. Picnik, Jaiku) count as Google products.",
+  "Products by other Alphabet companies (e.g. Loon, Makani) count as Google products."
+ ]
+}

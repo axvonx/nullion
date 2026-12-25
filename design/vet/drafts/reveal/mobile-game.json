@@ -1,0 +1,35 @@
+{
+ "model": "claude-sonnet-5-6",
+ "input": "1cfd4ceb5c779aa8",
+ "players": [
+  {
+   "who": "web or app developer",
+   "objects_to": [],
+   "bothered": "none"
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "objects_to": [],
+   "bothered": "none"
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "objects_to": [],
+   "bothered": "none"
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist",
+   "objects_to": [
+    {
+     "answer": "Toy Soldiers: Cold War",
+     "why": "I know it as an Xbox 360 game and don't know of a phone release of this entry."
+    },
+    {
+     "answer": "Cult of the Lamb",
+     "why": "I think of it as a PC and console game and am not sure it ever actually shipped on phones."
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

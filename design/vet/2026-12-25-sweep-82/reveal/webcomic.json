@@ -1,0 +1,114 @@
+{
+ "model": "claude-sonnet-5-6",
+ "input": "a7c16b43a8edb100",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "objects_to": [
+    {
+     "answer": "Explodingdog",
+     "why": "Single drawings made from reader-submitted titles, not a comic strip."
+    },
+    {
+     "answer": "Hyperbole and a Half",
+     "why": "An illustrated humour blog more than a comic strip."
+    },
+    {
+     "answer": "Broken Saints",
+     "why": "An animated Flash series or motion comic, not a comic strip."
+    },
+    {
+     "answer": "Red Meat",
+     "why": "An alt-weekly newspaper strip that was also put online."
+    },
+    {
+     "answer": "Hell's Paradise: Jigokuraku",
+     "why": "A Shueisha manga from an app magazine, not what I'd call a webcomic."
+    },
+    {
+     "answer": "Polandball",
+     "why": "A meme format anyone can draw, not one webcomic."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "Buck Godot",
+     "why": "A print comic that was only later posted online."
+    },
+    {
+     "answer": "Broken Saints",
+     "why": "An animated production, not a comic."
+    },
+    {
+     "answer": "Explodingdog",
+     "why": "Standalone drawings rather than a comic."
+    },
+    {
+     "answer": "Hell's Paradise: Jigokuraku",
+     "why": "A commercial manga with print volumes from a major publisher, not a web comic in the usual sense."
+    },
+    {
+     "answer": "Polandball",
+     "why": "A meme genre, not a particular comic."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "Polandball",
+     "why": "It's a meme format, not a single webcomic."
+    },
+    {
+     "answer": "Explodingdog",
+     "why": "Titled drawings, not comics."
+    },
+    {
+     "answer": "Broken Saints",
+     "why": "It's closer to an animation than a comic."
+    },
+    {
+     "answer": "Hyperbole and a Half",
+     "why": "It's a blog with drawings in it."
+    },
+    {
+     "answer": "Buck Godot",
+     "why": "It started as a print comic."
+    },
+    {
+     "answer": "Hell's Paradise: Jigokuraku",
+     "why": "It's a manga, even if it ran digitally."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "Hell's Paradise: Jigokuraku",
+     "why": "That's a Shonen Jump manga with an anime, not a webcomic or Webtoon."
+    },
+    {
+     "answer": "Buck Godot",
+     "why": "That's an old print comic."
+    },
+    {
+     "answer": "Broken Saints",
+     "why": "That was a Flash animated series, not something you read as a comic."
+    },
+    {
+     "answer": "Explodingdog",
+     "why": "Just individual drawings, not a comic."
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

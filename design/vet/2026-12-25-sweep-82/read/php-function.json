@@ -1,0 +1,62 @@
+{
+ "prompt": "Name a PHP function",
+ "model": "claude-sonnet-5-6",
+ "input": "3b2d0c154b2fad63",
+ "players": [
+  {
+   "who": "web or app developer",
+   "reads_as": "They think any built-in PHP function counts, probably including language constructs like echo or isset, and they would lead with the everyday string and array ones.",
+   "answers": [
+    "strlen",
+    "array_map",
+    "explode",
+    "implode",
+    "str_replace",
+    "json_encode"
+   ]
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "reads_as": "They take it as naming any standard library function in PHP and lean on ones that look like their C equivalents.",
+   "answers": [
+    "printf",
+    "strlen",
+    "fopen",
+    "echo",
+    "sprintf",
+    "memory_get_usage"
+   ]
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "reads_as": "They take it as any built-in function from introductory examples, not distinguishing functions from constructs such as echo.",
+   "answers": [
+    "echo",
+    "print",
+    "strlen",
+    "count",
+    "var_dump",
+    "isset"
+   ]
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist, not a programmer",
+   "reads_as": "They understand PHP as the website language and guess at command-like words they have seen in forum code, error messages or phpinfo pages.",
+   "answers": [
+    "echo",
+    "phpinfo",
+    "print",
+    "include",
+    "mysql_connect",
+    "die"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Only true built-in functions, excluding language constructs such as echo, isset, empty, die and include.",
+  "Any function available in PHP, including those from common extensions such as curl, mysqli, mbstring or GD.",
+  "Functions from frameworks or CMSs written in PHP, such as WordPress's get_header or Laravel helpers.",
+  "Class methods, such as PDO::prepare or DateTime::format, counted as PHP functions.",
+  "Magic methods such as __construct or __toString."
+ ]
+}

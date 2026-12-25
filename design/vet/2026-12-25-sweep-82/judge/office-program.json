@@ -1,0 +1,55 @@
+{
+ "model": "claude-sonnet-5-6",
+ "input": "f057c841c2de9dc7",
+ "rejected": [],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "matches",
+   "note": "Takes the Office and Microsoft 365 suite including Teams and OneNote, but does not count setup, diagnostic or settings utilities as applications."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "narrower",
+   "note": "Holds Office to mean the classic desktop bundle, leaving out Microsoft 365 web and cloud services."
+  },
+  {
+   "who": "CS student",
+   "relation": "narrower",
+   "note": "Holds program to mean a productivity app you do work in, not an admin or helper tool."
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist",
+   "relation": "matches",
+   "note": "Takes any app that came with Office, including discontinued ones, though not wizards, dialogs or logs."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "Power Apps",
+   "objection": "Classic desktop reading: a cloud low-code platform, not an Office program."
+  },
+  {
+   "answer": "Viva Engage",
+   "objection": "Classic desktop reading: the renamed Yammer web service, not a desktop Office program."
+  },
+  {
+   "answer": "Office Telemetry Log",
+   "objection": "Productivity app reading: an admin diagnostic log, not a program you work in."
+  },
+  {
+   "answer": "Save My Settings Wizard",
+   "objection": "Productivity app reading: a settings migration helper, not an Office program."
+  },
+  {
+   "answer": "Microsoft Office Language Preferences",
+   "objection": "Productivity app reading: a settings window, not an Office program."
+  }
+ ],
+ "clarity": 2,
+ "issue": "Players read \"Office program\" as a suite application, often a desktop one, while the bank also lists helper utilities, settings tools and cloud services.",
+ "reword": "Name a Microsoft Office or Microsoft 365 app (past or present)",
+ "sourcing": "curated",
+ "sourcing_why": "The members are real named products, but they must be assembled from edition contents, Microsoft 365 plans and discontinued releases.",
+ "structure": "Prune wizards, dialogs, logs and repair tools from the bank, and recheck Power Apps and Power Automate, since the scope excludes their Power Platform sibling Power BI."
+}

@@ -1,0 +1,66 @@
+{
+ "model": "claude-sonnet-5-6",
+ "input": "a611b7f3a3b485a1",
+ "rejected": [
+  {
+   "guess": "sfc /scannow",
+   "verdict": "scope-out",
+   "why": "It names the banked command sfc with its usual switch; the scope rejects command lines, but the player will feel cheated, so the matcher should ideally strip switches."
+  },
+  {
+   "guess": "regedit",
+   "verdict": "scope-out",
+   "why": "It is commonly typed at cmd or the Run box and is a sensible 'Windows command', but the scope excludes GUI programs."
+  }
+ ],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "wider",
+   "note": "Includes PowerShell and cross-platform CLI tools, though at the reveal treats DOS-only tools as not Windows."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "narrower",
+   "note": "Takes 'built-in' Windows utilities, excluding DOS-only tools and separately downloaded kit tools."
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "relation": "matches",
+   "note": "Command-prompt commands as the counterpart of Unix shell commands."
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist",
+   "relation": "wider",
+   "note": "Includes Run-box launches of GUI tools, but does not expect DOS-only utilities."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "PortQry",
+   "objection": "Engineer: a separate download, not built into Windows."
+  },
+  {
+   "answer": "subinacl",
+   "objection": "Engineer: a separate Resource Kit download, not built in."
+  },
+  {
+   "answer": "memmaker",
+   "objection": "Engineer: an MS-DOS utility that was never part of Windows."
+  },
+  {
+   "answer": "interlnk",
+   "objection": "Engineer: a DOS-only link driver, not a Windows command."
+  },
+  {
+   "answer": "msav",
+   "objection": "Engineer: DOS antivirus, not a Windows utility."
+  }
+ ],
+ "clarity": 2,
+ "issue": "'Windows command' does not signal that MS-DOS-only tools count or that PowerShell and GUI launches do not, so several players object at the reveal or may have sensible guesses rejected.",
+ "reword": "Name a Windows or DOS command (cmd, not PowerShell)",
+ "sourcing": "curated",
+ "sourcing_why": "Microsoft's Windows commands reference covers much of it, but MS-DOS, resource-kit and removed commands must be assembled from several lists.",
+ "structure": "fine"
+}

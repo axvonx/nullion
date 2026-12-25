@@ -1,0 +1,60 @@
+{
+ "model": "claude-sonnet-5-6",
+ "input": "dcdeec602b201994",
+ "rejected": [
+  {
+   "guess": "cd",
+   "verdict": "bank-gap",
+   "why": "cd is a built-in alias for Set-Location, which is banked, and the scope and Accepts line both accept built-in aliases (web developer)."
+  },
+  {
+   "guess": "ipconfig",
+   "verdict": "fair",
+   "why": "It is an external Windows executable, not a cmdlet."
+  },
+  {
+   "guess": "sfc /scannow",
+   "verdict": "fair",
+   "why": "It is an external executable with a switch, not a cmdlet."
+  },
+  {
+   "guess": "ping",
+   "verdict": "fair",
+   "why": "It is an external executable; the cmdlet counterpart is Test-Connection."
+  },
+  {
+   "guess": "cd",
+   "verdict": "bank-gap",
+   "why": "cd is a built-in alias for Set-Location and should map to it (gamer)."
+  }
+ ],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "wider",
+   "note": "Reads it as any PowerShell command, though the guesses are cmdlets or built-in aliases."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "matches",
+   "note": "Verb-Noun commands, with an admin leaning that does not exclude other members."
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "relation": "matches",
+   "note": "Built-in Verb-Noun cmdlets."
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist",
+   "relation": "wider",
+   "note": "Includes external programs, which the word 'cmdlet' rules out."
+  }
+ ],
+ "surprises": [],
+ "clarity": 1,
+ "issue": "Players unfamiliar with the term 'cmdlet' may try external programs such as ipconfig or ping, which are rightly rejected.",
+ "reword": null,
+ "sourcing": "enumerable",
+ "sourcing_why": "Microsoft's per-module reference for 5.1 and 7, and Get-Command on a clean install, list the members.",
+ "structure": "Several in-box module commands counted as cmdlets (e.g. Get-NetAdapter, Get-Disk) are technically CDXML functions, so the scope should state that these count despite excluding non-cmdlet functions."
+}

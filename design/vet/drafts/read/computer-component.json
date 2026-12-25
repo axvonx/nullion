@@ -1,0 +1,62 @@
+{
+ "prompt": "Name a physical component or part found inside a desktop computer case",
+ "model": "claude-sonnet-5-6",
+ "input": "a8de29fbbe0c270f",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Name any piece of hardware that sits inside a PC tower, mostly the big components from building or speccing a machine, not screws or tiny chips.",
+   "answers": [
+    "cpu",
+    "ram",
+    "gpu",
+    "motherboard",
+    "ssd",
+    "psu"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Name any physical part in the case, which I would take down to board-level and mechanical items such as chips, connectors and brackets.",
+   "answers": [
+    "motherboard",
+    "cpu",
+    "dimm",
+    "psu",
+    "heatsink",
+    "cmos battery"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Name a hardware component of a computer as listed in an architecture or intro course, limited to what lives inside the box.",
+   "answers": [
+    "CPU",
+    "RAM",
+    "motherboard",
+    "hard drive",
+    "power supply",
+    "GPU"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name a PC build part or anything else you find when you open up your rig, including cooling and accessories.",
+   "answers": [
+    "gpu",
+    "cpu",
+    "mobo",
+    "ram",
+    "psu",
+    "aio"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Only the main PC-build-list components (CPU, GPU, motherboard, RAM, storage, PSU, cooler), excluding cables, screws and other small parts.",
+  "Anything physically inside the case at any granularity, including screws, standoffs, cables, thermal paste, jumpers and brackets.",
+  "Sub-parts on the boards or within components, such as capacitors, transistors, VRMs, chipset, ALU or platters.",
+  "Parts of the case itself, such as drive bays, front-panel connectors, dust filters or PCIe slot covers.",
+  "Incidental non-components found in a real case, such as dust, pet hair or a dropped screw."
+ ]
+}

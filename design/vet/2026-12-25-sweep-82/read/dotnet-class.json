@@ -1,0 +1,63 @@
+{
+ "prompt": "Name a .NET class",
+ "model": "claude-sonnet-5-6",
+ "input": "0bbfaf5466b54cb8",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Name any class from the .NET base class library or common frameworks like ASP.NET Core or EF Core, probably by its bare type name without the namespace.",
+   "answers": [
+    "String",
+    "List",
+    "Dictionary",
+    "HttpClient",
+    "Task",
+    "DbContext"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Name any type in the .NET standard library, leaning toward the low-level, I/O and threading ones I might know from C# tooling or interop work.",
+   "answers": [
+    "Console",
+    "String",
+    "SerialPort",
+    "Thread",
+    "FileStream",
+    "Marshal"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Name a built-in C#/.NET class, mostly the ones seen in introductory coursework, without worrying whether something is technically a struct.",
+   "answers": [
+    "Console",
+    "String",
+    "Math",
+    "List",
+    "Dictionary",
+    "Object"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name some code thing from Microsoft's .NET, which I mostly know as a runtime games ask me to install, so I guess from bits of Unity or modding code I've seen.",
+   "answers": [
+    "Console",
+    "String",
+    "System",
+    "Math",
+    "File",
+    "int"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Any class in any .NET library, including third-party NuGet packages (e.g. JsonConvert, Unity's MonoBehaviour).",
+  "Only classes in the official Base Class Library (System.* namespaces), excluding ASP.NET, EF and third-party types.",
+  "Any .NET type loosely, so structs, interfaces and enums such as Int32, DateTime or IEnumerable count as \"classes\".",
+  "A class in the strict sense only, so structs like Int32 and DateTime and interfaces are rejected.",
+  "A class from the legacy .NET Framework, including WinForms, WPF and Web Forms types (e.g. Form, Button, Window).",
+  "\"Class\" meaning a training course or certification about .NET (unlikely)."
+ ]
+}

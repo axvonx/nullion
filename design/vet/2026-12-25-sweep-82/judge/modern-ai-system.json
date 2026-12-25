@@ -1,0 +1,55 @@
+{
+ "model": "claude-sonnet-5-6",
+ "input": "e971051dc78c374a",
+ "rejected": [],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "matches",
+   "note": "Any AI product or model since 2012; the focus on LLMs and coding tools is what they would recall, not a limit."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "matches",
+   "note": "Named models and systems, deep-learning landmarks included, chips and frameworks excluded."
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Limits it to deep-learning-era landmarks, so would object to non-deep-learning entries such as Eugene Goostman and Woebot."
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist",
+   "relation": "narrower",
+   "note": "Takes 'AI system' as an app or bot you can use, so would object to research architectures and embeddings."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "Eugene Goostman",
+   "objection": "Developer, engineer and student: a scripted chatbot dating from 2001, so not from 2012 on."
+  },
+  {
+   "answer": "U-Net",
+   "objection": "Hobbyist: a network architecture, not an AI app or bot."
+  },
+  {
+   "answer": "GloVe",
+   "objection": "Hobbyist: a set of word vectors, not an app or bot."
+  },
+  {
+   "answer": "Watson Health",
+   "objection": "Developer, engineer and student: an IBM business division, not an AI system."
+  },
+  {
+   "answer": "Cursor",
+   "objection": "Developer and engineer: a code editor that calls other companies' models, not an AI system of its own."
+  }
+ ],
+ "clarity": 2,
+ "issue": "'AI system' suggests to some players a usable app or bot, while the bank also holds research models, architectures and embeddings, plus a few entries that are doubtful as post-2012 systems.",
+ "reword": "Name an AI model or product released since 2012",
+ "sourcing": "curated",
+ "sourcing_why": "Members are real named systems with Wikipedia articles, but no single authoritative list covers chatbots, assistants, generators and research models since 2012.",
+ "structure": "fine"
+}

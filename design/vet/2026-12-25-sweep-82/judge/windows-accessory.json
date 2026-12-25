@@ -1,0 +1,55 @@
+{
+ "model": "claude-sonnet-5-6",
+ "input": "5674308a5cc9e283",
+ "rejected": [],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "matches",
+   "note": "Bundled apps, accessories and games, excluding Office; objects only to paid or downloaded extras."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "matches",
+   "note": "Stock-install executables including command-line tools; would not count Plus! or Ultimate Extras, downloads or shell built-ins."
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Mostly familiar user-facing apps; would object to SULFNBK.EXE, regsvr32, Exe2bin and Windows Update Standalone Installer."
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist",
+   "relation": "wider",
+   "note": "\"Preinstalled on a Windows PC\" could admit OEM and third-party software, though their objections still reject paid or downloaded extras."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "Windows File Recovery",
+   "objection": "All readings that raised it: it is a Store download and never came with Windows."
+  },
+  {
+   "answer": "Hold 'Em",
+   "objection": "Developer, engineer and gamer: it was an optional Vista Ultimate Extra download, not in the box."
+  },
+  {
+   "answer": "Russian Square",
+   "objection": "Developer, engineer and gamer: it came from the separately bought Plus! add-on."
+  },
+  {
+   "answer": "SULFNBK.EXE",
+   "objection": "CS student: an obscure internal helper file, not a program a user would run."
+  },
+  {
+   "answer": "regsvr32",
+   "objection": "CS student: a plumbing command for registering DLLs, not really an app."
+  }
+ ],
+ "clarity": 2,
+ "issue": "Players take \"came with Windows\" to mean included out of the box, but the bank also counts paid Plus! content, Ultimate Extras and separate downloads.",
+ "reword": "Name a program that came built into Windows",
+ "sourcing": "curated",
+ "sourcing_why": "Members are real named programs, but no single registry covers every release, so they must be assembled from component lists, command references and histories.",
+ "structure": "fine"
+}

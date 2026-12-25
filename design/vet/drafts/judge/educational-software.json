@@ -1,0 +1,55 @@
+{
+ "model": "claude-sonnet-5-6",
+ "input": "8ecfad697ea9bd9c",
+ "rejected": [],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "matches",
+   "note": "Childhood classics, modern learning apps and coding tools all fall within the scope."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "matches",
+   "note": "The lean toward old PC titles and programming puzzles is a preference and excludes nothing the scope includes."
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "relation": "matches",
+   "note": "Software made to teach is the scope's own test, with only a tilt toward programming and study apps."
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist",
+   "relation": "narrower",
+   "note": "Thinks of school edutainment and popular learning apps, and is less ready to count coursework simulators or classroom tools."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "Sesame Street",
+   "objection": "Every reader: the bare name is a TV show, not a program, app or game."
+  },
+  {
+   "answer": "Desmos",
+   "objection": "Every reader: a graphing calculator is a general tool, not something made mainly to teach."
+  },
+  {
+   "answer": "Photomath",
+   "objection": "Every reader: it is seen as a homework solver rather than a learning program."
+  },
+  {
+   "answer": "SPIM",
+   "objection": "Gamer and hobbyist: a processor emulator for coursework is neither an edutainment game nor a popular learning app."
+  },
+  {
+   "answer": "CPU Sim",
+   "objection": "Gamer and hobbyist: a niche simulator tool is nothing like The Oregon Trail or Duolingo."
+  }
+ ],
+ "clarity": 1,
+ "issue": "The prompt reads as the scope intends, but a few bank entries (Sesame Street, Desmos, arguably Photomath) look like a TV franchise or tools rather than teaching software, which is a bank clean-up matter rather than a wording one.",
+ "reword": null,
+ "sourcing": "curated",
+ "sourcing_why": "The titles are real and named, but no single registry defines them, so they must be assembled from category lists and many other sources.",
+ "structure": "fine"
+}

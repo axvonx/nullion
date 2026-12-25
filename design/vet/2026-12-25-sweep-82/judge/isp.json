@@ -1,0 +1,66 @@
+{
+ "model": "claude-sonnet-5-6",
+ "input": "c901ae01697732dd",
+ "rejected": [
+  {
+   "guess": "cogent",
+   "verdict": "scope-out",
+   "why": "Cogent is commonly called an ISP and sells direct internet access to businesses, but the scope lists it as a pure transit carrier."
+  },
+  {
+   "guess": "level 3",
+   "verdict": "scope-out",
+   "why": "Textbooks present Level 3 as a tier 1 ISP, but the scope excludes it as a standalone name."
+  }
+ ],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "matches",
+   "note": "Companies that sell internet access; any drift to hosting stayed out of the typed guesses."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "wider",
+   "note": "Includes backbone and transit carriers such as Cogent."
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "relation": "wider",
+   "note": "Includes tier 1 networks such as Level 3."
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist",
+   "relation": "narrower",
+   "note": "Means home internet providers, so travel, in-flight, hotel, hotspot and phone-plan sellers feel out."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "Airalo",
+   "objection": "Home-internet reading: a travel eSIM store is not a home provider."
+  },
+  {
+   "answer": "Connexion by Boeing",
+   "objection": "Home-internet reading: in-flight connectivity cannot be bought for a house."
+  },
+  {
+   "answer": "TracFone",
+   "objection": "Home-internet reading: a prepaid phone brand is not a home internet provider."
+  },
+  {
+   "answer": "The Cloud",
+   "objection": "Home-internet reading: public Wi-Fi hotspots are not a home connection."
+  },
+  {
+   "answer": "IBAHN",
+   "objection": "Home-internet reading: hotel internet sold to hotels, not households."
+  }
+ ],
+ "clarity": 2,
+ "issue": "Technical players count backbone and transit carriers as ISPs, so sensible guesses like Cogent and Level 3 are turned away.",
+ "reword": "Name an internet provider that customers sign up with (not backbone carriers)",
+ "sourcing": "curated",
+ "sourcing_why": "ISPs are real named companies, but no single registry covers retail providers worldwide, current and defunct.",
+ "structure": "fine"
+}

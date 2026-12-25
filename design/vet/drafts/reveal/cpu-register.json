@@ -1,0 +1,78 @@
+{
+ "model": "claude-sonnet-5-6",
+ "input": "fcdc6d1449e1d1bc",
+ "players": [
+  {
+   "who": "web or app developer",
+   "objects_to": [
+    {
+     "answer": "time CSR",
+     "why": "Reads like a clock or timer you query, not a CPU register in the debugger sense."
+    },
+    {
+     "answer": "instret",
+     "why": "Looks like an instruction or a performance metric rather than a register."
+    },
+    {
+     "answer": "seed CSR",
+     "why": "Sounds like a random-number source, not a place the CPU holds working values."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "memory data register",
+     "why": "A textbook or microarchitectural latch, not an architecturally named register on a real ISA."
+    },
+    {
+     "answer": "instruction register",
+     "why": "Internal to the pipeline or teaching model and not visible in the architecture."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "time CSR",
+     "why": "Sounds like a system timer, not one of the registers used in fetch-decode-execute."
+    },
+    {
+     "answer": "hpmcounter",
+     "why": "A performance counter seems like monitoring hardware, not a CPU register from the model."
+    },
+    {
+     "answer": "memory refresh register",
+     "why": "Memory refresh is a DRAM or memory controller job in their coursework, not something inside the CPU."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist",
+   "objects_to": [
+    {
+     "answer": "memory refresh register",
+     "why": "Sounds like part of the RAM, like refresh timings, not the CPU."
+    },
+    {
+     "answer": "time-stamp counter",
+     "why": "Sounds like a clock or timer feature rather than a register."
+    },
+    {
+     "answer": "graphics status register",
+     "why": "Sounds like it belongs on the graphics card, not the CPU."
+    },
+    {
+     "answer": "program counter",
+     "why": "Sounds like a software tool that counts programs."
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

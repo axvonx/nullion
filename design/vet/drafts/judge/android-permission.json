@@ -1,0 +1,76 @@
+{
+ "model": "claude-sonnet-5-6",
+ "input": "95a36482b2548148",
+ "rejected": [
+  {
+   "guess": "LOCATION",
+   "verdict": "fair",
+   "why": "It is a permission group and Settings label, not a manifest permission, and it does not pick out one constant among fine, coarse and background."
+  },
+  {
+   "guess": "CONTACTS",
+   "verdict": "fair",
+   "why": "It is a group label covering several permissions, and no Manifest.permission constant has that name."
+  },
+  {
+   "guess": "STORAGE",
+   "verdict": "fair",
+   "why": "It is a group label spanning read, write and manage constants, while the prompt asks for a manifest permission."
+  },
+  {
+   "guess": "SMS",
+   "verdict": "fair",
+   "why": "It is a group label, not a specific permission such as SEND_SMS or READ_SMS."
+  }
+ ],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "narrower",
+   "note": "Limits the category to permissions requested with uses-permission, leaving out BIND_* constants used to guard components."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "matches",
+   "note": "Accepts any Android permission string and only leans toward hardware ones when guessing."
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Treats a permission as a capability the app declares it needs, not a restriction on who may call its components."
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist",
+   "relation": "narrower",
+   "note": "Thinks of user-visible access requests, although the prompt's word 'manifest' and its examples point to exact constants."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "BIND_ACCESSIBILITY_SERVICE",
+   "objection": "Developer and CS student: it guards the app's own service and is not a capability the app requests."
+  },
+  {
+   "answer": "BIND_INPUT_METHOD",
+   "objection": "Developer: it protects a keyboard service and is not declared with uses-permission."
+  },
+  {
+   "answer": "BIND_DEVICE_ADMIN",
+   "objection": "Developer: it restricts who can call a receiver and is not in the requested list."
+  },
+  {
+   "answer": "BRICK",
+   "objection": "Gamer: no app asks a user for this, so it looks like a joke entry."
+  },
+  {
+   "answer": "BROADCAST_PACKAGE_REMOVED",
+   "objection": "Gamer: it sounds like a system message, not access an app asks for."
+  }
+ ],
+ "clarity": 1,
+ "issue": "Some players take 'permission' to mean only access an app requests or a user grants, while the bank also counts component-guarding and system-only constants, which are still genuine manifest permissions.",
+ "reword": null,
+ "sourcing": "enumerable",
+ "sourcing_why": "The Android Manifest.permission reference, across API levels, defines the members.",
+ "structure": "fine"
+}

@@ -1,0 +1,71 @@
+{
+ "model": "claude-sonnet-5-6",
+ "input": "a0b1fc1d150a4798",
+ "rejected": [
+  {
+   "guess": "DbContext",
+   "verdict": "scope-out",
+   "why": "A real .NET class in Entity Framework Core that a web developer would naturally count under the bare prompt, but the scope limits answers to the BCL."
+  },
+  {
+   "guess": "SerialPort",
+   "verdict": "bank-gap",
+   "why": "System.IO.Ports.SerialPort is a public System.* class from dotnet/runtime, in the base library on .NET Framework though shipped as a package on modern .NET, and is not an app-framework type."
+  },
+  {
+   "guess": "System",
+   "verdict": "fair",
+   "why": "System is a namespace, not a class."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "wider",
+   "note": "Includes ASP.NET Core and EF Core, though at the reveal they apply a stricter sense of class that rejects structs."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "wider",
+   "note": "Reads it as any standard-library type, which would take in interfaces and enums."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "matches",
+   "note": "Built-in BCL classes with structs tolerated; only Void is questioned."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "wider",
+   "note": "Treats any .NET code thing, including namespaces and possibly Unity or modding code, as a candidate."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "Int32",
+   "objection": "Strict class sense: it is a primitive struct, not a class."
+  },
+  {
+   "answer": "CancellationToken",
+   "objection": "Strict class sense: it is a struct; CancellationTokenSource is the class."
+  },
+  {
+   "answer": "ValueTask",
+   "objection": "Strict class sense: it is a struct made as a value-type alternative to the Task class."
+  },
+  {
+   "answer": "ValueTuple",
+   "objection": "Strict class sense: it is the struct counterpart to the Tuple class."
+  },
+  {
+   "answer": "Void",
+   "objection": "It is a struct behind the void keyword, not a class anyone uses."
+  }
+ ],
+ "clarity": 2,
+ "issue": "\"Class\" and \".NET\" do not tell players that structs count while ASP.NET and EF Core types do not, so a developer can have DbContext rejected and then see many structs listed as classes.",
+ "reword": "Name a class or struct from .NET's base library (not ASP.NET, EF or UI)",
+ "sourcing": "enumerable",
+ "sourcing_why": "The .NET API reference and the dotnet/runtime reference assemblies list every public BCL type and its kind.",
+ "structure": "fine"
+}

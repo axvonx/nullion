@@ -1,0 +1,138 @@
+{
+ "model": "claude-sonnet-5-6",
+ "input": "8c8dde2ce27f6cd2",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "objects_to": [
+    {
+     "answer": "T-Mobile Sidekick",
+     "why": "That's a messaging phone, not an organizer or pocket computer."
+    },
+    {
+     "answer": "HTC TyTN",
+     "why": "A Windows Mobile smartphone; I think of it as a phone."
+    },
+    {
+     "answer": "Zebra TC51",
+     "why": "A modern Android work smartphone with a scanner, well after the PDA era."
+    },
+    {
+     "answer": "Toshiba Libretto",
+     "why": "That's a tiny laptop."
+    },
+    {
+     "answer": "AlphaSmart Dana",
+     "why": "It's a big typing keyboard, not something handheld in the organizer sense."
+    },
+    {
+     "answer": "Microwriter",
+     "why": "A chorded text-entry gadget, not an organizer or computer I'd pick up as a PDA."
+    },
+    {
+     "answer": "uConsole",
+     "why": "A recent hobby kit, not from the PDA era."
+    },
+    {
+     "answer": "Ockel Sirius B",
+     "why": "A modern mini PC, not a PDA-era device."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "IBM Simon",
+     "why": "It's a phone, the usual 'first smartphone'."
+    },
+    {
+     "answer": "T-Mobile Sidekick",
+     "why": "A phone first."
+    },
+    {
+     "answer": "Ericsson R380",
+     "why": "A mobile phone with organizer features."
+    },
+    {
+     "answer": "Sony Ericsson P800",
+     "why": "A smartphone, not a PDA."
+    },
+    {
+     "answer": "HTC Wizard",
+     "why": "A Windows Mobile phone."
+    },
+    {
+     "answer": "Zebra TC51",
+     "why": "An Android touch computer in smartphone form, not a classic PDA or palmtop."
+    },
+    {
+     "answer": "Toshiba Libretto",
+     "why": "A subnotebook PC, not handheld-class."
+    },
+    {
+     "answer": "AlphaSmart Dana",
+     "why": "A Palm OS word-processing keyboard, too large to be a handheld."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "uConsole",
+     "why": "A current hobbyist kit, not part of mobile computing history as PDAs."
+    },
+    {
+     "answer": "Beepy",
+     "why": "A DIY Raspberry Pi gadget, not a PDA."
+    },
+    {
+     "answer": "ClockworkPi DevTerm",
+     "why": "A modern portable terminal kit, not a PDA."
+    },
+    {
+     "answer": "Ockel Sirius B",
+     "why": "A mini PC, not a PDA."
+    },
+    {
+     "answer": "GPD MicroPC",
+     "why": "A small modern Windows laptop."
+    },
+    {
+     "answer": "Toshiba Libretto",
+     "why": "A subnotebook, not a PDA."
+    },
+    {
+     "answer": "Zebra TC51",
+     "why": "An enterprise Android handset, not a PDA in the historical sense."
+    },
+    {
+     "answer": "T-Mobile Sidekick",
+     "why": "Would be listed as a phone."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "Toshiba Libretto",
+     "why": "That's just a small laptop."
+    },
+    {
+     "answer": "AlphaSmart Dana",
+     "why": "It's a typing keyboard for schools, not a pocket gadget."
+    },
+    {
+     "answer": "Microwriter",
+     "why": "A one-handed typing device, not really a handheld computer."
+    }
+   ],
+   "bothered": "none"
+  }
+ ]
+}

@@ -4,13 +4,13 @@
 
 | tier | new | bank today | of the new, confirmed lines that disagree |
 |---|---|---|---|
-| off-by-one | 6 (2%) | 5 | 0 |
-| npe | 39 (13%) | 34 | 0 |
-| leak | 23 (8%) | 30 | 0 |
-| race | 10 (3%) | 61 | 0 |
-| heisenbug | 214 (73%) | 162 | 0 |
+| off-by-one | 6 (2%) | 6 | 0 |
+| npe | 39 (13%) | 39 | 0 |
+| leak | 23 (8%) | 23 | 0 |
+| race | 10 (3%) | 10 | 0 |
+| heisenbug | 214 (73%) | 214 | 0 |
 
-Same tier as today: 220/292 (75%).
+Same tier as today: 292/292 (100%).
 
 ## Off-by-one (6)
 
@@ -30,6 +30,6 @@ Daydream View 1.9 [1741c 0q 0f 0s 0p], Google Goggles 1.8 [951c 25q 2f 0s 0p], G
 
 ## Heisenbug (214)
 
-YouTube Gaming 2.0 [0c 0q 0f 0s 0p], Google Code Competitions 1.9 [0c 0q 0f 0s 0p], Sparrow 1.9 [0c 0q 0f 0s 0p], MyTracks 1.9 [0c 0q 0f 0s 0p], Measure 1.9 [0c 0q 0f 0s 0p], Dropcam 1.9 [0c 0q 0f 0s 0p], Google Answers 1.8 [390c 0q 0f 0s 0p], Google Site Search 1.8 [0c 0q 0f 0s 0p], Areo 1.8 [0c 0q 0f 0s 0p], YouTube Originals 1.8 [0c 0q 0f 0s 0p], Google Blog Search 1.8 [0c 0q 0f 0s 0p], Word Lens 1.7 [0c 0q 0f 0s 0p], Google Map Maker 1.7 [0c 0q 0f 0s 0p], Google Trips 1.7 [0c 0q 0f 0s 0p], Google Clips 1.7 [183c 0q 0f 0s 0p], Google Play Newsstand 1.7 [0c 2q 0f 0s 0p], Keen 1.6 [0c 0q 0f 0s 0p], Google Insights for Search 1.6 [0c 0q 0f 0s 0p], Google Now Launcher 1.6 [0c 0q 0f 0s 0p], Fiber TV 1.6 [0c 0q 0f 0s 0p], Google Toolbar for Firefox 1.6 [0c 0q 0f 0s 0p], Google Pack 1.6 [0c 0q 0f 0s 0p], Google Correlate 1.6 [0c 0q 0f 0s 0p], Google Play Edition 1.6 [0c 0q 0f 0s 0p], Google Browser Sync 1.6 [0c 0q 0f 0s 0p], Google Directory 1.6 [0c 0q 0f 0s 0p], Google Notifier 1.6 [0c 5q 0f 0s 0p], Google Moderator 1.6 [0c 4q 0f 0s 0p], Reply 1.6 [0c 0q 2f 0s 0p], Tilt Brush 1.5 [441c 0q 0f 0s 0p], Songza 1.5 [0c 0q 0f 0s 0p], Quickoffice 1.5 [0c 8q 0f 0s 0p], Google Kick Start 1.5 [0c 0q 0f 0s 0p], Hire by Google 1.5 [0c 0q 0f 0s 0p], Knol 1.5 [0c 0q 0f 0s 0p], Google Spaces 1.5 [553c 0q 0f 0s 0p], Tango 1.5 [388c 0q 4f 0s 0p], Postini 1.5 [0c 0q 0f 0s 0p], Bump 1.4 [0c 0q 1f 0s 0p], YouTube Go 1.4 [0c 0q 0f 0s 0p], Google Hotpot 1.4 [0c 0q 1f 2s 0p], Google Listen 1.4 [0c 0q 3f 0s 0p], Chromecast Audio 1.4 [0c 0q 0f 0s 0p], Google Express 1.4 [0c 0q 0f 0s 0p], Google OnHub 1.4 [303c 0q 0f 0s 0p], Aardvark 1.4 [0c 0q 0f 0s 0p], Build with Chrome 1.4 [0c 0q 0f 0s 0p], Message Center 1.4 [0c 0q 0f 0s 0p], Datally 1.3 [0c 0q 0f 0s 0p], Dodgeball 1.3 [547c 0q 0f 0s 0p], Google Catalogs 1.3 [0c 0q 0f 0s 0p], Google Send to Phone 1.3 [0c 0q 0f 0s 0p], Meebo 1.3 [0c 6q 0f 0s 0p], Google Wallet Card 1.3 [0c 0q 0f 0s 0p], Google Cloud IoT Core 1.3 [0c 0q 0f 0s 0p], Dragonfly 1.3 [0c 0q 1f 0s 0p], Data Saver Extension for Chrome 1.3 [0c 0q 0f 0s 0p], VPN by Google One 1.3 [0c 0q 0f 0s 0p], Google Related 1.3 [0c 0q 0f 0s 0p], Google Go Links 1.3 [0c 0q 0f 0s 0p] ...
+YouTube Gaming 2.0 [0c 0q 0f 0s 0p], Google Code Competitions 1.9 [0c 0q 0f 0s 0p], Sparrow 1.9 [0c 0q 0f 0s 0p], MyTracks 1.9 [0c 0q 0f 0s 0p], Measure 1.9 [0c 0q 0f 0s 0p], Dropcam 1.9 [0c 0q 0f 0s 0p], Google Answers 1.8 [390c 0q 0f 0s 0p], Google Site Search 1.8 [0c 0q 0f 0s 0p], Areo 1.8 [0c 0q 0f 0s 0p], YouTube Originals 1.8 [0c 0q 0f 0s 0p], Google Blog Search 1.8 [0c 0q 0f 0s 0p], Word Lens 1.7 [0c 0q 0f 0s 0p], Google Map Maker 1.7 [0c 0q 0f 0s 0p], Google Trips 1.7 [0c 0q 0f 0s 0p], Google Clips 1.7 [183c 0q 0f 0s 0p], Google Play Newsstand 1.7 [0c 2q 0f 0s 0p], Keen 1.6 [0c 0q 0f 0s 0p], Google Insights for Search 1.6 [0c 0q 0f 0s 0p], Google Now Launcher 1.6 [0c 0q 0f 0s 0p], Fiber TV 1.6 [0c 0q 0f 0s 0p], Google Toolbar for Firefox 1.6 [0c 0q 0f 0s 0p], Google Pack 1.6 [0c 0q 0f 0s 0p], Google Correlate 1.6 [0c 0q 0f 0s 0p], Google Browser Sync 1.6 [0c 0q 0f 0s 0p], Google Play Edition 1.6 [0c 0q 0f 0s 0p], Google Directory 1.6 [0c 0q 0f 0s 0p], Google Notifier 1.6 [0c 5q 0f 0s 0p], Google Moderator 1.6 [0c 4q 0f 0s 0p], Reply 1.6 [0c 0q 2f 0s 0p], Tilt Brush 1.5 [441c 0q 0f 0s 0p], Songza 1.5 [0c 0q 0f 0s 0p], Quickoffice 1.5 [0c 8q 0f 0s 0p], Hire by Google 1.5 [0c 0q 0f 0s 0p], Knol 1.5 [0c 0q 0f 0s 0p], Google Kick Start 1.5 [0c 0q 0f 0s 0p], Google Spaces 1.5 [553c 0q 0f 0s 0p], Tango 1.5 [388c 0q 4f 0s 0p], Postini 1.5 [0c 0q 0f 0s 0p], Bump 1.4 [0c 0q 1f 0s 0p], Google Hotpot 1.4 [0c 0q 1f 2s 0p], YouTube Go 1.4 [0c 0q 0f 0s 0p], Google Listen 1.4 [0c 0q 3f 0s 0p], Chromecast Audio 1.4 [0c 0q 0f 0s 0p], Google Express 1.4 [0c 0q 0f 0s 0p], Google OnHub 1.4 [303c 0q 0f 0s 0p], Aardvark 1.4 [0c 0q 0f 0s 0p], Build with Chrome 1.4 [0c 0q 0f 0s 0p], Message Center 1.4 [0c 0q 0f 0s 0p], Datally 1.3 [0c 0q 0f 0s 0p], Dodgeball 1.3 [547c 0q 0f 0s 0p], Google Catalogs 1.3 [0c 0q 0f 0s 0p], Google Send to Phone 1.3 [0c 0q 0f 0s 0p], Meebo 1.3 [0c 6q 0f 0s 0p], Google Cloud IoT Core 1.3 [0c 0q 0f 0s 0p], Dragonfly 1.3 [0c 0q 1f 0s 0p], Google Wallet Card 1.3 [0c 0q 0f 0s 0p], VPN by Google One 1.3 [0c 0q 0f 0s 0p], Google Related 1.3 [0c 0q 0f 0s 0p], Data Saver Extension for Chrome 1.3 [0c 0q 0f 0s 0p], Google Go Links 1.3 [0c 0q 0f 0s 0p] ...
 
 `*` = Haiku's level (Jev's confidence was low); `^` = lifted into Null pointer exception by evidence {'clicks': 30000, 'se': 1000, 'stars': 20000}. [clicks/month, Stack Exchange questions, distro families, GitHub stars, Hacker News people]

@@ -1,0 +1,61 @@
+{
+ "model": "claude-sonnet-5-6",
+ "input": "5c828122ae87b8ab",
+ "rejected": [
+  {
+   "guess": "d3d11.dll",
+   "verdict": "bank-gap",
+   "why": "Direct3D 11 runtime DLL that ships in System32, squarely within the libraries sub-kind."
+  }
+ ],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "narrower",
+   "note": "Takes 'file' literally, so system folders do not count."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "narrower",
+   "note": "Leans to low-level OS files and rejects folders and, to a degree, assets such as fonts."
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Expects specific core-component files, not folders or incidental assets and caches."
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist",
+   "relation": "narrower",
+   "note": "Includes built-in programs and runtime files but does not count folders as files."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "System32",
+   "objection": "All four readers' sense of 'file': it is a folder, not a file."
+  },
+  {
+   "answer": "SysWOW64",
+   "objection": "All four readers: a system directory, not a file."
+  },
+  {
+   "answer": "Users",
+   "objection": "All four readers: a folder, not a file."
+  },
+  {
+   "answer": "ProgramData",
+   "objection": "All four readers: a folder, not a file."
+  },
+  {
+   "answer": "DOS",
+   "objection": "All four readers: reads as the operating system or at best a folder, not a file."
+  }
+ ],
+ "clarity": 2,
+ "issue": "The prompt asks for a file, but the scope and bank also count folders, which all four readers object to at the reveal.",
+ "reword": "Name a file or folder that Windows or MS-DOS itself ships or creates (a program, DLL, driver, config file, system folder and so on)",
+ "sourcing": "curated",
+ "sourcing_why": "The members are real named files and folders, but no single authoritative list covers every Windows and MS-DOS version, including files created at runtime.",
+ "structure": "fine"
+}

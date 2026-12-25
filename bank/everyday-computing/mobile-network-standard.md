@@ -13,7 +13,7 @@ id: mobile-network-standard · domain: everyday-computing · status: approved
 ## Null pointer exception
 - 1G | first generation | 1st generation (auto)
 - 6G | sixth generation | 6th generation | IMT-2030 (auto)
-- 5G NR | New Radio | 5G New Radio | NR-U (auto)
+- 5G NR | New Radio | 5G New Radio | NR-U | NR (auto)
 - GPRS | General Packet Radio Service | General Packet Radio System (auto)
 - UMTS | Universal Mobile Telecommunications System | Universal Mobile Telecommunication System (auto)
 - CDMA | Code Division Multiple Access (auto)

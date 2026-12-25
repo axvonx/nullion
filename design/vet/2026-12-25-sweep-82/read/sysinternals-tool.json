@@ -1,0 +1,59 @@
+{
+ "prompt": "Name a Sysinternals tool",
+ "model": "claude-sonnet-5-6",
+ "input": "0bd17cb0c3bdf8d7",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Name any utility from Microsoft's Sysinternals suite for Windows, the Mark Russinovich tools, though I only know the few I've used when debugging processes, files or network calls.",
+   "answers": [
+    "procmon",
+    "procexp",
+    "autoruns",
+    "psexec",
+    "tcpview",
+    "handle"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Name any tool in the Windows Sysinternals suite, including the command-line ones and the lower-level memory, disk and debugging utilities.",
+   "answers": [
+    "procexp",
+    "procmon",
+    "psexec",
+    "windbg",
+    "dbgview",
+    "vmmap"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "This sounds like tools for looking inside an operating system, probably the Windows ones from Windows Internals, though I might wrongly include built-in Windows utilities.",
+   "answers": [
+    "process explorer",
+    "process monitor",
+    "autoruns",
+    "task manager",
+    "tcpview",
+    "strings"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name one of those free Microsoft troubleshooting programs that people on forums tell you to download to find malware, startup junk or what's hogging a file.",
+   "answers": [
+    "process explorer",
+    "autoruns",
+    "process monitor",
+    "tcpview",
+    "bginfo",
+    "rammap"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Any tool ever published under the Sysinternals or earlier Winternals/NTInternals name, including discontinued ones such as Filemon, Regmon or NewSID.",
+  "Any system-internals inspection tool in general, on any OS (strace, lsof, Task Manager), from reading 'sysinternals' as a generic word."
+ ]
+}

@@ -1,0 +1,101 @@
+{
+ "model": "claude-sonnet-5-6",
+ "input": "24a6955d01287435",
+ "rejected": [
+  {
+   "guess": "celery",
+   "verdict": "bank-gap",
+   "why": "The scope explicitly accepts bare \"Celery\" as an alias of Celery beat, so the matcher is missing the alias."
+  },
+  {
+   "guess": "sidekiq",
+   "verdict": "scope-out",
+   "why": "A background-job reader sensibly includes it, especially as it can schedule delayed jobs, but the scope excludes plain job queues."
+  },
+  {
+   "guess": "jenkins",
+   "verdict": "scope-out",
+   "why": "It is widely used to run scheduled jobs, but the scope excludes CI/CD services."
+  },
+  {
+   "guess": "k8s",
+   "verdict": "bank-gap",
+   "why": "It is the standard short form of Kubernetes, which the scope accepts as an alias for CronJob and Job scheduling."
+  },
+  {
+   "guess": "sge",
+   "verdict": "bank-gap",
+   "why": "SGE (Sun Grid Engine) is the usual abbreviation for Grid Engine, which is in the bank."
+  },
+  {
+   "guess": "yarn",
+   "verdict": "bank-gap",
+   "why": "Bare YARN unambiguously means Hadoop YARN in this category."
+  },
+  {
+   "guess": "round robin",
+   "verdict": "fair",
+   "why": "It is a scheduling algorithm, not a job scheduler or workload manager."
+  },
+  {
+   "guess": "task manager",
+   "verdict": "fair",
+   "why": "Task Manager monitors and ends processes and does not schedule jobs."
+  },
+  {
+   "guess": "crontab",
+   "verdict": "scope-out",
+   "why": "Players use it to mean cron, but the scope rules out the command and file name."
+  }
+ ],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "wider",
+   "note": "Includes plain background job queues, and tried CI as a scheduled task runner."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "narrower",
+   "note": "Holds \"workload manager\" to HPC or EDA cluster dispatch, with cron as the trivial case."
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "relation": "wider",
+   "note": "Allows scheduling algorithms alongside cluster managers and OS tools."
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist non-programmer",
+   "relation": "wider",
+   "note": "Also includes tools that manage what is currently running."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "Hangfire",
+   "objection": "systems engineer: an in-app .NET job library, not a machine or cluster scheduler"
+  },
+  {
+   "answer": "APScheduler",
+   "objection": "systems engineer: an in-process Python timer library, not system or cluster software"
+  },
+  {
+   "answer": "Azure Logic Apps",
+   "objection": "systems engineer: a SaaS integration workflow builder, not a batch dispatcher"
+  },
+  {
+   "answer": "Azure Data Factory",
+   "objection": "systems engineer: a data integration service, not a workload manager"
+  },
+  {
+   "answer": "MySQL Event Scheduler",
+   "objection": "systems engineer: fires SQL inside a database and dispatches no jobs to machines"
+  }
+ ],
+ "clarity": 2,
+ "issue": "The prompt does not signal that CI services and plain job queues are excluded, while \"workload manager\" suggests to some players a cluster-only field narrower than the bank's app libraries and cloud workflow services.",
+ "reword": "Name a job scheduler (timed, batch or workflow; not CI or job queues)",
+ "sourcing": "curated",
+ "sourcing_why": "The members are real named systems, but no single registry covers OS timers, batch systems, libraries, cloud services and orchestrators.",
+ "structure": "fine"
+}

@@ -1,0 +1,64 @@
+{
+ "prompt": "Name a job scheduler or workload manager",
+ "model": "claude-sonnet-5-6",
+ "input": "7d6d5b4c193b8f3e",
+ "players": [
+  {
+   "who": "web or app developer",
+   "reads_as": "Name a tool that runs tasks on a schedule or from a queue, which I'd widen to include background job libraries and pipeline orchestrators as well as cron.",
+   "answers": [
+    "cron",
+    "airflow",
+    "celery",
+    "sidekiq",
+    "jenkins",
+    "k8s"
+   ]
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "reads_as": "Name software that dispatches batch jobs onto machines, mainly HPC or EDA cluster managers, with cron as the trivial case.",
+   "answers": [
+    "slurm",
+    "lsf",
+    "pbs",
+    "sge",
+    "htcondor",
+    "cron"
+   ]
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "reads_as": "Name a system that schedules jobs, leaning to cluster managers but possibly including OS tools and, mistakenly or not, scheduling algorithms.",
+   "answers": [
+    "cron",
+    "slurm",
+    "kubernetes",
+    "yarn",
+    "mesos",
+    "round robin"
+   ]
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist non-programmer",
+   "reads_as": "Name a program that makes my computer do things automatically at set times or manages what's running.",
+   "answers": [
+    "task scheduler",
+    "cron",
+    "task manager",
+    "crontab",
+    "systemd",
+    "launchd"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Narrow: only HPC/cluster batch workload managers (Slurm, PBS, LSF), excluding cron-like timers.",
+  "Narrow: only time-based schedulers on a single machine (cron, at, Windows Task Scheduler, launchd, systemd timers).",
+  "Wider: workflow and data pipeline orchestrators (Airflow, Luigi, Prefect, Dagster) count.",
+  "Wider: application task queues and background job libraries (Celery, Sidekiq, Quartz, Hangfire) count.",
+  "Wider: container and cluster resource orchestrators (Kubernetes, Nomad, Mesos, YARN) count.",
+  "Different sense: OS CPU schedulers (CFS, EEVDF) or scheduling algorithms (round robin, FIFO, shortest job first).",
+  "Enterprise workload automation products (Control-M, AutoSys, Tivoli Workload Scheduler, mainframe JES2) as the intended field."
+ ]
+}

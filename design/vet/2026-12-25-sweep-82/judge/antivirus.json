@@ -1,0 +1,61 @@
+{
+ "model": "claude-sonnet-5-6",
+ "input": "d8eb3f615b1d008a",
+ "rejected": [
+  {
+   "guess": "defender",
+   "verdict": "bank-gap",
+   "why": "It is the everyday short name for Windows Defender, which the scope includes and the bank holds as Microsoft Defender Antivirus, so the bare alias is missing."
+  }
+ ],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "matches",
+   "note": "Consumer and endpoint scanners including built-ins; the reveal objections are mostly to server-side tools and components."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "matches",
+   "note": "Includes open-source, server-side and OS built-in scanners, as the scope does."
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Treats antivirus as distinct from anti-spyware, cleanup tools and built-in app checking."
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist",
+   "relation": "narrower",
+   "note": "Limits the answers to PC apps, leaving out mobile and server products."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "AdwCleaner",
+   "objection": "CS student: an adware cleanup tool, not an antivirus."
+  },
+  {
+   "answer": "Spybot – Search & Destroy",
+   "objection": "CS student: anti-spyware, not antivirus."
+  },
+  {
+   "answer": "Avast Mobile Security",
+   "objection": "Gamer: a phone app, not a PC antivirus."
+  },
+  {
+   "answer": "ImunifyAV",
+   "objection": "Gamer: a web hosting server scanner, not a PC app."
+  },
+  {
+   "answer": "Google Play Protect",
+   "objection": "CS student and gamer: a built-in Android app checker, not an antivirus program for a PC."
+  }
+ ],
+ "clarity": 2,
+ "issue": "The bare guess \"defender\" is rejected, and some players read \"antivirus program\" as leaving out anti-spyware, cleanup, mobile or server tools that the bank accepts.",
+ "reword": "Name an antivirus or anti-malware product (any platform)",
+ "sourcing": "curated",
+ "sourcing_why": "The products are real and named, but no authoritative registry covers current and historical scanners, so they must be gathered from many sources.",
+ "structure": "fine"
+}

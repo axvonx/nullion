@@ -1,0 +1,55 @@
+{
+ "model": "claude-sonnet-5-6",
+ "input": "0aae4f53f20c02e8",
+ "rejected": [],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "narrower",
+   "note": "Means command and clause words they write in queries, not every listed non-reserved word such as diagnostics items or option words."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "narrower",
+   "note": "Thinks mainly of basic statement words from occasional database use."
+  },
+  {
+   "who": "CS student",
+   "relation": "narrower",
+   "note": "Holds to standard SQL from coursework, while the scope also takes engine-specific words and clauses."
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist",
+   "relation": "narrower",
+   "note": "Expects recognisable capitalised command words only."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "MESSAGE_OCTET_LENGTH",
+   "objection": "Web developer and gamer: reads as a diagnostics field or internal variable, not a word they would write as a command or clause."
+  },
+  {
+   "answer": "FORTRAN",
+   "objection": "Gamer and embedded engineer: a programming language name, not a database command word."
+  },
+  {
+   "answer": "ZEROFILL",
+   "objection": "CS student: a MySQL-only column attribute, not standard SQL."
+  },
+  {
+   "answer": "DISTRIBUTE BY",
+   "objection": "CS student: a Hive clause, not standard SQL."
+  },
+  {
+   "answer": "CSV",
+   "objection": "Gamer and embedded engineer: a file format, not a command word."
+  }
+ ],
+ "clarity": 1,
+ "issue": "Players picture familiar command and clause words, while the bank's deep tiers also hold obscure non-reserved and vendor words that some will not recognise as keywords, although they are.",
+ "reword": null,
+ "sourcing": "enumerable",
+ "sourcing_why": "The ISO/IEC 9075 standard and major engines' documentation publish keyword lists, though multi-word clauses need some assembly.",
+ "structure": "fine"
+}

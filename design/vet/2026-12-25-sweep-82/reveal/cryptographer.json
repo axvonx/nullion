@@ -1,0 +1,134 @@
+{
+ "model": "claude-sonnet-5-6",
+ "input": "1b453f9140162b2e",
+ "players": [
+  {
+   "who": "web or app developer",
+   "objects_to": [
+    {
+     "answer": "Avinash Kak",
+     "why": "Known for computer vision and teaching notes, not for cryptography."
+    },
+    {
+     "answer": "XiaoFeng Wang",
+     "why": "A systems security researcher, not someone known for cryptography."
+    },
+    {
+     "answer": "Charles Barbier",
+     "why": "Known for the tactile writing that led to Braille, which isn't cryptography."
+    },
+    {
+     "answer": "John Adye",
+     "why": "Ran GCHQ; an intelligence chief isn't a cryptography figure."
+    },
+    {
+     "answer": "Betty Webb",
+     "why": "A Bletchley veteran doing support work, not known for cryptography itself."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "John Adye",
+     "why": "An agency director who managed, without designing or breaking ciphers."
+    },
+    {
+     "answer": "Peter Marychurch",
+     "why": "Another GCHQ director, not a cipher designer or breaker."
+    },
+    {
+     "answer": "Betty Webb",
+     "why": "Catalogued and paraphrased intercepts rather than breaking them."
+    },
+    {
+     "answer": "Rozanne Colchester",
+     "why": "Did intelligence support work, not cipher breaking."
+    },
+    {
+     "answer": "Heinz Bonatz",
+     "why": "Headed a naval intelligence service; an administrator."
+    },
+    {
+     "answer": "Charles Barbier",
+     "why": "A reading-by-touch code is an encoding, not a cipher."
+    },
+    {
+     "answer": "Avinash Kak",
+     "why": "Explains ciphers in course notes but didn't design or break notable ones."
+    },
+    {
+     "answer": "XiaoFeng Wang",
+     "why": "Finds system security flaws, not cipher designs or breaks."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "Betty Webb",
+     "why": "A wartime staff member, not a researcher with an algorithm or theory."
+    },
+    {
+     "answer": "John Adye",
+     "why": "An intelligence administrator with no textbook result."
+    },
+    {
+     "answer": "Peter Marychurch",
+     "why": "An agency director, not a researcher."
+    },
+    {
+     "answer": "Heinz Bonatz",
+     "why": "A military intelligence officer, not a researcher."
+    },
+    {
+     "answer": "Rozanne Colchester",
+     "why": "Intelligence work, with no algorithm, protocol or theory."
+    },
+    {
+     "answer": "Jean Argles",
+     "why": "Wartime service, not credited research."
+    },
+    {
+     "answer": "Charles Barbier",
+     "why": "Invented a tactile writing system, not a cryptographic algorithm."
+    },
+    {
+     "answer": "XiaoFeng Wang",
+     "why": "His research is systems security, not cryptographic algorithms or theory."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist",
+   "objects_to": [
+    {
+     "answer": "XiaoFeng Wang",
+     "why": "A security researcher who neither makes nor breaks codes."
+    },
+    {
+     "answer": "Avinash Kak",
+     "why": "A professor who teaches the subject, not a famous codemaker or breaker."
+    },
+    {
+     "answer": "Mohamed M. Atalla",
+     "why": "Built banking PIN security hardware, more engineer than codemaker."
+    },
+    {
+     "answer": "John Adye",
+     "why": "A spy agency boss, not a codebreaker."
+    },
+    {
+     "answer": "Peter Marychurch",
+     "why": "Ran GCHQ, which isn't the same as cracking codes."
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

@@ -1,0 +1,142 @@
+{
+ "model": "claude-sonnet-5-6",
+ "input": "caace608a3766f2b",
+ "players": [
+  {
+   "who": "web or app developer",
+   "objects_to": [
+    {
+     "answer": "Tensor2Tensor",
+     "why": "A general deep learning library, not a translation product or service."
+    },
+    {
+     "answer": "Fairseq",
+     "why": "A general sequence modelling toolkit; you'd have to train or load a model to translate anything."
+    },
+    {
+     "answer": "CTranslate2",
+     "why": "An inference engine for running Transformer models, not a translator itself."
+    },
+    {
+     "answer": "Georgetown–IBM experiment",
+     "why": "A 1954 demonstration, not software or a service."
+    },
+    {
+     "answer": "Eurotra",
+     "why": "A research programme that never became a usable service."
+    },
+    {
+     "answer": "Caitra",
+     "why": "A research tool for assisting human translators, not automatic translation."
+    },
+    {
+     "answer": "Moses for Mere Mortals",
+     "why": "Helper scripts for setting up Moses, not a translator of its own."
+    },
+    {
+     "answer": "Distributed Language Translation",
+     "why": "A research project, not something you can use or integrate."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "CTranslate2",
+     "why": "A runtime that executes models; the translation system is whatever model you load into it."
+    },
+    {
+     "answer": "Tensor2Tensor",
+     "why": "A general machine learning library, not a translator."
+    },
+    {
+     "answer": "Fairseq",
+     "why": "A general-purpose training toolkit, not a translation system."
+    },
+    {
+     "answer": "Georgetown–IBM experiment",
+     "why": "An experiment is an event, not a system you can name as a translator."
+    },
+    {
+     "answer": "Eurotra",
+     "why": "A funded project rather than a working translator."
+    },
+    {
+     "answer": "Moses for Mere Mortals",
+     "why": "A wrapper of scripts around Moses, not a separate system."
+    },
+    {
+     "answer": "Caitra",
+     "why": "A computer-aided translation interface for humans."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "Tensor2Tensor",
+     "why": "A general deep learning library that was used for MT, not an MT system."
+    },
+    {
+     "answer": "CTranslate2",
+     "why": "An inference engine, not a system or model."
+    },
+    {
+     "answer": "Fairseq",
+     "why": "A general sequence-to-sequence toolkit rather than an MT system."
+    },
+    {
+     "answer": "Moses for Mere Mortals",
+     "why": "Installation and workflow scripts for Moses, not a distinct system."
+    },
+    {
+     "answer": "Caitra",
+     "why": "A computer-assisted translation tool built on top of MT."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist",
+   "objects_to": [
+    {
+     "answer": "Tensor2Tensor",
+     "why": "A programming library, nothing you can paste game text into."
+    },
+    {
+     "answer": "Fairseq",
+     "why": "A developer toolkit, not a translator app or site."
+    },
+    {
+     "answer": "CTranslate2",
+     "why": "Backend code that runs models, not a translator."
+    },
+    {
+     "answer": "Georgetown–IBM experiment",
+     "why": "A Cold War era demo, not an app or website."
+    },
+    {
+     "answer": "Eurotra",
+     "why": "An old European research project nobody could use to read chat."
+    },
+    {
+     "answer": "Moses",
+     "why": "A research toolkit you train yourself, not a translator you open."
+    },
+    {
+     "answer": "AN/GSQ-16 Automatic Language Translator",
+     "why": "Military hardware from the Cold War, not an app or website."
+    },
+    {
+     "answer": "Caitra",
+     "why": "A research aid for professional translators, not for reading foreign text."
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

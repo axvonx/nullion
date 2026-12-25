@@ -1,0 +1,60 @@
+{
+ "prompt": "Name an AWS service",
+ "model": "claude-sonnet-5-6",
+ "input": "e5604bdd4fdc0d92",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Name any Amazon Web Services product, with the common short names like S3 or Lambda counting, and obscure ones presumably scoring more.",
+   "answers": [
+    "s3",
+    "lambda",
+    "ec2",
+    "dynamodb",
+    "cloudfront",
+    "sqs"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Name any AWS cloud offering, and I'd reach for the infrastructure basics first and then the IoT and hardware-adjacent ones.",
+   "answers": [
+    "ec2",
+    "s3",
+    "iot core",
+    "greengrass",
+    "lambda",
+    "freertos"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Name one of Amazon's cloud services, mostly the headline compute, storage and database ones I've seen in courses.",
+   "answers": [
+    "EC2",
+    "S3",
+    "Lambda",
+    "RDS",
+    "DynamoDB",
+    "SageMaker"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name something Amazon sells under its cloud business, which I might widen to any Amazon tech product I've heard mentioned alongside servers.",
+   "answers": [
+    "s3",
+    "ec2",
+    "cloudfront",
+    "gamelift",
+    "route 53",
+    "lightsail"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Any AWS-branded offering, including features or sub-products such as S3 Glacier, Lambda@Edge or Spot Instances, not only top-level services.",
+  "Include retired or renamed services such as SimpleDB, CodeStar or Elasticsearch Service, not only current ones.",
+  "Include AWS-run open-source projects, SDKs and tools such as CDK, Firecracker or Bottlerocket as \"services\"."
+ ]
+}

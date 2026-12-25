@@ -1,0 +1,63 @@
+{
+ "prompt": "Name a Soviet or Eastern Bloc computer",
+ "model": "claude-sonnet-5-6",
+ "input": "eec270fa76e2165d",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Name any model or family of computer designed or built in the USSR or a Warsaw Pact country, probably from the Cold War era, with clones counting.",
+   "answers": [
+    "BESM",
+    "Elektronika",
+    "Agat",
+    "Pravetz",
+    "Robotron",
+    "Setun"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Name a specific computer line from the USSR or Eastern Bloc, mainframes, minis and micros all fair, but a chip or CPU alone would not count.",
+   "answers": [
+    "BESM-6",
+    "ES EVM",
+    "Elektronika BK-0010",
+    "SM-4",
+    "Elbrus",
+    "Setun"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Name a historically notable computer from the Soviet sphere, mostly the pioneering machines that show up in computing history.",
+   "answers": [
+    "Setun",
+    "BESM",
+    "MESM",
+    "Strela",
+    "Ural",
+    "Elbrus"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name an old Eastern Bloc home computer, especially the ZX Spectrum clones and game-playing micros, or the machine Tetris was written on.",
+   "answers": [
+    "Elektronika 60",
+    "Pentagon",
+    "Agat",
+    "Pravetz",
+    "BK-0010",
+    "Robotron"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Home computers or personal microcomputers only, excluding mainframes and minicomputers.",
+  "Only machines from the USSR itself, treating 'Soviet or Eastern Bloc' loosely as 'Russian'.",
+  "Manufacturers or brands (Robotron, Elektronika, Tesla) count as an answer, not just specific models.",
+  "Original designs only, excluding clones of Western machines such as Spectrum, Apple II, IBM or DEC copies.",
+  "Calculators and programmable handhelds (e.g. Elektronika MK-61) count as computers.",
+  "Yugoslav machines such as Galaksija count, reading 'Eastern Bloc' loosely as any socialist European state."
+ ]
+}

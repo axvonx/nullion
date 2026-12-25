@@ -1,0 +1,64 @@
+{
+ "prompt": "Name a Windows command",
+ "model": "claude-sonnet-5-6",
+ "input": "26ff865bd54fe84c",
+ "players": [
+  {
+   "who": "web or app developer",
+   "reads_as": "Name any command you can type into a Windows terminal (cmd or PowerShell), including common cross-platform CLI tools but not keyboard shortcuts.",
+   "answers": [
+    "dir",
+    "cd",
+    "ipconfig",
+    "netstat",
+    "taskkill",
+    "findstr"
+   ]
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "reads_as": "Name a built-in Windows command-line command or utility, favouring admin and diagnostic ones run from cmd.",
+   "answers": [
+    "ipconfig",
+    "chkdsk",
+    "diskpart",
+    "sfc",
+    "netsh",
+    "bcdedit"
+   ]
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "reads_as": "Name a command-prompt command, the Windows counterpart of Unix shell commands like ls or cp.",
+   "answers": [
+    "dir",
+    "cd",
+    "copy",
+    "del",
+    "mkdir",
+    "ping"
+   ]
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist",
+   "reads_as": "Name something you type into Command Prompt or the Run box to fix, check or open things.",
+   "answers": [
+    "ipconfig",
+    "ping",
+    "sfc /scannow",
+    "regedit",
+    "msconfig",
+    "shutdown"
+   ]
+  }
+ ],
+ "other_readings": [
+  "PowerShell cmdlets only, such as Get-ChildItem or Get-Process.",
+  "Strictly cmd.exe internal commands, excluding external executables such as ipconfig or ping.",
+  "Run-dialog shortcuts that open GUI tools, such as regedit, msconfig, services.msc or winver.",
+  "Keyboard shortcuts or Windows-key commands, such as Win+R, Ctrl+Alt+Del or Alt+F4.",
+  "GUI menu or context-menu actions, such as copy, paste, restart or shut down.",
+  "Spoken voice commands for Windows voice access or Cortana, such as \"open Notepad\".",
+  "Win32 API window commands or messages, such as WM_COMMAND or ShowWindow flags."
+ ]
+}

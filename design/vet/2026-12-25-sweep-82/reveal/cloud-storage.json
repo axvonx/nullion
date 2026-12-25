@@ -1,0 +1,72 @@
+{
+ "model": "claude-sonnet-5-6",
+ "input": "fdf1fa5b1e2dcc21",
+ "players": [
+  {
+   "who": "web or app developer",
+   "objects_to": [
+    {
+     "answer": "Unison",
+     "why": "It's a command-line file synchronizer you run between your own machines, not a cloud service."
+    },
+    {
+     "answer": "Syncthing",
+     "why": "Peer-to-peer software with no cloud storage and no hosted service behind it."
+    },
+    {
+     "answer": "SparkleShare",
+     "why": "A Git-based sync client that needs your own repo host, so it isn't a storage service itself."
+    },
+    {
+     "answer": "Pogoplug",
+     "why": "I think of it as a box that shares your own drives, more gadget than cloud service, even with its later cloud plan."
+    },
+    {
+     "answer": "Immich",
+     "why": "A self-hosted photo and video manager, an app you deploy rather than a storage or sync service."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "objects_to": [],
+   "bothered": "none"
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "Syncthing",
+     "why": "It syncs directly between devices, so nothing is stored online."
+    },
+    {
+     "answer": "Resilio Sync",
+     "why": "Peer-to-peer syncing isn't online file storage."
+    },
+    {
+     "answer": "Unison",
+     "why": "That's a local synchronization program, not an online storage service."
+    },
+    {
+     "answer": "SparkleShare",
+     "why": "It's client software on top of Git, not a storage provider."
+    },
+    {
+     "answer": "Immich",
+     "why": "It's photo management software you host yourself, not an online service."
+    },
+    {
+     "answer": "WD My Cloud",
+     "why": "It's a network drive sitting in your house, despite the name."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist",
+   "objects_to": [],
+   "bothered": "none"
+  }
+ ]
+}

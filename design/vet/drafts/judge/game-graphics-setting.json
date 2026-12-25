@@ -1,0 +1,61 @@
+{
+ "model": "claude-sonnet-5-6",
+ "input": "3877973ed4cf3ba7",
+ "rejected": [
+  {
+   "guess": "resolution",
+   "verdict": "scope-out",
+   "why": "Resolution is usually one of the first options in a PC game's video menu, so it fits the prompt as written; only the scope and the Accepts line exclude it."
+  }
+ ],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "wider",
+   "note": "Counts any video-menu toggle or slider, including resolution."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "wider",
+   "note": "Counts rendering and display options, including resolution."
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Reads 'graphics setting' as a tunable rendering technique, not window, device, preset or accessibility controls."
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist",
+   "relation": "wider",
+   "note": "Counts anything in the video menu that affects FPS or looks, which would naturally include resolution."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "fullscreen",
+   "objection": "CS student: a window mode, not a rendering technique."
+  },
+  {
+   "answer": "Graphics adapter",
+   "objection": "CS student: a hardware choice, not a rendering technique."
+  },
+  {
+   "answer": "Colorblind mode",
+   "objection": "CS student: an accessibility option, not a rendering technique."
+  },
+  {
+   "answer": "graphics preset",
+   "objection": "CS student: a bundle of settings, not a technique."
+  },
+  {
+   "answer": "AMD Anti-Lag",
+   "objection": "CS student: reduces input latency and renders nothing."
+  }
+ ],
+ "clarity": 2,
+ "issue": "Players naturally count resolution as a video-menu graphics setting, but the scope rejects it and the prompt gives no warning.",
+ "reword": "Name a graphics setting in a PC game's video menu, other than resolution (e.g. anti-aliasing, V-Sync)",
+ "sourcing": "curated",
+ "sourcing_why": "Settings and techniques are real and named, but no authoritative registry exists, so they must be assembled from game menus, vendor documentation and wikis.",
+ "structure": "fine"
+}

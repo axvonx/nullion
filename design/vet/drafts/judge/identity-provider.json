@@ -1,0 +1,61 @@
+{
+ "model": "claude-sonnet-5-6",
+ "input": "ece4a26acc726a9a",
+ "rejected": [
+  {
+   "guess": "google workspace",
+   "verdict": "bank-gap",
+   "why": "It is a named hosted service that holds organisation accounts, has a directory and acts as an SSO identity provider, so it meets the scope definition; it could also be a separate answer or an alias of Google Cloud Identity."
+  }
+ ],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "matches",
+   "note": "Covers both customer auth and workforce identity, and excludes protocols."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "narrower",
+   "note": "Counts only IT-run account and SSO systems, not consumer logins or app-developer auth."
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Limits it to identity management and SSO for an organisation."
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist",
+   "relation": "narrower",
+   "note": "Mainly work or school login, and unsure whether consumer 'Sign in with' services count."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "Google Sign-In",
+   "objection": "CS student and systems engineer: a consumer login button, not enterprise identity."
+  },
+  {
+   "answer": "Sign in with Apple",
+   "objection": "CS student and systems engineer: consumer federated login that no organisation's IT runs."
+  },
+  {
+   "answer": "Microsoft account",
+   "objection": "CS student and systems engineer: a personal account, not the company directory or SSO."
+  },
+  {
+   "answer": "Firebase Authentication",
+   "objection": "Systems engineer: a backend for app developers' users, not an enterprise account system."
+  },
+  {
+   "answer": "Clerk",
+   "objection": "Systems engineer: a web-app login component, not enterprise directory or SSO."
+  }
+ ],
+ "clarity": 2,
+ "issue": "'Enterprise' suggests only organisational IT systems, but the bank also counts consumer sign-ins and app-developer auth services.",
+ "reword": "Name a sign-in service, identity system or directory product (not a protocol)",
+ "sourcing": "curated",
+ "sourcing_why": "The members are real named products, but no single registry lists them, so they must be assembled from many places.",
+ "structure": "fine"
+}

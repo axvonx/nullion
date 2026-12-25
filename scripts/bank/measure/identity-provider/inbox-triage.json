@@ -1,0 +1,233 @@
+{
+ "AWS Directory Service": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:18 UTC",
+   "why": "AWS managed directory service."
+  }
+ ],
+ "Active Directory Lightweight Directory Services": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:18 UTC",
+   "why": "Distinct Microsoft LDAP directory service, formerly ADAM."
+  }
+ ],
+ "Alibaba Cloud Resource Access Management": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:18 UTC",
+   "why": "Alibaba Cloud's IAM service."
+  }
+ ],
+ "Apache Syncope": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:18 UTC",
+   "why": "Open source identity management system."
+  }
+ ],
+ "Arcot A-OK": [
+  {
+   "first_why": "Arcot authentication product; SSO or directory features not confirmed.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:18 UTC",
+   "why": "Arcot's hosted authentication service, listed among SAML products; federates logins for other systems."
+  }
+ ],
+ "Aruba ClearPass": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:18 UTC",
+   "why": "Authentication and access policy server, comparable to Cisco ISE."
+  }
+ ],
+ "Australian Access Federation": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:18 UTC",
+   "why": "Operated identity federation service providing SSO for research and education."
+  }
+ ],
+ "Cisco Secure Access Control Server": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:18 UTC",
+   "why": "Cisco's discontinued authentication server."
+  }
+ ],
+ "Google Cloud IAM": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:18 UTC",
+   "why": "Google's cloud IAM service, distinct from Cloud Identity."
+  }
+ ],
+ "Google Workspace": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-25 13:18 UTC",
+   "why": "Productivity suite, not an identity product; Cloud Identity is separate."
+  }
+ ],
+ "Higgins": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:18 UTC",
+   "why": "Eclipse Higgins, an open source identity management project."
+  }
+ ],
+ "IBM Cloud IAM": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:18 UTC",
+   "why": "IBM's cloud identity and access management service."
+  }
+ ],
+ "Login with Amazon": [
+  {
+   "first_why": "Consumer vendor sign-in; scope names only Google, Microsoft, Apple.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:18 UTC",
+   "why": "Amazon's vendor sign-in service, analogous to Google Sign-In; not a social network login."
+  }
+ ],
+ "MineID": [
+  {
+   "first_why": "Obscure login backend; unclear whether it is a qualifying identity service.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:18 UTC",
+   "why": "MineID was a real hosted OAuth login and identity service with its own backend."
+  }
+ ],
+ "NFDI AAI": [
+  {
+   "first_why": "Research infrastructure AAI initiative; unclear if a nameable product or service.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:18 UTC",
+   "why": "Named federated login and access infrastructure run for German NFDI research consortia."
+  }
+ ],
+ "Network Policy Server": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:18 UTC",
+   "why": "Microsoft's RADIUS authentication server product."
+  }
+ ],
+ "Omada Identity": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:18 UTC",
+   "why": "Identity governance and administration product."
+  }
+ ],
+ "One Identity": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:18 UTC",
+   "why": "Identity management vendor whose name stands for its products."
+  }
+ ],
+ "Oracle Access Manager": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:18 UTC",
+   "why": "Oracle's web single sign-on and access management product."
+  }
+ ],
+ "Oracle Cloud Infrastructure IAM": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:18 UTC",
+   "why": "Oracle's cloud identity and access management service."
+  }
+ ],
+ "RSA ID Plus": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:18 UTC",
+   "why": "RSA's cloud identity platform with SSO."
+  }
+ ],
+ "Silverfort": [
+  {
+   "first_why": "Identity security and MFA platform; SSO or directory features unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:18 UTC",
+   "why": "Identity security platform enforcing MFA and access across Active Directory and cloud identity providers."
+  }
+ ],
+ "SuperTokens": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:18 UTC",
+   "why": "Open source developer authentication service."
+  }
+ ],
+ "Windows CardSpace": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-25 13:18 UTC",
+   "why": "Microsoft's discontinued identity selector for federated sign-in."
+  }
+ ]
+}

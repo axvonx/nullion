@@ -1,0 +1,71 @@
+{
+ "model": "claude-sonnet-5-6",
+ "input": "925d24981fcb0a10",
+ "rejected": [
+  {
+   "guess": "s3",
+   "verdict": "scope-out",
+   "why": "Amazon S3 is literally a cloud storage service, so the prompt invites it, but the scope excludes developer object storage."
+  },
+  {
+   "guess": "aws s3",
+   "verdict": "scope-out",
+   "why": "Same product as S3: a sensible reading of \"cloud storage service\" that the scope excludes."
+  },
+  {
+   "guess": "steam cloud",
+   "verdict": "scope-out",
+   "why": "It stores and syncs files in the cloud under a \"Cloud\" name, but the scope excludes game-save sync."
+  }
+ ],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "wider",
+   "note": "Accepts object storage such as S3, while also doubting that serverless or self-run sync tools count as services."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "matches",
+   "note": "Includes hosted, self-hosted and peer-to-peer sync tools, all of which the scope allows."
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Means online storage providers, mostly consumer ones, so sync software with nothing hosted falls outside."
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist",
+   "relation": "wider",
+   "note": "Includes file sharing, backup and game-save syncing."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "Syncthing",
+   "objection": "CS student: it syncs directly between devices, so nothing is stored online."
+  },
+  {
+   "answer": "Unison",
+   "objection": "CS student: a synchronization program you run yourself, not an online storage service."
+  },
+  {
+   "answer": "Resilio Sync",
+   "objection": "CS student: peer-to-peer syncing is not online file storage."
+  },
+  {
+   "answer": "SparkleShare",
+   "objection": "CS student: client software over your own Git host, not a storage provider."
+  },
+  {
+   "answer": "WD My Cloud",
+   "objection": "CS student: a network drive in your house, despite the name."
+  }
+ ],
+ "clarity": 2,
+ "issue": "\"Cloud storage service\" invites developer object storage such as S3, which is turned away, and \"service\" makes some readers doubt the sync software with nothing hosted.",
+ "reword": "Name a cloud drive or file sync app",
+ "sourcing": "curated",
+ "sourcing_why": "Members are real named products, but no authoritative registry exists, so they must be assembled from many lists.",
+ "structure": "fine"
+}

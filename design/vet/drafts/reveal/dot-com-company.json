@@ -1,0 +1,126 @@
+{
+ "model": "claude-sonnet-5-6",
+ "input": "fe2af14848fb807a",
+ "players": [
+  {
+   "who": "web or app developer",
+   "objects_to": [
+    {
+     "answer": "AOL",
+     "why": "Founded in the 1980s and public in 1992, so it predates the window."
+    },
+    {
+     "answer": "OpenText",
+     "why": "An early-1990s enterprise document software firm, not really an internet business."
+    },
+    {
+     "answer": "1-800-Flowers",
+     "why": "An old florist and phone-order business that added a website, though it did IPO in 1999."
+    },
+    {
+     "answer": "Pink Dot",
+     "why": "A 1980s Los Angeles delivery store, not founded as an internet company."
+    },
+    {
+     "answer": "Egghead.com",
+     "why": "An old bricks-and-mortar software chain that moved online later."
+    },
+    {
+     "answer": "El Rincón del Vago",
+     "why": "A student notes website, not obviously a company."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "Pink Dot",
+     "why": "A local convenience delivery chain from the 1980s, not a bubble internet firm."
+    },
+    {
+     "answer": "1-800-Flowers",
+     "why": "A phone and shop florist, not really a dot-com."
+    },
+    {
+     "answer": "OpenText",
+     "why": "An older enterprise software vendor rather than an internet company."
+    },
+    {
+     "answer": "El Rincón del Vago",
+     "why": "A homework-sharing site, not a company in the sense meant."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "OpenText",
+     "why": "Enterprise software company, not what the history calls a dot-com."
+    },
+    {
+     "answer": "PSINet",
+     "why": "An internet service provider founded in 1989, infrastructure and not a dot-com."
+    },
+    {
+     "answer": "AboveNet",
+     "why": "A fibre and data-centre network firm, not a dot-com."
+    },
+    {
+     "answer": "Network Solutions",
+     "why": "A 1979 contractor that ran domain registration, not a bubble dot-com."
+    },
+    {
+     "answer": "1-800-Flowers",
+     "why": "A traditional florist business from well before the web."
+    },
+    {
+     "answer": "Pink Dot",
+     "why": "An older local delivery store, not a dot-com."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist",
+   "objects_to": [
+    {
+     "answer": "AboveNet",
+     "why": "Network infrastructure, not a website."
+    },
+    {
+     "answer": "PSINet",
+     "why": "An internet provider, not a website company."
+    },
+    {
+     "answer": "Exodus Communications",
+     "why": "Ran data centres, not a website anyone visited."
+    },
+    {
+     "answer": "Digital Island",
+     "why": "Hosting and content delivery behind the scenes, not a website."
+    },
+    {
+     "answer": "OpenText",
+     "why": "Business document software, not a website company."
+    },
+    {
+     "answer": "Websense",
+     "why": "Web filtering software, not a website."
+    },
+    {
+     "answer": "BroadVision",
+     "why": "Sold e-commerce software to businesses rather than running a site."
+    },
+    {
+     "answer": "Pink Dot",
+     "why": "A delivery shop, not a website company."
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

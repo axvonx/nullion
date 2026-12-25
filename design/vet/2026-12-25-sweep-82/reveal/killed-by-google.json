@@ -1,0 +1,130 @@
+{
+ "model": "claude-sonnet-5-6",
+ "input": "9269d1799ca6362e",
+ "players": [
+  {
+   "who": "web or app developer",
+   "objects_to": [
+    {
+     "answer": "Google Jules",
+     "why": "Jules is Google's current coding agent, so it hasn't been discontinued."
+    },
+    {
+     "answer": "Google Labs",
+     "why": "Labs was revived and is running now."
+    },
+    {
+     "answer": "Google TV",
+     "why": "Google TV is a current product; only the old 2010 platform died."
+    },
+    {
+     "answer": "Mr. Jingles",
+     "why": "A notification mascot, not a product or service."
+    },
+    {
+     "answer": "G Suite Training",
+     "why": "Training material under an old brand, not really a product or service."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "Google Jules",
+     "why": "It's still available."
+    },
+    {
+     "answer": "Google TV",
+     "why": "Google TV is still shipping on televisions and streamers."
+    },
+    {
+     "answer": "Google Labs",
+     "why": "Google Labs is active again."
+    },
+    {
+     "answer": "Mr. Jingles",
+     "why": "A UI character, not a discontinued product."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "CS student",
+   "objects_to": [
+    {
+     "answer": "AngularJS",
+     "why": "It's a JavaScript framework, not an app or service."
+    },
+    {
+     "answer": "Noop Programming Language",
+     "why": "A programming language isn't an app or service."
+    },
+    {
+     "answer": "Google Nexus",
+     "why": "A line of devices, not an app or service."
+    },
+    {
+     "answer": "Google Chromecast",
+     "why": "It's a hardware dongle."
+    },
+    {
+     "answer": "Pixelbook",
+     "why": "It's a laptop."
+    },
+    {
+     "answer": "Google TV",
+     "why": "Google TV still exists."
+    },
+    {
+     "answer": "Google Jules",
+     "why": "It still exists."
+    },
+    {
+     "answer": "Mr. Jingles",
+     "why": "A mascot, not an app or service."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist",
+   "objects_to": [
+    {
+     "answer": "AngularJS",
+     "why": "A developer framework, not a consumer product."
+    },
+    {
+     "answer": "Google Search Appliance",
+     "why": "Enterprise server hardware sold to businesses."
+    },
+    {
+     "answer": "Google Cloud IoT Core",
+     "why": "A cloud service for businesses and developers."
+    },
+    {
+     "answer": "Noop Programming Language",
+     "why": "A programming language experiment, not a consumer product."
+    },
+    {
+     "answer": "Google TV",
+     "why": "It's still on sale in TVs."
+    },
+    {
+     "answer": "Google Jules",
+     "why": "It hasn't been killed."
+    },
+    {
+     "answer": "Google Code Jam",
+     "why": "A programming contest, not a product."
+    },
+    {
+     "answer": "Mr. Jingles",
+     "why": "A mascot, not a product."
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}
