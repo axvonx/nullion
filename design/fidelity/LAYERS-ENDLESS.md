@@ -37,6 +37,8 @@ To compare phone cameras, give `try.mjs` a file instead of `-`: `[{cam: {...}}, 
 
 6. **From linker, kernel-entry and kernel-vfs.** `grade.js` says which version of a scene is the settled one: read that, not another. Raised planks, ledges and puddle rims need a spot with its own `floor`. The game's own critters often need their route moved (and `takes`), leaving four other spots. Parts of the scene that swing (a barrier) can cut through a prop without the check seeing it. Never two broad props side by side. A critter on a far ledge gets too small to read: prefer the near floor. On the phone keep the yaw and shift `vx`/`vy`; raise the eye if a track fills the foreground. Pipe `phone/check.mjs` through `tail`.
 
+7. **From internet, bytecode and jit.** A prop silently stays away on days a critter's outline touches it: `slot tools/props/count.mjs L` counts each over 200 days; every prop should turn up on 25 or more. `slot tools/props/ground.mjs L out.png` draws the floor's own coordinates over the scene: do that first, it saves the most time. A critter that `takes` two places can leave too few, and then `days.mjs` fails while the old picture stays: look at its date. Some scenes pass only critter colours: wrap `P3.furnish` as `bytecode.js` does. Pose props once at build, or the sheet measures them wrong.
+
 ## What to skip
 
 - `readers.py`: only after the owner has approved the layer.
