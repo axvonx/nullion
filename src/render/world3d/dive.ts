@@ -42,6 +42,10 @@ const BLEND_PACE = 0.55;
 /** Upright phones: the share of the screen the picture fills; the answer box has the rest. */
 const PHONE_AREA = 0.74;
 const PHONE_DARK = '#07070b';
+/** The upright stills' shape, width to height (scripts/world3d/stills.mjs). */
+const STILL_SHAPE = 390 / 624;
+/** Seconds in which the first screen's floor, below that picture, goes dark once the first fall begins. */
+const FLOOR_OUT = 0.4;
 const BAYER = [0, 8, 2, 10, 12, 4, 14, 6, 3, 11, 1, 9, 15, 7, 13, 5].map((v) => (v + 0.5) / 16);
 /** Rooms that stand at once: this one, those ahead, and as many behind as fit. Each costs memory. */
 const KEEP = { wide: 5, phone: 3 };
@@ -112,6 +116,10 @@ export class Dive implements Backdrop {
   /** The camera is on its way: rooms further on wait with their long steps until it stands. */
   private falling = false;
   entering = false;
+  /** Upright phones: how much of the screen below the picture still shows the room's floor (1 on the first screen, where no answer box covers it). */
+  private floor = 1;
+  /** Whether there is a floor to show: a living room draws its own, a still only fits the shape it was taken in. */
+  private ground = false;
   /** Seconds this fall has been under way. */
   private fell = 0;
   /** Asked for by `have`: kept standing whatever else is wanted. */
@@ -251,11 +259,14 @@ export class Dive implements Backdrop {
     ctx.fillRect(0, 0, f.W, f.H);
     this.paint(ctx, f, area);
     if (phone) {
-      // the picture fills what is above the answer box and fades out behind it
+      // the picture fills what is above the answer box and fades out behind it; at the top of the stack its floor goes on to the screen's edge
+      if (this.at === 0) this.floor = this.ground ? 1 : 0;
+      else this.floor = f.reduced ? 0 : Math.max(0, this.floor - f.dt / FLOOR_OUT);
       const fade = Math.round(area * 0.14);
+      const end = area + Math.ceil((f.H - area + fade) * this.floor);
       ctx.fillStyle = PHONE_DARK;
-      ctx.fillRect(0, area, f.W, f.H - area);
-      for (let r = 0; r < fade; r++) for (let c = 0; c < f.W; c++) if (BAYER[(r & 3) * 4 + (c & 3)]! < (r + 1) / fade) ctx.fillRect(c, area - fade + r, 1, 1);
+      ctx.fillRect(0, end, f.W, f.H - end);
+      for (let r = 0; r < fade; r++) for (let c = 0; c < f.W; c++) if (BAYER[(r & 3) * 4 + (c & 3)]! < (r + 1) / fade) ctx.fillRect(c, end - fade + r, 1, 1);
     }
     this.tend();
     return true;
@@ -319,11 +330,14 @@ export class Dive implements Backdrop {
       old.room?.draw(w, h, { x: 0, y: -MOVE.sink * q, z: MOVE.push * q }, top, now, f.frozen, gap !== 0);
       // the living picture is a moment behind the lens: at rest it is exactly there
       old.paint(ctx, x, y, gap === 0 && old.room ? old.room.picTop : top, w, h);
+      // the first screen on upright screens shows the floor below the picture too: drawn once, for this very size
+      if (phone && this.at === 0 && old.room && !old.room.belowFrom(w, h)) old.room.drawBelow(w, h, h - Math.round(LAP * px), STILL);
+      this.ground = !!old.room?.belowFrom(w, h) || Math.abs(w / h - STILL_SHAPE) < 0.03;
     } else {
       const next = this.place(i + 1);
       const own = crossing && next.room?.warm ? { crossing, room: next.room } : undefined;
       const under = Math.round((zoneOf(old.id) + PIC_H - LAP) * px);
-      if (old.room && (old.room.below?.pic.width !== w || old.room.below.pic.height !== h)) old.room.drawBelow(w, h, under, bottom);
+      if (old.room && old.room.belowFrom(w, h) !== under) old.room.drawBelow(w, h, under, bottom);
       if (own) {
         const { room } = own;
         room.way = own.crossing.pose(t).way;

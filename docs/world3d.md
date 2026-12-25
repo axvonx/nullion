@@ -31,7 +31,7 @@ Endless and True Endless still use the drawn 2D world (`docs/world.md`), which o
   uneven front, its lit things last. **One-offs** play only as the last crossing of a fall, and only if the room below is warm.
 - **The camera never waits** for a stopped clock (Ring −2's, or a reaction's): a fall that stopped would leave two rooms
   half dissolved.
-- **Upright phones** have their own shot of each room; the picture fills 74 % of the height and fades behind the answer box.
+- **Upright phones** have their own shot of each room; the picture fills 74 % of the height and fades behind the answer box (the first screen has no box there: its floor goes on to the edge).
 - **Reduced motion** cuts straight to the new depth.
 
 ## Changing a room
