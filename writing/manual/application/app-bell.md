@@ -1,11 +1,14 @@
 # Push Chime
 
-id: app-bell · tag: PUSH-CHIME(1) · kind: prop · rarity: common · status: draft
+id: app-bell · tag: PUSH-CHIME(1) · kind: prop · rarity: common · status: preliminary
 
-<!-- drafted by scripts/manual-from-desk.py from design/naming record e:app-bell; review the name, text and rarity, then set status: approved -->
-A gold notification bell with a clapper underneath and a red unread indicator square at its top-right corner.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+A gold bell with one red mark on it, waiting for somebody to look.
 
-> Stands for push notification and alert subscription.
+> A push notification travels through a service run by the platform, so an app can be told something while it is closed.
 
 ## Sightings
-- application · app-bell · A gold notification bell with a clapper underneath and a red unread indicator square at its top-right corner.
+- application · app-bell
+
+## Rumour
+the little red square means someone wants something

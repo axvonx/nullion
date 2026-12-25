@@ -28,7 +28,7 @@ where: Field Manual intro page, under RARITY
 when: reading the intro page of the Field Manual
 status: draft
 
-Common things are there every day. Uncommon: about one day in two. Rare: one in five. Mythic: one in fourteen. Everyone’s stack holds the same things on a given day.
+The word under a figure says how often a thing turns up: common, uncommon, rare, epic, legendary, mythic. Error is for what should not be there at all. Everyone’s stack holds the same things on a given day.
 
 ## binder.intro.see-also
 where: Field Manual intro page, under SEE ALSO

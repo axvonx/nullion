@@ -1,7 +1,8 @@
 import { describe, expect, it } from 'vitest';
 import { ENDLESS_LAYERS, LAYERS, STACK_ORDER } from '../core/layers';
-import { MANUAL_ENTRIES } from './manual';
-import { buildBook, bookChapters, homeVolume, isVolumeOpen, kwicRows, manTag, volumeOfLayer, volumesOf } from './manual-book';
+import { MANUAL_ENTRIES, entryForCast, isInRooms } from './manual';
+import { ROOM_CAST } from './manual-registry';
+import { buildBook, bookChapters, homeVolume, isListed, isVolumeOpen, kwicRows, listedChapters, manTag, volumeOfLayer, volumesOf } from './manual-book';
 
 describe('Field Manual book structure', () => {
   const chapters = bookChapters('daily', MANUAL_ENTRIES);
@@ -21,7 +22,7 @@ describe('Field Manual book structure', () => {
       expect(stubs, e.id).toEqual(daily.slice(1).map((s) => s.layer));
     }
     // Lock Ness: home in the Kernel (chapter 5), stubs in Firmware, Ring −2 and Ring −3.
-    expect(manTag(MANUAL_ENTRIES.find((e) => e.id === 'lock-ness')!, chapters)).toBe('LOCK-NESS(5)');
+    expect(manTag(MANUAL_ENTRIES.find((e) => e.id === 'lock-ness')!)).toBe('LOCK-NESS(5)');
   });
 
   it('every entry has exactly one home, in one volume: I if it is seen in any Daily layer, else II', () => {
@@ -83,6 +84,26 @@ describe('Field Manual book structure', () => {
     expect(new Set(folios).size).toBe(folios.length);
     const lock = book.find((s) => s.left.kind === 'plate' && s.left.entry.id === 'lock-ness')!;
     expect(lock.folios[0]).toMatch(/^5-\d+$/);
+  });
+
+  it('Volume I lists what the 3D rooms hold and what the player has logged, and hides an old page that is neither', () => {
+    const none = () => false;
+    for (const [room, keys] of ROOM_CAST)
+      for (const k of keys) {
+        const hit = entryForCast(k, room);
+        expect(hit, `${k} in ${room} has no page`).toBeDefined();
+        expect(isListed(hit!.entry, none), k).toBe(true);
+      }
+    const lock = MANUAL_ENTRIES.find((e) => e.id === 'lock-ness')!;
+    expect(isInRooms(lock)).toBe(false);
+    expect(isListed(lock, none)).toBe(false);
+    expect(isListed(lock, (id) => id === 'lock-ness')).toBe(true);
+    const ids = (found: (id: string) => boolean) => listedChapters('daily', found).flatMap((c) => c.entries.map((e) => e.id));
+    expect(ids(none)).not.toContain('lock-ness');
+    expect(ids((id) => id === 'lock-ness')).toContain('lock-ness');
+    // Volume II is still the 2D world: all of its own pages are listed.
+    const own = (cs: ReturnType<typeof bookChapters>) => cs.flatMap((c) => c.entries.map((e) => e.id));
+    expect(own(listedChapters('endless', none))).toEqual(own(bookChapters('endless')));
   });
 
   it('a sealed chapter keeps its divider but none of its entry pages', () => {

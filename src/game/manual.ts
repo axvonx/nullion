@@ -4,7 +4,7 @@ import { STACK_ORDER, type LayerId } from '../core/layers';
 import { LAYER_ART } from '../layers';
 import { DEBUG } from '../keys';
 import type { ManualEntry, ManualRarity, ManualSighting } from '../data/manual-format';
-import { MANUAL_ENTRIES } from './manual-registry';
+import { MANUAL_ENTRIES, ROOM_CAST } from './manual-registry';
 import { store as appStore, type Store } from '../storage';
 import { MANUAL_V1, MANUAL_V2, prune, type ManualSaveV2, type Stamp } from './manual-save';
 
@@ -32,7 +32,10 @@ export const MANUAL_RARITIES: Record<ManualRarity, RarityMeta> = {
   common: { id: 'common', label: 'Common', color: '#8ea8c3' },
   uncommon: { id: 'uncommon', label: 'Uncommon', color: '#59c08a' },
   rare: { id: 'rare', label: 'Rare', color: '#b478f0' },
+  epic: { id: 'epic', label: 'Epic', color: '#ff7ab8' },
+  legendary: { id: 'legendary', label: 'Legendary', color: '#ff9b4a' },
   mythic: { id: 'mythic', label: 'Mythic', color: '#ffe25a' },
+  error: { id: 'error', label: 'Error', color: '#ff5a5a' },
 };
 
 export { MANUAL_ENTRIES };
@@ -52,6 +55,8 @@ export interface ManualLookups {
   byEntity: ReadonlyMap<string, Hit>;
   byCritter: ReadonlyMap<LayerId, Hit>;
   byTopic: ReadonlyMap<string, Hit>;
+  /** `<layer>/<cast key>`: one character may stand in several 3D rooms. */
+  byCast: ReadonlyMap<string, Hit>;
 }
 
 /** Index `entries` by what their sightings point at (placed entity, critter species layer, topic prop). */
@@ -59,14 +64,16 @@ export function buildLookups(entries: readonly ManualEntry[]): ManualLookups {
   const byEntity = new Map<string, Hit>();
   const byCritter = new Map<LayerId, Hit>();
   const byTopic = new Map<string, Hit>();
+  const byCast = new Map<string, Hit>();
   for (const entry of entries) {
     for (const sighting of entry.sightings) {
       if (sighting.entityId) byEntity.set(sighting.entityId, { entry, sighting });
       if (sighting.critterLayer) byCritter.set(sighting.critterLayer, { entry, sighting });
       if (sighting.topicId) byTopic.set(sighting.topicId, { entry, sighting });
+      if (sighting.castKey) byCast.set(`${sighting.layer}/${sighting.castKey}`, { entry, sighting });
     }
   }
-  return { byEntity, byCritter, byTopic };
+  return { byEntity, byCritter, byTopic, byCast };
 }
 
 const LOOKUPS = buildLookups(MANUAL_ENTRIES);
@@ -95,6 +102,46 @@ export function entryForCritter(layer: LayerId, lookups: ManualLookups = LOOKUPS
 export function entryForTopic(topicId: string): { entry: ManualEntry; layer: LayerId } | undefined {
   const hit = LOOKUPS.byTopic.get(topicId);
   return hit ? { entry: hit.entry, layer: hit.sighting.layer } : undefined;
+}
+
+/** Cast keys of a layer's own species whose page has another id (the other species' keys are their pages' ids). */
+const SPECIES_KEYS: Readonly<Record<string, string>> = { 'crit-beetle@drivers': 'crit-beetle', 'r1-wisp': 'crit-wisp' };
+
+/**
+ * Find the manual entry for a critter or prop in `room`'s 3D room, by its key there (src/render/world3d/cast.json): the
+ * page with that `cast:` sighting, the page of the 2D prop with that id in the same layer, or the page of that id (the
+ * layers' own species, and a few props the rooms call by their page). Undefined when it has no page; a key that is not in
+ * the room at all is a bug and throws.
+ */
+export function entryForCast(key: string, room: LayerId): { entry: ManualEntry; layer: LayerId } | undefined {
+  enforce(ROOM_CAST.get(room)?.has(key), `manual: ${key} is not in the ${room} room (src/render/world3d/cast.json)`);
+  const cast = LOOKUPS.byCast.get(`${room}/${key}`);
+  if (cast) return { entry: cast.entry, layer: room };
+  const prop = LOOKUPS.byEntity.get(key);
+  if (prop?.sighting.layer === room) return { entry: prop.entry, layer: room };
+  const own = BY_ID.get(SPECIES_KEYS[key] ?? key);
+  return own?.sightings.some((s) => s.layer === room) ? { entry: own, layer: room } : undefined;
+}
+
+/** The other way round: what stands in a layer's 3D room for a sighting there, however the page writes it. */
+const CAST_KEYS = new Map<ManualSighting, string>();
+/** Entries with a page a 3D room can log: what the Daily can still meet. */
+const IN_ROOMS = new Set<ManualEntry>();
+for (const [room, keys] of ROOM_CAST)
+  for (const key of keys) {
+    const entry = entryForCast(key, room)?.entry;
+    if (!entry) continue;
+    const sighting = entry.sightings.find((s) => s.layer === room)!;
+    enforce(!CAST_KEYS.has(sighting), `manual: ${key} and ${CAST_KEYS.get(sighting)} in the ${room} room share the page ${entry.id}`);
+    CAST_KEYS.set(sighting, key);
+    IN_ROOMS.add(entry);
+  }
+/** The key (src/render/world3d/cast.json) of what `sighting` is in its layer's 3D room; undefined when no room holds it. */
+export function castKeyOf(sighting: ManualSighting): string | undefined {
+  return CAST_KEYS.get(sighting);
+}
+export function isInRooms(entry: ManualEntry): boolean {
+  return IN_ROOMS.has(entry);
 }
 
 // -----------------------------------------------------------------------------

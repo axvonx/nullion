@@ -1,12 +1,15 @@
 # Locale Globe
 
-id: lib-globe · tag: LOCALE-GLOBE(3) · kind: prop · rarity: common · status: draft
+id: lib-globe · tag: LOCALE-GLOBE(3) · kind: prop · rarity: common · status: preliminary
 
-<!-- drafted by scripts/manual-from-desk.py from design/naming record e:lib-globe; review the name, text and rarity, then set status: approved -->
-A small blue-and-green terrestrial globe mounted in a yellow brass meridian ring on a stepped wooden stand.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+A small globe on a wooden stand, turned to whichever country is reading.
 
-> Stands for internationalization and locale tables.
+> A locale tells a program how to write dates, numbers and money, and in what order to sort words.
 
 ## Sightings
-- libraries · lib-globe · A small blue-and-green terrestrial globe mounted in a yellow brass meridian ring on a stepped wooden stand.
+- libraries · lib-globe
 - linker · ld-lib-globe
+
+## Rumour
+give it a spin and the commas move

@@ -23,19 +23,22 @@ import { ALL_LAYER_IDS, type LayerId } from '../core/layers';
  *   ## See also  (optional, `- <entry id>` lines)
  *
  * - The title line is the name; the header fields come in the order shown. `status` is `draft` (shown in debug
- *   builds only) or `approved`. `page` is optional: entries with one come first in their chapter, lowest first;
+ *   builds only), `preliminary` (ships, held to every style rule, but its words are an agent's and wait for the owner's
+ *   rewrite: `npm run writing:report` lists them) or `approved`. `page` is optional: entries with one come first in their chapter, lowest first;
  *   the rest follow, by id.
  * - A sighting is `<layer> · <what> · <detail note>`; the detail note is optional and may itself contain " · ".
- *   `<what>` is `critter` (the layer's biosphere species), `topic:<topic prop id>` (a question-reactive display), or
- *   an entity id in that layer's library. Sightings run shallowest layer first, one per layer.
+ *   `<what>` is `critter` (the layer's biosphere species), `topic:<topic prop id>` (a question-reactive display),
+ *   `cast:<key>` (a critter or prop of that layer's 3D room, src/render/world3d/cast.json), or an entity id in that
+ *   layer's library. Sightings run shallowest layer first, one per layer.
  * - The file lives in the folder of its first sighting's layer and is named for its id.
  */
 
-export const MANUAL_RARITY_IDS = ['common', 'uncommon', 'rare', 'mythic'] as const;
+/** From everyday to once in a blue moon; `error` is last: something that should not be there at all. */
+export const MANUAL_RARITY_IDS = ['common', 'uncommon', 'rare', 'epic', 'legendary', 'mythic', 'error'] as const;
 export type ManualRarity = (typeof MANUAL_RARITY_IDS)[number];
 export const MANUAL_KINDS = ['critter', 'prop', 'anomaly'] as const;
 export type ManualKind = (typeof MANUAL_KINDS)[number];
-export const MANUAL_STATUSES = ['draft', 'approved'] as const;
+export const MANUAL_STATUSES = ['draft', 'preliminary', 'approved'] as const;
 export type ManualStatus = (typeof MANUAL_STATUSES)[number];
 
 export interface ManualSighting {
@@ -46,6 +49,8 @@ export interface ManualSighting {
   critterLayer?: LayerId;
   /** Topic prop ID in topics.ts (for question-reactive anomalies). */
   topicId?: string;
+  /** Key of a critter or prop in this layer's 3D room (src/render/world3d/cast.json). */
+  castKey?: string;
   /** Optional note describing how this character looks or behaves at this layer. */
   detailNote?: string;
 }
@@ -57,7 +62,7 @@ export interface ManualEntry {
   manTag: string;
   kind: ManualKind;
   rarity: ManualRarity;
-  /** `draft` entries come from the naming desk generator and are shown in debug builds only. */
+  /** `draft`: from the naming desk's generator, debug builds only. `preliminary`: ships, waits for the owner's prose. */
   status: ManualStatus;
   /** Optional page order inside its chapter (lowest first, before entries without one). */
   page?: number;
@@ -168,7 +173,7 @@ export function parseManualFile(path: string, text: string): ManualEntry {
   const sightings: ManualSighting[] = [];
   while (i < lines.length && lines[i]!.startsWith('- ')) {
     const bits = lines[i]!.slice(2).split(SEP);
-    if (bits.length < 2) fail('a sighting is "- <layer> · <entity id | critter | topic:id> · <detail note>"');
+    if (bits.length < 2) fail('a sighting is "- <layer> · <entity id | critter | topic:id | cast:key> · <detail note>"');
     const layer = bits[0]!;
     if (!LAYERS.has(layer)) fail(`unknown layer "${layer}"`);
     const what = bits[1]!;
@@ -179,8 +184,11 @@ export function parseManualFile(path: string, text: string): ManualEntry {
     else if (what.startsWith('topic:')) {
       s.topicId = what.slice('topic:'.length);
       if (!ID_RE.test(s.topicId)) fail(`topic id "${s.topicId}" must be lowercase words joined by hyphens`);
+    } else if (what.startsWith('cast:')) {
+      s.castKey = what.slice('cast:'.length);
+      if (!ID_RE.test(s.castKey)) fail(`cast key "${s.castKey}" must be lowercase words joined by hyphens`);
     } else {
-      if (!ID_RE.test(what)) fail(`"${what}" is not an entity id, "critter" or "topic:<id>"`);
+      if (!ID_RE.test(what)) fail(`"${what}" is not an entity id, "critter", "topic:<id>" or "cast:<key>"`);
       s.entityId = what;
     }
     if (detail !== undefined) s.detailNote = detail;
@@ -246,7 +254,7 @@ export function formatManualEntry(e: ManualEntry, comments: readonly string[] = 
   for (const c of comments) out.push(`<!-- ${c} -->`);
   out.push(e.blurb, '', `> ${e.note}`, '', '## Sightings');
   for (const s of e.sightings) {
-    const what = s.critterLayer ? 'critter' : s.topicId ? `topic:${s.topicId}` : s.entityId;
+    const what = s.critterLayer ? 'critter' : s.topicId ? `topic:${s.topicId}` : s.castKey ? `cast:${s.castKey}` : s.entityId;
     out.push(['- ' + s.layer, what, ...(s.detailNote !== undefined ? [s.detailNote] : [])].join(SEP));
   }
   if (e.bugs !== undefined) out.push('', '## Bugs', e.bugs);

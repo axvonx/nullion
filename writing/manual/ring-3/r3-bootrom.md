@@ -1,11 +1,11 @@
 # Mask ROM
 
-id: r3-bootrom · tag: MASK-ROM(10) · kind: prop · rarity: common · status: draft
+id: r3-bootrom · tag: MASK-ROM(10) · kind: prop · rarity: common · status: preliminary
 
-<!-- drafted by scripts/manual-from-desk.py from design/naming record e:r3-bootrom; review the name, text and rarity, then set status: approved -->
-Immutable Mask-Programmed Boot ROM. A sealed ceramic DIP chip with gold-plated legs standing upright in a dark socketed base.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+A sealed chip standing on gold legs, whose contents were settled at the factory.
 
-> Part of the Management Engine scenery.
+> Code in a mask ROM is fixed when the chip is made, so a mistake in it cannot be patched in place.
 
 ## Sightings
 - ring-3 · r3-bootrom
@@ -16,3 +16,6 @@ Immutable Mask-Programmed Boot ROM. A sealed ceramic DIP chip with gold-plated l
 - litho · li-r3-bootrom
 - bandgap · bg-r3-bootrom
 - landauer · la-r3-bootrom
+
+## Rumour
+the first words it says never change

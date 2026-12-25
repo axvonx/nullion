@@ -1,11 +1,14 @@
 # Usage Meter
 
-id: us-meter · tag: USAGE-METER(4) · kind: prop · rarity: common · status: draft
+id: us-meter · tag: USAGE-METER(4) · kind: prop · rarity: common · status: preliminary
 
-<!-- drafted by scripts/manual-from-desk.py from design/naming record e:us-meter; review the name, text and rarity, then set status: approved -->
-A square grey parking-style meter on a post with a black face and a glowing green rectangular readout.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+A grey meter on a post that counts what each process has used and says nothing about it.
 
-> Stands for resource quota / CPU accounting.
+> Linux control groups can cap how much processor time and memory a group of processes may use.
 
 ## Sightings
-- userspace · us-meter · A square grey parking-style meter on a post with a black face and a glowing green rectangular readout.
+- userspace · us-meter
+
+## Rumour
+the green number is somebody's bill

@@ -1,11 +1,14 @@
 # PS/2 Rodent
 
-id: dr-mouse · tag: PS-2-RODENT(6) · kind: prop · rarity: common · status: draft
+id: dr-mouse · tag: PS-2-RODENT(6) · kind: prop · rarity: common · status: preliminary
 
-<!-- drafted by scripts/manual-from-desk.py from design/naming record e:dr-mouse; review the name, text and rarity, then set status: approved -->
-A top-down white two-button computer mouse with a cyan cord at the top and a magenta scroll wheel between the buttons.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+A white creature with two buttons, a wheel and a long cyan tail.
 
-> Stands for pointing device HID input.
+> A mouse reports how far it has moved, not where it is, and the operating system works out the pointer's position.
 
 ## Sightings
-- drivers · dr-mouse · A top-down white two-button computer mouse with a cyan cord at the top and a magenta scroll wheel between the buttons.
+- drivers · dr-mouse
+
+## Rumour
+follow the long cyan tail

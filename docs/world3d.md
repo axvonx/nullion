@@ -1,0 +1,51 @@
+# The daily's 3D world
+
+The daily goes down through ten 3D rooms, one per layer, drawn live in game pixels (owner, 2026-12-24: "push the 3D rework
+to nullion.io first … the endless versions later on"). How the rooms are designed and approved: `design/fidelity/LAYERS.md`.
+Endless and True Endless still use the drawn 2D world (`docs/world.md`), which only debug builds can reach.
+
+## The parts (`src/render/world3d/`)
+
+| File | What it holds |
+|---|---|
+| `mount.ts` | Puts the world behind the game (`mountDaily`); whether this browser can draw 3D; when it is quiet enough to build. |
+| `dive.ts` | `Dive`, a `Backdrop` (`scene.ts`): where the camera is, the fall, which rooms stand, falling back to stills, what is under the pointer. |
+| `room.ts` | `Room`, one living room in its own hidden frame: building, warming up, drawing at a rate the machine can carry. `StillRoom`, its baked picture. |
+| `files.ts`, `rooms.json` | Which packed files make a room. |
+| `crossings.ts` | The one-off ways down, by pair of layers. |
+| `cast.json` | What each thing in a room is, for the Field Manual. |
+
+`scene.ts` draws the game over it (cursor, trail, reactions); `collectibles` still serves the 2D world, `Dive.hit` the rooms.
+
+## How it behaves
+
+- **Living rooms and stills.** Every room has a still picture of its whole height. It shows until the room itself stands, and
+  whenever a fall passes a room that isn't built. The 2D world never shows in the daily.
+- **Which rooms stand:** the one you're in, where you're going, and the next few (3 on wide screens, 1 on phones), at most 5
+  and 3; built one at a time, and a long step waits for a pause in the typing (`quiet`).
+- **Machines that can't:** no hardware WebGL 2, two rooms that fail, or a middle picture over 100 ms: stills only. For a slow
+  machine that is remembered for 7 days (`world.still`), then tried again.
+- **Rooms are taller than their approved picture:** that picture is the arrival view, and each frame of depth slides the lens
+  down into the room's floor (`ZONE`). Whole depths always rest inside one room.
+- **The usual fall** (`blend`): both rooms slide up, their colours drift together, the new one comes through along a wide
+  uneven front, its lit things last. **One-offs** play only as the last crossing of a fall, and only if the room below is warm.
+- **The camera never waits** for a stopped clock (Ring −2's, or a reaction's): a fall that stopped would leave two rooms
+  half dissolved.
+- **Upright phones** have their own shot of each room; the picture fills 74 % of the height and fades behind the answer box.
+- **Reduced motion** cuts straight to the new depth.
+
+## Changing a room
+
+The workshop is `.lavish/fidelity/` (not in git; tracked copy in `design/fidelity/`). After rebuilding `layer-<id>.html`:
+
+1. `node scripts/world3d/pack.mjs`: every page into `public/world/`, shared code once, names by content, and `rooms.json`.
+2. `scripts/world3d/stills.mjs <id>` (its header says how), if the room's look changed.
+3. Commit `public/world/` and `rooms.json` together; `dive.test.ts` fails if a file is missing.
+
+`?world=3d&from=workshop` shows the pages as they are, before packing (`docs/debug.md`).
+
+## Endless until its rooms exist
+
+Enter endless and Resume endless run open `src/ui/endless-wip.ts`: some of the cast in hard hats round unfinished stairs, and a
+Return button. Saved runs are not touched. Its scene is one script (`wip-*.js`), fetched when first opened, built by
+`.lavish/fidelity/wip/build.mjs`, which has two more signs (`WHICH`). The debug build's Stack mode still plays Endless.

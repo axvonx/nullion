@@ -261,8 +261,10 @@ owner name, 201 are borrowed copies, 252 are Endless-only props and 179 appear i
 - `writing/VOICE.md`: yours to write: what the game sounds like.
 - `writing/*.md`: 376 strings (2026-12-21), all `status: draft`. Rewrite any and mark it `status: owner`;
   agents never overwrite those. `npm run writing:report` shows draft vs owner counts.
-- `writing/manual/`: 38 approved Field Manual pages (with recorded style debt) and 347 LLM drafts (debug builds
-  only). Promote a draft by editing it and setting `status: approved`.
+- `writing/manual/`: 38 approved Field Manual pages (with recorded style debt), 360 `preliminary` ones (2026-12-25: they
+  ship, in an agent's words, for the 3D rooms' critters and props) and 266 LLM drafts (debug builds only). Rewrite any
+  and set `status: approved`; nothing overwrites a page that exists. `npm run writing:report -- --pages` lists the
+  preliminary ones by folder, with what their writers were unsure of (5 pages).
 
 ## Achievements (design settled 2026-12-03, building)
 

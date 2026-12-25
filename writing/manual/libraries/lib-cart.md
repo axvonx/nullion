@@ -1,12 +1,15 @@
 # Autoloader Cart
 
-id: lib-cart · tag: AUTOLOADER(3) · kind: prop · rarity: common · status: draft
+id: lib-cart · tag: AUTOLOADER(3) · kind: prop · rarity: common · status: preliminary
 
-<!-- drafted by scripts/manual-from-desk.py from design/naming record e:lib-cart; review the name, text and rarity, then set status: approved -->
-A two-tier grey metal book trolley on spoked wheels, loaded with colourful gold-banded volumes.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+A two-tier trolley that brings along every volume the last volume asked for.
 
-> Stands for package dependency transport.
+> A dynamic loader finds the shared libraries a program needs, then the libraries those need, before the program starts.
 
 ## Sightings
-- libraries · lib-cart · A two-tier grey metal book trolley on spoked wheels, loaded with colourful gold-banded volumes.
+- libraries · lib-cart
 - linker · ld-lib-cart · A two-tiered grey metal book trolley on caster wheels loaded with coloured volumes.
+
+## Rumour
+the squeak between the shelves

@@ -1,11 +1,14 @@
 # Theme Palette
 
-id: app-palette · tag: THEME-PALETTE(1) · kind: prop · rarity: common · status: draft
+id: app-palette · tag: THEME-PALETTE(1) · kind: prop · rarity: common · status: preliminary
 
-<!-- drafted by scripts/manual-from-desk.py from design/naming record e:app-palette; review the name, text and rarity, then set status: approved -->
-Color-space and theme palette. An oval wooden painter's palette resting on a low peg stand, dotted with four bright paint dabs in red, yellow, green, and blue.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+An oval board on a low stand, with four dabs of paint that never dry.
 
-> Part of the Application scenery.
+> Most screens mix every colour from red, green and blue light, often with eight bits for each.
 
 ## Sightings
 - application · app-palette
+
+## Rumour
+four dabs of paint and no painter

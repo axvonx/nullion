@@ -59,11 +59,19 @@ describe('parseManualFile', () => {
     expect(parseManualFile('writing/manual/application/crit-x.md', text)).toEqual(e);
   });
 
+  it('reads the 3D rooms\' cast, the preliminary status and the later rarities', () => {
+    const e: ManualEntry = { ...FULL, id: 'crab', kind: 'critter', rarity: 'error', status: 'preliminary', sightings: [{ layer: 'application', castKey: 'hermit-window' }, { layer: 'runtime', castKey: 'hermit-window', detailNote: 'Green.' }] };
+    const text = formatManualEntry(e);
+    expect(text).toContain('- application · cast:hermit-window\n');
+    expect(parseManualFile('writing/manual/application/crab.md', text)).toEqual(e);
+    expectError(text.replace('cast:hermit-window', 'cast:Hermit'), /cast key "Hermit"/, 'writing/manual/application/crab.md');
+  });
+
   it('names the file and the line of each kind of mistake', () => {
     expectError(TEXT.replace('# Lock Ness', 'Lock Ness'), /^writing\/manual\/kernel\/lock-ness\.md:1: expected "# <name>"/);
     expectError(TEXT.replace(' · tag: ', ' · label: '), /:3: header field 2 must be "tag: <value>"/);
     expectError(TEXT.replace('kind: prop', 'kind: thing'), /:3: kind "thing"/);
-    expectError(TEXT.replace('rarity: uncommon', 'rarity: epic'), /:3: rarity "epic"/);
+    expectError(TEXT.replace('rarity: uncommon', 'rarity: shiny'), /:3: rarity "shiny"/);
     expectError(TEXT.replace('status: approved', 'status: maybe'), /:3: status "maybe"/);
     expectError(TEXT.replace('page: 3', 'page: 0'), /:3: page "0"/);
     expectError(TEXT.replace('- kernel · kr-mutex', '- basement · kr-mutex'), /unknown layer "basement"/);

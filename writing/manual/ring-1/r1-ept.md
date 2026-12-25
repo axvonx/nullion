@@ -1,12 +1,15 @@
 # EPT Gear Translator
 
-id: r1-ept · tag: EPT-GEAR(8) · kind: prop · rarity: common · status: draft
+id: r1-ept · tag: EPT-GEAR(8) · kind: prop · rarity: common · status: preliminary
 
-<!-- drafted by scripts/manual-from-desk.py from design/naming record e:r1-ept; review the name, text and rarity, then set status: approved -->
-Extended Page Tables (two-dimensional address translation). A pedestal-mounted mechanical translator housing two meshed toothed wheels side by side behind a cutaway front plate.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+Two meshed wheels behind a cutaway plate, turning one kind of address into another.
 
-> Stands for extended Page Tables.
+> Extended Page Tables translate the addresses a guest believes are physical into the real ones of the host.
 
 ## Sightings
-- ring-1 · r1-ept · Two columns of three dark-green rectangles bridged by a jagged bright-green lightning-like path.
-- ept · ept-r1-ept · Two columns of three dark-green page blocks connected across a central gap by a jagged mint-green mapping trace.
+- ring-1 · r1-ept
+- ept · ept-r1-ept
+
+## Rumour
+watch the second wheel, not the first

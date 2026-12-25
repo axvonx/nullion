@@ -1,11 +1,11 @@
 # VFS Manifold
 
-id: kr-vfsmanifold · tag: VFS-MANIFOLD(5) · kind: prop · rarity: common · status: draft
+id: kr-vfsmanifold · tag: VFS-MANIFOLD(5) · kind: prop · rarity: common · status: preliminary
 
-<!-- drafted by scripts/manual-from-desk.py from design/naming record e:kr-vfsmanifold; review the name, text and rarity, then set status: approved -->
-Virtual File System (VFS). A heavy cast-iron pipe junction standing on a bolted base, topped by a red handwheel and branching into four differently colored pipes.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+One red wheel on a pipe that splits into four, each a different colour.
 
-> Part of the Kernel Core scenery.
+> The virtual file system lets one set of calls, such as open and read, work on many different file systems.
 
 ## Sightings
 - kernel · kr-vfsmanifold
@@ -14,3 +14,6 @@ Virtual File System (VFS). A heavy cast-iron pipe junction standing on a bolted 
 - kernel-mm · km-kr-vfsmanifold
 - kernel-block · kb-kr-vfsmanifold
 - kernel-sched · ks-kr-vfsmanifold
+
+## Rumour
+one wheel, four colours of pipe

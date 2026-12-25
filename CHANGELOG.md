@@ -8,10 +8,13 @@ player-facing release notes, when they exist, live in `writing/`.
 
 ## Unreleased
 
+- The Field Manual takes in the 3D rooms: 279 new pages (their words are an agent's, for now), pages for every prop that stands in a room, plates of everything as the rooms show it, and three more rarities: epic, legendary and error. The Daily volume lists what the rooms hold and whatever you have already logged. (minor)
 - The intro waits for the player's first key or tap, with a blinking caret, so it is never silent. (patch)
 - The intro's brackets clear the Ready button's slices and line up exactly with the cursor's own; Skip reads over the world. (patch)
 - The intro's line of code is just `strlen("nullion")`: less to read in the time, and one line on phones too. (patch)
 - A page left over from before an update reloads itself when a file it needs is gone, instead of stopping on "Failed to fetch dynamically imported module". (patch)
+- The daily is a 3D world: ten rooms drawn in game pixels, one per layer, with new props and critters, its own framing on upright phones, and falls that take you down from one room into the next. Machines that can't draw it get still pictures of the same rooms. (minor)
+- Endless is closed while its layers are rebuilt in 3D: Enter and Resume open a "not finished" sign with some of the cast, and saved runs are kept. (minor)
 
 ## 0.28.0-alpha — 2026-12-24
 

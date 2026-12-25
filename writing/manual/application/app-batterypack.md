@@ -1,11 +1,14 @@
 # Power Brick
 
-id: app-batterypack · tag: POWER-BRICK(1) · kind: prop · rarity: common · status: draft
+id: app-batterypack · tag: POWER-BRICK(1) · kind: prop · rarity: common · status: preliminary
 
-<!-- drafted by scripts/manual-from-desk.py from design/naming record e:app-batterypack; review the name, text and rarity, then set status: approved -->
-Device power and connectivity state. A heavy desktop battery-backup unit with a dark vented casing, a glowing green charge-level bar, and a coiled power cord.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+Sits under the desk with its lamp lit and a charge bar that never quite reaches the top.
 
-> Part of the Application scenery.
+> An uninterruptible power supply runs a computer from its battery long enough to save work and shut down cleanly.
 
 ## Sightings
 - application · app-batterypack
+
+## Rumour
+look for the box that hums when the lights go out

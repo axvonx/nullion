@@ -1,11 +1,14 @@
 # SMI Pin Latch
 
-id: r2-smi-latch · tag: SMI-PIN-LATCH(9) · kind: prop · rarity: common · status: draft
+id: r2-smi-latch · tag: SMI-PIN-LATCH(9) · kind: prop · rarity: common · status: preliminary
 
-<!-- drafted by scripts/manual-from-desk.py from design/naming record e:r2-smi-latch; review the name, text and rarity, then set status: approved -->
-SMI# pin assertion and hardware latch. A wall-mounted toggle latch on a rectangular backplate with a spring-loaded lever.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+A sprung lever on a wall plate, the only way into this room.
 
-> Part of the System Management Mode scenery.
+> System Management Mode is entered through a system management interrupt, which the operating system cannot mask.
 
 ## Sightings
 - ring-2 · r2-smi-latch
+
+## Rumour
+the lever on the wall lets everyone in

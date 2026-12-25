@@ -1,0 +1,459 @@
+import type { LayerId } from '../../core/layers';
+import { layerIndexAt, layersFor } from '../../core/modes';
+import type { StackMode } from '../../core/layers';
+import type { Backdrop, BackdropHit } from '../scene';
+import { CROSSINGS, type Crossing } from './crossings';
+import type { Framing } from './files';
+import { PIC_H, PIC_W, Room, STILL, StillRoom, type Nudge, type RoomHooks } from './room';
+
+/**
+ * The daily's world in 3D: one room per layer, and the camera going down through them (owner, 2026-12-24).
+ *
+ * Where the camera is: `at` counts layers. Its whole part is the layer; from .0 to .5 the camera sinks into that room,
+ * one step per frame of depth, and from .5 to 1 the room gives way to the next. Whole frames of depth always rest at .5
+ * or less, so nothing ever stops half dissolved.
+ *
+ * Every room has a still picture of its whole height (StillRoom). It is what shows until the room itself stands, under
+ * the living picture where that one has gaps, and all there is on a machine that can't draw the rooms.
+ */
+
+/** Small moves of the eye itself (owner's yes, 2026-12-24), in metres, by the time it stands at the bottom of a room. */
+const MOVE = { sink: 0.22, push: 0.2 };
+/**
+ * Rooms are taller than their approved picture (owner, 2026-12-24): one arrives at the approved picture, and each frame
+ * of depth slides the lens down into the room's own floor, `zone` picture rows by its last frame. All ten rooms were
+ * already built that far (tall.mjs). Deep layers have more frames, so more room.
+ */
+const ZONE: Partial<Record<LayerId, number>> = { 'ring-1': 84, 'ring-2': 72 };
+const ZONE_USUAL = 60;
+const zoneOf = (id: LayerId) => ZONE[id] ?? ZONE_USUAL;
+/** Early frames move the lens further than late ones, or layers of 16 or 33 frames would hardly move at all. */
+const EASE_FRAMES = 7;
+/** Rows both rooms slide while one gives way to the next: the old one to its bare floor, the new one down from its ceiling. */
+const REACH = 124;
+/** Rows of the picture under the bottom view that are kept ready, and how much of them the view already shows. */
+const LAP = 40;
+/** The fall's top speed: picture rows a second, and how much the distance still to go adds. */
+const FALL = { least: 190, more: 1.9 };
+/** The change between two rooms goes slower than the fall around it, or it is over before it is seen. */
+const BLEND_PACE = 0.55;
+/** Upright phones: the share of the screen the picture fills; the answer box has the rest. */
+const PHONE_AREA = 0.74;
+const PHONE_DARK = '#07070b';
+const BAYER = [0, 8, 2, 10, 12, 4, 14, 6, 3, 11, 1, 9, 15, 7, 13, 5].map((v) => (v + 0.5) / 16);
+/** Rooms that stand at once: this one, those ahead, and as many behind as fit. Each costs memory. */
+const KEEP = { wide: 5, phone: 3 };
+const AHEAD = { wide: 3, phone: 1 };
+/** The deepest a single answer goes from the top (13 frames) is four rooms on. */
+const STILLS_AHEAD = 4;
+/** A picture that takes this long, on and on, means the machine can't carry the rooms: stills from then on. */
+const TOO_SLOW_MS = 100;
+/** Rooms that failed before the stills take over for good. */
+const MOST_FAILED = 2;
+
+const clamp01 = (v: number) => Math.max(0, Math.min(1, v));
+const smooth = (v: number) => { const k = clamp01(v); return k * k * (3 - 2 * k); };
+const upright = (W: number, H: number) => H > W * 1.1;
+
+/** One layer's place in the stack: its still picture, and its living room when it stands. */
+class Place {
+  readonly still: StillRoom;
+  live: Room | undefined;
+
+  constructor(readonly id: LayerId, framing: Framing) {
+    this.still = new StillRoom(id, framing);
+  }
+
+  /** The room, if it can be drawn. */
+  get room(): Room | undefined {
+    return this.live?.ready && !this.live.failed ? this.live : undefined;
+  }
+
+  /** Paint it with row `top` of the tall room (in drawn pixels, 0 the approved view's first) at `y`. */
+  paint(g: CanvasRenderingContext2D, x: number, y: number, top: number, w: number, h: number) {
+    this.still.paint(g, x, y - top, w, h);
+    const r = this.room;
+    if (!r || r.pic.width !== w || r.pic.height !== h) return;
+    if (r.below && r.below.pic.width === w && r.below.pic.height === h) g.drawImage(r.below.pic, x, y + r.below.top - top);
+    g.drawImage(r.pic, x, y + r.picTop - top);
+  }
+}
+
+export interface DiveOptions extends RoomHooks {
+  /** Which day's critters are about. */
+  day: number;
+  /** Where the cursor is going (Scene.goal). */
+  goal(): number;
+  /** Stills only: no 3D graphics here, or it was too slow last time. */
+  stillOnly: boolean;
+  /** The rooms were given up on this machine, and why. */
+  onGiveUp(why: string, slow: boolean): void;
+}
+
+export class Dive implements Backdrop {
+  at = -1;
+  /** How rooms change places: `own` plays a pair's one-off where it has one (crossings.ts), `fall` the usual one everywhere. */
+  style: 'fall' | 'own' = 'own';
+  /** The one-off to play where its pair has several (its id); otherwise the first. */
+  picked = '';
+  /** Each frame's own time, in ms (for measuring). */
+  readonly times: number[] = [];
+  private readonly places = new Map<LayerId, Place>();
+  private framing: Framing = 'wide';
+  private shown = -1;
+  private wide = 0;
+  private high = 0;
+  private origin = { x: 0, y: 0 };
+  private failures = 0;
+  private off: boolean;
+  private busy = false;
+  /** The camera is on its way: rooms further on wait with their long steps until it stands. */
+  private falling = false;
+  entering = false;
+  /** Asked for by `have`: kept standing whatever else is wanted. */
+  private pinned: LayerId[] = [];
+  private readonly mixA = document.createElement('canvas');
+  private readonly mixB = document.createElement('canvas');
+  private readonly stack = layersFor('daily');
+
+  constructor(private readonly opts: DiveOptions) {
+    this.off = opts.stillOnly;
+  }
+
+  /** Rooms that stand now. */
+  get rooms(): Map<LayerId, Room> {
+    return new Map([...this.places.values()].flatMap((p) => (p.room ? [[p.id, p.room] as const] : [])));
+  }
+
+  /** Stand where the cursor is, at once. */
+  park() {
+    this.at = -1;
+  }
+
+  private place(i: number): Place {
+    const { id } = this.stack[i]!;
+    let p = this.places.get(id);
+    if (!p) this.places.set(id, (p = new Place(id, this.framing)));
+    return p;
+  }
+
+  /** Let everything go; the next frame starts again (another day, another shape of screen). */
+  private clear() {
+    for (const p of this.places.values()) p.live?.close();
+    this.places.clear();
+    this.shown = -1;
+  }
+
+  /** The whole world gone: the scene draws something else from now on. */
+  dispose() {
+    this.off = true;
+    this.clear();
+  }
+
+  /** Which rooms should stand, the most needed first. */
+  private wanted(): LayerId[] {
+    const n = this.stack.length;
+    const here = Math.max(0, Math.floor(this.at));
+    const to = Math.floor(this.spot(this.opts.goal()));
+    const ids = [here, to];
+    for (let k = 1; k <= AHEAD[this.framing]; k++) ids.push(to + k);
+    return [...new Set([...this.pinned, ...ids.filter((i) => i >= 0 && i < n).map((i) => this.stack[i]!.id)])].slice(0, Math.max(KEEP[this.framing], this.pinned.length));
+  }
+
+  /** Build the next room that is missing, one at a time, and let go of what is over the limit. */
+  private tend() {
+    // the stills a fall could pass through, on their way before it starts
+    const here = Math.max(0, Math.floor(this.at));
+    for (let i = here; i <= Math.min(here + STILLS_AHEAD, this.stack.length - 1); i++) this.place(i);
+    if (this.off || this.busy || !this.wide) return;
+    const want = this.wanted();
+    for (const p of this.places.values()) if (p.live?.failed) this.fail(p, p.live.failed);
+    if (this.off) return;
+    const slow = [...this.rooms.values()].find((r) => r.weighed && r.cost > TOO_SLOW_MS);
+    if (slow) return this.giveUp(`${slow.id} takes ${Math.round(slow.cost)} ms a picture`, true);
+    const next = want.find((id) => !this.places.get(id)?.live);
+    const standing = [...this.places.values()].filter((p) => p.live);
+    const spare = standing.filter((p) => !want.includes(p.id)).sort((a, b) => a.live!.used - b.live!.used);
+    for (let over = standing.length + (next ? 1 : 0) - KEEP[this.framing]; over > 0 && spare.length; over--) {
+      const p = spare.shift()!;
+      p.live!.close();
+      p.live = undefined;
+    }
+    // nothing is built during a fall but the room it ends in
+    const to = this.stack[Math.floor(this.spot(this.opts.goal()))]!.id;
+    if (!next || (this.falling && next !== to)) return;
+    const p = this.place(this.stack.findIndex((l) => l.id === next));
+    const room = (p.live = new Room(next, this.opts.day, this.framing, { ...this.opts, quiet: () => this.quiet(next) }));
+    this.busy = true;
+    room.open(() => ({ w: this.wide, h: this.high }))
+      .catch((e: unknown) => {
+        if (p.live === room) this.fail(p, e instanceof Error ? e : new Error(String(e)));
+      })
+      .finally(() => (this.busy = false));
+  }
+
+  private async quiet(id: LayerId) {
+    await this.opts.quiet();
+    while (this.falling && id !== this.stack[Math.floor(this.spot(this.opts.goal()))]!.id && !this.off) await new Promise((r) => setTimeout(r, 60));
+  }
+
+  /** A room could not be built, or its graphics went: its still stays, and after a few the stills are all there is. */
+  private fail(p: Place, e: Error) {
+    console.error(e);
+    p.live?.close();
+    p.live = undefined;
+    if (++this.failures >= MOST_FAILED) this.giveUp(e.message, false);
+  }
+
+  private giveUp(why: string, slow: boolean) {
+    if (this.off) return;
+    this.off = true;
+    for (const p of this.places.values()) {
+      p.live?.close();
+      p.live = undefined;
+    }
+    this.opts.onGiveUp(why, slow);
+  }
+
+  /** Have the rooms from one depth to another standing and warm (the debug viewer and the recorder). */
+  async have(from: number, to: number): Promise<void> {
+    const a = layerIndexAt(from, 'daily');
+    this.pinned = this.stack.slice(a, layerIndexAt(to, 'daily') + 1).map((l) => l.id);
+    while (!this.off && !this.pinned.every((id) => this.places.get(id)?.live?.warm)) await new Promise((r) => setTimeout(r, 100));
+  }
+
+  /** Where the camera belongs at this depth. */
+  private spot(depth: number): number {
+    const { stack } = this;
+    const i = layerIndexAt(Math.max(0, depth), 'daily');
+    const from = stack[i]!.from;
+    const next = stack[i + 1]?.from;
+    const ease = (d: number) => 1 - Math.exp(-d / EASE_FRAMES);
+    if (next === undefined) return i + 0.5 * ease(depth - from);
+    const last = next - 1 - from;
+    if (depth <= next - 1) return i + (last > 0 ? (0.5 * ease(depth - from)) / ease(last) : 0);
+    return i + 0.5 + 0.5 * (depth - (next - 1));
+  }
+
+  draw(ctx: CanvasRenderingContext2D, f: { W: number; H: number; depth: number; dt: number; frozen: boolean; reduced: boolean; mode: StackMode }): boolean {
+    if (f.mode !== 'daily') return false;
+    const phone = upright(f.W, f.H);
+    if ((phone ? 'phone' : 'wide') !== this.framing) {
+      this.clear();
+      this.framing = phone ? 'phone' : 'wide';
+    }
+    const area = phone ? Math.round(f.H * PHONE_AREA) : f.H;
+    ctx.fillStyle = PHONE_DARK;
+    ctx.fillRect(0, 0, f.W, f.H);
+    this.paint(ctx, f, area);
+    if (phone) {
+      // the picture fills what is above the answer box and fades out behind it
+      const fade = Math.round(area * 0.14);
+      ctx.fillStyle = PHONE_DARK;
+      ctx.fillRect(0, area, f.W, f.H - area);
+      for (let r = 0; r < fade; r++) for (let c = 0; c < f.W; c++) if (BAYER[(r & 3) * 4 + (c & 3)]! < (r + 1) / fade) ctx.fillRect(c, area - fade + r, 1, 1);
+    }
+    this.tend();
+    return true;
+  }
+
+  /** The world in the top `area` rows of the canvas. */
+  private paint(ctx: CanvasRenderingContext2D, f: { W: number; H: number; depth: number; dt: number; frozen: boolean; reduced: boolean }, area: number) {
+    const { stack } = this;
+    const t0 = performance.now();
+    const want = this.spot(f.depth);
+    if (this.at < 0) this.at = want;
+    const here = Math.floor(this.at);
+
+    // the camera follows, quicker the further it has to go, so one layer is a clear step and three are a fall
+    const gap = want - this.at;
+    this.falling = gap !== 0;
+    const crossing = f.reduced ? undefined : this.crossingFor(here);
+    this.entering = crossing !== undefined && gap !== 0;
+    if (f.reduced) this.at = want;
+    else if (gap !== 0) {
+      // (also while a reaction holds the world still: a fall that stopped would leave two rooms half dissolved)
+      // in picture rows, so a fall keeps one speed through rooms and between them
+      const rows = Math.abs(this.rows(want) - this.rows(this.at));
+      const local = this.at % 1;
+      const perLayer = 2 * (local < 0.5 ? zoneOf(stack[here]!.id) : REACH);
+      const rate = local >= 0.5 && crossing ? 0.5 / crossing.seconds : ((FALL.least + rows * FALL.more) / perLayer) * (local >= 0.5 ? BLEND_PACE : 1);
+      const most = rate * f.dt;
+      const step = gap * (1 - Math.exp(-f.dt * 10));
+      const to = this.at + Math.max(-most, Math.min(most, step));
+      this.at = Math.abs(want - to) < 0.0008 ? want : to;
+    }
+
+    const i = Math.floor(this.at);
+    const local = this.at - i;
+    const phone = this.framing === 'phone'; // the phone's own shot fills its area exactly
+    const w = phone ? f.W : Math.max(PIC_W, f.W, Math.ceil((area * PIC_W) / PIC_H));
+    const h = phone ? area : Math.round((PIC_H * w) / PIC_W);
+    this.wide = w;
+    this.high = h;
+    const px = h / PIC_H; // drawn pixels to a picture row
+    const x = Math.round((f.W - w) / 2);
+    const y = Math.round((area - h) / 2);
+    this.origin = { x, y };
+    const now = performance.now();
+    const old = this.place(i);
+    const t = clamp01(local * 2 - 1); // through the crossing
+    const main = t > 0.5 ? i + 1 : i;
+    if (main !== this.shown) {
+      this.shown = main;
+      if (main !== i || t === 0) this.place(main).room?.enter();
+    }
+    const bottom: Nudge = { x: 0, y: -MOVE.sink, z: MOVE.push };
+    const low = Math.round(zoneOf(old.id) * px);
+    if (t <= 0) {
+      const q = clamp01(local * 2);
+      const top = Math.round(zoneOf(old.id) * q * px);
+      old.room?.draw(w, h, { x: 0, y: -MOVE.sink * q, z: MOVE.push * q }, top, now, f.frozen, gap !== 0);
+      // the living picture is a moment behind the lens: at rest it is exactly there
+      old.paint(ctx, x, y, gap === 0 && old.room ? old.room.picTop : top, w, h);
+    } else {
+      const next = this.place(i + 1);
+      const own = crossing && next.room?.warm ? { crossing, room: next.room } : undefined;
+      const under = Math.round((zoneOf(old.id) + PIC_H - LAP) * px);
+      if (old.room && (old.room.below?.pic.width !== w || old.room.below.pic.height !== h)) old.room.drawBelow(w, h, under, bottom);
+      if (own) {
+        const { room } = own;
+        room.way = own.crossing.pose(t).way;
+        if (!this.crossed) room.gone = 0;
+        this.crossed = true;
+        room.draw(w, h, STILL, 0, now, f.frozen, true);
+        room.way = undefined;
+        if (old.room && old.room.picTop !== low) old.room.draw(w, h, bottom, low, now, false, true);
+        // the old room rests on the one below: its floor ends where that one's top begins (in the picture as last drawn)
+        const gone = Math.round((room.gone * h) / PIC_H);
+        if (room.gone > 0) ctx.drawImage(room.pic, x, y);
+        if (gone < h) {
+          ctx.save();
+          ctx.beginPath();
+          ctx.rect(x, y - gone, w, h);
+          ctx.clip();
+          old.paint(ctx, x, y - gone, low, w, h);
+          ctx.restore();
+        }
+      } else {
+        const rise = Math.round(REACH * (1 - t) * px);
+        next.room?.draw(w, h, STILL, -rise, now, f.frozen, true);
+        this.blend(ctx, old, Math.round((zoneOf(old.id) + REACH * t) * px), next, -rise, t, x, y, f.W, area, w, h);
+      }
+    }
+    if (t <= 0) this.crossed = false;
+    this.times.push(performance.now() - t0);
+    if (this.times.length > 2000) this.times.shift();
+  }
+
+  /** A one-off is on its way: its room's last picture belongs to it. */
+  private crossed = false;
+
+  /** Who or what is at a point of the canvas, critters before props, the last drawn first. */
+  hit(sx: number, sy: number): BackdropHit | undefined {
+    const l = this.at % 1;
+    if (this.at < 0 || l > 0.5) return undefined; // nobody is caught mid-fall
+    const p = this.places.get(this.stack[Math.floor(this.at)]!.id);
+    const seen = p?.room?.seen;
+    if (!seen) return undefined;
+    const x = sx - this.origin.x;
+    const y = sy - this.origin.y;
+    const at = (critter: boolean) => seen.filter((s) => s.critter === critter && x >= s.x - 2 && x <= s.x + s.w + 2 && y >= s.y - 2 && y <= s.y + s.h + 2).at(-1);
+    const s = at(true) ?? at(false);
+    return s && { key: s.key, layer: p.id, x: s.x + this.origin.x, y: s.y + this.origin.y, w: s.w, h: s.h };
+  }
+
+  /** Picture rows from the top of the stack to a camera place. */
+  private rows(at: number): number {
+    const { stack } = this;
+    let sum = 0;
+    for (let i = 0; i < Math.floor(at); i++) sum += zoneOf(stack[i]!.id) + REACH;
+    const l = at % 1;
+    return sum + (l < 0.5 ? l * 2 * zoneOf(stack[Math.floor(at)]!.id) : zoneOf(stack[Math.floor(at)]!.id) + (l * 2 - 1) * REACH);
+  }
+
+  /** The one-off out of room i, if there is one: only as the last crossing of a fall (owner, 2026-12-24), the usual fall before it. */
+  private crossingFor(i: number): Crossing | undefined {
+    if (this.style === 'fall') return undefined;
+    if (Math.floor(this.spot(this.opts.goal())) !== i + 1) return undefined;
+    const mine = CROSSINGS.filter((c) => c.pair[0] === this.stack[i]?.id && c.pair[1] === this.stack[i + 1]?.id);
+    if (!mine.length || !this.place(i + 1).room?.warm) return undefined;
+    return mine.find((c) => c.id === this.picked) ?? mine[0];
+  }
+
+  /**
+   * One room gives way to the next while both slide up past the eye. By now the old one shows only its floor and the new
+   * one its ceiling, so nobody is caught half see-through. The light turns first: each room's colours drift to the
+   * other's. Then the new one comes through from below along a wide, uneven front, softened between the dither's steps.
+   */
+  private blend(ctx: CanvasRenderingContext2D, a: Place, topA: number, b: Place, topB: number, t: number, x: number, y: number, W: number, H: number, w: number, h: number) {
+    const read = (c: HTMLCanvasElement, paint: (g: CanvasRenderingContext2D) => void) => {
+      if (c.width !== W || c.height !== H) {
+        c.width = W;
+        c.height = H;
+      }
+      const g = c.getContext('2d', { willReadFrequently: true })!;
+      paint(g);
+      return g.getImageData(0, 0, W, H);
+    };
+    const A = read(this.mixA, (g) => a.paint(g, x, y, topA, w, h));
+    const B = read(this.mixB, (g) => b.paint(g, x, y, topB, w, h));
+    const da = A.data;
+    const db = B.data;
+    const mood = (d: Uint8ClampedArray) => {
+      const s = [0, 0, 0];
+      let n = 0;
+      for (let i = 0; i < d.length; i += 4 * 37, n++) for (let k = 0; k < 3; k++) s[k]! += d[i + k]!;
+      return s.map((v) => v / n + 10);
+    };
+    const ma = mood(da);
+    const mb = mood(db);
+    const turn = smooth(t / 0.7) * 0.75;
+    const back = (1 - smooth((t - 0.3) / 0.7)) * 0.75;
+    const ga = ma.map((v, k) => 1 + (Math.min(2.2, Math.max(0.4, mb[k]! / v)) - 1) * turn);
+    const gb = mb.map((v, k) => 1 + (Math.min(2.2, Math.max(0.4, ma[k]! / v)) - 1) * back);
+    if (this.front.length !== W * H) this.front = uneven(W, H);
+    const front = this.front;
+    const soft = 0.75;
+    const late = 0.5; // the new room's lit things (its sign, its lamps) come once the place around them is there, never as ghosts on the old floor
+    const p = smooth((t - 0.04) / 0.92) * (1 + soft + late);
+    for (let r = 0, i = 0; r < H; r++) {
+      for (let c = 0; c < W; c++, i++) {
+        const o = i * 4;
+        const lit = clamp01((Math.max(db[o]!, db[o + 1]!, db[o + 2]!) - 70) / 110);
+        const k = clamp01((p - front[i]! - late * lit) / soft);
+        const m = clamp01((k * k * (3 - 2 * k) * 1.42 - 0.21 - BAYER[(r & 3) * 4 + (c & 3)]!) * 2.4 + 0.5);
+        for (let q = 0; q < 3; q++) {
+          const va = da[o + q]! * ga[q]!;
+          da[o + q] = va + (db[o + q]! * gb[q]! - va) * m;
+        }
+      }
+    }
+    ctx.putImageData(A, 0, 0);
+  }
+
+  private front: Float32Array = new Float32Array(0);
+}
+
+/** When each pixel turns, 0 to 1: the bottom first, in slow swells instead of a straight line. */
+function uneven(W: number, H: number): Float32Array {
+  const lattice = (x: number, y: number, seed: number) => {
+    const s = Math.sin(x * 127.1 + y * 311.7 + seed * 74.7) * 43758.5453;
+    return s - Math.floor(s);
+  };
+  const noise = (x: number, y: number, seed: number) => {
+    const X = Math.floor(x);
+    const Y = Math.floor(y);
+    const u = smooth(x - X);
+    const v = smooth(y - Y);
+    const top = lattice(X, Y, seed) * (1 - u) + lattice(X + 1, Y, seed) * u;
+    const low = lattice(X, Y + 1, seed) * (1 - u) + lattice(X + 1, Y + 1, seed) * u;
+    return top * (1 - v) + low * v;
+  };
+  const f = new Float32Array(W * H);
+  for (let y = 0; y < H; y++) for (let x = 0; x < W; x++) {
+    const n = noise(x / 90, y / 60, 1) * 0.6 + noise(x / 34, y / 24, 2) * 0.28 + noise(x / 13, y / 10, 3) * 0.12;
+    f[y * W + x] = clamp01(0.62 * (1 - y / H) + 0.38 * n);
+  }
+  return f;
+}

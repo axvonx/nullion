@@ -1,11 +1,14 @@
 # SR-IOV Manifold
 
-id: r1-sr-iov · tag: SR-IOV(8) · kind: prop · rarity: common · status: draft
+id: r1-sr-iov · tag: SR-IOV(8) · kind: prop · rarity: common · status: preliminary
 
-<!-- drafted by scripts/manual-from-desk.py from design/naming record e:r1-sr-iov; review the name, text and rarity, then set status: approved -->
-Single Root I/O Virtualization (physical device slicing). A heavy dark-green pipe trunk rising from a floor flange into a horizontal manifold block with four smaller upright nozzles.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+A heavy pipe that comes up through the floor and splits into four small ones.
 
-> Part of the Hypervisor scenery.
+> SR-IOV lets one PCI Express device present itself as several, so each virtual machine can have its own share.
 
 ## Sightings
 - ring-1 · r1-sr-iov
+
+## Rumour
+one pipe from below, four on top

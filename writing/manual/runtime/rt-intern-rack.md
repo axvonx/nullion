@@ -1,11 +1,14 @@
 # Intern Key Board
 
-id: rt-intern-rack · tag: INTERN-KEY(2) · kind: prop · rarity: common · status: draft
+id: rt-intern-rack · tag: INTERN-KEY(2) · kind: prop · rarity: common · status: preliminary
 
-<!-- drafted by scripts/manual-from-desk.py from design/naming record e:rt-intern-rack; review the name, text and rarity, then set status: approved -->
-String interning pool. A wide cast-iron key-duplicating board standing on two floor legs, with a row of identical brass key blanks hanging from numbered hooks along a top rail.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+A wide iron board of key blanks, with a single hook for each different shape.
 
-> Part of the Garbage collector scenery.
+> String interning keeps one copy of each distinct string, so two interned strings can be compared by address alone.
 
 ## Sightings
 - runtime · rt-intern-rack
+
+## Rumour
+two of the same key would hang on the same hook

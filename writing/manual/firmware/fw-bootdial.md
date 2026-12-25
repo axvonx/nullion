@@ -1,11 +1,14 @@
 # Boot Selector Dial
 
-id: fw-bootdial · tag: BOOT-SELECTOR(7) · kind: prop · rarity: common · status: draft
+id: fw-bootdial · tag: BOOT-SELECTOR(7) · kind: prop · rarity: common · status: preliminary
 
-<!-- drafted by scripts/manual-from-desk.py from design/naming record e:fw-bootdial; review the name, text and rarity, then set status: approved -->
-UEFI Boot Order (BootOrder / BootNext priority). A wall-mounted circular rotary selector dial on a square backplate with four stepped detent notches around the rim and a pointer knob turned to the top-left notch.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+A wall dial with four notches that decides which door is tried first.
 
-> Part of the UEFI scenery.
+> UEFI keeps the order in which to try boot entries in a stored variable named BootOrder.
 
 ## Sightings
 - firmware · fw-bootdial
+
+## Rumour
+the pointer picks who goes first

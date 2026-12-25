@@ -1,0 +1,48 @@
+import type { Scene } from '../scene';
+import { Dive } from './dive';
+import { PACKED, type RoomSource } from './files';
+import './world.css';
+
+/** A long step of building a room waits for a pause in the typing, but not forever. */
+const PAUSE_MS = 700;
+const LONGEST_WAIT_MS = 6000;
+
+/** Whether this browser draws 3D at all, and not by the processor alone. */
+export function canDraw3d(): boolean {
+  const g = document.createElement('canvas').getContext('webgl2', { failIfMajorPerformanceCaveat: true });
+  g?.getExtension('WEBGL_lose_context')?.loseContext(); // only asked: give it back at once
+  return g !== null;
+}
+
+export interface MountOptions {
+  source?: RoomSource;
+  onWindow?(win: Window): void;
+  /** Stills only, whatever the machine can do. */
+  stillOnly?: boolean;
+  /** The machine could not carry the rooms. */
+  onSlow?(): void;
+}
+
+/** Put the daily's 3D world behind the game. `day` picks who is about (the puzzle's number). */
+export function mountDaily(scene: Scene, day: number, o: MountOptions = {}): Dive {
+  let typed = -Infinity;
+  addEventListener('keydown', () => (typed = Date.now()), { capture: true, passive: true });
+  const quiet = async () => {
+    const since = Date.now();
+    while (Date.now() - typed < PAUSE_MS && Date.now() - since < LONGEST_WAIT_MS) await new Promise((r) => setTimeout(r, 100));
+  };
+  const dive = new Dive({
+    day,
+    source: o.source ?? PACKED,
+    ...(o.onWindow ? { onWindow: o.onWindow } : {}),
+    quiet,
+    goal: () => scene.goal,
+    stillOnly: o.stillOnly || !canDraw3d(),
+    onGiveUp: (why, slow) => {
+      console.warn(`world: still pictures from here on: ${why}`);
+      if (slow) o.onSlow?.();
+    },
+  });
+  scene.backdrop = dive;
+  return dive;
+}

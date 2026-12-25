@@ -1,13 +1,16 @@
 # Finalizer Queue
 
-id: rt-finalizer · tag: FINALIZER(2) · kind: prop · rarity: common · status: draft
+id: rt-finalizer · tag: FINALIZER(2) · kind: prop · rarity: common · status: preliminary
 
-<!-- drafted by scripts/manual-from-desk.py from design/naming record e:rt-finalizer; review the name, text and rarity, then set status: approved -->
-Two blue blocks and a red block on a shelf moving toward a dark doorway with a yellow handle.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+A shelf of blocks moving slowly toward a doorway, in no hurry to go through.
 
-> Stands for object finalizer queue.
+> A finalizer runs at some unspecified time after an object becomes unreachable, and may never run at all.
 
 ## Sightings
-- bytecode · bc-rt-finalizer · Two blue blocks and one coral block queued on a raised rail heading toward a tall dark-navy doorway with a small yellow handle.
-- jit · jit-rt-finalizer · Two blue blocks and one red block lined up on a bench leading into a dark vertical doorway with a yellow knob on the right.
-- runtime · rt-finalizer · Two blue blocks and a red block on a shelf moving toward a dark doorway with a yellow handle.
+- bytecode · bc-rt-finalizer
+- jit · jit-rt-finalizer
+- runtime · rt-finalizer
+
+## Rumour
+last stop before the dark doorway

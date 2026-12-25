@@ -1,18 +1,21 @@
 # Thermal Diode
 
-id: r3-thermal · tag: THERMAL-DIODE(10) · kind: prop · rarity: common · status: draft
+id: r3-thermal · tag: THERMAL-DIODE(10) · kind: prop · rarity: common · status: preliminary
 
-<!-- drafted by scripts/manual-from-desk.py from design/naming record e:r3-thermal; review the name, text and rarity, then set status: approved -->
-A 7x13 vertical thermal diode or temperature sensor on the die.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+A thin green stem on the die that notices the heat before anybody else does.
 
-> Stands for on-die thermal sensor.
+> The voltage across a diode falls as it warms, which is how many chips measure their own temperature.
 
 ## Sightings
 - ring-3 · r3-thermal · A 7x13 vertical thermal diode or temperature sensor on the die.
 - microcode · mc-r3-thermal
-- uarch · ua-r3-thermal · A vertical pale-blue thermometer-like column with a dark mercury bar at the top and two side ticks.
+- uarch · ua-r3-thermal
 - rtl · rtl-r3-thermal · A tall narrow on-die thermal sensor diode column in RTL colours.
-- cmos · cm-r3-thermal · A narrow vertical cream-white thermometer shape with a wide base, a dark upper slit, and two scale ticks on the right.
-- litho · li-r3-thermal · A slender pale-lavender vertical thermometer silhouette with a dark upper column and two side tick marks.
-- bandgap · bg-r3-thermal · A narrow pale ice-blue thermometer silhouette with a dark vertical sensing column and two side ticks, recoloured from Ring -3.
-- landauer · la-r3-thermal · A vertical pale ice-blue thermometer stem with a bulbous base, a dark vertical mercury slot, and two tick marks on the right.
+- cmos · cm-r3-thermal
+- litho · li-r3-thermal
+- bandgap · bg-r3-thermal
+- landauer · la-r3-thermal
+
+## Rumour
+it knows when things get warm

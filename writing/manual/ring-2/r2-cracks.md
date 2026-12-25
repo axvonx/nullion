@@ -1,12 +1,15 @@
 # Skewed Chrono
 
-id: r2-cracks · tag: SKEWED-CHRONO(9) · kind: prop · rarity: common · status: draft
+id: r2-cracks · tag: SKEWED-CHRONO(9) · kind: prop · rarity: common · status: preliminary
 
-<!-- drafted by scripts/manual-from-desk.py from design/naming record e:r2-cracks; review the name, text and rarity, then set status: approved -->
-A round dark dial with a ring at the top and a jagged crack running down its face.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+A round dial with a crack across it, showing a time nobody else agrees with.
 
-> Stands for clock skew / broken timer.
+> Time spent in System Management Mode is hidden from the operating system, which sees it only as an unexplained delay.
 
 ## Sightings
 - ring-2 · r2-cracks · A round dark dial with a ring at the top and a jagged crack running down its face.
 - smram · sm-r2-cracks · A small branching pattern of surface cracks.
+
+## Rumour
+the hands are not wrong, they were held

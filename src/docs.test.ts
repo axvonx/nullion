@@ -10,13 +10,11 @@ const ROOT = new URL('../', import.meta.url);
 const read = (p: string) => readFileSync(new URL(p, ROOT), 'utf8');
 
 /** Files git tracks or would track. A gitignored file is not one: a fresh clone does not have it. */
-const FILES = execFileSync('git', ['ls-files', '--cached', '--others', '--exclude-standard'], {
-  cwd: ROOT,
-  encoding: 'utf8',
-  maxBuffer: 64 * 1024 * 1024,
-})
-  .split('\n')
-  .filter(Boolean);
+const lsFiles = (...args: string[]) =>
+  execFileSync('git', ['ls-files', ...args], { cwd: ROOT, encoding: 'utf8', maxBuffer: 64 * 1024 * 1024 }).split('\n').filter(Boolean);
+/** Tracked but gone from the working tree: a file moved or removed and not committed yet. */
+const GONE = new Set(lsFiles('--deleted'));
+const FILES = lsFiles('--cached', '--others', '--exclude-standard').filter((f) => !GONE.has(f));
 
 describe('CLAUDE.md', () => {
   it(`stays under ${MAX_BYTES / 1024} KB (move detail into the matching docs/ file instead)`, () => {

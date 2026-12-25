@@ -1,11 +1,14 @@
 # Dirty Card Rack
 
-id: rt-card-table · tag: DIRTY-CARD(2) · kind: prop · rarity: common · status: draft
+id: rt-card-table · tag: DIRTY-CARD(2) · kind: prop · rarity: common · status: preliminary
 
-<!-- drafted by scripts/manual-from-desk.py from design/naming record e:rt-card-table; review the name, text and rarity, then set status: approved -->
-Write-barrier card table. A wall-mounted sheet-metal card rack with two rows of slotted index cards, two of which stick up with bright red-inked top tabs.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+Two rows of index cards on a wall, with the touched ones left standing up.
 
-> Part of the Garbage collector scenery.
+> A card table marks which regions of old memory were written to, so a minor collection need not scan all of it.
 
 ## Sightings
 - runtime · rt-card-table
+
+## Rumour
+the raised cards are the ones to check

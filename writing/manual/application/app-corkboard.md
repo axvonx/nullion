@@ -1,11 +1,14 @@
 # Pinboard
 
-id: app-corkboard · tag: PINBOARD(1) · kind: prop · rarity: common · status: draft
+id: app-corkboard · tag: PINBOARD(1) · kind: prop · rarity: common · status: preliminary
 
-<!-- drafted by scripts/manual-from-desk.py from design/naming record e:app-corkboard; review the name, text and rarity, then set status: approved -->
-Geolocation and pinning. A wooden-framed corkboard mounted on the wall holding a cream map card anchored by a single red-headed pushpin.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+A framed cork panel that holds a map in place with a single red pin.
 
-> Part of the Application scenery.
+> A web page has to ask permission before the browser will tell it where the device is.
 
 ## Sightings
 - application · app-corkboard
+
+## Rumour
+one red pin, one map

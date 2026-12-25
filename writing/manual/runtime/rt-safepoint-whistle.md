@@ -1,11 +1,14 @@
 # Safepoint Whistle
 
-id: rt-safepoint-whistle · tag: SAFEPOINT(2) · kind: prop · rarity: common · status: draft
+id: rt-safepoint-whistle · tag: SAFEPOINT(2) · kind: prop · rarity: common · status: preliminary
 
-<!-- drafted by scripts/manual-from-desk.py from design/naming record e:rt-safepoint-whistle; review the name, text and rarity, then set status: approved -->
-GC safepoint (stop-the-world pause). A rounded brass referee's whistle hanging from a wall-mounted iron peg by a short dark lanyard loop.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+A brass whistle on a lanyard that brings every worker to a halt when it blows.
 
-> Part of the Garbage collector scenery.
+> A safepoint is a place where a thread can be paused with all its references known, so the collector can work safely.
 
 ## Sightings
 - runtime · rt-safepoint-whistle
+
+## Rumour
+one blast and everybody stops

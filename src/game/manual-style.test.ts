@@ -230,7 +230,7 @@ describe('styleProblems', () => {
       );
     });
     it('critters set critterLayer to their own layer', () => {
-      expectFlags(entry({ sightings: [{ layer: 'application', critterLayer: 'runtime' }] }), /must set critterLayer to the same layer/);
+      expectFlags(entry({ sightings: [{ layer: 'application', critterLayer: 'runtime' }] }), /must be "critter"/);
     });
     it('anomalies need a topicId', () => {
       expectFlags(entry({ kind: 'anomaly', sightings: [{ layer: 'application' }] }), /anomaly sighting .* needs a topicId/);

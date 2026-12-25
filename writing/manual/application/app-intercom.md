@@ -1,11 +1,14 @@
 # Ping Box
 
-id: app-intercom · tag: PING-BOX(1) · kind: prop · rarity: common · status: draft
+id: app-intercom · tag: PING-BOX(1) · kind: prop · rarity: common · status: preliminary
 
-<!-- drafted by scripts/manual-from-desk.py from design/naming record e:app-intercom; review the name, text and rarity, then set status: approved -->
-Real-time messaging and presence. A boxy retro desk intercom on rubber feet with a slotted front speaker grille and a red push-to-talk key.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+A squat desk speaker with a red key to hold down while talking.
 
-> Part of the Application scenery.
+> A chat app usually keeps one connection open so that new messages arrive without the app asking again and again.
 
 ## Sightings
 - application · app-intercom
+
+## Rumour
+press the red key and speak

@@ -1,11 +1,14 @@
 # EPT Trip Breaker
 
-id: r1-eptfault · tag: EPT-TRIP(8) · kind: prop · rarity: common · status: draft
+id: r1-eptfault · tag: EPT-TRIP(8) · kind: prop · rarity: common · status: preliminary
 
-<!-- drafted by scripts/manual-from-desk.py from design/naming record e:r1-eptfault; review the name, text and rarity, then set status: approved -->
-EPT violation fault handler. A small post-mounted breaker box with a hinged front cover and a bright-green toggle lever snapped to the tripped position.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+A small breaker on a post, its lever thrown because somebody reached for a page not theirs.
 
-> Part of the Hypervisor scenery.
+> When a guest touches memory its extended page tables do not allow, the processor exits to the hypervisor.
 
 ## Sightings
 - ring-1 · r1-eptfault
+
+## Rumour
+the green lever has tripped

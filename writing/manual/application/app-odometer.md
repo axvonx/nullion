@@ -1,11 +1,14 @@
 # Progress Drum
 
-id: app-odometer · tag: PROGRESS-DRUM(1) · kind: prop · rarity: common · status: draft
+id: app-odometer · tag: PROGRESS-DRUM(1) · kind: prop · rarity: common · status: preliminary
 
-<!-- drafted by scripts/manual-from-desk.py from design/naming record e:app-odometer; review the name, text and rarity, then set status: approved -->
-Determinate progress tracking. A compact dark-cased mechanical counter on rubber feet with four side-by-side white number drums behind a narrow window.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+Counts upward on four white number wheels behind a narrow window.
 
-> Part of the Application scenery.
+> A determinate progress bar needs to know the total amount of work before it can show how much is done.
 
 ## Sightings
 - application · app-odometer
+
+## Rumour
+the numbers only go one way

@@ -1,11 +1,14 @@
 # Posted-IRQ Annunciator
 
-id: r1-postedirq · tag: POSTED-IRQ(8) · kind: prop · rarity: common · status: draft
+id: r1-postedirq · tag: POSTED-IRQ(8) · kind: prop · rarity: common · status: preliminary
 
-<!-- drafted by scripts/manual-from-desk.py from design/naming record e:r1-postedirq; review the name, text and rarity, then set status: approved -->
-Posted Interrupts (direct virtual interrupt delivery). A wall-mounted rectangular annunciator cabinet with three small shuttered windows and a bright-green drop flag in the middle slot.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+A cabinet with three shutters that drops its flag without waking the porter.
 
-> Part of the Hypervisor scenery.
+> Posted interrupts let the processor deliver an interrupt to a running guest without an exit to the hypervisor.
 
 ## Sightings
 - ring-1 · r1-postedirq
+
+## Rumour
+the middle flag fell and nobody had to come

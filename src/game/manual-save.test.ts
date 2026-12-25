@@ -1,6 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { openStore } from '../storage';
-import { ManualStore } from './manual';
+import { MANUAL_ENTRIES, ManualStore } from './manual';
+import { listedChapters, type VolumeId } from './manual-book';
 
 /** An in-memory Storage. */
 function mem(init: Record<string, string> = {}) {
@@ -104,6 +105,17 @@ describe('Field Manual save v2', () => {
     expect(store.takeLoadNotice()).toMatch(/renamed-thing/);
     // The cleaned save is written back, so the notice doesn't repeat on the next load.
     expect(new ManualStore(prod(s), { now: () => NOW, migrateV1: false }).takeLoadNotice()).toBeUndefined();
+  });
+
+  it('keeps every sighting of the 2D world, also of pages the 3D rooms no longer hold', () => {
+    const s = mem();
+    const a = new ManualStore(prod(s), { now: () => NOW, migrateV1: false });
+    for (const e of MANUAL_ENTRIES) for (const x of e.sightings) a.log(e.id, x.layer);
+    const b = new ManualStore(prod(s), { now: () => NOW, migrateV1: false });
+    expect(b.takeLoadNotice()).toBeUndefined();
+    for (const e of MANUAL_ENTRIES) expect(b.foundLayers(e.id), e.id).toEqual(e.sightings.map((x) => x.layer));
+    const listed = new Set(['daily', 'endless'].flatMap((v) => listedChapters(v as VolumeId, (id) => b.isFound(id)).flatMap((c) => c.entries)));
+    expect(MANUAL_ENTRIES.filter((e) => !listed.has(e)).map((e) => e.id), 'logged pages missing from the books').toEqual([]);
   });
 
   it('without storage it still works for the session and never throws', () => {

@@ -1,13 +1,16 @@
 # Teletype Terminal
 
-id: us-tty · tag: TELETYPE(4) · kind: prop · rarity: common · status: draft
+id: us-tty · tag: TELETYPE(4) · kind: prop · rarity: common · status: preliminary
 
-<!-- drafted by scripts/manual-from-desk.py from design/naming record e:us-tty; review the name, text and rarity, then set status: approved -->
-A grey-bezeled CRT monitor showing green text bars and a bright green block cursor on a black screen.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+A boxy screen of green text with a cursor that has been waiting a long time.
 
-> Stands for teletype terminal (TTY).
+> The name TTY is short for teletype, the typing machine that served as a terminal before screens did.
 
 ## Sightings
-- userspace · us-tty · A grey-bezeled CRT monitor showing green text bars and a bright green block cursor on a black screen.
-- me-minix-user · mx-us-tty · A small brown-bezelled CRT terminal on a pedestal showing two dark lines and an amber block cursor.
+- userspace · us-tty
+- me-minix-user · mx-us-tty
 - kthread-kabin · kabin-us-tty
+
+## Rumour
+the green cursor is still blinking

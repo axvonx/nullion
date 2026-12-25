@@ -1,7 +1,7 @@
 import type { Scene } from '../render/scene';
 import type { TierId } from '../core/tiers';
 import { clock } from './world3d-clock';
-import { CROSSINGS } from './world3d-crossings';
+import { CROSSINGS } from '../render/world3d/crossings';
 
 interface Dive {
   name: string;

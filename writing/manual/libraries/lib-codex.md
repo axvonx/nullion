@@ -1,11 +1,14 @@
 # The Libc Codex
 
-id: lib-codex · tag: THE-LIBC-CODEX(3) · kind: prop · rarity: common · status: draft
+id: lib-codex · tag: THE-LIBC-CODEX(3) · kind: prop · rarity: common · status: preliminary
 
-<!-- drafted by scripts/manual-from-desk.py from design/naming record e:lib-codex; review the name, text and rarity, then set status: approved -->
-A heavy dark-brown leather codex with golden side clasps and a cream cover plate bearing two dark grey title bars.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+A heavy brown book with gold clasps that nearly every other book here refers to.
 
-> Stands for standard C library.
+> The C standard library gives programs functions such as printf and malloc, and on Linux most programs link to it.
 
 ## Sightings
-- libraries · lib-codex · A heavy dark-brown leather codex with golden side clasps and a cream cover plate bearing two dark grey title bars.
+- libraries · lib-codex
+
+## Rumour
+the thickest book on the shelf

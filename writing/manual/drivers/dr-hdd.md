@@ -1,11 +1,14 @@
 # Spinning Rust
 
-id: dr-hdd · tag: SPINNING-RUST(6) · kind: prop · rarity: common · status: draft
+id: dr-hdd · tag: SPINNING-RUST(6) · kind: prop · rarity: common · status: preliminary
 
-<!-- drafted by scripts/manual-from-desk.py from design/naming record e:dr-hdd; review the name, text and rarity, then set status: approved -->
-An open hard-drive chassis with corner mounting screws, a spinning cyan magnetic platter, a white spindle hub, and a magenta-pivoted read/write actuator arm.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+An open drive whose arm hurries across a cyan platter that never stops turning.
 
-> Stands for magnetic disk storage.
+> A hard disk must move its head to the right track and wait for the sector to come round before it can read.
 
 ## Sightings
-- drivers · dr-hdd · An open hard-drive chassis with corner mounting screws, a spinning cyan magnetic platter, a white spindle hub, and a magenta-pivoted read/write actuator arm.
+- drivers · dr-hdd
+
+## Rumour
+listen for the arm

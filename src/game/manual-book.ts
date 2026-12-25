@@ -1,6 +1,6 @@
 import { enforce } from '../core/enforce';
 import { ENDLESS_LAYERS, LAYERS, STACK_ORDER, TRUE_ENDLESS_LAYERS, type LayerId } from '../core/layers';
-import { MANUAL_ENTRIES, type ManualEntry, type ManualSighting } from './manual';
+import { MANUAL_ENTRIES, isInRooms, type ManualEntry, type ManualSighting } from './manual';
 
 /**
  * The Field Manual as books on a shelf (docs/field-manual.md, "Volumes"): Volume I (Daily), Volume II (Endless) and
@@ -172,19 +172,29 @@ export function bookChapters(vol: VolumeId, entries: readonly ManualEntry[] = MA
   return chapters;
 }
 
-const CHAPTERS = new Map<VolumeId, Chapter[]>();
-/** A volume's chapters over the loaded registry (cached). */
-export function chaptersOf(vol: VolumeId): Chapter[] {
-  let c = CHAPTERS.get(vol);
-  if (!c) CHAPTERS.set(vol, (c = bookChapters(vol)));
-  return c;
+/**
+ * Whether the binder has a page for `e`. Volume I lists what the Daily's 3D rooms hold, and any page the player has
+ * already logged; an old page that is neither can no longer be met there, so it stays out (nothing saved is touched, and
+ * the page comes in the moment it is logged). Volume II, still the 2D world, lists everything of its own.
+ */
+export function isListed(e: ManualEntry, isFound: (entryId: string) => boolean): boolean {
+  return homeVolume(e).id !== 'daily' || isInRooms(e) || isFound(e.id);
+}
+
+/** A volume's chapters over the loaded registry, for a player who has logged what `isFound` says. */
+export function listedChapters(vol: VolumeId, isFound: (entryId: string) => boolean): Chapter[] {
+  return bookChapters(vol, MANUAL_ENTRIES.filter((e) => isListed(e, isFound)));
+}
+
+/** The number of the entry's home chapter: its shallowest appearance in its home volume's own layers. */
+export function homeChapterNo(e: ManualEntry): string {
+  const v = homeVolume(e);
+  return chapterNumber(e.sightings.find((s) => v.owns.has(s.layer))!.layer);
 }
 
 /** The entry's man tag: its name and its home chapter number, e.g. LOCK-NESS(4) or TURNSTILE(0b). */
-export function manTag(e: ManualEntry, chapters: readonly Chapter[] = chaptersOf(homeVolume(e).id)): string {
-  const home = chapters.find((c) => c.entries.includes(e));
-  const base = e.manTag.replace(/\(.*\)$/, '') || e.id.toUpperCase();
-  return `${base}(${home ? home.no : '?'})`;
+export function manTag(e: ManualEntry): string {
+  return `${e.manTag.replace(/\(.*\)$/, '') || e.id.toUpperCase()}(${homeChapterNo(e)})`;
 }
 
 /** A layer's chapter number ("5", or "0b" in Volume II). */
@@ -193,7 +203,7 @@ export function chapterNo(layer: LayerId): string {
 }
 
 /** A volume as spreads. Volume I opens with the intro ("how to read this manual"); later volumes with their contents. */
-export function buildBook(vol: VolumeId, isSealed: (layer: LayerId) => boolean, chapters: readonly Chapter[] = chaptersOf(vol)): Spread[] {
+export function buildBook(vol: VolumeId, isSealed: (layer: LayerId) => boolean, chapters: readonly Chapter[]): Spread[] {
   const book: Spread[] =
     vol === 'daily'
       ? [

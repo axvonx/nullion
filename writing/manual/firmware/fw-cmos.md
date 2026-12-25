@@ -1,12 +1,15 @@
 # CMOS Cell
 
-id: fw-cmos · tag: CMOS-CELL(7) · kind: prop · rarity: common · status: draft
+id: fw-cmos · tag: CMOS-CELL(7) · kind: prop · rarity: common · status: preliminary
 
-<!-- drafted by scripts/manual-from-desk.py from design/naming record e:fw-cmos; review the name, text and rarity, then set status: approved -->
-A round green coin-cell battery held by four retainer tabs with a bright plus sign stamped in the center.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+A round green cell that keeps the time while everything else is off.
 
-> Stands for CR2032 CMOS battery backing RTC and BIOS settings.
+> A coin cell on the motherboard keeps the real-time clock running when the computer is unplugged.
 
 ## Sightings
-- firmware · fw-cmos · A round green coin-cell battery held by four retainer tabs with a bright plus sign stamped in the center.
-- me-minix-kern · mk-fw-cmos · A round dark-brown coin cell held by an amber four-tab retainer with a bright-gold plus sign at the centre.
+- firmware · fw-cmos
+- me-minix-kern · mk-fw-cmos
+
+## Rumour
+the smallest thing here that stays awake

@@ -1,12 +1,15 @@
 # POST Card
 
-id: fw-postcard · tag: POST-CARD(7) · kind: prop · rarity: common · status: draft
+id: fw-postcard · tag: POST-CARD(7) · kind: prop · rarity: common · status: preliminary
 
-<!-- drafted by scripts/manual-from-desk.py from design/naming record e:fw-postcard; review the name, text and rarity, then set status: approved -->
-A dark-green plug-in circuit card with bottom edge-connector pins, a bright LED, and a two-character readout showing BF.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+A dark green card that shows two characters and lets others work out what they mean.
 
-> Stands for plug-in ISA/PCI POST diagnostic analyzer card.
+> During the power-on self-test, PC firmware writes progress codes that a diagnostic card can show as two hexadecimal digits.
 
 ## Sightings
-- firmware · fw-postcard · A dark-green plug-in circuit card with bottom edge-connector pins, a bright LED, and a two-character readout showing BF.
-- me-minix-kern · mk-fw-postcard · A dark-brown edge-connector card with an amber LED square on the right and a black screen reading 8F in gold.
+- firmware · fw-postcard
+- me-minix-kern · mk-fw-postcard
+
+## Rumour
+read the two glowing digits

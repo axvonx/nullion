@@ -1,11 +1,14 @@
 # Exec Grid
 
-id: app-launcher · tag: EXEC-GRID(1) · kind: prop · rarity: common · status: draft
+id: app-launcher · tag: EXEC-GRID(1) · kind: prop · rarity: common · status: preliminary
 
-<!-- drafted by scripts/manual-from-desk.py from design/naming record e:app-launcher; review the name, text and rarity, then set status: approved -->
-A white launcher panel topped by a search bar above a four-by-three grid of multicolored rounded application icons.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+A white panel of coloured tiles under a search bar, all of them waiting to be started.
 
-> Stands for application launcher and desktop entry index.
+> On Linux desktops, a small text file called a desktop entry tells the launcher a program's name, its icon and the command to run.
 
 ## Sightings
-- application · app-launcher · A white launcher panel topped by a search bar above a four-by-three grid of multicolored rounded application icons.
+- application · app-launcher
+
+## Rumour
+rows of bright tiles, none of them running yet

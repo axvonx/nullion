@@ -1,12 +1,15 @@
 # ABI Wax Seal
 
-id: lib-abi-seal · tag: ABI-WAX-SEAL(3) · kind: prop · rarity: common · status: draft
+id: lib-abi-seal · tag: ABI-WAX-SEAL(3) · kind: prop · rarity: common · status: preliminary
 
-<!-- drafted by scripts/manual-from-desk.py from design/naming record e:lib-abi-seal; review the name, text and rarity, then set status: approved -->
-Application Binary Interface (ABI) compatibility contract. A folded cream parchment strip resting flat on the floor, pinned down by a round crimson wax seal with a raised inner ring.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+A strip of parchment pinned to the floor by crimson wax that must not be broken.
 
-> Part of the Libraries scenery.
+> An application binary interface fixes how compiled code passes arguments and lays out data, so old programs work with new libraries.
 
 ## Sightings
 - libraries · lib-abi-seal
 - linker · ld-lib-abi-seal
+
+## Rumour
+look for red wax on the floor

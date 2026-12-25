@@ -1,17 +1,20 @@
 # Interrupt Bell
 
-id: kr-irqbell · tag: INTERRUPT-BELL(5) · kind: prop · rarity: common · status: draft
+id: kr-irqbell · tag: INTERRUPT-BELL(5) · kind: prop · rarity: common · status: preliminary
 
-<!-- drafted by scripts/manual-from-desk.py from design/naming record e:kr-irqbell; review the name, text and rarity, then set status: approved -->
-A bright yellow bell suspended from a dark grey bracket with a brown clapper hanging below.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+A yellow bell on a bracket that gets to interrupt anybody.
 
-> Stands for hardware interrupt requests.
+> A hardware interrupt makes the processor pause its current work and run a handler for the device that raised it.
 
 ## Sightings
-- kernel · kr-irqbell · A bright yellow bell suspended from a dark grey bracket with a brown clapper hanging below.
-- kernel-entry · ke-kr-irqbell · A bright yellow bell suspended from a dark-grey bracket with a brown clapper hanging below its rim.
+- kernel · kr-irqbell
+- kernel-entry · ke-kr-irqbell
 - kernel-vfs · kv-kr-irqbell
 - kernel-mm · km-kr-irqbell
 - kernel-block · kb-kr-irqbell
 - kernel-sched · ks-kr-irqbell
-- kernel-arch · ka-kr-irqbell · A bright yellow brass bell hanging from a dark grey bracket with a brown clapper underneath.
+- kernel-arch · ka-kr-irqbell
+
+## Rumour
+it rings and everything else waits

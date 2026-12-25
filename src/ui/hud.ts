@@ -23,6 +23,7 @@ import { mountPrefsMenu } from './prefs-menu';
 import { GameMenu, type MenuRunActions } from './menu';
 import { createModal, type ModalHandle } from './modal';
 import { mountTactileChrome } from './tactile';
+import { wipOpen } from './endless-wip';
 import { TitleLogo } from './title-logo';
 import { LayerStack, makeLayerIcon } from './layer-stack';
 import { hudBookSvg } from './manual-icon';
@@ -468,7 +469,7 @@ ${REVEAL_HTML}`;
   }
 
   private hasOpenOverlay(): boolean {
-    return this.menu.isOpen || this.binder.isOpen || this.howModal.isOpen() || this.root.querySelector('.ui-modal-backdrop:not([hidden])') !== null;
+    return wipOpen() || this.menu.isOpen || this.binder.isOpen || this.howModal.isOpen() || this.root.querySelector('.ui-modal-backdrop:not([hidden])') !== null;
   }
 
   bind(scene: Scene, now: () => number) {

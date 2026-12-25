@@ -1,11 +1,14 @@
 # MMIO Register Rack
 
-id: dr-mmio · tag: MMIO-REGISTER(6) · kind: prop · rarity: common · status: draft
+id: dr-mmio · tag: MMIO-REGISTER(6) · kind: prop · rarity: common · status: preliminary
 
-<!-- drafted by scripts/manual-from-desk.py from design/naming record e:dr-mmio; review the name, text and rarity, then set status: approved -->
-Memory-mapped I/O (MMIO) registers. A standing vertical metal rack holding four rows of tiny toggle switches and indicator bulbs, bolted onto a flat baseplate with a bus-bar rail along the bottom.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+A tall rack of small switches and bulbs that answers to addresses, as memory would.
 
-> Part of the Device drivers scenery.
+> With memory-mapped I/O, a driver controls a device by reading and writing addresses that belong to device registers.
 
 ## Sightings
 - drivers · dr-mmio
+
+## Rumour
+flip a switch by writing to it
