@@ -5910,6 +5910,28 @@
    "id": "memory-sinkhole-smram",
    "webp": "ideas/h13/memory-sinkhole-smram.webp",
    "how": ""
+  },
+  {
+   "k": "picture-over-safe-smram",
+   "name": "The picture over the safe",
+   "r": "uncommon",
+   "l": "smram",
+   "a": [],
+   "src": "ideas/night/sketches.js",
+   "id": "picture-over-safe-smram",
+   "webp": "ideas/night/picture-over-safe-smram.webp",
+   "how": "SMRAM behind the screen: the classic hidden memory shares its addresses with the video memory, so ordinary code that looks there finds the picture, and only System Management Mode finds the safe."
+  },
+  {
+   "k": "sixteen-again-smram",
+   "name": "Sixteen again",
+   "r": "rare",
+   "l": "smram",
+   "a": [],
+   "src": "ideas/night/sketches.js",
+   "id": "sixteen-again-smram",
+   "webp": "ideas/night/sixteen-again-smram.webp",
+   "how": "Entering System Management Mode: even a 64-bit processor starts there in an old 16-bit mode, and gets its former state back when it leaves."
   }
  ],
  "me-minix-user": [
@@ -5982,6 +6004,28 @@
    "id": "domovoi-userspace",
    "webp": "ideas/h0/domovoi-userspace.webp",
    "how": ""
+  },
+  {
+   "k": "self-button-me-minix-user",
+   "name": "The remote power button",
+   "r": "common",
+   "l": "me-minix-user",
+   "a": [],
+   "src": "ideas/night/sketches.js",
+   "id": "self-button-me-minix-user",
+   "webp": "ideas/night/self-button-me-minix-user.webp",
+   "how": "Remote power control (part of Intel AMT, which runs here): an administrator far away can switch the computer on or off, even while it is asleep or off."
+  },
+  {
+   "k": "biting-laptop-me-minix-user",
+   "name": "The laptop that bites",
+   "r": "rare",
+   "l": "me-minix-user",
+   "a": [],
+   "src": "ideas/night/sketches.js",
+   "id": "biting-laptop-me-minix-user",
+   "webp": "ideas/night/biting-laptop-me-minix-user.webp",
+   "how": "Intel Anti-Theft (sold from 2008 to 2015): a stolen laptop could be told to lock itself, and the Management Engine kept it locked even with a new hard disk."
   }
  ],
  "me-minix-kern": [
@@ -6171,6 +6215,28 @@
    "id": "nan-moth-microcode",
    "webp": "ideas/h8/nan-moth-microcode.webp",
    "how": ""
+  },
+  {
+   "k": "every-lever-microcode",
+   "name": "One word, every lever",
+   "r": "uncommon",
+   "l": "microcode",
+   "a": [],
+   "src": "ideas/night/sketches.js",
+   "id": "every-lever-microcode",
+   "webp": "ideas/night/every-lever-microcode.webp",
+   "how": "Control words: each step of microcode is one wide word whose bits set many of the processor's control lines at the same moment."
+  },
+  {
+   "k": "halt-catch-fire-microcode",
+   "name": "Halt and catch fire",
+   "r": "legendary",
+   "l": "microcode",
+   "a": [],
+   "src": "ideas/night/sketches.js",
+   "id": "halt-catch-fire-microcode",
+   "webp": "ideas/night/halt-catch-fire-microcode.webp",
+   "how": "Halt and catch fire: programmers' name for an instruction that stops a processor until it is reset. The Motorola 6800 of 1974 really had one that nobody had documented; the fire is the joke."
   }
  ],
  "uarch": [
@@ -6395,6 +6461,28 @@
    "id": "evolved-circuit-rtl",
    "webp": "ideas/h13/evolved-circuit-rtl.webp",
    "how": ""
+  },
+  {
+   "k": "either-not-both-rtl",
+   "name": "The XOR lamp",
+   "r": "common",
+   "l": "rtl",
+   "a": [],
+   "src": "ideas/night/sketches.js",
+   "id": "either-not-both-rtl",
+   "webp": "ideas/night/either-not-both-rtl.webp",
+   "how": "Exclusive or (XOR): a gate that gives 1 when exactly one of its two inputs is 1."
+  },
+  {
+   "k": "two-ended-wire-rtl",
+   "name": "The wire with two drivers",
+   "r": "uncommon",
+   "l": "rtl",
+   "a": [],
+   "src": "ideas/night/sketches.js",
+   "id": "two-ended-wire-rtl",
+   "webp": "ideas/night/two-ended-wire-rtl.webp",
+   "how": "Bus contention: two outputs drive the same wire to opposite values, so a large current flows between them and heats the chip."
   }
  ],
  "cmos": [
@@ -6601,6 +6689,28 @@
    "id": "seed-spider-litho--quick",
    "webp": "ideas/f12/seed-spider-litho--quick.webp",
    "how": "Czochralski process: the silicon for chips is grown by dipping a small seed crystal into molten silicon and slowly pulling it up, with one large crystal forming beneath it. The bead dips and draws the crystal out of the pool."
+  },
+  {
+   "k": "wafer-cutter-litho",
+   "name": "The dicing saw",
+   "r": "common",
+   "l": "litho",
+   "a": [],
+   "src": "ideas/night/sketches.js",
+   "id": "wafer-cutter-litho",
+   "webp": "ideas/night/wafer-cutter-litho.webp",
+   "how": "Wafer dicing: a finished silicon wafer is sawn along the lines between its chips."
+  },
+  {
+   "k": "hot-ring-litho",
+   "name": "The zone refiner",
+   "r": "uncommon",
+   "l": "litho",
+   "a": [],
+   "src": "ideas/night/sketches.js",
+   "id": "hot-ring-litho",
+   "webp": "ideas/night/hot-ring-litho.webp",
+   "how": "Zone refining: a narrow melted band is moved along a silicon bar, and the impurities stay in the melt and travel with it to the end."
   }
  ],
  "bandgap": [

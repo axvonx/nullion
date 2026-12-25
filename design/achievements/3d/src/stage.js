@@ -11,8 +11,9 @@ export const VOID = '#14121b'; // the menu's own background: these pixels are le
 const BANDS = {
   void: [VOID, VOID, VOID],
   'off-by-one': ['#35303a', '#c9c4b4', '#fffdf0'], womm: ['#4a240c', '#ff9f43', '#ffe6a8'], npe: ['#1c2458', '#8fb7ff', '#eef6ff'], leak: ['#0c3048', '#5fd3e0', '#eaffff'], race: ['#2e1650', '#c58bff', '#f6e8ff'], heisenbug: ['#501040', '#ff6ad5', '#ffe4f7'], bitflip: null,
-  velvet: ['#07060f', '#3a3270', '#6a5fb0'], wood: ['#1c0f12', '#8a5236', '#e8b27a'], stone: ['#2a1c22', '#a87c60', '#f0d0a4'], hole: ['#06050a', '#3a2c34', '#b08a68'], steel: ['#0a0d18', '#46527a', '#b9c6ea'], paper: ['#5a4a3a', '#e6d9b8', '#fffbe8'], ink: ['#08080e', '#1c1c2c', '#4a4a66'], dark: ['#0a090f', '#2c2838', '#5a546c'],
-  grass: ['#0c2a14', '#3f9a38', '#b4e86a'], dirt: ['#24140e', '#7a4c30', '#c89468'], lib: ['#2a0408', '#a01c18', '#ff8a3c'], night: ['#0c1020', '#3a4668', '#ff9c3c'], rust: ['#1c0a08', '#8a3a20', '#f08a48'], drv: ['#16140f', '#6e6650', '#e0c070'], pcb: ['#03180c', '#148a44', '#8cffa8'], blue: ['#081c40', '#3a7ad0', '#d4ecff'], grey: ['#0c0c0e', '#6c6c72', '#e8e8ea'], mono: ['#000000', '#b8b8bc', '#ffffff'],
+  wood: ['#1c0f12', '#8a5236', '#e8b27a'], hole: ['#06050a', '#3a2c34', '#b08a68'], steel: ['#0a0d18', '#46527a', '#b9c6ea'], paper: ['#5a4a3a', '#e6d9b8', '#fffbe8'], ink: ['#08080e', '#1c1c2c', '#4a4a66'], dark: ['#0a090f', '#2c2838', '#5a546c'],
+  grass: ['#0c2a14', '#3f9a38', '#b4e86a'], lib: ['#2a0408', '#a01c18', '#ff8a3c'], night: ['#0c1020', '#3a4668', '#ff9c3c'], rust: ['#1c0a08', '#8a3a20', '#f08a48'], drv: ['#16140f', '#6e6650', '#e0c070'], pcb: ['#03180c', '#148a44', '#8cffa8'], blue: ['#081c40', '#3a7ad0', '#d4ecff'], grey: ['#0c0c0e', '#6c6c72', '#e8e8ea'], mono: ['#000000', '#b8b8bc', '#ffffff'],
+  wall: ['#0f0b18', '#33284a', '#5f5080'], alcove: ['#080d1c', '#22345c', '#4a6898'], floor: ['#0a0912', '#272236', '#4a4260'], board: ['#03140c', '#0f4a30', '#3c9a68'], cream: ['#5c5148', '#e4dccb', '#fffdf4'],
   glow: ['#ffb84a', '#ffe28a', '#fffbe0'], red: ['#4a0c10', '#d83a30', '#ffb090'], critter: ['#0b0c12', '#808080', '#ffffff'],
 };
 export const PAL = Kit.palette(Object.entries(BANDS).map(([name, r]) => ({ name, ramps: [r ? ramp(...r) : ['#3a1a08', '#7a4410', '#b87818', '#e8b02c', '#ffe25a', '#fff4a8', '#ffffff']], cool: name === 'steel' })));

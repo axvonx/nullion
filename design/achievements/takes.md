@@ -1,40 +1,21 @@
-# Achievements in 3D: references and takes
+# Achievements, round two: references and takes
 
-Every picture was opened. Files are in `3d/refs/`, with title, author, licence and address in `3d/refs/refs.json`. Thumbnails: `3d/thumbs/sheet.png`.
+The owner's answer to round one (2026-12-25): let the icon-as-face rule go; the cut block does not show rarity well, the keepers did but lost the cursor; put the block with its cursor inside a bigger frame on the menu's background, or let the frame grow up around it in layers, or other variations; the cursor should not clip through things. Round one is in `archive/round-1/`. Thumbnails: `3d/thumbs/sheet-2.png`. References: `3d/refs/`, with title, author, licence and address in `3d/refs/refs.json`. Every picture was opened.
 
-Settled on 3 December and kept: rarity uses the seven tiers; Works on my machine sits off the ladder; a locked one still shows how rare it is; the open and Open all steps; words in sentence case. **Changed on purpose**: that day's pick was the tier's icon as every face, with no object per achievement. All three directions depart from it, so they need your yes.
-
-## A, the fitted case
+What all four share: the housing carries the rarity (kept from the keepers), the cursor stands in every one, and Works on my machine is the crooked, patched one, because it is off the ladder.
 
 | Take | Seen in | Rule | Applied | Landed |
 |---|---|---|---|---|
-| A1 A place for each thing | pocket drawing instruments (Met 198857) | Each thing has its own hollow, so a gap says what is missing | a hollow cut in the thing's own outline; no padlock | yes |
-| A2 One pale line on dark | ebony cabinet with ivory lines (Met 238523) | A thin bright inlay on near-black marks what is precious | the tier's colour as an inlaid line; rarer has more lines | yes, thinner on a phone |
-| A3 One body, rubbed smooth | netsuke (Met 59261), glass bottle (Met 239754) | A pocket thing is one compact body with one joke in it | six objects, each one body and one trait | yes |
-| A4 Gold among blue and black | gold instrument (NASA) | Gold reads by what is dark round it, not by glow | the perfect day is the only gold and the only one that gives light | partly: the lamp and its sweep show in motion, hardly in a still |
+| D1 A frame that becomes a building | tabernacle frames (Met 461474, 459204, 460811, 461079) | First a moulding, then a sill, then columns, then a pediment | one part more for each tier | yes, also from the outline alone |
+| D2 Stones and gold only at the top | miniature house altar (Met 207035), tabernacle house altar (Met 459249) | The richest one has finials and stones along its base | the gold crown and five stones on Bit Flip only | yes; the stones are two pixels each in the menu |
+| D3 The thing in front is the point | zushi (Met 49114) | A plain dark hollow behind the figure | the block leans forward in a dark box in the tier's colour | yes |
+| E1 Rings round a door | reconstructed portal (Met 472386) | More steps, more weight | one layer of the stack for each step, outermost the top | yes |
+| E2 A heavier edge | micromosaic brooch (Met 236766) | A thin gold line holds bright flat colours together | the tier's colour as the outer edge, then corners, studs, a crest | partly: quieter than the coloured layers inside it |
+| F1 Shut it is plain, open it is gold | zushi (Met 49114, 42591) | The doors carry the inside | sealed until earned; the stack is painted on the wings | yes |
+| F2 More wings | reliquary shrine (Met 470310) | The wings fold out in a zigzag | one door, two, four, six | yes |
+| G1 Wires fan out to the legs | silicon carbide chip (NASA) | A stepped well, and gold lines from it to every leg | from Memory leak up | yes at the larger size; a glitter in the menu |
+| G2 The empty place | the same board, unfitted | The outline and pads show what will sit there | the locked state | yes |
 
-## B, the keepers
+Checked against the critiques: C11 and C15 (pictures first, round one put away), C17 (no glow rings), C24 (built on the owner's pick), C26 (a wall, a floor, a shelf and a board, so no two look alike). Round one's block was cut lopsided, which is why its cursor sank into the layers; D's is cut square, and `3d/tools/whole.mjs` fails if anything passes through a cursor or covers it, at rest and through the whole earning motion.
 
-| Take | Seen in | Rule | Applied | Landed |
-|---|---|---|---|---|
-| B1 Rows of small dark homes | section of a columbarium (Met 344220) | Equal dark holes in a pale wall; each waits for somebody | six holes in one wall | yes |
-| B2 Rings round a door | reconstructed portal (Met 472386) | The more rings the arch steps back in, the more it matters | one ring for the commonest, six for the rarest | yes |
-| B3 The animal shows the hour | lion clock (Met 196404) | A creature and one thing it does, on a dark base | a finished critter does its own act; no new critters | yes, though the pack rat is small until its sack fills |
-
-## C, down the stack
-
-| Take | Seen in | Rule | Applied | Landed |
-|---|---|---|---|---|
-| C1 A wedge taken out | Ganymede cut open (NASA) | Cut one corner away and the inside is on show, each layer its own colour | the front corner is gone and your cursor is at the bottom of the gap | yes, on the two deep ones (Ring −1, a perfect day); on the others the cursor stands on top |
-| C2 Straight bands | Mars rock (NASA), Kanab canyon (Met 287291) | Layers differ in colour and grain, and meet in straight lines | each slab is a room's own colour and surface | yes, at arm's length the grain is mostly colour |
-| C3 Carved to the layer below | cameo glass (Met 250699), rover drill hole (NASA) | A cut keeps its clean edge and shows how deep it went | the locked one is the same cut, dark and empty | yes |
-| C4 It hangs where it leaked | icicles on a pad (NASA) | Drips hang from the edge, unequal, thinning | the Memory leak cursor runs over the slab's edge | yes |
-
-## Checked against the critiques
-
-- C11, C15: pictures first, one line a direction. The old page of 3 December is untouched beside it (`achievements.html`).
-- C17: no glow rings. A light passes over the case (A), a lamp catches (B), colour comes back slab by slab (C).
-- C26, C30: from above, straight on, and from a corner; blue cloth and brass, brick, and the rooms' own colours.
-- Fixed after looking: cursors seen edge-on, a bright bit that looked like an eye, a clock face beside "30 min", the periscope under water at its own moment, seven cursors in one heap.
-- Not done: no fresh reviewer (AP-8), as asked. The seven-tier rows use a stand-in thing. The page shows six things only, and leaves out the groups.
-- The pictures sit on a copy of the menu (its size, fonts and rows), not in the game's own code. Commons and Openverse refused searches, so references come from the Met, NASA and the workshop's own pool.
+Not done: no fresh reviewer (AP-8) beyond the blind rarity readers. The pictures sit on a copy of the menu, not in the game's own code. The first go at Commons was refused, so G's references are NASA's.

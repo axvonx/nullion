@@ -3,7 +3,8 @@
 {
 const VID = 'me-minix-user/z5-3t', PAIRS = {}; // none settled
 P3C.layer('me-minix-user', { vid: VID, title: 'MINIX 3 userspace', solo: 'r2', glow: 0.75, floor: 0.02, critters: window.SP_ROSTER['me-minix-user'], pairs: PAIRS, still: {}, mine: { 'crit-me-minix-user': { day: ['daemon-2', 'daemon-3'] } },
-  tone: { ramp: ['#120800', '#b8680e', '#ffe0a0'], keep: 0.5 }, // four ambers: a drawing keeps half of its own hue
+  tone: { ramp: ['#120800', '#b8680e', '#ffe0a0'], keep: 0.5, keepOf: { 'self-button-me-minix-user': 1, 'biting-laptop-me-minix-user': 0.8 } }, // four ambers: a drawing keeps half of its own hue; the power light must go green, or nothing happens
+  size: { 'self-button-me-minix-user': 0.76, 'biting-laptop-me-minix-user': 0.8 }, // only the place on the floor (l3) feels it: there their tops went in under the table's edge
   // a shelf on the left wall, for a critter: the walls are bare there
   dress: ({ K, PAL, THREE }) => { const wood = K.mat(PAL.band('wood'), '#a86a28', { emissive: '#2a1404' }), beam = K.mat(PAL.band('wood'), '#6a3c10', { emissive: '#1a0c02' }), G = new THREE.Group(), b = (...a) => { const m = K.box(...a); m.castShadow = false; m.receiveShadow = true; G.add(m); };
     b(-7.2, -5.95, 1.9, 2.0, 6.55, 8.05, wood); for (const z of [6.75, 7.75]) { b(-7.2, -6.15, 1.8, 1.9, z, z + 0.1, beam); b(-7.2, -7.05, 1.3, 1.9, z, z + 0.1, beam); } return [G]; },

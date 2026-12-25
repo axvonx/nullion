@@ -14,6 +14,9 @@ placeholder achievements. Left: the owner's ticks and names on `REVIEW-achieveme
 into `src/game/` in place of the placeholders. Pins that wait on it name it in their `wake`. Also waiting on the real
 list: revives, "The Full Stack", machine unlocks.
 
-**Looks in 3D, to pick from (2026-12-25):** three directions on `.lavish/achievements/index.html` (snapshot, takes and
-source in `design/achievements/`): the fitted case, the keepers, down the stack. All three set aside the owner's rule of
-2026-12-03 that the face is the tier's icon; the page asks. Nothing is in the game.
+**Looks in 3D (2026-12-25, `.lavish/achievements/index.html`; sources and takes in `design/achievements/`):** the owner let go of the rule of 2026-12-03
+that the face is the tier's icon. Round one (fitted case, keepers, down the stack): the stack said too little about rarity, the keepers lost the
+cursor. Round two framed the cursor four ways (D hung in a frame, E the layers as frame, F a shrine that opens, G soldered in). Their answer: a hybrid of
+D and G, "the frame around the cursor ... a bottom to top filled up stack of colors, starting off empty for the first two ... a background thinner
+layer/glow behind the main outline ... lighting up in segments from bottom to top until the bit flip rarity is painted in a rainbow of light". Being built.
+Nothing is in the game.
