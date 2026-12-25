@@ -52,7 +52,7 @@ Endless and True Endless still use the drawn 2D world (`docs/world.md`), which o
   condition makes two of each, which dash for one place (`race`); Heisenbug dims the lamps and sweeps one across, and what it
   has just left has moved (`watch`; the lamp is one the room has, or a dark one put in when it is built, since a later one would
   rebuild every material); Bit Flip turns everything over (`flip`).
-  **What was done stays 2.5 s after the reveal closes, then is undone** (`REST`; owner, 2026-12-25: players do not look closely before
+  **What was done stays 1.75 s after the reveal closes, then is undone** (`REST`; owner, 2026-12-25: players do not look closely before
   the reveal, "however, they do after UNWIND FURTHER is hit"). Put what is worth seeing in that latter half. While a room acts,
   the flat voids, copies and jiggle of that tier are left out, and pointing at a prop finds it where it is now (`P3.rebox`).
   Pictures: `dive/reactshot.mjs <out> <room> [day] [acts]`.

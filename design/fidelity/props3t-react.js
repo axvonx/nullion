@@ -13,7 +13,7 @@
 // skips the way there. Everything here is worked out again for each picture, so nothing is left behind in the scene.
 {
 const R3 = (window.P3R = { want: {}, rooms: new WeakMap() }), TAU = Math.PI * 2;
-const HIGH = 4, EVERY = 1.2, DROP = 0.32, FREE = 0.22, TURN = 0.6, SPREAD = 0.7, REST = 2.5; // copies on a prop at most; seconds (REST: how long it stays once let go; owner, 2026-12-25: before the reveal nobody looks closely, they do once it closes: "persist for just 2-3 seconds longer in the latter half")
+const HIGH = 4, EVERY = 1.2, DROP = 0.32, FREE = 0.22, TURN = 0.6, SPREAD = 0.7, REST = 1.75; // copies on a prop at most; seconds (REST: how long it stays once let go; owner, 2026-12-25: before the reveal nobody looks closely, they do once it closes: "persist for just 2-3 seconds longer in the latter half")
 const c01 = (x) => Math.max(0, Math.min(1, x)), rnd = (n) => { const s = Math.sin(n * 127.1 + 11.7) * 43758.5453; return s - Math.floor(s); };
 const back = (x) => { const k = c01(x) - 1; return 1 + 2.2 * k * k * k + 1.2 * k * k; }; // comes to rest from a little past
 /** What is really to be seen of it now: hidden parts and parts shrunk to nothing are not. */
