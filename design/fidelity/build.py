@@ -193,5 +193,7 @@ else:
             base = base.replace(old, new)
         base, n = re.subn(r'<p>Spike page: .*?</p>', '', base, count=1, flags=re.S)
         if n != 1: raise SystemExit('base.html: the opening line moved')
+        base = base.replace('<meta charset="utf-8">', '<meta charset="utf-8">\n<meta name="viewport" content="width=device-width, initial-scale=1">', 1)
+        i = base.rindex('</body>'); base = base[:i] + '<style>\n' + (d / 'critters-phone.css').read_text() + '</style>\n' + base[i:]  # last, so it wins over the page's own
     dest.write_text(base.replace('<!--SETPIECES-->', frag))
     print('built', dest, dest.stat().st_size, 'bytes')

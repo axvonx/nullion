@@ -1,0 +1,17 @@
+/* the critters page on a phone (owner, 2026-12-25: reviewing from the phone) */
+@media (max-width: 720px) {
+  body { padding: 16px 14px 90px; overflow-wrap: anywhere; }
+  .crit-over { grid-template-columns: 1fr 1fr; gap: 10px; }
+  ul.takes { columns: 1; }
+  .vis-sliders, .fx-opts, .vis-cards { grid-template-columns: minmax(0, 1fr); }
+  .fx-lrow span { min-width: 0; flex-basis: 100%; }
+  .sp table { display: block; overflow-x: auto; max-width: 100%; }
+  select, button, textarea, input { max-width: 100%; }
+  textarea, input[type=text] { font-size: 16px !important; } /* smaller, and iPhones zoom in on it */
+  .versions button, .stages button, .f-one { padding: 9px 12px; }
+  /* the bar: one row that scrolls sideways, its main button first */
+  #pickbar, #pickbar:has(.full-bar) { flex-wrap: nowrap; justify-content: flex-start; overflow-x: auto; white-space: nowrap; padding: 8px 12px calc(8px + env(safe-area-inset-bottom)); }
+  #pickbar > *, #pickbar .fx-bar, #pickbar .full-bar { flex: none; max-width: none; margin: 0; }
+  #pickbar .fx-bar, #pickbar .full-bar { flex-wrap: nowrap; border: 0; padding: 0; }
+  #pickbar > button { order: -1; }
+}
