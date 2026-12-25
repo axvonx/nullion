@@ -1,6 +1,6 @@
 # Adding a layer to the layers page
 
-Application, Runtime, Firmware and Ring −1 are finished and approved (owner, 2026-12-24: "everything else looks good though, greenlit and closing out for these layers"). So is Userspace (owner, same day: "yes, looks good, slightly too outlined but otherwise no complaints"). They are the baseline. Left of the daily ten: Kernel, Drivers, Ring −2, Ring −3, then Libraries. The order is under Decided.
+Application, Runtime, Firmware and Ring −1 are finished and approved (owner, 2026-12-24: "everything else looks good though, greenlit and closing out for these layers"). So is Userspace (owner, same day: "yes, looks good, slightly too outlined but otherwise no complaints"). So are Drivers, Ring −2 and Ring −3 (owner, same day: "I looked at lavish, all looks good"). They are the baseline. Left of the daily ten: Kernel, then Libraries. The order is under Decided.
 
 Work in `/Users/axvon/nullion/.lavish/fidelity` (not in git); the tracked copy is `design/fidelity/`. Before the first layer read `design/fidelity/README.md` (the parts on the layers page), the heads of `props3t-critters.js` and `props3t/application.play.js`, and `docs/art-process/README.md`.
 
@@ -35,7 +35,7 @@ A prop stays in its place and has no face. A critter has a face or limbs and doe
 | 5 | Pairs and walkers | the settled pairs' `pose`; who walks: `walk` (`application.play.js`), its rows from the finder's list | 5 to 10 min |
 | 6 | Check while working | `python3 tools/props/check.py <layer>` | 10 to 20 s |
 | 6b | Props' seats | `props3t/<layer>.critters.js` must take in `P3.PROP_SEATS` (Userspace, Drivers, Ring −2 and Ring −3 do now; Kernel's props call `P3.seat` themselves). Without it every prop alone fails with "no floor seat with room". Seats a critter's place covers go into that place's `clears`; `hidecheck.mjs` says how much is hidden | |
-| 7 | Check before anybody looks | `python3 tools/props/check.py <layer> --full`; then `python3 tools/props/readers.py <layer>`, twice: one reading moves by a few critters. Then `slot.sh node tools/props/playframe.mjs layer-<layer>.html <outdir> <pair,critter,prop>` uses the page as Lavish shows it (it needs a pair) | 1 to 2 min each |
+| 7 | Check before anybody looks | `python3 tools/props/check.py <layer>` while working: it looks again only at what changed. `--full --fresh` for the last run. Its `overlap` line holds every critter's true outline against everybody else's and every prop's, on 1500 days (owner: "is there no programmatic way to lay out props and critters that checks that none overlap"): two that stand still may not cover more than a quarter of the smaller. Who walks past others is listed, not failed (`slot.sh node tools/props/overlapcheck.mjs layer-<layer>.html`): give walkers a floor of their own, as Drivers and Kernel do, so that nothing reads as one heap. Then `python3 tools/props/readers.py <layer>`, twice: one reading moves by a few critters. Then `slot.sh node tools/props/playframe.mjs layer-<layer>.html <outdir> <pair,critter,prop>` uses the page as Lavish shows it (it needs a pair) | 1 to 2 min each |
 | 8 | Show it | `layers.html` has a tab for every layer that has a `play.js`. The owner ended the last Lavish session of that page: open it again only when a new layer is there to be seen | |
 
 The finder proposes; a person or agent looks. On the four finished layers its places did as well as those made by hand, except one of Ring −1's, half behind a beam.
@@ -57,7 +57,8 @@ The finder proposes; a person or agent looks. On the four finished layers its pl
 ## Known about the six
 
 - **Libraries:** its accepted scene (`libraries/y`) is drawn by `engine.js`, not three.js. The world the critters stand in does not exist there as geometry. `start.py` refuses it until it has a 3D scene.
-- **Userspace:** done, 17 minutes in all, 10 of them the props.
-- **Ring −2:** six places straight away. It is grey and needs a `tone`, and `meerkats-ring-2` reads as about 30 % hidden in every place, so that is the drawing or the measure, not the place.
-- **Kernel:** lacks one place, Drivers two, Ring −3 three. Kernel's hedgehog is an older version the owner picked (`props3t/critters/old/a5-2.js`): compare it with `ideas/versions/hedgehog-kernel-block/v2-still.png`.
+- **How long they took (2026-12-24):** Userspace alone 17 minutes; four side by side: Ring −2 21, Ring −3 57, Drivers 60, Kernel 90. The long ones waited for the four browser slots and for the readers, and Drivers and Kernel went back once for things that overlapped (20 to 25 minutes each), which `check.py` now finds by itself. Two agents at a time would wait less.
+- **A prop with two critters** (Kernel's sweeper cart, Ring −3's phantom wall): `play.js` lets only one of them come on a day.
+- **A pair's `pose`** must set back every size it multiplies: some drawings set only one axis each moment (the padlock woke without eyes).
+- **Kernel's hedgehog** is the owner's v2, with the disk arm and yellow strap (`ideas/a5/sketches.js`); the manifest named v1 until this day.
 - **Effect critters:** six are 3D models with their glow in the scene (`SOLID` in `props3t-critters.js`): Cerberus, kitsune, hahakigami, golem, gremlin, baku. The rest stay flat pictures.

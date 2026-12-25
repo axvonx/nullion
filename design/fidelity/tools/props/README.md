@@ -13,3 +13,5 @@ All headless Chrome goes through `slot.sh` (4 shared slots; a 16 GB Mac; every t
 - `slot.sh node loose.mjs <page.html> [layers comma]`: no critter part comes loose from its model over 24 s (`BREAK=1` must fail).
 - `slot.sh node cards.mjs <before.html> <after.html> <layers comma>`: the accepted main-page cards match pixel for pixel.
 - `slot.sh node strip.mjs <page.html> <layer> <day> <loop s> <out.png>`: 12 frames over a loop, to look for critters lost, bunched or cut off.
+
+`check.py` remembers (2026-12-24): what `scenery` and `vanish` found for every critter in every place is kept in `out/check-<layer>/known.json` with a fingerprint of all it rests on (`changed.mjs`), so a moved place or a new size looks at that place or critter only, and anything else in the page looks at everything. `--fresh` forgets. `overlapcheck.mjs` is its `overlap` line. After changing `changed.mjs`, run `python3 tools/props/changed_test.py`: edits a copy of Ring −2 in 13 ways and says whether each marks what it should.

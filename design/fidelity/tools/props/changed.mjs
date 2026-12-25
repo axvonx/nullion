@@ -1,0 +1,31 @@
+// node changed.mjs <layer>: what each check result of a layer rests on, as fingerprints (owner, 2026-12-24: re-check only what changed). Prints { all, k: { <critter>: print }, spot: { <place>: print }, only: { <critter>: the one place it is tried in }, mine: [the game's own critters] }.
+// `all`: the built page without the layer's own settings (props3t/<layer>.play.js), its props' file, and whatever cannot be laid to one critter or one place: when it differs, everything is checked again.
+// A critter's print: its rows in size, still, mine, own, pairs and walk, with every helper of the file they name, however far down. A place's: its row in `spots`. Colours, titles, comments and `clears` move nothing and are left out:
+// the checks that remember (scenery, vanish) count which pixels a critter covers and draw no prop.
+import fs from 'node:fs'; import path from 'node:path'; import { createHash } from 'node:crypto'; import { createRequire } from 'node:module';
+const F = path.resolve(import.meta.dirname, '../..'), layer = process.argv[2], D = path.dirname(createRequire('/Users/axvon/nullion/package.json').resolve('rolldown'));
+const { parseAst } = await import(D + '/parse-ast-index.mjs'), { minifySync } = await import(D + '/utils-index.mjs'), print = (...a) => createHash('sha256').update(a.join('\0')).digest('hex').slice(0, 16);
+const own = fs.readFileSync(`${F}/props3t/${layer}.play.js`, 'utf8'), pf = `${F}/props3t/${layer}.js`, props = fs.existsSync(pf) ? fs.readFileSync(pf, 'utf8') : ''; let page = fs.readFileSync(`${F}/layer-${layer}.html`, 'utf8');
+const cut = (s, what) => { const i = page.indexOf(s); if (i < 0 || page.indexOf(s, i + 1) >= 0) throw new Error(`${layer}: ${what} is not in the built page exactly once: build it again`); page = page.slice(0, i) + page.slice(i + s.length); };
+cut(own, 'play.js'); if (props && !/P3\.after|P3C\./.test(props)) cut(props, 'the props file');
+const m = minifySync(`${layer}.js`, own, { compress: false, mangle: false, codegen: { removeWhitespace: true } }); if (m.errors?.length) throw new Error(JSON.stringify(m.errors)); const src = m.code, text = (n) => src.slice(n.start, n.end);
+const top = parseAst(src, { lang: 'js' }).body.flatMap((n) => (n.type === 'BlockStatement' ? n.body : [n])), decl = new Map(), rest = []; let L = null;
+for (const n of top) { const e = n.type === 'ExpressionStatement' ? n.expression : null, fn = e?.type === 'CallExpression' ? text(e.callee) : '';
+  if (fn === 'P3C.layer') { if (L) throw new Error('two layers in one file'); L = e.arguments[1]; } else if (fn === 'P3.def') continue; // a prop
+  else if (n.type === 'VariableDeclaration' && n.declarations.every((d) => d.id.type === 'Identifier')) for (const d of n.declarations) decl.set(d.id.name, d.init ? text(d.init) : '');
+  else if (n.type === 'FunctionDeclaration') decl.set(n.id.name, text(n)); else rest.push(text(n)); }
+if (L?.type !== 'ObjectExpression') throw new Error(`${layer}: no P3C.layer(name, { ... }) to read`);
+/** a text with every helper it names, and theirs (any word that is a helper's name counts: too much, never too little) */
+const PAIRS = L.properties.find((p) => p.key?.name === 'pairs')?.value, pairsName = PAIRS?.type === 'Identifier' ? PAIRS.name : null;
+const deep = (s) => { const got = new Set(), go = (q) => { for (const w of q.match(/[A-Za-z_$][\w$]*/g) ?? []) if (decl.has(w) && !got.has(w)) { got.add(w); go(decl.get(w)); } }; go(s); return [s, ...[...got].sort().map((w) => w + '=' + decl.get(w))].join('\n'); };
+const obj = (n) => { if (n.type === 'Identifier') { if (!decl.has(n.name)) throw new Error('unknown ' + n.name); const x = parseAst('(' + decl.get(n.name) + ')', { lang: 'js' }).body[0].expression, e = x.type === 'ParenthesizedExpression' ? x.expression : x, off = decl.get(n.name); return e.type === 'ObjectExpression' && [e, (q) => ('(' + off + ')').slice(q.start, q.end)]; } return n.type === 'ObjectExpression' && [n, text]; };
+const str = (v) => (v?.type === 'TemplateLiteral' && v.quasis.length === 1 ? v.quasis[0].value.cooked : v?.value), only = {}, mine = [], who = {}, walkers = new Set(), spot = {}, all = [], add = (k, s) => (who[k] ??= []).push(s), name = (p) => p.key?.name ?? p.key?.value;
+const rows = (n, tag) => { const o = obj(n); if (!o || o[0].properties.some((p) => p.type !== 'Property' || p.computed)) { all.push(tag + deep(text(n))); return []; } return o[0].properties.map((p) => { add(name(p), tag + deep(o[1](p.value))); return name(p); }); };
+for (const p of L.properties) { const n = p.type === 'Property' && !p.computed ? name(p) : null, v = p.value;
+  if (!n) all.push(deep(text(p))); else if (['tone', 'title', 'critters', 'rim'].includes(n)) continue; else if (['size', 'still', 'mine', 'own', 'pairs'].includes(n)) { const names = rows(v, n); if (n === 'mine') mine.push(...names); if (n === 'own') for (const p of obj(v)[0].properties) { const id = str(p.value.properties?.find((q) => name(q) === 'id')?.value); if (typeof id !== 'string') throw new Error(`${layer}: the own place of ${name(p)} has no name`); only[name(p)] = id; } }
+  else if (n === 'spots' && v.type === 'ArrayExpression' && v.elements.every((e) => e.type === 'ObjectExpression' && e.properties.every((q) => q.type === 'Property'))) { for (const e of v.elements) { const id = str(e.properties.find((q) => name(q) === 'id')?.value); if (typeof id !== 'string' || spot[id]) throw new Error(`${layer}: a place without a name of its own: ${text(e).slice(0, 80)}`); spot[id] = print(deep(e.properties.filter((q) => name(q) !== 'clears').map(text).join())); } all.push('spots ' + v.elements.length); }
+  else if (n === 'walk' && v.type === 'ObjectExpression') { const ways = v.properties.filter((q) => name(q) !== 'who').map((q) => deep(text(q))).join(); for (const k of rows(v.properties.find((q) => name(q) === 'who').value, 'who')) { walkers.add(k); add(k, ways); } }
+  else all.push(n + deep(text(v))); }
+for (const k of walkers) { add(k, JSON.stringify(spot)); only[k] ??= Object.keys(spot)[0]; } // a walker's way is tried from the first place
+if (!Object.keys(spot).length) throw new Error(`${layer}: its places cannot be read`);
+console.log(JSON.stringify({ all: print(page, ...all, ...rest.map(deep)), k: Object.fromEntries(Object.entries(who).map(([k, a]) => [k, print(...a)])), spot, only, mine }));

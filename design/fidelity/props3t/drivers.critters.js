@@ -13,15 +13,15 @@ const ang = (dx, dz) => (Math.atan2(dx, -dz) * 180) / Math.PI; // yaw that faces
 const wrapDeg = (a) => ((a + 540) % 360) - 180;
 
 // traces (scene x, z, floor y 0): [from, to, runs there-and-back per loop, phase (of a run), turn (1: clockwise)]
-//   0  in front of the gears, right of the stone's plinth, near
-//   1  along the gear frame's hazard strip, the far trace
-//   2  between the two, to the right
+//   0  before the gear frame, from beside the stone to the middle
+//   1  along the front of the slab, from beside the stone out past the picture's right edge
+//   2  before the gear frame, to the right
 //   3  left of the stone, a short slant between its plinth and the motor's bed
 // (nothing runs behind the stone: from the accepted camera it hides the floor there)
 const TRACES = [
-  [[-1.3, 4.05], [-0.05, 4.05], 3, 0.0, 1],
-  [[-1.2, 5.42], [2.2, 5.42], 2, 0.0, -1],
-  [[1.25, 4.55], [2.05, 4.55], 4, 0.15, 1],
+  [[-1.2, 5.3], [1.0, 5.3], 2, 0.0, 1],
+  [[-1.2, 4.05], [3.05, 4.05], 1, 0.42, -1],
+  [[2.35, 5.3], [3.4, 5.3], 3, 0.15, 1],
   [[-4.22, 4.02], [-4.22, 4.47], 5, 0.15, 1],
 ];
 // where beetle k is at t: a near-even run (slowing only to turn) there and back, turning about at each end
@@ -59,7 +59,7 @@ P3.def(ID, { layer: L, name: 'Bus-beetles on the floor traces', game: 'Bus-Beetl
       gait: 48 * W0, bob: 40 * W0, ph: k * 1.7, scale: SCALE, splay: 0.1 });
   } });
 
-const LABEL = ['the near floor in front of the gears, right of the stone', 'the trace behind the stone, along the gear frame\u2019s foot', 'the floor to the right, in front of the gear frame', 'a slant trace left of the stone'];
+const LABEL = ['the slab before the gear frame, right of the stone', 'the front of the slab, out past the right edge', 'the slab before the gear frame, at the right', 'a slant trace left of the stone'];
 P3.seat(VID, [0, 1, 2, 3].map((k) => ({ id: 'crit' + k, mount: 'roam', label: LABEL[k], only: [ID],
   path: (t) => { const p = beetle(k, t); return { at: [p.x, 0, p.z], yaw: p.yaw }; } })).concat(P3.PROP_SEATS?.[VID] ?? [])); // and the props' (props3t/drivers.js)
 }
