@@ -1,11 +1,17 @@
 # Register Anvil
 
-id: jit-register-anvil · tag: REGISTER-ANVIL · kind: prop · rarity: common · status: draft
+id: jit-register-anvil · tag: REGISTER-ANVIL · kind: prop · rarity: common · status: preliminary
 
-<!-- drafted by scripts/manual-from-desk.py from design/naming record e:jit-register-anvil; review the name, text and rarity, then set status: approved -->
-Register Allocation. A heavy dark indigo blacksmith anvil bolted to a stepped iron block, with four glowing orange-gold slot-notches cut into its flat horn.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+Four slots across its face light in turn as work is laid on the iron.
 
-> Part of the JIT compiler scenery.
+> Register allocation decides which values are kept in the few processor registers and which are spilled to memory.
 
 ## Sightings
 - jit · jit-register-anvil
+
+## Bugs
+Always has one value more than it has slots.
+
+## Rumour
+there is never quite room for everything on it

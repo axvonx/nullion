@@ -1,11 +1,14 @@
 # vDSO Pneumatic Tube
 
-id: ke-vdso · tag: VDSO-PNEUMATIC · kind: prop · rarity: common · status: draft
+id: ke-vdso · tag: VDSO-PNEUMATIC · kind: prop · rarity: common · status: preliminary
 
-<!-- drafted by scripts/manual-from-desk.py from design/naming record e:ke-vdso; review the name, text and rarity, then set status: approved -->
-vDSO fast userspace-kernel syscall bypass. A curved brass pneumatic tube mounted on two wall brackets, with a clear glass capsule chamber in the middle.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+A capsule shoots along the bent brass pipe and flashes past the glass at the top.
 
-> Stands for vDSO fast-path syscall bypass.
+> The vDSO is code the kernel maps into each process so that calls such as clock_gettime can often avoid a system call.
 
 ## Sightings
-- kernel-entry · ke-vdso · A horizontal cyan strip pierced by two vertical yellow pillars, forming a compact bypass conduit.
+- kernel-entry · ke-vdso
+
+## Rumour
+a quick answer that never goes down the shaft

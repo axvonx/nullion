@@ -1,13 +1,16 @@
 # Syscall Clerk
 
-id: crit-kernel-entry · tag: SYSCALL-CLERK · kind: critter · rarity: common · status: draft
+id: crit-kernel-entry · tag: SYSCALL-CLERK · kind: critter · rarity: common · status: preliminary
 
-<!-- drafted by scripts/manual-from-desk.py from design/naming record c:kernel-entry:core; review the name, text and rarity, then set status: approved -->
-A small black-bezelled cyan monitor screen with a rightward-facing black notch, perched on a compact grey pedestal foot.
+<!-- preliminary: an agent wrote these words (for the 3D rooms); rewrite them, then set status: approved -->
+An upright beetle with a brass key on its front patrols the floor at a trot and stops now and then to blink.
 
-> Stands for syscall entry-stub gatekeeper patrolling the ring boundary.
+> The kernel uses the number a program passes with a system call to find the handler in a table.
 
 ## Sightings
-- kernel-entry · critter · A small black-bezelled cyan monitor screen with a rightward-facing black notch, perched on a compact grey pedestal foot.
+- kernel-entry · critter
 - kernel-vfs · critter
 - kernel-block · critter
+
+## Rumour
+ask by number, not by name

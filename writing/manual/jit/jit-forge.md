@@ -1,11 +1,17 @@
 # Hotspot Hearth
 
-id: jit-forge · tag: HOTSPOT-HEARTH · kind: prop · rarity: common · status: draft
+id: jit-forge · tag: HOTSPOT-HEARTH · kind: prop · rarity: common · status: preliminary
 
-<!-- drafted by scripts/manual-from-desk.py from design/naming record e:jit-forge; review the name, text and rarity, then set status: approved -->
-A dark indigo rectangular furnace with an orange-and-gold hopper on top and five flickering yellow and orange flame bars inside its black firebox.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+Five flames rise and fall in the firebox below a hopper with a gold rim.
 
-> Stands for tiered just-in-time compilation of hot code paths.
+> The HotSpot virtual machine is named for finding the parts of a program that run most and compiling those.
 
 ## Sightings
-- jit · jit-forge · A dark indigo rectangular furnace with an orange-and-gold hopper on top and five flickering yellow and orange flame bars inside its black firebox.
+- jit · jit-forge
+
+## Bugs
+Gives no heat at all to code that runs once, however important.
+
+## Rumour
+only the busiest code gets into the fire

@@ -1,11 +1,17 @@
 # Szilard Cylinder
 
-id: la-szilard · tag: SZILARD · kind: prop · rarity: common · status: draft
+id: la-szilard · tag: SZILARD · kind: prop · rarity: common · status: preliminary
 
-<!-- drafted by scripts/manual-from-desk.py from design/naming record e:la-szilard; review the name, text and rarity, then set status: approved -->
-Szilard Engine. A horizontal glass-walled piston cylinder mounted on a heavy pedestal, with a central dividing piston and a small hanging weight on a pulley cord.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+One rattling grain drives the piston outward and hoists the little weight on its cord.
 
-> Part of the Landauer limit scenery.
+> Szilard's engine of 1929 turns one bit of knowledge about a single molecule into at most kT ln 2 of work.
 
 ## Sightings
 - landauer · la-szilard
+
+## Rumour
+knowing which side is worth a small lift
+
+## See also
+- la-demon

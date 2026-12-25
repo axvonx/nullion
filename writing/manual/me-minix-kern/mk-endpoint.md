@@ -1,11 +1,14 @@
 # Endpoint Jack
 
-id: mk-endpoint · tag: ENDPOINT-JACK · kind: prop · rarity: common · status: draft
+id: mk-endpoint · tag: ENDPOINT-JACK · kind: prop · rarity: common · status: preliminary
 
-<!-- drafted by scripts/manual-from-desk.py from design/naming record e:mk-endpoint; review the name, text and rarity, then set status: approved -->
-Process endpoint address used for microkernel IPC routing. A small upright slate switchboard block on rubber feet with a single brass jack socket and a plugged-in braided patch cord.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+One cord, many sockets: each program has a number, and a message goes to the number.
 
-> Part of the MINIX 3 microkernel scenery.
+> MINIX 3 addresses messages to endpoint numbers, which change when a process slot is reused.
 
 ## Sightings
 - me-minix-kern · mk-endpoint
+
+## Rumour
+new tenant, new number

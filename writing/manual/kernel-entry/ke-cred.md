@@ -1,11 +1,14 @@
 # Capability Keyring
 
-id: ke-cred · tag: CAPABILITY · kind: prop · rarity: common · status: draft
+id: ke-cred · tag: CAPABILITY · kind: prop · rarity: common · status: preliminary
 
-<!-- drafted by scripts/manual-from-desk.py from design/naming record e:ke-cred; review the name, text and rarity, then set status: approved -->
-Process credentials and capabilities (struct cred). A heavy brass ring hanging from a small wall-mounted peg, holding three differently notched metal keys.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+Three differently cut keys dangle from a heavy brass ring on a wooden post.
 
-> Stands for task credentials (struct cred, UID/GID, capabilities).
+> Linux capabilities split the powers of root into separate units that can be granted or dropped one at a time.
 
 ## Sightings
-- kernel-entry · ke-cred · A cyan-bordered dark-blue square badge displaying a white head-and-shoulders silhouette.
+- kernel-entry · ke-cred
+
+## Rumour
+one key, one lock, and no master on the ring

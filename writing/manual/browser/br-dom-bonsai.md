@@ -1,11 +1,14 @@
 # DOM Bonsai
 
-id: br-dom-bonsai · tag: DOM-BONSAI · kind: prop · rarity: common · status: draft
+id: br-dom-bonsai · tag: DOM-BONSAI · kind: prop · rarity: common · status: preliminary
 
-<!-- drafted by scripts/manual-from-desk.py from design/naming record e:br-dom-bonsai; review the name, text and rarity, then set status: approved -->
-Document Object Model (DOM). A small gnarled bonsai tree planted in a squat rectangular ceramic pot on four stubby feet, with three clipped leafy pads.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+Paper tags sway from the branches of a little tree clipped into three flat pads.
 
-> Part of the Browser scenery.
+> The Document Object Model represents a page as a tree of nodes that scripts can read and change.
 
 ## Sightings
 - browser · br-dom-bonsai
+
+## Rumour
+a very small tree where every branch is labelled

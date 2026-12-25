@@ -1,11 +1,17 @@
 # Ioctl Valve Manifold
 
-id: ke-ioctl · tag: IOCTL-VALVE · kind: prop · rarity: common · status: draft
+id: ke-ioctl · tag: IOCTL-VALVE · kind: prop · rarity: common · status: preliminary
 
-<!-- drafted by scripts/manual-from-desk.py from design/naming record e:ke-ioctl; review the name, text and rarity, then set status: approved -->
-ioctl device-control multiplexor. A compact cast-iron pipe manifold bolted to the floor, with three small brass handwheel valves in a row.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+Three brass handwheels take turns spinning along a cast iron pipe.
 
-> Part of the System call entry scenery.
+> The ioctl system call carries commands for a device that do not fit reading or writing, each chosen by a number.
 
 ## Sightings
 - kernel-entry · ke-ioctl
+
+## Bugs
+Takes any argument at all and lets the driver work out what it meant.
+
+## Rumour
+for everything else, turn the right wheel

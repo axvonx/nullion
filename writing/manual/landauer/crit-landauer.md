@@ -1,11 +1,14 @@
 # Maxwell Demon
 
-id: crit-landauer · tag: MAXWELL-DEMON · kind: critter · rarity: common · status: draft
+id: crit-landauer · tag: MAXWELL-DEMON · kind: critter · rarity: common · status: preliminary
 
-<!-- drafted by scripts/manual-from-desk.py from design/naming record c:landauer:core; review the name, text and rarity, then set status: approved -->
-A minimal floating white glyph that appears either as a 2x3 solid bar (1) or a 3x3 hollow ring (0) drifting in empty space.
+<!-- preliminary: an agent wrote these words (for the 3D rooms); rewrite them, then set status: approved -->
+A cold blue tile flips between one and zero as it crosses the black water, then drops into the glowing disk.
 
-> Stands for free binary states at the thermodynamic floor.
+> A stored bit needs two states held apart by an energy barrier, or heat alone will flip it.
 
 ## Sightings
-- landauer · critter · A minimal floating white glyph that appears either as a 2x3 solid bar (1) or a 3x3 hollow ring (0) drifting in empty space.
+- landauer · critter
+
+## Rumour
+it comes back a moment later, as either

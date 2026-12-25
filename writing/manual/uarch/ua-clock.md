@@ -1,11 +1,14 @@
 # Quartz Crystal Canister
 
-id: ua-clock · tag: QUARTZ-CRYSTAL · kind: prop · rarity: common · status: draft
+id: ua-clock · tag: QUARTZ-CRYSTAL · kind: prop · rarity: common · status: preliminary
 
-<!-- drafted by scripts/manual-from-desk.py from design/naming record e:ua-clock; review the name, text and rarity, then set status: approved -->
-Clock Generator (Oscillator). A tiny silver-capped quartz crystal canister mounted upright on a two-pin ceramic base.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+Trembles without pause in its cut-open can, sending small arcs out to either side.
 
-> Part of the Microarchitecture scenery.
+> A processor clock usually starts from a quartz crystal, whose frequency phase-locked loops then multiply many times over.
 
 ## Sightings
 - uarch · ua-clock
+
+## Rumour
+something small is shivering, and keeping count

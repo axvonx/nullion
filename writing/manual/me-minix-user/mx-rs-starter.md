@@ -1,11 +1,17 @@
 # Reincarnation Crank
 
-id: mx-rs-starter · tag: REINCARNATION · kind: prop · rarity: common · status: draft
+id: mx-rs-starter · tag: REINCARNATION · kind: prop · rarity: common · status: preliminary
 
-<!-- drafted by scripts/manual-from-desk.py from design/naming record e:mx-rs-starter; review the name, text and rarity, then set status: approved -->
-MINIX 3 Reincarnation Server (rs) restarting crashed user-space drivers. A heavy ochre-and-brass magneto starter box on a flat base, with a side hand-crank and two upright jumper-clamp electrodes on top.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+Cranked whenever a part of this small system falls over, to start it up again.
 
-> Part of the MINIX 3 userspace scenery.
+> The MINIX 3 reincarnation server restarts drivers and servers that crash or stop responding.
 
 ## Sightings
 - me-minix-user · mx-rs-starter
+
+## Bugs
+Has revived the same driver nine times without asking what is wrong with it.
+
+## Rumour
+death here is mostly a short delay

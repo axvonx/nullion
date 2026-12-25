@@ -1,11 +1,14 @@
 # Stray Electron
 
-id: crit-cmos · tag: STRAY-ELECTRON · kind: critter · rarity: common · status: draft
+id: crit-cmos · tag: STRAY-ELECTRON · kind: critter · rarity: common · status: preliminary
 
-<!-- drafted by scripts/manual-from-desk.py from design/naming record c:cmos:core; review the name, text and rarity, then set status: approved -->
-A tiny orange hollow square with one-pixel side lugs centered inside a mostly empty canvas, scuttling or floating.
+<!-- preliminary: an agent wrote these words (for the 3D rooms); rewrite them, then set status: approved -->
+A copper mite with two dark eyes scuttles over the quarry floor, or tucks in its lugs and floats.
 
-> Stands for electron-hole charge carrier / migrating via.
+> In an n-channel transistor, electrons carry the current from source to drain when the gate voltage lets them.
 
 ## Sightings
-- cmos · critter · A tiny orange hollow square with one-pixel side lugs centered inside a mostly empty canvas, scuttling or floating.
+- cmos · critter
+
+## Rumour
+small, orange and negative

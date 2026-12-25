@@ -1,11 +1,17 @@
 # Port 16992 Dispenser
 
-id: mx-httpd-dispenser · tag: PORT-16992 · kind: prop · rarity: common · status: draft
+id: mx-httpd-dispenser · tag: PORT-16992 · kind: prop · rarity: common · status: preliminary
 
-<!-- drafted by scripts/manual-from-desk.py from design/naming record e:mx-httpd-dispenser; review the name, text and rarity, then set status: approved -->
-Embedded HTTP web server (httpd) serving ME management pages. A compact brass countertop ticket-dispenser on four short feet, with a front slot ejecting a short cream paper slip.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+Hands out slips from a web server that the computer's own system never hears from.
 
-> Part of the MINIX 3 userspace scenery.
+> Intel Active Management Technology serves its web interface on TCP port 16992, or 16993 with TLS.
 
 ## Sightings
 - me-minix-user · mx-httpd-dispenser
+
+## Rumour
+there is a website in the chipset
+
+## See also
+- mx-tcp-manifold

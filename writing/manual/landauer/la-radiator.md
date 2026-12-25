@@ -1,11 +1,17 @@
 # Fin Radiator
 
-id: la-radiator · tag: FIN-RADIATOR · kind: prop · rarity: common · status: draft
+id: la-radiator · tag: FIN-RADIATOR · kind: prop · rarity: common · status: preliminary
 
-<!-- drafted by scripts/manual-from-desk.py from design/naming record e:la-radiator; review the name, text and rarity, then set status: approved -->
-Thermal Radiation. A tall cast-iron finned radiator standing on four stubby legs, with six vertical ribbed columns joined by top and bottom manifolds and a side valve wheel.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+A warm glow creeps along the six iron ribs while the valve wheel rocks to and fro.
 
-> Part of the Landauer limit scenery.
+> Nearly all the electrical power a computer draws ends up as heat that cooling has to carry away.
 
 ## Sightings
 - landauer · la-radiator
+
+## Rumour
+the heat has to go somewhere, and it goes here
+
+## See also
+- cooling-spinner

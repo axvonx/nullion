@@ -1,11 +1,17 @@
 # TSEG Bulkhead
 
-id: sm-tseg · tag: TSEG-BULKHEAD · kind: prop · rarity: common · status: draft
+id: sm-tseg · tag: TSEG-BULKHEAD · kind: prop · rarity: common · status: preliminary
 
-<!-- drafted by scripts/manual-from-desk.py from design/naming record e:sm-tseg; review the name, text and rarity, then set status: approved -->
-TSEG (Top of Memory Segment) protected SMRAM region. A tall riveted steel vault bulkhead bolted to the floor with a thick top flange and a recessed armored seam.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+A riveted bulkhead, shut early in the boot, fencing off the top of memory.
 
-> Stands for TSEG (Top of Memory Segment) base and limit.
+> TSEG is a region near the top of memory below 4 GB that firmware sets aside as protected System Management RAM.
 
 ## Sightings
-- smram · sm-tseg · A dark horizontal bar with a centered grey inner strip.
+- smram · sm-tseg
+
+## Rumour
+the map says memory, the door says no
+
+## See also
+- sm-vaultdoor

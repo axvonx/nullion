@@ -1,11 +1,17 @@
 # NAND Press
 
-id: rtl-nand-press · tag: NAND-PRESS · kind: prop · rarity: common · status: draft
+id: rtl-nand-press · tag: NAND-PRESS · kind: prop · rarity: common · status: preliminary
 
-<!-- drafted by scripts/manual-from-desk.py from design/naming record e:rtl-nand-press; review the name, text and rarity, then set status: approved -->
-NAND Gate (Universal Logic Gate). A squat cast-iron bench press bolted to a floor plate, with two vertical input levers on top, a heavy stamping die in the middle, and a single spring-loaded output plunger sticking out the right side.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+Pulls its lit bolt in only when both levers on top are down at once.
 
-> Part of the Logic gates scenery.
+> Every other logic gate can be built out of NAND gates alone.
 
 ## Sightings
 - rtl · rtl-nand-press
+
+## Rumour
+two levers, and it only gives way to both
+
+## See also
+- rtl-truth-pegboard

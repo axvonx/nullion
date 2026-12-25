@@ -1,11 +1,20 @@
 # Demon's Trapdoor
 
-id: la-demon · tag: DEMONS · kind: prop · rarity: common · status: draft
+id: la-demon · tag: DEMONS · kind: prop · rarity: common · status: preliminary
 
-<!-- drafted by scripts/manual-from-desk.py from design/naming record e:la-demon; review the name, text and rarity, then set status: approved -->
-Maxwell's Demon. A tiny brass-framed partition box standing on two feet, with a hinged sliding trapdoor in the middle and a small knob on top.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+Its sliding door lifts just long enough to let one hot grain over to the hot side.
 
-> Part of the Landauer limit scenery.
+> Maxwell's demon seems to beat the second law until the cost of erasing what it remembers is counted.
 
 ## Sightings
 - landauer · la-demon
+
+## Bugs
+Has to forget eventually, and dreads it.
+
+## Rumour
+someone is minding that little door
+
+## See also
+- la-szilard

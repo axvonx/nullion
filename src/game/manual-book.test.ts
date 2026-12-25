@@ -86,7 +86,7 @@ describe('Field Manual book structure', () => {
     expect(lock.folios[0]).toMatch(/^5-\d+$/);
   });
 
-  it('Volume I lists what the 3D rooms hold and what the player has logged, and hides an old page that is neither', () => {
+  it('lists what the 3D rooms hold and what the player has logged, and hides an old page that is neither', () => {
     const none = () => false;
     for (const [room, keys] of ROOM_CAST)
       for (const k of keys) {
@@ -101,9 +101,9 @@ describe('Field Manual book structure', () => {
     const ids = (found: (id: string) => boolean) => listedChapters('daily', found).flatMap((c) => c.entries.map((e) => e.id));
     expect(ids(none)).not.toContain('lock-ness');
     expect(ids((id) => id === 'lock-ness')).toContain('lock-ness');
-    // Volume II is still the 2D world: all of its own pages are listed.
-    const own = (cs: ReturnType<typeof bookChapters>) => cs.flatMap((c) => c.entries.map((e) => e.id));
-    expect(own(listedChapters('endless', none))).toEqual(own(bookChapters('endless')));
+    // Volume II the same way.
+    const own = (cs: ReturnType<typeof bookChapters>) => cs.flatMap((c) => c.entries);
+    expect(own(listedChapters('endless', none))).toEqual(own(bookChapters('endless')).filter(isInRooms));
   });
 
   it('a sealed chapter keeps its divider but none of its entry pages', () => {

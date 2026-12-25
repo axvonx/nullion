@@ -1,11 +1,14 @@
 # Branch Switch
 
-id: bc-switchyard · tag: BRANCH-SWITCH · kind: prop · rarity: common · status: draft
+id: bc-switchyard · tag: BRANCH-SWITCH · kind: prop · rarity: common · status: preliminary
 
-<!-- drafted by scripts/manual-from-desk.py from design/naming record e:bc-switchyard; review the name, text and rarity, then set status: approved -->
-Control-flow graph (basic blocks connected by conditional jump edges). A wall-mounted railway signal-box lever frame with a cast-iron base, two upright brass-handled levers, and a diverging Y-shaped track plate below.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+Two levers lean over a forked track, and the lamp shows which way is set.
 
-> Part of the Bytecode scenery.
+> A conditional branch jumps elsewhere in the code when its test says so, and otherwise carries straight on.
 
 ## Sightings
 - bytecode · bc-switchyard
+
+## Rumour
+throw a lever and see where the line goes

@@ -1,11 +1,17 @@
 # Shadow-DOM Screen
 
-id: br-shadow-screen · tag: SHADOW-DOM · kind: prop · rarity: common · status: draft
+id: br-shadow-screen · tag: SHADOW-DOM · kind: prop · rarity: common · status: preliminary
 
-<!-- drafted by scripts/manual-from-desk.py from design/naming record e:br-shadow-screen; review the name, text and rarity, then set status: approved -->
-Shadow DOM Encapsulation. A tall folding privacy screen with three hinged frosted-glass panels in dark-navy frames, standing on four brass feet.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+Somebody's shape shifts behind the middle panel of frosted glass, too blurred to make out.
 
-> Part of the Browser scenery.
+> A page's ordinary style selectors do not match elements inside a shadow tree, which keeps a component's insides apart.
 
 ## Sightings
 - browser · br-shadow-screen
+
+## Bugs
+Lets inherited fonts and colours walk straight through.
+
+## Rumour
+someone is behind the glass, keeping to themselves

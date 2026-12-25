@@ -44,6 +44,7 @@ for (const { entry, unsure, later } of pages) {
   const file = format.manualPath(entry);
   const text = format.formatManualEntry(entry, ['preliminary: an agent wrote these words (scripts/manual-from-cast.mjs); rewrite them, then set status: approved', ...(unsure ? [`unsure: ${unsure}`] : []), ...(later.length ? [`see also, once it is no longer a draft: ${later.join(', ')}`] : [])]);
   format.parseManualFile(file, text); // a page that would not load is not written
+  fs.mkdirSync(path.dirname(path.join(ROOT, file)), { recursive: true });
   fs.writeFileSync(path.join(ROOT, file), text, { flag: 'wx' });
   wrote++;
 }

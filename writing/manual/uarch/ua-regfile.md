@@ -1,11 +1,17 @@
 # Pigeonhole Tag Rack
 
-id: ua-regfile · tag: PIGEONHOLE-TAG · kind: prop · rarity: common · status: draft
+id: ua-regfile · tag: PIGEONHOLE-TAG · kind: prop · rarity: common · status: preliminary
 
-<!-- drafted by scripts/manual-from-desk.py from design/naming record e:ua-regfile; review the name, text and rarity, then set status: approved -->
-Register File and Register Renaming. A compact wall-mounted brass key-and-tag rack with four small hooks holding stamped metal key fobs.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+Stamped tags hang on two rows of hooks, and one of them now and then moves to a free peg.
 
-> Part of the Microarchitecture scenery.
+> Register renaming maps the registers a program names onto a larger physical set, removing false dependencies between instructions.
 
 ## Sightings
 - uarch · ua-regfile
+
+## Rumour
+same name on the tag, another hook on the wall
+
+## See also
+- ua-rob

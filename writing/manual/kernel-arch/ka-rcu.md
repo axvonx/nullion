@@ -1,11 +1,17 @@
 # Grace-Period Switch
 
-id: ka-rcu · tag: GRACE-PERIOD · kind: prop · rarity: common · status: draft
+id: ka-rcu · tag: GRACE-PERIOD · kind: prop · rarity: common · status: preliminary
 
-<!-- drafted by scripts/manual-from-desk.py from design/naming record e:ka-rcu; review the name, text and rarity, then set status: approved -->
-Read-Copy-Update (RCU). A heavy iron twin-track railway switch lever mounted on a riveted baseplate, with a coral-red handle and two diverging short rails.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+Beside two short rails, a lever that sends newcomers to the new track while the old one still carries traffic.
 
-> Stands for read-Copy-Update lockless reclamation.
+> Under read-copy-update, readers take no lock, and an old copy is freed only after every earlier reader has finished.
 
 ## Sightings
-- kernel-arch · ka-rcu · Two identical dark rectangular panes side by side, the left bordered in bright cyan and the right bordered in bright yellow.
+- kernel-arch · ka-rcu
+
+## Bugs
+Waits politely for a reader who went to lunch.
+
+## Rumour
+the old rails come up after the last train

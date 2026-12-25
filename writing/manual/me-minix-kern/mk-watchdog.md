@@ -1,11 +1,14 @@
 # Reincarnation Bell
 
-id: mk-watchdog · tag: REINCARNATION2 · kind: prop · rarity: common · status: draft
+id: mk-watchdog · tag: REINCARNATION2 · kind: prop · rarity: common · status: preliminary
 
-<!-- drafted by scripts/manual-from-desk.py from design/naming record e:mk-watchdog; review the name, text and rarity, then set status: approved -->
-Reincarnation server watchdog that restarts crashed user-space servers. A squat cast-iron clockwork pedestal topped by a domed brass alarm bell, a side wind-up key, and a spring-loaded reset hammer.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+Turns its key and, now and then, has its side hammer strike the brass bell on top.
 
-> Part of the MINIX 3 microkernel scenery.
+> The MINIX 3 reincarnation server watches device drivers and starts a fresh copy of one that crashes or stops replying.
 
 ## Sightings
 - me-minix-kern · mk-watchdog
+
+## Rumour
+it rings, and something dead gets up again

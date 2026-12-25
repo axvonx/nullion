@@ -1,11 +1,17 @@
 # Clock H-Tree
 
-id: rtl-htree · tag: CLOCK-H-TREE · kind: prop · rarity: common · status: draft
+id: rtl-htree · tag: CLOCK-H-TREE · kind: prop · rarity: common · status: preliminary
 
-<!-- drafted by scripts/manual-from-desk.py from design/naming record e:rtl-htree; review the name, text and rarity, then set status: approved -->
-A symmetrical blue and pale-cyan H-tree clock distribution network branching into four terminal bars.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+On each tick a spark leaves the middle clock and reaches all four bells at the same instant.
 
-> Stands for H-tree clock distribution.
+> An H-tree routes the clock so that every endpoint is the same wire length from the source, which keeps skew low.
 
 ## Sightings
-- rtl · rtl-htree · A symmetrical blue and pale-cyan H-tree clock distribution network branching into four terminal bars.
+- rtl · rtl-htree
+
+## Rumour
+four bells, and not one rings first
+
+## See also
+- ua-clock

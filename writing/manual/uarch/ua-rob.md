@@ -1,11 +1,18 @@
 # In-Order Ticket Rail
 
-id: ua-rob · tag: IN-ORDER · kind: prop · rarity: common · status: draft
+id: ua-rob · tag: IN-ORDER · kind: prop · rarity: common · status: preliminary
 
-<!-- drafted by scripts/manual-from-desk.py from design/naming record e:ua-rob; review the name, text and rarity, then set status: approved -->
-Reorder Buffer (ROB). A tabletop brass ticket-rail stand with a weighted base and four hanging numbered metal clips holding small punched cards in a row.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+Tickets light as their jobs finish, in any order, yet leave the rail strictly from the front.
 
-> Stands for reorder buffer.
+> A reorder buffer retires instructions in program order even when they execute out of order, which keeps exceptions precise.
 
 ## Sightings
-- uarch · ua-rob · A dark horizontal bar containing five vertical slots, three lit in cyan and two dim navy.
+- uarch · ua-rob
+
+## Rumour
+the slow ticket at the front holds up the finished ones
+
+## See also
+- ua-regfile
+- ua-storebuf

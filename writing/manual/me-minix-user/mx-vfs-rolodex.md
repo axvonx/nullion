@@ -1,11 +1,14 @@
 # VFS Rotary Index
 
-id: mx-vfs-rolodex · tag: VFS-ROTARY · kind: prop · rarity: common · status: draft
+id: mx-vfs-rolodex · tag: VFS-ROTARY · kind: prop · rarity: common · status: preliminary
 
-<!-- drafted by scripts/manual-from-desk.py from design/naming record e:mx-vfs-rolodex; review the name, text and rarity, then set status: approved -->
-MINIX 3 Virtual File System (vfs) server. A small brass rotary card index on an A-frame stand, with a side knob and fanned-out tabbed index cards.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+A wheel of cards with a knob, turned by one server for whoever asks for a file by name.
 
-> Part of the MINIX 3 userspace scenery.
+> The MINIX 3 virtual file system server takes file calls and passes the work to the server for that file system.
 
 ## Sightings
 - me-minix-user · mx-vfs-rolodex
+
+## Rumour
+even the files are behind a counter

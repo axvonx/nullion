@@ -1,11 +1,17 @@
 # Frame Seismograph
 
-id: br-perf-recorder · tag: FRAME · kind: prop · rarity: common · status: draft
+id: br-perf-recorder · tag: FRAME · kind: prop · rarity: common · status: preliminary
 
-<!-- drafted by scripts/manual-from-desk.py from design/naming record e:br-perf-recorder; review the name, text and rarity, then set status: approved -->
-DevTools Performance Timeline. A compact benchtop strip-chart recorder on rubber feet, with a brass stylus arm poised over a scrolled paper tape.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+A tape of bars runs past on a stout table, mostly short and green, now and then tall and red.
 
-> Part of the Browser scenery.
+> At 60 frames a second a browser has under 17 milliseconds for each frame, and a late one shows as a stutter.
 
 ## Sightings
 - browser · br-perf-recorder
+
+## Bugs
+Has never drawn a bar for the time it takes to draw bars.
+
+## Rumour
+it saw that stutter and wrote it down in red

@@ -1,11 +1,14 @@
 # Default Gateway
 
-id: net-router · tag: DEFAULT · kind: prop · rarity: common · status: draft
+id: net-router · tag: DEFAULT · kind: prop · rarity: common · status: preliminary
 
-<!-- drafted by scripts/manual-from-desk.py from design/naming record e:net-router; review the name, text and rarity, then set status: approved -->
-A dark navy box with a cream front panel, four alternating amber and green LEDs, and two upright dark gray antennas.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+Lamps blink amber and green along its front for each thing that passes on the way out.
 
-> Stands for edge router and packet forwarding.
+> A host sends a packet to its default gateway when it has no more specific route to the destination.
 
 ## Sightings
-- internet · net-router · A dark navy box with a cream front panel, four alternating amber and green LEDs, and two upright dark gray antennas.
+- internet · net-router
+
+## Rumour
+two aerials up means it is taking all comers

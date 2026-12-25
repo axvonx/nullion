@@ -1,11 +1,17 @@
 # RSM Latch
 
-id: sm-rsm · tag: RSM-LATCH · kind: prop · rarity: common · status: draft
+id: sm-rsm · tag: RSM-LATCH · kind: prop · rarity: common · status: preliminary
 
-<!-- drafted by scripts/manual-from-desk.py from design/naming record e:sm-rsm; review the name, text and rarity, then set status: approved -->
-RSM (Resume from System Management Mode) instruction. A compact wall-mounted spring-loaded deadbolt latch on a rectangular backplate with a bright angled release lever.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+A heavy bolt with a single lever, thrown when the pause is over.
 
-> Stands for RSM (Resume from System Management Mode) instruction.
+> The RSM instruction leaves System Management Mode and restores the saved processor state.
 
 ## Sightings
-- smram · sm-rsm · A dark grey square with a centered light-grey vertical rectangle.
+- smram · sm-rsm
+
+## Rumour
+pull once and nobody knows time passed
+
+## See also
+- sm-savestate

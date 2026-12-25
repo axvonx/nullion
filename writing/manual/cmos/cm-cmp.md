@@ -1,11 +1,20 @@
 # Planarizing Platen
 
-id: cm-cmp · tag: PLANARIZING · kind: prop · rarity: common · status: draft
+id: cm-cmp · tag: PLANARIZING · kind: prop · rarity: common · status: preliminary
 
-<!-- drafted by scripts/manual-from-desk.py from design/naming record e:cm-cmp; review the name, text and rarity, then set status: approved -->
-Chemical-mechanical planarization (CMP) of metal and dielectric layers. A heavy circular polishing platen on a squat pedestal with a rotating spindle arm pressing a wafer carrier disk flat against its teal pad.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+Spins a broad teal pad while a swaying arm holds a wafer face down against it.
 
-> Part of the Transistors scenery.
+> Chemical-mechanical polishing flattens a wafer between layers with a rotating pad and an abrasive slurry.
 
 ## Sightings
 - cmos · cm-cmp
+
+## Bugs
+Cannot abide a hill.
+
+## Rumour
+round and round until nothing stands proud
+
+## See also
+- li-coater

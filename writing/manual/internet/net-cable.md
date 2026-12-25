@@ -1,11 +1,17 @@
 # Abyssal Trunkline
 
-id: net-cable · tag: ABYSSAL · kind: prop · rarity: common · status: draft
+id: net-cable · tag: ABYSSAL · kind: prop · rarity: common · status: preliminary
 
-<!-- drafted by scripts/manual-from-desk.py from design/naming record e:net-cable; review the name, text and rarity, then set status: approved -->
-A horizontal two-tone blue-and-navy conduit banded at regular intervals by four amber collars, resembling an armored undersea cable.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+On two chocks lies a sawn-off length, thick as a barrel, with lit threads of glass showing at its cut end.
 
-> Stands for submarine fiber-optic trunk cables.
+> Fibre-optic cables on the seabed carry almost all of the internet traffic that passes between continents.
 
 ## Sightings
-- internet · net-cable · A horizontal two-tone blue-and-navy conduit banded at regular intervals by four amber collars, resembling an armored undersea cable.
+- internet · net-cable
+
+## Bugs
+Spends much of its repair budget on anchors and fishing gear.
+
+## Rumour
+something down there is as thick as a barrel and full of light

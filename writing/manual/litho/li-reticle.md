@@ -1,11 +1,17 @@
 # Alignment Reticle
 
-id: li-reticle · tag: ALIGNMENT · kind: prop · rarity: common · status: draft
+id: li-reticle · tag: ALIGNMENT · kind: prop · rarity: common · status: preliminary
 
-<!-- drafted by scripts/manual-from-desk.py from design/naming record e:li-reticle; review the name, text and rarity, then set status: approved -->
-A large circular target of three concentric violet rings bisected by thick dark-indigo vertical and horizontal crosshairs.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+Its inner rings drift off centre and then ease back until they sit on the cross.
 
-> Stands for photolithography reticle and wafer alignment target.
+> Lithography machines measure alignment marks on the wafer so that each new layer lands on the ones below.
 
 ## Sightings
-- litho · li-reticle · A large circular target of three concentric violet rings bisected by thick dark-indigo vertical and horizontal crosshairs.
+- litho · li-reticle
+
+## Rumour
+a bullseye that will not accept nearly
+
+## See also
+- li-mask

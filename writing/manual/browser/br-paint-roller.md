@@ -1,11 +1,14 @@
 # Repaint Roller
 
-id: br-paint-roller · tag: REPAINT-ROLLER · kind: prop · rarity: common · status: draft
+id: br-paint-roller · tag: REPAINT-ROLLER · kind: prop · rarity: common · status: preliminary
 
-<!-- drafted by scripts/manual-from-desk.py from design/naming record e:br-paint-roller; review the name, text and rarity, then set status: approved -->
-Browser Repaint / Paint Flashing. A sloped metal paint tray standing on two rear legs, with a fuzzy green roller resting diagonally against the ribbed ramp.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+A fuzzy green roller rests on the ribbed ramp of a tray, with wet paint at the low end.
 
-> Part of the Browser scenery.
+> When a change affects only how an element looks, such as its colour, a browser can repaint it without redoing layout.
 
 ## Sightings
 - browser · br-paint-roller
+
+## Rumour
+wet paint in the square, mind the tray

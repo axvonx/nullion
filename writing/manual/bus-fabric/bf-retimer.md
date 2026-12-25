@@ -1,11 +1,17 @@
 # Hot-Plug Latch
 
-id: bf-retimer · tag: HOT-PLUG-LATCH · kind: prop · rarity: common · status: draft
+id: bf-retimer · tag: HOT-PLUG-LATCH · kind: prop · rarity: common · status: preliminary
 
-<!-- drafted by scripts/manual-from-desk.py from design/naming record e:bf-retimer; review the name, text and rarity, then set status: approved -->
-PCIe hot-plug surprise-removal latch. A compact card-edge ejector latch mounted on a short bracket, with a hooked lever arm and a tiny status pip on the pivot.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+A lever latch holds a card in its slot until somebody asks properly for it back.
 
-> Stands for PCIe signal retimer repeater.
+> PCI Express hot-plug slots may have a latch sensor, so that software learns when the retention latch is opened.
 
 ## Sightings
-- bus-fabric · bf-retimer · A small magenta-bordered black rectangle with a single horizontal cyan signal bar centered inside.
+- bus-fabric · bf-retimer
+
+## Bugs
+Holds the card firmly and the impatient hand not at all.
+
+## Rumour
+wait for the light before pulling

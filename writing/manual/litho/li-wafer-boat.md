@@ -1,11 +1,17 @@
 # Wafer Boat
 
-id: li-wafer-boat · tag: WAFER-BOAT · kind: prop · rarity: common · status: draft
+id: li-wafer-boat · tag: WAFER-BOAT · kind: prop · rarity: common · status: preliminary
 
-<!-- drafted by scripts/manual-from-desk.py from design/naming record e:li-wafer-boat; review the name, text and rarity, then set status: approved -->
-Batch wafer cassette carrier. A slotted dark-indigo quartz carrier rack standing on flat feet, holding four upright circular violet silicon wafers in parallel grooves.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+Keeps its wafers upright in their slots, raising one now and then and setting it back.
 
-> Part of the Silicon lattice scenery.
+> Wafers are carried into batch furnaces standing in slotted holders called boats, often made of quartz.
 
 ## Sightings
 - litho · li-wafer-boat
+
+## Rumour
+a plate rack where no plate is touched
+
+## See also
+- li-boule

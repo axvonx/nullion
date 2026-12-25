@@ -1,11 +1,17 @@
 # Service-Worker Pager
 
-id: br-worker-pager · tag: SERVICE-WORKER · kind: prop · rarity: common · status: draft
+id: br-worker-pager · tag: SERVICE-WORKER · kind: prop · rarity: common · status: preliminary
 
-<!-- drafted by scripts/manual-from-desk.py from design/naming record e:br-worker-pager; review the name, text and rarity, then set status: approved -->
-Service Worker. A chunky dark-slate belt pager standing upright in a small charging cradle, with a stubby antenna and a belt clip.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+An amber lamp blinks, and lines of green come up on a pager as tall as a door.
 
-> Part of the Browser scenery.
+> A service worker is a script that runs apart from any page, and a push message can wake it after the site is closed.
 
 ## Sightings
 - browser · br-worker-pager
+
+## Bugs
+Nods off between calls and forgets whatever it did not write down.
+
+## Rumour
+it beeps for a page that nobody has open

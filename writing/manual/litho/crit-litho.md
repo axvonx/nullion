@@ -1,11 +1,14 @@
 # Killer Defect
 
-id: crit-litho · tag: KILLER-DEFECT · kind: critter · rarity: common · status: draft
+id: crit-litho · tag: KILLER-DEFECT · kind: critter · rarity: common · status: preliminary
 
-<!-- drafted by scripts/manual-from-desk.py from design/naming record c:litho:core; review the name, text and rarity, then set status: approved -->
-A tiny 5x5-pixel plus-shaped speck—pure white in v0 and grey-armed with a white center in v2—isolated in a 26x22 transparent frame.
+<!-- preliminary: an agent wrote these words (for the 3D rooms); rewrite them, then set status: approved -->
+A violet speck with a ray at each side flits through the cavern, flickering lighter and darker.
 
-> Stands for stray EUV exposure photon or airborne cleanroom particle.
+> In chip making, a killer defect is a flaw large enough, and badly enough placed, to stop a die from working.
 
 ## Sightings
-- litho · critter · A tiny 5x5-pixel plus-shaped speck—pure white in v0 and grey-armed with a white center in v2—isolated in a 26x22 transparent frame.
+- litho · critter
+
+## Rumour
+keep it off the wafer

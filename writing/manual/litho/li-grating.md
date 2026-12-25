@@ -1,11 +1,17 @@
 # Ruled Grating
 
-id: li-grating · tag: RULED-GRATING · kind: prop · rarity: common · status: draft
+id: li-grating · tag: RULED-GRATING · kind: prop · rarity: common · status: preliminary
 
-<!-- drafted by scripts/manual-from-desk.py from design/naming record e:li-grating; review the name, text and rarity, then set status: approved -->
-Optical diffraction and interference. A small rectangular violet glass plate with fine vertical ruled grooves, clamped upright in a dark-indigo lab pedestal.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+One ray strikes the grooved plate and leaves the other side as a widening fan.
 
-> Part of the Silicon lattice scenery.
+> A diffraction grating sends light where waves from neighbouring grooves arrive in step, at angles that depend on colour.
 
 ## Sightings
 - litho · li-grating
+
+## Rumour
+one ray goes in and more come out
+
+## See also
+- li-mask

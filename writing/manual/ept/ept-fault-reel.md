@@ -1,11 +1,17 @@
 # Fault Tape Reel
 
-id: ept-fault-reel · tag: FAULT-TAPE · kind: prop · rarity: common · status: draft
+id: ept-fault-reel · tag: FAULT-TAPE · kind: prop · rarity: common · status: preliminary
 
-<!-- drafted by scripts/manual-from-desk.py from design/naming record e:ept-fault-reel; review the name, text and rarity, then set status: approved -->
-IOMMU fault log. A wall-mounted mechanical ticker-tape register with two brass spools and a short strip of notched paper tape hanging down.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+Punches one more line of tape each time a device reaches for memory it was never given.
 
-> Part of the Extended page tables scenery.
+> An IOMMU records the accesses it blocks, noting which device asked, for which address and why.
 
 ## Sightings
 - ept · ept-fault-reel
+
+## Rumour
+somebody should really read the tape
+
+## See also
+- bf-iommu

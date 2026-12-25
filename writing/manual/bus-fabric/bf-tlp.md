@@ -1,11 +1,14 @@
 # TLP Capsule
 
-id: bf-tlp · tag: TLP-CAPSULE · kind: prop · rarity: common · status: draft
+id: bf-tlp · tag: TLP-CAPSULE · kind: prop · rarity: common · status: preliminary
 
-<!-- drafted by scripts/manual-from-desk.py from design/naming record e:bf-tlp; review the name, text and rarity, then set status: approved -->
-PCIe Transaction Layer Packet (TLP). A cylindrical brass-capped pneumatic dispatch capsule resting on a cradle stand, with a band collar around its middle.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+A banded capsule rests in its cradle, packed and ready for the bus.
 
-> Part of the PCI Express scenery.
+> A PCI Express transaction layer packet has a header that routes it and may carry a data payload and its own checksum.
 
 ## Sightings
 - bus-fabric · bf-tlp
+
+## Rumour
+nothing travels this bus loose

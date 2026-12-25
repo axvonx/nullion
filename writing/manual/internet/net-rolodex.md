@@ -1,11 +1,17 @@
 # DNS Rolodex
 
-id: net-rolodex · tag: DNS-ROLODEX · kind: prop · rarity: common · status: draft
+id: net-rolodex · tag: DNS-ROLODEX · kind: prop · rarity: common · status: preliminary
 
-<!-- drafted by scripts/manual-from-desk.py from design/naming record e:net-rolodex; review the name, text and rarity, then set status: approved -->
-Domain Name System (name-to-address lookup). A desktop rotary card index on a flat weighted base with a side crank knob and fanned cream cards.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+A barrel-sized card index spins and stops at the card that pairs a name with its number.
 
-> Part of the Internet scenery.
+> The Domain Name System looks up records for a name, such as the IP address that goes with it.
 
 ## Sightings
 - internet · net-rolodex
+
+## Bugs
+Now and then hands out a card that was correct an hour ago.
+
+## Rumour
+ask it a name; it has a number

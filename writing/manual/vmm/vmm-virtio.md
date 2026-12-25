@@ -1,11 +1,14 @@
 # Ring Conveyor
 
-id: vmm-virtio · tag: RING-CONVEYOR · kind: prop · rarity: common · status: draft
+id: vmm-virtio · tag: RING-CONVEYOR · kind: prop · rarity: common · status: preliminary
 
-<!-- drafted by scripts/manual-from-desk.py from design/naming record e:vmm-virtio; review the name, text and rarity, then set status: approved -->
-Virtio split/packed virtqueue. A horizontal twin-roller conveyor bench on four short legs, with a continuous notched belt loop and two small crates riding on top.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+Crates ride a short belt from the guest to the host, with no pretence of real hardware.
 
-> Stands for paravirtualized virtio ring.
+> Virtio drivers and devices exchange buffers through queues in shared memory, called virtqueues.
 
 ## Sightings
-- vmm · vmm-virtio · Two pale green ring buffers linked across the center by a dark rectangular bridge.
+- vmm · vmm-virtio
+
+## Rumour
+both ends know it is a game

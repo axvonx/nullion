@@ -1,11 +1,17 @@
 # Dopant Shaker
 
-id: bg-dopant-cruet · tag: DOPANT-SHAKER · kind: prop · rarity: common · status: draft
+id: bg-dopant-cruet · tag: DOPANT-SHAKER · kind: prop · rarity: common · status: preliminary
 
-<!-- drafted by scripts/manual-from-desk.py from design/naming record e:bg-dopant-cruet; review the name, text and rarity, then set status: approved -->
-Semiconductor doping. A tiny faceted glass salt-shaker with a perforated silver cap, holding a pinch of pale-blue impurity crystals.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+A blue crystal now and then tumbles from the top of the shaker to lie beside it.
 
-> Part of the Band gap scenery.
+> Doping adds a few foreign atoms to silicon, where phosphorus brings spare electrons and boron leaves holes.
 
 ## Sightings
 - bandgap · bg-dopant-cruet
+
+## Rumour
+a pinch is all the recipe asks
+
+## See also
+- bg-hole

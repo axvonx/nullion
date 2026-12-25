@@ -1,11 +1,14 @@
 # Gilded Nodelet
 
-id: crit-bytecode · tag: GILDED-NODELET · kind: critter · rarity: common · status: draft
+id: crit-bytecode · tag: GILDED-NODELET · kind: critter · rarity: common · status: preliminary
 
-<!-- drafted by scripts/manual-from-desk.py from design/naming record c:bytecode:core; review the name, text and rarity, then set status: approved -->
-A tiny dark-navy rectangular frame enclosing a bright yellow core, flanked by two pale-yellow single-pixel side tabs like stubby wings.
+<!-- preliminary: an agent wrote these words (for the 3D rooms); rewrite them, then set status: approved -->
+A little standing frame round a glowing core hops across the boards, flicking the tab on each side.
 
-> Stands for syntax-tree node token.
+> A parser joins the tokens of a program into nodes, and each node may hold further nodes beneath it.
 
 ## Sightings
-- bytecode · critter · A tiny dark-navy rectangular frame enclosing a bright yellow core, flanked by two pale-yellow single-pixel side tabs like stubby wings.
+- bytecode · critter
+
+## Rumour
+a yellow light in a navy frame, looking for a parent

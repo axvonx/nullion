@@ -1,11 +1,17 @@
 # Priority Ratchet
 
-id: mk-schedwheel · tag: PRIORITY · kind: prop · rarity: common · status: draft
+id: mk-schedwheel · tag: PRIORITY · kind: prop · rarity: common · status: preliminary
 
-<!-- drafted by scripts/manual-from-desk.py from design/naming record e:mk-schedwheel; review the name, text and rarity, then set status: approved -->
-Multilevel priority queue scheduler. A compact stepped brass ratchet wheel mounted on a dark-iron A-frame stand, with a spring pawl resting on the highest tooth.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+A brass wheel on a dark frame, let on by one tooth at a time as its catch lifts.
 
-> Part of the MINIX 3 microkernel scenery.
+> The MINIX 3 kernel keeps a queue for each priority and picks the first process in the highest one that is not empty.
 
 ## Sightings
 - me-minix-kern · mk-schedwheel
+
+## Rumour
+every tooth is a turn, and no turn comes back
+
+## See also
+- chrono-glass

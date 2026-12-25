@@ -1,11 +1,14 @@
 # VMM Mimic
 
-id: crit-vmm · tag: VMM-MIMIC · kind: critter · rarity: common · status: draft
+id: crit-vmm · tag: VMM-MIMIC · kind: critter · rarity: common · status: preliminary
 
-<!-- drafted by scripts/manual-from-desk.py from design/naming record c:vmm:core; review the name, text and rarity, then set status: approved -->
-A small grey rectangular mask with two square white eyeholes.
+<!-- preliminary: an agent wrote these words (for the 3D rooms); rewrite them, then set status: approved -->
+A gold beetle and its reflection glide apart above the stage, then come together and fold their wings.
 
-> Stands for hypervisor guest-facing mask.
+> A virtual machine monitor can imitate a hardware device closely enough that the guest's own driver runs it.
 
 ## Sightings
-- vmm · critter · A small grey rectangular mask with two square white eyeholes.
+- vmm · critter
+
+## Rumour
+only one of the pair is made of anything

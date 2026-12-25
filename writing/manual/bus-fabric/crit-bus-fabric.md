@@ -1,11 +1,14 @@
 # Bus Flit
 
-id: crit-bus-fabric · tag: BUS-FLIT · kind: critter · rarity: common · status: draft
+id: crit-bus-fabric · tag: BUS-FLIT · kind: critter · rarity: common · status: preliminary
 
-<!-- drafted by scripts/manual-from-desk.py from design/naming record c:bus-fabric:core; review the name, text and rarity, then set status: approved -->
-A tiny 7-by-2-pixel horizontal magenta streak with a two-pixel white leading tip, centered in a mostly empty 26x22 frame.
+<!-- preliminary: an agent wrote these words (for the 3D rooms); rewrite them, then set status: approved -->
+A magenta packet on four legs runs the grating to and fro, white end first.
 
-> Stands for PCIe Transaction Layer Packet (TLP).
+> From version 6.0, PCI Express sends its traffic in flits of a fixed size, 256 bytes each.
 
 ## Sightings
-- bus-fabric · critter · A tiny 7-by-2-pixel horizontal magenta streak with a two-pixel white leading tip, centered in a mostly empty 26x22 frame.
+- bus-fabric · critter
+
+## Rumour
+two pace, two dart, all the same length

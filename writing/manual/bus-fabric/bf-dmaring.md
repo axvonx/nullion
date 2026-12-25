@@ -1,11 +1,17 @@
 # Descriptor Carousel (PCIe)
 
-id: bf-dmaring · tag: DESCRIPTOR2 · kind: prop · rarity: common · status: draft
+id: bf-dmaring · tag: DESCRIPTOR2 · kind: prop · rarity: common · status: preliminary
 
-<!-- drafted by scripts/manual-from-desk.py from design/naming record e:bf-dmaring; review the name, text and rarity, then set status: approved -->
-DMA ring buffer (circular descriptor queue). A rotating metal carousel stand on a pedestal base, with evenly spaced clip-on ticket cards hanging around its rim.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+Eight cards ride the rim of a carousel, waiting their turn to be taken and worked.
 
-> Stands for DMA circular descriptor ring.
+> A network card commonly reads a ring of descriptors in memory, each giving the address of a buffer to use.
 
 ## Sightings
-- bus-fabric · bf-dmaring · Concentric magenta and cyan pixel rings surrounding a solid white central hub.
+- bus-fabric · bf-dmaring
+
+## Rumour
+round and round, one card per job
+
+## See also
+- bf-iommu

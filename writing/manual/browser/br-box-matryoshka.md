@@ -1,11 +1,17 @@
 # Box-Model Dolls
 
-id: br-box-matryoshka · tag: BOX-MODEL · kind: prop · rarity: common · status: draft
+id: br-box-matryoshka · tag: BOX-MODEL · kind: prop · rarity: common · status: preliminary
 
-<!-- drafted by scripts/manual-from-desk.py from design/naming record e:br-box-matryoshka; review the name, text and rarity, then set status: approved -->
-CSS Box Model. Three wooden nesting dolls lined up from largest to smallest on a thin wooden plinth, each painted with a different coloured band.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+The middle doll of three lifts its top off to show a smaller one tucked inside.
 
-> Part of the Browser scenery.
+> In the CSS box model, an element's content is wrapped in padding, then a border, then a margin.
 
 ## Sightings
 - browser · br-box-matryoshka
+
+## Bugs
+Never agrees with anyone about how wide it is.
+
+## Rumour
+there is always one more doll than it looks

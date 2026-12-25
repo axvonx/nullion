@@ -1,11 +1,17 @@
 # Translation Matrix
 
-id: ept-matrix · tag: TRANSLATION · kind: prop · rarity: common · status: draft
+id: ept-matrix · tag: TRANSLATION · kind: prop · rarity: common · status: preliminary
 
-<!-- drafted by scripts/manual-from-desk.py from design/naming record e:ept-matrix; review the name, text and rarity, then set status: approved -->
-Two tall dark vertical monoliths framed in green and mint green, bridged across a narrow gap by a glowing mint-green lattice of crossed paths.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+Two towers and one bridge, between the addresses a guest believes in and the real ones.
 
-> Stands for two-dimensional EPT address translation.
+> With four levels of guest tables and four of extended tables, one page walk can read up to 24 table entries.
 
 ## Sightings
-- ept · ept-matrix · Two tall dark vertical monoliths framed in green and mint green, bridged across a narrow gap by a glowing mint-green lattice of crossed paths.
+- ept · ept-matrix
+
+## Rumour
+every crossing is paid for twice over
+
+## See also
+- ept-pigeonhole

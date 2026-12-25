@@ -1,11 +1,14 @@
 # Memory Barrier
 
-id: ka-fence · tag: MEMORY-BARRIER · kind: prop · rarity: common · status: draft
+id: ka-fence · tag: MEMORY-BARRIER · kind: prop · rarity: common · status: preliminary
 
-<!-- drafted by scripts/manual-from-desk.py from design/naming record e:ka-fence; review the name, text and rarity, then set status: approved -->
-Hardware Memory Fence (MFENCE/DMB). A weighted iron-post crossing gate with a striped coral-red and yellow barrier arm resting across a forked catch-post.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+A striped arm rests across the way under a red lamp, and nothing behind it goes first.
 
-> Part of the Interrupts scenery.
+> A memory barrier limits how reads and writes may be reordered across it, as other processors see them.
 
 ## Sightings
 - kernel-arch · ka-fence
+
+## Rumour
+the queue may not be jumped here

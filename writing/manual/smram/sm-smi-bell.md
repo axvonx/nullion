@@ -1,11 +1,17 @@
 # SMI# Klaxon
 
-id: sm-smi-bell · tag: SMI-KLAXON · kind: prop · rarity: common · status: draft
+id: sm-smi-bell · tag: SMI-KLAXON · kind: prop · rarity: common · status: preliminary
 
-<!-- drafted by scripts/manual-from-desk.py from design/naming record e:sm-smi-bell; review the name, text and rarity, then set status: approved -->
-SMI# (System Management Interrupt) non-maskable hardware trigger. A wall-mounted industrial alarm bell with a round dome, a bottom striker hammer, and a bright indicator stud.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+When this bell on its iron post rings, every core drops what it holds and comes in.
 
-> Part of the SMRAM scenery.
+> A System Management Interrupt cannot be masked by the operating system and takes priority over ordinary interrupts.
 
 ## Sightings
 - smram · sm-smi-bell
+
+## Rumour
+no program hears it, all of them stop
+
+## See also
+- sm-handler

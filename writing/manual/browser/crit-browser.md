@@ -1,11 +1,14 @@
 # Floating Div
 
-id: crit-browser · tag: FLOATING-DIV · kind: critter · rarity: common · status: draft
+id: crit-browser · tag: FLOATING-DIV · kind: critter · rarity: common · status: preliminary
 
-<!-- drafted by scripts/manual-from-desk.py from design/naming record c:browser:core; review the name, text and rarity, then set status: approved -->
-A tiny hollow square (blue in v0, green in v2) with a two-pixel orange tab on its upper-right corner, sitting inside a mostly empty 26x22 frame.
+<!-- preliminary: an agent wrote these words (for the 3D rooms); rewrite them, then set status: approved -->
+A small glowing box with a browser tab for an ear floats over the square and settles on crates to rest.
 
-> Stands for floating DOM box or focus ring.
+> A div element has no meaning of its own, so pages use it to group other content for layout and styling.
 
 ## Sightings
-- browser · critter · A tiny hollow square (blue in v0, green in v2) with a two-pixel orange tab on its upper-right corner, sitting inside a mostly empty 26x22 frame.
+- browser · critter
+
+## Rumour
+drifts until something gives it a position

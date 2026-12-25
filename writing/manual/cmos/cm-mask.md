@@ -1,11 +1,17 @@
 # Quartz Reticle
 
-id: cm-mask · tag: QUARTZ-RETICLE · kind: prop · rarity: common · status: draft
+id: cm-mask · tag: QUARTZ-RETICLE · kind: prop · rarity: common · status: preliminary
 
-<!-- drafted by scripts/manual-from-desk.py from design/naming record e:cm-mask; review the name, text and rarity, then set status: approved -->
-Photolithography photomask / reticle. A framed quartz glass plate standing upright in a slotted dark-metal easel, etched with a tiny crisp grid pattern.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+Waits on its easel while a glint now and then slides across the pattern in the glass.
 
-> Part of the Transistors scenery.
+> A photomask carries the pattern of one chip layer, which lithography projects onto the wafer, usually at a quarter size.
 
 ## Sightings
 - cmos · cm-mask
+
+## Rumour
+the picture that is never hung, only copied
+
+## See also
+- li-mask

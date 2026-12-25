@@ -1,11 +1,14 @@
 # Packet Manifold
 
-id: mx-tcp-manifold · tag: PACKET2 · kind: prop · rarity: common · status: draft
+id: mx-tcp-manifold · tag: PACKET2 · kind: prop · rarity: common · status: preliminary
 
-<!-- drafted by scripts/manual-from-desk.py from design/naming record e:mx-tcp-manifold; review the name, text and rarity, then set status: approved -->
-User-space TCP/IP network stack (inet) inside the Management Engine. A three-way brass pipe manifold bolted to a floor flange, topped with a round pressure gauge and flanked by two curved braided hoses.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+Turns this hidden system's packets off the shared cable before the rest goes on its way.
 
-> Part of the MINIX 3 userspace scenery.
+> Network traffic for Intel Active Management Technology is diverted to the management engine before the host system sees it.
 
 ## Sightings
 - me-minix-user · mx-tcp-manifold
+
+## Rumour
+the firewall upstairs never saw a thing

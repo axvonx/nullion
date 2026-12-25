@@ -1,11 +1,14 @@
 # Signal Switcher
 
-id: rtl-track-switch · tag: SIGNAL · kind: prop · rarity: common · status: draft
+id: rtl-track-switch · tag: SIGNAL · kind: prop · rarity: common · status: preliminary
 
-<!-- drafted by scripts/manual-from-desk.py from design/naming record e:rtl-track-switch; review the name, text and rarity, then set status: approved -->
-Multiplexer (MUX). A small floor-mounted railway-style signal switch box with two brass input rails entering the left, a tall selector lever on top, and one output rail exiting the right.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+A lever swings over to choose which of two incoming rails sends its bright cart out the far side.
 
-> Part of the Logic gates scenery.
+> A multiplexer passes one of several inputs to its output, as chosen by its select signals.
 
 ## Sightings
 - rtl · rtl-track-switch
+
+## Rumour
+two ways in, one way out

@@ -1,11 +1,17 @@
 # Outbox Card Tray
 
-id: ua-storebuf · tag: OUTBOX-CARD · kind: prop · rarity: common · status: draft
+id: ua-storebuf · tag: OUTBOX-CARD · kind: prop · rarity: common · status: preliminary
 
-<!-- drafted by scripts/manual-from-desk.py from design/naming record e:ua-storebuf; review the name, text and rarity, then set status: approved -->
-Store Buffer. A small slanted metal wire-mesh desk tray on rubber feet, holding a neat stack of three punched cards.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+Its top punched card slides off the slanted wire tray, and another soon drops into the place.
 
-> Part of the Microarchitecture scenery.
+> A store buffer holds writes that have not yet reached the cache, and a later load on the same core can be served from it.
 
 ## Sightings
 - uarch · ua-storebuf
+
+## Rumour
+the letter is written but not yet posted
+
+## See also
+- ua-l1

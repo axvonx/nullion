@@ -1,11 +1,14 @@
 # Root Pointer Plaque
 
-id: ept-root-plaque · tag: ROOT-POINTER · kind: prop · rarity: common · status: draft
+id: ept-root-plaque · tag: ROOT-POINTER · kind: prop · rarity: common · status: preliminary
 
-<!-- drafted by scripts/manual-from-desk.py from design/naming record e:ept-root-plaque; review the name, text and rarity, then set status: approved -->
-EPTP (Extended Page Table Pointer) & IOMMU Root Table. A heavy bolted iron wall plaque with four corner rivets and a raised mint-green keyhole slot in the center.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+One lit keyhole in an iron plate marks where a guest's tables begin.
 
-> Part of the Extended page tables scenery.
+> On Intel processors, the extended page table pointer holds the physical address of the top table for a guest.
 
 ## Sightings
 - ept · ept-root-plaque
+
+## Rumour
+lose this and every other table is lost

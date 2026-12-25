@@ -1,11 +1,14 @@
 # Uncommon Trap
 
-id: jit-deopt · tag: UNCOMMON-TRAP · kind: prop · rarity: common · status: draft
+id: jit-deopt · tag: UNCOMMON-TRAP · kind: prop · rarity: common · status: preliminary
 
-<!-- drafted by scripts/manual-from-desk.py from design/naming record e:jit-deopt; review the name, text and rarity, then set status: approved -->
-A dark indigo panel topped by an orange header bar with a pixelated yellow X-shaped cross in the center.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+Under a striped hood, a yellow lever drops now and then and the lit cross starts to blink.
 
-> Stands for speculative deoptimization bailout.
+> When a guess made by the HotSpot compiler proves wrong, a planted trap drops the compiled code back to the interpreter.
 
 ## Sightings
-- jit · jit-deopt · A dark indigo panel topped by an orange header bar with a pixelated yellow X-shaped cross in the center.
+- jit · jit-deopt
+
+## Rumour
+when the lever falls, somebody guessed wrong

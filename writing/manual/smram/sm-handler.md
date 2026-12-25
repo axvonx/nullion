@@ -1,11 +1,17 @@
 # SMI Dispatch Desk
 
-id: sm-handler · tag: SMI-DISPATCH · kind: prop · rarity: common · status: draft
+id: sm-handler · tag: SMI-DISPATCH · kind: prop · rarity: common · status: preliminary
 
-<!-- drafted by scripts/manual-from-desk.py from design/naming record e:sm-handler; review the name, text and rarity, then set status: approved -->
-SMM Interrupt Handler (privileged code at SMBASE + 0x8000). A sturdy steel-framed dispatch console standing on four legs with a tilted switchboard and a single glowing lamp.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+Every alarm ends up at this desk, where one lit window decides what it was about.
 
-> Part of the SMRAM scenery.
+> Firmware has used System Management Mode to make a USB keyboard appear to old software as a PS/2 keyboard.
 
 ## Sightings
 - smram · sm-handler
+
+## Rumour
+the clerk the system never meets
+
+## See also
+- sm-smi-bell

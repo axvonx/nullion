@@ -1,11 +1,17 @@
 # Spin Coater
 
-id: li-coater · tag: SPIN-COATER · kind: prop · rarity: common · status: draft
+id: li-coater · tag: SPIN-COATER · kind: prop · rarity: common · status: preliminary
 
-<!-- drafted by scripts/manual-from-desk.py from design/naming record e:li-coater; review the name, text and rarity, then set status: approved -->
-Photoresist spin coating. A squat dark-indigo cylindrical vacuum chuck holding a flat violet wafer on top, with a tiny curved dispense nozzle arm mounted on the side.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+A single drop lands on the spinning wafer and spreads at once into a bright skin.
 
-> Part of the Silicon lattice scenery.
+> Spin coating leaves a thin, even film of photoresist, its thickness set mostly by spin speed and viscosity.
 
 ## Sightings
 - litho · li-coater
+
+## Rumour
+one drop is plenty if it spins
+
+## See also
+- li-resist

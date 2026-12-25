@@ -1,11 +1,14 @@
 # Mid-Run Switch
 
-id: jit-osr-switch · tag: MID-RUN-SWITCH · kind: prop · rarity: common · status: draft
+id: jit-osr-switch · tag: MID-RUN-SWITCH · kind: prop · rarity: common · status: preliminary
 
-<!-- drafted by scripts/manual-from-desk.py from design/naming record e:jit-osr-switch; review the name, text and rarity, then set status: approved -->
-On-Stack Replacement (OSR). A grounded cast-iron railway switch stand with a weighted orange-and-yellow throw lever angled between two short converging track rails.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+A mould car trundles along the slow rail until the lever falls, then carries on along the fast one.
 
-> Part of the JIT compiler scenery.
+> On-stack replacement moves a running loop into compiled code without waiting for the function to be called again.
 
 ## Sightings
 - jit · jit-osr-switch
+
+## Rumour
+changing tracks without stopping the car

@@ -1,11 +1,18 @@
 # Valence Viaduct
 
-id: bg-diagram · tag: VALENCE · kind: prop · rarity: common · status: draft
+id: bg-diagram · tag: VALENCE · kind: prop · rarity: common · status: preliminary
 
-<!-- drafted by scripts/manual-from-desk.py from design/naming record e:bg-diagram; review the name, text and rarity, then set status: approved -->
-A wide semiconductor energy-band diagram with a dark navy conduction band above a cyan valence band, linked by five vertical transition rails each holding a pale blue carrier.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+Five glass lifts carry beads from the lower deck to the upper one and later bring them down.
 
-> Stands for semiconductor energy band structure.
+> A semiconductor's band gap separates the valence band from the conduction band, and an electron needs that energy to cross.
 
 ## Sightings
-- bandgap · bg-diagram · A wide semiconductor energy-band diagram with a dark navy conduction band above a cyan valence band, linked by five vertical transition rails each holding a pale blue carrier.
+- bandgap · bg-diagram
+
+## Rumour
+two floors and nowhere to stand between
+
+## See also
+- bg-hole
+- bg-photon-lamp

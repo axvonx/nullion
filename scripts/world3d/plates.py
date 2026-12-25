@@ -64,7 +64,7 @@ def main() -> None:
     src = {}
     for f in sorted(glob.glob(os.path.join(ROOT, ".lavish/manual-cast/in-*.json"))):
         with open(f, encoding="utf8") as h:
-            src.update((c["key"], c["picture"]) for c in json.load(h))
+            src.update((c["key"], c["picture"]) for c in json.load(h) if c.get("kind") != "prop")  # a prop's picture is one of STILLS
     if not src:
         raise SystemExit("plates: no .lavish/manual-cast/in-*.json")
     with open(CAST, encoding="utf8") as h:

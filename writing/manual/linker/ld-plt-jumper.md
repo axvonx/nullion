@@ -1,11 +1,17 @@
 # PLT Jump-Jack
 
-id: ld-plt-jumper · tag: PLT-JUMP-JACK · kind: prop · rarity: common · status: draft
+id: ld-plt-jumper · tag: PLT-JUMP-JACK · kind: prop · rarity: common · status: preliminary
 
-<!-- drafted by scripts/manual-from-desk.py from design/naming record e:ld-plt-jumper; review the name, text and rarity, then set status: approved -->
-Procedure Linkage Table (PLT) trampolines. A small bakelite terminal block with two brass binding posts on the sides and a pivoted copper jumper bar arcing between them.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+A copper bar arches from one brass post to the other on a black terminal block.
 
-> Part of the Dynamic linker scenery.
+> A call into a shared library usually goes through a short stub in the PLT, which jumps to an address held in a table.
 
 ## Sightings
 - linker · ld-plt-jumper
+
+## Rumour
+the long way there is one short hop
+
+## See also
+- ld-got-rack

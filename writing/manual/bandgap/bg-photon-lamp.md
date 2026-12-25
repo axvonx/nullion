@@ -1,11 +1,17 @@
 # Promotion Prism
 
-id: bg-photon-lamp · tag: PROMOTION · kind: prop · rarity: common · status: draft
+id: bg-photon-lamp · tag: PROMOTION · kind: prop · rarity: common · status: preliminary
 
-<!-- drafted by scripts/manual-from-desk.py from design/naming record e:bg-photon-lamp; review the name, text and rarity, then set status: approved -->
-Optical carrier promotion. A small brass-mounted crystal prism on a pedestal with a tiny upper shelf holding a lifted cyan bead.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+A ray goes in, three come out, and a bead rides up to the high shelf while the light lasts.
 
-> Part of the Band gap scenery.
+> A photon carrying at least the energy of the band gap can lift an electron into the conduction band.
 
 ## Sightings
 - bandgap · bg-photon-lamp
+
+## Rumour
+shine on it and something climbs
+
+## See also
+- bg-led-bulb

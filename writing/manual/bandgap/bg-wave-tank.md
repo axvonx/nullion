@@ -1,11 +1,17 @@
 # Ripple Tank
 
-id: bg-wave-tank · tag: RIPPLE-TANK · kind: prop · rarity: common · status: draft
+id: bg-wave-tank · tag: RIPPLE-TANK · kind: prop · rarity: common · status: preliminary
 
-<!-- drafted by scripts/manual-from-desk.py from design/naming record e:bg-wave-tank; review the name, text and rarity, then set status: approved -->
-Electron wave function. A wide glass-walled laboratory water tank on four stubby legs, with a brass hand-crank on the left and a frozen stepped cyan standing wave inside.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+Its side crank turns, and the wave behind the glass heaves up and down without travelling.
 
-> Part of the Band gap scenery.
+> An electron confined to a small space has only certain allowed wave patterns, and so only certain energies.
 
 ## Sightings
 - bandgap · bg-wave-tank
+
+## Rumour
+a wave that stays put
+
+## See also
+- bg-diagram

@@ -1,11 +1,17 @@
 # IOMMU Tollbooth
 
-id: bf-iommu · tag: IOMMU · kind: prop · rarity: common · status: draft
+id: bf-iommu · tag: IOMMU · kind: prop · rarity: common · status: preliminary
 
-<!-- drafted by scripts/manual-from-desk.py from design/naming record e:bf-iommu; review the name, text and rarity, then set status: approved -->
-IOMMU (DMA address translation and memory isolation). A standing customs tollbooth on a flat base, with a striped barrier arm raised on the right and a small inspection window on the front.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+A booth and striped barrier where a device stops before it may write to memory.
 
-> Stands for IOMMU DMA address remapping unit.
+> An IOMMU translates the addresses that devices use and blocks any access that has no permitted mapping.
 
 ## Sightings
-- bus-fabric · bf-iommu · A white-bordered square enclosing a smaller magenta square frame around a solid black center.
+- bus-fabric · bf-iommu
+
+## Bugs
+Waves everything through when nobody has switched it on.
+
+## Rumour
+no pass, no memory

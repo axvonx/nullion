@@ -1,11 +1,17 @@
 # State Polaroid
 
-id: vmm-snapshot · tag: STATE-POLAROID · kind: prop · rarity: common · status: draft
+id: vmm-snapshot · tag: STATE-POLAROID · kind: prop · rarity: common · status: preliminary
 
-<!-- drafted by scripts/manual-from-desk.py from design/naming record e:vmm-snapshot; review the name, text and rarity, then set status: approved -->
-VM live snapshot and restore. A boxy instant camera resting on a squat tripod stand, with a thick square film card sticking out of its front slot.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+An instant camera that keeps the whole machine as it stands at one moment.
 
-> Part of the Virtual devices scenery.
+> A virtual machine snapshot can save memory, processor and device state with the disks, to be restored later.
 
 ## Sightings
 - vmm · vmm-snapshot
+
+## Bugs
+Faithfully restores the bug along with the rest.
+
+## Rumour
+everything, exactly as it was just then

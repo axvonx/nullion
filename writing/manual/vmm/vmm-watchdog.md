@@ -1,11 +1,17 @@
 # Watchdog Bell
 
-id: vmm-watchdog · tag: WATCHDOG-BELL · kind: prop · rarity: common · status: draft
+id: vmm-watchdog · tag: WATCHDOG-BELL · kind: prop · rarity: common · status: preliminary
 
-<!-- drafted by scripts/manual-from-desk.py from design/naming record e:vmm-watchdog; review the name, text and rarity, then set status: approved -->
-Virtual hardware watchdog timer. A dome-shaped brass desk bell on a dark base with a tiny spring-loaded striker lever on its side.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+A desk bell with a hammer at the ready, for a guest that has stopped giving signs of life.
 
-> Part of the Virtual devices scenery.
+> QEMU can give a guest an emulated watchdog, which by default resets the machine if the guest stops feeding it.
 
 ## Sightings
 - vmm · vmm-watchdog
+
+## Rumour
+say something or be restarted
+
+## See also
+- vmm-snapshot

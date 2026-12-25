@@ -1,11 +1,17 @@
 # Opcode Punch
 
-id: bc-punchcard · tag: OPCODE-PUNCH · kind: prop · rarity: common · status: draft
+id: bc-punchcard · tag: OPCODE-PUNCH · kind: prop · rarity: common · status: preliminary
 
-<!-- drafted by scripts/manual-from-desk.py from design/naming record e:bc-punchcard; review the name, text and rarity, then set status: approved -->
-Bytecode instruction (compact fixed-width opcode and operand encoding). A stiff cream-and-navy punch card standing upright in a slotted brass desk holder, perforated with two crisp square holes.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+As tall as a door, it stands in a brass holder, and the pattern of its holes is the order.
 
-> Part of the Bytecode scenery.
+> The Jacquard loom read punched cards to choose its threads, an idea Charles Babbage borrowed for his Analytical Engine.
 
 ## Sightings
 - bytecode · bc-punchcard
+
+## Bugs
+Loses all meaning when the stack is dropped on the floor.
+
+## Rumour
+the holes are saying something to the loom

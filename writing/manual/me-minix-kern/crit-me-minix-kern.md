@@ -1,11 +1,14 @@
 # Fixed-Size Mite
 
-id: crit-me-minix-kern · tag: FIXED-SIZE · kind: critter · rarity: common · status: draft
+id: crit-me-minix-kern · tag: FIXED-SIZE · kind: critter · rarity: common · status: preliminary
 
-<!-- drafted by scripts/manual-from-desk.py from design/naming record c:me-minix-kern:core; review the name, text and rarity, then set status: approved -->
-A tiny flat-grey horizontal rectangle with a single-pixel notch on its right edge floating in an otherwise empty frame.
+<!-- preliminary: an agent wrote these words (for the 3D rooms); rewrite them, then set status: approved -->
+A plated courier with a message pouch dashes across the flags and stops dead, the same size every time.
 
-> Stands for fixed-size microkernel IPC message.
+> MINIX 3 messages have a fixed size, so the kernel can copy one without allocating a buffer for it.
 
 ## Sightings
-- me-minix-kern · critter · A tiny flat-grey horizontal rectangle with a single-pixel notch on its right edge floating in an otherwise empty frame.
+- me-minix-kern · critter
+
+## Rumour
+long letters go some other way

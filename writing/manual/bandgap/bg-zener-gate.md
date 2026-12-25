@@ -1,11 +1,17 @@
 # Avalanche Fuse
 
-id: bg-zener-gate · tag: AVALANCHE-FUSE · kind: prop · rarity: common · status: draft
+id: bg-zener-gate · tag: AVALANCHE-FUSE · kind: prop · rarity: common · status: preliminary
 
-<!-- drafted by scripts/manual-from-desk.py from design/naming record e:bg-zener-gate; review the name, text and rarity, then set status: approved -->
-Zener breakdown. A short ceramic-and-glass cartridge fuse standing upright in two brass clips, with a jagged cyan arc bridged inside.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+A jagged arc jumps about inside the glass, between one metal cap and the other.
 
-> Part of the Band gap scenery.
+> Reverse breakdown in a diode is mostly tunnelling at low voltages, the Zener effect, and avalanche at higher ones.
 
 ## Sightings
 - bandgap · bg-zener-gate
+
+## Rumour
+it gives way on purpose and survives
+
+## See also
+- bg-led-bulb

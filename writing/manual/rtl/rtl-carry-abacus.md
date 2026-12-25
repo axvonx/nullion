@@ -1,11 +1,20 @@
 # Carry Abacus
 
-id: rtl-carry-abacus · tag: CARRY-ABACUS · kind: prop · rarity: common · status: draft
+id: rtl-carry-abacus · tag: CARRY-ABACUS · kind: prop · rarity: common · status: preliminary
 
-<!-- drafted by scripts/manual-from-desk.py from design/naming record e:rtl-carry-abacus; review the name, text and rarity, then set status: approved -->
-Ripple-Carry Adder. A tall wooden-framed four-column mechanical abacus on a flat base, with bright cyan beads pushed up on the right columns and a single overflow bead tipped at the top-left.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+Counts on four rods, raised beads dropping as the carry is handed leftward from one to the next.
 
-> Part of the Logic gates scenery.
+> In a ripple-carry adder each bit waits for the carry from the bit below, so wider numbers take longer to add.
 
 ## Sightings
 - rtl · rtl-carry-abacus
+
+## Bugs
+Has been asked to hurry and cannot.
+
+## Rumour
+the leftmost bead is always the last to hear
+
+## See also
+- ua-alu

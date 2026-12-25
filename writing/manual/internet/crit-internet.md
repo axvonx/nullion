@@ -1,11 +1,14 @@
 # RFC 1149 Carrier
 
-id: crit-internet · tag: RFC-1149 · kind: critter · rarity: common · status: draft
+id: crit-internet · tag: RFC-1149 · kind: critter · rarity: common · status: preliminary
 
-<!-- drafted by scripts/manual-from-desk.py from design/naming record c:internet:core; review the name, text and rarity, then set status: approved -->
-A tiny white flying bird with a blue head and beak and a two-pixel cyan contrail trailing behind it.
+<!-- preliminary: an agent wrote these words (for the 3D rooms); rewrite them, then set status: approved -->
+A plump white bird glides over the snow with a cyan trail behind it, then folds its wings on a boulder.
 
-> Stands for IP over Avian Carriers (RFC 1149).
+> RFC 1149, published on 1 April 1990, describes how to carry internet packets by bird.
 
 ## Sightings
-- internet · critter · A tiny white flying bird with a blue head and beak and a two-pixel cyan contrail trailing behind it.
+- internet · critter
+
+## Rumour
+high delay, low throughput, feathers

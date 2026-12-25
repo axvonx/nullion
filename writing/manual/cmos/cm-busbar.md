@@ -1,11 +1,17 @@
 # Metal Busbar Rack
 
-id: cm-busbar · tag: METAL-BUSBAR · kind: prop · rarity: common · status: draft
+id: cm-busbar · tag: METAL-BUSBAR · kind: prop · rarity: common · status: preliminary
 
-<!-- drafted by scripts/manual-from-desk.py from design/naming record e:cm-busbar; review the name, text and rarity, then set status: approved -->
-Multi-layer metal routing and inter-layer dielectric spacing. A stepped three-tier rack of parallel copper and purple metal rails bolted to two upright porcelain insulator posts.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+Small lights travel along three rails stacked one above another between porcelain posts.
 
-> Part of the Transistors scenery.
+> Chips stack many layers of metal wiring above the transistors, with insulating material between them.
 
 ## Sightings
 - cmos · cm-busbar
+
+## Rumour
+three roads that pass and never touch
+
+## See also
+- cm-viatower

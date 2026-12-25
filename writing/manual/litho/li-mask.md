@@ -1,11 +1,17 @@
 # Bitwise Mask
 
-id: li-mask · tag: BITWISE-MASK · kind: prop · rarity: common · status: draft
+id: li-mask · tag: BITWISE-MASK · kind: prop · rarity: common · status: preliminary
 
-<!-- drafted by scripts/manual-from-desk.py from design/naming record e:li-mask; review the name, text and rarity, then set status: approved -->
-A violet square frame containing two offset dark-indigo rectangular apertures on a clear field, depicting a chrome-on-quartz photomask.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+Its two openings fill with light from left to right while the rest of the plate stays dark.
 
-> Stands for photolithography photomask aperture plate.
+> A binary photomask is a quartz plate coated in chrome, clear where light should pass and opaque elsewhere.
 
 ## Sightings
-- litho · li-mask · A violet square frame containing two offset dark-indigo rectangular apertures on a clear field, depicting a chrome-on-quartz photomask.
+- litho · li-mask
+
+## Rumour
+light goes through where it is let
+
+## See also
+- cm-mask
