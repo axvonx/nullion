@@ -35,6 +35,8 @@ const REACH = 124;
 const LAP = 40;
 /** The fall's top speed: picture rows a second, and how much the distance still to go adds. */
 const FALL = { least: 190, more: 1.9 };
+/** Seconds until a fall has its full speed: it starts from a stand. */
+const GATHER = 0.4;
 /** The change between two rooms goes slower than the fall around it, or it is over before it is seen. */
 const BLEND_PACE = 0.55;
 /** Upright phones: the share of the screen the picture fills; the answer box has the rest. */
@@ -110,6 +112,8 @@ export class Dive implements Backdrop {
   /** The camera is on its way: rooms further on wait with their long steps until it stands. */
   private falling = false;
   entering = false;
+  /** Seconds this fall has been under way. */
+  private fell = 0;
   /** Asked for by `have`: kept standing whatever else is wanted. */
   private pinned: LayerId[] = [];
   private readonly mixA = document.createElement('canvas');
@@ -268,6 +272,7 @@ export class Dive implements Backdrop {
     // the camera follows, quicker the further it has to go, so one layer is a clear step and three are a fall
     const gap = want - this.at;
     this.falling = gap !== 0;
+    this.fell = gap === 0 ? 0 : this.fell + f.dt;
     const crossing = f.reduced ? undefined : this.crossingFor(here);
     this.entering = crossing !== undefined && gap !== 0;
     if (f.reduced) this.at = want;
@@ -278,7 +283,7 @@ export class Dive implements Backdrop {
       const local = this.at % 1;
       const perLayer = 2 * (local < 0.5 ? zoneOf(stack[here]!.id) : REACH);
       const rate = local >= 0.5 && crossing ? 0.5 / crossing.seconds : ((FALL.least + rows * FALL.more) / perLayer) * (local >= 0.5 ? BLEND_PACE : 1);
-      const most = rate * f.dt;
+      const most = rate * f.dt * Math.max(0.05, smooth(this.fell / GATHER));
       const step = gap * (1 - Math.exp(-f.dt * 10));
       const to = this.at + Math.max(-most, Math.min(most, step));
       this.at = Math.abs(want - to) < 0.0008 ? want : to;

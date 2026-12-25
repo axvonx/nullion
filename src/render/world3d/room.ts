@@ -10,11 +10,13 @@ export const PIC_H = 170;
 export const STILL_TOP = 124;
 /** The rooms were approved at this many pictures a second (the layers page's setting). */
 const FPS = 24;
-/** While the camera moves. */
-const MOVING_FPS = 40;
+/** While the camera moves: every frame of a usual screen, or every second or third, so the steps stay even. */
+const MOVING_FPS = [60, 30, 20];
 /** The share of the time a room's drawing may take before it is drawn less often, and how rarely it may get. */
 const SHARE = 0.4;
 const LEAST_FPS = 8;
+/** How much more of the machine it may take while the camera moves. */
+const MOVING_SHARE = 1.8;
 /** Moments of its loops a room is drawn at before anyone sees it, so that what takes long the first time is over. */
 const WARM_AT = [0.17, 0.5, 0.83];
 
@@ -304,8 +306,9 @@ export class Room {
 
   /** Pictures a second: as approved, fewer where a picture would take too much of the machine. */
   private rate(moving: boolean): number {
-    const most = moving ? MOVING_FPS : FPS;
-    return Math.max(LEAST_FPS, Math.min(most, ((moving ? 1.6 : 1) * SHARE * 1000) / Math.max(1, this.cost)));
+    const can = (SHARE * 1000) / Math.max(1, this.cost);
+    if (moving) return MOVING_FPS.find((r) => r <= can * MOVING_SHARE) ?? LEAST_FPS;
+    return Math.max(LEAST_FPS, Math.min(FPS, can));
   }
 
   /** Who stands where in the picture just drawn. */
