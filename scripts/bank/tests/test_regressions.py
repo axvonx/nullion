@@ -1100,7 +1100,7 @@ class HeldDrafts(unittest.TestCase):
 
     def test_the_real_list_parses(self):
         BD = load("bank_build", "scripts/bank/build.py")
-        self.assertIn("system-sound", BD.held())
+        self.assertIn("vim-command", BD.held())
 
 
 class CrossCategoryOverlap(unittest.TestCase):
