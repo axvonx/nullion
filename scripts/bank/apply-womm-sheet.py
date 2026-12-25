@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Apply the ticked items of REVIEW-womm.md: Works on my machine, re-picked by the owner (2026-12-24).
+"""Apply the ticked items of design/womm/krillion-repick-2026-12-08.md: Works on my machine, re-picked by the owner (2026-12-24).
 
   python3 -I scripts/bank/apply-womm-sheet.py [--dry-run]
 
@@ -22,7 +22,7 @@ REPO = HERE.parent.parent
 sys.path.insert(0, str(HERE))
 import bankedit as BE  # noqa: E402  # pyright: ignore[reportMissingImports]
 
-SHEET = REPO / "REVIEW-womm.md"
+SHEET = REPO / "design/womm/krillion-repick-2026-12-08.md"
 WOMM, NPE = "Works on my machine", "Null pointer exception"
 
 

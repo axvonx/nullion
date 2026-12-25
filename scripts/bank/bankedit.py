@@ -350,7 +350,7 @@ def check(before: str, after: str, path: pathlib.Path, owner: bool = False, appr
     `noted`: picks the owner asked to get their missing quip (owner, 2026-12-14: every pick has one): with owner=True,
     each named line in Bit Flip or Works on my machine that had no note may gain exactly one, directly under it; a
     `noted` edit is nothing but those note lines (removed, it is the file as it was).
-    `quipped`: answers the owner gave a new quip (REVIEW-womm.md, 2026-12-24): with owner=True, each named line, a pick
+    `quipped`: answers the owner gave a new quip (design/womm/krillion-repick-2026-12-08.md, 2026-12-24): with owner=True, each named line, a pick
     after the edit, carries exactly one note, whatever it had before; everything else about the line is still held."""
     b, a = Bank(path, before), Bank(path, after)
     recased = recased or {}
