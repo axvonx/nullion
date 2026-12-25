@@ -45,6 +45,8 @@ To compare phone cameras, give `try.mjs` a file instead of `-`: `[{cam: {...}}, 
 
 10. **From kernel-mm, kernel-sched and kernel-block.** On a surface you add with `dress`, place with `at`, not `px` (that lands on the scene behind). `dress` shows on the phone too. Write six rough spots before the first `days.mjs`. Open a page several times: some faults come and go. `kernel-block.play.js` carries a marked guard for critters drawn up to three times too large when a scene rebuilds its world: copy it if you see that.
 
+11. **From rtl, cmos and litho.** Where the shot looks straight down, lean everybody toward the eye (`rtl.play.js`). Work a ledge's depth out from the camera; the scene's own z may be offset. Ledges are good seats for low props. A critter floating before a post or a screen reads as its face. Beside a strong light seat only dark or open props. Give a long prop one seat, or it runs into its neighbours.
+
 ## What to skip
 
 - `readers.py`: only after the owner has approved the layer.

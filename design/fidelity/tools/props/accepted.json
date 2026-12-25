@@ -199,5 +199,41 @@
     "why": "its own act: the screen folds away and is edge-on for a moment (looked at, 2.6 to 3.3 s); accepted for Ring -1 too"
    }
   }
- }
+ },
+ "microcode": {
+  "scenery": {
+   "l1 coelacanth-microcode": {
+    "most": 13,
+    "why": "its own drawing: the torch that lights the fish from below goes through the floor (measured at r1, 2026-12-25: foot -0.11 to -0.06, body from -0.05, floor 0); the torch's glass and the whole fish are above it. The fix would be in the shared sketch, not in this layer"
+   },
+   "l2 coelacanth-microcode": {
+    "most": 13,
+    "why": "its own drawing: the torch that lights the fish from below goes through the floor (measured at r1, 2026-12-25: foot -0.11 to -0.06, body from -0.05, floor 0); the torch's glass and the whole fish are above it. The fix would be in the shared sketch, not in this layer"
+   },
+   "l3 coelacanth-microcode": {
+    "most": 13,
+    "why": "its own drawing: the torch that lights the fish from below goes through the floor (measured at r1, 2026-12-25: foot -0.11 to -0.06, body from -0.05, floor 0); the torch's glass and the whole fish are above it. The fix would be in the shared sketch, not in this layer"
+   },
+   "r1 coelacanth-microcode": {
+    "most": 13,
+    "why": "its own drawing: the torch that lights the fish from below goes through the floor (measured at r1, 2026-12-25: foot -0.11 to -0.06, body from -0.05, floor 0); the torch's glass and the whole fish are above it. The fix would be in the shared sketch, not in this layer"
+   },
+   "r2 coelacanth-microcode": {
+    "most": 13,
+    "why": "its own drawing: the torch that lights the fish from below goes through the floor (measured at r1, 2026-12-25: foot -0.11 to -0.06, body from -0.05, floor 0); the torch's glass and the whole fish are above it. The fix would be in the shared sketch, not in this layer"
+   },
+   "r3 coelacanth-microcode": {
+    "most": 13,
+    "why": "its own drawing: the torch that lights the fish from below goes through the floor (measured at r1, 2026-12-25: foot -0.11 to -0.06, body from -0.05, floor 0); the torch's glass and the whole fish are above it. The fix would be in the shared sketch, not in this layer"
+   }
+  }
+ },
+ "bandgap": {
+  "vanish": {
+   "li-droplet-litho": {
+    "why": "its own act: the flash bursts the drop, and the next one swells above (looked at, 3 to 4 s)"
+   }
+  }
+ },
+ "litho": {"vanish": {"li-droplet-litho": {"why": "its own act: the flash bursts the drop, and the next one swells above (looked at, 3 to 4.1 s)"}}}
 }
