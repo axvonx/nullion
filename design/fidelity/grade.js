@@ -100,7 +100,7 @@ const SETTLED = { // round 14 queue (2026-12-22): all 34 accepted: the owner's p
   "cmos": { version: "cmos/z3t", shot: 1, mark: "accept", grade: null },
   "litho": { version: "litho/z5-3t", shot: 0, mark: "accept", grade: null },
   "bandgap": { version: "bandgap/y3t", shot: 5, mark: "accept", grade: null },
-  "landauer": { version: "landauer/z5-3t", shot: 0, mark: "accept", grade: null },
+  "landauer": { version: "landauer/z6-3t", shot: 0, mark: "accept", grade: null },
 };
 window.SP_CHOICES = SETTLED; // the checker reads the owner's choices
 const REC_WORD = (layer) => (SETTLED[layer]?.grade ? 'your choice' : 'recommended');

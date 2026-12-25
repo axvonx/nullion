@@ -1,6 +1,6 @@
 // peek.mjs <looks> <what>: seven = the row at the menu's size (earned, locked) and twice as large; earn = steps of being earned; six = the menu's six
 import { open } from '/Users/axvon/nullion/.lavish/fidelity/dive/cdp.mjs'; import fs from 'node:fs';
-const D='/Users/axvon/nullion/.lavish/achievements/3d/out/', which=(process.argv[2]??'h1,h2,h3,d,g').split(','), modes=(process.argv[3]??'seven').split(',');
+const D='/Users/axvon/nullion/.lavish/achievements/3d/out/', which=(process.argv[2]??'g2,h1,h2,h3,d,g').split(','), modes=(process.argv[3]??'seven').split(',');
 const b=await open(D+'test.html',true);
 if(b.errs.length)console.log(b.errs.slice(0,3));
 try{ const grab=async(n,z=1)=>{const u=await b.ev(`(()=>{const c=document.querySelector('canvas'),k=document.createElement('canvas');k.width=c.width*${z};k.height=c.height*${z};const g=k.getContext('2d');g.imageSmoothingEnabled=false;g.fillStyle='#14121b';g.fillRect(0,0,9999,9999);g.drawImage(c,0,0,k.width,k.height);return k.toDataURL()})()`);fs.writeFileSync(D+n,Buffer.from(u.split(',')[1],'base64'));};

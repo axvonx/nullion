@@ -1,5 +1,27 @@
 # Achievements: references and takes
 
+## G2, G with real light
+
+The owner (2026-12-25), on the hybrids: "ah, by the hybridization, I think we should tilt more towards the direction of G. put it on a chip, in the background with the PCB, and just apply those color changes to it with the rainbow circling around it. no more framing or anything, the cursor stays the same (just like G before, literally just pull up G and make these modifications to it and add one extra sample on this page for it) and just make it G but with the colors lighting up along the edges and glowing"
+
+Then, on the first G2 (`archive/round-4/`, a painted glow): "I see it now, but the rainbow outline is a little bit large and obscures the pins somewhat, slim it down a bit. By glow i had meant a literal glow that reflects and bounces off surfaces and actually provides lighting, you can use threejs if not already"
+
+No new thumbnails: the owner fixed the design. No new pictures were looked up; the light takes are from memory.
+
+| Take | Seen in | Rule | Applied | Landed |
+|---|---|---|---|---|
+| L1 The strip is thin, the light is wide | light strips behind a desk, from memory | The source is a line; what it falls on is the show | a strip about one game pixel wide on the chip's rim, inside the pins | yes |
+| L2 Metal and lacquer answer | the same | Metal takes a coloured highlight, lacquer a pool with a sheen | pins, pads and wires as metal, the board as lacquer | yes; the strip's own mirror image in the board is too faint to pick out |
+
+How: `edge()` in `3d/src/rim.js` sets three.js point lights along the strip, each in its segment's colour, falling off with distance. The kit matches every pixel to its thing's own few colours, so red on the green board came out green: `lampLight()` in `3d/src/stage.js` draws what the lamps light a second time, in one small shader with the same sums as three.js's standard material (metal, lacquer, falling off with distance), and adds it to the kit's picture in nine dithered steps. three.js's own material gave the same picture but took a second to compile and twice as long a frame.
+
+Not real:
+- The bounce. three.js has none, so each lamp has a second, weaker one low outside the pins, in the segment's own colour (not mixed with the board's).
+- Shadows. The lamps cast none, so their light passes through the chip.
+- The board's lacquer is paler to the lamps than its paint is; true green hardly answers red light.
+
+The room's own light is about a fifth lower than in G, in all seven tiers. `archive/round-3/` is the page before G2.
+
 ## The hybrid of D and G
 
 The owner's answer to round two (2026-12-25): "can we actually hybridize D and G? I'm thinking we can use the frame around the cursor to be like a bottom to top filled up stack of colors, starting off empty for the first two. And by the frame around the cursor I mean like a background thinner layer/glow behind the main outline right now, and lighting up in segments from bottom to top until the bit flip rarity is painted in a rainbow of light. Try that."

@@ -1,0 +1,4 @@
+// speed.mjs: how long one picture of the menu's six takes to draw, G against G2 (the first one compiles)
+import { open } from '/Users/axvon/nullion/.lavish/fidelity/dive/cdp.mjs';
+const b=await open('/Users/axvon/nullion/.lavish/achievements/3d/out/test.html',true);
+try{ for(const d of ['g','g2']) console.log(d,await b.ev(`(()=>{const a=performance.now();show('${d}',{labels:true},600,ACH.tall('${d}',600),3,2,Array(6).fill(9));const f=performance.now()-a,l=[];for(let i=0;i<60;i++){const s=performance.now();again(2+i/30,Array(6).fill(9));l.push(performance.now()-s)}l.sort((x,y)=>x-y);return 'first '+f.toFixed(0)+' ms, middle '+l[30].toFixed(1)+', slowest '+l[59].toFixed(1)})()`)); console.log(await b.ev(`(()=>{const g=document.createElement('canvas').getContext('webgl2'),e=g.getExtension('WEBGL_debug_renderer_info');return g.getParameter(e.UNMASKED_RENDERER_WEBGL)})()`)); console.log('errors',b.errs.slice(0,3)); } finally{ await b.close(); }

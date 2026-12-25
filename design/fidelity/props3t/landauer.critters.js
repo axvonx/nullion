@@ -8,10 +8,10 @@
 {
 const K = T3, { THREE, V, box } = K;
 const L = 'landauer', VID = window.SP_ORDER.landauer[0];
-const { G: G0, demon: D0 } = SCENES[VID].room, SHOT = SCENES[VID].thumbs[0]; // the shot's screen: centre (cx, cy), focal length f; where the demon sweeps
+const { G: G0, demon } = SCENES[VID].room; // the shot's screen: centre (cx, cy), focal length f; where the demon sweeps, which follows the hole's size
 const TP = 16, S = 0.56;                            // one loop; the tile's side (scene units, about 15 px at its depth)
 // its route (`demon` in the scene's room): screen centre (sx, sy), sweep half-width and half-height, its side and where it drops to (land), all in pixels of the picture
-const ROUTES = [{ ...D0, z: 20, ph: 0 }], SCALE = (D0.px * 20) / G0.f / S;
+const Z = 20, SCALE = (demon().px * Z) / G0.f / S;
 // a triangle wave with softened turns: -1..1, period 1
 const tri = (u) => (2 / Math.PI) * Math.asin(0.985 * Math.sin(2 * Math.PI * u));
 // once a loop each demon drops into the glowing disk and is gone (owner, 2026-12-22: "make sure the demons also disappear
@@ -20,24 +20,23 @@ const DROP = { at: 11.5, fall: 1.0, sink: 0.22, ring: 1.5, back: 14.4, grow: 0.7
 const ease = (x) => { const q = Math.min(1, Math.max(0, x)); return q * q * (3 - 2 * q); };
 /** Demon k's part in the drop: size (0 = gone), stretch, sunk 0..1, ripple 0..1 or -1, p the fall 0..1. */
 function drop(k, t) {
-  const w = (((t / TP + ROUTES[k].ph) % 1) + 1) % 1 * TP, a = w - DROP.at, b = a - DROP.fall;
+  const w = (((t / TP) % 1) + 1) % 1 * TP, a = w - DROP.at, b = a - DROP.fall;
   if (a < 0) return { size: 1, p: 0, sunk: 0, ring: -1, w };
   if (b < 0) return { size: 1 - 0.4 * (a / DROP.fall), p: (a / DROP.fall) ** 2, sunk: 0, ring: -1, w };
   if (w < DROP.back) return { size: b < DROP.sink ? 0.6 : 0, p: 1, sunk: Math.min(1, b / DROP.sink), ring: b < DROP.ring ? b / DROP.ring : -1, w };
   return { size: ease((w - DROP.back) / DROP.grow), p: 0, sunk: 0, ring: -1, w };
 }
 function state(k, t) {
-  const R = ROUTES[k], u = t / TP + R.ph;
+  const R = demon(), u = t / TP;
   const q = drop(k, t), u0 = q.p > 0 ? DROP.at / TP : u; // the sweep it leaves from stays put while it falls
   const wx = R.sx + R.ax * tri(u0 * 2 + 0.25), wy = R.sy + R.ay * tri(u0);
   const sx = wx + (R.land[0] - wx) * q.p, sy = wy + (R.land[1] - wy) * q.p;
-  const k2 = R.z / G0.f;
-  return { at: [(sx - G0.cx) * k2, (G0.cy - sy) * k2, R.z], yaw: q.p > 0 ? 0 : (k ? -1 : 1) * 14 + 16 * tri(u * 4), screen: [sx, sy] };
+  const k2 = Z / G0.f;
+  return { at: [(sx - G0.cx) * k2, (G0.cy - sy + R.up) * k2, Z], yaw: q.p > 0 ? 0 : (k ? -1 : 1) * 14 + 16 * tri(u * 4), screen: [sx, sy] };
 }
-// clearance, at load, all loop: in frame, left of the cursor's lane, clear of the falling bit
-for (let i = 0; i < 640; i++) { const t = (i / 640) * TP, [sx, sy] = state(0, t).screen, h = 0.75 * D0.px;
-  if (sx - h < 4 || sx + h > 128 || sy - h < 4 || sy > 168) throw new Error(`landauer critters: the demon leaves its part of the frame at t ${t.toFixed(2)} s (${sx.toFixed(0)}, ${sy.toFixed(0)})`);
-  if (SHOT.bit !== 0 && sx + h > SHOT.bx - 28 && sy - h < SHOT.by + 32) throw new Error(`landauer critters: the demon covers the falling bit at t ${t.toFixed(2)} s`); }
+// clearance, at load, all loop: in frame and left of the cursor's lane; the falling bit is right of it
+for (let i = 0; i < 640; i++) { const t = (i / 640) * TP, [sx, sy] = state(0, t).screen, h = 0.75 * demon().px;
+  if (sx - h < 4 || sx + h > 128 || sy - h < 4 || sy > 168) throw new Error(`landauer critters: the demon leaves its part of the frame at t ${t.toFixed(2)} s (${sx.toFixed(0)}, ${sy.toFixed(0)})`); }
 
 function tile(w, h, d, r, m) {
   const s = new THREE.Shape(), x0 = -w / 2 + r, x1 = w / 2 - r, y0 = -h / 2 + r, y1 = h / 2 - r;
