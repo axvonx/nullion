@@ -4,21 +4,14 @@
 // a white digit on its face that flips twice a second between a solid bar (1) and a hollow ring with a dark heart (0).
 // Nothing else is added to the tile: no eyes, no limbs. The abyss palette has no grey, so the tile is its blue-to-cyan steps and the
 // digit its ice white. Motion, as the game's Float: slow, rigid, metronomic sweeps, never landing, turning a little on a
-// beat. Two are out, as the game's count: one in the black water left of the disk, one to the right of it, well nearer
-// the eye than the hole (so they never meet the disk, the chain or the falling bit), sweeping opposite ways.
+// beat. One is out (two, as in the game's own count, until the owner asked for a much quieter room, 2026-12-25): it sweeps in the hole's own black, left of the cursor's lane and clear of the falling bit.
 {
 const K = T3, { THREE, V, box } = K;
-const L = 'landauer', VID = 'landauer/z4-3t';
-const SC = SCENES[VID], LIB = SCENES['landauer/x3d']?.lib;
-if (!SC || !LIB) throw new Error('landauer critters: needs landauer/z4-3t and landauer/x3d');
-const G0 = LIB.frameOf(SC.thumbs[SC.pick]);        // the picked shot's screen: centre (cx, cy), focal length f
+const L = 'landauer', VID = window.SP_ORDER.landauer[0];
+const { G: G0, demon: D0 } = SCENES[VID].room, SHOT = SCENES[VID].thumbs[0]; // the shot's screen: centre (cx, cy), focal length f; where the demon sweeps
 const TP = 16, S = 0.56;                            // one loop; the tile's side (scene units, about 15 px at its depth)
-// each route: screen centre (sx, sy), sweep half-width and half-height (px), depth (scene z, its distance from the eye),
-// and its place in the beat
-const ROUTES = [
-  { sx: 34, sy: 82, ax: 9, ay: 34, z: 20, ph: 0, land: [66, 104] },
-  { sx: 269, sy: 80, ax: 10, ay: 30, z: 21, ph: 0.5, land: [234, 104] },
-];
+// its route (`demon` in the scene's room): screen centre (sx, sy), sweep half-width and half-height, its side and where it drops to (land), all in pixels of the picture
+const ROUTES = [{ ...D0, z: 20, ph: 0 }], SCALE = (D0.px * 20) / G0.f / S;
 // a triangle wave with softened turns: -1..1, period 1
 const tri = (u) => (2 / Math.PI) * Math.asin(0.985 * Math.sin(2 * Math.PI * u));
 // once a loop each demon drops into the glowing disk and is gone (owner, 2026-12-22: "make sure the demons also disappear
@@ -41,17 +34,10 @@ function state(k, t) {
   const k2 = R.z / G0.f;
   return { at: [(sx - G0.cx) * k2, (G0.cy - sy) * k2, R.z], yaw: q.p > 0 ? 0 : (k ? -1 : 1) * 14 + 16 * tri(u * 4), screen: [sx, sy] };
 }
-// clearance, at load: in frame all loop, clear of the title stone (rows from 140), of the falling bit (above y 56 and
-// between x 188 and 244) and of each other
-for (let i = 0; i < 640; i++) {
-  const t = (i / 640) * TP, p = [0, 1].map((k) => state(k, t));
-  p.forEach((s, k) => {
-    const [sx, sy] = s.screen, half = (0.75 * S * G0.f) / ROUTES[k].z;
-    if (sx - half < 4 || sx + half > 296 || sy - half < 4 || sy + half > 140) throw new Error(`landauer critters: demon ${k} leaves the clear part of the frame at t ${t.toFixed(2)} s (${sx.toFixed(0)}, ${sy.toFixed(0)})`);
-    if (sx + half > 188 && sx - half < 244 && sy - half < 56) throw new Error(`landauer critters: demon ${k} covers the falling bit at t ${t.toFixed(2)} s`);
-  });
-  if (Math.hypot(...p[0].at.map((v, j) => v - p[1].at[j])) < 2 * S) throw new Error(`landauer critters: the demons meet at t ${t.toFixed(2)} s`);
-}
+// clearance, at load, all loop: in frame, left of the cursor's lane, clear of the falling bit
+for (let i = 0; i < 640; i++) { const t = (i / 640) * TP, [sx, sy] = state(0, t).screen, h = 0.75 * D0.px;
+  if (sx - h < 4 || sx + h > 128 || sy - h < 4 || sy > 168) throw new Error(`landauer critters: the demon leaves its part of the frame at t ${t.toFixed(2)} s (${sx.toFixed(0)}, ${sy.toFixed(0)})`);
+  if (SHOT.bit !== 0 && sx + h > SHOT.bx - 28 && sy - h < SHOT.by + 32) throw new Error(`landauer critters: the demon covers the falling bit at t ${t.toFixed(2)} s`); }
 
 function tile(w, h, d, r, m) {
   const s = new THREE.Shape(), x0 = -w / 2 + r, x1 = w / 2 - r, y0 = -h / 2 + r, y1 = h / 2 - r;
@@ -60,10 +46,10 @@ function tile(w, h, d, r, m) {
   g.translate(0, 0, -(d - 2 * r) / 2);
   return new THREE.Mesh(g, m);
 }
-P3.def('crit-demon', { layer: L, name: 'Maxwell demon', game: 'Maxwell Demon', mount: 'roam', count: 2,
+P3.def('crit-demon', { layer: L, name: 'Maxwell demon', game: 'Maxwell Demon', mount: 'roam', count: 1,
   how: 'A small floating tile of cold blue with a white digit raised on both faces, flipping twice a second between a solid 1 and a hollow 0; it sweeps the black water in slow, even strokes, then drops into the glowing disk with a splash and is gone, and grows back a moment later.',
   build: ({ M, k }) => {
-    const face = M('critter', { colour: '#4ca8d6', fill: 0.45 }), edge = M('critter', { colour: '#2d5a94', fill: 0.55 });
+    const face = M('critter', { colour: '#3a7ca8', fill: 0.3 }), edge = M('critter', { colour: '#2d5a94', fill: 0.55 });
     const white = M('critter', { colour: '#e6f8ff', emissive: '#e6f8ff' }), ink = M('critter', { colour: '#03040a', fill: 0 });
     const g = new THREE.Group(), D = 0.22;
     g.add(tile(S, S, D, 0.05, face));
@@ -97,7 +83,5 @@ P3.def('crit-demon', { layer: L, name: 'Maxwell demon', game: 'Maxwell Demon', m
     } };
   } });
 
-const LABEL = ['the black water left of the disk, sweeping up and down', 'the black water right of the disk, the other way'];
-P3.seat(VID, [0, 1].map((k) => ({ id: 'crit' + k, mount: 'roam', label: LABEL[k], only: ['crit-demon'],
-  path: (t) => { const s = state(k, t); return { at: s.at, yaw: s.yaw }; } })));
+P3.seat(VID, [{ id: 'crit0', mount: 'roam', label: "before the hole's black, sweeping up and down", only: ['crit-demon'], scale: SCALE, path: (t) => { const s = state(0, t); return { at: s.at, yaw: s.yaw }; } }]);
 }

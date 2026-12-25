@@ -18,7 +18,7 @@ const PAIRS = {
     } },
 };
 P3C.layer('smram', { vid: VID, title: 'SMRAM', solo: 'l2', glow: 0.72, floor: 0.012, critters: window.SP_ROSTER['smram'], pairs: PAIRS, still: {}, mine: { 'crit-smram': { day: ['crit0'] } }, // one core sweeps to and fro in the air before the door and needs no floor (the other one hung in front of the ship's bell)
-  tone: { ramp: ['#120e08', '#8e7a5e', '#f0e6d2'], keep: 0.68 }, // one brown all through: a drawing keeps two thirds of its own hue
+  tone: { ramp: ['#120e08', '#8e7a5e', '#f0e6d2'], keep: 0.68, keepOf: { 'picture-over-safe-smram': 0.85, 'sixteen-again-smram': 0.85 } }, // one brown all through: a drawing keeps two thirds of its own hue
   size: { 'peek-chest-smram': 0.95, 'space-goose-smram': 0.95 },
   spots: [
     { id: 'l1', px: [25, 160], w: 36, h: 28 }, { id: 'l2', px: [80, 153], floor: 0.03, w: 34, h: 27 }, { id: 'l3', px: [111, 167], w: 31, h: 27 },

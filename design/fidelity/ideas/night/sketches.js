@@ -343,7 +343,7 @@ function teeth() {
 }
 sketch('eight-teeth-bytecode', teeth, 0.98, 0.62, 0, 3.2);
 
-// ================= Bytecode: CA FE BA BE, the first four bytes of every Java class file
+// ================= Bytecode: CA FE BA BE, the first four bytes of every Java class file. The bytes stand in two rows: in one row (as first drawn) a letter's stroke was thinner than a pixel in the room; and each is dark on its own puff of steam, or the room's outline takes the strokes
 function babe() {
   const G = new THREE.Group(), K = grp(G), Bd = grp(K, 0, 0.12, 0); const cup = add(Bd, new THREE.CylinderGeometry(0.46, 0.38, 0.72, 28), '#fff3de', 0, 0.46, 0); const lip = add(Bd, new THREE.TorusGeometry(0.44, 0.045, 8, 28), '#fff3de', 0, 0.82, 0); lip.rotation.x = PI / 2; cyl(Bd, '#6b3a1e', 0.42, 0.03, 0, 0.815, 0); const hd = add(Bd, new THREE.TorusGeometry(0.2, 0.06, 8, 20, PI), '#fff3de', -0.42, 0.52, 0); hd.rotation.z = PI / 2;
   // the nappy and its pin
@@ -352,13 +352,13 @@ function babe() {
   const D = grp(Bd, 0, 0.42, 0.45); cyl(D, '#ff6f8f', 0.13, 0.05, 0, 0, 0, 'z'); const rg = add(D, new THREE.TorusGeometry(0.075, 0.024, 8, 16), '#ffe14a', 0, -0.06, 0.06); ball(D, '#ffe14a', 0.045, 0, 0, 0.05);
   const curl = tube(Bd, '#fff3de', [[0, 0.82, 0], [0.02, 0.92, 0.02], [0.1, 0.97, 0.02], [0.12, 0.9, 0.02], [0.07, 0.88, 0.02]], 0.035);
   const arms = [-1, 1].map(() => link(Bd, '#ffd9b0', 0.055)), hands = [-1, 1].map(() => ball(Bd, '#ffd9b0', 0.09, 0, 0, 0));
-  const Fc = face(G, 0, 1.52, 0), W = ['CA', 'FE', 'BA', 'BE'].map((s, i) => { const g = free(grp(Fc)); txt(g, ['#ffd98a', '#ffd98a', '#9fe0ff', '#9fe0ff'][i], s, 0.052, 0, 0, 0); return g; }), st = [...Array(4)].map(() => free(ball(G, '#efe9d6', 0.09, 0, 0, 0)));
+  const Fc = face(G, 0, 1.7, 0), W = ['CA', 'FE', 'BA', 'BE'].map((s, i) => { const g = free(grp(Fc)), c = ['#fff0c4', '#fff0c4', '#cfeeff', '#cfeeff'][i]; glow(bx(g, c, 0.8, 0.5, 0.02, 0, 0, -0.045), c); glow(bx(g, c, 0.62, 0.62, 0.02, 0, 0, -0.045), c); txt(g, ['#7a3c10', '#7a3c10', '#174a8c', '#174a8c'][i], s, 0.088, 0, 0, 0); return g; }), st = [...Array(4)].map(() => free(ball(G, '#efe9d6', 0.09, 0, 0, 0)));
   return { G, tick(u) {
     const b = u * 5, w = floor(b), k = mod(b, 1), suck = w < 4 ? bump(k, 0.05, 0.6) : 0; D.position.z = 0.45 - 0.05 * suck; D.scale.setScalar(1 - 0.12 * suck); rg.rotation.x = -0.5 * suck;
     Bd.scale.set(1 + 0.035 * suck, 1 - 0.045 * suck, 1 + 0.035 * suck); K.rotation.z = 0.05 * sin(u * TAU * 2);
-    W.forEach((g, i) => { const t = (b - i - 0.25) / 0.4, a = S(0, 1, t), out = S(0.9, 0.99, u); g.position.set(L(0, (i - 1.5) * 0.53, a), L(-0.45, 0, a) + 0.03 * sin(u * TAU * 3 + i) + 0.12 * out, 0); vis(g, S(0, 0.5, t) * (1 - out)); });
+    W.forEach((g, i) => { const t = (b - i - 0.25) / 0.4, a = S(0, 1, t), out = S(0.9, 0.99, u); g.position.set(L(0, (i % 2 - 0.5) * 0.8, a), L(-0.45, i < 2 ? 0.3 : -0.3, a) + 0.02 * sin(u * TAU * 3 + i) + 0.12 * out, 0); vis(g, S(0, 0.5, t) * (1 - out)); });
     legs.forEach((g, i) => { g.rotation.x = -0.25 * max(0, sin(u * TAU * 5 + i * PI)); g.rotation.y = (i ? 1 : -1) * 0.25; }); hands.forEach((h, i) => { const s = i ? 1 : -1, wv = sin(u * TAU * 5 + i * PI); h.position.set(s * 0.6, 0.5 + 0.13 * wv, 0.14); place(arms[i], [s * 0.41, 0.42, 0.08], [s * 0.6, 0.5 + 0.13 * wv, 0.14]); });
     E.forEach(({ e }) => { e.scale.y = blink(u, 0.44, 0.94); }); look(E, 0.0, 0.7 * env(u, 0.05, 0.12, 0.84, 0.92)); st.forEach((o, i) => { const q = mod(u * 3 + i / 4, 1); o.position.set((i % 2 ? 0.15 : -0.13) + 0.06 * sin(q * 6 + i), 1.0 + 0.3 * q, -0.1); vis(o, 0.8 * S(0, 0.2, q) * (1 - S(0.5, 1, q))); });
   } };
 }
-sketch('cafe-babe-bytecode', babe, 1.08, 0.86, 0, 4);
+sketch('cafe-babe-bytecode', babe, 1.22, 1.02, 0, 4);

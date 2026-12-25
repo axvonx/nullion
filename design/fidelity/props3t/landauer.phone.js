@@ -1,8 +1,16 @@
-// The upright phone's shot of the black hole (see phone.js for the words used here): the approved standpoint, direction and lens: the shadow and the brightest of the disk fill the width, the whole name stands below at its
-// full size; two instruments hang in the black above, and two broad steps of the same dressed stone (landauer.play.js) lead down in front as the stage.
+// The upright phone's shot of the black hole (see phone.js for the words used here): the same eye and lens, so the hole is as large as on the wide picture and runs out of a narrow one all the more. The approved picture's rock lies outside
+// this one, so the shot brings a piece of its own, low at the left, under the hole and above the answer box. Which numbers go with which version of the scene: `V`.
+{
+const VID = window.SP_ORDER.landauer[0], ROOM = SCENES[VID].room, f = ROOM.G.f, V = {
+  'landauer/z5-3t': { vy: 95, y: 262, rock: { x0: -40, x1: 86, deep: 26 }, seats: [13, 38, 63], w: 23, h: 21, prop: 22 },
+  'landauer/z6-3t': { vy: 118, y: 236, rock: { x0: 8, x1: 82, deep: 16, tip: [1, 1], needle: true, d: 1.2 }, seats: [24, 44, 64], w: 19, h: 17, prop: 18 },
+  'landauer/z7-3t': { vy: 200, y: 150, rock: { x0: 38, x1: 78, deep: 8, tip: [1, 1], d: 1 }, seats: [58], w: 26, h: 22, prop: 20 } }[VID];
+if (!V) throw new Error(`landauer: the phone has no shot of ${VID}`);
+const at = (x) => [((x - 97) * 20.7) / f, ((V.vy - V.y) * 20) / f, 20.7], q = 20.7 / f, spot = (id, k) => ({ id, at: at(V.seats[k]), room: [V.w * q, V.h * q * 1.1, 1.2], w: V.w, h: V.h });
 P3PHONE.views.landauer = {
-  cam: { ex: 0, eye: 0, ez: 0, f: 560, vx: 97, vy: 132 },
-  dress: (kit) => P3C.dressedStone([[-10, 205, 239, 13.0, 14.4], [-10, 205, 279, 10.9, 12.3]], 97, 132)(kit),
-  spots: [{ id: 'l1', at: [-1.346, -2.4839, 13.70], room: [1.6, 1.4, 1.2], w: 46, h: 32 }, { id: 'r1', at: [1.346, -2.4839, 13.70], room: [1.6, 1.4, 1.2], w: 46, h: 32 }, { id: 'l2', at: [-1.056, -2.8613, 11.60], room: [1.6, 1.4, 1.2], w: 48, h: 34 }, { id: 'r2', at: [1.056, -2.8613, 11.60], room: [1.6, 1.4, 1.2], w: 48, h: 34 }],
-  seats: { west: { at: [-2.925, 6.546, 26], scale: 1 }, east: { at: [2.368, 6.546, 26], scale: 1 } },
+  cam: { ex: 0, eye: 0, ez: 0, f, vx: 97, vy: V.vy },
+  dress: ({ PAL }) => SCENES['landauer/z5-3t'].lib.rock(PAL, { f, cx: 97, cy: V.vy }, { y: V.y, ...V.rock }),
+  spots: V.seats.map((_, k) => spot(['l1', 'l2', 'l3'][k], k)), mine: ['crit-demon'],
+  seats: ROOM.prop ? { rock: { at: at(V.seats.at(-1)), scale: (V.prop * q) / 2.2 } } : {},
 };
+}

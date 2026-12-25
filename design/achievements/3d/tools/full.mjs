@@ -1,0 +1,6 @@
+// full.mjs: the whole page and round one's, as pictures
+import { open } from './cdp.mjs'; import fs from 'node:fs';
+const R='/Users/axvon/nullion/.lavish/achievements/',b=await open(R+'3d/out/test.html',true),w=(m)=>new Promise(r=>setTimeout(r,m));
+try{ for(const [n,p,W] of [['full','index.html',1340],['old','archive/round-2/index.html',1340]]){ await b.send('Emulation.setDeviceMetricsOverride',{width:W,height:900,deviceScaleFactor:1,mobile:W<500}); await b.send('Page.navigate',{url:'file://'+R+p}); await w(3500); await b.ev(`document.querySelectorAll('img').forEach(i=>i.loading='eager')`); await w(1500);
+ console.log(n,await b.ev(`JSON.stringify([document.documentElement.scrollWidth-innerWidth,[...document.images].filter(i=>!i.naturalWidth).map(i=>i.src),[...document.querySelectorAll('video')].map(v=>v.error?.message??v.readyState)])`)); const H=await b.ev('document.body.scrollHeight'); await b.send('Emulation.setDeviceMetricsOverride',{width:W,height:Math.min(H,9000),deviceScaleFactor:1,mobile:W<500}); await w(1500); const r=await b.send('Page.captureScreenshot',{format:'png'}); fs.writeFileSync(R+`3d/out/${n}.png`,Buffer.from(r.result.data,'base64')); }
+ console.log('errors',b.errs.slice(0,3)); } finally{ await b.close(); }

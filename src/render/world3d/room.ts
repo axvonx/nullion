@@ -326,6 +326,11 @@ export class Room {
     this.seen = out.filter((s) => s.y < h && s.x < w && s.x + s.w > 0 && s.y + s.h > 0);
   }
 
+  /** From which row on there is a floor picture for a view `w` x `h`; none: undefined. */
+  belowFrom(w: number, h: number): number | undefined {
+    return this.below && this.below.pic.width === w && this.below.pic.height === h ? this.below.top : undefined;
+  }
+
   /** Get the floor under the bottom view ready. */
   drawBelow(w: number, h: number, top: number, n: Nudge) {
     this.below ??= { pic: document.createElement('canvas'), top };

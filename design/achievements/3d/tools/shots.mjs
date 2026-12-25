@@ -1,6 +1,6 @@
 // The menu at its real size on both screens (mixed, all locked, all earned), over the real game.
 import { open } from '/Users/axvon/nullion/.lavish/fidelity/dive/cdp.mjs'; import fs from 'node:fs';
-const D='/Users/axvon/nullion/.lavish/achievements/3d/out/'; const only=process.argv[2]??'abc';
+const D='/Users/axvon/nullion/.lavish/achievements/3d/out/'; const only=(process.argv[2]??'h1,h2,h3,d,g').split(',');
 const b=await open(D+'menu.html',true), w=(m)=>new Promise(r=>setTimeout(r,m)); const snap=async(n)=>{const r=await b.send('Page.captureScreenshot',{format:'png'});fs.writeFileSync(D+n,Buffer.from(r.result.data,'base64'));};
 try{ for(const [n,W,H] of [['wide',1440,900],['tall',390,844]]){ await b.send('Emulation.setDeviceMetricsOverride',{width:W,height:H,deviceScaleFactor:1,mobile:W<500});
  if(!fs.existsSync(D+`game-${n}.png`)){ await b.send('Page.navigate',{url:'http://localhost:5199/?noviewer'}); await w(6000); await b.ev(`document.head.insertAdjacentHTML('beforeend','<style>[class*=dbg]{display:none!important}</style>')`); await w(300); await snap(`game-${n}.png`);}

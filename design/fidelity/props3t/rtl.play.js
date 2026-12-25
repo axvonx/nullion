@@ -24,7 +24,7 @@ P3.choose = (a) => {
   return show;
 };
 P3C.layer('rtl', { vid: VID, title: 'Logic gates', solo: 'l3', glow: 0.8, gain: 1.25, floor: 0, critters: window.SP_ROSTER['rtl'], pairs: PAIRS, still: {}, mine: { 'crit-rtl': { day: ['r-top-right'] } },
-  tone: { ramp: ['#040c18', '#2c78b4', '#e4f8ff'], keep: 0.62 }, size: { 'tick-striders-rtl': 0.8 },
+  tone: { ramp: ['#040c18', '#2c78b4', '#e4f8ff'], keep: 0.62, keepOf: { 'two-ended-wire-rtl': 1, 'either-not-both-rtl': 0.8 } }, size: { 'tick-striders-rtl': 0.8 },
   spots: [ // three on the open rock at the left, two between the channel and the basin, one right of the basin's inlet; the cursor's lane is x 128 to 172
     { id: 'l1', px: [27, 137], w: 38, h: 28 }, { id: 'l2', px: [78, 137], w: 38, h: 28 }, { id: 'l3', px: [50, 163], w: 42, h: 30 },
     { id: 'r1', px: [212, 106], w: 34, h: 28 }, { id: 'r2', px: [212, 161], w: 36, h: 30 }, { id: 'r3', px: [277, 110], w: 28, h: 28 } ] });

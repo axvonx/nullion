@@ -25,5 +25,4 @@ if (probe) { const js = await pack(`${D}/src/probe.js`); fs.writeFileSync(`${D}/
 const js = await pack(`${D}/src/app.js`); fs.writeFileSync(`${D}/out/ach.js`, js); console.log('built', (js.length / 1024) | 0, 'KB');
 const f64 = (p) => fs.readFileSync('/Users/axvon/nullion/node_modules/@fontsource/' + p).toString('base64'), safe = js.replaceAll('</script', '<\\/script');
 const fill = (p) => fs.readFileSync(p, 'utf8').replace('/*SK*/', () => f64('silkscreen/files/silkscreen-latin-400-normal.woff2')).replace('/*VT*/', () => f64('vt323/files/vt323-latin-400-normal.woff2')).replace('/*REFS*/', () => fs.readFileSync(`${D}/refs/refs.json`, 'utf8')).replace('/*JS*/', () => safe);
-fs.writeFileSync(`${D}/out/menu.html`, fill(`${D}/src/menu.html`)); if (fs.existsSync(`${D}/src/index.html`)) fs.writeFileSync(`${D}/../index.html`, fill(`${D}/src/index.html`));
-fs.writeFileSync(`${D}/out/sheet.html`, fill(`${D}/src/sheet.html`));
+fs.writeFileSync(`${D}/out/menu.html`, fill(`${D}/src/menu.html`)); if (fs.existsSync(`${D}/src/index.html`)) fs.writeFileSync(`${D}/../next.html`, fill(`${D}/src/index.html`));
