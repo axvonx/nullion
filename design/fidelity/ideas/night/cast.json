@@ -1,0 +1,274 @@
+[
+ {
+  "id": "self-button-me-minix-user",
+  "layer": "me-minix-user",
+  "name": "The remote power button",
+  "rarity": "common",
+  "line": "A signal arrives, and the sleeping machine's own hand switches it on; the next signal switches it off again.",
+  "means": "Remote power control (part of Intel AMT, which runs here): an administrator far away can switch the computer on or off, even while it is asleep or off.",
+  "source": "inferred from the AMT feature set used by the layer's own props",
+  "small": [
+   37,
+   29
+  ],
+  "at": [
+   0.2733333333333333,
+   0.8058823529411765
+  ]
+ },
+ {
+  "id": "biting-laptop-me-minix-user",
+  "layer": "me-minix-user",
+  "name": "The laptop that bites",
+  "rarity": "rare",
+  "line": "A burglar's glove creeps in, and the laptop snaps shut on its fingers and locks itself.",
+  "means": "Intel Anti-Theft (sold from 2008 to 2015): a stolen laptop could be told to lock itself, and the Management Engine kept it locked even with a new hard disk.",
+  "source": "checked: Intel's IT Peer Network and product briefs",
+  "small": [
+   40,
+   31
+  ],
+  "at": [
+   0.26666666666666666,
+   0.7941176470588235
+  ]
+ },
+ {
+  "id": "own-rails-jit",
+  "layer": "jit",
+  "name": "The just-in-time train",
+  "rarity": "uncommon",
+  "line": "It lays each piece of rail, still hot, just before its own wheels need it.",
+  "means": "Just-in-time compilation: machine code is made while the program is already running, a moment before it is needed.",
+  "source": "the layer's own definition",
+  "small": [
+   56,
+   37
+  ],
+  "at": [
+   0.5833333333333334,
+   0.7588235294117647
+  ]
+ },
+ {
+  "id": "light-lifter-jit",
+  "layer": "jit",
+  "name": "The strength reducer",
+  "rarity": "common",
+  "line": "It sweats under times eight, swaps it for a shift by three, and holds that up with one hand.",
+  "means": "Strength reduction: a compiler replaces a costly operation with a cheaper one that gives the same answer, such as x << 3 for x * 8.",
+  "source": "standard compiler term",
+  "small": [
+   25,
+   37
+  ],
+  "at": [
+   0.08,
+   0.711764705882353
+  ]
+ },
+ {
+  "id": "too-short-linker",
+  "layer": "linker",
+  "name": "glibc, too short for the ride",
+  "rarity": "common",
+  "line": "Version 2.31 stretches and hops, but the bar is at 2.34.",
+  "means": "version `GLIBC_2.34' not found: a program built on a newer system asks for a newer C library than this machine has, and the dynamic linker refuses to start it.",
+  "source": "the dynamic linker's own error message",
+  "small": [
+   33,
+   37
+  ],
+  "at": [
+   0.7333333333333333,
+   0.7529411764705882
+  ]
+ },
+ {
+  "id": "one-man-band-linker",
+  "layer": "linker",
+  "name": "The static one-man band",
+  "rarity": "uncommon",
+  "line": "A drum that brings its own cymbals, trumpet and stick, and needs nobody else to play.",
+  "means": "Static linking: every library a program uses is copied into the program itself, so it runs without any others.",
+  "source": "standard term",
+  "small": [
+   33,
+   35
+  ],
+  "at": [
+   0.3,
+   0.7705882352941177
+  ]
+ },
+ {
+  "id": "picture-over-safe-smram",
+  "layer": "smram",
+  "name": "The picture over the safe",
+  "rarity": "uncommon",
+  "line": "It looks left and right, swings its picture aside for a turn of the dial, and slams it shut.",
+  "means": "SMRAM behind the screen: the classic hidden memory shares its addresses with the video memory, so ordinary code that looks there finds the picture, and only System Management Mode finds the safe.",
+  "source": "checked: Intel processor datasheets (A0000 to BFFFF)",
+  "small": [
+   43,
+   31
+  ],
+  "at": [
+   0.19333333333333333,
+   0.7352941176470589
+  ]
+ },
+ {
+  "id": "sixteen-again-smram",
+  "layer": "smram",
+  "name": "Sixteen again",
+  "rarity": "rare",
+  "line": "A grown-up 64 walks in and comes out a little 16; on the way back it is grown up again.",
+  "means": "Entering System Management Mode: even a 64-bit processor starts there in an old 16-bit mode, and gets its former state back when it leaves.",
+  "source": "checked: papers on SMM entry",
+  "small": [
+   47,
+   35
+  ],
+  "at": [
+   0.05333333333333334,
+   0.7470588235294118
+  ]
+ },
+ {
+  "id": "every-lever-microcode",
+  "layer": "microcode",
+  "name": "One word, every lever",
+  "rarity": "uncommon",
+  "line": "Four arms throw all four levers in one go, and a new pattern lights up on every beat.",
+  "means": "Control words: each step of microcode is one wide word whose bits set many of the processor's control lines at the same moment.",
+  "source": "standard computer architecture",
+  "small": [
+   35,
+   35
+  ],
+  "at": [
+   0.5866666666666667,
+   0.7529411764705882
+  ]
+ },
+ {
+  "id": "halt-catch-fire-microcode",
+  "layer": "microcode",
+  "name": "Halt and catch fire",
+  "rarity": "legendary",
+  "line": "A chip trots along, stops dead, bursts into flames and waits calmly for it to pass.",
+  "means": "Halt and catch fire: programmers' name for an instruction that stops a processor until it is reset. The Motorola 6800 of 1974 really had one that nobody had documented; the fire is the joke.",
+  "source": "checked: accounts of BYTE magazine, December 1977",
+  "small": [
+   34,
+   33
+  ],
+  "at": [
+   0.15,
+   0.7647058823529411
+  ]
+ },
+ {
+  "id": "either-not-both-rtl",
+  "layer": "rtl",
+  "name": "The XOR lamp",
+  "rarity": "common",
+  "line": "Either hand alone lights it up; both hands together put it out.",
+  "means": "Exclusive or (XOR): a gate that gives 1 when exactly one of its two inputs is 1.",
+  "source": "definition; the drawing's light is worked out by the gate",
+  "small": [
+   40,
+   38
+  ],
+  "at": [
+   0.1,
+   0.7411764705882353
+  ]
+ },
+ {
+  "id": "two-ended-wire-rtl",
+  "layer": "rtl",
+  "name": "The wire with two drivers",
+  "rarity": "uncommon",
+  "line": "One end insists on 1, the other on 0, and the middle glows and smokes.",
+  "means": "Bus contention: two outputs drive the same wire to opposite values, so a large current flows between them and heats the chip.",
+  "source": "standard term",
+  "small": [
+   48,
+   31
+  ],
+  "at": [
+   0.6333333333333333,
+   0.7823529411764706
+  ]
+ },
+ {
+  "id": "wafer-cutter-litho",
+  "layer": "litho",
+  "name": "The dicing saw",
+  "rarity": "common",
+  "line": "It rolls across the wafer and leaves a tray of loose chips behind it.",
+  "means": "Wafer dicing: a finished silicon wafer is sawn along the lines between its chips.",
+  "source": "checked: Wikipedia, Die singulation",
+  "small": [
+   51,
+   35
+  ],
+  "at": [
+   0.7,
+   0.7588235294117647
+  ]
+ },
+ {
+  "id": "hot-ring-litho",
+  "layer": "litho",
+  "name": "The zone refiner",
+  "rarity": "uncommon",
+  "line": "A hot ring walks along the bar and pushes all the dirt to the far end.",
+  "means": "Zone refining: a narrow melted band is moved along a silicon bar, and the impurities stay in the melt and travel with it to the end.",
+  "source": "checked: Wikipedia, Zone melting",
+  "small": [
+   40,
+   33
+  ],
+  "at": [
+   0.16,
+   0.7823529411764706
+  ]
+ },
+ {
+  "id": "eight-teeth-bytecode",
+  "layer": "bytecode",
+  "name": "The byte with eight teeth",
+  "rarity": "common",
+  "line": "It chatters along the program, and its eight teeth show a new set of bits after every bite.",
+  "means": "Bytecode: each instruction's code is one byte, eight bits, and the interpreter works through them one after another.",
+  "source": "the word itself; true of Java's and WebAssembly's opcodes",
+  "small": [
+   37,
+   35
+  ],
+  "at": [
+   0.22,
+   0.7705882352941177
+  ]
+ },
+ {
+  "id": "cafe-babe-bytecode",
+  "layer": "bytecode",
+  "name": "Cafe babe",
+  "rarity": "legendary",
+  "line": "A coffee cup in a nappy sucks its dummy, and its steam spells CA FE BA BE.",
+  "means": "0xCAFEBABE: every compiled Java class file begins with these four bytes, so the virtual machine knows what it is looking at.",
+  "source": "the Java class file format",
+  "small": [
+   44,
+   40
+  ],
+  "at": [
+   0.6333333333333333,
+   0.7411764705882353
+  ]
+ }
+]
