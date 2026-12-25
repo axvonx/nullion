@@ -39,7 +39,9 @@ picked as built; the interrupts room itself takes 20-25 ms a picture wide and ne
 virtual devices (`shadow`) are picked as built; `vmm.js` hides the room's beams through a getter on `visible`, which packing must keep. EPT (`tables`) is picked as built;
 SMRAM (`chest`) is being revised: "Make the ropes … detach and go up again". Being built: me-minix-user, me-minix-kern, microcode, uarch, rtl, cmos, litho, bandgap,
 landauer, application (in `ways-endless/`, so it is not packed). **The `daily-polish` branch (another session) changes the kit, the page and the dive's timing: don't pack
-before it is merged, and copy its sources into the workshop first.** Before pushing the polished
+before it is merged, and copy its sources into the workshop first.** After the merge, copy from `design/fidelity` into the workshop: `page.js`, `build.py`,
+`props3t-{kit,critters,react}.js`, `three/kit.js`, `dive/{finishcheck,begincost,reactshot,safecheck}.mjs`; rebuild, repack (both sides packed `public/world`), then check
+every Endless way again: rooms are now built in steps and shadows are kept between pictures, so look at anything that moves a shadow caster, and at `vmm.js`. Before pushing the polished
 daily: time every way on a quiet Mac (`live.mjs`), target 18 ms a picture.
 
 **Later:** extend the taller rooms and the usual fall to the other daily rooms, filling floors that run thin below the
