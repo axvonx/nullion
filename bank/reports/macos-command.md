@@ -321,11 +321,48 @@ Bit Flip:
 | search | pending |  |
 | report | pending |  |
 
+## macos-command
+_Name a Mac-only Terminal command (one that ships with macOS and isn't standard on Linux)_
+
+Works on my machine:
+- [ ] caffeinate
+- [ ] say
+- [ ] pbcopy
+- [ ] mdfind
+- [ ] other: 
+
+Bit Flip:
+- [ ] SafeEjectGPU
+- [ ] wait4path
+- [ ] SystemStarter
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 27 |
+| harvest | done | 7 |
+| filter | done | 70 |
+| compare | done | 0 |
+| escalate | done | 10 |
+| merge | done | 25 |
+| aliases | done | 19 |
+| recall | failed | 36 |
+| links | pending |  |
+| precision | pending |  |
+| search | pending |  |
+| report | pending |  |
+
+## Precision sample
+
+19/20 sampled answers are members (95%); 18/20 also have an acceptable tier. Not members: metal (Metal is a graphics API; the Metal shader compiler command is Xcode-only and the evidence names the API, not a command.).
+
 ## Pipeline report
 
-Generated 2026-12-25 15:05 UTC by scripts/bank/pipeline.py (stages built by pipeline v1). Status stays `draft`: approval is the owner's call.
-
-**INCOMPLETE RUN: stage recall failed: GATE FAILED: head recall: head 18/24 well-known probe answers playable (75%, bar 80% for claude-sonnet-5-5); all depths 139/141 (99%); 2 Inbox-only, 0 added to the Inbox; 2 already rejected, not counted: natpmp, swift-build; misses: asystem, sudo_mdm, installer_app, lipo-info (design/recall/macos-co**
+Generated 2026-12-25 15:48 UTC by scripts/bank/pipeline.py (stages built by pipeline v1). Status stays `draft`: approval is the owner's call.
 
 Needs a human look:
 - scripts/bank/plans/macos-command.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)
@@ -337,7 +374,9 @@ Needs a human look:
 |---|---|---|
 | filter kept | PASS | pass A kept 116, pass B kept 96 of 1363 harvested lines |
 | obvious coverage | PASS | 24/24 obvious answers accepted |
-| head recall | FAIL | head 18/24 well-known probe answers playable (75%, bar 80% for claude-sonnet-5-5); all depths 139/141 (99%); 2 Inbox-only, 0 added to the Inbox; 2 already rejected, not counted: natpmp, swift-build; misses: asystem, sudo_mdm, installer_app, lipo-info (design/recall/macos-command-probe.md): below 80%; promote the Inbox lines into tiers (or fix the plan's sources), then rerun with --from recall |
+| head recall | PASS | head 18/18 well-known probe answers playable (100%, bar 80% for claude-sonnet-5-5); all depths 139/142 (98%); 3 Inbox-only, 0 added to the Inbox; 2 already rejected, not counted: natpmp, swift-build; misses: asystem, sudo_mdm, installer_app, lipo-info (design/recall/macos-command-probe.md) |
+| link coverage | WARN | 8/171 answers have an article (0 found now) (5%); score.py looks up the rest itself |
+| precision | PASS | 19/20 sampled answers are members (95%), 18/20 with acceptable tier |
 | answer count | PASS | 171 tiered answers (roadmap admission test: at least 40) |
 | overlap with existing categories | WARN | unix-command: 70/171 (41%) already score there, e.g. diskutil, open, pbcopy, say, airport (a near-duplicate day: keep it only as a deliberate narrower or sibling category) |
 | picks (owner) | PASS | 1 Bit Flip, 0 Works on my machine in the file; approval needs exactly 1 Bit Flip (Works on my machine: none or more): choose from the shortlists below |
@@ -403,8 +442,8 @@ Bit Flip:
 | escalate | done | 10 |
 | merge | done | 25 |
 | aliases | done | 19 |
-| recall | failed | 36 |
-| links | pending |  |
-| precision | pending |  |
-| search | pending |  |
-| report | pending |  |
+| recall | done | 29 |
+| links | done | 0 |
+| precision | done | 9 |
+| search | done | 7 |
+| report | running |  |

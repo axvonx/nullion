@@ -1,0 +1,102 @@
+{
+ "diskutil": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Apple's disk tool, in tldr osx; spec example off-by-one."
+ },
+ "aa": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Apple Archive command (aa/yaa) in tldr osx; Apple-specific, obscure."
+ },
+ "SafeEjectGPU": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Apple eGPU eject tool in tldr osx; very obscure."
+ },
+ "mdimport": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Real Spotlight importer command; as a sibling of mdfind/mdutil it is leak-level, not race."
+ },
+ "systemsetup": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed in tldr osx and in spec sub-kinds; specialist-level."
+ },
+ "hdid": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real hdiutil-related Apple command in tldr osx; obscure."
+ },
+ "newfs_fskit": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Apple diskdev_cmds tool for FSKit filesystems; obscure, deep."
+ },
+ "shortcuts": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Spec says the shortcuts command is In; tldr osx lists it. Leak-ish tier is fine."
+ },
+ "dsimport": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real macOS Directory Services import tool; deep obscure."
+ },
+ "osacompile": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real macOS command compiling AppleScript; specialist tier."
+ },
+ "metal": {
+  "member": false,
+  "tier_ok": false,
+  "why": "Metal is a graphics API; the Metal shader compiler command is Xcode-only and the evidence names the API, not a command."
+ },
+ "pkgbuild": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named in the spec sub-kinds as an Apple installer-package tool; specialist."
+ },
+ "dsconfigad": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real macOS Active Directory configuration command; deep obscure."
+ },
+ "dtruss": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Apple-shipped dtrace-based script in tldr osx; the command itself is a macOS tool, unlike dtrace, and specialist-level."
+ },
+ "lsappinfo": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real macOS command in tldr osx; obscure."
+ },
+ "asr": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Apple Software Restore; spec lists it as a heisenbug example."
+ },
+ "DeRez": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real Command Line Tools resource decompiler, in the same family as SetFile; deep obscure."
+ },
+ "cvfsck": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Xsan/StorNext filesystem check shipped with macOS, in tldr osx; very obscure."
+ },
+ "stackshot": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Apple system_cmds tool; obscure."
+ },
+ "networksetup": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Spec example at leak tier, in tldr osx."
+ }
+}

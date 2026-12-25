@@ -96,6 +96,7 @@
  "kextunload": "kextunload macOS kernel extension command",
  "instruments": "Instruments macOS Xcode performance tool",
  "atos": "atos macOS address to symbol command",
+ "rosetta": "rosetta command macOS Terminal Apple Rosetta 2",
  "aa": "aa Apple Archive command macOS",
  "asr": "asr Apple Software Restore command",
  "auvaltool": "auvaltool Audio Unit validation tool",
@@ -167,5 +168,6 @@
  "vtool": "vtool macOS Mach-O version command",
  "bitcode_strip": "bitcode_strip macOS Xcode command",
  "xar": "xar archive format macOS command",
+ "metal": "metal command-line shader compiler macOS xcrun",
  "bless": "macOS bless command startup disk"
 }

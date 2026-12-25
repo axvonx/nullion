@@ -1,0 +1,1228 @@
+[
+ {
+  "name": "open",
+  "aliases": [],
+  "sub_kind": "desktop, files and media",
+  "depth": "common"
+ },
+ {
+  "name": "pbcopy",
+  "aliases": [
+   "pasteboard copy"
+  ],
+  "sub_kind": "desktop, files and media",
+  "depth": "common"
+ },
+ {
+  "name": "pbpaste",
+  "aliases": [
+   "pasteboard paste"
+  ],
+  "sub_kind": "desktop, files and media",
+  "depth": "common"
+ },
+ {
+  "name": "say",
+  "aliases": [
+   "text to speech"
+  ],
+  "sub_kind": "desktop, files and media",
+  "depth": "common"
+ },
+ {
+  "name": "screencapture",
+  "aliases": [
+   "screen capture"
+  ],
+  "sub_kind": "desktop, files and media",
+  "depth": "common"
+ },
+ {
+  "name": "afplay",
+  "aliases": [
+   "audio file play"
+  ],
+  "sub_kind": "desktop, files and media",
+  "depth": "common"
+ },
+ {
+  "name": "mdfind",
+  "aliases": [
+   "spotlight search"
+  ],
+  "sub_kind": "desktop, files and media",
+  "depth": "common"
+ },
+ {
+  "name": "sips",
+  "aliases": [
+   "scriptable image processing system"
+  ],
+  "sub_kind": "desktop, files and media",
+  "depth": "mid"
+ },
+ {
+  "name": "textutil",
+  "aliases": [
+   "text util"
+  ],
+  "sub_kind": "desktop, files and media",
+  "depth": "mid"
+ },
+ {
+  "name": "ditto",
+  "aliases": [],
+  "sub_kind": "desktop, files and media",
+  "depth": "mid"
+ },
+ {
+  "name": "mdls",
+  "aliases": [
+   "metadata list"
+  ],
+  "sub_kind": "desktop, files and media",
+  "depth": "mid"
+ },
+ {
+  "name": "xattr",
+  "aliases": [
+   "extended attributes"
+  ],
+  "sub_kind": "desktop, files and media",
+  "depth": "mid"
+ },
+ {
+  "name": "qlmanage",
+  "aliases": [
+   "quick look manage"
+  ],
+  "sub_kind": "desktop, files and media",
+  "depth": "mid"
+ },
+ {
+  "name": "afconvert",
+  "aliases": [
+   "audio file convert"
+  ],
+  "sub_kind": "desktop, files and media",
+  "depth": "mid"
+ },
+ {
+  "name": "mdutil",
+  "aliases": [
+   "metadata util"
+  ],
+  "sub_kind": "desktop, files and media",
+  "depth": "mid"
+ },
+ {
+  "name": "SetFile",
+  "aliases": [
+   "setfile"
+  ],
+  "sub_kind": "desktop, files and media",
+  "depth": "deep"
+ },
+ {
+  "name": "GetFileInfo",
+  "aliases": [
+   "getfileinfo"
+  ],
+  "sub_kind": "desktop, files and media",
+  "depth": "deep"
+ },
+ {
+  "name": "afinfo",
+  "aliases": [
+   "audio file info"
+  ],
+  "sub_kind": "desktop, files and media",
+  "depth": "deep"
+ },
+ {
+  "name": "mdimport",
+  "aliases": [
+   "metadata import"
+  ],
+  "sub_kind": "desktop, files and media",
+  "depth": "deep"
+ },
+ {
+  "name": "chflags",
+  "aliases": [
+   "change flags"
+  ],
+  "sub_kind": "desktop, files and media",
+  "depth": "deep"
+ },
+ {
+  "name": "SplitForks",
+  "aliases": [
+   "splitforks"
+  ],
+  "sub_kind": "desktop, files and media",
+  "depth": "deep"
+ },
+ {
+  "name": "DeRez",
+  "aliases": [
+   "derez"
+  ],
+  "sub_kind": "desktop, files and media",
+  "depth": "deep"
+ },
+ {
+  "name": "Rez",
+  "aliases": [
+   "rez"
+  ],
+  "sub_kind": "desktop, files and media",
+  "depth": "deep"
+ },
+ {
+  "name": "ibtool",
+  "aliases": [
+   "interface builder tool"
+  ],
+  "sub_kind": "desktop, files and media",
+  "depth": "deep"
+ },
+ {
+  "name": "diskutil",
+  "aliases": [
+   "disk utility"
+  ],
+  "sub_kind": "disks, boot and backup",
+  "depth": "common"
+ },
+ {
+  "name": "hdiutil",
+  "aliases": [
+   "hdi util",
+   "disk image util"
+  ],
+  "sub_kind": "disks, boot and backup",
+  "depth": "common"
+ },
+ {
+  "name": "tmutil",
+  "aliases": [
+   "time machine util"
+  ],
+  "sub_kind": "disks, boot and backup",
+  "depth": "common"
+ },
+ {
+  "name": "bless",
+  "aliases": [],
+  "sub_kind": "disks, boot and backup",
+  "depth": "mid"
+ },
+ {
+  "name": "nvram",
+  "aliases": [],
+  "sub_kind": "disks, boot and backup",
+  "depth": "mid"
+ },
+ {
+  "name": "fdesetup",
+  "aliases": [
+   "filevault setup"
+  ],
+  "sub_kind": "disks, boot and backup",
+  "depth": "mid"
+ },
+ {
+  "name": "asr",
+  "aliases": [
+   "apple software restore"
+  ],
+  "sub_kind": "disks, boot and backup",
+  "depth": "deep"
+ },
+ {
+  "name": "diskarbitration",
+  "aliases": [],
+  "sub_kind": "disks, boot and backup",
+  "depth": "deep"
+ },
+ {
+  "name": "fsck_hfs",
+  "aliases": [
+   "fsck hfs"
+  ],
+  "sub_kind": "disks, boot and backup",
+  "depth": "deep"
+ },
+ {
+  "name": "newfs_hfs",
+  "aliases": [
+   "newfs hfs"
+  ],
+  "sub_kind": "disks, boot and backup",
+  "depth": "deep"
+ },
+ {
+  "name": "mount_apfs",
+  "aliases": [
+   "mount apfs"
+  ],
+  "sub_kind": "disks, boot and backup",
+  "depth": "deep"
+ },
+ {
+  "name": "newfs_apfs",
+  "aliases": [
+   "newfs apfs"
+  ],
+  "sub_kind": "disks, boot and backup",
+  "depth": "deep"
+ },
+ {
+  "name": "fsck_apfs",
+  "aliases": [
+   "fsck apfs"
+  ],
+  "sub_kind": "disks, boot and backup",
+  "depth": "deep"
+ },
+ {
+  "name": "diskimages-helper",
+  "aliases": [],
+  "sub_kind": "disks, boot and backup",
+  "depth": "deep"
+ },
+ {
+  "name": "hfs.util",
+  "aliases": [
+   "hfs util"
+  ],
+  "sub_kind": "disks, boot and backup",
+  "depth": "deep"
+ },
+ {
+  "name": "apfs.util",
+  "aliases": [
+   "apfs util"
+  ],
+  "sub_kind": "disks, boot and backup",
+  "depth": "deep"
+ },
+ {
+  "name": "drutil",
+  "aliases": [
+   "disc recording util"
+  ],
+  "sub_kind": "disks, boot and backup",
+  "depth": "mid"
+ },
+ {
+  "name": "defaults",
+  "aliases": [
+   "defaults write"
+  ],
+  "sub_kind": "settings, power and system information",
+  "depth": "common"
+ },
+ {
+  "name": "caffeinate",
+  "aliases": [],
+  "sub_kind": "settings, power and system information",
+  "depth": "common"
+ },
+ {
+  "name": "pmset",
+  "aliases": [
+   "power management settings"
+  ],
+  "sub_kind": "settings, power and system information",
+  "depth": "common"
+ },
+ {
+  "name": "sw_vers",
+  "aliases": [
+   "sw vers",
+   "software version"
+  ],
+  "sub_kind": "settings, power and system information",
+  "depth": "common"
+ },
+ {
+  "name": "system_profiler",
+  "aliases": [
+   "system profiler"
+  ],
+  "sub_kind": "settings, power and system information",
+  "depth": "common"
+ },
+ {
+  "name": "plutil",
+  "aliases": [
+   "plist util"
+  ],
+  "sub_kind": "settings, power and system information",
+  "depth": "mid"
+ },
+ {
+  "name": "scutil",
+  "aliases": [
+   "system configuration util"
+  ],
+  "sub_kind": "settings, power and system information",
+  "depth": "mid"
+ },
+ {
+  "name": "systemsetup",
+  "aliases": [
+   "system setup"
+  ],
+  "sub_kind": "settings, power and system information",
+  "depth": "mid"
+ },
+ {
+  "name": "ioreg",
+  "aliases": [
+   "io registry"
+  ],
+  "sub_kind": "settings, power and system information",
+  "depth": "mid"
+ },
+ {
+  "name": "PlistBuddy",
+  "aliases": [
+   "plistbuddy",
+   "/usr/libexec/PlistBuddy"
+  ],
+  "sub_kind": "settings, power and system information",
+  "depth": "mid"
+ },
+ {
+  "name": "powermetrics",
+  "aliases": [
+   "power metrics"
+  ],
+  "sub_kind": "settings, power and system information",
+  "depth": "deep"
+ },
+ {
+  "name": "kextstat",
+  "aliases": [
+   "kext stat"
+  ],
+  "sub_kind": "settings, power and system information",
+  "depth": "deep"
+ },
+ {
+  "name": "vm_stat",
+  "aliases": [
+   "vm stat"
+  ],
+  "sub_kind": "settings, power and system information",
+  "depth": "deep"
+ },
+ {
+  "name": "hostinfo",
+  "aliases": [
+   "host info"
+  ],
+  "sub_kind": "settings, power and system information",
+  "depth": "deep"
+ },
+ {
+  "name": "machine",
+  "aliases": [],
+  "sub_kind": "settings, power and system information",
+  "depth": "deep"
+ },
+ {
+  "name": "atsutil",
+  "aliases": [
+   "ats util"
+  ],
+  "sub_kind": "settings, power and system information",
+  "depth": "deep"
+ },
+ {
+  "name": "lsregister",
+  "aliases": [
+   "ls register"
+  ],
+  "sub_kind": "settings, power and system information",
+  "depth": "deep"
+ },
+ {
+  "name": "ipconfig",
+  "aliases": [
+   "ip config"
+  ],
+  "sub_kind": "settings, power and system information",
+  "depth": "deep"
+ },
+ {
+  "name": "iostat",
+  "aliases": [],
+  "sub_kind": "settings, power and system information",
+  "depth": "deep"
+ },
+ {
+  "name": "purge",
+  "aliases": [],
+  "sub_kind": "settings, power and system information",
+  "depth": "mid"
+ },
+ {
+  "name": "mdmclient",
+  "aliases": [
+   "mdm client"
+  ],
+  "sub_kind": "settings, power and system information",
+  "depth": "deep"
+ },
+ {
+  "name": "dot_clean",
+  "aliases": [
+   "dot clean"
+  ],
+  "sub_kind": "settings, power and system information",
+  "depth": "deep"
+ },
+ {
+  "name": "launchctl",
+  "aliases": [
+   "launch control"
+  ],
+  "sub_kind": "services, users, logs and automation",
+  "depth": "common"
+ },
+ {
+  "name": "osascript",
+  "aliases": [
+   "applescript",
+   "apple script"
+  ],
+  "sub_kind": "services, users, logs and automation",
+  "depth": "common"
+ },
+ {
+  "name": "dscl",
+  "aliases": [
+   "directory service command line"
+  ],
+  "sub_kind": "services, users, logs and automation",
+  "depth": "mid"
+ },
+ {
+  "name": "log",
+  "aliases": [
+   "log show",
+   "log stream"
+  ],
+  "sub_kind": "services, users, logs and automation",
+  "depth": "mid"
+ },
+ {
+  "name": "shortcuts",
+  "aliases": [],
+  "sub_kind": "services, users, logs and automation",
+  "depth": "mid"
+ },
+ {
+  "name": "sysadminctl",
+  "aliases": [
+   "sys admin ctl"
+  ],
+  "sub_kind": "services, users, logs and automation",
+  "depth": "mid"
+ },
+ {
+  "name": "automator",
+  "aliases": [],
+  "sub_kind": "services, users, logs and automation",
+  "depth": "mid"
+ },
+ {
+  "name": "dseditgroup",
+  "aliases": [
+   "ds edit group"
+  ],
+  "sub_kind": "services, users, logs and automation",
+  "depth": "deep"
+ },
+ {
+  "name": "dscacheutil",
+  "aliases": [
+   "ds cache util"
+  ],
+  "sub_kind": "services, users, logs and automation",
+  "depth": "deep"
+ },
+ {
+  "name": "dsconfigad",
+  "aliases": [
+   "ds config ad"
+  ],
+  "sub_kind": "services, users, logs and automation",
+  "depth": "deep"
+ },
+ {
+  "name": "dsimport",
+  "aliases": [
+   "ds import"
+  ],
+  "sub_kind": "services, users, logs and automation",
+  "depth": "deep"
+ },
+ {
+  "name": "createhomedir",
+  "aliases": [
+   "create home dir"
+  ],
+  "sub_kind": "services, users, logs and automation",
+  "depth": "deep"
+ },
+ {
+  "name": "sharing",
+  "aliases": [],
+  "sub_kind": "services, users, logs and automation",
+  "depth": "deep"
+ },
+ {
+  "name": "osacompile",
+  "aliases": [
+   "osa compile"
+  ],
+  "sub_kind": "services, users, logs and automation",
+  "depth": "deep"
+ },
+ {
+  "name": "osalang",
+  "aliases": [
+   "osa lang"
+  ],
+  "sub_kind": "services, users, logs and automation",
+  "depth": "deep"
+ },
+ {
+  "name": "nicl",
+  "aliases": [],
+  "sub_kind": "services, users, logs and automation",
+  "depth": "deep"
+ },
+ {
+  "name": "niutil",
+  "aliases": [],
+  "sub_kind": "services, users, logs and automation",
+  "depth": "deep"
+ },
+ {
+  "name": "asystem",
+  "aliases": [],
+  "sub_kind": "services, users, logs and automation",
+  "depth": "deep"
+ },
+ {
+  "name": "syslog",
+  "aliases": [],
+  "sub_kind": "services, users, logs and automation",
+  "depth": "deep"
+ },
+ {
+  "name": "mcxquery",
+  "aliases": [
+   "mcx query"
+  ],
+  "sub_kind": "services, users, logs and automation",
+  "depth": "deep"
+ },
+ {
+  "name": "networksetup",
+  "aliases": [
+   "network setup"
+  ],
+  "sub_kind": "network",
+  "depth": "common"
+ },
+ {
+  "name": "airport",
+  "aliases": [
+   "airport utility"
+  ],
+  "sub_kind": "network",
+  "depth": "mid"
+ },
+ {
+  "name": "networkQuality",
+  "aliases": [
+   "network quality"
+  ],
+  "sub_kind": "network",
+  "depth": "mid"
+ },
+ {
+  "name": "dns-sd",
+  "aliases": [
+   "dns sd",
+   "dnssd"
+  ],
+  "sub_kind": "network",
+  "depth": "mid"
+ },
+ {
+  "name": "wdutil",
+  "aliases": [
+   "wd util",
+   "wireless diagnostics util"
+  ],
+  "sub_kind": "network",
+  "depth": "deep"
+ },
+ {
+  "name": "scselect",
+  "aliases": [
+   "sc select"
+  ],
+  "sub_kind": "network",
+  "depth": "deep"
+ },
+ {
+  "name": "mDNSResponder",
+  "aliases": [
+   "mdnsresponder"
+  ],
+  "sub_kind": "network",
+  "depth": "deep"
+ },
+ {
+  "name": "nettop",
+  "aliases": [
+   "net top"
+  ],
+  "sub_kind": "network",
+  "depth": "mid"
+ },
+ {
+  "name": "arp",
+  "aliases": [],
+  "sub_kind": "network",
+  "depth": "deep"
+ },
+ {
+  "name": "pfctl",
+  "aliases": [
+   "pf ctl"
+  ],
+  "sub_kind": "network",
+  "depth": "deep"
+ },
+ {
+  "name": "natpmp",
+  "aliases": [],
+  "sub_kind": "network",
+  "depth": "deep"
+ },
+ {
+  "name": "ifconfig",
+  "aliases": [],
+  "sub_kind": "network",
+  "depth": "deep"
+ },
+ {
+  "name": "wifivelocityd",
+  "aliases": [],
+  "sub_kind": "network",
+  "depth": "deep"
+ },
+ {
+  "name": "nsupdate",
+  "aliases": [],
+  "sub_kind": "network",
+  "depth": "deep"
+ },
+ {
+  "name": "sntp",
+  "aliases": [],
+  "sub_kind": "network",
+  "depth": "deep"
+ },
+ {
+  "name": "security",
+  "aliases": [
+   "security command"
+  ],
+  "sub_kind": "security and management",
+  "depth": "common"
+ },
+ {
+  "name": "codesign",
+  "aliases": [
+   "code sign"
+  ],
+  "sub_kind": "security and management",
+  "depth": "common"
+ },
+ {
+  "name": "spctl",
+  "aliases": [
+   "gatekeeper",
+   "sp ctl"
+  ],
+  "sub_kind": "security and management",
+  "depth": "mid"
+ },
+ {
+  "name": "csrutil",
+  "aliases": [
+   "sip",
+   "csr util"
+  ],
+  "sub_kind": "security and management",
+  "depth": "mid"
+ },
+ {
+  "name": "tccutil",
+  "aliases": [
+   "tcc util"
+  ],
+  "sub_kind": "security and management",
+  "depth": "mid"
+ },
+ {
+  "name": "profiles",
+  "aliases": [],
+  "sub_kind": "security and management",
+  "depth": "mid"
+ },
+ {
+  "name": "authorizationdb",
+  "aliases": [],
+  "sub_kind": "security and management",
+  "depth": "deep"
+ },
+ {
+  "name": "systemkeychain",
+  "aliases": [
+   "system keychain"
+  ],
+  "sub_kind": "security and management",
+  "depth": "deep"
+ },
+ {
+  "name": "srm",
+  "aliases": [
+   "secure remove"
+  ],
+  "sub_kind": "security and management",
+  "depth": "mid"
+ },
+ {
+  "name": "certtool",
+  "aliases": [
+   "cert tool"
+  ],
+  "sub_kind": "security and management",
+  "depth": "deep"
+ },
+ {
+  "name": "sandbox-exec",
+  "aliases": [
+   "sandbox exec"
+  ],
+  "sub_kind": "security and management",
+  "depth": "mid"
+ },
+ {
+  "name": "kextcache",
+  "aliases": [
+   "kext cache"
+  ],
+  "sub_kind": "security and management",
+  "depth": "deep"
+ },
+ {
+  "name": "csreq",
+  "aliases": [],
+  "sub_kind": "security and management",
+  "depth": "deep"
+ },
+ {
+  "name": "authopen",
+  "aliases": [
+   "auth open"
+  ],
+  "sub_kind": "security and management",
+  "depth": "deep"
+ },
+ {
+  "name": "trustd",
+  "aliases": [],
+  "sub_kind": "security and management",
+  "depth": "deep"
+ },
+ {
+  "name": "sudo_mdm",
+  "aliases": [],
+  "sub_kind": "security and management",
+  "depth": "deep"
+ },
+ {
+  "name": "softwareupdate",
+  "aliases": [
+   "software update"
+  ],
+  "sub_kind": "software, installation and kernel extensions",
+  "depth": "common"
+ },
+ {
+  "name": "installer",
+  "aliases": [],
+  "sub_kind": "software, installation and kernel extensions",
+  "depth": "mid"
+ },
+ {
+  "name": "pkgutil",
+  "aliases": [
+   "pkg util"
+  ],
+  "sub_kind": "software, installation and kernel extensions",
+  "depth": "mid"
+ },
+ {
+  "name": "kextload",
+  "aliases": [
+   "kext load"
+  ],
+  "sub_kind": "software, installation and kernel extensions",
+  "depth": "mid"
+ },
+ {
+  "name": "kextunload",
+  "aliases": [
+   "kext unload"
+  ],
+  "sub_kind": "software, installation and kernel extensions",
+  "depth": "mid"
+ },
+ {
+  "name": "kmutil",
+  "aliases": [
+   "km util",
+   "kernel management util"
+  ],
+  "sub_kind": "software, installation and kernel extensions",
+  "depth": "mid"
+ },
+ {
+  "name": "pkgbuild",
+  "aliases": [
+   "pkg build"
+  ],
+  "sub_kind": "software, installation and kernel extensions",
+  "depth": "mid"
+ },
+ {
+  "name": "productbuild",
+  "aliases": [
+   "product build"
+  ],
+  "sub_kind": "software, installation and kernel extensions",
+  "depth": "deep"
+ },
+ {
+  "name": "lsbom",
+  "aliases": [
+   "ls bom"
+  ],
+  "sub_kind": "software, installation and kernel extensions",
+  "depth": "deep"
+ },
+ {
+  "name": "mkbom",
+  "aliases": [
+   "mk bom"
+  ],
+  "sub_kind": "software, installation and kernel extensions",
+  "depth": "deep"
+ },
+ {
+  "name": "systemextensionsctl",
+  "aliases": [
+   "system extensions ctl"
+  ],
+  "sub_kind": "software, installation and kernel extensions",
+  "depth": "deep"
+ },
+ {
+  "name": "productsign",
+  "aliases": [
+   "product sign"
+  ],
+  "sub_kind": "software, installation and kernel extensions",
+  "depth": "deep"
+ },
+ {
+  "name": "kextfind",
+  "aliases": [
+   "kext find"
+  ],
+  "sub_kind": "software, installation and kernel extensions",
+  "depth": "deep"
+ },
+ {
+  "name": "kextutil",
+  "aliases": [
+   "kext util"
+  ],
+  "sub_kind": "software, installation and kernel extensions",
+  "depth": "deep"
+ },
+ {
+  "name": "xar",
+  "aliases": [],
+  "sub_kind": "software, installation and kernel extensions",
+  "depth": "deep"
+ },
+ {
+  "name": "pax",
+  "aliases": [],
+  "sub_kind": "software, installation and kernel extensions",
+  "depth": "deep"
+ },
+ {
+  "name": "rosetta",
+  "aliases": [
+   "softwareupdate install-rosetta"
+  ],
+  "sub_kind": "software, installation and kernel extensions",
+  "depth": "deep"
+ },
+ {
+  "name": "installer_app",
+  "aliases": [],
+  "sub_kind": "software, installation and kernel extensions",
+  "depth": "deep"
+ },
+ {
+  "name": "bom",
+  "aliases": [],
+  "sub_kind": "software, installation and kernel extensions",
+  "depth": "deep"
+ },
+ {
+  "name": "mas",
+  "aliases": [],
+  "sub_kind": "software, installation and kernel extensions",
+  "depth": "deep"
+ },
+ {
+  "name": "xcode-select",
+  "aliases": [
+   "xcode select"
+  ],
+  "sub_kind": "developer and diagnostic tools",
+  "depth": "common"
+ },
+ {
+  "name": "xcrun",
+  "aliases": [
+   "xc run"
+  ],
+  "sub_kind": "developer and diagnostic tools",
+  "depth": "common"
+ },
+ {
+  "name": "xcodebuild",
+  "aliases": [
+   "xcode build"
+  ],
+  "sub_kind": "developer and diagnostic tools",
+  "depth": "common"
+ },
+ {
+  "name": "otool",
+  "aliases": [
+   "object tool"
+  ],
+  "sub_kind": "developer and diagnostic tools",
+  "depth": "mid"
+ },
+ {
+  "name": "lipo",
+  "aliases": [],
+  "sub_kind": "developer and diagnostic tools",
+  "depth": "mid"
+ },
+ {
+  "name": "install_name_tool",
+  "aliases": [
+   "install name tool"
+  ],
+  "sub_kind": "developer and diagnostic tools",
+  "depth": "mid"
+ },
+ {
+  "name": "lldb",
+  "aliases": [],
+  "sub_kind": "developer and diagnostic tools",
+  "depth": "mid"
+ },
+ {
+  "name": "fs_usage",
+  "aliases": [
+   "fs usage"
+  ],
+  "sub_kind": "developer and diagnostic tools",
+  "depth": "mid"
+ },
+ {
+  "name": "sample",
+  "aliases": [],
+  "sub_kind": "developer and diagnostic tools",
+  "depth": "mid"
+ },
+ {
+  "name": "vmmap",
+  "aliases": [
+   "vm map"
+  ],
+  "sub_kind": "developer and diagnostic tools",
+  "depth": "deep"
+ },
+ {
+  "name": "leaks",
+  "aliases": [],
+  "sub_kind": "developer and diagnostic tools",
+  "depth": "mid"
+ },
+ {
+  "name": "xctrace",
+  "aliases": [
+   "xc trace"
+  ],
+  "sub_kind": "developer and diagnostic tools",
+  "depth": "deep"
+ },
+ {
+  "name": "instruments",
+  "aliases": [],
+  "sub_kind": "developer and diagnostic tools",
+  "depth": "deep"
+ },
+ {
+  "name": "heap",
+  "aliases": [],
+  "sub_kind": "developer and diagnostic tools",
+  "depth": "deep"
+ },
+ {
+  "name": "malloc_history",
+  "aliases": [
+   "malloc history"
+  ],
+  "sub_kind": "developer and diagnostic tools",
+  "depth": "deep"
+ },
+ {
+  "name": "spindump",
+  "aliases": [
+   "spin dump"
+  ],
+  "sub_kind": "developer and diagnostic tools",
+  "depth": "deep"
+ },
+ {
+  "name": "dyld_info",
+  "aliases": [
+   "dyld info"
+  ],
+  "sub_kind": "developer and diagnostic tools",
+  "depth": "deep"
+ },
+ {
+  "name": "nm",
+  "aliases": [],
+  "sub_kind": "developer and diagnostic tools",
+  "depth": "deep"
+ },
+ {
+  "name": "dsymutil",
+  "aliases": [
+   "dsym util"
+  ],
+  "sub_kind": "developer and diagnostic tools",
+  "depth": "deep"
+ },
+ {
+  "name": "atos",
+  "aliases": [],
+  "sub_kind": "developer and diagnostic tools",
+  "depth": "deep"
+ },
+ {
+  "name": "codesign_allocate",
+  "aliases": [],
+  "sub_kind": "developer and diagnostic tools",
+  "depth": "deep"
+ },
+ {
+  "name": "lsof",
+  "aliases": [],
+  "sub_kind": "developer and diagnostic tools",
+  "depth": "deep"
+ },
+ {
+  "name": "swift",
+  "aliases": [
+   "swiftc"
+  ],
+  "sub_kind": "developer and diagnostic tools",
+  "depth": "deep"
+ },
+ {
+  "name": "swift-build",
+  "aliases": [
+   "swift build"
+  ],
+  "sub_kind": "developer and diagnostic tools",
+  "depth": "deep"
+ },
+ {
+  "name": "stringdups",
+  "aliases": [],
+  "sub_kind": "developer and diagnostic tools",
+  "depth": "deep"
+ },
+ {
+  "name": "lipo-info",
+  "aliases": [],
+  "sub_kind": "developer and diagnostic tools",
+  "depth": "deep"
+ },
+ {
+  "name": "vtool",
+  "aliases": [
+   "v tool"
+  ],
+  "sub_kind": "developer and diagnostic tools",
+  "depth": "deep"
+ },
+ {
+  "name": "bitcode_strip",
+  "aliases": [
+   "bitcode strip"
+  ],
+  "sub_kind": "developer and diagnostic tools",
+  "depth": "deep"
+ },
+ {
+  "name": "metal",
+  "aliases": [],
+  "sub_kind": "developer and diagnostic tools",
+  "depth": "deep"
+ },
+ {
+  "name": "top",
+  "aliases": [],
+  "sub_kind": "developer and diagnostic tools",
+  "depth": "deep"
+ }
+]

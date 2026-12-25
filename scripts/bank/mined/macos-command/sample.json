@@ -1,0 +1,111 @@
+[
+ {
+  "name": "diskutil",
+  "aliases": [
+   "diskutil list",
+   "diskutil partitionDisk",
+   "disk utility"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "aa",
+  "aliases": [
+   "yaa",
+   "Apple Archive"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "SafeEjectGPU",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "mdimport",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "systemsetup",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "hdid",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "newfs_fskit",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "shortcuts",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "dsimport",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "osacompile",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "metal",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "pkgbuild",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "dsconfigad",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "dtruss",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "lsappinfo",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "asr",
+  "aliases": [
+   "Apple Software Restore"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "DeRez",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "cvfsck",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "stackshot",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "networksetup",
+  "aliases": [],
+  "tier": "Memory leak"
+ }
+]

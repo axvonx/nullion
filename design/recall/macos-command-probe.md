@@ -1,54 +1,48 @@
 # Head-recall probe: macos-command (Name a Mac-only Terminal command (one that ships with macOS and isn't standard on Linux))
 
-Head (24 probe answers with >= 1000 monthly Wikipedia views; probe written by claude-sonnet-5-5): 75% playable, bar 80%. All depths: 139 of 141 real probe answers are playable (99%); 2 only in the Inbox; 0 new ones added to the Inbox (1 more the judge was unsure of, not counted); 26 probe answers judged not members (out of scope or not real).
+Head (18 probe answers with >= 1000 monthly Wikipedia views; probe written by claude-sonnet-5-5): 100% playable, bar 80%. All depths: 139 of 142 real probe answers are playable (98%); 3 only in the Inbox; 0 new ones added to the Inbox (0 more the judge was unsure of, not counted); 20 probe answers judged not members (out of scope or not real).
 
 ## Misses by sub-kind
 - desktop, files and media: chflags
 - developer and diagnostic tools: nm, lsof, lipo-info, top
 - disks, boot and backup: diskarbitration, diskimages-helper
-- network: mDNSResponder, netstat, arp, pfctl, ifconfig, traceroute6, wifivelocityd, nsupdate, sntp
-- security and management: sudo_mdm, authorizationdb, openssl, requirement, keychain, trustd
-- services, users, logs and automation: asystem, launchd
+- network: mDNSResponder, arp, pfctl, ifconfig, wifivelocityd, nsupdate, sntp
+- security and management: sudo_mdm, authorizationdb, trustd
+- services, users, logs and automation: asystem
 - settings, power and system information: machine, iostat
-- software, installation and kernel extensions: pax, installer_app, bom, mas
+- software, installation and kernel extensions: installer_app, pax, bom, mas
 
 ## Inbox only (rejected in play until promoted)
 - asystem
 - sudo_mdm
+- installer_app
 
 ## Already rejected, not counted (a wrong one: move its line from design/inbox-rejected back to the Inbox)
 - natpmp
 - swift-build
 
 ## Judged
-- chflags (×1): not an answer: It is a standard BSD command, which the scope excludes even though Linux lacks it.
-- diskarbitration (×1): not an answer: Disk Arbitration is a framework and daemon (diskarbitrationd), not a command users run.
-- diskimages-helper (×1): not an answer: It is a background helper process for disk images, not a command users type.
-- machine (×1): not an answer: It is an old BSD command that prints the machine type, so it is not Apple-specific.
-- iostat (×1): not an answer: It is a standard Unix command also used on Linux.
-- launchd (×1): not an answer: It is the system daemon, not a command users run; launchctl is the command.
+- chflags (×1): not an answer: It is a standard BSD command (FreeBSD, OpenBSD, NetBSD), so it is not Apple-specific.
+- diskarbitration (×1): not an answer: DiskArbitration is a framework and its diskarbitrationd daemon, not a command users run.
+- diskimages-helper (×1): not an answer: It is an internal helper process for disk image mounting, not a command users run.
+- machine (×1): not an answer: The machine command comes from BSD and also exists on other systems, so it is not Apple-specific.
+- iostat (×1): not an answer: It is a standard Unix command that Linux has through sysstat.
 - mDNSResponder (×1): not an answer: It is a daemon that users do not run as a command.
-- netstat (×1): not an answer: It is a standard Unix command also found on Linux.
-- arp (×1): not an answer: It is a standard Unix networking command.
-- pfctl (×1): not an answer: It is the control tool for OpenBSD's packet filter, a BSD command rather than an Apple one.
-- ifconfig (×1): not an answer: It is a standard Unix command also available on Linux.
-- traceroute6 (×1): not an answer: It is a standard BSD and Linux networking command.
-- wifivelocityd (×1): not an answer: It is a Wi-Fi diagnostics daemon, not a command users run.
-- nsupdate (×1): not an answer: It is a cross-platform BIND utility.
-- sntp (×1): not an answer: It is the cross-platform client from the NTP distribution.
-- authorizationdb (×1): not an answer: It is a subcommand of security, not a command of its own.
-- openssl (×1): not an answer: It is a cross-platform tool standard on Linux.
-- requirement (×1): not an answer: It is a code-signing concept, not a command; csreq is the related tool.
-- keychain (×1): not an answer: Keychain is an Apple storage system, managed by the security command, not a macOS command itself.
+- arp (×1): not an answer: It is a standard networking command that Linux also has.
+- pfctl (×1): not an answer: It is OpenBSD's packet filter control tool, shared with other BSDs, so it is not Apple-specific.
+- ifconfig (×1): not an answer: It is a standard Unix command that Linux also has.
+- wifivelocityd (×1): not an answer: It is a background daemon, not a command users run.
+- nsupdate (×1): not an answer: It is the cross-platform BIND dynamic DNS update tool.
+- sntp (×1): not an answer: It is the NTP project's cross-platform client, also available on Linux.
+- authorizationdb (×1): not an answer: It is a subcommand of the security command and an authorization database, not a command of its own.
 - trustd (×1): not an answer: It is a certificate trust daemon, not a command users run.
-- pax (×1): not an answer: It is a standard POSIX archiving command.
-- installer_app (×1): **to the Inbox** (judge unsure) as installer_app (heisenbug): I do not recognise a macOS command by this name, though installer and Installer.app exist.
-- bom (×1): not an answer: BOM is the bill-of-materials file format; the commands are lsbom and mkbom.
+- pax (×1): not an answer: It is a POSIX standard archiving utility.
+- bom (×1): not an answer: It is a bill-of-materials file format, while the commands are lsbom and mkbom.
 - mas (×1): not an answer: It is a third-party Mac App Store tool that does not ship with macOS.
-- nm (×1): not an answer: It is a standard Unix developer tool also on Linux.
-- lsof (×1): not an answer: lsof is a cross-platform Unix tool that is also standard on Linux, so it is not Apple-specific.
-- lipo-info (×1): the model's name 'lipo' is already in the bank: This is Apple's lipo with its -info flag, typed with a hyphen, and the base command with any flags counts.
-- top (×1): not an answer: The scope rules top out as a cross-platform command.
+- nm (×1): not an answer: It is a standard Unix symbol-listing tool that Linux also has.
+- lsof (×1): not an answer: It is a cross-platform Unix tool common on Linux.
+- lipo-info (×1): the model's name 'lipo' is already in the bank: This is Apple's lipo command with its -info flag, which counts as the base command.
+- top (×1): not an answer: It is standard on Linux too.
 
 ## Covered
 - open

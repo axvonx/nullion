@@ -1,6 +1,6 @@
 # Picks review: Bit Flip and Works on my machine for draft categories
 
-32 drafts (regenerate: `python3 -I scripts/bank/picks-review.py <id>...`; format: `docs/review-sheets.md`).
+33 drafts (regenerate: `python3 -I scripts/bank/picks-review.py <id>...`; format: `docs/review-sheets.md`).
 Fewest open pipeline warnings first. Each item is one draft with the picks the pipeline pinned (Bit Flip by
 the Opus judge, membership-checked since 2026-12-05; Works on my machine after the Sonnet sceptic, none by
 default). A ticked item is one Claude recommends approving as it stands.
@@ -162,3 +162,7 @@ owner line (`owner: Bit Flip <contender>`, `owner: womm none`). Then tell Claude
   - Bit Flip: Chimes of Death (why: oddity: The Chimes of Death are the eerie arpeggio that classic Macs play in place of the startup chime when the power-on hardware test fails, usually alongside the Sad Mac icon.) · Works on my machine: Sosumi (why: Mac-lore fans type it to show they know the name is a "so sue me" jab born of Apple's legal fight with the Beatles' Apple Corps over music.)
   - Bit Flip contenders: The Microsoft Sound (other: Brian Eno composed The Microsoft Sound, the Windows 95 startup sound, and has said he made it on a Mac.)
   - draft: `bank/drafts/everyday-computing/system-sound.md`
+- [x] **33. Name a Mac-only Terminal command (one that ships with macOS and isn't standard on Linux)** · `macos-command` · 171 answers
+  - Bit Flip: bless (why: oddity: Its name comes from classic Mac OS, where the System Folder was 'blessed' by recording its ID in the volume header so the Mac could boot from it.) · Works on my machine: none (why: say, caffeinate, pbcopy and mdfind are popular tips that an ordinary tech-literate Mac user would type sincerely, and no rarer command has a nameable reputation as the show-off answer.)
+  - Bit Flip contenders: srm (cautionary: Apple removed srm in macOS Sierra (10.12), after dropping Secure Empty Trash in El Capitan, because overwriting files cannot reliably erase data on SSD flash storage.); dot_clean (oddity: It cleans up the '._' AppleDouble files that macOS writes to non-Mac drives to store resource forks and metadata, which puzzle Windows and Linux users.)
+  - draft: `bank/drafts/os-systems/macos-command.md`

@@ -1,0 +1,682 @@
+{
+ "mdfind": {
+  "score": 4.07,
+  "confidence": 0.46
+ },
+ "networkQuality": {
+  "score": 1.18,
+  "confidence": 0.42
+ },
+ "networksetup": {
+  "score": 2.87,
+  "confidence": 0.72
+ },
+ "nvram": {
+  "score": 2.07,
+  "confidence": 0.43
+ },
+ "pkgutil": {
+  "score": 2.16,
+  "confidence": 0.48
+ },
+ "plutil": {
+  "score": 2.5,
+  "confidence": 0.6
+ },
+ "pmset": {
+  "score": 2.84,
+  "confidence": 0.64
+ },
+ "security": {
+  "score": 2.08,
+  "confidence": 0.3
+ },
+ "shortcuts": {
+  "score": 1.65,
+  "confidence": 0.18
+ },
+ "sips": {
+  "score": 1.85,
+  "confidence": 0.55
+ },
+ "system_profiler": {
+  "score": 2.9,
+  "confidence": 0.64
+ },
+ "tmutil": {
+  "score": 2.11,
+  "confidence": 0.64
+ },
+ "vm_stat": {
+  "score": 2.35,
+  "confidence": 0.58
+ },
+ "xattr": {
+  "score": 3.02,
+  "confidence": 0.72
+ },
+ "xcrun": {
+  "score": 3.24,
+  "confidence": 0.5
+ },
+ "swift": {
+  "score": 2.45,
+  "confidence": 0.17
+ },
+ "PlistBuddy": {
+  "score": 2.6,
+  "confidence": 0.69
+ },
+ "afinfo": {
+  "score": 1.58,
+  "confidence": 0.56
+ },
+ "ditto": {
+  "score": 2.51,
+  "confidence": 0.56
+ },
+ "dot_clean": {
+  "score": 1.92,
+  "confidence": 0.5
+ },
+ "drutil": {
+  "score": 1.59,
+  "confidence": 0.55
+ },
+ "dtruss": {
+  "score": 1.58,
+  "confidence": 0.58
+ },
+ "fdesetup": {
+  "score": 2.34,
+  "confidence": 0.6
+ },
+ "kmutil": {
+  "score": 1.17,
+  "confidence": 0.68
+ },
+ "lipo": {
+  "score": 2.19,
+  "confidence": 0.61
+ },
+ "diskutil": {
+  "score": 3.45,
+  "confidence": 0.64
+ },
+ "open": {
+  "score": 4.54,
+  "confidence": 0.57
+ },
+ "pbcopy": {
+  "score": 3.61,
+  "confidence": 0.5
+ },
+ "say": {
+  "score": 3.26,
+  "confidence": 0.55
+ },
+ "airport": {
+  "score": 3.25,
+  "confidence": 0.59
+ },
+ "caffeinate": {
+  "score": 2.71,
+  "confidence": 0.68
+ },
+ "codesign": {
+  "score": 2.34,
+  "confidence": 0.52
+ },
+ "defaults": {
+  "score": 3.7,
+  "confidence": 0.52
+ },
+ "installer": {
+  "score": 2.42,
+  "confidence": 0.2
+ },
+ "launchctl": {
+  "score": 2.99,
+  "confidence": 0.72
+ },
+ "log": {
+  "score": 3.03,
+  "confidence": 0.65
+ },
+ "osascript": {
+  "score": 2.97,
+  "confidence": 0.64
+ },
+ "pbpaste": {
+  "score": 3.16,
+  "confidence": 0.54
+ },
+ "screencapture": {
+  "score": 3.4,
+  "confidence": 0.54
+ },
+ "softwareupdate": {
+  "score": 3.82,
+  "confidence": 0.42
+ },
+ "sw_vers": {
+  "score": 3.21,
+  "confidence": 0.56
+ },
+ "xcode-select": {
+  "score": 3.4,
+  "confidence": 0.45
+ },
+ "xcodebuild": {
+  "score": 2.5,
+  "confidence": 0.44
+ },
+ "lldb": {
+  "score": 2.31,
+  "confidence": 0.27
+ },
+ "afplay": {
+  "score": 2.19,
+  "confidence": 0.64
+ },
+ "csrutil": {
+  "score": 2.55,
+  "confidence": 0.62
+ },
+ "hdiutil": {
+  "score": 2.7,
+  "confidence": 0.66
+ },
+ "ipconfig": {
+  "score": 1.16,
+  "confidence": 0.42
+ },
+ "java_home": {
+  "score": 2.48,
+  "confidence": 0.52
+ },
+ "leaks": {
+  "score": 2.35,
+  "confidence": 0.5
+ },
+ "kextload": {
+  "score": 1.45,
+  "confidence": 0.58
+ },
+ "otool": {
+  "score": 2.6,
+  "confidence": 0.64
+ },
+ "install_name_tool": {
+  "score": 1.54,
+  "confidence": 0.63
+ },
+ "sample": {
+  "score": 1.61,
+  "confidence": 0.52
+ },
+ "vmmap": {
+  "score": 1.72,
+  "confidence": 0.55
+ },
+ "srm": {
+  "score": 2.51,
+  "confidence": 0.43
+ },
+ "mdimport": {
+  "score": 2.32,
+  "confidence": 0.57
+ },
+ "ibtool": {
+  "score": 0.95,
+  "confidence": 0.71
+ },
+ "fsck_hfs": {
+  "score": 1.81,
+  "confidence": 0.48
+ },
+ "mount_apfs": {
+  "score": 2.04,
+  "confidence": 0.48
+ },
+ "fsck_apfs": {
+  "score": 1.81,
+  "confidence": 0.48
+ },
+ "kextstat": {
+  "score": 1.9,
+  "confidence": 0.47
+ },
+ "atsutil": {
+  "score": 0.98,
+  "confidence": 0.69
+ },
+ "lsregister": {
+  "score": 1.58,
+  "confidence": 0.62
+ },
+ "dseditgroup": {
+  "score": 2.08,
+  "confidence": 0.51
+ },
+ "dscacheutil": {
+  "score": 2.37,
+  "confidence": 0.62
+ },
+ "osacompile": {
+  "score": 1.8,
+  "confidence": 0.53
+ },
+ "syslog": {
+  "score": 2.24,
+  "confidence": 0.26
+ },
+ "sandbox-exec": {
+  "score": 1.6,
+  "confidence": 0.6
+ },
+ "kextunload": {
+  "score": 1.57,
+  "confidence": 0.55
+ },
+ "instruments": {
+  "score": 1.93,
+  "confidence": 0.4
+ },
+ "atos": {
+  "score": 1.41,
+  "confidence": 0.66
+ },
+ "rosetta": {
+  "score": 2.28,
+  "confidence": 0.24
+ },
+ "aa": {
+  "score": 0.81,
+  "confidence": 0.6
+ },
+ "asr": {
+  "score": 1.81,
+  "confidence": 0.52
+ },
+ "mdls": {
+  "score": 2.3,
+  "confidence": 0.64
+ },
+ "mdutil": {
+  "score": 2.53,
+  "confidence": 0.65
+ },
+ "nettop": {
+  "score": 2.35,
+  "confidence": 0.6
+ },
+ "powermetrics": {
+  "score": 2.04,
+  "confidence": 0.47
+ },
+ "purge": {
+  "score": 1.86,
+  "confidence": 0.45
+ },
+ "qlmanage": {
+  "score": 2.03,
+  "confidence": 0.45
+ },
+ "scutil": {
+  "score": 2.16,
+  "confidence": 0.55
+ },
+ "SetFile": {
+  "score": 1.95,
+  "confidence": 0.47
+ },
+ "spctl": {
+  "score": 1.86,
+  "confidence": 0.54
+ },
+ "spindump": {
+  "score": 1.34,
+  "confidence": 0.66
+ },
+ "systemsetup": {
+  "score": 2.62,
+  "confidence": 0.64
+ },
+ "tccutil": {
+  "score": 1.6,
+  "confidence": 0.62
+ },
+ "textutil": {
+  "score": 1.63,
+  "confidence": 0.62
+ },
+ "trash": {
+  "score": 2.95,
+  "confidence": 0.51
+ },
+ "xed": {
+  "score": 1.78,
+  "confidence": 0.08
+ },
+ "fs_usage": {
+  "score": 2.05,
+  "confidence": 0.48
+ },
+ "path_helper": {
+  "score": 1.89,
+  "confidence": 0.48
+ },
+ "automator": {
+  "score": 2.02,
+  "confidence": 0.41
+ },
+ "afconvert": {
+  "score": 1.1,
+  "confidence": 0.7
+ },
+ "ioreg": {
+  "score": 2.32,
+  "confidence": 0.57
+ },
+ "dscl": {
+  "score": 2.31,
+  "confidence": 0.62
+ },
+ "sysadminctl": {
+  "score": 1.41,
+  "confidence": 0.57
+ },
+ "profiles": {
+  "score": 1.85,
+  "confidence": 0.32
+ },
+ "pkgbuild": {
+  "score": 1.87,
+  "confidence": 0.52
+ },
+ "productbuild": {
+  "score": 1.08,
+  "confidence": 0.72
+ },
+ "auvaltool": {
+  "score": 0.66,
+  "confidence": 0.68
+ },
+ "cvfsck": {
+  "score": 1.19,
+  "confidence": 0.4
+ },
+ "fm": {
+  "score": 1.55,
+  "confidence": 0.22
+ },
+ "GetFileInfo": {
+  "score": 2.13,
+  "confidence": 0.6
+ },
+ "hdid": {
+  "score": 1.56,
+  "confidence": 0.46
+ },
+ "lsappinfo": {
+  "score": 1.61,
+  "confidence": 0.62
+ },
+ "pwpolicy": {
+  "score": 1.72,
+  "confidence": 0.52
+ },
+ "SafeEjectGPU": {
+  "score": 0.49,
+  "confidence": 0.75
+ },
+ "sdef": {
+  "score": 1.81,
+  "confidence": 0.56
+ },
+ "xip": {
+  "score": 2.14,
+  "confidence": 0.46
+ },
+ "xml2man": {
+  "score": 1.09,
+  "confidence": 0.62
+ },
+ "chkpasswd": {
+  "score": 1.07,
+  "confidence": 0.48
+ },
+ "hostinfo": {
+  "score": 2.05,
+  "confidence": 0.43
+ },
+ "latency": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ "lskq": {
+  "score": 0.78,
+  "confidence": 0.63
+ },
+ "lsmp": {
+  "score": 1.05,
+  "confidence": 0.47
+ },
+ "memory_pressure": {
+  "score": 1.52,
+  "confidence": 0.52
+ },
+ "sc_usage": {
+  "score": 1.26,
+  "confidence": 0.35
+ },
+ "stackshot": {
+  "score": 0.93,
+  "confidence": 0.53
+ },
+ "taskpolicy": {
+  "score": 0.72,
+  "confidence": 0.65
+ },
+ "vm_purgeable_stat": {
+  "score": 0.28,
+  "confidence": 0.88
+ },
+ "wait4path": {
+  "score": 0.99,
+  "confidence": 0.53
+ },
+ "zprint": {
+  "score": 1.1,
+  "confidence": 0.43
+ },
+ "dnctl": {
+  "score": 0.99,
+  "confidence": 0.51
+ },
+ "fsck_fskit": {
+  "score": 1.15,
+  "confidence": 0.44
+ },
+ "newfs_fskit": {
+  "score": 0.36,
+  "confidence": 0.83
+ },
+ "SystemStarter": {
+  "score": 1.17,
+  "confidence": 0.6
+ },
+ "dns-sd": {
+  "score": 2.53,
+  "confidence": 0.64
+ },
+ "wdutil": {
+  "score": 0.75,
+  "confidence": 0.64
+ },
+ "lsbom": {
+  "score": 1.18,
+  "confidence": 0.68
+ },
+ "systemextensionsctl": {
+  "score": 1.16,
+  "confidence": 0.7
+ },
+ "systemkeychain": {
+  "score": 1.82,
+  "confidence": 0.43
+ },
+ "xctrace": {
+  "score": 1.62,
+  "confidence": 0.62
+ },
+ "zlog": {
+  "score": 0.98,
+  "confidence": 0.52
+ },
+ "ltop": {
+  "score": 2.67,
+  "confidence": 0.05
+ },
+ "SplitForks": {
+  "score": 0.56,
+  "confidence": 0.74
+ },
+ "DeRez": {
+  "score": 0.31,
+  "confidence": 0.85
+ },
+ "Rez": {
+  "score": 0.49,
+  "confidence": 0.76
+ },
+ "newfs_hfs": {
+  "score": 0.83,
+  "confidence": 0.59
+ },
+ "newfs_apfs": {
+  "score": 0.97,
+  "confidence": 0.52
+ },
+ "hfs.util": {
+  "score": 0.44,
+  "confidence": 0.78
+ },
+ "apfs.util": {
+  "score": 0.81,
+  "confidence": 0.62
+ },
+ "mdmclient": {
+  "score": 1.1,
+  "confidence": 0.66
+ },
+ "dsconfigad": {
+  "score": 1.42,
+  "confidence": 0.56
+ },
+ "dsimport": {
+  "score": 0.96,
+  "confidence": 0.64
+ },
+ "createhomedir": {
+  "score": 1.49,
+  "confidence": 0.49
+ },
+ "sharing": {
+  "score": 2.09,
+  "confidence": 0.24
+ },
+ "osalang": {
+  "score": 0.97,
+  "confidence": 0.51
+ },
+ "nicl": {
+  "score": 1.78,
+  "confidence": 0.42
+ },
+ "niutil": {
+  "score": 1.09,
+  "confidence": 0.68
+ },
+ "mcxquery": {
+  "score": 1.13,
+  "confidence": 0.61
+ },
+ "scselect": {
+  "score": 1.46,
+  "confidence": 0.62
+ },
+ "certtool": {
+  "score": 0.9,
+  "confidence": 0.57
+ },
+ "kextcache": {
+  "score": 1.73,
+  "confidence": 0.56
+ },
+ "csreq": {
+  "score": 1.17,
+  "confidence": 0.68
+ },
+ "authopen": {
+  "score": 1.29,
+  "confidence": 0.63
+ },
+ "mkbom": {
+  "score": 0.71,
+  "confidence": 0.64
+ },
+ "productsign": {
+  "score": 1.03,
+  "confidence": 0.63
+ },
+ "kextfind": {
+  "score": 1.46,
+  "confidence": 0.62
+ },
+ "kextutil": {
+  "score": 1.3,
+  "confidence": 0.66
+ },
+ "heap": {
+  "score": 1.78,
+  "confidence": 0.1
+ },
+ "malloc_history": {
+  "score": 0.65,
+  "confidence": 0.68
+ },
+ "dyld_info": {
+  "score": 0.38,
+  "confidence": 0.8
+ },
+ "dsymutil": {
+  "score": 1.6,
+  "confidence": 0.62
+ },
+ "codesign_allocate": {
+  "score": 0.67,
+  "confidence": 0.67
+ },
+ "stringdups": {
+  "score": 0.79,
+  "confidence": 0.62
+ },
+ "vtool": {
+  "score": 0.98,
+  "confidence": 0.5
+ },
+ "bitcode_strip": {
+  "score": 0.42,
+  "confidence": 0.79
+ },
+ "xar": {
+  "score": 1.71,
+  "confidence": 0.53
+ },
+ "metal": {
+  "score": 1.28,
+  "confidence": 0.33
+ }
+}
