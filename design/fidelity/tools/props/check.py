@@ -31,6 +31,7 @@ def found(name, code, text):
     if broke: return [('broke', None, l) for l in broke]
     if name == 'places': return [(l.split()[0], None, l) for l in lines[1:] if not re.search(r'without floor 0%', l)] # what is hidden of the empty room is not a finding: `scenery` looks at the critters themselves
     if name == 'scenery': return [(f'{l.split()[0]} {k}', int(q), f'{l.split()[0]} {k} {q}% hidden') for l in lines[1:] for k, q in re.findall(r'([\w-]+) (\d+)%', l)]
+    if name == 'feet' and code: return [(l.split()[1].rstrip(':'), None, l) for l in lines if l.startswith('FINDING')] or [('-', None, l) for l in lines]
     if name == 'vanish': return [(l.split()[0], None, l) for l in lines if '{' in l]
     return [('-', None, l) for l in lines] if code else []
 used = set()

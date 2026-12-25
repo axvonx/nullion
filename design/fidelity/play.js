@@ -45,7 +45,7 @@ setInterval(clock, 60);
 
 // ---- the page
 const ui = document.createElement('div'); ui.className = 'play'; sec.querySelector('.viewer-wrap').after(ui);
-ui.innerHTML = `<div class="pl-bar"><button type="button" class="big" data-a="day">Another day</button><button type="button" data-a="back" hidden>Back to the day</button><span class="pl-acts"></span></div>
+ui.innerHTML = `<div class="pl-bar"><button type="button" class="big" data-a="day">Another day</button><button type="button" data-a="back" hidden>Back to the day</button><span class="pl-acts"></span>${L.rim ? '<button type="button" data-a="rim" aria-pressed="true">Brighter outline: on</button>' : ''}</div>
   <div class="pl-now" aria-live="polite"></div><div class="pl-note" hidden><div class="pl-m"><button type="button" data-m="good">Good as it is</button><button type="button" data-m="change">Change it</button></div><textarea rows="2" aria-label="A note on this one" placeholder="What should change?"></textarea></div>
   <h2>Props</h2><p class="pl-hint">Still, no face. Pick one to see it alone.</p><div class="pl-g pl-p"></div>
   <h2>Critters</h2><p class="pl-hint">Everyone who can turn up in ${T0}, commonest first. Pick one to see it alone in its place.</p><div class="pl-g pl-c"></div>
@@ -74,7 +74,7 @@ function solo(k) { cur.solo = k; S.solo = true; const p = pairOf(k), t = now(); 
   render(); if (sec.getBoundingClientRect().top < -200) sec.scrollIntoView({ block: 'start', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }); }
 function showDay(n, move = true) { const was = cur.solo; cur = { day: n, solo: null }; S.solo = false; shell({ day: n }); S.hold = false; S.back = null; const { o, pr } = out(n); set(o, pr, move && !was); render(); }
 ui.addEventListener('click', (e) => { const b = e.target.closest('button'); if (!b) return; const a = b.dataset.a, k = cur.solo && (pairOf(cur.solo)?.[0] ?? cur.solo);
-  if (a === 'day') showDay(cur.solo ? cur.day : cur.day + 1); if (a === 'back') showDay(cur.day); if (['wake', 'sleep', 'arrive', 'leave'].includes(a)) act(k, a);
+  if (a === 'day') showDay(cur.solo ? cur.day : cur.day + 1); if (a === 'back') showDay(cur.day); if (a === 'rim') { P3C.rim = P3C.rim === false; b.textContent = `Brighter outline: ${P3C.rim ? 'on' : 'off'}`; b.setAttribute('aria-pressed', String(P3C.rim)); for (const x of ui.querySelectorAll('.pl-t')) stale.add(x); } if (['wake', 'sleep', 'arrive', 'leave'].includes(a)) act(k, a);
   if (b.classList.contains('pl-who')) solo(b.dataset.k);
   if (b.dataset.m) { const m = (MARK[cur.solo] ??= {}); m.mark = m.mark === b.dataset.m ? '' : b.dataset.m; keep(); render(); }
   if (a === 'queue') { const nm = (q) => (isProp(q) ? P3.defs[q].name : by.get(q)?.name ?? q), L_ = Object.entries(MARK).filter(([q, m]) => q !== '*' && (m.mark || m.text)), text = [`${T0} on the layers page`, MARK['*']?.text ? `On the whole layer: ${MARK['*'].text}` : '', ...L_.map(([q, m]) => `${nm(q)} (${q}): ${m.mark || 'note'}${m.text ? `, "${m.text}"` : ''}`)].filter(Boolean).join('\n');

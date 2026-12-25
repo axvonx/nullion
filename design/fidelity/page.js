@@ -132,7 +132,10 @@ const bkernel = (sigma) => { const q = Math.round(sigma * 10); if (!BKS.has(q)) 
 /** After the grade: the bloom (owner: "give them more bloom when rendered. i quite liked that effect"), every prop pixel
  * giving off its own colour blurred (a gaussian), added over the palette like the grade's bloom, stronger around a prop
  * than on it; critters a share of it (the game's critters do not glow); then the outline. */
-function visPost(canvas, mask, v) {
+/** A layer's brighter outline round its critters (owner, 2026-12-24: tried on Userspace first, "to make them easier to recognise at a glance"): { col: one of VIS_OC, k: how strong } in its play.js, or null. A prop, and a pair that is
+ * still its prop, keeps the settled dark line (their pixels are flagged in the fx mask, props3t-critters.js). */
+const rimFor = (l) => (window.P3C?.rim === false ? null : window.P3C?.L[l]?.rim ?? null);
+function visPost(canvas, mask, v, rim = null, fx = null) {
   if (!mask) return; // this frame showed no prop
   if (canvas.width !== W || canvas.height !== H) throw new Error(`props visibility wants a ${W}x${H} frame, got ${canvas.width}x${canvas.height}`);
   const g = canvas.getContext('2d', { willReadFrequently: true }), img = g.getImageData(0, 0, W, H), d = img.data;
@@ -148,15 +151,15 @@ function visPost(canvas, mask, v) {
       const i = y * W + x; if (mask[i]) continue;
       let n = -1; for (const [dx, dy] of [[1, 0], [-1, 0], [0, 1], [0, -1]]) { const xx = x + dx, yy = y + dy; if (xx >= 0 && yy >= 0 && xx < W && yy < H && mask[yy * W + xx]) { n = yy * W + xx; break; } }
       if (n < 0) continue;
-      const col = v.oc === 'dark' ? [10, 12, 18] : v.oc === 'light' ? [242, 244, 248] : (() => { const r = src[n * 4], gg = src[n * 4 + 1], b = src[n * 4 + 2], m = Math.max(r, gg, b, 1); return [r / m * 255, gg / m * 255, b / m * 255]; })();
-      for (let c = 0; c < 3; c++) d[i * 4 + c] = d[i * 4 + c] + (col[c] - d[i * 4 + c]) * v.outline;
+      const lit = rim && mask[n] === 2 && !fx?.[n], oc = lit ? rim.col : v.oc, k = lit ? rim.k : v.outline, col = oc === 'dark' ? [10, 12, 18] : oc === 'light' ? [242, 244, 248] : (() => { const r = src[n * 4], gg = src[n * 4 + 1], b = src[n * 4 + 2], m = Math.max(r, gg, b, 1); return [r / m * 255, gg / m * 255, b / m * 255]; })();
+      for (let c = 0; c < 3; c++) d[i * 4 + c] = d[i * 4 + c] + (col[c] - d[i * 4 + c]) * k;
     }
   }
   g.putImageData(img, 0, 0);
 }
 /** visPost for a finer frame: the glow is the same size in the picture, so it is blurred at the game's size and blended
  * up; the outline is `width` of the finer pixels. */
-function visPostHi(canvas, mask, v, width) {
+function visPostHi(canvas, mask, v, width, rim = null, fx = null) {
   const w = canvas.width, h = canvas.height, g = canvas.getContext('2d', { willReadFrequently: true }), img = g.getImageData(0, 0, w, h), d = img.data;
   if (v.bloom > 0) {
     const BK = bkernel(v.radius), a = new Float32Array(W * H * 3), n = new Uint16Array(W * H), cx = Int32Array.from({ length: w }, (_, x) => Math.floor((x * W) / w));
@@ -166,13 +169,13 @@ function visPostHi(canvas, mask, v, width) {
     addSmooth(d, w, h, a, v.bloom * 255, mask, 0.37 * v.bloom * 255);
   }
   if (v.outline > 0 && width > 0) {
-    const src = v.oc === 'own' ? d.slice() : null, rows = new Uint8Array(h); for (let y = 0; y < h; y++) if (mask.subarray(y * w, (y + 1) * w).some((q) => q)) rows.fill(1, Math.max(0, y - width), Math.min(h, y + width + 1));
+    const src = v.oc === 'own' || rim?.col === 'own' ? d.slice() : null, rows = new Uint8Array(h); for (let y = 0; y < h; y++) if (mask.subarray(y * w, (y + 1) * w).some((q) => q)) rows.fill(1, Math.max(0, y - width), Math.min(h, y + width + 1));
     for (let y = 0; y < h; y++) if (rows[y]) for (let x = 0; x < w; x++) {
       const i = y * w + x; if (mask[i]) continue;
       let n = -1; for (let r = 1; r <= width && n < 0; r++) { if (x + r < w && mask[i + r]) n = i + r; else if (x >= r && mask[i - r]) n = i - r; else if (y + r < h && mask[i + r * w]) n = i + r * w; else if (y >= r && mask[i - r * w]) n = i - r * w; }
       if (n < 0) continue;
-      const col = v.oc === 'dark' ? [10, 12, 18] : v.oc === 'light' ? [242, 244, 248] : (() => { const r = src[n * 4], gg = src[n * 4 + 1], b = src[n * 4 + 2], m = Math.max(r, gg, b, 1); return [r / m * 255, gg / m * 255, b / m * 255]; })();
-      for (let c = 0; c < 3; c++) d[i * 4 + c] += (col[c] - d[i * 4 + c]) * v.outline;
+      const lit = rim && mask[n] === 2 && !fx?.[n], oc = lit ? rim.col : v.oc, k = lit ? rim.k : v.outline, col = oc === 'dark' ? [10, 12, 18] : oc === 'light' ? [242, 244, 248] : (() => { const r = src[n * 4], gg = src[n * 4 + 1], b = src[n * 4 + 2], m = Math.max(r, gg, b, 1); return [r / m * 255, gg / m * 255, b / m * 255]; })();
+      for (let c = 0; c < 3; c++) d[i * 4 + c] += (col[c] - d[i * 4 + c]) * k;
     }
   }
   g.putImageData(img, 0, 0);
@@ -396,7 +399,7 @@ function layerSection(host, layer, ids) {
       out = hc;
     } else {
       if (live) gr = applyGrade(src, G, { t, mask, palette, mat });
-      if (st.stage === 'p3') { visPost(src, pmask, visFor(layer)); P3FX.post(layer, src, (layer === 'libraries' ? P3B : T3).lastFxMask()); }
+      if (st.stage === 'p3') { visPost(src, pmask, visFor(layer), rimFor(layer), (layer === 'libraries' ? P3B : T3).lastFxMask()); P3FX.post(layer, src, (layer === 'libraries' ? P3B : T3).lastFxMask()); }
       if (pw < W) { // coarser: the scene's own effects layer joins the frame, then the frame is averaged down and re-snapped
         const g2 = src.getContext('2d', { willReadFrequently: true }); g2.imageSmoothingEnabled = true; g2.drawImage(fxc, 0, 0, W, H);
         const lo = coarsen(g2.getImageData(0, 0, W, H).data, pw, pxHeight(pw), palette, G.keep);
@@ -745,7 +748,7 @@ function layerSection(host, layer, ids) {
       if (mat) { ramp = new Int16Array(w * h); for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) ramp[y * w + x] = mat.ramp[Math.floor((y * H) / h) * W + Math.floor((x * W) / w)]; }
       gradeSize(w, h); try { applyGrade(c, G, { t, mask: null, palette: pal.arr, mat: mat && { ramp, names: mat.names } }); } finally { gradeSize(W, H); }
     }
-    if (hi.prop) visPostHi(c, hi.prop, v, o.outline);
+    if (hi.prop) visPostHi(c, hi.prop, v, o.outline, rimFor(layer), hi.fx);
     P3FX.post(layer, c, hi.fx);
     return { canvas: c, fx: null };
   }

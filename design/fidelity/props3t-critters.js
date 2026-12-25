@@ -105,6 +105,8 @@ function lights(THREE, o, G, post, band, tone) { // -> (u, scale): sets the glow
       else for (const q of h.r > 1 ? [h.r / 2, h.r] : [1]) set(rim(r++), h.col, q * px * size, r, h.k * (1.15 - q / (h.r + 1))); } // two rims, the outer one thinner sown
     for (const l of rims) for (const [s, q] of l.on) { s.visible = l.lit; s.geometry = q.geometry; } for (const l of discs) l.s.visible = l.lit; };
 }
+/** A pair that is still its prop: flagged in the picture of who is where, so that a layer's brighter outline (page.js, rimFor) leaves it alone until it wakes. */
+const still = (o, on) => o.traverse((m) => { if (m.isMesh) m.userData.fx = on; });
 /** Moves a drawing to a moment of its loop. Some work out a rope's ends in the world, taking for granted that they stand at its middle, as on their card: so posed alone, out of the scene. */
 const tickAlone = (M, u) => { const p = M.G.parent; M.G.parent = null; try { M.G.updateMatrixWorld(true); M.tick(u); } finally { M.G.parent = p; } };
 /** A drawing that also works on the finished picture comes in two forms: that picture on a card, and its bare model (owner, 2026-12-24: "add a toggle so things like
@@ -148,6 +150,7 @@ function buildForm(layer, k, o, THREE, band, alt = false) {
     const puff = (q, up, x = 0, y = 0) => bits.forEach((b, i) => { if (q <= 0 || q >= 1) return; const a = i / bits.length * 6.283 + 0.3, r = h * (0.18 + 0.45 * Math.sqrt(q)); b.visible = true; b.position.set(x + Math.cos(a) * r, y + h * (up ? 0.25 + 0.9 * q * (0.5 + (i % 3) * 0.3) : 0.05 + 0.16 * Math.sin(q * 3.14)), Math.sin(a) * r * 0.5); b.scale.setScalar(h * 0.075 * (1 - q)); b.rotation.set(q * 5 + i, q * 4, 0); });
     // a pair's creature that comes to its prop: it takes shape in a puff of cubes a little way off, and goes the same way (never just blinks out, wherever it stands)
     if (pair) pair.pose(M, awake, t, { ...live, puff: (o) => { const p = outer.worldToLocal(o.getWorldPosition(new THREE.Vector3())); puff(e?.ev === 'sleep' ? 1 - awake / 0.24 : awake / 0.24, e?.ev === 'sleep', p.x, p.y); } });
+    if (pair && L.rim) still(outer, awake <= 0.02);
     snap(now); // the flat picture is taken last, so it shows this moment's pose and not the one before
     if (e?.ev === 'arrive') { const f = st(0, 0.42, k1), sq = k1 > 0.42 ? Math.sin(Math.min(1, (k1 - 0.42) / 0.4) * 3.14) * 0.14 : 0; inner.position.y = h * 1.1 * (1 - f * f); inner.scale.set(1 + sq, 1 - sq, 1 + sq); puff((k1 - 0.4) / 0.6, false); outer.visible = dt >= 0; } // drops in, a puff of cubes
     else if (e?.ev === 'leave') { const q = Math.max(0.001, 1 - st(0, 0.45, k1)); inner.scale.setScalar(q); inner.position.y = h * 0.25 * (1 - q); puff((k1 - 0.12) / 0.88, true); outer.visible = true; } // breaks into cubes
@@ -219,6 +222,7 @@ P3C.asProp = (k, { size, rest = 0, plays = false, pair = null, turn = 0, legs = 
   const o = window.SP_SKETCH[k]; if (!o) throw new Error(`props: no drawing ${k}`);
   const M = o.make(), g = new THREE.Group(), s = new THREE.Group(); s.add(M.G); g.add(s); s.scale.setScalar(size); s.rotation.y = turn; if (legs) legs({ g, s, K, THREE, mat });
   const band = mat(Object.values(P3C.L)[0].band ?? 'critter').userData.band, tone = toneOf(Object.keys(P3C.L)[0], k), tint = () => { claim(M.G, band, tone); };
+  if (Object.values(P3C.L)[0].rim) still(M.G, true);
   const pose = (t) => { tickAlone(M, plays ? (t / o.secs) % 1 : rest); pair?.pose(M, 0, t, { prop: true }); tint(); };
   pose(0); return { obj: g, tick: pose };
 };

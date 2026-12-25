@@ -1,11 +1,12 @@
 #!/usr/bin/env python3
 """readers.py <layer>[:critter,critter] ...: do people who know nothing of this project still see what each critter is and does, now that it stands in its scene?
 Records the critters in their scenes (clips.mjs), shows them to blind readers (ideas/lib/read_glance.py, lean Sonnet calls) and prints those that read worse than on their
-cards (ideas/readable/final.json) or are not seen at all. Without critters: all of the layer. Everything lands in tools/props/out/readers/."""
-import json, pathlib, shutil, subprocess, sys
+cards (ideas/readable/final.json) or are not seen at all. Without critters: all of the layer. Everything lands in tools/props/out/readers/.
+RIM=0 shows them without the layer's brighter outline (-> out/readers-plain/), to compare."""
+import json, os, pathlib, shutil, subprocess, sys
 from concurrent.futures import ThreadPoolExecutor
 from PIL import Image
-F = pathlib.Path(__file__).resolve().parents[2]; O = F / 'tools/props/out/readers'
+F = pathlib.Path(__file__).resolve().parents[2]; O = F / 'tools/props/out' / ('readers' if os.environ.get('RIM') != '0' else 'readers-plain')
 if len(sys.argv) < 2: raise SystemExit(__doc__)
 jobs = [(a.partition(':')[0], a.partition(':')[2] or 'all') for a in sys.argv[1:]]; clips = O / 'clips'; clips.mkdir(parents=True, exist_ok=True)
 for f in clips.glob('*'): f.unlink()

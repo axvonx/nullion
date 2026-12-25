@@ -138,6 +138,6 @@ P3.def('crit-daemon', { layer: L, name: 'Horned daemon', game: 'Horned Daemon', 
   } });
 
 const LABEL = ['the near kerb, hopping up onto the pavement by the sign and down again', 'the middle of the avenue', 'the road before the El, at the right'];
-P3.seat(VID, [0, 1, 2].map((k) => ({ id: 'crit' + k, mount: 'roam', label: LABEL[k], only: ['crit-daemon'],
-  path: (t) => { const s = state(k, t); return { at: [s.x, s.y, s.z], yaw: s.yaw }; } })));
+P3.seat(VID, [...[0, 1, 2].map((k) => ({ id: 'crit' + k, mount: 'roam', label: LABEL[k], only: ['crit-daemon'],
+  path: (t) => { const s = state(k, t); return { at: [s.x, s.y, s.z], yaw: s.yaw }; } })), ...(P3.PROP_SEATS?.[VID] ?? [])]); // and the props' (props3t/userspace.js)
 }
