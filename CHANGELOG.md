@@ -8,6 +8,8 @@ player-facing release notes, when they exist, live in `writing/`.
 
 ## Unreleased
 
+## 0.31.0-alpha — 2026-12-25
+
 - Finished days and Endless runs keep each round's prompt, answer and rejected guesses, so achievements and old end cards can look back at them; days already played keep only their tiers. (minor)
 
 ## 0.30.1-alpha — 2026-12-25
