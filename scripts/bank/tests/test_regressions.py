@@ -339,9 +339,9 @@ class Pins(unittest.TestCase):
 
     GOOD = {"bitflip": {"name": "A", "why": "exotic"}, "womm": [{"name": "B", "kind": "joke", "why": "the clever pick"}],
             "contenders": {"bitflip": [{"name": "C", "why": "c"}, {"name": "D", "why": "d"}],
-                           "womm": [{"name": "E", "kind": "insider", "why": "e"}, {"name": "F", "kind": "joke", "why": "f"}]}}
+                           "womm": [{"name": "E", "kind": "reach", "why": "e"}, {"name": "F", "kind": "joke", "why": "f"}]}}
 
-    def test_womm_pick_needs_a_kind(self):  # 2026-11-30: a pick names why a show-off says it (joke or insider)
+    def test_womm_pick_needs_a_kind(self):  # 2026-11-30: a pick names why a show-off says it (joke or reach)
         bad = json.loads(json.dumps(self.GOOD))
         del bad["womm"][0]["kind"]
         with self.assertRaisesRegex(ValueError, "kind"):
@@ -3399,6 +3399,37 @@ class MissesRereadBeforeWrite(unittest.TestCase):
         self.assertEqual(n, 1)
         self.assertIn("Quux", inbox)
         self.assertIn("Zorbulon", inbox)
+
+
+AW = load("apply_womm_sheet", "scripts/bank/apply-womm-sheet.py")
+
+
+class WommSheet(unittest.TestCase):
+    """2026-12-24: the owner's Works on my machine re-pick, applied from its sheet. A pick may be a non-member (a pun), an
+    answer from any tier, or one already picked with a new quip; the pick it replaces goes back to the scored tiers."""
+
+    def test_the_section_becomes_the_sheets_picks(self):
+        t = BANK.format(cid="thing").replace("## Bit Flip", "## Works on my machine\n- Old\n  note: old\n- Keep\n  note: stale\n\n## Bit Flip")
+        b = BE.Bank(pathlib.Path("thing.md"), t)
+        said, q = AW.repick(b, [("Keep", "fresh"), ("swift", "taylor's version"), ("hash browns", "salted")])
+        after = b.render()
+        BE.check(t, after, b.path, owner=True, quipped=q)
+        self.assertIn("## Works on my machine\n- Keep\n  note: fresh\n- Swift\n  note: taylor's version\n- hash browns\n  note: salted\n", after)
+        self.assertIn("## Null pointer exception\n- Old (auto)\n", after)
+        self.assertNotIn("note: old", after)
+        again = BE.Bank(b.path, after)
+        AW.repick(again, [("Keep", "fresh"), ("swift", "taylor's version"), ("hash browns", "salted")])
+        self.assertEqual(again.render(), after)
+        with self.assertRaisesRegex(BE.BankEditError, "alias of 'Alpha'"):  # a confirmed line keeps its aliases
+            AW.repick(BE.Bank(b.path, t), [("alpha-alias", "x")])
+
+    def test_the_sheet_reads_whole(self):
+        sheet = ("- [x] **1. Name a lock** · `lock` · 2 picks\n  - Bit Flip: none · Works on my machine: deadlock (why: “a (b)”) · "
+                 "Works on my machine: padlock (why: “c”)\n- [ ] **2. Name a wiki** · `wiki` · x\n  - Bit Flip: none · Works on my "
+                 "machine: W (why: “d”)\n\n**Drops today's pick (2):** `a` (MIP*); `b-c` (S (x)).\n")
+        self.assertEqual(AW.read_sheet(sheet), ({"lock": [("deadlock", "a (b)"), ("padlock", "c")]}, {"a": "MIP*", "b-c": "S (x)"}))
+        with self.assertRaises(SystemExit):
+            AW.read_sheet(sheet.replace("(2):", "(3):"))
 
 
 class TriageUnkeyable(unittest.TestCase):
