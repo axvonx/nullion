@@ -9,7 +9,7 @@ queue current").
 ## Waiting since 2026-12-25
 
 1. **Ways down:** the polished daily ones are approved and in the game. Every Endless room has the way you picked, and you greenlit bringing them into the game: being built.
-2. **Achievements:** the look (G2, your brightness) and an Error rarity, for the perfect day only, are settled. Still yours: the names and ticks on `REVIEW-achievements.md`.
+2. **Achievements:** the look (G2, your brightness) and an Error rarity, for the perfect day only, are settled. Still yours: the names and ticks on `REVIEW-achievements.md`, which has 16 new ideas since 2026-12-25.
 3. **The words** of the new Field Manual pages and the Endless sign are an agent's, for you to rewrite: `npm run writing:report -- --pages`.
 4. **Sounds for the 3D daily, round 3** (`.lavish/sound3d/editor.html`): three new ways down to edit in the sound editor (off the ledge, the winding stair, the lock pins); the shaft and the ice are done. The vault door, rings and furnace come next, as real set pieces. Six small sounds are approved; still open: whether the other ten follow.
 
@@ -70,9 +70,10 @@ queue current").
    ("tutor" scores the Tomy Tutor). Claude recommends dropping 9 (Tutor, Trial, Tach, Che, Chopper, Slingshot, Valley,
    Poly, Retire) and keeping 44 that are the names people use (Impala, Geode, Seam). Those reads are guessed, not
    sourced. A tick keeps and an untick drops; then tell Claude, and it drops them through bankedit.
-8. **`REVIEW-achievements.md`: the mechanics of the real achievements list (2026-12-17), 34 items, 25 ticked.**
-   Condition, tier (an estimate) and reward for each, names and descriptions blank for you. The first 7 need you: new
-   saved data (hearts per round, run length: a minor bump), the Void's waking, and the secret ones' definitions. Tick,
+8. **`REVIEW-achievements.md`: the mechanics of the real achievements list (2026-12-17, revised 2026-12-25), 49 items, 39 ticked.**
+   Condition, tier (an estimate) and reward for each, names and descriptions blank for you. The first 6 need you: new
+   saved data (hearts per round, run length: a minor bump), the Void's waking, the hat. Then the new "how you played"
+   ideas. The first release is the daily and Field Manual ones; Endless ones wait until it reopens. Tick,
    name what you like, then tell Claude: it builds the ticked ones into `src/game/` in place of the lorem ipsum.
 
 ## Two drafts just under the recall bar (2026-12-07)
@@ -264,8 +265,8 @@ owner name, 201 are borrowed copies, 252 are Endless-only props and 179 appear i
 The look is built in the debug build: open the cursor icon (top left) → Achievements, on Real or Sample. Feel-check
 the gold lock's rattle and the unlock drop, the pop-up, and the shelves on a phone. The list is placeholders (lorem
 ipsum) until you write the real one; decisions are in `USER-PROFILE-PLAN.md`. **The mechanics are drafted
-(2026-12-17): `REVIEW-achievements.md`**, 34 items (25 ticked), conditions, tiers and rewards, names blank for you;
-its first 7 need you (new saved data or a definition). Five pins still wait on the real list:
+(2026-12-17): `REVIEW-achievements.md`**, 49 items (39 ticked), conditions, tiers and rewards, names blank for you;
+its first 6 need you (new saved data or a definition). Five pins still wait on the real list:
 revives, past runs as tape cartridges, "The Full Stack", the fast-dive button, and machine unlocks.
 
 ## 4. Feel checks in the browser (can't be judged from screenshots)
