@@ -10,6 +10,7 @@ player-facing release notes, when they exist, live in `writing/`.
 
 - The intro waits for the player's first key or tap, with a blinking caret, so it is never silent. (patch)
 - The intro's brackets clear the Ready button's slices and line up exactly with the cursor's own; Skip reads over the world. (patch)
+- The intro's line of code is just `strlen("nullion")`: less to read in the time, and one line on phones too. (patch)
 - A page left over from before an update reloads itself when a file it needs is gone, instead of stopping on "Failed to fetch dynamically imported module". (patch)
 
 ## 0.28.0-alpha — 2026-12-24

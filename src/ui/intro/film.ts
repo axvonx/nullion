@@ -61,7 +61,7 @@ export interface Layout {
   lineY(cursor: Box): [number, number];
 }
 
-/** Below this many CSS px across, the code wraps and the last line breaks in two. */
+/** Below this many CSS px across, the last line breaks in two. */
 const NARROW = 700;
 
 /** `ratio`: canvas px per screen px. `scenePx`: screen px per scene px. Designed at 1280 × 720 and 390 × 844. */
@@ -113,10 +113,10 @@ export interface Shot {
   draw(f: Film, t: number): void;
 }
 
-const ABOVE = 'printf("%zu\\n",';
+// Only the call: with the printf around it, people read strlen and nothing else (owner, 2026-12-25).
 const CALL = 'strlen("';
 export const NAME = 'nullion';
-const REST = '"));';
+const REST = '")';
 
 const each = (times: readonly number[], beat: IntroBeat) => times.map((t, i) => [t, beat, i] as const);
 /** n moments after `from`, the last at `to`. */
@@ -153,8 +153,7 @@ function codeAt(A: Layout, zoom: number, p: number) {
   const nm = A.name * zoom;
   const y = A.codeY;
   const pad = 2.4 * s;
-  const head = A.narrow ? CALL : `${ABOVE} ${CALL}`;
-  const pre = head.length * 8 * s;
+  const pre = CALL.length * 8 * s;
   const mid = wordWidth(NAME) * nm + 2 * pad;
   const post = REST.length * 8 * s;
   const x0 = Math.round(A.W / 2 - mix(pre + mid / 2, (pre + mid + post) / 2, p));
@@ -162,7 +161,7 @@ function codeAt(A: Layout, zoom: number, p: number) {
   return {
     x0,
     name: lay('title', NAME, x, y, nm),
-    left: [...(A.narrow ? lay('code', ABOVE, x0, y - 21 * s, s, DIM) : []), ...lay('code', head, x0, y, s, DIM)],
+    left: lay('code', CALL, x0, y, s, DIM),
     right: lay('code', REST, x0 + pre + mid, y, s, DIM),
     /** The caret after n letters of the name. */
     typed: (n: number): Box => [x + (n ? wordWidth(NAME.slice(0, n)) + 2 : 0) * nm, y - 8 * nm, 5 * nm, 8 * nm],
@@ -277,7 +276,7 @@ export const SHOTS = {
       }, t, Math.max(0, t - 0.75));
     },
   },
-  /** Enter: the program prints 7. The code collapses toward it, and the 7 rises into the title face. */
+  /** Enter: it answers 7. The code collapses toward it, and the 7 rises into the title face. */
   run: {
     sec: 1.5, black: true, cues: [[0, 'enter', 0], [0.2, 'print', 0], [0.51, 'wipe', 0], [0.84, 'rise', 0], [1.38, 'land', 0]],
     draw(f, t) {
@@ -285,7 +284,7 @@ export const SHOTS = {
       black(f);
       const g = codeAt(A, 1, 1);
       const all = [...g.left, ...g.name, ...g.right];
-      const y = A.codeY + A.code * 26; // the program's output
+      const y = A.codeY + A.code * 26; // the answer
       const top = bothLines(f).top;
       const from = lay('code', NAME.length.toString(), g.x0, y, A.code)[0]!;
       const [clear, up, dur] = [0.51, 0.84, 0.54];

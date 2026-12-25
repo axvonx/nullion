@@ -21,7 +21,7 @@ be unfair.
 | `cells.ts` | How things move: letters as pixel cells, the Beam style, the caret, the brackets, the light. |
 | `intro.ts` | The live half: the clock, the player's keys, skipping, and what the real game does during each shot. |
 | `../../audio/intro-sounds.ts` | One sound per cue, in C major. |
-| `writing/intro.md` | The words. Both 7 lines must start with 7, the number `strlen("nullion")` prints. |
+| `writing/intro.md` | The words. Both 7 lines must start with 7, what `strlen("nullion")` is. The code is only that call, on one line everywhere (owner, 2026-12-25: with the `printf` round it, people read `strlen` and nothing else). |
 
 ## Changing it when the world changes
 

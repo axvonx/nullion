@@ -1,7 +1,7 @@
 # First-run intro
 
 The words of the intro new players see once, before the title screen (`src/ui/intro`, `docs/intro.md`). The two lines
-with a 7 must start with that 7: it is what the line of code `strlen("nullion")` prints.
+with a 7 must start with that 7: it is what the line of code `strlen("nullion")` is.
 
 ## intro.hint.keys
 where: small, under the caret on the black opening screen, on a device with a mouse and keyboard
@@ -21,7 +21,7 @@ Tap anywhere
 
 ## intro.prompts
 where: the first big line of the intro
-when: the program has printed 7
+when: `strlen("nullion")` has answered 7
 max: 28
 vars: {prompts}
 status: owner
