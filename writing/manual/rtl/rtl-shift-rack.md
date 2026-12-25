@@ -1,11 +1,17 @@
 # Bucket-Brigade Rack
 
-id: rtl-shift-rack · tag: BUCKET-BRIGADE · kind: prop · rarity: common · status: draft
+id: rtl-shift-rack · tag: BUCKET-BRIGADE · kind: prop · rarity: common · status: preliminary
 
-<!-- drafted by scripts/manual-from-desk.py from design/naming record e:rtl-shift-rack; review the name, text and rarity, then set status: approved -->
-Shift Register. A wall-mounted horizontal rail holding four sliding square tiles in a row, with a spring-loaded pusher at the left end.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+At every beat the sprung end feeds a tile onto the rail, and the one at the far end drops off.
 
-> Part of the Logic gates scenery.
+> A shift register is a chain of flip-flops that passes each bit one place along on every clock tick.
 
 ## Sightings
 - rtl · rtl-shift-rack
+
+## Rumour
+first on, first off, one place at a time
+
+## See also
+- rtl-flip-latch

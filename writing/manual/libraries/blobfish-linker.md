@@ -10,6 +10,7 @@ Partway between soft and firm, it settles into three labelled parts.
 
 ## Sightings
 - libraries · cast:blobfish-linker
+- linker · cast:blobfish-linker
 
 ## Bugs
 The third part weighs nothing in the file and knows it.

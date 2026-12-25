@@ -1,11 +1,17 @@
 # Recombination Diode
 
-id: bg-led-bulb · tag: RECOMBINATION · kind: prop · rarity: common · status: draft
+id: bg-led-bulb · tag: RECOMBINATION · kind: prop · rarity: common · status: preliminary
 
-<!-- drafted by scripts/manual-from-desk.py from design/naming record e:bg-led-bulb; review the name, text and rarity, then set status: approved -->
-Radiative recombination. A tiny domed glass LED bulb standing on two wire leads, glowing with a single bright cyan spark at its tip.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+Glows on its two long legs, goes dark for a spell, and glows again.
 
-> Part of the Band gap scenery.
+> In a light-emitting diode electrons recombine with holes and give off light whose colour follows the band gap.
 
 ## Sightings
 - bandgap · bg-led-bulb
+
+## Rumour
+a lamp that shines when something falls
+
+## See also
+- bg-photon-lamp

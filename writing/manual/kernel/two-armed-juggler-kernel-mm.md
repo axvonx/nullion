@@ -9,6 +9,7 @@ Runs pages to and from the cabinet so busily that the work on the screen stays a
 
 ## Sightings
 - kernel · cast:two-armed-juggler-kernel-mm
+- kernel-mm · cast:two-armed-juggler-kernel-mm
 
 ## Bugs
 Has asked for more arms, which is the wrong part.

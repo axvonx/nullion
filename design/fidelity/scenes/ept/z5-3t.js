@@ -281,7 +281,7 @@ function world(P) {
   const sun = K.sun(scene, { toSun: [0.2, 1, 0.22], colour: 0xe0fff8, intensity: 0.34, centre: [0, 0, 6], size: 15, depth: 40, mapSize: 1024, bias: -0.0004, normalBias: 0.03 });
   sun.shadow.radius = 2;
   scene.fog = new THREE.Fog(0x010a0a, 22, 52);
-  const c = camera(P), cam = new THREE.PerspectiveCamera((2 * Math.atan(85 / c.f) * 180) / Math.PI, 300 / 170, 0.1, 90);
+  const c = camera(P), cam = new THREE.PerspectiveCamera((2 * Math.atan(85 / c.f) * 180) / Math.PI, 300 / 170, 0.1, 90); cam.setViewOffset(300, 170, 0, 0, 300, 170); /* the whole picture: the game slides it down (SP_DOWN) */
   cam.position.copy(V(...c.eye)); cam.up.copy(V(...c.up)); cam.lookAt(V(...add(c.eye, c.fwd, 10))); cam.updateMatrixWorld(); cam.updateProjectionMatrix();
   const w = { scene, cam, update: (t) => { for (const a of anim) a(t); } };
   worlds.set(key, w); return w;

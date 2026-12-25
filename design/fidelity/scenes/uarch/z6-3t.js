@@ -231,7 +231,7 @@ function build(c) {
   // ---- the eight boats, on the plan: surface, run up to the jetty head, work, cross to the berth, sink in number order ----
   const { T, CYC } = PLAN;
   const rings = T.map(() => [0, 1].map(() => { const r = mesh(new THREE.RingGeometry(0.95, 1.08, 28), MT.edge, false); r.rotation.x = -Math.PI / 2; r.position.y = 0.05; r.visible = false; G.add(r); return r; }));
-  const boats = T.map((q) => { const b = buildBoat(q.i); b.root.scale.setScalar(BS); b.root.visible = false; G.add(b.root); let pl = null; if (q.i % 3 === 0) { pl = new THREE.PointLight(0xd0ecff, 12, 7, 1.5); pl.position.y = 1.6; b.root.add(pl); } return { ...b, pl, q }; });
+  const boats = T.map((q) => { const b = buildBoat(q.i); b.root.scale.setScalar(BS); b.root.visible = false; G.add(b.root); let pl = null; if (q.i % 3 === 0) { pl = new THREE.PointLight(0xd0ecff, 12, 7, 1.5); G.add(pl); /* beside the boat, not in it: a lamp that comes and goes with a hidden boat makes three.js build every shader again (0.1 to 1.5 s) */ } return { ...b, pl, q }; });
   anim.push((t, on) => {
     const tau = ((on ? t : 0) + 6.0) % CYC;
     for (const b of boats) {
@@ -248,7 +248,7 @@ function build(c) {
       b.root.position.set(P.x, -3.2 * P.sub + 0.1 + 0.05 * Math.sin(tau * 2.2 + q.i * 1.7) * (1 - P.sub), -P.z);
       b.hullG.rotation.y = P.h; b.hullG.rotation.z = 0.04 * Math.sin(tau * 1.7 + q.i);
       b.board.scale.setScalar(P.ph === 'work' ? 1 + 0.12 * (0.5 + 0.5 * Math.sin(tau * 6)) : 1);
-      if (b.pl) b.pl.intensity = 12 * (1 - P.sub);
+      if (b.pl) { b.pl.intensity = 12 * (1 - P.sub); b.pl.position.copy(b.root.position); b.pl.position.y += 1.6 * BS; }
     }
   });
   c.cyc = CYC;

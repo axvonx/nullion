@@ -10,6 +10,8 @@ Shines yellow over a coated plate without harm, while its blue cousin spoils it.
 
 ## Sightings
 - ring-3 · cast:firefly-litho
+- litho · cast:firefly-litho
+- bandgap · cast:firefly-litho
 
 ## Rumour
 two lamps with wings; only one is welcome

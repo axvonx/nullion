@@ -12,7 +12,7 @@ import { V4_LIBRARIES } from './v4/libraries';
 import { drawSetpiece } from './v4/setpieces';
 import { LANDAUER_DROP, LENS_PHASES, LensWarpGL, lensFrame, type LensGeom, type StackTexture } from './singularity-lens';
 import { ORBIT_PULL_MS, ORBIT_WAKE_MS, OrbitPull, orbitScoreBed, type OrbitStack } from './singularity-orbit';
-import { HOLE, setHoleActive, type OrbitWarp } from './black-hole';
+import { HOLE, setHoleActive, type HoleSpot, type HoleWake, type OrbitWarp } from './black-hole';
 import { worldArtTime } from './art-v4';
 import './singularity.css';
 
@@ -70,7 +70,9 @@ export interface SingularityOpts {
   /** Hand every entity and critter on screen to the finale (null gives them back): they follow the cursor in. */
   worldWarp?: (warp: OrbitWarp | null) => void;
   /** Where the world drew the Landauer hole this frame (CSS px): the orbit look reads it every frame. */
-  hole?: () => { x: number; y: number };
+  hole?: () => HoleSpot;
+  /** Wake the hole of a 3D room, which draws it itself (undefined gives it back). */
+  wake?: (w: HoleWake | undefined) => void;
   /** Slide the world's view down (scene px; 0 restores): the orbit look centres the hole with it. */
   viewShift?: (px: number) => void;
   /** Returns the live screen rect of the victory card so foreground props bounce gently around its perimeter. */
@@ -1041,6 +1043,7 @@ export class SingularityFinale {
       vh: this.vh,
       scene,
       hole,
+      wake: (w) => this.opts?.wake?.(w),
       stack: shown,
       toCss,
     });
@@ -1059,6 +1062,7 @@ export class SingularityFinale {
       setHoleActive(false);
       this.opts?.cursorWarp?.(null);
       this.opts?.worldWarp?.(null);
+      this.opts?.wake?.(undefined);
       this.opts?.viewShift?.(0);
     }
     this.orbit = null;

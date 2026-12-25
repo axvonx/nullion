@@ -10,6 +10,8 @@ Holds four beads in four hands and keeps losing the fifth.
 
 ## Sightings
 - ring-3 · cast:spare-bead-bandgap
+- bandgap · cast:spare-bead-bandgap
+- landauer · cast:spare-bead-bandgap
 
 ## Rumour
 one bead more than it has hands for

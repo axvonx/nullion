@@ -1,11 +1,17 @@
 # Silicon Boule
 
-id: li-boule · tag: SILICON-BOULE · kind: prop · rarity: common · status: draft
+id: li-boule · tag: SILICON-BOULE · kind: prop · rarity: common · status: preliminary
 
-<!-- drafted by scripts/manual-from-desk.py from design/naming record e:li-boule; review the name, text and rarity, then set status: approved -->
-Czochralski monocrystalline silicon ingot. A cylindrical violet silicon ingot with a tapered conical top and thin seed-crystal rod, resting horizontally in a dark-indigo V-block cradle.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+Lies full length in its cradle, the thin seed still at its tip, while a glint runs along it.
 
-> Part of the Silicon lattice scenery.
+> The Czochralski method grows one silicon crystal by dipping a seed into the melt and slowly pulling it up.
 
 ## Sightings
 - litho · li-boule
+
+## Rumour
+long, violet and all of one piece
+
+## See also
+- li-wafer-boat

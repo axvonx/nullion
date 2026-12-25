@@ -1,11 +1,14 @@
 # Peering Exchange
 
-id: net-ixp · tag: PEERING · kind: prop · rarity: common · status: draft
+id: net-ixp · tag: PEERING · kind: prop · rarity: common · status: preliminary
 
-<!-- drafted by scripts/manual-from-desk.py from design/naming record e:net-ixp; review the name, text and rarity, then set status: approved -->
-A large framed switchboard panel with a blue header bar and four vertical light-blue bays, each topped by a dark bezel with an animated green status light on the leftmost unit.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+Cords loop between its four bays, and a single green lamp walks along the fronts.
 
-> Stands for internet Exchange Point (IXP) peering fabric.
+> At an internet exchange point, separate networks plug into shared switches and pass traffic to each other directly.
 
 ## Sightings
-- internet · net-ixp · A large framed switchboard panel with a blue header bar and four vertical light-blue bays, each topped by a dark bezel with an animated green status light on the leftmost unit.
+- internet · net-ixp
+
+## Rumour
+the neighbours all meet in one room with cords

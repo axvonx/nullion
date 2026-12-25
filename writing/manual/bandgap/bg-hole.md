@@ -1,11 +1,18 @@
 # Positive Absence
 
-id: bg-hole · tag: POSITIVE · kind: prop · rarity: common · status: draft
+id: bg-hole · tag: POSITIVE · kind: prop · rarity: common · status: preliminary
 
-<!-- drafted by scripts/manual-from-desk.py from design/naming record e:bg-hole; review the name, text and rarity, then set status: approved -->
-A hollow cyan octagonal pixel ring with an empty white interior representing an absent electron.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+The gap in this crystal model moves about as one neighbour after another fills it.
 
-> Stands for electron hole quasiparticle.
+> A hole is a missing electron in the valence band, and it behaves as a carrier of positive charge.
 
 ## Sightings
-- bandgap · bg-hole · A hollow cyan octagonal pixel ring with an empty white interior representing an absent electron.
+- bandgap · bg-hole
+
+## Rumour
+the thing that moves is what is not there
+
+## See also
+- bg-diagram
+- bg-dopant-cruet

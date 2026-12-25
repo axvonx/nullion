@@ -1,11 +1,17 @@
 # AS Milestone
 
-id: net-milestone · tag: AS-MILESTONE · kind: prop · rarity: common · status: draft
+id: net-milestone · tag: AS-MILESTONE · kind: prop · rarity: common · status: preliminary
 
-<!-- drafted by scripts/manual-from-desk.py from design/naming record e:net-milestone; review the name, text and rarity, then set status: approved -->
-Autonomous System Number (network domain boundary). A squat stone boundary bollard on a plinth with a riveted brass plate on its front face.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+Under a cap of snow, a brass plate gives the number of the network that begins here.
 
-> Part of the Internet scenery.
+> Every autonomous system on the internet has a number of its own, which routing between networks uses to name it.
 
 ## Sightings
 - internet · net-milestone
+
+## Rumour
+look for a number on a stone with snow on its head
+
+## See also
+- net-signpost

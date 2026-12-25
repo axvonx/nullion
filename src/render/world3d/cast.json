@@ -498,5 +498,645 @@
    "r3-probe",
    "r3-thermal"
   ]
+ },
+ "internet": {
+  "critters": [
+   "500-mile-mail-internet",
+   "ant-libraries",
+   "billboard-internet",
+   "cerberus-kernel-entry",
+   "cowboy-internet",
+   "crit-internet",
+   "crit-internet-drone",
+   "drone-internet",
+   "echo-hare-internet",
+   "full-windsock-internet",
+   "giraffe-internet",
+   "kitsune-browser",
+   "marmot-internet",
+   "mojibake-fish-libraries",
+   "possum-internet",
+   "satellite-internet",
+   "sheep-kernel-sched",
+   "shuffle-buntings-internet",
+   "slime-mould-internet",
+   "squeezebox-internet",
+   "syn-penguins-internet",
+   "two-generals-internet"
+  ],
+  "props": [
+   "net-cable",
+   "net-cipher",
+   "net-ixp",
+   "net-milestone",
+   "net-parcel",
+   "net-rolodex",
+   "net-router",
+   "net-signpost"
+  ]
+ },
+ "browser": {
+  "critters": [
+   "angler-browser",
+   "cookie-mouse-browser",
+   "crit-browser",
+   "dark-mode-pigeon-browser",
+   "fetch-dog-browser",
+   "ghost-drawer-uarch",
+   "hoop-snake-browser",
+   "hot-potato-runtime",
+   "kitsune-browser",
+   "late-frame-browser",
+   "leshy-runtime",
+   "mojibake-fish-libraries",
+   "private-fox-browser",
+   "refresh-finch-browser",
+   "teapot-418-browser",
+   "tick-bot-browser",
+   "torn-chameleon-browser"
+  ],
+  "props": [
+   "br-box-matryoshka",
+   "br-cookie",
+   "br-cors-turnstile",
+   "br-dom-bonsai",
+   "br-endless-roll",
+   "br-paint-roller",
+   "br-perf-recorder",
+   "br-shadow-screen",
+   "br-viewport",
+   "br-worker-pager"
+  ]
+ },
+ "bytecode": {
+  "critters": [
+   "cafe-babe-bytecode",
+   "comment-mangle-bytecode",
+   "crit-bytecode",
+   "crit-opcodebyte",
+   "eight-teeth-bytecode",
+   "hat-toad-bytecode",
+   "hound-bytecode",
+   "nan-moth-microcode",
+   "newt-bytecode",
+   "sum-nutcracker-bytecode",
+   "tile-hopper-bytecode",
+   "trusting-trust-bytecode"
+  ],
+  "props": [
+   "bc-bonsai",
+   "bc-chopper",
+   "bc-compass",
+   "bc-constpool",
+   "bc-metronome",
+   "bc-parsetree",
+   "bc-pez",
+   "bc-punchcard",
+   "bc-rt-interp",
+   "bc-switchyard"
+  ]
+ },
+ "jit": {
+  "critters": [
+   "chameleon-jit",
+   "crit-jit",
+   "leshy-runtime",
+   "light-lifter-jit",
+   "loop-unroller-jit",
+   "own-rails-jit",
+   "rut-roller-jit",
+   "skate-bot-jit",
+   "sweep-shears-linker",
+   "warmup-moth-jit"
+  ],
+  "props": [
+   "jit-deopt",
+   "jit-forge",
+   "jit-inline-cache",
+   "jit-megamorphic",
+   "jit-osr-switch",
+   "jit-register-anvil",
+   "jit-trace-recorder",
+   "jit-warmup-bellows"
+  ]
+ },
+ "linker": {
+  "critters": [
+   "blobfish-linker",
+   "crit-linker",
+   "crit-linker-alt",
+   "cuckoo-linker",
+   "half-second-linker",
+   "missing-piece-linker",
+   "mole-linker",
+   "one-man-band-linker",
+   "shared-socket-linker",
+   "too-short-linker",
+   "two-trip-pigeon-linker"
+  ],
+  "props": [
+   "ld-abi-gauge",
+   "ld-elf-canister",
+   "ld-got-rack",
+   "ld-lazy",
+   "ld-plt-jumper",
+   "ld-rpath-post",
+   "ld-splicer",
+   "ld-switchboard"
+  ]
+ },
+ "kernel-entry": {
+  "critters": [
+   "bottomless-bin-kernel-vfs",
+   "card-swapper-kernel-entry",
+   "cerberus-kernel-entry",
+   "crit-kernel-entry",
+   "crit-kernel-entry-alt",
+   "dangling-shadow-userspace",
+   "gauge-crab-kernel-vfs",
+   "lost-found-sack-kernel-vfs",
+   "mode-hat-kernel-entry",
+   "mount-pot-kernel-vfs",
+   "picky-toad-kernel-entry",
+   "sch-tongs-kernel-sched",
+   "slip-mouth-kernel-entry",
+   "tear-calendar-libraries",
+   "two-name-page-kernel-vfs"
+  ],
+  "props": [
+   "ke-cred",
+   "ke-gatehouse",
+   "ke-ioctl",
+   "ke-ptrace",
+   "ke-seccomp",
+   "ke-uaccess",
+   "ke-vdso"
+  ]
+ },
+ "kernel-vfs": {
+  "critters": [
+   "bottomless-bin-kernel-vfs",
+   "crit-kernel-entry-alt@kernel-vfs",
+   "crit-kernel-entry@kernel-vfs",
+   "dangling-shadow-userspace",
+   "gauge-crab-kernel-vfs",
+   "lost-found-sack-kernel-vfs",
+   "mount-pot-kernel-vfs",
+   "sch-tongs-kernel-sched",
+   "tear-calendar-libraries",
+   "two-name-page-kernel-vfs"
+  ],
+  "props": [
+   "ke-fdtable",
+   "ke-vfs-mount",
+   "kv-dentry-drawer",
+   "kv-eloop",
+   "kv-fileops",
+   "kv-inode-rack",
+   "kv-pathwalk",
+   "kv-superblock"
+  ]
+ },
+ "kernel-mm": {
+  "critters": [
+   "book-gap-mm-kernel-mm",
+   "cow-kernel-mm",
+   "crit-threadbot@kernel-mm",
+   "dead-beef-kernel-mm",
+   "hahakigami-kernel-mm",
+   "heron-kernel",
+   "mm-squeeze-kernel-mm",
+   "mm-tiles-kernel-mm",
+   "mm-wire-kernel-mm",
+   "night-sweeper-kernel-mm",
+   "raccoon-kernel",
+   "rowhammer-ept",
+   "runaway-quill-mm-kernel-mm",
+   "space-goose-smram",
+   "two-armed-juggler-kernel-mm",
+   "walrus-runtime"
+  ],
+  "props": [
+   "km-pagecache",
+   "km-readahead",
+   "km-reclaim",
+   "km-swaptank",
+   "km-writeback",
+   "kr-buddyblocks",
+   "kr-rationbox",
+   "kr-rolodex",
+   "kr-slabtray"
+  ]
+ },
+ "kernel-block": {
+  "critters": [
+   "blk-parity-kernel-block",
+   "blk-retry-kernel-block",
+   "crit-kernel-entry-alt@kernel-block",
+   "crit-kernel-entry@kernel-block",
+   "golem-firmware",
+   "gremlin-drivers",
+   "hasty-disk-kernel-block",
+   "hedgehog-kernel-block",
+   "mirror-ducks-kernel-block",
+   "shouting-disks-kernel-block"
+  ],
+  "props": [
+   "kb-bio",
+   "kb-pallet",
+   "kb-platters",
+   "kb-plug",
+   "kb-split",
+   "kb-tagboard",
+   "kb-wbt",
+   "kr-elevator"
+  ]
+ },
+ "kernel-sched": {
+  "critters": [
+   "b6-r1-key-ring-1",
+   "crit-threadbot@kernel-sched",
+   "dormouse-kernel-sched",
+   "fair-jug-kernel-sched",
+   "fate-kernel-sched",
+   "one-key-runtime",
+   "round-robin-kernel-sched",
+   "sch-sofa-kernel-sched",
+   "sch-tongs-kernel-sched",
+   "sheep-kernel-sched",
+   "tick-clock-kernel-arch",
+   "tortoise-kernel-sched",
+   "turnstile-libraries",
+   "two-generals-internet"
+  ],
+  "props": [
+   "kr-metronome",
+   "kr-watchdog",
+   "ks-balance",
+   "ks-idle",
+   "ks-nice",
+   "ks-switchto",
+   "ks-timeclock",
+   "ks-vruntime"
+  ]
+ },
+ "kernel-arch": {
+  "critters": [
+   "arch-shutter-kernel-arch",
+   "arch-sign-kernel-arch",
+   "arch-tumble-kernel-arch",
+   "b6-r1-key-ring-1",
+   "crit-spurious",
+   "dormouse-kernel-sched",
+   "fair-jug-kernel-sched",
+   "fate-kernel-sched",
+   "leap-second-kernel-arch",
+   "one-key-runtime",
+   "round-robin-kernel-sched",
+   "sch-sofa-kernel-sched",
+   "sch-tongs-kernel-sched",
+   "sheep-kernel-sched",
+   "tick-clock-kernel-arch",
+   "tortoise-kernel-sched",
+   "turnstile-libraries",
+   "two-generals-internet"
+  ],
+  "props": [
+   "ka-apic",
+   "ka-apicbank",
+   "ka-cas",
+   "ka-fence",
+   "ka-ipi",
+   "ka-nmi",
+   "ka-rcu",
+   "ka-spinlock"
+  ]
+ },
+ "bus-fabric": {
+  "critters": [
+   "all-ones-bus-fabric",
+   "centipede-bus-fabric",
+   "crit-bus-fabric",
+   "eels-bus-fabric",
+   "gremlin-drivers",
+   "marmot-internet",
+   "posted-swift-bus-fabric",
+   "replay-reel-bus-fabric",
+   "sagging-card-bus-fabric"
+  ],
+  "props": [
+   "bf-crossbar",
+   "bf-dmaring",
+   "bf-iommu",
+   "bf-lane",
+   "bf-mmio",
+   "bf-pcieswitch",
+   "bf-retimer",
+   "bf-tlp"
+  ]
+ },
+ "vmm": {
+  "critters": [
+   "b6-vmm-costume-vmm",
+   "b6-vmm-cuckoo-vmm",
+   "b6-vmm-jack-vmm",
+   "baku-vmm",
+   "crit-vmm",
+   "hermit-guest",
+   "horse-vmm",
+   "kitsune-browser",
+   "puffer-vmm",
+   "snapshot-stack-vmm"
+  ],
+  "props": [
+   "vmm-balloon",
+   "vmm-ghostcard",
+   "vmm-ovmf",
+   "vmm-qemu",
+   "vmm-serial",
+   "vmm-snapshot",
+   "vmm-vfio",
+   "vmm-virtio",
+   "vmm-watchdog"
+  ]
+ },
+ "ept": {
+  "critters": [
+   "b6-ept-chalk-ept",
+   "b6-ept-screen-ept",
+   "big-slippers-ept",
+   "centipede-ept",
+   "crit-ept",
+   "foreshadow-ept",
+   "raccoon-kernel",
+   "rowhammer-ept",
+   "tile-hopper-ept"
+  ],
+  "props": [
+   "ept-canister",
+   "ept-fault-reel",
+   "ept-matrix",
+   "ept-pigeonhole",
+   "ept-root-plaque",
+   "ept-switchstand",
+   "ept-tlb-stamp",
+   "ept-walker"
+  ]
+ },
+ "smram": {
+  "critters": [
+   "b6-r2-padlock-ring-2",
+   "crit-smram",
+   "dust-sheet-smram",
+   "memory-sinkhole-smram",
+   "peek-chest-smram",
+   "picture-over-safe-smram",
+   "rowhammer-ept",
+   "sixteen-again-smram",
+   "space-goose-smram",
+   "tortoise-smram"
+  ],
+  "props": [
+   "sm-dlck",
+   "sm-dopen",
+   "sm-handler",
+   "sm-rsm",
+   "sm-savestate",
+   "sm-smbase",
+   "sm-smi-bell",
+   "sm-tseg",
+   "sm-vaultdoor"
+  ]
+ },
+ "me-minix-user": {
+  "critters": [
+   "barrel-organ-me-minix-user",
+   "biting-laptop-me-minix-user",
+   "cricket-me-minix-user",
+   "crit-me-minix-user",
+   "domovoi-userspace",
+   "dormouse-me-minix-user",
+   "ghost-tray-me-minix-user",
+   "self-button-me-minix-user",
+   "tin-comeback-mouse-me-minix-user"
+  ],
+  "props": [
+   "mx-amt-intercom",
+   "mx-httpd-dispenser",
+   "mx-ipc-capsule",
+   "mx-pm-timeclock",
+   "mx-rs-starter",
+   "mx-tcp-manifold",
+   "mx-vfs-rolodex",
+   "mx-watchdog-clock"
+  ]
+ },
+ "me-minix-kern": {
+  "critters": [
+   "arch-shutter-kernel-arch",
+   "arch-sign-kernel-arch",
+   "arch-tumble-kernel-arch",
+   "b6-r1-key-ring-1",
+   "bolt-press-me-minix-kern",
+   "crit-me-minix-kern",
+   "leap-second-kernel-arch",
+   "pantograph-me-minix-kern",
+   "sandglass-runner-me-minix-kern",
+   "tick-clock-kernel-arch"
+  ],
+  "props": [
+   "mk-annunciator",
+   "mk-endpoint",
+   "mk-grantkey",
+   "mk-microkern",
+   "mk-pneumatic",
+   "mk-ringbuffer",
+   "mk-sandbox",
+   "mk-schedwheel",
+   "mk-watchdog"
+  ]
+ },
+ "microcode": {
+  "critters": [
+   "blobfish-microcode",
+   "coelacanth-microcode",
+   "crit-uarch@microcode",
+   "every-lever-microcode",
+   "fine-work-cabinet-microcode",
+   "halt-catch-fire-microcode",
+   "nan-moth-microcode",
+   "snail-microcode",
+   "three-bead-tumbler-microcode",
+   "three-dial-porter-microcode"
+  ],
+  "props": [
+   "mc-camshaft",
+   "mc-cartridge",
+   "mc-fdiv",
+   "mc-fuse",
+   "mc-patchram",
+   "mc-roll",
+   "mc-rom",
+   "mc-seal"
+  ]
+ },
+ "uarch": {
+  "critters": [
+   "bat-bus-fabric",
+   "crit-uarch",
+   "fever-haze-uarch",
+   "finish-first-door-microcode",
+   "ghost-drawer-uarch",
+   "hollow-bubble-uarch",
+   "pelican-uarch",
+   "shuffle-buntings-internet",
+   "space-goose-smram",
+   "stage-fish-uarch",
+   "three-chicks-uarch",
+   "tortoise-uarch",
+   "unbuilder-uarch"
+  ],
+  "props": [
+   "ua-alu",
+   "ua-bpred",
+   "ua-clock",
+   "ua-l1",
+   "ua-pipeline",
+   "ua-regfile",
+   "ua-rob",
+   "ua-storebuf",
+   "ua-tlb"
+  ]
+ },
+ "rtl": {
+  "critters": [
+   "cat-rtl",
+   "crit-rtl",
+   "either-not-both-rtl",
+   "evolved-circuit-rtl",
+   "glitch-spike-rtl",
+   "ostrich-cmos",
+   "three-no-wheel-rtl",
+   "tick-striders-rtl",
+   "two-ended-wire-rtl",
+   "unknown-stain-rtl"
+  ],
+  "props": [
+   "rtl-carry-abacus",
+   "rtl-flip-latch",
+   "rtl-htree",
+   "rtl-logic-analyzer",
+   "rtl-nand-press",
+   "rtl-shift-rack",
+   "rtl-state-drum",
+   "rtl-track-switch",
+   "rtl-truth-pegboard"
+  ]
+ },
+ "cmos": {
+  "critters": [
+   "cm-darkblock-cmos",
+   "cm-leak-cmos",
+   "crit-cmos",
+   "crit-cmos-pair",
+   "fin-swimmer-cmos",
+   "hamster-cmos",
+   "hole-queue-cmos",
+   "hover-gate-cmos",
+   "iron-snail-cmos",
+   "relay-moth-drivers",
+   "tortoise-cmos",
+   "weather-house-cmos",
+   "wisp-bandgap"
+  ],
+  "props": [
+   "cm-busbar",
+   "cm-capacitor",
+   "cm-cmp",
+   "cm-finfet",
+   "cm-mask",
+   "cm-probe",
+   "cm-tub",
+   "cm-viatower",
+   "cm-void"
+  ]
+ },
+ "litho": {
+  "critters": [
+   "bunny-suit-litho",
+   "crit-litho",
+   "firefly-litho",
+   "hot-ring-litho",
+   "li-droplet-litho",
+   "mushroom-litho",
+   "salamander-litho",
+   "seed-spider-litho",
+   "wafer-cutter-litho",
+   "wafer-roller-litho"
+  ],
+  "props": [
+   "li-boule",
+   "li-coater",
+   "li-grating",
+   "li-lattice",
+   "li-mask",
+   "li-resist",
+   "li-reticle",
+   "li-wafer-boat"
+  ]
+ },
+ "bandgap": {
+  "critters": [
+   "bg-bloch-bandgap",
+   "bg-wide-bandgap",
+   "bunny-suit-litho",
+   "coil-bandgap",
+   "crit-bandgap",
+   "firefly-litho",
+   "li-droplet-litho",
+   "mushroom-litho",
+   "salamander-litho",
+   "seed-spider-litho",
+   "spare-bead-bandgap",
+   "wafer-roller-litho",
+   "wall-ghost-bandgap",
+   "wisp-bandgap"
+  ],
+  "props": [
+   "bg-diagram",
+   "bg-dopant-cruet",
+   "bg-fermi-gauge",
+   "bg-hole",
+   "bg-led-bulb",
+   "bg-photon-lamp",
+   "bg-tunnel-wall",
+   "bg-wave-tank",
+   "bg-zener-gate"
+  ]
+ },
+ "landauer": {
+  "critters": [
+   "bg-bloch-bandgap",
+   "bg-wide-bandgap",
+   "coil-bandgap",
+   "crit-demon",
+   "jellyfish-landauer",
+   "la-hide-landauer",
+   "la-tweezer-landauer",
+   "retrace-crab-landauer",
+   "slate-puff-landauer",
+   "spare-bead-bandgap",
+   "wall-ghost-bandgap",
+   "wisp-bandgap"
+  ],
+  "props": [
+   "la-bellows",
+   "la-calorimeter",
+   "la-demon",
+   "la-pendulum",
+   "la-radiator",
+   "la-szilard",
+   "la-thermometer"
+  ]
  }
 }

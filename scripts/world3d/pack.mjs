@@ -11,7 +11,10 @@ import path from 'node:path';
 import { minify } from 'vite';
 
 const W = '.lavish/fidelity', OUT = 'public/world', MANIFEST = 'src/render/world3d/rooms.json';
-const ROOMS = ['application', 'runtime', 'libraries', 'userspace', 'kernel', 'drivers', 'firmware', 'ring-1', 'ring-2', 'ring-3'];
+const ROOMS = ['application', 'runtime', 'libraries', 'userspace', 'kernel', 'drivers', 'firmware', 'ring-1', 'ring-2', 'ring-3',
+  // Endless's own
+  'internet', 'browser', 'bytecode', 'jit', 'linker', 'kernel-entry', 'kernel-vfs', 'kernel-mm', 'kernel-block', 'kernel-sched', 'kernel-arch', 'bus-fabric', 'vmm', 'ept', 'smram',
+  'me-minix-user', 'me-minix-kern', 'microcode', 'uarch', 'rtl', 'cmos', 'litho', 'bandgap', 'landauer'];
 const read = (f) => fs.readFileSync(path.join(W, f), 'utf8');
 const fail = (m) => { throw new Error(`pack: ${m}`); };
 
@@ -68,9 +71,7 @@ const lib = put('lib', 'js', await small('lib.js', base));
 const ways = put('descents', 'js', await small('descents.js', read('dive/descents.js')));
 // the stills are stills.mjs's: kept as they are
 const stills = fs.existsSync(MANIFEST) ? (JSON.parse(fs.readFileSync(MANIFEST, 'utf8')).stills ?? {}) : {};
-// the Endless "not finished" screen (.lavish/fidelity/wip): one script of its own, asked for only when it is opened
-const wip = put('wip', 'js', read('wip/out/wip.js'));
-const manifest = { wip, lib, ways, shell: "", rooms: {}, stills };
+const manifest = { lib, ways, shell: "", rooms: {}, stills };
 /** The page's own small script: which versions of its scene there are, and which one it shows. */
 const saysOf = (id) => {
   const m = /^\s*window\.SP_ASSETS = (\{.*\}); window\.SP_ORDER = (\{.*\});?\s*$/.exec(pages.get(id)[2].text) ?? fail(`${id}: its page's settings have changed shape`);
@@ -89,6 +90,11 @@ for (const [n, id] of ROOMS.entries()) {
     if (at < 0 || end < at || (f !== 'phone.js' && rest.indexOf(text, at + 1) >= 0)) fail(`${id}: ${f} is not in its page as it is on disk: rebuild the room`);
     if (rest.slice(0, at).trim()) parts.push(put(`${id}-${parts.length}`, 'js', await small(`${id}.js`, rest.slice(0, at))));
     parts.push(shared[f]);
+    if (f === 'phone.js') { // the daily's phone shots are in it; Endless's rooms each have a file of their own after it
+      const own = `props3t/${id}.phone.js`;
+      if (fs.existsSync(path.join(W, own))) parts.push(put(`${id}-phone`, 'js', await small(own, read(own))));
+      else if (!new RegExp(`^\\s*(views\\.|')?${id}'?\\s*[:=]`, 'm').test(text) && !text.includes(`views['${id}']`)) fail(`${id}: no phone shot, in phone.js or in ${own}`);
+    }
     rest = rest.slice(end);
   }
   if (rest.trim()) parts.push(put(`${id}-${parts.length}`, 'js', await small(`${id}-end.js`, rest)));

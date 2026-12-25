@@ -9,6 +9,7 @@ Covers the floor in broad soft strides where others pick across tile by tile.
 
 ## Sightings
 - ring-1 · cast:big-slippers-ept
+- ept · cast:big-slippers-ept
 
 ## Bugs
 Claims the whole square even when it only wanted a corner.

@@ -1,11 +1,17 @@
-# Tanenbaum Switch
+# Tanenbaum Model
 
-id: mk-microkern · tag: TANENBAUM · kind: prop · rarity: common · status: draft
+id: mk-microkern · tag: TANENBAUM · kind: prop · rarity: common · status: preliminary
 
-<!-- drafted by scripts/manual-from-desk.py from design/naming record e:mk-microkern; review the name, text and rarity, then set status: approved -->
-Four dark amber-bordered corner boxes wired by diagonal dotted buses to a central gold-rimmed square containing a smaller amber block.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+A small round house piped to four huts, with everything that might break kept in the huts.
 
-> Stands for MINIX 3 microkernel architecture.
+> A microkernel keeps little more than scheduling, interrupts and message passing in kernel mode.
 
 ## Sightings
-- me-minix-kern · mk-microkern · Four dark amber-bordered corner boxes wired by diagonal dotted buses to a central gold-rimmed square containing a smaller amber block.
+- me-minix-kern · mk-microkern
+
+## Bugs
+Has been defending this floor plan against monolithic kernels since 1992.
+
+## Rumour
+the house stays small on purpose

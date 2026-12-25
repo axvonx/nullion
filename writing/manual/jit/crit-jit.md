@@ -1,11 +1,14 @@
 # Cinder Dart
 
-id: crit-jit · tag: CINDER-DART · kind: critter · rarity: common · status: draft
+id: crit-jit · tag: CINDER-DART · kind: critter · rarity: common · status: preliminary
 
-<!-- drafted by scripts/manual-from-desk.py from design/naming record c:jit:core; review the name, text and rarity, then set status: approved -->
-A tiny orange-red square ember with a bright yellow notch and a detached gold spark pixel trailing to its left.
+<!-- preliminary: an agent wrote these words (for the 3D rooms); rewrite them, then set status: approved -->
+A square ember skids across the foundry sand in bursts, then sits a moment and dims.
 
-> Stands for hot execution trace.
+> Compilers that work while a program runs spend their effort on hot code, the small part that is executed most.
 
 ## Sightings
-- jit · critter · A tiny orange-red square ember with a bright yellow notch and a detached gold spark pixel trailing to its left.
+- jit · critter
+
+## Rumour
+still warm from the last loop

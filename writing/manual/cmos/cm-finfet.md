@@ -1,11 +1,17 @@
 # FinFET Cell
 
-id: cm-finfet · tag: FINFET-CELL · kind: prop · rarity: common · status: draft
+id: cm-finfet · tag: FINFET-CELL · kind: prop · rarity: common · status: preliminary
 
-<!-- drafted by scripts/manual-from-desk.py from design/naming record e:cm-finfet; review the name, text and rarity, then set status: approved -->
-A top-down transistor layout showing a teal active region bisected by a vertical purple gate bar and flanked by two orange source-drain pads with white contacts.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+Little sparks run through the thin fin whenever the gate saddled across it lights up.
 
-> Stands for finFET MOSFET transistor.
+> A FinFET raises the channel into a fin so that the gate wraps three sides of it and controls leakage better.
 
 ## Sightings
-- cmos · cm-finfet · A top-down transistor layout showing a teal active region bisected by a vertical purple gate bar and flanked by two orange source-drain pads with white contacts.
+- cmos · cm-finfet
+
+## Rumour
+a saddle with no rider, holding on from three sides
+
+## See also
+- cm-tub

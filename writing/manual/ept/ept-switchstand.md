@@ -1,11 +1,14 @@
 # DMA Switchstand
 
-id: ept-switchstand · tag: DMA · kind: prop · rarity: common · status: draft
+id: ept-switchstand · tag: DMA · kind: prop · rarity: common · status: preliminary
 
-<!-- drafted by scripts/manual-from-desk.py from design/naming record e:ept-switchstand; review the name, text and rarity, then set status: approved -->
-Intel VT-d / IOMMU DMA remapping. A grounded iron railway switchstand bolted to a baseplate with a tall weighted lever and a slotted semaphore target plate.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+A railway switch stand that keeps each device's traffic on the track it was given.
 
-> Part of the Extended page tables scenery.
+> DMA remapping hardware such as Intel VT-d can give each device its own page tables for memory access.
 
 ## Sightings
 - ept · ept-switchstand
+
+## Rumour
+cards do not get to choose their rails

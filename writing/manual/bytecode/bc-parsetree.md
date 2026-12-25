@@ -1,11 +1,17 @@
 # Parse Tree
 
-id: bc-parsetree · tag: PARSE-TREE · kind: prop · rarity: common · status: draft
+id: bc-parsetree · tag: PARSE-TREE · kind: prop · rarity: common · status: preliminary
 
-<!-- drafted by scripts/manual-from-desk.py from design/naming record e:bc-parsetree; review the name, text and rarity, then set status: approved -->
-A large symmetrical three-tier tree with a framed yellow root node, orange and green intermediate nodes, and four yellow-rimmed dark-navy leaf boxes linked by stepped diagonal edges.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+One framed box stands over two and then four, and a light works down from the top.
 
-> Stands for concrete parse tree.
+> A parser builds a tree from tokens by the rules of a grammar, so operator precedence shows in how branches nest.
 
 ## Sightings
-- bytecode · bc-parsetree · A large symmetrical three-tier tree with a framed yellow root node, orange and green intermediate nodes, and four yellow-rimmed dark-navy leaf boxes linked by stepped diagonal edges.
+- bytecode · bc-parsetree
+
+## Rumour
+your sum, standing up with its parts apart
+
+## See also
+- bc-bonsai

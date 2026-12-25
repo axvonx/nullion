@@ -1,11 +1,17 @@
 # Pneumatic Dispatch
 
-id: mx-ipc-capsule · tag: PNEUMATIC · kind: prop · rarity: common · status: draft
+id: mx-ipc-capsule · tag: PNEUMATIC · kind: prop · rarity: common · status: preliminary
 
-<!-- drafted by scripts/manual-from-desk.py from design/naming record e:mx-ipc-capsule; review the name, text and rarity, then set status: approved -->
-MINIX 3 synchronous message-passing IPC between user-space servers. A vertical brass pneumatic-tube station on a floor stand, with a hinged hatch and a cylindrical message capsule resting inside.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+The station where a server drops a short note into the tube and waits for the reply.
 
-> Part of the MINIX 3 userspace scenery.
+> MINIX 3 servers do not call into one another; they exchange small fixed-size messages through the kernel.
 
 ## Sightings
 - me-minix-user · mx-ipc-capsule
+
+## Rumour
+ask by capsule, then sit and wait
+
+## See also
+- mk-pneumatic

@@ -1,11 +1,14 @@
 # Bind-Time Beetle
 
-id: crit-linker · tag: BIND-TIME · kind: critter · rarity: common · status: draft
+id: crit-linker · tag: BIND-TIME · kind: critter · rarity: common · status: preliminary
 
-<!-- drafted by scripts/manual-from-desk.py from design/naming record c:linker:core; review the name, text and rarity, then set status: approved -->
-A small brown boxy creature with a yellow top ridge, two stubby grey legs underneath, and a pale-yellow plug prong extending to the right.
+<!-- preliminary: an agent wrote these words (for the 3D rooms); rewrite them, then set status: approved -->
+A boxy brown beetle carries a plug ahead of it up and down the floor, hopping as it goes.
 
-> Stands for dynamic linker daemon (ld.so).
+> On Linux, the dynamic linker loads the shared libraries a program needs before the program's own code starts.
 
 ## Sightings
-- linker · critter · A small brown boxy creature with a yellow top ridge, two stubby grey legs underneath, and a pale-yellow plug prong extending to the right.
+- linker · critter
+
+## Rumour
+it is looking for the socket with its name on

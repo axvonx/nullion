@@ -1,11 +1,14 @@
 # Save-State Drawer
 
-id: sm-savestate · tag: SAVE-STATE · kind: prop · rarity: common · status: draft
+id: sm-savestate · tag: SAVE-STATE · kind: prop · rarity: common · status: preliminary
 
-<!-- drafted by scripts/manual-from-desk.py from design/naming record e:sm-savestate; review the name, text and rarity, then set status: approved -->
-SMRAM Save State Map (CPU register dump on SMI entry). A heavy steel safe-deposit drawer sitting on a low base with a front pull handle and four tabbed metal index plates protruding from the top.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+Each register gets an index plate in this steel drawer, filed away for later.
 
-> Stands for SMM CPU state save area.
+> On a System Management Interrupt, the processor saves its register state into System Management RAM.
 
 ## Sightings
-- smram · sm-savestate · A dark rectangular register block with four horizontal bars, the top one highlighted in white.
+- smram · sm-savestate
+
+## Rumour
+everything in hand goes in the drawer

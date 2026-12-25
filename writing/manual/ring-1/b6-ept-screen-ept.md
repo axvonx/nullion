@@ -9,6 +9,7 @@ Displays a flower to anyone looking and turns into a saw blade when it gets to w
 
 ## Sightings
 - ring-1 · cast:b6-ept-screen-ept
+- ept · cast:b6-ept-screen-ept
 
 ## Rumour
 what is read is not what runs

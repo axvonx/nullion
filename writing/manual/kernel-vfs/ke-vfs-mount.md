@@ -1,11 +1,14 @@
 # VFS Mount Signpost
 
-id: ke-vfs-mount · tag: VFS-MOUNT · kind: prop · rarity: common · status: draft
+id: ke-vfs-mount · tag: VFS-MOUNT · kind: prop · rarity: common · status: preliminary
 
-<!-- drafted by scripts/manual-from-desk.py from design/naming record e:ke-vfs-mount; review the name, text and rarity, then set status: approved -->
-VFS mount point (vfsmount). A short iron post planted in a round floor base, topped by two riveted metal directional sign blades pointing opposite ways.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+A third blade slides onto the post and off again, adding a way to go and taking it away.
 
-> Part of the Virtual file system scenery.
+> Files in a directory with something mounted over it are hidden, not deleted, and return when it is unmounted.
 
 ## Sightings
 - kernel-vfs · ke-vfs-mount
+
+## Rumour
+there was one more direction here a moment ago

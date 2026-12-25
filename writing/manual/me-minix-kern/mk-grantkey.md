@@ -1,11 +1,14 @@
 # Grant Token
 
-id: mk-grantkey · tag: GRANT-TOKEN · kind: prop · rarity: common · status: draft
+id: mk-grantkey · tag: GRANT-TOKEN · kind: prop · rarity: common · status: preliminary
 
-<!-- drafted by scripts/manual-from-desk.py from design/naming record e:mk-grantkey; review the name, text and rarity, then set status: approved -->
-Safecopy memory grant for capability-based cross-process memory access. A small hexagonal brass passkey token resting upright in a slotted dark-iron stand, stamped with a crisp keyhole notch.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+A key standing in its block, to be handed over before another program may open one piece of memory.
 
-> Part of the MINIX 3 microkernel scenery.
+> A MINIX 3 memory grant lets a process allow another to copy one region of its memory, through the kernel.
 
 ## Sightings
 - me-minix-kern · mk-grantkey
+
+## Rumour
+it opens that drawer and no other

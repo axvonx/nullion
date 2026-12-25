@@ -10,6 +10,7 @@ Stretches confidently one way, folds it all back up and sets off the other way.
 
 ## Sightings
 - ring-3 · cast:unbuilder-uarch
+- uarch · cast:unbuilder-uarch
 
 ## Bugs
 Some of what it folds away leaves marks.

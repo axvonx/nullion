@@ -1,11 +1,17 @@
 # State Drum
 
-id: rtl-state-drum · tag: STATE-DRUM · kind: prop · rarity: common · status: draft
+id: rtl-state-drum · tag: STATE-DRUM · kind: prop · rarity: common · status: preliminary
 
-<!-- drafted by scripts/manual-from-desk.py from design/naming record e:rtl-state-drum; review the name, text and rarity, then set status: approved -->
-Finite State Machine (FSM). A small upright mechanical drum-sequencer on a weighted base, with a slotted cylinder showing one lit state window and a ratchet pawl on the side.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+Clicks round one column step at a time, showing a single pattern in its frame between ticks.
 
-> Part of the Logic gates scenery.
+> A finite state machine is in exactly one of a fixed set of states, and its state and input decide the next one.
 
 ## Sightings
 - rtl · rtl-state-drum
+
+## Rumour
+it is always somewhere, and only one somewhere
+
+## See also
+- rtl-flip-latch

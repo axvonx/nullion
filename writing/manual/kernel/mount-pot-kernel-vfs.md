@@ -9,6 +9,8 @@ Carries a small tree up to a sawn-off branch of the big one, plants itself there
 
 ## Sightings
 - kernel · cast:mount-pot-kernel-vfs
+- kernel-entry · cast:mount-pot-kernel-vfs
+- kernel-vfs · cast:mount-pot-kernel-vfs
 
 ## Rumour
 a pot looking for a sawn-off branch

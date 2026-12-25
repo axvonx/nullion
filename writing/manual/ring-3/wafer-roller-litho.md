@@ -9,6 +9,8 @@ Rolls along until its flat edge comes round and stops it with a clunk.
 
 ## Sightings
 - ring-3 · cast:wafer-roller-litho
+- litho · cast:wafer-roller-litho
+- bandgap · cast:wafer-roller-litho
 
 ## Rumour
 a wheel with one side that is not

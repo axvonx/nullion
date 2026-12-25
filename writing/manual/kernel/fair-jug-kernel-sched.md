@@ -9,6 +9,8 @@ Pours for whichever glass has had the least so far.
 
 ## Sightings
 - kernel · cast:fair-jug-kernel-sched
+- kernel-sched · cast:fair-jug-kernel-sched
+- kernel-arch · cast:fair-jug-kernel-sched
 
 ## Rumour
 the emptiest glass is served first

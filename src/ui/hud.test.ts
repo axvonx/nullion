@@ -12,6 +12,7 @@ import { storageKey } from '../keys';
 import { looks } from '../looks';
 import { prefs } from '../prefs';
 import { registerSearchQueries } from '../data/bank';
+import type { HoleWake } from '../render/black-hole';
 import type { Scene } from '../render/scene';
 import { Hud } from './hud';
 import { sound } from '../audio/sound';
@@ -88,7 +89,12 @@ class FakeScene {
   }
   /** The orbit finale (the shipped default): where the hole sits, and the warps it hands the world. */
   landauerHoleCss() {
-    return { x: 512, y: 384 };
+    return { x: 512, y: 384, r: 80, by: this.holeBy };
+  }
+  holeBy: 'flat' | 'room' | 'still' = 'flat';
+  wakes: (HoleWake | undefined)[] = [];
+  wakeHole(w: HoleWake | undefined) {
+    this.wakes.push(w);
   }
   viewShifts: number[] = [];
   setViewShift(px: number) {
@@ -1675,10 +1681,11 @@ describe('UI focus, watchdog & quip telemetry regressions', () => {
     expect(h.round()).toBe(1);
   });
 
-  it('plays the Landauer Singularity finale, renders the bottom victory card with disabled True Endless button, and cleans up on setGame', () => {
+  it.each(['flat', 'room', 'still'] as const)('plays the Landauer Singularity finale over a hole drawn as %s, renders the bottom victory card with disabled True Endless button, and cleans up on setGame', (by) => {
     vi.useFakeTimers();
     try {
       const h = setup();
+      h.scene.holeBy = by;
       const endless = new Game(SET, 7, { timer: true, unlimited: false, autocorrect: 'confirm', mode: 'endless', seed: 31 });
       h.hud.setGame(endless, '2026-11-28');
       h.hud.playSingularity(
@@ -1699,6 +1706,7 @@ describe('UI focus, watchdog & quip telemetry regressions', () => {
       vi.advanceTimersByTime(13500);
       expect(h.$('[data-el="result"]').hidden).toBe(false);
       expect(h.$('[data-el="result"]').classList.contains('is-bottom')).toBe(true);
+      if (by === 'room') expect(h.scene.wakes.at(-1)).toBeUndefined(); // given back
       expect(h.$('[data-el="wordmark"]').getAttribute('aria-label')).toBe("You've reached the bottom");
       // Bottom summary shows only frames (no dot separator or "Landauer limit" label).
       expect(h.$('[data-el="headline"]').textContent).not.toContain('Landauer limit');

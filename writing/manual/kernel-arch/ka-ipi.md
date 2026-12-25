@@ -1,11 +1,14 @@
 # Core Telegraph
 
-id: ka-ipi · tag: CORE-TELEGRAPH · kind: prop · rarity: common · status: draft
+id: ka-ipi · tag: CORE-TELEGRAPH · kind: prop · rarity: common · status: preliminary
 
-<!-- drafted by scripts/manual-from-desk.py from design/naming record e:ka-ipi; review the name, text and rarity, then set status: approved -->
-Inter-Processor Interrupt (IPI). A compact brass-and-iron telegraph tapper key mounted on a dark rectangular plinth with two binding posts.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+A telegraph key on a stone plinth, for one core to tap when it wants another to listen.
 
-> Part of the Interrupts scenery.
+> Operating systems send inter-processor interrupts to make other cores reschedule or drop stale address translations.
 
 ## Sightings
 - kernel-arch · ka-ipi
+
+## Rumour
+tap twice and the core next door looks up

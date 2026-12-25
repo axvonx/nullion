@@ -10,6 +10,8 @@ Dips on its thread into a glowing pool and draws a crystal up out of it.
 
 ## Sightings
 - ring-3 · cast:seed-spider-litho
+- litho · cast:seed-spider-litho
+- bandgap · cast:seed-spider-litho
 
 ## Rumour
 goes down with a seed and comes up with more

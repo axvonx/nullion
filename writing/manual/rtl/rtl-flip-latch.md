@@ -1,11 +1,17 @@
 # Clocked Latch
 
-id: rtl-flip-latch · tag: CLOCKED-LATCH · kind: prop · rarity: common · status: draft
+id: rtl-flip-latch · tag: CLOCKED-LATCH · kind: prop · rarity: common · status: preliminary
 
-<!-- drafted by scripts/manual-from-desk.py from design/naming record e:rtl-flip-latch; review the name, text and rarity, then set status: approved -->
-D Flip-Flop (Edge-Triggered Storage). A small upright brass-and-slate mechanical flip-card box on four stubby feet, with a side crank handle and a hinged front shutter that snaps open to show a single lit tile.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+Its one card turns as the crank comes round, and holds that face until the next turn.
 
-> Part of the Logic gates scenery.
+> An edge-triggered D flip-flop takes its input at the clock edge and holds that value until the next edge.
 
 ## Sightings
 - rtl · rtl-flip-latch
+
+## Rumour
+it looks once per turn and remembers
+
+## See also
+- rtl-shift-rack

@@ -1,11 +1,17 @@
 # D_OPEN Keyway
 
-id: sm-dopen · tag: D-OPEN-KEYWAY · kind: prop · rarity: common · status: draft
+id: sm-dopen · tag: D-OPEN-KEYWAY · kind: prop · rarity: common · status: preliminary
 
-<!-- drafted by scripts/manual-from-desk.py from design/naming record e:sm-dopen; review the name, text and rarity, then set status: approved -->
-D_OPEN bit (temporarily opens SMRAM to normal memory access). A small wall-mounted key-switch escutcheon with a turned key protruding from the vertical slot.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+A key switch with the key left in, letting all comers into the hidden room until it is turned back.
 
-> Part of the SMRAM scenery.
+> On Intel chipsets, the D_OPEN bit lets code outside System Management Mode reach its memory, for setup at boot.
 
 ## Sightings
 - smram · sm-dopen
+
+## Rumour
+somebody forgot to take the key once
+
+## See also
+- sm-dlck

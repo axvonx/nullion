@@ -9,6 +9,7 @@ Keeps three windows lit, and overheats at the fourth until one goes out.
 
 ## Sightings
 - ring-3 · cast:cm-darkblock-cmos
+- cmos · cast:cm-darkblock-cmos
 
 ## Rumour
 count the lit windows; it can only afford so many

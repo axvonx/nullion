@@ -1,11 +1,20 @@
 # Electromigration Void
 
-id: cm-void · tag: ELECTROMIGRATI · kind: prop · rarity: common · status: draft
+id: cm-void · tag: EM-VOID · kind: prop · rarity: common · status: preliminary
 
-<!-- drafted by scripts/manual-from-desk.py from design/naming record e:cm-void; review the name, text and rarity, then set status: approved -->
-Electromigration voiding in a high-current metal interconnect. A thick orange copper busbar mounted on two dark insulator blocks, with a jagged dark-ink pit eaten out of its top edge.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+Orange grains leave the pit in this copper bar and sail across to the heap further along.
 
-> Part of the Transistors scenery.
+> Electromigration is the drift of metal atoms under heavy current, and in time it can break or short a wire.
 
 ## Sightings
 - cmos · cm-void
+
+## Bugs
+Gets worse the harder it works.
+
+## Rumour
+the bar is moving, one grain at a time
+
+## See also
+- cm-busbar

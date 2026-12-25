@@ -1,11 +1,14 @@
 # Vault Core
 
-id: crit-smram · tag: VAULT-CORE · kind: critter · rarity: common · status: draft
+id: crit-smram · tag: VAULT-CORE · kind: critter · rarity: common · status: preliminary
 
-<!-- drafted by scripts/manual-from-desk.py from design/naming record c:smram:core; review the name, text and rarity, then set status: approved -->
-A small floating grey rectangular core with a white-centered inner aperture.
+<!-- preliminary: an agent wrote these words (for the 3D rooms); rewrite them, then set status: approved -->
+A silver block with a lit white centre sweeps to and fro at an even pace and does not land.
 
-> Stands for SMRAM resident handler core.
+> A processor in System Management Mode runs code from a protected memory region, out of the operating system's sight.
 
 ## Sightings
-- smram · critter · A small floating grey rectangular core with a white-centered inner aperture.
+- smram · critter
+
+## Rumour
+level, unhurried and locked

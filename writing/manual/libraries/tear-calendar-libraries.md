@@ -10,6 +10,8 @@ Tears off one page too many, lands in 1901 and falls over.
 ## Sightings
 - libraries · cast:tear-calendar-libraries
 - kernel · cast:tear-calendar-libraries
+- kernel-entry · cast:tear-calendar-libraries
+- kernel-vfs · cast:tear-calendar-libraries
 
 ## Rumour
 watch the calendar past the eighteenth of january

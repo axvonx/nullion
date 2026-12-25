@@ -1,11 +1,14 @@
 # Spurious Bug
 
-id: crit-kernel-arch · tag: SPURIOUS-BUG · kind: critter · rarity: common · status: draft
+id: crit-kernel-arch · tag: SPURIOUS-BUG · kind: critter · rarity: common · status: preliminary
 
-<!-- drafted by scripts/manual-from-desk.py from design/naming record c:kernel-arch:core; review the name, text and rarity, then set status: approved -->
-A tiny red square with a single yellow core pixel and two short yellow side bars, occupying only a few pixels of a larger canvas.
+<!-- preliminary: an agent wrote these words (for the 3D rooms); rewrite them, then set status: approved -->
+A red spark-mite in a grey helmet dashes across the floor, stops dead and waits for somebody to have called it.
 
-> Stands for hardware interrupt / IPI courier.
+> A spurious interrupt is one that arrives with no device claiming to have raised it.
 
 ## Sightings
-- kernel-arch · critter · A tiny red square with a single yellow core pixel and two short yellow side bars, occupying only a few pixels of a larger canvas.
+- kernel-arch · critter
+
+## Rumour
+everybody looked up, and nobody had rung

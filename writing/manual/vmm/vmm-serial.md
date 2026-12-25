@@ -1,11 +1,14 @@
 # Null-Modem Plug
 
-id: vmm-serial · tag: NULL-MODEM · kind: prop · rarity: common · status: draft
+id: vmm-serial · tag: NULL-MODEM · kind: prop · rarity: common · status: preliminary
 
-<!-- drafted by scripts/manual-from-desk.py from design/naming record e:vmm-serial; review the name, text and rarity, then set status: approved -->
-Virtual UART / serial console. A trapezoidal D-sub 9-pin connector housing standing on a small rubber boot, with two thumbscrews flanking its top.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+A nine-pin plug on a thick cable, still talking when fancier devices are not.
 
-> Part of the Virtual devices scenery.
+> A Linux guest can put its console on an emulated serial port, which the host can show in an ordinary terminal.
 
 ## Sightings
 - vmm · vmm-serial
+
+## Rumour
+if all else is dark, try the old wire

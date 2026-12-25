@@ -507,9 +507,10 @@ function idsFor(pal, T) {
 const FINBAYER = '(float(M[(p.y & 3) * 4 + (p.x & 3)]) + 0.5) / 16.0 - 0.5'; // engine.js's BAYER
 const FIN_COMMON = `precision highp float; precision highp int; precision highp sampler2D;
 uniform sampler2D tOut, tLut, tGlow, tBloom; uniform ivec2 size, grid; uniform vec4 vis; uniform vec3 key, adjA, adjB, bloomA; uniform int preset; uniform float gs;
-uniform vec4 vig; uniform vec2 scan; uniform vec4 glow, line; uniform vec3 lineC; uniform float rim; uniform int ids;
+uniform vec4 vig; uniform vec2 scan; uniform vec4 glow, line; uniform vec3 lineC; uniform float rim; uniform int ids, mats, cells;
 out vec4 frag;
 int idAt(ivec2 p) { return int(texelFetch(tOut, ivec2(p.x, size.y - 1 - p.y), 0).a * 255.0 + 0.5); }
+bool hot(ivec2 p) { if (mats == 0) return true; if (cells == 1) p = ivec2((vec2((p * grid) / size) + 0.5) * vec2(size) / vec2(grid)); return ((mats >> (idAt(p) & 31)) & 1) == 1; } // a glow from chosen materials only: grade.js's region 'mat'; cells: a game pixel's material is the one at its centre, as page.js's wide picture has it
 int maskOf(int a) { return a >= 128 ? 2 : a >= 64 ? 1 : 0; }
 float lum(vec3 c) { return dot(c, vec3(0.2126, 0.7152, 0.0722)); }
 vec3 sv(vec3 c, float s, float v) { float mx = max(c.r, max(c.g, c.b)), mn = min(c.r, min(c.g, c.b)); if (mx <= 1e-6) return vec3(0.0); float s2 = clamp((mx - mn) / mx * s, 0.0, 1.0), v2 = clamp(mx * v, 0.0, 1.0), d = mx - mn; vec3 f = d > 1e-6 ? (c - mn) / d : vec3(0.0); return v2 * (1.0 - s2 + s2 * f); }
@@ -538,13 +539,13 @@ vec3 between(sampler2D t, vec2 at, ivec2 n) { at = clamp(at, vec2(0.0), vec2(n) 
 float bayer(ivec2 p) { int M[16] = int[16](0, 8, 2, 10, 12, 4, 14, 6, 3, 11, 1, 9, 15, 7, 13, 5); return FIN_BAYER; }
 `;
 const FIN = {
-  low: `uniform vec3 pick; void main() { ivec2 b = ivec2(gl_FragCoord.xy); vec3 s = vec3(0.0); float n = 0.0; for (int y = 0; y < 4; y++) for (int x = 0; x < 4; x++) { ivec2 p = b * 4 + ivec2(x, y); if (p.x >= size.x || p.y >= size.y) continue; n += 1.0; if (pick.y > 0.5 && maskOf(idAt(p)) > 0) continue; vec3 c = graded(lifted(p)); float k = pick.x > 0.5 ? max(c.r, max(c.g, c.b)) : lum(c); s += c * clamp((k - bloomA.x) / max(0.05, 1.0 - bloomA.x), 0.0, 1.0); } frag = vec4(s / n, 1.0); }`,
+  low: `uniform vec3 pick; void main() { ivec2 b = ivec2(gl_FragCoord.xy); vec3 s = vec3(0.0); float n = 0.0; for (int y = 0; y < 4; y++) for (int x = 0; x < 4; x++) { ivec2 p = b * 4 + ivec2(x, y); if (p.x >= size.x || p.y >= size.y) continue; n += 1.0; if (!hot(p)) continue; vec3 c = graded(lifted(p)); float k = pick.x > 0.5 ? max(c.r, max(c.g, c.b)) : lum(c); s += c * clamp((k - bloomA.x) / max(0.05, 1.0 - bloomA.x), 0.0, 1.0); } frag = vec4(s / n, 1.0); }`,
   box: `uniform sampler2D tSrc; uniform ivec2 dir; void main() { ivec2 p = ivec2(gl_FragCoord.xy), n = textureSize(tSrc, 0); vec3 s = vec3(0.0); float k = 0.0; for (int i = -2; i <= 2; i++) { ivec2 q = p + dir * i; if (any(lessThan(q, ivec2(0))) || any(greaterThanEqual(q, n))) continue; s += texelFetch(tSrc, q, 0).rgb; k += 1.0; } frag = vec4(s / k, 1.0); }`,
-  snap: `void main() { ivec2 p = ivec2(gl_FragCoord.xy); int id = idAt(p); vec3 c = lifted(p);
-    if (preset >= 0) { vec3 f = graded(c); if (bloomA.y > 0.0) f += between(tBloom, (vec2(p) + 0.5) / 4.0 - 0.5, textureSize(tBloom, 0)) * bloomA.y;
+  snap: `uniform vec3 pick; void main() { ivec2 p = ivec2(gl_FragCoord.xy); int id = idAt(p); vec3 c = lifted(p);
+    if (preset >= 0) { vec3 f = graded(c), g = bloomA.y > 0.0 ? between(tBloom, (vec2(p) + 0.5) / 4.0 - 0.5, textureSize(tBloom, 0)) * bloomA.y : vec3(0.0); if (pick.y < 0.5) f += g;
       float m = 1.0; if (scan.x > 0.0 && p.y % int(scan.y) == int(scan.y) - 1) m *= 1.0 - scan.x;
       if (vig.z > 0.0) { vec2 h = vec2(size) * 0.5; float u = clamp((length((vec2(p) + 0.5 - h) / h) - vig.x) / vig.y, 0.0, 1.0); m *= 1.0 - vig.z * u * u * (3.0 - 2.0 * u); }
-      ivec3 k = clamp(ivec3(floor((f * m + bayer(p) * 0.11) * 31.0 + 0.5)), 0, 31); c = texelFetch(tLut, ivec2(k.g * 32 + k.b, k.r), 0).rgb; }
+      ivec3 k = clamp(ivec3(floor((f * m + bayer(p) * 0.11) * 31.0 + 0.5)), 0, 31); c = texelFetch(tLut, ivec2(k.g * 32 + k.b, k.r), 0).rgb; if (pick.y > 0.5) c = min(vec3(1.0), c + floor(g * 255.0 + 0.5) / 255.0); }
     frag = vec4(c, float(id) / 255.0); }`,
   gather: `uniform sampler2D tSnap; void main() { ivec2 c = ivec2(gl_FragCoord.xy), a = (c * size + grid - 1) / grid, b = ((c + 1) * size + grid - 1) / grid; vec3 s = vec3(0.0); for (int y = a.y; y < b.y; y++) for (int x = a.x; x < b.x; x++) { vec4 t = texelFetch(tSnap, ivec2(x, y), 0); int m = maskOf(int(t.a * 255.0 + 0.5)); if (m > 0) s += t.rgb * (m == 2 ? glow.z : 1.0); } frag = vec4(s / float((b.x - a.x) * (b.y - a.y)), 1.0); }`,
   gauss: `uniform sampler2D tSrc; uniform ivec2 dir; uniform float sigma; uniform int reach; void main() { ivec2 p = ivec2(gl_FragCoord.xy); vec3 s = vec3(0.0); float w = 0.0; for (int i = -reach; i <= reach; i++) { float k = exp(-float(i * i) / (2.0 * sigma * sigma)); w += k; ivec2 q = p + dir * i; if (any(lessThan(q, ivec2(0))) || any(greaterThanEqual(q, grid))) continue; s += texelFetch(tSrc, q, 0).rgb * k; } frag = vec4(s / w, 1.0); }`,
@@ -576,20 +577,21 @@ export function paletteLut(bayer) {
 function finMats() {
   if (FINMATS) return FINMATS;
   const u = { tOut: { value: null }, tLut: { value: null }, tGlow: { value: null }, tBloom: { value: null }, size: { value: new THREE.Vector2() }, grid: { value: new THREE.Vector2() }, vis: { value: new THREE.Vector4() }, key: { value: new THREE.Vector3(1, 1, 1) }, adjA: { value: new THREE.Vector3() }, adjB: { value: new THREE.Vector3() },
-    bloomA: { value: new THREE.Vector3() }, preset: { value: 0 }, vig: { value: new THREE.Vector4() }, scan: { value: new THREE.Vector2() }, glow: { value: new THREE.Vector4() }, line: { value: new THREE.Vector4() }, lineC: { value: new THREE.Vector3() }, rim: { value: 0 }, ids: { value: 0 }, gs: { value: 1 },
+    bloomA: { value: new THREE.Vector3() }, preset: { value: 0 }, vig: { value: new THREE.Vector4() }, scan: { value: new THREE.Vector2() }, glow: { value: new THREE.Vector4() }, line: { value: new THREE.Vector4() }, lineC: { value: new THREE.Vector3() }, rim: { value: 0 }, ids: { value: 0 }, mats: { value: 0 }, cells: { value: 0 }, gs: { value: 1 },
     tSrc: { value: null }, tSnap: { value: null }, dir: { value: new THREE.Vector2() }, pick: { value: new THREE.Vector3() }, sigma: { value: 1 }, reach: { value: 1 } };
   const m = Object.fromEntries(Object.entries(FIN).map(([k, fs]) => [k, new THREE.RawShaderMaterial({ glslVersion: THREE.GLSL3, uniforms: u, depthTest: false, depthWrite: false, blending: THREE.NoBlending, vertexShader: 'in vec3 position; void main() { gl_Position = vec4(position.xy, 0.0, 1.0); }', fragmentShader: FIN_COMMON.replace('FIN_BAYER', FINBAYER) + fs })]));
   const quad = new THREE.Mesh(new THREE.PlaneGeometry(2, 2), m.snap), scene = new THREE.Scene(); quad.frustumCulled = false; scene.add(quad);
   return (FINMATS = { u, m, quad, scene });
 }
 /** The finish of S's picture; returns the target that holds it. */
-function finishOn(S, f, paint) {
+function finishOn(S, f, paint, bands) {
   const { r } = S, { w, h } = S, { u, m, quad, scene } = finMats(), near = { magFilter: THREE.NearestFilter, minFilter: THREE.NearestFilter, depthBuffer: false }, half = { ...near, type: THREE.HalfFloatType }, [gw, gh] = f.grid;
   const F = (S.fin ??= { snap: new THREE.WebGLRenderTarget(w, h, near), last: new THREE.WebGLRenderTarget(w, h, near), low: [0, 1].map(() => new THREE.WebGLRenderTarget(Math.ceil(w / 4), Math.ceil(h / 4), half)), glow: [0, 1].map(() => new THREE.WebGLRenderTarget(gw, gh, half)) });
   const run = (mat, to) => { quad.material = m[mat]; m[mat].uniformsNeedUpdate = true; r.setRenderTarget(to); paint(scene, S.postCam); }, g = f.grade, v = f.vis;
   u.tOut.value = S.rtOut.texture; u.size.value.set(w, h); u.grid.value.set(gw, gh); u.vis.value.set(v.lift, v.pop, v.mute, 0); u.tLut.value = f.lut?.tex ?? null; u.ids.value = f.ids ? 1 : 0;
   u.preset.value = g ? FIN_PRESETS[g.preset] : -1; const a = g?.adj ?? {}; u.adjA.value.set(a.bright ?? 0, a.contrast ?? 0, a.sat ?? 0); u.adjB.value.set(a.temp ?? 0, a.tint ?? 0, 0); if (g?.key) u.key.value.set(...g.key);
-  const b = g?.bloom; u.bloomA.value.set(b?.threshold ?? 0, b?.strength ?? 0, 0); u.pick.value.set(b?.hue ? 1 : 0, b?.noProps ? 1 : 0, 0);
+  const b = g?.bloom; u.bloomA.value.set(b?.threshold ?? 0, b?.strength ?? 0, 0); u.pick.value.set(b?.hue ? 1 : 0, b?.over ? 1 : 0, 0); // `over`: the glow goes over the palette, its colours its own. `noProps` asks for a mask of the props, and this picture has none (page.js gives gradeData none either)
+  const want = b?.region?.mode === 'mat' ? new Set(b.region.mats) : null; u.mats.value = want ? bands.reduce((s, x, i) => (want.has(x.ramp ?? x.name) ? s | (1 << i) : s), 0) : 0; u.cells.value = globalThis.SP_PHONE ? 0 : 1; if (want && !u.mats.value) throw new Error(`three kit: a glow from ${[...want]}: no such band`);
   u.scan.value.set(g?.scanlines?.opacity ?? 0, g?.scanlines?.spacing ?? 2); u.vig.value.set(g?.vignette?.radius ?? 0, g?.vignette?.softness ?? 1, g?.vignette?.strength ?? 0, 0);
   u.glow.value.set(v.bloom, 0, v.critter, 0); u.line.value.set(v.outline, f.width, v.oc === 'own' ? 1 : 0, 0); u.lineC.value.set(...(v.oc === 'light' ? [242, 244, 248] : [10, 12, 18])); u.rim.value = f.rim ?? 0;
   u.tBloom.value = u.tGlow.value = u.tSnap.value = u.tSrc.value = null;
@@ -663,7 +665,7 @@ export function frame(scene, camera, img, o) {
   const dim = typeof DIM === 'function' ? DIM() : 'game';
   U.s2.value = (o.s2 ?? !!fl.s2) && dim !== 'off' ? 1 : 0; U.s2map.value = S2STYLE === 'rich' ? 1 : 0; U.richDim.value = RICHDIM; U.exact.value = o.exact ? 1 : 0;
   if (!only) { r.setRenderTarget(S.rtOut); paint(S.postScene, S.postCam); }
-  const fin = !only && S.w && FINISH?.w === sw && FINISH.h === sh ? finishOn(S, FINISH, paint) : null; if (FINISH && !fin) throw new Error(`three kit: a finish for ${FINISH.w}x${FINISH.h}, the frame is ${sw}x${sh}`);
+  const fin = !only && S.w && FINISH?.w === sw && FINISH.h === sh ? finishOn(S, FINISH, paint, o.pal.bands) : null; if (FINISH && !fin) throw new Error(`three kit: a finish for ${FINISH.w}x${FINISH.h}, the frame is ${sw}x${sh}`);
   if (SHOT?.compile) { if (S.w && !fin) finishOn(S, { grade: { preset: 'keep', bloom: { threshold: 0.5, strength: 1, radius: 1 } }, vis: { lift: 0, pop: 0, mute: 0, bloom: 1, radius: 1, critter: 1, outline: 1, oc: 'dark' }, width: 1, grid: [phone ? Math.round(sw / phone.grain) : W, phone ? Math.round(sh / phone.grain) : H] }, paint); r.setRenderTarget(null); return 0; }
   const prop = meshes.some((m) => (Array.isArray(m.userData.mat) ? m.userData.mat : [m.userData.mat]).some((x) => x.userData.prop));
   const job = { S, sw, sh, phone, bands: o.pal.bands, mask: o.mask, prop, pal: U.tPal.value, s2: U.s2.value, T: phone ? null : TARGET, map: TARGET && !phone ? idsFor(o.pal, TARGET) : null, buf: null, pack: null, fin: fin && { ids: FINISH.ids }, raw: null };

@@ -1,11 +1,17 @@
 # Page Walker
 
-id: ept-walker · tag: PAGE-WALKER · kind: prop · rarity: common · status: draft
+id: ept-walker · tag: PAGE-WALKER · kind: prop · rarity: common · status: preliminary
 
-<!-- drafted by scripts/manual-from-desk.py from design/naming record e:ept-walker; review the name, text and rarity, then set status: approved -->
-Four rectangular blocks stepping diagonally downward from top-left to bottom-right, three dark green leading to one bright mint-green leaf block.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+Four stone steps lead down to a lantern, and only the last step knows the place.
 
-> Stands for four-level hardware page table walker.
+> With four-level paging, the processor reads four table entries in turn to translate an address it has not cached.
 
 ## Sightings
-- ept · ept-walker · Four rectangular blocks stepping diagonally downward from top-left to bottom-right, three dark green leading to one bright mint-green leaf block.
+- ept · ept-walker
+
+## Rumour
+each step only says where the next one is
+
+## See also
+- ept-tlb-stamp

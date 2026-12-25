@@ -3,7 +3,7 @@ import { ManualFormatError, formatManualEntry, type ManualEntry } from '../data/
 import { ROOM_CAST, compareEntries, currentWorld, loadManualEntries, validateManualEntries, type ManualWorld } from './manual-registry';
 import { styleProblems } from './manual-style';
 import manualFiles from 'virtual:manual-files';
-import { ALL_LAYER_IDS, LAYERS, type LayerId } from '../core/layers';
+import { ENDLESS_LAYERS, ALL_LAYER_IDS, LAYERS, type LayerId } from '../core/layers';
 import { buildLookups, entryForCast } from './manual';
 import { V4_LIBRARIES } from '../render/v4/libraries';
 
@@ -238,7 +238,7 @@ describe('the shipped Field Manual files', () => {
     const lookup = buildLookups(loadManualEntries(manualFiles, false));
     const shipped = new Set([...lookup.byCast.values(), ...lookup.byEntity.values(), ...lookup.byCritter.values()].map((h) => h.entry.id));
     for (const [room, keys] of ROOM_CAST) for (const k of keys) expect(shipped.has(entryForCast(k, room)?.entry.id ?? ''), `${k} in ${room}`).toBe(true);
-    expect([...ROOM_CAST.keys()]).toEqual(LAYERS.map((l) => l.id));
+    expect(new Set(ROOM_CAST.keys())).toEqual(new Set([...LAYERS, ...ENDLESS_LAYERS].map((l) => l.id)));
   });
 });
 

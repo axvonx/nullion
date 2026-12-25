@@ -1,11 +1,17 @@
 # Truth Pegboard
 
-id: rtl-truth-pegboard · tag: TRUTH-PEGBOARD · kind: prop · rarity: common · status: draft
+id: rtl-truth-pegboard · tag: TRUTH-PEGBOARD · kind: prop · rarity: common · status: preliminary
 
-<!-- drafted by scripts/manual-from-desk.py from design/naming record e:rtl-truth-pegboard; review the name, text and rarity, then set status: approved -->
-Look-Up Table (LUT) / Truth Table. A standing wooden-framed pegboard on two splayed feet, with a four-by-two grid of holes holding bright cyan and dark pegs.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+A pale frame slides from column to column over the board and stops to read each pair of pegs.
 
-> Part of the Logic gates scenery.
+> An FPGA builds much of its logic from look-up tables, small memories holding the output for every combination of inputs.
 
 ## Sightings
 - rtl · rtl-truth-pegboard
+
+## Rumour
+the answers were all pegged in beforehand
+
+## See also
+- rtl-nand-press

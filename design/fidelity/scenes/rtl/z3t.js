@@ -159,6 +159,38 @@ function buildTitles(scene) {
     g.userData.qHide = [[X - L1.w / 2 - 6, Y - L1.h / 2 - 6, X + L1.w / 2 + 6, Y + L1.h / 2 + 6]]; }
   return T;
 }
+// ---- the rock carried on above and below the approved picture (the game slides its lens there; owner, 2026-12-25): the same beds, and channels that run straight on. No lamps, and nothing here casts a shadow, so the picture itself stays as it was.
+const ON = { up: -140, down: 660, // plan rows
+  // a channel: its middle and width, from row a to row b; `mouth`: it comes out from under the rock there, through a low stone
+  runs: [{ x: 186, w: 10, a: -140, b: 0 }, { x: 254, w: 6, a: -140, b: 0 }, { x: 254, w: 10, a: 181, b: 660, mouth: true }, { x: 112, w: 10, a: 193, b: 660, mouth: true }, { x: 84, w: 6, a: 246, b: 660, mouth: true }] };
+function runOn(scene) {
+  const stone = { p: [], c: [] }, water = { p: [], c: [], uv: [] }, M = (o, y, X0, X1, Y0, Y1, v) => { const [x0, z0] = P3(X0, Y0), [x1, z1] = P3(X1, Y1); o.p.push(x0, y, z0, x0, y, z1, x1, y, z1, x0, y, z0, x1, y, z1, x1, y, z0); for (let k = 0; k < 18; k++) o.c.push(v); };
+  const wall = (X, Y0, Y1, h0, h1, side) => { const [x, z0] = P3(X, Y0), [, z1] = P3(X, Y1), [a, b] = side > 0 ? [z0, z1] : [z1, z0]; stone.p.push(x, h0, a, x, h1, a, x, h1, b, x, h0, a, x, h1, b, x, h0, b); for (let k = 0; k < 18; k++) stone.c.push(0.28); };
+  const face = (X0, X1, Y, h0, h1) => { const [x0, z] = P3(X0, Y), [x1] = P3(X1, Y); stone.p.push(x1, h0, z, x1, h1, z, x0, h1, z, x1, h0, z, x0, h1, z, x0, h0, z); for (let k = 0; k < 18; k++) stone.c.push(0.28); };
+  for (const r of ON.runs) {
+    const h = r.w / 2, rim = h + 2.4;
+    for (let k = 0; k < r.w; k++) { // the water, a strip for every plan pixel across: dark under the west bank, a bright edge at the east one
+      const d = k + 0.5 - h, e = h - Math.abs(d), l = d > 0 ? -0.62 : 0.62, p = e < 2 ? (l < 0 ? 0.95 : 0.06) : 0.5 - 0.15 * l * (1 - e / h) * 1.3, n = water.uv.length, v = (5 - d) / 10 * 0.9999;
+      M(water, -0.06, r.x - h + k, r.x - h + k + 1, r.a, r.b, p * 0.8); const u0 = (r.a + 10) / 64, u1 = (r.b + 10) / 64; water.uv.push(u0, v, u1, v, u1, v, u0, v, u1, v, u0, v); if (water.uv.length !== n + 12) throw new Error('rtl/z3t: uv'); }
+    for (const q of [-1, 1]) { const near = r.x + q * h, far = r.x + q * rim, lip = r.x + q * (h + 1.6), at = (a, b) => [Math.min(a, b), Math.max(a, b)];
+      for (let Y = r.a; Y < r.b; Y += 4) { const [a, b] = at(near, lip); M(stone, 0.16, a, b, Y, Math.min(r.b, Y + 4), (0.36 + (K.hash2(Math.floor(near) >> 2, Y >> 2) - 0.5) * 0.05) * 3.4); }
+      const [a, b] = at(lip, far); M(stone, 0.16, a, b, r.a, r.b, 0.3 * 3.4); wall(near, r.a, r.b, -0.22, 0.16, -q); wall(far, r.a, r.b, 0, 0.16, q); }
+    if (r.mouth) { const X0 = r.x - rim - 3, X1 = r.x + rim + 3, Y0 = r.a - 5, Y1 = r.a + 3, top = 0.5; // in courses, like the gates
+      for (let Y = Y0; Y < Y1; Y++) for (let X = Math.floor(X0); X < X1; X++) { const row = Math.floor((Y - Y0) / 4), cut = (Y - Y0) % 4 === 0 || (X + row * 4) % 8 === 0; M(stone, top, Math.max(X, X0), Math.min(X + 1, X1), Y, Y + 1, (cut ? 0.24 : 0.46) * 3); }
+      wall(X0, Y0, Y1, 0, top, -1); wall(X1, Y0, Y1, 0, top, 1); face(X0, X1, Y1, -0.06, top); }
+  }
+  const geo = (o) => { const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.Float32BufferAttribute(o.p, 3)); g.setAttribute('color', new THREE.Float32BufferAttribute(o.c, 3)); if (o.uv) g.setAttribute('uv', new THREE.Float32BufferAttribute(o.uv, 2)); g.computeVertexNormals(); return g; };
+  const add = (g, m) => { const q = new THREE.Mesh(g, m); q.receiveShadow = true; scene.add(q); return q; }; add(geo(stone), MT.top); add(geo(water), MT.water);
+  // the rock: a sheet each way, one dot of its texture a plan pixel, wet beside the water; left open where the channels lie
+  for (const [Y0, Y1] of [[ON.up, 0], [170, ON.down]]) {
+    const runs = ON.runs.filter((r) => r.a < Y1 && r.b > Y0), h = Y1 - Y0;
+    const map = K.canvasTex(300, (x, y) => { const X = x + 0.5, Y = Y0 + y + 0.5; let p = rockTone(X, Y); for (const r of runs) { const e = Math.hypot(Math.abs(X - r.x), Math.max(0, r.a - Y, Y - r.b)) - r.w / 2; if (e > 0 && e < 5.5) p -= 0.05 * (1 - e / 5.5); } p = clamp(p * 1.2, 0.05, 1); return p <= 0.0031308 ? p * 12.92 : 1.055 * p ** (1 / 2.4) - 0.055; }, { h }); // the approved rock's tones are light, a texture's are sRGB
+    map.minFilter = THREE.NearestFilter; map.generateMipmaps = false; const rock = mat(PAL.band('st'), '#7ab4e4', { map });
+    const piece = (X0, X1, a, b) => { if (X1 - X0 < 1e-6 || b - a < 1e-6) return; const [x0, z0] = P3(X0, a), [x1, z1] = P3(X1, b), g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.Float32BufferAttribute([x0, 0, z0, x0, 0, z1, x1, 0, z1, x1, 0, z0], 3)); g.setAttribute('normal', new THREE.Float32BufferAttribute([0, 1, 0, 0, 1, 0, 0, 1, 0, 0, 1, 0], 3)); const u = [X0 / 300, X1 / 300], v = [1 - (a - Y0) / h, 1 - (b - Y0) / h]; g.setAttribute('uv', new THREE.Float32BufferAttribute([u[0], v[0], u[0], v[1], u[1], v[1], u[1], v[0]], 2)); g.setIndex([0, 1, 2, 0, 2, 3]); add(g, rock); };
+    const rows = [...new Set([Y0, Y1, ...runs.flatMap((r) => [r.a, r.b])])].filter((y) => y >= Y0 && y <= Y1).sort((a, b) => a - b);
+    for (let i = 1; i < rows.length; i++) { let X = 0; for (const r of runs.filter((q) => q.a < rows[i] && q.b > rows[i - 1]).sort((a, b) => a.x - b.x)) { piece(X, r.x - r.w / 2, rows[i - 1], rows[i]); X = r.x + r.w / 2; } piece(X, 300, rows[i - 1], rows[i]); }
+  }
+}
 // ---- one world per shot -----------------------------------------------------------------------------------------------------
 const worlds = new Map(); TK.onCase('rtl', () => worlds.clear());
 function world(P) {
@@ -168,6 +200,7 @@ function world(P) {
   const sm = (geo, m, shadow) => { const mesh = new THREE.Mesh(geo, m); mesh.receiveShadow = true; mesh.castShadow = shadow; return mesh; };
   scene.add(sm(surf.stone, MT.top, true), sm(surf.water, MT.water, false), sm(surf.pool, MT.pool, false));
   const wmesh = scene.children[1];
+  runOn(scene);
   anim.push((t, m) => { MT.water.map.offset.x = m ? -(t * 8) / 64 : 0; });
   // the clock wheel in its pit: hub, four paddles, a toothed ring; a pawl beside it
   const [wx, wz] = P3(WH.x, WH.y), wheel = new THREE.Group(); wheel.position.set(wx, 0.12, wz);
@@ -190,12 +223,12 @@ function world(P) {
   const floats = [];
   for (let n = 0; n < 7; n++) {
     const g = new THREE.Group(), buoy = new THREE.Mesh(new THREE.CylinderGeometry(0.2, 0.24, 0.16, 10), MT.lamp), ring = new THREE.Mesh(new THREE.TorusGeometry(0.36, 0.04, 4, 16), MT.foam); ring.rotation.x = Math.PI / 2; ring.position.y = -0.02;
-    buoy.position.y = 0.02; const pl = new THREE.PointLight(0xdff2ff, 0.7, 1.4, 1.6); pl.position.y = 0.4; g.add(buoy, ring, pl); scene.add(g); floats.push({ g, pl, ring });
+    buoy.position.y = 0.02; const pl = new THREE.PointLight(0xdff2ff, 0.7, 1.4, 1.6); g.add(buoy, ring); scene.add(g, pl); /* the lamp stays in the scene, dark when its buoy is away: a lamp that comes and goes makes three.js build every shader again (0.1 to 1.5 s) */ floats.push({ g, pl, ring });
   }
   anim.push((t, m) => {
     const tau = ((m ? t : 0) + TAU0) % CYC, list = floatsAt(tau);
     floats.forEach((f, n) => {
-      const q = list[n]; f.g.visible = !!q; if (!q) return; const [fx, fz] = P3(q.x, q.y); f.g.position.set(fx, -0.02 + 0.015 * Math.sin((m ? t : 0) * 2.2 + n), fz); f.ring.scale.setScalar(q.waiting && m ? 1 + 0.06 * Math.sin(t * 2.2 + n) : 1);
+      const q = list[n]; f.g.visible = !!q; f.pl.intensity = q ? 0.7 : 0; if (!q) return; const [fx, fz] = P3(q.x, q.y); f.g.position.set(fx, -0.02 + 0.015 * Math.sin((m ? t : 0) * 2.2 + n), fz); f.pl.position.copy(f.g.position); f.pl.position.y += 0.4; f.ring.scale.setScalar(q.waiting && m ? 1 + 0.06 * Math.sin(t * 2.2 + n) : 1);
     });
   });
   // quartz growing from the rock: clusters on clear floor, one cold light on the larger ones. Sites sit on a plan grid (so each is the same
@@ -230,7 +263,7 @@ function world(P) {
   scene.add(new THREE.HemisphereLight(0x8cb4e0, 0x10264a, 0.55));
   // the camera: straight down through a long lens
   const D = 45 / P.k, cam = new THREE.PerspectiveCamera(), [cxp, czp] = P3(P.cx, P.cy);
-  cam.fov = (2 * Math.atan(8.5 / 45) * 180) / Math.PI; cam.aspect = 300 / 170; cam.near = 5; cam.far = 120;
+  cam.fov = (2 * Math.atan(8.5 / 45) * 180) / Math.PI; cam.aspect = 300 / 170; cam.near = 5; cam.far = 120; cam.setViewOffset(300, 170, 0, 0, 300, 170); /* the whole picture: the game slides it down (SP_DOWN) */
   cam.position.set(cxp, D, czp); cam.up.set(0, 0, -1); cam.lookAt(cxp, 0, czp); cam.updateMatrixWorld(); cam.updateProjectionMatrix();
   const w = { scene, cam, update: (t, m) => { for (const a of anim) a(t, m); } };
   worlds.set(key, w); return w;

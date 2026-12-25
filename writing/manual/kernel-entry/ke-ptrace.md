@@ -1,11 +1,14 @@
 # Ptrace Periscope
 
-id: ke-ptrace · tag: PTRACE · kind: prop · rarity: common · status: draft
+id: ke-ptrace · tag: PTRACE · kind: prop · rarity: common · status: preliminary
 
-<!-- drafted by scripts/manual-from-desk.py from design/naming record e:ke-ptrace; review the name, text and rarity, then set status: approved -->
-ptrace process inspection and debugging. A tall brass periscope tube mounted on a heavy tripod floor stand, with a hooded eyepiece at the bottom and an angled mirror hood at the top.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+A hooded brass head swivels slowly on its tripod, watching.
 
-> Stands for process tracing and syscall interception (ptrace).
+> The ptrace system call lets one process stop, inspect and change another, and debuggers and strace are built on it.
 
 ## Sightings
-- kernel-entry · ke-ptrace · A magenta-framed black screen displaying two vertical rectangular panes side by side, one cyan and one yellow.
+- kernel-entry · ke-ptrace
+
+## Rumour
+something is looking over a program's shoulder

@@ -9,6 +9,7 @@ Three bulbs draw their light from a single strip.
 
 ## Sightings
 - libraries · cast:shared-socket-linker
+- linker · cast:shared-socket-linker
 
 ## Rumour
 one strip, several lamps

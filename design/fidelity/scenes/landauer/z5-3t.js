@@ -53,9 +53,9 @@ function holeSheet(G, F, rays) {
     const n = pos.length / 3; for (const [x, y] of [[i0, j], [i, j], [i, j + 1], [i0, j + 1]]) { pos.push(((x - G.cx) / F) * Z, ((G.cy - c.y0 - y) / F) * Z, -Z); pix.push(x, y); } idx.push(n, n + 2, n + 1, n, n + 3, n + 2); }
   const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.Float32BufferAttribute(pos, 3)); g.setAttribute('pix', new THREE.Float32BufferAttribute(pix, 2)); g.setIndex(idx); g.computeVertexNormals();
   const m = new THREE.ShaderMaterial({ side: THREE.DoubleSide,
-    uniforms: { tA: { value: tex(c.A, COLS, c.h) }, tB: { value: tex(c.B, COLS, c.h) }, tP: { value: tex(pat, L.NA, L.NR, true) }, ph: { value: 0 }, lit: { value: 1 }, txt: { value: 1 }, cx: { value: G.cx }, R0: { value: G.R }, ce: { value: G.ce } },
+    uniforms: { tA: { value: tex(c.A, COLS, c.h) }, tB: { value: tex(c.B, COLS, c.h) }, tP: { value: tex(pat, L.NA, L.NR, true) }, ph: { value: 0 }, lit: { value: 1 }, txt: { value: 1 }, cx: { value: G.cx }, R0: { value: G.R }, ce: { value: G.ce }, heat: { value: 0 } },
     vertexShader: 'attribute vec2 pix; varying vec2 vPix; void main() { vPix = pix; gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.0); }',
-    fragmentShader: `uniform sampler2D tA, tB, tP; uniform float ph, lit, txt, cx, R0, ce; varying vec2 vPix;
+    fragmentShader: `uniform sampler2D tA, tB, tP; uniform float ph, lit, txt, cx, R0, ce, heat; varying vec2 vPix;
       ${glslRamp('rDisk', R.disk)} ${glslRamp('rRing', R.ring)} ${glslRamp('rVoid', R.void)} ${LIN}
       const float RIN = ${L.RIN.toFixed(4)}, ROUT = ${L.ROUT.toFixed(4)}, TAU = 6.2831853;
       float acc = 0.0, tr = 1.0;
@@ -64,7 +64,7 @@ function holeSheet(G, F, rays) {
         float r = abs(rs), u = clamp((r - RIN) / (ROUT - RIN), 0.0, 0.999), aa = a + ph * pow(RIN / r, 1.5);
         vec4 p = texture2D(tP, vec2(fract(aa / TAU), (floor(u * ${L.NR}.0) + 0.5) / ${L.NR}.0));
         float d = txt > 0.5 ? p.r : p.g;
-        float em = lit > 0.5 ? d * pow(RIN / r, 1.25) * (0.7 - 0.3 * cos(a) * ce) * (rs < 0.0 ? 0.8 : 1.0) * (k > 0.5 ? 0.85 : 1.0) : d * 0.45;
+        float em = lit > 0.5 ? d * (1.0 + 0.55 * heat) * pow(RIN / r, 1.25 - 0.1 * heat) * (0.7 - 0.3 * cos(a) * ce) * (rs < 0.0 ? 0.8 : 1.0) * (k > 0.5 ? 0.85 : 1.0) : d * 0.45;
         acc += tr * em; tr *= 1.0 - 0.9 * d;
       }
       void main() {
@@ -74,15 +74,17 @@ function holeSheet(G, F, rays) {
         float sx = (cx - at.x) / R0, ring = lit > 0.5 ? B.z * tr * (1.0 - ce * (1.0 - pow(clamp(sx + 0.75, 0.0, 1.0), 1.5))) : 0.0;
         vec3 c;
         if (acc > 0.02 || ring > 0.05) {
-          float g = min(1.0, 0.1 + acc * (lit > 0.5 ? 1.45 : 1.0));
+          ring *= 1.0 + 0.6 * heat; float g = min(1.0, 0.1 + acc * (lit > 0.5 ? 1.45 : 1.0));
           c = rDisk(g);
           if (ring > 0.3) { float gr = 0.2 + ring * 0.75; if (gr > g) c = rRing(gr); }
         } else if (B.w < 0.0) c = rDisk(0.0);
         else c = rVoid(lit > 0.5 ? 0.07 + B.w * 0.26 : 0.07);
         gl_FragColor = vec4(lin(c), 1.0);
       }` });
+  // where the hole is in the picture, for the game's finale: measured with the camera that draws it (shares of the picture's width, height, height)
+  const spot = new THREE.Vector3(); const see = (o, cam, up) => spot.set(0, up, -Z).applyMatrix4(o.matrixWorld).project(cam);
   m.userData.band = PAL.band('disk'); m.userData.onFlags = (fl) => { m.uniforms.lit.value = fl.light === false ? 0 : 1; m.uniforms.txt.value = fl.tex === false ? 0 : 1; };
-  const mesh = new THREE.Mesh(g, m); mesh.frustumCulled = false; return { mesh, m };
+  const mesh = new THREE.Mesh(g, m); mesh.frustumCulled = false; mesh.onBeforeRender = (_r, _s, cam) => { const { x, y } = see(mesh, cam, 0), top = see(mesh, cam, (G.R / F) * Z).y; window.SP_HOLE = { x: (x + 1) / 2, y: (1 - y) / 2, r: (top - y) / 2 }; }; return { mesh, m };
 }
 function waterDome() {
   const m = new THREE.ShaderMaterial({ side: THREE.BackSide, depthWrite: false, fog: false, uniforms: { lit: { value: 1 } },
@@ -116,10 +118,10 @@ function world(P, room, now) {
       if (was) { scene.remove(was.mesh); was.mesh.geometry.dispose(); for (const u of ['tA', 'tB', 'tP']) was.m.uniforms[u].value.dispose(); was.m.dispose(); } // after the new one is there, so that its shader is kept
       scene.add(h.sheet.mesh); }
     for (const q of Object.values(holes)) if (q.sheet) q.sheet.mesh.visible = q === h; h.sheet.mesh.position.y = (n.up * (L.D + 8)) / G.f; h.up = n.up; return h; };
-  let H0 = null; anim.push((t) => { H0 = hole(); H0.sheet.m.uniforms.ph.value = L.SPIN * t; });
+  let H0 = null; anim.push((t) => { H0 = hole(); const wk = window.SP_WAKE; H0.sheet.m.uniforms.ph.value = L.SPIN * t + (wk?.spin ?? 0); H0.sheet.m.uniforms.heat.value = wk?.heat ?? 0; });
   const pl = (q, i, sh) => { const l = new THREE.PointLight(0xffb070, i, 0, 1); l.position.copy(V(...q)); if (sh) { l.castShadow = true; l.shadow.mapSize.set(512, 512); l.shadow.bias = -0.002; } scene.add(l); }; // the disk lights what there is: its beamed left (the key), its dim right, its front
   pl(G.onDisk(4.6, Math.PI, 0.2), 26, true); pl(G.onDisk(4.6, 0, 0.2), 7, false); pl(G.onDisk(5.5, Math.PI / 2, 0.2), 9, false); scene.add(new THREE.HemisphereLight(0x2a5c9a, 0x1a0c10, 0.38));
-  if (room.rock) { const g = new THREE.Group(); g.add(...rock(PAL, G, room.rock)); scene.add(g); anim.push(() => { g.visible = !globalThis.SP_PHONE; }); } // the upright shot sees another stretch of the picture and brings its own
+  let own = null; if (room.rock) { const g = (own = new THREE.Group()); g.add(...rock(PAL, G, room.rock)); scene.add(g); anim.push(() => { g.visible = !globalThis.SP_PHONE; }); } // the upright shot sees another stretch of the picture and brings its own
   if (P.bit !== 0) { // the lone bit of z4-3t: it falls onto the disk and is erased into a few small rings of heat
     const kz = L.D / G.f, at = (x, y) => V((x - G.cx) * kz, (G.cy - y + H0.up) * kz, L.D), white = M('bit', K3, { emissive: K3 }), hot = M('lamp', '#000000', { emissive: H3, flat: H3 }), flat = Math.sin(G.e), S = 36, FALL = 0.58;
     const zero = new THREE.Mesh(new THREE.TorusGeometry(1, 0.3, 6, 18), white), one = new THREE.Group(); for (const [x, y, w, h] of [[-0.9, -4, 1.8, 8], [-2.8, 3, 5.6, 1.4], [-2.6, -3.6, 1.8, 1.2]]) { const b = new THREE.Mesh(new THREE.BoxGeometry(w * kz, h * kz, 0.6 * kz), white); b.position.set((x + w / 2) * kz, -(y + h / 2) * kz, 0); one.add(b); }
@@ -128,14 +130,25 @@ function world(P, room, now) {
       for (const q of [zero, one]) { q.position.copy(at(bx + (lx - bx) * u ** 1.5, by + (ly - by) * e - Math.sin(u * Math.PI) * 6)); q.scale.set(k * (1 - 0.45 * u ** 3), k * (1 + 1.4 * u ** 3), k); } zero.scale.x *= 2.2 * kz; zero.scale.y *= 3.5 * kz; zero.scale.z *= kz; zero.visible = c < FALL && !isOne; one.visible = c < FALL && isOne;
       rings.forEach((r, i) => { const q = (c - FALL) / (1 - FALL) - i * 0.11; r.visible = c >= FALL && q > 0 && q < 1; if (!r.visible) return; r.position.copy(at(lx, ly)); r.position.z += 0.2; r.geometry.dispose(); r.geometry = new THREE.TorusGeometry((0.03 + q * (0.3 + i * 0.05)) * S * kz, (1.3 - 0.5 * q) * kz, 4, 40); r.scale.set(1, flat, 1); r.material.emissive.set(H2).lerp(new THREE.Color(H0), (1 - q) * 0.6).multiplyScalar(2.2 * (1 - q) ** 1.2 * (1 - 0.18 * i) + 0.12); }); });
   }
-  const cam = K.pinhole(new THREE.PerspectiveCamera(), { vx: G.cx, vy: G.cy, f: G.f, eye: 0, ex: 0, near: 0.5, far: 400 }), w = { scene, cam, update: (t, m) => { for (const a of anim) a(t, m); } }; worlds.set(key, w); return w;
+  const cam = K.pinhole(new THREE.PerspectiveCamera(), { vx: G.cx, vy: G.cy, f: G.f, eye: 0, ex: 0, near: 0.5, far: 400 }), w = { scene, cam, hole, moved: [], rocks: () => (globalThis.SP_PHONE ? scene.userData.phoneDress ?? [] : own ? [own] : []), update: (t, m) => { for (const a of anim) a(t, m); } }; worlds.set(key, w); return w;
+}
+/** Endless's finale (SP_WAKE.fall, 0 to 1): whoever stands here lifts off, one after the other, and winds into the hole, and the rock after them. Furnishing puts everybody back for the next picture; the rock is put back here. */
+function pulled(w, fall) {
+  const rocks = w.rocks(); for (const o of w.moved.splice(0)) { o.position.set(0, 0, 0); o.rotation.z = 0; o.scale.setScalar(1); o.visible = true; } if (!fall) return;
+  const Z = L.D + 8, mid = w.hole().sheet.mesh.position.y / Z, all = Object.values(P3.sets.landauer.items).flatMap((it) => it.inst.map((n) => n.pivot)).filter((p) => p.visible);
+  // as the eye sees it, from the hole's middle: where a thing at `at` is, `u` of the way in
+  const way = (at, u, wind = 5.2) => { const z = -at.z, x = at.x / z, y = at.y / z - mid, e = u * u * (3 - 2 * u), r = Math.hypot(x, y) * (1 - e ** 1.6), a = Math.atan2(y, x) + wind * e ** 1.5, far = z + (L.D - 6 - z) * e; return { to: new THREE.Vector3(r * Math.cos(a) * far, (mid + r * Math.sin(a)) * far, -far), turn: 4 * e, trail: (a + Math.PI / 2) * e, size: Math.max(0.001, (far / z) * (1 - e ** 3)) }; };
+  const share = (i) => Math.min(1, Math.max(0, (fall - (0.35 * i) / (all.length + 1)) / 0.65));
+  all.forEach((p, i) => { const u = share(i); if (!u) return; const q = way(p.position, u); p.position.copy(q.to); p.rotation.z += q.turn; p.scale.multiplyScalar(q.size); p.visible = u < 1; p.updateMatrixWorld(true); });
+  const u = share(all.length); if (!u || !rocks.length) return; const mesh = rocks[0].geometry ? rocks[0] : rocks[0].children[0]; mesh.geometry.computeBoundingSphere(); const c = mesh.geometry.boundingSphere.center, q = way(c, u, 1.4), off = c.clone().multiplyScalar(q.size).applyAxisAngle(new THREE.Vector3(0, 0, 1), q.trail); // head first, its stalk behind it
+  for (const o of rocks) { o.position.copy(q.to).sub(off); o.rotation.z = q.trail; o.scale.setScalar(q.size); if (u >= 1) o.visible = false; w.moved.push(o); }
 }
 /** One version: its shot (e: how far above the disk the eye is, R: the shadow's radius in pixels, cy: its middle; and its room; `near`: how large the hole itself is, when not as the lens has it; `low`: how many pixels lower it hangs than the shot has it, in the wide picture and in the phone's. */
 function version(id, { shot, near, low = { wide: 0, phone: 0 }, room, name, card, takes, landed, pickWhy }) {
   const P0 = { cx: 150, roll: 0, ...shot }, G = L.frameOf(P0), size = { wide: near ?? P0.R, phone: near ?? P0.R }, by = (x) => (typeof x === 'function' ? x : () => x); let quick = null;
   const now = () => { const at = globalThis.SP_PHONE ? 'phone' : 'wide'; return { at, R: size[at], up: (at === 'phone' && room.up ? room.up(size.phone) : 0) - low[at], rays: quick }; };
   room = { ...room, demon: ((d) => () => ({ ...d(now().R), up: now().up }))(by(room.demon)), bit: by(room.bit) };
-  const paint = (img, fl, P, t, mask) => { const w = world(P, room, now), m = fl.motion !== false; w.update(m ? t : 0, m); if (window.SP_MODE === 'props') P3.furnish(id, w.scene, w.cam, m ? t : 0, { K, PAL, R }); return K.frame(w.scene, w.cam, img, { fl, pal: PAL, mask, spread: 0.06, grain: 0.008, edge: 0.25, crease: 0.12, ao: 0.3 }); };
+  const paint = (img, fl, P, t, mask) => { const w = world(P, room, now), m = fl.motion !== false; w.update(m ? t : 0, m); if (window.SP_MODE === 'props') P3.furnish(id, w.scene, w.cam, m ? t : 0, { K, PAL, R }); if (window.SP_WAKE || w.moved.length) pulled(w, window.SP_WAKE?.fall ?? 0); return K.frame(w.scene, w.cam, img, { fl, pal: PAL, mask, spread: 0.06, grain: 0.008, edge: 0.25, crease: 0.12, ao: 0.3 }); };
   SCENES[id] = { title: `Landauer limit: ${name}`, name, card, layer: 'landauer', mode: 'abyss-hot', ramps: (({ critter, ...set }) => set)(R), s2: { default: 0.8 }, takes, landed, thumbs: [{ label: name, ...P0 }], pick: 0, pickWhy,
     titles: [{ id: 'none', name: 'No name', how: 'The room carries no name (owner, 2026-12-25: "remove the title from this one").', rec: true, why: 'The owner asked for it twice.' }],
     room: { ...room, G, at: (x, z = (room.rock?.z ?? 20) + 0.7) => [((x - G.cx) * z) / G.f, ((G.cy - room.rock.y) * (room.rock.z ?? 20)) / G.f, z] },

@@ -10,6 +10,7 @@ Takes a whole little walk before each of its own steps.
 
 ## Sightings
 - ring-1 · cast:centipede-ept
+- ept · cast:centipede-ept
 
 ## Bugs
 Gets there eventually, then caches the answer to avoid doing that again.

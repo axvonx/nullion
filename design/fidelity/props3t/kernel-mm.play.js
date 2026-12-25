@@ -3,7 +3,7 @@
 {
 const st = (a, b, v) => { const k = Math.min(1, Math.max(0, (v - a) / (b - a))); return k * k * (3 - 2 * k); }, mix = (a, b, k) => a + (b - a) * k;
 const VID = 'kernel-mm/z3t', { THREE } = T3, kitOf = () => window.SP_KIT;
-const WATER = -0.4;
+const WATER = -0.4, under = [];
 const BROOM = 'hahakigami-kernel-mm', sized = (o, k) => { o.visible = k > 0.02; o.scale.setScalar(Math.max(k, 1e-3)); };
 /** The cart: two blue bins on wheels, one on each side of the broom that stands between them (made once, for both that it wakes up as). */
 function cart(p) { const { grp, bx, rod, add } = kitOf(), g = grp(p); g.rotation.y = -0.75; // turned as the broom's own drawing is
@@ -41,12 +41,15 @@ P3C.layer('kernel-mm', { vid: VID, title: 'Memory management', solo: 'r1', glow:
   dress: ({ K, PAL, THREE }) => { const wood = K.mat(PAL.band('timber'), '#8a5228', { emissive: '#4a2a12' }), dark = K.mat(PAL.band('timber'), '#5e3618', { emissive: '#331c0c' }), iron = K.mat(PAL.band('rib'), '#62666c'), G = new THREE.Group(), b = (...a) => { const m = K.box(...a); m.castShadow = false; m.receiveShadow = true; G.add(m); };
     for (const z of [4.32, 5.08]) b(-3.8, -0.72, 0.14, 0.18, z, z + 0.12, iron); for (let i = 0; i < 14; i++) b(-3.7 + i * 0.21, -3.505 + i * 0.21, 0.18, 0.24, 4.26, 5.28, i % 3 === 1 ? dark : wood); // the staging: two rails across the tank, planks on them
     for (const x of [-2.4, -1.65]) b(x, x + 0.14, WATER - 0.1, WATER + 0.06, 2.72, 3.24, iron); for (let i = 0; i < 4; i++) b(-2.54, -1.38, WATER + 0.06, WATER + 0.12, 2.7 + i * 0.14, 2.84 + i * 0.14, i % 3 === 1 ? dark : wood); // the raft: two floats, boards across
-    return [G]; },
+    // Under the approved picture (floor nearer than 2.2 m) the tank top has no light of its own: lanterns out of the picture whose light ends before it, for when the game slides its lens down. The upright shot has its own.
+    const N = new THREE.Group(); for (const x of [2.0, 3.8]) { const l = new THREE.PointLight(0xffb060, 6, 1.3, 2); l.position.copy(T3.V(x, 0.75, 0.76)); N.add(l); } under.push(N);
+    return [G, N]; },
   spots: [ // two further back and one nearer on each side of the lane (x 128 to 172); the first is the raft
     { id: 'l1', at: [-1.96, WATER + 0.12, 2.98], room: [1.1, 1.3, 0.55], w: 38, h: 29 }, { id: 'l2', px: [111, 126], w: 28, h: 27 }, { id: 'l3', px: [84, 165], w: 40, h: 31 },
     { id: 'r1', px: [194, 126], w: 38, h: 28 }, { id: 'r2', px: [244, 126], w: 36, h: 28 }, { id: 'r3', px: [220, 162], w: 44, h: 31 } ] });
 P3.def('km-reclaim', { layer: 'kernel-mm', name: 'Sweeper cart', game: 'Reclaim cart', mount: 'floor', how: 'Two blue bins on wheels with a broom between them: memory nobody has used lately is swept up here. It can wake up: as the sweeper on some days, as the hahakigami on others.', build: P3C.asProp(BROOM, { size: 0.95, pair: PAIRS[BROOM], turn: 0 }) });
 for (const s of P3.seats[VID]) { if (s.id === 'near') s.prefer = [...s.prefer, 'km-reclaim']; else if (s.mount === 'floor') s.only = [...s.only, 'km-reclaim']; }
+const choose = P3.choose; P3.choose = (a) => { const show = choose(a); if (a.vid === VID) for (const g of under) g.visible = !globalThis.SP_PHONE; return show; };
 // the thread-bot's round: the near aisle, shorter towards the back, so that it stays clear of the staging
 { const s = P3.seats[VID].find((q) => q.id === 'crit1'), way = s.path; s.scale = 0.66; s.path = (t) => { const p = way(t); return { ...p, at: [-0.35 + (p.at[0] + 0.3) * 0.5, 0, 3.38 + (p.at[2] - 3.0) * 0.4] }; }; }
 }

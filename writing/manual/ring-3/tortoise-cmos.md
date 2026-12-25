@@ -9,6 +9,7 @@ Bites itself into a loop with its two heads, glows, and lets go only when the li
 
 ## Sightings
 - ring-3 · cast:tortoise-cmos
+- cmos · cast:tortoise-cmos
 
 ## Bugs
 Neither head will admit to starting it.

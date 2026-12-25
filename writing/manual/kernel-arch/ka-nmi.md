@@ -1,11 +1,17 @@
 # Unmaskable Flare
 
-id: ka-nmi · tag: UNMASKABLE · kind: prop · rarity: common · status: draft
+id: ka-nmi · tag: UNMASKABLE · kind: prop · rarity: common · status: preliminary
 
-<!-- drafted by scripts/manual-from-desk.py from design/naming record e:ka-nmi; review the name, text and rarity, then set status: approved -->
-A glowing yellow starburst core encircled by a notched deep crimson ring on a short stem, resembling an urgent alarm beacon.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+An alarm beacon on a short stem, built without an off switch.
 
-> Stands for non-Maskable Interrupt.
+> A non-maskable interrupt is not held off when the processor disables ordinary interrupts, so it can catch a hung core.
 
 ## Sightings
-- kernel-arch · ka-nmi · A glowing yellow starburst core encircled by a notched deep crimson ring on a short stem, resembling an urgent alarm beacon.
+- kernel-arch · ka-nmi
+
+## Rumour
+it rings for those who stopped listening
+
+## See also
+- ka-apicbank

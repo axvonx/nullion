@@ -10,6 +10,7 @@ Wanders all over on the first trip and flies dead straight on the second.
 
 ## Sightings
 - libraries · cast:two-trip-pigeon-linker
+- linker · cast:two-trip-pigeon-linker
 
 ## Rumour
 watch the same errand twice

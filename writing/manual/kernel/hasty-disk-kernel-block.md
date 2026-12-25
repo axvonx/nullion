@@ -9,6 +9,7 @@ Raises a green tick for the page in its hand and only afterwards gets round to s
 
 ## Sightings
 - kernel · cast:hasty-disk-kernel-block
+- kernel-block · cast:hasty-disk-kernel-block
 
 ## Bugs
 Has never once lost data that it will admit to.

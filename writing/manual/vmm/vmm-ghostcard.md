@@ -1,11 +1,17 @@
 # Phantom PCI
 
-id: vmm-ghostcard · tag: PHANTOM-PCI · kind: prop · rarity: common · status: draft
+id: vmm-ghostcard · tag: PHANTOM-PCI · kind: prop · rarity: common · status: preliminary
 
-<!-- drafted by scripts/manual-from-desk.py from design/naming record e:vmm-ghostcard; review the name, text and rarity, then set status: approved -->
-A green-outlined expansion card with six bottom edge-connector pins and a dark rectangular chip.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+An old network card stands on its gold edge, although the machine holds no such card.
 
-> Stands for emulated PCI expansion card.
+> QEMU emulates the NE2000 network card closely enough for a guest to run it with an ordinary driver.
 
 ## Sightings
-- vmm · vmm-ghostcard · A green-outlined expansion card with six bottom edge-connector pins and a dark rectangular chip.
+- vmm · vmm-ghostcard
+
+## Rumour
+the driver never suspects
+
+## See also
+- vmm-qemu

@@ -1,11 +1,20 @@
 # Cached Address Stamp
 
-id: ept-tlb-stamp · tag: CACHED-ADDRESS · kind: prop · rarity: common · status: draft
+id: ept-tlb-stamp · tag: CACHED-ADDRESS · kind: prop · rarity: common · status: preliminary
 
-<!-- drafted by scripts/manual-from-desk.py from design/naming record e:ept-tlb-stamp; review the name, text and rarity, then set status: approved -->
-EPT / IOMMU Translation Lookaside Buffer (TLB). A wooden-handled rubber desk stamp resting in a shallow ink-pad tray on a small pedestal.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+A big rubber stamp over its pad, ready with an answer already worked out once.
 
-> Part of the Extended page tables scenery.
+> A translation lookaside buffer caches recent address translations, so most accesses need no page walk.
 
 ## Sightings
 - ept · ept-tlb-stamp
+
+## Bugs
+Keeps stamping the old address until told the news.
+
+## Rumour
+why walk twice when it can be stamped
+
+## See also
+- ept-walker

@@ -1,11 +1,17 @@
 # Drop Annunciator
 
-id: mk-annunciator · tag: DROP · kind: prop · rarity: common · status: draft
+id: mk-annunciator · tag: DROP · kind: prop · rarity: common · status: preliminary
 
-<!-- drafted by scripts/manual-from-desk.py from design/naming record e:mk-annunciator; review the name, text and rarity, then set status: approved -->
-Asynchronous non-blocking kernel notification. A small wall-mounted mahogany-and-brass annunciator box with a single hinged metal flag dropped down to reveal a bright amber target.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+Little flags drop to show a lit square, and nobody stands waiting for an answer.
 
-> Part of the MINIX 3 microkernel scenery.
+> A MINIX 3 notification is a message that never blocks its sender and carries little more than who sent it.
 
 ## Sightings
 - me-minix-kern · mk-annunciator
+
+## Rumour
+a flag fell. somebody will look.
+
+## See also
+- mk-pneumatic

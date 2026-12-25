@@ -1,11 +1,14 @@
 # Pneumatic Tube
 
-id: mk-pneumatic · tag: PNEUMATIC-TUBE · kind: prop · rarity: common · status: draft
+id: mk-pneumatic · tag: PNEUMATIC-TUBE · kind: prop · rarity: common · status: preliminary
 
-<!-- drafted by scripts/manual-from-desk.py from design/naming record e:mk-pneumatic; review the name, text and rarity, then set status: approved -->
-Synchronous IPC message passing between isolated processes. A tall brass-and-copper pneumatic tube terminal standing on a cast-iron base, with two curved glass-windowed pipes and a cylindrical message canister inside.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+A tube-post arch that takes a message up one pipe and brings it down the other.
 
-> Part of the MINIX 3 microkernel scenery.
+> In MINIX 3 synchronous message passing, a sender blocks until the receiver is ready to take the message.
 
 ## Sightings
 - me-minix-kern · mk-pneumatic
+
+## Rumour
+nothing is stored on the way

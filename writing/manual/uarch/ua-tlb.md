@@ -1,11 +1,20 @@
 # Page-Flipper Index
 
-id: ua-tlb · tag: PAGE-FLIPPER · kind: prop · rarity: common · status: draft
+id: ua-tlb · tag: PAGE-FLIPPER · kind: prop · rarity: common · status: preliminary
 
-<!-- drafted by scripts/manual-from-desk.py from design/naming record e:ua-tlb; review the name, text and rarity, then set status: approved -->
-Translation Lookaside Buffer (TLB). A small desktop rotary card index on a two-legged wire stand with a side knob and fanned index cards.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+A wheel of index cards flicks round a few places, stops, and offers up another entry.
 
-> Part of the Microarchitecture scenery.
+> A translation lookaside buffer caches recent virtual-to-physical address translations to avoid walking the page tables.
 
 ## Sightings
 - uarch · ua-tlb
+
+## Bugs
+A card that has gone stale must be thrown out by hand, by the kernel.
+
+## Rumour
+someone looked this address up a moment ago
+
+## See also
+- ua-l1

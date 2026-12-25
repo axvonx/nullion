@@ -9,6 +9,8 @@ Points at an empty square on the floor where a folder used to be, and works agai
 
 ## Sightings
 - kernel · cast:dangling-shadow-userspace
+- kernel-entry · cast:dangling-shadow-userspace
+- kernel-vfs · cast:dangling-shadow-userspace
 
 ## Rumour
 an arm still pointing at where something was

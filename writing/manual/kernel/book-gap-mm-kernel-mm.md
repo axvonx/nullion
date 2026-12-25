@@ -9,6 +9,7 @@ Carries a two-tile load past plenty of single gaps, none of which will take it.
 
 ## Sightings
 - kernel · cast:book-gap-mm-kernel-mm
+- kernel-mm · cast:book-gap-mm-kernel-mm
 
 ## Rumour
 there is room everywhere and none of it fits

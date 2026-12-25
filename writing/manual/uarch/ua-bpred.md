@@ -1,11 +1,21 @@
 # Switchman's Lever
 
-id: ua-bpred · tag: SWITCHMANS · kind: prop · rarity: common · status: draft
+id: ua-bpred · tag: SWITCHMANS · kind: prop · rarity: common · status: preliminary
 
-<!-- drafted by scripts/manual-from-desk.py from design/naming record e:ua-bpred; review the name, text and rarity, then set status: approved -->
-Branch Predictor. A small floor-mounted railway switch stand with a cast-iron base, an upright throw lever, and a two-aspect semaphore paddle on top.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+Where the little track forks, a lever and signal arm swing to one side and later back.
 
-> Stands for branch prediction.
+> A branch predictor guesses which way a branch will go before it is resolved, and a wrong guess discards the work done past it.
 
 ## Sightings
-- uarch · ua-bpred · A pale-blue horizontal trace splitting into an upward pale-blue branch and a downward dark-navy branch.
+- uarch · ua-bpred
+
+## Bugs
+Is very sure of itself, and mostly with reason.
+
+## Rumour
+it sets the points before anyone knows the way
+
+## See also
+- ghost-drawer-uarch
+- ua-pipeline

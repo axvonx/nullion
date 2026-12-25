@@ -23,7 +23,6 @@ import { mountPrefsMenu } from './prefs-menu';
 import { GameMenu, type MenuRunActions } from './menu';
 import { createModal, type ModalHandle } from './modal';
 import { mountTactileChrome } from './tactile';
-import { wipOpen } from './endless-wip';
 import { TitleLogo } from './title-logo';
 import { LayerStack, makeLayerIcon } from './layer-stack';
 import { hudBookSvg } from './manual-icon';
@@ -469,7 +468,7 @@ ${REVEAL_HTML}`;
   }
 
   private hasOpenOverlay(): boolean {
-    return wipOpen() || this.menu.isOpen || this.binder.isOpen || this.howModal.isOpen() || this.root.querySelector('.ui-modal-backdrop:not([hidden])') !== null;
+    return this.menu.isOpen || this.binder.isOpen || this.howModal.isOpen() || this.root.querySelector('.ui-modal-backdrop:not([hidden])') !== null;
   }
 
   bind(scene: Scene, now: () => number) {
@@ -1541,6 +1540,7 @@ ${REVEAL_HTML}`;
       cursorWarp: (warp) => this.scene!.setCursorWarp(warp),
       worldWarp: (warp) => this.scene!.setWorldWarp(warp),
       hole: () => this.scene!.landauerHoleCss(),
+      wake: (w) => this.scene!.wakeHole(w),
       viewShift: (px) => this.scene!.setViewShift(px),
       stack: {
         blocks: this.layerStack.blockEls(),

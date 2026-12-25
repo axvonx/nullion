@@ -9,6 +9,8 @@ Stays composed over a flame that sends marbles up the low step next door.
 
 ## Sightings
 - ring-3 · cast:bg-wide-bandgap
+- bandgap · cast:bg-wide-bandgap
+- landauer · cast:bg-wide-bandgap
 
 ## Rumour
 two steps over two fires; one marble stays down

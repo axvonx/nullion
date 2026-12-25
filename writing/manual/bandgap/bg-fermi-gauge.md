@@ -1,11 +1,17 @@
 # Fermi Sight-Glass
 
-id: bg-fermi-gauge · tag: FERMI-SIGHT · kind: prop · rarity: common · status: draft
+id: bg-fermi-gauge · tag: FERMI-SIGHT · kind: prop · rarity: common · status: preliminary
 
-<!-- drafted by scripts/manual-from-desk.py from design/naming record e:bg-fermi-gauge; review the name, text and rarity, then set status: approved -->
-Fermi level. A vertical glass level-gauge tube mounted in brass end-caps, half-filled with dark cyan fluid and marked with a bright horizontal meniscus.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+Holds a column of blue liquid whose bright surface bobs a little beside the marks.
 
-> Part of the Band gap scenery.
+> The Fermi level is the energy at which a state has an even chance of being occupied by an electron.
 
 ## Sightings
 - bandgap · bg-fermi-gauge
+
+## Rumour
+half full, and it matters where the line is
+
+## See also
+- bg-diagram

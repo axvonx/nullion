@@ -1,11 +1,17 @@
 # Complementary Tub
 
-id: cm-tub · tag: COMPLEMENTARY · kind: prop · rarity: common · status: draft
+id: cm-tub · tag: COMPLEMENTARY · kind: prop · rarity: common · status: preliminary
 
-<!-- drafted by scripts/manual-from-desk.py from design/naming record e:cm-tub; review the name, text and rarity, then set status: approved -->
-Complementary N-well and P-well CMOS substrate isolation. A divided ceramic-and-silicon dual-basin bath standing on four short feet, with a purple-tinted left basin and an orange-tinted right basin separated by a raised teal divider wall.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+Two basins, violet and orange, sit side by side with a teal wall standing between them.
 
-> Part of the Transistors scenery.
+> A CMOS chip builds n-channel transistors in p-type silicon and p-channel transistors in n-type wells.
 
 ## Sightings
 - cmos · cm-tub
+
+## Rumour
+two baths that must not mix
+
+## See also
+- cm-finfet

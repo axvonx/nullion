@@ -1,11 +1,14 @@
 # Process Timeclock
 
-id: mx-pm-timeclock · tag: PROCESS2 · kind: prop · rarity: common · status: draft
+id: mx-pm-timeclock · tag: PROCESS2 · kind: prop · rarity: common · status: preliminary
 
-<!-- drafted by scripts/manual-from-desk.py from design/naming record e:mx-pm-timeclock; review the name, text and rarity, then set status: approved -->
-MINIX 3 Process Manager (pm) handling fork, exec, and exit. A tall narrow brass punch-card timeclock on a pedestal base, with a top card slot and a small side lever.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+Every process is stamped in at this punch clock and stamped out when it ends.
 
-> Part of the MINIX 3 userspace scenery.
+> In MINIX 3, the process manager is a server outside the kernel that handles fork, exec and exit.
 
 ## Sightings
 - me-minix-user · mx-pm-timeclock
+
+## Rumour
+one clerk keeps all the cards

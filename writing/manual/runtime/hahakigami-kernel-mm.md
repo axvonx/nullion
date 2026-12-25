@@ -10,6 +10,7 @@ An old broom that wakes, sweeps every fallen leaf into light, and goes back to b
 ## Sightings
 - runtime · cast:hahakigami-kernel-mm
 - kernel · cast:hahakigami-kernel-mm
+- kernel-mm · cast:hahakigami-kernel-mm
 
 ## Bugs
 A hundred years of service and still no one else picks up a leaf.

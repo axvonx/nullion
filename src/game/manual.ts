@@ -104,8 +104,8 @@ export function entryForTopic(topicId: string): { entry: ManualEntry; layer: Lay
   return hit ? { entry: hit.entry, layer: hit.sighting.layer } : undefined;
 }
 
-/** Cast keys of a layer's own species whose page has another id (the other species' keys are their pages' ids). */
-const SPECIES_KEYS: Readonly<Record<string, string>> = { 'crit-beetle@drivers': 'crit-beetle', 'r1-wisp': 'crit-wisp' };
+/** Cast keys of a layer's own species whose page has another id (the others' keys, less any `@<room>`, are their pages' ids). */
+const SPECIES_KEYS: Readonly<Record<string, string>> = { 'r1-wisp': 'crit-wisp', 'crit-spurious': 'crit-kernel-arch', 'crit-demon': 'crit-landauer' };
 
 /**
  * Find the manual entry for a critter or prop in `room`'s 3D room, by its key there (src/render/world3d/cast.json): the
@@ -119,7 +119,7 @@ export function entryForCast(key: string, room: LayerId): { entry: ManualEntry; 
   if (cast) return { entry: cast.entry, layer: room };
   const prop = LOOKUPS.byEntity.get(key);
   if (prop?.sighting.layer === room) return { entry: prop.entry, layer: room };
-  const own = BY_ID.get(SPECIES_KEYS[key] ?? key);
+  const own = BY_ID.get(SPECIES_KEYS[key] ?? key.replace(/@.*$/, ''));
   return own?.sightings.some((s) => s.layer === room) ? { entry: own, layer: room } : undefined;
 }
 

@@ -10,6 +10,7 @@ Finishes in whatever order suits each chick, then leaves in the proper one.
 
 ## Sightings
 - ring-3 · cast:three-chicks-uarch
+- uarch · cast:three-chicks-uarch
 
 ## Rumour
 first done is not first out

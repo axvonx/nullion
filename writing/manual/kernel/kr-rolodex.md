@@ -1,11 +1,11 @@
 # TLB Rolodex
 
-id: kr-rolodex · tag: TLB-ROLODEX(5) · kind: prop · rarity: common · status: draft
+id: kr-rolodex · tag: TLB-ROLODEX(5) · kind: prop · rarity: common · status: preliminary
 
-<!-- drafted by scripts/manual-from-desk.py from design/naming record e:kr-rolodex; review the name, text and rarity, then set status: approved -->
-Translation Lookaside Buffer (TLB). A desktop rotary card file on a metal stand with a side turn-knob and one bright tabbed card flipped forward.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+One tabbed card flips to the front of a rotary file worked by a red knob.
 
-> Part of the Kernel Core scenery.
+> A translation lookaside buffer caches recent virtual-to-physical address translations, sparing page table walks.
 
 ## Sightings
 - kernel · kr-rolodex
@@ -14,3 +14,12 @@ Translation Lookaside Buffer (TLB). A desktop rotary card file on a metal stand 
 - kernel-block · kb-kr-rolodex
 - kernel-sched · ks-kr-rolodex
 - kernel-arch · ka-kr-rolodex
+
+## Bugs
+Keeps quoting a stale card until someone tells it to flush.
+
+## Rumour
+the last few addresses, close at hand
+
+## See also
+- kr-pagetable

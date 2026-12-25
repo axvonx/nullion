@@ -9,6 +9,8 @@ Shows a number halfway through changing with a red cross, and the finished one w
 
 ## Sightings
 - kernel · cast:arch-sign-kernel-arch
+- kernel-arch · cast:arch-sign-kernel-arch
+- me-minix-kern · cast:arch-sign-kernel-arch
 
 ## Rumour
 do not trust a number caught mid-flip

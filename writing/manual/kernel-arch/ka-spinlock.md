@@ -1,11 +1,17 @@
 # Busy Wheel
 
-id: ka-spinlock · tag: BUSY-WHEEL · kind: prop · rarity: common · status: draft
+id: ka-spinlock · tag: BUSY-WHEEL · kind: prop · rarity: common · status: preliminary
 
-<!-- drafted by scripts/manual-from-desk.py from design/naming record e:ka-spinlock; review the name, text and rarity, then set status: approved -->
-A hollow bright yellow pixel circle looping continuously around a solid coral-red square at its center.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+The wheel round a red padlock never stops turning while somebody waits for it to open.
 
-> Stands for busy-wait spinlock synchronization.
+> A spinlock waits by testing the lock in a loop, which pays off only when the holder will let go very soon.
 
 ## Sightings
-- kernel-arch · ka-spinlock · A hollow bright yellow pixel circle looping continuously around a solid coral-red square at its center.
+- kernel-arch · ka-spinlock
+
+## Rumour
+free yet. free yet. free yet.
+
+## See also
+- ka-cas

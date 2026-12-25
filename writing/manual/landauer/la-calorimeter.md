@@ -1,11 +1,20 @@
 # Bomb Calorimeter
 
-id: la-calorimeter · tag: BOMB · kind: prop · rarity: common · status: draft
+id: la-calorimeter · tag: BOMB · kind: prop · rarity: common · status: preliminary
 
-<!-- drafted by scripts/manual-from-desk.py from design/naming record e:la-calorimeter; review the name, text and rarity, then set status: approved -->
-Landauer Bound. A stout cylindrical metal vessel with a bolted lid, two side handles, and a short stubby dial gauge protruding from the top.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+Stays bolted shut on the rock while the needle on top twitches now and then.
 
-> Part of the Landauer limit scenery.
+> Landauer's bound was tested by experiment in 2012, using a tiny bead held in a two-sided trap by a laser.
 
 ## Sightings
 - landauer · la-calorimeter
+
+## Bugs
+Is far too coarse for the job it is named after.
+
+## Rumour
+a heavy pot for a very small warmth
+
+## See also
+- la-thermometer

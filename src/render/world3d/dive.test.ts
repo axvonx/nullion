@@ -1,21 +1,30 @@
 // @vitest-environment happy-dom
-import { existsSync } from 'node:fs';
+import { existsSync, readFileSync } from 'node:fs';
 import { beforeAll, describe, expect, it, vi } from 'vitest';
-import { layerIndexAt, layersFor } from '../../core/modes';
+import type { StackMode } from '../../core/layers';
+import { layerIndexAt, layersFor, rulesFor } from '../../core/modes';
+import type { TierId } from '../../core/tiers';
 import type { Passage } from '../scene';
-import { CROSSINGS } from './crossings';
-import { Dive } from './dive';
+import { CROSSINGS, crossingInto } from './crossings';
+import { Dive, pictureFor } from './dive';
 import { PACKED } from './files';
 import rooms from './rooms.json';
 
 const DAILY = layersFor('daily');
 const LAST = DAILY.at(-1)!.from;
+/** The stacks drawn in 3D. */
+const STACKS = ['daily', 'endless'] as const satisfies readonly StackMode[];
+const TIERS: readonly TierId[] = ['off-by-one', 'npe', 'leak', 'race', 'heisenbug', 'bitflip'];
+/** The deepest the cursor goes: Endless's end is a little under its last layer's first frame. */
+const FLOOR = { daily: LAST, endless: rulesFor('endless').singularityDepth! };
+/** Endless is 27 times as deep: every depth stands, and falls set off from every 29th. */
+const STEP = { daily: 1, endless: 29 };
 
 describe('the packed rooms', () => {
   const has = (f: string) => existsSync(`public/world/${f}`);
-  it('has every daily layer, whole, with a still for each shape of screen', () => {
-    expect([rooms.lib, rooms.ways, rooms.shell, rooms.wip].filter((f) => !has(f))).toEqual([]);
-    for (const { id } of DAILY) {
+  it.each(STACKS)('has every layer of %s, whole, with a still for each shape of screen', (mode) => {
+    expect([rooms.lib, rooms.ways, rooms.shell].filter((f) => !has(f))).toEqual([]);
+    for (const { id } of layersFor(mode)) {
       const room = rooms.rooms[id as keyof typeof rooms.rooms];
       const stills = rooms.stills[id as keyof typeof rooms.stills] as { wide: string; phone: string } | undefined;
       expect(room, id).toBeDefined();
@@ -23,17 +32,55 @@ describe('the packed rooms', () => {
       expect(stills && has(stills.wide) && has(stills.phone), `${id}'s stills`).toBe(true);
     }
   });
+  it('has the phone shot of every room of endless, each in the room it is of', () => {
+    // the packer once dropped the ones that have a file of their own: 24 rooms were stills on every phone
+    for (const { id } of layersFor('endless')) {
+      const { parts } = rooms.rooms[id as keyof typeof rooms.rooms];
+      const own = parts.find((f) => f.startsWith(`${id}-phone.`));
+      const code = readFileSync(`public/world/${own ?? parts.find((f) => f.startsWith('phone.'))}`, 'utf8');
+      expect(new RegExp(own ? `views(\\.${id}|\\[["'\`]${id}["'\`]\\])\\s*=` : `["']?${id}["']?:\\{cam:`).test(code), id).toBe(true);
+    }
+  });
+  it("has a Landauer room that says where its hole is and wakes it for the finale (pack.mjs, after a change to its scene)", () => {
+    const code = rooms.rooms.landauer.parts.filter((f) => f.startsWith('landauer-')).map((f) => readFileSync(`public/world/${f}`, 'utf8')).join('');
+    expect(code).toContain('SP_HOLE');
+    expect(code).toContain('SP_WAKE');
+  });
   it('has the code of every one-off way down', () => {
     for (const c of CROSSINGS) {
-      const way = rooms.rooms[c.pair[1] as keyof typeof rooms.rooms].way;
-      expect(way && has(way), `${c.pair.join(' to ')}`).toBe(true);
+      const way = rooms.rooms[c.into as keyof typeof rooms.rooms].way;
+      expect(way && has(way), c.into).toBe(true);
     }
   });
 });
 
+describe('the picture', () => {
+  // scene pixels are 2 screen pixels or more on phones and tablets: 160 to 512 across, and any height a browser's bars or a keyboard leave
+  const widths = Array.from({ length: 353 }, (_, i) => 160 + i);
+  it('covers the whole screen, whatever its shape', () => {
+    // it once ended at 74 % of an upright screen: a dark band in every room but the first
+    for (const W of widths) for (let H = 60; H < 1000; H += 7) for (const held of [0, pictureFor(W, Math.ceil(W * 1.2), 0).h]) {
+      const p = pictureFor(W, H, held);
+      if (p.w < W || p.h < H) expect.fail(`${W}x${H}${held ? ' held' : ''}: ${p.w}x${p.h}`);
+    }
+  });
+  it('is upright wherever the upright shot is asked for (phone.js throws at any other)', () => {
+    // 768x1024 tablets, unfolded phones and phones with their keyboard open once asked for one that was wider than high
+    for (const W of widths) for (let H = 60; H < 1000; H += 7) for (const held of [0, pictureFor(W, Math.ceil(W * 1.2), 0).h]) {
+      const p = pictureFor(W, H, held);
+      if (p.framing === 'phone' && (p.h < p.w || p.view > p.h || p.view < 190)) expect.fail(`${W}x${H}${held ? ' held' : ''}: ${p.w}x${p.h}`);
+    }
+  });
+  it('keeps the upright shot while a keyboard makes the page low, and lets go of it when the phone is turned', () => {
+    expect(pictureFor(195, 262, 422)).toEqual(pictureFor(195, 422, 0));
+    expect(pictureFor(195, 150, 422)).toEqual(pictureFor(195, 422, 0));
+    expect(pictureFor(422, 196, 0).framing).toBe('wide');
+  });
+});
+
 describe('the ways down', () => {
-  it('has one for every change of room in the daily', () => {
-    expect(DAILY.slice(1).filter((l, i) => !CROSSINGS.some((c) => c.pair[0] === DAILY[i]!.id && c.pair[1] === l.id)).map((l) => l.id)).toEqual([]);
+  it.each(STACKS)('has one for every change of room in %s', (mode) => {
+    expect(layersFor(mode).slice(1).filter((l) => !crossingInto(l.id)).map((l) => l.id)).toEqual([]);
   });
 });
 
@@ -43,17 +90,17 @@ describe('the camera', () => {
     const ctx = new Proxy({}, { get: (_, k) => (k === 'getImageData' || k === 'createImageData' ? (a: number, b: number, w = a, h = b) => ({ data: new Uint8ClampedArray(w * h * 4), width: w, height: h }) : () => undefined), set: () => true });
     vi.spyOn(HTMLCanvasElement.prototype, 'getContext').mockReturnValue(ctx as never);
   });
-  const dive = (goal: () => number) => new Dive({ day: 1, goal, source: PACKED, quiet: async () => {}, stillOnly: true, onGiveUp: () => {} });
+  const dive = (goal: () => number, mode: StackMode = 'daily') => new Dive({ mode, day: 1, goal, source: PACKED, quiet: async () => {}, stillOnly: true, onGiveUp: () => {} });
   const ctx = () => document.createElement('canvas').getContext('2d')!;
-  const go = (d: Dive, depth: number, o: { W?: number; H?: number; frozen?: boolean; reduced?: boolean; dive?: { way: Passage; p: number } } = {}) => d.draw(ctx(), { W: 96, H: 60, depth, dt: 1 / 30, frozen: false, reduced: false, mode: 'daily', ...o });
+  const go = (d: Dive, depth: number, o: { W?: number; H?: number; frozen?: boolean; reduced?: boolean; mode?: StackMode; shift?: number; dive?: { way: Passage; p: number } } = {}) => d.draw(ctx(), { W: 96, H: 60, depth, dt: 1 / 30, frozen: false, reduced: false, mode: 'daily', ...o });
 
-  it('stands in the right room at every depth, never between two, and never goes back up as depth grows', () => {
+  it.each(STACKS)('stands in the right room at every depth of %s, never between two, and never goes back up as depth grows', (mode) => {
     let depth = 0;
     let before = -1;
-    for (; depth <= LAST; depth++) {
-      const d = dive(() => depth);
-      go(d, depth);
-      const room = layerIndexAt(depth, 'daily');
+    for (; depth <= FLOOR[mode]; depth++) {
+      const d = dive(() => depth, mode);
+      go(d, depth, { mode, W: 24, H: 15 });
+      const room = layerIndexAt(depth, mode);
       expect(Math.floor(d.at), `depth ${depth}`).toBe(room);
       expect(d.at % 1, `depth ${depth}`).toBeLessThanOrEqual(0.5);
       expect(d.at, `depth ${depth}`).toBeGreaterThan(before);
@@ -79,19 +126,20 @@ describe('the camera', () => {
     expect(d.at).toBe(4);
   });
 
-  it('arrives in the frame the cursor lands, from every depth and for every tier, and the layer changes as its room comes into view', () => {
-    for (let from = 0; from < LAST; from++) {
-      for (const frames of [1, 2, 3, 5, 8, 13]) {
-        const to = Math.min(LAST, from + frames);
+  it.each(STACKS)('in %s, arrives in the frame the cursor lands, from every depth and for every tier, and the layer changes as its room comes into view', (mode) => {
+    for (let from = 0; from < FLOOR[mode]; from += STEP[mode]) {
+      for (const tier of TIERS) {
+        const frames = rulesFor(mode).framesFor(tier, from);
+        const to = Math.min(FLOOR[mode], from + frames);
         const name = `${from} to ${to}`;
         let depth = from;
-        const d = dive(() => to);
-        const small = { W: 24, H: 15 }; // thousands of frames
+        const d = dive(() => to, mode);
+        const small = { W: 24, H: 15, mode }; // thousands of frames
         go(d, from, small);
-        const least = 650 + 330 * Math.sqrt(frames);
+        const least = 650 + 330 * Math.sqrt(Math.min(13, frames));
         const way = d.plan(to, least);
         expect(way.ms, name).toBeGreaterThanOrEqual(least);
-        expect(way.ms, name).toBeLessThan(4200);
+        expect(way.ms, name).toBeLessThan(5200);
         let at = d.at;
         for (let p = 0; p <= 1; p += 1 / 40) {
           const now = way.depth(p);
@@ -101,11 +149,11 @@ describe('the camera', () => {
           expect(d.at, `${name}: camera at ${p}`).toBeGreaterThanOrEqual(at);
           at = d.at;
           const inView = Math.floor(at) + (at % 1 > 0.75 ? 1 : 0);
-          if (Math.abs((at % 1) - 0.75) > 1e-3) expect(layerIndexAt(depth + 1e-6, 'daily'), `${name}: layer at ${p}`).toBe(inView);
+          if (Math.abs((at % 1) - 0.75) > 1e-3) expect(layerIndexAt(depth + 1e-6, mode), `${name}: layer at ${p}`).toBe(inView);
         }
         expect(way.depth(1), name).toBe(to);
         go(d, to, small); // landed: the dive is over, and this frame opens the reveal
-        const rest = dive(() => to);
+        const rest = dive(() => to, mode);
         go(rest, to, small);
         expect(d.at, name).toBe(rest.at);
         expect(d.arrived, name).toBe(true);
@@ -117,7 +165,7 @@ describe('the camera', () => {
     let goal = 0;
     const asked: string[] = [];
     const source = { ...PACKED, fetch: (id: string) => (asked.push(id), new Promise<void>(() => {})) };
-    const d = new Dive({ day: 1, goal: () => goal, source, quiet: async () => {}, stillOnly: false, onGiveUp: () => {} });
+    const d = new Dive({ mode: 'daily', day: 1, goal: () => goal, source, quiet: async () => {}, stillOnly: false, onGiveUp: () => {} });
     const draw = (depth: number, busy: boolean) => d.draw(ctx(), { W: 24, H: 15, depth, dt: 1 / 30, frozen: false, reduced: false, mode: 'daily', busy });
     draw(0, true); // a reaction holds the camera still
     expect(asked).toEqual([]);
@@ -131,7 +179,29 @@ describe('the camera', () => {
     expect(asked).toEqual([DAILY[0]!.id]);
   });
 
-  it('leaves the other modes to the drawn world', () => {
+  it.each([['wide', 96, 60], ['upright', 60, 130]] as const)('says where the hole of the last room is, for the finale, and slides it with the view: %s', (_, W, H) => {
+    const end = FLOOR.endless + 300; // a run may pass the end by a whole answer
+    const d = dive(() => end, 'endless');
+    const see = (shift: number) => {
+      go(d, end, { W, H, mode: 'endless', shift });
+      return d.hole()!;
+    };
+    const rest = see(0);
+    expect(rest.by).toBe('still'); // no living room here: its picture's
+    expect(Math.abs(rest.x - W / 2)).toBeLessThan(2);
+    expect(rest.r).toBeGreaterThan(W * 0.1);
+    for (const shift of [5, -5]) expect(see(shift).y).toBeCloseTo(rest.y + shift, 5);
+    expect(see(0).y).toBeCloseTo(rest.y, 5);
+  });
+
+  it('has no hole in any other room', () => {
+    const d = dive(() => 2400, 'endless');
+    go(d, 2400, { mode: 'endless' });
+    expect(d.hole()).toBeUndefined();
+  });
+
+  it('leaves every other stack alone', () => {
     expect(dive(() => 0).draw(ctx(), { W: 96, H: 60, depth: 0, dt: 0, frozen: false, reduced: false, mode: 'endless' })).toBe(false);
+    expect(dive(() => 0, 'endless').draw(ctx(), { W: 96, H: 60, depth: 0, dt: 0, frozen: false, reduced: false, mode: 'daily' })).toBe(false);
   });
 });

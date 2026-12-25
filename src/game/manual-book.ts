@@ -173,12 +173,12 @@ export function bookChapters(vol: VolumeId, entries: readonly ManualEntry[] = MA
 }
 
 /**
- * Whether the binder has a page for `e`. Volume I lists what the Daily's 3D rooms hold, and any page the player has
- * already logged; an old page that is neither can no longer be met there, so it stays out (nothing saved is touched, and
- * the page comes in the moment it is logged). Volume II, still the 2D world, lists everything of its own.
+ * Whether the binder has a page for `e`. Volumes I and II list what the 3D rooms hold, and any page the player has
+ * already logged; an old page that is neither can no longer be met, so it stays out (nothing saved is touched, and the
+ * page comes in the moment it is logged).
  */
 export function isListed(e: ManualEntry, isFound: (entryId: string) => boolean): boolean {
-  return homeVolume(e).id !== 'daily' || isInRooms(e) || isFound(e.id);
+  return isInRooms(e) || isFound(e.id);
 }
 
 /** A volume's chapters over the loaded registry, for a player who has logged what `isFound` says. */

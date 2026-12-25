@@ -1,11 +1,20 @@
 # Instruction Pipeline
 
-id: ua-pipeline · tag: INSTRUCTION · kind: prop · rarity: common · status: draft
+id: ua-pipeline · tag: INSTRUCTION · kind: prop · rarity: common · status: preliminary
 
-<!-- drafted by scripts/manual-from-desk.py from design/naming record e:ua-pipeline; review the name, text and rarity, then set status: approved -->
-Four dark vertical stage boxes connected by short pale-blue links, with the third stage highlighted in white.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+A short belt carries lit blocks under a stamp, a drill, a press and a lamp, one station per beat.
 
-> Stands for instruction pipeline stages.
+> A pipeline starts a new instruction before the last has finished, raising throughput without making any one instruction faster.
 
 ## Sightings
-- uarch · ua-pipeline · Four dark vertical stage boxes connected by short pale-blue links, with the third stage highlighted in white.
+- uarch · ua-pipeline
+
+## Bugs
+One wrong turn upstream and the whole belt is swept clear.
+
+## Rumour
+four stations, and none of them waits
+
+## See also
+- ua-bpred

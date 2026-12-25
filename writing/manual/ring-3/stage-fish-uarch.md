@@ -10,6 +10,7 @@ Swims in line toward one of two holes, and is turned out and replaced when the g
 
 ## Sightings
 - ring-3 · cast:stage-fish-uarch
+- uarch · cast:stage-fish-uarch
 
 ## Rumour
 the queue picks a hole before it knows

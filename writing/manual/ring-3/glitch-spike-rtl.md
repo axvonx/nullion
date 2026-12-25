@@ -10,6 +10,7 @@ Leaps up beside a well-behaved square pulse and is gone before it can be questio
 
 ## Sightings
 - ring-3 · cast:glitch-spike-rtl
+- rtl · cast:glitch-spike-rtl
 
 ## Rumour
 blink and the sharp one has left

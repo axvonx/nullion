@@ -186,7 +186,7 @@ export function parseManualFile(path: string, text: string): ManualEntry {
       if (!ID_RE.test(s.topicId)) fail(`topic id "${s.topicId}" must be lowercase words joined by hyphens`);
     } else if (what.startsWith('cast:')) {
       s.castKey = what.slice('cast:'.length);
-      if (!ID_RE.test(s.castKey)) fail(`cast key "${s.castKey}" must be lowercase words joined by hyphens`);
+      if (!ID_RE.test(s.castKey.replace('@', '-'))) fail(`cast key "${s.castKey}" must be lowercase words joined by hyphens, with @<room> for a species in several rooms`);
     } else {
       if (!ID_RE.test(what)) fail(`"${what}" is not an entity id, "critter", "topic:<id>" or "cast:<key>"`);
       s.entityId = what;

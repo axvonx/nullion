@@ -1,11 +1,17 @@
 # Operand Dispenser
 
-id: bc-pez · tag: OPERAND · kind: prop · rarity: common · status: draft
+id: bc-pez · tag: OPERAND · kind: prop · rarity: common · status: preliminary
 
-<!-- drafted by scripts/manual-from-desk.py from design/naming record e:bc-pez; review the name, text and rarity, then set status: approved -->
-Operand stack (LIFO stack used by stack-based bytecode VMs). A spring-loaded vertical brass chute on a weighted base, holding three stacked square yellow-and-green value blocks with a side push-slot at the top.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+Blocks ride a spring inside a brass chute, and only the top one can be reached.
 
-> Part of the Bytecode scenery.
+> In a stack machine, an add instruction names no operands; it pops the top two values and pushes their sum.
 
 ## Sightings
 - bytecode · bc-pez
+
+## Bugs
+Refuses to discuss the block at the bottom.
+
+## Rumour
+last one in is first one out

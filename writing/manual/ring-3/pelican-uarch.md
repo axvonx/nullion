@@ -9,6 +9,7 @@ Goes after one fish and comes up with the whole row.
 
 ## Sightings
 - ring-3 · cast:pelican-uarch
+- uarch · cast:pelican-uarch
 
 ## Rumour
 one fish was ordered; count what is in the bill

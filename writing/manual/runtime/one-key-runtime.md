@@ -10,6 +10,8 @@ Three drummers share a single wind-up key, and only the one wearing it can play.
 ## Sightings
 - runtime · cast:one-key-runtime
 - kernel · cast:one-key-runtime
+- kernel-sched · cast:one-key-runtime
+- kernel-arch · cast:one-key-runtime
 
 ## Bugs
 The other two have been practising in their heads.

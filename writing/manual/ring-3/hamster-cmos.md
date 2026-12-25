@@ -9,6 +9,7 @@ Stows glowing beads in its cheeks and sleeps without letting one go.
 
 ## Sightings
 - ring-3 · cast:hamster-cmos
+- cmos · cast:hamster-cmos
 
 ## Bugs
 Cheeks wear out a little with every refill.

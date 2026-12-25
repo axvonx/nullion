@@ -1,11 +1,14 @@
 # SMBASE Compass
 
-id: sm-smbase · tag: SMBASE-COMPASS · kind: prop · rarity: common · status: draft
+id: sm-smbase · tag: SMBASE-COMPASS · kind: prop · rarity: common · status: preliminary
 
-<!-- drafted by scripts/manual-from-desk.py from design/naming record e:sm-smbase; review the name, text and rarity, then set status: approved -->
-SMBASE register (relocatable base address of SMRAM). A small steel surveyor's transit dial mounted on a stubby tripod base with a single bright pointer needle.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+A compass on three legs, its needle set on where the hidden room begins in memory.
 
-> Part of the SMRAM scenery.
+> Each processor has an SMBASE address for its handler and save area, and firmware moves it from the reset default.
 
 ## Sightings
 - smram · sm-smbase
+
+## Rumour
+every core has its own north

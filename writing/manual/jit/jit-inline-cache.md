@@ -1,11 +1,17 @@
 # Hot Key Hook
 
-id: jit-inline-cache · tag: HOT-KEY-HOOK · kind: prop · rarity: common · status: draft
+id: jit-inline-cache · tag: HOT-KEY-HOOK · kind: prop · rarity: common · status: preliminary
 
-<!-- drafted by scripts/manual-from-desk.py from design/naming record e:jit-inline-cache; review the name, text and rarity, then set status: approved -->
-Inline Cache (IC). A small wall-mounted dark indigo plaque with a brass hook holding a single bright yellow-gold key.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+A single key, long as an arm, swings from a hook on its board.
 
-> Part of the JIT compiler scenery.
+> An inline cache records at a call site which method the last kind of object led to, to skip the next lookup.
 
 ## Sightings
 - jit · jit-inline-cache
+
+## Rumour
+one key, kept by the door it opens
+
+## See also
+- jit-megamorphic

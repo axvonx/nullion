@@ -9,6 +9,7 @@ Swallows the round callers through its barred mouth and turns the square one awa
 
 ## Sightings
 - kernel · cast:picky-toad-kernel-entry
+- kernel-entry · cast:picky-toad-kernel-entry
 
 ## Rumour
 the square one never gets past the teeth

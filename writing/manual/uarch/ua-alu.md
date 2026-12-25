@@ -1,11 +1,14 @@
 # Brass Arithmometer
 
-id: ua-alu · tag: BRASS · kind: prop · rarity: common · status: draft
+id: ua-alu · tag: BRASS · kind: prop · rarity: common · status: preliminary
 
-<!-- drafted by scripts/manual-from-desk.py from design/naming record e:ua-alu; review the name, text and rarity, then set status: approved -->
-Arithmetic Logic Unit (ALU). A heavy cast-iron mechanical calculator sitting on a flat base, featuring a stepped drum housing, a top row of number wheels, and a side crank.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+Cranks away on the quay, its six number wheels rolling on with each turn of the handle.
 
-> Stands for arithmetic logic unit.
+> An arithmetic logic unit carries out integer operations such as addition, comparison and bitwise logic.
 
 ## Sightings
-- uarch · ua-alu · A pale-blue octagonal outline with a cyan chevron notch pointing inward from the left.
+- uarch · ua-alu
+
+## Rumour
+one turn of the crank, one sum

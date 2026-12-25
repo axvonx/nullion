@@ -10,6 +10,7 @@ Flutters into a relay, takes a knock and ends up taped to the page.
 ## Sightings
 - drivers · cast:relay-moth-drivers
 - ring-3 · cast:relay-moth-drivers
+- cmos · cast:relay-moth-drivers
 
 ## Bugs
 The word was already in use; the moth only supplied the evidence.

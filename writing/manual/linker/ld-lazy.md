@@ -1,11 +1,17 @@
 # Deferred Resolver
 
-id: ld-lazy · tag: DEFERRED · kind: prop · rarity: common · status: draft
+id: ld-lazy · tag: DEFERRED · kind: prop · rarity: common · status: preliminary
 
-<!-- drafted by scripts/manual-from-desk.py from design/naming record e:ld-lazy; review the name, text and rarity, then set status: approved -->
-A grey-bordered white card containing a dark grey horizontal bar over a shorter bright-yellow bar.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+Its sprung arm waits behind a yellow pin, and goes over only when the pin is pulled.
 
-> Stands for lazy symbol binding.
+> With lazy binding, the address of a library function is looked up on its first call and kept for later ones.
 
 ## Sightings
-- linker · ld-lazy · A grey-bordered white card containing a dark grey horizontal bar over a shorter bright-yellow bar.
+- linker · ld-lazy
+
+## Bugs
+Saves up every missing symbol for the worst possible moment.
+
+## Rumour
+nothing moves until somebody actually asks

@@ -9,7 +9,9 @@ Scrubs each scribbled page until nothing is left on it, then adds it to a clean 
 
 ## Sightings
 - kernel · cast:raccoon-kernel
+- kernel-mm · cast:raccoon-kernel
 - ring-1 · cast:raccoon-kernel
+- ept · cast:raccoon-kernel
 
 ## Rumour
 listen for washing where the memory is handed out

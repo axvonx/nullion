@@ -1,11 +1,17 @@
 # Phase Bellows
 
-id: la-bellows · tag: PHASE-BELLOWS · kind: prop · rarity: common · status: draft
+id: la-bellows · tag: PHASE-BELLOWS · kind: prop · rarity: common · status: preliminary
 
-<!-- drafted by scripts/manual-from-desk.py from design/naming record e:la-bellows; review the name, text and rarity, then set status: approved -->
-Irreversible Erasure. A hinged wooden-and-leather hand bellows standing upright on its flat nozzle base, with pleated accordion ribs and two handles.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+Squeezes now and then and lets out a few sparks, which never come back.
 
-> Part of the Landauer limit scenery.
+> Erasing a bit is logically irreversible, because the old value cannot be worked out from the result.
 
 ## Sightings
 - landauer · la-bellows
+
+## Rumour
+a puff that cannot be taken back
+
+## See also
+- la-thermometer

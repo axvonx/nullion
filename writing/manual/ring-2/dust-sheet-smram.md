@@ -9,6 +9,7 @@ Flattens into an uninteresting heap whenever a magnifying glass passes overhead.
 
 ## Sightings
 - ring-2 · cast:dust-sheet-smram
+- smram · cast:dust-sheet-smram
 
 ## Bugs
 Has eyes, which rather undermines the disguise.

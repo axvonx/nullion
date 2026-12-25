@@ -91,8 +91,8 @@ function flip(ctx, S, on, done, t) {
   for (const l of lamps) { if (l.o.intensity !== l.set) l.base = l.o.intensity; l.o.intensity = l.set = l.base * dip; }
   if (!busy) { for (const l of lamps) l.o.intensity = l.base; S.flip = S.lamps = null; }
 }
-/** The room's ramp with the darkest first step (end 0) or the lightest last one (end -1). */
-const ramp = ({ R }, end) => { const lum = (h) => { const n = parseInt(String(h).slice(1), 16); return 0.3 * (n >> 16) + 0.59 * ((n >> 8) & 255) + 0.11 * (n & 255); }, all = Object.keys(R).filter((n) => Array.isArray(R[n])).sort((a, b) => lum(R[a].at(end)) - lum(R[b].at(end))); return all.at(end); };
+/** The room's ramp with the darkest first step (end 0) or the lightest last one (end -1), of those its palette holds: a room may name others. */
+const ramp = ({ R, PAL }, end) => { const lum = (h) => { const n = parseInt(String(h).slice(1), 16); return 0.3 * (n >> 16) + 0.59 * ((n >> 8) & 255) + 0.11 * (n & 255); }, all = Object.keys(R).filter((n) => Array.isArray(R[n]) && n in PAL.index).sort((a, b) => lum(R[a].at(end)) - lum(R[b].at(end))); return all.at(end); };
 /** The lamp the Heisenbug sweeps with: one the room has, or a dark one put there before its materials are first drawn (one more later on would rebuild them all). */
 const sweeper = (ctx) => { let o = null; ctx.scene.traverseVisible((l) => { if (l.isPointLight && !l.castShadow) o = l; }); if (!o) { o = new ctx.kit.K.THREE.PointLight(0xffffff, 0, 6, 1.4); ctx.scene.add(o); } return o; };
 /** Whether a prop stands on something: a hole in the air is no hole. */
@@ -139,7 +139,7 @@ function tip(ctx, S, on, done, t) {
 function drop(ctx, S, on, done, t) {
   const { K } = ctx.kit, { THREE } = K;
   const A = span(S, 'drop', on, done, t, () => { const list = cast(ctx).sort((a, z) => Math.hypot(a.v.x, a.v.y) - Math.hypot(z.v.x, z.v.y)).filter(grounded(ctx)), black = (S.black ??= K.mat(ctx.kit.PAL.band(ramp(ctx.kit, 0)), '#020203'));
-    for (const w of list) { w.hole = new THREE.Mesh(new THREE.PlaneGeometry(1, 1), black); w.rim = new THREE.Mesh(w.hole.geometry, (S.rim ??= ((n) => K.mat(ctx.kit.PAL.band(n), ctx.kit.R[n].at(-1), { emissive: ctx.kit.R[n].at(-1) }))(ctx.kit.R.lamp ? 'lamp' : ramp(ctx.kit, -1)))); for (const m of [w.hole, w.rim]) { m.userData.noShadow = true; ctx.scene.add(m); } } return { list, end() { for (const w of list) { w.hole.removeFromParent(); w.rim.removeFromParent(); w.hole.geometry.dispose(); } } }; }); if (!A) return; let busy = A.off === null;
+    for (const w of list) { w.hole = new THREE.Mesh(new THREE.PlaneGeometry(1, 1), black); w.rim = new THREE.Mesh(w.hole.geometry, (S.rim ??= ((n) => K.mat(ctx.kit.PAL.band(n), ctx.kit.R[n].at(-1), { emissive: ctx.kit.R[n].at(-1) }))('lamp' in ctx.kit.PAL.index ? 'lamp' : ramp(ctx.kit, -1)))); for (const m of [w.hole, w.rim]) { m.userData.noShadow = true; ctx.scene.add(m); } } return { list, end() { for (const w of list) { w.hole.removeFromParent(); w.rim.removeFromParent(); w.hole.geometry.dispose(); } } }; }); if (!A) return; let busy = A.off === null;
   A.list.forEach((w, i) => { const u = t - (A.off ?? A.at) - 0.07 * i, home = w.p.position.clone(), wide = (w.b.max.x - w.b.min.x) * w.p.scale.x * 1.04, deep = (w.b.max.z - w.b.min.z) * w.p.scale.z * 1.04, mid = w.c.clone().setY(0).multiply(w.p.scale).applyQuaternion(w.p.quaternion); let open, k;
     if (A.off === null) { open = c01(u / 0.1); k = Math.pow(c01((u - 0.24) / 0.3), 2); } else { k = 1 - back(u / 0.34); open = 1 - c01((u - 0.4) / 0.14); if (u < 0.54) busy = true; }
     open = Math.ceil(open * 4) / 4; w.hole.visible = open > 0; w.hole.position.copy(home).add(mid); w.hole.position.y += 0.015; w.hole.rotation.set(-Math.PI / 2, 0, w.p.rotation.y); w.hole.scale.set(wide, Math.max(0.001, deep * open), 1); w.hole.updateMatrixWorld(true);

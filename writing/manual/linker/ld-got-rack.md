@@ -1,11 +1,17 @@
 # GOT Key-Rack
 
-id: ld-got-rack · tag: GOT-KEY-RACK · kind: prop · rarity: common · status: draft
+id: ld-got-rack · tag: GOT-KEY-RACK · kind: prop · rarity: common · status: preliminary
 
-<!-- drafted by scripts/manual-from-desk.py from design/naming record e:ld-got-rack; review the name, text and rarity, then set status: approved -->
-Global Offset Table (GOT) indirection. A tall wall-mounted dark iron key-rack with four horizontal rows of brass hooks, with one bright yellow brass key hanging on the second row.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+Rows of brass hooks hang on an iron frame, with one bright key larger than the rest.
 
-> Part of the Dynamic linker scenery.
+> Position-independent code finds outside symbols through a Global Offset Table of addresses that the linker fills in.
 
 ## Sightings
 - linker · ld-got-rack
+
+## Rumour
+check the hook before going to look for the key
+
+## See also
+- ld-plt-jumper

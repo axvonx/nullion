@@ -1,11 +1,18 @@
 # Silicon Lattice
 
-id: li-lattice · tag: SILICON · kind: prop · rarity: common · status: draft
+id: li-lattice · tag: SILICON · kind: prop · rarity: common · status: preliminary
 
-<!-- drafted by scripts/manual-from-desk.py from design/naming record e:li-lattice; review the name, text and rarity, then set status: approved -->
-Three staggered rows of violet square lattice sites with a single pale-lavender square standing out as a point defect in the middle row.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+A pale stray ball hops among the gaps in an otherwise orderly frame of balls and rods.
 
-> Stands for monocrystalline silicon wafer lattice with a point defect.
+> A missing atom in a crystal is called a vacancy, and an extra one wedged between sites an interstitial.
 
 ## Sightings
-- litho · li-lattice · Three staggered rows of violet square lattice sites with a single pale-lavender square standing out as a point defect in the middle row.
+- litho · li-lattice
+
+## Rumour
+one of them is not where it was
+
+## See also
+- li-boule
+- bg-hole

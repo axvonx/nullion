@@ -59,6 +59,28 @@ export interface OrbitPose {
 /** Natural centre and size (scene px) → pose, or null to leave it out this frame. */
 export type OrbitWarp = (key: object, x: number, y: number, w: number, h: number) => OrbitPose | null;
 
+/** Where the hole is on screen, and its shadow's radius. */
+export interface HoleSpot {
+  x: number;
+  y: number;
+  r: number;
+  /**
+   * Who draws it. `flat`: the 2D world, and the finale takes its disk over. `room`: a 3D room, which wakes its own disk
+   * (`HoleWake`). `still`: a room's still picture, which can't wake.
+   */
+  by: 'flat' | 'room' | 'still';
+}
+
+/** What the finale asks of a 3D room's hole. */
+export interface HoleWake {
+  /** Radians its disk has turned beyond its idle spin. */
+  spin: number;
+  /** How hot it has become, 0 to 1. */
+  heat: number;
+  /** How far the room's things are on their way into it, 0 to 1. */
+  fall: number;
+}
+
 let drawnAt: { x: number; y: number } | null = null;
 
 /** The Landauer setpiece notes where it drew the hole this frame (scene px), so the finale lines up with it exactly. */

@@ -1,11 +1,14 @@
 # Gate Scuttler
 
-id: crit-rtl · tag: GATE-SCUTTLER · kind: critter · rarity: common · status: draft
+id: crit-rtl · tag: GATE-SCUTTLER · kind: critter · rarity: common · status: preliminary
 
-<!-- drafted by scripts/manual-from-desk.py from design/naming record c:rtl:core; review the name, text and rarity, then set status: approved -->
-A tiny grey-and-black pixelated critter that scuttles along the RTL logic grid.
+<!-- preliminary: an agent wrote these words (for the 3D rooms); rewrite them, then set status: approved -->
+A flat grey body on six legs carries a tall white head along the rock, in straight runs and square steps.
 
-> Stands for synchronous logic pulse.
+> A logic gate's output changes a short time after its inputs do, a wait called the propagation delay.
 
 ## Sightings
-- rtl · critter · A tiny grey-and-black pixelated critter that scuttles along the RTL logic grid.
+- rtl · critter
+
+## Rumour
+one eye, six legs, no curves

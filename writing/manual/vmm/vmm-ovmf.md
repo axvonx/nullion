@@ -1,11 +1,14 @@
 # Boot Cartridge
 
-id: vmm-ovmf · tag: BOOT-CARTRIDGE · kind: prop · rarity: common · status: draft
+id: vmm-ovmf · tag: BOOT-CARTRIDGE · kind: prop · rarity: common · status: preliminary
 
-<!-- drafted by scripts/manual-from-desk.py from design/naming record e:vmm-ovmf; review the name, text and rarity, then set status: approved -->
-Virtual guest firmware (OVMF / SeaBIOS). A chunky upright ROM cartridge with a ribbed grip on top and a bevelled base plate.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+The cartridge in this slot holds the first thing a virtual machine runs.
 
-> Part of the Virtual devices scenery.
+> OVMF is UEFI firmware for virtual machines, built from the open-source EDK II project.
 
 ## Sightings
 - vmm · vmm-ovmf
+
+## Rumour
+no chip to boot from, so one is carried in

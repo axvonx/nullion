@@ -1,11 +1,17 @@
 # Third-Party Crumb
 
-id: br-cookie · tag: THIRD-PARTY · kind: prop · rarity: common · status: draft
+id: br-cookie · tag: THIRD-PARTY · kind: prop · rarity: common · status: preliminary
 
-<!-- drafted by scripts/manual-from-desk.py from design/naming record e:br-cookie; review the name, text and rarity, then set status: approved -->
-A round golden-ochre pixel biscuit dotted with four dark-grey square chips.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+One bite short and as big as a cartwheel, it waits in a wooden rack for the cookie mouse to fetch it.
 
-> Stands for HTTP browser cookies.
+> A third-party cookie belongs to a site other than the one being visited, and can follow a browser from site to site.
 
 ## Sightings
-- browser · br-cookie · A round golden-ochre pixel biscuit dotted with four dark-grey square chips.
+- browser · br-cookie
+
+## Rumour
+someone small has plans for the big biscuit
+
+## See also
+- cookie-mouse-browser

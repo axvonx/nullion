@@ -1,11 +1,14 @@
 # Symbol Switchboard
 
-id: ld-switchboard · tag: SYMBOL · kind: prop · rarity: common · status: draft
+id: ld-switchboard · tag: SYMBOL · kind: prop · rarity: common · status: preliminary
 
-<!-- drafted by scripts/manual-from-desk.py from design/naming record e:ld-switchboard; review the name, text and rarity, then set status: approved -->
-A black switchboard frame with five grey jack blocks on the left wired by criss-crossing yellow and orange patch cords to five amber blocks on the right.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+Knife switches with yellow grips fill a black board, some closed and some standing open.
 
-> Stands for dynamic symbol resolution.
+> A dynamic linker matches each symbol a program needs with a definition, and the first found in search order wins.
 
 ## Sightings
-- linker · ld-switchboard · A black switchboard frame with five grey jack blocks on the left wired by criss-crossing yellow and orange patch cords to five amber blocks on the right.
+- linker · ld-switchboard
+
+## Rumour
+every closed blade is a name that found its place

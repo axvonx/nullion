@@ -9,6 +9,7 @@ Wakes as clay with 55 AA lit on his brow, stands guard, and turns grey when a ha
 
 ## Sightings
 - kernel · cast:golem-firmware
+- kernel-block · cast:golem-firmware
 - firmware · cast:golem-firmware
 
 ## Bugs

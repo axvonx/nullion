@@ -1,11 +1,14 @@
 # Spark Reel
 
-id: jit-trace-recorder · tag: SPARK-REEL · kind: prop · rarity: common · status: draft
+id: jit-trace-recorder · tag: SPARK-REEL · kind: prop · rarity: common · status: preliminary
 
-<!-- drafted by scripts/manual-from-desk.py from design/naming record e:jit-trace-recorder; review the name, text and rarity, then set status: approved -->
-Trace Recording (Tracing JIT). A small floor-standing dark indigo ticker-tape spindle with a glowing orange-yellow paper loop feeding off a brass guide roller.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+Glowing tape loops off a spindle and over a brass guide roller.
 
-> Part of the JIT compiler scenery.
+> A tracing JIT compiler records one path taken through a hot loop and compiles that path.
 
 ## Sightings
 - jit · jit-trace-recorder
+
+## Rumour
+it writes down one lap, step by step

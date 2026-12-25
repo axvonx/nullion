@@ -9,6 +9,8 @@ Holds the key a crowned bird is waiting for, and borrows the crown until the key
 
 ## Sightings
 - kernel · cast:tortoise-kernel-sched
+- kernel-sched · cast:tortoise-kernel-sched
+- kernel-arch · cast:tortoise-kernel-sched
 
 ## Bugs
 Still a tortoise, crown or no crown.

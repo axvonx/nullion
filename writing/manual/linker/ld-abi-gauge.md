@@ -1,11 +1,17 @@
 # ABI Caliper
 
-id: ld-abi-gauge · tag: ABI-CALIPER · kind: prop · rarity: common · status: draft
+id: ld-abi-gauge · tag: ABI-CALIPER · kind: prop · rarity: common · status: preliminary
 
-<!-- drafted by scripts/manual-from-desk.py from design/naming record e:ld-abi-gauge; review the name, text and rarity, then set status: approved -->
-Application Binary Interface (ABI) calling convention. A small brass go/no-go pocket caliper lying on a dark rubber mat, its jaws set to a fixed yellow-marked gap.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+Jaws as broad as a bench close on a block, with the proper width marked in yellow on the beam.
 
-> Part of the Dynamic linker scenery.
+> An application binary interface fixes details such as which registers carry arguments and how structures are laid out.
 
 ## Sightings
 - linker · ld-abi-gauge
+
+## Bugs
+Finds the misfit only after both halves have shipped.
+
+## Rumour
+built apart, measured with the same jaws

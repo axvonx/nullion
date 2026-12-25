@@ -1,11 +1,14 @@
 # Constant Cubbies
 
-id: bc-constpool · tag: CONSTANT · kind: prop · rarity: common · status: draft
+id: bc-constpool · tag: CONSTANT · kind: prop · rarity: common · status: preliminary
 
-<!-- drafted by scripts/manual-from-desk.py from design/naming record e:bc-constpool; review the name, text and rarity, then set status: approved -->
-Constant pool (deduplicated table of literals and symbolic references). A tall dark-navy apothecary cabinet standing on a plinth, with a 3x3 grid of brass-rimmed cubbies holding glowing yellow and green literal slugs.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+Nine brass cubbies hold one thing apiece in a tall navy cabinet.
 
-> Stands for bytecode constant pool.
+> A Java class file keeps literals and names in a constant pool, and instructions refer to them by number.
 
 ## Sightings
-- bytecode · bc-constpool · A lavender-bordered dark-navy box containing four left-aligned horizontal bars of varying lengths, three steel blue and one highlighted in yellow.
+- bytecode · bc-constpool
+
+## Rumour
+say it once, then just give the cubby number

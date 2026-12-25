@@ -9,6 +9,7 @@ Turns three faces round a loop, each insisting on differing from its neighbour, 
 
 ## Sightings
 - ring-3 · cast:three-no-wheel-rtl
+- rtl · cast:three-no-wheel-rtl
 
 ## Rumour
 three in a circle and no agreement

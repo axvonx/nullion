@@ -1,11 +1,17 @@
 # Preflight Turnstile
 
-id: br-cors-turnstile · tag: PREFLIGHT · kind: prop · rarity: common · status: draft
+id: br-cors-turnstile · tag: PREFLIGHT · kind: prop · rarity: common · status: preliminary
 
-<!-- drafted by scripts/manual-from-desk.py from design/naming record e:br-cors-turnstile; review the name, text and rarity, then set status: approved -->
-CORS Preflight Request. A waist-high brushed-steel transit turnstile bolted to a floor plate, with three angled metal tripod arms and a topped card reader.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+Its arms stay put under a red lamp until the answer is yes, then turn once under a green one.
 
-> Part of the Browser scenery.
+> Before some cross-origin requests, a browser sends an OPTIONS request to ask the server whether the real one is allowed.
 
 ## Sightings
 - browser · br-cors-turnstile
+
+## Bugs
+Takes the blame for rules that the server wrote.
+
+## Rumour
+it asks first, and waits for the green lamp

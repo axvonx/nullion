@@ -198,7 +198,7 @@ const facing = (q, face) => {
 function buildHold(G) {
   // the tank top: a 0.12 m slab with tank 1's opening, so it shades the pool's light into a rectangle
   const slab = (x0, x1, z0, z1) => G.add(box(x0, x1, -0.12, 0, z0, z1, MT.plate, { uv: [1.2, 1.2] }));
-  slab(-WF, PX0, -1, ZEND); slab(PX1, WF, -1, ZEND); slab(PX0, PX1, -1, PZ0); slab(PX0, PX1, PZ1, ZEND);
+  slab(-WF, PX0, -1, ZEND); slab(PX1, WF, -1, ZEND); slab(PX0, PX1, -1, PZ0); slab(-WF, WF, -3, -1); /* the last: the upright shot's lens slides that far down */ slab(PX0, PX1, PZ1, ZEND);
   // hull sides, flaring out as they rise
   for (const s of [-1, 1]) {
     G.add(quads([facing([[s * WF, 0, -1], [s * halfAt(HT), HT, -1], [s * halfAt(HT), HT, ZEND], [s * WF, 0, ZEND]], [-s, 0, 0])], MT.hull, 1.3, 0.9));

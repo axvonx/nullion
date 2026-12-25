@@ -9,6 +9,7 @@ Hauls a long copy block by block, and after an interruption carries on where it 
 
 ## Sightings
 - ring-3 · cast:three-dial-porter-microcode
+- microcode · cast:three-dial-porter-microcode
 
 ## Rumour
 interrupt the porter; it remembers the count

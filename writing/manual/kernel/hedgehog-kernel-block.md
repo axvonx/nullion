@@ -9,6 +9,7 @@ Rolls neighbouring parcels into one bundle on its spines before sending anything
 
 ## Sightings
 - kernel · cast:hedgehog-kernel-block
+- kernel-block · cast:hedgehog-kernel-block
 
 ## Rumour
 it will not deliver one small parcel if two will stick together

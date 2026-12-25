@@ -10,6 +10,7 @@ A hollow frame stands where a card should be and replies to every question with 
 
 ## Sightings
 - drivers · cast:all-ones-bus-fabric
+- bus-fabric · cast:all-ones-bus-fabric
 
 ## Rumour
 an empty slot on the drivers floor still answers

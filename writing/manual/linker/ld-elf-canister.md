@@ -1,11 +1,14 @@
 # ELF Header Canister
 
-id: ld-elf-canister · tag: ELF-HEADER · kind: prop · rarity: common · status: draft
+id: ld-elf-canister · tag: ELF-HEADER · kind: prop · rarity: common · status: preliminary
 
-<!-- drafted by scripts/manual-from-desk.py from design/naming record e:ld-elf-canister; review the name, text and rarity, then set status: approved -->
-ELF binary format (Executable and Linkable Format). A cylindrical steel dispatch canister standing upright on a flat base, with a dark blue riveted collar band around the top and a hinged brass clasp.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+Riveted blue round the top and clasped in brass, a man-high steel can waits to be opened.
 
-> Part of the Dynamic linker scenery.
+> An ELF file begins with four magic bytes, the value 0x7F followed by the letters E, L and F.
 
 ## Sightings
 - linker · ld-elf-canister
+
+## Rumour
+the label is on the front, as any loader knows

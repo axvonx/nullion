@@ -9,6 +9,7 @@ Sits waiting while its shadow goes on ahead and takes the fish through a lid mar
 
 ## Sightings
 - ring-1 · cast:foreshadow-ept
+- ept · cast:foreshadow-ept
 
 ## Bugs
 The lid was shut, which the shadow regards as a formality.

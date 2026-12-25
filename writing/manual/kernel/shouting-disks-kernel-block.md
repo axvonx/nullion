@@ -9,6 +9,7 @@ A howler shouts into a stack of platters, which lose their place until the stack
 
 ## Sightings
 - kernel · cast:shouting-disks-kernel-block
+- kernel-block · cast:shouting-disks-kernel-block
 
 ## Bugs
 Prefers to be asked quietly.

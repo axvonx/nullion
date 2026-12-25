@@ -1,13 +1,17 @@
 import { existsSync } from 'node:fs';
 import { afterEach, describe, expect, it, vi } from 'vitest';
-import { CROSSINGS } from '../render/world3d/crossings';
+import { LAYERS } from '../core/layers';
+import { crossingInto } from '../render/world3d/crossings';
 import { SoundEngine } from './sound';
 import { WAY_SOUNDS } from './ways';
 
+const RECORDED = Object.keys(WAY_SOUNDS).length;
+
 describe('the ways down, as recordings', () => {
-  it('has one for every crossing, made for the length and the room it has now', () => {
+  it('has one for every way of the daily, made for the length and the room it has now', () => {
+    const daily = LAYERS.slice(1).map((l) => crossingInto(l.id)!); // the ways into Endless's own rooms take the usual fall's sounds until theirs are made
     // A crossing's length changed? Its recording is timed to the picture: make it again (docs/sound.md, "The ways down").
-    expect(Object.entries(WAY_SOUNDS).map(([id, w]) => [id, w.seconds, w.to])).toEqual(CROSSINGS.map((c) => [c.id, c.seconds, c.pair[1]]));
+    expect(Object.entries(WAY_SOUNDS).map(([id, w]) => [id, w.seconds, w.to])).toEqual(daily.map((c) => [c.id, c.seconds, c.into]));
     for (const id of Object.keys(WAY_SOUNDS)) expect(existsSync(`src/audio/ways/${id}.flac`), id).toBe(true);
   });
 });
@@ -43,7 +47,7 @@ describe('playing one', () => {
   it('lines the middle of the recording up with the middle of the way', async () => {
     const { e, started, read } = await engine();
     e.wantWays();
-    await vi.waitFor(() => expect(read).toHaveBeenCalledTimes(CROSSINGS.length));
+    await vi.waitFor(() => expect(read).toHaveBeenCalledTimes(RECORDED));
     await Promise.resolve();
     const { mid } = WAY_SOUNDS.ledge!;
     expect(e.playWay('ledge', mid + 0.4)).toBe(true); // a fall before it: it waits
@@ -58,7 +62,7 @@ describe('playing one', () => {
     const warn = vi.spyOn(console, 'warn').mockImplementation(() => {});
     const missing = await engine(false);
     missing.e.wantWays();
-    await vi.waitFor(() => expect(warn).toHaveBeenCalledTimes(CROSSINGS.length));
+    await vi.waitFor(() => expect(warn).toHaveBeenCalledTimes(RECORDED));
     expect(missing.e.playWay('ledge', 1)).toBe(false);
     warn.mockRestore();
     const off = await engine();
@@ -68,6 +72,6 @@ describe('playing one', () => {
     expect(off.read).not.toHaveBeenCalled(); // and nothing is fetched
     expect(off.e.playWay('ledge', 1)).toBe(false);
     off.e.setMode('full');
-    await vi.waitFor(() => expect(off.read).toHaveBeenCalledTimes(CROSSINGS.length));
+    await vi.waitFor(() => expect(off.read).toHaveBeenCalledTimes(RECORDED));
   });
 });

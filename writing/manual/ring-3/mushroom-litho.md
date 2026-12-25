@@ -10,6 +10,8 @@ Hops from plate to plate and leaves the same glowing print on each.
 
 ## Sightings
 - ring-3 · cast:mushroom-litho
+- litho · cast:mushroom-litho
+- bandgap · cast:mushroom-litho
 
 ## Rumour
 same print, next plate, same print

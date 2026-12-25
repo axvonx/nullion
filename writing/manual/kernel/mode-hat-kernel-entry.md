@@ -9,6 +9,7 @@ Crosses the line, changes caps, does the privileged errand and changes back on t
 
 ## Sightings
 - kernel · cast:mode-hat-kernel-entry
+- kernel-entry · cast:mode-hat-kernel-entry
 
 ## Rumour
 same face, different hat

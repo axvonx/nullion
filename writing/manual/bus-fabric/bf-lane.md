@@ -1,11 +1,14 @@
 # Credit Clicker
 
-id: bf-lane · tag: CREDIT-CLICKER · kind: prop · rarity: common · status: draft
+id: bf-lane · tag: CREDIT-CLICKER · kind: prop · rarity: common · status: preliminary
 
-<!-- drafted by scripts/manual-from-desk.py from design/naming record e:bf-lane; review the name, text and rarity, then set status: approved -->
-PCIe credit-based flow-control counter. A handheld mechanical tally clicker resting on a flat base, with a thumb-press plunger on top and a 3-digit drum window on the front.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+Counts what the far side still has room for, on a drum as big as a safe.
 
-> Stands for PCIe differential TX/RX lane pair.
+> A PCI Express sender may transmit a packet only when the receiver has advertised enough buffer credits for it.
 
 ## Sightings
-- bus-fabric · bf-lane · Two parallel full-width horizontal stripes, one cyan above and one magenta below, separated by a narrow gap.
+- bus-fabric · bf-lane
+
+## Rumour
+at zero it simply waits

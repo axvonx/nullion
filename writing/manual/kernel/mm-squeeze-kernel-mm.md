@@ -9,6 +9,7 @@ Presses a stack of paper flat, carries it about and returns it at full height wh
 
 ## Sightings
 - kernel · cast:mm-squeeze-kernel-mm
+- kernel-mm · cast:mm-squeeze-kernel-mm
 
 ## Rumour
 a press that gives everything back

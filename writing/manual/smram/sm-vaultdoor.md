@@ -1,11 +1,17 @@
 # TSEG Vault Door
 
-id: sm-vaultdoor · tag: TSEG-VAULT · kind: prop · rarity: common · status: draft
+id: sm-vaultdoor · tag: TSEG-VAULT · kind: prop · rarity: common · status: preliminary
 
-<!-- drafted by scripts/manual-from-desk.py from design/naming record e:sm-vaultdoor; review the name, text and rarity, then set status: approved -->
-A heavy grey circular vault door with a white four-spoked locking wheel in the center.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+The round door and its wheel stay shut to the whole system, however often it tries.
 
-> Stands for SMRAM hardware-enforced memory isolation.
+> Once System Management RAM is locked, code outside that mode cannot read it, not even the operating system kernel.
 
 ## Sightings
-- smram · sm-vaultdoor · A heavy grey circular vault door with a white four-spoked locking wheel in the center.
+- smram · sm-vaultdoor
+
+## Rumour
+the combination went away at boot
+
+## See also
+- sm-dlck

@@ -9,6 +9,8 @@ Hops one stone a second until the clock reads 23:59:60, where there is no stone,
 
 ## Sightings
 - kernel · cast:leap-second-kernel-arch
+- kernel-arch · cast:leap-second-kernel-arch
+- me-minix-kern · cast:leap-second-kernel-arch
 
 ## Rumour
 wait for the minute with one second too many

@@ -1,11 +1,17 @@
 # Logic Probe Bench
 
-id: rtl-logic-analyzer · tag: LOGIC-PROBE · kind: prop · rarity: common · status: draft
+id: rtl-logic-analyzer · tag: LOGIC-PROBE · kind: prop · rarity: common · status: preliminary
 
-<!-- drafted by scripts/manual-from-desk.py from design/naming record e:rtl-logic-analyzer; review the name, text and rarity, then set status: approved -->
-Timing Waveform & Logic Analyzer. A compact benchtop logic analyzer on rubber feet with a recessed CRT screen showing two stepped square-wave traces and three tiny probe jacks along the bottom bezel.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+Draws two square waves that march across its dark screen without end.
 
-> Part of the Logic gates scenery.
+> A logic analyzer records many digital signals as highs and lows, while an oscilloscope shows the shape of the voltage.
 
 ## Sightings
 - rtl · rtl-logic-analyzer
+
+## Rumour
+the bench screen that only knows up and down
+
+## See also
+- oscilloscope

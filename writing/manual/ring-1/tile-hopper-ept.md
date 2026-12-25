@@ -10,6 +10,7 @@ Stops at a gap in the floor, waits for a tile to be laid and tries the same hop 
 
 ## Sightings
 - ring-1 · cast:tile-hopper-ept
+- ept · cast:tile-hopper-ept
 
 ## Rumour
 watch the gap in the floor get filled

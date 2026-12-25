@@ -10,6 +10,7 @@ A hairy old house spirit tends the stove unasked, and lets it go cold when nobod
 
 ## Sightings
 - userspace · cast:domovoi-userspace
+- me-minix-user · cast:domovoi-userspace
 
 ## Bugs
 Is noticed mainly when he stops.

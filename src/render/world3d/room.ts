@@ -2,8 +2,9 @@ import type { RoomReaction } from '../reaction-fx';
 import { enforce } from '../../core/enforce';
 import type { LayerId } from '../../core/layers';
 import type { ManualRarity } from '../../game/manual';
+import type { HoleWake } from '../black-hole';
 import type { Cheer } from '../scene';
-import { CROSSINGS } from './crossings';
+import { crossingInto } from './crossings';
 import { still, type Framing, type RoomSource } from './files';
 
 /** Drawn pixels of the approved pictures (three/kit.js). */
@@ -11,6 +12,8 @@ export const PIC_W = 300;
 export const PIC_H = 170;
 /** Rows a still picture shows above the approved view: the ceiling a fall comes in through. The rest is floor. */
 export const STILL_TOP = 124;
+/** All its rows: down to where a fall leaves the room (stills.mjs). */
+const STILL_ROWS = STILL_TOP + 470;
 /** The rooms were approved at this many pictures a second (the layers page's setting). */
 const FPS = 24;
 /** While the camera moves: every frame of a usual screen, or every second or third, so the steps stay even. */
@@ -52,9 +55,15 @@ export interface RoomWindow extends Window {
   SP_DOWN?: number;
   /** Seconds between two drawings of the shadows, when something that casts one has moved (three/kit.js). */
   SP_SHADOW_EVERY?: number;
+  /** Upright shots: the share of the picture's height, from its top, the approved shot is framed in (phone.js). */
+  SP_FRAMED?: number;
   /** A way down (dive/descents.js), while a dive takes it, and how many of the picture's 170 rows the old room has risen. */
   SP_DESCENT?: Way | undefined;
   SP_GONE?: number;
+  /** Where the room's black hole is in the picture just drawn (Landauer, z5-3t.js): shares of its width, height, height. */
+  SP_HOLE?: { x: number; y: number; r: number } | undefined;
+  /** What the finale asks of it. */
+  SP_WAKE?: HoleWake | undefined;
   SP_FINE?: unknown;
   SP_ERRORS?: string[];
   /** Resolves when its next building step may run (page.js, warm). */
@@ -109,6 +118,9 @@ export class Room {
   /** The way down being taken into this room, and the share of a picture the room above has risen on it. */
   way: Way | undefined;
   gone = 0;
+  /** Where its black hole is in `pic`, if it has one (`SP_HOLE`), and what the finale asks of it. */
+  hole: { x: number; y: number; r: number } | undefined;
+  wake: HoleWake | undefined;
   /** Its drawing in the page's own time, in ms, smoothed. */
   cost = 0;
   /** When it was last looked at. */
@@ -127,7 +139,7 @@ export class Room {
   win: RoomWindow | undefined;
   private readonly el: HTMLIFrameElement;
   private drawnAt = -Infinity;
-  private begun: { job: Begun; top: number; way: boolean; ms: number; w: number; h: number } | undefined;
+  private begun: { job: Begun; top: number; way: boolean; ms: number; w: number; h: number; hole: Room['hole'] } | undefined;
   private closed = false;
 
   constructor(readonly id: LayerId, private readonly day: number, readonly framing: Framing, private readonly hooks: RoomHooks) {
@@ -216,7 +228,7 @@ export class Room {
     this.enter();
     this.ready = true;
     // its floor, and the one-off into it at several moments (more lamps, so every shader once more)
-    const ways = CROSSINGS.filter((c) => c.pair[1] === this.id).slice(0, 1).flatMap((c) => WARM_AT.map((t) => c.pose(t).way));
+    const ways = [crossingInto(this.id)].flatMap((c) => (c ? WARM_AT.map((t) => c.pose(t).way) : []));
     for (const way of [undefined, ...ways]) {
       await quiet();
       if (this.closed) return;
@@ -285,14 +297,21 @@ export class Room {
     win.SP_NUDGE = n.x || n.y || n.z ? n : undefined;
     win.SP_DOWN = (top * PIC_H) / h;
     win.SP_DESCENT = this.way;
+    win.SP_FRAMED = this.framed;
+    win.SP_WAKE = this.wake;
+    win.SP_HOLE = undefined;
     try {
       return f();
     } finally {
       win.SP_NUDGE = undefined;
       win.SP_DOWN = 0;
       win.SP_DESCENT = undefined;
+      win.SP_WAKE = undefined;
     }
   }
+
+  /** Upright phones: the share of the picture, from its top, that holds the approved shot; under it the floor goes on. */
+  framed = 1;
 
   private opts() {
     return { ...this.win!.SP_FULL.get(), px: 4, outline: 1 };
@@ -315,6 +334,7 @@ export class Room {
       const t = this.win!.performance.now() / 1000;
       this.take(this.framing === 'phone' ? this.layer.paintPhone(t, w, h, this.opts()) : this.layer.paintHi(t, w, this.opts()), w, h, into);
     });
+    if (into === this.pic) this.hole = this.win!.SP_HOLE;
     if (this.way) this.gone = this.win!.SP_GONE ?? 0;
   }
 
@@ -351,7 +371,7 @@ export class Room {
     }
     const way = !!this.way;
     const job = this.posed(h, n, top, () => layer.begin(this.kind, this.stoodAt, w, h, this.opts()));
-    this.begun = { job, top, way, ms: clock() - t0, w, h };
+    this.begun = { job, top, way, ms: clock() - t0, w, h, hole: this.win!.SP_HOLE };
   }
 
   point(at: { key: string; logged: boolean } | undefined) {
@@ -405,6 +425,7 @@ export class Room {
       this.take(r, w, h, this.pic);
       this.picTop = b.top;
       this.picWay = b.way;
+      this.hole = b.hole;
       if (b.way) this.gone = this.win!.SP_GONE ?? 0;
       this.look(w, h, b.top);
     }
@@ -473,12 +494,12 @@ export class StillRoom {
     return this.ok;
   }
 
-  /** Draw it for a picture `w` x `h` whose approved view starts at row `y` of the canvas. */
-  paint(g: CanvasRenderingContext2D, x: number, y: number, w: number, h: number) {
+  /** Draw it `w` wide with its approved view, `view` rows high, starting at row `y` of the canvas. The still keeps its own shape, so on another one its middle stays in the middle. */
+  paint(g: CanvasRenderingContext2D, x: number, y: number, w: number, view: number) {
     if (!this.ok) return;
-    const k = h / PIC_H;
     const tall = (this.img.naturalHeight * w) / this.img.naturalWidth;
+    const k = tall / STILL_ROWS;
     g.imageSmoothingEnabled = false;
-    g.drawImage(this.img, x, Math.round(y - STILL_TOP * k), w, Math.round(tall));
+    g.drawImage(this.img, x, Math.round(y + (view - PIC_H * k) / 2 - STILL_TOP * k), w, Math.round(tall));
   }
 }

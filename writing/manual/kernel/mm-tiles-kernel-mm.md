@@ -9,6 +9,7 @@ Small tiles line up, fuse into one large tile and later burst apart again.
 
 ## Sightings
 - kernel · cast:mm-tiles-kernel-mm
+- kernel-mm · cast:mm-tiles-kernel-mm
 
 ## Rumour
 the floor will not stay the same size

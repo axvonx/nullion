@@ -9,7 +9,10 @@ Hands its one key to one top at a time, while the others spin where they stand u
 
 ## Sightings
 - kernel · cast:b6-r1-key-ring-1
+- kernel-sched · cast:b6-r1-key-ring-1
+- kernel-arch · cast:b6-r1-key-ring-1
 - drivers · cast:b6-r1-key-ring-1
+- me-minix-kern · cast:b6-r1-key-ring-1
 
 ## Rumour
 somewhere two tops are spinning and going nowhere

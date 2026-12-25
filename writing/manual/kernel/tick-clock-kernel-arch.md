@@ -9,7 +9,10 @@ Rings at a steady beat to call the processor back, and dozes off when there is n
 
 ## Sightings
 - kernel · cast:tick-clock-kernel-arch
+- kernel-sched · cast:tick-clock-kernel-arch
+- kernel-arch · cast:tick-clock-kernel-arch
 - firmware · cast:tick-clock-kernel-arch
+- me-minix-kern · cast:tick-clock-kernel-arch
 
 ## Rumour
 an alarm clock that sometimes lets itself sleep

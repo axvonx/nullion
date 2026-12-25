@@ -1,12 +1,15 @@
 # Micro-Op
 
-id: crit-uarch · tag: MICRO-OP · kind: critter · rarity: common · status: draft
+id: crit-uarch · tag: MICRO-OP · kind: critter · rarity: common · status: preliminary
 
-<!-- drafted by scripts/manual-from-desk.py from design/naming record c:uarch:core; review the name, text and rarity, then set status: approved -->
-A small grey-bordered black rectangle on a 26x22 canvas.
+<!-- preliminary: an agent wrote these words (for the 3D rooms); rewrite them, then set status: approved -->
+A small chip with a slot through its face darts in bursts, or glides in step with a mirror image of itself.
 
-> Stands for micro-op.
+> Many processors split a complex instruction into simpler micro-operations before executing it.
 
 ## Sightings
 - microcode · critter
-- uarch · critter · A small grey-bordered black rectangle on a 26x22 canvas.
+- uarch · critter
+
+## Rumour
+one instruction went in and several of these came out

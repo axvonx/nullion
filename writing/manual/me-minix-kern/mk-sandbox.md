@@ -1,11 +1,17 @@
 # Driver Bell
 
-id: mk-sandbox · tag: DRIVER-BELL · kind: prop · rarity: common · status: draft
+id: mk-sandbox · tag: DRIVER-BELL · kind: prop · rarity: common · status: preliminary
 
-<!-- drafted by scripts/manual-from-desk.py from design/naming record e:mk-sandbox; review the name, text and rarity, then set status: approved -->
-User-space driver isolation so faulty drivers cannot crash the kernel. A bolted steel-and-glass isolation bell jar mounted on a heavy iron baseplate, enclosing a tiny spinning brass gearset safely inside.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+Gears turning under a sealed dome, where a driver can fly apart without hurting anything outside.
 
-> Part of the MINIX 3 microkernel scenery.
+> MINIX 3 runs device drivers as ordinary user processes, so a crash in one need not bring down the kernel.
 
 ## Sightings
 - me-minix-kern · mk-sandbox
+
+## Rumour
+what breaks under glass stays under glass
+
+## See also
+- mx-rs-starter

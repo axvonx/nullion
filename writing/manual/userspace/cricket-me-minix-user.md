@@ -10,6 +10,7 @@ Has been living inside the beige case all along, to the surprise of whoever open
 ## Sightings
 - userspace · cast:cricket-me-minix-user
 - ring-3 · cast:cricket-me-minix-user
+- me-minix-user · cast:cricket-me-minix-user
 
 ## Bugs
 Did not sign the guest book.

@@ -9,6 +9,8 @@ Drops a ball past one net, then the next, then the last, after which everything 
 
 ## Sightings
 - kernel · cast:arch-tumble-kernel-arch
+- kernel-arch · cast:arch-tumble-kernel-arch
+- me-minix-kern · cast:arch-tumble-kernel-arch
 
 ## Rumour
 count the catches that fail

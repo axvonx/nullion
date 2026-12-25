@@ -1,11 +1,17 @@
 # Photoresist Trench
 
-id: li-resist · tag: PHOTORESIST · kind: prop · rarity: common · status: draft
+id: li-resist · tag: PHOTORESIST · kind: prop · rarity: common · status: preliminary
 
-<!-- drafted by scripts/manual-from-desk.py from design/naming record e:li-resist; review the name, text and rarity, then set status: approved -->
-Four evenly spaced violet vertical pillars rising from a dark-indigo horizontal substrate band, showing developed photoresist trenches.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+Light drops into one trench after another between the four standing walls.
 
-> Stands for developed photoresist trenches on a silicon wafer.
+> Exposed positive photoresist dissolves in the developer, whereas exposed negative photoresist is what stays behind.
 
 ## Sightings
-- litho · li-resist · Four evenly spaced violet vertical pillars rising from a dark-indigo horizontal substrate band, showing developed photoresist trenches.
+- litho · li-resist
+
+## Rumour
+four walls left after the bath
+
+## See also
+- li-coater

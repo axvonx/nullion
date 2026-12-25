@@ -1,11 +1,17 @@
 # Many-Way Dial
 
-id: jit-megamorphic · tag: MANY-WAY-DIAL · kind: prop · rarity: common · status: draft
+id: jit-megamorphic · tag: MANY-WAY-DIAL · kind: prop · rarity: common · status: preliminary
 
-<!-- drafted by scripts/manual-from-desk.py from design/naming record e:jit-megamorphic; review the name, text and rarity, then set status: approved -->
-Megamorphic Dispatch Table. A floor-standing dark indigo pedestal topped with a circular brass rotary switchboard ringed by eight contact studs and a central orange wiper arm.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+An orange wiper wanders among eight studs on a great brass dial.
 
-> Part of the JIT compiler scenery.
+> A call site that has seen too many types of receiver is called megamorphic and falls back to a slower lookup.
 
 ## Sightings
 - jit · jit-megamorphic
+
+## Rumour
+the hand never settles on one stud for long
+
+## See also
+- jit-inline-cache

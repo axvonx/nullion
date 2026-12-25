@@ -10,6 +10,7 @@ Creeps under a guard's plate so that what he reads there turns to zeros, and dow
 
 ## Sightings
 - ring-2 · cast:memory-sinkhole-smram
+- smram · cast:memory-sinkhole-smram
 
 ## Rumour
 a blue tile with a hole in it has been moving

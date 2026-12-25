@@ -1,11 +1,17 @@
 # Escapement Watchdog
 
-id: mx-watchdog-clock · tag: ESCAPEMENT · kind: prop · rarity: common · status: draft
+id: mx-watchdog-clock · tag: ESCAPEMENT · kind: prop · rarity: common · status: preliminary
 
-<!-- drafted by scripts/manual-from-desk.py from design/naming record e:mx-watchdog-clock; review the name, text and rarity, then set status: approved -->
-User-space watchdog timer keeping the ME subsystem responsive. A small exposed-gear brass escapement clockwork mounted on a weighted pedestal base.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+A bare clockwork that somebody has to reset, again and again, to show all is well.
 
-> Part of the MINIX 3 userspace scenery.
+> A watchdog timer counts toward expiry unless software resets it, and on expiry takes action such as a restart.
 
 ## Sightings
 - me-minix-user · mx-watchdog-clock
+
+## Rumour
+silence is taken badly
+
+## See also
+- mx-rs-starter

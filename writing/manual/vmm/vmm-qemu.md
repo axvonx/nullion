@@ -1,11 +1,18 @@
 # Machine Emulator
 
-id: vmm-qemu · tag: MACHINE · kind: prop · rarity: common · status: draft
+id: vmm-qemu · tag: MACHINE · kind: prop · rarity: common · status: preliminary
 
-<!-- drafted by scripts/manual-from-desk.py from design/naming record e:vmm-qemu; review the name, text and rarity, then set status: approved -->
-A wide green-framed machine chassis housing two smaller rectangular guest frames above a single long console bar.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+One cabinet, two shelves, and on each a small computer that believes it is alone.
 
-> Stands for userspace virtual machine monitor.
+> QEMU can emulate a whole machine, processor included, or use KVM to run guest code on the real processor.
 
 ## Sightings
-- vmm · vmm-qemu · A wide green-framed machine chassis housing two smaller rectangular guest frames above a single long console bar.
+- vmm · vmm-qemu
+
+## Rumour
+neither one knows about the shelf
+
+## See also
+- vmm-virtio
+- vmm-ghostcard

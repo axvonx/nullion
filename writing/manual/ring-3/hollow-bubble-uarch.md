@@ -10,6 +10,7 @@ Rides the line as an empty slot, and each station idles while it passes.
 
 ## Sightings
 - ring-3 · cast:hollow-bubble-uarch
+- uarch · cast:hollow-bubble-uarch
 
 ## Bugs
 Arrives on time and brings nothing.

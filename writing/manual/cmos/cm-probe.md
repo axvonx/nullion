@@ -1,11 +1,14 @@
 # Wafer Microprobe
 
-id: cm-probe · tag: WAFER · kind: prop · rarity: common · status: draft
+id: cm-probe · tag: WAFER · kind: prop · rarity: common · status: preliminary
 
-<!-- drafted by scripts/manual-from-desk.py from design/naming record e:cm-probe; review the name, text and rarity, then set status: approved -->
-Wafer-level microprobe contact testing. A miniature brass-and-steel needle probe arm angled down from a weighted benchtop stand onto a tiny silicon pad.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+Lowers a needle onto a contact, lights its lamp at the touch, and lifts away again.
 
-> Part of the Transistors scenery.
+> Wafer testing touches each die with fine probes so that faulty ones are marked before the wafer is cut apart.
 
 ## Sightings
 - cmos · cm-probe
+
+## Rumour
+a light tap to see who answers

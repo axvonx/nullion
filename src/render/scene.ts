@@ -21,7 +21,7 @@ import { ReactionPaint } from './reaction-paint';
 import { BAYER16, get2d, type Surface } from './surface';
 import { TitleGlitches } from './title-glitches';
 import { CURSOR_FRAC, MARK_RX, MARK_RY, cursorNudge, markCenter, markExtentX, markExtentY, pixelScale, type CursorForm } from './cursor-geom';
-import { holeDrawnAt, type OrbitWarp } from './black-hole';
+import { HOLE, holeDrawnAt, type HoleSpot, type HoleWake, type OrbitWarp } from './black-hole';
 import type { TitleGlitchEvent } from '../ui/title-logo';
 import { arrivalNotes, sound, type HumAt } from '../audio/sound';
 import { toCss, uiZoom } from '../ui/ui-scale';
@@ -146,8 +146,12 @@ export interface Backdrop {
   readonly cheering: boolean;
   /** Whether the room in view acts this reaction out itself, so the flat version stays off. */
   acts(what: RoomReaction | undefined): boolean;
-  /** Paint the world for this frame over the whole canvas. False: not ready for this depth, the 2D world draws. `busy`: a reaction or a dive is playing, so a long step would show. */
-  draw(ctx: CanvasRenderingContext2D, f: { W: number; H: number; depth: number; dt: number; frozen: boolean; reduced: boolean; mode: StackMode; react?: RoomReaction | undefined; dive?: { way: Passage; p: number } | undefined; busy?: boolean }): boolean;
+  /** Where the black hole of the room in view is, in scene pixels; undefined where there is none. */
+  hole(): HoleSpot | undefined;
+  /** Endless's finale has the room's hole (undefined: no longer). */
+  wake(w: HoleWake | undefined): void;
+  /** Paint the world for this frame over the whole canvas. False: not ready for this depth, the 2D world draws. `busy`: a reaction or a dive is playing, so a long step would show. `shift`: the view slid down by so many pixels (setViewShift). */
+  draw(ctx: CanvasRenderingContext2D, f: { W: number; H: number; depth: number; dt: number; frozen: boolean; reduced: boolean; mode: StackMode; react?: RoomReaction | undefined; dive?: { way: Passage; p: number } | undefined; busy?: boolean; shift?: number }): boolean;
 }
 
 interface Reaction {
@@ -610,7 +614,7 @@ export class Scene {
     }
     // Now and then a hint: a sheen and a glint on something not logged here yet, less often once the player knows.
     const slot = Math.floor(now / 7000);
-    if (this.vignette.on || this.dive) this.hintFrom = now + 4000; // the room has its own ending to play first
+    if (this.vignette.on || this.dive || this.cursorWarp || this.viewShift) this.hintFrom = now + 4000; // the room has its own ending to play first
     if (now < this.hintFrom || this.rf.banner || slot === this.hinted || now % 7000 < 1000) return;
     this.hinted = slot;
     if (hash(slot * 53 + 11) >= (manualStore.foundCount() < 3 ? 0.55 : 0.22)) return;
@@ -854,11 +858,17 @@ export class Scene {
   }
 
   /** Where the world drew the Landauer hole last frame, in CSS px of the (zoomed) page. Throws if it never has. */
-  landauerHoleCss(): { x: number; y: number } {
-    const at = holeDrawnAt();
+  landauerHoleCss(): HoleSpot {
+    const drawn = holeDrawnAt();
+    const at: HoleSpot | undefined = this.backdropOn ? this.backdrop!.hole() : drawn ? { ...drawn, r: HOLE.R, by: 'flat' } : undefined;
     if (!at) throw new Error('scene: the Landauer hole has not been drawn yet');
     const rect = this.canvas.getBoundingClientRect();
-    return { x: toCss(rect.left + (at.x / this.W) * rect.width), y: toCss(rect.top + (at.y / this.H) * rect.height) };
+    return { x: toCss(rect.left + (at.x / this.W) * rect.width), y: toCss(rect.top + (at.y / this.H) * rect.height), r: toCss((at.r / this.W) * rect.width), by: at.by };
+  }
+
+  /** The finale wakes the hole of a 3D room, which draws it itself (undefined: gives it back). */
+  wakeHole(w: HoleWake | undefined) {
+    this.backdrop?.wake(w);
   }
 
   /**
@@ -949,6 +959,7 @@ export class Scene {
    * `landauer.ts`: `base + 56 = bot + 46`), completely independent of the cursor's current sway, lead, or nudge.
    */
   landauerCenterCss(): { x: number; y: number } {
+    if (this.backdropOn) return this.landauerHoleCss();
     const camY = Math.round(worldY(this.cam, 'endless') - this.cursorY);
     const lastIdx = ENDLESS_LAYERS.length - 1;
     const bTop = bandTop(lastIdx, 'endless') - camY;
@@ -1527,7 +1538,7 @@ export class Scene {
   /** Layer bands with their critters, the boundaries between them, and the rain. */
   private drawWorld(f: Frame) {
     const { dt, reduced, W, H, ctx, stack, kernelIdx, layerIdx, worldFrozen, camY, band, art } = f;
-    this.backdropOn = this.backdrop?.draw(ctx, { W, H, depth: this.depth, dt, frozen: this.fx.freeze || this.fx.hang, reduced, mode: this.stackMode, react: this.roomReaction, busy: this.diving || (this.reaction !== undefined && !this.vignette.on), dive: this.dive?.way && { way: this.dive.way, p: Math.min(1, (f.now - this.dive.start) / this.dive.dur) } }) ?? false;
+    this.backdropOn = this.backdrop?.draw(ctx, { W, H, depth: this.depth, dt, frozen: this.fx.freeze || this.fx.hang, reduced, mode: this.stackMode, react: this.roomReaction, busy: this.diving || (this.reaction !== undefined && !this.vignette.on), shift: this.viewShift, dive: this.dive?.way && { way: this.dive.way, p: Math.min(1, (f.now - this.dive.start) / this.dive.dur) } }) ?? false;
     if (this.backdropOn) {
       this.subPx = 0; // the backdrop moves its own picture: the canvas itself stays put
       for (const reaction of this.backdrop!.things()) this.collectibles.addProp({ reaction });

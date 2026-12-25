@@ -1,11 +1,18 @@
 # Quick-Draw Cubby
 
-id: ua-l1 · tag: QUICK-DRAW · kind: prop · rarity: common · status: draft
+id: ua-l1 · tag: QUICK-DRAW · kind: prop · rarity: common · status: preliminary
 
-<!-- drafted by scripts/manual-from-desk.py from design/naming record e:ua-l1; review the name, text and rarity, then set status: approved -->
-L1 Cache. A compact steel desk-side cabinet on four short legs with three shallow, pull-out brass-handled drawers.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+Three drawers close to hand, the top one sliding out again and again to show its card.
 
-> Stands for L1 cache.
+> The level one cache is the smallest and fastest of the caches, and is commonly split into one part for instructions and one for data.
 
 ## Sightings
-- uarch · ua-l1 · A cyan-bordered dark rectangle holding a 4x3 checkerboard grid of navy and pale-blue squares.
+- uarch · ua-l1
+
+## Rumour
+the nearest drawer holds what was just wanted
+
+## See also
+- ghost-drawer-uarch
+- ua-tlb

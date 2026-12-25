@@ -9,6 +9,7 @@ Takes up its lantern and starts the rounds once the screen has gone to sleep.
 
 ## Sightings
 - userspace · cast:dormouse-me-minix-user
+- me-minix-user · cast:dormouse-me-minix-user
 
 ## Rumour
 someone is up after the screen goes dark

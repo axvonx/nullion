@@ -10,6 +10,7 @@ One cow does for two until a patch needs changing, and only then are there two.
 ## Sightings
 - userspace · cast:cow-kernel-mm
 - kernel · cast:cow-kernel-mm
+- kernel-mm · cast:cow-kernel-mm
 
 ## Rumour
 one cow, until somebody changes something

@@ -11,6 +11,8 @@ When a slow tortoise blocks the gate, a waiting rabbit lends it a number and it 
 - runtime · cast:turnstile-libraries
 - libraries · cast:turnstile-libraries
 - kernel · cast:turnstile-libraries
+- kernel-sched · cast:turnstile-libraries
+- kernel-arch · cast:turnstile-libraries
 
 ## Bugs
 The tortoise forgets all about it on the other side.

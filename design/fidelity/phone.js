@@ -16,9 +16,9 @@
 const REF = { w: 195, h: 312 }; // the picture above the answer box on a 390 x 844 phone, at the game's 2 screen pixels each
 const GRAIN = 551 / 300; // the finer pixels in one pixel of the approved picture, as the game draws it on that phone
 const DEG = Math.PI / 180, K = T3, { THREE } = K, views = {};
-function camera(c, w, h, k) {
+function camera(c, w, h, k, hf) {
   // the shot's whole frame stays in sight on any upright screen: a longer or wider one sees a little more, round the same middle
-  const cam = new THREE.PerspectiveCamera(), f = c.f * k, vx = w / 2 + (c.vx - REF.w / 2) * k, vy = h / 2 + (c.vy - REF.h / 2) * k, fw = 2 * Math.max(vx, w - vx), fh = 2 * Math.max(vy, h - vy);
+  const cam = new THREE.PerspectiveCamera(), f = c.f * k, vx = w / 2 + (c.vx - REF.w / 2) * k, vy = hf / 2 + (c.vy - REF.h / 2) * k, fw = 2 * Math.max(vx, w - vx), fh = 2 * Math.max(vy, h - vy);
   cam.fov = (2 * Math.atan(fh / 2 / f)) / DEG; cam.aspect = fw / fh; cam.near = c.near ?? 0.1; cam.far = c.far ?? 3000; cam.setViewOffset(fw, fh, fw / 2 - vx, fh / 2 - vy, w, h);
   const y = (c.yaw ?? 0) * DEG, p = (c.pitch ?? 0) * DEG, at = K.V(c.ex, c.eye, c.ez);
   cam.position.copy(at); cam.lookAt(at.x + Math.sin(y) * Math.cos(p), at.y + Math.sin(p), at.z - Math.cos(y) * Math.cos(p)); cam.updateMatrixWorld(); cam.updateProjectionMatrix(); return cam;
@@ -26,7 +26,9 @@ function camera(c, w, h, k) {
 function shot(layer, w, h, view = null) {
   const v = view ?? views[layer]; if (!v) throw new Error(`phone: no shot of ${layer} (phone.js)`);
   if (!(Number.isInteger(w) && Number.isInteger(h) && w > 0 && h >= w)) throw new Error(`phone: ${w}x${h} is not an upright picture`);
-  const k = Math.min(w / REF.w, h / REF.h), big = (s) => ({ ...s, w: s.w * k, h: s.h * k, ...(s.px ? { px: put(s.px) } : {}) }), put = ([x, y]) => [w / 2 + (x - REF.w / 2) * k, h / 2 + (y - REF.h / 2) * k], cam = camera(v.cam, w, h, k), mark = `${w}x${h}` + (view ? ' ' + JSON.stringify(view) : '');
+  // SP_FRAMED: the share of the picture's height, from its top, the shot is framed in; under it the same lens sees more of the floor (the game draws on behind its answer box)
+  const framed = window.SP_FRAMED ?? 1, hf = h * framed; if (!(framed > 0 && framed <= 1)) throw new Error(`phone: framed in ${framed} of the picture`);
+  const k = Math.min(w / REF.w, hf / REF.h), big = (s) => ({ ...s, w: s.w * k, h: s.h * k, ...(s.px ? { px: put(s.px) } : {}) }), put = ([x, y]) => [w / 2 + (x - REF.w / 2) * k, hf / 2 + (y - REF.h / 2) * k], cam = camera(v.cam, w, h, k, hf), mark = `${w}x${h}` + (framed < 1 ? ` ${framed}` : '') + (view ? ' ' + JSON.stringify(view) : '');
   // who comes: in the day's order, those with a place of their own first come to it, the others to the places in turn, one each
   const placeOf = (e, S, L) => {
     if (L.mine?.[e.k]) return v.mine?.includes(e.k) ? 'mine' : null;

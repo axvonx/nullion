@@ -9,6 +9,8 @@ Takes in the pages that lightning has left without a name or a folder, and gives
 
 ## Sightings
 - kernel · cast:lost-found-sack-kernel-vfs
+- kernel-entry · cast:lost-found-sack-kernel-vfs
+- kernel-vfs · cast:lost-found-sack-kernel-vfs
 
 ## Bugs
 Nobody has ever come to collect number 12.

@@ -1,11 +1,11 @@
 # Slab Tray
 
-id: kr-slabtray · tag: SLAB-TRAY(5) · kind: prop · rarity: common · status: draft
+id: kr-slabtray · tag: SLAB-TRAY(5) · kind: prop · rarity: common · status: preliminary
 
-<!-- drafted by scripts/manual-from-desk.py from design/naming record e:kr-slabtray; review the name, text and rarity, then set status: approved -->
-Slab allocator. A flat steel parts tray on four stubby feet, divided into four bays each holding identical machined cylinders.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+Four bays of one size each cradle the same brass bottle on a steel tray with legs.
 
-> Part of the Kernel Core scenery.
+> The slab allocator keeps stocks of same-sized kernel objects ready, so freed ones can be handed out again.
 
 ## Sightings
 - kernel · kr-slabtray
@@ -15,3 +15,9 @@ Slab allocator. A flat steel parts tray on four stubby feet, divided into four b
 - kernel-block · kb-kr-slabtray
 - kernel-sched · ks-kr-slabtray
 - kernel-arch · ka-kr-slabtray
+
+## Rumour
+four identical bottles, and a place for each
+
+## See also
+- kr-buddyblocks

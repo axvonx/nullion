@@ -1,11 +1,14 @@
 # MMIO Pigeonhole
 
-id: bf-mmio · tag: MMIO · kind: prop · rarity: common · status: draft
+id: bf-mmio · tag: MMIO · kind: prop · rarity: common · status: preliminary
 
-<!-- drafted by scripts/manual-from-desk.py from design/naming record e:bf-mmio; review the name, text and rarity, then set status: approved -->
-Memory-Mapped I/O (MMIO) register window. A wall-mounted brass-framed pigeonhole cubby box with four slot openings, two holding protruding metal key-cards.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+Six labelled slots on legs, each looking to the processor like one more place in memory.
 
-> Stands for memory-mapped I/O register aperture.
+> With memory-mapped I/O, ordinary load and store instructions reach device registers at set physical addresses.
 
 ## Sightings
-- bus-fabric · bf-mmio · A white-framed dark horizontal housing containing five alternating cyan and magenta vertical register blocks.
+- bus-fabric · bf-mmio
+
+## Rumour
+write in this hole and a fan spins up

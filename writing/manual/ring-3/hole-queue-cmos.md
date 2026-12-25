@@ -10,6 +10,7 @@ Shuffles up one place at a time, sending the empty space the other way.
 
 ## Sightings
 - ring-3 · cast:hole-queue-cmos
+- cmos · cast:hole-queue-cmos
 
 ## Rumour
 watch the space, not the bugs

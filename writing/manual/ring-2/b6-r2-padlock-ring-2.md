@@ -10,6 +10,7 @@ Snaps shut, swallows its own key and stays that way until the whole machine star
 
 ## Sightings
 - ring-2 · cast:b6-r2-padlock-ring-2
+- smram · cast:b6-r2-padlock-ring-2
 
 ## Rumour
 the only way to open it is to begin again

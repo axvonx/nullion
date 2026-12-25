@@ -9,6 +9,8 @@ Hangs from a rail by its name tags and stays up as long as one of them holds.
 
 ## Sightings
 - kernel · cast:two-name-page-kernel-vfs
+- kernel-entry · cast:two-name-page-kernel-vfs
+- kernel-vfs · cast:two-name-page-kernel-vfs
 
 ## Rumour
 cut one tag and see whether it falls

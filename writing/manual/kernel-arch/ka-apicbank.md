@@ -1,11 +1,17 @@
 # Vector Annunciator
 
-id: ka-apicbank · tag: VECTOR · kind: prop · rarity: common · status: draft
+id: ka-apicbank · tag: VECTOR · kind: prop · rarity: common · status: preliminary
 
-<!-- drafted by scripts/manual-from-desk.py from design/naming record e:ka-apicbank; review the name, text and rarity, then set status: approved -->
-A large black console framed in coral-red holding a six-by-four grid of dark red and lit yellow interrupt indicator tiles.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+A steel board of call tiles under five lamps, lighting one tile at a time.
 
-> Stands for I/O APIC interrupt routing bank.
+> An I/O APIC keeps a redirection table that says which vector and which processor each interrupt input goes to.
 
 ## Sightings
-- kernel-arch · ka-apicbank · A large black console framed in coral-red holding a six-by-four grid of dark red and lit yellow interrupt indicator tiles.
+- kernel-arch · ka-apicbank
+
+## Rumour
+one tile per caller, and somebody watches the board
+
+## See also
+- ka-ipi

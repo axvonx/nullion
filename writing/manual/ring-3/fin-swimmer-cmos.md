@@ -10,6 +10,7 @@ Cuts across the quarry floor and lights up on passing under the stone arch.
 
 ## Sightings
 - ring-3 · cast:fin-swimmer-cmos
+- cmos · cast:fin-swimmer-cmos
 
 ## Rumour
 fins in solid ground, headed for an arch

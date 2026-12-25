@@ -9,6 +9,7 @@ Ticks a card as sound, then stamps whatever a quick hand has put in its place.
 
 ## Sightings
 - kernel · cast:card-swapper-kernel-entry
+- kernel-entry · cast:card-swapper-kernel-entry
 
 ## Bugs
 Has never thought to look twice at the thing it looks at twice.

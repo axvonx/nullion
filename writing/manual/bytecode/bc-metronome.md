@@ -1,11 +1,14 @@
 # Bytecode Metronome
 
-id: bc-metronome · tag: BYTECODE · kind: prop · rarity: common · status: draft
+id: bc-metronome · tag: BYTECODE · kind: prop · rarity: common · status: preliminary
 
-<!-- drafted by scripts/manual-from-desk.py from design/naming record e:bc-metronome; review the name, text and rarity, then set status: approved -->
-Instruction pointer (tracks the current bytecode offset being executed). A pyramid-shaped dark-navy mechanical metronome on brass feet, with a pale-yellow pendulum needle tilted to the right.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+Tick by tick, a man-high pendulum marks the step on to the next instruction.
 
-> Part of the Bytecode scenery.
+> A virtual machine's program counter records its place in the bytecode, and a jump works by changing it.
 
 ## Sightings
 - bytecode · bc-metronome
+
+## Rumour
+you can hear the mill keeping its place
