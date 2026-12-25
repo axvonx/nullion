@@ -25,3 +25,8 @@ bit ... a literal glow that reflects and bounces off surfaces and actually provi
 chip. **G2 is the look** (owner, 2026-12-25: "works great, the light is
 just a little bright"); they set the brightness per rarity with sliders on the page ("i do like the astounding brightness of bit flip"), then it closes.
 Nothing is in the game.
+
+**What is on the list is separate from how it looks** (owner, 2026-12-25): "seven off by ones and a perfect day are both equally ridiculously improbable.
+They're interesting as concepts, but to work in game would require some kind of "error" rarity above bit flip". Their idea for it, "only half sure we'd do
+that": a black glitching box when locked; unlocked, a glitching mess "almost 'eating' into the background", which now and then jumps to the player's cursor
+and back. Being sketched on `.lavish/achievements/error.html`; not decided.
