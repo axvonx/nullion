@@ -13,7 +13,7 @@
 // skips the way there. Everything here is worked out again for each picture, so nothing is left behind in the scene.
 {
 const R3 = (window.P3R = { want: {}, rooms: new WeakMap() }), TAU = Math.PI * 2;
-const HIGH = 4, EVERY = 1.2, DROP = 0.32, FREE = 0.22, TURN = 0.6, SPREAD = 0.7, REST = 1.75; // copies on a prop at most; seconds (REST: how long it stays once let go; owner, 2026-12-25: before the reveal nobody looks closely, they do once it closes: "persist for just 2-3 seconds longer in the latter half")
+const HIGH = 4, EVERY = 1.2, DROP = 0.32, FREE = 0.22, TURN = 0.6, SPREAD = 0.7, REST = 1.75, STEP = 6; // copies on a prop at most; seconds (STEP: ms a picture may spend working out what is to come; REST: how long it stays once let go; owner, 2026-12-25: before the reveal nobody looks closely, they do once it closes: "persist for just 2-3 seconds longer in the latter half")
 const c01 = (x) => Math.max(0, Math.min(1, x)), rnd = (n) => { const s = Math.sin(n * 127.1 + 11.7) * 43758.5453; return s - Math.floor(s); };
 const back = (x) => { const k = c01(x) - 1; return 1 + 2.2 * k * k * k + 1.2 * k * k; }; // comes to rest from a little past
 /** What is really to be seen of it now: hidden parts and parts shrunk to nothing are not. */
@@ -42,26 +42,28 @@ function copyOf(THREE, pivot) {
     const n = new THREE.Mesh(geo, q.mat); n.userData.own = true; add(n, q.m); }
   return g;
 }
-/** The props that can carry copies of themselves, how thick one is, and how many fit under what is above. */
-function stacks(ctx, S) {
-  const { K } = ctx.kit, THREE = K.THREE, list = [], ray = new THREE.Raycaster(), up = new THREE.Vector3(), solid = [], mine = new Set(), all = [];
-  for (const [id, it] of Object.entries(ctx.items)) for (const n of it.inst) { n.pivot.traverse((m) => mine.add(m)); if (n.pivot.visible) all.push({ id, it, pivot: n.pivot, box: sizeOf(THREE, n.pivot) }); }
+/** Fills `list` with the props that can carry copies of themselves, how thick one is, and how many fit under what is above. In small steps: all at once it stopped the game for 70 ms as Enter was pressed. */
+function* stacks(ctx, list) {
+  const { K } = ctx.kit, THREE = K.THREE, ray = new THREE.Raycaster(), up = new THREE.Vector3(), solid = [], mine = new Set(), all = [];
+  for (const [id, it] of Object.entries(ctx.items)) for (const n of it.inst) { n.pivot.traverse((m) => mine.add(m)); if (n.pivot.visible) all.push({ id, it, pivot: n.pivot }); }
   ctx.scene.traverseVisible((m) => { if (m.isMesh && !mine.has(m) && !m.userData.noShadow && m.castShadow) solid.push(m); });
+  for (const a of all) { a.box = sizeOf(THREE, a.pivot); yield; }
   const live = window.P3C?.L[ctx.layer]?.live;
-  for (const a of all) { if (live?.[a.id]?.[0]?.walk) { list.push({ ...a, h: 0, most: HIGH, copies: [], k: list.length, trail: true }); continue; }
+  for (const a of all) { yield; if (live?.[a.id]?.[0]?.walk) { list.push({ ...a, h: 0, most: HIGH, copies: [], k: list.length, trail: true }); continue; }
     if (a.box.isEmpty()) continue; const hang = a.it.d.mount === 'hang', { min, max } = a.box, h = (max.y - min.y) * (a.it.d.mount === 'roam' ? 1.06 : 1), dir = hang ? -1 : 1; let free = Infinity;
     for (const [u, v] of [[0.5, 0.5], [0.2, 0.2], [0.8, 0.2], [0.2, 0.8], [0.8, 0.8]]) { ray.set(new THREE.Vector3(min.x + (max.x - min.x) * u, hang ? min.y - 0.01 : max.y + 0.01, min.z + (max.z - min.z) * v), up.set(0, dir, 0)); const q = ray.intersectObjects(solid, false)[0]; if (q) free = Math.min(free, q.distance); }
     for (const b of all) if (b !== a && b.box.max.x > min.x && b.box.min.x < max.x && b.box.max.z > min.z && b.box.min.z < max.z) { const gap = hang ? min.y - b.box.max.y : b.box.min.y - max.y; if (gap > -0.01) free = Math.min(free, gap); }
     const most = Math.min(HIGH, Math.floor(free / h)); if (most > 0) list.push({ ...a, h: h * dir, most, copies: [], k: list.length }); }
-  return list;
 }
 function leak(ctx, S, on, done, t) {
   const THREE = ctx.kit.K.THREE;
-  if (on && !S.leak) S.leak = { at: t, off: null, list: stacks(ctx, S) };
-  const L = S.leak; if (!L) return; if (!on && L.off === null) L.off = t + REST; if (on && L.off !== null) { clear(L); S.leak = null; return leak(ctx, S, on, t); }
-  let left = 0;
+  if (on && !S.leak) { const list = []; S.leak = { at: t, off: null, list, more: stacks(ctx, list) }; }
+  const L = S.leak; if (!L) return; if (!on && L.off === null) L.off = t + REST; if (on && L.off !== null) { clear(L); S.leak = null; return leak(ctx, S, on, done, t); }
+  if (L.more) { if (L.off !== null) L.more = null; else for (const t0 = performance.now(); L.more && performance.now() - t0 < STEP;) if (L.more.next().done) L.more = null; }
+  if (!L.list.length && L.more) L.at = t; // it begins with the first that is worked out, and none comes in half grown
+  let left = L.more ? 1 : 0;
   for (const s of L.list) for (let n = 0; n < s.most; n++) {
-    const born = L.at + 0.12 * s.k + n * (n < 2 ? 0.42 : EVERY) + (n > 1 ? -EVERY : 0); let c = s.copies[n];
+    const born = (s.from ??= Math.max(t, L.at + 0.12 * s.k)) + n * (n < 2 ? 0.42 : EVERY) + (n > 1 ? -EVERY : 0); let c = s.copies[n];
     if (L.off !== null && born > L.off) continue; if (t < born) { left++; continue; }
     if (!c) { c = s.copies[n] = copyOf(THREE, s.pivot); ctx.scene.add(c); c.userData.at = s.trail ? s.pivot.position.clone() : null; c.userData.yaw = s.pivot.rotation.y; }
     const q = c01((t - born) / DROP), gone = L.off === null ? 0 : c01((t - L.off - 0.09 * (s.most - 1 - n) - 0.05 * s.k) / FREE); if (gone < 1) left++;
@@ -100,11 +102,13 @@ const grounded = (ctx) => { const { THREE } = ctx.kit.K, mine = new Set(), solid
   ctx.scene.traverseVisible((m) => { if (m.isMesh && !mine.has(m) && !m.userData.noShadow) solid.push(m); });
   return (w) => { const from = w.c.clone().applyMatrix4(w.p.matrixWorld); from.y = w.p.position.y + w.b.min.y * w.p.scale.y + 0.25; ray.set(from, down); ray.far = 0.7; return ray.intersectObjects(solid, false).length > 0; }; };
 const smooth = (x) => { const k = c01(x); return k * k * (3 - 2 * k); };
+/** Its size in its own frame. */
+const ownSize = (THREE, p) => sizeOf(THREE, p, new THREE.Matrix4().copy(p.matrixWorld).invert());
 /** Those that take part, with their size in their own frame; `v` is where each is in the picture (-1..1). Hung props and walkers only where asked for. */
-function cast(ctx, { hung = false, walkers = false } = {}) {
+function cast(ctx, { hung = false, walkers = false, sizes = null } = {}) {
   const { THREE } = ctx.kit.K, live = window.P3C?.L[ctx.layer]?.live, list = [];
   for (const [id, it] of Object.entries(ctx.items)) for (const n of it.inst) { const p = n.pivot; if (!p.visible || (it.d.mount === 'hang' && !hung) || (live?.[id]?.[0]?.walk && !walkers)) continue;
-    const b = sizeOf(THREE, p, new THREE.Matrix4().copy(p.matrixWorld).invert()); if (b.isEmpty()) continue; const c = b.getCenter(new THREE.Vector3());
+    const b = sizes?.get(p)?.size ?? ownSize(THREE, p); if (b.isEmpty()) continue; const c = b.getCenter(new THREE.Vector3());
     list.push({ id, p, b, c, w: Math.max(b.max.x - b.min.x, b.max.z - b.min.z) * p.scale.x, h: (b.max.y - b.min.y) * p.scale.y, hang: it.d.mount === 'hang', v: c.clone().applyMatrix4(p.matrixWorld).project(ctx.camera), far: c.clone().applyMatrix4(p.matrixWorld).distanceTo(ctx.camera.position) }); }
   list.sort((a, z) => a.v.x - z.v.x).forEach((w, k) => { w.k = k; }); return list;
 }
@@ -147,9 +151,15 @@ function drop(ctx, S, on, done, t) {
     if (A.off === null && u > 0.08 && u < 0.24) w.p.position.y += 0.05; if (k > 0) { w.p.scale.multiplyScalar(Math.max(0.001, 1 - k)); w.p.rotation.y += 1.2 * k; } if (k >= 1) w.p.visible = false; w.p.updateMatrixWorld(true); if (k >= 1) w.p.scale.setScalar(0.001); });
   if (!busy) over(S, 'drop');
 }
+/** Race condition doubles every prop, and in the room a fall leads to all of them in its first picture. The game asks for them while the cursor has not set off yet, a few ms at a time: true once there is nothing left to make. */
+R3.ahead = () => {
+  const S = R3.last; if (!S || S.race || OWN[S.ctx.layer]?.race) return true; const { ctx } = S, { THREE } = ctx.kit.K, had = (S.twins ??= new Map());
+  for (const [id, it] of Object.entries(ctx.items)) for (const { pivot } of it.inst) { if (!pivot.visible || had.has(pivot) || window.P3C?.L[ctx.layer]?.live?.[id]?.[0]?.walk) continue; const t0 = performance.now(); had.set(pivot, { size: ownSize(THREE, pivot), twin: copyOf(THREE, pivot) }); if ((R3.spent = (R3.spent ?? 0) + performance.now() - t0) > STEP) { R3.spent = 0; return false; } }
+  R3.spent = 0; return true;
+};
 function race(ctx, S, on, done, t) {
   const { THREE } = ctx.kit.K;
-  const A = span(S, 'race', on, done, t, () => { const list = cast(ctx, { hung: true }); for (const w of list) { w.twin = copyOf(THREE, w.p); w.side = rnd(w.k * 5 + 2) < 0.5 ? -1 : 1; ctx.scene.add(w.twin); } return { list, end() { clear({ list: list.map((w) => ({ copies: [w.twin] })) }); } }; }); if (!A) return;
+  const A = span(S, 'race', on, done, t, () => { const had = S.twins; S.twins = null; const list = cast(ctx, { hung: true, sizes: had }); for (const w of list) { w.twin = had?.get(w.p)?.twin ?? copyOf(THREE, w.p); had?.delete(w.p); w.side = rnd(w.k * 5 + 2) < 0.5 ? -1 : 1; ctx.scene.add(w.twin); } if (had) clear({ list: [{ copies: [...had.values()].map((h) => h.twin) }] }); return { list, end() { clear({ list: list.map((w) => ({ copies: [w.twin] })) }); } }; }); if (!A) return;
   const r = rightOf(ctx), far = (w) => 0.55 * w.w + 0.3; let busy = A.off === null;
   const track = (w, u, late) => { const d = far(w); if (u < 0.3) return d * back(u / 0.3); if (u < 0.44) return d * (1 + 0.18 * smooth((u - 0.3) / 0.14)); return d * 1.18 * (1 - Math.pow(c01((u - 0.44 - late) / 0.2), 2)); };
   for (const w of A.list) { const u = t - A.at - 0.04 * w.k, c = w.twin, home = w.p.position.clone(), LATE = 0.07, hit = 0.44 + LATE + 0.13; c.position.copy(home); c.quaternion.copy(w.p.quaternion); c.scale.copy(w.p.scale);
@@ -264,7 +274,7 @@ OWN.rtl.watch = looks(10, (A, u, low) => { const F = A.F, one = 1.4, p = u < one
 }
 const USUAL = { leak, flip, hop, tip, drop, race, watch }, ALL = Object.keys(USUAL);
 P3.after.push((ctx) => {
-  const { want } = R3; let S = R3.rooms.get(ctx.scene); if (!S) R3.rooms.set(ctx.scene, (S = { sweeper: sweeper(ctx) }));
+  const { want } = R3; let S = R3.rooms.get(ctx.scene); if (!S) R3.rooms.set(ctx.scene, (S = { sweeper: sweeper(ctx) })); S.ctx = ctx; R3.last = S;
   const t = performance.now() / 1000; const own = OWN[ctx.layer];
   for (const k of ALL) (own?.[k] ?? USUAL[k])(ctx, S, !!want[k], !!want.done, t);
   if (ALL.some((k) => S[k])) P3.rebox(ctx); // who points at a prop points at where it is now

@@ -445,6 +445,7 @@ export class Dive implements Backdrop {
   /** Tell the rooms which reaction to act out: a leak where the camera stands, a flip also in the room it is falling to, which is found turned over. */
   private act(react: RoomReaction | undefined) {
     const here = Math.max(0, Math.floor(this.at));
+    let ahead = false; // one room a frame
     for (const [id, room] of this.rooms) {
       const i = this.stack.findIndex((l) => l.id === id);
       const on = react;
@@ -452,6 +453,8 @@ export class Dive implements Backdrop {
       room.through = on !== undefined && THROUGH_FREEZE.has(on);
       const now = on === undefined ? undefined : STAYS.has(on) ? (i === here && (!this.falling || was[on]) ? on : undefined) : i === here || (this.falling && i > here) ? on : undefined;
       const before = (Object.keys(was) as (keyof RoomWant)[]).find((k) => k !== 'done');
+      // the room below is about to double all its props: they are made while the cursor has not set off
+      if (react === 'race' && !this.falling && i > here && i <= Math.floor(this.spot(this.opts.goal())) && !ahead) ahead = room.ahead();
       if (before !== now) room.want = now ? { [now]: true, done: !STAYS.has(now) && (this.falling || i !== here) } : {};
     }
   }

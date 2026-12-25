@@ -81,7 +81,7 @@ export interface RoomWindow extends Window {
     warm(kind: 'hi' | 'phone', t: number, w: number, h: number, o: Record<string, unknown>): Promise<unknown>;
   }>;
   /** What its props should be acting out (props3t-react.js); `done`: it happened before anyone looked. */
-  P3R: { want: RoomWant };
+  P3R: { want: RoomWant; ahead(): boolean };
   P3FX: {
     active: Record<string, unknown>;
     rarity: string;
@@ -266,6 +266,11 @@ export class Room {
     } finally {
       this.way = undefined;
     }
+  }
+
+  /** Make some of what Race condition will show in here (props3t-react.js); whether there was any left to make. */
+  ahead(): boolean {
+    return this.warm && !this.win!.P3R.ahead();
   }
 
   /** Whether the picture is of the room itself from row `top`. */
