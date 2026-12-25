@@ -1,7 +1,6 @@
 import type { Scene } from '../scene';
 import { Dive } from './dive';
 import { PACKED, type RoomSource } from './files';
-import './world.css';
 
 /** A long step of building a room waits for a pause in the typing, but not forever. */
 const PAUSE_MS = 700;

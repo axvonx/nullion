@@ -1,4 +1,0 @@
-/* Upright screens: the wordmark stands in the sky, above the first room's own sign. */
-@media (max-aspect-ratio: 10 / 11) {
-  #app .title-screen { --logo-bottom: calc(83vh / var(--ui, 1)); }
-}
