@@ -13,7 +13,7 @@ Manual), most recommended first within each. Ticked means Claude recommends buil
 tier, the Endless run log, the Field Manual count).
 
 **Tier spread** of the 25 ticked items: Off-by-one 4 · Null pointer 5 · Memory leak 4 · Race condition 3 · Heisenbug 2
-· Bit Flip 2 · Works on my machine 5, roughly the pyramid the tally shelf draws.
+· Bit Flip 1 · Error 1 · Works on my machine 5, roughly the pyramid the tally shelf draws.
 
 **Hand it back:** tick or untick, put names in `owner:` lines if you have them, then tell Claude "build the ticked
 achievements". Claude then replaces `src/debug/achievement-placeholders.ts` with the real definitions in `src/game/`,
@@ -56,8 +56,9 @@ in place until you say the list ships.
   - why: "a day of mostly deep cuts reaches Ring −1" (the layer design's intended feel).
 - [x] **11. Reach Ring −2 in a daily (58 frames)** · descent · Heisenbug
   - why: by design it needs at least one Bit Flip.
-- [x] **12. Reach Ring −3: a perfect day (91 frames)** · descent · Bit Flip · reward: a cosmetic (a bracket colour)
+- [x] **12. Reach Ring −3: a perfect day (91 frames)** · descent · Error · reward: a cosmetic (a bracket colour)
   - why: only 7 × 13 frames reaches it, the game's rarest daily result.
+  - owner: Error, a rarity above Bit Flip, and the only achievement that has it (2026-12-25)
 
 ## Answers
 

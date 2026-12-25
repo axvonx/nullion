@@ -31,5 +31,5 @@ Nothing is in the game.
 They're interesting as concepts, but to work in game would require some kind of "error" rarity above bit flip". Their idea for it, "only half sure we'd do
 that": a black glitching box when locked; unlocked, a glitching mess "almost 'eating' into the background", which now and then jumps to the player's cursor
 and back. Sketched on `.lavish/achievements/error.html`. **Decided the same day:
-yes**, with a guard: glitches may cover another achievement's text for at most two seconds, then a short cooldown of varying length. Which achievements are
-Errors is still open (Claude's advice: only the perfect day, since seven Off-by-ones can be aimed for).
+yes**, with a guard: glitches may cover another achievement's text for at most two seconds, then a short cooldown of varying length. Only the perfect day
+is an Error (owner); seven Off-by-ones can be aimed for and stays at Works on my machine.
