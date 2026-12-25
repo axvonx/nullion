@@ -500,8 +500,12 @@ export function frame(scene, camera, img, o) {
   const CX = (S.cx ??= Int32Array.from({ length: W }, (_, x) => cx(x))), CY = (S.cy ??= Int32Array.from({ length: H }, (_, y) => cy(y)));
   HI = null;
   // the dive's small camera move (metres: x right, y up, z ahead; owner, 2026-12-24: small moves only). Set by the game's trial alone; the layers page never asks for one
-  const nudge = globalThis.SP_NUDGE, at0 = nudge && camera.position.clone();
+  // a way down into the room may stand in its scene and say where the eye is (dive/descents.js)
+  const nudge = globalThis.SP_STAGE?.(scene, camera, o.pal) ?? globalThis.SP_NUDGE, at0 = nudge && camera.position.clone();
   if (nudge) { camera.translateX(nudge.x); camera.translateY(nudge.y); camera.translateZ(-nudge.z); camera.updateMatrixWorld(); }
+  // the room is taller than its approved picture (owner, 2026-12-24): the lens slides down by so many picture pixels, the eye stays put
+  const down = globalThis.SP_DOWN || 0, vw = camera.view;
+  if (down) { if (!vw?.enabled) throw new Error('three kit: SP_DOWN needs a camera from pinhole()'); vw.offsetY += (down * vw.height) / H; camera.updateProjectionMatrix(); }
   const t0 = performance.now();
   const meshes = [];
   scene.traverseVisible((m) => { if (m.isMesh) meshes.push(m); });
@@ -522,8 +526,10 @@ export function frame(scene, camera, img, o) {
   scene.fog = fog;
   for (const m of meshes) m.material = m.userData.mat;
   if (nudge) { camera.position.copy(at0); camera.updateMatrixWorld(); }
+  const invProj = camera.projectionMatrixInverse.clone();
+  if (down) { vw.offsetY -= (down * vw.height) / H; camera.updateProjectionMatrix(); }
   const U = post.uniforms;
-  U.tPal.value = o.pal.tex; U.invProj.value.copy(camera.projectionMatrixInverse);
+  U.tPal.value = o.pal.tex; U.invProj.value.copy(invProj);
   for (const k of ['spread', 'grain', 'edge', 'crease', 'ao']) if (o[k] !== undefined) U[k].value = o[k];
   const dim = typeof DIM === 'function' ? DIM() : 'game';
   U.s2.value = (o.s2 ?? !!fl.s2) && dim !== 'off' ? 1 : 0; U.s2map.value = S2STYLE === 'rich' ? 1 : 0; U.richDim.value = RICHDIM; U.exact.value = o.exact ? 1 : 0;

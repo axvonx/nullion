@@ -77,7 +77,7 @@ if a.props3t or any(v.endswith('3t') for vs in wanted.values() for v in vs):  # 
               f'  const u3 = URL.createObjectURL(new Blob([{json.dumps(three_src)}], {{ type: "text/javascript" }}));\n'
               f'  const kit = {json.dumps(kit_src)}.replace({json.dumps(spec)}, JSON.stringify(u3));\n'
               '  return import(URL.createObjectURL(new Blob([kit], { type: "text/javascript" })));\n'
-              '})();')
+              '})(); window.SP_T3 = T3;')
 # Title lettering fonts (fonts/: the game's own Silkscreen and VT323, plus Courier Prime, Caveat, TeX Gyre Termes; all
 # OFL or GUST, from node_modules/@fontsource and src/assets/fonts), inlined and loaded before any scene builds so a
 # canvas can draw with them. A family that fails to load throws: a title silently drawn in a fallback font is a lie.

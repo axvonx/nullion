@@ -1,0 +1,22 @@
+// slot.sh node exact.mjs <out> <name:from:to:frames[:style]> ...: films dives picture by picture on the trial's own clock (no stutter), 120 pictures a second,
+//   -> <name>.mp4 (real speed) and <name>.png (12 moments). `rest:<from>-<to>` instead: the resting view at every depth -> rest.png
+import fs from 'node:fs'; import { execFileSync } from 'node:child_process'; import { open } from './cdp.mjs';
+const [out, ...jobs] = process.argv.slice(2), wait = (ms) => new Promise((r) => setTimeout(r, ms)), B = await open('/dev/null', true); fs.mkdirSync(out, { recursive: true }); let bad = 0; const HZ = 60;
+const shot = async (f) => fs.writeFileSync(f, Buffer.from((await B.send('Page.captureScreenshot', { format: 'jpeg', quality: 90 })).result.data, 'base64'));
+const two = `new Promise((r) => requestAnimationFrame(() => requestAnimationFrame(() => r(1))))`, frame = (ms) => B.send('Runtime.evaluate', { expression: `world3d.clock.step(${ms}); ${two}`, awaitPromise: true });
+const sheet = (o, fs_, n, w = 480) => execFileSync('python3', ['-c', `import sys\nfrom PIL import Image\nn=int(sys.argv[2]);w=int(sys.argv[3]);h=w*5//8;P=sys.argv[4:]\no=Image.new('RGB',(n*w,((len(P)+n-1)//n)*h))\nfor i,p in enumerate(P): o.paste(Image.open(p).resize((w,h)),(i%n*w,i//n*h))\no.save(sys.argv[1])`, o, String(n), String(w), ...fs_]);
+try { await B.send('Emulation.setDeviceMetricsOverride', { width: 1440, height: 900, deviceScaleFactor: 1, mobile: false }); await B.send('Page.navigate', { url: 'http://localhost:5199/?world=3d&warm=2&noviewer' }); const t0 = Date.now();
+  while (!(await B.ev('!!window.world3d?.loaded').catch(() => 0))) { if (Date.now() - t0 > 80000) throw new Error('not loaded'); await wait(100); }
+  await B.ev(`[...document.querySelectorAll('button')].find((b) => /watchdog timer: on/i.test(b.textContent))?.click()`); await wait(2500);
+  await B.ev(`[...document.querySelectorAll('button')].find((b) => /unwind the stack/i.test(b.textContent + b.ariaLabel))?.click()`); await wait(4000);
+  for (const job of jobs) { const [name, a, b, frames, style = 'fall'] = job.split(':'), d = `${out}/_${name}`; fs.rmSync(d, { recursive: true, force: true }); fs.mkdirSync(d);
+    if (name === 'rest') { const [x, y] = a.split('-').map(Number), F = []; for (let k = x; k <= y; k++) { await B.ev(`world3d.clock.speed = 1; world3d.scene.setTarget(${k}, true); world3d.park(); 1`); await wait(700); F.push(`${d}/${k}.jpg`); await shot(F.at(-1)); console.log(k, await B.ev('world3d.at.toFixed(3)')); } sheet(`${out}/rest.png`, F, 3); fs.rmSync(d, { recursive: true }); continue; }
+    const tier = { 1: 'off-by-one', 2: 'npe', 3: 'leak', 5: 'race', 8: 'heisenbug', 13: 'bitflip' }[frames];
+    await B.ev(`world3d.clock.speed = 1; world3d.style = '${style === 'fall' ? 'fall' : 'own'}'; world3d.picked = '${style}'; world3d.scene.setTarget(${a}, true); world3d.park(); 1`); await wait(2600); await B.ev('world3d.clock.speed = 0; 1');
+    let n = 0; const save = () => shot(`${d}/${String(n++).padStart(4, '0')}.jpg`); for (let i = 0; i < 18; i++) { await frame(1000 / HZ); await save(); }
+    await B.ev(`world3d.scene.diveTo(${b}, '${tier}', ${frames}, false), 1`); let start = -1, end = -1; const X = []; let prev = await B.ev('world3d.at'), still = 0;
+    while (n < 420 && still < 40) { await frame(1000 / HZ); await save(); const at = await B.ev('world3d.at'); if (at % 1 > 0.5 && at !== prev) X.push(n - 1); if (at !== prev) { if (start < 0) start = n - 1; end = n; still = 0; } else if (start >= 0) still++; prev = at; }
+    if (start < 0) throw new Error(name + ': nothing moved');
+    execFileSync('ffmpeg', ['-v', 'error', '-y', '-framerate', String(HZ), '-i', `${d}/%04d.jpg`, '-c:v', 'libx264', '-crf', '20', '-pix_fmt', 'yuv420p', '-movflags', '+faststart', `${out}/${name}.mp4`]);
+    sheet(`${out}/${name}.png`, Array.from({ length: 12 }, (_, i) => `${d}/${String(Math.round(start + ((end - start) * i) / 11)).padStart(4, '0')}.jpg`), 4); if (X.length > 5) sheet(`${out}/${name}-x.png`, Array.from({ length: 6 }, (_, i) => `${d}/${String(X[Math.round(((X.length - 1) * (i + 0.5)) / 6)]).padStart(4, '0')}.jpg`), 3, 800); fs.rmSync(d, { recursive: true }); console.log(`${name}: ${(X.length / HZ).toFixed(2)} s between rooms, ${((end - start) / HZ).toFixed(2)} s of movement, at ${prev.toFixed(3)}`); }
+} catch (e) { console.log('FAIL', e.message); bad = 1; } if (B.errs.length) { bad = 1; console.log('errors', [...new Set(B.errs)].slice(0, 3).join('\n').slice(0, 900)); } await B.close(); process.exit(bad);

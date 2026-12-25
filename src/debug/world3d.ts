@@ -3,7 +3,9 @@ import { layerIndexAt, layersFor } from '../core/modes';
 import { enforce } from '../core/enforce';
 import type { Game } from '../game/game';
 import type { Backdrop, Scene } from '../render/scene';
-import { CROSSINGS, type CrossingName } from './world3d-crossings';
+import { clock } from './world3d-clock';
+import { CROSSINGS, type Crossing, type GatePose } from './world3d-crossings';
+import { mountViewer } from './world3d-viewer';
 
 /**
  * A trial of the dive through the 3D rooms (`?world=3d`, dev server only; owner, 2026-12-24), to judge its feel in the
@@ -23,10 +25,25 @@ const PIC_H = 170;
 const FPS = 24;
 /** While the camera moves. */
 const MOVING_FPS = 40;
-/** Small moves only (owner's yes, 2026-12-24): metres from the approved place of the eye. */
-const MOVE = { sink: 0.28, push: 0.55, arrive: 0.5, leave: 0.45 };
-/** How far the picture itself slides up while two rooms change places, as a share of the screen's height. */
-const SLIDE = 0.3;
+/** Small moves of the eye itself (owner's yes, 2026-12-24), in metres, by the time it stands at the bottom of a room. */
+const MOVE = { sink: 0.22, push: 0.2 };
+/**
+ * Rooms are taller than their approved picture (owner, 2026-12-24): one arrives at the approved picture, and each frame
+ * of depth slides the lens down into the room's own floor, `zone` picture rows by its last frame. All ten rooms were
+ * already built that far (tall.mjs). Deep layers have more frames, so more room.
+ */
+const ZONE: Partial<Record<LayerId, number>> = { 'ring-1': 84, 'ring-2': 72 };
+const ZONE_USUAL = 60;
+/** Early frames move the lens further than late ones, or layers of 16 or 33 frames would hardly move at all. */
+const EASE_FRAMES = 7;
+/** Rows both rooms slide while one gives way to the next: the old one to its bare floor, the new one down from its ceiling. */
+const REACH = 124;
+/** Rows of the picture under the bottom view that are kept ready, and how much of them the view already shows. */
+const LAP = 40;
+/** The fall's top speed: picture rows a second, and how much the distance still to go adds. */
+const FALL = { least: 190, more: 1.9 };
+/** The change between two rooms goes slower than the fall around it, or it is over before it is seen. */
+const BLEND_PACE = 0.55;
 /** `?rooms=N`: how many rooms to load, from the top (0: the 2D world, the recorder's baseline). Each costs memory: ten at once push a 16 GB Mac into swapping. */
 const ROOMS = 6;
 const WARM_ROUNDS = 9;
@@ -47,6 +64,14 @@ interface RoomWindow extends Window {
   SP_READY?: boolean;
   SP_FULL_ON?: boolean;
   SP_NUDGE?: Nudge | undefined;
+  /** Picture rows the lens has slid down (three/kit.js). */
+  SP_DOWN?: number;
+  /** The kernel's gate, while a dive goes through it (world3d-crossings.ts). */
+  SP_GATE?: GatePose | undefined;
+  /** A way down (dive/descents.js), while a dive takes it, and how many of the picture's 170 rows the old room has risen. */
+  SP_DESCENT?: { name: string; t: number } | undefined;
+  SP_GONE?: number;
+  SP_WAYS?: unknown;
   SP_FINE?: unknown;
   SP_ERRORS: string[];
   SP_BUILD_ALL(): number;
@@ -64,9 +89,7 @@ class Room {
   warm = false;
   /** The room as last drawn, at the size asked for. */
   readonly pic = document.createElement('canvas');
-  private readonly g = this.pic.getContext('2d', { willReadFrequently: true })!;
   private drawnAt = -Infinity;
-  private key = '';
 
   constructor(readonly id: LayerId, day: number, inCrop: boolean) {
     const el = document.createElement('iframe');
@@ -78,6 +101,7 @@ class Room {
     document.body.append(el);
     enforce(el.contentWindow, `world3d: no window for ${id}`);
     this.win = el.contentWindow as RoomWindow;
+    el.addEventListener('load', () => clock.rule(this.win));
     void this.open(day, inCrop);
   }
 
@@ -93,6 +117,13 @@ class Room {
     this.win.SP_BUILD_ALL();
     await until('its critters', () => this.win.SP_FINE);
     this.win.SP_PLAYER.showDay(day, false);
+    await new Promise<void>((ok, no) => { // the ways down into it (three/kit.js asks them before it draws)
+      const s = this.win.document.createElement('script');
+      s.src = '/.lavish/fidelity/dive/descents.js';
+      s.onload = () => ok();
+      s.onerror = () => no(new Error(`world3d: ${this.id}: dive/descents.js did not load`));
+      this.win.document.head.append(s);
+    });
     if (inCrop) {
       const { S, L } = this.win.SP_PLAYER;
       L.spots.push(...PHONE_SPOTS);
@@ -109,31 +140,60 @@ class Room {
     for (const e of S.out) if (L.pairs[e.k]) Object.assign(e, { asleep: true, ev: null, restAt: null, wakeAt: t + 2.2 });
   }
 
-  /** Draw the room `w` pixels wide with the eye moved by `n`; at most FPS times a second unless something about it changed. */
-  draw(w: number, n: Nudge, now: number, hold: boolean, keepUp: boolean) {
-    const key = `${w} ${n.x.toFixed(3)} ${n.y.toFixed(3)} ${n.z.toFixed(3)}`;
-    const due = now - this.drawnAt >= 1000 / (keepUp ? MOVING_FPS : FPS) - 1;
-    if (this.key && this.pic.width === w && (hold || !due)) return;
-    this.win.SP_NUDGE = n.x || n.y || n.z ? n : undefined;
+  /** Which row of the whole tall room the top of `pic` shows, in its pixels. */
+  picTop = 0;
+  /** A one-off crossing's gate, standing in this room while it plays. */
+  gate: GatePose | undefined;
+  way: { name: string; t: number } | undefined;
+  /** The floor under the bottom view, drawn once: where a fall leaves the room. */
+  below: { pic: HTMLCanvasElement; top: number } | undefined;
+
+  private render(w: number, h: number, n: Nudge, top: number, into: HTMLCanvasElement) {
+    const { win } = this;
+    win.SP_NUDGE = n.x || n.y || n.z ? n : undefined;
+    win.SP_DOWN = (top * PIC_H) / h;
+    win.SP_GATE = this.gate;
+    win.SP_DESCENT = this.way;
     try {
-      const layer = this.win.SP_LAYERS[this.id];
-      enforce(layer, `world3d: ${this.id} is not on its page: ${this.win.SP_ERRORS.join(' | ')}`);
-      const r = layer.paintHi(this.win.performance.now() / 1000, w, { ...this.win.SP_FULL.get(), px: 4, outline: 1 });
-      const h = Math.round((PIC_H * w) / PIC_W);
-      if (this.pic.width !== w || this.pic.height !== h) {
-        this.pic.width = w;
-        this.pic.height = h;
+      const layer = win.SP_LAYERS[this.id];
+      enforce(layer, `world3d: ${this.id} is not on its page: ${win.SP_ERRORS.join(' | ')}`);
+      const r = layer.paintHi(win.performance.now() / 1000, w, { ...win.SP_FULL.get(), px: 4, outline: 1 });
+      if (into.width !== w || into.height !== h) {
+        into.width = w;
+        into.height = h;
       }
-      this.g.imageSmoothingEnabled = false;
-      this.g.drawImage(r.canvas, 0, 0, w, h);
-      if (r.fx) this.g.drawImage(r.fx, 0, 0, w, h);
+      const g = into.getContext('2d', { willReadFrequently: true })!;
+      g.imageSmoothingEnabled = false;
+      g.drawImage(r.canvas, 0, 0, w, h);
+      if (r.fx) g.drawImage(r.fx, 0, 0, w, h);
     } finally {
-      this.win.SP_NUDGE = undefined;
+      win.SP_NUDGE = undefined;
+      win.SP_DOWN = 0;
+      win.SP_GATE = undefined;
+      win.SP_DESCENT = undefined;
     }
+  }
+
+  /** Draw the room `w` pixels wide, `top` pixels down from the approved view; at most FPS times a second unless the camera moves. */
+  draw(w: number, n: Nudge, top: number, now: number, hold: boolean, keepUp: boolean) {
+    const due = now - this.drawnAt >= 1000 / (keepUp ? MOVING_FPS : FPS) - 1;
+    if (this.pic.width === w && this.drawnAt > -Infinity && (hold || !due)) return;
+    this.render(w, Math.round((PIC_H * w) / PIC_W), n, top, this.pic);
+    this.picTop = top;
     this.drawnAt = Math.min(now, performance.now());
-    this.key = key;
+  }
+
+  /** Get the floor under the bottom view ready. */
+  drawBelow(w: number) {
+    const h = Math.round((PIC_H * w) / PIC_W);
+    const top = Math.round(((zoneOf(this.id) + PIC_H - LAP) * h) / PIC_H);
+    this.below ??= { pic: document.createElement('canvas'), top };
+    this.below.top = top;
+    this.render(w, h, { x: 0, y: -MOVE.sink, z: MOVE.push }, top, this.below.pic);
   }
 }
+
+const zoneOf = (id: LayerId) => ZONE[id] ?? ZONE_USUAL;
 
 export interface World3d extends Backdrop {
   /** For the recorder: which rooms are ready, where the camera is, and each frame's drawing time in ms. */
@@ -149,10 +209,10 @@ class Dive implements World3d {
   readonly times: number[] = [];
   at = -1;
   loaded = false;
-  /** How rooms change places: `dither` is the first try, the others are world3d-crossings.ts; `own` plays each pair's own where it has one. */
-  style: CrossingName | 'dither' | 'own' = 'dither';
-  /** Where the camera stood when this dive set off. */
-  private setOff = 0;
+  /** How rooms change places: `own` plays a pair's one-off where it has one (world3d-crossings.ts), `fall` the usual one everywhere. */
+  style: 'fall' | 'own' = 'own';
+  /** The variant to play where its pair has several (its id). */
+  picked = '';
   private shown = -1;
   private wide = 0;
   private readonly mixA = document.createElement('canvas');
@@ -161,6 +221,11 @@ class Dive implements World3d {
   private readonly small = document.createElement('canvas');
 
   constructor(private readonly day: number, private readonly phone: Phone, private readonly count: number, private readonly rounds: number, private readonly goal: () => number) {}
+
+  /** Stand where the cursor is, at once. */
+  park() {
+    this.at = -1;
+  }
 
   private room(id: LayerId): Room {
     let r = this.rooms.get(id);
@@ -173,7 +238,7 @@ class Dive implements World3d {
       const r = this.room(l.id);
       while (!r.ready) await new Promise((k) => setTimeout(k, 50)); // one at a time: each builds its shaders and its day
       while (!this.wide) await new Promise((k) => setTimeout(k, 50));
-      for (const y of [0, 0.01]) r.draw(this.wide, { x: 0, y, z: 0 }, performance.now() + y * 1e6, false, true); // the first drawing of a room takes up to a second: not in the middle of a dive
+      for (const y of [0, 0.01]) r.draw(this.wide, { x: 0, y, z: 0 }, 0, performance.now() + y * 1e6, false, true); // the first drawing of a room takes up to a second: not in the middle of a dive
     }
     // again at several moments of its loops, with the arrival rehearsed: whoever comes out late or wakes up takes long the first time too
     for (const r of this.rooms.values()) r.enter();
@@ -181,7 +246,18 @@ class Dive implements World3d {
       await new Promise((k) => setTimeout(k, 700));
       for (const r of this.rooms.values()) {
         if (r.id === layersFor('daily')[this.shown]?.id) continue; // the one in sight draws itself
-        r.draw(this.wide, { x: 0, y: 0.02 + round / 1000, z: 0 }, performance.now(), false, true);
+        r.draw(this.wide, { x: 0, y: 0, z: 0 }, round * 4, performance.now(), false, true);
+        if (!r.below) r.drawBelow(this.wide);
+        // the one-offs into it too, a moment of each: more lamps, so every shader once more
+        for (const c of CROSSINGS) {
+          if (c.pair[1] !== r.id) continue;
+          const pose = c.pose((round + 0.5) / this.rounds);
+          r.gate = pose.gate;
+          r.way = pose.way;
+          r.draw(this.wide, { x: 0, y: 0, z: 0 }, 0, Infinity, false, true);
+          r.gate = r.way = undefined;
+          await new Promise((k) => setTimeout(k, 20));
+        }
         await new Promise((k) => setTimeout(k, 20));
       }
     }
@@ -195,9 +271,10 @@ class Dive implements World3d {
     const i = layerIndexAt(Math.max(0, depth), 'daily');
     const from = stack[i]!.from;
     const next = stack[i + 1]?.from;
-    if (next === undefined) return i + 0.5 * (1 - Math.exp(-(depth - from) / 8));
-    const rest = next - 1 - from;
-    if (depth <= next - 1) return i + (rest > 0 ? (0.5 * (depth - from)) / rest : 0);
+    const ease = (d: number) => 1 - Math.exp(-d / EASE_FRAMES);
+    if (next === undefined) return i + 0.5 * ease(depth - from);
+    const last = next - 1 - from;
+    if (depth <= next - 1) return i + (last > 0 ? (0.5 * ease(depth - from)) / ease(last) : 0);
     return i + 0.5 + 0.5 * (depth - (next - 1));
   }
 
@@ -240,106 +317,168 @@ class Dive implements World3d {
 
     // the camera follows, quicker the further it has to go, so one layer is a clear step and three are a fall
     const gap = want - this.at;
-    if (gap === 0) this.setOff = this.at;
     const crossing = f.reduced ? undefined : this.crossingFor(Math.floor(this.at));
     if (f.reduced) this.at = want;
-    else if (!f.frozen) {
-      const most = Math.max(0.95, Math.abs(gap) * 1.5) * (crossing?.pace ?? 1) * f.dt;
-      const step = gap * (1 - Math.exp(-f.dt * 9));
+    else if (!f.frozen && gap !== 0) {
+      // in picture rows, so a fall keeps one speed through rooms and between them
+      const rows = Math.abs(this.rows(want) - this.rows(this.at));
+      const local = this.at % 1;
+      const perLayer = 2 * (local < 0.5 ? zoneOf(stack[here]!.id) : REACH);
+      const rate = local >= 0.5 && crossing ? 0.5 / crossing.seconds : ((FALL.least + rows * FALL.more) / perLayer) * (local >= 0.5 ? BLEND_PACE : 1);
+      const most = rate * f.dt;
+      const step = gap * (1 - Math.exp(-f.dt * 10));
       const to = this.at + Math.max(-most, Math.min(most, step));
-      this.at = Math.abs(want - to) < 0.0015 ? want : to;
+      this.at = Math.abs(want - to) < 0.0008 ? want : to;
     }
     const nextRoom = Math.floor(this.at) + 1;
     if (this.at % 1 > 0.5 && nextRoom < stack.length && !this.room(stack[nextRoom]!.id).ready) this.at = Math.floor(this.at) + 0.5;
 
     const i = Math.floor(this.at);
     const local = this.at - i;
-    const p = smooth((local - 0.54) / 0.44); // how far into the next room
     const w = Math.max(PIC_W, f.W, Math.ceil((area * PIC_W) / PIC_H));
     this.wide = w;
     const h = Math.round((PIC_H * w) / PIC_W);
+    const px = h / PIC_H; // drawn pixels to a picture row
     // `pan`: the crop wanders from side to side, so everything is seen in time
     const sway = this.phone === 'pan' && f.H > f.W && !f.reduced ? Math.sin((performance.now() / 1000) * ((2 * Math.PI) / PAN_S)) * 0.92 : 0;
     const x = Math.round(((f.W - w) / 2) * (1 + sway));
     const y = Math.round((area - h) / 2);
     const now = performance.now();
     const room = this.room(stack[i]!.id);
-    const q = f.reduced ? 0 : clamp01(local * 2);
-    const main = p > 0.5 ? i + 1 : i;
+    const t = clamp01(local * 2 - 1); // through the crossing
+    const main = t > 0.5 ? i + 1 : i;
     if (main !== this.shown) {
       this.shown = main;
-      if (main !== i || p === 0) this.room(stack[main]!.id).enter();
+      if (main !== i || t === 0) this.room(stack[main]!.id).enter();
     }
-    const end = Math.floor(this.place(this.goal()));
-    if (crossing && end > i && this.at > this.setOff) {
-      const l0 = Math.floor(this.setOff) === i ? this.setOff % 1 : 0;
-      const next = this.room(stack[i + 1]!.id);
-      next.draw(w, { x: 0, y: 0, z: 0 }, now, f.frozen, true);
-      if (room.pic.width !== w) room.draw(w, { x: 0, y: 0, z: 0 }, now, false, true);
-      crossing.draw({ ctx, a: room.pic, b: next.pic, x, y, w, h, W: f.W, H: area, t: clamp01((local - l0) / (1 - l0)), first: Math.floor(this.setOff) === i, last: end === i + 1 });
-      this.times.push(performance.now() - t0);
-      return true;
-    }
-    const inRoom: Nudge = { x: 0, y: -MOVE.sink * q, z: MOVE.push * q };
-    if (p <= 0) {
-      room.draw(w, inRoom, now, f.frozen, gap !== 0);
+    if (t <= 0) {
+      const q = clamp01(local * 2);
+      room.draw(w, { x: 0, y: -MOVE.sink * q, z: MOVE.push * q }, Math.round(zoneOf(room.id) * q * px), now, f.frozen, gap !== 0);
       ctx.drawImage(room.pic, x, y);
     } else {
-      // the room being left is a still from here on (one room is drawn at a time); both slide up as the eye falls
       const next = this.room(stack[i + 1]!.id);
-      next.draw(w, f.reduced ? { x: 0, y: 0, z: 0 } : { x: 0, y: MOVE.arrive * (1 - p), z: -MOVE.leave * (1 - p) }, now, f.frozen, true);
-      if (!room.pic.width || room.pic.width !== w) room.draw(w, inRoom, now, false, true);
-      this.dissolve(ctx, room.pic, next.pic, p, x, y, f);
+      const rise = Math.round(REACH * (1 - t) * px);
+      if (crossing) {
+        const pose = crossing.pose(t);
+        const low = Math.round(zoneOf(room.id) * px);
+        if (room.picTop !== low) room.draw(w, { x: 0, y: -MOVE.sink, z: MOVE.push }, low, now, false, true);
+        next.gate = pose.gate;
+        next.way = pose.way;
+        next.draw(w, { x: 0, y: 0, z: 0 }, -Math.round(pose.rise * px), now, f.frozen, true);
+        next.gate = next.way = undefined;
+        ctx.drawImage(next.pic, x, y);
+        // the old room rests on the one below: its floor ends where that one's top begins (in the picture as last drawn)
+        const gone = crossing.from === undefined ? Math.round(((next.win.SP_GONE ?? 0) * h) / 170) : Math.round(crossing.from * px) + next.picTop;
+        if (gone < h) ctx.drawImage(room.pic, 0, 0, w, h, x, y - gone, w, h);
+      } else {
+        next.draw(w, { x: 0, y: 0, z: 0 }, -rise, now, f.frozen, true);
+        const top = Math.round((zoneOf(room.id) + REACH * t) * px); // the row of the old room at the top of the screen
+        this.blend(ctx, room, top, next, -rise, t, x, y, f.W, area, w);
+      }
     }
     this.times.push(performance.now() - t0);
     if (this.times.length > 2000) this.times.shift();
     return true;
   }
 
-  /** The way out of room i, or undefined for the first try's dissolve. */
-  private crossingFor(i: number) {
-    if (this.style === 'dither') return undefined;
+  /** Picture rows from the top of the stack to a camera place. */
+  private rows(at: number): number {
     const stack = layersFor('daily');
-    const joins = (c: { pair?: readonly [LayerId, LayerId] }) => c.pair?.[0] === stack[i]?.id && c.pair?.[1] === stack[i + 1]?.id;
-    if (this.style === 'own') return Object.values(CROSSINGS).find(joins) ?? CROSSINGS.drop;
-    const c = CROSSINGS[this.style];
-    return 'pair' in c && !joins(c) ? CROSSINGS.drop : c;
+    let sum = 0;
+    for (let i = 0; i < Math.floor(at); i++) sum += zoneOf(stack[i]!.id) + REACH;
+    const l = at % 1;
+    return sum + (l < 0.5 ? l * 2 * zoneOf(stack[Math.floor(at)]!.id) : zoneOf(stack[Math.floor(at)]!.id) + (l * 2 - 1) * REACH);
   }
 
-  /** The next room comes through the old one in the game's dither, from below first, while both rise. */
-  private dissolve(ctx: CanvasRenderingContext2D, a: HTMLCanvasElement, b: HTMLCanvasElement, p: number, x: number, y: number, f: { W: number; H: number; reduced: boolean }) {
-    const { W, H } = f;
-    const slide = f.reduced ? 0 : Math.round(H * SLIDE);
-    const read = (c: HTMLCanvasElement, pic: HTMLCanvasElement, dy: number) => {
+  /** The one-off out of room i, if there is one: only as the last crossing of a fall (owner, 2026-12-24), the usual fall before it. */
+  private crossingFor(i: number): Crossing | undefined {
+    if (this.style === 'fall') return undefined;
+    const stack = layersFor('daily');
+    if (Math.floor(this.place(this.goal())) !== i + 1) return undefined;
+    const mine = CROSSINGS.filter((c) => c.pair[0] === stack[i]?.id && c.pair[1] === stack[i + 1]?.id);
+    return mine.find((c) => c.id === this.picked) ?? mine[0];
+  }
+
+  /**
+   * One room gives way to the next while both slide up past the eye. By now the old one shows only its floor and the new
+   * one its ceiling, so nobody is caught half see-through. The light turns first: each room's colours drift to the
+   * other's. Then the new one comes through from below along a wide, uneven front, softened between the dither's steps.
+   */
+  private blend(ctx: CanvasRenderingContext2D, a: Room, topA: number, b: Room, topB: number, t: number, x: number, y: number, W: number, H: number, w: number) {
+    const read = (c: HTMLCanvasElement, paint: (g: CanvasRenderingContext2D) => void) => {
       if (c.width !== W || c.height !== H) {
         c.width = W;
         c.height = H;
       }
       const g = c.getContext('2d', { willReadFrequently: true })!;
-      g.clearRect(0, 0, W, H);
-      g.drawImage(pic, x, y + dy);
+      paint(g);
       return g.getImageData(0, 0, W, H);
     };
-    const up = Math.round(slide * p);
-    const down = slide - up;
-    const A = read(this.mixA, a, -up);
-    const B = read(this.mixB, b, down);
-    const da = new Uint32Array(A.data.buffer);
-    const db = new Uint32Array(B.data.buffer);
-    const soft = f.reduced ? 1 : 0.55; // how much of the screen's height the dithered edge takes up
-    for (let r = 0; r < H; r++) {
-      // 0 at the bottom row, 1 at the top: the row's own progress
-      const k = clamp01((p * (1 + soft) - (1 - (r + 0.5) / H)) / soft);
-      const share = f.reduced ? p : k;
-      const row = r * W;
-      for (let c = 0; c < W; c++) {
-        const q = row + c;
-        // where one of them has slid off the row, the other shows
-        if (db[q] !== 0 && (da[q] === 0 || BAYER[(r & 3) * 4 + (c & 3)]! < share)) da[q] = db[q]!;
+    if (!a.below || a.below.pic.width !== w) a.drawBelow(w);
+    const { below } = a;
+    const A = read(this.mixA, (g) => {
+      g.drawImage(below!.pic, x, y + below!.top - topA);
+      g.drawImage(a.pic, x, y + a.picTop - topA);
+    });
+    const B = read(this.mixB, (g) => g.drawImage(b.pic, x, y + b.picTop - topB));
+    const da = A.data;
+    const db = B.data;
+    const mood = (d: Uint8ClampedArray) => {
+      const s = [0, 0, 0];
+      let n = 0;
+      for (let i = 0; i < d.length; i += 4 * 37, n++) for (let k = 0; k < 3; k++) s[k]! += d[i + k]!;
+      return s.map((v) => v / n + 10);
+    };
+    const ma = mood(da);
+    const mb = mood(db);
+    const turn = smooth(t / 0.7) * 0.75;
+    const back = (1 - smooth((t - 0.3) / 0.7)) * 0.75;
+    const ga = ma.map((v, k) => 1 + (Math.min(2.2, Math.max(0.4, mb[k]! / v)) - 1) * turn);
+    const gb = mb.map((v, k) => 1 + (Math.min(2.2, Math.max(0.4, ma[k]! / v)) - 1) * back);
+    if (this.front.length !== W * H) this.front = uneven(W, H);
+    const front = this.front;
+    const soft = 0.75;
+    const late = 0.5; // the new room's lit things (its sign, its lamps) come once the place around them is there, never as ghosts on the old floor
+    const p = smooth((t - 0.04) / 0.92) * (1 + soft + late);
+    for (let r = 0, i = 0; r < H; r++) {
+      for (let c = 0; c < W; c++, i++) {
+        const o = i * 4;
+        const lit = clamp01((Math.max(db[o]!, db[o + 1]!, db[o + 2]!) - 70) / 110);
+        const k = clamp01((p - front[i]! - late * lit) / soft);
+        const m = clamp01((k * k * (3 - 2 * k) * 1.42 - 0.21 - BAYER[(r & 3) * 4 + (c & 3)]!) * 2.4 + 0.5);
+        for (let q = 0; q < 3; q++) {
+          const va = da[o + q]! * ga[q]!;
+          da[o + q] = va + (db[o + q]! * gb[q]! - va) * m;
+        }
       }
     }
     ctx.putImageData(A, 0, 0);
   }
+
+  private front: Float32Array = new Float32Array(0);
+}
+
+/** When each pixel turns, 0 to 1: the bottom first, in slow swells instead of a straight line. */
+function uneven(W: number, H: number): Float32Array {
+  const lattice = (x: number, y: number, seed: number) => {
+    const s = Math.sin(x * 127.1 + y * 311.7 + seed * 74.7) * 43758.5453;
+    return s - Math.floor(s);
+  };
+  const noise = (x: number, y: number, seed: number) => {
+    const X = Math.floor(x);
+    const Y = Math.floor(y);
+    const u = smooth(x - X);
+    const v = smooth(y - Y);
+    const top = lattice(X, Y, seed) * (1 - u) + lattice(X + 1, Y, seed) * u;
+    const low = lattice(X, Y + 1, seed) * (1 - u) + lattice(X + 1, Y + 1, seed) * u;
+    return top * (1 - v) + low * v;
+  };
+  const f = new Float32Array(W * H);
+  for (let y = 0; y < H; y++) for (let x = 0; x < W; x++) {
+    const n = noise(x / 90, y / 60, 1) * 0.6 + noise(x / 34, y / 24, 2) * 0.28 + noise(x / 13, y / 10, 3) * 0.12;
+    f[y * W + x] = clamp01(0.62 * (1 - y / H) + 0.38 * n);
+  }
+  return f;
 }
 
 export function mountWorld3d(live: { scene: Scene; game: () => Game }): World3d {
@@ -354,10 +493,13 @@ export function mountWorld3d(live: { scene: Scene; game: () => Game }): World3d 
     return v;
   };
   const w = new Dive(day, phone, num('rooms', ROOMS, layersFor('daily').length), num('warm', WARM_ROUNDS, 50), () => live.scene.goal);
-  const style = q.get('dive') ?? 'dither';
-  enforce(style === 'dither' || style === 'own' || style in CROSSINGS, `world3d: ?dive=${style}`);
+  const style = q.get('dive') ?? 'own';
+  enforce(style === 'fall' || style === 'own', `world3d: ?dive=${style}`);
   w.style = style as Dive['style'];
   (window as unknown as { world3d: unknown }).world3d = Object.assign(w, live); // the recorder plays the real game through these
+  clock.rule(window);
+  if (!q.has('noviewer')) mountViewer(live.scene, w);
+  Object.assign(w, { clock });
   void w.loadAll();
   return w;
 }
