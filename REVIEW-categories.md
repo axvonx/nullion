@@ -11,8 +11,8 @@ hardware and language ecosystems), each naming the live category it balances (`p
 duplicates, then `overlap.py sheet` on all 166: every near-duplicate is unticked in section C with its numbers.
 Examples, Bit Flip and Works on my machine lines are the agents' drafts from memory: the pipeline replaces them.
 
-**Ticked: 100** (everyday-computing 52, hardware-security-history 17, languages-tools 16, os-systems 13,
-data-graphics-algorithms 2). Section A is everyday-computing first, then the rest, each by entry level.
+**Ticked: 75** (everyday-computing 37, hardware-security-history 14, languages-tools 14, os-systems 8,
+data-graphics-algorithms 2). 25 more are held for a prompt reword (their `vet:` and `held` lines; 100 were ticked). Section A is everyday-computing first, then the rest, each by entry level.
 
 **Round 2's 45 recommended categories are already building** (section D): the round-2 sheet was never decided, and
 the owner's "settle all outstanding reviews with the recommendations" covered it. They stay drafts until approved.
@@ -52,13 +52,15 @@ through the pipeline (`build.py drafts`, Sonnet).
   - calendar: World Password Day (first Thursday in May)
   - peer-of: —
   - from: everyday-a
-- [x] **4. Name a file extension** · `file-extension` · everyday-computing · entry 1 · ~300 answers (scoped)
+- [ ] **4. Name a file extension** · `file-extension` · everyday-computing · entry 1 · ~300 answers (scoped)
   - head: .exe, .txt, .dll, .bat, .iso
   - tail: .ini → .lnk → .torrent → .DS_Store → .tmp → .pif → .msi → .ico → .vbs → .com → .sys → .reg → .cab → .apk
   - Bit Flip: .scr (why: every Windows screensaver is a renamed executable, which is why worms hid as .scr files and mail filters still block them) · Works on my machine: .DS_Store (why: the Mac litter on every USB stick, typed as the insider joke)
   - source: Wikipedia "List of filename extensions" (all alphabetical sub-lists)
   - why: the brief's platform-neutral head; everyone has seen these
   - risks: heavy overlap with image-file-format, 3d-model-file-format and pending audio-format, document-file-format, archive-file-format; recommend scoping to program, system and config extensions (media, document and archive formats out), or accept the overlap
+  - vet: 6 sensible guesses turned away (.png, .pdf, .zip, .mp3, .jpg, .mp4). The bare prompt reads as 'any file suffix', but the scope narrows to program/system/config, and its own head (.txt, .iso) already breaks that narrowing, so many natural guesses would be rejected or are undecided. Reword: "Name a file extension for programs, installers or system files (like .exe)". Rulings for the scope draft: `design/vet/round-4/proposals-REVIEW-categories/report.md` (build.draft_scope reads them).
+  - held (2026-12-05): unticked until you decide the reword above (owner: hold flagged prompts before they build). Re-tick, with the reword or without, and Claude releases it from `scripts/bank/held.json` to build it.
   - calendar: —
   - peer-of: —
   - from: everyday-a
@@ -72,13 +74,15 @@ through the pipeline (`build.py drafts`, Sonnet).
   - calendar: —
   - peer-of: —
   - from: everyday-a
-- [x] **6. Name a smartphone line** · `smartphone-line` · everyday-computing · entry 1 · ~120 answers
+- [ ] **6. Name a smartphone line** · `smartphone-line` · everyday-computing · entry 1 · ~120 answers
   - head: iPhone, Galaxy, Pixel, BlackBerry, Lumia
   - tail: Nexus → Xperia → Moto X → HTC One → OnePlus → Fairphone → Essential Phone → Palm Pre → Fire Phone → LG G → Redmi → Treo → Huawei P → Nokia N-series
   - Bit Flip: Microsoft Kin (why: pulled from sale 48 days after launch in 2010) · Works on my machine: none
   - source: Wikipedia smartphone categories by manufacturer, "List of Android smartphones"
   - why: every player owns one; the tail is the 2007-2015 phone wars
   - risks: overlaps pending pre-iphone-phone (Treo, BlackBerry); set the product-line level like xr-headset (iPhone, not iPhone 12)
+  - vet: 4 sensible guesses turned away (Xiaomi, Nothing Phone, ROG Phone, RedMagic). The prompt does not say whether the bank is all-time or 2007-2015, nor whether the answer is a brand family or a sub-series, so current lines (Nothing Phone, ROG Phone) and sub-series (Galaxy S) are ambiguous or turned away. Reword: "Name a smartphone product line or series (e.g. iPhone, Galaxy), current or discontinued.". Rulings for the scope draft: `design/vet/round-4/proposals-REVIEW-categories/report.md` (build.draft_scope reads them).
+  - held (2026-12-05): unticked until you decide the reword above (owner: hold flagged prompts before they build). Re-tick, with the reword or without, and Claude releases it from `scripts/bank/held.json` to build it.
   - calendar: 9 January (iPhone announced, 2007)
   - peer-of: —
   - from: everyday-a
@@ -112,23 +116,27 @@ through the pipeline (`build.py drafts`, Sonnet).
   - calendar: 30 November (Computer Security Day); October (Cybersecurity Awareness Month)
   - peer-of: —
   - from: everyday-a
-- [x] **10. Name an emoticon** · `emoticon` · everyday-computing · entry 1 · ~120 answers
+- [ ] **10. Name an emoticon** · `emoticon` · everyday-computing · entry 1 · ~120 answers
   - head: :-), :(, ;), :D, <3, ¯\_(ツ)_/¯
   - tail: :-P → XD → :O → o_O → ^_^ → (╯°□°)╯︵ ┻━┻ → :3 → >:( → T_T → D: → 8-) → :-* → \o/ → (>_<)
   - Bit Flip: -) (why: Kevin MacKenzie's 1979 MsgGroup "tongue in cheek", three years before Fahlman's smiley) · Works on my machine: ( ͡° ͜ʖ ͡°) (why: the Lenny face, typed to show off)
   - source: Wikipedia "List of emoticons" (Western and Eastern tables)
   - why: instant head; calendar date with a story
   - risks: matching punctuation strings and variants (:) vs :-)); a Western/Eastern rule; twin in theme with emoji (item 2)
+  - vet: 6 sensible guesses turned away (:/, :-/, :'(, :|, -_-, B)). The proposal accepts only exact glyph strings, so nose-less versus nosed variants, wrapped Eastern faces and common unlisted faces (:/, :|, :'(, -_-, B)) will turn away guesses that players reasonably type. Reword: "Name a text emoticon (a face or symbol typed with keyboard characters, not an emoji).". Rulings for the scope draft: `design/vet/round-4/proposals-REVIEW-categories/report.md` (build.draft_scope reads them).
+  - held (2026-12-05): unticked until you decide the reword above (owner: hold flagged prompts before they build). Re-tick, with the reword or without, and Claude releases it from `scripts/bank/held.json` to build it.
   - calendar: 19 September (Fahlman's smiley post, 1982)
   - peer-of: —
   - from: everyday-a
-- [x] **11. Name a mobile game** · `mobile-game` · everyday-computing · entry 1 · ~400 answers
+- [ ] **11. Name a mobile game** · `mobile-game` · everyday-computing · entry 1 · ~400 answers
   - head: Angry Birds, Candy Crush Saga, Flappy Bird, Pokémon Go, Snake
   - tail: Temple Run → Fruit Ninja → Clash of Clans → Doodle Jump → Cut the Rope → Monument Valley → Subway Surfers → Crossy Road → Words with Friends → Infinity Blade → Tiny Wings → Draw Something → Space Impact
   - Bit Flip: Space Impact (why: the Nokia 3310's bundled shooter, one of the first phone games people actually played) · Works on my machine: none
   - source: Wikipedia "List of best-selling mobile games", "iOS games"/"Android games" categories
   - why: everybody has one; the tail runs from Nokia to now
   - risks: games scope; cross-platform games (Plants vs. Zombies) need a "released on phones" rule; overlaps pending browser-game
+  - vet: 4 sensible guesses turned away (Genshin Impact, PUBG Mobile, Clash Royale, Brawl Stars). The prompt is open about era and origin, so players type current gacha, esports and port titles that the proposal's casual-hit and Nokia-to-now scope does not clearly accept. Reword: "Name a game that was released for phones (feature phone, iOS or Android), including ports". Rulings for the scope draft: `design/vet/round-4/proposals-REVIEW-categories/report.md` (build.draft_scope reads them).
+  - held (2026-12-05): unticked until you decide the reword above (owner: hold flagged prompts before they build). Re-tick, with the reword or without, and Claude releases it from `scripts/bank/held.json` to build it.
   - calendar: —
   - peer-of: —
   - from: everyday-a
@@ -213,13 +221,15 @@ through the pipeline (`build.py drafts`, Sonnet).
   - calendar: Oscars night; 3 Jun (WarGames release, 1983)
   - peer-of: —
   - from: everyday-b
-- [x] **20. Name a graphics setting in a PC game** · `game-graphics-setting` · everyday-computing · entry 1 · ~80 answers
+- [ ] **20. Name a graphics setting in a PC game** · `game-graphics-setting` · everyday-computing · entry 1 · ~80 answers
   - head: anti-aliasing, V-Sync, ray tracing, motion blur, DLSS
   - tail: anisotropic filtering → ambient occlusion → HBAO+ → tessellation → FXAA → SMAA → TAA → bloom → depth of field → film grain → FSR → XeSS → frame generation → parallax occlusion mapping → Reflex → field of view
   - Bit Flip: TressFX (why: AMD's hair simulation built for Lara Croft in Tomb Raider 2013, a setting that famously halved framerates) · Works on my machine: chromatic aberration (joke pick: the first thing everyone turns off)
   - source: PCGamingWiki settings glossary and Nvidia GeForce game-tweak guides (not checked this session); Wikipedia articles per technique
   - why: every PC gamer has stared at this menu; tail reaches into rendering research
   - risks: overlaps live shading-technique (ambient occlusion, bloom) and texture-compression-format; source is not a single clean list
+  - vet: 6 sensible guesses turned away (resolution, texture quality, shadows, shadow quality, fps limit, fullscreen / windowed / borderless). The prompt reads as 'any option in the video menu', but the proposal is a bank of named rendering techniques and vendor features, so the most common guesses (resolution, texture quality, shadows, fps limit) would be rejected. Reword: "Name a graphics setting in a PC game's video options menu (e.g. anti-aliasing, V-Sync).". Rulings for the scope draft: `design/vet/round-4/proposals-REVIEW-categories/report.md` (build.draft_scope reads them).
+  - held (2026-12-05): unticked until you decide the reword above (owner: hold flagged prompts before they build). Re-tick, with the reword or without, and Claude releases it from `scripts/bank/held.json` to build it.
   - calendar: —
   - peer-of: —
   - from: everyday-b
@@ -234,13 +244,15 @@ through the pipeline (`build.py drafts`, Sonnet).
   - calendar: 1 Apr (Apple founded, 1976)
   - peer-of: —
   - from: everyday-b
-- [x] **22. Name a piece of educational software** · `educational-software` · everyday-computing · entry 1 · ~120 answers
+- [ ] **22. Name a piece of educational software** · `educational-software` · everyday-computing · entry 1 · ~120 answers
   - head: The Oregon Trail, Mavis Beacon Teaches Typing, Where in the World Is Carmen Sandiego?, Reader Rabbit, Math Blaster
   - tail: Number Munchers → Kid Pix → The Incredible Machine → Lemonade Stand → Gizmos & Gadgets → Treasure Mountain → Zoombinis → Mario Is Missing! → JumpStart → Putt-Putt → Freddi Fish → The Magic School Bus → Typing Tutor → Brain Age → Duolingo
   - Bit Flip: The Sumerian Game (why: 1964 IBM mainframe game, the first educational game, written by teacher Mabel Addis; the code is lost) · Works on my machine: The Typing of the Dead (joke pick)
   - source: Wikipedia Category:Educational video games, Category:Children's educational video games, MECC article
   - why: school-computer-lab nostalgia anyone over 25 can enter
   - risks: overlaps early-video-game (Oregon Trail, Lemonade Stand) and programming-game (pending); apps vs games needs a line
+  - vet: 4 sensible guesses turned away (Khan Academy, Quizlet, Codecademy, Minecraft Education). The bare term 'educational software' invites LMSs, MOOCs, simulators and study apps, while the bank is aimed at nostalgic school-lab edutainment with a few consumer apps like Duolingo. Reword: "Name a classic educational game or learning program (like Oregon Trail or Duolingo)". Rulings for the scope draft: `design/vet/round-4/proposals-REVIEW-categories/report.md` (build.draft_scope reads them).
+  - held (2026-12-05): unticked until you decide the reword above (owner: hold flagged prompts before they build). Re-tick, with the reword or without, and Claude releases it from `scripts/bank/held.json` to build it.
   - calendar: back-to-school (early September)
   - peer-of: —
   - from: everyday-b
@@ -264,13 +276,15 @@ through the pipeline (`build.py drafts`, Sonnet).
   - calendar: GDC week (March)
   - peer-of: —
   - from: everyday-b
-- [x] **25. Name a software company, current or defunct** · `software-company` · everyday-computing · entry 1 · ~250 answers
+- [ ] **25. Name a software company, current or defunct** · `software-company` · everyday-computing · entry 1 · ~250 answers
   - head: Microsoft, Adobe, Oracle, Salesforce, Autodesk
   - tail: Borland → Lotus → Ashton-Tate → WordPerfect Corporation → Novell → Netscape → Corel → Symantec → Infocom → Brøderbund → MicroPro → VisiCorp → Be Inc. → General Magic → Red Hat → Atlassian → Software Arts
   - Bit Flip: Digital Research (why: CP/M's maker, which famously missed the IBM PC deal that went to Microsoft) · Works on my machine: none
   - source: Wikipedia Category:Software companies (by country), Category:Defunct software companies
   - why: the business history of computing; head everyone knows
   - risks: scope fuzz (Apple, Google, game studios: Accepts should say mainly sold software); overlaps defunct-computer-company on mixed hardware/software firms
+  - vet: 6 sensible guesses turned away (Google, Wind River, Canonical, EA, Activision, Ubisoft); read as another question by tech-savvy gamer and hobbyist who is not a programmer. The prompt does not say whether hardware, internet or platform giants and game companies count, so many sensible guesses (Google, EA, Wind River, Canonical) would be rejected or are undefined. Reword: "Name a company whose main business is making or selling software (current or defunct)". Rulings for the scope draft: `design/vet/round-4/proposals-REVIEW-categories/report.md` (build.draft_scope reads them).
+  - held (2026-12-05): unticked until you decide the reword above (owner: hold flagged prompts before they build). Re-tick, with the reword or without, and Claude releases it from `scripts/bank/held.json` to build it.
   - calendar: —
   - peer-of: —
   - from: everyday-b
@@ -336,13 +350,15 @@ through the pipeline (`build.py drafts`, Sonnet).
   - peer-of: —
   - from: everyday-b
   - overlap.py: cross-tags: ieee-802-standard 5/22: Wi-Fi, Bluetooth, Zigbee, WiMAX, WiGig; network-protocol 3/22: Wi-Fi, Bluetooth, Z-Wave; socket-address-family 3/22: Bluetooth, NFC, IrDA
-- [x] **32. Name a part inside a computer** · `computer-component` · everyday-computing · entry 1 · ~60 answers
+- [ ] **32. Name a part inside a computer** · `computer-component` · everyday-computing · entry 1 · ~60 answers
   - head: CPU, RAM, motherboard, power supply, SSD
   - tail: heatsink → northbridge → southbridge → CMOS battery → BIOS chip → VRM → DIMM → jumper → riser card → NIC → sound card → backplane → front-panel header → thermal paste → case fan
   - Bit Flip: turbo button (why: the 1980s case button that made a PC slower, for old games timed to the 4.77 MHz IBM PC) · Works on my machine: thermal paste (joke pick)
   - source: Wikipedia "Personal computer hardware" and the Computer hardware navbox
   - why: entry 1 head for builders and students
   - risks: membership fuzz (is thermal paste a part?); overlaps computer-port, graphics-card, memory-technology, bus-standard
+  - vet: read as another question by a CS student who reads textbooks. The prompt invites GPU, hard drive and on-die units, but the proposal omits or excludes them (graphics-card overlap, no HDD, no sub-component ruling) while including borderline items such as thermal paste and jumper. Reword: "Name a physical component or part found inside a desktop computer case.". Rulings for the scope draft: `design/vet/round-4/proposals-REVIEW-categories/report.md` (build.draft_scope reads them).
+  - held (2026-12-05): unticked until you decide the reword above (owner: hold flagged prompts before they build). Re-tick, with the reword or without, and Claude releases it from `scripts/bank/held.json` to build it.
   - calendar: —
   - peer-of: —
   - from: everyday-b
@@ -356,13 +372,15 @@ through the pipeline (`build.py drafts`, Sonnet).
   - calendar: —
   - peer-of: — (platform-neutral head the Linux trenches skipped)
   - from: peers-os
-- [x] **34. Name a discontinued Microsoft product** · `killed-by-microsoft` · everyday-computing · entry 1 · ~150 answers
+- [ ] **34. Name a discontinued Microsoft product** · `killed-by-microsoft` · everyday-computing · entry 1 · ~150 answers
   - head: Internet Explorer, Zune, Windows Phone, Clippy, Skype
   - tail: Microsoft Bob → Encarta → Silverlight → Kinect → Groove Music → Mixer → Cortana → MSN TV → Microsoft Band → Windows Media Center → Movie Maker → Wunderlist → HoloLens → Courier → Kin
   - Bit Flip: Kin (why: rare AND a story: Microsoft's 2010 social phone, pulled 48 days after launch, after a reported $1 billion spent on Danger) · Works on my machine: Microsoft Bob (why: the joke pick for Microsoft's oddest flop)
   - source: Wikipedia Category:Discontinued Microsoft software, "List of Microsoft software", "List of Microsoft hardware"
   - why: same joy as killed-by-google: everyone remembers one; the tail is a museum of Microsoft's bets
   - risks: Clippy is a feature (Office Assistant), not a product, so needs a ruling; killed-by-google (pending) is the template, so space the two
+  - vet: read as another question by a CS student who reads textbooks. The prompt says 'discontinued Microsoft product' but the proposal's examples are consumer flops, so it is unclear whether versioned Windows releases, dev tools and consoles count, and whether renamed or rebranded products and features such as Clippy qualify. Reword: "Name a Microsoft product, service or device that Microsoft has discontinued (any Windows version, app, game, console or gadget)". Rulings for the scope draft: `design/vet/round-4/proposals-REVIEW-categories/report.md` (build.draft_scope reads them).
+  - held (2026-12-05): unticked until you decide the reword above (owner: hold flagged prompts before they build). Re-tick, with the reword or without, and Claude releases it from `scripts/bank/held.json` to build it.
   - calendar: Internet Explorer retirement (June 15, 2022)
   - peer-of: killed-by-google (pending)
   - from: peers-os
@@ -434,13 +452,15 @@ through the pipeline (`build.py drafts`, Sonnet).
   - mined: Data synchronization · 87 members · head 4274 · covered 8%
   - from: mined-b
   - overlap.py: cross-tags: file-sharing 2/20: Syncthing, Resilio Sync
-- [x] **41. Name a voice or video calling app** · `video-calling` · everyday-computing · entry 1 · ~80 answers
+- [ ] **41. Name a voice or video calling app** · `video-calling` · everyday-computing · entry 1 · ~80 answers
   - head: Zoom, Microsoft Teams, Skype, FaceTime, Google Meet
   - tail: Webex → GoToMeeting → BlueJeans → Jitsi → Whereby → NetMeeting → iChat AV → ooVoo → Ventrilo → TeamSpeak → Mumble → Vonage → Ekiga → Polycom → Tox
   - Bit Flip: CU-SeeMe (why: Cornell's 1992 grayscale webcam app; carried the first internet TV broadcast and NASA shuttle launches) · Works on my machine: none
   - source: Wikipedia "Voice over IP", "VoIP software", "Videotelephony"
   - why: universal head since 2020; tail runs through gaming voice chat and 90s webcam lore
   - risks: twin edge with instant-messenger (Skype, WhatsApp calls): accept in both, or require calling as the main purpose; hardware (Polycom) needs a rule
+  - vet: 5 sensible guesses turned away (WhatsApp, Messenger, Signal, Viber, Linphone). The prompt reads as any app people use to make voice or video calls, but the proposal is vague on messengers and chat platforms (Discord, WhatsApp, Telegram, Messenger), so many typical guesses would be rejected or left undecided. Reword: "Name an app or service used to make voice or video calls over the internet". Rulings for the scope draft: `design/vet/round-4/proposals-REVIEW-categories/report.md` (build.draft_scope reads them).
+  - held (2026-12-05): unticked until you decide the reword above (owner: hold flagged prompts before they build). Re-tick, with the reword or without, and Claude releases it from `scripts/bank/held.json` to build it.
   - calendar: —
   - peer-of: —
   - mined: Voice over IP · 209 members · head 14510 · covered 12%
@@ -479,13 +499,15 @@ through the pipeline (`build.py drafts`, Sonnet).
   - peer-of: —
   - mined: Units of information · 49 members · head 7932 · covered 6%
   - from: mined-b
-- [x] **45. Name a dot-com bubble company** · `dot-com-company` · everyday-computing · entry 2 · ~120 answers
+- [ ] **45. Name a dot-com bubble company** · `dot-com-company` · everyday-computing · entry 2 · ~120 answers
   - head: Pets.com, Webvan, GeoCities, Netscape, Boo.com
   - tail: eToys → theGlobe.com → Kozmo.com → Excite@Home → Broadcast.com → Beenz → iVillage → Razorfish → MicroStrategy → Lernout & Hauspie → Digital Entertainment Network → Kibu → Value America
   - Bit Flip: Flooz (why: an online currency with Whoopi Goldberg ads that collapsed in 2001, entangled with a Russian fraud ring) · Works on my machine: none
   - source: Wikipedia "Dot-com bubble" and its companies category
   - why: the internet's most storied crash; sock puppets and Super Bowl ads
   - risks: membership rule (internet business founded or IPO'd 1995-2001); overlaps defunct-computer-company (hardware) and online-shopping-site (item 10)
+  - vet: 5 sensible guesses turned away (aol, cisco, sun microsystems, lucent, worldcom). The prompt does not say whether survivors (Amazon, Yahoo, eBay), pre-1995 firms like AOL, or telecom and hardware bubble firms count, so players will type many guesses the scope rejects or leaves undefined. Reword: "Name an internet company from the late-1990s dot-com bubble (founded or IPO'd 1995-2001), whether it crashed or survived.". Rulings for the scope draft: `design/vet/round-4/proposals-REVIEW-categories/report.md` (build.draft_scope reads them).
+  - held (2026-12-05): unticked until you decide the reword above (owner: hold flagged prompts before they build). Re-tick, with the reword or without, and Claude releases it from `scripts/bank/held.json` to build it.
   - calendar: 10 March (NASDAQ peak, 2000)
   - peer-of: —
   - from: everyday-a
@@ -511,46 +533,54 @@ through the pipeline (`build.py drafts`, Sonnet).
   - peer-of: —
   - from: everyday-b
   - overlap.py: cross-tags: operating-system 3/22: Copland, Taligent, Cairo
-- [x] **48. Name a system alert sound** · `system-sound` · everyday-computing · entry 2 · ~90 answers
+- [ ] **48. Name a system alert sound** · `system-sound` · everyday-computing · entry 2 · ~90 answers
   - head: The Microsoft Sound, tada, Mac startup chime, Ding, Chord
   - tail: Basso → Funk → Glass → Hero → Ping → Purr → Submarine → Tink → Frog → Bottle → Quack → Wild Eep → Droplet → Indigo → Monkey → Simple Beep → Chimes → Logjam
   - Bit Flip: Sosumi (why: rare AND a story: named "so sue me" after Apple Corps sued Apple Computer over music; it got past the lawyers by pretending to be Japanese) · Works on my machine: The Microsoft Sound (why: the insider fact that Brian Eno composed it, so "the Brian Eno one" gets typed)
   - source: the file names in macOS /System/Library/Sounds, the Windows C:\Windows\Media folder per version, the classic Mac OS sound list in the Mac OS 7-9 Sound control panel (documented on Wikipedia "Sosumi" and Apple tech notes)
   - why: everyone knows the sounds and few know their names; fits the game's sound language
   - risks: names are file names, so the source is a directory listing per OS version (stable but manual); startup chimes of consoles are out of scope unless named
+  - vet: 10 sensible guesses turned away (BEL, \a, POST beep, system bell, Tri-tone, Pixie Dust); read as another question by systems, hardware or embedded engineer, CS student who reads textbooks. The prompt 'Name a system alert sound' is open to generic terms (beep, bell, BEL, POST beep) and mobile/Linux sounds, while the proposal only accepts named sound files from macOS, Windows and classic Mac OS. Reword: "Name a built-in alert sound shipped with macOS, Mac OS or Windows (e.g. a sound's file or scheme name)". Rulings for the scope draft: `design/vet/round-4/proposals-REVIEW-categories/report.md` (build.draft_scope reads them).
+  - held (2026-12-05): unticked until you decide the reword above (owner: hold flagged prompts before they build). Re-tick, with the reword or without, and Claude releases it from `scripts/bank/held.json` to build it.
   - calendar: —
   - peer-of: —
   - from: peers-os
-- [x] **49. Name a product codename** · `product-codename` · everyday-computing · entry 2 · ~300 answers
+- [ ] **49. Name a product codename** · `product-codename` · everyday-computing · entry 2 · ~300 answers
   - head: Longhorn, Revolution, Chicago, Durango, NX
   - tail: Whistler → Blackcomb → Cairo → Copland → Rhapsody → Pink → Taligent → Project Reality → Dolphin → Katana → Orbis → Scorpio → Project Natal → Purple (iPhone) → Marklar
   - Bit Flip: Star Trek (why: Apple and Novell's 1992 project that ran Mac OS on Intel x86, working and then killed, 13 years before the real switch) · Works on my machine: Marklar (why: the insider pick, Apple's secret x86 build of OS X)
   - source: Wikipedia "List of Microsoft codenames", "List of Apple codenames", "List of video game console codenames" sections, "Category:Code names"
   - why: a head that every gamer and Windows user knows (Longhorn, Revolution) and a tail full of cancelled futures
   - risks: chip microarchitecture codenames (Skylake, Zen, Pascal) must be out, they are intel-microarchitecture and gpu-microarchitecture; Android dessert names and macOS release names are public names, not codenames, so say whether they count; sigint-codename is a different domain (surveillance programs)
+  - vet: 6 sensible guesses turned away (Skylake, Zen, Haswell, Sandy Bridge, Raptor Lake, Ampere); read as another question by systems, hardware or embedded engineer. The prompt 'Name a product codename' does not signal that chip and GPU microarchitectures and public release names are out, so hardware-minded players will type many answers the bank rejects while sharing the same category word. Reword: "Name the internal codename of an operating system or game console (e.g. Longhorn, Revolution), not a chip architecture or public release name.". Rulings for the scope draft: `design/vet/round-4/proposals-REVIEW-categories/report.md` (build.draft_scope reads them).
+  - held (2026-12-05): unticked until you decide the reword above (owner: hold flagged prompts before they build). Re-tick, with the reword or without, and Claude releases it from `scripts/bank/held.json` to build it.
   - calendar: Jan 30 (Windows Vista, ex-Longhorn, retail launch 2007)
   - peer-of: windows-version (codenames across Apple, Sony, Nintendo, Sega and Microsoft, not just Windows)
   - from: peers-hw-lang
   - overlap.py: cross-tags: windows-version 4/23: Longhorn, Chicago, Blackcomb, Cairo; operating-system 4/23: Cairo, Copland, Rhapsody, Taligent
-- [x] **50. Name a project management or team collaboration tool** · `collaboration-tool` · everyday-computing · entry 2 · ~100 answers
+- [ ] **50. Name a project management or team collaboration tool** · `collaboration-tool` · everyday-computing · entry 2 · ~100 answers
   - head: Slack, Trello, Asana, Notion, Microsoft Teams
   - tail: Basecamp → Monday.com → ClickUp → Wrike → Microsoft Project → Smartsheet → Lotus Notes → Google Wave → Yammer → HipChat → Mattermost → Zulip → Campfire → Airtable
   - Bit Flip: Google Wave (why: Google's 2009 everything-inbox launched to huge hype and invite scarcity, then was shut within 15 months) · Works on my machine: none
   - source: Wikipedia "Management systems", "Project management software" and "Collaborative software" categories
   - why: the office worker's daily stack
   - risks: overlaps instant-messenger (Slack, Teams), bug-tracker (Jira), wiki (Confluence); scope is broad, may need to split chat from PM
+  - vet: read as another question by a web or app developer, a systems, hardware or embedded engineer. The proposal mixes project management with chat and collaboration but omits Jira, Linear and Redmine and does not rule on issue trackers, code hosts, wikis or chat, so the most common guesses would be turned away. Reword: "Name a project management or team task-tracking tool (e.g. a task board, issue tracker or team workspace)". Rulings for the scope draft: `design/vet/round-4/proposals-REVIEW-categories/report.md` (build.draft_scope reads them).
+  - held (2026-12-05): unticked until you decide the reword above (owner: hold flagged prompts before they build). Re-tick, with the reword or without, and Claude releases it from `scripts/bank/held.json` to build it.
   - calendar: —
   - peer-of: —
   - mined: Management systems · 664 members · head 26734 · covered 23%
   - from: mined-a
   - overlap.py: cross-tags: instant-messenger 4/21: Slack, Microsoft Teams, Mattermost, Zulip
-- [x] **51. Name a law about computers or the internet** · `tech-law` · everyday-computing · entry 2 · ~120 answers
+- [ ] **51. Name a law about computers or the internet** · `tech-law` · everyday-computing · entry 2 · ~120 answers
   - head: GDPR, DMCA, COPPA, HIPAA, Section 230
   - tail: CFAA → ECPA → CAN-SPAM Act → SOPA → PIPA → CCPA → Digital Markets Act → Digital Services Act → ePrivacy Directive → Investigatory Powers Act → Online Safety Act → KOSA → Patriot Act → Communications Decency Act → TAKE IT DOWN Act
   - Bit Flip: Computer Misuse Act 1990 (why: passed because two men read Prince Philip's Prestel mailbox and were acquitted, since hacking wasn't yet a crime) · Works on my machine: none
   - source: Wikipedia "Internet law", "Privacy law", "Computer law" (statutes and directives, any country)
   - why: entry-2 heads from cookie banners and takedowns; stories in how each law was provoked
   - risks: companion to pending tech-court-case (statutes vs cases); bills that never passed (SOPA) need an explicit yes; country spread
+  - vet: 5 sensible guesses turned away (Amdahl's law, Metcalfe's law, Kryder's law, Gustafson's law, Brooks's law); read as another question by web or app developer, systems, hardware or embedded engineer, CS student who reads textbooks. The prompt 'a law about computers or the internet' is read by most players as named laws and adages of computing (Moore's, Amdahl's, Conway's), while the proposal intends only legislation, so most typed answers would be rejected. Reword: "Name a piece of legislation about computers or the internet (a statute, act, or regulation)". Rulings for the scope draft: `design/vet/round-4/proposals-REVIEW-categories/report.md` (build.draft_scope reads them).
+  - held (2026-12-05): unticked until you decide the reword above (owner: hold flagged prompts before they build). Re-tick, with the reword or without, and Claude releases it from `scripts/bank/held.json` to build it.
   - calendar: May 25 (GDPR in force); Jan 18 (SOPA blackout, 2012)
   - peer-of: —
   - mined: Internet law · 83 members · head 2769 · covered 0%
@@ -577,13 +607,15 @@ through the pipeline (`build.py drafts`, Sonnet).
   - peer-of: — (platform-neutral head the chip trenches skipped)
   - from: peers-hw-lang
   - overlap.py: cross-tags: software-failure 3/20: Pentium FDIV bug, F00F bug, Cyrix coma bug
-- [x] **54. Name a robot** · `robot` · hardware-security-history · entry 1 · ~250 answers
+- [ ] **54. Name a robot** · `robot` · hardware-security-history · entry 1 · ~250 answers
   - head: Roomba, ASIMO, Boston Dynamics Spot, Atlas, Curiosity
   - tail: AIBO → Pepper → Sophia → Shakey → Unimate → Kismet → BigDog → Sojourner → Lunokhod 1 → Canadarm → Dextre → Robonaut → Genghis → da Vinci Surgical System
   - Bit Flip: Elektro (why: Westinghouse's 1939 World's Fair robot that walked, talked and smoked cigarettes) · Works on my machine: none
   - source: Wikipedia "Robots" category and its subcategories (humanoid, industrial, rovers), "List of robots"
   - why: a huge head for everyone, a deep tail of space, research and industrial machines with stories
   - risks: fictional robots (R2-D2, Bender) belong to pending fictional-computer, so Accepts must say real, built robots only; rovers and drones need a line
+  - vet: 6 sensible guesses turned away (R2-D2, c-3po, wall-e, bender, glados, HAL 9000); read as another question by a web or app developer. The bare prompt 'Name a robot' invites software bots and fictional robots, but the bank accepts only real, built physical robots, so many natural guesses would be turned away. Reword: "Name a real, physical robot (a specific built machine or model, not a fictional character or a software bot)". Rulings for the scope draft: `design/vet/round-4/proposals-REVIEW-categories/report.md` (build.draft_scope reads them).
+  - held (2026-12-05): unticked until you decide the reword above (owner: hold flagged prompts before they build). Re-tick, with the reword or without, and Claude releases it from `scripts/bank/held.json` to build it.
   - calendar: R.U.R. premiere, 25 January (1921, the word "robot"); National Robotics Week (April)
   - peer-of: —
   - mined: Robots · 373 members · head 17827 · covered 4%
@@ -622,13 +654,15 @@ through the pipeline (`build.py drafts`, Sonnet).
   - peer-of: —
   - from: everyday-b
   - overlap.py: cross-tags: home-computer-1980s 5/23: Altair 8800, Apple II, Apple I, Commodore PET, Atari 800
-- [x] **58. Name a Windows system file** · `windows-system-file` · os-systems · entry 2 · ~100 answers
+- [ ] **58. Name a Windows system file** · `windows-system-file` · os-systems · entry 2 · ~100 answers
   - head: explorer.exe, svchost.exe, pagefile.sys, System32, desktop.ini
   - tail: hiberfil.sys → ntoskrnl.exe → hal.dll → lsass.exe → csrss.exe → smss.exe → winlogon.exe → boot.ini → AUTOEXEC.BAT → CONFIG.SYS → COMMAND.COM → IO.SYS → MSDOS.SYS → WIN.INI → KRNL386.EXE → Thumbs.db
   - Bit Flip: NTLDR (why: rare AND a story: "NTLDR is missing, press Ctrl+Alt+Del to restart", the error that stranded a generation of XP machines with a floppy left in) · Works on my machine: none
   - source: Microsoft Learn file and boot references, Wikipedia articles on each (Category:Windows components, "Windows NT startup process", "DOS" boot files)
   - why: every Windows user has met svchost.exe in Task Manager; the DOS and NT boot chain gives the tail
   - risks: twin of etc-file (pending) and linux-device-node in shape; keep it to files Windows or MS-DOS ships, not Program Files apps
+  - vet: 4 sensible guesses turned away (kernel32.dll, ntdll.dll, cmd.exe, bootmgr). The proposal lists only a hand-picked set of boot, process and DOS-era files, but 'system file' also invites core DLLs, built-in programs, registry hives, modern boot files and folders, and it never states which of these count. Reword: "Name a file that ships with Windows or MS-DOS (a core system file such as a DLL, EXE, driver, boot or config file)". Rulings for the scope draft: `design/vet/round-4/proposals-REVIEW-categories/report.md` (build.draft_scope reads them).
+  - held (2026-12-05): unticked until you decide the reword above (owner: hold flagged prompts before they build). Re-tick, with the reword or without, and Claude releases it from `scripts/bank/held.json` to build it.
   - calendar: —
   - peer-of: etc-file (pending) / linux-device-node
   - from: peers-os
@@ -663,13 +697,15 @@ through the pipeline (`build.py drafts`, Sonnet).
   - peer-of: —
   - mined: Free software for cloud computing · 44 members · head 4028 · covered 9%
   - from: mined-a
-- [x] **62. Name a classic computer science book** · `cs-book` · languages-tools · entry 2 · ~150 answers
+- [ ] **62. Name a classic computer science book** · `cs-book` · languages-tools · entry 2 · ~150 answers
   - head: The C Programming Language, The Art of Computer Programming, Design Patterns, Clean Code, SICP
   - tail: Introduction to Algorithms → Compilers: Principles, Techniques, and Tools → The Mythical Man-Month → Code Complete → The Pragmatic Programmer → Gödel, Escher, Bach → Hacker's Delight → Programming Pearls → Computer Architecture: A Quantitative Approach → Programming Perl → Refactoring → Operating Systems: Design and Implementation
   - Bit Flip: Lions' Commentary on UNIX (why: banned from print by AT&T for 20 years, so it became the most photocopied book in computing) · Works on my machine: The Art of Computer Programming (owned, never finished)
   - source: Wikipedia "Computer science books" and "Computer programming books" categories (not mined: the educators category points at their books)
   - why: nicknames make it fun (Dragon Book, Wizard Book, Camel Book, K&R, CLRS, GoF)
   - risks: alias load for nicknames and author initials; "classic" must not gate membership (Accepts: any published CS or programming book with a Wikipedia article)
+  - vet: 5 sensible guesses turned away (Artificial Intelligence: A Modern Approach, Code: The Hidden Language of Computer Hardware and Software, The Cuckoo's Egg, Hackers: Heroes of the Computer Revolution, The Soul of a New Machine). The prompt's word 'classic' and the phrase 'computer science book' invite popular-history, security, AI and systems titles that the two Wikipedia categories may not contain, while the scope text only says 'CS or programming book'. Reword: "Name a famous book about computer science or programming". Rulings for the scope draft: `design/vet/round-4/proposals-REVIEW-categories/report.md` (build.draft_scope reads them).
+  - held (2026-12-05): unticked until you decide the reword above (owner: hold flagged prompts before they build). Re-tick, with the reword or without, and Claude releases it from `scripts/bank/held.json` to build it.
   - calendar: Knuth's birthday, 10 January
   - peer-of: —
   - mined: Computer science educators · 110 members · head 8035 · covered 16% (not mined: books pointed at by their authors)
@@ -751,23 +787,27 @@ through the pipeline (`build.py drafts`, Sonnet).
   - peer-of: win32-api-function / python-stdlib-module
   - from: peers-os
   - overlap.py: cross-tags: css-framework 3/23: UIKit, Foundation, Carbon
-- [x] **70. Name a macOS command** · `macos-command` · os-systems · entry 3 · ~120 answers
+- [ ] **70. Name a macOS command** · `macos-command` · os-systems · entry 3 · ~120 answers
   - head: open, pbcopy, say, defaults, caffeinate
   - tail: diskutil → launchctl → mdfind → sips → networksetup → scutil → softwareupdate → tmutil → codesign → xcrun → ditto → hdiutil → plutil → afplay → screencapture → system_profiler → osascript → csrutil → spctl → sw_vers
   - Bit Flip: airport (why: rare AND a story: a Wi-Fi tool hidden deep in a private framework that a generation of Mac users symlinked into their PATH, until Apple removed it in macOS Sonoma) · Works on my machine: say (why: the joke pick: the command that makes the Mac talk)
   - source: the macOS man pages in /usr/bin and /usr/sbin minus the BSD and GNU ones (compare to FreeBSD's base), ss64.com/mac
   - why: every Mac developer has a favourite; Apple-only tools are a clean peer of unix-command
   - risks: unix-command (live) accepts BSD userland, so state Apple-only commands (not ls, grep); per-version removals need a ruling (accept historic ones)
+  - vet: 8 sensible guesses turned away (ls, cd, grep, chmod, ps, cat). The prompt 'Name a macOS command' reads as any Terminal command on a Mac, but the proposal accepts only Apple-specific tools, so common guesses like ls, grep and sudo would be rejected as wrong. Reword: "Name a Mac-only Terminal command (one that ships with macOS and isn't standard on Linux)". Rulings for the scope draft: `design/vet/round-4/proposals-REVIEW-categories/report.md` (build.draft_scope reads them).
+  - held (2026-12-05): unticked until you decide the reword above (owner: hold flagged prompts before they build). Re-tick, with the reword or without, and Claude releases it from `scripts/bank/held.json` to build it.
   - calendar: —
   - peer-of: unix-command
   - from: peers-os
-- [x] **71. Name an Android permission** · `android-permission` · os-systems · entry 3 · ~170 answers
+- [ ] **71. Name an Android permission** · `android-permission` · os-systems · entry 3 · ~170 answers
   - head: CAMERA, INTERNET, ACCESS_FINE_LOCATION, READ_CONTACTS, RECORD_AUDIO
   - tail: SYSTEM_ALERT_WINDOW → READ_PHONE_STATE → RECEIVE_BOOT_COMPLETED → WAKE_LOCK → REQUEST_INSTALL_PACKAGES → MANAGE_EXTERNAL_STORAGE → POST_NOTIFICATIONS → BIND_DEVICE_ADMIN → VIBRATE → QUERY_ALL_PACKAGES → USE_BIOMETRIC → SCHEDULE_EXACT_ALARM
   - Bit Flip: BIND_ACCESSIBILITY_SERVICE (why: rare AND a story: the permission meant for screen readers that banking trojans abuse to read and tap the screen) · Works on my machine: none
   - source: developer.android.com Manifest.permission reference (constants list)
   - why: every Android user has granted the head; the tail has security stories
   - risks: a mirror of linux-capability in shape; match should ignore the android.permission. prefix and case
+  - vet: 5 sensible guesses turned away (camera, location, microphone, contacts, notifications); read as another question by a tech-savvy gamer and hobbyist who is not a programmer. The prompt does not say whether answers are manifest constants or plain-language permission names, so non-programmers type Settings labels the constant-only bank would reject. Reword: "Name an Android manifest permission (e.g. INTERNET or android.permission.CAMERA)". Rulings for the scope draft: `design/vet/round-4/proposals-REVIEW-categories/report.md` (build.draft_scope reads them).
+  - held (2026-12-05): unticked until you decide the reword above (owner: hold flagged prompts before they build). Re-tick, with the reword or without, and Claude releases it from `scripts/bank/held.json` to build it.
   - calendar: —
   - peer-of: linux-capability
   - from: peers-os
@@ -803,23 +843,27 @@ through the pipeline (`build.py drafts`, Sonnet).
   - peer-of: python-stdlib-module (python-builtin is pending)
   - from: peers-hw-lang
   - overlap.py: cross-tags: python-stdlib-module 4/21: Array, JSON, Math, WeakRef
-- [x] **75. Name a CPU register** · `cpu-register` · hardware-security-history · entry 3 · ~400 answers
+- [ ] **75. Name a CPU register** · `cpu-register` · hardware-security-history · entry 3 · ~400 answers
   - head: EAX, program counter, stack pointer, accumulator, RIP
   - tail: CR3 → EFLAGS → MXCSR → FS → HL → IX → CPSR → link register → TTBR0 → $zero → HI/LO → CTR → XER → %o7 → satp → mtvec
   - Bit Flip: R (Z80) (why: the Z80's DRAM refresh counter, which games abused as a random number source and copy-protection schemes as a check) · Works on my machine: none
   - source: architecture manuals' register tables (Intel SDM, ARM ARM, MIPS, PowerPC, SPARC, RISC-V privileged spec, 6502/Z80 datasheets); Wikipedia "Processor register"
   - why: cross-ISA by construction; a developer names EAX or "stack pointer", a retro coder HL, a kernel person CR3
   - risks: the same name on several ISAs (SP, PC) is one answer; generic roles (accumulator) vs named registers needs a line in Accepts; MSRs (thousands) should be out or the tail swamps the head
+  - vet: read as another question by a CS student who reads textbooks. The scope never says how 64-bit/32-bit/16-bit sub-register names, abbreviations (PC, SP) and numbered registers (R0) are grouped, nor whether textbook registers (IR, MAR, MDR) and generic roles count, so common player guesses are unclear or would be turned away. Reword: "Name a register found inside a CPU (a named register on any processor architecture)". Rulings for the scope draft: `design/vet/round-4/proposals-REVIEW-categories/report.md` (build.draft_scope reads them).
+  - held (2026-12-05): unticked until you decide the reword above (owner: hold flagged prompts before they build). Re-tick, with the reword or without, and Claude releases it from `scripts/bank/held.json` to build it.
   - calendar: —
   - peer-of: x86-instruction
   - from: peers-hw-lang
-- [x] **76. Name an AMD microarchitecture** · `amd-microarchitecture` · hardware-security-history · entry 3 · ~110 answers
+- [ ] **76. Name an AMD microarchitecture** · `amd-microarchitecture` · hardware-security-history · entry 3 · ~110 answers
   - head: Zen, Zen 2, Zen 4, Bulldozer, K8
   - tail: K5 → K6 → K7 → K10 → Bobcat → Jaguar → Piledriver → Steamroller → Excavator → Puma → Thunderbird → Barton → Clawhammer → Thuban → Zen 5c
   - Bit Flip: K12 (why: the 64-bit ARM core Jim Keller's team designed alongside Zen as a sister project, then shelved) · Works on my machine: none
   - source: Wikipedia "List of AMD CPU microarchitectures" and per-family core codename tables
   - why: the exact twin the owner asked for; gamers know the Zen generations and the Bulldozer saga
   - risks: twin of intel-microarchitecture (deliberate); include die/core codenames (Barton, Thuban) or the set is ~35; GPU architectures (RDNA) are gpu-microarchitecture's
+  - vet: 4 sensible guesses turned away (RDNA, RDNA 2, RDNA 3, GCN). The prompt does not say CPU, so players will type GPU architectures (RDNA, GCN) that the proposal rejects, and it is unclear whether every numbered Zen generation is accepted. Reword: "Name an AMD CPU microarchitecture". Rulings for the scope draft: `design/vet/round-4/proposals-REVIEW-categories/report.md` (build.draft_scope reads them).
+  - held (2026-12-05): unticked until you decide the reword above (owner: hold flagged prompts before they build). Re-tick, with the reword or without, and Claude releases it from `scripts/bank/held.json` to build it.
   - calendar: Mar 2 (first Ryzen, Zen, launch 2017)
   - peer-of: intel-microarchitecture
   - from: peers-hw-lang
@@ -962,24 +1006,28 @@ through the pipeline (`build.py drafts`, Sonnet).
   - peer-of: window-manager
   - mined: Graphical user interfaces · 738 members · head 26406 · covered 13%
   - from: mined-a
-- [x] **90. Name an identity or single sign-on product** · `identity-provider` · os-systems · entry 3 · ~60 answers
+- [ ] **90. Name an identity or single sign-on product** · `identity-provider` · os-systems · entry 3 · ~60 answers
   - head: Active Directory, Okta, Auth0, Keycloak, Azure AD
   - tail: Ping Identity → OneLogin → FreeIPA → Authentik → Authelia → OpenLDAP → 389 Directory Server → Novell eDirectory → Shibboleth → Gluu → CAS → Duo Security → Sun Java System Directory Server
   - Bit Flip: Novell NDS (why: the directory service that beat Active Directory to market by six years and still lost) · Works on my machine: none
   - source: Wikipedia "Access control software" and "Directory services" categories
   - why: every working developer has fought one of these
   - risks: overlaps pending authentication-protocol (LDAP, SAML, Kerberos are protocols, not products); Accepts must separate them
+  - vet: 5 sensible guesses turned away (Google Sign-In, Microsoft account, Apple ID, Facebook login, Firebase Auth); read as another question by a tech-savvy gamer and hobbyist who is not a programmer. 'Identity or single sign-on product' is read as protocols, consumer logins and hosted developer auth services by three of four players, while the proposal covers only enterprise and directory products and leaves protocols and consumer accounts unruled. Reword: "Name an enterprise identity, directory or single sign-on software product or service (not a protocol)". Rulings for the scope draft: `design/vet/round-4/proposals-REVIEW-categories/report.md` (build.draft_scope reads them).
+  - held (2026-12-05): unticked until you decide the reword above (owner: hold flagged prompts before they build). Re-tick, with the reword or without, and Claude releases it from `scripts/bank/held.json` to build it.
   - calendar: —
   - peer-of: —
   - mined: Access control software · 107 members · head 7948 · covered 7%
   - from: mined-a
-- [x] **91. Name a content delivery network** · `cdn` · os-systems · entry 3 · ~40 answers
+- [ ] **91. Name a content delivery network** · `cdn` · os-systems · entry 3 · ~40 answers
   - head: Cloudflare, Akamai, Fastly, CloudFront, jsDelivr
   - tail: Limelight → Edgio → Bunny.net → StackPath → Imperva → CDNetworks → ChinaCache → Netflix Open Connect → Google Global Cache → cdnjs → unpkg → Level 3 → Digital Island
   - Bit Flip: Sandpiper Networks (why: the first commercial CDN, 1996, merged into Digital Island) · Works on my machine: none
   - source: Wikipedia "Content delivery networks" category
   - why: outage-famous (Fastly 2021, Cloudflare)
   - risks: thin tail; overlaps pending cloud-provider and it-outage
+  - vet: 6 sensible guesses turned away (Azure CDN / Microsoft Azure CDN, Google Cloud CDN, Alibaba Cloud CDN / Tencent Cloud CDN, MaxCDN / EdgeCast / Verizon Digital Media, KeyCDN / CDN77 / Sucuri / Yandex CDN, Google Hosted Libraries). The scope is silent on cloud-provider CDN products, defunct or rebranded CDNs, first-party networks (Steam, Riot) and bare parent-company names, so many legitimate guesses would be rejected. Reword: "Name a CDN (content delivery network) provider or service". Rulings for the scope draft: `design/vet/round-4/proposals-REVIEW-categories/report.md` (build.draft_scope reads them).
+  - held (2026-12-05): unticked until you decide the reword above (owner: hold flagged prompts before they build). Re-tick, with the reword or without, and Claude releases it from `scripts/bank/held.json` to build it.
   - calendar: —
   - peer-of: —
   - mined: Distributed computing architecture · 959 members · head 25283 · covered 15%
@@ -1020,13 +1068,15 @@ through the pipeline (`build.py drafts`, Sonnet).
   - mined: Computer graphics professionals · 221 members · head 24199 · covered 5%
   - from: mined-b
   - overlap.py: cross-tags: turing-award-winner 3/20: Ed Catmull, Ivan Sutherland, Pat Hanrahan
-- [x] **95. Name a free or open-source software developer** · `open-source-developer` · languages-tools · entry 3 · ~200 answers
+- [ ] **95. Name a free or open-source software developer** · `open-source-developer` · languages-tools · entry 3 · ~200 answers
   - head: Linus Torvalds, Richard Stallman, Guido van Rossum, Rasmus Lerdorf, Theo de Raadt
   - tail: Ian Murdock → Patrick Volkerding → Miguel de Icaza → Bram Moolenaar → Daniel Stenberg → Fabrice Bellard → Matt Mullenweg → Lennart Poettering → Alan Cox → Andrew Tridgell → Eric S. Raymond → Larry Wall → Drew DeVault → Werner Koch → Terry A. Davis
   - Bit Flip: Werner Koch (why: maintained GnuPG nearly alone and almost quit for lack of money until a 2015 article raised funds overnight) · Works on my machine: none (people category)
   - source: Wikipedia "Free software programmers"
   - why: names behind tools everyone runs; xkcd 2347 in person form
   - risks: overlap with language-designer (van Rossum, Wall, Lerdorf) and item 22; "developer" vs "advocate" (ESR) needs a rule
+  - vet: read as another question by a tech-savvy gamer and hobbyist who is not a programmer. 'Developer' in the prompt invites organizations, projects and maintainers, while the proposal is a people-only list of famous creators, so many natural answers are ambiguous or rejected. Reword: "Name a person who created or leads a well-known free or open-source software project". Rulings for the scope draft: `design/vet/round-4/proposals-REVIEW-categories/report.md` (build.draft_scope reads them).
+  - held (2026-12-05): unticked until you decide the reword above (owner: hold flagged prompts before they build). Re-tick, with the reword or without, and Claude releases it from `scripts/bank/held.json` to build it.
   - calendar: Aug 25 (Linux announced, 1991)
   - peer-of: —
   - mined: Free software programmers · 294 members · head 18866 · covered 9%
