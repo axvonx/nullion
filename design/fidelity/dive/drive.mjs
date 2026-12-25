@@ -7,7 +7,7 @@ const B = await open('/dev/null', true), wait = (ms) => new Promise((r) => setTi
 try {
   await B.send('Emulation.setDeviceMetricsOverride', { width: w, height: h, deviceScaleFactor: 1, mobile: w < 600 });
   if (process.env.REDUCED) await B.send('Emulation.setEmulatedMedia', { features: [{ name: 'prefers-reduced-motion', value: 'reduce' }] });
-  await B.send('Page.navigate', { url: `http://localhost:5199/?world=3d${query}` }); B.errs.length = 0;
+  await B.send('Page.navigate', { url: `http://localhost:5199/?world=3d&noviewer&load=0${query}` }); B.errs.length = 0;
   const until = async (what, e, max = 90000) => { const t = Date.now(); while (!(await B.ev(`(() => { try { return !!(${e}); } catch { return false; } })()`))) { if (Date.now() - t > max) throw new Error('waited in vain: ' + what); await wait(50); } };
   const t0 = Date.now(); await until('all rooms', 'window.world3d && world3d.loaded'); say(`rooms loaded in ${((Date.now() - t0) / 1000).toFixed(1)} s`);
   await B.ev(`(() => { const o = [], step = () => { o.push([performance.now(), world3d.at, world3d.scene.displayDepth, world3d.times.at(-1)]); requestAnimationFrame(step); }; window.REC = o; const g = document.createElement('canvas').getContext('webgl'), x = g.getExtension('WEBGL_debug_renderer_info'); window.GPU = g.getParameter(x.UNMASKED_RENDERER_WEBGL); step(); return 1; })()`);

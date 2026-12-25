@@ -390,7 +390,7 @@ void main() {
   }
   if (rawBand(p) > 191.5) outc = floor(clamp(c, 0.0, 1.0) * 24.0 + 0.5) / 24.0; // a critter in its own colours (userData.own): the drawing's, lit by the scene, not matched to the palette
   if (exact > 0.5 && b < 0.5 && prop < 0.5) outc = c;
-  gl_FragColor = vec4(outc, 1.0);
+  gl_FragColor = vec4(outc, rawBand(p) / 255.0); // who is where goes along with the colour, so one reading fetches both (complete())
 }`;
 function stage(scale = 1) {
   if (scale !== 1) return scaledStage(scale);
@@ -462,10 +462,11 @@ let SCALE = 1, HI = null;
 export function setScale(s) { if (!(s >= 1 && s <= 8)) throw new Error(`three kit: scale ${s}, want 1..8`); SCALE = s; }
 export const lastHi = () => HI;
 // lastPropMask(): the last frame's prop pixels (Uint8Array W*H, 1 = a prop, 2 = a critter), or null when it showed none
-let PROPMASK = null, FXMASK = null;
-export const lastPropMask = () => PROPMASK;
+let PROPMASK = null, FXMASK = null, FINE = null; // FINE: a finer frame's own masks; the game-size ones are taken from them when asked for
+const small = () => { if (!FINE) return; const { S, sw, prop, fx } = FINE; FINE = null; PROPMASK = new Uint8Array(W * H); FXMASK = new Uint8Array(W * H); for (let y = 0, i = 0; y < H; y++) for (let x = 0, o = S.cy[y] * sw; x < W; x++, i++) { PROPMASK[i] = prop[o + S.cx[x]]; FXMASK[i] = fx[o + S.cx[x]]; } };
+export const lastPropMask = () => { small(); return PROPMASK; };
 // lastFxMask(): the in-world indicators' pixels (1 a prop an indicator marks, 2 the indicator's own shapes), or null
-export const lastFxMask = () => FXMASK;
+export const lastFxMask = () => { small(); return FXMASK; };
 export const renderer = () => stage().r;
 
 // ---- material ids for the page (grade.js scopes ripple and haze by the engine's ramp ids) ----------------------------
@@ -500,12 +501,13 @@ function idsFor(pal, T) {
 // o: { fl (pass flags), pal (from palette()), mask (Uint8Array W*H: 1 = leave that pixel alone), spread, grain, edge,
 //      crease, ao, s2 (override: true/false; default fl.s2) }. Returns the frame time in ms.
 export function frame(scene, camera, img, o) {
+  if (SHOT?.again) { const job = SHOT.again.shift(); if (!job) throw new Error('three kit: the scene drew more frames the second time'); unpack(job); complete(job, img); return 0; }
   // the phone's upright shot (phone.js): the same scene through another camera, at its own size. Only the finer frame (lastHi) is made; img stays as it is
   const phone = globalThis.SP_PHONE ?? null; if (phone) camera = phone.camera;
   const S = phone ? sizedStage(`${phone.w}x${phone.h}`, phone.w, phone.h) : stage(SCALE), { r, post } = S, fl = o.fl ?? {}, sw = S.w ?? W, sh = S.h ?? H;
   // a game pixel's finer source: the finer pixel at its centre (identity at scale 1); rows of the targets run bottom-up
   const cx = (x) => (sw === W ? x : Math.min(sw - 1, Math.floor(((x + 0.5) * sw) / W))), cy = (y) => (sh === H ? y : Math.min(sh - 1, Math.floor(((y + 0.5) * sh) / H)));
-  const CX = (S.cx ??= Int32Array.from({ length: W }, (_, x) => cx(x))), CY = (S.cy ??= Int32Array.from({ length: H }, (_, y) => cy(y)));
+  S.cx ??= Int32Array.from({ length: W }, (_, x) => cx(x)); S.cy ??= Int32Array.from({ length: H }, (_, y) => cy(y));
   HI = null;
   // the dive's small camera move (metres: x right, y up, z ahead; owner, 2026-12-24: small moves only). Set by the game's trial alone; the layers page never asks for one
   // a way down into the room may stand in its scene and say where the eye is (dive/descents.js)
@@ -522,16 +524,18 @@ export function frame(scene, camera, img, o) {
     m.material = Array.isArray(m.userData.mat) ? m.userData.mat.map((x) => variant(x, fl)) : variant(m.userData.mat, fl);
   }
   const only = !!globalThis.SP_MASK_ONLY && !o.mask; // a check that only asks where things are (blinkcheck.mjs): no colour, no light, no shadow
-  if (!only) { r.shadowMap.needsUpdate = true;
-  r.setRenderTarget(S.rtColor); r.setClearColor(0x000000, 1); r.render(scene, camera); }
+  // compile: nothing is drawn, only the shaders this picture will need are handed to the driver (shoot's 'compile')
+  const paint = SHOT?.compile ? (sc, cam) => { r.compile({ traverse: (f) => (sc === scene ? meshes : sc.children).forEach(f), traverseVisible() {} }, cam, sc); } : (sc, cam) => r.render(sc, cam);
+    if (!only) { r.shadowMap.needsUpdate = true;
+  r.setRenderTarget(S.rtColor); r.setClearColor(0x000000, 1); paint(scene, camera); }
   const bandOf = (x) => { const b = x.userData.band; if (b === undefined) throw new Error('three kit: a material without a band'); return b + (x.userData.prop ? (x.userData.own ? 192 : x.userData.critter ? 128 : 64) : 0); };
   // a picture on a plane (userData.cut): only where it has something counts as the critter
   const idFor = (x, m) => { if (x.userData.idAs) { x.userData.idAs.uniforms.band.value = bandOf(x) + fxb(m); return x.userData.idAs; } if (!x.userData.cut) return S.idMat(bandOf(x) + fxb(m), x.side); const c = (x.userData.cutId ??= new THREE.ShaderMaterial({ uniforms: { band: { value: 0 }, map: { value: x.map } }, vertexShader: 'varying vec2 vU; void main() { vU = uv; gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.0); }', fragmentShader: 'uniform float band; uniform sampler2D map; varying vec2 vU; void main() { if (texture2D(map, vU).a < 0.5) discard; gl_FragColor = vec4(0.5, 0.5, 1.0, band / 255.0); }' })); c.uniforms.band.value = bandOf(x) + fxb(m); return c; };
   const fxb = (m) => (m.userData.fx ? 32 : 0); // an in-world indicator's mesh, or the prop it marks (props3t-fx.js)
   for (const m of meshes) m.material = Array.isArray(m.material) ? m.material.map((x) => idFor(x, m)) : idFor(m.material, m);
-  const fog = scene.fog; scene.fog = null;
-  r.setRenderTarget(S.rtId); r.setClearColor(0x808080, 0); r.render(scene, camera);
-  scene.fog = fog;
+  const fog = scene.fog, moves = scene.matrixWorldAutoUpdate; scene.fog = null; if (!only) scene.matrixWorldAutoUpdate = false; // nothing has moved since the picture just drawn
+  r.setRenderTarget(S.rtId); r.setClearColor(0x808080, 0); paint(scene, camera);
+  scene.fog = fog; scene.matrixWorldAutoUpdate = moves;
   for (const m of meshes) m.material = m.userData.mat;
   if (nudge) { camera.position.copy(at0); camera.updateMatrixWorld(); }
   const invProj = camera.projectionMatrixInverse.clone();
@@ -541,52 +545,83 @@ export function frame(scene, camera, img, o) {
   for (const k of ['spread', 'grain', 'edge', 'crease', 'ao']) if (o[k] !== undefined) U[k].value = o[k];
   const dim = typeof DIM === 'function' ? DIM() : 'game';
   U.s2.value = (o.s2 ?? !!fl.s2) && dim !== 'off' ? 1 : 0; U.s2map.value = S2STYLE === 'rich' ? 1 : 0; U.richDim.value = RICHDIM; U.exact.value = o.exact ? 1 : 0;
-  if (!only) { r.setRenderTarget(S.rtOut); r.render(S.postScene, S.postCam); }
-  // every picture is drawn before the first is read back: reading waits for the graphics chip, so it waits once
-  let ids = null; const readId = () => { if (!ids) { ids = S.ibuf ??= new Uint8Array(sw * sh * 4); r.readRenderTargetPixels(S.rtId, 0, 0, sw, sh, ids); } return ids; };
-  // the props' pixels (game size), for the page's bloom: read from the id pass when the scene holds any prop
-  PROPMASK = null; FXMASK = null; let hiProp = null, hiFx = null; // the finer frame's own masks (fullscreen)
-  if (meshes.some((m) => (Array.isArray(m.userData.mat) ? m.userData.mat : [m.userData.mat]).some((x) => x.userData.prop))) {
-    const ib = readId();
-    PROPMASK = new Uint8Array(W * H); FXMASK = new Uint8Array(W * H);
-    for (let y = 0, i = 0; y < H; y++) for (let x = 0, o = (sh - 1 - CY[y]) * sw; x < W; x++, i++) { const a = ib[(o + CX[x]) * 4 + 3]; PROPMASK[i] = a >= 128 ? 2 : a >= 64 ? 1 : 0; FXMASK[i] = a & 32 ? (a >= 64 ? 1 : 2) : 0; }
-    if (phone || sw !== W) { hiProp = new Uint8Array(sw * sh); hiFx = new Uint8Array(sw * sh); for (let y = 0; y < sh; y++) for (let x = 0; x < sw; x++) { const a = ib[((sh - 1 - y) * sw + x) * 4 + 3], i = y * sw + x; hiProp[i] = a >= 128 ? 2 : a >= 64 ? 1 : 0; hiFx[i] = a & 32 ? (a >= 64 ? 1 : 2) : 0; } } // 1 a prop, 2 a critter; fx: 1 a marked prop, 2 an indicator
-  }
-  if (TARGET && !phone) { // the band of every pixel, as the engine's ramp id
-    const map = idsFor(o.pal, TARGET), ramp = TARGET.F.ramp, mask = o.mask, ib = readId();
-    for (let y = 0; y < H; y++) for (let x = 0; x < W; x++) {
-      const i = y * W + x; if (mask?.[i]) continue;
-      const id = map[ib[((sh - 1 - CY[y]) * sw + CX[x]) * 4 + 3] & 31]; if (id < 0) throw new Error('three kit: a pixel with an unknown band'); ramp[i] = id;
-    }
+  if (!only) { r.setRenderTarget(S.rtOut); paint(S.postScene, S.postCam); }
+  if (SHOT?.compile) { r.setRenderTarget(null); return 0; }
+  const prop = meshes.some((m) => (Array.isArray(m.userData.mat) ? m.userData.mat : [m.userData.mat]).some((x) => x.userData.prop));
+  const job = { S, sw, sh, phone, mask: o.mask, prop, pal: U.tPal.value, s2: U.s2.value, T: phone ? null : TARGET, map: TARGET && !phone ? idsFor(o.pal, TARGET) : null, buf: null, pack: null };
+  const rt = only ? S.rtId : S.rtOut; // the post pass writes who is where beside the colour: one reading
+  if (SHOT?.later) job.pack = packed(r, rt, sw, sh); else { job.buf = SHOT?.jobs.length ? new Uint8Array(sw * sh * 4) : S.buf; r.readRenderTargetPixels(rt, 0, 0, sw, sh, job.buf); }
+  r.setRenderTarget(null);
+  if (SHOT) SHOT.jobs.push(job); else complete(job, img);
+  return performance.now() - t0;
+}
+// ---- a picture in two halves -------------------------------------------------------------------------------------------
+// shoot(draw, later): draw() paints a scene (through frame()), but the pixels are not handed to it: they come out of finish().
+// later: the graphics chip copies them into a buffer of its own and nobody waits; ready() says when they are there. Without it they are read at once.
+// Returns { ready(), finish(again) }: finish gives lastHi() of that picture. `again`: a scene that paints on the frame itself after frame()
+// (Ring −2's shafts) runs a second time with it, and frame() then only hands over the pixels: again() paints into the real game-size frame.
+let SHOT = null;
+const PACKS = []; // pixel-pack buffers not in use: { b, n }
+function packed(r, rt, w, h) {
+  const gl = r.getContext(), n = w * h * 4, k = PACKS.findIndex((p) => p.n === n), P = k < 0 ? { b: gl.createBuffer(), n, gl } : PACKS.splice(k, 1)[0];
+  r.setRenderTarget(rt); gl.bindBuffer(gl.PIXEL_PACK_BUFFER, P.b); if (k < 0) gl.bufferData(gl.PIXEL_PACK_BUFFER, n, gl.STREAM_READ);
+  gl.readPixels(0, 0, w, h, gl.RGBA, gl.UNSIGNED_BYTE, 0); gl.bindBuffer(gl.PIXEL_PACK_BUFFER, null);
+  P.fence = gl.fenceSync(gl.SYNC_GPU_COMMANDS_COMPLETE, 0); if (!P.fence) throw new Error('three kit: no fence (the graphics context is lost?)'); gl.flush(); return P;
+}
+function unpack(job) {
+  const P = job.pack; if (!P) return; const { gl } = P; job.pack = null; job.buf = job.S.buf;
+  gl.bindBuffer(gl.PIXEL_PACK_BUFFER, P.b); gl.getBufferSubData(gl.PIXEL_PACK_BUFFER, 0, job.buf); gl.bindBuffer(gl.PIXEL_PACK_BUFFER, null); gl.deleteSync(P.fence); P.fence = null;
+  if (PACKS.length < 3) PACKS.push(P); else gl.deleteBuffer(P.b);
+}
+/** Hand a picture's shaders to the driver without drawing it: draw() is run, and frame() only compiles. The driver works beside the page where it can (KHR_parallel_shader_compile);
+ * compiled() says when all are done. Then settle() takes one shader's list of inputs in, which is quick once it is done (false: nothing left): a picture drawn after that compiles nothing on the page's own time. */
+export function compile(draw) { if (SHOT) throw new Error('three kit: a picture inside a picture'); SHOT = { compile: true, jobs: [] }; try { draw(); } finally { SHOT = null; } }
+const SEEN = new WeakSet();
+export const compiled = () => stage().r.info.programs.every((p) => p.isReady());
+export function settle() { const p = stage().r.info.programs.find((q) => !SEEN.has(q)); if (!p) return false; SEEN.add(p); p.getUniforms(); p.getAttributes(); return true; }
+export function shoot(draw, later = false) {
+  if (SHOT) throw new Error('three kit: a picture inside a picture');
+  const jobs = [], scale = SCALE; SHOT = { later, jobs }; try { draw(); } finally { SHOT = null; }
+  if (!jobs.length) throw new Error('three kit: the scene drew no frame');
+  let done = false;
+  return {
+    ready: () => jobs.every((j) => !j.pack || j.pack.gl.getSyncParameter(j.pack.fence, j.pack.gl.SYNC_STATUS) === j.pack.gl.SIGNALED),
+    finish(again = null) {
+      if (done) throw new Error('three kit: this picture is finished already'); done = true;
+      if (!again) { if (jobs.length > 1) throw new Error('three kit: a scene that draws several frames must be run again'); unpack(jobs[0]); complete(jobs[0], null); return HI; }
+      if (SHOT) throw new Error('three kit: a picture inside a picture'); const was = SCALE; SCALE = scale; SHOT = { again: jobs.slice() };
+      try { again(); if (SHOT.again.length) throw new Error('three kit: the scene drew fewer frames the second time'); } finally { SHOT = null; SCALE = was; } return HI;
+    },
+  };
+}
+/** Whether a scene is only being run again to paint on its finished frame (the props need not be furnished for it). */
+export const again = () => !!SHOT?.again;
+const PROPOF = Uint8Array.from({ length: 256 }, (_, a) => (a >= 128 ? 2 : a >= 64 ? 1 : 0)), FXOF = Uint8Array.from({ length: 256 }, (_, a) => (a & 32 ? (a >= 64 ? 1 : 2) : 0)); // 1 a prop, 2 a critter; fx: 1 a marked prop, 2 an indicator
+// the drawn pixels of a job, turned the right way up: lastHi(), the masks, and (img given) the game-size frame
+function complete(job, img) {
+  const { S, sw, sh, phone, mask, T } = job, src = new Uint32Array(job.buf.buffer), CX = S.cx, CY = S.cy; HI = null; PROPMASK = FXMASK = FINE = null;
+  if (phone || sw !== W) {
+    const n = sw * sh, out = new Uint32Array(n), prop = job.prop ? new Uint8Array(n) : null, fx = job.prop ? new Uint8Array(n) : null;
+    for (let y = 0, i = 0; y < sh; y++) { let s = (sh - 1 - y) * sw; if (!prop) { for (const e = i + sw; i < e; i++, s++) out[i] = src[s] | 0xff000000; continue; }
+      for (const e = i + sw; i < e; i++, s++) { const v = src[s], a = v >>> 24; out[i] = v | 0xff000000; if (a > 31) { prop[i] = PROPOF[a]; fx[i] = FXOF[a]; } } }
+    HI = { w: sw, h: sh, data: new Uint8ClampedArray(out.buffer), prop, fx, lo: null };
+    if (phone) return; // its masks are the finer frame's: the game-size ones belong to the approved picture
+    if (prop) FINE = { S, sw, prop: prop, fx };
+  } else if (job.prop) { PROPMASK = new Uint8Array(W * H); FXMASK = new Uint8Array(W * H); for (let y = 0, i = 0; y < H; y++) for (let x = 0, s = (H - 1 - y) * W; x < W; x++, i++, s++) { const a = src[s] >>> 24; PROPMASK[i] = PROPOF[a]; FXMASK[i] = FXOF[a]; } }
+  if (T) { // the band of every pixel, as the engine's ramp id
+    const { map } = job, ramp = T.F.ramp;
+    for (let y = 0, i = 0; y < H; y++) for (let x = 0, s = (sh - 1 - CY[y]) * sw; x < W; x++, i++) { if (mask?.[i]) continue; const id = map[(src[s + CX[x]] >>> 24) & 31]; if (id < 0) throw new Error('three kit: a pixel with an unknown band'); ramp[i] = id; }
     ramp.kitIds = true;
   }
-  if (!only) r.readRenderTargetPixels(S.rtOut, 0, 0, sw, sh, S.buf);
-  r.setRenderTarget(null);
-  if (phone) {
-    const hd = new Uint8ClampedArray(sw * sh * 4); for (let y = 0; y < sh; y++) hd.set(S.buf.subarray((sh - 1 - y) * sw * 4, (sh - y) * sw * 4), y * sw * 4);
-    HI = { w: sw, h: sh, data: hd, prop: hiProp, fx: hiFx, lo: null }; PROPMASK = FXMASK = null; return performance.now() - t0; // its masks are the finer frame's: the game-size ones belong to the approved picture
-  }
-  const d = img.data, mask = o.mask;
-  if (sw !== W) { // keep the finer frame for the page, top row first; the game-size img takes each pixel's centre
-    const hd = new Uint8ClampedArray(sw * sh * 4);
-    for (let y = 0; y < sh; y++) hd.set(S.buf.subarray((sh - 1 - y) * sw * 4, (sh - y) * sw * 4), y * sw * 4);
-    HI = { w: sw, h: sh, data: hd, prop: hiProp, fx: hiFx, lo: null };
-    for (let y = 0; y < H; y++) for (let x = 0; x < W; x++) {
-      if (mask?.[y * W + x]) continue;
-      const a = (CY[y] * sw + CX[x]) * 4, b = (y * W + x) * 4; d[b] = hd[a]; d[b + 1] = hd[a + 1]; d[b + 2] = hd[a + 2]; d[b + 3] = 255;
-    }
-  }
-  const shade = TARGET?.shadows?.length ? TARGET.shadows : null;
-  if (sw === W) for (let y = 0; y < H; y++) {
-    const src = (H - 1 - y) * W * 4, dst = y * W * 4;
-    if (!mask) { d.set(S.buf.subarray(src, src + W * 4), dst); continue; }
-    for (let x = 0; x < W; x++) if (!mask[y * W + x]) { const a = src + x * 4, b = dst + x * 4; d[b] = S.buf[a]; d[b + 1] = S.buf[a + 1]; d[b + 2] = S.buf[a + 2]; d[b + 3] = 255; }
-  }
+  if (!img) return;
+  const d = img.data, d32 = new Uint32Array(d.buffer, d.byteOffset, W * H); // each game pixel takes the finer pixel at its centre
+  for (let y = 0, i = 0; y < H; y++) for (let x = 0, s = (sh - 1 - CY[y]) * sw; x < W; x++, i++) if (!mask?.[i]) d32[i] = src[s + CX[x]] | 0xff000000;
+  const shade = T?.shadows?.length ? T.shadows : null;
   if (shade) { // contact shadows under the props: the colour of the pixel's own band nearest to it scaled by 1 + offset, and darker
-    const pd = o.pal.tex.image.data, rowOff = U.s2.value ? 32 : 0, ib = S.ibuf, lum = (r, g, b) => 0.3 * r + 0.59 * g + 0.11 * b;
+    const pd = job.pal.image.data, rowOff = job.s2 ? 32 : 0, lum = (r, g, b) => 0.3 * r + 0.59 * g + 0.11 * b;
     for (const [i, dt] of shade) {
       if (mask?.[i]) continue;
-      const x = i % W, y = (i / W) | 0, band = ib[((sh - 1 - cy(y)) * sw + cx(x)) * 4 + 3] & 31, p = i * 4, k = Math.max(0.35, 1 + dt * 1.1);
+      const x = i % W, y = (i / W) | 0, band = (src[(sh - 1 - CY[y]) * sw + CX[x]] >>> 24) & 31, p = i * 4, k = Math.max(0.35, 1 + dt * 1.1);
       const r0 = d[p], g0 = d[p + 1], b0 = d[p + 2], l0 = lum(r0, g0, b0), tr = r0 * k, tg = g0 * k, tb = b0 * k;
       let best = -1, bd = 1e9;
       const pick = (row) => { for (let c = 0; c < PCOLS; c++) {
@@ -600,7 +635,6 @@ export function frame(scene, camera, img, o) {
     }
   }
   if (HI) HI.lo = new Uint8ClampedArray(d); // the game-size frame as drawn: what a scene paints on it afterwards is the difference (Ring −2's shafts)
-  return performance.now() - t0;
 }
 
 // ---- camera and light ---------------------------------------------------------------------------------------------------

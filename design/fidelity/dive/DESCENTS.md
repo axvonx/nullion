@@ -54,3 +54,6 @@ Not landed: roots and strongly coloured soil bands (the rooms' palettes have too
 - Whatever travels with the eye must leave without sweeping across the cursor.
 - Lines that mean something (veins, ropes) must start and end somewhere.
 - Films drawn picture by picture prove the look, not the speed.
+- Sheets of 20 moments skip single pictures: a flat slab flashed for 1/30 s as the eye passed Firmware's ceiling and showed
+  only by luck. Look at every picture around the moment the eye passes a room's own roof (`way.mjs <room> <way> <out> 0.7 0.8`).
+- Check phone shots with the game's own panels over them: the tier list hid the "1" of RING −1.

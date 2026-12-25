@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Endless, not finished</title>
+<style>
+@font-face { font-family: Silkscreen; src: url(data:font/woff2;base64,/*FONT*/) format('woff2'); }
+html, body { margin: 0; height: 100%; background: #000; overflow: hidden; }
+canvas { position: fixed; left: 50%; top: 0; transform: translateX(-50%); image-rendering: pixelated; display: block; }
+/* .ui-key and .ui-key--primary, copied from src/style.css */
+button { position: fixed; left: 50%; bottom: max(22px, env(safe-area-inset-bottom)); transform: translateX(-50%); font: 13px Silkscreen, monospace; letter-spacing: 0.06em; text-transform: uppercase; min-height: 46px; padding: 9px 20px; margin-bottom: 10px; color: #14111a; background: #ffb000; border: 2px solid #000; cursor: pointer; user-select: none; touch-action: manipulation; transition: transform 65ms steps(2), box-shadow 65ms steps(2); box-shadow: 0 3px 0 #000, 0 5px 0 #b87900, 0 7px 0 #000, 0 9px 0 #5e3d00, 0 11px 0 #000; }
+button:hover { background: #ffc633; transform: translate(-50%, -2px); box-shadow: 0 4px 0 #000, 0 7px 0 #d99100, 0 9px 0 #000, 0 12px 0 #7a4f00, 0 14px 0 #000; }
+button:active { transform: translate(-50%, 8px); box-shadow: 0 2px 0 #000; }
+button:focus-visible { outline: 2px solid #efe9d6; outline-offset: 2px; }
+@media (prefers-reduced-motion: reduce) { button, button:hover, button:active { transition: none; transform: translateX(-50%); } }
+</style></head>
+<body><canvas role="img"></canvas><button type="button">Return</button>
+<script>/*JS*/</script>
+<script>
+const which = { a: 'letters', b: 'shaft', c: 'stairs' }['/*WHICH*/'], says = { letters: 'Endless. Not finished.', shaft: 'Endless. Still digging.', stairs: 'Endless needs more stairs.' }[which];
+const still = matchMedia('(prefers-reduced-motion: reduce)').matches || new URLSearchParams(location.search).has('still'), canvas = document.querySelector('canvas'), button = document.querySelector('button');
+canvas.setAttribute('aria-label', says + ' Critters in hard hats at work.');
+const w = NULLION_WIP.mount(canvas, { which, reduced: still }), size = () => { w.resize(innerWidth, innerHeight); w.frame(performance.now() / 1000); }; let run = 0, last = 0; window.WIP = w; window.returned = 0;
+addEventListener('resize', size); size();
+if (!still) requestAnimationFrame(function go(t) { run = requestAnimationFrame(go); if (t - last < 32) return; last = t; window.WIP.frame(t / 1000); }); // 30 pictures a second are enough here
+function back() { window.returned++; dispatchEvent(new CustomEvent('wip-return')); if (history.length > 1) history.back(); }
+button.onclick = back; addEventListener('keydown', (e) => { if (e.key === 'Escape' || (e.key === 'Enter' && e.target !== button)) back(); }); button.focus({ focusVisible: false });
+</script></body></html>

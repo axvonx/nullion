@@ -1,4 +1,4 @@
-// The way down into userspace, picked by the owner 2026-12-24 (the ones not picked: unpicked/descents-eight.js). The kit and the units: ../descents.js
+// The way down into userspace, picked by the owner 2026-12-24 (the ones not picked: archive/dive-variants/descents-eight.js). The kit and the units: ../descents.js
 {
 const { K, THREE, hash2, tnoise, TAU, cl, sm, part, kit, run, X0, X1, pavement } = SP_WAYS_KIT;
 SP_ADD('userspace', { D: 2.2, vx: 215, vy: 98, f: 130, light: 0xffc070, soft: 0x90a0d8, brick: ['brick', '#b8622c'], stone: ['stone', '#8a8e94'], earth: ['tank', '#6a4424'], iron: ['steel', '#6a7078'], dark: ['roof', '#4a4e54'], red: ['car', '#a03a30'], brass: ['lampLo', '#a36328'], lamp: ['lamp', '#efdf91'], wood: ['tank', '#8a5a2c'], green: ['awnG', '#3a7a4a'], cloud: ['sky', '#b4b0cc'], hot: ['lamp', '#deb95c'], bright: 6, haze: 8 }, {

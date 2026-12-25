@@ -115,8 +115,7 @@ function built(scene, vid, layer, kit) {
     }
     return mats.get(key);
   };
-  const items = {};
-  for (const d of P3.of(layer)) for (let k = 0; k < (d.count ?? 1); k++) {
+  const items = {}, make = (d) => { for (let k = 0; k < (d.count ?? 1); k++) {
     const got = d.build({ K, THREE, M, V: K.V, k }), obj = got?.isObject3D ? got : got?.obj;
     if (!obj?.isObject3D) throw new Error(`props: ${d.id}.build() returned no Object3D`);
     obj.traverse((m) => {
@@ -135,10 +134,19 @@ function built(scene, vid, layer, kit) {
       d.size = [s.x, s.y, s.z];
     }
     (items[d.id] ??= { d, inst: [] }).inst.push({ pivot, tick: got?.isObject3D ? null : got.tick ?? null });
-  }
-  ud.p3 = { vid, items };
+  } };
+  for (const d of P3.of(layer)) if (!(window.SP_GAME && d.guest)) make(d); // in the game the critters come after, a few at a time (P3.fetch)
+  ud.p3 = { vid, items, make };
   return ud.p3;
 }
+/** The game: builds the critters up to the last one out today, `most` at a time, always in the same order (two drawings may share a material, and it is the first one built that sets its colours).
+ * Returns whether any is left to build. */
+P3.fetch = (layer, B, most = Infinity) => {
+  const want = new Set((window.P3C?.state[layer]?.out ?? []).map((e) => e.k).filter((k) => !B.items[k])); if (!want.size) return false;
+  for (const d of P3.of(layer)) { if (!B.items[d.id]) { if (most-- <= 0) return true; B.make(d); } want.delete(d.id); if (!want.size) return false; }
+  throw new Error(`props: ${layer} has no critter ${[...want]}`);
+};
+P3.sets = {}; // layer -> what was built for it
 const corner = [];
 /** Where scene points land in the version's last furnished frame: [[sx, sy, distance], ...] (for placing seats). */
 P3.project = (vid, pts) => {
@@ -146,10 +154,12 @@ P3.project = (vid, pts) => {
   return pts.map((p) => { const v = c.K.V(...p), d = v.distanceTo(c.camera.position); v.project(c.camera); return [Math.round(((v.x + 1) / 2) * W), Math.round(((1 - v.y) / 2) * H), Math.round(d * 10) / 10]; });
 };
 P3.furnish = (vid, scene, camera, t, kit) => {
+  if (kit.K.again?.()) return; // the scene only paints on its finished frame (three/kit.js shoot)
   const view = P3.view(); if (view.camera) camera = view.camera;
   const layer = vid.split('/')[0], seats = P3.seats[vid];
   if (!seats) throw new Error(`props: no seats for ${vid} (P3.seat in props3t/${layer}.js)`);
-  const B = built(scene, vid, layer, kit), THREE = kit.K.THREE, want = window.SP_PROP?.[layer] ?? '*';
+  const B = (P3.sets[layer] = built(scene, vid, layer, kit)); if (window.SP_GAME) P3.fetch(layer, B);
+  const THREE = kit.K.THREE, want = window.SP_PROP?.[layer] ?? '*';
   const show = {}; // prop id -> [seat, ...] (one per individual)
   const own = P3.choose?.({ vid, layer, items: B.items, seats, camera, t, K: kit.K, THREE, scene, kit }); // the layers page says who is out (props3t-critters.js)
   if (own) Object.assign(show, own); else if (want === '*') {

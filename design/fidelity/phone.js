@@ -81,5 +81,52 @@ drivers: { // the same standpoint, half a metre up, the lens wide enough for the
   seats: { base: { at: [0.6, 0.475, 6.86], yaw: -10, scale: 0.8 }, crate: { at: [-4.86, 0.62, 4.52], yaw: 20, scale: 0.42 } },
   walk: { like: { id: 'like', px: [97, 264], w: 58, h: 34 }, lanes: [{ id: 'way1', z: 1.95, start: 0.38 }] },
 },
+firmware: { // a step back towards the boxes and turned a little to the great door: the whole nameboard, the tunnel under it and the fan in full, the aisle's floor as the stage
+  cam: { ex: -0.5, eye: 1.25, ez: -0.8, yaw: 9, f: 172, vx: 62.5, vy: 97 },
+  spots: [{ id: 'l1', px: [44, 218], w: 58, h: 34 }, { id: 'r1', px: [145, 169], floor: 0.445, w: 40, h: 30 }, { id: 'l2', px: [44, 266], w: 62, h: 38 }, { id: 'r2', px: [150, 264], w: 62, h: 38 }],
+  seats: { 'wall-near': { at: [null, 1.24, 2.1] }, box: { at: [null, 0.5, 2.0], scale: 0.8 }, 'hang-aisle': true },
+},
+'ring-1': { // from the same crane cab, a little lower, further out and to the left: the armillary sphere with its whole band, the tower beside it, the cabin's roof and the cable trunk below
+  cam: { ex: -3, eye: 11.2, ez: 5, yaw: 11, f: 78, vx: 102, vy: 104 },
+  spots: [{ id: 'l1', px: [24, 212], floor: 3.6, w: 36, h: 30 }, { id: 'l2', px: [62, 264], w: 44, h: 34, row: 'walk' }, { id: 'r2', px: [131, 250], floor: 0.52, w: 36, h: 32 }],
+  seats: { 'rib-glass': true, 'floor-tower': { px: [164, 209], yaw: 14, scale: 0.75 } },
+  walk: { like: { id: 'like', px: [62, 262], w: 40, h: 32 }, lanes: [{ id: 'near', z: 11.4, r: 0.5, x: [-5.2, -3.9], start: 0.3 }] },
+  dress: ({ THREE }) => { // the lettered band (T1 in scenes/ring-1/z3t.js) turned round its upright, so that the whole name faces this standpoint, clear of the tier list at the right; it turns back for every other picture
+    const turn = new THREE.Object3D(); let on = true, band = null, was = 0;
+    Object.defineProperty(turn, 'visible', { get: () => on, set(v) { on = v; if (!band) { const all = []; turn.parent.traverse((m) => { if (m.isMesh && m.material.emissiveMap && m.geometry.parameters?.radiusTop === 7.45 && m.parent.visible) all.push(m); }); if (all.length !== 1) throw new Error(`phone: ring-1 has ${all.length} lettered bands`); band = all[0]; was = band.rotation.y; } band.rotation.y = was + (v ? -15 * DEG : 0); } });
+    return [turn]; },
+},
+'ring-2': { // the same standpoint and height as the first try, a longer lens: the dial fills the upper half, its light the floor below; the name's two words stand nearer, over the dial's shoulders
+  cam: { ex: 0, eye: 3.5, ez: 0, f: 160, vx: 97, vy: 124 },
+  spots: [{ id: 'l1', px: [42, 229], room: [3, 3, 0.9], w: 50, h: 34 }, { id: 'r1', px: [150, 229], room: [3, 3, 0.9], w: 50, h: 34 }, { id: 'l2', px: [44, 273], w: 58, h: 34, row: 'walk' }, { id: 'r2', px: [149, 272], w: 54, h: 34, row: 'walk' }],
+  seats: { dais: { px: [36, 178], floor: 0.66, yaw: 12, scale: 0.85 }, pool: { px: [158, 182], floor: 0.66, yaw: -6, scale: 1.1 } },
+  walk: { like: { id: 'like', px: [97, 264], w: 60, h: 40 }, lanes: [{ id: 'across', z: 3.5, start: 0.3 }] },
+  dress: ({ K, PAL, THREE }) => { // the cast letters of the far wall (T2 in scenes/ring-2/a3t.js), smaller and nearer the dial; while they show, the room's own two words do not
+    const Z = 9, c = 0.092, pale = K.mat(PAL.band('steel'), '#f0f0f0', { emissive: '#e0e0e0' }), out = [], set = (text, x0, top) => { const m = window.TK.mask(text, { gap: 2 });
+      for (let r = 0; r < m.h; r++) for (let i = 0; i < m.w; i++) { if (!m.bits[r * m.w + i]) continue; let e = i; while (e + 1 < m.w && m.bits[r * m.w + e + 1]) e++; out.push(K.box(x0 + i * c, x0 + (e + 1) * c, top - (r + 1) * c, top - r * c, Z - 0.07, Z, pale)); i = e; } };
+    set('RING', -5.22, 7.98); set('-2', 2.2, 7.98);
+    const hide = new THREE.Object3D(); let on = true; // the scene shows its own name anew before each picture, so this only has to take it away for the phone's
+    Object.defineProperty(hide, 'visible', { get: () => on, set(v) { on = v; if (!v) return; const own = hide.parent.children.filter((g) => g.isGroup && g.visible && g.children.some((m) => m.material?.emissive?.getHexString() === '4a4a4a')); if (own.length !== 1) throw new Error(`phone: ring-2 shows ${own.length} names`); own[0].visible = false; } });
+    return [...out, hide]; },
+},
+'ring-3': { // back and up from the landing, to the left: the lighthouse stands over its nameboard, the sea overhead fills the top, and more of the same basalt carries the row in front
+  cam: { ex: -5, eye: 5, ez: -3, f: 150, vx: 112, vy: 129 },
+  spots: [{ id: 'l1', px: [61, 209], floor: 0.36, w: 42, h: 32 }, { id: 'r1', px: [137, 209], floor: 0.36, w: 42, h: 32 }, { id: 'l2', px: [47, 253], floor: 0.35, w: 56, h: 36 }, { id: 'r2', px: [150, 253], floor: 0.35, w: 58, h: 36 }],
+  seats: { west: { px: [22, 209], floor: 0.36, yaw: 20, scale: 0.6 }, east: { px: [176, 209], floor: 0.36, yaw: -16, scale: 0.6 } },
+  dress: ({ K, PAL }) => { // on the honeycomb of ring-3.play.js, so that old and new columns never cut into each other: [x, top, z, half as wide, half as deep]
+    const h = K.hash2, tex = K.canvasTex(32, (x, y) => 0.8 + 0.2 * h(x >> 2, y >> 3)), rock = K.mat(PAL.band('rock'), '#7a7a7a', { map: tex, emissive: '#1a1a1a' }), top = K.mat(PAL.band('rock'), '#a8a8a8', { map: tex, emissive: '#444444' }), R = 0.36, DX = R * Math.sqrt(3), DZ = R * 1.5, LOW = -1.7, cells = new Map();
+    for (const [cx, y, cz, a, b] of [[-9.6, 0.36, 5.7, 1.5, 0.4], [-2.3, 0.36, 5.7, 1.4, 0.4], [-7.6, 0.35, 2.7, 1.1, 0.4], [-3.5, 0.35, 2.7, 1.1, 0.4]]) for (let j = Math.floor((cz - b - 1) / DZ); j <= (cz + b + 1) / DZ; j++) for (let i = Math.floor((cx - a - 1.5) / DX); i <= (cx + a + 1.5) / DX; i++) {
+      const x = (i + (j & 1) / 2) * DX, z = j * DZ, q = Math.max(Math.abs(x - cx) - a, Math.abs(z - cz) - b), e = q <= 0.3 ? 0 : q + 0.3 * h(i, j); if (e > 0.95) continue;
+      const u = e ? y - 0.15 - (y - LOW) * Math.min(0.85, e * (0.3 + 0.5 * h(i + 7, j + 13))) : y, k = i + ',' + j; if (!(cells.get(k)?.u >= u)) cells.set(k, { x, z, u }); }
+    return [...cells.values()].map(({ x, z, u }) => { const m = new THREE.Mesh(new THREE.CylinderGeometry(R, R, u - LOW, 6), [rock, top, top]); m.position.copy(K.V(x, (u + LOW) / 2, z)); return m; });
+  },
+},
 });
+// kept to compare, not shown (owner's coordinator, 2026-12-24): Ring −2 with the room's own two words, which set its width, so the dial is small. To see it: paintPhone(t, w, h, { view: P3PHONE.kept['ring-2 wide'] })
+window.P3PHONE.kept = { 'ring-2 wide': {
+  cam: { ex: 0, eye: 3.5, ez: 0, f: 97, vx: 95, vy: 122 },
+  spots: [{ id: 'l1', px: [42, 210], w: 52, h: 34 }, { id: 'r1', px: [148, 210], w: 48, h: 34 }, { id: 'l2', px: [44, 262], w: 60, h: 36, row: 'walk' }, { id: 'r2', px: [147, 258], w: 52, h: 36, row: 'walk' }],
+  seats: { dais: { px: [46, 160], floor: 0.66, yaw: 12, scale: 1.1 }, pool: { px: [146, 162], floor: 0.66, yaw: -6, scale: 1.7 } },
+  walk: { like: { id: 'like', px: [97, 262], w: 58, h: 38 }, lanes: [{ id: 'across', z: 2.6, start: 0.3 }] },
+} };
 }

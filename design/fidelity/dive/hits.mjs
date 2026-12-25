@@ -1,0 +1,7 @@
+// hits.mjs [phone]: at every layer, is each critter and prop the one you get at its own middle?
+import { open } from './cdp.mjs'; const phone = process.argv[2], wait = (ms) => new Promise((r) => setTimeout(r, ms)), B = await open('/dev/null', true);
+await B.send('Emulation.setDeviceMetricsOverride', phone ? { width: 390, height: 844, deviceScaleFactor: 2, mobile: true } : { width: 1440, height: 900, deviceScaleFactor: 1, mobile: false }); await B.send('Page.navigate', { url: 'http://localhost:5199/?world=3d&noviewer&load=0' });
+for (let i = 0; i < 300 && !(await B.ev('!!window.world3d?.loaded').catch(() => 0)); i++) await wait(100); await B.ev(`import('/src/game/manual.ts').then((m) => { window.EFC = m.entryForCast; })`);
+for (const d of [0, 3, 6, 10, 15, 22, 31, 42, 58, 91]) { await B.ev(`world3d.scene.setTarget(${d}, true); world3d.park(); 1`); await B.ev(`Promise.race([world3d.have(${d}, ${d}), new Promise((r) => setTimeout(r, 8000))]).then(() => 1)`); await wait(900);
+  console.log(d, await B.ev(`(() => { const w = world3d, id = w.stack[Math.floor(w.at)].id, seen = w.rooms.get(id)?.seen ?? []; let ok = 0; const no = []; for (const s of seen) { const h = w.hit(w.origin.x + s.x + s.w / 2, w.origin.y + s.y + s.h / 2); let e = ''; try { EFC(s.key, id); } catch (x) { e = ' THROWS ' + x.message; } if (h?.key === s.key && !e) ok++; else no.push(s.key + ' -> ' + h?.key + e); } return ok + ' of ' + seen.length + (no.length ? ': ' + no.join('; ') : ''); })()`)); }
+console.log('errors', B.errs.length, B.errs[0] ?? ''); await B.close(); process.exit();

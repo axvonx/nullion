@@ -1,4 +1,4 @@
-// The way down into kernel, picked by the owner 2026-12-24 (the ones not picked: unpicked/descents-eight.js). The kit and the units: ../descents.js
+// The way down into kernel, picked by the owner 2026-12-24 (the ones not picked: archive/dive-variants/descents-eight.js). The kit and the units: ../descents.js
 {
 const { K, THREE, hash2, tnoise, TAU, cl, sm, part, kit, run, X0, X1, pavement } = SP_WAYS_KIT;
 SP_ADD('kernel', { D: 2.4, vx: 140, vy: 96, f: 120, light: 0xffc880, soft: 0x8898c0, brick: ['brick', '#a8442f'], stone: ['concrete', '#8a9098'], earth: ['timber', '#5a3a1e'], iron: ['iron', '#7c8086'], dark: ['iron', '#3a3d42'], red: ['redlead', '#d0503a'], brass: ['brass', '#b88a40'], lamp: ['lamp', '#efdf91'], wood: ['timber', '#80522a'], water: ['dusk', '#334c8c'], hot: ['ember', '#c68b39'], bright: 6, haze: 5 }, {

@@ -1,4 +1,4 @@
-// The way down into drivers, picked by the owner 2026-12-24 (the ones not picked: unpicked/descents-eight.js). The kit and the units: ../descents.js
+// The way down into drivers, picked by the owner 2026-12-24 (the ones not picked: archive/dive-variants/descents-eight.js). The kit and the units: ../descents.js
 {
 const { K, THREE, hash2, tnoise, TAU, cl, sm, part, kit, run, X0, X1, pavement } = SP_WAYS_KIT;
 SP_ADD('drivers', { D: 2.4, vx: 150, vy: 66, f: 190, light: 0xffc070, soft: 0xd8c8a8, brick: ['stone', '#8a7a60'], stone: ['concrete', '#8a8478'], earth: ['rock', '#5c5548'], iron: ['steel', '#8a8880'], dark: ['belt', '#3a342c'], red: ['gear', '#a8742a'], brass: ['gear', '#d8a040'], lamp: ['glow', '#ffe0a0'], wood: ['plinth', '#6a6258'], hot: ['glow', '#ffc060'], bright: 3, haze: 8 }, {
