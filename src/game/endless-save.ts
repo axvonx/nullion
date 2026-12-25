@@ -1,9 +1,10 @@
 import { enforce } from '../core/enforce';
 import type { StackMode } from '../core/layers';
 import { rulesFor } from '../core/modes';
-import { isTierId, type TierId } from '../core/tiers';
+import { TIER_IDS, isTierId, type TierId } from '../core/tiers';
 import { ANY, InvalidRecord, type Codec, type Store } from '../storage';
 import { InvalidSaveError, type Game } from './game';
+import { recordRounds, roundsProblem, type RoundRecord } from './round-record';
 
 /**
  * The Endless run save and personal best. One run at a time: `nullion.endless.run` holds the run in progress (its
@@ -34,6 +35,8 @@ export interface RunResult {
   a?: true;
   /** Fast-travelled into the Void during the run (2026-12-16; absent otherwise and on older records). */
   j?: true;
+  /** Each round's prompt, answer and rejected guesses, in order (2026-12-25; absent on older records). */
+  r?: RoundRecord[];
 }
 
 interface RunsFile {
@@ -58,19 +61,31 @@ const RUNS_CODEC: Codec<RunsFile> = {
       if ('a' in r && r.a !== true) return bad('a bad run');
       if ('j' in r && r.j !== true) return bad('a bad run');
       for (const [k, n] of Object.entries(r.t)) if (!isTierId(k) || !count(n) || n === 0) return bad('a bad run');
+      if (r.r !== undefined) {
+        const why = roundsProblem(r.r);
+        if (why) return bad(why);
+        const tally = tallyOf(r.r.map((x) => x.t));
+        if (tally.m !== r.m || TIER_IDS.some((id) => tally.t[id] !== r.t![id])) return bad('its rounds do not match its answers');
+      }
     }
     return j as RunsFile;
   },
 };
 
-function resultOf(game: Game, now: number): RunResult {
-  const t: Partial<Record<TierId, number>> = {};
+/** Answers per tier (a tier with none is absent) and rounds without one. */
+function tallyOf(tiers: readonly (TierId | undefined)[]): Pick<RunResult, 't' | 'm'> {
+  const t: RunResult['t'] = {};
   let m = 0;
-  for (const r of game.rounds) {
-    if (r.locked) t[r.locked.entry.tier] = (t[r.locked.entry.tier] ?? 0) + 1;
+  for (const id of tiers) {
+    if (id) t[id] = (t[id] ?? 0) + 1;
     else m++;
   }
-  return { at: now, s: game.seed, d: game.depth, t, m, h: game.hearts, ...(game.aborted ? { a: true as const } : {}), ...(game.jumped ? { j: true as const } : {}) };
+  return { t, m };
+}
+
+function resultOf(game: Game, now: number): RunResult {
+  const { t, m } = tallyOf(game.rounds.map((r) => r.locked?.entry.tier));
+  return { at: now, s: game.seed, d: game.depth, t, m, h: game.hearts, ...(game.aborted ? { a: true as const } : {}), ...(game.jumped ? { j: true as const } : {}), r: recordRounds(game.rounds) };
 }
 
 /**

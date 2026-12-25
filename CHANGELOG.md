@@ -8,6 +8,8 @@ player-facing release notes, when they exist, live in `writing/`.
 
 ## Unreleased
 
+- Finished days and Endless runs keep each round's prompt, answer and rejected guesses, so achievements and old end cards can look back at them; days already played keep only their tiers. (minor)
+
 ## 0.30.1-alpha — 2026-12-25
 
 - The ways down between the daily's rooms take as long as they were made to again (2 to 4.4 s), so their detail and sound have room. (patch)
