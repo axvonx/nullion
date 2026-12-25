@@ -1401,12 +1401,24 @@ def drop_promoted_inbox(path: pathlib.Path) -> list[str]:
 def drop_claimed_aliases(cands: list[dict]) -> list[str]:
     """No two candidates may claim one key (the game's normalize of a name or alias): a duplicate key within a category
     is a data bug that fails the bank index. An alias equal to another candidate's NAME goes (the name wins); an alias
-    two candidates both carry stays with the first. Returns what was dropped, as "alias (of X, kept by Y)"."""
+    two candidates both carry stays with the first. Two different NAMES with one key (Windows 1.0 and Windows 10, which
+    stopped killed-by-microsoft on 2026-12-24): the later takes its first alias no other candidate holds as its name (Windows 1),
+    and without one it leaves `cands`. Returns what was dropped, as "alias (of X, kept by Y)"."""
     misses = load_module("misses", HERE / "misses.py")
     owner: dict[str, str] = {}
-    for c in cands:
-        owner.setdefault(misses.norm(c["name"]), c["name"])
     dropped = []
+    for c in list(cands):
+        old, k = c["name"], misses.norm(c["name"])
+        if k in owner:
+            taken = {misses.norm(n) for x in cands if x is not c for n in [x["name"], *x.get("aliases", [])]}
+            free = next((a for a in c.get("aliases", []) if misses.norm(a) and misses.norm(a) not in taken | {k}), None)
+            dropped.append(f"{old} (a name the game reads as {owner[k]}; {'now ' + free if free else 'left out'})")
+            if free is None:
+                cands.remove(c)
+                continue
+            c["name"], c["aliases"] = free, [a for a in c["aliases"] if a != free]
+            k = misses.norm(free)
+        owner[k] = c["name"]
     for c in cands:
         keep = []
         for a in c.get("aliases", []):

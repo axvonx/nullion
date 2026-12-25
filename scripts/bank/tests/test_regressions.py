@@ -3432,6 +3432,20 @@ class WommSheet(unittest.TestCase):
             AW.read_sheet(sheet.replace("(2):", "(3):"))
 
 
+class MergeNamesSharingAKey(unittest.TestCase):
+    """2026-12-24: killed-by-microsoft harvested Windows 1.0 and Windows 10. The game drops punctuation, so both are
+    "windows10"; only alias clashes were settled at merge, and the build stopped at its bank write."""
+
+    def test_the_later_name_takes_a_free_alias_or_leaves(self):
+        cands = [{"name": "Windows 10", "aliases": ["Win10"]}, {"name": "Windows 1.0", "aliases": ["Win 1.0", "Windows 1", "Windows 1.01"]},
+                 {"name": "Windows 1-0", "aliases": []}]
+        said = P.drop_claimed_aliases(cands)
+        self.assertEqual([c["name"] for c in cands], ["Windows 10", "Windows 1"])
+        self.assertEqual(cands[1]["aliases"], ["Windows 1.01"])
+        self.assertEqual(cands[0]["aliases"], ["Win10"])  # "Win 1.0" reads as win10, which stays Windows 10's
+        self.assertTrue(any("left out" in x for x in said), said)
+
+
 class TriageUnkeyable(unittest.TestCase):
     """2026-12-07: Sonnet accepted "::" (IPv6 unspecified address); the game's matcher keys it as empty, the bank write
     refused it, and well-known-ip-address lost its whole triage. Such a line stays in the Inbox, named in the report."""
