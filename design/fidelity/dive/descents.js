@@ -64,6 +64,7 @@ window.SP_STAGE = (scene, cam, pal) => {
   // the phone's upright shot looks through another lens (phone.js): the built part turns with it, its middle column under the cursor
   const phone = globalThis.SP_PHONE, key = ask.name + (phone ? ' phone' : ''), E = cam.projectionMatrix.elements, f = phone ? (E[5] * phone.h) / 2 : F.f, vx = phone ? (phone.w / 2) * (1 - E[8]) : F.vx, vy = phone ? (phone.h / 2) * (1 + E[9]) : F.vy, tall = phone ? phone.h : 170, mid = phone ? 150 + ((vx - phone.w / 2) * F.f) / f : F.vx;
   let s = S.get(key);
+  for (const o of S.values()) if (o !== s) o.root.removeFromParent(); else if (!o.root.parent) scene.add(o.root); // a window turned upright and back: a way that looks through the room for its roof must not find the other framing's set
   if (!s) { const root = new THREE.Group(), g = new THREE.Group(), k = F.D / F.f; root.position.copy(cam.position); if (phone) root.quaternion.copy(cam.quaternion); g.scale.setScalar(k); g.position.set(-mid * k, 0, -F.D); root.add(g); const c = kit(g, layer, pal); c.pal = pal; c.way = []; w.build(c, w);
     const lights = [0, 1, 2].map(() => { const l = new THREE.PointLight(F.light, 0, 4.2, 1.6); root.add(l); return l; }), soft = new THREE.PointLight(F.soft, 0, 9, 1.2); root.add(soft); scene.add(root); s = { root, c, lights, soft, k }; S.set(key, s); }
   const start = w.top + ((tall - vy) * F.f) / f, t = cl(ask.t), glide = 1 - (1 - t) ** 2.1, fall = start * (1 - (glide * (1 - w.ease) + sm(t) * w.ease));

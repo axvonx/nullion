@@ -1,0 +1,1 @@
+P3PHONE.views[`kernel-vfs`]={cam:{ex:0,eye:2.9,ez:-2.5,f:122,vx:93,vy:94},spots:[{id:`l1`,px:[30,214],w:48,h:31},{id:`r1`,px:[162,214],w:48,h:31},{id:`l2`,px:[26,260],w:46,h:36},{id:`r2`,px:[166,260],w:46,h:36}],seats:{left:{px:[35,166],yaw:12,scale:.78},right:{px:[156,166],yaw:-10,scale:.78}}};

@@ -1,7 +1,6 @@
 {
-  "wip": "wip.8f26eac727.js",
   "lib": "lib.74c579c897.js",
-  "ways": "descents.17c1a2b137.js",
+  "ways": "descents.01e652356c.js",
   "shell": "room.dd1967b3d6.html",
   "rooms": {
     "application": {
@@ -13,11 +12,11 @@
         "application/z4-3t"
       ],
       "parts": [
-        "start.ca58b3be83.js",
+        "start.45fab375c1.js",
         "application-1.f188b25e81.js",
         "phone.22d32a2a92.js",
         "application-3.09b97a4522.js",
-        "page.01ec56880b.js",
+        "page.d080f44b7c.js",
         "full.845c783017.js",
         "application-6.92100ff22b.js"
       ],
@@ -32,11 +31,11 @@
         "runtime/z4-3t"
       ],
       "parts": [
-        "start.ca58b3be83.js",
+        "start.45fab375c1.js",
         "runtime-1.e02f3f4b9b.js",
         "phone.22d32a2a92.js",
         "runtime-3.09b97a4522.js",
-        "page.01ec56880b.js",
+        "page.d080f44b7c.js",
         "full.845c783017.js",
         "runtime-6.1a56b85b68.js"
       ],
@@ -53,11 +52,11 @@
         "libraries/y-3t"
       ],
       "parts": [
-        "start.ca58b3be83.js",
+        "start.45fab375c1.js",
         "libraries-1.252d890cad.js",
         "phone.22d32a2a92.js",
         "libraries-3.09b97a4522.js",
-        "page.01ec56880b.js",
+        "page.d080f44b7c.js",
         "full.845c783017.js",
         "libraries-6.75fc7b4da4.js"
       ],
@@ -73,11 +72,11 @@
         "userspace/a3t"
       ],
       "parts": [
-        "start.ca58b3be83.js",
+        "start.45fab375c1.js",
         "userspace-1.d0af3f883d.js",
         "phone.22d32a2a92.js",
         "userspace-3.09b97a4522.js",
-        "page.01ec56880b.js",
+        "page.d080f44b7c.js",
         "full.845c783017.js",
         "userspace-6.b7065ce13b.js"
       ],
@@ -94,11 +93,11 @@
         "kernel/z6-3t"
       ],
       "parts": [
-        "start.ca58b3be83.js",
+        "start.45fab375c1.js",
         "kernel-1.8e2fc5b74a.js",
         "phone.22d32a2a92.js",
         "kernel-3.09b97a4522.js",
-        "page.01ec56880b.js",
+        "page.d080f44b7c.js",
         "full.845c783017.js",
         "kernel-6.ad564a8ec6.js"
       ],
@@ -113,11 +112,11 @@
         "drivers/z5-3t"
       ],
       "parts": [
-        "start.ca58b3be83.js",
+        "start.45fab375c1.js",
         "drivers-1.0dc6f2c806.js",
         "phone.22d32a2a92.js",
         "drivers-3.09b97a4522.js",
-        "page.01ec56880b.js",
+        "page.d080f44b7c.js",
         "full.845c783017.js",
         "drivers-6.86ccdf8647.js"
       ],
@@ -133,11 +132,11 @@
         "firmware/a3t"
       ],
       "parts": [
-        "start.ca58b3be83.js",
+        "start.45fab375c1.js",
         "firmware-1.98de613ed5.js",
         "phone.22d32a2a92.js",
         "firmware-3.09b97a4522.js",
-        "page.01ec56880b.js",
+        "page.d080f44b7c.js",
         "full.845c783017.js",
         "firmware-6.928254946a.js"
       ],
@@ -151,11 +150,11 @@
         "ring-1/z3t"
       ],
       "parts": [
-        "start.ca58b3be83.js",
+        "start.45fab375c1.js",
         "ring-1-1.e8fedcdc79.js",
         "phone.22d32a2a92.js",
         "ring-1-3.09b97a4522.js",
-        "page.01ec56880b.js",
+        "page.d080f44b7c.js",
         "full.845c783017.js",
         "ring-1-6.b764eb4df6.js"
       ],
@@ -171,11 +170,11 @@
         "ring-2/a3t"
       ],
       "parts": [
-        "start.ca58b3be83.js",
+        "start.45fab375c1.js",
         "ring-2-1.b31e132110.js",
         "phone.22d32a2a92.js",
         "ring-2-3.09b97a4522.js",
-        "page.01ec56880b.js",
+        "page.d080f44b7c.js",
         "full.845c783017.js",
         "ring-2-6.1020dcf583.js"
       ],
@@ -190,11 +189,11 @@
         "ring-3/z6-3t"
       ],
       "parts": [
-        "start.ca58b3be83.js",
+        "start.45fab375c1.js",
         "ring-3-1.ada1934b42.js",
         "phone.22d32a2a92.js",
         "ring-3-3.09b97a4522.js",
-        "page.01ec56880b.js",
+        "page.d080f44b7c.js",
         "full.845c783017.js",
         "ring-3-6.214a346269.js"
       ],
@@ -211,13 +210,14 @@
         "internet/y3t"
       ],
       "parts": [
-        "start.20da3a35b4.js",
+        "start.45fab375c1.js",
         "internet-1.7eec576e5d.js",
         "phone.22d32a2a92.js",
-        "internet-3.09b97a4522.js",
-        "page.01ec56880b.js",
+        "internet-phone.18b9fcff23.js",
+        "internet-4.09b97a4522.js",
+        "page.d080f44b7c.js",
         "full.845c783017.js",
-        "internet-6.31ab8f388f.js"
+        "internet-7.31ab8f388f.js"
       ],
       "way": null
     },
@@ -230,13 +230,14 @@
         "browser/y3t"
       ],
       "parts": [
-        "start.20da3a35b4.js",
+        "start.45fab375c1.js",
         "browser-1.4d76d17eaf.js",
         "phone.22d32a2a92.js",
-        "browser-3.09b97a4522.js",
-        "page.01ec56880b.js",
+        "browser-phone.9d2afe5d5b.js",
+        "browser-4.09b97a4522.js",
+        "page.d080f44b7c.js",
         "full.845c783017.js",
-        "browser-6.6d19628a32.js"
+        "browser-7.6d19628a32.js"
       ],
       "way": "way-browser.d7a6d63cfa.js"
     },
@@ -249,13 +250,14 @@
         "bytecode/y3t"
       ],
       "parts": [
-        "start.20da3a35b4.js",
+        "start.45fab375c1.js",
         "bytecode-1.6082a805ad.js",
         "phone.22d32a2a92.js",
-        "bytecode-3.09b97a4522.js",
-        "page.01ec56880b.js",
+        "bytecode-phone.b15e5c4368.js",
+        "bytecode-4.09b97a4522.js",
+        "page.d080f44b7c.js",
         "full.845c783017.js",
-        "bytecode-6.7595eb2b6e.js"
+        "bytecode-7.7595eb2b6e.js"
       ],
       "way": "way-bytecode.053d09aec8.js"
     },
@@ -269,13 +271,14 @@
         "jit/y3t"
       ],
       "parts": [
-        "start.20da3a35b4.js",
+        "start.45fab375c1.js",
         "jit-1.713ba0cdc4.js",
         "phone.22d32a2a92.js",
-        "jit-3.09b97a4522.js",
-        "page.01ec56880b.js",
+        "jit-phone.504068a41b.js",
+        "jit-4.09b97a4522.js",
+        "page.d080f44b7c.js",
         "full.845c783017.js",
-        "jit-6.e8c9597ec0.js"
+        "jit-7.e8c9597ec0.js"
       ],
       "way": "way-jit.114b6f6e49.js"
     },
@@ -289,13 +292,14 @@
         "linker/z6-3t"
       ],
       "parts": [
-        "start.20da3a35b4.js",
+        "start.45fab375c1.js",
         "linker-1.7523d06d83.js",
         "phone.22d32a2a92.js",
-        "linker-3.09b97a4522.js",
-        "page.01ec56880b.js",
+        "linker-phone.636b54248a.js",
+        "linker-4.09b97a4522.js",
+        "page.d080f44b7c.js",
         "full.845c783017.js",
-        "linker-6.30d6d096ee.js"
+        "linker-7.30d6d096ee.js"
       ],
       "way": "way-linker.45ecf6fd39.js"
     },
@@ -307,13 +311,14 @@
         "kernel-entry/z3t"
       ],
       "parts": [
-        "start.20da3a35b4.js",
+        "start.45fab375c1.js",
         "kernel-entry-1.8d59893deb.js",
         "phone.22d32a2a92.js",
-        "kernel-entry-3.09b97a4522.js",
-        "page.01ec56880b.js",
+        "kernel-entry-phone.ab110e4a7a.js",
+        "kernel-entry-4.09b97a4522.js",
+        "page.d080f44b7c.js",
         "full.845c783017.js",
-        "kernel-entry-6.8406b86a73.js"
+        "kernel-entry-7.8406b86a73.js"
       ],
       "way": "way-kernel-entry.7689078e7f.js"
     },
@@ -327,13 +332,14 @@
         "kernel-vfs/z4-3t"
       ],
       "parts": [
-        "start.20da3a35b4.js",
+        "start.45fab375c1.js",
         "kernel-vfs-1.754ab5e6f5.js",
         "phone.22d32a2a92.js",
-        "kernel-vfs-3.09b97a4522.js",
-        "page.01ec56880b.js",
+        "kernel-vfs-phone.17c585ea3e.js",
+        "kernel-vfs-4.09b97a4522.js",
+        "page.d080f44b7c.js",
         "full.845c783017.js",
-        "kernel-vfs-6.56b8d745d3.js"
+        "kernel-vfs-7.56b8d745d3.js"
       ],
       "way": "way-kernel-vfs.f918e49ad0.js"
     },
@@ -346,13 +352,14 @@
         "kernel-mm/z3t"
       ],
       "parts": [
-        "start.20da3a35b4.js",
-        "kernel-mm-1.243faef2d8.js",
+        "start.45fab375c1.js",
+        "kernel-mm-1.8488ada634.js",
         "phone.22d32a2a92.js",
-        "kernel-mm-3.09b97a4522.js",
-        "page.01ec56880b.js",
+        "kernel-mm-phone.b1407ddd65.js",
+        "kernel-mm-4.09b97a4522.js",
+        "page.d080f44b7c.js",
         "full.845c783017.js",
-        "kernel-mm-6.3eadb813c5.js"
+        "kernel-mm-7.3eadb813c5.js"
       ],
       "way": "way-kernel-mm.3846ca99a6.js"
     },
@@ -365,13 +372,14 @@
         "kernel-block/z4-3t"
       ],
       "parts": [
-        "start.20da3a35b4.js",
+        "start.45fab375c1.js",
         "kernel-block-1.7962f70378.js",
         "phone.22d32a2a92.js",
-        "kernel-block-3.09b97a4522.js",
-        "page.01ec56880b.js",
+        "kernel-block-phone.4f8947fffb.js",
+        "kernel-block-4.09b97a4522.js",
+        "page.d080f44b7c.js",
         "full.845c783017.js",
-        "kernel-block-6.c21d98e613.js"
+        "kernel-block-7.c21d98e613.js"
       ],
       "way": "way-kernel-block.7cf6a4541c.js"
     },
@@ -384,13 +392,14 @@
         "kernel-sched/z3t"
       ],
       "parts": [
-        "start.20da3a35b4.js",
+        "start.45fab375c1.js",
         "kernel-sched-1.9432f59b19.js",
         "phone.22d32a2a92.js",
-        "kernel-sched-3.09b97a4522.js",
-        "page.01ec56880b.js",
+        "kernel-sched-phone.8cc3198123.js",
+        "kernel-sched-4.09b97a4522.js",
+        "page.d080f44b7c.js",
         "full.845c783017.js",
-        "kernel-sched-6.523aade5e7.js"
+        "kernel-sched-7.523aade5e7.js"
       ],
       "way": "way-kernel-sched.bcd3ec0bcf.js"
     },
@@ -403,13 +412,14 @@
         "kernel-arch/z5-3t"
       ],
       "parts": [
-        "start.20da3a35b4.js",
+        "start.45fab375c1.js",
         "kernel-arch-1.64a49d5686.js",
         "phone.22d32a2a92.js",
-        "kernel-arch-3.09b97a4522.js",
-        "page.01ec56880b.js",
+        "kernel-arch-phone.a7640f9e1e.js",
+        "kernel-arch-4.09b97a4522.js",
+        "page.d080f44b7c.js",
         "full.845c783017.js",
-        "kernel-arch-6.130c61272c.js"
+        "kernel-arch-7.130c61272c.js"
       ],
       "way": "way-kernel-arch.df8571f5d0.js"
     },
@@ -422,13 +432,14 @@
         "bus-fabric/d3t"
       ],
       "parts": [
-        "start.20da3a35b4.js",
+        "start.45fab375c1.js",
         "bus-fabric-1.b0e118d472.js",
         "phone.22d32a2a92.js",
-        "bus-fabric-3.09b97a4522.js",
-        "page.01ec56880b.js",
+        "bus-fabric-phone.740d6c4d25.js",
+        "bus-fabric-4.09b97a4522.js",
+        "page.d080f44b7c.js",
         "full.845c783017.js",
-        "bus-fabric-6.c413ffcf85.js"
+        "bus-fabric-7.c413ffcf85.js"
       ],
       "way": "way-bus-fabric.05a69dbbc4.js"
     },
@@ -440,13 +451,14 @@
         "vmm/z4-3t"
       ],
       "parts": [
-        "start.20da3a35b4.js",
+        "start.45fab375c1.js",
         "vmm-1.7cee1a8111.js",
         "phone.22d32a2a92.js",
-        "vmm-3.09b97a4522.js",
-        "page.01ec56880b.js",
+        "vmm-phone.8cb4cf20b8.js",
+        "vmm-4.09b97a4522.js",
+        "page.d080f44b7c.js",
         "full.845c783017.js",
-        "vmm-6.98211c63d7.js"
+        "vmm-7.98211c63d7.js"
       ],
       "way": "way-vmm.7838174f69.js"
     },
@@ -458,13 +470,14 @@
         "ept/z5-3t"
       ],
       "parts": [
-        "start.20da3a35b4.js",
-        "ept-1.59a99f071c.js",
+        "start.45fab375c1.js",
+        "ept-1.dcd24dc382.js",
         "phone.22d32a2a92.js",
-        "ept-3.09b97a4522.js",
-        "page.01ec56880b.js",
+        "ept-phone.8b72f1a07c.js",
+        "ept-4.09b97a4522.js",
+        "page.d080f44b7c.js",
         "full.845c783017.js",
-        "ept-6.ecc1340c62.js"
+        "ept-7.ecc1340c62.js"
       ],
       "way": "way-ept.22cfdca6ab.js"
     },
@@ -476,13 +489,14 @@
         "smram/z3t"
       ],
       "parts": [
-        "start.20da3a35b4.js",
+        "start.45fab375c1.js",
         "smram-1.358b529ebc.js",
         "phone.22d32a2a92.js",
-        "smram-3.09b97a4522.js",
-        "page.01ec56880b.js",
+        "smram-phone.aa83dfbf5b.js",
+        "smram-4.09b97a4522.js",
+        "page.d080f44b7c.js",
         "full.845c783017.js",
-        "smram-6.811a758417.js"
+        "smram-7.811a758417.js"
       ],
       "way": "way-smram.c6b07282d4.js"
     },
@@ -495,13 +509,14 @@
         "me-minix-user/z5-3t"
       ],
       "parts": [
-        "start.20da3a35b4.js",
+        "start.45fab375c1.js",
         "me-minix-user-1.62fb15a4f6.js",
         "phone.22d32a2a92.js",
-        "me-minix-user-3.09b97a4522.js",
-        "page.01ec56880b.js",
+        "me-minix-user-phone.3c4182deea.js",
+        "me-minix-user-4.09b97a4522.js",
+        "page.d080f44b7c.js",
         "full.845c783017.js",
-        "me-minix-user-6.a07db4ca13.js"
+        "me-minix-user-7.a07db4ca13.js"
       ],
       "way": "way-me-minix-user.2127c3518a.js"
     },
@@ -515,13 +530,14 @@
         "me-minix-kern/z6-3t"
       ],
       "parts": [
-        "start.20da3a35b4.js",
-        "me-minix-kern-1.385d838383.js",
+        "start.45fab375c1.js",
+        "me-minix-kern-1.56d1bca12e.js",
         "phone.22d32a2a92.js",
-        "me-minix-kern-3.09b97a4522.js",
-        "page.01ec56880b.js",
+        "me-minix-kern-phone.6a12024c95.js",
+        "me-minix-kern-4.09b97a4522.js",
+        "page.d080f44b7c.js",
         "full.845c783017.js",
-        "me-minix-kern-6.d47f992840.js"
+        "me-minix-kern-7.d47f992840.js"
       ],
       "way": "way-me-minix-kern.d247ae3e29.js"
     },
@@ -534,13 +550,14 @@
         "microcode/z4-3t"
       ],
       "parts": [
-        "start.20da3a35b4.js",
+        "start.45fab375c1.js",
         "microcode-1.ad9ec07d56.js",
         "phone.22d32a2a92.js",
-        "microcode-3.09b97a4522.js",
-        "page.01ec56880b.js",
+        "microcode-phone.c56eed3ec6.js",
+        "microcode-4.09b97a4522.js",
+        "page.d080f44b7c.js",
         "full.845c783017.js",
-        "microcode-6.aa99b89233.js"
+        "microcode-7.aa99b89233.js"
       ],
       "way": "way-microcode.88e2ee433f.js"
     },
@@ -552,13 +569,14 @@
         "uarch/z6-3t"
       ],
       "parts": [
-        "start.20da3a35b4.js",
-        "uarch-1.ea53ac9f38.js",
+        "start.45fab375c1.js",
+        "uarch-1.3f8ba887c9.js",
         "phone.22d32a2a92.js",
-        "uarch-3.09b97a4522.js",
-        "page.01ec56880b.js",
+        "uarch-phone.7b906f9197.js",
+        "uarch-4.09b97a4522.js",
+        "page.d080f44b7c.js",
         "full.845c783017.js",
-        "uarch-6.f9bfda8c3a.js"
+        "uarch-7.f9bfda8c3a.js"
       ],
       "way": "way-uarch.bd8387bad9.js"
     },
@@ -572,13 +590,14 @@
         "rtl/z3t"
       ],
       "parts": [
-        "start.20da3a35b4.js",
-        "rtl-1.58b6d09594.js",
+        "start.45fab375c1.js",
+        "rtl-1.1b937724b9.js",
         "phone.22d32a2a92.js",
-        "rtl-3.09b97a4522.js",
-        "page.01ec56880b.js",
+        "rtl-phone.b6ee747bbd.js",
+        "rtl-4.09b97a4522.js",
+        "page.d080f44b7c.js",
         "full.845c783017.js",
-        "rtl-6.a619e8f1df.js"
+        "rtl-7.a619e8f1df.js"
       ],
       "way": "way-rtl.71f8bc62a7.js"
     },
@@ -592,13 +611,14 @@
         "cmos/z3t"
       ],
       "parts": [
-        "start.20da3a35b4.js",
+        "start.45fab375c1.js",
         "cmos-1.1607bbdd1a.js",
         "phone.22d32a2a92.js",
-        "cmos-3.09b97a4522.js",
-        "page.01ec56880b.js",
+        "cmos-phone.ea2ab949ed.js",
+        "cmos-4.09b97a4522.js",
+        "page.d080f44b7c.js",
         "full.845c783017.js",
-        "cmos-6.c643be65c1.js"
+        "cmos-7.c643be65c1.js"
       ],
       "way": "way-cmos.7df75ec53d.js"
     },
@@ -611,13 +631,14 @@
         "litho/z5-3t"
       ],
       "parts": [
-        "start.20da3a35b4.js",
+        "start.45fab375c1.js",
         "litho-1.cadaf9cef8.js",
         "phone.22d32a2a92.js",
-        "litho-3.09b97a4522.js",
-        "page.01ec56880b.js",
+        "litho-phone.5822264511.js",
+        "litho-4.09b97a4522.js",
+        "page.d080f44b7c.js",
         "full.845c783017.js",
-        "litho-6.4f92b97dcf.js"
+        "litho-7.4f92b97dcf.js"
       ],
       "way": "way-litho.5a49033a1c.js"
     },
@@ -630,13 +651,14 @@
         "bandgap/y3t"
       ],
       "parts": [
-        "start.20da3a35b4.js",
+        "start.45fab375c1.js",
         "bandgap-1.17e8f9638e.js",
         "phone.22d32a2a92.js",
-        "bandgap-3.09b97a4522.js",
-        "page.01ec56880b.js",
+        "bandgap-phone.732e6bb8d8.js",
+        "bandgap-4.09b97a4522.js",
+        "page.d080f44b7c.js",
         "full.845c783017.js",
-        "bandgap-6.756631fbb6.js"
+        "bandgap-7.756631fbb6.js"
       ],
       "way": "way-bandgap.c53ae23f13.js"
     },
@@ -653,13 +675,14 @@
         "landauer/z6-3t"
       ],
       "parts": [
-        "start.20da3a35b4.js",
-        "landauer-1.d1f1615612.js",
+        "start.45fab375c1.js",
+        "landauer-1.442fa6c76f.js",
         "phone.22d32a2a92.js",
-        "landauer-3.09b97a4522.js",
-        "page.01ec56880b.js",
+        "landauer-phone.65e8f91194.js",
+        "landauer-4.09b97a4522.js",
+        "page.d080f44b7c.js",
         "full.845c783017.js",
-        "landauer-6.2aa3dc5383.js"
+        "landauer-7.2aa3dc5383.js"
       ],
       "way": "way-landauer.f0536d2497.js"
     }
@@ -706,16 +729,16 @@
       "phone": "still-ring-3-phone.0b86f2e767.webp"
     },
     "me-minix-kern": {
-      "wide": "still-me-minix-kern-wide.c379be2d34.webp",
-      "phone": "still-me-minix-kern-phone.7645e7546f.webp"
+      "wide": "still-me-minix-kern-wide.58cd1b4057.webp",
+      "phone": "still-me-minix-kern-phone.29f9cdee33.webp"
     },
     "kernel-block": {
       "wide": "still-kernel-block-wide.b7177e68df.webp",
-      "phone": "still-kernel-block-phone.930cd670bc.webp"
+      "phone": "still-kernel-block-phone.e5033d64bd.webp"
     },
     "internet": {
       "wide": "still-internet-wide.d4bf9d6573.webp",
-      "phone": "still-internet-phone.07993bf99f.webp"
+      "phone": "still-internet-phone.805f5b647a.webp"
     },
     "microcode": {
       "wide": "still-microcode-wide.041f864666.webp",
@@ -723,7 +746,7 @@
     },
     "kernel-sched": {
       "wide": "still-kernel-sched-wide.423bcf7d82.webp",
-      "phone": "still-kernel-sched-phone.4765dc1573.webp"
+      "phone": "still-kernel-sched-phone.6ac1d26fb0.webp"
     },
     "browser": {
       "wide": "still-browser-wide.cc9bb0177b.webp",
@@ -734,8 +757,8 @@
       "phone": "still-uarch-phone.b61b18dfd9.webp"
     },
     "kernel-arch": {
-      "wide": "still-kernel-arch-wide.d78e21c3b2.webp",
-      "phone": "still-kernel-arch-phone.8a6bcc72d1.webp"
+      "wide": "still-kernel-arch-wide.4045da9066.webp",
+      "phone": "still-kernel-arch-phone.a19125eb3e.webp"
     },
     "bytecode": {
       "wide": "still-bytecode-wide.4f41d330cd.webp",
@@ -743,10 +766,10 @@
     },
     "bus-fabric": {
       "wide": "still-bus-fabric-wide.c05e9b1830.webp",
-      "phone": "still-bus-fabric-phone.02fe80df4c.webp"
+      "phone": "still-bus-fabric-phone.cd3bba4951.webp"
     },
     "cmos": {
-      "wide": "still-cmos-wide.2db00be96c.webp",
+      "wide": "still-cmos-wide.1935df4775.webp",
       "phone": "still-cmos-phone.2d55165519.webp"
     },
     "vmm": {
@@ -770,7 +793,7 @@
       "phone": "still-bandgap-phone.60d86de4d7.webp"
     },
     "smram": {
-      "wide": "still-smram-wide.3c4885ef49.webp",
+      "wide": "still-smram-wide.0c03756876.webp",
       "phone": "still-smram-phone.e56a9b95b6.webp"
     },
     "landauer": {
@@ -787,11 +810,19 @@
     },
     "kernel-vfs": {
       "wide": "still-kernel-vfs-wide.9436677ead.webp",
-      "phone": "still-kernel-vfs-phone.4ffc164dd4.webp"
+      "phone": "still-kernel-vfs-phone.ba221f17ff.webp"
     },
     "kernel-mm": {
-      "wide": "still-kernel-mm-wide.fbd44ee4a8.webp",
-      "phone": "still-kernel-mm-phone.cb16ed0010.webp"
+      "wide": "still-kernel-mm-wide.04c2201e65.webp",
+      "phone": "still-kernel-mm-phone.1dc0ef9fc5.webp"
+    },
+    "ept": {
+      "wide": "still-ept-wide.67292b0d4c.webp",
+      "phone": "still-ept-phone.1c8d0577ad.webp"
+    },
+    "rtl": {
+      "wide": "still-rtl-wide.f2c5c554c6.webp",
+      "phone": "still-rtl-phone.0d721e864c.webp"
     }
   }
 }

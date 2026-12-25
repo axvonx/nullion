@@ -266,7 +266,7 @@ function makeRenderer(id) {
     /** The props page's scene at a finer size (T3's scale or SP_PHONE, set by the caller), without the game-size frame: nothing drawn in the engine is seen under it.
      * later: do not wait for the graphics chip. Returns { ready(), finish() -> T3.lastHi() }, its `lo` and `md` set when the scene painted on its frame afterwards. */
     /** Build what this picture needs and hand its shaders to the driver; nothing is drawn. */
-    prime(P, t, upTo) { tune(); const fl = STAGE.p3.flags, ex = sc.render(F, fl, P, t); T3.compile(() => sc.postSnap.call(sc, { width: W, height: H, data: new Uint8ClampedArray(W * H * 4) }, fl, P, t, ex, sc), upTo); },
+    prime(P, t, upTo) { tune(); RID = RC.ids; const fl = STAGE.p3.flags, ex = sc.render(F, fl, P, t); T3.compile(() => sc.postSnap.call(sc, { width: W, height: H, data: new Uint8ClampedArray(W * H * 4) }, fl, P, t, ex, sc), upTo); },
     fine(P, t, later, mats) {
       tune();
       if (!id.endsWith('3t') || sc.post) throw new Error(`${id}: a finer frame is for a three.js scene`);
@@ -765,7 +765,7 @@ function layerSection(host, layer, ids) {
   /** What the next picture's finish is on the chip, or null: it is finished here. */
   function chipFinish(r, pal, G, v, rim, outline, w, h, gs, gw, gh, later) {
     const C = r[pal], plain = gradePlain(G); if (window.SP_CHIP === false || r.paints || !C?.arr.length || (pal === 'hiPal' && r.hiW !== w) || (pal === 'phPal' && C.w !== w)) return null;
-    for (const [k, f] of Object.entries(G.fx)) if (!CHIP_FX.includes(k) || f.over || (f.region && f.region.mode !== 'all')) return null;
+    for (const [k, f] of Object.entries(G.fx)) if (!CHIP_FX.includes(k) || (f.region && f.region.mode !== 'all' && !(k === 'bloom' && f.region.mode === 'mat' && !f.region.soft))) return null;
     if (!G.keep || G.adj.dim !== 0) return null;
     C.lut ??= T3.paletteLut(); if (!C.lut.grow(C.arr, CHIP_MS) && !C.known) return null; C.known = true;
     gradeSize(w, h, gs); let fx; try { fx = sizedFx(G.fx); } finally { gradeSize(W, H); }
@@ -785,7 +785,7 @@ function layerSection(host, layer, ids) {
   function hiJob(t, w, o, later) {
     if (st.stage !== 'p3') throw new Error(`${st.id}: fullscreen draws the props page only`);
     const r = R[st.id], shot = st.shot, G0 = gradeFor(layer, st.id), G = { ...G0, adj: { ...G0.adj, dim: 0 } }, v = visFor(layer), rim = rimFor(layer), mats = Object.values(G.fx).some((f) => f.region?.mode === 'mat');
-    const chip = chipFinish(r, 'hiPal', G, v, rim, o.outline, w, pxHeight(w), w / W, W, H, later); let job; T3.setScale(w / W); T3.setFinish(chip); try { job = r.fine(r.sc.thumbs[shot], t, later, mats); } finally { T3.setScale(1); T3.setFinish(null); }
+    const chip = chipFinish(r, 'hiPal', G, v, rim, o.outline, w, pxHeight(w), w / W, W, H, later); let job; T3.setScale(w / W); T3.setFinish(chip); try { job = r.fine(r.sc.thumbs[shot], t, later, mats && !chip); } finally { T3.setScale(1); T3.setFinish(null); }
     const moment = P3FX.now(layer), gone = window.SP_GONE;
     return { ready: job.ready, finish() {
       const hi = job.finish(); if (!hi || hi.w !== w) throw new Error(`${st.id}: asked for a ${w}-wide frame, got ${hi?.w}`);

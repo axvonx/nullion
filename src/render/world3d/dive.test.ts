@@ -38,7 +38,7 @@ describe('the packed rooms', () => {
       const { parts } = rooms.rooms[id as keyof typeof rooms.rooms];
       const own = parts.find((f) => f.startsWith(`${id}-phone.`));
       const code = readFileSync(`public/world/${own ?? parts.find((f) => f.startsWith('phone.'))}`, 'utf8');
-      expect(new RegExp(own ? `views(\\.${id}|\\[["']${id}["']\\])\\s*=` : `["']?${id}["']?:\\{cam:`).test(code), id).toBe(true);
+      expect(new RegExp(own ? `views(\\.${id}|\\[["'\`]${id}["'\`]\\])\\s*=` : `["']?${id}["']?:\\{cam:`).test(code), id).toBe(true);
     }
   });
   it("has a Landauer room that says where its hole is and wakes it for the finale (pack.mjs, after a change to its scene)", () => {
