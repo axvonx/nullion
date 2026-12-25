@@ -224,6 +224,7 @@ id: smart-home · domain: everyday-computing · status: approved
 
 ## Bit Flip
 - Revolv
+  note: Nest bought the company in 2014, then shut down its servers in May 2016, turning every hub customers had paid for into a paperweight.
 
 ## Inbox
 - Legrand (suggested: race)

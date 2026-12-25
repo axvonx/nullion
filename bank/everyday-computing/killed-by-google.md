@@ -178,6 +178,7 @@ id: killed-by-google · domain: everyday-computing · status: approved
 
 ## Bit Flip
 - GOOG-411 | Google Voice Local Search | Voice Local Search
+  note: Free directory assistance from 2007 to 2010, with a catch Marissa Mayer said aloud: Google wanted callers' voices to train its speech recognition.
 
 ## Inbox
 - Blogger Web Comments (suggested: heisenbug)

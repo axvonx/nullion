@@ -211,3 +211,4 @@ id: audio-format · domain: everyday-computing · status: approved
 
 ## Bit Flip
 - QOA | Quite OK Audio
+  note: Dominic Szablewski followed his QOI image format with this 2023 lossy audio codec, the Quite OK Audio format, which fits in one small C header.

@@ -294,6 +294,7 @@ id: cpp-stdlib-name · domain: languages-tools · status: approved
 
 ## Bit Flip
 - valarray
+  note: Built for number crunching, then orphaned: its proposers left the committee long before C++98 was finished, and nobody checked that the final spec worked.
 
 ## Inbox
 - u8string (suggested: race)

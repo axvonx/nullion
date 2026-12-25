@@ -122,3 +122,4 @@ id: music-streaming-service · domain: everyday-computing · status: approved
 
 ## Bit Flip
 - Murfie
+  note: Customers mailed in their CDs, and Murfie warehoused the discs, streamed the rips back to them and let them trade the physical copies online.

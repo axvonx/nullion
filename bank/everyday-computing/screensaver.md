@@ -127,6 +127,7 @@ id: screensaver · domain: everyday-computing · status: approved
 
 ## Bit Flip
 - Lament
+  note: An XScreenSaver hack that animates the Lament Configuration, the puzzle box from Hellraiser, solving itself while you are away from your desk.
 
 ## Inbox
 - Dumpster Fire (suggested: heisenbug)

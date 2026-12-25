@@ -24,6 +24,7 @@ id: game-company · domain: everyday-computing · status: approved
 
 ## Works on my machine
 - Ion Storm
+  note: You're here for the Daikatana ad. The Austin office would like it noted that they made Deus Ex.
 
 ## Null pointer exception
 - Ubisoft | Ubisoft Entertainment | Ubi (auto)
@@ -1399,6 +1400,7 @@ id: game-company · domain: everyday-computing · status: approved
 
 ## Bit Flip
 - Ultimate Play the Game | Ultimate
+  note: Tim and Chris Stamper made Jetpac and Knight Lore under this name, then went on to found Rare, the studio behind Donkey Kong Country and GoldenEye 007.
 
 ## Inbox
 - Bergsala (suggested: heisenbug)

@@ -203,6 +203,7 @@ id: java-exception · domain: languages-tools · status: approved
 
 ## Bit Flip
 - ThreadDeath
+  note: Thread.stop() killed threads by throwing this inside them, wherever they were, locks and all. Deprecated since Java 1.2; since JDK 20 stop() just throws UnsupportedOperationException.
 
 ## Inbox
 - IdentityException (suggested: heisenbug)

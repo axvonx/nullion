@@ -108,6 +108,7 @@ id: wearable · domain: everyday-computing · status: approved
 
 ## Bit Flip
 - IBM WatchPad | WatchPad
+  note: IBM Research showed off a wristwatch running Linux in 2000, then teamed up with Citizen on the WatchPad 1.5, well over a decade before the Apple Watch.
 
 ## Inbox
 - Casio Pro Trek (suggested: race)

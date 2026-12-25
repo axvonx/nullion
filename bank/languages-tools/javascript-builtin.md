@@ -334,3 +334,4 @@ id: javascript-builtin · domain: languages-tools · status: approved
 
 ## Bit Flip
 - blink | String.prototype.blink
+  note: ECMAScript still specifies a string method that wraps text in Netscape's <blink> tag, years after Firefox 23 stopped blinking in 2013.

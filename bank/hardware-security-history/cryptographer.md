@@ -343,6 +343,7 @@ id: cryptographer · domain: hardware-security-history · status: approved
 
 ## Bit Flip
 - Giovan Battista Bellaso | Bellaso
+  note: He published the repeating-key cipher in 1553; the 19th century credited it to Blaise de Vigenère, and the wrong name stuck.
 
 ## Inbox
 - Helen Nibouar (suggested: heisenbug)

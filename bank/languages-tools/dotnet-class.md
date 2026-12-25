@@ -345,6 +345,7 @@ id: dotnet-class · domain: languages-tools · status: approved
 
 ## Bit Flip
 - TypedReference
+  note: Behind it lurk C# keywords Microsoft's compiler accepts but the language spec never mentions: __makeref, __reftype and __refvalue.
 
 ## Inbox
 - PipeReader (suggested: race)

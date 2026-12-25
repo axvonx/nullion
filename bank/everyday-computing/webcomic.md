@@ -304,6 +304,7 @@ id: webcomic · domain: everyday-computing · status: approved
 
 ## Bit Flip
 - Doctor Fun
+  note: David Farley put his single-panel gag cartoon on the web in September 1993, and it is widely cited as the first comic published there.
 
 ## Inbox
 - Help Desk (suggested: heisenbug)

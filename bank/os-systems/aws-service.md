@@ -250,6 +250,7 @@ id: aws-service · domain: os-systems · status: approved
 
 ## Bit Flip
 - Snowmobile | AWS Snowmobile
+  note: AWS drove a truck onstage at re:Invent 2016 to launch it: a 45-foot shipping container that hauled up to 100 PB of your data to the cloud by road.
 
 ## Inbox
 - Application Insights | CloudWatch Application Insights (suggested: heisenbug)

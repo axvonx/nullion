@@ -82,3 +82,4 @@ id: apple-framework · domain: languages-tools · status: approved
 
 ## Bit Flip
 - iAd
+  note: Steve Jobs unveiled it in 2010 to make mobile ads people would actually want; Apple closed the iAd App Network in 2016.

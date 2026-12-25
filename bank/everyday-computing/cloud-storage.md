@@ -98,6 +98,7 @@ id: cloud-storage · domain: everyday-computing · status: approved
 
 ## Bit Flip
 - Bitcasa
+  note: It pitched infinite storage for $10 a month at TechCrunch Disrupt in 2011; infinity ended in 2014, with users given weeks to move their files.
 
 ## Inbox
 - MediaFire (suggested: race)

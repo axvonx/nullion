@@ -632,6 +632,7 @@ id: dos-game · domain: everyday-computing · status: approved
 
 ## Bit Flip
 - Snipes | Snipes (video game)
+  note: SuperSet Software wrote this text-mode maze shooter in the early 1980s, and it went on to ship with Novell NetWare, the network software the same team built.
 
 ## Inbox
 - Shattered Steel (suggested: heisenbug)

@@ -180,3 +180,4 @@ id: go-stdlib-package · domain: languages-tools · status: approved
 
 ## Bit Flip
 - compress/lzw | lzw
+  note: Unisys's patent on this algorithm, and its GIF licensing demands, provoked the creation of PNG in 1995. The US patent expired in 2003, six years before Go went public.

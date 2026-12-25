@@ -452,6 +452,7 @@ id: sql-keyword · domain: languages-tools · status: approved
 
 ## Bit Flip
 - LEAKPROOF
+  note: PostgreSQL 9.2 added it to mark functions trusted not to leak rows a security_barrier view should hide; only a superuser may make that promise.
 
 ## Inbox
 - LSN (suggested: heisenbug)

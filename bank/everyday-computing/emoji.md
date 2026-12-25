@@ -1006,6 +1006,7 @@ id: emoji · domain: everyday-computing · status: approved
 
 ## Bit Flip
 - ophiuchus
+  note: The Sun passes through this constellation every December, but astrology stops at twelve signs. Unicode encoded it right after Pisces anyway.
 
 ## Inbox
 - orca 🫍 (suggested: heisenbug)

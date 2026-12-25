@@ -25,6 +25,7 @@ id: gui-widget · domain: everyday-computing · status: approved
 
 ## Works on my machine
 - throbber | activity indicator | busy indicator | loading spinner | loader
+  note: yes, that's the real word. no, you can't say it in standup. please wait.
 
 ## Null pointer exception
 - text area | multiline text field | multiline text box (auto)
@@ -134,6 +135,7 @@ id: gui-widget · domain: everyday-computing · status: approved
 
 ## Bit Flip
 - cover flow
+  note: Apple bought it from an indie developer in 2006, then lost a $625.5 million patent verdict to Mirror Worlds in 2010 that covered it, and got that thrown out in 2011.
 
 ## Inbox
 - rocker switch (suggested: heisenbug)

@@ -11,6 +11,7 @@ id: well-known-port · domain: os-systems · status: approved
 
 ## Works on my machine
 - 31337 | Back Orifice | eleet port | elite
+  note: so elite that every firewall admin since Back Orifice in 1998 has known to look there first.
 
 ## Null pointer exception
 - 20 | FTP data | port 20 (auto)
@@ -718,6 +719,7 @@ id: well-known-port · domain: os-systems · status: approved
 
 ## Bit Flip
 - 33434 | traceroute
+  note: Traceroute's default starting UDP port, written in Van Jacobson's source as 32768+666.
 
 ## Inbox
 - 47808 | BACnet (suggested: heisenbug)

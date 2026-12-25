@@ -32,6 +32,7 @@ id: windows-accessory · domain: everyday-computing · status: approved
 
 ## Works on my machine
 - Edlin
+  note: for those who find Notepad a bit too visual. one line at a time, as nobody intended.
 
 ## Null pointer exception
 - Windows Camera | Camera (auto)
@@ -216,6 +217,7 @@ id: windows-accessory · domain: everyday-computing · status: approved
 
 ## Bit Flip
 - SULFNBK.EXE | sulfnbk
+  note: A 2001 chain email warned that this file was a virus, so users dutifully deleted a genuine Windows utility for restoring long filenames.
 
 ## Inbox
 - HTML Help | hh.exe | Microsoft Compiled HTML Help (suggested: heisenbug)

@@ -394,6 +394,7 @@ id: tech-business-person · domain: hardware-security-history · status: approve
 
 ## Bit Flip
 - Ramalinga Raju | B. Ramalinga Raju
+  note: Confessing in January 2009 to over $1 billion of fictitious cash at Satyam, he wrote that it was like riding a tiger, not knowing how to get off without being eaten.
 
 ## Inbox
 - Lee Jae-yong | Jay Y. Lee | Jae-yong Lee (suggested: heisenbug)

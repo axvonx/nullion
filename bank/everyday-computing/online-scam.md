@@ -104,3 +104,4 @@ id: online-scam · domain: everyday-computing · status: approved
 
 ## Bit Flip
 - brushing scam | brushing
+  note: When mystery seed packets from China landed in US mailboxes in July 2020, the USDA's best guess was sellers shipping junk to strangers to fake sales and reviews.

@@ -139,6 +139,7 @@ id: pda · domain: everyday-computing · status: approved
 
 ## Bit Flip
 - IBM Simon | Simon Personal Communicator
+  note: BellSouth sold this stylus-driven PDA with a cellphone inside in 1994, and it is now widely cited as the first smartphone, 13 years before the iPhone.
 
 ## Inbox
 - RIM-900 | Inter@ctive Pager 900 (suggested: heisenbug)

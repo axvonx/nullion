@@ -81,6 +81,7 @@ id: mobile-network-standard · domain: everyday-computing · status: approved
 
 ## Bit Flip
 - IEEE 802.20 | MBWA
+  note: The IEEE suspended its working group in 2006 amid complaints about how it was run. The standard arrived in 2008, and almost nobody deployed it.
 
 ## Inbox
 - WiMAX 2 (suggested: heisenbug)

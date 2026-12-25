@@ -115,6 +115,7 @@ id: email-standard · domain: os-systems · status: approved
 
 ## Bit Flip
 - Transport Neutral Encapsulation Format | TNEF | winmail.dat
+  note: The Microsoft format behind winmail.dat, the unreadable attachment that Outlook rich-text messages leave for people who don't use Outlook. Neutral, it says.
 
 ## Inbox
 - CHUNKING (suggested: heisenbug)

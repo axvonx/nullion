@@ -14,6 +14,7 @@ id: app-store · domain: everyday-computing · status: approved
 
 ## Works on my machine
 - Cydia | Cydia Store | Cydia Impactor
+  note: ah, a jailbreaker. your warranty is void, but your taste in home screen themes was worse.
 
 ## Null pointer exception
 - GOG | GOG.com | Good Old Games | GOG Galaxy store (auto)
@@ -94,6 +95,7 @@ id: app-store · domain: everyday-computing · status: approved
 
 ## Bit Flip
 - GameLine
+  note: In 1983 it sent Atari 2600 games down the phone line; the service flopped, and the company's remains became Quantum Computer Services, later AOL.
 
 ## Inbox
 - Pokki (suggested: heisenbug)

@@ -8,6 +8,7 @@ id: windows-bug-check · domain: os-systems · status: approved
 
 ## Works on my machine
 - MANUALLY_INITIATED_CRASH | 0xE2 | 0x000000E2
+  note: the one blue screen you can't blame on a driver. you held Right Ctrl and hit Scroll Lock twice. we saw you.
 
 ## Null pointer exception
 - MEMORY_MANAGEMENT | 0x1A | 0x0000001A (auto)
@@ -435,6 +436,7 @@ id: windows-bug-check · domain: os-systems · status: approved
 
 ## Bit Flip
 - END_OF_NT_EVALUATION_PERIOD | 0x98 | 0x00000098
+  note: Stop code 0x98: when a Windows trial ran out, Microsoft's reminder to buy a license could be a deliberate blue screen.
 
 ## Inbox
 - CLUSTER_CSV_STATE_TRANSITION_INTERVAL_LIVEDUMP | 0x16F | 0x0000016F | CLUSTER_CSV_STATE_TRANSITION_INTERVAL_TIMEOUT_LIVEDUMP (suggested: heisenbug)

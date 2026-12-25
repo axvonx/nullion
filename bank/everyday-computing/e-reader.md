@@ -99,6 +99,7 @@ id: e-reader · domain: everyday-computing · status: approved
 
 ## Bit Flip
 - Data Discman
+  note: Sony was selling electronic books on 8 cm discs in Japan by the early 1990s, well over a decade before the first Kindle.
 
 ## Inbox
 - Boox Tab (suggested: heisenbug)

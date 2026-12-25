@@ -14,6 +14,7 @@ id: isp · domain: everyday-computing · status: approved
 
 ## Works on my machine
 - Panix | Panix (ISP)
+  note: Selling New Yorkers a Unix shell since 1989. you still have the account, don't you.
 
 ## Null pointer exception
 - Virgin Media | Virgin Media Business | Virgin Broadband (auto)
@@ -323,6 +324,7 @@ id: isp · domain: everyday-computing · status: approved
 
 ## Bit Flip
 - BowieNet
+  note: David Bowie launched his own dial-up ISP in 1998, selling fans internet access years before most musicians had worked out what a website was for.
 
 ## Inbox
 - NYNEX (suggested: race)

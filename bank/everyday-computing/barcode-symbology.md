@@ -76,6 +76,7 @@ id: barcode-symbology · domain: everyday-computing · status: approved
 
 ## Bit Flip
 - KarTrak ACI
+  note: US railroads put its coloured stripes on railcars from 1967, then abandoned the system in the late 1970s, defeated largely by dirt.
 
 ## Inbox
 - Intacta Code (suggested: heisenbug)

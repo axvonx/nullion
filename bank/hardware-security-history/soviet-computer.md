@@ -8,6 +8,7 @@ id: soviet-computer · domain: hardware-security-history · status: approved
 
 ## Works on my machine
 - Setun | Setun-70 | Сетунь | Setun ternary computer
+  note: true, false, and of course you said the ternary one.
 
 ## Memory leak
 - M-2 | Fast Universal Digital Computer M-2 (auto)
@@ -103,6 +104,7 @@ id: soviet-computer · domain: hardware-security-history · status: approved
 
 ## Bit Flip
 - MESM | Small Electronic Calculating Machine
+  note: Sergei Lebedev's team had it running in Kyiv by 1951, the first stored-program electronic computer in the USSR and in continental Europe.
 
 ## Inbox
 - Lviv PS-01 (suggested: heisenbug)

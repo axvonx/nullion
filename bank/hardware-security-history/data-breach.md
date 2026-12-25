@@ -159,6 +159,7 @@ id: data-breach · domain: hardware-security-history · status: approved
 
 ## Bit Flip
 - Vastaamo
+  note: In 2020 an extortionist holding this Finnish psychotherapy provider's records emailed the patients directly, demanding bitcoin to keep their therapy notes private.
 
 ## Inbox
 - Turkish citizenship database leak (suggested: race)

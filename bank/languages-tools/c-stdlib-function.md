@@ -279,3 +279,4 @@ id: c-stdlib-function · domain: languages-tools · status: approved
 
 ## Bit Flip
 - memset_explicit
+  note: C23 added it because compilers may delete a plain memset that wipes a secret: nobody reads the buffer again, so why bother.

@@ -67,6 +67,7 @@ id: certificate-authority · domain: hardware-security-history · status: approv
 
 ## Bit Flip
 - TrustCor
+  note: Mozilla and Microsoft moved to distrust it in late 2022, after researchers tied it to a company whose SDK had been harvesting data from phone apps.
 
 ## Inbox
 - India CCA (suggested: heisenbug)

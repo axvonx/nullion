@@ -8,6 +8,7 @@ id: cartridge-chip · domain: hardware-security-history · status: approved
 
 ## Works on my machine
 - MMC5
+  note: everyone says MMC3, so you added two. Castlevania III approves.
 
 ## Null pointer exception
 - UxROM | UNROM | UOROM (auto)
@@ -72,6 +73,7 @@ id: cartridge-chip · domain: hardware-security-history · status: approved
 
 ## Bit Flip
 - ST018 | armdsp
+  note: A 32-bit ARM processor inside a Super Famicom cartridge, used by exactly one game, Hayazashi Nidan Morita Shogi 2, to think about shogi.
 
 ## Inbox
 - Sega mapper (suggested: race)

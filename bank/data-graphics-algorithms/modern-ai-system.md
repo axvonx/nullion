@@ -192,6 +192,7 @@ id: modern-ai-system · domain: data-graphics-algorithms · status: approved
 
 ## Bit Flip
 - GPT-4Chan
+  note: Yannic Kilcher trained it on 4chan's /pol/ and set it loose there as posting bots in 2022; Hugging Face then restricted access to the model.
 
 ## Inbox
 - Chameleon (suggested: leak)

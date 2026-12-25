@@ -22,6 +22,7 @@ id: mac-bundled-app · domain: everyday-computing · status: approved
 
 ## Works on my machine
 - Sherlock
+  note: elementary. it copied Watson so thoroughly that being cloned by Apple is now called getting sherlocked.
 
 ## Null pointer exception
 - Contacts | Address Book (auto)
@@ -105,6 +106,7 @@ id: mac-bundled-app · domain: everyday-computing · status: approved
 
 ## Bit Flip
 - Grapher
+  note: It began as Curvus Pro X, a third-party graphing app that Apple acquired and bundled with Mac OS X Tiger in 2005, where it has sat in the Utilities folder largely unnoticed.
 
 ## Inbox
 - Graphing Calculator (suggested: race)

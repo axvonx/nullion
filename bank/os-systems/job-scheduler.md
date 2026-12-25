@@ -79,6 +79,7 @@ id: job-scheduler · domain: os-systems · status: approved
 
 ## Bit Flip
 - JES | MVS Job Entry Subsystems | JES2 | JES3
+  note: JES2 grew out of HASP, the spooling system IBM staff wrote for NASA's Houston space center in the 1960s, and its messages still begin with $HASP.
 
 ## Inbox
 - Supervisor Monitoring Scheduler (suggested: heisenbug)

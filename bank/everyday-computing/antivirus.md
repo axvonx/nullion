@@ -96,6 +96,7 @@ id: antivirus · domain: everyday-computing · status: approved
 
 ## Bit Flip
 - Disinfectant
+  note: John Norstad of Northwestern University gave it away free to Mac users, then retired it in 1998 as Microsoft macro viruses, which it didn't handle, took over.
 
 ## Inbox
 - Symantec Endpoint Protection (suggested: race)

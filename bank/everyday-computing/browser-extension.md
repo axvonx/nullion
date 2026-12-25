@@ -109,6 +109,7 @@ id: browser-extension · domain: everyday-computing · status: approved
 
 ## Bit Flip
 - Web of Trust | WOT
+  note: It rated which sites you could trust until German broadcaster NDR reported in 2016 that its users' browsing histories were being sold.
 
 ## Inbox
 - Yahoo Axis (suggested: heisenbug)

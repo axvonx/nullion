@@ -262,6 +262,7 @@ id: electronic-component · domain: hardware-security-history · status: approve
 
 ## Bit Flip
 - krytron
+  note: Fast enough to trigger a nuclear weapon, hence export-controlled: Richard Kelly Smyth was indicted in 1985 for shipping about 800 to Israel, then vanished until his 2001 arrest in Spain.
 
 ## Inbox
 - bleeder resistor (suggested: heisenbug)

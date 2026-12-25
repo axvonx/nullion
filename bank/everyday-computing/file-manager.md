@@ -8,6 +8,7 @@ id: file-manager · domain: everyday-computing · status: approved
 
 ## Works on my machine
 - Dired
+  note: asked for a file manager, answered with a text editor. we'll wait while you find the key to exit.
 
 ## Null pointer exception
 - Dolphin | KDE Dolphin (auto)
@@ -109,3 +110,4 @@ id: file-manager · domain: everyday-computing · status: approved
 
 ## Bit Flip
 - File System Visualizer | fsv
+  note: A clone of SGI's fsn, the real 3D file browser behind "It's a UNIX system! I know this!" in Jurassic Park (1993).

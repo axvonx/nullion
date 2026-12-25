@@ -135,6 +135,7 @@ id: dating-app · domain: everyday-computing · status: approved
 
 ## Bit Flip
 - Operation Match
+  note: In 1965 Harvard students Jeff Tarr and Vaughan Morrill charged $3 to run your questionnaire through an IBM computer and mail back a list of dates.
 
 ## Inbox
 - Huggle | Huggle (app) (suggested: heisenbug)

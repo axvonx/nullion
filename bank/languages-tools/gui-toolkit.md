@@ -101,6 +101,7 @@ id: gui-toolkit · domain: languages-tools · status: approved
 
 ## Bit Flip
 - Internet Foundation Classes | IFC
+  note: Netscape's Java toolkit was folded together with Sun's work in 1997 to create the Java Foundation Classes, which is how the world got Swing.
 
 ## Inbox
 - MyGUI (suggested: heisenbug)

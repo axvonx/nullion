@@ -309,6 +309,7 @@ id: self-hosted-app · domain: os-systems · status: approved
 
 ## Bit Flip
 - CyberChef
+  note: Britain's signals intelligence agency, GCHQ, built this data-decoding kitchen and open-sourced it on GitHub in 2016.
 
 ## Inbox
 - Element (suggested: race)

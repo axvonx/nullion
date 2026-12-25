@@ -200,6 +200,7 @@ id: apple-product · domain: everyday-computing · status: approved
 
 ## Bit Flip
 - Polishing Cloth
+  note: Apple's $19 square of fabric launched in 2021 with an official compatibility list, and promptly went on back order for weeks.
 
 ## Inbox
 - AppleTalk PC Card (suggested: heisenbug)

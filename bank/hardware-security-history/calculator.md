@@ -205,6 +205,7 @@ id: calculator · domain: hardware-security-history · status: approved
 
 ## Bit Flip
 - Elektronika B3-34 | B3-34
+  note: Its error message, read as ЕГГОГ, gave Soviet hobbyists the word eggogology: the study of the calculator's undocumented behaviour.
 
 ## Inbox
 - Bowmar 901B (suggested: race)

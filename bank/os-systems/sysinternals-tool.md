@@ -98,3 +98,4 @@ id: sysinternals-tool · domain: os-systems · status: approved
 
 ## Bit Flip
 - NotMyFault
+  note: It blue-screens Windows on demand through a driver called myfault.sys, so the crash dump names myfault as the culprit.

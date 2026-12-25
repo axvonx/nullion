@@ -160,6 +160,7 @@ id: early-video-game · domain: everyday-computing · status: approved
 
 ## Bit Flip
 - Maze War | Maze
+  note: Begun on Imlac minicomputers at NASA Ames around 1973, it had players hunting each other in first person two decades before Doom.
 
 ## Inbox
 - Football (Atari) | Atari Football | Football (suggested: race)

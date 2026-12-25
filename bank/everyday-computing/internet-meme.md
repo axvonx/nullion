@@ -36,6 +36,7 @@ id: internet-meme · domain: everyday-computing · status: approved
 
 ## Works on my machine
 - It runs Doom | Can it run Doom
+  note: yes, this game has probably been asked too. no, we are not adding it to the backlog.
 
 ## Null pointer exception
 - Keyboard Cat | Play him off keyboard cat (auto)
@@ -263,6 +264,7 @@ id: internet-meme · domain: everyday-computing · status: approved
 
 ## Bit Flip
 - Zalgo text | Zalgo
+  note: Born in Shmorky's edited comics on Something Awful around 2004, Zalgo later consumed bobince's 2009 Stack Overflow answer on why you can't parse HTML with regex.
 
 ## Inbox
 - Lisp alien technology (suggested: heisenbug)

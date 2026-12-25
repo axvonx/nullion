@@ -556,3 +556,4 @@ id: arm-instruction · domain: hardware-security-history · status: approved
 
 ## Bit Flip
 - BXJ
+  note: Branch and Exchange to Jazelle: on cores like the ARM926EJ-S, this one instruction switched the processor into running Java bytecode directly in hardware.

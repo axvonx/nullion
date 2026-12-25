@@ -988,6 +988,7 @@ id: php-function · domain: languages-tools · status: approved
 
 ## Bit Flip
 - get_magic_quotes_gpc
+  note: PHP 5.4 removed the magic quotes it checked for, so it stayed on just to answer false until PHP 8.0 finally removed it too.
 
 ## Inbox
 - stream_notification_callback (suggested: heisenbug)

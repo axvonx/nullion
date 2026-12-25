@@ -21,6 +21,7 @@ id: windows-command · domain: os-systems · status: approved
 
 ## Works on my machine
 - edlin
+  note: one line at a time, no undo, no mercy. somewhere an ed user is nodding with respect, or possibly just printing ?
 
 ## Null pointer exception
 - move | move file (auto)
@@ -312,6 +313,7 @@ id: windows-command · domain: os-systems · status: approved
 
 ## Bit Flip
 - pentnt
+  note: Windows NT shipped it to check for the Pentium's 1994 FDIV division bug and, if needed, switch to floating-point emulation in software.
 
 ## Inbox
 - dpath (suggested: heisenbug)

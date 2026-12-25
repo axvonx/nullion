@@ -824,3 +824,4 @@ id: java-stdlib-class · domain: languages-tools · status: approved
 
 ## Bit Flip
 - StringBufferInputStream
+  note: Deprecated in JDK 1.1 for keeping only the low 8 bits of every char, then left in the JDK for decades, still doing it.

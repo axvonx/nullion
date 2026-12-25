@@ -85,3 +85,4 @@ id: npm-command · domain: languages-tools · status: approved
 
 ## Bit Flip
 - unpublish
+  note: In March 2016 Azer Koçulu used it to pull left-pad, 11 lines of code, broke builds across the JavaScript world, and got npm to restrict the command.

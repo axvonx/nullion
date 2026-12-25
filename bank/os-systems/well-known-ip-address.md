@@ -113,6 +113,7 @@ id: well-known-ip-address · domain: os-systems · status: approved
 
 ## Bit Flip
 - 3ffe::/16 | 3ffe::
+  note: Prefix of the 6bone, the IPv6 testbed that RFC 3701 retired on a suitably chosen date: 6 June 2006, or 6/6/06.
 
 ## Inbox
 - :: (suggested: race)

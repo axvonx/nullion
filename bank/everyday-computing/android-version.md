@@ -33,3 +33,4 @@ id: android-version · domain: everyday-computing · status: approved
 
 ## Bit Flip
 - Petit Four | Android 1.1 | Android Petit Four
+  note: Android 1.1's internal name in 2009, a dessert served before the alphabetical menu officially opened with Cupcake.

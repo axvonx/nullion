@@ -9,6 +9,7 @@ id: ibm-computer · domain: hardware-security-history · status: approved
 
 ## Works on my machine
 - IBM 5100 | 5100 | IBM 5100 Portable Computer | SCAMP
+  note: John Titor said he came back from 2036 to fetch one. You only had to type it.
 
 ## Null pointer exception
 - IBM Z | IBM zSeries | zSeries | System z | IBM System z | z900 | z990 | z800 | z890 | z Systems | IBM zEnterprise (auto)
@@ -268,6 +269,7 @@ id: ibm-computer · domain: hardware-security-history · status: approved
 
 ## Bit Flip
 - IBM M44/44X | M44/44X
+  note: In the 1960s IBM researchers modified a 7044 to give each user a simulated 44X, and the project is often credited with coining the term "virtual machine".
 
 ## Inbox
 - IBM SurePOS | SurePOS 500 | SurePOS 300 | SurePOS 700 (suggested: heisenbug)

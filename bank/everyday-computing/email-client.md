@@ -165,6 +165,7 @@ id: email-client · domain: everyday-computing · status: approved
 
 ## Bit Flip
 - PostPet
+  note: In Sony's 1997 email client, an animated pet such as Momo the pink teddy bear walked off-screen to deliver each message you sent.
 
 ## Inbox
 - MUSH (suggested: heisenbug)

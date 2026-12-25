@@ -155,6 +155,7 @@ id: etc-file · domain: os-systems · status: approved
 
 ## Bit Flip
 - phones
+  note: BSD's phone book for modems: tip(1) and cu(1) look up numbers here when an entry in /etc/remote lists its phone number as @.
 
 ## Inbox
 - login.access (suggested: heisenbug)

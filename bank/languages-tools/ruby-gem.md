@@ -18,6 +18,7 @@ id: ruby-gem · domain: languages-tools · status: approved
 
 ## Works on my machine
 - hpricot
+  note: you still parse HTML with _why's gem? Nokogiri would like a word, and so would your last decade of updates.
 
 ## Null pointer exception
 - rack (auto)
@@ -427,6 +428,7 @@ id: ruby-gem · domain: languages-tools · status: approved
 
 ## Bit Flip
 - camping
+  note: _why the lucky stiff squeezed a whole MVC web framework into under 4 KB of Ruby, then vanished from the internet in 2009.
 
 ## Inbox
 - useragent (suggested: heisenbug)

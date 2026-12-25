@@ -209,3 +209,4 @@ id: http-header · domain: os-systems · status: approved
 
 ## Bit Flip
 - P3P
+  note: Google sent one reading "This is not a P3P policy!" and Internet Explorer, which ignored tokens it didn't recognise, let the cookies through.

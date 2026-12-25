@@ -68,6 +68,7 @@ id: information-unit · domain: everyday-computing · status: approved
 
 ## Bit Flip
 - deciban
+  note: Turing's unit for weighing evidence against naval Enigma at Bletchley Park: a tenth of a ban, named after Banbury, where the paper sheets were printed.
 
 ## Inbox
 - oword (suggested: heisenbug)

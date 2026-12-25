@@ -93,6 +93,7 @@ id: internet-access-technology · domain: everyday-computing · status: approved
 
 ## Bit Flip
 - CorDECT
+  note: IIT Madras's TeNeT group stretched the DECT cordless-phone standard into a wireless local loop, bringing voice and 35/70 kbit/s internet to rural India.
 
 ## Inbox
 - 6G (suggested: npe)

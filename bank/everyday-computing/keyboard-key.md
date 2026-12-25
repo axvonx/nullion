@@ -27,6 +27,7 @@ id: keyboard-key · domain: everyday-computing · status: approved
 
 ## Works on my machine
 - Hyper | Hyper_L | Hyper_R
+  note: Last seen on a Lisp machine keyboard, and in the dotfiles of someone who remapped Caps Lock and needs you to know.
 
 ## Null pointer exception
 - Break | Break key | Pause/Break | Pause | XF86Break (auto)
@@ -321,6 +322,7 @@ id: keyboard-key · domain: everyday-computing · status: approved
 
 ## Bit Flip
 - Coffee
+  note: In the Linux kernel's input headers, KEY_SCREENLOCK is just an alias for KEY_COFFEE, code 152: you lock the screen because you're off to get one.
 
 ## Inbox
 - Hangul Jamo (suggested: heisenbug)

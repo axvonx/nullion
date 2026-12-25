@@ -171,6 +171,7 @@ id: volunteer-computing · domain: everyday-computing · status: approved
 
 ## Bit Flip
 - MD5CRK
+  note: Volunteers began brute-forcing an MD5 collision in 2004; that August Xiaoyun Wang's team produced collisions by cryptanalysis, and the project shut down.
 
 ## Inbox
 - BitBOINC (suggested: heisenbug)

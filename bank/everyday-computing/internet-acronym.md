@@ -104,3 +104,4 @@ id: internet-acronym · domain: everyday-computing · status: approved
 
 ## Bit Flip
 - YOYOW
+  note: "You own your own words" was the founding principle of The WELL, the online community Stewart Brand and Larry Brilliant started in 1985.

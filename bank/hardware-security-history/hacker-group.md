@@ -210,6 +210,7 @@ id: hacker-group · domain: hardware-security-history · status: approved
 
 ## Bit Flip
 - Goatse Security | GoatSec
+  note: Its 2010 leak of about 114,000 iPad users' emails from AT&T got Andrew Auernheimer convicted, until the Third Circuit vacated it in 2014 because New Jersey was the wrong venue.
 
 ## Inbox
 - Helith (suggested: heisenbug)

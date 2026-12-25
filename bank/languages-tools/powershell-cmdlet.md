@@ -347,3 +347,4 @@ id: powershell-cmdlet · domain: languages-tools · status: approved
 
 ## Bit Flip
 - Convert-String
+  note: Give it one before-and-after example and it works out the text transformation itself: Flash Fill-style program synthesis, hiding in a shell cmdlet.

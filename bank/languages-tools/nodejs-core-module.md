@@ -12,6 +12,7 @@ id: nodejs-core-module · domain: languages-tools · status: approved
 
 ## Works on my machine
 - punycode | node:punycode
+  note: deprecated, yet you still see its name every time some dependency of a dependency prints a warning.
 
 ## Null pointer exception
 - path | node:path | path/posix | path/win32 (auto)
@@ -72,6 +73,7 @@ id: nodejs-core-module · domain: languages-tools · status: approved
 
 ## Bit Flip
 - test | node:test | test/reporters
+  note: Added in Node.js 18 as the first core module that loads only with the node: prefix, because plain require('test') already belonged to an npm package.
 
 ## Inbox
 - _tls_common (suggested: heisenbug)

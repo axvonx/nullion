@@ -162,6 +162,7 @@ id: graphics-pioneer · domain: data-graphics-algorithms · status: approved
 
 ## Bit Flip
 - Russell Kirsch | Kirsch
+  note: In 1957 he scanned a photo of his baby son Walden into NBS's SEAC computer, making the first digital image, and later said he regretted making pixels square.
 
 ## Inbox
 - Chris Malachowsky | Malachowsky (suggested: heisenbug)

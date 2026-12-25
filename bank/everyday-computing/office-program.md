@@ -52,6 +52,7 @@ id: office-program · domain: everyday-computing · status: approved
 
 ## Bit Flip
 - SharePoint Workspace | Microsoft SharePoint Workspace | Groove | Office Groove | Microsoft Groove | Microsoft Office Groove
+  note: Born as Groove at Lotus Notes creator Ray Ozzie's startup, which Microsoft bought in 2005; a year later Ozzie succeeded Bill Gates as Chief Software Architect.
 
 ## Inbox
 - Kaizala | Microsoft Kaizala (suggested: heisenbug)

@@ -173,6 +173,7 @@ id: microsoft-api · domain: os-systems · status: approved
 
 ## Bit Flip
 - Fahrenheit | Fahrenheit graphics API
+  note: Microsoft and SGI announced it in 1997 to unify Direct3D and OpenGL; the project collapsed, and both of the APIs it was meant to unify outlived it.
 
 ## Inbox
 - CNG (Cryptography API: Next Generation) | CNG (suggested: race)

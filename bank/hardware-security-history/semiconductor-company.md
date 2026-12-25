@@ -163,6 +163,7 @@ id: semiconductor-company · domain: hardware-security-history · status: approv
 
 ## Bit Flip
 - XMOS
+  note: Co-founder David May designed the Inmos transputer in the 1980s, and the ideas behind it and its language, occam, live on in the company's xCORE chips.
 
 ## Inbox
 - Padauk Technology | Padauk (suggested: heisenbug)
