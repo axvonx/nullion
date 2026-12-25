@@ -6,7 +6,7 @@
 // --stills: where prop-stills.mjs wrote (.lavish/manual-cast/props beside the workshop by default). Run it and plates.py first:
 //   a model starts from the camera and the moment of its picture.
 // --sheet: a picture of all that was drawn, one file a layer (<png>-<layer>.png): the still, the model just so, and its four sides.
-// With some layers named, the others keep what they have, unless the shared file has changed: then all have to be packed again.
+// With some layers named, the others keep what they have. If they have nothing to keep, or the shared file has changed, it stops: pack all.
 //
 // Each key of cast.json goes in one pack, that of the layer its still was drawn in:
 //   a new critter is its drawing (props3t/critters/manifest.json), in its home layer; its still was made from the drawing alone;
@@ -26,9 +26,10 @@ import os from 'node:os';
 import path from 'node:path';
 import { parseArgs } from 'node:util';
 import { gzipSync } from 'node:zlib';
-import { rolldown } from 'rolldown';
+import { rolldown } from 'rolldown'; // not in package.json: it comes with vite, and the owner wants no new dependency
 import { parseAst } from 'rolldown/parseAst';
 import { minify } from 'vite';
+import { lookInPage, rampMaterials } from './look.mjs';
 
 const ROOT = path.resolve(import.meta.dirname, '../..');
 const OUT = path.join(ROOT, 'public/models'), MANIFEST = path.join(ROOT, 'src/render/models/models.json');
@@ -43,11 +44,23 @@ const read = (f) => fs.readFileSync(path.join(W, f), 'utf8');
 const STILLS_ONLY = {};
 
 /** Drawings whose card was cut a little differently when their picture was taken: half the card's height and its middle, as they were then. */
-const CARD = { 'cafe-babe-bytecode': { half: 1.27, cy: 1.062 } };
+const CARD = { 'cafe-babe-bytecode': { half: 1.27, cy: 1.065 } };
 
-/** Models that do not look like their still, and why. All others have to: 97 in 100 pixels within 24 levels a channel. */
-const V2 = 'the still is the second version, which the owner picked; the workshop\'s list, and so the room, has the third';
-const UNLIKE = { 'frog-drivers': V2, 'mushroom-litho': V2, 'tortoise-smram': V2, 'one-key-runtime': 'redrawn after its picture: the blue one falls a sixtieth of a second later' };
+/**
+ * How much of a model has to look like its still: the share of the pixels solid in either that are within 24 levels a channel.
+ * Measured on all 628 (2026-12-25): 575 are the same to the pixel; what is over 98.9% differs in slivers where two faces lie in one
+ * place; what is under 97.7% is another drawing, or another pose.
+ */
+const ALIKE = 0.985;
+/** Those others, by key: how much they are alike at least, so that one that breaks still fails, and why they differ. */
+const V2 = [0, 'the still is the second version, the workshop\'s list, and so the room, has the third (REVIEW.md)'];
+const UNLIKE = {
+  'frog-drivers': V2,
+  'mushroom-litho': V2,
+  'tortoise-smram': V2,
+  'one-key-runtime': [0.87, 'redrawn after its picture: the blue one stands a few pixels higher at that moment'],
+  'tortoise-cmos': [0.97, 'redrawn after its picture: the bolt is a little larger'],
+};
 
 /** What a few rooms' scripts ask of their scene as they load: enough for their own checks of seats and routes, which nobody uses here. */
 const LAYOUT = {
@@ -86,6 +99,8 @@ for (const [layer, { critters: cs, props }] of Object.entries(cast))
     if (plates[key]?.length !== 5) fail(`${key}: cast-plates.json does not say where its still was cut (run plates.py)`);
   }
 
+for (const k of [...Object.keys(UNLIKE), ...Object.keys(CARD)]) if (!home[k]) fail(`${k}: named in UNLIKE or CARD, and no longer in the cast`);
+
 // ---- packing
 const small = async (name, text) => {
   const r = await minify(name, text, { module: true, compress: true, mangle: true });
@@ -101,7 +116,7 @@ async function bundle(input, plugin, globals) {
 }
 const THREE_FILE = /three\.module(\.min)?\.js$/, KIT = path.join(W, 'props3t/critters/kit-scene.js'), LIB = /(?:^|\/)(kit|fx|signs)\.js$/;
 
-/** Runs in the shared file: the few things a pack asks for. `K`: the rooms' kit; `kit`: the drawings'; `helper`: the workshop's P3C, for asProp. */
+/** Runs in the shared file, beside look.mjs's rampMaterials: the few things a pack asks for. `K`: the rooms' kit; `kit`: the drawings'; `helper`: the workshop's P3C, for asProp. */
 function stage(THREE, K, kit, helper) {
   const once = (f) => { let v; return () => (v ??= f()); };
   /** A new critter from its drawing. Two drawings may share a material, so each starts with none. */
@@ -133,16 +148,7 @@ function stage(THREE, K, kit, helper) {
     });
     return (id, k) => () => {
       kit.fresh();
-      const mats = new Map(), M = (name, o = {}) => { // as prop-stills.mjs's
-        const key = name + JSON.stringify(o);
-        if (!mats.has(key)) {
-          const r = ramps[name];
-          if (!r) throw new Error(`models: ${layer} has no ramp ${name}`);
-          const colour = o.colour ?? r[Math.round(0.68 * (r.length - 1))], fill = o.fill ?? glow;
-          mats.set(key, K.mat(0, colour, { ...o, emissive: o.emissive ?? (fill > 0 ? `#${new THREE.Color(colour).multiplyScalar(fill).getHexString()}` : undefined) }));
-        }
-        return mats.get(key);
-      };
+      const M = rampMaterials({ THREE, K, room: layer, ramps, glow, band: () => 0 }); // the band is only for the rooms' own shading
       const d = defs()[id];
       if (!d) throw new Error(`models: ${layer} does not define ${id}`);
       const got = d.build({ K, THREE, M, V: K.V, k });
@@ -173,6 +179,7 @@ async function packShared() {
     import * as kit from ${JSON.stringify(KIT)}; import * as fx from ${JSON.stringify(path.join(W, 'ideas/lib/fx.js'))}; import * as signs from ${JSON.stringify(path.join(W, 'ideas/lib/signs.js'))};
     const T3 = { THREE, ${kitNames().map((n) => `${n}: K.${n}`).join(', ')} };
     const helper = (window, T3, P3) => {\n${asPropOnly(read('props3t-critters.js'))}\n};
+    ${rampMaterials}
     export default { kit, fx, signs, ...(${stage})(THREE, T3, kit, helper) };`;
   const code = await bundle('shared', {
     name: 'shared',
@@ -257,8 +264,8 @@ async function readRoom(layer) {
 }
 
 // ---- the check: every key drawn from the packs alone
-/** Runs in an empty page. want: [{ key, at, view, card, still, plate }]; view null for a drawing, whose card says it. -> what each looks like */
-async function drawAll(texts, want) {
+/** Runs in an empty page. look: look.mjs's; want: [{ key, at, view, card, still, plate }]; view null for a drawing, whose card says it. -> what each looks like */
+async function drawAll(look, texts, want) {
   const load = async (t) => import(URL.createObjectURL(new Blob([t], { type: 'text/javascript' })));
   const T = await load(texts.three), before = new Set(Object.getOwnPropertyNames(window)), env = (await load(texts.shared)).default(T);
   const pack = (await load(texts.pack)).default({ ...env, critter: (drawing) => Object.assign(env.critter(drawing), { drawing }) }); // says which card a critter has
@@ -282,33 +289,17 @@ async function drawAll(texts, want) {
   }
   function shot(m, view, mid, yaw, at) {
     const dir = from(yaw, view.pitch);
-    const cam = new T.OrthographicCamera((-view.half * w) / h, (view.half * w) / h, view.half, -view.half, 0.01, 400);
-    cam.position.copy(dir).multiplyScalar(100).add(mid);
+    const cam = new T.OrthographicCamera((-view.half * w) / h, (view.half * w) / h, view.half, -view.half, 0.1, 50); // the sketches' own: which of two faces in one place wins depends on it
+    cam.position.copy(dir).multiplyScalar(12).add(mid);
     cam.lookAt(mid);
     const box = view.keep && new T.Box3().setFromObject(m.object);
     gl.clippingPlanes = view.keep ? [new T.Plane(new T.Vector3(0, -1, 0), box.min.y + view.keep * (box.max.y - box.min.y))] : [];
-    const scene = new T.Scene(), lamps = new T.Group(), key = new T.DirectionalLight('#fff2dc', 2.6 * view.light), rim = new T.DirectionalLight('#7fa8ff', 0.7 * view.light);
-    key.position.set(2, 4, 3.5);
-    rim.position.set(-3, 2, -2);
-    lamps.add(key, rim);
+    const scene = new T.Scene(), lamps = look.lampsOf(T, view.light);
     lamps.rotation.y = yaw - view.yaw; // the lamps stay with the eye
-    scene.add(m.object, lamps, new T.AmbientLight('#8d95c0', 0.9 * view.light));
+    scene.add(m.object, lamps);
     gl.render(scene, cam);
-    let c = document.createElement('canvas');
-    c.width = w;
-    c.height = h;
-    const g = c.getContext('2d', { willReadFrequently: true });
-    g.drawImage(gl.domElement, 0, 0);
-    const im = g.getImageData(0, 0, w, h), src = im.data.slice(), solid = (x, y) => x >= 0 && y >= 0 && x < w && y < h && src[(y * w + x) * 4 + 3] > 127;
-    for (let y = 0; y < h; y++)
-      for (let x = 0; x < w; x++) {
-        const i = (y * w + x) * 4;
-        if (solid(x, y)) im.data[i + 3] = 255;
-        else im.data.set(solid(x + 1, y) || solid(x - 1, y) || solid(x, y + 1) || solid(x, y - 1) ? [7, 8, 14, 255] : [0, 0, 0, 0], i);
-      }
-    g.putImageData(im, 0, 0);
-    if (m.post) c = m.post(c, at);
-    return c;
+    const c = look.outlined(gl.domElement, w, h);
+    return m.post ? m.post(c, at) : c;
   }
   const px = (c) => c.getContext('2d').getImageData(0, 0, w, h).data, bad = [], rows = [];
   for (const { key, at, still, plate, ...q } of want)
@@ -329,9 +320,13 @@ async function drawAll(texts, want) {
       await img.decode();
       pic.getContext('2d').drawImage(img, plate[2], plate[3]);
       const a = px(front), b = px(pic);
-      let same = 0;
-      for (let i = 0; i < a.length; i += 4) same += a[i + 3] < 128 ? b[i + 3] < 128 : b[i + 3] > 127 && [0, 1, 2].every((n) => Math.abs(a[i + n] - b[i + n]) <= 24);
-      rows.push({ key, secs: card?.secs ?? 0, view, ink, same: same / (w * h), shots: [pic, front, ...sides] });
+      let same = 0, solid = 0; // of the pixels solid in either picture: the empty ones would only flatter small things
+      for (let i = 3; i < a.length; i += 4) {
+        if (a[i] < 128 && b[i] < 128) continue;
+        solid++;
+        same += a[i] > 127 && b[i] > 127 && [3, 2, 1].every((n) => Math.abs(a[i - n] - b[i - n]) <= 24);
+      }
+      rows.push({ key, secs: card?.secs ?? 0, view, ink, same: same / solid, shots: [pic, front, ...sides] });
     } catch (e) {
       bad.push(`${key}: ${e.stack}`);
     }
@@ -361,7 +356,7 @@ async function check(layer, texts) {
   fs.writeFileSync(file, '<!doctype html><meta charset="utf-8"><script>window.CALL = ' + JSON.stringify([texts, want]).replaceAll('<', '\\u003c') + '</script>');
   const page = await open(file, true);
   try {
-    const got = JSON.parse(await page.ev(`(${drawAll})(...CALL)`));
+    const got = JSON.parse(await page.ev(`(${drawAll})(${lookInPage}, ...CALL)`));
     if (page.errs.length) got.bad.push(page.errs[0]);
     if (opt.sheet) fs.writeFileSync(`${path.resolve(opt.sheet).replace(/\.png$/, '')}-${layer}.png`, Buffer.from(got.sheet.split(',')[1], 'base64'));
     return got;
@@ -377,7 +372,8 @@ const names = Object.keys(await import(KIT));
 const three = await rolldown({ input: path.join(ROOT, 'node_modules/three/build/three.module.js') }).then(async (b) => { const r = await b.generate({ format: 'esm' }); await b.close(); return r.output[0].code; });
 const shared = await packShared(), sharedName = named('shared', shared);
 const old = fs.existsSync(MANIFEST) ? json(MANIFEST) : null, keep = old?.shared === sharedName ? old : null;
-if (old && !keep) console.log(`the shared file has changed: every layer has to be packed again`);
+const lost = LAYERS.filter((l) => !only.includes(l) && !keep?.packs[l]);
+if (lost.length) fail(`${old && !keep ? 'the shared file has changed, so every layer has to be packed again: name none' : `${lost.join(', ')} not packed yet: name them too, or none for all`}. Nothing was written`);
 const packs = { ...keep?.packs }, models = { ...keep?.models }, bad = [];
 for (const k of Object.keys(models)) if (!home[k] || only.includes(models[k].layer)) delete models[k];
 
@@ -392,10 +388,17 @@ for (const l of only) {
   bad.push(...got.bad.map((b) => `${l}: ${b}`));
   packs[l] = named(l, texts[l]);
   for (const r of got.rows) models[r.key] = { layer: l, secs: r.secs, view: Object.fromEntries(Object.entries(r.view).map(([k, v]) => [k, num(v)])) };
-  for (const r of got.rows) if (r.same < 0.97 !== r.key in UNLIKE) bad.push(`${l}: ${r.key} is ${(r.same * 100).toFixed(1)}% like its still${r.key in UNLIKE ? ', and UNLIKE says it is not' : ''}`);
+  for (const { key, same } of got.rows) {
+    const is = `${l}: ${key} is ${(same * 100).toFixed(1)}% like its still`, [least, why] = UNLIKE[key] ?? [ALIKE];
+    if (same < least) bad.push(`${is}, not ${least * 100}%`);
+    else if (why && same >= ALIKE) bad.push(`${is}: take it out of UNLIKE`);
+  }
   console.log(`${l}: ${got.rows.length} drawn, ${kb(texts[l])}`);
 }
 if (bad.length) fail(`${bad.length} did not come out:\n${bad.join('\n')}`);
+
+const count = [Object.keys(models).length, Object.keys(STILLS_ONLY).length], keys = new Set(LAYERS.flatMap((l) => [...cast[l].critters, ...cast[l].props])).size;
+if (count[0] + count[1] !== keys) fail(`${keys} keys, but ${count[0]} models and ${count[1]} stills: ${Object.keys(home).filter((k) => !models[k]).join(', ')}`);
 
 fs.mkdirSync(OUT, { recursive: true });
 fs.writeFileSync(path.join(OUT, sharedName), shared);
@@ -405,7 +408,5 @@ for (const f of fs.readdirSync(OUT)) if (!files.has(f)) fs.rmSync(path.join(OUT,
 const inOrder = (o, order) => Object.fromEntries(order.filter((k) => k in o).map((k) => [k, o[k]]));
 fs.writeFileSync(MANIFEST, JSON.stringify({ shared: sharedName, packs: inOrder(packs, LAYERS), models: inOrder(models, Object.keys(home).sort()), stills: STILLS_ONLY }, null, 1) + '\n');
 console.log(`shared: ${kb(shared)}`);
-const count = [Object.keys(models).length, Object.keys(STILLS_ONLY).length], keys = new Set(LAYERS.flatMap((l) => [...cast[l].critters, ...cast[l].props])).size, todo = LAYERS.filter((l) => !packs[l]);
-console.log(`${keys} = ${count[0]} models + ${count[1]} stills${todo.length ? ` + those of ${todo.length} layers still to pack: ${todo.join(', ')}` : ''}`);
-if (!todo.length && count[0] + count[1] !== keys) fail('some keys are missing');
+console.log(`${keys} = ${count[0]} models + ${count[1]} stills`);
 process.exit(0);
