@@ -90,6 +90,11 @@ for (const [n, id] of ROOMS.entries()) {
     if (at < 0 || end < at || (f !== 'phone.js' && rest.indexOf(text, at + 1) >= 0)) fail(`${id}: ${f} is not in its page as it is on disk: rebuild the room`);
     if (rest.slice(0, at).trim()) parts.push(put(`${id}-${parts.length}`, 'js', await small(`${id}.js`, rest.slice(0, at))));
     parts.push(shared[f]);
+    if (f === 'phone.js') { // the daily's phone shots are in it; Endless's rooms each have a file of their own after it
+      const own = `props3t/${id}.phone.js`;
+      if (fs.existsSync(path.join(W, own))) parts.push(put(`${id}-phone`, 'js', await small(own, read(own))));
+      else if (!new RegExp(`^\\s*(views\\.|')?${id}'?\\s*[:=]`, 'm').test(text) && !text.includes(`views['${id}']`)) fail(`${id}: no phone shot, in phone.js or in ${own}`);
+    }
     rest = rest.slice(end);
   }
   if (rest.trim()) parts.push(put(`${id}-${parts.length}`, 'js', await small(`${id}-end.js`, rest)));

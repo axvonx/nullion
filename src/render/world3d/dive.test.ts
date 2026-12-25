@@ -32,6 +32,15 @@ describe('the packed rooms', () => {
       expect(stills && has(stills.wide) && has(stills.phone), `${id}'s stills`).toBe(true);
     }
   });
+  it('has the phone shot of every room of endless, each in the room it is of', () => {
+    // the packer once dropped the ones that have a file of their own: 24 rooms were stills on every phone
+    for (const { id } of layersFor('endless')) {
+      const { parts } = rooms.rooms[id as keyof typeof rooms.rooms];
+      const own = parts.find((f) => f.startsWith(`${id}-phone.`));
+      const code = readFileSync(`public/world/${own ?? parts.find((f) => f.startsWith('phone.'))}`, 'utf8');
+      expect(new RegExp(own ? `views(\\.${id}|\\[["']${id}["']\\])\\s*=` : `["']?${id}["']?:\\{cam:`).test(code), id).toBe(true);
+    }
+  });
   it("has a Landauer room that says where its hole is and wakes it for the finale (pack.mjs, after a change to its scene)", () => {
     const code = rooms.rooms.landauer.parts.filter((f) => f.startsWith('landauer-')).map((f) => readFileSync(`public/world/${f}`, 'utf8')).join('');
     expect(code).toContain('SP_HOLE');
