@@ -43,6 +43,8 @@ To compare phone cameras, give `try.mjs` a file instead of `-`: `[{cam: {...}}, 
 
 9. **From ept, smram and me-minix-user.** The game's own critter may take only one of the six spots; two crash the deal. `mkdir -p tools/props/work/L` before `ground.mjs`. Critters are deeper than props: on a shallow floor put the props there and the critters on open surfaces, or give the spot a `room` depth. After a change of the phone's lens, see that the title still reads. Bright brass burns out in a dark scene: start with fills near 0.17.
 
+10. **From kernel-mm, kernel-sched and kernel-block.** On a surface you add with `dress`, place with `at`, not `px` (that lands on the scene behind). `dress` shows on the phone too. Write six rough spots before the first `days.mjs`. Open a page several times: some faults come and go. `kernel-block.play.js` carries a marked guard for critters drawn up to three times too large when a scene rebuilds its world: copy it if you see that.
+
 ## What to skip
 
 - `readers.py`: only after the owner has approved the layer.
