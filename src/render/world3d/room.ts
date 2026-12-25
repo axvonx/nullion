@@ -1,6 +1,7 @@
 import { enforce } from '../../core/enforce';
 import type { LayerId } from '../../core/layers';
 import type { ManualRarity } from '../../game/manual';
+import type { HoleWake } from '../black-hole';
 import type { Cheer } from '../scene';
 import { crossingInto } from './crossings';
 import { still, type Framing, type RoomSource } from './files';
@@ -52,6 +53,10 @@ export interface RoomWindow extends Window {
   /** A way down (dive/descents.js), while a dive takes it, and how many of the picture's 170 rows the old room has risen. */
   SP_DESCENT?: Way | undefined;
   SP_GONE?: number;
+  /** Where the room's black hole is in the picture just drawn (Landauer, z5-3t.js): shares of its width, height, height. */
+  SP_HOLE?: { x: number; y: number; r: number } | undefined;
+  /** What the finale asks of it. */
+  SP_WAKE?: HoleWake | undefined;
   SP_FINE?: unknown;
   SP_ERRORS?: string[];
   /** Resolves when its next building step may run (page.js, warm). */
@@ -106,6 +111,9 @@ export class Room {
   /** The way down being taken into this room, and the share of a picture the room above has risen on it. */
   way: Way | undefined;
   gone = 0;
+  /** Where its black hole is in `pic`, if it has one (`SP_HOLE`), and what the finale asks of it. */
+  hole: { x: number; y: number; r: number } | undefined;
+  wake: HoleWake | undefined;
   /** Its drawing in the page's own time, in ms, smoothed. */
   cost = 0;
   /** When it was last looked at. */
@@ -121,7 +129,7 @@ export class Room {
   win: RoomWindow | undefined;
   private readonly el: HTMLIFrameElement;
   private drawnAt = -Infinity;
-  private begun: { job: Begun; top: number; way: boolean; ms: number; w: number; h: number } | undefined;
+  private begun: { job: Begun; top: number; way: boolean; ms: number; w: number; h: number; hole: Room['hole'] } | undefined;
   private closed = false;
 
   constructor(readonly id: LayerId, private readonly day: number, readonly framing: Framing, private readonly hooks: RoomHooks) {
@@ -279,12 +287,15 @@ export class Room {
     win.SP_NUDGE = n.x || n.y || n.z ? n : undefined;
     win.SP_DOWN = (top * PIC_H) / h;
     win.SP_DESCENT = this.way;
+    win.SP_WAKE = this.wake;
+    win.SP_HOLE = undefined;
     try {
       return f();
     } finally {
       win.SP_NUDGE = undefined;
       win.SP_DOWN = 0;
       win.SP_DESCENT = undefined;
+      win.SP_WAKE = undefined;
     }
   }
 
@@ -309,6 +320,7 @@ export class Room {
       const t = this.win!.performance.now() / 1000;
       this.take(this.framing === 'phone' ? this.layer.paintPhone(t, w, h, this.opts()) : this.layer.paintHi(t, w, this.opts()), w, h, into);
     });
+    if (into === this.pic) this.hole = this.win!.SP_HOLE;
     if (this.way) this.gone = this.win!.SP_GONE ?? 0;
   }
 
@@ -343,7 +355,7 @@ export class Room {
     }
     const way = !!this.way;
     const job = this.posed(h, n, top, () => layer.begin(this.kind, this.win!.performance.now() / 1000, w, h, this.opts()));
-    this.begun = { job, top, way, ms: clock() - t0, w, h };
+    this.begun = { job, top, way, ms: clock() - t0, w, h, hole: this.win!.SP_HOLE };
   }
 
   point(at: { key: string; logged: boolean } | undefined) {
@@ -397,6 +409,7 @@ export class Room {
       this.take(r, w, h, this.pic);
       this.picTop = b.top;
       this.picWay = b.way;
+      this.hole = b.hole;
       if (b.way) this.gone = this.win!.SP_GONE ?? 0;
       this.look(w, h, b.top);
     }

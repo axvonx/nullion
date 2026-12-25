@@ -20,7 +20,7 @@ import { LAYER_ART } from '../layers';
 import { look } from '../looks';
 import type { LayerTheme } from '../ui/layer-stack';
 import type { ScoreBed, ScoreCues } from '../audio/singularity-score';
-import { DISK, HOLE, diskPoint, type OrbitPose } from './black-hole';
+import { DISK, HOLE, diskPoint, type HoleSpot, type HoleWake, type OrbitPose } from './black-hole';
 import { snapColor } from './palettes';
 import { GLYPH_H, GLYPH_W, SPACE_W, WATERMARK_GLYPHS, lineWidth } from './v4/watermark';
 
@@ -62,6 +62,8 @@ export const ORBIT_PHASES = {
 } as const;
 const SWALLOW_DUR = 0.12;
 const FLY_DUR = 0.07;
+/** How long the things of a 3D room take to fall in, one after the other. */
+const THINGS_FALL = 0.36;
 const JOIN_DUR = 0.08;
 /** The RHS stack's rule: the deepest this-many blocks are full, the older ones squashed strata. */
 const EXPANDED = 10;
@@ -136,7 +138,9 @@ export interface OrbitSetup {
   vh: number;
   scene: { left: number; top: number; width: number; height: number; sw: number; sh: number };
   /** Where the world drew the hole this frame, in CSS px (read every frame: the finale and the world stay one hole). */
-  hole: () => { x: number; y: number };
+  hole: () => HoleSpot;
+  /** Wake a 3D room's own hole: the room draws its disk, not the finale. */
+  wake: (w: HoleWake) => void;
   /** The idle disk's phase when the finale starts (world art time × idle spin), so the disk carries on unbroken. */
   diskPhase0: number;
   /** Null when the stack is off or hidden: the rings then fade in where they form. */
@@ -212,7 +216,7 @@ export class OrbitPull {
   private bodies = new Map<object, Body>();
   private idleInk: (hex: string) => string;
   /** The hole this frame (CSS px). */
-  private hole: { x: number; y: number };
+  private hole: HoleSpot;
 
   constructor(private s: OrbitSetup) {
     const fromStack = s.stack?.blocks ?? [];
@@ -254,9 +258,9 @@ export class OrbitPull {
     // Orbits fill the screen out from just past the shadow (the outer ones may run off the sides, not the top/bottom).
     this.px = s.scene.width / s.scene.sw;
     this.ringCount = 1 + INNER_RINGS + this.rings.length - 1;
-    this.r0 = HOLE.R * 1.45 * this.px;
     // Orbits are fitted to the hole in the middle of the screen (the finale centres it before it starts).
     this.hole = s.hole();
+    this.r0 = this.hole.r * 1.45;
     const rMax = Math.min(0.62 * s.vw, (s.scene.height / 2 - 6) / K);
     this.gap = Math.max(4, (rMax - this.r0) / Math.max(1, this.ringCount - 1));
   }
@@ -279,11 +283,11 @@ export class OrbitPull {
 
   /** Angular speed at radius r (CSS px): Keplerian, brisk enough to read as a whirlpool. */
   private omega(r: number): number {
-    return 1.15 * Math.pow((HOLE.R * 3 * this.px) / r, 1.5);
+    return 1.15 * Math.pow((this.hole.r * 3) / r, 1.5);
   }
 
   private holeR(): number {
-    return HOLE.R * this.px;
+    return this.hole.r;
   }
 
   private stackRing(i: number): number {
@@ -497,7 +501,9 @@ export class OrbitPull {
     // The live scene dims a little as the hole wakes, then goes dark as the orbits fall in.
     ctx.setTransform(bgScale, 0, 0, bgScale, 0, 0);
     ctx.imageSmoothingEnabled = false;
-    ctx.fillStyle = `rgba(0,0,0,${(0.3 * smooth(0, W, ms) + 0.7 * smooth(0.45, 0.85, u)).toFixed(3)})`;
+    // A 3D room's hole is part of that scene, and stays hot: there the dark only takes the edge off, for the names to read.
+    const [asleep, dark] = hole.by === 'flat' ? [0.3, 0.7] : [0, 0.4];
+    ctx.fillStyle = `rgba(0,0,0,${(asleep * smooth(0, W, ms) + dark * smooth(0.45, 0.85, u)).toFixed(3)})`;
     ctx.fillRect(0, 0, vw, vh);
 
     // The wake: the horizon brightens slowly with an uneasy throb that settles as it finishes; the disk warms behind it.
@@ -505,20 +511,23 @@ export class OrbitPull {
     const horizon = smooth(0, W * 0.9, ms) * lerp(throb, 1, smooth(W * 0.75, W, ms));
     const lit = smooth(W * 0.25, W * 1.05, ms);
     const R = this.holeR();
-    const Rs = HOLE.R;
+    const Rs = R / px;
     // The disk carries on at its idle spin through most of the wake, then spins up from near its end.
     const phase = this.s.diskPhase0 + (ms / 1000) * HOLE.idleSpin + spinUp(ms);
     const hs = { x: (hole.x - scene.left) / px, y: (hole.y - scene.top) / px };
 
     const blit = (part: 'back' | 'core' | 'front') => {
+      if (px === 0) return; // the scene has no size on the page (hidden): there is no hole to draw over
       const d = this.dctx;
+      if (hole.by !== 'flat' && !(hole.by === 'still' && part === 'core')) return; // a room's hole has its own disk
       d.clearRect(0, 0, scene.sw, scene.sh);
-      if (part === 'core') this.drawCore(hs.x, hs.y, Rs, horizon);
+      if (part === 'core') this.drawCore(hs.x, hs.y, Rs, horizon, hole.by === 'still' ? '#fff0c8' : '#9ce0ff');
       else this.drawDisk(hs.x, hs.y, Rs, phase, lit, part);
       ctx.setTransform(bgScale, 0, 0, bgScale, 0, 0);
       ctx.drawImage(this.diskCanvas, scene.left, scene.top, scene.width, scene.height);
     };
 
+    if (hole.by === 'room') this.s.wake({ spin: spinUp(ms), heat: Math.max(lit, horizon * 0.5), fall: clamp01((u - ORBIT_PHASES.entitiesJoin) / THINGS_FALL) });
     blit('back');
     this.drawRings(ctx, 'back', u, t, R, bgScale);
     blit('core');
@@ -540,11 +549,11 @@ export class OrbitPull {
    * The horizon brightening. The shadow itself is the world's (under this canvas), so the live cursor and entities stay
    * visible over it; what passes behind the hole is clipped out instead (see `behindShadow`).
    */
-  private drawCore(hx: number, hy: number, R: number, lit: number) {
+  private drawCore(hx: number, hy: number, R: number, lit: number, ink: string) {
     const d = this.dctx;
     if (lit <= 0) return;
     d.globalAlpha = lit;
-    d.fillStyle = '#9ce0ff';
+    d.fillStyle = ink;
     const ring = R + 1;
     const steps = Math.ceil(ring * 6.5);
     for (let k = 0; k < steps; k++) {

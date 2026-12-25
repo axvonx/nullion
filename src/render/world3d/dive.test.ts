@@ -1,5 +1,5 @@
 // @vitest-environment happy-dom
-import { existsSync } from 'node:fs';
+import { existsSync, readFileSync } from 'node:fs';
 import { beforeAll, describe, expect, it, vi } from 'vitest';
 import type { StackMode } from '../../core/layers';
 import { layerIndexAt, layersFor, rulesFor } from '../../core/modes';
@@ -32,6 +32,11 @@ describe('the packed rooms', () => {
       expect(stills && has(stills.wide) && has(stills.phone), `${id}'s stills`).toBe(true);
     }
   });
+  it("has a Landauer room that says where its hole is and wakes it for the finale (pack.mjs, after a change to its scene)", () => {
+    const code = rooms.rooms.landauer.parts.filter((f) => f.startsWith('landauer-')).map((f) => readFileSync(`public/world/${f}`, 'utf8')).join('');
+    expect(code).toContain('SP_HOLE');
+    expect(code).toContain('SP_WAKE');
+  });
   it('has the code of every one-off way down', () => {
     for (const c of CROSSINGS) {
       const way = rooms.rooms[c.into as keyof typeof rooms.rooms].way;
@@ -54,7 +59,7 @@ describe('the camera', () => {
   });
   const dive = (goal: () => number, mode: StackMode = 'daily') => new Dive({ mode, day: 1, goal, source: PACKED, quiet: async () => {}, stillOnly: true, onGiveUp: () => {} });
   const ctx = () => document.createElement('canvas').getContext('2d')!;
-  const go = (d: Dive, depth: number, o: { W?: number; H?: number; frozen?: boolean; reduced?: boolean; mode?: StackMode; dive?: { way: Passage; p: number } } = {}) => d.draw(ctx(), { W: 96, H: 60, depth, dt: 1 / 30, frozen: false, reduced: false, mode: 'daily', ...o });
+  const go = (d: Dive, depth: number, o: { W?: number; H?: number; frozen?: boolean; reduced?: boolean; mode?: StackMode; shift?: number; dive?: { way: Passage; p: number } } = {}) => d.draw(ctx(), { W: 96, H: 60, depth, dt: 1 / 30, frozen: false, reduced: false, mode: 'daily', ...o });
 
   it.each(STACKS)('stands in the right room at every depth of %s, never between two, and never goes back up as depth grows', (mode) => {
     let depth = 0;
@@ -139,6 +144,27 @@ describe('the camera', () => {
     d.park();
     draw(0, false);
     expect(asked).toEqual([DAILY[0]!.id]);
+  });
+
+  it.each([['wide', 96, 60], ['upright', 60, 130]] as const)('says where the hole of the last room is, for the finale, and slides it with the view: %s', (_, W, H) => {
+    const end = FLOOR.endless + 300; // a run may pass the end by a whole answer
+    const d = dive(() => end, 'endless');
+    const see = (shift: number) => {
+      go(d, end, { W, H, mode: 'endless', shift });
+      return d.hole()!;
+    };
+    const rest = see(0);
+    expect(rest.by).toBe('still'); // no living room here: its picture's
+    expect(Math.abs(rest.x - W / 2)).toBeLessThan(2);
+    expect(rest.r).toBeGreaterThan(W * 0.1);
+    for (const shift of [5, -5]) expect(see(shift).y).toBeCloseTo(rest.y + shift, 5);
+    expect(see(0).y).toBeCloseTo(rest.y, 5);
+  });
+
+  it('has no hole in any other room', () => {
+    const d = dive(() => 2400, 'endless');
+    go(d, 2400, { mode: 'endless' });
+    expect(d.hole()).toBeUndefined();
   });
 
   it('leaves every other stack alone', () => {

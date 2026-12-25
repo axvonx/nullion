@@ -1,18 +1,18 @@
-# The daily's 3D world
+# The 3D world
 
-The daily goes down through ten 3D rooms, one per layer, drawn live in game pixels (owner, 2026-12-24: "push the 3D rework
-to nullion.io first … the endless versions later on"). How the rooms are designed and approved: `design/fidelity/LAYERS.md`.
-Endless and True Endless still use the drawn 2D world (`docs/world.md`), which only debug builds can reach.
+The daily goes down through ten 3D rooms, one per layer, drawn live in game pixels, and Endless through 33 (owner, 2026-12-24: "push the
+3D rework to nullion.io first … the endless versions later on"; 2026-12-25: "great, greenlit, bring them into the game"). How the
+rooms are designed and approved: `design/fidelity/LAYERS.md`. True Endless, debug only, still uses the drawn 2D world (`docs/world.md`).
 
 ## The parts (`src/render/world3d/`)
 
 | File | What it holds |
 |---|---|
-| `mount.ts` | Puts the world behind the game (`mountDaily`); whether this browser can draw 3D; when it is quiet enough to build. |
+| `mount.ts` | Puts the world behind the game (`mountWorld`); whether this browser can draw 3D; when it is quiet enough to build. |
 | `dive.ts` | `Dive`, a `Backdrop` (`scene.ts`): where the camera is, the fall, which rooms stand, falling back to stills, what is under the pointer. |
 | `room.ts` | `Room`, one living room in its own hidden frame: building, warming up, drawing at a rate the machine can carry. `StillRoom`, its baked picture. |
 | `files.ts`, `rooms.json` | Which packed files make a room. |
-| `crossings.ts` | The one-off ways down, by pair of layers. |
+| `crossings.ts` | The one-off ways down, by the room they lead into. |
 | `cast.json` | What each thing in a room is, for the Field Manual. |
 
 `scene.ts` draws the game over it (cursor, trail, reactions); `collectibles` still serves the 2D world, `Dive.hit` the rooms.
@@ -52,6 +52,9 @@ Endless and True Endless still use the drawn 2D world (`docs/world.md`), which o
   `props3t-kit.js`). `dive/safecheck.mjs` lists what is still hidden.
 - **Upright phones** have their own shot of each room; the picture fills 74 % of the height and fades behind the answer box (the first screen has no box there: its floor goes on to the edge).
 - **Reduced motion** cuts straight to the new depth.
+- **The end of Endless** plays from the Landauer room's own hole. The page measures where it is with the camera that draws it (`SP_HOLE`), `Dive.hole`
+  says so in scene pixels, and the view slides until it is centred (`shift`). The finale draws no disk of its own there: it wakes the room's (`SP_WAKE`:
+  spin, heat, and everybody and the rock winding in, `scenes/landauer/z5-3t.js`). A still picture can't wake; its hole's place is `STILL_HOLE` in `dive.ts`.
 
 ## Changing a room
 
@@ -63,8 +66,12 @@ The workshop is `.lavish/fidelity/` (not in git; tracked copy in `design/fidelit
 
 `?world=3d&from=workshop` shows the pages as they are, before packing (`docs/debug.md`).
 
-## Endless until its rooms exist
+## Endless
 
-Enter endless and Resume endless run open `src/ui/endless-wip.ts`: some of the cast in hard hats round unfinished stairs, and a
-Return button. Saved runs are not touched. Its scene is one script (`wip-*.js`), fetched when first opened, built by
-`.lavish/fidelity/wip/build.mjs`, which has two more signs (`WHICH`). The debug build's Stack mode still plays Endless.
+- The same `Dive` with the Endless stack (`mode`): 33 rooms, ten of them the daily's, each come down into by its own way
+  (`crossingInto`; a daily room is entered by the daily's way). Only True Endless is still the drawn 2D world.
+- Its layers are 55 frames and more, and an answer pushes dozens, so the lens eases over a share of the layer (`EASE_SHARE`)
+  instead of seven frames. `landauer` hardly slides: its hole must stay in the picture, because the end of a run plays there.
+- Ways play at the length they were picked at (3.3 to 5.4 s). They were halved for a day; the owner, 2026-12-25: "I much prefer
+  the longer falls that show the detail and soundwork".
+- Until 2026-12-25 a sign, "Not finished", stood in its place (its scene is kept in `design/fidelity/wip`).

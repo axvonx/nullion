@@ -1540,6 +1540,7 @@ ${REVEAL_HTML}`;
       cursorWarp: (warp) => this.scene!.setCursorWarp(warp),
       worldWarp: (warp) => this.scene!.setWorldWarp(warp),
       hole: () => this.scene!.landauerHoleCss(),
+      wake: (w) => this.scene!.wakeHole(w),
       viewShift: (px) => this.scene!.setViewShift(px),
       stack: {
         blocks: this.layerStack.blockEls(),

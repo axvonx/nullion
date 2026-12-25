@@ -179,22 +179,6 @@ status: draft
 
 Resume endless run ▾
 
-## end-card.endless.wip
-where: the screen in Endless's place until it has its 3D rooms; its sign says the same in pixel letters, this is what a screen reader hears
-when: Enter endless or Resume endless run is pressed
-max: 60
-status: draft
-
-Endless is not finished.
-
-## end-card.endless.return
-where: the only button on that screen
-when: it is open; goes back to the end card
-max: 12
-status: draft
-
-Return
-
 ## end-card.endless.best
 where: under Share result on an Endless end card
 when: an Endless run has ended and an earlier run went deeper (or as deep)
