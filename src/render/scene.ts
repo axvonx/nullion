@@ -118,6 +118,8 @@ export type Cheer = 'found' | 'new-layer' | 'again' | 'hint';
 export interface Passage {
   /** How long it takes. */
   readonly ms: number;
+  /** The way down made for the last pair of rooms it passes, if it takes one: which, and when it is half over and when it begins (ms from the start). */
+  readonly crossing?: { readonly id: string; readonly begins: number; readonly mid: number } | undefined;
   /** The depth the camera is at, `p` of the way through (0 to 1): a layer's first frame once its room is the one in view. */
   depth(p: number): number;
 }
@@ -158,6 +160,9 @@ interface Reaction {
 }
 
 
+/** A way down that begins later than this (ms) has a fall of its own before it. */
+const FALL_BEFORE_MS = 350;
+
 /** How long a dive of `frames` takes: bigger tiers dive farther, faster and for longer. */
 export function diveMs(frames: number, fast = false): number {
   return fast ? 260 + 120 * Math.sqrt(frames) : 650 + 330 * Math.sqrt(frames);
@@ -183,6 +188,8 @@ interface Dive {
   moving?: boolean;
   /** The backdrop's camera sets this dive's length and pace. */
   way?: Passage;
+  /** The way down it takes is heard as a recording, landing included: the layer it comes down into. */
+  heard?: LayerId;
   pop?: { text: string; tier: TierId };
 }
 
@@ -1128,6 +1135,7 @@ export class Scene {
 
   /** Glide to a depth (scroll mode, debug). Cancels any dive or sequence in progress. */
   setTarget(depth: number, immediate = false) {
+    if (this.dive?.heard) sound.stopReactions();
     this.dive = undefined;
     this.queue = [];
     this.onQueueDone = undefined;
@@ -1314,7 +1322,13 @@ export class Scene {
       this.farReleasing = true;
     }
     if (d.react) {
-      sound.playDive(Math.round(d.to - d.from), d.react, layersFor(this.stackMode)[layerIndexAt(this.depth, this.stackMode)]!.id, d.dur);
+      const from = layersFor(this.stackMode)[layerIndexAt(this.depth, this.stackMode)]!.id;
+      const own = d.way?.crossing;
+      // from when the dive was due, which a slow frame may have passed already
+      if (own && sound.playWay(own.id, (own.mid - (performance.now() - d.start)) / 1000)) d.heard = layersFor(this.stackMode)[layerIndexAt(d.to, this.stackMode)]!.id;
+      // a recording has its own setting off, landing and note; only a fall through other rooms before it still has the plunge
+      if (!d.heard) sound.playDive(Math.round(d.to - d.from), d.react, from, d.dur);
+      else if (own && own.begins > FALL_BEFORE_MS) sound.playDive(Math.round(d.to - d.from), d.react, from, own.begins);
     }
   }
 
@@ -1325,7 +1339,7 @@ export class Scene {
       this.landThudStart = now;
       this.landThudMag = d.to - d.from >= 10 ? 3 : 2;
     }
-    if (d.react) sound.playLand(Math.round(d.to - d.from), d.react, layersFor(this.stackMode)[layerIndexAt(this.depth, this.stackMode)]!.id);
+    if (d.react && !d.heard) sound.playLand(Math.round(d.to - d.from), d.react, layersFor(this.stackMode)[layerIndexAt(this.depth, this.stackMode)]!.id);
     // Landing in a new layer: its arrival flourish waits until the player unwinds back to the world (`arrive`).
     const layers = layersFor(this.stackMode);
     const to = layers[layerIndexAt(d.to, this.stackMode)]!.id;
@@ -1464,7 +1478,8 @@ export class Scene {
         }
       }
       this.lastLayer = layerIdx;
-      sound.playLayerCross(layer.id);
+      if (this.dive?.heard === layer.id) sound.setLayer(layer.id);
+      else sound.playLayerCross(layer.id);
     }
   }
 
@@ -1914,7 +1929,7 @@ export class Scene {
     if (form !== this.lastForm) {
       if (this.lastForm !== undefined) {
         if (!reduced) this.morphStart = now;
-        sound.playMorph(layerId);
+        if (this.dive?.heard !== layerId) sound.playMorph(layerId);
       }
       this.lastForm = form;
     }

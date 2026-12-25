@@ -10,6 +10,14 @@ player-facing release notes, when they exist, live in `writing/`.
 
 - Endless is open again, in 3D: 33 rooms, a way down of its own into each, and its end plays at the last room's black hole. (minor)
 - The Field Manual's second volume takes in the Endless rooms: pages and plates for every critter and prop in them (their words are an agent's, for now); it lists what the rooms hold and whatever you have already logged. (minor)
+- The nine ways down between the daily's rooms have sounds of their own, made from real recordings to fit what is on screen: a cable car, a book the size of a stair, hidden gears, lock springs, splitting ice and the rest. They replace the plunge and landing sounds there, and Settings links to the recordings' makers. (minor)
+
+## 0.31.0-alpha — 2026-12-25
+
+- Finished days and Endless runs keep each round's prompt, answer and rejected guesses, so achievements and old end cards can look back at them; days already played keep only their tiers. (minor)
+
+## 0.30.1-alpha — 2026-12-25
+
 - The ways down between the daily's rooms take as long as they were made to again (2 to 4.4 s), so their detail and sound have room. (patch)
 
 ## 0.30.0-alpha — 2026-12-25

@@ -1,4 +1,5 @@
 import type { StackMode } from '../../core/layers';
+import { sound } from '../../audio/sound';
 import type { Scene } from '../scene';
 import { Dive } from './dive';
 import { PACKED, type RoomSource } from './files';
@@ -31,6 +32,7 @@ export function mountWorld(scene: Scene, mode: StackMode, day: number, o: MountO
     const since = Date.now();
     while (Date.now() - typed < PAUSE_MS && Date.now() - since < LONGEST_WAIT_MS) await new Promise((r) => setTimeout(r, 100));
   };
+  const still = o.stillOnly || !canDraw3d();
   const dive = new Dive({
     mode,
     day,
@@ -38,12 +40,13 @@ export function mountWorld(scene: Scene, mode: StackMode, day: number, o: MountO
     ...(o.onWindow ? { onWindow: o.onWindow } : {}),
     quiet,
     goal: () => scene.goal,
-    stillOnly: o.stillOnly || !canDraw3d(),
+    stillOnly: still,
     onGiveUp: (why, slow) => {
       console.warn(`world: still pictures from here on: ${why}`);
       if (slow) o.onSlow?.();
     },
   });
   scene.backdrop = dive;
+  if (!still) sound.wantWays(); // a still picture takes the usual falls
   return dive;
 }

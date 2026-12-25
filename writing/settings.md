@@ -251,3 +251,11 @@ max: 60
 status: draft
 
 The answer bank this build plays
+
+## settings.credits.label
+where: the link to the recordings' makers, after the bank version at the foot of Settings
+when: Settings is open
+max: 16
+status: draft
+
+sound credits

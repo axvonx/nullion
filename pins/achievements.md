@@ -1,7 +1,7 @@
 ---
 kind: work
 pinned: 2026-12-03
-reviewed: 2026-12-21
+reviewed: 2026-12-25
 size: sweeping
 ---
 # Achievements: build the real list
@@ -11,7 +11,8 @@ size: sweeping
 
 The design session happened (2026-12-03, `USER-PROFILE-PLAN.md`) and the look is built in the debug build with
 placeholder achievements. Left: the owner's ticks and names on `REVIEW-achievements.md`, then building the ticked ones
-into `src/game/` in place of the placeholders. Pins that wait on it name it in their `wake`. Also waiting on the real
+into `src/game/` in place of the placeholders. Pins that wait on it name it in their `wake`. The first release is
+the daily and Field Manual achievements; Endless ones wait until it reopens (owner, 2026-12-25: "yes, for now"). Also waiting on the real
 list: revives, "The Full Stack", machine unlocks.
 
 **Looks in 3D (2026-12-25, `.lavish/achievements/index.html`; sources and takes in `design/achievements/`):** the owner let go of the rule of 2026-12-03

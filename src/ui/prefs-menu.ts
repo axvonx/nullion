@@ -380,7 +380,11 @@ export function mountPrefsMenu(root: HTMLElement, slot: HTMLElement): { open(): 
   bank.rel = 'noopener';
   bank.textContent = BANK_LABEL;
   bank.title = text('settings.bank.tooltip');
-  build.append(`${VERSION_LABEL} · `, bank);
+  const credits = document.createElement('a');
+  credits.href = './sound-credits.txt'; // whose recordings the ways down are made from (their licences ask for it)
+  credits.target = '_blank';
+  credits.textContent = text('settings.credits.label');
+  build.append(`${VERSION_LABEL} · `, bank, ' · ', credits);
   foot.append(build);
   modal.body.append(foot);
 
