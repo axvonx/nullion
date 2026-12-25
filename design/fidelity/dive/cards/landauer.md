@@ -1,0 +1,6 @@
+# The way down into the Landauer limit (landauer): card
+Forgetting one bit costs heat; it is the last thing any computer pays. The verb is "forget".
+1. The tape burns (built): a punched tape as wide as a road hangs in the dark like one great corkscrew, and a small fire runs down it, round and round, keeping level with you. What it has passed is gone and only sparks are left; they fall ahead of you to where something waits. The last length of tape reaches out into the glowing disk of the hole, and the fire goes in after it: the heat of everything ever forgotten.
+2. Wiped (sketch): a blackboard as high as a cliff with the names of all the layers you came through; a sponge goes down it, and the chalk dust it leaves is red hot.
+3. One ball (sketch): one white ball in a glass cylinder, and a piston that leaves it less and less room; the glass begins to glow. The way physicists think about the limit (Szilard's engine).
+Key: black, cold blue paper, one fire: the room's own two colours, and the fire turns the one into the other. Neighbours: "The one that gets through" (a rain of lights, then solid stone) has many lights and a ground; here there is one, and no ground, wall or roof at all. No opening to pass: the hole is far below from half way on and comes up to its place.

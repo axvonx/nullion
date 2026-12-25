@@ -1,0 +1,6 @@
+# The way down into Application in Endless (application, after Browser): card
+A web page was one window among many. Under it are all the others: programs for painting, reckoning, music, letters. The verb is "open".
+1. The window that is the place (built): you drop out of the bottom edge of the browser's window and find it was one window among others, as big as shop windows, each a little box with its program at work inside. A white arrow has taken hold of one of them and drags it down beside you. In that one you see the square itself, from high up, coming nearer as you sink. The arrow lets go, clicks, and the window grows past every edge of the picture: you are in it.
+2. Out of the machine (sketch): one capsule picked from the glass globe rolls down through a vending machine as big as a house, and out by its flap: how one gets a program.
+3. The launch (sketch): a ship as high as a house, painted like an icon, slides down its ways beside you under flags; that is what starting a program is called.
+Key: the lightest and most colourful of all: enamel in six colours on deep blue. Neighbours: Down with the parcels (Browser) is open sky with things on parachutes; the great loom (Bytecode) is inside warm wood. Here you are before a wall of boxes, one thing goes down in front of it, and the room is entered through a window that opens, not from above.
