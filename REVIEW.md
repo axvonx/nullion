@@ -8,10 +8,10 @@ queue current").
 
 ## Waiting since 2026-12-25
 
-1. **Endless in 3D** is online since 0.33.0-alpha, with the way you picked into every room; the 24 new ways use the usual fall's sounds until theirs are made. Phones: the blank lower quarter and the "not an upright picture" crash are fixed, checked on emulated phones and tablets only. If anything odd is left on your own phone, the model, browser and message are what's needed.
+1. **Endless in 3D** is online since 0.33.0-alpha, with the way you picked into every room; the 24 new ways use the usual fall's sounds until theirs are made (item 4). Phones: the blank lower quarter and the "not an upright picture" crash are fixed, checked on emulated phones and tablets only. If anything odd is left on your own phone, the model, browser and message are what's needed.
 2. **Achievements:** the look (G2, your brightness) and an Error rarity, for the perfect day only, are settled. Still yours: the names and ticks on `REVIEW-achievements.md`, which has 16 new ideas since 2026-12-25.
 3. **The words** of the new Field Manual pages (now Endless's too) are an agent's, for you to rewrite: `npm run writing:report -- --pages`.
-4. **Sounds for the 3D daily.** The nine ways down are greenlit (2026-12-25, with a low C ending the clocks and the shaft) and in the game, refitted to the longer falls you brought back; nobody has heard them at those lengths yet, so give them a listen in the game (the clocks now hold nearly half a second of silence before their last note). Putting them online needs your yes. Next: critters and props with a "Listen to the layer" demo, starting with one room; then the vault door, rings and furnace as set pieces.
+4. **Sounds for the 3D rooms.** The daily's nine ways down are online since 0.32.0-alpha, refitted to the longer falls; give them a listen at those lengths (the clocks hold nearly half a second of silence before their last note). Waiting for your ear, on two Lavish pages: the **Application room** live with 19 critter and prop sounds (`.lavish/sound3d/layer.html`; does the whole room feel right, before the other rooms are made), and **five ways down of Endless** (loom, closing books, joining pipes, spinning plates, tumbling blocks; `.lavish/sound3d/endless.html`). Putting any of them in the game or online needs your yes. Then: the other rooms, the other 19 ways of Endless, and the vault door, rings and furnace as set pieces.
 
 ## Review sheets, most important first
 
