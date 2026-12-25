@@ -506,6 +506,8 @@
    "billboard-internet",
    "cerberus-kernel-entry",
    "cowboy-internet",
+   "crit-internet",
+   "crit-internet-drone",
    "drone-internet",
    "echo-hare-internet",
    "full-windsock-internet",
@@ -537,6 +539,7 @@
   "critters": [
    "angler-browser",
    "cookie-mouse-browser",
+   "crit-browser",
    "dark-mode-pigeon-browser",
    "fetch-dog-browser",
    "ghost-drawer-uarch",
@@ -569,6 +572,8 @@
   "critters": [
    "cafe-babe-bytecode",
    "comment-mangle-bytecode",
+   "crit-bytecode",
+   "crit-opcodebyte",
    "eight-teeth-bytecode",
    "hat-toad-bytecode",
    "hound-bytecode",
@@ -594,6 +599,7 @@
  "jit": {
   "critters": [
    "chameleon-jit",
+   "crit-jit",
    "leshy-runtime",
    "light-lifter-jit",
    "loop-unroller-jit",
@@ -617,6 +623,8 @@
  "linker": {
   "critters": [
    "blobfish-linker",
+   "crit-linker",
+   "crit-linker-alt",
    "cuckoo-linker",
    "half-second-linker",
    "missing-piece-linker",
@@ -642,6 +650,8 @@
    "bottomless-bin-kernel-vfs",
    "card-swapper-kernel-entry",
    "cerberus-kernel-entry",
+   "crit-kernel-entry",
+   "crit-kernel-entry-alt",
    "dangling-shadow-userspace",
    "gauge-crab-kernel-vfs",
    "lost-found-sack-kernel-vfs",
@@ -666,6 +676,8 @@
  "kernel-vfs": {
   "critters": [
    "bottomless-bin-kernel-vfs",
+   "crit-kernel-entry-alt@kernel-vfs",
+   "crit-kernel-entry@kernel-vfs",
    "dangling-shadow-userspace",
    "gauge-crab-kernel-vfs",
    "lost-found-sack-kernel-vfs",
@@ -689,6 +701,7 @@
   "critters": [
    "book-gap-mm-kernel-mm",
    "cow-kernel-mm",
+   "crit-threadbot@kernel-mm",
    "dead-beef-kernel-mm",
    "hahakigami-kernel-mm",
    "heron-kernel",
@@ -719,6 +732,8 @@
   "critters": [
    "blk-parity-kernel-block",
    "blk-retry-kernel-block",
+   "crit-kernel-entry-alt@kernel-block",
+   "crit-kernel-entry@kernel-block",
    "golem-firmware",
    "gremlin-drivers",
    "hasty-disk-kernel-block",
@@ -740,6 +755,7 @@
  "kernel-sched": {
   "critters": [
    "b6-r1-key-ring-1",
+   "crit-threadbot@kernel-sched",
    "dormouse-kernel-sched",
    "fair-jug-kernel-sched",
    "fate-kernel-sched",
@@ -770,6 +786,7 @@
    "arch-sign-kernel-arch",
    "arch-tumble-kernel-arch",
    "b6-r1-key-ring-1",
+   "crit-spurious",
    "dormouse-kernel-sched",
    "fair-jug-kernel-sched",
    "fate-kernel-sched",
@@ -799,6 +816,7 @@
   "critters": [
    "all-ones-bus-fabric",
    "centipede-bus-fabric",
+   "crit-bus-fabric",
    "eels-bus-fabric",
    "gremlin-drivers",
    "marmot-internet",
@@ -823,6 +841,7 @@
    "b6-vmm-cuckoo-vmm",
    "b6-vmm-jack-vmm",
    "baku-vmm",
+   "crit-vmm",
    "hermit-guest",
    "horse-vmm",
    "kitsune-browser",
@@ -847,6 +866,7 @@
    "b6-ept-screen-ept",
    "big-slippers-ept",
    "centipede-ept",
+   "crit-ept",
    "foreshadow-ept",
    "raccoon-kernel",
    "rowhammer-ept",
@@ -866,6 +886,7 @@
  "smram": {
   "critters": [
    "b6-r2-padlock-ring-2",
+   "crit-smram",
    "dust-sheet-smram",
    "memory-sinkhole-smram",
    "peek-chest-smram",
@@ -892,6 +913,7 @@
    "barrel-organ-me-minix-user",
    "biting-laptop-me-minix-user",
    "cricket-me-minix-user",
+   "crit-me-minix-user",
    "domovoi-userspace",
    "dormouse-me-minix-user",
    "ghost-tray-me-minix-user",
@@ -916,6 +938,7 @@
    "arch-tumble-kernel-arch",
    "b6-r1-key-ring-1",
    "bolt-press-me-minix-kern",
+   "crit-me-minix-kern",
    "leap-second-kernel-arch",
    "pantograph-me-minix-kern",
    "sandglass-runner-me-minix-kern",
@@ -937,6 +960,7 @@
   "critters": [
    "blobfish-microcode",
    "coelacanth-microcode",
+   "crit-uarch@microcode",
    "every-lever-microcode",
    "fine-work-cabinet-microcode",
    "halt-catch-fire-microcode",
@@ -959,6 +983,7 @@
  "uarch": {
   "critters": [
    "bat-bus-fabric",
+   "crit-uarch",
    "fever-haze-uarch",
    "finish-first-door-microcode",
    "ghost-drawer-uarch",
@@ -986,6 +1011,7 @@
  "rtl": {
   "critters": [
    "cat-rtl",
+   "crit-rtl",
    "either-not-both-rtl",
    "evolved-circuit-rtl",
    "glitch-spike-rtl",
@@ -1011,6 +1037,8 @@
   "critters": [
    "cm-darkblock-cmos",
    "cm-leak-cmos",
+   "crit-cmos",
+   "crit-cmos-pair",
    "fin-swimmer-cmos",
    "hamster-cmos",
    "hole-queue-cmos",
@@ -1036,6 +1064,7 @@
  "litho": {
   "critters": [
    "bunny-suit-litho",
+   "crit-litho",
    "firefly-litho",
    "hot-ring-litho",
    "li-droplet-litho",
@@ -1062,6 +1091,7 @@
    "bg-wide-bandgap",
    "bunny-suit-litho",
    "coil-bandgap",
+   "crit-bandgap",
    "firefly-litho",
    "li-droplet-litho",
    "mushroom-litho",
@@ -1089,6 +1119,7 @@
    "bg-bloch-bandgap",
    "bg-wide-bandgap",
    "coil-bandgap",
+   "crit-demon",
    "jellyfish-landauer",
    "la-hide-landauer",
    "la-tweezer-landauer",
