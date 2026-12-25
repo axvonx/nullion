@@ -8,8 +8,9 @@ queue current").
 
 ## Waiting since 2026-12-25
 
-1. **Landauer limit's room:** three versions with a much bigger black hole, no name, far less in it (`layer-landauer.html`, `-z6`, `-z7` in `.lavish/fidelity/`).
-2. **Achievements** (`.lavish/achievements/index.html`): D and G together, three ways (H1 to H3); pick one.
+1. **Going down in Endless** (`.lavish/fidelity/going-down-endless.html`): ways into Browser, Bytecode, JIT compiler and Dynamic linker, three each; which
+   of three Landauer rooms (bigger black hole, no name, far less in it); and whether later rooms get one built way plus two sketches.
+2. **Achievements** (`.lavish/achievements/index.html`): G with the colours lighting along the chip's edges is being built, as you asked.
 3. **The words** of the new Field Manual pages and the Endless sign are an agent's, for you to rewrite: `npm run writing:report -- --pages`.
 
 ## Review sheets, most important first

@@ -5,7 +5,7 @@ Read `WAYS-BRIEF.md` beside this file and follow it, with the changes below. The
 What differs from the daily:
 - The game cannot show Endless rooms yet. Film from the room's own page: `zsh tools/props/slot.sh node dive/way.mjs <room> <way> <out prefix>` (violet is where the room above still rests). Skip `exact.mjs`, `crossings.ts` and packing; touch nothing under `/Users/axvon/nullion/src`.
 - For the end check use `node dive/arrive.mjs fidelity <room>` (the other copy is the same folder: only the ends matter).
-- The phone: there is no phone film tool for these pages. Copy `way.mjs` into your art folder and film with the page's `paintPhone(t, w, h, { view: 'daily' })`, or say plainly that the phone was not checked.
+- The phone: there is no phone film tool for these pages. Copy `way.mjs` into your art folder and film with the page's `paintPhone(t, w, h) (no `view`: these pages have only their own phone shot, and `daily` throws)`, or say plainly that the phone was not checked.
 - Fetched references need a public licence and a generic client name.
 
 Coordinator's reading: depart from it if you have something better.
