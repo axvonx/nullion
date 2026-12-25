@@ -9,3 +9,5 @@ Key: violet rock in the dark, teal that lights up only near the globe, one coppe
 Middle column: open air of the shaft; the globe keeps left of it.
 Differs from rtl (flat paper, one blue, a line drawn): deep space with three walls, three colours, soft things that move as a wave. Differs from ept's plumb bob: that one only passes, this one makes everything near it get up. Differs from the block layer's pipes and VFS's roots: the light is not in the wires, it goes with the globe.
 Dropped: a magnet and iron filings (the toy workshop above has a magnet), crystals that grow (the next room is a crystal cave), automatic doors (one more hatch).
+
+Revision (owner: let it keep falling and tunnel through the ground, with a deliberate glitch): the globe no longer sinks into the gate. It stops above the floor, glitches, and passes to the other side slice by slice; the version before is in first/.
