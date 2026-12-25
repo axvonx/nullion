@@ -73,6 +73,10 @@ so there is no lasting way to mix them). `src/debug/world3d.ts` sets `Scene.back
   hidden frame. Until a room has loaded (about 20 s for all six), the 2D world shows.
 - Options: `&day3d=N` (which day's critters), `&phone=crop|pan|whole` (upright screens), `&rooms=N` (how many rooms load
   at the start, default 6; `0` is the 2D world, for comparing), `&warm=N` (how often they are drawn while loading).
+- `&dive=<name>`: how rooms change places (`src/debug/world3d-crossings.ts`; eight to choose from, 2026-12-24): `drop`,
+  `floors`, `pages`, `strips`, `nested` work anywhere; `sky`, `gate`, `wheel` belong to one pair and `drop` plays elsewhere;
+  `own` plays each pair's own where it has one. Without it, the first try's dissolve. Endless has other rooms in between,
+  so a crossing made for a pair does not carry over to it.
 - `design/fidelity/dive/`: `drive.mjs` plays and films real days, `film.sh` makes the film, `stall.mjs` lists every
-  pause over 100 ms, `prof.mjs` says what the long frames do. All run through `tools/props/slot.sh`, one at a time:
+  pause over 100 ms, `styles.mjs` films single dives per crossing (and retakes any that stutter), `prof.mjs` says what the long frames do. All run through `tools/props/slot.sh`, one at a time:
   two together starve each other.

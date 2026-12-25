@@ -3,6 +3,7 @@ import { layerIndexAt, layersFor } from '../core/modes';
 import { enforce } from '../core/enforce';
 import type { Game } from '../game/game';
 import type { Backdrop, Scene } from '../render/scene';
+import { CROSSINGS, type CrossingName } from './world3d-crossings';
 
 /**
  * A trial of the dive through the 3D rooms (`?world=3d`, dev server only; owner, 2026-12-24), to judge its feel in the
@@ -148,6 +149,10 @@ class Dive implements World3d {
   readonly times: number[] = [];
   at = -1;
   loaded = false;
+  /** How rooms change places: `dither` is the first try, the others are world3d-crossings.ts; `own` plays each pair's own where it has one. */
+  style: CrossingName | 'dither' | 'own' = 'dither';
+  /** Where the camera stood when this dive set off. */
+  private setOff = 0;
   private shown = -1;
   private wide = 0;
   private readonly mixA = document.createElement('canvas');
@@ -155,7 +160,7 @@ class Dive implements World3d {
 
   private readonly small = document.createElement('canvas');
 
-  constructor(private readonly day: number, private readonly phone: Phone, private readonly count: number, private readonly rounds: number) {}
+  constructor(private readonly day: number, private readonly phone: Phone, private readonly count: number, private readonly rounds: number, private readonly goal: () => number) {}
 
   private room(id: LayerId): Room {
     let r = this.rooms.get(id);
@@ -235,9 +240,11 @@ class Dive implements World3d {
 
     // the camera follows, quicker the further it has to go, so one layer is a clear step and three are a fall
     const gap = want - this.at;
+    if (gap === 0) this.setOff = this.at;
+    const crossing = f.reduced ? undefined : this.crossingFor(Math.floor(this.at));
     if (f.reduced) this.at = want;
     else if (!f.frozen) {
-      const most = Math.max(0.95, Math.abs(gap) * 1.5) * f.dt;
+      const most = Math.max(0.95, Math.abs(gap) * 1.5) * (crossing?.pace ?? 1) * f.dt;
       const step = gap * (1 - Math.exp(-f.dt * 9));
       const to = this.at + Math.max(-most, Math.min(most, step));
       this.at = Math.abs(want - to) < 0.0015 ? want : to;
@@ -263,6 +270,16 @@ class Dive implements World3d {
       this.shown = main;
       if (main !== i || p === 0) this.room(stack[main]!.id).enter();
     }
+    const end = Math.floor(this.place(this.goal()));
+    if (crossing && end > i && this.at > this.setOff) {
+      const l0 = Math.floor(this.setOff) === i ? this.setOff % 1 : 0;
+      const next = this.room(stack[i + 1]!.id);
+      next.draw(w, { x: 0, y: 0, z: 0 }, now, f.frozen, true);
+      if (room.pic.width !== w) room.draw(w, { x: 0, y: 0, z: 0 }, now, false, true);
+      crossing.draw({ ctx, a: room.pic, b: next.pic, x, y, w, h, W: f.W, H: area, t: clamp01((local - l0) / (1 - l0)), first: Math.floor(this.setOff) === i, last: end === i + 1 });
+      this.times.push(performance.now() - t0);
+      return true;
+    }
     const inRoom: Nudge = { x: 0, y: -MOVE.sink * q, z: MOVE.push * q };
     if (p <= 0) {
       room.draw(w, inRoom, now, f.frozen, gap !== 0);
@@ -277,6 +294,16 @@ class Dive implements World3d {
     this.times.push(performance.now() - t0);
     if (this.times.length > 2000) this.times.shift();
     return true;
+  }
+
+  /** The way out of room i, or undefined for the first try's dissolve. */
+  private crossingFor(i: number) {
+    if (this.style === 'dither') return undefined;
+    const stack = layersFor('daily');
+    const joins = (c: { pair?: readonly [LayerId, LayerId] }) => c.pair?.[0] === stack[i]?.id && c.pair?.[1] === stack[i + 1]?.id;
+    if (this.style === 'own') return Object.values(CROSSINGS).find(joins) ?? CROSSINGS.drop;
+    const c = CROSSINGS[this.style];
+    return 'pair' in c && !joins(c) ? CROSSINGS.drop : c;
   }
 
   /** The next room comes through the old one in the game's dither, from below first, while both rise. */
@@ -326,7 +353,10 @@ export function mountWorld3d(live: { scene: Scene; game: () => Game }): World3d 
     enforce(Number.isInteger(v) && v >= 0 && v <= max, `world3d: ?${name}=${v}`);
     return v;
   };
-  const w = new Dive(day, phone, num('rooms', ROOMS, layersFor('daily').length), num('warm', WARM_ROUNDS, 50));
+  const w = new Dive(day, phone, num('rooms', ROOMS, layersFor('daily').length), num('warm', WARM_ROUNDS, 50), () => live.scene.goal);
+  const style = q.get('dive') ?? 'dither';
+  enforce(style === 'dither' || style === 'own' || style in CROSSINGS, `world3d: ?dive=${style}`);
+  w.style = style as Dive['style'];
   (window as unknown as { world3d: unknown }).world3d = Object.assign(w, live); // the recorder plays the real game through these
   void w.loadAll();
   return w;

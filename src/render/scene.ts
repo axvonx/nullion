@@ -1009,6 +1009,11 @@ export class Scene {
     return this.depth;
   }
 
+  /** The depth the cursor is on its way to. */
+  get goal() {
+    return this.target;
+  }
+
   /** Glide to a depth (scroll mode, debug). Cancels any dive or sequence in progress. */
   setTarget(depth: number, immediate = false) {
     this.dive = undefined;
