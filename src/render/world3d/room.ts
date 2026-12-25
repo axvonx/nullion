@@ -17,6 +17,8 @@ const SHARE = 0.4;
 const LEAST_FPS = 8;
 /** How much more of the machine it may take while the camera moves. */
 const MOVING_SHARE = 1.8;
+/** Shadows are drawn again at most this often, in seconds: every other picture at rest, one in five of a fall. */
+const SHADOW_EVERY = 1 / 12;
 /** Moments of its loops a room is drawn at before anyone sees it, so that what takes long the first time is over. */
 const WARM_AT = [0.17, 0.5, 0.83];
 
@@ -34,6 +36,8 @@ export interface RoomWindow extends Window {
   SP_NUDGE?: Nudge | undefined;
   /** Picture rows the lens has slid down (three/kit.js). */
   SP_DOWN?: number;
+  /** Seconds between two drawings of the shadows, when something that casts one has moved (three/kit.js). */
+  SP_SHADOW_EVERY?: number;
   /** A way down (dive/descents.js), while a dive takes it, and how many of the picture's 170 rows the old room has risen. */
   SP_DESCENT?: Way | undefined;
   SP_GONE?: number;
@@ -138,6 +142,7 @@ export class Room {
     await source.ways(this.id, win);
     await quiet();
     if (this.closed) return;
+    win.SP_SHADOW_EVERY = SHADOW_EVERY;
     win.SP_FULL_ON = true; // its own page stops drawing: the game asks for what it needs
     win.SP_BUILD_ALL();
     await until('its critters', () => win.SP_FINE);

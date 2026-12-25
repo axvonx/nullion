@@ -600,6 +600,18 @@ function finishOn(S, f, paint) {
 }
 function finishGone(S) { if (!S.fin) return; for (const t of [S.fin.snap, S.fin.last, ...S.fin.low, ...S.fin.glow]) t.dispose(); S.fin = null; }
 
+// ---- shadows kept between pictures ---------------------------------------------------------------------------------------
+// Drawing them again is a good part of a picture's time, and the camera's own moves never change them. Where the game asks (SP_SHADOW_EVERY, in seconds), they are drawn again only when something that casts one, or a lamp,
+// has moved, and then at most that often; at once when something came, went, or was hidden. Without it (the workshop) every picture draws them.
+const CAST = new WeakMap(); // scene -> { at, n, m: the places of all that matters }
+function shadowsDue(scene, meshes) {
+  const every = globalThis.SP_SHADOW_EVERY ?? 0; if (!every) return true;
+  scene.updateMatrixWorld(); const who = meshes.filter((m) => m.castShadow), lamps = (scene.userData.lamps ??= (() => { const l = []; scene.traverse((o) => { if (o.isLight) l.push(o); }); return l; })()), all = [...who, ...lamps, ...lamps.map((l) => l.target).filter(Boolean)];
+  const now = performance.now() / 1000, C = CAST.get(scene), M = new Float32Array(all.length * 16); all.forEach((o, i) => M.set(o.matrixWorld.elements, i * 16));
+  const other = !C || C.who.length !== all.length || all.some((o, i) => C.who[i] !== o); if (!other && (now - C.at < every || M.every((v, i) => v === C.m[i]))) return false;
+  CAST.set(scene, { at: now, who: all, m: M }); return true;
+}
+
 // frame(scene, camera, img, o): render, post-process, and write the pixels into img (an ImageData W × H).
 // o: { fl (pass flags), pal (from palette()), mask (Uint8Array W*H: 1 = leave that pixel alone), spread, grain, edge,
 //      crease, ao, s2 (override: true/false; default fl.s2) }. Returns the frame time in ms.
@@ -629,7 +641,7 @@ export function frame(scene, camera, img, o) {
   const only = !!globalThis.SP_MASK_ONLY && !o.mask; // a check that only asks where things are (blinkcheck.mjs): no colour, no light, no shadow
   // compile: nothing is drawn, only the shaders this picture will need are handed to the driver (shoot's 'compile')
   const paint = SHOT?.compile ? (sc, cam) => { r.compile({ traverse: (f) => (sc === scene ? meshes : sc.children).forEach(f), traverseVisible() {} }, cam, sc); } : (sc, cam) => r.render(sc, cam);
-    if (!only) { r.shadowMap.needsUpdate = true;
+    if (!only) { r.shadowMap.needsUpdate = !!SHOT?.compile || shadowsDue(scene, meshes);
   r.setRenderTarget(S.rtColor); r.setClearColor(0x000000, 1); paint(scene, camera); }
   const bandOf = (x) => { const b = x.userData.band; if (b === undefined) throw new Error('three kit: a material without a band'); return b + (x.userData.prop ? (x.userData.own ? 192 : x.userData.critter ? 128 : 64) : 0); };
   // a picture on a plane (userData.cut): only where it has something counts as the critter
