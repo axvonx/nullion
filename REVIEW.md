@@ -11,7 +11,7 @@ queue current").
 1. **Ways down:** the polished daily ones are approved and in the game. Every Endless room has the way you picked, and you greenlit bringing them into the game: being built.
 2. **Achievements:** the look (G2, your brightness) and an Error rarity, for the perfect day only, are settled. Still yours: the names and ticks on `REVIEW-achievements.md`.
 3. **The words** of the new Field Manual pages and the Endless sign are an agent's, for you to rewrite: `npm run writing:report -- --pages`.
-4. **Sounds for the 3D daily, the nine ways down** (`.lavish/sound3d/editor.html`): four new (the floors, the gear train, the great rings, the wall of clocks) to hear for the first time, and the five accepted ones refitted to the shorter falls. They are in the game on the branch `way-sounds`, waiting for the owner's yes to merge and publish. Next: the vault door, rings and furnace as set pieces; still open: whether the other ten small sounds follow the six approved.
+4. **Sounds for the 3D daily.** The nine ways down are greenlit (2026-12-25, with a low C ending the clocks and the shaft) and in the game, refitted to the longer falls you brought back; nobody has heard them at those lengths yet, so give them a listen in the game (the clocks now hold nearly half a second of silence before their last note). Putting them online needs your yes. Next: critters and props with a "Listen to the layer" demo, starting with one room; then the vault door, rings and furnace as set pieces.
 
 ## Review sheets, most important first
 

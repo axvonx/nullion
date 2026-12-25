@@ -1,47 +1,47 @@
 {
   "ledge": {
-    "mid": 1.093,
-    "seconds": 1.4,
+    "mid": 1.393,
+    "seconds": 2.0,
     "to": "runtime"
   },
   "stair": {
-    "mid": 1.143,
-    "seconds": 1.5,
+    "mid": 1.443,
+    "seconds": 2.1,
     "to": "libraries"
   },
   "floors": {
-    "mid": 1.193,
-    "seconds": 1.6,
+    "mid": 1.593,
+    "seconds": 2.4,
     "to": "userspace"
   },
   "shaft": {
-    "mid": 1.293,
-    "seconds": 1.8,
+    "mid": 1.843,
+    "seconds": 2.9,
     "to": "kernel"
   },
   "train": {
-    "mid": 1.243,
-    "seconds": 1.7,
+    "mid": 1.643,
+    "seconds": 2.5,
     "to": "drivers"
   },
   "pins": {
-    "mid": 1.293,
-    "seconds": 1.8,
+    "mid": 1.793,
+    "seconds": 2.8,
     "to": "firmware"
   },
   "rings": {
-    "mid": 1.393,
-    "seconds": 2.0,
+    "mid": 2.043,
+    "seconds": 3.3,
     "to": "ring-1"
   },
   "clocks": {
-    "mid": 1.443,
-    "seconds": 2.1,
+    "mid": 2.193,
+    "seconds": 3.6,
     "to": "ring-2"
   },
   "ice": {
-    "mid": 1.593,
-    "seconds": 2.4,
+    "mid": 2.593,
+    "seconds": 4.4,
     "to": "ring-3"
   }
 }

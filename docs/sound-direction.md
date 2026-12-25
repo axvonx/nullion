@@ -40,7 +40,7 @@ an answer's tier reaction -20.
 |---|---|---|---|
 | Detail | critters, props, minor things in a room | critter -43, prop or place -46 | approved ("works well for critters, props, and minor elements") |
 | Set piece | the room's one big thing (vault door, rings, furnace) | trying -32 | owner: "louder, more profound and sweeping" |
-| Transition | the ways down | -20, five accepted, four new waiting | owner: "that sound becomes the only thing on the screen ... lurching, industrial, almost 'mechanically alive'" |
+| Transition | the ways down | -20, all nine greenlit | owner: "that sound becomes the only thing on the screen ... lurching, industrial, almost 'mechanically alive'" |
 
 - **Details:** one or two clean recordings per event, rounded attacks, little above 3 kHz, most small movements silent, and
   the event the eye follows loudest. All of a room's details at once must stay under a wrong answer.
