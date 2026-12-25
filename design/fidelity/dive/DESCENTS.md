@@ -24,6 +24,12 @@ twelve ways are in `unpicked/2026-12-25/`, cards in `cards/`. The sign in front 
 
 Endless next (owner, the same morning: "kick off some subagents to work on layer transitions in endless now").
 
+**Endless, picked the same morning:** Browser: down with the parcels (`parcels`). Bytecode: the great loom (`harness`). JIT compiler: the furnace's
+throat (`throat`). Dynamic linker: between the closing books (`books`), over the recommended one: "This just adds more variation so it's not all
+identical". Unpicked ones in `unpicked/2026-12-25/`. From here on one built way and two sketches a room (`WAYS-ENDLESS-ONE-BRIEF.md`), and every picked
+way, the daily's too, gets "texture and polish" (`POLISH-BRIEF.md`), shown all at once when all of it is done. Landauer's room: Whole, with a slider for
+how near the hole is.
+
 **Later:** extend the taller rooms and the usual fall to the other daily rooms, filling floors that run thin below the
 frame (Application's brick, Libraries' carpet, Userspace's road, Kernel's floor); measure live speed with `live.mjs`
 (on 2026-12-24 one dive ran at 53 and 20 pictures a second with 12 GB locked by the system); the overnight batch.

@@ -8,8 +8,7 @@ queue current").
 
 ## Waiting since 2026-12-25
 
-1. **Going down in Endless** (`.lavish/fidelity/going-down-endless.html`): ways into Browser, Bytecode, JIT compiler and Dynamic linker, three each; which
-   of three Landauer rooms (bigger black hole, no name, far less in it); and whether later rooms get one built way plus two sketches.
+1. **Landauer limit:** Whole is picked; a slider for how near the black hole sits is being made, for you to set.
 2. **Achievements** (`.lavish/achievements/index.html`): G with the colours lighting along the chip's edges is being built, as you asked.
 3. **The words** of the new Field Manual pages and the Endless sign are an agent's, for you to rewrite: `npm run writing:report -- --pages`.
 
