@@ -6,7 +6,7 @@ import { layerIndexAt, layersFor, rulesFor } from '../../core/modes';
 import type { TierId } from '../../core/tiers';
 import type { Passage } from '../scene';
 import { CROSSINGS, crossingInto } from './crossings';
-import { Dive } from './dive';
+import { Dive, pictureFor } from './dive';
 import { PACKED } from './files';
 import rooms from './rooms.json';
 
@@ -51,6 +51,30 @@ describe('the packed rooms', () => {
       const way = rooms.rooms[c.into as keyof typeof rooms.rooms].way;
       expect(way && has(way), c.into).toBe(true);
     }
+  });
+});
+
+describe('the picture', () => {
+  // scene pixels are 2 screen pixels or more on phones and tablets: 160 to 512 across, and any height a browser's bars or a keyboard leave
+  const widths = Array.from({ length: 353 }, (_, i) => 160 + i);
+  it('covers the whole screen, whatever its shape', () => {
+    // it once ended at 74 % of an upright screen: a dark band in every room but the first
+    for (const W of widths) for (let H = 60; H < 1000; H += 7) for (const held of [0, pictureFor(W, Math.ceil(W * 1.2), 0).h]) {
+      const p = pictureFor(W, H, held);
+      if (p.w < W || p.h < H) expect.fail(`${W}x${H}${held ? ' held' : ''}: ${p.w}x${p.h}`);
+    }
+  });
+  it('is upright wherever the upright shot is asked for (phone.js throws at any other)', () => {
+    // 768x1024 tablets, unfolded phones and phones with their keyboard open once asked for one that was wider than high
+    for (const W of widths) for (let H = 60; H < 1000; H += 7) for (const held of [0, pictureFor(W, Math.ceil(W * 1.2), 0).h]) {
+      const p = pictureFor(W, H, held);
+      if (p.framing === 'phone' && (p.h < p.w || p.view > p.h || p.view < 190)) expect.fail(`${W}x${H}${held ? ' held' : ''}: ${p.w}x${p.h}`);
+    }
+  });
+  it('keeps the upright shot while a keyboard makes the page low, and lets go of it when the phone is turned', () => {
+    expect(pictureFor(195, 262, 422)).toEqual(pictureFor(195, 422, 0));
+    expect(pictureFor(195, 150, 422)).toEqual(pictureFor(195, 422, 0));
+    expect(pictureFor(422, 196, 0).framing).toBe('wide');
   });
 });
 

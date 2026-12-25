@@ -53,13 +53,11 @@ const SET_OFF = 0.22;
 const SETTLE = 0.3;
 /** The largest share of the picture a thing may cover and still be shaken or copied by a reaction. */
 const MOST_OF = 0.12;
-/** Upright phones: the share of the screen the picture fills; the answer box has the rest. */
+/** Upright phones: the share of the screen the approved shot is framed in; the answer box stands before the rest, where the room's floor goes on. */
 const PHONE_AREA = 0.74;
 const PHONE_DARK = '#07070b';
-/** The upright stills' shape, width to height (scripts/world3d/stills.mjs). */
-const STILL_SHAPE = 390 / 624;
-/** Seconds in which the first screen's floor, below that picture, goes dark once the first fall begins. */
-const FLOOR_OUT = 0.4;
+/** The shape of the upright stills' approved view, height to width (scripts/world3d/stills.mjs). */
+const STILL_TALL = 312 / 195;
 const BAYER = [0, 8, 2, 10, 12, 4, 14, 6, 3, 11, 1, 9, 15, 7, 13, 5].map((v) => (v + 0.5) / 16);
 /** The camera at the foot of a room. */
 const BOTTOM: Nudge = { x: 0, y: -MOVE.sink, z: MOVE.push };
@@ -85,7 +83,32 @@ const THROUGH_FREEZE: ReadonlySet<RoomReaction> = new Set(['tip']);
 
 const clamp01 = (v: number) => Math.max(0, Math.min(1, v));
 const smooth = (v: number) => { const k = clamp01(v); return k * k * (3 - 2 * k); };
-const upright = (W: number, H: number) => H > W * 1.1;
+const UPRIGHT = 1.1;
+
+/** A screen's picture: which shot, its size, and how many of its rows, from the top, hold the approved view. */
+export interface Picture {
+  framing: Framing;
+  w: number;
+  h: number;
+  view: number;
+}
+
+/** The upright shot is never framed in fewer rows: below about 170 its picture has less than a pixel to each of the approved one's, and comes out white. */
+const LEAST_VIEW = 190;
+
+/**
+ * The picture that covers a canvas `W` x `H`. `held`: how high the upright shot already stands at this very width, 0 if it
+ * doesn't. It stays as it is when the page gets lower (some browsers shorten it for the keyboard): only its bottom is cut.
+ */
+export function pictureFor(W: number, H: number, held: number): Picture {
+  if (H > W * UPRIGHT || held) {
+    const h = Math.max(H, held, Math.ceil(LEAST_VIEW / PHONE_AREA));
+    return { framing: 'phone', w: W, h, view: Math.round(h * PHONE_AREA) };
+  }
+  const w = Math.max(PIC_W, W, Math.ceil((H * PIC_W) / PIC_H));
+  const h = Math.round((PIC_H * w) / PIC_W);
+  return { framing: 'wide', w, h, view: h };
+}
 
 /** One layer's place in the stack: its still picture, and its living room when it stands. */
 class Place {
@@ -102,8 +125,8 @@ class Place {
   }
 
   /** Paint it with row `top` of the tall room (in drawn pixels, 0 the approved view's first) at `y`. */
-  paint(g: CanvasRenderingContext2D, x: number, y: number, top: number, w: number, h: number) {
-    this.still.paint(g, x, y - top, w, h);
+  paint(g: CanvasRenderingContext2D, x: number, y: number, top: number, { w, h, view }: Picture) {
+    this.still.paint(g, x, y - top, w, view);
     const r = this.room;
     if (!r || r.pic.width !== w || r.pic.height !== h) return;
     if (r.below && r.below.pic.width === w && r.below.pic.height === h) g.drawImage(r.below.pic, x, y + r.below.top - top);
@@ -144,6 +167,9 @@ export class Dive implements Backdrop {
   private shown = -1;
   private wide = 0;
   private high = 0;
+  /** Its rows, from the top, that hold the approved view, and the drawn pixels to one of the 170 rows that view was made in. */
+  private view = 0;
+  private px = 1;
   private origin = { x: 0, y: 0 };
   private failures = 0;
   private off: boolean;
@@ -160,10 +186,6 @@ export class Dive implements Backdrop {
   /** A reaction or a dive is playing, or the camera is on its way: rooms wait with their long steps until it is over. */
   private moving = false;
   entering = false;
-  /** Upright phones: how much of the screen below the picture still shows the room's floor (1 on the first screen, where no answer box covers it). */
-  private floor = 1;
-  /** Whether there is a floor to show: a living room draws its own, a still only fits the shape it was taken in. */
-  private ground = false;
   /** The planned dive under way. */
   private route: Route | undefined;
   /** Seconds this fall has been under way. */
@@ -228,14 +250,14 @@ export class Dive implements Backdrop {
     }
     const i = Math.floor(this.at);
     const old = this.place(i);
-    if (i === this.stack.length - 1 || !old.room?.warm || (this.framing === 'phone' && this.at === 0)) return; // that one shows its floor already, at a place of its own
+    if (i === this.stack.length - 1 || !old.room?.warm) return;
     const under = this.under(old);
     if (old.room.belowFrom(this.wide, this.high) !== under) old.room.drawBelow(this.wide, this.high, under, BOTTOM);
   }
 
   /** The row a room's floor picture begins at, under its bottom view. */
   private under(p: Place): number {
-    return Math.round((zoneOf(p.id) + PIC_H - LAP) * (this.high / PIC_H));
+    return Math.round((zoneOf(p.id) - LAP) * this.px) + this.high;
   }
 
   /** Build the next room that is missing, one at a time, and let go of what is over the limit. */
@@ -262,6 +284,7 @@ export class Dive implements Backdrop {
     if (!next) return;
     const p = this.place(this.stack.findIndex((l) => l.id === next));
     const room = (p.live = new Room(next, this.opts.day, this.framing, { ...this.opts, quiet: () => this.quiet() }));
+    room.framed = this.view / this.high;
     this.busy = true;
     room.open(() => ({ w: this.wide, h: this.high }))
       .catch((e: unknown) => {
@@ -402,30 +425,19 @@ export class Dive implements Backdrop {
 
   draw(ctx: CanvasRenderingContext2D, f: { W: number; H: number; depth: number; dt: number; frozen: boolean; reduced: boolean; mode: StackMode; react?: RoomReaction | undefined; dive?: { way: Passage; p: number } | undefined; busy?: boolean; shift?: number }): boolean {
     if (f.mode !== this.opts.mode) return false;
-    const phone = upright(f.W, f.H);
-    if ((phone ? 'phone' : 'wide') !== this.framing) {
+    const pic = pictureFor(f.W, f.H, this.framing === 'phone' && this.wide === f.W ? this.high : 0);
+    if (pic.framing !== this.framing) {
       this.clear();
-      this.framing = phone ? 'phone' : 'wide';
+      this.framing = pic.framing;
     }
-    const area = phone ? Math.round(f.H * PHONE_AREA) : f.H;
     ctx.fillStyle = PHONE_DARK;
     ctx.fillRect(0, 0, f.W, f.H);
     this.act(f.reduced ? undefined : f.react);
     this.sliding = (f.shift ?? 0) !== this.shift;
     this.shift = f.shift ?? 0;
-    this.paint(ctx, f, area);
+    this.paint(ctx, f, pic);
     this.moving = this.falling || f.busy === true || this.shift !== 0 || this.woken !== undefined;
-    if (phone) {
-      // the picture fills what is above the answer box and fades out behind it; at the top of the stack its floor goes on to the screen's edge
-      if (this.at === 0) this.floor = this.ground ? 1 : 0;
-      else this.floor = f.reduced ? 0 : Math.max(0, this.floor - f.dt / FLOOR_OUT);
-      const fade = Math.round(area * 0.14);
-      const end = area + Math.ceil((f.H - area + fade) * this.floor);
-      ctx.fillStyle = PHONE_DARK;
-      ctx.fillRect(0, end, f.W, f.H - end);
-      for (let r = 0; r < fade; r++) for (let c = 0; c < f.W; c++) if (BAYER[(r & 3) * 4 + (c & 3)]! < (r + 1) / fade) ctx.fillRect(c, end - fade + r, 1, 1);
-    }
-    this.prepare(f.W, area);
+    this.prepare(f.W, f.H);
     this.tend();
     return true;
   }
@@ -454,8 +466,10 @@ export class Dive implements Backdrop {
     const p = this.place(Math.floor(this.at));
     const { x, y } = this.origin;
     const own = p.room?.hole;
-    const at = own ?? STILL_HOLE[p.id]?.[this.framing];
-    return at && { x: x + at.x * this.wide, y: y + at.y * this.high + (own ? p.room!.picTop : 0) - this.topShown, r: at.r * this.high, by: own ? 'room' : 'still' };
+    if (own) return { x: x + own.x * this.wide, y: y + own.y * this.high + p.room!.picTop - this.topShown, r: own.r * this.high, by: 'room' };
+    const at = STILL_HOLE[p.id]?.[this.framing];
+    const high = this.framing === 'phone' ? this.wide * STILL_TALL : this.high; // its approved view as drawn, in the middle of ours
+    return at && { x: x + at.x * this.wide, y: y + (this.view - high) / 2 + at.y * high - this.topShown, r: at.r * high, by: 'still' };
   }
 
   wake(w: HoleWake | undefined) {
@@ -487,8 +501,8 @@ export class Dive implements Backdrop {
     else done?.();
   }
 
-  /** The world in the top `area` rows of the canvas. */
-  private paint(ctx: CanvasRenderingContext2D, f: { W: number; H: number; depth: number; dt: number; frozen: boolean; reduced: boolean; dive?: { way: Passage; p: number } | undefined }, area: number) {
+  /** The world, over the whole canvas. */
+  private paint(ctx: CanvasRenderingContext2D, f: { W: number; H: number; depth: number; dt: number; frozen: boolean; reduced: boolean; dive?: { way: Passage; p: number } | undefined }, pic: Picture) {
     const { stack } = this;
     const t0 = performance.now();
     const { route } = this;
@@ -529,15 +543,15 @@ export class Dive implements Backdrop {
 
     const i = Math.floor(this.at);
     const local = this.at - i;
-    const phone = this.framing === 'phone'; // the phone's own shot fills its area exactly
-    const w = phone ? f.W : Math.max(PIC_W, f.W, Math.ceil((area * PIC_W) / PIC_H));
-    const h = phone ? area : Math.round((PIC_H * w) / PIC_W);
+    const { w, h, view } = pic;
     this.wide = w;
     this.high = h;
-    const px = h / PIC_H; // drawn pixels to a picture row
+    this.view = view;
+    const px = (this.px = view / PIC_H);
+    for (const room of this.rooms.values()) room.framed = view / h;
     const lean = (k: number) => LEAN[stack[k]?.id ?? stack[i]!.id] ?? 0;
     const x = Math.round(((f.W - w) / 2) * (1 + lean(i) + (lean(i + 1) - lean(i)) * smooth(local * 2 - 1)));
-    const y = Math.round((area - h) / 2);
+    const y = pic.framing === 'phone' ? 0 : Math.round((f.H - h) / 2);
     this.origin = { x, y };
     const now = performance.now();
     const old = this.place(i);
@@ -555,10 +569,7 @@ export class Dive implements Backdrop {
       old.room?.draw(w, h, { x: 0, y: -MOVE.sink * q, z: MOVE.push * q }, top, now, f.frozen, gap !== 0 || this.sliding || this.woken !== undefined);
       // the living picture is a moment behind the lens: at rest it is exactly there
       this.topShown = gap === 0 && !this.sliding && old.room ? old.room.picTop : top;
-      old.paint(ctx, x, y, this.topShown, w, h);
-      // the first screen on upright screens shows the floor below the picture too: drawn once, for this very size
-      if (phone && this.at === 0 && old.room && !old.room.belowFrom(w, h)) old.room.drawBelow(w, h, h - Math.round(LAP * px), STILL);
-      this.ground = !!old.room?.belowFrom(w, h) || Math.abs(w / h - STILL_SHAPE) < 0.03;
+      old.paint(ctx, x, y, this.topShown, pic);
     } else {
       const next = this.place(i + 1);
       const own = crossing && next.room?.warm ? { crossing, room: next.room } : undefined;
@@ -580,13 +591,13 @@ export class Dive implements Backdrop {
           ctx.beginPath();
           ctx.rect(x, y - gone, w, h);
           ctx.clip();
-          old.paint(ctx, x, y - gone, low, w, h);
+          old.paint(ctx, x, y - gone, low, pic);
           ctx.restore();
         }
       } else {
         const rise = Math.round(REACH * (1 - t) * px);
         next.room?.draw(w, h, STILL, -rise, now, f.frozen, true);
-        this.blend(ctx, old, Math.round((zoneOf(old.id) + REACH * t) * px), next, -rise, t, x, y, f.W, area, w, h);
+        this.blend(ctx, old, Math.round((zoneOf(old.id) + REACH * t) * px), next, -rise, t, x, y, f.W, f.H, pic);
       }
     }
     if (t <= 0) this.crossed = false;
@@ -644,7 +655,7 @@ export class Dive implements Backdrop {
    * one its ceiling, so nobody is caught half see-through. The light turns first: each room's colours drift to the
    * other's. Then the new one comes through from below along a wide, uneven front, softened between the dither's steps.
    */
-  private blend(ctx: CanvasRenderingContext2D, a: Place, topA: number, b: Place, topB: number, t: number, x: number, y: number, W: number, H: number, w: number, h: number) {
+  private blend(ctx: CanvasRenderingContext2D, a: Place, topA: number, b: Place, topB: number, t: number, x: number, y: number, W: number, H: number, pic: Picture) {
     const read = (c: HTMLCanvasElement, paint: (g: CanvasRenderingContext2D) => void) => {
       if (c.width !== W || c.height !== H) {
         c.width = W;
@@ -654,8 +665,8 @@ export class Dive implements Backdrop {
       paint(g);
       return g.getImageData(0, 0, W, H);
     };
-    const A = read(this.mixA, (g) => a.paint(g, x, y, topA, w, h));
-    const B = read(this.mixB, (g) => b.paint(g, x, y, topB, w, h));
+    const A = read(this.mixA, (g) => a.paint(g, x, y, topA, pic));
+    const B = read(this.mixB, (g) => b.paint(g, x, y, topB, pic));
     const da = A.data;
     const db = B.data;
     const mood = (d: Uint8ClampedArray) => {

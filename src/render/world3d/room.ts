@@ -12,6 +12,8 @@ export const PIC_W = 300;
 export const PIC_H = 170;
 /** Rows a still picture shows above the approved view: the ceiling a fall comes in through. The rest is floor. */
 export const STILL_TOP = 124;
+/** All its rows: down to where a fall leaves the room (stills.mjs). */
+const STILL_ROWS = STILL_TOP + 470;
 /** The rooms were approved at this many pictures a second (the layers page's setting). */
 const FPS = 24;
 /** While the camera moves: every frame of a usual screen, or every second or third, so the steps stay even. */
@@ -53,6 +55,8 @@ export interface RoomWindow extends Window {
   SP_DOWN?: number;
   /** Seconds between two drawings of the shadows, when something that casts one has moved (three/kit.js). */
   SP_SHADOW_EVERY?: number;
+  /** Upright shots: the share of the picture's height, from its top, the approved shot is framed in (phone.js). */
+  SP_FRAMED?: number;
   /** A way down (dive/descents.js), while a dive takes it, and how many of the picture's 170 rows the old room has risen. */
   SP_DESCENT?: Way | undefined;
   SP_GONE?: number;
@@ -293,6 +297,7 @@ export class Room {
     win.SP_NUDGE = n.x || n.y || n.z ? n : undefined;
     win.SP_DOWN = (top * PIC_H) / h;
     win.SP_DESCENT = this.way;
+    win.SP_FRAMED = this.framed;
     win.SP_WAKE = this.wake;
     win.SP_HOLE = undefined;
     try {
@@ -304,6 +309,9 @@ export class Room {
       win.SP_WAKE = undefined;
     }
   }
+
+  /** Upright phones: the share of the picture, from its top, that holds the approved shot; under it the floor goes on. */
+  framed = 1;
 
   private opts() {
     return { ...this.win!.SP_FULL.get(), px: 4, outline: 1 };
@@ -486,12 +494,12 @@ export class StillRoom {
     return this.ok;
   }
 
-  /** Draw it for a picture `w` x `h` whose approved view starts at row `y` of the canvas. */
-  paint(g: CanvasRenderingContext2D, x: number, y: number, w: number, h: number) {
+  /** Draw it `w` wide with its approved view, `view` rows high, starting at row `y` of the canvas. The still keeps its own shape, so on another one its middle stays in the middle. */
+  paint(g: CanvasRenderingContext2D, x: number, y: number, w: number, view: number) {
     if (!this.ok) return;
-    const k = h / PIC_H;
     const tall = (this.img.naturalHeight * w) / this.img.naturalWidth;
+    const k = tall / STILL_ROWS;
     g.imageSmoothingEnabled = false;
-    g.drawImage(this.img, x, Math.round(y - STILL_TOP * k), w, Math.round(tall));
+    g.drawImage(this.img, x, Math.round(y + (view - PIC_H * k) / 2 - STILL_TOP * k), w, Math.round(tall));
   }
 }

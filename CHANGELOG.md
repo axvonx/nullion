@@ -10,6 +10,9 @@ player-facing release notes, when they exist, live in `writing/`.
 
 - Endless is open again, in 3D: 33 rooms, a way down of its own into each, all seven rarities acted out in each, and its end plays at the last room's black hole. (minor)
 - The Field Manual's second volume takes in the Endless rooms: pages and plates for every critter and prop in them (their words are an agent's, for now); it lists what the rooms hold and whatever you have already logged. (minor)
+- Phones and tablets: every room fills the whole screen; the lower quarter was blank during falls and reveals in all but the first. (patch)
+- Phones and tablets: a keyboard that shortens the page no longer ends the game with "not an upright picture", and tablets and foldables get the living rooms instead of misplaced stills. (patch)
+- PCI Express: a stray white block under the walkway is gone. (patch)
 
 ## 0.32.0-alpha — 2026-12-25
 

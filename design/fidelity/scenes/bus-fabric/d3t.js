@@ -223,7 +223,7 @@ function world(P) {
     });
     o.rotation.set(0, 0, 0);
     for (const c of [0, 1]) { for (let i = cnt[c]; i < n; i++) bodies[c].setMatrixAt(i, hide); bodies[c].instanceMatrix.needsUpdate = true; }
-    LAMPS.forEach((L, k) => { if (L.H > 2) return; for (let j = 0; j < 3; j++) { const w = 0.05 * (1 - j * 0.22), wob = Math.sin(t * 1.6 + j * 1.9 + k) * 0.03; o.position.copy(V(L.X + wob, -GD * 0.5 - j * 0.05 + 0.0, (ZS0 + ZS1) / 2 + (ZW - L.dz - (ZS0 + ZS1) / 2) * 0.0)); o.scale.set(w, 0.02, 0.1); o.updateMatrix(); refl.setMatrixAt(k * 3 + j, o.matrix); } });
+    LAMPS.forEach((L, k) => { if (L.H > 2) { for (let j = 0; j < 3; j++) refl.setMatrixAt(k * 3 + j, hide); return; } for (let j = 0; j < 3; j++) { const w = 0.05 * (1 - j * 0.22), wob = Math.sin(t * 1.6 + j * 1.9 + k) * 0.03; o.position.copy(V(L.X + wob, -GD * 0.5 - j * 0.05 + 0.0, (ZS0 + ZS1) / 2 + (ZW - L.dz - (ZS0 + ZS1) / 2) * 0.0)); o.scale.set(w, 0.02, 0.1); o.updateMatrix(); refl.setMatrixAt(k * 3 + j, o.matrix); } });
     refl.instanceMatrix.needsUpdate = true;
     MT.wat.offset.x = (t * 0.08) % 1;
   });
