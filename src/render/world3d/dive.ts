@@ -285,7 +285,10 @@ export class Dive implements Backdrop {
       const rate = local >= 0.5 && crossing ? 0.5 / crossing.seconds : ((FALL.least + rows * FALL.more) / perLayer) * (local >= 0.5 ? BLEND_PACE : 1);
       const most = rate * f.dt * Math.max(0.05, smooth(this.fell / GATHER));
       const step = gap * (1 - Math.exp(-f.dt * 10));
-      const to = this.at + Math.max(-most, Math.min(most, step));
+      let to = this.at + Math.max(-most, Math.min(most, step));
+      // out of the room each stretch has a pace of its own: a quick one doesn't carry over into the first frame of a slow one
+      const edge = here + 0.5;
+      if (crossing && this.at < edge && to > edge) to = edge + 1e-4;
       this.at = Math.abs(want - to) < 0.0008 ? want : to;
     }
 

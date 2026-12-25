@@ -9,6 +9,7 @@ try { await B.send('Emulation.setDeviceMetricsOverride', PHONE ? { width: PHONE[
   while (!(await B.ev('!!window.world3d?.loaded').catch(() => 0))) { if (Date.now() - t0 > 80000) throw new Error('not loaded'); await wait(100); }
   await B.ev(`[...document.querySelectorAll('button')].find((b) => /watchdog timer: on/i.test(b.textContent))?.click()`); await wait(2500);
   await B.ev(`[...document.querySelectorAll('button')].find((b) => /unwind the stack/i.test(b.textContent + b.ariaLabel))?.click()`); await wait(4000);
+  await B.ev(`document.head.insertAdjacentHTML('beforeend', '<style>.dbg-toggle, .dbg-float-pins, .layer-stack { display: none !important }</style>')`); // the films are of the world
   for (const job of jobs) { const [name, a, b, frames, style = 'fall'] = job.split(':'); await B.ev(`world3d.have(${name === 'rest' ? a.replace('-', ',') : a + ',' + b}).then(() => 1)`); const d = `${out}/_${name}`; fs.rmSync(d, { recursive: true, force: true }); fs.mkdirSync(d);
     if (name === 'rest') { const [x, y] = a.split('-').map(Number), F = []; for (let k = x; k <= y; k++) { await B.ev(`world3d.clock.speed = 1; world3d.scene.setTarget(${k}, true); world3d.park(); 1`); await wait(700); F.push(`${d}/${k}.jpg`); await shot(F.at(-1)); console.log(k, await B.ev('world3d.at.toFixed(3)')); } sheet(`${out}/rest.png`, F, 3); fs.rmSync(d, { recursive: true }); continue; }
     const tier = { 1: 'off-by-one', 2: 'npe', 3: 'leak', 5: 'race', 8: 'heisenbug', 13: 'bitflip' }[frames];
