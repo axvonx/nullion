@@ -33,9 +33,13 @@ how near the hole is: they set nearness 50, and the hole 18 lower on the wide pi
 **Polish, state:** the files in `ways/` carry it as it lands (2026-12-25: Drivers, Firmware, the three rings, Runtime, Libraries, Userspace, Kernel, Bytecode and Dynamic linker done; Browser's clouds and the JIT compiler's flames being redone), and the owner said "Good" to all
 eleven shown and "we can settle these then". The nine daily ones are packed. System call entry (`water`) and virtual file system (`roots`) are picked too.
 
-**State, 2026-12-25 10:45.** Memory management (`hatch`) and the block layer (`pipes`) are picked as built. Being built: scheduler, architecture, bus fabric,
-VMM, EPT, SMRAM; Browser's clouds and the JIT compiler's flames are being redone. After those: application (needs its own place: a file in `ways/` for a
-daily room is packed into the daily), me-minix-user, me-minix-kern, microcode, uarch, rtl, cmos, litho, bandgap, landauer. Before pushing the polished
+**State, 2026-12-25 10:45.** Memory management (`hatch`) and the block layer (`pipes`) are picked as built. Browser's clouds and the JIT
+compiler's flames, redone, are "Good" too: every picked way so far is polished. Scheduler (`plates`) and interrupts (`trains`) are
+picked as built; the interrupts room itself takes 20-25 ms a picture wide and needs speeding up. PCI Express (`slices`) and
+virtual devices (`shadow`) are picked as built; `vmm.js` hides the room's beams through a getter on `visible`, which packing must keep. EPT (`tables`) is picked as built;
+SMRAM (`chest`) is being revised: "Make the ropes … detach and go up again". Being built: me-minix-user, me-minix-kern, microcode, uarch, rtl, cmos, litho, bandgap,
+landauer, application (in `ways-endless/`, so it is not packed). **The `daily-polish` branch (another session) changes the kit, the page and the dive's timing: don't pack
+before it is merged, and copy its sources into the workshop first.** Before pushing the polished
 daily: time every way on a quiet Mac (`live.mjs`), target 18 ms a picture.
 
 **Later:** extend the taller rooms and the usual fall to the other daily rooms, filling floors that run thin below the

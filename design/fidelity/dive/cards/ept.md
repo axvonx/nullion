@@ -1,0 +1,7 @@
+# Way down from Ring −1 into Extended page tables: card
+Above: the hypervisor's great rings. Below: a dark museum hall with a case inside a case, and the chip in the inner one.
+What happens between the two: a guest's address is looked up in the guest's own tables, and what comes out is still not the real place: it is looked up a second time in the hypervisor's tables. The guest takes the first answer for the ground it stands on.
+The verb is "sound the depth". One brass plumb bob goes down on its line. It reaches a snowy country at night, with a river and lit windows, and goes in at a ring there. The country ends in an edge: it was a model on a table. The table stands on a floor, the bob goes in at a ring there too, and that floor ends in the same edge: it lies on a table as well. Under that is the hall, and the bob comes down on the chip. The table under the table.
+Key: four teals, night. Two lit things: the bob and the ring it is about to reach. Middle column: only ground far below.
+Differs from its neighbours: open air over a land (vmm and the great rings before it, the wall of clocks after it); nothing hangs left and right; what moves is one weight, straight down; no roof, hatch or shaft: each time you go past the edge of the ground itself.
+Sketches: falling through the weather of a snow globe, and out of its glass (inside a thing); a pavilion on a still lake, and through the surface the same pavilion again (the mirror).
