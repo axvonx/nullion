@@ -8,7 +8,7 @@ queue current").
 
 ## Waiting since 2026-12-25
 
-1. **Landauer limit:** Whole is picked; set how near the black hole sits (`.lavish/fidelity/landauer-near.html`).
+1. **Landauer limit:** Whole, nearness 50, both picked; set how high the black hole sits (`.lavish/fidelity/landauer-near.html`).
 2. **Achievements:** the look is settled (G2, with your brightness). Still yours: the names and ticks on `REVIEW-achievements.md`, and whether there is an Error rarity above Bit Flip (sketch: `.lavish/achievements/error.html`).
 3. **The words** of the new Field Manual pages and the Endless sign are an agent's, for you to rewrite: `npm run writing:report -- --pages`.
 4. **Sounds for the 3D daily, round 1** (`.lavish/sound3d/index.html`): twenty sounds with a direction per layer; pick keep, change or drop, how processed they should be, and whether the game may load recorded files.
