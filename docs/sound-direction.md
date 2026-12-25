@@ -49,8 +49,8 @@ an answer's tier reaction -20.
   the picture's moments, quick at first and slowing. They then cut the ticking that went on after the landing.
 - **One motif, many voices** (owner, 2026-12-25): "I like that repeated motif of a similar arpeggio and final note that is echoed across transitions but in
   different timbres and SFX". A way down steps down C major pentatonic with whatever passes (stair E D C A, floors E D C A G, clocks G E D C A, rings
-  C A G D C) and lands on C, each in its own material; the ring or note after the landing is the only thing left sounding. The shaft lands on G (accepted
-  before the motif was named).
+  C A G D C) and lands on C, most of them low, each in its own material; the ring or note after the landing is the only thing left sounding. Not a strict rule:
+  "it doesn't necessarily have to end on a strict C for some".
 - **Timing:** read event times off the film by decoding it straight through; `ffmpeg -ss` can land a frame late.
 
 ## How a layer gets its sound
