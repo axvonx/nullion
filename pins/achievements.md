@@ -23,7 +23,8 @@ Their answer: "tilt more towards the direction of G ... on a chip, in the backgr
 anything, the cursor stays the same ... just make it G but with the colors lighting up along the edges and glowing". Built as G2, first on the page; after their next note ("slim it down a
 bit ... a literal glow that reflects and bounces off surfaces and actually provides lighting") its strip is thin and three.js lamps light the pins, board and
 chip. **G2 is the look** (owner, 2026-12-25: "works great, the light is
-just a little bright"); they set the brightness per rarity with sliders on the page ("i do like the astounding brightness of bit flip"), then it closes.
+just a little bright"); the brightness they set per rarity, against
+the first version's 100: Null pointer 40, Memory leak 50, Race condition 65, Heisenbug 75, Bit Flip 105 (`design/achievements/3d/src/light.js`). Settled.
 Nothing is in the game.
 
 **What is on the list is separate from how it looks** (owner, 2026-12-25): "seven off by ones and a perfect day are both equally ridiculously improbable.
