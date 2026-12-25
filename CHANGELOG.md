@@ -8,6 +8,8 @@ player-facing release notes, when they exist, live in `writing/`.
 
 ## Unreleased
 
+- A way down no longer stands still for a quarter of a second as it begins, the first time each day it is taken. (patch)
+
 ## 0.33.0-alpha — 2026-12-25
 
 - Endless is open again, in 3D: 33 rooms, a way down of its own into each, all seven rarities acted out in each, and its end plays at the last room's black hole. (minor)
