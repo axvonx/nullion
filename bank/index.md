@@ -106,7 +106,7 @@
 | emoji | Name an emoji | everyday-computing | approved | 1704 | 1703 | 6 |
 | emoticon | Name an emoticon | everyday-computing | draft | 0 | 0 | 0 |
 | emulator | Name an emulator | everyday-computing | approved | 290 | 288 | 43 |
-| fictional-hacker | Name a fictional hacker or programmer | everyday-computing | draft | 108 | 107 | 18 |
+| fictional-hacker | Name a fictional hacker or programmer | everyday-computing | draft | 108 | 107 | 42 |
 | file-extension | Name a file extension for programs, installers or system files (like .exe) | everyday-computing | draft | 1425 | 1424 | 2 |
 | file-manager | Name a file manager | everyday-computing | approved | 130 | 128 | 0 |
 | file-sharing | Name a file-sharing network or program | everyday-computing | approved | 209 | 207 | 3 |

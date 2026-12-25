@@ -1,76 +1,76 @@
 {
  "model": "claude-sonnet-5-6",
- "input": "8f33912d986bb8f6",
+ "input": "7aa74079ddf108b3",
  "rejected": [
   {
-   "guess": "vista codename is longhorn so blackcomb",
+   "guess": "Snow Leopard",
    "verdict": "fair",
-   "why": "A sentence rather than a single answer, and it leads with the prompt's own example; Blackcomb typed alone would be a valid codename."
+   "why": "It is the marketed public name of Mac OS X 10.6, not an internal codename."
   },
   {
-   "guess": "mountain lion",
-   "verdict": "fair",
-   "why": "OS X Mountain Lion was the marketed release name, which the prompt explicitly excludes."
+   "guess": "Honeycomb",
+   "verdict": "scope-out",
+   "why": "Google calls Android dessert names codenames and used this one before release, so a player can reasonably count it, but the scope excludes them."
   },
   {
-   "guess": "jaunty jackalope",
+   "guess": "Vista",
    "verdict": "fair",
-   "why": "It is Ubuntu's publicly announced release name, not an internal codename."
+   "why": "It is the retail name; Longhorn was the codename."
   },
   {
-   "guess": "neo",
-   "verdict": "bank-gap",
-   "why": "Neo was the development codename of the PS4 Pro, a console model squarely within scope."
+   "guess": "Cupcake",
+   "verdict": "scope-out",
+   "why": "It began as an Android development codename, so it fits a sensible reading, but the scope excludes Android desserts."
   }
  ],
  "readings": [
   {
    "who": "web or app developer",
-   "relation": "narrower",
-   "note": "Limits products to OSes and consoles, while the scope also takes devices and other software."
+   "relation": "matches",
+   "note": "Covers software and hardware and excludes chips; the Honeycomb and Snow Leopard guesses stretch 'internal' toward public version names."
   },
   {
    "who": "systems, hardware or embedded engineer",
-   "relation": "narrower",
-   "note": "Counts only OS or console platforms, including kernel, build and devkit names, not individual computers, phones or services."
+   "relation": "matches",
+   "note": "Internal pre-launch names for OSes, systems, boards and devices, without chips."
   },
   {
    "who": "CS student who reads textbooks",
    "relation": "narrower",
-   "note": "Thinks of OS and console release histories only."
+   "note": "Centres on famous software and languages, so hardware codenames such as Sawtooth, Project Reality and Project Natal look out of place."
   },
   {
    "who": "tech-savvy gamer and hobbyist",
    "relation": "narrower",
-   "note": "Thinks of consoles first, with Windows as the fallback."
+   "note": "Limits it to consoles, gadgets and Windows versions, so other software such as Copland or Rhapsody falls outside."
   }
  ],
  "surprises": [
   {
-   "answer": "Whidbey",
-   "objection": "Visual Studio 2005 and .NET 2.0, not an OS or console (every OS-or-console reader)."
+   "answer": "Sawtooth",
+   "objection": "CS student: a Power Mac hardware codename, not software."
   },
   {
-   "answer": "Twiggy",
-   "objection": "An Apple floppy drive, not an OS or console (every OS-or-console reader)."
+   "answer": "Project Reality",
+   "objection": "CS student: a console codename, not software or a language."
+  },
+  {
+   "answer": "Project Natal",
+   "objection": "CS student: a console accessory, not software."
+  },
+  {
+   "answer": "Copland",
+   "objection": "Gamer: a Mac OS project, not a console, gadget or Windows version."
   },
   {
    "answer": "Project Oxford",
-   "objection": "A set of Microsoft AI APIs, not an OS or console (all four players)."
-  },
-  {
-   "answer": "Pismo",
-   "objection": "A PowerBook laptop, not an OS or console (all four players)."
-  },
-  {
-   "answer": "Husky",
-   "objection": "A single Pixel phone's device codename, not an OS or console (web developer, engineer, gamer)."
+   "objection": "Developer, engineer and gamer: a name Microsoft used publicly for its APIs, not an internal codename."
   }
  ],
  "clarity": 2,
- "issue": "The prompt asks for OS or console codenames, but the bank also accepts laptops, phones, developer tools, services and wearables, which all four players object to at the reveal.",
- "reword": "Name a development codename of a tech product, software or hardware (e.g. Longhorn, Revolution), not a chip or release name",
+ "issue": "Some players count publicly used pre-release version names such as Android desserts as codenames, but the scope rejects them.",
+ "reword": "Name a development codename for software or hardware (e.g. Longhorn, Revolution), not a chip or public version name",
  "sourcing": "curated",
- "sourcing_why": "The codenames are real and documented, but no single registry covers them across vendors and product types.",
- "structure": "Per-device phone codenames from the only listed harvest source (LineageOS) risk swamping the deep tiers with names unlike the OS and console head."
+ "sourcing_why": "The codenames are real and documented, but they are scattered across vendor histories, device listings and press, with no single authoritative registry.",
+ "structure": "fine"
 }

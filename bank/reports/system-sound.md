@@ -112,14 +112,45 @@ Bit Flip:
 | search | failed | 8 |
 | report | pending |  |
 
+## system-sound
+_Name a built-in Mac or Windows alert sound_
+
+Works on my machine:
+- [ ] Sosumi
+- [ ] The Microsoft Sound
+- [ ] Chimes of Death
+- [ ] Basso
+- [ ] other: 
+
+Bit Flip:
+- [ ] Wild Eep
+- [ ] Clink-Klank
+- [ ] ChuToy
+- [ ] Chimes of Death
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 73 |
+| harvest | done | 4 |
+| filter | done | 21 |
+| compare | done | 0 |
+| escalate | done | 7 |
+| merge | done | 34 |
+| aliases | done | 17 |
+| recall | done | 85 |
+| links | done | 0 |
+| precision | done | 19 |
+| search | failed | 4 |
+| report | pending |  |
+
 ## Pipeline report
 
-Generated 2026-12-25 07:16 UTC by scripts/bank/pipeline.py (stages built by pipeline v1). Status stays `draft`: approval is the owner's call.
-
-**INCOMPLETE RUN: stage search failed: `/opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion-wt-bank/scripts/bank/source-names.py system-sound` exited 1: FAILED system-sound: none of its 47 tiered answers can be attributed to a source
-
-1 categories could not be attributed (no file written):
-  system-sound: none of its 47 **
+Generated 2026-12-25 15:09 UTC by scripts/bank/pipeline.py (stages built by pipeline v1). Status stays `draft`: approval is the owner's call.
 
 Needs a human look:
 - scripts/bank/plans/system-sound.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)
@@ -203,5 +234,5 @@ Bit Flip:
 | recall | done | 85 |
 | links | done | 0 |
 | precision | done | 19 |
-| search | failed | 4 |
-| report | pending |  |
+| search | done | 4 |
+| report | running |  |

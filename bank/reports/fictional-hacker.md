@@ -230,11 +230,49 @@ scripts/bank/inbox-triage.py, newest last.
 - Rejected to design/inbox-rejected/fictional-hacker.md: 2.
 - Left for you in the Inbox: 18 (17 unsure, 1 titles to name, 0 clash with a tiered name).
 
+## fictional-hacker
+_Name a fictional hacker or programmer_
+
+Works on my machine:
+- [ ] Trinity
+- [ ] Willow Rosenberg
+- [ ] Sombra
+- [ ] Barbara Gordon
+- [ ] other: 
+
+Bit Flip:
+- [ ] Damian Spinelli
+- [ ] Natalya Simonova
+- [ ] Malcolm Wynn-Jones
+- [ ] Mel Bush
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 3 |
+| harvest | done | 0 |
+| filter | done | 30 |
+| compare | done | 0 |
+| escalate | done | 13 |
+| merge | done | 40 |
+| aliases | done | 28 |
+| recall | failed | 46 |
+| links | pending |  |
+| precision | pending |  |
+| search | pending |  |
+| report | pending |  |
+
+## Precision sample
+
+20/20 sampled answers are members (100%); 18/20 also have an acceptable tier. Not members: none.
+
 ## Pipeline report
 
-Generated 2026-12-07 02:27 UTC by scripts/bank/pipeline.py (stages built by pipeline v1). Status stays `draft`: approval is the owner's call.
-
-**INCOMPLETE RUN: stage recall failed: GATE FAILED: head recall: head 24/31 well-known probe answers playable (77%, bar 80% for claude-sonnet-5-5); all depths 67/72 (93%); 4 Inbox-only, 1 added to the Inbox; misses: Lex Murphy, Lawrence Waterhouse, James Halliday, Kenji Koiso, Michael Bolton (design/recall/fictional-hacker-probe.md): bel**
+Generated 2026-12-25 15:10 UTC by scripts/bank/pipeline.py (stages built by pipeline v1). Status stays `draft`: approval is the owner's call.
 
 Needs a human look:
 - scripts/bank/plans/fictional-hacker.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)
@@ -246,10 +284,13 @@ Needs a human look:
 |---|---|---|
 | filter kept | PASS | pass A kept 40, pass B kept 30 of 265 harvested lines |
 | obvious coverage | PASS | 11/11 obvious answers accepted |
-| head recall | FAIL | head 24/31 well-known probe answers playable (77%, bar 80% for claude-sonnet-5-5); all depths 67/72 (93%); 4 Inbox-only, 1 added to the Inbox; misses: Lex Murphy, Lawrence Waterhouse, James Halliday, Kenji Koiso, Michael Bolton (design/recall/fictional-hacker-probe.md): below 80%; promote the Inbox lines into tiers (or fix the plan's sources), then rerun with --from recall |
-| answer count | PASS | 102 tiered answers (roadmap admission test: at least 40) |
+| head recall | PASS | head 25/30 well-known probe answers playable (83%, bar 80% for claude-sonnet-5-5); all depths 70/87 (80%); 2 Inbox-only, 15 added to the Inbox; 1 already rejected, not counted: Lex Murphy; misses: James Halliday, Kenji Koiso, Razor and Blade, Benjamin Engel, Lyle, Carl Arbogast, Wade Load, Cisco, Romero, Mr. Slippery, Manuel O'Kelly Davis, Clara Lille ... (design/recall/fictional-hacker-probe.md) |
+| link coverage | WARN | 37/108 answers have an article (0 found now) (34%); score.py looks up the rest itself |
+| precision | PASS | 20/20 sampled answers are members (100%), 18/20 with acceptable tier |
+| answer count | PASS | 108 tiered answers (roadmap admission test: at least 40) |
 | overlap with existing categories | PASS | no existing category shares 10% of its answers |
 | picks (owner) | PASS | 1 Bit Flip, 0 Works on my machine in the file; approval needs exactly 1 Bit Flip (Works on my machine: none or more): choose from the shortlists below |
+| source kinds the card promises | PASS | every promised kind has a source, or the card promises none |
 
 ### Tiers
 
@@ -257,15 +298,15 @@ Needs a human look:
 |---|---|---|
 | Off-by-one | 2 | 2 |
 | Works on my machine | 0 | 0 |
-| Null pointer exception | 14 | 14 |
+| Null pointer exception | 15 | 15 |
 | Memory leak | 13 | 13 |
-| Race condition | 32 | 32 |
-| Heisenbug | 40 | 40 |
+| Race condition | 36 | 36 |
+| Heisenbug | 41 | 41 |
 | Bit Flip | 1 | 0 |
 
-Inbox (never accepted in play): 9.
+Inbox (never accepted in play): 42.
 
-Source gaps (report only, adopting a source is the owner's call): 32 listed answers the bank lacks; 12 proposed sources exist (design/source-audit/fictional-hacker.md).
+Source gaps (report only, adopting a source is the owner's call): 30 listed answers the bank lacks; 12 proposed sources exist (design/source-audit/fictional-hacker.md).
 
 ### Preliminary picks (confirm or swap)
 
@@ -311,9 +352,9 @@ Bit Flip:
 | compare | done | 0 |
 | escalate | done | 13 |
 | merge | done | 40 |
-| aliases | done | 28 |
-| recall | failed | 46 |
-| links | pending |  |
-| precision | pending |  |
-| search | pending |  |
-| report | pending |  |
+| aliases | done | 22 |
+| recall | done | 43 |
+| links | done | 0 |
+| precision | done | 16 |
+| search | done | 1 |
+| report | running |  |

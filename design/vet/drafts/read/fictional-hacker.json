@@ -1,0 +1,62 @@
+{
+ "prompt": "Name a fictional hacker or programmer",
+ "model": "claude-sonnet-5-6",
+ "input": "e873b7bbe28761d1",
+ "players": [
+  {
+   "who": "web or app developer",
+   "reads_as": "Name any made-up character from films, TV, games or books who is known for hacking or coding, with movie and show hackers coming to mind first.",
+   "answers": [
+    "neo",
+    "elliot alderson",
+    "richard hendricks",
+    "zero cool",
+    "acid burn",
+    "dennis nedry"
+   ]
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "reads_as": "Name a fictional computer whiz from sci-fi or techno-thrillers, leaning toward classic films and novels and probably counting engineer-types who program.",
+   "answers": [
+    "Neo",
+    "David Lightman",
+    "Case",
+    "Hiro Protagonist",
+    "Dennis Nedry",
+    "Miles Dyson"
+   ]
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "reads_as": "Name an invented person who hacks or programs, which could include the stock characters from textbooks and programming lore as well as pop culture.",
+   "answers": [
+    "neo",
+    "elliot",
+    "alice",
+    "ben bitdiddle",
+    "alyssa p. hacker",
+    "richard hendricks"
+   ]
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist",
+   "reads_as": "Name a hacker character from a game, movie or show, with playable or prominent game hackers counting fully.",
+   "answers": [
+    "sombra",
+    "aiden pearce",
+    "marcus holloway",
+    "neo",
+    "mr robot",
+    "otacon"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Fictional personas or handles only (Zero Cool, Neo, 4chan) rather than characters' real names.",
+  "Only characters whose main role is hacking or programming, excluding tech geniuses like Tony Stark who merely also code.",
+  "Non-human fictional hackers or programmers count too, such as AIs, robots or cartoon characters.",
+  "Placeholder or teaching characters from computing lore (Alice, Bob, Mallory, Ben Bitdiddle) count as fictional programmers or hackers.",
+  "\"Hacker\" in the older sense of a clever tinkerer or programmer, not a security intruder, including characters from hacker folklore and koans."
+ ]
+}

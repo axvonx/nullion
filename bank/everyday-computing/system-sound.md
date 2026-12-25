@@ -3,12 +3,9 @@ id: system-sound · domain: everyday-computing · status: draft
 > A named alert, startup or event sound shipped with macOS, classic Mac OS or Windows (The Microsoft Sound, tada, Mac startup chime, Basso, Sosumi), by its file or menu name, but not generic beeps, phone sounds, or sounds from apps or games.
 
 ## Off-by-one
-- tada | tada.wav | tada sound (auto)
-- Mac startup chime | startup chime | Mac startup sound | mac chime | macintosh startup chime | boot chime | mac boot sound (auto)
 - ding | Windows Ding | Windows XP Ding | ding.wav (auto)
-- Basso | Mezzo | basso.aiff (auto)
-- Glass | Crystal | glass.aiff (auto)
 - Windows Error | Windows error sound | Windows XP Error | windows error.wav | error sound (auto)
+- Windows XP Startup | Windows startup sound | Windows Logon Sound | Windows Startup | Windows Logon | xp startup | windows xp startup sound | windows xp boot sound | windows boot sound (auto)
 
 ## Works on my machine
 - Sosumi | Sonumi
@@ -21,12 +18,12 @@ id: system-sound · domain: everyday-computing · status: draft
 - chord | chord.wav (auto)
 - Bottle | Pebble | bottle.aiff (auto)
 - Pop | Bubble | pop.aiff (auto)
-- Windows XP Startup | Windows startup sound | Windows Logon Sound | Windows Startup | Windows Logon | xp startup | windows xp startup sound | windows xp boot sound | windows boot sound (auto)
 - Windows XP Shutdown | Windows Shutdown | Windows shutdown sound (auto)
 - notify | Windows Notify | notify.wav (auto)
-
-## Memory leak
-- Submarine | Submerge | submarine.aiff (auto)
+- tada | tada.wav | tada sound (auto)
+- Mac startup chime | startup chime | Mac startup sound | mac chime | macintosh startup chime | boot chime | mac boot sound (auto)
+- Basso | Mezzo | basso.aiff (auto)
+- Glass | Crystal | glass.aiff (auto)
 - Critical Stop | Windows Critical Stop | critical stop sound (auto)
 - Hero | Heroine | hero.aiff (auto)
 - Frog | Jump | frog.aiff (auto)
@@ -34,31 +31,32 @@ id: system-sound · domain: everyday-computing · status: draft
 - Morse | Pong (auto)
 - Exclamation | Windows Exclamation | exclamation sound (auto)
 - Default Beep (auto)
-
-## Race condition
-- Blow | Breeze | blow.aiff (auto)
 - Tink | Boop | tink.aiff (auto)
 - Asterisk (auto)
 - recycle | Windows Recycle | recycle.wav (auto)
-- ringin | ringin.wav (auto)
 - Windows Hardware Insert | Hardware Insert | Device Connect (auto)
 - Windows Hardware Remove | Hardware Remove | Device Disconnect (auto)
-- Windows Hardware Fail | Hardware Fail | Device Failed to Connect (auto)
 - Simple Beep (auto)
 - Quack (auto)
 - Wild Eep (auto)
-- Droplet (auto)
-- Indigo (auto)
-- Windows Navigation Start | Start Navigation (auto)
+- Windows User Account Control | UAC | User Account Control (auto)
+
+## Race condition
+- Blow | Breeze | blow.aiff (auto)
+- ringout | ringout.wav (auto)
 
 ## Heisenbug
-- ringout | ringout.wav (auto)
 - Clink-Klank (auto)
 - Monkey (auto)
 - ChuToy (auto)
 - Logjam (auto)
 - Windows Battery Critical | Critical Battery Alarm (auto)
-- Windows User Account Control | UAC | User Account Control (auto)
+- Submarine | Submerge | submarine.aiff (auto)
+- ringin | ringin.wav (auto)
+- Windows Hardware Fail | Hardware Fail | Device Failed to Connect (auto)
+- Droplet (auto)
+- Indigo (auto)
+- Windows Navigation Start | Start Navigation (auto)
 
 ## Bit Flip
 - Chimes of Death | death chime | Mac death chime

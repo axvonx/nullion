@@ -1,0 +1,63 @@
+{
+ "prompt": "Name a famous book about computer science or programming",
+ "model": "claude-sonnet-5-6",
+ "input": "9f64f60a80c302e6",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Name a well-known book that programmers recommend, mostly on software craft, popular languages and career staples rather than academic CS.",
+   "answers": [
+    "clean code",
+    "pragmatic programmer",
+    "eloquent javascript",
+    "you dont know js",
+    "design patterns",
+    "mythical man month"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Name a classic, respected computing book, leaning toward C, operating systems, architecture and algorithms.",
+   "answers": [
+    "K&R",
+    "CSAPP",
+    "TAOCP",
+    "the dragon book",
+    "patterson and hennessy",
+    "art of electronics"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Name a famous CS textbook or programming classic, usually known by its author initials or cover nickname.",
+   "answers": [
+    "CLRS",
+    "SICP",
+    "dragon book",
+    "sipser",
+    "tanenbaum",
+    "clean code"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name any famous book about computers or coding that I've heard of, including beginner guides, hacker culture and tech history.",
+   "answers": [
+    "python for dummies",
+    "automate the boring stuff",
+    "the art of computer programming",
+    "code",
+    "clean code",
+    "hackers"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Only nonfiction textbooks and how-to guides about programming or CS theory count.",
+  "Any famous book about computing, including history and biography such as The Soul of a New Machine or The Innovators.",
+  "Books on software engineering practice and management, such as The Mythical Man-Month, count as programming books.",
+  "Fiction centred on computers or hackers, such as Neuromancer or The Phoenix Project, counts.",
+  "Popular-science books with CS themes, such as Gödel, Escher, Bach, count.",
+  "Adjacent technical fields such as electronics, networking, security or AI count as computer science."
+ ]
+}

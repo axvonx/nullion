@@ -1,0 +1,76 @@
+{
+ "model": "claude-sonnet-5-6",
+ "input": "38d44e465a43bad7",
+ "rejected": [
+  {
+   "guess": "Miles Dyson",
+   "verdict": "fair",
+   "why": "He is a research engineer and inventor known for Skynet's processor, not defined by hacking or coding."
+  },
+  {
+   "guess": "alice",
+   "verdict": "fair",
+   "why": "The cryptography placeholder is a communicating party, neither a hacker nor a programmer."
+  },
+  {
+   "guess": "ben bitdiddle",
+   "verdict": "bank-gap",
+   "why": "He is a recurring fictional programmer in a book (SICP), which the scope's wording covers."
+  },
+  {
+   "guess": "alyssa p. hacker",
+   "verdict": "bank-gap",
+   "why": "She is a recurring SICP character defined by her Lisp programming, which the scope's wording covers."
+  }
+ ],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "matches",
+   "note": "Characters known for hacking or coding, screen hackers first."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "matches",
+   "note": "Leans to classic sci-fi and engineer-types, but stays close to the scope."
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "relation": "wider",
+   "note": "Adds textbook and lore stock characters, including placeholders such as Alice that are not programmers by role."
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist",
+   "relation": "narrower",
+   "note": "Reads it as hacker characters, so would reject IT support and office coders such as Roy Trenneman, Maurice Moss, Peter Gibbons, Michael Bolton and Samir Nagheenanajar."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "Quinn Perkins",
+   "objection": "All readings: she is a lawyer and fixer who neither hacks nor programs."
+  },
+  {
+   "answer": "Esther Drummond",
+   "objection": "All readings: she is an intelligence analyst, not defined by hacking or coding."
+  },
+  {
+   "answer": "Roy Trenneman",
+   "objection": "All readings: IT helpdesk support is not hacking or programming."
+  },
+  {
+   "answer": "Maurice Moss",
+   "objection": "Web developer and gamer: IT support, not a hacker or programmer."
+  },
+  {
+   "answer": "Peter Gibbons",
+   "objection": "Gamer's hacker-centred reading: an office programmer, not a hacker character."
+  }
+ ],
+ "clarity": 2,
+ "issue": "The scope and bank admit IT support staff (and a few non-technical analysts or fixers) that players do not count as hackers or programmers.",
+ "reword": "Name a fictional hacker, coder or IT techie",
+ "sourcing": "curated",
+ "sourcing_why": "The characters are real and named, but no authoritative list exists, and wiki categories need filtering for whether tech defines each one.",
+ "structure": "fine"
+}

@@ -1,0 +1,73 @@
+{
+ "model": "claude-sonnet-5-6",
+ "input": "28081cb30ca315f4",
+ "rejected": [
+  {
+   "guess": "patterson and hennessy",
+   "verdict": "bank-gap",
+   "why": "It is an established author-pair nickname for Computer Organization and Design (and Computer Architecture: A Quantitative Approach), both in the bank, so the alias should match."
+  },
+  {
+   "guess": "art of electronics",
+   "verdict": "fair",
+   "why": "Its main subject is electronic circuit design, not computer science, programming or software engineering."
+  },
+  {
+   "guess": "tanenbaum",
+   "verdict": "fair",
+   "why": "A bare author name covers several different books and does not name one."
+  },
+  {
+   "guess": "python for dummies",
+   "verdict": "bank-gap",
+   "why": "It is a full title of a well-known published programming book, not a series name alone."
+  },
+  {
+   "guess": "hackers",
+   "verdict": "scope-out",
+   "why": "Levy's book is a famous book about programmers and computing culture, which a general player reasonably counts, but the scope excludes narrative history."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "narrower",
+   "note": "Leans to craft, language and career books that programmers recommend, with less room for academic or popular-science titles."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "narrower",
+   "note": "Leans to respected technical classics in C, systems and algorithms, and also tries adjacent electronics."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Leans to textbooks and programming classics rather than general-audience commentary."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "wider",
+   "note": "Includes hacker culture and tech history, which the scope excludes."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "A New Kind of Science",
+   "objection": "Web developer: a science manifesto about cellular automata, not a programming or software book."
+  },
+  {
+   "answer": "Quantum Supremacy",
+   "objection": "CS student: popular futurism, not a computer science textbook or programming book."
+  },
+  {
+   "answer": "What Computers Can't Do",
+   "objection": "Systems engineer: a philosophical critique of AI, not a technical computing book."
+  }
+ ],
+ "clarity": 2,
+ "issue": "Players may count computing history such as Hackers, which the scope rejects, and programmer-minded players may doubt the popular-science and futurism titles at the reveal.",
+ "reword": "Name a famous computer science or programming book (not history or fiction)",
+ "sourcing": "open-ended",
+ "sourcing_why": "Whether a book is famous and mainly about computer science or programming is a judgement call, with no authoritative list.",
+ "structure": "fine"
+}

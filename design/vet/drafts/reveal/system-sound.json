@@ -1,0 +1,101 @@
+{
+ "model": "claude-sonnet-5-6",
+ "input": "a3409fb80362dd8e",
+ "players": [
+  {
+   "who": "web or app developer",
+   "objects_to": [
+    {
+     "answer": "Windows XP Startup",
+     "why": "A startup jingle, not an alert sound."
+    },
+    {
+     "answer": "The Microsoft Sound",
+     "why": "Windows 95 startup music, not an alert."
+    },
+    {
+     "answer": "Windows XP Shutdown",
+     "why": "Plays on shutdown and alerts you to nothing."
+    },
+    {
+     "answer": "Mac startup chime",
+     "why": "A boot sound you can't pick as an alert."
+    },
+    {
+     "answer": "Chimes of Death",
+     "why": "A hardware failure tune from old Macs, not an OS alert setting."
+    },
+    {
+     "answer": "Windows Navigation Start",
+     "why": "An Explorer click, not an alert."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "Chimes of Death",
+     "why": "A power-on self-test failure sound, the hardware diagnostic kind I ruled out."
+    },
+    {
+     "answer": "Mac startup chime",
+     "why": "Played by boot firmware as a self-test signal, not an OS notification."
+    },
+    {
+     "answer": "Windows XP Startup",
+     "why": "Session startup music, not a notification or error."
+    },
+    {
+     "answer": "The Microsoft Sound",
+     "why": "Startup theme, not a notification or error."
+    },
+    {
+     "answer": "Windows XP Shutdown",
+     "why": "Shutdown music, not a notification or error."
+    },
+    {
+     "answer": "Windows Navigation Start",
+     "why": "A UI click for browsing, not a notification or error."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "Chimes of Death",
+     "why": "A hardware crash signal from ROM, not an alert sound shipped with the OS."
+    },
+    {
+     "answer": "Mac startup chime",
+     "why": "A boot sound, not an alert."
+    },
+    {
+     "answer": "The Microsoft Sound",
+     "why": "Startup music, not an alert."
+    },
+    {
+     "answer": "Windows XP Startup",
+     "why": "Plays at logon, not as an alert."
+    },
+    {
+     "answer": "Windows XP Shutdown",
+     "why": "Plays at shutdown, not as an alert."
+    },
+    {
+     "answer": "Windows Navigation Start",
+     "why": "A click for navigation, not an alert."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist, not a programmer",
+   "objects_to": [],
+   "bothered": "none"
+  }
+ ]
+}

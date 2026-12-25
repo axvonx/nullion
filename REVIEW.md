@@ -18,7 +18,7 @@ less in it, a massive black hole); all sixteen critter ideas are a yes and being
 
 ## Review sheets, most important first
 
-1. **`REVIEW-picks.md`: 29 built drafts (2026-12-25), 19 ticked to approve, 10 need you.** Each item is one draft with its
+1. **`REVIEW-picks.md`: 32 built drafts (2026-12-25), 22 ticked to approve, 10 need you.** Each item is one draft with its
    pinned Bit Flip and Works on my machine. Ticked = approve as it stands; a swap goes in the item's owner line (`owner: Bit Flip
    <contender>`). Two of the 10 were reworded after simulated players misread them (`product-codename`, `collaboration-tool`): confirm
    their picks. The other 8 are left from the last sheet: a plan redraft cleared the pick record of 7, and computer-pre-1960's bank pick
@@ -27,10 +27,9 @@ less in it, a massive black hole); all sixteen critter ideas are a yes and being
    target (a 100-day gap, about 700 approved), the everyday-computing lane (52 of the 100) and the platform peers the
    Linux/x86 trenches lack. Tick, then tell Claude: it builds the ticked ones. Round 2's 45 and the 77 unheld
    round-4 drafts are built or stopped (2026-12-06: their picks are sheet 1). **Prompt vet (2026-12-05):** 25 of the 100 ticked prompts read differently
-   from their proposal and were held. **All decided (owner, 2026-12-24):** 24 are released with a reword, 21 of them built
+   from their proposal and were held. **All decided (owner, 2026-12-24):** 24 are released with a reword, 23 of them built
    (`tech-law`, `software-company` and `system-sound` with shorter wordings than the vet's). Only `emoticon` stays held,
-   its reword approved, until a category can match symbols (`design/symbol-matching.md`). Three are not built:
-   `cs-book` and `macos-command` are rebuilding under your 2026-12-25 rulings, `system-sound` waits on a source that lists its sounds.
+   its reword approved, until a category can match symbols (`design/symbol-matching.md`). `macos-command` is not: see its question below.
 3. **`REVIEW-prompts.md`: how players read the 222 approved prompts (2026-12-05).** A read-only pass
    (`scripts/bank/vet.py`): simulated players read each prompt cold, the game's matcher scored their guesses, each
    player saw the reveal, and Sonnet judged everything against the scope. Section 1 is the 40 highest-risk prompts,
@@ -79,16 +78,21 @@ less in it, a massive black hole); all sixteen critter ideas are a yes and being
    saved data (hearts per round, run length: a minor bump), the Void's waking, and the secret ones' definitions. Tick,
    name what you like, then tell Claude: it builds the ticked ones into `src/game/` in place of the lorem ipsum.
 
-## Three drafts just under the recall bar (2026-12-07)
+## macos-command: drop six names from its recall check? (2026-12-25)
 
-Their Inboxes are triaged and re-source is done; each is 3–6 points short of the 80% head-recall bar, and some of the
+It plays 18 of the 24 well-known names its check asks for (75%, bar 80%). The other six (openssl, netstat, launchd, traceroute6,
+keychain, requirement) are cross-platform tools or not commands, and the recall judge says so on every run. Claude recommends
+dropping them (an owner probe, `scripts/bank/probes/macos-command.json`) and rebuilding.
+
+## Two drafts just under the recall bar (2026-12-07)
+
+Their Inboxes are triaged and re-source is done; both are short of the 80% head-recall bar, and some of the
 "missing" well-known answers are doubtful members. Rule on the misses (a line each: add, or drop from the probe), or
 lower nothing and leave them stopped. Probe files: `design/recall/<id>-probe.md`.
 
 - **computer-film** (76%): The Girl with the Dragon Tattoo, Algorithm, Digimon Adventure, Maniac, Startup, Chuck,
   Dilbert, Digimon: The Movie, The Pirates of Silicon Valley, Lain. Chuck, Dilbert, Maniac and Lain are TV series:
   does the category take series?
-- **fictional-hacker** (77%): Lex Murphy, Lawrence Waterhouse, James Halliday, Kenji Koiso, Michael Bolton.
 - **vaporware** (74%): Perfect Dark, Metroid Prime 4, Vampire: The Masquerade – Bloodlines 2, Nintendo 64DD. Three of
   the four eventually shipped: does "vaporware" take long-delayed products that shipped?
 

@@ -1,0 +1,63 @@
+{
+ "prompt": "Name a built-in Mac or Windows alert sound",
+ "model": "claude-sonnet-5-6",
+ "input": "8848d34c02b284cb",
+ "players": [
+  {
+   "who": "web or app developer",
+   "reads_as": "Name any of the system alert sounds you can pick in macOS Sound settings or hear in Windows, by its name, with Mac names the easiest to recall.",
+   "answers": [
+    "sosumi",
+    "funk",
+    "glass",
+    "basso",
+    "ping",
+    "tada"
+   ]
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "reads_as": "Name a stock OS notification or error sound, mostly the classic Windows event sounds and old Mac beeps, not hardware POST beeps.",
+   "answers": [
+    "ding",
+    "chord",
+    "tada",
+    "critical stop",
+    "sosumi",
+    "chimes"
+   ]
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "reads_as": "Name a sound file or named sound that ships with either OS and plays as an alert, probably a famous one.",
+   "answers": [
+    "sosumi",
+    "ping",
+    "ding",
+    "basso",
+    "glass",
+    "exclamation"
+   ]
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist, not a programmer",
+   "reads_as": "Name any familiar Windows or Mac system sound, including error and device noises, even by description if the official name is unknown.",
+   "answers": [
+    "critical stop",
+    "asterisk",
+    "exclamation",
+    "device connect",
+    "tada",
+    "sosumi"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Narrow: only the sounds listed in the Mac alert sound picker (Basso, Blow, Sosumi, or the newer Boop, Breeze).",
+  "Windows event names rather than sound names (Asterisk, Exclamation, Critical Stop, Default Beep).",
+  "Windows .wav file names in C:\\Windows\\Media (chord, chimes, notify, Windows Ding).",
+  "Wider: any built-in system sound, including startup, shutdown, device connect or empty-trash sounds that aren't strictly alerts.",
+  "Onomatopoeic descriptions of the noise (beep, ding, dun) instead of a name.",
+  "Phone or ringtone-style alert tones (Tri-tone, Chime) if Mac is read as Apple generally."
+ ]
+}

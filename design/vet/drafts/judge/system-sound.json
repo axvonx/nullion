@@ -1,0 +1,55 @@
+{
+ "model": "claude-sonnet-5-6",
+ "input": "b9beb4cb2e75963f",
+ "rejected": [],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "narrower",
+   "note": "Takes \"alert\" as a pickable or warning sound, so startup, shutdown and navigation sounds don't belong."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "narrower",
+   "note": "Limits it to OS notification and error sounds, excluding boot, startup, shutdown and UI click sounds."
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Requires the sound to play as an alert, which excludes boot, logon, shutdown and navigation sounds."
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist, not a programmer",
+   "relation": "wider",
+   "note": "Accepts any system sound, including descriptions where the official name is unknown, which the scope excludes."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "The Microsoft Sound",
+   "objection": "Startup music, not an alert sound (developer, engineer, student)."
+  },
+  {
+   "answer": "Windows XP Shutdown",
+   "objection": "Plays at shutdown and alerts to nothing (developer, engineer, student)."
+  },
+  {
+   "answer": "Mac startup chime",
+   "objection": "A boot firmware sound, not an alert (developer, engineer, student)."
+  },
+  {
+   "answer": "Chimes of Death",
+   "objection": "A hardware self-test failure signal, not an OS alert sound (developer, engineer, student)."
+  },
+  {
+   "answer": "Windows Navigation Start",
+   "objection": "A UI navigation click, not an alert (developer, engineer, student)."
+  }
+ ],
+ "clarity": 2,
+ "issue": "The prompt says \"alert sound\", but the scope and bank also count startup, shutdown, boot and UI event sounds, which three of four players reject at the reveal.",
+ "reword": "Name a built-in Mac or Windows system sound (alerts, startups, events)",
+ "sourcing": "curated",
+ "sourcing_why": "The sound files are listed per OS version, but the set across all versions, menu aliases and nicknames such as Chimes of Death has to be assembled from many places.",
+ "structure": "fine"
+}

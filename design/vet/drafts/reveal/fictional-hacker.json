@@ -1,0 +1,90 @@
+{
+ "model": "claude-sonnet-5-6",
+ "input": "09767459c99476d1",
+ "players": [
+  {
+   "who": "web or app developer",
+   "objects_to": [
+    {
+     "answer": "Quinn Perkins",
+     "why": "Scandal's lawyer and fixer; Huck is the hacker on that show."
+    },
+    {
+     "answer": "Esther Drummond",
+     "why": "A CIA analyst in Torchwood, not known for hacking or coding."
+    },
+    {
+     "answer": "Maurice Moss",
+     "why": "He does IT support, not hacking or programming."
+    },
+    {
+     "answer": "Roy Trenneman",
+     "why": "Helpdesk guy who says to turn it off and on again, not a coder."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "Quinn Perkins",
+     "why": "A lawyer and political fixer, not a computer whiz."
+    },
+    {
+     "answer": "Esther Drummond",
+     "why": "An intelligence analyst who does research, not a computer specialist."
+    },
+    {
+     "answer": "Roy Trenneman",
+     "why": "Basic IT helpdesk, neither a whiz nor a programmer."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "Quinn Perkins",
+     "why": "She neither hacks nor programs; that is Huck's job."
+    },
+    {
+     "answer": "Esther Drummond",
+     "why": "Being an analyst who looks things up isn't hacking or programming."
+    },
+    {
+     "answer": "Roy Trenneman",
+     "why": "IT support is not programming or hacking."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist",
+   "objects_to": [
+    {
+     "answer": "Quinn Perkins",
+     "why": "Not a hacker at all."
+    },
+    {
+     "answer": "Esther Drummond",
+     "why": "A CIA desk analyst, not a hacker character."
+    },
+    {
+     "answer": "Roy Trenneman",
+     "why": "He's tech support, not a hacker."
+    },
+    {
+     "answer": "Maurice Moss",
+     "why": "An IT nerd, but not a hacker."
+    },
+    {
+     "answer": "Peter Gibbons",
+     "why": "An office programmer fixing Y2K code, not really a hacker character."
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

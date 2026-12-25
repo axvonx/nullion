@@ -1,155 +1,123 @@
 {
  "model": "claude-sonnet-5-6",
- "input": "cff9f0f3849019da",
+ "input": "6fc8e97b97e2b867",
  "players": [
   {
-   "who": "a web or app developer",
+   "who": "web or app developer",
    "objects_to": [
-    {
-     "answer": "Lotus Notes",
-     "why": "That's an email and groupware client, not a ticket or task tracker."
-    },
-    {
-     "answer": "Google Wave",
-     "why": "It was a real-time messaging and collaboration experiment, not a tracker or board."
-    },
-    {
-     "answer": "Slack",
-     "why": "It's team chat; tasks get tracked somewhere else and merely posted there."
-    },
-    {
-     "answer": "HipChat",
-     "why": "A pure chat app with nothing for tickets or sprints."
-    },
-    {
-     "answer": "Microsoft Lync",
-     "why": "Instant messaging and calls, with no task tracking at all."
-    },
-    {
-     "answer": "HCL Sametime",
-     "why": "Corporate instant messaging and meetings, not work tracking."
-    },
-    {
-     "answer": "Element",
-     "why": "A Matrix chat client, not a project tool."
-    },
-    {
-     "answer": "TigerConnect",
-     "why": "Clinical messaging for healthcare, nothing to do with tracking tasks."
-    }
-   ],
-   "bothered": "strong"
-  },
-  {
-   "who": "a systems, hardware or embedded engineer",
-   "objects_to": [
-    {
-     "answer": "Slack",
-     "why": "Chat is where bugs get talked about, not where they're tracked."
-    },
-    {
-     "answer": "Microsoft Lync",
-     "why": "A phone and IM client is neither a tracker nor a planner."
-    },
-    {
-     "answer": "Gitter",
-     "why": "Chat rooms attached to repos, not an issue tracker."
-    },
-    {
-     "answer": "Wire",
-     "why": "An encrypted messenger, with no work items or planning."
-    },
-    {
-     "answer": "SharePoint",
-     "why": "A document and intranet platform, not a bug tracker or planner."
-    },
-    {
-     "answer": "Miro",
-     "why": "A drawing whiteboard, not something that tracks issues or schedules."
-    },
     {
      "answer": "Seavus Project Viewer",
-     "why": "It only views MS Project files, so you don't plan or track work in it."
+     "why": "It only opens Microsoft Project files, so the team doesn't chat, track or share work in it."
     },
     {
-     "answer": "Unily",
-     "why": "An intranet portal for company news, not engineering work."
+     "answer": "OnePager Pro",
+     "why": "It's an add-on that draws timeline graphics from project data, not a team tool."
+    },
+    {
+     "answer": "MacProject",
+     "why": "A 1980s single-user scheduling program for one Mac, with nothing shared."
+    },
+    {
+     "answer": "Project KickStart",
+     "why": "A solo desktop planning wizard, not somewhere a team works together."
+    },
+    {
+     "answer": "Milestones Professional",
+     "why": "A Gantt chart drawing program, not a tracker or workspace."
+    },
+    {
+     "answer": "Remember The Milk",
+     "why": "It's mainly a personal to-do list."
+    },
+    {
+     "answer": "RiskyProject",
+     "why": "It's schedule risk analysis software, not team chat, boards or docs."
     }
    ],
-   "bothered": "strong"
+   "bothered": "mild"
   },
   {
-   "who": "a CS student who reads textbooks",
+   "who": "systems, hardware or embedded engineer",
    "objects_to": [
-    {
-     "answer": "Google Chat",
-     "why": "A messaging app, not a kanban board or issue tracker."
-    },
-    {
-     "answer": "Rocket.Chat",
-     "why": "Team chat doesn't organise tasks."
-    },
-    {
-     "answer": "Microsoft Lync",
-     "why": "It's for messages and calls, not task organisation."
-    },
-    {
-     "answer": "Workvivo",
-     "why": "An employee engagement social app, not for a software team's tasks."
-    },
-    {
-     "answer": "Viva Engage",
-     "why": "A company social network, not a task tracker."
-    },
-    {
-     "answer": "Dropbox Paper",
-     "why": "A collaborative document editor, not really a board or tracker."
-    },
-    {
-     "answer": "Loomio",
-     "why": "It's for group discussion and voting on decisions, not tracking tasks."
-    },
-    {
-     "answer": "Zimbra",
-     "why": "An email and calendar server, not a project tool."
-    }
-   ],
-   "bothered": "strong"
-  },
-  {
-   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
-   "objects_to": [
-    {
-     "answer": "Microsoft Lync",
-     "why": "That was office instant messaging, you couldn't keep a board in it."
-    },
-    {
-     "answer": "HipChat",
-     "why": "Just chat, no to-do list or board."
-    },
-    {
-     "answer": "Gitter",
-     "why": "A chat room, not a list of things to do."
-    },
-    {
-     "answer": "Wire",
-     "why": "A secure messenger isn't a to-do app."
-    },
-    {
-     "answer": "TigerConnect",
-     "why": "A hospital messaging app, not a shared board."
-    },
-    {
-     "answer": "Workvivo",
-     "why": "A company social feed, not somewhere you keep tasks."
-    },
-    {
-     "answer": "Symphony",
-     "why": "Chat for finance firms, not a task list."
-    },
     {
      "answer": "Seavus Project Viewer",
-     "why": "A viewer for project files can't be your group's shared list."
+     "why": "A read-only file viewer doesn't communicate or track anything."
+    },
+    {
+     "answer": "OnePager Pro",
+     "why": "It makes timeline slides and doesn't track tasks or bugs itself."
+    },
+    {
+     "answer": "MacProject",
+     "why": "A single-user scheduling chart program, not something a team communicates or tracks work through."
+    },
+    {
+     "answer": "Milestones Professional",
+     "why": "It's for drawing schedule charts, not tracking tasks as a team."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "Seavus Project Viewer",
+     "why": "It just views project files, so there's no collaboration."
+    },
+    {
+     "answer": "MacProject",
+     "why": "An old one-person planning program, not an app for group projects."
+    },
+    {
+     "answer": "RiskyProject",
+     "why": "Risk analysis software is a specialist planning tool, not a group collaboration app."
+    },
+    {
+     "answer": "OnePager Pro",
+     "why": "It's a chart-making add-on rather than chat, task management or shared documents."
+    },
+    {
+     "answer": "Remember The Milk",
+     "why": "A personal to-do list isn't a group project app."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist, not a programmer",
+   "objects_to": [
+    {
+     "answer": "Seavus Project Viewer",
+     "why": "You can't talk or organise with people in a file viewer."
+    },
+    {
+     "answer": "OnePager Pro",
+     "why": "It makes timeline pictures, which isn't a group app."
+    },
+    {
+     "answer": "MacProject",
+     "why": "An ancient solo Mac planning program that no group could talk or organise in."
+    },
+    {
+     "answer": "RiskyProject",
+     "why": "Calculating schedule risk isn't chatting or organising a group."
+    },
+    {
+     "answer": "Primavera",
+     "why": "Heavy construction scheduling software, not an app a group hangs out or organises in."
+    },
+    {
+     "answer": "DynaRoad",
+     "why": "A road construction scheduling tool seems a different kind of thing."
+    },
+    {
+     "answer": "Milestones Professional",
+     "why": "It's a chart drawing program."
+    },
+    {
+     "answer": "Project KickStart",
+     "why": "A one-person planning wizard, not a shared space."
     }
    ],
    "bothered": "mild"

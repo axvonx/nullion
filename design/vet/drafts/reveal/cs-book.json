@@ -1,0 +1,125 @@
+{
+ "model": "claude-sonnet-5-6",
+ "input": "b23a42b38510aff1",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "objects_to": [
+    {
+     "answer": "A New Kind of Science",
+     "why": "A science manifesto about cellular automata, not a book programmers recommend for their craft."
+    },
+    {
+     "answer": "The Emperor's New Mind",
+     "why": "Physics and consciousness argument, not about programming."
+    },
+    {
+     "answer": "Quantum Supremacy",
+     "why": "Popular futurism about quantum tech, nothing a developer would put on a craft list."
+    },
+    {
+     "answer": "Life 3.0",
+     "why": "AI futures pop-science, not software craft."
+    },
+    {
+     "answer": "Programming the Universe",
+     "why": "Quantum physics book despite the title."
+    },
+    {
+     "answer": "The Visualization Handbook",
+     "why": "Niche academic reference volume, not a recommended programmer read."
+    },
+    {
+     "answer": "Handbook of Automated Reasoning",
+     "why": "Specialist research handbook, far from craft or career staples."
+    },
+    {
+     "answer": "The Oracle J2EE Companion",
+     "why": "Looks like a vendor product manual, not a well-known recommended book."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "Quantum Supremacy",
+     "why": "Pop-science hype, not a respected computing book."
+    },
+    {
+     "answer": "Life 3.0",
+     "why": "AI speculation, not a computing classic."
+    },
+    {
+     "answer": "Superintelligence: Paths, Dangers, Strategies",
+     "why": "Philosophy of AI risk, not computer science or programming."
+    },
+    {
+     "answer": "Rise and Resurrection of the American Programmer",
+     "why": "Dated industry commentary, not a technical classic."
+    },
+    {
+     "answer": "The Wiki Way",
+     "why": "About running wikis and collaboration, not computer science."
+    },
+    {
+     "answer": "Learn BASIC Now",
+     "why": "A beginner's tutorial, not a classic respected work."
+    },
+    {
+     "answer": "The Oracle J2EE Companion",
+     "why": "A vendor companion guide with no classic status."
+    },
+    {
+     "answer": "You Look Like a Thing and I Love You",
+     "why": "Humorous AI pop book, not a serious computing text."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "Quantum Supremacy",
+     "why": "Popular futurism, not a textbook or programming classic."
+    },
+    {
+     "answer": "Life 3.0",
+     "why": "General-audience AI speculation."
+    },
+    {
+     "answer": "AI Snake Oil",
+     "why": "Current-affairs critique, not a textbook or programming book."
+    },
+    {
+     "answer": "The Information: A History, a Theory, a Flood",
+     "why": "Popular history of information, not CS study material."
+    },
+    {
+     "answer": "Death March",
+     "why": "Project management book about doomed projects, not CS or programming."
+    },
+    {
+     "answer": "The Wiki Way",
+     "why": "A collaboration tool book, not a classic."
+    },
+    {
+     "answer": "The Oracle J2EE Companion",
+     "why": "Product documentation, not a famous textbook."
+    },
+    {
+     "answer": "The Hacker's Handbook",
+     "why": "Old hacking guide, neither a textbook nor a programming classic."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [],
+   "bothered": "none"
+  }
+ ]
+}
