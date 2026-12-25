@@ -295,11 +295,12 @@ export class Room {
       const secs = win.SP_SKETCH?.[key]?.secs;
       return secs === undefined ? undefined : secs / (L.walk?.who?.[key]?.pace ?? 1);
     };
+    const on = (key: string) => this.seen.find((s) => s.key.split('@')[0] === key);
     const pan = (key: string) => {
-      const at = this.seen.find((s) => s.key.split('@')[0] === key);
+      const at = on(key);
       return at ? Math.max(-0.9, Math.min(0.9, ((at.x + at.w / 2) / this.pic.width - 0.5) * 1.8)) : 0;
     };
-    this.acts.tick(now, live, () => coming(now, S.out, Object.values(S.props), round), pan);
+    this.acts.tick(now, live, () => coming(now, S.out, Object.values(S.props), round).filter((c) => on(c.key)), pan);
   }
 
   /** Draw one picture nobody sees: compiled is not yet drawn, and the first real one of a kind takes several times as long. */

@@ -119,7 +119,7 @@ In the rooms named in `HEARD` (`src/render/world3d/acts.ts`; so far Application)
 `src/audio/acts/<key>.flac`, listed in `acts.json`, read by `src/audio/acts.ts`, played by `playAct` in `src/audio/sound.ts`.
 
 - **Who is heard:** `director`: one at a time, about three seconds between, whoever has waited longest first. An act that isn't chosen goes by
-  silently, without a mark.
+  silently, without a mark. Nobody out of the picture is heard.
 - **When:** only while the player stands in the room and no dive or reaction is on; those fade what sounds.
 - **They follow the ambience switch** (`sfx` and `off` silence them); their marks show either way.
 - **Phones** (a coarse pointer) get them `PHONE_ACTS` louder (`docs/sound-direction.md`, "Louder on phones").
