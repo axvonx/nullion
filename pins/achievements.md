@@ -22,5 +22,6 @@ layer/glow behind the main outline ... lighting up in segments from bottom to to
 Their answer: "tilt more towards the direction of G ... on a chip, in the background with the PCB ... the rainbow circling around it. no more framing or
 anything, the cursor stays the same ... just make it G but with the colors lighting up along the edges and glowing". Built as G2, first on the page; after their next note ("slim it down a
 bit ... a literal glow that reflects and bounces off surfaces and actually provides lighting") its strip is thin and three.js lamps light the pins, board and
-chip. Waiting for the pick.
+chip. **G2 is the look** (owner, 2026-12-25: "works great, the light is
+just a little bright"); they set the brightness per rarity with sliders on the page ("i do like the astounding brightness of bit flip"), then it closes.
 Nothing is in the game.
