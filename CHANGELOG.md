@@ -8,6 +8,8 @@ player-facing release notes, when they exist, live in `writing/`.
 
 ## Unreleased
 
+## 0.33.0-alpha — 2026-12-25
+
 - Endless is open again, in 3D: 33 rooms, a way down of its own into each, all seven rarities acted out in each, and its end plays at the last room's black hole. (minor)
 - The Field Manual's second volume takes in the Endless rooms: pages and plates for every critter and prop in them (their words are an agent's, for now); it lists what the rooms hold and whatever you have already logged. (minor)
 - Phones and tablets: every room fills the whole screen; the lower quarter was blank during falls and reveals in all but the first. (patch)
