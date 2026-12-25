@@ -8,6 +8,8 @@ player-facing release notes, when they exist, live in `writing/`.
 
 ## Unreleased
 
+- The ways down between the daily's rooms take as long as they were made to again (2 to 4.4 s), so their detail and sound have room. (patch)
+
 ## 0.30.0-alpha — 2026-12-25
 
 - The nine ways down between the daily's rooms have more texture and detail: furnished floors, a real clockwork, clear ice, a shaft with level numbers. (patch)
