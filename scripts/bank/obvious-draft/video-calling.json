@@ -1,0 +1,167 @@
+[
+ {
+  "name": "Zoom",
+  "aliases": [
+   "Zoom Meetings",
+   "Zoom Video"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Microsoft Teams",
+  "aliases": [
+   "Teams",
+   "MS Teams"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Google Meet",
+  "aliases": [
+   "Meet",
+   "Hangouts Meet"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Webex",
+  "aliases": [
+   "Cisco Webex",
+   "WebEx"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "GoTo Meeting",
+  "aliases": [
+   "GoToMeeting"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "BlueJeans",
+  "aliases": [
+   "Blue Jeans"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Skype for Business",
+  "aliases": [
+   "Lync",
+   "Microsoft Lync"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Skype",
+  "aliases": [
+   "Skype Technologies"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "FaceTime",
+  "aliases": [
+   "Face Time",
+   "Apple FaceTime"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Google Duo",
+  "aliases": [
+   "Duo"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Google Hangouts",
+  "aliases": [
+   "Hangouts"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Omegle",
+  "aliases": [
+   "Omegle.com"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Houseparty",
+  "aliases": [
+   "House party"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Discord",
+  "aliases": [
+   "Discord app"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "TeamSpeak",
+  "aliases": [
+   "Team Speak",
+   "TS3",
+   "TeamSpeak 3"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Mumble",
+  "aliases": [
+   "Murmur"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Ventrilo",
+  "aliases": [
+   "Vent",
+   "Ventrilo client"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Xbox Party Chat",
+  "aliases": [
+   "Xbox party",
+   "Xbox Live party chat"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Vonage",
+  "aliases": [
+   "Vonage Business"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Google Voice",
+  "aliases": [
+   "GVoice",
+   "Grand Central"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "magicJack",
+  "aliases": [
+   "Magic Jack"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Ooma",
+  "aliases": [
+   "Ooma Telo"
+  ],
+  "tier": "npe"
+ }
+]

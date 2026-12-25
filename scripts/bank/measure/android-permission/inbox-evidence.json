@@ -1,0 +1,74 @@
+{
+ "AUTHENTICATE_ACCOUNTS": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-25"
+  }
+ ],
+ "BIND_JOB_SERVICE": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-25"
+  }
+ ],
+ "HOLD_PERMISSION": [
+  {
+   "source": "batch-00.txt line 508",
+   "text": "HOLD_PERMISSION",
+   "under": "src/android-frameworks-base/core/api/system-current.txt (registry lines)",
+   "via": "score-candidates.py (low confidence after escalation)",
+   "when": "2026-12-25"
+  }
+ ],
+ "MANAGE_ACCOUNTS": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-25"
+  }
+ ],
+ "READ_FRAME_BUFFER": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-25"
+  }
+ ],
+ "READ_PROFILE": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-25"
+  }
+ ],
+ "READ_SOCIAL_STREAM": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-25"
+  }
+ ],
+ "SUBSCRIBED_FEEDS_READ": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-25"
+  }
+ ],
+ "USE_CREDENTIALS": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-25"
+  }
+ ],
+ "WRITE_PROFILE": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-25"
+  }
+ ]
+}

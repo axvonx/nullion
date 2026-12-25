@@ -1,0 +1,446 @@
+{
+ "cpu-register": [
+  {
+   "name": "accumulator",
+   "aliases": [
+    "accumulator register"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Accumulator (computing) (Wikipedia Category:Digital registers (article titles))"
+  },
+  {
+   "name": "program counter",
+   "aliases": [
+    "instruction pointer",
+    "EIP",
+    "RIP"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Program counter (Wikipedia Category:Digital registers (article titles))"
+  },
+  {
+   "name": "stack pointer",
+   "aliases": [
+    "ESP",
+    "RSP",
+    "USP",
+    "SSP",
+    "stack register",
+    "user stack pointer",
+    "supervisor stack pointer"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Stack register (Wikipedia Category:Digital registers (article titles))"
+  },
+  {
+   "name": "instruction register",
+   "aliases": [
+    "current instruction register"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Instruction register (Wikipedia Category:Digital registers (article titles))"
+  },
+  {
+   "name": "RAX",
+   "aliases": [
+    "EAX"
+   ],
+   "judge": "off-by-one",
+   "evidence": "AL/AH/AX/EAX/RAX: Accumulator (Wikipedia page: X86 (list entries))"
+  },
+  {
+   "name": "status register",
+   "aliases": [
+    "flags register",
+    "FLAGS",
+    "EFLAGS",
+    "RFLAGS",
+    "program status word",
+    "PSW",
+    "processor status word",
+    "processor status register",
+    "condition code register",
+    "CCR",
+    "processor status"
+   ],
+   "judge": "npe",
+   "evidence": "Control/Status Register (Wikipedia Category:Digital registers (article titles))"
+  },
+  {
+   "name": "general-purpose register",
+   "aliases": [
+    "GPR",
+    "general register"
+   ],
+   "judge": "npe",
+   "evidence": "General register addressing modes (Wikipedia page: PDP-11 architecture (list entries))"
+  },
+  {
+   "name": "base pointer",
+   "aliases": [
+    "frame pointer",
+    "EBP",
+    "RBP",
+    "stack base pointer"
+   ],
+   "judge": "npe",
+   "evidence": "BP/EBP/RBP: Stack base pointer for holding the address of the current stack frame. (Wikipedia page: X86 (list entries))"
+  },
+  {
+   "name": "link register",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Link register (Wikipedia Category:Digital registers (article titles))"
+  },
+  {
+   "name": "memory address register",
+   "aliases": [
+    "MAR"
+   ],
+   "judge": "npe",
+   "evidence": "Memory address register (Wikipedia Category:Digital registers (article titles))"
+  },
+  {
+   "name": "memory data register",
+   "aliases": [
+    "MDR",
+    "MBR",
+    "memory buffer register"
+   ],
+   "judge": "leak",
+   "evidence": "Memory buffer register (Wikipedia Category:Digital registers (article titles))"
+  },
+  {
+   "name": "index register",
+   "aliases": [
+    "index registers",
+    "IX register",
+    "IY register",
+    "X register",
+    "Y register"
+   ],
+   "judge": "npe",
+   "evidence": "Index register (Wikipedia Category:Digital registers (article titles))"
+  },
+  {
+   "name": "RBX",
+   "aliases": [
+    "EBX"
+   ],
+   "judge": "npe",
+   "evidence": "BL/BH/BX/EBX/RBX: Base index (for use with arrays) (Wikipedia page: X86 (list entries))"
+  },
+  {
+   "name": "RCX",
+   "aliases": [
+    "ECX",
+    "counter register"
+   ],
+   "judge": "npe",
+   "evidence": "CL/CH/CX/ECX/RCX: Counter (for use with loops and strings) (Wikipedia page: X86 (list entries))"
+  },
+  {
+   "name": "RDX",
+   "aliases": [
+    "EDX"
+   ],
+   "judge": "npe",
+   "evidence": "DL/DH/DX/EDX/RDX: Extend the precision of the accumulator (e.g. combine 32-bit EAX and EDX for 64-bit integer operations in 32-bit code) (Wikipedia page: X86 (list entries))"
+  },
+  {
+   "name": "RSI",
+   "aliases": [
+    "ESI",
+    "source index"
+   ],
+   "judge": "leak",
+   "evidence": "SI/ESI/RSI: Source index for string operations. (Wikipedia page: X86 (list entries))"
+  },
+  {
+   "name": "RDI",
+   "aliases": [
+    "EDI",
+    "destination index"
+   ],
+   "judge": "leak",
+   "evidence": "DI/EDI/RDI: Destination index for string operations. (Wikipedia page: X86 (list entries))"
+  },
+  {
+   "name": "segment register",
+   "aliases": [
+    "segment registers"
+   ],
+   "judge": "leak",
+   "evidence": "Segment registers (Wikipedia page: Processor register (list entries))"
+  },
+  {
+   "name": "CS",
+   "aliases": [
+    "code segment register"
+   ],
+   "judge": "leak",
+   "evidence": "CS (Wikipedia page: Processor register (list entries))"
+  },
+  {
+   "name": "DS",
+   "aliases": [
+    "data segment register"
+   ],
+   "judge": "leak",
+   "evidence": "DS (Wikipedia page: Processor register (list entries))"
+  },
+  {
+   "name": "SS",
+   "aliases": [
+    "stack segment register"
+   ],
+   "judge": "leak",
+   "evidence": "SS (Wikipedia page: Processor register (list entries))"
+  },
+  {
+   "name": "ES",
+   "aliases": [
+    "extra segment register"
+   ],
+   "judge": "leak",
+   "evidence": "ES (Wikipedia page: Processor register (list entries))"
+  },
+  {
+   "name": "FS",
+   "aliases": [
+    "FS register"
+   ],
+   "judge": "race",
+   "evidence": "FS: Extra data #2 (Wikipedia page: X86 (list entries))"
+  },
+  {
+   "name": "GS",
+   "aliases": [
+    "GS register"
+   ],
+   "judge": "race",
+   "evidence": "GS: Extra data #3 (Wikipedia page: X86 (list entries))"
+  },
+  {
+   "name": "data register",
+   "aliases": [
+    "D0",
+    "data registers"
+   ],
+   "judge": "leak",
+   "evidence": "Memory buffer register (MBR), also known as memory data register (MDR) (Wikipedia page: Processor register (list entries))"
+  },
+  {
+   "name": "address register",
+   "aliases": [
+    "A0",
+    "address registers"
+   ],
+   "judge": "leak",
+   "evidence": "Memory address register (Wikipedia Category:Digital registers (article titles))"
+  },
+  {
+   "name": "zero register",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Zero register (Wikipedia Category:Digital registers (article titles))"
+  },
+  {
+   "name": "constant register",
+   "aliases": [
+    "constant registers"
+   ],
+   "judge": "race",
+   "evidence": "Constant registers hold read-only values such as zero, one, or pi. (Wikipedia page: Processor register (list entries))"
+  },
+  {
+   "name": "floating-point register",
+   "aliases": [
+    "FPR",
+    "FP register"
+   ],
+   "judge": "leak",
+   "evidence": "unverified: no line names it; the filter cites s (FPRs) store floating-point numbers in many architectures. (Wikipedia page: Processor register (list entries))"
+  },
+  {
+   "name": "floating-point status register",
+   "aliases": [
+    "FPSR",
+    "FPSCR",
+    "floating point status"
+   ],
+   "judge": "race",
+   "evidence": "Floating Point Status (Wikipedia page: PDP-11 architecture (list entries))"
+  },
+  {
+   "name": "vector register",
+   "aliases": [
+    "SIMD register"
+   ],
+   "judge": "leak",
+   "evidence": "Vector (Wikipedia page: PDP-11 architecture (list entries))"
+  },
+  {
+   "name": "control register",
+   "aliases": [
+    "control registers",
+    "control and status register",
+    "CSR"
+   ],
+   "judge": "leak",
+   "evidence": "Control register (Wikipedia Category:Digital registers (article titles))"
+  },
+  {
+   "name": "CR0",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "M67 CR0 (Wikipedia page: Control register (list entries))"
+  },
+  {
+   "name": "CR1",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CR1 (Wikipedia page: Control register (list entries))"
+  },
+  {
+   "name": "CR2",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "M67 CR2 (Wikipedia page: Control register (list entries))"
+  },
+  {
+   "name": "CR3",
+   "aliases": [
+    "page directory base register",
+    "PDBR"
+   ],
+   "judge": "leak",
+   "evidence": "CR3 (Wikipedia page: Control register (list entries))"
+  },
+  {
+   "name": "CR4",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "M67 CR4 (Wikipedia page: Control register (list entries))"
+  },
+  {
+   "name": "CR8",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "M67 CR8 (Wikipedia page: Control register (list entries))"
+  },
+  {
+   "name": "XCR0",
+   "aliases": [
+    "extended control register"
+   ],
+   "judge": "heisenbug",
+   "evidence": "XCR0 and XSS (Wikipedia page: Control register (list entries))"
+  },
+  {
+   "name": "debug register",
+   "aliases": [
+    "DR0",
+    "DR1",
+    "DR2",
+    "DR3",
+    "DR4",
+    "DR5",
+    "debug address register"
+   ],
+   "judge": "race",
+   "evidence": "X86 debug register (Wikipedia Category:Digital registers (article titles))"
+  },
+  {
+   "name": "DR6",
+   "aliases": [
+    "debug status register"
+   ],
+   "judge": "heisenbug",
+   "evidence": "DR6 - Debug status (Wikipedia page: X86 debug register (list entries))"
+  },
+  {
+   "name": "DR7",
+   "aliases": [
+    "debug control register"
+   ],
+   "judge": "race",
+   "evidence": "DR7 - Debug control (Wikipedia page: X86 debug register (list entries))"
+  },
+  {
+   "name": "test register",
+   "aliases": [
+    "TR6",
+    "TR7"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Test register (Wikipedia Category:Digital registers (article titles))"
+  },
+  {
+   "name": "HL",
+   "aliases": [
+    "HL register"
+   ],
+   "judge": "leak",
+   "evidence": "HL: 16-bit accumulator/address register or two 8-bit registers (Wikipedia page: Zilog Z80 (list entries))"
+  },
+  {
+   "name": "BC",
+   "aliases": [
+    "BC register",
+    "B register",
+    "C register"
+   ],
+   "judge": "race",
+   "evidence": "BC: 16-bit data/address register or two 8-bit registers (Wikipedia page: Zilog Z80 (list entries))"
+  },
+  {
+   "name": "DE",
+   "aliases": [
+    "DE register",
+    "D register",
+    "E register"
+   ],
+   "judge": "race",
+   "evidence": "CR4.DE=0 : DR4 and DR5 alias to DR6 and DR7, respectively. (Wikipedia page: X86 debug register (list entries))"
+  },
+  {
+   "name": "shadow register",
+   "aliases": [
+    "alternate register",
+    "shadow registers"
+   ],
+   "judge": "race",
+   "evidence": "Alternate (shadow) registers (Wikipedia page: Zilog Z80 (list entries))"
+  },
+  {
+   "name": "interrupt vector register",
+   "aliases": [
+    "I register",
+    "interrupt vector base register"
+   ],
+   "judge": "heisenbug",
+   "evidence": "I: interrupt vector base register, 8 bits (Wikipedia page: Zilog Z80 (list entries))"
+  },
+  {
+   "name": "refresh register",
+   "aliases": [
+    "R register",
+    "refresh counter",
+    "memory refresh register"
+   ],
+   "judge": "heisenbug",
+   "evidence": "R: DRAM refresh counter, 8 bits (msb does not count) (Wikipedia page: Zilog Z80 (list entries))"
+  }
+ ],
+ "womm_candidates": [
+  "CR3",
+  "link register",
+  "instruction register"
+ ],
+ "bitflip_candidates": [
+  "refresh register",
+  "test register",
+  "shadow register"
+ ]
+}

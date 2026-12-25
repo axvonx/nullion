@@ -1,0 +1,150 @@
+{
+ "heads": [
+  "card",
+  "chip",
+  "chipset",
+  "controller",
+  "coprocessor",
+  "processor",
+  "board",
+  "daughterboard",
+  "backplane",
+  "module",
+  "memory",
+  "RAM",
+  "ROM",
+  "DIMM",
+  "drive",
+  "disk",
+  "heatsink",
+  "sink",
+  "cooler",
+  "fan",
+  "pump",
+  "radiator",
+  "socket",
+  "slot",
+  "header",
+  "connector",
+  "jumper",
+  "cable",
+  "switch",
+  "capacitor",
+  "resistor",
+  "inductor",
+  "transistor",
+  "MOSFET",
+  "diode",
+  "regulator",
+  "oscillator",
+  "generator",
+  "battery",
+  "bridge",
+  "adapter",
+  "accelerator",
+  "sensor",
+  "speaker",
+  "LED",
+  "clock",
+  "timer"
+ ],
+ "trees": [
+  "kernel",
+  "src/linux",
+  "src/freebsd",
+  "src/windows-driver-docs",
+  "src/illumos-gate"
+ ],
+ "wiki": [
+  "Category:Computer hardware cooling",
+  "Category:Computer memory",
+  "Category:Computer storage devices",
+  "Category:Rotating disc computer storage media",
+  "Category:Chipsets",
+  "Category:Motherboard",
+  "Category:Integrated circuits",
+  "Category:Computer buses",
+  "Category:Electrical components",
+  "Category:Sound chips",
+  "Category:Graphics chips"
+ ],
+ "wikilist": [
+  "Glossary of computer hardware terms",
+  "Computer hardware",
+  "Motherboard",
+  "Expansion card",
+  "Electronic component",
+  "Computer cooling",
+  "Power supply unit (computer)"
+ ],
+ "covers": {
+  "core boards and processors": [
+   "Category:Motherboard",
+   "Category:Computer buses",
+   "Glossary of computer hardware terms",
+   "Computer hardware",
+   "Motherboard",
+   "kernel",
+   "src/linux",
+   "src/freebsd"
+  ],
+  "memory": [
+   "Category:Computer memory",
+   "Glossary of computer hardware terms",
+   "Motherboard",
+   "kernel",
+   "src/linux"
+  ],
+  "expansion cards": [
+   "Expansion card",
+   "Glossary of computer hardware terms",
+   "Computer hardware",
+   "kernel",
+   "src/linux",
+   "src/freebsd",
+   "src/windows-driver-docs"
+  ],
+  "chips": [
+   "Category:Chipsets",
+   "Category:Integrated circuits",
+   "Category:Sound chips",
+   "Category:Graphics chips",
+   "Category:Motherboard",
+   "Motherboard",
+   "kernel",
+   "src/linux",
+   "src/freebsd"
+  ],
+  "storage drives": [
+   "Category:Computer storage devices",
+   "Category:Rotating disc computer storage media",
+   "Glossary of computer hardware terms",
+   "src/freebsd",
+   "src/illumos-gate"
+  ],
+  "power and board electronics": [
+   "Category:Electrical components",
+   "Electronic component",
+   "Power supply unit (computer)",
+   "Motherboard",
+   "kernel",
+   "src/linux"
+  ],
+  "cooling": [
+   "Category:Computer hardware cooling",
+   "Computer cooling",
+   "kernel",
+   "src/linux"
+  ],
+  "internal connections": [
+   "Category:Computer buses",
+   "Category:Motherboard",
+   "Motherboard",
+   "Power supply unit (computer)",
+   "Glossary of computer hardware terms",
+   "kernel",
+   "src/linux",
+   "src/windows-driver-docs"
+  ]
+ }
+}

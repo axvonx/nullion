@@ -1,0 +1,1374 @@
+{
+ "HI/LO": {
+  "score": 1.77,
+  "confidence": 0.51
+ },
+ "x87 stack register": {
+  "score": 0.92,
+  "confidence": 0.72
+ },
+ "mask register": {
+  "score": 0.53,
+  "confidence": 0.75
+ },
+ "FPCR": {
+  "score": 0.74,
+  "confidence": 0.62
+ },
+ "cycle CSR": {
+  "score": 0.7,
+  "confidence": 0.65
+ },
+ "mcause": {
+  "score": 0.35,
+  "confidence": 0.82
+ },
+ "mepc": {
+  "score": 0.71,
+  "confidence": 0.64
+ },
+ "mhartid": {
+  "score": 0.29,
+  "confidence": 0.86
+ },
+ "mscratch": {
+  "score": 0.42,
+  "confidence": 0.8
+ },
+ "mstatus": {
+  "score": 0.74,
+  "confidence": 0.71
+ },
+ "mtvec": {
+  "score": 0.39,
+  "confidence": 0.82
+ },
+ "satp": {
+  "score": 0.18,
+  "confidence": 0.92
+ },
+ "vector length register": {
+  "score": 0.34,
+  "confidence": 0.83
+ },
+ "coprocessor register": {
+  "score": 0.99,
+  "confidence": 0.68
+ },
+ "GDTR": {
+  "score": 0.91,
+  "confidence": 0.66
+ },
+ "IDTR": {
+  "score": 0.78,
+  "confidence": 0.6
+ },
+ "CR1": {
+  "score": 0.65,
+  "confidence": 0.67
+ },
+ "CR8": {
+  "score": 0.33,
+  "confidence": 0.84
+ },
+ "XCR0": {
+  "score": 0.31,
+  "confidence": 0.86
+ },
+ "DR6": {
+  "score": 0.45,
+  "confidence": 0.79
+ },
+ "test register": {
+  "score": 0.37,
+  "confidence": 0.82
+ },
+ "interrupt vector register": {
+  "score": 0.84,
+  "confidence": 0.68
+ },
+ "SPSR": {
+  "score": 1.06,
+  "confidence": 0.68
+ },
+ "tile register": {
+  "score": 0.13,
+  "confidence": 0.95
+ },
+ "bound register": {
+  "score": 0.27,
+  "confidence": 0.88
+ },
+ "graphics status register": {
+  "score": 0.48,
+  "confidence": 0.78
+ },
+ "global level register": {
+  "score": 0.42,
+  "confidence": 0.82
+ },
+ "version register": {
+  "score": 0.29,
+  "confidence": 0.88
+ },
+ "ACTLR_EL1": {
+  "score": 0.32,
+  "confidence": 0.85
+ },
+ "ACTLRMASK_EL1": {
+  "score": 0.1,
+  "confidence": 0.97
+ },
+ "AMAIR2_EL1": {
+  "score": 0.15,
+  "confidence": 0.92
+ },
+ "BRBCR_EL1": {
+  "score": 0.11,
+  "confidence": 0.96
+ },
+ "BRBFCR_EL1": {
+  "score": 0.13,
+  "confidence": 0.94
+ },
+ "BRBIDR0_EL1": {
+  "score": 0.11,
+  "confidence": 0.96
+ },
+ "BRBINFINJ_EL1": {
+  "score": 0.17,
+  "confidence": 0.92
+ },
+ "BRBSRCINJ_EL1": {
+  "score": 0.14,
+  "confidence": 0.94
+ },
+ "BRBTGTINJ_EL1": {
+  "score": 0.17,
+  "confidence": 0.92
+ },
+ "BRBTS_EL1": {
+  "score": 0.12,
+  "confidence": 0.96
+ },
+ "CCSIDR_EL1": {
+  "score": 0.21,
+  "confidence": 0.9
+ },
+ "CLIDR_EL1": {
+  "score": 0.17,
+  "confidence": 0.92
+ },
+ "CNTPOFF_EL2": {
+  "score": 0.18,
+  "confidence": 0.92
+ },
+ "CONTEXTIDR_EL1": {
+  "score": 0.28,
+  "confidence": 0.86
+ },
+ "CPACR_EL1": {
+  "score": 0.3,
+  "confidence": 0.85
+ },
+ "CPACRMASK_EL1": {
+  "score": 0.11,
+  "confidence": 0.96
+ },
+ "CSSELR_EL1": {
+  "score": 0.17,
+  "confidence": 0.93
+ },
+ "CTR_EL0": {
+  "score": 0.26,
+  "confidence": 0.89
+ },
+ "DACR32_EL2": {
+  "score": 0.18,
+  "confidence": 0.92
+ },
+ "DCZID_EL0": {
+  "score": 0.11,
+  "confidence": 0.96
+ },
+ "ERXGSR_EL1": {
+  "score": 0.21,
+  "confidence": 0.91
+ },
+ "FAR_EL1": {
+  "score": 0.23,
+  "confidence": 0.89
+ },
+ "stack pointer": {
+  "score": 4.24,
+  "confidence": 0.53
+ },
+ "accumulator": {
+  "score": 4.14,
+  "confidence": 0.42
+ },
+ "RAX": {
+  "score": 3.63,
+  "confidence": 0.58
+ },
+ "instruction register": {
+  "score": 2.83,
+  "confidence": 0.55
+ },
+ "general-purpose register": {
+  "score": 2.82,
+  "confidence": 0.37
+ },
+ "program counter": {
+  "score": 4.5,
+  "confidence": 0.57
+ },
+ "status register": {
+  "score": 3.55,
+  "confidence": 0.5
+ },
+ "link register": {
+  "score": 2.34,
+  "confidence": 0.57
+ },
+ "frame pointer": {
+  "score": 3.15,
+  "confidence": 0.62
+ },
+ "memory address register": {
+  "score": 1.89,
+  "confidence": 0.5
+ },
+ "index register": {
+  "score": 2.43,
+  "confidence": 0.52
+ },
+ "RBX": {
+  "score": 2.99,
+  "confidence": 0.6
+ },
+ "RDX": {
+  "score": 3.32,
+  "confidence": 0.59
+ },
+ "HL": {
+  "score": 1.37,
+  "confidence": 0.69
+ },
+ "data register": {
+  "score": 2.57,
+  "confidence": 0.45
+ },
+ "segment register": {
+  "score": 1.76,
+  "confidence": 0.55
+ },
+ "CS": {
+  "score": 2.19,
+  "confidence": 0.6
+ },
+ "DS": {
+  "score": 2.45,
+  "confidence": 0.58
+ },
+ "ES": {
+  "score": 1.62,
+  "confidence": 0.58
+ },
+ "control register": {
+  "score": 2.27,
+  "confidence": 0.45
+ },
+ "base register": {
+  "score": 1.25,
+  "confidence": 0.68
+ },
+ "memory data register": {
+  "score": 1.81,
+  "confidence": 0.5
+ },
+ "RCX": {
+  "score": 2.64,
+  "confidence": 0.59
+ },
+ "RSI": {
+  "score": 2.68,
+  "confidence": 0.58
+ },
+ "RDI": {
+  "score": 2.72,
+  "confidence": 0.61
+ },
+ "address register": {
+  "score": 2.44,
+  "confidence": 0.48
+ },
+ "floating-point register": {
+  "score": 2.76,
+  "confidence": 0.49
+ },
+ "vector register": {
+  "score": 2.28,
+  "confidence": 0.58
+ },
+ "zero register": {
+  "score": 1.21,
+  "confidence": 0.7
+ },
+ "SS": {
+  "score": 1.78,
+  "confidence": 0.54
+ },
+ "FS": {
+  "score": 1.79,
+  "confidence": 0.51
+ },
+ "CR0": {
+  "score": 1.46,
+  "confidence": 0.62
+ },
+ "CR3": {
+  "score": 1.15,
+  "confidence": 0.65
+ },
+ "debug register": {
+  "score": 1.24,
+  "confidence": 0.7
+ },
+ "global pointer": {
+  "score": 1.41,
+  "confidence": 0.64
+ },
+ "MMX register": {
+  "score": 1.59,
+  "confidence": 0.61
+ },
+ "limit register": {
+  "score": 1.08,
+  "confidence": 0.61
+ },
+ "system register": {
+  "score": 1.76,
+  "confidence": 0.42
+ },
+ "time-stamp counter": {
+  "score": 1.5,
+  "confidence": 0.6
+ },
+ "CPU ID register": {
+  "score": 1.13,
+  "confidence": 0.69
+ },
+ "B register": {
+  "score": 1.97,
+  "confidence": 0.48
+ },
+ "DE register": {
+  "score": 1.6,
+  "confidence": 0.6
+ },
+ "shadow register": {
+  "score": 1.14,
+  "confidence": 0.7
+ },
+ "constant register": {
+  "score": 0.9,
+  "confidence": 0.57
+ },
+ "GS": {
+  "score": 1.72,
+  "confidence": 0.52
+ },
+ "CR2": {
+  "score": 0.91,
+  "confidence": 0.67
+ },
+ "CR4": {
+  "score": 1.01,
+  "confidence": 0.7
+ },
+ "DR7": {
+  "score": 0.57,
+  "confidence": 0.72
+ },
+ "floating-point status register": {
+  "score": 1.17,
+  "confidence": 0.72
+ },
+ "thread pointer": {
+  "score": 0.58,
+  "confidence": 0.72
+ },
+ "FPMR": {
+  "score": 0.35,
+  "confidence": 0.82
+ },
+ "GCSCR_EL1": {
+  "score": 0.13,
+  "confidence": 0.94
+ },
+ "GMID_EL1": {
+  "score": 0.12,
+  "confidence": 0.96
+ },
+ "HAFGRTR_EL2": {
+  "score": 0.12,
+  "confidence": 0.96
+ },
+ "HCRX_EL2": {
+  "score": 0.15,
+  "confidence": 0.94
+ },
+ "HCR_EL2": {
+  "score": 0.28,
+  "confidence": 0.86
+ },
+ "HDBSSBR_EL2": {
+  "score": 0.1,
+  "confidence": 0.97
+ },
+ "HDBSSPROD_EL2": {
+  "score": 0.1,
+  "confidence": 0.96
+ },
+ "HDFGRTR_EL2": {
+  "score": 0.08,
+  "confidence": 0.98
+ },
+ "HDFGWTR_EL2": {
+  "score": 0.08,
+  "confidence": 0.98
+ },
+ "HFGITR_EL2": {
+  "score": 0.1,
+  "confidence": 0.98
+ },
+ "HFGRTR_EL2": {
+  "score": 0.09,
+  "confidence": 0.98
+ },
+ "HFGWTR_EL2": {
+  "score": 0.06,
+  "confidence": 0.98
+ },
+ "HPFAR_EL2": {
+  "score": 0.14,
+  "confidence": 0.94
+ },
+ "ICC_APR_EL1": {
+  "score": 0.17,
+  "confidence": 0.92
+ },
+ "ICC_CR0_EL1": {
+  "score": 0.19,
+  "confidence": 0.91
+ },
+ "ICC_HPPIR_EL1": {
+  "score": 0.14,
+  "confidence": 0.94
+ },
+ "ICC_IAFFIDR_EL1": {
+  "score": 0.12,
+  "confidence": 0.96
+ },
+ "ICC_ICSR_EL1": {
+  "score": 0.15,
+  "confidence": 0.94
+ },
+ "ICC_IDR0_EL1": {
+  "score": 0.22,
+  "confidence": 0.9
+ },
+ "ICC_NMIAR1_EL1": {
+  "score": 0.11,
+  "confidence": 0.96
+ },
+ "ICC_PCR_EL1": {
+  "score": 0.18,
+  "confidence": 0.91
+ },
+ "ICC_PPI_ACTIVER": {
+  "score": 0.08,
+  "confidence": 0.98
+ },
+ "ICC_PPI_PENDR": {
+  "score": 0.09,
+  "confidence": 0.97
+ },
+ "ICC_PPI_ENABLER": {
+  "score": 0.08,
+  "confidence": 0.97
+ },
+ "ICC_PPI_HMR": {
+  "score": 0.07,
+  "confidence": 0.98
+ },
+ "ICC_PPI_PRIORITYR": {
+  "score": 0.07,
+  "confidence": 0.98
+ },
+ "ICH_APR_EL2": {
+  "score": 0.11,
+  "confidence": 0.94
+ },
+ "ICH_CONTEXTR_EL2": {
+  "score": 0.1,
+  "confidence": 0.97
+ },
+ "ICH_HCR_EL2": {
+  "score": 0.17,
+  "confidence": 0.92
+ },
+ "ICH_HFGITR_EL2": {
+  "score": 0.14,
+  "confidence": 0.93
+ },
+ "ICH_HFGRTR_EL2": {
+  "score": 0.12,
+  "confidence": 0.94
+ },
+ "ICH_HFGWTR_EL2": {
+  "score": 0.12,
+  "confidence": 0.95
+ },
+ "ICH_MISR_EL2": {
+  "score": 0.18,
+  "confidence": 0.94
+ },
+ "ICH_PPI_ACTIVER": {
+  "score": 0.1,
+  "confidence": 0.96
+ },
+ "ICH_PPI_DVIR": {
+  "score": 0.08,
+  "confidence": 0.98
+ },
+ "ICH_PPI_ENABLER": {
+  "score": 0.08,
+  "confidence": 0.98
+ },
+ "ICH_PPI_PENDR": {
+  "score": 0.08,
+  "confidence": 0.98
+ },
+ "ICH_PPI_PRIORITYR": {
+  "score": 0.05,
+  "confidence": 0.99
+ },
+ "ICH_VCTLR_EL2": {
+  "score": 0.11,
+  "confidence": 0.96
+ },
+ "ICH_VMCR_EL2": {
+  "score": 0.12,
+  "confidence": 0.96
+ },
+ "ICH_VTR_EL2": {
+  "score": 0.17,
+  "confidence": 0.92
+ },
+ "ID_AA64AFR0_EL1": {
+  "score": 0.24,
+  "confidence": 0.89
+ },
+ "ID_AA64DFR0_EL1": {
+  "score": 0.25,
+  "confidence": 0.88
+ },
+ "ID_AA64FPFR0_EL1": {
+  "score": 0.12,
+  "confidence": 0.96
+ },
+ "ID_AA64ISAR0_EL1": {
+  "score": 0.32,
+  "confidence": 0.85
+ },
+ "ID_AA64MMFR0_EL1": {
+  "score": 0.24,
+  "confidence": 0.88
+ },
+ "ID_AA64PFR0_EL1": {
+  "score": 0.38,
+  "confidence": 0.82
+ },
+ "ID_AA64SMFR0_EL1": {
+  "score": 0.14,
+  "confidence": 0.94
+ },
+ "ID_AA64ZFR0_EL1": {
+  "score": 0.14,
+  "confidence": 0.95
+ },
+ "ISR_EL1": {
+  "score": 0.47,
+  "confidence": 0.76
+ },
+ "LORC_EL1": {
+  "score": 0.17,
+  "confidence": 0.91
+ },
+ "LOREA_EL1": {
+  "score": 0.3,
+  "confidence": 0.86
+ },
+ "LORID_EL1": {
+  "score": 0.14,
+  "confidence": 0.95
+ },
+ "LORN_EL1": {
+  "score": 0.25,
+  "confidence": 0.91
+ },
+ "LORSA_EL1": {
+  "score": 0.12,
+  "confidence": 0.94
+ },
+ "MAIR2_EL1": {
+  "score": 0.19,
+  "confidence": 0.9
+ },
+ "MDCCINT_EL1": {
+  "score": 0.16,
+  "confidence": 0.94
+ },
+ "MDCR_EL2": {
+  "score": 0.2,
+  "confidence": 0.9
+ },
+ "MDSCR_EL1": {
+  "score": 0.25,
+  "confidence": 0.88
+ },
+ "MDSELR_EL1": {
+  "score": 0.15,
+  "confidence": 0.92
+ },
+ "MDSTEPOP_EL1": {
+  "score": 0.14,
+  "confidence": 0.94
+ },
+ "MPAM1_EL1": {
+  "score": 0.09,
+  "confidence": 0.98
+ },
+ "MPAMHCR_EL2": {
+  "score": 0.09,
+  "confidence": 0.97
+ },
+ "MPAMIDR_EL1": {
+  "score": 0.13,
+  "confidence": 0.95
+ },
+ "MPAMSM_EL1": {
+  "score": 0.11,
+  "confidence": 0.96
+ },
+ "MPAMVPM0_EL2": {
+  "score": 0.07,
+  "confidence": 0.98
+ },
+ "MPAMVPMV_EL2": {
+  "score": 0.07,
+  "confidence": 0.98
+ },
+ "MVFR0_EL1": {
+  "score": 0.19,
+  "confidence": 0.9
+ },
+ "NVHCR_EL2": {
+  "score": 0.14,
+  "confidence": 0.94
+ },
+ "OSDTRRX_EL1": {
+  "score": 0.13,
+  "confidence": 0.94
+ },
+ "OSDTRTX_EL1": {
+  "score": 0.16,
+  "confidence": 0.93
+ },
+ "OSECCR_EL1": {
+  "score": 0.13,
+  "confidence": 0.95
+ },
+ "OSLAR_EL1": {
+  "score": 0.1,
+  "confidence": 0.97
+ },
+ "PFAR_EL1": {
+  "score": 0.11,
+  "confidence": 0.96
+ },
+ "PIRE0_EL1": {
+  "score": 0.15,
+  "confidence": 0.94
+ },
+ "PIR_EL1": {
+  "score": 0.19,
+  "confidence": 0.91
+ },
+ "PMBIDR_EL1": {
+  "score": 0.17,
+  "confidence": 0.92
+ },
+ "PMBLIMITR_EL1": {
+  "score": 0.13,
+  "confidence": 0.94
+ },
+ "PMBMAR_EL1": {
+  "score": 0.15,
+  "confidence": 0.92
+ },
+ "PMBPTR_EL1": {
+  "score": 0.24,
+  "confidence": 0.9
+ },
+ "PMBSR_EL1": {
+  "score": 0.17,
+  "confidence": 0.92
+ },
+ "PMCCNTSVR_EL1": {
+  "score": 0.2,
+  "confidence": 0.92
+ },
+ "PMECR_EL1": {
+  "score": 0.19,
+  "confidence": 0.92
+ },
+ "PMIAR_EL1": {
+  "score": 0.15,
+  "confidence": 0.94
+ },
+ "PMICFILTR_EL0": {
+  "score": 0.1,
+  "confidence": 0.97
+ },
+ "PMICNTR_EL0": {
+  "score": 0.22,
+  "confidence": 0.9
+ },
+ "PMICNTSVR_EL1": {
+  "score": 0.17,
+  "confidence": 0.93
+ },
+ "PMSCR_EL1": {
+  "score": 0.23,
+  "confidence": 0.89
+ },
+ "PMSDSFR_EL1": {
+  "score": 0.14,
+  "confidence": 0.94
+ },
+ "PMSELR_EL0": {
+  "score": 0.14,
+  "confidence": 0.94
+ },
+ "PMSEVFR_EL1": {
+  "score": 0.11,
+  "confidence": 0.96
+ },
+ "PMSFCR_EL1": {
+  "score": 0.15,
+  "confidence": 0.93
+ },
+ "PMSICR_EL1": {
+  "score": 0.16,
+  "confidence": 0.93
+ },
+ "PMSIDR_EL1": {
+  "score": 0.17,
+  "confidence": 0.92
+ },
+ "PMSIRR_EL1": {
+  "score": 0.16,
+  "confidence": 0.92
+ },
+ "PMSLATFR_EL1": {
+  "score": 0.11,
+  "confidence": 0.96
+ },
+ "PMSNEVFR_EL1": {
+  "score": 0.11,
+  "confidence": 0.96
+ },
+ "PMSSCR_EL1": {
+  "score": 0.13,
+  "confidence": 0.94
+ },
+ "PMUACR_EL1": {
+  "score": 0.19,
+  "confidence": 0.9
+ },
+ "PMZR_EL0": {
+  "score": 0.16,
+  "confidence": 0.93
+ },
+ "POR_EL0": {
+  "score": 0.22,
+  "confidence": 0.9
+ },
+ "RCWMASK_EL1": {
+  "score": 0.09,
+  "confidence": 0.97
+ },
+ "RCWSMASK_EL1": {
+  "score": 0.11,
+  "confidence": 0.96
+ },
+ "S2PIR_EL2": {
+  "score": 0.13,
+  "confidence": 0.94
+ },
+ "S2POR_EL1": {
+  "score": 0.13,
+  "confidence": 0.96
+ },
+ "SCTLR2_EL1": {
+  "score": 0.17,
+  "confidence": 0.92
+ },
+ "SCTLR2MASK_EL1": {
+  "score": 0.1,
+  "confidence": 0.96
+ },
+ "SCTLR_EL1": {
+  "score": 0.56,
+  "confidence": 0.74
+ },
+ "SCTLRMASK_EL1": {
+  "score": 0.15,
+  "confidence": 0.93
+ },
+ "SCXTNUM_EL1": {
+  "score": 0.11,
+  "confidence": 0.96
+ },
+ "SMCR_EL1": {
+  "score": 0.12,
+  "confidence": 0.96
+ },
+ "SMIDR_EL1": {
+  "score": 0.13,
+  "confidence": 0.96
+ },
+ "SMPRIMAP_EL2": {
+  "score": 0.12,
+  "confidence": 0.96
+ },
+ "SMPRI_EL1": {
+  "score": 0.13,
+  "confidence": 0.95
+ },
+ "SPMACCESSR_EL1": {
+  "score": 0.1,
+  "confidence": 0.97
+ },
+ "SPMCFGR_EL1": {
+  "score": 0.28,
+  "confidence": 0.87
+ },
+ "SPMCNTENSET_EL0": {
+  "score": 0.11,
+  "confidence": 0.96
+ },
+ "SPMCR_EL0": {
+  "score": 0.3,
+  "confidence": 0.86
+ },
+ "SPMDEVAFF_EL1": {
+  "score": 0.12,
+  "confidence": 0.95
+ },
+ "SPMDEVARCH_EL1": {
+  "score": 0.15,
+  "confidence": 0.94
+ },
+ "SPMIIDR_EL1": {
+  "score": 0.15,
+  "confidence": 0.94
+ },
+ "SPMINTENSET_EL1": {
+  "score": 0.08,
+  "confidence": 0.98
+ },
+ "SPMOVSSET_EL0": {
+  "score": 0.16,
+  "confidence": 0.92
+ },
+ "SPMSCR_EL1": {
+  "score": 0.19,
+  "confidence": 0.91
+ },
+ "SPMSELR_EL0": {
+  "score": 0.11,
+  "confidence": 0.96
+ },
+ "SPMZR_EL0": {
+  "score": 0.13,
+  "confidence": 0.94
+ },
+ "SVCR": {
+  "score": 0.1,
+  "confidence": 0.97
+ },
+ "TCR2_EL1": {
+  "score": 0.16,
+  "confidence": 0.94
+ },
+ "TCR2MASK_EL1": {
+  "score": 0.1,
+  "confidence": 0.96
+ },
+ "TCR_EL1": {
+  "score": 0.36,
+  "confidence": 0.82
+ },
+ "TCRMASK_EL1": {
+  "score": 0.12,
+  "confidence": 0.95
+ },
+ "TRBBASER_EL1": {
+  "score": 0.25,
+  "confidence": 0.88
+ },
+ "TRBIDR_EL1": {
+  "score": 0.14,
+  "confidence": 0.95
+ },
+ "TRBLIMITR_EL1": {
+  "score": 0.15,
+  "confidence": 0.93
+ },
+ "TRBMAR_EL1": {
+  "score": 0.18,
+  "confidence": 0.92
+ },
+ "TRBMPAM_EL1": {
+  "score": 0.12,
+  "confidence": 0.94
+ },
+ "TRBPTR_EL1": {
+  "score": 0.29,
+  "confidence": 0.86
+ },
+ "TRBSR_EL1": {
+  "score": 0.19,
+  "confidence": 0.91
+ },
+ "TRBTRG_EL1": {
+  "score": 0.2,
+  "confidence": 0.91
+ },
+ "TRCITECR_EL1": {
+  "score": 0.08,
+  "confidence": 0.97
+ },
+ "TRFCR_EL1": {
+  "score": 0.12,
+  "confidence": 0.94
+ },
+ "TTBR0_EL1": {
+  "score": 0.41,
+  "confidence": 0.8
+ },
+ "VNCR_EL2": {
+  "score": 0.09,
+  "confidence": 0.96
+ },
+ "VTCR_EL2": {
+  "score": 0.21,
+  "confidence": 0.9
+ },
+ "ZCR_EL1": {
+  "score": 0.1,
+  "confidence": 0.96
+ },
+ "hcounteren": {
+  "score": 0.08,
+  "confidence": 0.97
+ },
+ "hedeleg": {
+  "score": 0.06,
+  "confidence": 0.98
+ },
+ "henvcfg": {
+  "score": 0.09,
+  "confidence": 0.97
+ },
+ "hgatp": {
+  "score": 0.25,
+  "confidence": 0.87
+ },
+ "hgeie": {
+  "score": 0.06,
+  "confidence": 0.98
+ },
+ "hgeip": {
+  "score": 0.09,
+  "confidence": 0.98
+ },
+ "hideleg": {
+  "score": 0.15,
+  "confidence": 0.94
+ },
+ "hie": {
+  "score": 0.15,
+  "confidence": 0.94
+ },
+ "hip": {
+  "score": 0.13,
+  "confidence": 0.95
+ },
+ "hpmcounter": {
+  "score": 0.47,
+  "confidence": 0.78
+ },
+ "hstateen0": {
+  "score": 0.1,
+  "confidence": 0.96
+ },
+ "hstatus": {
+  "score": 0.29,
+  "confidence": 0.87
+ },
+ "htimedelta": {
+  "score": 0.38,
+  "confidence": 0.78
+ },
+ "htinst": {
+  "score": 0.18,
+  "confidence": 0.94
+ },
+ "htval": {
+  "score": 0.15,
+  "confidence": 0.93
+ },
+ "hvictl": {
+  "score": 0.06,
+  "confidence": 0.98
+ },
+ "hvien": {
+  "score": 0.99,
+  "confidence": 0.5
+ },
+ "hvip": {
+  "score": 0.22,
+  "confidence": 0.9
+ },
+ "hviprio1": {
+  "score": 0.11,
+  "confidence": 0.96
+ },
+ "instret": {
+  "score": 0.55,
+  "confidence": 0.74
+ },
+ "marchid": {
+  "score": 0.29,
+  "confidence": 0.87
+ },
+ "menvcfg": {
+  "score": 0.13,
+  "confidence": 0.95
+ },
+ "mideleg": {
+  "score": 0.2,
+  "confidence": 0.91
+ },
+ "mie": {
+  "score": 0.26,
+  "confidence": 0.89
+ },
+ "mimpid": {
+  "score": 0.26,
+  "confidence": 0.88
+ },
+ "mip": {
+  "score": 0.47,
+  "confidence": 0.78
+ },
+ "mireg": {
+  "score": 0.34,
+  "confidence": 0.85
+ },
+ "misa": {
+  "score": 0.27,
+  "confidence": 0.86
+ },
+ "miselect": {
+  "score": 0.14,
+  "confidence": 0.94
+ },
+ "mseccfg": {
+  "score": 0.19,
+  "confidence": 0.9
+ },
+ "mtopei": {
+  "score": 0.32,
+  "confidence": 0.84
+ },
+ "mtopi": {
+  "score": 0.22,
+  "confidence": 0.91
+ },
+ "mtval": {
+  "score": 0.28,
+  "confidence": 0.86
+ },
+ "mvendorid": {
+  "score": 0.39,
+  "confidence": 0.82
+ },
+ "mvien": {
+  "score": 0.38,
+  "confidence": 0.82
+ },
+ "mvip": {
+  "score": 0.21,
+  "confidence": 0.92
+ },
+ "pmpaddr0": {
+  "score": 0.23,
+  "confidence": 0.88
+ },
+ "pmpcfg0": {
+  "score": 0.17,
+  "confidence": 0.92
+ },
+ "scause": {
+  "score": 0.49,
+  "confidence": 0.76
+ },
+ "scounteren": {
+  "score": 0.11,
+  "confidence": 0.96
+ },
+ "scountinhibit": {
+  "score": 0.12,
+  "confidence": 0.94
+ },
+ "scountovf": {
+  "score": 0.29,
+  "confidence": 0.88
+ },
+ "seed CSR": {
+  "score": 0.14,
+  "confidence": 0.94
+ },
+ "senvcfg": {
+  "score": 0.15,
+  "confidence": 0.94
+ },
+ "sepc": {
+  "score": 0.47,
+  "confidence": 0.76
+ },
+ "sie": {
+  "score": 0.29,
+  "confidence": 0.88
+ },
+ "sip": {
+  "score": 0.31,
+  "confidence": 0.87
+ },
+ "sireg": {
+  "score": 0.28,
+  "confidence": 0.88
+ },
+ "siselect": {
+  "score": 0.25,
+  "confidence": 0.88
+ },
+ "srmcfg": {
+  "score": 0.16,
+  "confidence": 0.92
+ },
+ "sscratch": {
+  "score": 0.58,
+  "confidence": 0.73
+ },
+ "sstateen0": {
+  "score": 0.28,
+  "confidence": 0.88
+ },
+ "sstatus": {
+  "score": 0.41,
+  "confidence": 0.8
+ },
+ "stimecmp": {
+  "score": 0.35,
+  "confidence": 0.84
+ },
+ "stopei": {
+  "score": 0.31,
+  "confidence": 0.88
+ },
+ "stopi": {
+  "score": 0.31,
+  "confidence": 0.87
+ },
+ "stval": {
+  "score": 0.16,
+  "confidence": 0.93
+ },
+ "stvec": {
+  "score": 0.26,
+  "confidence": 0.88
+ },
+ "time CSR": {
+  "score": 0.28,
+  "confidence": 0.86
+ },
+ "vcsr": {
+  "score": 0.18,
+  "confidence": 0.92
+ },
+ "vlenb": {
+  "score": 0.12,
+  "confidence": 0.96
+ },
+ "vstart": {
+  "score": 0.08,
+  "confidence": 0.98
+ },
+ "vtype": {
+  "score": 0.18,
+  "confidence": 0.92
+ },
+ "vxrm": {
+  "score": 0.08,
+  "confidence": 0.98
+ },
+ "vxsat": {
+  "score": 0.12,
+  "confidence": 0.96
+ },
+ "MXCSR": {
+  "score": 0.48,
+  "confidence": 0.76
+ },
+ "SPEFSCR": {
+  "score": 0.32,
+  "confidence": 0.88
+ },
+ "tile configuration register": {
+  "score": 0.08,
+  "confidence": 0.97
+ },
+ "ancillary state register": {
+  "score": 0.29,
+  "confidence": 0.86
+ },
+ "CANSAVE": {
+  "score": 0.43,
+  "confidence": 0.79
+ },
+ "CANRESTORE": {
+  "score": 0.22,
+  "confidence": 0.91
+ },
+ "CLEANWIN": {
+  "score": 0.39,
+  "confidence": 0.82
+ },
+ "OTHERWIN": {
+  "score": 0.31,
+  "confidence": 0.87
+ },
+ "WSTATE": {
+  "score": 0.26,
+  "confidence": 0.89
+ },
+ "current window pointer": {
+  "score": 0.58,
+  "confidence": 0.7
+ },
+ "window invalid mask": {
+  "score": 0.2,
+  "confidence": 0.92
+ },
+ "processor interrupt level": {
+  "score": 0.65,
+  "confidence": 0.68
+ },
+ "trap base register": {
+  "score": 0.33,
+  "confidence": 0.84
+ },
+ "TICK": {
+  "score": 0.91,
+  "confidence": 0.56
+ },
+ "trap level register": {
+  "score": 0.48,
+  "confidence": 0.78
+ },
+ "trap next program counter": {
+  "score": 0.35,
+  "confidence": 0.84
+ },
+ "trap program counter": {
+  "score": 0.53,
+  "confidence": 0.74
+ },
+ "TSTATE": {
+  "score": 0.24,
+  "confidence": 0.89
+ },
+ "trap type register": {
+  "score": 0.32,
+  "confidence": 0.84
+ },
+ "VRSAVE": {
+  "score": 0.15,
+  "confidence": 0.94
+ },
+ "XER": {
+  "score": 0.44,
+  "confidence": 0.78
+ },
+ "pointer register": {
+  "score": 2.25,
+  "confidence": 0.31
+ },
+ "ZA register": {
+  "score": 0.18,
+  "confidence": 0.92
+ },
+ "MPIDR": {
+  "score": 0.59,
+  "confidence": 0.72
+ },
+ "FSCR": {
+  "score": 0.16,
+  "confidence": 0.92
+ },
+ "LDTR": {
+  "score": 0.32,
+  "confidence": 0.86
+ },
+ "task register": {
+  "score": 1.32,
+  "confidence": 0.58
+ },
+ "BSR0": {
+  "score": 0.21,
+  "confidence": 0.92
+ },
+ "access register": {
+  "score": 0.91,
+  "confidence": 0.67
+ },
+ "platform register": {
+  "score": 0.73,
+  "confidence": 0.67
+ },
+ "context register": {
+  "score": 0.91,
+  "confidence": 0.55
+ },
+ "argument pointer": {
+  "score": 2.57,
+  "confidence": 0.47
+ }
+}

@@ -1,0 +1,94 @@
+{
+ "sparse": [
+  {
+   "repo": "anrieff/libcpuid",
+   "dir": "libcpuid",
+   "paths": [
+    "libcpuid"
+   ]
+  }
+ ],
+ "extract": [
+  {
+   "tree": "src/libcpuid",
+   "file": "libcpuid/recog_amd.c",
+   "regex": "\"[^\"]*\\(([^()\"]+)\\)[^\"]*\"",
+   "partial": "the regex takes only the parenthesised codenames in the quoted CPU names of the AMD recognition table; rows without a codename and the C code are not registry entries"
+  }
+ ],
+ "listings": [
+  {
+   "repo": "coreboot/coreboot",
+   "path": "src/soc/amd",
+   "type": "dir",
+   "exclude": "^common"
+  }
+ ],
+ "wiki": [
+  "Category:AMD microarchitectures",
+  "Category:AMD x86 microprocessors",
+  "Category:X86 microarchitectures"
+ ],
+ "wikilist": [
+  "List of AMD CPU microarchitectures",
+  "List of AMD processors",
+  "Table of AMD processors",
+  "List of AMD Ryzen processors",
+  "List of AMD Athlon processors",
+  "List of AMD Opteron processors",
+  "List of AMD Phenom processors",
+  "List of AMD Sempron processors",
+  "List of AMD Duron processors",
+  "List of AMD Turion processors"
+ ],
+ "context": [
+  "AMD",
+  "microarchitecture",
+  "codename",
+  "core",
+  "die"
+ ],
+ "covers": {
+  "Zen family": [
+   "Category:AMD microarchitectures",
+   "Category:X86 microarchitectures",
+   "List of AMD CPU microarchitectures",
+   "List of AMD Ryzen processors"
+  ],
+  "K-series lines": [
+   "Category:AMD microarchitectures",
+   "Category:AMD x86 microprocessors",
+   "List of AMD CPU microarchitectures",
+   "List of AMD processors"
+  ],
+  "Bulldozer family": [
+   "Category:AMD microarchitectures",
+   "List of AMD CPU microarchitectures",
+   "List of AMD processors",
+   "List of AMD Opteron processors"
+  ],
+  "low-power cores": [
+   "Category:AMD microarchitectures",
+   "List of AMD CPU microarchitectures",
+   "List of AMD processors",
+   "Table of AMD processors"
+  ],
+  "core codenames": [
+   "src/libcpuid",
+   "Table of AMD processors",
+   "List of AMD Athlon processors",
+   "List of AMD Opteron processors",
+   "List of AMD Sempron processors",
+   "List of AMD Duron processors",
+   "List of AMD Turion processors"
+  ],
+  "die codenames": [
+   "src/libcpuid",
+   "coreboot/coreboot/src/soc/amd",
+   "Table of AMD processors",
+   "List of AMD Ryzen processors",
+   "List of AMD Phenom processors",
+   "List of AMD Athlon processors"
+  ]
+ }
+}

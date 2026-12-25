@@ -1,0 +1,482 @@
+[
+ {
+  "n": 1,
+  "name": ".pytb",
+  "a": {
+   "name": ".pytb",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".pytb (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 2,
+  "name": ".qhelp",
+  "a": {
+   "name": ".qhelp",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".qhelp (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 3,
+  "name": ".reek",
+  "a": {
+   "name": ".reek",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".reek (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 4,
+  "name": ".scrbl",
+  "a": {
+   "name": ".scrbl",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".scrbl (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 5,
+  "name": ".sss",
+  "a": {
+   "name": ".sss",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".sss (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 6,
+  "name": ".sthlp",
+  "a": {
+   "name": ".sthlp",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".sthlp (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 7,
+  "name": ".sty",
+  "a": {
+   "name": ".sty",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".sty (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 8,
+  "name": ".svx",
+  "a": {
+   "name": ".svx",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".svx (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 9,
+  "name": ".swcrc",
+  "a": {
+   "name": ".swcrc",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".swcrc (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 10,
+  "name": ".diff",
+  "a": null,
+  "b": {
+   "name": ".diff",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": ".diff (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 11,
+  "name": ".patch",
+  "a": null,
+  "b": {
+   "name": ".patch",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": ".patch (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 12,
+  "name": ".asc",
+  "a": null,
+  "b": {
+   "name": ".asc",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".asc (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 13,
+  "name": ".dot",
+  "a": null,
+  "b": {
+   "name": ".dot",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".dot (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 14,
+  "name": ".pub",
+  "a": null,
+  "b": {
+   "name": ".pub",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".pub (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 15,
+  "name": ".justfile",
+  "a": null,
+  "b": {
+   "name": ".justfile",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".JUSTFILE (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 16,
+  "name": ".OutJob",
+  "a": null,
+  "b": {
+   "name": ".OutJob",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".OutJob (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 17,
+  "name": ".PrjPCB",
+  "a": null,
+  "b": {
+   "name": ".PrjPCB",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".PrjPCB (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 18,
+  "name": ".arpa",
+  "a": null,
+  "b": {
+   "name": ".arpa",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".arpa (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 19,
+  "name": ".cdf",
+  "a": null,
+  "b": {
+   "name": ".cdf",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".cdf (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 20,
+  "name": ".darcspatch",
+  "a": null,
+  "b": {
+   "name": ".darcspatch",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".darcspatch (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 21,
+  "name": ".dpatch",
+  "a": null,
+  "b": {
+   "name": ".dpatch",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".dpatch (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 22,
+  "name": ".ily",
+  "a": null,
+  "b": {
+   "name": ".ily",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".ily (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 23,
+  "name": ".iuml",
+  "a": null,
+  "b": {
+   "name": ".iuml",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".iuml (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 24,
+  "name": ".lektorproject",
+  "a": null,
+  "b": {
+   "name": ".lektorproject",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".lektorproject (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 25,
+  "name": ".ly",
+  "a": null,
+  "b": {
+   "name": ".ly",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".ly (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 26,
+  "name": ".mdpolicy",
+  "a": null,
+  "b": {
+   "name": ".mdpolicy",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".mdpolicy (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 27,
+  "name": ".mermaid",
+  "a": null,
+  "b": {
+   "name": ".mermaid",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".mermaid (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 28,
+  "name": ".meta",
+  "a": null,
+  "b": {
+   "name": ".meta",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".meta (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 29,
+  "name": ".meta4",
+  "a": null,
+  "b": {
+   "name": ".meta4",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".meta4 (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 30,
+  "name": ".mmd",
+  "a": null,
+  "b": {
+   "name": ".mmd",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".mmd (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 31,
+  "name": ".msg",
+  "a": null,
+  "b": {
+   "name": ".msg",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".msg (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 32,
+  "name": ".no",
+  "a": null,
+  "b": {
+   "name": ".no",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".no (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 33,
+  "name": ".numpy",
+  "a": null,
+  "b": {
+   "name": ".numpy",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".numpy (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 34,
+  "name": ".numpyw",
+  "a": null,
+  "b": {
+   "name": ".numpyw",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".numpyw (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 35,
+  "name": ".numsc",
+  "a": null,
+  "b": {
+   "name": ".numsc",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".numsc (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 36,
+  "name": ".odd",
+  "a": null,
+  "b": {
+   "name": ".odd",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".odd (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 37,
+  "name": ".plantuml",
+  "a": null,
+  "b": {
+   "name": ".plantuml",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".plantuml (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 38,
+  "name": ".pov",
+  "a": null,
+  "b": {
+   "name": ".pov",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".pov (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 39,
+  "name": ".puml",
+  "a": null,
+  "b": {
+   "name": ".puml",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".puml (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 40,
+  "name": ".sch",
+  "a": null,
+  "b": {
+   "name": ".sch",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".SchDoc (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  "batch": "batch-01.txt"
+ }
+]

@@ -1,0 +1,1065 @@
+{
+ "subkinds": [
+  {
+   "name": "industrial and collaborative robots",
+   "answers": [
+    {
+     "name": "Unimate",
+     "aliases": [
+      "unimation",
+      "unimate robot"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Baxter",
+     "aliases": [
+      "rethink baxter",
+      "baxter robot"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "PUMA",
+     "aliases": [
+      "puma 560",
+      "unimation puma"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Sawyer",
+     "aliases": [
+      "rethink sawyer",
+      "sawyer robot"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "UR5",
+     "aliases": [
+      "universal robots ur5",
+      "ur5e"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "YuMi",
+     "aliases": [
+      "abb yumi"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Franka Emika Panda",
+     "aliases": [
+      "franka panda",
+      "panda arm",
+      "franka"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Motoman",
+     "aliases": [
+      "yaskawa motoman"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "UR10",
+     "aliases": [
+      "universal robots ur10",
+      "ur10e"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Stanford Arm",
+     "aliases": [
+      "stanford arm robot",
+      "scheinman arm"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Versatran",
+     "aliases": [
+      "amf versatran"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "IRB 6",
+     "aliases": [
+      "asea irb 6",
+      "irb6"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Famulus",
+     "aliases": [
+      "kuka famulus"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "LBR iiwa",
+     "aliases": [
+      "kuka lbr iiwa",
+      "kuka iiwa",
+      "iiwa"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Cincinnati Milacron T3",
+     "aliases": [
+      "milacron t3",
+      "t3 robot"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Industrial robots",
+     "path": "",
+     "why": "industrial robot models"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Robotic manipulators",
+     "path": "",
+     "why": "arms and manipulators"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Industrial_robot",
+     "path": "",
+     "why": "history and named models"
+    }
+   ]
+  },
+  {
+   "name": "medical, service and warehouse robots",
+   "answers": [
+    {
+     "name": "da Vinci",
+     "aliases": [
+      "da vinci surgical system",
+      "davinci",
+      "da vinci robot"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Kiva",
+     "aliases": [
+      "kiva robot",
+      "kiva systems",
+      "amazon kiva"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "PARO",
+     "aliases": [
+      "paro seal",
+      "paro robot"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "TUG",
+     "aliases": [
+      "aethon tug",
+      "tug robot"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Stretch",
+     "aliases": [
+      "boston dynamics stretch",
+      "stretch robot"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Moxi",
+     "aliases": [
+      "diligent moxi",
+      "moxi robot"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "ROBODOC",
+     "aliases": [
+      "robodoc surgical"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "CyberKnife",
+     "aliases": [
+      "cyber knife",
+      "cyberknife robot"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "HelpMate",
+     "aliases": [
+      "help mate",
+      "helpmate robot"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "ZEUS",
+     "aliases": [
+      "zeus surgical system",
+      "zeus robot"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Proteus",
+     "aliases": [
+      "amazon proteus"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Relay",
+     "aliases": [
+      "savioke relay",
+      "relay robot"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "MAKO",
+     "aliases": [
+      "mako robotic arm",
+      "mako surgical"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Medical robots",
+     "path": "",
+     "why": "medical robot systems"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Robotic vacuum cleaners",
+     "path": "",
+     "why": "service robots, domestic"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Robot-assisted_surgery",
+     "path": "",
+     "why": "surgical systems list"
+    }
+   ]
+  },
+  {
+   "name": "research and historic robots",
+   "answers": [
+    {
+     "name": "Shakey",
+     "aliases": [
+      "shakey the robot",
+      "shakey robot"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Kismet",
+     "aliases": [
+      "kismet robot",
+      "mit kismet"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Elektro",
+     "aliases": [
+      "elektro robot",
+      "westinghouse elektro"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Stanley",
+     "aliases": [
+      "stanley robot",
+      "stanford stanley"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Cog",
+     "aliases": [
+      "mit cog",
+      "cog robot"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Stanford Cart",
+     "aliases": [
+      "stanford cart robot"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "WABOT-1",
+     "aliases": [
+      "wabot 1",
+      "wabot1",
+      "wabot"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Freddy",
+     "aliases": [
+      "freddy robot",
+      "edinburgh freddy"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Nereus",
+     "aliases": [
+      "nereus vehicle",
+      "hybrid rov nereus"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Elmer and Elsie",
+     "aliases": [
+      "grey walter tortoise",
+      "machina speculatrix",
+      "elsie"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Johns Hopkins Beast",
+     "aliases": [
+      "hopkins beast",
+      "the beast"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Genghis",
+     "aliases": [
+      "genghis robot",
+      "mit genghis"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Dante II",
+     "aliases": [
+      "dante 2",
+      "dante robot"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Herbert",
+     "aliases": [
+      "herbert robot",
+      "mit herbert"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Hilare",
+     "aliases": [
+      "hilare robot",
+      "laas hilare"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Boss",
+     "aliases": [
+      "tartan racing boss",
+      "cmu boss"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Robots of the United States",
+     "path": "",
+     "why": "research and historic robots"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/History_of_robots",
+     "path": "",
+     "why": "historic robots timeline"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Robot_Hall_of_Fame",
+     "path": "",
+     "why": "inducted real robots"
+    }
+   ]
+  },
+  {
+   "name": "humanoid and legged robots",
+   "answers": [
+    {
+     "name": "ASIMO",
+     "aliases": [
+      "honda asimo",
+      "asimo robot"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Spot",
+     "aliases": [
+      "boston dynamics spot",
+      "spot robot",
+      "spotmini"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Atlas",
+     "aliases": [
+      "boston dynamics atlas",
+      "atlas robot"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "BigDog",
+     "aliases": [
+      "big dog",
+      "boston dynamics bigdog"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "NAO",
+     "aliases": [
+      "nao robot",
+      "softbank nao",
+      "aldebaran nao"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Pepper",
+     "aliases": [
+      "pepper robot",
+      "softbank pepper"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Sophia",
+     "aliases": [
+      "sophia robot",
+      "hanson sophia"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Optimus",
+     "aliases": [
+      "tesla optimus",
+      "tesla bot",
+      "optimus robot"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Digit",
+     "aliases": [
+      "agility digit",
+      "digit robot"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Cassie",
+     "aliases": [
+      "agility cassie",
+      "cassie robot"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "iCub",
+     "aliases": [
+      "icub robot",
+      "icub humanoid"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Handle",
+     "aliases": [
+      "boston dynamics handle",
+      "handle robot"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "QRIO",
+     "aliases": [
+      "sony qrio",
+      "sdr-4x"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Ameca",
+     "aliases": [
+      "engineered arts ameca",
+      "ameca robot"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Figure 01",
+     "aliases": [
+      "figure robot",
+      "figure ai",
+      "figure 02"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Unitree H1",
+     "aliases": [
+      "unitree h1 humanoid",
+      "unitree g1"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "ANYmal",
+     "aliases": [
+      "anymal robot",
+      "anybotics anymal"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Cheetah",
+     "aliases": [
+      "mit cheetah",
+      "mit cheetah robot"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "HRP-2",
+     "aliases": [
+      "hrp2",
+      "hrp 2",
+      "promet"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Valkyrie",
+     "aliases": [
+      "nasa valkyrie",
+      "r5 valkyrie"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Rollin' Justin",
+     "aliases": [
+      "rollin justin",
+      "dlr justin"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "LittleDog",
+     "aliases": [
+      "little dog",
+      "boston dynamics littledog"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "WildCat",
+     "aliases": [
+      "wild cat",
+      "boston dynamics wildcat"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "LS3",
+     "aliases": [
+      "legged squad support system",
+      "alpha dog"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "T-HR3",
+     "aliases": [
+      "toyota t-hr3",
+      "thr3"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Honda P2",
+     "aliases": [
+      "p2 humanoid",
+      "honda p2 robot"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "WABIAN",
+     "aliases": [
+      "wabian-2",
+      "waseda wabian"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Humanoid robots",
+     "path": "",
+     "why": "humanoid robots"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Legged robots",
+     "path": "",
+     "why": "legged robots"
+    },
+    {
+     "kind": "github",
+     "ref": "google-deepmind/mujoco_menagerie",
+     "path": "",
+     "why": "models of real robots, one dir each"
+    }
+   ]
+  },
+  {
+   "name": "consumer robots and robot lines",
+   "answers": [
+    {
+     "name": "Roomba",
+     "aliases": [
+      "irobot roomba",
+      "roomba vacuum"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "AIBO",
+     "aliases": [
+      "sony aibo",
+      "aibo robot dog",
+      "aibo dog"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Cozmo",
+     "aliases": [
+      "anki cozmo",
+      "cozmo robot"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "LEGO Mindstorms",
+     "aliases": [
+      "mindstorms",
+      "lego robot",
+      "lego mindstorms ev3"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Sphero",
+     "aliases": [
+      "sphero ball",
+      "sphero robot",
+      "sphero bolt"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Braava",
+     "aliases": [
+      "irobot braava",
+      "braava jet"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Vector",
+     "aliases": [
+      "anki vector",
+      "vector robot"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Jibo",
+     "aliases": [
+      "jibo robot",
+      "social robot jibo"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Robosapien",
+     "aliases": [
+      "robo sapien",
+      "wowwee robosapien"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Automower",
+     "aliases": [
+      "husqvarna automower",
+      "robot lawn mower"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Astro",
+     "aliases": [
+      "amazon astro",
+      "astro robot"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Hexbug",
+     "aliases": [
+      "hex bug",
+      "hexbug nano"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Arduino Robot",
+     "aliases": [
+      "arduino robot kit",
+      "arduino robot board"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Scooba",
+     "aliases": [
+      "irobot scooba",
+      "scooba floor washer"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Mindstorms RCX",
+     "aliases": [
+      "lego rcx",
+      "rcx",
+      "rcx brick"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Mindstorms NXT",
+     "aliases": [
+      "lego nxt",
+      "nxt brick",
+      "nxt robot"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Romo",
+     "aliases": [
+      "romotive romo",
+      "romo robot"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Kuri",
+     "aliases": [
+      "mayfield kuri",
+      "kuri robot"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "MiP",
+     "aliases": [
+      "wowwee mip",
+      "mip robot"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:IRobot",
+     "path": "",
+     "why": "iRobot consumer products"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Domestic robots",
+     "path": "",
+     "why": "home and toy robots"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Lego_Mindstorms",
+     "path": "",
+     "why": "Mindstorms generations"
+    }
+   ]
+  },
+  {
+   "name": "space robots and planetary rovers",
+   "answers": [
+    {
+     "name": "Curiosity",
+     "aliases": [
+      "curiosity rover",
+      "msl",
+      "mars science laboratory"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Perseverance",
+     "aliases": [
+      "perseverance rover",
+      "percy",
+      "mars 2020"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Opportunity",
+     "aliases": [
+      "opportunity rover",
+      "oppy",
+      "mer-b"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Spirit",
+     "aliases": [
+      "spirit rover",
+      "mer-a"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Sojourner",
+     "aliases": [
+      "sojourner rover",
+      "mars pathfinder rover"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Canadarm",
+     "aliases": [
+      "canadarm1",
+      "shuttle remote manipulator system",
+      "srms"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Canadarm2",
+     "aliases": [
+      "canadarm 2",
+      "mobile servicing system"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Dextre",
+     "aliases": [
+      "special purpose dexterous manipulator",
+      "spdm"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Robonaut 2",
+     "aliases": [
+      "robonaut",
+      "r2 robonaut",
+      "robonaut2"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Lunokhod 1",
+     "aliases": [
+      "lunokhod",
+      "lunokhod rover"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Yutu",
+     "aliases": [
+      "yutu rover",
+      "jade rabbit",
+      "yutu-2"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Zhurong",
+     "aliases": [
+      "zhurong rover",
+      "tianwen-1 rover"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Lunokhod 2",
+     "aliases": [
+      "lunokhod2"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Pragyan",
+     "aliases": [
+      "pragyan rover",
+      "chandrayaan rover"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Rosalind Franklin",
+     "aliases": [
+      "exomars rover",
+      "rosalind franklin rover"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Rashid",
+     "aliases": [
+      "rashid rover",
+      "emirates lunar rover"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "VIPER",
+     "aliases": [
+      "viper rover",
+      "nasa viper"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Astrobee",
+     "aliases": [
+      "astrobee robot",
+      "iss astrobee"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "SPHERES",
+     "aliases": [
+      "spheres satellites",
+      "mit spheres"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "European Robotic Arm",
+     "aliases": [
+      "era arm",
+      "era robotic arm"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Prop-M",
+     "aliases": [
+      "prop m rover",
+      "prop-m rover"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Lunar Roving Vehicle",
+     "aliases": [
+      "lunar rover",
+      "apollo lrv"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Mars rovers",
+     "path": "",
+     "why": "Mars rovers"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Lunar rovers",
+     "path": "",
+     "why": "lunar rovers"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Space robots",
+     "path": "",
+     "why": "space robots"
+    }
+   ]
+  }
+ ],
+ "writer": "claude-sonnet-5-5"
+}

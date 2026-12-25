@@ -1,0 +1,1322 @@
+{
+ "subkinds": [
+  {
+   "name": "executables and compiled binaries",
+   "answers": [
+    {
+     "name": ".exe",
+     "aliases": [
+      "exe",
+      "executable"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": ".com",
+     "aliases": [
+      "com file",
+      "command file"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": ".app",
+     "aliases": [
+      "app",
+      "macos app"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": ".bin",
+     "aliases": [
+      "bin",
+      "binary"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": ".elf",
+     "aliases": [
+      "elf"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": ".class",
+     "aliases": [
+      "class",
+      "java class"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": ".o",
+     "aliases": [
+      "object file"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": ".out",
+     "aliases": [
+      "a.out",
+      "out"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": ".obj",
+     "aliases": [
+      "obj",
+      "object"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": ".pyc",
+     "aliases": [
+      "pyc",
+      "python bytecode"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": ".wasm",
+     "aliases": [
+      "wasm",
+      "webassembly"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": ".scr",
+     "aliases": [
+      "scr",
+      "screensaver"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": ".efi",
+     "aliases": [
+      "efi"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": ".xbe",
+     "aliases": [
+      "xbe",
+      "xbox executable"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": ".nlm",
+     "aliases": [
+      "nlm",
+      "netware loadable module"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": ".prg",
+     "aliases": [
+      "prg",
+      "program"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": ".pyo",
+     "aliases": [
+      "pyo"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": ".gadget",
+     "aliases": [
+      "gadget"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": ".xex",
+     "aliases": [
+      "xex",
+      "xbox 360 executable"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Executable file formats",
+     "path": "",
+     "why": "executable format articles"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Filename extensions",
+     "path": "",
+     "why": "extension articles"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_filename_extensions",
+     "path": "",
+     "why": "extension listing"
+    }
+   ]
+  },
+  {
+   "name": "source code",
+   "answers": [
+    {
+     "name": ".py",
+     "aliases": [
+      "py",
+      "python"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": ".js",
+     "aliases": [
+      "js",
+      "javascript"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": ".java",
+     "aliases": [
+      "java"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": ".c",
+     "aliases": [
+      "c source"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": ".cpp",
+     "aliases": [
+      "cpp",
+      "c++"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": ".h",
+     "aliases": [
+      "header",
+      "header file"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": ".cs",
+     "aliases": [
+      "c sharp",
+      "csharp"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": ".rs",
+     "aliases": [
+      "rust"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": ".go",
+     "aliases": [
+      "golang"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": ".php",
+     "aliases": [
+      "php"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": ".swift",
+     "aliases": [
+      "swift"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": ".kt",
+     "aliases": [
+      "kotlin"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": ".asm",
+     "aliases": [
+      "asm",
+      "assembly"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": ".ts",
+     "aliases": [
+      "typescript"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": ".cc",
+     "aliases": [
+      "cc"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": ".hpp",
+     "aliases": [
+      "hpp"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": ".s",
+     "aliases": [
+      "assembly source"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": ".hs",
+     "aliases": [
+      "haskell"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": ".pas",
+     "aliases": [
+      "pas",
+      "pascal"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": ".f90",
+     "aliases": [
+      "f90",
+      "fortran"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": ".cbl",
+     "aliases": [
+      "cbl",
+      "cobol"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": ".ml",
+     "aliases": [
+      "ocaml"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": ".erl",
+     "aliases": [
+      "erlang"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/linguist-languages.yml",
+     "path": "",
+     "why": "language extension lists"
+    },
+    {
+     "kind": "github",
+     "ref": "github-linguist/linguist",
+     "path": "lib/linguist",
+     "why": "languages.yml extensions"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Filename extensions",
+     "path": "",
+     "why": "extension articles"
+    }
+   ]
+  },
+  {
+   "name": "scripts",
+   "answers": [
+    {
+     "name": ".bat",
+     "aliases": [
+      "bat",
+      "batch",
+      "batch file"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": ".sh",
+     "aliases": [
+      "sh",
+      "shell script"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": ".ps1",
+     "aliases": [
+      "ps1",
+      "powershell"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": ".cmd",
+     "aliases": [
+      "cmd"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": ".vbs",
+     "aliases": [
+      "vbs",
+      "vbscript"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": ".pl",
+     "aliases": [
+      "perl"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": ".rb",
+     "aliases": [
+      "ruby"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": ".lua",
+     "aliases": [
+      "lua"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": ".bash",
+     "aliases": [
+      "bash"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": ".zsh",
+     "aliases": [
+      "zsh"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": ".wsf",
+     "aliases": [
+      "wsf",
+      "windows script file"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": ".jse",
+     "aliases": [
+      "jse"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": ".vbe",
+     "aliases": [
+      "vbe"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": ".psm1",
+     "aliases": [
+      "psm1"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": ".ahk",
+     "aliases": [
+      "ahk",
+      "autohotkey"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": ".tcl",
+     "aliases": [
+      "tcl"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": ".awk",
+     "aliases": [
+      "awk"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": ".csh",
+     "aliases": [
+      "csh"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Scripting languages",
+     "path": "",
+     "why": "scripting language articles"
+    },
+    {
+     "kind": "github",
+     "ref": "github-linguist/linguist",
+     "path": "lib/linguist",
+     "why": "languages.yml extensions"
+    }
+   ]
+  },
+  {
+   "name": "libraries and loadable modules",
+   "answers": [
+    {
+     "name": ".dll",
+     "aliases": [
+      "dll",
+      "dynamic link library"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": ".so",
+     "aliases": [
+      "shared object"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": ".jar",
+     "aliases": [
+      "jar",
+      "java archive"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": ".lib",
+     "aliases": [
+      "lib",
+      "library"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": ".a",
+     "aliases": [
+      "static library",
+      "archive library"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": ".dylib",
+     "aliases": [
+      "dylib"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": ".ko",
+     "aliases": [
+      "kernel object",
+      "kernel module"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": ".ocx",
+     "aliases": [
+      "ocx",
+      "activex"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": ".framework",
+     "aliases": [
+      "framework"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": ".bundle",
+     "aliases": [
+      "bundle"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": ".rlib",
+     "aliases": [
+      "rlib"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": ".pyd",
+     "aliases": [
+      "pyd"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": ".vxd",
+     "aliases": [
+      "vxd"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": ".mui",
+     "aliases": [
+      "mui"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": ".tlb",
+     "aliases": [
+      "tlb",
+      "type library"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": ".war",
+     "aliases": [
+      "war"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Executable file formats",
+     "path": "",
+     "why": "binary and library formats"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_filename_extensions",
+     "path": "",
+     "why": "extension listing"
+    }
+   ]
+  },
+  {
+   "name": "installers and packages",
+   "answers": [
+    {
+     "name": ".msi",
+     "aliases": [
+      "msi",
+      "windows installer"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": ".apk",
+     "aliases": [
+      "apk",
+      "android package"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": ".deb",
+     "aliases": [
+      "deb",
+      "debian package"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": ".rpm",
+     "aliases": [
+      "rpm",
+      "red hat package"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": ".dmg",
+     "aliases": [
+      "dmg"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": ".pkg",
+     "aliases": [
+      "pkg"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": ".ipa",
+     "aliases": [
+      "ipa",
+      "ios app"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": ".msix",
+     "aliases": [
+      "msix"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": ".appimage",
+     "aliases": [
+      "appimage"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": ".appx",
+     "aliases": [
+      "appx"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": ".xpi",
+     "aliases": [
+      "xpi"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": ".crx",
+     "aliases": [
+      "crx"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": ".snap",
+     "aliases": [
+      "snap"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": ".flatpak",
+     "aliases": [
+      "flatpak"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": ".aab",
+     "aliases": [
+      "aab",
+      "android app bundle"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": ".mpkg",
+     "aliases": [
+      "mpkg"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": ".msp",
+     "aliases": [
+      "msp",
+      "patch"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": ".whl",
+     "aliases": [
+      "whl",
+      "wheel"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": ".gem",
+     "aliases": [
+      "gem"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": ".nupkg",
+     "aliases": [
+      "nupkg",
+      "nuget"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Package management systems",
+     "path": "",
+     "why": "package formats"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Installation software",
+     "path": "",
+     "why": "installer formats"
+    }
+   ]
+  },
+  {
+   "name": "disk images",
+   "answers": [
+    {
+     "name": ".iso",
+     "aliases": [
+      "iso",
+      "iso image"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": ".img",
+     "aliases": [
+      "img",
+      "disk image"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": ".vhd",
+     "aliases": [
+      "vhd"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": ".vmdk",
+     "aliases": [
+      "vmdk"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": ".vhdx",
+     "aliases": [
+      "vhdx"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": ".qcow2",
+     "aliases": [
+      "qcow2",
+      "qcow"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": ".vdi",
+     "aliases": [
+      "vdi",
+      "virtualbox disk"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": ".dmg",
+     "aliases": [
+      "dmg"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": ".ova",
+     "aliases": [
+      "ova"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": ".ovf",
+     "aliases": [
+      "ovf"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": ".wim",
+     "aliases": [
+      "wim"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": ".nrg",
+     "aliases": [
+      "nrg",
+      "nero image"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": ".mdf",
+     "aliases": [
+      "mdf"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": ".cue",
+     "aliases": [
+      "cue"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": ".adf",
+     "aliases": [
+      "adf",
+      "amiga disk file"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": ".d64",
+     "aliases": [
+      "d64"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": ".toast",
+     "aliases": [
+      "toast"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Disk images",
+     "path": "",
+     "why": "disk image formats"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Virtualization software",
+     "path": "",
+     "why": "VM disk formats"
+    }
+   ]
+  },
+  {
+   "name": "system files",
+   "answers": [
+    {
+     "name": ".sys",
+     "aliases": [
+      "sys",
+      "system file"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": ".dat",
+     "aliases": [
+      "dat",
+      "data file"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": ".log",
+     "aliases": [
+      "log",
+      "log file"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": ".tmp",
+     "aliases": [
+      "tmp",
+      "temp"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": ".lnk",
+     "aliases": [
+      "lnk",
+      "shortcut"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": ".reg",
+     "aliases": [
+      "reg",
+      "registry file"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": ".inf",
+     "aliases": [
+      "inf"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": ".drv",
+     "aliases": [
+      "drv",
+      "driver"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": ".dmp",
+     "aliases": [
+      "dmp",
+      "dump",
+      "crash dump"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": ".swp",
+     "aliases": [
+      "swp",
+      "swap file"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": ".bak",
+     "aliases": [
+      "bak",
+      "backup"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": ".cpl",
+     "aliases": [
+      "cpl",
+      "control panel"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": ".cat",
+     "aliases": [
+      "cat",
+      "catalog file"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": ".pif",
+     "aliases": [
+      "pif"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": ".kext",
+     "aliases": [
+      "kext",
+      "kernel extension"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": ".fon",
+     "aliases": [
+      "fon"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": ".msc",
+     "aliases": [
+      "msc"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": ".pdb",
+     "aliases": [
+      "pdb",
+      "program database"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": ".etl",
+     "aliases": [
+      "etl"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": ".lock",
+     "aliases": [
+      "lock"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Windows files",
+     "path": "",
+     "why": "Windows system file types"
+    },
+    {
+     "kind": "local",
+     "ref": "windows-driver-docs",
+     "path": "",
+     "why": "driver file extensions such as sys, inf, cat"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_filename_extensions",
+     "path": "",
+     "why": "extension listing"
+    }
+   ]
+  },
+  {
+   "name": "configuration files",
+   "answers": [
+    {
+     "name": ".ini",
+     "aliases": [
+      "ini"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": ".json",
+     "aliases": [
+      "json"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": ".xml",
+     "aliases": [
+      "xml"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": ".cfg",
+     "aliases": [
+      "cfg",
+      "config"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": ".conf",
+     "aliases": [
+      "conf",
+      "configuration"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": ".yaml",
+     "aliases": [
+      "yaml"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": ".yml",
+     "aliases": [
+      "yml"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": ".toml",
+     "aliases": [
+      "toml"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": ".plist",
+     "aliases": [
+      "plist",
+      "property list"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": ".properties",
+     "aliases": [
+      "properties"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": ".env",
+     "aliases": [
+      "env"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": ".config",
+     "aliases": [
+      "config file"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": ".cnf",
+     "aliases": [
+      "cnf"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": ".rc",
+     "aliases": [
+      "rc"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": ".service",
+     "aliases": [
+      "systemd unit"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": ".desktop",
+     "aliases": [
+      "desktop entry"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": ".hcl",
+     "aliases": [
+      "hcl"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": ".tf",
+     "aliases": [
+      "terraform"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": ".manifest",
+     "aliases": [
+      "manifest"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": ".gradle",
+     "aliases": [
+      "gradle"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Configuration files",
+     "path": "",
+     "why": "config format articles"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/Comparison_of_data-serialization_formats.json",
+     "path": "",
+     "why": "structured formats used for config"
+    },
+    {
+     "kind": "local",
+     "ref": "src/systemd",
+     "path": "man",
+     "why": "systemd unit and config file docs"
+    }
+   ]
+  }
+ ],
+ "writer": "claude-sonnet-5-5"
+}

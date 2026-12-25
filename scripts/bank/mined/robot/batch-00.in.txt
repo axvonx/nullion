@@ -1,0 +1,683 @@
+## source: google-deepmind/mujoco_menagerie/ (dir names)
+1: agilex_piper
+2: agility_cassie
+3: aloha
+4: anybotics_anymal_b
+5: anybotics_anymal_c
+6: apptronik_apollo
+7: arx_l5
+8: berkeley_humanoid
+9: bitcraze_crazyflie_2
+10: booster_t1
+11: boston_dynamics_spot
+12: dyna_taku
+13: dynamixel_2r
+14: fanuc_crx5ia
+15: flexiv_rizon4
+16: flexiv_rizon4s
+17: flybody
+18: fourier_n1
+19: franka_emika_panda
+20: franka_fr3
+21: franka_fr3_duo
+22: franka_fr3_v2
+23: google_barkour_v0
+24: google_barkour_vb
+25: google_robot
+26: hello_robot_stretch
+27: hello_robot_stretch_3
+28: hiwonder_nexarm
+29: i2rt_yam
+30: iit_softfoot
+31: kinova_gen3
+32: kuka_iiwa_14
+33: leap_hand
+34: low_cost_robot_arm
+35: ms_human_700
+36: pal_talos
+37: pal_tiago
+38: pal_tiago_dual
+39: pndbotics_adam_lite
+40: python
+41: rainbow_robotics_rbq10
+42: rainbow_robotics_rby1
+43: realsense_d435i
+44: rethink_robotics_sawyer
+45: robot_soccer_kit
+46: robotiq_2f85
+47: robotiq_2f85_v4
+48: robotis_omy_3m
+49: robotis_op3
+50: robotstudio_so101
+51: seeed_rebot_devarm
+52: shadow_dexee
+53: shadow_hand
+54: sharpa_wave
+55: skydio_x2
+56: stanford_tidybot
+57: test
+58: tetheria_aero_hand_open
+59: toddlerbot_2xc
+60: toddlerbot_2xm
+61: trossen_vx300s
+62: trossen_wx250s
+63: trossen_wxai
+64: trs_so_arm100
+65: ufactory_lite6
+66: ufactory_xarm7
+67: umi_gripper
+68: unitree_a1
+69: unitree_g1
+70: unitree_go1
+71: unitree_go2
+72: unitree_h1
+73: unitree_z1
+74: universal_robots_ur10e
+75: universal_robots_ur5e
+76: wonik_allegro
+## source: Wikipedia Category:IRobot (article titles)
+77: Evolution Robotics
+78: IRobot
+79: IRobot Create
+80: PackBot
+81: Roomba
+82: Scooba (brand)
+83: Seaglider
+84: XM1216 small unmanned ground vehicle
+## source: Wikipedia Category:Space robots (article titles)
+85: Astrobee (robot)
+86: BRUIE
+87: Canadarm
+88: Curiosity (rover)
+89: Dextre
+90: European Robotic Arm
+91: Exobiology Extant Life Surveyor
+92: FEDOR
+93: Idefix (rover)
+94: Ingenuity (helicopter)
+95: Justin (robot)
+96: K-10 robot
+97: Kirobo
+98: LORAX
+99: MINERVA (spacecraft)
+100: Mars Sample Recovery Helicopter
+101: Mars rover
+102: Mobile Servicing System
+103: NASA robots
+104: Nomad rover
+105: Opportunity (rover)
+106: Perseverance (rover)
+107: Robonaut
+108: Rover (space exploration)
+109: SPHERES
+110: SkyFall (helicopter)
+111: Sojourner (rover)
+112: Space Exploration Vehicle
+113: Spirit (rover)
+114: Titan Lake In-situ Sampling Propelled Explorer
+115: Uncrewed spacecraft
+116: Valkyrie (robot)
+117: Vyommitra
+118: Zhurong (rover)
+119: Zoë (robot)
+## source: Wikipedia Category:Space program of Canada (article titles)
+120: A Beautiful Planet
+121: ARCTIC (ISS Facility)
+122: Advanced Space Vision System
+123: Alpha particle X-ray spectrometer
+124: An Astronaut's Guide to Life on Earth
+125: Apogee of Fear
+126: Archinaut
+127: Assembly of the International Space Station
+128: Atlantic Spaceport Complex
+129: Axiom Space
+130: Bjarni Tryggvason
+131: CSA Scientific Research on the International Space Station
+132: Canadarm
+133: Canadian Advanced Nanospace eXperiment Program
+134: Canadian Arrow
+135: Canadian Astronaut Corps
+136: Canadian Space Agency
+137: Canasnack
+138: Chris Hadfield
+139: Christmas on the International Space Station
+140: Ciel Satellite Group
+141: Commercial Crew Program
+142: Commercial Resupply Services
+143: Crew Return Vehicle
+144: Dafydd Williams
+145: David Florida Laboratory
+146: David Saint-Jacques
+147: Development of the Commercial Crew Program
+148: Dextre
+149: Endurance: A Year in Space, a Lifetime of Discovery
+150: European Programme for Life and Physical Sciences in Space
+151: European contribution to the International Space Station
+152: FEDOR
+153: Fine Guidance Sensor and Near Infrared Imager and Slitless Spectrograph
+154: Gatineau Satellite Station
+155: Guy Bujold
+156: High Definition Earth Viewing cameras
+157: Honeywell Aerospace, Cambridge
+158: Héroux-Devtek
+159: ISS National Lab
+160: ISS Space Sky Laser
+161: Immortality Drive
+162: Int-Ball
+163: International Space Station
+164: International Space Station Archaeological Project
+165: International Space Station program
+166: Jenni Gibbons
+167: Jeremy Hansen
+168: John H. Chapman Space Centre
+169: John Herbert Chapman
+170: Joshua Kutryk
+171: Julie Payette
+172: Ken Money
+173: Khartron
+174: Kirobo
+175: Larkin Kerwin
+176: Launch and commissioning of the James Webb Space Telescope
+177: Laurier J. Boisvert
+178: Lisa Campbell (civil servant)
+179: MDA Space
+180: Magellan Aerospace
+181: Maintenance of the International Space Station
+182: Manufacture of the International Space Station
+183: Marc Garneau
+184: Maritime Launch Services
+185: Maxar Technologies
+186: Michael McKay (astronaut)
+187: Missão Centenário
+188: Mobile Servicing System
+189: NASA X-38
+190: Nanosatellite Launch System
+191: Nicole Buckley
+192: Night Glider mode
+193: NordSpace
+194: Northern Light (spacecraft)
+195: Orbital Piloted Assembly and Experiment Complex
+196: Origins of the International Space Station
+197: Paul Marmet
+198: Payload Operations and Integration Center
+199: Personal preference kit
+200: Politics of the International Space Station
+201: President of the Canadian Space Agency
+202: Robert Thirsk
+203: Roberta Bondar
+204: Roland Doré (administrator)
+205: Roll Out Solar Array
+206: Scientific research on the International Space Station
+207: Space Explorers: The ISS Experience
+208: Space Infrastructure Servicing
+209: Space Station 3D
+210: Space Station Biological Research Program
+211: Space Station Freedom
+212: Space Station Mobility Trainer
+213: Space Systems Processing Facility
+214: SpaceX Crew-14
+215: Spacecraft Atmosphere Monitor
+216: Spar Aerospace
+217: Steve MacLean (astronaut)
+218: Student Spaceflight Experiments Program
+219: Sylvain Laporte
+220: Telesat
+221: TriDAR
+222: Uncrewed spaceflights to the International Space Station
+223: United Space Alliance
+224: Voting in space
+225: You Are Here: Around the World in 92 Minutes
+226: Zero-propellant maneuver
+## source: Wikipedia Category:Robotic manipulators (article titles)
+227: Autosampler
+228: Canadarm
+229: Dextre
+230: E-NABLE
+231: European Robotic Arm
+232: Freddy II
+233: Lyappa arm
+234: Manipulator (device)
+235: Mobile Servicing System
+236: Mobile manipulator
+237: Repair Satellite Prototype
+238: Robotic Servicing of Geosynchronous Satellites program
+239: Robotic arm
+240: SCARA
+241: Serial manipulator
+242: Snake-arm robot
+243: Stanford arm
+244: Zero Reference Model
+## source: Wikipedia page: Robot Hall of Fame (list entries)
+245: Inductees
+246: Name
+247: 2003
+248: R2-D2
+249: Sojourner
+250: Unimate
+251: 2004
+252: Astro Boy
+253: C-3PO
+254: Robby the Robot
+255: Shakey
+256: 2006
+257: David
+258: Gort
+259: Maria
+260: SCARA
+261: 2008
+262: Lego Mindstorms
+263: Navlab 5
+264: Raibert Hopper
+265: 2010
+266: Dewey
+267: Huey
+268: Louie
+269: Opportunity
+270: Roomba
+271: Spirit
+272: Terminator (T-800)
+273: 2012
+274: Nao
+275: PackBot
+276: WALL-E
+277: 2015
+278: 2017
+279: 2021
+280: Character from the TV series Mystery Science Theater 3000
+## source: Wikipedia page: History of robots (list entries)
+281: Early legends
+282: Automata
+283: Modern history
+284: 1900s
+285: 1910s
+286: 1920s
+287: 1930s
+288: 1940s
+289: 1950s
+290: 1960s
+291: 1970s
+292: 1980s
+293: 1990s
+294: 2000s
+295: 2010s
+## source: Wikipedia page: Humanoid robot (list entries)
+296: Applications
+297: Medical and research
+298: Entertainment
+299: Demonstrative
+300: Sensors
+301: Proprioceptive
+302: Exteroceptive
+303: Actuators
+304: Electric
+305: Hydraulic
+306: Pneumatic
+307: Planning and control
+308: Timeline of developments
+309: Year
+310: 1898
+311: 1921
+312: 1927
+313: 1928
+314: 1939
+315: 1941-42
+316: 1948
+317: 1961
+318: 1967 to 1972
+319: 1969
+320: 1970
+321: 1972
+322: 1980
+323: 1983
+324: 1984
+325: 1985
+326: 1986
+327: 1989
+328: 1990
+329: 1993
+330: 1995
+331: 1996
+332: Vanderbilt Humanoid
+333: 1997
+334: 2000
+335: Xianxingzhe
+336: 2001
+337: HOAP
+338: 2002
+339: 2003
+340: Actroid
+341: 2004
+342: KHR-1
+343: 2005
+344: PKD Android
+345: Wakamaru
+346: 2006
+347: REEM-A
+348: iCub
+349: Mahru
+350: 2007
+351: Twendy-One
+352: 2008
+353: Nexi
+354: Salvius
+355: REEM-B
+356: Surena
+357: 2009
+358: Kobian
+359: DARwIn-OP
+360: 2010
+361: HRP-4C
+362: REEM
+363: 2011
+364: 2012
+365: 2013
+366: REEM-C
+367: Poppy
+368: Valkyrie (R5)
+369: 2014
+370: Pepper robot
+371: Nadine
+372: 2016
+373: OceanOne
+374: Ayuda
+375: 2017
+376: 2018
+377: 2020
+378: Vyommitra
+379: Robot Shalu
+380: 2022
+381: Optimus
+382: 2023
+383: 2024
+384: G1
+385: HumanPlus
+386: Digit
+387: 2025
+388: Factory deployments
+389: TM Xplore I
+390: NEO
+391: AIdol
+392: AgiBot
+393: 2026
+394: Agile ONE
+395: Gatsby
+396: In science fiction
+397: Criticism
+## source: Wikipedia page: Industrial robot (list entries)
+398: Types and features
+399: Articulated robots
+400: Autonomous robot
+401: Cartesian coordinate robots
+402: Cylindrical coordinate robots
+403: Spherical coordinate robots
+404: SCARA robots
+405: Delta robots
+406: Serial manipulators
+407: Parallel architecture
+408: Lower mobility parallel manipulators and concomitant motion
+409: Autonomy
+410: History
+411: Technical description
+412: Defining parameters
+413: Degrees of freedom – this is usually the same as the number of axes.
+414: Working envelope – the region of space a robot can reach.
+415: Carrying capacity or payload – how much weight a robot can lift.
+416: Robot programming and interfaces
+417: End-of-arm tooling
+418: Controlling movement
+419: Typical programming
+420: Safely above workpiece (defined as P1)
+421: 10 cm Above bin A (defined as P2)
+422: At position to take part from bin A (defined as P3)
+423: 10 cm Above bin B (defined as P4)
+424: At position to take part from bin B. (defined as P5)
+425: Move to P1
+426: Move to P2
+427: Move to P3
+428: Close gripper
+429: Move to P4
+430: Move to P5
+431: Open gripper
+432: Move to P1 and finish
+433: Singularities
+434: Market structure
+435: Year
+436: 1998
+437: 1999
+438: 2000
+439: 2001
+440: 2002
+441: 2003
+442: 2004
+443: 2005
+444: 2006
+445: 2007
+446: 2008
+447: 2009
+448: 2010
+449: 2012
+450: 2013
+451: 2014
+452: 2015
+453: 2016
+454: 2017
+455: 2018
+456: 2019
+457: 2020
+458: 2021
+459: 2022
+460: 2023
+461: 2024
+462: Health and safety
+## source: Wikipedia page: Domestic robot (list entries)
+463: History
+464: Indoor robots
+465: Outdoor robots
+466: Toys
+467: Social robots
+468: In popular culture
+469: Isaac Asimov's I, Robot and the 2004 film of the same name, featured domestic robots as a common feature, in daily routines and family lives.
+470: In the 2012 movie Robot & Frank featured a domestic robot, the story of the movie centered on an elderly man and his relationship with a caretaker robot.
+## source: Wikipedia page: Rover (space exploration) (list entries)
+471: Features
+472: Reliability
+473: Autonomy
+474: Non-wheeled approaches
+475: Past missions
+476: Moon
+477: Lunokhod 0 (No.201)
+478: Lunokhod 1
+479: Apollo Lunar Roving Vehicle
+480: Lunokhod 2
+481: Lunokhod 3
+482: Yutu
+483: Pragyan (Chandrayaan-2 rover)
+484: Rashid
+485: SORA-Q (Hakuto-R Mission 1 rover)
+486: Pragyan (Chandrayaan-3 rover)
+487: Peregrine Mission One
+488: SLIM rovers
+489: Jinchan
+490: IM-2 Athena Rovers
+491: TENACIOUS
+492: Mars
+493: PrOP-M
+494: Marsokhod
+495: Sojourner
+496: Beagle 2
+497: Mars Exploration Rover Spirit
+498: Mars Exploration Rover Opportunity
+499: Zhurong
+500: Active rover missions
+501: Mars Science Laboratory Rover Curiosity
+502: Mars 2020 Perseverance rover
+503: Yutu-2
+504: Planned rover missions
+505: ExoMars Rosalind Franklin
+506: LUPEX rover
+507: Roo-ver
+## source: Wikipedia page: Robot-assisted surgery (list entries)
+508: History
+509: Uses
+510: Ophthalmology
+511: Heart
+512: Atrial septal defect repair – the repair of a hole between the two upper chambers of the heart
+513: Mitral valve repair – the repair of the valve that prevents blood from regurgitating back into the upper heart chambers during contractions of the heart
+514: Coronary artery bypass – rerouting of blood supply by bypassing blocked arteries that provide blood to the heart.
+515: Thoracic
+516: ENT
+517: Dentistry and Orthodontics
+518: Gastrointestinal
+519: Gynecology
+520: Bone
+521: Spine
+522: Transplant surgery
+523: General surgery
+524: Hernia and abdominal wall surgery
+525: Urology
+526: Pediatrics
+527: Ureteral reimplantation – an alternative to the open intravesical or extravesical surgery.
+528: Ureteroureterostomy – alternative to the transperitoneal approach.
+529: Comparison to traditional methods
+530: In popular culture
+## source: Wikipedia page: Boston Dynamics (list entries)
+531: History
+532: Products
+533: BigDog
+534: Cheetah
+535: LittleDog
+536: PETMAN
+537: LS3
+538: Atlas
+539: Handle
+540: Stretch
+541: Pick
+542: Spot
+543: Factory Safety Service Robot
+544: Customization of Spot robots for use by ICE
+545: In popular culture
+546: "Metalhead", a 2017 episode of Black Mirror, features killer-robot dogs resembling, and inspired by, Boston Dynamics robot dogs.
+547: In 2022 the Spot robot was featured as a background extra in an episode of The Book of Boba Fett TV series.
+548: In May 2025, Boston Dynamics auditioned on Season 20 of America's Got Talent, performing a dance routine with robotic "dogs".
+## source: Wikipedia page: Lego Mindstorms (list entries)
+549: Lego Mindstorms and Robotics Invention System (1998)
+550: Development of Mindstorms Brand
+551: Development of RCX Brick
+552: Launch
+553: Fanbase and "Right-to-Hack"
+554: RCX
+555: Robotics Discovery Set, Droid Developer Kit, and Dark Side Developer Kit
+556: Scout
+557: Micro Scout
+558: Lego Mindstorms NXT (2006)
+559: Development
+560: Lego Mindstorms NXT 2.0
+561: Lego Mindstorms EV3
+562: LEGO MINDSTORMS EV3 31313
+563: LEGO MINDSTORMS Education EV3 Core Set 45544
+564: LEGO MINDSTORMS Education EV3 Expansion Set 45560
+565: Lego Education Spike Prime
+566: Lego Mindstorms Robot Inventor
+567: Programming languages
+568: Name
+569: Actor-Lab
+570: Ada
+571: Ada Interface to Mindstorms
+572: App Inventor
+573: brickOS
+574: Ch
+575: clang
+576: CoderZ
+577: Cpp4Robots
+578: DialogOS
+579: Enchanting
+580: EV3Basic
+581: ev3_scratch
+582: FLL NXT Navigation
+583: GNU Compiler Collection (GCC)
+584: Gnikrap
+585: GNU Toolchain for h8300
+586: HVM
+587: Interactive C
+588: jaraco.nxt
+589: LabVIEW
+590: Lego Mindstorms EV3 API for .NET
+591: Lego.NET
+592: Lego::NXT
+593: LegoLog
+594: LegoNXTRemote
+595: leJOS
+596: Lestat
+597: librcx
+598: Logitech SDK
+599: Microsoft Visual Programming Language (VPL)
+600: Mindstorms SDK
+601: Monobrick
+602: NQC
+603: NXT++
+604: NXT_Python
+605: NXT-Python
+606: NXTGCC
+607: nxtOSEK
+608: OCaml-mindstorm
+609: OnScreen
+610: pbForth
+611: pbLua
+612: PBrickDev
+613: PRO-BOT
+614: Processing
+615: QuiteC
+616: RCX Code
+617: ROBOLAB
+618: RoboMind
+619: RoboRealm
+620: Robot JavaScript
+621: ROBOTC
+622: Robotics.NXT
+623: Robot Operating System (ROS)
+624: ruby-nxt
+625: RWTH – Mindstorms NXT Toolbox
+626: Simulink (Lego Mindstorms NXT Support)
+627: SqLego
+628: Swift, Robotary
+629: TclRCX
+630: Terrapin Logo
+631: TinySoar
+632: TinyVM
+633: Transterpreter (The)
+634: TuxMinds
+635: URBI by Gostai for Lego Mindstorms NXT
+636: Vision Command
+637: XS
+638: Use in education
+639: Use in competition
+## source: Wikipedia page: Autonomous underwater vehicle (list entries)
+640: History
+641: Applications
+642: Commercial
+643: Research
+644: Hobby
+645: Illegal drug traffic
+646: Air crash investigations
+647: Military applications
+648: United States
+649: Intelligence, surveillance, and reconnaissance
+650: Mine countermeasures
+651: Anti-submarine warfare
+652: Inspection/identification
+653: Oceanography
+654: Communication/navigation network nodes
+655: Payload delivery
+656: Information operations
+657: Time-critical strikes
+658: Man-portable vehicle class: 25–100 lb displacement; 10–20 hours endurance; launched from small water craft manually (i.e., REMUS; Mk 18 Mod 1 Swordfish UUV)
+659: Heavyweight vehicle class: up to 3,000 lb displacement, 40–80 hours endurance, launched from submarines
+660: Large vehicle class: up to 10 long tons displacement; launched from surface ships and submarines
+661: 2026 Iran war
+662: Russo-Ukrainian war
+663: Vehicle designs
+664: Sensors
+665: Navigation
+666: Propulsion
+667: Communications
+668: Power

@@ -1,0 +1,189 @@
+# Head-recall probe: macos-command (Name a Mac-only Terminal command (one that ships with macOS and isn't standard on Linux))
+
+Head (24 probe answers with >= 1000 monthly Wikipedia views; probe written by claude-sonnet-5-5): 62% playable, bar 80%. All depths: 87 of 141 real probe answers are playable (62%); 53 only in the Inbox; 1 new ones added to the Inbox (0 more the judge was unsure of, not counted); 29 probe answers judged not members (out of scope or not real).
+
+## Misses by sub-kind
+- desktop, files and media: SplitForks, DeRez, Rez, ibtool, chflags
+- developer and diagnostic tools: instruments, heap, malloc_history, dyld_info, dsymutil, atos, codesign_allocate, swift-build, stringdups, vtool, bitcode_strip, nm, lsof, lipo-info, metal, top
+- disks, boot and backup: fsck_hfs, newfs_hfs, mount_apfs, newfs_apfs, fsck_apfs, hfs.util, apfs.util, diskarbitration, diskimages-helper
+- network: scselect, natpmp, mDNSResponder, netstat, arp, pfctl, ifconfig, traceroute6, wifivelocityd, nsupdate, sntp
+- security and management: certtool, sandbox-exec, kextcache, csreq, authopen, sudo_mdm, authorizationdb, openssl, requirement, keychain, trustd
+- services, users, logs and automation: dseditgroup, dscacheutil, dsconfigad, dsimport, createhomedir, sharing, osacompile, osalang, nicl, niutil, asystem, syslog, mcxquery, launchd
+- settings, power and system information: PlistBuddy, kextstat, atsutil, lsregister, mdmclient, machine, iostat
+- software, installation and kernel extensions: kextunload, mkbom, productsign, kextfind, kextutil, xar, pax, rosetta, installer_app, bom, mas
+
+## Inbox only (rejected in play until promoted)
+- SplitForks
+- DeRez
+- Rez
+- ibtool
+- fsck_hfs
+- newfs_hfs
+- mount_apfs
+- newfs_apfs
+- fsck_apfs
+- hfs.util
+- apfs.util
+- PlistBuddy
+- kextstat
+- atsutil
+- lsregister
+- mdmclient
+- dseditgroup
+- dscacheutil
+- dsconfigad
+- dsimport
+- createhomedir
+- sharing
+- osacompile
+- osalang
+- nicl
+- niutil
+- asystem
+- syslog
+- mcxquery
+- scselect
+- natpmp
+- certtool
+- sandbox-exec
+- kextcache
+- csreq
+- authopen
+- sudo_mdm
+- kextunload
+- mkbom
+- productsign
+- kextfind
+- kextutil
+- instruments
+- heap
+- malloc_history
+- dyld_info
+- dsymutil
+- atos
+- codesign_allocate
+- swift-build
+- stringdups
+- vtool
+- bitcode_strip
+
+## Judged
+- chflags (×1): not an answer: It is a standard BSD command, which the scope excludes even though Linux lacks it.
+- diskarbitration (×1): not an answer: Disk Arbitration is a macOS framework and daemon (diskarbitrationd), not a command.
+- diskimages-helper (×1): not an answer: It is an internal helper process of the DiskImages framework that users do not run as a command.
+- machine (×1): not an answer: machine is an old BSD command for printing the machine type, so it is not Apple-specific.
+- iostat (×1): not an answer: It is a standard Unix command also used on Linux.
+- launchd (×1): not an answer: It is the system daemon that users do not run as a command; launchctl is the command.
+- mDNSResponder (×1): not an answer: It is a daemon, not a command users run.
+- netstat (×1): not an answer: It is a standard Unix command also found on Linux.
+- arp (×1): not an answer: It is a standard Unix command also found on Linux.
+- pfctl (×1): not an answer: It is the control tool for OpenBSD's packet filter, a BSD command.
+- ifconfig (×1): not an answer: It is a standard Unix and BSD command also found on Linux.
+- traceroute6 (×1): not an answer: It is a standard networking command from BSD that also exists on Linux.
+- wifivelocityd (×1): not an answer: It is an Apple Wi-Fi daemon, not a command users run.
+- nsupdate (×1): not an answer: It is a cross-platform BIND utility.
+- sntp (×1): not an answer: It is a cross-platform client from the NTP distribution.
+- authorizationdb (×1): not an answer: It is a subcommand of security, not a command of its own.
+- openssl (×1): not an answer: It is a cross-platform tool that is standard on Linux.
+- requirement (×1): not an answer: It is a code-signing concept, and the related command is csreq.
+- keychain (×1): not an answer: Keychain is macOS's credential store, managed with the security command, not a shipped command.
+- trustd (×1): not an answer: It is a certificate trust daemon, not a command users run.
+- xar (×1): **to the Inbox** as xar (heisenbug): This archiver ships with macOS, underpins Apple's .pkg format and is not standard on Linux.
+- pax (×1): not an answer: It is a POSIX standard archive utility.
+- rosetta (×1): not an answer: Rosetta is Apple's binary translation layer, not a command users type.
+- installer_app (×1): not an answer: It refers to the Installer GUI app, whereas the command is installer.
+- bom (×1): not an answer: BOM is a file format handled by mkbom and lsbom, not a command.
+- mas (×1): not an answer: It is a third-party Mac App Store CLI that does not ship with macOS.
+- nm (×1): not an answer: It is a standard Unix symbol-listing command also found on Linux.
+- lsof (×1): not an answer: It is a cross-platform Unix utility that is standard on Linux too.
+- lipo-info (×1): the model's name 'lipo' is already in the bank: It is the lipo command with its -info flag, and the scope counts flagged forms as the base command.
+- metal (×1): not an answer: Apple's Metal shader compiler comes only with full Xcode and has no macOS command name of its own.
+- top (×1): not an answer: It is a cross-platform command that the scope explicitly excludes.
+
+## Covered
+- open
+- pbcopy
+- pbpaste
+- say
+- screencapture
+- afplay
+- mdfind
+- sips
+- textutil
+- ditto
+- mdls
+- xattr
+- qlmanage
+- afconvert
+- mdutil
+- SetFile
+- GetFileInfo
+- afinfo
+- mdimport
+- diskutil
+- hdiutil
+- tmutil
+- bless
+- nvram
+- fdesetup
+- asr
+- drutil
+- defaults
+- caffeinate
+- pmset
+- sw_vers
+- system_profiler
+- plutil
+- scutil
+- systemsetup
+- ioreg
+- powermetrics
+- vm_stat
+- hostinfo
+- ipconfig
+- purge
+- dot_clean
+- launchctl
+- osascript
+- dscl
+- log
+- shortcuts
+- sysadminctl
+- automator
+- networksetup
+- airport
+- networkQuality
+- dns-sd
+- wdutil
+- nettop
+- security
+- codesign
+- spctl
+- csrutil
+- tccutil
+- profiles
+- systemkeychain
+- srm
+- softwareupdate
+- installer
+- pkgutil
+- kextload
+- kmutil
+- pkgbuild
+- productbuild
+- lsbom
+- systemextensionsctl
+- xcode-select
+- xcrun
+- xcodebuild
+- otool
+- lipo
+- install_name_tool
+- lldb
+- fs_usage
+- sample
+- vmmap
+- leaks
+- xctrace
+- spindump
+- swift

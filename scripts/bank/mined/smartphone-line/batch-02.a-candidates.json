@@ -1,0 +1,214 @@
+{
+ "smartphone-line": [
+  {
+   "name": "iPhone",
+   "aliases": [
+    "Apple iPhone"
+   ],
+   "judge": "off-by-one",
+   "evidence": "iPhone (Wikipedia page: Smartphone (list entries))"
+  },
+  {
+   "name": "Galaxy",
+   "aliases": [
+    "Samsung Galaxy"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Galaxy Entertainment Group (Wikipedia Category:Chinese brands (article titles))"
+  },
+  {
+   "name": "Pixel",
+   "aliases": [
+    "Google Pixel"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Google Pixel (Wikipedia page: Smartphone (list entries))"
+  },
+  {
+   "name": "BlackBerry",
+   "aliases": [
+    "BlackBerry Bold",
+    "BlackBerry Curve",
+    "BlackBerry Pearl",
+    "BlackBerry Torch",
+    "BlackBerry Storm",
+    "BlackBerry Tour",
+    "BlackBerry Pearl Flip"
+   ],
+   "judge": "npe",
+   "evidence": "2016–2022: Hardware licensing and BlackBerry Mobile (Wikipedia page: BlackBerry (list entries))"
+  },
+  {
+   "name": "Xperia",
+   "aliases": [
+    "Sony Xperia"
+   ],
+   "judge": "npe",
+   "evidence": "Sony Xperia (Wikipedia page: Smartphone (list entries))"
+  },
+  {
+   "name": "OnePlus",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "OnePlus (Wikipedia Category:Chinese brands (article titles))"
+  },
+  {
+   "name": "Redmi",
+   "aliases": [
+    "Xiaomi Redmi"
+   ],
+   "judge": "npe",
+   "evidence": "Redmi (Wikipedia page: Smartphone (list entries))"
+  },
+  {
+   "name": "Poco",
+   "aliases": [
+    "Pocophone",
+    "Xiaomi Poco"
+   ],
+   "judge": "leak",
+   "evidence": "Poco (smartphone) (Wikipedia Category:Chinese brands (article titles))"
+  },
+  {
+   "name": "HTC Desire",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "The HTC Desire, a 2010 smartphone with optical trackpad and search button (Wikipedia page: Smartphone (list entries))"
+  },
+  {
+   "name": "Nothing Phone",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Nothing (Wikipedia page: Smartphone (list entries))"
+  },
+  {
+   "name": "Honor",
+   "aliases": [
+    "Huawei Honor"
+   ],
+   "judge": "leak",
+   "evidence": "Honor (Wikipedia page: Smartphone (list entries))"
+  },
+  {
+   "name": "Realme",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Realme (Wikipedia Category:Chinese brands (article titles))"
+  },
+  {
+   "name": "Tecno",
+   "aliases": [
+    "Tecno Mobile"
+   ],
+   "judge": "race",
+   "evidence": "Tecno Mobile (Wikipedia Category:Chinese brands (article titles))"
+  },
+  {
+   "name": "Infinix",
+   "aliases": [
+    "Infinix Mobile"
+   ],
+   "judge": "race",
+   "evidence": "Infinix Mobile (Wikipedia Category:Chinese brands (article titles))"
+  },
+  {
+   "name": "Itel",
+   "aliases": [
+    "Itel Mobile"
+   ],
+   "judge": "race",
+   "evidence": "Itel Mobile (Wikipedia Category:Chinese brands (article titles))"
+  },
+  {
+   "name": "iQOO",
+   "aliases": [
+    "Vivo iQOO"
+   ],
+   "judge": "race",
+   "evidence": "IQOO (Wikipedia Category:Chinese brands (article titles))"
+  },
+  {
+   "name": "Nubia",
+   "aliases": [
+    "ZTE Nubia"
+   ],
+   "judge": "race",
+   "evidence": "Nubia Technology (Wikipedia Category:Chinese brands (article titles))"
+  },
+  {
+   "name": "RedMagic",
+   "aliases": [
+    "Red Magic",
+    "Nubia Red Magic"
+   ],
+   "judge": "race",
+   "evidence": "Redmagic (Wikipedia Category:Chinese brands (article titles))"
+  },
+  {
+   "name": "Nokia Eseries",
+   "aliases": [
+    "Nokia E series",
+    "Eseries"
+   ],
+   "judge": "race",
+   "evidence": "Nokia Eseries phones, except models Nokia E66, Nokia E71 (Wikipedia page: BlackBerry (list entries))"
+  },
+  {
+   "name": "Nokia Communicator",
+   "aliases": [
+    "Communicator"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Nokia (Wikipedia page: Smartphone (list entries))"
+  },
+  {
+   "name": "Sony Ericsson P series",
+   "aliases": [
+    "Sony Ericsson P-series"
+   ],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites Sony Ericsson P910 (Wikipedia page: BlackBerry (list entries))"
+  },
+  {
+   "name": "Unihertz Titan",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Unihertz Titan (Wikipedia Category:Chinese brands (article titles))"
+  },
+  {
+   "name": "Vivo NEX",
+   "aliases": [
+    "NEX"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Vivo NEX (Wikipedia Category:Chinese brands (article titles))"
+  },
+  {
+   "name": "ZUK",
+   "aliases": [
+    "ZUK Mobile",
+    "Lenovo ZUK"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ZUK Mobile (Wikipedia Category:Chinese brands (article titles))"
+  },
+  {
+   "name": "10.or",
+   "aliases": [
+    "Tenor"
+   ],
+   "judge": "heisenbug",
+   "evidence": "10.or (Wikipedia Category:Chinese brands (article titles))"
+  }
+ ],
+ "womm_candidates": [
+  "BlackBerry",
+  "Nokia Communicator",
+  "Nothing Phone"
+ ],
+ "bitflip_candidates": [
+  "Sony Ericsson P series",
+  "Unihertz Titan",
+  "10.or"
+ ]
+}

@@ -1,0 +1,327 @@
+{
+ "computer-component": [
+  {
+   "name": "UART",
+   "aliases": [
+    "serial controller"
+   ],
+   "judge": "leak",
+   "why": "Serial chip on board",
+   "n": [
+    1
+   ]
+  },
+  {
+   "name": "Bluetooth module",
+   "aliases": [
+    "Bluetooth controller"
+   ],
+   "judge": "leak",
+   "why": "Internal wireless module",
+   "n": [
+    2
+   ]
+  },
+  {
+   "name": "DRAM",
+   "aliases": [
+    "DRAM memory",
+    "dynamic RAM"
+   ],
+   "judge": "npe",
+   "why": "Spec lists DRAM",
+   "n": [
+    3
+   ]
+  },
+  {
+   "name": "ECC memory",
+   "aliases": [
+    "ECC RAM"
+   ],
+   "judge": "leak",
+   "why": "Named kind of memory module",
+   "n": [
+    4
+   ]
+  },
+  {
+   "name": "video RAM",
+   "aliases": [
+    "VRAM",
+    "video memory",
+    "display memory"
+   ],
+   "judge": "leak",
+   "why": "Memory chips on graphics hardware",
+   "n": [
+    5
+   ]
+  },
+  {
+   "name": "hot-swap controller",
+   "aliases": [
+    "hot swap controller"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Mostly server hardware, not desktop",
+   "n": [
+    6,
+    26
+   ]
+  },
+  {
+   "name": "flash controller",
+   "aliases": [
+    "SSD controller",
+    "NVMe controller"
+   ],
+   "judge": "race",
+   "why": "Controller chip inside SSDs",
+   "n": [
+    7
+   ]
+  },
+  {
+   "name": "ROM chip",
+   "aliases": [
+    "flash ROM",
+    "VBIOS ROM"
+   ],
+   "judge": "leak",
+   "why": "Soldered memory chip",
+   "n": [
+    8
+   ]
+  },
+  {
+   "name": "SFP module",
+   "aliases": [
+    "SFP transceiver",
+    "SFP"
+   ],
+   "judge": "race",
+   "confidence": "low",
+   "why": "Plugs into card from outside",
+   "n": [
+    9
+   ]
+  },
+  {
+   "name": "real-time clock",
+   "aliases": [
+    "RTC",
+    "hardware clock",
+    "hw clock"
+   ],
+   "judge": "leak",
+   "why": "Spec lists real-time clock",
+   "n": [
+    10
+   ]
+  },
+  {
+   "name": "CPU socket",
+   "aliases": [
+    "processor socket"
+   ],
+   "judge": "race",
+   "why": "Spec member; evidence line weak",
+   "n": [
+    11
+   ]
+  },
+  {
+   "name": "CMOS battery",
+   "aliases": [
+    "battery"
+   ],
+   "judge": "leak",
+   "why": "Spec member on motherboard",
+   "n": [
+    12
+   ]
+  },
+  {
+   "name": "capacitor",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Soldered electronic component",
+   "n": [
+    13
+   ]
+  },
+  {
+   "name": "fan speed sensor",
+   "aliases": [
+    "tachometer"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Often just part of fan",
+   "n": [
+    14
+   ]
+  },
+  {
+   "name": "fan controller",
+   "aliases": [
+    "tacho controller"
+   ],
+   "judge": "race",
+   "why": "Cooling control chip or board",
+   "n": [
+    15
+   ]
+  },
+  {
+   "name": "tuner chip",
+   "aliases": [
+    "TV tuner chip"
+   ],
+   "judge": "heisenbug",
+   "why": "Chip on TV cards",
+   "n": [
+    16
+   ]
+  },
+  {
+   "name": "IDE controller",
+   "aliases": [],
+   "judge": "race",
+   "why": "Drive interface chip or card",
+   "n": [
+    17
+   ]
+  },
+  {
+   "name": "ZNS SSD",
+   "aliases": [
+    "ZNS drive",
+    "zoned namespace SSD"
+   ],
+   "judge": "heisenbug",
+   "why": "Named kind of SSD",
+   "n": [
+    19
+   ]
+  },
+  {
+   "name": "analog switch",
+   "aliases": [
+    "analogue switch"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Generic circuit part, desktop unclear",
+   "n": [
+    20
+   ]
+  },
+  {
+   "name": "temperature sensor",
+   "aliases": [
+    "thermal sensor",
+    "thermal diode",
+    "I2C temperature sensor"
+   ],
+   "judge": "leak",
+   "why": "Physical board sensor",
+   "n": [
+    21,
+    23
+   ]
+  },
+  {
+   "name": "PC speaker",
+   "aliases": [
+    "internal speaker",
+    "beeper"
+   ],
+   "judge": "leak",
+   "why": "Spec includes internal speaker",
+   "n": [
+    22
+   ]
+  },
+  {
+   "name": "ASIC",
+   "aliases": [
+    "ASIC chip"
+   ],
+   "judge": "race",
+   "why": "Named kind of chip",
+   "n": [
+    24
+   ]
+  },
+  {
+   "name": "interrupt controller",
+   "aliases": [
+    "programmable interrupt controller"
+   ],
+   "judge": "race",
+   "why": "Historically a discrete chip",
+   "n": [
+    25
+   ]
+  },
+  {
+   "name": "northbridge",
+   "aliases": [
+    "host bridge"
+   ],
+   "judge": "race",
+   "why": "Spec member chipset part",
+   "n": [
+    27
+   ]
+  },
+  {
+   "name": "network processor",
+   "aliases": [
+    "network coprocessor"
+   ],
+   "judge": "heisenbug",
+   "why": "Chip on some network cards",
+   "n": [
+    28
+   ]
+  },
+  {
+   "name": "integrated circuit",
+   "aliases": [
+    "chip",
+    "integrated chip"
+   ],
+   "judge": "npe",
+   "why": "Generic soldered chip",
+   "n": [
+    29
+   ]
+  },
+  {
+   "name": "connector",
+   "aliases": [
+    "board connector",
+    "physical connector"
+   ],
+   "judge": "leak",
+   "confidence": "low",
+   "why": "Generic; may mean external ports",
+   "n": [
+    30
+   ]
+  },
+  {
+   "name": "SATA controller",
+   "aliases": [],
+   "judge": "race",
+   "why": "Storage interface chip or card",
+   "n": [
+    31
+   ]
+  }
+ ]
+}

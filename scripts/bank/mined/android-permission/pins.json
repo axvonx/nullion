@@ -1,0 +1,54 @@
+{
+ "bitflip": {
+  "name": "BRICK",
+  "why": "oddity: Android's first SDK defined a permission literally named BRICK, documented as 'Required to be able to disable the device (very dangerous!)'."
+ },
+ "womm": [],
+ "womm_none": "No candidate is both a recognised in-joke or shibboleth and something an ordinary tech-literate player would not type sincerely.",
+ "contenders": {
+  "bitflip": [
+   {
+    "name": "MANAGE_DEVICE_POLICY_FUN",
+    "why": "oddity: MANAGE_DEVICE_POLICY_FUN lets an admin set Android's real DISALLOW_FUN user restriction, which can switch off 'fun' such as the Easter eggs."
+   }
+  ],
+  "womm": [
+   {
+    "name": "SYSTEM_ALERT_WINDOW",
+    "kind": "insider",
+    "why": "Android developers might type it to show they know the obscure constant behind \"Draw over other apps\", known for overlay attacks, but many would also give it sincerely."
+   }
+  ]
+ },
+ "bitflip_judge": {
+  "current": {
+   "member": true,
+   "member_why": "android.permission.BRICK was a documented Manifest.permission constant from API level 1, a signature-level platform permission, and the scope admits past constants.",
+   "verdict": "pass",
+   "kind": "oddity",
+   "famous_for": "Android 1.0 shipped a platform permission named BRICK, documented as 'Required to be able to disable the device (very dangerous!)'.",
+   "why": "Strongest case against: it is a dead, unused constant that only API archaeologists know, so the story could read as obscurity. But the name and its official description are memorable on their own, so it is not mere obscurity. Almost no player would type it, since it is unrelated to any runtime prompt or common manifest line."
+  },
+  "contenders": [
+   {
+    "name": "BRICK",
+    "member": true,
+    "member_why": "A Manifest.permission constant (android.permission.BRICK) defined since API 1.",
+    "kind": "oddity",
+    "famous_for": "Android's first SDK defined a permission literally named BRICK, documented as 'Required to be able to disable the device (very dangerous!)'.",
+    "why": "It is a long-dead signature permission that no ordinary app declares, so players do not reach for it."
+   },
+   {
+    "name": "MANAGE_DEVICE_POLICY_FUN",
+    "member": true,
+    "member_why": "A Manifest.permission constant added in API 34 that gates a device-policy capability.",
+    "kind": "oddity",
+    "famous_for": "MANAGE_DEVICE_POLICY_FUN lets an admin set Android's real DISALLOW_FUN user restriction, which can switch off 'fun' such as the Easter eggs.",
+    "why": "It is one of a hundred-odd new device-policy permissions that only enterprise or MDM developers ever see."
+   }
+  ],
+  "recommended": "BRICK",
+  "tricky": false
+ },
+ "womm_dropped": []
+}

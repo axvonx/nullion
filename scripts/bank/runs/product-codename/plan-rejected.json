@@ -1,0 +1,83 @@
+{
+ "error": "filter pass failed: batch-02.b: haiku failed after 2 attempts: ValueError: drop 'public release name': '712-711' is not a line number or an \"a-b\" range; batch-02.a: gemini failed after 2 attempts: ValueError: every line 1..1400 must be accounted for exactly once; 1 lines neither kept nor dropped: 137",
+ "plan": {
+  "listings": [
+   {
+    "repo": "LineageOS/lineage_wiki",
+    "path": "_data/devices",
+    "type": "file",
+    "exclude": "_variant\\d+$"
+   }
+  ],
+  "wikilist": [
+   "List of Microsoft codenames",
+   "List of Apple codenames",
+   "List of computer technology code names",
+   "Android version history",
+   "Windows Server",
+   "MacOS version history",
+   "Nintendo 64",
+   "GameCube",
+   "Wii",
+   "Nintendo DS",
+   "Nintendo Switch",
+   "Dreamcast",
+   "Sega Saturn",
+   "32X",
+   "PlayStation 4",
+   "PlayStation VR",
+   "Xbox 360",
+   "Xbox One",
+   "Xbox Series X and Series S"
+  ],
+  "context": [
+   "codename",
+   "code name",
+   "codenamed",
+   "code-named",
+   "development name"
+  ],
+  "covers": {
+   "operating systems and their updates": [
+    "List of Microsoft codenames",
+    "List of Apple codenames",
+    "List of computer technology code names",
+    "Android version history",
+    "Windows Server",
+    "MacOS version history"
+   ],
+   "game consoles and handhelds": [
+    "List of computer technology code names",
+    "List of Microsoft codenames",
+    "Nintendo 64",
+    "GameCube",
+    "Wii",
+    "Nintendo DS",
+    "Nintendo Switch",
+    "Dreamcast",
+    "Sega Saturn",
+    "PlayStation 4",
+    "Xbox 360",
+    "Xbox One",
+    "Xbox Series X and Series S"
+   ],
+   "console add-ons and peripherals": [
+    "List of Microsoft codenames",
+    "32X",
+    "PlayStation VR",
+    "Xbox 360",
+    "List of computer technology code names"
+   ],
+   "computers, phones and other devices": [
+    "LineageOS/lineage_wiki/_data/devices",
+    "List of Apple codenames",
+    "List of computer technology code names"
+   ],
+   "other software products": [
+    "List of Microsoft codenames",
+    "List of Apple codenames",
+    "List of computer technology code names"
+   ]
+  }
+ }
+}

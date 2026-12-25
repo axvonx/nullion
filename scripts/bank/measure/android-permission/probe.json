@@ -1,0 +1,1025 @@
+[
+ {
+  "name": "INTERNET",
+  "aliases": [
+   "android.permission.INTERNET"
+  ],
+  "sub_kind": "normal (install-time)",
+  "depth": "common"
+ },
+ {
+  "name": "ACCESS_NETWORK_STATE",
+  "aliases": [
+   "android.permission.ACCESS_NETWORK_STATE",
+   "network state"
+  ],
+  "sub_kind": "normal (install-time)",
+  "depth": "common"
+ },
+ {
+  "name": "WAKE_LOCK",
+  "aliases": [
+   "android.permission.WAKE_LOCK",
+   "wakelock"
+  ],
+  "sub_kind": "normal (install-time)",
+  "depth": "common"
+ },
+ {
+  "name": "VIBRATE",
+  "aliases": [
+   "android.permission.VIBRATE"
+  ],
+  "sub_kind": "normal (install-time)",
+  "depth": "common"
+ },
+ {
+  "name": "NFC",
+  "aliases": [
+   "android.permission.NFC"
+  ],
+  "sub_kind": "normal (install-time)",
+  "depth": "common"
+ },
+ {
+  "name": "BLUETOOTH",
+  "aliases": [
+   "android.permission.BLUETOOTH"
+  ],
+  "sub_kind": "normal (install-time)",
+  "depth": "common"
+ },
+ {
+  "name": "BLUETOOTH_ADMIN",
+  "aliases": [
+   "android.permission.BLUETOOTH_ADMIN"
+  ],
+  "sub_kind": "normal (install-time)",
+  "depth": "mid"
+ },
+ {
+  "name": "RECEIVE_BOOT_COMPLETED",
+  "aliases": [
+   "android.permission.RECEIVE_BOOT_COMPLETED",
+   "boot completed"
+  ],
+  "sub_kind": "normal (install-time)",
+  "depth": "common"
+ },
+ {
+  "name": "FOREGROUND_SERVICE",
+  "aliases": [
+   "android.permission.FOREGROUND_SERVICE"
+  ],
+  "sub_kind": "normal (install-time)",
+  "depth": "common"
+ },
+ {
+  "name": "ACCESS_WIFI_STATE",
+  "aliases": [
+   "android.permission.ACCESS_WIFI_STATE"
+  ],
+  "sub_kind": "normal (install-time)",
+  "depth": "common"
+ },
+ {
+  "name": "CHANGE_WIFI_STATE",
+  "aliases": [
+   "android.permission.CHANGE_WIFI_STATE"
+  ],
+  "sub_kind": "normal (install-time)",
+  "depth": "mid"
+ },
+ {
+  "name": "CHANGE_NETWORK_STATE",
+  "aliases": [
+   "android.permission.CHANGE_NETWORK_STATE"
+  ],
+  "sub_kind": "normal (install-time)",
+  "depth": "mid"
+ },
+ {
+  "name": "SET_WALLPAPER",
+  "aliases": [
+   "android.permission.SET_WALLPAPER"
+  ],
+  "sub_kind": "normal (install-time)",
+  "depth": "mid"
+ },
+ {
+  "name": "EXPAND_STATUS_BAR",
+  "aliases": [
+   "android.permission.EXPAND_STATUS_BAR"
+  ],
+  "sub_kind": "normal (install-time)",
+  "depth": "mid"
+ },
+ {
+  "name": "MODIFY_AUDIO_SETTINGS",
+  "aliases": [
+   "android.permission.MODIFY_AUDIO_SETTINGS"
+  ],
+  "sub_kind": "normal (install-time)",
+  "depth": "mid"
+ },
+ {
+  "name": "USE_BIOMETRIC",
+  "aliases": [
+   "android.permission.USE_BIOMETRIC"
+  ],
+  "sub_kind": "normal (install-time)",
+  "depth": "mid"
+ },
+ {
+  "name": "USE_FINGERPRINT",
+  "aliases": [
+   "android.permission.USE_FINGERPRINT"
+  ],
+  "sub_kind": "normal (install-time)",
+  "depth": "mid"
+ },
+ {
+  "name": "REQUEST_IGNORE_BATTERY_OPTIMIZATIONS",
+  "aliases": [
+   "android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS",
+   "ignore battery optimizations"
+  ],
+  "sub_kind": "normal (install-time)",
+  "depth": "mid"
+ },
+ {
+  "name": "QUERY_ALL_PACKAGES",
+  "aliases": [
+   "android.permission.QUERY_ALL_PACKAGES"
+  ],
+  "sub_kind": "normal (install-time)",
+  "depth": "mid"
+ },
+ {
+  "name": "KILL_BACKGROUND_PROCESSES",
+  "aliases": [
+   "android.permission.KILL_BACKGROUND_PROCESSES"
+  ],
+  "sub_kind": "normal (install-time)",
+  "depth": "mid"
+ },
+ {
+  "name": "BROADCAST_STICKY",
+  "aliases": [
+   "android.permission.BROADCAST_STICKY"
+  ],
+  "sub_kind": "normal (install-time)",
+  "depth": "deep"
+ },
+ {
+  "name": "SET_TIME_ZONE",
+  "aliases": [
+   "android.permission.SET_TIME_ZONE"
+  ],
+  "sub_kind": "normal (install-time)",
+  "depth": "deep"
+ },
+ {
+  "name": "DISABLE_KEYGUARD",
+  "aliases": [
+   "android.permission.DISABLE_KEYGUARD"
+  ],
+  "sub_kind": "normal (install-time)",
+  "depth": "mid"
+ },
+ {
+  "name": "FOREGROUND_SERVICE_LOCATION",
+  "aliases": [
+   "android.permission.FOREGROUND_SERVICE_LOCATION"
+  ],
+  "sub_kind": "normal (install-time)",
+  "depth": "deep"
+ },
+ {
+  "name": "GET_PACKAGE_SIZE",
+  "aliases": [
+   "android.permission.GET_PACKAGE_SIZE"
+  ],
+  "sub_kind": "normal (install-time)",
+  "depth": "deep"
+ },
+ {
+  "name": "TRANSMIT_IR",
+  "aliases": [
+   "android.permission.TRANSMIT_IR"
+  ],
+  "sub_kind": "normal (install-time)",
+  "depth": "deep"
+ },
+ {
+  "name": "REORDER_TASKS",
+  "aliases": [
+   "android.permission.REORDER_TASKS"
+  ],
+  "sub_kind": "normal (install-time)",
+  "depth": "deep"
+ },
+ {
+  "name": "SET_ALARM",
+  "aliases": [
+   "com.android.alarm.permission.SET_ALARM"
+  ],
+  "sub_kind": "normal (install-time)",
+  "depth": "deep"
+ },
+ {
+  "name": "INSTALL_SHORTCUT",
+  "aliases": [
+   "com.android.launcher.permission.INSTALL_SHORTCUT"
+  ],
+  "sub_kind": "normal (install-time)",
+  "depth": "deep"
+ },
+ {
+  "name": "UNINSTALL_SHORTCUT",
+  "aliases": [
+   "com.android.launcher.permission.UNINSTALL_SHORTCUT"
+  ],
+  "sub_kind": "normal (install-time)",
+  "depth": "deep"
+ },
+ {
+  "name": "SET_PROCESS_LIMIT",
+  "aliases": [
+   "android.permission.SET_PROCESS_LIMIT"
+  ],
+  "sub_kind": "normal (install-time)",
+  "depth": "deep"
+ },
+ {
+  "name": "MANAGE_OWN_CALLS",
+  "aliases": [
+   "android.permission.MANAGE_OWN_CALLS"
+  ],
+  "sub_kind": "normal (install-time)",
+  "depth": "deep"
+ },
+ {
+  "name": "CAMERA",
+  "aliases": [
+   "android.permission.CAMERA",
+   "camera"
+  ],
+  "sub_kind": "dangerous (runtime)",
+  "depth": "common"
+ },
+ {
+  "name": "ACCESS_FINE_LOCATION",
+  "aliases": [
+   "android.permission.ACCESS_FINE_LOCATION",
+   "fine location"
+  ],
+  "sub_kind": "dangerous (runtime)",
+  "depth": "common"
+ },
+ {
+  "name": "RECORD_AUDIO",
+  "aliases": [
+   "android.permission.RECORD_AUDIO",
+   "microphone"
+  ],
+  "sub_kind": "dangerous (runtime)",
+  "depth": "common"
+ },
+ {
+  "name": "READ_CONTACTS",
+  "aliases": [
+   "android.permission.READ_CONTACTS"
+  ],
+  "sub_kind": "dangerous (runtime)",
+  "depth": "common"
+ },
+ {
+  "name": "ACCESS_COARSE_LOCATION",
+  "aliases": [
+   "android.permission.ACCESS_COARSE_LOCATION",
+   "coarse location"
+  ],
+  "sub_kind": "dangerous (runtime)",
+  "depth": "common"
+ },
+ {
+  "name": "SEND_SMS",
+  "aliases": [
+   "android.permission.SEND_SMS"
+  ],
+  "sub_kind": "dangerous (runtime)",
+  "depth": "common"
+ },
+ {
+  "name": "POST_NOTIFICATIONS",
+  "aliases": [
+   "android.permission.POST_NOTIFICATIONS",
+   "notifications"
+  ],
+  "sub_kind": "dangerous (runtime)",
+  "depth": "common"
+ },
+ {
+  "name": "BLUETOOTH_CONNECT",
+  "aliases": [
+   "android.permission.BLUETOOTH_CONNECT"
+  ],
+  "sub_kind": "dangerous (runtime)",
+  "depth": "common"
+ },
+ {
+  "name": "READ_SMS",
+  "aliases": [
+   "android.permission.READ_SMS"
+  ],
+  "sub_kind": "dangerous (runtime)",
+  "depth": "common"
+ },
+ {
+  "name": "RECEIVE_SMS",
+  "aliases": [
+   "android.permission.RECEIVE_SMS"
+  ],
+  "sub_kind": "dangerous (runtime)",
+  "depth": "mid"
+ },
+ {
+  "name": "WRITE_CONTACTS",
+  "aliases": [
+   "android.permission.WRITE_CONTACTS"
+  ],
+  "sub_kind": "dangerous (runtime)",
+  "depth": "common"
+ },
+ {
+  "name": "READ_PHONE_STATE",
+  "aliases": [
+   "android.permission.READ_PHONE_STATE"
+  ],
+  "sub_kind": "dangerous (runtime)",
+  "depth": "common"
+ },
+ {
+  "name": "CALL_PHONE",
+  "aliases": [
+   "android.permission.CALL_PHONE"
+  ],
+  "sub_kind": "dangerous (runtime)",
+  "depth": "common"
+ },
+ {
+  "name": "READ_CALENDAR",
+  "aliases": [
+   "android.permission.READ_CALENDAR"
+  ],
+  "sub_kind": "dangerous (runtime)",
+  "depth": "mid"
+ },
+ {
+  "name": "WRITE_CALENDAR",
+  "aliases": [
+   "android.permission.WRITE_CALENDAR"
+  ],
+  "sub_kind": "dangerous (runtime)",
+  "depth": "mid"
+ },
+ {
+  "name": "READ_CALL_LOG",
+  "aliases": [
+   "android.permission.READ_CALL_LOG"
+  ],
+  "sub_kind": "dangerous (runtime)",
+  "depth": "mid"
+ },
+ {
+  "name": "ACCESS_BACKGROUND_LOCATION",
+  "aliases": [
+   "android.permission.ACCESS_BACKGROUND_LOCATION",
+   "background location"
+  ],
+  "sub_kind": "dangerous (runtime)",
+  "depth": "mid"
+ },
+ {
+  "name": "BLUETOOTH_SCAN",
+  "aliases": [
+   "android.permission.BLUETOOTH_SCAN"
+  ],
+  "sub_kind": "dangerous (runtime)",
+  "depth": "mid"
+ },
+ {
+  "name": "BODY_SENSORS",
+  "aliases": [
+   "android.permission.BODY_SENSORS"
+  ],
+  "sub_kind": "dangerous (runtime)",
+  "depth": "mid"
+ },
+ {
+  "name": "ACTIVITY_RECOGNITION",
+  "aliases": [
+   "android.permission.ACTIVITY_RECOGNITION"
+  ],
+  "sub_kind": "dangerous (runtime)",
+  "depth": "mid"
+ },
+ {
+  "name": "READ_MEDIA_IMAGES",
+  "aliases": [
+   "android.permission.READ_MEDIA_IMAGES"
+  ],
+  "sub_kind": "dangerous (runtime)",
+  "depth": "mid"
+ },
+ {
+  "name": "READ_MEDIA_VIDEO",
+  "aliases": [
+   "android.permission.READ_MEDIA_VIDEO"
+  ],
+  "sub_kind": "dangerous (runtime)",
+  "depth": "mid"
+ },
+ {
+  "name": "READ_MEDIA_AUDIO",
+  "aliases": [
+   "android.permission.READ_MEDIA_AUDIO"
+  ],
+  "sub_kind": "dangerous (runtime)",
+  "depth": "mid"
+ },
+ {
+  "name": "NEARBY_WIFI_DEVICES",
+  "aliases": [
+   "android.permission.NEARBY_WIFI_DEVICES"
+  ],
+  "sub_kind": "dangerous (runtime)",
+  "depth": "deep"
+ },
+ {
+  "name": "UWB_RANGING",
+  "aliases": [
+   "android.permission.UWB_RANGING"
+  ],
+  "sub_kind": "dangerous (runtime)",
+  "depth": "deep"
+ },
+ {
+  "name": "ADD_VOICEMAIL",
+  "aliases": [
+   "com.android.voicemail.permission.ADD_VOICEMAIL"
+  ],
+  "sub_kind": "dangerous (runtime)",
+  "depth": "deep"
+ },
+ {
+  "name": "USE_SIP",
+  "aliases": [
+   "android.permission.USE_SIP"
+  ],
+  "sub_kind": "dangerous (runtime)",
+  "depth": "deep"
+ },
+ {
+  "name": "ANSWER_PHONE_CALLS",
+  "aliases": [
+   "android.permission.ANSWER_PHONE_CALLS"
+  ],
+  "sub_kind": "dangerous (runtime)",
+  "depth": "deep"
+ },
+ {
+  "name": "READ_MEDIA_VISUAL_USER_SELECTED",
+  "aliases": [
+   "android.permission.READ_MEDIA_VISUAL_USER_SELECTED"
+  ],
+  "sub_kind": "dangerous (runtime)",
+  "depth": "deep"
+ },
+ {
+  "name": "BODY_SENSORS_BACKGROUND",
+  "aliases": [
+   "android.permission.BODY_SENSORS_BACKGROUND"
+  ],
+  "sub_kind": "dangerous (runtime)",
+  "depth": "deep"
+ },
+ {
+  "name": "GET_ACCOUNTS",
+  "aliases": [
+   "android.permission.GET_ACCOUNTS"
+  ],
+  "sub_kind": "dangerous (runtime)",
+  "depth": "mid"
+ },
+ {
+  "name": "PROCESS_OUTGOING_CALLS",
+  "aliases": [
+   "android.permission.PROCESS_OUTGOING_CALLS"
+  ],
+  "sub_kind": "dangerous (runtime)",
+  "depth": "deep"
+ },
+ {
+  "name": "SYSTEM_ALERT_WINDOW",
+  "aliases": [
+   "android.permission.SYSTEM_ALERT_WINDOW",
+   "display over other apps",
+   "draw over other apps"
+  ],
+  "sub_kind": "special access",
+  "depth": "common"
+ },
+ {
+  "name": "WRITE_SETTINGS",
+  "aliases": [
+   "android.permission.WRITE_SETTINGS",
+   "modify system settings"
+  ],
+  "sub_kind": "special access",
+  "depth": "mid"
+ },
+ {
+  "name": "MANAGE_EXTERNAL_STORAGE",
+  "aliases": [
+   "android.permission.MANAGE_EXTERNAL_STORAGE",
+   "all files access"
+  ],
+  "sub_kind": "special access",
+  "depth": "mid"
+ },
+ {
+  "name": "REQUEST_INSTALL_PACKAGES",
+  "aliases": [
+   "android.permission.REQUEST_INSTALL_PACKAGES"
+  ],
+  "sub_kind": "special access",
+  "depth": "mid"
+ },
+ {
+  "name": "SCHEDULE_EXACT_ALARM",
+  "aliases": [
+   "android.permission.SCHEDULE_EXACT_ALARM"
+  ],
+  "sub_kind": "special access",
+  "depth": "mid"
+ },
+ {
+  "name": "USE_EXACT_ALARM",
+  "aliases": [
+   "android.permission.USE_EXACT_ALARM"
+  ],
+  "sub_kind": "special access",
+  "depth": "mid"
+ },
+ {
+  "name": "PACKAGE_USAGE_STATS",
+  "aliases": [
+   "android.permission.PACKAGE_USAGE_STATS",
+   "usage access"
+  ],
+  "sub_kind": "special access",
+  "depth": "mid"
+ },
+ {
+  "name": "BIND_NOTIFICATION_LISTENER_SERVICE",
+  "aliases": [
+   "android.permission.BIND_NOTIFICATION_LISTENER_SERVICE"
+  ],
+  "sub_kind": "special access",
+  "depth": "deep"
+ },
+ {
+  "name": "ACCESS_NOTIFICATION_POLICY",
+  "aliases": [
+   "android.permission.ACCESS_NOTIFICATION_POLICY"
+  ],
+  "sub_kind": "special access",
+  "depth": "deep"
+ },
+ {
+  "name": "MANAGE_MEDIA",
+  "aliases": [
+   "android.permission.MANAGE_MEDIA"
+  ],
+  "sub_kind": "special access",
+  "depth": "deep"
+ },
+ {
+  "name": "MANAGE_ONGOING_CALLS",
+  "aliases": [
+   "android.permission.MANAGE_ONGOING_CALLS"
+  ],
+  "sub_kind": "special access",
+  "depth": "deep"
+ },
+ {
+  "name": "ACCESS_MEDIA_LOCATION",
+  "aliases": [
+   "android.permission.ACCESS_MEDIA_LOCATION"
+  ],
+  "sub_kind": "special access",
+  "depth": "mid"
+ },
+ {
+  "name": "BIND_VPN_SERVICE",
+  "aliases": [
+   "android.permission.BIND_VPN_SERVICE"
+  ],
+  "sub_kind": "special access",
+  "depth": "mid"
+ },
+ {
+  "name": "READ_EXTERNAL_STORAGE",
+  "aliases": [
+   "android.permission.READ_EXTERNAL_STORAGE"
+  ],
+  "sub_kind": "special access",
+  "depth": "common"
+ },
+ {
+  "name": "WRITE_EXTERNAL_STORAGE",
+  "aliases": [
+   "android.permission.WRITE_EXTERNAL_STORAGE"
+  ],
+  "sub_kind": "special access",
+  "depth": "common"
+ },
+ {
+  "name": "MANAGE_DEVICE_POLICY_APP_RESTRICTIONS",
+  "aliases": [
+   "android.permission.MANAGE_DEVICE_POLICY_APP_RESTRICTIONS"
+  ],
+  "sub_kind": "special access",
+  "depth": "deep"
+ },
+ {
+  "name": "INSTALL_PACKAGES",
+  "aliases": [
+   "android.permission.INSTALL_PACKAGES"
+  ],
+  "sub_kind": "signature and privileged",
+  "depth": "mid"
+ },
+ {
+  "name": "WRITE_SECURE_SETTINGS",
+  "aliases": [
+   "android.permission.WRITE_SECURE_SETTINGS"
+  ],
+  "sub_kind": "signature and privileged",
+  "depth": "mid"
+ },
+ {
+  "name": "REBOOT",
+  "aliases": [
+   "android.permission.REBOOT"
+  ],
+  "sub_kind": "signature and privileged",
+  "depth": "mid"
+ },
+ {
+  "name": "READ_LOGS",
+  "aliases": [
+   "android.permission.READ_LOGS"
+  ],
+  "sub_kind": "signature and privileged",
+  "depth": "mid"
+ },
+ {
+  "name": "BIND_ACCESSIBILITY_SERVICE",
+  "aliases": [
+   "android.permission.BIND_ACCESSIBILITY_SERVICE"
+  ],
+  "sub_kind": "signature and privileged",
+  "depth": "mid"
+ },
+ {
+  "name": "BIND_DEVICE_ADMIN",
+  "aliases": [
+   "android.permission.BIND_DEVICE_ADMIN"
+  ],
+  "sub_kind": "signature and privileged",
+  "depth": "mid"
+ },
+ {
+  "name": "DELETE_PACKAGES",
+  "aliases": [
+   "android.permission.DELETE_PACKAGES"
+  ],
+  "sub_kind": "signature and privileged",
+  "depth": "deep"
+ },
+ {
+  "name": "MOUNT_UNMOUNT_FILESYSTEMS",
+  "aliases": [
+   "android.permission.MOUNT_UNMOUNT_FILESYSTEMS"
+  ],
+  "sub_kind": "signature and privileged",
+  "depth": "deep"
+ },
+ {
+  "name": "DEVICE_POWER",
+  "aliases": [
+   "android.permission.DEVICE_POWER"
+  ],
+  "sub_kind": "signature and privileged",
+  "depth": "deep"
+ },
+ {
+  "name": "DUMP",
+  "aliases": [
+   "android.permission.DUMP"
+  ],
+  "sub_kind": "signature and privileged",
+  "depth": "deep"
+ },
+ {
+  "name": "BATTERY_STATS",
+  "aliases": [
+   "android.permission.BATTERY_STATS"
+  ],
+  "sub_kind": "signature and privileged",
+  "depth": "deep"
+ },
+ {
+  "name": "CHANGE_CONFIGURATION",
+  "aliases": [
+   "android.permission.CHANGE_CONFIGURATION"
+  ],
+  "sub_kind": "signature and privileged",
+  "depth": "deep"
+ },
+ {
+  "name": "MODIFY_PHONE_STATE",
+  "aliases": [
+   "android.permission.MODIFY_PHONE_STATE"
+  ],
+  "sub_kind": "signature and privileged",
+  "depth": "deep"
+ },
+ {
+  "name": "INJECT_EVENTS",
+  "aliases": [
+   "android.permission.INJECT_EVENTS"
+  ],
+  "sub_kind": "signature and privileged",
+  "depth": "deep"
+ },
+ {
+  "name": "READ_FRAME_BUFFER",
+  "aliases": [
+   "android.permission.READ_FRAME_BUFFER"
+  ],
+  "sub_kind": "signature and privileged",
+  "depth": "deep"
+ },
+ {
+  "name": "BIND_INPUT_METHOD",
+  "aliases": [
+   "android.permission.BIND_INPUT_METHOD"
+  ],
+  "sub_kind": "signature and privileged",
+  "depth": "deep"
+ },
+ {
+  "name": "BIND_WALLPAPER",
+  "aliases": [
+   "android.permission.BIND_WALLPAPER"
+  ],
+  "sub_kind": "signature and privileged",
+  "depth": "deep"
+ },
+ {
+  "name": "BIND_CARRIER_MESSAGING_SERVICE",
+  "aliases": [
+   "android.permission.BIND_CARRIER_MESSAGING_SERVICE"
+  ],
+  "sub_kind": "signature and privileged",
+  "depth": "deep"
+ },
+ {
+  "name": "BIND_JOB_SERVICE",
+  "aliases": [
+   "android.permission.BIND_JOB_SERVICE"
+  ],
+  "sub_kind": "signature and privileged",
+  "depth": "deep"
+ },
+ {
+  "name": "BIND_REMOTEVIEWS",
+  "aliases": [
+   "android.permission.BIND_REMOTEVIEWS"
+  ],
+  "sub_kind": "signature and privileged",
+  "depth": "deep"
+ },
+ {
+  "name": "BIND_QUICK_SETTINGS_TILE",
+  "aliases": [
+   "android.permission.BIND_QUICK_SETTINGS_TILE"
+  ],
+  "sub_kind": "signature and privileged",
+  "depth": "deep"
+ },
+ {
+  "name": "DIAGNOSTIC",
+  "aliases": [
+   "android.permission.DIAGNOSTIC"
+  ],
+  "sub_kind": "signature and privileged",
+  "depth": "deep"
+ },
+ {
+  "name": "SET_TIME",
+  "aliases": [
+   "android.permission.SET_TIME"
+  ],
+  "sub_kind": "signature and privileged",
+  "depth": "deep"
+ },
+ {
+  "name": "STATUS_BAR",
+  "aliases": [
+   "android.permission.STATUS_BAR"
+  ],
+  "sub_kind": "signature and privileged",
+  "depth": "deep"
+ },
+ {
+  "name": "CLEAR_APP_CACHE",
+  "aliases": [
+   "android.permission.CLEAR_APP_CACHE"
+  ],
+  "sub_kind": "signature and privileged",
+  "depth": "deep"
+ },
+ {
+  "name": "MANAGE_USERS",
+  "aliases": [
+   "android.permission.MANAGE_USERS"
+  ],
+  "sub_kind": "signature and privileged",
+  "depth": "deep"
+ },
+ {
+  "name": "GET_TASKS",
+  "aliases": [
+   "android.permission.GET_TASKS"
+  ],
+  "sub_kind": "deprecated or removed",
+  "depth": "mid"
+ },
+ {
+  "name": "READ_PROFILE",
+  "aliases": [
+   "android.permission.READ_PROFILE"
+  ],
+  "sub_kind": "deprecated or removed",
+  "depth": "deep"
+ },
+ {
+  "name": "WRITE_PROFILE",
+  "aliases": [
+   "android.permission.WRITE_PROFILE"
+  ],
+  "sub_kind": "deprecated or removed",
+  "depth": "deep"
+ },
+ {
+  "name": "READ_SOCIAL_STREAM",
+  "aliases": [
+   "android.permission.READ_SOCIAL_STREAM"
+  ],
+  "sub_kind": "deprecated or removed",
+  "depth": "deep"
+ },
+ {
+  "name": "RESTART_PACKAGES",
+  "aliases": [
+   "android.permission.RESTART_PACKAGES"
+  ],
+  "sub_kind": "deprecated or removed",
+  "depth": "deep"
+ },
+ {
+  "name": "BIND_APPWIDGET",
+  "aliases": [
+   "android.permission.BIND_APPWIDGET"
+  ],
+  "sub_kind": "deprecated or removed",
+  "depth": "deep"
+ },
+ {
+  "name": "SUBSCRIBED_FEEDS_READ",
+  "aliases": [
+   "android.permission.SUBSCRIBED_FEEDS_READ"
+  ],
+  "sub_kind": "deprecated or removed",
+  "depth": "deep"
+ },
+ {
+  "name": "READ_INPUT_STATE",
+  "aliases": [
+   "android.permission.READ_INPUT_STATE"
+  ],
+  "sub_kind": "deprecated or removed",
+  "depth": "deep"
+ },
+ {
+  "name": "ACCOUNT_MANAGER",
+  "aliases": [
+   "android.permission.ACCOUNT_MANAGER"
+  ],
+  "sub_kind": "deprecated or removed",
+  "depth": "deep"
+ },
+ {
+  "name": "AUTHENTICATE_ACCOUNTS",
+  "aliases": [
+   "android.permission.AUTHENTICATE_ACCOUNTS"
+  ],
+  "sub_kind": "deprecated or removed",
+  "depth": "deep"
+ },
+ {
+  "name": "MANAGE_ACCOUNTS",
+  "aliases": [
+   "android.permission.MANAGE_ACCOUNTS"
+  ],
+  "sub_kind": "deprecated or removed",
+  "depth": "deep"
+ },
+ {
+  "name": "USE_CREDENTIALS",
+  "aliases": [
+   "android.permission.USE_CREDENTIALS"
+  ],
+  "sub_kind": "deprecated or removed",
+  "depth": "deep"
+ },
+ {
+  "name": "BIND_DIRECTORY_SEARCH",
+  "aliases": [
+   "android.permission.BIND_DIRECTORY_SEARCH"
+  ],
+  "sub_kind": "deprecated or removed",
+  "depth": "deep"
+ },
+ {
+  "name": "SET_PREFERRED_APPLICATIONS",
+  "aliases": [
+   "android.permission.SET_PREFERRED_APPLICATIONS"
+  ],
+  "sub_kind": "deprecated or removed",
+  "depth": "deep"
+ },
+ {
+  "name": "PERSISTENT_ACTIVITY",
+  "aliases": [
+   "android.permission.PERSISTENT_ACTIVITY"
+  ],
+  "sub_kind": "deprecated or removed",
+  "depth": "deep"
+ },
+ {
+  "name": "BROADCAST_WAP_PUSH",
+  "aliases": [
+   "android.permission.BROADCAST_WAP_PUSH"
+  ],
+  "sub_kind": "deprecated or removed",
+  "depth": "deep"
+ },
+ {
+  "name": "READ_SYNC_SETTINGS",
+  "aliases": [
+   "android.permission.READ_SYNC_SETTINGS"
+  ],
+  "sub_kind": "deprecated or removed",
+  "depth": "deep"
+ },
+ {
+  "name": "WRITE_SYNC_SETTINGS",
+  "aliases": [
+   "android.permission.WRITE_SYNC_SETTINGS"
+  ],
+  "sub_kind": "deprecated or removed",
+  "depth": "deep"
+ },
+ {
+  "name": "SET_DEBUG_APP",
+  "aliases": [
+   "android.permission.SET_DEBUG_APP"
+  ],
+  "sub_kind": "deprecated or removed",
+  "depth": "deep"
+ },
+ {
+  "name": "SET_ACTIVITY_WATCHER",
+  "aliases": [
+   "android.permission.SET_ACTIVITY_WATCHER"
+  ],
+  "sub_kind": "deprecated or removed",
+  "depth": "deep"
+ }
+]

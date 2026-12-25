@@ -1,0 +1,174 @@
+{
+ "collaboration-tool": [
+  {
+   "name": "Checkvist",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Shared task lists for teams"
+  },
+  {
+   "name": "ConceptDraw Project",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Project manager app"
+  },
+  {
+   "name": "FogBugz",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Issue tracker with project management"
+  },
+  {
+   "name": "OnePager Pro",
+   "aliases": [
+    "OnePager"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Mainly project timeline reporting"
+  },
+  {
+   "name": "TeamForge",
+   "aliases": [
+    "CollabNet TeamForge"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Forge/ALM, partly project tracking"
+  },
+  {
+   "name": "Tiki Wiki CMS Groupware",
+   "aliases": [
+    "Tiki Wiki",
+    "TikiWiki"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Wiki/CMS with groupware features"
+  },
+  {
+   "name": "Coda",
+   "aliases": [
+    "Coda.io"
+   ],
+   "judge": "leak",
+   "why": "Team workspace named in scope"
+  },
+  {
+   "name": "BigTime",
+   "aliases": [
+    "BigTime Enterprise PSA"
+   ],
+   "judge": "heisenbug",
+   "why": "Services project management and tracking"
+  },
+  {
+   "name": "FirstClass",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Groupware, heavily mail and conferencing"
+  },
+  {
+   "name": "Google Spaces",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Group sharing, not clearly work"
+  },
+  {
+   "name": "Hackpad",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Team notes versus document editor"
+  },
+  {
+   "name": "O3Spaces",
+   "aliases": [
+    "O3Spaces Workplace"
+   ],
+   "judge": "heisenbug",
+   "why": "Team document collaboration workspace"
+  },
+  {
+   "name": "Unily",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Intranet platform, borderline workspace"
+  },
+  {
+   "name": "Wire",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "Team chat or general messenger"
+  },
+  {
+   "name": "Project Team Builder",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Largely a training simulator"
+  },
+  {
+   "name": "Zarafa",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Groupware centred on email"
+  },
+  {
+   "name": "Wunderlist",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Shared team to-do tracker"
+  },
+  {
+   "name": "24SevenOffice",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "ERP suite with project module"
+  },
+  {
+   "name": "Quill",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Likely the team chat app"
+  },
+  {
+   "name": "Roundup",
+   "aliases": [
+    "Roundup Issue Tracker"
+   ],
+   "judge": "heisenbug",
+   "why": "General-purpose issue and task tracker"
+  },
+  {
+   "name": "Apache Allura",
+   "aliases": [
+    "Allura"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Code forge with ticket tracking"
+  },
+  {
+   "name": "FusionForge",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Code forge with trackers"
+  },
+  {
+   "name": "Elium",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Knowledge-sharing platform, borderline workspace"
+  }
+ ]
+}

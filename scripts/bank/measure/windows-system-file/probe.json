@@ -1,0 +1,2096 @@
+[
+ {
+  "name": "explorer.exe",
+  "aliases": [
+   "explorer",
+   "windows explorer",
+   "file explorer"
+  ],
+  "sub_kind": "programs and built-in tools",
+  "depth": "common"
+ },
+ {
+  "name": "cmd.exe",
+  "aliases": [
+   "cmd",
+   "command prompt"
+  ],
+  "sub_kind": "programs and built-in tools",
+  "depth": "common"
+ },
+ {
+  "name": "notepad.exe",
+  "aliases": [
+   "notepad"
+  ],
+  "sub_kind": "programs and built-in tools",
+  "depth": "common"
+ },
+ {
+  "name": "svchost.exe",
+  "aliases": [
+   "svchost",
+   "service host"
+  ],
+  "sub_kind": "programs and built-in tools",
+  "depth": "common"
+ },
+ {
+  "name": "taskmgr.exe",
+  "aliases": [
+   "taskmgr",
+   "task manager exe"
+  ],
+  "sub_kind": "programs and built-in tools",
+  "depth": "common"
+ },
+ {
+  "name": "regedit.exe",
+  "aliases": [
+   "regedit",
+   "registry editor"
+  ],
+  "sub_kind": "programs and built-in tools",
+  "depth": "common"
+ },
+ {
+  "name": "lsass.exe",
+  "aliases": [
+   "lsass"
+  ],
+  "sub_kind": "programs and built-in tools",
+  "depth": "common"
+ },
+ {
+  "name": "calc.exe",
+  "aliases": [
+   "calc",
+   "calculator exe"
+  ],
+  "sub_kind": "programs and built-in tools",
+  "depth": "common"
+ },
+ {
+  "name": "mspaint.exe",
+  "aliases": [
+   "mspaint",
+   "paint exe"
+  ],
+  "sub_kind": "programs and built-in tools",
+  "depth": "common"
+ },
+ {
+  "name": "winlogon.exe",
+  "aliases": [
+   "winlogon"
+  ],
+  "sub_kind": "programs and built-in tools",
+  "depth": "common"
+ },
+ {
+  "name": "csrss.exe",
+  "aliases": [
+   "csrss"
+  ],
+  "sub_kind": "programs and built-in tools",
+  "depth": "common"
+ },
+ {
+  "name": "powershell.exe",
+  "aliases": [
+   "powershell"
+  ],
+  "sub_kind": "programs and built-in tools",
+  "depth": "common"
+ },
+ {
+  "name": "dxdiag.exe",
+  "aliases": [
+   "dxdiag"
+  ],
+  "sub_kind": "programs and built-in tools",
+  "depth": "common"
+ },
+ {
+  "name": "services.exe",
+  "aliases": [
+   "services"
+  ],
+  "sub_kind": "programs and built-in tools",
+  "depth": "mid"
+ },
+ {
+  "name": "smss.exe",
+  "aliases": [
+   "smss",
+   "session manager"
+  ],
+  "sub_kind": "programs and built-in tools",
+  "depth": "mid"
+ },
+ {
+  "name": "wininit.exe",
+  "aliases": [
+   "wininit"
+  ],
+  "sub_kind": "programs and built-in tools",
+  "depth": "mid"
+ },
+ {
+  "name": "msconfig.exe",
+  "aliases": [
+   "msconfig"
+  ],
+  "sub_kind": "programs and built-in tools",
+  "depth": "mid"
+ },
+ {
+  "name": "mstsc.exe",
+  "aliases": [
+   "mstsc",
+   "remote desktop connection"
+  ],
+  "sub_kind": "programs and built-in tools",
+  "depth": "mid"
+ },
+ {
+  "name": "wsl.exe",
+  "aliases": [
+   "wsl"
+  ],
+  "sub_kind": "programs and built-in tools",
+  "depth": "mid"
+ },
+ {
+  "name": "rundll32.exe",
+  "aliases": [
+   "rundll32"
+  ],
+  "sub_kind": "programs and built-in tools",
+  "depth": "mid"
+ },
+ {
+  "name": "conhost.exe",
+  "aliases": [
+   "conhost"
+  ],
+  "sub_kind": "programs and built-in tools",
+  "depth": "mid"
+ },
+ {
+  "name": "dwm.exe",
+  "aliases": [
+   "dwm",
+   "desktop window manager"
+  ],
+  "sub_kind": "programs and built-in tools",
+  "depth": "mid"
+ },
+ {
+  "name": "sihost.exe",
+  "aliases": [
+   "sihost"
+  ],
+  "sub_kind": "programs and built-in tools",
+  "depth": "deep"
+ },
+ {
+  "name": "ctfmon.exe",
+  "aliases": [
+   "ctfmon"
+  ],
+  "sub_kind": "programs and built-in tools",
+  "depth": "mid"
+ },
+ {
+  "name": "mmc.exe",
+  "aliases": [
+   "mmc",
+   "microsoft management console"
+  ],
+  "sub_kind": "programs and built-in tools",
+  "depth": "mid"
+ },
+ {
+  "name": "taskhostw.exe",
+  "aliases": [
+   "taskhostw",
+   "taskhost.exe"
+  ],
+  "sub_kind": "programs and built-in tools",
+  "depth": "deep"
+ },
+ {
+  "name": "fontdrvhost.exe",
+  "aliases": [
+   "fontdrvhost"
+  ],
+  "sub_kind": "programs and built-in tools",
+  "depth": "deep"
+ },
+ {
+  "name": "runtimebroker.exe",
+  "aliases": [
+   "runtimebroker"
+  ],
+  "sub_kind": "programs and built-in tools",
+  "depth": "deep"
+ },
+ {
+  "name": "spoolsv.exe",
+  "aliases": [
+   "spoolsv"
+  ],
+  "sub_kind": "programs and built-in tools",
+  "depth": "deep"
+ },
+ {
+  "name": "wmiprvse.exe",
+  "aliases": [
+   "wmiprvse"
+  ],
+  "sub_kind": "programs and built-in tools",
+  "depth": "deep"
+ },
+ {
+  "name": "msiexec.exe",
+  "aliases": [
+   "msiexec"
+  ],
+  "sub_kind": "programs and built-in tools",
+  "depth": "mid"
+ },
+ {
+  "name": "werfault.exe",
+  "aliases": [
+   "werfault"
+  ],
+  "sub_kind": "programs and built-in tools",
+  "depth": "deep"
+ },
+ {
+  "name": "audiodg.exe",
+  "aliases": [
+   "audiodg"
+  ],
+  "sub_kind": "programs and built-in tools",
+  "depth": "deep"
+ },
+ {
+  "name": "searchindexer.exe",
+  "aliases": [
+   "searchindexer"
+  ],
+  "sub_kind": "programs and built-in tools",
+  "depth": "deep"
+ },
+ {
+  "name": "lsaiso.exe",
+  "aliases": [
+   "lsaiso"
+  ],
+  "sub_kind": "programs and built-in tools",
+  "depth": "deep"
+ },
+ {
+  "name": "smartscreen.exe",
+  "aliases": [
+   "smartscreen"
+  ],
+  "sub_kind": "programs and built-in tools",
+  "depth": "deep"
+ },
+ {
+  "name": "kernel32.dll",
+  "aliases": [
+   "kernel32"
+  ],
+  "sub_kind": "libraries, kernel and drivers",
+  "depth": "common"
+ },
+ {
+  "name": "ntdll.dll",
+  "aliases": [
+   "ntdll"
+  ],
+  "sub_kind": "libraries, kernel and drivers",
+  "depth": "mid"
+ },
+ {
+  "name": "ntoskrnl.exe",
+  "aliases": [
+   "ntoskrnl",
+   "ntkrnlpa.exe",
+   "kernel image"
+  ],
+  "sub_kind": "libraries, kernel and drivers",
+  "depth": "common"
+ },
+ {
+  "name": "user32.dll",
+  "aliases": [
+   "user32"
+  ],
+  "sub_kind": "libraries, kernel and drivers",
+  "depth": "common"
+ },
+ {
+  "name": "hal.dll",
+  "aliases": [
+   "hal"
+  ],
+  "sub_kind": "libraries, kernel and drivers",
+  "depth": "common"
+ },
+ {
+  "name": "gdi32.dll",
+  "aliases": [
+   "gdi32"
+  ],
+  "sub_kind": "libraries, kernel and drivers",
+  "depth": "common"
+ },
+ {
+  "name": "advapi32.dll",
+  "aliases": [
+   "advapi32"
+  ],
+  "sub_kind": "libraries, kernel and drivers",
+  "depth": "mid"
+ },
+ {
+  "name": "shell32.dll",
+  "aliases": [
+   "shell32"
+  ],
+  "sub_kind": "libraries, kernel and drivers",
+  "depth": "mid"
+ },
+ {
+  "name": "msvcrt.dll",
+  "aliases": [
+   "msvcrt"
+  ],
+  "sub_kind": "libraries, kernel and drivers",
+  "depth": "mid"
+ },
+ {
+  "name": "win32k.sys",
+  "aliases": [
+   "win32k"
+  ],
+  "sub_kind": "libraries, kernel and drivers",
+  "depth": "mid"
+ },
+ {
+  "name": "ntfs.sys",
+  "aliases": [
+   "ntfs"
+  ],
+  "sub_kind": "libraries, kernel and drivers",
+  "depth": "mid"
+ },
+ {
+  "name": "comctl32.dll",
+  "aliases": [
+   "comctl32"
+  ],
+  "sub_kind": "libraries, kernel and drivers",
+  "depth": "mid"
+ },
+ {
+  "name": "ws2_32.dll",
+  "aliases": [
+   "ws2_32",
+   "winsock"
+  ],
+  "sub_kind": "libraries, kernel and drivers",
+  "depth": "mid"
+ },
+ {
+  "name": "d3d9.dll",
+  "aliases": [
+   "d3d9"
+  ],
+  "sub_kind": "libraries, kernel and drivers",
+  "depth": "mid"
+ },
+ {
+  "name": "ole32.dll",
+  "aliases": [
+   "ole32"
+  ],
+  "sub_kind": "libraries, kernel and drivers",
+  "depth": "mid"
+ },
+ {
+  "name": "crypt32.dll",
+  "aliases": [
+   "crypt32"
+  ],
+  "sub_kind": "libraries, kernel and drivers",
+  "depth": "mid"
+ },
+ {
+  "name": "desk.cpl",
+  "aliases": [
+   "desk cpl"
+  ],
+  "sub_kind": "libraries, kernel and drivers",
+  "depth": "deep"
+ },
+ {
+  "name": "main.cpl",
+  "aliases": [
+   "main cpl"
+  ],
+  "sub_kind": "libraries, kernel and drivers",
+  "depth": "deep"
+ },
+ {
+  "name": "ntkrnlmp.exe",
+  "aliases": [
+   "ntkrnlmp"
+  ],
+  "sub_kind": "libraries, kernel and drivers",
+  "depth": "deep"
+ },
+ {
+  "name": "tcpip.sys",
+  "aliases": [
+   "tcpip"
+  ],
+  "sub_kind": "libraries, kernel and drivers",
+  "depth": "deep"
+ },
+ {
+  "name": "win32kfull.sys",
+  "aliases": [
+   "win32kfull"
+  ],
+  "sub_kind": "libraries, kernel and drivers",
+  "depth": "deep"
+ },
+ {
+  "name": "wininet.dll",
+  "aliases": [
+   "wininet"
+  ],
+  "sub_kind": "libraries, kernel and drivers",
+  "depth": "mid"
+ },
+ {
+  "name": "ci.dll",
+  "aliases": [
+   "code integrity"
+  ],
+  "sub_kind": "libraries, kernel and drivers",
+  "depth": "deep"
+ },
+ {
+  "name": "storport.sys",
+  "aliases": [
+   "storport"
+  ],
+  "sub_kind": "libraries, kernel and drivers",
+  "depth": "deep"
+ },
+ {
+  "name": "ndis.sys",
+  "aliases": [
+   "ndis"
+  ],
+  "sub_kind": "libraries, kernel and drivers",
+  "depth": "deep"
+ },
+ {
+  "name": "fltmgr.sys",
+  "aliases": [
+   "fltmgr"
+  ],
+  "sub_kind": "libraries, kernel and drivers",
+  "depth": "deep"
+ },
+ {
+  "name": "clfs.sys",
+  "aliases": [
+   "clfs"
+  ],
+  "sub_kind": "libraries, kernel and drivers",
+  "depth": "deep"
+ },
+ {
+  "name": "amsi.dll",
+  "aliases": [
+   "amsi"
+  ],
+  "sub_kind": "libraries, kernel and drivers",
+  "depth": "deep"
+ },
+ {
+  "name": "wdfilter.sys",
+  "aliases": [
+   "wdfilter"
+  ],
+  "sub_kind": "libraries, kernel and drivers",
+  "depth": "deep"
+ },
+ {
+  "name": "dxgkrnl.sys",
+  "aliases": [
+   "dxgkrnl"
+  ],
+  "sub_kind": "libraries, kernel and drivers",
+  "depth": "deep"
+ },
+ {
+  "name": "win32u.dll",
+  "aliases": [
+   "win32u"
+  ],
+  "sub_kind": "libraries, kernel and drivers",
+  "depth": "deep"
+ },
+ {
+  "name": "bootmgr",
+  "aliases": [
+   "boot manager",
+   "windows boot manager"
+  ],
+  "sub_kind": "boot files",
+  "depth": "common"
+ },
+ {
+  "name": "NTLDR",
+  "aliases": [
+   "nt loader"
+  ],
+  "sub_kind": "boot files",
+  "depth": "common"
+ },
+ {
+  "name": "IO.SYS",
+  "aliases": [
+   "io sys"
+  ],
+  "sub_kind": "boot files",
+  "depth": "common"
+ },
+ {
+  "name": "MSDOS.SYS",
+  "aliases": [
+   "msdos sys"
+  ],
+  "sub_kind": "boot files",
+  "depth": "common"
+ },
+ {
+  "name": "boot.ini",
+  "aliases": [
+   "boot ini"
+  ],
+  "sub_kind": "boot files",
+  "depth": "common"
+ },
+ {
+  "name": "BCD",
+  "aliases": [
+   "boot configuration data"
+  ],
+  "sub_kind": "boot files",
+  "depth": "mid"
+ },
+ {
+  "name": "winload.exe",
+  "aliases": [
+   "winload"
+  ],
+  "sub_kind": "boot files",
+  "depth": "mid"
+ },
+ {
+  "name": "ntdetect.com",
+  "aliases": [
+   "ntdetect"
+  ],
+  "sub_kind": "boot files",
+  "depth": "mid"
+ },
+ {
+  "name": "bootsect.dos",
+  "aliases": [
+   "bootsect"
+  ],
+  "sub_kind": "boot files",
+  "depth": "deep"
+ },
+ {
+  "name": "bootmgfw.efi",
+  "aliases": [
+   "bootmgfw"
+  ],
+  "sub_kind": "boot files",
+  "depth": "deep"
+ },
+ {
+  "name": "winresume.exe",
+  "aliases": [
+   "winresume"
+  ],
+  "sub_kind": "boot files",
+  "depth": "deep"
+ },
+ {
+  "name": "bootstat.dat",
+  "aliases": [
+   "bootstat"
+  ],
+  "sub_kind": "boot files",
+  "depth": "deep"
+ },
+ {
+  "name": "bootsect.exe",
+  "aliases": [
+   "bootsect exe"
+  ],
+  "sub_kind": "boot files",
+  "depth": "deep"
+ },
+ {
+  "name": "winload.efi",
+  "aliases": [
+   "winload efi"
+  ],
+  "sub_kind": "boot files",
+  "depth": "deep"
+ },
+ {
+  "name": "memtest.exe",
+  "aliases": [
+   "windows memory diagnostic"
+  ],
+  "sub_kind": "boot files",
+  "depth": "deep"
+ },
+ {
+  "name": "bootvid.dll",
+  "aliases": [
+   "bootvid"
+  ],
+  "sub_kind": "boot files",
+  "depth": "deep"
+ },
+ {
+  "name": "ntbootdd.sys",
+  "aliases": [
+   "ntbootdd"
+  ],
+  "sub_kind": "boot files",
+  "depth": "deep"
+ },
+ {
+  "name": "boot.sdi",
+  "aliases": [
+   "boot sdi"
+  ],
+  "sub_kind": "boot files",
+  "depth": "deep"
+ },
+ {
+  "name": "winpeshl.exe",
+  "aliases": [
+   "winpeshl"
+  ],
+  "sub_kind": "boot files",
+  "depth": "deep"
+ },
+ {
+  "name": "BOOTNXT",
+  "aliases": [
+   "bootnxt"
+  ],
+  "sub_kind": "boot files",
+  "depth": "deep"
+ },
+ {
+  "name": "COMMAND.COM",
+  "aliases": [
+   "command com",
+   "command.com"
+  ],
+  "sub_kind": "MS-DOS files",
+  "depth": "common"
+ },
+ {
+  "name": "CONFIG.SYS",
+  "aliases": [
+   "config sys"
+  ],
+  "sub_kind": "MS-DOS files",
+  "depth": "common"
+ },
+ {
+  "name": "AUTOEXEC.BAT",
+  "aliases": [
+   "autoexec",
+   "autoexec bat"
+  ],
+  "sub_kind": "MS-DOS files",
+  "depth": "common"
+ },
+ {
+  "name": "HIMEM.SYS",
+  "aliases": [
+   "himem"
+  ],
+  "sub_kind": "MS-DOS files",
+  "depth": "mid"
+ },
+ {
+  "name": "EMM386.EXE",
+  "aliases": [
+   "emm386"
+  ],
+  "sub_kind": "MS-DOS files",
+  "depth": "mid"
+ },
+ {
+  "name": "FORMAT.COM",
+  "aliases": [
+   "format com"
+  ],
+  "sub_kind": "MS-DOS files",
+  "depth": "common"
+ },
+ {
+  "name": "CHKDSK.EXE",
+  "aliases": [
+   "chkdsk"
+  ],
+  "sub_kind": "MS-DOS files",
+  "depth": "common"
+ },
+ {
+  "name": "EDIT.COM",
+  "aliases": [
+   "edit com",
+   "ms-dos editor"
+  ],
+  "sub_kind": "MS-DOS files",
+  "depth": "mid"
+ },
+ {
+  "name": "FDISK.EXE",
+  "aliases": [
+   "fdisk"
+  ],
+  "sub_kind": "MS-DOS files",
+  "depth": "mid"
+ },
+ {
+  "name": "SYS.COM",
+  "aliases": [
+   "sys com"
+  ],
+  "sub_kind": "MS-DOS files",
+  "depth": "mid"
+ },
+ {
+  "name": "DEBUG.EXE",
+  "aliases": [
+   "debug",
+   "debug exe"
+  ],
+  "sub_kind": "MS-DOS files",
+  "depth": "mid"
+ },
+ {
+  "name": "MEM.EXE",
+  "aliases": [
+   "mem exe"
+  ],
+  "sub_kind": "MS-DOS files",
+  "depth": "mid"
+ },
+ {
+  "name": "SCANDISK.EXE",
+  "aliases": [
+   "scandisk"
+  ],
+  "sub_kind": "MS-DOS files",
+  "depth": "mid"
+ },
+ {
+  "name": "DEFRAG.EXE",
+  "aliases": [
+   "defrag"
+  ],
+  "sub_kind": "MS-DOS files",
+  "depth": "mid"
+ },
+ {
+  "name": "ANSI.SYS",
+  "aliases": [
+   "ansi sys"
+  ],
+  "sub_kind": "MS-DOS files",
+  "depth": "mid"
+ },
+ {
+  "name": "SMARTDRV.EXE",
+  "aliases": [
+   "smartdrv"
+  ],
+  "sub_kind": "MS-DOS files",
+  "depth": "mid"
+ },
+ {
+  "name": "MSD.EXE",
+  "aliases": [
+   "msd"
+  ],
+  "sub_kind": "MS-DOS files",
+  "depth": "mid"
+ },
+ {
+  "name": "QBASIC.EXE",
+  "aliases": [
+   "qbasic"
+  ],
+  "sub_kind": "MS-DOS files",
+  "depth": "mid"
+ },
+ {
+  "name": "DOSKEY.COM",
+  "aliases": [
+   "doskey"
+  ],
+  "sub_kind": "MS-DOS files",
+  "depth": "mid"
+ },
+ {
+  "name": "MSCDEX.EXE",
+  "aliases": [
+   "mscdex"
+  ],
+  "sub_kind": "MS-DOS files",
+  "depth": "deep"
+ },
+ {
+  "name": "DBLSPACE.BIN",
+  "aliases": [
+   "dblspace"
+  ],
+  "sub_kind": "MS-DOS files",
+  "depth": "deep"
+ },
+ {
+  "name": "DRVSPACE.BIN",
+  "aliases": [
+   "drvspace"
+  ],
+  "sub_kind": "MS-DOS files",
+  "depth": "deep"
+ },
+ {
+  "name": "RAMDRIVE.SYS",
+  "aliases": [
+   "ramdrive"
+  ],
+  "sub_kind": "MS-DOS files",
+  "depth": "deep"
+ },
+ {
+  "name": "SETVER.EXE",
+  "aliases": [
+   "setver"
+  ],
+  "sub_kind": "MS-DOS files",
+  "depth": "deep"
+ },
+ {
+  "name": "MODE.COM",
+  "aliases": [
+   "mode com"
+  ],
+  "sub_kind": "MS-DOS files",
+  "depth": "deep"
+ },
+ {
+  "name": "DOSSHELL.EXE",
+  "aliases": [
+   "dosshell"
+  ],
+  "sub_kind": "MS-DOS files",
+  "depth": "mid"
+ },
+ {
+  "name": "MSAV.EXE",
+  "aliases": [
+   "msav"
+  ],
+  "sub_kind": "MS-DOS files",
+  "depth": "deep"
+ },
+ {
+  "name": "IBMBIO.COM",
+  "aliases": [
+   "ibmbio"
+  ],
+  "sub_kind": "MS-DOS files",
+  "depth": "deep"
+ },
+ {
+  "name": "IBMDOS.COM",
+  "aliases": [
+   "ibmdos"
+  ],
+  "sub_kind": "MS-DOS files",
+  "depth": "deep"
+ },
+ {
+  "name": "DISPLAY.SYS",
+  "aliases": [
+   "display sys"
+  ],
+  "sub_kind": "MS-DOS files",
+  "depth": "deep"
+ },
+ {
+  "name": "COUNTRY.SYS",
+  "aliases": [
+   "country sys"
+  ],
+  "sub_kind": "MS-DOS files",
+  "depth": "deep"
+ },
+ {
+  "name": "KEYB.COM",
+  "aliases": [
+   "keyb"
+  ],
+  "sub_kind": "MS-DOS files",
+  "depth": "deep"
+ },
+ {
+  "name": "APPEND.EXE",
+  "aliases": [
+   "append exe"
+  ],
+  "sub_kind": "MS-DOS files",
+  "depth": "deep"
+ },
+ {
+  "name": "GRAPHICS.COM",
+  "aliases": [
+   "graphics com"
+  ],
+  "sub_kind": "MS-DOS files",
+  "depth": "deep"
+ },
+ {
+  "name": "EXE2BIN.EXE",
+  "aliases": [
+   "exe2bin"
+  ],
+  "sub_kind": "MS-DOS files",
+  "depth": "deep"
+ },
+ {
+  "name": "DOSX.EXE",
+  "aliases": [
+   "dosx"
+  ],
+  "sub_kind": "MS-DOS files",
+  "depth": "deep"
+ },
+ {
+  "name": "hosts",
+  "aliases": [
+   "hosts file",
+   "etc hosts"
+  ],
+  "sub_kind": "configuration and registry files",
+  "depth": "common"
+ },
+ {
+  "name": "win.ini",
+  "aliases": [
+   "win ini"
+  ],
+  "sub_kind": "configuration and registry files",
+  "depth": "common"
+ },
+ {
+  "name": "system.ini",
+  "aliases": [
+   "system ini"
+  ],
+  "sub_kind": "configuration and registry files",
+  "depth": "common"
+ },
+ {
+  "name": "NTUSER.DAT",
+  "aliases": [
+   "ntuser",
+   "ntuser dat"
+  ],
+  "sub_kind": "configuration and registry files",
+  "depth": "mid"
+ },
+ {
+  "name": "SAM",
+  "aliases": [
+   "sam hive",
+   "security account manager"
+  ],
+  "sub_kind": "configuration and registry files",
+  "depth": "mid"
+ },
+ {
+  "name": "SYSTEM",
+  "aliases": [
+   "system hive"
+  ],
+  "sub_kind": "configuration and registry files",
+  "depth": "mid"
+ },
+ {
+  "name": "SOFTWARE",
+  "aliases": [
+   "software hive"
+  ],
+  "sub_kind": "configuration and registry files",
+  "depth": "mid"
+ },
+ {
+  "name": "SECURITY",
+  "aliases": [
+   "security hive"
+  ],
+  "sub_kind": "configuration and registry files",
+  "depth": "mid"
+ },
+ {
+  "name": "DEFAULT",
+  "aliases": [
+   "default hive"
+  ],
+  "sub_kind": "configuration and registry files",
+  "depth": "deep"
+ },
+ {
+  "name": "UsrClass.dat",
+  "aliases": [
+   "usrclass"
+  ],
+  "sub_kind": "configuration and registry files",
+  "depth": "deep"
+ },
+ {
+  "name": "protocol",
+  "aliases": [
+   "protocol file"
+  ],
+  "sub_kind": "configuration and registry files",
+  "depth": "deep"
+ },
+ {
+  "name": "services",
+  "aliases": [
+   "services file"
+  ],
+  "sub_kind": "configuration and registry files",
+  "depth": "deep"
+ },
+ {
+  "name": "networks",
+  "aliases": [
+   "networks file"
+  ],
+  "sub_kind": "configuration and registry files",
+  "depth": "deep"
+ },
+ {
+  "name": "lmhosts",
+  "aliases": [
+   "lmhosts.sam"
+  ],
+  "sub_kind": "configuration and registry files",
+  "depth": "deep"
+ },
+ {
+  "name": "Amcache.hve",
+  "aliases": [
+   "amcache"
+  ],
+  "sub_kind": "configuration and registry files",
+  "depth": "deep"
+ },
+ {
+  "name": "COMPONENTS",
+  "aliases": [
+   "components hive"
+  ],
+  "sub_kind": "configuration and registry files",
+  "depth": "deep"
+ },
+ {
+  "name": "BBI",
+  "aliases": [
+   "bbi hive"
+  ],
+  "sub_kind": "configuration and registry files",
+  "depth": "deep"
+ },
+ {
+  "name": "progman.ini",
+  "aliases": [
+   "progman"
+  ],
+  "sub_kind": "configuration and registry files",
+  "depth": "deep"
+ },
+ {
+  "name": "control.ini",
+  "aliases": [
+   "control ini"
+  ],
+  "sub_kind": "configuration and registry files",
+  "depth": "deep"
+ },
+ {
+  "name": "msdos.ini",
+  "aliases": [
+   "msdos ini"
+  ],
+  "sub_kind": "configuration and registry files",
+  "depth": "deep"
+ },
+ {
+  "name": "SYSTEM.DAT",
+  "aliases": [
+   "system dat"
+  ],
+  "sub_kind": "configuration and registry files",
+  "depth": "mid"
+ },
+ {
+  "name": "USER.DAT",
+  "aliases": [
+   "user dat"
+  ],
+  "sub_kind": "configuration and registry files",
+  "depth": "mid"
+ },
+ {
+  "name": "reg.ini",
+  "aliases": [
+   "reg ini"
+  ],
+  "sub_kind": "configuration and registry files",
+  "depth": "deep"
+ },
+ {
+  "name": "pagefile.sys",
+  "aliases": [
+   "pagefile",
+   "page file"
+  ],
+  "sub_kind": "files the OS creates",
+  "depth": "common"
+ },
+ {
+  "name": "hiberfil.sys",
+  "aliases": [
+   "hiberfil",
+   "hibernation file"
+  ],
+  "sub_kind": "files the OS creates",
+  "depth": "common"
+ },
+ {
+  "name": "Thumbs.db",
+  "aliases": [
+   "thumbs",
+   "thumbs db"
+  ],
+  "sub_kind": "files the OS creates",
+  "depth": "common"
+ },
+ {
+  "name": "desktop.ini",
+  "aliases": [
+   "desktop ini"
+  ],
+  "sub_kind": "files the OS creates",
+  "depth": "common"
+ },
+ {
+  "name": "swapfile.sys",
+  "aliases": [
+   "swapfile"
+  ],
+  "sub_kind": "files the OS creates",
+  "depth": "mid"
+ },
+ {
+  "name": "MEMORY.DMP",
+  "aliases": [
+   "memory dmp",
+   "memory dump"
+  ],
+  "sub_kind": "files the OS creates",
+  "depth": "mid"
+ },
+ {
+  "name": "$MFT",
+  "aliases": [
+   "mft",
+   "master file table"
+  ],
+  "sub_kind": "files the OS creates",
+  "depth": "mid"
+ },
+ {
+  "name": "System.evtx",
+  "aliases": [
+   "system evtx"
+  ],
+  "sub_kind": "files the OS creates",
+  "depth": "mid"
+ },
+ {
+  "name": "Application.evtx",
+  "aliases": [
+   "application evtx"
+  ],
+  "sub_kind": "files the OS creates",
+  "depth": "mid"
+ },
+ {
+  "name": "Security.evtx",
+  "aliases": [
+   "security evtx"
+  ],
+  "sub_kind": "files the OS creates",
+  "depth": "mid"
+ },
+ {
+  "name": "setupapi.dev.log",
+  "aliases": [
+   "setupapi"
+  ],
+  "sub_kind": "files the OS creates",
+  "depth": "deep"
+ },
+ {
+  "name": "WIN386.SWP",
+  "aliases": [
+   "win386 swp"
+  ],
+  "sub_kind": "files the OS creates",
+  "depth": "mid"
+ },
+ {
+  "name": "$LogFile",
+  "aliases": [
+   "logfile ntfs"
+  ],
+  "sub_kind": "files the OS creates",
+  "depth": "deep"
+ },
+ {
+  "name": "$Recycle.Bin",
+  "aliases": [
+   "recycle bin folder",
+   "recycle.bin"
+  ],
+  "sub_kind": "files the OS creates",
+  "depth": "mid"
+ },
+ {
+  "name": "$UsnJrnl",
+  "aliases": [
+   "usn journal",
+   "usnjrnl"
+  ],
+  "sub_kind": "files the OS creates",
+  "depth": "deep"
+ },
+ {
+  "name": "iconcache.db",
+  "aliases": [
+   "iconcache"
+  ],
+  "sub_kind": "files the OS creates",
+  "depth": "mid"
+ },
+ {
+  "name": "pagefile.sys.tmp",
+  "aliases": [
+   "pagefile tmp"
+  ],
+  "sub_kind": "files the OS creates",
+  "depth": "deep"
+ },
+ {
+  "name": "$Bitmap",
+  "aliases": [
+   "bitmap ntfs"
+  ],
+  "sub_kind": "files the OS creates",
+  "depth": "deep"
+ },
+ {
+  "name": "$Boot",
+  "aliases": [
+   "ntfs boot"
+  ],
+  "sub_kind": "files the OS creates",
+  "depth": "deep"
+ },
+ {
+  "name": "$MFTMirr",
+  "aliases": [
+   "mftmirr"
+  ],
+  "sub_kind": "files the OS creates",
+  "depth": "deep"
+ },
+ {
+  "name": "$Secure",
+  "aliases": [
+   "ntfs secure"
+  ],
+  "sub_kind": "files the OS creates",
+  "depth": "deep"
+ },
+ {
+  "name": "$AttrDef",
+  "aliases": [
+   "attrdef"
+  ],
+  "sub_kind": "files the OS creates",
+  "depth": "deep"
+ },
+ {
+  "name": "$Volume",
+  "aliases": [
+   "ntfs volume"
+  ],
+  "sub_kind": "files the OS creates",
+  "depth": "deep"
+ },
+ {
+  "name": "$UpCase",
+  "aliases": [
+   "upcase"
+  ],
+  "sub_kind": "files the OS creates",
+  "depth": "deep"
+ },
+ {
+  "name": "setuperr.log",
+  "aliases": [
+   "setuperr"
+  ],
+  "sub_kind": "files the OS creates",
+  "depth": "deep"
+ },
+ {
+  "name": "setupact.log",
+  "aliases": [
+   "setupact"
+  ],
+  "sub_kind": "files the OS creates",
+  "depth": "deep"
+ },
+ {
+  "name": "CBS.log",
+  "aliases": [
+   "cbs log"
+  ],
+  "sub_kind": "files the OS creates",
+  "depth": "deep"
+ },
+ {
+  "name": "WindowsUpdate.log",
+  "aliases": [
+   "windowsupdate log"
+  ],
+  "sub_kind": "files the OS creates",
+  "depth": "mid"
+ },
+ {
+  "name": "Minidump",
+  "aliases": [
+   "minidump folder",
+   ".dmp"
+  ],
+  "sub_kind": "files the OS creates",
+  "depth": "mid"
+ },
+ {
+  "name": "ntuser.dat.LOG1",
+  "aliases": [
+   "ntuser log1"
+  ],
+  "sub_kind": "files the OS creates",
+  "depth": "deep"
+ },
+ {
+  "name": "Prefetch files",
+  "aliases": [
+   ".pf"
+  ],
+  "sub_kind": "files the OS creates",
+  "depth": "deep"
+ },
+ {
+  "name": "WER report files",
+  "aliases": [
+   "report.wer",
+   "wer"
+  ],
+  "sub_kind": "files the OS creates",
+  "depth": "deep"
+ },
+ {
+  "name": "thumbcache_256.db",
+  "aliases": [
+   "thumbcache"
+  ],
+  "sub_kind": "files the OS creates",
+  "depth": "deep"
+ },
+ {
+  "name": "DRIVERS.CAB",
+  "aliases": [
+   "drivers cab"
+  ],
+  "sub_kind": "files the OS creates",
+  "depth": "deep"
+ },
+ {
+  "name": "BOOTSECT.BAK",
+  "aliases": [
+   "bootsect bak"
+  ],
+  "sub_kind": "files the OS creates",
+  "depth": "deep"
+ },
+ {
+  "name": "bootsqm.dat",
+  "aliases": [
+   "bootsqm"
+  ],
+  "sub_kind": "files the OS creates",
+  "depth": "deep"
+ },
+ {
+  "name": "System32",
+  "aliases": [
+   "system 32",
+   "windows system32"
+  ],
+  "sub_kind": "system folders",
+  "depth": "common"
+ },
+ {
+  "name": "Windows",
+  "aliases": [
+   "c:\\windows",
+   "windows folder"
+  ],
+  "sub_kind": "system folders",
+  "depth": "common"
+ },
+ {
+  "name": "Program Files",
+  "aliases": [
+   "program files folder"
+  ],
+  "sub_kind": "system folders",
+  "depth": "common"
+ },
+ {
+  "name": "SysWOW64",
+  "aliases": [
+   "syswow64"
+  ],
+  "sub_kind": "system folders",
+  "depth": "common"
+ },
+ {
+  "name": "WinSxS",
+  "aliases": [
+   "side by side",
+   "winsxs"
+  ],
+  "sub_kind": "system folders",
+  "depth": "mid"
+ },
+ {
+  "name": "AppData",
+  "aliases": [
+   "app data"
+  ],
+  "sub_kind": "system folders",
+  "depth": "common"
+ },
+ {
+  "name": "Program Files (x86)",
+  "aliases": [
+   "program files x86"
+  ],
+  "sub_kind": "system folders",
+  "depth": "common"
+ },
+ {
+  "name": "Users",
+  "aliases": [
+   "users folder"
+  ],
+  "sub_kind": "system folders",
+  "depth": "common"
+ },
+ {
+  "name": "Temp",
+  "aliases": [
+   "temp folder",
+   "windows temp"
+  ],
+  "sub_kind": "system folders",
+  "depth": "common"
+ },
+ {
+  "name": "ProgramData",
+  "aliases": [
+   "program data"
+  ],
+  "sub_kind": "system folders",
+  "depth": "mid"
+ },
+ {
+  "name": "Prefetch",
+  "aliases": [
+   "prefetch folder"
+  ],
+  "sub_kind": "system folders",
+  "depth": "mid"
+ },
+ {
+  "name": "System Volume Information",
+  "aliases": [
+   "svi",
+   "system volume information"
+  ],
+  "sub_kind": "system folders",
+  "depth": "mid"
+ },
+ {
+  "name": "drivers",
+  "aliases": [
+   "system32 drivers",
+   "drivers folder"
+  ],
+  "sub_kind": "system folders",
+  "depth": "mid"
+ },
+ {
+  "name": "Documents and Settings",
+  "aliases": [
+   "documents and settings"
+  ],
+  "sub_kind": "system folders",
+  "depth": "mid"
+ },
+ {
+  "name": "DOS",
+  "aliases": [
+   "c:\\dos"
+  ],
+  "sub_kind": "system folders",
+  "depth": "mid"
+ },
+ {
+  "name": "Fonts",
+  "aliases": [
+   "fonts folder",
+   "windows fonts"
+  ],
+  "sub_kind": "system folders",
+  "depth": "mid"
+ },
+ {
+  "name": "config",
+  "aliases": [
+   "system32 config",
+   "config folder"
+  ],
+  "sub_kind": "system folders",
+  "depth": "deep"
+ },
+ {
+  "name": "SoftwareDistribution",
+  "aliases": [
+   "software distribution"
+  ],
+  "sub_kind": "system folders",
+  "depth": "deep"
+ },
+ {
+  "name": "Recovery",
+  "aliases": [
+   "recovery folder"
+  ],
+  "sub_kind": "system folders",
+  "depth": "deep"
+ },
+ {
+  "name": "Startup",
+  "aliases": [
+   "startup folder"
+  ],
+  "sub_kind": "system folders",
+  "depth": "mid"
+ },
+ {
+  "name": "Boot",
+  "aliases": [
+   "boot folder"
+  ],
+  "sub_kind": "system folders",
+  "depth": "deep"
+ },
+ {
+  "name": "Installer",
+  "aliases": [
+   "windows installer folder"
+  ],
+  "sub_kind": "system folders",
+  "depth": "deep"
+ },
+ {
+  "name": "assembly",
+  "aliases": [
+   "gac",
+   "assembly folder"
+  ],
+  "sub_kind": "system folders",
+  "depth": "deep"
+ },
+ {
+  "name": "Microsoft.NET",
+  "aliases": [
+   "microsoft net folder"
+  ],
+  "sub_kind": "system folders",
+  "depth": "deep"
+ },
+ {
+  "name": "inf",
+  "aliases": [
+   "inf folder"
+  ],
+  "sub_kind": "system folders",
+  "depth": "deep"
+ },
+ {
+  "name": "DriverStore",
+  "aliases": [
+   "driver store"
+  ],
+  "sub_kind": "system folders",
+  "depth": "deep"
+ },
+ {
+  "name": "Logs",
+  "aliases": [
+   "windows logs"
+  ],
+  "sub_kind": "system folders",
+  "depth": "deep"
+ },
+ {
+  "name": "CatRoot",
+  "aliases": [
+   "catroot"
+  ],
+  "sub_kind": "system folders",
+  "depth": "deep"
+ },
+ {
+  "name": "Windows.old",
+  "aliases": [
+   "windows old"
+  ],
+  "sub_kind": "system folders",
+  "depth": "mid"
+ },
+ {
+  "name": "Tasks",
+  "aliases": [
+   "tasks folder"
+  ],
+  "sub_kind": "system folders",
+  "depth": "deep"
+ },
+ {
+  "name": "WindowsApps",
+  "aliases": [
+   "windows apps folder"
+  ],
+  "sub_kind": "system folders",
+  "depth": "deep"
+ },
+ {
+  "name": "Roaming",
+  "aliases": [
+   "appdata roaming"
+  ],
+  "sub_kind": "system folders",
+  "depth": "mid"
+ },
+ {
+  "name": "LocalLow",
+  "aliases": [
+   "appdata locallow"
+  ],
+  "sub_kind": "system folders",
+  "depth": "deep"
+ },
+ {
+  "name": "Sysnative",
+  "aliases": [
+   "sysnative folder"
+  ],
+  "sub_kind": "system folders",
+  "depth": "deep"
+ },
+ {
+  "name": "SysWOW64\\drivers",
+  "aliases": [
+   "wow64 drivers"
+  ],
+  "sub_kind": "system folders",
+  "depth": "deep"
+ },
+ {
+  "name": "Desktop",
+  "aliases": [
+   "desktop folder"
+  ],
+  "sub_kind": "system folders",
+  "depth": "common"
+ },
+ {
+  "name": "Bliss.bmp",
+  "aliases": [
+   "bliss",
+   "bliss wallpaper"
+  ],
+  "sub_kind": "shipped assets",
+  "depth": "mid"
+ },
+ {
+  "name": "tada.wav",
+  "aliases": [
+   "tada"
+  ],
+  "sub_kind": "shipped assets",
+  "depth": "mid"
+ },
+ {
+  "name": "arial.ttf",
+  "aliases": [
+   "arial"
+  ],
+  "sub_kind": "shipped assets",
+  "depth": "mid"
+ },
+ {
+  "name": "chimes.wav",
+  "aliases": [
+   "chimes"
+  ],
+  "sub_kind": "shipped assets",
+  "depth": "deep"
+ },
+ {
+  "name": "ding.wav",
+  "aliases": [
+   "ding"
+  ],
+  "sub_kind": "shipped assets",
+  "depth": "deep"
+ },
+ {
+  "name": "chord.wav",
+  "aliases": [
+   "chord wav"
+  ],
+  "sub_kind": "shipped assets",
+  "depth": "deep"
+ },
+ {
+  "name": "notify.wav",
+  "aliases": [
+   "notify wav"
+  ],
+  "sub_kind": "shipped assets",
+  "depth": "deep"
+ },
+ {
+  "name": "times.ttf",
+  "aliases": [
+   "times new roman ttf"
+  ],
+  "sub_kind": "shipped assets",
+  "depth": "deep"
+ },
+ {
+  "name": "cour.ttf",
+  "aliases": [
+   "courier new ttf"
+  ],
+  "sub_kind": "shipped assets",
+  "depth": "deep"
+ },
+ {
+  "name": "segoeui.ttf",
+  "aliases": [
+   "segoe ui",
+   "segoeui"
+  ],
+  "sub_kind": "shipped assets",
+  "depth": "mid"
+ },
+ {
+  "name": "consola.ttf",
+  "aliases": [
+   "consolas ttf"
+  ],
+  "sub_kind": "shipped assets",
+  "depth": "deep"
+ },
+ {
+  "name": "comic.ttf",
+  "aliases": [
+   "comic sans ttf"
+  ],
+  "sub_kind": "shipped assets",
+  "depth": "mid"
+ },
+ {
+  "name": "verdana.ttf",
+  "aliases": [
+   "verdana"
+  ],
+  "sub_kind": "shipped assets",
+  "depth": "mid"
+ },
+ {
+  "name": "tahoma.ttf",
+  "aliases": [
+   "tahoma"
+  ],
+  "sub_kind": "shipped assets",
+  "depth": "mid"
+ },
+ {
+  "name": "calibri.ttf",
+  "aliases": [
+   "calibri ttf"
+  ],
+  "sub_kind": "shipped assets",
+  "depth": "deep"
+ },
+ {
+  "name": "Windows Startup.wav",
+  "aliases": [
+   "startup sound"
+  ],
+  "sub_kind": "shipped assets",
+  "depth": "mid"
+ },
+ {
+  "name": "Windows Logon Sound.wav",
+  "aliases": [
+   "logon sound"
+  ],
+  "sub_kind": "shipped assets",
+  "depth": "deep"
+ },
+ {
+  "name": "Windows Error.wav",
+  "aliases": [
+   "error sound"
+  ],
+  "sub_kind": "shipped assets",
+  "depth": "deep"
+ },
+ {
+  "name": "Windows Ding.wav",
+  "aliases": [
+   "windows ding"
+  ],
+  "sub_kind": "shipped assets",
+  "depth": "deep"
+ },
+ {
+  "name": "Azul.jpg",
+  "aliases": [
+   "azul wallpaper"
+  ],
+  "sub_kind": "shipped assets",
+  "depth": "deep"
+ },
+ {
+  "name": "Ripple.wav",
+  "aliases": [
+   "ripple"
+  ],
+  "sub_kind": "shipped assets",
+  "depth": "deep"
+ },
+ {
+  "name": "img0.jpg",
+  "aliases": [
+   "img0",
+   "windows 10 wallpaper"
+  ],
+  "sub_kind": "shipped assets",
+  "depth": "deep"
+ },
+ {
+  "name": "vga.fon",
+  "aliases": [
+   "vga fon"
+  ],
+  "sub_kind": "shipped assets",
+  "depth": "deep"
+ },
+ {
+  "name": "cga40woa.fon",
+  "aliases": [
+   "cga40woa"
+  ],
+  "sub_kind": "shipped assets",
+  "depth": "deep"
+ },
+ {
+  "name": "symbol.ttf",
+  "aliases": [
+   "symbol ttf"
+  ],
+  "sub_kind": "shipped assets",
+  "depth": "deep"
+ },
+ {
+  "name": "wingding.ttf",
+  "aliases": [
+   "wingdings",
+   "wingding"
+  ],
+  "sub_kind": "shipped assets",
+  "depth": "mid"
+ },
+ {
+  "name": "Clouds.bmp",
+  "aliases": [
+   "clouds bmp"
+  ],
+  "sub_kind": "shipped assets",
+  "depth": "deep"
+ },
+ {
+  "name": "Setup.bmp",
+  "aliases": [
+   "setup bmp"
+  ],
+  "sub_kind": "shipped assets",
+  "depth": "deep"
+ },
+ {
+  "name": "Zapotec.bmp",
+  "aliases": [
+   "zapotec"
+  ],
+  "sub_kind": "shipped assets",
+  "depth": "deep"
+ },
+ {
+  "name": "Winnt.bmp",
+  "aliases": [
+   "winnt bmp"
+  ],
+  "sub_kind": "shipped assets",
+  "depth": "deep"
+ },
+ {
+  "name": "Arcade.bmp",
+  "aliases": [
+   "arcade bmp"
+  ],
+  "sub_kind": "shipped assets",
+  "depth": "deep"
+ },
+ {
+  "name": "The Microsoft Sound.wav",
+  "aliases": [
+   "microsoft sound"
+  ],
+  "sub_kind": "shipped assets",
+  "depth": "deep"
+ },
+ {
+  "name": "Windows Shutdown.wav",
+  "aliases": [
+   "shutdown sound"
+  ],
+  "sub_kind": "shipped assets",
+  "depth": "deep"
+ },
+ {
+  "name": "Windows XP Startup.wav",
+  "aliases": [
+   "xp startup sound"
+  ],
+  "sub_kind": "shipped assets",
+  "depth": "deep"
+ },
+ {
+  "name": "cursor.cur",
+  "aliases": [
+   "arrow cursor"
+  ],
+  "sub_kind": "shipped assets",
+  "depth": "deep"
+ },
+ {
+  "name": "aero_arrow.cur",
+  "aliases": [
+   "aero arrow"
+  ],
+  "sub_kind": "shipped assets",
+  "depth": "deep"
+ },
+ {
+  "name": "tahomabd.ttf",
+  "aliases": [
+   "tahoma bold"
+  ],
+  "sub_kind": "shipped assets",
+  "depth": "deep"
+ },
+ {
+  "name": "Marlett",
+  "aliases": [
+   "marlett.ttf"
+  ],
+  "sub_kind": "shipped assets",
+  "depth": "deep"
+ }
+]

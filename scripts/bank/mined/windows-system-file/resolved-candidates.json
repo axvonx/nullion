@@ -1,0 +1,1314 @@
+{
+ "windows-system-file": [
+  {
+   "name": "net.exe",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Built-in networking command"
+  },
+  {
+   "name": "printui.dll",
+   "aliases": [
+    "printui"
+   ],
+   "judge": "race",
+   "why": "Shipped printer UI library"
+  },
+  {
+   "name": "console.dll",
+   "aliases": [
+    "console.cpl"
+   ],
+   "judge": "heisenbug",
+   "why": "Console applet; .cpl on NT"
+  },
+  {
+   "name": "user32.dll",
+   "aliases": [
+    "user32"
+   ],
+   "judge": "npe",
+   "why": "Core Windows library"
+  },
+  {
+   "name": "ntoskrnl.exe",
+   "aliases": [
+    "ntoskrnl"
+   ],
+   "judge": "leak",
+   "why": "NT kernel image"
+  },
+  {
+   "name": "hal.dll",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Hardware abstraction layer"
+  },
+  {
+   "name": "hiberfil.sys",
+   "aliases": [
+    "hiberfil"
+   ],
+   "judge": "leak",
+   "why": "OS-created hibernation file"
+  },
+  {
+   "name": "assign.com",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "MS-DOS external command"
+  },
+  {
+   "name": "usrmgr.exe",
+   "aliases": [
+    "usrmgr"
+   ],
+   "judge": "heisenbug",
+   "why": "NT User Manager"
+  },
+  {
+   "name": "3D Maze.scr",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "Exact screensaver filename uncertain"
+  },
+  {
+   "name": "cdplayer.exe",
+   "aliases": [
+    "cdplayer"
+   ],
+   "judge": "race",
+   "why": "Built-in CD Player"
+  },
+  {
+   "name": "CALENDAR.EXE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Early Windows accessory"
+  },
+  {
+   "name": "charmap.exe",
+   "aliases": [
+    "charmap"
+   ],
+   "judge": "leak",
+   "why": "Built-in Character Map"
+  },
+  {
+   "name": "clipbrd.exe",
+   "aliases": [
+    "clipbrd"
+   ],
+   "judge": "race",
+   "why": "Built-in Clipboard Viewer"
+  },
+  {
+   "name": "control.exe",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Control Panel launcher"
+  },
+  {
+   "name": "dvdplay.exe",
+   "aliases": [
+    "dvdplay"
+   ],
+   "judge": "heisenbug",
+   "why": "Built-in DVD player"
+  },
+  {
+   "name": "devmgmt.msc",
+   "aliases": [
+    "devmgmt"
+   ],
+   "judge": "leak",
+   "why": "Device Manager console file"
+  },
+  {
+   "name": "dxdiag.exe",
+   "aliases": [
+    "dxdiag"
+   ],
+   "judge": "leak",
+   "why": "Built-in DirectX diagnostics"
+  },
+  {
+   "name": "cleanmgr.exe",
+   "aliases": [
+    "cleanmgr"
+   ],
+   "judge": "leak",
+   "why": "Built-in Disk Cleanup"
+  },
+  {
+   "name": "drwtsn32.exe",
+   "aliases": [
+    "drwtsn32"
+   ],
+   "judge": "race",
+   "why": "Dr. Watson debugger"
+  },
+  {
+   "name": "verifier.exe",
+   "aliases": [],
+   "judge": "race",
+   "why": "Driver Verifier tool"
+  },
+  {
+   "name": "eventvwr.exe",
+   "aliases": [
+    "eventvwr",
+    "eventvwr.msc"
+   ],
+   "judge": "leak",
+   "why": "Built-in Event Viewer"
+  },
+  {
+   "name": "explorer.exe",
+   "aliases": [
+    "explorer"
+   ],
+   "judge": "off-by-one",
+   "why": "Windows shell"
+  },
+  {
+   "name": "lsass.exe",
+   "aliases": [
+    "lsass"
+   ],
+   "judge": "leak",
+   "why": "Security authority process"
+  },
+  {
+   "name": "magnify.exe",
+   "aliases": [],
+   "judge": "race",
+   "why": "Built-in Magnifier"
+  },
+  {
+   "name": "mkcompat.exe",
+   "aliases": [
+    "mkcompat"
+   ],
+   "judge": "heisenbug",
+   "why": "NT compatibility tool"
+  },
+  {
+   "name": "dfrgui.exe",
+   "aliases": [
+    "dfrgui"
+   ],
+   "judge": "race",
+   "why": "Built-in defragmenter UI"
+  },
+  {
+   "name": "mmc.exe",
+   "aliases": [
+    "mmc"
+   ],
+   "judge": "leak",
+   "why": "Management Console host"
+  },
+  {
+   "name": "mspaint.exe",
+   "aliases": [
+    "mspaint"
+   ],
+   "judge": "npe",
+   "why": "Built-in Paint"
+  },
+  {
+   "name": "sol.exe",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Bundled Solitaire"
+  },
+  {
+   "name": "msdt.exe",
+   "aliases": [
+    "msdt"
+   ],
+   "judge": "race",
+   "why": "Support Diagnostic Tool"
+  },
+  {
+   "name": "write.exe",
+   "aliases": [],
+   "judge": "race",
+   "why": "Write/WordPad launcher in Windows"
+  },
+  {
+   "name": "ntbackup.exe",
+   "aliases": [
+    "ntbackup"
+   ],
+   "judge": "race",
+   "why": "Built-in NT/XP backup tool"
+  },
+  {
+   "name": "ngen.exe",
+   "aliases": [
+    "ngen"
+   ],
+   "judge": "race",
+   "why": ".NET tool shipped in Windows"
+  },
+  {
+   "name": "perfmon.exe",
+   "aliases": [
+    "perfmon",
+    "perfmon.msc"
+   ],
+   "judge": "leak",
+   "why": "Built-in Performance Monitor"
+  },
+  {
+   "name": "progman.exe",
+   "aliases": [
+    "progman"
+   ],
+   "judge": "race",
+   "why": "Windows 3.x Program Manager"
+  },
+  {
+   "name": "quickassist.exe",
+   "aliases": [
+    "quickassist"
+   ],
+   "judge": "heisenbug",
+   "why": "Built-in Windows 10 remote help"
+  },
+  {
+   "name": "quikview.exe",
+   "aliases": [
+    "quikview"
+   ],
+   "judge": "heisenbug",
+   "why": "Windows 9x Quick View"
+  },
+  {
+   "name": "resmon.exe",
+   "aliases": [
+    "resmon"
+   ],
+   "judge": "race",
+   "why": "Built-in Resource Monitor"
+  },
+  {
+   "name": "scp.exe",
+   "aliases": [],
+   "judge": "race",
+   "why": "Windows OpenSSH optional feature"
+  },
+  {
+   "name": "sftp.exe",
+   "aliases": [],
+   "judge": "race",
+   "why": "Windows OpenSSH optional feature"
+  },
+  {
+   "name": "services.exe",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Service Control Manager binary"
+  },
+  {
+   "name": "SnippingTool.exe",
+   "aliases": [
+    "SnippingTool"
+   ],
+   "judge": "leak",
+   "why": "Built-in screenshot tool"
+  },
+  {
+   "name": "sndrec32.exe",
+   "aliases": [
+    "sndrec32"
+   ],
+   "judge": "race",
+   "why": "Classic Sound Recorder"
+  },
+  {
+   "name": "StikyNot.exe",
+   "aliases": [
+    "StikyNot"
+   ],
+   "judge": "heisenbug",
+   "why": "Windows 7 Sticky Notes"
+  },
+  {
+   "name": "sfc.exe",
+   "aliases": [
+    "sfc"
+   ],
+   "judge": "leak",
+   "why": "System File Checker"
+  },
+  {
+   "name": "msinfo32.exe",
+   "aliases": [
+    "msinfo32"
+   ],
+   "judge": "race",
+   "why": "System Information tool"
+  },
+  {
+   "name": "rstrui.exe",
+   "aliases": [
+    "rstrui"
+   ],
+   "judge": "race",
+   "why": "System Restore program"
+  },
+  {
+   "name": "taskmgr.exe",
+   "aliases": [
+    "taskmgr"
+   ],
+   "judge": "npe",
+   "why": "Task Manager binary"
+  },
+  {
+   "name": "tracert.exe",
+   "aliases": [
+    "tracert"
+   ],
+   "judge": "leak",
+   "why": "Built-in route tracing tool"
+  },
+  {
+   "name": "calc.exe",
+   "aliases": [
+    "calc"
+   ],
+   "judge": "npe",
+   "why": "Built-in Calculator"
+  },
+  {
+   "name": "WFS.exe",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Windows Fax and Scan"
+  },
+  {
+   "name": "WINFILE.EXE",
+   "aliases": [
+    "winfile"
+   ],
+   "judge": "race",
+   "why": "Windows 3.x File Manager"
+  },
+  {
+   "name": "wscript.exe",
+   "aliases": [
+    "wscript"
+   ],
+   "judge": "leak",
+   "why": "Windows Script Host"
+  },
+  {
+   "name": "mblctr.exe",
+   "aliases": [
+    "mblctr"
+   ],
+   "judge": "heisenbug",
+   "why": "Windows Mobility Center"
+  },
+  {
+   "name": "winsat.exe",
+   "aliases": [
+    "winsat"
+   ],
+   "judge": "heisenbug",
+   "why": "Windows System Assessment Tool"
+  },
+  {
+   "name": "bootmgr",
+   "aliases": [
+    "bootmgr.exe"
+   ],
+   "judge": "leak",
+   "why": "Windows Boot Manager file"
+  },
+  {
+   "name": "regedit.exe",
+   "aliases": [
+    "regedit"
+   ],
+   "judge": "npe",
+   "why": "Built-in Registry Editor"
+  },
+  {
+   "name": "psr.exe",
+   "aliases": [
+    "psr"
+   ],
+   "judge": "heisenbug",
+   "why": "Problem Steps Recorder"
+  },
+  {
+   "name": "eudcedit.exe",
+   "aliases": [
+    "eudcedit"
+   ],
+   "judge": "heisenbug",
+   "why": "Private Character Editor"
+  },
+  {
+   "name": "mstsc.exe",
+   "aliases": [
+    "mstsc"
+   ],
+   "judge": "leak",
+   "why": "Remote Desktop client"
+  },
+  {
+   "name": "msra.exe",
+   "aliases": [
+    "msra"
+   ],
+   "judge": "heisenbug",
+   "why": "Windows Remote Assistance"
+  },
+  {
+   "name": "smss.exe",
+   "aliases": [
+    "smss"
+   ],
+   "judge": "race",
+   "why": "Session Manager process"
+  },
+  {
+   "name": "csrss.exe",
+   "aliases": [
+    "csrss"
+   ],
+   "judge": "leak",
+   "why": "Client/Server Runtime process"
+  },
+  {
+   "name": "dwm.exe",
+   "aliases": [
+    "dwm"
+   ],
+   "judge": "leak",
+   "why": "Desktop Window Manager"
+  },
+  {
+   "name": "spoolsv.exe",
+   "aliases": [
+    "spoolsv"
+   ],
+   "judge": "race",
+   "why": "Print spooler binary"
+  },
+  {
+   "name": "mshearts.exe",
+   "aliases": [
+    "mshearts"
+   ],
+   "judge": "race",
+   "why": "Bundled Hearts game"
+  },
+  {
+   "name": "winmine.exe",
+   "aliases": [
+    "winmine"
+   ],
+   "judge": "leak",
+   "why": "Bundled Minesweeper"
+  },
+  {
+   "name": "spider.exe",
+   "aliases": [],
+   "judge": "race",
+   "why": "XP shipped it in System32"
+  },
+  {
+   "name": "SELECT.EXE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "MS-DOS setup program"
+  },
+  {
+   "name": "System32",
+   "aliases": [],
+   "judge": "off-by-one",
+   "why": "Core Windows system folder"
+  },
+  {
+   "name": "pagefile.sys",
+   "aliases": [
+    "pagefile"
+   ],
+   "judge": "npe",
+   "why": "OS-created paging file"
+  },
+  {
+   "name": "hiberfil.sys",
+   "aliases": [
+    "hiberfil"
+   ],
+   "judge": "leak",
+   "why": "OS-created hibernation file"
+  },
+  {
+   "name": "swapfile.sys",
+   "aliases": [
+    "swapfile"
+   ],
+   "judge": "heisenbug",
+   "why": "OS-created swap file"
+  },
+  {
+   "name": "Thumbs.db",
+   "aliases": [],
+   "judge": "leak",
+   "why": "OS-created thumbnail cache"
+  },
+  {
+   "name": "desktop.ini",
+   "aliases": [],
+   "judge": "leak",
+   "why": "OS folder config file"
+  },
+  {
+   "name": "boot.ini",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Legacy boot config file"
+  },
+  {
+   "name": "ntdll.dll",
+   "aliases": [
+    "ntdll"
+   ],
+   "judge": "race",
+   "why": "Core system DLL"
+  },
+  {
+   "name": "user32.dll",
+   "aliases": [
+    "user32"
+   ],
+   "judge": "leak",
+   "why": "Core system DLL"
+  },
+  {
+   "name": "gdi32.dll",
+   "aliases": [
+    "gdi32"
+   ],
+   "judge": "race",
+   "why": "Core graphics DLL"
+  },
+  {
+   "name": "win32k.sys",
+   "aliases": [
+    "win32k"
+   ],
+   "judge": "race",
+   "why": "Kernel-mode windowing driver"
+  },
+  {
+   "name": "NTUSER.DAT",
+   "aliases": [
+    "ntuser"
+   ],
+   "judge": "race",
+   "why": "User registry hive file"
+  },
+  {
+   "name": "WinSxS",
+   "aliases": [],
+   "judge": "race",
+   "why": "Component store folder"
+  },
+  {
+   "name": "SysWOW64",
+   "aliases": [],
+   "judge": "leak",
+   "why": "32-bit system folder"
+  },
+  {
+   "name": "Briefcase",
+   "aliases": [
+    "My Briefcase"
+   ],
+   "judge": "race",
+   "confidence": "low",
+   "why": "Special folder or feature; unclear"
+  },
+  {
+   "name": "winsock.dll",
+   "aliases": [
+    "winsock"
+   ],
+   "judge": "race",
+   "why": "Windows sockets DLL"
+  },
+  {
+   "name": "Start Menu",
+   "aliases": [],
+   "judge": "leak",
+   "confidence": "low",
+   "why": "Real folder, also UI element"
+  },
+  {
+   "name": "SELECT.COM",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "DOS external command"
+  },
+  {
+   "name": "pala.ttf",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Shipped Palatino Linotype font"
+  },
+  {
+   "name": "framd.ttf",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Shipped Franklin Gothic font"
+  },
+  {
+   "name": "euphemia.ttf",
+   "aliases": [
+    "Euphemia"
+   ],
+   "judge": "heisenbug",
+   "why": "Shipped font file"
+  },
+  {
+   "name": "gautami.ttf",
+   "aliases": [
+    "Gautami"
+   ],
+   "judge": "heisenbug",
+   "why": "Shipped font file"
+  },
+  {
+   "name": "Inkfree.ttf",
+   "aliases": [
+    "Inkfree"
+   ],
+   "judge": "heisenbug",
+   "why": "Shipped font file"
+  },
+  {
+   "name": "javatext.ttf",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Shipped Javanese Text font"
+  },
+  {
+   "name": "kalinga.ttf",
+   "aliases": [
+    "Kalinga"
+   ],
+   "judge": "heisenbug",
+   "why": "Shipped font file"
+  },
+  {
+   "name": "kartika.ttf",
+   "aliases": [
+    "Kartika"
+   ],
+   "judge": "heisenbug",
+   "why": "Shipped font file"
+  },
+  {
+   "name": "kokila.ttf",
+   "aliases": [
+    "Kokila"
+   ],
+   "judge": "heisenbug",
+   "why": "Shipped font file"
+  },
+  {
+   "name": "latha.ttf",
+   "aliases": [
+    "Latha"
+   ],
+   "judge": "heisenbug",
+   "why": "Shipped font file"
+  },
+  {
+   "name": "mangal.ttf",
+   "aliases": [
+    "Mangal"
+   ],
+   "judge": "heisenbug",
+   "why": "Shipped font file"
+  },
+  {
+   "name": "raavi.ttf",
+   "aliases": [
+    "Raavi"
+   ],
+   "judge": "heisenbug",
+   "why": "Shipped font file"
+  },
+  {
+   "name": "shruti.ttf",
+   "aliases": [
+    "Shruti"
+   ],
+   "judge": "heisenbug",
+   "why": "Shipped font file"
+  },
+  {
+   "name": "tunga.ttf",
+   "aliases": [
+    "Tunga"
+   ],
+   "judge": "heisenbug",
+   "why": "Shipped font file"
+  },
+  {
+   "name": "utsaah.ttf",
+   "aliases": [
+    "Utsaah"
+   ],
+   "judge": "heisenbug",
+   "why": "Shipped font file"
+  },
+  {
+   "name": "vani.ttf",
+   "aliases": [
+    "Vani"
+   ],
+   "judge": "heisenbug",
+   "why": "Shipped font file"
+  },
+  {
+   "name": "vijaya.ttf",
+   "aliases": [
+    "Vijaya"
+   ],
+   "judge": "heisenbug",
+   "why": "Shipped font file"
+  },
+  {
+   "name": "vrinda.ttf",
+   "aliases": [
+    "Vrinda"
+   ],
+   "judge": "heisenbug",
+   "why": "Shipped font file"
+  },
+  {
+   "name": "aparaj.ttf",
+   "aliases": [
+    "aparaj"
+   ],
+   "judge": "heisenbug",
+   "why": "Shipped Aparajita font"
+  },
+  {
+   "name": "Shonar.ttc",
+   "aliases": [
+    "Shonar.ttf"
+   ],
+   "judge": "heisenbug",
+   "why": "Shipped Shonar Bangla font"
+  },
+  {
+   "name": "Nirmala.ttf",
+   "aliases": [
+    "Nirmala"
+   ],
+   "judge": "heisenbug",
+   "why": "Shipped font file"
+  },
+  {
+   "name": "iskpota.ttf",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Shipped Iskoola Pota font"
+  },
+  {
+   "name": "daunpenh.ttf",
+   "aliases": [
+    "DaunPenh"
+   ],
+   "judge": "heisenbug",
+   "why": "Shipped font file"
+  },
+  {
+   "name": "moolbor.ttf",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Shipped MoolBoran font"
+  },
+  {
+   "name": "KhmerUI.ttf",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Shipped Windows Khmer font"
+  },
+  {
+   "name": "LaoUI.ttf",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Shipped Windows Lao font"
+  },
+  {
+   "name": "dokchamp.ttf",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Shipped DokChampa font file"
+  },
+  {
+   "name": "leelawad.ttf",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Shipped Leelawadee font file"
+  },
+  {
+   "name": "LeelawUI.ttf",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Shipped Leelawadee UI font"
+  },
+  {
+   "name": "angsana.ttc",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Shipped Angsana font collection"
+  },
+  {
+   "name": "browalia.ttc",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Shipped Browallia font collection"
+  },
+  {
+   "name": "cordia.ttc",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Shipped Cordia font collection"
+  },
+  {
+   "name": "upcdl.ttf",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Shipped DilleniaUPC font file"
+  },
+  {
+   "name": "upcel.ttf",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Shipped EucrosiaUPC font file"
+  },
+  {
+   "name": "upcfl.ttf",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Shipped FreesiaUPC font file"
+  },
+  {
+   "name": "upcil.ttf",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Shipped IrisUPC font file"
+  },
+  {
+   "name": "upcjl.ttf",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Shipped JasmineUPC font file"
+  },
+  {
+   "name": "upckl.ttf",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Shipped KodchiangUPC font file"
+  },
+  {
+   "name": "upcll.ttf",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Shipped LilyUPC font file"
+  },
+  {
+   "name": "ahronbd.ttf",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Shipped Aharoni font file"
+  },
+  {
+   "name": "david.ttf",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Shipped David font file"
+  },
+  {
+   "name": "frank.ttf",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Shipped FrankRuehl font file"
+  },
+  {
+   "name": "gisha.ttf",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Shipped Gisha font file"
+  },
+  {
+   "name": "lvnm.ttf",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Shipped Levenim font file"
+  },
+  {
+   "name": "mriam.ttf",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Shipped Miriam font file"
+  },
+  {
+   "name": "mriamc.ttf",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Shipped Miriam Fixed font"
+  },
+  {
+   "name": "nrkis.ttf",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Shipped Narkisim font file"
+  },
+  {
+   "name": "rod.ttf",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Shipped Rod font file"
+  },
+  {
+   "name": "aldhabi.ttf",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Shipped Aldhabi font file"
+  },
+  {
+   "name": "andlso.ttf",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Shipped Andalus font file"
+  },
+  {
+   "name": "arabtype.ttf",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Shipped Arabic Typesetting font"
+  },
+  {
+   "name": "majalla.ttf",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Shipped Sakkal Majalla font"
+  },
+  {
+   "name": "simpo.ttf",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Shipped Simplified Arabic font"
+  },
+  {
+   "name": "trado.ttf",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Shipped Traditional Arabic font"
+  },
+  {
+   "name": "UrdType.ttf",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Shipped Urdu Typesetting font"
+  },
+  {
+   "name": "nyala.ttf",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Shipped Nyala font file"
+  },
+  {
+   "name": "plantc.ttf",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Shipped Plantagenet Cherokee font"
+  },
+  {
+   "name": "mvboli.ttf",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Shipped MV Boli font"
+  },
+  {
+   "name": "mmrtext.ttf",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Shipped Myanmar Text font"
+  },
+  {
+   "name": "himalaya.ttf",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Shipped Microsoft Himalaya font"
+  },
+  {
+   "name": "ntailu.ttf",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Shipped New Tai Lue font"
+  },
+  {
+   "name": "phagspa.ttf",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Shipped PhagsPa font file"
+  },
+  {
+   "name": "taile.ttf",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Shipped Tai Le font"
+  },
+  {
+   "name": "msuighur.ttf",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Shipped Microsoft Uighur font"
+  },
+  {
+   "name": "msyi.ttf",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Shipped Windows font file"
+  },
+  {
+   "name": "monbaiti.ttf",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Shipped Windows font file"
+  },
+  {
+   "name": "batang.ttc",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Shipped Windows font file"
+  },
+  {
+   "name": "gulim.ttc",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Shipped Windows font file"
+  },
+  {
+   "name": "YuGothR.ttc",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Shipped Windows font file"
+  },
+  {
+   "name": "yumin.ttf",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Shipped Windows font file"
+  },
+  {
+   "name": "simsunb.ttf",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Shipped Windows font file"
+  },
+  {
+   "name": "SimsunExtG.ttf",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Shipped Windows font file"
+  },
+  {
+   "name": "simkai.ttf",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Shipped Windows font file"
+  },
+  {
+   "name": "simfang.ttf",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Shipped Windows font file"
+  },
+  {
+   "name": "Deng.ttf",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Shipped Windows font file"
+  },
+  {
+   "name": "kaiu.ttf",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Shipped Windows font file"
+  },
+  {
+   "name": "msjh.ttc",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Shipped Windows font file"
+  },
+  {
+   "name": "mingliu.ttc",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Shipped Windows font file"
+  },
+  {
+   "name": "mingliub.ttc",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Shipped Windows font file"
+  },
+  {
+   "name": "holomdl2.ttf",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Shipped Windows font file"
+  },
+  {
+   "name": "segoepr.ttf",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Shipped Windows font file"
+  },
+  {
+   "name": "segoesc.ttf",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Shipped Windows font file"
+  },
+  {
+   "name": "seguihis.ttf",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Shipped Windows font file"
+  },
+  {
+   "name": "SegUIVar.ttf",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Shipped Windows font file"
+  },
+  {
+   "name": "SitkaVF.ttf",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Shipped Windows font file"
+  },
+  {
+   "name": "BIZ-UDGothicR.ttc",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Shipped Windows font file"
+  },
+  {
+   "name": "BIZ-UDMinchoM.ttc",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Shipped Windows font file"
+  },
+  {
+   "name": "UDDigiKyokashoN-R.ttc",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Shipped Windows font file"
+  },
+  {
+   "name": "UDDigiKyokashoN-B.ttc",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Shipped Windows font file"
+  },
+  {
+   "name": "NotoSansHK-VF.ttf",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Recent font; filename unsourced"
+  },
+  {
+   "name": "NotoSerifHK-VF.ttf",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Recent font; filename unsourced"
+  },
+  {
+   "name": "NotoSansJP-VF.ttf",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Recent font; filename unsourced"
+  },
+  {
+   "name": "NotoSerifJP-VF.ttf",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Recent font; filename unsourced"
+  },
+  {
+   "name": "NotoSansKR-VF.ttf",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Recent font; filename unsourced"
+  },
+  {
+   "name": "NotoSerifKR-VF.ttf",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Recent font; filename unsourced"
+  },
+  {
+   "name": "NotoSansSC-VF.ttf",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Recent font; filename unsourced"
+  },
+  {
+   "name": "NotoSerifSC-VF.ttf",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Recent font; filename unsourced"
+  },
+  {
+   "name": "NotoSansTC-VF.ttf",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Recent font; filename unsourced"
+  },
+  {
+   "name": "NotoSerifTC-VF.ttf",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Recent font; filename unsourced"
+  },
+  {
+   "name": "SansSerifCollection.ttf",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "No source; memory only"
+  }
+ ]
+}

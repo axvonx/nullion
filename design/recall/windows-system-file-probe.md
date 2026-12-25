@@ -1,0 +1,275 @@
+# Head-recall probe: windows-system-file (Name a file that ships with Windows or MS-DOS (a core system file such as a DLL, EXE, driver, boot or config file))
+
+Head (58 probe answers with >= 1000 monthly Wikipedia views; probe written by claude-sonnet-5-5): 86% playable, bar 80%. All depths: 154 of 256 real probe answers are playable (60%); 100 only in the Inbox; 2 new ones added to the Inbox (0 more the judge was unsure of, not counted); 0 probe answers judged not members (out of scope or not real).
+
+## Misses by sub-kind
+- MS-DOS files: DOSSHELL.EXE, DOSX.EXE
+- boot files: BCD, bootmgfw.efi, bootstat.dat, memtest.exe, bootvid.dll, boot.sdi, winpeshl.exe, BOOTNXT
+- configuration and registry files: SAM, UsrClass.dat, networks, Amcache.hve, BBI, control.ini, msdos.ini
+- files the OS creates: MEMORY.DMP, System.evtx, Application.evtx, Security.evtx, WIN386.SWP, $Recycle.Bin, $UsnJrnl, iconcache.db, pagefile.sys.tmp, $Bitmap, $MFTMirr, $AttrDef, $UpCase, setuperr.log, setupact.log, WindowsUpdate.log, Minidump, ntuser.dat.LOG1, DRIVERS.CAB, BOOTSECT.BAK, bootsqm.dat, Prefetch files, WER report files
+- libraries, kernel and drivers: ntfs.sys, d3d9.dll, ntkrnlmp.exe, tcpip.sys, win32kfull.sys, ci.dll, storport.sys, ndis.sys, fltmgr.sys, clfs.sys, amsi.dll, wdfilter.sys, dxgkrnl.sys, win32u.dll
+- programs and built-in tools: sihost.exe, taskhostw.exe, fontdrvhost.exe, runtimebroker.exe, wmiprvse.exe, audiodg.exe, lsaiso.exe, smartscreen.exe
+- shipped assets: Bliss.bmp, tada.wav, chimes.wav, ding.wav, chord.wav, notify.wav, Windows Startup.wav, Windows Logon Sound.wav, Windows Error.wav, Windows Ding.wav, Azul.jpg, Ripple.wav, img0.jpg, vga.fon, cga40woa.fon, Clouds.bmp, Setup.bmp, Zapotec.bmp, Winnt.bmp, Arcade.bmp, The Microsoft Sound.wav, Windows Shutdown.wav, Windows XP Startup.wav, cursor.cur, aero_arrow.cur, tahomabd.ttf
+- system folders: Prefetch, drivers, Documents and Settings, SoftwareDistribution, DriverStore, Logs, CatRoot, Windows.old, Tasks, WindowsApps, Roaming, LocalLow, Sysnative, SysWOW64\drivers
+
+## Inbox only (rejected in play until promoted)
+- sihost.exe
+- taskhostw.exe
+- fontdrvhost.exe
+- runtimebroker.exe
+- wmiprvse.exe
+- audiodg.exe
+- lsaiso.exe
+- smartscreen.exe
+- ntfs.sys
+- d3d9.dll
+- ntkrnlmp.exe
+- tcpip.sys
+- win32kfull.sys
+- ci.dll
+- storport.sys
+- ndis.sys
+- fltmgr.sys
+- clfs.sys
+- amsi.dll
+- wdfilter.sys
+- dxgkrnl.sys
+- win32u.dll
+- BCD
+- bootmgfw.efi
+- bootstat.dat
+- memtest.exe
+- bootvid.dll
+- boot.sdi
+- winpeshl.exe
+- BOOTNXT
+- DOSSHELL.EXE
+- DOSX.EXE
+- SAM
+- UsrClass.dat
+- networks
+- Amcache.hve
+- BBI
+- control.ini
+- msdos.ini
+- MEMORY.DMP
+- System.evtx
+- Application.evtx
+- Security.evtx
+- WIN386.SWP
+- $Recycle.Bin
+- $UsnJrnl
+- iconcache.db
+- pagefile.sys.tmp
+- $Bitmap
+- $MFTMirr
+- $AttrDef
+- $UpCase
+- setuperr.log
+- setupact.log
+- WindowsUpdate.log
+- Minidump
+- ntuser.dat.LOG1
+- DRIVERS.CAB
+- BOOTSECT.BAK
+- bootsqm.dat
+- Prefetch
+- drivers
+- Documents and Settings
+- SoftwareDistribution
+- DriverStore
+- Logs
+- CatRoot
+- Windows.old
+- Tasks
+- WindowsApps
+- Roaming
+- LocalLow
+- Sysnative
+- SysWOW64\drivers
+- Bliss.bmp
+- tada.wav
+- chimes.wav
+- ding.wav
+- chord.wav
+- notify.wav
+- Windows Startup.wav
+- Windows Logon Sound.wav
+- Windows Error.wav
+- Windows Ding.wav
+- Azul.jpg
+- Ripple.wav
+- img0.jpg
+- vga.fon
+- cga40woa.fon
+- Clouds.bmp
+- Setup.bmp
+- Zapotec.bmp
+- Winnt.bmp
+- Arcade.bmp
+- The Microsoft Sound.wav
+- Windows Shutdown.wav
+- Windows XP Startup.wav
+- cursor.cur
+- aero_arrow.cur
+- tahomabd.ttf
+
+## Judged
+- Prefetch files (×1): **to the Inbox** as Prefetch files (leak): Windows itself creates .pf files in C:\Windows\Prefetch, so this names that OS-created set of files and the Prefetch folder.
+- WER report files (×1): **to the Inbox** as Report.wer (heisenbug): Windows Error Reporting, a built-in component, writes Report.wer files under ProgramData\Microsoft\Windows\WER.
+
+## Covered
+- explorer.exe
+- cmd.exe
+- notepad.exe
+- svchost.exe
+- taskmgr.exe
+- regedit.exe
+- lsass.exe
+- calc.exe
+- mspaint.exe
+- winlogon.exe
+- csrss.exe
+- powershell.exe
+- dxdiag.exe
+- services.exe
+- smss.exe
+- wininit.exe
+- msconfig.exe
+- mstsc.exe
+- wsl.exe
+- rundll32.exe
+- conhost.exe
+- dwm.exe
+- ctfmon.exe
+- mmc.exe
+- spoolsv.exe
+- msiexec.exe
+- werfault.exe
+- searchindexer.exe
+- kernel32.dll
+- ntdll.dll
+- ntoskrnl.exe
+- user32.dll
+- hal.dll
+- gdi32.dll
+- advapi32.dll
+- shell32.dll
+- msvcrt.dll
+- win32k.sys
+- comctl32.dll
+- ws2_32.dll
+- ole32.dll
+- crypt32.dll
+- desk.cpl
+- main.cpl
+- wininet.dll
+- bootmgr
+- NTLDR
+- IO.SYS
+- MSDOS.SYS
+- boot.ini
+- winload.exe
+- ntdetect.com
+- bootsect.dos
+- winresume.exe
+- bootsect.exe
+- winload.efi
+- ntbootdd.sys
+- COMMAND.COM
+- CONFIG.SYS
+- AUTOEXEC.BAT
+- HIMEM.SYS
+- EMM386.EXE
+- FORMAT.COM
+- CHKDSK.EXE
+- EDIT.COM
+- FDISK.EXE
+- SYS.COM
+- DEBUG.EXE
+- MEM.EXE
+- SCANDISK.EXE
+- DEFRAG.EXE
+- ANSI.SYS
+- SMARTDRV.EXE
+- MSD.EXE
+- QBASIC.EXE
+- DOSKEY.COM
+- MSCDEX.EXE
+- DBLSPACE.BIN
+- DRVSPACE.BIN
+- RAMDRIVE.SYS
+- SETVER.EXE
+- MODE.COM
+- MSAV.EXE
+- IBMBIO.COM
+- IBMDOS.COM
+- DISPLAY.SYS
+- COUNTRY.SYS
+- KEYB.COM
+- APPEND.EXE
+- GRAPHICS.COM
+- EXE2BIN.EXE
+- hosts
+- win.ini
+- system.ini
+- NTUSER.DAT
+- SYSTEM
+- SOFTWARE
+- SECURITY
+- DEFAULT
+- protocol
+- services
+- lmhosts
+- COMPONENTS
+- progman.ini
+- SYSTEM.DAT
+- USER.DAT
+- reg.ini
+- pagefile.sys
+- hiberfil.sys
+- Thumbs.db
+- desktop.ini
+- swapfile.sys
+- $MFT
+- setupapi.dev.log
+- $LogFile
+- $Boot
+- $Secure
+- $Volume
+- CBS.log
+- thumbcache_256.db
+- System32
+- Windows
+- Program Files
+- SysWOW64
+- WinSxS
+- AppData
+- Program Files (x86)
+- Users
+- Temp
+- ProgramData
+- System Volume Information
+- DOS
+- Fonts
+- config
+- Recovery
+- Startup
+- Boot
+- Installer
+- assembly
+- Microsoft.NET
+- inf
+- Desktop
+- arial.ttf
+- times.ttf
+- cour.ttf
+- segoeui.ttf
+- consola.ttf
+- comic.ttf
+- verdana.ttf
+- tahoma.ttf
+- calibri.ttf
+- symbol.ttf
+- wingding.ttf
+- Marlett

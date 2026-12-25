@@ -1,0 +1,1455 @@
+{
+ "educational-software": [
+  {
+   "name": "Duolingo",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Duolingo (Wikipedia Category:Duolingo (article titles))"
+  },
+  {
+   "name": "Khan Academy",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Khanmigo — Khan Academy (Wikipedia page: List of educational software (list entries))"
+  },
+  {
+   "name": "Scratch",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Scratch (programming language) (Wikipedia Category:Educational programming languages (article titles))"
+  },
+  {
+   "name": "The Oregon Trail",
+   "aliases": [
+    "Oregon Trail",
+    "The Oregon Trail 3rd Edition",
+    "The Oregon Trail 4th Edition",
+    "The Oregon Trail 5th Edition"
+   ],
+   "judge": "off-by-one",
+   "evidence": "The Oregon Trail (Wikipedia page: List of educational software (list entries))"
+  },
+  {
+   "name": "Mavis Beacon Teaches Typing",
+   "aliases": [
+    "Mavis Beacon"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Mavis Beacon Teaches Typing (Wikipedia page: List of educational software (list entries))"
+  },
+  {
+   "name": "Carmen Sandiego",
+   "aliases": [
+    "Where in the World Is Carmen Sandiego?"
+   ],
+   "judge": "npe",
+   "evidence": "Where is Carmen Sandiego? game series (Wikipedia page: List of educational software (list entries))"
+  },
+  {
+   "name": "Reader Rabbit",
+   "aliases": [
+    "Reid Bunny",
+    "Fætter Kanin",
+    "Robbie Konijn",
+    "Jussi Jänö",
+    "Lapin Malin",
+    "Billi Banni",
+    "Labbe Langøre",
+    "Królik Bystrzak",
+    "Coelho Sabido",
+    "El Conejo Lector",
+    "Kalle Kunskap",
+    "Reader Rabbit 2",
+    "Reader Rabbit 3"
+   ],
+   "judge": "npe",
+   "evidence": "Reader Rabbit titles (Wikipedia page: List of educational software (list entries))"
+  },
+  {
+   "name": "Number Munchers",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Number Munchers (Wikipedia page: List of educational software (list entries))"
+  },
+  {
+   "name": "Kid Pix",
+   "aliases": [
+    "KidPix"
+   ],
+   "judge": "npe",
+   "evidence": "KidPix (Wikipedia page: List of educational software (list entries))"
+  },
+  {
+   "name": "Anki",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Anki (Wikipedia page: List of educational software (list entries))"
+  },
+  {
+   "name": "Quizlet",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Quizlet (Wikipedia page: List of flashcard software (list entries))"
+  },
+  {
+   "name": "Code.org",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Code.org (Wikipedia Category:Educational programming languages (article titles))"
+  },
+  {
+   "name": "Logo",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Atari Logo (Wikipedia Category:Educational programming languages (article titles))"
+  },
+  {
+   "name": "Alice",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Alice (software) (Wikipedia Category:Educational programming languages (article titles))"
+  },
+  {
+   "name": "JumpStart",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "JumpStart titles (Wikipedia page: List of educational software (list entries))"
+  },
+  {
+   "name": "Zoombinis",
+   "aliases": [
+    "Zoombinis Logical Journey",
+    "The Logical Journey of the Zoombinis"
+   ],
+   "judge": "leak",
+   "evidence": "Zoombinis titles (Wikipedia page: List of educational software (list entries))"
+  },
+  {
+   "name": "Zoombinis Mountain Rescue",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Zoombinis Mountain Rescue (2001) (Wikipedia page: The Learning Company (list entries))"
+  },
+  {
+   "name": "Zoombinis Island Odyssey",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Zoombinis Island Odyssey (2002) (Wikipedia page: The Learning Company (list entries))"
+  },
+  {
+   "name": "Mario Teaches Typing",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Mario Teaches Typing (Wikipedia page: List of educational software (list entries))"
+  },
+  {
+   "name": "Memrise",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Memrise (Wikipedia page: List of educational software (list entries))"
+  },
+  {
+   "name": "SuperMemo",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "SuperMemo (Wikipedia page: List of educational software (list entries))"
+  },
+  {
+   "name": "Mnemosyne",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Mnemosyne (Wikipedia page: List of educational software (list entries))"
+  },
+  {
+   "name": "Synap",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Synap (Wikipedia page: List of educational software (list entries))"
+  },
+  {
+   "name": "Brainscape",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Brainscape (Wikipedia page: List of flashcard software (list entries))"
+  },
+  {
+   "name": "Cobocards",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Cobocards (Wikipedia page: List of flashcard software (list entries))"
+  },
+  {
+   "name": "Cram.com",
+   "aliases": [
+    "Cram"
+   ],
+   "judge": "race",
+   "evidence": "Cram (Wikipedia page: List of flashcard software (list entries))"
+  },
+  {
+   "name": "Tinycards",
+   "aliases": [
+    "Duolingo Tinycards"
+   ],
+   "judge": "race",
+   "evidence": "Duolingo Tinycards (Discontinued) (Wikipedia page: List of flashcard software (list entries))"
+  },
+  {
+   "name": "Fresh Memory",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Fresh Memory (Discontinued) (Wikipedia page: List of flashcard software (list entries))"
+  },
+  {
+   "name": "OpenCards",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "OpenCards (Wikipedia page: List of flashcard software (list entries))"
+  },
+  {
+   "name": "Pleco",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Pleco (Wikipedia page: List of flashcard software (list entries))"
+  },
+  {
+   "name": "Topgrade",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Topgrade (Wikipedia page: List of flashcard software (list entries))"
+  },
+  {
+   "name": "CodeCombat",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "CodeCombat (Wikipedia Category:Educational programming languages (article titles))"
+  },
+  {
+   "name": "CodeMonkey",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "CodeMonkey (software) (Wikipedia Category:Educational programming languages (article titles))"
+  },
+  {
+   "name": "CodinGame",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "CodinGame (Wikipedia Category:Educational programming languages (article titles))"
+  },
+  {
+   "name": "Codewars",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Codewars (Wikipedia page: List of educational software (list entries))"
+  },
+  {
+   "name": "Code Hero",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Code Hero (Wikipedia Category:Educational programming languages (article titles))"
+  },
+  {
+   "name": "Colobot",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Colobot (Wikipedia Category:Educational programming languages (article titles))"
+  },
+  {
+   "name": "ChipWits",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ChipWits (Wikipedia Category:Educational programming languages (article titles))"
+  },
+  {
+   "name": "Lightbot",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Lightbot (Wikipedia Category:Educational programming languages (article titles))"
+  },
+  {
+   "name": "Game Builder Garage",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Game Builder Garage (Wikipedia Category:Educational programming languages (article titles))"
+  },
+  {
+   "name": "Catrobat",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Catrobat (Wikipedia Category:Educational programming languages (article titles))"
+  },
+  {
+   "name": "AgentCubes",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "AgentCubes (Wikipedia Category:Educational programming languages (article titles))"
+  },
+  {
+   "name": "AgentSheets",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "AgentSheets (Wikipedia Category:Educational programming languages (article titles))"
+  },
+  {
+   "name": "Algoid",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Algoid (programming language) (Wikipedia Category:Educational programming languages (article titles))"
+  },
+  {
+   "name": "Artspeak",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Artspeak (Wikipedia Category:Educational programming languages (article titles))"
+  },
+  {
+   "name": "Atari Logo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Atari Logo (Wikipedia Category:Educational programming languages (article titles))"
+  },
+  {
+   "name": "MSWLogo",
+   "aliases": [
+    "FMSLogo"
+   ],
+   "judge": "race",
+   "evidence": "FMSLogo (Wikipedia Category:Educational programming languages (article titles))"
+  },
+  {
+   "name": "UCBLogo",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "UCBLogo (Wikipedia Category:Educational programming languages (article titles))"
+  },
+  {
+   "name": "BlueJ",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "BlueJ (Wikipedia Category:Educational programming languages (article titles))"
+  },
+  {
+   "name": "CESIL",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CESIL (Wikipedia Category:Educational programming languages (article titles))"
+  },
+  {
+   "name": "COMAL",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "COMAL (Wikipedia Category:Educational programming languages (article titles))"
+  },
+  {
+   "name": "Delta Drawing",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Delta Drawing (Wikipedia Category:Educational programming languages (article titles))"
+  },
+  {
+   "name": "Design By Numbers",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Design By Numbers (Wikipedia Category:Educational programming languages (article titles))"
+  },
+  {
+   "name": "EarSketch",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "EarSketch (Wikipedia Category:Educational programming languages (article titles))"
+  },
+  {
+   "name": "ELAN",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ELAN (programming language) (Wikipedia Category:Educational programming languages (article titles))"
+  },
+  {
+   "name": "Enchanting",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Enchanting (programming language) (Wikipedia Category:Educational programming languages (article titles))"
+  },
+  {
+   "name": "Etoys",
+   "aliases": [
+    "Squeak Etoys"
+   ],
+   "judge": "race",
+   "evidence": "Etoys (programming language) (Wikipedia Category:Educational programming languages (article titles))"
+  },
+  {
+   "name": "Ezhil",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ezhil (programming language) (Wikipedia Category:Educational programming languages (article titles))"
+  },
+  {
+   "name": "Flowgorithm",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Flowgorithm (Wikipedia Category:Educational programming languages (article titles))"
+  },
+  {
+   "name": "Greenfoot",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Greenfoot (Wikipedia Category:Educational programming languages (article titles))"
+  },
+  {
+   "name": "Hackety Hack",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Hackety Hack (Wikipedia Category:Educational programming languages (article titles))"
+  },
+  {
+   "name": "Hopscotch",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Hopscotch (programming language) (Wikipedia Category:Educational programming languages (article titles))"
+  },
+  {
+   "name": "JFLAP",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "JFLAP (Wikipedia Category:Educational programming languages (article titles))"
+  },
+  {
+   "name": "Karel",
+   "aliases": [
+    "Karel the Robot"
+   ],
+   "judge": "leak",
+   "evidence": "Karel (programming language) (Wikipedia Category:Educational programming languages (article titles))"
+  },
+  {
+   "name": "Kodu Game Lab",
+   "aliases": [
+    "Kodu"
+   ],
+   "judge": "race",
+   "evidence": "Kodu Game Lab (Wikipedia Category:Educational programming languages (article titles))"
+  },
+  {
+   "name": "Little Computer 3",
+   "aliases": [
+    "LC-3"
+   ],
+   "judge": "race",
+   "evidence": "Little Computer 3 (Wikipedia Category:Educational programming languages (article titles))"
+  },
+  {
+   "name": "Mama",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Mama (software) (Wikipedia Category:Educational programming languages (article titles))"
+  },
+  {
+   "name": "MicroWorlds",
+   "aliases": [
+    "MicroWorlds JR"
+   ],
+   "judge": "heisenbug",
+   "evidence": "MicroWorlds (Wikipedia Category:Educational programming languages (article titles))"
+  },
+  {
+   "name": "Microsoft Small Basic",
+   "aliases": [
+    "Small Basic"
+   ],
+   "judge": "leak",
+   "evidence": "Microsoft Small Basic (Wikipedia Category:Educational programming languages (article titles))"
+  },
+  {
+   "name": "NetLogo",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "NetLogo (Wikipedia Category:Educational programming languages (article titles))"
+  },
+  {
+   "name": "Open Roberta",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Open Roberta (Wikipedia Category:Educational programming languages (article titles))"
+  },
+  {
+   "name": "PSeInt",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "PSeInt (Wikipedia Category:Educational programming languages (article titles))"
+  },
+  {
+   "name": "Pencil Code",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Pencil Code (programming language) (Wikipedia Category:Educational programming languages (article titles))"
+  },
+  {
+   "name": "RUR-PLE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "RUR-PLE (Wikipedia Category:Educational programming languages (article titles))"
+  },
+  {
+   "name": "Rapira",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Rapira (Wikipedia Category:Educational programming languages (article titles))"
+  },
+  {
+   "name": "Raptor",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Raptor (programming language) (Wikipedia Category:Educational programming languages (article titles))"
+  },
+  {
+   "name": "Robic",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Robic (Wikipedia Category:Educational programming languages (article titles))"
+  },
+  {
+   "name": "Robot Odyssey",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Robot Odyssey (Wikipedia Category:Educational programming languages (article titles))"
+  },
+  {
+   "name": "Rocky's Boots",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Rocky's Boots (Wikipedia Category:Educational programming languages (article titles))"
+  },
+  {
+   "name": "ScratchJr",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "ScratchJr (Wikipedia Category:Educational programming languages (article titles))"
+  },
+  {
+   "name": "Sense",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Sense (programming) (Wikipedia Category:Educational programming languages (article titles))"
+  },
+  {
+   "name": "SiMPLE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SiMPLE (Wikipedia Category:Educational programming languages (article titles))"
+  },
+  {
+   "name": "Snap!",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "SNAP (programming language) (Wikipedia Category:Educational programming languages (article titles))"
+  },
+  {
+   "name": "Stagecast Creator",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Stagecast Creator (Wikipedia Category:Educational programming languages (article titles))"
+  },
+  {
+   "name": "StarLogo",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "StarLogo (Wikipedia Category:Educational programming languages (article titles))"
+  },
+  {
+   "name": "ToonTalk",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ToonTalk (Wikipedia Category:Educational programming languages (article titles))"
+  },
+  {
+   "name": "TurtleStitch",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Turtlestitch (Wikipedia Category:Educational programming languages (article titles))"
+  },
+  {
+   "name": "Tynker",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Tynker (Wikipedia Category:Educational programming languages (article titles))"
+  },
+  {
+   "name": "Visual Logic",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Visual Logic (Wikipedia Category:Educational programming languages (article titles))"
+  },
+  {
+   "name": "Actor-Lab",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Actor-Lab (Wikipedia Category:Pedagogic integrated development environments (article titles))"
+  },
+  {
+   "name": "Basic-256",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Basic-256 (Wikipedia Category:Pedagogic integrated development environments (article titles))"
+  },
+  {
+   "name": "Kojo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Kojo (learning environment) (Wikipedia Category:Pedagogic integrated development environments (article titles))"
+  },
+  {
+   "name": "Thonny",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Thonny (Wikipedia Category:Pedagogic integrated development environments (article titles))"
+  },
+  {
+   "name": "MIT App Inventor",
+   "aliases": [
+    "App Inventor"
+   ],
+   "judge": "leak",
+   "evidence": "MIT App Inventor (Wikipedia page: List of educational software (list entries))"
+  },
+  {
+   "name": "RoboMind",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "RoboMind (Wikipedia page: List of educational software (list entries))"
+  },
+  {
+   "name": "Swift Playgrounds",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Swift Playgrounds (Wikipedia page: List of educational software (list entries))"
+  },
+  {
+   "name": "Bodyworks Voyager",
+   "aliases": [
+    "Bodyworks Voyager - Mission in Anatomy"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Bodyworks Voyager - Mission in Anatomy (Wikipedia page: List of educational software (list entries))"
+  },
+  {
+   "name": "GeoGebra",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "GeoGebra (Wikipedia page: List of educational software (list entries))"
+  },
+  {
+   "name": "Kalzium",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Kalzium (Wikipedia page: List of educational software (list entries))"
+  },
+  {
+   "name": "PhET Interactive Simulations",
+   "aliases": [
+    "PhET"
+   ],
+   "judge": "leak",
+   "evidence": "PhET Interactive Simulations (Wikipedia page: List of educational software (list entries))"
+  },
+  {
+   "name": "Bobo Explores Light",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Bobo Explores Light (Wikipedia page: List of educational software (list entries))"
+  },
+  {
+   "name": "The ClueFinders",
+   "aliases": [
+    "ClueFinders",
+    "The ClueFinders 3rd Grade Adventures",
+    "The ClueFinders 4th Grade Adventures",
+    "The ClueFinders 5th Grade Adventures",
+    "The ClueFinders 6th Grade Adventures",
+    "The ClueFinders Math Adventures",
+    "The ClueFinders Reading Adventures",
+    "The ClueFinders Search and Solve Adventures"
+   ],
+   "judge": "race",
+   "evidence": "ClueFinders titles (Wikipedia page: List of educational software (list entries))"
+  },
+  {
+   "name": "Fun School",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Fun School titles (Wikipedia page: List of educational software (list entries))"
+  },
+  {
+   "name": "GCompris",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "GCompris — free software (GPL) (Wikipedia page: List of educational software (list entries))"
+  },
+  {
+   "name": "Kiwaka",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Kiwaka (Wikipedia page: List of educational software (list entries))"
+  },
+  {
+   "name": "Museum Madness",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Museum Madness (Wikipedia page: List of educational software (list entries))"
+  },
+  {
+   "name": "Ozzie series",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ozzie series (Wikipedia page: List of educational software (list entries))"
+  },
+  {
+   "name": "Tux Paint",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Tux Paint — free software (GPL) (Wikipedia page: List of educational software (list entries))"
+  },
+  {
+   "name": "Khanmigo",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Khanmigo — Khan Academy (Wikipedia page: List of educational software (list entries))"
+  },
+  {
+   "name": "CrypTool",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "CrypTool — illustrates cryptographic and cryptanalytic concepts (Wikipedia page: List of educational software (list entries))"
+  },
+  {
+   "name": "Swamp Gas Visits the United States of America",
+   "aliases": [
+    "Swamp Gas"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Swamp Gas Visits the United States of America — a game that teaches geography to children (Wikipedia page: List of educational software (list entries))"
+  },
+  {
+   "name": "SonoSim",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SonoSim (Wikipedia page: List of educational software (list entries))"
+  },
+  {
+   "name": "Lemonade Stand",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Lemonade Stand (Wikipedia page: List of educational software (list entries))"
+  },
+  {
+   "name": "Odell Lake",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Odell Lake (Wikipedia page: List of educational software (list entries))"
+  },
+  {
+   "name": "Spellevator",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Spellevator (Wikipedia page: List of educational software (list entries))"
+  },
+  {
+   "name": "Windfall: The Oil Crisis Game",
+   "aliases": [
+    "Windfall"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Windfall: The Oil Crisis Game (Wikipedia page: List of educational software (list entries))"
+  },
+  {
+   "name": "Word Munchers",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Word Munchers (Wikipedia page: List of educational software (list entries))"
+  },
+  {
+   "name": "ABCmouse",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "ABCmouse (Wikipedia page: List of educational software (list entries))"
+  },
+  {
+   "name": "DreamBox Learning",
+   "aliases": [
+    "DreamBox"
+   ],
+   "judge": "race",
+   "evidence": "DreamBox Learning (Wikipedia page: List of educational software (list entries))"
+  },
+  {
+   "name": "Mathletics",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Mathletics (Wikipedia page: List of educational software (list entries))"
+  },
+  {
+   "name": "Prodigy",
+   "aliases": [
+    "Prodigy Math",
+    "Prodigy Math Game"
+   ],
+   "judge": "leak",
+   "evidence": "Prodigy (video game) (Wikipedia page: List of educational software (list entries))"
+  },
+  {
+   "name": "Time4Learning",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Time4Learning (Wikipedia page: List of educational software (list entries))"
+  },
+  {
+   "name": "Accelerated Math",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Accelerated Math (Wikipedia page: List of educational software (list entries))"
+  },
+  {
+   "name": "Algebrator",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Algebrator (Wikipedia page: List of educational software (list entries))"
+  },
+  {
+   "name": "Compu-Math: Fractions",
+   "aliases": [
+    "Compu-Math"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Compu-Math: Fractions (Wikipedia page: List of educational software (list entries))"
+  },
+  {
+   "name": "Desmos",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Desmos (Wikipedia page: List of educational software (list entries))"
+  },
+  {
+   "name": "DrGeo",
+   "aliases": [
+    "Dr. Geo"
+   ],
+   "judge": "heisenbug",
+   "evidence": "DrGeo (Wikipedia page: List of educational software (list entries))"
+  },
+  {
+   "name": "The Geometer's Sketchpad",
+   "aliases": [
+    "Geometer's Sketchpad"
+   ],
+   "judge": "race",
+   "evidence": "The Geometer's Sketchpad (Wikipedia page: List of educational software (list entries))"
+  },
+  {
+   "name": "Maths Pathway",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Maths Pathway (Wikipedia page: List of educational software (list entries))"
+  },
+  {
+   "name": "Mathspace",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Mathspace (Wikipedia page: List of educational software (list entries))"
+  },
+  {
+   "name": "MathFacts in a Flash",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MathFacts in a Flash (Wikipedia page: List of educational software (list entries))"
+  },
+  {
+   "name": "Zearn",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Zearn (Wikipedia page: List of educational software (list entries))"
+  },
+  {
+   "name": "DragonBox",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "DragonBox (Wikipedia page: List of educational software (list entries))"
+  },
+  {
+   "name": "FASTT Math",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "FASTT Math (Wikipedia page: List of educational software (list entries))"
+  },
+  {
+   "name": "FutureU",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "FutureU (Wikipedia page: List of educational software (list entries))"
+  },
+  {
+   "name": "Tux, of Math Command",
+   "aliases": [
+    "TuxMath"
+   ],
+   "judge": "race",
+   "evidence": "Tux, of Math Command (Wikipedia page: List of educational software (list entries))"
+  },
+  {
+   "name": "EarMaster",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "EarMaster (Wikipedia page: List of educational software (list entries))"
+  },
+  {
+   "name": "Syntorial",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Syntorial (Wikipedia page: List of educational software (list entries))"
+  },
+  {
+   "name": "Yousician",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Yousician (Wikipedia page: List of educational software (list entries))"
+  },
+  {
+   "name": "Socrates Jones: Pro Philosopher",
+   "aliases": [
+    "Socrates Jones"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Socrates Jones: Pro Philosopher (Wikipedia page: List of educational software (list entries))"
+  },
+  {
+   "name": "iCivics",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "iCivics (Wikipedia page: List of educational software (list entries))"
+  },
+  {
+   "name": "Accelerated Reader",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Accelerated Reader (Wikipedia page: List of educational software (list entries))"
+  },
+  {
+   "name": "AutoTutor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "AutoTutor (Wikipedia page: List of educational software (list entries))"
+  },
+  {
+   "name": "Compu-Read",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Compu-Read (Wikipedia page: List of educational software (list entries))"
+  },
+  {
+   "name": "Hooked on Phonics",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Hooked on Phonics (Wikipedia page: List of educational software (list entries))"
+  },
+  {
+   "name": "MobyMax",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MobyMax (Wikipedia page: List of educational software (list entries))"
+  },
+  {
+   "name": "Newsela",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Newsela (Wikipedia page: List of educational software (list entries))"
+  },
+  {
+   "name": "READ 180",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "READ 180 (Wikipedia page: List of educational software (list entries))"
+  },
+  {
+   "name": "Reading Eggs",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Reading Eggs (Wikipedia page: List of educational software (list entries))"
+  },
+  {
+   "name": "Betty's Brain",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Betty's Brain (Wikipedia page: List of educational software (list entries))"
+  },
+  {
+   "name": "Science Sleuths",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Science Sleuths (Wikipedia page: List of educational software (list entries))"
+  },
+  {
+   "name": "Ratatype",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Ratatype (Wikipedia page: List of educational software (list entries))"
+  },
+  {
+   "name": "Touch Typist Typing Tutor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Touch Typist Typing Tutor (Wikipedia page: List of educational software (list entries))"
+  },
+  {
+   "name": "Tux Typing",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Tux Typing — free software (GPL) (Wikipedia page: List of educational software (list entries))"
+  },
+  {
+   "name": "Typequick",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Typequick (Wikipedia page: List of educational software (list entries))"
+  },
+  {
+   "name": "Carmen Sandiego's ThinkQuick Challenge",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Carmen Sandiego's ThinkQuick Challenge (1999) (Wikipedia page: The Learning Company (list entries))"
+  },
+  {
+   "name": "Where in the World is Carmen Sandiego? Treasures of Knowledge",
+   "aliases": [
+    "Carmen Sandiego: Treasures of Knowledge"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Where in the World is Carmen Sandiego? Treasures of Knowledge (2001) (Wikipedia page: The Learning Company (list entries))"
+  },
+  {
+   "name": "Carmen Sandiego Adventures in Math",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Carmen Sandiego Adventures in Math (2011–2012) (Wikipedia page: The Learning Company (list entries))"
+  },
+  {
+   "name": "Carmen Sandiego Returns",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Carmen Sandiego Returns (2015) (Wikipedia page: The Learning Company (list entries))"
+  },
+  {
+   "name": "Where in the USA Is Carmen Sandiego?",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Where In The USA Is Carmen Sandiego? (1991) (Wikipedia page: Carmen Sandiego (list entries))"
+  },
+  {
+   "name": "Where in Europe Is Carmen Sandiego?",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Where In Europe Is Carmen Sandiego? (1991) (Wikipedia page: Carmen Sandiego (list entries))"
+  },
+  {
+   "name": "Where in Time Is Carmen Sandiego?",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Where In Time Is Carmen Sandiego? (1991) (Wikipedia page: Carmen Sandiego (list entries))"
+  },
+  {
+   "name": "Where in America's Past Is Carmen Sandiego?",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Where In America's Past Is Carmen Sandiego? (1992) (Wikipedia page: Carmen Sandiego (list entries))"
+  },
+  {
+   "name": "Where in Space Is Carmen Sandiego?",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Where In Space Is Carmen Sandiego? (1993) (Wikipedia page: Carmen Sandiego (list entries))"
+  },
+  {
+   "name": "Fisher-Price Toddler",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Fisher-Price: Toddler (1999) (Wikipedia page: The Learning Company (list entries))"
+  },
+  {
+   "name": "Fisher-Price Preschool",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Fisher-Price: Preschool (1999) (Wikipedia page: The Learning Company (list entries))"
+  },
+  {
+   "name": "Fisher-Price Kindergarten",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Fisher-Price: Kindergarten (1999) (Wikipedia page: The Learning Company (list entries))"
+  },
+  {
+   "name": "Math Rabbit",
+   "aliases": [
+    "Reader Rabbit Math"
+   ],
+   "judge": "race",
+   "evidence": "Math Rabbit (1986; later titled Reader Rabbit Math) (Wikipedia page: The Learning Company (list entries))"
+  },
+  {
+   "name": "Writer Rabbit",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Writer Rabbit (1986) (Wikipedia page: The Learning Company (list entries))"
+  },
+  {
+   "name": "Interactive Math Journey",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Interactive Math Journey (1996) (Wikipedia page: The Learning Company (list entries))"
+  },
+  {
+   "name": "StarFlyers",
+   "aliases": [
+    "Royal Jewel Rescue",
+    "Alien Space Chase"
+   ],
+   "judge": "heisenbug",
+   "evidence": "StarFlyers series (Wikipedia page: The Learning Company (list entries))"
+  },
+  {
+   "name": "Super Seekers",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Super Seekers games (Wikipedia page: The Learning Company (list entries))"
+  },
+  {
+   "name": "Treasure Mountain!",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Treasure Mountain! (1990) (Wikipedia page: The Learning Company (list entries))"
+  },
+  {
+   "name": "Treasure MathStorm!",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Treasure MathStorm! (1992) (Wikipedia page: The Learning Company (list entries))"
+  },
+  {
+   "name": "Treasure Cove!",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Treasure Cove! (1992) (Wikipedia page: The Learning Company (list entries))"
+  },
+  {
+   "name": "Treasure Galaxy!",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Treasure Galaxy! (1994) (Wikipedia page: The Learning Company (list entries))"
+  },
+  {
+   "name": "Super Solvers",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Note: This game was originally released as a regular Super Solvers title. (Wikipedia page: The Learning Company (list entries))"
+  },
+  {
+   "name": "Midnight Rescue!",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Midnight Rescue! (later re-released as Super Solvers Reading and then Leap Ahead! 3rd Grade) (1989) (Wikipedia page: The Learning Company (list entries))"
+  },
+  {
+   "name": "OutNumbered!",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "OutNumbered! (later re-released as Leap Ahead! 3rd Grade) (1990) (Wikipedia page: The Learning Company (list entries))"
+  },
+  {
+   "name": "Challenge of the Ancient Empires!",
+   "aliases": [
+    "Ancient Empires"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Challenge of the Ancient Empires! (Ancient Empires) (1990) (Wikipedia page: The Learning Company (list entries))"
+  },
+  {
+   "name": "Spellbound!",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Spellbound! (later re-released as Leap Ahead! Spelling) (1991) (Wikipedia page: The Learning Company (list entries))"
+  },
+  {
+   "name": "Gizmos & Gadgets!",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Gizmos & Gadgets! (1993) (Wikipedia page: The Learning Company (list entries))"
+  },
+  {
+   "name": "Mission: T.H.I.N.K.",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Mission: T.H.I.N.K. (1997) (Wikipedia page: The Learning Company (list entries))"
+  },
+  {
+   "name": "The Yukon Trail",
+   "aliases": [
+    "Yukon Trail"
+   ],
+   "judge": "race",
+   "evidence": "The Yukon Trail (1994) (Wikipedia page: The Learning Company (list entries))"
+  },
+  {
+   "name": "Africa Trail",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Africa Trail (1995) (Wikipedia page: The Learning Company (list entries))"
+  },
+  {
+   "name": "Amazon Trail",
+   "aliases": [
+    "Amazon Trail 3rd Edition"
+   ],
+   "judge": "race",
+   "evidence": "Amazon Trail 3rd Edition (1998) (Wikipedia page: The Learning Company (list entries))"
+  },
+  {
+   "name": "Explore Yellowstone",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Explore Yellowstone (1997) (Wikipedia page: The Learning Company (list entries))"
+  },
+  {
+   "name": "SpongeBob SquarePants Typing",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "SpongeBob SquarePants Typing (2004) (Wikipedia page: The Learning Company (list entries))"
+  },
+  {
+   "name": "Operation Neptune",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Operation Neptune (1991) (Wikipedia page: The Learning Company (list entries))"
+  },
+  {
+   "name": "Time Riders in American History",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Time Riders in American History (Wikipedia page: The Learning Company (list entries))"
+  },
+  {
+   "name": "Math For The Real World",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Math For The Real World (Wikipedia page: The Learning Company (list entries))"
+  },
+  {
+   "name": "Gertrude's Secrets",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Gertrude's Secrets (1984) (Wikipedia page: The Learning Company (list entries))"
+  },
+  {
+   "name": "Gertrude's Puzzles",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Gertrude's Puzzles (1984) (Wikipedia page: The Learning Company (list entries))"
+  },
+  {
+   "name": "Think Quick!",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Carmen Sandiego's ThinkQuick Challenge (1999) (Wikipedia page: The Learning Company (list entries))"
+  },
+  {
+   "name": "Logic Quest 3D",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Logic Quest 3D (1996) (Wikipedia page: The Learning Company (list entries))"
+  },
+  {
+   "name": "Road Adventures USA",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Road Adventures USA (Wikipedia page: The Learning Company (list entries))"
+  },
+  {
+   "name": "Achieve!",
+   "aliases": [
+    "Achieve! Math & Science",
+    "Achieve! Phonics, Reading & Writing",
+    "Achieve! Writing & Language Arts"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Achieve! games (Wikipedia page: The Learning Company (list entries))"
+  },
+  {
+   "name": "Caillou's Magic Playhouse",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Caillou's Magic Playhouse (Wikipedia page: The Learning Company (list entries))"
+  },
+  {
+   "name": "Caillou's Four Seasons of Fun",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Caillou's Four Seasons of Fun (Wikipedia page: The Learning Company (list entries))"
+  },
+  {
+   "name": "Caillou's Party Fun and Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Caillou's Party Fun and Games (Wikipedia page: The Learning Company (list entries))"
+  },
+  {
+   "name": "Zoboomafoo Animal Alphabet",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Zoboomafoo Animal Alphabet (Wikipedia page: The Learning Company (list entries))"
+  },
+  {
+   "name": "Zoboomafoo Creature Quest",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Zoboomafoo Creature Quest (Wikipedia page: The Learning Company (list entries))"
+  },
+  {
+   "name": "Arthur: Ready to Race",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Arthur: Ready to Race (Wikipedia page: The Learning Company (list entries))"
+  },
+  {
+   "name": "Jay Jay the Jet Plane",
+   "aliases": [
+    "Jay Jay Earns his Wings",
+    "High-Flying Sky Circus",
+    "Sky Heroes to the Rescue"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Jay Jay the Jet Plane: Jay Jay Earns his Wings (Wikipedia page: The Learning Company (list entries))"
+  },
+  {
+   "name": "Cyberchase: Carnival Chaos",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Cyberchase: Carnival Chaos (Wikipedia page: The Learning Company (list entries))"
+  },
+  {
+   "name": "Cyberchase: Castleblanca Quest",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Cyberchase: Castleblanca Quest (Wikipedia page: The Learning Company (list entries))"
+  },
+  {
+   "name": "Liberty's Kids",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Liberty's Kids (Wikipedia page: The Learning Company (list entries))"
+  },
+  {
+   "name": "Arthur's Absolutely Fun Day!",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Arthur's Absolutely Fun Day! (2000) (Wikipedia page: The Learning Company (list entries))"
+  },
+  {
+   "name": "All-Star Typing",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "All-Star Typing (Wikipedia page: The Learning Company (list entries))"
+  },
+  {
+   "name": "The American Girls Premiere",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "The American Girls Premiere (Wikipedia page: The Learning Company (list entries))"
+  },
+  {
+   "name": "Read, Write & Type",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Read, Write & Type (Wikipedia page: The Learning Company (list entries))"
+  },
+  {
+   "name": "MetroGnomes' Music",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MetroGnomes' Music (Wikipedia page: The Learning Company (list entries))"
+  },
+  {
+   "name": "The Children's Writing & Publishing Center",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "The Children's Writing & Publishing Center (Wikipedia page: The Learning Company (list entries))"
+  },
+  {
+   "name": "Student Writing Center",
+   "aliases": [
+    "The Writing Center"
+   ],
+   "judge": "heisenbug",
+   "evidence": "The Writing Center (Wikipedia page: The Learning Company (list entries))"
+  },
+  {
+   "name": "Magic Spells",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Magic Spells (Wikipedia page: The Learning Company (list entries))"
+  },
+  {
+   "name": "Bumble Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Bumble Games (Wikipedia page: The Learning Company (list entries))"
+  },
+  {
+   "name": "Bumble Plot",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Bumble Plot (Wikipedia page: The Learning Company (list entries))"
+  },
+  {
+   "name": "Moptown Hotel",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Moptown Hotel (Wikipedia page: The Learning Company (list entries))"
+  },
+  {
+   "name": "Moptown Parade",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Moptown Parade (Wikipedia page: The Learning Company (list entries))"
+  },
+  {
+   "name": "Wordspinner",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wordspinner (Wikipedia page: The Learning Company (list entries))"
+  },
+  {
+   "name": "Juggles' Butterfly",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Juggles' Butterfly (Wikipedia page: The Learning Company (list entries))"
+  },
+  {
+   "name": "Juggles' Rainbow",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Juggles' Rainbow (Wikipedia page: The Learning Company (list entries))"
+  },
+  {
+   "name": "Juggles' House",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Juggles' House (Wikipedia page: The Learning Company (list entries))"
+  }
+ ],
+ "womm_candidates": [
+  "Zoombinis",
+  "Number Munchers",
+  "The Yukon Trail"
+ ],
+ "bitflip_candidates": [
+  "Odell Lake",
+  "Rocky's Boots",
+  "Moptown Parade"
+ ]
+}

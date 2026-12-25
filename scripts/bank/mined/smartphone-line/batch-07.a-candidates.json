@@ -1,0 +1,174 @@
+{
+ "smartphone-line": [
+  {
+   "name": "Huawei Ascend",
+   "aliases": [
+    "Ascend",
+    "Ascend G",
+    "Huawei G",
+    "Ascend W",
+    "Ascend GX",
+    "Ascend Y"
+   ],
+   "judge": "race",
+   "evidence": "Ascend (Wikipedia page: List of Huawei phones (list entries))"
+  },
+  {
+   "name": "Huawei Y",
+   "aliases": [
+    "Huawei Y series",
+    "Ascend Y series"
+   ],
+   "judge": "race",
+   "evidence": "Ascend Y series/Y series (Wikipedia page: List of Huawei phones (list entries))"
+  },
+  {
+   "name": "Huawei Mate",
+   "aliases": [
+    "Mate series",
+    "Ascend Mate"
+   ],
+   "judge": "leak",
+   "evidence": "Mate series (Wikipedia page: List of Huawei phones (list entries))"
+  },
+  {
+   "name": "Huawei P",
+   "aliases": [
+    "Huawei P series",
+    "Ascend P",
+    "Huawei Pura",
+    "Pura",
+    "Pura series",
+    "P Smart",
+    "Huawei P Smart"
+   ],
+   "judge": "leak",
+   "evidence": "Pura series (Wikipedia page: List of Huawei phones (list entries))"
+  },
+  {
+   "name": "Huawei Pocket",
+   "aliases": [
+    "Pocket series"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Pocket series (Wikipedia page: List of Huawei phones (list entries))"
+  },
+  {
+   "name": "Huawei Nova",
+   "aliases": [
+    "Nova series",
+    "Nova",
+    "Nova Y"
+   ],
+   "judge": "race",
+   "evidence": "Huawei G9 Plus (2016, the Chinese version of Huawei Nova Plus) (Wikipedia page: List of Huawei phones (list entries))"
+  },
+  {
+   "name": "Honor X",
+   "aliases": [
+    "Honor X series"
+   ],
+   "judge": "race",
+   "evidence": "unverified: no line names it; the filter cites Honor 3X (2013) (Wikipedia page: List of Huawei phones (list entries))"
+  },
+  {
+   "name": "Honor View",
+   "aliases": [
+    "Honor V",
+    "Honor V series"
+   ],
+   "judge": "race",
+   "evidence": "Honor View 10 (2017) (also called Honor V10 in China) (Wikipedia page: List of Huawei phones (list entries))"
+  },
+  {
+   "name": "Honor Play",
+   "aliases": [
+    "Honor Play series"
+   ],
+   "judge": "race",
+   "evidence": "Y6 Pro (also known as Enjoy 5 and Honor Play 5X) (Wikipedia page: List of Huawei phones (list entries))"
+  },
+  {
+   "name": "Honor Magic",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Honor Magic (2016) (Wikipedia page: List of Huawei phones (list entries))"
+  },
+  {
+   "name": "Huawei Enjoy",
+   "aliases": [
+    "Enjoy series"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Huawei GR3 (2016, Huawei Enjoy 5S in China) (Wikipedia page: List of Huawei phones (list entries))"
+  },
+  {
+   "name": "Maimang",
+   "aliases": [
+    "Huawei Maimang"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Huawei Mate 10 Lite [also known as Huawei Nova 2i or Huawei Maimang 6 or Honor 9i (in India)] (2017) (Wikipedia page: List of Huawei phones (list entries))"
+  },
+  {
+   "name": "Xiaomi Mi",
+   "aliases": [
+    "Mi series",
+    "Mi Note",
+    "Mi Max",
+    "Mi Play",
+    "Xiaomi T series",
+    "Mi A series",
+    "Mi CC"
+   ],
+   "judge": "npe",
+   "evidence": "Xiaomi T series (Wikipedia page: List of Xiaomi products (list entries))"
+  },
+  {
+   "name": "Xiaomi MIX",
+   "aliases": [
+    "Mi MIX",
+    "MIX series",
+    "MIX Fold"
+   ],
+   "judge": "race",
+   "evidence": "Xiaomi MIX series (Wikipedia page: List of Xiaomi products (list entries))"
+  },
+  {
+   "name": "Xiaomi Civi",
+   "aliases": [
+    "Civi"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Xiaomi 14 Civi (Wikipedia page: List of Xiaomi products (list entries))"
+  },
+  {
+   "name": "Redmi",
+   "aliases": [
+    "Redmi Note",
+    "Xiaomi Redmi"
+   ],
+   "judge": "npe",
+   "evidence": "Xiaomi 11iChina: Redmi Note 11 Pro (Wikipedia page: List of Xiaomi products (list entries))"
+  },
+  {
+   "name": "Poco",
+   "aliases": [
+    "Pocophone",
+    "Xiaomi Poco"
+   ],
+   "judge": "leak",
+   "evidence": "POCO brand (Wikipedia page: List of Xiaomi products (list entries))"
+  }
+ ],
+ "womm_candidates": [
+  "Poco",
+  "Xiaomi MIX",
+  "Huawei Mate"
+ ],
+ "bitflip_candidates": [
+  "Maimang",
+  "Xiaomi Civi",
+  "Huawei Enjoy"
+ ]
+}

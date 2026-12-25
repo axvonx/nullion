@@ -1,0 +1,50 @@
+{
+ "file-extension": [
+  {
+   "name": ".sra",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "PowerBuilder application source file",
+   "n": [
+    1
+   ]
+  },
+  {
+   "name": ".tmac",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "troff macro package source",
+   "n": [
+    2
+   ]
+  },
+  {
+   "name": ".vbhtml",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Razor VB code, HTML template",
+   "n": [
+    3
+   ]
+  },
+  {
+   "name": ".yaml-tmlanguage",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "editor grammar definition config file",
+   "n": [
+    5
+   ]
+  },
+  {
+   "name": ".xm",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Logos tweak source file",
+   "n": [
+    6
+   ]
+  }
+ ]
+}

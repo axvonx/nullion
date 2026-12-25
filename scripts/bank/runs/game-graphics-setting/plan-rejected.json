@@ -1,0 +1,135 @@
+{
+ "error": "filter pass failed: batch-00.b: haiku failed after 2 attempts: ValueError: drop 'noise': '932,933' is not a line number or an \"a-b\" range; batch-00.a: gemini failed after 2 attempts: ValueError: drop 'not-a-kind': '784,785' is not a line number or an \"a-b\" range",
+ "plan": {
+  "sparse": [
+   {
+    "repo": "godotengine/godot-docs",
+    "dir": "godot-docs",
+    "paths": [
+     "tutorials/3d",
+     "tutorials/rendering"
+    ]
+   }
+  ],
+  "heads": [
+   "shadows",
+   "shadow",
+   "occlusion",
+   "blur",
+   "aliasing",
+   "antialiasing",
+   "filtering",
+   "shading",
+   "reflections",
+   "illumination",
+   "scattering",
+   "mapping",
+   "sampling",
+   "scaling",
+   "quality",
+   "distance",
+   "detail",
+   "density",
+   "buffering",
+   "sync",
+   "tracing",
+   "aberration",
+   "grain",
+   "flare",
+   "bloom",
+   "fullscreen",
+   "correction"
+  ],
+  "trees": [
+   "src/godot-docs",
+   "src/quake2",
+   "src/quake",
+   "src/chocolate-doom"
+  ],
+  "listings": [
+   {
+    "repo": "godotengine/godot",
+    "path": "servers/rendering/renderer_rd/effects",
+    "type": "file"
+   },
+   {
+    "repo": "mrdoob/three.js",
+    "path": "examples/jsm/postprocessing",
+    "type": "file"
+   }
+  ],
+  "wiki": [
+   "Category:Anti-aliasing algorithms",
+   "Category:Video game graphics",
+   "Category:Global illumination algorithms",
+   "Category:3D rendering",
+   "Category:Photographic techniques",
+   "Category:Image defects"
+  ],
+  "wikilist": [
+   "Glossary of computer graphics",
+   "Glossary of video game terms",
+   "Video post-processing",
+   "Computer graphics lighting",
+   "Deep Learning Super Sampling",
+   "GPUOpen",
+   "Screen tearing"
+  ],
+  "context": [
+   "graphics",
+   "rendering",
+   "game",
+   "shader",
+   "GPU"
+  ],
+  "covers": {
+   "quality controls": [
+    "src/godot-docs",
+    "src/quake2",
+    "Glossary of computer graphics",
+    "Glossary of video game terms",
+    "Category:Video game graphics"
+   ],
+   "anti-aliasing and filtering": [
+    "Category:Anti-aliasing algorithms",
+    "src/godot-docs",
+    "Glossary of computer graphics"
+   ],
+   "lighting and shading techniques": [
+    "Category:Global illumination algorithms",
+    "Category:3D rendering",
+    "Computer graphics lighting",
+    "Glossary of computer graphics",
+    "src/godot-docs"
+   ],
+   "post-processing and camera effects": [
+    "Video post-processing",
+    "mrdoob/three.js/examples/jsm/postprocessing",
+    "godotengine/godot/servers/rendering/renderer_rd/effects",
+    "Category:Photographic techniques",
+    "Category:Image defects"
+   ],
+   "upscaling and frame generation": [
+    "Deep Learning Super Sampling",
+    "GPUOpen",
+    "godotengine/godot/servers/rendering/renderer_rd/effects",
+    "src/godot-docs"
+   ],
+   "frame pacing and latency": [
+    "Screen tearing",
+    "Glossary of video game terms",
+    "Glossary of computer graphics",
+    "GPUOpen",
+    "src/godot-docs"
+   ],
+   "display and view options": [
+    "Glossary of video game terms",
+    "Category:Video game graphics",
+    "src/quake2",
+    "src/quake",
+    "src/chocolate-doom",
+    "src/godot-docs"
+   ]
+  }
+ }
+}

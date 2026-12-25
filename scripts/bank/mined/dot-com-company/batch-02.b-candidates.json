@@ -1,0 +1,800 @@
+{
+ "dot-com-company": [
+  {
+   "name": "Google",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Google (Wikipedia page: List of search engines (list entries))"
+  },
+  {
+   "name": "eBay",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "EBay (Wikipedia Category:1998 initial public offerings (article titles))"
+  },
+  {
+   "name": "Yahoo",
+   "aliases": [
+    "Yahoo!"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Yahoo! Search (Wikipedia page: List of search engines (list entries))"
+  },
+  {
+   "name": "AOL",
+   "aliases": [
+    "America Online"
+   ],
+   "judge": "npe",
+   "evidence": "AOL (Wikipedia page: List of search engines (list entries))"
+  },
+  {
+   "name": "Netscape",
+   "aliases": [
+    "Netscape Communications"
+   ],
+   "judge": "npe",
+   "evidence": "Netscape (Wikipedia page: List of search engines (list entries))"
+  },
+  {
+   "name": "GeoCities",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "GeoCities (Wikipedia Category:1998 initial public offerings (article titles))"
+  },
+  {
+   "name": "AltaVista",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "AltaVista (acquired by Yahoo! in 2003, shut down in 2013) (Wikipedia page: List of search engines (list entries))"
+  },
+  {
+   "name": "Ask Jeeves",
+   "aliases": [
+    "Ask.com"
+   ],
+   "judge": "npe",
+   "evidence": "Ask.com (originally Ask Jeeves), shut down by IAC in 2026. (Wikipedia page: List of search engines (list entries))"
+  },
+  {
+   "name": "Lycos",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Lycos (Wikipedia Category:1996 initial public offerings (article titles))"
+  },
+  {
+   "name": "Excite",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Excite (Wikipedia page: List of search engines (list entries))"
+  },
+  {
+   "name": "Infoseek",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Infoseek (Wikipedia Category:1996 initial public offerings (article titles))"
+  },
+  {
+   "name": "E-Trade",
+   "aliases": [
+    "ETrade",
+    "E*Trade"
+   ],
+   "judge": "npe",
+   "evidence": "E-Trade (Wikipedia Category:1996 initial public offerings (article titles))"
+  },
+  {
+   "name": "Baidu",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Baidu (Wikipedia page: List of search engines (list entries))"
+  },
+  {
+   "name": "Yandex",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Yandex (Wikipedia page: List of search engines (list entries))"
+  },
+  {
+   "name": "Tencent",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Tencent Maps (Wikipedia page: List of search engines (list entries))"
+  },
+  {
+   "name": "Verisign",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Verisign (Wikipedia Category:1998 initial public offerings (article titles))"
+  },
+  {
+   "name": "DoubleClick",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "DoubleClick (Wikipedia Category:1998 initial public offerings (article titles))"
+  },
+  {
+   "name": "Broadcast.com",
+   "aliases": [
+    "AudioNet"
+   ],
+   "judge": "leak",
+   "evidence": "Broadcast.com (Wikipedia Category:1998 initial public offerings (article titles))"
+  },
+  {
+   "name": "CDNow",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "CDNow (Wikipedia Category:1998 initial public offerings (article titles))"
+  },
+  {
+   "name": "Cyberian Outpost",
+   "aliases": [
+    "Outpost.com"
+   ],
+   "judge": "race",
+   "evidence": "Cyberian Outpost (Wikipedia Category:1998 initial public offerings (article titles))"
+  },
+  {
+   "name": "theGlobe.com",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "TheGlobe.com (Wikipedia Category:1998 initial public offerings (article titles))"
+  },
+  {
+   "name": "InfoSpace",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "InfoSpace (Wikipedia Category:1998 initial public offerings (article titles))"
+  },
+  {
+   "name": "Inktomi",
+   "aliases": [
+    "Inktomi Corporation"
+   ],
+   "judge": "leak",
+   "evidence": "Inktomi (Wikipedia Category:1998 initial public offerings (article titles))"
+  },
+  {
+   "name": "Internet America",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Internet America (Wikipedia Category:1998 initial public offerings (article titles))"
+  },
+  {
+   "name": "AboveNet",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "AboveNet (Wikipedia Category:1998 initial public offerings (article titles))"
+  },
+  {
+   "name": "Digex",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Digex (Wikipedia Category:1996 initial public offerings (article titles))"
+  },
+  {
+   "name": "Open Market",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Open Market (Wikipedia Category:1996 initial public offerings (article titles))"
+  },
+  {
+   "name": "OpenText",
+   "aliases": [
+    "Open Text"
+   ],
+   "judge": "leak",
+   "evidence": "OpenText (Wikipedia Category:1996 initial public offerings (article titles))"
+  },
+  {
+   "name": "Check Point",
+   "aliases": [
+    "Check Point Software"
+   ],
+   "judge": "leak",
+   "evidence": "Check Point (Wikipedia Category:1996 initial public offerings (article titles))"
+  },
+  {
+   "name": "Daum",
+   "aliases": [
+    "Daum Communications"
+   ],
+   "judge": "race",
+   "evidence": "Daum (Wikipedia page: List of search engines (list entries))"
+  },
+  {
+   "name": "Naver",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Naver (Wikipedia page: List of search engines (list entries))"
+  },
+  {
+   "name": "Rambler",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Rambler (Wikipedia page: List of search engines (list entries))"
+  },
+  {
+   "name": "Rediff",
+   "aliases": [
+    "Rediff.com"
+   ],
+   "judge": "race",
+   "evidence": "Rediff (Wikipedia page: List of search engines (list entries))"
+  },
+  {
+   "name": "SAPO",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SAPO (Wikipedia page: List of search engines (list entries))"
+  },
+  {
+   "name": "search.ch",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Search.ch (Wikipedia page: List of search engines (list entries))"
+  },
+  {
+   "name": "Seznam",
+   "aliases": [
+    "Seznam.cz"
+   ],
+   "judge": "race",
+   "evidence": "Seznam (Wikipedia page: List of search engines (list entries))"
+  },
+  {
+   "name": "Walla!",
+   "aliases": [
+    "Walla"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Walla! (Wikipedia page: List of search engines (list entries))"
+  },
+  {
+   "name": "Yahoo Japan",
+   "aliases": [
+    "Yahoo! Japan"
+   ],
+   "judge": "leak",
+   "evidence": "Yahoo Japan (Wikipedia page: List of search engines (list entries))"
+  },
+  {
+   "name": "Business.com",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Business.com (Wikipedia page: List of search engines (list entries))"
+  },
+  {
+   "name": "GlobalSpec",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "GlobalSpec (Wikipedia page: List of search engines (list entries))"
+  },
+  {
+   "name": "CareerBuilder",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "CareerBuilder (US) (Wikipedia page: List of search engines (list entries))"
+  },
+  {
+   "name": "Craigslist",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Craigslist (by city) (Wikipedia page: List of search engines (list entries))"
+  },
+  {
+   "name": "JobStreet",
+   "aliases": [
+    "JobStreet.com"
+   ],
+   "judge": "race",
+   "evidence": "JobStreet.com (Southeast Asia, Japan, India) (Wikipedia page: List of search engines (list entries))"
+  },
+  {
+   "name": "Monster.com",
+   "aliases": [
+    "Monster",
+    "Monster Board"
+   ],
+   "judge": "npe",
+   "evidence": "Monster.com (US), (India) (Wikipedia page: List of search engines (list entries))"
+  },
+  {
+   "name": "Naukri.com",
+   "aliases": [
+    "Naukri"
+   ],
+   "judge": "race",
+   "evidence": "Naukri.com (India) (Wikipedia page: List of search engines (list entries))"
+  },
+  {
+   "name": "HotJobs",
+   "aliases": [
+    "HotJobs.com",
+    "Yahoo! HotJobs"
+   ],
+   "judge": "race",
+   "evidence": "Yahoo! HotJobs (Country-wise subdomains, International) (Wikipedia page: List of search engines (list entries))"
+  },
+  {
+   "name": "WebMD",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "WebMD (Wikipedia page: List of search engines (list entries))"
+  },
+  {
+   "name": "Whitepages",
+   "aliases": [
+    "WhitePages.com"
+   ],
+   "judge": "race",
+   "evidence": "Whitepages (Wikipedia page: List of search engines (list entries))"
+  },
+  {
+   "name": "ZoomInfo",
+   "aliases": [
+    "Eliyon"
+   ],
+   "judge": "leak",
+   "evidence": "ZoomInfo (Wikipedia page: List of search engines (list entries))"
+  },
+  {
+   "name": "Homestore",
+   "aliases": [
+    "Homestore.com",
+    "Realtor.com"
+   ],
+   "judge": "race",
+   "evidence": "Realtor.com (Wikipedia page: List of search engines (list entries))"
+  },
+  {
+   "name": "Rightmove",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Rightmove (Wikipedia page: List of search engines (list entries))"
+  },
+  {
+   "name": "MapQuest",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "MapQuest (Wikipedia page: List of search engines (list entries))"
+  },
+  {
+   "name": "Idealo",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Idealo (Wikipedia page: List of search engines (list entries))"
+  },
+  {
+   "name": "Kelkoo",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Kelkoo (Wikipedia page: List of search engines (list entries))"
+  },
+  {
+   "name": "mySimon",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "MySimon (Wikipedia page: List of search engines (list entries))"
+  },
+  {
+   "name": "PriceGrabber",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "PriceGrabber (Wikipedia page: List of search engines (list entries))"
+  },
+  {
+   "name": "PriceRunner",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "PriceRunner (Wikipedia page: List of search engines (list entries))"
+  },
+  {
+   "name": "Shopping.com",
+   "aliases": [
+    "DealTime"
+   ],
+   "judge": "race",
+   "evidence": "Shopping.com (Wikipedia page: List of search engines (list entries))"
+  },
+  {
+   "name": "Shopzilla",
+   "aliases": [
+    "BizRate",
+    "BizRate.com"
+   ],
+   "judge": "race",
+   "evidence": "Shopzilla (Wikipedia page: List of search engines (list entries))"
+  },
+  {
+   "name": "Copernic",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Copernic Desktop Search (Wikipedia page: List of search engines (list entries))"
+  },
+  {
+   "name": "Skyscanner",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Skyscanner (Wikipedia page: List of search engines (list entries))"
+  },
+  {
+   "name": "Gigablast",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Gigablast (Wikipedia page: List of search engines (list entries))"
+  },
+  {
+   "name": "Ixquick",
+   "aliases": [
+    "Startpage",
+    "Startpage.com"
+   ],
+   "judge": "race",
+   "evidence": "Startpage (Wikipedia page: List of search engines (list entries))"
+  },
+  {
+   "name": "Deja News",
+   "aliases": [
+    "DejaNews",
+    "Deja.com"
+   ],
+   "judge": "leak",
+   "evidence": "Google Groups (formerly Deja News) (Wikipedia page: List of search engines (list entries))"
+  },
+  {
+   "name": "iWon",
+   "aliases": [
+    "iWon.com"
+   ],
+   "judge": "race",
+   "evidence": "iWon (Wikipedia page: List of search engines (list entries))"
+  },
+  {
+   "name": "Teoma",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Teoma (Wikipedia page: List of search engines (list entries))"
+  },
+  {
+   "name": "Alexa Internet",
+   "aliases": [
+    "Alexa"
+   ],
+   "judge": "leak",
+   "evidence": "Alexa Internet (Wikipedia page: List of search engines (list entries))"
+  },
+  {
+   "name": "Ciao",
+   "aliases": [
+    "Ciao!",
+    "Ciao.com"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Ciao! (Wikipedia page: List of search engines (list entries))"
+  },
+  {
+   "name": "Mamma.com",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Mamma.com (Wikipedia page: List of search engines (list entries))"
+  },
+  {
+   "name": "Fast Search & Transfer",
+   "aliases": [
+    "FAST",
+    "AlltheWeb"
+   ],
+   "judge": "race",
+   "evidence": "AlltheWeb (acquired by Yahoo!) (Wikipedia page: List of search engines (list entries))"
+  },
+  {
+   "name": "Direct Hit",
+   "aliases": [
+    "Direct Hit Technologies"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Direct Hit Technologies (acquired by Ask Jeeves in January, 2000) (Wikipedia page: List of search engines (list entries))"
+  },
+  {
+   "name": "Jubii",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Jubii (Wikipedia page: List of search engines (list entries))"
+  },
+  {
+   "name": "KartOO",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Kartoo (Wikipedia page: List of search engines (list entries))"
+  },
+  {
+   "name": "Overture",
+   "aliases": [
+    "GoTo.com",
+    "Overture Services"
+   ],
+   "judge": "race",
+   "evidence": "Overture.com (formerly GoTo.com, now Yahoo! Search Marketing) (Wikipedia page: List of search engines (list entries))"
+  },
+  {
+   "name": "Singingfish",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Singingfish (acquired by AOL) (Wikipedia page: List of search engines (list entries))"
+  },
+  {
+   "name": "WiseNut",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "WiseNut (Wikipedia page: List of search engines (list entries))"
+  },
+  {
+   "name": "BlackPlanet",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "BlackPlanet (Wikipedia page: List of social networking services (list entries))"
+  },
+  {
+   "name": "Pyra Labs",
+   "aliases": [
+    "Blogger"
+   ],
+   "judge": "leak",
+   "evidence": "Blogger (Wikipedia page: List of social networking services (list entries))"
+  },
+  {
+   "name": "Care2",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Care2 (Wikipedia page: List of social networking services (list entries))"
+  },
+  {
+   "name": "Classmates.com",
+   "aliases": [
+    "Classmates"
+   ],
+   "judge": "leak",
+   "evidence": "Classmates.com (Wikipedia page: List of social networking services (list entries))"
+  },
+  {
+   "name": "Cyworld",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Cyworld (Wikipedia page: List of social networking services (list entries))"
+  },
+  {
+   "name": "DeviantArt",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "DeviantArt (Wikipedia page: List of social networking services (list entries))"
+  },
+  {
+   "name": "Experts Exchange",
+   "aliases": [
+    "Experts-Exchange"
+   ],
+   "judge": "leak",
+   "evidence": "Experts Exchange (Wikipedia page: List of social networking services (list entries))"
+  },
+  {
+   "name": "Fark",
+   "aliases": [
+    "Fark.com"
+   ],
+   "judge": "race",
+   "evidence": "Fark (Wikipedia page: List of social networking services (list entries))"
+  },
+  {
+   "name": "Fotki",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Fotki (Wikipedia page: List of social networking services (list entries))"
+  },
+  {
+   "name": "Habbo",
+   "aliases": [
+    "Habbo Hotel",
+    "Sulake"
+   ],
+   "judge": "leak",
+   "evidence": "Habbo (Wikipedia page: List of social networking services (list entries))"
+  },
+  {
+   "name": "HR.com",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "HR.com (Wikipedia page: List of social networking services (list entries))"
+  },
+  {
+   "name": "LiveJournal",
+   "aliases": [
+    "Danga Interactive"
+   ],
+   "judge": "leak",
+   "evidence": "LiveJournal (Wikipedia page: List of social networking services (list entries))"
+  },
+  {
+   "name": "mixi",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "mixi (Wikipedia page: List of social networking services (list entries))"
+  },
+  {
+   "name": "MouthShut.com",
+   "aliases": [
+    "MouthShut"
+   ],
+   "judge": "heisenbug",
+   "evidence": "MouthShut.com (Wikipedia page: List of social networking services (list entries))"
+  },
+  {
+   "name": "Newgrounds",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Newgrounds (Wikipedia page: List of social networking services (list entries))"
+  },
+  {
+   "name": "Open Diary",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Open Diary (Wikipedia page: List of social networking services (list entries))"
+  },
+  {
+   "name": "RateItAll",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "RateItAll (Wikipedia page: List of social networking services (list entries))"
+  },
+  {
+   "name": "Sina",
+   "aliases": [
+    "Sina.com",
+    "Sina Corporation"
+   ],
+   "judge": "leak",
+   "evidence": "Sina Weibo (Wikipedia page: List of social networking services (list entries))"
+  },
+  {
+   "name": "Four11",
+   "aliases": [
+    "RocketMail"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Four11 (Wikipedia page: List of mergers and acquisitions by Yahoo (list entries))"
+  },
+  {
+   "name": "Classic Games",
+   "aliases": [
+    "ClassicGames.com"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Classic Games (Wikipedia page: List of mergers and acquisitions by Yahoo (list entries))"
+  },
+  {
+   "name": "Sportasy",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Sportasy (Wikipedia page: List of mergers and acquisitions by Yahoo (list entries))"
+  },
+  {
+   "name": "Viaweb",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Viaweb (Wikipedia page: List of mergers and acquisitions by Yahoo (list entries))"
+  },
+  {
+   "name": "Webcal",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Webcal (Wikipedia page: List of mergers and acquisitions by Yahoo (list entries))"
+  },
+  {
+   "name": "Yoyodyne",
+   "aliases": [
+    "Yoyodyne Entertainment"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Yoyodyne (Wikipedia page: List of mergers and acquisitions by Yahoo (list entries))"
+  },
+  {
+   "name": "Encompass",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Encompass (Wikipedia page: List of mergers and acquisitions by Yahoo (list entries))"
+  },
+  {
+   "name": "Online Anywhere",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Online Anywhere (Wikipedia page: List of mergers and acquisitions by Yahoo (list entries))"
+  },
+  {
+   "name": "Arthas.com",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Arthas.com (Wikipedia page: List of mergers and acquisitions by Yahoo (list entries))"
+  },
+  {
+   "name": "MyQuest",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MyQuest (Wikipedia page: List of mergers and acquisitions by Yahoo (list entries))"
+  },
+  {
+   "name": "VivaSmart",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "VivaSmart (Wikipedia page: List of mergers and acquisitions by Yahoo (list entries))"
+  },
+  {
+   "name": "eGroups",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "eGroups (Wikipedia page: List of mergers and acquisitions by Yahoo (list entries))"
+  },
+  {
+   "name": "Sold.com.au",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Sold.com.au (Wikipedia page: List of mergers and acquisitions by Yahoo (list entries))"
+  },
+  {
+   "name": "LAUNCH Media",
+   "aliases": [
+    "Launch.com"
+   ],
+   "judge": "heisenbug",
+   "evidence": "LAUNCH Media (Wikipedia page: List of mergers and acquisitions by Yahoo (list entries))"
+  },
+  {
+   "name": "3721",
+   "aliases": [
+    "3721 Internet Assistant"
+   ],
+   "judge": "heisenbug",
+   "evidence": "3721 Internet Assistant (Wikipedia page: List of mergers and acquisitions by Yahoo (list entries))"
+  },
+  {
+   "name": "Musicmatch",
+   "aliases": [
+    "Musicmatch Jukebox"
+   ],
+   "judge": "race",
+   "evidence": "Musicmatch Jukebox (Wikipedia page: List of mergers and acquisitions by Yahoo (list entries))"
+  },
+  {
+   "name": "Dialpad",
+   "aliases": [
+    "Dialpad.com"
+   ],
+   "judge": "race",
+   "evidence": "Dialpad (Wikipedia page: List of mergers and acquisitions by Yahoo (list entries))"
+  },
+  {
+   "name": "Rivals.com",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Rivals.com (Wikipedia page: List of mergers and acquisitions by Yahoo (list entries))"
+  },
+  {
+   "name": "Maktoob",
+   "aliases": [
+    "Maktoob.com"
+   ],
+   "judge": "race",
+   "evidence": "Maktoob.com (Wikipedia page: List of mergers and acquisitions by Yahoo (list entries))"
+  }
+ ],
+ "womm_candidates": [
+  "AltaVista",
+  "GeoCities",
+  "Ask Jeeves"
+ ],
+ "bitflip_candidates": [
+  "Yoyodyne",
+  "Viaweb",
+  "theGlobe.com"
+ ]
+}

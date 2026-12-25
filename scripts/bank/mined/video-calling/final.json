@@ -1,0 +1,848 @@
+{
+ "video-calling": [
+  {
+   "name": "Zoom",
+   "aliases": [
+    "Zoom Cloud Meetings",
+    "Zoom Rooms",
+    "Zoom Communications",
+    "Zoom Meetings"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Skype",
+   "aliases": [
+    "Skype for Business",
+    "Lync",
+    "Microsoft Lync",
+    "Microsoft Teams",
+    "Teams",
+    "MS Teams"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "FaceTime",
+   "aliases": [
+    "Apple FaceTime"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Discord",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Google Meet",
+   "aliases": [
+    "Meet",
+    "GMeet"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Google Hangouts",
+   "aliases": [
+    "Hangouts"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Webex",
+   "aliases": [
+    "Cisco Webex",
+    "WebEx Meetings"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "TeamSpeak",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Google Duo",
+   "aliases": [
+    "Duo"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Google Voice",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Mumble",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Ventrilo",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Jitsi Meet",
+   "aliases": [
+    "Jitsi"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "GoTo Meeting",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "BlueJeans",
+   "aliases": [
+    "Blue Jeans Network",
+    "BlueJeans Meetings"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "BigBlueButton",
+   "aliases": [
+    "BBB"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Linphone",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Vonage",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Ekiga",
+   "aliases": [
+    "GnomeMeeting"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Jami",
+   "aliases": [
+    "GNU Ring",
+    "SFLphone"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Roger Wilco",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "magicJack",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Adobe Connect",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Alfaview",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "AnyMeeting",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Apache OpenMeetings",
+   "aliases": [
+    "OpenMeetings"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "BigMarker",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Blink",
+   "aliases": [
+    "Blink SIP client"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CoolTalk",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Dimdim",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "EchoLink",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Elluminate Live",
+   "aliases": [
+    "Elluminate"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Evercast",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Eyeball Chat",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Fluxer",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FreeConferenceCall.com",
+   "aliases": [
+    "FreeConferenceCall"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Galene",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "GameChat",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Gizmo5",
+   "aliases": [
+    "Gizmo Project",
+    "PhoneGaim"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "HCL Sametime",
+   "aliases": [
+    "IBM Sametime",
+    "Sametime",
+    "Lotus Sametime"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "HamSphere",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Highfive",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Hopin",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "IConnectHere",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "iMeet",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Libon",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Livestorm",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Lyceum",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Microsoft Office Live Meeting",
+   "aliases": [
+    "Live Meeting",
+    "Office Live Meeting",
+    "Microsoft Live Meeting"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Mikogo",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Nefsis",
+   "aliases": [
+    "Nefsis Professional"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Net2Phone",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Netviewer",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Nymgo",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "omNovia Web Conference",
+   "aliases": [
+    "omNovia",
+    "OmNovia Technologies"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ooVoo",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "PGPfone",
+   "aliases": [],
+   "judge": "heisenbug",
+   "pin": "bitflip"
+  },
+  {
+   "name": "Phoner",
+   "aliases": [
+    "PhonerLite"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PlaceWare",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Placetel",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "QuteCom",
+   "aliases": [
+    "WengoPhone",
+    "Wengo",
+    "OpenWengo"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Rounds",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Scopia",
+   "aliases": [
+    "Avaya Scopia"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SightSpeed",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "StarLeaf",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TeamTalk",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TokBox",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Truphone",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Twinkle",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "UppTalk",
+   "aliases": [
+    "Yuilop"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "VSee",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "VenueGen",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Vidyo",
+   "aliases": [
+    "VidyoDesktop"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Voxeet",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "vzRoom",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Waitroom",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Yahoo Voice",
+   "aliases": [
+    "Yahoo! Voice"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Yate",
+   "aliases": [
+    "Yate Client"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Keku",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "AT&T CallVantage",
+   "aliases": [
+    "CallVantage"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Freshtel",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Jaxtr",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Ooma",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "RingCentral",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Sipgate",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "TringMe",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Azar",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "CU-SeeMe",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Camfrog",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ConferenceXP",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Dialpad Meetings",
+   "aliases": [
+    "Dialpad",
+    "UberConference"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Doxy.me",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Fuze",
+   "aliases": [
+    "Fuze Meeting",
+    "Thinking Phone Networks"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Houseparty",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "MeBeam",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "NetMeeting",
+   "aliases": [
+    "Microsoft NetMeeting"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Paltalk",
+   "aliases": [
+    "PaltalkScene"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Tinychat",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Telio",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Lifesize",
+   "aliases": [
+    "LifeSize Desktop"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "AT&T Connect",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Genesys Meeting Center",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "InterCall Unified Meeting",
+   "aliases": [
+    "InterCall"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PowWow365",
+   "aliases": [
+    "PowWow"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TrueConf",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "VideoMost",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "WizIQ",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Yuuguu",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CoroCall",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "BBM Meetings",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "GoTo Connect",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "LoopUp",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mirial Softphone",
+   "aliases": [
+    "Mirial"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "RealPresence Desktop",
+   "aliases": [
+    "RealPresence Mobile",
+    "Polycom RealPresence"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "JioMeet",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Movi",
+   "aliases": [
+    "Tandberg Movi"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Grasshopper",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Onsight Connect",
+   "aliases": [
+    "Onsight",
+    "Librestream Onsight",
+    "Librestream"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Acrobits Softphone",
+   "aliases": [
+    "Acrobits"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Tango",
+   "aliases": [
+    "Tango Live"
+   ],
+   "judge": "race",
+   "confidence": "low"
+  },
+  {
+   "name": "BT Fusion",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "eVoice",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "OpenSky",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Messenger Rooms",
+   "aliases": [
+    "Facebook Messenger Rooms"
+   ],
+   "judge": "race",
+   "confidence": "low"
+  },
+  {
+   "name": "Nautilus",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Zfone",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "VXT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "ClearSea",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Zoiper",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MicroSIP",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "X-Lite",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Zello",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Whereby",
+   "aliases": [
+    "appear.in"
+   ],
+   "judge": "race"
+  }
+ ],
+ "_samename": {
+  "folded": {},
+  "joined": [],
+  "decisions": [
+   {
+    "a": "Google Meet",
+    "b": "Jitsi Meet",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google Meet",
+    "b": "GoTo Meeting",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Webex",
+    "b": "BBM Meetings",
+    "score": 0.7,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Microsoft Office Live Meeting",
+    "b": "NetMeeting",
+    "score": 0.92,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "AT&T CallVantage",
+    "b": "AT&T Connect",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "AT&T Connect",
+    "b": "GoTo Connect",
+    "score": 0.83,
+    "vetted": null,
+    "same": false
+   }
+  ]
+ },
+ "_context": {
+  "video-calling": [
+   "VoIP",
+   "video call",
+   "voice chat",
+   "voice call",
+   "video conferencing",
+   "softphone"
+  ]
+ }
+}

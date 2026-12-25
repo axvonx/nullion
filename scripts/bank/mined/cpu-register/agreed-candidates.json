@@ -1,0 +1,3492 @@
+{
+ "cpu-register": [
+  {
+   "name": "program counter",
+   "aliases": [
+    "instruction pointer",
+    "EIP",
+    "RIP",
+    "instruction address register"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "stack pointer",
+   "aliases": [
+    "ESP",
+    "RSP",
+    "stack register",
+    "user stack pointer",
+    "supervisor stack pointer",
+    "USP",
+    "SSP"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "accumulator",
+   "aliases": [
+    "accumulator register",
+    "A register"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "RAX",
+   "aliases": [
+    "EAX"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "instruction register",
+   "aliases": [
+    "current instruction register"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "status register",
+   "aliases": [
+    "flags register",
+    "EFLAGS",
+    "RFLAGS",
+    "FLAGS",
+    "program status word",
+    "PSW",
+    "processor status word",
+    "processor status register",
+    "condition code register",
+    "CCR",
+    "condition register",
+    "CPSR",
+    "NZCV",
+    "processor status"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "link register",
+   "aliases": [
+    "return address register"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "general-purpose register",
+   "aliases": [
+    "GPR",
+    "general register"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "frame pointer",
+   "aliases": [
+    "base pointer",
+    "EBP",
+    "RBP",
+    "stack base pointer"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "memory address register",
+   "aliases": [
+    "MAR"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "memory data register",
+   "aliases": [
+    "MDR",
+    "memory buffer register",
+    "MBR"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "index register",
+   "aliases": [
+    "source and index register",
+    "X register",
+    "Y register",
+    "index registers",
+    "IX register",
+    "IY register"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "RBX",
+   "aliases": [
+    "EBX"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "RCX",
+   "aliases": [
+    "ECX",
+    "count register",
+    "counter register"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "RDX",
+   "aliases": [
+    "EDX"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "RSI",
+   "aliases": [
+    "ESI",
+    "source index"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "RDI",
+   "aliases": [
+    "EDI",
+    "destination index"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "B register",
+   "aliases": [
+    "BC register",
+    "C register"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "DE register",
+   "aliases": [
+    "D register",
+    "E register"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "HL",
+   "aliases": [
+    "HL register",
+    "H register",
+    "L register"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "shadow register",
+   "aliases": [
+    "alternate register",
+    "banked register",
+    "shadow registers"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "data register",
+   "aliases": [
+    "data registers"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "address register",
+   "aliases": [
+    "address registers"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "floating-point register",
+   "aliases": [
+    "FPR",
+    "FP register"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "vector register",
+   "aliases": [
+    "XMM0",
+    "YMM0",
+    "ZMM0",
+    "XMM",
+    "SIMD register"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "constant register",
+   "aliases": [
+    "constant registers"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "zero register",
+   "aliases": [
+    "XZR",
+    "WZR"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "segment register",
+   "aliases": [
+    "segment selector register",
+    "segment registers"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "CS",
+   "aliases": [
+    "code segment register"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "DS",
+   "aliases": [
+    "data segment register"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "SS",
+   "aliases": [
+    "stack segment register"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "ES",
+   "aliases": [
+    "extra segment register"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "FS",
+   "aliases": [
+    "FS register",
+    "FS segment"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "GS",
+   "aliases": [
+    "GS register",
+    "GS segment"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "control register",
+   "aliases": [
+    "control/status register",
+    "CSR",
+    "control registers",
+    "control and status register"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "CR0",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "CR1",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CR2",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "CR3",
+   "aliases": [
+    "page directory base register",
+    "PDBR"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "CR4",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "CR8",
+   "aliases": [
+    "task priority register"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "XCR0",
+   "aliases": [
+    "extended control register"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "debug register",
+   "aliases": [
+    "DR0",
+    "DR1",
+    "DR2",
+    "DR3",
+    "debug address register",
+    "DR4",
+    "DR5"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "DR6",
+   "aliases": [
+    "debug status register"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DR7",
+   "aliases": [
+    "debug control register"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "test register",
+   "aliases": [
+    "TR6",
+    "TR7"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "interrupt vector register",
+   "aliases": [
+    "I register",
+    "interrupt vector base register"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "memory refresh register",
+   "aliases": [
+    "R register",
+    "refresh register",
+    "refresh counter"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "floating-point status register",
+   "aliases": [
+    "FPSCR",
+    "FPSR",
+    "FPU status word",
+    "floating point status"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "program counter",
+   "aliases": [
+    "instruction pointer",
+    "EIP",
+    "RIP"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "stack pointer",
+   "aliases": [
+    "ESP",
+    "RSP",
+    "SPL",
+    "R13",
+    "stack pointer register"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "accumulator",
+   "aliases": [
+    "accumulator register"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "RAX",
+   "aliases": [
+    "EAX"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "RBX",
+   "aliases": [
+    "EBX"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "RCX",
+   "aliases": [
+    "ECX"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "RDX",
+   "aliases": [
+    "EDX"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "RSI",
+   "aliases": [
+    "ESI",
+    "SIL",
+    "source index"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "RDI",
+   "aliases": [
+    "EDI",
+    "DIL",
+    "destination index"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "frame pointer",
+   "aliases": [
+    "base pointer",
+    "EBP",
+    "RBP",
+    "BPL"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "link register",
+   "aliases": [
+    "return address register",
+    "return address"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "status register",
+   "aliases": [
+    "flags register",
+    "EFLAGS",
+    "RFLAGS",
+    "CPSR",
+    "PSW",
+    "NZCV",
+    "CCR",
+    "processor status word",
+    "program status register",
+    "condition code register"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "SPSR",
+   "aliases": [
+    "saved program status register",
+    "SPSR_svc",
+    "SPSR_EL1",
+    "SPSR_EL2",
+    "SPSR_EL12"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "general-purpose register",
+   "aliases": [
+    "GPR",
+    "general register",
+    "integer register",
+    "R12",
+    "R15",
+    "assembler temporary",
+    "saved register",
+    "temporary register",
+    "argument register"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "zero register",
+   "aliases": [
+    "constant zero register",
+    "XZR",
+    "WZR",
+    "x0 register"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "global pointer",
+   "aliases": [
+    "global pointer register"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "thread pointer",
+   "aliases": [
+    "thread pointer register",
+    "TPIDR",
+    "TPIDR_EL1",
+    "TPIDR_EL0"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "HI/LO",
+   "aliases": [
+    "HI register",
+    "LO register",
+    "HI/LO register",
+    "HI and LO"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "vector register",
+   "aliases": [
+    "XMM0",
+    "YMM0",
+    "ZMM0",
+    "XMM",
+    "YMM",
+    "ZMM",
+    "SIMD register",
+    "XMM register"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "floating-point register",
+   "aliases": [
+    "FPU register",
+    "FP register",
+    "FPR"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "x87 stack register",
+   "aliases": [
+    "ST0",
+    "x87 register",
+    "ST(0)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "MMX register",
+   "aliases": [
+    "MM0"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "mask register",
+   "aliases": [
+    "opmask register",
+    "k0 register",
+    "k1 register"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "tile register",
+   "aliases": [
+    "TMM0",
+    "TMM"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "bound register",
+   "aliases": [
+    "BND0",
+    "bounds register",
+    "MPX bound register",
+    "BND"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "test register",
+   "aliases": [
+    "TR6",
+    "TR7"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "segment register",
+   "aliases": [
+    "SEGR6",
+    "SEGR7"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "CS",
+   "aliases": [
+    "code segment",
+    "code segment register"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "DS",
+   "aliases": [
+    "data segment register"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "ES",
+   "aliases": [
+    "extra segment",
+    "extra segment register"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "FS",
+   "aliases": [
+    "FS register"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "GS",
+   "aliases": [
+    "GS register"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "SS",
+   "aliases": [
+    "stack segment register",
+    "stack segment"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "CR0",
+   "aliases": [
+    "control register 0"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "CR2",
+   "aliases": [
+    "control register 2"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "CR3",
+   "aliases": [
+    "control register 3",
+    "page directory base register",
+    "PDBR"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "CR4",
+   "aliases": [
+    "control register 4"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "CR8",
+   "aliases": [
+    "control register 8"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "debug address register",
+   "aliases": [
+    "DR0",
+    "DR1",
+    "DR2",
+    "DR3",
+    "debug register"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "DR6",
+   "aliases": [
+    "debug status register"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DR7",
+   "aliases": [
+    "debug control register"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "graphics status register",
+   "aliases": [
+    "GSR"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "global level register",
+   "aliases": [
+    "GL register"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "version register",
+   "aliases": [
+    "VER register",
+    "VER"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "control and status register",
+   "aliases": [
+    "CSR",
+    "control register"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "ACTLR_EL1",
+   "aliases": [
+    "ACTLR",
+    "ACTLR_EL12",
+    "ACTLRALIAS_EL1",
+    "auxiliary control register"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ACTLRMASK_EL1",
+   "aliases": [
+    "ACTLRMASK_EL12",
+    "ACTLRMASK"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "AMAIR2_EL1",
+   "aliases": [
+    "AMAIR2",
+    "AMAIR2_EL2"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "BRBCR_EL1",
+   "aliases": [
+    "BRBCR",
+    "BRBCR_EL2",
+    "BRBCR_EL12"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "BRBFCR_EL1",
+   "aliases": [
+    "BRBFCR"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "BRBIDR0_EL1",
+   "aliases": [
+    "BRBIDR0"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "BRBINFINJ_EL1",
+   "aliases": [
+    "BRBINFINJ"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "BRBSRCINJ_EL1",
+   "aliases": [
+    "BRBSRCINJ"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "BRBTGTINJ_EL1",
+   "aliases": [
+    "BRBTGTINJ"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "BRBTS_EL1",
+   "aliases": [
+    "BRBTS"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CCSIDR_EL1",
+   "aliases": [
+    "CCSIDR",
+    "CCSIDR2_EL1",
+    "CCSIDR2"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CLIDR_EL1",
+   "aliases": [
+    "CLIDR"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CNTPOFF_EL2",
+   "aliases": [
+    "CNTPOFF"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CONTEXTIDR_EL1",
+   "aliases": [
+    "CONTEXTIDR",
+    "CONTEXTIDR_EL2",
+    "CONTEXTIDR_EL12"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CPACR_EL1",
+   "aliases": [
+    "CPACR",
+    "CPACR_EL12",
+    "CPACRALIAS_EL1"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CPACRMASK_EL1",
+   "aliases": [
+    "CPACRMASK",
+    "CPACRMASK_EL12"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CSSELR_EL1",
+   "aliases": [
+    "CSSELR"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CTR_EL0",
+   "aliases": [
+    "cache type register"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DACR32_EL2",
+   "aliases": [
+    "DACR",
+    "DACR32",
+    "domain access control register"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DCZID_EL0",
+   "aliases": [
+    "DCZID"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ERXGSR_EL1",
+   "aliases": [
+    "ERXGSR"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FAR_EL1",
+   "aliases": [
+    "fault address register",
+    "FAR_EL2",
+    "FAR_EL12"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FPCR",
+   "aliases": [
+    "floating-point control register"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FPMR",
+   "aliases": [
+    "floating-point mode register"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FPSR",
+   "aliases": [
+    "floating-point status register"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "GCSCR_EL1",
+   "aliases": [
+    "GCSCR",
+    "GCSCR_EL2",
+    "GCSCR_EL12",
+    "GCSCRE0_EL1"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "shadow stack pointer",
+   "aliases": [
+    "SSP",
+    "GCSPR",
+    "GCSPR_EL0",
+    "GCSPR_EL1",
+    "GCSPR_EL2",
+    "GCSPR_EL12"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "GMID_EL1",
+   "aliases": [
+    "GMID"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "HAFGRTR_EL2",
+   "aliases": [
+    "HAFGRTR"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "HCRX_EL2",
+   "aliases": [
+    "HCRX"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "HCR_EL2",
+   "aliases": [
+    "HCR",
+    "hypervisor configuration register"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "HDBSSBR_EL2",
+   "aliases": [
+    "HDBSSBR"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "HDBSSPROD_EL2",
+   "aliases": [
+    "HDBSSPROD"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "HDFGRTR_EL2",
+   "aliases": [
+    "HDFGRTR",
+    "HDFGRTR2_EL2"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "HDFGWTR_EL2",
+   "aliases": [
+    "HDFGWTR",
+    "HDFGWTR2_EL2"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "HFGITR_EL2",
+   "aliases": [
+    "HFGITR",
+    "HFGITR2_EL2"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "HFGRTR_EL2",
+   "aliases": [
+    "HFGRTR",
+    "HFGRTR2_EL2"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "HFGWTR_EL2",
+   "aliases": [
+    "HFGWTR",
+    "HFGWTR2_EL2"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "HPFAR_EL2",
+   "aliases": [
+    "HPFAR"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ICC_APR_EL1",
+   "aliases": [
+    "ICC_APR"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ICC_CR0_EL1",
+   "aliases": [
+    "ICC_CR0"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ICC_HPPIR_EL1",
+   "aliases": [
+    "ICC_HPPIR"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ICC_IAFFIDR_EL1",
+   "aliases": [
+    "ICC_IAFFIDR"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ICC_ICSR_EL1",
+   "aliases": [
+    "ICC_ICSR"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ICC_IDR0_EL1",
+   "aliases": [
+    "ICC_IDR0"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ICC_NMIAR1_EL1",
+   "aliases": [
+    "ICC_NMIAR1"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ICC_PCR_EL1",
+   "aliases": [
+    "ICC_PCR"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ICC_PPI_ACTIVER",
+   "aliases": [
+    "ICC_PPI_CACTIVER0_EL1",
+    "ICC_PPI_SACTIVER0_EL1",
+    "ICC_PPI_CACTIVER_EL1",
+    "ICC_PPI_CACTIVER1_EL1"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ICC_PPI_PENDR",
+   "aliases": [
+    "ICC_PPI_CPENDR0_EL1",
+    "ICC_PPI_SPENDR0_EL1",
+    "ICC_PPI_CPENDR_EL1",
+    "ICC_PPI_CPENDR1_EL1"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ICC_PPI_ENABLER",
+   "aliases": [
+    "ICC_PPI_ENABLER0_EL1",
+    "ICC_PPI_ENABLER1_EL1",
+    "ICC_PPI_ENABLER_EL1"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ICC_PPI_HMR",
+   "aliases": [
+    "ICC_PPI_HMR0_EL1",
+    "ICC_PPI_HMR1_EL1",
+    "ICC_PPI_HMR_EL1"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ICC_PPI_PRIORITYR",
+   "aliases": [
+    "ICC_PPI_PRIORITYR0_EL1",
+    "ICC_PPI_PRIORITYR_EL1",
+    "ICC_PPI_PRIORITYR15_EL1"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ICH_APR_EL2",
+   "aliases": [
+    "ICH_APR"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ICH_CONTEXTR_EL2",
+   "aliases": [
+    "ICH_CONTEXTR"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ICH_HCR_EL2",
+   "aliases": [
+    "ICH_HCR"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ICH_HFGITR_EL2",
+   "aliases": [
+    "ICH_HFGITR"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ICH_HFGRTR_EL2",
+   "aliases": [
+    "ICH_HFGRTR"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ICH_HFGWTR_EL2",
+   "aliases": [
+    "ICH_HFGWTR"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ICH_MISR_EL2",
+   "aliases": [
+    "ICH_MISR"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ICH_PPI_ACTIVER",
+   "aliases": [
+    "ICH_PPI_ACTIVER0_EL2",
+    "ICH_PPI_ACTIVER1_EL2",
+    "ICH_PPI_ACTIVER_EL2"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ICH_PPI_DVIR",
+   "aliases": [
+    "ICH_PPI_DVIR0_EL2",
+    "ICH_PPI_DVIR1_EL2",
+    "ICH_PPI_DVIR_EL2"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ICH_PPI_ENABLER",
+   "aliases": [
+    "ICH_PPI_ENABLER0_EL2",
+    "ICH_PPI_ENABLER1_EL2",
+    "ICH_PPI_ENABLER_EL2"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ICH_PPI_PENDR",
+   "aliases": [
+    "ICH_PPI_PENDR0_EL2",
+    "ICH_PPI_PENDR1_EL2",
+    "ICH_PPI_PENDR_EL2"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ICH_PPI_PRIORITYR",
+   "aliases": [
+    "ICH_PPI_PRIORITYR0_EL2",
+    "ICH_PPI_PRIORITYR_EL2",
+    "ICH_PPI_PRIORITYR15_EL2"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ICH_VCTLR_EL2",
+   "aliases": [
+    "ICH_VCTLR"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ICH_VMCR_EL2",
+   "aliases": [
+    "ICH_VMCR"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ICH_VTR_EL2",
+   "aliases": [
+    "ICH_VTR"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ID_AA64AFR0_EL1",
+   "aliases": [
+    "ID_AFR0_EL1",
+    "ID_AA64AFR1_EL1",
+    "ID_AA64AFR"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ID_AA64DFR0_EL1",
+   "aliases": [
+    "ID_DFR0_EL1",
+    "ID_AA64DFR1_EL1",
+    "ID_AA64DFR",
+    "ID_AA64DFR2_EL1"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ID_AA64FPFR0_EL1",
+   "aliases": [
+    "ID_AA64FPFR0"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ID_AA64ISAR0_EL1",
+   "aliases": [
+    "ID_ISAR0_EL1",
+    "ID_AA64ISAR1_EL1",
+    "ID_AA64ISAR",
+    "ID_AA64ISAR2_EL1",
+    "ID_AA64ISAR3_EL1"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ID_AA64MMFR0_EL1",
+   "aliases": [
+    "ID_MMFR0_EL1",
+    "ID_AA64MMFR1_EL1",
+    "ID_AA64MMFR",
+    "ID_AA64MMFR2_EL1",
+    "ID_AA64MMFR3_EL1",
+    "ID_AA64MMFR4_EL1"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ID_AA64PFR0_EL1",
+   "aliases": [
+    "ID_PFR0_EL1",
+    "ID_AA64PFR1_EL1",
+    "ID_AA64PFR",
+    "ID_AA64PFR2_EL1"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ID_AA64SMFR0_EL1",
+   "aliases": [
+    "ID_AA64SMFR0"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ID_AA64ZFR0_EL1",
+   "aliases": [
+    "ID_AA64ZFR0"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ISR_EL1",
+   "aliases": [
+    "interrupt status register"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LORC_EL1",
+   "aliases": [
+    "LORC"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LOREA_EL1",
+   "aliases": [
+    "LOREA"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LORID_EL1",
+   "aliases": [
+    "LORID"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LORN_EL1",
+   "aliases": [
+    "LORN"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LORSA_EL1",
+   "aliases": [
+    "LORSA"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MAIR2_EL1",
+   "aliases": [
+    "MAIR2",
+    "MAIR2_EL2"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MDCCINT_EL1",
+   "aliases": [
+    "MDCCINT"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MDCR_EL2",
+   "aliases": [
+    "MDCR"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MDSCR_EL1",
+   "aliases": [
+    "MDSCR"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MDSELR_EL1",
+   "aliases": [
+    "MDSELR"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MDSTEPOP_EL1",
+   "aliases": [
+    "MDSTEPOP"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MPAM1_EL1",
+   "aliases": [
+    "MPAM0_EL1",
+    "MPAM2_EL2",
+    "MPAM1_EL12"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MPAMHCR_EL2",
+   "aliases": [
+    "MPAMHCR"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MPAMIDR_EL1",
+   "aliases": [
+    "MPAMIDR"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MPAMSM_EL1",
+   "aliases": [
+    "MPAMSM"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MPAMVPM0_EL2",
+   "aliases": [
+    "MPAMVPM",
+    "MPAMVPM7_EL2"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MPAMVPMV_EL2",
+   "aliases": [
+    "MPAMVPMV"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MVFR0_EL1",
+   "aliases": [
+    "MVFR0",
+    "MVFR1_EL1",
+    "MVFR2_EL1",
+    "MVFR"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "NVHCR_EL2",
+   "aliases": [
+    "NVHCR"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "OSDTRRX_EL1",
+   "aliases": [
+    "OSDTRRX"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "OSDTRTX_EL1",
+   "aliases": [
+    "OSDTRTX"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "OSECCR_EL1",
+   "aliases": [
+    "OSECCR"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "OSLAR_EL1",
+   "aliases": [
+    "OSLAR",
+    "OS lock access register"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PFAR_EL1",
+   "aliases": [
+    "PFAR",
+    "PFAR_EL12"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PIRE0_EL1",
+   "aliases": [
+    "PIRE0",
+    "PIRE0_EL2",
+    "PIRE0_EL12"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PIR_EL1",
+   "aliases": [
+    "PIR_EL2",
+    "PIR_EL12"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PMBIDR_EL1",
+   "aliases": [
+    "PMBIDR"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PMBLIMITR_EL1",
+   "aliases": [
+    "PMBLIMITR"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PMBMAR_EL1",
+   "aliases": [
+    "PMBMAR"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PMBPTR_EL1",
+   "aliases": [
+    "PMBPTR"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PMBSR_EL1",
+   "aliases": [
+    "PMBSR"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PMCCNTSVR_EL1",
+   "aliases": [
+    "PMCCNTSVR"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PMECR_EL1",
+   "aliases": [
+    "PMECR"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PMIAR_EL1",
+   "aliases": [
+    "PMIAR"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PMICFILTR_EL0",
+   "aliases": [
+    "PMICFILTR"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PMICNTR_EL0",
+   "aliases": [
+    "PMICNTR"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PMICNTSVR_EL1",
+   "aliases": [
+    "PMICNTSVR"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PMSCR_EL1",
+   "aliases": [
+    "PMSCR",
+    "PMSCR_EL2"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PMSDSFR_EL1",
+   "aliases": [
+    "PMSDSFR"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PMSELR_EL0",
+   "aliases": [
+    "PMSELR"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PMSEVFR_EL1",
+   "aliases": [
+    "PMSEVFR"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PMSFCR_EL1",
+   "aliases": [
+    "PMSFCR"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PMSICR_EL1",
+   "aliases": [
+    "PMSICR"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PMSIDR_EL1",
+   "aliases": [
+    "PMSIDR"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PMSIRR_EL1",
+   "aliases": [
+    "PMSIRR"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PMSLATFR_EL1",
+   "aliases": [
+    "PMSLATFR"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PMSNEVFR_EL1",
+   "aliases": [
+    "PMSNEVFR"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PMSSCR_EL1",
+   "aliases": [
+    "PMSSCR"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PMUACR_EL1",
+   "aliases": [
+    "PMUACR"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PMZR_EL0",
+   "aliases": [
+    "PMZR"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "POR_EL0",
+   "aliases": [
+    "POR_EL1",
+    "POR_EL2",
+    "POR_EL12",
+    "permission overlay register"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "RCWMASK_EL1",
+   "aliases": [
+    "RCWMASK"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "RCWSMASK_EL1",
+   "aliases": [
+    "RCWSMASK"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "S2PIR_EL2",
+   "aliases": [
+    "S2PIR"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "S2POR_EL1",
+   "aliases": [
+    "S2POR"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SCTLR2_EL1",
+   "aliases": [
+    "SCTLR2",
+    "SCTLR2_EL12",
+    "SCTLR2ALIAS_EL1"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SCTLR2MASK_EL1",
+   "aliases": [
+    "SCTLR2MASK",
+    "SCTLR2MASK_EL12"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SCTLR_EL1",
+   "aliases": [
+    "SCTLR",
+    "SCTLR_EL2",
+    "SCTLR_EL12",
+    "SCTLRALIAS_EL1",
+    "system control register"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SCTLRMASK_EL1",
+   "aliases": [
+    "SCTLRMASK",
+    "SCTLRMASK_EL12"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SCXTNUM_EL1",
+   "aliases": [
+    "SCXTNUM"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SMCR_EL1",
+   "aliases": [
+    "SMCR",
+    "SMCR_EL2",
+    "SMCR_EL12"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SMIDR_EL1",
+   "aliases": [
+    "SMIDR"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SMPRIMAP_EL2",
+   "aliases": [
+    "SMPRIMAP"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SMPRI_EL1",
+   "aliases": [
+    "SMPRI"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SPMACCESSR_EL1",
+   "aliases": [
+    "SPMACCESSR",
+    "SPMACCESSR_EL12"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SPMCFGR_EL1",
+   "aliases": [
+    "SPMCFGR"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SPMCNTENSET_EL0",
+   "aliases": [
+    "SPMCNTENCLR_EL0",
+    "SPMCNTEN",
+    "SPMCNTENSET"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SPMCR_EL0",
+   "aliases": [
+    "SPMCR"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SPMDEVAFF_EL1",
+   "aliases": [
+    "SPMDEVAFF"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SPMDEVARCH_EL1",
+   "aliases": [
+    "SPMDEVARCH"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SPMIIDR_EL1",
+   "aliases": [
+    "SPMIIDR"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SPMINTENSET_EL1",
+   "aliases": [
+    "SPMINTENCLR_EL1",
+    "SPMINTEN",
+    "SPMINTENSET"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SPMOVSSET_EL0",
+   "aliases": [
+    "SPMOVSCLR_EL0",
+    "SPMOVS",
+    "SPMOVSSET"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SPMSCR_EL1",
+   "aliases": [
+    "SPMSCR"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SPMSELR_EL0",
+   "aliases": [
+    "SPMSELR"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SPMZR_EL0",
+   "aliases": [
+    "SPMZR"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SVCR",
+   "aliases": [
+    "streaming vector control register"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TCR2_EL1",
+   "aliases": [
+    "TCR2",
+    "TCR2_EL2",
+    "TCR2_EL12",
+    "TCR2ALIAS_EL1"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TCR2MASK_EL1",
+   "aliases": [
+    "TCR2MASK",
+    "TCR2MASK_EL12"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TCR_EL1",
+   "aliases": [
+    "TCR",
+    "TCR_EL2",
+    "TCR_EL12",
+    "TCRALIAS_EL1",
+    "translation control register"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TCRMASK_EL1",
+   "aliases": [
+    "TCRMASK",
+    "TCRMASK_EL12"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TRBBASER_EL1",
+   "aliases": [
+    "TRBBASER"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TRBIDR_EL1",
+   "aliases": [
+    "TRBIDR"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TRBLIMITR_EL1",
+   "aliases": [
+    "TRBLIMITR"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TRBMAR_EL1",
+   "aliases": [
+    "TRBMAR"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TRBMPAM_EL1",
+   "aliases": [
+    "TRBMPAM"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TRBPTR_EL1",
+   "aliases": [
+    "TRBPTR"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TRBSR_EL1",
+   "aliases": [
+    "TRBSR"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TRBTRG_EL1",
+   "aliases": [
+    "TRBTRG"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TRCITECR_EL1",
+   "aliases": [
+    "TRCITECR",
+    "TRCITECR_EL12"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TRFCR_EL1",
+   "aliases": [
+    "TRFCR",
+    "TRFCR_EL2",
+    "TRFCR_EL12"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TTBR0_EL1",
+   "aliases": [
+    "TTBR0",
+    "TTBR1",
+    "TTBR1_EL1",
+    "TTBR",
+    "translation table base register"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "VNCR_EL2",
+   "aliases": [
+    "VNCR"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "VTCR_EL2",
+   "aliases": [
+    "VTCR"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ZCR_EL1",
+   "aliases": [
+    "ZCR",
+    "ZCR_EL2",
+    "ZCR_EL12"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "cycle CSR",
+   "aliases": [
+    "cycleh",
+    "cycle counter",
+    "CYCLEH"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "hcounteren",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "hedeleg",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "henvcfg",
+   "aliases": [
+    "henvcfgh"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "hgatp",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "hgeie",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "hgeip",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "hideleg",
+   "aliases": [
+    "hidelegh"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "hie",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "hip",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "hpmcounter",
+   "aliases": [
+    "hpmcounter3",
+    "hpmcounter31",
+    "hardware performance counter",
+    "hpmcounterh"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "hstateen0",
+   "aliases": [
+    "hstateen0h",
+    "hstateen"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "hstatus",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "htimedelta",
+   "aliases": [
+    "htimedeltah"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "htinst",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "htval",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "hvictl",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "hvien",
+   "aliases": [
+    "hvienh"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "hvip",
+   "aliases": [
+    "hviph"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "hviprio1",
+   "aliases": [
+    "hviprio2",
+    "hviprio",
+    "hviprio1h",
+    "hviprio2h"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "instret",
+   "aliases": [
+    "instreth",
+    "instructions-retired counter"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "marchid",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "mcause",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "menvcfg",
+   "aliases": [
+    "menvcfgh"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "mepc",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "mhartid",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "mideleg",
+   "aliases": [
+    "midelegh"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "mie",
+   "aliases": [
+    "mieh"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "mimpid",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "mip",
+   "aliases": [
+    "miph"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "mireg",
+   "aliases": [
+    "mireg2",
+    "mireg3",
+    "mireg6"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "misa",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "miselect",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "mscratch",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "mseccfg",
+   "aliases": [
+    "mseccfgh"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "mstatus",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "mtopei",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "mtopi",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "mtval",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "mtvec",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "mvendorid",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "mvien",
+   "aliases": [
+    "mvienh"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "mvip",
+   "aliases": [
+    "mviph"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "pmpaddr0",
+   "aliases": [
+    "pmpaddr"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "pmpcfg0",
+   "aliases": [
+    "pmpcfg"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "satp",
+   "aliases": [
+    "vsatp",
+    "supervisor address translation and protection"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "scause",
+   "aliases": [
+    "vscause"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "scounteren",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "scountinhibit",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "scountovf",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "seed CSR",
+   "aliases": [
+    "entropy source register"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "senvcfg",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "sepc",
+   "aliases": [
+    "vsepc"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "sie",
+   "aliases": [
+    "sieh",
+    "vsie"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "sip",
+   "aliases": [
+    "siph",
+    "vsip"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "sireg",
+   "aliases": [
+    "sireg2",
+    "vsireg",
+    "sireg6"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "siselect",
+   "aliases": [
+    "vsiselect"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "srmcfg",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "sscratch",
+   "aliases": [
+    "vsscratch"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "sstateen0",
+   "aliases": [
+    "sstateen"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "sstatus",
+   "aliases": [
+    "vsstatus"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "stimecmp",
+   "aliases": [
+    "stimecmph",
+    "vstimecmp"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "stopei",
+   "aliases": [
+    "vstopei"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "stopi",
+   "aliases": [
+    "vstopi"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "stval",
+   "aliases": [
+    "vstval"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "stvec",
+   "aliases": [
+    "vstvec"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "time CSR",
+   "aliases": [
+    "timeh"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "vcsr",
+   "aliases": [
+    "vector control and status register"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "vector length register",
+   "aliases": [
+    "vl register"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "vlenb",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "vstart",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "vtype",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "vxrm",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "vxsat",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "RAX",
+   "aliases": [
+    "EAX"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "RBX",
+   "aliases": [
+    "EBX"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "RCX",
+   "aliases": [
+    "ECX"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "RDX",
+   "aliases": [
+    "EDX"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "RSI",
+   "aliases": [
+    "ESI",
+    "SIL",
+    "source index"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "RDI",
+   "aliases": [
+    "EDI",
+    "DIL",
+    "destination index"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "base pointer",
+   "aliases": [
+    "frame pointer",
+    "RBP",
+    "EBP",
+    "BPL"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "stack pointer",
+   "aliases": [
+    "RSP",
+    "ESP",
+    "SPL"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "program counter",
+   "aliases": [
+    "instruction pointer",
+    "RIP",
+    "EIP"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "general-purpose register",
+   "aliases": [
+    "R8D",
+    "R15",
+    "R31",
+    "GPR",
+    "windowed register"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "status register",
+   "aliases": [
+    "flags register",
+    "FLAGS",
+    "EFLAGS",
+    "RFLAGS",
+    "CPSR",
+    "PSR",
+    "PSTATE",
+    "CCR",
+    "condition code register",
+    "processor state register",
+    "integer condition codes",
+    "condition register",
+    "ICC"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "CR0",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "CR2",
+   "aliases": [
+    "page fault linear address register"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "CR3",
+   "aliases": [
+    "page directory base register",
+    "PDBR"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "CR4",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "CR8",
+   "aliases": [
+    "task priority register"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CS",
+   "aliases": [
+    "code segment",
+    "code segment register"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "DS",
+   "aliases": [
+    "data segment",
+    "data segment register"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "ES",
+   "aliases": [
+    "extra segment",
+    "extra segment register"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "FS",
+   "aliases": [
+    "FS register",
+    "FS segment",
+    "FS segment register"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "GS",
+   "aliases": [
+    "GS register",
+    "GS segment",
+    "GS segment register"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "SS",
+   "aliases": [
+    "stack segment",
+    "stack segment register"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "debug address register",
+   "aliases": [
+    "DR0",
+    "DR1",
+    "DR2",
+    "DR3",
+    "debug register"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "DR6",
+   "aliases": [
+    "debug status register",
+    "DR4"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DR7",
+   "aliases": [
+    "debug control register",
+    "DR5"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "x87 stack register",
+   "aliases": [
+    "ST0",
+    "ST(0)",
+    "FP0"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "x87 control word",
+   "aliases": [
+    "FPCW",
+    "FPU control word",
+    "floating-point control register",
+    "FPC"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "floating-point status register",
+   "aliases": [
+    "FPSW",
+    "FSR",
+    "x87 status word",
+    "FPU status word"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "MXCSR",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SPEFSCR",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "mask register",
+   "aliases": [
+    "opmask register"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "MMX register",
+   "aliases": [
+    "MM0"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "XMM0",
+   "aliases": [
+    "XMM",
+    "YMM0",
+    "ZMM0",
+    "vector register",
+    "SIMD register",
+    "XMM register"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "tile configuration register",
+   "aliases": [
+    "TILECFG",
+    "TMMCFG"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "shadow stack pointer",
+   "aliases": [
+    "SSP"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "floating-point register",
+   "aliases": [
+    "FPR"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "ancillary state register",
+   "aliases": [
+    "ASR",
+    "ASR1"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "coprocessor register",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "CANSAVE",
+   "aliases": [
+    "savable windows register"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CANRESTORE",
+   "aliases": [
+    "restorable windows register"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CLEANWIN",
+   "aliases": [
+    "clean windows register"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "OTHERWIN",
+   "aliases": [
+    "other windows register"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "WSTATE",
+   "aliases": [
+    "window state register"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "current window pointer",
+   "aliases": [
+    "CWP"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "window invalid mask",
+   "aliases": [
+    "WIM"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "global level register",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "processor interrupt level",
+   "aliases": [
+    "PIL"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "trap base register",
+   "aliases": [
+    "TBR",
+    "TBA",
+    "trap base address register",
+    "trap base address"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TICK",
+   "aliases": [
+    "tick register"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "trap level register",
+   "aliases": [
+    "trap level"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "trap next program counter",
+   "aliases": [
+    "TNPC"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "trap program counter",
+   "aliases": [
+    "TPC"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TSTATE",
+   "aliases": [
+    "trap state register"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "trap type register",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "version register",
+   "aliases": [
+    "VER"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Y register",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "count register",
+   "aliases": [
+    "CTR"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "link register",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "VRSAVE",
+   "aliases": [
+    "vector save register"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "XER",
+   "aliases": [
+    "fixed-point exception register"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "zero register",
+   "aliases": [
+    "XZR",
+    "WZR"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "program counter",
+   "aliases": [
+    "instruction pointer",
+    "PC register",
+    "EIP",
+    "RIP"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "stack pointer",
+   "aliases": [
+    "ESP",
+    "RSP",
+    "user stack pointer"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "RAX",
+   "aliases": [
+    "EAX",
+    "AX register",
+    "RAX register"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "frame pointer",
+   "aliases": [
+    "base pointer",
+    "EBP",
+    "RBP"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "status register",
+   "aliases": [
+    "flags register",
+    "EFLAGS",
+    "RFLAGS",
+    "FLAGS register",
+    "CPSR",
+    "processor status word",
+    "FLAGS"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "general-purpose register",
+   "aliases": [
+    "general register",
+    "global register",
+    "scratch register",
+    "argument register",
+    "return register",
+    "GPR",
+    "GP register"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "link register",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "data register",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "address register",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "segment register",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "control register",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "floating-point register",
+   "aliases": [
+    "FP register",
+    "FPU register"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "vector register",
+   "aliases": [
+    "SIMD register",
+    "YMM register",
+    "XMM register",
+    "NEON register",
+    "SVE register",
+    "SVE Z register",
+    "Z register"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "debug register",
+   "aliases": [
+    "breakpoint register",
+    "watchpoint register",
+    "DB register",
+    "debugging register"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "zero register",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "base register",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "limit register",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "global pointer",
+   "aliases": [
+    "gp register"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "thread pointer",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "system register",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "special-purpose register",
+   "aliases": [
+    "special register"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "mask register",
+   "aliases": [
+    "opmask register"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "time-stamp counter",
+   "aliases": [
+    "TSC"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "pointer register",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "shadow stack pointer",
+   "aliases": [
+    "SSP"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "count register",
+   "aliases": [
+    "CTR register"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "ZA register",
+   "aliases": [
+    "ZA array",
+    "ZA storage"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "general-purpose register",
+   "aliases": [
+    "GPR",
+    "integer register",
+    "argument register",
+    "scratch register",
+    "callee-saved register",
+    "caller-saved register",
+    "preserved register",
+    "GPR register"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "program counter",
+   "aliases": [
+    "instruction pointer",
+    "EIP",
+    "RIP",
+    "instruction_pointer",
+    "IP register"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "stack pointer",
+   "aliases": [
+    "user stack pointer",
+    "stack register",
+    "RSP",
+    "ESP"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "frame pointer",
+   "aliases": [
+    "base pointer",
+    "stack frame pointer",
+    "RBP",
+    "EBP"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "link register",
+   "aliases": [
+    "return address register",
+    "ra register"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "status register",
+   "aliases": [
+    "condition code register",
+    "flags register",
+    "FLAGS",
+    "EFLAGS",
+    "RFLAGS",
+    "CCR"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "control register",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "CR3",
+   "aliases": [
+    "CR3 register"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "GS",
+   "aliases": [
+    "GS register"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "segment register",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "system register",
+   "aliases": [
+    "special register",
+    "special-purpose register"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "system control register",
+   "aliases": [
+    "SCTLR",
+    "SCTLR_EL1"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "thread pointer",
+   "aliases": [
+    "thread register"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "index register",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "count register",
+   "aliases": [
+    "counter register",
+    "CTR"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "data register",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "address register",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "base register",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "shadow stack pointer",
+   "aliases": [
+    "SSP"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "vector register",
+   "aliases": [
+    "XMM register",
+    "XMM0",
+    "YMM0",
+    "ZMM0",
+    "SSE register",
+    "V register"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "floating-point register",
+   "aliases": [
+    "FPU register",
+    "single-precision register"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "mask register",
+   "aliases": [
+    "predicate register",
+    "SVE predicate register"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "MMX register",
+   "aliases": [
+    "MM0"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "x87 register",
+   "aliases": [
+    "x87 stack register",
+    "ST0"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "tile register",
+   "aliases": [
+    "TMM0"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "global pointer",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "CPU ID register",
+   "aliases": [
+    "ID register",
+    "architected ID register",
+    "feature register"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "MPIDR",
+   "aliases": [
+    "MPIDR_EL1",
+    "MPIDR register"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FSCR",
+   "aliases": [
+    "Facility Status and Control Register",
+    "FSCR register"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FPCR",
+   "aliases": [
+    "floating-point control register",
+    "FPCR register"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Z register",
+   "aliases": [],
+   "judge": "heisenbug"
+  }
+ ]
+}

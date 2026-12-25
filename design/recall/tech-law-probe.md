@@ -1,0 +1,114 @@
+# Head-recall probe: tech-law (Name a piece of legislation about computers or the internet)
+
+Head (27 probe answers with >= 1000 monthly Wikipedia views; probe written by claude-sonnet-5-5): 89% playable, bar 80%. All depths: 73 of 99 real probe answers are playable (74%); 0 only in the Inbox; 26 new ones added to the Inbox (0 more the judge was unsure of, not counted); 0 probe answers judged not members (out of scope or not real).
+
+## Misses by sub-kind
+- Bills: American Privacy Rights Act, SB 1047, Lawful Access to Encrypted Data Act, Cybersecurity Act of 2012, Algorithmic Accountability Act, Online Harms Act, Save the Internet Act, Open App Markets Act, STOP CSAM Act, American Innovation and Choice Online Act, Consumer Privacy Protection Act
+- Directives: Law Enforcement Directive, Directive on Attacks Against Information Systems, Enforcement Directive
+- Regulations: UK GDPR, FCC Open Internet Order, PIPL, Terrorist Content Online Regulation, Free Flow of Non-Personal Data Regulation, ePrivacy Regulation, Cybersecurity Law of China, Platform-to-Business Regulation, Data Security Law of China
+- Statutes and acts: Telecommunications Act of 1996, FISA, NetzDG
+
+## Inbox only (rejected in play until promoted)
+
+## Judged
+- Telecommunications Act of 1996 (×1): **to the Inbox** as Telecommunications Act of 1996 (npe): US statute covering telecom and internet services, including Section 230.
+- FISA (×1): **to the Inbox** as Foreign Intelligence Surveillance Act (npe): US statute governing electronic surveillance.
+- NetzDG (×1): **to the Inbox** as NetzDG (race): German Network Enforcement Act regulating social media content.
+- UK GDPR (×1): **to the Inbox** as UK GDPR (npe): The UK's retained version of the data protection regulation.
+- FCC Open Internet Order (×1): **to the Inbox** as FCC Open Internet Order (race): Binding FCC net neutrality rules, named as a regulation in the scope.
+- PIPL (×1): **to the Inbox** as Personal Information Protection Law (leak): China's comprehensive personal data statute.
+- Terrorist Content Online Regulation (×1): **to the Inbox** as Terrorist Content Online Regulation (heisenbug): EU Regulation 2021/784 on removing terrorist content online.
+- Free Flow of Non-Personal Data Regulation (×1): **to the Inbox** as Free Flow of Non-Personal Data Regulation (heisenbug): EU Regulation 2018/1807 on non-personal data.
+- ePrivacy Regulation (×1): **to the Inbox** as ePrivacy Regulation (leak): Proposed EU regulation to replace the ePrivacy Directive, later withdrawn.
+- Cybersecurity Law of China (×1): **to the Inbox** as Cybersecurity Law of the People's Republic of China (race): Chinese statute on network security in force since 2017.
+- Platform-to-Business Regulation (×1): **to the Inbox** as Platform-to-Business Regulation (heisenbug): EU Regulation 2019/1150 on online intermediation services.
+- Data Security Law of China (×1): **to the Inbox** as Data Security Law of the People's Republic of China (race): Chinese statute on data security enacted in 2021.
+- Law Enforcement Directive (×1): **to the Inbox** as Law Enforcement Directive (heisenbug): EU Directive 2016/680 on personal data processing by police and justice authorities.
+- Directive on Attacks Against Information Systems (×1): **to the Inbox** as Directive on Attacks Against Information Systems (heisenbug): EU Directive 2013/40 on cybercrime.
+- Enforcement Directive (×1): **to the Inbox** as Enforcement Directive (heisenbug): EU Directive 2004/48 on IP enforcement, well known for its application to online infringement.
+- American Privacy Rights Act (×1): **to the Inbox** as American Privacy Rights Act (race): 2024 US federal privacy bill.
+- SB 1047 (×1): **to the Inbox** as SB 1047 (race): Vetoed California AI safety bill.
+- Lawful Access to Encrypted Data Act (×1): **to the Inbox** as Lawful Access to Encrypted Data Act (heisenbug): 2020 US Senate bill on encryption access.
+- Cybersecurity Act of 2012 (×1): **to the Inbox** as Cybersecurity Act of 2012 (heisenbug): Failed US Senate cybersecurity bill.
+- Algorithmic Accountability Act (×1): **to the Inbox** as Algorithmic Accountability Act (race): Proposed US bill on automated decision systems.
+- Online Harms Act (×1): **to the Inbox** as Online Harms Act (race): Canadian Bill C-63 on harmful online content.
+- Save the Internet Act (×1): **to the Inbox** as Save the Internet Act (heisenbug): 2019 US bill to restore net neutrality.
+- Open App Markets Act (×1): **to the Inbox** as Open App Markets Act (heisenbug): US bill regulating app stores.
+- STOP CSAM Act (×1): **to the Inbox** as STOP CSAM Act (heisenbug): US Senate bill on online child exploitation.
+- American Innovation and Choice Online Act (×1): **to the Inbox** as American Innovation and Choice Online Act (heisenbug): US antitrust bill targeting large online platforms.
+- Consumer Privacy Protection Act (×1): **to the Inbox** as Consumer Privacy Protection Act (race): Canada's proposed private-sector privacy statute, introduced in Bill C-11 (2020) and again in Bill C-27 (2022), never enacted.
+
+## Covered
+- DMCA
+- COPPA
+- Patriot Act
+- CFAA
+- Section 230
+- HIPAA
+- CCPA
+- CAN-SPAM Act
+- Computer Misuse Act
+- ECPA
+- Sarbanes-Oxley
+- FERPA
+- Communications Decency Act
+- Online Safety Act
+- GLBA
+- CPRA
+- Data Protection Act 2018
+- CLOUD Act
+- Stored Communications Act
+- IT Act 2000
+- BIPA
+- LGPD
+- E-SIGN Act
+- FOSTA-SESTA
+- CALEA
+- Brooks Act
+- Datalagen
+- Hessian Data Protection Act
+- Loi Informatique et Libertés
+- Utah Digital Signature Act
+- Computer Security Act of 1987
+- Regulation of Investigatory Powers Act
+- Video Privacy Protection Act
+- Privacy Act of 1974
+- Children's Internet Protection Act
+- Investigatory Powers Act
+- Telephone Consumer Protection Act
+- GDPR
+- Digital Services Act
+- AI Act
+- Digital Markets Act
+- eIDAS
+- Data Act
+- DORA
+- Cyber Resilience Act
+- Data Governance Act
+- EU Cybersecurity Act
+- Open Internet Regulation
+- ePrivacy Directive
+- NIS2
+- Data Protection Directive
+- NIS Directive
+- Copyright DSM Directive
+- E-Commerce Directive
+- Software Directive
+- InfoSoc Directive
+- Data Retention Directive
+- Database Directive
+- Electronic Signatures Directive
+- Radio Equipment Directive
+- Open Data Directive
+- European Accessibility Act
+- European Electronic Communications Code
+- Audiovisual Media Services Directive
+- SOPA
+- PIPA
+- CISPA
+- EARN IT Act
+- Kids Online Safety Act
+- American Data Privacy and Protection Act
+- RESTRICT Act
+- COICA
+- Draft Communications Data Bill

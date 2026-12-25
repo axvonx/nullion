@@ -1,0 +1,464 @@
+## source: godotengine/godot/servers/rendering/renderer_rd/effects (file names)
+SCsub
+bokeh_dof
+copy_effects
+debug_effects
+fsr
+fsr2
+luminance
+metal_fx
+motion_vectors_store
+resolve
+roughness_limiter
+smaa
+sort_effects
+spatial_upscaler
+ss_effects
+taa
+tone_mapper
+vrs
+## source: mrdoob/three.js/examples/jsm/postprocessing (file names)
+AfterimagePass
+BloomPass
+BokehPass
+ClearPass
+CubeTexturePass
+DotScreenPass
+EffectComposer
+FXAAPass
+FilmPass
+GlitchPass
+HalftonePass
+LUTPass
+MaskPass
+OutlinePass
+OutputPass
+Pass
+RenderPass
+RenderPixelatedPass
+RenderTransitionPass
+SMAAPass
+SSAARenderPass
+ShaderPass
+TexturePass
+UnrealBloomPass
+## source: Wikipedia Category:Anti-aliasing algorithms (article titles)
+Anti-aliasing
+Deep Learning Anti-Aliasing
+Deep Learning Super Sampling
+Fast approximate anti-aliasing
+Morphological antialiasing
+Multisample anti-aliasing
+Spatial anti-aliasing
+Supersampling
+Temporal anti-aliasing
+Xiaolin Wu's line algorithm
+## source: Wikipedia Category:Global illumination algorithms (article titles)
+Ambient occlusion
+Battlefield V
+Beam tracing
+Cone tracing
+DirectX Raytracing
+Distributed ray tracing
+Global illumination
+Image-based lighting
+Light Path Notation
+Metropolis light transport
+OptiX
+Path tracing
+Per-pixel lighting
+Photon mapping
+Radiosity (computer graphics)
+Ray tracing (graphics)
+Ray tracing hardware
+Ray-traced ambient occlusion
+Rayshade
+Screen space ambient occlusion
+Screen space directional occlusion
+Spatiotemporal reservoir resampling
+Volumetric path tracing
+## source: Wikipedia Category:Image defects (article titles)
+Alpha to coverage
+Anti-Grain Geometry
+Astigmatism (optical systems)
+Attribute clash
+Chromatic aberration
+Clipping (computer graphics)
+Clipping (photography)
+Colour banding
+Colour cast
+Coma (optics)
+Composite artifact colors
+Compression artifact
+Defocus aberration
+Digital artifact
+Distortion (optics)
+Dither
+Eberhard effect
+Fogging (photography)
+Image noise
+Jaggies
+Jitter (optics)
+Lens flare
+Light leak
+Mackie line
+Morphological antialiasing
+Optical aberration
+Petzval field curvature
+Pixelation
+Posterization
+Purple fringing
+Quantization (signal processing)
+Red-eye effect
+Ringing artifacts
+Shadow noise
+Smear (optics)
+Soft focus
+Solarization (photography)
+Spatial anti-aliasing
+Spherical aberration
+Veiling glare
+Vignetting
+Visual artifact
+## source: Wikipedia Category:Video game graphics (article titles)
+2.5D
+Adaptive tile refresh
+Deep Learning Super Sampling
+Digital 3D
+First-person (video games)
+Floating origin
+Full-motion video
+Glossary of computer graphics
+HD-2D
+Isometric video game graphics
+Lightmap
+Pre-rendering
+Side-scrolling video game
+Text-based game
+Third-person (video games)
+Vertically scrolling video game
+Video game graphics
+Virtual camera system
+## source: Wikipedia page: Glossary of computer graphics (list entries)
+0–9
+A
+B
+C
+D
+E
+F
+G
+H
+I
+K
+L
+M
+N
+O
+P
+Q
+R
+S
+T
+U
+V
+W
+Z
+## source: Wikipedia page: Video post-processing (list entries)
+Uses in video production
+Image scaling and multivariate interpolation
+Nearest-neighbor interpolation
+linear interpolation
+bilinear interpolation
+cubic interpolation
+bicubic interpolation
+Bézier surface
+Lanczos resampling
+trilinear interpolation
+Tricubic interpolation
+SPP (Statistical-Post-Processing)
+Deblocking
+Deringing
+Sharpen / Unsharpen (often referred to as "soften")
+Requantization
+Luminance alterations
+Blurring / denoising
+Deinterlacing
+weave deinterlace method
+bob deinterlace method
+linear deinterlace method
+yadif deinterlace method
+Deflicking
+2:3 pull-down / ivtc (inverse telecine) for conversion from 24 frames/s and 23.976 frames/s to 30 frames/s and 29.97 frames/s
+3:2 pull-up (telecine conversion) for conversion from 30 frames/s and 29.97 frames/s to 24 frames/s and 23.976 frames/s
+Uses in 3D rendering
+Ambient occlusion (HBAO, Screen space ambient occlusion (SSAO, reflections), etc.
+Anaglyph
+Anti-aliasing (FXAA, AGAA, SMAA, MLAA, and custom anti-aliasing methods—not sample-size AA like MSAA and SSAA)
+Bloom
+Blur (depth of field, motion blur, smart)
+Bloodlust effect (red vignetting with particles, etc.)
+Bokeh
+Bump mapping
+Cel shading
+Chromatic aberration
+Color correction
+Color grading
+Contrast adjustment
+Dynamic contrast
+Crepuscular rays
+Digital camera light compensation
+Dithering (including subpixel)
+Eye adaptation
+Film grain
+Filmic scene tone mapping
+Fog/mist
+Gamma correction
+Global illumination
+Glow
+Grayscale
+Haze (depth, heat)
+High-dynamic-range rendering
+Image distortion
+Infrared
+Lens flare (cubic lens distortion flare, pseudo lens flare)
+Light scattering
+Nightvision
+Outlines
+Particle effects
+Pixel vibrance
+Point-light attenuation
+Posterization and deposterization
+Scanline
+Screen borders
+Screen rotation
+Shading (ink, paint, sketch)
+Shadow mapping
+Sepia tone
+Sharpen/unsharpen (texture unsharp mask, LumaSharpen, sharpen, sharpen complex 1/2, adaptive-sharpen)
+Sobel operator
+Split screen
+Upscaling (i.e. xBR, Super xBR, SuperRes)
+Texture filtering (point, linear, bilinear, trilinear, anisotropic, and custom algorithms)
+Vignette
+## source: Wikipedia page: Deep Learning Super Sampling (list entries)
+History
+Release timeline
+Release
+1.0
+"1.9" (unofficial name)
+2.0
+3.0
+3.5
+4.0
+4.5
+5.0
+Technology
+DLSS 1
+DLSS 2
+DLSS 3
+DLSS 3.5
+DLSS 4
+GeForce RTX 20 series
+scope="row" style"height:2em;" | Transformer Model
+scope="row" style"height:2em;" | 2× Frame Generation
+scope="row" style"height:2em;" | 3–4× Frame Generation
+DLSS 4.5
+DLSS 5
+Anti-aliasing
+Hardware
+Quality presets
+Quality preset
+DLAA
+Ultra Quality (unused)
+Quality
+Balanced
+Performance
+Ultra Performance (since v2.1; only recommended for 8K resolution)
+Auto
+Software
+Manually upgrading DLSS
+Nvidia App DLSS model presets
+Preset
+A
+B
+C
+D
+E
+F
+J
+K
+L
+M
+Reception
+DLSS 5 reactions
+## source: Wikipedia page: GPUOpen (list entries)
+History
+Rationale
+Components
+Games and CGI
+Visual effects libraries
+Name
+TressFX
+GeometryFX
+DepthOfFieldFX
+ShadowFX
+FidelityFX
+FidelityFX CAS
+FidelityFX CACAO
+FidelityFX LPM
+FidelityFX SPD
+FidelityFX SSSR
+FidelityFX VS
+FidelityFX Parallel Sort
+FidelityFX Denoiser
+FidelityFX Super Resolution 1
+FidelityFX Super Resolution 2
+FSR 3 Frame Generation
+FSR™ “Redstone”
+FSR™ Upscaling
+FSR™ Frame Generation
+FSR™ Ray Regeneration
+FSR™ Radiance Caching (Technical Preview)
+FidelityFX Super Resolution
+Release
+1.0 / 1.0.1
+1.0.2
+1.1
+2.0.1 / 2.0.1a
+2.1.0
+2.1.1
+2.1.2
+2.2.0 / 2.2.0a
+2.2.1
+2.2.2
+3.0 / 3.0.3
+3.0.4
+3.1.0
+FSR “Redstone”
+FSR Upscaling (4.0.2)
+FSR Upscaling (4.0.3)
+FSR Frame Generation (4.0.0)
+FSR Ray Regeneration (1.0.0)
+FSR Radiance Caching (0.9.0) (Preview)
+Quality preset
+Native AA (since v3.0)
+Ultra Quality (v1.0 only)
+Quality
+Balanced
+Performance
+Ultra Performance (since v2.0)
+Frame Generation
+Tools
+CodeXL
+static analyzer for AMD CodeXL
+D3D 12 plug-in for GPU PerfStudio
+Tootle
+Software development kits
+Advanced Media Framework (AMF) SDK
+AMD GPU Services (AGS) SDK
+LiquidVR SDK
+Radeon Machine Learning (RML) SDK
+Radeon ProRender SDK (formerly FireRender)
+RadeonRays SDK (formerly FireRays)
+RapidFire SDK
+True Audio Next (TAN) SDK
+Professional Compute
+Radeon Open Compute (ROCm)
+Radeon Open Compute Kernel (ROCK) driver
+Radeon Open Compute Runtime (ROCR) runtime
+HCC: Heterogeneous Compute Compiler
+HIP: C++ Heterogeneous-Compute Interface for Portability
+Heterogeneous System Architecture
+HSAIL-GDB: provides an GNU Debugger-based debugging environment for HSA Intermediate Layer (HSAIL)
+HSA Runtime APIs
+Linux amdkfd v1.6.1 release for Kaveri & Carrizo
+Various (deprecated)
+clFFT library for Fast Fourier transform written in OpenCL
+hcFFT library for Fast Fourier transform written in HCC-optimized C++
+Availability
+## source: Wikipedia page: Screen tearing (list entries)
+Prevention
+Vertical synchronization
+Complications
+Judder
+Input lag
+Benchmarking
+Variable refresh rate (VRR)
+Other techniques
+## source: src/godot-docs (head nouns: shadows, occlusion, blur, aliasing, antialiasing, filtering, reflections, illumination, scattering, tracing, aberration, buffering, sync, quality, distance, scaling, fullscreen)
+    15  global illumination
+     9  performance quality
+     6  max distance
+     5  maximum distance
+     5  cast shadows
+     5  screen-space reflections
+     5  doc_3d_antialiasing
+     5  ambient occlusion
+     5  signed distance
+     5  visual quality
+     5  light shadows
+     4  at distance
+     4  over distance
+     4  higher quality
+     4  lower quality
+     4  temporal antialiasing
+     4  improve quality
+     3  alpha antialiasing
+     3  rough reflections
+     3  subsurface scattering
+     3  screen-space ambient occlusion
+     3  highest quality
+     3  nearest-neighbor filtering
+     3  real-time global illumination
+     3  rendering quality
+     3  lights shadows
+     3  best quality
+     3  visible reflections
+     3  lighting reflections
+     2  casts shadows
+     2  global_illumination
+     2  lights_and_shadows
+     2  anti aliasing
+     2  anti_aliasing
+     2  fade distance
+     2  enables scaling
+     2  receive shadows
+     2  whether distance
+     2  controls whether distance
+     2  blob shadows
+     2  loss quality
+     2  greater distance
+     2  bilinear scaling
+     2  allows scaling
+     2  field quality
+     2  specular reflections
+     2  lighting quality
+     2  better quality
+     2  field global illumination
+     2  amount blur
+     2  focus distance
+     2  result aliasing
+     2  but lower quality
+     2  doc_lights_and_shadows
+     2  multisample antialiasing
+     2  supersample antialiasing
+     2  bilinear filtering
+     2  form antialiasing
+     2  resolution scaling
+     2  reducing aliasing
+     2  doc_resolution_scaling
+     2  integer scaling
+     2  non-uniform scaling
+     2  make shadows
+     2  enabling shadows
+     2  angular distance
+     2  pcss shadows
+     2  contact shadows
+     2  still cast shadows
+     2  accurate reflections
+     2  visible aliasing
+     2  introduce visible aliasing
+     2  was exclusive fullscreen
+     2  lag fullscreen
+     2  exclusive fullscreen

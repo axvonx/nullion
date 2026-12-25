@@ -1,0 +1,1573 @@
+{
+ "subkinds": [
+  {
+   "name": "school and history adventures",
+   "answers": [
+    {
+     "name": "The Oregon Trail",
+     "aliases": [
+      "Oregon Trail",
+      "oregon trail game"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Where in the World Is Carmen Sandiego?",
+     "aliases": [
+      "Carmen Sandiego",
+      "Where in the World is Carmen San Diego",
+      "Where in Time Is Carmen Sandiego"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "The Yukon Trail",
+     "aliases": [
+      "Yukon Trail"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "The Oregon Trail II",
+     "aliases": [
+      "Oregon Trail 2",
+      "Oregon Trail II"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "The Amazon Trail",
+     "aliases": [
+      "Amazon Trail"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "The Market Trail",
+     "aliases": [
+      "Market Trail"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Where in Time Is Carmen Sandiego?",
+     "aliases": [
+      "Carmen Sandiego Time",
+      "Where in Time is Carmen San Diego"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Where in Europe Is Carmen Sandiego?",
+     "aliases": [
+      "Carmen Sandiego Europe"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Lemonade Stand",
+     "aliases": [
+      "Lemonade Stand game",
+      "Lemonade Tycoon"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Odell Lake",
+     "aliases": [
+      "Odell Lake MECC"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "The Secret Island of Dr. Quandary",
+     "aliases": [
+      "Dr. Quandary",
+      "Secret Island of Dr Quandary"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Gizmos & Gadgets!",
+     "aliases": [
+      "Gizmos and Gadgets",
+      "Gizmos & Gadgets"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Number Crunchers",
+     "aliases": [
+      "Number Crunchers MECC"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Headline Harry",
+     "aliases": [
+      "Headline Harry and the Great Paper Race"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Cross Country USA",
+     "aliases": [
+      "Crosscountry USA",
+      "Crosscountry Canada"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Gold Rush!",
+     "aliases": [
+      "Gold Rush Educational",
+      "Gold Rush Sierra"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Africa Trail",
+     "aliases": [
+      "The Africa Trail"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Mystery Math Island",
+     "aliases": [
+      "Mystery Math"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Children's educational video games",
+     "why": "edutainment titles"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Learning programs",
+     "why": "learning programs listing"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:MECC games",
+     "why": "MECC titles"
+    }
+   ]
+  },
+  {
+   "name": "maths, logic and science games",
+   "answers": [
+    {
+     "name": "Number Munchers",
+     "aliases": [
+      "Number Munchers MECC"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Math Blaster",
+     "aliases": [
+      "Math Blaster!",
+      "Math Blaster Episode 1",
+      "Mathblaster"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "The Logical Journey of the Zoombinis",
+     "aliases": [
+      "Zoombinis",
+      "Logical Journey of the Zoombinis"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Treasure MathStorm!",
+     "aliases": [
+      "Treasure Mathstorm",
+      "Math Storm"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Rocky's Boots",
+     "aliases": [
+      "Rockys Boots"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Robot Odyssey",
+     "aliases": [
+      "Robot Odyssey Learning Company"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Midnight Rescue!",
+     "aliases": [
+      "Midnight Rescue"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Super Solvers",
+     "aliases": [
+      "Super Solvers Outnumbered",
+      "Outnumbered!"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Operation Neptune",
+     "aliases": [
+      "Operation Neptune Learning Company"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Math Rescue",
+     "aliases": [
+      "Math Rescue Apogee"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Math Munchers",
+     "aliases": [
+      "Math Munchers Deluxe"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Algebra Blaster",
+     "aliases": [
+      "Algebra Blaster Davidson"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Spellbound",
+     "aliases": [
+      "Spellbound Davidson"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Phoenix Quest",
+     "aliases": [
+      "Phoenix Quest Zoombinis"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Super Solvers Gizmos & Gadgets",
+     "aliases": [
+      "Gizmos Gadgets Super Solvers"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Math Workshop",
+     "aliases": [
+      "Math Workshop Broderbund"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Millie's Math House",
+     "aliases": [
+      "Millies Math House",
+      "Millie's Math"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Cosmic Osmo",
+     "aliases": [
+      "Cosmic Osmo and the Worlds Beyond the Mackerel"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Geometry Pad",
+     "aliases": [
+      "Geometer's Sketchpad",
+      "Geometers Sketchpad"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "PhET",
+     "aliases": [
+      "PhET Interactive Simulations",
+      "PhET simulations"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "DragonBox",
+     "aliases": [
+      "Dragonbox Algebra",
+      "DragonBox Numbers"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Prodigy",
+     "aliases": [
+      "Prodigy Math",
+      "Prodigy Math Game"
+     ],
+     "depth": "mid"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Children's educational video games",
+     "why": "edutainment titles"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Mathematical education video games",
+     "why": "maths games"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_educational_software",
+     "why": "list of educational software"
+    }
+   ]
+  },
+  {
+   "name": "reading, language and early learning",
+   "answers": [
+    {
+     "name": "Reader Rabbit",
+     "aliases": [
+      "Reader Rabbit Learning Company",
+      "Reader Rabbit's"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "JumpStart",
+     "aliases": [
+      "Jump Start",
+      "JumpStart Kindergarten",
+      "Jumpstart 1st Grade"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Living Books",
+     "aliases": [
+      "Arthur's Teacher Trouble",
+      "Just Grandma and Me"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Word Munchers",
+     "aliases": [
+      "Word Munchers MECC"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Bailey's Book House",
+     "aliases": [
+      "Baileys Book House"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Kid Phonics",
+     "aliases": [
+      "Kid Phonics Davidson"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Sesame Street Learning",
+     "aliases": [
+      "Sesame Street Alphabet",
+      "Sesame Street Numbers"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Stickybear",
+     "aliases": [
+      "Stickybear ABC",
+      "Stickybear Reading",
+      "Stickybear Math"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Alphabet Zoo",
+     "aliases": [
+      "Alphabet Zoo Spinnaker"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Reading Rabbit",
+     "aliases": [
+      "Reading Rabbit Learning Company"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Mickey's ABC's",
+     "aliases": [
+      "Mickey's ABCs"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Blue's Clues",
+     "aliases": [
+      "Blue's Clues games"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Starfall",
+     "aliases": [
+      "Starfall ABCs",
+      "Starfall.com"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "ABCmouse",
+     "aliases": [
+      "ABC Mouse",
+      "ABCmouse.com"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Endless Alphabet",
+     "aliases": [
+      "Endless Reader",
+      "Endless Learning Academy"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Hooked on Phonics",
+     "aliases": [
+      "Hooked on Phonics app"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Fun with Spelling",
+     "aliases": [
+      "Spell It Plus"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Dr. Seuss's ABC",
+     "aliases": [
+      "Dr Seuss ABC",
+      "Dr. Seuss Kindergarten"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Reader Rabbit's Toddler",
+     "aliases": [
+      "Reader Rabbit Toddler"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Magic School Bus",
+     "aliases": [
+      "The Magic School Bus Explores",
+      "Magic School Bus Explores the Human Body"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Kidspiration",
+     "aliases": [
+      "Kidspiration Inspiration"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Disney's Animated Storybook",
+     "aliases": [
+      "Animated Storybook",
+      "Disney Animated Storybook"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Teach Your Monster to Read",
+     "aliases": [
+      "Teach Monster to Read"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Duck Duck Moose",
+     "aliases": [
+      "Wheels on the Bus Duck Duck Moose"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Children's educational video games",
+     "why": "early learning titles"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Learning programs",
+     "why": "learning programs"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Living Books games",
+     "why": "Living Books series"
+    }
+   ]
+  },
+  {
+   "name": "typing tutors",
+   "answers": [
+    {
+     "name": "Mavis Beacon Teaches Typing",
+     "aliases": [
+      "Mavis Beacon",
+      "Mavis Beacon Typing"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Typing Tutor",
+     "aliases": [
+      "Typing Tutor IV",
+      "Typing Tutor 4"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Mario Teaches Typing",
+     "aliases": [
+      "Mario Typing"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Tux Typing",
+     "aliases": [
+      "Tuxtype",
+      "TuxType"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "TypingClub",
+     "aliases": [
+      "Typing Club",
+      "typingclub.com"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Typing.com",
+     "aliases": [
+      "typing dot com"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Keybr",
+     "aliases": [
+      "keybr.com"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Rapid Typing",
+     "aliases": [
+      "Rapid Typing Tutor"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Type to Learn",
+     "aliases": [
+      "Type to Learn 4"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Typer Shark",
+     "aliases": [
+      "Typer Shark Deluxe"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Kiran's Typing Tutor",
+     "aliases": [
+      "KTouch",
+      "Ktouch"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "GNU Typist",
+     "aliases": [
+      "gtypist"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Master of Typing",
+     "aliases": [
+      "Master of Typing 2"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Stamina Typing Tutor",
+     "aliases": [
+      "Stamina typing"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "TypingMaster",
+     "aliases": [
+      "Typing Master"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "All the Right Type",
+     "aliases": [
+      "All The Right Type"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "UltraKey",
+     "aliases": [
+      "Ultrakey typing"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Typing of the Dead",
+     "aliases": [],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Touch typing",
+     "why": "typing tutor related"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Typing tutors",
+     "why": "typing programs"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_educational_software",
+     "why": "typing tutors section"
+    }
+   ]
+  },
+  {
+   "name": "creative and programming learning",
+   "answers": [
+    {
+     "name": "Scratch",
+     "aliases": [
+      "MIT Scratch",
+      "Scratch programming",
+      "Scratch Jr",
+      "ScratchJr"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Kid Pix",
+     "aliases": [
+      "KidPix",
+      "Kid Pix Studio"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Logo",
+     "aliases": [
+      "Logo programming",
+      "Turtle Graphics",
+      "LOGO"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Minecraft Education",
+     "aliases": [
+      "Minecraft Education Edition",
+      "Minecraft: Education Edition"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Alice",
+     "aliases": [
+      "Alice 3D programming",
+      "Alice programming"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Code.org",
+     "aliases": [
+      "Hour of Code",
+      "Code dot org"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Tynker",
+     "aliases": [
+      "Tynker coding"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Lightbot",
+     "aliases": [
+      "Light-bot",
+      "Light Bot"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Blockly",
+     "aliases": [
+      "Google Blockly"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Kodu",
+     "aliases": [
+      "Kodu Game Lab"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Tux Paint",
+     "aliases": [
+      "TuxPaint"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "GCompris",
+     "aliases": [
+      "Gcompris"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Hopscotch",
+     "aliases": [
+      "Hopscotch app"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Snap!",
+     "aliases": [
+      "Snap",
+      "BYOB"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "MicroWorlds",
+     "aliases": [
+      "MicroWorlds Logo"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "StarLogo",
+     "aliases": [
+      "StarLogo TNG"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Squeak Etoys",
+     "aliases": [
+      "Etoys",
+      "Squeak"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "BlueJ",
+     "aliases": [
+      "Blue J"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Greenfoot",
+     "aliases": [
+      "Green foot"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Scratch Jr",
+     "aliases": [
+      "ScratchJr"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Bitsbox",
+     "aliases": [
+      "Bits box"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Swift Playgrounds",
+     "aliases": [
+      "Playgrounds Swift"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Daisy the Dinosaur",
+     "aliases": [
+      "Daisy Dinosaur"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Hackety Hack",
+     "aliases": [
+      "Hackety"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Kid Pix Studio Deluxe",
+     "aliases": [
+      "Kid Pix Deluxe"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Turtle Academy",
+     "aliases": [
+      "Turtle Academy Logo"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Mindstorms Education",
+     "aliases": [
+      "Lego Mindstorms Education",
+      "LEGO Logo"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Pencil Code",
+     "aliases": [
+      "PencilCode"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Karel",
+     "aliases": [
+      "Karel the Robot",
+      "Karel J Robot"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Scratch Desktop",
+     "aliases": [
+      "Scratch 3"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Bee-Bot",
+     "aliases": [
+      "BeeBot"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "CodeCombat",
+     "aliases": [
+      "Code Combat"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Codeacademy",
+     "aliases": [
+      "Code Academy"
+     ],
+     "depth": "mid"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Educational programming languages",
+     "why": "educational languages"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Pedagogic integrated development environments",
+     "why": "teaching IDEs"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Logo (programming language)",
+     "why": "Logo environments"
+    }
+   ]
+  },
+  {
+   "name": "consumer learning and study apps",
+   "answers": [
+    {
+     "name": "Duolingo",
+     "aliases": [
+      "Duo",
+      "Duolingo app",
+      "duolingo owl"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Khan Academy",
+     "aliases": [
+      "Khan",
+      "KhanAcademy",
+      "Khan Academy Kids"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Quizlet",
+     "aliases": [
+      "Quizlet flashcards"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Rosetta Stone",
+     "aliases": [
+      "Rosetta stone software"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Anki",
+     "aliases": [
+      "Anki flashcards",
+      "AnkiDroid"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Codecademy",
+     "aliases": [
+      "Code Academy",
+      "Codeacademy"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Babbel",
+     "aliases": [
+      "Babbel app"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Memrise",
+     "aliases": [
+      "Memrise app"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Busuu",
+     "aliases": [
+      "Busuu app"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Pimsleur",
+     "aliases": [
+      "Pimsleur method",
+      "Pimsleur app"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Brilliant",
+     "aliases": [
+      "Brilliant.org"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Photomath",
+     "aliases": [
+      "Photo Math"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Mango Languages",
+     "aliases": [
+      "Mango"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Kahoot!",
+     "aliases": [
+      "Kahoot",
+      "Kahoot quiz"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Socratic",
+     "aliases": [
+      "Socratic by Google"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Mimo",
+     "aliases": [
+      "Mimo app"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "SoloLearn",
+     "aliases": [
+      "Sololearn"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "freeCodeCamp",
+     "aliases": [
+      "Free Code Camp",
+      "FCC"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Coursera",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "Mnemosyne",
+     "aliases": [
+      "Mnemosyne flashcards"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "SuperMemo",
+     "aliases": [
+      "Super Memo"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Cram",
+     "aliases": [
+      "Cram.com"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Brainscape",
+     "aliases": [
+      "Brain Scape"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Tandem",
+     "aliases": [
+      "Tandem app"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "HelloTalk",
+     "aliases": [
+      "Hello Talk"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Rocket Languages",
+     "aliases": [
+      "Rocket Spanish"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Fluenz",
+     "aliases": [
+      "Fluenz software"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Transparent Language",
+     "aliases": [
+      "Byki",
+      "BYKI"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Drops",
+     "aliases": [
+      "Drops language app"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Lingodeer",
+     "aliases": [
+      "LingoDeer"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Mondly",
+     "aliases": [
+      "Mondly app"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Elevate",
+     "aliases": [
+      "Elevate brain training"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Duolingo",
+     "why": "Duolingo related"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Language learning software",
+     "why": "language apps"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_flashcard_software",
+     "why": "flashcard apps list"
+    }
+   ]
+  },
+  {
+   "name": "brain and knowledge training games",
+   "answers": [
+    {
+     "name": "Brain Age",
+     "aliases": [
+      "Dr. Kawashima's Brain Training",
+      "Brain Training",
+      "Brain Age Train Your Brain in Minutes a Day"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Big Brain Academy",
+     "aliases": [
+      "Big Brain Academy Wii"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Lumosity",
+     "aliases": [
+      "Lumos Labs",
+      "Lumosity brain games"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Elevate",
+     "aliases": [
+      "Elevate app"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Peak",
+     "aliases": [
+      "Peak brain games"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "CogniFit",
+     "aliases": [
+      "Cognifit"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "BrainHQ",
+     "aliases": [
+      "Brain HQ",
+      "Posit Science"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Dr Kawashima's Brain Training",
+     "aliases": [
+      "Brain Training for Nintendo"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Brain Age 2",
+     "aliases": [
+      "More Brain Training"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Brain Challenge",
+     "aliases": [
+      "Brain Challenge Ubisoft"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Professor Layton",
+     "aliases": [
+      "Layton"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Dual N-Back",
+     "aliases": [
+      "Brain Workshop",
+      "N-back trainer"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Brain Training Wii",
+     "aliases": [
+      "Wii Brain Training"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Brain Age Concentration Training",
+     "aliases": [
+      "Brain Age Concentration"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Mind Games",
+     "aliases": [
+      "Mind Games app"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Fit Brains",
+     "aliases": [
+      "Fit Brains Trainer"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Nintendo Brain Age Express",
+     "aliases": [
+      "Brain Age Express"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Brain training video games",
+     "why": "brain training games"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Brain Age",
+     "why": "Brain Age series"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Brain_Age:_Train_Your_Brain_in_Minutes_a_Day!",
+     "why": "Brain Age page"
+    }
+   ]
+  },
+  {
+   "name": "teaching simulators",
+   "answers": [
+    {
+     "name": "Logisim",
+     "aliases": [
+      "Logisim Evolution",
+      "Logisim-evolution"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "PhET Interactive Simulations",
+     "aliases": [
+      "PhET"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Nand2Tetris",
+     "aliases": [
+      "Nand to Tetris",
+      "nand2tetris hardware simulator"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Little Man Computer",
+     "aliases": [
+      "LMC"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "MARS MIPS simulator",
+     "aliases": [
+      "MARS",
+      "MIPS MARS"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "SPIM",
+     "aliases": [
+      "QtSpim",
+      "SPIM simulator"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "CPU Sim",
+     "aliases": [
+      "CPUSim"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Digital",
+     "aliases": [
+      "Digital logic simulator hneemann"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Ripes",
+     "aliases": [
+      "Ripes RISC-V simulator"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Venus RISC-V",
+     "aliases": [
+      "Venus simulator"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "CircuitVerse",
+     "aliases": [
+      "Circuit Verse"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Visual Logic",
+     "aliases": [
+      "VisuAlgo"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Python Tutor",
+     "aliases": [
+      "pythontutor",
+      "Online Python Tutor"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "VisuAlgo",
+     "aliases": [
+      "Visu Algo"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Algodoo",
+     "aliases": [
+      "Phun"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Interactive Physics",
+     "aliases": [
+      "Working Model"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Crocodile Clips",
+     "aliases": [
+      "Yenka"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Cisco Packet Tracer",
+     "aliases": [
+      "Packet Tracer"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Virtual Lab",
+     "aliases": [
+      "ChemCollective Virtual Lab"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Gizmos",
+     "aliases": [
+      "ExploreLearning Gizmos"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Stellarium",
+     "aliases": [
+      "Stellarium planetarium"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Celestia",
+     "aliases": [
+      "Celestia space simulator"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Falstad Circuit Simulator",
+     "aliases": [
+      "Falstad",
+      "Circuit Simulator applet"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Edison",
+     "aliases": [
+      "Edison circuit simulator"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Open Roberta",
+     "aliases": [
+      "Roberta Lab"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Educational software",
+     "why": "educational software broad"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Science education software",
+     "why": "science teaching programs"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Computer science education",
+     "why": "CS teaching tools"
+    }
+   ]
+  }
+ ],
+ "writer": "claude-sonnet-5-5"
+}

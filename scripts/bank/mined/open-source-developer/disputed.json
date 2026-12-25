@@ -1,0 +1,813 @@
+[
+ {
+  "name": "Brian Kernighan",
+  "a": {
+   "name": "Brian Kernighan",
+   "aliases": [
+    "Kernighan"
+   ],
+   "judge": "npe",
+   "evidence": "Brian Kernighan (Wikipedia Category:Programming language designers (article titles))"
+  },
+  "b": {
+   "name": "Brian Kernighan",
+   "aliases": [
+    "Kernighan"
+   ],
+   "judge": "race",
+   "evidence": "Brian Kernighan (Wikipedia Category:Programming language designers (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Tim Berners-Lee",
+  "a": {
+   "name": "Tim Berners-Lee",
+   "aliases": [
+    "Berners-Lee"
+   ],
+   "judge": "npe",
+   "evidence": "Tim Berners-Lee – invented World Wide Web (Wikipedia page: List of programmers (list entries))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Anders Hejlsberg",
+  "a": {
+   "name": "Anders Hejlsberg",
+   "aliases": [
+    "Hejlsberg"
+   ],
+   "judge": "npe",
+   "evidence": "Anders Hejlsberg (Wikipedia Category:Programming language designers (article titles))"
+  },
+  "b": {
+   "name": "Anders Hejlsberg",
+   "aliases": [
+    "Hejlsberg"
+   ],
+   "judge": "race",
+   "evidence": "Anders Hejlsberg (Wikipedia Category:Programming language designers (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Junio Hamano",
+  "a": {
+   "name": "Junio Hamano",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Arun Mehta",
+  "a": {
+   "name": "Arun Mehta",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Arun Mehta (Wikipedia Category:Free software programmers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Aza Raskin",
+  "a": {
+   "name": "Aza Raskin",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Aza Raskin (Wikipedia Category:Free software programmers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Christopher Blizzard",
+  "a": {
+   "name": "Christopher Blizzard",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Christopher Blizzard (Wikipedia Category:Free software programmers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Geoffrey Knauth",
+  "a": {
+   "name": "Geoffrey Knauth",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Geoffrey Knauth (Wikipedia Category:Free software programmers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Henri Bal",
+  "a": {
+   "name": "Henri Bal",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Henri Bal (Wikipedia Category:Free software programmers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "John Bridges",
+  "a": {
+   "name": "John Bridges",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "John Bridges (software developer) (Wikipedia Category:Free software programmers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Jorge Stolfi",
+  "a": {
+   "name": "Jorge Stolfi",
+   "aliases": [
+    "Stolfi"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Jorge Stolfi (Wikipedia Category:Free software programmers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Joseph N. Hall",
+  "a": {
+   "name": "Joseph N. Hall",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Joseph N. Hall (Wikipedia Category:Free software programmers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Liz Henry",
+  "a": {
+   "name": "Liz Henry",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Liz Henry (Wikipedia Category:Free software programmers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Mia Hubert",
+  "a": {
+   "name": "Mia Hubert",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Mia Hubert (Wikipedia Category:Free software programmers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Pablo Machón",
+  "a": {
+   "name": "Pablo Machón",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Pablo Machón (Wikipedia Category:Free software programmers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Peter Norvig",
+  "a": {
+   "name": "Peter Norvig",
+   "aliases": [
+    "Norvig"
+   ],
+   "judge": "race",
+   "evidence": "Peter Norvig (Wikipedia Category:Free software programmers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Peter Rousseeuw",
+  "a": {
+   "name": "Peter Rousseeuw",
+   "aliases": [
+    "Rousseeuw"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Peter Rousseeuw (Wikipedia Category:Free software programmers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Scott Meyers",
+  "a": {
+   "name": "Scott Meyers",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Scott Meyers (Wikipedia Category:Free software programmers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Shirley Wu",
+  "a": {
+   "name": "Shirley Wu",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Shirley Wu (Wikipedia Category:Free software programmers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Simon Phipps",
+  "a": {
+   "name": "Simon Phipps",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Simon Phipps (programmer) (Wikipedia Category:Free software programmers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Ýmir Vigfússon",
+  "a": {
+   "name": "Ýmir Vigfússon",
+   "aliases": [
+    "Ymir Vigfusson"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Ýmir Vigfússon (Wikipedia Category:Free software programmers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Avie Tevanian",
+  "a": {
+   "name": "Avie Tevanian",
+   "aliases": [
+    "Tevanian"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Avie Tevanian (Wikipedia Category:Kernel programmers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Carl Sassenrath",
+  "a": {
+   "name": "Carl Sassenrath",
+   "aliases": [
+    "Sassenrath"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Carl Sassenrath (Wikipedia Category:Kernel programmers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Dong Yu",
+  "a": {
+   "name": "Dong Yu",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Dong Yu (computer scientist) (Wikipedia Category:Kernel programmers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Richard Rashid",
+  "a": {
+   "name": "Richard Rashid",
+   "aliases": [
+    "Rick Rashid"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Richard Rashid (Wikipedia Category:Kernel programmers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Charles H. Moore",
+  "a": {
+   "name": "Charles H. Moore",
+   "aliases": [
+    "Chuck Moore"
+   ],
+   "judge": "race",
+   "evidence": "Charles H. Moore (Wikipedia Category:Programming language designers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Ted Kaehler",
+  "a": {
+   "name": "Ted Kaehler",
+   "aliases": [
+    "Kaehler"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Ted Kaehler (Wikipedia Category:Programming language designers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Stephen C. Johnson",
+  "a": {
+   "name": "Stephen C. Johnson",
+   "aliases": [
+    "Stephen Johnson"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Stephen C. Johnson (Wikipedia Category:Compiler developers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Andy Rubin",
+  "a": {
+   "name": "Andy Rubin",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Andy Rubin (Wikipedia Category:Google employees (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "David R. Hanson",
+  "a": {
+   "name": "David R. Hanson",
+   "aliases": [
+    "David Hanson"
+   ],
+   "judge": "heisenbug",
+   "evidence": "David Hanson (computer scientist) (Wikipedia Category:Google employees (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Denny Vrandečić",
+  "a": {
+   "name": "Denny Vrandečić",
+   "aliases": [
+    "Denny Vrandecic"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Denny Vrandečić (Wikipedia Category:Google employees (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Stuart Feldman",
+  "a": {
+   "name": "Stuart Feldman",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Stuart Feldman (Wikipedia Category:Google employees (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Julian Assange",
+  "a": {
+   "name": "Julian Assange",
+   "aliases": [
+    "Assange"
+   ],
+   "judge": "leak",
+   "evidence": "Julian Assange – Surfraw, Rubberhose (file system), Strobe port scanner which influenced Nmap (Wikipedia page: List of programmers (list entries))"
+  },
+  "b": {
+   "name": "Julian Assange",
+   "aliases": [
+    "Assange"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Julian Assange – Surfraw, Rubberhose (file system), Strobe port scanner which influenced Nmap (Wikipedia page: List of programmers (list entries))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Joshua Bloch",
+  "a": {
+   "name": "Joshua Bloch",
+   "aliases": [
+    "Josh Bloch"
+   ],
+   "judge": "leak",
+   "evidence": "Joshua Bloch – core Java language designer, lead the Java collections framework project (Wikipedia page: List of programmers (list entries))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Bert Bos",
+  "a": {
+   "name": "Bert Bos",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Bert Bos – authored Argo web browser, co-authored Cascading Style Sheets (Wikipedia page: List of programmers (list entries))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Bram Cohen",
+  "a": {
+   "name": "Bram Cohen",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Bram Cohen – BitTorrent protocol design and implementation (Wikipedia page: List of programmers (list entries))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Neil J. Gunther",
+  "a": {
+   "name": "Neil J. Gunther",
+   "aliases": [
+    "Neil Gunther"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Neil J. Gunther – authored Pretty Damn Quick (PDQ) performance modeling program (Wikipedia page: List of programmers (list entries))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Dan Ingalls",
+  "a": {
+   "name": "Dan Ingalls",
+   "aliases": [
+    "Ingalls"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Dan Ingalls – cocreated Smalltalk and Bitblt (Wikipedia page: List of programmers (list entries))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Rod Johnson",
+  "a": {
+   "name": "Rod Johnson",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Rod Johnson – created Spring Framework, founded SpringSource (Wikipedia page: List of programmers (list entries))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Laxmikant Kale",
+  "a": {
+   "name": "Laxmikant Kale",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Laxmikant Kale – Charm++ (Wikipedia page: List of programmers (list entries))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Andrej Karpathy",
+  "a": {
+   "name": "Andrej Karpathy",
+   "aliases": [
+    "Karpathy"
+   ],
+   "judge": "npe",
+   "evidence": "Andrej Karpathy - co-founded OpenAI, director of artificial intelligence at Tesla, coined the term \"vibe coding\" (Wikipedia page: List of programmers (list entries))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Michael Lesk",
+  "a": {
+   "name": "Michael Lesk",
+   "aliases": [
+    "Lesk"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Michael Lesk – Lex (Wikipedia page: List of programmers (list entries))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Douglas McIlroy",
+  "a": {
+   "name": "Douglas McIlroy",
+   "aliases": [
+    "Doug McIlroy",
+    "McIlroy"
+   ],
+   "judge": "race",
+   "evidence": "Douglas McIlroy – macros, pipes and filters, concept of software componentry, Unix tools (spell, diff, sort, join, graph, speak, tr, etc.) (Wikipedia page: List of programmers (list entries))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Graham Nelson",
+  "a": {
+   "name": "Graham Nelson",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Graham Nelson – created Inform authoring system for interactive fiction (Wikipedia page: List of programmers (list entries))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Peter O'Hearn",
+  "a": {
+   "name": "Peter O'Hearn",
+   "aliases": [
+    "O'Hearn"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Peter O'Hearn – separation logic, bunched logic, Infer Static Analyzer (Wikipedia page: List of programmers (list entries))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "John Romero",
+  "a": {
+   "name": "John Romero",
+   "aliases": [
+    "Romero"
+   ],
+   "judge": "leak",
+   "evidence": "John Romero – first-person shooters Doom, Quake (Wikipedia page: List of programmers (list entries))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Brian Dean",
+  "a": {
+   "name": "Brian Dean",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Brian Dean (src/freebsd-calendar/usr.bin/calendar/calendars/calendar.freebsd (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Devin Teske",
+  "a": {
+   "name": "Devin Teske",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Devin Teske (src/freebsd-calendar/usr.bin/calendar/calendars/calendar.freebsd (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Dimitry Andric",
+  "a": {
+   "name": "Dimitry Andric",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Dimitry Andric (src/freebsd-calendar/usr.bin/calendar/calendars/calendar.freebsd (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Dmitry Marakasov",
+  "a": {
+   "name": "Dmitry Marakasov",
+   "aliases": [
+    "AMDmi3"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Dmitry Marakasov (src/freebsd-calendar/usr.bin/calendar/calendars/calendar.freebsd (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Emmanuel Vadot",
+  "a": {
+   "name": "Emmanuel Vadot",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Emmanuel Vadot (src/freebsd-calendar/usr.bin/calendar/calendars/calendar.freebsd (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Gregory Neil Shapiro",
+  "a": {
+   "name": "Gregory Neil Shapiro",
+   "aliases": [
+    "Gregory Shapiro"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Gregory Neil Shapiro (src/freebsd-calendar/usr.bin/calendar/calendars/calendar.freebsd (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Jake Burkholder",
+  "a": {
+   "name": "Jake Burkholder",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Jake Burkholder (src/freebsd-calendar/usr.bin/calendar/calendars/calendar.freebsd (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Joerg Wunsch",
+  "a": {
+   "name": "Joerg Wunsch",
+   "aliases": [
+    "Jörg Wunsch"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Joerg Wunsch (src/freebsd-calendar/usr.bin/calendar/calendars/calendar.freebsd (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Julian Elischer",
+  "a": {
+   "name": "Julian Elischer",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Julian Elischer (src/freebsd-calendar/usr.bin/calendar/calendars/calendar.freebsd (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Mark Murray",
+  "a": {
+   "name": "Mark Murray",
+   "aliases": [
+    "Mark Robert Vaughan Murray",
+    "Mark R. V. Murray"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Mark Robert Vaughan Murray (src/freebsd-calendar/usr.bin/calendar/calendars/calendar.freebsd (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Martin Matuska",
+  "a": {
+   "name": "Martin Matuska",
+   "aliases": [
+    "Martin Matuška"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Martin Matuska (src/freebsd-calendar/usr.bin/calendar/calendars/calendar.freebsd (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Max Laier",
+  "a": {
+   "name": "Max Laier",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Max Laier (src/freebsd-calendar/usr.bin/calendar/calendars/calendar.freebsd (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Pierre Pronchery",
+  "a": {
+   "name": "Pierre Pronchery",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Pierre Pronchery (src/freebsd-calendar/usr.bin/calendar/calendars/calendar.freebsd (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Scott Long",
+  "a": {
+   "name": "Scott Long",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Scott Long (src/freebsd-calendar/usr.bin/calendar/calendars/calendar.freebsd (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Stefan Esser",
+  "a": {
+   "name": "Stefan Esser",
+   "aliases": [
+    "Stefan Eßer"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Stefan Esser (src/freebsd-calendar/usr.bin/calendar/calendars/calendar.freebsd (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Brian Somers",
+  "a": null,
+  "b": {
+   "name": "Brian Somers",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Brian Somers (src/freebsd-calendar/usr.bin/calendar/calendars/calendar.freebsd (registry lines))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Bryan Drewery",
+  "a": null,
+  "b": {
+   "name": "Bryan Drewery",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Bryan Drewery (src/freebsd-calendar/usr.bin/calendar/calendars/calendar.freebsd (registry lines))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Daniel Eischen",
+  "a": null,
+  "b": {
+   "name": "Daniel Eischen",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Daniel Eischen (src/freebsd-calendar/usr.bin/calendar/calendars/calendar.freebsd (registry lines))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Eric Turgeon",
+  "a": null,
+  "b": {
+   "name": "Eric Turgeon",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Eric Turgeon (src/freebsd-calendar/usr.bin/calendar/calendars/calendar.freebsd (registry lines))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "James Gritton",
+  "a": null,
+  "b": {
+   "name": "James Gritton",
+   "aliases": [
+    "Jamie Gritton"
+   ],
+   "judge": "heisenbug",
+   "evidence": "James Gritton (src/freebsd-calendar/usr.bin/calendar/calendars/calendar.freebsd (registry lines))"
+  },
+  "batch": "batch-01.txt"
+ }
+]

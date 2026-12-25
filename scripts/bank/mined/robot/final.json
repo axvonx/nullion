@@ -1,0 +1,1373 @@
+{
+ "robot": [
+  {
+   "name": "Roomba",
+   "aliases": [
+    "iRobot Roomba"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Curiosity",
+   "aliases": [
+    "Curiosity rover",
+    "Mars Science Laboratory"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Perseverance",
+   "aliases": [
+    "Perseverance rover",
+    "Mars 2020 rover",
+    "Percy"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Spot",
+   "aliases": [
+    "Boston Dynamics Spot",
+    "SpotMini"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Atlas",
+   "aliases": [
+    "Boston Dynamics Atlas"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Opportunity",
+   "aliases": [
+    "Opportunity rover",
+    "MER-B"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Spirit",
+   "aliases": [
+    "Spirit rover",
+    "MER-A"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Canadarm",
+   "aliases": [
+    "Canadarm1",
+    "Shuttle Remote Manipulator System"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Pepper",
+   "aliases": [
+    "Pepper robot"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Optimus",
+   "aliases": [
+    "Tesla Optimus",
+    "Tesla Bot"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "LEGO Mindstorms",
+   "aliases": [
+    "Mindstorms",
+    "Lego Mindstorms NXT",
+    "Lego Mindstorms EV3",
+    "EV3",
+    "NXT",
+    "RCX",
+    "Robotics Invention System",
+    "Lego NXT",
+    "Mindstorms NXT",
+    "Mindstorms EV3",
+    "Lego EV3",
+    "NXT 2.0",
+    "Robot Inventor"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Sojourner",
+   "aliases": [
+    "Sojourner rover"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Unimate",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "NAO",
+   "aliases": [
+    "Aldebaran NAO",
+    "Nao robot"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "BigDog",
+   "aliases": [
+    "Boston Dynamics BigDog"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Shakey",
+   "aliases": [
+    "Shakey the robot"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Cheetah",
+   "aliases": [
+    "Boston Dynamics Cheetah"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Stretch",
+   "aliases": [
+    "Hello Robot Stretch",
+    "Boston Dynamics Stretch",
+    "Stretch 3"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Handle",
+   "aliases": [
+    "Boston Dynamics Handle"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "LittleDog",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PETMAN",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "LS3",
+   "aliases": [
+    "Legged Squad Support System",
+    "AlphaDog"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Cassie",
+   "aliases": [
+    "Agility Cassie",
+    "Agility Robotics Cassie"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Digit",
+   "aliases": [
+    "Agility Digit",
+    "Agility Robotics Digit"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "ANYmal",
+   "aliases": [
+    "ANYmal B",
+    "ANYmal C",
+    "ANYbotics ANYmal"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Apollo",
+   "aliases": [
+    "Apptronik Apollo",
+    "Apollo robot"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "AgileX PiPER",
+   "aliases": [
+    "PiPER",
+    "Piper arm"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ALOHA",
+   "aliases": [
+    "Mobile ALOHA"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "ARX L5",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Berkeley Humanoid",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Booster T1",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FANUC CRX",
+   "aliases": [
+    "CRX-5iA",
+    "FANUC CRX-5iA"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Flexiv Rizon",
+   "aliases": [
+    "Rizon",
+    "Rizon 4",
+    "Rizon 4s",
+    "Flexiv Rizon 4"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Fourier N1",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Franka Emika Panda",
+   "aliases": [
+    "Franka Panda",
+    "Panda arm"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Franka Research 3",
+   "aliases": [
+    "FR3",
+    "Franka FR3",
+    "FR3 Duo"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Barkour",
+   "aliases": [
+    "Google Barkour"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "NexArm",
+   "aliases": [
+    "Hiwonder NexArm"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "YAM",
+   "aliases": [
+    "I2RT YAM",
+    "YAM arm"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Kinova Gen3",
+   "aliases": [
+    "Gen3"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "KUKA LBR iiwa",
+   "aliases": [
+    "iiwa",
+    "LBR iiwa",
+    "KUKA iiwa",
+    "iiwa 14"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "LEAP Hand",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TALOS",
+   "aliases": [
+    "PAL TALOS"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TIAGo",
+   "aliases": [
+    "PAL TIAGo",
+    "TIAGo Dual"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Adam Lite",
+   "aliases": [
+    "PNDbotics Adam"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "RBQ-10",
+   "aliases": [
+    "Rainbow Robotics RBQ-10"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "RB-Y1",
+   "aliases": [
+    "Rainbow Robotics RB-Y1"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sawyer",
+   "aliases": [
+    "Rethink Sawyer",
+    "Rethink Robotics Sawyer"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "ROBOTIS OMY",
+   "aliases": [
+    "OMY",
+    "OMY-3M"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DARwIn-OP",
+   "aliases": [
+    "DARwIn",
+    "ROBOTIS OP",
+    "ROBOTIS OP3",
+    "OP3"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "SO-101",
+   "aliases": [
+    "SO-ARM101",
+    "SO-ARM100",
+    "SO-100"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "reBot DevArm",
+   "aliases": [
+    "reBot",
+    "Seeed reBot"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DEXEE",
+   "aliases": [
+    "Shadow DEXEE"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Shadow Hand",
+   "aliases": [
+    "Shadow Dexterous Hand"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Sharpa Wave",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TidyBot",
+   "aliases": [
+    "TidyBot++",
+    "Stanford TidyBot"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Aero Hand Open",
+   "aliases": [
+    "Aero Hand",
+    "TetherIA Aero Hand"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ToddlerBot",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ViperX",
+   "aliases": [
+    "ViperX 300",
+    "Trossen ViperX",
+    "VX300s"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "WidowX",
+   "aliases": [
+    "WidowX 250",
+    "WidowX AI",
+    "Trossen WidowX",
+    "WX250s"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "UFACTORY Lite 6",
+   "aliases": [
+    "Lite 6"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "xArm",
+   "aliases": [
+    "xArm7",
+    "UFACTORY xArm"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Unitree A1",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Unitree G1",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Unitree Go2",
+   "aliases": [
+    "Go2",
+    "Go1",
+    "Unitree Go1"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Unitree H1",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Unitree Z1",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "UR5",
+   "aliases": [
+    "UR5e",
+    "UR10",
+    "UR10e",
+    "Universal Robots UR5",
+    "Universal Robots UR10"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Allegro Hand",
+   "aliases": [
+    "Wonik Allegro Hand"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "iRobot Create",
+   "aliases": [
+    "Create 2",
+    "Roomba Create"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "PackBot",
+   "aliases": [
+    "iRobot PackBot"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Scooba",
+   "aliases": [
+    "iRobot Scooba"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Seaglider",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "XM1216 SUGV",
+   "aliases": [
+    "XM1216",
+    "XM1216 small unmanned ground vehicle",
+    "SUGV",
+    "Small Unmanned Ground Vehicle"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Astrobee",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "BRUIE",
+   "aliases": [
+    "Buoyant Rover for Under-Ice Exploration"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Dextre",
+   "aliases": [
+    "Special Purpose Dexterous Manipulator"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "European Robotic Arm",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "EELS",
+   "aliases": [
+    "Exobiology Extant Life Surveyor"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FEDOR",
+   "aliases": [
+    "Skybot F-850"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Idefix",
+   "aliases": [
+    "MMX rover",
+    "Idefix rover"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Justin",
+   "aliases": [
+    "Rollin' Justin",
+    "DLR Justin"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "K-10",
+   "aliases": [
+    "K10 rover",
+    "K-10 robot"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Kirobo",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LORAX",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MINERVA",
+   "aliases": [
+    "MINERVA-II",
+    "MINERVA rover"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mobile Servicing System",
+   "aliases": [
+    "MSS",
+    "Canadarm2"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Nomad",
+   "aliases": [
+    "Nomad rover"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Robonaut",
+   "aliases": [
+    "Robonaut 2",
+    "R2 Robonaut"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "SPHERES",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Valkyrie",
+   "aliases": [
+    "NASA Valkyrie"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Vyommitra",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Zhurong",
+   "aliases": [
+    "Zhurong rover"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Zoë",
+   "aliases": [
+    "Zoe rover"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Int-Ball",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Freddy",
+   "aliases": [
+    "Freddy II",
+    "Freddy robot"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Stanford Arm",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Navlab",
+   "aliases": [
+    "Navlab 5"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Raibert Hopper",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Xianxingzhe",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "HOAP",
+   "aliases": [
+    "HOAP-1",
+    "HOAP-2",
+    "Fujitsu HOAP"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Actroid",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "KHR-1",
+   "aliases": [
+    "Kondo KHR-1"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PKD Android",
+   "aliases": [
+    "Philip K. Dick android"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Wakamaru",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "REEM",
+   "aliases": [
+    "REEM-A",
+    "REEM-B",
+    "REEM-C"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "iCub",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Mahru",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Twendy-One",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Nexi",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Salvius",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Surena",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Kobian",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "HRP-4C",
+   "aliases": [
+    "HRP-4"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Poppy",
+   "aliases": [
+    "Poppy Humanoid"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Nadine",
+   "aliases": [
+    "Nadine robot"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "OceanOne",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Ayuda",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Shalu",
+   "aliases": [
+    "Robot Shalu"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TM Xplore I",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "NEO",
+   "aliases": [
+    "1X NEO",
+    "NEO robot"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "AIdol",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Agile ONE",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Gatsby",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Lunokhod",
+   "aliases": [
+    "Lunokhod 1",
+    "Lunokhod 2",
+    "Lunokhod 3",
+    "Lunokhod 0"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Yutu",
+   "aliases": [
+    "Yutu-2",
+    "Jade Rabbit"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Pragyan",
+   "aliases": [
+    "Pragyaan",
+    "Pragyan rover"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Rashid",
+   "aliases": [
+    "Rashid rover"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SORA-Q",
+   "aliases": [
+    "LEV-2"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Jinchan",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TENACIOUS",
+   "aliases": [
+    "Tenacious rover"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PrOP-M",
+   "aliases": [],
+   "judge": "heisenbug",
+   "pin": "bitflip"
+  },
+  {
+   "name": "Marsokhod",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Rosalind Franklin",
+   "aliases": [
+    "Rosalind Franklin rover",
+    "ExoMars rover"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "LEGO Spike Prime",
+   "aliases": [
+    "Spike Prime",
+    "LEGO Education SPIKE"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "REMUS",
+   "aliases": [
+    "REMUS 100",
+    "Mk 18 Swordfish"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ASIMO",
+   "aliases": [
+    "Honda ASIMO"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "AIBO",
+   "aliases": [
+    "Sony AIBO"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Sophia",
+   "aliases": [
+    "Sophia the Robot"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "da Vinci",
+   "aliases": [
+    "da Vinci Surgical System"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "HumanPlus",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Baxter",
+   "aliases": [
+    "Rethink Baxter"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "PUMA",
+   "aliases": [
+    "Unimation PUMA",
+    "PUMA 560"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Kismet",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "PARO",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "WABOT-1",
+   "aliases": [
+    "WABOT"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Stanford Cart",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Elektro",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Nereus",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Stanley",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Cozmo",
+   "aliases": [
+    "Anki Cozmo"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Braava",
+   "aliases": [
+    "iRobot Braava"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Kiva",
+   "aliases": [
+    "Kiva robot"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "TUG",
+   "aliases": [
+    "Aethon TUG"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Arduino Robot",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Lyappa arm",
+   "aliases": [
+    "Lyappa"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low"
+  }
+ ],
+ "_samename": {
+  "folded": {},
+  "joined": [],
+  "decisions": [
+   {
+    "a": "Roomba",
+    "b": "iRobot Create",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Roomba",
+    "b": "Scooba",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Spot",
+    "b": "Atlas",
+    "score": 0.91,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Spot",
+    "b": "BigDog",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Spot",
+    "b": "Cheetah",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Spot",
+    "b": "Stretch",
+    "score": 0.7,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Spot",
+    "b": "Handle",
+    "score": 0.91,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Atlas",
+    "b": "BigDog",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Atlas",
+    "b": "Cheetah",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Atlas",
+    "b": "Stretch",
+    "score": 0.64,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Atlas",
+    "b": "Handle",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Opportunity",
+    "b": "Spirit",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Canadarm",
+    "b": "Mobile Servicing System",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "NAO",
+    "b": "NEO",
+    "score": 0.25,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "BigDog",
+    "b": "Cheetah",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "BigDog",
+    "b": "Stretch",
+    "score": 0.32,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "BigDog",
+    "b": "Handle",
+    "score": 0.89,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Shakey",
+    "b": "Sophia",
+    "score": 0.08,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Cheetah",
+    "b": "Stretch",
+    "score": 0.41,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Cheetah",
+    "b": "Handle",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Stretch",
+    "b": "Handle",
+    "score": 0.83,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Cassie",
+    "b": "Digit",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "TALOS",
+    "b": "TIAGo",
+    "score": 0.65,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "RBQ-10",
+    "b": "RB-Y1",
+    "score": 0.9,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Sawyer",
+    "b": "Baxter",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ROBOTIS OMY",
+    "b": "DARwIn-OP",
+    "score": 0.82,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Aero Hand Open",
+    "b": "Allegro Hand",
+    "score": 0.57,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Unitree A1",
+    "b": "Unitree G1",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Unitree A1",
+    "b": "Unitree Go2",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Unitree A1",
+    "b": "Unitree H1",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Unitree A1",
+    "b": "Unitree Z1",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Unitree G1",
+    "b": "Unitree Go2",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Unitree G1",
+    "b": "Unitree H1",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Unitree G1",
+    "b": "Unitree Z1",
+    "score": 0.91,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Unitree Go2",
+    "b": "Unitree H1",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Unitree Go2",
+    "b": "Unitree Z1",
+    "score": 0.9,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Unitree H1",
+    "b": "Unitree Z1",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Stanford Arm",
+    "b": "Stanford Cart",
+    "score": 0.88,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Nadine",
+    "b": "Arduino Robot",
+    "score": 0.17,
+    "vetted": null,
+    "same": false
+   }
+  ]
+ },
+ "_context": {
+  "robot": [
+   "robot",
+   "robotic",
+   "robotics",
+   "rover"
+  ]
+ }
+}

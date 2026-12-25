@@ -1,0 +1,383 @@
+{
+ "educational-software": [
+  {
+   "name": "Duolingo",
+   "aliases": [],
+   "judge": "off-by-one",
+   "why": "consumer language learning app",
+   "n": [
+    1
+   ]
+  },
+  {
+   "name": "Kid Pix",
+   "aliases": [],
+   "judge": "npe",
+   "why": "scope: children's creativity edutainment",
+   "n": [
+    2
+   ]
+  },
+  {
+   "name": "Anki",
+   "aliases": [],
+   "judge": "npe",
+   "why": "consumer study app",
+   "n": [
+    3
+   ]
+  },
+  {
+   "name": "Quizlet",
+   "aliases": [],
+   "judge": "npe",
+   "why": "consumer study app",
+   "n": [
+    4
+   ]
+  },
+  {
+   "name": "Codecademy",
+   "aliases": [],
+   "judge": "npe",
+   "why": "consumer coding lessons",
+   "n": [
+    5
+   ]
+  },
+  {
+   "name": "Rosetta Stone",
+   "aliases": [],
+   "judge": "leak",
+   "why": "language learning program",
+   "n": [
+    6
+   ]
+  },
+  {
+   "name": "Brain Age",
+   "aliases": [],
+   "judge": "leak",
+   "why": "brain training game",
+   "n": [
+    7
+   ]
+  },
+  {
+   "name": "Big Brain Academy",
+   "aliases": [],
+   "judge": "race",
+   "why": "brain training game",
+   "n": [
+    8
+   ]
+  },
+  {
+   "name": "Minecraft Education",
+   "aliases": [
+    "Minecraft: Education Edition"
+   ],
+   "judge": "leak",
+   "why": "made for learning",
+   "n": [
+    9
+   ]
+  },
+  {
+   "name": "Logo",
+   "aliases": [],
+   "judge": "npe",
+   "why": "learning-to-program environment",
+   "n": [
+    10
+   ]
+  },
+  {
+   "name": "Typing Tutor",
+   "aliases": [],
+   "judge": "leak",
+   "why": "keyboarding program",
+   "n": [
+    11
+   ]
+  },
+  {
+   "name": "Tux Paint",
+   "aliases": [
+    "TuxPaint"
+   ],
+   "judge": "race",
+   "why": "children's drawing program",
+   "n": [
+    12
+   ]
+  },
+  {
+   "name": "Logisim",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "teaches digital logic",
+   "n": [
+    13
+   ]
+  },
+  {
+   "name": "Kiten",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Japanese study tool or dictionary",
+   "n": [
+    14
+   ]
+  },
+  {
+   "name": "Schule",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "listed educational game, little known",
+   "n": [
+    15
+   ]
+  },
+  {
+   "name": "Sonic's Schoolhouse",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "1990s Sonic edutainment title",
+   "n": [
+    16
+   ]
+  },
+  {
+   "name": "Inanimate Alice",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "digital story used for literacy",
+   "n": [
+    17
+   ]
+  },
+  {
+   "name": "Motoko-chan no Wonder Kitchen",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "possibly promotional more than educational",
+   "n": [
+    18
+   ]
+  },
+  {
+   "name": "Where's Waldo at the Circus",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "children's puzzle, maybe mainly entertainment",
+   "n": [
+    19
+   ]
+  },
+  {
+   "name": "Africa Quiz",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "obscure geography quiz app",
+   "n": [
+    20
+   ]
+  },
+  {
+   "name": "Geoperion",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "obscure listed educational game",
+   "n": [
+    21
+   ]
+  },
+  {
+   "name": "A.D.A.M. Life's Greatest Mysteries",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "children's anatomy edutainment",
+   "n": [
+    22
+   ]
+  },
+  {
+   "name": "Adventures with Barbie: Ocean Discovery",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "licensed adventure, teaching purpose unclear",
+   "n": [
+    23
+   ]
+  },
+  {
+   "name": "Chill Manor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "educational adventure, I.M. Meen sequel",
+   "n": [
+    24
+   ]
+  },
+  {
+   "name": "Hello, Mario!",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "purpose uncertain",
+   "n": [
+    25
+   ]
+  },
+  {
+   "name": "Kinect Sesame Street TV",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "interactive children's learning title",
+   "n": [
+    26
+   ]
+  },
+  {
+   "name": "Pokémon Project Studio",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "licensed creativity and printing software",
+   "n": [
+    27
+   ]
+  },
+  {
+   "name": "Promille",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "obscure awareness game",
+   "n": [
+    28
+   ]
+  },
+  {
+   "name": "SimPark",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Maxis Kids ecology edutainment",
+   "n": [
+    29
+   ]
+  },
+  {
+   "name": "Survival",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "obscure 1984 title",
+   "n": [
+    30
+   ]
+  },
+  {
+   "name": "The Backyard",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Broderbund early learning title",
+   "n": [
+    31
+   ]
+  },
+  {
+   "name": "Zurk's Rainforest Lab",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "children's science learning title",
+   "n": [
+    32
+   ]
+  },
+  {
+   "name": "Zoombinis Mountain Rescue",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Zoombinis series logic title",
+   "n": [
+    33
+   ]
+  },
+  {
+   "name": "Zoombinis Island Odyssey",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Zoombinis series logic title",
+   "n": [
+    34
+   ]
+  },
+  {
+   "name": "Pleco",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "mainly dictionary, with flashcards",
+   "n": [
+    35
+   ]
+  },
+  {
+   "name": "ChipWits",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "programming puzzle for learners",
+   "n": [
+    36
+   ]
+  },
+  {
+   "name": "Artspeak",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "beginner teaching programming language",
+   "n": [
+    37
+   ]
+  },
+  {
+   "name": "Atari Logo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Logo implementation for learners",
+   "n": [
+    38
+   ]
+  },
+  {
+   "name": "MSWLogo",
+   "aliases": [
+    "FMSLogo"
+   ],
+   "judge": "race",
+   "why": "Logo implementation for learners",
+   "n": [
+    39
+   ]
+  },
+  {
+   "name": "UCBLogo",
+   "aliases": [],
+   "judge": "race",
+   "why": "Logo implementation for learners",
+   "n": [
+    40
+   ]
+  }
+ ]
+}

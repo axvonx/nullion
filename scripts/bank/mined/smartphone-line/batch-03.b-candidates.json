@@ -1,0 +1,79 @@
+{
+ "smartphone-line": [
+  {
+   "name": "Lumia",
+   "aliases": [
+    "Nokia Lumia"
+   ],
+   "judge": "npe",
+   "evidence": "Worded series: Asha/Lumia/X (2011–2014) (Wikipedia page: List of Nokia products (list entries))"
+  },
+  {
+   "name": "Nokia Communicator",
+   "aliases": [
+    "Communicator"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Nokia 9xxx – Communicator series (1996–2007) (Wikipedia page: List of Nokia products (list entries))"
+  },
+  {
+   "name": "Nokia Nseries",
+   "aliases": [
+    "Nseries",
+    "Nokia N series",
+    "Nokia N-series"
+   ],
+   "judge": "leak",
+   "evidence": "Nseries (2005–2011) (Wikipedia page: List of Nokia products (list entries))"
+  },
+  {
+   "name": "Nokia Eseries",
+   "aliases": [
+    "Eseries",
+    "Nokia E series",
+    "Nokia E-series"
+   ],
+   "judge": "race",
+   "evidence": "Eseries (2006–2011) (Wikipedia page: List of Nokia products (list entries))"
+  },
+  {
+   "name": "Nokia C series",
+   "aliases": [
+    "Cseries",
+    "Nokia Cseries",
+    "Nokia C-series"
+   ],
+   "judge": "race",
+   "evidence": "Cseries (2010–2011) (Wikipedia page: List of Nokia products (list entries))"
+  },
+  {
+   "name": "Nokia X",
+   "aliases": [
+    "Nokia X series",
+    "Nokia Xseries",
+    "Nokia X family"
+   ],
+   "judge": "race",
+   "evidence": "Nokia X (Wikipedia page: List of Nokia products (list entries))"
+  },
+  {
+   "name": "N-Gage",
+   "aliases": [
+    "Nokia N-Gage",
+    "NGage"
+   ],
+   "judge": "leak",
+   "evidence": "N-Gage – Mobile gaming devices (2003–2004) (Wikipedia page: List of Nokia products (list entries))"
+  }
+ ],
+ "womm_candidates": [
+  "Lumia",
+  "N-Gage",
+  "Nokia Nseries"
+ ],
+ "bitflip_candidates": [
+  "Nokia Communicator",
+  "Nokia X",
+  "Nokia Eseries"
+ ]
+}

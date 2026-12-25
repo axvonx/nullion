@@ -1,0 +1,1297 @@
+{
+ "subkinds": [
+  {
+   "name": "desktop, files and media",
+   "answers": [
+    {
+     "name": "open",
+     "aliases": [],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "pbcopy",
+     "aliases": [
+      "pasteboard copy"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "pbpaste",
+     "aliases": [
+      "pasteboard paste"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "say",
+     "aliases": [
+      "text to speech"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "screencapture",
+     "aliases": [
+      "screen capture"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "afplay",
+     "aliases": [
+      "audio file play"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "mdfind",
+     "aliases": [
+      "spotlight search"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "sips",
+     "aliases": [
+      "scriptable image processing system"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "textutil",
+     "aliases": [
+      "text util"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "ditto",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "mdls",
+     "aliases": [
+      "metadata list"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "xattr",
+     "aliases": [
+      "extended attributes"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "qlmanage",
+     "aliases": [
+      "quick look manage"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "afconvert",
+     "aliases": [
+      "audio file convert"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "mdutil",
+     "aliases": [
+      "metadata util"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "SetFile",
+     "aliases": [
+      "setfile"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "GetFileInfo",
+     "aliases": [
+      "getfileinfo"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "afinfo",
+     "aliases": [
+      "audio file info"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "mdimport",
+     "aliases": [
+      "metadata import"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "chflags",
+     "aliases": [
+      "change flags"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "SplitForks",
+     "aliases": [
+      "splitforks"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "DeRez",
+     "aliases": [
+      "derez"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Rez",
+     "aliases": [
+      "rez"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "ibtool",
+     "aliases": [
+      "interface builder tool"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "tldr-pages/tldr",
+     "path": "pages/osx",
+     "why": "tldr macOS command pages"
+    },
+    {
+     "kind": "github",
+     "ref": "herrbischoff/awesome-macos-command-line",
+     "path": "README.md",
+     "why": "curated macOS CLI list"
+    },
+    {
+     "kind": "github",
+     "ref": "apple-oss-distributions/file_cmds",
+     "path": "",
+     "why": "Apple file command sources"
+    }
+   ]
+  },
+  {
+   "name": "disks, boot and backup",
+   "answers": [
+    {
+     "name": "diskutil",
+     "aliases": [
+      "disk utility"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "hdiutil",
+     "aliases": [
+      "hdi util",
+      "disk image util"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "tmutil",
+     "aliases": [
+      "time machine util"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "bless",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "nvram",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "fdesetup",
+     "aliases": [
+      "filevault setup"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "asr",
+     "aliases": [
+      "apple software restore"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "diskarbitration",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "fsck_hfs",
+     "aliases": [
+      "fsck hfs"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "newfs_hfs",
+     "aliases": [
+      "newfs hfs"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "mount_apfs",
+     "aliases": [
+      "mount apfs"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "newfs_apfs",
+     "aliases": [
+      "newfs apfs"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "fsck_apfs",
+     "aliases": [
+      "fsck apfs"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "diskimages-helper",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "hfs.util",
+     "aliases": [
+      "hfs util"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "apfs.util",
+     "aliases": [
+      "apfs util"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "drutil",
+     "aliases": [
+      "disc recording util"
+     ],
+     "depth": "mid"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "apple-oss-distributions/diskdev_cmds",
+     "path": "",
+     "why": "Apple disk command sources"
+    },
+    {
+     "kind": "github",
+     "ref": "tldr-pages/tldr",
+     "path": "pages/osx",
+     "why": "tldr macOS command pages"
+    }
+   ]
+  },
+  {
+   "name": "settings, power and system information",
+   "answers": [
+    {
+     "name": "defaults",
+     "aliases": [
+      "defaults write"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "caffeinate",
+     "aliases": [],
+     "depth": "npe"
+    },
+    {
+     "name": "pmset",
+     "aliases": [
+      "power management settings"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "sw_vers",
+     "aliases": [
+      "sw vers",
+      "software version"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "system_profiler",
+     "aliases": [
+      "system profiler"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "plutil",
+     "aliases": [
+      "plist util"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "scutil",
+     "aliases": [
+      "system configuration util"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "systemsetup",
+     "aliases": [
+      "system setup"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "ioreg",
+     "aliases": [
+      "io registry"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "PlistBuddy",
+     "aliases": [
+      "plistbuddy",
+      "/usr/libexec/PlistBuddy"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "powermetrics",
+     "aliases": [
+      "power metrics"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "kextstat",
+     "aliases": [
+      "kext stat"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "vm_stat",
+     "aliases": [
+      "vm stat"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "hostinfo",
+     "aliases": [
+      "host info"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "machine",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "atsutil",
+     "aliases": [
+      "ats util"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "lsregister",
+     "aliases": [
+      "ls register"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "ipconfig",
+     "aliases": [
+      "ip config"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "iostat",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "purge",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "mdmclient",
+     "aliases": [
+      "mdm client"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "dot_clean",
+     "aliases": [
+      "dot clean"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "herrbischoff/awesome-macos-command-line",
+     "path": "README.md",
+     "why": "settings and system tips"
+    },
+    {
+     "kind": "github",
+     "ref": "apple-oss-distributions/system_cmds",
+     "path": "",
+     "why": "Apple system command sources"
+    },
+    {
+     "kind": "github",
+     "ref": "tldr-pages/tldr",
+     "path": "pages/osx",
+     "why": "tldr macOS command pages"
+    }
+   ]
+  },
+  {
+   "name": "services, users, logs and automation",
+   "answers": [
+    {
+     "name": "launchctl",
+     "aliases": [
+      "launch control"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "osascript",
+     "aliases": [
+      "applescript",
+      "apple script"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "dscl",
+     "aliases": [
+      "directory service command line"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "log",
+     "aliases": [
+      "log show",
+      "log stream"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "shortcuts",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "sysadminctl",
+     "aliases": [
+      "sys admin ctl"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "automator",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "dseditgroup",
+     "aliases": [
+      "ds edit group"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "dscacheutil",
+     "aliases": [
+      "ds cache util"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "dsconfigad",
+     "aliases": [
+      "ds config ad"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "dsimport",
+     "aliases": [
+      "ds import"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "createhomedir",
+     "aliases": [
+      "create home dir"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "sharing",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "osacompile",
+     "aliases": [
+      "osa compile"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "osalang",
+     "aliases": [
+      "osa lang"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "launchd",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "nicl",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "niutil",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "asystem",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "syslog",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "mcxquery",
+     "aliases": [
+      "mcx query"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "herrbischoff/awesome-macos-command-line",
+     "path": "README.md",
+     "why": "automation and user tips"
+    },
+    {
+     "kind": "github",
+     "ref": "tldr-pages/tldr",
+     "path": "pages/osx",
+     "why": "tldr macOS command pages"
+    },
+    {
+     "kind": "github",
+     "ref": "apple-oss-distributions/system_cmds",
+     "path": "",
+     "why": "Apple system command sources"
+    }
+   ]
+  },
+  {
+   "name": "network",
+   "answers": [
+    {
+     "name": "networksetup",
+     "aliases": [
+      "network setup"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "airport",
+     "aliases": [
+      "airport utility"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "networkQuality",
+     "aliases": [
+      "network quality"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "dns-sd",
+     "aliases": [
+      "dns sd",
+      "dnssd"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "wdutil",
+     "aliases": [
+      "wd util",
+      "wireless diagnostics util"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "ipconfig",
+     "aliases": [
+      "ip config"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "scselect",
+     "aliases": [
+      "sc select"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "mDNSResponder",
+     "aliases": [
+      "mdnsresponder"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "nettop",
+     "aliases": [
+      "net top"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "netstat",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "arp",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "pfctl",
+     "aliases": [
+      "pf ctl"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "natpmp",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "ifconfig",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "traceroute6",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "wifivelocityd",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "nsupdate",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "sntp",
+     "aliases": [],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "apple-oss-distributions/network_cmds",
+     "path": "",
+     "why": "Apple network command sources"
+    },
+    {
+     "kind": "github",
+     "ref": "tldr-pages/tldr",
+     "path": "pages/osx",
+     "why": "tldr macOS command pages"
+    }
+   ]
+  },
+  {
+   "name": "security and management",
+   "answers": [
+    {
+     "name": "security",
+     "aliases": [
+      "security command"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "codesign",
+     "aliases": [
+      "code sign"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "spctl",
+     "aliases": [
+      "gatekeeper",
+      "sp ctl"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "csrutil",
+     "aliases": [
+      "sip",
+      "csr util"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "tccutil",
+     "aliases": [
+      "tcc util"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "profiles",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "authorizationdb",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "systemkeychain",
+     "aliases": [
+      "system keychain"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "srm",
+     "aliases": [
+      "secure remove"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "certtool",
+     "aliases": [
+      "cert tool"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "sandbox-exec",
+     "aliases": [
+      "sandbox exec"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "kextcache",
+     "aliases": [
+      "kext cache"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "openssl",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "csreq",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "requirement",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "keychain",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "authopen",
+     "aliases": [
+      "auth open"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "trustd",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "sudo_mdm",
+     "aliases": [],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "herrbischoff/awesome-macos-command-line",
+     "path": "README.md",
+     "why": "security tips"
+    },
+    {
+     "kind": "github",
+     "ref": "tldr-pages/tldr",
+     "path": "pages/osx",
+     "why": "tldr macOS command pages"
+    }
+   ]
+  },
+  {
+   "name": "software, installation and kernel extensions",
+   "answers": [
+    {
+     "name": "softwareupdate",
+     "aliases": [
+      "software update"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "installer",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "pkgutil",
+     "aliases": [
+      "pkg util"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "kextload",
+     "aliases": [
+      "kext load"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "kextunload",
+     "aliases": [
+      "kext unload"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "kmutil",
+     "aliases": [
+      "km util",
+      "kernel management util"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "pkgbuild",
+     "aliases": [
+      "pkg build"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "productbuild",
+     "aliases": [
+      "product build"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "lsbom",
+     "aliases": [
+      "ls bom"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "mkbom",
+     "aliases": [
+      "mk bom"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "systemextensionsctl",
+     "aliases": [
+      "system extensions ctl"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "productsign",
+     "aliases": [
+      "product sign"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "kextfind",
+     "aliases": [
+      "kext find"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "kextutil",
+     "aliases": [
+      "kext util"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "kextstat",
+     "aliases": [
+      "kext stat"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "ditto",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "xar",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "pax",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "rosetta",
+     "aliases": [
+      "softwareupdate install-rosetta"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "installer_app",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "bom",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "mas",
+     "aliases": [],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "herrbischoff/awesome-macos-command-line",
+     "path": "README.md",
+     "why": "software tips"
+    },
+    {
+     "kind": "github",
+     "ref": "tldr-pages/tldr",
+     "path": "pages/osx",
+     "why": "tldr macOS command pages"
+    }
+   ]
+  },
+  {
+   "name": "developer and diagnostic tools",
+   "answers": [
+    {
+     "name": "xcode-select",
+     "aliases": [
+      "xcode select"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "xcrun",
+     "aliases": [
+      "xc run"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "xcodebuild",
+     "aliases": [
+      "xcode build"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "otool",
+     "aliases": [
+      "object tool"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "lipo",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "install_name_tool",
+     "aliases": [
+      "install name tool"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "lldb",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "fs_usage",
+     "aliases": [
+      "fs usage"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "sample",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "vmmap",
+     "aliases": [
+      "vm map"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "leaks",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "xctrace",
+     "aliases": [
+      "xc trace"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "instruments",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "heap",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "malloc_history",
+     "aliases": [
+      "malloc history"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "spindump",
+     "aliases": [
+      "spin dump"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "dyld_info",
+     "aliases": [
+      "dyld info"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "nm",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "dsymutil",
+     "aliases": [
+      "dsym util"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "atos",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "codesign_allocate",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "lsof",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "swift",
+     "aliases": [
+      "swiftc"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "swift-build",
+     "aliases": [
+      "swift build"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "stringdups",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "lipo-info",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "vtool",
+     "aliases": [
+      "v tool"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "bitcode_strip",
+     "aliases": [
+      "bitcode strip"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "metal",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "nettop",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "top",
+     "aliases": [],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "herrbischoff/awesome-macos-command-line",
+     "path": "README.md",
+     "why": "developer tips"
+    },
+    {
+     "kind": "github",
+     "ref": "tldr-pages/tldr",
+     "path": "pages/osx",
+     "why": "tldr macOS command pages"
+    },
+    {
+     "kind": "github",
+     "ref": "apple-oss-distributions/system_cmds",
+     "path": "",
+     "why": "Apple system command sources"
+    }
+   ]
+  }
+ ],
+ "writer": "claude-sonnet-5-5"
+}

@@ -1,0 +1,3451 @@
+{
+ "tech-law": [
+  {
+   "name": "GDPR",
+   "aliases": [
+    "General Data Protection Regulation",
+    "EU General Data Protection Regulation"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "DMCA",
+   "aliases": [
+    "Digital Millennium Copyright Act"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "COPPA",
+   "aliases": [
+    "Children's Online Privacy Protection Act"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "SOPA",
+   "aliases": [
+    "Stop Online Piracy Act"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Patriot Act",
+   "aliases": [
+    "USA PATRIOT Act"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "HIPAA",
+   "aliases": [
+    "Health Insurance Portability and Accountability Act"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "CFAA",
+   "aliases": [
+    "Computer Fraud and Abuse Act",
+    "Federal Computer Crime Act"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Section 230",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "CCPA",
+   "aliases": [
+    "California Consumer Privacy Act"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "PIPA",
+   "aliases": [
+    "PROTECT IP Act"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "AI Act",
+   "aliases": [
+    "Artificial Intelligence Act",
+    "EU AI Act"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Digital Markets Act",
+   "aliases": [
+    "DMA"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Digital Services Act",
+   "aliases": [
+    "DSA"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "CAN-SPAM Act",
+   "aliases": [
+    "CAN-SPAM",
+    "CAN-SPAM Act of 2003"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Computer Misuse Act",
+   "aliases": [
+    "Computer Misuse Act 1990"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "ECPA",
+   "aliases": [
+    "Electronic Communications Privacy Act"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "CISPA",
+   "aliases": [
+    "Cyber Intelligence Sharing and Protection Act"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "CLOUD Act",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Data Protection Act",
+   "aliases": [
+    "Data Protection Act 1998",
+    "Data Protection Act 2018",
+    "DPA 2018",
+    "UK Data Protection Act 2018"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Online Safety Act",
+   "aliases": [
+    "Online Safety Act 2023",
+    "Online Safety Act 2021",
+    "Australian Online Safety Act 2021"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Kids Online Safety Act",
+   "aliases": [
+    "KOSA"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "FERPA",
+   "aliases": [
+    "Family Educational Rights and Privacy Act"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Gramm-Leach-Bliley Act",
+   "aliases": [
+    "GLBA",
+    "Gramm–Leach–Bliley Act"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "eIDAS",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "NIS2",
+   "aliases": [
+    "NIS2 Directive"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "BIPA",
+   "aliases": [
+    "Biometric Information Privacy Act"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "CALEA",
+   "aliases": [
+    "Communications Assistance for Law Enforcement Act"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Stored Communications Act",
+   "aliases": [
+    "SCA"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Communications Decency Act",
+   "aliases": [
+    "CDA"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Child Online Protection Act",
+   "aliases": [
+    "COPA"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Children's Internet Protection Act",
+   "aliases": [
+    "CIPA"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Anticybersquatting Consumer Protection Act",
+   "aliases": [
+    "ACPA"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Bill C-30",
+   "aliases": [
+    "Protecting Children from Internet Predators Act"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CalOPPA",
+   "aliases": [
+    "California Online Privacy Protection Act"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "California Senate Bill 1386",
+   "aliases": [
+    "SB 1386",
+    "California SB 1386"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "COICA",
+   "aliases": [
+    "Combating Online Infringement and Counterfeits Act"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Computer Security Act of 1987",
+   "aliases": [
+    "Computer Security Act"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Cyber Resilience Act",
+   "aliases": [
+    "CRA"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Cybersecurity Act",
+   "aliases": [
+    "EU Cybersecurity Act"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Cybercrime Prevention Act of 2012",
+   "aliases": [
+    "Cybercrime Prevention Act"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Cybercrimes Act",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DADVSI",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Data Protection and Digital Information Bill",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Data Retention and Investigatory Powers Act",
+   "aliases": [
+    "DRIPA",
+    "Data Retention and Investigatory Powers Act 2014"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Deleting Online Predators Act",
+   "aliases": [
+    "DOPA"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Digital Economy Act",
+   "aliases": [
+    "Digital Economy Act 2010"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Draft Communications Data Bill",
+   "aliases": [
+    "Communications Data Bill",
+    "Snoopers' Charter"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "E-Government Act",
+   "aliases": [
+    "E-Government Act of 2002"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Electronic Commerce Protection Act",
+   "aliases": [
+    "CASL"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ESIGN Act",
+   "aliases": [
+    "ESIGN",
+    "Electronic Signatures in Global and National Commerce Act"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Email Privacy Act",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FISMA",
+   "aliases": [
+    "Federal Information Security Management Act",
+    "Federal Information Security Modernization Act"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Geolocation Privacy and Surveillance Act",
+   "aliases": [
+    "GPS Act"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "HADOPI law",
+   "aliases": [
+    "HADOPI"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "High Performance Computing Act",
+   "aliases": [
+    "High Performance Computing Act of 1991",
+    "Gore Bill"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Information Technology Act",
+   "aliases": [
+    "IT Act",
+    "IT Act 2000",
+    "Information Technology Act, 2000"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Information Technology Rules, 2021",
+   "aliases": [
+    "IT Rules 2021",
+    "Information Technology Rules"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Internet Freedom and Nondiscrimination Act",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Internet Radio Equality Act",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Intimate Privacy Protection Act",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Investigatory Powers Act",
+   "aliases": [
+    "Investigatory Powers Act 2016"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Kids Off Social Media Act",
+   "aliases": [
+    "KOSMA"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Ley Sinde",
+   "aliases": [
+    "Sinde Law"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Section 117 of the Copyright Act",
+   "aliases": [
+    "17 U.S.C. 117",
+    "Section 117"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Louisiana Software License Enforcement Act",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "National Information Infrastructure Protection Act",
+   "aliases": [
+    "NIIPA"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "National Quantum Initiative Act",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "NET Act",
+   "aliases": [
+    "No Electronic Theft Act"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "OCILLA",
+   "aliases": [
+    "Online Copyright Infringement Liability Limitation Act"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "OPEN Act",
+   "aliases": [
+    "Online Protection and Enforcement of Digital Trade Act"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Online Safety Amendment (Social Media Minimum Age) Act",
+   "aliases": [
+    "Social Media Minimum Age Act",
+    "Online Safety Amendment (Social Media Minimum Age) Act 2024"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Personal Data Protection Bill",
+   "aliases": [
+    "Personal Data Protection Bill, 2019"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Police and Justice Act 2006",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Protecting Children from Internet Pornographers Act",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Protecting Kids From Social Media Act",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Protection of Freedoms Act",
+   "aliases": [
+    "Protection of Freedoms Act 2012"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "RIPA",
+   "aliases": [
+    "Regulation of Investigatory Powers Act",
+    "Regulation of Investigatory Powers Act 2000"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Russian Internet Restriction Bill",
+   "aliases": [
+    "Russian Internet blacklist law"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SAFE For Kids Act",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SCOPE Act",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Social Media (Age-Restricted Users) Bill",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Cyber Defamation Law",
+   "aliases": [
+    "South Korean cyber defamation law"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Spam Act 2003",
+   "aliases": [
+    "Spam Act"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "UCITA",
+   "aliases": [
+    "Uniform Computer Information Transactions Act"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "UETA",
+   "aliases": [
+    "Uniform Electronic Transactions Act"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Unlocking Consumer Choice and Wireless Competition Act",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Utah Social Media Regulation Act",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CPRA",
+   "aliases": [
+    "California Privacy Rights Act"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Shine the Light law",
+   "aliases": [
+    "California Shine the Light law"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Delete Act",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LGPD",
+   "aliases": [
+    "General Personal Data Protection Law",
+    "Lei Geral de Proteção de Dados"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Internet Governance Policy Act",
+   "aliases": [
+    "An act to affirm the policy of the United States regarding Internet governance"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CLASSICS Act",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Cybersecurity Information Sharing Act",
+   "aliases": [
+    "CISA"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Digital Media Consumers' Rights Act",
+   "aliases": [
+    "DMCRA"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "EARN IT Act",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "FOSTA-SESTA",
+   "aliases": [
+    "FOSTA",
+    "SESTA"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Internet Safety Act",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Music Modernization Act",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Parental Rights in Social Media Act",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Personal Data Privacy and Security Act",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Protecting Americans from Foreign Adversary Controlled Applications Act",
+   "aliases": [
+    "PAFACA",
+    "TikTok ban",
+    "Public Law 118-50"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "RESTRICT Act",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ROSCA",
+   "aliases": [
+    "Restore Online Shoppers' Confidence Act"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Social Media Parental Notification Act",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TAKE IT DOWN Act",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Texas SB 2420",
+   "aliases": [
+    "Texas App Store Accountability Act"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Unlocking Technology Act",
+   "aliases": [
+    "The Unlocking Technology Act of 2013"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Virginia Senate Bill 854",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Walker Montgomery Protecting Children Online Act",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "American Data Privacy and Protection Act",
+   "aliases": [
+    "ADPPA"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Benjamin Franklin True Patriot Act",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Cable Communications Policy Act",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CIPSEA",
+   "aliases": [
+    "Confidential Information Protection and Statistical Efficiency Act"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Daniel Anderl Judicial Security and Privacy Act",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Driver's Privacy Protection Act",
+   "aliases": [
+    "DPPA"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Electronic Surveillance Modernization Act",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Omnibus Crime Control and Safe Streets Act",
+   "aliases": [
+    "Wiretap Act"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Privacy Act of 1974",
+   "aliases": [
+    "Privacy Act"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Privacy Protection Act of 1980",
+   "aliases": [
+    "Privacy Protection Act"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Right to Financial Privacy Act",
+   "aliases": [
+    "RFPA"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Telephone Consumer Protection Act",
+   "aliases": [
+    "TCPA"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Telephone Records and Privacy Protection Act",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Video Privacy Protection Act",
+   "aliases": [
+    "VPPA"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Data Act",
+   "aliases": [
+    "EU Data Act"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Data Governance Act",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Digital Fairness Act",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DORA",
+   "aliases": [
+    "Digital Operational Resilience Act"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "European Chips Act",
+   "aliases": [
+    "Chips Act",
+    "EU Chips Act"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "European Health Data Space",
+   "aliases": [
+    "EHDS"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "EU roaming regulation",
+   "aliases": [
+    "Roaming Regulation",
+    "EU roaming regulations",
+    "European Union roaming regulations"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Interoperable Europe Act",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MiCA",
+   "aliases": [
+    "Markets in Crypto-Assets"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Net Neutrality Regulation",
+   "aliases": [
+    "Open Internet Regulation"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Chat Control",
+   "aliases": [
+    "Regulation to Prevent and Combat Child Sexual Abuse",
+    "CSAR"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Political Advertising Regulation",
+   "aliases": [
+    "Transparency and Targeting of Political Advertising Regulation"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "EU Kids Act",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Bundesdatenschutzgesetz",
+   "aliases": [
+    "BDSG",
+    "Federal Data Protection Act"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Datalagen",
+   "aliases": [
+    "Swedish Data Act",
+    "Data Act (Sweden)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Data Protection (Jersey) Law",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Data Protection Directive",
+   "aliases": [
+    "Directive 95/46/EC"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Data Retention Directive",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Database Directive",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ePrivacy Directive",
+   "aliases": [
+    "Cookie Directive",
+    "Cookie Law"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "E-Commerce Directive",
+   "aliases": [
+    "Electronic Commerce Directive"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "LOPD",
+   "aliases": [
+    "Ley Orgánica de Protección de Datos de Carácter Personal"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LOPDGDD",
+   "aliases": [
+    "Organic Law on Protection of Personal Data and Guarantee of Digital Rights"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Audiovisual Media Services Directive",
+   "aliases": [
+    "AVMSD"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Software Directive",
+   "aliases": [
+    "Computer Programs Directive"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Conditional Access Directive",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "InfoSoc Directive",
+   "aliases": [
+    "Copyright and Information Society Directive",
+    "Information Society Directive"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Product Liability Directive",
+   "aliases": [
+    "Directive (EU) 2024/2853"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Copyright Directive",
+   "aliases": [
+    "Directive on Copyright in the Digital Single Market",
+    "DSM Directive",
+    "Copyright in the Digital Single Market Directive"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Open Data Directive",
+   "aliases": [
+    "Directive on the re-use of public sector information",
+    "PSI Directive",
+    "Public Sector Information Directive"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "E-Money Directive",
+   "aliases": [
+    "Electronic Money Directive"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "European Electronic Communications Code",
+   "aliases": [
+    "Electronic Communications Code Directive",
+    "EECC"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Electronic Signatures Directive",
+   "aliases": [
+    "Directive 1999/93/EC"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "European Accessibility Act",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Framework Directive",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PSD2",
+   "aliases": [
+    "Payment Services Directive"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Radio Equipment Directive",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Universal Service Directive",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Web Accessibility Directive",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FCRA",
+   "aliases": [
+    "Fair Credit Reporting Act"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Medical Computer Crime Act",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Economic Espionage Act",
+   "aliases": [
+    "Economic and Protection of Proprietary Information Act"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Ley de Firma Digital",
+   "aliases": [
+    "Ley 25.506",
+    "Argentine Digital Signature Law"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Signature Act",
+   "aliases": [
+    "Signature Law",
+    "Signaturgesetz",
+    "German Signature Law",
+    "Austrian Signature Law",
+    "Signaturgesetz 2001",
+    "German Signature Act"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Electronic Signature Act",
+   "aliases": [
+    "Electronic Signature Law",
+    "Act on Electronic Signatures",
+    "Lov om elektroniske signaturer"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Digital Signature Act",
+   "aliases": [
+    "Digital Signature Law",
+    "Law on Electronic Digital Signature",
+    "Digital Signatures Act"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Digital Signature Regulations",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Laki vahvasta sähköisestä tunnistamisesta ja sähköisistä allekirjoituksista",
+   "aliases": [
+    "Finnish Strong Electronic Identification Act"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Electronic Commerce Act",
+   "aliases": [
+    "Loi du 14 août 2000 relative au commerce électronique",
+    "Irish Electronic Commerce Act",
+    "Maltese Electronic Commerce Act",
+    "Loi relative au commerce électronique"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Codice dell'Amministrazione Digitale",
+   "aliases": [
+    "Digital Administration Code"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Electronic Documents Law",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Electronic Business and Electronic Signature Act",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Ley 6/2020",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Qualified Electronic Signatures Act",
+   "aliases": [
+    "SFS 2000:832"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Electronic Transactions Act",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Ley para el Reconocimiento de las Comunicaciones y Firmas Electrónicas",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Law on Electronic Information and Transactions",
+   "aliases": [
+    "UU ITE",
+    "Law No. 11/2008"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Ley de Firmas y Certificados Digitales",
+   "aliases": [
+    "Ley 27269"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Electronic Communications and Transactions Act",
+   "aliases": [
+    "ECTA"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ZertES",
+   "aliases": [
+    "Federal Law on Certification Services Concerning the Electronic Signature"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Law on Electronic Trust Services",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Electronic Communications Act",
+   "aliases": [
+    "Electronic Communications Act 2000"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Electronic Signatures Regulations 2002",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "NIS Directive",
+   "aliases": [
+    "Network and Information Security Directive"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "EU international calls regulation",
+   "aliases": [
+    "EU international calls regulations",
+    "European Union international calls regulations"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Platform Work Directive",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Law on Electronic Document and Digital Signature",
+   "aliases": [
+    "Lege cu privire la documentul electronic şi semnătura digitală",
+    "Law about Electronic Document and Digital Signature"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "American Innovation and Competitiveness Act",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Homeland Security Act",
+   "aliases": [
+    "Homeland Security Act of 2002"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Decreto 2628/02",
+   "aliases": [
+    "Decree 2628/02"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Decreto 724/06",
+   "aliases": [
+    "Decree 724/06"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Decree 333 of 2014",
+   "aliases": [
+    "Decreto 333 de 2014"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Belgian Signature Law",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Czech Act on Electronic Signatures",
+   "aliases": [
+    "Act 227/2000"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Greek Presidential Decree 150/2001",
+   "aliases": [
+    "Presidential Decree 150/2001"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Hungarian Act on Electronic Signatures",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Lög um rafrænar undirskriftir",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Lithuanian Law on Electronic Signature",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Legea semnăturii electronice",
+   "aliases": [
+    "Law 455/2001"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Slovak Act on Electronic Signature",
+   "aliases": [
+    "Act no. 215/2002"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Law Concerning Electronic Signatures and Certification Services",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Law of Electronic Signatures",
+   "aliases": [
+    "LFEA"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Federal Law on Electronic Signature",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Brooks Act",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Loi Informatique et Libertés",
+   "aliases": [
+    "French Data Protection Act"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Hessian Data Protection Act",
+   "aliases": [
+    "Hessisches Datenschutzgesetz"
+   ],
+   "judge": "heisenbug",
+   "pin": "bitflip"
+  },
+  {
+   "name": "Utah Digital Signature Act",
+   "aliases": [],
+   "judge": "heisenbug"
+  }
+ ],
+ "_samename": {
+  "folded": {},
+  "joined": [],
+  "decisions": [
+   {
+    "a": "GDPR",
+    "b": "LGPD",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "GDPR",
+    "b": "Bundesdatenschutzgesetz",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "DMCA",
+    "b": "Digital Markets Act",
+    "score": 0.74,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "DMCA",
+    "b": "Digital Media Consumers' Rights Act",
+    "score": 0.89,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "COPPA",
+    "b": "Child Online Protection Act",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "COPPA",
+    "b": "Children's Internet Protection Act",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "COPPA",
+    "b": "CalOPPA",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "COPPA",
+    "b": "Driver's Privacy Protection Act",
+    "score": 0.25,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "COPPA",
+    "b": "Privacy Act of 1974",
+    "score": 0.86,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "COPPA",
+    "b": "Privacy Protection Act of 1980",
+    "score": 0.75,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "COPPA",
+    "b": "Video Privacy Protection Act",
+    "score": 0.63,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SOPA",
+    "b": "Child Online Protection Act",
+    "score": 0.85,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SOPA",
+    "b": "Deleting Online Predators Act",
+    "score": 0.7,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Patriot Act",
+    "b": "Benjamin Franklin True Patriot Act",
+    "score": 1.12,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "CFAA",
+    "b": "Medical Computer Crime Act",
+    "score": 0.57,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CCPA",
+    "b": "ECPA",
+    "score": 0.91,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CCPA",
+    "b": "Child Online Protection Act",
+    "score": 0.77,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CCPA",
+    "b": "Children's Internet Protection Act",
+    "score": 0.75,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CCPA",
+    "b": "Anticybersquatting Consumer Protection Act",
+    "score": 0.82,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CCPA",
+    "b": "CalOPPA",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CCPA",
+    "b": "CPRA",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "CCPA",
+    "b": "Cable Communications Policy Act",
+    "score": 0.63,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CCPA",
+    "b": "Privacy Act of 1974",
+    "score": 0.86,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CCPA",
+    "b": "Telephone Consumer Protection Act",
+    "score": 0.77,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "PIPA",
+    "b": "Data Protection Act",
+    "score": 0.62,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "PIPA",
+    "b": "BIPA",
+    "score": 0.22,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "PIPA",
+    "b": "Children's Internet Protection Act",
+    "score": 0.76,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "PIPA",
+    "b": "RIPA",
+    "score": 0.34,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "PIPA",
+    "b": "Driver's Privacy Protection Act",
+    "score": 0.15,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "PIPA",
+    "b": "Video Privacy Protection Act",
+    "score": 0.22,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "AI Act",
+    "b": "Cybersecurity Act",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "AI Act",
+    "b": "Information Technology Act",
+    "score": 0.52,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "AI Act",
+    "b": "EARN IT Act",
+    "score": 0.62,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "AI Act",
+    "b": "Data Act",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "AI Act",
+    "b": "European Chips Act",
+    "score": 0.85,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "AI Act",
+    "b": "EU Kids Act",
+    "score": 0.52,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Digital Markets Act",
+    "b": "Digital Services Act",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Digital Markets Act",
+    "b": "Digital Economy Act",
+    "score": 0.74,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Digital Markets Act",
+    "b": "Digital Media Consumers' Rights Act",
+    "score": 0.47,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Digital Markets Act",
+    "b": "Digital Fairness Act",
+    "score": 1.11,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Digital Markets Act",
+    "b": "Digital Signature Act",
+    "score": 0.56,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Digital Services Act",
+    "b": "Digital Economy Act",
+    "score": 0.73,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Digital Services Act",
+    "b": "SAFE For Kids Act",
+    "score": 0.75,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Digital Services Act",
+    "b": "Omnibus Crime Control and Safe Streets Act",
+    "score": 0.19,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Digital Services Act",
+    "b": "Telephone Records and Privacy Protection Act",
+    "score": 0.51,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Digital Services Act",
+    "b": "Digital Fairness Act",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Digital Services Act",
+    "b": "EU Kids Act",
+    "score": 0.5,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Digital Services Act",
+    "b": "Digital Signature Act",
+    "score": 0.64,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CAN-SPAM Act",
+    "b": "Spam Act 2003",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Computer Misuse Act",
+    "b": "Computer Security Act of 1987",
+    "score": 0.63,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ECPA",
+    "b": "Child Online Protection Act",
+    "score": 0.85,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ECPA",
+    "b": "Children's Internet Protection Act",
+    "score": 0.79,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ECPA",
+    "b": "Anticybersquatting Consumer Protection Act",
+    "score": 0.78,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ECPA",
+    "b": "Electronic Commerce Protection Act",
+    "score": 0.58,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ECPA",
+    "b": "CPRA",
+    "score": 0.78,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ECPA",
+    "b": "Privacy Act of 1974",
+    "score": 0.78,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ECPA",
+    "b": "Telephone Consumer Protection Act",
+    "score": 0.86,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ECPA",
+    "b": "European Electronic Communications Code",
+    "score": 0.9,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ECPA",
+    "b": "Electronic Communications and Transactions Act",
+    "score": 0.84,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ECPA",
+    "b": "Electronic Communications Act",
+    "score": 0.87,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CISPA",
+    "b": "Children's Internet Protection Act",
+    "score": 0.73,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CISPA",
+    "b": "Cybersecurity Information Sharing Act",
+    "score": 1.06,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Data Protection Act",
+    "b": "Protection of Freedoms Act",
+    "score": 0.69,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Data Protection Act",
+    "b": "American Data Privacy and Protection Act",
+    "score": 0.89,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Data Protection Act",
+    "b": "Privacy Protection Act of 1980",
+    "score": 0.67,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Data Protection Act",
+    "b": "Data Act",
+    "score": 0.89,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Data Protection Act",
+    "b": "Data Governance Act",
+    "score": 0.76,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Data Protection Act",
+    "b": "Bundesdatenschutzgesetz",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Data Protection Act",
+    "b": "Datalagen",
+    "score": 0.81,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Data Protection Act",
+    "b": "Data Protection (Jersey) Law",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Data Protection Act",
+    "b": "Data Protection Directive",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Data Protection Act",
+    "b": "Loi Informatique et Libertés",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Data Protection Act",
+    "b": "Hessian Data Protection Act",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Online Safety Act",
+    "b": "Kids Online Safety Act",
+    "score": 0.91,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Online Safety Act",
+    "b": "Online Safety Amendment (Social Media Minimum Age) Act",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Online Safety Act",
+    "b": "Internet Safety Act",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Kids Online Safety Act",
+    "b": "Kids Off Social Media Act",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "FERPA",
+    "b": "CPRA",
+    "score": 0.66,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "FERPA",
+    "b": "Privacy Act of 1974",
+    "score": 0.75,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "NIS2",
+    "b": "InfoSoc Directive",
+    "score": 0.67,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "NIS2",
+    "b": "Copyright Directive",
+    "score": 0.7,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "NIS2",
+    "b": "Open Data Directive",
+    "score": 0.63,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "NIS2",
+    "b": "NIS Directive",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "BIPA",
+    "b": "Children's Internet Protection Act",
+    "score": 0.33,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "BIPA",
+    "b": "RIPA",
+    "score": 0.48,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "BIPA",
+    "b": "Privacy Act of 1974",
+    "score": 0.75,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Stored Communications Act",
+    "b": "Communications Decency Act",
+    "score": 0.91,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Stored Communications Act",
+    "b": "ROSCA",
+    "score": 0.41,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Stored Communications Act",
+    "b": "Electronic Communications Act",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Communications Decency Act",
+    "b": "Electronic Communications Act",
+    "score": 0.75,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Child Online Protection Act",
+    "b": "Children's Internet Protection Act",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Child Online Protection Act",
+    "b": "Anticybersquatting Consumer Protection Act",
+    "score": 0.78,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Child Online Protection Act",
+    "b": "CalOPPA",
+    "score": 0.8,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Child Online Protection Act",
+    "b": "Deleting Online Predators Act",
+    "score": 0.9,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Child Online Protection Act",
+    "b": "CPRA",
+    "score": 0.53,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Child Online Protection Act",
+    "b": "Telephone Consumer Protection Act",
+    "score": 0.52,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Children's Internet Protection Act",
+    "b": "Anticybersquatting Consumer Protection Act",
+    "score": 0.75,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Children's Internet Protection Act",
+    "b": "RIPA",
+    "score": 0.33,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Children's Internet Protection Act",
+    "b": "CPRA",
+    "score": 0.56,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Children's Internet Protection Act",
+    "b": "Cybersecurity Information Sharing Act",
+    "score": 0.74,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Children's Internet Protection Act",
+    "b": "CIPSEA",
+    "score": 0.32,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Children's Internet Protection Act",
+    "b": "Telephone Consumer Protection Act",
+    "score": 0.55,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Anticybersquatting Consumer Protection Act",
+    "b": "CPRA",
+    "score": 0.67,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Anticybersquatting Consumer Protection Act",
+    "b": "Telephone Consumer Protection Act",
+    "score": 0.7,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Bill C-30",
+    "b": "Protecting Children from Internet Pornographers Act",
+    "score": 1.32,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "CalOPPA",
+    "b": "Intimate Privacy Protection Act",
+    "score": 0.74,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CalOPPA",
+    "b": "CPRA",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "CalOPPA",
+    "b": "Privacy Act of 1974",
+    "score": 0.84,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CalOPPA",
+    "b": "Privacy Protection Act of 1980",
+    "score": 0.71,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CalOPPA",
+    "b": "Video Privacy Protection Act",
+    "score": 0.73,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Computer Security Act of 1987",
+    "b": "Cybersecurity Act",
+    "score": 0.61,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Computer Security Act of 1987",
+    "b": "Homeland Security Act",
+    "score": 0.47,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Cyber Resilience Act",
+    "b": "CPRA",
+    "score": 0.41,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Cyber Resilience Act",
+    "b": "Digital Media Consumers' Rights Act",
+    "score": 0.39,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Cyber Resilience Act",
+    "b": "FCRA",
+    "score": 0.21,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Cybersecurity Act",
+    "b": "Cybersecurity Information Sharing Act",
+    "score": 0.84,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Cybersecurity Act",
+    "b": "Data Act",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Cybersecurity Act",
+    "b": "European Chips Act",
+    "score": 0.75,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Cybersecurity Act",
+    "b": "EU Kids Act",
+    "score": 0.45,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Data Protection and Digital Information Bill",
+    "b": "Personal Data Protection Bill",
+    "score": 0.78,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Data Retention and Investigatory Powers Act",
+    "b": "Investigatory Powers Act",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Data Retention and Investigatory Powers Act",
+    "b": "RIPA",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Data Retention and Investigatory Powers Act",
+    "b": "Data Act",
+    "score": 0.45,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Deleting Online Predators Act",
+    "b": "Driver's Privacy Protection Act",
+    "score": 0.23,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Deleting Online Predators Act",
+    "b": "DORA",
+    "score": 0.21,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Digital Economy Act",
+    "b": "Digital Fairness Act",
+    "score": 0.41,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Digital Economy Act",
+    "b": "Digital Signature Act",
+    "score": 0.54,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Electronic Commerce Protection Act",
+    "b": "Telephone Consumer Protection Act",
+    "score": 0.84,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Electronic Commerce Protection Act",
+    "b": "E-Commerce Directive",
+    "score": 0.88,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Electronic Commerce Protection Act",
+    "b": "Electronic Commerce Act",
+    "score": 0.89,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Electronic Commerce Protection Act",
+    "b": "Electronic Communications Act",
+    "score": 0.71,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ESIGN Act",
+    "b": "Electronic Signature Act",
+    "score": 1.23,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "ESIGN Act",
+    "b": "Electronic Commerce Act",
+    "score": 0.84,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Email Privacy Act",
+    "b": "Privacy Act of 1974",
+    "score": 0.72,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Email Privacy Act",
+    "b": "Privacy Protection Act of 1980",
+    "score": 0.6,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Geolocation Privacy and Surveillance Act",
+    "b": "Privacy Act of 1974",
+    "score": 0.67,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Information Technology Act",
+    "b": "Information Technology Rules, 2021",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Information Technology Act",
+    "b": "EARN IT Act",
+    "score": 0.3,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Information Technology Act",
+    "b": "TAKE IT DOWN Act",
+    "score": 0.19,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Information Technology Act",
+    "b": "Unlocking Technology Act",
+    "score": 0.29,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Intimate Privacy Protection Act",
+    "b": "American Data Privacy and Protection Act",
+    "score": 0.67,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Intimate Privacy Protection Act",
+    "b": "Driver's Privacy Protection Act",
+    "score": 0.45,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Intimate Privacy Protection Act",
+    "b": "Privacy Act of 1974",
+    "score": 0.64,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Intimate Privacy Protection Act",
+    "b": "Privacy Protection Act of 1980",
+    "score": 0.64,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Intimate Privacy Protection Act",
+    "b": "Telephone Records and Privacy Protection Act",
+    "score": 0.85,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Intimate Privacy Protection Act",
+    "b": "Video Privacy Protection Act",
+    "score": 0.6,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Investigatory Powers Act",
+    "b": "RIPA",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Kids Off Social Media Act",
+    "b": "Protecting Kids From Social Media Act",
+    "score": 1.68,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "OPEN Act",
+    "b": "SCOPE Act",
+    "score": 0.83,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Personal Data Protection Bill",
+    "b": "LGPD",
+    "score": 0.91,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Protection of Freedoms Act",
+    "b": "Privacy Protection Act of 1980",
+    "score": 0.28,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "RIPA",
+    "b": "Right to Financial Privacy Act",
+    "score": 0.27,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SAFE For Kids Act",
+    "b": "EU Kids Act",
+    "score": 0.73,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "UCITA",
+    "b": "UETA",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "UETA",
+    "b": "Electronic Transactions Act",
+    "score": 1.27,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "UETA",
+    "b": "Electronic Communications and Transactions Act",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CPRA",
+    "b": "Privacy Act of 1974",
+    "score": 0.83,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CPRA",
+    "b": "Telephone Consumer Protection Act",
+    "score": 0.64,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CPRA",
+    "b": "FCRA",
+    "score": 0.65,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "LGPD",
+    "b": "Data Protection (Jersey) Law",
+    "score": 0.76,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "LGPD",
+    "b": "LOPD",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Cybersecurity Information Sharing Act",
+    "b": "CIPSEA",
+    "score": 0.59,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Parental Rights in Social Media Act",
+    "b": "Social Media Parental Notification Act",
+    "score": 1.3,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Personal Data Privacy and Security Act",
+    "b": "Privacy Act of 1974",
+    "score": 0.81,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Personal Data Privacy and Security Act",
+    "b": "Data Act",
+    "score": 0.4,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "American Data Privacy and Protection Act",
+    "b": "Driver's Privacy Protection Act",
+    "score": 0.65,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "American Data Privacy and Protection Act",
+    "b": "Privacy Act of 1974",
+    "score": 0.85,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "American Data Privacy and Protection Act",
+    "b": "Privacy Protection Act of 1980",
+    "score": 0.78,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "American Data Privacy and Protection Act",
+    "b": "Video Privacy Protection Act",
+    "score": 0.78,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "American Data Privacy and Protection Act",
+    "b": "Data Act",
+    "score": 0.48,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "American Data Privacy and Protection Act",
+    "b": "Bundesdatenschutzgesetz",
+    "score": 0.84,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "American Data Privacy and Protection Act",
+    "b": "Loi Informatique et Libertés",
+    "score": 0.88,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "American Data Privacy and Protection Act",
+    "b": "Hessian Data Protection Act",
+    "score": 0.57,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Daniel Anderl Judicial Security and Privacy Act",
+    "b": "Privacy Act of 1974",
+    "score": 0.63,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Driver's Privacy Protection Act",
+    "b": "Privacy Act of 1974",
+    "score": 0.77,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Driver's Privacy Protection Act",
+    "b": "Privacy Protection Act of 1980",
+    "score": 0.57,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Driver's Privacy Protection Act",
+    "b": "Video Privacy Protection Act",
+    "score": 0.73,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Privacy Act of 1974",
+    "b": "Privacy Protection Act of 1980",
+    "score": 0.9,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Privacy Act of 1974",
+    "b": "Right to Financial Privacy Act",
+    "score": 0.77,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Privacy Act of 1974",
+    "b": "Telephone Records and Privacy Protection Act",
+    "score": 0.66,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Privacy Act of 1974",
+    "b": "Video Privacy Protection Act",
+    "score": 0.68,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Privacy Protection Act of 1980",
+    "b": "Telephone Records and Privacy Protection Act",
+    "score": 0.84,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Privacy Protection Act of 1980",
+    "b": "Video Privacy Protection Act",
+    "score": 0.71,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Telephone Consumer Protection Act",
+    "b": "Telephone Records and Privacy Protection Act",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Telephone Records and Privacy Protection Act",
+    "b": "Video Privacy Protection Act",
+    "score": 0.48,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Data Act",
+    "b": "Data Governance Act",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Data Act",
+    "b": "European Chips Act",
+    "score": 0.64,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Data Act",
+    "b": "EU Kids Act",
+    "score": 0.41,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Data Act",
+    "b": "Bundesdatenschutzgesetz",
+    "score": 0.87,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Data Act",
+    "b": "Datalagen",
+    "score": 0.89,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Data Act",
+    "b": "Loi Informatique et Libertés",
+    "score": 0.9,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Data Act",
+    "b": "Hessian Data Protection Act",
+    "score": 0.74,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Data Governance Act",
+    "b": "Datalagen",
+    "score": 0.4,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Digital Fairness Act",
+    "b": "Digital Signature Act",
+    "score": 0.5,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "European Chips Act",
+    "b": "EU Kids Act",
+    "score": 0.45,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "European Chips Act",
+    "b": "European Accessibility Act",
+    "score": 0.67,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "EU roaming regulation",
+    "b": "EU international calls regulation",
+    "score": 1.05,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Bundesdatenschutzgesetz",
+    "b": "Loi Informatique et Libertés",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Bundesdatenschutzgesetz",
+    "b": "Hessian Data Protection Act",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Data Protection Directive",
+    "b": "Data Retention Directive",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Data Protection Directive",
+    "b": "Open Data Directive",
+    "score": 0.8,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Data Protection Directive",
+    "b": "Electronic Signatures Directive",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Data Retention Directive",
+    "b": "Open Data Directive",
+    "score": 0.54,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Database Directive",
+    "b": "Copyright Directive",
+    "score": 0.79,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Database Directive",
+    "b": "Open Data Directive",
+    "score": 0.82,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ePrivacy Directive",
+    "b": "Open Data Directive",
+    "score": 0.62,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "E-Commerce Directive",
+    "b": "E-Money Directive",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "E-Commerce Directive",
+    "b": "European Electronic Communications Code",
+    "score": 0.91,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "E-Commerce Directive",
+    "b": "Electronic Signatures Directive",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "E-Commerce Directive",
+    "b": "Electronic Commerce Act",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "LOPD",
+    "b": "LOPDGDD",
+    "score": 1.07,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Audiovisual Media Services Directive",
+    "b": "Universal Service Directive",
+    "score": 0.86,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "InfoSoc Directive",
+    "b": "Copyright Directive",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "InfoSoc Directive",
+    "b": "NIS Directive",
+    "score": 0.87,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Copyright Directive",
+    "b": "Open Data Directive",
+    "score": 0.8,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Copyright Directive",
+    "b": "NIS Directive",
+    "score": 0.78,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Open Data Directive",
+    "b": "NIS Directive",
+    "score": 0.82,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "E-Money Directive",
+    "b": "European Electronic Communications Code",
+    "score": 0.73,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "E-Money Directive",
+    "b": "Electronic Signatures Directive",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "European Electronic Communications Code",
+    "b": "Electronic Communications Act",
+    "score": 0.91,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Electronic Signatures Directive",
+    "b": "Electronic Signature Act",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Electronic Signatures Directive",
+    "b": "Electronic Signatures Regulations 2002",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Electronic Signatures Directive",
+    "b": "Law of Electronic Signatures",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Framework Directive",
+    "b": "Platform Work Directive",
+    "score": 0.4,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Ley de Firma Digital",
+    "b": "Signature Act",
+    "score": 0.89,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Ley de Firma Digital",
+    "b": "Digital Signature Act",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Ley de Firma Digital",
+    "b": "Law on Electronic Document and Digital Signature",
+    "score": 0.86,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Signature Act",
+    "b": "Electronic Signature Act",
+    "score": 1.26,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Signature Act",
+    "b": "Digital Signature Act",
+    "score": 1.61,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Signature Act",
+    "b": "Electronic Business and Electronic Signature Act",
+    "score": 1.44,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Signature Act",
+    "b": "ZertES",
+    "score": 1.53,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Signature Act",
+    "b": "Law on Electronic Document and Digital Signature",
+    "score": 0.83,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Signature Act",
+    "b": "Belgian Signature Law",
+    "score": 0.85,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Signature Act",
+    "b": "Lithuanian Law on Electronic Signature",
+    "score": 0.85,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Signature Act",
+    "b": "Slovak Act on Electronic Signature",
+    "score": 0.89,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Signature Act",
+    "b": "Federal Law on Electronic Signature",
+    "score": 1.45,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Signature Act",
+    "b": "Utah Digital Signature Act",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Electronic Signature Act",
+    "b": "Digital Signature Act",
+    "score": 1.28,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Electronic Signature Act",
+    "b": "Electronic Commerce Act",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Electronic Signature Act",
+    "b": "Electronic Documents Law",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Electronic Signature Act",
+    "b": "Electronic Business and Electronic Signature Act",
+    "score": 1.2,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Electronic Signature Act",
+    "b": "Qualified Electronic Signatures Act",
+    "score": 1.22,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Electronic Signature Act",
+    "b": "Electronic Transactions Act",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Electronic Signature Act",
+    "b": "ZertES",
+    "score": 1.05,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Electronic Signature Act",
+    "b": "Electronic Communications Act",
+    "score": 0.92,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Electronic Signature Act",
+    "b": "Electronic Signatures Regulations 2002",
+    "score": 1.06,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Electronic Signature Act",
+    "b": "Law on Electronic Document and Digital Signature",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Electronic Signature Act",
+    "b": "Belgian Signature Law",
+    "score": 0.82,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Electronic Signature Act",
+    "b": "Czech Act on Electronic Signatures",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Electronic Signature Act",
+    "b": "Hungarian Act on Electronic Signatures",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Electronic Signature Act",
+    "b": "Lithuanian Law on Electronic Signature",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Electronic Signature Act",
+    "b": "Slovak Act on Electronic Signature",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Electronic Signature Act",
+    "b": "Law of Electronic Signatures",
+    "score": 1.6,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Electronic Signature Act",
+    "b": "Federal Law on Electronic Signature",
+    "score": 1.27,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Digital Signature Act",
+    "b": "Digital Signature Regulations",
+    "score": 1.07,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Digital Signature Act",
+    "b": "Law on Electronic Document and Digital Signature",
+    "score": 1.07,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Digital Signature Act",
+    "b": "Belgian Signature Law",
+    "score": 0.83,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Digital Signature Act",
+    "b": "Lithuanian Law on Electronic Signature",
+    "score": 1.07,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Digital Signature Act",
+    "b": "Slovak Act on Electronic Signature",
+    "score": 0.86,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Digital Signature Act",
+    "b": "Law of Electronic Signatures",
+    "score": 1.51,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Digital Signature Act",
+    "b": "Federal Law on Electronic Signature",
+    "score": 1.34,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Digital Signature Act",
+    "b": "Utah Digital Signature Act",
+    "score": 1.08,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Electronic Commerce Act",
+    "b": "Electronic Transactions Act",
+    "score": 1.06,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Electronic Commerce Act",
+    "b": "Electronic Communications Act",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Electronic Documents Law",
+    "b": "Law of Electronic Signatures",
+    "score": 1.32,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Electronic Business and Electronic Signature Act",
+    "b": "Slovak Act on Electronic Signature",
+    "score": 1.07,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Qualified Electronic Signatures Act",
+    "b": "Czech Act on Electronic Signatures",
+    "score": 0.79,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Qualified Electronic Signatures Act",
+    "b": "Hungarian Act on Electronic Signatures",
+    "score": 0.82,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Qualified Electronic Signatures Act",
+    "b": "Law of Electronic Signatures",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Electronic Transactions Act",
+    "b": "Electronic Communications and Transactions Act",
+    "score": 1.3,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Electronic Transactions Act",
+    "b": "Electronic Communications Act",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Electronic Communications and Transactions Act",
+    "b": "Electronic Communications Act",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "ZertES",
+    "b": "Law Concerning Electronic Signatures and Certification Services",
+    "score": 1.88,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "ZertES",
+    "b": "Federal Law on Electronic Signature",
+    "score": 1.84,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Electronic Signatures Regulations 2002",
+    "b": "Law of Electronic Signatures",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Law on Electronic Document and Digital Signature",
+    "b": "Lithuanian Law on Electronic Signature",
+    "score": 0.84,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Law on Electronic Document and Digital Signature",
+    "b": "Federal Law on Electronic Signature",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Czech Act on Electronic Signatures",
+    "b": "Hungarian Act on Electronic Signatures",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Czech Act on Electronic Signatures",
+    "b": "Slovak Act on Electronic Signature",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Czech Act on Electronic Signatures",
+    "b": "Law of Electronic Signatures",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Czech Act on Electronic Signatures",
+    "b": "Federal Law on Electronic Signature",
+    "score": 0.84,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Hungarian Act on Electronic Signatures",
+    "b": "Lithuanian Law on Electronic Signature",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Hungarian Act on Electronic Signatures",
+    "b": "Slovak Act on Electronic Signature",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Lithuanian Law on Electronic Signature",
+    "b": "Law of Electronic Signatures",
+    "score": 1.6,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Lithuanian Law on Electronic Signature",
+    "b": "Federal Law on Electronic Signature",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Slovak Act on Electronic Signature",
+    "b": "Law of Electronic Signatures",
+    "score": 0.85,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Slovak Act on Electronic Signature",
+    "b": "Federal Law on Electronic Signature",
+    "score": 0.85,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Law Concerning Electronic Signatures and Certification Services",
+    "b": "Law of Electronic Signatures",
+    "score": 1.75,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Law of Electronic Signatures",
+    "b": "Federal Law on Electronic Signature",
+    "score": 1.86,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Loi Informatique et Libertés",
+    "b": "Hessian Data Protection Act",
+    "score": 0.9,
+    "vetted": null,
+    "same": false
+   }
+  ]
+ },
+ "_context": {
+  "tech-law": [
+   "law",
+   "legislation",
+   "privacy",
+   "data",
+   "internet",
+   "computer"
+  ]
+ }
+}

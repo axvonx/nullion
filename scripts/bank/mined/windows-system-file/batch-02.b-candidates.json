@@ -1,0 +1,298 @@
+{
+ "windows-system-file": [
+  {
+   "name": "arial.ttf",
+   "aliases": [
+    "Arial"
+   ],
+   "judge": "npe",
+   "evidence": "Arial (Wikipedia page: List of typefaces included with Microsoft Windows (list entries))"
+  },
+  {
+   "name": "times.ttf",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "unverified: no line names it; the filter cites Times New Roman (Wikipedia page: List of typefaces included with Microsoft Windows (list entries))"
+  },
+  {
+   "name": "comic.ttf",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "unverified: no line names it; the filter cites Comic Sans MS (Wikipedia page: List of typefaces included with Microsoft Windows (list entries))"
+  },
+  {
+   "name": "wingding.ttf",
+   "aliases": [
+    "Wingdings"
+   ],
+   "judge": "leak",
+   "evidence": "Wingdings (Wikipedia page: List of typefaces included with Microsoft Windows (list entries))"
+  },
+  {
+   "name": "calibri.ttf",
+   "aliases": [
+    "Calibri"
+   ],
+   "judge": "leak",
+   "evidence": "Calibri (Wikipedia page: List of typefaces included with Microsoft Windows (list entries))"
+  },
+  {
+   "name": "consola.ttf",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "unverified: no line names it; the filter cites Consolas (Wikipedia page: List of typefaces included with Microsoft Windows (list entries))"
+  },
+  {
+   "name": "cour.ttf",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "unverified: no line names it; the filter cites Courier New (Wikipedia page: List of typefaces included with Microsoft Windows (list entries))"
+  },
+  {
+   "name": "tahoma.ttf",
+   "aliases": [
+    "Tahoma"
+   ],
+   "judge": "race",
+   "evidence": "Tahoma (Wikipedia page: List of typefaces included with Microsoft Windows (list entries))"
+  },
+  {
+   "name": "verdana.ttf",
+   "aliases": [
+    "Verdana"
+   ],
+   "judge": "race",
+   "evidence": "Verdana (Wikipedia page: List of typefaces included with Microsoft Windows (list entries))"
+  },
+  {
+   "name": "segoeui.ttf",
+   "aliases": [
+    "Segoe UI"
+   ],
+   "judge": "race",
+   "evidence": "Segoe UI (Wikipedia page: List of typefaces included with Microsoft Windows (list entries))"
+  },
+  {
+   "name": "webdings.ttf",
+   "aliases": [
+    "Webdings"
+   ],
+   "judge": "race",
+   "evidence": "Webdings (Wikipedia page: List of typefaces included with Microsoft Windows (list entries))"
+  },
+  {
+   "name": "symbol.ttf",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Symbol (Wikipedia page: List of typefaces included with Microsoft Windows (list entries))"
+  },
+  {
+   "name": "impact.ttf",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Impact (Wikipedia page: List of typefaces included with Microsoft Windows (list entries))"
+  },
+  {
+   "name": "georgia.ttf",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Georgia (Wikipedia page: List of typefaces included with Microsoft Windows (list entries))"
+  },
+  {
+   "name": "trebuc.ttf",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites Trebuchet MS (Wikipedia page: List of typefaces included with Microsoft Windows (list entries))"
+  },
+  {
+   "name": "cambria.ttc",
+   "aliases": [
+    "Cambria"
+   ],
+   "judge": "race",
+   "evidence": "Cambria (Wikipedia page: List of typefaces included with Microsoft Windows (list entries))"
+  },
+  {
+   "name": "candara.ttf",
+   "aliases": [
+    "Candara"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Candara (Wikipedia page: List of typefaces included with Microsoft Windows (list entries))"
+  },
+  {
+   "name": "constan.ttf",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites Constantia (Wikipedia page: List of typefaces included with Microsoft Windows (list entries))"
+  },
+  {
+   "name": "corbel.ttf",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Corbel (Wikipedia page: List of typefaces included with Microsoft Windows (list entries))"
+  },
+  {
+   "name": "CascadiaCode.ttf",
+   "aliases": [
+    "Cascadia Code"
+   ],
+   "judge": "race",
+   "evidence": "Cascadia Code (Wikipedia page: List of typefaces included with Microsoft Windows (list entries))"
+  },
+  {
+   "name": "bahnschrift.ttf",
+   "aliases": [
+    "Bahnschrift"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Bahnschrift (Wikipedia page: List of typefaces included with Microsoft Windows (list entries))"
+  },
+  {
+   "name": "ebrima.ttf",
+   "aliases": [
+    "Ebrima"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Ebrima (Wikipedia page: List of typefaces included with Microsoft Windows (list entries))"
+  },
+  {
+   "name": "estre.ttf",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites Estrangelo Edessa (Wikipedia page: List of typefaces included with Microsoft Windows (list entries))"
+  },
+  {
+   "name": "gabriola.ttf",
+   "aliases": [
+    "Gabriola"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Gabriola (Wikipedia page: List of typefaces included with Microsoft Windows (list entries))"
+  },
+  {
+   "name": "gadugi.ttf",
+   "aliases": [
+    "Gadugi"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Gadugi (Wikipedia page: List of typefaces included with Microsoft Windows (list entries))"
+  },
+  {
+   "name": "lucon.ttf",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites Lucida Console (Wikipedia page: List of typefaces included with Microsoft Windows (list entries))"
+  },
+  {
+   "name": "l_10646.ttf",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites Lucida Sans Unicode (Wikipedia page: List of typefaces included with Microsoft Windows (list entries))"
+  },
+  {
+   "name": "malgun.ttf",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites Malgun Gothic (Wikipedia page: List of typefaces included with Microsoft Windows (list entries))"
+  },
+  {
+   "name": "marlett.ttf",
+   "aliases": [
+    "Marlett"
+   ],
+   "judge": "race",
+   "evidence": "Marlett (Wikipedia page: List of typefaces included with Microsoft Windows (list entries))"
+  },
+  {
+   "name": "meiryo.ttc",
+   "aliases": [
+    "Meiryo"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Meiryo, Meiryo UI (Wikipedia page: List of typefaces included with Microsoft Windows (list entries))"
+  },
+  {
+   "name": "micross.ttf",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites Microsoft Sans Serif (Wikipedia page: List of typefaces included with Microsoft Windows (list entries))"
+  },
+  {
+   "name": "msyh.ttc",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites Microsoft YaHei (Wikipedia page: List of typefaces included with Microsoft Windows (list entries))"
+  },
+  {
+   "name": "msgothic.ttc",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites MS Gothic (Wikipedia page: List of typefaces included with Microsoft Windows (list entries))"
+  },
+  {
+   "name": "msmincho.ttc",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites MS Mincho (Wikipedia page: List of typefaces included with Microsoft Windows (list entries))"
+  },
+  {
+   "name": "simsun.ttc",
+   "aliases": [
+    "SimSun"
+   ],
+   "judge": "race",
+   "evidence": "NSimSun (Wikipedia page: List of typefaces included with Microsoft Windows (list entries))"
+  },
+  {
+   "name": "simhei.ttf",
+   "aliases": [
+    "SimHei"
+   ],
+   "judge": "heisenbug",
+   "evidence": "SimHei (Wikipedia page: List of typefaces included with Microsoft Windows (list entries))"
+  },
+  {
+   "name": "segmdl2.ttf",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites Segoe MDL2 Assets (Wikipedia page: List of typefaces included with Microsoft Windows (list entries))"
+  },
+  {
+   "name": "seguiemj.ttf",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites Segoe UI Emoji (Wikipedia page: List of typefaces included with Microsoft Windows (list entries))"
+  },
+  {
+   "name": "seguisym.ttf",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites Segoe UI Symbol (Wikipedia page: List of typefaces included with Microsoft Windows (list entries))"
+  },
+  {
+   "name": "SegoeIcons.ttf",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites Segoe Fluent Icons (Wikipedia page: List of typefaces included with Microsoft Windows (list entries))"
+  },
+  {
+   "name": "sylfaen.ttf",
+   "aliases": [
+    "Sylfaen"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Sylfaen (Wikipedia page: List of typefaces included with Microsoft Windows (list entries))"
+  }
+ ],
+ "womm_candidates": [
+  "comic.ttf",
+  "wingding.ttf",
+  "segoeui.ttf"
+ ],
+ "bitflip_candidates": [
+  "marlett.ttf",
+  "l_10646.ttf",
+  "estre.ttf"
+ ]
+}

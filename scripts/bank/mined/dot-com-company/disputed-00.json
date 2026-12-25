@@ -1,0 +1,516 @@
+[
+ {
+  "n": 1,
+  "name": "Google",
+  "a": {
+   "name": "Google",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 2,
+  "name": "AOL",
+  "a": {
+   "name": "AOL",
+   "aliases": [
+    "America Online"
+   ],
+   "judge": "npe",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 3,
+  "name": "PayPal",
+  "a": {
+   "name": "PayPal",
+   "aliases": [
+    "Confinity"
+   ],
+   "judge": "npe",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 4,
+  "name": "Netscape",
+  "a": {
+   "name": "Netscape",
+   "aliases": [
+    "Netscape Communications"
+   ],
+   "judge": "npe",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 5,
+  "name": "Expedia",
+  "a": {
+   "name": "Expedia",
+   "aliases": [
+    "Expedia Group"
+   ],
+   "judge": "npe",
+   "evidence": "Expedia Group (Wikipedia Category:Online retailers of the United States (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 6,
+  "name": "Akamai",
+  "a": {
+   "name": "Akamai",
+   "aliases": [
+    "Akamai Technologies"
+   ],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 7,
+  "name": "DoubleClick",
+  "a": {
+   "name": "DoubleClick",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 8,
+  "name": "InfoSpace",
+  "a": {
+   "name": "InfoSpace",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 9,
+  "name": "EarthLink",
+  "a": {
+   "name": "EarthLink",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 10,
+  "name": "Salon",
+  "a": {
+   "name": "Salon",
+   "aliases": [
+    "Salon.com"
+   ],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 11,
+  "name": "Tripod",
+  "a": {
+   "name": "Tripod",
+   "aliases": [
+    "Tripod.com"
+   ],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 12,
+  "name": "Pixelon",
+  "a": {
+   "name": "Pixelon",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 13,
+  "name": "Digital Entertainment Network",
+  "a": {
+   "name": "Digital Entertainment Network",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 14,
+  "name": "MotherNature.com",
+  "a": {
+   "name": "MotherNature.com",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 15,
+  "name": "Overstock.com",
+  "a": {
+   "name": "Overstock.com",
+   "aliases": [
+    "Overstock"
+   ],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 16,
+  "name": "Booking.com",
+  "a": {
+   "name": "Booking.com",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 17,
+  "name": "AboveNet",
+  "a": {
+   "name": "AboveNet",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "AboveNet (Wikipedia Category:Dot-com bubble (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 18,
+  "name": "DrinkExchange",
+  "a": {
+   "name": "DrinkExchange",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DrinkExchange (Wikipedia Category:Dot-com bubble (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 19,
+  "name": "barnesandnoble.com",
+  "a": {
+   "name": "barnesandnoble.com",
+   "aliases": [
+    "bn.com"
+   ],
+   "judge": "race",
+   "evidence": "Amazon.com, Inc. v. Barnesandnoble.com, Inc. (Wikipedia Category:Online retailers of the United States (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 20,
+  "name": "Boats.com",
+  "a": {
+   "name": "Boats.com",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Boats.com (Wikipedia Category:Online retailers of the United States (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 21,
+  "name": "Dusty Groove",
+  "a": {
+   "name": "Dusty Groove",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Dusty Groove (Wikipedia Category:Online retailers of the United States (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 22,
+  "name": "Girlshop",
+  "a": {
+   "name": "Girlshop",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Girlshop (Wikipedia Category:Online retailers of the United States (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 23,
+  "name": "Global Electronic Music Marketplace",
+  "a": {
+   "name": "Global Electronic Music Marketplace",
+   "aliases": [
+    "GEMM"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Global Electronic Music Marketplace (Wikipedia Category:Online retailers of the United States (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 24,
+  "name": "GoAntiques",
+  "a": {
+   "name": "GoAntiques",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "GoAntiques (Wikipedia Category:Online retailers of the United States (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 25,
+  "name": "HitQuarters",
+  "a": {
+   "name": "HitQuarters",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "HitQuarters (Wikipedia Category:Online retailers of the United States (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 26,
+  "name": "Karmaloop",
+  "a": {
+   "name": "Karmaloop",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Karmaloop (Wikipedia Category:Online retailers of the United States (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 27,
+  "name": "Buy.com",
+  "a": {
+   "name": "Buy.com",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "unverified: no line names it; the filter cites Rakuten.com (Wikipedia Category:Online retailers of the United States (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 28,
+  "name": "Shopbop",
+  "a": {
+   "name": "Shopbop",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Shopbop (Wikipedia Category:Online retailers of the United States (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 29,
+  "name": "Sittercity",
+  "a": {
+   "name": "Sittercity",
+   "aliases": [
+    "Sittercity.com"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Sittercity.com (Wikipedia Category:Online retailers of the United States (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 30,
+  "name": "T-Shirt Hell",
+  "a": {
+   "name": "T-Shirt Hell",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "T-Shirt Hell (Wikipedia Category:Online retailers of the United States (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 31,
+  "name": "Threadless",
+  "a": {
+   "name": "Threadless",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Threadless (Wikipedia Category:Online retailers of the United States (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 32,
+  "name": "Uncommon Goods",
+  "a": {
+   "name": "Uncommon Goods",
+   "aliases": [
+    "UncommonGoods"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Uncommon Goods (Wikipedia Category:Online retailers of the United States (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 33,
+  "name": "AtomicPark.com",
+  "a": null,
+  "b": {
+   "name": "AtomicPark.com",
+   "aliases": [
+    "AtomicPark"
+   ],
+   "judge": "heisenbug",
+   "evidence": "AtomicPark.com (Wikipedia Category:Online retailers of the United States (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 34,
+  "name": "BBQGuys",
+  "a": null,
+  "b": {
+   "name": "BBQGuys",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "BBQGuys (Wikipedia Category:Online retailers of the United States (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 35,
+  "name": "Bare Necessities",
+  "a": null,
+  "b": {
+   "name": "Bare Necessities",
+   "aliases": [
+    "barenecessities.com"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Bare Necessities (company) (Wikipedia Category:Online retailers of the United States (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 36,
+  "name": "BirthdayExpress.com",
+  "a": null,
+  "b": {
+   "name": "BirthdayExpress.com",
+   "aliases": [
+    "Birthday Express"
+   ],
+   "judge": "heisenbug",
+   "evidence": "BirthdayExpress.com (Wikipedia Category:Online retailers of the United States (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 37,
+  "name": "Custom Ink",
+  "a": null,
+  "b": {
+   "name": "Custom Ink",
+   "aliases": [
+    "CustomInk"
+   ],
+   "judge": "race",
+   "evidence": "Custom Ink (Wikipedia Category:Online retailers of the United States (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 38,
+  "name": "Fanatics",
+  "a": null,
+  "b": {
+   "name": "Fanatics",
+   "aliases": [
+    "Football Fanatics"
+   ],
+   "judge": "race",
+   "evidence": "Fanatics, Inc. (Wikipedia Category:Online retailers of the United States (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 39,
+  "name": "Fred Flare",
+  "a": null,
+  "b": {
+   "name": "Fred Flare",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Fred Flare (Wikipedia Category:Online retailers of the United States (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 40,
+  "name": "Funagain Games",
+  "a": null,
+  "b": {
+   "name": "Funagain Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Funagain Games (Wikipedia Category:Online retailers of the United States (article titles))"
+  },
+  "batch": "batch-00.txt"
+ }
+]

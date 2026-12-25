@@ -1,0 +1,542 @@
+[
+ {
+  "n": 1,
+  "name": ".daa",
+  "a": {
+   "name": ".daa",
+   "aliases": [
+    "daa"
+   ],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites Direct Access Archive (Wikipedia Category:Disk images (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 2,
+  "name": ".mdf",
+  "a": {
+   "name": ".mdf",
+   "aliases": [
+    "mdf"
+   ],
+   "judge": "race",
+   "evidence": "unverified: no line names it; the filter cites Media Descriptor File (Wikipedia Category:Disk images (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 3,
+  "name": ".hc",
+  "a": {
+   "name": ".hc",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites VeraCrypt Disk Encrypted file (Wikipedia page: List of filename extensions (S–Z) (list entries))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 4,
+  "name": ".ora",
+  "a": {
+   "name": ".ora",
+   "aliases": [
+    "ora"
+   ],
+   "judge": "race",
+   "evidence": "Sqlnet.ora (Wikipedia Category:Configuration files (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 5,
+  "name": ".3ds",
+  "a": {
+   "name": ".3ds",
+   "aliases": [
+    "3ds"
+   ],
+   "judge": "race",
+   "evidence": "Cartridge game format for Nintendo 3DS (Wikipedia page: List of filename extensions (0–9) (list entries))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 6,
+  "name": ".cci",
+  "a": {
+   "name": ".cci",
+   "aliases": [
+    "cci"
+   ],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites Decrypted Nintendo 3DS ROM cartridge (Wikipedia page: List of filename extensions (A–E) (list entries))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 7,
+  "name": ".ampl",
+  "a": {
+   "name": ".ampl",
+   "aliases": [
+    "ampl"
+   ],
+   "judge": "heisenbug",
+   "evidence": "AMPL source code file (Wikipedia page: List of filename extensions (A–E) (list entries))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 8,
+  "name": ".bar",
+  "a": {
+   "name": ".bar",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites Broker Archive. Compressed file containing number of other files for deployment. (Wikipedia page: List of filename extensions (A–E) (list entries))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 9,
+  "name": ".c--",
+  "a": {
+   "name": ".c--",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CDemu (Wikipedia Category:Disk images (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 10,
+  "name": ".h--",
+  "a": {
+   "name": ".h--",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "H (Wikipedia page: List of filename extensions (F–L) (list entries))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 11,
+  "name": ".cob",
+  "a": {
+   "name": ".cob",
+   "aliases": [
+    "cob"
+   ],
+   "judge": "race",
+   "evidence": "unverified: no line names it; the filter cites COBOL language source (Wikipedia page: List of filename extensions (A–E) (list entries))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 12,
+  "name": ".cls",
+  "a": {
+   "name": ".cls",
+   "aliases": [
+    "cls"
+   ],
+   "judge": "race",
+   "evidence": "unverified: no line names it; the filter cites ooRexx class file (Wikipedia page: List of filename extensions (A–E) (list entries))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 13,
+  "name": ".diff",
+  "a": {
+   "name": ".diff",
+   "aliases": [
+    "diff file"
+   ],
+   "judge": "leak",
+   "evidence": "Output from [diff] command - script for Patch command (Wikipedia page: List of filename extensions (A–E) (list entries))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 14,
+  "name": ".dvc",
+  "a": {
+   "name": ".dvc",
+   "aliases": [
+    "dvc"
+   ],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites Data version control yaml pointer into blob storage (Wikipedia page: List of filename extensions (A–E) (list entries))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 15,
+  "name": ".ebd",
+  "a": {
+   "name": ".ebd",
+   "aliases": [
+    "ebd"
+   ],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites versions of DOS system files (AUTOEXEC.BAT, COMMAND.COM, CONFIG.SYS, WINBOOT.SYS, etc.) for an emergency boot disk (Wikipedia page: List of filename extensions (A–E) (list entries))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 16,
+  "name": ".f",
+  "a": {
+   "name": ".f",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Vector graphics format (drawinF (Wikipedia page: List of filename extensions (A–E) (list entries))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 17,
+  "name": ".frm",
+  "a": {
+   "name": ".frm",
+   "aliases": [
+    "frm"
+   ],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites MySQL Database Metadata (Wikipedia page: List of filename extensions (F–L) (list entries))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 18,
+  "name": ".gmez",
+  "a": {
+   "name": ".gmez",
+   "aliases": [
+    "gmez"
+   ],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites GameMaker Extension File (Wikipedia page: List of filename extensions (F–L) (list entries))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 19,
+  "name": ".jbeam",
+  "a": {
+   "name": ".jbeam",
+   "aliases": [
+    "jbeam"
+   ],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites A JSON-based file used in the game BeamNG.drive to define the physics skeleton of a vehicle's soft-body physics (Wikipedia page: List of filename extensions (F–L) (list entries))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 20,
+  "name": ".klc",
+  "a": {
+   "name": ".klc",
+   "aliases": [
+    "klc"
+   ],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites MSKLC Source file (Wikipedia page: List of filename extensions (F–L) (list entries))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 21,
+  "name": ".lsp",
+  "a": {
+   "name": ".lsp",
+   "aliases": [
+    "lsp"
+   ],
+   "judge": "race",
+   "evidence": "unverified: no line names it; the filter cites LISP source code file (Wikipedia page: List of filename extensions (F–L) (list entries))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 22,
+  "name": ".mcaddon",
+  "a": {
+   "name": ".mcaddon",
+   "aliases": [
+    "mcaddon"
+   ],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites A zip file that contains .mcpack or .mcworld files to modify Minecraft: Bedrock Edition generally used to distribute add-ons to other users. (Wikipedia page: List of filename extensions (M–R) (list entries))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 23,
+  "name": ".mcmeta",
+  "a": {
+   "name": ".mcmeta",
+   "aliases": [
+    "mcmeta"
+   ],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites A Minecraft custom resource pack configuration file. (Wikipedia page: List of filename extensions (M–R) (list entries))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 24,
+  "name": ".mcfunction",
+  "a": {
+   "name": ".mcfunction",
+   "aliases": [
+    "mcfunction"
+   ],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites A Minecraft datapack function file for executing in-game scripts with the built-in command system. (Wikipedia page: List of filename extensions (M–R) (list entries))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 25,
+  "name": ".mcpack",
+  "a": {
+   "name": ".mcpack",
+   "aliases": [
+    "mcpack"
+   ],
+   "judge": "heisenbug",
+   "evidence": "A zip file that contains .mcpack or .mcworld files to modify Minecraft: Bedrock Edition generally used to distribute add-ons to other users. (Wikipedia page: List of filename extensions (M–R) (list entries))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 26,
+  "name": ".mlx",
+  "a": {
+   "name": ".mlx",
+   "aliases": [
+    "mlx"
+   ],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites MATLAB live script file (Wikipedia page: List of filename extensions (M–R) (list entries))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 27,
+  "name": ".p8",
+  "a": {
+   "name": ".p8",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites PICO-8 game file (Wikipedia page: List of filename extensions (M–R) (list entries))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 28,
+  "name": ".pbl",
+  "a": {
+   "name": ".pbl",
+   "aliases": [
+    "pbl"
+   ],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites Power Library (Wikipedia page: List of filename extensions (M–R) (list entries))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 29,
+  "name": ".pde",
+  "a": {
+   "name": ".pde",
+   "aliases": [
+    "pde"
+   ],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites Processing source code file (Wikipedia page: List of filename extensions (M–R) (list entries))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 30,
+  "name": ".pgm",
+  "a": {
+   "name": ".pgm",
+   "aliases": [
+    "pgm"
+   ],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites Program (Wikipedia page: List of filename extensions (M–R) (list entries))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 31,
+  "name": ".pie",
+  "a": {
+   "name": ".pie",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "GlovePIE script file (Wikipedia page: List of filename extensions (M–R) (list entries))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 32,
+  "name": ".pit",
+  "a": {
+   "name": ".pit",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites Partition Information Table for Samsung's smartphone with Android (Wikipedia page: List of filename extensions (M–R) (list entries))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 33,
+  "name": ".sick",
+  "a": {
+   "name": ".sick",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites S.I.C.K. Source File (Wikipedia page: List of filename extensions (S–Z) (list entries))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 34,
+  "name": ".spz",
+  "a": {
+   "name": ".spz",
+   "aliases": [
+    "spz"
+   ],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites Crestron SIMPL Windows compiled program (ZIP format) (Wikipedia page: List of filename extensions (S–Z) (list entries))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 35,
+  "name": ".ump",
+  "a": {
+   "name": ".ump",
+   "aliases": [
+    "ump"
+   ],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites Umple UML Programming Language Format (Wikipedia page: List of filename extensions (S–Z) (list entries))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 36,
+  "name": ".url",
+  "a": {
+   "name": ".url",
+   "aliases": [
+    "url"
+   ],
+   "judge": "race",
+   "evidence": "unverified: no line names it; the filter cites Remote file shortcut (Wikipedia page: List of filename extensions (S–Z) (list entries))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 37,
+  "name": ".v64",
+  "a": {
+   "name": ".v64",
+   "aliases": [
+    "v64"
+   ],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites ROM image from an N64 cartridge (Wikipedia page: List of filename extensions (S–Z) (list entries))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 38,
+  "name": ".vi",
+  "a": {
+   "name": ".vi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites Virtual Instrument (Wikipedia page: List of filename extensions (S–Z) (list entries))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 39,
+  "name": ".vmcx",
+  "a": {
+   "name": ".vmcx",
+   "aliases": [
+    "vmcx"
+   ],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites Hyper-V Exported Virtual Machine (Wikipedia page: List of filename extensions (S–Z) (list entries))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 40,
+  "name": ".vsto",
+  "a": {
+   "name": ".vsto",
+   "aliases": [
+    "vsto"
+   ],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites Microsoft Office add-in file (Wikipedia page: List of filename extensions (S–Z) (list entries))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ }
+]

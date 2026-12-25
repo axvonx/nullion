@@ -1,0 +1,1286 @@
+## source: Wikipedia page: MIPS architecture (list entries)
+1: History
+2: Design
+3: Versions
+4: MIPS I
+5: Type
+6: R
+7: I
+8: J
+9: MIPS II
+10: MIPS III
+11: MIPS IV
+12: MIPS V
+13: MIPS32/MIPS64
+14: a new family of branches with no delay slot
+15: unconditional branches (BC) and branch-and-link (BALC) with a 26-bit offset
+16: conditional branch on zero/non-zero with a 21-bit offset
+17: full set of signed and unsigned conditional branches compare between two registers (e.g. BGTUC) or a register against zero (e.g. BGTZC)
+18: full set of branch-and-link which compare a register against zero (e.g. BGTZALC).
+19: index jump instructions with no delay slot designed to support large absolute addresses.
+20: instructions to load 16-bit immediates at bit position 16, 32 or 48, allowing to easily generate large constants.
+21: PC-relative load instructions, as well as address generation with large (PC-relative) offsets.
+22: bit-reversal and byte-alignment instructions (previously only available with the DSP extension).
+23: multiply and divide instructions redefined so that they use a single register for their result).
+24: instructions generating truth values now generate all zeroes or all ones instead of just clearing/setting the 0-bit
+25: instructions using a truth value now only interpret all-zeroes as false instead of just looking at the 0-bit.
+26: some conditional moves
+27: branch likely instructions (deprecated in previous releases).
+28: integer overflow trapping instructions with 16-bit immediate
+29: integer accumulator instructions (together HI/LO registers, moved to the DSP Application-Specific Extension)
+30: microMIPS
+31: Application-specific extensions
+32: MIPS MCU
+33: Separate priority and vector generation
+34: Supports up to 256 interrupts in EIC (External Interrupt Controller) mode and eight hardware interrupt pins
+35: Provides 16-bit vector offset address
+36: Pre-fetching of the interrupt exception vector
+37: Automated Interrupt Prologue – adds hardware to save and update system status before the interrupt handling routine
+38: Automated Interrupt Epilogue – restores the system state previously stored in the stack for returning from the interrupt.
+39: MIPS16
+40: MIPS Digital Signal Processing (DSP)
+41: Saturating arithmetic (when a calculation overflows, deliver the representable number closest to the non-overflowed answer).
+42: Fixed-point arithmetic on signed 32- and 16-bit fixed-point fractions with a range of -1 to +1 (these are widely called "Q31" and "Q15").
+43: SIMD operations are basic arithmetic, shifts and some multiply-accumulate type operations.
+44: MIPS SIMD architecture (MSA)
+45: Predefined scalable extensions for chips with more gates/transistors
+46: 32 vector registers of 16 x 8-bit, 8 x 16-bit, 4 x 32-bit, and 2 x 64 bit vector elements, all 128-bit in width
+47: Includes operations for
+48: Efficient vector arithmetic on integer, fixed-point and floating-point data with full rounding and saturation options
+49: Creating absolute values in vectors
+50: Full precision multiplication and fused multiply-add
+51: Conversions between integer, floating-point and fixed-point data
+52: Vector-level comparison and branching without condition flags
+53: Vector (1D) and array (2D) shuffling
+54: Typed loads and stores for endian-independent operation
+55: IEEE 754-2008 compliant
+56: Element-precise floating-point exception signaling
+57: Accelerates compute-intensive applications by leveraging generic compiler support
+58: Created as a software-programmable solution for consumer electronics applications or functions not covered by dedicated hardware
+59: Created for emerging data mining, feature extraction, multimedia processing, GUIs and high-performance scientific computing
+60: MIPS virtualization
+61: MIPS multi-threading
+62: SmartMIPS
+63: MIPS Digital Media eXtension (MDMX)
+64: MIPS-3D
+65: ADDR
+66: CABS
+67: BC1ANY2F
+68: BC1ANY2T
+69: BC1ANY4F
+70: BC1ANY4T
+71: RECIP1
+72: RECIP2
+73: RSQRT1
+74: RSQRT2
+75: Calling conventions
+76: Name
+77: constant 0
+78: assembler temporary
+79: values for function returns and expression evaluation
+80: function arguments
+81: temporaries
+82: saved temporaries
+83: reserved for OS kernel
+84: global pointer
+85: stack pointer
+86: frame pointer
+87: return address
+88: Uses
+89: Game consoles / Arcade system boards
+90: Atari Games - Atari Flagstaff, Phoenix, Seattle, Vegas, and Denver
+91: Midway Games - Midway Seattle, Vegas, and Atlantis
+92: Namco - Namco Gorgon up to System Super 23
+93: Nintendo - Nintendo 64
+94: SNK - Hyper Neo Geo 64
+95: Sony - PlayStation, PlayStation 2, PlayStation Portable
+96: Simulators
+## source: Wikipedia page: ARM architecture family (list entries)
+97: History
+98: BBC Micro
+99: Acorn Business Computer
+100: Design concepts
+101: ARM1
+102: ARM2
+103: Advanced RISC Machines Ltd. – ARM6
+104: Early licensees
+105: Market share
+106: Licensing
+107: Core licence
+108: Built on ARM Cortex Technology licence
+109: Architectural licence
+110: ARM Flexible Access
+111: GPUs: Mali-G52, Mali-G31. Includes Mali Driver Development Kits (DDK).
+112: Interconnect: CoreLink NIC-400, CoreLink NIC-450, CoreLink CCI-400, CoreLink CCI-500, CoreLink CCI-550, ADB-400 AMBA, XHB-400 AXI-AHB
+113: Security IP: CryptoCell-312, CryptoCell-712, TrustZone True Random Number Generator
+114: Peripheral Controllers: PL011 UART, PL022 SPI, PL031 RTC
+115: Debug & Trace: CoreSight SoC-400, CoreSight SDC-600, CoreSight STM-500, CoreSight System Trace Macrocell, CoreSight Trace Memory Controller
+116: Design Kits: Corstone-101, Corstone-201
+117: Physical IP: Artisan PIK for Cortex-M33 TSMC 22ULL including memory compilers, logic libraries, GPIOs and documentation
+118: Tools & Materials: Socrates IP ToolingARM Design Studio, Virtual System Models
+119: Support: Standard ARM Technical support, ARM online training, maintenance updates, credits toward onsite training and design reviews
+120: Cores
+121: Architecture
+122: Arm Ltd.
+123: ARM2, ARM250, ARM3
+124: ARM6, ARM7
+125: ARM8
+126: ARM7TDMI, ARM9TDMI, SecurCore SC100
+127: ARM7EJ, ARM9E, ARM10E
+128: ARM11
+129: ARM Cortex-M0, , , SecurCore SC000
+130: ARM Cortex-M3, SecurCore SC300
+131: ARM Cortex-M4
+132: ARM Cortex-M23, ARM Cortex-M33
+133: ARM Cortex-M55, ARM Cortex-M85
+134: ARM Cortex-R4
+135: ARM Cortex-R52
+136: ARM Cortex-R82
+137: ARM Cortex-A5
+138: Cavium ThunderX2
+139: Nvidia Carmel, Samsung M4 ("Cheetah"), Fujitsu A64FX (ARMv8 SVE 512-bit)
+140: with simultaneous multithreading (SMT), (also having e.g. ARMv8.4 Dot Product; made for safety critical tasks such as advanced driver-assistance systems (ADAS))
+141: Apple Vortex+Tempest (A12, A12X, A12Z), Marvell ThunderX3 (v8.3+)
+142: ARM Neoverse V1
+143: Apple Avalanche+Blizzard (A15, M2), Apple Everest+Sawtooth (A16), Apple Coll (A17), Apple Ibiza/Lobos/Palma (M3)
+144: ARM Cortex-A510 (A510 r1 / 2024 Refresh)
+145: ARM Cortex-A510, ARM Cortex-A710, ARM Cortex-A715, ARM Cortex-X2, ARM Cortex-X3, ARM Neoverse E2, ARM Neoverse N2, ARM Neoverse V2
+146: ARM Cortex-A520, ARM Cortex-A720, ARM Cortex-X4, ARM Neoverse V3, ARM Cortex-X925, ARM Cortex-A320
+147: Example applications of ARM cores
+148: 32-bit architecture
+149: A-profile, the "Application" profile, implemented by 32-bit cores in the Cortex-A series and by some non-ARM cores
+150: R-profile, the "Real-time" profile, implemented by cores in the Cortex-R series
+151: M-profile, the "Microcontroller" profile, implemented by most cores in the Cortex-M series
+152: Architecture versions
+153: CPU modes
+154: User mode: The only non-privileged mode.
+155: FIQ mode: A privileged mode that is entered whenever the processor accepts a fast interrupt request.
+156: IRQ mode: A privileged mode that is entered whenever the processor accepts an interrupt.
+157: Supervisor (svc) mode: A privileged mode entered whenever the CPU is reset or when an SVC instruction is executed.
+158: Abort mode: A privileged mode that is entered whenever a prefetch abort or data abort exception occurs.
+159: Undefined mode: A privileged mode that is entered whenever an undefined instruction exception occurs.
+160: Monitor mode (ARMv6 and ARMv7 Security Extensions, ARMv8 EL3): A monitor mode is introduced to support TrustZone extension in ARM cores.
+161: Instruction set
+162: Load–store architecture.
+163: Uniform 16 × 32-bit register file (including the program counter, stack pointer and the link register).
+164: Mostly single clock-cycle execution.
+165: Conditional execution of most instructions reduces branch overhead and compensates for the lack of a branch predictor in early chips.
+166: Arithmetic instructions alter condition codes only when desired.
+167: 32-bit barrel shifter can be used without performance penalty with most arithmetic instructions and address calculations.
+168: Has powerful indexed addressing modes.
+169: A link register supports fast leaf function calls.
+170: A simple, but fast, 2-priority-level interrupt subsystem has switched register banks.
+171: Arithmetic instructions
+172: Armv7-M and Armv7E-M architectures always include divide instructions.
+173: Armv7-R architecture always includes divide instructions in the Thumb instruction set, but optionally in its 32-bit instruction set.
+174: Registers
+175: usr
+176: R0
+177: R1
+178: R2
+179: R3
+180: R4
+181: R5
+182: R6
+183: R7
+184: colspan=6 style="padding-left: 5em;"| R8
+185: colspan=6 style="padding-left: 5em;"| R9
+186: colspan=6 style="padding-left: 5em;"| R10
+187: colspan=6 style="padding-left: 5em;"| R11
+188: colspan=6 style="padding-left: 5em;"| R12
+189: R13
+190: R14
+191: R15
+192: CPSR
+193: SPSR_svc
+194: R13 is also referred to as SP, the stack pointer.
+195: R14 is also referred to as LR, the link register.
+196: R15 is also referred to as PC, the program counter.
+197: M (bits 0–4) is the processor mode bits.
+198: T (bit 5) is the Thumb state bit.
+199: F (bit 6) is the FIQ disable bit.
+200: I (bit 7) is the IRQ disable bit.
+201: A (bit 8) is the imprecise data abort disable bit.
+202: E (bit 9) is the data endianness bit.
+203: IT (bits 10–15 and 25–26) is the if-then state bits.
+204: GE (bits 16–19) is the greater-than-or-equal-to bits.
+205: DNM (bits 20–23) is the do not modify bits.
+206: J (bit 24) is the Java state bit.
+207: Q (bit 27) is the sticky overflow bit.
+208: V (bit 28) is the overflow bit.
+209: C (bit 29) is the carry/borrow/extend bit.
+210: Z (bit 30) is the zero bit.
+211: N (bit 31) is the negative/less than bit.
+212: Conditional execution
+213: Other features
+214: Pipelines and other implementation issues
+215: Coprocessors
+216: Debugging
+217: Debug Access Port
+218: DSP enhancement instructions
+219: SIMD extensions for multimedia
+220: Jazelle
+221: Thumb
+222: Thumb-2
+223: Thumb Execution Environment (ThumbEE)
+224: Floating-point (VFP)
+225: Advanced SIMD (Neon)
+226: ARM Helium technology
+227: Security extensions
+228: TrustZone (for Cortex-A profile)
+229: TrustZone for Armv8-M (for Cortex-M profile)
+230: No-execute page protection
+231: Large Physical Address Extension (LPAE)
+232: Armv8-R and Armv8-M
+233: Armv8.1-M
+234: A new vector instruction set extension. The M-Profile Vector Extension (MVE), or Helium, is for signal processing and machine learning applications.
+235: Additional instruction set enhancements for loops and branches (Low Overhead Branch Extension).
+236: Instructions for half-precision floating-point support.
+237: Instruction set enhancement for TrustZone management for Floating Point Unit (FPU).
+238: New memory attribute in the Memory Protection Unit (MPU).
+239: Reliability, Availability and Serviceability (RAS) extension.
+240: 64/32-bit architecture
+241: Armv8
+242: Armv8-A
+243: Armv8-R
+244: Armv9
+245: Armv9-A
+246: Arm SystemReady
+247: Base System Architecture (BSA) and the market segment specific supplements (e.g., PC BSA, Server BSA)
+248: Base Boot Requirements (BBR) and Base Boot Security Requirements (BBSR)
+249: PSA Certified
+250: Operating system support
+251: 32-bit operating systems
+252: Historical operating systems
+253: Embedded operating systems
+254: A2
+255: Android
+256: ChibiOS/RT
+257: Deos
+258: DRYOS
+259: eCos
+260: embOS
+261: FreeBSD
+262: FreeRTOS
+263: INTEGRITY
+264: Linux
+265: Micro-Controller Operating Systems
+266: Mbed
+267: MINIX 3
+268: MQX
+269: Nucleus PLUS
+270: NuttX
+271: OKL4
+272: Operating System Embedded (OSE)
+273: OS-9
+274: Pharos
+275: Plan 9
+276: PikeOS
+277: QNX
+278: RIOT
+279: RTEMS
+280: RTXC Quadros
+281: SCIOPTA
+282: ThreadX
+283: TizenRT
+284: T-Kernel
+285: VxWorks
+286: Windows Embedded Compact
+287: Windows 10 IoT Core
+288: Zephyr
+289: Mobile device operating systems
+290: ChromeOS
+291: Mobian
+292: Sailfish
+293: postmarketOS
+294: Tizen
+295: Ubuntu Touch
+296: webOS
+297: Bada
+298: BlackBerry OS/BlackBerry 10
+299: Firefox OS
+300: iOS 10 and earlier
+301: MeeGo
+302: Newton OS
+303: Symbian
+304: Windows Mobile
+305: Windows 10 Mobile
+306: Windows Phone
+307: Windows RT
+308: Desktop and server operating systems
+309: NetBSD
+310: OpenBSD
+311: OpenSolaris
+312: several Linux distributions, such as
+313: Debian
+314: Armbian
+315: Gentoo
+316: Ubuntu
+317: Raspberry Pi OS (formerly Raspbian)
+318: Slackware
+319: 64-bit operating systems
+320: OSE
+321: seL4
+322: Android supports Armv8-A in Android Lollipop (5.0) and later.
+323: iOS supports Armv8-A in iOS 7 and later on 64-bit Apple SoCs. iOS 11 and later, and iPadOS, only support 64-bit ARM processors and applications.
+324: HarmonyOS was developed specifically for ARM processors, starting from its launch on 2024 in 5.0 and later.
+325: Arch Linux ARM
+326: Manjaro
+327: Support for Armv8-A was merged into the Linux kernel version 3.7 in late 2012. Armv8-A is supported by a number of Linux distributions, such as
+328: Alpine Linux
+329: Fedora
+330: NixOS
+331: openSUSE
+332: SUSE Linux Enterprise
+333: RHEL
+334: Support for Armv8-A was merged into FreeBSD in late 2014.
+335: OpenBSD has Armv8 support .
+336: NetBSD has Armv8 support since early 2018.
+337: Porting to 32- or 64-bit ARM operating systems
+338: ARM 1
+339: Architecture manuals
+340: covers ARMv4, ARMv4T, ARMv5T, (ARMv5TExP), ARMv5TE, ARMv5TEJ, and ARMv6
+341: Quick-reference cards
+342: Instructions
+343: ARM and Thumb-2
+344: Vector Floating Point
+345: Opcodes
+346: ARM
+347: GNU Assembler Directives
+## source: Wikipedia page: SPARC (list entries)
+348: Description
+349: Features
+350: History
+351: the VIS 1 and VIS 2 instruction set extensions and the associated GSR register
+352: multiple levels of global registers, controlled by the GL register
+353: Sun's 64-bit MMU architecture
+354: privileged instructions ALLCLEAN, OTHERW, NORMALW, and INVALW
+355: access to the VER register is now hyperprivileged
+356: the SIR instruction is now hyperprivileged
+357: Architecture
+358: Registers
+359: Register group
+360: global
+361: out
+362: local
+363: in
+364: 32 32-bit floating-point registers, each of which can hold one single-precision IEEE 754 floating-point number
+365: 32 64-bit floating-point registers, each of which can hold one double-precision IEEE 754 floating-point number
+366: 16 128-bit floating-point registers, each of which can hold one quad-precision IEEE 754 floating-point number.
+367: Instruction formats
+368: Type
+369: 31
+370: SETHI format
+371: I Branch format
+372: F Branch format
+373: C Branch format
+374: CALL disp
+375: Arithmetic register
+376: Arithmetic immediate
+377: FPU operation
+378: CP operation
+379: JMPL register
+380: JMPL immediate
+381: LD/ST register
+382: LD/ST immediate
+383: Instructions
+384: Loads and stores
+385: ALU operations
+386: Branching
+387: Large constants
+388: Synthetic instructions
+389: mnemonic
+390: set a register to zero
+391: set a memory address to zero
+392: set the half-word at memory address to zero
+393: set the byte at memory address to zero
+394: compare two registers, set codes, discard results
+395: compare register with constant
+396: copy value from one register to another
+397: copy constant value into a register
+398: increment a register
+399: increment a register, set conditions
+400: decrement a register
+401: decrement a register, set conditions
+402: flip the bits in a register
+403: two's complement a register
+404: test whether the value in a register is > 0, 0, or < 0
+405: SPARC architecture licensees
+406: Afara Websystems
+407: Bipolar Integrated Technology (BIT)
+408: Cypress Semiconductor
+409: European Space Research and Technology Center (ESTEC)
+410: Fujitsu (and its Fujitsu Microelectronics subsidiary)
+411: Gaisler Research
+412: HAL Computer Systems
+413: Hyundai
+414: LSI Logic
+415: Matra Harris Semiconductors (MHS)
+416: Matsushita Electrical Industrial Co.
+417: Meiko Scientific
+418: Metaflow Technologies
+419: Philips Electronics
+420: Prisma
+421: Ross Technology
+422: Solbourne Computer
+423: Systems & Processes Engineering Corporation (SPEC)
+424: TEMIC
+425: Texas Instruments
+426: Weitek
+427: Implementations
+428: Name (codename)
+429: SPARC MB86900
+430: SPARC
+431: MN10501 (KAP)
+432: microSPARC I (Tsunami)
+433: SuperSPARC I (Viking)
+434: SPARClite
+435: hyperSPARC (Colorado 1)
+436: microSPARC II (Swift)
+437: hyperSPARC (Colorado 2)
+438: SuperSPARC II (Voyager)
+439: hyperSPARC (Colorado 3)
+440: TurboSPARC
+441: UltraSPARC (Spitfire)
+442: UltraSPARC (Hornet)
+443: hyperSPARC (Colorado 4)
+444: SPARC64
+445: SPARC64 II
+446: SPARC64 III
+447: UltraSPARC IIs (Blackbird)
+448: UltraSPARC IIs (Sapphire-Black)
+449: UltraSPARC IIi (Sabre)
+450: UltraSPARC IIi (Sapphire-Red)
+451: UltraSPARC IIe (Hummingbird)
+452: UltraSPARC IIi (IIe+) (Phantom)
+453: SPARC64 GP
+454: SPARC64 IV
+455: UltraSPARC III (Cheetah)
+456: UltraSPARC III Cu (Cheetah+)
+457: UltraSPARC IIIi (Jalapeño)
+458: SPARC64 V (Zeus)
+459: SPARC64 V+ (Olympus-B)
+460: UltraSPARC IV (Jaguar)
+461: UltraSPARC IV+ (Panther)
+462: UltraSPARC T1 (Niagara)
+463: SPARC64 VI (Olympus-C)
+464: UltraSPARC T2 (Niagara 2)
+465: UltraSPARC T2 Plus (Victoria Falls)
+466: SPARC64 VII (Jupiter)
+467: UltraSPARC "RK" (Rock)
+468: SPARC64 VIIIfx (Venus)
+469: LEON2FT
+470: SPARC T3 (Rainbow Falls)
+471: Galaxy FT-1500
+472: SPARC64 VII+ (Jupiter-E or M3)
+473: LEON3FT
+474: R1000
+475: SPARC T4 (Yosemite Falls)
+476: SPARC64 IXfx
+477: SPARC64 X (Athena)
+478: SPARC T5
+479: SPARC M5
+480: SPARC M6
+481: SPARC64 X+ (Athena+)
+482: SPARC64 XIfx
+483: SPARC M7
+484: SPARC S7
+485: SPARC64 XII
+486: SPARC M8
+487: LEON4
+488: R2000 (1891BM01A8)
+489: LEON5
+490: Operating system support
+491: Open source implementations
+492: LEON, a 32-bit radiation-tolerant, SPARC V8 implementation, designed especially for space use. Source code is written in VHDL, and licensed under the GPL.
+493: Supercomputers
+## source: Wikipedia page: RISC-V (list entries)
+494: History
+495: Foundations
+496: Awards
+497: 2017: The Linley Group's Analyst's Choice Award for Best Technology (for the instruction set)
+498: Rationale
+499: ISA base and extensions
+500: Standard extensions
+501: Name
+502: Base
+503: Weak memory ordering
+504: Base integer instruction set, 32-bit
+505: Base integer instruction set (embedded), 32-bit, 16 registers
+506: Base integer instruction set, 64-bit
+507: Base integer instruction set (embedded), 64-bit
+508: Base integer instruction set, 128-bit
+509: Extension
+510: Standard extension for integer multiplication and division
+511: Standard extension for atomic instructions
+512: Standard extension for single-precision floating-point
+513: Standard extension for double-precision floating-point
+514: Control and status register (CSR) instructions
+515: Instruction-fetch fence
+516: Shorthand for the IMAFD_Zicsr_Zifencei base and extensions
+517: Standard extension for quad-precision floating-point
+518: Standard extension for decimal floating-point
+519: Standard extension for compressed instructions
+520: Standard extension for bit manipulation
+521: Standard extension for dynamically translated languages
+522: Standard extension for transactional memory
+523: Standard extension for packed-SIMD instructions
+524: Standard extension for vector operations
+525: Standard extension for scalar cryptography
+526: Standard extension for hypervisor
+527: Standard extension for supervisor-level instructions
+528: Misaligned atomics
+529: Pause hint
+530: Non-temporal locality hints
+531: Additional floating-point instructions
+532: Half-precision floating-point
+533: Minimal half-precision floating-point
+534: Single-precision floating-point in integer register
+535: Double-precision floating-point in integer register
+536: Half-precision floating-point in integer register
+537: Minimal half-precision floating-point in integer register
+538: Multiplication subset of the M extension
+539: Total store ordering
+540: Format
+541: 31
+542: Store
+543: Branch
+544: Register/register
+545: Immediate
+546: Upper immediate
+547: Jump
+548: opcode (7 bits): Partially specifies one of the 6 types of instruction formats.
+549: funct7 (7 bits) and funct3 (3 bits): These two fields extend the opcode field to specify the operation to be performed.
+550: rs1 (5 bits) and rs2 (5 bits): Specify, by index, the first and second operand registers respectively (i.e., source registers).
+551: rd (5 bits): Specifies, by index, the destination register to which the computation result will be directed.
+552: Profiles and platforms
+553: The RISC-V Profiles RVI20, RVA20, RVA22 are version 1.0 as at March 2023.
+554: The RVA23 and RVB23 Profiles are version 1.0 as at October 2024. RVA23U64 makes the V Vector extensions mandatory, it was optional in RVA22U64.
+555: ISO RISC-V has been ratified as ISO/IEC DIS 26791 (Part 1: Unprivileged ISA, Part 2: Privileged ISA)
+556: Design
+557: Register sets
+558: Register name
+559: 32 integer registers
+560: x0
+561: x1
+562: x2
+563: x3
+564: x4
+565: x5
+566: x6–7
+567: x8
+568: x9
+569: x10–11
+570: x12–17
+571: x18–27
+572: x28–31
+573: 32 floating-point extension registers
+574: f0–7
+575: f8–9
+576: f10–11
+577: f12–17
+578: f18–27
+579: f28–31
+580: Memory access
+581: Immediates
+582: Subroutine calls, jumps, and branches
+583: Arithmetic and logic sets
+584: Atomic memory operations
+585: Compressed subset
+586: Embedded subset
+587: Privileged instruction set
+588: Systems that have only machine mode, perhaps for simple embedded systems
+589: Systems with both machine mode (for a simple supervisor) and user-mode to implement relatively secure embedded systems
+590: Systems with machine-mode, supervisor mode (for operating system) and user-modes for typical operating systems.
+591: Bit manipulation
+592: Packed SIMD
+593: Vector set
+594: External debug system
+595: Big endian support
+596: Implementations
+597: Strategic background
+598: Significant for-market developments
+599: Other developments
+600: Existing
+601: Bouffalo Lab has a series of MCUs based on RISC-V (RV32IMACF, BL60x/BL70x series).
+602: CloudBEAR is a processor IP company that develops its own RISC-V cores for a range of applications.
+603: Google has developed the Titan M2 security module for the Pixel 6 and Pixel 7.
+604: Instant SoC RISC-V cores from FPGA cores. System on chip, including RISC-V cores, defined by C++.
+605: Micro Magic Inc. announced the world's fastest 64-bit RISC-V core achieving 5 GHz and 13 000 CoreMarks in October 2020.
+606: MIPS Technologies of San Jose, California, pivoted to developing RISC-V cores in 2021. It rolled out its first implementation eVocore P8700 in December 2022.
+607: Seagate, in December 2020, announced that it had developed two RISC-V general-purpose cores for use in upcoming controllers for its storage devices.
+608: In development
+609: ASTC developed a RISC-V CPU for embedded ICs.
+610: Cobham Gaisler NOEL-V 64-bit.
+611: European Processor Initiative (EPI), RISC-V Accelerator Stream.
+612: lowRISC is a non profit project to implement a fully open-source hardware system on a chip (SoC) based on the 64-bit RISC-V ISA.
+613: RV64X consortium is working on a set of graphics extensions to RISC-V and has announced that they are developing an open source RISC-V core with a GPU unit.
+614: Ventana Micro Systems revealed it is developing high performance RISC-V CPU IP and chiplet technology targeting data center applications.
+615: Open source
+616: The Berkeley CPUs are implemented in a unique hardware design language, Chisel, and some are named for famous train engines
+617: 64-bit Rocket. Rocket may suit compact, low-power intermediate computers such as personal devices. Named for Stephenson's Rocket.
+618: Five 32-bit Sodor CPU designs from Berkeley, designed for student projects. Sodor is the fictional island of The Railway Series.
+619: PicoRV32 by , a 32-bit microcontroller unit (MCU) class RV32IMC implementation in Verilog.
+620: The CORE-V family of open-source RISC-V cores is curated by the OpenHW Foundation.
+621: SCR1 from Syntacore, a 32-bit microcontroller unit (MCU) class RV32IMC implementation in Verilog.
+622: Hazard3 by Luke Wren, a RV32I processor with a three-stage pipeline. Two Hazard3 cores are implemented in the RP2350 microcontroller.
+623: End-user hardware
+624: Software
+625: Development tools
+626: Lauterbach added support for RISC-V to its TRACE32 JTAG debuggers. Lauterbach also announced support for SiFives RISC-V NEXUS based processor trace.
+627: UltraSOC , now part of Siemens, proposed a standard trace system and donated an implementation.
+## source: Wikipedia page: SuperH (list entries)
+628: History
+629: SH-1 and SH-2
+630: SH-3
+631: SH-4
+632: Licensing
+633: Continued availability
+634: J Core
+635: High code density compared to other 32-bit RISC ISAs such as ARM or MIPS important for cache and memory bandwidth performance
+636: Existing compiler and operating system support (Linux, Windows Embedded, QNX.)
+637: Patent- and royalty-free (BSD-licensed) implementation.
+638: Availability of low cost hardware development platform for free FPGA tools.
+639: Open source design, generation, simulation and verification environment.
+640: Models
+641: Clock [MHz]
+642: MIPS
+643: SH-1
+644: SH-2
+645: SH-5
+646: SH-6
+647: SH-1 – used in microcontrollers for deeply embedded applications (CD-ROM drives, major appliances, etc.)
+648: SH-DSP – initially developed for the mobile phone market, used later in many consumer applications requiring DSP performance for JPEG compression etc.
+649: SH-3-DSP – used mainly in multimedia terminals and networking applications, also in printers and fax machines
+650: SH-5 – intended for high-end 64-bit multimedia applications
+651: SH-X – mainstream core used in various flavours (with/without DSP or FPU unit) in engine control unit, car multimedia equipment, set-top boxes or mobile phones
+652: SH-Mobile – SuperH Mobile Application Processor; designed to offload application processing from the baseband LSI
+653: SH-2A
+654: Superscalar architecture: execution of 2 instructions simultaneously
+655: Harvard architecture
+656: Two 5-stage pipelines
+657: Mixed 16-bit and 32-bit instructions
+658: 15 register banks for interrupt response in 6 cycles.
+659: Optional FPU
+660: FPU with four floating-point multipliers, supporting 32-bit single-precision and 64-bit double-precision floats
+661: 4D floating-point dot-product operation and matrix–vector multiplication
+662: 128-bit floating-point bus allowing transfer rate from the data cache
+663: 64-bit external data bus with 32-bit memory addressing, allowing a maximum of addressable memory (see Byte addressing) with a transfer rate of
+664: Built-in interrupt, DMA, and power management controllers
+665: SH-4A
+## source: Wikipedia page: Little man computer (list entries)
+666: Execution cycle
+667: Check the program counter for the mailbox number that contains a program instruction (i.e. zero at the start of the program)
+668: Increment the program counter (so that it contains the mailbox number of the next instruction)
+669: Fetch the data (from the input, accumulator, or mailbox with the address determined in step 4)
+670: Execute the instruction based on the opcode given
+671: Branch or store the result (in the output, accumulator, or mailbox with the address determined in step 4)
+672: Return to the program counter to repeat the cycle or halt
+673: Commands
+674: Instructions
+675: Numeric code
+676: 1xx
+677: 2xx
+678: 3xx
+679: 5xx
+680: 6xx
+681: 7xx
+682: 8xx
+683: 901
+684: 902
+685: 000
+686: DAT
+687: Examples
+688: Using numeric instruction codes (machine code)
+689: Mailbox
+690: 00
+691: 01
+692: 02
+693: 03
+694: 04
+695: 05
+696: 06
+697: 07
+698: Using mnemonics and labels (assembly language)
+699: Labels
+700: A label to the left of an instruction mnemonic is converted to the memory address the instruction or data is stored at. i.e. loopstart INP
+701: A label to the right of an instruction mnemonic takes on the value of the memory address referred to above. i.e. BRA loopstart
+702: A label combined with a DAT statement works as a variable, it labels the memory address that the data is stored at. i.e. one DAT 1 or number1 DAT
+703: identify a particular instruction as a target for a BRANCH instruction.
+704: Example
+705: Simulators
+706: Peter Higginson's LMC Simulator
+707: Paul Hankin's LMC Simulator
+708: LMS simulator by 101computing
+709: P. Brinkmeier's LMC Simulator
+710: Wellingborough LMC Simulator
+711: Trincot's LMC Simulator
+712: Nivag Swerdna's LMC Simulator
+## source: src/nasm/x86/regs.dat (registry lines)
+713: ah
+714: al
+715: ax
+716: bh
+717: bl
+718: bnd0-3
+719: bp
+720: bpl
+721: bx
+722: ch
+723: cl
+724: cr0-31
+725: cs
+726: cx
+727: dh
+728: di
+729: dil
+730: dl
+731: dr0-31
+732: ds
+733: dx
+734: eax
+735: ebp
+736: ebx
+737: ecx
+738: edi
+739: edx
+740: es
+741: esi
+742: esp
+743: fs
+744: gs
+745: k0
+746: k1-7
+747: mm0-7
+748: r8-31
+749: rax
+750: rbp
+751: rbx
+752: rcx
+753: rdi
+754: rdx
+755: rsi
+756: rsp
+757: segr6-7
+758: si
+759: sil
+760: sp
+761: spl
+762: ss
+763: st0-7
+764: tmm0-7
+765: tr0-7
+766: xmm0-31
+767: ymm0-31
+768: zmm0-31
+## source: src/linux/arch/arm64/tools/sysreg (registry lines)
+769: ACTLRALIAS_EL1
+770: ACTLRMASK_EL1
+771: ACTLRMASK_EL12
+772: ACTLR_EL1
+773: ACTLR_EL12
+774: ALLINT
+775: AMAIR2_EL1
+776: AMAIR2_EL2
+777: BRBCR_EL1
+778: BRBCR_EL12
+779: BRBCR_EL2
+780: BRBFCR_EL1
+781: BRBIDR0_EL1
+782: BRBINFINJ_EL1
+783: BRBSRCINJ_EL1
+784: BRBTGTINJ_EL1
+785: BRBTS_EL1
+786: CCSIDR2_EL1
+787: CCSIDR_EL1
+788: CLIDR_EL1
+789: CNTPOFF_EL2
+790: CONTEXTIDR_EL1
+791: CONTEXTIDR_EL12
+792: CONTEXTIDR_EL2
+793: CPACRALIAS_EL1
+794: CPACRMASK_EL1
+795: CPACRMASK_EL12
+796: CPACR_EL1
+797: CPACR_EL12
+798: CSSELR_EL1
+799: CTR_EL0
+800: DACR32_EL2
+801: DCZID_EL0
+802: ERXGSR_EL1
+803: FAR_EL1
+804: FAR_EL12
+805: FAR_EL2
+806: FPCR
+807: FPMR
+808: FPSR
+809: GCSCRE0_EL1
+810: GCSCR_EL1
+811: GCSCR_EL12
+812: GCSCR_EL2
+813: GCSPR_EL0
+814: GCSPR_EL1
+815: GCSPR_EL12
+816: GCSPR_EL2
+817: GMID_EL1
+818: HAFGRTR_EL2
+819: HCRX_EL2
+820: HCR_EL2
+821: HDBSSBR_EL2
+822: HDBSSPROD_EL2
+823: HDFGRTR2_EL2
+824: HDFGRTR_EL2
+825: HDFGWTR2_EL2
+826: HDFGWTR_EL2
+827: HFGITR2_EL2
+828: HFGITR_EL2
+829: HFGRTR2_EL2
+830: HFGRTR_EL2
+831: HFGWTR2_EL2
+832: HFGWTR_EL2
+833: HPFAR_EL2
+834: ICC_APR_EL1
+835: ICC_CR0_EL1
+836: ICC_HPPIR_EL1
+837: ICC_IAFFIDR_EL1
+838: ICC_ICSR_EL1
+839: ICC_IDR0_EL1
+840: ICC_NMIAR1_EL1
+841: ICC_PCR_EL1
+842: ICC_PPI_CACTIVER0_EL1
+843: ICC_PPI_CACTIVER1_EL1
+844: ICC_PPI_CPENDR0_EL1
+845: ICC_PPI_CPENDR1_EL1
+846: ICC_PPI_ENABLER0_EL1
+847: ICC_PPI_ENABLER1_EL1
+848: ICC_PPI_HMR0_EL1
+849: ICC_PPI_HMR1_EL1
+850: ICC_PPI_PRIORITYR0_EL1
+851: ICC_PPI_PRIORITYR10_EL1
+852: ICC_PPI_PRIORITYR11_EL1
+853: ICC_PPI_PRIORITYR12_EL1
+854: ICC_PPI_PRIORITYR13_EL1
+855: ICC_PPI_PRIORITYR14_EL1
+856: ICC_PPI_PRIORITYR15_EL1
+857: ICC_PPI_PRIORITYR1_EL1
+858: ICC_PPI_PRIORITYR2_EL1
+859: ICC_PPI_PRIORITYR3_EL1
+860: ICC_PPI_PRIORITYR4_EL1
+861: ICC_PPI_PRIORITYR5_EL1
+862: ICC_PPI_PRIORITYR6_EL1
+863: ICC_PPI_PRIORITYR7_EL1
+864: ICC_PPI_PRIORITYR8_EL1
+865: ICC_PPI_PRIORITYR9_EL1
+866: ICC_PPI_SACTIVER0_EL1
+867: ICC_PPI_SACTIVER1_EL1
+868: ICC_PPI_SPENDR0_EL1
+869: ICC_PPI_SPENDR1_EL1
+870: ICH_APR_EL2
+871: ICH_CONTEXTR_EL2
+872: ICH_HCR_EL2
+873: ICH_HFGITR_EL2
+874: ICH_HFGRTR_EL2
+875: ICH_HFGWTR_EL2
+876: ICH_MISR_EL2
+877: ICH_PPI_ACTIVER0_EL2
+878: ICH_PPI_ACTIVER1_EL2
+879: ICH_PPI_DVIR0_EL2
+880: ICH_PPI_DVIR1_EL2
+881: ICH_PPI_ENABLER0_EL2
+882: ICH_PPI_ENABLER1_EL2
+883: ICH_PPI_PENDR0_EL2
+884: ICH_PPI_PENDR1_EL2
+885: ICH_PPI_PRIORITYR0_EL2
+886: ICH_PPI_PRIORITYR10_EL2
+887: ICH_PPI_PRIORITYR11_EL2
+888: ICH_PPI_PRIORITYR12_EL2
+889: ICH_PPI_PRIORITYR13_EL2
+890: ICH_PPI_PRIORITYR14_EL2
+891: ICH_PPI_PRIORITYR15_EL2
+892: ICH_PPI_PRIORITYR1_EL2
+893: ICH_PPI_PRIORITYR2_EL2
+894: ICH_PPI_PRIORITYR3_EL2
+895: ICH_PPI_PRIORITYR4_EL2
+896: ICH_PPI_PRIORITYR5_EL2
+897: ICH_PPI_PRIORITYR6_EL2
+898: ICH_PPI_PRIORITYR7_EL2
+899: ICH_PPI_PRIORITYR8_EL2
+900: ICH_PPI_PRIORITYR9_EL2
+901: ICH_VCTLR_EL2
+902: ICH_VMCR_EL2
+903: ICH_VTR_EL2
+904: ID_AA64AFR0_EL1
+905: ID_AA64AFR1_EL1
+906: ID_AA64DFR0_EL1
+907: ID_AA64DFR1_EL1
+908: ID_AA64DFR2_EL1
+909: ID_AA64FPFR0_EL1
+910: ID_AA64ISAR0_EL1
+911: ID_AA64ISAR1_EL1
+912: ID_AA64ISAR2_EL1
+913: ID_AA64ISAR3_EL1
+914: ID_AA64MMFR0_EL1
+915: ID_AA64MMFR1_EL1
+916: ID_AA64MMFR2_EL1
+917: ID_AA64MMFR3_EL1
+918: ID_AA64MMFR4_EL1
+919: ID_AA64PFR0_EL1
+920: ID_AA64PFR1_EL1
+921: ID_AA64PFR2_EL1
+922: ID_AA64SMFR0_EL1
+923: ID_AA64ZFR0_EL1
+924: ID_AFR0_EL1
+925: ID_DFR0_EL1
+926: ID_DFR1_EL1
+927: ID_ISAR0_EL1
+928: ID_ISAR1_EL1
+929: ID_ISAR2_EL1
+930: ID_ISAR3_EL1
+931: ID_ISAR4_EL1
+932: ID_ISAR5_EL1
+933: ID_ISAR6_EL1
+934: ID_MMFR0_EL1
+935: ID_MMFR1_EL1
+936: ID_MMFR2_EL1
+937: ID_MMFR3_EL1
+938: ID_MMFR4_EL1
+939: ID_MMFR5_EL1
+940: ID_PFR0_EL1
+941: ID_PFR1_EL1
+942: ID_PFR2_EL1
+943: ISR_EL1
+944: LORC_EL1
+945: LOREA_EL1
+946: LORID_EL1
+947: LORN_EL1
+948: LORSA_EL1
+949: MAIR2_EL1
+950: MAIR2_EL2
+951: MDCCINT_EL1
+952: MDCR_EL2
+953: MDSCR_EL1
+954: MDSELR_EL1
+955: MDSTEPOP_EL1
+956: MPAM0_EL1
+957: MPAM1_EL1
+958: MPAM1_EL12
+959: MPAM2_EL2
+960: MPAMHCR_EL2
+961: MPAMIDR_EL1
+962: MPAMSM_EL1
+963: MPAMVPM0_EL2
+964: MPAMVPM1_EL2
+965: MPAMVPM2_EL2
+966: MPAMVPM3_EL2
+967: MPAMVPM4_EL2
+968: MPAMVPM5_EL2
+969: MPAMVPM6_EL2
+970: MPAMVPM7_EL2
+971: MPAMVPMV_EL2
+972: MVFR0_EL1
+973: MVFR1_EL1
+974: MVFR2_EL1
+975: NVHCR_EL2
+976: OSDTRRX_EL1
+977: OSDTRTX_EL1
+978: OSECCR_EL1
+979: OSLAR_EL1
+980: PFAR_EL1
+981: PFAR_EL12
+982: PIRE0_EL1
+983: PIRE0_EL12
+984: PIRE0_EL2
+985: PIR_EL1
+986: PIR_EL12
+987: PIR_EL2
+988: PMBIDR_EL1
+989: PMBLIMITR_EL1
+990: PMBMAR_EL1
+991: PMBPTR_EL1
+992: PMBSR_EL1
+993: PMCCNTSVR_EL1
+994: PMECR_EL1
+995: PMIAR_EL1
+996: PMICFILTR_EL0
+997: PMICNTR_EL0
+998: PMICNTSVR_EL1
+999: PMSCR_EL1
+1000: PMSCR_EL2
+1001: PMSDSFR_EL1
+1002: PMSELR_EL0
+1003: PMSEVFR_EL1
+1004: PMSFCR_EL1
+1005: PMSICR_EL1
+1006: PMSIDR_EL1
+1007: PMSIRR_EL1
+1008: PMSLATFR_EL1
+1009: PMSNEVFR_EL1
+1010: PMSSCR_EL1
+1011: PMUACR_EL1
+1012: PMZR_EL0
+1013: POR_EL0
+1014: POR_EL1
+1015: POR_EL12
+1016: POR_EL2
+1017: RCWMASK_EL1
+1018: RCWSMASK_EL1
+1019: S2PIR_EL2
+1020: S2POR_EL1
+1021: SCTLR2ALIAS_EL1
+1022: SCTLR2MASK_EL1
+1023: SCTLR2MASK_EL12
+1024: SCTLR2_EL1
+1025: SCTLR2_EL12
+1026: SCTLRALIAS_EL1
+1027: SCTLRMASK_EL1
+1028: SCTLRMASK_EL12
+1029: SCTLR_EL1
+1030: SCTLR_EL12
+1031: SCTLR_EL2
+1032: SCXTNUM_EL1
+1033: SMCR_EL1
+1034: SMCR_EL12
+1035: SMCR_EL2
+1036: SMIDR_EL1
+1037: SMPRIMAP_EL2
+1038: SMPRI_EL1
+1039: SPMACCESSR_EL1
+1040: SPMACCESSR_EL12
+1041: SPMCFGR_EL1
+1042: SPMCNTENCLR_EL0
+1043: SPMCNTENSET_EL0
+1044: SPMCR_EL0
+1045: SPMDEVAFF_EL1
+1046: SPMDEVARCH_EL1
+1047: SPMIIDR_EL1
+1048: SPMINTENCLR_EL1
+1049: SPMINTENSET_EL1
+1050: SPMOVSCLR_EL0
+1051: SPMOVSSET_EL0
+1052: SPMSCR_EL1
+1053: SPMSELR_EL0
+1054: SPMZR_EL0
+1055: SPSR_EL1
+1056: SPSR_EL12
+1057: SPSR_EL2
+1058: SVCR
+1059: TCR2ALIAS_EL1
+1060: TCR2MASK_EL1
+1061: TCR2MASK_EL12
+1062: TCR2_EL1
+1063: TCR2_EL12
+1064: TCR2_EL2
+1065: TCRALIAS_EL1
+1066: TCRMASK_EL1
+1067: TCRMASK_EL12
+1068: TCR_EL1
+1069: TCR_EL12
+1070: TCR_EL2
+1071: TPIDR_EL1
+1072: TRBBASER_EL1
+1073: TRBIDR_EL1
+1074: TRBLIMITR_EL1
+1075: TRBMAR_EL1
+1076: TRBMPAM_EL1
+1077: TRBPTR_EL1
+1078: TRBSR_EL1
+1079: TRBTRG_EL1
+1080: TRCITECR_EL1
+1081: TRCITECR_EL12
+1082: TRFCR_EL1
+1083: TRFCR_EL12
+1084: TRFCR_EL2
+1085: TTBR0_EL1
+1086: TTBR1_EL1
+1087: VNCR_EL2
+1088: VTCR_EL2
+1089: ZCR_EL1
+1090: ZCR_EL12
+1091: ZCR_EL2
+## source: src/linux/arch/riscv/include/asm/csr.h (registry lines)
+1092: CYCLE
+1093: CYCLEH
+1094: HCOUNTEREN
+1095: HEDELEG
+1096: HENVCFG
+1097: HENVCFGH
+1098: HGATP
+1099: HGEIE
+1100: HGEIP
+1101: HIDELEG
+1102: HIDELEGH
+1103: HIE
+1104: HIP
+1105: HPMCOUNTER10
+1106: HPMCOUNTER10H
+1107: HPMCOUNTER11
+1108: HPMCOUNTER11H
+1109: HPMCOUNTER12
+1110: HPMCOUNTER12H
+1111: HPMCOUNTER13
+1112: HPMCOUNTER13H
+1113: HPMCOUNTER14
+1114: HPMCOUNTER14H
+1115: HPMCOUNTER15
+1116: HPMCOUNTER15H
+1117: HPMCOUNTER16
+1118: HPMCOUNTER16H
+1119: HPMCOUNTER17
+1120: HPMCOUNTER17H
+1121: HPMCOUNTER18
+1122: HPMCOUNTER18H
+1123: HPMCOUNTER19
+1124: HPMCOUNTER19H
+1125: HPMCOUNTER20
+1126: HPMCOUNTER20H
+1127: HPMCOUNTER21
+1128: HPMCOUNTER21H
+1129: HPMCOUNTER22
+1130: HPMCOUNTER22H
+1131: HPMCOUNTER23
+1132: HPMCOUNTER23H
+1133: HPMCOUNTER24
+1134: HPMCOUNTER24H
+1135: HPMCOUNTER25
+1136: HPMCOUNTER25H
+1137: HPMCOUNTER26
+1138: HPMCOUNTER26H
+1139: HPMCOUNTER27
+1140: HPMCOUNTER27H
+1141: HPMCOUNTER28
+1142: HPMCOUNTER28H
+1143: HPMCOUNTER29
+1144: HPMCOUNTER29H
+1145: HPMCOUNTER3
+1146: HPMCOUNTER30
+1147: HPMCOUNTER30H
+1148: HPMCOUNTER31
+1149: HPMCOUNTER31H
+1150: HPMCOUNTER3H
+1151: HPMCOUNTER4
+1152: HPMCOUNTER4H
+1153: HPMCOUNTER5
+1154: HPMCOUNTER5H
+1155: HPMCOUNTER6
+1156: HPMCOUNTER6H
+1157: HPMCOUNTER7
+1158: HPMCOUNTER7H
+1159: HPMCOUNTER8
+1160: HPMCOUNTER8H
+1161: HPMCOUNTER9
+1162: HPMCOUNTER9H
+1163: HSTATEEN0
+1164: HSTATEEN0H
+1165: HSTATUS
+1166: HTIMEDELTA
+1167: HTIMEDELTAH
+1168: HTINST
+1169: HTVAL
+1170: HVICTL
+1171: HVIEN
+1172: HVIENH
+1173: HVIP
+1174: HVIPH
+1175: HVIPRIO1
+1176: HVIPRIO1H
+1177: HVIPRIO2
+1178: HVIPRIO2H
+1179: INSTRET
+1180: INSTRETH
+1181: MARCHID
+1182: MCAUSE
+1183: MENVCFG
+1184: MENVCFGH
+1185: MEPC
+1186: MHARTID
+1187: MIDELEG
+1188: MIDELEGH
+1189: MIE
+1190: MIEH
+1191: MIMPID
+1192: MIP
+1193: MIPH
+1194: MIREG
+1195: MIREG2
+1196: MIREG3
+1197: MIREG4
+1198: MIREG5
+1199: MIREG6
+1200: MISA
+1201: MISELECT
+1202: MSCRATCH
+1203: MSECCFG
+1204: MSECCFGH
+1205: MSTATUS
+1206: MTOPEI
+1207: MTOPI
+1208: MTVAL
+1209: MTVEC
+1210: MVENDORID
+1211: MVIEN
+1212: MVIENH
+1213: MVIP
+1214: MVIPH
+1215: PMPADDR0
+1216: PMPCFG0
+1217: SATP
+1218: SCAUSE
+1219: SCOUNTEREN
+1220: SCOUNTINHIBIT
+1221: SCOUNTOVF
+1222: SEED
+1223: SENVCFG
+1224: SEPC
+1225: SIE
+1226: SIEH
+1227: SIP
+1228: SIPH
+1229: SIREG
+1230: SIREG2
+1231: SIREG3
+1232: SIREG4
+1233: SIREG5
+1234: SIREG6
+1235: SISELECT
+1236: SRMCFG
+1237: SSCRATCH
+1238: SSP
+1239: SSTATEEN0
+1240: SSTATUS
+1241: STIMECMP
+1242: STIMECMPH
+1243: STOPEI
+1244: STOPI
+1245: STVAL
+1246: STVEC
+1247: TIME
+1248: TIMEH
+1249: VCSR
+1250: VL
+1251: VLENB
+1252: VSATP
+1253: VSCAUSE
+1254: VSEPC
+1255: VSIE
+1256: VSIEH
+1257: VSIP
+1258: VSIPH
+1259: VSIREG
+1260: VSIREG2
+1261: VSIREG3
+1262: VSIREG4
+1263: VSIREG5
+1264: VSIREG6
+1265: VSISELECT
+1266: VSSCRATCH
+1267: VSSTATUS
+1268: VSTART
+1269: VSTIMECMP
+1270: VSTIMECMPH
+1271: VSTOPEI
+1272: VSTOPI
+1273: VSTVAL
+1274: VSTVEC
+1275: VTYPE
+1276: VXRM
+1277: VXSAT

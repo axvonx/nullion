@@ -1,0 +1,270 @@
+{
+ "file-extension": [
+  {
+   "name": ".pytb",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Python traceback, log-like file",
+   "n": [
+    1
+   ]
+  },
+  {
+   "name": ".reek",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Reek YAML config, mostly dotfile",
+   "n": [
+    3
+   ]
+  },
+  {
+   "name": ".scrbl",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Racket source, but documentation-oriented",
+   "n": [
+    4
+   ]
+  },
+  {
+   "name": ".sty",
+   "aliases": [],
+   "judge": "race",
+   "why": "LaTeX package of loadable macros",
+   "n": [
+    7
+   ]
+  },
+  {
+   "name": ".svx",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "mdsvex component, Markdown hybrid",
+   "n": [
+    8
+   ]
+  },
+  {
+   "name": ".diff",
+   "aliases": [],
+   "judge": "leak",
+   "confidence": "low",
+   "why": "Patch file, kind unclear",
+   "n": [
+    10
+   ]
+  },
+  {
+   "name": ".patch",
+   "aliases": [],
+   "judge": "leak",
+   "confidence": "low",
+   "why": "Patch file, kind unclear",
+   "n": [
+    11
+   ]
+  },
+  {
+   "name": ".asc",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "Armored keys or AGS script",
+   "n": [
+    12
+   ]
+  },
+  {
+   "name": ".dot",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "Graphviz source, diagram format",
+   "n": [
+    13
+   ]
+  },
+  {
+   "name": ".pub",
+   "aliases": [],
+   "judge": "race",
+   "why": "SSH public key system file",
+   "n": [
+    14
+   ]
+  },
+  {
+   "name": ".OutJob",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Altium output job configuration",
+   "n": [
+    16
+   ]
+  },
+  {
+   "name": ".PrjPCB",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Altium project configuration",
+   "n": [
+    17
+   ]
+  },
+  {
+   "name": ".darcspatch",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Darcs patch, kind unclear",
+   "n": [
+    20
+   ]
+  },
+  {
+   "name": ".dpatch",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Patch file, kind unclear",
+   "n": [
+    21
+   ]
+  },
+  {
+   "name": ".iuml",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "PlantUML include, diagram source",
+   "n": [
+    23
+   ]
+  },
+  {
+   "name": ".lektorproject",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Lektor project configuration file",
+   "n": [
+    24
+   ]
+  },
+  {
+   "name": ".mdpolicy",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "XML policy file, obscure",
+   "n": [
+    26
+   ]
+  },
+  {
+   "name": ".mermaid",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Diagram source, kind unclear",
+   "n": [
+    27
+   ]
+  },
+  {
+   "name": ".meta",
+   "aliases": [],
+   "judge": "race",
+   "why": "Unity asset metadata configuration",
+   "n": [
+    28
+   ]
+  },
+  {
+   "name": ".meta4",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Metalink download metadata",
+   "n": [
+    29
+   ]
+  },
+  {
+   "name": ".mmd",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Mermaid diagram source",
+   "n": [
+    30
+   ]
+  },
+  {
+   "name": ".msg",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "ROS interface source; also email",
+   "n": [
+    31
+   ]
+  },
+  {
+   "name": ".numpy",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Registry-listed Python source variant",
+   "n": [
+    33
+   ]
+  },
+  {
+   "name": ".numpyw",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Registry-listed Python source variant",
+   "n": [
+    34
+   ]
+  },
+  {
+   "name": ".numsc",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Registry-listed Python source variant",
+   "n": [
+    35
+   ]
+  },
+  {
+   "name": ".plantuml",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Diagram source, kind unclear",
+   "n": [
+    37
+   ]
+  },
+  {
+   "name": ".puml",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Diagram source, kind unclear",
+   "n": [
+    39
+   ]
+  }
+ ]
+}

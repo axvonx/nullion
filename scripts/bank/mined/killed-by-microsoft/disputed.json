@@ -1,0 +1,1190 @@
+[
+ {
+  "name": ".NET My Services",
+  "a": {
+   "name": ".NET My Services",
+   "aliases": [
+    "HailStorm"
+   ],
+   "judge": "heisenbug",
+   "evidence": ".NET My Services (Wikipedia Category:Discontinued Microsoft products (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Direct Push",
+  "a": {
+   "name": "Direct Push",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Direct Push (Wikipedia Category:Discontinued versions of Microsoft Windows (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "RoundTable",
+  "a": {
+   "name": "RoundTable",
+   "aliases": [
+    "Microsoft RoundTable"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Microsoft RoundTable (Wikipedia Category:Microsoft hardware (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Microsoft Natural Keyboard",
+  "a": {
+   "name": "Microsoft Natural Keyboard",
+   "aliases": [
+    "Natural Keyboard",
+    "Microsoft ergonomic keyboards"
+   ],
+   "judge": "race",
+   "evidence": "Microsoft ergonomic keyboards (Wikipedia Category:Microsoft hardware (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Ultra-mobile PC",
+  "a": {
+   "name": "Ultra-mobile PC",
+   "aliases": [
+    "UMPC",
+    "Project Origami"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Ultra-mobile PC (Wikipedia Category:Microsoft hardware (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Janus DRM",
+  "a": {
+   "name": "Janus DRM",
+   "aliases": [
+    "Janus"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Janus (DRM) (Wikipedia Category:Windows components (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Windows Photo Viewer",
+  "a": {
+   "name": "Windows Photo Viewer",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Windows Photo Viewer (Wikipedia Category:Windows components (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "HyperTerminal",
+  "a": null,
+  "b": {
+   "name": "HyperTerminal",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Microsoft Sort",
+  "a": null,
+  "b": {
+   "name": "Microsoft Sort",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Microsoft Sort (Wikipedia Category:Discontinued Microsoft products (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Zune Social",
+  "a": null,
+  "b": {
+   "name": "Zune Social",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Zune Social (Wikipedia Category:Microsoft hardware (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Surface Pro (2017)",
+  "a": null,
+  "b": {
+   "name": "Surface Pro (2017)",
+   "aliases": [
+    "Surface Pro 5"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Surface Pro (2017) (Wikipedia Category:Microsoft hardware (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Surface Pro 2",
+  "a": null,
+  "b": {
+   "name": "Surface Pro 2",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Surface Pro 2 (Wikipedia Category:Microsoft hardware (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Surface Pro 3",
+  "a": null,
+  "b": {
+   "name": "Surface Pro 3",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Surface Pro 3 (Wikipedia Category:Microsoft hardware (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Surface Pro 4",
+  "a": null,
+  "b": {
+   "name": "Surface Pro 4",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Surface Pro 4 (Wikipedia Category:Microsoft hardware (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Surface Pro 6",
+  "a": null,
+  "b": {
+   "name": "Surface Pro 6",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Surface Pro 6 (Wikipedia Category:Microsoft hardware (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Surface Pro 7",
+  "a": null,
+  "b": {
+   "name": "Surface Pro 7",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Surface Pro 7 (Wikipedia Category:Microsoft hardware (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Surface Pro 8",
+  "a": null,
+  "b": {
+   "name": "Surface Pro 8",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Surface Pro 8 (Wikipedia Category:Microsoft hardware (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Surface Pro 9",
+  "a": null,
+  "b": {
+   "name": "Surface Pro 9",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Surface Pro 9 (Wikipedia Category:Microsoft hardware (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Surface Laptop 2",
+  "a": null,
+  "b": {
+   "name": "Surface Laptop 2",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Surface Laptop 2 (Wikipedia Category:Microsoft Surface (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Surface Laptop 3",
+  "a": null,
+  "b": {
+   "name": "Surface Laptop 3",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Surface Laptop 3 (Wikipedia Category:Microsoft Surface (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Surface Laptop 4",
+  "a": null,
+  "b": {
+   "name": "Surface Laptop 4",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Surface Laptop 4 (Wikipedia Category:Microsoft Surface (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Surface Laptop 5",
+  "a": null,
+  "b": {
+   "name": "Surface Laptop 5",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Surface Laptop 5 (Wikipedia Category:Microsoft Surface (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Deep Zoom",
+  "a": null,
+  "b": {
+   "name": "Deep Zoom",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Deep Zoom (Wikipedia Category:Windows Live (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Bootcfg",
+  "a": null,
+  "b": {
+   "name": "Bootcfg",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Bootcfg (Wikipedia Category:Windows components (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Computer Browser service",
+  "a": null,
+  "b": {
+   "name": "Computer Browser service",
+   "aliases": [
+    "Browser service"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Browser service (Wikipedia Category:Windows components (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "DELTREE",
+  "a": null,
+  "b": {
+   "name": "DELTREE",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "DELTREE (Wikipedia Category:Windows components (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "DEBUG.EXE",
+  "a": null,
+  "b": {
+   "name": "DEBUG.EXE",
+   "aliases": [
+    "Debug command"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Debug (command) (Wikipedia Category:Windows components (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Direct Cable Connection",
+  "a": null,
+  "b": {
+   "name": "Direct Cable Connection",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Direct cable connection (Wikipedia Category:Windows components (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "DISKCOMP",
+  "a": null,
+  "b": {
+   "name": "DISKCOMP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Diskcomp (Wikipedia Category:Windows components (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "DISKCOPY",
+  "a": null,
+  "b": {
+   "name": "DISKCOPY",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Diskcopy (Wikipedia Category:Windows components (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Enhanced Write Filter",
+  "a": null,
+  "b": {
+   "name": "Enhanced Write Filter",
+   "aliases": [
+    "EWF"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Enhanced Write Filter (Wikipedia Category:Windows components (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "FDISK",
+  "a": null,
+  "b": {
+   "name": "FDISK",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Fdisk (Wikipedia Category:Windows components (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Make Compatible",
+  "a": null,
+  "b": {
+   "name": "Make Compatible",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Make Compatible (Wikipedia Category:Windows components (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Microsoft Push Notification Service",
+  "a": null,
+  "b": {
+   "name": "Microsoft Push Notification Service",
+   "aliases": [
+    "MPNS"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Microsoft Push Notification Service (Wikipedia Category:Windows components (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Microsoft Support Diagnostic Tool",
+  "a": null,
+  "b": {
+   "name": "Microsoft Support Diagnostic Tool",
+   "aliases": [
+    "MSDT"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Microsoft Support Diagnostic Tool (Wikipedia Category:Windows components (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "NTVDM",
+  "a": null,
+  "b": {
+   "name": "NTVDM",
+   "aliases": [
+    "Virtual DOS machine"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Virtual DOS machine (Wikipedia Category:Windows components (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "VxD",
+  "a": null,
+  "b": {
+   "name": "VxD",
+   "aliases": [
+    "virtual device driver"
+   ],
+   "judge": "heisenbug",
+   "evidence": "VxD (Wikipedia Category:Windows components (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Windows File Protection",
+  "a": null,
+  "b": {
+   "name": "Windows File Protection",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Windows File Protection (Wikipedia Category:Windows components (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Crimson Skies",
+  "a": {
+   "name": "Crimson Skies",
+   "aliases": [
+    "Crimson Skies: High Road to Revenge"
+   ],
+   "judge": "race",
+   "evidence": "Crimson Skies (Wikipedia Category:Microsoft games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Deadly Tide",
+  "a": {
+   "name": "Deadly Tide",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Deadly Tide (Wikipedia Category:Microsoft games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Freelancer",
+  "a": {
+   "name": "Freelancer",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Freelancer (video game) (Wikipedia Category:Microsoft games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Full House Poker",
+  "a": {
+   "name": "Full House Poker",
+   "aliases": [
+    "Microsoft Full House Poker"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Full House Poker (Wikipedia Category:Microsoft games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Fury3",
+  "a": {
+   "name": "Fury3",
+   "aliases": [
+    "Fury 3"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Fury3 (Wikipedia Category:Microsoft games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Hellbender",
+  "a": {
+   "name": "Hellbender",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Hellbender (video game) (Wikipedia Category:Microsoft games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "MechAssault",
+  "a": {
+   "name": "MechAssault",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MechAssault (Wikipedia Category:Microsoft games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "MechCommander",
+  "a": {
+   "name": "MechCommander",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MechCommander (Wikipedia Category:Microsoft games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Microsoft Return of Arcade",
+  "a": {
+   "name": "Microsoft Return of Arcade",
+   "aliases": [
+    "Return of Arcade"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Microsoft Return of Arcade (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Microsoft Revenge of Arcade",
+  "a": {
+   "name": "Microsoft Revenge of Arcade",
+   "aliases": [
+    "Revenge of Arcade"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Microsoft Revenge of Arcade (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Microsoft Ultimate Word Games",
+  "a": {
+   "name": "Microsoft Ultimate Word Games",
+   "aliases": [
+    "Ultimate Word Games"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Microsoft Ultimate Word Games (Wikipedia Category:Microsoft games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Minecraft Legacy Console Editions",
+  "a": {
+   "name": "Minecraft Legacy Console Editions",
+   "aliases": [
+    "Minecraft Console Edition",
+    "Legacy Console Edition"
+   ],
+   "judge": "race",
+   "evidence": "Minecraft legacy console editions (Wikipedia Category:Microsoft games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Minesweeper Flags",
+  "a": {
+   "name": "Minesweeper Flags",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Minesweeper Flags (Wikipedia Category:Microsoft games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "NBA Full Court Press",
+  "a": {
+   "name": "NBA Full Court Press",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "NBA Full Court Press (Wikipedia Category:Microsoft games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "NHL Rivals",
+  "a": {
+   "name": "NHL Rivals",
+   "aliases": [
+    "NHL Rivals 2004"
+   ],
+   "judge": "heisenbug",
+   "evidence": "NHL Rivals 2004 (Wikipedia Category:Microsoft games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Olympic Decathlon",
+  "a": {
+   "name": "Olympic Decathlon",
+   "aliases": [
+    "Microsoft Decathlon"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Olympic Decathlon (Wikipedia Category:Microsoft games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Outwars",
+  "a": {
+   "name": "Outwars",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Outwars (Wikipedia Category:Microsoft games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Project Gotham Racing",
+  "a": {
+   "name": "Project Gotham Racing",
+   "aliases": [
+    "Project Gotham Racing 2",
+    "Project Gotham Racing 3",
+    "Project Gotham Racing 4"
+   ],
+   "judge": "race",
+   "evidence": "Project Gotham Racing (Wikipedia Category:Microsoft games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Ribbon Hero",
+  "a": {
+   "name": "Ribbon Hero",
+   "aliases": [
+    "Ribbon Hero 2"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Ribbon Hero (Wikipedia Category:Microsoft games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Starlancer",
+  "a": {
+   "name": "Starlancer",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Starlancer (Wikipedia Category:Microsoft games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Urban Assault",
+  "a": {
+   "name": "Urban Assault",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Urban Assault (Wikipedia Category:Microsoft games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Hearts",
+  "a": {
+   "name": "Hearts",
+   "aliases": [
+    "Microsoft Hearts",
+    "The Microsoft Hearts Network"
+   ],
+   "judge": "leak",
+   "evidence": "Microsoft Hearts (Wikipedia Category:Microsoft games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Internet Checkers",
+  "a": {
+   "name": "Internet Checkers",
+   "aliases": [
+    "Internet-Checkers"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Internet-Checkers (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Internet Spades",
+  "a": {
+   "name": "Internet Spades",
+   "aliases": [
+    "Internet-Spades"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Internet-Spades (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "ASP.NET Web Site Administration Tool",
+  "a": {
+   "name": "ASP.NET Web Site Administration Tool",
+   "aliases": [
+    "Web Site Administration Tool"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ASP.NET Web Site Administration Tool (Wikipedia Category:Microsoft development tools (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "MonoDevelop",
+  "a": {
+   "name": "MonoDevelop",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "MonoDevelop (Wikipedia Category:Microsoft development tools (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Microsoft Virtual Earth",
+  "a": {
+   "name": "Microsoft Virtual Earth",
+   "aliases": [
+    "Virtual Earth"
+   ],
+   "judge": "race",
+   "evidence": "Bing Maps for Enterprise (formerly \"Bing Maps Platform\" and \"Microsoft Virtual Earth\") (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "HomeOS",
+  "a": {
+   "name": "HomeOS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "HomeOS (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "MS-DOS Prompt",
+  "a": {
+   "name": "MS-DOS Prompt",
+   "aliases": [
+    "DOS Prompt"
+   ],
+   "judge": "race",
+   "evidence": "Command Prompt (formerly MS-DOS Prompt) (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Utility Manager",
+  "a": {
+   "name": "Utility Manager",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ease of Access (formerly Utility Manager) (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Windows Defender",
+  "a": {
+   "name": "Windows Defender",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Windows Defender (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Windows Photo Viewer",
+  "a": {
+   "name": "Windows Photo Viewer",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Windows Photo Viewer (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Zune software",
+  "a": {
+   "name": "Zune software",
+   "aliases": [
+    "Zune desktop software"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Zune software (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "HoloLens",
+  "a": {
+   "name": "HoloLens",
+   "aliases": [
+    "Microsoft HoloLens"
+   ],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "FrontPage",
+  "a": {
+   "name": "FrontPage",
+   "aliases": [
+    "Microsoft FrontPage"
+   ],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Actimates",
+  "a": {
+   "name": "Actimates",
+   "aliases": [
+    "ActiMates Barney"
+   ],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "SPOT watch",
+  "a": {
+   "name": "SPOT watch",
+   "aliases": [
+    "Smart Personal Objects Technology",
+    "MSN Direct"
+   ],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Popfly",
+  "a": {
+   "name": "Popfly",
+   "aliases": [
+    "Microsoft Popfly"
+   ],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Age of Empires: World Domination",
+  "a": null,
+  "b": {
+   "name": "Age of Empires: World Domination",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Age of Empires: World Domination (Wikipedia Category:Microsoft games (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "SkiFree",
+  "a": null,
+  "b": {
+   "name": "SkiFree",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "SkiFree (Wikipedia Category:Microsoft games (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "FoxPro",
+  "a": null,
+  "b": {
+   "name": "FoxPro",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "FoxPro (Wikipedia Category:Microsoft development tools (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Microsoft Chrome",
+  "a": null,
+  "b": {
+   "name": "Microsoft Chrome",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Microsoft Chrome (Wikipedia Category:Microsoft development tools (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Visual Studio Lab Management",
+  "a": null,
+  "b": {
+   "name": "Visual Studio Lab Management",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Visual Studio Lab Management (Wikipedia Category:Microsoft development tools (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Disk Extended Color BASIC",
+  "a": null,
+  "b": {
+   "name": "Disk Extended Color BASIC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Disk Extended Color BASIC (Wikipedia Category:Microsoft programming languages (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Microsoft BASIC for Macintosh",
+  "a": null,
+  "b": {
+   "name": "Microsoft BASIC for Macintosh",
+   "aliases": [
+    "MS BASIC for Macintosh"
+   ],
+   "judge": "heisenbug",
+   "evidence": "MS BASIC for Macintosh (Wikipedia Category:Microsoft programming languages (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "3D Builder",
+  "a": null,
+  "b": {
+   "name": "3D Builder",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "3D Builder (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "3D Scan",
+  "a": null,
+  "b": {
+   "name": "3D Scan",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "3D Scan (requires a Kinect for Xbox One sensor) (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Microsoft Math Solver",
+  "a": null,
+  "b": {
+   "name": "Microsoft Math Solver",
+   "aliases": [
+    "Math Solver"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Microsoft Math Solver (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Yammer",
+  "a": null,
+  "b": {
+   "name": "Yammer",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Yammer (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Windows Server Semi-Annual Channel",
+  "a": {
+   "name": "Windows Server Semi-Annual Channel",
+   "aliases": [
+    "Windows Server, version 1709",
+    "Windows Server, version 1803",
+    "Windows Server, version 1809",
+    "Windows Server, version 1903",
+    "Windows Server, version 1909",
+    "Windows Server, version 2004"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Windows Server, version 1709 (Wikipedia page: List of Microsoft Windows versions (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Windows Web Server",
+  "a": {
+   "name": "Windows Web Server",
+   "aliases": [
+    "Windows Server Web"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Windows Server Web (Wikipedia page: List of Microsoft Windows versions (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Windows Unified Data Storage Server",
+  "a": {
+   "name": "Windows Unified Data Storage Server",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Windows Unified Data Storage Server (Wikipedia page: List of Microsoft Windows versions (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Windows Server for Itanium-based Systems",
+  "a": {
+   "name": "Windows Server for Itanium-based Systems",
+   "aliases": [
+    "Windows Server for Itanium"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Windows Server for Itanium-based Systems (Wikipedia page: List of Microsoft Windows versions (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Windows 10 Team",
+  "a": {
+   "name": "Windows 10 Team",
+   "aliases": [
+    "Windows 10 Team, version 1511",
+    "Windows 10 Team, version 1607",
+    "Windows 10 Team, version 1703",
+    "Windows 10 Team, version 20H2"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Windows 10 Team, version 1511 (Wikipedia page: List of Microsoft Windows versions (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Windows XP Media Center Edition",
+  "a": null,
+  "b": {
+   "name": "Windows XP Media Center Edition",
+   "aliases": [
+    "XP Media Center Edition",
+    "Windows XP Media Center Edition 2004",
+    "Windows XP Media Center Edition 2005",
+    "Windows XP Media Center Edition 2005 Update Rollup 2"
+   ],
+   "judge": "race",
+   "evidence": "Windows XP Media Center Edition (Wikipedia page: List of Microsoft Windows versions (list entries))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Windows XP Tablet PC Edition",
+  "a": null,
+  "b": {
+   "name": "Windows XP Tablet PC Edition",
+   "aliases": [
+    "XP Tablet PC Edition",
+    "Windows XP Tablet PC Edition 2005"
+   ],
+   "judge": "race",
+   "evidence": "Windows XP Tablet PC Edition (Wikipedia page: List of Microsoft Windows versions (list entries))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Pocket PC 2002",
+  "a": null,
+  "b": {
+   "name": "Pocket PC 2002",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Pocket PC 2002 (Wikipedia page: List of Microsoft Windows versions (list entries))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Windows Phone 7",
+  "a": null,
+  "b": {
+   "name": "Windows Phone 7",
+   "aliases": [
+    "Windows Phone 7.5",
+    "Windows Phone 7.8"
+   ],
+   "judge": "leak",
+   "evidence": "Windows Phone 7 (Wikipedia page: List of Microsoft Windows versions (list entries))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Windows Phone 8",
+  "a": null,
+  "b": {
+   "name": "Windows Phone 8",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Windows Phone 8 (Wikipedia page: List of Microsoft Windows versions (list entries))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Windows Phone 8.1",
+  "a": null,
+  "b": {
+   "name": "Windows Phone 8.1",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Windows Phone 8.1 (Wikipedia page: List of Microsoft Windows versions (list entries))"
+  },
+  "batch": "batch-02.txt"
+ }
+]

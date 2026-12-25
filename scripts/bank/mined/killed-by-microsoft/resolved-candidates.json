@@ -1,0 +1,688 @@
+{
+ "killed-by-microsoft": [
+  {
+   "name": "RoundTable",
+   "aliases": [
+    "Microsoft RoundTable"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Passed to Polycom, carried on there"
+  },
+  {
+   "name": "Microsoft Natural Keyboard",
+   "aliases": [
+    "Natural Keyboard"
+   ],
+   "judge": "race",
+   "why": "Discontinued Microsoft hardware"
+  },
+  {
+   "name": "Ultra-mobile PC",
+   "aliases": [
+    "UMPC",
+    "Project Origami"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Partner-built platform, not clearly product"
+  },
+  {
+   "name": "Windows Photo Viewer",
+   "aliases": [],
+   "judge": "race",
+   "why": "Replaced by Photos app"
+  },
+  {
+   "name": "HyperTerminal",
+   "aliases": [],
+   "judge": "race",
+   "why": "Removed in Windows Vista"
+  },
+  {
+   "name": "Microsoft Sort",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Identity of this product unclear"
+  },
+  {
+   "name": "Zune Social",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Shut down with Zune services"
+  },
+  {
+   "name": "Surface Pro (2017)",
+   "aliases": [
+    "Surface Pro 5"
+   ],
+   "judge": "heisenbug",
+   "why": "Discontinued named device"
+  },
+  {
+   "name": "Surface Pro 2",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Discontinued named device"
+  },
+  {
+   "name": "Surface Pro 3",
+   "aliases": [],
+   "judge": "race",
+   "why": "Discontinued named device"
+  },
+  {
+   "name": "Surface Pro 4",
+   "aliases": [],
+   "judge": "race",
+   "why": "Discontinued named device"
+  },
+  {
+   "name": "Surface Pro 6",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Discontinued named device"
+  },
+  {
+   "name": "Surface Pro 7",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Discontinued named device"
+  },
+  {
+   "name": "Surface Pro 8",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Discontinued named device"
+  },
+  {
+   "name": "Surface Pro 9",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Discontinued named device"
+  },
+  {
+   "name": "Surface Laptop 2",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Discontinued named device"
+  },
+  {
+   "name": "Surface Laptop 3",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Discontinued named device"
+  },
+  {
+   "name": "Surface Laptop 4",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Discontinued named device"
+  },
+  {
+   "name": "Surface Laptop 5",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Discontinued named device"
+  },
+  {
+   "name": "Deep Zoom",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Silverlight technology, retirement unclear"
+  },
+  {
+   "name": "Bootcfg",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Replaced by BCDEdit"
+  },
+  {
+   "name": "Computer Browser service",
+   "aliases": [
+    "Browser service"
+   ],
+   "judge": "heisenbug",
+   "why": "Removed with SMB1"
+  },
+  {
+   "name": "DELTREE",
+   "aliases": [],
+   "judge": "race",
+   "why": "Removed DOS command"
+  },
+  {
+   "name": "DEBUG.EXE",
+   "aliases": [
+    "Debug command"
+   ],
+   "judge": "race",
+   "why": "Dropped from 64-bit Windows"
+  },
+  {
+   "name": "Direct Cable Connection",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Removed in Windows Vista"
+  },
+  {
+   "name": "DISKCOMP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Removed floppy utility"
+  },
+  {
+   "name": "DISKCOPY",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Removed floppy utility"
+  },
+  {
+   "name": "Enhanced Write Filter",
+   "aliases": [
+    "EWF"
+   ],
+   "judge": "heisenbug",
+   "why": "Replaced by Unified Write Filter"
+  },
+  {
+   "name": "FDISK",
+   "aliases": [],
+   "judge": "race",
+   "why": "Replaced by DiskPart"
+  },
+  {
+   "name": "Make Compatible",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Obscure utility, removal uncertain"
+  },
+  {
+   "name": "Microsoft Push Notification Service",
+   "aliases": [
+    "MPNS"
+   ],
+   "judge": "heisenbug",
+   "why": "Shut down Windows Phone service"
+  },
+  {
+   "name": "Microsoft Support Diagnostic Tool",
+   "aliases": [
+    "MSDT"
+   ],
+   "judge": "race",
+   "why": "Retired by Microsoft"
+  },
+  {
+   "name": "NTVDM",
+   "aliases": [
+    "Virtual DOS machine"
+   ],
+   "judge": "race",
+   "why": "Gone from current Windows"
+  },
+  {
+   "name": "VxD",
+   "aliases": [
+    "virtual device driver"
+   ],
+   "judge": "heisenbug",
+   "why": "Retired Windows 9x driver model"
+  },
+  {
+   "name": "Windows File Protection",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Replaced by Windows Resource Protection"
+  },
+  {
+   "name": "Crimson Skies",
+   "aliases": [
+    "Crimson Skies: High Road to Revenge"
+   ],
+   "judge": "race",
+   "confidence": "low",
+   "why": "Xbox sequel may still sell"
+  },
+  {
+   "name": "Deadly Tide",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Old Microsoft game, discontinued"
+  },
+  {
+   "name": "Freelancer",
+   "aliases": [],
+   "judge": "race",
+   "why": "Retired Microsoft-published game"
+  },
+  {
+   "name": "Full House Poker",
+   "aliases": [
+    "Microsoft Full House Poker"
+   ],
+   "judge": "heisenbug",
+   "why": "Delisted Xbox game"
+  },
+  {
+   "name": "Fury3",
+   "aliases": [
+    "Fury 3"
+   ],
+   "judge": "heisenbug",
+   "why": "Retired Microsoft game"
+  },
+  {
+   "name": "Hellbender",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Retired Microsoft game"
+  },
+  {
+   "name": "MechAssault",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Retired Microsoft-published game"
+  },
+  {
+   "name": "MechCommander",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Retired series Microsoft owned"
+  },
+  {
+   "name": "Microsoft Return of Arcade",
+   "aliases": [
+    "Return of Arcade"
+   ],
+   "judge": "heisenbug",
+   "why": "Retired game compilation"
+  },
+  {
+   "name": "Microsoft Revenge of Arcade",
+   "aliases": [
+    "Revenge of Arcade"
+   ],
+   "judge": "heisenbug",
+   "why": "Retired game compilation"
+  },
+  {
+   "name": "Microsoft Ultimate Word Games",
+   "aliases": [
+    "Ultimate Word Games"
+   ],
+   "judge": "heisenbug",
+   "why": "Retired Microsoft game"
+  },
+  {
+   "name": "Minecraft Legacy Console Editions",
+   "aliases": [
+    "Minecraft Console Edition",
+    "Legacy Console Edition"
+   ],
+   "judge": "race",
+   "why": "Discontinued editions, replaced by Bedrock"
+  },
+  {
+   "name": "Minesweeper Flags",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Retired Messenger game"
+  },
+  {
+   "name": "NBA Full Court Press",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Retired Microsoft game"
+  },
+  {
+   "name": "NHL Rivals",
+   "aliases": [
+    "NHL Rivals 2004"
+   ],
+   "judge": "heisenbug",
+   "why": "Retired Xbox game"
+  },
+  {
+   "name": "Olympic Decathlon",
+   "aliases": [
+    "Microsoft Decathlon"
+   ],
+   "judge": "heisenbug",
+   "why": "Retired early Microsoft game"
+  },
+  {
+   "name": "Outwars",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Retired Microsoft game"
+  },
+  {
+   "name": "Project Gotham Racing",
+   "aliases": [
+    "Project Gotham Racing 2",
+    "Project Gotham Racing 3",
+    "Project Gotham Racing 4"
+   ],
+   "judge": "race",
+   "why": "Retired Microsoft racing series"
+  },
+  {
+   "name": "Ribbon Hero",
+   "aliases": [
+    "Ribbon Hero 2"
+   ],
+   "judge": "heisenbug",
+   "why": "Retired Office training game"
+  },
+  {
+   "name": "Starlancer",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Retired Microsoft-published game"
+  },
+  {
+   "name": "Urban Assault",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Retired Microsoft game"
+  },
+  {
+   "name": "Hearts",
+   "aliases": [
+    "Microsoft Hearts",
+    "The Microsoft Hearts Network"
+   ],
+   "judge": "leak",
+   "why": "Removed Windows built-in game"
+  },
+  {
+   "name": "Internet Checkers",
+   "aliases": [
+    "Internet-Checkers"
+   ],
+   "judge": "heisenbug",
+   "why": "Shut down Windows online game"
+  },
+  {
+   "name": "Internet Spades",
+   "aliases": [
+    "Internet-Spades"
+   ],
+   "judge": "heisenbug",
+   "why": "Shut down Windows online game"
+  },
+  {
+   "name": "ASP.NET Web Site Administration Tool",
+   "aliases": [
+    "Web Site Administration Tool"
+   ],
+   "judge": "heisenbug",
+   "why": "Removed developer tool"
+  },
+  {
+   "name": "MonoDevelop",
+   "aliases": [],
+   "judge": "race",
+   "why": "Acquired IDE, since discontinued"
+  },
+  {
+   "name": "Microsoft Virtual Earth",
+   "aliases": [
+    "Virtual Earth"
+   ],
+   "judge": "race",
+   "why": "Renamed to Bing Maps"
+  },
+  {
+   "name": "HomeOS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Research prototype, product status unclear"
+  },
+  {
+   "name": "MS-DOS Prompt",
+   "aliases": [
+    "DOS Prompt"
+   ],
+   "judge": "race",
+   "why": "Old name, now Command Prompt"
+  },
+  {
+   "name": "Utility Manager",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Replaced by Ease of Access"
+  },
+  {
+   "name": "Windows Defender",
+   "aliases": [],
+   "judge": "leak",
+   "confidence": "low",
+   "why": "Renamed, but name partly survives"
+  },
+  {
+   "name": "Windows Photo Viewer",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Replaced by Photos app"
+  },
+  {
+   "name": "Zune software",
+   "aliases": [
+    "Zune desktop software"
+   ],
+   "judge": "heisenbug",
+   "why": "Discontinued desktop media app"
+  },
+  {
+   "name": "HoloLens",
+   "aliases": [
+    "Microsoft HoloLens"
+   ],
+   "judge": "leak",
+   "why": "Discontinued hardware, scope In"
+  },
+  {
+   "name": "FrontPage",
+   "aliases": [
+    "Microsoft FrontPage"
+   ],
+   "judge": "race",
+   "why": "Retired web editor"
+  },
+  {
+   "name": "Actimates",
+   "aliases": [
+    "ActiMates Barney"
+   ],
+   "judge": "heisenbug",
+   "why": "Discontinued interactive toys"
+  },
+  {
+   "name": "SPOT watch",
+   "aliases": [
+    "Smart Personal Objects Technology",
+    "MSN Direct"
+   ],
+   "judge": "heisenbug",
+   "why": "Discontinued smartwatch platform"
+  },
+  {
+   "name": "Popfly",
+   "aliases": [
+    "Microsoft Popfly"
+   ],
+   "judge": "heisenbug",
+   "why": "Shut down mashup service"
+  },
+  {
+   "name": "Age of Empires: World Domination",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Unsure it was ever released"
+  },
+  {
+   "name": "SkiFree",
+   "aliases": [],
+   "judge": "leak",
+   "confidence": "low",
+   "why": "Microsoft ownership doubtful"
+  },
+  {
+   "name": "FoxPro",
+   "aliases": [
+    "Visual FoxPro"
+   ],
+   "judge": "leak",
+   "why": "Retired developer tool"
+  },
+  {
+   "name": "Visual Studio Lab Management",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Retired developer tooling feature"
+  },
+  {
+   "name": "Disk Extended Color BASIC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Licensed to Tandy; ownership unclear"
+  },
+  {
+   "name": "Microsoft BASIC for Macintosh",
+   "aliases": [
+    "MS BASIC for Macintosh"
+   ],
+   "judge": "heisenbug",
+   "why": "Discontinued Microsoft programming language"
+  },
+  {
+   "name": "3D Builder",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Retirement status uncertain"
+  },
+  {
+   "name": "3D Scan",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Kinect app; retirement unconfirmed"
+  },
+  {
+   "name": "Microsoft Math Solver",
+   "aliases": [
+    "Math Solver"
+   ],
+   "judge": "heisenbug",
+   "why": "Service retired in 2025"
+  },
+  {
+   "name": "Yammer",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Rebranded to Viva Engage"
+  },
+  {
+   "name": "Windows Server Semi-Annual Channel",
+   "aliases": [
+    "Windows Server, version 1709",
+    "Windows Server, version 1803",
+    "Windows Server, version 1809",
+    "Windows Server, version 1903",
+    "Windows Server, version 1909",
+    "Windows Server, version 2004"
+   ],
+   "judge": "heisenbug",
+   "why": "Release channel retired"
+  },
+  {
+   "name": "Windows Web Server",
+   "aliases": [
+    "Windows Server Web"
+   ],
+   "judge": "heisenbug",
+   "why": "Edition discontinued, support ended"
+  },
+  {
+   "name": "Windows Unified Data Storage Server",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Retired storage server edition"
+  },
+  {
+   "name": "Windows Server for Itanium-based Systems",
+   "aliases": [
+    "Windows Server for Itanium"
+   ],
+   "judge": "heisenbug",
+   "why": "Itanium edition discontinued"
+  },
+  {
+   "name": "Windows 10 Team",
+   "aliases": [
+    "Windows 10 Team, version 1511",
+    "Windows 10 Team, version 1607",
+    "Windows 10 Team, version 1703",
+    "Windows 10 Team, version 20H2"
+   ],
+   "judge": "heisenbug",
+   "why": "Surface Hub OS, support ended"
+  },
+  {
+   "name": "Windows XP Media Center Edition",
+   "aliases": [
+    "XP Media Center Edition",
+    "Windows XP Media Center Edition 2004",
+    "Windows XP Media Center Edition 2005",
+    "Windows XP Media Center Edition 2005 Update Rollup 2"
+   ],
+   "judge": "leak",
+   "why": "Retired Windows XP edition"
+  },
+  {
+   "name": "Windows XP Tablet PC Edition",
+   "aliases": [
+    "XP Tablet PC Edition",
+    "Windows XP Tablet PC Edition 2005"
+   ],
+   "judge": "race",
+   "why": "Retired Windows XP edition"
+  },
+  {
+   "name": "Pocket PC 2002",
+   "aliases": [],
+   "judge": "race",
+   "why": "Retired mobile Windows version"
+  },
+  {
+   "name": "Windows Phone 7",
+   "aliases": [
+    "Windows Phone 7.5",
+    "Windows Phone 7.8"
+   ],
+   "judge": "leak",
+   "why": "Retired Windows Phone version"
+  },
+  {
+   "name": "Windows Phone 8",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Retired Windows Phone version"
+  },
+  {
+   "name": "Windows Phone 8.1",
+   "aliases": [],
+   "judge": "race",
+   "why": "Retired Windows Phone version"
+  }
+ ]
+}

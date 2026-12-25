@@ -1,0 +1,862 @@
+{
+ "dot-com-company": [
+  {
+   "name": "Google",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "2018 Google data breach (Wikipedia Category:Web portals (article titles))"
+  },
+  {
+   "name": "Yahoo",
+   "aliases": [
+    "Altaba"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Altaba (Wikipedia Category:Web portals (article titles))"
+  },
+  {
+   "name": "AOL",
+   "aliases": [
+    "America Online"
+   ],
+   "judge": "npe",
+   "evidence": "AOL (Wikipedia Category:Web portals (article titles))"
+  },
+  {
+   "name": "Netscape",
+   "aliases": [
+    "Netscape Communications"
+   ],
+   "judge": "npe",
+   "evidence": "Netscape (Wikipedia Category:Web portals (article titles))"
+  },
+  {
+   "name": "PayPal",
+   "aliases": [
+    "Confinity"
+   ],
+   "judge": "npe",
+   "evidence": "PayPal (Wikipedia Category:Online payments (article titles))"
+  },
+  {
+   "name": "Zappos",
+   "aliases": [
+    "Zappos.com"
+   ],
+   "judge": "npe",
+   "evidence": "Zappos (Wikipedia Category:Online clothing retailers (article titles))"
+  },
+  {
+   "name": "Ask Jeeves",
+   "aliases": [
+    "Ask.com"
+   ],
+   "judge": "leak",
+   "evidence": "Ask.com (Wikipedia Category:Internet search engines (article titles))"
+  },
+  {
+   "name": "AltaVista",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "AltaVista (Wikipedia Category:Internet search engines (article titles))"
+  },
+  {
+   "name": "Lycos",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Lycos (Wikipedia Category:Web portals (article titles))"
+  },
+  {
+   "name": "Excite",
+   "aliases": [
+    "Excite@Home"
+   ],
+   "judge": "leak",
+   "evidence": "Excite (web portal) (Wikipedia Category:Web portals (article titles))"
+  },
+  {
+   "name": "Infoseek",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Infoseek (Wikipedia Category:Internet search engines (article titles))"
+  },
+  {
+   "name": "Baidu",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Baidu (Wikipedia Category:Internet search engines (article titles))"
+  },
+  {
+   "name": "Yandex",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Yandex (Wikipedia Category:Web portals (article titles))"
+  },
+  {
+   "name": "Tencent",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Tencent (Wikipedia Category:Web portals (article titles))"
+  },
+  {
+   "name": "Rakuten",
+   "aliases": [
+    "Rakuten.com"
+   ],
+   "judge": "leak",
+   "evidence": "Rakuten.com (Wikipedia Category:Internet search engines (article titles))"
+  },
+  {
+   "name": "Naver",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Naver (Wikipedia Category:Web portals (article titles))"
+  },
+  {
+   "name": "ASOS",
+   "aliases": [
+    "ASOS plc",
+    "AsSeenOnScreen"
+   ],
+   "judge": "leak",
+   "evidence": "ASOS plc (Wikipedia Category:Online clothing retailers (article titles))"
+  },
+  {
+   "name": "Shazam",
+   "aliases": [
+    "Shazam Entertainment"
+   ],
+   "judge": "leak",
+   "evidence": "Shazam (music app) (Wikipedia Category:Internet search engines (article titles))"
+  },
+  {
+   "name": "Wirecard",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Wirecard (Wikipedia Category:Online payments (article titles))"
+  },
+  {
+   "name": "Inktomi",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Inktomi (Wikipedia Category:Internet search engines (article titles))"
+  },
+  {
+   "name": "InfoSpace",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "InfoSpace (Wikipedia Category:Internet search engines (article titles))"
+  },
+  {
+   "name": "Boo.com",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Boo.com (Wikipedia Category:Online clothing retailers (article titles))"
+  },
+  {
+   "name": "Flooz",
+   "aliases": [
+    "Flooz.com"
+   ],
+   "judge": "race",
+   "evidence": "Flooz.com (Wikipedia Category:Online payments (article titles))"
+  },
+  {
+   "name": "Go.com",
+   "aliases": [
+    "Go Network"
+   ],
+   "judge": "race",
+   "evidence": "Go.com (Wikipedia Category:Web portals (article titles))"
+  },
+  {
+   "name": "Tripod",
+   "aliases": [
+    "Tripod.com"
+   ],
+   "judge": "race",
+   "evidence": "Tripod (web hosting) (Wikipedia Category:Web portals (article titles))"
+  },
+  {
+   "name": "Threadless",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Threadless (Wikipedia Category:Online clothing retailers (article titles))"
+  },
+  {
+   "name": "Shopbop",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Shopbop (Wikipedia Category:Online clothing retailers (article titles))"
+  },
+  {
+   "name": "Nullsoft",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Nullsoft (Wikipedia Category:Web portals (article titles))"
+  },
+  {
+   "name": "Mirabilis",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Mirabilis (company) (Wikipedia Category:Web portals (article titles))"
+  },
+  {
+   "name": "Alexa Internet",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Alexa Internet (Wikipedia Category:Internet search engines (article titles))"
+  },
+  {
+   "name": "AbeBooks",
+   "aliases": [
+    "Advanced Book Exchange"
+   ],
+   "judge": "race",
+   "evidence": "AbeBooks (Wikipedia Category:Internet search engines (article titles))"
+  },
+  {
+   "name": "Gumtree",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Gumtree (Wikipedia Category:Internet search engines (article titles))"
+  },
+  {
+   "name": "Mail.ru",
+   "aliases": [
+    "Mail.ru Group"
+   ],
+   "judge": "race",
+   "evidence": "unverified: no line names it; the filter cites VK (company) (Wikipedia Category:Web portals (article titles))"
+  },
+  {
+   "name": "Rambler",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Rambler (portal) (Wikipedia Category:Web portals (article titles))"
+  },
+  {
+   "name": "Daum",
+   "aliases": [
+    "Daum Communications"
+   ],
+   "judge": "race",
+   "evidence": "Daum (web portal) (Wikipedia Category:Web portals (article titles))"
+  },
+  {
+   "name": "Seznam.cz",
+   "aliases": [
+    "Seznam"
+   ],
+   "judge": "race",
+   "evidence": "Seznam.cz (Wikipedia Category:Web portals (article titles))"
+  },
+  {
+   "name": "T-Online",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "T-Online (Wikipedia Category:Web portals (article titles))"
+  },
+  {
+   "name": "Rediff.com",
+   "aliases": [
+    "Rediff"
+   ],
+   "judge": "race",
+   "evidence": "Rediff.com (Wikipedia Category:Web portals (article titles))"
+  },
+  {
+   "name": "NexTag",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "NexTag (Wikipedia Category:Internet search engines (article titles))"
+  },
+  {
+   "name": "OpenText",
+   "aliases": [
+    "Open Text"
+   ],
+   "judge": "race",
+   "evidence": "OpenText (Wikipedia Category:Internet search engines (article titles))"
+  },
+  {
+   "name": "Authorize.Net",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Authorize.Net (Wikipedia Category:Online payments (article titles))"
+  },
+  {
+   "name": "CyberCash",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "CyberCash (Wikipedia Category:Online payments (article titles))"
+  },
+  {
+   "name": "YOOX",
+   "aliases": [
+    "YOOX Net-a-Porter"
+   ],
+   "judge": "race",
+   "evidence": "YOOX Net-a-Porter Group (Wikipedia Category:Online clothing retailers (article titles))"
+  },
+  {
+   "name": "Blacksocks",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Blacksocks (Wikipedia Category:Online clothing retailers (article titles))"
+  },
+  {
+   "name": "BuyCostumes.com",
+   "aliases": [
+    "BuyCostumes"
+   ],
+   "judge": "heisenbug",
+   "evidence": "BuyCostumes.com (Wikipedia Category:Online clothing retailers (article titles))"
+  },
+  {
+   "name": "Girlshop",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Girlshop (Wikipedia Category:Online clothing retailers (article titles))"
+  },
+  {
+   "name": "HerRoom",
+   "aliases": [
+    "HerRoom.com"
+   ],
+   "judge": "heisenbug",
+   "evidence": "HerRoom (Wikipedia Category:Online clothing retailers (article titles))"
+  },
+  {
+   "name": "Shoes.com",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Shoes.com (defunct company) (Wikipedia Category:Online clothing retailers (article titles))"
+  },
+  {
+   "name": "T-Shirt Hell",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "T-Shirt Hell (Wikipedia Category:Online clothing retailers (article titles))"
+  },
+  {
+   "name": "AskMen",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "AskMen (Wikipedia Category:Web portals (article titles))"
+  },
+  {
+   "name": "Aufeminin",
+   "aliases": [
+    "auFeminin.com"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Aufeminin (Wikipedia Category:Web portals (article titles))"
+  },
+  {
+   "name": "CiaoWeb",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CiaoWeb (Wikipedia Category:Web portals (article titles))"
+  },
+  {
+   "name": "El Rincón del Vago",
+   "aliases": [
+    "Rincón del Vago"
+   ],
+   "judge": "heisenbug",
+   "evidence": "El Rincón del Vago (Wikipedia Category:Web portals (article titles))"
+  },
+  {
+   "name": "Empas",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Empas (Wikipedia Category:Web portals (article titles))"
+  },
+  {
+   "name": "Esmas.com",
+   "aliases": [
+    "Esmas"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Esmas.com (Wikipedia Category:Web portals (article titles))"
+  },
+  {
+   "name": "FindLaw",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "FindLaw (Wikipedia Category:Web portals (article titles))"
+  },
+  {
+   "name": "Hao123",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Hao123 (Wikipedia Category:Web portals (article titles))"
+  },
+  {
+   "name": "HardwareZone",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "HardwareZone (Wikipedia Category:Web portals (article titles))"
+  },
+  {
+   "name": "Interia",
+   "aliases": [
+    "Interia.pl"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Interia (Wikipedia Category:Web portals (article titles))"
+  },
+  {
+   "name": "Jippii",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Jippii (Wikipedia Category:Web portals (article titles))"
+  },
+  {
+   "name": "Jubii",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Jubii (Wikipedia Category:Web portals (article titles))"
+  },
+  {
+   "name": "Krstarica",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Krstarica (Wikipedia Category:Web portals (article titles))"
+  },
+  {
+   "name": "Libero",
+   "aliases": [
+    "Libero.it"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Libero (web portal) (Wikipedia Category:Web portals (article titles))"
+  },
+  {
+   "name": "LongIsland.com",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "LongIsland.com (Wikipedia Category:Web portals (article titles))"
+  },
+  {
+   "name": "Onet.pl",
+   "aliases": [
+    "Onet"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Onet.pl (Wikipedia Category:Web portals (article titles))"
+  },
+  {
+   "name": "Quepasa",
+   "aliases": [
+    "Quepasa.com"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Quepasa (Wikipedia Category:Web portals (article titles))"
+  },
+  {
+   "name": "Quigo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Quigo (Wikipedia Category:Web portals (article titles))"
+  },
+  {
+   "name": "Sanook.com",
+   "aliases": [
+    "Sanook"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Sanook.com (Wikipedia Category:Web portals (article titles))"
+  },
+  {
+   "name": "Search.ch",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Search.ch (Wikipedia Category:Web portals (article titles))"
+  },
+  {
+   "name": "Seneweb",
+   "aliases": [
+    "Seneweb.com"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Seneweb.com (Wikipedia Category:Web portals (article titles))"
+  },
+  {
+   "name": "Silicon Investor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Silicon Investor (Wikipedia Category:Web portals (article titles))"
+  },
+  {
+   "name": "Singingfish",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Singingfish (Wikipedia Category:Web portals (article titles))"
+  },
+  {
+   "name": "Siol",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Siol (Wikipedia Category:Web portals (article titles))"
+  },
+  {
+   "name": "So-net",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "So-net (Wikipedia Category:Web portals (article titles))"
+  },
+  {
+   "name": "Spray Network",
+   "aliases": [
+    "Spray.se"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Spray Network (Wikipedia Category:Web portals (article titles))"
+  },
+  {
+   "name": "Times Internet",
+   "aliases": [
+    "Indiatimes"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Times Internet (Wikipedia Category:Web portals (article titles))"
+  },
+  {
+   "name": "Timway",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Timway (Wikipedia Category:Web portals (article titles))"
+  },
+  {
+   "name": "UrduPoint",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "UrduPoint (Wikipedia Category:Web portals (article titles))"
+  },
+  {
+   "name": "Virgilio",
+   "aliases": [
+    "Virgilio.it"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Virgilio.it (Wikipedia Category:Web portals (article titles))"
+  },
+  {
+   "name": "Walla!",
+   "aliases": [
+    "Walla",
+    "Walla! Communications"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Walla! Communications (Wikipedia Category:Web portals (article titles))"
+  },
+  {
+   "name": "Wirtualna Polska",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wirtualna Polska (Wikipedia Category:Web portals (article titles))"
+  },
+  {
+   "name": "Kimo",
+   "aliases": [
+    "Yahoo Kimo"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Yahoo Kimo (Wikipedia Category:Web portals (article titles))"
+  },
+  {
+   "name": "Yupi",
+   "aliases": [
+    "Yupi.com"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Yupi (Wikipedia Category:Web portals (article titles))"
+  },
+  {
+   "name": "Alibris",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Alibris (Wikipedia Category:Internet search engines (article titles))"
+  },
+  {
+   "name": "Bayt.com",
+   "aliases": [
+    "Bayt"
+   ],
+   "judge": "heisenbug",
+   "evidence": "BAYT.com (Wikipedia Category:Internet search engines (article titles))"
+  },
+  {
+   "name": "Biblio.com",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Biblio.com (Wikipedia Category:Internet search engines (article titles))"
+  },
+  {
+   "name": "BookFinder.com",
+   "aliases": [
+    "BookFinder"
+   ],
+   "judge": "heisenbug",
+   "evidence": "BookFinder.com (Wikipedia Category:Internet search engines (article titles))"
+  },
+  {
+   "name": "Business.com",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Business.com (Wikipedia Category:Internet search engines (article titles))"
+  },
+  {
+   "name": "CV-Library",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CV-Library (Wikipedia Category:Internet search engines (article titles))"
+  },
+  {
+   "name": "Direct Hit Technologies",
+   "aliases": [
+    "Direct Hit"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Direct Hit Technologies (Wikipedia Category:Internet search engines (article titles))"
+  },
+  {
+   "name": "Etraveli Group",
+   "aliases": [
+    "Etraveli"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Etraveli Group (Wikipedia Category:Internet search engines (article titles))"
+  },
+  {
+   "name": "Exalead",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Exalead (Wikipedia Category:Internet search engines (article titles))"
+  },
+  {
+   "name": "Gigablast",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Gigablast (Wikipedia Category:Internet search engines (article titles))"
+  },
+  {
+   "name": "GlobalSpec",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "GlobalSpec (Wikipedia Category:Internet search engines (article titles))"
+  },
+  {
+   "name": "Groxis",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Groxis (Wikipedia Category:Internet search engines (article titles))"
+  },
+  {
+   "name": "iWon",
+   "aliases": [
+    "iWon.com"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IWon (Wikipedia Category:Internet search engines (article titles))"
+  },
+  {
+   "name": "JobTiger",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "JobTiger (Wikipedia Category:Internet search engines (article titles))"
+  },
+  {
+   "name": "Jobindex",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Jobindex (Wikipedia Category:Internet search engines (article titles))"
+  },
+  {
+   "name": "Jobstreet",
+   "aliases": [
+    "JobStreet.com"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Jobstreet (Wikipedia Category:Internet search engines (article titles))"
+  },
+  {
+   "name": "Kartoo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Kartoo (Wikipedia Category:Internet search engines (article titles))"
+  },
+  {
+   "name": "Maktoob",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Maktoob (Wikipedia Category:Internet search engines (article titles))"
+  },
+  {
+   "name": "Netbot",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Netbot (Wikipedia Category:Internet search engines (article titles))"
+  },
+  {
+   "name": "Olé",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Olé (search engine) (Wikipedia Category:Internet search engines (article titles))"
+  },
+  {
+   "name": "Picsearch",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Picsearch (Wikipedia Category:Internet search engines (article titles))"
+  },
+  {
+   "name": "Q-go",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Q-go (Wikipedia Category:Internet search engines (article titles))"
+  },
+  {
+   "name": "RightNow Technologies",
+   "aliases": [
+    "RightNow"
+   ],
+   "judge": "heisenbug",
+   "evidence": "RightNow Technologies (Wikipedia Category:Internet search engines (article titles))"
+  },
+  {
+   "name": "SAPO",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SAPO (company) (Wikipedia Category:Internet search engines (article titles))"
+  },
+  {
+   "name": "Scour",
+   "aliases": [
+    "Scour Inc."
+   ],
+   "judge": "heisenbug",
+   "evidence": "Scour Inc. (Wikipedia Category:Internet search engines (article titles))"
+  },
+  {
+   "name": "SEEK",
+   "aliases": [
+    "Seek Limited"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Seek Limited (Wikipedia Category:Internet search engines (article titles))"
+  },
+  {
+   "name": "Simpli",
+   "aliases": [
+    "Simpli.com"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Simpli (Wikipedia Category:Internet search engines (article titles))"
+  },
+  {
+   "name": "Teoma",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Teoma (Wikipedia Category:Internet search engines (article titles))"
+  },
+  {
+   "name": "Vivisimo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Vivisimo (Wikipedia Category:Internet search engines (article titles))"
+  },
+  {
+   "name": "Webhelp",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Webhelp (Wikipedia Category:Internet search engines (article titles))"
+  },
+  {
+   "name": "Whitepages",
+   "aliases": [
+    "Whitepages.com"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Whitepages (company) (Wikipedia Category:Internet search engines (article titles))"
+  },
+  {
+   "name": "WiseNut",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "WiseNut (Wikipedia Category:Internet search engines (article titles))"
+  },
+  {
+   "name": "ZoomInfo",
+   "aliases": [
+    "Eliyon"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ZoomInfo (Wikipedia Category:Internet search engines (article titles))"
+  },
+  {
+   "name": "BidPay",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "BidPay (Wikipedia Category:Online payments (article titles))"
+  },
+  {
+   "name": "BillDesk",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "BillDesk (Wikipedia Category:Online payments (article titles))"
+  },
+  {
+   "name": "Creditcall",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Creditcall (Wikipedia Category:Online payments (article titles))"
+  },
+  {
+   "name": "CyberSource",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CyberSource (Wikipedia Category:Online payments (article titles))"
+  },
+  {
+   "name": "Digital River",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Digital River (Wikipedia Category:Online payments (article titles))"
+  },
+  {
+   "name": "eWay",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "EWay (Wikipedia Category:Online payments (article titles))"
+  },
+  {
+   "name": "OFX",
+   "aliases": [
+    "OzForex"
+   ],
+   "judge": "heisenbug",
+   "evidence": "OFX (company) (Wikipedia Category:Online payments (article titles))"
+  },
+  {
+   "name": "Xoom",
+   "aliases": [
+    "Xoom.com"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Xoom (money transfer service) (Wikipedia Category:Online payments (article titles))"
+  }
+ ],
+ "womm_candidates": [
+  "AltaVista",
+  "Boo.com",
+  "Flooz"
+ ],
+ "bitflip_candidates": [
+  "Blacksocks",
+  "Mirabilis",
+  "Jubii"
+ ]
+}

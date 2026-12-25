@@ -1,0 +1,250 @@
+[
+ {
+  "name": "accumulator",
+  "aliases": [
+   "acc",
+   "ACC",
+   "accumulator register"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "general-purpose register",
+  "aliases": [
+   "GPR",
+   "general purpose register",
+   "R0",
+   "X0",
+   "$t0",
+   "R1",
+   "register 0"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "RAX",
+  "aliases": [
+   "EAX",
+   "AX",
+   "AH",
+   "AL"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "RBX",
+  "aliases": [
+   "EBX",
+   "BX",
+   "BH",
+   "BL"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "RCX",
+  "aliases": [
+   "ECX",
+   "CX",
+   "CH",
+   "CL"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "RDX",
+  "aliases": [
+   "EDX",
+   "DX",
+   "DH",
+   "DL"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "RSI",
+  "aliases": [
+   "ESI",
+   "SI",
+   "source index"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "RDI",
+  "aliases": [
+   "EDI",
+   "DI",
+   "destination index"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "stack pointer",
+  "aliases": [
+   "SP",
+   "ESP",
+   "RSP",
+   "stack ptr"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "base pointer",
+  "aliases": [
+   "BP",
+   "EBP",
+   "RBP",
+   "frame pointer",
+   "FP",
+   "base ptr"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "link register",
+  "aliases": [
+   "LR",
+   "X30",
+   "RA",
+   "return address register"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "index register",
+  "aliases": [
+   "IX",
+   "IY",
+   "X register",
+   "Y register",
+   "index"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "program counter",
+  "aliases": [
+   "PC",
+   "IP",
+   "EIP",
+   "RIP",
+   "instruction pointer"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "instruction register",
+  "aliases": [
+   "IR",
+   "current instruction register",
+   "CIR"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "memory address register",
+  "aliases": [
+   "MAR",
+   "address register"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "memory data register",
+  "aliases": [
+   "MDR",
+   "MBR",
+   "memory buffer register",
+   "memory data buffer register"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "status register",
+  "aliases": [
+   "flags register",
+   "FLAGS",
+   "EFLAGS",
+   "RFLAGS",
+   "CPSR",
+   "PSW",
+   "CCR",
+   "NZCV",
+   "condition code register",
+   "processor status"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "CS",
+  "aliases": [
+   "code segment",
+   "code segment register"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "DS",
+  "aliases": [
+   "data segment",
+   "data segment register"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "SS",
+  "aliases": [
+   "stack segment",
+   "stack segment register"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "ES",
+  "aliases": [
+   "extra segment",
+   "extra segment register"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "segment register",
+  "aliases": [
+   "segment registers",
+   "segment selector"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "control register",
+  "aliases": [
+   "control registers",
+   "CRn"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "XMM0",
+  "aliases": [
+   "XMM",
+   "YMM0",
+   "ZMM0",
+   "YMM",
+   "ZMM",
+   "xmm registers"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "floating-point register",
+  "aliases": [
+   "FPR",
+   "FP register",
+   "F0",
+   "D0 float",
+   "FPU register"
+  ],
+  "tier": "npe"
+ }
+]

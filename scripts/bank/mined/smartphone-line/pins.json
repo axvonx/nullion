@@ -1,0 +1,68 @@
+{
+ "bitflip": {
+  "name": "PadFone",
+  "why": "oddity: Each Asus PadFone was a smartphone that docked into a tablet shell with no processor of its own, so the phone powered the tablet."
+ },
+ "womm": [
+  {
+   "name": "N-Gage",
+   "kind": "joke",
+   "why": "Show-offs type Nokia's gaming phone to invoke the much-mocked 'sidetalking' taco posture, where you held its thin edge to your ear to make a call.",
+   "sceptic": "Strongest case against: tech-literate players may type it sincerely as a Nokia product line, but few would reach for it first (Lumia, Nokia N-series are likelier), and its famous 'sidetalking' taco-phone mockery (Nokia's 2003 gaming phone, ridiculed in 'SideTalking' memes) is a widely recognised in-joke that people cite to signal, so it holds as a joke pick."
+  }
+ ],
+ "contenders": {
+  "bitflip": [
+   {
+    "name": "Razer Phone",
+    "why": "first: The 2017 Razer Phone was the first smartphone with a 120 Hz display."
+   }
+  ],
+  "womm": [
+   {
+    "name": "Nokia Communicator",
+    "kind": "insider",
+    "why": "A phone veteran types the clamshell brick with a full keyboard to show they had smartphones in the 1990s, long before the iPhone."
+   }
+  ]
+ },
+ "bitflip_judge": {
+  "current": {
+   "member": true,
+   "member_why": "Asus PadFone is a smartphone product line (PadFone, PadFone 2, PadFone Infinity, PadFone S and others, 2012-2014), not a single model, tablet-only line or OS; the dock is an accessory to the phone. The strongest non-member case is that it is a phone-tablet hybrid, but every unit is a smartphone sold as one.",
+   "verdict": "pass",
+   "kind": "oddity",
+   "famous_for": "Each Asus PadFone was a smartphone that slid into a slot in the back of a 'PadFone Station' tablet shell, which had no processor of its own, so the phone's hardware ran a 10-inch tablet.",
+   "why": "It is a short-lived Asus line mostly sold in Asia, far behind ZenFone and ROG Phone in recall. Almost nobody types it, but its docking gimmick is a memorable story when revealed."
+  },
+  "contenders": [
+   {
+    "name": "PadFone",
+    "member": true,
+    "member_why": "Asus smartphone product line, 2012-2014.",
+    "kind": "oddity",
+    "famous_for": "Each Asus PadFone was a smartphone that docked into a tablet shell with no processor of its own, so the phone powered the tablet.",
+    "why": "It is an obscure, short-lived Asus line that players rarely remember unprompted."
+   },
+   {
+    "name": "N-Gage",
+    "member": true,
+    "member_why": "Nokia's Symbian S60 gaming smartphone line (N-Gage 2003, N-Gage QD 2004).",
+    "kind": "cautionary",
+    "famous_for": "The original 2003 Nokia N-Gage had its earpiece on the edge, so users had to hold it sideways to talk ('sidetalking'), and changing a game card meant removing the back cover and battery.",
+    "why": "Many remember it as a game device, but few think of it as a smartphone line. It is a strong story, though better known than PadFone."
+   },
+   {
+    "name": "Razer Phone",
+    "member": true,
+    "member_why": "Razer's gaming smartphone line (Razer Phone 2017, Razer Phone 2 2018).",
+    "kind": "first",
+    "famous_for": "The 2017 Razer Phone was the first smartphone with a 120 Hz display.",
+    "why": "It was a short, two-generation line that ROG Phone and RedMagic overshadow in gaming-phone recall."
+   }
+  ],
+  "recommended": "PadFone",
+  "tricky": false
+ },
+ "womm_dropped": []
+}

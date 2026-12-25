@@ -1,0 +1,291 @@
+{
+ "educational-software": [
+  {
+   "name": "CESIL",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Teaching language; program status unclear",
+   "n": [
+    1
+   ]
+  },
+  {
+   "name": "COMAL",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "Teaching language; program status unclear",
+   "n": [
+    2
+   ]
+  },
+  {
+   "name": "ELAN",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Teaching language; program status unclear",
+   "n": [
+    3
+   ]
+  },
+  {
+   "name": "Ezhil",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Teaching language; program status unclear",
+   "n": [
+    4
+   ]
+  },
+  {
+   "name": "Little Computer 3",
+   "aliases": [
+    "LC-3"
+   ],
+   "judge": "race",
+   "confidence": "low",
+   "why": "Teaching architecture; program status unclear",
+   "n": [
+    5
+   ]
+  },
+  {
+   "name": "Rapira",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Teaching language; program status unclear",
+   "n": [
+    6
+   ]
+  },
+  {
+   "name": "Robic",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Teaching language; program status unclear",
+   "n": [
+    7
+   ]
+  },
+  {
+   "name": "SiMPLE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Beginner language; program status unclear",
+   "n": [
+    8
+   ]
+  },
+  {
+   "name": "Carmen Sandiego's ThinkQuick Challenge",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Carmen Sandiego series title",
+   "n": [
+    9
+   ]
+  },
+  {
+   "name": "Where in the World is Carmen Sandiego? Treasures of Knowledge",
+   "aliases": [
+    "Carmen Sandiego: Treasures of Knowledge"
+   ],
+   "judge": "heisenbug",
+   "why": "Carmen Sandiego series title",
+   "n": [
+    10
+   ]
+  },
+  {
+   "name": "Carmen Sandiego Adventures in Math",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Carmen Sandiego math title",
+   "n": [
+    11
+   ]
+  },
+  {
+   "name": "Carmen Sandiego Returns",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Carmen Sandiego series title",
+   "n": [
+    12
+   ]
+  },
+  {
+   "name": "Where in the USA Is Carmen Sandiego?",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Classic geography series title",
+   "n": [
+    13
+   ]
+  },
+  {
+   "name": "Where in Europe Is Carmen Sandiego?",
+   "aliases": [],
+   "judge": "race",
+   "why": "Classic geography series title",
+   "n": [
+    14
+   ]
+  },
+  {
+   "name": "Where in Time Is Carmen Sandiego?",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Classic history series title",
+   "n": [
+    15
+   ]
+  },
+  {
+   "name": "Where in America's Past Is Carmen Sandiego?",
+   "aliases": [],
+   "judge": "race",
+   "why": "Classic history series title",
+   "n": [
+    16
+   ]
+  },
+  {
+   "name": "Where in Space Is Carmen Sandiego?",
+   "aliases": [],
+   "judge": "race",
+   "why": "Classic science series title",
+   "n": [
+    17
+   ]
+  },
+  {
+   "name": "Fisher-Price Toddler",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Early learning software",
+   "n": [
+    18
+   ]
+  },
+  {
+   "name": "Fisher-Price Preschool",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Early learning software",
+   "n": [
+    19
+   ]
+  },
+  {
+   "name": "Fisher-Price Kindergarten",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Early learning software",
+   "n": [
+    20
+   ]
+  },
+  {
+   "name": "Interactive Math Journey",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Children's maths learning title",
+   "n": [
+    21
+   ]
+  },
+  {
+   "name": "Caillou's Magic Playhouse",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Preschool title; teaching purpose unclear",
+   "n": [
+    22
+   ]
+  },
+  {
+   "name": "Caillou's Four Seasons of Fun",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Preschool title; teaching purpose unclear",
+   "n": [
+    23
+   ]
+  },
+  {
+   "name": "Caillou's Party Fun and Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Preschool title; teaching purpose unclear",
+   "n": [
+    24
+   ]
+  },
+  {
+   "name": "Arthur: Ready to Race",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "May be mainly entertainment",
+   "n": [
+    25
+   ]
+  },
+  {
+   "name": "Jay Jay the Jet Plane",
+   "aliases": [
+    "Jay Jay Earns his Wings",
+    "High-Flying Sky Circus",
+    "Sky Heroes to the Rescue"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Preschool series; teaching purpose unclear",
+   "n": [
+    26
+   ]
+  },
+  {
+   "name": "Arthur's Absolutely Fun Day!",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "May be mainly entertainment",
+   "n": [
+    27
+   ]
+  },
+  {
+   "name": "Student Writing Center",
+   "aliases": [
+    "The Writing Center"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Student word processor; tool-like",
+   "n": [
+    28
+   ]
+  },
+  {
+   "name": "Open Source Physics",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Teaching simulation project, not program",
+   "n": [
+    29
+   ]
+  }
+ ]
+}

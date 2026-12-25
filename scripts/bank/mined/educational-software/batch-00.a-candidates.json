@@ -1,0 +1,1978 @@
+{
+ "educational-software": [
+  {
+   "name": "The Oregon Trail",
+   "aliases": [
+    "Oregon Trail",
+    "Oregon Trail II",
+    "The Oregon Trail 3rd Edition",
+    "The Oregon Trail 4th Edition",
+    "The Oregon Trail 5th Edition"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Oregon Trail II (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "Duolingo",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Mavis Beacon Teaches Typing",
+   "aliases": [
+    "Mavis Beacon"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Mavis Beacon Teaches Typing (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "Scratch",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Scratch (programming language) (Wikipedia Category:Learning programs (article titles))"
+  },
+  {
+   "name": "Khan Academy",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Khan Academy (Wikipedia Category:Learning programs (article titles))"
+  },
+  {
+   "name": "Carmen Sandiego",
+   "aliases": [
+    "Where in the World Is Carmen Sandiego?",
+    "Where in the U.S.A. Is Carmen Sandiego?",
+    "Where in Time Is Carmen Sandiego?",
+    "Where in Europe Is Carmen Sandiego?",
+    "Where in Space Is Carmen Sandiego?",
+    "Where in America's Past Is Carmen Sandiego?",
+    "Where in North Dakota Is Carmen Sandiego?",
+    "Where on Google Earth is Carmen Sandiego?",
+    "Carmen Sandiego Math Detective",
+    "Carmen Sandiego Word Detective",
+    "Carmen Sandiego's Great Chase Through Time"
+   ],
+   "judge": "npe",
+   "evidence": "Carmen Sandiego (video game series) (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "Reader Rabbit",
+   "aliases": [
+    "Reader Rabbit's Interactive Reading Journey",
+    "Reader Rabbit Toddler",
+    "Reader Rabbit Kindergarten"
+   ],
+   "judge": "npe",
+   "evidence": "Reader Rabbit (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "Math Blaster",
+   "aliases": [
+    "Math Blaster!",
+    "Math Blaster Episode I: In Search of Spot",
+    "Math Blaster Jr.",
+    "Math Blaster Mystery",
+    "Blaster Learning System"
+   ],
+   "judge": "npe",
+   "evidence": "Blaster Learning System (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "Number Munchers",
+   "aliases": [
+    "Munchers"
+   ],
+   "judge": "npe",
+   "evidence": "Munchers (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "Kid Pix",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Anki",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Quizlet",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Codecademy",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Rosetta Stone",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "JumpStart",
+   "aliases": [
+    "JumpStart Kindergarten",
+    "JumpStart Preschool",
+    "JumpStart Toddlers",
+    "JumpStart Typing",
+    "JumpStart 1st Grade",
+    "JumpStart 2nd Grade",
+    "JumpStart 3D Virtual World"
+   ],
+   "judge": "leak",
+   "evidence": "JumpStart (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "Zoombinis",
+   "aliases": [
+    "Logical Journey of the Zoombinis",
+    "The Logical Journey of the Zoombinis"
+   ],
+   "judge": "leak",
+   "evidence": "Logical Journey of the Zoombinis (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "Mario Teaches Typing",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Mario Teaches Typing (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "Brain Age",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Big Brain Academy",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Minecraft Education",
+   "aliases": [
+    "Minecraft: Education Edition"
+   ],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Logo",
+   "aliases": [
+    "MSWLogo"
+   ],
+   "judge": "npe",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Typing Tutor",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Tux Typing",
+   "aliases": [
+    "TuxType"
+   ],
+   "judge": "race",
+   "evidence": "tuxtype (Repology altsisyphus category Games/Educational (package names))"
+  },
+  {
+   "name": "Tux Paint",
+   "aliases": [
+    "TuxPaint"
+   ],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Tux Math",
+   "aliases": [
+    "TuxMath",
+    "Tux, of Math Command"
+   ],
+   "judge": "race",
+   "evidence": "Tux Math (Repology fdroid category Educational Game (package names))"
+  },
+  {
+   "name": "GCompris",
+   "aliases": [
+    "gcompris-qt"
+   ],
+   "judge": "race",
+   "evidence": "GCompris (Repology fdroid category Educational Game (package names))"
+  },
+  {
+   "name": "Logisim",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "AlgoTutor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "education/algotutor (Repology openbsd category education (package names))"
+  },
+  {
+   "name": "Dr. Geo",
+   "aliases": [
+    "DrGeo"
+   ],
+   "judge": "heisenbug",
+   "evidence": "education/drgeo (Repology openbsd category education (package names))"
+  },
+  {
+   "name": "Dvorak7min",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "education/dvorak7min (Repology openbsd category education (package names))"
+  },
+  {
+   "name": "GNU Typist",
+   "aliases": [
+    "gtypist"
+   ],
+   "judge": "race",
+   "evidence": "education/gtypist (Repology openbsd category education (package names))"
+  },
+  {
+   "name": "Artikulate",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "x11/kde-applications/artikulate (Repology openbsd category education (package names))"
+  },
+  {
+   "name": "Kalzium",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "x11/kde-applications/kalzium (Repology openbsd category education (package names))"
+  },
+  {
+   "name": "Kanagram",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "x11/kde-applications/kanagram (Repology openbsd category education (package names))"
+  },
+  {
+   "name": "KBruch",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "x11/kde-applications/kbruch (Repology openbsd category education (package names))"
+  },
+  {
+   "name": "Kig",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "x11/kde-applications/kig (Repology openbsd category education (package names))"
+  },
+  {
+   "name": "Kiten",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "x11/kde-applications/kiten (Repology openbsd category education (package names))"
+  },
+  {
+   "name": "KLettres",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "x11/kde-applications/klettres (Repology openbsd category education (package names))"
+  },
+  {
+   "name": "KTouch",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "x11/kde-applications/ktouch (Repology openbsd category education (package names))"
+  },
+  {
+   "name": "Step",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "x11/kde-applications/step (Repology openbsd category education (package names))"
+  },
+  {
+   "name": "12345 - Learn Counting",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "12345 - Learn Counting (Repology fdroid category Educational Game (package names))"
+  },
+  {
+   "name": "Braincup",
+   "aliases": [
+    "Braincup - Brain Training"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Braincup - Brain Training (Repology fdroid category Educational Game (package names))"
+  },
+  {
+   "name": "Eidetic",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Eidetic (Repology fdroid category Educational Game (package names))"
+  },
+  {
+   "name": "Ham Test",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ham Test (Repology fdroid category Educational Game (package names))"
+  },
+  {
+   "name": "MyKanji",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MyKanji (Repology fdroid category Educational Game (package names))"
+  },
+  {
+   "name": "RUTMath",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "RUTMath (Repology fdroid category Educational Game (package names))"
+  },
+  {
+   "name": "Rechenzwerge",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Rechenzwerge (Repology fdroid category Educational Game (package names))"
+  },
+  {
+   "name": "Reckoning Skills",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Reckoning Skills (Privacy Friendly) (Repology fdroid category Educational Game (package names))"
+  },
+  {
+   "name": "SanskritBasicsLetters",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SanskritBasicsLetters (Repology fdroid category Educational Game (package names))"
+  },
+  {
+   "name": "Schule",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Schule (Repology fdroid category Educational Game (package names))"
+  },
+  {
+   "name": "Zahlenschatzjagd",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Zahlenschatzjagd (Repology fdroid category Educational Game (package names))"
+  },
+  {
+   "name": "brainjogging",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "brainjogging (Repology fdroid category Educational Game (package names))"
+  },
+  {
+   "name": "gamine",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "gamine (Repology altsisyphus category Games/Educational (package names))"
+  },
+  {
+   "name": "Keypunch",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "keypunch (Repology altsisyphus category Games/Educational (package names))"
+  },
+  {
+   "name": "KHangMan",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "khangman (Repology altsisyphus category Games/Educational (package names))"
+  },
+  {
+   "name": "KTuberling",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ktuberling (Repology altsisyphus category Games/Educational (package names))"
+  },
+  {
+   "name": "ngrrram",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ngrrram (Repology altsisyphus category Games/Educational (package names))"
+  },
+  {
+   "name": "Oh My Git!",
+   "aliases": [
+    "oh-my-git"
+   ],
+   "judge": "race",
+   "evidence": "oh-my-git (Repology altsisyphus category Games/Educational (package names))"
+  },
+  {
+   "name": "PySyCache",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "pysycache (Repology altsisyphus category Games/Educational (package names))"
+  },
+  {
+   "name": "tukai",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "tukai (Repology altsisyphus category Games/Educational (package names))"
+  },
+  {
+   "name": "Typespeed",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "typespeed (Repology altsisyphus category Games/Educational (package names))"
+  },
+  {
+   "name": "AgentCubes",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "AgentCubes (Wikipedia Category:Learning programs (article titles))"
+  },
+  {
+   "name": "AgentSheets",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "AgentSheets (Wikipedia Category:Learning programs (article titles))"
+  },
+  {
+   "name": "Alice",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Alice (software) (Wikipedia Category:Learning programs (article titles))"
+  },
+  {
+   "name": "Alpheios",
+   "aliases": [
+    "Alpheios Project"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Alpheios Project (Wikipedia Category:Learning programs (article titles))"
+  },
+  {
+   "name": "BASIC-256",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Basic-256 (Wikipedia Category:Learning programs (article titles))"
+  },
+  {
+   "name": "BlueJ",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "BlueJ (Wikipedia Category:Learning programs (article titles))"
+  },
+  {
+   "name": "Catrobat",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Catrobat (Wikipedia Category:Learning programs (article titles))"
+  },
+  {
+   "name": "CodeMonkey",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "CodeMonkey (software) (Wikipedia Category:Learning programs (article titles))"
+  },
+  {
+   "name": "DialogOS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DialogOS (Wikipedia Category:Learning programs (article titles))"
+  },
+  {
+   "name": "Etoys",
+   "aliases": [
+    "Squeak Etoys"
+   ],
+   "judge": "race",
+   "evidence": "Etoys (programming language) (Wikipedia Category:Learning programs (article titles))"
+  },
+  {
+   "name": "Greenfoot",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Greenfoot (Wikipedia Category:Learning programs (article titles))"
+  },
+  {
+   "name": "Kodu Game Lab",
+   "aliases": [
+    "Kodu"
+   ],
+   "judge": "race",
+   "evidence": "Kodu Game Lab (Wikipedia Category:Learning programs (article titles))"
+  },
+  {
+   "name": "Kojo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Kojo (learning environment) (Wikipedia Category:Learning programs (article titles))"
+  },
+  {
+   "name": "Mama",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Mama (software) (Wikipedia Category:Learning programs (article titles))"
+  },
+  {
+   "name": "MicroMUSE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MicroMUSE (Wikipedia Category:Learning programs (article titles))"
+  },
+  {
+   "name": "Microsoft Small Basic",
+   "aliases": [
+    "Small Basic"
+   ],
+   "judge": "race",
+   "evidence": "Microsoft Small Basic (Wikipedia Category:Learning programs (article titles))"
+  },
+  {
+   "name": "NetLogo",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "NetLogo (Wikipedia Category:Learning programs (article titles))"
+  },
+  {
+   "name": "Open English",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Open English (Wikipedia Category:Learning programs (article titles))"
+  },
+  {
+   "name": "Open Roberta",
+   "aliases": [
+    "Open Roberta Lab"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Open Roberta (Wikipedia Category:Learning programs (article titles))"
+  },
+  {
+   "name": "RAPTOR",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Raptor (programming language) (Wikipedia Category:Learning programs (article titles))"
+  },
+  {
+   "name": "ScratchJr",
+   "aliases": [
+    "Scratch Jr"
+   ],
+   "judge": "race",
+   "evidence": "ScratchJr (Wikipedia Category:Learning programs (article titles))"
+  },
+  {
+   "name": "Sense",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Sense (programming) (Wikipedia Category:Learning programs (article titles))"
+  },
+  {
+   "name": "Snap!",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Snap! (programming language) (Wikipedia Category:Learning programs (article titles))"
+  },
+  {
+   "name": "StarLogo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "StarLogo (Wikipedia Category:Learning programs (article titles))"
+  },
+  {
+   "name": "Thonny",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Thonny (Wikipedia Category:Learning programs (article titles))"
+  },
+  {
+   "name": "ToonTalk",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ToonTalk (Wikipedia Category:Learning programs (article titles))"
+  },
+  {
+   "name": "TurtleStitch",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Turtlestitch (Wikipedia Category:Learning programs (article titles))"
+  },
+  {
+   "name": "Tynker",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Tynker (Wikipedia Category:Learning programs (article titles))"
+  },
+  {
+   "name": "Visual Logic",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Visual Logic (Wikipedia Category:Learning programs (article titles))"
+  },
+  {
+   "name": "3-D Body Adventure",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "3-D Body Adventure (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "3-D Dinosaur Adventure",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "3-D Dinosaur Adventure (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "A to Zap!",
+   "aliases": [
+    "A to Zap! Featuring the Sunbuddies"
+   ],
+   "judge": "heisenbug",
+   "evidence": "A to Zap! Featuring the Sunbuddies (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "A.D.A.M. The Inside Story",
+   "aliases": [
+    "A.D.A.M.",
+    "A.D.A.M. Life's Greatest Mysteries"
+   ],
+   "judge": "heisenbug",
+   "evidence": "A.D.A.M. Life's Greatest Mysteries (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "Accelerated Reader",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Accelerated Reader (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "Acme Animation Factory",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Acme Animation Factory (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "Adibou",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Adibou (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "Africa Trail",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Africa Trail (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "Agent USA",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Agent USA (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "Alpha Beam with Ernie",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Alpha Beam with Ernie (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "Amazing Learning Games with Rayman",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Amazing Learning Games with Rayman (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "The Amazon Trail",
+   "aliases": [
+    "Amazon Trail",
+    "Amazon Trail II",
+    "Amazon Trail 3rd Edition"
+   ],
+   "judge": "race",
+   "evidence": "Amazon Trail 3rd Edition (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "Art Alive!",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Art Alive! (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "Arthur's 1st Grade",
+   "aliases": [
+    "Arthur video games"
+   ],
+   "judge": "race",
+   "evidence": "Arthur video games (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "Bannercatch",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Bannercatch (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "Barney Bear",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Barney Bear (game series) (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "Barney's Hide & Seek Game",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Barney's Hide & Seek Game (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "Basic Math",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Basic Math (video game) (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "Big Bird's Egg Catch",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Big Bird's Egg Catch (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "Big Thinkers",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Big Thinkers (video game series) (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "Blue's Clues",
+   "aliases": [
+    "Blue's 123 Time Activities",
+    "Blue's ABC Time Activities",
+    "Blue's Birthday Adventure",
+    "Blue's Clues Kindergarten",
+    "Blue's Treasure Hunt"
+   ],
+   "judge": "race",
+   "evidence": "Blue's 123 Time Activities (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "BooClips",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "BooClips (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "Bop-A-Bet",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Bop-A-Bet (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "Bronkie the Bronchiasaurus",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Bronkie the Bronchiasaurus (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "Bug Adventure",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Bug Adventure (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "BushBuck Charms, Viking Ships & Dodo Eggs",
+   "aliases": [
+    "BushBuck"
+   ],
+   "judge": "heisenbug",
+   "evidence": "BushBuck Charms, Viking Ships & Dodo Eggs (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "Captain Novolin",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Captain Novolin (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "Dr. Brain",
+   "aliases": [
+    "Castle of Dr. Brain",
+    "The Island of Dr. Brain",
+    "The Lost Mind of Dr. Brain",
+    "Dr. Brain: Action Reaction"
+   ],
+   "judge": "race",
+   "evidence": "Castle of Dr. Brain (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "Cave of the Word Wizard",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Cave of the Word Wizard (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "Challenge of the Ancient Empires!",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Challenge of the Ancient Empires! (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "Chess Mates",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Chess Mates (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "Club 3DO: Station Invasion",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Club 3DO: Station Invasion (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "Color a Dinosaur",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Color a Dinosaur (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "Cosmic Family",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Cosmic Family (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "Create with Garfield",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Create with Garfield (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "Cyberchase",
+   "aliases": [
+    "Cyberchase: Carnival Chaos",
+    "Cyberchase: Castleblanca Quest"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Cyberchase: Carnival Chaos (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "Darby the Dragon",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Darby the Dragon (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "Didi & Ditto",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Didi & Ditto (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "DinoPark Tycoon",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "DinoPark Tycoon (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "Dinosaur Safari",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Dinosaur Safari (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "Disney Art Academy",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Disney Art Academy (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "Disney Learning",
+   "aliases": [
+    "Disney Learning: Mickey Mouse",
+    "Disney Learning: Winnie the Pooh"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Disney Learning: Mickey Mouse (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "Disney's Activity Center",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Disney's Activity Center (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "Disney's Animated Storybook",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Disney's Animated Storybook (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "Ditidaht Kids",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ditidaht Kids (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "Donald Duck's Playground",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Donald Duck's Playground (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "Donald's Alphabet Chase",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Donald's Alphabet Chase (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "Donkey Kong Jr. Math",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Donkey Kong Jr. Math (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "Dora the Explorer",
+   "aliases": [
+    "Dora the Explorer: Journey to the Purple Planet"
+   ],
+   "judge": "leak",
+   "evidence": "Dora the Explorer video games (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "Dr. Seuss' Fix-Up the Mix-Up Puzzler",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Dr. Seuss' Fix-Up the Mix-Up Puzzler (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "Dread Dragon Droom",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Dread Dragon Droom (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "Eagle Eye Mysteries",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Eagle Eye Mysteries (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "Early Learning House",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Early Learning House (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "Earthquake in Zipland",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Earthquake in Zipland (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "EcoQuest",
+   "aliases": [
+    "EcoQuest: The Search for Cetus",
+    "Lost Secret of the Rainforest"
+   ],
+   "judge": "race",
+   "evidence": "EcoQuest: The Search for Cetus (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "Sonic's Schoolhouse",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites Educational games in the Sonic the Hedgehog series (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "Egypt Kids",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Egypt Kids (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "Europress Bookshelf",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Europress Bookshelf (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "FASTT Math",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "FASTT Math (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "Fizz & Martina",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Fizz & Martina (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "Forever Growing Garden",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Forever Growing Garden (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "Fraction Fever",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Fraction Fever (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "Freedom!",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Baltic-American Freedom Foundation (Wikipedia Category:Learning programs (article titles))"
+  },
+  {
+   "name": "Fritz and Chesster",
+   "aliases": [
+    "Fritz & Chesster"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Fritz and Chesster (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "Fun School",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Fun School (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "GeoSafari",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "GeoSafari (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "Gertrude's Puzzles",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Gertrude's Puzzles (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "Gertrude's Secrets",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Gertrude's Secrets (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "Get Water!",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Get Water! (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "Gizmos & Gadgets!",
+   "aliases": [
+    "Super Solvers: Gizmos & Gadgets"
+   ],
+   "judge": "race",
+   "evidence": "Gizmos & Gadgets! (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "Granny's Garden",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Granny's Garden (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "Gregory and the Hot Air Balloon",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Gregory and the Hot Air Balloon (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "Gus Goes to Cybertown",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Gus Goes to Cybertown (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "I Am a Teacher: Super Mario Sweater",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "I Am a Teacher: Super Mario Sweater (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "I.M. Meen",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "I.M. Meen (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "Imagination Express",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Imagination Express (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "Inanimate Alice",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Inanimate Alice (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "Injured Engine",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Injured Engine (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "James Discovers Math",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "James Discovers Math (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "Bear in the Big Blue House",
+   "aliases": [
+    "Jim Henson's Bear in the Big Blue House"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Jim Henson's Bear in the Big Blue House (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "Junior Field Trips",
+   "aliases": [
+    "Let's Explore the Airport"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Junior Field Trips (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "Kahootz",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Kahootz (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "Keisan Game",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Keisan Game (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "Kewala's Typing Adventure",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Kewala's Typing Adventure (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "Kids on Site",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Kids on Site (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "KinderVentures",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "KinderVentures (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "Sesame Street",
+   "aliases": [
+    "Kinect Sesame Street TV",
+    "Sesame Street: Elmo's Preschool",
+    "Sesame Street: Cookie's Counting Carnival",
+    "Sesame Street: Get Set to Learn!"
+   ],
+   "judge": "race",
+   "evidence": "Kinect Sesame Street TV (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "L – A Mathemagical Adventure",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "L – A Mathemagical Adventure (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "Learning Adventures!",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Learning Adventures! (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "Learning with FuzzyWOMP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Learning with FuzzyWOMP (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "Learning with Leeper",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Learning with Leeper (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "Lemonade Stand",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Lemonade Stand (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "Let's Talk About Me",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Let's Talk About Me (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "Living Books",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Living Books (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "Madeline",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Madeline (video game series) (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "Magic Tales",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Magic Tales (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "Mango Plumo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Mango Plumo (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "Mario Is Missing!",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Mario Is Missing! (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "Mario's Early Years!",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Mario's Early Years! (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "Mario's Time Machine",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Mario's Time Machine (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "Math Mysteries",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Math Mysteries (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "Math Rabbit",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Math Rabbit (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "Math Rescue",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Math Rescue (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "Math for the Real World",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Math for the Real World (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "MayaQuest: The Mystery Trail",
+   "aliases": [
+    "MayaQuest"
+   ],
+   "judge": "heisenbug",
+   "evidence": "MayaQuest: The Mystery Trail (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "McGee",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "McGee (video game series) (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "Meister Cody",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Meister Cody (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "Menlo the Frog",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Menlo the Frog (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "Metamorphabet",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Metamorphabet (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "Mia's Math Adventure",
+   "aliases": [
+    "Mia's Big Adventure Collection",
+    "Mia's Language Adventure",
+    "Mia's Reading Adventure",
+    "Mia's Science Adventure"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Mia's Big Adventure Collection (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "Mickey's 123: The Big Surprise Party",
+   "aliases": [
+    "Mickey's 123"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Mickey's 123: The Big Surprise Party (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "Mickey's Adventures in Numberland",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Mickey's Adventures in Numberland (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "Mickey's Safari in Letterland",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Mickey's Safari in Letterland (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "Mickey's Space Adventure",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Mickey's Space Adventure (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "Midnight Rescue!",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Midnight Rescue! (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "Mighty Math",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Mighty Math (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "Miracle Piano Teaching System",
+   "aliases": [
+    "The Miracle Piano"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Miracle Piano Teaching System (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "Mission Control",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Mission Control (video game) (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "Mission: T.H.I.N.K.",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Mission: T.H.I.N.K. (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "Mixed-Up Fairy Tales",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Mixed-Up Fairy Tales (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "Mixed-Up Mother Goose",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Mixed-Up Mother Goose (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "Moop and Dreadly in the Treasure on Bing Bong Island",
+   "aliases": [
+    "Moop and Dreadly"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Moop and Dreadly in the Treasure on Bing Bong Island (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "Mother Goose's Farm",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Mother Goose's Farm (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "Motoko-chan no Wonder Kitchen",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Motoko-chan no Wonder Kitchen (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "Mr. Potato Head Saves Veggie Valley",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Mr. Potato Head Saves Veggie Valley (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "Muppet Kids",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Muppet Kids (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "Museum Madness",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Museum Madness (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "My First Alphabet",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "My First Alphabet (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "Mystery at the Museums",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Mystery at the Museums (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "Night Zookeeper",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Night Zookeeper (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "Nimble Numbers Ned!",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nimble Numbers Ned! (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "Noddy and the Birthday Party",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noddy and the Birthday Party (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "Noddy's Magic Adventure",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Noddy's Magic Adventure (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "Odell Lake",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Odell Lake (video game) (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "Ollo in the Sunny Valley Fair",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ollo in the Sunny Valley Fair (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "Operation Neptune",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Operation Neptune (video game) (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "Orly's Draw-A-Story",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Orly's Draw-A-Story (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "OutNumbered!",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "OutNumbered! (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "Ozzie",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ozzie (series) (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "Packy and Marlon",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Packy and Marlon (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "Pepper's Adventures in Time",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Pepper's Adventures in Time (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "Play with the Teletubbies",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Play with the Teletubbies (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "Playnormous",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Playnormous (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "Playtoons",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Playtoons (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "Podd",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Podd (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "Popeye no Eigo Asobi",
+   "aliases": [
+    "Popeye English Play"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Popeye no Eigo Asobi (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "Pyramid: Challenge of the Pharaoh's Dream",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Pyramid: Challenge of the Pharaoh's Dream (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "Quarky & Quaysoo's Turbo Science",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Quarky & Quaysoo's Turbo Science (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "Quest Atlantis",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Quest Atlantis (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "Quest for the Code",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Quest for the Code (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "Read, Write & Type",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Read, Write & Type (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "Reading Blaster",
+   "aliases": [
+    "Reading Blaster 2000"
+   ],
+   "judge": "leak",
+   "evidence": "Reading Blaster 2000 (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "Ready to Read with Pooh",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ready to Read with Pooh (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "Rex Ronan: Experimental Surgeon",
+   "aliases": [
+    "Rex Ronan"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Rex Ronan: Experimental Surgeon (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "Richard Scarry's Busytown",
+   "aliases": [
+    "Busytown"
+   ],
+   "judge": "race",
+   "evidence": "Richard Scarry's Busytown (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "Robot Odyssey",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Robot Odyssey (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "Rocky's Boots",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Rocky's Boots (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "Scetlander",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Scetlander (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "Science Seekers",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Science Seekers (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "Sid the Spellbinder!",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Sid the Spellbinder! (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "Skipper & Skeeto",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Skipper & Skeeto (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "Slater & Charlie Go Camping",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Slater & Charlie Go Camping (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "SpaceKids",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SpaceKids (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "Spellbound!",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Spellbound! (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "Spellevator",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Spellevator (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "Spelling Jungle",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Spelling Jungle (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "Spelunx",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Spelunx (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "Star Wars Episode I: The Gungan Frontier",
+   "aliases": [
+    "The Gungan Frontier"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Star Wars Episode I: The Gungan Frontier (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "Star Wars Math: Jabba's Game Galaxy",
+   "aliases": [
+    "Jabba's Game Galaxy"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Star Wars Math: Jabba's Game Galaxy (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "Star Wars: DroidWorks",
+   "aliases": [
+    "DroidWorks",
+    "Star Wars: Droid Works"
+   ],
+   "judge": "race",
+   "evidence": "Star Wars: Droid Works (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "Star Wars: Pit Droids",
+   "aliases": [
+    "Pit Droids"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Star Wars: Pit Droids (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "Starflyers",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Starflyers (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "Stickybear",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Stickybear (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "Storybook Weaver",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Storybook Weaver (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "Strategy Challenges Collection",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Strategy Challenges Collection (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "Swamp Gas Visits the United States of America",
+   "aliases": [
+    "Swamp Gas"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Swamp Gas Visits the United States of America (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "The Adventures of Peter Rabbit & Benjamin Bunny",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "The Adventures of Peter Rabbit & Benjamin Bunny (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "The American Girls Premiere",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "The American Girls Premiere (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "The ClueFinders",
+   "aliases": [
+    "ClueFinders",
+    "The ClueFinders Math Adventures"
+   ],
+   "judge": "race",
+   "evidence": "The ClueFinders (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "The Crystal Rainforest",
+   "aliases": [
+    "Crystal Rainforest"
+   ],
+   "judge": "heisenbug",
+   "evidence": "The Crystal Rainforest (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "The Kidstory Series",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "The Kidstory Series (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "The Magic School Bus",
+   "aliases": [
+    "Magic School Bus"
+   ],
+   "judge": "leak",
+   "evidence": "The Magic School Bus (video game series) (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "The Playroom",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "The Playroom (1989 video game) (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "The Search Series",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "The Search Series (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "The Secret Island of Dr. Quandary",
+   "aliases": [
+    "Dr. Quandary"
+   ],
+   "judge": "heisenbug",
+   "evidence": "The Secret Island of Dr. Quandary (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "The Spy's Adventures",
+   "aliases": [
+    "The Spy's Adventures in Europe",
+    "The Spy's Adventures in North America"
+   ],
+   "judge": "heisenbug",
+   "evidence": "The Spy's Adventures in Europe (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "The Treehouse",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "The Treehouse (video game) (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "The Yukon Trail",
+   "aliases": [
+    "Yukon Trail"
+   ],
+   "judge": "race",
+   "evidence": "The Yukon Trail (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "Thinkin' Things",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Thinkin' Things (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "Time Riders in American History",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Time Riders in American History (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "Treasure Cove!",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Treasure Cove! (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "Treasure Galaxy!",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Treasure Galaxy! (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "Treasure MathStorm!",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Treasure MathStorm! (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "Treasure Mountain!",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Treasure Mountain! (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "Tuneland",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Tuneland (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "Undersea Adventure",
+   "aliases": [
+    "3-D Undersea Adventure"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Undersea Adventure (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "WWF Panda Junior",
+   "aliases": [
+    "Panda Junior"
+   ],
+   "judge": "heisenbug",
+   "evidence": "WWF Panda Junior (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "Wally Bear and the NO! Gang",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wally Bear and the NO! Gang (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "Where's Waldo at the Circus",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Where's Waldo at the Circus (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "Where's Waldo?: Exploring Geography",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Where's Waldo?: Exploring Geography (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "Wiggins in Storyland",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wiggins in Storyland (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "Wishbone and the Amazing Odyssey",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wishbone and the Amazing Odyssey (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "Word Munchers",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Word Munchers (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "Word Rescue",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Word Rescue (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "Writer Rabbit",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Writer Rabbit (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "Zaark and the Night Team",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Zaark and the Night Team (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "Zoyon Patrol",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Zoyon Patrol (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  {
+   "name": "Zurk's Learning Safari",
+   "aliases": [
+    "Zurk's Rainforest Lab"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Zurk's Learning Safari (Wikipedia Category:Children's educational video games (article titles))"
+  }
+ ],
+ "womm_candidates": [
+  "Zoombinis",
+  "Lemonade Stand",
+  "Mario Teaches Typing"
+ ],
+ "bitflip_candidates": [
+  "Rocky's Boots",
+  "Captain Novolin",
+  "Agent USA"
+ ]
+}

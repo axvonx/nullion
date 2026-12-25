@@ -1,0 +1,996 @@
+## source: kernel (head nouns: card, chip, chipset, controller, coprocessor, processor, board, daughterboard, backplane, module, memory, RAM, ROM, DIMM, drive, disk, heatsink, sink, cooler, fan, pump, radiator, socket, slot, header, connector, jumper, cable, switch, capacitor, resistor, inductor, transistor, MOSFET, diode, regulator, oscillator, generator, battery, bridge, adapter, accelerator, sensor, speaker, LED, clock, timer)
+1: 2  certain pin controller
+2: 2  drivers drive
+3: 2  page table memory
+4: 2  smbus host controller
+5: 2  different board
+6: 2  share clock
+7: 2  reported clock
+8: 2  sata controller
+9: 2  occurs memory
+10: 2  bus module
+11: 2  continuous physical memory
+12: 2  instructions memory
+13: 2  sdio card
+14: 2  capable memory
+15: 2  firmware_class module
+16: 2  firmware header
+17: 2  drivers memory
+18: 2  general purpose memory
+19: 2  dsp memory
+20: 2  lower clock
+21: 2  up clock
+22: 2  family board
+23: 2  power management controller
+24: 2  subsystem module
+25: 2  within switch
+26: 2  downstream switch
+27: 2  express link memory
+28: 2  interleaved memory
+29: 2  supported memory
+30: 2  between ram
+31: 2  probe memory
+32: 2  surfaces memory
+33: 2  dax device memory
+34: 2  driver managed memory
+35: 2  second host bridge
+36: 2  comes memory
+37: 2  including clock
+38: 2  ata controller
+39: 2  register sensor
+40: 2  engine controller
+41: 2  but controller
+42: 2  ssam_controller
+43: 2  surface aggregator module
+44: 2  ssam controller
+45: 2  dmatest module
+46: 2  acpi board
+47: 2  asynchronous memory
+48: 2  behind connector
+49: 2  series processor
+50: 2  virtual host controller
+51: 2  universal host controller
+52: 2  basic controller
+53: 2  open host controller
+54: 2  inside controller
+55: 2  versions module
+56: 2  default rom
+57: 2  device led
+58: 2  blinking led
+59: 2  specify controller
+60: 2  slower clock
+61: 2  pull down resistor
+62: 2  down resistor
+63: 2  system interrupt controller
+64: 2  output drive
+65: 2  additional chip
+66: 2  external speaker
+67: 2  nodes allow board
+68: 2  converting board
+69: 2  bt8xx chip
+70: 2  legacy board
+71: 2  specify chip
+72: 2  AUDIO_CONTROLLER
+73: 2  v4l2_i2c_new_subdev_board
+74: 2  static module
+75: 2  pins at chip
+76: 2  my card
+77: 2  than card
+78: 2  encoder chip
+79: 2  ccs camera sensor
+80: 2  configure controller
+81: 2  smaller memory
+82: 2  fix memory
+83: 2  vt_switch
+84: 2  reports memory
+85: 2  n setup memory
+86: 2  features memory
+87: 2  screen memory
+88: 2  generic clock
+89: 2  where adapter
+90: 2  pure smbus adapter
+91: 2  further clock
+92: 2  many chip
+93: 2  cpu card
+94: 2  half clock
+95: 2  type-c controller
+96: 2  integrated sensor
+97: 2  evaluation module
+98: 2  sis chipset
+99: 2  named chipset
+100: 2  above named chipset
+101: 2  smb controller
+102: 2  piix4 chip
+103: 2  final module
+104: 2  job slot
+105: 2  linking module
+106: 2  lists module
+107: 2  out-of-tree kernel module
+108: 2  building module
+109: 2  gcc header
+110: 2  used header
+111: 2  exported header
+112: 2  wants switch
+113: 2  st1202 led
+114: 2  case led
+115: 2  turns led
+116: 2  setting led
+117: 2  run led
+118: 2  both led
+119: 2  period led
+120: 2  controlling flash led
+121: 2  supported led
+122: 2  stores timer
+123: 2  el15203000 led
+124: 2  pipe led
+125: 2  under led
+126: 2  tunable module
+127: 2  potential drive
+128: 2  placed memory
+129: 2  shared disk
+130: 2  communicate memory
+131: 2  top memory
+132: 2  initial guest memory
+133: 2  ring buffer memory
+134: 2  synthetic scsi controller
+135: 2  ensure processor
+136: 2  halt_poll_ns module
+137: 2  describes processor
+138: 2  guest private memory
+139: 2  enabled memory
+140: 2  el1 physical timer
+141: 2  el1 virtual timer
+142: 2  live ram
+143: 2  copies memory
+144: 2  capabilities processor
+145: 2  absolute memory
+146: 2  example memory
+147: 2  memory slot
+148: 2  prefix memory
+149: 2  file backed memory
+150: 2  cpu-attested software module
+151: 2  separate processor
+152: 2  accessed through memory
+153: 2  interrupt timer
+154: 2  divider clock
+155: 2  cpu-local memory
+156: 2  into guest ram
+157: 2  related module
+158: 2  generic processor
+159: 2  available clock
+160: 2  stream switch
+161: 2  ai accelerator
+162: 2  dma bridge
+163: 2  through card
+164: 2  unloadable module
+165: 2  rcutorture module
+166: 2  comment header
+167: 2  directives memory
+168: 2  read-side memory
+169: 2  safe memory
+170: 2  wdt card
+171: 2  hardware board
+172: 2  configure card
+173: 2  silent memory
+174: 2  pci chip
+175: 2  struct slot
+176: 2  shared processor
+177: 2  nest accelerator
+178: 2  virtual accelerator
+179: 2  process context switch
+180: 2  embedded board
+181: 2  set board
+182: 2  ap adapter
+183: 2  attachments like disk
+184: 2  default header
+185: 2  already freed memory
+186: 2  saves memory
+187: 2  adjunct processor
+188: 2  within adapter
+189: 2  start ram
+190: 2  pe header
+191: 2  references socket
+192: 2  wasted memory
+193: 2  io-apic-edge timer
+194: 2  kernel-space virtual memory
+195: 2  user-space virtual memory
+196: 2  system header
+197: 2  perform unaligned memory
+198: 2  external ram
+199: 2  network processor
+200: 2  uefi memory
+201: 2  packets disk
+202: 2  initialise ram
+203: 2  into ram
+204: 2  linking ram
+205: 2  packed-data structure processor
+206: 2  structure processor
+207: 2  beagle board
+208: 2  read-write memory
+209: 2  rely memory
+210: 2  writable memory
+211: 2  data analytics accelerator
+212: 2  dax coprocessor
+213: 2  encoded memory
+214: 2  exchanged memory
+215: 2  understanding memory
+216: 2  permissions memory
+217: 2  protected ram
+218: 2  nios ii processor
+219: 2  unevictable memory
+220: 2  guarantee memory
+221: 2  flatmem memory
+222: 2  core memory
+223: 2  varying memory
+224: 2  sort memory
+225: 2  real shadow memory
+226: 2  HIGH_MEMORY
+227: 2  EXCLUSIVE_SYSTEM_RAM
+228: 2  low_on_memory
+229: 2  pcmcia card
+230: 2  hid sensor
+231: 2  generations processor
+232: 2  mapping ram
+233: 2  between processor
+234: 2  separate controller
+235: 2  dereferencing freed memory
+236: 2  add chip
+237: 2  do_test_timer
+238: 2  test_timer
+239: 2  isa chip
+240: 2  generic module
+241: 2  device card
+242: 2  remapping controller
+243: 2  interrupt remapping controller
+244: 2  hardware-based memory
+245: 2  isa pnp card
+246: 2  apparmor security module
+247: 2  include kernel header
+248: 2  reject drive
+249: 2  direction reject drive
+250: 2  values drive
+251: 2  most sensor
+252: 2  local oscillator
+253: 2  most dvb card
+254: 2  demux memory
+255: 2  used cable
+256: 2  unmap device memory
+257: 2  map device memory
+258: 2  locks memory
+259: 2  micro controller
+260: 2  ignored sink
+261: 2  either sink
+262: 2  video sensor
+263: 2  both sink
+264: 2  added remote controller
+265: 2  video accelerator
+266: 2  integrated chip
+267: 2  dma-able system memory
+268: 2  dvi connector
+269: 2  implicitly switch
+270: 2  mpeg encoding chip
+271: 2  encoding chip
+272: 2  left sensor
+273: 2  nth chip
+274: 2  are physical connector
+275: 2  audio connector
+276: 2  default remote controller
+277: 2  support switch
+278: 2  lens controller
+279: 2  alsa timer
+280: 2  insufficient kernel memory
+281: 2  radix_tree_gang_lookup_slot
+282: 2  are uninitialized memory
+283: 2  shows memory
+284: 2  commit header
+285: 2  found memory
+286: 2  mixart8 board
+287: 2  hd-audio controller
+288: 2  snd-pcm-oss module
+289: 2  LiveDrive
+290: 2  supports card
+291: 2  emulation module
+292: 2  oss module
+293: 2  via card
+294: 2  mem memory
+295: 2  emu10k1 card
+296: 2  codec slot
+297: 2  third slot
+298: 2  bypass switch
+299: 2  gain switch
+300: 2  bass speaker
+301: 2  output gain switch
+302: 2  beep generator
+303: 2  volume switch
+304: 2  pcm capture switch
+305: 2  under card
+306: 2  built-in speaker
+307: 2  both speaker
+308: 2  right clock
+309: 2  emu10k2 chip
+310: 2  raw playback switch
+311: 2  portion chip
+312: 2  iec958 output switch
+313: 2  output switch
+314: 2  spdif input controller
+315: 2  management card
+316: 2  device chip
+317: 2  too memory
+318: 2  h uapi header
+319: 2  traffic generator
+320: 2  skeleton header
+321: 2  inertial sensor
+322: 2  color sensor
+323: 2  BeagleBoard
+324: 2  early_init_dt_scan_memory
+325: 2  representing board
+326: 2  latency clock
+327: 2  functional clock
+328: 2  am335x controller
+329: 2  transmit clock
+330: 2  receive clock
+331: 2  network coprocessor
+332: 2  convert input clock
+333: 2  represent clock
+334: 2  inverted clock
+335: 2  digital host controller
+336: 2  coherency module
+337: 2  example chip
+338: 2  mux controller
+339: 2  between pin controller
+340: 2  example board
+341: 2  gpio module
+342: 2  operating clock
+343: 2  pwm reference clock
+344: 2  dsp processor
+345: 2  baud rate generator
+346: 2  active chip
+347: 2  list regulator
+348: 2  deprecated regulator
+349: 2  sub-node regulator
+350: 2  describe controller
+351: 2  led board
+352: 2  optional led
+353: 2  binding led
+354: 2  describing controller
+355: 2  utmi clock
+356: 2  ahb clock
+357: 2  low clock
+358: 2  active high chip
+359: 2  high chip
+360: 2  low power controller
+361: 2  address chip
+362: 2  framebuffer controller
+363: 2  video timing generator
+364: 2  are very controller
+365: 2  actual clock
+366: 2  localbus chip
+367: 2  specify localbus chip
+368: 2  hclk clock
+369: 2  sdp main board
+370: 2  board connector
+371: 2  expects clock
+372: 2  rate reference clock
+373: 2  referencing controller
+374: 2  dmic1 clock
+375: 2  power bridge
+376: 2  enables power bridge
+377: 2  rockchip i2s controller
+378: 2  crystal oscillator
+379: 2  static memory controller
+380: 2  offset chip
+381: 2  phandles clock
+382: 2  device tree clock
+383: 2  tree clock
+384: 2  generic pll clock
+385: 2  soc clock
+386: 2  de clock
+387: 2  de socket
+388: 2  de switch
+389: 2  api_memory
+390: 2  w1 bridge
+391: 2  filesystem switch
+392: 2  virtual filesystem switch
+393: 2  device disk
+394: 2  block device disk
+395: 2  inode header
+396: 2  writeback memory
+397: 2  mlocked memory
+398: 2  allows switch
+399: 2  nfs module
+400: 2  space disk
+401: 2  fuse kernel module
+402: 2  synergistic processor
+403: 2  access synergistic processor
+404: 2  spufs module
+405: 2  email header
+## source: src/linux (head nouns: card, chip, chipset, controller, coprocessor, processor, board, daughterboard, backplane, module, memory, RAM, ROM, DIMM, drive, disk, heatsink, sink, cooler, fan, pump, radiator, socket, slot, header, connector, jumper, cable, switch, capacitor, resistor, inductor, transistor, MOSFET, diode, regulator, oscillator, generator, battery, bridge, adapter, accelerator, sensor, speaker, LED, clock, timer)
+406: 18  uapi header
+407: 16  shared memory
+408: 16  ynl-gen uapi header
+409: 15  bsd socket
+410: 10  kernel module
+411: 9  extension header
+412: 8  raw socket
+413: 7  mac header
+414: 6  out memory
+415: 6  netlink socket
+416: 6  payload header
+417: 6  frame header
+418: 6  packet header
+419: 6  including header
+420: 6  used module
+421: 5  api header
+422: 5  system clock
+423: 5  kernel memory
+424: 5  virtual memory
+425: 5  free memory
+426: 5  ideas board
+427: 5  allocate memory
+428: 5  udp socket
+429: 5  ip header
+430: 5  message header
+431: 5  block header
+432: 5  v4l2_isp_params_block_header
+433: 4  device memory
+434: 4  user memory
+435: 4  public header
+436: 4  request header
+437: 4  controls header
+438: 4  max memory
+439: 4  interface header
+440: 4  parameters block header
+441: 4  owning local socket
+442: 4  decode mac header
+443: 4  local socket
+444: 3  tcp socket
+445: 3  userspace memory
+446: 3  set socket
+447: 3  metadata header
+448: 3  chunk memory
+449: 3  layout disk
+450: 3  ethernet header
+451: 3  space memory
+452: 3  user space memory
+453: 3  following header
+454: 3  open socket
+455: 3  routing header
+456: 3  ipv6 header
+457: 3  outer header
+458: 3  expansion rom
+459: 3  available memory
+460: 3  transport header
+461: 3  ipv6 extension header
+462: 3  next header
+463: 3  amount memory
+464: 3  pointer memory
+465: 3  section header
+466: 3  allocating memory
+467: 2  bus api header
+468: 2  local memory
+469: 2  dma memory
+470: 2  low memory
+471: 2  xdp socket
+472: 2  events connector
+473: 2  process events connector
+474: 2  time slot
+475: 2  show memory
+476: 2  read socket
+477: 2  multicast netlink socket
+478: 2  follow header
+479: 2  protocol header
+480: 2  trace header
+481: 2  ioam trace header
+482: 2  mt slot
+483: 2  physical connector
+484: 2  pse controller
+485: 2  program header
+486: 2  access memory
+487: 2  extent disk
+488: 2  media controller
+489: 2  distributed switch
+490: 2  CEC_MSG_CLEAR_EXT_TIMER
+491: 2  CEC_MSG_SET_ANALOGUE_TIMER
+492: 2  CEC_MSG_CLEAR_DIGITAL_TIMER
+493: 2  CEC_MSG_CLEAR_ANALOGUE_TIMER
+494: 2  CEC_MSG_SET_DIGITAL_TIMER
+495: 2  CEC_MSG_SET_EXT_TIMER
+496: 2  general header
+497: 2  transport socket
+498: 2  security module
+499: 2  vmmdev_request_header
+500: 2  packet socket
+501: 2  are like socket
+502: 2  like socket
+503: 2  remote processor
+504: 2  i2c adapter
+505: 2  vfio_info_cap_header
+506: 2  struct vfio_info_cap_header header
+507: 2  vfio_info_cap_header header
+508: 2  locked memory
+509: 2  within header
+510: 2  PCI_SLOT
+511: 2  host memory
+512: 2  capability header
+513: 2  querying open socket
+514: 2  kernel header
+515: 2  accessing memory
+516: 2  where memory
+517: 2  under memory
+518: 2  tcp header
+519: 2  encapsulation header
+520: 2  domain socket
+521: 2  ipv6 socket
+522: 2  inner header
+523: 2  used socket
+524: 2  bytes memory
+525: 2  existing header
+526: 2  l3 header
+527: 2  vlan header
+528: 2  copying memory
+529: 2  SOL_SOCKET
+530: 2  network header
+531: 2  associated socket
+532: 2  contains header
+533: 2  pci bridge
+534: 2  stop clock
+535: 2  physical memory
+536: 2  userspace allocated memory
+537: 2  set memory
+538: 2  allocated memory
+539: 2  ethernet card
+540: 2  response header
+541: 2  contains socket
+542: 2  extended header
+543: 2  tipc socket
+544: 2  zorro board
+545: 2  command header
+546: 2  set drive
+547: 2  pixel clock
+548: 2  buffer memory
+549: 2  linux header
+550: 2  driver module
+551: 2  uvc payload header
+552: 2  buffers memory
+553: 2  in-kernel virtio accelerator
+554: 2  vhost_memory
+555: 2  virtio accelerator
+556: 2  real-time clock
+557: 2  information header
+558: 2  common header
+559: 2  external clock
+560: 2  space header
+561: 2  user space header
+562: 2  total memory
+563: 2  attribute header
+564: 2  snap header
+565: 2  size memory
+566: 2  NETLINK_CONNECTOR
+567: 2  into memory
+568: 2  block disk
+569: 2  ppp header
+570: 2  runtime module
+571: 2  tape drive
+572: 2  provides memory
+573: 2  mode switch
+574: 2  empty slot
+575: 2  LINK_XSTATS_TYPE_BRIDGE
+576: 2  rtm header
+577: 2  arp header
+578: 2  ac adapter
+579: 2  IPV4_INFO_BRIDGE
+580: 2  file header
+581: 2  h header
+582: 2  sure header
+583: 2  expected memory
+584: 2  histogram module
+585: 2  spi controller
+586: 2  sctp header
+587: 2  idle timer
+588: 2  general ip header
+589: 2  affecting socket
+590: 2  smart card
+591: 2  full l2 header
+592: 2  l2 header
+593: 2  target module
+594: 2  iptables module
+595: 2  raid_disk
+596: 2  active disk
+597: 2  working disk
+598: 2  failed disk
+599: 2  currently active disk
+600: 2  spare disk
+601: 2  v4l2_isp_block_header
+602: 2  v4l2_isp_params_block_header header
+603: 2  correction module
+604: 2  shading correction module
+605: 2  struct v4l2_isp_params_block_header header
+## source: src/freebsd (head nouns: card, chip, chipset, controller, coprocessor, processor, board, daughterboard, backplane, module, memory, RAM, ROM, DIMM, drive, disk, heatsink, sink, cooler, fan, pump, radiator, socket, slot, header, connector, jumper, cable, switch, capacitor, resistor, inductor, transistor, MOSFET, diode, regulator, oscillator, generator, battery, bridge, adapter, accelerator, sensor, speaker, LED, clock, timer)
+606: 20  kernel module
+607: 14  allocate memory
+608: 14  physical memory
+609: 13  context switch
+610: 12  insufficient memory
+611: 12  kernel memory
+612: 12  virtual memory
+613: 11  enomem insufficient memory
+614: 10  xr module
+615: 10  allocates memory
+616: 10  DECLARE_MODULE
+617: 10  nm module
+618: 8  into memory
+619: 8  mi_switch
+620: 7  h header
+621: 7  DRIVER_MODULE
+622: 7  SYS_RES_MEMORY
+623: 7  frees memory
+624: 6  SOL_SOCKET
+625: 6  sufficient memory
+626: 5  allocated memory
+627: 5  loadable module
+628: 5  enomem sufficient memory
+629: 5  struct socket
+630: 5  SYSCALL_MODULE
+631: 4  enough memory
+632: 4  xr socket
+633: 4  out memory
+634: 4  pp header
+635: 4  function allocates memory
+636: 4  free memory
+637: 4  packet header
+638: 4  cpu_switch
+639: 4  device memory
+640: 4  access memory
+641: 4  loadable kernel module
+642: 4  DEV_MODULE
+643: 4  into physical memory
+644: 4  pp module
+645: 3  dv clock_monotonic clock
+646: 3  clock_monotonic clock
+647: 3  accepted clock
+648: 3  than memory
+649: 3  where memory
+650: 3  ss memory
+651: 3  allocating memory
+652: 3  driver module
+653: 3  available slot
+654: 3  o memory
+655: 3  returned memory
+656: 3  over socket
+657: 3  them over socket
+658: 3  shared memory
+659: 3  mbuf header
+660: 3  waiting memory
+661: 3  direct memory
+662: 3  user memory
+663: 3  also module
+664: 3  o controller
+665: 3  dynamic memory
+666: 2  size memory
+667: 2  relinquish processor
+668: 2  allocate enough memory
+669: 2  space memory
+670: 2  array header
+671: 2  protocol header
+672: 2  existing memory
+673: 2  contiguous memory
+674: 2  description header
+675: 2  reclaim memory
+676: 2  notes memory
+677: 2  unused memory
+678: 2  freeing memory
+679: 2  ensure memory
+680: 2  executable memory
+681: 2  non-executable memory
+682: 2  interrupt controller
+683: 2  per-cpu memory
+684: 2  typically module
+685: 2  including header
+686: 2  available memory
+687: 2  flushed disk
+688: 2  next header
+689: 2  bytes memory
+690: 2  periodic timer
+691: 2  event timer
+692: 2  network memory
+693: 2  indent switch
+694: 2  copyright header
+695: 2  safe memory
+696: 2  dma memory
+697: 2  cpu memory
+698: 2  due memory
+699: 2  host memory
+700: 2  unload module
+701: 2  uninitialized memory
+702: 2  nd kernel memory
+703: 2  page memory
+704: 2  requested memory
+705: 2  extra memory
+706: 2  pci memory
+707: 2  bus memory
+708: 2  check memory
+709: 2  nd check memory
+710: 2  set kernel module
+711: 2  preference timer
+712: 2  enables memory
+713: 2  yielding processor
+714: 2  yield processor
+715: 2  optional timer
+716: 2  loaded module
+717: 2  piece memory
+718: 2  at module
+719: 2  khelp module
+720: 2  example khelp module
+721: 2  most disk
+722: 2  pp disk
+723: 2  domain socket
+724: 2  backed clock
+725: 2  main memory
+726: 2  list header
+727: 2  queue header
+728: 2  kernel socket
+729: 2  used module
+730: 2  load module
+731: 2  host controller
+732: 2  allocation memory
+733: 2  vt mbuf header
+734: 2  link-layer header
+735: 2  network socket
+736: 2  security module
+737: 2  existing module
+738: 2  during module
+739: 2  fa slot
+740: 2  routing socket
+741: 2  policy module
+742: 2  invalid memory
+743: 2  are slot
+744: 2  default memory
+745: 2  reset chip
+## source: src/windows-driver-docs (head nouns: card, chip, chipset, controller, coprocessor, processor, board, daughterboard, backplane, module, memory, RAM, ROM, DIMM, drive, disk, heatsink, sink, cooler, fan, pump, radiator, socket, slot, header, connector, jumper, cable, switch, capacitor, resistor, inductor, transistor, MOSFET, diode, regulator, oscillator, generator, battery, bridge, adapter, accelerator, sensor, speaker, LED, clock, timer)
+746: 28  physical memory
+747: 26  system memory
+748: 26  dma controller
+749: 24  system dma controller
+750: 19  allocate memory
+751: 18  system-space memory
+752: 16  IoGetDmaAdapter
+753: 13  current processor
+754: 13  IoTimer
+755: 13  bus-master adapter
+756: 12  access memory
+757: 12  into memory
+758: 12  device controller
+759: 11  RtlZeroMemory
+760: 10  direct memory
+761: 10  virtual memory
+762: 9  host controller
+763: 9  paged memory
+764: 9  h header
+765: 9  KeSetTimer
+766: 8  nonpaged memory
+767: 8  pageable memory
+768: 8  WnodeHeader
+769: 8  another processor
+770: 8  system physical memory
+771: 7  bus adapter
+772: 7  wdk memory
+773: 7  allocating system-space memory
+774: 7  about memory
+775: 7  kernel-mode memory
+776: 7  dma adapter
+777: 7  resident memory
+778: 7  active processor
+779: 6  block memory
+780: 6  buffer memory
+781: 6  RtlCopyMemory
+782: 6  memory module
+783: 6  ExXxxTimer
+784: 6  ExSetTimer
+785: 6  IoCreateController
+786: 6  usb host controller
+787: 6  IoAllocateController
+788: 6  allocates memory
+789: 6  floppy controller
+790: 6  system floppy controller
+791: 5  bus controller
+792: 5  amount memory
+793: 5  volatile memory
+794: 5  system clock
+795: 5  include header
+796: 5  driver-allocated memory
+797: 5  user-mode memory
+798: 5  IoFreeController
+799: 5  physical controller
+800: 5  KeInitializeTimer
+801: 5  virtual clock
+802: 5  ExAllocateTimer
+803: 5  allocated memory
+804: 5  device memory
+805: 4  network interface card
+806: 4  interface card
+807: 4  locked memory
+808: 4  _HEADER
+809: 4  x86 processor
+810: 4  extended processor
+811: 4  shared memory
+812: 4  _PROCESSOR
+813: 4  about processor
+814: 4  windows kernel-mode memory
+815: 4  up adapter
+816: 4  into system memory
+817: 4  nonpaged system memory
+818: 4  KeStallExecutionProcessor
+819: 4  set processor
+820: 4  free memory
+821: 4  allocating memory
+822: 4  introduction adapter
+823: 4  EX_TIMER
+824: 4  pool memory
+825: 4  set timer
+826: 4  allocating adapter
+827: 4  kernel memory
+828: 4  sharing processor
+829: 3  nonpaged system-space memory
+830: 3  _wnode_header
+831: 3  error adapter
+832: 3  usb controller
+833: 3  queuing timer
+834: 3  _MEMORY
+835: 3  notified memory
+836: 3  GUID_DEVICE_PROCESSOR
+837: 3  GUID_DEVICE_MEMORY
+838: 3  _TIMER
+839: 3  KeXxxTimer
+840: 3  data memory
+841: 3  accessing user-space memory
+842: 3  user-space memory
+843: 3  allocating controller
+844: 3  IoDeleteController
+845: 3  up controller
+846: 3  windows memory
+847: 3  section memory
+848: 3  auxiliary device controller
+849: 3  no-wake timer
+850: 3  add processor
+851: 3  MmAllocateNonCachedMemory
+852: 3  libraries header
+853: 3  bus-relative memory
+854: 3  KeCancelTimer
+855: 3  ExCancelTimer
+856: 3  ExDeleteTimer
+857: 3  itanium-based processor
+858: 3  processors memory
+859: 3  additional memory
+860: 3  pput_dma_adapter
+861: 3  PutDmaAdapter
+862: 3  access pageable memory
+863: 3  o buffer memory
+864: 3  conserve system memory
+865: 3  views wdk memory
+866: 3  currently active processor
+867: 3  high-resolution timer
+868: 3  read-only system memory
+869: 3  system-allocated timer
+870: 3  managing memory
+871: 3  initializes timer
+872: 3  whether timer
+873: 3  possible memory
+874: 3  power clock
+875: 3  sharing memory
+876: 3  network adapter
+877: 2  fips module
+878: 2  wificx header
+879: 2  wificx public header
+880: 2  added kernel header
+881: 2  sd host controller
+882: 2  operations card
+883: 2  kernel header
+884: 2  public header
+885: 2  attest fips module
+886: 2  sd card
+887: 2  additional system-space memory
+888: 2  amounts memory
+889: 2  locks wdk memory
+890: 2  parent bus controller
+891: 2  IoInitializeTimer
+892: 2  notified about memory
+893: 2  notified about processor
+894: 2  notification processor
+895: 2  pc card
+896: 2  system-supplied header
+897: 2  manages physical memory
+898: 2  information about memory
+899: 2  wdk controller
+900: 2  particular memory
+901: 2  mapping memory
+902: 2  physical disk
+903: 2  copy memory
+904: 2  much physical memory
+905: 2  access user-mode memory
+906: 2  creating controller
+907: 2  objects controller
+908: 2  paged physical memory
+909: 2  always memory
+910: 2  notification timer
+911: 2  dequeues timer
+912: 2  introduction controller
+913: 2  physical device controller
+914: 2  disk controller
+915: 2  code into memory
+916: 2  waking processor
+917: 2  specified processor
+918: 2  MmAllocateContiguousMemory
+919: 2  IoStopTimer
+920: 2  notifications processor
+921: 2  network card
+922: 2  SLIST_HEADER
+923: 2  x64 processor
+924: 2  raising processor
+925: 2  prevents processor
+926: 2  dedicated dma controller
+927: 2  cardbus controller
+928: 2  hard disk
+929: 2  KeReadStateTimer
+930: 2  add-in board
+931: 2  causes memory
+932: 2  nonpaged pool memory
+933: 2  user memory
+934: 2  disabling timer
+935: 2  expired timer
+936: 2  periodic timer
+937: 2  _ADAPTER
+938: 2  _dma_adapter
+939: 2  performs memory
+940: 2  o host bridge
+941: 2  host bridge
+942: 2  pci-to-pci bridge
+943: 2  used timer
+944: 2  system battery
+945: 2  logical processor
+946: 2  ac battery
+947: 2  resume timer
+948: 2  up timer
+949: 2  relative timer
+950: 2  absolute timer
+951: 2  between system clock
+952: 2  returned adapter
+953: 2  getting adapter
+954: 2  RtlMoveMemory
+955: 2  executable nonpaged memory
+956: 2  record header
+957: 2  irps memory
+958: 2  sets timer
+959: 2  synchronization timer
+960: 2  about timer
+961: 2  manage timer
+962: 2  routines timer
+963: 2  target processor
+964: 2  particular processor
+965: 2  automatically switch
+966: 2  IoStartTimer
+967: 2  freeing memory
+968: 2  allocate pageable memory
+969: 2  free physical memory
+970: 2  manager allocates memory
+971: 2  kernel-defined timer
+972: 2  specified clock
+973: 2  avoid possible memory
+974: 2  graphics card
+975: 2  dpc timer
+976: 2  ensures processor
+977: 2  about switch
+978: 2  translated memory
+979: 2  CmResourceTypeMemory
+980: 2  scsi adapter
+981: 2  locked into memory
+982: 2  code memory
+983: 2  allocate timer
+984: 2  arm processor
+985: 2  drivers allocate memory
+986: 2  started processor
+987: 2  sound card
+988: 2  cancels timer
+989: 2  frees memory
+990: 2  system chip
+991: 2  read-only memory
+## source: src/illumos-gate (head nouns: card, chip, chipset, controller, coprocessor, processor, board, daughterboard, backplane, module, memory, RAM, ROM, DIMM, drive, disk, heatsink, sink, cooler, fan, pump, radiator, socket, slot, header, connector, jumper, cable, switch, capacitor, resistor, inductor, transistor, MOSFET, diode, regulator, oscillator, generator, battery, bridge, adapter, accelerator, sensor, speaker, LED, clock, timer)

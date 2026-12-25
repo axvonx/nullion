@@ -1,0 +1,656 @@
+{
+ "identity-provider": [
+  {
+   "name": "Active Directory",
+   "aliases": [
+    "Microsoft Active Directory",
+    "Active Directory Domain Services"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Active Directory (Wikipedia page: List of LDAP software (list entries))"
+  },
+  {
+   "name": "Okta",
+   "aliases": [
+    "Okta, Inc."
+   ],
+   "judge": "off-by-one",
+   "evidence": "Okta, Inc. (Wikipedia Category:Cloud applications (article titles))"
+  },
+  {
+   "name": "Microsoft Entra ID",
+   "aliases": [
+    "Entra ID",
+    "Azure Active Directory",
+    "Azure AD",
+    "Microsoft Azure EntraID"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Microsoft Entra ID (Wikipedia page: List of LDAP software (list entries))"
+  },
+  {
+   "name": "Auth0",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Google Sign-In",
+   "aliases": [
+    "Google",
+    "Google Account"
+   ],
+   "judge": "off-by-one",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Keycloak",
+   "aliases": [
+    "Red Hat Single Sign-On",
+    "Red Hat SSO"
+   ],
+   "judge": "npe",
+   "evidence": "Keycloak (Wikipedia Category:Computer security software (article titles))"
+  },
+  {
+   "name": "OpenLDAP",
+   "aliases": [
+    "slapd"
+   ],
+   "judge": "npe",
+   "evidence": "OpenLDAP (Wikipedia page: List of LDAP software (list entries))"
+  },
+  {
+   "name": "Firebase Authentication",
+   "aliases": [
+    "Firebase Auth"
+   ],
+   "judge": "npe",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Amazon Cognito",
+   "aliases": [
+    "AWS Cognito",
+    "Cognito"
+   ],
+   "judge": "npe",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Duo",
+   "aliases": [
+    "Duo Security",
+    "Cisco Duo"
+   ],
+   "judge": "npe",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Sign in with Apple",
+   "aliases": [
+    "Apple ID",
+    "Apple Account"
+   ],
+   "judge": "npe",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Microsoft account",
+   "aliases": [
+    "Windows Live ID",
+    "Microsoft Passport"
+   ],
+   "judge": "npe",
+   "evidence": "Microsoft account (Wikipedia page: List of single sign-on implementations (list entries))"
+  },
+  {
+   "name": "AWS IAM",
+   "aliases": [
+    "AWS Identity and Access Management"
+   ],
+   "judge": "npe",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "OneLogin",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "OneLogin (Wikipedia Category:Computer security software (article titles))"
+  },
+  {
+   "name": "Ping Identity",
+   "aliases": [
+    "Ping",
+    "PingFederate"
+   ],
+   "judge": "leak",
+   "evidence": "Ping Identity (Wikipedia Category:Computer security software (article titles))"
+  },
+  {
+   "name": "FreeIPA",
+   "aliases": [
+    "Red Hat Identity Manager",
+    "Red Hat Identity Management",
+    "Red Hat IdM"
+   ],
+   "judge": "leak",
+   "evidence": "Red Hat Identity Manager (IdM) (Wikipedia page: List of LDAP software (list entries))"
+  },
+  {
+   "name": "Shibboleth",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Shibboleth (Wikipedia page: List of single sign-on implementations (list entries))"
+  },
+  {
+   "name": "Active Directory Federation Services",
+   "aliases": [
+    "AD FS",
+    "ADFS"
+   ],
+   "judge": "leak",
+   "evidence": "Active Directory Federation Services (Wikipedia page: List of single sign-on implementations (list entries))"
+  },
+  {
+   "name": "Apereo CAS",
+   "aliases": [
+    "Central Authentication Service",
+    "CAS",
+    "Jasig CAS"
+   ],
+   "judge": "leak",
+   "evidence": "Central Authentication Service (Wikipedia Category:Computer security software (article titles))"
+  },
+  {
+   "name": "Clerk",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "AWS IAM Identity Center",
+   "aliases": [
+    "AWS Single Sign-On",
+    "AWS SSO"
+   ],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Google Cloud Identity",
+   "aliases": [
+    "Cloud Identity"
+   ],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Samba",
+   "aliases": [
+    "Samba4",
+    "Samba AD DC"
+   ],
+   "judge": "leak",
+   "evidence": "Samba4 (Wikipedia page: List of LDAP software (list entries))"
+  },
+  {
+   "name": "MIT Kerberos",
+   "aliases": [
+    "MIT krb5",
+    "krb5"
+   ],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Heimdal",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Network Information Service",
+   "aliases": [
+    "NIS",
+    "Yellow Pages"
+   ],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "FreeRADIUS",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "FreeRADIUS (Wikipedia Category:Computer security software (article titles))"
+  },
+  {
+   "name": "Cisco Identity Services Engine",
+   "aliases": [
+    "Cisco ISE"
+   ],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Authentik",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Authelia",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "JumpCloud",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "SailPoint",
+   "aliases": [
+    "SailPoint IdentityIQ",
+    "IdentityNow"
+   ],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Saviynt",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "CyberArk Identity",
+   "aliases": [
+    "Idaptive"
+   ],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "FusionAuth",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Stytch",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Ory",
+   "aliases": [
+    "Ory Kratos",
+    "Ory Hydra"
+   ],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Zitadel",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Dex",
+   "aliases": [
+    "Dex IdP"
+   ],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "SiteMinder",
+   "aliases": [
+    "CA SiteMinder",
+    "Symantec SiteMinder"
+   ],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "389 Directory Server",
+   "aliases": [
+    "Red Hat Directory Server",
+    "Fedora Directory Server"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Red Hat Directory Server (Wikipedia page: List of LDAP software (list entries))"
+  },
+  {
+   "name": "Apache Directory Server",
+   "aliases": [
+    "ApacheDS"
+   ],
+   "judge": "race",
+   "evidence": "Apache Directory Server (Wikipedia page: List of LDAP software (list entries))"
+  },
+  {
+   "name": "Apple Open Directory",
+   "aliases": [
+    "Open Directory"
+   ],
+   "judge": "race",
+   "evidence": "Apple Open Directory (Wikipedia page: List of LDAP software (list entries))"
+  },
+  {
+   "name": "NetIQ eDirectory",
+   "aliases": [
+    "Novell eDirectory",
+    "eDirectory",
+    "Novell Directory Services"
+   ],
+   "judge": "race",
+   "evidence": "NetIQ eDirectory (Wikipedia page: List of LDAP software (list entries))"
+  },
+  {
+   "name": "OpenDJ",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "OpenDJ (Wikipedia Category:Computer security software (article titles))"
+  },
+  {
+   "name": "OpenDS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "OpenDS (Wikipedia page: List of LDAP software (list entries))"
+  },
+  {
+   "name": "OpenAM",
+   "aliases": [
+    "ForgeRock OpenAM"
+   ],
+   "judge": "race",
+   "evidence": "OpenAM (Wikipedia page: List of single sign-on implementations (list entries))"
+  },
+  {
+   "name": "Oracle Internet Directory",
+   "aliases": [
+    "OID"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Oracle Internet Directory (Wikipedia page: List of LDAP software (list entries))"
+  },
+  {
+   "name": "Oracle Unified Directory",
+   "aliases": [
+    "OUD"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Oracle Unified Directory (OUD) (Wikipedia page: List of LDAP software (list entries))"
+  },
+  {
+   "name": "Oracle Directory Server Enterprise Edition",
+   "aliases": [
+    "ODSEE",
+    "Sun Java System Directory Server",
+    "Sun Directory Server"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Oracle Directory Server Enterprise Edition (Wikipedia page: List of LDAP software (list entries))"
+  },
+  {
+   "name": "Oracle Identity Management",
+   "aliases": [
+    "Oracle Identity Manager"
+   ],
+   "judge": "race",
+   "evidence": "Oracle Identity Management (Wikipedia Category:Computer security software (article titles))"
+  },
+  {
+   "name": "IBM Tivoli Directory Server",
+   "aliases": [
+    "IBM Security Directory Server",
+    "Tivoli Directory Server"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM Tivoli Directory Server (Wikipedia page: List of LDAP software (list entries))"
+  },
+  {
+   "name": "IBM Tivoli Identity Manager",
+   "aliases": [
+    "Tivoli Identity Manager"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM Tivoli Identity Manager (Wikipedia Category:Computer security software (article titles))"
+  },
+  {
+   "name": "IBM Enterprise Identity Mapping",
+   "aliases": [
+    "Enterprise Identity Mapping"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM Enterprise Identity Mapping (Wikipedia page: List of single sign-on implementations (list entries))"
+  },
+  {
+   "name": "RACF",
+   "aliases": [
+    "Resource Access Control Facility",
+    "IBM RACF"
+   ],
+   "judge": "race",
+   "evidence": "Resource Access Control Facility (Wikipedia Category:Computer security software (article titles))"
+  },
+  {
+   "name": "ACF2",
+   "aliases": [
+    "CA ACF2"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ACF2 (Wikipedia Category:Computer security software (article titles))"
+  },
+  {
+   "name": "CA Directory",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CA Directory (Wikipedia page: List of LDAP software (list entries))"
+  },
+  {
+   "name": "DirX Directory",
+   "aliases": [
+    "DirX"
+   ],
+   "judge": "heisenbug",
+   "evidence": "DirX Directory (Wikipedia page: List of LDAP software (list entries))"
+  },
+  {
+   "name": "Æ-DIR",
+   "aliases": [
+    "Authorized Entities Directory",
+    "AE-DIR"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Authorized Entities Directory (Æ-DIR) (Wikipedia page: List of LDAP software (list entries))"
+  },
+  {
+   "name": "Mandriva Directory Server",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Mandriva Directory Server (Wikipedia page: List of LDAP software (list entries))"
+  },
+  {
+   "name": "Meerkat DSA",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Meerkat DSA (Wikipedia page: List of LDAP software (list entries))"
+  },
+  {
+   "name": "Nexor Directory",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nexor Directory (Wikipedia page: List of LDAP software (list entries))"
+  },
+  {
+   "name": "CoSign",
+   "aliases": [
+    "CoSign single sign on"
+   ],
+   "judge": "heisenbug",
+   "evidence": "CoSign single sign on (Wikipedia Category:Computer security software (article titles))"
+  },
+  {
+   "name": "Distributed Access Control System",
+   "aliases": [
+    "DACS"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Distributed Access Control System (Wikipedia Category:Computer security software (article titles))"
+  },
+  {
+   "name": "JOSSO",
+   "aliases": [
+    "Java Open Single Sign-On"
+   ],
+   "judge": "heisenbug",
+   "evidence": "JOSSO (Wikipedia Category:Computer security software (article titles))"
+  },
+  {
+   "name": "IceWall SSO",
+   "aliases": [
+    "HP IceWall"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IceWall SSO (Wikipedia page: List of single sign-on implementations (list entries))"
+  },
+  {
+   "name": "Imprivata OneSign",
+   "aliases": [
+    "Imprivata",
+    "OneSign"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Imprivata OneSign (Wikipedia page: List of single sign-on implementations (list entries))"
+  },
+  {
+   "name": "Janrain Federate SSO",
+   "aliases": [
+    "Janrain"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Janrain Federate SSO (Wikipedia page: List of single sign-on implementations (list entries))"
+  },
+  {
+   "name": "myOneLogin",
+   "aliases": [
+    "TriCipher myOneLogin"
+   ],
+   "judge": "heisenbug",
+   "evidence": "myOneLogin (Wikipedia page: List of single sign-on implementations (list entries))"
+  },
+  {
+   "name": "NetIQ Access Manager",
+   "aliases": [
+    "Novell Access Manager"
+   ],
+   "judge": "heisenbug",
+   "evidence": "NetIQ Access Manager (Wikipedia page: List of single sign-on implementations (list entries))"
+  },
+  {
+   "name": "OpenAthens",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "OpenAthens (Wikipedia page: List of single sign-on implementations (list entries))"
+  },
+  {
+   "name": "SecureLogin",
+   "aliases": [
+    "Novell SecureLogin",
+    "NetIQ SecureLogin"
+   ],
+   "judge": "heisenbug",
+   "evidence": "SecureLogin (Wikipedia page: List of single sign-on implementations (list entries))"
+  },
+  {
+   "name": "Ubuntu Single Sign On",
+   "aliases": [
+    "Ubuntu SSO",
+    "Ubuntu One SSO"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Ubuntu Single Sign On (Wikipedia page: List of single sign-on implementations (list entries))"
+  },
+  {
+   "name": "Univention Corporate Server",
+   "aliases": [
+    "Univention"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Univention Corporate Server (Wikipedia page: List of single sign-on implementations (list entries))"
+  },
+  {
+   "name": "WSO2 Identity Server",
+   "aliases": [
+    "WSO2"
+   ],
+   "judge": "race",
+   "evidence": "WSO2 Identity Server (Wikipedia page: List of single sign-on implementations (list entries))"
+  },
+  {
+   "name": "ZXID",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ZXID (Wikipedia page: List of single sign-on implementations (list entries))"
+  },
+  {
+   "name": "SAP NetWeaver Identity Management",
+   "aliases": [
+    "SAP Identity Management"
+   ],
+   "judge": "heisenbug",
+   "evidence": "SAP NetWeaver Identity Management (Wikipedia Category:Computer security software (article titles))"
+  },
+  {
+   "name": "Bitium",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Bitium (Wikipedia Category:Cloud applications (article titles))"
+  },
+  {
+   "name": "Gigya",
+   "aliases": [
+    "SAP Customer Data Cloud"
+   ],
+   "judge": "race",
+   "evidence": "Gigya (Wikipedia Category:Cloud applications (article titles))"
+  },
+  {
+   "name": "OneID",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "OneID (Wikipedia Category:Computer security software (article titles))"
+  },
+  {
+   "name": "Teleport",
+   "aliases": [
+    "Gravitational Teleport"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Teleport (software) (Wikipedia Category:Computer security software (article titles))"
+  },
+  {
+   "name": "Transmit Security",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Transmit Security (Wikipedia Category:Computer security software (article titles))"
+  }
+ ],
+ "womm_candidates": [
+  "Shibboleth",
+  "FreeIPA",
+  "Keycloak"
+ ],
+ "bitflip_candidates": [
+  "Meerkat DSA",
+  "ZXID",
+  "Æ-DIR"
+ ]
+}

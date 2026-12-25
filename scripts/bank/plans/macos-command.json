@@ -1,0 +1,136 @@
+{
+ "sparse": [
+  {
+   "repo": "herrbischoff/awesome-macos-command-line",
+   "dir": "awesome-macos-command-line",
+   "paths": [
+    "README.md"
+   ]
+  }
+ ],
+ "listings": [
+  {
+   "repo": "tldr-pages/tldr",
+   "path": "pages/osx",
+   "type": "file"
+  },
+  {
+   "repo": "apple-oss-distributions/system_cmds",
+   "path": "",
+   "type": "dir",
+   "exclude": "^\\.|\\.xcodeproj$|^(tests?|xcodeconfig|xcscripts)$"
+  },
+  {
+   "repo": "apple-oss-distributions/file_cmds",
+   "path": "",
+   "type": "dir",
+   "exclude": "^\\.|\\.xcodeproj$|^(tests?|xcodeconfig|xcscripts)$"
+  },
+  {
+   "repo": "apple-oss-distributions/shell_cmds",
+   "path": "",
+   "type": "dir",
+   "exclude": "^\\.|\\.xcodeproj$|^(tests?|xcodeconfig|xcscripts)$"
+  },
+  {
+   "repo": "apple-oss-distributions/adv_cmds",
+   "path": "",
+   "type": "dir",
+   "exclude": "^\\.|\\.xcodeproj$|^(tests?|xcodeconfig|xcscripts)$"
+  },
+  {
+   "repo": "apple-oss-distributions/network_cmds",
+   "path": "",
+   "type": "dir",
+   "exclude": "^\\.|\\.xcodeproj$|^(tests?|xcodeconfig|xcscripts)$"
+  },
+  {
+   "repo": "apple-oss-distributions/diskdev_cmds",
+   "path": "",
+   "type": "dir",
+   "exclude": "^\\.|\\.xcodeproj$|\\.tproj$|^(tests?|xcodeconfig|xcscripts)$"
+  }
+ ],
+ "extract": [
+  {
+   "tree": "src/awesome-macos-command-line",
+   "file": "README.md",
+   "regex": "^\\s*(?:sudo\\s+)?(?:/[^\\s]*/)?([a-z][A-Za-z0-9_-]+)(?=\\s|$)",
+   "partial": "the regex takes the leading word of command lines in the README's code blocks; headings, prose and links are not registry entries, and repeated or non-Apple commands are dropped by the filters"
+  }
+ ],
+ "heads": [
+  "util"
+ ],
+ "trees": [
+  "src/xnu",
+  "src/llvm",
+  "src/cpython",
+  "src/vim"
+ ],
+ "wiki": [
+  "Category:MacOS",
+  "Category:Command-line software",
+  "Category:MacOS-only software",
+  "Category:MacOS-only free software",
+  "Category:Automation software"
+ ],
+ "context": [
+  "macOS",
+  "Mac OS X",
+  "Darwin",
+  "Apple",
+  "Terminal",
+  "command"
+ ],
+ "covers": {
+  "desktop, files and media": [
+   "tldr-pages/tldr/pages/osx",
+   "src/awesome-macos-command-line",
+   "apple-oss-distributions/file_cmds",
+   "Category:MacOS"
+  ],
+  "disks, boot and backup": [
+   "tldr-pages/tldr/pages/osx",
+   "src/awesome-macos-command-line",
+   "apple-oss-distributions/diskdev_cmds",
+   "Category:MacOS"
+  ],
+  "settings, power and system information": [
+   "tldr-pages/tldr/pages/osx",
+   "src/awesome-macos-command-line",
+   "apple-oss-distributions/system_cmds",
+   "Category:MacOS",
+   "Category:Command-line software"
+  ],
+  "services, users, logs and automation": [
+   "tldr-pages/tldr/pages/osx",
+   "src/awesome-macos-command-line",
+   "apple-oss-distributions/system_cmds",
+   "apple-oss-distributions/shell_cmds",
+   "Category:Automation software"
+  ],
+  "network": [
+   "tldr-pages/tldr/pages/osx",
+   "src/awesome-macos-command-line",
+   "apple-oss-distributions/network_cmds"
+  ],
+  "security and management": [
+   "tldr-pages/tldr/pages/osx",
+   "src/awesome-macos-command-line",
+   "src/xnu"
+  ],
+  "software, installation and kernel extensions": [
+   "tldr-pages/tldr/pages/osx",
+   "src/awesome-macos-command-line",
+   "src/xnu"
+  ],
+  "developer and diagnostic tools": [
+   "tldr-pages/tldr/pages/osx",
+   "src/awesome-macos-command-line",
+   "src/llvm",
+   "src/xnu",
+   "apple-oss-distributions/adv_cmds"
+  ]
+ }
+}

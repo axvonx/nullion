@@ -1,0 +1,279 @@
+[
+ {
+  "name": "Checkvist",
+  "a": {
+   "name": "Checkvist",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Checkvist (Wikipedia Category:Project management software (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "ConceptDraw Project",
+  "a": {
+   "name": "ConceptDraw Project",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ConceptDraw Project (Wikipedia Category:Project management software (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "FogBugz",
+  "a": {
+   "name": "FogBugz",
+   "aliases": [
+    "Manuscript"
+   ],
+   "judge": "leak",
+   "evidence": "FogBugz (Wikipedia Category:Project management software (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "OnePager Pro",
+  "a": {
+   "name": "OnePager Pro",
+   "aliases": [
+    "OnePager"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Onepager Pro (Wikipedia Category:Project management software (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "TeamForge",
+  "a": {
+   "name": "TeamForge",
+   "aliases": [
+    "CollabNet TeamForge"
+   ],
+   "judge": "heisenbug",
+   "evidence": "TeamForge (Wikipedia Category:Project management software (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Tiki Wiki CMS Groupware",
+  "a": {
+   "name": "Tiki Wiki CMS Groupware",
+   "aliases": [
+    "Tiki Wiki",
+    "TikiWiki"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Tiki Wiki CMS Groupware (Wikipedia Category:Project management software (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Coda",
+  "a": null,
+  "b": {
+   "name": "Coda",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Coda (document editor) (Wikipedia Category:Collaborative software (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "BigTime",
+  "a": null,
+  "b": {
+   "name": "BigTime",
+   "aliases": [
+    "BigTime Enterprise PSA"
+   ],
+   "judge": "heisenbug",
+   "evidence": "BigTime Enterprise PSA (Wikipedia Category:Project management software (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "FirstClass",
+  "a": null,
+  "b": {
+   "name": "FirstClass",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "FirstClass (Wikipedia Category:Collaborative software (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Google Spaces",
+  "a": null,
+  "b": {
+   "name": "Google Spaces",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Google Spaces (Wikipedia Category:Collaborative software (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Hackpad",
+  "a": null,
+  "b": {
+   "name": "Hackpad",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Hackpad (Wikipedia Category:Collaborative software (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "O3Spaces",
+  "a": null,
+  "b": {
+   "name": "O3Spaces",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "O3Spaces (Wikipedia Category:Collaborative software (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Unily",
+  "a": null,
+  "b": {
+   "name": "Unily",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Unily (Wikipedia Category:Collaborative software (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Wire",
+  "a": null,
+  "b": {
+   "name": "Wire",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wire (software) (Wikipedia Category:Groupware (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Project Team Builder",
+  "a": {
+   "name": "Project Team Builder",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Project Team Builder (Wikipedia page: Comparison of project management software (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Zarafa",
+  "a": {
+   "name": "Zarafa",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Zarafa (Wikipedia page: List of collaborative software (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Wunderlist",
+  "a": null,
+  "b": {
+   "name": "Wunderlist",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Wunderlist (Wikipedia Category:Web applications (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "24SevenOffice",
+  "a": null,
+  "b": {
+   "name": "24SevenOffice",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "24SevenOffice (Wikipedia Category:Web applications (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Quill",
+  "a": null,
+  "b": {
+   "name": "Quill",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Quill (application) (Wikipedia Category:Web applications (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Roundup",
+  "a": null,
+  "b": {
+   "name": "Roundup",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Roundup (issue tracker) (Wikipedia Category:Web applications (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Apache Allura",
+  "a": null,
+  "b": {
+   "name": "Apache Allura",
+   "aliases": [
+    "Allura"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Apache Allura (Wikipedia page: Comparison of project management software (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "FusionForge",
+  "a": null,
+  "b": {
+   "name": "FusionForge",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "FusionForge (Wikipedia page: Comparison of project management software (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "O3Spaces",
+  "a": null,
+  "b": {
+   "name": "O3Spaces",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "O3Spaces (Wikipedia page: Comparison of project management software (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Elium",
+  "a": null,
+  "b": {
+   "name": "Elium",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Elium (Wikipedia page: List of collaborative software (list entries))"
+  },
+  "batch": "batch-01.txt"
+ }
+]

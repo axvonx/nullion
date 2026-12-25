@@ -1,0 +1,102 @@
+{
+ "GET_PROCESS_STATE_AND_OOM_SCORE": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real system API permission constant in system-current.txt; obscure internals fit heisenbug."
+ },
+ "CAPTURE_AUDIO_OUTPUT": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Real Manifest.permission constant in current.txt; fairly obscure signature permission, but race is a bit high; leak/race plausible. Heisenbug-adjacent; race acceptable only loosely."
+ },
+ "MANAGE_WIFI_INTERFACES": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real constant in current.txt (API 31+); deep-internals tier fits."
+ },
+ "GET_TASKS": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Deprecated constant explicitly listed in scope; race tier plausible."
+ },
+ "QUERY_TIME_ZONE_RULES": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real system permission constant in system-current.txt; obscure."
+ },
+ "RECEIVE_SANDBOX_TRIGGER_AUDIO": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real system permission constant; very obscure."
+ },
+ "READ_CONTENT_RATING_SYSTEMS": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real TV-related system permission constant; obscure."
+ },
+ "EMERGENCY_INSTALL_PACKAGES": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real system permission constant; obscure."
+ },
+ "MANAGE_SPEECH_RECOGNITION": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real system permission constant; obscure."
+ },
+ "REPORT_USAGE_STATS": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real system permission constant; obscure."
+ },
+ "ADJUST_RUNTIME_PERMISSIONS_POLICY": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real system permission constant; obscure."
+ },
+ "LAUNCH_CAPTURE_CONTENT_ACTIVITY_FOR_NOTE": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real constant in current.txt (notes role, API 34+); obscure."
+ },
+ "HANDLE_CAR_MODE_CHANGES": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real system permission constant; obscure."
+ },
+ "RECOVERY": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real android.permission.RECOVERY constant in system-current.txt; obscure."
+ },
+ "RECEIVE_BLUETOOTH_MAP": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real system permission constant; obscure."
+ },
+ "RECEIVE_DATA_ACTIVITY_CHANGE": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real system permission constant; obscure."
+ },
+ "ACCESS_SURFACE_FLINGER": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real system permission constant; deep internals."
+ },
+ "INTERACT_ACROSS_PROFILES": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real constant in current.txt; obscure special permission."
+ },
+ "BIND_DISPLAY_HASHING_SERVICE": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real system permission constant; obscure."
+ },
+ "READ_SYSTEM_GRAMMATICAL_GENDER": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real system permission constant (API 34); obscure."
+ }
+}

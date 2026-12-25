@@ -1,0 +1,775 @@
+[
+ {
+  "name": "Shell Update Release",
+  "a": {
+   "name": "Shell Update Release",
+   "aliases": [
+    "SUR"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Shell Update Release (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Solution Server",
+  "a": {
+   "name": "Solution Server",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Solution Server (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "SQLNT",
+  "a": {
+   "name": "SQLNT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SQLNT (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "SQL95",
+  "a": {
+   "name": "SQL95",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SQL95 (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Bale",
+  "a": {
+   "name": "Bale",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "bale (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Bangkk",
+  "a": {
+   "name": "Bangkk",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "bangkk (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Benz",
+  "a": {
+   "name": "Benz",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "benz (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Beyond",
+  "a": {
+   "name": "Beyond",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites beyond0lte (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Cas",
+  "a": {
+   "name": "Cas",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "cas (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Cayman",
+  "a": {
+   "name": "Cayman",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites caymanlm (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Chagall",
+  "a": {
+   "name": "Chagall",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites chagalllte (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Channel",
+  "a": {
+   "name": "Channel",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "channel (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Crown",
+  "a": {
+   "name": "Crown",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites crownlte (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Guam",
+  "a": {
+   "name": "Guam",
+   "aliases": [
+    "guamna"
+   ],
+   "judge": "heisenbug",
+   "evidence": "guamna (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Hero",
+  "a": {
+   "name": "Hero",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites hero2lte (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Hima",
+  "a": {
+   "name": "Hima",
+   "aliases": [
+    "himaul",
+    "himawl"
+   ],
+   "judge": "heisenbug",
+   "evidence": "himaul (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Judy",
+  "a": {
+   "name": "Judy",
+   "aliases": [
+    "judyp",
+    "judypn"
+   ],
+   "judge": "heisenbug",
+   "evidence": "judyp (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Klimt",
+  "a": {
+   "name": "Klimt",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites klimtwifi (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Laurel",
+  "a": {
+   "name": "Laurel",
+   "aliases": [
+    "laurel_sprout"
+   ],
+   "judge": "heisenbug",
+   "evidence": "laurel_sprout (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Lentis",
+  "a": {
+   "name": "Lentis",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites lentislte (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Mondrian",
+  "a": {
+   "name": "Mondrian",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites mondrianwifi (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Piloti",
+  "a": {
+   "name": "Piloti",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "piloti (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Pista",
+  "a": {
+   "name": "Pista",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "pista (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Pstar",
+  "a": {
+   "name": "Pstar",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "pstar (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Sagit",
+  "a": {
+   "name": "Sagit",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "sagit (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Serrano",
+  "a": {
+   "name": "Serrano",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites serrano3gxx (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Sphynx",
+  "a": {
+   "name": "Sphynx",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "sphynx (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Star",
+  "a": {
+   "name": "Star",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites star2lte (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Zero",
+  "a": {
+   "name": "Zero",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites zerofltexx (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Ahannah",
+  "a": null,
+  "b": {
+   "name": "Ahannah",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "ahannah (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Flox",
+  "a": null,
+  "b": {
+   "name": "Flox",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "flox (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Seed",
+  "a": null,
+  "b": {
+   "name": "Seed",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "seed (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Shark",
+  "a": null,
+  "b": {
+   "name": "Shark",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "shark (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Project 42",
+  "a": null,
+  "b": {
+   "name": "Project 42",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "Lightning, Project 42 (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Maui",
+  "a": {
+   "name": "Maui",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Macintosh SEMaui (Wikipedia page: List of Apple codenames (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Cabernet",
+  "a": {
+   "name": "Cabernet",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Macintosh IICabernet (Wikipedia page: List of Apple codenames (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "XO",
+  "a": {
+   "name": "XO",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Macintosh ClassicXO (Wikipedia page: List of Apple codenames (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Primus",
+  "a": {
+   "name": "Primus",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Macintosh Quadra 605Primus (Wikipedia page: List of Apple codenames (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Show Biz",
+  "a": {
+   "name": "Show Biz",
+   "aliases": [
+    "Show & Tell"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Macintosh Quadra 630Show Biz (Wikipedia page: List of Apple codenames (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "PDQ",
+  "a": {
+   "name": "PDQ",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PowerBook G3 (August 1998)PDQ (Wikipedia page: List of Apple codenames (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Star",
+  "a": {
+   "name": "Star",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "iPhone XRN84 and Star or Lisbon or Hangzhou (Wikipedia page: List of Apple codenames (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "InstaTower",
+  "a": null,
+  "b": {
+   "name": "InstaTower",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Power Macintosh 6400InstaTower (Wikipedia page: List of Apple codenames (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Sonata",
+  "a": null,
+  "b": {
+   "name": "Sonata",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Mac OS 9.0Gershwin, Sonata (Wikipedia page: List of Apple codenames (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Gull",
+  "a": null,
+  "b": {
+   "name": "Gull",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "4.3.1Gull (Wikipedia page: List of Apple codenames (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Barracuda",
+  "a": {
+   "name": "Barracuda",
+   "judge": "race",
+   "aliases": [],
+   "evidence": "Barracuda – Opera 11.10 browser, and a hard drive series from Seagate (Wikipedia page: List of computer technology code names (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Big Foot",
+  "a": {
+   "name": "Big Foot",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "Big Foot – Quantum 5.25\" hard drive (Wikipedia page: List of computer technology code names (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "CADET",
+  "a": {
+   "name": "CADET",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "CADET – IBM 1620 (Wikipedia page: List of computer technology code names (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Classic",
+  "a": {
+   "name": "Classic",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "Classic – Macintosh PowerBook 100 (Wikipedia page: List of computer technology code names (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Elite I",
+  "a": {
+   "name": "Elite I",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "Elite I – Seagate ST41600N (Wikipedia page: List of computer technology code names (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "IIb",
+  "a": {
+   "name": "IIb",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "IIb – Apple IIc (book-sized) (Wikipedia page: List of computer technology code names (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "IIp",
+  "a": {
+   "name": "IIp",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "IIp – Apple IIc (portable) (Wikipedia page: List of computer technology code names (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Mozilla",
+  "a": {
+   "name": "Mozilla",
+   "judge": "leak",
+   "aliases": [],
+   "evidence": "Bon Echo – Mozilla Firefox 2.0 (Wikipedia page: List of computer technology code names (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Oreo",
+  "a": {
+   "name": "Oreo",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "Oreo – Sun Netra j 3.0, Android 8.0/8.1 (Wikipedia page: List of computer technology code names (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Panther",
+  "a": {
+   "name": "Panther",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "Panther – Mac OS X 10.3 (Wikipedia page: List of computer technology code names (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Puma",
+  "a": {
+   "name": "Puma",
+   "judge": "leak",
+   "aliases": [],
+   "evidence": "Puma – Mac OS X 10.1 (Wikipedia page: List of computer technology code names (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Python",
+  "a": {
+   "name": "Python",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "Python – Seagate ST42400ND (Wikipedia page: List of computer technology code names (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Swing",
+  "a": {
+   "name": "Swing",
+   "judge": "leak",
+   "aliases": [],
+   "evidence": "Swing – Sun Java Foundation Classes (Wikipedia page: List of computer technology code names (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Tuppen",
+  "a": {
+   "name": "Tuppen",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "Tuppen – WeFlow application (Wikipedia page: List of computer technology code names (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Wide Stinger",
+  "a": {
+   "name": "Wide Stinger",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "Wide Stinger – Sun 4.2 GB, 8.4 GB disk card (Wikipedia page: List of computer technology code names (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Dagwood",
+  "a": null,
+  "b": {
+   "name": "Dagwood",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Dagwood – Sun (Wikipedia page: List of computer technology code names (list entries))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Discus",
+  "a": null,
+  "b": {
+   "name": "Discus",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Discus – Sun ??? (Wikipedia page: List of computer technology code names (list entries))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "East Fork",
+  "a": null,
+  "b": {
+   "name": "East Fork",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "East Fork – Intel digital home PC platform (Wikipedia page: List of computer technology code names (list entries))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Firetruck",
+  "a": null,
+  "b": {
+   "name": "Firetruck",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Firetruck – Sun UltraSPARC (Wikipedia page: List of computer technology code names (list entries))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Jiro",
+  "a": null,
+  "b": {
+   "name": "Jiro",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Jiro – Sun Project StoreX (Wikipedia page: List of computer technology code names (list entries))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Shiner LE",
+  "a": null,
+  "b": {
+   "name": "Shiner LE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Shiner LE – Apple Network Server 500 (Wikipedia page: List of computer technology code names (list entries))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Sonoma",
+  "a": null,
+  "b": {
+   "name": "Sonoma",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Sonoma – Intel Centrino 2nd-generation (Wikipedia page: List of computer technology code names (list entries))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Sputnik Orion",
+  "a": null,
+  "b": {
+   "name": "Sputnik Orion",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Sputnik Orion – Sun CP2080 (Wikipedia page: List of computer technology code names (list entries))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "SunDials",
+  "a": null,
+  "b": {
+   "name": "SunDials",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SunDials – Sun (Wikipedia page: List of computer technology code names (list entries))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "UltraPenguin",
+  "a": null,
+  "b": {
+   "name": "UltraPenguin",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "UltraPenguin – Sun port of Linux 2.2 kernel for UltraSPARC (Wikipedia page: List of computer technology code names (list entries))"
+  },
+  "batch": "batch-02.txt"
+ }
+]

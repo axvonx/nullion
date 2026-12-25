@@ -1,0 +1,2111 @@
+{
+ "identity-provider": [
+  {
+   "name": "Active Directory",
+   "aliases": [
+    "Microsoft Active Directory",
+    "Active Directory Domain Services",
+    "AD DS"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Okta",
+   "aliases": [
+    "Okta, Inc."
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Auth0",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Google Sign-In",
+   "aliases": [
+    "Google",
+    "Google Account",
+    "Google Login",
+    "Sign in with Google"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Microsoft Entra ID",
+   "aliases": [
+    "Entra ID",
+    "Azure AD",
+    "Azure Active Directory",
+    "Entra",
+    "Microsoft Azure EntraID"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Microsoft account",
+   "aliases": [
+    "Microsoft",
+    "Windows Live ID",
+    "Microsoft Passport",
+    "Microsoft services"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Sign in with Apple",
+   "aliases": [
+    "Apple ID",
+    "Apple Account",
+    "Apple"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Keycloak",
+   "aliases": [
+    "Red Hat Single Sign-On",
+    "Red Hat SSO"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "OpenLDAP",
+   "aliases": [
+    "slapd"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Amazon Cognito",
+   "aliases": [
+    "Cognito",
+    "AWS Cognito"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "OneLogin",
+   "aliases": [
+    "myOneLogin",
+    "OneLogin SSO",
+    "TriCipher myOneLogin"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Ping Identity",
+   "aliases": [
+    "Ping",
+    "PingID",
+    "PingFederate",
+    "PingOne"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "FreeIPA",
+   "aliases": [
+    "Red Hat Identity Manager",
+    "Red Hat Identity Management",
+    "Red Hat IdM"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Shibboleth",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "AD FS",
+   "aliases": [
+    "Active Directory Federation Services"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Apereo CAS",
+   "aliases": [
+    "CAS",
+    "Central Authentication Service",
+    "Jasig CAS",
+    "Central Authentication Server"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Network Information Service",
+   "aliases": [
+    "NIS",
+    "Yellow Pages",
+    "NIS+",
+    "NISplus"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Azure AD B2C",
+   "aliases": [
+    "Azure Active Directory B2C"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Authentik",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Atlassian Crowd",
+   "aliases": [
+    "Crowd"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "OpenStack Keystone",
+   "aliases": [
+    "Keystone"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Asgardeo",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Beyond Identity",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "BoxyHQ",
+   "aliases": [
+    "SAML Jackson",
+    "Ory Polis"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Descope",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Duende IdentityServer",
+   "aliases": [
+    "IdentityServer",
+    "IdentityServer4",
+    "Duende"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Frontegg",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FusionAuth",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Kinde",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Logto",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Ory",
+   "aliases": [
+    "Ory Hydra",
+    "Ory Kratos",
+    "Hydra"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Osso",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Passage",
+   "aliases": [
+    "Passage by 1Password"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "United Effects",
+   "aliases": [
+    "UnitedEffects Core"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "WorkOS",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Zitadel",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Casdoor",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CILogon",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ClassLink",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Clever",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "EGI Check-in",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "e-INFRA CZ",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Gen3 Fence",
+   "aliases": [
+    "Fence"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Globus Auth",
+   "aliases": [
+    "Globus"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Helmholtz AAI",
+   "aliases": [
+    "Helmholtz ID"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Life Science Login",
+   "aliases": [
+    "LS AAI",
+    "LifeScience AAI"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LoginRadius",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Ubuntu Single Sign On",
+   "aliases": [
+    "Ubuntu SSO",
+    "Ubuntu One",
+    "Ubuntu One SSO"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "uffd",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "cidaas",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "389 Directory Server",
+   "aliases": [
+    "389 DS",
+    "Fedora Directory Server",
+    "Red Hat Directory Server"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Apache Directory Server",
+   "aliases": [
+    "Apache Directory",
+    "ApacheDS"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Apache Fortress",
+   "aliases": [
+    "Fortress"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Apple Open Directory",
+   "aliases": [
+    "Open Directory"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Ganymede",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Hesiod",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mandriva Directory Server",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "NetIQ eDirectory",
+   "aliases": [
+    "eDirectory",
+    "Novell eDirectory",
+    "Novell Directory Services",
+    "NetIQ",
+    "NDS",
+    "NetIQ Access Manager",
+    "Novell Access Manager",
+    "MicroFocus Access Manager"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "NetInfo",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "OpenDJ",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Oracle Internet Directory",
+   "aliases": [
+    "OID"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Sun Java System Directory Server",
+   "aliases": [
+    "Sun Directory Server",
+    "Sun ONE Directory Server",
+    "Oracle Directory Server Enterprise Edition",
+    "ODSEE",
+    "Oracle Directory Server"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CoSign",
+   "aliases": [
+    "CoSign single sign on"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "JOSSO",
+   "aliases": [
+    "Java Open Single Sign-On"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mozilla Persona",
+   "aliases": [
+    "Persona",
+    "BrowserID"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "OpenAM",
+   "aliases": [
+    "ForgeRock OpenAM",
+    "ForgeRock",
+    "ForgeRock Access Management",
+    "OpenSSO"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "OpenAthens",
+   "aliases": [
+    "OpenAthens LA",
+    "OpenAthens SP"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Transmit Security",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Microsoft Identity Manager",
+   "aliases": [
+    "Forefront Identity Manager",
+    "Microsoft Identity Integration Server"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "IBM Tivoli Access Manager",
+   "aliases": [
+    "Tivoli Access Manager"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "IBM Tivoli Identity Manager",
+   "aliases": [
+    "Tivoli Identity Manager",
+    "IBM Security Identity Manager"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Imprivata",
+   "aliases": [
+    "Imprivata OneSign",
+    "OneSign"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "MaXware",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "OpenIDM",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SAP NetWeaver Identity Management",
+   "aliases": [
+    "SAP Identity Management",
+    "SAP IdM"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Azure Access Control Service",
+   "aliases": [
+    "Access Control Service"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Bitium",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Delinea",
+   "aliases": [
+    "Centrify",
+    "Centrify DirectControl",
+    "DirectControl"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Firebase Authentication",
+   "aliases": [
+    "Firebase Auth"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Duo",
+   "aliases": [
+    "Duo Security",
+    "Cisco Duo"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "AWS IAM",
+   "aliases": [
+    "AWS Identity and Access Management",
+    "IAM"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Clerk",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "AWS IAM Identity Center",
+   "aliases": [
+    "AWS Single Sign-On",
+    "AWS SSO",
+    "IAM Identity Center"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Google Cloud Identity",
+   "aliases": [
+    "Cloud Identity"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Samba",
+   "aliases": [
+    "Samba4",
+    "Samba AD DC",
+    "Samba Active Directory"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "MIT Kerberos",
+   "aliases": [
+    "MIT krb5",
+    "krb5"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Heimdal",
+   "aliases": [
+    "Heimdal Kerberos"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "FreeRADIUS",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Cisco Identity Services Engine",
+   "aliases": [
+    "Cisco ISE",
+    "Identity Services Engine"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Authelia",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "JumpCloud",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "SailPoint",
+   "aliases": [
+    "SailPoint IdentityIQ",
+    "IdentityNow",
+    "SailPoint IdentityNow"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Saviynt",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CyberArk Identity",
+   "aliases": [
+    "Idaptive",
+    "CyberArk"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Stytch",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Dex",
+   "aliases": [
+    "Dex IdP"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SiteMinder",
+   "aliases": [
+    "CA SiteMinder",
+    "Symantec SiteMinder",
+    "CA Single Sign-On",
+    "CA SSO"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "OpenDS",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Oracle Unified Directory",
+   "aliases": [
+    "OUD"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Oracle Identity Management",
+   "aliases": [
+    "Oracle Identity Manager"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "IBM Tivoli Directory Server",
+   "aliases": [
+    "IBM Security Directory Server",
+    "Tivoli Directory Server"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IBM Enterprise Identity Mapping",
+   "aliases": [
+    "Enterprise Identity Mapping"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "RACF",
+   "aliases": [
+    "Resource Access Control Facility",
+    "IBM RACF"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "ACF2",
+   "aliases": [
+    "CA ACF2",
+    "Access Control Facility 2"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CA Directory",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DirX Directory",
+   "aliases": [
+    "DirX"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Æ-DIR",
+   "aliases": [
+    "Authorized Entities Directory",
+    "AE-DIR"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Meerkat DSA",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Nexor Directory",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Distributed Access Control System",
+   "aliases": [
+    "DACS"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IceWall SSO",
+   "aliases": [
+    "HP IceWall",
+    "IceWall",
+    "HP IceWall SSO"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Janrain Federate SSO",
+   "aliases": [
+    "Janrain"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SecureLogin",
+   "aliases": [
+    "Novell SecureLogin",
+    "NetIQ SecureLogin"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Univention Corporate Server",
+   "aliases": [
+    "Univention"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "WSO2 Identity Server",
+   "aliases": [
+    "WSO2"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "ZXID",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Gigya",
+   "aliases": [
+    "SAP Customer Data Cloud"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "OneID",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "10Duke Identity Provider",
+   "aliases": [
+    "10Duke"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "adAS SSO",
+   "aliases": [
+    "adAS"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Aerobase",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Afrilas",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Asimba",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "AssureBridge SAMLConnect",
+   "aliases": [
+    "SAMLConnect",
+    "AssureBridge"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Authentic2",
+   "aliases": [
+    "Authentic"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "AuthStack",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "BIG-IP Access Policy Manager",
+   "aliases": [
+    "BIG-IP APM",
+    "F5 APM",
+    "Access Policy Manager",
+    "F5 Access Policy Manager"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Ceptor",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Cloud Identity Manager",
+   "aliases": [
+    "McAfee Cloud Identity Manager"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Cloud Federation Service",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Cloudseal",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Comfact IDP",
+   "aliases": [
+    "Comfact"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Signicat",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Corto",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DirX Access",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DualShield",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Elastic SSO",
+   "aliases": [
+    "Elastic SSO Team",
+    "Elastic SSO Enterprise",
+    "9STAR"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ESOE",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Entrust GetAccess",
+   "aliases": [
+    "GetAccess"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Entrust IdentityGuard",
+   "aliases": [
+    "IdentityGuard",
+    "Entrust Identity",
+    "Entrust"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "EmpowerID",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Evidian Web Access Manager",
+   "aliases": [
+    "Evidian"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Fluig Identity",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Fugen Cloud ID Broker",
+   "aliases": [
+    "Cloud ID Broker"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "GlobalSign SSO",
+   "aliases": [
+    "GlobalSign"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Gluu",
+   "aliases": [
+    "Gluu Server",
+    "Gluu On-Prem Managed Service"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Hitachi ID Identity and Access Management Suite",
+   "aliases": [
+    "Hitachi ID"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "VMware Workspace ONE Access",
+   "aliases": [
+    "Workspace ONE Access",
+    "Horizon App Manager",
+    "VMware Identity Manager"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "ILANTUS Sign On Express",
+   "aliases": [
+    "Sign On Express",
+    "ILANTUS"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Intel Cloud SSO",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Ilex Sign&go",
+   "aliases": [
+    "Sign&go"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "iSAML",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "iWelcome",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LemonLDAP::NG",
+   "aliases": [
+    "LemonLDAP"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "OneGate",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Open Select",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Optimal IdM VIS Federation Services",
+   "aliases": [
+    "Optimal IdM",
+    "VIS Federation Services"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Oracle Identity Federation",
+   "aliases": [
+    "Oracle Identity Federation 11g"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Plurilock AI",
+   "aliases": [
+    "Plurilock"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PortalGuard",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "RSA Federated Identity",
+   "aliases": [
+    "RSA Federated Identity Manager"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SAASPASS",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Safewhere Identify",
+   "aliases": [
+    "Safewhere*Identify",
+    "Safewhere"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SATOSA",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SecureAuth",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SecureSSO",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SimpleSAMLphp",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Smartsignin",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SSO EasyConnect",
+   "aliases": [
+    "EasyConnect"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SSOGEN",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Symlabs Federated Identity Suite",
+   "aliases": [
+    "Symlabs"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Symplified",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Tivoli Federated Identity Manager",
+   "aliases": [
+    "IBM Tivoli Federated Identity Manager"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TrustBind",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TrustBuilder",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Trustelem",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "USP Secure Entry Server",
+   "aliases": [
+    "Secure Entry Server"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "OpenConext",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "eduTEAMs",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Feide",
+   "aliases": [
+    "Feide OpenIdP"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "samlidp.io",
+   "aliases": [
+    "samlidp"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SSOCircle",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "UnitedID",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Verizon Web Access Management",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MineID",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "NFDI AAI",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "INDIGO IAM",
+   "aliases": [
+    "WLCG IAM"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Higgins",
+   "aliases": [
+    "Higgins project"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Windows CardSpace",
+   "aliases": [
+    "CardSpace"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "StreetTalk",
+   "aliases": [
+    "Banyan StreetTalk",
+    "Banyan VINES"
+   ],
+   "judge": "heisenbug",
+   "pin": "bitflip"
+  },
+  {
+   "name": "Teleport",
+   "aliases": [
+    "Gravitational Teleport"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Australian Access Federation",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Arcot A-OK",
+   "aliases": [
+    "Acrot A-OK"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low"
+  }
+ ],
+ "_samename": {
+  "folded": {},
+  "joined": [],
+  "decisions": [
+   {
+    "a": "Active Directory",
+    "b": "Microsoft Entra ID",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Active Directory",
+    "b": "Microsoft account",
+    "score": 0.8,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Active Directory",
+    "b": "AD FS",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Active Directory",
+    "b": "Azure AD B2C",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Active Directory",
+    "b": "Apache Directory Server",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Active Directory",
+    "b": "NetIQ eDirectory",
+    "score": 0.84,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Active Directory",
+    "b": "Samba",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Active Directory",
+    "b": "CA Directory",
+    "score": 0.85,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Active Directory",
+    "b": "Æ-DIR",
+    "score": 0.18,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google Sign-In",
+    "b": "Google Cloud Identity",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Microsoft Entra ID",
+    "b": "Microsoft account",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Microsoft Entra ID",
+    "b": "Azure AD B2C",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Microsoft Entra ID",
+    "b": "NetIQ eDirectory",
+    "score": 0.51,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Microsoft Entra ID",
+    "b": "Samba",
+    "score": 0.75,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Microsoft Entra ID",
+    "b": "Æ-DIR",
+    "score": 0.11,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Microsoft account",
+    "b": "Microsoft Identity Manager",
+    "score": 0.89,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Sign in with Apple",
+    "b": "Apple Open Directory",
+    "score": 0.81,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Keycloak",
+    "b": "FreeIPA",
+    "score": 0.89,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Keycloak",
+    "b": "AWS IAM Identity Center",
+    "score": 0.71,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Keycloak",
+    "b": "SiteMinder",
+    "score": 0.68,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Ping Identity",
+    "b": "IBM Enterprise Identity Mapping",
+    "score": 0.66,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Ping Identity",
+    "b": "Fluig Identity",
+    "score": 0.18,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "FreeIPA",
+    "b": "Microsoft Identity Manager",
+    "score": 0.66,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "FreeIPA",
+    "b": "IBM Tivoli Identity Manager",
+    "score": 0.51,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "FreeIPA",
+    "b": "SAP NetWeaver Identity Management",
+    "score": 0.29,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "FreeIPA",
+    "b": "Oracle Identity Management",
+    "score": 0.33,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "FreeIPA",
+    "b": "Cloud Identity Manager",
+    "score": 0.18,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "FreeIPA",
+    "b": "VMware Workspace ONE Access",
+    "score": 0.45,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "FreeIPA",
+    "b": "RSA Federated Identity",
+    "score": 0.64,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "AD FS",
+    "b": "NetIQ eDirectory",
+    "score": 0.66,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "AD FS",
+    "b": "Æ-DIR",
+    "score": 0.2,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Azure AD B2C",
+    "b": "NetIQ eDirectory",
+    "score": 0.44,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Azure AD B2C",
+    "b": "Æ-DIR",
+    "score": 0.13,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Authentik",
+    "b": "Authentic2",
+    "score": 0.52,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "BoxyHQ",
+    "b": "Ory",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Ubuntu Single Sign On",
+    "b": "CoSign",
+    "score": 0.23,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Ubuntu Single Sign On",
+    "b": "AWS IAM Identity Center",
+    "score": 0.25,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Ubuntu Single Sign On",
+    "b": "SiteMinder",
+    "score": 0.26,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "389 Directory Server",
+    "b": "Apache Directory Server",
+    "score": 0.88,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "389 Directory Server",
+    "b": "Mandriva Directory Server",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "389 Directory Server",
+    "b": "Sun Java System Directory Server",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "389 Directory Server",
+    "b": "IBM Tivoli Directory Server",
+    "score": 0.82,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "389 Directory Server",
+    "b": "Æ-DIR",
+    "score": 0.21,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apache Directory Server",
+    "b": "Apple Open Directory",
+    "score": 0.76,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apache Directory Server",
+    "b": "Mandriva Directory Server",
+    "score": 0.87,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apache Directory Server",
+    "b": "NetIQ eDirectory",
+    "score": 0.76,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apache Directory Server",
+    "b": "Sun Java System Directory Server",
+    "score": 0.82,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apache Directory Server",
+    "b": "IBM Tivoli Directory Server",
+    "score": 0.83,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apache Directory Server",
+    "b": "CA Directory",
+    "score": 0.5,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apache Directory Server",
+    "b": "Æ-DIR",
+    "score": 0.18,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple Open Directory",
+    "b": "NetIQ eDirectory",
+    "score": 0.32,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple Open Directory",
+    "b": "CA Directory",
+    "score": 0.22,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple Open Directory",
+    "b": "Æ-DIR",
+    "score": 0.16,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Mandriva Directory Server",
+    "b": "Sun Java System Directory Server",
+    "score": 0.52,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Mandriva Directory Server",
+    "b": "IBM Tivoli Directory Server",
+    "score": 0.58,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Mandriva Directory Server",
+    "b": "Æ-DIR",
+    "score": 0.67,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "NetIQ eDirectory",
+    "b": "Sun Java System Directory Server",
+    "score": 0.58,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "NetIQ eDirectory",
+    "b": "Samba",
+    "score": 0.69,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "NetIQ eDirectory",
+    "b": "CA Directory",
+    "score": 0.62,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "NetIQ eDirectory",
+    "b": "DirX Directory",
+    "score": 0.79,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "NetIQ eDirectory",
+    "b": "Æ-DIR",
+    "score": 0.19,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "NetIQ eDirectory",
+    "b": "Nexor Directory",
+    "score": 0.2,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "OpenDJ",
+    "b": "OpenIDM",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "OpenDJ",
+    "b": "OpenDS",
+    "score": 1.45,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Oracle Internet Directory",
+    "b": "Oracle Unified Directory",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Oracle Internet Directory",
+    "b": "Æ-DIR",
+    "score": 0.24,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Sun Java System Directory Server",
+    "b": "IBM Tivoli Directory Server",
+    "score": 0.85,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Sun Java System Directory Server",
+    "b": "Æ-DIR",
+    "score": 0.17,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CoSign",
+    "b": "AWS IAM Identity Center",
+    "score": 0.25,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CoSign",
+    "b": "SiteMinder",
+    "score": 0.39,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "JOSSO",
+    "b": "SiteMinder",
+    "score": 0.61,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "OpenAM",
+    "b": "OpenIDM",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Microsoft Identity Manager",
+    "b": "IBM Tivoli Identity Manager",
+    "score": 0.72,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Microsoft Identity Manager",
+    "b": "Oracle Identity Management",
+    "score": 0.65,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Microsoft Identity Manager",
+    "b": "Cloud Identity Manager",
+    "score": 0.2,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Microsoft Identity Manager",
+    "b": "VMware Workspace ONE Access",
+    "score": 0.52,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "IBM Tivoli Access Manager",
+    "b": "IBM Tivoli Identity Manager",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "IBM Tivoli Access Manager",
+    "b": "BIG-IP Access Policy Manager",
+    "score": 0.57,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "IBM Tivoli Access Manager",
+    "b": "Tivoli Federated Identity Manager",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "IBM Tivoli Identity Manager",
+    "b": "Oracle Identity Management",
+    "score": 0.68,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "IBM Tivoli Identity Manager",
+    "b": "Cloud Identity Manager",
+    "score": 0.33,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "IBM Tivoli Identity Manager",
+    "b": "VMware Workspace ONE Access",
+    "score": 0.58,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "IBM Tivoli Identity Manager",
+    "b": "Tivoli Federated Identity Manager",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "OpenIDM",
+    "b": "OpenDS",
+    "score": 0.9,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SAP NetWeaver Identity Management",
+    "b": "Oracle Identity Management",
+    "score": 0.67,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Azure Access Control Service",
+    "b": "Distributed Access Control System",
+    "score": 1.09,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "AWS IAM",
+    "b": "AWS IAM Identity Center",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "AWS IAM",
+    "b": "Hitachi ID Identity and Access Management Suite",
+    "score": 0.65,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "AWS IAM",
+    "b": "INDIGO IAM",
+    "score": 0.61,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "AWS IAM Identity Center",
+    "b": "SiteMinder",
+    "score": 0.53,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "AWS IAM Identity Center",
+    "b": "adAS SSO",
+    "score": 0.46,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google Cloud Identity",
+    "b": "Cloud Identity Manager",
+    "score": 0.3,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google Cloud Identity",
+    "b": "Fluig Identity",
+    "score": 0.16,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Samba",
+    "b": "Æ-DIR",
+    "score": 0.3,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Oracle Unified Directory",
+    "b": "Æ-DIR",
+    "score": 0.19,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Oracle Identity Management",
+    "b": "Cloud Identity Manager",
+    "score": 0.19,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Oracle Identity Management",
+    "b": "VMware Workspace ONE Access",
+    "score": 0.51,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Oracle Identity Management",
+    "b": "Oracle Identity Federation",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Oracle Identity Management",
+    "b": "RSA Federated Identity",
+    "score": 0.72,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "IBM Tivoli Directory Server",
+    "b": "Æ-DIR",
+    "score": 0.14,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "RACF",
+    "b": "ACF2",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CA Directory",
+    "b": "DirX Directory",
+    "score": 1.09,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "CA Directory",
+    "b": "Æ-DIR",
+    "score": 0.7,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "DirX Directory",
+    "b": "Æ-DIR",
+    "score": 0.42,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "DirX Directory",
+    "b": "DirX Access",
+    "score": 1.29,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Æ-DIR",
+    "b": "Nexor Directory",
+    "score": 0.63,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Cloud Identity Manager",
+    "b": "VMware Workspace ONE Access",
+    "score": 0.38,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Cloud Identity Manager",
+    "b": "RSA Federated Identity",
+    "score": 0.47,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Cloud Federation Service",
+    "b": "Optimal IdM VIS Federation Services",
+    "score": 1.06,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Entrust GetAccess",
+    "b": "Entrust IdentityGuard",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "VMware Workspace ONE Access",
+    "b": "RSA Federated Identity",
+    "score": 0.72,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "RSA Federated Identity",
+    "b": "Symlabs Federated Identity Suite",
+    "score": 0.45,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "RSA Federated Identity",
+    "b": "Tivoli Federated Identity Manager",
+    "score": 0.76,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "TrustBind",
+    "b": "TrustBuilder",
+    "score": 0.46,
+    "vetted": null,
+    "same": false
+   }
+  ]
+ },
+ "_context": {
+  "identity-provider": [
+   "single sign-on",
+   "SSO",
+   "identity",
+   "authentication",
+   "directory",
+   "LDAP",
+   "SAML"
+  ]
+ }
+}

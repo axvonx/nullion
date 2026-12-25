@@ -1,0 +1,2678 @@
+{
+ "educational-software": [
+  {
+   "name": "The Oregon Trail",
+   "aliases": [
+    "Oregon Trail",
+    "Oregon Trail II",
+    "The Oregon Trail 3rd Edition",
+    "The Oregon Trail 4th Edition",
+    "The Oregon Trail 5th Edition"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Mavis Beacon Teaches Typing",
+   "aliases": [
+    "Mavis Beacon"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Scratch",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Khan Academy",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Carmen Sandiego",
+   "aliases": [
+    "Where in the World Is Carmen Sandiego?",
+    "Where in the U.S.A. Is Carmen Sandiego?",
+    "Where in Time Is Carmen Sandiego?",
+    "Where in Europe Is Carmen Sandiego?",
+    "Where in Space Is Carmen Sandiego?",
+    "Where in America's Past Is Carmen Sandiego?",
+    "Where in North Dakota Is Carmen Sandiego?",
+    "Where on Google Earth is Carmen Sandiego?",
+    "Carmen Sandiego Math Detective",
+    "Carmen Sandiego Word Detective",
+    "Carmen Sandiego's Great Chase Through Time"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Reader Rabbit",
+   "aliases": [
+    "Reader Rabbit's Interactive Reading Journey",
+    "Reader Rabbit Toddler",
+    "Reader Rabbit Kindergarten",
+    "Reader Rabbit 2",
+    "Reader Rabbit 3",
+    "Reader Rabbit: 1st Grade"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Math Blaster",
+   "aliases": [
+    "Math Blaster!",
+    "Math Blaster Episode I: In Search of Spot",
+    "Math Blaster Jr.",
+    "Math Blaster Mystery",
+    "Blaster Learning System",
+    "Math Blaster for 1st Grade"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Number Munchers",
+   "aliases": [
+    "Munchers"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "JumpStart",
+   "aliases": [
+    "JumpStart Kindergarten",
+    "JumpStart Preschool",
+    "JumpStart Toddlers",
+    "JumpStart Typing",
+    "JumpStart 1st Grade",
+    "JumpStart 2nd Grade",
+    "JumpStart 3D Virtual World"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Zoombinis",
+   "aliases": [
+    "Logical Journey of the Zoombinis",
+    "The Logical Journey of the Zoombinis"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Mario Teaches Typing",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Tux Typing",
+   "aliases": [
+    "TuxType"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Tux Math",
+   "aliases": [
+    "Tux, of Math Command"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "GCompris",
+   "aliases": [
+    "gcompris-qt"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "AlgoTutor",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Dr. Geo",
+   "aliases": [
+    "DrGeo",
+    "drgeo"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Dvorak7min",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "GNU Typist",
+   "aliases": [
+    "gtypist"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Artikulate",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Kalzium",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Kanagram",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "KBruch",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Kig",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "KLettres",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "KTouch",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Step",
+   "aliases": [
+    "KDE Step"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "12345 - Learn Counting",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Braincup",
+   "aliases": [
+    "Braincup - Brain Training"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Eidetic",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Ham Test",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MyKanji",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "RUTMath",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Rechenzwerge",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Reckoning Skills",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SanskritBasicsLetters",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Zahlenschatzjagd",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "brainjogging",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "gamine",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Keypunch",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "KHangMan",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "KTuberling",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ngrrram",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Oh My Git!",
+   "aliases": [
+    "oh-my-git"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "PySyCache",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "tukai",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Typespeed",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "AgentCubes",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "AgentSheets",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Alice",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Alpheios",
+   "aliases": [
+    "Alpheios Project"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "BASIC-256",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "BlueJ",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Catrobat",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CodeMonkey",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "DialogOS",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Etoys",
+   "aliases": [
+    "Squeak Etoys"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Greenfoot",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Kodu Game Lab",
+   "aliases": [
+    "Kodu"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Kojo",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mama",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MicroMUSE",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Microsoft Small Basic",
+   "aliases": [
+    "Small Basic"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "NetLogo",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Open English",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Open Roberta",
+   "aliases": [
+    "Open Roberta Lab"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "RAPTOR",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ScratchJr",
+   "aliases": [
+    "Scratch Junior"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Sense",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Snap!",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "StarLogo",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Thonny",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "ToonTalk",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TurtleStitch",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Tynker",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Visual Logic",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "3-D Body Adventure",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "3-D Dinosaur Adventure",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "A to Zap!",
+   "aliases": [
+    "A to Zap! Featuring the Sunbuddies"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "A.D.A.M. The Inside Story",
+   "aliases": [
+    "A.D.A.M.",
+    "A.D.A.M. Life's Greatest Mysteries"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Accelerated Reader",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Acme Animation Factory",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Adibou",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Africa Trail",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Agent USA",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Alpha Beam with Ernie",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Amazing Learning Games with Rayman",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "The Amazon Trail",
+   "aliases": [
+    "Amazon Trail",
+    "Amazon Trail II",
+    "Amazon Trail 3rd Edition"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Art Alive!",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Arthur's 1st Grade",
+   "aliases": [
+    "Arthur video games"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Bannercatch",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Barney Bear",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Barney's Hide & Seek Game",
+   "aliases": [
+    "Barney's Hide and Seek"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Basic Math",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Big Bird's Egg Catch",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Big Thinkers",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Blue's Clues",
+   "aliases": [
+    "Blue's 123 Time Activities",
+    "Blue's ABC Time Activities",
+    "Blue's Birthday Adventure",
+    "Blue's Clues Kindergarten",
+    "Blue's Treasure Hunt"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "BooClips",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Bop-A-Bet",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Bronkie the Bronchiasaurus",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Bug Adventure",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "BushBuck Charms, Viking Ships & Dodo Eggs",
+   "aliases": [
+    "BushBuck"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Captain Novolin",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Dr. Brain",
+   "aliases": [
+    "Castle of Dr. Brain",
+    "The Island of Dr. Brain",
+    "The Lost Mind of Dr. Brain",
+    "Dr. Brain: Action Reaction"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Cave of the Word Wizard",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Challenge of the Ancient Empires!",
+   "aliases": [
+    "Super Solvers: Challenge of the Ancient Empires"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Chess Mates",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Club 3DO: Station Invasion",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Color a Dinosaur",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Cosmic Family",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Create with Garfield",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Cyberchase",
+   "aliases": [
+    "Cyberchase: Carnival Chaos",
+    "Cyberchase: Castleblanca Quest"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Darby the Dragon",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Didi & Ditto",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DinoPark Tycoon",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Dinosaur Safari",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Disney Art Academy",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Disney Learning",
+   "aliases": [
+    "Disney Learning: Mickey Mouse",
+    "Disney Learning: Winnie the Pooh"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Disney's Activity Center",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Disney's Animated Storybook",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Ditidaht Kids",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Donald Duck's Playground",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Donald's Alphabet Chase",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Donkey Kong Jr. Math",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Dora the Explorer",
+   "aliases": [
+    "Dora the Explorer: Journey to the Purple Planet"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Dr. Seuss' Fix-Up the Mix-Up Puzzler",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Dread Dragon Droom",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Eagle Eye Mysteries",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Early Learning House",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Earthquake in Zipland",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "EcoQuest",
+   "aliases": [
+    "EcoQuest: The Search for Cetus",
+    "Lost Secret of the Rainforest"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Egypt Kids",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Europress Bookshelf",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FASTT Math",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Fizz & Martina",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Forever Growing Garden",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Fraction Fever",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Freedom!",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Fritz and Chesster",
+   "aliases": [
+    "Fritz & Chesster"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Fun School",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "GeoSafari",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Gertrude's Puzzles",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Gertrude's Secrets",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Get Water!",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Gizmos & Gadgets!",
+   "aliases": [
+    "Super Solvers: Gizmos & Gadgets"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Granny's Garden",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Gregory and the Hot Air Balloon",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Gus Goes to Cybertown",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "I Am a Teacher: Super Mario Sweater",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "I.M. Meen",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Imagination Express",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Injured Engine",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "James Discovers Math",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Bear in the Big Blue House",
+   "aliases": [
+    "Jim Henson's Bear in the Big Blue House"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Junior Field Trips",
+   "aliases": [
+    "Let's Explore the Airport"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Kahootz",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Keisan Game",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Kewala's Typing Adventure",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Kids on Site",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "KinderVentures",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sesame Street",
+   "aliases": [
+    "Kinect Sesame Street TV",
+    "Sesame Street: Elmo's Preschool",
+    "Sesame Street: Cookie's Counting Carnival",
+    "Sesame Street: Get Set to Learn!",
+    "Elmo's Preschool",
+    "The Adventures of Elmo in Grouchland",
+    "Cookie's Counting Carnival",
+    "Elmo's A-to-Zoo Adventure",
+    "Once Upon a Monster"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "L – A Mathemagical Adventure",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Learning Adventures!",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Learning with FuzzyWOMP",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Learning with Leeper",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Lemonade Stand",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Let's Talk About Me",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Living Books",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Madeline",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Magic Tales",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mango Plumo",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mario Is Missing!",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Mario's Early Years!",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Mario's Time Machine",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Math Mysteries",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Math Rabbit",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Math Rescue",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Math for the Real World",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MayaQuest: The Mystery Trail",
+   "aliases": [
+    "MayaQuest"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "McGee",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Meister Cody",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Menlo the Frog",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Metamorphabet",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mia's Math Adventure",
+   "aliases": [
+    "Mia's Big Adventure Collection",
+    "Mia's Language Adventure",
+    "Mia's Reading Adventure",
+    "Mia's Science Adventure",
+    "Mia's Adventures"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mickey's 123: The Big Surprise Party",
+   "aliases": [
+    "Mickey's 123"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mickey's Adventures in Numberland",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mickey's Safari in Letterland",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mickey's Space Adventure",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Midnight Rescue!",
+   "aliases": [
+    "Super Solvers: Midnight Rescue"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Mighty Math",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Miracle Piano Teaching System",
+   "aliases": [
+    "The Miracle Piano",
+    "Miracle Piano"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mission Control",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mission: T.H.I.N.K.",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mixed-Up Fairy Tales",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mixed-Up Mother Goose",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Moop and Dreadly in the Treasure on Bing Bong Island",
+   "aliases": [
+    "Moop and Dreadly"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mother Goose's Farm",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mr. Potato Head Saves Veggie Valley",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Muppet Kids",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Museum Madness",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "My First Alphabet",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mystery at the Museums",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Night Zookeeper",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Nimble Numbers Ned!",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Noddy and the Birthday Party",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Noddy's Magic Adventure",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Odell Lake",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Ollo in the Sunny Valley Fair",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Operation Neptune",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Orly's Draw-A-Story",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "OutNumbered!",
+   "aliases": [
+    "Super Solvers: OutNumbered!"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Ozzie",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Packy and Marlon",
+   "aliases": [
+    "Packy & Marlon"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Pepper's Adventures in Time",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Play with the Teletubbies",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Playnormous",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Playtoons",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Podd",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Popeye no Eigo Asobi",
+   "aliases": [
+    "Popeye English Play"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Pyramid: Challenge of the Pharaoh's Dream",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Quarky & Quaysoo's Turbo Science",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Quest Atlantis",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Quest for the Code",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Read, Write & Type",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Reading Blaster",
+   "aliases": [
+    "Reading Blaster 2000"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Ready to Read with Pooh",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Rex Ronan: Experimental Surgeon",
+   "aliases": [
+    "Rex Ronan"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Richard Scarry's Busytown",
+   "aliases": [
+    "Busytown"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Robot Odyssey",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Rocky's Boots",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Scetlander",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Science Seekers",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sid the Spellbinder!",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Skipper & Skeeto",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Slater & Charlie Go Camping",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SpaceKids",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Spellbound!",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Spellevator",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Spelling Jungle",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Spelunx",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Star Wars Episode I: The Gungan Frontier",
+   "aliases": [
+    "The Gungan Frontier"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Star Wars Math: Jabba's Game Galaxy",
+   "aliases": [
+    "Jabba's Game Galaxy"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Star Wars: DroidWorks",
+   "aliases": [
+    "DroidWorks"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Star Wars: Pit Droids",
+   "aliases": [
+    "Pit Droids"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Starflyers",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Stickybear",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Storybook Weaver",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Strategy Challenges Collection",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Swamp Gas Visits the United States of America",
+   "aliases": [
+    "Swamp Gas"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "The Adventures of Peter Rabbit & Benjamin Bunny",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "The American Girls Premiere",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "The ClueFinders",
+   "aliases": [
+    "ClueFinders",
+    "The ClueFinders Math Adventures",
+    "The ClueFinders 3rd Grade Adventures"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "The Crystal Rainforest",
+   "aliases": [
+    "Crystal Rainforest"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "The Kidstory Series",
+   "aliases": [
+    "Kidstory"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "The Magic School Bus",
+   "aliases": [
+    "Magic School Bus"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "The Playroom",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "The Search Series",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "The Secret Island of Dr. Quandary",
+   "aliases": [
+    "Dr. Quandary"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "The Spy's Adventures",
+   "aliases": [
+    "The Spy's Adventures in Europe",
+    "The Spy's Adventures in North America"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "The Treehouse",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "The Yukon Trail",
+   "aliases": [
+    "Yukon Trail"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Thinkin' Things",
+   "aliases": [
+    "Thinking Things"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Time Riders in American History",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Treasure Cove!",
+   "aliases": [
+    "Super Seekers: Treasure Cove"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Treasure Galaxy!",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Treasure MathStorm!",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Treasure Mountain!",
+   "aliases": [
+    "Super Seekers: Treasure Mountain"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Tuneland",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Undersea Adventure",
+   "aliases": [
+    "3-D Undersea Adventure"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "WWF Panda Junior",
+   "aliases": [
+    "Panda Junior"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Wally Bear and the NO! Gang",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Where's Waldo?: Exploring Geography",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Wiggins in Storyland",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Wishbone and the Amazing Odyssey",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Word Munchers",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Word Rescue",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Writer Rabbit",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Zaark and the Night Team",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Zoyon Patrol",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Zurk's Learning Safari",
+   "aliases": [
+    "Zurk's Rainforest Lab"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Duolingo",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Khan Academy",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Scratch",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "The Oregon Trail",
+   "aliases": [
+    "Oregon Trail",
+    "The Oregon Trail 3rd Edition",
+    "The Oregon Trail 4th Edition",
+    "The Oregon Trail 5th Edition"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Mavis Beacon Teaches Typing",
+   "aliases": [
+    "Mavis Beacon"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Carmen Sandiego",
+   "aliases": [
+    "Where in the World Is Carmen Sandiego?",
+    "Where in the USA Is Carmen Sandiego?",
+    "Where in Europe Is Carmen Sandiego?",
+    "Where in Time Is Carmen Sandiego?",
+    "Where in America's Past Is Carmen Sandiego?",
+    "Where in Space Is Carmen Sandiego?",
+    "Carmen Sandiego Adventures in Math",
+    "Carmen Sandiego Returns"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Reader Rabbit",
+   "aliases": [
+    "Reid Bunny",
+    "Fætter Kanin",
+    "Robbie Konijn",
+    "Jussi Jänö",
+    "Lapin Malin",
+    "Billi Banni",
+    "Labbe Langøre",
+    "Królik Bystrzak",
+    "Coelho Sabido",
+    "El Conejo Lector",
+    "Kalle Kunskap",
+    "Reader Rabbit 2",
+    "Reader Rabbit 3",
+    "Reader Rabbit and the Fabulous Word Factory",
+    "Reader Rabbit Toddler",
+    "Reader Rabbit Preschool",
+    "Reader Rabbit Kindergarten",
+    "Reader Rabbit's Interactive Reading Journey",
+    "Interactive Math Journey",
+    "Reader Rabbit Thinking Adventures"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Number Munchers",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Kid Pix",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Anki",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Quizlet",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Code.org",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Logo",
+   "aliases": [
+    "Atari Logo",
+    "FMSLogo",
+    "MSWLogo",
+    "UCBLogo"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Alice",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "JumpStart",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Zoombinis",
+   "aliases": [
+    "Zoombinis Logical Journey",
+    "The Logical Journey of the Zoombinis",
+    "Logical Journey of the Zoombinis",
+    "Zoombinis Mountain Rescue",
+    "Zoombinis Island Odyssey"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Mario Teaches Typing",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Memrise",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "SuperMemo",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Mnemosyne",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Synap",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Brainscape",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Cobocards",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Cram.com",
+   "aliases": [
+    "Cram"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Tinycards",
+   "aliases": [
+    "Duolingo Tinycards"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Fresh Memory",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "OpenCards",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Topgrade",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CodeCombat",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "CodeMonkey",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "CodinGame",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Codewars",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Code Hero",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Colobot",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Lightbot",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Game Builder Garage",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Catrobat",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "AgentCubes",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "AgentSheets",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Algoid",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "BlueJ",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Delta Drawing",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Design By Numbers",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "EarSketch",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Enchanting",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Etoys",
+   "aliases": [
+    "Squeak Etoys"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Flowgorithm",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Greenfoot",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Hackety Hack",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Hopscotch",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "JFLAP",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Karel",
+   "aliases": [
+    "Karel the Robot"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Kodu Game Lab",
+   "aliases": [
+    "Kodu"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Mama",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MicroWorlds",
+   "aliases": [
+    "MicroWorlds JR"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Microsoft Small Basic",
+   "aliases": [
+    "Small Basic"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "NetLogo",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Open Roberta",
+   "aliases": [
+    "Open Roberta Lab"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PSeInt",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Pencil Code",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "RUR-PLE",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Raptor",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Robot Odyssey",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Rocky's Boots",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ScratchJr",
+   "aliases": [
+    "Scratch Junior"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Sense",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Snap!",
+   "aliases": [
+    "Build Your Own Blocks"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Stagecast Creator",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "StarLogo",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ToonTalk",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TurtleStitch",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Tynker",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Visual Logic",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Actor-Lab",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Basic-256",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Kojo",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Thonny",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "MIT App Inventor",
+   "aliases": [
+    "App Inventor"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "RoboMind",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Swift Playgrounds",
+   "aliases": [
+    "Swift Playground"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Bodyworks Voyager",
+   "aliases": [
+    "Bodyworks Voyager - Mission in Anatomy",
+    "Bodyworks"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "GeoGebra",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Kalzium",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PhET Interactive Simulations",
+   "aliases": [
+    "PhET"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Bobo Explores Light",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "The ClueFinders",
+   "aliases": [
+    "ClueFinders",
+    "The ClueFinders 3rd Grade Adventures",
+    "The ClueFinders 4th Grade Adventures",
+    "The ClueFinders 5th Grade Adventures",
+    "The ClueFinders 6th Grade Adventures",
+    "The ClueFinders Math Adventures",
+    "The ClueFinders Reading Adventures",
+    "The ClueFinders Search and Solve Adventures"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Fun School",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "GCompris",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Kiwaka",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Museum Madness",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Ozzie series",
+   "aliases": [
+    "Ozzie"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Tux Paint",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Khanmigo",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "CrypTool",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Swamp Gas Visits the United States of America",
+   "aliases": [
+    "Swamp Gas"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SonoSim",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Lemonade Stand",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Odell Lake",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Spellevator",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Windfall: The Oil Crisis Game",
+   "aliases": [
+    "Windfall"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Word Munchers",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ABCmouse",
+   "aliases": [
+    "ABCmouse.com"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "DreamBox Learning",
+   "aliases": [
+    "DreamBox"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Mathletics",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Prodigy",
+   "aliases": [
+    "Prodigy Math",
+    "Prodigy Math Game"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Time4Learning",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Accelerated Math",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Algebrator",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Compu-Math: Fractions",
+   "aliases": [
+    "Compu-Math"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Desmos",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "DrGeo",
+   "aliases": [
+    "Dr. Geo"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "The Geometer's Sketchpad",
+   "aliases": [
+    "Geometer's Sketchpad"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Maths Pathway",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mathspace",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MathFacts in a Flash",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Zearn",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "DragonBox",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "FASTT Math",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FutureU",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Tux, of Math Command",
+   "aliases": [
+    "TuxMath",
+    "Tux Math"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "EarMaster",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Syntorial",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Yousician",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Socrates Jones: Pro Philosopher",
+   "aliases": [
+    "Socrates Jones"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "iCivics",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Accelerated Reader",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "AutoTutor",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Compu-Read",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Hooked on Phonics",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "MobyMax",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Newsela",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "READ 180",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Reading Eggs",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Betty's Brain",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Science Sleuths",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Ratatype",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Touch Typist Typing Tutor",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Tux Typing",
+   "aliases": [
+    "TuxType"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Typequick",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Math Rabbit",
+   "aliases": [
+    "Reader Rabbit Math"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Writer Rabbit",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "StarFlyers",
+   "aliases": [
+    "Royal Jewel Rescue",
+    "Alien Space Chase"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Super Seekers",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Treasure Mountain!",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Treasure MathStorm!",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Treasure Cove!",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Treasure Galaxy!",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Super Solvers",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Midnight Rescue!",
+   "aliases": [
+    "Super Solvers Reading"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "OutNumbered!",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Challenge of the Ancient Empires!",
+   "aliases": [
+    "Ancient Empires"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Spellbound!",
+   "aliases": [
+    "Leap Ahead! Spelling"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Gizmos & Gadgets!",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Mission: T.H.I.N.K.",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "The Yukon Trail",
+   "aliases": [
+    "Yukon Trail"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Africa Trail",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Amazon Trail",
+   "aliases": [
+    "Amazon Trail 3rd Edition",
+    "The Amazon Trail"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Explore Yellowstone",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SpongeBob SquarePants Typing",
+   "aliases": [
+    "SpongeBob Typing"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Operation Neptune",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Time Riders in American History",
+   "aliases": [
+    "Time Riders"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Math For The Real World",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Gertrude's Secrets",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Gertrude's Puzzles",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Think Quick!",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Logic Quest 3D",
+   "aliases": [
+    "Logic Quest"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Road Adventures USA",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Achieve!",
+   "aliases": [
+    "Achieve! Math & Science",
+    "Achieve! Phonics, Reading & Writing",
+    "Achieve! Writing & Language Arts"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Zoboomafoo Animal Alphabet",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Zoboomafoo Creature Quest",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Cyberchase: Carnival Chaos",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Cyberchase: Castleblanca Quest",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Liberty's Kids",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "All-Star Typing",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "The American Girls Premiere",
+   "aliases": [
+    "American Girls Premiere"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Read, Write & Type",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MetroGnomes' Music",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "The Children's Writing & Publishing Center",
+   "aliases": [
+    "The Writing Center",
+    "Student Writing Center"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Magic Spells",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Bumble Games",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Bumble Plot",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Moptown Hotel",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Moptown Parade",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Wordspinner",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Juggles' Butterfly",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Juggles' Rainbow",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Juggles' House",
+   "aliases": [],
+   "judge": "heisenbug"
+  }
+ ]
+}

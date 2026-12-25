@@ -1,0 +1,2012 @@
+[
+ {
+  "name": "Texture quality",
+  "aliases": [
+   "textures",
+   "texture detail",
+   "texture resolution"
+  ],
+  "sub_kind": "quality controls",
+  "depth": "common"
+ },
+ {
+  "name": "Shadow quality",
+  "aliases": [
+   "shadows",
+   "shadow detail",
+   "shadow resolution"
+  ],
+  "sub_kind": "quality controls",
+  "depth": "common"
+ },
+ {
+  "name": "Graphics preset",
+  "aliases": [
+   "graphics quality",
+   "quality preset",
+   "overall quality",
+   "presets"
+  ],
+  "sub_kind": "quality controls",
+  "depth": "common"
+ },
+ {
+  "name": "Draw distance",
+  "aliases": [
+   "view distance",
+   "render distance",
+   "viewing distance"
+  ],
+  "sub_kind": "quality controls",
+  "depth": "common"
+ },
+ {
+  "name": "Effects quality",
+  "aliases": [
+   "particle quality",
+   "visual effects quality",
+   "vfx quality",
+   "particles"
+  ],
+  "sub_kind": "quality controls",
+  "depth": "common"
+ },
+ {
+  "name": "Model detail",
+  "aliases": [
+   "model quality",
+   "object detail",
+   "geometry detail",
+   "character detail"
+  ],
+  "sub_kind": "quality controls",
+  "depth": "mid"
+ },
+ {
+  "name": "Foliage density",
+  "aliases": [
+   "foliage quality",
+   "vegetation quality",
+   "grass density",
+   "foliage detail"
+  ],
+  "sub_kind": "quality controls",
+  "depth": "mid"
+ },
+ {
+  "name": "Level of detail",
+  "aliases": [
+   "LOD",
+   "lod bias",
+   "lod distance",
+   "object lod"
+  ],
+  "sub_kind": "quality controls",
+  "depth": "mid"
+ },
+ {
+  "name": "Water quality",
+  "aliases": [
+   "water detail",
+   "water reflections",
+   "water effects"
+  ],
+  "sub_kind": "quality controls",
+  "depth": "mid"
+ },
+ {
+  "name": "Terrain quality",
+  "aliases": [
+   "terrain detail",
+   "landscape quality"
+  ],
+  "sub_kind": "quality controls",
+  "depth": "mid"
+ },
+ {
+  "name": "Reflection quality",
+  "aliases": [
+   "reflections",
+   "reflection detail"
+  ],
+  "sub_kind": "quality controls",
+  "depth": "mid"
+ },
+ {
+  "name": "Lighting quality",
+  "aliases": [
+   "light quality",
+   "lighting detail"
+  ],
+  "sub_kind": "quality controls",
+  "depth": "mid"
+ },
+ {
+  "name": "Volumetric fog",
+  "aliases": [
+   "volumetrics",
+   "volumetric lighting",
+   "volumetric quality",
+   "fog quality"
+  ],
+  "sub_kind": "quality controls",
+  "depth": "mid"
+ },
+ {
+  "name": "Cloud quality",
+  "aliases": [
+   "clouds",
+   "volumetric clouds"
+  ],
+  "sub_kind": "quality controls",
+  "depth": "mid"
+ },
+ {
+  "name": "Texture streaming",
+  "aliases": [
+   "streaming budget",
+   "texture pool size",
+   "texture streaming budget"
+  ],
+  "sub_kind": "quality controls",
+  "depth": "deep"
+ },
+ {
+  "name": "Shadow cascade count",
+  "aliases": [
+   "cascaded shadows",
+   "shadow cascades",
+   "cascade count"
+  ],
+  "sub_kind": "quality controls",
+  "depth": "deep"
+ },
+ {
+  "name": "Shadow distance",
+  "aliases": [
+   "shadow draw distance",
+   "shadow range"
+  ],
+  "sub_kind": "quality controls",
+  "depth": "mid"
+ },
+ {
+  "name": "Decal quality",
+  "aliases": [
+   "decals",
+   "decal distance"
+  ],
+  "sub_kind": "quality controls",
+  "depth": "deep"
+ },
+ {
+  "name": "Crowd density",
+  "aliases": [
+   "npc density",
+   "population density",
+   "crowd quality"
+  ],
+  "sub_kind": "quality controls",
+  "depth": "deep"
+ },
+ {
+  "name": "Virtual texture",
+  "aliases": [
+   "virtual texturing",
+   "megatexture"
+  ],
+  "sub_kind": "quality controls",
+  "depth": "deep"
+ },
+ {
+  "name": "Nanite",
+  "aliases": [
+   "virtualized geometry",
+   "nanite geometry"
+  ],
+  "sub_kind": "quality controls",
+  "depth": "deep"
+ },
+ {
+  "name": "Hair quality",
+  "aliases": [
+   "hair detail",
+   "hair rendering",
+   "hairworks",
+   "nvidia hairworks"
+  ],
+  "sub_kind": "quality controls",
+  "depth": "deep"
+ },
+ {
+  "name": "Cloth simulation quality",
+  "aliases": [
+   "cloth physics",
+   "cloth quality",
+   "clothing simulation"
+  ],
+  "sub_kind": "quality controls",
+  "depth": "deep"
+ },
+ {
+  "name": "Skin shading quality",
+  "aliases": [
+   "skin quality",
+   "skin detail"
+  ],
+  "sub_kind": "quality controls",
+  "depth": "deep"
+ },
+ {
+  "name": "Mesh quality",
+  "aliases": [
+   "mesh detail",
+   "mesh lod"
+  ],
+  "sub_kind": "quality controls",
+  "depth": "deep"
+ },
+ {
+  "name": "Shader quality",
+  "aliases": [
+   "shader detail",
+   "shading quality",
+   "shaders"
+  ],
+  "sub_kind": "quality controls",
+  "depth": "mid"
+ },
+ {
+  "name": "Post-processing quality",
+  "aliases": [
+   "post processing",
+   "postprocess quality",
+   "post-process"
+  ],
+  "sub_kind": "quality controls",
+  "depth": "common"
+ },
+ {
+  "name": "Anti-aliasing",
+  "aliases": [
+   "AA",
+   "antialiasing",
+   "anti aliasing",
+   "aliasing"
+  ],
+  "sub_kind": "anti-aliasing and filtering",
+  "depth": "common"
+ },
+ {
+  "name": "Anisotropic filtering",
+  "aliases": [
+   "AF",
+   "anisotropic",
+   "texture filtering",
+   "aniso"
+  ],
+  "sub_kind": "anti-aliasing and filtering",
+  "depth": "common"
+ },
+ {
+  "name": "FXAA",
+  "aliases": [
+   "fast approximate anti-aliasing",
+   "fast approximate antialiasing"
+  ],
+  "sub_kind": "anti-aliasing and filtering",
+  "depth": "common"
+ },
+ {
+  "name": "MSAA",
+  "aliases": [
+   "multisample anti-aliasing",
+   "multisampling",
+   "multi-sample anti-aliasing"
+  ],
+  "sub_kind": "anti-aliasing and filtering",
+  "depth": "common"
+ },
+ {
+  "name": "TAA",
+  "aliases": [
+   "temporal anti-aliasing",
+   "temporal antialiasing",
+   "temporal aa"
+  ],
+  "sub_kind": "anti-aliasing and filtering",
+  "depth": "common"
+ },
+ {
+  "name": "SMAA",
+  "aliases": [
+   "subpixel morphological anti-aliasing",
+   "enhanced subpixel morphological antialiasing"
+  ],
+  "sub_kind": "anti-aliasing and filtering",
+  "depth": "common"
+ },
+ {
+  "name": "SSAA",
+  "aliases": [
+   "supersampling",
+   "supersample anti-aliasing",
+   "super sampling",
+   "supersampling anti-aliasing"
+  ],
+  "sub_kind": "anti-aliasing and filtering",
+  "depth": "mid"
+ },
+ {
+  "name": "Trilinear filtering",
+  "aliases": [
+   "trilinear",
+   "bilinear filtering",
+   "bilinear"
+  ],
+  "sub_kind": "anti-aliasing and filtering",
+  "depth": "mid"
+ },
+ {
+  "name": "CSAA",
+  "aliases": [
+   "coverage sampling anti-aliasing",
+   "coverage sample anti-aliasing"
+  ],
+  "sub_kind": "anti-aliasing and filtering",
+  "depth": "deep"
+ },
+ {
+  "name": "TXAA",
+  "aliases": [
+   "temporal anti-aliasing nvidia",
+   "nvidia txaa"
+  ],
+  "sub_kind": "anti-aliasing and filtering",
+  "depth": "mid"
+ },
+ {
+  "name": "DLAA",
+  "aliases": [
+   "deep learning anti-aliasing"
+  ],
+  "sub_kind": "anti-aliasing and filtering",
+  "depth": "mid"
+ },
+ {
+  "name": "MLAA",
+  "aliases": [
+   "morphological anti-aliasing",
+   "morphological antialiasing"
+  ],
+  "sub_kind": "anti-aliasing and filtering",
+  "depth": "mid"
+ },
+ {
+  "name": "CMAA",
+  "aliases": [
+   "conservative morphological anti-aliasing",
+   "conservative morphological aa"
+  ],
+  "sub_kind": "anti-aliasing and filtering",
+  "depth": "deep"
+ },
+ {
+  "name": "EQAA",
+  "aliases": [
+   "enhanced quality anti-aliasing"
+  ],
+  "sub_kind": "anti-aliasing and filtering",
+  "depth": "deep"
+ },
+ {
+  "name": "Alpha to coverage",
+  "aliases": [
+   "alpha-to-coverage",
+   "transparency anti-aliasing",
+   "transparency aa"
+  ],
+  "sub_kind": "anti-aliasing and filtering",
+  "depth": "deep"
+ },
+ {
+  "name": "Gamma correct anti-aliasing",
+  "aliases": [
+   "gamma-correct aa",
+   "gamma correct aa"
+  ],
+  "sub_kind": "anti-aliasing and filtering",
+  "depth": "deep"
+ },
+ {
+  "name": "Texture filtering quality",
+  "aliases": [
+   "filtering quality",
+   "texture filter"
+  ],
+  "sub_kind": "anti-aliasing and filtering",
+  "depth": "mid"
+ },
+ {
+  "name": "Sharpening",
+  "aliases": [
+   "sharpen",
+   "image sharpening",
+   "sharpness",
+   "contrast adaptive sharpening",
+   "CAS"
+  ],
+  "sub_kind": "anti-aliasing and filtering",
+  "depth": "common"
+ },
+ {
+  "name": "FidelityFX CAS",
+  "aliases": [
+   "fidelityfx contrast adaptive sharpening",
+   "amd cas"
+  ],
+  "sub_kind": "anti-aliasing and filtering",
+  "depth": "deep"
+ },
+ {
+  "name": "Nvidia Image Scaling",
+  "aliases": [
+   "NIS",
+   "nvidia image sharpening"
+  ],
+  "sub_kind": "anti-aliasing and filtering",
+  "depth": "deep"
+ },
+ {
+  "name": "Mipmap bias",
+  "aliases": [
+   "mip bias",
+   "mipmap lod bias",
+   "mip lod bias",
+   "texture lod bias"
+  ],
+  "sub_kind": "anti-aliasing and filtering",
+  "depth": "deep"
+ },
+ {
+  "name": "Temporal anti-aliasing upsampling",
+  "aliases": [
+   "TAAU",
+   "taa upsample",
+   "temporal aa upscaling"
+  ],
+  "sub_kind": "anti-aliasing and filtering",
+  "depth": "deep"
+ },
+ {
+  "name": "SMAA T2x",
+  "aliases": [
+   "smaa temporal",
+   "smaa 2tx",
+   "t2x smaa"
+  ],
+  "sub_kind": "anti-aliasing and filtering",
+  "depth": "deep"
+ },
+ {
+  "name": "Edge smoothing",
+  "aliases": [
+   "smooth edges",
+   "edge anti-aliasing"
+  ],
+  "sub_kind": "anti-aliasing and filtering",
+  "depth": "mid"
+ },
+ {
+  "name": "Ray tracing",
+  "aliases": [
+   "raytracing",
+   "RT",
+   "rtx",
+   "hardware ray tracing",
+   "ray-tracing"
+  ],
+  "sub_kind": "lighting and shading techniques",
+  "depth": "common"
+ },
+ {
+  "name": "Ambient occlusion",
+  "aliases": [
+   "AO",
+   "ambient occlusion quality"
+  ],
+  "sub_kind": "lighting and shading techniques",
+  "depth": "common"
+ },
+ {
+  "name": "SSAO",
+  "aliases": [
+   "screen space ambient occlusion",
+   "screen-space ambient occlusion"
+  ],
+  "sub_kind": "lighting and shading techniques",
+  "depth": "common"
+ },
+ {
+  "name": "HBAO+",
+  "aliases": [
+   "HBAO",
+   "horizon based ambient occlusion",
+   "horizon-based ambient occlusion"
+  ],
+  "sub_kind": "lighting and shading techniques",
+  "depth": "mid"
+ },
+ {
+  "name": "Path tracing",
+  "aliases": [
+   "pathtracing",
+   "full ray tracing",
+   "ray tracing overdrive"
+  ],
+  "sub_kind": "lighting and shading techniques",
+  "depth": "common"
+ },
+ {
+  "name": "Global illumination",
+  "aliases": [
+   "GI",
+   "dynamic global illumination",
+   "indirect lighting"
+  ],
+  "sub_kind": "lighting and shading techniques",
+  "depth": "common"
+ },
+ {
+  "name": "Screen space reflections",
+  "aliases": [
+   "SSR",
+   "screen-space reflections"
+  ],
+  "sub_kind": "lighting and shading techniques",
+  "depth": "mid"
+ },
+ {
+  "name": "Tessellation",
+  "aliases": [
+   "tesselation",
+   "hardware tessellation"
+  ],
+  "sub_kind": "lighting and shading techniques",
+  "depth": "mid"
+ },
+ {
+  "name": "Subsurface scattering",
+  "aliases": [
+   "SSS",
+   "sub surface scattering"
+  ],
+  "sub_kind": "lighting and shading techniques",
+  "depth": "deep"
+ },
+ {
+  "name": "Parallax occlusion mapping",
+  "aliases": [
+   "POM",
+   "parallax mapping",
+   "parallax occlusion"
+  ],
+  "sub_kind": "lighting and shading techniques",
+  "depth": "deep"
+ },
+ {
+  "name": "Ray traced shadows",
+  "aliases": [
+   "rt shadows",
+   "raytraced shadows",
+   "ray tracing shadows"
+  ],
+  "sub_kind": "lighting and shading techniques",
+  "depth": "mid"
+ },
+ {
+  "name": "Ray traced reflections",
+  "aliases": [
+   "rt reflections",
+   "raytraced reflections",
+   "ray tracing reflections"
+  ],
+  "sub_kind": "lighting and shading techniques",
+  "depth": "mid"
+ },
+ {
+  "name": "Ray traced global illumination",
+  "aliases": [
+   "RTGI",
+   "rt global illumination",
+   "ray tracing gi"
+  ],
+  "sub_kind": "lighting and shading techniques",
+  "depth": "mid"
+ },
+ {
+  "name": "Ray traced ambient occlusion",
+  "aliases": [
+   "RTAO",
+   "rt ambient occlusion"
+  ],
+  "sub_kind": "lighting and shading techniques",
+  "depth": "deep"
+ },
+ {
+  "name": "VXGI",
+  "aliases": [
+   "voxel global illumination",
+   "voxel cone tracing gi",
+   "nvidia vxgi"
+  ],
+  "sub_kind": "lighting and shading techniques",
+  "depth": "deep"
+ },
+ {
+  "name": "GTAO",
+  "aliases": [
+   "ground truth ambient occlusion",
+   "ground-truth ambient occlusion"
+  ],
+  "sub_kind": "lighting and shading techniques",
+  "depth": "deep"
+ },
+ {
+  "name": "VXAO",
+  "aliases": [
+   "voxel ambient occlusion",
+   "nvidia vxao"
+  ],
+  "sub_kind": "lighting and shading techniques",
+  "depth": "deep"
+ },
+ {
+  "name": "PCSS",
+  "aliases": [
+   "percentage closer soft shadows",
+   "soft shadows pcss"
+  ],
+  "sub_kind": "lighting and shading techniques",
+  "depth": "deep"
+ },
+ {
+  "name": "Contact hardening shadows",
+  "aliases": [
+   "CHS",
+   "contact hardening soft shadows"
+  ],
+  "sub_kind": "lighting and shading techniques",
+  "depth": "deep"
+ },
+ {
+  "name": "Soft shadows",
+  "aliases": [
+   "shadow softness",
+   "shadow softening",
+   "shadow blur"
+  ],
+  "sub_kind": "lighting and shading techniques",
+  "depth": "mid"
+ },
+ {
+  "name": "Variable rate shading",
+  "aliases": [
+   "VRS",
+   "variable-rate shading"
+  ],
+  "sub_kind": "lighting and shading techniques",
+  "depth": "deep"
+ },
+ {
+  "name": "Lumen",
+  "aliases": [
+   "unreal lumen",
+   "lumen gi",
+   "lumen global illumination"
+  ],
+  "sub_kind": "lighting and shading techniques",
+  "depth": "deep"
+ },
+ {
+  "name": "Displacement mapping",
+  "aliases": [
+   "displacement",
+   "tessellated displacement"
+  ],
+  "sub_kind": "lighting and shading techniques",
+  "depth": "deep"
+ },
+ {
+  "name": "Planar reflections",
+  "aliases": [
+   "planar reflection",
+   "mirror reflections"
+  ],
+  "sub_kind": "lighting and shading techniques",
+  "depth": "deep"
+ },
+ {
+  "name": "Cube map reflections",
+  "aliases": [
+   "cubemap reflections",
+   "cubemaps",
+   "reflection probes"
+  ],
+  "sub_kind": "lighting and shading techniques",
+  "depth": "deep"
+ },
+ {
+  "name": "Screen space shadows",
+  "aliases": [
+   "SSS shadows",
+   "contact shadows",
+   "screen-space shadows"
+  ],
+  "sub_kind": "lighting and shading techniques",
+  "depth": "deep"
+ },
+ {
+  "name": "Screen space global illumination",
+  "aliases": [
+   "SSGI",
+   "screen-space global illumination"
+  ],
+  "sub_kind": "lighting and shading techniques",
+  "depth": "deep"
+ },
+ {
+  "name": "Ray reconstruction",
+  "aliases": [
+   "DLSS ray reconstruction",
+   "dlss rr"
+  ],
+  "sub_kind": "lighting and shading techniques",
+  "depth": "mid"
+ },
+ {
+  "name": "Dynamic lighting",
+  "aliases": [
+   "dynamic lights",
+   "real-time lighting",
+   "realtime lighting"
+  ],
+  "sub_kind": "lighting and shading techniques",
+  "depth": "mid"
+ },
+ {
+  "name": "Normal mapping",
+  "aliases": [
+   "bump mapping",
+   "normal maps"
+  ],
+  "sub_kind": "lighting and shading techniques",
+  "depth": "deep"
+ },
+ {
+  "name": "Specular highlights",
+  "aliases": [
+   "specular",
+   "specular lighting"
+  ],
+  "sub_kind": "lighting and shading techniques",
+  "depth": "deep"
+ },
+ {
+  "name": "Physically based rendering",
+  "aliases": [
+   "PBR",
+   "pbr materials"
+  ],
+  "sub_kind": "lighting and shading techniques",
+  "depth": "deep"
+ },
+ {
+  "name": "Shader model",
+  "aliases": [
+   "shader version",
+   "shader model 3.0",
+   "shader model 5"
+  ],
+  "sub_kind": "lighting and shading techniques",
+  "depth": "deep"
+ },
+ {
+  "name": "God rays",
+  "aliases": [
+   "light shafts",
+   "crepuscular rays",
+   "volumetric light shafts",
+   "volumetric god rays"
+  ],
+  "sub_kind": "lighting and shading techniques",
+  "depth": "mid"
+ },
+ {
+  "name": "Ambient light",
+  "aliases": [
+   "ambient lighting",
+   "ambient illumination"
+  ],
+  "sub_kind": "lighting and shading techniques",
+  "depth": "deep"
+ },
+ {
+  "name": "Caustics",
+  "aliases": [
+   "water caustics",
+   "light caustics"
+  ],
+  "sub_kind": "lighting and shading techniques",
+  "depth": "deep"
+ },
+ {
+  "name": "Motion blur",
+  "aliases": [
+   "blur",
+   "motion blurring",
+   "camera motion blur",
+   "object motion blur"
+  ],
+  "sub_kind": "post-processing and camera effects",
+  "depth": "common"
+ },
+ {
+  "name": "Bloom",
+  "aliases": [
+   "bloom effect",
+   "bloom lighting",
+   "hdr bloom"
+  ],
+  "sub_kind": "post-processing and camera effects",
+  "depth": "common"
+ },
+ {
+  "name": "Depth of field",
+  "aliases": [
+   "DoF",
+   "dof blur",
+   "depth-of-field"
+  ],
+  "sub_kind": "post-processing and camera effects",
+  "depth": "common"
+ },
+ {
+  "name": "Film grain",
+  "aliases": [
+   "grain",
+   "noise",
+   "film noise"
+  ],
+  "sub_kind": "post-processing and camera effects",
+  "depth": "common"
+ },
+ {
+  "name": "Chromatic aberration",
+  "aliases": [
+   "CA",
+   "chromatic",
+   "color fringing",
+   "colour fringing"
+  ],
+  "sub_kind": "post-processing and camera effects",
+  "depth": "common"
+ },
+ {
+  "name": "Lens flare",
+  "aliases": [
+   "flare",
+   "lens flares",
+   "lensflare"
+  ],
+  "sub_kind": "post-processing and camera effects",
+  "depth": "common"
+ },
+ {
+  "name": "Vignette",
+  "aliases": [
+   "vignetting",
+   "screen vignette"
+  ],
+  "sub_kind": "post-processing and camera effects",
+  "depth": "common"
+ },
+ {
+  "name": "Camera shake",
+  "aliases": [
+   "screen shake",
+   "head bob",
+   "view bobbing",
+   "headbob"
+  ],
+  "sub_kind": "post-processing and camera effects",
+  "depth": "mid"
+ },
+ {
+  "name": "Color grading",
+  "aliases": [
+   "colour grading",
+   "color correction",
+   "colour correction",
+   "color grade"
+  ],
+  "sub_kind": "post-processing and camera effects",
+  "depth": "mid"
+ },
+ {
+  "name": "Color blind mode",
+  "aliases": [
+   "colorblind mode",
+   "colour blind mode",
+   "colorblind filter",
+   "color blindness",
+   "colorblind"
+  ],
+  "sub_kind": "post-processing and camera effects",
+  "depth": "mid"
+ },
+ {
+  "name": "Tone mapping",
+  "aliases": [
+   "tonemapping",
+   "tone-mapping",
+   "tonemap"
+  ],
+  "sub_kind": "post-processing and camera effects",
+  "depth": "mid"
+ },
+ {
+  "name": "Auto exposure",
+  "aliases": [
+   "eye adaptation",
+   "exposure",
+   "automatic exposure"
+  ],
+  "sub_kind": "post-processing and camera effects",
+  "depth": "mid"
+ },
+ {
+  "name": "Sun shafts",
+  "aliases": [
+   "sunshafts",
+   "sun rays",
+   "sunbeams"
+  ],
+  "sub_kind": "post-processing and camera effects",
+  "depth": "mid"
+ },
+ {
+  "name": "Lens distortion",
+  "aliases": [
+   "barrel distortion",
+   "fisheye effect",
+   "lens warp"
+  ],
+  "sub_kind": "post-processing and camera effects",
+  "depth": "deep"
+ },
+ {
+  "name": "Scanlines",
+  "aliases": [
+   "crt filter",
+   "scanline filter",
+   "crt effect"
+  ],
+  "sub_kind": "post-processing and camera effects",
+  "depth": "deep"
+ },
+ {
+  "name": "Screen space lens flare",
+  "aliases": [
+   "ss lens flare",
+   "ghosting flares"
+  ],
+  "sub_kind": "post-processing and camera effects",
+  "depth": "deep"
+ },
+ {
+  "name": "Cinematic bars",
+  "aliases": [
+   "letterbox",
+   "letterboxing",
+   "black bars"
+  ],
+  "sub_kind": "post-processing and camera effects",
+  "depth": "deep"
+ },
+ {
+  "name": "Bokeh",
+  "aliases": [
+   "bokeh depth of field",
+   "bokeh dof",
+   "bokeh blur"
+  ],
+  "sub_kind": "post-processing and camera effects",
+  "depth": "mid"
+ },
+ {
+  "name": "Per-object motion blur",
+  "aliases": [
+   "object blur",
+   "per object motion blur",
+   "object-based motion blur"
+  ],
+  "sub_kind": "post-processing and camera effects",
+  "depth": "deep"
+ },
+ {
+  "name": "Radial blur",
+  "aliases": [
+   "radial motion blur",
+   "zoom blur"
+  ],
+  "sub_kind": "post-processing and camera effects",
+  "depth": "deep"
+ },
+ {
+  "name": "Sepia",
+  "aliases": [
+   "sepia filter",
+   "sepia tone"
+  ],
+  "sub_kind": "post-processing and camera effects",
+  "depth": "deep"
+ },
+ {
+  "name": "Screen distortion",
+  "aliases": [
+   "heat haze",
+   "heat distortion",
+   "refraction distortion"
+  ],
+  "sub_kind": "post-processing and camera effects",
+  "depth": "deep"
+ },
+ {
+  "name": "Rain effects",
+  "aliases": [
+   "weather effects",
+   "rain on screen",
+   "rain drops",
+   "raindrops on lens"
+  ],
+  "sub_kind": "post-processing and camera effects",
+  "depth": "deep"
+ },
+ {
+  "name": "Blood effects",
+  "aliases": [
+   "gore",
+   "gore level",
+   "blood and gore",
+   "blood splatter"
+  ],
+  "sub_kind": "post-processing and camera effects",
+  "depth": "deep"
+ },
+ {
+  "name": "Dithering",
+  "aliases": [
+   "dither",
+   "color dithering"
+  ],
+  "sub_kind": "post-processing and camera effects",
+  "depth": "deep"
+ },
+ {
+  "name": "Color saturation",
+  "aliases": [
+   "saturation",
+   "colour saturation",
+   "vibrance"
+  ],
+  "sub_kind": "post-processing and camera effects",
+  "depth": "mid"
+ },
+ {
+  "name": "Sharpness",
+  "aliases": [
+   "sharpen filter",
+   "image sharpness"
+  ],
+  "sub_kind": "post-processing and camera effects",
+  "depth": "mid"
+ },
+ {
+  "name": "Screen space subsurface",
+  "aliases": [
+   "ss subsurface",
+   "sss blur"
+  ],
+  "sub_kind": "post-processing and camera effects",
+  "depth": "deep"
+ },
+ {
+  "name": "Pixelation filter",
+  "aliases": [
+   "pixelate",
+   "pixel filter",
+   "retro filter"
+  ],
+  "sub_kind": "post-processing and camera effects",
+  "depth": "deep"
+ },
+ {
+  "name": "DLSS",
+  "aliases": [
+   "deep learning super sampling",
+   "nvidia dlss",
+   "dlss 3",
+   "dlss 4",
+   "dlss 2"
+  ],
+  "sub_kind": "upscaling and frame generation",
+  "depth": "common"
+ },
+ {
+  "name": "FSR",
+  "aliases": [
+   "fidelityfx super resolution",
+   "amd fsr",
+   "fsr 2",
+   "fsr 3",
+   "fsr3",
+   "fsr4",
+   "fsr 4"
+  ],
+  "sub_kind": "upscaling and frame generation",
+  "depth": "common"
+ },
+ {
+  "name": "Render scale",
+  "aliases": [
+   "resolution scale",
+   "rendering scale",
+   "render resolution",
+   "resolution scaling",
+   "3d resolution"
+  ],
+  "sub_kind": "upscaling and frame generation",
+  "depth": "common"
+ },
+ {
+  "name": "Frame generation",
+  "aliases": [
+   "frame gen",
+   "dlss frame generation",
+   "fg",
+   "dlss 3 frame generation",
+   "fsr frame generation"
+  ],
+  "sub_kind": "upscaling and frame generation",
+  "depth": "common"
+ },
+ {
+  "name": "XeSS",
+  "aliases": [
+   "xe super sampling",
+   "intel xess",
+   "intel xe super sampling"
+  ],
+  "sub_kind": "upscaling and frame generation",
+  "depth": "common"
+ },
+ {
+  "name": "Dynamic resolution scaling",
+  "aliases": [
+   "DRS",
+   "dynamic resolution",
+   "dynamic res"
+  ],
+  "sub_kind": "upscaling and frame generation",
+  "depth": "common"
+ },
+ {
+  "name": "Upscaling",
+  "aliases": [
+   "upscaler",
+   "image upscaling",
+   "upscale",
+   "super resolution",
+   "upscaling method"
+  ],
+  "sub_kind": "upscaling and frame generation",
+  "depth": "common"
+ },
+ {
+  "name": "TSR",
+  "aliases": [
+   "temporal super resolution",
+   "unreal temporal super resolution"
+  ],
+  "sub_kind": "upscaling and frame generation",
+  "depth": "mid"
+ },
+ {
+  "name": "Multi frame generation",
+  "aliases": [
+   "MFG",
+   "dlss multi frame generation",
+   "multi-frame generation"
+  ],
+  "sub_kind": "upscaling and frame generation",
+  "depth": "mid"
+ },
+ {
+  "name": "Fluid motion frames",
+  "aliases": [
+   "AFMF",
+   "AMD fluid motion frames",
+   "afmf 2"
+  ],
+  "sub_kind": "upscaling and frame generation",
+  "depth": "deep"
+ },
+ {
+  "name": "MetalFX",
+  "aliases": [
+   "metalfx upscaling",
+   "apple metalfx",
+   "metal fx"
+  ],
+  "sub_kind": "upscaling and frame generation",
+  "depth": "deep"
+ },
+ {
+  "name": "PSSR",
+  "aliases": [
+   "playstation spectral super resolution"
+  ],
+  "sub_kind": "upscaling and frame generation",
+  "depth": "deep"
+ },
+ {
+  "name": "Spatial upscaling",
+  "aliases": [
+   "spatial upscaler",
+   "fsr 1",
+   "fidelityfx spatial upscaling"
+  ],
+  "sub_kind": "upscaling and frame generation",
+  "depth": "deep"
+ },
+ {
+  "name": "Temporal upscaling",
+  "aliases": [
+   "temporal upsampling",
+   "temporal upscaler"
+  ],
+  "sub_kind": "upscaling and frame generation",
+  "depth": "mid"
+ },
+ {
+  "name": "Checkerboard rendering",
+  "aliases": [
+   "checkerboarding",
+   "checkerboard",
+   "checker board rendering"
+  ],
+  "sub_kind": "upscaling and frame generation",
+  "depth": "deep"
+ },
+ {
+  "name": "DLSS Super Resolution",
+  "aliases": [
+   "dlss sr",
+   "dlss super res"
+  ],
+  "sub_kind": "upscaling and frame generation",
+  "depth": "mid"
+ },
+ {
+  "name": "DLSS Quality mode",
+  "aliases": [
+   "dlss quality",
+   "dlss balanced",
+   "dlss performance",
+   "dlss ultra performance"
+  ],
+  "sub_kind": "upscaling and frame generation",
+  "depth": "mid"
+ },
+ {
+  "name": "Upscaling sharpness",
+  "aliases": [
+   "upscale sharpness",
+   "upscaler sharpening",
+   "fsr sharpness",
+   "dlss sharpening"
+  ],
+  "sub_kind": "upscaling and frame generation",
+  "depth": "deep"
+ },
+ {
+  "name": "Dynamic resolution target fps",
+  "aliases": [
+   "target frame rate drs",
+   "drs target",
+   "dynamic resolution target"
+  ],
+  "sub_kind": "upscaling and frame generation",
+  "depth": "deep"
+ },
+ {
+  "name": "Resolution upscaling method",
+  "aliases": [
+   "upscale method",
+   "scaling filter",
+   "scaling mode",
+   "scaler"
+  ],
+  "sub_kind": "upscaling and frame generation",
+  "depth": "mid"
+ },
+ {
+  "name": "Lossless Scaling",
+  "aliases": [
+   "lossless scaling frame gen",
+   "lsfg"
+  ],
+  "sub_kind": "upscaling and frame generation",
+  "depth": "deep"
+ },
+ {
+  "name": "Intel Xe Frame Generation",
+  "aliases": [
+   "xefg",
+   "xess frame generation",
+   "xess fg"
+  ],
+  "sub_kind": "upscaling and frame generation",
+  "depth": "deep"
+ },
+ {
+  "name": "DLSS Ray Reconstruction",
+  "aliases": [
+   "dlss ray recon"
+  ],
+  "sub_kind": "upscaling and frame generation",
+  "depth": "deep"
+ },
+ {
+  "name": "FSR Frame Generation",
+  "aliases": [
+   "fsr3 frame generation",
+   "fsr 3 frame generation",
+   "fsr fg"
+  ],
+  "sub_kind": "upscaling and frame generation",
+  "depth": "mid"
+ },
+ {
+  "name": "Nvidia Image Sharpening",
+  "aliases": [
+   "nvidia sharpening"
+  ],
+  "sub_kind": "upscaling and frame generation",
+  "depth": "deep"
+ },
+ {
+  "name": "Super sampling resolution",
+  "aliases": [
+   "downsampling",
+   "supersample resolution",
+   "DSR",
+   "dynamic super resolution"
+  ],
+  "sub_kind": "upscaling and frame generation",
+  "depth": "deep"
+ },
+ {
+  "name": "Virtual Super Resolution",
+  "aliases": [
+   "VSR",
+   "amd vsr"
+  ],
+  "sub_kind": "upscaling and frame generation",
+  "depth": "deep"
+ },
+ {
+  "name": "Dynamic render scale",
+  "aliases": [
+   "adaptive resolution",
+   "adaptive render scale",
+   "dynamic render resolution"
+  ],
+  "sub_kind": "upscaling and frame generation",
+  "depth": "mid"
+ },
+ {
+  "name": "Resolution scaling mode",
+  "aliases": [
+   "scaling type",
+   "upscale mode",
+   "upscaling mode"
+  ],
+  "sub_kind": "upscaling and frame generation",
+  "depth": "deep"
+ },
+ {
+  "name": "V-Sync",
+  "aliases": [
+   "vsync",
+   "vertical sync",
+   "vertical synchronization",
+   "v sync"
+  ],
+  "sub_kind": "frame pacing and latency",
+  "depth": "common"
+ },
+ {
+  "name": "FPS limit",
+  "aliases": [
+   "frame cap",
+   "frame limit",
+   "max fps",
+   "frame rate limit",
+   "fps cap",
+   "framerate limit",
+   "frame rate cap",
+   "max frame rate"
+  ],
+  "sub_kind": "frame pacing and latency",
+  "depth": "common"
+ },
+ {
+  "name": "Nvidia Reflex",
+  "aliases": [
+   "reflex",
+   "nvidia reflex low latency",
+   "reflex low latency"
+  ],
+  "sub_kind": "frame pacing and latency",
+  "depth": "common"
+ },
+ {
+  "name": "G-Sync",
+  "aliases": [
+   "gsync",
+   "nvidia g-sync",
+   "g sync"
+  ],
+  "sub_kind": "frame pacing and latency",
+  "depth": "common"
+ },
+ {
+  "name": "FreeSync",
+  "aliases": [
+   "amd freesync",
+   "free sync"
+  ],
+  "sub_kind": "frame pacing and latency",
+  "depth": "common"
+ },
+ {
+  "name": "Triple buffering",
+  "aliases": [
+   "triple buffer",
+   "triple-buffering"
+  ],
+  "sub_kind": "frame pacing and latency",
+  "depth": "mid"
+ },
+ {
+  "name": "Adaptive sync",
+  "aliases": [
+   "adaptive vsync",
+   "adaptive v-sync",
+   "variable refresh rate",
+   "VRR"
+  ],
+  "sub_kind": "frame pacing and latency",
+  "depth": "mid"
+ },
+ {
+  "name": "AMD Anti-Lag",
+  "aliases": [
+   "anti-lag",
+   "antilag",
+   "anti lag",
+   "anti-lag+",
+   "amd anti-lag 2"
+  ],
+  "sub_kind": "frame pacing and latency",
+  "depth": "mid"
+ },
+ {
+  "name": "Low latency mode",
+  "aliases": [
+   "low latency",
+   "input lag reduction",
+   "latency mode"
+  ],
+  "sub_kind": "frame pacing and latency",
+  "depth": "mid"
+ },
+ {
+  "name": "Fast sync",
+  "aliases": [
+   "fastsync",
+   "nvidia fast sync"
+  ],
+  "sub_kind": "frame pacing and latency",
+  "depth": "deep"
+ },
+ {
+  "name": "Enhanced sync",
+  "aliases": [
+   "amd enhanced sync"
+  ],
+  "sub_kind": "frame pacing and latency",
+  "depth": "deep"
+ },
+ {
+  "name": "Pre-rendered frames",
+  "aliases": [
+   "max pre-rendered frames",
+   "maximum pre-rendered frames",
+   "prerendered frames",
+   "render ahead"
+  ],
+  "sub_kind": "frame pacing and latency",
+  "depth": "deep"
+ },
+ {
+  "name": "Frame rate cap in menus",
+  "aliases": [
+   "menu fps limit",
+   "background fps limit",
+   "unfocused fps limit"
+  ],
+  "sub_kind": "frame pacing and latency",
+  "depth": "deep"
+ },
+ {
+  "name": "Half refresh rate vsync",
+  "aliases": [
+   "half-rate vsync",
+   "half refresh vsync",
+   "1/2 vsync"
+  ],
+  "sub_kind": "frame pacing and latency",
+  "depth": "deep"
+ },
+ {
+  "name": "Double buffering",
+  "aliases": [
+   "double buffer",
+   "double-buffering"
+  ],
+  "sub_kind": "frame pacing and latency",
+  "depth": "deep"
+ },
+ {
+  "name": "Frame pacing",
+  "aliases": [
+   "frame pacing mode",
+   "frame time smoothing"
+  ],
+  "sub_kind": "frame pacing and latency",
+  "depth": "deep"
+ },
+ {
+  "name": "Reflex Boost",
+  "aliases": [
+   "nvidia reflex boost",
+   "reflex on plus boost"
+  ],
+  "sub_kind": "frame pacing and latency",
+  "depth": "deep"
+ },
+ {
+  "name": "Intel Xe Low Latency",
+  "aliases": [
+   "XeLL",
+   "xess low latency"
+  ],
+  "sub_kind": "frame pacing and latency",
+  "depth": "deep"
+ },
+ {
+  "name": "Unlimited frame rate",
+  "aliases": [
+   "unlimited fps",
+   "uncapped fps",
+   "uncapped frame rate",
+   "unlocked framerate"
+  ],
+  "sub_kind": "frame pacing and latency",
+  "depth": "mid"
+ },
+ {
+  "name": "Target frame rate",
+  "aliases": [
+   "target fps",
+   "framerate target"
+  ],
+  "sub_kind": "frame pacing and latency",
+  "depth": "mid"
+ },
+ {
+  "name": "Render thread",
+  "aliases": [
+   "multithreaded rendering",
+   "multi-threaded rendering",
+   "multithread rendering",
+   "rendering threads"
+  ],
+  "sub_kind": "frame pacing and latency",
+  "depth": "deep"
+ },
+ {
+  "name": "Nvidia G-Sync Pulsar",
+  "aliases": [
+   "gsync pulsar",
+   "g-sync pulsar"
+  ],
+  "sub_kind": "frame pacing and latency",
+  "depth": "deep"
+ },
+ {
+  "name": "Black frame insertion",
+  "aliases": [
+   "BFI",
+   "backlight strobing",
+   "black frame insert"
+  ],
+  "sub_kind": "frame pacing and latency",
+  "depth": "deep"
+ },
+ {
+  "name": "Flip model presentation",
+  "aliases": [
+   "flip model",
+   "dxgi flip model",
+   "flip presentation"
+  ],
+  "sub_kind": "frame pacing and latency",
+  "depth": "deep"
+ },
+ {
+  "name": "Frame latency waitable",
+  "aliases": [
+   "waitable swap chain",
+   "low latency swapchain",
+   "frame latency waitable object"
+  ],
+  "sub_kind": "frame pacing and latency",
+  "depth": "deep"
+ },
+ {
+  "name": "Tear control",
+  "aliases": [
+   "allow tearing",
+   "screen tearing option",
+   "tearing"
+  ],
+  "sub_kind": "frame pacing and latency",
+  "depth": "deep"
+ },
+ {
+  "name": "Fullscreen",
+  "aliases": [
+   "full screen",
+   "full-screen",
+   "exclusive fullscreen"
+  ],
+  "sub_kind": "display and view options",
+  "depth": "common"
+ },
+ {
+  "name": "Windowed",
+  "aliases": [
+   "window mode",
+   "windowed mode"
+  ],
+  "sub_kind": "display and view options",
+  "depth": "common"
+ },
+ {
+  "name": "Borderless",
+  "aliases": [
+   "borderless window",
+   "borderless windowed",
+   "windowed fullscreen",
+   "borderless fullscreen",
+   "fullscreen windowed"
+  ],
+  "sub_kind": "display and view options",
+  "depth": "common"
+ },
+ {
+  "name": "Brightness",
+  "aliases": [
+   "screen brightness",
+   "game brightness"
+  ],
+  "sub_kind": "display and view options",
+  "depth": "common"
+ },
+ {
+  "name": "Gamma",
+  "aliases": [
+   "gamma correction",
+   "gamma slider"
+  ],
+  "sub_kind": "display and view options",
+  "depth": "common"
+ },
+ {
+  "name": "Field of view",
+  "aliases": [
+   "FOV",
+   "fov slider",
+   "field-of-view"
+  ],
+  "sub_kind": "display and view options",
+  "depth": "common"
+ },
+ {
+  "name": "HDR",
+  "aliases": [
+   "high dynamic range",
+   "hdr mode",
+   "hdr output"
+  ],
+  "sub_kind": "display and view options",
+  "depth": "common"
+ },
+ {
+  "name": "Contrast",
+  "aliases": [
+   "screen contrast",
+   "contrast slider"
+  ],
+  "sub_kind": "display and view options",
+  "depth": "common"
+ },
+ {
+  "name": "Refresh rate",
+  "aliases": [
+   "monitor refresh rate",
+   "display refresh rate",
+   "hz",
+   "refresh"
+  ],
+  "sub_kind": "display and view options",
+  "depth": "mid"
+ },
+ {
+  "name": "Display mode",
+  "aliases": [
+   "screen mode",
+   "window type",
+   "display type"
+  ],
+  "sub_kind": "display and view options",
+  "depth": "common"
+ },
+ {
+  "name": "Aspect ratio",
+  "aliases": [
+   "screen ratio",
+   "display ratio",
+   "aspect"
+  ],
+  "sub_kind": "display and view options",
+  "depth": "mid"
+ },
+ {
+  "name": "Monitor selection",
+  "aliases": [
+   "display selection",
+   "select monitor",
+   "display adapter",
+   "monitor"
+  ],
+  "sub_kind": "display and view options",
+  "depth": "mid"
+ },
+ {
+  "name": "HDR peak brightness",
+  "aliases": [
+   "peak brightness",
+   "max luminance",
+   "hdr calibration",
+   "hdr nits"
+  ],
+  "sub_kind": "display and view options",
+  "depth": "deep"
+ },
+ {
+  "name": "Paper white",
+  "aliases": [
+   "paper white brightness",
+   "ui brightness hdr",
+   "hdr paper white"
+  ],
+  "sub_kind": "display and view options",
+  "depth": "deep"
+ },
+ {
+  "name": "Ultrawide support",
+  "aliases": [
+   "ultrawide",
+   "21:9",
+   "ultrawide mode",
+   "ultra-wide"
+  ],
+  "sub_kind": "display and view options",
+  "depth": "mid"
+ },
+ {
+  "name": "Graphics API",
+  "aliases": [
+   "directx version",
+   "dx12",
+   "dx11",
+   "renderer",
+   "vulkan",
+   "directx 12",
+   "directx 11",
+   "rendering api"
+  ],
+  "sub_kind": "display and view options",
+  "depth": "mid"
+ },
+ {
+  "name": "Graphics adapter",
+  "aliases": [
+   "gpu selection",
+   "select gpu",
+   "video card selection",
+   "graphics card selection"
+  ],
+  "sub_kind": "display and view options",
+  "depth": "deep"
+ },
+ {
+  "name": "Color space",
+  "aliases": [
+   "colour space",
+   "color range",
+   "rgb range",
+   "limited range",
+   "full range"
+  ],
+  "sub_kind": "display and view options",
+  "depth": "deep"
+ },
+ {
+  "name": "Safe area",
+  "aliases": [
+   "safe zone",
+   "screen safe area",
+   "title safe"
+  ],
+  "sub_kind": "display and view options",
+  "depth": "deep"
+ },
+ {
+  "name": "Stereoscopic 3D",
+  "aliases": [
+   "3d vision",
+   "stereo 3d",
+   "stereoscopic",
+   "3d mode"
+  ],
+  "sub_kind": "display and view options",
+  "depth": "deep"
+ },
+ {
+  "name": "VR render mode",
+  "aliases": [
+   "vr mode",
+   "virtual reality mode",
+   "vr rendering"
+  ],
+  "sub_kind": "display and view options",
+  "depth": "deep"
+ },
+ {
+  "name": "Auto HDR",
+  "aliases": [
+   "windows auto hdr",
+   "autohdr"
+  ],
+  "sub_kind": "display and view options",
+  "depth": "deep"
+ },
+ {
+  "name": "Vertical FOV",
+  "aliases": [
+   "vertical field of view",
+   "vfov",
+   "horizontal fov",
+   "hfov"
+  ],
+  "sub_kind": "display and view options",
+  "depth": "deep"
+ },
+ {
+  "name": "Gamma calibration",
+  "aliases": [
+   "calibrate gamma",
+   "gamma calibration screen",
+   "brightness calibration"
+  ],
+  "sub_kind": "display and view options",
+  "depth": "mid"
+ },
+ {
+  "name": "Display scaling",
+  "aliases": [
+   "gpu scaling",
+   "display scaling mode",
+   "scaling override",
+   "integer scaling"
+  ],
+  "sub_kind": "display and view options",
+  "depth": "deep"
+ },
+ {
+  "name": "Texture compression",
+  "aliases": [
+   "compressed textures",
+   "texture compression format",
+   "bc7",
+   "s3tc"
+  ],
+  "sub_kind": "display and view options",
+  "depth": "deep"
+ },
+ {
+  "name": "Shader cache",
+  "aliases": [
+   "shader compilation",
+   "precompile shaders",
+   "shader precompilation",
+   "shader caching"
+  ],
+  "sub_kind": "display and view options",
+  "depth": "mid"
+ },
+ {
+  "name": "Overscan",
+  "aliases": [
+   "overscan adjust",
+   "screen overscan"
+  ],
+  "sub_kind": "display and view options",
+  "depth": "deep"
+ },
+ {
+  "name": "Colour filter",
+  "aliases": [
+   "color filter",
+   "colour correction filter",
+   "display filter"
+  ],
+  "sub_kind": "display and view options",
+  "depth": "deep"
+ },
+ {
+  "name": "Letterbox",
+  "aliases": [
+   "pillarbox",
+   "letterbox mode",
+   "pillarboxing"
+  ],
+  "sub_kind": "display and view options",
+  "depth": "deep"
+ },
+ {
+  "name": "Interface scale in menu",
+  "aliases": [
+   "ui scaling graphics",
+   "hud scaling display"
+  ],
+  "sub_kind": "display and view options",
+  "depth": "deep"
+ }
+]

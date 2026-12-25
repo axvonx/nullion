@@ -1,0 +1,5200 @@
+{
+ "computer-component": [
+  {
+   "name": "RAM",
+   "aliases": [
+    "memory",
+    "random-access memory",
+    "computer memory",
+    "memory module",
+    "DRAM",
+    "read-write memory",
+    "semiconductor memory",
+    "system memory",
+    "main memory",
+    "physical memory",
+    "system RAM",
+    "physical RAM",
+    "DDR memory",
+    "ECC memory",
+    "ECC RAM",
+    "installed memory",
+    "external RAM",
+    "dynamic RAM",
+    "DRAM memory"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "motherboard",
+   "aliases": [
+    "mainboard",
+    "system board",
+    "logic board",
+    "baseboard"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "hard drive",
+   "aliases": [
+    "HDD",
+    "hard disk",
+    "hard disk drive",
+    "SCSI disk",
+    "IDE disk",
+    "SATA disk",
+    "ATA disk",
+    "disk",
+    "disk drive",
+    "SCSI hard disk",
+    "SAS disk",
+    "physical disk"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "SSD",
+   "aliases": [
+    "solid-state drive",
+    "solid-state storage",
+    "NVMe drive",
+    "board solid-state drive",
+    "open-channel SSD",
+    "NVMe"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "case fan",
+   "aliases": [
+    "computer fan",
+    "fan",
+    "cooling fan",
+    "PWM fan",
+    "smart fan",
+    "system fan",
+    "sys fan",
+    "DC fan",
+    "GPU fan",
+    "chipset fan",
+    "motherboard fan"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "heatsink",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "optical drive",
+   "aliases": [
+    "optical disc drive",
+    "CD drive",
+    "DVD drive",
+    "CD-ROM",
+    "CD-ROM drive",
+    "combo drive",
+    "DVD burner",
+    "DVD recorder",
+    "DVD-ROM drive",
+    "disc drive"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "chipset",
+   "aliases": [
+    "PCI chipset",
+    "Intel chipset",
+    "system chipset",
+    "SiS chipset"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "PCIe slot",
+   "aliases": [
+    "PCI Express slot",
+    "PCI Express",
+    "PCIe"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "expansion card",
+   "aliases": [
+    "add-in card",
+    "peripheral card",
+    "Apple II peripheral card",
+    "PCI card",
+    "PCIe card",
+    "ISA card",
+    "interface card",
+    "PCI board",
+    "PnP card",
+    "PCI Express adapter",
+    "extension board",
+    "expansion board",
+    "add-on card",
+    "add-in board",
+    "ISA PnP card",
+    "Zorro board"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "floppy drive",
+   "aliases": [
+    "floppy disk drive",
+    "floppy disk",
+    "floppy"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "DIMM",
+   "aliases": [
+    "dual in-line memory module"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "BIOS chip",
+   "aliases": [
+    "boot ROM",
+    "BIOS ROM",
+    "firmware chip"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "ROM chip",
+   "aliases": [
+    "ROM",
+    "read-only memory",
+    "expansion ROM",
+    "PCI ROM",
+    "option ROM",
+    "flash ROM",
+    "VBIOS ROM"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "water block",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "heat pipe",
+   "aliases": [
+    "loop heat pipe"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "northbridge",
+   "aliases": [
+    "host bridge"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "southbridge",
+   "aliases": [
+    "I/O Controller Hub",
+    "ICH"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "riser card",
+   "aliases": [
+    "riser",
+    "audio/modem riser",
+    "communications and networking riser",
+    "AMR slot",
+    "AMR",
+    "CNR slot",
+    "CNR",
+    "ACR slot"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "CPU socket",
+   "aliases": [
+    "Socket 3",
+    "Socket 5",
+    "Socket 7",
+    "processor socket"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "IDE connector",
+   "aliases": [
+    "PATA port",
+    "Parallel ATA",
+    "IDE port",
+    "IDE header",
+    "PATA",
+    "PATA connector",
+    "Parallel ATA connector"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "RAID controller",
+   "aliases": [
+    "disk array controller",
+    "RAID card",
+    "RAID processing unit",
+    "PCI RAID controller",
+    "RAID daughterboard"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "tape drive",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Super I/O",
+   "aliases": [
+    "Super I/O chip",
+    "SIO chip"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "clock generator",
+   "aliases": [
+    "clock chip",
+    "clock generator chip"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "COAST module",
+   "aliases": [
+    "cache on a stick",
+    "COAST"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SIMM",
+   "aliases": [
+    "single in-line memory module"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "SIPP",
+   "aliases": [
+    "SIPP memory"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CAMM",
+   "aliases": [
+    "CAMM module",
+    "CAMM2",
+    "Compression Attached Memory Module"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "AGP Inline Memory Module",
+   "aliases": [
+    "AIMM"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "UniDIMM",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FB-DIMM",
+   "aliases": [
+    "Fully Buffered DIMM"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "registered memory",
+   "aliases": [
+    "RDIMM",
+    "registered DIMM",
+    "buffered memory"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "EOS memory",
+   "aliases": [
+    "ECC on SIMM"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SRAM",
+   "aliases": [
+    "static random-access memory",
+    "static RAM"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "VRAM",
+   "aliases": [
+    "video RAM",
+    "video memory",
+    "video random-access memory",
+    "dual-ported video RAM",
+    "GPU memory",
+    "framebuffer memory",
+    "graphics memory",
+    "display memory"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "dual-ported RAM",
+   "aliases": [
+    "dual-port RAM"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "High Bandwidth Memory",
+   "aliases": [
+    "HBM"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "PROM",
+   "aliases": [
+    "programmable ROM"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "EPROM",
+   "aliases": [
+    "REPROM",
+    "EPROM chip"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "EEPROM",
+   "aliases": [
+    "EEPROM chip",
+    "E2PROM"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "flash memory chip",
+   "aliases": [
+    "flash memory",
+    "flash chip",
+    "NAND flash",
+    "NAND chip"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "flash memory controller",
+   "aliases": [
+    "SSD controller",
+    "flash controller",
+    "NVMe controller"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "CMOS RAM",
+   "aliases": [
+    "CMOS",
+    "CMOS chip",
+    "nonvolatile BIOS memory",
+    "CMOS memory",
+    "parameter RAM",
+    "PRAM",
+    "NVRAM",
+    "non-volatile random-access memory",
+    "nvSRAM",
+    "non-volatile RAM",
+    "non-volatile memory"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "bubble memory",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "hybrid drive",
+   "aliases": [
+    "SSHD",
+    "solid-state hybrid drive"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "magneto-optical drive",
+   "aliases": [
+    "MO drive"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "floptical drive",
+   "aliases": [
+    "floptical",
+    "SuperDisk",
+    "LS-120"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "floppy drive emulator",
+   "aliases": [
+    "floppy disk hardware emulator",
+    "Gotek",
+    "floppy emulator"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "floppy disk controller",
+   "aliases": [
+    "floppy controller",
+    "FDC",
+    "FD controller"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "read-and-write head",
+   "aliases": [
+    "disk head",
+    "read/write head",
+    "disk read-and-write head"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "laser diode",
+   "aliases": [
+    "optical drive laser"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "card reader",
+   "aliases": [
+    "memory card reader"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Berg connector",
+   "aliases": [
+    "floppy power connector"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CPU shim",
+   "aliases": [
+    "shim"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "air duct",
+   "aliases": [
+    "Chassis Air Guide",
+    "fan shroud"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "heat spreader",
+   "aliases": [
+    "integrated heat spreader",
+    "IHS"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "thermosiphon",
+   "aliases": [
+    "thermosyphon"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Platform Controller Hub",
+   "aliases": [
+    "PCH"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "AGP slot",
+   "aliases": [
+    "Accelerated Graphics Port",
+    "AGP"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "PCI slot",
+   "aliases": [
+    "Peripheral Component Interconnect",
+    "PCI",
+    "Peripheral Component Interconnect slot",
+    "bus slot",
+    "slot"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "PCI-X slot",
+   "aliases": [
+    "PCI-X",
+    "PCI Extended"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "ISA slot",
+   "aliases": [
+    "Industry Standard Architecture",
+    "ISA",
+    "Industry Standard Architecture slot"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "EISA slot",
+   "aliases": [
+    "EISA",
+    "Extended Industry Standard Architecture",
+    "Extended Industry Standard Architecture slot"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "VESA Local Bus slot",
+   "aliases": [
+    "VLB",
+    "VESA Local Bus",
+    "VLB slot"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Micro Channel slot",
+   "aliases": [
+    "MCA slot",
+    "Micro Channel architecture",
+    "Micro Channel",
+    "MCA"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "NuBus slot",
+   "aliases": [
+    "NuBus"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Zorro slot",
+   "aliases": [
+    "Zorro II",
+    "Zorro III",
+    "Amiga Zorro",
+    "Zorro bus"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Processor Direct Slot",
+   "aliases": [
+    "PDS",
+    "PDS slot"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "M.2 slot",
+   "aliases": [
+    "M.2",
+    "M.2 connector"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Advanced Communications Riser",
+   "aliases": [
+    "ACR"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "interrupt controller",
+   "aliases": [
+    "programmable interrupt controller",
+    "APIC",
+    "Advanced Programmable Interrupt Controller",
+    "IRQ controller",
+    "interrupt chip",
+    "PIC",
+    "8259",
+    "LPC interrupt controller",
+    "system interrupt controller"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "keyboard controller",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "embedded controller",
+   "aliases": [
+    "ACPI embedded controller"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "PMIC",
+   "aliases": [
+    "power management integrated circuit",
+    "power management IC",
+    "power management unit"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "multifunction card",
+   "aliases": [
+    "multi-I/O card"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "disk restore card",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Slotket",
+   "aliases": [
+    "slocket"
+   ],
+   "judge": "heisenbug",
+   "pin": "bitflip"
+  },
+  {
+   "name": "ZIF socket",
+   "aliases": [
+    "zero insertion force",
+    "ZIF"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CPU",
+   "aliases": [
+    "central processing unit",
+    "processor",
+    "microprocessor",
+    "multi-core processor",
+    "main processor",
+    "host processor",
+    "Intel processor",
+    "AMD processor",
+    "Xeon processor",
+    "Atom processor",
+    "RISC processor",
+    "x86 processor",
+    "x64 processor",
+    "ARM processor"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "graphics card",
+   "aliases": [
+    "GPU",
+    "graphics processing unit",
+    "video card",
+    "graphics board",
+    "graphics chip",
+    "video controller",
+    "display adapter",
+    "VGA card",
+    "video board",
+    "graphics processor",
+    "graphics adapter",
+    "gfx board",
+    "graphic card",
+    "video adapter",
+    "graphics controller",
+    "video accelerator"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "UART",
+   "aliases": [
+    "16550 UART",
+    "8250 UART",
+    "USART",
+    "serial controller",
+    "UART chip"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "ASIC",
+   "aliases": [
+    "application-specific integrated circuit",
+    "ASIC chip"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "FPGA",
+   "aliases": [
+    "field-programmable gate array",
+    "FPGA card",
+    "FPGA chip",
+    "FPGA board"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "DPU",
+   "aliases": [
+    "data processing unit"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DSP",
+   "aliases": [
+    "digital signal processor",
+    "signal processor",
+    "DSP chip",
+    "DSP processor"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "system on a chip",
+   "aliases": [
+    "SoC",
+    "system-on-chip"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "disk controller",
+   "aliases": [
+    "storage controller",
+    "SATA controller",
+    "hard disk controller",
+    "IDE controller",
+    "ATA controller"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "memory controller",
+   "aliases": [
+    "memory controller chip"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "DMA controller",
+   "aliases": [
+    "peripheral DMA controller",
+    "system DMA controller",
+    "direct memory access controller"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Peripheral Interface Adapter",
+   "aliases": [
+    "programmable peripheral interface",
+    "PPI chip"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "host bus adapter",
+   "aliases": [
+    "host adapter",
+    "HBA",
+    "SCSI controller",
+    "SCSI card",
+    "SCSI host adapter",
+    "SCSI adapter",
+    "SCSI chip",
+    "SCSI board",
+    "bus adapter"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "video display controller",
+   "aliases": [
+    "VDC",
+    "CRT controller",
+    "video display processor"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "RAMDAC",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "sound chip",
+   "aliases": [
+    "programmable sound generator",
+    "audio chip",
+    "PSG",
+    "audio codec",
+    "AC97 chip",
+    "codec chip",
+    "audio codec chip"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "real-time clock",
+   "aliases": [
+    "RTC",
+    "CMOS clock",
+    "hardware clock",
+    "RTC chip",
+    "time-of-day clock",
+    "RTC clock",
+    "hw clock"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "secure cryptoprocessor",
+   "aliases": [
+    "cryptoprocessor",
+    "TPM",
+    "Trusted Platform Module",
+    "TPM chip"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "MOSFET",
+   "aliases": [
+    "power MOSFET",
+    "PMOS",
+    "NMOS",
+    "MOS transistor",
+    "metal-oxide-semiconductor field-effect transistor"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "gate driver",
+   "aliases": [
+    "MOSFET gate driver"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "operational amplifier",
+   "aliases": [
+    "op-amp"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "low-dropout regulator",
+   "aliases": [
+    "LDO",
+    "LDO regulator",
+    "voltage regulator module",
+    "VRM",
+    "voltage regulator",
+    "supply regulator",
+    "multi-phase controller",
+    "power regulator",
+    "current regulator",
+    "switching regulator",
+    "step-down switching regulator",
+    "multiphase voltage regulator",
+    "buck converter",
+    "buck regulator",
+    "synchronous buck regulator",
+    "step-down regulator",
+    "buck controller",
+    "DC-DC converter",
+    "regulator",
+    "digital multi-phase controller"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "12VHPWR",
+   "aliases": [
+    "12VHPWR connector"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "backplane",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "clock port",
+   "aliases": [
+    "Amiga clock port"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "feature connector",
+   "aliases": [
+    "VGA feature connector"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SATA port",
+   "aliases": [
+    "SATA",
+    "SATA connector",
+    "Serial ATA connector",
+    "SATA Express",
+    "SATA Express port"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "U.2 connector",
+   "aliases": [
+    "U.2"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "power supply",
+   "aliases": [
+    "PSU",
+    "power supply unit",
+    "modular power supply",
+    "Pico PSU"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "sound card",
+   "aliases": [
+    "integrated sound card",
+    "audio card",
+    "audio controller"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "network card",
+   "aliases": [
+    "NIC",
+    "network adapter",
+    "network interface controller",
+    "Ethernet controller",
+    "Ethernet card",
+    "network daughterboard",
+    "network interface card",
+    "Ethernet adapter",
+    "network controller",
+    "MAC controller",
+    "NIC card",
+    "Ethernet network adapter",
+    "LAN adapter",
+    "network chip",
+    "ARCnet card",
+    "iWARP adapter",
+    "fiber adapter",
+    "server adapter"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "wireless network card",
+   "aliases": [
+    "Wi-Fi card",
+    "wireless network interface controller",
+    "WNIC",
+    "wireless network adapter",
+    "WLAN adapter",
+    "wireless card",
+    "Wi-Fi chipset",
+    "WiFi chip",
+    "wireless LAN adapter"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Bluetooth module",
+   "aliases": [
+    "Bluetooth controller",
+    "Bluetooth card",
+    "Bluetooth daughterboard",
+    "Bluetooth chip"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "daughterboard",
+   "aliases": [
+    "daughtercard",
+    "piggyback board",
+    "communication daughterboard",
+    "mobile daughter card"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "CMOS battery",
+   "aliases": [
+    "RTC battery",
+    "battery",
+    "backup battery",
+    "BIOS battery"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "USB controller",
+   "aliases": [
+    "USB host controller",
+    "xHCI host controller",
+    "OHCI controller",
+    "EHCI controller",
+    "xHCI controller",
+    "serial bus controller",
+    "universal host controller",
+    "open host controller",
+    "Type-C controller"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "expansion slot",
+   "aliases": [
+    "card slot",
+    "peripheral card slot"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Mini PCIe slot",
+   "aliases": [
+    "Mini PCIe",
+    "Mini PCI Express",
+    "Mini PCIe card",
+    "MiniCard",
+    "PCI Express Mini Card"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "SBus slot",
+   "aliases": [
+    "SBus"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "edge connector",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "pin header",
+   "aliases": [
+    "header"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "ribbon cable",
+   "aliases": [
+    "IDE cable"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "flexible flat cable",
+   "aliases": [
+    "FFC cable",
+    "FFC",
+    "flat flex cable"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "PC speaker",
+   "aliases": [
+    "buzzer",
+    "beeper",
+    "internal speaker",
+    "speaker",
+    "loudspeaker",
+    "piezo buzzer",
+    "built-in speaker"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "DIP switch",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "push button",
+   "aliases": [
+    "push switch",
+    "power button",
+    "power switch",
+    "switch",
+    "physical switch",
+    "mechanical switch"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "capacitor",
+   "aliases": [
+    "tuning capacitor",
+    "variable capacitor"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "electrolytic capacitor",
+   "aliases": [
+    "aluminum electrolytic capacitor",
+    "aluminium electrolytic capacitor"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "ceramic capacitor",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "tantalum capacitor",
+   "aliases": [
+    "tantalum electrolytic capacitor"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "polymer capacitor",
+   "aliases": [
+    "solid capacitor",
+    "OS-CON"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "film capacitor",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "decoupling capacitor",
+   "aliases": [
+    "bypass capacitor",
+    "buffer capacitor"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "supercapacitor",
+   "aliases": [
+    "supercap",
+    "ultracapacitor",
+    "electric double-layer capacitor"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "trimmer",
+   "aliases": [
+    "trimmer capacitor",
+    "trimpot",
+    "trimmer potentiometer"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "resistor",
+   "aliases": [
+    "power resistor",
+    "shunt resistor",
+    "sense resistor",
+    "pull-down resistor",
+    "scaling resistor",
+    "pull-up resistor",
+    "divider resistor",
+    "voltage divider resistor",
+    "current sense resistor",
+    "termination resistor"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "bleeder resistor",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "zero-ohm link",
+   "aliases": [
+    "zero-ohm resistor",
+    "0 ohm resistor"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "potentiometer",
+   "aliases": [
+    "variable resistor"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "thermistor",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "varistor",
+   "aliases": [
+    "metal-oxide varistor",
+    "MOV",
+    "voltage-dependent resistor"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "inductor",
+   "aliases": [
+    "choke",
+    "coil"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "ferrite core",
+   "aliases": [
+    "ferrite bead"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "diode",
+   "aliases": [
+    "p-n diode",
+    "anti-parallel diode",
+    "discrete diode"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "transient-voltage-suppression diode",
+   "aliases": [
+    "TVS diode",
+    "transient voltage suppressor"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "rectifier",
+   "aliases": [
+    "bridge rectifier",
+    "diode bridge"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "transistor",
+   "aliases": [
+    "bipolar junction transistor",
+    "BJT",
+    "field-effect transistor",
+    "FET",
+    "thermal transistor",
+    "pass transistor",
+    "sensing transistor",
+    "bipolar transistor"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "thyristor",
+   "aliases": [
+    "silicon-controlled rectifier",
+    "SCR"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "opto-isolator",
+   "aliases": [
+    "optocoupler",
+    "photocoupler"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "voltage reference",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "crystal oscillator",
+   "aliases": [
+    "quartz crystal oscillator",
+    "oscillator",
+    "crystal",
+    "quartz crystal",
+    "external oscillator",
+    "quartz oscillator"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "ceramic resonator",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "fuse",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "resettable fuse",
+   "aliases": [
+    "polyfuse",
+    "PTC fuse",
+    "PolySwitch"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "thermal cutoff",
+   "aliases": [
+    "thermal fuse"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "relay",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "sensor",
+   "aliases": [
+    "temperature sensor",
+    "thermal sensor",
+    "digital temperature sensor",
+    "thermal diode",
+    "temp sensor",
+    "remote diode",
+    "I2C temperature sensor"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Hall-effect sensor",
+   "aliases": [
+    "Hall sensor"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "integrated circuit",
+   "aliases": [
+    "chip",
+    "microchip",
+    "MOS integrated circuit",
+    "hybrid integrated circuit",
+    "integrated chip"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "printed circuit board",
+   "aliases": [
+    "PCB",
+    "circuit board"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "JFET",
+   "aliases": [
+    "junction field-effect transistor"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Schottky diode",
+   "aliases": [
+    "hot carrier diode"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Zener diode",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "LED",
+   "aliases": [
+    "light-emitting diode",
+    "front-panel LED",
+    "indicator LED",
+    "RGB LED",
+    "addressable RGB LED",
+    "multicolor LED",
+    "mute LED",
+    "flash LED",
+    "red LED",
+    "IR LED",
+    "status LED",
+    "case LED",
+    "device LED",
+    "power LED"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "photodiode",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "microcontroller",
+   "aliases": [
+    "MCU"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "programmable logic device",
+   "aliases": [
+    "PLD"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CPLD",
+   "aliases": [
+    "complex programmable logic device"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "seven-segment display",
+   "aliases": [
+    "7-segment display",
+    "debug LED display"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "resistor network",
+   "aliases": [
+    "resistor array"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "safety capacitor",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "filter capacitor",
+   "aliases": [
+    "bulk capacitor",
+    "reservoir capacitor"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "coupling capacitor",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "transformer",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "electric motor",
+   "aliases": [
+    "motor"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "connector",
+   "aliases": [
+    "electrical connector",
+    "board connector",
+    "physical connector"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "socket",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "voltage selector switch",
+   "aliases": [
+    "input voltage switch"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "inrush current limiter",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "centrifugal fan",
+   "aliases": [
+    "blower fan",
+    "blower"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "vapor chamber",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "liquid cooling",
+   "aliases": [
+    "water cooling",
+    "water cooling loop",
+    "liquid cooler",
+    "water cooler",
+    "CPU liquid cooler",
+    "AIO cooler"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Peltier cooler",
+   "aliases": [
+    "thermoelectric cooler",
+    "Peltier element"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CPU power connector",
+   "aliases": [
+    "EPS12V connector",
+    "ATX12V power connector",
+    "P4 connector",
+    "processor power connector",
+    "ATX12V connector"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "PCIe power connector",
+   "aliases": [
+    "PCI Express power connector"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "cache chip",
+   "aliases": [
+    "cache memory"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "capture card",
+   "aliases": [
+    "grabber card",
+    "frame grabber",
+    "video capture card",
+    "grabber board"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "TV tuner card",
+   "aliases": [
+    "TV card",
+    "tuner card",
+    "DVB card",
+    "tuner module",
+    "digital TV card",
+    "DVB-T card",
+    "bttv card",
+    "TV tuner",
+    "tuner chip",
+    "TV adapter",
+    "SAA7134 card",
+    "TV capture card",
+    "DVB-C card",
+    "DVB adapter",
+    "TV tuner chip"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "accelerator card",
+   "aliases": [
+    "hardware accelerator",
+    "crypto accelerator",
+    "compute accelerator",
+    "coherent accelerator",
+    "HW accelerator"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "PCI bridge",
+   "aliases": [
+    "PCI-PCI bridge",
+    "PCI-X bridge",
+    "PCIe bridge",
+    "PCI Express bridge",
+    "PCI-to-PCI bridge"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "baseboard management controller",
+   "aliases": [
+    "BMC",
+    "management controller",
+    "management processor",
+    "embedded management processor"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "CPU cooler",
+   "aliases": [
+    "CPU fan",
+    "processor cooler"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "fan controller",
+   "aliases": [
+    "PWM fan controller",
+    "fan speed controller",
+    "tacho controller"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "hardware monitoring chip",
+   "aliases": [
+    "monitoring chip",
+    "hardware monitor",
+    "hardware monitor chip",
+    "sensor chip",
+    "LM78-like chip",
+    "hardware monitoring chipset",
+    "monitoring chipset"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "radio card",
+   "aliases": [
+    "FM radio card",
+    "FM card",
+    "FM tuner card",
+    "radio tuner card"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "USB card",
+   "aliases": [
+    "USB expansion card"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "system management controller",
+   "aliases": [
+    "SMC"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "pump",
+   "aliases": [
+    "water pump",
+    "coolant pump",
+    "cooling pump",
+    "piezoelectric pump"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "carrier board",
+   "aliases": [
+    "carrier card"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "watchdog timer",
+   "aliases": [
+    "watchdog card",
+    "hardware watchdog",
+    "watchdog timer card",
+    "WDT card"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ATM card",
+   "aliases": [
+    "ATM adapter"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Zorro card",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "serial card",
+   "aliases": [
+    "synchronous serial card"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "programmable interval timer",
+   "aliases": [
+    "PIT timer",
+    "programmable timer",
+    "PIT",
+    "interval timer",
+    "timer chip"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Thunderbolt controller",
+   "aliases": [
+    "Thunderbolt host controller"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Zip drive",
+   "aliases": [
+    "Iomega Zip drive"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "video decoder chip",
+   "aliases": [
+    "decoder chip"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "power connector",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "SCSI cable",
+   "aliases": [
+    "SCSI bus cable"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "time card",
+   "aliases": [
+    "PTP time card"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PCIe switch",
+   "aliases": [
+    "PCI Express switch"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DIMM slot",
+   "aliases": [
+    "memory slot",
+    "RAM slot"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "AI accelerator",
+   "aliases": [
+    "AI accelerator card"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "processor card",
+   "aliases": [
+    "CPU card"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "video encoder chip",
+   "aliases": [
+    "encoder chip",
+    "MPEG encoding chip",
+    "encoding chip"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "radiator",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "jumper",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "SATA cable",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "front-panel header",
+   "aliases": [
+    "front panel connector"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "modem card",
+   "aliases": [
+    "modem",
+    "internal modem",
+    "modem daughterboard"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "math coprocessor",
+   "aliases": [
+    "coprocessor",
+    "floating-point coprocessor"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "80-column card",
+   "aliases": [
+    "80-column text card"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "magnetic-core memory",
+   "aliases": [
+    "core memory"
+   ],
+   "judge": "race",
+   "confidence": "low"
+  },
+  {
+   "name": "memory management unit",
+   "aliases": [
+    "MMU",
+    "MMU chip",
+    "memory management unit chip"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "System Controller Hub",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "address latch",
+   "aliases": [
+    "latch chip"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "bus controller",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "bus arbiter",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Apple Communication Slot",
+   "aliases": [
+    "Comm Slot"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "APU",
+   "aliases": [
+    "accelerated processing unit"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "NPU",
+   "aliases": [
+    "neural processing unit"
+   ],
+   "judge": "race",
+   "confidence": "low"
+  },
+  {
+   "name": "converged network adapter",
+   "aliases": [
+    "CNA"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TURBOchannel slot",
+   "aliases": [
+    "TURBOchannel"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "network processor",
+   "aliases": [
+    "network coprocessor"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LIF socket",
+   "aliases": [
+    "low insertion force socket"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "floppy drive connector",
+   "aliases": [
+    "floppy connector",
+    "floppy header"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SCSI connector",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "blind mate connector",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "power cable",
+   "aliases": [],
+   "judge": "leak",
+   "confidence": "low"
+  },
+  {
+   "name": "blitter",
+   "aliases": [
+    "blitter chip"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ADD card",
+   "aliases": [
+    "ADD daughterboard",
+    "AGP digital display card"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "data acquisition card",
+   "aliases": [
+    "DAQ card",
+    "AD/DA/DIO daughter-card"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "niobium capacitor",
+   "aliases": [
+    "niobium electrolytic capacitor",
+    "columbium capacitor"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Darlington transistor",
+   "aliases": [
+    "Darlington pair"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "solenoid",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "microswitch",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "NVDIMM",
+   "aliases": [
+    "persistent memory"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CXL memory expander",
+   "aliases": [
+    "CXL memory"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "hot-swap controller",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "SFP module",
+   "aliases": [
+    "SFP transceiver",
+    "SFP"
+   ],
+   "judge": "race",
+   "confidence": "low"
+  },
+  {
+   "name": "fan speed sensor",
+   "aliases": [
+    "tachometer"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "ZNS SSD",
+   "aliases": [
+    "ZNS drive",
+    "zoned namespace SSD"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "analog switch",
+   "aliases": [
+    "analogue switch"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low"
+  }
+ ],
+ "_samename": {
+  "folded": {},
+  "joined": [],
+  "decisions": [
+   {
+    "a": "RAM",
+    "b": "DIMM",
+    "score": 1.39,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "RAM",
+    "b": "ROM chip",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "RAM",
+    "b": "SIMM",
+    "score": 1.07,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "RAM",
+    "b": "SIPP",
+    "score": 1.26,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "RAM",
+    "b": "CAMM",
+    "score": 1.08,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "RAM",
+    "b": "AGP Inline Memory Module",
+    "score": 1.1,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "RAM",
+    "b": "registered memory",
+    "score": 1.12,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "RAM",
+    "b": "EOS memory",
+    "score": 1.21,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "RAM",
+    "b": "SRAM",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "RAM",
+    "b": "VRAM",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "RAM",
+    "b": "dual-ported RAM",
+    "score": 1.1,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "RAM",
+    "b": "High Bandwidth Memory",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "RAM",
+    "b": "PROM",
+    "score": 0.9,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "RAM",
+    "b": "flash memory chip",
+    "score": 0.91,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "RAM",
+    "b": "flash memory controller",
+    "score": 0.73,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "RAM",
+    "b": "CMOS RAM",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "RAM",
+    "b": "bubble memory",
+    "score": 0.92,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "RAM",
+    "b": "card reader",
+    "score": 0.56,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "RAM",
+    "b": "interrupt controller",
+    "score": 0.6,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "RAM",
+    "b": "memory controller",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "RAM",
+    "b": "DMA controller",
+    "score": 0.73,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "RAM",
+    "b": "CPLD",
+    "score": 0.5,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "RAM",
+    "b": "cache chip",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "RAM",
+    "b": "DIMM slot",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "RAM",
+    "b": "magnetic-core memory",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "RAM",
+    "b": "memory management unit",
+    "score": 0.86,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "RAM",
+    "b": "NVDIMM",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "RAM",
+    "b": "CXL memory expander",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "motherboard",
+    "b": "daughterboard",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "motherboard",
+    "b": "printed circuit board",
+    "score": 1.13,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "motherboard",
+    "b": "connector",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "motherboard",
+    "b": "carrier board",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "motherboard",
+    "b": "Zorro card",
+    "score": 0.88,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "hard drive",
+    "b": "optical drive",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "hard drive",
+    "b": "floppy drive",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "hard drive",
+    "b": "hybrid drive",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "hard drive",
+    "b": "disk controller",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SSD",
+    "b": "flash memory controller",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "SSD",
+    "b": "hybrid drive",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "SSD",
+    "b": "magneto-optical drive",
+    "score": 0.9,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SSD",
+    "b": "seven-segment display",
+    "score": 0.23,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SSD",
+    "b": "ZNS SSD",
+    "score": 1.15,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "case fan",
+    "b": "air duct",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "case fan",
+    "b": "centrifugal fan",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "case fan",
+    "b": "CPU cooler",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "case fan",
+    "b": "fan controller",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "case fan",
+    "b": "fan speed sensor",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "optical drive",
+    "b": "magneto-optical drive",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "optical drive",
+    "b": "floptical drive",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "optical drive",
+    "b": "laser diode",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "chipset",
+    "b": "PCI slot",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "chipset",
+    "b": "system on a chip",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "chipset",
+    "b": "integrated circuit",
+    "score": 1.05,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "PCIe slot",
+    "b": "PCI slot",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "PCIe slot",
+    "b": "PCI-X slot",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "PCIe slot",
+    "b": "Mini PCIe slot",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "PCIe slot",
+    "b": "PCIe power connector",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "PCIe slot",
+    "b": "PCI bridge",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "PCIe slot",
+    "b": "PCIe switch",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "expansion card",
+    "b": "sound card",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "expansion card",
+    "b": "expansion slot",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "expansion card",
+    "b": "radio card",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "expansion card",
+    "b": "USB card",
+    "score": 1.06,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "expansion card",
+    "b": "serial card",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "expansion card",
+    "b": "ADD card",
+    "score": 1.33,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "floppy drive",
+    "b": "floppy drive emulator",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "floppy drive",
+    "b": "floppy disk controller",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "floppy drive",
+    "b": "Berg connector",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "floppy drive",
+    "b": "floppy drive connector",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "DIMM",
+    "b": "SIMM",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "DIMM",
+    "b": "AGP Inline Memory Module",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "DIMM",
+    "b": "FB-DIMM",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "DIMM",
+    "b": "registered memory",
+    "score": 1.07,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "DIMM",
+    "b": "DIMM slot",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "DIMM",
+    "b": "NVDIMM",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "BIOS chip",
+    "b": "ROM chip",
+    "score": 1.4,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "BIOS chip",
+    "b": "Super I/O",
+    "score": 0.85,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "BIOS chip",
+    "b": "CMOS RAM",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "BIOS chip",
+    "b": "system on a chip",
+    "score": 0.74,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "BIOS chip",
+    "b": "integrated circuit",
+    "score": 1.04,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "ROM chip",
+    "b": "PROM",
+    "score": 1.05,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "ROM chip",
+    "b": "EPROM",
+    "score": 1.06,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "ROM chip",
+    "b": "EEPROM",
+    "score": 1.04,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "ROM chip",
+    "b": "system on a chip",
+    "score": 0.84,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ROM chip",
+    "b": "integrated circuit",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "southbridge",
+    "b": "RAID controller",
+    "score": 0.78,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "southbridge",
+    "b": "Platform Controller Hub",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "southbridge",
+    "b": "disk controller",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "southbridge",
+    "b": "host bus adapter",
+    "score": 0.64,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "southbridge",
+    "b": "sound card",
+    "score": 0.87,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "southbridge",
+    "b": "USB controller",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "southbridge",
+    "b": "System Controller Hub",
+    "score": 1.32,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "riser card",
+    "b": "Advanced Communications Riser",
+    "score": 1.87,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "riser card",
+    "b": "network card",
+    "score": 0.91,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "riser card",
+    "b": "carrier board",
+    "score": 1.08,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "riser card",
+    "b": "modem card",
+    "score": 1.06,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "CPU socket",
+    "b": "ZIF socket",
+    "score": 1.34,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "CPU socket",
+    "b": "CPU",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CPU socket",
+    "b": "socket",
+    "score": 1.75,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "CPU socket",
+    "b": "LIF socket",
+    "score": 1.31,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "IDE connector",
+    "b": "Berg connector",
+    "score": 0.7,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "IDE connector",
+    "b": "M.2 slot",
+    "score": 0.84,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "IDE connector",
+    "b": "SATA port",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "IDE connector",
+    "b": "U.2 connector",
+    "score": 0.9,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "IDE connector",
+    "b": "edge connector",
+    "score": 0.89,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "IDE connector",
+    "b": "connector",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "IDE connector",
+    "b": "CPU power connector",
+    "score": 0.71,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "IDE connector",
+    "b": "power connector",
+    "score": 0.88,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "IDE connector",
+    "b": "SCSI connector",
+    "score": 0.92,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "IDE connector",
+    "b": "blind mate connector",
+    "score": 0.56,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "RAID controller",
+    "b": "flash memory controller",
+    "score": 0.91,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "RAID controller",
+    "b": "floppy disk controller",
+    "score": 0.92,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "RAID controller",
+    "b": "keyboard controller",
+    "score": 0.51,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "RAID controller",
+    "b": "CPU",
+    "score": 0.54,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "RAID controller",
+    "b": "graphics card",
+    "score": 0.72,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "RAID controller",
+    "b": "DPU",
+    "score": 0.6,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "RAID controller",
+    "b": "disk controller",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "RAID controller",
+    "b": "DMA controller",
+    "score": 0.78,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "RAID controller",
+    "b": "host bus adapter",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "RAID controller",
+    "b": "video display controller",
+    "score": 0.74,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "RAID controller",
+    "b": "sound card",
+    "score": 0.76,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "RAID controller",
+    "b": "USB controller",
+    "score": 0.85,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "RAID controller",
+    "b": "fan controller",
+    "score": 0.62,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "RAID controller",
+    "b": "radio card",
+    "score": 0.35,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "RAID controller",
+    "b": "APU",
+    "score": 0.39,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "RAID controller",
+    "b": "NPU",
+    "score": 0.38,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "RAID controller",
+    "b": "ADD card",
+    "score": 0.38,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Super I/O",
+    "b": "floptical drive",
+    "score": 0.22,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Super I/O",
+    "b": "ASIC",
+    "score": 0.8,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Super I/O",
+    "b": "system on a chip",
+    "score": 0.89,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Super I/O",
+    "b": "sound chip",
+    "score": 0.87,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Super I/O",
+    "b": "integrated circuit",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "clock generator",
+    "b": "system on a chip",
+    "score": 0.83,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "clock generator",
+    "b": "integrated circuit",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "COAST module",
+    "b": "CAMM",
+    "score": 0.8,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SIMM",
+    "b": "AGP Inline Memory Module",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "SIMM",
+    "b": "EOS memory",
+    "score": 1.25,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "CAMM",
+    "b": "AGP Inline Memory Module",
+    "score": 0.82,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "AGP Inline Memory Module",
+    "b": "AGP slot",
+    "score": 0.89,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "EOS memory",
+    "b": "VRAM",
+    "score": 0.81,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SRAM",
+    "b": "VRAM",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SRAM",
+    "b": "CMOS RAM",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "PROM",
+    "b": "programmable interval timer",
+    "score": 0.37,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "EPROM",
+    "b": "EEPROM",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "EPROM",
+    "b": "system on a chip",
+    "score": 0.84,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "EPROM",
+    "b": "integrated circuit",
+    "score": 1.05,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "EEPROM",
+    "b": "system on a chip",
+    "score": 0.79,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "EEPROM",
+    "b": "integrated circuit",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "flash memory chip",
+    "b": "flash memory controller",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "flash memory chip",
+    "b": "system on a chip",
+    "score": 0.8,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "flash memory chip",
+    "b": "memory controller",
+    "score": 0.85,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "flash memory chip",
+    "b": "integrated circuit",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "flash memory chip",
+    "b": "address latch",
+    "score": 0.44,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "flash memory controller",
+    "b": "floppy disk controller",
+    "score": 0.76,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "flash memory controller",
+    "b": "embedded controller",
+    "score": 0.54,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "flash memory controller",
+    "b": "disk controller",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "flash memory controller",
+    "b": "memory controller",
+    "score": 0.92,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "flash memory controller",
+    "b": "DMA controller",
+    "score": 0.66,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "flash memory controller",
+    "b": "host bus adapter",
+    "score": 0.76,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "flash memory controller",
+    "b": "video display controller",
+    "score": 0.65,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "flash memory controller",
+    "b": "sound card",
+    "score": 0.43,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "flash memory controller",
+    "b": "USB controller",
+    "score": 0.79,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "flash memory controller",
+    "b": "baseboard management controller",
+    "score": 0.57,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "flash memory controller",
+    "b": "fan controller",
+    "score": 0.54,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "flash memory controller",
+    "b": "System Controller Hub",
+    "score": 0.57,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "flash memory controller",
+    "b": "bus controller",
+    "score": 0.88,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CMOS RAM",
+    "b": "system on a chip",
+    "score": 0.54,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CMOS RAM",
+    "b": "real-time clock",
+    "score": 1.05,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "CMOS RAM",
+    "b": "CMOS battery",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CMOS RAM",
+    "b": "integrated circuit",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "magneto-optical drive",
+    "b": "laser diode",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "floptical drive",
+    "b": "laser diode",
+    "score": 0.92,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "floppy drive emulator",
+    "b": "floppy drive connector",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "floppy disk controller",
+    "b": "disk controller",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "floppy disk controller",
+    "b": "memory controller",
+    "score": 0.72,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "floppy disk controller",
+    "b": "DMA controller",
+    "score": 0.75,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "floppy disk controller",
+    "b": "host bus adapter",
+    "score": 0.72,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "floppy disk controller",
+    "b": "video display controller",
+    "score": 0.69,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "floppy disk controller",
+    "b": "sound card",
+    "score": 0.58,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "floppy disk controller",
+    "b": "USB controller",
+    "score": 0.85,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "floppy disk controller",
+    "b": "fan controller",
+    "score": 0.48,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "floppy disk controller",
+    "b": "bus controller",
+    "score": 0.9,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "floppy disk controller",
+    "b": "floppy drive connector",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "laser diode",
+    "b": "diode",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Berg connector",
+    "b": "M.2 slot",
+    "score": 0.45,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Berg connector",
+    "b": "feature connector",
+    "score": 0.49,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Berg connector",
+    "b": "U.2 connector",
+    "score": 0.52,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Berg connector",
+    "b": "edge connector",
+    "score": 0.71,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Berg connector",
+    "b": "connector",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Berg connector",
+    "b": "CPU power connector",
+    "score": 0.92,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Berg connector",
+    "b": "PCIe power connector",
+    "score": 0.9,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Berg connector",
+    "b": "power connector",
+    "score": 1.09,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Berg connector",
+    "b": "floppy drive connector",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "CPU shim",
+    "b": "CPU",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Platform Controller Hub",
+    "b": "System Controller Hub",
+    "score": 1.7,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "AGP slot",
+    "b": "ADD card",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "PCI slot",
+    "b": "PCI-X slot",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "PCI slot",
+    "b": "Mini PCIe slot",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "PCI slot",
+    "b": "PCIe power connector",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "PCI slot",
+    "b": "PCI bridge",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "PCI slot",
+    "b": "PCIe switch",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "PCI-X slot",
+    "b": "PCI bridge",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ISA slot",
+    "b": "EISA slot",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Micro Channel slot",
+    "b": "M.2 slot",
+    "score": 0.85,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Micro Channel slot",
+    "b": "expansion slot",
+    "score": 1.04,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Micro Channel slot",
+    "b": "TURBOchannel slot",
+    "score": 0.87,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "NuBus slot",
+    "b": "SBus slot",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Processor Direct Slot",
+    "b": "CPU",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "M.2 slot",
+    "b": "SATA port",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "M.2 slot",
+    "b": "U.2 connector",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "M.2 slot",
+    "b": "edge connector",
+    "score": 0.9,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "M.2 slot",
+    "b": "connector",
+    "score": 1.06,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "M.2 slot",
+    "b": "CPU power connector",
+    "score": 0.59,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "M.2 slot",
+    "b": "DIMM slot",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "M.2 slot",
+    "b": "SCSI connector",
+    "score": 0.77,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Advanced Communications Riser",
+    "b": "expansion slot",
+    "score": 1.04,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "interrupt controller",
+    "b": "ASIC",
+    "score": 0.74,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "interrupt controller",
+    "b": "video display controller",
+    "score": 0.74,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "embedded controller",
+    "b": "fan controller",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "PMIC",
+    "b": "power supply",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "PMIC",
+    "b": "integrated circuit",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "PMIC",
+    "b": "memory management unit",
+    "score": 0.63,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ZIF socket",
+    "b": "socket",
+    "score": 1.25,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "ZIF socket",
+    "b": "LIF socket",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "CPU",
+    "b": "graphics card",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CPU",
+    "b": "DPU",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CPU",
+    "b": "DSP",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CPU",
+    "b": "video display controller",
+    "score": 0.77,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CPU",
+    "b": "CPU power connector",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CPU",
+    "b": "baseboard management controller",
+    "score": 0.76,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CPU",
+    "b": "CPU cooler",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "CPU",
+    "b": "processor card",
+    "score": 1.31,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "CPU",
+    "b": "APU",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "CPU",
+    "b": "NPU",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CPU",
+    "b": "network processor",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "graphics card",
+    "b": "DPU",
+    "score": 0.71,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "graphics card",
+    "b": "capture card",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "graphics card",
+    "b": "APU",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "graphics card",
+    "b": "NPU",
+    "score": 0.92,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ASIC",
+    "b": "system on a chip",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ASIC",
+    "b": "integrated circuit",
+    "score": 1.04,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "FPGA",
+    "b": "system on a chip",
+    "score": 0.92,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "FPGA",
+    "b": "integrated circuit",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "DPU",
+    "b": "APU",
+    "score": 0.84,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "DPU",
+    "b": "NPU",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "DSP",
+    "b": "system on a chip",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "DSP",
+    "b": "integrated circuit",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "system on a chip",
+    "b": "memory controller",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "system on a chip",
+    "b": "Peripheral Interface Adapter",
+    "score": 0.61,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "system on a chip",
+    "b": "sound chip",
+    "score": 0.84,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "system on a chip",
+    "b": "integrated circuit",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "system on a chip",
+    "b": "cache chip",
+    "score": 0.91,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "system on a chip",
+    "b": "hardware monitoring chip",
+    "score": 0.7,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "system on a chip",
+    "b": "video decoder chip",
+    "score": 0.84,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "system on a chip",
+    "b": "video encoder chip",
+    "score": 0.85,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "system on a chip",
+    "b": "memory management unit",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "system on a chip",
+    "b": "address latch",
+    "score": 0.52,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "system on a chip",
+    "b": "blitter",
+    "score": 0.69,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "disk controller",
+    "b": "DMA controller",
+    "score": 0.88,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "disk controller",
+    "b": "host bus adapter",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "disk controller",
+    "b": "video display controller",
+    "score": 0.86,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "disk controller",
+    "b": "SATA port",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "disk controller",
+    "b": "sound card",
+    "score": 0.71,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "disk controller",
+    "b": "USB controller",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "disk controller",
+    "b": "fan controller",
+    "score": 0.8,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "disk controller",
+    "b": "bus controller",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "disk controller",
+    "b": "hot-swap controller",
+    "score": 0.85,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "memory controller",
+    "b": "DMA controller",
+    "score": 0.84,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "memory controller",
+    "b": "video display controller",
+    "score": 0.76,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "memory controller",
+    "b": "integrated circuit",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "DMA controller",
+    "b": "video display controller",
+    "score": 0.8,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "DMA controller",
+    "b": "sound card",
+    "score": 0.62,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "DMA controller",
+    "b": "USB controller",
+    "score": 0.88,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "DMA controller",
+    "b": "fan controller",
+    "score": 0.36,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "DMA controller",
+    "b": "system management controller",
+    "score": 0.68,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "DMA controller",
+    "b": "System Controller Hub",
+    "score": 0.82,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "DMA controller",
+    "b": "bus controller",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Peripheral Interface Adapter",
+    "b": "integrated circuit",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "host bus adapter",
+    "b": "video display controller",
+    "score": 0.71,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "host bus adapter",
+    "b": "sound card",
+    "score": 0.86,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "host bus adapter",
+    "b": "USB controller",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "host bus adapter",
+    "b": "fan controller",
+    "score": 0.42,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "host bus adapter",
+    "b": "ATM card",
+    "score": 0.8,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "host bus adapter",
+    "b": "bus controller",
+    "score": 1.35,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "video display controller",
+    "b": "real-time clock",
+    "score": 0.34,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "video display controller",
+    "b": "USB controller",
+    "score": 0.77,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "video display controller",
+    "b": "fan controller",
+    "score": 0.31,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "video display controller",
+    "b": "video decoder chip",
+    "score": 0.9,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "video display controller",
+    "b": "bus controller",
+    "score": 0.68,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "sound chip",
+    "b": "integrated circuit",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "real-time clock",
+    "b": "CMOS battery",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MOSFET",
+    "b": "gate driver",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "12VHPWR",
+    "b": "connector",
+    "score": 1.09,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "12VHPWR",
+    "b": "CPU power connector",
+    "score": 0.88,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "12VHPWR",
+    "b": "power connector",
+    "score": 1.15,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "feature connector",
+    "b": "SATA port",
+    "score": 0.54,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "feature connector",
+    "b": "edge connector",
+    "score": 0.81,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "feature connector",
+    "b": "connector",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "SATA port",
+    "b": "U.2 connector",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SATA port",
+    "b": "connector",
+    "score": 1.04,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "SATA port",
+    "b": "CPU power connector",
+    "score": 0.76,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SATA port",
+    "b": "SATA cable",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SATA port",
+    "b": "SCSI connector",
+    "score": 0.92,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "U.2 connector",
+    "b": "edge connector",
+    "score": 0.89,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "U.2 connector",
+    "b": "connector",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "U.2 connector",
+    "b": "CPU power connector",
+    "score": 0.54,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "U.2 connector",
+    "b": "SCSI connector",
+    "score": 0.74,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "sound card",
+    "b": "USB controller",
+    "score": 0.76,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "sound card",
+    "b": "fan controller",
+    "score": 0.51,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "sound card",
+    "b": "radio card",
+    "score": 0.79,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "sound card",
+    "b": "bus controller",
+    "score": 0.67,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "sound card",
+    "b": "ADD card",
+    "score": 0.51,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "network card",
+    "b": "wireless network card",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "network card",
+    "b": "daughterboard",
+    "score": 1.04,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "network card",
+    "b": "converged network adapter",
+    "score": 1.05,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Bluetooth module",
+    "b": "daughterboard",
+    "score": 1.1,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Bluetooth module",
+    "b": "bus controller",
+    "score": 0.67,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "daughterboard",
+    "b": "modem card",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "daughterboard",
+    "b": "ADD card",
+    "score": 1.29,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "daughterboard",
+    "b": "data acquisition card",
+    "score": 1.06,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "USB controller",
+    "b": "fan controller",
+    "score": 0.73,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "USB controller",
+    "b": "Thunderbolt controller",
+    "score": 0.92,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "USB controller",
+    "b": "bus controller",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "USB controller",
+    "b": "hot-swap controller",
+    "score": 0.64,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Mini PCIe slot",
+    "b": "PCIe switch",
+    "score": 0.88,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "edge connector",
+    "b": "connector",
+    "score": 1.17,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "edge connector",
+    "b": "CPU power connector",
+    "score": 0.67,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "pin header",
+    "b": "front-panel header",
+    "score": 1.13,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "pin header",
+    "b": "floppy drive connector",
+    "score": 1.27,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "push button",
+    "b": "PCIe switch",
+    "score": 0.17,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "capacitor",
+    "b": "electrolytic capacitor",
+    "score": 1.1,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "capacitor",
+    "b": "ceramic capacitor",
+    "score": 1.07,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "capacitor",
+    "b": "tantalum capacitor",
+    "score": 1.04,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "capacitor",
+    "b": "polymer capacitor",
+    "score": 1.07,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "capacitor",
+    "b": "film capacitor",
+    "score": 1.07,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "capacitor",
+    "b": "decoupling capacitor",
+    "score": 1.17,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "capacitor",
+    "b": "supercapacitor",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "capacitor",
+    "b": "trimmer",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "capacitor",
+    "b": "safety capacitor",
+    "score": 1.07,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "capacitor",
+    "b": "filter capacitor",
+    "score": 1.16,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "capacitor",
+    "b": "coupling capacitor",
+    "score": 1.14,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "capacitor",
+    "b": "niobium capacitor",
+    "score": 1.08,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "electrolytic capacitor",
+    "b": "tantalum capacitor",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "electrolytic capacitor",
+    "b": "niobium capacitor",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "tantalum capacitor",
+    "b": "niobium capacitor",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "polymer capacitor",
+    "b": "film capacitor",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "polymer capacitor",
+    "b": "supercapacitor",
+    "score": 0.88,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "polymer capacitor",
+    "b": "trimmer",
+    "score": 0.83,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "polymer capacitor",
+    "b": "filter capacitor",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "polymer capacitor",
+    "b": "coupling capacitor",
+    "score": 0.9,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "polymer capacitor",
+    "b": "niobium capacitor",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "film capacitor",
+    "b": "trimmer",
+    "score": 0.9,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "film capacitor",
+    "b": "filter capacitor",
+    "score": 1.09,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "film capacitor",
+    "b": "niobium capacitor",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "decoupling capacitor",
+    "b": "supercapacitor",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "decoupling capacitor",
+    "b": "filter capacitor",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "decoupling capacitor",
+    "b": "coupling capacitor",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "supercapacitor",
+    "b": "safety capacitor",
+    "score": 0.84,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "supercapacitor",
+    "b": "filter capacitor",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "trimmer",
+    "b": "potentiometer",
+    "score": 1.1,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "trimmer",
+    "b": "filter capacitor",
+    "score": 0.76,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "resistor",
+    "b": "bleeder resistor",
+    "score": 1.16,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "resistor",
+    "b": "zero-ohm link",
+    "score": 1.08,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "resistor",
+    "b": "potentiometer",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "resistor",
+    "b": "varistor",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "resistor",
+    "b": "transistor",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "resistor",
+    "b": "resistor network",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "diode",
+    "b": "transient-voltage-suppression diode",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "diode",
+    "b": "rectifier",
+    "score": 1.23,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "diode",
+    "b": "thyristor",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "diode",
+    "b": "Schottky diode",
+    "score": 1.04,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "diode",
+    "b": "Zener diode",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "diode",
+    "b": "LED",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "rectifier",
+    "b": "thyristor",
+    "score": 0.92,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "rectifier",
+    "b": "PCI bridge",
+    "score": 0.26,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "transistor",
+    "b": "JFET",
+    "score": 1.04,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "transistor",
+    "b": "Darlington transistor",
+    "score": 1.04,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "fuse",
+    "b": "resettable fuse",
+    "score": 1.07,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "fuse",
+    "b": "thermal cutoff",
+    "score": 1.22,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "thermal cutoff",
+    "b": "sensor",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "sensor",
+    "b": "Hall-effect sensor",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "sensor",
+    "b": "fan speed sensor",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "integrated circuit",
+    "b": "cache chip",
+    "score": 1.05,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "integrated circuit",
+    "b": "hardware monitoring chip",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "integrated circuit",
+    "b": "video decoder chip",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "integrated circuit",
+    "b": "video encoder chip",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "integrated circuit",
+    "b": "memory management unit",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "integrated circuit",
+    "b": "address latch",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "integrated circuit",
+    "b": "blitter",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "LED",
+    "b": "seven-segment display",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "LED",
+    "b": "front-panel header",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "programmable logic device",
+    "b": "CPLD",
+    "score": 1.2,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "filter capacitor",
+    "b": "niobium capacitor",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "electric motor",
+    "b": "connector",
+    "score": 0.29,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "connector",
+    "b": "CPU power connector",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "connector",
+    "b": "PCIe power connector",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "connector",
+    "b": "power connector",
+    "score": 1.04,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "connector",
+    "b": "front-panel header",
+    "score": 1.13,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "connector",
+    "b": "floppy drive connector",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "connector",
+    "b": "SCSI connector",
+    "score": 1.04,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "connector",
+    "b": "blind mate connector",
+    "score": 1.05,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "socket",
+    "b": "LIF socket",
+    "score": 1.6,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "CPU power connector",
+    "b": "PCIe power connector",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CPU power connector",
+    "b": "power connector",
+    "score": 1.21,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "CPU power connector",
+    "b": "floppy drive connector",
+    "score": 0.79,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CPU power connector",
+    "b": "SCSI connector",
+    "score": 0.56,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "PCIe power connector",
+    "b": "power connector",
+    "score": 1.06,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "cache chip",
+    "b": "magnetic-core memory",
+    "score": 0.75,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "cache chip",
+    "b": "address latch",
+    "score": 0.72,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "capture card",
+    "b": "processor card",
+    "score": 0.51,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "TV tuner card",
+    "b": "radio card",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "TV tuner card",
+    "b": "ATM card",
+    "score": 0.34,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "accelerator card",
+    "b": "AI accelerator",
+    "score": 1.1,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "baseboard management controller",
+    "b": "system management controller",
+    "score": 1.5,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "baseboard management controller",
+    "b": "blind mate connector",
+    "score": 0.26,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CPU cooler",
+    "b": "processor card",
+    "score": 0.85,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "fan controller",
+    "b": "bus controller",
+    "score": 0.67,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "fan controller",
+    "b": "hot-swap controller",
+    "score": 0.46,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "fan controller",
+    "b": "fan speed sensor",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "radio card",
+    "b": "ATM card",
+    "score": 0.31,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "radio card",
+    "b": "ADD card",
+    "score": 0.4,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ATM card",
+    "b": "time card",
+    "score": 0.54,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Zip drive",
+    "b": "ZNS SSD",
+    "score": 0.27,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "video decoder chip",
+    "b": "video encoder chip",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "DIMM slot",
+    "b": "Apple Communication Slot",
+    "score": 0.17,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "modem card",
+    "b": "ADD card",
+    "score": 0.59,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "math coprocessor",
+    "b": "network processor",
+    "score": 0.88,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "APU",
+    "b": "NPU",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ADD card",
+    "b": "data acquisition card",
+    "score": 0.81,
+    "vetted": null,
+    "same": false
+   }
+  ]
+ }
+}

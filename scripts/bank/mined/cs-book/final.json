@@ -1,0 +1,975 @@
+{
+ "cs-book": [
+  {
+   "name": "A Commentary on the UNIX Operating System",
+   "aliases": [
+    "Lions' Commentary",
+    "Lions book"
+   ],
+   "judge": "heisenbug",
+   "pin": "womm"
+  },
+  {
+   "name": "Advanced Perl Programming",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Advanced Programming in the Unix Environment",
+   "aliases": [
+    "APUE"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Algorithms + Data Structures = Programs",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "C Traps and Pitfalls",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "C: The Complete Reference",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Code: The Hidden Language of Computer Hardware and Software",
+   "aliases": [
+    "Code"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Coders at Work",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Common Lisp the Language",
+   "aliases": [
+    "CLtL",
+    "CLtL2"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Concepts, Techniques, and Models of Computer Programming",
+   "aliases": [
+    "CTM"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Core Python Programming",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Effective Perl Programming",
+   "aliases": [
+    "Effective Perl"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Essentials of Programming Languages",
+   "aliases": [
+    "EOPL"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Hacker's Delight",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Higher-Order Perl",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "How to Design Programs",
+   "aliases": [
+    "HtDP"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Intermediate Perl",
+   "aliases": [
+    "Alpaca book"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Learn BASIC Now",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Learning Perl",
+   "aliases": [
+    "Llama book"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Modern C++ Design",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Object-Oriented Programming in Common Lisp",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "On Lisp",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Paradigms of AI Programming",
+   "aliases": [
+    "PAIP"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Perl Cookbook",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Practical Common Lisp",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Programmers at Work",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Programming Languages: Application and Interpretation",
+   "aliases": [
+    "PLAI"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Programming Languages: History and Fundamentals",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Programming Perl",
+   "aliases": [
+    "Camel Book"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Programming Ruby",
+   "aliases": [
+    "Pickaxe book"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Programming the Z80",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Real World Haskell",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Structure and Interpretation of Computer Programs",
+   "aliases": [
+    "SICP",
+    "Wizard Book"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "The AWK Programming Language",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "The Art of Computer Programming",
+   "aliases": [
+    "TAOCP"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "The Art of Unix Programming",
+   "aliases": [
+    "TAOUP"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "The C Programming Language",
+   "aliases": [
+    "K&R",
+    "Kernighan and Ritchie"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "The C++ Programming Language",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "The Design of an Optimizing Compiler",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "The Elements of Programming Style",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "The Linux Programming Interface",
+   "aliases": [
+    "TLPI"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "The Practice of Programming",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "The Pragmatic Programmer",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "The Preparation of Programs for an Electronic Digital Computer",
+   "aliases": [
+    "Wilkes Wheeler Gill"
+   ],
+   "judge": "heisenbug",
+   "pin": "bitflip"
+  },
+  {
+   "name": "The Unix Programming Environment",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Thinking in Java",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Why's (poignant) Guide to Ruby",
+   "aliases": [
+    "Poignant Guide"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "A New Kind of Science",
+   "aliases": [
+    "NKS"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "AI Snake Oil",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Absolute OpenBSD",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Algorithms Unlocked",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "AntiPatterns",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Artificial Intelligence: A Guide for Thinking Humans",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Artificial Minds",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Artificial Reality",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Calendrical Calculations",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Code Complete",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Code Reading",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Compilers: Principles, Techniques, and Tools",
+   "aliases": [
+    "Dragon Book"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Computer Graphics: Principles and Practice",
+   "aliases": [
+    "Foley and van Dam"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Computers and Intractability",
+   "aliases": [
+    "Garey and Johnson"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Concrete Mathematics",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Data Science and Predictive Analytics",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Design Patterns",
+   "aliases": [
+    "GoF book",
+    "Gang of Four book"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Enterprise Integration Patterns",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Firewalls and Internet Security",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Hacking: The Art of Exploitation",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Handbook of Automated Reasoning",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "How to Solve it by Computer",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Human Compatible",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "In the Beginning... Was the Command Line",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Introduction to Algorithms",
+   "aliases": [
+    "CLRS"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Introduction to Automata Theory, Languages, and Computation",
+   "aliases": [
+    "Hopcroft and Ullman",
+    "Cinderella book"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Introduction to the Theory of Computation",
+   "aliases": [
+    "Sipser"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Jewels of Stringology",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Modern Operating Systems",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Numerical Recipes",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Object-Oriented Software Construction",
+   "aliases": [
+    "OOSC"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Operating System Concepts",
+   "aliases": [
+    "Dinosaur book"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Operating Systems: Design and Implementation",
+   "aliases": [
+    "MINIX book"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Pattern-Oriented Software Architecture",
+   "aliases": [
+    "POSA"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Peopleware: Productive Projects and Teams",
+   "aliases": [
+    "Peopleware"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Perceptrons",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Principles of Compiler Design",
+   "aliases": [
+    "Green Dragon Book"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Principles of Model Checking",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Quantum Computation and Quantum Information",
+   "aliases": [
+    "Nielsen and Chuang",
+    "Mike and Ike"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Reversing: Secrets of Reverse Engineering",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Rise and Resurrection of the American Programmer",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Society of Mind",
+   "aliases": [
+    "The Society of Mind"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "The Alignment Problem",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "The B-Book",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "The Cathedral and the Bazaar",
+   "aliases": [
+    "CatB"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "The Emotion Machine",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "The Hacker's Handbook",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "The Master Algorithm",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "The Mythical Man-Month",
+   "aliases": [
+    "MMM",
+    "Mythical Man Month"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "The Oracle J2EE Companion",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "The Pattern on the Stone",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "The Rootkit Arsenal",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "The Tao of Programming",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "The Visualization Handbook",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Turtle Geometry",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Types and Programming Languages",
+   "aliases": [
+    "TAPL"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Unifying Theories of Programming",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Walls and Mirrors",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "You Look Like a Thing and I Love You",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Inside Macintosh",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "TCP/IP Illustrated",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "The Unix System",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "The Wiki Way",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Quantum Computing Since Democritus",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Artificial Unintelligence: How Computers Misunderstand the World",
+   "aliases": [
+    "Artificial Unintelligence"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Quantum Supremacy",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Gödel, Escher, Bach",
+   "aliases": [
+    "GEB"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Clean Code",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Refactoring",
+   "aliases": [
+    "Refactoring: Improving the Design of Existing Code"
+   ],
+   "judge": "npe",
+   "confidence": "low"
+  },
+  {
+   "name": "Artificial Intelligence: A Modern Approach",
+   "aliases": [
+    "AIMA"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Computer Organization and Design",
+   "aliases": [],
+   "judge": "leak"
+  }
+ ],
+ "_samename": {
+  "folded": {},
+  "joined": [],
+  "decisions": [
+   {
+    "a": "A Commentary on the UNIX Operating System",
+    "b": "The Unix System",
+    "score": 1.05,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Advanced Perl Programming",
+    "b": "Effective Perl Programming",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Advanced Perl Programming",
+    "b": "Programming Perl",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Advanced Programming in the Unix Environment",
+    "b": "The Unix Programming Environment",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Advanced Programming in the Unix Environment",
+    "b": "The Unix System",
+    "score": 0.91,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Code: The Hidden Language of Computer Hardware and Software",
+    "b": "Coders at Work",
+    "score": 0.56,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Code: The Hidden Language of Computer Hardware and Software",
+    "b": "Code Complete",
+    "score": 0.79,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Code: The Hidden Language of Computer Hardware and Software",
+    "b": "Code Reading",
+    "score": 0.8,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Code: The Hidden Language of Computer Hardware and Software",
+    "b": "Clean Code",
+    "score": 0.65,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Code: The Hidden Language of Computer Hardware and Software",
+    "b": "Refactoring",
+    "score": 0.65,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Coders at Work",
+    "b": "Programmers at Work",
+    "score": 1.28,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Common Lisp the Language",
+    "b": "Object-Oriented Programming in Common Lisp",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Common Lisp the Language",
+    "b": "On Lisp",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Common Lisp the Language",
+    "b": "Practical Common Lisp",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Effective Perl Programming",
+    "b": "Programming Perl",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Essentials of Programming Languages",
+    "b": "Types and Programming Languages",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Hacker's Delight",
+    "b": "The Hacker's Handbook",
+    "score": 0.56,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Object-Oriented Programming in Common Lisp",
+    "b": "On Lisp",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "On Lisp",
+    "b": "Practical Common Lisp",
+    "score": 1.17,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Paradigms of AI Programming",
+    "b": "Programming Languages: Application and Interpretation",
+    "score": 0.72,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Programming Perl",
+    "b": "Programming Ruby",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Programming Perl",
+    "b": "Programming the Z80",
+    "score": 0.54,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "The AWK Programming Language",
+    "b": "The C Programming Language",
+    "score": 0.79,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "The AWK Programming Language",
+    "b": "The C++ Programming Language",
+    "score": 0.89,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "The AWK Programming Language",
+    "b": "Types and Programming Languages",
+    "score": 0.68,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "The Art of Computer Programming",
+    "b": "The Art of Unix Programming",
+    "score": 0.81,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "The Art of Unix Programming",
+    "b": "The Practice of Programming",
+    "score": 0.86,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "The Art of Unix Programming",
+    "b": "The Unix Programming Environment",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "The Art of Unix Programming",
+    "b": "The Tao of Programming",
+    "score": 0.55,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "The Art of Unix Programming",
+    "b": "The Unix System",
+    "score": 0.86,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "The C Programming Language",
+    "b": "The C++ Programming Language",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "The C Programming Language",
+    "b": "Types and Programming Languages",
+    "score": 0.67,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "The C++ Programming Language",
+    "b": "Types and Programming Languages",
+    "score": 0.71,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "The Design of an Optimizing Compiler",
+    "b": "Principles of Compiler Design",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "The Practice of Programming",
+    "b": "The Tao of Programming",
+    "score": 0.62,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "The Unix Programming Environment",
+    "b": "The Unix System",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Compilers: Principles, Techniques, and Tools",
+    "b": "Principles of Compiler Design",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Introduction to Automata Theory, Languages, and Computation",
+    "b": "Introduction to the Theory of Computation",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   }
+  ]
+ },
+ "_context": {
+  "cs-book": [
+   "book",
+   "textbook",
+   "programming",
+   "computer science",
+   "software"
+  ]
+ }
+}

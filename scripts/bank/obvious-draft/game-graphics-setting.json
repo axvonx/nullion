@@ -1,0 +1,436 @@
+[
+ {
+  "name": "Texture quality",
+  "aliases": [
+   "textures",
+   "texture detail",
+   "texture resolution"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Shadow quality",
+  "aliases": [
+   "shadows",
+   "shadow detail",
+   "shadow resolution"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Graphics preset",
+  "aliases": [
+   "graphics quality",
+   "quality preset",
+   "overall quality",
+   "presets"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Draw distance",
+  "aliases": [
+   "view distance",
+   "render distance",
+   "viewing distance"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Effects quality",
+  "aliases": [
+   "particle quality",
+   "visual effects quality",
+   "vfx quality",
+   "particles"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Post-processing quality",
+  "aliases": [
+   "post processing",
+   "postprocess quality",
+   "post-process"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Anti-aliasing",
+  "aliases": [
+   "AA",
+   "antialiasing",
+   "anti aliasing",
+   "aliasing"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Anisotropic filtering",
+  "aliases": [
+   "AF",
+   "anisotropic",
+   "texture filtering",
+   "aniso"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "FXAA",
+  "aliases": [
+   "fast approximate anti-aliasing",
+   "fast approximate antialiasing"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "MSAA",
+  "aliases": [
+   "multisample anti-aliasing",
+   "multisampling",
+   "multi-sample anti-aliasing"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "TAA",
+  "aliases": [
+   "temporal anti-aliasing",
+   "temporal antialiasing",
+   "temporal aa"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "SMAA",
+  "aliases": [
+   "subpixel morphological anti-aliasing",
+   "enhanced subpixel morphological antialiasing"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Sharpening",
+  "aliases": [
+   "sharpen",
+   "image sharpening",
+   "sharpness",
+   "contrast adaptive sharpening",
+   "CAS"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Ray tracing",
+  "aliases": [
+   "raytracing",
+   "RT",
+   "rtx",
+   "hardware ray tracing",
+   "ray-tracing"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Ambient occlusion",
+  "aliases": [
+   "AO",
+   "ambient occlusion quality"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "SSAO",
+  "aliases": [
+   "screen space ambient occlusion",
+   "screen-space ambient occlusion"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Path tracing",
+  "aliases": [
+   "pathtracing",
+   "full ray tracing",
+   "ray tracing overdrive"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Global illumination",
+  "aliases": [
+   "GI",
+   "dynamic global illumination",
+   "indirect lighting"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Motion blur",
+  "aliases": [
+   "blur",
+   "motion blurring",
+   "camera motion blur",
+   "object motion blur"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Bloom",
+  "aliases": [
+   "bloom effect",
+   "bloom lighting",
+   "hdr bloom"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Depth of field",
+  "aliases": [
+   "DoF",
+   "dof blur",
+   "depth-of-field"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Film grain",
+  "aliases": [
+   "grain",
+   "noise",
+   "film noise"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Chromatic aberration",
+  "aliases": [
+   "CA",
+   "chromatic",
+   "color fringing",
+   "colour fringing"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Lens flare",
+  "aliases": [
+   "flare",
+   "lens flares",
+   "lensflare"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Vignette",
+  "aliases": [
+   "vignetting",
+   "screen vignette"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "DLSS",
+  "aliases": [
+   "deep learning super sampling",
+   "nvidia dlss",
+   "dlss 3",
+   "dlss 4",
+   "dlss 2"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "FSR",
+  "aliases": [
+   "fidelityfx super resolution",
+   "amd fsr",
+   "fsr 2",
+   "fsr 3",
+   "fsr3",
+   "fsr4",
+   "fsr 4"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Render scale",
+  "aliases": [
+   "resolution scale",
+   "rendering scale",
+   "render resolution",
+   "resolution scaling",
+   "3d resolution"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Frame generation",
+  "aliases": [
+   "frame gen",
+   "dlss frame generation",
+   "fg",
+   "dlss 3 frame generation",
+   "fsr frame generation"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "XeSS",
+  "aliases": [
+   "xe super sampling",
+   "intel xess",
+   "intel xe super sampling"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Dynamic resolution scaling",
+  "aliases": [
+   "DRS",
+   "dynamic resolution",
+   "dynamic res"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Upscaling",
+  "aliases": [
+   "upscaler",
+   "image upscaling",
+   "upscale",
+   "super resolution",
+   "upscaling method"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "V-Sync",
+  "aliases": [
+   "vsync",
+   "vertical sync",
+   "vertical synchronization",
+   "v sync"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "FPS limit",
+  "aliases": [
+   "frame cap",
+   "frame limit",
+   "max fps",
+   "frame rate limit",
+   "fps cap",
+   "framerate limit",
+   "frame rate cap",
+   "max frame rate"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Nvidia Reflex",
+  "aliases": [
+   "reflex",
+   "nvidia reflex low latency",
+   "reflex low latency"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "G-Sync",
+  "aliases": [
+   "gsync",
+   "nvidia g-sync",
+   "g sync"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "FreeSync",
+  "aliases": [
+   "amd freesync",
+   "free sync"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Fullscreen",
+  "aliases": [
+   "full screen",
+   "full-screen",
+   "exclusive fullscreen"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Windowed",
+  "aliases": [
+   "window mode",
+   "windowed mode"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Borderless",
+  "aliases": [
+   "borderless window",
+   "borderless windowed",
+   "windowed fullscreen",
+   "borderless fullscreen",
+   "fullscreen windowed"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Brightness",
+  "aliases": [
+   "screen brightness",
+   "game brightness"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Gamma",
+  "aliases": [
+   "gamma correction",
+   "gamma slider"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Field of view",
+  "aliases": [
+   "FOV",
+   "fov slider",
+   "field-of-view"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "HDR",
+  "aliases": [
+   "high dynamic range",
+   "hdr mode",
+   "hdr output"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Contrast",
+  "aliases": [
+   "screen contrast",
+   "contrast slider"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Display mode",
+  "aliases": [
+   "screen mode",
+   "window type",
+   "display type"
+  ],
+  "tier": "npe"
+ }
+]

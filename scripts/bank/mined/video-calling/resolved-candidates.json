@@ -1,0 +1,162 @@
+{
+ "video-calling": [
+  {
+   "name": "Tango",
+   "aliases": [
+    "Tango Live"
+   ],
+   "judge": "race",
+   "confidence": "low",
+   "why": "Calling app, later live streaming"
+  },
+  {
+   "name": "BT Fusion",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Hybrid mobile and broadband phone"
+  },
+  {
+   "name": "eVoice",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Virtual number service, VoIP unclear"
+  },
+  {
+   "name": "OpenSky",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Obscure VoIP gateway, purpose unclear"
+  },
+  {
+   "name": "Onsight",
+   "aliases": [
+    "Librestream Onsight",
+    "Librestream"
+   ],
+   "judge": "heisenbug",
+   "why": "Live video remote-assistance app"
+  },
+  {
+   "name": "Messenger Rooms",
+   "aliases": [
+    "Facebook Messenger Rooms"
+   ],
+   "judge": "race",
+   "confidence": "low",
+   "why": "Video rooms, but Messenger feature"
+  },
+  {
+   "name": "Nautilus",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Secure internet voice call program"
+  },
+  {
+   "name": "Zfone",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Encryption add-on for softphones"
+  },
+  {
+   "name": "VXT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Cloud phone and voicemail service"
+  },
+  {
+   "name": "ClearSea",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Video conferencing product"
+  },
+  {
+   "name": "Zoiper",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "VoIP softphone"
+  },
+  {
+   "name": "MicroSIP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "VoIP softphone"
+  },
+  {
+   "name": "X-Lite",
+   "aliases": [
+    "XLite"
+   ],
+   "judge": "heisenbug",
+   "why": "VoIP softphone"
+  },
+  {
+   "name": "Zello",
+   "aliases": [],
+   "judge": "race",
+   "why": "Push-to-talk voice app"
+  },
+  {
+   "name": "Whereby",
+   "aliases": [
+    "appear.in"
+   ],
+   "judge": "race",
+   "why": "Video meeting service"
+  },
+  {
+   "name": "GoTo Meeting",
+   "aliases": [
+    "GoToMeeting"
+   ],
+   "judge": "leak",
+   "why": "Video meeting service"
+  },
+  {
+   "name": "BlueJeans",
+   "aliases": [
+    "BlueJeans Meetings"
+   ],
+   "judge": "race",
+   "why": "Video meeting service"
+  },
+  {
+   "name": "Vonage",
+   "aliases": [],
+   "judge": "race",
+   "why": "Internet phone service"
+  },
+  {
+   "name": "BigBlueButton",
+   "aliases": [
+    "BBB"
+   ],
+   "judge": "race",
+   "why": "Web video meeting software"
+  },
+  {
+   "name": "magicJack",
+   "aliases": [],
+   "judge": "race",
+   "why": "Internet phone service"
+  },
+  {
+   "name": "Ekiga",
+   "aliases": [
+    "GnomeMeeting"
+   ],
+   "judge": "heisenbug",
+   "why": "Open-source VoIP softphone"
+  },
+  {
+   "name": "Roger Wilco",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Gaming voice chat"
+  }
+ ]
+}

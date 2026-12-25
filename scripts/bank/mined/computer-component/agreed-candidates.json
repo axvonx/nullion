@@ -1,0 +1,3870 @@
+{
+ "computer-component": [
+  {
+   "name": "RAM",
+   "aliases": [
+    "memory",
+    "random-access memory",
+    "computer memory",
+    "memory module",
+    "DRAM",
+    "read-write memory"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "motherboard",
+   "aliases": [
+    "mainboard",
+    "system board",
+    "logic board"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "hard drive",
+   "aliases": [
+    "HDD",
+    "hard disk",
+    "hard disk drive"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "SSD",
+   "aliases": [
+    "solid-state drive",
+    "solid-state storage",
+    "NVMe drive",
+    "board solid-state drive",
+    "open-channel SSD",
+    "NVMe"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "case fan",
+   "aliases": [
+    "computer fan",
+    "fan"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "heatsink",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "optical drive",
+   "aliases": [
+    "optical disc drive",
+    "CD drive",
+    "DVD drive",
+    "CD-ROM",
+    "CD-ROM drive",
+    "combo drive",
+    "DVD burner",
+    "DVD recorder"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "chipset",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "PCIe slot",
+   "aliases": [
+    "PCI Express slot",
+    "PCI Express",
+    "PCIe"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "expansion card",
+   "aliases": [
+    "add-in card",
+    "peripheral card"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "floppy drive",
+   "aliases": [
+    "floppy disk drive",
+    "floppy disk",
+    "floppy"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "DIMM",
+   "aliases": [
+    "dual in-line memory module"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "BIOS chip",
+   "aliases": [
+    "boot ROM",
+    "BIOS ROM"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "water block",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "heat pipe",
+   "aliases": [
+    "loop heat pipe"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "northbridge",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "southbridge",
+   "aliases": [
+    "I/O Controller Hub",
+    "ICH"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "riser card",
+   "aliases": [
+    "riser"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "CPU socket",
+   "aliases": [
+    "Socket 3",
+    "Socket 5",
+    "Socket 7",
+    "processor socket"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "IDE connector",
+   "aliases": [
+    "PATA port",
+    "Parallel ATA",
+    "IDE port",
+    "IDE header"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "RAID controller",
+   "aliases": [
+    "disk array controller",
+    "RAID card"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "tape drive",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Super I/O",
+   "aliases": [
+    "Super I/O chip",
+    "SIO chip"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "clock generator",
+   "aliases": [
+    "clock chip"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "COAST module",
+   "aliases": [
+    "cache on a stick",
+    "COAST"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SIMM",
+   "aliases": [
+    "single in-line memory module"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "SIPP",
+   "aliases": [
+    "SIPP memory"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CAMM",
+   "aliases": [
+    "CAMM module",
+    "CAMM2",
+    "Compression Attached Memory Module"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "AGP Inline Memory Module",
+   "aliases": [
+    "AIMM"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "UniDIMM",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FB-DIMM",
+   "aliases": [
+    "Fully Buffered DIMM"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "registered memory",
+   "aliases": [
+    "RDIMM",
+    "registered DIMM",
+    "buffered memory"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "ECC memory",
+   "aliases": [
+    "ECC RAM"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "EOS memory",
+   "aliases": [
+    "ECC on SIMM"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SRAM",
+   "aliases": [
+    "static random-access memory",
+    "static RAM"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "VRAM",
+   "aliases": [
+    "video RAM",
+    "video memory",
+    "video random-access memory",
+    "dual-ported video RAM"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "dual-ported RAM",
+   "aliases": [
+    "dual-port RAM"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "High Bandwidth Memory",
+   "aliases": [
+    "HBM"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "ROM chip",
+   "aliases": [
+    "ROM",
+    "read-only memory"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "PROM",
+   "aliases": [
+    "programmable ROM"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "EPROM",
+   "aliases": [
+    "REPROM"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "EEPROM",
+   "aliases": [
+    "EEPROM chip",
+    "E2PROM"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "flash memory chip",
+   "aliases": [
+    "flash memory",
+    "flash chip",
+    "NAND flash"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "flash memory controller",
+   "aliases": [
+    "SSD controller",
+    "flash controller"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CMOS RAM",
+   "aliases": [
+    "CMOS",
+    "CMOS chip",
+    "nonvolatile BIOS memory",
+    "CMOS memory"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "bubble memory",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "hybrid drive",
+   "aliases": [
+    "SSHD",
+    "solid-state hybrid drive"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "magneto-optical drive",
+   "aliases": [
+    "MO drive"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "floptical drive",
+   "aliases": [
+    "floptical",
+    "SuperDisk",
+    "LS-120"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "floppy drive emulator",
+   "aliases": [
+    "floppy disk hardware emulator",
+    "Gotek",
+    "floppy emulator"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "floppy disk controller",
+   "aliases": [
+    "floppy controller",
+    "FDC"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "read-and-write head",
+   "aliases": [
+    "disk head",
+    "read/write head",
+    "disk read-and-write head"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "laser diode",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "card reader",
+   "aliases": [
+    "memory card reader"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Berg connector",
+   "aliases": [
+    "floppy power connector"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CPU shim",
+   "aliases": [
+    "shim"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "air duct",
+   "aliases": [
+    "Chassis Air Guide",
+    "fan shroud",
+    "chassis air guide"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "heat spreader",
+   "aliases": [
+    "integrated heat spreader",
+    "IHS"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "thermosiphon",
+   "aliases": [
+    "thermosyphon"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Platform Controller Hub",
+   "aliases": [
+    "PCH"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "AGP slot",
+   "aliases": [
+    "Accelerated Graphics Port",
+    "AGP"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "PCI slot",
+   "aliases": [
+    "Peripheral Component Interconnect",
+    "PCI"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "PCI-X slot",
+   "aliases": [
+    "PCI-X"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ISA slot",
+   "aliases": [
+    "Industry Standard Architecture",
+    "ISA"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "EISA slot",
+   "aliases": [
+    "EISA",
+    "Extended Industry Standard Architecture"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "VESA Local Bus slot",
+   "aliases": [
+    "VLB",
+    "VESA Local Bus",
+    "VLB slot"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Micro Channel slot",
+   "aliases": [
+    "MCA slot",
+    "Micro Channel architecture"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "NuBus slot",
+   "aliases": [
+    "NuBus"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Zorro slot",
+   "aliases": [
+    "Zorro II",
+    "Zorro III"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Processor Direct Slot",
+   "aliases": [
+    "PDS"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "M.2 slot",
+   "aliases": [
+    "M.2"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Audio/modem riser",
+   "aliases": [
+    "AMR",
+    "AMR slot"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Communications and networking riser",
+   "aliases": [
+    "CNR",
+    "CNR slot"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Advanced Communications Riser",
+   "aliases": [
+    "ACR",
+    "ACR slot"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "interrupt controller",
+   "aliases": [
+    "programmable interrupt controller",
+    "APIC",
+    "Advanced Programmable Interrupt Controller"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "keyboard controller",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "embedded controller",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PMIC",
+   "aliases": [
+    "power management integrated circuit"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "multifunction card",
+   "aliases": [
+    "multi-I/O card"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "disk restore card",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Slotket",
+   "aliases": [
+    "slocket"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ZIF socket",
+   "aliases": [
+    "zero insertion force",
+    "ZIF"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CPU",
+   "aliases": [
+    "central processing unit",
+    "processor",
+    "microprocessor",
+    "multi-core processor"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "RAM",
+   "aliases": [
+    "memory",
+    "computer memory",
+    "semiconductor memory"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "graphics card",
+   "aliases": [
+    "GPU",
+    "graphics processing unit",
+    "video card"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "chipset",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "northbridge",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "southbridge",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Super I/O",
+   "aliases": [
+    "Super I/O chip"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "UART",
+   "aliases": [
+    "16550 UART",
+    "8250 UART",
+    "USART",
+    "serial controller"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "ASIC",
+   "aliases": [
+    "application-specific integrated circuit"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "FPGA",
+   "aliases": [
+    "field-programmable gate array",
+    "FPGA card"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "DPU",
+   "aliases": [
+    "data processing unit"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DSP",
+   "aliases": [
+    "digital signal processor"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "system on a chip",
+   "aliases": [
+    "SoC",
+    "system-on-chip"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "RAID controller",
+   "aliases": [
+    "RAID card",
+    "disk array controller",
+    "RAID processing unit"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "disk controller",
+   "aliases": [
+    "storage controller"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "floppy disk controller",
+   "aliases": [
+    "floppy controller",
+    "FDC"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "flash memory controller",
+   "aliases": [
+    "flash controller",
+    "SSD controller"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "memory controller",
+   "aliases": [
+    "memory controller chip"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "DMA controller",
+   "aliases": [
+    "peripheral DMA controller"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Peripheral Interface Adapter",
+   "aliases": [
+    "programmable peripheral interface"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "host bus adapter",
+   "aliases": [
+    "host adapter",
+    "HBA",
+    "SCSI controller"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "EPROM",
+   "aliases": [
+    "EPROM chip"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "video display controller",
+   "aliases": [
+    "VDC",
+    "CRT controller",
+    "video display processor"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "RAMDAC",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "sound chip",
+   "aliases": [
+    "programmable sound generator"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "real-time clock",
+   "aliases": [
+    "RTC"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "secure cryptoprocessor",
+   "aliases": [
+    "cryptoprocessor",
+    "TPM"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MOSFET",
+   "aliases": [
+    "power MOSFET"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "gate driver",
+   "aliases": [
+    "MOSFET gate driver"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "operational amplifier",
+   "aliases": [
+    "op-amp",
+    "op amp"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "low-dropout regulator",
+   "aliases": [
+    "LDO",
+    "LDO regulator",
+    "voltage regulator module",
+    "VRM",
+    "voltage regulator"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "power management IC",
+   "aliases": [
+    "PMIC",
+    "power management integrated circuit",
+    "power management unit"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "12VHPWR",
+   "aliases": [
+    "12VHPWR connector"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "expansion card",
+   "aliases": [
+    "Apple II peripheral card"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "riser card",
+   "aliases": [
+    "riser",
+    "audio/modem riser",
+    "advanced communications riser",
+    "communications and networking riser"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "backplane",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "multifunction card",
+   "aliases": [
+    "multi-I/O card"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "disk restore card",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PCIe slot",
+   "aliases": [
+    "PCI Express",
+    "PCIe",
+    "PCI Express slot"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "PCI slot",
+   "aliases": [
+    "PCI",
+    "Peripheral Component Interconnect",
+    "Peripheral Component Interconnect slot"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "AGP slot",
+   "aliases": [
+    "AGP",
+    "Accelerated Graphics Port"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "ISA slot",
+   "aliases": [
+    "ISA",
+    "Industry Standard Architecture",
+    "Industry Standard Architecture slot"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "EISA slot",
+   "aliases": [
+    "EISA",
+    "Extended Industry Standard Architecture",
+    "Extended Industry Standard Architecture slot"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "VESA Local Bus slot",
+   "aliases": [
+    "VLB",
+    "VLB slot",
+    "VESA Local Bus"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "processor direct slot",
+   "aliases": [
+    "PDS slot"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "clock port",
+   "aliases": [
+    "Amiga clock port"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "feature connector",
+   "aliases": [
+    "VGA feature connector"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "M.2 slot",
+   "aliases": [
+    "M.2",
+    "M.2 connector"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "SATA port",
+   "aliases": [
+    "SATA",
+    "SATA connector"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "IDE connector",
+   "aliases": [
+    "Parallel ATA",
+    "PATA",
+    "IDE port",
+    "PATA connector",
+    "Parallel ATA connector",
+    "IDE header"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "U.2 connector",
+   "aliases": [
+    "U.2"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "motherboard",
+   "aliases": [
+    "mainboard",
+    "system board"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "power supply",
+   "aliases": [
+    "PSU",
+    "power supply unit"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "graphics card",
+   "aliases": [
+    "video card",
+    "GPU"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "hard drive",
+   "aliases": [
+    "hard disk",
+    "HDD",
+    "hard disk drive"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "SSD",
+   "aliases": [
+    "solid-state drive"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "sound card",
+   "aliases": [
+    "integrated sound card",
+    "audio card"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "network card",
+   "aliases": [
+    "NIC",
+    "network adapter",
+    "network interface controller",
+    "Ethernet controller",
+    "Ethernet card",
+    "network daughterboard"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "wireless network card",
+   "aliases": [
+    "Wi-Fi card",
+    "wireless network interface controller",
+    "WNIC"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Bluetooth module",
+   "aliases": [
+    "Bluetooth controller",
+    "Bluetooth card",
+    "Bluetooth daughterboard"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "optical drive",
+   "aliases": [
+    "CD-ROM drive",
+    "DVD drive",
+    "DVD-ROM drive",
+    "optical disc drive",
+    "CD drive",
+    "CD-ROM"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "floppy drive",
+   "aliases": [
+    "floppy disk drive"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "expansion card",
+   "aliases": [
+    "add-in card"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "daughterboard",
+   "aliases": [
+    "daughtercard",
+    "piggyback board",
+    "daughter card",
+    "communication daughterboard"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "audio/modem riser",
+   "aliases": [
+    "AMR slot",
+    "AMR"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "communications and networking riser",
+   "aliases": [
+    "CNR slot",
+    "CNR"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "chipset",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "CMOS battery",
+   "aliases": [
+    "RTC battery"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "BIOS chip",
+   "aliases": [
+    "BIOS ROM",
+    "firmware chip"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "flash memory",
+   "aliases": [
+    "flash chip",
+    "flash memory chip"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "CMOS memory",
+   "aliases": [
+    "CMOS RAM",
+    "CMOS chip"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "clock generator",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CPU socket",
+   "aliases": [
+    "processor socket"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "VRM",
+   "aliases": [
+    "voltage regulator module"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "MOSFET",
+   "aliases": [
+    "power MOSFET"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "PMIC",
+   "aliases": [
+    "power management integrated circuit",
+    "power management IC"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "disk controller",
+   "aliases": [
+    "SATA controller"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "floppy disk controller",
+   "aliases": [
+    "floppy controller",
+    "FDC"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "USB controller",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "expansion slot",
+   "aliases": [
+    "card slot",
+    "peripheral card slot"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "PCIe slot",
+   "aliases": [
+    "PCI Express slot",
+    "PCI Express",
+    "PCIe"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "PCI slot",
+   "aliases": [
+    "Peripheral Component Interconnect",
+    "PCI"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "PCI-X slot",
+   "aliases": [
+    "PCI-X",
+    "PCI Extended"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Mini PCIe slot",
+   "aliases": [
+    "Mini PCIe",
+    "Mini PCI Express"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "M.2 slot",
+   "aliases": [
+    "M.2"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "AGP slot",
+   "aliases": [
+    "AGP",
+    "Accelerated Graphics Port"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "ISA slot",
+   "aliases": [
+    "ISA",
+    "Industry Standard Architecture"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "MCA slot",
+   "aliases": [
+    "Micro Channel slot",
+    "Micro Channel architecture",
+    "Micro Channel",
+    "MCA"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "VESA Local Bus slot",
+   "aliases": [
+    "VLB",
+    "VESA Local Bus"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SBus slot",
+   "aliases": [
+    "SBus"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Zorro slot",
+   "aliases": [
+    "Amiga Zorro",
+    "Zorro bus"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "NuBus slot",
+   "aliases": [
+    "NuBus"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SATA port",
+   "aliases": [
+    "SATA connector",
+    "Serial ATA connector"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "edge connector",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "pin header",
+   "aliases": [
+    "header"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "ribbon cable",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "flexible flat cable",
+   "aliases": [
+    "FFC cable",
+    "FFC",
+    "flat flex cable"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "PC speaker",
+   "aliases": [
+    "buzzer",
+    "beeper",
+    "internal speaker"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "DIP switch",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "push button",
+   "aliases": [
+    "push switch",
+    "power button"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "capacitor",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "electrolytic capacitor",
+   "aliases": [
+    "aluminum electrolytic capacitor",
+    "aluminium electrolytic capacitor"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "ceramic capacitor",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "tantalum capacitor",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "polymer capacitor",
+   "aliases": [
+    "solid capacitor"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "film capacitor",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "decoupling capacitor",
+   "aliases": [
+    "bypass capacitor"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "supercapacitor",
+   "aliases": [
+    "supercap",
+    "ultracapacitor"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "trimmer",
+   "aliases": [
+    "trimmer capacitor",
+    "trimpot"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "resistor",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "bleeder resistor",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "pull-up resistor",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "zero-ohm link",
+   "aliases": [
+    "zero-ohm resistor",
+    "0 ohm resistor"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "potentiometer",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "thermistor",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "varistor",
+   "aliases": [
+    "metal-oxide varistor",
+    "MOV"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "inductor",
+   "aliases": [
+    "choke"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "ferrite core",
+   "aliases": [
+    "ferrite bead"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "diode",
+   "aliases": [
+    "p-n diode"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "transient-voltage-suppression diode",
+   "aliases": [
+    "TVS diode"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "rectifier",
+   "aliases": [
+    "bridge rectifier"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "transistor",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "thyristor",
+   "aliases": [
+    "silicon-controlled rectifier"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "opto-isolator",
+   "aliases": [
+    "optocoupler"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "voltage reference",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "crystal oscillator",
+   "aliases": [
+    "quartz crystal oscillator"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "ceramic resonator",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "fuse",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "resettable fuse",
+   "aliases": [
+    "polyfuse",
+    "PTC fuse"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "thermal cutoff",
+   "aliases": [
+    "thermal fuse"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "relay",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "sensor",
+   "aliases": [
+    "temperature sensor"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Hall-effect sensor",
+   "aliases": [
+    "Hall sensor"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "integrated circuit",
+   "aliases": [
+    "chip",
+    "microchip"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "FPGA",
+   "aliases": [
+    "field-programmable gate array"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "sound chip",
+   "aliases": [
+    "audio chip"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "programmable sound generator",
+   "aliases": [
+    "PSG"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "RAMDAC",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "video display controller",
+   "aliases": [
+    "VDC",
+    "video display processor"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "CPU",
+   "aliases": [
+    "processor",
+    "central processing unit"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "GPU",
+   "aliases": [
+    "graphics card",
+    "video card",
+    "graphics processing unit"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "power supply",
+   "aliases": [
+    "PSU",
+    "power supply unit",
+    "modular power supply",
+    "Pico PSU"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "printed circuit board",
+   "aliases": [
+    "PCB",
+    "circuit board"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "transistor",
+   "aliases": [
+    "bipolar junction transistor",
+    "BJT",
+    "field-effect transistor",
+    "FET"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "MOSFET",
+   "aliases": [
+    "power MOSFET",
+    "PMOS",
+    "NMOS",
+    "MOS transistor",
+    "metal-oxide-semiconductor field-effect transistor"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "JFET",
+   "aliases": [
+    "junction field-effect transistor"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "diode",
+   "aliases": [
+    "rectifier"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "bridge rectifier",
+   "aliases": [
+    "diode bridge"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Schottky diode",
+   "aliases": [
+    "hot carrier diode"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Zener diode",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "TVS diode",
+   "aliases": [
+    "transient voltage suppression diode",
+    "transient voltage suppressor"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LED",
+   "aliases": [
+    "light-emitting diode",
+    "front-panel LED"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "laser diode",
+   "aliases": [
+    "optical drive laser"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "photodiode",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "integrated circuit",
+   "aliases": [
+    "microchip",
+    "chip",
+    "MOS integrated circuit",
+    "hybrid integrated circuit"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "microcontroller",
+   "aliases": [
+    "MCU"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "programmable logic device",
+   "aliases": [
+    "PLD"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FPGA",
+   "aliases": [
+    "field-programmable gate array"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "CPLD",
+   "aliases": [
+    "complex programmable logic device"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Hall-effect sensor",
+   "aliases": [
+    "Hall sensor"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "optocoupler",
+   "aliases": [
+    "opto-isolator",
+    "photocoupler"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "seven-segment display",
+   "aliases": [
+    "7-segment display",
+    "debug LED display"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CMOS battery",
+   "aliases": [
+    "battery"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "resistor",
+   "aliases": [
+    "power resistor"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "resistor network",
+   "aliases": [
+    "resistor array"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "potentiometer",
+   "aliases": [
+    "variable resistor"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "trimpot",
+   "aliases": [
+    "trimmer potentiometer"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "varistor",
+   "aliases": [
+    "MOV",
+    "metal oxide varistor",
+    "voltage-dependent resistor"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "capacitor",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "ceramic capacitor",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "film capacitor",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "electrolytic capacitor",
+   "aliases": [
+    "aluminum electrolytic capacitor"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "tantalum capacitor",
+   "aliases": [
+    "tantalum electrolytic capacitor"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "polymer capacitor",
+   "aliases": [
+    "OS-CON",
+    "solid capacitor"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "supercapacitor",
+   "aliases": [
+    "electric double-layer capacitor",
+    "ultracapacitor"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "trimmer capacitor",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "safety capacitor",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "filter capacitor",
+   "aliases": [
+    "bulk capacitor",
+    "reservoir capacitor"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "coupling capacitor",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "decoupling capacitor",
+   "aliases": [
+    "bypass capacitor",
+    "buffer capacitor"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "inductor",
+   "aliases": [
+    "choke",
+    "coil"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "transformer",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ferrite bead",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "electric motor",
+   "aliases": [
+    "motor"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "PC speaker",
+   "aliases": [
+    "speaker",
+    "loudspeaker",
+    "buzzer",
+    "beeper",
+    "internal speaker",
+    "piezo buzzer"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "thermistor",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "crystal oscillator",
+   "aliases": [
+    "oscillator",
+    "crystal",
+    "quartz crystal"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ceramic resonator",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "connector",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "socket",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "pin header",
+   "aliases": [
+    "header"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "power switch",
+   "aliases": [
+    "switch",
+    "power button"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "DIP switch",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "voltage selector switch",
+   "aliases": [
+    "input voltage switch"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "relay",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "fuse",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "resettable fuse",
+   "aliases": [
+    "PolySwitch",
+    "polyfuse",
+    "PTC fuse"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "inrush current limiter",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "heatsink",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "case fan",
+   "aliases": [
+    "fan",
+    "cooling fan"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "centrifugal fan",
+   "aliases": [
+    "blower fan",
+    "blower"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "heat pipe",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "vapor chamber",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "liquid cooling",
+   "aliases": [
+    "water cooling",
+    "water cooling loop",
+    "liquid cooler",
+    "water cooler"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Peltier cooler",
+   "aliases": [
+    "thermoelectric cooler",
+    "Peltier element"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CPU power connector",
+   "aliases": [
+    "EPS12V connector",
+    "ATX12V power connector",
+    "P4 connector",
+    "processor power connector",
+    "ATX12V connector"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "PCIe power connector",
+   "aliases": [
+    "PCI Express power connector"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "RAM",
+   "aliases": [
+    "memory",
+    "system memory",
+    "main memory",
+    "physical memory",
+    "system RAM",
+    "random access memory",
+    "physical RAM",
+    "DDR memory"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "VRAM",
+   "aliases": [
+    "video RAM",
+    "video memory",
+    "GPU memory",
+    "framebuffer memory",
+    "frame buffer memory"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "cache chip",
+   "aliases": [
+    "cache memory"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "ROM chip",
+   "aliases": [
+    "ROM",
+    "read-only memory",
+    "boot ROM",
+    "expansion ROM"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "flash chip",
+   "aliases": [
+    "flash memory",
+    "flash memory chip"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "CPU",
+   "aliases": [
+    "processor",
+    "main processor",
+    "central processing unit",
+    "host processor",
+    "Intel processor",
+    "AMD processor"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "motherboard",
+   "aliases": [
+    "main board",
+    "mainboard",
+    "system board"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "circuit board",
+   "aliases": [
+    "PCB",
+    "printed circuit board"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "graphics card",
+   "aliases": [
+    "GPU",
+    "video card",
+    "graphics board",
+    "graphics chip",
+    "video controller"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "network card",
+   "aliases": [
+    "NIC",
+    "network interface card",
+    "network adapter",
+    "Ethernet card",
+    "Ethernet adapter",
+    "Ethernet controller",
+    "network controller",
+    "MAC controller"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "sound card",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "capture card",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "TV tuner card",
+   "aliases": [
+    "TV card",
+    "tuner card",
+    "DVB card"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "expansion card",
+   "aliases": [
+    "PCI card",
+    "PCIe card",
+    "ISA card",
+    "interface card",
+    "PCI board"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "accelerator card",
+   "aliases": [
+    "hardware accelerator",
+    "crypto accelerator"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "SCSI card",
+   "aliases": [
+    "SCSI controller",
+    "SCSI host adapter",
+    "host bus adapter",
+    "host adapter",
+    "HBA"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "RAID controller",
+   "aliases": [
+    "RAID card"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "storage controller",
+   "aliases": [
+    "disk controller"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "USB controller",
+   "aliases": [
+    "USB host controller",
+    "xHCI host controller",
+    "OHCI controller",
+    "EHCI controller"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "floppy controller",
+   "aliases": [
+    "floppy disk controller"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "floppy drive",
+   "aliases": [
+    "floppy disk drive"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "hard drive",
+   "aliases": [
+    "hard disk",
+    "HDD",
+    "hard disk drive",
+    "SCSI disk"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "optical drive",
+   "aliases": [
+    "CD-ROM drive",
+    "CD drive",
+    "DVD drive"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "tape drive",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "CPU socket",
+   "aliases": [
+    "processor socket"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "PCI slot",
+   "aliases": [
+    "expansion slot"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "PCI bridge",
+   "aliases": [
+    "PCI-PCI bridge"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "southbridge",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "interrupt controller",
+   "aliases": [
+    "IRQ controller",
+    "interrupt chip",
+    "PIC"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "DMA controller",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "keyboard controller",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "embedded controller",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "baseboard management controller",
+   "aliases": [
+    "BMC",
+    "management controller"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TPM",
+   "aliases": [
+    "Trusted Platform Module"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "real-time clock",
+   "aliases": [
+    "RTC",
+    "CMOS clock",
+    "hardware clock"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "crystal oscillator",
+   "aliases": [
+    "oscillator",
+    "external oscillator"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "voltage regulator",
+   "aliases": [
+    "VRM",
+    "voltage regulator module",
+    "supply regulator",
+    "multi-phase controller"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "case fan",
+   "aliases": [
+    "fan",
+    "cooling fan",
+    "PWM fan",
+    "smart fan"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "CPU cooler",
+   "aliases": [
+    "CPU fan"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "fan controller",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "temperature sensor",
+   "aliases": [
+    "thermal sensor",
+    "digital temperature sensor",
+    "thermal diode"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "hardware monitoring chip",
+   "aliases": [
+    "monitoring chip",
+    "hardware monitor"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LED",
+   "aliases": [
+    "indicator LED",
+    "front-panel LED",
+    "RGB LED"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "resistor",
+   "aliases": [
+    "shunt resistor",
+    "sense resistor",
+    "pull-down resistor"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "transistor",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "backplane",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "digital signal processor",
+   "aliases": [
+    "DSP",
+    "signal processor"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "expansion card",
+   "aliases": [
+    "add-in card",
+    "PnP card",
+    "PCI Express adapter"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "optical drive",
+   "aliases": [
+    "CD-ROM drive",
+    "disc drive"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "network card",
+   "aliases": [
+    "NIC",
+    "NIC card",
+    "network adapter",
+    "Ethernet controller",
+    "Ethernet network adapter"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Wi-Fi card",
+   "aliases": [
+    "wireless network adapter",
+    "WLAN adapter",
+    "wireless card",
+    "Wi-Fi chipset",
+    "wireless network card"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "baseboard management controller",
+   "aliases": [
+    "BMC",
+    "management processor"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "programmable interrupt controller",
+   "aliases": [
+    "interrupt controller",
+    "PIC",
+    "8259"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "RAM",
+   "aliases": [
+    "memory module",
+    "ECC memory",
+    "ECC RAM",
+    "installed memory",
+    "memory",
+    "random access memory"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "CPU",
+   "aliases": [
+    "processor",
+    "Xeon processor",
+    "Atom processor",
+    "RISC processor",
+    "central processing unit"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "hard drive",
+   "aliases": [
+    "IDE disk",
+    "SATA disk",
+    "hard disk",
+    "HDD"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "graphics card",
+   "aliases": [
+    "video card",
+    "GPU",
+    "display adapter",
+    "VGA card",
+    "video board",
+    "graphics processor"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "voltage regulator",
+   "aliases": [
+    "VRM",
+    "power regulator",
+    "voltage regulator module",
+    "current regulator"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "chipset",
+   "aliases": [
+    "PCI chipset"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "northbridge",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "case fan",
+   "aliases": [
+    "fan",
+    "PWM fan",
+    "cooling fan"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "LED",
+   "aliases": [
+    "front-panel LED",
+    "RGB LED",
+    "addressable RGB LED",
+    "multicolor LED",
+    "mute LED",
+    "flash LED"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "radio card",
+   "aliases": [
+    "FM radio card"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "TV tuner card",
+   "aliases": [
+    "tuner card",
+    "tuner module",
+    "digital TV card",
+    "DVB-T card",
+    "bttv card"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "USB card",
+   "aliases": [
+    "USB expansion card"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "resistor",
+   "aliases": [
+    "sense resistor",
+    "scaling resistor"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "liquid cooler",
+   "aliases": [
+    "CPU liquid cooler",
+    "water cooler",
+    "AIO cooler"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "temperature sensor",
+   "aliases": [
+    "temp sensor",
+    "thermal sensor"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "SCSI card",
+   "aliases": [
+    "SCSI adapter",
+    "SCSI host adapter"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "motherboard",
+   "aliases": [
+    "mainboard"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "sound chip",
+   "aliases": [
+    "audio codec",
+    "AC97 chip"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "flash memory chip",
+   "aliases": [
+    "NAND chip",
+    "flash ROM",
+    "flash chip",
+    "NAND flash"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "accelerator card",
+   "aliases": [
+    "compute accelerator",
+    "coherent accelerator"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "PC speaker",
+   "aliases": [
+    "internal speaker",
+    "beeper"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "FPGA",
+   "aliases": [
+    "FPGA chip"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "expansion slot",
+   "aliases": [
+    "bus slot"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "PCI bridge",
+   "aliases": [
+    "PCI-X bridge"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DSP chip",
+   "aliases": [
+    "digital signal processor",
+    "DSP"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "CMOS RAM",
+   "aliases": [
+    "parameter RAM",
+    "PRAM",
+    "NVRAM"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "system management controller",
+   "aliases": [
+    "SMC"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "capture card",
+   "aliases": [
+    "grabber card",
+    "frame grabber"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "SSD",
+   "aliases": [
+    "solid state drive"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "TPM",
+   "aliases": [
+    "TPM chip",
+    "Trusted Platform Module"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "CPU",
+   "aliases": [
+    "processor",
+    "central processing unit"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "RAM",
+   "aliases": [
+    "memory",
+    "system memory",
+    "system RAM"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "graphics card",
+   "aliases": [
+    "graphics adapter",
+    "GPU",
+    "video card",
+    "gfx board"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "hard drive",
+   "aliases": [
+    "hard disk",
+    "HDD",
+    "ATA disk",
+    "disk"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "network card",
+   "aliases": [
+    "NIC",
+    "network adapter",
+    "Ethernet controller",
+    "Ethernet card"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "sound card",
+   "aliases": [
+    "audio controller",
+    "audio card"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "case fan",
+   "aliases": [
+    "fan",
+    "system fan",
+    "cooling fan",
+    "sys fan",
+    "DC fan"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "temperature sensor",
+   "aliases": [
+    "thermal sensor"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "LED",
+   "aliases": [
+    "front-panel LED",
+    "light-emitting diode",
+    "red LED",
+    "IR LED"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "resistor",
+   "aliases": [
+    "pull-up resistor",
+    "shunt resistor",
+    "pullup resistor",
+    "sense resistor",
+    "divider resistor",
+    "voltage divider resistor",
+    "scaling resistor"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "diode",
+   "aliases": [
+    "anti-parallel diode"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "USB controller",
+   "aliases": [
+    "xHCI controller",
+    "serial bus controller"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "hardware monitor chip",
+   "aliases": [
+    "hardware monitoring chip",
+    "sensor chip",
+    "LM78-like chip"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "pump",
+   "aliases": [
+    "water pump",
+    "coolant pump"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "voltage regulator",
+   "aliases": [
+    "VRM",
+    "voltage regulator module",
+    "switching regulator",
+    "step-down switching regulator"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "carrier board",
+   "aliases": [
+    "carrier card"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "interrupt controller",
+   "aliases": [
+    "PIC",
+    "programmable interrupt controller",
+    "LPC interrupt controller"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SCSI controller",
+   "aliases": [
+    "SCSI card",
+    "SCSI host adapter",
+    "SCSI chip"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "disk controller",
+   "aliases": [
+    "hard disk controller",
+    "IDE controller"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "floppy disk controller",
+   "aliases": [
+    "floppy controller",
+    "FDC",
+    "FD controller"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "switch",
+   "aliases": [
+    "power switch",
+    "physical switch",
+    "mechanical switch"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "watchdog timer",
+   "aliases": [
+    "watchdog card",
+    "hardware watchdog",
+    "watchdog timer card"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "accelerator card",
+   "aliases": [
+    "hardware accelerator",
+    "HW accelerator"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "FPGA card",
+   "aliases": [
+    "FPGA",
+    "field-programmable gate array"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "chipset",
+   "aliases": [
+    "Intel chipset"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "expansion card",
+   "aliases": [
+    "extension board",
+    "expansion board",
+    "add-in card"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "expansion slot",
+   "aliases": [
+    "slot"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "PC speaker",
+   "aliases": [
+    "beeper",
+    "internal speaker"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "VGA feature connector",
+   "aliases": [
+    "feature connector"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TV tuner card",
+   "aliases": [
+    "TV tuner",
+    "tuner chip",
+    "TV adapter",
+    "TV card",
+    "SAA7134 card"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "UART",
+   "aliases": [
+    "UART chip"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "audio codec",
+   "aliases": [
+    "codec chip",
+    "audio codec chip"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Bluetooth chip",
+   "aliases": [
+    "Bluetooth card",
+    "Bluetooth module"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "pin header",
+   "aliases": [
+    "header"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "ATM card",
+   "aliases": [
+    "ATM adapter"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PCI bridge",
+   "aliases": [
+    "PCIe bridge",
+    "PCI Express bridge"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Zorro card",
+   "aliases": [
+    "Zorro board"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "real-time clock",
+   "aliases": [
+    "RTC",
+    "RTC chip",
+    "time-of-day clock",
+    "RTC clock"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "voltage regulator",
+   "aliases": [
+    "VRM",
+    "voltage regulator module",
+    "multiphase voltage regulator",
+    "switching regulator"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "buck converter",
+   "aliases": [
+    "buck regulator",
+    "synchronous buck regulator",
+    "step-down regulator",
+    "buck controller",
+    "switching regulator",
+    "DC-DC converter"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ROM chip",
+   "aliases": [
+    "ROM",
+    "PCI ROM",
+    "option ROM"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "BIOS chip",
+   "aliases": [
+    "BIOS ROM"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "RAM",
+   "aliases": [
+    "memory",
+    "random-access memory"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "expansion card",
+   "aliases": [
+    "add-on card",
+    "PCI card"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "optical drive",
+   "aliases": [
+    "CD drive",
+    "CD-ROM drive"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "video memory",
+   "aliases": [
+    "VRAM",
+    "graphics memory",
+    "video RAM"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "PCIe slot",
+   "aliases": [
+    "PCI Express slot"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "chipset",
+   "aliases": [
+    "system chipset"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "graphics card",
+   "aliases": [
+    "GPU",
+    "video card",
+    "graphic card",
+    "video adapter",
+    "graphics controller"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "clock generator",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "serial card",
+   "aliases": [
+    "synchronous serial card"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "RAID controller",
+   "aliases": [
+    "RAID card",
+    "PCI RAID controller"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "hard drive",
+   "aliases": [
+    "HDD",
+    "hard disk",
+    "disk drive",
+    "SCSI disk",
+    "SCSI hard disk",
+    "SAS disk"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "programmable interval timer",
+   "aliases": [
+    "PIT timer",
+    "programmable timer",
+    "PIT"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Thunderbolt controller",
+   "aliases": [
+    "Thunderbolt host controller"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Wi-Fi card",
+   "aliases": [
+    "WiFi chip",
+    "wireless LAN adapter",
+    "WLAN adapter",
+    "wireless network card",
+    "Wi-Fi chip"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "CPU",
+   "aliases": [
+    "processor",
+    "central processing unit",
+    "multicore processor"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Zip drive",
+   "aliases": [
+    "Iomega Zip drive"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "network card",
+   "aliases": [
+    "NIC",
+    "network adapter",
+    "LAN adapter",
+    "network chip",
+    "ARCnet card",
+    "iWARP adapter",
+    "fiber adapter",
+    "server adapter"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "DIMM",
+   "aliases": [
+    "dual in-line memory module"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "LED",
+   "aliases": [
+    "front-panel LED",
+    "light-emitting diode",
+    "status LED"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "TV tuner card",
+   "aliases": [
+    "TV card",
+    "DVB card",
+    "TV capture card",
+    "DVB-C card",
+    "DVB adapter",
+    "tuner card"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "capture card",
+   "aliases": [
+    "video capture card",
+    "frame grabber",
+    "grabber board"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "radio card",
+   "aliases": [
+    "FM card",
+    "FM tuner card",
+    "radio tuner card"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "video decoder chip",
+   "aliases": [
+    "decoder chip"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "daughterboard",
+   "aliases": [
+    "daughter card",
+    "daughtercard"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Mini PCIe card",
+   "aliases": [
+    "MiniCard",
+    "PCI Express Mini Card",
+    "Mini PCI Express",
+    "Mini Card"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "capacitor",
+   "aliases": [
+    "tuning capacitor",
+    "variable capacitor"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "case fan",
+   "aliases": [
+    "fan",
+    "cooling fan",
+    "GPU fan",
+    "chipset fan",
+    "motherboard fan"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "resistor",
+   "aliases": [
+    "pull-up resistor",
+    "current sense resistor",
+    "termination resistor",
+    "shunt resistor",
+    "sense resistor"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "hardware monitor chip",
+   "aliases": [
+    "hardware monitoring chipset",
+    "monitoring chip",
+    "sensor chip",
+    "hardware monitoring chip",
+    "monitoring chipset",
+    "hardware monitor"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "southbridge",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "power connector",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "diode",
+   "aliases": [
+    "discrete diode"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "pump",
+   "aliases": [
+    "water pump",
+    "cooling pump"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "transistor",
+   "aliases": [
+    "thermal transistor",
+    "pass transistor",
+    "sensing transistor"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "motherboard",
+   "aliases": [
+    "baseboard",
+    "base board",
+    "mainboard"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "CMOS battery",
+   "aliases": [
+    "backup battery",
+    "RTC battery"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "fan controller",
+   "aliases": [
+    "PWM fan controller",
+    "fan speed controller"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "embedded controller",
+   "aliases": [
+    "ACPI embedded controller"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "host bus adapter",
+   "aliases": [
+    "HBA",
+    "host adapter",
+    "SCSI card",
+    "SCSI board",
+    "SCSI host adapter",
+    "SCSI controller"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "SCSI cable",
+   "aliases": [
+    "SCSI bus cable"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "time card",
+   "aliases": [
+    "PTP time card"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "flash memory chip",
+   "aliases": [
+    "flash chip"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "baseboard management controller",
+   "aliases": [
+    "BMC",
+    "embedded management processor",
+    "management processor"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "FPGA card",
+   "aliases": [
+    "FPGA board"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "power switch",
+   "aliases": [
+    "power button"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "PCIe switch",
+   "aliases": [
+    "PCI Express switch"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "high bandwidth memory",
+   "aliases": [
+    "HBM"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "CPU",
+   "aliases": [
+    "processor",
+    "x86 processor",
+    "x64 processor",
+    "ARM processor",
+    "central processing unit"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "RAM",
+   "aliases": [
+    "memory",
+    "main memory",
+    "system memory",
+    "physical memory",
+    "external RAM",
+    "memory module",
+    "random-access memory"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "motherboard",
+   "aliases": [
+    "main board",
+    "mainboard"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "graphics card",
+   "aliases": [
+    "GPU",
+    "video card",
+    "video accelerator"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "hard drive",
+   "aliases": [
+    "hard disk",
+    "HDD",
+    "physical disk",
+    "hard disk drive"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "network card",
+   "aliases": [
+    "NIC",
+    "network interface card",
+    "network adapter",
+    "Ethernet card"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "sound card",
+   "aliases": [
+    "audio card"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "DIMM slot",
+   "aliases": [
+    "memory slot",
+    "RAM slot"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "ROM chip",
+   "aliases": [
+    "ROM",
+    "read-only memory",
+    "expansion ROM",
+    "option ROM"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "expansion card",
+   "aliases": [
+    "add-in board",
+    "add-in card",
+    "interface card",
+    "ISA PnP card",
+    "Zorro board",
+    "ISA card"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "chipset",
+   "aliases": [
+    "SiS chipset"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "resistor",
+   "aliases": [
+    "pull-down resistor"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "LED",
+   "aliases": [
+    "case LED",
+    "front-panel LED",
+    "device LED"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "TV tuner card",
+   "aliases": [
+    "DVB card",
+    "TV tuner",
+    "tuner card"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "tape drive",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "microcontroller",
+   "aliases": [
+    "MCU"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "PC speaker",
+   "aliases": [
+    "internal speaker",
+    "built-in speaker",
+    "beeper"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "VRM",
+   "aliases": [
+    "voltage regulator",
+    "regulator",
+    "voltage regulator module"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "real-time clock",
+   "aliases": [
+    "RTC"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "USB controller",
+   "aliases": [
+    "USB host controller",
+    "universal host controller",
+    "open host controller",
+    "Type-C controller"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "disk controller",
+   "aliases": [
+    "SATA controller",
+    "ATA controller",
+    "IDE controller"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "SCSI card",
+   "aliases": [
+    "SCSI adapter",
+    "SCSI host adapter",
+    "SCSI controller",
+    "host bus adapter",
+    "HBA",
+    "bus adapter"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "DSP",
+   "aliases": [
+    "DSP processor",
+    "DSP chip",
+    "digital signal processor"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "AI accelerator",
+   "aliases": [
+    "AI accelerator card"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "floppy controller",
+   "aliases": [
+    "floppy disk controller",
+    "FDC"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "DMA controller",
+   "aliases": [
+    "system DMA controller"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "interrupt controller",
+   "aliases": [
+    "system interrupt controller",
+    "PIC",
+    "programmable interrupt controller"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "crystal oscillator",
+   "aliases": [
+    "quartz oscillator"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PCI bridge",
+   "aliases": [
+    "PCI-to-PCI bridge"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "processor card",
+   "aliases": [
+    "CPU card"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "video encoder chip",
+   "aliases": [
+    "encoder chip",
+    "MPEG encoding chip",
+    "encoding chip"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "watchdog card",
+   "aliases": [
+    "WDT card",
+    "watchdog timer card"
+   ],
+   "judge": "heisenbug"
+  }
+ ]
+}

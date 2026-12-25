@@ -1,0 +1,415 @@
+{
+ "computer-component": [
+  {
+   "name": "loop heat pipe",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Rare in desktop cooling",
+   "n": [
+    1
+   ]
+  },
+  {
+   "name": "liquid cooler",
+   "aliases": [
+    "water cooler",
+    "water cooling",
+    "liquid cooling"
+   ],
+   "judge": "npe",
+   "why": "Common internal cooling assembly",
+   "n": [
+    2
+   ]
+  },
+  {
+   "name": "80-column card",
+   "aliases": [
+    "80-column text card"
+   ],
+   "judge": "heisenbug",
+   "why": "Historical Apple II expansion card",
+   "n": [
+    3
+   ]
+  },
+  {
+   "name": "magnetic-core memory",
+   "aliases": [
+    "core memory"
+   ],
+   "judge": "race",
+   "confidence": "low",
+   "why": "Barely used in desktop machines",
+   "n": [
+    4
+   ]
+  },
+  {
+   "name": "memory management unit",
+   "aliases": [
+    "MMU",
+    "MMU chip",
+    "memory management unit chip"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Usually on-die; discrete chips rare",
+   "n": [
+    5,
+    38
+   ]
+  },
+  {
+   "name": "combo drive",
+   "aliases": [],
+   "judge": "race",
+   "why": "Named kind of optical drive",
+   "n": [
+    6
+   ]
+  },
+  {
+   "name": "System Controller Hub",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Intel-specific, mostly mobile chipset",
+   "n": [
+    7
+   ]
+  },
+  {
+   "name": "DMA controller",
+   "aliases": [
+    "direct memory access controller"
+   ],
+   "judge": "race",
+   "why": "Discrete chip on early PCs",
+   "n": [
+    8
+   ]
+  },
+  {
+   "name": "UART",
+   "aliases": [
+    "USART",
+    "UART chip"
+   ],
+   "judge": "race",
+   "why": "Serial chip on boards, cards",
+   "n": [
+    9
+   ]
+  },
+  {
+   "name": "programmable interval timer",
+   "aliases": [
+    "interval timer",
+    "timer chip",
+    "PIT"
+   ],
+   "judge": "heisenbug",
+   "why": "Discrete motherboard timer chip",
+   "n": [
+    10,
+    37
+   ]
+  },
+  {
+   "name": "programmable peripheral interface",
+   "aliases": [
+    "PPI chip"
+   ],
+   "judge": "heisenbug",
+   "why": "Discrete chip on original PC",
+   "n": [
+    11
+   ]
+  },
+  {
+   "name": "address latch",
+   "aliases": [
+    "latch chip"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Very generic support logic",
+   "n": [
+    12
+   ]
+  },
+  {
+   "name": "bus controller",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Discrete chip on early PCs",
+   "n": [
+    13
+   ]
+  },
+  {
+   "name": "bus arbiter",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Mostly multiprocessor boards",
+   "n": [
+    14
+   ]
+  },
+  {
+   "name": "Apple Communication Slot",
+   "aliases": [
+    "Comm Slot"
+   ],
+   "judge": "heisenbug",
+   "why": "Historical internal Mac slot",
+   "n": [
+    15,
+    30
+   ]
+  },
+  {
+   "name": "SBus slot",
+   "aliases": [
+    "SBus"
+   ],
+   "judge": "heisenbug",
+   "why": "Internal Sun expansion slot",
+   "n": [
+    16,
+    28
+   ]
+  },
+  {
+   "name": "APU",
+   "aliases": [
+    "accelerated processing unit"
+   ],
+   "judge": "race",
+   "why": "Kind of processor chip",
+   "n": [
+    17
+   ]
+  },
+  {
+   "name": "NPU",
+   "aliases": [
+    "neural processing unit"
+   ],
+   "judge": "race",
+   "confidence": "low",
+   "why": "Usually an on-die block",
+   "n": [
+    18
+   ]
+  },
+  {
+   "name": "converged network adapter",
+   "aliases": [
+    "CNA"
+   ],
+   "judge": "heisenbug",
+   "why": "Named kind of adapter card",
+   "n": [
+    19
+   ]
+  },
+  {
+   "name": "voltage regulator module",
+   "aliases": [
+    "VRM"
+   ],
+   "judge": "leak",
+   "why": "Listed in scope",
+   "n": [
+    20
+   ]
+  },
+  {
+   "name": "audio/modem riser",
+   "aliases": [
+    "AMR",
+    "AMR slot"
+   ],
+   "judge": "heisenbug",
+   "why": "Historical motherboard riser",
+   "n": [
+    21
+   ]
+  },
+  {
+   "name": "communications and networking riser",
+   "aliases": [
+    "CNR",
+    "CNR slot"
+   ],
+   "judge": "heisenbug",
+   "why": "Historical motherboard riser",
+   "n": [
+    22
+   ]
+  },
+  {
+   "name": "Advanced Communications Riser",
+   "aliases": [
+    "ACR slot"
+   ],
+   "judge": "heisenbug",
+   "why": "Historical motherboard riser",
+   "n": [
+    23
+   ]
+  },
+  {
+   "name": "PCI-X slot",
+   "aliases": [
+    "PCI-X"
+   ],
+   "judge": "race",
+   "why": "Internal expansion slot",
+   "n": [
+    24
+   ]
+  },
+  {
+   "name": "Micro Channel slot",
+   "aliases": [
+    "MCA slot",
+    "Micro Channel architecture"
+   ],
+   "judge": "race",
+   "why": "Historical IBM expansion slot",
+   "n": [
+    25
+   ]
+  },
+  {
+   "name": "NuBus slot",
+   "aliases": [
+    "NuBus"
+   ],
+   "judge": "heisenbug",
+   "why": "Historical Mac expansion slot",
+   "n": [
+    26
+   ]
+  },
+  {
+   "name": "Zorro slot",
+   "aliases": [
+    "Zorro II",
+    "Zorro III"
+   ],
+   "judge": "heisenbug",
+   "why": "Historical Amiga expansion slot",
+   "n": [
+    27
+   ]
+  },
+  {
+   "name": "TURBOchannel slot",
+   "aliases": [
+    "TURBOchannel"
+   ],
+   "judge": "heisenbug",
+   "why": "Historical DEC expansion slot",
+   "n": [
+    29
+   ]
+  },
+  {
+   "name": "SATA Express",
+   "aliases": [
+    "SATA Express port"
+   ],
+   "judge": "heisenbug",
+   "why": "Internal motherboard connector",
+   "n": [
+    31
+   ]
+  },
+  {
+   "name": "integrated circuit",
+   "aliases": [
+    "chip",
+    "microchip"
+   ],
+   "judge": "npe",
+   "why": "Generic soldered electronic component",
+   "n": [
+    32
+   ]
+  },
+  {
+   "name": "daughterboard",
+   "aliases": [
+    "daughter card",
+    "daughtercard"
+   ],
+   "judge": "leak",
+   "why": "Listed in scope",
+   "n": [
+    33
+   ]
+  },
+  {
+   "name": "math coprocessor",
+   "aliases": [
+    "coprocessor",
+    "floating-point coprocessor"
+   ],
+   "judge": "leak",
+   "why": "Separate chip, listed in scope",
+   "n": [
+    34
+   ]
+  },
+  {
+   "name": "clock generator",
+   "aliases": [
+    "clock generator chip"
+   ],
+   "judge": "race",
+   "why": "Listed in scope",
+   "n": [
+    35
+   ]
+  },
+  {
+   "name": "programmable interrupt controller",
+   "aliases": [
+    "interrupt controller",
+    "PIC"
+   ],
+   "judge": "race",
+   "why": "Discrete chip on early PCs",
+   "n": [
+    36
+   ]
+  },
+  {
+   "name": "network processor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Mostly in networking equipment",
+   "n": [
+    39
+   ]
+  },
+  {
+   "name": "LIF socket",
+   "aliases": [
+    "low insertion force socket"
+   ],
+   "judge": "heisenbug",
+   "why": "Kind of internal chip socket",
+   "n": [
+    40
+   ]
+  }
+ ]
+}

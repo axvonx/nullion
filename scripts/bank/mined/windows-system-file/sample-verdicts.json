@@ -1,0 +1,102 @@
+{
+ "wlrmdr.exe": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real Windows binary (Windows Logon Reminder), listed in LOLBAS OSBinaries; obscure so Heisenbug fits."
+ },
+ "netstat.exe": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Built-in System32 command, in Wikipedia Windows files/commands; widely known, npe fits."
+ },
+ "scriptrunner.exe": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Windows OS binary in System32 listed in LOLBAS; obscure."
+ },
+ "getuname.dll": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real System32 DLL (Unicode character names for charmap), ReactOS mirrors it; deep internals."
+ },
+ "tahoma.ttf": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Tahoma font ships with Windows (shipped assets), but a font file is known to few as a file; race fits better than leak."
+ },
+ "serialui.dll": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real System32 DLL (serial port dialogs); obscure."
+ },
+ "NTDETECT.COM": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Legacy NT boot file with Wikipedia article; scope lists it as heisenbug but race is close enough."
+ },
+ "wshom.ocx": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Windows Script Host object model, ships in System32; obscure."
+ },
+ "netevent.dll": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real System32 DLL with network event messages; obscure."
+ },
+ "runscripthelper.exe": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Windows 10 System32 binary listed in LOLBAS; obscure."
+ },
+ "more.com": {
+  "member": true,
+  "tier_ok": true,
+  "why": "MS-DOS and Windows external command (more.com); fairly known to DOS users."
+ },
+ "main.cpl": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real System32 control panel module (mouse settings), explicitly in scope as control panel modules; ReactOS has it."
+ },
+ "rasapi32.dll": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real System32 RAS API DLL; obscure."
+ },
+ "winlogon.exe": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Core System32 process with Wikipedia article; known to systems people."
+ },
+ "ntoskrnl.exe": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Windows NT kernel image with Wikipedia article; scope lists it as leak."
+ },
+ "lsasrv.dll": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real System32 LSA server DLL; obscure."
+ },
+ "pidgen.dll": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real System32 product ID generation DLL; obscure."
+ },
+ "msgsm32.acm": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real System32 GSM audio codec driver; obscure."
+ },
+ "nddeapi.dll": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real System32 Network DDE API DLL; obscure."
+ },
+ "mciseq.dll": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real System32 MIDI sequencer MCI driver; obscure."
+ }
+}

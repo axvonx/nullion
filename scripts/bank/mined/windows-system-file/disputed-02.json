@@ -1,0 +1,534 @@
+[
+ {
+  "n": 1,
+  "name": "hiberfil.sys",
+  "a": {
+   "name": "hiberfil.sys",
+   "aliases": [
+    "hiberfil"
+   ],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 2,
+  "name": "swapfile.sys",
+  "a": {
+   "name": "swapfile.sys",
+   "aliases": [
+    "swapfile"
+   ],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 3,
+  "name": "Thumbs.db",
+  "a": {
+   "name": "Thumbs.db",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 4,
+  "name": "desktop.ini",
+  "a": {
+   "name": "desktop.ini",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 5,
+  "name": "boot.ini",
+  "a": {
+   "name": "boot.ini",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 6,
+  "name": "ntdll.dll",
+  "a": {
+   "name": "ntdll.dll",
+   "aliases": [
+    "ntdll"
+   ],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 7,
+  "name": "user32.dll",
+  "a": {
+   "name": "user32.dll",
+   "aliases": [
+    "user32"
+   ],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 8,
+  "name": "gdi32.dll",
+  "a": {
+   "name": "gdi32.dll",
+   "aliases": [
+    "gdi32"
+   ],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 9,
+  "name": "win32k.sys",
+  "a": {
+   "name": "win32k.sys",
+   "aliases": [
+    "win32k"
+   ],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 10,
+  "name": "NTUSER.DAT",
+  "a": {
+   "name": "NTUSER.DAT",
+   "aliases": [
+    "ntuser"
+   ],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 11,
+  "name": "WinSxS",
+  "a": {
+   "name": "WinSxS",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 12,
+  "name": "SysWOW64",
+  "a": {
+   "name": "SysWOW64",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 13,
+  "name": "Briefcase",
+  "a": null,
+  "b": {
+   "name": "Briefcase",
+   "aliases": [
+    "My Briefcase"
+   ],
+   "judge": "race",
+   "evidence": "Briefcase (Microsoft Windows) (Wikipedia Category:Windows components (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 14,
+  "name": "winsock.dll",
+  "a": null,
+  "b": {
+   "name": "winsock.dll",
+   "aliases": [
+    "winsock"
+   ],
+   "judge": "race",
+   "evidence": "Trumpet Winsock (Wikipedia Category:Windows components (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 15,
+  "name": "Start Menu",
+  "a": null,
+  "b": {
+   "name": "Start Menu",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Start menu (Wikipedia Category:Windows components (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 16,
+  "name": "SELECT.COM",
+  "a": null,
+  "b": {
+   "name": "SELECT.COM",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SELECT (Wikipedia page: List of DOS commands (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 17,
+  "name": "pala.ttf",
+  "a": {
+   "name": "pala.ttf",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites Palatino Linotype (Wikipedia page: List of typefaces included with Microsoft Windows (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 18,
+  "name": "framd.ttf",
+  "a": {
+   "name": "framd.ttf",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites Franklin Gothic (Wikipedia page: List of typefaces included with Microsoft Windows (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 19,
+  "name": "euphemia.ttf",
+  "a": {
+   "name": "euphemia.ttf",
+   "aliases": [
+    "Euphemia"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Euphemia (Wikipedia page: List of typefaces included with Microsoft Windows (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 20,
+  "name": "gautami.ttf",
+  "a": {
+   "name": "gautami.ttf",
+   "aliases": [
+    "Gautami"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Gautami (Wikipedia page: List of typefaces included with Microsoft Windows (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 21,
+  "name": "Inkfree.ttf",
+  "a": {
+   "name": "Inkfree.ttf",
+   "aliases": [
+    "Ink Free"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Ink Free (Wikipedia page: List of typefaces included with Microsoft Windows (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 22,
+  "name": "javatext.ttf",
+  "a": {
+   "name": "javatext.ttf",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites Javanese Text (Wikipedia page: List of typefaces included with Microsoft Windows (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 23,
+  "name": "kalinga.ttf",
+  "a": {
+   "name": "kalinga.ttf",
+   "aliases": [
+    "Kalinga"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Kalinga (Wikipedia page: List of typefaces included with Microsoft Windows (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 24,
+  "name": "kartika.ttf",
+  "a": {
+   "name": "kartika.ttf",
+   "aliases": [
+    "Kartika"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Kartika (Wikipedia page: List of typefaces included with Microsoft Windows (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 25,
+  "name": "kokila.ttf",
+  "a": {
+   "name": "kokila.ttf",
+   "aliases": [
+    "Kokila"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Kokila (Wikipedia page: List of typefaces included with Microsoft Windows (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 26,
+  "name": "latha.ttf",
+  "a": {
+   "name": "latha.ttf",
+   "aliases": [
+    "Latha"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Latha (Wikipedia page: List of typefaces included with Microsoft Windows (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 27,
+  "name": "mangal.ttf",
+  "a": {
+   "name": "mangal.ttf",
+   "aliases": [
+    "Mangal"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Mangal (Wikipedia page: List of typefaces included with Microsoft Windows (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 28,
+  "name": "raavi.ttf",
+  "a": {
+   "name": "raavi.ttf",
+   "aliases": [
+    "Raavi"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Raavi (Wikipedia page: List of typefaces included with Microsoft Windows (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 29,
+  "name": "shruti.ttf",
+  "a": {
+   "name": "shruti.ttf",
+   "aliases": [
+    "Shruti"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Shruti (Wikipedia page: List of typefaces included with Microsoft Windows (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 30,
+  "name": "tunga.ttf",
+  "a": {
+   "name": "tunga.ttf",
+   "aliases": [
+    "Tunga"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Tunga (Wikipedia page: List of typefaces included with Microsoft Windows (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 31,
+  "name": "utsaah.ttf",
+  "a": {
+   "name": "utsaah.ttf",
+   "aliases": [
+    "Utsaah"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Utsaah (Wikipedia page: List of typefaces included with Microsoft Windows (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 32,
+  "name": "vani.ttf",
+  "a": {
+   "name": "vani.ttf",
+   "aliases": [
+    "Vani"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Vani (Wikipedia page: List of typefaces included with Microsoft Windows (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 33,
+  "name": "vijaya.ttf",
+  "a": {
+   "name": "vijaya.ttf",
+   "aliases": [
+    "Vijaya"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Vijaya (Wikipedia page: List of typefaces included with Microsoft Windows (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 34,
+  "name": "vrinda.ttf",
+  "a": {
+   "name": "vrinda.ttf",
+   "aliases": [
+    "Vrinda"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Vrinda (font)|Vrinda (Wikipedia page: List of typefaces included with Microsoft Windows (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 35,
+  "name": "aparaj.ttf",
+  "a": {
+   "name": "aparaj.ttf",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites Aparajita (Wikipedia page: List of typefaces included with Microsoft Windows (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 36,
+  "name": "Shonar.ttc",
+  "a": {
+   "name": "Shonar.ttc",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites Shonar Bangla (Wikipedia page: List of typefaces included with Microsoft Windows (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 37,
+  "name": "Nirmala.ttf",
+  "a": {
+   "name": "Nirmala.ttf",
+   "aliases": [
+    "Nirmala UI"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Nirmala UI (Wikipedia page: List of typefaces included with Microsoft Windows (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 38,
+  "name": "iskpota.ttf",
+  "a": {
+   "name": "iskpota.ttf",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites Iskoola Pota (Wikipedia page: List of typefaces included with Microsoft Windows (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 39,
+  "name": "daunpenh.ttf",
+  "a": {
+   "name": "daunpenh.ttf",
+   "aliases": [
+    "DaunPenh"
+   ],
+   "judge": "heisenbug",
+   "evidence": "DaunPenh (Wikipedia page: List of typefaces included with Microsoft Windows (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 40,
+  "name": "moolbor.ttf",
+  "a": {
+   "name": "moolbor.ttf",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites MoolBoran (Wikipedia page: List of typefaces included with Microsoft Windows (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ }
+]

@@ -1,0 +1,60 @@
+{
+ "bitflip": {
+  "name": "Agena",
+  "why": "cautionary: Agena's B2 stepping shipped with the TLB erratum 298. The BIOS workaround for it cost noticeable performance, and the fix came only with the B3 stepping."
+ },
+ "womm": [],
+ "womm_none": "No candidate has a clear reputation as a joke or shibboleth: Thunderbird, Barton, Thuban, Excavator and Bobcat are sincere answers, and ClawHammer is an ordinary enthusiast memory.",
+ "contenders": {
+  "bitflip": [
+   {
+    "name": "Zambezi",
+    "why": "other: AMD paid $12.1 million to settle a class action claiming that its 'eight-core' Bulldozer FX chips, Zambezi among them, did not have eight real cores, because each module shared its FPU and front end."
+   },
+   {
+    "name": "Toliman",
+    "why": "oddity: Toliman was AMD's triple-core Phenom X3, made from quad-core K10 silicon with one core disabled, an odd core count for desktop x86."
+   }
+  ],
+  "womm": []
+ },
+ "bitflip_judge": {
+  "current": {
+   "member": true,
+   "member_why": "Thorton is an Athlon XP core codename, a core revision (2003-2004) that the scope's core-codenames sub-kind covers.",
+   "verdict": "fail",
+   "kind": "none",
+   "famous_for": "Thorton was a budget Athlon XP core: Barton-class silicon sold with half of its 512 KB L2 cache disabled.",
+   "why": "It is rare, but its only fact is a binned, cut-down variant of Barton. That is exactly the 'minor variant with nothing remarkable' the rules reject, and a revealed player would think 'what is that?', not 'great one'."
+  },
+  "contenders": [
+   {
+    "name": "Agena",
+    "member": true,
+    "member_why": "Agena is the K10 quad-core die codename for the desktop Phenom X4.",
+    "kind": "cautionary",
+    "famous_for": "Agena's B2 stepping shipped with the TLB erratum 298. The BIOS workaround for it cost noticeable performance, and the fix came only with the B3 stepping.",
+    "why": "Players type Phenom (a brand) or K10. The die codename Agena is almost never typed, but the Phenom TLB bug is well remembered once it is named."
+   },
+   {
+    "name": "Zambezi",
+    "member": true,
+    "member_why": "Zambezi is the die codename for the first-generation Bulldozer FX desktop processors.",
+    "kind": "other",
+    "famous_for": "AMD paid $12.1 million to settle a class action claiming that its 'eight-core' Bulldozer FX chips, Zambezi among them, did not have eight real cores, because each module shared its FPU and front end.",
+    "why": "Players type Bulldozer or FX, not the die name, yet the core-count lawsuit is a widely retold story."
+   },
+   {
+    "name": "Toliman",
+    "member": true,
+    "member_why": "Toliman is the K10 die and core codename for the triple-core Phenom X3.",
+    "kind": "oddity",
+    "famous_for": "Toliman was AMD's triple-core Phenom X3, made from quad-core K10 silicon with one core disabled, an odd core count for desktop x86.",
+    "why": "Almost nobody types it, and the three-core CPU is a recognisable oddity once it is revealed."
+   }
+  ],
+  "recommended": "Agena",
+  "tricky": false
+ },
+ "womm_dropped": []
+}

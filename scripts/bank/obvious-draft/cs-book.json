@@ -1,0 +1,324 @@
+[
+ {
+  "name": "The Art of Computer Programming",
+  "aliases": [
+   "TAOCP",
+   "Art of Computer Programming",
+   "Knuth's Art of Computer Programming"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Introduction to Algorithms",
+  "aliases": [
+   "CLRS",
+   "Cormen Leiserson Rivest Stein",
+   "Intro to Algorithms"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Structure and Interpretation of Computer Programs",
+  "aliases": [
+   "SICP",
+   "Wizard Book",
+   "Structure and Interpretation of Computer Programs"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Introduction to the Theory of Computation",
+  "aliases": [
+   "Sipser",
+   "Sipser theory of computation"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Gödel, Escher, Bach",
+  "aliases": [
+   "Godel Escher Bach",
+   "GEB",
+   "Gödel Escher Bach: An Eternal Golden Braid"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "The Algorithm Design Manual",
+  "aliases": [
+   "Skiena",
+   "Algorithm Design Manual"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Programming Pearls",
+  "aliases": [
+   "Bentley Programming Pearls"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Operating System Concepts",
+  "aliases": [
+   "Dinosaur Book",
+   "Silberschatz Galvin Gagne",
+   "OS Concepts"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Modern Operating Systems",
+  "aliases": [
+   "Tanenbaum Modern Operating Systems"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Compilers: Principles, Techniques, and Tools",
+  "aliases": [
+   "Dragon Book",
+   "Compilers Principles Techniques and Tools",
+   "Dragon Book compilers"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Computer Organization and Design",
+  "aliases": [
+   "Patterson Hennessy",
+   "COD",
+   "Computer Organization and Design: The Hardware/Software Interface"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Computer Architecture: A Quantitative Approach",
+  "aliases": [
+   "Hennessy and Patterson",
+   "Computer Architecture A Quantitative Approach"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Computer Systems: A Programmer's Perspective",
+  "aliases": [
+   "CSAPP",
+   "Computer Systems A Programmers Perspective",
+   "Bryant and O'Hallaron"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Artificial Intelligence: A Modern Approach",
+  "aliases": [
+   "AIMA",
+   "Russell and Norvig",
+   "Artificial Intelligence A Modern Approach",
+   "AI A Modern Approach"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Deep Learning",
+  "aliases": [
+   "Goodfellow Deep Learning",
+   "Deep Learning Goodfellow Bengio Courville"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "The C Programming Language",
+  "aliases": [
+   "K&R",
+   "K and R",
+   "Kernighan and Ritchie",
+   "C Programming Language",
+   "KnR"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Programming Perl",
+  "aliases": [
+   "Camel Book",
+   "Camel Book Perl"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "The C++ Programming Language",
+  "aliases": [
+   "Stroustrup C++",
+   "C++ Programming Language",
+   "TC++PL"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "JavaScript: The Good Parts",
+  "aliases": [
+   "The Good Parts",
+   "Javascript Good Parts",
+   "Crockford Good Parts"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Effective Java",
+  "aliases": [
+   "Bloch Effective Java"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "The Rust Programming Language",
+  "aliases": [
+   "The Book Rust",
+   "Rust Book"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Design Patterns",
+  "aliases": [
+   "GoF",
+   "GoF book",
+   "Gang of Four",
+   "Design Patterns: Elements of Reusable Object-Oriented Software",
+   "Design Patterns Elements of Reusable Object-Oriented Software"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Code Complete",
+  "aliases": [
+   "McConnell Code Complete",
+   "Code Complete 2"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Clean Code",
+  "aliases": [
+   "Clean Code: A Handbook of Agile Software Craftsmanship",
+   "Uncle Bob Clean Code",
+   "Robert Martin Clean Code"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "The Pragmatic Programmer",
+  "aliases": [
+   "Pragmatic Programmer",
+   "Hunt and Thomas",
+   "Pragmatic Programmer: From Journeyman to Master"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Refactoring",
+  "aliases": [
+   "Refactoring: Improving the Design of Existing Code",
+   "Fowler Refactoring"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Head First Design Patterns",
+  "aliases": [
+   "Head First Design Patterns Book"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Clean Architecture",
+  "aliases": [
+   "Clean Architecture: A Craftsman's Guide to Software Structure and Design",
+   "Uncle Bob Clean Architecture"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "The Clean Coder",
+  "aliases": [
+   "Clean Coder",
+   "Clean Coder: A Code of Conduct for Professional Programmers"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Working Effectively with Legacy Code",
+  "aliases": [
+   "Feathers Legacy Code",
+   "Legacy Code book"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Test-Driven Development: By Example",
+  "aliases": [
+   "TDD by Example",
+   "Kent Beck TDD",
+   "Test Driven Development By Example"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Domain-Driven Design",
+  "aliases": [
+   "DDD",
+   "Blue Book",
+   "Evans Domain-Driven Design",
+   "Domain-Driven Design: Tackling Complexity in the Heart of Software"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "The Mythical Man-Month",
+  "aliases": [
+   "Mythical Man Month",
+   "Brooks Mythical Man-Month",
+   "MMM",
+   "Mythical Man-Month: Essays on Software Engineering"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Peopleware",
+  "aliases": [
+   "Peopleware: Productive Projects and Teams",
+   "DeMarco and Lister",
+   "Peopleware Productive Projects and Teams"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "The Cathedral and the Bazaar",
+  "aliases": [
+   "Cathedral and the Bazaar",
+   "Raymond Cathedral and the Bazaar",
+   "CatB"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Code: The Hidden Language of Computer Hardware and Software",
+  "aliases": [
+   "Code",
+   "Petzold Code",
+   "Code Hidden Language",
+   "Code The Hidden Language of Computer Hardware and Software"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Gödel, Escher, Bach: An Eternal Golden Braid",
+  "aliases": [
+   "GEB",
+   "Godel Escher Bach",
+   "Hofstadter GEB"
+  ],
+  "tier": "off-by-one"
+ }
+]

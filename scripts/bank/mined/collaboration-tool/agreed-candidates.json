@@ -1,0 +1,1770 @@
+{
+ "collaboration-tool": [
+  {
+   "name": "Aconex",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Agilo for Trac",
+   "aliases": [
+    "Agilo"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Airtable",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Any.do",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Asana",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Artemis",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Azure DevOps",
+   "aliases": [
+    "Azure DevOps Server",
+    "Team Foundation Server",
+    "Azure Boards",
+    "TFS"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "BigGantt",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "BigPicture",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CEITON",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Calligra Plan",
+   "aliases": [
+    "KPlato"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Clarizen",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ClickUp",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Copper Project",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "dotProject",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "DynaRoad",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Easy Projects",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Easy8",
+   "aliases": [
+    "Easy Redmine",
+    "Easy Project"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Easynote",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "enQuire",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Endeavour Software Project Management",
+   "aliases": [
+    "Endeavour"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FastTrack Schedule",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Feng Office",
+   "aliases": [
+    "Feng Office Community Edition",
+    "OpenGoo"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Flock",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Freedcamp",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Genius Project",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Helix ALM",
+   "aliases": [
+    "TestTrack"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Jira",
+   "aliases": [
+    "Atlassian Jira"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Kanboard",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Kune",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LibrePlan",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LiquidPlanner",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "MacProject",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ManagePro",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MicroPlanner X-Pert",
+   "aliases": [
+    "MicroPlanner"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Microsoft Planner",
+   "aliases": [
+    "MS Planner"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Microsoft Project",
+   "aliases": [
+    "MS Project",
+    "Microsoft Project Server"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Milestones Professional",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Miro",
+   "aliases": [
+    "RealtimeBoard"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Monday.com",
+   "aliases": [
+    "Monday"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "NetPoint",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "OmniPlan",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Open Workbench",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "OpenProj",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "OpenProject",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "PHProjekt",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PLANTA Project",
+   "aliases": [
+    "PLANTA"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Phabricator",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Planisware",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Primavera",
+   "aliases": [
+    "Primavera P6",
+    "Oracle Primavera",
+    "Primavera Systems"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Priority Matrix",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ProWorkflow",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Project KickStart",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Project.net",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ProjectLibre",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ProjectManager.com",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ProjectWise",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Pyrus",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "RationalPlan",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Redmine",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Sciforma",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Scoro",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Seavus Project Viewer",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ShotGrid",
+   "aliases": [
+    "Shotgun",
+    "Flow Production Tracking"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Slack",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Smartsheet",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Spider Project",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Streamtime",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Stride",
+   "aliases": [
+    "Atlassian Stride"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Symphony",
+   "aliases": [
+    "Symphony Communication"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Taiga",
+   "aliases": [
+    "Taiga.io"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "TaskJuggler",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Taskworld",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TeamNote",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Teamwork",
+   "aliases": [
+    "Teamwork.com",
+    "TeamworkPM"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Todoist",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Tom's Planner",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Trac",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Traction TeamPage",
+   "aliases": [
+    "TeamPage"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Trello",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Tuleap",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Twproject",
+   "aliases": [
+    "Teamwork Open Source"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "UniPhi",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "VPMi",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "web2project",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "WorkPLAN",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Workamajig",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Workfront",
+   "aliases": [
+    "AtTask",
+    "Adobe Workfront"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Wrike",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Wunderlist",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Zulip",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "YouTrack",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "BSCW",
+   "aliases": [
+    "Basic Support for Cooperative Work"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Central Desktop",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Cybozu",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "EGroupware",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "eRoom",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Google Wave",
+   "aliases": [
+    "Apache Wave"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "GroupOffice",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "HCL Connections",
+   "aliases": [
+    "IBM Connections",
+    "Lotus Connections"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Lotus Notes",
+   "aliases": [
+    "HCL Notes",
+    "IBM Notes"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "HCL Sametime",
+   "aliases": [
+    "Sametime",
+    "Lotus Sametime",
+    "IBM Sametime"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "HighQ",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Huddle",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "HumHub",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IBM Workplace",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Jive",
+   "aliases": [
+    "Jive Software"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Lark",
+   "aliases": [
+    "Feishu"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "LotusLive",
+   "aliases": [
+    "IBM SmartCloud"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mattermost",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Microsoft Loop",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Microsoft SharePoint Workspace",
+   "aliases": [
+    "Microsoft Groove",
+    "Groove",
+    "Microsoft Office Groove",
+    "SharePoint Workspace"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Microsoft Teams",
+   "aliases": [
+    "Teams",
+    "MS Teams"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Notion",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Novell Vibe",
+   "aliases": [
+    "Novell Teaming"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Oracle Beehive",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Quip",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Rocket.Chat",
+   "aliases": [
+    "RocketChat"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "SAP StreamWork",
+   "aliases": [
+    "StreamWork"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Google Tables",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Tine 2.0",
+   "aliases": [
+    "Tine"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Viva Engage",
+   "aliases": [
+    "Yammer"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Workplace",
+   "aliases": [
+    "Facebook Workplace",
+    "Workplace by Facebook",
+    "Workplace from Meta"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Workvivo",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Cyn.in",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DingTalk",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Mindquarry",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "phpGroupWare",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Simple Groupware",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TigerConnect",
+   "aliases": [
+    "TigerText"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Confluence",
+   "aliases": [
+    "Atlassian Confluence"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "SamePage",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SharePoint",
+   "aliases": [
+    "Microsoft SharePoint"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Linear",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Basecamp",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Shortcut",
+   "aliases": [
+    "Clubhouse",
+    "Shortcut Software"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Pivotal Tracker",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Wekan",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "HipChat",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Campfire",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Flowdock",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "GitHub Projects",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "GitHub Issues",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Jira",
+   "aliases": [
+    "Atlassian Jira"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Trello",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Slack",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Asana",
+   "aliases": [
+    "Asana, Inc."
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Notion",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Microsoft Teams",
+   "aliases": [
+    "MS Teams",
+    "Teams"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Basecamp",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Monday.com",
+   "aliases": [
+    "Monday"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Confluence",
+   "aliases": [
+    "Atlassian Confluence"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Microsoft Project",
+   "aliases": [
+    "MS Project",
+    "Microsoft Project Server",
+    "Microsoft Office Project Server"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Linear",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Azure DevOps",
+   "aliases": [
+    "Azure DevOps Server",
+    "Team Foundation Server",
+    "Microsoft Team Foundation Server",
+    "TFS",
+    "Azure Boards"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "GitHub Projects",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "GitHub Issues",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "SharePoint",
+   "aliases": [
+    "Microsoft SharePoint",
+    "Microsoft SharePoint Server",
+    "Microsoft SharePoint Foundation"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "ClickUp",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Redmine",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Airtable",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Mattermost",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "HipChat",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Lotus Notes",
+   "aliases": [
+    "IBM Notes",
+    "IBM Domino",
+    "IBM Lotus Domino",
+    "Lotus Domino",
+    "HCL Notes"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Wrike",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Smartsheet",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Google Chat",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Rocket.Chat",
+   "aliases": [
+    "RocketChat"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Microsoft Planner",
+   "aliases": [
+    "MS Planner"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "GitLab issue boards",
+   "aliases": [
+    "GitLab Issues",
+    "GitLab Boards"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Yammer",
+   "aliases": [
+    "Microsoft Yammer",
+    "Viva Engage"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Coda",
+   "aliases": [
+    "Coda.io"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "YouTrack",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Zulip",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Trac",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "OpenProject",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Pivotal Tracker",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Google Wave",
+   "aliases": [
+    "Apache Wave"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Shortcut",
+   "aliases": [
+    "Shortcut Software",
+    "Clubhouse",
+    "Clubhouse.io"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Campfire",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Phabricator",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Taiga",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Kanboard",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Wekan",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Flowdock",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CEITON",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Clarizen",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Easy8",
+   "aliases": [
+    "Easy Redmine"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "enQuire",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Feng Office",
+   "aliases": [
+    "Feng Office Community Edition",
+    "OpenGoo"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Gitter",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "GroupOffice",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Grove.io",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Horde",
+   "aliases": [
+    "Horde Groupware"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Jive",
+   "aliases": [
+    "Jive Software"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Kune",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Microsoft Loop",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "SharePoint Workspace",
+   "aliases": [
+    "Microsoft SharePoint Workspace",
+    "Microsoft Office Groove",
+    "Groove",
+    "Microsoft Groove"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Podio",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Pyrus",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SAP StreamWork",
+   "aliases": [
+    "StreamWork"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Stride",
+   "aliases": [
+    "Atlassian Stride"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Taskworld",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Teamwork",
+   "aliases": [
+    "Teamwork.com",
+    "TeamworkPM"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Tom's Planner",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Twproject",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Workplace",
+   "aliases": [
+    "Workplace by Facebook",
+    "Facebook Workplace",
+    "Workplace from Meta"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Apache Bloodhound",
+   "aliases": [
+    "Bloodhound"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Assembla",
+   "aliases": [
+    "Assembla Tickets"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Axosoft",
+   "aliases": [
+    "OnTime"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "BigGantt",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "BigPicture",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Calligra Plan",
+   "aliases": [
+    "KPlato"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ConceptDraw Project",
+   "aliases": [
+    "ConceptDraw PLAN",
+    "ConceptDraw Office"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Copper Project",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "dotProject",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DynaRoad",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Easy Projects",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Endeavour Software Project Management",
+   "aliases": [
+    "Endeavour"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "eGroupWare",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FastTrack Schedule",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FogBugz",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Freedcamp",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Genius Project",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Goalscape",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Hall",
+   "aliases": [
+    "Hall.com"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Helix ALM",
+   "aliases": [
+    "TestTrack"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "HP Project and Portfolio Management",
+   "aliases": [
+    "HP PPM",
+    "HP Project & Portfolio Software"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Huddle",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "HyperOffice",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "RiskyProject",
+   "aliases": [
+    "Intaver RiskyProject"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LibrePlan",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LiquidPlanner",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MacProject",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Proliance",
+   "aliases": [
+    "Meridian Proliance"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Milestones Professional",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mingle",
+   "aliases": [
+    "ThoughtWorks Mingle"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "WorkPLAN",
+   "aliases": [
+    "MyWorkPLAN",
+    "WorkPLAN Enterprise"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "NetPoint",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "OmniPlan",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Open Workbench",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "OpenProj",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Primavera",
+   "aliases": [
+    "Primavera P6",
+    "Oracle Primavera",
+    "Oracle Primavera EPPM"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "phpGroupWare",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PHProjekt",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Planisware",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PLANTA Project",
+   "aliases": [
+    "PLANTA"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Priority Matrix",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Projector PSA",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ProjectLibre",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ProjectManager.com",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Project.net",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Projectplace",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ProjeQtOr",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Meridian Prolog",
+   "aliases": [
+    "Prolog Manager",
+    "Prolog"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "RationalPlan",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sciforma",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Scoro",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Seavus Project Viewer",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Severa",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Spider Project",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Streamtime",
+   "aliases": [
+    "Streamtime Software"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TaskJuggler",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TeamDynamix",
+   "aliases": [
+    "TeamDynamixHE"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TrackerSuite.Net",
+   "aliases": [
+    "TrackerSuite"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Traction TeamPage",
+   "aliases": [
+    "TeamPage"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Tuleap",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "UniPhi",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Vpmi",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "web2project",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Windchill ProjectLink",
+   "aliases": [
+    "ProjectLink"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Workamajig",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Workfront",
+   "aliases": [
+    "AtTask",
+    "Adobe Workfront"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Workspace.com",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Zoho Projects",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "TeamLab",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MetaTeam",
+   "aliases": [
+    "Altova MetaTeam"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "eRoom",
+   "aliases": [
+    "EMC Documentum eRoom",
+    "Documentum eRoom"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "HumHub",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IBM Connections",
+   "aliases": [
+    "IBM Connections Suite",
+    "Lotus Connections",
+    "HCL Connections"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "IBM Sametime",
+   "aliases": [
+    "Lotus Sametime",
+    "Sametime"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "ICEFLO",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Kolab",
+   "aliases": [
+    "Kolab Groupware"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Microsoft Lync",
+   "aliases": [
+    "Lync",
+    "Microsoft Lync Server",
+    "Microsoft Office Live Communications Server",
+    "Office Communicator",
+    "Skype for Business"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Nextcloud",
+   "aliases": [
+    "Nextcloud Hub"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "IBM Lotus QuickPlace",
+   "aliases": [
+    "QuickPlace",
+    "Lotus Quickr",
+    "Lotus QuickPlace"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Cyn.in",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Kopano",
+   "aliases": [
+    "Zarafa"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "OpenGroupware.org",
+   "aliases": [
+    "OpenGroupware"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SOGo",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Zimbra",
+   "aliases": [
+    "Zimbra Collaboration Suite"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Loomio",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Simple Groupware",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Tine 2.0",
+   "aliases": [
+    "Tine"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Central Desktop",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mindquarry",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PBworks",
+   "aliases": [
+    "PBwiki"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Citadel",
+   "aliases": [
+    "Citadel/UX"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Open-Xchange",
+   "aliases": [],
+   "judge": "heisenbug"
+  }
+ ]
+}

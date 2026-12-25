@@ -1,0 +1,340 @@
+[
+ {
+  "n": 1,
+  "name": "Andrej Karpathy",
+  "a": {
+   "name": "Andrej Karpathy",
+   "aliases": [
+    "Karpathy"
+   ],
+   "judge": "npe",
+   "evidence": "Andrej Karpathy - co-founded OpenAI, director of artificial intelligence at Tesla, coined the term \"vibe coding\" (Wikipedia page: List of programmers (list entries))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 2,
+  "name": "Michael Lesk",
+  "a": {
+   "name": "Michael Lesk",
+   "aliases": [
+    "Lesk"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Michael Lesk – Lex (Wikipedia page: List of programmers (list entries))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 3,
+  "name": "Douglas McIlroy",
+  "a": {
+   "name": "Douglas McIlroy",
+   "aliases": [
+    "Doug McIlroy",
+    "McIlroy"
+   ],
+   "judge": "race",
+   "evidence": "Douglas McIlroy – macros, pipes and filters, concept of software componentry, Unix tools (spell, diff, sort, join, graph, speak, tr, etc.) (Wikipedia page: List of programmers (list entries))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 4,
+  "name": "Graham Nelson",
+  "a": {
+   "name": "Graham Nelson",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Graham Nelson – created Inform authoring system for interactive fiction (Wikipedia page: List of programmers (list entries))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 5,
+  "name": "Peter O'Hearn",
+  "a": {
+   "name": "Peter O'Hearn",
+   "aliases": [
+    "O'Hearn"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Peter O'Hearn – separation logic, bunched logic, Infer Static Analyzer (Wikipedia page: List of programmers (list entries))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 6,
+  "name": "John Romero",
+  "a": {
+   "name": "John Romero",
+   "aliases": [
+    "Romero"
+   ],
+   "judge": "leak",
+   "evidence": "John Romero – first-person shooters Doom, Quake (Wikipedia page: List of programmers (list entries))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 7,
+  "name": "Brian Dean",
+  "a": {
+   "name": "Brian Dean",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Brian Dean (src/freebsd-calendar/usr.bin/calendar/calendars/calendar.freebsd (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 8,
+  "name": "Devin Teske",
+  "a": {
+   "name": "Devin Teske",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Devin Teske (src/freebsd-calendar/usr.bin/calendar/calendars/calendar.freebsd (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 9,
+  "name": "Dimitry Andric",
+  "a": {
+   "name": "Dimitry Andric",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Dimitry Andric (src/freebsd-calendar/usr.bin/calendar/calendars/calendar.freebsd (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 10,
+  "name": "Dmitry Marakasov",
+  "a": {
+   "name": "Dmitry Marakasov",
+   "aliases": [
+    "AMDmi3"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Dmitry Marakasov (src/freebsd-calendar/usr.bin/calendar/calendars/calendar.freebsd (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 11,
+  "name": "Emmanuel Vadot",
+  "a": {
+   "name": "Emmanuel Vadot",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Emmanuel Vadot (src/freebsd-calendar/usr.bin/calendar/calendars/calendar.freebsd (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 12,
+  "name": "Gregory Neil Shapiro",
+  "a": {
+   "name": "Gregory Neil Shapiro",
+   "aliases": [
+    "Gregory Shapiro"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Gregory Neil Shapiro (src/freebsd-calendar/usr.bin/calendar/calendars/calendar.freebsd (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 13,
+  "name": "Jake Burkholder",
+  "a": {
+   "name": "Jake Burkholder",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Jake Burkholder (src/freebsd-calendar/usr.bin/calendar/calendars/calendar.freebsd (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 14,
+  "name": "Joerg Wunsch",
+  "a": {
+   "name": "Joerg Wunsch",
+   "aliases": [
+    "Jörg Wunsch"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Joerg Wunsch (src/freebsd-calendar/usr.bin/calendar/calendars/calendar.freebsd (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 15,
+  "name": "Julian Elischer",
+  "a": {
+   "name": "Julian Elischer",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Julian Elischer (src/freebsd-calendar/usr.bin/calendar/calendars/calendar.freebsd (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 16,
+  "name": "Mark Murray",
+  "a": {
+   "name": "Mark Murray",
+   "aliases": [
+    "Mark Robert Vaughan Murray",
+    "Mark R. V. Murray"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Mark Robert Vaughan Murray (src/freebsd-calendar/usr.bin/calendar/calendars/calendar.freebsd (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 17,
+  "name": "Martin Matuska",
+  "a": {
+   "name": "Martin Matuska",
+   "aliases": [
+    "Martin Matuška"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Martin Matuska (src/freebsd-calendar/usr.bin/calendar/calendars/calendar.freebsd (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 18,
+  "name": "Max Laier",
+  "a": {
+   "name": "Max Laier",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Max Laier (src/freebsd-calendar/usr.bin/calendar/calendars/calendar.freebsd (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 19,
+  "name": "Pierre Pronchery",
+  "a": {
+   "name": "Pierre Pronchery",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Pierre Pronchery (src/freebsd-calendar/usr.bin/calendar/calendars/calendar.freebsd (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 20,
+  "name": "Scott Long",
+  "a": {
+   "name": "Scott Long",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Scott Long (src/freebsd-calendar/usr.bin/calendar/calendars/calendar.freebsd (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 21,
+  "name": "Stefan Esser",
+  "a": {
+   "name": "Stefan Esser",
+   "aliases": [
+    "Stefan Eßer"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Stefan Esser (src/freebsd-calendar/usr.bin/calendar/calendars/calendar.freebsd (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 22,
+  "name": "Brian Somers",
+  "a": null,
+  "b": {
+   "name": "Brian Somers",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Brian Somers (src/freebsd-calendar/usr.bin/calendar/calendars/calendar.freebsd (registry lines))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 23,
+  "name": "Bryan Drewery",
+  "a": null,
+  "b": {
+   "name": "Bryan Drewery",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Bryan Drewery (src/freebsd-calendar/usr.bin/calendar/calendars/calendar.freebsd (registry lines))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 24,
+  "name": "Daniel Eischen",
+  "a": null,
+  "b": {
+   "name": "Daniel Eischen",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Daniel Eischen (src/freebsd-calendar/usr.bin/calendar/calendars/calendar.freebsd (registry lines))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 25,
+  "name": "Eric Turgeon",
+  "a": null,
+  "b": {
+   "name": "Eric Turgeon",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Eric Turgeon (src/freebsd-calendar/usr.bin/calendar/calendars/calendar.freebsd (registry lines))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 26,
+  "name": "James Gritton",
+  "a": null,
+  "b": {
+   "name": "James Gritton",
+   "aliases": [
+    "Jamie Gritton"
+   ],
+   "judge": "heisenbug",
+   "evidence": "James Gritton (src/freebsd-calendar/usr.bin/calendar/calendars/calendar.freebsd (registry lines))"
+  },
+  "batch": "batch-01.txt"
+ }
+]

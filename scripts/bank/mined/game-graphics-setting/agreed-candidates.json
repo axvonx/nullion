@@ -1,0 +1,605 @@
+{
+ "game-graphics-setting": [
+  {
+   "name": "anti-aliasing",
+   "aliases": [
+    "spatial anti-aliasing"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "V-Sync",
+   "aliases": [
+    "vertical sync",
+    "vertical synchronization"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "texture quality",
+   "aliases": [
+    "texture detail"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "shadow quality",
+   "aliases": [
+    "shadows",
+    "shadow mapping",
+    "shadow detail"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "fullscreen",
+   "aliases": [
+    "exclusive fullscreen",
+    "fullscreen mode"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "windowed mode",
+   "aliases": [
+    "windowed"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "borderless windowed",
+   "aliases": [
+    "borderless",
+    "borderless window",
+    "borderless fullscreen"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "motion blur",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "ray tracing",
+   "aliases": [
+    "DirectX Raytracing",
+    "DXR",
+    "RTX"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "field of view",
+   "aliases": [
+    "FOV"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "brightness",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "fps limit",
+   "aliases": [
+    "frame cap",
+    "frame rate limit",
+    "framerate limit",
+    "max fps",
+    "fps cap",
+    "frame limiter"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "draw distance",
+   "aliases": [
+    "view distance",
+    "render distance"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "DLSS",
+   "aliases": [
+    "Deep Learning Super Sampling",
+    "DLSS 1",
+    "DLSS 2",
+    "DLSS 3",
+    "DLSS 3.5",
+    "DLSS 4",
+    "DLSS 4.5",
+    "DLSS 5"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "graphics preset",
+   "aliases": [
+    "quality preset"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "HDR",
+   "aliases": [
+    "high dynamic range",
+    "high-dynamic-range rendering"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "gamma",
+   "aliases": [
+    "gamma correction"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "contrast",
+   "aliases": [
+    "dynamic contrast",
+    "contrast adjustment"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "refresh rate",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "anisotropic filtering",
+   "aliases": [
+    "texture filtering",
+    "bilinear filtering",
+    "trilinear filtering",
+    "nearest-neighbor filtering",
+    "anisotropic"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "ambient occlusion",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "bloom",
+   "aliases": [
+    "glow effect",
+    "UnrealBloomPass",
+    "glow"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "FXAA",
+   "aliases": [
+    "Fast approximate anti-aliasing",
+    "fast approximate anti-aliasing"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "depth of field",
+   "aliases": [
+    "DOF",
+    "bokeh",
+    "bokeh DOF"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "FSR",
+   "aliases": [
+    "FidelityFX Super Resolution",
+    "fsr2",
+    "FSR Upscaling",
+    "FSR Redstone",
+    "FSR 2",
+    "FSR 3",
+    "FSR 4",
+    "AMD FSR"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "MSAA",
+   "aliases": [
+    "Multisample anti-aliasing",
+    "multisample antialiasing",
+    "multisample anti-aliasing",
+    "multisampling"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "upscaling",
+   "aliases": [
+    "upscaler",
+    "spatial upscaling",
+    "spatial upscaler"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "render scale",
+   "aliases": [
+    "resolution scale",
+    "resolution scaling",
+    "rendering scale"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "film grain",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "lens flare",
+   "aliases": [
+    "lens flares"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "TAA",
+   "aliases": [
+    "Temporal anti-aliasing",
+    "temporal antialiasing",
+    "temporal anti-aliasing"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "screen space reflections",
+   "aliases": [
+    "SSR",
+    "FidelityFX SSSR"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "chromatic aberration",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "frame generation",
+   "aliases": [
+    "multi frame generation",
+    "FSR Frame Generation",
+    "DLSS Frame Generation",
+    "frame gen"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "NVIDIA Reflex",
+   "aliases": [
+    "Reflex"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "XeSS",
+   "aliases": [
+    "Xe Super Sampling",
+    "Intel XeSS"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "vignette",
+   "aliases": [
+    "vignetting"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "global illumination",
+   "aliases": [
+    "real-time global illumination"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "sharpening",
+   "aliases": [
+    "sharpen",
+    "sharpness",
+    "unsharp mask"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "tessellation",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "volumetric fog",
+   "aliases": [
+    "fog quality",
+    "fog"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "god rays",
+   "aliases": [
+    "crepuscular rays",
+    "light shafts",
+    "sun shafts"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "particle quality",
+   "aliases": [
+    "particle effects",
+    "particles"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "effects quality",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "model detail",
+   "aliases": [
+    "model quality",
+    "mesh quality"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "foliage density",
+   "aliases": [
+    "foliage quality"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "SSAA",
+   "aliases": [
+    "supersampling",
+    "supersample antialiasing",
+    "super-sampling anti-aliasing"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "SMAA",
+   "aliases": [
+    "SMAAPass",
+    "subpixel morphological anti-aliasing"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MLAA",
+   "aliases": [
+    "morphological antialiasing",
+    "morphological anti-aliasing"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DLAA",
+   "aliases": [
+    "Deep Learning Anti-Aliasing"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "SSAO",
+   "aliases": [
+    "screen space ambient occlusion",
+    "screen-space ambient occlusion"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "HBAO+",
+   "aliases": [
+    "HBAO",
+    "horizon-based ambient occlusion"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ray-traced ambient occlusion",
+   "aliases": [
+    "RTAO"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FidelityFX CACAO",
+   "aliases": [
+    "CACAO"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "path tracing",
+   "aliases": [
+    "full ray tracing"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "subsurface scattering",
+   "aliases": [
+    "SSS"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "parallax occlusion mapping",
+   "aliases": [
+    "POM"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "variable rate shading",
+   "aliases": [
+    "VRS",
+    "variable shading",
+    "FidelityFX VS",
+    "FidelityFX Variable Shading"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MetalFX",
+   "aliases": [
+    "MetalFX upscaling"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TSR",
+   "aliases": [
+    "Temporal Super Resolution",
+    "temporal super resolution"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "dynamic resolution scaling",
+   "aliases": [
+    "dynamic resolution"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "adaptive sync",
+   "aliases": [
+    "variable refresh rate",
+    "VRR",
+    "G-Sync",
+    "FreeSync"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "triple buffering",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "AMD Anti-Lag",
+   "aliases": [
+    "Anti-Lag"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FidelityFX CAS",
+   "aliases": [
+    "contrast adaptive sharpening",
+    "AMD CAS"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FSR Ray Regeneration",
+   "aliases": [
+    "ray regeneration",
+    "Ray Regeneration"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "tone mapping",
+   "aliases": [
+    "tone mapper",
+    "tonemapper",
+    "filmic tone mapping"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "per-pixel lighting",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "alpha to coverage",
+   "aliases": [
+    "alpha antialiasing"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "dithering",
+   "aliases": [
+    "dither"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "stereoscopic 3D",
+   "aliases": [
+    "anaglyph",
+    "stereoscopy",
+    "anaglyph 3D",
+    "3D anaglyph"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "bump mapping",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "color grading",
+   "aliases": [
+    "color correction",
+    "colour grading"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "eye adaptation",
+   "aliases": [
+    "auto exposure"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "TressFX",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "integer scaling",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PCSS",
+   "aliases": [
+    "percentage-closer soft shadows",
+    "pcss shadows",
+    "PCSS shadows"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "contact shadows",
+   "aliases": [],
+   "judge": "heisenbug"
+  }
+ ]
+}

@@ -1,0 +1,96 @@
+[
+ {
+  "n": 1,
+  "name": "Artificial Unintelligence: How Computers Misunderstand the World",
+  "a": {
+   "name": "Artificial Unintelligence: How Computers Misunderstand the World",
+   "aliases": [
+    "Artificial Unintelligence"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Artificial Unintelligence: How Computers Misunderstand the World (Wikipedia Category:Computer science books (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 2,
+  "name": "Quantum Supremacy",
+  "a": {
+   "name": "Quantum Supremacy",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Quantum Supremacy (Wikipedia Category:Books about science (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 3,
+  "name": "Gödel, Escher, Bach",
+  "a": null,
+  "b": {
+   "name": "Gödel, Escher, Bach",
+   "aliases": [
+    "GEB"
+   ],
+   "judge": "npe",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 4,
+  "name": "Clean Code",
+  "a": null,
+  "b": {
+   "name": "Clean Code",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 5,
+  "name": "Refactoring",
+  "a": null,
+  "b": {
+   "name": "Refactoring",
+   "aliases": [
+    "Refactoring: Improving the Design of Existing Code"
+   ],
+   "judge": "npe",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 6,
+  "name": "Artificial Intelligence: A Modern Approach",
+  "a": null,
+  "b": {
+   "name": "Artificial Intelligence: A Modern Approach",
+   "aliases": [
+    "AIMA"
+   ],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 7,
+  "name": "Computer Organization and Design",
+  "a": null,
+  "b": {
+   "name": "Computer Organization and Design",
+   "aliases": [
+    "Patterson and Hennessy"
+   ],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-00.txt"
+ }
+]

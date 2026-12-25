@@ -1,0 +1,720 @@
+{
+ "macos-command": [
+  {
+   "name": "aa",
+   "aliases": [
+    "yaa",
+    "Apple Archive"
+   ],
+   "judge": "heisenbug",
+   "evidence": "aa (tldr-pages/tldr/pages/osx (file names))"
+  },
+  {
+   "name": "afinfo",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "afinfo (tldr-pages/tldr/pages/osx (file names))"
+  },
+  {
+   "name": "afplay",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "afplay (tldr-pages/tldr/pages/osx (file names))"
+  },
+  {
+   "name": "airport",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "airport (tldr-pages/tldr/pages/osx (file names))"
+  },
+  {
+   "name": "asr",
+   "aliases": [
+    "Apple Software Restore"
+   ],
+   "judge": "heisenbug",
+   "evidence": "asr (tldr-pages/tldr/pages/osx (file names))"
+  },
+  {
+   "name": "auvaltool",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "auvaltool (tldr-pages/tldr/pages/osx (file names))"
+  },
+  {
+   "name": "bless",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "bless (tldr-pages/tldr/pages/osx (file names))"
+  },
+  {
+   "name": "caffeinate",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "caffeinate (tldr-pages/tldr/pages/osx (file names))"
+  },
+  {
+   "name": "codesign",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "codesign (tldr-pages/tldr/pages/osx (file names))"
+  },
+  {
+   "name": "csrutil",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "csrutil (tldr-pages/tldr/pages/osx (file names))"
+  },
+  {
+   "name": "cvfsck",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "cvfsck (tldr-pages/tldr/pages/osx (file names))"
+  },
+  {
+   "name": "defaults",
+   "aliases": [
+    "defaults write"
+   ],
+   "judge": "off-by-one",
+   "evidence": "defaults (tldr-pages/tldr/pages/osx (file names))"
+  },
+  {
+   "name": "diskutil",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "diskutil (tldr-pages/tldr/pages/osx (file names))"
+  },
+  {
+   "name": "ditto",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ditto (tldr-pages/tldr/pages/osx (file names))"
+  },
+  {
+   "name": "dot_clean",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "dot_clean (tldr-pages/tldr/pages/osx (file names))"
+  },
+  {
+   "name": "drutil",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "drutil (tldr-pages/tldr/pages/osx (file names))"
+  },
+  {
+   "name": "dtruss",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "dtruss (tldr-pages/tldr/pages/osx (file names))"
+  },
+  {
+   "name": "fdesetup",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "fdesetup (tldr-pages/tldr/pages/osx (file names))"
+  },
+  {
+   "name": "fm",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "fm (tldr-pages/tldr/pages/osx (file names))"
+  },
+  {
+   "name": "GetFileInfo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "getfileinfo (tldr-pages/tldr/pages/osx (file names))"
+  },
+  {
+   "name": "hdid",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "hdid (tldr-pages/tldr/pages/osx (file names))"
+  },
+  {
+   "name": "hdiutil",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "hdiutil (tldr-pages/tldr/pages/osx (file names))"
+  },
+  {
+   "name": "installer",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "installer (tldr-pages/tldr/pages/osx (file names))"
+  },
+  {
+   "name": "ipconfig",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "ipconfig (tldr-pages/tldr/pages/osx (file names))"
+  },
+  {
+   "name": "java_home",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "java_home (tldr-pages/tldr/pages/osx (file names))"
+  },
+  {
+   "name": "kmutil",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "kmutil (tldr-pages/tldr/pages/osx (file names))"
+  },
+  {
+   "name": "launchctl",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "launchctl (tldr-pages/tldr/pages/osx (file names))"
+  },
+  {
+   "name": "leaks",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "leaks (tldr-pages/tldr/pages/osx (file names))"
+  },
+  {
+   "name": "lipo",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "lipo (tldr-pages/tldr/pages/osx (file names))"
+  },
+  {
+   "name": "log",
+   "aliases": [
+    "log show",
+    "log stream"
+   ],
+   "judge": "leak",
+   "evidence": "log (tldr-pages/tldr/pages/osx (file names))"
+  },
+  {
+   "name": "lsappinfo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "lsappinfo (tldr-pages/tldr/pages/osx (file names))"
+  },
+  {
+   "name": "mdfind",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "mdfind (tldr-pages/tldr/pages/osx (file names))"
+  },
+  {
+   "name": "mdls",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "mdls (tldr-pages/tldr/pages/osx (file names))"
+  },
+  {
+   "name": "mdutil",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "mdutil (tldr-pages/tldr/pages/osx (file names))"
+  },
+  {
+   "name": "nettop",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "nettop (tldr-pages/tldr/pages/osx (file names))"
+  },
+  {
+   "name": "networkQuality",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "networkquality (tldr-pages/tldr/pages/osx (file names))"
+  },
+  {
+   "name": "networksetup",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "networksetup (tldr-pages/tldr/pages/osx (file names))"
+  },
+  {
+   "name": "nvram",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "nvram (tldr-pages/tldr/pages/osx (file names))"
+  },
+  {
+   "name": "open",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "open (tldr-pages/tldr/pages/osx (file names))"
+  },
+  {
+   "name": "osascript",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "osascript (tldr-pages/tldr/pages/osx (file names))"
+  },
+  {
+   "name": "pbcopy",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "pbcopy (tldr-pages/tldr/pages/osx (file names))"
+  },
+  {
+   "name": "pbpaste",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "pbpaste (tldr-pages/tldr/pages/osx (file names))"
+  },
+  {
+   "name": "pkgutil",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "pkgutil (tldr-pages/tldr/pages/osx (file names))"
+  },
+  {
+   "name": "plutil",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "plutil (tldr-pages/tldr/pages/osx (file names))"
+  },
+  {
+   "name": "pmset",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "pmset (tldr-pages/tldr/pages/osx (file names))"
+  },
+  {
+   "name": "powermetrics",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "powermetrics (tldr-pages/tldr/pages/osx (file names))"
+  },
+  {
+   "name": "purge",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "purge (tldr-pages/tldr/pages/osx (file names))"
+  },
+  {
+   "name": "pwpolicy",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "pwpolicy (tldr-pages/tldr/pages/osx (file names))"
+  },
+  {
+   "name": "qlmanage",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "qlmanage (tldr-pages/tldr/pages/osx (file names))"
+  },
+  {
+   "name": "SafeEjectGPU",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "safeejectgpu (tldr-pages/tldr/pages/osx (file names))"
+  },
+  {
+   "name": "say",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "say (tldr-pages/tldr/pages/osx (file names))"
+  },
+  {
+   "name": "screencapture",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "screencapture (tldr-pages/tldr/pages/osx (file names))"
+  },
+  {
+   "name": "scutil",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "scutil (tldr-pages/tldr/pages/osx (file names))"
+  },
+  {
+   "name": "sdef",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "sdef (tldr-pages/tldr/pages/osx (file names))"
+  },
+  {
+   "name": "security",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "security (tldr-pages/tldr/pages/osx (file names))"
+  },
+  {
+   "name": "SetFile",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "setfile (tldr-pages/tldr/pages/osx (file names))"
+  },
+  {
+   "name": "shortcuts",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "shortcuts (tldr-pages/tldr/pages/osx (file names))"
+  },
+  {
+   "name": "sips",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "sips (tldr-pages/tldr/pages/osx (file names))"
+  },
+  {
+   "name": "softwareupdate",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "softwareupdate (tldr-pages/tldr/pages/osx (file names))"
+  },
+  {
+   "name": "spctl",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "spctl (tldr-pages/tldr/pages/osx (file names))"
+  },
+  {
+   "name": "spindump",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "spindump (tldr-pages/tldr/pages/osx (file names))"
+  },
+  {
+   "name": "sw_vers",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "sw_vers (tldr-pages/tldr/pages/osx (file names))"
+  },
+  {
+   "name": "system_profiler",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "system_profiler (tldr-pages/tldr/pages/osx (file names))"
+  },
+  {
+   "name": "systemsetup",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "systemsetup (tldr-pages/tldr/pages/osx (file names))"
+  },
+  {
+   "name": "tccutil",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "tccutil (tldr-pages/tldr/pages/osx (file names))"
+  },
+  {
+   "name": "textutil",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "textutil (tldr-pages/tldr/pages/osx (file names))"
+  },
+  {
+   "name": "tmutil",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "tmutil (tldr-pages/tldr/pages/osx (file names))"
+  },
+  {
+   "name": "trash",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "trash (tldr-pages/tldr/pages/osx (file names))"
+  },
+  {
+   "name": "vm_stat",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "vm_stat (tldr-pages/tldr/pages/osx (file names))"
+  },
+  {
+   "name": "xattr",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "xattr (tldr-pages/tldr/pages/osx (file names))"
+  },
+  {
+   "name": "xcode-select",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "xcode-select (tldr-pages/tldr/pages/osx (file names))"
+  },
+  {
+   "name": "xcodebuild",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "xcodebuild (tldr-pages/tldr/pages/osx (file names))"
+  },
+  {
+   "name": "xcrun",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "xcrun (tldr-pages/tldr/pages/osx (file names))"
+  },
+  {
+   "name": "xed",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "xed (tldr-pages/tldr/pages/osx (file names))"
+  },
+  {
+   "name": "xip",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "xip (tldr-pages/tldr/pages/osx (file names))"
+  },
+  {
+   "name": "xml2man",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "xml2man (tldr-pages/tldr/pages/osx (file names))"
+  },
+  {
+   "name": "chkpasswd",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "chkpasswd (apple-oss-distributions/system_cmds/ (dir names))"
+  },
+  {
+   "name": "fs_usage",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "fs_usage (apple-oss-distributions/system_cmds/ (dir names))"
+  },
+  {
+   "name": "hostinfo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "hostinfo (apple-oss-distributions/system_cmds/ (dir names))"
+  },
+  {
+   "name": "latency",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "latency (apple-oss-distributions/system_cmds/ (dir names))"
+  },
+  {
+   "name": "lskq",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "lskq (apple-oss-distributions/system_cmds/ (dir names))"
+  },
+  {
+   "name": "lsmp",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "lsmp (apple-oss-distributions/system_cmds/ (dir names))"
+  },
+  {
+   "name": "memory_pressure",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory_pressure (apple-oss-distributions/system_cmds/ (dir names))"
+  },
+  {
+   "name": "sc_usage",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "sc_usage (apple-oss-distributions/system_cmds/ (dir names))"
+  },
+  {
+   "name": "stackshot",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "stackshot (apple-oss-distributions/system_cmds/ (dir names))"
+  },
+  {
+   "name": "taskpolicy",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "taskpolicy (apple-oss-distributions/system_cmds/ (dir names))"
+  },
+  {
+   "name": "vm_purgeable_stat",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "vm_purgeable_stat (apple-oss-distributions/system_cmds/ (dir names))"
+  },
+  {
+   "name": "wait4path",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "wait4path (apple-oss-distributions/system_cmds/ (dir names))"
+  },
+  {
+   "name": "zlog",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "zlog (apple-oss-distributions/system_cmds/ (dir names))"
+  },
+  {
+   "name": "zprint",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "zprint (apple-oss-distributions/system_cmds/ (dir names))"
+  },
+  {
+   "name": "path_helper",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "path_helper (apple-oss-distributions/shell_cmds/ (dir names))"
+  },
+  {
+   "name": "dnctl",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "dnctl (apple-oss-distributions/network_cmds/ (dir names))"
+  },
+  {
+   "name": "fsck_fskit",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "fsck_fskit (apple-oss-distributions/diskdev_cmds/ (dir names))"
+  },
+  {
+   "name": "newfs_fskit",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "newfs_fskit (apple-oss-distributions/diskdev_cmds/ (dir names))"
+  },
+  {
+   "name": "automator",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Automator (macOS) (Wikipedia Category:MacOS (article titles))"
+  },
+  {
+   "name": "SystemStarter",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SystemStarter (Wikipedia Category:MacOS (article titles))"
+  },
+  {
+   "name": "afconvert",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "ioreg",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "dscl",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "sysadminctl",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "dns-sd",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "wdutil",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "profiles",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "pkgbuild",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "productbuild",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "lsbom",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "kextload",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "systemextensionsctl",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "otool",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "install_name_tool",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "lldb",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "sample",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "vmmap",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "srm",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "systemkeychain",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "xctrace",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  }
+ ],
+ "womm_candidates": [
+  "caffeinate",
+  "say",
+  "pbcopy"
+ ],
+ "bitflip_candidates": [
+  "SafeEjectGPU",
+  "wait4path",
+  "SystemStarter"
+ ]
+}

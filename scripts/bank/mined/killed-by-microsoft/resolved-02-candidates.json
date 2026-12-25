@@ -1,0 +1,200 @@
+{
+ "killed-by-microsoft": [
+  {
+   "name": "Visual Studio Lab Management",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Retired developer tooling feature",
+   "n": [
+    1
+   ]
+  },
+  {
+   "name": "Disk Extended Color BASIC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Licensed to Tandy; ownership unclear",
+   "n": [
+    2
+   ]
+  },
+  {
+   "name": "Microsoft BASIC for Macintosh",
+   "aliases": [
+    "MS BASIC for Macintosh"
+   ],
+   "judge": "heisenbug",
+   "why": "Discontinued Microsoft programming language",
+   "n": [
+    3
+   ]
+  },
+  {
+   "name": "3D Builder",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Retirement status uncertain",
+   "n": [
+    4
+   ]
+  },
+  {
+   "name": "3D Scan",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Kinect app; retirement unconfirmed",
+   "n": [
+    5
+   ]
+  },
+  {
+   "name": "Microsoft Math Solver",
+   "aliases": [
+    "Math Solver"
+   ],
+   "judge": "heisenbug",
+   "why": "Service retired in 2025",
+   "n": [
+    6
+   ]
+  },
+  {
+   "name": "Yammer",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Rebranded to Viva Engage",
+   "n": [
+    7
+   ]
+  },
+  {
+   "name": "Windows Server Semi-Annual Channel",
+   "aliases": [
+    "Windows Server, version 1709",
+    "Windows Server, version 1803",
+    "Windows Server, version 1809",
+    "Windows Server, version 1903",
+    "Windows Server, version 1909",
+    "Windows Server, version 2004"
+   ],
+   "judge": "heisenbug",
+   "why": "Release channel retired",
+   "n": [
+    8
+   ]
+  },
+  {
+   "name": "Windows Web Server",
+   "aliases": [
+    "Windows Server Web"
+   ],
+   "judge": "heisenbug",
+   "why": "Edition discontinued, support ended",
+   "n": [
+    9
+   ]
+  },
+  {
+   "name": "Windows Unified Data Storage Server",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Retired storage server edition",
+   "n": [
+    10
+   ]
+  },
+  {
+   "name": "Windows Server for Itanium-based Systems",
+   "aliases": [
+    "Windows Server for Itanium"
+   ],
+   "judge": "heisenbug",
+   "why": "Itanium edition discontinued",
+   "n": [
+    11
+   ]
+  },
+  {
+   "name": "Windows 10 Team",
+   "aliases": [
+    "Windows 10 Team, version 1511",
+    "Windows 10 Team, version 1607",
+    "Windows 10 Team, version 1703",
+    "Windows 10 Team, version 20H2"
+   ],
+   "judge": "heisenbug",
+   "why": "Surface Hub OS, support ended",
+   "n": [
+    12
+   ]
+  },
+  {
+   "name": "Windows XP Media Center Edition",
+   "aliases": [
+    "XP Media Center Edition",
+    "Windows XP Media Center Edition 2004",
+    "Windows XP Media Center Edition 2005",
+    "Windows XP Media Center Edition 2005 Update Rollup 2"
+   ],
+   "judge": "leak",
+   "why": "Retired Windows XP edition",
+   "n": [
+    13
+   ]
+  },
+  {
+   "name": "Windows XP Tablet PC Edition",
+   "aliases": [
+    "XP Tablet PC Edition",
+    "Windows XP Tablet PC Edition 2005"
+   ],
+   "judge": "race",
+   "why": "Retired Windows XP edition",
+   "n": [
+    14
+   ]
+  },
+  {
+   "name": "Pocket PC 2002",
+   "aliases": [],
+   "judge": "race",
+   "why": "Retired mobile Windows version",
+   "n": [
+    15
+   ]
+  },
+  {
+   "name": "Windows Phone 7",
+   "aliases": [
+    "Windows Phone 7.5",
+    "Windows Phone 7.8"
+   ],
+   "judge": "leak",
+   "why": "Retired Windows Phone version",
+   "n": [
+    16
+   ]
+  },
+  {
+   "name": "Windows Phone 8",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Retired Windows Phone version",
+   "n": [
+    17
+   ]
+  },
+  {
+   "name": "Windows Phone 8.1",
+   "aliases": [],
+   "judge": "race",
+   "why": "Retired Windows Phone version",
+   "n": [
+    18
+   ]
+  }
+ ]
+}

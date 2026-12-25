@@ -1,0 +1,249 @@
+[
+ {
+  "n": 1,
+  "name": "Visual Studio Lab Management",
+  "a": null,
+  "b": {
+   "name": "Visual Studio Lab Management",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Visual Studio Lab Management (Wikipedia Category:Microsoft development tools (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 2,
+  "name": "Disk Extended Color BASIC",
+  "a": null,
+  "b": {
+   "name": "Disk Extended Color BASIC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Disk Extended Color BASIC (Wikipedia Category:Microsoft programming languages (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 3,
+  "name": "Microsoft BASIC for Macintosh",
+  "a": null,
+  "b": {
+   "name": "Microsoft BASIC for Macintosh",
+   "aliases": [
+    "MS BASIC for Macintosh"
+   ],
+   "judge": "heisenbug",
+   "evidence": "MS BASIC for Macintosh (Wikipedia Category:Microsoft programming languages (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 4,
+  "name": "3D Builder",
+  "a": null,
+  "b": {
+   "name": "3D Builder",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "3D Builder (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 5,
+  "name": "3D Scan",
+  "a": null,
+  "b": {
+   "name": "3D Scan",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "3D Scan (requires a Kinect for Xbox One sensor) (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 6,
+  "name": "Microsoft Math Solver",
+  "a": null,
+  "b": {
+   "name": "Microsoft Math Solver",
+   "aliases": [
+    "Math Solver"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Microsoft Math Solver (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 7,
+  "name": "Yammer",
+  "a": null,
+  "b": {
+   "name": "Yammer",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Yammer (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 8,
+  "name": "Windows Server Semi-Annual Channel",
+  "a": {
+   "name": "Windows Server Semi-Annual Channel",
+   "aliases": [
+    "Windows Server, version 1709",
+    "Windows Server, version 1803",
+    "Windows Server, version 1809",
+    "Windows Server, version 1903",
+    "Windows Server, version 1909",
+    "Windows Server, version 2004"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Windows Server, version 1709 (Wikipedia page: List of Microsoft Windows versions (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 9,
+  "name": "Windows Web Server",
+  "a": {
+   "name": "Windows Web Server",
+   "aliases": [
+    "Windows Server Web"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Windows Server Web (Wikipedia page: List of Microsoft Windows versions (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 10,
+  "name": "Windows Unified Data Storage Server",
+  "a": {
+   "name": "Windows Unified Data Storage Server",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Windows Unified Data Storage Server (Wikipedia page: List of Microsoft Windows versions (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 11,
+  "name": "Windows Server for Itanium-based Systems",
+  "a": {
+   "name": "Windows Server for Itanium-based Systems",
+   "aliases": [
+    "Windows Server for Itanium"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Windows Server for Itanium-based Systems (Wikipedia page: List of Microsoft Windows versions (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 12,
+  "name": "Windows 10 Team",
+  "a": {
+   "name": "Windows 10 Team",
+   "aliases": [
+    "Windows 10 Team, version 1511",
+    "Windows 10 Team, version 1607",
+    "Windows 10 Team, version 1703",
+    "Windows 10 Team, version 20H2"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Windows 10 Team, version 1511 (Wikipedia page: List of Microsoft Windows versions (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 13,
+  "name": "Windows XP Media Center Edition",
+  "a": null,
+  "b": {
+   "name": "Windows XP Media Center Edition",
+   "aliases": [
+    "XP Media Center Edition",
+    "Windows XP Media Center Edition 2004",
+    "Windows XP Media Center Edition 2005",
+    "Windows XP Media Center Edition 2005 Update Rollup 2"
+   ],
+   "judge": "race",
+   "evidence": "Windows XP Media Center Edition (Wikipedia page: List of Microsoft Windows versions (list entries))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 14,
+  "name": "Windows XP Tablet PC Edition",
+  "a": null,
+  "b": {
+   "name": "Windows XP Tablet PC Edition",
+   "aliases": [
+    "XP Tablet PC Edition",
+    "Windows XP Tablet PC Edition 2005"
+   ],
+   "judge": "race",
+   "evidence": "Windows XP Tablet PC Edition (Wikipedia page: List of Microsoft Windows versions (list entries))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 15,
+  "name": "Pocket PC 2002",
+  "a": null,
+  "b": {
+   "name": "Pocket PC 2002",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Pocket PC 2002 (Wikipedia page: List of Microsoft Windows versions (list entries))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 16,
+  "name": "Windows Phone 7",
+  "a": null,
+  "b": {
+   "name": "Windows Phone 7",
+   "aliases": [
+    "Windows Phone 7.5",
+    "Windows Phone 7.8"
+   ],
+   "judge": "leak",
+   "evidence": "Windows Phone 7 (Wikipedia page: List of Microsoft Windows versions (list entries))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 17,
+  "name": "Windows Phone 8",
+  "a": null,
+  "b": {
+   "name": "Windows Phone 8",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Windows Phone 8 (Wikipedia page: List of Microsoft Windows versions (list entries))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 18,
+  "name": "Windows Phone 8.1",
+  "a": null,
+  "b": {
+   "name": "Windows Phone 8.1",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Windows Phone 8.1 (Wikipedia page: List of Microsoft Windows versions (list entries))"
+  },
+  "batch": "batch-02.txt"
+ }
+]

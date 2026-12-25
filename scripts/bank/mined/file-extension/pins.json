@@ -1,0 +1,73 @@
+{
+ "bitflip": {
+  "name": ".agc",
+  "why": "other: The Apollo 11 guidance computer source, digitised by the Virtual AGC project and posted to GitHub in 2016, is stored as .agc files with famous comments such as BURN_BABY_BURN--MASTER_IGNITION_ROUTINE."
+ },
+ "womm": [],
+ "womm_none": "the sceptic dropped every proposed pick (below)",
+ "contenders": {
+  "bitflip": [
+   {
+    "name": ".zil",
+    "why": "other: Infocom wrote Zork and its other text adventures in ZIL, a MDL-derived language, and the .zil source of those games was published on GitHub in 2019."
+   },
+   {
+    "name": ".hc",
+    "why": "oddity: HolyC is the language Terry A. Davis created for TempleOS, an entire operating system he wrote alone and in which HolyC also serves as the shell language."
+   }
+  ],
+  "womm": [
+   {
+    "name": ".scr",
+    "kind": "insider",
+    "why": "An insider types it to show they know a screensaver is just an executable, a classic malware disguise."
+   }
+  ]
+ },
+ "bitflip_judge": {
+  "current": {
+   "member": true,
+   "member_why": "Source-code extension: Apollo Guidance Computer assembly source files (Virtual AGC / yaYUL), recognised by GitHub Linguist; the case against is that it is one project's convention, not an OS-wide one, but the scope admits any established source-code extension.",
+   "verdict": "pass",
+   "kind": "other",
+   "famous_for": "The Apollo 11 guidance computer source (Comanche055 and Luminary099), digitised by the Virtual AGC project and posted to GitHub in 2016, is stored as .agc files and contains comments such as BURN_BABY_BURN--MASTER_IGNITION_ROUTINE.",
+   "why": "Almost no player would think of Apollo-era assembly when asked for a program extension, yet the reveal is instantly recognisable to anyone who saw the 2016 Apollo 11 GitHub story."
+  },
+  "contenders": [
+   {
+    "name": ".agc",
+    "member": true,
+    "member_why": "Source-code extension for Apollo Guidance Computer assembly language.",
+    "kind": "other",
+    "famous_for": "The Apollo 11 guidance computer source, digitised by the Virtual AGC project and posted to GitHub in 2016, is stored as .agc files with famous comments such as BURN_BABY_BURN--MASTER_IGNITION_ROUTINE.",
+    "why": "Tied to a single historical machine; nobody reaches for it, but the Apollo 11 code release is widely retold."
+   },
+   {
+    "name": ".zil",
+    "member": true,
+    "member_why": "Source-code extension for Infocom's Zork Implementation Language.",
+    "kind": "other",
+    "famous_for": "Infocom wrote Zork and its other text adventures in ZIL, a MDL-derived language, and the .zil source of those games was published on GitHub in 2019.",
+    "why": "ZIL is known only to interactive-fiction historians; players do not type it."
+   },
+   {
+    "name": ".hc",
+    "member": true,
+    "member_why": "Source-code extension for HolyC, the C dialect of TempleOS.",
+    "kind": "oddity",
+    "famous_for": "HolyC is the language Terry A. Davis created for TempleOS, an entire operating system he wrote alone and in which HolyC also serves as the shell language.",
+    "why": "TempleOS is a cult story, but the HolyC file extension itself is almost never typed."
+   }
+  ],
+  "recommended": ".agc",
+  "tricky": false
+ },
+ "womm_dropped": [
+  {
+   "name": ".bf",
+   "kind": "joke",
+   "why": "A show-off types it to drag Brainfuck, the field's best-known joke language, into a list of serious program files.",
+   "sceptic": "Strongest case: .bf is a source-code extension for a joke language, not a program, installer or system file, so it fits the category poorly; Brainfuck's reputation as the joke language is real, but the extension itself has no known reputation as the clever answer to this prompt, and a show-off would more likely type the language name than .bf."
+  }
+ ]
+}

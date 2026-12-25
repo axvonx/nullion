@@ -1,0 +1,407 @@
+{
+ "dot-com-company": [
+  {
+   "name": "Seamless",
+   "aliases": [
+    "SeamlessWeb"
+   ],
+   "judge": "race",
+   "why": "Online food ordering, founded 1999",
+   "n": [
+    1
+   ]
+  },
+  {
+   "name": "Shoes.com",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Web shoe shop, founding date unsure",
+   "n": [
+    2
+   ]
+  },
+  {
+   "name": "Yellowpages.com",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "Company's founding date unsure",
+   "n": [
+    3
+   ]
+  },
+  {
+   "name": "Musinsa",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Began 2001 as online community",
+   "n": [
+    4
+   ]
+  },
+  {
+   "name": "Bare Necessities",
+   "aliases": [
+    "BareNecessities.com"
+   ],
+   "judge": "heisenbug",
+   "why": "Online lingerie shop, late 1990s",
+   "n": [
+    5
+   ]
+  },
+  {
+   "name": "Net-a-Porter",
+   "aliases": [
+    "Net a Porter"
+   ],
+   "judge": "race",
+   "why": "Online fashion retailer, founded 2000",
+   "n": [
+    6
+   ]
+  },
+  {
+   "name": "Adtech",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Ad-serving firm, founded 1998",
+   "n": [
+    7
+   ]
+  },
+  {
+   "name": "PointCast",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "Bubble icon, possibly founded 1992",
+   "n": [
+    8
+   ]
+  },
+  {
+   "name": "Geizhals",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Price comparison site, late 1990s",
+   "n": [
+    9
+   ]
+  },
+  {
+   "name": "Skyscanner",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "2001 origin, incorporated later",
+   "n": [
+    10
+   ]
+  },
+  {
+   "name": "WorldPay",
+   "aliases": [
+    "Worldpay Group"
+   ],
+   "judge": "race",
+   "why": "Online payments, launched 1997",
+   "n": [
+    11
+   ]
+  },
+  {
+   "name": "Amazon",
+   "aliases": [
+    "Amazon.com"
+   ],
+   "judge": "off-by-one",
+   "why": "Scope names it",
+   "n": [
+    12
+   ]
+  },
+  {
+   "name": "eBay",
+   "aliases": [
+    "AuctionWeb"
+   ],
+   "judge": "off-by-one",
+   "why": "Scope names it",
+   "n": [
+    13
+   ]
+  },
+  {
+   "name": "Pets.com",
+   "aliases": [],
+   "judge": "off-by-one",
+   "why": "Emblematic bubble failure",
+   "n": [
+    14
+   ]
+  },
+  {
+   "name": "Webvan",
+   "aliases": [],
+   "judge": "npe",
+   "why": "Scope names it",
+   "n": [
+    15
+   ]
+  },
+  {
+   "name": "GeoCities",
+   "aliases": [],
+   "judge": "npe",
+   "why": "Scope names it",
+   "n": [
+    16
+   ]
+  },
+  {
+   "name": "Napster",
+   "aliases": [],
+   "judge": "npe",
+   "why": "Scope names it",
+   "n": [
+    17
+   ]
+  },
+  {
+   "name": "eToys",
+   "aliases": [
+    "eToys.com"
+   ],
+   "judge": "leak",
+   "why": "Scope names it",
+   "n": [
+    18
+   ]
+  },
+  {
+   "name": "Priceline",
+   "aliases": [
+    "Priceline.com"
+   ],
+   "judge": "leak",
+   "why": "Scope names it",
+   "n": [
+    19
+   ]
+  },
+  {
+   "name": "Kozmo.com",
+   "aliases": [
+    "Kozmo"
+   ],
+   "judge": "leak",
+   "why": "Scope names it",
+   "n": [
+    20
+   ]
+  },
+  {
+   "name": "Broadcast.com",
+   "aliases": [
+    "AudioNet"
+   ],
+   "judge": "leak",
+   "why": "Scope names it",
+   "n": [
+    21
+   ]
+  },
+  {
+   "name": "DoubleClick",
+   "aliases": [],
+   "judge": "race",
+   "why": "Scope names it",
+   "n": [
+    22
+   ]
+  },
+  {
+   "name": "Akamai",
+   "aliases": [],
+   "judge": "npe",
+   "why": "CDN, founded 1998",
+   "n": [
+    23
+   ]
+  },
+  {
+   "name": "EarthLink",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Internet access provider, IPO 1997",
+   "n": [
+    24
+   ]
+  },
+  {
+   "name": "theGlobe.com",
+   "aliases": [
+    "theGlobe"
+   ],
+   "judge": "race",
+   "why": "Scope names it",
+   "n": [
+    25
+   ]
+  },
+  {
+   "name": "HomeGrocer",
+   "aliases": [
+    "HomeGrocer.com"
+   ],
+   "judge": "race",
+   "why": "Scope names it",
+   "n": [
+    26
+   ]
+  },
+  {
+   "name": "UrbanFetch",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Scope names it",
+   "n": [
+    27
+   ]
+  },
+  {
+   "name": "Value America",
+   "aliases": [],
+   "judge": "race",
+   "why": "Scope names it",
+   "n": [
+    28
+   ]
+  },
+  {
+   "name": "Buy.com",
+   "aliases": [],
+   "judge": "race",
+   "why": "Scope names it",
+   "n": [
+    29
+   ]
+  },
+  {
+   "name": "VerticalNet",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Scope names it",
+   "n": [
+    30
+   ]
+  },
+  {
+   "name": "Salon",
+   "aliases": [
+    "Salon.com"
+   ],
+   "judge": "leak",
+   "why": "Scope names it",
+   "n": [
+    31
+   ]
+  },
+  {
+   "name": "TheStreet.com",
+   "aliases": [
+    "TheStreet"
+   ],
+   "judge": "race",
+   "why": "Scope names it",
+   "n": [
+    32
+   ]
+  },
+  {
+   "name": "Pixelon",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Scope names it",
+   "n": [
+    33
+   ]
+  },
+  {
+   "name": "govWorks",
+   "aliases": [
+    "govWorks.com"
+   ],
+   "judge": "heisenbug",
+   "why": "Scope names it",
+   "n": [
+    34
+   ]
+  },
+  {
+   "name": "Kibu.com",
+   "aliases": [
+    "Kibu"
+   ],
+   "judge": "heisenbug",
+   "why": "Scope names it",
+   "n": [
+    35
+   ]
+  },
+  {
+   "name": "Digital Entertainment Network",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Scope names it",
+   "n": [
+    36
+   ]
+  },
+  {
+   "name": "MotherNature.com",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Scope names it",
+   "n": [
+    37
+   ]
+  },
+  {
+   "name": "Mail.ru",
+   "aliases": [
+    "Mail.ru Group"
+   ],
+   "judge": "race",
+   "why": "Russian web company, founded 1998",
+   "n": [
+    38
+   ]
+  },
+  {
+   "name": "OpenText",
+   "aliases": [
+    "Open Text"
+   ],
+   "judge": "race",
+   "why": "Web search software, 1996 IPO",
+   "n": [
+    39
+   ]
+  },
+  {
+   "name": "Esmas.com",
+   "aliases": [
+    "Esmas"
+   ],
+   "judge": "heisenbug",
+   "why": "Televisa web portal, launched 2000",
+   "n": [
+    40
+   ]
+  }
+ ]
+}

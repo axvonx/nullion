@@ -1,0 +1,142 @@
+[
+ {
+  "name": "Intel Cloud SSO",
+  "aliases": [
+   "McAfee Cloud Single Sign On"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "OpenDJ",
+  "aliases": [
+   "PingDS"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Globus Auth",
+  "aliases": [
+   "Globus"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Active Directory",
+  "aliases": [
+   "Microsoft Active Directory",
+   "Active Directory Domain Services",
+   "AD DS",
+   "AD"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "DirX Access",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Open Select",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "SecureLogin",
+  "aliases": [
+   "Novell SecureLogin",
+   "NetIQ SecureLogin"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "OpenAthens",
+  "aliases": [
+   "OpenAthens LA",
+   "OpenAthens SP"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "OpenLDAP",
+  "aliases": [
+   "slapd"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Nexor Directory",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "FreeIPA",
+  "aliases": [
+   "Red Hat Identity Manager",
+   "Red Hat Identity Management",
+   "Red Hat IdM"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "RACF",
+  "aliases": [
+   "Resource Access Control Facility",
+   "IBM RACF"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Afrilas",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "IBM Tivoli Access Manager",
+  "aliases": [
+   "Tivoli Access Manager"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Keycloak",
+  "aliases": [
+   "Red Hat Single Sign-On",
+   "Red Hat SSO",
+   "RH-SSO"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Asimba",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "USP Secure Entry Server",
+  "aliases": [
+   "Secure Entry Server"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Meerkat DSA",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Safewhere Identify",
+  "aliases": [
+   "Safewhere*Identify",
+   "Safewhere"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "BoxyHQ",
+  "aliases": [
+   "SAML Jackson",
+   "Ory Polis"
+  ],
+  "tier": "Heisenbug"
+ }
+]

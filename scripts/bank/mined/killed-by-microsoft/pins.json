@@ -1,0 +1,72 @@
+{
+ "bitflip": {
+  "name": "Z-80 SoftCard",
+  "why": "first: The Z-80 SoftCard (1980) was Microsoft's first hardware product, letting an Apple II run CP/M software."
+ },
+ "womm": [
+  {
+   "name": "Microsoft Bob",
+   "kind": "joke",
+   "why": "Show-offs type it for the laugh, as the cartoon-house interface is the industry's running shorthand for a Microsoft flop.",
+   "sceptic": "Strongest case against: a tech-literate player might type it sincerely as a known discontinued product, but most would reach for Windows Vista, Zune or Clippy first, and Bob is rarely the plain answer; it is famous as the canonical Microsoft flop (1995, cartoon-house interface, Clippy's ancestor, the butt of 'worst products' lists), so people type it for the in-joke and the case held only weakly."
+  }
+ ],
+ "contenders": {
+  "bitflip": [
+   {
+    "name": "Microsoft Kin",
+    "why": "cautionary: Microsoft launched the Kin phones in May 2010 and discontinued them about six weeks later, after very poor sales."
+   },
+   {
+    "name": "DONKEY.BAS",
+    "why": "other: DONKEY.BAS was co-written by Bill Gates and Neil Konzen and shipped with the 1981 IBM PC to demonstrate BASICA."
+   }
+  ],
+  "womm": [
+   {
+    "name": "Windows Me",
+    "kind": "joke",
+    "why": "A show-off types it to get a groan, given its long-running 'Mistake Edition' nickname."
+   }
+  ]
+ },
+ "bitflip_judge": {
+  "current": {
+   "member": true,
+   "member_why": "A discontinued Microsoft hardware product: a Z80 CP/M coprocessor card for the Apple II, long out of production.",
+   "verdict": "pass",
+   "kind": "first",
+   "famous_for": "Released in 1980, the Z-80 SoftCard was Microsoft's first hardware product; it let Apple II owners run CP/M and was briefly one of Microsoft's largest sources of revenue.",
+   "why": "Not a member objection: it was sold under Microsoft's name and is long discontinued. Rarity objection fails: players reach for Zune, Kinect or Windows versions, not a 1980 Apple II card. Obscurity objection fails: its story is Microsoft's hardware origin, not just age."
+  },
+  "contenders": [
+   {
+    "name": "Z-80 SoftCard",
+    "member": true,
+    "member_why": "Discontinued Microsoft hardware: an Apple II CP/M card.",
+    "kind": "first",
+    "famous_for": "The Z-80 SoftCard (1980) was Microsoft's first hardware product, letting an Apple II run CP/M software.",
+    "why": "A pre-IBM-PC Microsoft gadget that almost no player thinks of when naming dead Microsoft products."
+   },
+   {
+    "name": "Microsoft Kin",
+    "member": true,
+    "member_why": "A discontinued Microsoft phone line (Kin One and Kin Two).",
+    "kind": "cautionary",
+    "famous_for": "Microsoft launched the Kin phones in May 2010 and discontinued them about six weeks later, after very poor sales.",
+    "why": "It was short-lived and quickly forgotten, overshadowed by Windows Phone, so players rarely type it."
+   },
+   {
+    "name": "DONKEY.BAS",
+    "member": true,
+    "member_why": "A named Microsoft program that shipped with the original IBM PC and has long been retired.",
+    "kind": "other",
+    "famous_for": "DONKEY.BAS was co-written by Bill Gates and Neil Konzen and shipped with the 1981 IBM PC to demonstrate BASICA.",
+    "why": "It is a bundled sample program, not a product players think of, though the Gates connection makes it satisfying when revealed."
+   }
+  ],
+  "recommended": "Z-80 SoftCard",
+  "tricky": false
+ },
+ "womm_dropped": []
+}

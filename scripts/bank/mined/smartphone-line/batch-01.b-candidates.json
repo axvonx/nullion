@@ -1,0 +1,350 @@
+{
+ "smartphone-line": [
+  {
+   "name": "iPhone",
+   "aliases": [
+    "Apple iPhone"
+   ],
+   "judge": "off-by-one",
+   "evidence": "IPhone (1st generation) (Wikipedia Category:Discontinued flagship smartphones (article titles))"
+  },
+  {
+   "name": "Galaxy",
+   "aliases": [
+    "Samsung Galaxy",
+    "Galaxy S",
+    "Galaxy Note",
+    "Galaxy A",
+    "Galaxy Z",
+    "Galaxy J",
+    "Galaxy M"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Galaxy Nexus (Wikipedia Category:Discontinued flagship smartphones (article titles))"
+  },
+  {
+   "name": "Pixel",
+   "aliases": [
+    "Google Pixel"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Pixel (1st generation) (Wikipedia Category:Discontinued flagship smartphones (article titles))"
+  },
+  {
+   "name": "BlackBerry",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "BlackBerry Q10 (Wikipedia Category:Discontinued flagship smartphones (article titles))"
+  },
+  {
+   "name": "Xperia",
+   "aliases": [
+    "Sony Xperia"
+   ],
+   "judge": "npe",
+   "evidence": "Sony Xperia 1 (Wikipedia Category:Discontinued flagship smartphones (article titles))"
+  },
+  {
+   "name": "Lumia",
+   "aliases": [
+    "Nokia Lumia",
+    "Microsoft Lumia"
+   ],
+   "judge": "npe",
+   "evidence": "Microsoft Lumia 950 (Wikipedia Category:Discontinued flagship smartphones (article titles))"
+  },
+  {
+   "name": "OnePlus",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "OnePlus 2 (Wikipedia Category:Discontinued flagship smartphones (article titles))"
+  },
+  {
+   "name": "Redmi",
+   "aliases": [
+    "Xiaomi Redmi",
+    "Redmi Note"
+   ],
+   "judge": "npe",
+   "evidence": "Redmi K30 Pro (Wikipedia Category:Discontinued flagship smartphones (article titles))"
+  },
+  {
+   "name": "Nexus",
+   "aliases": [
+    "Google Nexus"
+   ],
+   "judge": "leak",
+   "evidence": "Galaxy Nexus (Wikipedia Category:Discontinued flagship smartphones (article titles))"
+  },
+  {
+   "name": "Moto",
+   "aliases": [
+    "Motorola Moto",
+    "Moto G",
+    "Moto X",
+    "Moto Z"
+   ],
+   "judge": "leak",
+   "evidence": "Moto X (1st generation) (Wikipedia Category:Discontinued flagship smartphones (article titles))"
+  },
+  {
+   "name": "Droid",
+   "aliases": [
+    "Motorola Droid",
+    "Verizon Droid"
+   ],
+   "judge": "leak",
+   "evidence": "Droid 2 (Wikipedia Category:Discontinued flagship smartphones (article titles))"
+  },
+  {
+   "name": "Razr",
+   "aliases": [
+    "Motorola Razr",
+    "Droid Razr"
+   ],
+   "judge": "leak",
+   "evidence": "Droid Razr (Wikipedia Category:Discontinued flagship smartphones (article titles))"
+  },
+  {
+   "name": "Huawei Mate",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Huawei Mate 10 (Wikipedia Category:Discontinued flagship smartphones (article titles))"
+  },
+  {
+   "name": "Huawei P",
+   "aliases": [
+    "Huawei P series"
+   ],
+   "judge": "leak",
+   "evidence": "unverified: no line names it; the filter cites Huawei P10 (Wikipedia Category:Discontinued flagship smartphones (article titles))"
+  },
+  {
+   "name": "Honor",
+   "aliases": [
+    "Huawei Honor"
+   ],
+   "judge": "leak",
+   "evidence": "Honor 10 (Wikipedia Category:Discontinued flagship smartphones (article titles))"
+  },
+  {
+   "name": "Poco",
+   "aliases": [
+    "Pocophone",
+    "Xiaomi Poco"
+   ],
+   "judge": "leak",
+   "evidence": "Xiaomi Pocophone F1 (Wikipedia Category:Discontinued flagship smartphones (article titles))"
+  },
+  {
+   "name": "ROG Phone",
+   "aliases": [
+    "Asus ROG Phone"
+   ],
+   "judge": "leak",
+   "evidence": "ROG Phone 7 (Wikipedia Category:Discontinued flagship smartphones (article titles))"
+  },
+  {
+   "name": "ZenFone",
+   "aliases": [
+    "Asus ZenFone"
+   ],
+   "judge": "leak",
+   "evidence": "Asus ZenFone 5 (2018) (Wikipedia Category:Discontinued flagship smartphones (article titles))"
+  },
+  {
+   "name": "HTC One",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "HTC One (M7) (Wikipedia Category:Discontinued flagship smartphones (article titles))"
+  },
+  {
+   "name": "Xiaomi Mi",
+   "aliases": [
+    "Mi series"
+   ],
+   "judge": "leak",
+   "evidence": "Xiaomi Mi 1 (Wikipedia Category:Discontinued flagship smartphones (article titles))"
+  },
+  {
+   "name": "LG G",
+   "aliases": [
+    "LG G series"
+   ],
+   "judge": "leak",
+   "evidence": "LG G Pro 2 (Wikipedia Category:Discontinued flagship smartphones (article titles))"
+  },
+  {
+   "name": "LG Optimus",
+   "aliases": [
+    "Optimus"
+   ],
+   "judge": "leak",
+   "evidence": "LG Optimus 2X (Wikipedia Category:Discontinued flagship smartphones (article titles))"
+  },
+  {
+   "name": "Razer Phone",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Razer Phone (Wikipedia Category:Discontinued flagship smartphones (article titles))"
+  },
+  {
+   "name": "Black Shark",
+   "aliases": [
+    "Xiaomi Black Shark"
+   ],
+   "judge": "race",
+   "evidence": "Black Shark 3 (Wikipedia Category:Discontinued flagship smartphones (article titles))"
+  },
+  {
+   "name": "LG V",
+   "aliases": [
+    "LG V series"
+   ],
+   "judge": "race",
+   "evidence": "unverified: no line names it; the filter cites LG V10 (Wikipedia Category:Discontinued flagship smartphones (article titles))"
+  },
+  {
+   "name": "Xiaomi Mix",
+   "aliases": [
+    "Mi MIX",
+    "Xiaomi Mi MIX",
+    "Mix Fold"
+   ],
+   "judge": "race",
+   "evidence": "Xiaomi MIX 4 (Wikipedia Category:Discontinued flagship smartphones (article titles))"
+  },
+  {
+   "name": "Oppo Find",
+   "aliases": [
+    "Oppo Find X",
+    "Find X"
+   ],
+   "judge": "race",
+   "evidence": "Oppo Find X (Wikipedia Category:Discontinued flagship smartphones (article titles))"
+  },
+  {
+   "name": "Nokia Nseries",
+   "aliases": [
+    "Nokia N series",
+    "Nseries"
+   ],
+   "judge": "race",
+   "evidence": "unverified: no line names it; the filter cites Nokia N8 (Wikipedia Category:Discontinued flagship smartphones (article titles))"
+  },
+  {
+   "name": "iQOO",
+   "aliases": [
+    "Vivo iQOO"
+   ],
+   "judge": "race",
+   "evidence": "IQOO 3 (Wikipedia Category:Discontinued flagship smartphones (article titles))"
+  },
+  {
+   "name": "Realme GT",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Realme GT (Wikipedia Category:Discontinued flagship smartphones (article titles))"
+  },
+  {
+   "name": "Nubia",
+   "aliases": [
+    "ZTE Nubia"
+   ],
+   "judge": "race",
+   "evidence": "Nubia X (Wikipedia Category:Discontinued flagship smartphones (article titles))"
+  },
+  {
+   "name": "HTC U",
+   "aliases": [
+    "HTC U series"
+   ],
+   "judge": "race",
+   "evidence": "unverified: no line names it; the filter cites HTC U11 (Wikipedia Category:Discontinued flagship smartphones (article titles))"
+  },
+  {
+   "name": "HTC Butterfly",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "HTC Butterfly (Wikipedia Category:Discontinued flagship smartphones (article titles))"
+  },
+  {
+   "name": "PadFone",
+   "aliases": [
+    "Asus PadFone"
+   ],
+   "judge": "race",
+   "evidence": "Asus PadFone (Wikipedia Category:Discontinued flagship smartphones (article titles))"
+  },
+  {
+   "name": "Meizu MX",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Meizu MX (Wikipedia Category:Discontinued flagship smartphones (article titles))"
+  },
+  {
+   "name": "Meizu PRO",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Meizu PRO 5 (Wikipedia Category:Discontinued flagship smartphones (article titles))"
+  },
+  {
+   "name": "LG Vu",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "LG Vu 3 (Wikipedia Category:Discontinued flagship smartphones (article titles))"
+  },
+  {
+   "name": "Lenovo Vibe",
+   "aliases": [
+    "Vibe Z"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Lenovo Vibe Z (Wikipedia Category:Discontinued flagship smartphones (article titles))"
+  },
+  {
+   "name": "Vivo NEX",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Vivo NEX 3 (Wikipedia Category:Discontinued flagship smartphones (article titles))"
+  },
+  {
+   "name": "Vivo X",
+   "aliases": [
+    "Vivo X series"
+   ],
+   "judge": "race",
+   "evidence": "Vivo X Note (Wikipedia Category:Discontinued flagship smartphones (article titles))"
+  },
+  {
+   "name": "Realme X",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites Realme X2 Pro (Wikipedia Category:Discontinued flagship smartphones (article titles))"
+  },
+  {
+   "name": "ZTE Axon",
+   "aliases": [
+    "Axon"
+   ],
+   "judge": "race",
+   "evidence": "ZTE Axon 7 (Wikipedia Category:Discontinued flagship smartphones (article titles))"
+  },
+  {
+   "name": "ZTE Grand",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ZTE Grand S (Wikipedia Category:Discontinued flagship smartphones (article titles))"
+  }
+ ],
+ "womm_candidates": [
+  "Nexus",
+  "BlackBerry",
+  "Lumia"
+ ],
+ "bitflip_candidates": [
+  "PadFone",
+  "LG Vu",
+  "HTC Butterfly"
+ ]
+}

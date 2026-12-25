@@ -1,0 +1,339 @@
+{
+ "windows-system-file": [
+  {
+   "name": "net.exe",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Built-in networking command",
+   "n": [
+    2
+   ]
+  },
+  {
+   "name": "printui.dll",
+   "aliases": [
+    "printui"
+   ],
+   "judge": "race",
+   "why": "Shipped printer UI library",
+   "n": [
+    3
+   ]
+  },
+  {
+   "name": "console.dll",
+   "aliases": [
+    "console.cpl"
+   ],
+   "judge": "heisenbug",
+   "why": "Console applet; .cpl on NT",
+   "n": [
+    10,
+    16
+   ]
+  },
+  {
+   "name": "user32.dll",
+   "aliases": [
+    "user32"
+   ],
+   "judge": "npe",
+   "why": "Core Windows library",
+   "n": [
+    11
+   ]
+  },
+  {
+   "name": "ntoskrnl.exe",
+   "aliases": [
+    "ntoskrnl"
+   ],
+   "judge": "leak",
+   "why": "NT kernel image",
+   "n": [
+    12
+   ]
+  },
+  {
+   "name": "hal.dll",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Hardware abstraction layer",
+   "n": [
+    13
+   ]
+  },
+  {
+   "name": "hiberfil.sys",
+   "aliases": [
+    "hiberfil"
+   ],
+   "judge": "leak",
+   "why": "OS-created hibernation file",
+   "n": [
+    14
+   ]
+  },
+  {
+   "name": "assign.com",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "MS-DOS external command",
+   "n": [
+    15
+   ]
+  },
+  {
+   "name": "usrmgr.exe",
+   "aliases": [
+    "usrmgr"
+   ],
+   "judge": "heisenbug",
+   "why": "NT User Manager",
+   "n": [
+    17
+   ]
+  },
+  {
+   "name": "3D Maze.scr",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "Exact screensaver filename uncertain",
+   "n": [
+    18
+   ]
+  },
+  {
+   "name": "cdplayer.exe",
+   "aliases": [
+    "cdplayer"
+   ],
+   "judge": "race",
+   "why": "Built-in CD Player",
+   "n": [
+    19
+   ]
+  },
+  {
+   "name": "CALENDAR.EXE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Early Windows accessory",
+   "n": [
+    20
+   ]
+  },
+  {
+   "name": "charmap.exe",
+   "aliases": [
+    "charmap"
+   ],
+   "judge": "leak",
+   "why": "Built-in Character Map",
+   "n": [
+    21
+   ]
+  },
+  {
+   "name": "clipbrd.exe",
+   "aliases": [
+    "clipbrd"
+   ],
+   "judge": "race",
+   "why": "Built-in Clipboard Viewer",
+   "n": [
+    22
+   ]
+  },
+  {
+   "name": "control.exe",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Control Panel launcher",
+   "n": [
+    23
+   ]
+  },
+  {
+   "name": "dvdplay.exe",
+   "aliases": [
+    "dvdplay"
+   ],
+   "judge": "heisenbug",
+   "why": "Built-in DVD player",
+   "n": [
+    24
+   ]
+  },
+  {
+   "name": "devmgmt.msc",
+   "aliases": [
+    "devmgmt"
+   ],
+   "judge": "leak",
+   "why": "Device Manager console file",
+   "n": [
+    25
+   ]
+  },
+  {
+   "name": "dxdiag.exe",
+   "aliases": [
+    "dxdiag"
+   ],
+   "judge": "leak",
+   "why": "Built-in DirectX diagnostics",
+   "n": [
+    26
+   ]
+  },
+  {
+   "name": "cleanmgr.exe",
+   "aliases": [
+    "cleanmgr"
+   ],
+   "judge": "leak",
+   "why": "Built-in Disk Cleanup",
+   "n": [
+    27
+   ]
+  },
+  {
+   "name": "drwtsn32.exe",
+   "aliases": [
+    "drwtsn32"
+   ],
+   "judge": "race",
+   "why": "Dr. Watson debugger",
+   "n": [
+    28
+   ]
+  },
+  {
+   "name": "verifier.exe",
+   "aliases": [],
+   "judge": "race",
+   "why": "Driver Verifier tool",
+   "n": [
+    29
+   ]
+  },
+  {
+   "name": "eventvwr.exe",
+   "aliases": [
+    "eventvwr",
+    "eventvwr.msc"
+   ],
+   "judge": "leak",
+   "why": "Built-in Event Viewer",
+   "n": [
+    30
+   ]
+  },
+  {
+   "name": "explorer.exe",
+   "aliases": [
+    "explorer"
+   ],
+   "judge": "off-by-one",
+   "why": "Windows shell",
+   "n": [
+    31
+   ]
+  },
+  {
+   "name": "lsass.exe",
+   "aliases": [
+    "lsass"
+   ],
+   "judge": "leak",
+   "why": "Security authority process",
+   "n": [
+    32
+   ]
+  },
+  {
+   "name": "magnify.exe",
+   "aliases": [],
+   "judge": "race",
+   "why": "Built-in Magnifier",
+   "n": [
+    33
+   ]
+  },
+  {
+   "name": "mkcompat.exe",
+   "aliases": [
+    "mkcompat"
+   ],
+   "judge": "heisenbug",
+   "why": "NT compatibility tool",
+   "n": [
+    34
+   ]
+  },
+  {
+   "name": "dfrgui.exe",
+   "aliases": [
+    "dfrgui"
+   ],
+   "judge": "race",
+   "why": "Built-in defragmenter UI",
+   "n": [
+    35
+   ]
+  },
+  {
+   "name": "mmc.exe",
+   "aliases": [
+    "mmc"
+   ],
+   "judge": "leak",
+   "why": "Management Console host",
+   "n": [
+    36
+   ]
+  },
+  {
+   "name": "mspaint.exe",
+   "aliases": [
+    "mspaint"
+   ],
+   "judge": "npe",
+   "why": "Built-in Paint",
+   "n": [
+    37
+   ]
+  },
+  {
+   "name": "sol.exe",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Bundled Solitaire",
+   "n": [
+    38
+   ]
+  },
+  {
+   "name": "msdt.exe",
+   "aliases": [
+    "msdt"
+   ],
+   "judge": "race",
+   "why": "Support Diagnostic Tool",
+   "n": [
+    39
+   ]
+  },
+  {
+   "name": "write.exe",
+   "aliases": [],
+   "judge": "race",
+   "why": "Write/WordPad launcher in Windows",
+   "n": [
+    40
+   ]
+  }
+ ]
+}

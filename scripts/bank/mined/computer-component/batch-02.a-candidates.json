@@ -1,0 +1,736 @@
+{
+ "computer-component": [
+  {
+   "name": "CPU",
+   "aliases": [
+    "processor",
+    "central processing unit"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Mali (processor) (Wikipedia Category:Graphics chips (article titles))"
+  },
+  {
+   "name": "RAM",
+   "aliases": [
+    "memory",
+    "main memory"
+   ],
+   "judge": "off-by-one",
+   "evidence": "The CMOS (complementary MOS) battery, which powers the CMOS memory for date and time in the BIOS chip. This battery is generally a watch battery. (Wikipedia page: Computer hardware (list entries))"
+  },
+  {
+   "name": "motherboard",
+   "aliases": [
+    "mainboard"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Motherboard (Wikipedia page: Computer hardware (list entries))"
+  },
+  {
+   "name": "power supply",
+   "aliases": [
+    "PSU",
+    "power supply unit"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Uninterruptible power supply (Wikipedia Category:Electrical components (article titles))"
+  },
+  {
+   "name": "graphics card",
+   "aliases": [
+    "video card",
+    "GPU"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Video card (Wikipedia page: Motherboard (list entries))"
+  },
+  {
+   "name": "hard drive",
+   "aliases": [
+    "hard disk",
+    "HDD",
+    "hard disk drive"
+   ],
+   "judge": "npe",
+   "evidence": "Connectors for hard disk drives, optical disc drives, or solid-state drives, typically SATA and NVMe (Wikipedia page: Motherboard (list entries))"
+  },
+  {
+   "name": "SSD",
+   "aliases": [
+    "solid-state drive"
+   ],
+   "judge": "npe",
+   "evidence": "Hard disk drive and solid-state drive (Wikipedia page: Motherboard (list entries))"
+  },
+  {
+   "name": "sound card",
+   "aliases": [
+    "integrated sound card"
+   ],
+   "judge": "npe",
+   "evidence": "Integrated sound card supporting 8-channel (7.1) audio and S/PDIF output (Wikipedia page: Motherboard (list entries))"
+  },
+  {
+   "name": "network card",
+   "aliases": [
+    "NIC",
+    "network adapter",
+    "network interface controller",
+    "Ethernet controller"
+   ],
+   "judge": "npe",
+   "evidence": "Wireless network interface controller (Wikipedia page: Motherboard (list entries))"
+  },
+  {
+   "name": "wireless network card",
+   "aliases": [
+    "Wi-Fi card",
+    "wireless network interface controller"
+   ],
+   "judge": "leak",
+   "evidence": "Wireless network interface controller (Wikipedia page: Motherboard (list entries))"
+  },
+  {
+   "name": "Bluetooth module",
+   "aliases": [
+    "Bluetooth controller"
+   ],
+   "judge": "race",
+   "evidence": "Bluetooth controller (Wikipedia page: Motherboard (list entries))"
+  },
+  {
+   "name": "optical drive",
+   "aliases": [
+    "CD-ROM drive",
+    "DVD drive",
+    "DVD-ROM drive",
+    "optical disc drive"
+   ],
+   "judge": "leak",
+   "evidence": "unverified: no line names it; the filter cites Connectors for hard disk drives, optical disc drives, or solid-state drives, typically SATA and NVMe (Wikipedia page: Motherboard (list entries))"
+  },
+  {
+   "name": "floppy drive",
+   "aliases": [
+    "floppy disk drive"
+   ],
+   "judge": "leak",
+   "evidence": "Historical floppy drive (Wikipedia page: Motherboard (list entries))"
+  },
+  {
+   "name": "expansion card",
+   "aliases": [
+    "add-in card"
+   ],
+   "judge": "leak",
+   "evidence": "unverified: no line names it; the filter cites Expansion cards (Wikipedia page: Computer hardware (list entries))"
+  },
+  {
+   "name": "daughterboard",
+   "aliases": [
+    "daughtercard",
+    "piggyback board"
+   ],
+   "judge": "race",
+   "evidence": "Daughterboard (Wikipedia page: Expansion card (list entries))"
+  },
+  {
+   "name": "audio/modem riser",
+   "aliases": [
+    "AMR slot"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Audio/modem riser (AMR) (Wikipedia page: Expansion card (list entries))"
+  },
+  {
+   "name": "communications and networking riser",
+   "aliases": [
+    "CNR slot"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Communications and networking riser (CNR) (Wikipedia page: Expansion card (list entries))"
+  },
+  {
+   "name": "chipset",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "AA+ Chipset (Wikipedia Category:Sound chips (article titles))"
+  },
+  {
+   "name": "CMOS battery",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "unverified: no line names it; the filter cites The CMOS (complementary MOS) battery, which powers the CMOS memory for date and time in the BIOS chip. This battery is generally a watch battery. (Wikipedia page: Computer hardware (list entries))"
+  },
+  {
+   "name": "BIOS chip",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "The CMOS (complementary MOS) battery, which powers the CMOS memory for date and time in the BIOS chip. This battery is generally a watch battery. (Wikipedia page: Computer hardware (list entries))"
+  },
+  {
+   "name": "flash memory",
+   "aliases": [
+    "flash chip"
+   ],
+   "judge": "leak",
+   "evidence": "Non-volatile memory chips (usually flash memory in modern motherboards) containing the system's firmware or BIOS (Wikipedia page: Motherboard (list entries))"
+  },
+  {
+   "name": "CMOS memory",
+   "aliases": [
+    "CMOS RAM"
+   ],
+   "judge": "race",
+   "evidence": "The CMOS (complementary MOS) battery, which powers the CMOS memory for date and time in the BIOS chip. This battery is generally a watch battery. (Wikipedia page: Computer hardware (list entries))"
+  },
+  {
+   "name": "clock generator",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "The clock generator which produces the system clock signal to synchronize the various components (Wikipedia page: Motherboard (list entries))"
+  },
+  {
+   "name": "CPU socket",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "CPU Socket daughterboard (Wikipedia page: Expansion card (list entries))"
+  },
+  {
+   "name": "VRM",
+   "aliases": [
+    "voltage regulator module"
+   ],
+   "judge": "race",
+   "evidence": "Power MOSFETs make up the voltage regulator module (VRM), which controls how much voltage other hardware components receive. (Wikipedia page: Computer hardware (list entries))"
+  },
+  {
+   "name": "MOSFET",
+   "aliases": [
+    "power MOSFET"
+   ],
+   "judge": "race",
+   "evidence": "unverified: no line names it; the filter cites Power MOSFETs make up the voltage regulator module (VRM), which controls how much voltage other hardware components receive. (Wikipedia page: Computer hardware (list entries))"
+  },
+  {
+   "name": "PMIC",
+   "aliases": [
+    "power management integrated circuit"
+   ],
+   "judge": "race",
+   "evidence": "Other onboard devices, such as PMIC (Wikipedia page: Motherboard (list entries))"
+  },
+  {
+   "name": "disk controller",
+   "aliases": [
+    "SATA controller"
+   ],
+   "judge": "race",
+   "evidence": "Historical floppy-disk controller (Wikipedia page: Motherboard (list entries))"
+  },
+  {
+   "name": "floppy disk controller",
+   "aliases": [
+    "floppy controller"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Historical floppy-disk controller (Wikipedia page: Motherboard (list entries))"
+  },
+  {
+   "name": "USB controller",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "USB controller (Wikipedia page: Motherboard (list entries))"
+  },
+  {
+   "name": "expansion slot",
+   "aliases": [
+    "card slot"
+   ],
+   "judge": "leak",
+   "evidence": "unverified: no line names it; the filter cites Slots for expansion cards (the interface to the system via the buses supported by the chipset) (Wikipedia page: Motherboard (list entries))"
+  },
+  {
+   "name": "PCIe slot",
+   "aliases": [
+    "PCI Express slot",
+    "PCI Express"
+   ],
+   "judge": "leak",
+   "evidence": "Expansion cards inserted into slots, such as conventional PCI and PCI Express (Wikipedia page: Motherboard (list entries))"
+  },
+  {
+   "name": "PCI slot",
+   "aliases": [
+    "Peripheral Component Interconnect"
+   ],
+   "judge": "leak",
+   "evidence": "Peripheral Component Interconnect (PCI) (Wikipedia page: Expansion card (list entries))"
+  },
+  {
+   "name": "PCI-X slot",
+   "aliases": [
+    "PCI-X",
+    "PCI Extended"
+   ],
+   "judge": "heisenbug",
+   "evidence": "PCI Extended (PCI-X) (Wikipedia page: Expansion card (list entries))"
+  },
+  {
+   "name": "Mini PCIe slot",
+   "aliases": [
+    "Mini PCIe"
+   ],
+   "judge": "race",
+   "evidence": "Mini PCIe (Wikipedia page: Expansion card (list entries))"
+  },
+  {
+   "name": "M.2 slot",
+   "aliases": [
+    "M.2"
+   ],
+   "judge": "leak",
+   "evidence": "M.2 (Wikipedia page: Expansion card (list entries))"
+  },
+  {
+   "name": "AGP slot",
+   "aliases": [
+    "AGP",
+    "Accelerated Graphics Port"
+   ],
+   "judge": "race",
+   "evidence": "Accelerated Graphics Port (AGP) (Wikipedia page: Expansion card (list entries))"
+  },
+  {
+   "name": "ISA slot",
+   "aliases": [
+    "ISA",
+    "Industry Standard Architecture"
+   ],
+   "judge": "race",
+   "evidence": "Industry Standard Architecture (ISA) (Wikipedia page: Expansion card (list entries))"
+  },
+  {
+   "name": "MCA slot",
+   "aliases": [
+    "Micro Channel slot",
+    "Micro Channel architecture"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Micro Channel architecture (MCA) (Wikipedia page: Expansion card (list entries))"
+  },
+  {
+   "name": "VESA Local Bus slot",
+   "aliases": [
+    "VLB",
+    "VESA Local Bus"
+   ],
+   "judge": "heisenbug",
+   "evidence": "VESA Local Bus (VLB) (Wikipedia page: Expansion card (list entries))"
+  },
+  {
+   "name": "SBus slot",
+   "aliases": [
+    "SBus"
+   ],
+   "judge": "heisenbug",
+   "evidence": "SBus (1990s SPARC-based Sun computers) (Wikipedia page: Expansion card (list entries))"
+  },
+  {
+   "name": "Zorro slot",
+   "aliases": [
+    "Amiga Zorro"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Amiga Zorro Bizarro (Commodore Amiga) (Wikipedia page: Expansion card (list entries))"
+  },
+  {
+   "name": "NuBus slot",
+   "aliases": [
+    "NuBus"
+   ],
+   "judge": "heisenbug",
+   "evidence": "NuBus (Apple Macintosh) (Wikipedia page: Expansion card (list entries))"
+  },
+  {
+   "name": "SATA port",
+   "aliases": [
+    "SATA connector"
+   ],
+   "judge": "leak",
+   "evidence": "unverified: no line names it; the filter cites Connectors for hard disk drives, optical disc drives, or solid-state drives, typically SATA and NVMe (Wikipedia page: Motherboard (list entries))"
+  },
+  {
+   "name": "connector",
+   "aliases": [
+    "electrical connector"
+   ],
+   "judge": "race",
+   "evidence": "Amphenol connector (Wikipedia Category:Electrical components (article titles))"
+  },
+  {
+   "name": "edge connector",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Edge connector (Wikipedia Category:Electrical components (article titles))"
+  },
+  {
+   "name": "blind mate connector",
+   "aliases": [
+    "blind-mate connector"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Blind mate connector (Wikipedia Category:Electrical components (article titles))"
+  },
+  {
+   "name": "pin header",
+   "aliases": [
+    "header"
+   ],
+   "judge": "race",
+   "evidence": "Pin header (Wikipedia Category:Electrical components (article titles))"
+  },
+  {
+   "name": "ribbon cable",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Ribbon cable (Wikipedia Category:Electrical components (article titles))"
+  },
+  {
+   "name": "flexible flat cable",
+   "aliases": [
+    "FFC cable"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Flexible flat cable (Wikipedia Category:Electrical components (article titles))"
+  },
+  {
+   "name": "power cable",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Power cable (Wikipedia Category:Electrical components (article titles))"
+  },
+  {
+   "name": "PC speaker",
+   "aliases": [
+    "buzzer",
+    "beeper",
+    "internal speaker"
+   ],
+   "judge": "race",
+   "evidence": "Buzzer (Wikipedia Category:Electrical components (article titles))"
+  },
+  {
+   "name": "DIP switch",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "DIP switch (Wikipedia Category:Electrical components (article titles))"
+  },
+  {
+   "name": "push button",
+   "aliases": [
+    "push switch",
+    "push-button",
+    "power button"
+   ],
+   "judge": "leak",
+   "evidence": "Push switch (Wikipedia Category:Electrical components (article titles))"
+  },
+  {
+   "name": "switch",
+   "aliases": [
+    "power switch"
+   ],
+   "judge": "leak",
+   "evidence": "Banyan switch (Wikipedia Category:Electrical components (article titles))"
+  },
+  {
+   "name": "capacitor",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Aluminum electrolytic capacitor (Wikipedia Category:Electrical components (article titles))"
+  },
+  {
+   "name": "electrolytic capacitor",
+   "aliases": [
+    "aluminum electrolytic capacitor"
+   ],
+   "judge": "race",
+   "evidence": "Aluminum electrolytic capacitor (Wikipedia Category:Electrical components (article titles))"
+  },
+  {
+   "name": "ceramic capacitor",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Ceramic capacitor (Wikipedia Category:Electrical components (article titles))"
+  },
+  {
+   "name": "tantalum capacitor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Tantalum capacitor (Wikipedia Category:Electrical components (article titles))"
+  },
+  {
+   "name": "polymer capacitor",
+   "aliases": [
+    "solid capacitor"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Polymer capacitor (Wikipedia Category:Electrical components (article titles))"
+  },
+  {
+   "name": "film capacitor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Film capacitor (Wikipedia Category:Electrical components (article titles))"
+  },
+  {
+   "name": "decoupling capacitor",
+   "aliases": [
+    "bypass capacitor"
+   ],
+   "judge": "race",
+   "evidence": "Decoupling capacitor (Wikipedia Category:Electrical components (article titles))"
+  },
+  {
+   "name": "supercapacitor",
+   "aliases": [
+    "supercap",
+    "ultracapacitor"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Structural composite supercapacitor (Wikipedia Category:Electrical components (article titles))"
+  },
+  {
+   "name": "trimmer",
+   "aliases": [
+    "trimmer capacitor",
+    "trimpot"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Trimmer (electronics) (Wikipedia Category:Electrical components (article titles))"
+  },
+  {
+   "name": "resistor",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Bleeder resistor (Wikipedia Category:Electrical components (article titles))"
+  },
+  {
+   "name": "bleeder resistor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Bleeder resistor (Wikipedia Category:Electrical components (article titles))"
+  },
+  {
+   "name": "pull-up resistor",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Pull-up resistor (Wikipedia Category:Electrical components (article titles))"
+  },
+  {
+   "name": "zero-ohm link",
+   "aliases": [
+    "zero-ohm resistor"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Zero-ohm link (Wikipedia Category:Electrical components (article titles))"
+  },
+  {
+   "name": "potentiometer",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Digital potentiometer (Wikipedia Category:Electrical components (article titles))"
+  },
+  {
+   "name": "thermistor",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Thermistor (Wikipedia Category:Electrical components (article titles))"
+  },
+  {
+   "name": "varistor",
+   "aliases": [
+    "metal-oxide varistor"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Varistor (Wikipedia Category:Electrical components (article titles))"
+  },
+  {
+   "name": "inductor",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Inductor (Wikipedia Category:Electrical components (article titles))"
+  },
+  {
+   "name": "ferrite core",
+   "aliases": [
+    "ferrite bead"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Ferrite core (Wikipedia Category:Electrical components (article titles))"
+  },
+  {
+   "name": "diode",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Diode (Wikipedia Category:Electrical components (article titles))"
+  },
+  {
+   "name": "transient-voltage-suppression diode",
+   "aliases": [
+    "TVS diode"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Transient-voltage-suppression diode (Wikipedia Category:Electrical components (article titles))"
+  },
+  {
+   "name": "rectifier",
+   "aliases": [
+    "bridge rectifier"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Metal rectifier (Wikipedia Category:Electrical components (article titles))"
+  },
+  {
+   "name": "transistor",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Fin field-effect transistor (Wikipedia Category:Electrical components (article titles))"
+  },
+  {
+   "name": "thyristor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MOS composite static induction thyristor (Wikipedia Category:Electrical components (article titles))"
+  },
+  {
+   "name": "opto-isolator",
+   "aliases": [
+    "optocoupler"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Opto-isolator (Wikipedia Category:Electrical components (article titles))"
+  },
+  {
+   "name": "voltage reference",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Voltage reference (Wikipedia Category:Electrical components (article titles))"
+  },
+  {
+   "name": "crystal oscillator",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Crystal oscillator (Wikipedia Category:Electrical components (article titles))"
+  },
+  {
+   "name": "ceramic resonator",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ceramic resonator (Wikipedia Category:Electrical components (article titles))"
+  },
+  {
+   "name": "fuse",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Automotive fuse (Wikipedia Category:Electrical components (article titles))"
+  },
+  {
+   "name": "resettable fuse",
+   "aliases": [
+    "polyfuse",
+    "PTC fuse"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Polyfuse (PROM) (Wikipedia Category:Electrical components (article titles))"
+  },
+  {
+   "name": "thermal cutoff",
+   "aliases": [
+    "thermal fuse"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Thermal cutoff (Wikipedia Category:Electrical components (article titles))"
+  },
+  {
+   "name": "relay",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Protective relay (Wikipedia Category:Electrical components (article titles))"
+  },
+  {
+   "name": "sensor",
+   "aliases": [
+    "temperature sensor"
+   ],
+   "judge": "race",
+   "evidence": "Ambient light sensor (Wikipedia Category:Electrical components (article titles))"
+  },
+  {
+   "name": "Hall-effect sensor",
+   "aliases": [
+    "Hall sensor"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Hall-effect sensor (Wikipedia Category:Electrical components (article titles))"
+  },
+  {
+   "name": "integrated circuit",
+   "aliases": [
+    "chip",
+    "microchip"
+   ],
+   "judge": "leak",
+   "evidence": "Chip 1 Exchange (Wikipedia Category:Electrical components (article titles))"
+  },
+  {
+   "name": "FPGA",
+   "aliases": [
+    "field-programmable gate array"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Field-programmable gate array (Wikipedia Category:Electrical components (article titles))"
+  },
+  {
+   "name": "sound chip",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Sound chip (Wikipedia Category:Sound chips (article titles))"
+  },
+  {
+   "name": "programmable sound generator",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Programmable sound generator (Wikipedia Category:Sound chips (article titles))"
+  },
+  {
+   "name": "blitter",
+   "aliases": [
+    "blitter chip"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Blitter (Wikipedia Category:Graphics chips (article titles))"
+  },
+  {
+   "name": "RAMDAC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "RAMDAC (Wikipedia Category:Graphics chips (article titles))"
+  },
+  {
+   "name": "video display controller",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Video display controller (Wikipedia Category:Graphics chips (article titles))"
+  }
+ ],
+ "womm_candidates": [
+  "northbridge placeholder"
+ ],
+ "bitflip_candidates": [
+  "RAMDAC",
+  "zero-ohm link",
+  "blitter"
+ ]
+}

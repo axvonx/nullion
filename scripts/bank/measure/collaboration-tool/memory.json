@@ -1,0 +1,1098 @@
+{
+ "subkinds": [
+  {
+   "name": "project and portfolio managers",
+   "answers": [
+    {
+     "name": "Asana",
+     "aliases": [],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Basecamp",
+     "aliases": [
+      "37signals Basecamp"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Monday.com",
+     "aliases": [
+      "monday",
+      "monday com"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Microsoft Project",
+     "aliases": [
+      "MS Project",
+      "MSProject",
+      "Project"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "ClickUp",
+     "aliases": [
+      "click up"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Wrike",
+     "aliases": [],
+     "depth": "npe"
+    },
+    {
+     "name": "Smartsheet",
+     "aliases": [
+      "smart sheet"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Primavera",
+     "aliases": [
+      "Oracle Primavera",
+      "Primavera P6",
+      "P6"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "OpenProject",
+     "aliases": [
+      "open project"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Teamwork",
+     "aliases": [
+      "Teamwork.com",
+      "Teamwork Projects"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Zoho Projects",
+     "aliases": [
+      "Zoho Project"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Workfront",
+     "aliases": [
+      "Adobe Workfront",
+      "AtTask"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "nTask",
+     "aliases": [
+      "ntask"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "ProjectLibre",
+     "aliases": [
+      "project libre"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "GanttProject",
+     "aliases": [
+      "gantt project"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Planview",
+     "aliases": [
+      "Planview Enterprise One"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Clarizen",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "Podio",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "Redbooth",
+     "aliases": [
+      "Teambox"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Bitrix24",
+     "aliases": [
+      "Bitrix"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Hive",
+     "aliases": [
+      "Hive project management"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Paymo",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "ProjectManager.com",
+     "aliases": [
+      "ProjectManager"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Easy Projects",
+     "aliases": [
+      "EasyProjects"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Celoxis",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "Kantata",
+     "aliases": [
+      "Mavenlink"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "MS Project Server",
+     "aliases": [
+      "Project Server",
+      "Microsoft Project Server"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Project Online",
+     "aliases": [
+      "Microsoft Project Online"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Zenkit",
+     "aliases": [],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Project management software",
+     "why": "main category of project managers"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Free project management software",
+     "why": "open-source project managers"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_project_management_software",
+     "why": "comparison list of project management products"
+    }
+   ]
+  },
+  {
+   "name": "task boards and team to-do trackers",
+   "answers": [
+    {
+     "name": "Trello",
+     "aliases": [],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Microsoft Planner",
+     "aliases": [
+      "MS Planner",
+      "Planner"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Microsoft To Do",
+     "aliases": [
+      "MS To Do",
+      "Wunderlist"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Todoist",
+     "aliases": [
+      "to-doist"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Kanboard",
+     "aliases": [
+      "kan board"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Wekan",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "Kanbanize",
+     "aliases": [
+      "Businessmap"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "KanbanFlow",
+     "aliases": [
+      "kanban flow"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Jira Software",
+     "aliases": [
+      "Jira board"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "GitHub Projects",
+     "aliases": [
+      "GitHub project boards",
+      "GitHub Project"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "GitLab issue boards",
+     "aliases": [
+      "GitLab boards",
+      "GitLab Issue Board"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Any.do",
+     "aliases": [
+      "anydo"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "TickTick",
+     "aliases": [
+      "tick tick"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Wunderlist",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "Things",
+     "aliases": [
+      "Things 3"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Focalboard",
+     "aliases": [
+      "focal board"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Planka",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "Taskade",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "Nozbe",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "Remember The Milk",
+     "aliases": [
+      "RTM"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Kanbanchi",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "LeanKit",
+     "aliases": [
+      "Planview LeanKit"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Miro",
+     "aliases": [
+      "RealtimeBoard"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Fizzy",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "Vikunja",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "Restyaboard",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "Tasks.org",
+     "aliases": [
+      "Tasks org"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Task management software",
+     "why": "task management software members"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Kanban",
+     "why": "kanban-related tools"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Free project management software",
+     "why": "open-source boards like Wekan, Kanboard"
+    }
+   ]
+  },
+  {
+   "name": "issue trackers used to manage projects",
+   "answers": [
+    {
+     "name": "Jira",
+     "aliases": [
+      "Atlassian Jira",
+      "JIRA"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Linear",
+     "aliases": [
+      "linear app"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Redmine",
+     "aliases": [],
+     "depth": "npe"
+    },
+    {
+     "name": "GitHub Issues",
+     "aliases": [
+      "GitHub issue tracker"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Trac",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "YouTrack",
+     "aliases": [
+      "You Track",
+      "JetBrains YouTrack"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Shortcut",
+     "aliases": [
+      "Clubhouse"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Pivotal Tracker",
+     "aliases": [
+      "Pivotal",
+      "Tracker"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Phabricator",
+     "aliases": [
+      "Phab"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Taiga",
+     "aliases": [
+      "Taiga.io"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "GitLab Issues",
+     "aliases": [
+      "GitLab issue tracker"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Azure DevOps",
+     "aliases": [
+      "Azure Boards",
+      "VSTS",
+      "Team Foundation Server",
+      "TFS",
+      "Visual Studio Team Services"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Plane",
+     "aliases": [
+      "Plane.so"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Height",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "Gitea Issues",
+     "aliases": [
+      "Gitea"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Zenhub",
+     "aliases": [
+      "ZenHub"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Rally",
+     "aliases": [
+      "CA Agile Central",
+      "Rally Software"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "VersionOne",
+     "aliases": [
+      "Version One"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Gemini",
+     "aliases": [
+      "Countersoft Gemini"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Axosoft",
+     "aliases": [
+      "OnTime"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Assembla",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "Flyspray",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "Roundup",
+     "aliases": [
+      "Roundup Issue Tracker"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Gitea",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "Launchpad",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "Hacknplan",
+     "aliases": [
+      "HacknPlan"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Backlog",
+     "aliases": [
+      "Nulab Backlog"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Airbrake",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "Jira Service Management",
+     "aliases": [
+      "Jira Service Desk"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Sourcehut todo",
+     "aliases": [
+      "todo.sr.ht",
+      "sr.ht"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Forgejo",
+     "aliases": [],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Bug and issue tracking software",
+     "why": "issue tracker members"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_issue-tracking_systems",
+     "why": "comparison list of issue trackers"
+    }
+   ]
+  },
+  {
+   "name": "team workspaces and collaboration platforms",
+   "answers": [
+    {
+     "name": "Notion",
+     "aliases": [
+      "Notion.so"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Confluence",
+     "aliases": [
+      "Atlassian Confluence"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Airtable",
+     "aliases": [
+      "air table"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "SharePoint",
+     "aliases": [
+      "Microsoft SharePoint",
+      "Share Point"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Lotus Notes",
+     "aliases": [
+      "IBM Notes",
+      "HCL Notes",
+      "Lotus Domino",
+      "Domino"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Google Wave",
+     "aliases": [
+      "Wave"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Coda",
+     "aliases": [
+      "Coda.io"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Evernote",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "Obsidian",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "Quip",
+     "aliases": [
+      "Salesforce Quip"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Dropbox Paper",
+     "aliases": [
+      "Paper"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Microsoft Loop",
+     "aliases": [
+      "Loop"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Slite",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "Nuclino",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "Coda Brain",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "Google Sites",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "Novell GroupWise",
+     "aliases": [
+      "GroupWise"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Microsoft Exchange",
+     "aliases": [
+      "Exchange Server"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Zoho Workplace",
+     "aliases": [
+      "Zoho"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Zoho Connect",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "Slack Canvas",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "Workplace from Meta",
+     "aliases": [
+      "Facebook Workplace",
+      "Workplace"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Yammer",
+     "aliases": [
+      "Viva Engage"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Samepage",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "BookStack",
+     "aliases": [
+      "Book Stack"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Outline",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "AppFlowy",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "Joplin",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "Nextcloud",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "Egnyte",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "Box",
+     "aliases": [
+      "Box.com"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Atlassian Jira Work Management",
+     "aliases": [
+      "Jira Work Management"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Collaborative software",
+     "why": "collaboration platform members"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Groupware",
+     "why": "groupware such as Lotus Notes, Wave"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_collaborative_software",
+     "why": "list of collaborative software"
+    }
+   ]
+  },
+  {
+   "name": "team chat",
+   "answers": [
+    {
+     "name": "Slack",
+     "aliases": [
+      "Slack Technologies"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Microsoft Teams",
+     "aliases": [
+      "MS Teams",
+      "Teams"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Mattermost",
+     "aliases": [
+      "matter most"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Rocket.Chat",
+     "aliases": [
+      "RocketChat",
+      "Rocket Chat"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Zulip",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "HipChat",
+     "aliases": [
+      "Hip Chat"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Campfire",
+     "aliases": [
+      "37signals Campfire"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Flowdock",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "Google Chat",
+     "aliases": [
+      "Hangouts Chat",
+      "Google Hangouts Chat"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Cisco Webex Teams",
+     "aliases": [
+      "Webex Teams",
+      "Cisco Spark",
+      "Spark"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Twist",
+     "aliases": [
+      "Doist Twist"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Element",
+     "aliases": [
+      "Riot.im",
+      "Riot",
+      "Matrix"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Gitter",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "Stride",
+     "aliases": [
+      "Atlassian Stride"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Ryver",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "Chanty",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "Flock",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "Glip",
+     "aliases": [
+      "RingCentral Glip"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Zoho Cliq",
+     "aliases": [
+      "Cliq"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Pumble",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "Discourse",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "Skype for Business",
+     "aliases": [
+      "Lync",
+      "Microsoft Lync"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "IBM Sametime",
+     "aliases": [
+      "Lotus Sametime",
+      "Sametime"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Jive",
+     "aliases": [
+      "Jive Software"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Convo",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "Cliq",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "Spike",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "Troop Messenger",
+     "aliases": [
+      "Troop"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Revolt",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "Lark",
+     "aliases": [
+      "Feishu"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "DingTalk",
+     "aliases": [
+      "Ding Talk"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "WeCom",
+     "aliases": [
+      "WeChat Work"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Instant messaging clients",
+     "why": "chat clients including team chat"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Team collaboration software",
+     "why": "team chat/collab tools"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_user_features_of_messaging_platforms",
+     "why": "messaging platform comparison"
+    }
+   ]
+  }
+ ],
+ "writer": "claude-sonnet-5-5"
+}

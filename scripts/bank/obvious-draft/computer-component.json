@@ -1,0 +1,273 @@
+[
+ {
+  "name": "motherboard",
+  "aliases": [
+   "mainboard",
+   "system board",
+   "logic board",
+   "mobo"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "CPU",
+  "aliases": [
+   "processor",
+   "central processing unit",
+   "microprocessor"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "RAM",
+  "aliases": [
+   "memory",
+   "random access memory",
+   "random-access memory",
+   "memory stick",
+   "RAM stick"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "DIMM",
+  "aliases": [
+   "dual in-line memory module"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "DRAM",
+  "aliases": [
+   "dynamic RAM",
+   "dynamic random access memory"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "graphics card",
+  "aliases": [
+   "GPU",
+   "video card",
+   "graphics processing unit",
+   "graphics adapter",
+   "display adapter",
+   "video adapter",
+   "graphic card"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "sound card",
+  "aliases": [
+   "audio card",
+   "soundcard",
+   "audio interface card"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "network card",
+  "aliases": [
+   "NIC",
+   "network interface card",
+   "network adapter",
+   "Ethernet card",
+   "LAN card"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Wi-Fi card",
+  "aliases": [
+   "wireless card",
+   "WLAN card",
+   "wifi adapter",
+   "wireless adapter"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "expansion card",
+  "aliases": [
+   "add-in card",
+   "PCIe card",
+   "add-on card"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "chipset",
+  "aliases": [
+   "motherboard chipset",
+   "PCH",
+   "platform controller hub"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "hard drive",
+  "aliases": [
+   "HDD",
+   "hard disk",
+   "hard disk drive",
+   "hard disc",
+   "disk drive",
+   "hard disk drive"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "SSD",
+  "aliases": [
+   "solid state drive",
+   "solid-state drive",
+   "solid state disk"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "optical drive",
+  "aliases": [
+   "CD drive",
+   "DVD drive",
+   "CD-ROM drive",
+   "Blu-ray drive",
+   "disc drive",
+   "CD-ROM",
+   "DVD-ROM",
+   "disk drive optical"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "floppy drive",
+  "aliases": [
+   "floppy disk drive",
+   "FDD",
+   "floppy disk",
+   "floppy"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "NVMe drive",
+  "aliases": [
+   "NVMe SSD",
+   "M.2 SSD",
+   "M.2 drive",
+   "NVMe"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "power supply",
+  "aliases": [
+   "PSU",
+   "power supply unit",
+   "power unit"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "CMOS battery",
+  "aliases": [
+   "BIOS battery",
+   "coin cell battery",
+   "CR2032",
+   "motherboard battery",
+   "RTC battery",
+   "button cell"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "capacitor",
+  "aliases": [
+   "cap",
+   "electrolytic capacitor",
+   "MLCC",
+   "condenser"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "power switch",
+  "aliases": [
+   "power button",
+   "front panel power switch",
+   "reset switch"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "heatsink",
+  "aliases": [
+   "heat sink",
+   "CPU heatsink",
+   "heat spreader"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "case fan",
+  "aliases": [
+   "fan",
+   "computer fan",
+   "cooling fan",
+   "system fan",
+   "chassis fan"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "CPU cooler",
+  "aliases": [
+   "CPU fan",
+   "processor cooler",
+   "CPU heatsink fan",
+   "HSF",
+   "air cooler"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "AIO cooler",
+  "aliases": [
+   "all-in-one liquid cooler",
+   "liquid cooler",
+   "AIO",
+   "water cooler",
+   "liquid cooling"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "PCIe slot",
+  "aliases": [
+   "PCI Express slot",
+   "PCI-E slot",
+   "PCIe x16 slot",
+   "expansion slot",
+   "PCI slot"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "DIMM slot",
+  "aliases": [
+   "RAM slot",
+   "memory slot",
+   "memory socket"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "SATA cable",
+  "aliases": [
+   "SATA data cable",
+   "SATA lead"
+  ],
+  "tier": "npe"
+ }
+]

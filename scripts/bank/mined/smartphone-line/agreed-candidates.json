@@ -1,0 +1,1550 @@
+{
+ "smartphone-line": [
+  {
+   "name": "iPhone",
+   "aliases": [
+    "Apple iPhone"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Galaxy",
+   "aliases": [
+    "Samsung Galaxy",
+    "Galaxy S",
+    "Galaxy Note",
+    "Galaxy A",
+    "Galaxy Z",
+    "Galaxy Z Fold",
+    "Galaxy Z Flip",
+    "Galaxy M",
+    "Galaxy Fold",
+    "Galaxy J",
+    "Galaxy Xcover"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Pixel",
+   "aliases": [
+    "Google Pixel",
+    "Pixel a-series"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "BlackBerry",
+   "aliases": [
+    "BlackBerry Bold",
+    "BlackBerry Curve"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Xperia",
+   "aliases": [
+    "Sony Xperia",
+    "Sony Ericsson Xperia"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Lumia",
+   "aliases": [
+    "Nokia Lumia",
+    "Microsoft Lumia"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Nexus",
+   "aliases": [
+    "Google Nexus",
+    "Galaxy Nexus"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Redmi",
+   "aliases": [
+    "Xiaomi Redmi",
+    "Redmi Note",
+    "Redmi K"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Poco",
+   "aliases": [
+    "Pocophone",
+    "Xiaomi Poco"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Moto",
+   "aliases": [
+    "Motorola Moto",
+    "Moto G",
+    "Moto E",
+    "Moto X",
+    "Moto Z",
+    "Moto C"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "OnePlus",
+   "aliases": [
+    "OnePlus Nord"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Nothing Phone",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "ROG Phone",
+   "aliases": [
+    "Asus ROG Phone"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Razer Phone",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "ZenFone",
+   "aliases": [
+    "Asus ZenFone"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "PadFone",
+   "aliases": [
+    "Asus PadFone"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Black Shark",
+   "aliases": [
+    "Xiaomi Black Shark"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Droid",
+   "aliases": [
+    "Motorola Droid",
+    "Verizon Droid",
+    "HTC Droid Incredible"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Razr",
+   "aliases": [
+    "Motorola Razr",
+    "Droid Razr"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Motorola Edge",
+   "aliases": [
+    "Moto Edge"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Motorola One",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Motorola Atrix",
+   "aliases": [
+    "Atrix"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Motorola Defy",
+   "aliases": [
+    "Defy"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Motorola Milestone",
+   "aliases": [
+    "Milestone"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Motorola Q",
+   "aliases": [
+    "Moto Q"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Acer Liquid",
+   "aliases": [
+    "Liquid"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Alcatel OneTouch",
+   "aliases": [
+    "OneTouch"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Aquos Phone",
+   "aliases": [
+    "Aquos",
+    "Sharp Aquos",
+    "Sharp Aquos Phone"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "BQ Aquaris",
+   "aliases": [
+    "Aquaris"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Cat phone",
+   "aliases": [
+    "Cat S series",
+    "Caterpillar phone"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Fujitsu Arrows",
+   "aliases": [
+    "Arrows"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Regza Phone",
+   "aliases": [
+    "Fujitsu Regza Phone"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "HTC Desire",
+   "aliases": [
+    "Desire",
+    "Desire series"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "HTC One",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "HTC Evo",
+   "aliases": [
+    "Evo",
+    "Evo 4G"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "HTC Butterfly",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "HTC Wildfire",
+   "aliases": [
+    "Wildfire"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "HTC Sensation",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "HTC U",
+   "aliases": [
+    "HTC U series"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Infobar",
+   "aliases": [
+    "HTC Infobar",
+    "Sharp Infobar",
+    "au Infobar"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Honor Play",
+   "aliases": [
+    "Honor",
+    "Huawei Honor"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Huawei Ascend",
+   "aliases": [
+    "Ascend"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Huawei IDEOS",
+   "aliases": [
+    "IDEOS"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Huawei Mate",
+   "aliases": [
+    "Ascend Mate",
+    "Mate series"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Huawei Nova",
+   "aliases": [
+    "Nova series"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Huawei P",
+   "aliases": [
+    "Huawei P series",
+    "Huawei P Smart",
+    "Ascend P",
+    "P Smart"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Huawei Y",
+   "aliases": [
+    "Huawei Y series"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "iQOO",
+   "aliases": [
+    "Vivo iQOO"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Infinix Hot",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Infinix Note",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Kyocera DIGNO",
+   "aliases": [
+    "DIGNO"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Urbano",
+   "aliases": [
+    "Kyocera Urbano"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LG G",
+   "aliases": [
+    "LG G series",
+    "LG G Flex",
+    "LG G Pro"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "LG K",
+   "aliases": [
+    "LG K series"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LG V",
+   "aliases": [
+    "LG V series",
+    "LG V ThinQ"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "LG Optimus",
+   "aliases": [
+    "Optimus"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "LG Stylo",
+   "aliases": [
+    "Stylo"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LG isai",
+   "aliases": [
+    "isai"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IdeaPhone",
+   "aliases": [
+    "Lenovo IdeaPhone"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Lenovo Phab",
+   "aliases": [
+    "Phab"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Lenovo Vibe",
+   "aliases": [
+    "Vibe",
+    "Vibe series"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Meizu M series",
+   "aliases": [
+    "Meizu M",
+    "Meizu M Note"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Meizu MX",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Meizu PRO",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Micromax Canvas",
+   "aliases": [
+    "Canvas",
+    "Canvas series"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "MyPhone Rio",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MEDIAS",
+   "aliases": [
+    "NEC MEDIAS",
+    "NEC Casio MEDIAS"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Nokia C series",
+   "aliases": [
+    "Nokia C"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Nokia G series",
+   "aliases": [
+    "Nokia G"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Nokia N series",
+   "aliases": [
+    "Nseries"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Nokia X",
+   "aliases": [
+    "Nokia X series",
+    "Nokia XL",
+    "Nokia X family"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Nubia Z",
+   "aliases": [
+    "Nubia",
+    "ZTE Nubia"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Openmoko",
+   "aliases": [
+    "Openmoko Neo",
+    "Neo FreeRunner"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Oppo A",
+   "aliases": [
+    "Oppo A series"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Oppo F",
+   "aliases": [
+    "Oppo F series"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Oppo Find",
+   "aliases": [
+    "Find X",
+    "Oppo Find X"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Oppo Joy",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Oppo Neo",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Oppo R",
+   "aliases": [
+    "Oppo R series"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Oppo Reno",
+   "aliases": [
+    "Reno"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Panasonic Eluga",
+   "aliases": [
+    "Eluga"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Realme GT",
+   "aliases": [
+    "Realme",
+    "Realme Narzo"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "ATIV",
+   "aliases": [
+    "Samsung ATIV"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Samsung BlackJack",
+   "aliases": [
+    "BlackJack"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Samsung Focus",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Omnia",
+   "aliases": [
+    "Samsung Omnia"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Samsung Wave",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Samsung Z",
+   "aliases": [
+    "Samsung Z series"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sony Ericsson P series",
+   "aliases": [
+    "Sony Ericsson P"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Starmobile Diamond",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sidekick",
+   "aliases": [
+    "T-Mobile Sidekick",
+    "Danger Hiptop",
+    "Hiptop"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Vivo NEX",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Vivo V",
+   "aliases": [
+    "Vivo V series"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Vivo X",
+   "aliases": [
+    "Vivo X series"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Vivo Y",
+   "aliases": [
+    "Vivo Y series"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Xiaomi Mi",
+   "aliases": [
+    "Xiaomi number series",
+    "Xiaomi Mi A",
+    "Mi series",
+    "Mi Note",
+    "Mi Max"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Xiaomi Mix",
+   "aliases": [
+    "Mi MIX"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Xiaomi Civi",
+   "aliases": [
+    "Civi"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ZTE Axon",
+   "aliases": [
+    "Axon"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "ZTE Blade",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "iPhone",
+   "aliases": [
+    "Apple iPhone"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Galaxy",
+   "aliases": [
+    "Samsung Galaxy",
+    "Galaxy S",
+    "Galaxy Note",
+    "Galaxy A",
+    "Galaxy J",
+    "Galaxy M",
+    "Galaxy Z Fold",
+    "Galaxy Z Flip",
+    "Galaxy Z"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Pixel",
+   "aliases": [
+    "Google Pixel"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "BlackBerry",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "OnePlus",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Xperia",
+   "aliases": [
+    "Sony Xperia"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Lumia",
+   "aliases": [
+    "Nokia Lumia",
+    "Microsoft Lumia"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Redmi",
+   "aliases": [
+    "Xiaomi Redmi",
+    "Redmi K",
+    "Redmi Note"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Nexus",
+   "aliases": [
+    "Google Nexus"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Moto",
+   "aliases": [
+    "Motorola Moto",
+    "Moto X",
+    "Moto Z",
+    "Moto G"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Poco",
+   "aliases": [
+    "Pocophone",
+    "Xiaomi Poco"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "ROG Phone",
+   "aliases": [
+    "Asus ROG Phone"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Droid",
+   "aliases": [
+    "Motorola Droid",
+    "Verizon Droid"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "ZenFone",
+   "aliases": [
+    "Asus ZenFone"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Huawei Mate",
+   "aliases": [
+    "Mate series"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Huawei P",
+   "aliases": [
+    "Huawei P series",
+    "Ascend P"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "HTC One",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "LG G",
+   "aliases": [
+    "LG G series"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "LG Optimus",
+   "aliases": [
+    "Optimus"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "LG V",
+   "aliases": [
+    "LG V series"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "LG Vu",
+   "aliases": [
+    "LG Optimus Vu"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Nokia Nseries",
+   "aliases": [
+    "Nseries"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Razer Phone",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Black Shark",
+   "aliases": [
+    "Xiaomi Black Shark"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Asus PadFone",
+   "aliases": [
+    "PadFone"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "HTC Butterfly",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "HTC U",
+   "aliases": [
+    "HTC U series"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "iQOO",
+   "aliases": [
+    "Vivo iQOO"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Lenovo Vibe",
+   "aliases": [
+    "Vibe Z"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Meizu MX",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Meizu PRO",
+   "aliases": [
+    "Meizu Pro series"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Nubia",
+   "aliases": [
+    "ZTE Nubia",
+    "Nubia Z"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Oppo Find",
+   "aliases": [
+    "Oppo Find X",
+    "Find X"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Realme GT",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Realme X",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Vivo NEX",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Vivo X",
+   "aliases": [
+    "Vivo X series"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Xiaomi Mi",
+   "aliases": [
+    "Mi series",
+    "Xiaomi Mi Note"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Xiaomi Mix",
+   "aliases": [
+    "Mi MIX",
+    "Xiaomi Mi MIX",
+    "Mix Fold"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "ZTE Axon",
+   "aliases": [
+    "Axon"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "ZTE Grand",
+   "aliases": [
+    "ZTE Grand S"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "iPhone",
+   "aliases": [
+    "Apple iPhone"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Galaxy",
+   "aliases": [
+    "Samsung Galaxy"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Pixel",
+   "aliases": [
+    "Google Pixel"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "BlackBerry",
+   "aliases": [
+    "BlackBerry Bold",
+    "BlackBerry Curve",
+    "BlackBerry Pearl",
+    "BlackBerry Torch",
+    "BlackBerry Storm",
+    "BlackBerry Tour",
+    "BlackBerry Pearl Flip"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Xperia",
+   "aliases": [
+    "Sony Xperia"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "OnePlus",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Redmi",
+   "aliases": [
+    "Xiaomi Redmi"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Poco",
+   "aliases": [
+    "Pocophone",
+    "Xiaomi Poco"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "HTC Desire",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Realme",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "iQOO",
+   "aliases": [
+    "Vivo iQOO"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Nubia",
+   "aliases": [
+    "ZTE Nubia"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "RedMagic",
+   "aliases": [
+    "Nubia Red Magic"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Nokia Eseries",
+   "aliases": [
+    "Eseries"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Nokia Communicator",
+   "aliases": [
+    "Communicator"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sony Ericsson P series",
+   "aliases": [
+    "Ericsson P series"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Unihertz Titan",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Vivo NEX",
+   "aliases": [
+    "NEX"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ZUK",
+   "aliases": [
+    "ZUK Mobile",
+    "Lenovo ZUK"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "10.or",
+   "aliases": [
+    "Tenor"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Lumia",
+   "aliases": [
+    "Nokia Lumia",
+    "Microsoft Lumia"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Nokia Communicator",
+   "aliases": [
+    "Communicator"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Nokia Nseries",
+   "aliases": [
+    "Nseries",
+    "N series"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Nokia Eseries",
+   "aliases": [
+    "Eseries",
+    "E series"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Nokia Cseries",
+   "aliases": [
+    "Cseries",
+    "C series"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Nokia X",
+   "aliases": [
+    "Nokia X family",
+    "Nokia X series",
+    "Nokia Xseries",
+    "Xseries",
+    "X series"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "N-Gage",
+   "aliases": [
+    "Nokia N-Gage"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Moto",
+   "aliases": [
+    "Motorola Moto",
+    "Moto G",
+    "MotoG",
+    "Moto X",
+    "Moto E",
+    "Moto Z",
+    "Moto C",
+    "Moto M"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Razr",
+   "aliases": [
+    "Motorola Razr",
+    "Droid Razr"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Droid",
+   "aliases": [
+    "Motorola Droid",
+    "Milestone",
+    "Motorola Milestone"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Motorola Edge",
+   "aliases": [
+    "Moto Edge"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Motorola One",
+   "aliases": [
+    "Moto One"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Atrix",
+   "aliases": [
+    "Motorola Atrix"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Defy",
+   "aliases": [
+    "Motorola Defy"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Moto Q",
+   "aliases": [
+    "Motorola Q"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Cliq",
+   "aliases": [
+    "Motorola Cliq"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "MPx",
+   "aliases": [
+    "Motorola MPx"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Accompli",
+   "aliases": [
+    "Motorola Accompli"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Ming",
+   "aliases": [
+    "Motorola Ming",
+    "MotoMing"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Xperia",
+   "aliases": [
+    "Sony Xperia",
+    "Sony Ericsson Xperia"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Sony Ericsson P series",
+   "aliases": [
+    "Sony Ericsson P"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "HTC Desire",
+   "aliases": [
+    "Desire"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "HTC U",
+   "aliases": [
+    "HTC U series"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "HTC Touch",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "LG Optimus",
+   "aliases": [
+    "Optimus",
+    "Optimus G",
+    "LG Optimus G"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "LG G series",
+   "aliases": [
+    "LG G",
+    "LG G Flex",
+    "G Flex"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "LG V series",
+   "aliases": [
+    "LG V",
+    "LG V ThinQ"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "LG Q series",
+   "aliases": [
+    "LG Q"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "LG K series",
+   "aliases": [
+    "LG K"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "LG W series",
+   "aliases": [
+    "LG W"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LG X series",
+   "aliases": [
+    "LG X"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "LG Stylo",
+   "aliases": [
+    "Stylo",
+    "LG G Stylo",
+    "G Stylo"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Nexus",
+   "aliases": [
+    "Google Nexus",
+    "LG Google Nexus"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Huawei Ascend",
+   "aliases": [
+    "Ascend",
+    "Ascend G",
+    "Huawei G",
+    "Ascend W",
+    "Ascend GX",
+    "Ascend Y",
+    "Ascend G series",
+    "Huawei G series",
+    "Huawei GR",
+    "Ascend W series",
+    "Ascend GX series"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Huawei Y",
+   "aliases": [
+    "Huawei Y series",
+    "Ascend Y series",
+    "Ascend Y"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Huawei Mate",
+   "aliases": [
+    "Mate series",
+    "Ascend Mate",
+    "Mate X",
+    "Huawei Mate X"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Huawei P",
+   "aliases": [
+    "Huawei P series",
+    "Ascend P",
+    "Huawei Pura",
+    "Pura",
+    "Pura series",
+    "P Smart",
+    "Huawei P Smart"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Huawei Pocket",
+   "aliases": [
+    "Pocket series",
+    "Huawei Pocket series"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Huawei Nova",
+   "aliases": [
+    "Nova series",
+    "Nova",
+    "Nova Y"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Honor Magic",
+   "aliases": [
+    "Huawei Honor Magic"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Huawei Enjoy",
+   "aliases": [
+    "Enjoy series"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Maimang",
+   "aliases": [
+    "Huawei Maimang"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Xiaomi Mi",
+   "aliases": [
+    "Mi series",
+    "Mi Note",
+    "Mi Max",
+    "Mi Play",
+    "Xiaomi T series",
+    "Mi A series",
+    "Mi CC",
+    "Xiaomi series",
+    "Xiaomi number series",
+    "Xiaomi T"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Xiaomi MIX",
+   "aliases": [
+    "Mi MIX",
+    "MIX series",
+    "MIX Fold",
+    "Xiaomi MIX series"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Xiaomi Civi",
+   "aliases": [
+    "Civi",
+    "Xiaomi Civi series"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Redmi",
+   "aliases": [
+    "Redmi Note",
+    "Xiaomi Redmi"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Poco",
+   "aliases": [
+    "Pocophone",
+    "Xiaomi Poco"
+   ],
+   "judge": "leak"
+  }
+ ]
+}

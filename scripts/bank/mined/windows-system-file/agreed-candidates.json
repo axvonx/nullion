@@ -1,0 +1,5641 @@
+{
+ "windows-system-file": [
+  {
+   "name": "adprep.exe",
+   "aliases": [
+    "adprep"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "append.exe",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "arp.exe",
+   "aliases": [
+    "arp"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "at.exe",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "atmadm.exe",
+   "aliases": [
+    "atmadm"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "attrib.exe",
+   "aliases": [
+    "attrib"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "auditpol.exe",
+   "aliases": [
+    "auditpol"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "autochk.exe",
+   "aliases": [
+    "autochk"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "autoconv.exe",
+   "aliases": [
+    "autoconv"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "autofmt.exe",
+   "aliases": [
+    "autofmt"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "bcdboot.exe",
+   "aliases": [
+    "bcdboot"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "bcdedit.exe",
+   "aliases": [
+    "bcdedit"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "bdehdcfg.exe",
+   "aliases": [
+    "bdehdcfg"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "bitsadmin.exe",
+   "aliases": [
+    "bitsadmin"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "bootcfg.exe",
+   "aliases": [
+    "bootcfg"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "cacls.exe",
+   "aliases": [
+    "cacls"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "certreq.exe",
+   "aliases": [
+    "certreq"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "certutil.exe",
+   "aliases": [
+    "certutil"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "change.exe",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "chcp.com",
+   "aliases": [
+    "chcp"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "chglogon.exe",
+   "aliases": [
+    "chglogon"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "chgport.exe",
+   "aliases": [
+    "chgport"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "chgusr.exe",
+   "aliases": [
+    "chgusr"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "chkdsk.exe",
+   "aliases": [
+    "chkdsk",
+    "CHKDSK.COM"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "chkntfs.exe",
+   "aliases": [
+    "chkntfs"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "choice.exe",
+   "aliases": [
+    "CHOICE.COM",
+    "choice.com"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "cipher.exe",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "cleanmgr.exe",
+   "aliases": [
+    "cleanmgr"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "clip.exe",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "cmd.exe",
+   "aliases": [
+    "cmd"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "cmdkey.exe",
+   "aliases": [
+    "cmdkey"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "cmstp.exe",
+   "aliases": [
+    "cmstp"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "comp.com",
+   "aliases": [
+    "comp.exe"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "compact.exe",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "convert.exe",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "cscript.exe",
+   "aliases": [
+    "cscript"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "dcdiag.exe",
+   "aliases": [
+    "dcdiag"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "dcgpofix.exe",
+   "aliases": [
+    "dcgpofix"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "dcpromo.exe",
+   "aliases": [
+    "dcpromo"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "defrag.exe",
+   "aliases": [
+    "defrag"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "dfsdiag.exe",
+   "aliases": [
+    "dfsdiag"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "dfsrmig.exe",
+   "aliases": [
+    "dfsrmig"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "dfsutil.exe",
+   "aliases": [
+    "dfsutil"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "diantz.exe",
+   "aliases": [
+    "diantz"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "diskcomp.com",
+   "aliases": [
+    "diskcomp"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "diskcopy.com",
+   "aliases": [
+    "diskcopy",
+    "diskcopy.exe"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "diskpart.exe",
+   "aliases": [
+    "diskpart"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "diskperf.exe",
+   "aliases": [
+    "diskperf"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "diskraid.exe",
+   "aliases": [
+    "diskraid"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "diskshadow.exe",
+   "aliases": [
+    "diskshadow"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "dispdiag.exe",
+   "aliases": [
+    "dispdiag"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "dnscmd.exe",
+   "aliases": [
+    "dnscmd"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "doskey.exe",
+   "aliases": [
+    "doskey",
+    "DOSKEY.COM",
+    "doskey.com"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "driverquery.exe",
+   "aliases": [
+    "driverquery"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "dtrace.exe",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "edit.com",
+   "aliases": [
+    "EDIT.EXE"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "eventcreate.exe",
+   "aliases": [
+    "eventcreate"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "evntcmd.exe",
+   "aliases": [
+    "evntcmd"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "expand.exe",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "extract.exe",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "fc.exe",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "find.exe",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "findstr.exe",
+   "aliases": [
+    "findstr"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "finger.exe",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "flattemp.exe",
+   "aliases": [
+    "flattemp"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "fondue.exe",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "forfiles.exe",
+   "aliases": [
+    "forfiles"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "format.com",
+   "aliases": [
+    "format.exe"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "freedisk.exe",
+   "aliases": [
+    "freedisk"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "fsutil.exe",
+   "aliases": [
+    "fsutil"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "ftp.exe",
+   "aliases": [
+    "ftp"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "fveupdate.exe",
+   "aliases": [
+    "fveupdate"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "getmac.exe",
+   "aliases": [
+    "getmac"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "gettype.exe",
+   "aliases": [
+    "gettype"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "gpfixup.exe",
+   "aliases": [
+    "gpfixup"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "gpresult.exe",
+   "aliases": [
+    "gpresult"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "gpupdate.exe",
+   "aliases": [
+    "gpupdate"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "graftabl.com",
+   "aliases": [
+    "graftabl",
+    "graftabl.exe"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "help.exe",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "helpctr.exe",
+   "aliases": [
+    "helpctr"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "hostname.exe",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "icacls.exe",
+   "aliases": [
+    "icacls"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "ipconfig.exe",
+   "aliases": [
+    "ipconfig"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "ipxroute.exe",
+   "aliases": [
+    "ipxroute"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "irftp.exe",
+   "aliases": [
+    "irftp"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "jetpack.exe",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "klist.exe",
+   "aliases": [
+    "klist"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "ksetup.exe",
+   "aliases": [
+    "ksetup"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ktmutil.exe",
+   "aliases": [
+    "ktmutil"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ktpass.exe",
+   "aliases": [
+    "ktpass"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "label.exe",
+   "aliases": [
+    "LABEL.COM"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "lodctr.exe",
+   "aliases": [
+    "lodctr"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "logman.exe",
+   "aliases": [
+    "logman"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "logoff.exe",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "lpq.exe",
+   "aliases": [
+    "lpq"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "lpr.exe",
+   "aliases": [
+    "lpr"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "macfile.exe",
+   "aliases": [
+    "macfile"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "makecab.exe",
+   "aliases": [
+    "makecab"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "manage-bde.exe",
+   "aliases": [
+    "manage-bde",
+    "manage-bde.wsf"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "mapadmin.exe",
+   "aliases": [
+    "mapadmin"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "mmc.exe",
+   "aliases": [
+    "mmc"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "mode.com",
+   "aliases": [
+    "mode.exe"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "more.com",
+   "aliases": [
+    "more.exe"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "mount.exe",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "mountvol.exe",
+   "aliases": [
+    "mountvol"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "mqbkup.exe",
+   "aliases": [
+    "mqbkup"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "mqsvc.exe",
+   "aliases": [
+    "mqsvc"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "mqtgsvc.exe",
+   "aliases": [
+    "mqtgsvc"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "msdt.exe",
+   "aliases": [
+    "msdt"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "msg.exe",
+   "aliases": [
+    "msg"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "msiexec.exe",
+   "aliases": [
+    "msiexec"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "msinfo32.exe",
+   "aliases": [
+    "msinfo32"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "mstsc.exe",
+   "aliases": [
+    "mstsc"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "nbtstat.exe",
+   "aliases": [
+    "nbtstat"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "netcfg.exe",
+   "aliases": [
+    "netcfg"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "netdom.exe",
+   "aliases": [
+    "netdom"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "netsh.exe",
+   "aliases": [
+    "netsh"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "netstat.exe",
+   "aliases": [
+    "netstat"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "nfsadmin.exe",
+   "aliases": [
+    "nfsadmin"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "nfsshare.exe",
+   "aliases": [
+    "nfsshare"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "nfsstat.exe",
+   "aliases": [
+    "nfsstat"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "nlbmgr.exe",
+   "aliases": [
+    "nlbmgr"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "nslookup.exe",
+   "aliases": [
+    "nslookup"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "ntbackup.exe",
+   "aliases": [
+    "ntbackup"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "ntfrsutl.exe",
+   "aliases": [
+    "ntfrsutl"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "openfiles.exe",
+   "aliases": [
+    "openfiles"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "pagefileconfig.vbs",
+   "aliases": [
+    "pagefileconfig"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "pathping.exe",
+   "aliases": [
+    "pathping"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "pbadmin.exe",
+   "aliases": [
+    "pbadmin"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "pentnt.exe",
+   "aliases": [
+    "pentnt"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "perfmon.exe",
+   "aliases": [
+    "perfmon"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "ping.exe",
+   "aliases": [
+    "ping"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "pktmon.exe",
+   "aliases": [
+    "pktmon"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "pnpunattend.exe",
+   "aliases": [
+    "pnpunattend"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "pnputil.exe",
+   "aliases": [
+    "pnputil"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "powershell.exe",
+   "aliases": [
+    "powershell"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "powershell_ise.exe",
+   "aliases": [
+    "powershell_ise"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "print.exe",
+   "aliases": [
+    "PRINT.COM"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "prncnfg.vbs",
+   "aliases": [
+    "prncnfg"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "prndrvr.vbs",
+   "aliases": [
+    "prndrvr"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "prnjobs.vbs",
+   "aliases": [
+    "prnjobs"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "prnmngr.vbs",
+   "aliases": [
+    "prnmngr"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "prnport.vbs",
+   "aliases": [
+    "prnport"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "prnqctl.vbs",
+   "aliases": [
+    "prnqctl"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "pubprn.vbs",
+   "aliases": [
+    "pubprn"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "pushprinterconnections.exe",
+   "aliases": [
+    "pushprinterconnections"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "pwlauncher.exe",
+   "aliases": [
+    "pwlauncher"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "qappsrv.exe",
+   "aliases": [
+    "qappsrv"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "qprocess.exe",
+   "aliases": [
+    "qprocess"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "query.exe",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "quser.exe",
+   "aliases": [
+    "quser"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "qwinsta.exe",
+   "aliases": [
+    "qwinsta"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "rdpsign.exe",
+   "aliases": [
+    "rdpsign"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "recover.exe",
+   "aliases": [
+    "RECOVER.COM",
+    "recover.com"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "refsutil.exe",
+   "aliases": [
+    "refsutil"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "reg.exe",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "regini.exe",
+   "aliases": [
+    "regini"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "regsvr32.exe",
+   "aliases": [
+    "regsvr32"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "relog.exe",
+   "aliases": [
+    "relog"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "repair-bde.exe",
+   "aliases": [
+    "repair-bde"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "replace.exe",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "reset.exe",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "rexec.exe",
+   "aliases": [
+    "rexec"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "risetup.exe",
+   "aliases": [
+    "risetup"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "robocopy.exe",
+   "aliases": [
+    "robocopy"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "route.exe",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "rpcinfo.exe",
+   "aliases": [
+    "rpcinfo"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "rpcping.exe",
+   "aliases": [
+    "rpcping"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "rsh.exe",
+   "aliases": [
+    "rsh"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "rundll32.exe",
+   "aliases": [
+    "rundll32"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "rwinsta.exe",
+   "aliases": [
+    "rwinsta"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "schtasks.exe",
+   "aliases": [
+    "schtasks"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "scwcmd.exe",
+   "aliases": [
+    "scwcmd"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "secedit.exe",
+   "aliases": [
+    "secedit"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "serverceipoptin.exe",
+   "aliases": [
+    "serverceipoptin"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "servermanagercmd.exe",
+   "aliases": [
+    "servermanagercmd"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "serverweroptin.exe",
+   "aliases": [
+    "serverweroptin"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "setspn.exe",
+   "aliases": [
+    "setspn"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "setx.exe",
+   "aliases": [
+    "setx"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "sfc.exe",
+   "aliases": [
+    "sfc"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "shadow.exe",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "showmount.exe",
+   "aliases": [
+    "showmount"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "shutdown.exe",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "sort.exe",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "subst.exe",
+   "aliases": [
+    "subst"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "sxstrace.exe",
+   "aliases": [
+    "sxstrace"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "sysmon.exe",
+   "aliases": [
+    "sysmon"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "sysocmgr.exe",
+   "aliases": [
+    "sysocmgr"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "systeminfo.exe",
+   "aliases": [
+    "systeminfo"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "takeown.exe",
+   "aliases": [
+    "takeown"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "tapicfg.exe",
+   "aliases": [
+    "tapicfg"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "taskkill.exe",
+   "aliases": [
+    "taskkill"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "tasklist.exe",
+   "aliases": [
+    "tasklist"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "tcmsetup.exe",
+   "aliases": [
+    "tcmsetup"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "telnet.exe",
+   "aliases": [
+    "telnet"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "tftp.exe",
+   "aliases": [
+    "tftp"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "timeout.exe",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "tlntadmn.exe",
+   "aliases": [
+    "tlntadmn"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "tpmtool.exe",
+   "aliases": [
+    "tpmtool"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "tpmvscmgr.exe",
+   "aliases": [
+    "tpmvscmgr"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "tracerpt.exe",
+   "aliases": [
+    "tracerpt"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "tracert.exe",
+   "aliases": [
+    "tracert"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "tree.com",
+   "aliases": [
+    "tree.exe"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "tscon.exe",
+   "aliases": [
+    "tscon"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "tsdiscon.exe",
+   "aliases": [
+    "tsdiscon"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "tsecimp.exe",
+   "aliases": [
+    "tsecimp"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "tskill.exe",
+   "aliases": [
+    "tskill"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "tsprof.exe",
+   "aliases": [
+    "tsprof"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "typeperf.exe",
+   "aliases": [
+    "typeperf"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "tzutil.exe",
+   "aliases": [
+    "tzutil"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "unlodctr.exe",
+   "aliases": [
+    "unlodctr"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "verifier.exe",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "vssadmin.exe",
+   "aliases": [
+    "vssadmin"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "waitfor.exe",
+   "aliases": [
+    "waitfor"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "wbadmin.exe",
+   "aliases": [
+    "wbadmin"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "wdsutil.exe",
+   "aliases": [
+    "wdsutil"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "wecutil.exe",
+   "aliases": [
+    "wecutil"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "wevtutil.exe",
+   "aliases": [
+    "wevtutil"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "where.exe",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "whoami.exe",
+   "aliases": [
+    "whoami"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "winnt.exe",
+   "aliases": [
+    "winnt"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "winnt32.exe",
+   "aliases": [
+    "winnt32"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "winrs.exe",
+   "aliases": [
+    "winrs"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "winsat.exe",
+   "aliases": [
+    "winsat"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "wmic.exe",
+   "aliases": [
+    "wmic"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "wscript.exe",
+   "aliases": [
+    "wscript"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "xcopy.exe",
+   "aliases": [
+    "xcopy"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "addinutil.exe",
+   "aliases": [
+    "addinutil"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "applaunch.exe",
+   "aliases": [
+    "applaunch"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "aspnet_compiler.exe",
+   "aliases": [
+    "aspnet_compiler"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "atbroker.exe",
+   "aliases": [
+    "atbroker"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "bash.exe",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "certoc.exe",
+   "aliases": [
+    "certoc"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "cmdl32.exe",
+   "aliases": [
+    "cmdl32"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "colorcpl.exe",
+   "aliases": [
+    "colorcpl"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ComputerDefaults.exe",
+   "aliases": [
+    "ComputerDefaults"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "conhost.exe",
+   "aliases": [
+    "conhost"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "control.exe",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "csc.exe",
+   "aliases": [
+    "csc"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "CustomShellHost.exe",
+   "aliases": [
+    "CustomShellHost"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DataSvcUtil.exe",
+   "aliases": [
+    "DataSvcUtil"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "desktopimgdownldr.exe",
+   "aliases": [
+    "desktopimgdownldr"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DeviceCredentialDeployment.exe",
+   "aliases": [
+    "DeviceCredentialDeployment"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "dfsvc.exe",
+   "aliases": [
+    "dfsvc"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "esentutl.exe",
+   "aliases": [
+    "esentutl"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "eudcedit.exe",
+   "aliases": [
+    "eudcedit"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "eventvwr.exe",
+   "aliases": [
+    "eventvwr",
+    "eventvwr.msc"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "explorer.exe",
+   "aliases": [
+    "explorer"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "extrac32.exe",
+   "aliases": [
+    "extrac32"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "fltMC.exe",
+   "aliases": [
+    "fltmc",
+    "fltMC"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "gpscript.exe",
+   "aliases": [
+    "gpscript"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "hh.exe",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "IMEWDBLD.exe",
+   "aliases": [
+    "IMEWDBLD"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ie4uinit.exe",
+   "aliases": [
+    "ie4uinit"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ieexec.exe",
+   "aliases": [
+    "ieexec"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ilasm.exe",
+   "aliases": [
+    "ilasm"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "InfDefaultInstall.exe",
+   "aliases": [
+    "infdefaultinstall",
+    "InfDefaultInstall"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "InstallUtil.exe",
+   "aliases": [
+    "installutil",
+    "InstallUtil"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "iscsicpl.exe",
+   "aliases": [
+    "iscsicpl"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "jsc.exe",
+   "aliases": [
+    "jsc"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ldifde.exe",
+   "aliases": [
+    "ldifde"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "mavinject.exe",
+   "aliases": [
+    "mavinject"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Microsoft.Workflow.Compiler.exe",
+   "aliases": [
+    "Microsoft.Workflow.Compiler"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "mofcomp.exe",
+   "aliases": [
+    "mofcomp"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MSBuild.exe",
+   "aliases": [
+    "msbuild",
+    "MSBuild"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "msconfig.exe",
+   "aliases": [
+    "msconfig"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "mshta.exe",
+   "aliases": [
+    "mshta"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "ngen.exe",
+   "aliases": [
+    "ngen"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "ngentask.exe",
+   "aliases": [
+    "ngentask"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "odbcconf.exe",
+   "aliases": [
+    "odbcconf"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "pcalua.exe",
+   "aliases": [
+    "pcalua"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "pcwrun.exe",
+   "aliases": [
+    "pcwrun"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PresentationHost.exe",
+   "aliases": [
+    "presentationhost",
+    "PresentationHost"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PrintBrm.exe",
+   "aliases": [
+    "printbrm",
+    "PrintBrm"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "provlaunch.exe",
+   "aliases": [
+    "provlaunch"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "psr.exe",
+   "aliases": [
+    "psr"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "rasautou.exe",
+   "aliases": [
+    "rasautou"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "rdrleakdiag.exe",
+   "aliases": [
+    "rdrleakdiag"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "regasm.exe",
+   "aliases": [
+    "regasm"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "regedit.exe",
+   "aliases": [
+    "regedit"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "register-cimprovider.exe",
+   "aliases": [
+    "register-cimprovider",
+    "Register-CimProvider"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "regsvcs.exe",
+   "aliases": [
+    "regsvcs"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "runexehelper.exe",
+   "aliases": [
+    "runexehelper"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "runonce.exe",
+   "aliases": [
+    "runonce"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "runscripthelper.exe",
+   "aliases": [
+    "runscripthelper"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "sc.exe",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "scp.exe",
+   "aliases": [
+    "scp"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "scriptrunner.exe",
+   "aliases": [
+    "scriptrunner"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "setres.exe",
+   "aliases": [
+    "setres"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SettingSyncHost.exe",
+   "aliases": [
+    "SettingSyncHost"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "sftp.exe",
+   "aliases": [
+    "sftp"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "sigverif.exe",
+   "aliases": [
+    "sigverif"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ssh.exe",
+   "aliases": [
+    "ssh"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "stordiag.exe",
+   "aliases": [
+    "stordiag"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SyncAppvPublishingServer.exe",
+   "aliases": [
+    "SyncAppvPublishingServer"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "tar.exe",
+   "aliases": [
+    "tar"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "ttdinject.exe",
+   "aliases": [
+    "ttdinject"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "tttracer.exe",
+   "aliases": [
+    "tttracer"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "unregmp2.exe",
+   "aliases": [
+    "unregmp2"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "vbc.exe",
+   "aliases": [
+    "vbc"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "verclsid.exe",
+   "aliases": [
+    "verclsid"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "wbemtest.exe",
+   "aliases": [
+    "wbemtest"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "wlrmdr.exe",
+   "aliases": [
+    "wlrmdr"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "WorkFolders.exe",
+   "aliases": [
+    "WorkFolders"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "wsreset.exe",
+   "aliases": [
+    "wsreset"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "wuauclt.exe",
+   "aliases": [
+    "wuauclt"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "xwizard.exe",
+   "aliases": [
+    "xwizard"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "odbcad32.exe",
+   "aliases": [
+    "odbcad32"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "setupugc.exe",
+   "aliases": [
+    "setupugc"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ssh-keygen.exe",
+   "aliases": [
+    "ssh-keygen"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "write.exe",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "advpack.dll",
+   "aliases": [
+    "advpack"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "desk.cpl",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "dfshim.dll",
+   "aliases": [
+    "dfshim"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ieadvpack.dll",
+   "aliases": [
+    "ieadvpack"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ieframe.dll",
+   "aliases": [
+    "ieframe"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "mshtml.dll",
+   "aliases": [
+    "mshtml"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "pcwutl.dll",
+   "aliases": [
+    "pcwutl"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "scrobj.dll",
+   "aliases": [
+    "scrobj"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "setupapi.dll",
+   "aliases": [
+    "setupapi"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "shdocvw.dll",
+   "aliases": [
+    "shdocvw"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "shell32.dll",
+   "aliases": [
+    "shell32"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "shimgvw.dll",
+   "aliases": [
+    "shimgvw"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "syssetup.dll",
+   "aliases": [
+    "syssetup"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "url.dll",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "zipfldr.dll",
+   "aliases": [
+    "zipfldr"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "comsvcs.dll",
+   "aliases": [
+    "comsvcs"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "acledit.dll",
+   "aliases": [
+    "acledit"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "aclui.dll",
+   "aliases": [
+    "aclui"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "activeds.dll",
+   "aliases": [
+    "activeds"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "activeds.tlb",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "actxprxy.dll",
+   "aliases": [
+    "actxprxy"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "advapi32.dll",
+   "aliases": [
+    "advapi32"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "atl.dll",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "authz.dll",
+   "aliases": [
+    "authz"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "avicap32.dll",
+   "aliases": [
+    "avicap32"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "avifil32.dll",
+   "aliases": [
+    "avifil32"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "avrt.dll",
+   "aliases": [
+    "avrt"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "batt.dll",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "bcp47langs.dll",
+   "aliases": [
+    "bcp47langs"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "bcrypt.dll",
+   "aliases": [
+    "bcrypt"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "bcryptprimitives.dll",
+   "aliases": [
+    "bcryptprimitives"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "bluetoothapis.dll",
+   "aliases": [
+    "bluetoothapis"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "browseui.dll",
+   "aliases": [
+    "browseui"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "bthci.dll",
+   "aliases": [
+    "bthci"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "cabinet.dll",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "cards.dll",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "cfgmgr32.dll",
+   "aliases": [
+    "cfgmgr32"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "clusapi.dll",
+   "aliases": [
+    "clusapi"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "combase.dll",
+   "aliases": [
+    "combase"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "comcat.dll",
+   "aliases": [
+    "comcat"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "comctl32.dll",
+   "aliases": [
+    "comctl32"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "comdlg32.dll",
+   "aliases": [
+    "comdlg32"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "coml2.dll",
+   "aliases": [
+    "coml2"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "compstui.dll",
+   "aliases": [
+    "compstui"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "credui.dll",
+   "aliases": [
+    "credui"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "crtdll.dll",
+   "aliases": [
+    "crtdll"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "crypt32.dll",
+   "aliases": [
+    "crypt32"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "cryptdlg.dll",
+   "aliases": [
+    "cryptdlg"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "cryptdll.dll",
+   "aliases": [
+    "cryptdll"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "cryptnet.dll",
+   "aliases": [
+    "cryptnet"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "cryptui.dll",
+   "aliases": [
+    "cryptui"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "dbgeng.dll",
+   "aliases": [
+    "dbgeng"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "dbghelp.dll",
+   "aliases": [
+    "dbghelp"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "dciman32.dll",
+   "aliases": [
+    "dciman32"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "dcomp.dll",
+   "aliases": [
+    "dcomp"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "devmgr.dll",
+   "aliases": [
+    "devmgr"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "dnsapi.dll",
+   "aliases": [
+    "dnsapi"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "dwmapi.dll",
+   "aliases": [
+    "dwmapi"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "esent.dll",
+   "aliases": [
+    "esent"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "faultrep.dll",
+   "aliases": [
+    "faultrep"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "feclient.dll",
+   "aliases": [
+    "feclient"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "fltlib.dll",
+   "aliases": [
+    "fltlib"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "fmifs.dll",
+   "aliases": [
+    "fmifs"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "fontsub.dll",
+   "aliases": [
+    "fontsub"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "framedyn.dll",
+   "aliases": [
+    "framedyn"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "fusion.dll",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "gdiplus.dll",
+   "aliases": [
+    "gdiplus"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "getuname.dll",
+   "aliases": [
+    "getuname"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "hhctrl.ocx",
+   "aliases": [
+    "hhctrl"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "hid.dll",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "hlink.dll",
+   "aliases": [
+    "hlink"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "hnetcfg.dll",
+   "aliases": [
+    "hnetcfg"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "httpapi.dll",
+   "aliases": [
+    "httpapi"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "iccvid.dll",
+   "aliases": [
+    "iccvid"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "icmp.dll",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ieproxy.dll",
+   "aliases": [
+    "ieproxy"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "iernonce.dll",
+   "aliases": [
+    "iernonce"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ifmon.dll",
+   "aliases": [
+    "ifmon"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "imaadp32.acm",
+   "aliases": [
+    "imaadp32"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "imagehlp.dll",
+   "aliases": [
+    "imagehlp"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "inetcomm.dll",
+   "aliases": [
+    "inetcomm"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "inetmib1.dll",
+   "aliases": [
+    "inetmib1"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "initpki.dll",
+   "aliases": [
+    "initpki"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "inseng.dll",
+   "aliases": [
+    "inseng"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "iologmsg.dll",
+   "aliases": [
+    "iologmsg"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "iphlpapi.dll",
+   "aliases": [
+    "iphlpapi"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "iprtprio.dll",
+   "aliases": [
+    "iprtprio"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "itircl.dll",
+   "aliases": [
+    "itircl"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "itss.dll",
+   "aliases": [
+    "itss"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "jscript.dll",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "jsproxy.dll",
+   "aliases": [
+    "jsproxy"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "kernel32.dll",
+   "aliases": [
+    "kernel32"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "kernelbase.dll",
+   "aliases": [
+    "kernelbase"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "l3codeca.acm",
+   "aliases": [
+    "l3codeca"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "loadperf.dll",
+   "aliases": [
+    "loadperf"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "lpk.dll",
+   "aliases": [
+    "lpk"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "lsasrv.dll",
+   "aliases": [
+    "lsasrv"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "lz32.dll",
+   "aliases": [
+    "lz32"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "mapi32.dll",
+   "aliases": [
+    "mapi32"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "mciavi32.dll",
+   "aliases": [
+    "mciavi32"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "mcicda.dll",
+   "aliases": [
+    "mcicda"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "mciqtz32.dll",
+   "aliases": [
+    "mciqtz32"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "mciseq.dll",
+   "aliases": [
+    "mciseq"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "mciwave.dll",
+   "aliases": [
+    "mciwave"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "mgmtapi.dll",
+   "aliases": [
+    "mgmtapi"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "mlang.dll",
+   "aliases": [
+    "mlang"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "mmdevapi.dll",
+   "aliases": [
+    "mmdevapi"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "mmdrv.dll",
+   "aliases": [
+    "mmdrv"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "modemui.dll",
+   "aliases": [
+    "modemui"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "mpr.dll",
+   "aliases": [
+    "mpr"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "mprapi.dll",
+   "aliases": [
+    "mprapi"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "msacm32.dll",
+   "aliases": [
+    "msacm32"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "msacm32.drv",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "msadp32.acm",
+   "aliases": [
+    "msadp32"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "msafd.dll",
+   "aliases": [
+    "msafd"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "mscat32.dll",
+   "aliases": [
+    "mscat32"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "mscms.dll",
+   "aliases": [
+    "mscms"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "mscoree.dll",
+   "aliases": [
+    "mscoree"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "msftedit.dll",
+   "aliases": [
+    "msftedit"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "msg711.acm",
+   "aliases": [
+    "msg711"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "msgina.dll",
+   "aliases": [
+    "msgina",
+    "gina.dll"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "msgsm32.acm",
+   "aliases": [
+    "msgsm32"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "mshtml.tlb",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "msi.dll",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "msimg32.dll",
+   "aliases": [
+    "msimg32"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "msimtf.dll",
+   "aliases": [
+    "msimtf"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "msisip.dll",
+   "aliases": [
+    "msisip"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "msisys.ocx",
+   "aliases": [
+    "msisys"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "msnet32.dll",
+   "aliases": [
+    "msnet32"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "mspatcha.dll",
+   "aliases": [
+    "mspatcha"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "msports.dll",
+   "aliases": [
+    "msports"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "msrle32.dll",
+   "aliases": [
+    "msrle32"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "mssign32.dll",
+   "aliases": [
+    "mssign32"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "mssip32.dll",
+   "aliases": [
+    "mssip32"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "mstask.dll",
+   "aliases": [
+    "mstask"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "msv1_0.dll",
+   "aliases": [
+    "msv1_0"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "msvcrt.dll",
+   "aliases": [
+    "msvcrt"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "msvcrt20.dll",
+   "aliases": [
+    "msvcrt20"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "msvcrt40.dll",
+   "aliases": [
+    "msvcrt40"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "msvfw32.dll",
+   "aliases": [
+    "msvfw32"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "msvidc32.dll",
+   "aliases": [
+    "msvidc32"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "mswsock.dll",
+   "aliases": [
+    "mswsock"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "msxml.dll",
+   "aliases": [
+    "msxml"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "msxml2.dll",
+   "aliases": [
+    "msxml2"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "msxml3.dll",
+   "aliases": [
+    "msxml3"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "msxml3r.dll",
+   "aliases": [
+    "msxml3r"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "msxml6.dll",
+   "aliases": [
+    "msxml6"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "mycomput.dll",
+   "aliases": [
+    "mycomput"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ncrypt.dll",
+   "aliases": [
+    "ncrypt"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "nddeapi.dll",
+   "aliases": [
+    "nddeapi"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "netapi32.dll",
+   "aliases": [
+    "netapi32"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "netcfgx.dll",
+   "aliases": [
+    "netcfgx"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "netevent.dll",
+   "aliases": [
+    "netevent"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "netid.dll",
+   "aliases": [
+    "netid"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "netmsg.dll",
+   "aliases": [
+    "netmsg"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "netutils.dll",
+   "aliases": [
+    "netutils"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "newdev.dll",
+   "aliases": [
+    "newdev"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "npptools.dll",
+   "aliases": [
+    "npptools"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ntdsapi.dll",
+   "aliases": [
+    "ntdsapi"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ntlanman.dll",
+   "aliases": [
+    "ntlanman"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ntmarta.dll",
+   "aliases": [
+    "ntmarta"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "objsel.dll",
+   "aliases": [
+    "objsel"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "odbc32.dll",
+   "aliases": [
+    "odbc32"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "odbccp32.dll",
+   "aliases": [
+    "odbccp32"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ole32.dll",
+   "aliases": [
+    "ole32"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "oleacc.dll",
+   "aliases": [
+    "oleacc"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "oleaut32.dll",
+   "aliases": [
+    "oleaut32"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "olecli32.dll",
+   "aliases": [
+    "olecli32"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "oledlg.dll",
+   "aliases": [
+    "oledlg"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "olepro32.dll",
+   "aliases": [
+    "olepro32"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "olesvr32.dll",
+   "aliases": [
+    "olesvr32"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "olethk32.dll",
+   "aliases": [
+    "olethk32"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "pdh.dll",
+   "aliases": [
+    "pdh"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "pidgen.dll",
+   "aliases": [
+    "pidgen"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "powrprof.dll",
+   "aliases": [
+    "powrprof"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "profmap.dll",
+   "aliases": [
+    "profmap"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "propsys.dll",
+   "aliases": [
+    "propsys"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "psapi.dll",
+   "aliases": [
+    "psapi"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "pstorec.dll",
+   "aliases": [
+    "pstorec"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "qmgr.dll",
+   "aliases": [
+    "qmgr"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "qmgrprxy.dll",
+   "aliases": [
+    "qmgrprxy"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "query.dll",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "rasadhlp.dll",
+   "aliases": [
+    "rasadhlp"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "rasapi32.dll",
+   "aliases": [
+    "rasapi32"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "rasdlg.dll",
+   "aliases": [
+    "rasdlg"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "rasman.dll",
+   "aliases": [
+    "rasman"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "regapi.dll",
+   "aliases": [
+    "regapi"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "resutils.dll",
+   "aliases": [
+    "resutils"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "riched20.dll",
+   "aliases": [
+    "riched20"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "riched32.dll",
+   "aliases": [
+    "riched32"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "rpcrt4.dll",
+   "aliases": [
+    "rpcrt4"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "rsabase.dll",
+   "aliases": [
+    "rsabase"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "rsaenh.dll",
+   "aliases": [
+    "rsaenh"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "rtworkq.dll",
+   "aliases": [
+    "rtworkq"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "samlib.dll",
+   "aliases": [
+    "samlib"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "samsrv.dll",
+   "aliases": [
+    "samsrv"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "sccbase.dll",
+   "aliases": [
+    "sccbase"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "schannel.dll",
+   "aliases": [
+    "schannel"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "scrrun.dll",
+   "aliases": [
+    "scrrun"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "secur32.dll",
+   "aliases": [
+    "secur32"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "security.dll",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "sensapi.dll",
+   "aliases": [
+    "sensapi"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "serialui.dll",
+   "aliases": [
+    "serialui"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "sfc.dll",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "sfc_os.dll",
+   "aliases": [
+    "sfc_os"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "sfcfiles.dll",
+   "aliases": [
+    "sfcfiles"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "shcore.dll",
+   "aliases": [
+    "shcore"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "shdoclc.dll",
+   "aliases": [
+    "shdoclc"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "shfolder.dll",
+   "aliases": [
+    "shfolder"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "shlwapi.dll",
+   "aliases": [
+    "shlwapi"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "slbcsp.dll",
+   "aliases": [
+    "slbcsp"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "sndblst.dll",
+   "aliases": [
+    "sndblst"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "snmpapi.dll",
+   "aliases": [
+    "snmpapi"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "softpub.dll",
+   "aliases": [
+    "softpub"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "srclient.dll",
+   "aliases": [
+    "srclient"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "sspicli.dll",
+   "aliases": [
+    "sspicli"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "stdole2.tlb",
+   "aliases": [
+    "stdole2"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "stdole32.tlb",
+   "aliases": [
+    "stdole32"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "sti.dll",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "storprop.dll",
+   "aliases": [
+    "storprop"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "streamci.dll",
+   "aliases": [
+    "streamci"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "sxs.dll",
+   "aliases": [
+    "sxs"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "t2embed.dll",
+   "aliases": [
+    "t2embed"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "tapi32.dll",
+   "aliases": [
+    "tapi32"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "tapiui.dll",
+   "aliases": [
+    "tapiui"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "tbs.dll",
+   "aliases": [
+    "tbs"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "themeui.dll",
+   "aliases": [
+    "themeui"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "traffic.dll",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "twain_32.dll",
+   "aliases": [
+    "twain_32"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "ucrtbase.dll",
+   "aliases": [
+    "ucrtbase"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "ufat.dll",
+   "aliases": [
+    "ufat"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "uiautomationcore.dll",
+   "aliases": [
+    "uiautomationcore"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "untfs.dll",
+   "aliases": [
+    "untfs"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "updspapi.dll",
+   "aliases": [
+    "updspapi"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "urlmon.dll",
+   "aliases": [
+    "urlmon"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "userenv.dll",
+   "aliases": [
+    "userenv"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "usp10.dll",
+   "aliases": [
+    "usp10"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "uxtheme.dll",
+   "aliases": [
+    "uxtheme"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "vbscript.dll",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "verifier.dll",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "version.dll",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "vssapi.dll",
+   "aliases": [
+    "vssapi"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "wbemdisp.dll",
+   "aliases": [
+    "wbemdisp"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "wbemprox.dll",
+   "aliases": [
+    "wbemprox"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "wdmaud.drv",
+   "aliases": [
+    "wdmaud"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "wevtapi.dll",
+   "aliases": [
+    "wevtapi"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "windowscodecs.dll",
+   "aliases": [
+    "windowscodecs"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "windowscodecsext.dll",
+   "aliases": [
+    "windowscodecsext"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "winfax.dll",
+   "aliases": [
+    "winfax"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "wing32.dll",
+   "aliases": [
+    "wing32"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "winhttp.dll",
+   "aliases": [
+    "winhttp"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "wininet.dll",
+   "aliases": [
+    "wininet"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "winmm.dll",
+   "aliases": [
+    "winmm"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "winscard.dll",
+   "aliases": [
+    "winscard"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "winsta.dll",
+   "aliases": [
+    "winsta"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "wintrust.dll",
+   "aliases": [
+    "wintrust"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "winusb.dll",
+   "aliases": [
+    "winusb"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "wlanapi.dll",
+   "aliases": [
+    "wlanapi"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "wldap32.dll",
+   "aliases": [
+    "wldap32"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "wlnotify.dll",
+   "aliases": [
+    "wlnotify"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "wmi.dll",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "wmiutils.dll",
+   "aliases": [
+    "wmiutils"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "wmvcore.dll",
+   "aliases": [
+    "wmvcore"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ws2_32.dll",
+   "aliases": [
+    "ws2_32"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "ws2help.dll",
+   "aliases": [
+    "ws2help"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "wshirda.dll",
+   "aliases": [
+    "wshirda"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "wshom.ocx",
+   "aliases": [
+    "wshom"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "wshtcpip.dll",
+   "aliases": [
+    "wshtcpip"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "wsock32.dll",
+   "aliases": [
+    "wsock32",
+    "winsock.dll"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "wtsapi32.dll",
+   "aliases": [
+    "wtsapi32"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "wuapi.dll",
+   "aliases": [
+    "wuapi"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "xinput9_1_0.dll",
+   "aliases": [
+    "xinput9_1_0"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "xmllite.dll",
+   "aliases": [
+    "xmllite"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "xolehlp.dll",
+   "aliases": [
+    "xolehlp"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "access.cpl",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "appwiz.cpl",
+   "aliases": [
+    "appwiz"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "bthprops.cpl",
+   "aliases": [
+    "bthprops"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "hdwwiz.cpl",
+   "aliases": [
+    "hdwwiz"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "hotplug.dll",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "inetcpl.cpl",
+   "aliases": [
+    "inetcpl"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "input.dll",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "intl.cpl",
+   "aliases": [
+    "intl"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "joy.cpl",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "liccpa.cpl",
+   "aliases": [
+    "liccpa"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "main.cpl",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "mmsys.cpl",
+   "aliases": [
+    "mmsys"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "ncpa.cpl",
+   "aliases": [
+    "ncpa"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "odbccp32.cpl",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "powercfg.cpl",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "sysdm.cpl",
+   "aliases": [
+    "sysdm"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "telephon.cpl",
+   "aliases": [
+    "telephon"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "timedate.cpl",
+   "aliases": [
+    "timedate"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "bootok.exe",
+   "aliases": [
+    "bootok"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "conime.exe",
+   "aliases": [
+    "conime"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "dllhost.exe",
+   "aliases": [
+    "dllhost"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "LogonUI.exe",
+   "aliases": [
+    "logonui"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "lsass.exe",
+   "aliases": [
+    "lsass"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "services.exe",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "smss.exe",
+   "aliases": [
+    "smss"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "userinit.exe",
+   "aliases": [
+    "userinit"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "winlogon.exe",
+   "aliases": [
+    "winlogon"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "audiosrv.dll",
+   "aliases": [
+    "audiosrv"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "browser.dll",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "dhcpcsvc.dll",
+   "aliases": [
+    "dhcpcsvc"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "dnsrslvr.dll",
+   "aliases": [
+    "dnsrslvr"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "eventlog.dll",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "netlogon.dll",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "rpcss.dll",
+   "aliases": [
+    "rpcss"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "schedsvc.dll",
+   "aliases": [
+    "schedsvc"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "seclogon.dll",
+   "aliases": [
+    "seclogon"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "shsvcs.dll",
+   "aliases": [
+    "shsvcs"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "srvsvc.dll",
+   "aliases": [
+    "srvsvc"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "svchost.exe",
+   "aliases": [
+    "svchost"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "tcpsvcs.exe",
+   "aliases": [
+    "tcpsvcs"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "tftpd.exe",
+   "aliases": [
+    "tftpd"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "umpnpmgr.dll",
+   "aliases": [
+    "umpnpmgr"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "w32time.dll",
+   "aliases": [
+    "w32time"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "wkssvc.dll",
+   "aliases": [
+    "wkssvc"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "wlansvc.dll",
+   "aliases": [
+    "wlansvc"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "wmisvc.dll",
+   "aliases": [
+    "wmisvc"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "wuauserv.dll",
+   "aliases": [
+    "wuauserv"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "APPEND.EXE",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ASSIGN.COM",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ATTRIB.EXE",
+   "aliases": [
+    "attrib",
+    "ATTRIB"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "BACKUP.COM",
+   "aliases": [
+    "BACKUP.EXE"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "RESTORE.COM",
+   "aliases": [
+    "RESTORE.EXE"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "CHKDSK.EXE",
+   "aliases": [
+    "chkdsk",
+    "CHKDSK.COM",
+    "CHKDSK"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "COMMAND.COM",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "COMP.EXE",
+   "aliases": [
+    "COMP.COM"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "DEBUG.EXE",
+   "aliases": [
+    "DEBUG.COM"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "DISKCOMP.COM",
+   "aliases": [
+    "diskcomp",
+    "DISKCOMP"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "DISKCOPY.COM",
+   "aliases": [
+    "diskcopy",
+    "DISKCOPY"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "EDLIN.EXE",
+   "aliases": [
+    "edlin",
+    "EDLIN.COM",
+    "EDLIN"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "EXE2BIN.EXE",
+   "aliases": [
+    "exe2bin",
+    "EXE2BIN"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "FASTOPEN.EXE",
+   "aliases": [
+    "fastopen",
+    "FASTOPEN"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FC.EXE",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "FDISK.EXE",
+   "aliases": [
+    "fdisk",
+    "FDISK.COM",
+    "FDISK"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "FILESYS.EXE",
+   "aliases": [
+    "filesys"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FIND.EXE",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "FORMAT.COM",
+   "aliases": [
+    "format.exe"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "GRAFTABL.COM",
+   "aliases": [
+    "graftabl",
+    "GRAFTABL"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "GRAPHICS.COM",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IFSFUNC.EXE",
+   "aliases": [
+    "ifsfunc",
+    "IFSFUNC"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "JOIN.EXE",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "KEYB.COM",
+   "aliases": [
+    "keyb"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "LABEL.EXE",
+   "aliases": [
+    "LABEL.COM"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "MEM.EXE",
+   "aliases": [
+    "mem"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "MODE.COM",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "MORE.COM",
+   "aliases": [
+    "more.exe"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "NLSFUNC.EXE",
+   "aliases": [
+    "nlsfunc",
+    "NLSFUNC"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PRINT.EXE",
+   "aliases": [
+    "PRINT.COM"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "RECOVER.EXE",
+   "aliases": [
+    "RECOVER.COM"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "REPLACE.EXE",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "SHARE.EXE",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "SORT.EXE",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "SUBST.EXE",
+   "aliases": [
+    "subst",
+    "SUBST"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "SYS.COM",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "TREE.COM",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "XCOPY.EXE",
+   "aliases": [
+    "xcopy",
+    "XCOPY"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "ANSI.SYS",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "COUNTRY.SYS",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "DISPLAY.SYS",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DRIVER.SYS",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "KEYBOARD.SYS",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "PRINTER.SYS",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "RAMDRIVE.SYS",
+   "aliases": [
+    "RAMDRIVE"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "SMARTDRV.EXE",
+   "aliases": [
+    "SMARTDRV",
+    "SMARTDRV.SYS",
+    "SmartDrive"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "VDISK.SYS",
+   "aliases": [
+    "VDISK"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "XMA2EMS.SYS",
+   "aliases": [
+    "XMA2EMS"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "XMAEM.SYS",
+   "aliases": [
+    "XMAEM"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "HIMEM.SYS",
+   "aliases": [
+    "himem",
+    "HIMEM"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "LOGO.SYS",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "NTDETECT.COM",
+   "aliases": [
+    "ntdetect"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "ntoskrnl.exe",
+   "aliases": [
+    "ntoskrnl"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "SULFNBK.EXE",
+   "aliases": [
+    "sulfnbk",
+    "SULFNBK"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SYSTEM.INI",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "svchost.exe",
+   "aliases": [
+    "svchost"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Temporary Internet Files",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "WIN.COM",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "WIN.INI",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "thumbcache.db",
+   "aliases": [
+    "thumbcache"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "at.exe",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "bootcfg.exe",
+   "aliases": [
+    "bootcfg"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "curl.exe",
+   "aliases": [
+    "curl"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "cacls.exe",
+   "aliases": [
+    "cacls"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "CARDFILE.EXE",
+   "aliases": [
+    "cardfile"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "CHOICE.EXE",
+   "aliases": [
+    "CHOICE.COM"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "cmd.exe",
+   "aliases": [
+    "cmd"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "convert.exe",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "DELTREE.EXE",
+   "aliases": [
+    "deltree",
+    "DELTREE"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "DOSKEY.COM",
+   "aliases": [
+    "doskey",
+    "doskey.exe",
+    "DOSKEY"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "diskpart.exe",
+   "aliases": [
+    "diskpart"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "DRVSPACE.EXE",
+   "aliases": [
+    "drvspace",
+    "DRVSPACE.BIN",
+    "DRVSPACE"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "findstr.exe",
+   "aliases": [
+    "findstr"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "finger.exe",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "forfiles.exe",
+   "aliases": [
+    "forfiles"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "HELP.EXE",
+   "aliases": [
+    "HELP.COM"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "ipconfig.exe",
+   "aliases": [
+    "ipconfig"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "jdbgmgr.exe",
+   "aliases": [
+    "jdbgmgr"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "lmhosts",
+   "aliases": [
+    "lmhosts.sam"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "EDIT.COM",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "MSCDEX.EXE",
+   "aliases": [
+    "mscdex",
+    "MSCDEX"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "msconfig.exe",
+   "aliases": [
+    "msconfig"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "SCANDISK.EXE",
+   "aliases": [
+    "scandisk",
+    "scandskw.exe",
+    "SCANDISK"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "MOVE.EXE",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "My Documents",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "NTLDR",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "narrator.exe",
+   "aliases": [
+    "narrator"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "net.exe",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "netsh.exe",
+   "aliases": [
+    "netsh"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "netstat.exe",
+   "aliases": [
+    "netstat"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "nslookup.exe",
+   "aliases": [
+    "nslookup"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "pathping.exe",
+   "aliases": [
+    "pathping"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "pax.exe",
+   "aliases": [
+    "pax"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ping.exe",
+   "aliases": [
+    "ping"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "powershell.exe",
+   "aliases": [
+    "powershell",
+    "Windows PowerShell"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "regsvr32.exe",
+   "aliases": [
+    "regsvr32"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "REVERSI.EXE",
+   "aliases": [
+    "reversi"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "robocopy.exe",
+   "aliases": [
+    "robocopy"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "route.exe",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "runas.exe",
+   "aliases": [
+    "runas"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "shutdown.exe",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "ssh-agent.exe",
+   "aliases": [
+    "ssh-agent"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "ssh-keygen.exe",
+   "aliases": [
+    "ssh-keygen"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "sysedit.exe",
+   "aliases": [
+    "sysedit"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "tar.exe",
+   "aliases": [
+    "tar"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "tasklist.exe",
+   "aliases": [
+    "tasklist"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "timeout.exe",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "unidrv.dll",
+   "aliases": [
+    "unidrv"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "wbadmin.exe",
+   "aliases": [
+    "wbadmin"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "whoami.exe",
+   "aliases": [
+    "whoami"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "winhlp32.exe",
+   "aliases": [
+    "winhlp32",
+    "winhelp.exe",
+    "WinHelp"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "winusb.sys",
+   "aliases": [
+    "WinUSB",
+    "winusb.dll"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "notepad.exe",
+   "aliases": [
+    "notepad"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "winlogon.exe",
+   "aliases": [
+    "winlogon"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "EMM386.EXE",
+   "aliases": [
+    "EMM386",
+    "EMM386.SYS"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "MSD.EXE",
+   "aliases": [
+    "msd",
+    "MSD"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "AUTOEXEC.BAT",
+   "aliases": [
+    "autoexec",
+    "AUTOEXEC"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "CONFIG.SYS",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "DONKEY.BAS",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IBMBIO.COM",
+   "aliases": [
+    "IBMBIO"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IBMDOS.COM",
+   "aliases": [
+    "IBMDOS"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IO.SYS",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "MSDOS.SYS",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "autorun.inf",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "hosts",
+   "aliases": [
+    "hosts file"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "osk.exe",
+   "aliases": [
+    "osk"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "iexpress.exe",
+   "aliases": [
+    "iexpress"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "hal.dll",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "kernel32.dll",
+   "aliases": [
+    "kernel32"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "ia64ldr.efi",
+   "aliases": [
+    "ia64ldr",
+    "IA64ldr"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "winload.exe",
+   "aliases": [
+    "winload",
+    "winload.efi"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "netdom.exe",
+   "aliases": [
+    "netdom"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "QBASIC.EXE",
+   "aliases": [
+    "qbasic",
+    "QBasic"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "syskey.exe",
+   "aliases": [
+    "syskey"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "freecell.exe",
+   "aliases": [
+    "freecell"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "BASICA.COM",
+   "aliases": [
+    "BASICA",
+    "BASIC.COM"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "chcp.com",
+   "aliases": [
+    "chcp"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "DBLSPACE.EXE",
+   "aliases": [
+    "dblspace",
+    "DBLSPACE.BIN",
+    "DBLSPACE"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "DEFRAG.EXE",
+   "aliases": [
+    "defrag",
+    "DEFRAG"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "EXPAND.EXE",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "FASTHELP.EXE",
+   "aliases": [
+    "fasthelp",
+    "FASTHELP"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "INTERSVR.EXE",
+   "aliases": [
+    "intersvr",
+    "INTERSVR"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "INTERLNK.EXE",
+   "aliases": [
+    "interlnk",
+    "INTERLNK"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LOADFIX.COM",
+   "aliases": [
+    "loadfix",
+    "LOADFIX"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MEMMAKER.EXE",
+   "aliases": [
+    "memmaker",
+    "MEMMAKER"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "MIRROR.COM",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MSAV.EXE",
+   "aliases": [
+    "msav",
+    "MSAV"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MSBACKUP.EXE",
+   "aliases": [
+    "msbackup",
+    "MSBACKUP"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "MSHERC.COM",
+   "aliases": [
+    "msherc",
+    "MSHERC"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "POWER.EXE",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "setup.exe",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "SETVER.EXE",
+   "aliases": [
+    "setver",
+    "SETVER"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "SIZER.EXE",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "telnet.exe",
+   "aliases": [
+    "telnet"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "UNDELETE.EXE",
+   "aliases": [
+    "undelete",
+    "UNDELETE"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "UNFORMAT.COM",
+   "aliases": [
+    "unformat",
+    "UNFORMAT"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "VSAFE.COM",
+   "aliases": [
+    "vsafe",
+    "VSAFE"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "arial.ttf",
+   "aliases": [
+    "Arial"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "times.ttf",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "comic.ttf",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "cour.ttf",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "calibri.ttf",
+   "aliases": [
+    "Calibri"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "tahoma.ttf",
+   "aliases": [
+    "Tahoma"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "verdana.ttf",
+   "aliases": [
+    "Verdana"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "segoeui.ttf",
+   "aliases": [
+    "Segoe UI"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "consola.ttf",
+   "aliases": [
+    "Consolas"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "wingding.ttf",
+   "aliases": [
+    "Wingdings"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "webdings.ttf",
+   "aliases": [
+    "Webdings"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "symbol.ttf",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "impact.ttf",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "georgia.ttf",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "trebuc.ttf",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "cambria.ttc",
+   "aliases": [
+    "Cambria",
+    "Cambria Math"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Candara.ttf",
+   "aliases": [
+    "Candara"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "constan.ttf",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "corbel.ttf",
+   "aliases": [
+    "Corbel"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "CascadiaCode.ttf",
+   "aliases": [
+    "Cascadia Code"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "bahnschrift.ttf",
+   "aliases": [
+    "Bahnschrift"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "lucon.ttf",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "l_10646.ttf",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "micross.ttf",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "marlett.ttf",
+   "aliases": [
+    "Marlett"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "ebrima.ttf",
+   "aliases": [
+    "Ebrima"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "gabriola.ttf",
+   "aliases": [
+    "Gabriola"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "gadugi.ttf",
+   "aliases": [
+    "Gadugi"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "estre.ttf",
+   "aliases": [
+    "Estrangelo Edessa"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "sylfaen.ttf",
+   "aliases": [
+    "Sylfaen"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "malgun.ttf",
+   "aliases": [
+    "Malgun Gothic"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "msgothic.ttc",
+   "aliases": [
+    "MS Gothic",
+    "MS PGothic",
+    "MS UI Gothic"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "msmincho.ttc",
+   "aliases": [
+    "MS Mincho",
+    "MS PMincho"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "meiryo.ttc",
+   "aliases": [
+    "Meiryo",
+    "Meiryo UI"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "simsun.ttc",
+   "aliases": [
+    "SimSun",
+    "NSimSun"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "simhei.ttf",
+   "aliases": [
+    "SimHei"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "msyh.ttc",
+   "aliases": [
+    "Microsoft YaHei",
+    "Microsoft YaHei UI"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "segmdl2.ttf",
+   "aliases": [
+    "Segoe MDL2 Assets"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SegoeIcons.ttf",
+   "aliases": [
+    "Segoe Fluent Icons"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "seguiemj.ttf",
+   "aliases": [
+    "Segoe UI Emoji"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "seguisym.ttf",
+   "aliases": [
+    "Segoe UI Symbol"
+   ],
+   "judge": "heisenbug"
+  }
+ ]
+}

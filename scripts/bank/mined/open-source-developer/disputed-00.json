@@ -1,0 +1,541 @@
+[
+ {
+  "n": 1,
+  "name": "Brian Kernighan",
+  "a": {
+   "name": "Brian Kernighan",
+   "aliases": [
+    "Kernighan"
+   ],
+   "judge": "npe",
+   "evidence": "Brian Kernighan (Wikipedia Category:Programming language designers (article titles))"
+  },
+  "b": {
+   "name": "Brian Kernighan",
+   "aliases": [
+    "Kernighan"
+   ],
+   "judge": "race",
+   "evidence": "Brian Kernighan (Wikipedia Category:Programming language designers (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 2,
+  "name": "Tim Berners-Lee",
+  "a": {
+   "name": "Tim Berners-Lee",
+   "aliases": [
+    "Berners-Lee"
+   ],
+   "judge": "npe",
+   "evidence": "Tim Berners-Lee – invented World Wide Web (Wikipedia page: List of programmers (list entries))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 3,
+  "name": "Anders Hejlsberg",
+  "a": {
+   "name": "Anders Hejlsberg",
+   "aliases": [
+    "Hejlsberg"
+   ],
+   "judge": "npe",
+   "evidence": "Anders Hejlsberg (Wikipedia Category:Programming language designers (article titles))"
+  },
+  "b": {
+   "name": "Anders Hejlsberg",
+   "aliases": [
+    "Hejlsberg"
+   ],
+   "judge": "race",
+   "evidence": "Anders Hejlsberg (Wikipedia Category:Programming language designers (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 4,
+  "name": "Junio Hamano",
+  "a": {
+   "name": "Junio Hamano",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 5,
+  "name": "Arun Mehta",
+  "a": {
+   "name": "Arun Mehta",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Arun Mehta (Wikipedia Category:Free software programmers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 6,
+  "name": "Aza Raskin",
+  "a": {
+   "name": "Aza Raskin",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Aza Raskin (Wikipedia Category:Free software programmers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 7,
+  "name": "Christopher Blizzard",
+  "a": {
+   "name": "Christopher Blizzard",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Christopher Blizzard (Wikipedia Category:Free software programmers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 8,
+  "name": "Geoffrey Knauth",
+  "a": {
+   "name": "Geoffrey Knauth",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Geoffrey Knauth (Wikipedia Category:Free software programmers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 9,
+  "name": "Henri Bal",
+  "a": {
+   "name": "Henri Bal",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Henri Bal (Wikipedia Category:Free software programmers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 10,
+  "name": "John Bridges",
+  "a": {
+   "name": "John Bridges",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "John Bridges (software developer) (Wikipedia Category:Free software programmers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 11,
+  "name": "Jorge Stolfi",
+  "a": {
+   "name": "Jorge Stolfi",
+   "aliases": [
+    "Stolfi"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Jorge Stolfi (Wikipedia Category:Free software programmers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 12,
+  "name": "Joseph N. Hall",
+  "a": {
+   "name": "Joseph N. Hall",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Joseph N. Hall (Wikipedia Category:Free software programmers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 13,
+  "name": "Liz Henry",
+  "a": {
+   "name": "Liz Henry",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Liz Henry (Wikipedia Category:Free software programmers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 14,
+  "name": "Mia Hubert",
+  "a": {
+   "name": "Mia Hubert",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Mia Hubert (Wikipedia Category:Free software programmers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 15,
+  "name": "Pablo Machón",
+  "a": {
+   "name": "Pablo Machón",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Pablo Machón (Wikipedia Category:Free software programmers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 16,
+  "name": "Peter Norvig",
+  "a": {
+   "name": "Peter Norvig",
+   "aliases": [
+    "Norvig"
+   ],
+   "judge": "race",
+   "evidence": "Peter Norvig (Wikipedia Category:Free software programmers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 17,
+  "name": "Peter Rousseeuw",
+  "a": {
+   "name": "Peter Rousseeuw",
+   "aliases": [
+    "Rousseeuw"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Peter Rousseeuw (Wikipedia Category:Free software programmers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 18,
+  "name": "Scott Meyers",
+  "a": {
+   "name": "Scott Meyers",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Scott Meyers (Wikipedia Category:Free software programmers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 19,
+  "name": "Shirley Wu",
+  "a": {
+   "name": "Shirley Wu",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Shirley Wu (Wikipedia Category:Free software programmers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 20,
+  "name": "Simon Phipps",
+  "a": {
+   "name": "Simon Phipps",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Simon Phipps (programmer) (Wikipedia Category:Free software programmers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 21,
+  "name": "Ýmir Vigfússon",
+  "a": {
+   "name": "Ýmir Vigfússon",
+   "aliases": [
+    "Ymir Vigfusson"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Ýmir Vigfússon (Wikipedia Category:Free software programmers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 22,
+  "name": "Avie Tevanian",
+  "a": {
+   "name": "Avie Tevanian",
+   "aliases": [
+    "Tevanian"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Avie Tevanian (Wikipedia Category:Kernel programmers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 23,
+  "name": "Carl Sassenrath",
+  "a": {
+   "name": "Carl Sassenrath",
+   "aliases": [
+    "Sassenrath"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Carl Sassenrath (Wikipedia Category:Kernel programmers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 24,
+  "name": "Dong Yu",
+  "a": {
+   "name": "Dong Yu",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Dong Yu (computer scientist) (Wikipedia Category:Kernel programmers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 25,
+  "name": "Richard Rashid",
+  "a": {
+   "name": "Richard Rashid",
+   "aliases": [
+    "Rick Rashid"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Richard Rashid (Wikipedia Category:Kernel programmers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 26,
+  "name": "Charles H. Moore",
+  "a": {
+   "name": "Charles H. Moore",
+   "aliases": [
+    "Chuck Moore"
+   ],
+   "judge": "race",
+   "evidence": "Charles H. Moore (Wikipedia Category:Programming language designers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 27,
+  "name": "Ted Kaehler",
+  "a": {
+   "name": "Ted Kaehler",
+   "aliases": [
+    "Kaehler"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Ted Kaehler (Wikipedia Category:Programming language designers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 28,
+  "name": "Stephen C. Johnson",
+  "a": {
+   "name": "Stephen C. Johnson",
+   "aliases": [
+    "Stephen Johnson"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Stephen C. Johnson (Wikipedia Category:Compiler developers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 29,
+  "name": "Andy Rubin",
+  "a": {
+   "name": "Andy Rubin",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Andy Rubin (Wikipedia Category:Google employees (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 30,
+  "name": "David R. Hanson",
+  "a": {
+   "name": "David R. Hanson",
+   "aliases": [
+    "David Hanson"
+   ],
+   "judge": "heisenbug",
+   "evidence": "David Hanson (computer scientist) (Wikipedia Category:Google employees (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 31,
+  "name": "Denny Vrandečić",
+  "a": {
+   "name": "Denny Vrandečić",
+   "aliases": [
+    "Denny Vrandecic"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Denny Vrandečić (Wikipedia Category:Google employees (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 32,
+  "name": "Stuart Feldman",
+  "a": {
+   "name": "Stuart Feldman",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Stuart Feldman (Wikipedia Category:Google employees (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 33,
+  "name": "Julian Assange",
+  "a": {
+   "name": "Julian Assange",
+   "aliases": [
+    "Assange"
+   ],
+   "judge": "leak",
+   "evidence": "Julian Assange – Surfraw, Rubberhose (file system), Strobe port scanner which influenced Nmap (Wikipedia page: List of programmers (list entries))"
+  },
+  "b": {
+   "name": "Julian Assange",
+   "aliases": [
+    "Assange"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Julian Assange – Surfraw, Rubberhose (file system), Strobe port scanner which influenced Nmap (Wikipedia page: List of programmers (list entries))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 34,
+  "name": "Joshua Bloch",
+  "a": {
+   "name": "Joshua Bloch",
+   "aliases": [
+    "Josh Bloch"
+   ],
+   "judge": "leak",
+   "evidence": "Joshua Bloch – core Java language designer, lead the Java collections framework project (Wikipedia page: List of programmers (list entries))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 35,
+  "name": "Bert Bos",
+  "a": {
+   "name": "Bert Bos",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Bert Bos – authored Argo web browser, co-authored Cascading Style Sheets (Wikipedia page: List of programmers (list entries))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 36,
+  "name": "Bram Cohen",
+  "a": {
+   "name": "Bram Cohen",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Bram Cohen – BitTorrent protocol design and implementation (Wikipedia page: List of programmers (list entries))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 37,
+  "name": "Neil J. Gunther",
+  "a": {
+   "name": "Neil J. Gunther",
+   "aliases": [
+    "Neil Gunther"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Neil J. Gunther – authored Pretty Damn Quick (PDQ) performance modeling program (Wikipedia page: List of programmers (list entries))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 38,
+  "name": "Dan Ingalls",
+  "a": {
+   "name": "Dan Ingalls",
+   "aliases": [
+    "Ingalls"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Dan Ingalls – cocreated Smalltalk and Bitblt (Wikipedia page: List of programmers (list entries))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 39,
+  "name": "Rod Johnson",
+  "a": {
+   "name": "Rod Johnson",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Rod Johnson – created Spring Framework, founded SpringSource (Wikipedia page: List of programmers (list entries))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 40,
+  "name": "Laxmikant Kale",
+  "a": {
+   "name": "Laxmikant Kale",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Laxmikant Kale – Charm++ (Wikipedia page: List of programmers (list entries))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ }
+]

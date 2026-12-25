@@ -1,0 +1,1442 @@
+{
+ "tech-law": [
+  {
+   "name": "GDPR",
+   "aliases": [
+    "General Data Protection Regulation"
+   ],
+   "judge": "off-by-one",
+   "evidence": "General Data Protection Regulation (Wikipedia Category:European Union regulations (article titles))"
+  },
+  {
+   "name": "DMCA",
+   "aliases": [
+    "Digital Millennium Copyright Act"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Digital Millennium Copyright Act (Wikipedia Category:Computing legislation (article titles))"
+  },
+  {
+   "name": "COPPA",
+   "aliases": [
+    "Children's Online Privacy Protection Act"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Children's Online Privacy Protection Act (Wikipedia Category:Computing legislation (article titles))"
+  },
+  {
+   "name": "SOPA",
+   "aliases": [
+    "Stop Online Piracy Act"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Stop Online Piracy Act (Wikipedia Category:Computing legislation (article titles))"
+  },
+  {
+   "name": "Patriot Act",
+   "aliases": [
+    "USA PATRIOT Act"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Benjamin Franklin True Patriot Act (Wikipedia Category:United States federal privacy legislation (article titles))"
+  },
+  {
+   "name": "HIPAA",
+   "aliases": [
+    "Health Insurance Portability and Accountability Act"
+   ],
+   "judge": "npe",
+   "evidence": "Health Insurance Portability and Accountability Act (Wikipedia Category:United States federal privacy legislation (article titles))"
+  },
+  {
+   "name": "CFAA",
+   "aliases": [
+    "Computer Fraud and Abuse Act",
+    "Federal Computer Crime Act"
+   ],
+   "judge": "npe",
+   "evidence": "Computer Fraud and Abuse Act (Wikipedia Category:Computing legislation (article titles))"
+  },
+  {
+   "name": "Section 230",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Section 230 (Wikipedia Category:Computing legislation (article titles))"
+  },
+  {
+   "name": "CCPA",
+   "aliases": [
+    "California Consumer Privacy Act"
+   ],
+   "judge": "npe",
+   "evidence": "California Consumer Privacy Act (Wikipedia Category:Internet privacy legislation (article titles))"
+  },
+  {
+   "name": "PIPA",
+   "aliases": [
+    "PROTECT IP Act"
+   ],
+   "judge": "npe",
+   "evidence": "PROTECT IP Act (Wikipedia Category:Computing legislation (article titles))"
+  },
+  {
+   "name": "AI Act",
+   "aliases": [
+    "Artificial Intelligence Act",
+    "EU AI Act"
+   ],
+   "judge": "npe",
+   "evidence": "Artificial Intelligence Act (Wikipedia Category:European Union regulations (article titles))"
+  },
+  {
+   "name": "Digital Markets Act",
+   "aliases": [
+    "DMA"
+   ],
+   "judge": "leak",
+   "evidence": "Digital Markets Act (Wikipedia Category:European Union regulations (article titles))"
+  },
+  {
+   "name": "Digital Services Act",
+   "aliases": [
+    "DSA"
+   ],
+   "judge": "leak",
+   "evidence": "Digital Services Act (Wikipedia Category:European Union regulations (article titles))"
+  },
+  {
+   "name": "CAN-SPAM Act",
+   "aliases": [
+    "CAN-SPAM",
+    "CAN-SPAM Act of 2003"
+   ],
+   "judge": "leak",
+   "evidence": "CAN-SPAM Act of 2003 (Wikipedia Category:Computing legislation (article titles))"
+  },
+  {
+   "name": "Computer Misuse Act",
+   "aliases": [
+    "Computer Misuse Act 1990"
+   ],
+   "judge": "leak",
+   "evidence": "Computer Misuse Act 1990 (Wikipedia Category:Computing legislation (article titles))"
+  },
+  {
+   "name": "ECPA",
+   "aliases": [
+    "Electronic Communications Privacy Act"
+   ],
+   "judge": "leak",
+   "evidence": "Electronic Communications Privacy Act (Wikipedia Category:Computing legislation (article titles))"
+  },
+  {
+   "name": "CISPA",
+   "aliases": [
+    "Cyber Intelligence Sharing and Protection Act"
+   ],
+   "judge": "leak",
+   "evidence": "Cyber Intelligence Sharing and Protection Act (Wikipedia Category:United States federal computing legislation (article titles))"
+  },
+  {
+   "name": "CLOUD Act",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "CLOUD Act (Wikipedia Category:Computing legislation (article titles))"
+  },
+  {
+   "name": "Data Protection Act",
+   "aliases": [
+    "Data Protection Act 1998",
+    "Data Protection Act 2018",
+    "DPA 2018"
+   ],
+   "judge": "npe",
+   "evidence": "Data Protection Act 1998 (Wikipedia Category:Computing legislation (article titles))"
+  },
+  {
+   "name": "Online Safety Act",
+   "aliases": [
+    "Online Safety Act 2023",
+    "Online Safety Act 2021"
+   ],
+   "judge": "leak",
+   "evidence": "Kids Online Safety Act (Wikipedia Category:Computing legislation (article titles))"
+  },
+  {
+   "name": "Kids Online Safety Act",
+   "aliases": [
+    "KOSA"
+   ],
+   "judge": "leak",
+   "evidence": "Kids Online Safety Act (Wikipedia Category:Computing legislation (article titles))"
+  },
+  {
+   "name": "FERPA",
+   "aliases": [
+    "Family Educational Rights and Privacy Act"
+   ],
+   "judge": "leak",
+   "evidence": "Family Educational Rights and Privacy Act (Wikipedia Category:United States federal privacy legislation (article titles))"
+  },
+  {
+   "name": "Gramm-Leach-Bliley Act",
+   "aliases": [
+    "GLBA"
+   ],
+   "judge": "race",
+   "evidence": "Gramm–Leach–Bliley Act (Wikipedia Category:Computing legislation (article titles))"
+  },
+  {
+   "name": "eIDAS",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "EIDAS (Wikipedia Category:European Union regulations (article titles))"
+  },
+  {
+   "name": "NIS2",
+   "aliases": [
+    "NIS2 Directive",
+    "NIS 2 Directive"
+   ],
+   "judge": "race",
+   "evidence": "NIS2 Directive (Wikipedia Category:Data laws of Europe (article titles))"
+  },
+  {
+   "name": "BIPA",
+   "aliases": [
+    "Biometric Information Privacy Act"
+   ],
+   "judge": "race",
+   "evidence": "Biometric Information Privacy Act (Wikipedia Category:Computing legislation (article titles))"
+  },
+  {
+   "name": "CALEA",
+   "aliases": [
+    "Communications Assistance for Law Enforcement Act"
+   ],
+   "judge": "race",
+   "evidence": "1994 Communications Assistance for Law Enforcement Act (Wikipedia page: Information privacy law (list entries))"
+  },
+  {
+   "name": "Stored Communications Act",
+   "aliases": [
+    "SCA"
+   ],
+   "judge": "race",
+   "evidence": "Stored Communications Act (Wikipedia Category:Computing legislation (article titles))"
+  },
+  {
+   "name": "Communications Decency Act",
+   "aliases": [
+    "CDA"
+   ],
+   "judge": "leak",
+   "evidence": "Communications Decency Act (Wikipedia Category:Computing legislation (article titles))"
+  },
+  {
+   "name": "Child Online Protection Act",
+   "aliases": [
+    "COPA"
+   ],
+   "judge": "race",
+   "evidence": "Child Online Protection Act (Wikipedia Category:Computing legislation (article titles))"
+  },
+  {
+   "name": "Children's Internet Protection Act",
+   "aliases": [
+    "CIPA"
+   ],
+   "judge": "race",
+   "evidence": "Children's Internet Protection Act (Wikipedia Category:Computing legislation (article titles))"
+  },
+  {
+   "name": "Anticybersquatting Consumer Protection Act",
+   "aliases": [
+    "ACPA"
+   ],
+   "judge": "race",
+   "evidence": "Anticybersquatting Consumer Protection Act (Wikipedia Category:Computing legislation (article titles))"
+  },
+  {
+   "name": "Bill C-30",
+   "aliases": [
+    "Protecting Children from Internet Predators Act"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Bill C-30: Protecting Children from Internet Predators Act (Wikipedia Category:Computing legislation (article titles))"
+  },
+  {
+   "name": "CalOPPA",
+   "aliases": [
+    "California Online Privacy Protection Act"
+   ],
+   "judge": "race",
+   "evidence": "California Online Privacy Protection Act (Wikipedia Category:Computing legislation (article titles))"
+  },
+  {
+   "name": "California Senate Bill 1386",
+   "aliases": [
+    "SB 1386"
+   ],
+   "judge": "heisenbug",
+   "evidence": "California Senate Bill 1386 (2002) (Wikipedia Category:Computing legislation (article titles))"
+  },
+  {
+   "name": "COICA",
+   "aliases": [
+    "Combating Online Infringement and Counterfeits Act"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Combating Online Infringement and Counterfeits Act (Wikipedia Category:Computing legislation (article titles))"
+  },
+  {
+   "name": "Computer Security Act of 1987",
+   "aliases": [
+    "Computer Security Act"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Computer Security Act of 1987 (Wikipedia Category:Computing legislation (article titles))"
+  },
+  {
+   "name": "Cyber Resilience Act",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Cyber Resilience Act (Wikipedia Category:Computing legislation (article titles))"
+  },
+  {
+   "name": "Cybersecurity Act",
+   "aliases": [
+    "EU Cybersecurity Act"
+   ],
+   "judge": "race",
+   "evidence": "EU Cybersecurity Act (CRA) (Wikipedia page: Cyber-security regulation (list entries))"
+  },
+  {
+   "name": "Cybercrime Prevention Act of 2012",
+   "aliases": [
+    "Cybercrime Prevention Act"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Cybercrime Prevention Act of 2012 (Wikipedia Category:Computing legislation (article titles))"
+  },
+  {
+   "name": "Cybercrimes Act",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Cybercrimes Act in Tanzania (Wikipedia Category:Computing legislation (article titles))"
+  },
+  {
+   "name": "DADVSI",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DADVSI (Wikipedia Category:Computing legislation (article titles))"
+  },
+  {
+   "name": "Data Protection and Digital Information Bill",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Data Protection and Digital Information Bill (Wikipedia Category:Computing legislation (article titles))"
+  },
+  {
+   "name": "Data Retention and Investigatory Powers Act",
+   "aliases": [
+    "DRIPA"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Data Retention and Investigatory Powers Act 2014 (Wikipedia Category:Computing legislation (article titles))"
+  },
+  {
+   "name": "Deleting Online Predators Act",
+   "aliases": [
+    "DOPA"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Deleting Online Predators Act of 2006 (Wikipedia Category:Computing legislation (article titles))"
+  },
+  {
+   "name": "Digital Economy Act",
+   "aliases": [
+    "Digital Economy Act 2010"
+   ],
+   "judge": "race",
+   "evidence": "Digital Economy Act 2010 (Wikipedia Category:Computing legislation (article titles))"
+  },
+  {
+   "name": "Draft Communications Data Bill",
+   "aliases": [
+    "Communications Data Bill",
+    "Snoopers' Charter"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Draft Communications Data Bill (Wikipedia Category:Computing legislation (article titles))"
+  },
+  {
+   "name": "E-Government Act",
+   "aliases": [
+    "E-Government Act of 2002"
+   ],
+   "judge": "heisenbug",
+   "evidence": "E-Government Act of 2002 (Wikipedia Category:Computing legislation (article titles))"
+  },
+  {
+   "name": "Electronic Commerce Protection Act",
+   "aliases": [
+    "CASL"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Electronic Commerce Protection Act (Wikipedia Category:Computing legislation (article titles))"
+  },
+  {
+   "name": "ESIGN Act",
+   "aliases": [
+    "ESIGN",
+    "Electronic Signatures in Global and National Commerce Act"
+   ],
+   "judge": "race",
+   "evidence": "Electronic Signatures in Global and National Commerce Act (Wikipedia Category:Computing legislation (article titles))"
+  },
+  {
+   "name": "Email Privacy Act",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Email Privacy Act (Wikipedia Category:Computing legislation (article titles))"
+  },
+  {
+   "name": "FISMA",
+   "aliases": [
+    "Federal Information Security Management Act",
+    "Federal Information Security Modernization Act"
+   ],
+   "judge": "race",
+   "evidence": "Federal Information Security Management Act of 2002 (Wikipedia Category:Computing legislation (article titles))"
+  },
+  {
+   "name": "Geolocation Privacy and Surveillance Act",
+   "aliases": [
+    "GPS Act"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Geolocation Privacy and Surveillance Act (Wikipedia Category:Computing legislation (article titles))"
+  },
+  {
+   "name": "HADOPI law",
+   "aliases": [
+    "HADOPI"
+   ],
+   "judge": "race",
+   "evidence": "HADOPI law (Wikipedia Category:Computing legislation (article titles))"
+  },
+  {
+   "name": "High Performance Computing Act",
+   "aliases": [
+    "High Performance Computing Act of 1991",
+    "Gore Bill"
+   ],
+   "judge": "heisenbug",
+   "evidence": "High Performance Computing Act of 1991 (Wikipedia Category:Computing legislation (article titles))"
+  },
+  {
+   "name": "Information Technology Act",
+   "aliases": [
+    "IT Act",
+    "IT Act 2000",
+    "Information Technology Act, 2000"
+   ],
+   "judge": "race",
+   "evidence": "Information Technology Act, 2000 (Wikipedia Category:Computing legislation (article titles))"
+  },
+  {
+   "name": "Information Technology Rules, 2021",
+   "aliases": [
+    "IT Rules 2021"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Information Technology Rules, 2021 (Wikipedia Category:Computing legislation (article titles))"
+  },
+  {
+   "name": "Internet Freedom and Nondiscrimination Act",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Internet Freedom and Nondiscrimination Act of 2006 (Wikipedia Category:Computing legislation (article titles))"
+  },
+  {
+   "name": "Internet Radio Equality Act",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Internet Radio Equality Act (Wikipedia Category:Computing legislation (article titles))"
+  },
+  {
+   "name": "Intimate Privacy Protection Act",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Intimate Privacy Protection Act (Wikipedia Category:Computing legislation (article titles))"
+  },
+  {
+   "name": "Investigatory Powers Act",
+   "aliases": [
+    "Investigatory Powers Act 2016"
+   ],
+   "judge": "race",
+   "evidence": "Data Retention and Investigatory Powers Act 2014 (Wikipedia Category:Computing legislation (article titles))"
+  },
+  {
+   "name": "Kids Off Social Media Act",
+   "aliases": [
+    "KOSMA"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Kids Off Social Media Act (Wikipedia Category:Computing legislation (article titles))"
+  },
+  {
+   "name": "Ley Sinde",
+   "aliases": [
+    "Sinde Law"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Ley Sinde (Wikipedia Category:Computing legislation (article titles))"
+  },
+  {
+   "name": "Section 117 of the Copyright Act",
+   "aliases": [
+    "17 U.S.C. 117"
+   ],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites Limitations on exclusive rights: Computer programs (Wikipedia Category:Computing legislation (article titles))"
+  },
+  {
+   "name": "Louisiana Software License Enforcement Act",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Louisiana Software License Enforcement Act (Wikipedia Category:Computing legislation (article titles))"
+  },
+  {
+   "name": "National Information Infrastructure Protection Act",
+   "aliases": [
+    "NIIPA"
+   ],
+   "judge": "heisenbug",
+   "evidence": "National Information Infrastructure Protection Act (Wikipedia Category:Computing legislation (article titles))"
+  },
+  {
+   "name": "National Quantum Initiative Act",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "National Quantum Initiative Act (Wikipedia Category:Computing legislation (article titles))"
+  },
+  {
+   "name": "NET Act",
+   "aliases": [
+    "No Electronic Theft Act"
+   ],
+   "judge": "heisenbug",
+   "evidence": "No Electronic Theft Act (Wikipedia Category:Computing legislation (article titles))"
+  },
+  {
+   "name": "OCILLA",
+   "aliases": [
+    "Online Copyright Infringement Liability Limitation Act"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Online Copyright Infringement Liability Limitation Act (Wikipedia Category:Computing legislation (article titles))"
+  },
+  {
+   "name": "OPEN Act",
+   "aliases": [
+    "Online Protection and Enforcement of Digital Trade Act"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Online Protection and Enforcement of Digital Trade Act (Wikipedia Category:Computing legislation (article titles))"
+  },
+  {
+   "name": "Online Safety Amendment (Social Media Minimum Age) Act",
+   "aliases": [
+    "Social Media Minimum Age Act"
+   ],
+   "judge": "race",
+   "evidence": "Online Safety Amendment (Social Media Minimum Age) Act 2024 (Wikipedia Category:Computing legislation (article titles))"
+  },
+  {
+   "name": "Personal Data Protection Bill",
+   "aliases": [
+    "Personal Data Protection Bill, 2019"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Personal Data Protection Bill, 2019 (Wikipedia Category:Computing legislation (article titles))"
+  },
+  {
+   "name": "Police and Justice Act 2006",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Police and Justice Act 2006 (Wikipedia Category:Computing legislation (article titles))"
+  },
+  {
+   "name": "Protecting Children from Internet Pornographers Act",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Protecting Children from Internet Pornographers Act of 2011 (Wikipedia Category:Computing legislation (article titles))"
+  },
+  {
+   "name": "Protecting Kids From Social Media Act",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Protecting Kids From Social Media Act (Wikipedia Category:Computing legislation (article titles))"
+  },
+  {
+   "name": "Protection of Freedoms Act",
+   "aliases": [
+    "Protection of Freedoms Act 2012"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Protection of Freedoms Act 2012 (Wikipedia Category:Computing legislation (article titles))"
+  },
+  {
+   "name": "RIPA",
+   "aliases": [
+    "Regulation of Investigatory Powers Act"
+   ],
+   "judge": "race",
+   "evidence": "Regulation of Investigatory Powers Act 2000 (Wikipedia Category:Computing legislation (article titles))"
+  },
+  {
+   "name": "Russian Internet Restriction Bill",
+   "aliases": [
+    "Russian Internet blacklist law"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Russian Internet Restriction Bill (Wikipedia Category:Computing legislation (article titles))"
+  },
+  {
+   "name": "SAFE For Kids Act",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SAFE For Kids Act (Wikipedia Category:Computing legislation (article titles))"
+  },
+  {
+   "name": "SCOPE Act",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SCOPE Act (Wikipedia Category:Computing legislation (article titles))"
+  },
+  {
+   "name": "Social Media (Age-Restricted Users) Bill",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Social Media (Age-Restricted Users) Bill (Wikipedia Category:Computing legislation (article titles))"
+  },
+  {
+   "name": "Cyber Defamation Law",
+   "aliases": [
+    "South Korean cyber defamation law"
+   ],
+   "judge": "heisenbug",
+   "evidence": "South Korean cyber defamation law (Wikipedia Category:Computing legislation (article titles))"
+  },
+  {
+   "name": "Spam Act 2003",
+   "aliases": [
+    "Spam Act"
+   ],
+   "judge": "heisenbug",
+   "evidence": "CAN-SPAM Act of 2003 (Wikipedia Category:Computing legislation (article titles))"
+  },
+  {
+   "name": "UCITA",
+   "aliases": [
+    "Uniform Computer Information Transactions Act"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Uniform Computer Information Transactions Act (Wikipedia Category:Computing legislation (article titles))"
+  },
+  {
+   "name": "UETA",
+   "aliases": [
+    "Uniform Electronic Transactions Act"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Uniform Electronic Transactions Act (Wikipedia Category:Computing legislation (article titles))"
+  },
+  {
+   "name": "Unlocking Consumer Choice and Wireless Competition Act",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Unlocking Consumer Choice and Wireless Competition Act (Wikipedia Category:Computing legislation (article titles))"
+  },
+  {
+   "name": "Utah Social Media Regulation Act",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Utah Social Media Regulation Act (Wikipedia Category:Computing legislation (article titles))"
+  },
+  {
+   "name": "CPRA",
+   "aliases": [
+    "California Privacy Rights Act"
+   ],
+   "judge": "race",
+   "evidence": "California Privacy Rights Act (Wikipedia Category:Internet privacy legislation (article titles))"
+  },
+  {
+   "name": "Shine the Light law",
+   "aliases": [
+    "California Shine the Light law"
+   ],
+   "judge": "heisenbug",
+   "evidence": "California Shine the Light law (Wikipedia Category:Internet privacy legislation (article titles))"
+  },
+  {
+   "name": "Delete Act",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Delete Act (Wikipedia Category:Internet privacy legislation (article titles))"
+  },
+  {
+   "name": "LGPD",
+   "aliases": [
+    "General Personal Data Protection Law",
+    "Lei Geral de Proteção de Dados"
+   ],
+   "judge": "race",
+   "evidence": "General Personal Data Protection Law (Wikipedia Category:Internet privacy legislation (article titles))"
+  },
+  {
+   "name": "Internet Governance Policy Act",
+   "aliases": [
+    "An act to affirm the policy of the United States regarding Internet governance"
+   ],
+   "judge": "heisenbug",
+   "evidence": "An act to affirm the policy of the United States regarding Internet governance (Wikipedia Category:United States federal computing legislation (article titles))"
+  },
+  {
+   "name": "CLASSICS Act",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CLASSICS Act (Wikipedia Category:United States federal computing legislation (article titles))"
+  },
+  {
+   "name": "Cybersecurity Information Sharing Act",
+   "aliases": [
+    "CISA"
+   ],
+   "judge": "race",
+   "evidence": "Cybersecurity Information Sharing Act (Wikipedia Category:United States federal computing legislation (article titles))"
+  },
+  {
+   "name": "Digital Media Consumers' Rights Act",
+   "aliases": [
+    "DMCRA"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Digital Media Consumers' Rights Act (Wikipedia Category:United States federal computing legislation (article titles))"
+  },
+  {
+   "name": "EARN IT Act",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "EARN IT Act (Wikipedia Category:United States federal computing legislation (article titles))"
+  },
+  {
+   "name": "FOSTA-SESTA",
+   "aliases": [
+    "FOSTA",
+    "SESTA"
+   ],
+   "judge": "race",
+   "evidence": "FOSTA-SESTA (Wikipedia Category:United States federal computing legislation (article titles))"
+  },
+  {
+   "name": "Internet Safety Act",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Internet Safety Act (Wikipedia Category:United States federal computing legislation (article titles))"
+  },
+  {
+   "name": "Music Modernization Act",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Music Modernization Act (Wikipedia Category:United States federal computing legislation (article titles))"
+  },
+  {
+   "name": "Parental Rights in Social Media Act",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Parental Rights in Social Media Act (Wikipedia Category:United States federal computing legislation (article titles))"
+  },
+  {
+   "name": "Personal Data Privacy and Security Act",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Personal Data Privacy and Security Act of 2009 (Wikipedia Category:United States federal computing legislation (article titles))"
+  },
+  {
+   "name": "Protecting Americans from Foreign Adversary Controlled Applications Act",
+   "aliases": [
+    "PAFACA",
+    "TikTok ban",
+    "Public Law 118-50"
+   ],
+   "judge": "race",
+   "evidence": "Protecting Americans from Foreign Adversary Controlled Applications Act (Wikipedia Category:United States federal computing legislation (article titles))"
+  },
+  {
+   "name": "RESTRICT Act",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "RESTRICT Act (Wikipedia Category:United States federal computing legislation (article titles))"
+  },
+  {
+   "name": "ROSCA",
+   "aliases": [
+    "Restore Online Shoppers' Confidence Act"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Restore Online Shoppers' Confidence Act (Wikipedia Category:United States federal computing legislation (article titles))"
+  },
+  {
+   "name": "Social Media Parental Notification Act",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Social Media Parental Notification Act (Wikipedia Category:United States federal computing legislation (article titles))"
+  },
+  {
+   "name": "TAKE IT DOWN Act",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "TAKE IT DOWN Act (Wikipedia Category:United States federal computing legislation (article titles))"
+  },
+  {
+   "name": "Texas SB 2420",
+   "aliases": [
+    "Texas App Store Accountability Act"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Texas SB 2420 (2025) (Wikipedia Category:United States federal computing legislation (article titles))"
+  },
+  {
+   "name": "Unlocking Technology Act",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "The Unlocking Technology Act of 2013 (Wikipedia Category:United States federal computing legislation (article titles))"
+  },
+  {
+   "name": "Virginia Senate Bill 854",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Virginia Senate Bill 854 (Wikipedia Category:United States federal computing legislation (article titles))"
+  },
+  {
+   "name": "Walker Montgomery Protecting Children Online Act",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Walker Montgomery Protecting Children Online Act (Wikipedia Category:United States federal computing legislation (article titles))"
+  },
+  {
+   "name": "American Data Privacy and Protection Act",
+   "aliases": [
+    "ADPPA"
+   ],
+   "judge": "heisenbug",
+   "evidence": "American Data Privacy and Protection Act (Wikipedia Category:United States federal privacy legislation (article titles))"
+  },
+  {
+   "name": "Benjamin Franklin True Patriot Act",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Benjamin Franklin True Patriot Act (Wikipedia Category:United States federal privacy legislation (article titles))"
+  },
+  {
+   "name": "Cable Communications Policy Act",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Cable Communications Policy Act of 1984 (Wikipedia Category:United States federal privacy legislation (article titles))"
+  },
+  {
+   "name": "CIPSEA",
+   "aliases": [
+    "Confidential Information Protection and Statistical Efficiency Act"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Confidential Information Protection and Statistical Efficiency Act (Wikipedia Category:United States federal privacy legislation (article titles))"
+  },
+  {
+   "name": "Daniel Anderl Judicial Security and Privacy Act",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Daniel Anderl Judicial Security and Privacy Act (Wikipedia Category:United States federal privacy legislation (article titles))"
+  },
+  {
+   "name": "Driver's Privacy Protection Act",
+   "aliases": [
+    "DPPA"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Driver's Privacy Protection Act (Wikipedia Category:United States federal privacy legislation (article titles))"
+  },
+  {
+   "name": "Electronic Surveillance Modernization Act",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Electronic Surveillance Modernization Act (Wikipedia Category:United States federal privacy legislation (article titles))"
+  },
+  {
+   "name": "Omnibus Crime Control and Safe Streets Act",
+   "aliases": [
+    "Wiretap Act"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Omnibus Crime Control and Safe Streets Act of 1968 (Wikipedia Category:United States federal privacy legislation (article titles))"
+  },
+  {
+   "name": "Privacy Act of 1974",
+   "aliases": [
+    "Privacy Act"
+   ],
+   "judge": "race",
+   "evidence": "Biometric Information Privacy Act (Wikipedia Category:Computing legislation (article titles))"
+  },
+  {
+   "name": "Privacy Protection Act of 1980",
+   "aliases": [
+    "Privacy Protection Act"
+   ],
+   "judge": "heisenbug",
+   "evidence": "California Online Privacy Protection Act (Wikipedia Category:Computing legislation (article titles))"
+  },
+  {
+   "name": "Right to Financial Privacy Act",
+   "aliases": [
+    "RFPA"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Right to Financial Privacy Act (Wikipedia Category:United States federal privacy legislation (article titles))"
+  },
+  {
+   "name": "Telephone Consumer Protection Act",
+   "aliases": [
+    "TCPA"
+   ],
+   "judge": "race",
+   "evidence": "Telephone Consumer Protection Act of 1991 (Wikipedia Category:United States federal privacy legislation (article titles))"
+  },
+  {
+   "name": "Telephone Records and Privacy Protection Act",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Telephone Records and Privacy Protection Act of 2006 (Wikipedia Category:United States federal privacy legislation (article titles))"
+  },
+  {
+   "name": "Video Privacy Protection Act",
+   "aliases": [
+    "VPPA"
+   ],
+   "judge": "race",
+   "evidence": "Video Privacy Protection Act (Wikipedia Category:United States federal privacy legislation (article titles))"
+  },
+  {
+   "name": "Data Act",
+   "aliases": [
+    "EU Data Act"
+   ],
+   "judge": "race",
+   "evidence": "Data Act (European Union) (Wikipedia Category:European Union regulations (article titles))"
+  },
+  {
+   "name": "Data Governance Act",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Data Governance Act (Wikipedia Category:European Union regulations (article titles))"
+  },
+  {
+   "name": "Digital Fairness Act",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Digital Fairness Act (Wikipedia Category:European Union regulations (article titles))"
+  },
+  {
+   "name": "DORA",
+   "aliases": [
+    "Digital Operational Resilience Act"
+   ],
+   "judge": "race",
+   "evidence": "Digital Operational Resilience Act (Wikipedia Category:European Union regulations (article titles))"
+  },
+  {
+   "name": "European Chips Act",
+   "aliases": [
+    "Chips Act"
+   ],
+   "judge": "race",
+   "evidence": "European Chips Act (Wikipedia Category:European Union regulations (article titles))"
+  },
+  {
+   "name": "European Health Data Space",
+   "aliases": [
+    "EHDS"
+   ],
+   "judge": "heisenbug",
+   "evidence": "European Health Data Space (Wikipedia Category:European Union regulations (article titles))"
+  },
+  {
+   "name": "EU international calls regulation",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites European Union international calls regulations (Wikipedia Category:European Union regulations (article titles))"
+  },
+  {
+   "name": "EU roaming regulation",
+   "aliases": [
+    "Roaming Regulation"
+   ],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites European Union roaming regulations (Wikipedia Category:European Union regulations (article titles))"
+  },
+  {
+   "name": "Interoperable Europe Act",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Interoperable Europe Act (Wikipedia Category:European Union regulations (article titles))"
+  },
+  {
+   "name": "MiCA",
+   "aliases": [
+    "Markets in Crypto-Assets"
+   ],
+   "judge": "race",
+   "evidence": "Markets in Crypto-Assets (Wikipedia Category:European Union regulations (article titles))"
+  },
+  {
+   "name": "Net Neutrality Regulation",
+   "aliases": [
+    "Open Internet Regulation"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Net Neutrality Regulation 2015 (Wikipedia Category:European Union regulations (article titles))"
+  },
+  {
+   "name": "Chat Control",
+   "aliases": [
+    "Regulation to Prevent and Combat Child Sexual Abuse",
+    "CSAR"
+   ],
+   "judge": "race",
+   "evidence": "Regulation to Prevent and Combat Child Sexual Abuse (Wikipedia Category:European Union regulations (article titles))"
+  },
+  {
+   "name": "Political Advertising Regulation",
+   "aliases": [
+    "Transparency and Targeting of Political Advertising Regulation"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Transparency and Targeting of Political Advertising Regulation (Wikipedia Category:European Union regulations (article titles))"
+  },
+  {
+   "name": "EU Kids Act",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "EU Kids Act (Wikipedia Category:European Digital Strategy (article titles))"
+  },
+  {
+   "name": "Bundesdatenschutzgesetz",
+   "aliases": [
+    "BDSG",
+    "Federal Data Protection Act"
+   ],
+   "judge": "race",
+   "evidence": "Bundesdatenschutzgesetz (Wikipedia Category:Data laws of Europe (article titles))"
+  },
+  {
+   "name": "Datalagen",
+   "aliases": [
+    "Swedish Data Act"
+   ],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites Data Act (Sweden) (Wikipedia Category:Data laws of Europe (article titles))"
+  },
+  {
+   "name": "Data Protection (Jersey) Law",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Data Protection (Jersey) Law (Wikipedia Category:Data laws of Europe (article titles))"
+  },
+  {
+   "name": "Data Protection Directive",
+   "aliases": [
+    "Directive 95/46/EC"
+   ],
+   "judge": "race",
+   "evidence": "Data Protection Directive (Wikipedia Category:Data laws of Europe (article titles))"
+  },
+  {
+   "name": "Data Retention Directive",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Data Retention Directive (Wikipedia Category:Data laws of Europe (article titles))"
+  },
+  {
+   "name": "Database Directive",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Database Directive (Wikipedia Category:Data laws of Europe (article titles))"
+  },
+  {
+   "name": "ePrivacy Directive",
+   "aliases": [
+    "Cookie Directive",
+    "Cookie Law"
+   ],
+   "judge": "leak",
+   "evidence": "EPrivacy Directive (Wikipedia Category:Data laws of Europe (article titles))"
+  },
+  {
+   "name": "E-Commerce Directive",
+   "aliases": [
+    "Electronic Commerce Directive"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Electronic Commerce Directive 2000 (Wikipedia Category:Data laws of Europe (article titles))"
+  },
+  {
+   "name": "LOPD",
+   "aliases": [
+    "Ley Orgánica de Protección de Datos de Carácter Personal"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Ley Orgánica de Protección de Datos de Carácter Personal (Wikipedia Category:Data laws of Europe (article titles))"
+  },
+  {
+   "name": "LOPDGDD",
+   "aliases": [
+    "Organic Law on Protection of Personal Data and Guarantee of Digital Rights"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Organic Law on Protection of Personal Data and Guarantee of Digital Rights (Wikipedia Category:Data laws of Europe (article titles))"
+  },
+  {
+   "name": "Audiovisual Media Services Directive",
+   "aliases": [
+    "AVMSD"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Audiovisual Media Services Directive 2010 (Wikipedia Category:European Union directives (article titles))"
+  },
+  {
+   "name": "Software Directive",
+   "aliases": [
+    "Computer Programs Directive"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Computer Programs Directive (Wikipedia Category:European Union directives (article titles))"
+  },
+  {
+   "name": "Conditional Access Directive",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Conditional Access Directive (Wikipedia Category:European Union directives (article titles))"
+  },
+  {
+   "name": "InfoSoc Directive",
+   "aliases": [
+    "Copyright and Information Society Directive",
+    "Information Society Directive"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Copyright and Information Society Directive 2001 (Wikipedia Category:European Union directives (article titles))"
+  },
+  {
+   "name": "Product Liability Directive",
+   "aliases": [
+    "Directive (EU) 2024/2853"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Directive (EU) 2024/2853 (Wikipedia Category:European Union directives (article titles))"
+  },
+  {
+   "name": "Copyright Directive",
+   "aliases": [
+    "Directive on Copyright in the Digital Single Market",
+    "DSM Directive"
+   ],
+   "judge": "leak",
+   "evidence": "Directive on Copyright in the Digital Single Market (Wikipedia Category:European Union directives (article titles))"
+  },
+  {
+   "name": "Open Data Directive",
+   "aliases": [
+    "Directive on the re-use of public sector information",
+    "PSI Directive"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Directive on the re-use of public sector information (Wikipedia Category:European Union directives (article titles))"
+  },
+  {
+   "name": "E-Money Directive",
+   "aliases": [
+    "Electronic Money Directive"
+   ],
+   "judge": "heisenbug",
+   "evidence": "E-Money Directive (Wikipedia Category:European Union directives (article titles))"
+  },
+  {
+   "name": "European Electronic Communications Code",
+   "aliases": [
+    "Electronic Communications Code Directive",
+    "EECC"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Electronic Communications Code Directive 2018 (Wikipedia Category:European Union directives (article titles))"
+  },
+  {
+   "name": "Electronic Signatures Directive",
+   "aliases": [
+    "Directive 1999/93/EC"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Electronic Signatures Directive (Wikipedia Category:European Union directives (article titles))"
+  },
+  {
+   "name": "European Accessibility Act",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "European Accessibility Act (Wikipedia Category:European Union directives (article titles))"
+  },
+  {
+   "name": "Framework Directive",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Framework Directive (Wikipedia Category:European Union directives (article titles))"
+  },
+  {
+   "name": "PSD2",
+   "aliases": [
+    "Payment Services Directive"
+   ],
+   "judge": "race",
+   "evidence": "Payment Services Directive (Wikipedia Category:European Union directives (article titles))"
+  },
+  {
+   "name": "Platform Work Directive",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Platform Work Directive 2024 (Wikipedia Category:European Union directives (article titles))"
+  },
+  {
+   "name": "Radio Equipment Directive",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Radio Equipment Directive (2014) (Wikipedia Category:European Union directives (article titles))"
+  },
+  {
+   "name": "Universal Service Directive",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Universal Service Directive 2002 (Wikipedia Category:European Union directives (article titles))"
+  },
+  {
+   "name": "Web Accessibility Directive",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Web Accessibility Directive (Wikipedia Category:European Union directives (article titles))"
+  },
+  {
+   "name": "FCRA",
+   "aliases": [
+    "Fair Credit Reporting Act"
+   ],
+   "judge": "race",
+   "evidence": "FCRA (Wikipedia page: Information privacy law (list entries))"
+  },
+  {
+   "name": "Medical Computer Crime Act",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "1984 U.S. Medical Computer Crime Act (Wikipedia page: Information privacy law (list entries))"
+  },
+  {
+   "name": "Economic Espionage Act",
+   "aliases": [
+    "Economic and Protection of Proprietary Information Act"
+   ],
+   "judge": "heisenbug",
+   "evidence": "1996 U.S. Economic and Protection of Proprietary Information Act (Wikipedia page: Information privacy law (list entries))"
+  },
+  {
+   "name": "Ley de Firma Digital",
+   "aliases": [
+    "Ley 25.506"
+   ],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites Ley Nº 25.506 (B.O. 14/12/2001). (Wikipedia page: Electronic signatures and law (list entries))"
+  },
+  {
+   "name": "Signature Act",
+   "aliases": [
+    "Signature Law",
+    "Signaturgesetz",
+    "German Signature Law"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Signature Law, 2000 (Wikipedia page: Electronic signatures and law (list entries))"
+  },
+  {
+   "name": "Electronic Signature Act",
+   "aliases": [
+    "Electronic Signature Law",
+    "Act on Electronic Signatures",
+    "Lov om elektroniske signaturer"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Act on Electronic Signatures, 227/2000 (Wikipedia page: Electronic signatures and law (list entries))"
+  },
+  {
+   "name": "Digital Signature Act",
+   "aliases": [
+    "Digital Signature Law",
+    "Law on Electronic Digital Signature"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Digital Signature Law, 2000 (in Estonian). (Wikipedia page: Electronic signatures and law (list entries))"
+  },
+  {
+   "name": "Digital Signature Regulations",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Digital Signature Regulations (P.U.(A) 359), 1998 (in Bahasa Malaysia). (Wikipedia page: Electronic signatures and law (list entries))"
+  },
+  {
+   "name": "Laki vahvasta sähköisestä tunnistamisesta ja sähköisistä allekirjoituksista",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Laki vahvasta sähköisestä tunnistamisesta ja sähköisistä allekirjoituksista, 2009 (in Finnish) (Wikipedia page: Electronic signatures and law (list entries))"
+  },
+  {
+   "name": "Electronic Commerce Act",
+   "aliases": [
+    "Loi du 14 août 2000 relative au commerce électronique"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Irish Electronic Commerce Act, 2000 (Wikipedia page: Electronic signatures and law (list entries))"
+  },
+  {
+   "name": "Codice dell'Amministrazione Digitale",
+   "aliases": [
+    "Digital Administration Code"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Decreto legislativo 7/3/2005, n. 82 (Codice dell'Amministrazione Digitale) (Wikipedia page: Electronic signatures and law (list entries))"
+  },
+  {
+   "name": "Electronic Documents Law",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Electronic Documents Law, 2002 (Wikipedia page: Electronic signatures and law (list entries))"
+  },
+  {
+   "name": "Electronic Business and Electronic Signature Act",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Electronic Business and Electronic Signature Act (in Slovene) (Wikipedia page: Electronic signatures and law (list entries))"
+  },
+  {
+   "name": "Ley 6/2020",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ley 6/2020, de 11 de noviembre, reguladora de determinados aspectos de los servicios electrónicos de confianza (in Spanish) (Wikipedia page: Electronic signatures and law (list entries))"
+  },
+  {
+   "name": "Qualified Electronic Signatures Act",
+   "aliases": [
+    "SFS 2000:832"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Qualified Electronic Signatures Act (SFS 2000:832) (in Swedish) (Wikipedia page: Electronic signatures and law (list entries))"
+  },
+  {
+   "name": "Electronic Transactions Act",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Uniform Electronic Transactions Act (Wikipedia Category:Computing legislation (article titles))"
+  },
+  {
+   "name": "Ley para el Reconocimiento de las Comunicaciones y Firmas Electrónicas",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ley para el Reconocimiento de las Comunicaciones y Firmas Electrónicas (in Spanish) (Wikipedia page: Electronic signatures and law (list entries))"
+  },
+  {
+   "name": "Law on Electronic Information and Transactions",
+   "aliases": [
+    "UU ITE",
+    "Law No. 11/2008"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Art. 12 Law No.11/2008 on Electronic Informations and Transactions , for general purposes. (Wikipedia page: Electronic signatures and law (list entries))"
+  },
+  {
+   "name": "Law on Electronic Document and Digital Signature",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites Lege cu privire la documentul electronic şi semnătura digitală, 15 July 2004 (in Romanian) (Wikipedia page: Electronic signatures and law (list entries))"
+  },
+  {
+   "name": "Ley de Firmas y Certificados Digitales",
+   "aliases": [
+    "Ley 27269"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Ley Nº 27269. Ley de Firmas y Certificados Digitales (28MAY2000) (Wikipedia page: Electronic signatures and law (list entries))"
+  },
+  {
+   "name": "Electronic Communications and Transactions Act",
+   "aliases": [
+    "ECTA"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Electronic Communications and Transactions Act, 2002 (PDF ) (Wikipedia page: Electronic signatures and law (list entries))"
+  },
+  {
+   "name": "ZertES",
+   "aliases": [
+    "Federal Law on Certification Services Concerning the Electronic Signature"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Federal Law on Certification Services Concerning the Electronic Signature, 2003 (Wikipedia page: Electronic signatures and law (list entries))"
+  },
+  {
+   "name": "Law on Electronic Trust Services",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Law On Electronic Trust Services, 2017 (in Ukrainian), valid since 7 November 2018. (Wikipedia page: Electronic signatures and law (list entries))"
+  },
+  {
+   "name": "Electronic Communications Act",
+   "aliases": [
+    "Electronic Communications Act 2000"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Electronic Communications Act, 2000 (Wikipedia page: Electronic signatures and law (list entries))"
+  },
+  {
+   "name": "Electronic Signatures Regulations 2002",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "The Electronic Signatures Regulations 2002. (Wikipedia page: Electronic signatures and law (list entries))"
+  },
+  {
+   "name": "NIS Directive",
+   "aliases": [
+    "Network and Information Security Directive"
+   ],
+   "judge": "race",
+   "evidence": "NIS Directive (Wikipedia page: Cyber-security regulation (list entries))"
+  }
+ ],
+ "womm_candidates": [
+  "CFAA",
+  "Section 230",
+  "CAN-SPAM Act"
+ ],
+ "bitflip_candidates": [
+  "Datalagen",
+  "Shine the Light law",
+  "Louisiana Software License Enforcement Act"
+ ]
+}

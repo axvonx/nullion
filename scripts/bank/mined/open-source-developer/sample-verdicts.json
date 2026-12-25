@@ -1,0 +1,102 @@
+{
+ "Rod Johnson": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Created Spring Framework (open source); list entry confirms. Specialist-level fits race."
+ },
+ "David S. Miller": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Linux kernel networking maintainer; in Free software programmers and Linux kernel categories. Deep internals fits heisenbug."
+ },
+ "Simon Peyton Jones": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Lead developer of Glasgow Haskell Compiler (free software); race fits specialists."
+ },
+ "Near": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Near (byuu), author of bsnes/higan emulator, in Free software programmers category; very obscure."
+ },
+ "Bob Scheifler": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Co-creator of X Window System (open source); deep-knowledge tier."
+ },
+ "Simon Tatham": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Author of PuTTY and co-author of NASM; race is plausible among specialists."
+ },
+ "Michael Meeks": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Prominent LibreOffice/OpenOffice and GNOME developer; Free software programmers category; obscure."
+ },
+ "Mark Galassi": {
+  "member": true,
+  "tier_ok": true,
+  "why": "GNU Scientific Library co-author/GNU developer; in Free software programmers category; obscure."
+ },
+ "Herb Sutter": {
+  "member": false,
+  "tier_ok": true,
+  "why": "C++ standards committee chair and Microsoft architect, known for language standardization and talks, not for authoring a notable free software project; category listing is weak."
+ },
+ "Travis Oliphant": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Primary creator of NumPy and a founder of SciPy; specialist-level."
+ },
+ "Jeff Waugh": {
+  "member": true,
+  "tier_ok": true,
+  "why": "GNOME and Ubuntu community figure, in Free software programmers category; evidence of authored code is thin but he was a GNOME contributor/release lead; obscure."
+ },
+ "Jarkko Oikarinen": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Created IRC and wrote the original IRC client and server, which were free software; far better known than heisenbug, more like leak or race."
+ },
+ "Brooks Davis": {
+  "member": true,
+  "tier_ok": true,
+  "why": "FreeBSD committer who has done major work such as CHERI/ABI and core team service; a FreeBSD calendar registry line backs it; deep tier."
+ },
+ "Suparna Bhattacharya": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Linux kernel developer (AIO, ext4, kexec/kdump), in Linux kernel programmers category; deep internals."
+ },
+ "Doug Cutting": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Creator of Lucene and Hadoop; list entry confirms. Race fits."
+ },
+ "Greg Lehey": {
+  "member": true,
+  "tier_ok": true,
+  "why": "FreeBSD developer, author of the Vinum volume manager; registry line confirms; specialist tier."
+ },
+ "Richard McElreath": {
+  "member": false,
+  "tier_ok": true,
+  "why": "Evolutionary anthropologist and statistics author (Statistical Rethinking, rethinking R package); not known as a maintainer of a notable free software project, so weak despite the category listing."
+ },
+ "Maciej Stachowiak": {
+  "member": true,
+  "tier_ok": true,
+  "why": "WebKit co-founder and longtime lead (Apple); also a GNOME/Nautilus contributor; deep tier."
+ },
+ "Richard Stallman": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Founder of GNU, author of GCC and Emacs; a named example; off-by-one fits."
+ },
+ "James Gritton": {
+  "member": true,
+  "tier_ok": true,
+  "why": "FreeBSD committer who authored the jail management (jail framework, jail(8)/jail.conf) work; registry line confirms; deep tier."
+ }
+}

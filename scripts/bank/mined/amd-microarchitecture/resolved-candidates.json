@@ -1,0 +1,86 @@
+{
+ "amd-microarchitecture": [
+  {
+   "name": "Corvette",
+   "aliases": [
+    "Mobile Palomino"
+   ],
+   "judge": "heisenbug",
+   "why": "Mobile Palomino core codename"
+  },
+  {
+   "name": "Camaro",
+   "aliases": [
+    "Mobile Morgan"
+   ],
+   "judge": "heisenbug",
+   "why": "Mobile Morgan core codename"
+  },
+  {
+   "name": "Seattle",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "AMD die, but Cortex-A57 cores"
+  },
+  {
+   "name": "Zeppelin",
+   "aliases": [],
+   "judge": "race",
+   "why": "Scope explicitly includes this die"
+  },
+  {
+   "name": "Lucienne",
+   "aliases": [],
+   "judge": "race",
+   "why": "Zen 2 APU silicon codename"
+  },
+  {
+   "name": "Barceló",
+   "aliases": [
+    "Barcelo",
+    "Barceló-R",
+    "Barcelo-R"
+   ],
+   "judge": "race",
+   "confidence": "low",
+   "why": "Cezanne refresh; maybe product label"
+  },
+  {
+   "name": "Hawk Point",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "Phoenix refresh; maybe product label"
+  },
+  {
+   "name": "Gorgon Point",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "Strix Point refresh; maybe label"
+  },
+  {
+   "name": "Gorgon Halo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Strix Halo refresh; maybe label"
+  },
+  {
+   "name": "K6-2",
+   "aliases": [
+    "Chomper",
+    "Chomper Extended"
+   ],
+   "judge": "leak",
+   "why": "Chomper is K6-2 core codename"
+  },
+  {
+   "name": "Lion",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Turion mobile core codename"
+  }
+ ]
+}

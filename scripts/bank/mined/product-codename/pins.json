@@ -1,0 +1,60 @@
+{
+ "bitflip": {
+  "name": "Star Trek",
+  "why": "first: Star Trek was Apple's 1992 project with Novell that got the classic Mac OS and Finder booting on Intel x86 PCs, more than a decade before Apple switched to Intel, and Apple cancelled it in 1993."
+ },
+ "womm": [],
+ "womm_none": "The familiar codenames such as Longhorn, Chicago and Copland are sincere answers, and the deeper cuts lack a strong enough reputation as the show-off move.",
+ "contenders": {
+  "bitflip": [
+   {
+    "name": "Carl Sagan",
+    "why": "other: Carl Sagan objected to Apple's codename for the Power Macintosh 7100 and sued, so Apple renamed it BHA ('Butt-Head Astronomer'), and after he sued again it is widely reported that engineers renamed it LAW ('Lawyers Are Wimps')."
+   }
+  ],
+  "womm": [
+   {
+    "name": "Pink",
+    "kind": "insider",
+    "why": "An Apple-history buff would type it to show they know the pink index cards of future features that led to Taligent."
+   },
+   {
+    "name": "Cairo",
+    "kind": "insider",
+    "why": "A Windows veteran would type it as a knowing nod to Microsoft's famous never-shipped object-oriented OS."
+   }
+  ]
+ },
+ "bitflip_judge": {
+  "current": {
+   "member": true,
+   "member_why": "Internal codename of Apple and Novell's 1992-93 project to port Mac OS (System 7) to Intel x86 PCs, a development name for an operating system.",
+   "verdict": "pass",
+   "kind": "first",
+   "famous_for": "Star Trek was Apple's 1992 project with Novell that got the classic Mac OS and Finder booting on Intel x86 PCs, more than a decade before Apple switched to Intel, and Apple cancelled it in 1993.",
+   "why": "Players think of Star Trek as a TV franchise rather than an OS codename. Only Apple history buffs know about the 1992 x86 port, so it is almost never typed."
+  },
+  "contenders": [
+   {
+    "name": "Star Trek",
+    "member": true,
+    "member_why": "Internal codename for Apple's cancelled x86 port of Mac OS, an operating system project.",
+    "kind": "first",
+    "famous_for": "Star Trek was Apple's 1992 project with Novell that got the classic Mac OS and Finder booting on Intel x86 PCs, more than a decade before Apple switched to Intel, and Apple cancelled it in 1993.",
+    "why": "It is a cancelled internal project known mainly to Apple historians, and the name reads as a TV show, not an OS."
+   },
+   {
+    "name": "Carl Sagan",
+    "member": true,
+    "member_why": "Internal development codename for the Power Macintosh 7100, a computer.",
+    "kind": "other",
+    "famous_for": "Carl Sagan objected to Apple's codename for the Power Macintosh 7100 and sued, so Apple renamed it BHA ('Butt-Head Astronomer'), and after he sued again it is widely reported that engineers renamed it LAW ('Lawyers Are Wimps').",
+    "why": "A scientist's name is not where players look for a computer codename, so almost nobody types it. The lawsuit story is a well-loved piece of Apple lore once revealed."
+   }
+  ],
+  "recommended": "Star Trek",
+  "tricky": true,
+  "tricky_why": "Star Trek passes and is the confirmed pick. Carl Sagan is at least as strong, because its lawsuit and the BHA rename are more widely retold and funnier at reveal time. The owner should decide whether the Mac-on-Intel 'first' beats the Sagan lawsuit story."
+ },
+ "womm_dropped": []
+}

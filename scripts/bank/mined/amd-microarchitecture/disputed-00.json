@@ -1,0 +1,191 @@
+[
+ {
+  "n": 1,
+  "name": "Corvette",
+  "a": {
+   "name": "Corvette",
+   "aliases": [
+    "Mobile Palomino"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Mobile Athlon 4 (Corvette/Mobile Palomino) (2001) (Wikipedia page: List of AMD processors (list entries))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 2,
+  "name": "Camaro",
+  "a": {
+   "name": "Camaro",
+   "aliases": [
+    "Mobile Morgan"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Mobile Duron (Camaro/Mobile Morgan) (2002) (Wikipedia page: List of AMD processors (list entries))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 3,
+  "name": "Seattle",
+  "a": {
+   "name": "Seattle",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Opteron A1100-series \"Seattle\" (28nm) (Wikipedia page: List of AMD Opteron processors (list entries))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 4,
+  "name": "Zeppelin",
+  "a": {
+   "name": "Zeppelin",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 5,
+  "name": "Lucienne",
+  "a": null,
+  "b": {
+   "name": "Lucienne",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Lucienne Ryzen 5000 APU series (laptop) (Wikipedia page: List of AMD processors (list entries))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 6,
+  "name": "Barceló",
+  "a": null,
+  "b": {
+   "name": "Barceló",
+   "aliases": [
+    "Barcelo",
+    "Barceló-R",
+    "Barcelo-R"
+   ],
+   "judge": "race",
+   "evidence": "Barceló Ryzen 5000 series (laptop) (Wikipedia page: List of AMD processors (list entries))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 7,
+  "name": "Hawk Point",
+  "a": null,
+  "b": {
+   "name": "Hawk Point",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Hawk Point Ryzen 8040/8045 series (laptop) (Wikipedia page: List of AMD processors (list entries))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 8,
+  "name": "Gorgon Point",
+  "a": null,
+  "b": {
+   "name": "Gorgon Point",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Gorgon Point AM5 (AI 400 Series, Zen 5/RDNA3.5/XDNA2 based) (Wikipedia page: List of AMD Ryzen processors (list entries))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 9,
+  "name": "Gorgon Halo",
+  "a": null,
+  "b": {
+   "name": "Gorgon Halo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Gorgon Halo (Zen 5/RDNA3.5/XDNA2 based) (Wikipedia page: List of AMD Ryzen processors (list entries))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 10,
+  "name": "Barceló",
+  "a": {
+   "name": "Barceló",
+   "aliases": [
+    "Barcelo"
+   ],
+   "judge": "race",
+   "evidence": "Barceló (src/libcpuid/libcpuid/recog_amd.c (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 11,
+  "name": "Chomper",
+  "a": {
+   "name": "Chomper",
+   "aliases": [
+    "K6-2",
+    "Chomper Extended"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Chomper (src/libcpuid/libcpuid/recog_amd.c (registry lines))"
+  },
+  "b": {
+   "name": "K6-2",
+   "aliases": [
+    "Chomper",
+    "Chomper Extended"
+   ],
+   "judge": "leak",
+   "evidence": "Chomper (src/libcpuid/libcpuid/recog_amd.c (registry lines))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 12,
+  "name": "Hawk Point",
+  "a": {
+   "name": "Hawk Point",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Hawk Point (src/libcpuid/libcpuid/recog_amd.c (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 13,
+  "name": "Lucienne",
+  "a": {
+   "name": "Lucienne",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Lucienne (src/libcpuid/libcpuid/recog_amd.c (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 14,
+  "name": "Lion",
+  "a": null,
+  "b": {
+   "name": "Lion",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "\"Lion\" (65 nm) (Wikipedia page: List of AMD Turion processors (list entries))"
+  },
+  "batch": "batch-01.txt"
+ }
+]

@@ -1,0 +1,705 @@
+{
+ "identity-provider": [
+  {
+   "name": "Sign in with Apple",
+   "aliases": [
+    "Apple ID",
+    "Apple Account"
+   ],
+   "judge": "npe",
+   "evidence": "Apple (Wikipedia page: List of OAuth providers (list entries))"
+  },
+  {
+   "name": "Google Sign-In",
+   "aliases": [
+    "Google",
+    "Google Account"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Google (Wikipedia page: List of OAuth providers (list entries))"
+  },
+  {
+   "name": "Microsoft account",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "unverified: no line names it; the filter cites Microsoft services (Wikipedia page: List of OAuth providers (list entries))"
+  },
+  {
+   "name": "Keycloak",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Keycloak (Wikipedia page: List of OAuth providers (list entries))"
+  },
+  {
+   "name": "Okta",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Okta (Wikipedia page: List of OAuth providers (list entries))"
+  },
+  {
+   "name": "OpenAM",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "OpenAM (Wikipedia page: List of OAuth providers (list entries))"
+  },
+  {
+   "name": "Ping Identity",
+   "aliases": [
+    "Ping",
+    "PingFederate",
+    "PingOne"
+   ],
+   "judge": "leak",
+   "evidence": "Ping Identity (Wikipedia page: List of OAuth providers (list entries))"
+  },
+  {
+   "name": "NetIQ Access Manager",
+   "aliases": [
+    "NetIQ",
+    "Micro Focus Access Manager"
+   ],
+   "judge": "heisenbug",
+   "evidence": "NetIQ (Wikipedia page: List of OAuth providers (list entries))"
+  },
+  {
+   "name": "WSO2 Identity Server",
+   "aliases": [
+    "WSO2"
+   ],
+   "judge": "race",
+   "evidence": "WSO2 Identity Server (Wikipedia page: List of OAuth providers (list entries))"
+  },
+  {
+   "name": "10Duke Identity Provider",
+   "aliases": [
+    "10Duke"
+   ],
+   "judge": "heisenbug",
+   "evidence": "10Duke Identity Provider (Wikipedia page: SAML-based products and services (list entries))"
+  },
+  {
+   "name": "adAS SSO",
+   "aliases": [
+    "adAS"
+   ],
+   "judge": "heisenbug",
+   "evidence": "adAS SSO (Wikipedia page: SAML-based products and services (list entries))"
+  },
+  {
+   "name": "AD FS",
+   "aliases": [
+    "ADFS",
+    "Active Directory Federation Services"
+   ],
+   "judge": "leak",
+   "evidence": "ADFS 1.x (Wikipedia page: SAML-based products and services (list entries))"
+  },
+  {
+   "name": "Aerobase",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Aerobase (Wikipedia page: SAML-based products and services (list entries))"
+  },
+  {
+   "name": "Afrilas",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Afrilas (Wikipedia page: SAML-based products and services (list entries))"
+  },
+  {
+   "name": "Asimba",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Asimba (Wikipedia page: SAML-based products and services (list entries))"
+  },
+  {
+   "name": "AssureBridge SAMLConnect",
+   "aliases": [
+    "SAMLConnect",
+    "AssureBridge"
+   ],
+   "judge": "heisenbug",
+   "evidence": "AssureBridge SAMLConnect (Wikipedia page: SAML-based products and services (list entries))"
+  },
+  {
+   "name": "Auth0",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Auth0 (Wikipedia page: SAML-based products and services (list entries))"
+  },
+  {
+   "name": "Authentic2",
+   "aliases": [
+    "Authentic"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Authentic2 (Wikipedia page: SAML-based products and services (list entries))"
+  },
+  {
+   "name": "AuthStack",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "AuthStack (Wikipedia page: SAML-based products and services (list entries))"
+  },
+  {
+   "name": "BIG-IP Access Policy Manager",
+   "aliases": [
+    "F5 Access Policy Manager",
+    "BIG-IP APM",
+    "F5 APM"
+   ],
+   "judge": "race",
+   "evidence": "BIG-IP Access Policy Manager (Wikipedia page: SAML-based products and services (list entries))"
+  },
+  {
+   "name": "Bitium",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Bitium (Wikipedia page: SAML-based products and services (list entries))"
+  },
+  {
+   "name": "SiteMinder",
+   "aliases": [
+    "CA Single Sign-On",
+    "CA SiteMinder"
+   ],
+   "judge": "heisenbug",
+   "evidence": "CA Single Sign-On (Wikipedia page: SAML-based products and services (list entries))"
+  },
+  {
+   "name": "Apereo CAS",
+   "aliases": [
+    "CAS",
+    "Central Authentication Service",
+    "Central Authentication Server"
+   ],
+   "judge": "leak",
+   "evidence": "Central Authentication Server (CAS) (Wikipedia page: SAML-based products and services (list entries))"
+  },
+  {
+   "name": "Centrify DirectControl",
+   "aliases": [
+    "Centrify",
+    "DirectControl"
+   ],
+   "judge": "race",
+   "evidence": "Centrify DirectControl (Wikipedia page: SAML-based products and services (list entries))"
+  },
+  {
+   "name": "Ceptor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ceptor (Wikipedia page: SAML-based products and services (list entries))"
+  },
+  {
+   "name": "cidaas",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "cidaas (Wikipedia page: SAML-based products and services (list entries))"
+  },
+  {
+   "name": "Cloud Identity Manager",
+   "aliases": [
+    "McAfee Cloud Identity Manager"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Cloud Identity Manager (Wikipedia page: SAML-based products and services (list entries))"
+  },
+  {
+   "name": "Cloud Federation Service",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Cloud Federation Service (Wikipedia page: SAML-based products and services (list entries))"
+  },
+  {
+   "name": "Cloudseal",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Cloudseal (Wikipedia page: SAML-based products and services (list entries))"
+  },
+  {
+   "name": "Amazon Cognito",
+   "aliases": [
+    "Cognito",
+    "AWS Cognito"
+   ],
+   "judge": "npe",
+   "evidence": "Cognito (Wikipedia page: SAML-based products and services (list entries))"
+  },
+  {
+   "name": "Comfact IDP",
+   "aliases": [
+    "Comfact"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Comfact IDP (Wikipedia page: SAML-based products and services (list entries))"
+  },
+  {
+   "name": "Signicat",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Signicat (Wikipedia page: SAML-based products and services (list entries))"
+  },
+  {
+   "name": "Corto",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Corto https://sites.google.com/site/cortopages/ | Corto project home (Wikipedia page: SAML-based products and services (list entries))"
+  },
+  {
+   "name": "DACS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DACS (Wikipedia page: SAML-based products and services (list entries))"
+  },
+  {
+   "name": "DirX Access",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DirX Access (Wikipedia page: SAML-based products and services (list entries))"
+  },
+  {
+   "name": "DualShield",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DualShield (Wikipedia page: SAML-based products and services (list entries))"
+  },
+  {
+   "name": "Elastic SSO",
+   "aliases": [
+    "Elastic SSO Team",
+    "Elastic SSO Enterprise",
+    "9STAR"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Elastic SSO Team (Wikipedia page: SAML-based products and services (list entries))"
+  },
+  {
+   "name": "ESOE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ESOE (Wikipedia page: SAML-based products and services (list entries))"
+  },
+  {
+   "name": "Microsoft Entra ID",
+   "aliases": [
+    "Entra ID",
+    "Azure Active Directory",
+    "Azure AD",
+    "Entra"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Entra ID (formerly known as Azure Active Directory) (Wikipedia page: SAML-based products and services (list entries))"
+  },
+  {
+   "name": "Entrust GetAccess",
+   "aliases": [
+    "GetAccess"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Entrust GetAccess (Wikipedia page: SAML-based products and services (list entries))"
+  },
+  {
+   "name": "Entrust IdentityGuard",
+   "aliases": [
+    "IdentityGuard"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Entrust IdentityGuard (Wikipedia page: SAML-based products and services (list entries))"
+  },
+  {
+   "name": "EmpowerID",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "EmpowerID (Wikipedia page: SAML-based products and services (list entries))"
+  },
+  {
+   "name": "Evidian Web Access Manager",
+   "aliases": [
+    "Evidian"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Evidian Web Access Manager (Wikipedia page: SAML-based products and services (list entries))"
+  },
+  {
+   "name": "Fluig Identity",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Fluig Identity (Wikipedia page: SAML-based products and services (list entries))"
+  },
+  {
+   "name": "Fugen Cloud ID Broker",
+   "aliases": [
+    "Cloud ID Broker"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Fugen Cloud ID Broker (Wikipedia page: SAML-based products and services (list entries))"
+  },
+  {
+   "name": "FusionAuth",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "FusionAuth (Wikipedia page: SAML-based products and services (list entries))"
+  },
+  {
+   "name": "GlobalSign SSO",
+   "aliases": [
+    "GlobalSign"
+   ],
+   "judge": "heisenbug",
+   "evidence": "GlobalSign | GlobalSign SSO (Wikipedia page: SAML-based products and services (list entries))"
+  },
+  {
+   "name": "Gluu Server",
+   "aliases": [
+    "Gluu"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Gluu Server (Wikipedia page: SAML-based products and services (list entries))"
+  },
+  {
+   "name": "Hitachi ID Identity and Access Management Suite",
+   "aliases": [
+    "Hitachi ID"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Hitachi ID Identity and Access Management Suite (Wikipedia page: SAML-based products and services (list entries))"
+  },
+  {
+   "name": "VMware Identity Manager",
+   "aliases": [
+    "Horizon App Manager",
+    "Workspace ONE Access"
+   ],
+   "judge": "race",
+   "evidence": "Horizon App Manager (Wikipedia page: SAML-based products and services (list entries))"
+  },
+  {
+   "name": "HP IceWall SSO",
+   "aliases": [
+    "IceWall SSO",
+    "IceWall"
+   ],
+   "judge": "heisenbug",
+   "evidence": "HP IceWall SSO (Wikipedia page: SAML-based products and services (list entries))"
+  },
+  {
+   "name": "ILANTUS Sign On Express",
+   "aliases": [
+    "Sign On Express",
+    "ILANTUS"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ILANTUS Sign On Express (Wikipedia page: SAML-based products and services (list entries))"
+  },
+  {
+   "name": "Intel Cloud SSO",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Intel Cloud SSO (Wikipedia page: SAML-based products and services (list entries))"
+  },
+  {
+   "name": "Ilex Sign&go",
+   "aliases": [
+    "Sign&go"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Ilex Sign&go (Wikipedia page: SAML-based products and services (list entries))"
+  },
+  {
+   "name": "iSAML",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "iSAML (Wikipedia page: SAML-based products and services (list entries))"
+  },
+  {
+   "name": "iWelcome",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "iWelcome (Wikipedia page: SAML-based products and services (list entries))"
+  },
+  {
+   "name": "JOSSO",
+   "aliases": [
+    "Java Open Single Sign-On"
+   ],
+   "judge": "heisenbug",
+   "evidence": "JOSSO (Community Ed.) (Wikipedia page: SAML-based products and services (list entries))"
+  },
+  {
+   "name": "LemonLDAP::NG",
+   "aliases": [
+    "LemonLDAP"
+   ],
+   "judge": "heisenbug",
+   "evidence": "LemonLDAP::NG (Wikipedia page: SAML-based products and services (list entries))"
+  },
+  {
+   "name": "LoginRadius",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "LoginRadius (Wikipedia page: SAML-based products and services (list entries))"
+  },
+  {
+   "name": "OneGate",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "OneGate (Wikipedia page: SAML-based products and services (list entries))"
+  },
+  {
+   "name": "OneLogin",
+   "aliases": [
+    "OneLogin SSO"
+   ],
+   "judge": "leak",
+   "evidence": "OneLogin (Wikipedia page: SAML-based products and services (list entries))"
+  },
+  {
+   "name": "OpenAthens",
+   "aliases": [
+    "OpenAthens LA",
+    "OpenAthens SP"
+   ],
+   "judge": "race",
+   "evidence": "OpenAthens LA (Wikipedia page: SAML-based products and services (list entries))"
+  },
+  {
+   "name": "Open Select",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Open Select (Wikipedia page: SAML-based products and services (list entries))"
+  },
+  {
+   "name": "Optimal IdM VIS Federation Services",
+   "aliases": [
+    "Optimal IdM",
+    "VIS Federation Services"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Optimal IdM VIS Federation Services (Wikipedia page: SAML-based products and services (list entries))"
+  },
+  {
+   "name": "Oracle Identity Federation",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Oracle Identity Federation 11g (Wikipedia page: SAML-based products and services (list entries))"
+  },
+  {
+   "name": "Plurilock AI",
+   "aliases": [
+    "Plurilock"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Plurilock AI (Wikipedia page: SAML-based products and services (list entries))"
+  },
+  {
+   "name": "PortalGuard",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PortalGuard (Wikipedia page: SAML-based products and services (list entries))"
+  },
+  {
+   "name": "RSA Federated Identity Manager",
+   "aliases": [
+    "RSA Federated Identity"
+   ],
+   "judge": "heisenbug",
+   "evidence": "RSA Federated Identity (Wikipedia page: SAML-based products and services (list entries))"
+  },
+  {
+   "name": "SAASPASS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SAASPASS (Wikipedia page: SAML-based products and services (list entries))"
+  },
+  {
+   "name": "Safewhere Identify",
+   "aliases": [
+    "Safewhere"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Safewhere*Identify (Wikipedia page: SAML-based products and services (list entries))"
+  },
+  {
+   "name": "SailPoint",
+   "aliases": [
+    "SailPoint IdentityNow",
+    "IdentityNow"
+   ],
+   "judge": "race",
+   "evidence": "SailPoint IdentityNow (Wikipedia page: SAML-based products and services (list entries))"
+  },
+  {
+   "name": "SATOSA",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SATOSA (Wikipedia page: SAML-based products and services (list entries))"
+  },
+  {
+   "name": "SecureAuth",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SecureAuth (Wikipedia page: SAML-based products and services (list entries))"
+  },
+  {
+   "name": "SecureSSO",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SecureSSO (Wikipedia page: SAML-based products and services (list entries))"
+  },
+  {
+   "name": "Shibboleth",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Shibboleth (Wikipedia page: SAML-based products and services (list entries))"
+  },
+  {
+   "name": "SimpleSAMLphp",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "SimpleSAMLphp (Wikipedia page: SAML-based products and services (list entries))"
+  },
+  {
+   "name": "Smartsignin",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Smartsignin (Wikipedia page: SAML-based products and services (list entries))"
+  },
+  {
+   "name": "SSO EasyConnect",
+   "aliases": [
+    "EasyConnect"
+   ],
+   "judge": "heisenbug",
+   "evidence": "SSO EasyConnect (Wikipedia page: SAML-based products and services (list entries))"
+  },
+  {
+   "name": "SSOGEN",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SSOGEN (Wikipedia page: SAML-based products and services (list entries))"
+  },
+  {
+   "name": "Symlabs Federated Identity Suite",
+   "aliases": [
+    "Symlabs"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Symlabs Federated Identity Suite (Wikipedia page: SAML-based products and services (list entries))"
+  },
+  {
+   "name": "Symplified",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Symplified (Wikipedia page: SAML-based products and services (list entries))"
+  },
+  {
+   "name": "Tivoli Federated Identity Manager",
+   "aliases": [
+    "IBM Tivoli Federated Identity Manager"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Tivoli Federated Identity Manager (Wikipedia page: SAML-based products and services (list entries))"
+  },
+  {
+   "name": "TrustBind",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "TrustBind (Wikipedia page: SAML-based products and services (list entries))"
+  },
+  {
+   "name": "TrustBuilder",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "TrustBuilder (Wikipedia page: SAML-based products and services (list entries))"
+  },
+  {
+   "name": "Trustelem",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Trustelem (Wikipedia page: SAML-based products and services (list entries))"
+  },
+  {
+   "name": "USP Secure Entry Server",
+   "aliases": [
+    "Secure Entry Server"
+   ],
+   "judge": "heisenbug",
+   "evidence": "USP Secure Entry Server (Wikipedia page: SAML-based products and services (list entries))"
+  },
+  {
+   "name": "Zitadel",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ZITADEL (Wikipedia page: SAML-based products and services (list entries))"
+  },
+  {
+   "name": "Australian Access Federation",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Australian Access Federation (Wikipedia page: SAML-based products and services (list entries))"
+  },
+  {
+   "name": "OpenConext",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "OpenConext (Wikipedia page: SAML-based products and services (list entries))"
+  },
+  {
+   "name": "Arcot A-OK",
+   "aliases": [
+    "Acrot A-OK"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Acrot A-OK (Wikipedia page: SAML-based products and services (list entries))"
+  },
+  {
+   "name": "eduTEAMs",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "eduTEAMs (Wikipedia page: SAML-based products and services (list entries))"
+  },
+  {
+   "name": "Feide",
+   "aliases": [
+    "Feide OpenIdP"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Feide OpenIdP (Wikipedia page: SAML-based products and services (list entries))"
+  },
+  {
+   "name": "samlidp.io",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "samlidp.io (Wikipedia page: SAML-based products and services (list entries))"
+  },
+  {
+   "name": "SSOCircle",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SSOCircle (Wikipedia page: SAML-based products and services (list entries))"
+  },
+  {
+   "name": "UnitedID",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "UnitedID (Wikipedia page: SAML-based products and services (list entries))"
+  },
+  {
+   "name": "Verizon Web Access Management",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Verizon Web Access Management (Wikipedia page: SAML-based products and services (list entries))"
+  }
+ ],
+ "womm_candidates": [
+  "Keycloak",
+  "Shibboleth",
+  "FreeIPA"
+ ],
+ "bitflip_candidates": [
+  "LemonLDAP::NG",
+  "SATOSA",
+  "SSOCircle"
+ ]
+}

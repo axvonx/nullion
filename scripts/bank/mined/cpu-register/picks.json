@@ -1,0 +1,35 @@
+{
+ "womm_candidates": [
+  "CR3",
+  "link register",
+  "zero register",
+  "instruction register",
+  "time-stamp counter",
+  "Time Stamp Counter",
+  "program counter",
+  "XMM0"
+ ],
+ "bitflip_candidates": [
+  "memory refresh register",
+  "MXCSR",
+  "test register",
+  "refresh register",
+  "shadow register",
+  "graphics status register",
+  "seed CSR",
+  "HI/LO register",
+  "mscratch",
+  "window invalid mask",
+  "Y register",
+  "CANSAVE",
+  "ZA register",
+  "shadow stack pointer",
+  "count register",
+  "access register",
+  "platform register",
+  "argument pointer",
+  "capability register",
+  "tile register",
+  "Z register"
+ ]
+}

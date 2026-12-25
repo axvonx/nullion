@@ -1,0 +1,177 @@
+[
+ {
+  "name": "Active Directory",
+  "aliases": [
+   "AD",
+   "Microsoft Active Directory",
+   "AD DS",
+   "Active Directory Domain Services"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "OpenLDAP",
+  "aliases": [
+   "Open LDAP",
+   "slapd"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Okta",
+  "aliases": [
+   "Okta Identity Cloud",
+   "Okta Workforce Identity"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Microsoft Entra ID",
+  "aliases": [
+   "Entra ID",
+   "Entra",
+   "Azure AD",
+   "Azure Active Directory",
+   "Microsoft Entra"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Ping Identity",
+  "aliases": [
+   "Ping",
+   "PingOne",
+   "PingID"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "OneLogin",
+  "aliases": [
+   "One Login"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Keycloak",
+  "aliases": [
+   "Key Cloak",
+   "Red Hat SSO",
+   "RH-SSO"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Shibboleth",
+  "aliases": [
+   "Shibboleth IdP",
+   "Shibboleth Identity Provider"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "AD FS",
+  "aliases": [
+   "ADFS",
+   "Active Directory Federation Services"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "JumpCloud",
+  "aliases": [
+   "Jump Cloud"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Auth0",
+  "aliases": [
+   "Auth 0",
+   "Okta Customer Identity Cloud"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Firebase Auth",
+  "aliases": [
+   "Firebase Authentication",
+   "Firebase"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Amazon Cognito",
+  "aliases": [
+   "AWS Cognito",
+   "Cognito"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Clerk",
+  "aliases": [
+   "Clerk.dev",
+   "Clerk.com"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Supabase Auth",
+  "aliases": [
+   "Supabase",
+   "GoTrue"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "AWS IAM",
+  "aliases": [
+   "IAM",
+   "AWS Identity and Access Management",
+   "Amazon IAM",
+   "Identity and Access Management"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Google Sign-In",
+  "aliases": [
+   "Sign in with Google",
+   "Google Account",
+   "Google",
+   "Google Identity",
+   "Google login"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Microsoft account",
+  "aliases": [
+   "Microsoft Account",
+   "MSA",
+   "Live ID",
+   "Windows Live ID",
+   "Outlook account"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Sign in with Apple",
+  "aliases": [
+   "Apple ID",
+   "Apple Account",
+   "Apple Sign In",
+   "Sign in with Apple ID"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Duo",
+  "aliases": [
+   "Duo Security",
+   "Cisco Duo"
+  ],
+  "tier": "npe"
+ }
+]

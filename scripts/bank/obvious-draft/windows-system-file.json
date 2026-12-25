@@ -1,0 +1,330 @@
+[
+ {
+  "name": "explorer.exe",
+  "aliases": [
+   "explorer",
+   "windows explorer",
+   "file explorer"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "cmd.exe",
+  "aliases": [
+   "cmd",
+   "command prompt"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "notepad.exe",
+  "aliases": [
+   "notepad"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "svchost.exe",
+  "aliases": [
+   "svchost",
+   "service host"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "taskmgr.exe",
+  "aliases": [
+   "taskmgr",
+   "task manager exe"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "regedit.exe",
+  "aliases": [
+   "regedit",
+   "registry editor"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "lsass.exe",
+  "aliases": [
+   "lsass"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "calc.exe",
+  "aliases": [
+   "calc",
+   "calculator exe"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "mspaint.exe",
+  "aliases": [
+   "mspaint",
+   "paint exe"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "winlogon.exe",
+  "aliases": [
+   "winlogon"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "csrss.exe",
+  "aliases": [
+   "csrss"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "powershell.exe",
+  "aliases": [
+   "powershell"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "dxdiag.exe",
+  "aliases": [
+   "dxdiag"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "kernel32.dll",
+  "aliases": [
+   "kernel32"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "ntoskrnl.exe",
+  "aliases": [
+   "ntoskrnl",
+   "ntkrnlpa.exe",
+   "kernel image"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "user32.dll",
+  "aliases": [
+   "user32"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "hal.dll",
+  "aliases": [
+   "hal"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "gdi32.dll",
+  "aliases": [
+   "gdi32"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "bootmgr",
+  "aliases": [
+   "boot manager",
+   "windows boot manager"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "NTLDR",
+  "aliases": [
+   "nt loader"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "IO.SYS",
+  "aliases": [
+   "io sys"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "MSDOS.SYS",
+  "aliases": [
+   "msdos sys"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "boot.ini",
+  "aliases": [
+   "boot ini"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "COMMAND.COM",
+  "aliases": [
+   "command com",
+   "command.com"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "CONFIG.SYS",
+  "aliases": [
+   "config sys"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "AUTOEXEC.BAT",
+  "aliases": [
+   "autoexec",
+   "autoexec bat"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "FORMAT.COM",
+  "aliases": [
+   "format com"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "CHKDSK.EXE",
+  "aliases": [
+   "chkdsk"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "hosts",
+  "aliases": [
+   "hosts file",
+   "etc hosts"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "win.ini",
+  "aliases": [
+   "win ini"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "system.ini",
+  "aliases": [
+   "system ini"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "pagefile.sys",
+  "aliases": [
+   "pagefile",
+   "page file"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "hiberfil.sys",
+  "aliases": [
+   "hiberfil",
+   "hibernation file"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Thumbs.db",
+  "aliases": [
+   "thumbs",
+   "thumbs db"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "desktop.ini",
+  "aliases": [
+   "desktop ini"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "System32",
+  "aliases": [
+   "system 32",
+   "windows system32"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Windows",
+  "aliases": [
+   "c:\\windows",
+   "windows folder"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Program Files",
+  "aliases": [
+   "program files folder"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "SysWOW64",
+  "aliases": [
+   "syswow64"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "AppData",
+  "aliases": [
+   "app data"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Program Files (x86)",
+  "aliases": [
+   "program files x86"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Users",
+  "aliases": [
+   "users folder"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Temp",
+  "aliases": [
+   "temp folder",
+   "windows temp"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Desktop",
+  "aliases": [
+   "desktop folder"
+  ],
+  "tier": "npe"
+ }
+]

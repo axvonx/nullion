@@ -1,0 +1,102 @@
+{
+ ".jav": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Java source extension per linguist registry; obscure, source file kind."
+ },
+ ".rnh": {
+  "member": true,
+  "tier_ok": true,
+  "why": "RUNOFF/Roff-type source extension in linguist; obscure source file."
+ },
+ ".wsgi": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Python WSGI script/application file; script kind, specialist."
+ },
+ ".bi": {
+  "member": true,
+  "tier_ok": true,
+  "why": "FreeBASIC include source file extension in linguist; obscure."
+ },
+ ".tps": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real extension (TopSpeed/Clarion source, Thomas-Pro scripts); listed in linguist as a language source extension."
+ },
+ ".vssettings": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Visual Studio settings configuration file; deep."
+ },
+ ".mysql": {
+  "member": true,
+  "tier_ok": true,
+  "why": "MySQL SQL script extension in linguist; source/script file."
+ },
+ ".sas": {
+  "member": true,
+  "tier_ok": true,
+  "why": "SAS program source file extension; specialist."
+ },
+ ".sbatch": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Slurm batch job script extension; obscure script."
+ },
+ ".dfm": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Delphi form file; source/resource definition, deep."
+ },
+ ".run": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real extension: .run self-extracting Linux installers (makeself) and AMPL scripts; installer kind."
+ },
+ ".bs": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Bikeshed/BrightScript source extension in linguist, Wikipedia article exists."
+ },
+ ".sqlrpgle": {
+  "member": true,
+  "tier_ok": true,
+  "why": "IBM i RPG ILE with embedded SQL source; very deep."
+ },
+ ".lvlib": {
+  "member": true,
+  "tier_ok": true,
+  "why": "LabVIEW library file; library kind, deep."
+ },
+ ".cabal": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Haskell Cabal package config file; configuration kind."
+ },
+ ".shen": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Shen language source extension; obscure."
+ },
+ ".slurm": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Slurm job script extension; obscure script."
+ },
+ ".peggy": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Peggy parser grammar source file; obscure."
+ },
+ ".yul": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Yul intermediate language source for Solidity; obscure."
+ },
+ ".vhf": {
+  "member": true,
+  "tier_ok": true,
+  "why": "VHDL source file variant; obscure."
+ }
+}

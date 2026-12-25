@@ -1,0 +1,204 @@
+{
+ "macos-command": [
+  {
+   "name": "zlog",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Apple source; shipping status unsure",
+   "n": [
+    1
+   ]
+  },
+  {
+   "name": "afconvert",
+   "aliases": [],
+   "judge": "race",
+   "why": "macOS audio converter",
+   "n": [
+    2
+   ]
+  },
+  {
+   "name": "ioreg",
+   "aliases": [],
+   "judge": "race",
+   "why": "Apple I/O Registry viewer",
+   "n": [
+    3
+   ]
+  },
+  {
+   "name": "dscl",
+   "aliases": [],
+   "judge": "race",
+   "why": "Apple Directory Service CLI",
+   "n": [
+    4
+   ]
+  },
+  {
+   "name": "sysadminctl",
+   "aliases": [],
+   "judge": "race",
+   "why": "macOS user administration tool",
+   "n": [
+    5
+   ]
+  },
+  {
+   "name": "dns-sd",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Apple DNS service discovery tool",
+   "n": [
+    6
+   ]
+  },
+  {
+   "name": "wdutil",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "macOS wireless diagnostics CLI",
+   "n": [
+    7
+   ]
+  },
+  {
+   "name": "profiles",
+   "aliases": [],
+   "judge": "race",
+   "why": "macOS configuration profiles tool",
+   "n": [
+    8
+   ]
+  },
+  {
+   "name": "pkgbuild",
+   "aliases": [],
+   "judge": "race",
+   "why": "Apple component package builder",
+   "n": [
+    9
+   ]
+  },
+  {
+   "name": "productbuild",
+   "aliases": [],
+   "judge": "race",
+   "why": "Apple product archive builder",
+   "n": [
+    10
+   ]
+  },
+  {
+   "name": "lsbom",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Lists macOS bill of materials",
+   "n": [
+    11
+   ]
+  },
+  {
+   "name": "kextload",
+   "aliases": [],
+   "judge": "race",
+   "why": "Apple kernel extension loader",
+   "n": [
+    12
+   ]
+  },
+  {
+   "name": "systemextensionsctl",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "macOS system extension control",
+   "n": [
+    13
+   ]
+  },
+  {
+   "name": "otool",
+   "aliases": [],
+   "judge": "race",
+   "why": "Apple Mach-O inspection tool",
+   "n": [
+    14
+   ]
+  },
+  {
+   "name": "install_name_tool",
+   "aliases": [],
+   "judge": "race",
+   "why": "Edits Mach-O install names",
+   "n": [
+    15
+   ]
+  },
+  {
+   "name": "lldb",
+   "aliases": [],
+   "judge": "npe",
+   "why": "Scope rules it In",
+   "n": [
+    16
+   ]
+  },
+  {
+   "name": "sample",
+   "aliases": [],
+   "judge": "race",
+   "why": "macOS process sampling tool",
+   "n": [
+    17
+   ]
+  },
+  {
+   "name": "vmmap",
+   "aliases": [],
+   "judge": "race",
+   "why": "macOS virtual memory mapper",
+   "n": [
+    18
+   ]
+  },
+  {
+   "name": "srm",
+   "aliases": [],
+   "judge": "race",
+   "why": "Removed secure delete; scope In",
+   "n": [
+    19
+   ]
+  },
+  {
+   "name": "systemkeychain",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Deprecated Apple keychain tool",
+   "n": [
+    20
+   ]
+  },
+  {
+   "name": "xctrace",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Instruments CLI; scope In",
+   "n": [
+    21
+   ]
+  },
+  {
+   "name": "ltop",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Apple source; shipping status unsure",
+   "n": [
+    22
+   ]
+  }
+ ]
+}

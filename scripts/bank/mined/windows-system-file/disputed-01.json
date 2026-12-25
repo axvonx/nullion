@@ -1,0 +1,549 @@
+[
+ {
+  "n": 1,
+  "name": "ntbackup.exe",
+  "a": {
+   "name": "ntbackup.exe",
+   "aliases": [
+    "ntbackup"
+   ],
+   "judge": "race",
+   "evidence": "NTBackup (Wikipedia Category:Windows components (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 2,
+  "name": "ngen.exe",
+  "a": {
+   "name": "ngen.exe",
+   "aliases": [
+    "ngen"
+   ],
+   "judge": "race",
+   "evidence": ".exe (Wikipedia Category:DOS files (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 3,
+  "name": "perfmon.exe",
+  "a": {
+   "name": "perfmon.exe",
+   "aliases": [
+    "perfmon",
+    "perfmon.msc"
+   ],
+   "judge": "leak",
+   "evidence": ".exe (Wikipedia Category:DOS files (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 4,
+  "name": "progman.exe",
+  "a": {
+   "name": "progman.exe",
+   "aliases": [
+    "progman"
+   ],
+   "judge": "race",
+   "evidence": ".exe (Wikipedia Category:DOS files (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 5,
+  "name": "quickassist.exe",
+  "a": {
+   "name": "quickassist.exe",
+   "aliases": [
+    "quickassist"
+   ],
+   "judge": "heisenbug",
+   "evidence": ".exe (Wikipedia Category:DOS files (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 6,
+  "name": "quikview.exe",
+  "a": {
+   "name": "quikview.exe",
+   "aliases": [
+    "quikview"
+   ],
+   "judge": "heisenbug",
+   "evidence": ".exe (Wikipedia Category:DOS files (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 7,
+  "name": "resmon.exe",
+  "a": {
+   "name": "resmon.exe",
+   "aliases": [
+    "resmon"
+   ],
+   "judge": "race",
+   "evidence": ".exe (Wikipedia Category:DOS files (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 8,
+  "name": "scp.exe",
+  "a": {
+   "name": "scp.exe",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".exe (Wikipedia Category:DOS files (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 9,
+  "name": "sftp.exe",
+  "a": {
+   "name": "sftp.exe",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".exe (Wikipedia Category:DOS files (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 10,
+  "name": "services.exe",
+  "a": {
+   "name": "services.exe",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": ".exe (Wikipedia Category:DOS files (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 11,
+  "name": "SnippingTool.exe",
+  "a": {
+   "name": "SnippingTool.exe",
+   "aliases": [
+    "SnippingTool"
+   ],
+   "judge": "leak",
+   "evidence": "Snipping Tool (Wikipedia Category:Windows components (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 12,
+  "name": "sndrec32.exe",
+  "a": {
+   "name": "sndrec32.exe",
+   "aliases": [
+    "sndrec32"
+   ],
+   "judge": "race",
+   "evidence": ".exe (Wikipedia Category:DOS files (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 13,
+  "name": "StikyNot.exe",
+  "a": {
+   "name": "StikyNot.exe",
+   "aliases": [
+    "StikyNot"
+   ],
+   "judge": "heisenbug",
+   "evidence": ".exe (Wikipedia Category:DOS files (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 14,
+  "name": "sfc.exe",
+  "a": {
+   "name": "sfc.exe",
+   "aliases": [
+    "sfc"
+   ],
+   "judge": "leak",
+   "evidence": ".exe (Wikipedia Category:DOS files (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 15,
+  "name": "msinfo32.exe",
+  "a": {
+   "name": "msinfo32.exe",
+   "aliases": [
+    "msinfo32"
+   ],
+   "judge": "race",
+   "evidence": ".exe (Wikipedia Category:DOS files (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 16,
+  "name": "rstrui.exe",
+  "a": {
+   "name": "rstrui.exe",
+   "aliases": [
+    "rstrui"
+   ],
+   "judge": "race",
+   "evidence": ".exe (Wikipedia Category:DOS files (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 17,
+  "name": "taskmgr.exe",
+  "a": {
+   "name": "taskmgr.exe",
+   "aliases": [
+    "taskmgr"
+   ],
+   "judge": "npe",
+   "evidence": ".exe (Wikipedia Category:DOS files (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 18,
+  "name": "tracert.exe",
+  "a": {
+   "name": "tracert.exe",
+   "aliases": [
+    "tracert"
+   ],
+   "judge": "leak",
+   "evidence": ".exe (Wikipedia Category:DOS files (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 19,
+  "name": "calc.exe",
+  "a": {
+   "name": "calc.exe",
+   "aliases": [
+    "calc"
+   ],
+   "judge": "npe",
+   "evidence": ".exe (Wikipedia Category:DOS files (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 20,
+  "name": "WFS.exe",
+  "a": {
+   "name": "WFS.exe",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".exe (Wikipedia Category:DOS files (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 21,
+  "name": "WINFILE.EXE",
+  "a": {
+   "name": "WINFILE.EXE",
+   "aliases": [
+    "winfile"
+   ],
+   "judge": "race",
+   "evidence": ".exe (Wikipedia Category:DOS files (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 22,
+  "name": "wscript.exe",
+  "a": {
+   "name": "wscript.exe",
+   "aliases": [
+    "wscript"
+   ],
+   "judge": "leak",
+   "evidence": ".exe (Wikipedia Category:DOS files (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 23,
+  "name": "mblctr.exe",
+  "a": {
+   "name": "mblctr.exe",
+   "aliases": [
+    "mblctr"
+   ],
+   "judge": "heisenbug",
+   "evidence": ".exe (Wikipedia Category:DOS files (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 24,
+  "name": "winsat.exe",
+  "a": {
+   "name": "winsat.exe",
+   "aliases": [
+    "winsat"
+   ],
+   "judge": "heisenbug",
+   "evidence": ".exe (Wikipedia Category:DOS files (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 25,
+  "name": "bootmgr",
+  "a": {
+   "name": "bootmgr",
+   "aliases": [
+    "bootmgr.exe"
+   ],
+   "judge": "leak",
+   "evidence": ".exe (Wikipedia Category:DOS files (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 26,
+  "name": "regedit.exe",
+  "a": {
+   "name": "regedit.exe",
+   "aliases": [
+    "regedit"
+   ],
+   "judge": "npe",
+   "evidence": ".exe (Wikipedia Category:DOS files (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 27,
+  "name": "psr.exe",
+  "a": {
+   "name": "psr.exe",
+   "aliases": [
+    "psr"
+   ],
+   "judge": "heisenbug",
+   "evidence": ".exe (Wikipedia Category:DOS files (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 28,
+  "name": "eudcedit.exe",
+  "a": {
+   "name": "eudcedit.exe",
+   "aliases": [
+    "eudcedit"
+   ],
+   "judge": "heisenbug",
+   "evidence": ".exe (Wikipedia Category:DOS files (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 29,
+  "name": "mstsc.exe",
+  "a": {
+   "name": "mstsc.exe",
+   "aliases": [
+    "mstsc"
+   ],
+   "judge": "leak",
+   "evidence": ".exe (Wikipedia Category:DOS files (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 30,
+  "name": "msra.exe",
+  "a": {
+   "name": "msra.exe",
+   "aliases": [
+    "msra"
+   ],
+   "judge": "heisenbug",
+   "evidence": ".exe (Wikipedia Category:DOS files (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 31,
+  "name": "smss.exe",
+  "a": {
+   "name": "smss.exe",
+   "aliases": [
+    "smss"
+   ],
+   "judge": "race",
+   "evidence": ".exe (Wikipedia Category:DOS files (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 32,
+  "name": "csrss.exe",
+  "a": {
+   "name": "csrss.exe",
+   "aliases": [
+    "csrss"
+   ],
+   "judge": "leak",
+   "evidence": ".exe (Wikipedia Category:DOS files (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 33,
+  "name": "dwm.exe",
+  "a": {
+   "name": "dwm.exe",
+   "aliases": [
+    "dwm"
+   ],
+   "judge": "leak",
+   "evidence": ".exe (Wikipedia Category:DOS files (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 34,
+  "name": "spoolsv.exe",
+  "a": {
+   "name": "spoolsv.exe",
+   "aliases": [
+    "spoolsv"
+   ],
+   "judge": "race",
+   "evidence": ".exe (Wikipedia Category:DOS files (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 35,
+  "name": "mshearts.exe",
+  "a": {
+   "name": "mshearts.exe",
+   "aliases": [
+    "mshearts"
+   ],
+   "judge": "race",
+   "evidence": ".exe (Wikipedia Category:DOS files (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 36,
+  "name": "winmine.exe",
+  "a": {
+   "name": "winmine.exe",
+   "aliases": [
+    "winmine"
+   ],
+   "judge": "leak",
+   "evidence": ".exe (Wikipedia Category:DOS files (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 37,
+  "name": "spider.exe",
+  "a": {
+   "name": "spider.exe",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".exe (Wikipedia Category:DOS files (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 38,
+  "name": "SELECT.EXE",
+  "a": {
+   "name": "SELECT.EXE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".exe (Wikipedia Category:DOS files (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 39,
+  "name": "System32",
+  "a": {
+   "name": "System32",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 40,
+  "name": "pagefile.sys",
+  "a": {
+   "name": "pagefile.sys",
+   "aliases": [
+    "pagefile"
+   ],
+   "judge": "npe",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ }
+]

@@ -1,0 +1,206 @@
+{
+ "smartphone-line": [
+  {
+   "name": "Motorola Cliq",
+   "aliases": [
+    "Cliq"
+   ],
+   "judge": "heisenbug",
+   "why": "Small Motorola Android family"
+  },
+  {
+   "name": "G'zOne",
+   "aliases": [
+    "Casio G'zOne"
+   ],
+   "judge": "heisenbug",
+   "why": "Casio rugged phone line"
+  },
+  {
+   "name": "HTC J",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Japan-market HTC series"
+  },
+  {
+   "name": "Honor X",
+   "aliases": [
+    "Honor X series"
+   ],
+   "judge": "race",
+   "why": "Real Honor series"
+  },
+  {
+   "name": "Huawei G",
+   "aliases": [
+    "Huawei G series",
+    "Ascend G"
+   ],
+   "judge": "heisenbug",
+   "why": "Real Huawei series"
+  },
+  {
+   "name": "Kyocera Honey Bee",
+   "aliases": [
+    "Honey Bee"
+   ],
+   "judge": "heisenbug",
+   "why": "Kyocera Japanese phone line"
+  },
+  {
+   "name": "LG Q",
+   "aliases": [
+    "LG Q series"
+   ],
+   "judge": "heisenbug",
+   "why": "Real LG series"
+  },
+  {
+   "name": "LG Vu",
+   "aliases": [
+    "LG Optimus Vu"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Possibly only an Optimus sub-series"
+  },
+  {
+   "name": "Micromax Ninja",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Micromax model family"
+  },
+  {
+   "name": "MyPhone Agua",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "MyPhone smartphone series"
+  },
+  {
+   "name": "Realme C",
+   "aliases": [
+    "Realme C series"
+   ],
+   "judge": "heisenbug",
+   "why": "Real Realme series"
+  },
+  {
+   "name": "Realme Narzo",
+   "aliases": [
+    "Narzo"
+   ],
+   "judge": "heisenbug",
+   "why": "Real Realme series"
+  },
+  {
+   "name": "Realme X",
+   "aliases": [
+    "Realme X series"
+   ],
+   "judge": "heisenbug",
+   "why": "Real Realme series"
+  },
+  {
+   "name": "Starmobile Up",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Obscure; series status unclear"
+  },
+  {
+   "name": "Dynapocket",
+   "aliases": [
+    "Toshiba Dynapocket"
+   ],
+   "judge": "heisenbug",
+   "why": "Toshiba phone brand line"
+  },
+  {
+   "name": "Wickedleak Wammy",
+   "aliases": [
+    "Wammy"
+   ],
+   "judge": "heisenbug",
+   "why": "Wickedleak smartphone series"
+  },
+  {
+   "name": "ZTE Grand",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Real ZTE series"
+  },
+  {
+   "name": "Photon",
+   "aliases": [
+    "Motorola Photon"
+   ],
+   "judge": "heisenbug",
+   "why": "Small Motorola smartphone family"
+  },
+  {
+   "name": "Dell Streak",
+   "aliases": [
+    "Streak"
+   ],
+   "judge": "race",
+   "why": "Dell smartphone line"
+  },
+  {
+   "name": "Dell Venue",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Dell line included phones"
+  },
+  {
+   "name": "Razr",
+   "aliases": [
+    "Motorola Razr",
+    "Droid Razr"
+   ],
+   "judge": "leak",
+   "why": "Smartphone Razr is In"
+  },
+  {
+   "name": "Honor",
+   "aliases": [
+    "Huawei Honor"
+   ],
+   "judge": "leak",
+   "confidence": "low",
+   "why": "Former Huawei line, now maker"
+  },
+  {
+   "name": "Nothing Phone",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Scope names it In"
+  },
+  {
+   "name": "Urbano",
+   "aliases": [
+    "Kyocera Urbano",
+    "au Urbano"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Mixed feature and smartphone line"
+  },
+  {
+   "name": "Honor View",
+   "aliases": [
+    "Honor V",
+    "Honor V series"
+   ],
+   "judge": "race",
+   "why": "Named Honor series"
+  },
+  {
+   "name": "Honor Play",
+   "aliases": [
+    "Honor Play series"
+   ],
+   "judge": "race",
+   "why": "Named Honor series"
+  }
+ ]
+}

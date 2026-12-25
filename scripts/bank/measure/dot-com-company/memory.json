@@ -1,0 +1,1365 @@
+{
+ "subkinds": [
+  {
+   "name": "online retail",
+   "answers": [
+    {
+     "name": "Amazon",
+     "aliases": [
+      "Amazon.com"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Pets.com",
+     "aliases": [
+      "Pets dot com",
+      "sock puppet company"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "eToys",
+     "aliases": [
+      "eToys.com",
+      "e-toys"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Boo.com",
+     "aliases": [
+      "Boo"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Buy.com",
+     "aliases": [
+      "Buy dot com"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Value America",
+     "aliases": [
+      "ValueAmerica"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Beenz",
+     "aliases": [
+      "Beenz.com"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Garden.com",
+     "aliases": [
+      "Garden dot com"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "MotherNature.com",
+     "aliases": [
+      "Mother Nature.com"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Cyberian Outpost",
+     "aliases": [
+      "Outpost.com"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Egghead.com",
+     "aliases": [
+      "Egghead Software",
+      "Egghead"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Fogdog",
+     "aliases": [
+      "Fogdog.com",
+      "Fogdog Sports"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Furniture.com",
+     "aliases": [
+      "Furniture dot com"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Living.com",
+     "aliases": [
+      "Living dot com"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Pop.com",
+     "aliases": [
+      "Pop dot com"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Bluefly",
+     "aliases": [
+      "Bluefly.com"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Drugstore.com",
+     "aliases": [
+      "Drugstore dot com"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "PlanetRx",
+     "aliases": [
+      "PlanetRx.com"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Chemdex",
+     "aliases": [
+      "Chemdex.com"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Cdnow",
+     "aliases": [
+      "CDNow",
+      "CDnow.com"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Onsale",
+     "aliases": [
+      "Onsale.com"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Beyond.com",
+     "aliases": [
+      "Beyond dot com"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Online retailers of the United States",
+     "why": "US web shops, many from the bubble"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Dot-com bubble",
+     "why": "direct bubble members"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Online retailers",
+     "why": "broad retailer category"
+    }
+   ]
+  },
+  {
+   "name": "delivery and grocery",
+   "answers": [
+    {
+     "name": "Webvan",
+     "aliases": [
+      "Webvan.com"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Kozmo.com",
+     "aliases": [
+      "Kozmo",
+      "Kozmo dot com"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "HomeGrocer",
+     "aliases": [
+      "HomeGrocer.com",
+      "Home Grocer"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "UrbanFetch",
+     "aliases": [
+      "Urban Fetch",
+      "Urbanfetch.com"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Peapod",
+     "aliases": [
+      "Peapod.com"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Streamline.com",
+     "aliases": [
+      "Streamline"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "ShopLink",
+     "aliases": [
+      "Shoplink.com"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Pink Dot",
+     "aliases": [
+      "PinkDot",
+      "Pink Dot.com"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Cybershop",
+     "aliases": [
+      "Cybershop.com"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Pizza.com",
+     "aliases": [
+      "Pizza dot com"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "NetGrocer",
+     "aliases": [
+      "NetGrocer.com",
+      "Net Grocer"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "EthnicGrocer",
+     "aliases": [
+      "EthnicGrocer.com",
+      "Ethnic Grocer"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Dot-com bubble",
+     "why": "includes delivery failures like Webvan"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Online retailers of the United States",
+     "why": "includes grocery/delivery sites"
+    }
+   ]
+  },
+  {
+   "name": "portals and search",
+   "answers": [
+    {
+     "name": "Yahoo",
+     "aliases": [
+      "Yahoo!",
+      "Yahoo Inc"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Google",
+     "aliases": [
+      "Google Inc",
+      "Alphabet"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "AOL",
+     "aliases": [
+      "America Online",
+      "America Online Inc"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Excite",
+     "aliases": [
+      "Excite.com",
+      "Excite@Home",
+      "Excite At Home"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Lycos",
+     "aliases": [
+      "Lycos Inc"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Ask Jeeves",
+     "aliases": [
+      "Ask.com",
+      "AskJeeves",
+      "Jeeves"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Infoseek",
+     "aliases": [
+      "Infoseek Corp",
+      "Go.com"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "AltaVista",
+     "aliases": [
+      "Alta Vista",
+      "Altavista.com"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Netscape",
+     "aliases": [
+      "Netscape Communications",
+      "Netscape Communications Corporation"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "HotBot",
+     "aliases": [
+      "Hot Bot",
+      "HotBot.com"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "GoTo.com",
+     "aliases": [
+      "GoTo",
+      "Overture",
+      "Overture Services"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "LookSmart",
+     "aliases": [
+      "Looksmart Ltd",
+      "Look Smart"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Inktomi",
+     "aliases": [
+      "Inktomi Corp"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "MetaCrawler",
+     "aliases": [
+      "Meta Crawler"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Dogpile",
+     "aliases": [
+      "Dogpile.com"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Northern Light",
+     "aliases": [
+      "NorthernLight",
+      "Northern Light Technology"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "About.com",
+     "aliases": [
+      "About dot com",
+      "The Mining Company"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Snap.com",
+     "aliases": [
+      "Snap",
+      "NBCi"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Go2Net",
+     "aliases": [
+      "Go2Net Inc"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "WebCrawler",
+     "aliases": [
+      "Web Crawler"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "MSN",
+     "aliases": [
+      "Microsoft Network"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "iWon",
+     "aliases": [
+      "iWon.com"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Baidu",
+     "aliases": [
+      "Baidu Inc"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Web portals",
+     "why": "portal companies"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Internet search engines",
+     "why": "search engine companies"
+    },
+    {
+     "kind": "wikilist",
+     "ref": "List of search engines",
+     "why": "enumerates search engines"
+    }
+   ]
+  },
+  {
+   "name": "community and hosting",
+   "answers": [
+    {
+     "name": "GeoCities",
+     "aliases": [
+      "Geocities",
+      "Geo Cities"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "theGlobe.com",
+     "aliases": [
+      "theglobe",
+      "The Globe",
+      "TheGlobe"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Tripod",
+     "aliases": [
+      "Tripod.com",
+      "Tripod Lycos"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Xoom",
+     "aliases": [
+      "Xoom.com"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Angelfire",
+     "aliases": [
+      "Angelfire.com"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Classmates.com",
+     "aliases": [
+      "Classmates",
+      "Classmates Online"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "SixDegrees.com",
+     "aliases": [
+      "SixDegrees",
+      "Six Degrees"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "iVillage",
+     "aliases": [
+      "iVillage.com"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Excite@Home",
+     "aliases": [
+      "@Home",
+      "At Home Corporation",
+      "Excite At Home"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "EarthLink",
+     "aliases": [
+      "Earthlink",
+      "MindSpring"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Homestead",
+     "aliases": [
+      "Homestead.com"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "FortuneCity",
+     "aliases": [
+      "Fortune City"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Bolt.com",
+     "aliases": [
+      "Bolt",
+      "Bolt Media"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Talk City",
+     "aliases": [
+      "TalkCity"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Women.com",
+     "aliases": [
+      "Women dot com"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Juno Online",
+     "aliases": [
+      "Juno",
+      "Juno.com"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "NetZero",
+     "aliases": [
+      "Net Zero",
+      "NetZero.com"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Friends Reunited",
+     "aliases": [
+      "FriendsReunited"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Blue Mountain Arts",
+     "aliases": [
+      "Blue Mountain",
+      "bluemountain.com"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Rackspace",
+     "aliases": [
+      "Rackspace Hosting"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Exodus Communications",
+     "aliases": [
+      "Exodus"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Dot-com bubble",
+     "why": "bubble community sites"
+    },
+    {
+     "kind": "wikilist",
+     "ref": "List of social networking services",
+     "why": "early social sites"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Web hosting",
+     "why": "hosting providers"
+    }
+   ]
+  },
+  {
+   "name": "marketplaces and online services",
+   "answers": [
+    {
+     "name": "eBay",
+     "aliases": [
+      "Ebay",
+      "EBay Inc"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "PayPal",
+     "aliases": [
+      "Paypal",
+      "Confinity",
+      "X.com"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Priceline",
+     "aliases": [
+      "Priceline.com",
+      "Priceline dot com"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Flooz",
+     "aliases": [
+      "Flooz.com"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "VerticalNet",
+     "aliases": [
+      "Vertical Net"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "E*Trade",
+     "aliases": [
+      "ETrade",
+      "E-Trade",
+      "E Trade"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Expedia",
+     "aliases": [
+      "Expedia.com"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Travelocity",
+     "aliases": [
+      "Travelocity.com"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Ariba",
+     "aliases": [
+      "Ariba Inc"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "CarsDirect",
+     "aliases": [
+      "CarsDirect.com"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Autobytel",
+     "aliases": [
+      "Autobytel.com"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Monster.com",
+     "aliases": [
+      "Monster",
+      "TMP Worldwide"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "HotJobs",
+     "aliases": [
+      "HotJobs.com"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "CareerBuilder",
+     "aliases": [
+      "CareerBuilder.com"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "WebMD",
+     "aliases": [
+      "Healtheon",
+      "Healtheon/WebMD"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Commerce One",
+     "aliases": [
+      "CommerceOne"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "FreeMarkets",
+     "aliases": [
+      "FreeMarkets Inc"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Ventro",
+     "aliases": [
+      "Ventro Inc"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "NetBank",
+     "aliases": [
+      "Net.B@nk"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Lending Tree",
+     "aliases": [
+      "LendingTree",
+      "LendingTree.com"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Bidz",
+     "aliases": [
+      "Bidz.com"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "uBid",
+     "aliases": [
+      "uBid.com"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Half.com",
+     "aliases": [
+      "Half dot com"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Webvan Group",
+     "aliases": [
+      "Webvan Group Inc"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "govWorks",
+     "aliases": [
+      "govWorks.com",
+      "Gov Works"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Mortgage.com",
+     "aliases": [
+      "Mortgage dot com"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "NetSol Technologies",
+     "aliases": [
+      "NetSol"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Online payments",
+     "why": "payment companies"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Dot-com bubble",
+     "why": "bubble companies"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:1998 initial public offerings",
+     "why": "1998 IPO internet firms"
+    }
+   ]
+  },
+  {
+   "name": "media and entertainment",
+   "answers": [
+    {
+     "name": "Napster",
+     "aliases": [
+      "Napster Inc"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Broadcast.com",
+     "aliases": [
+      "AudioNet",
+      "Broadcast dot com"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "TheStreet.com",
+     "aliases": [
+      "TheStreet",
+      "The Street"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Salon",
+     "aliases": [
+      "Salon.com",
+      "Salon Media"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Pixelon",
+     "aliases": [
+      "Pixelon.com"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "MP3.com",
+     "aliases": [
+      "MP3 dot com",
+      "MP3com"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "RealNetworks",
+     "aliases": [
+      "Real Networks",
+      "RealAudio"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Kibu.com",
+     "aliases": [
+      "Kibu"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Digital Entertainment Network",
+     "aliases": [
+      "DEN",
+      "Digital Entertainment Network Inc"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "CNET",
+     "aliases": [
+      "CNET Networks",
+      "CNET.com"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Drudge Report",
+     "aliases": [
+      "Drudge"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Scour",
+     "aliases": [
+      "Scour.com",
+      "Scour Inc"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Atom Films",
+     "aliases": [
+      "AtomFilms",
+      "Atom Shockwave"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Icebox",
+     "aliases": [
+      "Icebox.com"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Pseudo Programs",
+     "aliases": [
+      "Pseudo.com",
+      "Pseudo"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Launch Media",
+     "aliases": [
+      "Launch.com",
+      "LAUNCH"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Emusic",
+     "aliases": [
+      "EMusic.com",
+      "EMusic"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "iFilm",
+     "aliases": [
+      "iFilm.com"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Shockwave.com",
+     "aliases": [
+      "Shockwave"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Quokka Sports",
+     "aliases": [
+      "Quokka"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Mp3.com Inc",
+     "aliases": [
+      "MP3.com Inc"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Motley Fool",
+     "aliases": [
+      "The Motley Fool",
+      "Fool.com"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "MarketWatch",
+     "aliases": [
+      "MarketWatch.com",
+      "CBS MarketWatch"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Slate",
+     "aliases": [
+      "Slate Magazine",
+      "Slate.com"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Gemstar",
+     "aliases": [
+      "Gemstar-TV Guide"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "theknot",
+     "aliases": [
+      "The Knot",
+      "TheKnot.com"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Dot-com bubble",
+     "why": "bubble companies incl. media"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:1996 initial public offerings",
+     "why": "1996 IPO internet firms"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Online music and music-related services",
+     "why": "music sites such as Napster"
+    }
+   ]
+  },
+  {
+   "name": "internet software, infrastructure services and access",
+   "answers": [
+    {
+     "name": "Netscape",
+     "aliases": [
+      "Netscape Communications",
+      "Netscape Navigator"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Akamai",
+     "aliases": [
+      "Akamai Technologies"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "DoubleClick",
+     "aliases": [
+      "Double Click",
+      "DoubleClick Inc"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "InfoSpace",
+     "aliases": [
+      "Info Space",
+      "InfoSpace Inc"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "EarthLink",
+     "aliases": [
+      "Earthlink",
+      "MindSpring"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "VeriSign",
+     "aliases": [
+      "Verisign",
+      "Verisign Inc"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Network Solutions",
+     "aliases": [
+      "NetworkSolutions",
+      "NSI"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Red Hat",
+     "aliases": [
+      "RedHat",
+      "Red Hat Inc"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "VA Linux",
+     "aliases": [
+      "VA Linux Systems",
+      "VA Software",
+      "SourceForge Inc"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Cobalt Networks",
+     "aliases": [
+      "Cobalt"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Macromedia",
+     "aliases": [
+      "Macromedia Inc"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Razorfish",
+     "aliases": [
+      "Razorfish Inc"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Scient",
+     "aliases": [
+      "Scient Corp"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Viant",
+     "aliases": [
+      "Viant Corp"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "MarchFirst",
+     "aliases": [
+      "March First",
+      "marchFIRST"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "USWeb",
+     "aliases": [
+      "USWeb/CKS",
+      "US Web"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Digital Island",
+     "aliases": [
+      "DigitalIsland"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Exodus Communications",
+     "aliases": [
+      "Exodus"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "PSINet",
+     "aliases": [
+      "PSI Net",
+      "PSINet Inc"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "UUNet",
+     "aliases": [
+      "UUNET",
+      "UU Net"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Covad",
+     "aliases": [
+      "Covad Communications"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Northpoint Communications",
+     "aliases": [
+      "NorthPoint",
+      "Northpoint"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Rhythms NetConnections",
+     "aliases": [
+      "Rhythms",
+      "Rhythms Net Connections"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Vignette",
+     "aliases": [
+      "Vignette Corp"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "BroadVision",
+     "aliases": [
+      "Broadvision",
+      "Broad Vision"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Inktomi",
+     "aliases": [
+      "Inktomi Corp"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Excite@Home",
+     "aliases": [
+      "@Home Network",
+      "At Home"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Intraware",
+     "aliases": [
+      "Intraware Inc"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Digex",
+     "aliases": [
+      "Digex Inc"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Tucows",
+     "aliases": [
+      "Tucows Inc"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Dot-com bubble",
+     "why": "bubble infrastructure firms"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Internet service providers of the United States",
+     "why": "ISPs of the era"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:1999 initial public offerings",
+     "why": "1999 IPO internet firms"
+    }
+   ]
+  }
+ ],
+ "writer": "claude-sonnet-5-5"
+}

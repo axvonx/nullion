@@ -1,0 +1,142 @@
+[
+ {
+  "name": "wlrmdr.exe",
+  "aliases": [
+   "wlrmdr"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "netstat.exe",
+  "aliases": [
+   "netstat"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "scriptrunner.exe",
+  "aliases": [
+   "scriptrunner"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "getuname.dll",
+  "aliases": [
+   "getuname"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "tahoma.ttf",
+  "aliases": [
+   "Tahoma"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "serialui.dll",
+  "aliases": [
+   "serialui"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "NTDETECT.COM",
+  "aliases": [
+   "ntdetect"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "wshom.ocx",
+  "aliases": [
+   "wshom"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "netevent.dll",
+  "aliases": [
+   "netevent"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "runscripthelper.exe",
+  "aliases": [
+   "runscripthelper"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "more.com",
+  "aliases": [
+   "more.exe"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "main.cpl",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "rasapi32.dll",
+  "aliases": [
+   "rasapi32"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "winlogon.exe",
+  "aliases": [
+   "winlogon"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "ntoskrnl.exe",
+  "aliases": [
+   "ntoskrnl",
+   "ntkrnlpa.exe",
+   "kernel image"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "lsasrv.dll",
+  "aliases": [
+   "lsasrv"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "pidgen.dll",
+  "aliases": [
+   "pidgen"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "msgsm32.acm",
+  "aliases": [
+   "msgsm32"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "nddeapi.dll",
+  "aliases": [
+   "nddeapi"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "mciseq.dll",
+  "aliases": [
+   "mciseq"
+  ],
+  "tier": "Heisenbug"
+ }
+]

@@ -1,0 +1,173 @@
+{
+ "AWS Directory Service": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-25"
+  }
+ ],
+ "Active Directory Lightweight Directory Services": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-25"
+  }
+ ],
+ "Alibaba Cloud Resource Access Management": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-25"
+  }
+ ],
+ "Apache Syncope": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-25"
+  }
+ ],
+ "Arcot A-OK": [
+  {
+   "source": "batch-02.txt line 237",
+   "text": "Acrot A-OK",
+   "under": "Wikipedia page: SAML-based products and services (list entries)",
+   "via": "score-candidates.py (low confidence after escalation)",
+   "when": "2026-12-25"
+  }
+ ],
+ "Aruba ClearPass": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-25"
+  }
+ ],
+ "Australian Access Federation": [
+  {
+   "source": "batch-02.txt line 199",
+   "text": "Australian Access Federation",
+   "under": "Wikipedia page: SAML-based products and services (list entries)",
+   "via": "score-candidates.py (low confidence after escalation)",
+   "when": "2026-12-25"
+  }
+ ],
+ "Cisco Secure Access Control Server": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-25"
+  }
+ ],
+ "Google Cloud IAM": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-25"
+  }
+ ],
+ "Higgins": [
+  {
+   "source": "batch-00.txt line 359",
+   "text": "Higgins project",
+   "under": "Wikipedia Category:Federated identity (article titles)",
+   "via": "score-candidates.py (low confidence after escalation)",
+   "when": "2026-12-25"
+  }
+ ],
+ "IBM Cloud IAM": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-25"
+  }
+ ],
+ "Login with Amazon": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-25"
+  }
+ ],
+ "MineID": [
+  {
+   "source": "batch-00.txt line 206",
+   "text": "mineid",
+   "under": "python-social-auth/social-core/social_core/backends (file names)",
+   "via": "score-candidates.py (low confidence after escalation)",
+   "when": "2026-12-25"
+  }
+ ],
+ "NFDI AAI": [
+  {
+   "source": "unknown",
+   "via": "score-candidates.py (low confidence after escalation)",
+   "when": "2026-12-25"
+  }
+ ],
+ "Network Policy Server": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-25"
+  }
+ ],
+ "Omada Identity": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-25"
+  }
+ ],
+ "One Identity": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-25"
+  }
+ ],
+ "Oracle Access Manager": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-25"
+  }
+ ],
+ "Oracle Cloud Infrastructure IAM": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-25"
+  }
+ ],
+ "RSA ID Plus": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-25"
+  }
+ ],
+ "Silverfort": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-25"
+  }
+ ],
+ "SuperTokens": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-25"
+  }
+ ],
+ "Windows CardSpace": [
+  {
+   "source": "batch-00.txt line 397",
+   "text": "Windows CardSpace",
+   "under": "Wikipedia Category:Federated identity (article titles)",
+   "via": "score-candidates.py (low confidence after escalation)",
+   "when": "2026-12-25"
+  }
+ ]
+}

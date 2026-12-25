@@ -4,7 +4,7 @@ Head: familiarity >= {'off-by-one': 4.4, 'npe': 2.0}; tail by evidence: strong (
 
 | category | answers | routed | off-by-one | npe | leak | race | heisenbug | same as today | moved (auto) | confirmed disagree |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 3d-modeling-software | 78 | 1 | 1 | 4 | 4 | 9 | 60 | 82% | 14 | 0 |
+| tech-law | 205 | 7 | 6 | 46 | 3 | 8 | 142 | 60% | 82 | 0 |
 
-All: off-by-one 1 (1%), npe 4 (5%), leak 4 (5%), race 9 (12%), heisenbug 60 (77%)
+All: off-by-one 6 (3%), npe 46 (22%), leak 3 (1%), race 8 (4%), heisenbug 142 (69%)
 

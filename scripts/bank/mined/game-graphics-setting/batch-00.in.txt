@@ -1,0 +1,464 @@
+## source: godotengine/godot/servers/rendering/renderer_rd/effects (file names)
+1: SCsub
+2: bokeh_dof
+3: copy_effects
+4: debug_effects
+5: fsr
+6: fsr2
+7: luminance
+8: metal_fx
+9: motion_vectors_store
+10: resolve
+11: roughness_limiter
+12: smaa
+13: sort_effects
+14: spatial_upscaler
+15: ss_effects
+16: taa
+17: tone_mapper
+18: vrs
+## source: mrdoob/three.js/examples/jsm/postprocessing (file names)
+19: AfterimagePass
+20: BloomPass
+21: BokehPass
+22: ClearPass
+23: CubeTexturePass
+24: DotScreenPass
+25: EffectComposer
+26: FXAAPass
+27: FilmPass
+28: GlitchPass
+29: HalftonePass
+30: LUTPass
+31: MaskPass
+32: OutlinePass
+33: OutputPass
+34: Pass
+35: RenderPass
+36: RenderPixelatedPass
+37: RenderTransitionPass
+38: SMAAPass
+39: SSAARenderPass
+40: ShaderPass
+41: TexturePass
+42: UnrealBloomPass
+## source: Wikipedia Category:Anti-aliasing algorithms (article titles)
+43: Anti-aliasing
+44: Deep Learning Anti-Aliasing
+45: Deep Learning Super Sampling
+46: Fast approximate anti-aliasing
+47: Morphological antialiasing
+48: Multisample anti-aliasing
+49: Spatial anti-aliasing
+50: Supersampling
+51: Temporal anti-aliasing
+52: Xiaolin Wu's line algorithm
+## source: Wikipedia Category:Global illumination algorithms (article titles)
+53: Ambient occlusion
+54: Battlefield V
+55: Beam tracing
+56: Cone tracing
+57: DirectX Raytracing
+58: Distributed ray tracing
+59: Global illumination
+60: Image-based lighting
+61: Light Path Notation
+62: Metropolis light transport
+63: OptiX
+64: Path tracing
+65: Per-pixel lighting
+66: Photon mapping
+67: Radiosity (computer graphics)
+68: Ray tracing (graphics)
+69: Ray tracing hardware
+70: Ray-traced ambient occlusion
+71: Rayshade
+72: Screen space ambient occlusion
+73: Screen space directional occlusion
+74: Spatiotemporal reservoir resampling
+75: Volumetric path tracing
+## source: Wikipedia Category:Image defects (article titles)
+76: Alpha to coverage
+77: Anti-Grain Geometry
+78: Astigmatism (optical systems)
+79: Attribute clash
+80: Chromatic aberration
+81: Clipping (computer graphics)
+82: Clipping (photography)
+83: Colour banding
+84: Colour cast
+85: Coma (optics)
+86: Composite artifact colors
+87: Compression artifact
+88: Defocus aberration
+89: Digital artifact
+90: Distortion (optics)
+91: Dither
+92: Eberhard effect
+93: Fogging (photography)
+94: Image noise
+95: Jaggies
+96: Jitter (optics)
+97: Lens flare
+98: Light leak
+99: Mackie line
+100: Morphological antialiasing
+101: Optical aberration
+102: Petzval field curvature
+103: Pixelation
+104: Posterization
+105: Purple fringing
+106: Quantization (signal processing)
+107: Red-eye effect
+108: Ringing artifacts
+109: Shadow noise
+110: Smear (optics)
+111: Soft focus
+112: Solarization (photography)
+113: Spatial anti-aliasing
+114: Spherical aberration
+115: Veiling glare
+116: Vignetting
+117: Visual artifact
+## source: Wikipedia Category:Video game graphics (article titles)
+118: 2.5D
+119: Adaptive tile refresh
+120: Deep Learning Super Sampling
+121: Digital 3D
+122: First-person (video games)
+123: Floating origin
+124: Full-motion video
+125: Glossary of computer graphics
+126: HD-2D
+127: Isometric video game graphics
+128: Lightmap
+129: Pre-rendering
+130: Side-scrolling video game
+131: Text-based game
+132: Third-person (video games)
+133: Vertically scrolling video game
+134: Video game graphics
+135: Virtual camera system
+## source: Wikipedia page: Glossary of computer graphics (list entries)
+136: 0–9
+137: A
+138: B
+139: C
+140: D
+141: E
+142: F
+143: G
+144: H
+145: I
+146: K
+147: L
+148: M
+149: N
+150: O
+151: P
+152: Q
+153: R
+154: S
+155: T
+156: U
+157: V
+158: W
+159: Z
+## source: Wikipedia page: Video post-processing (list entries)
+160: Uses in video production
+161: Image scaling and multivariate interpolation
+162: Nearest-neighbor interpolation
+163: linear interpolation
+164: bilinear interpolation
+165: cubic interpolation
+166: bicubic interpolation
+167: Bézier surface
+168: Lanczos resampling
+169: trilinear interpolation
+170: Tricubic interpolation
+171: SPP (Statistical-Post-Processing)
+172: Deblocking
+173: Deringing
+174: Sharpen / Unsharpen (often referred to as "soften")
+175: Requantization
+176: Luminance alterations
+177: Blurring / denoising
+178: Deinterlacing
+179: weave deinterlace method
+180: bob deinterlace method
+181: linear deinterlace method
+182: yadif deinterlace method
+183: Deflicking
+184: 2:3 pull-down / ivtc (inverse telecine) for conversion from 24 frames/s and 23.976 frames/s to 30 frames/s and 29.97 frames/s
+185: 3:2 pull-up (telecine conversion) for conversion from 30 frames/s and 29.97 frames/s to 24 frames/s and 23.976 frames/s
+186: Uses in 3D rendering
+187: Ambient occlusion (HBAO, Screen space ambient occlusion (SSAO, reflections), etc.
+188: Anaglyph
+189: Anti-aliasing (FXAA, AGAA, SMAA, MLAA, and custom anti-aliasing methods—not sample-size AA like MSAA and SSAA)
+190: Bloom
+191: Blur (depth of field, motion blur, smart)
+192: Bloodlust effect (red vignetting with particles, etc.)
+193: Bokeh
+194: Bump mapping
+195: Cel shading
+196: Chromatic aberration
+197: Color correction
+198: Color grading
+199: Contrast adjustment
+200: Dynamic contrast
+201: Crepuscular rays
+202: Digital camera light compensation
+203: Dithering (including subpixel)
+204: Eye adaptation
+205: Film grain
+206: Filmic scene tone mapping
+207: Fog/mist
+208: Gamma correction
+209: Global illumination
+210: Glow
+211: Grayscale
+212: Haze (depth, heat)
+213: High-dynamic-range rendering
+214: Image distortion
+215: Infrared
+216: Lens flare (cubic lens distortion flare, pseudo lens flare)
+217: Light scattering
+218: Nightvision
+219: Outlines
+220: Particle effects
+221: Pixel vibrance
+222: Point-light attenuation
+223: Posterization and deposterization
+224: Scanline
+225: Screen borders
+226: Screen rotation
+227: Shading (ink, paint, sketch)
+228: Shadow mapping
+229: Sepia tone
+230: Sharpen/unsharpen (texture unsharp mask, LumaSharpen, sharpen, sharpen complex 1/2, adaptive-sharpen)
+231: Sobel operator
+232: Split screen
+233: Upscaling (i.e. xBR, Super xBR, SuperRes)
+234: Texture filtering (point, linear, bilinear, trilinear, anisotropic, and custom algorithms)
+235: Vignette
+## source: Wikipedia page: Deep Learning Super Sampling (list entries)
+236: History
+237: Release timeline
+238: Release
+239: 1.0
+240: "1.9" (unofficial name)
+241: 2.0
+242: 3.0
+243: 3.5
+244: 4.0
+245: 4.5
+246: 5.0
+247: Technology
+248: DLSS 1
+249: DLSS 2
+250: DLSS 3
+251: DLSS 3.5
+252: DLSS 4
+253: GeForce RTX 20 series
+254: scope="row" style"height:2em;" | Transformer Model
+255: scope="row" style"height:2em;" | 2× Frame Generation
+256: scope="row" style"height:2em;" | 3–4× Frame Generation
+257: DLSS 4.5
+258: DLSS 5
+259: Anti-aliasing
+260: Hardware
+261: Quality presets
+262: Quality preset
+263: DLAA
+264: Ultra Quality (unused)
+265: Quality
+266: Balanced
+267: Performance
+268: Ultra Performance (since v2.1; only recommended for 8K resolution)
+269: Auto
+270: Software
+271: Manually upgrading DLSS
+272: Nvidia App DLSS model presets
+273: Preset
+274: A
+275: B
+276: C
+277: D
+278: E
+279: F
+280: J
+281: K
+282: L
+283: M
+284: Reception
+285: DLSS 5 reactions
+## source: Wikipedia page: GPUOpen (list entries)
+286: History
+287: Rationale
+288: Components
+289: Games and CGI
+290: Visual effects libraries
+291: Name
+292: TressFX
+293: GeometryFX
+294: DepthOfFieldFX
+295: ShadowFX
+296: FidelityFX
+297: FidelityFX CAS
+298: FidelityFX CACAO
+299: FidelityFX LPM
+300: FidelityFX SPD
+301: FidelityFX SSSR
+302: FidelityFX VS
+303: FidelityFX Parallel Sort
+304: FidelityFX Denoiser
+305: FidelityFX Super Resolution 1
+306: FidelityFX Super Resolution 2
+307: FSR 3 Frame Generation
+308: FSR™ “Redstone”
+309: FSR™ Upscaling
+310: FSR™ Frame Generation
+311: FSR™ Ray Regeneration
+312: FSR™ Radiance Caching (Technical Preview)
+313: FidelityFX Super Resolution
+314: Release
+315: 1.0 / 1.0.1
+316: 1.0.2
+317: 1.1
+318: 2.0.1 / 2.0.1a
+319: 2.1.0
+320: 2.1.1
+321: 2.1.2
+322: 2.2.0 / 2.2.0a
+323: 2.2.1
+324: 2.2.2
+325: 3.0 / 3.0.3
+326: 3.0.4
+327: 3.1.0
+328: FSR “Redstone”
+329: FSR Upscaling (4.0.2)
+330: FSR Upscaling (4.0.3)
+331: FSR Frame Generation (4.0.0)
+332: FSR Ray Regeneration (1.0.0)
+333: FSR Radiance Caching (0.9.0) (Preview)
+334: Quality preset
+335: Native AA (since v3.0)
+336: Ultra Quality (v1.0 only)
+337: Quality
+338: Balanced
+339: Performance
+340: Ultra Performance (since v2.0)
+341: Frame Generation
+342: Tools
+343: CodeXL
+344: static analyzer for AMD CodeXL
+345: D3D 12 plug-in for GPU PerfStudio
+346: Tootle
+347: Software development kits
+348: Advanced Media Framework (AMF) SDK
+349: AMD GPU Services (AGS) SDK
+350: LiquidVR SDK
+351: Radeon Machine Learning (RML) SDK
+352: Radeon ProRender SDK (formerly FireRender)
+353: RadeonRays SDK (formerly FireRays)
+354: RapidFire SDK
+355: True Audio Next (TAN) SDK
+356: Professional Compute
+357: Radeon Open Compute (ROCm)
+358: Radeon Open Compute Kernel (ROCK) driver
+359: Radeon Open Compute Runtime (ROCR) runtime
+360: HCC: Heterogeneous Compute Compiler
+361: HIP: C++ Heterogeneous-Compute Interface for Portability
+362: Heterogeneous System Architecture
+363: HSAIL-GDB: provides an GNU Debugger-based debugging environment for HSA Intermediate Layer (HSAIL)
+364: HSA Runtime APIs
+365: Linux amdkfd v1.6.1 release for Kaveri & Carrizo
+366: Various (deprecated)
+367: clFFT library for Fast Fourier transform written in OpenCL
+368: hcFFT library for Fast Fourier transform written in HCC-optimized C++
+369: Availability
+## source: Wikipedia page: Screen tearing (list entries)
+370: Prevention
+371: Vertical synchronization
+372: Complications
+373: Judder
+374: Input lag
+375: Benchmarking
+376: Variable refresh rate (VRR)
+377: Other techniques
+## source: src/godot-docs (head nouns: shadows, occlusion, blur, aliasing, antialiasing, filtering, reflections, illumination, scattering, tracing, aberration, buffering, sync, quality, distance, scaling, fullscreen)
+378: 15  global illumination
+379: 9  performance quality
+380: 6  max distance
+381: 5  maximum distance
+382: 5  cast shadows
+383: 5  screen-space reflections
+384: 5  doc_3d_antialiasing
+385: 5  ambient occlusion
+386: 5  signed distance
+387: 5  visual quality
+388: 5  light shadows
+389: 4  at distance
+390: 4  over distance
+391: 4  higher quality
+392: 4  lower quality
+393: 4  temporal antialiasing
+394: 4  improve quality
+395: 3  alpha antialiasing
+396: 3  rough reflections
+397: 3  subsurface scattering
+398: 3  screen-space ambient occlusion
+399: 3  highest quality
+400: 3  nearest-neighbor filtering
+401: 3  real-time global illumination
+402: 3  rendering quality
+403: 3  lights shadows
+404: 3  best quality
+405: 3  visible reflections
+406: 3  lighting reflections
+407: 2  casts shadows
+408: 2  global_illumination
+409: 2  lights_and_shadows
+410: 2  anti aliasing
+411: 2  anti_aliasing
+412: 2  fade distance
+413: 2  enables scaling
+414: 2  receive shadows
+415: 2  whether distance
+416: 2  controls whether distance
+417: 2  blob shadows
+418: 2  loss quality
+419: 2  greater distance
+420: 2  bilinear scaling
+421: 2  allows scaling
+422: 2  field quality
+423: 2  specular reflections
+424: 2  lighting quality
+425: 2  better quality
+426: 2  field global illumination
+427: 2  amount blur
+428: 2  focus distance
+429: 2  result aliasing
+430: 2  but lower quality
+431: 2  doc_lights_and_shadows
+432: 2  multisample antialiasing
+433: 2  supersample antialiasing
+434: 2  bilinear filtering
+435: 2  form antialiasing
+436: 2  resolution scaling
+437: 2  reducing aliasing
+438: 2  doc_resolution_scaling
+439: 2  integer scaling
+440: 2  non-uniform scaling
+441: 2  make shadows
+442: 2  enabling shadows
+443: 2  angular distance
+444: 2  pcss shadows
+445: 2  contact shadows
+446: 2  still cast shadows
+447: 2  accurate reflections
+448: 2  visible aliasing
+449: 2  introduce visible aliasing
+450: 2  was exclusive fullscreen
+451: 2  lag fullscreen
+452: 2  exclusive fullscreen

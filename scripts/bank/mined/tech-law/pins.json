@@ -1,0 +1,60 @@
+{
+ "bitflip": {
+  "name": "Hessian Data Protection Act",
+  "why": "first: Enacted in 1970 by the German state of Hesse, it is widely regarded as the world's first data protection law."
+ },
+ "womm": [],
+ "womm_none": "CFAA, Section 230 and CAN-SPAM Act are sincere, well-known answers, and no candidate has a nameable reputation as the in-joke or insider flex of this category.",
+ "contenders": {
+  "bitflip": [
+   {
+    "name": "Utah Digital Signature Act",
+    "why": "first: Passed in 1995, Utah's Digital Signature Act is generally cited as the first digital signature law in the world."
+   },
+   {
+    "name": "Datalagen",
+    "why": "first: Sweden's Datalagen of 1973 was the first national data protection law in the world."
+   }
+  ],
+  "womm": []
+ },
+ "bitflip_judge": {
+  "current": {
+   "member": true,
+   "member_why": "A sub-national statute: the Hessisches Datenschutzgesetz, a German state law passed by the Hesse parliament on data processing and privacy.",
+   "verdict": "pass",
+   "kind": "first",
+   "famous_for": "Hesse's Data Protection Act of 1970 is widely cited as the world's first data protection law.",
+   "why": "Strongest case against: a German state law could look merely obscure, and players who know privacy law will type GDPR or the Bundesdatenschutzgesetz, not a Land statute. But the story is a clear, checkable first that a knowledgeable player enjoys once revealed, and it is almost never typed."
+  },
+  "contenders": [
+   {
+    "name": "Hessian Data Protection Act",
+    "member": true,
+    "member_why": "German state statute on data protection.",
+    "kind": "first",
+    "famous_for": "Enacted in 1970 by the German state of Hesse, it is widely regarded as the world's first data protection law.",
+    "why": "A regional German statute that players almost never reach for. They type GDPR or the national German law instead."
+   },
+   {
+    "name": "Utah Digital Signature Act",
+    "member": true,
+    "member_why": "US state statute on electronic and digital signatures.",
+    "kind": "first",
+    "famous_for": "Passed in 1995, Utah's Digital Signature Act is generally cited as the first digital signature law in the world.",
+    "why": "A US state law predating ESIGN and eIDAS. Players name the federal or EU laws, not this one."
+   },
+   {
+    "name": "Datalagen",
+    "member": true,
+    "member_why": "Swedish national statute on personal data processing (Data Act 1973).",
+    "kind": "first",
+    "famous_for": "Sweden's Datalagen of 1973 was the first national data protection law in the world.",
+    "why": "A Swedish-language name for a repealed law. It is rarely known outside Nordic privacy circles."
+   }
+  ],
+  "recommended": "Hessian Data Protection Act",
+  "tricky": false
+ },
+ "womm_dropped": []
+}

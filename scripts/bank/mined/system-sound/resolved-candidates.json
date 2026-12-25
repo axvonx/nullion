@@ -1,0 +1,66 @@
+{
+ "system-sound": [
+  {
+   "name": "Windows Startup",
+   "aliases": [
+    "Windows startup sound"
+   ],
+   "judge": "npe",
+   "why": "Shipped startup sound file"
+  },
+  {
+   "name": "Windows Shutdown",
+   "aliases": [
+    "Windows shutdown sound"
+   ],
+   "judge": "leak",
+   "why": "Shipped shutdown sound file"
+  },
+  {
+   "name": "Windows Logon",
+   "aliases": [
+    "Windows Logon Sound"
+   ],
+   "judge": "leak",
+   "why": "Shipped logon event sound"
+  },
+  {
+   "name": "Windows Logoff",
+   "aliases": [
+    "Windows Logoff Sound"
+   ],
+   "judge": "race",
+   "why": "Shipped logoff event sound"
+  },
+  {
+   "name": "Windows Battery Low",
+   "aliases": [
+    "Low Battery Alarm"
+   ],
+   "judge": "heisenbug",
+   "why": "Shipped Windows Media file"
+  },
+  {
+   "name": "Windows Battery Critical",
+   "aliases": [
+    "Critical Battery Alarm"
+   ],
+   "judge": "heisenbug",
+   "why": "Shipped Windows Media file"
+  },
+  {
+   "name": "Windows Navigation Start",
+   "aliases": [
+    "Start Navigation"
+   ],
+   "judge": "race",
+   "why": "Shipped file and settings event"
+  },
+  {
+   "name": "Windows User Account Control",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Shipped Windows Media file"
+  }
+ ]
+}

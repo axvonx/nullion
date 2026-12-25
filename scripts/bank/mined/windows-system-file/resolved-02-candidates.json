@@ -1,0 +1,422 @@
+{
+ "windows-system-file": [
+  {
+   "name": "hiberfil.sys",
+   "aliases": [
+    "hiberfil"
+   ],
+   "judge": "leak",
+   "why": "OS-created hibernation file",
+   "n": [
+    1
+   ]
+  },
+  {
+   "name": "swapfile.sys",
+   "aliases": [
+    "swapfile"
+   ],
+   "judge": "heisenbug",
+   "why": "OS-created swap file",
+   "n": [
+    2
+   ]
+  },
+  {
+   "name": "Thumbs.db",
+   "aliases": [],
+   "judge": "leak",
+   "why": "OS-created thumbnail cache",
+   "n": [
+    3
+   ]
+  },
+  {
+   "name": "desktop.ini",
+   "aliases": [],
+   "judge": "leak",
+   "why": "OS folder config file",
+   "n": [
+    4
+   ]
+  },
+  {
+   "name": "boot.ini",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Legacy boot config file",
+   "n": [
+    5
+   ]
+  },
+  {
+   "name": "ntdll.dll",
+   "aliases": [
+    "ntdll"
+   ],
+   "judge": "race",
+   "why": "Core system DLL",
+   "n": [
+    6
+   ]
+  },
+  {
+   "name": "user32.dll",
+   "aliases": [
+    "user32"
+   ],
+   "judge": "leak",
+   "why": "Core system DLL",
+   "n": [
+    7
+   ]
+  },
+  {
+   "name": "gdi32.dll",
+   "aliases": [
+    "gdi32"
+   ],
+   "judge": "race",
+   "why": "Core graphics DLL",
+   "n": [
+    8
+   ]
+  },
+  {
+   "name": "win32k.sys",
+   "aliases": [
+    "win32k"
+   ],
+   "judge": "race",
+   "why": "Kernel-mode windowing driver",
+   "n": [
+    9
+   ]
+  },
+  {
+   "name": "NTUSER.DAT",
+   "aliases": [
+    "ntuser"
+   ],
+   "judge": "race",
+   "why": "User registry hive file",
+   "n": [
+    10
+   ]
+  },
+  {
+   "name": "WinSxS",
+   "aliases": [],
+   "judge": "race",
+   "why": "Component store folder",
+   "n": [
+    11
+   ]
+  },
+  {
+   "name": "SysWOW64",
+   "aliases": [],
+   "judge": "leak",
+   "why": "32-bit system folder",
+   "n": [
+    12
+   ]
+  },
+  {
+   "name": "Briefcase",
+   "aliases": [
+    "My Briefcase"
+   ],
+   "judge": "race",
+   "confidence": "low",
+   "why": "Special folder or feature; unclear",
+   "n": [
+    13
+   ]
+  },
+  {
+   "name": "winsock.dll",
+   "aliases": [
+    "winsock"
+   ],
+   "judge": "race",
+   "why": "Windows sockets DLL",
+   "n": [
+    14
+   ]
+  },
+  {
+   "name": "Start Menu",
+   "aliases": [],
+   "judge": "leak",
+   "confidence": "low",
+   "why": "Real folder, also UI element",
+   "n": [
+    15
+   ]
+  },
+  {
+   "name": "SELECT.COM",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "DOS external command",
+   "n": [
+    16
+   ]
+  },
+  {
+   "name": "pala.ttf",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Shipped Palatino Linotype font",
+   "n": [
+    17
+   ]
+  },
+  {
+   "name": "framd.ttf",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Shipped Franklin Gothic font",
+   "n": [
+    18
+   ]
+  },
+  {
+   "name": "euphemia.ttf",
+   "aliases": [
+    "Euphemia"
+   ],
+   "judge": "heisenbug",
+   "why": "Shipped font file",
+   "n": [
+    19
+   ]
+  },
+  {
+   "name": "gautami.ttf",
+   "aliases": [
+    "Gautami"
+   ],
+   "judge": "heisenbug",
+   "why": "Shipped font file",
+   "n": [
+    20
+   ]
+  },
+  {
+   "name": "Inkfree.ttf",
+   "aliases": [
+    "Inkfree"
+   ],
+   "judge": "heisenbug",
+   "why": "Shipped font file",
+   "n": [
+    21
+   ]
+  },
+  {
+   "name": "javatext.ttf",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Shipped Javanese Text font",
+   "n": [
+    22
+   ]
+  },
+  {
+   "name": "kalinga.ttf",
+   "aliases": [
+    "Kalinga"
+   ],
+   "judge": "heisenbug",
+   "why": "Shipped font file",
+   "n": [
+    23
+   ]
+  },
+  {
+   "name": "kartika.ttf",
+   "aliases": [
+    "Kartika"
+   ],
+   "judge": "heisenbug",
+   "why": "Shipped font file",
+   "n": [
+    24
+   ]
+  },
+  {
+   "name": "kokila.ttf",
+   "aliases": [
+    "Kokila"
+   ],
+   "judge": "heisenbug",
+   "why": "Shipped font file",
+   "n": [
+    25
+   ]
+  },
+  {
+   "name": "latha.ttf",
+   "aliases": [
+    "Latha"
+   ],
+   "judge": "heisenbug",
+   "why": "Shipped font file",
+   "n": [
+    26
+   ]
+  },
+  {
+   "name": "mangal.ttf",
+   "aliases": [
+    "Mangal"
+   ],
+   "judge": "heisenbug",
+   "why": "Shipped font file",
+   "n": [
+    27
+   ]
+  },
+  {
+   "name": "raavi.ttf",
+   "aliases": [
+    "Raavi"
+   ],
+   "judge": "heisenbug",
+   "why": "Shipped font file",
+   "n": [
+    28
+   ]
+  },
+  {
+   "name": "shruti.ttf",
+   "aliases": [
+    "Shruti"
+   ],
+   "judge": "heisenbug",
+   "why": "Shipped font file",
+   "n": [
+    29
+   ]
+  },
+  {
+   "name": "tunga.ttf",
+   "aliases": [
+    "Tunga"
+   ],
+   "judge": "heisenbug",
+   "why": "Shipped font file",
+   "n": [
+    30
+   ]
+  },
+  {
+   "name": "utsaah.ttf",
+   "aliases": [
+    "Utsaah"
+   ],
+   "judge": "heisenbug",
+   "why": "Shipped font file",
+   "n": [
+    31
+   ]
+  },
+  {
+   "name": "vani.ttf",
+   "aliases": [
+    "Vani"
+   ],
+   "judge": "heisenbug",
+   "why": "Shipped font file",
+   "n": [
+    32
+   ]
+  },
+  {
+   "name": "vijaya.ttf",
+   "aliases": [
+    "Vijaya"
+   ],
+   "judge": "heisenbug",
+   "why": "Shipped font file",
+   "n": [
+    33
+   ]
+  },
+  {
+   "name": "vrinda.ttf",
+   "aliases": [
+    "Vrinda"
+   ],
+   "judge": "heisenbug",
+   "why": "Shipped font file",
+   "n": [
+    34
+   ]
+  },
+  {
+   "name": "aparaj.ttf",
+   "aliases": [
+    "aparaj"
+   ],
+   "judge": "heisenbug",
+   "why": "Shipped Aparajita font",
+   "n": [
+    35
+   ]
+  },
+  {
+   "name": "Shonar.ttc",
+   "aliases": [
+    "Shonar.ttf"
+   ],
+   "judge": "heisenbug",
+   "why": "Shipped Shonar Bangla font",
+   "n": [
+    36
+   ]
+  },
+  {
+   "name": "Nirmala.ttf",
+   "aliases": [
+    "Nirmala"
+   ],
+   "judge": "heisenbug",
+   "why": "Shipped font file",
+   "n": [
+    37
+   ]
+  },
+  {
+   "name": "iskpota.ttf",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Shipped Iskoola Pota font",
+   "n": [
+    38
+   ]
+  },
+  {
+   "name": "daunpenh.ttf",
+   "aliases": [
+    "DaunPenh"
+   ],
+   "judge": "heisenbug",
+   "why": "Shipped font file",
+   "n": [
+    39
+   ]
+  },
+  {
+   "name": "moolbor.ttf",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Shipped MoolBoran font",
+   "n": [
+    40
+   ]
+  }
+ ]
+}

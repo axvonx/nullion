@@ -1,0 +1,563 @@
+[
+ {
+  "n": 1,
+  "name": "CPU",
+  "a": {
+   "name": "CPU",
+   "aliases": [
+    "processor",
+    "central processing unit",
+    "microprocessor"
+   ],
+   "judge": "off-by-one",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 2,
+  "name": "GPU",
+  "a": {
+   "name": "GPU",
+   "aliases": [
+    "graphics card",
+    "video card",
+    "graphics processing unit"
+   ],
+   "judge": "off-by-one",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 3,
+  "name": "power supply",
+  "a": {
+   "name": "power supply",
+   "aliases": [
+    "PSU",
+    "power supply unit"
+   ],
+   "judge": "off-by-one",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 4,
+  "name": "sound card",
+  "a": {
+   "name": "sound card",
+   "aliases": [
+    "audio card"
+   ],
+   "judge": "npe",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 5,
+  "name": "network card",
+  "a": {
+   "name": "network card",
+   "aliases": [
+    "NIC",
+    "network interface card",
+    "network adapter"
+   ],
+   "judge": "npe",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 6,
+  "name": "CPU cooler",
+  "a": {
+   "name": "CPU cooler",
+   "aliases": [
+    "processor cooler"
+   ],
+   "judge": "npe",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 7,
+  "name": "CMOS battery",
+  "a": {
+   "name": "CMOS battery",
+   "aliases": [
+    "BIOS battery"
+   ],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 8,
+  "name": "capacitor",
+  "a": {
+   "name": "capacitor",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 9,
+  "name": "transistor",
+  "a": {
+   "name": "transistor",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 10,
+  "name": "resistor",
+  "a": {
+   "name": "resistor",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 11,
+  "name": "DIMM slot",
+  "a": {
+   "name": "DIMM slot",
+   "aliases": [
+    "RAM slot",
+    "memory slot"
+   ],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 12,
+  "name": "radiator",
+  "a": {
+   "name": "radiator",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 13,
+  "name": "water pump",
+  "a": {
+   "name": "water pump",
+   "aliases": [
+    "pump",
+    "coolant pump"
+   ],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 14,
+  "name": "VRM",
+  "a": {
+   "name": "VRM",
+   "aliases": [
+    "voltage regulator module",
+    "voltage regulator"
+   ],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 15,
+  "name": "jumper",
+  "a": {
+   "name": "jumper",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 16,
+  "name": "SATA cable",
+  "a": {
+   "name": "SATA cable",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 17,
+  "name": "SATA port",
+  "a": {
+   "name": "SATA port",
+   "aliases": [
+    "SATA connector",
+    "SATA Express"
+   ],
+   "judge": "leak",
+   "evidence": "SATA Express (Wikipedia Category:Motherboard (article titles))"
+  },
+  "b": {
+   "name": "SATA Express port",
+   "aliases": [
+    "SATA Express"
+   ],
+   "judge": "heisenbug",
+   "evidence": "SATA Express (Wikipedia Category:Motherboard (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 18,
+  "name": "ribbon cable",
+  "a": {
+   "name": "ribbon cable",
+   "aliases": [
+    "IDE cable"
+   ],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 19,
+  "name": "front-panel header",
+  "a": {
+   "name": "front-panel header",
+   "aliases": [
+    "front panel connector"
+   ],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 20,
+  "name": "PC speaker",
+  "a": {
+   "name": "PC speaker",
+   "aliases": [
+    "beeper",
+    "internal speaker",
+    "buzzer"
+   ],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 21,
+  "name": "power switch",
+  "a": {
+   "name": "power switch",
+   "aliases": [
+    "power button"
+   ],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 22,
+  "name": "LED",
+  "a": {
+   "name": "LED",
+   "aliases": [
+    "front-panel LED",
+    "power LED"
+   ],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 23,
+  "name": "modem",
+  "a": {
+   "name": "modem",
+   "aliases": [
+    "modem card",
+    "internal modem"
+   ],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 24,
+  "name": "TV tuner card",
+  "a": {
+   "name": "TV tuner card",
+   "aliases": [
+    "TV tuner"
+   ],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 25,
+  "name": "capture card",
+  "a": {
+   "name": "capture card",
+   "aliases": [
+    "video capture card"
+   ],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 26,
+  "name": "TPM",
+  "a": {
+   "name": "TPM",
+   "aliases": [
+    "Trusted Platform Module"
+   ],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 27,
+  "name": "daughterboard",
+  "a": {
+   "name": "daughterboard",
+   "aliases": [
+    "daughtercard",
+    "mobile daughter card"
+   ],
+   "judge": "race",
+   "evidence": "Mobile daughter card (Wikipedia Category:Motherboard (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 28,
+  "name": "backplane",
+  "a": {
+   "name": "backplane",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 29,
+  "name": "MOSFET",
+  "a": {
+   "name": "MOSFET",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 30,
+  "name": "diode",
+  "a": {
+   "name": "diode",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 31,
+  "name": "inductor",
+  "a": {
+   "name": "inductor",
+   "aliases": [
+    "choke"
+   ],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 32,
+  "name": "crystal oscillator",
+  "a": {
+   "name": "crystal oscillator",
+   "aliases": [
+    "quartz crystal"
+   ],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 33,
+  "name": "real-time clock",
+  "a": {
+   "name": "real-time clock",
+   "aliases": [
+    "RTC"
+   ],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 34,
+  "name": "math coprocessor",
+  "a": {
+   "name": "math coprocessor",
+   "aliases": [
+    "coprocessor",
+    "math co-processor"
+   ],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 35,
+  "name": "cache chip",
+  "a": {
+   "name": "cache chip",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 36,
+  "name": "DIP switch",
+  "a": {
+   "name": "DIP switch",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 37,
+  "name": "Hybrid Memory Cube",
+  "a": {
+   "name": "Hybrid Memory Cube",
+   "aliases": [
+    "HMC"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Hybrid Memory Cube (Wikipedia Category:Computer memory (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 38,
+  "name": "NVRAM",
+  "a": {
+   "name": "NVRAM",
+   "aliases": [
+    "non-volatile random-access memory",
+    "nvSRAM"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Non-volatile random-access memory (Wikipedia Category:Computer memory (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 39,
+  "name": "memory controller",
+  "a": {
+   "name": "memory controller",
+   "aliases": [
+    "memory controller chip"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Flash memory controller (Wikipedia Category:Computer memory (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 40,
+  "name": "Zip drive",
+  "a": {
+   "name": "Zip drive",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Zip drive (Wikipedia Category:Rotating disc computer storage media (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ }
+]

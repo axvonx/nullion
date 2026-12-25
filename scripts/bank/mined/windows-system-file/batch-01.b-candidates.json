@@ -1,0 +1,1205 @@
+{
+ "windows-system-file": [
+  {
+   "name": "APPEND.EXE",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "APPEND (microsoft/MS-DOS/v4.0/src/CMD (dir names))"
+  },
+  {
+   "name": "ASSIGN.COM",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ASSIGN (microsoft/MS-DOS/v4.0/src/CMD (dir names))"
+  },
+  {
+   "name": "ATTRIB.EXE",
+   "aliases": [
+    "ATTRIB"
+   ],
+   "judge": "leak",
+   "evidence": "ATTRIB (microsoft/MS-DOS/v4.0/src/CMD (dir names))"
+  },
+  {
+   "name": "BACKUP.COM",
+   "aliases": [
+    "BACKUP.EXE"
+   ],
+   "judge": "race",
+   "evidence": "BACKUP (microsoft/MS-DOS/v4.0/src/CMD (dir names))"
+  },
+  {
+   "name": "RESTORE.COM",
+   "aliases": [
+    "RESTORE.EXE"
+   ],
+   "judge": "race",
+   "evidence": "RESTORE (microsoft/MS-DOS/v4.0/src/CMD (dir names))"
+  },
+  {
+   "name": "CHKDSK.EXE",
+   "aliases": [
+    "CHKDSK"
+   ],
+   "judge": "npe",
+   "evidence": "CHKDSK (microsoft/MS-DOS/v4.0/src/CMD (dir names))"
+  },
+  {
+   "name": "COMMAND.COM",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "COMMAND.COM (Wikipedia Category:Windows files (article titles))"
+  },
+  {
+   "name": "COMP.COM",
+   "aliases": [
+    "comp.exe"
+   ],
+   "judge": "race",
+   "evidence": "COMP (microsoft/MS-DOS/v4.0/src/CMD (dir names))"
+  },
+  {
+   "name": "DEBUG.EXE",
+   "aliases": [
+    "DEBUG.COM"
+   ],
+   "judge": "leak",
+   "evidence": "DEBUG (microsoft/MS-DOS/v4.0/src/CMD (dir names))"
+  },
+  {
+   "name": "DISKCOMP.COM",
+   "aliases": [
+    "DISKCOMP"
+   ],
+   "judge": "race",
+   "evidence": "DISKCOMP (microsoft/MS-DOS/v4.0/src/CMD (dir names))"
+  },
+  {
+   "name": "DISKCOPY.COM",
+   "aliases": [
+    "DISKCOPY"
+   ],
+   "judge": "leak",
+   "evidence": "DISKCOPY (microsoft/MS-DOS/v4.0/src/CMD (dir names))"
+  },
+  {
+   "name": "EDLIN.EXE",
+   "aliases": [
+    "EDLIN",
+    "EDLIN.COM"
+   ],
+   "judge": "leak",
+   "evidence": "EDLIN (microsoft/MS-DOS/v4.0/src/CMD (dir names))"
+  },
+  {
+   "name": "EXE2BIN.EXE",
+   "aliases": [
+    "EXE2BIN"
+   ],
+   "judge": "race",
+   "evidence": "EXE2BIN (microsoft/MS-DOS/v4.0/src/CMD (dir names))"
+  },
+  {
+   "name": "FASTOPEN.EXE",
+   "aliases": [
+    "FASTOPEN"
+   ],
+   "judge": "heisenbug",
+   "evidence": "FASTOPEN (microsoft/MS-DOS/v4.0/src/CMD (dir names))"
+  },
+  {
+   "name": "FC.EXE",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "FC (microsoft/MS-DOS/v4.0/src/CMD (dir names))"
+  },
+  {
+   "name": "FDISK.EXE",
+   "aliases": [
+    "FDISK",
+    "FDISK.COM"
+   ],
+   "judge": "npe",
+   "evidence": "FDISK (microsoft/MS-DOS/v4.0/src/CMD (dir names))"
+  },
+  {
+   "name": "FILESYS.EXE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "FILESYS (microsoft/MS-DOS/v4.0/src/CMD (dir names))"
+  },
+  {
+   "name": "FIND.EXE",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "FIND (microsoft/MS-DOS/v4.0/src/CMD (dir names))"
+  },
+  {
+   "name": "FORMAT.COM",
+   "aliases": [
+    "format.exe"
+   ],
+   "judge": "npe",
+   "evidence": "FORMAT (microsoft/MS-DOS/v4.0/src/CMD (dir names))"
+  },
+  {
+   "name": "GRAFTABL.COM",
+   "aliases": [
+    "GRAFTABL"
+   ],
+   "judge": "heisenbug",
+   "evidence": "GRAFTABL (microsoft/MS-DOS/v4.0/src/CMD (dir names))"
+  },
+  {
+   "name": "GRAPHICS.COM",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "GRAPHICS (microsoft/MS-DOS/v4.0/src/CMD (dir names))"
+  },
+  {
+   "name": "IFSFUNC.EXE",
+   "aliases": [
+    "IFSFUNC"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IFSFUNC (microsoft/MS-DOS/v4.0/src/CMD (dir names))"
+  },
+  {
+   "name": "JOIN.EXE",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "JOIN (microsoft/MS-DOS/v4.0/src/CMD (dir names))"
+  },
+  {
+   "name": "KEYB.COM",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "KEYB (microsoft/MS-DOS/v4.0/src/CMD (dir names))"
+  },
+  {
+   "name": "LABEL.EXE",
+   "aliases": [
+    "LABEL.COM"
+   ],
+   "judge": "race",
+   "evidence": "LABEL (microsoft/MS-DOS/v4.0/src/CMD (dir names))"
+  },
+  {
+   "name": "MEM.EXE",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "MEM (microsoft/MS-DOS/v4.0/src/CMD (dir names))"
+  },
+  {
+   "name": "MODE.COM",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "MODE (microsoft/MS-DOS/v4.0/src/CMD (dir names))"
+  },
+  {
+   "name": "MORE.COM",
+   "aliases": [
+    "more.exe"
+   ],
+   "judge": "race",
+   "evidence": "MORE (microsoft/MS-DOS/v4.0/src/CMD (dir names))"
+  },
+  {
+   "name": "NLSFUNC.EXE",
+   "aliases": [
+    "NLSFUNC"
+   ],
+   "judge": "heisenbug",
+   "evidence": "NLSFUNC (microsoft/MS-DOS/v4.0/src/CMD (dir names))"
+  },
+  {
+   "name": "PRINT.EXE",
+   "aliases": [
+    "PRINT.COM"
+   ],
+   "judge": "race",
+   "evidence": "PRINT (microsoft/MS-DOS/v4.0/src/CMD (dir names))"
+  },
+  {
+   "name": "RECOVER.EXE",
+   "aliases": [
+    "RECOVER.COM"
+   ],
+   "judge": "race",
+   "evidence": "RECOVER (microsoft/MS-DOS/v4.0/src/CMD (dir names))"
+  },
+  {
+   "name": "REPLACE.EXE",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "REPLACE (microsoft/MS-DOS/v4.0/src/CMD (dir names))"
+  },
+  {
+   "name": "SHARE.EXE",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "SHARE (microsoft/MS-DOS/v4.0/src/CMD (dir names))"
+  },
+  {
+   "name": "SORT.EXE",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "SORT (microsoft/MS-DOS/v4.0/src/CMD (dir names))"
+  },
+  {
+   "name": "SUBST.EXE",
+   "aliases": [
+    "SUBST"
+   ],
+   "judge": "leak",
+   "evidence": "SUBST (microsoft/MS-DOS/v4.0/src/CMD (dir names))"
+  },
+  {
+   "name": "SYS.COM",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "SYS (microsoft/MS-DOS/v4.0/src/CMD (dir names))"
+  },
+  {
+   "name": "TREE.COM",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "TREE (microsoft/MS-DOS/v4.0/src/CMD (dir names))"
+  },
+  {
+   "name": "XCOPY.EXE",
+   "aliases": [
+    "XCOPY"
+   ],
+   "judge": "leak",
+   "evidence": "XCOPY (microsoft/MS-DOS/v4.0/src/CMD (dir names))"
+  },
+  {
+   "name": "ANSI.SYS",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "ANSI.SYS (Wikipedia Category:DOS files (article titles))"
+  },
+  {
+   "name": "COUNTRY.SYS",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "SYS (microsoft/MS-DOS/v4.0/src/CMD (dir names))"
+  },
+  {
+   "name": "DISPLAY.SYS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SYS (microsoft/MS-DOS/v4.0/src/CMD (dir names))"
+  },
+  {
+   "name": "DRIVER.SYS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SYS (microsoft/MS-DOS/v4.0/src/CMD (dir names))"
+  },
+  {
+   "name": "KEYBOARD.SYS",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "SYS (microsoft/MS-DOS/v4.0/src/CMD (dir names))"
+  },
+  {
+   "name": "PRINTER.SYS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SYS (microsoft/MS-DOS/v4.0/src/CMD (dir names))"
+  },
+  {
+   "name": "RAMDRIVE.SYS",
+   "aliases": [
+    "RAMDRIVE"
+   ],
+   "judge": "race",
+   "evidence": "RAMDRIVE (microsoft/MS-DOS/v4.0/src/DEV (dir names))"
+  },
+  {
+   "name": "SMARTDRV.EXE",
+   "aliases": [
+    "SMARTDRV",
+    "SMARTDRV.SYS"
+   ],
+   "judge": "leak",
+   "evidence": "SMARTDRV (microsoft/MS-DOS/v4.0/src/DEV (dir names))"
+  },
+  {
+   "name": "VDISK.SYS",
+   "aliases": [
+    "VDISK"
+   ],
+   "judge": "heisenbug",
+   "evidence": "VDISK (microsoft/MS-DOS/v4.0/src/DEV (dir names))"
+  },
+  {
+   "name": "XMA2EMS.SYS",
+   "aliases": [
+    "XMA2EMS"
+   ],
+   "judge": "heisenbug",
+   "evidence": "XMA2EMS (microsoft/MS-DOS/v4.0/src/DEV (dir names))"
+  },
+  {
+   "name": "XMAEM.SYS",
+   "aliases": [
+    "XMAEM"
+   ],
+   "judge": "heisenbug",
+   "evidence": "XMAEM (microsoft/MS-DOS/v4.0/src/DEV (dir names))"
+  },
+  {
+   "name": "HIMEM.SYS",
+   "aliases": [
+    "HIMEM"
+   ],
+   "judge": "leak",
+   "evidence": "HIMEM.SYS (Wikipedia Category:Windows files (article titles))"
+  },
+  {
+   "name": "LOGO.SYS",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "LOGO.SYS (Wikipedia Category:Windows files (article titles))"
+  },
+  {
+   "name": "ntdetect.com",
+   "aliases": [
+    "ntdetect"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Ntdetect.com (Wikipedia Category:Windows files (article titles))"
+  },
+  {
+   "name": "ntoskrnl.exe",
+   "aliases": [
+    "ntoskrnl"
+   ],
+   "judge": "leak",
+   "evidence": "Ntoskrnl.exe (Wikipedia Category:Windows files (article titles))"
+  },
+  {
+   "name": "SULFNBK.EXE",
+   "aliases": [
+    "SULFNBK"
+   ],
+   "judge": "heisenbug",
+   "evidence": "SULFNBK.EXE (Wikipedia Category:Windows files (article titles))"
+  },
+  {
+   "name": "SYSTEM.INI",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "SYSTEM.INI (Wikipedia Category:Windows files (article titles))"
+  },
+  {
+   "name": "svchost.exe",
+   "aliases": [
+    "svchost"
+   ],
+   "judge": "npe",
+   "evidence": "Svchost.exe (Wikipedia Category:Windows files (article titles))"
+  },
+  {
+   "name": "Temporary Internet Files",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Temporary Internet Files (Wikipedia Category:Windows files (article titles))"
+  },
+  {
+   "name": "WIN.COM",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "WIN.COM (Wikipedia Category:Windows files (article titles))"
+  },
+  {
+   "name": "WIN.INI",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "WIN.INI (Wikipedia Category:Windows files (article titles))"
+  },
+  {
+   "name": "thumbcache.db",
+   "aliases": [
+    "thumbcache"
+   ],
+   "judge": "race",
+   "evidence": "unverified: no line names it; the filter cites Windows thumbnail cache (Wikipedia Category:Windows files (article titles))"
+  },
+  {
+   "name": "bootcfg.exe",
+   "aliases": [
+    "bootcfg"
+   ],
+   "judge": "race",
+   "evidence": "Bootcfg (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "Briefcase",
+   "aliases": [
+    "My Briefcase"
+   ],
+   "judge": "race",
+   "evidence": "Briefcase (Microsoft Windows) (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "curl.exe",
+   "aliases": [
+    "curl"
+   ],
+   "judge": "leak",
+   "evidence": "CURL (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "cacls.exe",
+   "aliases": [
+    "cacls"
+   ],
+   "judge": "race",
+   "evidence": "Cacls (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "cardfile.exe",
+   "aliases": [
+    "cardfile"
+   ],
+   "judge": "race",
+   "evidence": "Cardfile (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "choice.exe",
+   "aliases": [
+    "CHOICE.COM"
+   ],
+   "judge": "race",
+   "evidence": ".exe (Wikipedia Category:DOS files (article titles))"
+  },
+  {
+   "name": "convert.exe",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".exe (Wikipedia Category:DOS files (article titles))"
+  },
+  {
+   "name": "DELTREE.EXE",
+   "aliases": [
+    "DELTREE"
+   ],
+   "judge": "leak",
+   "evidence": "DELTREE (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "DOSKEY.COM",
+   "aliases": [
+    "DOSKEY",
+    "doskey.exe"
+   ],
+   "judge": "leak",
+   "evidence": "DOSKEY (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "diskpart.exe",
+   "aliases": [
+    "diskpart"
+   ],
+   "judge": "leak",
+   "evidence": "Diskpart (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "finger.exe",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".exe (Wikipedia Category:DOS files (article titles))"
+  },
+  {
+   "name": "findstr.exe",
+   "aliases": [
+    "findstr"
+   ],
+   "judge": "leak",
+   "evidence": "Findstr (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "forfiles.exe",
+   "aliases": [
+    "forfiles"
+   ],
+   "judge": "race",
+   "evidence": "Forfiles (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "help.exe",
+   "aliases": [
+    "HELP.COM"
+   ],
+   "judge": "race",
+   "evidence": ".exe (Wikipedia Category:DOS files (article titles))"
+  },
+  {
+   "name": "ipconfig.exe",
+   "aliases": [
+    "ipconfig"
+   ],
+   "judge": "npe",
+   "evidence": "Ipconfig (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "jdbgmgr.exe",
+   "aliases": [
+    "jdbgmgr"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Jdbgmgr.exe virus hoax (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "LMHOSTS",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "LMHOSTS (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "MSCDEX.EXE",
+   "aliases": [
+    "MSCDEX"
+   ],
+   "judge": "leak",
+   "evidence": "MSCDEX (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "msconfig.exe",
+   "aliases": [
+    "msconfig"
+   ],
+   "judge": "leak",
+   "evidence": "MSConfig (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "SCANDISK.EXE",
+   "aliases": [
+    "SCANDISK"
+   ],
+   "judge": "leak",
+   "evidence": "Microsoft ScanDisk (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "My Documents",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "My Documents (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "NTLDR",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "NTLDR (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "IA64ldr.efi",
+   "aliases": [
+    "IA64ldr"
+   ],
+   "judge": "heisenbug",
+   "evidence": "NTLDR, IA64ldr, Winload (Wikipedia page: List of Microsoft Windows components (list entries))"
+  },
+  {
+   "name": "winload.exe",
+   "aliases": [
+    "winload"
+   ],
+   "judge": "race",
+   "evidence": "NTLDR, IA64ldr, Winload (Wikipedia page: List of Microsoft Windows components (list entries))"
+  },
+  {
+   "name": "net.exe",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".exe (Wikipedia Category:DOS files (article titles))"
+  },
+  {
+   "name": "netsh.exe",
+   "aliases": [
+    "netsh"
+   ],
+   "judge": "leak",
+   "evidence": "Netsh (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "netstat.exe",
+   "aliases": [
+    "netstat"
+   ],
+   "judge": "leak",
+   "evidence": "Netstat (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "nslookup.exe",
+   "aliases": [
+    "nslookup"
+   ],
+   "judge": "leak",
+   "evidence": "Nslookup (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "pathping.exe",
+   "aliases": [
+    "pathping"
+   ],
+   "judge": "race",
+   "evidence": "PathPing (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "pax.exe",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".exe (Wikipedia Category:DOS files (article titles))"
+  },
+  {
+   "name": "ping.exe",
+   "aliases": [
+    "ping"
+   ],
+   "judge": "npe",
+   "evidence": "PathPing (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "powershell.exe",
+   "aliases": [
+    "powershell",
+    "Windows PowerShell"
+   ],
+   "judge": "npe",
+   "evidence": "PowerShell (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "regsvr32.exe",
+   "aliases": [
+    "regsvr32"
+   ],
+   "judge": "leak",
+   "evidence": "Regsvr32 (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "reversi.exe",
+   "aliases": [
+    "reversi"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Reversi (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "robocopy.exe",
+   "aliases": [
+    "robocopy"
+   ],
+   "judge": "leak",
+   "evidence": "Robocopy (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "route.exe",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".exe (Wikipedia Category:DOS files (article titles))"
+  },
+  {
+   "name": "runas.exe",
+   "aliases": [
+    "runas"
+   ],
+   "judge": "race",
+   "evidence": "Runas (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "ssh-agent.exe",
+   "aliases": [
+    "ssh-agent"
+   ],
+   "judge": "race",
+   "evidence": "Ssh-agent (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "ssh-keygen.exe",
+   "aliases": [
+    "ssh-keygen"
+   ],
+   "judge": "race",
+   "evidence": "Ssh-keygen (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "sysedit.exe",
+   "aliases": [
+    "sysedit"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Sysedit (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "tar.exe",
+   "aliases": [
+    "tar"
+   ],
+   "judge": "race",
+   "evidence": "Tar (computing) (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "tasklist.exe",
+   "aliases": [
+    "tasklist"
+   ],
+   "judge": "leak",
+   "evidence": "Tasklist (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "timeout.exe",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".exe (Wikipedia Category:DOS files (article titles))"
+  },
+  {
+   "name": "wbadmin.exe",
+   "aliases": [
+    "wbadmin"
+   ],
+   "judge": "heisenbug",
+   "evidence": "WBAdmin (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "whoami.exe",
+   "aliases": [
+    "whoami"
+   ],
+   "judge": "leak",
+   "evidence": "Whoami (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "winhelp.exe",
+   "aliases": [
+    "WinHelp"
+   ],
+   "judge": "race",
+   "evidence": "WinHelp (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "winusb.sys",
+   "aliases": [
+    "WinUSB",
+    "winusb.dll"
+   ],
+   "judge": "heisenbug",
+   "evidence": "WinUSB (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "notepad.exe",
+   "aliases": [
+    "notepad"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Windows Notepad (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "winlogon.exe",
+   "aliases": [
+    "winlogon"
+   ],
+   "judge": "leak",
+   "evidence": "Winlogon (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "winsock.dll",
+   "aliases": [
+    "winsock"
+   ],
+   "judge": "race",
+   "evidence": "Trumpet Winsock (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "unidrv.dll",
+   "aliases": [
+    "unidrv"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Unidrv (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "at.exe",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".exe (Wikipedia Category:DOS files (article titles))"
+  },
+  {
+   "name": "shutdown.exe",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": ".exe (Wikipedia Category:DOS files (article titles))"
+  },
+  {
+   "name": "Start Menu",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Start menu (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "narrator.exe",
+   "aliases": [
+    "narrator"
+   ],
+   "judge": "race",
+   "evidence": "Narrator (Windows) (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "IBMBIO.COM",
+   "aliases": [
+    "IBMBIO"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBMBIO.COM (Wikipedia Category:DOS files (article titles))"
+  },
+  {
+   "name": "IBMDOS.COM",
+   "aliases": [
+    "IBMDOS"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBMDOS.COM (Wikipedia Category:DOS files (article titles))"
+  },
+  {
+   "name": "IO.SYS",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "IO.SYS (Wikipedia Category:DOS files (article titles))"
+  },
+  {
+   "name": "MSDOS.SYS",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "MSDOS.SYS (Wikipedia Category:DOS files (article titles))"
+  },
+  {
+   "name": "AUTOEXEC.BAT",
+   "aliases": [
+    "AUTOEXEC"
+   ],
+   "judge": "off-by-one",
+   "evidence": "AUTOEXEC.BAT (Wikipedia Category:DOS files (article titles))"
+  },
+  {
+   "name": "CONFIG.SYS",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "CONFIG.SYS (Wikipedia Category:DOS files (article titles))"
+  },
+  {
+   "name": "DONKEY.BAS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DONKEY.BAS (Wikipedia Category:DOS files (article titles))"
+  },
+  {
+   "name": "EMM386.EXE",
+   "aliases": [
+    "EMM386"
+   ],
+   "judge": "race",
+   "evidence": "EMM386 (Wikipedia Category:External DOS commands (article titles))"
+  },
+  {
+   "name": "autorun.inf",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Autorun.inf (Wikipedia Category:Configuration files (article titles))"
+  },
+  {
+   "name": "hosts",
+   "aliases": [
+    "hosts file"
+   ],
+   "judge": "npe",
+   "evidence": "Hosts (file) (Wikipedia Category:Configuration files (article titles))"
+  },
+  {
+   "name": "osk.exe",
+   "aliases": [
+    "osk"
+   ],
+   "judge": "race",
+   "evidence": "On-Screen Keyboard (osk.exe) (Wikipedia page: List of Microsoft Windows components (list entries))"
+  },
+  {
+   "name": "iexpress.exe",
+   "aliases": [
+    "iexpress"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IExpress (Wikipedia page: List of Microsoft Windows components (list entries))"
+  },
+  {
+   "name": "freecell.exe",
+   "aliases": [
+    "freecell"
+   ],
+   "judge": "leak",
+   "evidence": "FreeCell (Wikipedia page: List of Microsoft Windows components (list entries))"
+  },
+  {
+   "name": "hal.dll",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "hal.dll (Wikipedia page: List of Microsoft Windows components (list entries))"
+  },
+  {
+   "name": "kernel32.dll",
+   "aliases": [
+    "kernel32"
+   ],
+   "judge": "npe",
+   "evidence": "kernel32.dll (Wikipedia page: List of Microsoft Windows components (list entries))"
+  },
+  {
+   "name": "cmd.exe",
+   "aliases": [
+    "cmd"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Cmd.exe (Wikipedia page: List of Microsoft Windows components (list entries))"
+  },
+  {
+   "name": "netdom.exe",
+   "aliases": [
+    "netdom"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Netdom.exe: Windows Domain Manager (Wikipedia page: List of Microsoft Windows components (list entries))"
+  },
+  {
+   "name": "QBASIC.EXE",
+   "aliases": [
+    "QBasic"
+   ],
+   "judge": "leak",
+   "evidence": "QBasic (Wikipedia page: List of Microsoft Windows components (list entries))"
+  },
+  {
+   "name": "syskey.exe",
+   "aliases": [
+    "syskey"
+   ],
+   "judge": "race",
+   "evidence": "SYSKEY (Wikipedia page: List of Microsoft Windows components (list entries))"
+  },
+  {
+   "name": "BASICA.COM",
+   "aliases": [
+    "BASICA",
+    "BASIC.COM"
+   ],
+   "judge": "race",
+   "evidence": "BASIC and BASICA (Wikipedia page: List of DOS commands (list entries))"
+  },
+  {
+   "name": "chcp.com",
+   "aliases": [
+    "chcp"
+   ],
+   "judge": "race",
+   "evidence": "CHCP (Wikipedia page: List of DOS commands (list entries))"
+  },
+  {
+   "name": "DBLSPACE.BIN",
+   "aliases": [
+    "DBLSPACE",
+    "DBLSPACE.EXE"
+   ],
+   "judge": "heisenbug",
+   "evidence": "DBLSPACE (Wikipedia page: List of DOS commands (list entries))"
+  },
+  {
+   "name": "DEFRAG.EXE",
+   "aliases": [
+    "DEFRAG"
+   ],
+   "judge": "leak",
+   "evidence": "DEFRAG (Wikipedia page: List of DOS commands (list entries))"
+  },
+  {
+   "name": "DRVSPACE.BIN",
+   "aliases": [
+    "DRVSPACE",
+    "DRVSPACE.EXE"
+   ],
+   "judge": "heisenbug",
+   "evidence": "DRVSPACE (Wikipedia page: List of DOS commands (list entries))"
+  },
+  {
+   "name": "EDIT.COM",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "EDIT (Wikipedia page: List of DOS commands (list entries))"
+  },
+  {
+   "name": "EXPAND.EXE",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".exe (Wikipedia Category:DOS files (article titles))"
+  },
+  {
+   "name": "FASTHELP.EXE",
+   "aliases": [
+    "FASTHELP"
+   ],
+   "judge": "heisenbug",
+   "evidence": "FASTHELP (Wikipedia page: List of DOS commands (list entries))"
+  },
+  {
+   "name": "INTERSVR.EXE",
+   "aliases": [
+    "INTERSVR"
+   ],
+   "judge": "heisenbug",
+   "evidence": "INTERSVR and INTERLNK (Wikipedia page: List of DOS commands (list entries))"
+  },
+  {
+   "name": "INTERLNK.EXE",
+   "aliases": [
+    "INTERLNK"
+   ],
+   "judge": "heisenbug",
+   "evidence": "INTERSVR and INTERLNK (Wikipedia page: List of DOS commands (list entries))"
+  },
+  {
+   "name": "LOADFIX.COM",
+   "aliases": [
+    "LOADFIX"
+   ],
+   "judge": "heisenbug",
+   "evidence": "LOADFIX (Wikipedia page: List of DOS commands (list entries))"
+  },
+  {
+   "name": "MEMMAKER.EXE",
+   "aliases": [
+    "MEMMAKER"
+   ],
+   "judge": "race",
+   "evidence": "MEMMAKER (Wikipedia page: List of DOS commands (list entries))"
+  },
+  {
+   "name": "MIRROR.COM",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MIRROR (Wikipedia page: List of DOS commands (list entries))"
+  },
+  {
+   "name": "MOVE.EXE",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".exe (Wikipedia Category:DOS files (article titles))"
+  },
+  {
+   "name": "MSAV.EXE",
+   "aliases": [
+    "MSAV"
+   ],
+   "judge": "heisenbug",
+   "evidence": "MSAV (Wikipedia page: List of DOS commands (list entries))"
+  },
+  {
+   "name": "MSBACKUP.EXE",
+   "aliases": [
+    "MSBACKUP"
+   ],
+   "judge": "race",
+   "evidence": "MSBACKUP (Wikipedia page: List of DOS commands (list entries))"
+  },
+  {
+   "name": "MSD.EXE",
+   "aliases": [
+    "MSD"
+   ],
+   "judge": "race",
+   "evidence": "MSD (Wikipedia page: List of DOS commands (list entries))"
+  },
+  {
+   "name": "MSHERC.COM",
+   "aliases": [
+    "MSHERC"
+   ],
+   "judge": "heisenbug",
+   "evidence": "MSHERC (Wikipedia page: List of DOS commands (list entries))"
+  },
+  {
+   "name": "POWER.EXE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".exe (Wikipedia Category:DOS files (article titles))"
+  },
+  {
+   "name": "SELECT.COM",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SELECT (Wikipedia page: List of DOS commands (list entries))"
+  },
+  {
+   "name": "SETUP.EXE",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": ".exe (Wikipedia Category:DOS files (article titles))"
+  },
+  {
+   "name": "SETVER.EXE",
+   "aliases": [
+    "SETVER"
+   ],
+   "judge": "race",
+   "evidence": "SETVER (Wikipedia page: List of DOS commands (list entries))"
+  },
+  {
+   "name": "SIZER.EXE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".exe (Wikipedia Category:DOS files (article titles))"
+  },
+  {
+   "name": "TELNET.EXE",
+   "aliases": [
+    "telnet"
+   ],
+   "judge": "leak",
+   "evidence": "TELNET (Wikipedia page: List of DOS commands (list entries))"
+  },
+  {
+   "name": "UNDELETE.EXE",
+   "aliases": [
+    "UNDELETE"
+   ],
+   "judge": "race",
+   "evidence": "UNDELETE (Wikipedia page: List of DOS commands (list entries))"
+  },
+  {
+   "name": "UNFORMAT.COM",
+   "aliases": [
+    "UNFORMAT"
+   ],
+   "judge": "race",
+   "evidence": "UNFORMAT (Wikipedia page: List of DOS commands (list entries))"
+  },
+  {
+   "name": "VSAFE.COM",
+   "aliases": [
+    "VSAFE"
+   ],
+   "judge": "heisenbug",
+   "evidence": "VSAFE (Wikipedia page: List of DOS commands (list entries))"
+  }
+ ],
+ "womm_candidates": [
+  "hal.dll",
+  "NTLDR",
+  "HIMEM.SYS"
+ ],
+ "bitflip_candidates": [
+  "DONKEY.BAS",
+  "SULFNBK.EXE",
+  "jdbgmgr.exe"
+ ]
+}

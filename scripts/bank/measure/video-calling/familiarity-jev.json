@@ -1,0 +1,510 @@
+{
+ "FaceTime": {
+  "score": 5.26,
+  "confidence": 0.54
+ },
+ "Discord": {
+  "score": 5.33,
+  "confidence": 0.66
+ },
+ "Google Meet": {
+  "score": 5.33,
+  "confidence": 0.6
+ },
+ "Zoom": {
+  "score": 6.21,
+  "confidence": 0.74
+ },
+ "Skype": {
+  "score": 5.63,
+  "confidence": 0.68
+ },
+ "Google Hangouts": {
+  "score": 4.26,
+  "confidence": 0.45
+ },
+ "Webex": {
+  "score": 4.03,
+  "confidence": 0.39
+ },
+ "TeamSpeak": {
+  "score": 3.18,
+  "confidence": 0.33
+ },
+ "Google Duo": {
+  "score": 3.51,
+  "confidence": 0.17
+ },
+ "Omegle": {
+  "score": 2.33,
+  "confidence": 0.3
+ },
+ "Xbox Party Chat": {
+  "score": 1.87,
+  "confidence": 0.54
+ },
+ "Google Voice": {
+  "score": 3.02,
+  "confidence": 0.38
+ },
+ "Mumble": {
+  "score": 2.54,
+  "confidence": 0.5
+ },
+ "Ventrilo": {
+  "score": 2.3,
+  "confidence": 0.48
+ },
+ "Jitsi Meet": {
+  "score": 3.57,
+  "confidence": 0.49
+ },
+ "GoTo Meeting": {
+  "score": 3.23,
+  "confidence": 0.31
+ },
+ "Vonage": {
+  "score": 1.76,
+  "confidence": 0.57
+ },
+ "magicJack": {
+  "score": 1.45,
+  "confidence": 0.72
+ },
+ "GameChat": {
+  "score": 0.74,
+  "confidence": 0.64
+ },
+ "RingCentral": {
+  "score": 2.49,
+  "confidence": 0.59
+ },
+ "Houseparty": {
+  "score": 2.06,
+  "confidence": 0.59
+ },
+ "NetMeeting": {
+  "score": 1.27,
+  "confidence": 0.66
+ },
+ "BlueJeans": {
+  "score": 1.94,
+  "confidence": 0.53
+ },
+ "BigBlueButton": {
+  "score": 1.75,
+  "confidence": 0.58
+ },
+ "Linphone": {
+  "score": 1.46,
+  "confidence": 0.64
+ },
+ "Nefsis": {
+  "score": 0.69,
+  "confidence": 0.65
+ },
+ "Netviewer": {
+  "score": 0.8,
+  "confidence": 0.62
+ },
+ "Nymgo": {
+  "score": 1.25,
+  "confidence": 0.64
+ },
+ "omNovia Web Conference": {
+  "score": 0.39,
+  "confidence": 0.82
+ },
+ "Phoner": {
+  "score": 1.07,
+  "confidence": 0.64
+ },
+ "PlaceWare": {
+  "score": 1.03,
+  "confidence": 0.66
+ },
+ "Placetel": {
+  "score": 1.0,
+  "confidence": 0.7
+ },
+ "QuteCom": {
+  "score": 0.76,
+  "confidence": 0.63
+ },
+ "Rounds": {
+  "score": 1.13,
+  "confidence": 0.44
+ },
+ "Scopia": {
+  "score": 0.92,
+  "confidence": 0.67
+ },
+ "SightSpeed": {
+  "score": 0.55,
+  "confidence": 0.74
+ },
+ "StarLeaf": {
+  "score": 1.13,
+  "confidence": 0.71
+ },
+ "TeamTalk": {
+  "score": 1.04,
+  "confidence": 0.67
+ },
+ "TokBox": {
+  "score": 1.2,
+  "confidence": 0.69
+ },
+ "Truphone": {
+  "score": 0.95,
+  "confidence": 0.74
+ },
+ "Twinkle": {
+  "score": 1.03,
+  "confidence": 0.5
+ },
+ "UppTalk": {
+  "score": 0.75,
+  "confidence": 0.64
+ },
+ "VSee": {
+  "score": 1.15,
+  "confidence": 0.72
+ },
+ "VenueGen": {
+  "score": 0.23,
+  "confidence": 0.9
+ },
+ "Voxeet": {
+  "score": 1.0,
+  "confidence": 0.7
+ },
+ "vzRoom": {
+  "score": 0.81,
+  "confidence": 0.58
+ },
+ "Waitroom": {
+  "score": 0.79,
+  "confidence": 0.62
+ },
+ "Yate": {
+  "score": 0.71,
+  "confidence": 0.65
+ },
+ "Keku": {
+  "score": 1.01,
+  "confidence": 0.48
+ },
+ "AT&T CallVantage": {
+  "score": 0.6,
+  "confidence": 0.7
+ },
+ "Grasshopper": {
+  "score": 1.26,
+  "confidence": 0.35
+ },
+ "Zello": {
+  "score": 1.56,
+  "confidence": 0.72
+ },
+ "Whereby": {
+  "score": 2.41,
+  "confidence": 0.53
+ },
+ "Jami": {
+  "score": 1.14,
+  "confidence": 0.7
+ },
+ "Roger Wilco": {
+  "score": 0.92,
+  "confidence": 0.51
+ },
+ "Alfaview": {
+  "score": 0.42,
+  "confidence": 0.8
+ },
+ "AnyMeeting": {
+  "score": 1.57,
+  "confidence": 0.66
+ },
+ "BigMarker": {
+  "score": 0.84,
+  "confidence": 0.73
+ },
+ "Blink": {
+  "score": 0.73,
+  "confidence": 0.65
+ },
+ "CoolTalk": {
+  "score": 0.73,
+  "confidence": 0.64
+ },
+ "Dimdim": {
+  "score": 0.82,
+  "confidence": 0.6
+ },
+ "Elluminate Live": {
+  "score": 0.95,
+  "confidence": 0.72
+ },
+ "Evercast": {
+  "score": 0.75,
+  "confidence": 0.64
+ },
+ "Eyeball Chat": {
+  "score": 0.71,
+  "confidence": 0.66
+ },
+ "Fluxer": {
+  "score": 0.44,
+  "confidence": 0.79
+ },
+ "Galene": {
+  "score": 0.7,
+  "confidence": 0.66
+ },
+ "Gizmo5": {
+  "score": 1.08,
+  "confidence": 0.67
+ },
+ "HamSphere": {
+  "score": 0.31,
+  "confidence": 0.86
+ },
+ "Highfive": {
+  "score": 1.47,
+  "confidence": 0.26
+ },
+ "IConnectHere": {
+  "score": 0.5,
+  "confidence": 0.78
+ },
+ "iMeet": {
+  "score": 1.41,
+  "confidence": 0.66
+ },
+ "Libon": {
+  "score": 1.24,
+  "confidence": 0.7
+ },
+ "Livestorm": {
+  "score": 1.65,
+  "confidence": 0.62
+ },
+ "Lyceum": {
+  "score": 0.58,
+  "confidence": 0.74
+ },
+ "Mikogo": {
+  "score": 1.09,
+  "confidence": 0.68
+ },
+ "Ekiga": {
+  "score": 0.87,
+  "confidence": 0.7
+ },
+ "Adobe Connect": {
+  "score": 1.2,
+  "confidence": 0.71
+ },
+ "Apache OpenMeetings": {
+  "score": 0.78,
+  "confidence": 0.68
+ },
+ "EchoLink": {
+  "score": 0.58,
+  "confidence": 0.72
+ },
+ "FreeConferenceCall.com": {
+  "score": 1.96,
+  "confidence": 0.51
+ },
+ "HCL Sametime": {
+  "score": 1.26,
+  "confidence": 0.64
+ },
+ "Hopin": {
+  "score": 1.67,
+  "confidence": 0.63
+ },
+ "Microsoft Office Live Meeting": {
+  "score": 1.56,
+  "confidence": 0.57
+ },
+ "Net2Phone": {
+  "score": 1.11,
+  "confidence": 0.73
+ },
+ "ooVoo": {
+  "score": 1.09,
+  "confidence": 0.78
+ },
+ "Vidyo": {
+  "score": 1.28,
+  "confidence": 0.68
+ },
+ "Yahoo Voice": {
+  "score": 0.62,
+  "confidence": 0.7
+ },
+ "Ooma": {
+  "score": 1.47,
+  "confidence": 0.73
+ },
+ "Sipgate": {
+  "score": 1.36,
+  "confidence": 0.68
+ },
+ "Azar": {
+  "score": 1.33,
+  "confidence": 0.78
+ },
+ "CU-SeeMe": {
+  "score": 0.9,
+  "confidence": 0.66
+ },
+ "Camfrog": {
+  "score": 1.07,
+  "confidence": 0.8
+ },
+ "Dialpad Meetings": {
+  "score": 2.19,
+  "confidence": 0.6
+ },
+ "Doxy.me": {
+  "score": 1.12,
+  "confidence": 0.82
+ },
+ "Fuze": {
+  "score": 1.43,
+  "confidence": 0.64
+ },
+ "Paltalk": {
+  "score": 1.16,
+  "confidence": 0.8
+ },
+ "Tinychat": {
+  "score": 0.95,
+  "confidence": 0.7
+ },
+ "Lifesize": {
+  "score": 1.42,
+  "confidence": 0.68
+ },
+ "GoTo Connect": {
+  "score": 1.72,
+  "confidence": 0.62
+ },
+ "JioMeet": {
+  "score": 1.55,
+  "confidence": 0.68
+ },
+ "MicroSIP": {
+  "score": 1.21,
+  "confidence": 0.7
+ },
+ "X-Lite": {
+  "score": 1.84,
+  "confidence": 0.46
+ },
+ "Freshtel": {
+  "score": 0.51,
+  "confidence": 0.78
+ },
+ "Jaxtr": {
+  "score": 0.59,
+  "confidence": 0.72
+ },
+ "TringMe": {
+  "score": 0.98,
+  "confidence": 0.52
+ },
+ "ConferenceXP": {
+  "score": 1.3,
+  "confidence": 0.6
+ },
+ "MeBeam": {
+  "score": 0.79,
+  "confidence": 0.62
+ },
+ "Telio": {
+  "score": 0.89,
+  "confidence": 0.58
+ },
+ "AT&T Connect": {
+  "score": 1.09,
+  "confidence": 0.76
+ },
+ "Genesys Meeting Center": {
+  "score": 1.23,
+  "confidence": 0.68
+ },
+ "InterCall Unified Meeting": {
+  "score": 1.15,
+  "confidence": 0.7
+ },
+ "PowWow365": {
+  "score": 0.94,
+  "confidence": 0.54
+ },
+ "TrueConf": {
+  "score": 1.1,
+  "confidence": 0.72
+ },
+ "VideoMost": {
+  "score": 0.98,
+  "confidence": 0.51
+ },
+ "WizIQ": {
+  "score": 0.75,
+  "confidence": 0.73
+ },
+ "Yuuguu": {
+  "score": 0.87,
+  "confidence": 0.54
+ },
+ "CoroCall": {
+  "score": 0.44,
+  "confidence": 0.8
+ },
+ "BBM Meetings": {
+  "score": 1.11,
+  "confidence": 0.68
+ },
+ "LoopUp": {
+  "score": 1.08,
+  "confidence": 0.45
+ },
+ "Mirial Softphone": {
+  "score": 0.54,
+  "confidence": 0.72
+ },
+ "RealPresence Desktop": {
+  "score": 1.04,
+  "confidence": 0.65
+ },
+ "Movi": {
+  "score": 0.69,
+  "confidence": 0.68
+ },
+ "Onsight Connect": {
+  "score": 0.52,
+  "confidence": 0.75
+ },
+ "Acrobits Softphone": {
+  "score": 0.75,
+  "confidence": 0.62
+ },
+ "Nautilus": {
+  "score": 0.62,
+  "confidence": 0.7
+ },
+ "ClearSea": {
+  "score": 0.38,
+  "confidence": 0.8
+ },
+ "Zoiper": {
+  "score": 1.64,
+  "confidence": 0.63
+ }
+}

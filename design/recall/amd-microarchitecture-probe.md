@@ -1,0 +1,132 @@
+# Head-recall probe: amd-microarchitecture (Name an AMD CPU microarchitecture)
+
+Head (31 probe answers with >= 1000 monthly Wikipedia views; probe written by claude-sonnet-5-5): 97% playable, bar 80%. All depths: 100 of 109 real probe answers are playable (92%); 2 only in the Inbox; 7 new ones added to the Inbox (5 more the judge was unsure of, not counted); 1 probe answers judged not members (out of scope or not real).
+
+## Misses by sub-kind
+- Bulldozer family: Bulldozer 2, Orochi
+- K-series lines: K11
+- Zen family: Zen 6c, Zen 7
+- core codenames: Mustang
+- die codenames: Barcelo, Hawk Point, Dragon Crest, Vermeer, Medusa Point, Sonoma Valley
+- low-power cores: Hondo, Wichita, Krishna
+
+## Inbox only (rejected in play until promoted)
+- Barcelo
+- Hawk Point
+
+## Judged
+- Zen 6c (×1): **to the Inbox** as Zen 6c (leak): It is AMD's announced dense variant of the Zen 6 core.
+- Zen 7 (×1): **to the Inbox** as Zen 7 (leak): AMD has publicly named Zen 7 on its CPU core roadmap.
+- K11 (×1): **to the Inbox** (judge unsure) as K11 (heisenbug): The label is sometimes informally attached to Family 11h or later designs, but I cannot confirm it as a real AMD name.
+- Bulldozer 2 (×1): **to the Inbox** (judge unsure) as Bulldozer 2 (race): It appears to be an informal label for Piledriver (enhanced Bulldozer), and I cannot confirm it as an established name.
+- Orochi (×1): **to the Inbox** as Orochi (heisenbug): Orochi is the codename of the Bulldozer die used in early FX and Opteron chips.
+- Hondo (×1): **to the Inbox** (judge unsure) as Hondo (heisenbug): Hondo is the Z-60 tablet APU codename, but it may only label a product built from the Ontario die.
+- Wichita (×1): **to the Inbox** as Wichita (heisenbug): Wichita was a publicly roadmapped, cancelled 28 nm Bobcat-based APU.
+- Krishna (×1): **to the Inbox** as Krishna (heisenbug): Krishna was a publicly roadmapped, cancelled 28 nm Bobcat-based APU.
+- Mustang (×1): **to the Inbox** as Mustang (heisenbug): Mustang was a publicly named, cancelled K7 Athlon core with a larger L2 cache.
+- Dragon Crest (×1): **to the Inbox** (judge unsure) as Dragon Crest (heisenbug): I cannot confirm this as an AMD CPU or APU codename, as distinct from Dragon Range.
+- Vermeer (×1): not an answer: The scope explicitly excludes Vermeer as a product-line codename built from shared dies.
+- Medusa Point (×1): **to the Inbox** as Medusa Point (heisenbug): It is the publicly reported codename of AMD's Zen 6 mobile APU.
+- Sonoma Valley (×1): **to the Inbox** (judge unsure) as Sonoma Valley (heisenbug): It has been reported as a low-end APU codename in leaks, but I cannot confirm it.
+
+## Covered
+- Zen
+- Zen 2
+- Zen 3
+- Zen 4
+- Zen 5
+- Zen+
+- Zen 6
+- Zen 4c
+- Zen 5c
+- Zen 3+
+- K6
+- K7
+- K8
+- K10
+- K5
+- K6-2
+- K6-III
+- K10.5
+- K12
+- K6-2+
+- K6-III+
+- K9
+- K5 SSA/5
+- NexGen Nx686
+- Bulldozer
+- Piledriver
+- Steamroller
+- Excavator
+- Carrizo
+- Zambezi
+- Vishera
+- Bristol Ridge
+- Stoney Ridge
+- Toronto
+- Godavari
+- Richland
+- Jaguar
+- Bobcat
+- Puma
+- Kabini
+- Temash
+- Beema
+- Mullins
+- Ontario
+- Zacate
+- Desna
+- Barton
+- Thunderbird
+- ClawHammer
+- Palomino
+- Thoroughbred
+- Venice
+- Sledgehammer
+- Greyhound
+- Sharptooth
+- Persephone
+- Thorton
+- Spitfire
+- Morgan
+- Applebred
+- Newcastle
+- Winchester
+- San Diego
+- Manchester
+- Toledo
+- Orleans
+- Windsor
+- Brisbane
+- Lancaster
+- Paris
+- Tyler
+- Thuban
+- Deneb
+- Zeppelin
+- Llano
+- Trinity
+- Kaveri
+- Renoir
+- Raven Ridge
+- Picasso
+- Cezanne
+- Rembrandt
+- Phoenix
+- Strix Point
+- Strix Halo
+- Lucienne
+- Mendocino
+- Phenom II Zosma
+- Propus
+- Regor
+- Callisto
+- Agena
+- Toliman
+- Heka
+- Istanbul
+- Shanghai
+- Magny-Cours
+- Lisbon
+- Sargas
+- Krackan Point

@@ -1,0 +1,200 @@
+{
+ "robot": [
+  {
+   "name": "ASIMO",
+   "aliases": [
+    "Honda ASIMO"
+   ],
+   "judge": "off-by-one",
+   "why": "Honda's humanoid robot"
+  },
+  {
+   "name": "AIBO",
+   "aliases": [
+    "Sony AIBO"
+   ],
+   "judge": "npe",
+   "why": "Sony's robot dog line"
+  },
+  {
+   "name": "Sophia",
+   "aliases": [
+    "Sophia the Robot"
+   ],
+   "judge": "npe",
+   "why": "Hanson Robotics humanoid"
+  },
+  {
+   "name": "da Vinci",
+   "aliases": [
+    "da Vinci Surgical System"
+   ],
+   "judge": "leak",
+   "why": "Teleoperated surgical robot"
+  },
+  {
+   "name": "HumanPlus",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "May be system, not robot"
+  },
+  {
+   "name": "Baxter",
+   "aliases": [
+    "Rethink Baxter"
+   ],
+   "judge": "race",
+   "why": "Rethink's collaborative robot"
+  },
+  {
+   "name": "PUMA",
+   "aliases": [
+    "Unimation PUMA",
+    "PUMA 560"
+   ],
+   "judge": "race",
+   "why": "Unimation industrial arm"
+  },
+  {
+   "name": "Kismet",
+   "aliases": [],
+   "judge": "race",
+   "why": "MIT social robot head"
+  },
+  {
+   "name": "PARO",
+   "aliases": [],
+   "judge": "race",
+   "why": "Therapeutic seal robot"
+  },
+  {
+   "name": "WABOT-1",
+   "aliases": [
+    "WABOT"
+   ],
+   "judge": "heisenbug",
+   "why": "Waseda's early humanoid"
+  },
+  {
+   "name": "Stanford Cart",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Early autonomous research vehicle"
+  },
+  {
+   "name": "Elektro",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Westinghouse's 1939 robot"
+  },
+  {
+   "name": "Nereus",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Robotic underwater research vehicle"
+  },
+  {
+   "name": "Stanley",
+   "aliases": [],
+   "judge": "race",
+   "why": "Stanford's Grand Challenge vehicle"
+  },
+  {
+   "name": "Cozmo",
+   "aliases": [
+    "Anki Cozmo"
+   ],
+   "judge": "race",
+   "why": "Anki consumer robot"
+  },
+  {
+   "name": "Braava",
+   "aliases": [
+    "iRobot Braava"
+   ],
+   "judge": "race",
+   "why": "iRobot mopping robot line"
+  },
+  {
+   "name": "Kiva",
+   "aliases": [
+    "Kiva robot"
+   ],
+   "judge": "race",
+   "why": "Warehouse drive robot"
+  },
+  {
+   "name": "TUG",
+   "aliases": [
+    "Aethon TUG"
+   ],
+   "judge": "heisenbug",
+   "why": "Aethon hospital delivery robot"
+  },
+  {
+   "name": "Arduino Robot",
+   "aliases": [],
+   "judge": "race",
+   "why": "Scope names this product"
+  },
+  {
+   "name": "ROBOTIS OP3",
+   "aliases": [
+    "OP3"
+   ],
+   "judge": "heisenbug",
+   "why": "Research humanoid model"
+  },
+  {
+   "name": "Unitree Go1",
+   "aliases": [],
+   "judge": "race",
+   "why": "Unitree quadruped model"
+  },
+  {
+   "name": "UR10",
+   "aliases": [
+    "UR10e",
+    "Universal Robots UR10"
+   ],
+   "judge": "race",
+   "why": "Universal Robots cobot arm"
+  },
+  {
+   "name": "Lyappa arm",
+   "aliases": [
+    "Lyappa"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Mir docking arm; robot status unclear"
+  },
+  {
+   "name": "Lunokhod 0",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Built rover, lost at launch"
+  },
+  {
+   "name": "Lunokhod 2",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Soviet lunar rover"
+  },
+  {
+   "name": "Lunokhod 3",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Built rover, never launched"
+  },
+  {
+   "name": "Yutu-2",
+   "aliases": [
+    "Yutu 2"
+   ],
+   "judge": "heisenbug",
+   "why": "Chinese lunar rover"
+  }
+ ]
+}

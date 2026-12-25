@@ -1,0 +1,202 @@
+[
+ {
+  "name": "DMCA",
+  "aliases": [
+   "Digital Millennium Copyright Act",
+   "Digital Millennium Copyright"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "COPPA",
+  "aliases": [
+   "Children's Online Privacy Protection Act",
+   "Childrens Online Privacy Protection Act"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Patriot Act",
+  "aliases": [
+   "USA PATRIOT Act",
+   "USA Patriot Act",
+   "PATRIOT Act"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "CFAA",
+  "aliases": [
+   "Computer Fraud and Abuse Act",
+   "Computer Fraud & Abuse Act"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Section 230",
+  "aliases": [
+   "Section 230 of the Communications Decency Act",
+   "47 USC 230",
+   "CDA 230"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "HIPAA",
+  "aliases": [
+   "Health Insurance Portability and Accountability Act"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "CCPA",
+  "aliases": [
+   "California Consumer Privacy Act"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "CAN-SPAM Act",
+  "aliases": [
+   "CAN-SPAM",
+   "CANSPAM",
+   "Controlling the Assault of Non-Solicited Pornography and Marketing Act"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Computer Misuse Act",
+  "aliases": [
+   "Computer Misuse Act 1990",
+   "CMA 1990"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "ECPA",
+  "aliases": [
+   "Electronic Communications Privacy Act"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Sarbanes-Oxley",
+  "aliases": [
+   "Sarbanes-Oxley Act",
+   "SOX",
+   "Sarbanes Oxley"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "FERPA",
+  "aliases": [
+   "Family Educational Rights and Privacy Act"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Communications Decency Act",
+  "aliases": [
+   "CDA",
+   "Communications Decency Act of 1996"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Online Safety Act",
+  "aliases": [
+   "UK Online Safety Act",
+   "Online Safety Act 2023"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "GDPR",
+  "aliases": [
+   "General Data Protection Regulation",
+   "EU GDPR",
+   "Regulation 2016/679"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Digital Services Act",
+  "aliases": [
+   "DSA",
+   "EU Digital Services Act"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "AI Act",
+  "aliases": [
+   "EU AI Act",
+   "Artificial Intelligence Act"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Digital Markets Act",
+  "aliases": [
+   "DMA",
+   "EU Digital Markets Act"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "ePrivacy Directive",
+  "aliases": [
+   "Cookie Law",
+   "Directive 2002/58/EC",
+   "EU Cookie Directive"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "NIS2",
+  "aliases": [
+   "NIS2 Directive",
+   "Directive 2022/2555"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "SOPA",
+  "aliases": [
+   "Stop Online Piracy Act"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "PIPA",
+  "aliases": [
+   "PROTECT IP Act",
+   "Protect IP Act",
+   "PROTECT IP"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "CISPA",
+  "aliases": [
+   "Cyber Intelligence Sharing and Protection Act"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "EARN IT Act",
+  "aliases": [
+   "EARN IT",
+   "Eliminating Abusive and Rampant Neglect of Interactive Technologies Act"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Kids Online Safety Act",
+  "aliases": [
+   "KOSA"
+  ],
+  "tier": "npe"
+ }
+]

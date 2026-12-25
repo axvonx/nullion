@@ -1,0 +1,93 @@
+{
+ "smartphone-line": [
+  {
+   "name": "LG Optimus",
+   "aliases": [
+    "Optimus",
+    "Optimus G",
+    "LG Optimus G"
+   ],
+   "judge": "leak",
+   "evidence": "Optimus series (Wikipedia page: List of LG mobile phones (list entries))"
+  },
+  {
+   "name": "LG G series",
+   "aliases": [
+    "LG G",
+    "LG G Flex",
+    "G Flex"
+   ],
+   "judge": "leak",
+   "evidence": "LG VS880 (LG G Vista™) (Wikipedia page: List of LG mobile phones (list entries))"
+  },
+  {
+   "name": "LG V series",
+   "aliases": [
+    "LG V",
+    "LG V ThinQ"
+   ],
+   "judge": "race",
+   "evidence": "V series (Wikipedia page: List of LG mobile phones (list entries))"
+  },
+  {
+   "name": "LG Q series",
+   "aliases": [
+    "LG Q"
+   ],
+   "judge": "race",
+   "evidence": "unverified: no line names it; the filter cites LG Q92 5G (Wikipedia page: List of LG mobile phones (list entries))"
+  },
+  {
+   "name": "LG K series",
+   "aliases": [
+    "LG K"
+   ],
+   "judge": "race",
+   "evidence": "unverified: no line names it; the filter cites LG K51 (Wikipedia page: List of LG mobile phones (list entries))"
+  },
+  {
+   "name": "LG W series",
+   "aliases": [
+    "LG W"
+   ],
+   "judge": "heisenbug",
+   "evidence": "W Series (Wikipedia page: List of LG mobile phones (list entries))"
+  },
+  {
+   "name": "LG X series",
+   "aliases": [
+    "LG X"
+   ],
+   "judge": "race",
+   "evidence": "LG X Venture (Wikipedia page: List of LG mobile phones (list entries))"
+  },
+  {
+   "name": "LG Stylo",
+   "aliases": [
+    "Stylo",
+    "LG G Stylo"
+   ],
+   "judge": "race",
+   "evidence": "LG Stylo Series (Wikipedia page: List of LG mobile phones (list entries))"
+  },
+  {
+   "name": "Nexus",
+   "aliases": [
+    "Google Nexus",
+    "LG Google Nexus"
+   ],
+   "judge": "leak",
+   "evidence": "LG Google Nexus 5 (Wikipedia page: List of LG mobile phones (list entries))"
+  }
+ ],
+ "womm_candidates": [
+  "Nexus",
+  "LG Optimus",
+  "LG G series"
+ ],
+ "bitflip_candidates": [
+  "LG W series",
+  "LG Stylo",
+  "LG X series"
+ ]
+}

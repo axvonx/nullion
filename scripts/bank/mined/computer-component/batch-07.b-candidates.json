@@ -1,0 +1,509 @@
+{
+ "computer-component": [
+  {
+   "name": "CPU",
+   "aliases": [
+    "processor",
+    "central processing unit"
+   ],
+   "judge": "off-by-one",
+   "evidence": "2  being processor (kernel (head nouns: card, chip, chipset, controller, coprocessor, processor, board, daughterboard, backplane, module, memory, RAM, ROM, DIMM, drive, disk, heatsink, sink, cooler, fan, pump, radiator, socket, slot, header, connector, jumper, cable, switch, capacitor, resistor, inductor, transistor, MOSFET, diode, regulator, oscillator, generator, battery, bridge, adapter, accelerator, sensor, speaker, LED, clock, timer))"
+  },
+  {
+   "name": "RAM",
+   "aliases": [
+    "memory"
+   ],
+   "judge": "off-by-one",
+   "evidence": "2  x memory (kernel (head nouns: card, chip, chipset, controller, coprocessor, processor, board, daughterboard, backplane, module, memory, RAM, ROM, DIMM, drive, disk, heatsink, sink, cooler, fan, pump, radiator, socket, slot, header, connector, jumper, cable, switch, capacitor, resistor, inductor, transistor, MOSFET, diode, regulator, oscillator, generator, battery, bridge, adapter, accelerator, sensor, speaker, LED, clock, timer))"
+  },
+  {
+   "name": "motherboard",
+   "aliases": [
+    "baseboard",
+    "mainboard"
+   ],
+   "judge": "off-by-one",
+   "evidence": "2  motherboard fan (kernel (head nouns: card, chip, chipset, controller, coprocessor, processor, board, daughterboard, backplane, module, memory, RAM, ROM, DIMM, drive, disk, heatsink, sink, cooler, fan, pump, radiator, socket, slot, header, connector, jumper, cable, switch, capacitor, resistor, inductor, transistor, MOSFET, diode, regulator, oscillator, generator, battery, bridge, adapter, accelerator, sensor, speaker, LED, clock, timer))"
+  },
+  {
+   "name": "graphics card",
+   "aliases": [
+    "GPU",
+    "video card",
+    "video adapter",
+    "graphics controller"
+   ],
+   "judge": "off-by-one",
+   "evidence": "2  gpu virtual memory (kernel (head nouns: card, chip, chipset, controller, coprocessor, processor, board, daughterboard, backplane, module, memory, RAM, ROM, DIMM, drive, disk, heatsink, sink, cooler, fan, pump, radiator, socket, slot, header, connector, jumper, cable, switch, capacitor, resistor, inductor, transistor, MOSFET, diode, regulator, oscillator, generator, battery, bridge, adapter, accelerator, sensor, speaker, LED, clock, timer))"
+  },
+  {
+   "name": "hard drive",
+   "aliases": [
+    "hard disk",
+    "HDD",
+    "disk drive",
+    "SCSI disk",
+    "SAS disk"
+   ],
+   "judge": "npe",
+   "evidence": "2  second scsi disk (kernel (head nouns: card, chip, chipset, controller, coprocessor, processor, board, daughterboard, backplane, module, memory, RAM, ROM, DIMM, drive, disk, heatsink, sink, cooler, fan, pump, radiator, socket, slot, header, connector, jumper, cable, switch, capacitor, resistor, inductor, transistor, MOSFET, diode, regulator, oscillator, generator, battery, bridge, adapter, accelerator, sensor, speaker, LED, clock, timer))"
+  },
+  {
+   "name": "SSD",
+   "aliases": [
+    "solid-state drive",
+    "ZNS drive"
+   ],
+   "judge": "npe",
+   "evidence": "2  zns drive (kernel (head nouns: card, chip, chipset, controller, coprocessor, processor, board, daughterboard, backplane, module, memory, RAM, ROM, DIMM, drive, disk, heatsink, sink, cooler, fan, pump, radiator, socket, slot, header, connector, jumper, cable, switch, capacitor, resistor, inductor, transistor, MOSFET, diode, regulator, oscillator, generator, battery, bridge, adapter, accelerator, sensor, speaker, LED, clock, timer))"
+  },
+  {
+   "name": "optical drive",
+   "aliases": [
+    "CD drive",
+    "CD-ROM drive"
+   ],
+   "judge": "leak",
+   "evidence": "2  scsi cd-rom drive (kernel (head nouns: card, chip, chipset, controller, coprocessor, processor, board, daughterboard, backplane, module, memory, RAM, ROM, DIMM, drive, disk, heatsink, sink, cooler, fan, pump, radiator, socket, slot, header, connector, jumper, cable, switch, capacitor, resistor, inductor, transistor, MOSFET, diode, regulator, oscillator, generator, battery, bridge, adapter, accelerator, sensor, speaker, LED, clock, timer))"
+  },
+  {
+   "name": "Zip drive",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "2  zip drive (kernel (head nouns: card, chip, chipset, controller, coprocessor, processor, board, daughterboard, backplane, module, memory, RAM, ROM, DIMM, drive, disk, heatsink, sink, cooler, fan, pump, radiator, socket, slot, header, connector, jumper, cable, switch, capacitor, resistor, inductor, transistor, MOSFET, diode, regulator, oscillator, generator, battery, bridge, adapter, accelerator, sensor, speaker, LED, clock, timer))"
+  },
+  {
+   "name": "DIMM",
+   "aliases": [
+    "dual in-line memory module"
+   ],
+   "judge": "leak",
+   "evidence": "2  third dimm (kernel (head nouns: card, chip, chipset, controller, coprocessor, processor, board, daughterboard, backplane, module, memory, RAM, ROM, DIMM, drive, disk, heatsink, sink, cooler, fan, pump, radiator, socket, slot, header, connector, jumper, cable, switch, capacitor, resistor, inductor, transistor, MOSFET, diode, regulator, oscillator, generator, battery, bridge, adapter, accelerator, sensor, speaker, LED, clock, timer))"
+  },
+  {
+   "name": "video RAM",
+   "aliases": [
+    "VRAM",
+    "video memory",
+    "graphics memory"
+   ],
+   "judge": "leak",
+   "evidence": "2  graphics memory (kernel (head nouns: card, chip, chipset, controller, coprocessor, processor, board, daughterboard, backplane, module, memory, RAM, ROM, DIMM, drive, disk, heatsink, sink, cooler, fan, pump, radiator, socket, slot, header, connector, jumper, cable, switch, capacitor, resistor, inductor, transistor, MOSFET, diode, regulator, oscillator, generator, battery, bridge, adapter, accelerator, sensor, speaker, LED, clock, timer))"
+  },
+  {
+   "name": "high bandwidth memory",
+   "aliases": [
+    "HBM"
+   ],
+   "judge": "race",
+   "evidence": "2  high bandwidth memory (kernel (head nouns: card, chip, chipset, controller, coprocessor, processor, board, daughterboard, backplane, module, memory, RAM, ROM, DIMM, drive, disk, heatsink, sink, cooler, fan, pump, radiator, socket, slot, header, connector, jumper, cable, switch, capacitor, resistor, inductor, transistor, MOSFET, diode, regulator, oscillator, generator, battery, bridge, adapter, accelerator, sensor, speaker, LED, clock, timer))"
+  },
+  {
+   "name": "expansion card",
+   "aliases": [
+    "add-on card",
+    "PCI card"
+   ],
+   "judge": "leak",
+   "evidence": "2  standard pci card (kernel (head nouns: card, chip, chipset, controller, coprocessor, processor, board, daughterboard, backplane, module, memory, RAM, ROM, DIMM, drive, disk, heatsink, sink, cooler, fan, pump, radiator, socket, slot, header, connector, jumper, cable, switch, capacitor, resistor, inductor, transistor, MOSFET, diode, regulator, oscillator, generator, battery, bridge, adapter, accelerator, sensor, speaker, LED, clock, timer))"
+  },
+  {
+   "name": "network card",
+   "aliases": [
+    "NIC",
+    "network adapter",
+    "LAN adapter",
+    "server adapter",
+    "network chip",
+    "ARCnet card",
+    "iWARP adapter"
+   ],
+   "judge": "npe",
+   "evidence": "2  iwarp adapter (kernel (head nouns: card, chip, chipset, controller, coprocessor, processor, board, daughterboard, backplane, module, memory, RAM, ROM, DIMM, drive, disk, heatsink, sink, cooler, fan, pump, radiator, socket, slot, header, connector, jumper, cable, switch, capacitor, resistor, inductor, transistor, MOSFET, diode, regulator, oscillator, generator, battery, bridge, adapter, accelerator, sensor, speaker, LED, clock, timer))"
+  },
+  {
+   "name": "wireless network card",
+   "aliases": [
+    "Wi-Fi card",
+    "Wi-Fi chip",
+    "wireless LAN adapter",
+    "WLAN adapter"
+   ],
+   "judge": "leak",
+   "evidence": "2  wireless wlan adapter (kernel (head nouns: card, chip, chipset, controller, coprocessor, processor, board, daughterboard, backplane, module, memory, RAM, ROM, DIMM, drive, disk, heatsink, sink, cooler, fan, pump, radiator, socket, slot, header, connector, jumper, cable, switch, capacitor, resistor, inductor, transistor, MOSFET, diode, regulator, oscillator, generator, battery, bridge, adapter, accelerator, sensor, speaker, LED, clock, timer))"
+  },
+  {
+   "name": "serial card",
+   "aliases": [
+    "synchronous serial card"
+   ],
+   "judge": "race",
+   "evidence": "2  synchronous serial card (kernel (head nouns: card, chip, chipset, controller, coprocessor, processor, board, daughterboard, backplane, module, memory, RAM, ROM, DIMM, drive, disk, heatsink, sink, cooler, fan, pump, radiator, socket, slot, header, connector, jumper, cable, switch, capacitor, resistor, inductor, transistor, MOSFET, diode, regulator, oscillator, generator, battery, bridge, adapter, accelerator, sensor, speaker, LED, clock, timer))"
+  },
+  {
+   "name": "RAID controller",
+   "aliases": [
+    "RAID card",
+    "PCI RAID controller"
+   ],
+   "judge": "leak",
+   "evidence": "2  pci raid controller (kernel (head nouns: card, chip, chipset, controller, coprocessor, processor, board, daughterboard, backplane, module, memory, RAM, ROM, DIMM, drive, disk, heatsink, sink, cooler, fan, pump, radiator, socket, slot, header, connector, jumper, cable, switch, capacitor, resistor, inductor, transistor, MOSFET, diode, regulator, oscillator, generator, battery, bridge, adapter, accelerator, sensor, speaker, LED, clock, timer))"
+  },
+  {
+   "name": "SCSI host adapter",
+   "aliases": [
+    "SCSI card",
+    "SCSI controller",
+    "SCSI board",
+    "host adapter"
+   ],
+   "judge": "race",
+   "evidence": "2  flashpoint host adapter (kernel (head nouns: card, chip, chipset, controller, coprocessor, processor, board, daughterboard, backplane, module, memory, RAM, ROM, DIMM, drive, disk, heatsink, sink, cooler, fan, pump, radiator, socket, slot, header, connector, jumper, cable, switch, capacitor, resistor, inductor, transistor, MOSFET, diode, regulator, oscillator, generator, battery, bridge, adapter, accelerator, sensor, speaker, LED, clock, timer))"
+  },
+  {
+   "name": "TV tuner card",
+   "aliases": [
+    "TV card",
+    "DVB card",
+    "DVB adapter",
+    "tuner card",
+    "TV capture card"
+   ],
+   "judge": "race",
+   "evidence": "2  analogue tv card (kernel (head nouns: card, chip, chipset, controller, coprocessor, processor, board, daughterboard, backplane, module, memory, RAM, ROM, DIMM, drive, disk, heatsink, sink, cooler, fan, pump, radiator, socket, slot, header, connector, jumper, cable, switch, capacitor, resistor, inductor, transistor, MOSFET, diode, regulator, oscillator, generator, battery, bridge, adapter, accelerator, sensor, speaker, LED, clock, timer))"
+  },
+  {
+   "name": "radio tuner card",
+   "aliases": [
+    "FM card",
+    "FM tuner card",
+    "radio card"
+   ],
+   "judge": "heisenbug",
+   "evidence": "2  fm card (kernel (head nouns: card, chip, chipset, controller, coprocessor, processor, board, daughterboard, backplane, module, memory, RAM, ROM, DIMM, drive, disk, heatsink, sink, cooler, fan, pump, radiator, socket, slot, header, connector, jumper, cable, switch, capacitor, resistor, inductor, transistor, MOSFET, diode, regulator, oscillator, generator, battery, bridge, adapter, accelerator, sensor, speaker, LED, clock, timer))"
+  },
+  {
+   "name": "capture card",
+   "aliases": [
+    "video capture card",
+    "frame grabber",
+    "grabber board"
+   ],
+   "judge": "leak",
+   "evidence": "2  pci capture card (kernel (head nouns: card, chip, chipset, controller, coprocessor, processor, board, daughterboard, backplane, module, memory, RAM, ROM, DIMM, drive, disk, heatsink, sink, cooler, fan, pump, radiator, socket, slot, header, connector, jumper, cable, switch, capacitor, resistor, inductor, transistor, MOSFET, diode, regulator, oscillator, generator, battery, bridge, adapter, accelerator, sensor, speaker, LED, clock, timer))"
+  },
+  {
+   "name": "daughterboard",
+   "aliases": [
+    "daughter card",
+    "daughtercard"
+   ],
+   "judge": "race",
+   "evidence": "2  daughter card (kernel (head nouns: card, chip, chipset, controller, coprocessor, processor, board, daughterboard, backplane, module, memory, RAM, ROM, DIMM, drive, disk, heatsink, sink, cooler, fan, pump, radiator, socket, slot, header, connector, jumper, cable, switch, capacitor, resistor, inductor, transistor, MOSFET, diode, regulator, oscillator, generator, battery, bridge, adapter, accelerator, sensor, speaker, LED, clock, timer))"
+  },
+  {
+   "name": "Mini PCIe card",
+   "aliases": [
+    "MiniCard",
+    "Mini Card"
+   ],
+   "judge": "heisenbug",
+   "evidence": "2  MiniCard (kernel (head nouns: card, chip, chipset, controller, coprocessor, processor, board, daughterboard, backplane, module, memory, RAM, ROM, DIMM, drive, disk, heatsink, sink, cooler, fan, pump, radiator, socket, slot, header, connector, jumper, cable, switch, capacitor, resistor, inductor, transistor, MOSFET, diode, regulator, oscillator, generator, battery, bridge, adapter, accelerator, sensor, speaker, LED, clock, timer))"
+  },
+  {
+   "name": "FPGA board",
+   "aliases": [
+    "FPGA card"
+   ],
+   "judge": "race",
+   "evidence": "2  fpga board (kernel (head nouns: card, chip, chipset, controller, coprocessor, processor, board, daughterboard, backplane, module, memory, RAM, ROM, DIMM, drive, disk, heatsink, sink, cooler, fan, pump, radiator, socket, slot, header, connector, jumper, cable, switch, capacitor, resistor, inductor, transistor, MOSFET, diode, regulator, oscillator, generator, battery, bridge, adapter, accelerator, sensor, speaker, LED, clock, timer))"
+  },
+  {
+   "name": "time card",
+   "aliases": [
+    "TimeCard"
+   ],
+   "judge": "heisenbug",
+   "evidence": "2  TimeCard (kernel (head nouns: card, chip, chipset, controller, coprocessor, processor, board, daughterboard, backplane, module, memory, RAM, ROM, DIMM, drive, disk, heatsink, sink, cooler, fan, pump, radiator, socket, slot, header, connector, jumper, cable, switch, capacitor, resistor, inductor, transistor, MOSFET, diode, regulator, oscillator, generator, battery, bridge, adapter, accelerator, sensor, speaker, LED, clock, timer))"
+  },
+  {
+   "name": "chipset",
+   "aliases": [
+    "system chipset"
+   ],
+   "judge": "leak",
+   "evidence": "2  later chipset (kernel (head nouns: card, chip, chipset, controller, coprocessor, processor, board, daughterboard, backplane, module, memory, RAM, ROM, DIMM, drive, disk, heatsink, sink, cooler, fan, pump, radiator, socket, slot, header, connector, jumper, cable, switch, capacitor, resistor, inductor, transistor, MOSFET, diode, regulator, oscillator, generator, battery, bridge, adapter, accelerator, sensor, speaker, LED, clock, timer))"
+  },
+  {
+   "name": "southbridge",
+   "aliases": [
+    "south bridge"
+   ],
+   "judge": "race",
+   "evidence": "2  via south bridge (kernel (head nouns: card, chip, chipset, controller, coprocessor, processor, board, daughterboard, backplane, module, memory, RAM, ROM, DIMM, drive, disk, heatsink, sink, cooler, fan, pump, radiator, socket, slot, header, connector, jumper, cable, switch, capacitor, resistor, inductor, transistor, MOSFET, diode, regulator, oscillator, generator, battery, bridge, adapter, accelerator, sensor, speaker, LED, clock, timer))"
+  },
+  {
+   "name": "BIOS chip",
+   "aliases": [
+    "BIOS ROM"
+   ],
+   "judge": "leak",
+   "evidence": "2  bios rom (kernel (head nouns: card, chip, chipset, controller, coprocessor, processor, board, daughterboard, backplane, module, memory, RAM, ROM, DIMM, drive, disk, heatsink, sink, cooler, fan, pump, radiator, socket, slot, header, connector, jumper, cable, switch, capacitor, resistor, inductor, transistor, MOSFET, diode, regulator, oscillator, generator, battery, bridge, adapter, accelerator, sensor, speaker, LED, clock, timer))"
+  },
+  {
+   "name": "ROM chip",
+   "aliases": [
+    "ROM",
+    "PCI ROM"
+   ],
+   "judge": "leak",
+   "evidence": "2  pci rom (kernel (head nouns: card, chip, chipset, controller, coprocessor, processor, board, daughterboard, backplane, module, memory, RAM, ROM, DIMM, drive, disk, heatsink, sink, cooler, fan, pump, radiator, socket, slot, header, connector, jumper, cable, switch, capacitor, resistor, inductor, transistor, MOSFET, diode, regulator, oscillator, generator, battery, bridge, adapter, accelerator, sensor, speaker, LED, clock, timer))"
+  },
+  {
+   "name": "flash memory chip",
+   "aliases": [
+    "flash chip"
+   ],
+   "judge": "race",
+   "evidence": "2  entire flash chip (kernel (head nouns: card, chip, chipset, controller, coprocessor, processor, board, daughterboard, backplane, module, memory, RAM, ROM, DIMM, drive, disk, heatsink, sink, cooler, fan, pump, radiator, socket, slot, header, connector, jumper, cable, switch, capacitor, resistor, inductor, transistor, MOSFET, diode, regulator, oscillator, generator, battery, bridge, adapter, accelerator, sensor, speaker, LED, clock, timer))"
+  },
+  {
+   "name": "real-time clock",
+   "aliases": [
+    "RTC",
+    "RTC chip",
+    "RTC clock"
+   ],
+   "judge": "race",
+   "evidence": "2  rtc clock (kernel (head nouns: card, chip, chipset, controller, coprocessor, processor, board, daughterboard, backplane, module, memory, RAM, ROM, DIMM, drive, disk, heatsink, sink, cooler, fan, pump, radiator, socket, slot, header, connector, jumper, cable, switch, capacitor, resistor, inductor, transistor, MOSFET, diode, regulator, oscillator, generator, battery, bridge, adapter, accelerator, sensor, speaker, LED, clock, timer))"
+  },
+  {
+   "name": "clock generator",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "2  clock generator (kernel (head nouns: card, chip, chipset, controller, coprocessor, processor, board, daughterboard, backplane, module, memory, RAM, ROM, DIMM, drive, disk, heatsink, sink, cooler, fan, pump, radiator, socket, slot, header, connector, jumper, cable, switch, capacitor, resistor, inductor, transistor, MOSFET, diode, regulator, oscillator, generator, battery, bridge, adapter, accelerator, sensor, speaker, LED, clock, timer))"
+  },
+  {
+   "name": "programmable interval timer",
+   "aliases": [
+    "PIT",
+    "PIT timer",
+    "programmable timer"
+   ],
+   "judge": "heisenbug",
+   "evidence": "2  programmable timer (kernel (head nouns: card, chip, chipset, controller, coprocessor, processor, board, daughterboard, backplane, module, memory, RAM, ROM, DIMM, drive, disk, heatsink, sink, cooler, fan, pump, radiator, socket, slot, header, connector, jumper, cable, switch, capacitor, resistor, inductor, transistor, MOSFET, diode, regulator, oscillator, generator, battery, bridge, adapter, accelerator, sensor, speaker, LED, clock, timer))"
+  },
+  {
+   "name": "interrupt controller",
+   "aliases": [
+    "programmable interrupt controller"
+   ],
+   "judge": "race",
+   "evidence": "2  external interrupt controller (kernel (head nouns: card, chip, chipset, controller, coprocessor, processor, board, daughterboard, backplane, module, memory, RAM, ROM, DIMM, drive, disk, heatsink, sink, cooler, fan, pump, radiator, socket, slot, header, connector, jumper, cable, switch, capacitor, resistor, inductor, transistor, MOSFET, diode, regulator, oscillator, generator, battery, bridge, adapter, accelerator, sensor, speaker, LED, clock, timer))"
+  },
+  {
+   "name": "embedded controller",
+   "aliases": [
+    "ACPI embedded controller"
+   ],
+   "judge": "race",
+   "evidence": "2  acpi embedded controller (kernel (head nouns: card, chip, chipset, controller, coprocessor, processor, board, daughterboard, backplane, module, memory, RAM, ROM, DIMM, drive, disk, heatsink, sink, cooler, fan, pump, radiator, socket, slot, header, connector, jumper, cable, switch, capacitor, resistor, inductor, transistor, MOSFET, diode, regulator, oscillator, generator, battery, bridge, adapter, accelerator, sensor, speaker, LED, clock, timer))"
+  },
+  {
+   "name": "baseboard management controller",
+   "aliases": [
+    "BMC",
+    "management processor"
+   ],
+   "judge": "race",
+   "evidence": "2  embedded management processor (kernel (head nouns: card, chip, chipset, controller, coprocessor, processor, board, daughterboard, backplane, module, memory, RAM, ROM, DIMM, drive, disk, heatsink, sink, cooler, fan, pump, radiator, socket, slot, header, connector, jumper, cable, switch, capacitor, resistor, inductor, transistor, MOSFET, diode, regulator, oscillator, generator, battery, bridge, adapter, accelerator, sensor, speaker, LED, clock, timer))"
+  },
+  {
+   "name": "Thunderbolt controller",
+   "aliases": [
+    "Thunderbolt host controller"
+   ],
+   "judge": "heisenbug",
+   "evidence": "2  thunderbolt host controller (kernel (head nouns: card, chip, chipset, controller, coprocessor, processor, board, daughterboard, backplane, module, memory, RAM, ROM, DIMM, drive, disk, heatsink, sink, cooler, fan, pump, radiator, socket, slot, header, connector, jumper, cable, switch, capacitor, resistor, inductor, transistor, MOSFET, diode, regulator, oscillator, generator, battery, bridge, adapter, accelerator, sensor, speaker, LED, clock, timer))"
+  },
+  {
+   "name": "PCIe switch",
+   "aliases": [
+    "PCI Express switch"
+   ],
+   "judge": "heisenbug",
+   "evidence": "2  pcie switch (kernel (head nouns: card, chip, chipset, controller, coprocessor, processor, board, daughterboard, backplane, module, memory, RAM, ROM, DIMM, drive, disk, heatsink, sink, cooler, fan, pump, radiator, socket, slot, header, connector, jumper, cable, switch, capacitor, resistor, inductor, transistor, MOSFET, diode, regulator, oscillator, generator, battery, bridge, adapter, accelerator, sensor, speaker, LED, clock, timer))"
+  },
+  {
+   "name": "video decoder chip",
+   "aliases": [
+    "decoder chip"
+   ],
+   "judge": "heisenbug",
+   "evidence": "2  decoder chip (kernel (head nouns: card, chip, chipset, controller, coprocessor, processor, board, daughterboard, backplane, module, memory, RAM, ROM, DIMM, drive, disk, heatsink, sink, cooler, fan, pump, radiator, socket, slot, header, connector, jumper, cable, switch, capacitor, resistor, inductor, transistor, MOSFET, diode, regulator, oscillator, generator, battery, bridge, adapter, accelerator, sensor, speaker, LED, clock, timer))"
+  },
+  {
+   "name": "hardware monitoring chip",
+   "aliases": [
+    "monitoring chipset",
+    "sensor chip",
+    "hardware monitor"
+   ],
+   "judge": "race",
+   "evidence": "2  hardware monitoring chipset (kernel (head nouns: card, chip, chipset, controller, coprocessor, processor, board, daughterboard, backplane, module, memory, RAM, ROM, DIMM, drive, disk, heatsink, sink, cooler, fan, pump, radiator, socket, slot, header, connector, jumper, cable, switch, capacitor, resistor, inductor, transistor, MOSFET, diode, regulator, oscillator, generator, battery, bridge, adapter, accelerator, sensor, speaker, LED, clock, timer))"
+  },
+  {
+   "name": "fan controller",
+   "aliases": [
+    "fan speed controller"
+   ],
+   "judge": "race",
+   "evidence": "2  arctic_fan_controller (kernel (head nouns: card, chip, chipset, controller, coprocessor, processor, board, daughterboard, backplane, module, memory, RAM, ROM, DIMM, drive, disk, heatsink, sink, cooler, fan, pump, radiator, socket, slot, header, connector, jumper, cable, switch, capacitor, resistor, inductor, transistor, MOSFET, diode, regulator, oscillator, generator, battery, bridge, adapter, accelerator, sensor, speaker, LED, clock, timer))"
+  },
+  {
+   "name": "hot-swap controller",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "2  are hot-swap controller (kernel (head nouns: card, chip, chipset, controller, coprocessor, processor, board, daughterboard, backplane, module, memory, RAM, ROM, DIMM, drive, disk, heatsink, sink, cooler, fan, pump, radiator, socket, slot, header, connector, jumper, cable, switch, capacitor, resistor, inductor, transistor, MOSFET, diode, regulator, oscillator, generator, battery, bridge, adapter, accelerator, sensor, speaker, LED, clock, timer))"
+  },
+  {
+   "name": "temperature sensor",
+   "aliases": [
+    "thermal sensor",
+    "thermal diode"
+   ],
+   "judge": "leak",
+   "evidence": "2  internal thermal diode (kernel (head nouns: card, chip, chipset, controller, coprocessor, processor, board, daughterboard, backplane, module, memory, RAM, ROM, DIMM, drive, disk, heatsink, sink, cooler, fan, pump, radiator, socket, slot, header, connector, jumper, cable, switch, capacitor, resistor, inductor, transistor, MOSFET, diode, regulator, oscillator, generator, battery, bridge, adapter, accelerator, sensor, speaker, LED, clock, timer))"
+  },
+  {
+   "name": "voltage regulator",
+   "aliases": [
+    "VRM",
+    "voltage regulator module"
+   ],
+   "judge": "race",
+   "evidence": "2  both voltage regulator (kernel (head nouns: card, chip, chipset, controller, coprocessor, processor, board, daughterboard, backplane, module, memory, RAM, ROM, DIMM, drive, disk, heatsink, sink, cooler, fan, pump, radiator, socket, slot, header, connector, jumper, cable, switch, capacitor, resistor, inductor, transistor, MOSFET, diode, regulator, oscillator, generator, battery, bridge, adapter, accelerator, sensor, speaker, LED, clock, timer))"
+  },
+  {
+   "name": "buck converter",
+   "aliases": [
+    "buck regulator",
+    "step-down regulator",
+    "switching regulator",
+    "DC-DC converter",
+    "buck controller"
+   ],
+   "judge": "heisenbug",
+   "evidence": "2  buck regulator (kernel (head nouns: card, chip, chipset, controller, coprocessor, processor, board, daughterboard, backplane, module, memory, RAM, ROM, DIMM, drive, disk, heatsink, sink, cooler, fan, pump, radiator, socket, slot, header, connector, jumper, cable, switch, capacitor, resistor, inductor, transistor, MOSFET, diode, regulator, oscillator, generator, battery, bridge, adapter, accelerator, sensor, speaker, LED, clock, timer))"
+  },
+  {
+   "name": "capacitor",
+   "aliases": [
+    "tuning capacitor"
+   ],
+   "judge": "leak",
+   "evidence": "2  antenna tuning capacitor (kernel (head nouns: card, chip, chipset, controller, coprocessor, processor, board, daughterboard, backplane, module, memory, RAM, ROM, DIMM, drive, disk, heatsink, sink, cooler, fan, pump, radiator, socket, slot, header, connector, jumper, cable, switch, capacitor, resistor, inductor, transistor, MOSFET, diode, regulator, oscillator, generator, battery, bridge, adapter, accelerator, sensor, speaker, LED, clock, timer))"
+  },
+  {
+   "name": "resistor",
+   "aliases": [
+    "pull-up resistor",
+    "termination resistor",
+    "sense resistor"
+   ],
+   "judge": "leak",
+   "evidence": "2  up resistor (kernel (head nouns: card, chip, chipset, controller, coprocessor, processor, board, daughterboard, backplane, module, memory, RAM, ROM, DIMM, drive, disk, heatsink, sink, cooler, fan, pump, radiator, socket, slot, header, connector, jumper, cable, switch, capacitor, resistor, inductor, transistor, MOSFET, diode, regulator, oscillator, generator, battery, bridge, adapter, accelerator, sensor, speaker, LED, clock, timer))"
+  },
+  {
+   "name": "diode",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "2  internal thermal diode (kernel (head nouns: card, chip, chipset, controller, coprocessor, processor, board, daughterboard, backplane, module, memory, RAM, ROM, DIMM, drive, disk, heatsink, sink, cooler, fan, pump, radiator, socket, slot, header, connector, jumper, cable, switch, capacitor, resistor, inductor, transistor, MOSFET, diode, regulator, oscillator, generator, battery, bridge, adapter, accelerator, sensor, speaker, LED, clock, timer))"
+  },
+  {
+   "name": "transistor",
+   "aliases": [
+    "pass transistor"
+   ],
+   "judge": "leak",
+   "evidence": "2  sensing transistor (kernel (head nouns: card, chip, chipset, controller, coprocessor, processor, board, daughterboard, backplane, module, memory, RAM, ROM, DIMM, drive, disk, heatsink, sink, cooler, fan, pump, radiator, socket, slot, header, connector, jumper, cable, switch, capacitor, resistor, inductor, transistor, MOSFET, diode, regulator, oscillator, generator, battery, bridge, adapter, accelerator, sensor, speaker, LED, clock, timer))"
+  },
+  {
+   "name": "CMOS battery",
+   "aliases": [
+    "backup battery"
+   ],
+   "judge": "leak",
+   "evidence": "2  backup battery (kernel (head nouns: card, chip, chipset, controller, coprocessor, processor, board, daughterboard, backplane, module, memory, RAM, ROM, DIMM, drive, disk, heatsink, sink, cooler, fan, pump, radiator, socket, slot, header, connector, jumper, cable, switch, capacitor, resistor, inductor, transistor, MOSFET, diode, regulator, oscillator, generator, battery, bridge, adapter, accelerator, sensor, speaker, LED, clock, timer))"
+  },
+  {
+   "name": "LED",
+   "aliases": [
+    "front-panel LED",
+    "status LED"
+   ],
+   "judge": "leak",
+   "evidence": "2  GPLed (kernel (head nouns: card, chip, chipset, controller, coprocessor, processor, board, daughterboard, backplane, module, memory, RAM, ROM, DIMM, drive, disk, heatsink, sink, cooler, fan, pump, radiator, socket, slot, header, connector, jumper, cable, switch, capacitor, resistor, inductor, transistor, MOSFET, diode, regulator, oscillator, generator, battery, bridge, adapter, accelerator, sensor, speaker, LED, clock, timer))"
+  },
+  {
+   "name": "power switch",
+   "aliases": [
+    "power button"
+   ],
+   "judge": "race",
+   "evidence": "2  power switch (kernel (head nouns: card, chip, chipset, controller, coprocessor, processor, board, daughterboard, backplane, module, memory, RAM, ROM, DIMM, drive, disk, heatsink, sink, cooler, fan, pump, radiator, socket, slot, header, connector, jumper, cable, switch, capacitor, resistor, inductor, transistor, MOSFET, diode, regulator, oscillator, generator, battery, bridge, adapter, accelerator, sensor, speaker, LED, clock, timer))"
+  },
+  {
+   "name": "fan",
+   "aliases": [
+    "case fan",
+    "cooling fan",
+    "GPU fan",
+    "chipset fan"
+   ],
+   "judge": "npe",
+   "evidence": "2  multiply fan (kernel (head nouns: card, chip, chipset, controller, coprocessor, processor, board, daughterboard, backplane, module, memory, RAM, ROM, DIMM, drive, disk, heatsink, sink, cooler, fan, pump, radiator, socket, slot, header, connector, jumper, cable, switch, capacitor, resistor, inductor, transistor, MOSFET, diode, regulator, oscillator, generator, battery, bridge, adapter, accelerator, sensor, speaker, LED, clock, timer))"
+  },
+  {
+   "name": "water pump",
+   "aliases": [
+    "pump"
+   ],
+   "judge": "race",
+   "evidence": "2  pwm1 pump (kernel (head nouns: card, chip, chipset, controller, coprocessor, processor, board, daughterboard, backplane, module, memory, RAM, ROM, DIMM, drive, disk, heatsink, sink, cooler, fan, pump, radiator, socket, slot, header, connector, jumper, cable, switch, capacitor, resistor, inductor, transistor, MOSFET, diode, regulator, oscillator, generator, battery, bridge, adapter, accelerator, sensor, speaker, LED, clock, timer))"
+  },
+  {
+   "name": "PCIe slot",
+   "aliases": [
+    "PCI Express slot"
+   ],
+   "judge": "leak",
+   "evidence": "2  pcie slot (kernel (head nouns: card, chip, chipset, controller, coprocessor, processor, board, daughterboard, backplane, module, memory, RAM, ROM, DIMM, drive, disk, heatsink, sink, cooler, fan, pump, radiator, socket, slot, header, connector, jumper, cable, switch, capacitor, resistor, inductor, transistor, MOSFET, diode, regulator, oscillator, generator, battery, bridge, adapter, accelerator, sensor, speaker, LED, clock, timer))"
+  },
+  {
+   "name": "power connector",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "2  power connector (kernel (head nouns: card, chip, chipset, controller, coprocessor, processor, board, daughterboard, backplane, module, memory, RAM, ROM, DIMM, drive, disk, heatsink, sink, cooler, fan, pump, radiator, socket, slot, header, connector, jumper, cable, switch, capacitor, resistor, inductor, transistor, MOSFET, diode, regulator, oscillator, generator, battery, bridge, adapter, accelerator, sensor, speaker, LED, clock, timer))"
+  },
+  {
+   "name": "SCSI cable",
+   "aliases": [
+    "SCSI bus cable"
+   ],
+   "judge": "race",
+   "evidence": "2  scsi bus cable (kernel (head nouns: card, chip, chipset, controller, coprocessor, processor, board, daughterboard, backplane, module, memory, RAM, ROM, DIMM, drive, disk, heatsink, sink, cooler, fan, pump, radiator, socket, slot, header, connector, jumper, cable, switch, capacitor, resistor, inductor, transistor, MOSFET, diode, regulator, oscillator, generator, battery, bridge, adapter, accelerator, sensor, speaker, LED, clock, timer))"
+  }
+ ],
+ "womm_candidates": [
+  "southbridge",
+  "CMOS battery",
+  "voltage regulator"
+ ],
+ "bitflip_candidates": [
+  "programmable interval timer",
+  "radio tuner card",
+  "Zip drive"
+ ]
+}

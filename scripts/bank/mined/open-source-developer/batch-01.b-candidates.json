@@ -1,0 +1,459 @@
+{
+ "open-source-developer": [
+  {
+   "name": "Adriaan de Groot",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Adriaan de Groot (src/freebsd-calendar/usr.bin/calendar/calendars/calendar.freebsd (registry lines))"
+  },
+  {
+   "name": "Adrian Chadd",
+   "aliases": [
+    "Adrian Harold Chadd"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Adrian Harold Chadd (src/freebsd-calendar/usr.bin/calendar/calendars/calendar.freebsd (registry lines))"
+  },
+  {
+   "name": "Alan Cox",
+   "aliases": [
+    "Alan L. Cox"
+   ],
+   "judge": "leak",
+   "evidence": "Alan L. Cox (src/freebsd-calendar/usr.bin/calendar/calendars/calendar.freebsd (registry lines))"
+  },
+  {
+   "name": "Alexander Motin",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Alexander Motin (src/freebsd-calendar/usr.bin/calendar/calendars/calendar.freebsd (registry lines))"
+  },
+  {
+   "name": "Alexander Chernikov",
+   "aliases": [
+    "Alexander V. Chernikov"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Alexander V. Chernikov (src/freebsd-calendar/usr.bin/calendar/calendars/calendar.freebsd (registry lines))"
+  },
+  {
+   "name": "Alfred Perlstein",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Alfred Perlstein (src/freebsd-calendar/usr.bin/calendar/calendars/calendar.freebsd (registry lines))"
+  },
+  {
+   "name": "Allan Jude",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Allan Jude (src/freebsd-calendar/usr.bin/calendar/calendars/calendar.freebsd (registry lines))"
+  },
+  {
+   "name": "Andrew Gallatin",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Andrew Gallatin (src/freebsd-calendar/usr.bin/calendar/calendars/calendar.freebsd (registry lines))"
+  },
+  {
+   "name": "Andrey Chernov",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Andrey Chernov (src/freebsd-calendar/usr.bin/calendar/calendars/calendar.freebsd (registry lines))"
+  },
+  {
+   "name": "Andriy Gapon",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Andriy Gapon (src/freebsd-calendar/usr.bin/calendar/calendars/calendar.freebsd (registry lines))"
+  },
+  {
+   "name": "Baptiste Daroussin",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Baptiste Daroussin (src/freebsd-calendar/usr.bin/calendar/calendars/calendar.freebsd (registry lines))"
+  },
+  {
+   "name": "Ben Widawsky",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ben Widawsky (src/freebsd-calendar/usr.bin/calendar/calendars/calendar.freebsd (registry lines))"
+  },
+  {
+   "name": "Bill Fenner",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Bill Fenner (src/freebsd-calendar/usr.bin/calendar/calendars/calendar.freebsd (registry lines))"
+  },
+  {
+   "name": "Brian Somers",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Brian Somers (src/freebsd-calendar/usr.bin/calendar/calendars/calendar.freebsd (registry lines))"
+  },
+  {
+   "name": "Brooks Davis",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Brooks Davis (src/freebsd-calendar/usr.bin/calendar/calendars/calendar.freebsd (registry lines))"
+  },
+  {
+   "name": "Bryan Drewery",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Bryan Drewery (src/freebsd-calendar/usr.bin/calendar/calendars/calendar.freebsd (registry lines))"
+  },
+  {
+   "name": "Colin Percival",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Colin Percival (src/freebsd-calendar/usr.bin/calendar/calendars/calendar.freebsd (registry lines))"
+  },
+  {
+   "name": "Cy Schubert",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Cy Schubert (src/freebsd-calendar/usr.bin/calendar/calendars/calendar.freebsd (registry lines))"
+  },
+  {
+   "name": "Dag-Erling Smørgrav",
+   "aliases": [
+    "Dag-Erling Smorgrav"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Dag-Erling Smorgrav (src/freebsd-calendar/usr.bin/calendar/calendars/calendar.freebsd (registry lines))"
+  },
+  {
+   "name": "Damjan Marion",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Damjan Marion (src/freebsd-calendar/usr.bin/calendar/calendars/calendar.freebsd (registry lines))"
+  },
+  {
+   "name": "Daniel Eischen",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Daniel Eischen (src/freebsd-calendar/usr.bin/calendar/calendars/calendar.freebsd (registry lines))"
+  },
+  {
+   "name": "David Greenman",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "David Greenman (src/freebsd-calendar/usr.bin/calendar/calendars/calendar.freebsd (registry lines))"
+  },
+  {
+   "name": "Diomidis Spinellis",
+   "aliases": [
+    "Diomidis D. Spinellis"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Diomidis D. Spinellis (src/freebsd-calendar/usr.bin/calendar/calendars/calendar.freebsd (registry lines))"
+  },
+  {
+   "name": "Doug Rabson",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Doug Rabson (src/freebsd-calendar/usr.bin/calendar/calendars/calendar.freebsd (registry lines))"
+  },
+  {
+   "name": "Ed Schouten",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ed Schouten (src/freebsd-calendar/usr.bin/calendar/calendars/calendar.freebsd (registry lines))"
+  },
+  {
+   "name": "Eric Anholt",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Eric Anholt (src/freebsd-calendar/usr.bin/calendar/calendars/calendar.freebsd (registry lines))"
+  },
+  {
+   "name": "Eric Turgeon",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Eric Turgeon (src/freebsd-calendar/usr.bin/calendar/calendars/calendar.freebsd (registry lines))"
+  },
+  {
+   "name": "Gleb Smirnoff",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Gleb Smirnoff (src/freebsd-calendar/usr.bin/calendar/calendars/calendar.freebsd (registry lines))"
+  },
+  {
+   "name": "Greg Lehey",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Greg Lehey (src/freebsd-calendar/usr.bin/calendar/calendars/calendar.freebsd (registry lines))"
+  },
+  {
+   "name": "Hans Petter Selasky",
+   "aliases": [
+    "Selasky"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Hans Petter Selasky (src/freebsd-calendar/usr.bin/calendar/calendars/calendar.freebsd (registry lines))"
+  },
+  {
+   "name": "Hye-Shik Chang",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Hye-Shik Chang (src/freebsd-calendar/usr.bin/calendar/calendars/calendar.freebsd (registry lines))"
+  },
+  {
+   "name": "James Gritton",
+   "aliases": [
+    "Jamie Gritton"
+   ],
+   "judge": "heisenbug",
+   "evidence": "James Gritton (src/freebsd-calendar/usr.bin/calendar/calendars/calendar.freebsd (registry lines))"
+  },
+  {
+   "name": "Jason Evans",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Jason Evans (src/freebsd-calendar/usr.bin/calendar/calendars/calendar.freebsd (registry lines))"
+  },
+  {
+   "name": "John Baldwin",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "John Baldwin (src/freebsd-calendar/usr.bin/calendar/calendars/calendar.freebsd (registry lines))"
+  },
+  {
+   "name": "Jordan Hubbard",
+   "aliases": [
+    "Jordan K. Hubbard"
+   ],
+   "judge": "leak",
+   "evidence": "Jordan K. Hubbard (src/freebsd-calendar/usr.bin/calendar/calendars/calendar.freebsd (registry lines))"
+  },
+  {
+   "name": "Julio Merino",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Julio Merino (src/freebsd-calendar/usr.bin/calendar/calendars/calendar.freebsd (registry lines))"
+  },
+  {
+   "name": "Justin Gibbs",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Justin Gibbs (src/freebsd-calendar/usr.bin/calendar/calendars/calendar.freebsd (registry lines))"
+  },
+  {
+   "name": "Konstantin Belousov",
+   "aliases": [
+    "Belousov"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Konstantin Belousov (src/freebsd-calendar/usr.bin/calendar/calendars/calendar.freebsd (registry lines))"
+  },
+  {
+   "name": "Kris Kennaway",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Kris Kennaway (src/freebsd-calendar/usr.bin/calendar/calendars/calendar.freebsd (registry lines))"
+  },
+  {
+   "name": "Kristof Provost",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Kristof Provost (src/freebsd-calendar/usr.bin/calendar/calendars/calendar.freebsd (registry lines))"
+  },
+  {
+   "name": "Kyle Evans",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Kyle Evans (src/freebsd-calendar/usr.bin/calendar/calendars/calendar.freebsd (registry lines))"
+  },
+  {
+   "name": "Warner Losh",
+   "aliases": [
+    "M. Warner Losh"
+   ],
+   "judge": "race",
+   "evidence": "M. Warner Losh (src/freebsd-calendar/usr.bin/calendar/calendars/calendar.freebsd (registry lines))"
+  },
+  {
+   "name": "Maho Nakata",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Maho NAKATA (src/freebsd-calendar/usr.bin/calendar/calendars/calendar.freebsd (registry lines))"
+  },
+  {
+   "name": "Marcel Moolenaar",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Marcel Moolenaar (src/freebsd-calendar/usr.bin/calendar/calendars/calendar.freebsd (registry lines))"
+  },
+  {
+   "name": "Mark Johnston",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Mark Johnston (src/freebsd-calendar/usr.bin/calendar/calendars/calendar.freebsd (registry lines))"
+  },
+  {
+   "name": "Marshall Kirk McKusick",
+   "aliases": [
+    "Kirk McKusick",
+    "McKusick"
+   ],
+   "judge": "leak",
+   "evidence": "Marshall Kirk McKusick (src/freebsd-calendar/usr.bin/calendar/calendars/calendar.freebsd (registry lines))"
+  },
+  {
+   "name": "Mateusz Guzik",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Mateusz Guzik (src/freebsd-calendar/usr.bin/calendar/calendars/calendar.freebsd (registry lines))"
+  },
+  {
+   "name": "Matthew Ahrens",
+   "aliases": [
+    "Matt Ahrens"
+   ],
+   "judge": "race",
+   "evidence": "Matthew Ahrens (src/freebsd-calendar/usr.bin/calendar/calendars/calendar.freebsd (registry lines))"
+  },
+  {
+   "name": "Matthew Dillon",
+   "aliases": [
+    "Matt Dillon"
+   ],
+   "judge": "race",
+   "evidence": "Matthew Dillon (src/freebsd-calendar/usr.bin/calendar/calendars/calendar.freebsd (registry lines))"
+  },
+  {
+   "name": "Maxim Sobolev",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Maxim Sobolev (src/freebsd-calendar/usr.bin/calendar/calendars/calendar.freebsd (registry lines))"
+  },
+  {
+   "name": "Michael Tuexen",
+   "aliases": [
+    "Michael Tüxen"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Michael Tuexen (src/freebsd-calendar/usr.bin/calendar/calendars/calendar.freebsd (registry lines))"
+  },
+  {
+   "name": "Olivier Cochard-Labbé",
+   "aliases": [
+    "Olivier Cochard-Labbe"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Olivier Cochard-Labbe (src/freebsd-calendar/usr.bin/calendar/calendars/calendar.freebsd (registry lines))"
+  },
+  {
+   "name": "Pawel Jakub Dawidek",
+   "aliases": [
+    "Pawel Dawidek"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Pawel Jakub Dawidek (src/freebsd-calendar/usr.bin/calendar/calendars/calendar.freebsd (registry lines))"
+  },
+  {
+   "name": "Peter Wemm",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Peter Wemm (src/freebsd-calendar/usr.bin/calendar/calendars/calendar.freebsd (registry lines))"
+  },
+  {
+   "name": "Poul-Henning Kamp",
+   "aliases": [
+    "phk"
+   ],
+   "judge": "race",
+   "evidence": "Poul-Henning Kamp (src/freebsd-calendar/usr.bin/calendar/calendars/calendar.freebsd (registry lines))"
+  },
+  {
+   "name": "Ralf S. Engelschall",
+   "aliases": [
+    "Ralf Engelschall"
+   ],
+   "judge": "race",
+   "evidence": "Ralf S. Engelschall (src/freebsd-calendar/usr.bin/calendar/calendars/calendar.freebsd (registry lines))"
+  },
+  {
+   "name": "Randall Stewart",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Randall Stewart (src/freebsd-calendar/usr.bin/calendar/calendars/calendar.freebsd (registry lines))"
+  },
+  {
+   "name": "Rick Macklem",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Rick Macklem (src/freebsd-calendar/usr.bin/calendar/calendars/calendar.freebsd (registry lines))"
+  },
+  {
+   "name": "Robert Watson",
+   "aliases": [
+    "Robert Nicholas Maxwell Watson",
+    "Robert N. M. Watson"
+   ],
+   "judge": "race",
+   "evidence": "Robert Nicholas Maxwell Watson (src/freebsd-calendar/usr.bin/calendar/calendars/calendar.freebsd (registry lines))"
+  },
+  {
+   "name": "Roger Pau Monné",
+   "aliases": [
+    "Roger Pau Monne"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Roger Pau Monne (src/freebsd-calendar/usr.bin/calendar/calendars/calendar.freebsd (registry lines))"
+  },
+  {
+   "name": "Sepherosa Ziehau",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Sepherosa Ziehau (src/freebsd-calendar/usr.bin/calendar/calendars/calendar.freebsd (registry lines))"
+  },
+  {
+   "name": "Søren Schmidt",
+   "aliases": [
+    "Soren Schmidt"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Soren Schmidt (src/freebsd-calendar/usr.bin/calendar/calendars/calendar.freebsd (registry lines))"
+  },
+  {
+   "name": "Tony Finch",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Tony Finch (src/freebsd-calendar/usr.bin/calendar/calendars/calendar.freebsd (registry lines))"
+  },
+  {
+   "name": "Toomas Soome",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Toomas Soome (src/freebsd-calendar/usr.bin/calendar/calendars/calendar.freebsd (registry lines))"
+  },
+  {
+   "name": "Ville Skyttä",
+   "aliases": [
+    "Ville Skytta"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Ville Skytta (src/freebsd-calendar/usr.bin/calendar/calendars/calendar.freebsd (registry lines))"
+  },
+  {
+   "name": "Wilfredo Sánchez",
+   "aliases": [
+    "Wilfredo Sanchez Vega",
+    "Wilfredo Sanchez"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Wilfredo Sanchez Vega (src/freebsd-calendar/usr.bin/calendar/calendars/calendar.freebsd (registry lines))"
+  }
+ ],
+ "womm_candidates": [
+  "Marshall Kirk McKusick",
+  "Jordan Hubbard",
+  "Matthew Dillon"
+ ],
+ "bitflip_candidates": [
+  "Jason Evans",
+  "Poul-Henning Kamp",
+  "Colin Percival"
+ ]
+}

@@ -1,0 +1,500 @@
+## source: src/freebsd-calendar/usr.bin/calendar/calendars/calendar.freebsd (registry lines)
+1: Aaron Dalton
+2: Adam Weinberger
+3: Ade Lovett
+4: Adriaan de Groot
+5: Adrian Harold Chadd
+6: Alan L. Cox
+7: Alan Somers
+8: Alberto Villa
+9: Alejandro Pulver
+10: Aleksandr Rybalko
+11: Alex Dupre
+12: Alex Kozlov
+13: Alex Samorukov
+14: Alexander Botero-Lowry
+15: Alexander Langer
+16: Alexander Leidinger
+17: Alexander Motin
+18: Alexander Nedotsukov
+19: Alexander V. Chernikov
+20: Alexander Ziaee
+21: Alexandre C. Guimaraes
+22: Alexey Degtyarev
+23: Alexey Dokuchaev
+24: Alexey Zelkin
+25: Alfred Perlstein
+26: Alfredo Dal'Ava Junior
+27: Allan Jude
+28: Alonso Cardenas Marquez
+29: Anders Nordby
+30: Andreas Klemm
+31: Andreas Tobler
+32: Andrew Gallatin
+33: Andrew Pantyukhin
+34: Andrew R. Reiter
+35: Andrew Thompson
+36: Andrey Chernov
+37: Andrey Slusar
+38: Andrey V. Elsukov
+39: Andrey Zakhvatov
+40: Andrey Zonov
+41: Andriy Gapon
+42: Andriy Voskoboinyk
+43: Anne Dickison
+44: Antoine Brodin
+45: Anton Berezin
+46: Ariff Abdullah
+47: Ashish SHUKLA
+48: Aymeric Wibo
+49: Baptiste Daroussin
+50: Beat Gaetzi
+51: Beech Rintoul
+52: Ben Smithurst
+53: Ben Widawsky
+54: Ben Woods
+55: Benedict Christopher Reuschling
+56: Benjamin Close
+57: Benno Rice
+58: Bernd Walter
+59: Bernhard Froehlich
+60: Bill Fenner
+61: Bjoern Heidotting
+62: Boris Lytochkin
+63: Boris Samorodov
+64: Brad Davis
+65: Bradley T. Hughes
+66: Brandon Bergren
+67: Brian Dean
+68: Brian Fundakowski Feldman
+69: Brian Somers
+70: Brooks Davis
+71: Bruce A. Mah
+72: Bryan Drewery
+73: CHOI Junho
+74: Ceri Davies
+75: Charlie Root
+76: Cheng-Lung Sung
+77: Chin-San Huang
+78: Chris Costello
+79: Chris Faulhaber
+80: Chris Rees
+81: Chris Timmons
+82: Christian Brueffer
+83: Christoph Moench-Tegeder
+84: Christopher Piazza
+85: Clive Tong-I Lin
+86: Coleman Kane
+87: Colin Percival
+88: Crist J. Clark
+89: Cy Schubert
+90: D Scott Phillips
+91: Dag-Erling Smorgrav
+92: Daichi GOTO
+93: Damjan Marion
+94: Daniel C. Sobral
+95: Daniel Ebdrup Jensen
+96: Daniel Eischen
+97: Daniel Gerzo
+98: Daniel Harris
+99: Danilo E. Gondolfo
+100: Danilo G. Baio
+101: Dave Cottlehuber
+102: David Greenman
+103: David Malone
+104: David Naylor
+105: David Schultz
+106: David W. Chapman Jr.
+107: Davide Italiano
+108: Dejan Lesjak
+109: Denis Peplin
+110: Devin Teske
+111: Diane Bruce
+112: Dima Panov
+113: Dima Ruban
+114: Dimitry Andric
+115: Diomidis D. Spinellis
+116: Dirk Meyer
+117: Dmitri Goutnik
+118: Dmitry Chagin
+119: Dmitry Marakasov
+120: Dmitry Morozovsky
+121: Dmitry Salychev
+122: Dmitry Sivachenko
+123: Doug Moore
+124: Doug Rabson
+125: Doug White
+126: Dries Michiels
+127: Dru Lavigne
+128: Dryice Liu
+129: Duncan McLennan Barclay
+130: Ed Schouten
+131: Edward Tomasz Napierala
+132: Edwin Groothuis
+133: Eitan Adler
+134: Emanuel Haupt
+135: Emmanuel Vadot
+136: Enji Cooper
+137: Eric Anholt
+138: Eric Joyner
+139: Eric Melville
+140: Eric Turgeon
+141: Ermal Luçi
+142: Erwin Lansing
+143: Eugene Grosbein
+144: Fabien Thomas
+145: Faraz Vahedi
+146: Fedor Uporov
+147: Felippe M. Motta
+148: Fernando Apesteguia
+149: Florent Thoumie
+150: Florian Smeets
+151: Frank Laszlo
+152: Frederic Culot
+153: Gabor Kovesdan
+154: Gabor Pali
+155: Gabriel M. Dutra
+156: Ganael Laplanche
+157: Ganbold Tsagaankhuu
+158: Gary Jennejohn
+159: Gavin Atkinson
+160: George Reid
+161: Giorgos Keramidas
+162: Gleb Kurtsou
+163: Gleb Popov
+164: Gleb Smirnoff
+165: Glen J. Barber
+166: Gordon Bergling
+167: Gordon Tetlow
+168: Greg Lehey
+169: Greg Lewis
+170: Gregory Neil Shapiro
+171: Grzegorz Blach
+172: Guangyuan Yang
+173: Guido Falsi
+174: Guido van Rooij
+175: Hajimu Umemoto
+176: Hans Petter Selasky
+177: Hartmut Brandt
+178: Hellmuth Michaelis
+179: Henrik Brix Andersen
+180: Herve Quiroz
+181: Hidetoshi Shimokawa
+182: Hideyuki KURASHINA
+183: Hiren Panchasara
+184: Hiroki Sato
+185: Hiroki Tagato
+186: Hiroo Ono
+187: Hiroyuki Hanai
+188: Hiten M. Pandya
+189: Hye-Shik Chang
+190: Ian Dowse
+191: Igor Ostapenko
+192: Ilya Bakulin
+193: Ion-Mihai "IOnut" Tetcu
+194: Ivan Voras
+195: Jacques Anthony Vidrine
+196: Jake Burkholder
+197: Jake Freeland
+198: Jakub Klama
+199: James FitzGibbon
+200: James Gritton
+201: James Housley
+202: Jase Thew
+203: Jason A. Harmening
+204: Jason E. Hale
+205: Jason Evans
+206: Jason Helfman
+207: Jason Unovitch
+208: Jean Milanez Melo
+209: Jean-Marc Zucconi
+210: Jean-Sebastien Pedron
+211: Jean-Yves Lefort
+212: Jens Schweikhardt
+213: Jeremie Le Hen
+214: Jesper Skriver
+215: Jesus R. Camou
+216: Jesus Rodriguez
+217: Jim Mock
+218: Jim Pirzyk
+219: Jimmy Olgeni
+220: Jochen Neumeister
+221: Joe Marcus Clarke
+222: Joel Dahl
+223: Joerg Wunsch
+224: Johan Karlsson
+225: Johann Kois
+226: Johann Visagie
+227: Johannes Jost Meixner
+228: Johannes Lundberg
+229: John Baldwin
+230: John Hixson
+231: John-Mark Gurney
+232: Jonathan Anderson
+233: Jonathan Mini
+234: Jordan K. Hubbard
+235: Jose Luis Duran
+236: Jose Maria Alcaide Salinas
+237: Josef El-Rayes
+238: Josef Lawrence Karthauser
+239: Joseph R. Mingrone
+240: Joseph S. Atkinson
+241: Josh Paetzel
+242: Juli Mallett
+243: Julian Elischer
+244: Julien Charbon
+245: Julien Laffaye
+246: Julio Merino
+247: Jun Kuriyama
+248: Jung-uk Kim
+249: Juraj Lutter
+250: Justin Gibbs
+251: Justin Hibbits
+252: Justin Seger
+253: Kai Knoblich
+254: Kevin Bowling
+255: Kevin Lo
+256: Kirill Ponomarew
+257: Koichiro Iwao
+258: Konstantin Belousov
+259: Koop Mast
+260: Kris Kennaway
+261: Kristof Provost
+262: Kurt Lidl
+263: Kyle Evans
+264: Larry Rosenman
+265: Lars Engels
+266: Leandro Lupori
+267: Lev Serebryakov
+268: Lewis Cook
+269: Li-Wen Hsu
+270: Luca Pizzamiglio
+271: Luiz Otavio O Souza
+272: Lukas Ertl
+273: M. Warner Losh
+274: MANTANI Nobutaka
+275: Mahdi Mokhtari
+276: Maho NAKATA
+277: Maksim Yevmenkin
+278: Manolis Kiagias
+279: Marc Fonvieille
+280: Marcel Moolenaar
+281: Marcelo S. Araujo
+282: Marcin Wojtas
+283: Marcus Alves Grando
+284: Marek Zarychta
+285: Mario Sergio Fujikawa Ferreira
+286: Marius Strobl
+287: Mariusz Zaborski
+288: Mark Christopher Ovens
+289: Mark Felder
+290: Mark Johnston
+291: Mark Linimon
+292: Mark Robert Vaughan Murray
+293: Mark Santcroos
+294: Markus Brueffer
+295: Marshall Kirk McKusick
+296: Martin Blapp
+297: Martin Matuska
+298: Martin Wilke
+299: Masafumi NAKANE
+300: Mateusz Guzik
+301: Mateusz Piotrowski
+302: Mathieu Arnold
+303: Matt Joras
+304: Matteo Riondato
+305: Matthew Ahrens
+306: Matthew Dillon
+307: Matthew Fleming
+308: Matthew Hunt
+309: Matthew Jacob
+310: Matthew Seaman
+311: Max Brazhnikov
+312: Max Khon
+313: Max Laier
+314: Maxim Bolotin
+315: Maxim Konovalov
+316: Maxim Sobolev
+317: Maxime Henrion
+318: Michael Bushkov
+319: Michael Chin-Yuan Wu
+320: Michael Dexter
+321: Michael Heffner
+322: Michael Johnson
+323: Michael L. Hostbaek
+324: Michael Osipov
+325: Michael P. Pritchard
+326: Michael Smith
+327: Michael Tuexen
+328: Michael W Lucas
+329: Michael Zhilin
+330: Mikhail Teterin
+331: Mikolaj Golub
+332: Minsoo Choo
+333: Mitchell Horne
+334: Motoyuki Konno
+335: Muhammad Moinur Rahman
+336: Munechika Sumikawa
+337: Murray Stokely
+338: Neel Chauhan
+339: Neil Blakey-Milner
+340: Nicholas Souchu
+341: Nick Barkas
+342: Nick Hibma
+343: Nick Sayer
+344: Niclas Zeising
+345: Nicola Vitale
+346: Niels Heinen
+347: Nik Clayton
+348: Nikolai Lifanov
+349: Norikatsu Shigemura
+350: Nuno Teixeira
+351: Oleg Bulyzhin
+352: Oleksandr Tymoshenko
+353: Oliver Braun
+354: Oliver Lehmann
+355: Olivier Cochard-Labbe
+356: Olivier Houchard
+357: Olli Hauer
+358: Ollivier Robert
+359: Oskar Holmlund
+360: Paolo Pisati
+361: Patrick Gardella
+362: Patrick Kelsey
+363: Patrick Li
+364: Paul Richards
+365: Paul Saab
+366: Pav Lucistnik
+367: Pawel Jakub Dawidek
+368: Pawel Pekala
+369: Pedro Giffuni
+370: Pete Fritchman
+371: Peter Edwards
+372: Peter Holm
+373: Peter Jeremy
+374: Peter Pentchev
+375: Peter Wemm
+376: Philip M. Gollucci
+377: Philip Paeps
+378: Philippe Audeoud
+379: Philippe Charnier
+380: Pierre Pronchery
+381: Pietro Cerutti
+382: Piotr Kubaj
+383: Po-Chuan Hsieh
+384: Poul-Henning Kamp
+385: Pouria Mousavizadeh Tehrani
+386: Pyun YongHyeon
+387: R. Christian McDonald
+388: Rainer Hurling
+389: Rajesh Kumar M A
+390: Ralf S. Engelschall
+391: Randall Stewart
+392: Raphael Kubo da Costa
+393: Ravi Pokala
+394: Rebecca Cran
+395: Remko Lodder
+396: Renato Botelho
+397: Rene Ladan
+398: Richard Gallamore
+399: Rick Macklem
+400: Rob Wing
+401: Robert Nicholas Maxwell Watson
+402: Rodrigo Osorio
+403: Roger Pau Monne
+404: Romain Tartière
+405: Roman Bogorodskiy
+406: Roman Divacky
+407: Roman Kurakin
+408: Rong-En Fan
+409: Ruey-Cherng Yu
+410: Rui Paulo
+411: Ruslan Bukin
+412: Ruslan Ermilov
+413: Ruslan Makhmatkhanov
+414: Ryan Libby
+415: Ryan Stone
+416: Scott Long
+417: Sean Bruno
+418: Sean C. Farley
+419: Sean Chittenden
+420: Sean Eric Fagan
+421: Sean Kelly
+422: Seigo Tanimura
+423: Semen Ustimenko
+424: Sepherosa Ziehau
+425: Sergei Kolobov
+426: Sergey A. Osokin
+427: Sergey Kandaurov
+428: Sergey Matveychuk
+429: Sheldon Hearn
+430: Shigeyuku Fukushima
+431: Shteryana Shopova
+432: Simon Barner
+433: Simon L. Nielsen
+434: Soeren Straarup
+435: Sofian Brabez
+436: Soren Schmidt
+437: Stacey Son
+438: Stanislav Galabov
+439: Stanislav Sedov
+440: Stefan Esser
+441: Stefan Farfeleder
+442: Stefan Walter
+443: Stephen Hurd
+444: Steve Wills
+445: Steven Hartland
+446: Steven Kreuzer
+447: Suleiman Souhlal
+448: Takanori Watanabe
+449: Taras Korenko
+450: Tatsumi Hosokawa
+451: Tetsurou Okazaki
+452: Thierry Thomas
+453: Thomas Abthorpe
+454: Thomas Gellekum
+455: Thomas Moestl
+456: Thomas Quinot
+457: Tiago Gasiba
+458: Tijl Coosemans
+459: Tilman Linneweh
+460: Tim Bishop
+461: Timur I. Bakeyev
+462: Tobias Christian Berner
+463: Tom Hukins
+464: Tom Rhodes
+465: Tong Liu
+466: Tony Finch
+467: Toomas Soome
+468: Ulf Lilleengen
+469: Ulrich Spoerlein
+470: Vanilla I. Shu
+471: Vasil Venelinov Dimov
+472: Ville Skytta
+473: Vinícius Zavam
+474: Vladimir Kondratyev
+475: Vladimir Vladimirovich Druzenko
+476: Vladlen Popolitov
+477: Wen Heping
+478: Weongyo Jeong
+479: Wesley R. Peters
+480: Wesley Shields
+481: Wilfredo Sanchez Vega
+482: Wilko Bulte
+483: Will Andrews
+484: William C. Fumerola II
+485: William Grzybowski
+486: Wojciech A. Koszek
+487: Xin Li
+488: Yasuhiro Kimura
+489: Yen-Ming Lee
+490: Yi-Jheng Lin
+491: Ying-Chieh Liao
+492: Yoichi Nakayama
+493: Yoshihiro Takahashi
+494: Yoshio Mita
+495: Yuri Pankov
+496: Zach Leslie
+497: Zack Kirsch
+498: Zhenlei Huang
+499: Zsolt Udvari

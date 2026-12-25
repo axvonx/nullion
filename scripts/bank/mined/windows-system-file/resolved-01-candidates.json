@@ -1,0 +1,431 @@
+{
+ "windows-system-file": [
+  {
+   "name": "ntbackup.exe",
+   "aliases": [
+    "ntbackup"
+   ],
+   "judge": "race",
+   "why": "Built-in NT/XP backup tool",
+   "n": [
+    1
+   ]
+  },
+  {
+   "name": "ngen.exe",
+   "aliases": [
+    "ngen"
+   ],
+   "judge": "race",
+   "why": ".NET tool shipped in Windows",
+   "n": [
+    2
+   ]
+  },
+  {
+   "name": "perfmon.exe",
+   "aliases": [
+    "perfmon",
+    "perfmon.msc"
+   ],
+   "judge": "leak",
+   "why": "Built-in Performance Monitor",
+   "n": [
+    3
+   ]
+  },
+  {
+   "name": "progman.exe",
+   "aliases": [
+    "progman"
+   ],
+   "judge": "race",
+   "why": "Windows 3.x Program Manager",
+   "n": [
+    4
+   ]
+  },
+  {
+   "name": "quickassist.exe",
+   "aliases": [
+    "quickassist"
+   ],
+   "judge": "heisenbug",
+   "why": "Built-in Windows 10 remote help",
+   "n": [
+    5
+   ]
+  },
+  {
+   "name": "quikview.exe",
+   "aliases": [
+    "quikview"
+   ],
+   "judge": "heisenbug",
+   "why": "Windows 9x Quick View",
+   "n": [
+    6
+   ]
+  },
+  {
+   "name": "resmon.exe",
+   "aliases": [
+    "resmon"
+   ],
+   "judge": "race",
+   "why": "Built-in Resource Monitor",
+   "n": [
+    7
+   ]
+  },
+  {
+   "name": "scp.exe",
+   "aliases": [],
+   "judge": "race",
+   "why": "Windows OpenSSH optional feature",
+   "n": [
+    8
+   ]
+  },
+  {
+   "name": "sftp.exe",
+   "aliases": [],
+   "judge": "race",
+   "why": "Windows OpenSSH optional feature",
+   "n": [
+    9
+   ]
+  },
+  {
+   "name": "services.exe",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Service Control Manager binary",
+   "n": [
+    10
+   ]
+  },
+  {
+   "name": "SnippingTool.exe",
+   "aliases": [
+    "SnippingTool"
+   ],
+   "judge": "leak",
+   "why": "Built-in screenshot tool",
+   "n": [
+    11
+   ]
+  },
+  {
+   "name": "sndrec32.exe",
+   "aliases": [
+    "sndrec32"
+   ],
+   "judge": "race",
+   "why": "Classic Sound Recorder",
+   "n": [
+    12
+   ]
+  },
+  {
+   "name": "StikyNot.exe",
+   "aliases": [
+    "StikyNot"
+   ],
+   "judge": "heisenbug",
+   "why": "Windows 7 Sticky Notes",
+   "n": [
+    13
+   ]
+  },
+  {
+   "name": "sfc.exe",
+   "aliases": [
+    "sfc"
+   ],
+   "judge": "leak",
+   "why": "System File Checker",
+   "n": [
+    14
+   ]
+  },
+  {
+   "name": "msinfo32.exe",
+   "aliases": [
+    "msinfo32"
+   ],
+   "judge": "race",
+   "why": "System Information tool",
+   "n": [
+    15
+   ]
+  },
+  {
+   "name": "rstrui.exe",
+   "aliases": [
+    "rstrui"
+   ],
+   "judge": "race",
+   "why": "System Restore program",
+   "n": [
+    16
+   ]
+  },
+  {
+   "name": "taskmgr.exe",
+   "aliases": [
+    "taskmgr"
+   ],
+   "judge": "npe",
+   "why": "Task Manager binary",
+   "n": [
+    17
+   ]
+  },
+  {
+   "name": "tracert.exe",
+   "aliases": [
+    "tracert"
+   ],
+   "judge": "leak",
+   "why": "Built-in route tracing tool",
+   "n": [
+    18
+   ]
+  },
+  {
+   "name": "calc.exe",
+   "aliases": [
+    "calc"
+   ],
+   "judge": "npe",
+   "why": "Built-in Calculator",
+   "n": [
+    19
+   ]
+  },
+  {
+   "name": "WFS.exe",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Windows Fax and Scan",
+   "n": [
+    20
+   ]
+  },
+  {
+   "name": "WINFILE.EXE",
+   "aliases": [
+    "winfile"
+   ],
+   "judge": "race",
+   "why": "Windows 3.x File Manager",
+   "n": [
+    21
+   ]
+  },
+  {
+   "name": "wscript.exe",
+   "aliases": [
+    "wscript"
+   ],
+   "judge": "leak",
+   "why": "Windows Script Host",
+   "n": [
+    22
+   ]
+  },
+  {
+   "name": "mblctr.exe",
+   "aliases": [
+    "mblctr"
+   ],
+   "judge": "heisenbug",
+   "why": "Windows Mobility Center",
+   "n": [
+    23
+   ]
+  },
+  {
+   "name": "winsat.exe",
+   "aliases": [
+    "winsat"
+   ],
+   "judge": "heisenbug",
+   "why": "Windows System Assessment Tool",
+   "n": [
+    24
+   ]
+  },
+  {
+   "name": "bootmgr",
+   "aliases": [
+    "bootmgr.exe"
+   ],
+   "judge": "leak",
+   "why": "Windows Boot Manager file",
+   "n": [
+    25
+   ]
+  },
+  {
+   "name": "regedit.exe",
+   "aliases": [
+    "regedit"
+   ],
+   "judge": "npe",
+   "why": "Built-in Registry Editor",
+   "n": [
+    26
+   ]
+  },
+  {
+   "name": "psr.exe",
+   "aliases": [
+    "psr"
+   ],
+   "judge": "heisenbug",
+   "why": "Problem Steps Recorder",
+   "n": [
+    27
+   ]
+  },
+  {
+   "name": "eudcedit.exe",
+   "aliases": [
+    "eudcedit"
+   ],
+   "judge": "heisenbug",
+   "why": "Private Character Editor",
+   "n": [
+    28
+   ]
+  },
+  {
+   "name": "mstsc.exe",
+   "aliases": [
+    "mstsc"
+   ],
+   "judge": "leak",
+   "why": "Remote Desktop client",
+   "n": [
+    29
+   ]
+  },
+  {
+   "name": "msra.exe",
+   "aliases": [
+    "msra"
+   ],
+   "judge": "heisenbug",
+   "why": "Windows Remote Assistance",
+   "n": [
+    30
+   ]
+  },
+  {
+   "name": "smss.exe",
+   "aliases": [
+    "smss"
+   ],
+   "judge": "race",
+   "why": "Session Manager process",
+   "n": [
+    31
+   ]
+  },
+  {
+   "name": "csrss.exe",
+   "aliases": [
+    "csrss"
+   ],
+   "judge": "leak",
+   "why": "Client/Server Runtime process",
+   "n": [
+    32
+   ]
+  },
+  {
+   "name": "dwm.exe",
+   "aliases": [
+    "dwm"
+   ],
+   "judge": "leak",
+   "why": "Desktop Window Manager",
+   "n": [
+    33
+   ]
+  },
+  {
+   "name": "spoolsv.exe",
+   "aliases": [
+    "spoolsv"
+   ],
+   "judge": "race",
+   "why": "Print spooler binary",
+   "n": [
+    34
+   ]
+  },
+  {
+   "name": "mshearts.exe",
+   "aliases": [
+    "mshearts"
+   ],
+   "judge": "race",
+   "why": "Bundled Hearts game",
+   "n": [
+    35
+   ]
+  },
+  {
+   "name": "winmine.exe",
+   "aliases": [
+    "winmine"
+   ],
+   "judge": "leak",
+   "why": "Bundled Minesweeper",
+   "n": [
+    36
+   ]
+  },
+  {
+   "name": "spider.exe",
+   "aliases": [],
+   "judge": "race",
+   "why": "XP shipped it in System32",
+   "n": [
+    37
+   ]
+  },
+  {
+   "name": "SELECT.EXE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "MS-DOS setup program",
+   "n": [
+    38
+   ]
+  },
+  {
+   "name": "System32",
+   "aliases": [],
+   "judge": "off-by-one",
+   "why": "Core Windows system folder",
+   "n": [
+    39
+   ]
+  },
+  {
+   "name": "pagefile.sys",
+   "aliases": [
+    "pagefile"
+   ],
+   "judge": "npe",
+   "why": "OS-created paging file",
+   "n": [
+    40
+   ]
+  }
+ ]
+}

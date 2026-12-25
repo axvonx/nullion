@@ -1,0 +1,127 @@
+# Head-recall probe: system-sound (Name a built-in Mac or Windows alert sound)
+
+Head (10 probe answers with >= 1000 monthly Wikipedia views; probe written by claude-sonnet-5-5): 80% playable, bar 80%. All depths: 78 of 109 real probe answers are playable (72%); 0 only in the Inbox; 31 new ones added to the Inbox (1 more the judge was unsure of, not counted); 1 probe answers judged not members (out of scope or not real).
+
+## Misses by sub-kind
+- Classic Mac OS alert sounds: Boing, Sample Sound
+- Mac startup sounds: Sad Mac chime, Mac OS X startup chime, Macintosh Classic startup tone
+- Windows event names from sound settings: Question, Close Program, Open Program, Minimize, Maximize, Restore Down, Restore Up, Menu Pop-up, Menu Command, Empty Recycle Bin, New Mail Notification, Instant Message Notification, Notification, Print Complete
+- Windows sound files: Windows Notify System Generic, Windows Print complete, Windows Pop-up Blocked, Windows Information Bar, Windows Feed Discovered
+- Windows startup and shutdown sounds: Windows 98 startup sound, Windows 3.1 startup sound, Windows Vista startup sound, Windows 7 startup sound, Windows 8 startup sound, Windows 10 startup sound, Windows 11 startup sound, Windows Me startup sound, Windows 2000 startup sound, Windows 95 shutdown sound, Windows 98 shutdown sound, Windows Vista shutdown sound
+
+## Inbox only (rejected in play until promoted)
+
+## Judged
+- Boing (×1): **to the Inbox** as Boing (heisenbug): Boing was a named alert sound in early classic Mac OS, alongside Monkey and Clink-Klank.
+- Sample Sound (×1): **to the Inbox** (judge unsure) as Sample Sound (heisenbug): I cannot confirm that a built-in Mac or Windows sound shipped under this name.
+- Sad Mac chime (×1): the model's name 'Chimes of Death' is already in the bank: It is a common name for the Chimes of Death played with the Sad Mac screen.
+- Mac OS X startup chime (×1): the model's name 'Mac startup chime' is already in the bank: It names the Mac startup chime.
+- Macintosh Classic startup tone (×1): the model's name 'Mac startup chime' is already in the bank: It names the startup chime of a specific Mac model.
+- Windows Notify System Generic (×1): **to the Inbox** as Windows Notify System Generic (heisenbug): It is a sound file in the Windows Media folder.
+- Windows Print complete (×1): **to the Inbox** as Windows Print Complete (race): It is a sound file in the Windows Media folder.
+- Windows Pop-up Blocked (×1): **to the Inbox** as Windows Pop-up Blocked (race): It is a sound file in the Windows Media folder.
+- Windows Information Bar (×1): **to the Inbox** as Windows Information Bar (race): It is a sound file in the Windows Media folder.
+- Windows Feed Discovered (×1): **to the Inbox** as Windows Feed Discovered (heisenbug): It is a sound file in the Windows Media folder.
+- Windows 98 startup sound (×1): **to the Inbox** as Windows 98 startup sound (npe): Windows 98 shipped with its own startup sound.
+- Windows 3.1 startup sound (×1): **to the Inbox** as Windows 3.1 startup sound (leak): Windows 3.1 played a shipped sound, tada, at startup.
+- Windows Vista startup sound (×1): **to the Inbox** as Windows Vista startup sound (npe): Windows Vista shipped with its own startup sound.
+- Windows 7 startup sound (×1): **to the Inbox** as Windows 7 startup sound (npe): Windows 7 shipped with a startup sound.
+- Windows 8 startup sound (×1): **to the Inbox** as Windows 8 startup sound (race): Windows 8 shipped a startup sound, though it was off by default.
+- Windows 10 startup sound (×1): **to the Inbox** as Windows 10 startup sound (leak): Windows 10 shipped a startup sound, though it was off by default.
+- Windows 11 startup sound (×1): **to the Inbox** as Windows 11 startup sound (leak): Windows 11 shipped with a new startup sound.
+- Windows Me startup sound (×1): **to the Inbox** as Windows Me startup sound (race): Windows Me shipped with its own startup sound.
+- Windows 2000 startup sound (×1): **to the Inbox** as Windows 2000 startup sound (leak): Windows 2000 shipped with its own startup sound.
+- Windows 95 shutdown sound (×1): **to the Inbox** as Windows 95 shutdown sound (leak): It names a built-in Windows 95 exit sound.
+- Windows 98 shutdown sound (×1): **to the Inbox** as Windows 98 shutdown sound (leak): Windows 98 shipped with a shutdown sound.
+- Windows Vista shutdown sound (×1): **to the Inbox** as Windows Vista shutdown sound (leak): Windows Vista shipped with a shutdown sound.
+- Question (×1): **to the Inbox** as Question (race): Question is an event name in the Windows sound settings.
+- Close Program (×1): **to the Inbox** as Close Program (heisenbug): Close program is a Windows sound event that shipped schemes assign a sound to.
+- Open Program (×1): **to the Inbox** as Open Program (heisenbug): Open program is a Windows sound event that shipped schemes assign a sound to.
+- Minimize (×1): **to the Inbox** as Minimize (race): Windows lists Minimize as a program event in its sound settings.
+- Maximize (×1): **to the Inbox** as Maximize (race): Windows lists Maximize as a program event in its sound settings.
+- Restore Down (×1): **to the Inbox** as Restore Down (heisenbug): Restore Down is a named Windows sound event.
+- Restore Up (×1): **to the Inbox** as Restore Up (heisenbug): Restore Up is a named Windows sound event.
+- Menu Pop-up (×1): **to the Inbox** as Menu Pop-up (heisenbug): Menu Pop-up is a named event in the Windows sound settings.
+- Menu Command (×1): **to the Inbox** as Menu Command (heisenbug): Menu Command is a named event in the Windows sound settings.
+- Empty Recycle Bin (×1): **to the Inbox** as Empty Recycle Bin (leak): Empty Recycle Bin is a named Windows sound event with a shipped sound.
+- New Mail Notification (×1): **to the Inbox** as New Mail Notification (race): New Mail Notification is a named Windows sound event with a shipped sound.
+- Instant Message Notification (×1): **to the Inbox** as Instant Message Notification (heisenbug): Instant Message Notification is a named event in the Windows sound settings.
+- Notification (×1): not an answer: The scope spec rules out the generic descriptor "notification".
+- Print Complete (×1): **to the Inbox** as Print Complete (race): Print Complete is a named Windows sound event.
+
+## Covered
+- Sosumi
+- Basso
+- Funk
+- Glass
+- Ping
+- Submarine
+- Hero
+- Bottle
+- Blow
+- Tink
+- Pop
+- Frog
+- Morse
+- Purr
+- Sonumi
+- Boop
+- Breeze
+- Bubble
+- Crystal
+- Funky
+- Heroine
+- Jump
+- Mezzo
+- Pebble
+- Pluck
+- Pong
+- Sonar
+- Submerge
+- Simple Beep
+- Quack
+- Wild Eep
+- Droplet
+- Indigo
+- Clink-Klank
+- Monkey
+- ChuToy
+- Logjam
+- Mac startup chime
+- Chimes of Death
+- tada
+- ding
+- chimes
+- chord
+- Windows Error
+- notify
+- recycle
+- ringin
+- ringout
+- Windows XP Ding
+- Windows Balloon
+- Windows Exclamation
+- Windows Critical Stop
+- Windows Logon Sound
+- Windows Logoff Sound
+- Windows Hardware Insert
+- Windows Hardware Remove
+- Windows Hardware Fail
+- Windows Navigation Start
+- Windows User Account Control
+- The Microsoft Sound
+- Windows XP Startup
+- Windows startup sound
+- Windows XP Shutdown
+- Critical Stop
+- Exclamation
+- Asterisk
+- Default Beep
+- Device Connect
+- Device Disconnect
+- Device Failed to Connect
+- Low Battery Alarm
+- Critical Battery Alarm
+- Windows Shutdown
+- Windows Logon
+- Windows Logoff

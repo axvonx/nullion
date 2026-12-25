@@ -1,0 +1,66 @@
+{
+ "bitflip": {
+  "name": "TressFX",
+  "why": "first: TressFX debuted in Tomb Raider (2013) to render Lara Croft's hair as thousands of simulated strands, which AMD presented as the first real-time strand-based hair in a game."
+ },
+ "womm": [],
+ "womm_none": "Anisotropic filtering and ambient occlusion are sincere textbook answers, and chromatic aberration, despite its turn-it-off meme, is something ordinary players type straight from the menu.",
+ "contenders": {
+  "bitflip": [
+   {
+    "name": "HairWorks",
+    "why": "cautionary: NVIDIA HairWorks in The Witcher 3: Wild Hunt (2015) slowed AMD GPUs so badly that AMD publicly accused NVIDIA's GameWorks of hurting its performance, and CD Projekt Red said it could not optimise HairWorks for AMD hardware."
+   },
+   {
+    "name": "PhysX",
+    "why": "other: PhysX began on Ageia's dedicated physics processing unit add-in card, before NVIDIA bought Ageia in 2008 and moved PhysX onto its GPUs."
+   }
+  ],
+  "womm": [
+   {
+    "name": "chromatic aberration",
+    "kind": "joke",
+    "why": "A show-off might type it to nod at the running joke that simulating a cheap lens flaw is the first thing everyone turns off."
+   }
+  ]
+ },
+ "bitflip_judge": {
+  "current": {
+   "member": true,
+   "member_why": "A named vendor technique (AMD hair and fur simulation and rendering) that games such as Tomb Raider (2013) expose as a toggle in the graphics settings menu.",
+   "verdict": "pass",
+   "kind": "first",
+   "famous_for": "TressFX debuted in Tomb Raider (2013) to render Lara Croft's hair as thousands of simulated strands, which AMD presented as the first real-time strand-based hair in a game.",
+   "why": "Strongest case against: it is a single-vendor feature used in only a handful of games (Tomb Raider, Rise of the Tomb Raider, Deus Ex: Mankind Divided), so it could look like merely obscure, and it simulates hair physics as well as rendering it. It is still a graphics menu toggle, and the Lara's-hair story is well known and checkable. Players reach for anti-aliasing, V-Sync and DLSS, almost never TressFX."
+  },
+  "contenders": [
+   {
+    "name": "TressFX",
+    "member": true,
+    "member_why": "AMD hair rendering technique toggled in games' graphics menus (\"TressFX Hair\" in Tomb Raider 2013).",
+    "kind": "first",
+    "famous_for": "TressFX debuted in Tomb Raider (2013) to render Lara Croft's hair as thousands of simulated strands, which AMD presented as the first real-time strand-based hair in a game.",
+    "why": "A niche vendor feature that ordinary players do not type, but anyone who played Tomb Raider (2013) on PC recognises it at once."
+   },
+   {
+    "name": "HairWorks",
+    "member": true,
+    "member_why": "NVIDIA hair and fur rendering feature offered as a graphics menu option, notably \"NVIDIA HairWorks\" in The Witcher 3.",
+    "kind": "cautionary",
+    "famous_for": "NVIDIA HairWorks in The Witcher 3: Wild Hunt (2015) slowed AMD GPUs so badly that AMD publicly accused NVIDIA's GameWorks of hurting its performance, and CD Projekt Red said it could not optimise HairWorks for AMD hardware.",
+    "why": "Rarely typed vendor feature. Its controversy is well remembered by PC gamers, but it follows TressFX in time, so it lacks the first."
+   },
+   {
+    "name": "PhysX",
+    "member": true,
+    "member_why": "Shown as a \"PhysX\" effects setting in the graphics options of games such as Mirror's Edge, Batman: Arkham Asylum and Borderlands 2, adding GPU-driven particles, cloth and debris.",
+    "kind": "other",
+    "famous_for": "PhysX began on Ageia's dedicated physics processing unit add-in card, before NVIDIA bought Ageia in 2008 and moved PhysX onto its GPUs.",
+    "why": "Players think of it as physics rather than a graphics option, so they rarely type it here. Its membership is weaker than the other two: it is an effects toggle in the graphics menu, not a rendering technique."
+   }
+  ],
+  "recommended": "TressFX",
+  "tricky": false
+ },
+ "womm_dropped": []
+}

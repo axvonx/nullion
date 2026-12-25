@@ -1,0 +1,77 @@
+{
+ "cs-book": [
+  {
+   "name": "Artificial Unintelligence: How Computers Misunderstand the World",
+   "aliases": [
+    "Artificial Unintelligence"
+   ],
+   "judge": "heisenbug",
+   "why": "Harvested article; explains computing limits",
+   "n": [
+    1
+   ]
+  },
+  {
+   "name": "Quantum Supremacy",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Popular physics or computing book?",
+   "n": [
+    2
+   ]
+  },
+  {
+   "name": "Gödel, Escher, Bach",
+   "aliases": [
+    "GEB"
+   ],
+   "judge": "npe",
+   "why": "Scope explicitly includes it",
+   "n": [
+    3
+   ]
+  },
+  {
+   "name": "Clean Code",
+   "aliases": [],
+   "judge": "off-by-one",
+   "why": "Scope names it as example",
+   "n": [
+    4
+   ]
+  },
+  {
+   "name": "Refactoring",
+   "aliases": [
+    "Refactoring: Improving the Design of Existing Code"
+   ],
+   "judge": "npe",
+   "confidence": "low",
+   "why": "Own book article unconfirmed",
+   "n": [
+    5
+   ]
+  },
+  {
+   "name": "Artificial Intelligence: A Modern Approach",
+   "aliases": [
+    "AIMA"
+   ],
+   "judge": "leak",
+   "why": "Scope explicitly includes it",
+   "n": [
+    6
+   ]
+  },
+  {
+   "name": "Computer Organization and Design",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Scope explicitly includes it",
+   "n": [
+    7
+   ]
+  }
+ ]
+}

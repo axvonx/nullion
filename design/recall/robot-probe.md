@@ -1,0 +1,129 @@
+# Head-recall probe: robot (Name a real, physical robot (a specific built machine or model, not a fictional character or a software bot))
+
+Head (14 probe answers with >= 1000 monthly Wikipedia views; probe written by claude-sonnet-5-5): 71% playable, bar 80%. All depths: 73 of 112 real probe answers are playable (65%); 38 only in the Inbox; 1 new ones added to the Inbox (0 more the judge was unsure of, not counted); 0 probe answers judged not members (out of scope or not real).
+
+## Misses by sub-kind
+- consumer robots and robot lines: Vector, Jibo, Robosapien, Automower, Hexbug, Romo, Kuri, MiP
+- humanoid and legged robots: QRIO, Ameca, Figure 01, HRP-2, WildCat, T-HR3, Honda P2, WABIAN
+- industrial and collaborative robots: YuMi, Motoman, Versatran, IRB 6, Famulus, Cincinnati Milacron T3
+- medical, service and warehouse robots: Moxi, ROBODOC, CyberKnife, HelpMate, ZEUS, Proteus, Relay, MAKO
+- research and historic robots: Cog, Elmer and Elsie, Johns Hopkins Beast, Genghis, Dante II, Hilare, Boss
+- space robots and planetary rovers: VIPER, Lunar Roving Vehicle
+
+## Inbox only (rejected in play until promoted)
+- YuMi
+- Motoman
+- Versatran
+- IRB 6
+- Famulus
+- Cincinnati Milacron T3
+- Moxi
+- ROBODOC
+- CyberKnife
+- HelpMate
+- ZEUS
+- Proteus
+- Relay
+- MAKO
+- Cog
+- Elmer and Elsie
+- Johns Hopkins Beast
+- Genghis
+- Dante II
+- Hilare
+- Boss
+- QRIO
+- Ameca
+- Figure 01
+- HRP-2
+- WildCat
+- T-HR3
+- Honda P2
+- WABIAN
+- Vector
+- Jibo
+- Robosapien
+- Automower
+- Hexbug
+- Romo
+- Kuri
+- MiP
+- VIPER
+
+## Judged
+- Lunar Roving Vehicle (×1): **to the Inbox** as Lunar Roving Vehicle (race): The Apollo LRV was a real, built, crew-driven electric car, but its TV camera and antenna aside it is usually classed as a vehicle rather than a robot.
+
+## Covered
+- Unimate
+- Baxter
+- PUMA
+- Sawyer
+- UR5
+- Franka Emika Panda
+- UR10
+- Stanford Arm
+- LBR iiwa
+- da Vinci
+- Kiva
+- PARO
+- TUG
+- Stretch
+- Shakey
+- Kismet
+- Elektro
+- Stanley
+- Stanford Cart
+- WABOT-1
+- Freddy
+- Nereus
+- Herbert
+- ASIMO
+- Spot
+- Atlas
+- BigDog
+- NAO
+- Pepper
+- Sophia
+- Optimus
+- Digit
+- Cassie
+- iCub
+- Handle
+- Unitree H1
+- ANYmal
+- Cheetah
+- Valkyrie
+- Rollin' Justin
+- LittleDog
+- LS3
+- Roomba
+- AIBO
+- Cozmo
+- LEGO Mindstorms
+- Sphero
+- Braava
+- Astro
+- Arduino Robot
+- Scooba
+- Mindstorms RCX
+- Mindstorms NXT
+- Curiosity
+- Perseverance
+- Opportunity
+- Spirit
+- Sojourner
+- Canadarm
+- Canadarm2
+- Dextre
+- Robonaut 2
+- Lunokhod 1
+- Yutu
+- Zhurong
+- Lunokhod 2
+- Pragyan
+- Rosalind Franklin
+- Rashid
+- Astrobee
+- SPHERES
+- European Robotic Arm
+- Prop-M

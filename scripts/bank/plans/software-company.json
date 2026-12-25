@@ -1,0 +1,80 @@
+{
+ "sparse": [
+  {
+   "repo": "mamedev/mame",
+   "dir": "mame-hash",
+   "paths": [
+    "hash"
+   ]
+  }
+ ],
+ "extract": [
+  {
+   "tree": "src/mame-hash",
+   "file": "hash/ibm5150.xml",
+   "regex": "<publisher>([^<]+)</publisher>",
+   "partial": "only the publisher element of each software entry names a company; titles, ROM data and other fields are not candidates"
+  },
+  {
+   "tree": "src/mame-hash",
+   "file": "hash/ibm5170.xml",
+   "regex": "<publisher>([^<]+)</publisher>",
+   "partial": "only the publisher element of each software entry names a company; titles, ROM data and other fields are not candidates"
+  },
+  {
+   "tree": "src/mame-hash",
+   "file": "hash/apple2_flop_orig.xml",
+   "regex": "<publisher>([^<]+)</publisher>",
+   "partial": "only the publisher element of each software entry names a company; titles, ROM data and other fields are not candidates"
+  }
+ ],
+ "wiki": [
+  "Category:Video game publishers",
+  "Category:Former Vivendi subsidiaries",
+  "Category:Customer relationship management software",
+  "Category:Human resource management software"
+ ],
+ "wikilist": [
+  "List of the largest software companies",
+  "List of video game publishers",
+  "List of video game developers",
+  "List of ERP software packages",
+  "Comparison of integrated development environments"
+ ],
+ "context": [
+  "software",
+  "company",
+  "Inc",
+  "publisher",
+  "developer"
+ ],
+ "covers": {
+  "consumer and desktop software makers": [
+   "src/mame-hash",
+   "List of the largest software companies"
+  ],
+  "enterprise and business software vendors": [
+   "List of the largest software companies",
+   "List of ERP software packages",
+   "Category:Customer relationship management software",
+   "Category:Human resource management software"
+  ],
+  "developer tool vendors": [
+   "src/mame-hash",
+   "Comparison of integrated development environments",
+   "List of the largest software companies"
+  ],
+  "operating system, open-source and embedded software vendors": [
+   "List of the largest software companies",
+   "src/mame-hash",
+   "Comparison of integrated development environments"
+  ],
+  "game studios and publishers": [
+   "Category:Video game publishers",
+   "Category:Former Vivendi subsidiaries",
+   "List of video game publishers",
+   "List of video game developers",
+   "src/mame-hash"
+  ]
+ }
+}

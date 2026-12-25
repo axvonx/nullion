@@ -1,0 +1,315 @@
+{
+ "8x8": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-24"
+  }
+ ],
+ "Amazon Chime": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-24"
+  }
+ ],
+ "BT Fusion": [
+  {
+   "source": "batch-00.txt line 171",
+   "text": "BT Fusion",
+   "under": "Wikipedia Category:VoIP services (article titles)",
+   "via": "score-candidates.py (low confidence after escalation)",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "batch-00.txt line 286",
+   "text": "BT Fusion",
+   "under": "Wikipedia Category:Voice over IP (article titles)",
+   "via": "score-candidates.py (low confidence after escalation)",
+   "when": "2026-12-24"
+  }
+ ],
+ "Bria": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-24"
+  }
+ ],
+ "CSipSimple": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-24"
+  }
+ ],
+ "Callcentric": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-24"
+  }
+ ],
+ "Chatroulette": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-24"
+  }
+ ],
+ "Cisco Jabber": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-24"
+  }
+ ],
+ "Curse Voice": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-24"
+  }
+ ],
+ "Guilded": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-24"
+  }
+ ],
+ "Line2": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-24"
+  }
+ ],
+ "Messenger Rooms": [
+  {
+   "source": "batch-00.txt line 1160",
+   "text": "Facebook Messenger Rooms",
+   "under": "Wikipedia page: Comparison of web conferencing software (list entries)",
+   "via": "score-candidates.py (low confidence after escalation)",
+   "when": "2026-12-24"
+  }
+ ],
+ "Nextiva": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-24"
+  }
+ ],
+ "OmeTV": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-24"
+  }
+ ],
+ "OpenSky": [
+  {
+   "source": "unknown",
+   "via": "score-candidates.py (low confidence after escalation)",
+   "when": "2026-12-24"
+  }
+ ],
+ "Packet8": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-24"
+  }
+ ],
+ "Pexip": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-24"
+  }
+ ],
+ "Phone.com": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-24"
+  }
+ ],
+ "PlayStation Party Chat": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-24"
+  }
+ ],
+ "Qik": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-24"
+  }
+ ],
+ "RaidCall": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-24"
+  }
+ ],
+ "Razer Comms": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-24"
+  }
+ ],
+ "RingCentral Video": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-24"
+  }
+ ],
+ "Sipdroid": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-24"
+  }
+ ],
+ "Talkatone": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-24"
+  }
+ ],
+ "Tango": [
+  {
+   "source": "batch-00.txt line 130",
+   "text": "Tango Live",
+   "under": "Wikipedia Category:VoIP software (article titles)",
+   "via": "score-candidates.py (low confidence after escalation)",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "batch-00.txt line 218",
+   "text": "Tango Live",
+   "under": "Wikipedia Category:VoIP services (article titles)",
+   "via": "score-candidates.py (low confidence after escalation)",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "batch-00.txt line 436",
+   "text": "Tango Live",
+   "under": "Wikipedia Category:Voice over IP (article titles)",
+   "via": "score-candidates.py (low confidence after escalation)",
+   "when": "2026-12-24"
+  }
+ ],
+ "TeaSpeak": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-24"
+  }
+ ],
+ "VXT": [
+  {
+   "source": "batch-00.txt line 452",
+   "text": "VXT",
+   "under": "Wikipedia Category:Voice over IP (article titles)",
+   "via": "score-candidates.py (low confidence after escalation)",
+   "when": "2026-12-24"
+  }
+ ],
+ "VoIP.ms": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-24"
+  }
+ ],
+ "VoipBuster": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-24"
+  }
+ ],
+ "Voxer": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-24"
+  }
+ ],
+ "YY": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-24"
+  }
+ ],
+ "Zfone": [
+  {
+   "source": "batch-00.txt line 160",
+   "text": "Zfone",
+   "under": "Wikipedia Category:VoIP software (article titles)",
+   "via": "score-candidates.py (low confidence after escalation)",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "batch-00.txt line 485",
+   "text": "Zfone",
+   "under": "Wikipedia Category:Voice over IP (article titles)",
+   "via": "score-candidates.py (low confidence after escalation)",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "batch-00.txt line 1111",
+   "text": "Zfone",
+   "under": "Wikipedia page: Comparison of VoIP software (list entries)",
+   "via": "score-candidates.py (low confidence after escalation)",
+   "when": "2026-12-24"
+  }
+ ],
+ "Zoho Meeting": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-24"
+  }
+ ],
+ "eVoice": [
+  {
+   "source": "batch-00.txt line 181",
+   "text": "EVoice",
+   "under": "Wikipedia Category:VoIP services (article titles)",
+   "via": "score-candidates.py (low confidence after escalation)",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "batch-00.txt line 307",
+   "text": "EVoice",
+   "under": "Wikipedia Category:Voice over IP (article titles)",
+   "via": "score-candidates.py (low confidence after escalation)",
+   "when": "2026-12-24"
+  }
+ ],
+ "eyeBeam": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-24"
+  }
+ ],
+ "join.me": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-24"
+  }
+ ]
+}

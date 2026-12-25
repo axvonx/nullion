@@ -1,0 +1,604 @@
+{
+ "killed-by-microsoft": [
+  {
+   "name": "Windows 1.0",
+   "aliases": [
+    "Windows 1",
+    "Windows 1.01",
+    "Windows 1.02",
+    "Windows 1.03",
+    "Windows 1.04"
+   ],
+   "judge": "leak",
+   "evidence": "Windows 1.01 (Wikipedia page: List of Microsoft Windows versions (list entries))"
+  },
+  {
+   "name": "Windows 2.0",
+   "aliases": [
+    "Windows 2",
+    "Windows 2.01",
+    "Windows 2.03"
+   ],
+   "judge": "leak",
+   "evidence": "Windows 2.01 (Wikipedia page: List of Microsoft Windows versions (list entries))"
+  },
+  {
+   "name": "Windows 2.1",
+   "aliases": [
+    "Windows 2.1x",
+    "Windows 2.11"
+   ],
+   "judge": "race",
+   "evidence": "Windows 2.1 (Wikipedia page: List of Microsoft Windows versions (list entries))"
+  },
+  {
+   "name": "Windows 3.0",
+   "aliases": [
+    "Windows 3.00a",
+    "Windows 3.0 with Multimedia Extensions"
+   ],
+   "judge": "leak",
+   "evidence": "Windows 3.0 (Wikipedia page: List of Microsoft Windows versions (list entries))"
+  },
+  {
+   "name": "Windows 3.1",
+   "aliases": [
+    "Windows 3.11",
+    "Win 3.1"
+   ],
+   "judge": "npe",
+   "evidence": "Windows 3.1 (Wikipedia page: List of Microsoft Windows versions (list entries))"
+  },
+  {
+   "name": "Windows for Workgroups",
+   "aliases": [
+    "Windows for Workgroups 3.1",
+    "Windows for Workgroups 3.11",
+    "WfW"
+   ],
+   "judge": "leak",
+   "evidence": "Windows for Workgroups 3.1 (Wikipedia page: List of Microsoft Windows versions (list entries))"
+  },
+  {
+   "name": "Windows 3.2",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Windows 3.2 (Wikipedia page: List of Microsoft Windows versions (list entries))"
+  },
+  {
+   "name": "Windows NT 3.1",
+   "aliases": [
+    "Windows NT 3.1 Advanced Server",
+    "NT 3.1"
+   ],
+   "judge": "race",
+   "evidence": "Windows NT 3.1 (Wikipedia page: List of Microsoft Windows versions (list entries))"
+  },
+  {
+   "name": "Windows NT 3.5",
+   "aliases": [
+    "Windows NT 3.5 Workstation",
+    "Windows NT 3.5 Server",
+    "NT 3.5"
+   ],
+   "judge": "race",
+   "evidence": "Windows NT 3.5 (Wikipedia page: List of Microsoft Windows versions (list entries))"
+  },
+  {
+   "name": "Windows NT 3.51",
+   "aliases": [
+    "Windows NT 3.51 Workstation",
+    "Windows NT 3.51 Server",
+    "NT 3.51"
+   ],
+   "judge": "race",
+   "evidence": "Windows NT 3.51 (Wikipedia page: List of Microsoft Windows versions (list entries))"
+  },
+  {
+   "name": "Windows NT 4.0",
+   "aliases": [
+    "Windows NT 4",
+    "NT 4.0",
+    "Windows NT 4.0 Workstation",
+    "Windows NT 4.0 Server",
+    "Windows NT 4.0 Server Enterprise",
+    "Windows NT 4.0 Terminal Server Edition"
+   ],
+   "judge": "npe",
+   "evidence": "Windows NT 4.0 (Wikipedia page: List of Microsoft Windows versions (list entries))"
+  },
+  {
+   "name": "Windows 95",
+   "aliases": [
+    "Win95"
+   ],
+   "judge": "npe",
+   "evidence": "Windows 95 (Wikipedia page: List of Microsoft Windows versions (list entries))"
+  },
+  {
+   "name": "Windows 98",
+   "aliases": [
+    "Win98",
+    "Windows 98 Second Edition",
+    "Windows 98 SE"
+   ],
+   "judge": "npe",
+   "evidence": "Windows 98 (Wikipedia page: List of Microsoft Windows versions (list entries))"
+  },
+  {
+   "name": "Windows 2000",
+   "aliases": [
+    "Win2000",
+    "Win2k",
+    "Windows 2000 Professional",
+    "Windows 2000 Server",
+    "Windows 2000 Advanced Server",
+    "Windows 2000 Datacenter Server"
+   ],
+   "judge": "npe",
+   "evidence": "Windows 2000 (Wikipedia page: List of Microsoft Windows versions (list entries))"
+  },
+  {
+   "name": "Windows Me",
+   "aliases": [
+    "Windows ME",
+    "Windows Millennium Edition",
+    "Windows Millennium"
+   ],
+   "judge": "npe",
+   "evidence": "Windows Me (Wikipedia page: List of Microsoft Windows versions (list entries))"
+  },
+  {
+   "name": "Windows XP",
+   "aliases": [
+    "WinXP",
+    "Windows XP Starter",
+    "Windows XP Home",
+    "Windows XP Professional",
+    "Windows XP 64-bit Edition",
+    "Windows XP Professional x64 Edition"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Windows XP (Wikipedia page: List of Microsoft Windows versions (list entries))"
+  },
+  {
+   "name": "Windows XP Media Center Edition",
+   "aliases": [
+    "XP Media Center Edition",
+    "Windows XP Media Center Edition 2004",
+    "Windows XP Media Center Edition 2005",
+    "Windows XP Media Center Edition 2005 Update Rollup 2"
+   ],
+   "judge": "race",
+   "evidence": "Windows XP Media Center Edition (Wikipedia page: List of Microsoft Windows versions (list entries))"
+  },
+  {
+   "name": "Windows XP Tablet PC Edition",
+   "aliases": [
+    "XP Tablet PC Edition",
+    "Windows XP Tablet PC Edition 2005"
+   ],
+   "judge": "race",
+   "evidence": "Windows XP Tablet PC Edition (Wikipedia page: List of Microsoft Windows versions (list entries))"
+  },
+  {
+   "name": "Windows Vista",
+   "aliases": [
+    "Vista",
+    "Windows Vista Starter",
+    "Windows Vista Home Basic",
+    "Windows Vista Home Premium",
+    "Windows Vista Business",
+    "Windows Vista Enterprise",
+    "Windows Vista Ultimate"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Windows Vista (Wikipedia page: List of Microsoft Windows versions (list entries))"
+  },
+  {
+   "name": "Windows 7",
+   "aliases": [
+    "Win7",
+    "Windows 7 Starter",
+    "Windows 7 Home Basic",
+    "Windows 7 Home Premium",
+    "Windows 7 Professional",
+    "Windows 7 Enterprise",
+    "Windows 7 Ultimate"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Windows 7 (Wikipedia page: List of Microsoft Windows versions (list entries))"
+  },
+  {
+   "name": "Windows 8",
+   "aliases": [
+    "Win8",
+    "Windows 8 Pro",
+    "Windows 8 Enterprise"
+   ],
+   "judge": "npe",
+   "evidence": "Windows 8 (Wikipedia page: List of Microsoft Windows versions (list entries))"
+  },
+  {
+   "name": "Windows 8.1",
+   "aliases": [
+    "Windows 8.1 Pro",
+    "Windows 8.1 Enterprise",
+    "Windows 8.1 with Bing"
+   ],
+   "judge": "npe",
+   "evidence": "Windows 8.1 (Wikipedia page: List of Microsoft Windows versions (list entries))"
+  },
+  {
+   "name": "Windows 10",
+   "aliases": [
+    "Win10",
+    "Windows 10 Home",
+    "Windows 10 Pro",
+    "Windows 10 Education",
+    "Windows 10 Enterprise",
+    "Windows 10 Pro for Workstations",
+    "Windows 10 Pro Education",
+    "Windows 10 Enterprise LTSC"
+   ],
+   "judge": "npe",
+   "evidence": "Windows 10 version 1507 (Wikipedia page: List of Microsoft Windows versions (list entries))"
+  },
+  {
+   "name": "Windows 10 S",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Windows 10 S (Wikipedia page: List of Microsoft Windows versions (list entries))"
+  },
+  {
+   "name": "Windows 11 SE",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Windows 11 SE (Wikipedia page: List of Microsoft Windows versions (list entries))"
+  },
+  {
+   "name": "Pocket PC 2000",
+   "aliases": [
+    "Pocket PC"
+   ],
+   "judge": "race",
+   "evidence": "Pocket PC 2000 (Wikipedia page: List of Microsoft Windows versions (list entries))"
+  },
+  {
+   "name": "Pocket PC 2002",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Pocket PC 2002 (Wikipedia page: List of Microsoft Windows versions (list entries))"
+  },
+  {
+   "name": "Windows Mobile",
+   "aliases": [
+    "Windows Mobile 2003",
+    "Windows Mobile 2003 SE",
+    "Windows Mobile 5.0",
+    "Windows Mobile 6.0",
+    "Windows Mobile 6.1",
+    "Windows Mobile 6.1.4",
+    "Windows Mobile 6.5"
+   ],
+   "judge": "npe",
+   "evidence": "Windows Mobile 2003 (Wikipedia page: List of Microsoft Windows versions (list entries))"
+  },
+  {
+   "name": "Windows Phone 7",
+   "aliases": [
+    "Windows Phone 7.5",
+    "Windows Phone 7.8"
+   ],
+   "judge": "leak",
+   "evidence": "Windows Phone 7 (Wikipedia page: List of Microsoft Windows versions (list entries))"
+  },
+  {
+   "name": "Windows Phone 8",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Windows Phone 8 (Wikipedia page: List of Microsoft Windows versions (list entries))"
+  },
+  {
+   "name": "Windows Phone 8.1",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Windows Phone 8.1 (Wikipedia page: List of Microsoft Windows versions (list entries))"
+  },
+  {
+   "name": "Windows Phone",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Windows 10 Mobile",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Windows 10 Mobile, version 1511 (Wikipedia page: List of Microsoft Windows versions (list entries))"
+  },
+  {
+   "name": "Windows Server 2003",
+   "aliases": [
+    "Server 2003"
+   ],
+   "judge": "npe",
+   "evidence": "Windows Server 2003 (Wikipedia page: List of Microsoft Windows versions (list entries))"
+  },
+  {
+   "name": "Windows Server 2003 R2",
+   "aliases": [
+    "Server 2003 R2"
+   ],
+   "judge": "race",
+   "evidence": "Windows Server 2003 R2 (Wikipedia page: List of Microsoft Windows versions (list entries))"
+  },
+  {
+   "name": "Windows Server 2008",
+   "aliases": [
+    "Server 2008"
+   ],
+   "judge": "leak",
+   "evidence": "Windows Server 2008 (Wikipedia page: List of Microsoft Windows versions (list entries))"
+  },
+  {
+   "name": "Windows Server 2008 R2",
+   "aliases": [
+    "Server 2008 R2"
+   ],
+   "judge": "leak",
+   "evidence": "Windows Server 2008 R2 (Wikipedia page: List of Microsoft Windows versions (list entries))"
+  },
+  {
+   "name": "Windows Server 2012",
+   "aliases": [
+    "Server 2012"
+   ],
+   "judge": "leak",
+   "evidence": "Windows Server 2012 (Wikipedia page: List of Microsoft Windows versions (list entries))"
+  },
+  {
+   "name": "Windows Server 2012 R2",
+   "aliases": [
+    "Server 2012 R2"
+   ],
+   "judge": "leak",
+   "evidence": "Windows Server 2012 R2 (Wikipedia page: List of Microsoft Windows versions (list entries))"
+  },
+  {
+   "name": "Windows Storage Server",
+   "aliases": [
+    "Windows Unified Data Storage Server"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Windows Storage Server (Wikipedia page: List of Microsoft Windows versions (list entries))"
+  },
+  {
+   "name": "Windows Server Foundation",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Windows Server Foundation (Wikipedia page: List of Microsoft Windows versions (list entries))"
+  },
+  {
+   "name": "Windows Compute Cluster Server 2003",
+   "aliases": [
+    "Windows Compute Cluster Server",
+    "Compute Cluster Server"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Windows Compute Cluster Server 2003 (Wikipedia page: List of Microsoft Windows versions (list entries))"
+  },
+  {
+   "name": "Windows HPC Server 2008",
+   "aliases": [
+    "Windows HPC Server",
+    "Windows HPC Server 2008 R2"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Windows HPC Server 2008 (Wikipedia page: List of Microsoft Windows versions (list entries))"
+  },
+  {
+   "name": "Windows Essential Business Server",
+   "aliases": [
+    "Windows Essential Business Server 2008",
+    "Essential Business Server"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Windows Essential Business Server (Wikipedia page: List of Microsoft Windows versions (list entries))"
+  },
+  {
+   "name": "Windows Home Server",
+   "aliases": [
+    "Windows Home Server 2011"
+   ],
+   "judge": "race",
+   "evidence": "Windows Home Server (Wikipedia page: List of Microsoft Windows versions (list entries))"
+  },
+  {
+   "name": "Windows MultiPoint Server",
+   "aliases": [
+    "MultiPoint Server",
+    "Windows MultiPoint Server 2010",
+    "Windows MultiPoint Server 2011",
+    "Windows MultiPoint Server 2012"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Windows MultiPoint Server (Wikipedia page: List of Microsoft Windows versions (list entries))"
+  },
+  {
+   "name": "Windows Small Business Server",
+   "aliases": [
+    "Small Business Server",
+    "Small Business Server 2000",
+    "Windows Small Business Server 2003",
+    "Windows Small Business Server 2008",
+    "Windows Small Business Server 2011 Standard",
+    "Windows Small Business Server 2011 Essentials"
+   ],
+   "judge": "race",
+   "evidence": "Windows Small Business Server (Wikipedia page: List of Microsoft Windows versions (list entries))"
+  },
+  {
+   "name": "Windows RT",
+   "aliases": [
+    "Windows RT 8.1"
+   ],
+   "judge": "leak",
+   "evidence": "Windows RT (Wikipedia page: List of Microsoft Windows versions (list entries))"
+  },
+  {
+   "name": "Surface Hub",
+   "aliases": [
+    "Microsoft Surface Hub"
+   ],
+   "judge": "race",
+   "evidence": "Surface Hub (Wikipedia page: List of Microsoft Windows versions (list entries))"
+  },
+  {
+   "name": "Windows CE",
+   "aliases": [
+    "WinCE",
+    "Windows Embedded Compact",
+    "Windows CE 1.0",
+    "Windows CE 2.0",
+    "Windows CE 2.1",
+    "Windows CE 2.11",
+    "Windows CE 2.12",
+    "Windows CE 3.0",
+    "Windows CE 4.0",
+    "Windows CE 4.1",
+    "Windows CE 4.2",
+    "Windows CE 5.0",
+    "Windows Embedded CE 6.0",
+    "Windows Embedded Compact 7",
+    "Windows Embedded Compact 2013"
+   ],
+   "judge": "leak",
+   "evidence": "Windows Embedded Compact (Wikipedia page: List of Microsoft Windows versions (list entries))"
+  },
+  {
+   "name": "Windows Embedded Standard",
+   "aliases": [
+    "Windows Embedded Standard 2009",
+    "Windows Embedded Standard 7"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Windows Embedded Standard (Wikipedia page: List of Microsoft Windows versions (list entries))"
+  },
+  {
+   "name": "Windows NT Embedded",
+   "aliases": [
+    "Windows NT Embedded 4.0"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Windows NT Embedded 4.0 (Wikipedia page: List of Microsoft Windows versions (list entries))"
+  },
+  {
+   "name": "Windows XP Embedded",
+   "aliases": [
+    "XP Embedded",
+    "XPe"
+   ],
+   "judge": "race",
+   "evidence": "Windows XP Embedded (Wikipedia page: List of Microsoft Windows versions (list entries))"
+  },
+  {
+   "name": "Windows Embedded 8",
+   "aliases": [
+    "Windows Embedded 8.1"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Windows Embedded 8 (Wikipedia page: List of Microsoft Windows versions (list entries))"
+  },
+  {
+   "name": "Windows Embedded Industry",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Windows Embedded Industry (Wikipedia page: List of Microsoft Windows versions (list entries))"
+  },
+  {
+   "name": "Windows Embedded Automotive",
+   "aliases": [
+    "Windows Automotive"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Windows Embedded Automotive (Wikipedia page: List of Microsoft Windows versions (list entries))"
+  },
+  {
+   "name": "Windows Photo Gallery",
+   "aliases": [
+    "Windows Live Photo Gallery",
+    "Photo Gallery"
+   ],
+   "judge": "race",
+   "evidence": "Photo Gallery (Wikipedia page: Windows Essentials (list entries))"
+  },
+  {
+   "name": "Windows Movie Maker",
+   "aliases": [
+    "Movie Maker",
+    "Windows Live Movie Maker"
+   ],
+   "judge": "leak",
+   "evidence": "Movie Maker (Wikipedia page: Windows Essentials (list entries))"
+  },
+  {
+   "name": "Windows Live Mail",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Mail (Wikipedia page: Windows Essentials (list entries))"
+  },
+  {
+   "name": "Windows Live Writer",
+   "aliases": [
+    "Live Writer"
+   ],
+   "judge": "race",
+   "evidence": "Writer (Wikipedia page: Windows Essentials (list entries))"
+  },
+  {
+   "name": "Windows Live Messenger",
+   "aliases": [
+    "MSN Messenger",
+    "Live Messenger"
+   ],
+   "judge": "npe",
+   "evidence": "Messenger (Wikipedia page: Windows Essentials (list entries))"
+  },
+  {
+   "name": "Windows Live Toolbar",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Toolbar (Wikipedia page: Windows Essentials (list entries))"
+  },
+  {
+   "name": "Windows Live Mesh",
+   "aliases": [
+    "Live Mesh",
+    "Windows Mesh"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Mesh (Wikipedia page: Windows Essentials (list entries))"
+  },
+  {
+   "name": "Windows Essentials",
+   "aliases": [
+    "Windows Live Essentials",
+    "Windows Live Installer",
+    "Windows Essentials 2012"
+   ],
+   "judge": "race",
+   "evidence": "Windows Live Installer (Wave 2) (Wikipedia page: Windows Essentials (list entries))"
+  }
+ ],
+ "womm_candidates": [
+  "Windows Me",
+  "Windows 1.0",
+  "Windows CE"
+ ],
+ "bitflip_candidates": [
+  "Windows Essential Business Server",
+  "Windows MultiPoint Server",
+  "Windows NT Embedded"
+ ]
+}

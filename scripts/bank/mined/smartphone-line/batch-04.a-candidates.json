@@ -1,0 +1,116 @@
+{
+ "smartphone-line": [
+  {
+   "name": "Moto",
+   "aliases": [
+    "Motorola Moto",
+    "Moto G",
+    "MotoG",
+    "Moto X",
+    "Moto E",
+    "Moto Z"
+   ],
+   "judge": "leak",
+   "evidence": "MotoG (Wikipedia page: List of Motorola products (list entries))"
+  },
+  {
+   "name": "Razr",
+   "aliases": [
+    "Motorola Razr"
+   ],
+   "judge": "npe",
+   "evidence": "RAZR V3 (Wikipedia page: List of Motorola products (list entries))"
+  },
+  {
+   "name": "Droid",
+   "aliases": [
+    "Motorola Droid",
+    "Milestone",
+    "Motorola Milestone"
+   ],
+   "judge": "leak",
+   "evidence": "A853 (MILESTONE) (Wikipedia page: List of Motorola products (list entries))"
+  },
+  {
+   "name": "Motorola Edge",
+   "aliases": [
+    "Moto Edge"
+   ],
+   "judge": "race",
+   "evidence": "Motorola Edge/Edge+ (Wikipedia page: List of Motorola products (list entries))"
+  },
+  {
+   "name": "Motorola One",
+   "aliases": [
+    "Moto One"
+   ],
+   "judge": "race",
+   "evidence": "Motorola One/One Power (Wikipedia page: List of Motorola products (list entries))"
+  },
+  {
+   "name": "Atrix",
+   "aliases": [
+    "Motorola Atrix"
+   ],
+   "judge": "race",
+   "evidence": "Motorola Atrix 4G (Wikipedia page: List of Motorola products (list entries))"
+  },
+  {
+   "name": "Defy",
+   "aliases": [
+    "Motorola Defy"
+   ],
+   "judge": "race",
+   "evidence": "Motorola Defy (Wikipedia page: List of Motorola products (list entries))"
+  },
+  {
+   "name": "Moto Q",
+   "aliases": [
+    "Motorola Q"
+   ],
+   "judge": "race",
+   "evidence": "Motorola (Wikipedia page: List of Motorola products (list entries))"
+  },
+  {
+   "name": "Cliq",
+   "aliases": [
+    "Motorola Cliq"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Motorola Cliq (Wikipedia page: List of Motorola products (list entries))"
+  },
+  {
+   "name": "Photon",
+   "aliases": [
+    "Motorola Photon"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Motorola Photon Q (Wikipedia page: List of Motorola products (list entries))"
+  },
+  {
+   "name": "MPx",
+   "aliases": [
+    "Motorola MPx"
+   ],
+   "judge": "heisenbug",
+   "evidence": "MPx300/MPx (Wikipedia page: List of Motorola products (list entries))"
+  },
+  {
+   "name": "Accompli",
+   "aliases": [
+    "Motorola Accompli"
+   ],
+   "judge": "heisenbug",
+   "evidence": "A009 (Accompli 009) (Wikipedia page: List of Motorola products (list entries))"
+  },
+  {
+   "name": "Ming",
+   "aliases": [
+    "Motorola Ming",
+    "MotoMing"
+   ],
+   "judge": "heisenbug",
+   "evidence": "A1200 (MING) (Wikipedia page: List of Motorola products (list entries))"
+  }
+ ]
+}

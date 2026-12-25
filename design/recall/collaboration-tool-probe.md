@@ -1,0 +1,167 @@
+# Head-recall probe: collaboration-tool (Name a project management or team task-tracking tool (e.g. a task board, issue tracker or team workspace))
+
+Head (45 probe answers with >= 1000 monthly Wikipedia views; probe written by claude-sonnet-5-5): 71% playable, bar 80%. All depths: 79 of 132 real probe answers are playable (60%); 53 only in the Inbox; 0 new ones added to the Inbox (0 more the judge was unsure of, not counted); 18 probe answers judged not members (out of scope or not real).
+
+## Misses by sub-kind
+- issue trackers used to manage projects: Plane, Height, Gitea Issues, Zenhub, Rally, VersionOne, Hacknplan, Backlog, Jira Service Management, Sourcehut todo, Flyspray, Gitea, Launchpad, Airbrake, Forgejo
+- project and portfolio managers: nTask, GanttProject, Planview, Redbooth, Bitrix24, Hive, Paymo, Celoxis, Kantata, Project Online, Zenkit
+- task boards and team to-do trackers: Kanbanize, KanbanFlow, TickTick, Focalboard, Planka, Taskade, Nozbe, Kanbanchi, LeanKit, Fizzy, Vikunja, Restyaboard, Tasks.org, Jira Software, Things
+- team chat: Cisco Webex Teams, Twist, Element, Ryver, Chanty, Glip, Zoho Cliq, Pumble, Convo, Troop Messenger, Revolt, WeCom, Discourse, Cliq, Spike
+- team workspaces and collaboration platforms: Slite, Nuclino, Coda Brain, Zoho Connect, Outline, AppFlowy, Atlassian Jira Work Management, Evernote, Obsidian, Google Sites, Microsoft Exchange, Zoho Workplace, Slack Canvas, BookStack, Joplin, Egnyte, Box
+
+## Inbox only (rejected in play until promoted)
+- nTask
+- GanttProject
+- Planview
+- Redbooth
+- Bitrix24
+- Hive
+- Paymo
+- Celoxis
+- Kantata
+- Project Online
+- Zenkit
+- Kanbanize
+- KanbanFlow
+- TickTick
+- Focalboard
+- Planka
+- Taskade
+- Nozbe
+- Kanbanchi
+- LeanKit
+- Fizzy
+- Vikunja
+- Restyaboard
+- Tasks.org
+- Plane
+- Height
+- Gitea Issues
+- Zenhub
+- Rally
+- VersionOne
+- Hacknplan
+- Backlog
+- Jira Service Management
+- Sourcehut todo
+- Slite
+- Nuclino
+- Coda Brain
+- Zoho Connect
+- Outline
+- AppFlowy
+- Atlassian Jira Work Management
+- Cisco Webex Teams
+- Twist
+- Element
+- Ryver
+- Chanty
+- Glip
+- Zoho Cliq
+- Pumble
+- Convo
+- Troop Messenger
+- Revolt
+- WeCom
+
+## Judged
+- Jira Software (×1): the model's name 'Jira' is already in the bank: It is Atlassian's Jira under its product name, an issue tracker used to manage projects.
+- Things (×1): not an answer: Cultured Code's Things is a personal to-do manager, not a team tool.
+- Flyspray (×1): not an answer: It is a bug tracking system, and pure bug trackers are out of scope.
+- Gitea (×1): not an answer: It is a code host named bare, not a named project management product.
+- Launchpad (×1): not an answer: Canonical's Launchpad is a code hosting and bug tracking platform named bare.
+- Airbrake (×1): not an answer: It is an error monitoring service.
+- Forgejo (×1): not an answer: It is a code forge named bare.
+- Evernote (×1): not an answer: It is primarily a note-taking app, not a team planning, tracking or chat tool.
+- Obsidian (×1): not an answer: It is a personal note-taking and knowledge base app.
+- Google Sites (×1): not an answer: It is a website builder within Google Workspace.
+- Microsoft Exchange (×1): not an answer: It is a mail and calendar server.
+- Zoho Workplace (×1): not an answer: It is an email and office suite, which is out of scope.
+- Slack Canvas (×1): not an answer: It is a document feature inside Slack, not a separate tool.
+- BookStack (×1): not an answer: It is general wiki and documentation software, like the excluded MediaWiki.
+- Joplin (×1): not an answer: It is a personal note-taking app.
+- Egnyte (×1): not an answer: It is a file sharing and content governance platform.
+- Box (×1): not an answer: It is cloud file storage and sharing.
+- Discourse (×1): not an answer: It is community forum software.
+- Cliq (×1): the model's name 'Zoho Cliq' is **in the Inbox only: still rejected in play**: Zoho Cliq is a team chat app.
+- Spike (×1): not an answer: Spike is best known as an email client, which is out of scope.
+
+## Covered
+- Asana
+- Basecamp
+- Monday.com
+- Microsoft Project
+- ClickUp
+- Wrike
+- Smartsheet
+- Primavera
+- OpenProject
+- Teamwork
+- Zoho Projects
+- Workfront
+- ProjectLibre
+- Clarizen
+- Podio
+- ProjectManager.com
+- Easy Projects
+- MS Project Server
+- Trello
+- Microsoft Planner
+- Microsoft To Do
+- Todoist
+- Kanboard
+- Wekan
+- GitHub Projects
+- GitLab issue boards
+- Any.do
+- Wunderlist
+- Remember The Milk
+- Miro
+- Jira
+- Linear
+- Redmine
+- GitHub Issues
+- Trac
+- YouTrack
+- Shortcut
+- Pivotal Tracker
+- Phabricator
+- Taiga
+- GitLab Issues
+- Azure DevOps
+- Gemini
+- Axosoft
+- Assembla
+- Roundup
+- Notion
+- Confluence
+- Airtable
+- SharePoint
+- Lotus Notes
+- Google Wave
+- Coda
+- Quip
+- Dropbox Paper
+- Microsoft Loop
+- Novell GroupWise
+- Workplace from Meta
+- Yammer
+- Samepage
+- Nextcloud
+- Slack
+- Microsoft Teams
+- Mattermost
+- Rocket.Chat
+- Zulip
+- HipChat
+- Campfire
+- Flowdock
+- Google Chat
+- Gitter
+- Stride
+- Flock
+- Skype for Business
+- IBM Sametime
+- Jive
+- Lark
+- DingTalk

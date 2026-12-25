@@ -1,0 +1,1384 @@
+## source: coreboot/coreboot/src/soc/amd (dir names)
+1: cezanne
+2: genoa_poc
+3: mendocino
+4: phoenix
+5: picasso
+6: stoneyridge
+7: strix
+8: strix_halo
+9: turin_poc
+## source: Wikipedia Category:AMD microarchitectures (article titles)
+10: AMD 10h
+11: AMD K12
+12: AMD K5
+13: AMD K6
+14: AMD K8
+15: AMD K9
+16: Athlon
+17: Bobcat (microarchitecture)
+18: Bulldozer (microarchitecture)
+19: CDNA (microarchitecture)
+20: Excavator (microarchitecture)
+21: Graphics Core Next
+22: Jaguar (microarchitecture)
+23: Piledriver (microarchitecture)
+24: Puma (microarchitecture)
+25: RDNA (microarchitecture)
+26: RDNA 2
+27: RDNA 3
+28: RDNA 4
+29: Steamroller (microarchitecture)
+30: TeraScale (microarchitecture)
+31: Zen (first generation)
+32: Zen (microarchitecture)
+33: Zen 2
+34: Zen 3
+35: Zen 4
+36: Zen 5
+37: Zen 6
+38: Zen+
+## source: Wikipedia Category:AMD x86 microprocessors (article titles)
+39: AMD 10h
+40: AMD APU
+41: AMD FX
+42: AMD K5
+43: AMD K6
+44: AMD K6-2
+45: AMD K6-III
+46: AMD K8
+47: AMD K9
+48: AMD Phenom
+49: AMD Ryzen 9 9950X3D
+50: AMD Turion
+51: AMD Élan
+52: AMD–Chinese joint venture
+53: Am386
+54: Am486
+55: Am5x86
+56: Athlon
+57: Athlon 64
+58: Athlon 64 X2
+59: Athlon II
+60: Athlon X4
+61: Bobcat (microarchitecture)
+62: Bulldozer (microarchitecture)
+63: Duron
+64: Epyc
+65: Excavator (microarchitecture)
+66: Geode (processor)
+67: HyperTransport
+68: Jaguar (microarchitecture)
+69: Opteron
+70: Phenom II
+71: Piledriver (microarchitecture)
+72: Puma (microarchitecture)
+73: Ryzen
+74: Sempron
+75: Steamroller (microarchitecture)
+76: Table of AMD processors
+77: Threadripper
+78: Zen 2
+79: Zen 3
+80: Zen 4
+81: Zen 5
+82: Zen 6
+83: Zen+
+## source: Wikipedia Category:X86 microarchitectures (article titles)
+84: AMD 10h
+85: AMD APU
+86: AMD K5
+87: AMD K6
+88: AMD K8
+89: AMD K9
+90: Alder Lake
+91: Am386
+92: Am486
+93: Am5x86
+94: Athlon
+95: Bobcat (microarchitecture)
+96: Bonnell (microarchitecture)
+97: Broadwell (microarchitecture)
+98: Bulldozer (microarchitecture)
+99: Cannon Lake (microprocessor)
+100: Cascade Lake
+101: Coffee Lake
+102: Cooper Lake (microprocessor)
+103: Cyrix 5x86
+104: Cyrix 6x86
+105: Cyrix Cx486SLC
+106: Excavator (microarchitecture)
+107: Golden Cove
+108: Goldmont
+109: Goldmont Plus
+110: Gracemont (microarchitecture)
+111: Haswell (microarchitecture)
+112: I386
+113: I486
+114: Intel 80186
+115: Intel 80286
+116: Intel 8086
+117: Intel 8088
+118: Intel Core (microarchitecture)
+119: Ivy Bridge (microarchitecture)
+120: Jaguar (microarchitecture)
+121: Kaby Lake
+122: Larrabee (microarchitecture)
+123: Lunar Lake
+124: Meteor Lake
+125: Nehalem (microarchitecture)
+126: NetBurst
+127: P6 (microarchitecture)
+128: Penryn (microarchitecture)
+129: Pentium (original)
+130: Piledriver (microarchitecture)
+131: Raptor Lake
+132: Sandy Bridge
+133: Silvermont
+134: Skylake (microarchitecture)
+135: Steamroller (microarchitecture)
+136: Sunny Cove (microarchitecture)
+137: Tick–tock model
+138: Tiger Lake
+139: Transmeta Crusoe
+140: Transmeta Efficeon
+141: Tremont (microarchitecture)
+142: VIA Nano
+143: Westmere (microarchitecture)
+144: Whiskey Lake
+145: Willow Cove
+146: Xeon Phi
+147: Zen (first generation)
+148: Zen (microarchitecture)
+149: Zen 2
+150: Zen 3
+151: Zen 4
+152: Zen 5
+153: Zen 6
+154: Zen+
+## source: Wikipedia page: List of AMD CPU microarchitectures (list entries)
+155: Nomenclature
+156: Family number
+157: Decimal
+158: 05
+159: 06
+160: 15
+161: 16
+162: 17
+163: 18
+164: 20
+165: 21
+166: 22
+167: 23
+168: 24
+169: 25
+170: 26
+171: x86 microarchitectures
+172: AMD K6-2 – an improved K6 with the addition of the 3DNow! SIMD instructions.
+173: AMD K6-III Sharptooth – a further improved K6 with three levels of cache – 64 KB L1, 256 KB full-speed on-die L2, and a variable (up to 2 MB) L3.
+174: AMD K9 – unfinished successor to K8. The codename was recycled at least once until ultimately being dropped before any public mention of it.
+175: AMD Family 11h – combined elements of K8 and K10 designs for Turion X2 Ultra / Puma mobile platform.
+176: AMD Jaguar Family 16h – the successor to Bobcat. Kabini and Temash. CPUID model numbers are 00h-0Fh.
+177: AMD Puma Family 16h (2nd-gen) – the successor to Jaguar. Beema and Mullins. CPUID model numbers are 30h-3Fh.
+178: AMD Steamroller Family 15h (3rd-gen) – third-generation Bulldozer (Second optimisation and die shrink to 28 nm). CPUID model numbers are 30h-3Fh.
+179: AMD Zen – family of microarchitectures. The successor to Bulldozer. Included in the Ryzen and Epyc CPU lines.
+180: AMD Zen+ Family 17h – revised Zen architecture (optimisation and die shrink to 12 nm).
+181: AMD Zen 2 Family 17h – second generation Zen architecture based on 7 nm process, first architecture designed around chiplet technology.
+182: AMD Zen 3 Family 19h – third generation Zen architecture in the optimised 7 nm process with major core redesigns.
+183: AMD Zen 3+ Family 19h – 2022 revision of Zen 3 used in Ryzen 6000 mobile processors using a 6 nm process.
+184: AMD Zen 5 Family 1Ah – fifth generation Zen architecture, in 4 nm process. Adds support for full-width AVX-512 pipeline.
+185: AMD Zen 6 Family 1Ah – sixth generation Zen architecture, in 3 nm process.
+186: Other microarchitectures
+187: AMD Am2900 – Bit-slice architecture designed in 1975.
+188: AMD Am29000 – Popular line of 32-bit RISC microprocessors and microcontrollers.
+189: AMD K12 – ARM64/ARMv8-A
+## source: Wikipedia page: List of AMD processors (list entries)
+190: Features overview
+191: AMD IP x86 CPUs
+192: APUs
+193: AMD-originated architectures
+194: Am2900 series (1975)
+195: Am2901 4-bit-slice ALU (1975)
+196: Am2902 Look-Ahead Carry Generator
+197: Am2903 4-bit-slice ALU, with hardware multiply
+198: Am2904 Status and Shift Control Unit
+199: Am2905 Bus Transceiver
+200: Am2906 Bus Transceiver with Parity
+201: Am2907 Bus Transceiver with Parity
+202: Am2908 Bus Transceiver with Parity
+203: Am2909 4-bit-slice address sequencer
+204: Am2910 12-bit address sequencer
+205: Am2911 4-bit-slice address sequencer
+206: Am2912 Bus Transceiver
+207: Am2913 Priority Interrupt Expander
+208: Am2914 Priority Interrupt Controller
+209: 29000 (29K) (1987–95)
+210: AMD 29000 (aka 29K) (1987)
+211: AMD 29005 Above without (functional) MMU and BTC
+212: AMD 29027 FPU
+213: AMD 29030
+214: AMD 29050 with on-chip FPU (1990)
+215: AMD 292xx embedded processor
+216: Non-x86 architecture processors
+217: 2nd source (1974)
+218: 2nd source (1982)
+219: ARM64 based Opteron Processors (2016)
+220: x86 architecture processors
+221: Embedded
+222: AMD Élan
+223: Geode
+224: 2nd source (1979–91)
+225: 8086
+226: 8088
+227: Am286 (2nd-sourced 80286, so not a proper Amx86 member)
+228: Amx86 series (1991–95)
+229: Am386 (1992)
+230: Am486 (1993)
+231: Am5x86 (1995)
+232: K5 architecture (1996)
+233: AMD K5 (SSA5/5k86)
+234: K6 architecture (1997–2001)
+235: AMD K6 (NX686/Little Foot) (1997)
+236: AMD K6-2 (Chompers/CXT)
+237: AMD K6-2-P (Mobile K6-2)
+238: AMD K6-III (Sharptooth)
+239: AMD K6-III-P
+240: AMD K6-2+
+241: AMD K6-III+
+242: K7 architecture (1999–2005)
+243: Athlon (Slot A) (Argon, Pluto/Orion, Thunderbird) (1999)
+244: Athlon (Socket A) (Thunderbird) (2000)
+245: Duron (Spitfire, Morgan, Applebred) (2000)
+246: Athlon MP (Palomino, Thoroughbred, Barton, Thorton) (2001)
+247: Mobile Athlon 4 (Corvette/Mobile Palomino) (2001)
+248: Athlon XP (Palomino, Thoroughbred (A/B), Barton, Thorton) (2001)
+249: Mobile Athlon XP (Mobile Palomino) (2002)
+250: Mobile Duron (Camaro/Mobile Morgan) (2002)
+251: Sempron (Thoroughbred, Thorton, Barton) (2004)
+252: Mobile Sempron
+253: AMD64 architecture processors
+254: K8 core architecture (2003–2014)
+255: Opteron (SledgeHammer) (2003)
+256: Athlon 64 FX (SledgeHammer) (2003)
+257: Athlon 64 (ClawHammer/Newcastle) (2003)
+258: Mobile Athlon 64 (Newcastle) (2004)
+259: Athlon XP-M (Dublin) (2004) Note: AMD64 disabled
+260: Sempron (Paris) (2004) Note: AMD64 disabled
+261: Athlon 64 (Winchester) (2004)
+262: Turion 64 (Lancaster) (2005)
+263: Athlon 64 FX (San Diego) (1st half 2005)
+264: Athlon 64 (San Diego/Venice) (1st half 2005)
+265: Sempron (Palermo) (1st half 2005)
+266: Athlon 64 X2 (Manchester) (1st half 2005)
+267: Athlon 64 X2 (Toledo) (1st half 2005)
+268: Athlon 64 FX (Toledo) (2nd half 2005)
+269: Turion 64 X2 (Taylor) (1st half 2006)
+270: Athlon 64 X2 (Windsor) (1st half 2006)
+271: Athlon 64 FX (Windsor) (1st half 2006)
+272: Athlon 64 X2 (Brisbane) (2nd half 2006)
+273: Athlon 64 (Orleans) (2nd half 2006)
+274: Sempron (Manila) (1st half 2006)
+275: Sempron (Sparta)
+276: Opteron (Santa Rosa)
+277: Opteron (Santa Ana)
+278: K10 core architecture (2007–2013)
+279: All Phenom and Phenom II-branded CPUs implement K10: List of AMD Phenom processors
+280: Opteron (Barcelona) (10 September 2007)
+281: Phenom FX (Agena FX) (Q1 2008)
+282: Phenom X4 (9-series) (Agena) (19 November 2007)
+283: Phenom X3 (8-series) (Toliman) (April 2008)
+284: Athlon 6-series (Kuma) (February 2007)
+285: Athlon 4-series (Kuma) (2008)
+286: Athlon X2 (Rana) (Q4 2007)
+287: Sempron (Spica)
+288: Opteron (Budapest) (2008)
+289: Opteron (Shanghai) (2008)
+290: Opteron (Magny-Cours) (2010)
+291: Phenom II (X4 on January 8, 2009, X6 on April 27, 2010)
+292: Athlon II (2009)
+293: Turion II (Caspian) More info (2009)
+294: Concrete products are codenamed "Llano": List of AMD accelerated processing units.
+295: Llano AMD Fusion (K10 cores + Redwood-class GPU) (launch Q2 2011, this is the first AMD APU) uses Socket FM1
+296: Bulldozer architecture; Bulldozer, Piledriver, Steamroller, Excavator (2011–2017)
+297: Concrete products codenamed Zambezi and Vishera: List of AMD FX processors
+298: Zambezi (Bulldozer core) (Q4 2011)
+299: Vishera (Piledriver core) (Q4 2012)
+300: Concrete products codenamed "Zurich", "Valencia" and "Interlagos": List of AMD Opteron processors
+301: Interlagos Opteron (Bulldozer core) (Q4 2011)
+302: Concrete products are codenamed "Kaveri", etc.: List of AMD accelerated processing units.
+303: Kaveri (Steamroller core) (Q1 2014)
+304: Carrizo (Excavator core) (2015)
+305: Bristol Ridge (Excavator core supporting DDR4) (2016) (and Stoney Ridge implements Zen microarchitecture but utilizes the same Socket.)
+306: Low-power architecture; Bobcat, Jaguar, Puma (2011–present)
+307: All products are listed in List of AMD accelerated processing units.
+308: Bobcat series APUs (2011–)
+309: Ontario (Bobcat cores + Cedar-class GPU) (launch Q1 2011)
+310: Zacate (Bobcat cores + Cedar-class GPU) (launch Q1 2011)
+311: Jaguar series APUs (2013–)
+312: Kabini (notebooks)
+313: Temash (tablets)
+314: Kyoto (micro-servers)
+315: G-Series (embedded)
+316: Puma series APUs (2014–)
+317: Beema (notebooks)
+318: Mullins (tablets)
+319: Zen core architecture (2017–present)
+320: Summit Ridge Ryzen 1000 series (desktop)
+321: Whitehaven Ryzen Threadripper 1000 series (desktop)
+322: Raven Ridge Ryzen 2000 APU series with RX Vega (desktop & laptop) and Athlon APU series with Radeon Vega (desktop & laptop)
+323: Dalí Ryzen 3000 APU series (laptop) and Athlon APU series (laptop)
+324: Naples Epyc 7001 series (server)
+325: Pinnacle Ridge Ryzen 2000 series (desktop)
+326: Colfax Ryzen Threadripper 2000 series (desktop)
+327: Picasso Ryzen 3000 APU series with RX Vega (desktop & laptop) and Athlon APU series with Radeon Vega (desktop & laptop)
+328: Matisse Ryzen 3000 series (desktop)
+329: Castle Peak Ryzen Threadripper 3000 series (desktop)
+330: Renoir Ryzen 4000 APU series with RX Vega (desktop & laptop)
+331: Lucienne Ryzen 5000 APU series (laptop)
+332: Mendocino Ryzen 7020 APU series (laptop) and Athlon 7020 APU series (laptop)
+333: Rome Epyc 7002 series (server)
+334: Vermeer Ryzen 5000 series (desktop)
+335: Chagall Ryzen Threadripper 5000 series (desktop)
+336: Cezanne Ryzen 5000 series (desktop & laptop)
+337: Barceló Ryzen 5000 series (laptop)
+338: Barceló-R Ryzen 7030 series (laptop)
+339: Milan Epyc 7003 series (server)
+340: Milan-X Epyc 7003X series (server)
+341: Rembrandt Ryzen 6000 series (laptop)
+342: Rembrandt-R Ryzen 7035 series (laptop)
+343: Raphael Ryzen 7000 series (desktop)
+344: Storm Peak Ryzen Threadripper 7000 series (desktop)
+345: Dragon Range Ryzen 7045 series (laptop)
+346: Phoenix Ryzen 8000 APU series (desktop) and Ryzen 7040 series (laptop)
+347: Hawk Point Ryzen 8040/8045 series (laptop)
+348: Genoa Epyc 9004 series (server)
+349: Genoa-X Epyc 9004X series (server)
+350: Bergamo Epyc 9704 series (server, Zen 4c cores)
+351: Siena Epyc 8004 series (server, Zen 4c cores)
+352: Granite Ridge Ryzen 9000 series (desktop)
+353: Strix Point Ryzen AI 300 series (laptop)
+354: Turin Epyc 9005 series (server)
+355: Turin Dense Epyc (server, Zen 5c cores)
+## source: Wikipedia page: Table of AMD processors (list entries)
+356: Architecture
+357: L1
+358: Am386
+359: Am486
+360: 500, 350
+361: Am5x86
+362: K5
+363: K6
+364: 250, 180
+365: K7
+366: 180
+367: Thunderbird
+368: 130
+369: Thorton
+370: Barton
+371: Morgan
+372: Camaro
+373: K8
+374: 200
+375: 800
+376: 90
+377: Troy
+378: Athens
+379: Denmark
+380: Italy
+381: Egypt
+382: Santa Ana
+383: Santa Rosa
+384: 8200
+385: Clawhammer
+386: Toledo
+387: Windsor
+388: FX-70, FX-72, FX-74
+389: 1000 HT
+390: Newcastle
+391: Venice
+392: San Diego
+393: Orleans
+394: 65
+395: 3800+, 4200+, 4600+
+396: 4400+, 4800+
+397: 3800+, 4200+, 4600+, 5000+, 5400+
+398: 4000+, 4400+, 4800+, 5200+, 5600+, 6000+, 6400+
+399: 3100+
+400: 2600+
+401: 2800+
+402: 3000+
+403: 3300+
+404: 3400+
+405: 3200+
+406: 3500+
+407: Manila
+408: 3000+, 3400+, 3600+, 3800+
+409: LE-1200, LE-1250, LE-1300
+410: 2800+, 3000+, 3200+, 3400+, 3700+
+411: Odessa
+412: Newark
+413: 1600
+414: 1600, 1800
+415: Sonora
+416: Albany
+417: 1800, 2000
+418: Roma
+419: 1600, 1800, 2000
+420: Keene
+421: Turion 64
+422: MT-30, MT-34, MT-37, MT-40, ML-44
+423: Richmond
+424: Turion 64 X2
+425: Trinidad
+426: TL-56, TL-58, TL-60, TL-62, TL-64, TL-66, TL-68
+427: K10
+428: Budapest
+429: Phenom
+430: Toliman
+431: Athlon X2
+432: 7450, 7550, 7750BE, 7850BE
+433: Athlon
+434: Sempron
+435: K10.5
+436: Zosma
+437: Deneb
+438: Heka
+439: Callisto
+440: Athlon II
+441: Rana
+442: Regor
+443: 140
+444: 145
+445: 150
+446: Turion II
+447: 32
+448: Bobcat
+449: Bulldozer
+450: FX-6100 series (6100, 6120, 6130, 6200)
+451: FX-8100 series (8100, 8120, 8140, 8150, 8170)
+452: March 2012
+453: November 2011
+454: Interlagos
+455: Piledriver
+456: Richland
+457: October 2012
+458: FX-6300 series (6300, 6350)
+459: FX-8300 series (8300, 8310, 8320, 8320E, 8350, 8370, 8370E, 9370, 9590)
+460: December 2012
+461: Seoul
+462: November 2012
+463: 28
+464: Excavator
+465: Bristol Ridge
+466: Jaguar
+467: Puma
+468: Zen
+469: Ryzen 5 (1400, Pro 1500, 1500X, Pro 1600, 1600, 1600X)
+470: Ryzen 7 (Pro 1700, 1700, Pro 1700X, 1700X, 1800X)
+471: Naples
+472: Whitehaven
+473: Raven Ridge
+474: Ryzen 3 (2300U, Pro 2300U)
+475: Ryzen 5 (2500U, Pro 2500U, 2600H), Ryzen 7 (2700U, Pro 2700U, 2800H)
+476: Athlon (200GE, Pro 200GE, 220GE, 240GE, 3000G)
+477: Ryzen 3 (2200GE, Pro 2200GE, 2200G, Pro 2200G)
+478: Ryzen 5 (2400GE, Pro 2400GE, 2400G, Pro 2400G)
+479: Snowy Owl
+480: EPYC Embedded 3051 series
+481: Great Horned Owl
+482: Banded Kestrel
+483: 1500–2600 (2800–3500 boost)
+484: 12
+485: Ryzen 5 2500X
+486: Ryzen 5 (1600 AF, 2600, 2600E, 2600X), Ryzen 7 (2700, 2700E, 2700X, Pro 2700X)
+487: Colfax
+488: Picasso
+489: Ryzen 5 (3450U, 3500C, 3500U, Pro 3500U, 3550H, 3580U), Ryzen 7 (3700C, 3700U, Pro 3700U, 3750H, 3780U)
+490: Ryzen 3 (3200GE, Pro 3200GE, 3200G, Pro 3200G)
+491: Ryzen 5 (3400GE, Pro 3400GE, 3400G, Pro 3400G)
+492: Dali
+493: Athlon Gold (3150G, 3150GE) Athlon Gold PRO (3150G, 3150GE)
+494: 7
+495: Ryzen 5 (3500, 3500X)
+496: Ryzen 5 (3600, Pro 3600, 3600X, 3600XT), Ryzen 7 (Pro 3700, 3700X, 3800X, 3800XT)
+497: Ryzen 9 (3900, Pro 3900, 3900X, 3900XT, 3950X)
+498: Rome
+499: Castle Peak
+500: Renoir
+501: Ryzen 3 (4300G, 4300GE, 4350G, 4350GE, Pro 4450U)
+502: Ryzen 5 4500U
+503: Ryzen 5 (4600U, Pro 4650U, 4600H, 4600HS, 4680U), Ryzen 5 (4600G, 4600GE, Pro 4650G, Pro 4650GE)
+504: Ryzen 7 4700U
+505: Ryzen 7 (Pro 4750U, 4800U, 4800H, 4800HS), Ryzen 7 (4700G, 4700GE, Pro 4750G, Pro 4750GE), Ryzen 9 (4900H, 4900HS)
+506: Ryzen 3 4100
+507: Ryzen 5 4500
+508: Castle Peak (Pro)
+509: Grey Hawk
+510: Lucienne
+511: Ryzen 5 5500U
+512: Ryzen 7 5700U
+513: Q4 2022
+514: Athlon Gold 7220U
+515: Ryzen 7020
+516: Zen 3
+517: Ryzen 5 5600 Ryzen 7 5700X
+518: Ryzen 7 5800X3D
+519: Cezanne
+520: Ryzen 5 (5600G, 5600GE, 5600U, 5600H, 5600HS)
+521: Ryzen 7 (5700G, 5700GE, 5800U, 5800H, 5800HS) Ryzen 9 (5900HS, 5900HX, 5980HS, 5980HX)
+522: Ryzen 3 PRO (5350G, 5350GE)
+523: Ryzen 5 PRO (5650G, 5650GE)
+524: Ryzen 7 PRO (5750G, 5750GE)
+525: Cezanne / Barcelo
+526: Ryzen 3 5425U
+527: Ryzen 3 PRO 5475U
+528: Ryzen 3 5425C
+529: Ryzen 5 5625U
+530: Ryzen 5 PRO 5675U
+531: Ryzen 5 5625C
+532: Ryzen 7 5825U
+533: Ryzen 7 PRO 5875U
+534: Ryzen 7 5825C
+535: January 2023
+536: Milan
+537: Milan-X
+538: Chagall
+539: 6
+540: Ryzen 5 PRO (6650U, 6650H, 6650HS) Ryzen 7 PRO (6850U, 6850H, 6850HS) Ryzen 9 PRO (6950H, 6950HS)
+541: 5
+542: April 2023
+543: February 2023
+544: March 2023
+545: November 2022
+546: Cache
+## source: Wikipedia page: List of AMD Ryzen processors (list entries)
+547: Desktop processors
+548: Ryzen 1000 series
+549: Summit Ridge (1000 series, Zen based)
+550: Whitehaven (Threadripper 1000 series, Zen based)
+551: Ryzen 2000 series
+552: Raven Ridge (2000 series with Radeon Graphics, Zen/GCN5 based)
+553: Pinnacle Ridge (2000 series, Zen+ based)
+554: Colfax (Threadripper 2000 series, Zen+ based)
+555: Ryzen 3000 series
+556: Picasso (3000 series with Radeon Graphics, Zen+/GCN5 based)
+557: Matisse (3000 series, Zen 2 based)
+558: Castle Peak (Threadripper 3000 series, Zen 2 based)
+559: Ryzen 4000 series
+560: Renoir (4000 series, Zen 2 based)
+561: Renoir (4000 series with Radeon Graphics, Zen 2/GCN5.1 based)
+562: Ryzen 5000 series
+563: Vermeer (5000 series, Zen 3 based)
+564: Cezanne (5000 series, Zen 3 based)
+565: Cezanne (5000 series with Radeon Graphics, Zen 3/GCN5.1 based)
+566: Chagall (Threadripper 5000 series, Zen 3 based)
+567: Ryzen 7000 series
+568: Raphael (7000 series, Zen 4/RDNA2 based)
+569: Storm Peak (Threadripper 7000 series, Zen 4 based)
+570: Ryzen 8000 series
+571: Phoenix (8000 series, Zen 4 based)
+572: Phoenix (8000 series with Radeon Graphics, Zen 4/RDNA3/XDNA based)
+573: Ryzen 9000 series
+574: Granite Ridge (9000 series, Zen 5/RDNA2 based)
+575: Shimada Peak (Threadripper 9000 series, Zen 5 based)
+576: Ryzen AI 400 series
+577: Gorgon Point AM5 (AI 400 Series, Zen 5/RDNA3.5/XDNA2 based)
+578: Mobile processors
+579: Raven Ridge (Zen/GCN5 based)
+580: Dalí (Zen/GCN5 based)
+581: Picasso (Zen+/GCN5 based)
+582: Renoir (Zen 2/GCN5 based)
+583: Lucienne (Zen 2/GCN5 based)
+584: Cezanne and Barceló (Zen 3/GCN5 based)
+585: Ryzen 6000 series
+586: Rembrandt (Zen 3+/RDNA2 based)
+587: Mendocino (7020 series, Zen 2/RDNA2 based)
+588: Barcelo-R (7030 series, Zen 3/GCN5 based)
+589: Rembrandt-R (7035 series, Zen 3+/RDNA2 based)
+590: Phoenix (7040 series, Zen 4/RDNA3/XDNA based)
+591: Dragon Range (7045 series, Zen 4/RDNA2 based)
+592: Hawk Point (8040 series, Zen 4/RDNA3/XDNA based)
+593: Dragon Range Refresh (8045 series, Zen4/RDNA2 based)
+594: Fire Range (Zen 5/RDNA2 based)
+595: Ryzen 10 series
+596: Mendocino (10 series, Zen 2/RDNA2 based)
+597: Ryzen 100 series
+598: Rembrandt-R (100 series, Zen 3+/RDNA2 based)
+599: Hawk Point Refresh (100 series, Zen 4/RDNA3/XDNA based)
+600: Ryzen 200 series
+601: Hawk Point Refresh (200 series, Zen 4/RDNA3/XDNA based)
+602: Ryzen AI 300 series
+603: Strix Point and Krackan Point (Zen 5/RDNA3.5/XDNA2 based)
+604: Strix Halo (Zen 5/RDNA3.5/XDNA2 based)
+605: Gorgon Point (Zen 5/RDNA3.5/XDNA2 based)
+606: Gorgon Halo (Zen 5/RDNA3.5/XDNA2 based)
+607: Handheld gaming PC processors
+608: Ryzen Z1 series (Zen 4/RDNA3 based)
+609: Ryzen Z2 series (multiple architectures)
+610: Embedded processors
+611: 1000 series
+612: Great Horned Owl (V1000 series, Zen/GCN5 based)
+613: Banded Kestrel (R1000 series, Zen/GCN5 based)
+614: 2000 series
+615: Grey Hawk (V2000 series, Zen 2/GCN5 based)
+616: River Hawk (R2000 series, Zen+ based)
+617: 3000 series
+618: (V3000 series, Zen 3 based)
+619: 5000 series
+620: (Ryzen Embedded 5000 series, Zen 3 based)
+621: 7000 series
+622: (Ryzen Embedded 7000 series, Zen 4/RDNA2 based)
+623: P100 series
+624: (Ryzen AI Embedded P100 series, Zen 5/RDNA 3.5 based)
+## source: Wikipedia page: List of AMD Athlon processors (list entries)
+625: Features overview
+626: APUs
+627: Desktop processors
+628: Athlon (Model 1, K7 "Argon", 250 nm)
+629: L2 cache always runs with 50% of CPU speed
+630: All models support: MMX, Enhanced 3DNow!
+631: Model number
+632: Athlon 500
+633: Athlon 550
+634: Athlon 600
+635: Athlon 650
+636: Athlon 700
+637: Athlon (Model 2, K75 "Pluto/Orion", 180 nm)
+638: L2 cache runs with 50% (up to 700 MHz), 40% (up to 850 MHz) or 33% (up to 1000 MHz) of CPU speed.
+639: 900 - 1000 MHz have Orion designation.
+640: Athlon 750
+641: Athlon 800
+642: Athlon 850
+643: Athlon 900
+644: Athlon 950
+645: Athlon 1000
+646: Athlon (Model 4, "Thunderbird", 180 nm)
+647: L2 cache always runs with full CPU speed
+648: 1.70 V
+649: Slot A
+650: Athlon 1000B
+651: Athlon 1000C
+652: Athlon 1100
+653: Athlon 1133
+654: Athlon 1200B
+655: Athlon 1200C
+656: Athlon 1266
+657: Athlon 1300
+658: Athlon 1333
+659: Athlon 1400B
+660: Athlon 1400C
+661: Athlon XP
+662: Athlon 64
+663: Athlon X2
+664: Athlon II
+665: Athlon (Piledriver)
+666: "Trinity" (2012)
+667: Platform "Virgo"
+668: 32 nm fabrication on GlobalFoundries SOI process
+669: Socket FM2
+670: CPU: Piledriver
+671: L1 Cache: 16 KB Data per core and 64 KB Instructions per module
+672: Die Size: , 1.303 Billion transistors
+673: Support for up to four DIMMs of up to DDR3-1866 memory
+674: 5 GT/s UMI
+675: Integrated PCIe 2.0 controller, and Turbo Core technology for faster CPU/GPU operation when the thermal specification permits
+676: MMX, SSE, SSE2, SSE3, SSSE3, SSE4a, SSE4.1, SSE4.2, AMD64, AMD-V, AES, CLMUL, AVX, XOP, FMA3, FMA4, F16C, ABM, BMI1, TBM
+677: L1
+678: Athlon X2 340
+679: Athlon X4 730
+680: Athlon X4 740
+681: Athlon X4 750K
+682: "Richland" (2013)
+683: Two or four CPU cores based on the Piledriver microarchitecture
+684: MMX, SSE, SSE2, SSE3, SSSE3, SSE4a, SSE4.1, SSE4.2, AMD64, AMD-V, AES, AVX, XOP, FMA3, FMA4, F16C, ABM, BMI1, TBM, Turbo Core 3.0, NX bit, PowerNow!
+685: Model
+686: Base
+687: Athlon X2 350
+688: Athlon X2 370K
+689: Athlon X4 750
+690: Athlon X4 760K
+691: Athlon (Jaguar)
+692: "Kabini" (2013, SoC)
+693: 28 nm fabrication by GlobalFoundries
+694: Socket AM1, aka Socket FS1b (AM1 platform)
+695: 2 to 4 CPU Cores (Jaguar (microarchitecture))
+696: L1 Cache: 32 KB Data per core and 32 KB Instructions per core
+697: MMX, SSE, SSE2, SSE3, SSSE3, SSE4a, SSE4.1, SSE4.2, AMD64, AVX, F16C, CLMUL, AES, MOVBE (Move Big-Endian instruction), XSAVE/XSAVEOPT, ABM, BMI1, AMD-V support
+698: SoC with integrated memory, PCIe, 2× USB 3.0, 6× USB 2.0, Gigabit Ethernet, and 2× SATA III (6 Gb/s) controllers
+699: GPU based on Graphics Core Next (GCN)
+700: Cores (threads)
+701: Athlon X4 530
+702: Athlon X4 550
+703: Athlon 5150
+704: Athlon 5350
+705: Athlon 5370
+706: Athlon (Steamroller, Excavator)
+707: "Kaveri" (2014) & "Godavari" (2015)
+708: 28 nm fabrication by GlobalFoundries.
+709: Socket FM2+, support for PCIe 3.0.
+710: Two or four CPU cores based on the Steamroller microarchitecture.
+711: Kaveri refresh models have codename Godavari.
+712: Die Size: , 2.41 Billion transistors.
+713: L1 Cache: 16 KB Data per core and 96 KB Instructions per module.
+714: MMX, SSE, SSE2, SSE3, SSSE3, SSE4.1, SSE4.2, SSE4a, AMD64, AMD-V, AES, CLMUL, AVX, XOP, FMA3, FMA4, F16C, ABM, BMI1, TBM, Turbo Core
+715: Dual-channel (2× 64 Bit) DDR3 memory controller.
+716: [Modules/FPUs]
+717: Athlon X2 450
+718: Athlon X4 830
+719: Athlon X4 840
+720: Athlon X4 850
+721: Athlon X4 860K
+722: Athlon X4 870K
+723: Athlon X4 880K
+724: "Carrizo" (2016)
+725: Socket FM2+, AM4, support for PCIe 3.0
+726: Two or four CPU cores based on the Excavator microarchitecture
+727: Die Size: , 3.1 Billion transistors
+728: L1 Cache: 32 KB Data per core and 96 KB Instructions per module
+729: MMX, SSE, SSE2, SSE3, SSSE3, SSE4.1, SSE4.2, SSE4a, AMD64, AMD-V, AES, CLMUL, AVX, AVX2, XOP, FMA3, FMA4, F16C, ABM, BMI1, BMI2, TBM, RDRAND, Turbo Core
+730: Dual-channel DDR3 or DDR4 memory controller
+731: Athlon X4 835
+732: Athlon X4 845
+733: "Bristol Ridge" (2016)
+734: Socket AM4, support for PCIe 3.0
+735: Two or four "Excavator+" CPU cores
+736: Dual-channel DDR4 memory controller
+737: PCI Express 3.0 x8 (No Bifurcation support, requires a PCI-e switch for any configuration other than x8)
+738: PCI Express 3.0 x4 as link to optional external chipset
+739: 4x USB 3.1 Gen 1
+740: Storage: 2x SATA and 2x NVMe or 2x PCI Express
+741: Athlon X4 940
+742: Athlon X4 950
+743: Athlon X4 970
+744: Athlon (Zen-based)
+745: "Raven Ridge", 14 nm
+746: Zen CPU cores
+747: "Picasso", 12 nm
+748: Zen+ CPU cores
+749: Mobile processors
+750: "Raven Ridge" or "Picasso", 14/12 nm
+751: Zen and Zen+ CPU cores
+752: "Dalí", 14 nm
+753: Athlon (Zen 2 based)
+754: "Mendocino", 6 nm
+## source: Wikipedia page: List of AMD Opteron processors (list entries)
+755: 1 – has 1 processor (uniprocessor)
+756: 2 – has 2 processors (dual processor)
+757: 8 – has 4 or 8 processors
+758: 4000 Series = Low cost and power optimized 1- and 2-way servers
+759: 6000 Series = High performance 2- and 4-way servers
+760: 41xx = 1st generation of 4000 series
+761: 61xx = 1st generation of 6000 series
+762: Feature overview
+763: CPUs
+764: APUs
+765: K8 Opterons (Family 0Fh)
+766: First Gen. Opterons (130 nm)
+767: 100 series "SledgeHammer"
+768: All models support: MMX, SSE, SSE2, Enhanced 3DNow!, NX bit, AMD64
+769: All models with OPN ending in AG support up to Registered PC2700 DDR SDRAM
+770: All other models support up to Registered PC3200 DDR SDRAM
+771: All models only support single-processor configurations
+772: Model number
+773: B3 & C0 & CG, Single core
+774: 140
+775: 1.50
+776: OSA140CEP5AT
+777: 142
+778: OSA142CEP5AT
+779: 144
+780: OSA144CEP5AT
+781: 146
+782: OSA146CEP5AT
+783: 148
+784: OSA148CEP5AT
+785: 150
+786: CG, Single core, high-efficiency
+787: 146 HE
+788: CG, Single core, energy-efficient
+789: 140 EE
+790: 200 series "SledgeHammer"
+791: All models with OPN ending in AH support up to Registered PC2700 DDR SDRAM
+792: All models support up to two-processor configurations
+793: 240
+794: May 18, 2004
+795: 242
+796: 244
+797: 246
+798: 248
+799: 250
+800: 246 HE
+801: 240 EE
+802: 800 series "SledgeHammer"
+803: All models with OPN ending in AI support up to Registered PC2700 DDR SDRAM
+804: All models support up to eight-processor configurations
+805: 840
+806: 842
+807: 844
+808: 846
+809: 848
+810: 850
+811: 846 HE
+812: 840 EE
+813: First Gen. Opterons (90 nm)
+814: 100 series "Venus" (s939)
+815: All models support: MMX, SSE, SSE2, SSE3, Enhanced 3DNow!, NX bit, AMD64
+816: All models support up to Unbuffered PC3200 DDR SDRAM
+817: Model
+818: E4 & E6, Single core
+819: 67
+820: OSA146DAA5CF(E6)
+821: OSA148DAA5CF(E6)
+822: OSA150DAA5CF(E6)
+823: 152
+824: OSA152DAA5CF(E6)
+825: 154
+826: 156
+827: 100 series "Venus"
+828: All models support up to Registered PC3200 DDR SDRAM
+829: E4 & D4, Single core
+830: E4, Single core, high-efficiency
+831: 148 HE
+832: 200 series "Troy"
+833: 252
+834: 254
+835: 256
+836: 248 HE
+837: 250 HE
+838: 800 series "Athens"
+839: 852
+840: 854
+841: 856
+842: 848 HE
+843: 850 HE
+844: Dual-core Opteron (90 nm)
+845: 100 series "Denmark" (s939)
+846: E6, Dual core
+847: 165
+848: 170
+849: 175
+850: 180
+851: 185
+852: 190
+853: 200 series "Italy"
+854: 265
+855: 1.25
+856: 270
+857: 85
+858: 275
+859: 280
+860: 285
+861: 290
+862: E6, Dual core, high-efficiency
+863: 260 HE
+864: 265 HE
+865: 270 HE
+866: 275 HE
+867: 800 series "Egypt"
+868: E1 & E6, Dual core
+869: 865
+870: 95
+871: 870
+872: 875
+873: 880
+874: 885
+875: 890
+876: 860 HE
+877: 865 HE
+878: 870 HE
+879: 875 HE
+880: Second Gen. Opterons (90nm)
+881: 1200 series "Santa Ana"
+882: All models support: MMX, SSE, SSE2, SSE3, Enhanced 3DNow!, NX bit, AMD64, AMD-V
+883: All models support up to Unbuffered PC2-6400 DDR2 SDRAM, the socket F 1210 EE model supports Registered DDR2 memory
+884: F2 & F3, Dual core
+885: 1210
+886: 1212
+887: 1214
+888: 1216
+889: 1218
+890: 1220
+891: 1222
+892: 1220 SE
+893: 1222 SE
+894: 1224 SE
+895: F3, Dual core, high-efficiency
+896: 1210 HE
+897: 1212 HE
+898: 1214 HE
+899: 1216 HE
+900: 1218 HE
+901: F3, Dual core, energy-efficient
+902: 1210 EE
+903: 2200 series "Santa Rosa"
+904: All models support up to Registered PC2-5300 DDR2 SDRAM
+905: 2210
+906: 2212
+907: 2214
+908: 2216
+909: 2218
+910: 2220
+911: 2222
+912: 2220 SE
+913: 2222 SE
+914: 2224 SE
+915: F2 & F3, Dual core, high-efficiency
+916: 2208 HE
+917: 2210 HE
+918: 2212 HE
+919: 2214 HE
+920: 2216 HE
+921: 2218 HE
+922: 2210 EE
+923: 8200 series "Santa Rosa"
+924: 8212
+925: 8214
+926: 8216
+927: 8218
+928: 8220
+929: 8222
+930: 8220 SE
+931: 8222 SE
+932: 8224 SE
+933: 8212 HE
+934: 8214 HE
+935: 8216 HE
+936: 8218 HE
+937: 8210 EE
+938: K10 Opterons (Family 10h)
+939: Quad-core Opteron (65nm)
+940: All models support the x86-64 "baseline" profile
+941: All models support additionally: Enhanced 3DNow!, SSE3, SSE4a, ABM, NX bit, AMD-V with nested paging
+942: 1300 series "Budapest"
+943: Socket AM2+ platform, single-processor only
+944: All models support up to dual-channel Unbuffered PC2-6400 DDR2 SDRAM
+945: B1, B2, and BA steppings have a hardware TLB bug, affecting performance under certain conditions, see AMD errata #298
+946: Quad-core
+947: 1352
+948: B3
+949: 1354
+950: 1356
+951: 2300 series "Barcelona"
+952: Socket F platform
+953: All models support up to dual-channel Registered PC2-5300 DDR2 SDRAM
+954: Quad Core
+955: 2347
+956: B2
+957: BA
+958: 2350
+959: 2352
+960: 2354
+961: 2356
+962: 2358 SE
+963: 2360 SE
+964: 2344 HE
+965: 2346 HE
+966: 2347 HE
+967: 2350 HE
+968: 8300 series "Barcelona"
+969: 8347
+970: 8350
+971: 8352
+972: 8354
+973: 8356
+974: 8358 SE
+975: 8360 SE
+976: 8346 HE
+977: 8347 HE
+978: 8350 HE
+979: Quad-core Opteron (45nm)
+980: 1300-series "Suzuka"
+981: Socket AM3 platform, Socket F for select models, single-processor only
+982: Socket AM3 models support up to dual-channel Unbuffered PC3-10600 DDR3 SDRAM
+983: Socket F models support up to dual-channel Registered PC2-6400 DDR2 SDRAM
+984: 1381
+985: 1385
+986: 1389
+987: Quad-core, Socket F
+988: 13KS EE
+989: 13QS HE
+990: 2300 series "Shanghai"
+991: All models support up to dual-channel Registered PC2-6400 DDR2 SDRAM
+992: 23KS EE
+993: 2372 HE
+994: 2373 EE
+995: 2374 HE
+996: 2376
+997: 2376 HE
+998: 2377 EE
+999: 2378
+1000: 2379 HE
+1001: 23QS HE
+1002: 2380
+1003: 2381 HE
+1004: 2382
+1005: 2384
+1006: 2386 SE
+1007: 23VS
+1008: 2387
+1009: 2389
+1010: 2393 SE
+1011: 8300 series "Shanghai"
+1012: 8374 HE
+1013: 8376 HE
+1014: 8378
+1015: 8379 HE
+1016: 83QS HE
+1017: 8380
+1018: 8381 HE
+1019: 8382
+1020: 8384
+1021: 8386 SE
+1022: 83VS
+1023: 8387
+1024: 8389
+1025: 8393 SE
+1026: Six-core Opteron (45 nm)
+1027: All models support HT Assist which reduces cache coherence snoops traffic. When enabled, 1 MiB of L3 cache on each chip is used as a cache coherence directory.
+1028: 2400 series "Istanbul"
+1029: Six-core
+1030: 2419
+1031: 2419 EE
+1032: 2423 HE
+1033: 2425 HE
+1034: 2427
+1035: 2431
+1036: 2435
+1037: 2439 SE
+1038: 8400 series "Istanbul"
+1039: 8419
+1040: 8419 EE
+1041: 8423
+1042: 8425 HE
+1043: 8431
+1044: 8435
+1045: 8439 SE
+1046: C32 & G34 (45 nm)
+1047: All models support HT Assist to reduce cache coherence snooping traffic. When enabled, 1 MiB of L3 cache on each chip is used as a cache coherence directory.
+1048: 4100 series "Lisbon"
+1049: Socket C32 platform
+1050: All models support up to dual-channel Registered PC3-10600 DDR3 SDRAM
+1051: L2
+1052: 4105
+1053: 4122
+1054: 41LE HE
+1055: 41QS HE
+1056: 4130
+1057: 4133
+1058: 4162 EE
+1059: 41GL EE
+1060: 4164 EE
+1061: 4170 HE
+1062: 4171 HE
+1063: 41KX HE
+1064: 4174 HE
+1065: 4176 HE
+1066: 4180
+1067: 4184
+1068: 6100 series "Magny-Cours"
+1069: Socket G34 platform
+1070: All models use a Multi-Chip module (MCM) design with two dies in each package
+1071: All models support up to four-processor configurations
+1072: All models support up to four-channel Registered PC3-10600 DDR3 SDRAM
+1073: Eight-core
+1074: 6124 HE
+1075: 61KS
+1076: 6128
+1077: 6128 HE
+1078: 6132 HE
+1079: 61QS
+1080: 6134
+1081: 6136
+1082: 6140
+1083: Twelve-core
+1084: 6164 HE
+1085: 6166 HE
+1086: 6168
+1087: 6172
+1088: 6174
+1089: 6176 SE
+1090: 6176
+1091: 6180 SE
+1092: Bulldozer based Opterons
+1093: 3200-, 4200- & 6200-series Opterons
+1094: Opteron 3200-series "Zurich" (32 nm)
+1095: All models support: MMX, SSE, SSE2, SSE3, SSSE3, SSE4.1, SSE4.2, SSE4a, IOMMU, NX bit, AMD64, AMD-V, AES, CLMUL, AVX, CVT16–F16C, XOP, FMA4.
+1096: All models support single socket configurations
+1097: Memory support: Up to 4 DIMMs per socket
+1098: Memory controller: Two channels of UDDR3, RDDR3 up to PC3-15000
+1099: Die size: 315 mm2
+1100: Base
+1101: B2, Four core, high-efficiency
+1102: 3250 HE
+1103: 3260 HE
+1104: B2, Eight core, high-efficiency
+1105: 3280
+1106: Opteron 4200-series "Valencia" (32 nm)
+1107: All models support: MMX, SSE, SSE2, SSE3, SSSE3, SSE4.1, SSE4.2, SSE4a, NX bit, AMD64, AMD-V, AES, CLMUL, AVX, XOP, FMA4.
+1108: All models support up to two socket configurations
+1109: Memory controller: Two channels of UDDR3, RDDR3 up to PC3-12800
+1110: B2, Quad core, energy-efficient
+1111: 42DX EE
+1112: B2, Six core
+1113: 4226
+1114: 4234
+1115: 4238
+1116: 4240
+1117: B2, Six core, high-efficiency
+1118: 4228 HE
+1119: 4230 HE
+1120: B2, Eight core
+1121: 4280
+1122: 4284
+1123: 42MX HE
+1124: 4274 HE
+1125: 4276 HE
+1126: B2, Eight core, energy-efficient
+1127: 4256 EE
+1128: Opteron 6200-series "Interlagos" (32 nm)
+1129: All models support two or four socket configurations
+1130: Memory support: Up to 12 DIMMs per socket
+1131: Memory controller: Four channels of UDDR3, RDDR3 up to PC3-12800
+1132: Interlagos models have 16 MB of L3 cache (2x8 MB) but only 14 MB is visible with the HT Assist feature activated using 2 MB as a directory cache.
+1133: B2, Quad core
+1134: 6204
+1135: 6212
+1136: 6220
+1137: B2, Twelve core
+1138: 6234
+1139: 6238
+1140: B2, Twelve core, high-efficiency
+1141: 6230 HE
+1142: B2, Sixteen core
+1143: 6272
+1144: 6274
+1145: 6275 "Fangio"
+1146: 6276
+1147: 6278
+1148: 6282 SE
+1149: 6284 SE
+1150: 6287 SE
+1151: 6291 SE
+1152: B2, Sixteen core, high-efficiency
+1153: 6262 HE
+1154: Piledriver based Opterons
+1155: 3300-, 4300- & 6300-series Opterons
+1156: Opteron 3300-series "Delhi" (32 nm)
+1157: C0, Four core, energy-efficient
+1158: 3320 EE
+1159: C0, Four core, high-efficiency
+1160: 3350 HE
+1161: C0, Eight core, high-efficiency
+1162: 3365
+1163: 3380
+1164: Opteron 4300-series "Seoul" (32 nm)
+1165: All models support: MMX, SSE, SSE2, SSE3, SSSE3, SSE4.1, SSE4.2, SSE4a, NX bit, AMD64, AMD-V, AES, CLMUL, AVX, XOP, FMA3, FMA4, CVT16–F16C, AMD Turbo Core, ECC
+1166: C0, Quad core, energy-efficient
+1167: 43CX EE
+1168: 4310 EE
+1169: C0, Six core
+1170: 4334
+1171: 4340
+1172: C0, Six core, high-efficiency
+1173: 4332 HE
+1174: C0, Eight core
+1175: 4386
+1176: C0, Eight core, energy-efficient
+1177: 4365 EE
+1178: 43GK HE
+1179: 4376 HE
+1180: Opteron 6300-series "Abu Dhabi" (32 nm)
+1181: Memory controller: Four channels of UDDR3, RDDR3 up to PC3-15000
+1182: Abu Dhabi models have 16 MB of L3 cache (2x8 MB) but only 14 MB is visible with the HT Assist feature activated using 2 MB as a directory cache.
+1183: Two new 6300 models code-named "Warsaw" were added in 2014 (6338P and 6370P) that operate at lower clock frequencies using less power.
+1184: C0, Quad core
+1185: 6308
+1186: 6320
+1187: 6328
+1188: C0, Twelve core
+1189: 6338P
+1190: 6344
+1191: 6348
+1192: C0, Sixteen core
+1193: 6370P
+1194: 6376
+1195: 6378
+1196: 6380
+1197: 6386 SE
+1198: C0, Sixteen core, high-efficiency
+1199: 6366 HE
+1200: Excavator based Opterons
+1201: X3000-series Opterons
+1202: Opteron X3000-series "Toronto" (28 nm)
+1203: All models support: MMX, SSE, SSE2, SSE3, SSSE3, SSE4.1, SSE4.2, SSE4a, AMD64, AMD-V, AES, CLMUL, AVX, AVX2, XOP, FMA3, FMA4, F16C, ABM, BMI1, BMI2, TBM, RDRAND
+1204: Two or Four CPU cores based on the Excavator microarchitecture
+1205: L1 Cache: 32 KB Data per core and 96 KB Instructions per module
+1206: Memory controller: Two channels of DDR4 SDRAM up to PC4-19200
+1207: GPU based on Graphics Core Next (GCN) 3rd Generation architecture
+1208: Cores
+1209: X3216
+1210: X3418
+1211: X3421
+1212: Jaguar-based Opterons
+1213: X1100 and X2100 series Opterons
+1214: Opteron X1100-series "Kyoto" (28nm)
+1215: Socket FT3 (BGA)
+1216: 4 CPU cores (Jaguar (microarchitecture))
+1217: SSE4.1, SSE4.2, AVX, AES, F16C, BMI1, AMD-V, AMD-P (power management) support
+1218: Turbo Dock Technology, C6 and CC6 low power states
+1219: 128-bit FPU
+1220: X1150
+1221: Opteron X2100-series "Kyoto" (28nm)
+1222: SSE4.1, SSE4.2, AVX, AES, F16C, BMI1 support
+1223: GPU based on Graphics Core Next (GCN) architecture
+1224: X2150
+1225: X2170
+1226: ARM Cortex A57 based Opterons
+1227: Opteron A1100-series "Seattle" (28nm)
+1228: Up to 64 GB DDR3L-1600 and up to 128GB DDR4-1866 with ECC
+1229: SoC peripherals include 6 × SATA 3, 2 × Integrated 10 GbE LAN and 8 PCI Express lanes in ×8, ×4 and ×2 configurations.
+1230: A1120
+1231: A1150
+1232: A1170
+## source: Wikipedia page: List of AMD Phenom processors (list entries)
+1233: Features overview
+1234: Desktop processors
+1235: Phenom series
+1236: "Agena" (B2/B3, 65 nm, Quad-core)
+1237: All models support: MMX, SSE, SSE2, SSE3, SSE4a, ABM, Enhanced 3DNow!, NX bit, AMD64, Cool'n'Quiet, AMD-V
+1238: Memory support: DDR2 SDRAM up to PC2-8500
+1239: Model number
+1240: Phenom X4 9100e
+1241: Phenom X4 9150e
+1242: Phenom X4 9350e
+1243: Phenom X4 9450e
+1244: Phenom X4 9500
+1245: Phenom X4 9550
+1246: Phenom X4 9600
+1247: Phenom X4 9600 Black Edition
+1248: Phenom X4 9650
+1249: Phenom X4 9750
+1250: B3
+1251: Phenom X4 9850
+1252: Phenom X4 9850 Black Edition
+1253: Phenom X4 9950 Black Edition
+1254: Business Class
+1255: Phenom X4 9600B
+1256: Phenom X4 9750B
+1257: Phenom X4 9850B
+1258: "Toliman" (B2/B3, 65 nm, Tri-core)
+1259: Chip harvests from Agena with one core disabled
+1260: Phenom X3 8250e
+1261: Phenom X3 8400
+1262: Phenom X3 8450
+1263: Phenom X3 8450e
+1264: Phenom X3 8550
+1265: Phenom X3 8600
+1266: Phenom X3 8650
+1267: Phenom X3 8750
+1268: Phenom X3 8750 Black Edition
+1269: Phenom X3 8850
+1270: Phenom X3 8600B
+1271: Phenom X3 8750B
+1272: Phenom II series
+1273: "Thuban" (E0, 45 nm, Hexa-core)
+1274: All models support: MMX, SSE, SSE2, SSE3, SSE4a, ABM, Enhanced 3DNow!, NX bit, AMD64, Cool'n'Quiet, AMD-V, Turbo Core (AMD equivalent of Intel Turbo Boost)
+1275: Memory support: DDR2 SDRAM up to PC2-8500, DDR3 SDRAM up to PC3-10600 (Socket AM3 only)
+1276: Phenom II X6 1035T
+1277: Phenom II X6 1045T
+1278: Phenom II X6 1055T
+1279: E0
+1280: Phenom II X6 1065T
+1281: Phenom II X6 1075T
+1282: Phenom II X6 1075T Black Edition
+1283: Phenom II X6 1090T Black Edition
+1284: Phenom II X6 1100T Black Edition
+1285: "Zosma" (E0, 45 nm, Quad-core)
+1286: Chip harvests from Thuban with two cores disabled
+1287: Phenom II X4 650T
+1288: Phenom II X4 840T
+1289: Phenom II X4 960T Black Edition
+1290: Phenom II X4 960T
+1291: Phenom II X4 970 Black Edition
+1292: "Deneb" (C2/C3, 45 nm, Quad-core)
+1293: Phenom II X4 805
+1294: Phenom II X4 810
+1295: Phenom II X4 820
+1296: Phenom II X4 830
+1297: Phenom II X4 900e
+1298: Phenom II X4 905e
+1299: Phenom II X4 910
+1300: Phenom II X4 910e
+1301: Phenom II X4 920
+1302: Phenom II X4 925
+1303: C3
+1304: Phenom II X4 940 Black Edition
+1305: Phenom II X4 945
+1306: C2
+1307: Phenom II X4 955
+1308: Phenom II X4 955 Black Edition
+1309: Phenom II X4 965 Black Edition
+1310: Phenom II X4 975 Black Edition
+1311: Phenom II X4 980 Black Edition
+1312: Phenom II X4 B93
+1313: Phenom II X4 B95
+1314: Phenom II X4 B97
+1315: Phenom II X4 B99
+1316: "Propus" (C3, 45 nm, Quad-core)
+1317: Chip harvests from Deneb with L3 cache disabled
+1318: Memory support: DDR2 SDRAM up to PC2-8500 (DDR2-1066 MHz), DDR3 SDRAM up to PC3-10600 (DDR3-1333 MHz) (Socket AM3 only)
+1319: Phenom II X4 840
+1320: Phenom II X4 850
+1321: "Heka" (C2/C3, 45 nm, Tri-core)
+1322: Chip harvests from Deneb with one core disabled
+1323: Phenom II X3 700e
+1324: Phenom II X3 705e
+1325: Phenom II X3 710
+1326: Phenom II X3 715 Black Edition
+1327: Phenom II X3 720
+1328: Phenom II X3 720 Black Edition
+1329: Phenom II X3 740 Black Edition
+1330: Phenom II X3 B73
+1331: Phenom II X3 B75
+1332: Phenom II X3 B77
+1333: "Callisto" (C2/C3, 45 nm, Dual-core)
+1334: Chip harvests from Deneb with two cores disabled
+1335: Phenom II X2 545
+1336: Phenom II X2 550 Black Edition
+1337: Phenom II X2 550
+1338: Phenom II X2 555 Black Edition
+1339: Phenom II X2 560 Black Edition
+1340: Phenom II X2 565 Black Edition
+1341: Phenom II X2 570 Black Edition
+1342: Phenom II X2 B53
+1343: Phenom II X2 B55
+1344: Phenom II X2 B57
+1345: Phenom II X2 B59
+1346: Phenom II X2 B60
+1347: "Regor" (C3, 45 nm, Dual-core)
+1348: Most Regor-based processors feature double the L2 cache per core (1 MB) as other Athlon II and Phenom II processors.
+1349: Memory support: DDR2 SDRAM up to PC2-8500, DDR3 SDRAM up to PC3-10600 (DDR3-1333 MHz) (Socket AM3 only)
+1350: Phenom II X2 511
+1351: Phenom II X2 521
+1352: Phenom II 42 TWKR (C2, 45 nm, Quad-core, Limited Edition)
+1353: Phenom II 42 TWKR Black Edition
+1354: Mobile processors
+1355: Turion II Ultra mobile processors (Phenom-based)
+1356: "Caspian" (45 nm, Dual-core)
+1357: Based on the AMD K10 microarchitecture
+1358: All models support: MMX, SSE, SSE2, SSE3, SSE4a, ABM, Enhanced 3DNow!, NX bit, AMD64, PowerNow!, AMD-V
+1359: Turion II mobile processors (Phenom-based)
+1360: Phenom II mobile processors
+1361: Memory support: DDR3 SDRAM, DDR3L SDRAM
+1362: Unlike Phenom II desktop processors, Phenom II mobile processors lack L3 cache.
+1363: "Champlain" (45 nm, Quad-core)
+1364: "Champlain" (45 nm, Triple-core)
+1365: "Champlain" (45 nm, Dual-core)
+1366: Turion II (Phenom II-based)
+1367: Turion II Neo (Phenom II-based)
+1368: "Geneva" (45 nm, Dual-core)
+1369: Embedded processors
+1370: V-series (Phenom II-based)
+1371: Only 64 bit FPU
+1372: "Champlain" (45 nm, Single-core)
+1373: "Geneva" (45 nm, Single-core)

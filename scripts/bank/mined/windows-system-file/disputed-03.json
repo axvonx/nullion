@@ -1,0 +1,559 @@
+[
+ {
+  "n": 1,
+  "name": "KhmerUI.ttf",
+  "a": {
+   "name": "KhmerUI.ttf",
+   "aliases": [
+    "Khmer UI"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Khmer UI (Wikipedia page: List of typefaces included with Microsoft Windows (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 2,
+  "name": "LaoUI.ttf",
+  "a": {
+   "name": "LaoUI.ttf",
+   "aliases": [
+    "Lao UI"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Lao UI (Wikipedia page: List of typefaces included with Microsoft Windows (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 3,
+  "name": "dokchamp.ttf",
+  "a": {
+   "name": "dokchamp.ttf",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites DokChampa (Wikipedia page: List of typefaces included with Microsoft Windows (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 4,
+  "name": "leelawad.ttf",
+  "a": {
+   "name": "leelawad.ttf",
+   "aliases": [
+    "Leelawadee"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Leelawadee (Wikipedia page: List of typefaces included with Microsoft Windows (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 5,
+  "name": "LeelawUI.ttf",
+  "a": {
+   "name": "LeelawUI.ttf",
+   "aliases": [
+    "Leelawadee UI"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Leelawadee UI (Wikipedia page: List of typefaces included with Microsoft Windows (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 6,
+  "name": "angsana.ttc",
+  "a": {
+   "name": "angsana.ttc",
+   "aliases": [
+    "Angsana New",
+    "AngsanaUPC"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Angsana New (Wikipedia page: List of typefaces included with Microsoft Windows (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 7,
+  "name": "browalia.ttc",
+  "a": {
+   "name": "browalia.ttc",
+   "aliases": [
+    "Browallia New",
+    "BrowalliaUPC"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Browallia New (Wikipedia page: List of typefaces included with Microsoft Windows (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 8,
+  "name": "cordia.ttc",
+  "a": {
+   "name": "cordia.ttc",
+   "aliases": [
+    "Cordia New",
+    "CordiaUPC"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Cordia New (Wikipedia page: List of typefaces included with Microsoft Windows (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 9,
+  "name": "upcdl.ttf",
+  "a": {
+   "name": "upcdl.ttf",
+   "aliases": [
+    "DilleniaUPC"
+   ],
+   "judge": "heisenbug",
+   "evidence": "DilleniaUPC (Wikipedia page: List of typefaces included with Microsoft Windows (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 10,
+  "name": "upcel.ttf",
+  "a": {
+   "name": "upcel.ttf",
+   "aliases": [
+    "EucrosiaUPC"
+   ],
+   "judge": "heisenbug",
+   "evidence": "EucrosiaUPC (Wikipedia page: List of typefaces included with Microsoft Windows (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 11,
+  "name": "upcfl.ttf",
+  "a": {
+   "name": "upcfl.ttf",
+   "aliases": [
+    "FreesiaUPC"
+   ],
+   "judge": "heisenbug",
+   "evidence": "FreesiaUPC (Wikipedia page: List of typefaces included with Microsoft Windows (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 12,
+  "name": "upcil.ttf",
+  "a": {
+   "name": "upcil.ttf",
+   "aliases": [
+    "IrisUPC"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IrisUPC (Wikipedia page: List of typefaces included with Microsoft Windows (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 13,
+  "name": "upcjl.ttf",
+  "a": {
+   "name": "upcjl.ttf",
+   "aliases": [
+    "JasmineUPC"
+   ],
+   "judge": "heisenbug",
+   "evidence": "JasmineUPC (Wikipedia page: List of typefaces included with Microsoft Windows (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 14,
+  "name": "upckl.ttf",
+  "a": {
+   "name": "upckl.ttf",
+   "aliases": [
+    "KodchiangUPC"
+   ],
+   "judge": "heisenbug",
+   "evidence": "KodchiangUPC (Wikipedia page: List of typefaces included with Microsoft Windows (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 15,
+  "name": "upcll.ttf",
+  "a": {
+   "name": "upcll.ttf",
+   "aliases": [
+    "LilyUPC"
+   ],
+   "judge": "heisenbug",
+   "evidence": "LilyUPC (Wikipedia page: List of typefaces included with Microsoft Windows (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 16,
+  "name": "ahronbd.ttf",
+  "a": {
+   "name": "ahronbd.ttf",
+   "aliases": [
+    "Aharoni"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Aharoni (Wikipedia page: List of typefaces included with Microsoft Windows (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 17,
+  "name": "david.ttf",
+  "a": {
+   "name": "david.ttf",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "David (Wikipedia page: List of typefaces included with Microsoft Windows (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 18,
+  "name": "frank.ttf",
+  "a": {
+   "name": "frank.ttf",
+   "aliases": [
+    "FrankRuehl"
+   ],
+   "judge": "heisenbug",
+   "evidence": "FrankRuehl (Wikipedia page: List of typefaces included with Microsoft Windows (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 19,
+  "name": "gisha.ttf",
+  "a": {
+   "name": "gisha.ttf",
+   "aliases": [
+    "Gisha"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Gisha (Wikipedia page: List of typefaces included with Microsoft Windows (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 20,
+  "name": "lvnm.ttf",
+  "a": {
+   "name": "lvnm.ttf",
+   "aliases": [
+    "Levenim MT"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Levenim MT (Wikipedia page: List of typefaces included with Microsoft Windows (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 21,
+  "name": "mriam.ttf",
+  "a": {
+   "name": "mriam.ttf",
+   "aliases": [
+    "Miriam"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Miriam (Wikipedia page: List of typefaces included with Microsoft Windows (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 22,
+  "name": "mriamc.ttf",
+  "a": {
+   "name": "mriamc.ttf",
+   "aliases": [
+    "Miriam Fixed"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Miriam Fixed (Wikipedia page: List of typefaces included with Microsoft Windows (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 23,
+  "name": "nrkis.ttf",
+  "a": {
+   "name": "nrkis.ttf",
+   "aliases": [
+    "Narkisim"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Narkisim (Wikipedia page: List of typefaces included with Microsoft Windows (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 24,
+  "name": "rod.ttf",
+  "a": {
+   "name": "rod.ttf",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Rod (Wikipedia page: List of typefaces included with Microsoft Windows (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 25,
+  "name": "aldhabi.ttf",
+  "a": {
+   "name": "aldhabi.ttf",
+   "aliases": [
+    "Aldhabi"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Aldhabi (Wikipedia page: List of typefaces included with Microsoft Windows (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 26,
+  "name": "andlso.ttf",
+  "a": {
+   "name": "andlso.ttf",
+   "aliases": [
+    "Andalus"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Andalus (Wikipedia page: List of typefaces included with Microsoft Windows (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 27,
+  "name": "arabtype.ttf",
+  "a": {
+   "name": "arabtype.ttf",
+   "aliases": [
+    "Arabic Typesetting"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Arabic Typesetting (Wikipedia page: List of typefaces included with Microsoft Windows (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 28,
+  "name": "majalla.ttf",
+  "a": {
+   "name": "majalla.ttf",
+   "aliases": [
+    "Sakkal Majalla"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Sakkal Majalla (Wikipedia page: List of typefaces included with Microsoft Windows (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 29,
+  "name": "simpo.ttf",
+  "a": {
+   "name": "simpo.ttf",
+   "aliases": [
+    "Simplified Arabic"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Simplified Arabic (Wikipedia page: List of typefaces included with Microsoft Windows (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 30,
+  "name": "trado.ttf",
+  "a": {
+   "name": "trado.ttf",
+   "aliases": [
+    "Traditional Arabic"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Traditional Arabic (Wikipedia page: List of typefaces included with Microsoft Windows (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 31,
+  "name": "UrdType.ttf",
+  "a": {
+   "name": "UrdType.ttf",
+   "aliases": [
+    "Urdu Typesetting"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Urdu Typesetting (Wikipedia page: List of typefaces included with Microsoft Windows (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 32,
+  "name": "nyala.ttf",
+  "a": {
+   "name": "nyala.ttf",
+   "aliases": [
+    "Nyala"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Nyala (Wikipedia page: List of typefaces included with Microsoft Windows (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 33,
+  "name": "plantc.ttf",
+  "a": {
+   "name": "plantc.ttf",
+   "aliases": [
+    "Plantagenet Cherokee"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Plantagenet Cherokee (Wikipedia page: List of typefaces included with Microsoft Windows (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 34,
+  "name": "mvboli.ttf",
+  "a": {
+   "name": "mvboli.ttf",
+   "aliases": [
+    "MV Boli"
+   ],
+   "judge": "heisenbug",
+   "evidence": "MV Boli (Wikipedia page: List of typefaces included with Microsoft Windows (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 35,
+  "name": "mmrtext.ttf",
+  "a": {
+   "name": "mmrtext.ttf",
+   "aliases": [
+    "Myanmar Text"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Myanmar Text (Wikipedia page: List of typefaces included with Microsoft Windows (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 36,
+  "name": "himalaya.ttf",
+  "a": {
+   "name": "himalaya.ttf",
+   "aliases": [
+    "Microsoft Himalaya"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Microsoft Himalaya (Wikipedia page: List of typefaces included with Microsoft Windows (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 37,
+  "name": "ntailu.ttf",
+  "a": {
+   "name": "ntailu.ttf",
+   "aliases": [
+    "Microsoft New Tai Lue"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Microsoft New Tai Lue (Wikipedia page: List of typefaces included with Microsoft Windows (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 38,
+  "name": "phagspa.ttf",
+  "a": {
+   "name": "phagspa.ttf",
+   "aliases": [
+    "Microsoft PhagsPa"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Microsoft PhagsPa (Wikipedia page: List of typefaces included with Microsoft Windows (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 39,
+  "name": "taile.ttf",
+  "a": {
+   "name": "taile.ttf",
+   "aliases": [
+    "Microsoft Tai Le"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Microsoft Tai Le (Wikipedia page: List of typefaces included with Microsoft Windows (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 40,
+  "name": "msuighur.ttf",
+  "a": {
+   "name": "msuighur.ttf",
+   "aliases": [
+    "Microsoft Uighur"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Microsoft Uighur (Wikipedia page: List of typefaces included with Microsoft Windows (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ }
+]

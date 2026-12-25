@@ -1,0 +1,560 @@
+## source: dexidp/dex/connector (dir names)
+1: atlassiancrowd
+2: authproxy
+3: bitbucketcloud
+4: gitea
+5: github
+6: gitlab
+7: google
+8: keystone
+9: ldap
+10: linkedin
+11: microsoft
+12: mock
+13: oauth
+14: oidc
+15: openshift
+16: saml
+## source: nextauthjs/next-auth/packages/core/src/providers (file names)
+17: 42-school
+18: apple
+19: asgardeo
+20: atlassian
+21: auth0
+22: authentik
+23: azure-ad
+24: azure-ad-b2c
+25: azure-devops
+26: bankid-no
+27: battlenet
+28: beyondidentity
+29: bitbucket
+30: box
+31: boxyhq-saml
+32: bungie
+33: click-up
+34: cognito
+35: coinbase
+36: concept2
+37: descope
+38: discord
+39: dribbble
+40: dropbox
+41: duende-identity-server6
+42: eventbrite
+43: eveonline
+44: facebook
+45: faceit
+46: figma
+47: forwardemail
+48: foursquare
+49: freshbooks
+50: frontegg
+51: fusionauth
+52: github
+53: gitlab
+54: google
+55: hubspot
+56: huggingface
+57: identity-server4
+58: instagram
+59: kakao
+60: keycloak
+61: kinde
+62: line
+63: linkedin
+64: logto
+65: loops
+66: mailchimp
+67: mailgun
+68: mailru
+69: mastodon
+70: mattermost
+71: medium
+72: microsoft-entra-id
+73: naver
+74: netlify
+75: netsuite
+76: nextcloud
+77: nodemailer
+78: notion
+79: okta
+80: onelogin
+81: ory-hydra
+82: osso
+83: osu
+84: passage
+85: patreon
+86: ping-id
+87: pinterest
+88: pipedrive
+89: postmark
+90: reddit
+91: resend
+92: roblox
+93: salesforce
+94: sendgrid
+95: simplelogin
+96: slack
+97: spotify
+98: strava
+99: threads
+100: tiktok
+101: todoist
+102: trakt
+103: twitch
+104: twitter
+105: united-effects
+106: vipps
+107: vk
+108: webex
+109: wechat
+110: wikimedia
+111: wordpress
+112: workos
+113: yandex
+114: zitadel
+115: zoho
+116: zoom
+## source: python-social-auth/social-core/social_core/backends (file names)
+117: amazon
+118: angel
+119: apple
+120: arcgis
+121: asana
+122: atlassian
+123: auth0
+124: auth0_openidconnect
+125: azuread
+126: azuread_b2c
+127: azuread_tenant
+128: battlenet
+129: belgiumeid
+130: bitbucket
+131: bitbucket_datacenter
+132: box
+133: bungie
+134: cas
+135: casdoor
+136: cesid
+137: chatwork
+138: cilogon
+139: classlink
+140: clever
+141: coding
+142: cognito
+143: coinbase
+144: coursera
+145: dailymotion
+146: deezer
+147: digitalocean
+148: discogs
+149: discord
+150: discourse
+151: disqus
+152: douban
+153: dribbble
+154: drip
+155: dropbox
+156: egi_checkin
+157: einfracz
+158: etsy
+159: eventbrite
+160: eveonline
+161: evernote
+162: facebook
+163: facebook_limited
+164: fedora
+165: fence
+166: fitbit
+167: flat
+168: flickr
+169: foursquare
+170: gitea
+171: github
+172: github_enterprise
+173: gitlab
+174: globus
+175: goclio
+176: goclioeu
+177: google
+178: google_onetap
+179: google_openidconnect
+180: grafana
+181: helmholtz
+182: hubspot
+183: instagram
+184: justgiving
+185: kakao
+186: keycloak
+187: kick
+188: lastfm
+189: launchpad
+190: lifescience
+191: line
+192: linkedin
+193: livejournal
+194: loginradius
+195: lyft
+196: mailchimp
+197: mailru
+198: mapmyfitness
+199: mediawiki
+200: meetup
+201: mendeley
+202: microsoft
+203: mineid
+204: mixcloud
+205: monzo
+206: musicbrainz
+207: nationbuilder
+208: naver
+209: nfdi
+210: odnoklassniki
+211: okta
+212: okta_openidconnect
+213: onelogin
+214: openinfra
+215: openshift
+216: openstack
+217: openstreetmap_oauth2
+218: orbi
+219: orcid
+220: osso
+221: patreon
+222: paypal
+223: phabricator
+224: ping
+225: pinterest
+226: podio
+227: pushbullet
+228: qiita
+229: qq
+230: quizlet
+231: reddit
+232: salesforce
+233: saml
+234: scistarter
+235: seznam
+236: shopify
+237: simplelogin
+238: sketchfab
+239: slack
+240: soundcloud
+241: spotify
+242: stackoverflow
+243: steam
+244: stocktwits
+245: strava
+246: stripe
+247: surveymonkey
+248: suse
+249: taobao
+250: telegram
+251: trello
+252: tripit
+253: tumblr
+254: twilio
+255: twitch
+256: twitter
+257: twitter_oauth2
+258: uber
+259: ubuntu
+260: udata
+261: uffd
+262: universe
+263: untappd
+264: upwork
+265: vault
+266: vend
+267: vimeo
+268: vk
+269: weblate
+270: weibo
+271: weixin
+272: wlcg
+273: xing
+274: yahoo
+275: yammer
+276: yandex
+277: zoom
+278: zotero
+## source: oauth2-proxy/oauth2-proxy/providers (file names)
+279: adfs
+280: azure
+281: bitbucket
+282: cidaas
+283: digitalocean
+284: facebook
+285: github
+286: gitlab
+287: google
+288: keycloak
+289: keycloak_oidc
+290: linkedin
+291: logingov
+292: ms_entra_id
+293: nextcloud
+294: oidc
+295: srht
+## source: Wikipedia Category:Directory services (article titles)
+296: 389 Directory Server
+297: Active Directory
+298: Ambiguous name resolution
+299: Apache Directory
+300: Apache Fortress
+301: Apache LDAP API
+302: Apple Open Directory
+303: Banyan VINES
+304: Delegated administration
+305: Directory Services Restore Mode
+306: Directory service
+307: Domain controller
+308: Domain controller (Windows)
+309: File Replication Service
+310: Flexible single master operation
+311: Ganymede (software)
+312: Global Address List
+313: Group Policy
+314: Hesiod (name service)
+315: JXplorer
+316: Json2Ldap
+317: LDAP Admin
+318: Lightweight Directory Access Protocol
+319: Mandriva Directory Server
+320: Metadirectory
+321: Microsoft Entra ID
+322: NIS+
+323: Name Service Switch
+324: NetIQ eDirectory
+325: NetInfo
+326: Network Information Service
+327: OpenDJ
+328: OpenLDAP
+329: Oracle Internet Directory
+330: Password synchronization
+331: PhpLDAPadmin
+332: Roaming user profile
+333: Slapd
+334: Sun Java System Directory Server
+335: Watermark (data synchronization)
+336: X.500
+337: X.509
+## source: Wikipedia Category:Federated identity (article titles)
+338: Account pre-hijacking
+339: Account verification
+340: Apple Account
+341: Authentication and authorization infrastructure
+342: CoSign single sign on
+343: Credential service provider
+344: Decentralized identifier
+345: Digital identity
+346: Digital self-determination
+347: EZproxy
+348: Electronic authentication
+349: Facebook Platform
+350: Federated identity
+351: GOV.UK Verify
+352: Google Account
+353: Higgins project
+354: Identity Governance Framework
+355: Identity provider
+356: Identity provider (SAML)
+357: IndieAuth
+358: Information Card Foundation
+359: Information card
+360: JOSSO
+361: JSON Web Token
+362: Keycloak
+363: Light-weight Identity
+364: Login.gov
+365: Microsoft account
+366: Mozilla Persona
+367: NetIQ
+368: Nintendo Account
+369: Okta, Inc.
+370: OneLogin
+371: Open Identity Exchange
+372: OpenAM
+373: OpenAthens
+374: OpenID
+375: Ping Identity
+376: SAML
+377: SAML 2.0
+378: SAML-based products and services
+379: Security token service
+380: Self-sovereign identity
+381: Service provider (SAML)
+382: Shibboleth (software)
+383: Sign in with Apple
+384: Single sign-on
+385: SwellRT
+386: Transmit Security
+387: Ubuntu Single Sign On
+388: User-Managed Access
+389: WS-Federation
+390: WS-Trust
+391: Windows CardSpace
+## source: Wikipedia Category:Identity management systems (article titles)
+392: AU10TIX
+393: ClarityCheck
+394: Document imaging
+395: Federated identity
+396: Forefront Identity Manager
+397: ForgeRock
+398: FreeIPA
+399: GOV.UK One Login
+400: GOV.UK Verify
+401: Ganymede (software)
+402: Government Identity System (United Kingdom)
+403: IBM Tivoli Access Manager
+404: IBM Tivoli Identity Manager
+405: ID.me
+406: Identity Connectors
+407: Identity and access management
+408: Identity document
+409: Identity provider
+410: Identity verification service
+411: Imprivata
+412: JSON Web Token
+413: Jumio
+414: Know your customer
+415: Login.gov
+416: MaXware
+417: Microsoft Identity Integration Server
+418: Mitek Systems
+419: National Health Service Central Register
+420: National digital identity systems
+421: National identity document policies
+422: National online identity authentication
+423: NetIQ
+424: Okta, Inc.
+425: OneLogin
+426: Onfido
+427: OpenAthens
+428: OpenIDM
+429: Password synchronization
+430: Personal data service
+431: Ping Identity
+432: SAML
+433: SAML 2.0
+434: SAML-based products and services
+435: SAP NetWeaver Identity Management
+436: SIM binding
+437: Self-service password reset
+438: Transmit Security
+439: Trulioo
+440: Unified national access
+441: User provisioning software
+442: User-Managed Access
+443: WS-Federation
+444: WS-Trust
+445: Windows Identity Foundation
+## source: Wikipedia Category:Access control software (article titles)
+446: 389 Directory Server
+447: AU10TIX
+448: Access Control Service
+449: Active Directory
+450: Amazon One
+451: Apache Directory
+452: Apache Fortress
+453: Apache LDAP API
+454: Apple Open Directory
+455: Aware, Inc.
+456: Azumio
+457: BSD Authentication
+458: Banyan VINES
+459: BioAPI
+460: Bitium
+461: Central Authentication Service
+462: ClarityCheck
+463: Daon, Inc.
+464: DataWorks Plus
+465: Delinea
+466: Directory service
+467: Document imaging
+468: ECompliance
+469: Eye vein verification
+470: Federated identity
+471: Forefront Identity Manager
+472: ForgeRock
+473: FreeIPA
+474: GOV.UK One Login
+475: GOV.UK Verify
+476: Ganymede (software)
+477: Global Address List
+478: Government Identity System (United Kingdom)
+479: Group (database)
+480: Hesiod (name service)
+481: IBM Tivoli Access Manager
+482: IBM Tivoli Identity Manager
+483: ID.me
+484: IDENT (biometric identication system)
+485: IDEX Biometrics
+486: Identity Connectors
+487: Identity and access management
+488: Identity document
+489: Identity provider
+490: Identity verification service
+491: Imprivata
+492: JSON Web Token
+493: JXplorer
+494: Json2Ldap
+495: Jumio
+496: Know your customer
+497: LDAP Admin
+498: Lightweight Directory Access Protocol
+499: Local Security Authority Subsystem Service
+500: Login.gov
+501: MaXware
+502: Mandriva Directory Server
+503: Metadirectory
+504: Microsoft Entra ID
+505: Microsoft Identity Integration Server
+506: Mitek Systems
+507: NIS+
+508: Name Service Switch
+509: National Health Service Central Register
+510: National digital identity systems
+511: National identity document policies
+512: National online identity authentication
+513: NetIQ
+514: NetIQ eDirectory
+515: NetInfo
+516: Network Information Service
+517: Neurotechnology (company)
+518: Okta, Inc.
+519: OneLogin
+520: Onfido
+521: OpenAthens
+522: OpenDJ
+523: OpenIDM
+524: OpenLDAP
+525: Oracle Internet Directory
+526: PassWindow
+527: Passwd
+528: Password synchronization
+529: Personal data service
+530: PhpLDAPadmin
+531: Ping Identity
+532: Pluggable Authentication Module
+533: ReCAPTCHA
+534: SAML
+535: SAML 2.0
+536: SAML-based products and services
+537: SAP NetWeaver Identity Management
+538: SIM binding
+539: SQRL
+540: Security Account Manager
+541: Self-service password reset
+542: Slapd
+543: Sun Java System Directory Server
+544: Transmit Security
+545: Trulioo
+546: Unified national access
+547: User provisioning software
+548: User-Managed Access
+549: WS-Federation
+550: WS-Trust
+551: Watermark (data synchronization)
+552: Windows Identity Foundation

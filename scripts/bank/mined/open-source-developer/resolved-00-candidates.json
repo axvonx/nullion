@@ -1,0 +1,411 @@
+{
+ "open-source-developer": [
+  {
+   "name": "Brian Kernighan",
+   "aliases": [
+    "Kernighan"
+   ],
+   "judge": "npe",
+   "why": "AWK co-creator and maintainer",
+   "n": [
+    1
+   ]
+  },
+  {
+   "name": "Tim Berners-Lee",
+   "aliases": [
+    "Berners-Lee"
+   ],
+   "judge": "npe",
+   "why": "Wrote first web server, libwww",
+   "n": [
+    2
+   ]
+  },
+  {
+   "name": "Anders Hejlsberg",
+   "aliases": [
+    "Hejlsberg"
+   ],
+   "judge": "npe",
+   "why": "Leads open-source TypeScript",
+   "n": [
+    3
+   ]
+  },
+  {
+   "name": "Junio Hamano",
+   "aliases": [],
+   "judge": "race",
+   "why": "Longtime Git maintainer",
+   "n": [
+    4
+   ]
+  },
+  {
+   "name": "Arun Mehta",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "eLocutor; notability unsure",
+   "n": [
+    5
+   ]
+  },
+  {
+   "name": "Aza Raskin",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Led Mozilla Ubiquity",
+   "n": [
+    6
+   ]
+  },
+  {
+   "name": "Christopher Blizzard",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Mozilla work; lead role unclear",
+   "n": [
+    7
+   ]
+  },
+  {
+   "name": "Geoffrey Knauth",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "GNU work; role unclear",
+   "n": [
+    8
+   ]
+  },
+  {
+   "name": "Henri Bal",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Academic systems software; unsure",
+   "n": [
+    9
+   ]
+  },
+  {
+   "name": "John Bridges",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Graphics software; openness unclear",
+   "n": [
+    10
+   ]
+  },
+  {
+   "name": "Jorge Stolfi",
+   "aliases": [
+    "Stolfi"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Free software role unclear",
+   "n": [
+    11
+   ]
+  },
+  {
+   "name": "Joseph N. Hall",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Perl author; project unclear",
+   "n": [
+    12
+   ]
+  },
+  {
+   "name": "Liz Henry",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Mozilla work; authorship unclear",
+   "n": [
+    13
+   ]
+  },
+  {
+   "name": "Mia Hubert",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Statistics libraries; openness unsure",
+   "n": [
+    14
+   ]
+  },
+  {
+   "name": "Pablo Machón",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Only category listing; unverified",
+   "n": [
+    15
+   ]
+  },
+  {
+   "name": "Peter Norvig",
+   "aliases": [
+    "Norvig"
+   ],
+   "judge": "race",
+   "confidence": "low",
+   "why": "Open code; no major project",
+   "n": [
+    16
+   ]
+  },
+  {
+   "name": "Peter Rousseeuw",
+   "aliases": [
+    "Rousseeuw"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Statistics software; openness unsure",
+   "n": [
+    17
+   ]
+  },
+  {
+   "name": "Shirley Wu",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Project role unclear",
+   "n": [
+    19
+   ]
+  },
+  {
+   "name": "Simon Phipps",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Mainly advocate; authorship unclear",
+   "n": [
+    20
+   ]
+  },
+  {
+   "name": "Ýmir Vigfússon",
+   "aliases": [
+    "Ymir Vigfusson"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Project role unclear",
+   "n": [
+    21
+   ]
+  },
+  {
+   "name": "Avie Tevanian",
+   "aliases": [
+    "Tevanian"
+   ],
+   "judge": "heisenbug",
+   "why": "Mach kernel developer",
+   "n": [
+    22
+   ]
+  },
+  {
+   "name": "Carl Sassenrath",
+   "aliases": [
+    "Sassenrath"
+   ],
+   "judge": "heisenbug",
+   "why": "Created REBOL, later open-sourced",
+   "n": [
+    23
+   ]
+  },
+  {
+   "name": "Dong Yu",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "CNTK role; verify",
+   "n": [
+    24
+   ]
+  },
+  {
+   "name": "Richard Rashid",
+   "aliases": [
+    "Rick Rashid"
+   ],
+   "judge": "heisenbug",
+   "why": "Led Mach kernel project",
+   "n": [
+    25
+   ]
+  },
+  {
+   "name": "Charles H. Moore",
+   "aliases": [
+    "Chuck Moore"
+   ],
+   "judge": "race",
+   "why": "Created Forth",
+   "n": [
+    26
+   ]
+  },
+  {
+   "name": "Ted Kaehler",
+   "aliases": [
+    "Kaehler"
+   ],
+   "judge": "heisenbug",
+   "why": "Squeak co-creator",
+   "n": [
+    27
+   ]
+  },
+  {
+   "name": "Stephen C. Johnson",
+   "aliases": [
+    "Stephen Johnson"
+   ],
+   "judge": "race",
+   "why": "Wrote yacc and PCC",
+   "n": [
+    28
+   ]
+  },
+  {
+   "name": "Andy Rubin",
+   "aliases": [],
+   "judge": "race",
+   "why": "Founded and led Android",
+   "n": [
+    29
+   ]
+  },
+  {
+   "name": "David R. Hanson",
+   "aliases": [
+    "David Hanson"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "lcc license not clearly open",
+   "n": [
+    30
+   ]
+  },
+  {
+   "name": "Denny Vrandečić",
+   "aliases": [
+    "Denny Vrandecic"
+   ],
+   "judge": "heisenbug",
+   "why": "Semantic MediaWiki co-creator",
+   "n": [
+    31
+   ]
+  },
+  {
+   "name": "Stuart Feldman",
+   "aliases": [],
+   "judge": "race",
+   "why": "Created make",
+   "n": [
+    32
+   ]
+  },
+  {
+   "name": "Julian Assange",
+   "aliases": [
+    "Assange"
+   ],
+   "judge": "leak",
+   "why": "Wrote Surfraw and strobe",
+   "n": [
+    33
+   ]
+  },
+  {
+   "name": "Joshua Bloch",
+   "aliases": [
+    "Josh Bloch"
+   ],
+   "judge": "leak",
+   "why": "Led Java collections framework",
+   "n": [
+    34
+   ]
+  },
+  {
+   "name": "Bert Bos",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Argo openness unsure",
+   "n": [
+    35
+   ]
+  },
+  {
+   "name": "Bram Cohen",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Wrote original BitTorrent client",
+   "n": [
+    36
+   ]
+  },
+  {
+   "name": "Neil J. Gunther",
+   "aliases": [
+    "Neil Gunther"
+   ],
+   "judge": "heisenbug",
+   "why": "Authored open-source PDQ",
+   "n": [
+    37
+   ]
+  },
+  {
+   "name": "Dan Ingalls",
+   "aliases": [
+    "Ingalls"
+   ],
+   "judge": "race",
+   "why": "Smalltalk and Squeak creator",
+   "n": [
+    38
+   ]
+  },
+  {
+   "name": "Rod Johnson",
+   "aliases": [],
+   "judge": "race",
+   "why": "Created Spring Framework",
+   "n": [
+    39
+   ]
+  },
+  {
+   "name": "Laxmikant Kale",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Leads Charm++",
+   "n": [
+    40
+   ]
+  }
+ ]
+}

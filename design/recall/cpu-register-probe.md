@@ -1,0 +1,128 @@
+# Head-recall probe: cpu-register (Name a register found inside a CPU (a named register on any processor architecture))
+
+Head (13 probe answers with >= 1000 monthly Wikipedia views; probe written by claude-sonnet-5-5): 92% playable, bar 80%. All depths: 91 of 107 real probe answers are playable (85%); 0 only in the Inbox; 16 new ones added to the Inbox (0 more the judge was unsure of, not counted); 3 probe answers judged not members (out of scope or not real).
+
+## Misses by sub-kind
+- addressing and stack roles: stack limit register, frame register
+- control, system and debug: VBAR_EL1, MAIR_EL1, CP15, PTBR, ESR_EL1
+- execution and textbook datapath: next program counter, A register (LMC), prefetch queue register, program status, loop counter
+- floating-point and vector: x87 tag word, fcsr, ZA, VSCR
+- general-purpose and data registers: AF
+- segment registers: segment descriptor cache, segment base register
+- status and flags: APSR, MSR (PowerPC), IPSR, EPSR
+
+## Inbox only (rejected in play until promoted)
+
+## Judged
+- AF (×1): **to the Inbox** as AF (race): The Z80 names AF as the register pair of accumulator and flags.
+- stack limit register (×1): **to the Inbox** as stack limit register (race): A real register role bounding the stack, such as MSPLIM and PSPLIM on Armv8-M.
+- frame register (×1): the model's name 'frame pointer' is already in the bank: Another term for the frame pointer register, used for example in Windows x64 unwind documentation.
+- next program counter (×1): **to the Inbox** as nPC (heisenbug): SPARC defines nPC, the next program counter, as a register.
+- A register (LMC) (×1): the model's name 'accumulator' is already in the bank: An A register in a teaching machine is its accumulator.
+- prefetch queue register (×1): not an answer: The prefetch queue is a pipeline buffer, which the scope excludes.
+- program status (×1): the model's name 'status register' is already in the bank: A short form of program status word or register, which is the status register.
+- loop counter (×1): **to the Inbox** as loop counter (race): A standard register role, with dedicated loop counter registers such as LC0 on Blackfin.
+- APSR (×1): **to the Inbox** as APSR (race): Arm's Application Program Status Register is an architectural status register.
+- MSR (PowerPC) (×1): **to the Inbox** as machine state register (race): PowerPC's Machine State Register is an architectural control register, not a model-specific register.
+- IPSR (×1): **to the Inbox** as IPSR (heisenbug): The Interrupt Program Status Register is defined on Arm Cortex-M.
+- EPSR (×1): **to the Inbox** as EPSR (heisenbug): The Execution Program Status Register is defined on Arm Cortex-M.
+- segment descriptor cache (×1): not an answer: It is hidden cache storage behind the segment registers, not a programmer-visible named register.
+- segment base register (×1): the model's name 'segment register' is already in the bank: A term for a register holding a segment's base, as with the 8086 segment registers.
+- VBAR_EL1 (×1): **to the Inbox** as VBAR_EL1 (heisenbug): AArch64 Vector Base Address Register for EL1 is an architectural system register.
+- MAIR_EL1 (×1): **to the Inbox** as MAIR_EL1 (heisenbug): AArch64 Memory Attribute Indirection Register is an architectural system register.
+- CP15 (×1): not an answer: CP15 is Arm's system control coprocessor, a unit holding many registers rather than a register.
+- PTBR (×1): **to the Inbox** as page table base register (race): The page table base register is a standard textbook CPU register.
+- ESR_EL1 (×1): **to the Inbox** as ESR_EL1 (heisenbug): AArch64 Exception Syndrome Register is an architectural system register.
+- x87 tag word (×1): **to the Inbox** as x87 tag word (heisenbug): The x87 FPU has a named tag word register describing its stack registers.
+- fcsr (×1): **to the Inbox** as fcsr (heisenbug): RISC-V's floating-point control and status register is a CSR.
+- ZA (×1): **to the Inbox** as ZA (heisenbug): ZA is the matrix array register state in Arm's Scalable Matrix Extension.
+- VSCR (×1): **to the Inbox** as VSCR (heisenbug): PowerPC AltiVec defines the Vector Status and Control Register.
+
+## Covered
+- accumulator
+- general-purpose register
+- RAX
+- RBX
+- RCX
+- RDX
+- RSI
+- RDI
+- D0
+- A0
+- HL
+- BC
+- DE
+- R8
+- count register
+- EAX shadow set
+- stack pointer
+- base pointer
+- link register
+- index register
+- global pointer
+- thread pointer
+- zero register
+- return address register
+- user stack pointer
+- supervisor stack pointer
+- base register
+- program counter
+- instruction register
+- memory address register
+- memory data register
+- temporary register
+- exception program counter
+- status register
+- SPSR
+- condition register
+- PSTATE
+- XER
+- P register
+- PSR
+- mstatus
+- CS
+- DS
+- SS
+- ES
+- FS
+- GS
+- segment register
+- CR0
+- CR2
+- CR3
+- CR4
+- control register
+- GDTR
+- IDTR
+- LDTR
+- task register
+- debug register
+- DR7
+- CR8
+- XCR0
+- satp
+- TTBR0_EL1
+- SCTLR_EL1
+- TCR_EL1
+- mtvec
+- mepc
+- mcause
+- mie
+- CR1
+- TPIDR_EL0
+- FAR_EL1
+- XMM0
+- ST0
+- floating-point register
+- vector register
+- MXCSR
+- FPSCR
+- FPCR
+- FPSR
+- mask register
+- MMX register
+- x87 control word
+- x87 status word
+- VL
+- SVE predicate register
+- VRSAVE

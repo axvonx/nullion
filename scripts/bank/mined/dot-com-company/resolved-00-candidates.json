@@ -1,0 +1,408 @@
+{
+ "dot-com-company": [
+  {
+   "name": "Google",
+   "aliases": [],
+   "judge": "off-by-one",
+   "why": "Founded 1998; spec names it",
+   "n": [
+    1
+   ]
+  },
+  {
+   "name": "AOL",
+   "aliases": [
+    "America Online"
+   ],
+   "judge": "npe",
+   "why": "Named exception in spec",
+   "n": [
+    2
+   ]
+  },
+  {
+   "name": "PayPal",
+   "aliases": [
+    "Confinity"
+   ],
+   "judge": "npe",
+   "why": "Founded 1998 as Confinity",
+   "n": [
+    3
+   ]
+  },
+  {
+   "name": "Netscape",
+   "aliases": [
+    "Netscape Communications"
+   ],
+   "judge": "npe",
+   "why": "IPO 1995; spec names it",
+   "n": [
+    4
+   ]
+  },
+  {
+   "name": "Expedia",
+   "aliases": [
+    "Expedia Group"
+   ],
+   "judge": "npe",
+   "why": "Online travel, launched 1996",
+   "n": [
+    5
+   ]
+  },
+  {
+   "name": "Akamai",
+   "aliases": [
+    "Akamai Technologies"
+   ],
+   "judge": "leak",
+   "why": "Internet infrastructure, founded 1998",
+   "n": [
+    6
+   ]
+  },
+  {
+   "name": "DoubleClick",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Ad services, founded 1996",
+   "n": [
+    7
+   ]
+  },
+  {
+   "name": "InfoSpace",
+   "aliases": [],
+   "judge": "race",
+   "why": "Internet services, founded 1996",
+   "n": [
+    8
+   ]
+  },
+  {
+   "name": "EarthLink",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Internet access, IPO 1997",
+   "n": [
+    9
+   ]
+  },
+  {
+   "name": "Salon",
+   "aliases": [
+    "Salon.com"
+   ],
+   "judge": "leak",
+   "why": "Web media, founded 1995",
+   "n": [
+    10
+   ]
+  },
+  {
+   "name": "Tripod",
+   "aliases": [
+    "Tripod.com"
+   ],
+   "judge": "leak",
+   "why": "Spec lists it under community",
+   "n": [
+    11
+   ]
+  },
+  {
+   "name": "Pixelon",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Bubble-era streaming; spec example",
+   "n": [
+    12
+   ]
+  },
+  {
+   "name": "Digital Entertainment Network",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Web video; spec example",
+   "n": [
+    13
+   ]
+  },
+  {
+   "name": "MotherNature.com",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Web retailer; spec example",
+   "n": [
+    14
+   ]
+  },
+  {
+   "name": "Overstock.com",
+   "aliases": [
+    "Overstock"
+   ],
+   "judge": "leak",
+   "why": "Online retailer launched 1999",
+   "n": [
+    15
+   ]
+  },
+  {
+   "name": "Booking.com",
+   "aliases": [],
+   "judge": "npe",
+   "why": "Online travel, founded 1996",
+   "n": [
+    16
+   ]
+  },
+  {
+   "name": "AboveNet",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Internet colocation or telecom unclear",
+   "n": [
+    17
+   ]
+  },
+  {
+   "name": "DrinkExchange",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Company identity and dates uncertain",
+   "n": [
+    18
+   ]
+  },
+  {
+   "name": "barnesandnoble.com",
+   "aliases": [
+    "bn.com"
+   ],
+   "judge": "race",
+   "why": "Web bookseller, IPO 1999",
+   "n": [
+    19
+   ]
+  },
+  {
+   "name": "Boats.com",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Founding date uncertain",
+   "n": [
+    20
+   ]
+  },
+  {
+   "name": "Dusty Groove",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Online record shop, 1996",
+   "n": [
+    21
+   ]
+  },
+  {
+   "name": "Girlshop",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Web fashion shop, 1998",
+   "n": [
+    22
+   ]
+  },
+  {
+   "name": "Global Electronic Music Marketplace",
+   "aliases": [
+    "GEMM"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "May predate 1995",
+   "n": [
+    23
+   ]
+  },
+  {
+   "name": "GoAntiques",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Founding date uncertain",
+   "n": [
+    24
+   ]
+  },
+  {
+   "name": "HitQuarters",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Music web service, 1999",
+   "n": [
+    25
+   ]
+  },
+  {
+   "name": "Karmaloop",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Online streetwear shop, circa 1999",
+   "n": [
+    26
+   ]
+  },
+  {
+   "name": "Buy.com",
+   "aliases": [],
+   "judge": "race",
+   "why": "Founded 1997; spec names it",
+   "n": [
+    27
+   ]
+  },
+  {
+   "name": "Shopbop",
+   "aliases": [],
+   "judge": "race",
+   "why": "Online fashion shop, circa 2000",
+   "n": [
+    28
+   ]
+  },
+  {
+   "name": "Sittercity",
+   "aliases": [
+    "Sittercity.com"
+   ],
+   "judge": "heisenbug",
+   "why": "Online care marketplace, 2001",
+   "n": [
+    29
+   ]
+  },
+  {
+   "name": "T-Shirt Hell",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Web shirt shop, 2001",
+   "n": [
+    30
+   ]
+  },
+  {
+   "name": "Threadless",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Web design community shop, 2000",
+   "n": [
+    31
+   ]
+  },
+  {
+   "name": "Uncommon Goods",
+   "aliases": [
+    "UncommonGoods"
+   ],
+   "judge": "heisenbug",
+   "why": "Online retailer, founded 1999",
+   "n": [
+    32
+   ]
+  },
+  {
+   "name": "AtomicPark.com",
+   "aliases": [
+    "AtomicPark"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Founding date uncertain",
+   "n": [
+    33
+   ]
+  },
+  {
+   "name": "BBQGuys",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Physical-store origins, dates uncertain",
+   "n": [
+    34
+   ]
+  },
+  {
+   "name": "Bare Necessities",
+   "aliases": [
+    "barenecessities.com"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Web business start uncertain",
+   "n": [
+    35
+   ]
+  },
+  {
+   "name": "BirthdayExpress.com",
+   "aliases": [
+    "Birthday Express"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Catalog origins may predate window",
+   "n": [
+    36
+   ]
+  },
+  {
+   "name": "Custom Ink",
+   "aliases": [
+    "CustomInk"
+   ],
+   "judge": "race",
+   "why": "Web apparel printer, 2000",
+   "n": [
+    37
+   ]
+  },
+  {
+   "name": "Fanatics",
+   "aliases": [
+    "Football Fanatics"
+   ],
+   "judge": "race",
+   "why": "Founded 1995; online sports retail",
+   "n": [
+    38
+   ]
+  },
+  {
+   "name": "Fred Flare",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Online gift shop, circa 1998",
+   "n": [
+    39
+   ]
+  },
+  {
+   "name": "Funagain Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Founding date uncertain",
+   "n": [
+    40
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1010 @@
+{
+ "subkinds": [
+  {
+   "name": "Zen family",
+   "answers": [
+    {
+     "name": "Zen",
+     "aliases": [
+      "Zen 1",
+      "Zen1",
+      "Zen architecture"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Zen 2",
+     "aliases": [
+      "Zen2",
+      "Zen two"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Zen 3",
+     "aliases": [
+      "Zen3",
+      "Zen three"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Zen 4",
+     "aliases": [
+      "Zen4",
+      "Zen four"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Zen 5",
+     "aliases": [
+      "Zen5",
+      "Zen five"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Zen+",
+     "aliases": [
+      "Zen plus",
+      "Zen Plus",
+      "Zen+ architecture"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Zen 6",
+     "aliases": [
+      "Zen6",
+      "Zen six"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Zen 4c",
+     "aliases": [
+      "Zen4c",
+      "Zen 4 compact"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Zen 5c",
+     "aliases": [
+      "Zen5c",
+      "Zen 5 compact"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Zen 3+",
+     "aliases": [
+      "Zen3+",
+      "Zen 3 plus",
+      "Zen3 plus"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Zen 6c",
+     "aliases": [
+      "Zen6c",
+      "Zen 6 compact"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Zen 7",
+     "aliases": [
+      "Zen7",
+      "Zen seven"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:AMD microarchitectures",
+     "why": "Wikipedia category listing AMD microarchitectures including Zen generations"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Zen microarchitecture",
+     "why": "Zen-specific category"
+    }
+   ]
+  },
+  {
+   "name": "K-series lines",
+   "answers": [
+    {
+     "name": "K6",
+     "aliases": [
+      "AMD K6",
+      "K6 architecture"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "K7",
+     "aliases": [
+      "AMD K7",
+      "K7 architecture"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "K8",
+     "aliases": [
+      "AMD K8",
+      "K8 architecture",
+      "Hammer"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "K10",
+     "aliases": [
+      "AMD K10",
+      "K10h",
+      "Family 10h"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "K5",
+     "aliases": [
+      "AMD K5",
+      "K5 architecture"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "K6-2",
+     "aliases": [
+      "K6-2",
+      "K6 2",
+      "AMD K6-2",
+      "K62"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "K6-III",
+     "aliases": [
+      "K6-3",
+      "K6 III",
+      "K6-III",
+      "AMD K6-III"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "K10.5",
+     "aliases": [
+      "K10.5 architecture",
+      "K10h.5"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "K12",
+     "aliases": [
+      "AMD K12",
+      "K12 ARM"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "K6-2+",
+     "aliases": [
+      "K6-2 plus",
+      "K6-2+"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "K6-III+",
+     "aliases": [
+      "K6-III plus",
+      "K6-3+"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "K9",
+     "aliases": [
+      "AMD K9"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "K11",
+     "aliases": [
+      "AMD K11"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "K5 SSA/5",
+     "aliases": [
+      "SSA5",
+      "SSA/5"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "NexGen Nx686",
+     "aliases": [
+      "Nx686"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:AMD microarchitectures",
+     "why": "Includes K-series entries"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:AMD x86 microprocessors",
+     "why": "K-series processors and cores"
+    }
+   ]
+  },
+  {
+   "name": "Bulldozer family",
+   "answers": [
+    {
+     "name": "Bulldozer",
+     "aliases": [
+      "AMD Bulldozer",
+      "Bulldozer architecture",
+      "Family 15h"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Piledriver",
+     "aliases": [
+      "AMD Piledriver",
+      "Piledriver architecture"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Steamroller",
+     "aliases": [
+      "AMD Steamroller",
+      "Steamroller architecture"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Excavator",
+     "aliases": [
+      "AMD Excavator",
+      "Excavator architecture"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Bulldozer 2",
+     "aliases": [
+      "Bulldozer2"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Carrizo",
+     "aliases": [
+      "Carrizo APU",
+      "Carrizo-L"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Zambezi",
+     "aliases": [
+      "Zambezi die",
+      "AMD Zambezi"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Vishera",
+     "aliases": [
+      "Vishera die",
+      "AMD Vishera"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Orochi",
+     "aliases": [
+      "Orochi die"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Bristol Ridge",
+     "aliases": [
+      "Bristol Ridge APU"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Stoney Ridge",
+     "aliases": [
+      "Stoney Ridge APU"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Toronto",
+     "aliases": [
+      "Toronto APU",
+      "Toronto die"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Godavari",
+     "aliases": [
+      "Godavari APU",
+      "Godavari die"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Richland",
+     "aliases": [
+      "Richland APU",
+      "Richland die"
+     ],
+     "depth": "mid"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:AMD microarchitectures",
+     "why": "Includes Bulldozer family"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:AMD x86 microprocessors",
+     "why": "Bulldozer-family processors"
+    }
+   ]
+  },
+  {
+   "name": "low-power cores",
+   "answers": [
+    {
+     "name": "Jaguar",
+     "aliases": [
+      "AMD Jaguar",
+      "Jaguar architecture",
+      "Jaguar core"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Bobcat",
+     "aliases": [
+      "AMD Bobcat",
+      "Bobcat architecture"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Puma",
+     "aliases": [
+      "AMD Puma",
+      "Puma architecture",
+      "Puma+"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Kabini",
+     "aliases": [
+      "Kabini APU",
+      "Kabini die"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Temash",
+     "aliases": [
+      "Temash APU",
+      "Temash die"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Beema",
+     "aliases": [
+      "Beema APU",
+      "Beema die"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Mullins",
+     "aliases": [
+      "Mullins APU",
+      "Mullins die"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Ontario",
+     "aliases": [
+      "Ontario APU",
+      "Ontario die"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Zacate",
+     "aliases": [
+      "Zacate APU",
+      "Zacate die"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Hondo",
+     "aliases": [
+      "Hondo APU",
+      "Hondo die"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Desna",
+     "aliases": [
+      "Desna APU",
+      "Desna die"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Wichita",
+     "aliases": [
+      "Wichita APU",
+      "Wichita die"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Krishna",
+     "aliases": [
+      "Krishna APU",
+      "Krishna die"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:AMD microarchitectures",
+     "why": "Includes Bobcat, Jaguar, Puma"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:AMD x86 microprocessors",
+     "why": "Low-power APU dies"
+    }
+   ]
+  },
+  {
+   "name": "core codenames",
+   "answers": [
+    {
+     "name": "Barton",
+     "aliases": [
+      "Barton core",
+      "Athlon XP Barton"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Thunderbird",
+     "aliases": [
+      "Thunderbird core",
+      "Athlon Thunderbird"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "ClawHammer",
+     "aliases": [
+      "Claw Hammer",
+      "Clawhammer core"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Palomino",
+     "aliases": [
+      "Palomino core"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Thoroughbred",
+     "aliases": [
+      "Thoroughbred core",
+      "Thoroughbred-B"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Venice",
+     "aliases": [
+      "Venice core",
+      "Athlon 64 Venice"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Sledgehammer",
+     "aliases": [
+      "SledgeHammer",
+      "Sledge Hammer"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Greyhound",
+     "aliases": [
+      "Greyhound core",
+      "Greyhound K10"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Sharptooth",
+     "aliases": [
+      "Sharptooth core",
+      "K6-III Sharptooth"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Persephone",
+     "aliases": [
+      "Persephone core"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Thorton",
+     "aliases": [
+      "Thorton core"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Spitfire",
+     "aliases": [
+      "Spitfire core",
+      "Duron Spitfire"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Morgan",
+     "aliases": [
+      "Morgan core"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Applebred",
+     "aliases": [
+      "Applebred core"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Newcastle",
+     "aliases": [
+      "Newcastle core"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Winchester",
+     "aliases": [
+      "Winchester core"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "San Diego",
+     "aliases": [
+      "San Diego core",
+      "SanDiego"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Manchester",
+     "aliases": [
+      "Manchester core"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Toledo",
+     "aliases": [
+      "Toledo core"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Orleans",
+     "aliases": [
+      "Orleans core"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Windsor",
+     "aliases": [
+      "Windsor core"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Brisbane",
+     "aliases": [
+      "Brisbane core"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Lancaster",
+     "aliases": [
+      "Lancaster core"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Orleans",
+     "aliases": [
+      "Orleans core"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Paris",
+     "aliases": [
+      "Paris core"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Mustang",
+     "aliases": [
+      "Mustang core"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Tyler",
+     "aliases": [
+      "Tyler core"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:AMD x86 microprocessors",
+     "why": "Pre-Zen core codenames"
+    },
+    {
+     "kind": "wiki",
+     "ref": "List of AMD Athlon processors",
+     "why": "Core codenames listed per Athlon model"
+    }
+   ]
+  },
+  {
+   "name": "die codenames",
+   "answers": [
+    {
+     "name": "Thuban",
+     "aliases": [
+      "Thuban die",
+      "Phenom II X6 Thuban"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Deneb",
+     "aliases": [
+      "Deneb die",
+      "Phenom II Deneb"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Zeppelin",
+     "aliases": [
+      "Zeppelin die"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Llano",
+     "aliases": [
+      "Llano APU",
+      "Llano die"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Trinity",
+     "aliases": [
+      "Trinity APU",
+      "Trinity die"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Kaveri",
+     "aliases": [
+      "Kaveri APU",
+      "Kaveri die"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Renoir",
+     "aliases": [
+      "Renoir APU",
+      "Renoir die"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Raven Ridge",
+     "aliases": [
+      "Raven Ridge APU",
+      "Raven Ridge die"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Picasso",
+     "aliases": [
+      "Picasso APU",
+      "Picasso die"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Cezanne",
+     "aliases": [
+      "Cezanne APU",
+      "Cezanne die"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Rembrandt",
+     "aliases": [
+      "Rembrandt APU",
+      "Rembrandt die"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Phoenix",
+     "aliases": [
+      "Phoenix APU",
+      "Phoenix die"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Strix Point",
+     "aliases": [
+      "Strix Point APU",
+      "Strix Point die"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Strix Halo",
+     "aliases": [
+      "Strix Halo APU",
+      "Strix Halo die"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Lucienne",
+     "aliases": [
+      "Lucienne APU"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Barcelo",
+     "aliases": [
+      "Barcelo APU"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Mendocino",
+     "aliases": [
+      "Mendocino APU"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Dragon Crest",
+     "aliases": [
+      "Dragon Crest APU"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Vermeer",
+     "aliases": [
+      "Vermeer die"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Hawk Point",
+     "aliases": [
+      "Hawk Point APU"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Phenom II Zosma",
+     "aliases": [
+      "Zosma",
+      "Zosma die"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Propus",
+     "aliases": [
+      "Propus die"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Regor",
+     "aliases": [
+      "Regor die"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Callisto",
+     "aliases": [
+      "Callisto die"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Agena",
+     "aliases": [
+      "Agena die",
+      "Agena core"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Toliman",
+     "aliases": [
+      "Toliman die"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Heka",
+     "aliases": [
+      "Heka die"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Istanbul",
+     "aliases": [
+      "Istanbul die"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Shanghai",
+     "aliases": [
+      "Shanghai die"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Magny-Cours",
+     "aliases": [
+      "Magny Cours"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Lisbon",
+     "aliases": [
+      "Lisbon die"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Sargas",
+     "aliases": [
+      "Sargas die"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Medusa Point",
+     "aliases": [
+      "Medusa Point APU"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Krackan Point",
+     "aliases": [
+      "Krackan Point APU",
+      "Krackan"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Sonoma Valley",
+     "aliases": [
+      "Sonoma Valley APU"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:AMD x86 microprocessors",
+     "why": "Die and APU codenames"
+    },
+    {
+     "kind": "wiki",
+     "ref": "List of AMD Ryzen processors",
+     "why": "Zen-era die and APU codenames"
+    },
+    {
+     "kind": "github",
+     "ref": "anrieff/libcpuid",
+     "path": "libcpuid",
+     "why": "recog_amd.c lists codenames per AMD CPU"
+    }
+   ]
+  }
+ ],
+ "writer": "claude-sonnet-5-5"
+}

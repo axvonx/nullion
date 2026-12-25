@@ -1,0 +1,334 @@
+{
+ "cpu-register": [
+  {
+   "name": "vsepc",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "RISC-V hypervisor CSR",
+   "n": [
+    1
+   ]
+  },
+  {
+   "name": "vsie",
+   "aliases": [
+    "vsieh"
+   ],
+   "judge": "heisenbug",
+   "why": "RISC-V hypervisor CSR",
+   "n": [
+    2
+   ]
+  },
+  {
+   "name": "vsip",
+   "aliases": [
+    "vsiph"
+   ],
+   "judge": "heisenbug",
+   "why": "RISC-V hypervisor CSR",
+   "n": [
+    3
+   ]
+  },
+  {
+   "name": "vsireg",
+   "aliases": [
+    "vsireg2",
+    "vsireg6"
+   ],
+   "judge": "heisenbug",
+   "why": "RISC-V indirect-access CSR",
+   "n": [
+    4
+   ]
+  },
+  {
+   "name": "vsiselect",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "RISC-V hypervisor CSR",
+   "n": [
+    5
+   ]
+  },
+  {
+   "name": "vsscratch",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "RISC-V hypervisor CSR",
+   "n": [
+    6
+   ]
+  },
+  {
+   "name": "vsstatus",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "RISC-V hypervisor CSR",
+   "n": [
+    7
+   ]
+  },
+  {
+   "name": "vstimecmp",
+   "aliases": [
+    "vstimecmph"
+   ],
+   "judge": "heisenbug",
+   "why": "RISC-V timer compare CSR",
+   "n": [
+    8
+   ]
+  },
+  {
+   "name": "vstopei",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "RISC-V interrupt CSR",
+   "n": [
+    9
+   ]
+  },
+  {
+   "name": "vstopi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "RISC-V interrupt CSR",
+   "n": [
+    10
+   ]
+  },
+  {
+   "name": "vstval",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "RISC-V hypervisor CSR",
+   "n": [
+    11
+   ]
+  },
+  {
+   "name": "vstvec",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "RISC-V hypervisor CSR",
+   "n": [
+    12
+   ]
+  },
+  {
+   "name": "status register",
+   "aliases": [
+    "condition register"
+   ],
+   "judge": "npe",
+   "why": "Condition codes fold into status",
+   "n": [
+    13
+   ]
+  },
+  {
+   "name": "CR1",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "x86 control register, reserved",
+   "n": [
+    14
+   ]
+  },
+  {
+   "name": "control register",
+   "aliases": [],
+   "judge": "leak",
+   "confidence": "low",
+   "why": "Generic class; CRs count individually",
+   "n": [
+    15
+   ]
+  },
+  {
+   "name": "BSR0",
+   "aliases": [
+    "block scale register"
+   ],
+   "judge": "heisenbug",
+   "why": "Named x86 architectural register",
+   "n": [
+    16
+   ]
+  },
+  {
+   "name": "coprocessor queue",
+   "aliases": [
+    "CPQ"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "SPARC queue, register status unclear",
+   "n": [
+    17
+   ]
+  },
+  {
+   "name": "floating-point queue",
+   "aliases": [
+    "floating-point deferred-trap queue"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "SPARC queue, register status unclear",
+   "n": [
+    18
+   ]
+  },
+  {
+   "name": "shadow register",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "Role or hardware technique",
+   "n": [
+    19
+   ]
+  },
+  {
+   "name": "FPCR",
+   "aliases": [
+    "floating-point control register"
+   ],
+   "judge": "heisenbug",
+   "why": "AArch64 floating-point control register",
+   "n": [
+    20
+   ]
+  },
+  {
+   "name": "capability register",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "CHERI register class",
+   "n": [
+    21,
+    28
+   ]
+  },
+  {
+   "name": "scratch register",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Standard register role",
+   "n": [
+    22
+   ]
+  },
+  {
+   "name": "callee-saved register",
+   "aliases": [
+    "callee saved register"
+   ],
+   "judge": "leak",
+   "confidence": "low",
+   "why": "Calling-convention class, not register",
+   "n": [
+    23
+   ]
+  },
+  {
+   "name": "caller-saved register",
+   "aliases": [
+    "caller saved register"
+   ],
+   "judge": "leak",
+   "confidence": "low",
+   "why": "Calling-convention class, not register",
+   "n": [
+    24
+   ]
+  },
+  {
+   "name": "access register",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "IBM mainframe architectural register",
+   "n": [
+    25
+   ]
+  },
+  {
+   "name": "platform register",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "AArch64 x18 named role",
+   "n": [
+    26
+   ]
+  },
+  {
+   "name": "context register",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "MIPS CP0 Context register",
+   "n": [
+    27
+   ]
+  },
+  {
+   "name": "scalar register",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "Broad class, often GPU",
+   "n": [
+    29
+   ]
+  },
+  {
+   "name": "argument pointer",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "VAX AP register role",
+   "n": [
+    30
+   ]
+  },
+  {
+   "name": "special-purpose register",
+   "aliases": [
+    "special register",
+    "special purpose register"
+   ],
+   "judge": "race",
+   "why": "Textbook and PowerPC register class",
+   "n": [
+    31
+   ]
+  },
+  {
+   "name": "XMM0",
+   "aliases": [
+    "XMM register",
+    "SSE register",
+    "YMM0",
+    "ZMM0",
+    "XMM"
+   ],
+   "judge": "race",
+   "why": "x86 vector register bank",
+   "n": [
+    32
+   ]
+  },
+  {
+   "name": "bank register",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "65816-style; source sense unclear",
+   "n": [
+    33
+   ]
+  }
+ ]
+}

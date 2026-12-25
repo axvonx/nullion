@@ -1,0 +1,66 @@
+{
+ "bitflip": {
+  "name": "PrOP-M",
+  "why": "first: A PrOP-M aboard the Mars 3 lander reached the Martian surface in 1971, making it the first rover on Mars, but the lander failed within seconds, so this tethered, ski-walking rover never moved."
+ },
+ "womm": [],
+ "womm_none": "Shakey, Unimate and Sojourner are textbook history answers and BigDog is a viral-video favourite, so players would type them sincerely and none signals a clever move.",
+ "contenders": {
+  "bitflip": [
+   {
+    "name": "Nereus",
+    "why": "cautionary: WHOI's hybrid robotic vehicle Nereus dived to the bottom of the Challenger Deep in 2009, then was lost, believed imploded, at about 9,900 m in the Kermadec Trench in 2014."
+   },
+   {
+    "name": "Elektro",
+    "why": "oddity: Westinghouse's Elektro, shown at the 1939 New York World's Fair, walked by voice command, spoke about 700 words and could smoke cigarettes."
+   }
+  ],
+  "womm": [
+   {
+    "name": "Xianxingzhe",
+    "kind": "joke",
+    "why": "Someone steeped in old internet lore might type China's early humanoid, which Japanese web users made a meme over its crotch 'cannon', though few players know it."
+   }
+  ]
+ },
+ "bitflip_judge": {
+  "current": {
+   "member": true,
+   "member_why": "A built Soviet planetary rover, a small remote-operated robot carried to Mars; individual rovers are explicitly In.",
+   "verdict": "pass",
+   "kind": "first",
+   "famous_for": "PrOP-M was a small Soviet rover that moved on skis at the end of a 15 m tether; one reached the Martian surface aboard Mars 3 in 1971, the first rover to land on Mars, but the lander fell silent about 20 seconds after landing, so the rover never moved.",
+   "why": "The strongest case against it is that it never operated, so it might be dismissed as mere obscurity. But it was a real, built machine, it landed on Mars, and its skis and tether make an odd, retellable story. Players naming Mars rovers type Sojourner, Spirit, Opportunity, Curiosity or Perseverance, almost never the Soviet ski-walker that landed 26 years before Sojourner."
+  },
+  "contenders": [
+   {
+    "name": "PrOP-M",
+    "member": true,
+    "member_why": "A built Soviet planetary rover (robot) delivered to Mars.",
+    "kind": "first",
+    "famous_for": "A PrOP-M aboard the Mars 3 lander reached the Martian surface in 1971, making it the first rover on Mars, but the lander failed within seconds, so this tethered, ski-walking rover never moved.",
+    "why": "Players almost always name NASA rovers; the Soviet Mars rover is nearly unknown, yet a knowledgeable player enjoys the reveal."
+   },
+   {
+    "name": "Nereus",
+    "member": true,
+    "member_why": "A named robotic research underwater vehicle; this kind is explicitly In.",
+    "kind": "cautionary",
+    "famous_for": "WHOI's hybrid robotic vehicle Nereus dived to the bottom of the Challenger Deep in 2009, then was lost, believed imploded, at about 9,900 m in the Kermadec Trench in 2014.",
+    "why": "Few players think of underwater vehicles when asked for a robot, and the record dive followed by its loss is a memorable arc."
+   },
+   {
+    "name": "Elektro",
+    "member": true,
+    "member_why": "A built historic humanoid robot by Westinghouse.",
+    "kind": "oddity",
+    "famous_for": "Westinghouse's Elektro, shown at the 1939 New York World's Fair, walked by voice command, spoke about 700 words and could smoke cigarettes.",
+    "why": "It is a pre-war novelty that few modern players recall, and its cigarette-smoking trick makes a good reveal."
+   }
+  ],
+  "recommended": "PrOP-M",
+  "tricky": false
+ },
+ "womm_dropped": []
+}

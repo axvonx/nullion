@@ -1,0 +1,112 @@
+[
+ {
+  "n": 1,
+  "name": "Windows Startup",
+  "a": {
+   "name": "Windows Startup",
+   "aliases": [
+    "Windows startup sound"
+   ],
+   "judge": "npe",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 2,
+  "name": "Windows Shutdown",
+  "a": {
+   "name": "Windows Shutdown",
+   "aliases": [
+    "Windows shutdown sound"
+   ],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 3,
+  "name": "Windows Logon",
+  "a": {
+   "name": "Windows Logon",
+   "aliases": [
+    "Windows Logon Sound"
+   ],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 4,
+  "name": "Windows Logoff",
+  "a": {
+   "name": "Windows Logoff",
+   "aliases": [
+    "Windows Logoff Sound"
+   ],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 5,
+  "name": "Windows Battery Low",
+  "a": null,
+  "b": {
+   "name": "Windows Battery Low",
+   "aliases": [
+    "Low Battery Alarm"
+   ],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 6,
+  "name": "Windows Battery Critical",
+  "a": null,
+  "b": {
+   "name": "Windows Battery Critical",
+   "aliases": [
+    "Critical Battery Alarm"
+   ],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 7,
+  "name": "Windows Navigation Start",
+  "a": null,
+  "b": {
+   "name": "Windows Navigation Start",
+   "aliases": [
+    "Start Navigation"
+   ],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 8,
+  "name": "Windows User Account Control",
+  "a": null,
+  "b": {
+   "name": "Windows User Account Control",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-00.txt"
+ }
+]

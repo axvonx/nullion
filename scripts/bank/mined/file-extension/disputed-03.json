@@ -1,0 +1,74 @@
+[
+ {
+  "n": 1,
+  "name": ".sra",
+  "a": null,
+  "b": {
+   "name": ".sra",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".sra (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 2,
+  "name": ".tmac",
+  "a": {
+   "name": ".tmac",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".tmac (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 3,
+  "name": ".vbhtml",
+  "a": {
+   "name": ".vbhtml",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".vbhtml (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 4,
+  "name": ".xmi",
+  "a": {
+   "name": ".xmi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".xmi (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 5,
+  "name": ".yaml-tmlanguage",
+  "a": {
+   "name": ".yaml-tmlanguage",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".yaml-tmlanguage (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 6,
+  "name": ".xm",
+  "a": null,
+  "b": {
+   "name": ".xm",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": ".xm (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  "batch": "batch-02.txt"
+ }
+]

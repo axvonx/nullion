@@ -1,0 +1,244 @@
+{
+ "collaboration-tool": [
+  {
+   "name": "Checkvist",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Shared task lists for teams",
+   "n": [
+    1
+   ]
+  },
+  {
+   "name": "ConceptDraw Project",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Project manager app",
+   "n": [
+    2
+   ]
+  },
+  {
+   "name": "FogBugz",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Issue tracker with project management",
+   "n": [
+    3
+   ]
+  },
+  {
+   "name": "OnePager Pro",
+   "aliases": [
+    "OnePager"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Mainly project timeline reporting",
+   "n": [
+    4
+   ]
+  },
+  {
+   "name": "TeamForge",
+   "aliases": [
+    "CollabNet TeamForge"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Forge/ALM, partly project tracking",
+   "n": [
+    5
+   ]
+  },
+  {
+   "name": "Tiki Wiki CMS Groupware",
+   "aliases": [
+    "Tiki Wiki",
+    "TikiWiki"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Wiki/CMS with groupware features",
+   "n": [
+    6
+   ]
+  },
+  {
+   "name": "Coda",
+   "aliases": [
+    "Coda.io"
+   ],
+   "judge": "leak",
+   "why": "Team workspace named in scope",
+   "n": [
+    7
+   ]
+  },
+  {
+   "name": "BigTime",
+   "aliases": [
+    "BigTime Enterprise PSA"
+   ],
+   "judge": "heisenbug",
+   "why": "Services project management and tracking",
+   "n": [
+    8
+   ]
+  },
+  {
+   "name": "FirstClass",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Groupware, heavily mail and conferencing",
+   "n": [
+    9
+   ]
+  },
+  {
+   "name": "Google Spaces",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Group sharing, not clearly work",
+   "n": [
+    10
+   ]
+  },
+  {
+   "name": "Hackpad",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Team notes versus document editor",
+   "n": [
+    11
+   ]
+  },
+  {
+   "name": "O3Spaces",
+   "aliases": [
+    "O3Spaces Workplace"
+   ],
+   "judge": "heisenbug",
+   "why": "Team document collaboration workspace",
+   "n": [
+    12,
+    23
+   ]
+  },
+  {
+   "name": "Unily",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Intranet platform, borderline workspace",
+   "n": [
+    13
+   ]
+  },
+  {
+   "name": "Wire",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "Team chat or general messenger",
+   "n": [
+    14
+   ]
+  },
+  {
+   "name": "Project Team Builder",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Largely a training simulator",
+   "n": [
+    15
+   ]
+  },
+  {
+   "name": "Zarafa",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Groupware centred on email",
+   "n": [
+    16
+   ]
+  },
+  {
+   "name": "Wunderlist",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Shared team to-do tracker",
+   "n": [
+    17
+   ]
+  },
+  {
+   "name": "24SevenOffice",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "ERP suite with project module",
+   "n": [
+    18
+   ]
+  },
+  {
+   "name": "Quill",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Likely the team chat app",
+   "n": [
+    19
+   ]
+  },
+  {
+   "name": "Roundup",
+   "aliases": [
+    "Roundup Issue Tracker"
+   ],
+   "judge": "heisenbug",
+   "why": "General-purpose issue and task tracker",
+   "n": [
+    20
+   ]
+  },
+  {
+   "name": "Apache Allura",
+   "aliases": [
+    "Allura"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Code forge with ticket tracking",
+   "n": [
+    21
+   ]
+  },
+  {
+   "name": "FusionForge",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Code forge with trackers",
+   "n": [
+    22
+   ]
+  },
+  {
+   "name": "Elium",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Knowledge-sharing platform, borderline workspace",
+   "n": [
+    24
+   ]
+  }
+ ]
+}

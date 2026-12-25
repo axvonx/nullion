@@ -1,0 +1,1288 @@
+[
+ {
+  "name": ".exe",
+  "aliases": [
+   "exe",
+   "executable"
+  ],
+  "sub_kind": "executables and compiled binaries",
+  "depth": "common"
+ },
+ {
+  "name": ".com",
+  "aliases": [
+   "com file",
+   "command file"
+  ],
+  "sub_kind": "executables and compiled binaries",
+  "depth": "common"
+ },
+ {
+  "name": ".app",
+  "aliases": [
+   "app",
+   "macos app"
+  ],
+  "sub_kind": "executables and compiled binaries",
+  "depth": "common"
+ },
+ {
+  "name": ".bin",
+  "aliases": [
+   "bin",
+   "binary"
+  ],
+  "sub_kind": "executables and compiled binaries",
+  "depth": "common"
+ },
+ {
+  "name": ".elf",
+  "aliases": [
+   "elf"
+  ],
+  "sub_kind": "executables and compiled binaries",
+  "depth": "common"
+ },
+ {
+  "name": ".class",
+  "aliases": [
+   "class",
+   "java class"
+  ],
+  "sub_kind": "executables and compiled binaries",
+  "depth": "common"
+ },
+ {
+  "name": ".o",
+  "aliases": [
+   "object file"
+  ],
+  "sub_kind": "executables and compiled binaries",
+  "depth": "common"
+ },
+ {
+  "name": ".out",
+  "aliases": [
+   "a.out",
+   "out"
+  ],
+  "sub_kind": "executables and compiled binaries",
+  "depth": "mid"
+ },
+ {
+  "name": ".obj",
+  "aliases": [
+   "obj",
+   "object"
+  ],
+  "sub_kind": "executables and compiled binaries",
+  "depth": "mid"
+ },
+ {
+  "name": ".pyc",
+  "aliases": [
+   "pyc",
+   "python bytecode"
+  ],
+  "sub_kind": "executables and compiled binaries",
+  "depth": "mid"
+ },
+ {
+  "name": ".wasm",
+  "aliases": [
+   "wasm",
+   "webassembly"
+  ],
+  "sub_kind": "executables and compiled binaries",
+  "depth": "mid"
+ },
+ {
+  "name": ".scr",
+  "aliases": [
+   "scr",
+   "screensaver"
+  ],
+  "sub_kind": "executables and compiled binaries",
+  "depth": "mid"
+ },
+ {
+  "name": ".efi",
+  "aliases": [
+   "efi"
+  ],
+  "sub_kind": "executables and compiled binaries",
+  "depth": "deep"
+ },
+ {
+  "name": ".xbe",
+  "aliases": [
+   "xbe",
+   "xbox executable"
+  ],
+  "sub_kind": "executables and compiled binaries",
+  "depth": "deep"
+ },
+ {
+  "name": ".nlm",
+  "aliases": [
+   "nlm",
+   "netware loadable module"
+  ],
+  "sub_kind": "executables and compiled binaries",
+  "depth": "deep"
+ },
+ {
+  "name": ".prg",
+  "aliases": [
+   "prg",
+   "program"
+  ],
+  "sub_kind": "executables and compiled binaries",
+  "depth": "deep"
+ },
+ {
+  "name": ".pyo",
+  "aliases": [
+   "pyo"
+  ],
+  "sub_kind": "executables and compiled binaries",
+  "depth": "deep"
+ },
+ {
+  "name": ".gadget",
+  "aliases": [
+   "gadget"
+  ],
+  "sub_kind": "executables and compiled binaries",
+  "depth": "deep"
+ },
+ {
+  "name": ".xex",
+  "aliases": [
+   "xex",
+   "xbox 360 executable"
+  ],
+  "sub_kind": "executables and compiled binaries",
+  "depth": "deep"
+ },
+ {
+  "name": ".py",
+  "aliases": [
+   "py",
+   "python"
+  ],
+  "sub_kind": "source code",
+  "depth": "common"
+ },
+ {
+  "name": ".js",
+  "aliases": [
+   "js",
+   "javascript"
+  ],
+  "sub_kind": "source code",
+  "depth": "common"
+ },
+ {
+  "name": ".java",
+  "aliases": [
+   "java"
+  ],
+  "sub_kind": "source code",
+  "depth": "common"
+ },
+ {
+  "name": ".c",
+  "aliases": [
+   "c source"
+  ],
+  "sub_kind": "source code",
+  "depth": "common"
+ },
+ {
+  "name": ".cpp",
+  "aliases": [
+   "cpp",
+   "c++"
+  ],
+  "sub_kind": "source code",
+  "depth": "common"
+ },
+ {
+  "name": ".h",
+  "aliases": [
+   "header",
+   "header file"
+  ],
+  "sub_kind": "source code",
+  "depth": "common"
+ },
+ {
+  "name": ".cs",
+  "aliases": [
+   "c sharp",
+   "csharp"
+  ],
+  "sub_kind": "source code",
+  "depth": "common"
+ },
+ {
+  "name": ".rs",
+  "aliases": [
+   "rust"
+  ],
+  "sub_kind": "source code",
+  "depth": "common"
+ },
+ {
+  "name": ".go",
+  "aliases": [
+   "golang"
+  ],
+  "sub_kind": "source code",
+  "depth": "common"
+ },
+ {
+  "name": ".php",
+  "aliases": [
+   "php"
+  ],
+  "sub_kind": "source code",
+  "depth": "common"
+ },
+ {
+  "name": ".swift",
+  "aliases": [
+   "swift"
+  ],
+  "sub_kind": "source code",
+  "depth": "common"
+ },
+ {
+  "name": ".kt",
+  "aliases": [
+   "kotlin"
+  ],
+  "sub_kind": "source code",
+  "depth": "mid"
+ },
+ {
+  "name": ".asm",
+  "aliases": [
+   "asm",
+   "assembly"
+  ],
+  "sub_kind": "source code",
+  "depth": "mid"
+ },
+ {
+  "name": ".ts",
+  "aliases": [
+   "typescript"
+  ],
+  "sub_kind": "source code",
+  "depth": "mid"
+ },
+ {
+  "name": ".cc",
+  "aliases": [
+   "cc"
+  ],
+  "sub_kind": "source code",
+  "depth": "mid"
+ },
+ {
+  "name": ".hpp",
+  "aliases": [
+   "hpp"
+  ],
+  "sub_kind": "source code",
+  "depth": "mid"
+ },
+ {
+  "name": ".s",
+  "aliases": [
+   "assembly source"
+  ],
+  "sub_kind": "source code",
+  "depth": "mid"
+ },
+ {
+  "name": ".hs",
+  "aliases": [
+   "haskell"
+  ],
+  "sub_kind": "source code",
+  "depth": "deep"
+ },
+ {
+  "name": ".pas",
+  "aliases": [
+   "pas",
+   "pascal"
+  ],
+  "sub_kind": "source code",
+  "depth": "deep"
+ },
+ {
+  "name": ".f90",
+  "aliases": [
+   "f90",
+   "fortran"
+  ],
+  "sub_kind": "source code",
+  "depth": "deep"
+ },
+ {
+  "name": ".cbl",
+  "aliases": [
+   "cbl",
+   "cobol"
+  ],
+  "sub_kind": "source code",
+  "depth": "deep"
+ },
+ {
+  "name": ".ml",
+  "aliases": [
+   "ocaml"
+  ],
+  "sub_kind": "source code",
+  "depth": "deep"
+ },
+ {
+  "name": ".erl",
+  "aliases": [
+   "erlang"
+  ],
+  "sub_kind": "source code",
+  "depth": "deep"
+ },
+ {
+  "name": ".bat",
+  "aliases": [
+   "bat",
+   "batch",
+   "batch file"
+  ],
+  "sub_kind": "scripts",
+  "depth": "common"
+ },
+ {
+  "name": ".sh",
+  "aliases": [
+   "sh",
+   "shell script"
+  ],
+  "sub_kind": "scripts",
+  "depth": "common"
+ },
+ {
+  "name": ".ps1",
+  "aliases": [
+   "ps1",
+   "powershell"
+  ],
+  "sub_kind": "scripts",
+  "depth": "common"
+ },
+ {
+  "name": ".cmd",
+  "aliases": [
+   "cmd"
+  ],
+  "sub_kind": "scripts",
+  "depth": "common"
+ },
+ {
+  "name": ".vbs",
+  "aliases": [
+   "vbs",
+   "vbscript"
+  ],
+  "sub_kind": "scripts",
+  "depth": "common"
+ },
+ {
+  "name": ".pl",
+  "aliases": [
+   "perl"
+  ],
+  "sub_kind": "scripts",
+  "depth": "common"
+ },
+ {
+  "name": ".rb",
+  "aliases": [
+   "ruby"
+  ],
+  "sub_kind": "scripts",
+  "depth": "common"
+ },
+ {
+  "name": ".lua",
+  "aliases": [
+   "lua"
+  ],
+  "sub_kind": "scripts",
+  "depth": "mid"
+ },
+ {
+  "name": ".bash",
+  "aliases": [
+   "bash"
+  ],
+  "sub_kind": "scripts",
+  "depth": "mid"
+ },
+ {
+  "name": ".zsh",
+  "aliases": [
+   "zsh"
+  ],
+  "sub_kind": "scripts",
+  "depth": "mid"
+ },
+ {
+  "name": ".wsf",
+  "aliases": [
+   "wsf",
+   "windows script file"
+  ],
+  "sub_kind": "scripts",
+  "depth": "mid"
+ },
+ {
+  "name": ".jse",
+  "aliases": [
+   "jse"
+  ],
+  "sub_kind": "scripts",
+  "depth": "deep"
+ },
+ {
+  "name": ".vbe",
+  "aliases": [
+   "vbe"
+  ],
+  "sub_kind": "scripts",
+  "depth": "deep"
+ },
+ {
+  "name": ".psm1",
+  "aliases": [
+   "psm1"
+  ],
+  "sub_kind": "scripts",
+  "depth": "deep"
+ },
+ {
+  "name": ".ahk",
+  "aliases": [
+   "ahk",
+   "autohotkey"
+  ],
+  "sub_kind": "scripts",
+  "depth": "deep"
+ },
+ {
+  "name": ".tcl",
+  "aliases": [
+   "tcl"
+  ],
+  "sub_kind": "scripts",
+  "depth": "deep"
+ },
+ {
+  "name": ".awk",
+  "aliases": [
+   "awk"
+  ],
+  "sub_kind": "scripts",
+  "depth": "deep"
+ },
+ {
+  "name": ".csh",
+  "aliases": [
+   "csh"
+  ],
+  "sub_kind": "scripts",
+  "depth": "deep"
+ },
+ {
+  "name": ".dll",
+  "aliases": [
+   "dll",
+   "dynamic link library"
+  ],
+  "sub_kind": "libraries and loadable modules",
+  "depth": "common"
+ },
+ {
+  "name": ".so",
+  "aliases": [
+   "shared object"
+  ],
+  "sub_kind": "libraries and loadable modules",
+  "depth": "common"
+ },
+ {
+  "name": ".jar",
+  "aliases": [
+   "jar",
+   "java archive"
+  ],
+  "sub_kind": "libraries and loadable modules",
+  "depth": "common"
+ },
+ {
+  "name": ".lib",
+  "aliases": [
+   "lib",
+   "library"
+  ],
+  "sub_kind": "libraries and loadable modules",
+  "depth": "common"
+ },
+ {
+  "name": ".a",
+  "aliases": [
+   "static library",
+   "archive library"
+  ],
+  "sub_kind": "libraries and loadable modules",
+  "depth": "mid"
+ },
+ {
+  "name": ".dylib",
+  "aliases": [
+   "dylib"
+  ],
+  "sub_kind": "libraries and loadable modules",
+  "depth": "mid"
+ },
+ {
+  "name": ".ko",
+  "aliases": [
+   "kernel object",
+   "kernel module"
+  ],
+  "sub_kind": "libraries and loadable modules",
+  "depth": "mid"
+ },
+ {
+  "name": ".ocx",
+  "aliases": [
+   "ocx",
+   "activex"
+  ],
+  "sub_kind": "libraries and loadable modules",
+  "depth": "mid"
+ },
+ {
+  "name": ".framework",
+  "aliases": [
+   "framework"
+  ],
+  "sub_kind": "libraries and loadable modules",
+  "depth": "deep"
+ },
+ {
+  "name": ".bundle",
+  "aliases": [
+   "bundle"
+  ],
+  "sub_kind": "libraries and loadable modules",
+  "depth": "deep"
+ },
+ {
+  "name": ".rlib",
+  "aliases": [
+   "rlib"
+  ],
+  "sub_kind": "libraries and loadable modules",
+  "depth": "deep"
+ },
+ {
+  "name": ".pyd",
+  "aliases": [
+   "pyd"
+  ],
+  "sub_kind": "libraries and loadable modules",
+  "depth": "deep"
+ },
+ {
+  "name": ".vxd",
+  "aliases": [
+   "vxd"
+  ],
+  "sub_kind": "libraries and loadable modules",
+  "depth": "deep"
+ },
+ {
+  "name": ".mui",
+  "aliases": [
+   "mui"
+  ],
+  "sub_kind": "libraries and loadable modules",
+  "depth": "deep"
+ },
+ {
+  "name": ".tlb",
+  "aliases": [
+   "tlb",
+   "type library"
+  ],
+  "sub_kind": "libraries and loadable modules",
+  "depth": "deep"
+ },
+ {
+  "name": ".war",
+  "aliases": [
+   "war"
+  ],
+  "sub_kind": "libraries and loadable modules",
+  "depth": "deep"
+ },
+ {
+  "name": ".msi",
+  "aliases": [
+   "msi",
+   "windows installer"
+  ],
+  "sub_kind": "installers and packages",
+  "depth": "common"
+ },
+ {
+  "name": ".apk",
+  "aliases": [
+   "apk",
+   "android package"
+  ],
+  "sub_kind": "installers and packages",
+  "depth": "common"
+ },
+ {
+  "name": ".deb",
+  "aliases": [
+   "deb",
+   "debian package"
+  ],
+  "sub_kind": "installers and packages",
+  "depth": "common"
+ },
+ {
+  "name": ".rpm",
+  "aliases": [
+   "rpm",
+   "red hat package"
+  ],
+  "sub_kind": "installers and packages",
+  "depth": "common"
+ },
+ {
+  "name": ".dmg",
+  "aliases": [
+   "dmg"
+  ],
+  "sub_kind": "installers and packages",
+  "depth": "common"
+ },
+ {
+  "name": ".pkg",
+  "aliases": [
+   "pkg"
+  ],
+  "sub_kind": "installers and packages",
+  "depth": "mid"
+ },
+ {
+  "name": ".ipa",
+  "aliases": [
+   "ipa",
+   "ios app"
+  ],
+  "sub_kind": "installers and packages",
+  "depth": "mid"
+ },
+ {
+  "name": ".msix",
+  "aliases": [
+   "msix"
+  ],
+  "sub_kind": "installers and packages",
+  "depth": "mid"
+ },
+ {
+  "name": ".appimage",
+  "aliases": [
+   "appimage"
+  ],
+  "sub_kind": "installers and packages",
+  "depth": "mid"
+ },
+ {
+  "name": ".appx",
+  "aliases": [
+   "appx"
+  ],
+  "sub_kind": "installers and packages",
+  "depth": "mid"
+ },
+ {
+  "name": ".xpi",
+  "aliases": [
+   "xpi"
+  ],
+  "sub_kind": "installers and packages",
+  "depth": "deep"
+ },
+ {
+  "name": ".crx",
+  "aliases": [
+   "crx"
+  ],
+  "sub_kind": "installers and packages",
+  "depth": "deep"
+ },
+ {
+  "name": ".snap",
+  "aliases": [
+   "snap"
+  ],
+  "sub_kind": "installers and packages",
+  "depth": "deep"
+ },
+ {
+  "name": ".flatpak",
+  "aliases": [
+   "flatpak"
+  ],
+  "sub_kind": "installers and packages",
+  "depth": "deep"
+ },
+ {
+  "name": ".aab",
+  "aliases": [
+   "aab",
+   "android app bundle"
+  ],
+  "sub_kind": "installers and packages",
+  "depth": "deep"
+ },
+ {
+  "name": ".mpkg",
+  "aliases": [
+   "mpkg"
+  ],
+  "sub_kind": "installers and packages",
+  "depth": "deep"
+ },
+ {
+  "name": ".msp",
+  "aliases": [
+   "msp",
+   "patch"
+  ],
+  "sub_kind": "installers and packages",
+  "depth": "deep"
+ },
+ {
+  "name": ".whl",
+  "aliases": [
+   "whl",
+   "wheel"
+  ],
+  "sub_kind": "installers and packages",
+  "depth": "deep"
+ },
+ {
+  "name": ".gem",
+  "aliases": [
+   "gem"
+  ],
+  "sub_kind": "installers and packages",
+  "depth": "deep"
+ },
+ {
+  "name": ".nupkg",
+  "aliases": [
+   "nupkg",
+   "nuget"
+  ],
+  "sub_kind": "installers and packages",
+  "depth": "deep"
+ },
+ {
+  "name": ".iso",
+  "aliases": [
+   "iso",
+   "iso image"
+  ],
+  "sub_kind": "disk images",
+  "depth": "common"
+ },
+ {
+  "name": ".img",
+  "aliases": [
+   "img",
+   "disk image"
+  ],
+  "sub_kind": "disk images",
+  "depth": "common"
+ },
+ {
+  "name": ".vhd",
+  "aliases": [
+   "vhd"
+  ],
+  "sub_kind": "disk images",
+  "depth": "mid"
+ },
+ {
+  "name": ".vmdk",
+  "aliases": [
+   "vmdk"
+  ],
+  "sub_kind": "disk images",
+  "depth": "mid"
+ },
+ {
+  "name": ".vhdx",
+  "aliases": [
+   "vhdx"
+  ],
+  "sub_kind": "disk images",
+  "depth": "mid"
+ },
+ {
+  "name": ".qcow2",
+  "aliases": [
+   "qcow2",
+   "qcow"
+  ],
+  "sub_kind": "disk images",
+  "depth": "mid"
+ },
+ {
+  "name": ".vdi",
+  "aliases": [
+   "vdi",
+   "virtualbox disk"
+  ],
+  "sub_kind": "disk images",
+  "depth": "mid"
+ },
+ {
+  "name": ".ova",
+  "aliases": [
+   "ova"
+  ],
+  "sub_kind": "disk images",
+  "depth": "deep"
+ },
+ {
+  "name": ".ovf",
+  "aliases": [
+   "ovf"
+  ],
+  "sub_kind": "disk images",
+  "depth": "deep"
+ },
+ {
+  "name": ".wim",
+  "aliases": [
+   "wim"
+  ],
+  "sub_kind": "disk images",
+  "depth": "deep"
+ },
+ {
+  "name": ".nrg",
+  "aliases": [
+   "nrg",
+   "nero image"
+  ],
+  "sub_kind": "disk images",
+  "depth": "deep"
+ },
+ {
+  "name": ".mdf",
+  "aliases": [
+   "mdf"
+  ],
+  "sub_kind": "disk images",
+  "depth": "deep"
+ },
+ {
+  "name": ".cue",
+  "aliases": [
+   "cue"
+  ],
+  "sub_kind": "disk images",
+  "depth": "deep"
+ },
+ {
+  "name": ".adf",
+  "aliases": [
+   "adf",
+   "amiga disk file"
+  ],
+  "sub_kind": "disk images",
+  "depth": "deep"
+ },
+ {
+  "name": ".d64",
+  "aliases": [
+   "d64"
+  ],
+  "sub_kind": "disk images",
+  "depth": "deep"
+ },
+ {
+  "name": ".toast",
+  "aliases": [
+   "toast"
+  ],
+  "sub_kind": "disk images",
+  "depth": "deep"
+ },
+ {
+  "name": ".sys",
+  "aliases": [
+   "sys",
+   "system file"
+  ],
+  "sub_kind": "system files",
+  "depth": "common"
+ },
+ {
+  "name": ".dat",
+  "aliases": [
+   "dat",
+   "data file"
+  ],
+  "sub_kind": "system files",
+  "depth": "common"
+ },
+ {
+  "name": ".log",
+  "aliases": [
+   "log",
+   "log file"
+  ],
+  "sub_kind": "system files",
+  "depth": "common"
+ },
+ {
+  "name": ".tmp",
+  "aliases": [
+   "tmp",
+   "temp"
+  ],
+  "sub_kind": "system files",
+  "depth": "common"
+ },
+ {
+  "name": ".lnk",
+  "aliases": [
+   "lnk",
+   "shortcut"
+  ],
+  "sub_kind": "system files",
+  "depth": "common"
+ },
+ {
+  "name": ".reg",
+  "aliases": [
+   "reg",
+   "registry file"
+  ],
+  "sub_kind": "system files",
+  "depth": "mid"
+ },
+ {
+  "name": ".inf",
+  "aliases": [
+   "inf"
+  ],
+  "sub_kind": "system files",
+  "depth": "mid"
+ },
+ {
+  "name": ".drv",
+  "aliases": [
+   "drv",
+   "driver"
+  ],
+  "sub_kind": "system files",
+  "depth": "mid"
+ },
+ {
+  "name": ".dmp",
+  "aliases": [
+   "dmp",
+   "dump",
+   "crash dump"
+  ],
+  "sub_kind": "system files",
+  "depth": "mid"
+ },
+ {
+  "name": ".swp",
+  "aliases": [
+   "swp",
+   "swap file"
+  ],
+  "sub_kind": "system files",
+  "depth": "mid"
+ },
+ {
+  "name": ".bak",
+  "aliases": [
+   "bak",
+   "backup"
+  ],
+  "sub_kind": "system files",
+  "depth": "mid"
+ },
+ {
+  "name": ".cpl",
+  "aliases": [
+   "cpl",
+   "control panel"
+  ],
+  "sub_kind": "system files",
+  "depth": "deep"
+ },
+ {
+  "name": ".cat",
+  "aliases": [
+   "cat",
+   "catalog file"
+  ],
+  "sub_kind": "system files",
+  "depth": "deep"
+ },
+ {
+  "name": ".pif",
+  "aliases": [
+   "pif"
+  ],
+  "sub_kind": "system files",
+  "depth": "deep"
+ },
+ {
+  "name": ".kext",
+  "aliases": [
+   "kext",
+   "kernel extension"
+  ],
+  "sub_kind": "system files",
+  "depth": "deep"
+ },
+ {
+  "name": ".fon",
+  "aliases": [
+   "fon"
+  ],
+  "sub_kind": "system files",
+  "depth": "deep"
+ },
+ {
+  "name": ".msc",
+  "aliases": [
+   "msc"
+  ],
+  "sub_kind": "system files",
+  "depth": "deep"
+ },
+ {
+  "name": ".pdb",
+  "aliases": [
+   "pdb",
+   "program database"
+  ],
+  "sub_kind": "system files",
+  "depth": "deep"
+ },
+ {
+  "name": ".etl",
+  "aliases": [
+   "etl"
+  ],
+  "sub_kind": "system files",
+  "depth": "deep"
+ },
+ {
+  "name": ".lock",
+  "aliases": [
+   "lock"
+  ],
+  "sub_kind": "system files",
+  "depth": "deep"
+ },
+ {
+  "name": ".ini",
+  "aliases": [
+   "ini"
+  ],
+  "sub_kind": "configuration files",
+  "depth": "common"
+ },
+ {
+  "name": ".json",
+  "aliases": [
+   "json"
+  ],
+  "sub_kind": "configuration files",
+  "depth": "common"
+ },
+ {
+  "name": ".xml",
+  "aliases": [
+   "xml"
+  ],
+  "sub_kind": "configuration files",
+  "depth": "common"
+ },
+ {
+  "name": ".cfg",
+  "aliases": [
+   "cfg",
+   "config"
+  ],
+  "sub_kind": "configuration files",
+  "depth": "common"
+ },
+ {
+  "name": ".conf",
+  "aliases": [
+   "conf",
+   "configuration"
+  ],
+  "sub_kind": "configuration files",
+  "depth": "common"
+ },
+ {
+  "name": ".yaml",
+  "aliases": [
+   "yaml"
+  ],
+  "sub_kind": "configuration files",
+  "depth": "common"
+ },
+ {
+  "name": ".yml",
+  "aliases": [
+   "yml"
+  ],
+  "sub_kind": "configuration files",
+  "depth": "common"
+ },
+ {
+  "name": ".toml",
+  "aliases": [
+   "toml"
+  ],
+  "sub_kind": "configuration files",
+  "depth": "mid"
+ },
+ {
+  "name": ".plist",
+  "aliases": [
+   "plist",
+   "property list"
+  ],
+  "sub_kind": "configuration files",
+  "depth": "mid"
+ },
+ {
+  "name": ".properties",
+  "aliases": [
+   "properties"
+  ],
+  "sub_kind": "configuration files",
+  "depth": "mid"
+ },
+ {
+  "name": ".env",
+  "aliases": [
+   "env"
+  ],
+  "sub_kind": "configuration files",
+  "depth": "mid"
+ },
+ {
+  "name": ".config",
+  "aliases": [
+   "config file"
+  ],
+  "sub_kind": "configuration files",
+  "depth": "mid"
+ },
+ {
+  "name": ".cnf",
+  "aliases": [
+   "cnf"
+  ],
+  "sub_kind": "configuration files",
+  "depth": "deep"
+ },
+ {
+  "name": ".rc",
+  "aliases": [
+   "rc"
+  ],
+  "sub_kind": "configuration files",
+  "depth": "deep"
+ },
+ {
+  "name": ".service",
+  "aliases": [
+   "systemd unit"
+  ],
+  "sub_kind": "configuration files",
+  "depth": "deep"
+ },
+ {
+  "name": ".desktop",
+  "aliases": [
+   "desktop entry"
+  ],
+  "sub_kind": "configuration files",
+  "depth": "deep"
+ },
+ {
+  "name": ".hcl",
+  "aliases": [
+   "hcl"
+  ],
+  "sub_kind": "configuration files",
+  "depth": "deep"
+ },
+ {
+  "name": ".tf",
+  "aliases": [
+   "terraform"
+  ],
+  "sub_kind": "configuration files",
+  "depth": "deep"
+ },
+ {
+  "name": ".manifest",
+  "aliases": [
+   "manifest"
+  ],
+  "sub_kind": "configuration files",
+  "depth": "deep"
+ },
+ {
+  "name": ".gradle",
+  "aliases": [
+   "gradle"
+  ],
+  "sub_kind": "configuration files",
+  "depth": "deep"
+ }
+]

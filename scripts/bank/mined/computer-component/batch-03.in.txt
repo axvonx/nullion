@@ -1,0 +1,441 @@
+## source: Wikipedia page: Electronic component (list entries)
+1: Classification
+2: Electromechanical components can carry out electrical operations by using moving parts or by using electrical connections.
+3: Active components
+4: Semiconductors
+5: Transistors
+6: Field-effect transistors (FET)
+7: MOSFET (metal–oxide–semiconductor FET) – by far the most widely manufactured electronic component (also known as MOS transistor)
+8: PMOS (p-type MOS)
+9: NMOS (n-type MOS)
+10: CMOS (complementary MOS)
+11: Power MOSFET
+12: LDMOS (lateral diffused MOSFET)
+13: MuGFET (multi-gate field-effect transistor)
+14: FinFET (fin field-effect transistor)
+15: TFT (thin-film transistor)
+16: FeFET (ferroelectric field-effect transistor)
+17: CNTFET (carbon nanotube field-effect transistor)
+18: JFET (junction field-effect transistor) – N-channel or P-channel
+19: SIT (static induction transistor)
+20: MESFET (metal semiconductor FET)
+21: HEMT (high-electron-mobility transistor)
+22: Composite transistors
+23: BiCMOS (bipolar CMOS)
+24: IGBT (Insulated-gate bipolar transistor)
+25: Other transistors
+26: Bipolar junction transistor (BJT, or simply "transistor") – NPN or PNP
+27: Photo transistor – amplified photodetector
+28: Darlington transistor – NPN or PNP
+29: Photo Darlington – amplified photodetector
+30: Sziklai pair (compound transistor, complementary Darlington)
+31: Tetrode transistor – is any transistor having four active terminals.
+32: Thyristors
+33: Silicon-controlled rectifier (SCR) – passes current only after triggered by a sufficient control voltage on its gate
+34: TRIAC (TRIode for Alternating Current) – bidirectional SCR
+35: Unijunction transistor (UJT)
+36: Programmable Unijunction transistor (PUT)
+37: SITh (static induction thyristor)
+38: Diodes
+39: Diode, rectifier, diode bridge
+40: Schottky diode (hot carrier diode) – super fast diode with lower forward voltage drop
+41: Zener diode – allows current to flow "backwards" when a specific set voltage is reached.
+42: Transient voltage suppression diode (TVS), unipolar or bipolar – used to absorb high-voltage spikes
+43: Varicap, tuning diode, varactor, variable capacitance diode – a diode whose AC capacitance varies according to the DC voltage applied.
+44: Laser diode
+45: Light-emitting diode (LED) – a diode that emits light
+46: Photodiode – passes current in proportion to incident light
+47: Avalanche photodiode – photodiode with internal gain
+48: Solar Cell, photovoltaic cell, PV array or panel – produces power from light
+49: DIAC (diode for alternating current), Trigger Diode, SIDAC) – often used to trigger an SCR
+50: Constant-current diode
+51: Step recovery diode
+52: Tunnel diode - very fast diode based on quantum mechanical tunneling
+53: Integrated circuits
+54: Integrated circuit (IC)
+55: MOS integrated circuit (MOS IC)
+56: Hybrid integrated circuit (hybrid IC)
+57: Mixed-signal integrated circuit
+58: Three-dimensional integrated circuit (3D IC)
+59: Digital electronics
+60: Logic gate
+61: Microcontroller
+62: Analog circuit
+63: Hall-effect sensor – senses a magnetic field
+64: Current sensor – senses a current through it
+65: Programmable devices
+66: Programmable logic device
+67: Field-programmable gate array (FPGA)
+68: Complex programmable logic device (CPLD)
+69: Field-programmable analog array (FPAA)
+70: Optoelectronic devices
+71: Opto-electronics
+72: Opto-isolator, opto-coupler, photo-coupler – photodiode, BJT, JFET, SCR, TRIAC, zero-crossing TRIAC, open collector IC, CMOS IC, solid state relay (SSR)
+73: Slotted optical switch, opto switch, optical switch
+74: LED display – seven-segment display, sixteen-segment display, dot-matrix display
+75: Display technologies
+76: Filament lamp (indicator lamp)
+77: Vacuum fluorescent display (VFD) (preformed characters, 7 segment, starburst)
+78: Cathode-ray tube (CRT) (dot matrix scan, radial scan (e.g. radar), arbitrary scan (e.g. oscilloscope)) (monochrome & colour)
+79: LCD (preformed characters, dot matrix) (passive, TFT) (monochrome, colour)
+80: Neon (individual, 7 segment display)
+81: LED (individual, 7 segment display, starburst display, dot matrix)
+82: Split-flap display (numeric, preprinted messages)
+83: Plasma display (dot matrix)
+84: OLED (similar to an LCD, but each pixel generates its own light, can be made flexible or transparent)
+85: Incandescent filament 7 segment display (aka 'Numitron')
+86: Nixie tube
+87: Dekatron (aka glow transfer tube)
+88: Magic eye tube indicator
+89: Penetron (a 2 colour see-through CRT)
+90: Vacuum tubes (valves)
+91: Diode or rectifier tube
+92: Amplification
+93: Triode
+94: Tetrode
+95: Pentode
+96: Hexode
+97: Pentagrid (Heptode)
+98: Octode
+99: Traveling-wave tube
+100: Klystron
+101: Oscillation
+102: Magnetron
+103: Reflex klystron (obsolete)
+104: Carcinotron
+105: Phototube or photodiode – tube equivalent of semiconductor photodiode
+106: Photomultiplier tube – phototube with internal gain
+107: Cathode-ray tube (CRT) or television picture tube (obsolete)
+108: Vacuum fluorescent display (VFD) – modern non-raster sort of small CRT display
+109: Magic eye tube – small CRT display used as a tuning meter (obsolete)
+110: X-ray tube – generates x-rays
+111: Discharge devices
+112: Gas discharge tube
+113: Ignitron
+114: Thyratron
+115: Mercury arc rectifier
+116: Voltage regulator tube
+117: Power sources
+118: Battery – acid- or alkali-based power supply.
+119: Fuel cell – an electrochemical generator
+120: Power supply – usually a main hook-up
+121: Photovoltaic device – generates electricity from light
+122: Thermoelectric generator – generates electricity from temperature gradients
+123: Electrical generator – an electromechanical power source
+124: Piezoelectric generator - generates electricity from mechanical strain
+125: Van de Graaff generator - generates electricity from friction
+126: Passive components
+127: Resistors
+128: Resistor – fixed value
+129: Power resistor – larger to safely dissipate heat generated
+130: SIP or DIP resistor network – array of resistors in one package
+131: Variable resistor
+132: Rheostat – two-terminal variable resistor (often for high power)
+133: Potentiometer – three-terminal variable resistor (variable voltage divider)
+134: Trim pot – small potentiometer, usually for internal adjustments
+135: Humistor – humidity-varied resistor
+136: Photoresistor
+137: Varistor, Voltage-dependent resistor, MOV – Passes current when excessive voltage is present
+138: Resistance wire, Nichrome wire – wire of high-resistance material, often used as a heating element
+139: Heater – heating element
+140: Capacitors
+141: Capacitor
+142: Integrated capacitors
+143: MIS capacitor
+144: Trench capacitor
+145: Fixed capacitors
+146: Ceramic capacitor
+147: Film capacitor
+148: Electrolytic capacitor
+149: Aluminum electrolytic capacitor
+150: Tantalum electrolytic capacitor
+151: Niobium electrolytic capacitor (Columbium capacitor)
+152: Polymer capacitor, OS-CON
+153: Supercapacitor (Electric double-layer capacitor)
+154: Nanoionic supercapacitor
+155: Lithium-ion capacitor
+156: Mica capacitor
+157: Vacuum capacitor
+158: Variable capacitor – adjustable capacitance
+159: Tuning capacitor – variable capacitor for tuning a radio, oscillator, or tuned circuit
+160: Trimmer capacitor – small variable capacitor for seldom or rare adjustments of LC-circuits
+161: Vacuum variable capacitor
+162: Capacitors for special applications
+163: Power capacitor
+164: Safety capacitor
+165: Filter capacitor
+166: Light-emitting capacitor (LEC)
+167: Motor capacitor
+168: Photoflash capacitor
+169: Reservoir capacitor / Bulk capacitor
+170: Coupling capacitor
+171: Decoupling capacitor / Buffer capacitor
+172: Bypass capacitor
+173: Pull capacitor / Padding capacitor
+174: Backup capacitor
+175: Switched capacitor
+176: Feedthrough capacitor
+177: Capacitor network (array)
+178: Varicap diode – AC capacitance varies according to the DC voltage applied
+179: Integrated passive devices
+180: Magnetic (inductive) devices
+181: Inductor, coil, choke
+182: Variable inductor
+183: Saturable inductor
+184: Transformer
+185: Magnetic amplifier (toroid)
+186: ferrite impedances, beads
+187: Motor / Generator
+188: Solenoid
+189: Loudspeaker and microphone
+190: Memristor
+191: Networks
+192: RC network – forms an RC circuit, used in snubbers
+193: LC Network – forms an LC circuit, used in tunable transformers and RFI filters.
+194: Transducers, sensors, detectors
+195: Transducers generate physical effects when driven by an electrical signal, or vice versa.
+196: Sensors (detectors) are transducers that react to environmental conditions by changing their electrical properties or generating an electrical signal.
+197: Audio
+198: Loudspeaker – Electromagnetic or piezoelectric device to generate full audio
+199: Buzzer – Electromagnetic or piezoelectric sounder to generate tones
+200: Position, motion
+201: Linear variable differential transformer (LVDT) – Magnetic – detects linear position
+202: Rotary encoder, Shaft Encoder – Optical, magnetic, resistive or switches – detects absolute or relative angle or rotational speed
+203: Inclinometer – Capacitive – detects angle with respect to gravity
+204: Motion sensor, Vibration sensor
+205: Flow meter – detects flow in liquid or gas
+206: Force, torque
+207: Strain gauge – Piezoelectric or resistive – detects squeezing, stretching, twisting
+208: Accelerometer – Piezoelectric – detects acceleration, gravity
+209: Thermal
+210: Thermocouple, thermopile – Wires that generate a voltage proportional to delta temperature
+211: Thermistor – Resistor whose resistance changes with temperature, up PTC or down NTC
+212: Resistance Temperature Detector (RTD) – Wire whose resistance changes with temperature
+213: Bolometer – Device for measuring the power of incident electromagnetic radiation
+214: Thermal cutoff – Switch that is opened or closed when a set temperature is exceeded
+215: Magnetic field (see also Hall Effect in semiconductors)
+216: Magnetometer, Gauss meter
+217: Humidity
+218: Hygrometer
+219: Electromagnetic, light
+220: Photo resistor – Light dependent resistor (LDR)
+221: Antennas
+222: Elemental dipole
+223: Yagi
+224: Phased array
+225: Loop antenna
+226: Parabolic dish
+227: Log-periodic dipole array
+228: Biconical
+229: Feedhorn
+230: Assemblies, modules
+231: Oscillator
+232: Display devices
+233: Liquid crystal display (LCD)
+234: Digital voltmeters
+235: Filter
+236: Prototyping aids
+237: Wire-wrap
+238: Breadboard
+239: Electromechanical devices
+240: Piezoelectric devices, crystals, resonators
+241: Components that use the effect to generate or filter high frequencies
+242: Crystal – a ceramic crystal used to generate precise frequencies (See the Modules class below for complete oscillators)
+243: Ceramic resonator – Is a ceramic crystal used to generate semi-precise frequencies
+244: Ceramic filter – Is a ceramic crystal used to filter a band of frequencies such as in radio receivers
+245: surface acoustic wave (SAW) filters
+246: Components that use the effect as mechanical transducers.
+247: Ultrasonic motor – Electric motor that uses the piezoelectric effects
+248: For piezo buzzers and microphones, see the Transducer class below
+249: Microelectromechanical systems
+250: Accelerometer
+251: Digital micromirror device
+252: Terminals and connectors
+253: Terminal
+254: Connector
+255: Socket
+256: Screw terminal, Terminal Blocks
+257: Pin header
+258: Cable assemblies
+259: Power cord
+260: Patch cord
+261: Test lead
+262: Switches
+263: Switch – Manually operated switch
+264: Electrical description: SPST, SPDT, DPST, DPDT, NPNT (general)
+265: Technology: slide switches, toggle switches, rocker switches, rotary switches, pushbutton switches
+266: Cam timer (Drum sequencer) – Electromechanical system for controlling a sequence of events
+267: Keypad – Array of pushbutton switches
+268: DIP switch – Small array of switches for internal configuration settings
+269: Footswitch – Foot-operated switch
+270: Knife switch – Switch with unenclosed conductors
+271: Micro switch – Mechanically activated switch with snap action
+272: Limit switch – Mechanically activated switch to sense limit of motion
+273: Mercury switch – Switch sensing tilt
+274: Centrifugal switch – Switch sensing centrifugal force due to rate of rotation
+275: Relay or contactor – Electro-mechanically operated switch (see also solid state relay above)
+276: Reed switch – Magnetically activated switch
+277: Thermostat – Thermally activated switch
+278: Humidistat – Humidity activated switch
+279: Circuit breaker – Switch opened in response to excessive current: a resettable fuse
+280: Disconnector – Switch used in high- and medium-voltage applications for maintenance of other devices or isolation of circuits
+281: Transfer switch – Switch that toggles a load between two sources
+282: Protection devices
+283: Fuse – over-current protection, one time use
+284: Circuit breaker – resettable fuse in the form of a mechanical switch
+285: Resettable fuse or PolySwitch – circuit breaker action using solid state device
+286: Ground-fault protection or residual-current device – circuit breaker sensitive to mains currents passing to ground
+287: Metal oxide varistor (MOV), surge absorber, TVS – Over-voltage protection
+288: Inrush current limiter – protection against initial Inrush current
+289: Gas discharge tube – protection against high voltage surges
+290: Spark gap – electrodes with a gap to arc over at a high voltage
+291: Lightning arrester – spark gap used to protect against lightning strikes
+292: Arc-fault circuit interrupter – circuit breaker that protects against arcs
+293: Network protector – protective device that disconnects a distribution transformer when energy flow reverses direction
+294: Magnetic starter – electromechanical switch used in motors
+295: Mechanical accessories
+296: Enclosure (electrical)
+297: Heat sink
+298: Fan
+299: Other
+300: Printed circuit boards
+301: Lamp
+302: Waveguide
+303: Obsolete
+304: Carbon amplifier (see Carbon microphones used as amplifiers)
+305: Carbon arc (negative resistance device)
+306: Dynamo (historic rf generator)
+307: Coherer
+308: Standard symbols
+## source: Wikipedia page: Computer cooling (list entries)
+309: A laptop computer's CPU and GPU heatsinks, and copper heat pipes transferring heat to an exhaust fan expelling hot air
+310: The heat is expelled from a laptop by an exhaust centrifugal fan.
+311: Generators of unwanted heat
+312: Dust acting as a thermal insulator and impeding airflow, thereby reducing heatsink and fan performance.
+313: Damage prevention
+314: Mainframes and supercomputers
+315: Air cooling
+316: Heat-sinks
+317: Passive air cooling
+318: Active air cooling
+319: Fans
+320: Performance of fans in chassis
+321: Parallel versus series installation
+322: Temperature vis-à-vis flow rate
+323: \text{CFM} = Cubic Feet per Minute ()
+324: P = Heat dissipated (kW)
+325: Cp = Specific heat of air
+326: r = Density of air
+327: dT = Change in temperature (in °C or K)
+328: Piezoelectric pump
+329: Ionic wind pump
+330: Other techniques
+331: Heat conduction methods
+332: Heat pipes and vapor chambers
+333: Liquid cooling
+334: Pumped thermosiphon
+335: Chip-integrated
+336: Heat conduction targets
+337: Liquid nitrogen
+338: Liquid helium
+339: Evaporative tower
+340: Refrigeration
+341: Peltier (thermoelectric) cooling
+342: Vapor compression
+343: Both
+344: Liquid immersion cooling
+345: Other
+346: Waste heat reduction
+347: Part selection
+348: Soft cooling
+349: Undervolting
+350: Optimization
+351: Thermally conductive compounds
+352: Heat sink lapping
+353: Rounded cables
+354: Airflow
+355: Hiding cables behind the motherboard tray, or simply applying cable ties and tucking cables away, helps to provide unhindered airflow.
+356: Air pressure
+357: Computer types
+358: Desktops
+359: Servers
+360: Server coolers
+361: Rack-mounted coolers
+362: Data center cooling
+363: Laptops
+364: Mobile devices
+## source: Wikipedia page: Power supply unit (computer) (list entries)
+365: ATX12V power connector / 4-pin EPS12V connector
+366: Processor Power Connector / 8-pin EPS12V connector
+367: ATX PSU tester with an LCD
+368: ATX PSU tester with LED indicators
+369: Ripple tests are performed with an external load and monitoring equipment.
+370: Functions
+371: History
+372: Input voltage switch
+373: Development
+374: Original IBM PC, XT and AT standard
+375: ATX standard
+376: ATX12V standard
+377: +3.3 V and +5 V rails
+378: Entry-Level Power Supply Specification
+379: Single vs. multiple +12 V rail
+380: Rail
+381: 12V1
+382: 12V2
+383: 12V3
+384: 12V4
+385: 12 V-only supplies
+386: Power rating
+387: System power consumption
+388: Peak vs. thermal
+389: Distribution of rated power
+390: Fraud
+391: Efficiency
+392: Appearance
+393: PSU standard
+394: ATX12V / BTX
+395: LPX / PS/2
+396: ATX large
+397: ATX – EPS
+398: CFX12V
+399: SFX12V
+400: SFX-L
+401: TFX12V
+402: LFX12V
+403: FlexATX
+404: Connectors
+405: EPS12V connectors: These 4-pin or 8-pin connectors go to the motherboard to supply +12 V power for the CPU.
+406: 4+4-pin A connector that can either act as a 4-pin P4 or 8-pin.
+407: 5-pin Server Signal Connector: For server power supplies, this connector offers SMBus and also remote sensing on 3.3 V & return.
+408: An IEC 60320 C14 connector with an appropriate C13 cord is used to attach the power supply to the local power grid.
+409: PCI Express (PCIe)
+410: Obsolete
+411: Modular power supplies
+412: Other form factors
+413: Box size variations (keeping the ATX connectors)
+414: Pico PSU
+415: Portable computer
+416: Redundant
+417: Life span
+418: Wiring diagrams
+419: Color
+420: Orange
+421: +3.3 V sense
+422: Black
+423: Red
+424: Grey
+425: Purple
+426: Yellow
+427: Testing
+428: Monitoring
+429: ATX power supply specifications
+430: ATX12V Power Supply Design Guide, v2.01
+431: ATX12V Power Supply Design Guide, v2.2
+432: ATX12V Power Supply Design Guide, v2.3 (Power Supply Design Guide for Desktop Platform Form Factors, v1.1)
+433: ATX12V Power Supply Design Guide, v2.31 (Power Supply Design Guide for Desktop Platform Form Factors, v1.2)
+434: ATX12V Power Supply Design Guide, v2.4 (Power Supply Design Guide for Desktop Platform Form Factors, v1.31)
+435: Computer power supply calculators
+436: OuterVision Power Supply Calculator (frequently updated)
+437: SnooP and goodone's Power Supply Calculator ; provides rails' electrical current distribution
+438: Computer Power Supply Calculator (updated quarterly)

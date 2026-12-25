@@ -1,0 +1,2623 @@
+{
+ "cpu-register": [
+  {
+   "name": "program counter",
+   "aliases": [
+    "instruction pointer",
+    "EIP",
+    "RIP"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Uniform 16 × 32-bit register file (including the program counter, stack pointer and the link register). (Wikipedia page: ARM architecture family (list entries))"
+  },
+  {
+   "name": "stack pointer",
+   "aliases": [
+    "ESP",
+    "RSP",
+    "SPL",
+    "stack pointer register"
+   ],
+   "judge": "off-by-one",
+   "evidence": "stack pointer (Wikipedia page: MIPS architecture (list entries))"
+  },
+  {
+   "name": "link register",
+   "aliases": [
+    "return address register",
+    "return address"
+   ],
+   "judge": "npe",
+   "evidence": "return address (Wikipedia page: MIPS architecture (list entries))"
+  },
+  {
+   "name": "frame pointer",
+   "aliases": [
+    "base pointer",
+    "EBP",
+    "RBP",
+    "BPL"
+   ],
+   "judge": "npe",
+   "evidence": "frame pointer (Wikipedia page: MIPS architecture (list entries))"
+  },
+  {
+   "name": "accumulator",
+   "aliases": [
+    "accumulator register"
+   ],
+   "judge": "off-by-one",
+   "evidence": "integer accumulator instructions (together HI/LO registers, moved to the DSP Application-Specific Extension) (Wikipedia page: MIPS architecture (list entries))"
+  },
+  {
+   "name": "HI/LO register",
+   "aliases": [
+    "HI register",
+    "LO register",
+    "HI and LO"
+   ],
+   "judge": "race",
+   "evidence": "unverified: no line names it; the filter cites integer accumulator instructions (together HI/LO registers, moved to the DSP Application-Specific Extension) (Wikipedia page: MIPS architecture (list entries))"
+  },
+  {
+   "name": "general-purpose register",
+   "aliases": [
+    "GPR",
+    "integer register",
+    "R0",
+    "R8",
+    "R12",
+    "R15",
+    "assembler temporary",
+    "saved register",
+    "temporary register",
+    "argument register"
+   ],
+   "judge": "npe",
+   "evidence": "assembler temporary (Wikipedia page: MIPS architecture (list entries))"
+  },
+  {
+   "name": "zero register",
+   "aliases": [
+    "constant zero register",
+    "x0 register"
+   ],
+   "judge": "leak",
+   "evidence": "x0 (Wikipedia page: RISC-V (list entries))"
+  },
+  {
+   "name": "global pointer",
+   "aliases": [
+    "global pointer register"
+   ],
+   "judge": "leak",
+   "evidence": "global pointer (Wikipedia page: MIPS architecture (list entries))"
+  },
+  {
+   "name": "thread pointer",
+   "aliases": [
+    "thread pointer register"
+   ],
+   "judge": "race",
+   "evidence": "unverified: no line names it; the filter cites x4 (Wikipedia page: RISC-V (list entries))"
+  },
+  {
+   "name": "status register",
+   "aliases": [
+    "flags register",
+    "CPSR",
+    "EFLAGS",
+    "RFLAGS",
+    "condition code register",
+    "CCR",
+    "processor status word",
+    "PSW",
+    "NZCV"
+   ],
+   "judge": "npe",
+   "evidence": "CPSR (Wikipedia page: ARM architecture family (list entries))"
+  },
+  {
+   "name": "SPSR",
+   "aliases": [
+    "saved program status register",
+    "SPSR_svc",
+    "SPSR_EL1",
+    "SPSR_EL2",
+    "SPSR_EL12"
+   ],
+   "judge": "heisenbug",
+   "evidence": "SPSR_svc (Wikipedia page: ARM architecture family (list entries))"
+  },
+  {
+   "name": "GSR",
+   "aliases": [
+    "graphics status register"
+   ],
+   "judge": "heisenbug",
+   "evidence": "the VIS 1 and VIS 2 instruction set extensions and the associated GSR register (Wikipedia page: SPARC (list entries))"
+  },
+  {
+   "name": "GL register",
+   "aliases": [
+    "global level register"
+   ],
+   "judge": "heisenbug",
+   "evidence": "multiple levels of global registers, controlled by the GL register (Wikipedia page: SPARC (list entries))"
+  },
+  {
+   "name": "VER register",
+   "aliases": [
+    "VER"
+   ],
+   "judge": "heisenbug",
+   "evidence": "access to the VER register is now hyperprivileged (Wikipedia page: SPARC (list entries))"
+  },
+  {
+   "name": "floating-point register",
+   "aliases": [
+    "FP register",
+    "F0",
+    "FPR"
+   ],
+   "judge": "npe",
+   "evidence": "f0–7 (Wikipedia page: RISC-V (list entries))"
+  },
+  {
+   "name": "vector register",
+   "aliases": [
+    "SIMD register",
+    "XMM",
+    "XMM0",
+    "YMM",
+    "YMM0",
+    "ZMM",
+    "ZMM0",
+    "XMM register"
+   ],
+   "judge": "leak",
+   "evidence": "xmm0-31 (src/nasm/x86/regs.dat (registry lines))"
+  },
+  {
+   "name": "control register",
+   "aliases": [
+    "control and status register",
+    "CSR"
+   ],
+   "judge": "leak",
+   "evidence": "Control and status register (CSR) instructions (Wikipedia page: RISC-V (list entries))"
+  },
+  {
+   "name": "CR0",
+   "aliases": [
+    "control register 0"
+   ],
+   "judge": "leak",
+   "evidence": "cr0-31 (src/nasm/x86/regs.dat (registry lines))"
+  },
+  {
+   "name": "CR2",
+   "aliases": [
+    "control register 2"
+   ],
+   "judge": "race",
+   "evidence": "unverified: no line names it; the filter cites cr0-31 (src/nasm/x86/regs.dat (registry lines))"
+  },
+  {
+   "name": "CR3",
+   "aliases": [
+    "control register 3",
+    "page directory base register",
+    "PDBR"
+   ],
+   "judge": "leak",
+   "evidence": "Base (Wikipedia page: RISC-V (list entries))"
+  },
+  {
+   "name": "CR4",
+   "aliases": [
+    "control register 4"
+   ],
+   "judge": "race",
+   "evidence": "unverified: no line names it; the filter cites cr0-31 (src/nasm/x86/regs.dat (registry lines))"
+  },
+  {
+   "name": "CR8",
+   "aliases": [
+    "control register 8"
+   ],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites cr0-31 (src/nasm/x86/regs.dat (registry lines))"
+  },
+  {
+   "name": "RAX",
+   "aliases": [
+    "EAX"
+   ],
+   "judge": "off-by-one",
+   "evidence": "eax (src/nasm/x86/regs.dat (registry lines))"
+  },
+  {
+   "name": "RBX",
+   "aliases": [
+    "EBX"
+   ],
+   "judge": "npe",
+   "evidence": "ebx (src/nasm/x86/regs.dat (registry lines))"
+  },
+  {
+   "name": "RCX",
+   "aliases": [
+    "ECX"
+   ],
+   "judge": "npe",
+   "evidence": "ecx (src/nasm/x86/regs.dat (registry lines))"
+  },
+  {
+   "name": "RDX",
+   "aliases": [
+    "EDX"
+   ],
+   "judge": "npe",
+   "evidence": "edx (src/nasm/x86/regs.dat (registry lines))"
+  },
+  {
+   "name": "RSI",
+   "aliases": [
+    "ESI",
+    "SIL",
+    "source index"
+   ],
+   "judge": "leak",
+   "evidence": "esi (src/nasm/x86/regs.dat (registry lines))"
+  },
+  {
+   "name": "RDI",
+   "aliases": [
+    "EDI",
+    "DIL",
+    "destination index"
+   ],
+   "judge": "leak",
+   "evidence": "dil (src/nasm/x86/regs.dat (registry lines))"
+  },
+  {
+   "name": "segment register",
+   "aliases": [
+    "SEGR6",
+    "SEGR7"
+   ],
+   "judge": "leak",
+   "evidence": "segr6-7 (src/nasm/x86/regs.dat (registry lines))"
+  },
+  {
+   "name": "CS",
+   "aliases": [
+    "code segment",
+    "code segment register"
+   ],
+   "judge": "leak",
+   "evidence": "iOS supports Armv8-A in iOS 7 and later on 64-bit Apple SoCs. iOS 11 and later, and iPadOS, only support 64-bit ARM processors and applications. (Wikipedia page: ARM architecture family (list entries))"
+  },
+  {
+   "name": "DS",
+   "aliases": [
+    "data segment register"
+   ],
+   "judge": "leak",
+   "evidence": "ds (src/nasm/x86/regs.dat (registry lines))"
+  },
+  {
+   "name": "ES",
+   "aliases": [
+    "extra segment",
+    "extra segment register"
+   ],
+   "judge": "race",
+   "evidence": "es (src/nasm/x86/regs.dat (registry lines))"
+  },
+  {
+   "name": "FS",
+   "aliases": [
+    "FS register"
+   ],
+   "judge": "race",
+   "evidence": "fs (src/nasm/x86/regs.dat (registry lines))"
+  },
+  {
+   "name": "GS",
+   "aliases": [
+    "GS register"
+   ],
+   "judge": "race",
+   "evidence": "gs (src/nasm/x86/regs.dat (registry lines))"
+  },
+  {
+   "name": "SS",
+   "aliases": [
+    "stack segment",
+    "stack segment register"
+   ],
+   "judge": "leak",
+   "evidence": "ss (src/nasm/x86/regs.dat (registry lines))"
+  },
+  {
+   "name": "bound register",
+   "aliases": [
+    "BND0",
+    "BND"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bnd0-3 (src/nasm/x86/regs.dat (registry lines))"
+  },
+  {
+   "name": "debug address register",
+   "aliases": [
+    "debug register",
+    "DR0",
+    "DR1",
+    "DR2",
+    "DR3"
+   ],
+   "judge": "race",
+   "evidence": "dr0-31 (src/nasm/x86/regs.dat (registry lines))"
+  },
+  {
+   "name": "DR6",
+   "aliases": [
+    "debug status register"
+   ],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites dr0-31 (src/nasm/x86/regs.dat (registry lines))"
+  },
+  {
+   "name": "DR7",
+   "aliases": [
+    "debug control register"
+   ],
+   "judge": "race",
+   "evidence": "unverified: no line names it; the filter cites dr0-31 (src/nasm/x86/regs.dat (registry lines))"
+  },
+  {
+   "name": "mask register",
+   "aliases": [
+    "opmask register",
+    "k1 register",
+    "k0 register"
+   ],
+   "judge": "race",
+   "evidence": "k0 (src/nasm/x86/regs.dat (registry lines))"
+  },
+  {
+   "name": "MMX register",
+   "aliases": [
+    "MM0"
+   ],
+   "judge": "race",
+   "evidence": "mm0-7 (src/nasm/x86/regs.dat (registry lines))"
+  },
+  {
+   "name": "x87 stack register",
+   "aliases": [
+    "ST0",
+    "ST(0)",
+    "x87 register"
+   ],
+   "judge": "race",
+   "evidence": "st0-7 (src/nasm/x86/regs.dat (registry lines))"
+  },
+  {
+   "name": "tile register",
+   "aliases": [
+    "TMM",
+    "TMM0"
+   ],
+   "judge": "heisenbug",
+   "evidence": "tmm0-7 (src/nasm/x86/regs.dat (registry lines))"
+  },
+  {
+   "name": "test register",
+   "aliases": [
+    "TR6",
+    "TR7"
+   ],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites tr0-7 (src/nasm/x86/regs.dat (registry lines))"
+  },
+  {
+   "name": "ACTLR_EL1",
+   "aliases": [
+    "ACTLR",
+    "ACTLR_EL12",
+    "ACTLRALIAS_EL1",
+    "auxiliary control register"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ACTLRALIAS_EL1 (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  {
+   "name": "ACTLRMASK_EL1",
+   "aliases": [
+    "ACTLRMASK",
+    "ACTLRMASK_EL12"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ACTLRMASK_EL1 (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  {
+   "name": "ALLINT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ALLINT (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  {
+   "name": "AMAIR2_EL1",
+   "aliases": [
+    "AMAIR2",
+    "AMAIR2_EL2"
+   ],
+   "judge": "heisenbug",
+   "evidence": "AMAIR2_EL1 (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  {
+   "name": "BRBCR_EL1",
+   "aliases": [
+    "BRBCR",
+    "BRBCR_EL12",
+    "BRBCR_EL2"
+   ],
+   "judge": "heisenbug",
+   "evidence": "BRBCR_EL1 (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  {
+   "name": "BRBFCR_EL1",
+   "aliases": [
+    "BRBFCR"
+   ],
+   "judge": "heisenbug",
+   "evidence": "BRBFCR_EL1 (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  {
+   "name": "BRBIDR0_EL1",
+   "aliases": [
+    "BRBIDR0"
+   ],
+   "judge": "heisenbug",
+   "evidence": "BRBIDR0_EL1 (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  {
+   "name": "BRBINFINJ_EL1",
+   "aliases": [
+    "BRBINFINJ"
+   ],
+   "judge": "heisenbug",
+   "evidence": "BRBINFINJ_EL1 (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  {
+   "name": "BRBSRCINJ_EL1",
+   "aliases": [
+    "BRBSRCINJ"
+   ],
+   "judge": "heisenbug",
+   "evidence": "BRBSRCINJ_EL1 (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  {
+   "name": "BRBTGTINJ_EL1",
+   "aliases": [
+    "BRBTGTINJ"
+   ],
+   "judge": "heisenbug",
+   "evidence": "BRBTGTINJ_EL1 (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  {
+   "name": "BRBTS_EL1",
+   "aliases": [
+    "BRBTS"
+   ],
+   "judge": "heisenbug",
+   "evidence": "BRBTS_EL1 (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  {
+   "name": "CCSIDR_EL1",
+   "aliases": [
+    "CCSIDR",
+    "CCSIDR2_EL1",
+    "CCSIDR2"
+   ],
+   "judge": "heisenbug",
+   "evidence": "CCSIDR2_EL1 (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  {
+   "name": "CLIDR_EL1",
+   "aliases": [
+    "CLIDR"
+   ],
+   "judge": "heisenbug",
+   "evidence": "CLIDR_EL1 (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  {
+   "name": "CNTPOFF_EL2",
+   "aliases": [
+    "CNTPOFF"
+   ],
+   "judge": "heisenbug",
+   "evidence": "CNTPOFF_EL2 (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  {
+   "name": "CONTEXTIDR_EL1",
+   "aliases": [
+    "CONTEXTIDR",
+    "CONTEXTIDR_EL12",
+    "CONTEXTIDR_EL2"
+   ],
+   "judge": "heisenbug",
+   "evidence": "CONTEXTIDR_EL1 (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  {
+   "name": "CPACR_EL1",
+   "aliases": [
+    "CPACR",
+    "CPACR_EL12",
+    "CPACRALIAS_EL1"
+   ],
+   "judge": "heisenbug",
+   "evidence": "CPACRALIAS_EL1 (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  {
+   "name": "CPACRMASK_EL1",
+   "aliases": [
+    "CPACRMASK",
+    "CPACRMASK_EL12"
+   ],
+   "judge": "heisenbug",
+   "evidence": "CPACRMASK_EL1 (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  {
+   "name": "CSSELR_EL1",
+   "aliases": [
+    "CSSELR"
+   ],
+   "judge": "heisenbug",
+   "evidence": "CSSELR_EL1 (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  {
+   "name": "CTR_EL0",
+   "aliases": [
+    "cache type register"
+   ],
+   "judge": "heisenbug",
+   "evidence": "CTR_EL0 (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  {
+   "name": "DACR32_EL2",
+   "aliases": [
+    "DACR",
+    "DACR32",
+    "domain access control register"
+   ],
+   "judge": "heisenbug",
+   "evidence": "DACR32_EL2 (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  {
+   "name": "DCZID_EL0",
+   "aliases": [
+    "DCZID"
+   ],
+   "judge": "heisenbug",
+   "evidence": "DCZID_EL0 (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  {
+   "name": "ERXGSR_EL1",
+   "aliases": [
+    "ERXGSR"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ERXGSR_EL1 (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  {
+   "name": "FAR_EL1",
+   "aliases": [
+    "FAR_EL12",
+    "FAR_EL2",
+    "fault address register"
+   ],
+   "judge": "heisenbug",
+   "evidence": "FAR_EL1 (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  {
+   "name": "FPCR",
+   "aliases": [
+    "floating-point control register"
+   ],
+   "judge": "heisenbug",
+   "evidence": "FPCR (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  {
+   "name": "FPMR",
+   "aliases": [
+    "floating-point mode register"
+   ],
+   "judge": "heisenbug",
+   "evidence": "FPMR (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  {
+   "name": "FPSR",
+   "aliases": [
+    "floating-point status register"
+   ],
+   "judge": "race",
+   "evidence": "FPSR (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  {
+   "name": "GCSCRE0_EL1",
+   "aliases": [
+    "GCSCRE0"
+   ],
+   "judge": "heisenbug",
+   "evidence": "GCSCRE0_EL1 (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  {
+   "name": "GCSCR_EL1",
+   "aliases": [
+    "GCSCR",
+    "GCSCR_EL12",
+    "GCSCR_EL2"
+   ],
+   "judge": "heisenbug",
+   "evidence": "GCSCR_EL1 (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  {
+   "name": "shadow stack pointer",
+   "aliases": [
+    "SSP",
+    "GCSPR",
+    "GCSPR_EL0",
+    "GCSPR_EL1",
+    "GCSPR_EL12",
+    "GCSPR_EL2"
+   ],
+   "judge": "race",
+   "evidence": "GCSPR_EL0 (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  {
+   "name": "GMID_EL1",
+   "aliases": [
+    "GMID"
+   ],
+   "judge": "heisenbug",
+   "evidence": "GMID_EL1 (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  {
+   "name": "HAFGRTR_EL2",
+   "aliases": [
+    "HAFGRTR"
+   ],
+   "judge": "heisenbug",
+   "evidence": "HAFGRTR_EL2 (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  {
+   "name": "HCRX_EL2",
+   "aliases": [
+    "HCRX"
+   ],
+   "judge": "heisenbug",
+   "evidence": "HCRX_EL2 (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  {
+   "name": "HCR_EL2",
+   "aliases": [
+    "HCR",
+    "hypervisor configuration register"
+   ],
+   "judge": "heisenbug",
+   "evidence": "HCR_EL2 (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  {
+   "name": "HDBSSBR_EL2",
+   "aliases": [
+    "HDBSSBR"
+   ],
+   "judge": "heisenbug",
+   "evidence": "HDBSSBR_EL2 (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  {
+   "name": "HDBSSPROD_EL2",
+   "aliases": [
+    "HDBSSPROD"
+   ],
+   "judge": "heisenbug",
+   "evidence": "HDBSSPROD_EL2 (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  {
+   "name": "HDFGRTR_EL2",
+   "aliases": [
+    "HDFGRTR",
+    "HDFGRTR2_EL2"
+   ],
+   "judge": "heisenbug",
+   "evidence": "HDFGRTR2_EL2 (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  {
+   "name": "HDFGWTR_EL2",
+   "aliases": [
+    "HDFGWTR",
+    "HDFGWTR2_EL2"
+   ],
+   "judge": "heisenbug",
+   "evidence": "HDFGWTR2_EL2 (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  {
+   "name": "HFGITR_EL2",
+   "aliases": [
+    "HFGITR",
+    "HFGITR2_EL2"
+   ],
+   "judge": "heisenbug",
+   "evidence": "HFGITR2_EL2 (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  {
+   "name": "HFGRTR_EL2",
+   "aliases": [
+    "HFGRTR",
+    "HFGRTR2_EL2"
+   ],
+   "judge": "heisenbug",
+   "evidence": "HFGRTR2_EL2 (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  {
+   "name": "HFGWTR_EL2",
+   "aliases": [
+    "HFGWTR",
+    "HFGWTR2_EL2"
+   ],
+   "judge": "heisenbug",
+   "evidence": "HFGWTR2_EL2 (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  {
+   "name": "HPFAR_EL2",
+   "aliases": [
+    "HPFAR"
+   ],
+   "judge": "heisenbug",
+   "evidence": "HPFAR_EL2 (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  {
+   "name": "ICC_APR_EL1",
+   "aliases": [
+    "ICC_APR"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ICC_APR_EL1 (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  {
+   "name": "ICC_CR0_EL1",
+   "aliases": [
+    "ICC_CR0"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ICC_CR0_EL1 (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  {
+   "name": "ICC_HPPIR_EL1",
+   "aliases": [
+    "ICC_HPPIR"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ICC_HPPIR_EL1 (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  {
+   "name": "ICC_IAFFIDR_EL1",
+   "aliases": [
+    "ICC_IAFFIDR"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ICC_IAFFIDR_EL1 (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  {
+   "name": "ICC_ICSR_EL1",
+   "aliases": [
+    "ICC_ICSR"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ICC_ICSR_EL1 (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  {
+   "name": "ICC_IDR0_EL1",
+   "aliases": [
+    "ICC_IDR0"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ICC_IDR0_EL1 (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  {
+   "name": "ICC_NMIAR1_EL1",
+   "aliases": [
+    "ICC_NMIAR1"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ICC_NMIAR1_EL1 (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  {
+   "name": "ICC_PCR_EL1",
+   "aliases": [
+    "ICC_PCR"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ICC_PCR_EL1 (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  {
+   "name": "ICC_PPI_CACTIVER_EL1",
+   "aliases": [
+    "ICC_PPI_CACTIVER0_EL1",
+    "ICC_PPI_CACTIVER1_EL1"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ICC_PPI_CACTIVER0_EL1 (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  {
+   "name": "ICC_PPI_CPENDR_EL1",
+   "aliases": [
+    "ICC_PPI_CPENDR0_EL1",
+    "ICC_PPI_CPENDR1_EL1"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ICC_PPI_CPENDR0_EL1 (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  {
+   "name": "ICC_PPI_ENABLER_EL1",
+   "aliases": [
+    "ICC_PPI_ENABLER0_EL1",
+    "ICC_PPI_ENABLER1_EL1"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ICC_PPI_ENABLER0_EL1 (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  {
+   "name": "ICC_PPI_HMR_EL1",
+   "aliases": [
+    "ICC_PPI_HMR0_EL1",
+    "ICC_PPI_HMR1_EL1"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ICC_PPI_HMR0_EL1 (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  {
+   "name": "ICC_PPI_PRIORITYR_EL1",
+   "aliases": [
+    "ICC_PPI_PRIORITYR0_EL1",
+    "ICC_PPI_PRIORITYR15_EL1"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ICC_PPI_PRIORITYR0_EL1 (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  {
+   "name": "ICC_PPI_SACTIVER_EL1",
+   "aliases": [
+    "ICC_PPI_SACTIVER0_EL1",
+    "ICC_PPI_SACTIVER1_EL1"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ICC_PPI_SACTIVER0_EL1 (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  {
+   "name": "ICC_PPI_SPENDR_EL1",
+   "aliases": [
+    "ICC_PPI_SPENDR0_EL1",
+    "ICC_PPI_SPENDR1_EL1"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ICC_PPI_SPENDR0_EL1 (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  {
+   "name": "ICH_APR_EL2",
+   "aliases": [
+    "ICH_APR"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ICH_APR_EL2 (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  {
+   "name": "ICH_CONTEXTR_EL2",
+   "aliases": [
+    "ICH_CONTEXTR"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ICH_CONTEXTR_EL2 (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  {
+   "name": "ICH_HCR_EL2",
+   "aliases": [
+    "ICH_HCR"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ICH_HCR_EL2 (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  {
+   "name": "ICH_HFGITR_EL2",
+   "aliases": [
+    "ICH_HFGITR"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ICH_HFGITR_EL2 (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  {
+   "name": "ICH_HFGRTR_EL2",
+   "aliases": [
+    "ICH_HFGRTR"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ICH_HFGRTR_EL2 (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  {
+   "name": "ICH_HFGWTR_EL2",
+   "aliases": [
+    "ICH_HFGWTR"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ICH_HFGWTR_EL2 (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  {
+   "name": "ICH_MISR_EL2",
+   "aliases": [
+    "ICH_MISR"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ICH_MISR_EL2 (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  {
+   "name": "ICH_PPI_ACTIVER_EL2",
+   "aliases": [
+    "ICH_PPI_ACTIVER0_EL2",
+    "ICH_PPI_ACTIVER1_EL2"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ICH_PPI_ACTIVER0_EL2 (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  {
+   "name": "ICH_PPI_DVIR_EL2",
+   "aliases": [
+    "ICH_PPI_DVIR0_EL2",
+    "ICH_PPI_DVIR1_EL2"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ICH_PPI_DVIR0_EL2 (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  {
+   "name": "ICH_PPI_ENABLER_EL2",
+   "aliases": [
+    "ICH_PPI_ENABLER0_EL2",
+    "ICH_PPI_ENABLER1_EL2"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ICH_PPI_ENABLER0_EL2 (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  {
+   "name": "ICH_PPI_PENDR_EL2",
+   "aliases": [
+    "ICH_PPI_PENDR0_EL2",
+    "ICH_PPI_PENDR1_EL2"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ICH_PPI_PENDR0_EL2 (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  {
+   "name": "ICH_PPI_PRIORITYR_EL2",
+   "aliases": [
+    "ICH_PPI_PRIORITYR0_EL2",
+    "ICH_PPI_PRIORITYR15_EL2"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ICH_PPI_PRIORITYR0_EL2 (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  {
+   "name": "ICH_VCTLR_EL2",
+   "aliases": [
+    "ICH_VCTLR"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ICH_VCTLR_EL2 (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  {
+   "name": "ICH_VMCR_EL2",
+   "aliases": [
+    "ICH_VMCR"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ICH_VMCR_EL2 (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  {
+   "name": "ICH_VTR_EL2",
+   "aliases": [
+    "ICH_VTR"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ICH_VTR_EL2 (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  {
+   "name": "ID_AA64AFR0_EL1",
+   "aliases": [
+    "ID_AA64AFR",
+    "ID_AA64AFR1_EL1"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ID_AA64AFR0_EL1 (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  {
+   "name": "ID_AA64DFR0_EL1",
+   "aliases": [
+    "ID_AA64DFR",
+    "ID_AA64DFR1_EL1",
+    "ID_AA64DFR2_EL1"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ID_AA64DFR0_EL1 (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  {
+   "name": "ID_AA64FPFR0_EL1",
+   "aliases": [
+    "ID_AA64FPFR0"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ID_AA64FPFR0_EL1 (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  {
+   "name": "ID_AA64ISAR0_EL1",
+   "aliases": [
+    "ID_AA64ISAR",
+    "ID_AA64ISAR1_EL1",
+    "ID_AA64ISAR2_EL1",
+    "ID_AA64ISAR3_EL1"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ID_AA64ISAR0_EL1 (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  {
+   "name": "ID_AA64MMFR0_EL1",
+   "aliases": [
+    "ID_AA64MMFR",
+    "ID_AA64MMFR1_EL1",
+    "ID_AA64MMFR2_EL1",
+    "ID_AA64MMFR3_EL1",
+    "ID_AA64MMFR4_EL1"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ID_AA64MMFR0_EL1 (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  {
+   "name": "ID_AA64PFR0_EL1",
+   "aliases": [
+    "ID_AA64PFR",
+    "ID_AA64PFR1_EL1",
+    "ID_AA64PFR2_EL1"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ID_AA64PFR0_EL1 (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  {
+   "name": "ID_AA64SMFR0_EL1",
+   "aliases": [
+    "ID_AA64SMFR0"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ID_AA64SMFR0_EL1 (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  {
+   "name": "ID_AA64ZFR0_EL1",
+   "aliases": [
+    "ID_AA64ZFR0"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ID_AA64ZFR0_EL1 (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  {
+   "name": "ID_AFR0_EL1",
+   "aliases": [
+    "ID_AFR0"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ID_AFR0_EL1 (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  {
+   "name": "ID_DFR0_EL1",
+   "aliases": [
+    "ID_DFR0",
+    "ID_DFR1_EL1"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ID_DFR0_EL1 (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  {
+   "name": "ID_ISAR0_EL1",
+   "aliases": [
+    "ID_ISAR",
+    "ID_ISAR0",
+    "ID_ISAR6_EL1"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ID_ISAR0_EL1 (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  {
+   "name": "ID_MMFR0_EL1",
+   "aliases": [
+    "ID_MMFR",
+    "ID_MMFR0",
+    "ID_MMFR5_EL1"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ID_MMFR0_EL1 (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  {
+   "name": "ID_PFR0_EL1",
+   "aliases": [
+    "ID_PFR0",
+    "ID_PFR1_EL1",
+    "ID_PFR2_EL1"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ID_PFR0_EL1 (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  {
+   "name": "ISR_EL1",
+   "aliases": [
+    "interrupt status register"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ISR_EL1 (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  {
+   "name": "LORC_EL1",
+   "aliases": [
+    "LORC"
+   ],
+   "judge": "heisenbug",
+   "evidence": "LORC_EL1 (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  {
+   "name": "LOREA_EL1",
+   "aliases": [
+    "LOREA"
+   ],
+   "judge": "heisenbug",
+   "evidence": "LOREA_EL1 (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  {
+   "name": "LORID_EL1",
+   "aliases": [
+    "LORID"
+   ],
+   "judge": "heisenbug",
+   "evidence": "LORID_EL1 (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  {
+   "name": "LORN_EL1",
+   "aliases": [
+    "LORN"
+   ],
+   "judge": "heisenbug",
+   "evidence": "LORN_EL1 (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  {
+   "name": "LORSA_EL1",
+   "aliases": [
+    "LORSA"
+   ],
+   "judge": "heisenbug",
+   "evidence": "LORSA_EL1 (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  {
+   "name": "MAIR2_EL1",
+   "aliases": [
+    "MAIR2",
+    "MAIR2_EL2"
+   ],
+   "judge": "heisenbug",
+   "evidence": "MAIR2_EL1 (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  {
+   "name": "MDCCINT_EL1",
+   "aliases": [
+    "MDCCINT"
+   ],
+   "judge": "heisenbug",
+   "evidence": "MDCCINT_EL1 (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  {
+   "name": "MDCR_EL2",
+   "aliases": [
+    "MDCR"
+   ],
+   "judge": "heisenbug",
+   "evidence": "MDCR_EL2 (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  {
+   "name": "MDSCR_EL1",
+   "aliases": [
+    "MDSCR"
+   ],
+   "judge": "heisenbug",
+   "evidence": "MDSCR_EL1 (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  {
+   "name": "MDSELR_EL1",
+   "aliases": [
+    "MDSELR"
+   ],
+   "judge": "heisenbug",
+   "evidence": "MDSELR_EL1 (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  {
+   "name": "MDSTEPOP_EL1",
+   "aliases": [
+    "MDSTEPOP"
+   ],
+   "judge": "heisenbug",
+   "evidence": "MDSTEPOP_EL1 (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  {
+   "name": "MPAM1_EL1",
+   "aliases": [
+    "MPAM0_EL1",
+    "MPAM1_EL12",
+    "MPAM2_EL2"
+   ],
+   "judge": "heisenbug",
+   "evidence": "MPAM0_EL1 (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  {
+   "name": "MPAMHCR_EL2",
+   "aliases": [
+    "MPAMHCR"
+   ],
+   "judge": "heisenbug",
+   "evidence": "MPAMHCR_EL2 (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  {
+   "name": "MPAMIDR_EL1",
+   "aliases": [
+    "MPAMIDR"
+   ],
+   "judge": "heisenbug",
+   "evidence": "MPAMIDR_EL1 (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  {
+   "name": "MPAMSM_EL1",
+   "aliases": [
+    "MPAMSM"
+   ],
+   "judge": "heisenbug",
+   "evidence": "MPAMSM_EL1 (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  {
+   "name": "MPAMVPM0_EL2",
+   "aliases": [
+    "MPAMVPM",
+    "MPAMVPM7_EL2"
+   ],
+   "judge": "heisenbug",
+   "evidence": "MPAMVPM0_EL2 (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  {
+   "name": "MPAMVPMV_EL2",
+   "aliases": [
+    "MPAMVPMV"
+   ],
+   "judge": "heisenbug",
+   "evidence": "MPAMVPMV_EL2 (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  {
+   "name": "MVFR0_EL1",
+   "aliases": [
+    "MVFR",
+    "MVFR1_EL1",
+    "MVFR2_EL1"
+   ],
+   "judge": "heisenbug",
+   "evidence": "MVFR0_EL1 (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  {
+   "name": "NVHCR_EL2",
+   "aliases": [
+    "NVHCR"
+   ],
+   "judge": "heisenbug",
+   "evidence": "NVHCR_EL2 (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  {
+   "name": "OSDTRRX_EL1",
+   "aliases": [
+    "OSDTRRX"
+   ],
+   "judge": "heisenbug",
+   "evidence": "OSDTRRX_EL1 (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  {
+   "name": "OSDTRTX_EL1",
+   "aliases": [
+    "OSDTRTX"
+   ],
+   "judge": "heisenbug",
+   "evidence": "OSDTRTX_EL1 (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  {
+   "name": "OSECCR_EL1",
+   "aliases": [
+    "OSECCR"
+   ],
+   "judge": "heisenbug",
+   "evidence": "OSECCR_EL1 (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  {
+   "name": "OSLAR_EL1",
+   "aliases": [
+    "OSLAR"
+   ],
+   "judge": "heisenbug",
+   "evidence": "OSLAR_EL1 (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  {
+   "name": "PFAR_EL1",
+   "aliases": [
+    "PFAR",
+    "PFAR_EL12"
+   ],
+   "judge": "heisenbug",
+   "evidence": "PFAR_EL1 (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  {
+   "name": "PIR_EL1",
+   "aliases": [
+    "PIR_EL12",
+    "PIR_EL2"
+   ],
+   "judge": "heisenbug",
+   "evidence": "PIR_EL1 (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  {
+   "name": "PIRE0_EL1",
+   "aliases": [
+    "PIRE0",
+    "PIRE0_EL12",
+    "PIRE0_EL2"
+   ],
+   "judge": "heisenbug",
+   "evidence": "PIRE0_EL1 (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  {
+   "name": "PMBIDR_EL1",
+   "aliases": [
+    "PMBIDR"
+   ],
+   "judge": "heisenbug",
+   "evidence": "PMBIDR_EL1 (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  {
+   "name": "PMBLIMITR_EL1",
+   "aliases": [
+    "PMBLIMITR"
+   ],
+   "judge": "heisenbug",
+   "evidence": "PMBLIMITR_EL1 (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  {
+   "name": "PMBMAR_EL1",
+   "aliases": [
+    "PMBMAR"
+   ],
+   "judge": "heisenbug",
+   "evidence": "PMBMAR_EL1 (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  {
+   "name": "PMBPTR_EL1",
+   "aliases": [
+    "PMBPTR"
+   ],
+   "judge": "heisenbug",
+   "evidence": "PMBPTR_EL1 (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  {
+   "name": "PMBSR_EL1",
+   "aliases": [
+    "PMBSR"
+   ],
+   "judge": "heisenbug",
+   "evidence": "PMBSR_EL1 (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  {
+   "name": "PMCCNTSVR_EL1",
+   "aliases": [
+    "PMCCNTSVR"
+   ],
+   "judge": "heisenbug",
+   "evidence": "PMCCNTSVR_EL1 (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  {
+   "name": "PMECR_EL1",
+   "aliases": [
+    "PMECR"
+   ],
+   "judge": "heisenbug",
+   "evidence": "PMECR_EL1 (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  {
+   "name": "PMIAR_EL1",
+   "aliases": [
+    "PMIAR"
+   ],
+   "judge": "heisenbug",
+   "evidence": "PMIAR_EL1 (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  {
+   "name": "PMICFILTR_EL0",
+   "aliases": [
+    "PMICFILTR"
+   ],
+   "judge": "heisenbug",
+   "evidence": "PMICFILTR_EL0 (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  {
+   "name": "PMICNTR_EL0",
+   "aliases": [
+    "PMICNTR"
+   ],
+   "judge": "heisenbug",
+   "evidence": "PMICNTR_EL0 (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  {
+   "name": "PMICNTSVR_EL1",
+   "aliases": [
+    "PMICNTSVR"
+   ],
+   "judge": "heisenbug",
+   "evidence": "PMICNTSVR_EL1 (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  {
+   "name": "PMSCR_EL1",
+   "aliases": [
+    "PMSCR",
+    "PMSCR_EL2"
+   ],
+   "judge": "heisenbug",
+   "evidence": "PMSCR_EL1 (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  {
+   "name": "PMSDSFR_EL1",
+   "aliases": [
+    "PMSDSFR"
+   ],
+   "judge": "heisenbug",
+   "evidence": "PMSDSFR_EL1 (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  {
+   "name": "PMSELR_EL0",
+   "aliases": [
+    "PMSELR"
+   ],
+   "judge": "heisenbug",
+   "evidence": "PMSELR_EL0 (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  {
+   "name": "PMSEVFR_EL1",
+   "aliases": [
+    "PMSEVFR"
+   ],
+   "judge": "heisenbug",
+   "evidence": "PMSEVFR_EL1 (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  {
+   "name": "PMSFCR_EL1",
+   "aliases": [
+    "PMSFCR"
+   ],
+   "judge": "heisenbug",
+   "evidence": "PMSFCR_EL1 (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  {
+   "name": "PMSICR_EL1",
+   "aliases": [
+    "PMSICR"
+   ],
+   "judge": "heisenbug",
+   "evidence": "PMSICR_EL1 (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  {
+   "name": "PMSIDR_EL1",
+   "aliases": [
+    "PMSIDR"
+   ],
+   "judge": "heisenbug",
+   "evidence": "PMSIDR_EL1 (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  {
+   "name": "PMSIRR_EL1",
+   "aliases": [
+    "PMSIRR"
+   ],
+   "judge": "heisenbug",
+   "evidence": "PMSIRR_EL1 (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  {
+   "name": "PMSLATFR_EL1",
+   "aliases": [
+    "PMSLATFR"
+   ],
+   "judge": "heisenbug",
+   "evidence": "PMSLATFR_EL1 (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  {
+   "name": "PMSNEVFR_EL1",
+   "aliases": [
+    "PMSNEVFR"
+   ],
+   "judge": "heisenbug",
+   "evidence": "PMSNEVFR_EL1 (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  {
+   "name": "PMSSCR_EL1",
+   "aliases": [
+    "PMSSCR"
+   ],
+   "judge": "heisenbug",
+   "evidence": "PMSSCR_EL1 (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  {
+   "name": "PMUACR_EL1",
+   "aliases": [
+    "PMUACR"
+   ],
+   "judge": "heisenbug",
+   "evidence": "PMUACR_EL1 (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  {
+   "name": "PMZR_EL0",
+   "aliases": [
+    "PMZR"
+   ],
+   "judge": "heisenbug",
+   "evidence": "PMZR_EL0 (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  {
+   "name": "POR_EL0",
+   "aliases": [
+    "POR_EL1",
+    "POR_EL12",
+    "POR_EL2",
+    "permission overlay register"
+   ],
+   "judge": "heisenbug",
+   "evidence": "POR_EL0 (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  {
+   "name": "RCWMASK_EL1",
+   "aliases": [
+    "RCWMASK"
+   ],
+   "judge": "heisenbug",
+   "evidence": "RCWMASK_EL1 (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  {
+   "name": "RCWSMASK_EL1",
+   "aliases": [
+    "RCWSMASK"
+   ],
+   "judge": "heisenbug",
+   "evidence": "RCWSMASK_EL1 (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  {
+   "name": "S2PIR_EL2",
+   "aliases": [
+    "S2PIR"
+   ],
+   "judge": "heisenbug",
+   "evidence": "S2PIR_EL2 (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  {
+   "name": "S2POR_EL1",
+   "aliases": [
+    "S2POR"
+   ],
+   "judge": "heisenbug",
+   "evidence": "S2POR_EL1 (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  {
+   "name": "SCTLR2_EL1",
+   "aliases": [
+    "SCTLR2",
+    "SCTLR2_EL12",
+    "SCTLR2ALIAS_EL1"
+   ],
+   "judge": "heisenbug",
+   "evidence": "SCTLR2ALIAS_EL1 (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  {
+   "name": "SCTLR2MASK_EL1",
+   "aliases": [
+    "SCTLR2MASK",
+    "SCTLR2MASK_EL12"
+   ],
+   "judge": "heisenbug",
+   "evidence": "SCTLR2MASK_EL1 (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  {
+   "name": "SCTLR_EL1",
+   "aliases": [
+    "SCTLR",
+    "SCTLR_EL12",
+    "SCTLR_EL2",
+    "SCTLRALIAS_EL1",
+    "system control register"
+   ],
+   "judge": "heisenbug",
+   "evidence": "SCTLRALIAS_EL1 (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  {
+   "name": "SCTLRMASK_EL1",
+   "aliases": [
+    "SCTLRMASK",
+    "SCTLRMASK_EL12"
+   ],
+   "judge": "heisenbug",
+   "evidence": "SCTLRMASK_EL1 (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  {
+   "name": "SCXTNUM_EL1",
+   "aliases": [
+    "SCXTNUM"
+   ],
+   "judge": "heisenbug",
+   "evidence": "SCXTNUM_EL1 (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  {
+   "name": "SMCR_EL1",
+   "aliases": [
+    "SMCR",
+    "SMCR_EL12",
+    "SMCR_EL2"
+   ],
+   "judge": "heisenbug",
+   "evidence": "SMCR_EL1 (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  {
+   "name": "SMIDR_EL1",
+   "aliases": [
+    "SMIDR"
+   ],
+   "judge": "heisenbug",
+   "evidence": "SMIDR_EL1 (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  {
+   "name": "SMPRIMAP_EL2",
+   "aliases": [
+    "SMPRIMAP"
+   ],
+   "judge": "heisenbug",
+   "evidence": "SMPRIMAP_EL2 (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  {
+   "name": "SMPRI_EL1",
+   "aliases": [
+    "SMPRI"
+   ],
+   "judge": "heisenbug",
+   "evidence": "SMPRI_EL1 (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  {
+   "name": "SPMACCESSR_EL1",
+   "aliases": [
+    "SPMACCESSR",
+    "SPMACCESSR_EL12"
+   ],
+   "judge": "heisenbug",
+   "evidence": "SPMACCESSR_EL1 (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  {
+   "name": "SPMCFGR_EL1",
+   "aliases": [
+    "SPMCFGR"
+   ],
+   "judge": "heisenbug",
+   "evidence": "SPMCFGR_EL1 (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  {
+   "name": "SPMCNTENCLR_EL0",
+   "aliases": [
+    "SPMCNTENCLR"
+   ],
+   "judge": "heisenbug",
+   "evidence": "SPMCNTENCLR_EL0 (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  {
+   "name": "SPMCNTENSET_EL0",
+   "aliases": [
+    "SPMCNTENSET"
+   ],
+   "judge": "heisenbug",
+   "evidence": "SPMCNTENSET_EL0 (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  {
+   "name": "SPMCR_EL0",
+   "aliases": [
+    "SPMCR"
+   ],
+   "judge": "heisenbug",
+   "evidence": "SPMCR_EL0 (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  {
+   "name": "SPMDEVAFF_EL1",
+   "aliases": [
+    "SPMDEVAFF"
+   ],
+   "judge": "heisenbug",
+   "evidence": "SPMDEVAFF_EL1 (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  {
+   "name": "SPMDEVARCH_EL1",
+   "aliases": [
+    "SPMDEVARCH"
+   ],
+   "judge": "heisenbug",
+   "evidence": "SPMDEVARCH_EL1 (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  {
+   "name": "SPMIIDR_EL1",
+   "aliases": [
+    "SPMIIDR"
+   ],
+   "judge": "heisenbug",
+   "evidence": "SPMIIDR_EL1 (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  {
+   "name": "SPMINTENCLR_EL1",
+   "aliases": [
+    "SPMINTENCLR"
+   ],
+   "judge": "heisenbug",
+   "evidence": "SPMINTENCLR_EL1 (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  {
+   "name": "SPMINTENSET_EL1",
+   "aliases": [
+    "SPMINTENSET"
+   ],
+   "judge": "heisenbug",
+   "evidence": "SPMINTENSET_EL1 (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  {
+   "name": "SPMOVSCLR_EL0",
+   "aliases": [
+    "SPMOVSCLR"
+   ],
+   "judge": "heisenbug",
+   "evidence": "SPMOVSCLR_EL0 (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  {
+   "name": "SPMOVSSET_EL0",
+   "aliases": [
+    "SPMOVSSET"
+   ],
+   "judge": "heisenbug",
+   "evidence": "SPMOVSSET_EL0 (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  {
+   "name": "SPMSCR_EL1",
+   "aliases": [
+    "SPMSCR"
+   ],
+   "judge": "heisenbug",
+   "evidence": "SPMSCR_EL1 (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  {
+   "name": "SPMSELR_EL0",
+   "aliases": [
+    "SPMSELR"
+   ],
+   "judge": "heisenbug",
+   "evidence": "SPMSELR_EL0 (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  {
+   "name": "SPMZR_EL0",
+   "aliases": [
+    "SPMZR"
+   ],
+   "judge": "heisenbug",
+   "evidence": "SPMZR_EL0 (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  {
+   "name": "SVCR",
+   "aliases": [
+    "streaming vector control register"
+   ],
+   "judge": "heisenbug",
+   "evidence": "SVCR (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  {
+   "name": "TCR_EL1",
+   "aliases": [
+    "TCR",
+    "TCR_EL12",
+    "TCR_EL2",
+    "TCRALIAS_EL1",
+    "translation control register"
+   ],
+   "judge": "heisenbug",
+   "evidence": "TCRALIAS_EL1 (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  {
+   "name": "TCRMASK_EL1",
+   "aliases": [
+    "TCRMASK",
+    "TCRMASK_EL12"
+   ],
+   "judge": "heisenbug",
+   "evidence": "TCRMASK_EL1 (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  {
+   "name": "TCR2_EL1",
+   "aliases": [
+    "TCR2",
+    "TCR2_EL12",
+    "TCR2_EL2",
+    "TCR2ALIAS_EL1"
+   ],
+   "judge": "heisenbug",
+   "evidence": "TCR2ALIAS_EL1 (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  {
+   "name": "TCR2MASK_EL1",
+   "aliases": [
+    "TCR2MASK",
+    "TCR2MASK_EL12"
+   ],
+   "judge": "heisenbug",
+   "evidence": "TCR2MASK_EL1 (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  {
+   "name": "TPIDR_EL1",
+   "aliases": [
+    "TPIDR",
+    "thread ID register"
+   ],
+   "judge": "heisenbug",
+   "evidence": "TPIDR_EL1 (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  {
+   "name": "TRBBASER_EL1",
+   "aliases": [
+    "TRBBASER"
+   ],
+   "judge": "heisenbug",
+   "evidence": "TRBBASER_EL1 (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  {
+   "name": "TRBIDR_EL1",
+   "aliases": [
+    "TRBIDR"
+   ],
+   "judge": "heisenbug",
+   "evidence": "TRBIDR_EL1 (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  {
+   "name": "TRBLIMITR_EL1",
+   "aliases": [
+    "TRBLIMITR"
+   ],
+   "judge": "heisenbug",
+   "evidence": "TRBLIMITR_EL1 (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  {
+   "name": "TRBMAR_EL1",
+   "aliases": [
+    "TRBMAR"
+   ],
+   "judge": "heisenbug",
+   "evidence": "TRBMAR_EL1 (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  {
+   "name": "TRBMPAM_EL1",
+   "aliases": [
+    "TRBMPAM"
+   ],
+   "judge": "heisenbug",
+   "evidence": "TRBMPAM_EL1 (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  {
+   "name": "TRBPTR_EL1",
+   "aliases": [
+    "TRBPTR"
+   ],
+   "judge": "heisenbug",
+   "evidence": "TRBPTR_EL1 (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  {
+   "name": "TRBSR_EL1",
+   "aliases": [
+    "TRBSR"
+   ],
+   "judge": "heisenbug",
+   "evidence": "TRBSR_EL1 (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  {
+   "name": "TRBTRG_EL1",
+   "aliases": [
+    "TRBTRG"
+   ],
+   "judge": "heisenbug",
+   "evidence": "TRBTRG_EL1 (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  {
+   "name": "TRCITECR_EL1",
+   "aliases": [
+    "TRCITECR",
+    "TRCITECR_EL12"
+   ],
+   "judge": "heisenbug",
+   "evidence": "TRCITECR_EL1 (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  {
+   "name": "TRFCR_EL1",
+   "aliases": [
+    "TRFCR",
+    "TRFCR_EL12",
+    "TRFCR_EL2"
+   ],
+   "judge": "heisenbug",
+   "evidence": "TRFCR_EL1 (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  {
+   "name": "TTBR0_EL1",
+   "aliases": [
+    "TTBR0",
+    "TTBR",
+    "translation table base register"
+   ],
+   "judge": "heisenbug",
+   "evidence": "TTBR0_EL1 (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  {
+   "name": "TTBR1_EL1",
+   "aliases": [
+    "TTBR1"
+   ],
+   "judge": "heisenbug",
+   "evidence": "TTBR1_EL1 (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  {
+   "name": "VNCR_EL2",
+   "aliases": [
+    "VNCR"
+   ],
+   "judge": "heisenbug",
+   "evidence": "VNCR_EL2 (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  {
+   "name": "VTCR_EL2",
+   "aliases": [
+    "VTCR"
+   ],
+   "judge": "heisenbug",
+   "evidence": "VTCR_EL2 (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  {
+   "name": "ZCR_EL1",
+   "aliases": [
+    "ZCR",
+    "ZCR_EL12",
+    "ZCR_EL2"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ZCR_EL1 (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  {
+   "name": "cycle counter",
+   "aliases": [
+    "CYCLEH",
+    "cycle CSR"
+   ],
+   "judge": "race",
+   "evidence": "CYCLEH (src/linux/arch/riscv/include/asm/csr.h (registry lines))"
+  },
+  {
+   "name": "hcounteren",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "HCOUNTEREN (src/linux/arch/riscv/include/asm/csr.h (registry lines))"
+  },
+  {
+   "name": "hedeleg",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "HEDELEG (src/linux/arch/riscv/include/asm/csr.h (registry lines))"
+  },
+  {
+   "name": "henvcfg",
+   "aliases": [
+    "henvcfgh"
+   ],
+   "judge": "heisenbug",
+   "evidence": "HENVCFG (src/linux/arch/riscv/include/asm/csr.h (registry lines))"
+  },
+  {
+   "name": "hgatp",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "HGATP (src/linux/arch/riscv/include/asm/csr.h (registry lines))"
+  },
+  {
+   "name": "hgeie",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "HGEIE (src/linux/arch/riscv/include/asm/csr.h (registry lines))"
+  },
+  {
+   "name": "hgeip",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "HGEIP (src/linux/arch/riscv/include/asm/csr.h (registry lines))"
+  },
+  {
+   "name": "hideleg",
+   "aliases": [
+    "hidelegh"
+   ],
+   "judge": "heisenbug",
+   "evidence": "HIDELEG (src/linux/arch/riscv/include/asm/csr.h (registry lines))"
+  },
+  {
+   "name": "hie",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "HIE (src/linux/arch/riscv/include/asm/csr.h (registry lines))"
+  },
+  {
+   "name": "hip",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "HIP (src/linux/arch/riscv/include/asm/csr.h (registry lines))"
+  },
+  {
+   "name": "hpmcounter",
+   "aliases": [
+    "hpmcounter3",
+    "hpmcounter31",
+    "hpmcounterh"
+   ],
+   "judge": "heisenbug",
+   "evidence": "HPMCOUNTER3 (src/linux/arch/riscv/include/asm/csr.h (registry lines))"
+  },
+  {
+   "name": "hstateen0",
+   "aliases": [
+    "hstateen",
+    "hstateen0h"
+   ],
+   "judge": "heisenbug",
+   "evidence": "HSTATEEN0 (src/linux/arch/riscv/include/asm/csr.h (registry lines))"
+  },
+  {
+   "name": "hstatus",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "HSTATUS (src/linux/arch/riscv/include/asm/csr.h (registry lines))"
+  },
+  {
+   "name": "htimedelta",
+   "aliases": [
+    "htimedeltah"
+   ],
+   "judge": "heisenbug",
+   "evidence": "HTIMEDELTA (src/linux/arch/riscv/include/asm/csr.h (registry lines))"
+  },
+  {
+   "name": "htinst",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "HTINST (src/linux/arch/riscv/include/asm/csr.h (registry lines))"
+  },
+  {
+   "name": "htval",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "HTVAL (src/linux/arch/riscv/include/asm/csr.h (registry lines))"
+  },
+  {
+   "name": "hvictl",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "HVICTL (src/linux/arch/riscv/include/asm/csr.h (registry lines))"
+  },
+  {
+   "name": "hvien",
+   "aliases": [
+    "hvienh"
+   ],
+   "judge": "heisenbug",
+   "evidence": "HVIEN (src/linux/arch/riscv/include/asm/csr.h (registry lines))"
+  },
+  {
+   "name": "hvip",
+   "aliases": [
+    "hviph"
+   ],
+   "judge": "heisenbug",
+   "evidence": "HVIP (src/linux/arch/riscv/include/asm/csr.h (registry lines))"
+  },
+  {
+   "name": "hviprio1",
+   "aliases": [
+    "hviprio",
+    "hviprio2",
+    "hviprio1h",
+    "hviprio2h"
+   ],
+   "judge": "heisenbug",
+   "evidence": "HVIPRIO1 (src/linux/arch/riscv/include/asm/csr.h (registry lines))"
+  },
+  {
+   "name": "instret",
+   "aliases": [
+    "instreth",
+    "instructions-retired counter"
+   ],
+   "judge": "heisenbug",
+   "evidence": "INSTRET (src/linux/arch/riscv/include/asm/csr.h (registry lines))"
+  },
+  {
+   "name": "marchid",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MARCHID (src/linux/arch/riscv/include/asm/csr.h (registry lines))"
+  },
+  {
+   "name": "mcause",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "MCAUSE (src/linux/arch/riscv/include/asm/csr.h (registry lines))"
+  },
+  {
+   "name": "menvcfg",
+   "aliases": [
+    "menvcfgh"
+   ],
+   "judge": "heisenbug",
+   "evidence": "MENVCFG (src/linux/arch/riscv/include/asm/csr.h (registry lines))"
+  },
+  {
+   "name": "mepc",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "MEPC (src/linux/arch/riscv/include/asm/csr.h (registry lines))"
+  },
+  {
+   "name": "mhartid",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "MHARTID (src/linux/arch/riscv/include/asm/csr.h (registry lines))"
+  },
+  {
+   "name": "mideleg",
+   "aliases": [
+    "midelegh"
+   ],
+   "judge": "heisenbug",
+   "evidence": "MIDELEG (src/linux/arch/riscv/include/asm/csr.h (registry lines))"
+  },
+  {
+   "name": "mie",
+   "aliases": [
+    "mieh"
+   ],
+   "judge": "heisenbug",
+   "evidence": "MIE (src/linux/arch/riscv/include/asm/csr.h (registry lines))"
+  },
+  {
+   "name": "mimpid",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MIMPID (src/linux/arch/riscv/include/asm/csr.h (registry lines))"
+  },
+  {
+   "name": "mip",
+   "aliases": [
+    "miph"
+   ],
+   "judge": "heisenbug",
+   "evidence": "MIP (src/linux/arch/riscv/include/asm/csr.h (registry lines))"
+  },
+  {
+   "name": "mireg",
+   "aliases": [
+    "mireg2",
+    "mireg6"
+   ],
+   "judge": "heisenbug",
+   "evidence": "MIREG (src/linux/arch/riscv/include/asm/csr.h (registry lines))"
+  },
+  {
+   "name": "misa",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MISA (src/linux/arch/riscv/include/asm/csr.h (registry lines))"
+  },
+  {
+   "name": "miselect",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MISELECT (src/linux/arch/riscv/include/asm/csr.h (registry lines))"
+  },
+  {
+   "name": "mscratch",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "MSCRATCH (src/linux/arch/riscv/include/asm/csr.h (registry lines))"
+  },
+  {
+   "name": "mseccfg",
+   "aliases": [
+    "mseccfgh"
+   ],
+   "judge": "heisenbug",
+   "evidence": "MSECCFG (src/linux/arch/riscv/include/asm/csr.h (registry lines))"
+  },
+  {
+   "name": "mstatus",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "MSTATUS (src/linux/arch/riscv/include/asm/csr.h (registry lines))"
+  },
+  {
+   "name": "mtopei",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MTOPEI (src/linux/arch/riscv/include/asm/csr.h (registry lines))"
+  },
+  {
+   "name": "mtopi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MTOPI (src/linux/arch/riscv/include/asm/csr.h (registry lines))"
+  },
+  {
+   "name": "mtval",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MTVAL (src/linux/arch/riscv/include/asm/csr.h (registry lines))"
+  },
+  {
+   "name": "mtvec",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "MTVEC (src/linux/arch/riscv/include/asm/csr.h (registry lines))"
+  },
+  {
+   "name": "mvendorid",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MVENDORID (src/linux/arch/riscv/include/asm/csr.h (registry lines))"
+  },
+  {
+   "name": "mvien",
+   "aliases": [
+    "mvienh"
+   ],
+   "judge": "heisenbug",
+   "evidence": "MVIEN (src/linux/arch/riscv/include/asm/csr.h (registry lines))"
+  },
+  {
+   "name": "mvip",
+   "aliases": [
+    "mviph"
+   ],
+   "judge": "heisenbug",
+   "evidence": "MVIP (src/linux/arch/riscv/include/asm/csr.h (registry lines))"
+  },
+  {
+   "name": "pmpaddr",
+   "aliases": [
+    "pmpaddr0"
+   ],
+   "judge": "heisenbug",
+   "evidence": "PMPADDR0 (src/linux/arch/riscv/include/asm/csr.h (registry lines))"
+  },
+  {
+   "name": "pmpcfg",
+   "aliases": [
+    "pmpcfg0"
+   ],
+   "judge": "heisenbug",
+   "evidence": "PMPCFG0 (src/linux/arch/riscv/include/asm/csr.h (registry lines))"
+  },
+  {
+   "name": "satp",
+   "aliases": [
+    "supervisor address translation and protection"
+   ],
+   "judge": "race",
+   "evidence": "SATP (src/linux/arch/riscv/include/asm/csr.h (registry lines))"
+  },
+  {
+   "name": "scause",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SCAUSE (src/linux/arch/riscv/include/asm/csr.h (registry lines))"
+  },
+  {
+   "name": "scounteren",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SCOUNTEREN (src/linux/arch/riscv/include/asm/csr.h (registry lines))"
+  },
+  {
+   "name": "scountinhibit",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SCOUNTINHIBIT (src/linux/arch/riscv/include/asm/csr.h (registry lines))"
+  },
+  {
+   "name": "scountovf",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SCOUNTOVF (src/linux/arch/riscv/include/asm/csr.h (registry lines))"
+  },
+  {
+   "name": "seed CSR",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SEED (src/linux/arch/riscv/include/asm/csr.h (registry lines))"
+  },
+  {
+   "name": "senvcfg",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SENVCFG (src/linux/arch/riscv/include/asm/csr.h (registry lines))"
+  },
+  {
+   "name": "sepc",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SEPC (src/linux/arch/riscv/include/asm/csr.h (registry lines))"
+  },
+  {
+   "name": "sie",
+   "aliases": [
+    "sieh"
+   ],
+   "judge": "heisenbug",
+   "evidence": "SIE (src/linux/arch/riscv/include/asm/csr.h (registry lines))"
+  },
+  {
+   "name": "sip",
+   "aliases": [
+    "siph"
+   ],
+   "judge": "heisenbug",
+   "evidence": "SIP (src/linux/arch/riscv/include/asm/csr.h (registry lines))"
+  },
+  {
+   "name": "sireg",
+   "aliases": [
+    "sireg2",
+    "sireg6"
+   ],
+   "judge": "heisenbug",
+   "evidence": "SIREG (src/linux/arch/riscv/include/asm/csr.h (registry lines))"
+  },
+  {
+   "name": "siselect",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SISELECT (src/linux/arch/riscv/include/asm/csr.h (registry lines))"
+  },
+  {
+   "name": "srmcfg",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SRMCFG (src/linux/arch/riscv/include/asm/csr.h (registry lines))"
+  },
+  {
+   "name": "sscratch",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SSCRATCH (src/linux/arch/riscv/include/asm/csr.h (registry lines))"
+  },
+  {
+   "name": "sstateen0",
+   "aliases": [
+    "sstateen"
+   ],
+   "judge": "heisenbug",
+   "evidence": "SSTATEEN0 (src/linux/arch/riscv/include/asm/csr.h (registry lines))"
+  },
+  {
+   "name": "sstatus",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SSTATUS (src/linux/arch/riscv/include/asm/csr.h (registry lines))"
+  },
+  {
+   "name": "stimecmp",
+   "aliases": [
+    "stimecmph"
+   ],
+   "judge": "heisenbug",
+   "evidence": "STIMECMP (src/linux/arch/riscv/include/asm/csr.h (registry lines))"
+  },
+  {
+   "name": "stopei",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "STOPEI (src/linux/arch/riscv/include/asm/csr.h (registry lines))"
+  },
+  {
+   "name": "stopi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "STOPI (src/linux/arch/riscv/include/asm/csr.h (registry lines))"
+  },
+  {
+   "name": "stval",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "STVAL (src/linux/arch/riscv/include/asm/csr.h (registry lines))"
+  },
+  {
+   "name": "stvec",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "STVEC (src/linux/arch/riscv/include/asm/csr.h (registry lines))"
+  },
+  {
+   "name": "time CSR",
+   "aliases": [
+    "timeh"
+   ],
+   "judge": "heisenbug",
+   "evidence": "TIMEH (src/linux/arch/riscv/include/asm/csr.h (registry lines))"
+  },
+  {
+   "name": "vcsr",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "VCSR (src/linux/arch/riscv/include/asm/csr.h (registry lines))"
+  },
+  {
+   "name": "vector length register",
+   "aliases": [
+    "vl register"
+   ],
+   "judge": "race",
+   "evidence": "VL (src/linux/arch/riscv/include/asm/csr.h (registry lines))"
+  },
+  {
+   "name": "vlenb",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "VLENB (src/linux/arch/riscv/include/asm/csr.h (registry lines))"
+  },
+  {
+   "name": "vsatp",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "VSATP (src/linux/arch/riscv/include/asm/csr.h (registry lines))"
+  },
+  {
+   "name": "vscause",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "VSCAUSE (src/linux/arch/riscv/include/asm/csr.h (registry lines))"
+  },
+  {
+   "name": "vsepc",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "VSEPC (src/linux/arch/riscv/include/asm/csr.h (registry lines))"
+  },
+  {
+   "name": "vsie",
+   "aliases": [
+    "vsieh"
+   ],
+   "judge": "heisenbug",
+   "evidence": "VSIE (src/linux/arch/riscv/include/asm/csr.h (registry lines))"
+  },
+  {
+   "name": "vsip",
+   "aliases": [
+    "vsiph"
+   ],
+   "judge": "heisenbug",
+   "evidence": "VSIP (src/linux/arch/riscv/include/asm/csr.h (registry lines))"
+  },
+  {
+   "name": "vsireg",
+   "aliases": [
+    "vsireg2",
+    "vsireg6"
+   ],
+   "judge": "heisenbug",
+   "evidence": "VSIREG (src/linux/arch/riscv/include/asm/csr.h (registry lines))"
+  },
+  {
+   "name": "vsiselect",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "VSISELECT (src/linux/arch/riscv/include/asm/csr.h (registry lines))"
+  },
+  {
+   "name": "vsscratch",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "VSSCRATCH (src/linux/arch/riscv/include/asm/csr.h (registry lines))"
+  },
+  {
+   "name": "vsstatus",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "VSSTATUS (src/linux/arch/riscv/include/asm/csr.h (registry lines))"
+  },
+  {
+   "name": "vstart",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "VSTART (src/linux/arch/riscv/include/asm/csr.h (registry lines))"
+  },
+  {
+   "name": "vstimecmp",
+   "aliases": [
+    "vstimecmph"
+   ],
+   "judge": "heisenbug",
+   "evidence": "VSTIMECMP (src/linux/arch/riscv/include/asm/csr.h (registry lines))"
+  },
+  {
+   "name": "vstopei",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "VSTOPEI (src/linux/arch/riscv/include/asm/csr.h (registry lines))"
+  },
+  {
+   "name": "vstopi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "VSTOPI (src/linux/arch/riscv/include/asm/csr.h (registry lines))"
+  },
+  {
+   "name": "vstval",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "VSTVAL (src/linux/arch/riscv/include/asm/csr.h (registry lines))"
+  },
+  {
+   "name": "vstvec",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "VSTVEC (src/linux/arch/riscv/include/asm/csr.h (registry lines))"
+  },
+  {
+   "name": "vtype",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "VTYPE (src/linux/arch/riscv/include/asm/csr.h (registry lines))"
+  },
+  {
+   "name": "vxrm",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "VXRM (src/linux/arch/riscv/include/asm/csr.h (registry lines))"
+  },
+  {
+   "name": "vxsat",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "VXSAT (src/linux/arch/riscv/include/asm/csr.h (registry lines))"
+  }
+ ],
+ "womm_candidates": [
+  "CR3",
+  "zero register",
+  "link register"
+ ],
+ "bitflip_candidates": [
+  "HI/LO register",
+  "test register",
+  "mscratch"
+ ]
+}

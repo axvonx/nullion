@@ -1,0 +1,47 @@
+{
+ "wikilist": [
+  "List of Microsoft codenames",
+  "List of Apple codenames",
+  "List of computer technology code names"
+ ],
+ "listings": [
+  {
+   "repo": "LineageOS/lineage_wiki",
+   "path": "_data/devices",
+   "type": "file",
+   "exclude": "_variant\\d+$|^\\d+(-\\d+)?$"
+  }
+ ],
+ "context": [
+  "codename",
+  "code name",
+  "codenamed",
+  "code-named",
+  "development name"
+ ],
+ "covers": {
+  "operating systems and their updates": [
+   "List of Microsoft codenames",
+   "List of Apple codenames",
+   "List of computer technology code names"
+  ],
+  "game consoles and handhelds": [
+   "List of computer technology code names",
+   "List of Microsoft codenames"
+  ],
+  "console add-ons and peripherals": [
+   "List of computer technology code names",
+   "List of Microsoft codenames"
+  ],
+  "computers, phones and other devices": [
+   "LineageOS/lineage_wiki/_data/devices",
+   "List of Apple codenames",
+   "List of computer technology code names"
+  ],
+  "other software products": [
+   "List of Microsoft codenames",
+   "List of Apple codenames",
+   "List of computer technology code names"
+  ]
+ }
+}

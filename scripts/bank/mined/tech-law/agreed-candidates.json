@@ -1,0 +1,1251 @@
+{
+ "tech-law": [
+  {
+   "name": "GDPR",
+   "aliases": [
+    "General Data Protection Regulation",
+    "EU General Data Protection Regulation"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "DMCA",
+   "aliases": [
+    "Digital Millennium Copyright Act"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "COPPA",
+   "aliases": [
+    "Children's Online Privacy Protection Act"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "SOPA",
+   "aliases": [
+    "Stop Online Piracy Act"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Patriot Act",
+   "aliases": [
+    "USA PATRIOT Act"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "HIPAA",
+   "aliases": [
+    "Health Insurance Portability and Accountability Act"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "CFAA",
+   "aliases": [
+    "Computer Fraud and Abuse Act",
+    "Federal Computer Crime Act"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Section 230",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "CCPA",
+   "aliases": [
+    "California Consumer Privacy Act"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "PIPA",
+   "aliases": [
+    "PROTECT IP Act"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "AI Act",
+   "aliases": [
+    "Artificial Intelligence Act",
+    "EU AI Act"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Digital Markets Act",
+   "aliases": [
+    "DMA"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Digital Services Act",
+   "aliases": [
+    "DSA"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "CAN-SPAM Act",
+   "aliases": [
+    "CAN-SPAM",
+    "CAN-SPAM Act of 2003"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Computer Misuse Act",
+   "aliases": [
+    "Computer Misuse Act 1990"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "ECPA",
+   "aliases": [
+    "Electronic Communications Privacy Act"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "CISPA",
+   "aliases": [
+    "Cyber Intelligence Sharing and Protection Act"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "CLOUD Act",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Data Protection Act",
+   "aliases": [
+    "Data Protection Act 1998",
+    "Data Protection Act 2018",
+    "DPA 2018"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Online Safety Act",
+   "aliases": [
+    "Online Safety Act 2023",
+    "Online Safety Act 2021"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Kids Online Safety Act",
+   "aliases": [
+    "KOSA"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "FERPA",
+   "aliases": [
+    "Family Educational Rights and Privacy Act"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Gramm-Leach-Bliley Act",
+   "aliases": [
+    "GLBA",
+    "Gramm–Leach–Bliley Act"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "eIDAS",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "NIS2",
+   "aliases": [
+    "NIS2 Directive",
+    "NIS 2 Directive"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "BIPA",
+   "aliases": [
+    "Biometric Information Privacy Act"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "CALEA",
+   "aliases": [
+    "Communications Assistance for Law Enforcement Act"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Stored Communications Act",
+   "aliases": [
+    "SCA"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Communications Decency Act",
+   "aliases": [
+    "CDA"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Child Online Protection Act",
+   "aliases": [
+    "COPA"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Children's Internet Protection Act",
+   "aliases": [
+    "CIPA"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Anticybersquatting Consumer Protection Act",
+   "aliases": [
+    "ACPA"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Bill C-30",
+   "aliases": [
+    "Protecting Children from Internet Predators Act"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CalOPPA",
+   "aliases": [
+    "California Online Privacy Protection Act"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "California Senate Bill 1386",
+   "aliases": [
+    "SB 1386",
+    "California SB 1386"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "COICA",
+   "aliases": [
+    "Combating Online Infringement and Counterfeits Act"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Computer Security Act of 1987",
+   "aliases": [
+    "Computer Security Act"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Cyber Resilience Act",
+   "aliases": [
+    "CRA"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Cybersecurity Act",
+   "aliases": [
+    "EU Cybersecurity Act"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Cybercrime Prevention Act of 2012",
+   "aliases": [
+    "Cybercrime Prevention Act"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Cybercrimes Act",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DADVSI",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Data Protection and Digital Information Bill",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Data Retention and Investigatory Powers Act",
+   "aliases": [
+    "DRIPA",
+    "Data Retention and Investigatory Powers Act 2014"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Deleting Online Predators Act",
+   "aliases": [
+    "DOPA"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Digital Economy Act",
+   "aliases": [
+    "Digital Economy Act 2010"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Draft Communications Data Bill",
+   "aliases": [
+    "Communications Data Bill",
+    "Snoopers' Charter"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "E-Government Act",
+   "aliases": [
+    "E-Government Act of 2002"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Electronic Commerce Protection Act",
+   "aliases": [
+    "CASL"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ESIGN Act",
+   "aliases": [
+    "ESIGN",
+    "Electronic Signatures in Global and National Commerce Act"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Email Privacy Act",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FISMA",
+   "aliases": [
+    "Federal Information Security Management Act",
+    "Federal Information Security Modernization Act"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Geolocation Privacy and Surveillance Act",
+   "aliases": [
+    "GPS Act"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "HADOPI law",
+   "aliases": [
+    "HADOPI"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "High Performance Computing Act",
+   "aliases": [
+    "High Performance Computing Act of 1991",
+    "Gore Bill"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Information Technology Act",
+   "aliases": [
+    "IT Act",
+    "IT Act 2000",
+    "Information Technology Act, 2000"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Information Technology Rules, 2021",
+   "aliases": [
+    "IT Rules 2021",
+    "Information Technology Rules"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Internet Freedom and Nondiscrimination Act",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Internet Radio Equality Act",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Intimate Privacy Protection Act",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Investigatory Powers Act",
+   "aliases": [
+    "Investigatory Powers Act 2016"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Kids Off Social Media Act",
+   "aliases": [
+    "KOSMA"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Ley Sinde",
+   "aliases": [
+    "Sinde Law"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Section 117 of the Copyright Act",
+   "aliases": [
+    "17 U.S.C. 117",
+    "Section 117"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Louisiana Software License Enforcement Act",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "National Information Infrastructure Protection Act",
+   "aliases": [
+    "NIIPA"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "National Quantum Initiative Act",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "NET Act",
+   "aliases": [
+    "No Electronic Theft Act"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "OCILLA",
+   "aliases": [
+    "Online Copyright Infringement Liability Limitation Act"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "OPEN Act",
+   "aliases": [
+    "Online Protection and Enforcement of Digital Trade Act"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Online Safety Amendment (Social Media Minimum Age) Act",
+   "aliases": [
+    "Social Media Minimum Age Act",
+    "Online Safety Amendment (Social Media Minimum Age) Act 2024"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Personal Data Protection Bill",
+   "aliases": [
+    "Personal Data Protection Bill, 2019"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Police and Justice Act 2006",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Protecting Children from Internet Pornographers Act",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Protecting Kids From Social Media Act",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Protection of Freedoms Act",
+   "aliases": [
+    "Protection of Freedoms Act 2012"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "RIPA",
+   "aliases": [
+    "Regulation of Investigatory Powers Act",
+    "Regulation of Investigatory Powers Act 2000"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Russian Internet Restriction Bill",
+   "aliases": [
+    "Russian Internet blacklist law"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SAFE For Kids Act",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SCOPE Act",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Social Media (Age-Restricted Users) Bill",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Cyber Defamation Law",
+   "aliases": [
+    "South Korean cyber defamation law"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Spam Act 2003",
+   "aliases": [
+    "Spam Act"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "UCITA",
+   "aliases": [
+    "Uniform Computer Information Transactions Act"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "UETA",
+   "aliases": [
+    "Uniform Electronic Transactions Act"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Unlocking Consumer Choice and Wireless Competition Act",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Utah Social Media Regulation Act",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CPRA",
+   "aliases": [
+    "California Privacy Rights Act"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Shine the Light law",
+   "aliases": [
+    "California Shine the Light law"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Delete Act",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LGPD",
+   "aliases": [
+    "General Personal Data Protection Law",
+    "Lei Geral de Proteção de Dados"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Internet Governance Policy Act",
+   "aliases": [
+    "An act to affirm the policy of the United States regarding Internet governance"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CLASSICS Act",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Cybersecurity Information Sharing Act",
+   "aliases": [
+    "CISA"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Digital Media Consumers' Rights Act",
+   "aliases": [
+    "DMCRA"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "EARN IT Act",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "FOSTA-SESTA",
+   "aliases": [
+    "FOSTA",
+    "SESTA"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Internet Safety Act",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Music Modernization Act",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Parental Rights in Social Media Act",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Personal Data Privacy and Security Act",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Protecting Americans from Foreign Adversary Controlled Applications Act",
+   "aliases": [
+    "PAFACA",
+    "TikTok ban",
+    "Public Law 118-50"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "RESTRICT Act",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ROSCA",
+   "aliases": [
+    "Restore Online Shoppers' Confidence Act"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Social Media Parental Notification Act",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TAKE IT DOWN Act",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Texas SB 2420",
+   "aliases": [
+    "Texas App Store Accountability Act"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Unlocking Technology Act",
+   "aliases": [
+    "The Unlocking Technology Act of 2013"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Virginia Senate Bill 854",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Walker Montgomery Protecting Children Online Act",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "American Data Privacy and Protection Act",
+   "aliases": [
+    "ADPPA"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Benjamin Franklin True Patriot Act",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Cable Communications Policy Act",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CIPSEA",
+   "aliases": [
+    "Confidential Information Protection and Statistical Efficiency Act"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Daniel Anderl Judicial Security and Privacy Act",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Driver's Privacy Protection Act",
+   "aliases": [
+    "DPPA"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Electronic Surveillance Modernization Act",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Omnibus Crime Control and Safe Streets Act",
+   "aliases": [
+    "Wiretap Act"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Privacy Act of 1974",
+   "aliases": [
+    "Privacy Act"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Privacy Protection Act of 1980",
+   "aliases": [
+    "Privacy Protection Act"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Right to Financial Privacy Act",
+   "aliases": [
+    "RFPA"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Telephone Consumer Protection Act",
+   "aliases": [
+    "TCPA"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Telephone Records and Privacy Protection Act",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Video Privacy Protection Act",
+   "aliases": [
+    "VPPA"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Data Act",
+   "aliases": [
+    "EU Data Act"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Data Governance Act",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Digital Fairness Act",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DORA",
+   "aliases": [
+    "Digital Operational Resilience Act"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "European Chips Act",
+   "aliases": [
+    "Chips Act",
+    "EU Chips Act"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "European Health Data Space",
+   "aliases": [
+    "EHDS"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "EU roaming regulation",
+   "aliases": [
+    "Roaming Regulation",
+    "EU roaming regulations",
+    "European Union roaming regulations"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Interoperable Europe Act",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MiCA",
+   "aliases": [
+    "Markets in Crypto-Assets"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Net Neutrality Regulation",
+   "aliases": [
+    "Open Internet Regulation"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Chat Control",
+   "aliases": [
+    "Regulation to Prevent and Combat Child Sexual Abuse",
+    "CSAR"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Political Advertising Regulation",
+   "aliases": [
+    "Transparency and Targeting of Political Advertising Regulation"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "EU Kids Act",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Bundesdatenschutzgesetz",
+   "aliases": [
+    "BDSG",
+    "Federal Data Protection Act"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Datalagen",
+   "aliases": [
+    "Swedish Data Act",
+    "Data Act (Sweden)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Data Protection (Jersey) Law",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Data Protection Directive",
+   "aliases": [
+    "Directive 95/46/EC"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Data Retention Directive",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Database Directive",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ePrivacy Directive",
+   "aliases": [
+    "Cookie Directive",
+    "Cookie Law"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "E-Commerce Directive",
+   "aliases": [
+    "Electronic Commerce Directive"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "LOPD",
+   "aliases": [
+    "Ley Orgánica de Protección de Datos de Carácter Personal"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LOPDGDD",
+   "aliases": [
+    "Organic Law on Protection of Personal Data and Guarantee of Digital Rights"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Audiovisual Media Services Directive",
+   "aliases": [
+    "AVMSD"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Software Directive",
+   "aliases": [
+    "Computer Programs Directive"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Conditional Access Directive",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "InfoSoc Directive",
+   "aliases": [
+    "Copyright and Information Society Directive",
+    "Information Society Directive"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Product Liability Directive",
+   "aliases": [
+    "Directive (EU) 2024/2853"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Copyright Directive",
+   "aliases": [
+    "Directive on Copyright in the Digital Single Market",
+    "DSM Directive",
+    "Copyright in the Digital Single Market Directive"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Open Data Directive",
+   "aliases": [
+    "Directive on the re-use of public sector information",
+    "PSI Directive",
+    "Public Sector Information Directive"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "E-Money Directive",
+   "aliases": [
+    "Electronic Money Directive"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "European Electronic Communications Code",
+   "aliases": [
+    "Electronic Communications Code Directive",
+    "EECC"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Electronic Signatures Directive",
+   "aliases": [
+    "Directive 1999/93/EC"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "European Accessibility Act",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Framework Directive",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PSD2",
+   "aliases": [
+    "Payment Services Directive"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Radio Equipment Directive",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Universal Service Directive",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Web Accessibility Directive",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FCRA",
+   "aliases": [
+    "Fair Credit Reporting Act"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Medical Computer Crime Act",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Economic Espionage Act",
+   "aliases": [
+    "Economic and Protection of Proprietary Information Act"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Ley de Firma Digital",
+   "aliases": [
+    "Ley 25.506",
+    "Argentine Digital Signature Law"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Signature Act",
+   "aliases": [
+    "Signature Law",
+    "Signaturgesetz",
+    "German Signature Law",
+    "Austrian Signature Law"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Electronic Signature Act",
+   "aliases": [
+    "Electronic Signature Law",
+    "Act on Electronic Signatures",
+    "Lov om elektroniske signaturer"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Digital Signature Act",
+   "aliases": [
+    "Digital Signature Law",
+    "Law on Electronic Digital Signature",
+    "Digital Signatures Act"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Digital Signature Regulations",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Laki vahvasta sähköisestä tunnistamisesta ja sähköisistä allekirjoituksista",
+   "aliases": [
+    "Finnish Strong Electronic Identification Act"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Electronic Commerce Act",
+   "aliases": [
+    "Loi du 14 août 2000 relative au commerce électronique",
+    "Irish Electronic Commerce Act",
+    "Maltese Electronic Commerce Act"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Codice dell'Amministrazione Digitale",
+   "aliases": [
+    "Digital Administration Code"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Electronic Documents Law",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Electronic Business and Electronic Signature Act",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Ley 6/2020",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Qualified Electronic Signatures Act",
+   "aliases": [
+    "SFS 2000:832"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Electronic Transactions Act",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Ley para el Reconocimiento de las Comunicaciones y Firmas Electrónicas",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Law on Electronic Information and Transactions",
+   "aliases": [
+    "UU ITE",
+    "Law No. 11/2008"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Ley de Firmas y Certificados Digitales",
+   "aliases": [
+    "Ley 27269"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Electronic Communications and Transactions Act",
+   "aliases": [
+    "ECTA"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ZertES",
+   "aliases": [
+    "Federal Law on Certification Services Concerning the Electronic Signature"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Law on Electronic Trust Services",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Electronic Communications Act",
+   "aliases": [
+    "Electronic Communications Act 2000"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Electronic Signatures Regulations 2002",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "NIS Directive",
+   "aliases": [
+    "Network and Information Security Directive"
+   ],
+   "judge": "race"
+  }
+ ]
+}

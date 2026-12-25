@@ -1,0 +1,182 @@
+{
+ "product-codename": [
+  {
+   "name": "Wildfire",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wildfire – Sun parallel UltraSPARC (Wikipedia page: List of computer technology code names (list entries))"
+  },
+  {
+   "name": "Wiley",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wiley – Sun StorEdge S1 (Wikipedia page: List of computer technology code names (list entries))"
+  },
+  {
+   "name": "Winchester",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Winchester – first floating-head disk drive, IBM, 1973 (Wikipedia page: List of computer technology code names (list entries))"
+  },
+  {
+   "name": "Wolfpack",
+   "aliases": [
+    "Wolfack"
+   ],
+   "judge": "race",
+   "evidence": "Wolfack – Windows NT\"Cluster Server\" (Wikipedia page: List of computer technology code names (list entries))"
+  },
+  {
+   "name": "Wombat",
+   "aliases": [
+    "Wombat 33"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Wombat – Arch Linux 0.7-beta1 (Wikipedia page: List of computer technology code names (list entries))"
+  },
+  {
+   "name": "Wyoming",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wyoming – Sun full 64-bit version of Solaris (Wikipedia page: List of computer technology code names (list entries))"
+  },
+  {
+   "name": "Wyvern",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wyvern – Microsoft Windows CE 2.11, Palm-sized PC 1.2 (Wikipedia page: List of computer technology code names (list entries))"
+  },
+  {
+   "name": "Xena",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Xena – Sun 21\" monitor (Wikipedia page: List of computer technology code names (list entries))"
+  },
+  {
+   "name": "Xenon",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Xenon – Microsoft Xbox 360 (successor to Microsoft Xbox) (Wikipedia page: List of computer technology code names (list entries))"
+  },
+  {
+   "name": "XO",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "XO – Macintosh Classic (Wikipedia page: List of computer technology code names (list entries))"
+  },
+  {
+   "name": "Yaeger",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Yaeger – Macintosh PowerBook Duo 280c (Wikipedia page: List of computer technology code names (list entries))"
+  },
+  {
+   "name": "Yamazaki",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Yamazaki – Windows Embedded CE 6.0 (Wikipedia page: List of computer technology code names (list entries))"
+  },
+  {
+   "name": "Yellow Box",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Yellow Box – Apple Rhapsody development platform (Wikipedia page: List of computer technology code names (list entries))"
+  },
+  {
+   "name": "Yoda",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Yoda – Apple IIc (Wikipedia page: List of computer technology code names (list entries))"
+  },
+  {
+   "name": "Yosemite",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Yosemite – Power Mac G3 (Wikipedia page: List of computer technology code names (list entries))"
+  },
+  {
+   "name": "Yukon",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Yukon – Microsoft SQL Server 2005 (Wikipedia page: List of computer technology code names (list entries))"
+  },
+  {
+   "name": "Zebra",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Zebra – Sun SPARCPrinter (Wikipedia page: List of computer technology code names (list entries))"
+  },
+  {
+   "name": "Zelda",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Zelda – Apple IIc (Wikipedia page: List of computer technology code names (list entries))"
+  },
+  {
+   "name": "Zephyr",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Zephyr – Sun 64-bit compilers (Wikipedia page: List of computer technology code names (list entries))"
+  },
+  {
+   "name": "Zeus",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Zeus – Sun developer release of SunOS based on SVR4 (Wikipedia page: List of computer technology code names (list entries))"
+  },
+  {
+   "name": "Zippy",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Zippy – SunVideo Plus PCI (Wikipedia page: List of computer technology code names (list entries))"
+  },
+  {
+   "name": "Zircon",
+   "aliases": [
+    "Zircon II"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Zircon – Seagate ST31200WC (Wikipedia page: List of computer technology code names (list entries))"
+  },
+  {
+   "name": "Zeotrope",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Zeotrope – AlphaCrhome (Wikipedia page: List of computer technology code names (list entries))"
+  },
+  {
+   "name": "Zone 5",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Zone 5 – Macintosh IIfx (Wikipedia page: List of computer technology code names (list entries))"
+  },
+  {
+   "name": "Zulu",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Zulu – Sun 200M triangle graphics (Wikipedia page: List of computer technology code names (list entries))"
+  },
+  {
+   "name": "Leo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ZX – Sun Leo 24-bit color frame buffer (Wikipedia page: List of computer technology code names (list entries))"
+  },
+  {
+   "name": "Zydeco",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Zydeco – Macintosh Quadra 950 (Wikipedia page: List of computer technology code names (list entries))"
+  }
+ ],
+ "womm_candidates": [
+  "Xenon",
+  "Yukon",
+  "Yellow Box"
+ ],
+ "bitflip_candidates": [
+  "Zelda",
+  "Yoda",
+  "Zippy"
+ ]
+}

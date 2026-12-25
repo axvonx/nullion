@@ -1,0 +1,2002 @@
+{
+ "subkinds": [
+  {
+   "name": "programs and built-in tools",
+   "answers": [
+    {
+     "name": "explorer.exe",
+     "aliases": [
+      "explorer",
+      "windows explorer",
+      "file explorer"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "cmd.exe",
+     "aliases": [
+      "cmd",
+      "command prompt"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "notepad.exe",
+     "aliases": [
+      "notepad"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "svchost.exe",
+     "aliases": [
+      "svchost",
+      "service host"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "taskmgr.exe",
+     "aliases": [
+      "taskmgr",
+      "task manager exe"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "regedit.exe",
+     "aliases": [
+      "regedit",
+      "registry editor"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "lsass.exe",
+     "aliases": [
+      "lsass"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "calc.exe",
+     "aliases": [
+      "calc",
+      "calculator exe"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "mspaint.exe",
+     "aliases": [
+      "mspaint",
+      "paint exe"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "winlogon.exe",
+     "aliases": [
+      "winlogon"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "csrss.exe",
+     "aliases": [
+      "csrss"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "powershell.exe",
+     "aliases": [
+      "powershell"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "dxdiag.exe",
+     "aliases": [
+      "dxdiag"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "services.exe",
+     "aliases": [
+      "services"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "smss.exe",
+     "aliases": [
+      "smss",
+      "session manager"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "wininit.exe",
+     "aliases": [
+      "wininit"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "msconfig.exe",
+     "aliases": [
+      "msconfig"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "mstsc.exe",
+     "aliases": [
+      "mstsc",
+      "remote desktop connection"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "wsl.exe",
+     "aliases": [
+      "wsl"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "rundll32.exe",
+     "aliases": [
+      "rundll32"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "conhost.exe",
+     "aliases": [
+      "conhost"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "dwm.exe",
+     "aliases": [
+      "dwm",
+      "desktop window manager"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "sihost.exe",
+     "aliases": [
+      "sihost"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "ctfmon.exe",
+     "aliases": [
+      "ctfmon"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "mmc.exe",
+     "aliases": [
+      "mmc",
+      "microsoft management console"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "taskhostw.exe",
+     "aliases": [
+      "taskhostw",
+      "taskhost.exe"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "fontdrvhost.exe",
+     "aliases": [
+      "fontdrvhost"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "runtimebroker.exe",
+     "aliases": [
+      "runtimebroker"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "spoolsv.exe",
+     "aliases": [
+      "spoolsv"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "wmiprvse.exe",
+     "aliases": [
+      "wmiprvse"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "msiexec.exe",
+     "aliases": [
+      "msiexec"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "werfault.exe",
+     "aliases": [
+      "werfault"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "audiodg.exe",
+     "aliases": [
+      "audiodg"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "searchindexer.exe",
+     "aliases": [
+      "searchindexer"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "lsaiso.exe",
+     "aliases": [
+      "lsaiso"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "smartscreen.exe",
+     "aliases": [
+      "smartscreen"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "LOLBAS-Project/LOLBAS",
+     "path": "yml/OSBinaries",
+     "why": "OS binaries as yml files"
+    },
+    {
+     "kind": "github",
+     "ref": "reactos/reactos",
+     "path": "base/system",
+     "why": "ReactOS system programs mirroring Windows"
+    },
+    {
+     "kind": "github",
+     "ref": "MicrosoftDocs/windowsserverdocs",
+     "path": "WindowsServerDocs/administration/windows-commands",
+     "why": "command docs"
+    }
+   ]
+  },
+  {
+   "name": "libraries, kernel and drivers",
+   "answers": [
+    {
+     "name": "kernel32.dll",
+     "aliases": [
+      "kernel32"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "ntdll.dll",
+     "aliases": [
+      "ntdll"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "ntoskrnl.exe",
+     "aliases": [
+      "ntoskrnl",
+      "ntkrnlpa.exe",
+      "kernel image"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "user32.dll",
+     "aliases": [
+      "user32"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "hal.dll",
+     "aliases": [
+      "hal"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "gdi32.dll",
+     "aliases": [
+      "gdi32"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "advapi32.dll",
+     "aliases": [
+      "advapi32"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "shell32.dll",
+     "aliases": [
+      "shell32"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "msvcrt.dll",
+     "aliases": [
+      "msvcrt"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "win32k.sys",
+     "aliases": [
+      "win32k"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "ntfs.sys",
+     "aliases": [
+      "ntfs"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "comctl32.dll",
+     "aliases": [
+      "comctl32"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "ws2_32.dll",
+     "aliases": [
+      "ws2_32",
+      "winsock"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "d3d9.dll",
+     "aliases": [
+      "d3d9"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "ole32.dll",
+     "aliases": [
+      "ole32"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "crypt32.dll",
+     "aliases": [
+      "crypt32"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "desk.cpl",
+     "aliases": [
+      "desk cpl"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "main.cpl",
+     "aliases": [
+      "main cpl"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "ntkrnlmp.exe",
+     "aliases": [
+      "ntkrnlmp"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "tcpip.sys",
+     "aliases": [
+      "tcpip"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "win32kfull.sys",
+     "aliases": [
+      "win32kfull"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "wininet.dll",
+     "aliases": [
+      "wininet"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "ci.dll",
+     "aliases": [
+      "code integrity"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "storport.sys",
+     "aliases": [
+      "storport"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "ndis.sys",
+     "aliases": [
+      "ndis"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "fltmgr.sys",
+     "aliases": [
+      "fltmgr"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "clfs.sys",
+     "aliases": [
+      "clfs"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "amsi.dll",
+     "aliases": [
+      "amsi"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "wdfilter.sys",
+     "aliases": [
+      "wdfilter"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "dxgkrnl.sys",
+     "aliases": [
+      "dxgkrnl"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "win32u.dll",
+     "aliases": [
+      "win32u"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "LOLBAS-Project/LOLBAS",
+     "path": "yml/OSLibraries",
+     "why": "OS libraries"
+    },
+    {
+     "kind": "github",
+     "ref": "reactos/reactos",
+     "path": "dll/win32",
+     "why": "Win32 DLL equivalents"
+    },
+    {
+     "kind": "github",
+     "ref": "reactos/reactos",
+     "path": "dll/cpl",
+     "why": "control panel modules"
+    }
+   ]
+  },
+  {
+   "name": "boot files",
+   "answers": [
+    {
+     "name": "bootmgr",
+     "aliases": [
+      "boot manager",
+      "windows boot manager"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "NTLDR",
+     "aliases": [
+      "nt loader"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "IO.SYS",
+     "aliases": [
+      "io sys"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "MSDOS.SYS",
+     "aliases": [
+      "msdos sys"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "boot.ini",
+     "aliases": [
+      "boot ini"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "BCD",
+     "aliases": [
+      "boot configuration data"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "winload.exe",
+     "aliases": [
+      "winload"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "ntdetect.com",
+     "aliases": [
+      "ntdetect"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "bootsect.dos",
+     "aliases": [
+      "bootsect"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "bootmgfw.efi",
+     "aliases": [
+      "bootmgfw"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "winresume.exe",
+     "aliases": [
+      "winresume"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "bootstat.dat",
+     "aliases": [
+      "bootstat"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "bootsect.exe",
+     "aliases": [
+      "bootsect exe"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "winload.efi",
+     "aliases": [
+      "winload efi"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "memtest.exe",
+     "aliases": [
+      "windows memory diagnostic"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "bootvid.dll",
+     "aliases": [
+      "bootvid"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "ntbootdd.sys",
+     "aliases": [
+      "ntbootdd"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "boot.sdi",
+     "aliases": [
+      "boot sdi"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "winpeshl.exe",
+     "aliases": [
+      "winpeshl"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "BOOTNXT",
+     "aliases": [
+      "bootnxt"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Boot loaders",
+     "why": "boot loaders"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Windows files",
+     "why": "Windows files"
+    }
+   ]
+  },
+  {
+   "name": "MS-DOS files",
+   "answers": [
+    {
+     "name": "COMMAND.COM",
+     "aliases": [
+      "command com",
+      "command.com"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "CONFIG.SYS",
+     "aliases": [
+      "config sys"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "AUTOEXEC.BAT",
+     "aliases": [
+      "autoexec",
+      "autoexec bat"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "HIMEM.SYS",
+     "aliases": [
+      "himem"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "EMM386.EXE",
+     "aliases": [
+      "emm386"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "FORMAT.COM",
+     "aliases": [
+      "format com"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "CHKDSK.EXE",
+     "aliases": [
+      "chkdsk"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "EDIT.COM",
+     "aliases": [
+      "edit com",
+      "ms-dos editor"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "FDISK.EXE",
+     "aliases": [
+      "fdisk"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "SYS.COM",
+     "aliases": [
+      "sys com"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "DEBUG.EXE",
+     "aliases": [
+      "debug",
+      "debug exe"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "MEM.EXE",
+     "aliases": [
+      "mem exe"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "SCANDISK.EXE",
+     "aliases": [
+      "scandisk"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "DEFRAG.EXE",
+     "aliases": [
+      "defrag"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "ANSI.SYS",
+     "aliases": [
+      "ansi sys"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "SMARTDRV.EXE",
+     "aliases": [
+      "smartdrv"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "MSD.EXE",
+     "aliases": [
+      "msd"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "QBASIC.EXE",
+     "aliases": [
+      "qbasic"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "DOSKEY.COM",
+     "aliases": [
+      "doskey"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "MSCDEX.EXE",
+     "aliases": [
+      "mscdex"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "DBLSPACE.BIN",
+     "aliases": [
+      "dblspace"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "DRVSPACE.BIN",
+     "aliases": [
+      "drvspace"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "RAMDRIVE.SYS",
+     "aliases": [
+      "ramdrive"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "SETVER.EXE",
+     "aliases": [
+      "setver"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "MODE.COM",
+     "aliases": [
+      "mode com"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "DOSSHELL.EXE",
+     "aliases": [
+      "dosshell"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "MSAV.EXE",
+     "aliases": [
+      "msav"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "IBMBIO.COM",
+     "aliases": [
+      "ibmbio"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "IBMDOS.COM",
+     "aliases": [
+      "ibmdos"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "DISPLAY.SYS",
+     "aliases": [
+      "display sys"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "COUNTRY.SYS",
+     "aliases": [
+      "country sys"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "KEYB.COM",
+     "aliases": [
+      "keyb"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "APPEND.EXE",
+     "aliases": [
+      "append exe"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "GRAPHICS.COM",
+     "aliases": [
+      "graphics com"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "EXE2BIN.EXE",
+     "aliases": [
+      "exe2bin"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "DOSX.EXE",
+     "aliases": [
+      "dosx"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "microsoft/MS-DOS",
+     "path": "v4.0/src/CMD",
+     "why": "DOS 4.0 external commands"
+    },
+    {
+     "kind": "github",
+     "ref": "microsoft/MS-DOS",
+     "path": "v4.0/src/DEV",
+     "why": "DOS 4.0 device drivers"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:External DOS commands",
+     "why": "external DOS commands"
+    }
+   ]
+  },
+  {
+   "name": "configuration and registry files",
+   "answers": [
+    {
+     "name": "hosts",
+     "aliases": [
+      "hosts file",
+      "etc hosts"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "win.ini",
+     "aliases": [
+      "win ini"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "system.ini",
+     "aliases": [
+      "system ini"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "NTUSER.DAT",
+     "aliases": [
+      "ntuser",
+      "ntuser dat"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "SAM",
+     "aliases": [
+      "sam hive",
+      "security account manager"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "SYSTEM",
+     "aliases": [
+      "system hive"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "SOFTWARE",
+     "aliases": [
+      "software hive"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "SECURITY",
+     "aliases": [
+      "security hive"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "DEFAULT",
+     "aliases": [
+      "default hive"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "UsrClass.dat",
+     "aliases": [
+      "usrclass"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "protocol",
+     "aliases": [
+      "protocol file"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "services",
+     "aliases": [
+      "services file"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "networks",
+     "aliases": [
+      "networks file"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "lmhosts",
+     "aliases": [
+      "lmhosts.sam"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Amcache.hve",
+     "aliases": [
+      "amcache"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "COMPONENTS",
+     "aliases": [
+      "components hive"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "BBI",
+     "aliases": [
+      "bbi hive"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "progman.ini",
+     "aliases": [
+      "progman"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "control.ini",
+     "aliases": [
+      "control ini"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "msdos.ini",
+     "aliases": [
+      "msdos ini"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "SYSTEM.DAT",
+     "aliases": [
+      "system dat"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "USER.DAT",
+     "aliases": [
+      "user dat"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "reg.ini",
+     "aliases": [
+      "reg ini"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Configuration files",
+     "why": "config files"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Windows files",
+     "why": "Windows files"
+    }
+   ]
+  },
+  {
+   "name": "files the OS creates",
+   "answers": [
+    {
+     "name": "pagefile.sys",
+     "aliases": [
+      "pagefile",
+      "page file"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "hiberfil.sys",
+     "aliases": [
+      "hiberfil",
+      "hibernation file"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Thumbs.db",
+     "aliases": [
+      "thumbs",
+      "thumbs db"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "desktop.ini",
+     "aliases": [
+      "desktop ini"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "swapfile.sys",
+     "aliases": [
+      "swapfile"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "MEMORY.DMP",
+     "aliases": [
+      "memory dmp",
+      "memory dump"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "$MFT",
+     "aliases": [
+      "mft",
+      "master file table"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "System.evtx",
+     "aliases": [
+      "system evtx"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Application.evtx",
+     "aliases": [
+      "application evtx"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Security.evtx",
+     "aliases": [
+      "security evtx"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "setupapi.dev.log",
+     "aliases": [
+      "setupapi"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "WIN386.SWP",
+     "aliases": [
+      "win386 swp"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "$LogFile",
+     "aliases": [
+      "logfile ntfs"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "$Recycle.Bin",
+     "aliases": [
+      "recycle bin folder",
+      "recycle.bin"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "$UsnJrnl",
+     "aliases": [
+      "usn journal",
+      "usnjrnl"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "iconcache.db",
+     "aliases": [
+      "iconcache"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "pagefile.sys.tmp",
+     "aliases": [
+      "pagefile tmp"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "$Bitmap",
+     "aliases": [
+      "bitmap ntfs"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "$Boot",
+     "aliases": [
+      "ntfs boot"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "$MFTMirr",
+     "aliases": [
+      "mftmirr"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "$Secure",
+     "aliases": [
+      "ntfs secure"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "$AttrDef",
+     "aliases": [
+      "attrdef"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "$Volume",
+     "aliases": [
+      "ntfs volume"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "$UpCase",
+     "aliases": [
+      "upcase"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "setuperr.log",
+     "aliases": [
+      "setuperr"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "setupact.log",
+     "aliases": [
+      "setupact"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "CBS.log",
+     "aliases": [
+      "cbs log"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "WindowsUpdate.log",
+     "aliases": [
+      "windowsupdate log"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Minidump",
+     "aliases": [
+      "minidump folder",
+      ".dmp"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "ntuser.dat.LOG1",
+     "aliases": [
+      "ntuser log1"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Prefetch files",
+     "aliases": [
+      ".pf"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "WER report files",
+     "aliases": [
+      "report.wer",
+      "wer"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "thumbcache_256.db",
+     "aliases": [
+      "thumbcache"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "DRIVERS.CAB",
+     "aliases": [
+      "drivers cab"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "BOOTSECT.BAK",
+     "aliases": [
+      "bootsect bak"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "bootsqm.dat",
+     "aliases": [
+      "bootsqm"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Windows files",
+     "why": "Windows files"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Windows components",
+     "why": "components"
+    }
+   ]
+  },
+  {
+   "name": "system folders",
+   "answers": [
+    {
+     "name": "System32",
+     "aliases": [
+      "system 32",
+      "windows system32"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Windows",
+     "aliases": [
+      "c:\\windows",
+      "windows folder"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Program Files",
+     "aliases": [
+      "program files folder"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "SysWOW64",
+     "aliases": [
+      "syswow64"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "WinSxS",
+     "aliases": [
+      "side by side",
+      "winsxs"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "AppData",
+     "aliases": [
+      "app data"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Program Files (x86)",
+     "aliases": [
+      "program files x86"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Users",
+     "aliases": [
+      "users folder"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Temp",
+     "aliases": [
+      "temp folder",
+      "windows temp"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "ProgramData",
+     "aliases": [
+      "program data"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Prefetch",
+     "aliases": [
+      "prefetch folder"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "System Volume Information",
+     "aliases": [
+      "svi",
+      "system volume information"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "drivers",
+     "aliases": [
+      "system32 drivers",
+      "drivers folder"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Documents and Settings",
+     "aliases": [
+      "documents and settings"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "DOS",
+     "aliases": [
+      "c:\\dos"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Fonts",
+     "aliases": [
+      "fonts folder",
+      "windows fonts"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "config",
+     "aliases": [
+      "system32 config",
+      "config folder"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "SoftwareDistribution",
+     "aliases": [
+      "software distribution"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Recovery",
+     "aliases": [
+      "recovery folder"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Startup",
+     "aliases": [
+      "startup folder"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Boot",
+     "aliases": [
+      "boot folder"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Installer",
+     "aliases": [
+      "windows installer folder"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "assembly",
+     "aliases": [
+      "gac",
+      "assembly folder"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Microsoft.NET",
+     "aliases": [
+      "microsoft net folder"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "inf",
+     "aliases": [
+      "inf folder"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "DriverStore",
+     "aliases": [
+      "driver store"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Logs",
+     "aliases": [
+      "windows logs"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "CatRoot",
+     "aliases": [
+      "catroot"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Windows.old",
+     "aliases": [
+      "windows old"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Tasks",
+     "aliases": [
+      "tasks folder"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "WindowsApps",
+     "aliases": [
+      "windows apps folder"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Roaming",
+     "aliases": [
+      "appdata roaming"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "LocalLow",
+     "aliases": [
+      "appdata locallow"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Sysnative",
+     "aliases": [
+      "sysnative folder"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "SysWOW64\\drivers",
+     "aliases": [
+      "wow64 drivers"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Desktop",
+     "aliases": [
+      "desktop folder"
+     ],
+     "depth": "npe"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Windows components",
+     "why": "components incl. folders"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Windows files",
+     "why": "files and folders"
+    }
+   ]
+  },
+  {
+   "name": "shipped assets",
+   "answers": [
+    {
+     "name": "Bliss.bmp",
+     "aliases": [
+      "bliss",
+      "bliss wallpaper"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "tada.wav",
+     "aliases": [
+      "tada"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "arial.ttf",
+     "aliases": [
+      "arial"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "chimes.wav",
+     "aliases": [
+      "chimes"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "ding.wav",
+     "aliases": [
+      "ding"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "chord.wav",
+     "aliases": [
+      "chord wav"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "notify.wav",
+     "aliases": [
+      "notify wav"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "times.ttf",
+     "aliases": [
+      "times new roman ttf"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "cour.ttf",
+     "aliases": [
+      "courier new ttf"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "segoeui.ttf",
+     "aliases": [
+      "segoe ui",
+      "segoeui"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "consola.ttf",
+     "aliases": [
+      "consolas ttf"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "comic.ttf",
+     "aliases": [
+      "comic sans ttf"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "verdana.ttf",
+     "aliases": [
+      "verdana"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "tahoma.ttf",
+     "aliases": [
+      "tahoma"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "calibri.ttf",
+     "aliases": [
+      "calibri ttf"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Windows Startup.wav",
+     "aliases": [
+      "startup sound"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Windows Logon Sound.wav",
+     "aliases": [
+      "logon sound"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Windows Error.wav",
+     "aliases": [
+      "error sound"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Windows Ding.wav",
+     "aliases": [
+      "windows ding"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Azul.jpg",
+     "aliases": [
+      "azul wallpaper"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Ripple.wav",
+     "aliases": [
+      "ripple"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "img0.jpg",
+     "aliases": [
+      "img0",
+      "windows 10 wallpaper"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "vga.fon",
+     "aliases": [
+      "vga fon"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "cga40woa.fon",
+     "aliases": [
+      "cga40woa"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "symbol.ttf",
+     "aliases": [
+      "symbol ttf"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "wingding.ttf",
+     "aliases": [
+      "wingdings",
+      "wingding"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Clouds.bmp",
+     "aliases": [
+      "clouds bmp"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Setup.bmp",
+     "aliases": [
+      "setup bmp"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Zapotec.bmp",
+     "aliases": [
+      "zapotec"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Winnt.bmp",
+     "aliases": [
+      "winnt bmp"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Arcade.bmp",
+     "aliases": [
+      "arcade bmp"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "The Microsoft Sound.wav",
+     "aliases": [
+      "microsoft sound"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Windows Shutdown.wav",
+     "aliases": [
+      "shutdown sound"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Windows XP Startup.wav",
+     "aliases": [
+      "xp startup sound"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "cursor.cur",
+     "aliases": [
+      "arrow cursor"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "aero_arrow.cur",
+     "aliases": [
+      "aero arrow"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "tahomabd.ttf",
+     "aliases": [
+      "tahoma bold"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Marlett",
+     "aliases": [
+      "marlett.ttf"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wikilist",
+     "ref": "List of typefaces included with Microsoft Windows",
+     "why": "shipped fonts"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Windows files",
+     "why": "Windows files"
+    }
+   ]
+  }
+ ],
+ "writer": "claude-sonnet-5-5"
+}

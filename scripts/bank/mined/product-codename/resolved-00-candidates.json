@@ -1,0 +1,380 @@
+{
+ "product-codename": [
+  {
+   "name": "Shell Update Release",
+   "aliases": [
+    "SUR"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Descriptive label, maybe not codename",
+   "n": [
+    1
+   ]
+  },
+  {
+   "name": "Solution Server",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Listed codename, reads like product",
+   "n": [
+    2
+   ]
+  },
+  {
+   "name": "SQLNT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Listed, but barely a codename",
+   "n": [
+    3
+   ]
+  },
+  {
+   "name": "SQL95",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Listed, but barely a codename",
+   "n": [
+    4
+   ]
+  },
+  {
+   "name": "Bale",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Device behind codename unclear",
+   "n": [
+    5
+   ]
+  },
+  {
+   "name": "Bangkk",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Motorola phone codename",
+   "n": [
+    6
+   ]
+  },
+  {
+   "name": "Benz",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "OnePlus phone codename",
+   "n": [
+    7
+   ]
+  },
+  {
+   "name": "Beyond",
+   "aliases": [],
+   "judge": "race",
+   "why": "Galaxy S10 codename",
+   "n": [
+    8
+   ]
+  },
+  {
+   "name": "Cas",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Xiaomi phone codename",
+   "n": [
+    9
+   ]
+  },
+  {
+   "name": "Cayman",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "LG Velvet codename stem",
+   "n": [
+    10
+   ]
+  },
+  {
+   "name": "Chagall",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Galaxy Tab S codename",
+   "n": [
+    11
+   ]
+  },
+  {
+   "name": "Channel",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Moto G7 Play codename",
+   "n": [
+    12
+   ]
+  },
+  {
+   "name": "Crown",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Galaxy Note 9 codename",
+   "n": [
+    13
+   ]
+  },
+  {
+   "name": "Guam",
+   "aliases": [
+    "guamna"
+   ],
+   "judge": "heisenbug",
+   "why": "Motorola phone codename",
+   "n": [
+    14
+   ]
+  },
+  {
+   "name": "Hero",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Galaxy S7 codename",
+   "n": [
+    15
+   ]
+  },
+  {
+   "name": "Hima",
+   "aliases": [
+    "himaul",
+    "himawl"
+   ],
+   "judge": "race",
+   "why": "HTC One M9 codename",
+   "n": [
+    16
+   ]
+  },
+  {
+   "name": "Judy",
+   "aliases": [
+    "judyp",
+    "judypn"
+   ],
+   "judge": "heisenbug",
+   "why": "LG flagship codename",
+   "n": [
+    17
+   ]
+  },
+  {
+   "name": "Klimt",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Galaxy Tab S codename",
+   "n": [
+    18
+   ]
+  },
+  {
+   "name": "Laurel",
+   "aliases": [
+    "laurel_sprout"
+   ],
+   "judge": "heisenbug",
+   "why": "Xiaomi Mi A3 codename",
+   "n": [
+    19
+   ]
+  },
+  {
+   "name": "Lentis",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Galaxy S5 LTE-A codename",
+   "n": [
+    20
+   ]
+  },
+  {
+   "name": "Mondrian",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Galaxy Tab Pro codename",
+   "n": [
+    21
+   ]
+  },
+  {
+   "name": "Piloti",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Device behind codename unclear",
+   "n": [
+    22
+   ]
+  },
+  {
+   "name": "Pista",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Device behind codename unclear",
+   "n": [
+    23
+   ]
+  },
+  {
+   "name": "Pstar",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Motorola Edge codename",
+   "n": [
+    24
+   ]
+  },
+  {
+   "name": "Sagit",
+   "aliases": [],
+   "judge": "race",
+   "why": "Xiaomi Mi 6 codename",
+   "n": [
+    25
+   ]
+  },
+  {
+   "name": "Serrano",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Galaxy S4 Mini codename",
+   "n": [
+    26
+   ]
+  },
+  {
+   "name": "Sphynx",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Device behind codename unclear",
+   "n": [
+    27
+   ]
+  },
+  {
+   "name": "Star",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Galaxy S9 codename",
+   "n": [
+    28
+   ]
+  },
+  {
+   "name": "Zero",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Galaxy S6 codename",
+   "n": [
+    29
+   ]
+  },
+  {
+   "name": "Ahannah",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Likely Motorola codename variant",
+   "n": [
+    30
+   ]
+  },
+  {
+   "name": "Seed",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Possibly Android One codename",
+   "n": [
+    32
+   ]
+  },
+  {
+   "name": "Shark",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Xiaomi Black Shark codename",
+   "n": [
+    33
+   ]
+  },
+  {
+   "name": "Project 42",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Listed codename, product obscure",
+   "n": [
+    34
+   ]
+  },
+  {
+   "name": "Maui",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Macintosh SE codename",
+   "n": [
+    35
+   ]
+  },
+  {
+   "name": "Cabernet",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Apple Macintosh II codename",
+   "n": [
+    36
+   ]
+  },
+  {
+   "name": "XO",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Macintosh Classic codename",
+   "n": [
+    37
+   ]
+  },
+  {
+   "name": "Primus",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Quadra 605 codename",
+   "n": [
+    38
+   ]
+  },
+  {
+   "name": "Show Biz",
+   "aliases": [
+    "Show & Tell"
+   ],
+   "judge": "heisenbug",
+   "why": "Quadra 630 codename",
+   "n": [
+    39
+   ]
+  },
+  {
+   "name": "PDQ",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "PowerBook G3 codename",
+   "n": [
+    40
+   ]
+  }
+ ]
+}

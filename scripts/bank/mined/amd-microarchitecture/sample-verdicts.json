@@ -1,0 +1,102 @@
+{
+ "Family 11h": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed on List of AMD CPU microarchitectures as a named microarchitecture (Griffin/Lion); obscure, race fits."
+ },
+ "Steppe Eagle": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real Puma-based die/APU codename (Steppe Eagle, in libcpuid); deep tier fits."
+ },
+ "San Diego": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Athlon 64 K8 core codename, in the AMD processor lists; race is fine."
+ },
+ "Zen 4c": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Named in scope as a Zen variant; tier too deep, it is a Zen variant that people recognise at the npe level, not a leak."
+ },
+ "Budapest": {
+  "member": true,
+  "tier_ok": true,
+  "why": "K10 Opteron core codename in AMD tables; heisenbug fits."
+ },
+ "Interlagos": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Bulldozer-based Opteron die/core codename in lists and libcpuid; specialist tier fits."
+ },
+ "Zosma": {
+  "member": true,
+  "tier_ok": true,
+  "why": "K10 Phenom II die codename (Deneb-family quad core) in lists; deep tier fits."
+ },
+ "Toledo": {
+  "member": true,
+  "tier_ok": true,
+  "why": "K8 Athlon 64 X2 core codename in lists and libcpuid; race fits."
+ },
+ "Krackan Point": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Zen 5 APU die codename, like Strix Point; specialist tier fits."
+ },
+ "Barton": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named in the scope as a core codename (Athlon XP); leak fits."
+ },
+ "Sherman": {
+  "member": true,
+  "tier_ok": true,
+  "why": "K8 Sempron mobile core codename in the Sempron list; heisenbug fits."
+ },
+ "Odessa": {
+  "member": true,
+  "tier_ok": true,
+  "why": "K8 Opteron/Athlon 64 core codename in AMD tables; heisenbug fits."
+ },
+ "K5": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named in scope's K-series; Wikipedia article AMD K5 is in the microarchitecture category; leak fits."
+ },
+ "Istanbul": {
+  "member": true,
+  "tier_ok": true,
+  "why": "K10 six-core Opteron die codename in lists and libcpuid; race fits."
+ },
+ "Zen 3+": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named in scope as a Zen variant; it is the Rembrandt-era refresh, and its leak tier is reasonable."
+ },
+ "K6-III": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named in scope's K-series; Sharptooth is its alias and the core codename; Wikipedia article exists; race is plausible."
+ },
+ "Thuban": {
+  "member": true,
+  "tier_ok": true,
+  "why": "A die codename given as an example in scope; race tier matches."
+ },
+ "Ontario": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Bobcat APU die codename, listed in AMD lists and libcpuid; heisenbug fits."
+ },
+ "Warsaw": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Piledriver Opteron 6300 die/core codename (2014), found on the Opteron list; heisenbug fits."
+ },
+ "Venus": {
+  "member": true,
+  "tier_ok": true,
+  "why": "K8 Opteron core codename (s939) from the Opteron list; heisenbug fits."
+ }
+}

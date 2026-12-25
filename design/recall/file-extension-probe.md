@@ -1,0 +1,169 @@
+# Head-recall probe: file-extension (Name a file extension for programs, installers or system files (like .exe))
+
+Head (82 probe answers with >= 1000 monthly Wikipedia views; probe written by claude-sonnet-5-5): 89% playable, bar 80%. All depths: 125 of 151 real probe answers are playable (83%); 1 only in the Inbox; 25 new ones added to the Inbox (0 more the judge was unsure of, not counted); 1 probe answers judged not members (out of scope or not real).
+
+## Misses by sub-kind
+- disk images: .ova, .ovf, .nrg, .d64, .toast
+- executables and compiled binaries: .xbe, .gadget
+- installers and packages: .msp, .appx, .xpi, .crx, .flatpak, .aab, .mpkg, .whl, .gem, .nupkg
+- libraries and loadable modules: .framework, .bundle, .rlib, .vxd, .war
+- scripts: .jse, .vbe
+- system files: .cat, .fon, .lock
+
+## Inbox only (rejected in play until promoted)
+- .msp
+
+## Judged
+- .xbe (×1): **to the Inbox** as .xbe (heisenbug): Xbox executable format used by original Xbox games and homebrew.
+- .gadget (×1): **to the Inbox** as .gadget (heisenbug): Installer package for Windows Vista and 7 desktop gadgets.
+- .jse (×1): **to the Inbox** as .jse (heisenbug): JScript Encoded script file run by Windows Script Host.
+- .vbe (×1): **to the Inbox** as .vbe (race): VBScript Encoded script file run by Windows Script Host.
+- .framework (×1): **to the Inbox** as .framework (race): Apple bundle directory extension for shared libraries and their resources.
+- .bundle (×1): **to the Inbox** as .bundle (race): Extension for macOS loadable bundles and plug-ins.
+- .rlib (×1): **to the Inbox** as .rlib (heisenbug): Rust static library format produced by rustc.
+- .vxd (×1): **to the Inbox** as .vxd (race): Virtual device driver file used by Windows 3.x and 9x.
+- .war (×1): **to the Inbox** as .war (race): Java Web Application Archive, a deployable application package like .jar.
+- .appx (×1): **to the Inbox** as .appx (race): Windows app installer package format.
+- .xpi (×1): **to the Inbox** as .xpi (race): Mozilla and Firefox extension installer package.
+- .crx (×1): **to the Inbox** as .crx (race): Chrome extension package format.
+- .flatpak (×1): **to the Inbox** as .flatpak (race): Single-file Flatpak application bundle for Linux.
+- .aab (×1): **to the Inbox** as .aab (race): Android App Bundle publishing format.
+- .mpkg (×1): **to the Inbox** as .mpkg (heisenbug): macOS Installer metapackage.
+- .whl (×1): **to the Inbox** as .whl (leak): Python wheel package format.
+- .gem (×1): **to the Inbox** as .gem (race): RubyGems package file.
+- .nupkg (×1): **to the Inbox** as .nupkg (race): NuGet package file for .NET.
+- .ova (×1): **to the Inbox** as .ova (race): Open Virtual Appliance, a single-file package of a virtual machine and its disks.
+- .ovf (×1): **to the Inbox** as .ovf (heisenbug): Open Virtualization Format descriptor file that configures a virtual appliance.
+- .nrg (×1): **to the Inbox** as .nrg (heisenbug): Nero Burning ROM disc image format.
+- .d64 (×1): **to the Inbox** as .d64 (heisenbug): Commodore 64 1541 floppy disk image.
+- .toast (×1): **to the Inbox** as .toast (heisenbug): Roxio Toast disc image format on Mac.
+- .cat (×1): **to the Inbox** as .cat (heisenbug): Windows security catalog file holding signatures for drivers and system files.
+- .fon (×1): not an answer: It is a Windows bitmap font file, and the scope excludes font files.
+- .lock (×1): **to the Inbox** as .lock (npe): A real extension used for system lock files and dependency lock files such as Cargo.lock, yarn.lock and Gemfile.lock, which are system or configuration files.
+
+## Covered
+- .exe
+- .com
+- .app
+- .bin
+- .elf
+- .class
+- .o
+- .out
+- .obj
+- .pyc
+- .wasm
+- .scr
+- .efi
+- .nlm
+- .prg
+- .pyo
+- .xex
+- .py
+- .js
+- .java
+- .c
+- .cpp
+- .h
+- .cs
+- .rs
+- .go
+- .php
+- .swift
+- .kt
+- .asm
+- .ts
+- .cc
+- .hpp
+- .s
+- .hs
+- .pas
+- .f90
+- .cbl
+- .ml
+- .erl
+- .bat
+- .sh
+- .ps1
+- .cmd
+- .vbs
+- .pl
+- .rb
+- .lua
+- .bash
+- .zsh
+- .wsf
+- .psm1
+- .ahk
+- .tcl
+- .awk
+- .csh
+- .dll
+- .so
+- .jar
+- .lib
+- .a
+- .dylib
+- .ko
+- .ocx
+- .pyd
+- .mui
+- .tlb
+- .msi
+- .apk
+- .deb
+- .rpm
+- .dmg
+- .pkg
+- .ipa
+- .msix
+- .appimage
+- .snap
+- .iso
+- .img
+- .vhd
+- .vmdk
+- .vhdx
+- .qcow2
+- .vdi
+- .wim
+- .mdf
+- .cue
+- .adf
+- .sys
+- .dat
+- .log
+- .tmp
+- .lnk
+- .reg
+- .inf
+- .drv
+- .dmp
+- .swp
+- .bak
+- .cpl
+- .pif
+- .kext
+- .msc
+- .pdb
+- .etl
+- .ini
+- .json
+- .xml
+- .cfg
+- .conf
+- .yaml
+- .yml
+- .toml
+- .plist
+- .properties
+- .env
+- .config
+- .cnf
+- .rc
+- .service
+- .desktop
+- .hcl
+- .tf
+- .manifest
+- .gradle

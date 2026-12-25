@@ -1,0 +1,781 @@
+{
+ "cs-book": [
+  {
+   "name": "A Commentary on the UNIX Operating System",
+   "aliases": [
+    "Lions' Commentary",
+    "Lions book"
+   ],
+   "judge": "heisenbug",
+   "evidence": "A Commentary on the UNIX Operating System (Wikipedia Category:Computer programming books (article titles))"
+  },
+  {
+   "name": "Advanced Perl Programming",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Advanced Perl Programming (Wikipedia Category:Computer programming books (article titles))"
+  },
+  {
+   "name": "Advanced Programming in the Unix Environment",
+   "aliases": [
+    "APUE"
+   ],
+   "judge": "leak",
+   "evidence": "Advanced Programming in the Unix Environment (Wikipedia Category:Computer programming books (article titles))"
+  },
+  {
+   "name": "Algorithms + Data Structures = Programs",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Algorithms + Data Structures = Programs (Wikipedia Category:Computer programming books (article titles))"
+  },
+  {
+   "name": "C Traps and Pitfalls",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "C Traps and Pitfalls (Wikipedia Category:Computer programming books (article titles))"
+  },
+  {
+   "name": "C: The Complete Reference",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "C, The Complete Reference (Wikipedia Category:Computer programming books (article titles))"
+  },
+  {
+   "name": "Code: The Hidden Language of Computer Hardware and Software",
+   "aliases": [
+    "Code"
+   ],
+   "judge": "leak",
+   "evidence": "Code: The Hidden Language of Computer Hardware and Software (Wikipedia Category:Computer programming books (article titles))"
+  },
+  {
+   "name": "Coders at Work",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Coders at Work (Wikipedia Category:Computer programming books (article titles))"
+  },
+  {
+   "name": "Common Lisp the Language",
+   "aliases": [
+    "CLtL",
+    "CLtL2"
+   ],
+   "judge": "race",
+   "evidence": "Common Lisp the Language (Wikipedia Category:Computer programming books (article titles))"
+  },
+  {
+   "name": "Concepts, Techniques, and Models of Computer Programming",
+   "aliases": [
+    "CTM"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Concepts, Techniques, and Models of Computer Programming (Wikipedia Category:Computer programming books (article titles))"
+  },
+  {
+   "name": "Core Python Programming",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Core Python Programming (Wikipedia Category:Computer programming books (article titles))"
+  },
+  {
+   "name": "Effective Perl Programming",
+   "aliases": [
+    "Effective Perl"
+   ],
+   "judge": "race",
+   "evidence": "Effective Perl Programming (Wikipedia Category:Computer programming books (article titles))"
+  },
+  {
+   "name": "Essentials of Programming Languages",
+   "aliases": [
+    "EOPL"
+   ],
+   "judge": "race",
+   "evidence": "Essentials of Programming Languages (Wikipedia Category:Computer programming books (article titles))"
+  },
+  {
+   "name": "Hacker's Delight",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Hacker's Delight (Wikipedia Category:Computer programming books (article titles))"
+  },
+  {
+   "name": "Higher-Order Perl",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Higher-Order Perl (Wikipedia Category:Computer programming books (article titles))"
+  },
+  {
+   "name": "How to Design Programs",
+   "aliases": [
+    "HtDP"
+   ],
+   "judge": "race",
+   "evidence": "How to Design Programs (Wikipedia Category:Computer programming books (article titles))"
+  },
+  {
+   "name": "Intermediate Perl",
+   "aliases": [
+    "Alpaca book"
+   ],
+   "judge": "race",
+   "evidence": "Intermediate Perl (Wikipedia Category:Computer programming books (article titles))"
+  },
+  {
+   "name": "Learn BASIC Now",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Learn BASIC Now (Wikipedia Category:Computer programming books (article titles))"
+  },
+  {
+   "name": "Learning Perl",
+   "aliases": [
+    "Llama book"
+   ],
+   "judge": "leak",
+   "evidence": "Learning Perl (Wikipedia Category:Computer programming books (article titles))"
+  },
+  {
+   "name": "Modern C++ Design",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Modern C++ Design (Wikipedia Category:Computer programming books (article titles))"
+  },
+  {
+   "name": "Object-Oriented Programming in Common Lisp",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Object-Oriented Programming in Common Lisp (Wikipedia Category:Computer programming books (article titles))"
+  },
+  {
+   "name": "On Lisp",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "On Lisp (Wikipedia Category:Computer programming books (article titles))"
+  },
+  {
+   "name": "Paradigms of AI Programming",
+   "aliases": [
+    "PAIP"
+   ],
+   "judge": "race",
+   "evidence": "Paradigms of AI Programming (Wikipedia Category:Computer programming books (article titles))"
+  },
+  {
+   "name": "Perl Cookbook",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Perl Cookbook (Wikipedia Category:Computer programming books (article titles))"
+  },
+  {
+   "name": "Practical Common Lisp",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Practical Common Lisp (Wikipedia Category:Computer programming books (article titles))"
+  },
+  {
+   "name": "Programmers at Work",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Programmers at Work (Wikipedia Category:Computer programming books (article titles))"
+  },
+  {
+   "name": "Programming Languages: Application and Interpretation",
+   "aliases": [
+    "PLAI"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Programming Languages: Application and Interpretation (Wikipedia Category:Computer programming books (article titles))"
+  },
+  {
+   "name": "Programming Languages: History and Fundamentals",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Programming Languages: History and Fundamentals (Wikipedia Category:Computer programming books (article titles))"
+  },
+  {
+   "name": "Programming Perl",
+   "aliases": [
+    "Camel Book"
+   ],
+   "judge": "leak",
+   "evidence": "Programming Perl (Wikipedia Category:Computer programming books (article titles))"
+  },
+  {
+   "name": "Programming Ruby",
+   "aliases": [
+    "Pickaxe book"
+   ],
+   "judge": "race",
+   "evidence": "Programming Ruby (Wikipedia Category:Computer programming books (article titles))"
+  },
+  {
+   "name": "Programming the Z80",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Programming the Z80 (Wikipedia Category:Computer programming books (article titles))"
+  },
+  {
+   "name": "Real World Haskell",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Real World Haskell (Wikipedia Category:Computer programming books (article titles))"
+  },
+  {
+   "name": "Structure and Interpretation of Computer Programs",
+   "aliases": [
+    "SICP",
+    "Wizard Book"
+   ],
+   "judge": "npe",
+   "evidence": "Structure and Interpretation of Computer Programs (Wikipedia Category:Computer programming books (article titles))"
+  },
+  {
+   "name": "The AWK Programming Language",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "The AWK Programming Language (Wikipedia Category:Computer programming books (article titles))"
+  },
+  {
+   "name": "The Art of Computer Programming",
+   "aliases": [
+    "TAOCP"
+   ],
+   "judge": "off-by-one",
+   "evidence": "The Art of Computer Programming (Wikipedia Category:Computer programming books (article titles))"
+  },
+  {
+   "name": "The Art of Unix Programming",
+   "aliases": [
+    "TAOUP"
+   ],
+   "judge": "leak",
+   "evidence": "The Art of Unix Programming (Wikipedia Category:Computer programming books (article titles))"
+  },
+  {
+   "name": "The C Programming Language",
+   "aliases": [
+    "K&R",
+    "Kernighan and Ritchie"
+   ],
+   "judge": "off-by-one",
+   "evidence": "The C Programming Language (Wikipedia Category:Computer programming books (article titles))"
+  },
+  {
+   "name": "The C++ Programming Language",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "The C Programming Language (Wikipedia Category:Computer programming books (article titles))"
+  },
+  {
+   "name": "The Design of an Optimizing Compiler",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "The Design of an Optimizing Compiler (Wikipedia Category:Computer programming books (article titles))"
+  },
+  {
+   "name": "The Elements of Programming Style",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "The Elements of Programming Style (Wikipedia Category:Computer programming books (article titles))"
+  },
+  {
+   "name": "The Linux Programming Interface",
+   "aliases": [
+    "TLPI"
+   ],
+   "judge": "leak",
+   "evidence": "The Linux Programming Interface (Wikipedia Category:Computer programming books (article titles))"
+  },
+  {
+   "name": "The Practice of Programming",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "The Practice of Programming (Wikipedia Category:Computer programming books (article titles))"
+  },
+  {
+   "name": "The Pragmatic Programmer",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "The Pragmatic Programmer (Wikipedia Category:Computer programming books (article titles))"
+  },
+  {
+   "name": "The Preparation of Programs for an Electronic Digital Computer",
+   "aliases": [
+    "Wilkes Wheeler Gill"
+   ],
+   "judge": "heisenbug",
+   "evidence": "The Preparation of Programs for an Electronic Digital Computer (Wikipedia Category:Computer programming books (article titles))"
+  },
+  {
+   "name": "The Unix Programming Environment",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "The Unix Programming Environment (Wikipedia Category:Computer programming books (article titles))"
+  },
+  {
+   "name": "Thinking in Java",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Thinking in Java (Wikipedia Category:Computer programming books (article titles))"
+  },
+  {
+   "name": "Why's (poignant) Guide to Ruby",
+   "aliases": [
+    "Poignant Guide"
+   ],
+   "judge": "race",
+   "evidence": "Why's (poignant) Guide to Ruby (Wikipedia Category:Computer programming books (article titles))"
+  },
+  {
+   "name": "A New Kind of Science",
+   "aliases": [
+    "NKS"
+   ],
+   "judge": "race",
+   "evidence": "A New Kind of Science (Wikipedia Category:Computer science books (article titles))"
+  },
+  {
+   "name": "AI Snake Oil",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "AI Snake Oil (Wikipedia Category:Computer science books (article titles))"
+  },
+  {
+   "name": "Absolute OpenBSD",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Absolute OpenBSD (Wikipedia Category:Computer science books (article titles))"
+  },
+  {
+   "name": "Algorithms Unlocked",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Algorithms Unlocked (Wikipedia Category:Computer science books (article titles))"
+  },
+  {
+   "name": "AntiPatterns",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "AntiPatterns (Wikipedia Category:Computer science books (article titles))"
+  },
+  {
+   "name": "Artificial Intelligence: A Guide for Thinking Humans",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Artificial Intelligence: A Guide for Thinking Humans (Wikipedia Category:Computer science books (article titles))"
+  },
+  {
+   "name": "Artificial Minds",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Artificial Minds (Wikipedia Category:Computer science books (article titles))"
+  },
+  {
+   "name": "Artificial Reality",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Artificial Reality (Wikipedia Category:Computer science books (article titles))"
+  },
+  {
+   "name": "Artificial Unintelligence: How Computers Misunderstand the World",
+   "aliases": [
+    "Artificial Unintelligence"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Artificial Unintelligence: How Computers Misunderstand the World (Wikipedia Category:Computer science books (article titles))"
+  },
+  {
+   "name": "Calendrical Calculations",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Calendrical Calculations (Wikipedia Category:Computer science books (article titles))"
+  },
+  {
+   "name": "Code Complete",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Code Complete (Wikipedia Category:Computer science books (article titles))"
+  },
+  {
+   "name": "Code Reading",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Code Reading (Wikipedia Category:Computer science books (article titles))"
+  },
+  {
+   "name": "Compilers: Principles, Techniques, and Tools",
+   "aliases": [
+    "Dragon Book"
+   ],
+   "judge": "npe",
+   "evidence": "Compilers: Principles, Techniques, and Tools (Wikipedia Category:Computer science books (article titles))"
+  },
+  {
+   "name": "Computer Graphics: Principles and Practice",
+   "aliases": [
+    "Foley and van Dam"
+   ],
+   "judge": "race",
+   "evidence": "Computer Graphics: Principles and Practice (Wikipedia Category:Computer science books (article titles))"
+  },
+  {
+   "name": "Computers and Intractability",
+   "aliases": [
+    "Garey and Johnson"
+   ],
+   "judge": "race",
+   "evidence": "Computers and Intractability (Wikipedia Category:Computer science books (article titles))"
+  },
+  {
+   "name": "Concrete Mathematics",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Concrete Mathematics (Wikipedia Category:Computer science books (article titles))"
+  },
+  {
+   "name": "Data Science and Predictive Analytics",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Data Science and Predictive Analytics (Wikipedia Category:Computer science books (article titles))"
+  },
+  {
+   "name": "Design Patterns",
+   "aliases": [
+    "GoF book",
+    "Gang of Four book"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Perl Design Patterns Book (Wikipedia Category:Computer programming books (article titles))"
+  },
+  {
+   "name": "Enterprise Integration Patterns",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Enterprise Integration Patterns (Wikipedia Category:Computer science books (article titles))"
+  },
+  {
+   "name": "Firewalls and Internet Security",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Firewalls and Internet Security (Wikipedia Category:Computer science books (article titles))"
+  },
+  {
+   "name": "Hacking: The Art of Exploitation",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Hacking: The Art of Exploitation (Wikipedia Category:Computer science books (article titles))"
+  },
+  {
+   "name": "Handbook of Automated Reasoning",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Handbook of Automated Reasoning (Wikipedia Category:Computer science books (article titles))"
+  },
+  {
+   "name": "How to Solve it by Computer",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "How to Solve it by Computer (Wikipedia Category:Computer science books (article titles))"
+  },
+  {
+   "name": "Human Compatible",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Human Compatible (Wikipedia Category:Computer science books (article titles))"
+  },
+  {
+   "name": "In the Beginning... Was the Command Line",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "In the Beginning... Was the Command Line (Wikipedia Category:Computer science books (article titles))"
+  },
+  {
+   "name": "Introduction to Algorithms",
+   "aliases": [
+    "CLRS"
+   ],
+   "judge": "npe",
+   "evidence": "Introduction to Algorithms (Wikipedia Category:Computer science books (article titles))"
+  },
+  {
+   "name": "Introduction to Automata Theory, Languages, and Computation",
+   "aliases": [
+    "Hopcroft and Ullman",
+    "Cinderella book"
+   ],
+   "judge": "race",
+   "evidence": "Introduction to Automata Theory, Languages, and Computation (Wikipedia Category:Computer science books (article titles))"
+  },
+  {
+   "name": "Introduction to the Theory of Computation",
+   "aliases": [
+    "Sipser"
+   ],
+   "judge": "leak",
+   "evidence": "Introduction to the Theory of Computation (Wikipedia Category:Computer science books (article titles))"
+  },
+  {
+   "name": "Jewels of Stringology",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Jewels of Stringology (Wikipedia Category:Computer science books (article titles))"
+  },
+  {
+   "name": "Modern Operating Systems",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Modern Operating Systems (Wikipedia Category:Computer science books (article titles))"
+  },
+  {
+   "name": "Numerical Recipes",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Numerical Recipes (Wikipedia Category:Computer science books (article titles))"
+  },
+  {
+   "name": "Object-Oriented Software Construction",
+   "aliases": [
+    "OOSC"
+   ],
+   "judge": "race",
+   "evidence": "Object-Oriented Software Construction (Wikipedia Category:Computer science books (article titles))"
+  },
+  {
+   "name": "Operating System Concepts",
+   "aliases": [
+    "Dinosaur book"
+   ],
+   "judge": "leak",
+   "evidence": "Operating System Concepts (Wikipedia Category:Computer science books (article titles))"
+  },
+  {
+   "name": "Operating Systems: Design and Implementation",
+   "aliases": [
+    "MINIX book"
+   ],
+   "judge": "race",
+   "evidence": "Operating Systems: Design and Implementation (Wikipedia Category:Computer science books (article titles))"
+  },
+  {
+   "name": "Pattern-Oriented Software Architecture",
+   "aliases": [
+    "POSA"
+   ],
+   "judge": "race",
+   "evidence": "Pattern-Oriented Software Architecture (Wikipedia Category:Computer science books (article titles))"
+  },
+  {
+   "name": "Peopleware: Productive Projects and Teams",
+   "aliases": [
+    "Peopleware"
+   ],
+   "judge": "race",
+   "evidence": "Peopleware: Productive Projects and Teams (Wikipedia Category:Computer science books (article titles))"
+  },
+  {
+   "name": "Perceptrons",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Perceptrons (book) (Wikipedia Category:Computer science books (article titles))"
+  },
+  {
+   "name": "Principles of Compiler Design",
+   "aliases": [
+    "Green Dragon Book"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Principles of Compiler Design (Wikipedia Category:Computer science books (article titles))"
+  },
+  {
+   "name": "Principles of Model Checking",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Principles of Model Checking (Wikipedia Category:Computer science books (article titles))"
+  },
+  {
+   "name": "Quantum Computation and Quantum Information",
+   "aliases": [
+    "Nielsen and Chuang",
+    "Mike and Ike"
+   ],
+   "judge": "race",
+   "evidence": "Quantum Computation and Quantum Information (Wikipedia Category:Computer science books (article titles))"
+  },
+  {
+   "name": "Reversing: Secrets of Reverse Engineering",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Reversing: Secrets of Reverse Engineering (Wikipedia Category:Computer science books (article titles))"
+  },
+  {
+   "name": "Rise and Resurrection of the American Programmer",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Rise and Resurrection of the American Programmer (Wikipedia Category:Computer science books (article titles))"
+  },
+  {
+   "name": "Society of Mind",
+   "aliases": [
+    "The Society of Mind"
+   ],
+   "judge": "race",
+   "evidence": "Society of Mind (Wikipedia Category:Computer science books (article titles))"
+  },
+  {
+   "name": "The Alignment Problem",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "The Alignment Problem (Wikipedia Category:Computer science books (article titles))"
+  },
+  {
+   "name": "The B-Book",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "The B-Book (Wikipedia Category:Computer science books (article titles))"
+  },
+  {
+   "name": "The Cathedral and the Bazaar",
+   "aliases": [
+    "CatB"
+   ],
+   "judge": "leak",
+   "evidence": "The Cathedral and the Bazaar (Wikipedia Category:Computer science books (article titles))"
+  },
+  {
+   "name": "The Emotion Machine",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "The Emotion Machine (Wikipedia Category:Computer science books (article titles))"
+  },
+  {
+   "name": "The Hacker's Handbook",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "The Hacker's Handbook (Wikipedia Category:Computer science books (article titles))"
+  },
+  {
+   "name": "The Master Algorithm",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "The Master Algorithm (Wikipedia Category:Computer science books (article titles))"
+  },
+  {
+   "name": "The Mythical Man-Month",
+   "aliases": [
+    "MMM"
+   ],
+   "judge": "npe",
+   "evidence": "The Mythical Man-Month (Wikipedia Category:Computer science books (article titles))"
+  },
+  {
+   "name": "The Oracle J2EE Companion",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "The Oracle J2EE Companion (Wikipedia Category:Computer science books (article titles))"
+  },
+  {
+   "name": "The Pattern on the Stone",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "The Pattern on the Stone (Wikipedia Category:Computer science books (article titles))"
+  },
+  {
+   "name": "The Rootkit Arsenal",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "The Rootkit Arsenal (Wikipedia Category:Computer science books (article titles))"
+  },
+  {
+   "name": "The Tao of Programming",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "The Tao of Programming (Wikipedia Category:Computer science books (article titles))"
+  },
+  {
+   "name": "The Visualization Handbook",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "The Visualization Handbook (Wikipedia Category:Computer science books (article titles))"
+  },
+  {
+   "name": "Turtle Geometry",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Turtle Geometry (Wikipedia Category:Computer science books (article titles))"
+  },
+  {
+   "name": "Types and Programming Languages",
+   "aliases": [
+    "TAPL"
+   ],
+   "judge": "race",
+   "evidence": "Types and Programming Languages (Wikipedia Category:Computer science books (article titles))"
+  },
+  {
+   "name": "Unifying Theories of Programming",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Unifying Theories of Programming (Wikipedia Category:Computer science books (article titles))"
+  },
+  {
+   "name": "Walls and Mirrors",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Walls and Mirrors (Wikipedia Category:Computer science books (article titles))"
+  },
+  {
+   "name": "You Look Like a Thing and I Love You",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "You Look Like a Thing and I Love You (Wikipedia Category:Computer science books (article titles))"
+  },
+  {
+   "name": "Inside Macintosh",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Inside Macintosh (Wikipedia Category:Addison-Wesley books (article titles))"
+  },
+  {
+   "name": "TCP/IP Illustrated",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "TCP/IP Illustrated (Wikipedia Category:Addison-Wesley books (article titles))"
+  },
+  {
+   "name": "The Unix System",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "The Unix System (Wikipedia Category:Addison-Wesley books (article titles))"
+  },
+  {
+   "name": "The Wiki Way",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "The Wiki Way (Wikipedia Category:Addison-Wesley books (article titles))"
+  },
+  {
+   "name": "Quantum Computing Since Democritus",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Quantum Computing Since Democritus (Wikipedia Category:Books about science (article titles))"
+  },
+  {
+   "name": "Quantum Supremacy",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Quantum Supremacy (Wikipedia Category:Books about science (article titles))"
+  }
+ ],
+ "womm_candidates": [
+  "Structure and Interpretation of Computer Programs",
+  "Compilers: Principles, Techniques, and Tools",
+  "The Mythical Man-Month"
+ ],
+ "bitflip_candidates": [
+  "The Preparation of Programs for an Electronic Digital Computer",
+  "A Commentary on the UNIX Operating System",
+  "Why's (poignant) Guide to Ruby"
+ ]
+}

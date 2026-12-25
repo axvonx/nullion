@@ -1,0 +1,96 @@
+{
+ "error": "`/opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion-wt-bank/scripts/harvest.py open-source-developer` exited 1: ain()\n    ~~~~^^\n  File \"/Users/axvon/nullion-wt-bank/scripts/harvest.py\", line 381, in main\n    sections.append((f\"{spec['tree']}/{spec['file']} (registry lines)\", extract(spec), BATCH))\n                                                                        ~~~~~~~^^^^^^\n  File \"/Users/axvon/nullion-wt-bank/scripts/harvest.py\", line 309, in extract\n    raise RuntimeError(f\"extract file {f} does not exist (add the repo to sparse, or fix the path)\")\nRuntimeError: extract file /Users/axvon/nullion-corpora/src/linux-maintainers/MAINTAINERS does not exist (add the repo to sparse, or fix the path)",
+ "plan": {
+  "sparse": [
+   {
+    "repo": "torvalds/linux",
+    "dir": "linux-maintainers",
+    "paths": [
+     "scripts"
+    ]
+   },
+   {
+    "repo": "nodejs/node",
+    "dir": "node-people",
+    "paths": [
+     "doc/contributing"
+    ]
+   },
+   {
+    "repo": "freebsd/freebsd-src",
+    "dir": "freebsd-calendar",
+    "paths": [
+     "usr.bin/calendar/calendars"
+    ]
+   }
+  ],
+  "extract": [
+   {
+    "tree": "src/linux-maintainers",
+    "file": "MAINTAINERS",
+    "regex": "^M:\\s+\"?([^<\"]+?)\"?\\s*<",
+    "partial": "only the M: (maintainer) lines name people who maintain a subsystem; section titles, lists, reviewers, trees and file patterns are not people"
+   },
+   {
+    "tree": "src/node-people",
+    "file": "README.md",
+    "regex": "^\\s*\\*\\*([^*]+)\\*\\*\\s*(?:<|&lt;)",
+    "partial": "only the bolded names in the collaborator and steering committee lists are people; the rest of the README is prose and links"
+   },
+   {
+    "tree": "src/freebsd-calendar",
+    "file": "usr.bin/calendar/calendars/calendar.freebsd",
+    "regex": "^\\d\\d/\\d\\d\\*?\\s+(.+?)\\s+(?:<[^>]*>\\s+)?born\\b",
+    "partial": "only the dated birthday rows name FreeBSD committers; comments and preprocessor lines are not people"
+   }
+  ],
+  "wiki": [
+   "Category:Free software programmers",
+   "Category:Linux kernel programmers",
+   "Category:Kernel programmers",
+   "Category:Programming language designers",
+   "Category:Compiler developers",
+   "Category:Google employees"
+  ],
+  "wikilist": [
+   "List of programmers"
+  ],
+  "covers": {
+   "kernels and operating systems": [
+    "Category:Free software programmers",
+    "Category:Linux kernel programmers",
+    "Category:Kernel programmers",
+    "src/linux-maintainers",
+    "src/freebsd-calendar",
+    "List of programmers"
+   ],
+   "programming languages and runtimes": [
+    "Category:Programming language designers",
+    "Category:Free software programmers",
+    "src/node-people",
+    "List of programmers"
+   ],
+   "compilers, editors and developer tools": [
+    "Category:Compiler developers",
+    "Category:Free software programmers",
+    "Category:Google employees",
+    "List of programmers"
+   ],
+   "web frameworks and libraries": [
+    "Category:Free software programmers",
+    "Category:Google employees",
+    "src/node-people",
+    "List of programmers"
+   ],
+   "servers, databases and networking": [
+    "Category:Free software programmers",
+    "src/linux-maintainers",
+    "List of programmers"
+   ],
+   "applications, media and desktops": [
+    "Category:Free software programmers",
+    "List of programmers"
+   ]
+  }
+ }
+}

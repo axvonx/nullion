@@ -1,0 +1,150 @@
+[
+ {
+  "name": "BRBSRCINJ_EL1",
+  "aliases": [
+   "BRBSRCINJ"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "MPAMVPMV_EL2",
+  "aliases": [
+   "MPAMVPMV"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "mcause",
+  "aliases": [
+   "machine cause register"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "HFGRTR_EL2",
+  "aliases": [
+   "HFGRTR",
+   "HFGRTR2_EL2"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "ancillary state register",
+  "aliases": [
+   "ASR",
+   "ASR1"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "FPMR",
+  "aliases": [
+   "floating-point mode register"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "hgeie",
+  "aliases": [
+   "hypervisor guest external interrupt enable"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "tile register",
+  "aliases": [
+   "TMM0",
+   "TMM"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "LORSA_EL1",
+  "aliases": [
+   "LORSA"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "mie",
+  "aliases": [
+   "mieh"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "PMSEVFR_EL1",
+  "aliases": [
+   "PMSEVFR"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "PMZR_EL0",
+  "aliases": [
+   "PMZR"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "shadow register",
+  "aliases": [
+   "alternate register",
+   "banked register",
+   "shadow registers"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "ICH_MISR_EL2",
+  "aliases": [
+   "ICH_MISR"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "memory address register",
+  "aliases": [
+   "MAR"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "hvien",
+  "aliases": [
+   "hvienh"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "seed CSR",
+  "aliases": [
+   "entropy source register"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "ICC_IAFFIDR_EL1",
+  "aliases": [
+   "ICC_IAFFIDR"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "trap base register",
+  "aliases": [
+   "TBR",
+   "TBA",
+   "trap base address register",
+   "trap base address"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "RCWSMASK_EL1",
+  "aliases": [
+   "RCWSMASK"
+  ],
+  "tier": "Heisenbug"
+ }
+]

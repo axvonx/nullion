@@ -1,0 +1,5530 @@
+{
+ ".scr": {
+  "score": 2.67,
+  "confidence": 0.48
+ },
+ ".hpp": {
+  "score": 1.87,
+  "confidence": 0.43
+ },
+ ".go": {
+  "score": 1.73,
+  "confidence": 0.45
+ },
+ ".cs": {
+  "score": 1.84,
+  "confidence": 0.5
+ },
+ ".swift": {
+  "score": 1.05,
+  "confidence": 0.66
+ },
+ ".kt": {
+  "score": 1.0,
+  "confidence": 0.66
+ },
+ ".lua": {
+  "score": 1.83,
+  "confidence": 0.53
+ },
+ ".awk": {
+  "score": 1.41,
+  "confidence": 0.6
+ },
+ ".ahk": {
+  "score": 1.31,
+  "confidence": 0.76
+ },
+ ".ipa": {
+  "score": 2.16,
+  "confidence": 0.6
+ },
+ ".pkg": {
+  "score": 2.96,
+  "confidence": 0.64
+ },
+ ".appimage": {
+  "score": 2.03,
+  "confidence": 0.64
+ },
+ ".img": {
+  "score": 2.17,
+  "confidence": 0.41
+ },
+ ".vhd": {
+  "score": 1.43,
+  "confidence": 0.61
+ },
+ ".inf": {
+  "score": 2.37,
+  "confidence": 0.52
+ },
+ ".reg": {
+  "score": 2.65,
+  "confidence": 0.56
+ },
+ ".log": {
+  "score": 1.76,
+  "confidence": 0.53
+ },
+ ".dmp": {
+  "score": 2.08,
+  "confidence": 0.42
+ },
+ ".swp": {
+  "score": 1.57,
+  "confidence": 0.58
+ },
+ ".bak": {
+  "score": 1.88,
+  "confidence": 0.46
+ },
+ ".cache": {
+  "score": 1.18,
+  "confidence": 0.7
+ },
+ ".xml": {
+  "score": 1.24,
+  "confidence": 0.66
+ },
+ ".aspx": {
+  "score": 2.13,
+  "confidence": 0.38
+ },
+ ".bas": {
+  "score": 1.32,
+  "confidence": 0.66
+ },
+ ".csproj": {
+  "score": 1.58,
+  "confidence": 0.62
+ },
+ ".exe": {
+  "score": 6.53,
+  "confidence": 0.75
+ },
+ ".dll": {
+  "score": 4.31,
+  "confidence": 0.46
+ },
+ ".bat": {
+  "score": 3.72,
+  "confidence": 0.43
+ },
+ ".msi": {
+  "score": 4.19,
+  "confidence": 0.44
+ },
+ ".iso": {
+  "score": 3.34,
+  "confidence": 0.44
+ },
+ ".sh": {
+  "score": 3.66,
+  "confidence": 0.5
+ },
+ ".py": {
+  "score": 3.43,
+  "confidence": 0.1
+ },
+ ".java": {
+  "score": 2.3,
+  "confidence": 0.34
+ },
+ ".js": {
+  "score": 2.62,
+  "confidence": 0.36
+ },
+ ".json": {
+  "score": 1.32,
+  "confidence": 0.65
+ },
+ ".ini": {
+  "score": 2.98,
+  "confidence": 0.45
+ },
+ ".sys": {
+  "score": 3.29,
+  "confidence": 0.52
+ },
+ ".apk": {
+  "score": 4.16,
+  "confidence": 0.46
+ },
+ ".dmg": {
+  "score": 3.24,
+  "confidence": 0.53
+ },
+ ".cfg": {
+  "score": 2.64,
+  "confidence": 0.42
+ },
+ ".jar": {
+  "score": 3.69,
+  "confidence": 0.26
+ },
+ ".out": {
+  "score": 2.56,
+  "confidence": 0.52
+ },
+ ".o": {
+  "score": 2.56,
+  "confidence": 0.48
+ },
+ ".class": {
+  "score": 2.58,
+  "confidence": 0.42
+ },
+ ".c": {
+  "score": 1.6,
+  "confidence": 0.6
+ },
+ ".h": {
+  "score": 2.5,
+  "confidence": 0.19
+ },
+ ".cpp": {
+  "score": 2.37,
+  "confidence": 0.28
+ },
+ ".rs": {
+  "score": 1.25,
+  "confidence": 0.6
+ },
+ ".asm": {
+  "score": 2.13,
+  "confidence": 0.38
+ },
+ ".ts": {
+  "score": 1.45,
+  "confidence": 0.52
+ },
+ ".php": {
+  "score": 2.64,
+  "confidence": 0.38
+ },
+ ".cmd": {
+  "score": 3.11,
+  "confidence": 0.55
+ },
+ ".ps1": {
+  "score": 2.77,
+  "confidence": 0.67
+ },
+ ".vbs": {
+  "score": 3.05,
+  "confidence": 0.56
+ },
+ ".rb": {
+  "score": 2.1,
+  "confidence": 0.42
+ },
+ ".dat": {
+  "score": 2.49,
+  "confidence": 0.45
+ },
+ ".tmp": {
+  "score": 2.83,
+  "confidence": 0.32
+ },
+ ".conf": {
+  "score": 2.65,
+  "confidence": 0.43
+ },
+ ".yaml": {
+  "score": 1.23,
+  "confidence": 0.66
+ },
+ ".yml": {
+  "score": 1.57,
+  "confidence": 0.58
+ },
+ ".toml": {
+  "score": 1.21,
+  "confidence": 0.67
+ },
+ ".properties": {
+  "score": 1.61,
+  "confidence": 0.6
+ },
+ ".tf": {
+  "score": 1.06,
+  "confidence": 0.48
+ },
+ ".tsx": {
+  "score": 1.01,
+  "confidence": 0.67
+ },
+ ".vue": {
+  "score": 0.99,
+  "confidence": 0.7
+ },
+ ".so": {
+  "score": 3.28,
+  "confidence": 0.56
+ },
+ ".deb": {
+  "score": 2.94,
+  "confidence": 0.66
+ },
+ ".rpm": {
+  "score": 2.79,
+  "confidence": 0.66
+ },
+ ".lnk": {
+  "score": 2.32,
+  "confidence": 0.56
+ },
+ ".com": {
+  "score": 2.04,
+  "confidence": 0.42
+ },
+ ".app": {
+  "score": 3.77,
+  "confidence": 0.26
+ },
+ ".bin": {
+  "score": 2.81,
+  "confidence": 0.53
+ },
+ ".obj": {
+  "score": 2.4,
+  "confidence": 0.46
+ },
+ ".pyc": {
+  "score": 2.64,
+  "confidence": 0.47
+ },
+ ".wasm": {
+  "score": 1.84,
+  "confidence": 0.51
+ },
+ ".dart": {
+  "score": 0.78,
+  "confidence": 0.72
+ },
+ ".el": {
+  "score": 1.14,
+  "confidence": 0.44
+ },
+ ".ex": {
+  "score": 1.36,
+  "confidence": 0.5
+ },
+ ".exs": {
+  "score": 0.82,
+  "confidence": 0.58
+ },
+ ".fs": {
+  "score": 1.28,
+  "confidence": 0.58
+ },
+ ".jsp": {
+  "score": 1.76,
+  "confidence": 0.54
+ },
+ ".lisp": {
+  "score": 1.19,
+  "confidence": 0.63
+ },
+ ".m": {
+  "score": 1.85,
+  "confidence": 0.38
+ },
+ ".proto": {
+  "score": 1.11,
+  "confidence": 0.64
+ },
+ ".r": {
+  "score": 1.83,
+  "confidence": 0.4
+ },
+ ".res": {
+  "score": 1.89,
+  "confidence": 0.45
+ },
+ ".sql": {
+  "score": 1.59,
+  "confidence": 0.55
+ },
+ ".vb": {
+  "score": 1.48,
+  "confidence": 0.62
+ },
+ ".xslt": {
+  "score": 0.79,
+  "confidence": 0.72
+ },
+ ".zig": {
+  "score": 0.68,
+  "confidence": 0.66
+ },
+ "._coffee": {
+  "score": 0.38,
+  "confidence": 0.82
+ },
+ ".bash": {
+  "score": 1.8,
+  "confidence": 0.5
+ },
+ ".cgi": {
+  "score": 1.91,
+  "confidence": 0.48
+ },
+ ".cmake": {
+  "score": 1.42,
+  "confidence": 0.63
+ },
+ ".command": {
+  "score": 1.79,
+  "confidence": 0.57
+ },
+ ".cue": {
+  "score": 0.73,
+  "confidence": 0.74
+ },
+ ".env": {
+  "score": 1.91,
+  "confidence": 0.48
+ },
+ ".f": {
+  "score": 1.17,
+  "confidence": 0.43
+ },
+ ".gradle": {
+  "score": 1.56,
+  "confidence": 0.52
+ },
+ ".hs": {
+  "score": 0.53,
+  "confidence": 0.74
+ },
+ ".ipynb": {
+  "score": 1.29,
+  "confidence": 0.64
+ },
+ ".jsx": {
+  "score": 1.35,
+  "confidence": 0.62
+ },
+ ".mk": {
+  "score": 1.12,
+  "confidence": 0.45
+ },
+ ".ml": {
+  "score": 1.12,
+  "confidence": 0.44
+ },
+ ".mm": {
+  "score": 1.17,
+  "confidence": 0.58
+ },
+ ".pro": {
+  "score": 1.42,
+  "confidence": 0.57
+ },
+ ".sln": {
+  "score": 1.65,
+  "confidence": 0.55
+ },
+ ".tcsh": {
+  "score": 1.21,
+  "confidence": 0.64
+ },
+ ".tfstate": {
+  "score": 0.38,
+  "confidence": 0.83
+ },
+ ".tmpl": {
+  "score": 0.91,
+  "confidence": 0.68
+ },
+ ".tpl": {
+  "score": 0.69,
+  "confidence": 0.64
+ },
+ ".url": {
+  "score": 1.31,
+  "confidence": 0.68
+ },
+ ".vba": {
+  "score": 1.09,
+  "confidence": 0.75
+ },
+ ".vim": {
+  "score": 0.7,
+  "confidence": 0.67
+ },
+ ".vs": {
+  "score": 1.4,
+  "confidence": 0.58
+ },
+ ".workflow": {
+  "score": 0.82,
+  "confidence": 0.7
+ },
+ ".xaml": {
+  "score": 1.21,
+  "confidence": 0.73
+ },
+ ".xsd": {
+  "score": 0.78,
+  "confidence": 0.62
+ },
+ ".xsl": {
+  "score": 0.81,
+  "confidence": 0.74
+ },
+ ".y": {
+  "score": 0.71,
+  "confidence": 0.68
+ },
+ ".zone": {
+  "score": 0.3,
+  "confidence": 0.88
+ },
+ ".zsh": {
+  "score": 1.85,
+  "confidence": 0.5
+ },
+ ".meta": {
+  "score": 0.91,
+  "confidence": 0.68
+ },
+ ".dylib": {
+  "score": 2.31,
+  "confidence": 0.64
+ },
+ ".ko": {
+  "score": 1.73,
+  "confidence": 0.54
+ },
+ ".ascx": {
+  "score": 0.99,
+  "confidence": 0.73
+ },
+ ".ashx": {
+  "score": 1.07,
+  "confidence": 0.69
+ },
+ ".ax": {
+  "score": 1.06,
+  "confidence": 0.63
+ },
+ ".cbl": {
+  "score": 0.62,
+  "confidence": 0.7
+ },
+ ".do": {
+  "score": 1.7,
+  "confidence": 0.4
+ },
+ ".elc": {
+  "score": 0.86,
+  "confidence": 0.74
+ },
+ ".erl": {
+  "score": 0.69,
+  "confidence": 0.66
+ },
+ ".es6": {
+  "score": 1.02,
+  "confidence": 0.64
+ },
+ ".evtx": {
+  "score": 1.34,
+  "confidence": 0.62
+ },
+ ".f90": {
+  "score": 0.82,
+  "confidence": 0.6
+ },
+ ".for": {
+  "score": 1.07,
+  "confidence": 0.46
+ },
+ ".hta": {
+  "score": 1.35,
+  "confidence": 0.7
+ },
+ ".jl": {
+  "score": 1.02,
+  "confidence": 0.62
+ },
+ ".jnlp": {
+  "score": 1.05,
+  "confidence": 0.76
+ },
+ ".kv": {
+  "score": 0.62,
+  "confidence": 0.7
+ },
+ ".ll": {
+  "score": 1.6,
+  "confidence": 0.24
+ },
+ ".nds": {
+  "score": 0.53,
+  "confidence": 0.74
+ },
+ ".nim": {
+  "score": 0.56,
+  "confidence": 0.76
+ },
+ ".pas": {
+  "score": 1.1,
+  "confidence": 0.7
+ },
+ ".rc": {
+  "score": 1.23,
+  "confidence": 0.65
+ },
+ ".rkt": {
+  "score": 0.82,
+  "confidence": 0.71
+ },
+ ".run": {
+  "score": 1.72,
+  "confidence": 0.54
+ },
+ ".st": {
+  "score": 1.22,
+  "confidence": 0.55
+ },
+ ".spin": {
+  "score": 0.47,
+  "confidence": 0.76
+ },
+ ".svc": {
+  "score": 1.12,
+  "confidence": 0.7
+ },
+ ".svelte": {
+  "score": 0.73,
+  "confidence": 0.7
+ },
+ ".ui": {
+  "score": 1.12,
+  "confidence": 0.62
+ },
+ ".vbproj": {
+  "score": 1.31,
+  "confidence": 0.72
+ },
+ ".vmx": {
+  "score": 1.28,
+  "confidence": 0.68
+ },
+ ".v": {
+  "score": 1.32,
+  "confidence": 0.52
+ },
+ ".vsix": {
+  "score": 1.71,
+  "confidence": 0.6
+ },
+ ".ws": {
+  "score": 0.97,
+  "confidence": 0.55
+ },
+ ".xex": {
+  "score": 0.79,
+  "confidence": 0.74
+ },
+ ".4gl": {
+  "score": 0.24,
+  "confidence": 0.9
+ },
+ ".8xp": {
+  "score": 0.35,
+  "confidence": 0.85
+ },
+ ".Dsr": {
+  "score": 0.36,
+  "confidence": 0.84
+ },
+ "._ls": {
+  "score": 0.45,
+  "confidence": 0.76
+ },
+ ".abap": {
+  "score": 0.43,
+  "confidence": 0.8
+ },
+ ".ada": {
+  "score": 0.48,
+  "confidence": 0.76
+ },
+ ".adb": {
+  "score": 0.53,
+  "confidence": 0.75
+ },
+ ".adml": {
+  "score": 0.9,
+  "confidence": 0.55
+ },
+ ".admx": {
+  "score": 0.98,
+  "confidence": 0.66
+ },
+ ".ads": {
+  "score": 0.87,
+  "confidence": 0.57
+ },
+ ".aidl": {
+  "score": 0.48,
+  "confidence": 0.78
+ },
+ ".aj": {
+  "score": 0.43,
+  "confidence": 0.81
+ },
+ ".ant": {
+  "score": 0.64,
+  "confidence": 0.68
+ },
+ ".apl": {
+  "score": 0.65,
+  "confidence": 0.7
+ },
+ ".applescript": {
+  "score": 1.05,
+  "confidence": 0.78
+ },
+ ".as": {
+  "score": 1.31,
+  "confidence": 0.56
+ },
+ ".asmx": {
+  "score": 1.15,
+  "confidence": 0.72
+ },
+ ".drv": {
+  "score": 2.06,
+  "confidence": 0.43
+ },
+ ".vmdk": {
+  "score": 1.32,
+  "confidence": 0.68
+ },
+ ".plist": {
+  "score": 2.02,
+  "confidence": 0.64
+ },
+ ".elf": {
+  "score": 1.91,
+  "confidence": 0.48
+ },
+ ".qcow2": {
+  "score": 0.91,
+  "confidence": 0.66
+ },
+ ".efi": {
+  "score": 1.65,
+  "confidence": 0.58
+ },
+ ".kext": {
+  "score": 1.45,
+  "confidence": 0.66
+ },
+ ".a": {
+  "score": 1.79,
+  "confidence": 0.43
+ },
+ ".lib": {
+  "score": 2.92,
+  "confidence": 0.38
+ },
+ ".pyo": {
+  "score": 1.17,
+  "confidence": 0.72
+ },
+ ".pyd": {
+  "score": 1.32,
+  "confidence": 0.72
+ },
+ ".cc": {
+  "score": 1.54,
+  "confidence": 0.46
+ },
+ ".php3": {
+  "score": 0.94,
+  "confidence": 0.7
+ },
+ ".scala": {
+  "score": 1.04,
+  "confidence": 0.66
+ },
+ ".psm1": {
+  "score": 1.53,
+  "confidence": 0.61
+ },
+ ".pl": {
+  "score": 2.17,
+  "confidence": 0.38
+ },
+ ".pm": {
+  "score": 1.59,
+  "confidence": 0.54
+ },
+ ".ksh": {
+  "score": 1.37,
+  "confidence": 0.63
+ },
+ ".msix": {
+  "score": 2.34,
+  "confidence": 0.62
+ },
+ ".vhdx": {
+  "score": 1.38,
+  "confidence": 0.65
+ },
+ ".vdi": {
+  "score": 0.97,
+  "confidence": 0.72
+ },
+ ".wim": {
+  "score": 1.36,
+  "confidence": 0.64
+ },
+ ".manifest": {
+  "score": 1.81,
+  "confidence": 0.53
+ },
+ ".pif": {
+  "score": 1.67,
+  "confidence": 0.58
+ },
+ ".asax": {
+  "score": 1.02,
+  "confidence": 0.72
+ },
+ ".asp": {
+  "score": 1.62,
+  "confidence": 0.6
+ },
+ ".astro": {
+  "score": 0.43,
+  "confidence": 0.8
+ },
+ ".au3": {
+  "score": 0.78,
+  "confidence": 0.78
+ },
+ ".avs": {
+  "score": 0.84,
+  "confidence": 0.6
+ },
+ ".aw": {
+  "score": 0.66,
+  "confidence": 0.67
+ },
+ ".axs": {
+  "score": 0.83,
+  "confidence": 0.57
+ },
+ ".bb": {
+  "score": 0.54,
+  "confidence": 0.76
+ },
+ ".bbappend": {
+  "score": 0.18,
+  "confidence": 0.92
+ },
+ ".bend": {
+  "score": 0.37,
+  "confidence": 0.84
+ },
+ ".bicep": {
+  "score": 0.4,
+  "confidence": 0.81
+ },
+ ".bones": {
+  "score": 0.35,
+  "confidence": 0.82
+ },
+ ".boot": {
+  "score": 0.98,
+  "confidence": 0.64
+ },
+ ".bs": {
+  "score": 0.72,
+  "confidence": 0.65
+ },
+ ".bzl": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ ".c++": {
+  "score": 0.85,
+  "confidence": 0.6
+ },
+ ".cabal": {
+  "score": 0.56,
+  "confidence": 0.74
+ },
+ ".carbon": {
+  "score": 0.21,
+  "confidence": 0.9
+ },
+ ".cats": {
+  "score": 0.37,
+  "confidence": 0.8
+ },
+ ".cjs": {
+  "score": 1.01,
+  "confidence": 0.67
+ },
+ ".cl": {
+  "score": 1.34,
+  "confidence": 0.47
+ },
+ ".clj": {
+  "score": 0.82,
+  "confidence": 0.68
+ },
+ ".cljs": {
+  "score": 0.65,
+  "confidence": 0.69
+ },
+ ".cls": {
+  "score": 1.51,
+  "confidence": 0.49
+ },
+ ".clue": {
+  "score": 0.4,
+  "confidence": 0.8
+ },
+ ".cob": {
+  "score": 0.51,
+  "confidence": 0.78
+ },
+ ".frag": {
+  "score": 0.48,
+  "confidence": 0.76
+ },
+ ".frm": {
+  "score": 1.15,
+  "confidence": 0.7
+ },
+ ".gcode": {
+  "score": 0.48,
+  "confidence": 0.77
+ },
+ ".gemspec": {
+  "score": 0.97,
+  "confidence": 0.72
+ },
+ ".gf": {
+  "score": 0.46,
+  "confidence": 0.76
+ },
+ ".gi": {
+  "score": 0.72,
+  "confidence": 0.65
+ },
+ ".glsl": {
+  "score": 0.63,
+  "confidence": 0.7
+ },
+ ".gp": {
+  "score": 0.72,
+  "confidence": 0.64
+ },
+ ".grace": {
+  "score": 0.31,
+  "confidence": 0.85
+ },
+ ".graphql": {
+  "score": 0.61,
+  "confidence": 0.7
+ },
+ ".groovy": {
+  "score": 0.95,
+  "confidence": 0.72
+ },
+ ".gs": {
+  "score": 0.83,
+  "confidence": 0.6
+ },
+ ".haml": {
+  "score": 0.47,
+  "confidence": 0.79
+ },
+ ".hats": {
+  "score": 0.33,
+  "confidence": 0.86
+ },
+ ".hip": {
+  "score": 0.6,
+  "confidence": 0.72
+ },
+ ".hlsl": {
+  "score": 0.49,
+  "confidence": 0.78
+ },
+ ".i": {
+  "score": 1.52,
+  "confidence": 0.23
+ },
+ ".icl": {
+  "score": 0.96,
+  "confidence": 0.67
+ },
+ ".icls": {
+  "score": 0.42,
+  "confidence": 0.78
+ },
+ ".inl": {
+  "score": 1.02,
+  "confidence": 0.6
+ },
+ ".ino": {
+  "score": 1.17,
+  "confidence": 0.71
+ },
+ ".j2": {
+  "score": 0.54,
+  "confidence": 0.76
+ },
+ ".jcl": {
+  "score": 0.79,
+  "confidence": 0.61
+ },
+ ".jinja": {
+  "score": 0.39,
+  "confidence": 0.83
+ },
+ ".json5": {
+  "score": 0.33,
+  "confidence": 0.86
+ },
+ ".jsonc": {
+  "score": 0.57,
+  "confidence": 0.74
+ },
+ ".kit": {
+  "score": 0.91,
+  "confidence": 0.66
+ },
+ ".launch": {
+  "score": 1.37,
+  "confidence": 0.7
+ },
+ ".ld": {
+  "score": 0.99,
+  "confidence": 0.52
+ },
+ ".lds": {
+  "score": 0.89,
+  "confidence": 0.58
+ },
+ ".lean": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ ".leo": {
+  "score": 0.53,
+  "confidence": 0.76
+ },
+ ".liquid": {
+  "score": 0.36,
+  "confidence": 0.84
+ },
+ ".lp": {
+  "score": 0.8,
+  "confidence": 0.61
+ },
+ ".lsp": {
+  "score": 1.08,
+  "confidence": 0.46
+ },
+ ".matlab": {
+  "score": 0.84,
+  "confidence": 0.69
+ },
+ ".metal": {
+  "score": 0.52,
+  "confidence": 0.75
+ },
+ ".mo": {
+  "score": 1.44,
+  "confidence": 0.54
+ },
+ ".mp": {
+  "score": 1.14,
+  "confidence": 0.41
+ },
+ ".mpl": {
+  "score": 0.84,
+  "confidence": 0.58
+ },
+ ".mps": {
+  "score": 0.68,
+  "confidence": 0.69
+ },
+ ".mt": {
+  "score": 0.65,
+  "confidence": 0.69
+ },
+ ".mts": {
+  "score": 0.44,
+  "confidence": 0.79
+ },
+ ".mu": {
+  "score": 0.48,
+  "confidence": 0.74
+ },
+ ".nf": {
+  "score": 0.94,
+  "confidence": 0.52
+ },
+ ".ninja": {
+  "score": 0.43,
+  "confidence": 0.79
+ },
+ ".nix": {
+  "score": 0.69,
+  "confidence": 0.66
+ },
+ ".nl": {
+  "score": 0.85,
+  "confidence": 0.6
+ },
+ ".nr": {
+  "score": 0.66,
+  "confidence": 0.68
+ },
+ ".nsi": {
+  "score": 1.2,
+  "confidence": 0.72
+ },
+ ".code-snippets": {
+  "score": 0.4,
+  "confidence": 0.8
+ },
+ ".code-workspace": {
+  "score": 0.98,
+  "confidence": 0.7
+ },
+ ".coq": {
+  "score": 0.29,
+  "confidence": 0.88
+ },
+ ".cr": {
+  "score": 1.44,
+  "confidence": 0.56
+ },
+ ".csh": {
+  "score": 1.48,
+  "confidence": 0.61
+ },
+ ".cshtml": {
+  "score": 0.96,
+  "confidence": 0.72
+ },
+ ".ctl": {
+  "score": 1.25,
+  "confidence": 0.64
+ },
+ ".cxx": {
+  "score": 1.17,
+  "confidence": 0.62
+ },
+ ".d": {
+  "score": 1.83,
+  "confidence": 0.38
+ },
+ ".desktop": {
+  "score": 2.1,
+  "confidence": 0.62
+ },
+ ".di": {
+  "score": 1.01,
+  "confidence": 0.52
+ },
+ ".dm": {
+  "score": 0.93,
+  "confidence": 0.54
+ },
+ ".dockerfile": {
+  "score": 1.8,
+  "confidence": 0.51
+ },
+ ".dof": {
+  "score": 0.71,
+  "confidence": 0.66
+ },
+ ".dsl": {
+  "score": 0.68,
+  "confidence": 0.68
+ },
+ ".dsp": {
+  "score": 0.89,
+  "confidence": 0.67
+ },
+ ".ebuild": {
+  "score": 0.76,
+  "confidence": 0.62
+ },
+ ".ec": {
+  "score": 0.88,
+  "confidence": 0.59
+ },
+ ".ejs": {
+  "score": 0.72,
+  "confidence": 0.65
+ },
+ ".erb": {
+  "score": 0.69,
+  "confidence": 0.66
+ },
+ ".es": {
+  "score": 1.33,
+  "confidence": 0.32
+ },
+ ".f77": {
+  "score": 0.31,
+  "confidence": 0.86
+ },
+ ".fan": {
+  "score": 0.37,
+  "confidence": 0.82
+ },
+ ".feature": {
+  "score": 0.53,
+  "confidence": 0.77
+ },
+ ".fir": {
+  "score": 0.69,
+  "confidence": 0.66
+ },
+ ".sieve": {
+  "score": 0.25,
+  "confidence": 0.9
+ },
+ ".sip": {
+  "score": 0.61,
+  "confidence": 0.72
+ },
+ ".smali": {
+  "score": 0.67,
+  "confidence": 0.68
+ },
+ ".smt": {
+  "score": 0.67,
+  "confidence": 0.66
+ },
+ ".snippet": {
+  "score": 0.32,
+  "confidence": 0.86
+ },
+ ".snippets": {
+  "score": 0.37,
+  "confidence": 0.84
+ },
+ ".sparql": {
+  "score": 0.11,
+  "confidence": 0.96
+ },
+ ".spec": {
+  "score": 1.08,
+  "confidence": 0.68
+ },
+ ".story": {
+  "score": 0.24,
+  "confidence": 0.89
+ },
+ ".sw": {
+  "score": 1.07,
+  "confidence": 0.44
+ },
+ ".sysml": {
+  "score": 0.39,
+  "confidence": 0.8
+ },
+ ".tcl": {
+  "score": 1.44,
+  "confidence": 0.67
+ },
+ ".td": {
+  "score": 0.79,
+  "confidence": 0.62
+ },
+ ".textproto": {
+  "score": 0.31,
+  "confidence": 0.86
+ },
+ ".tfvars": {
+  "score": 0.82,
+  "confidence": 0.68
+ },
+ ".thrift": {
+  "score": 0.38,
+  "confidence": 0.82
+ },
+ ".tm": {
+  "score": 0.95,
+  "confidence": 0.54
+ },
+ ".tmLanguage": {
+  "score": 0.56,
+  "confidence": 0.74
+ },
+ ".tmTheme": {
+  "score": 0.76,
+  "confidence": 0.64
+ },
+ ".tmux": {
+  "score": 0.76,
+  "confidence": 0.63
+ },
+ ".tps": {
+  "score": 0.4,
+  "confidence": 0.82
+ },
+ ".tscn": {
+  "score": 0.72,
+  "confidence": 0.73
+ },
+ ".tsp": {
+  "score": 0.79,
+  "confidence": 0.62
+ },
+ ".twig": {
+  "score": 0.47,
+  "confidence": 0.78
+ },
+ ".uc": {
+  "score": 0.69,
+  "confidence": 0.68
+ },
+ ".opencl": {
+  "score": 0.45,
+  "confidence": 0.78
+ },
+ ".pac": {
+  "score": 1.14,
+  "confidence": 0.62
+ },
+ ".pd": {
+  "score": 1.06,
+  "confidence": 0.46
+ },
+ ".php5": {
+  "score": 0.97,
+  "confidence": 0.72
+ },
+ ".phps": {
+  "score": 0.78,
+  "confidence": 0.7
+ },
+ ".phtml": {
+  "score": 1.36,
+  "confidence": 0.67
+ },
+ ".plot": {
+  "score": 0.4,
+  "confidence": 0.8
+ },
+ ".pls": {
+  "score": 0.9,
+  "confidence": 0.56
+ },
+ ".pp": {
+  "score": 1.02,
+  "confidence": 0.52
+ },
+ ".psd1": {
+  "score": 1.49,
+  "confidence": 0.62
+ },
+ ".pt": {
+  "score": 0.92,
+  "confidence": 0.55
+ },
+ ".pug": {
+  "score": 0.41,
+  "confidence": 0.8
+ },
+ ".pyi": {
+  "score": 0.93,
+  "confidence": 0.7
+ },
+ ".pyw": {
+  "score": 1.87,
+  "confidence": 0.53
+ },
+ ".pyx": {
+  "score": 1.01,
+  "confidence": 0.68
+ },
+ ".rake": {
+  "score": 0.67,
+  "confidence": 0.68
+ },
+ ".resx": {
+  "score": 1.3,
+  "confidence": 0.7
+ },
+ ".s": {
+  "score": 1.73,
+  "confidence": 0.38
+ },
+ ".sas": {
+  "score": 0.95,
+  "confidence": 0.65
+ },
+ ".sbt": {
+  "score": 0.8,
+  "confidence": 0.62
+ },
+ ".sc": {
+  "score": 1.32,
+  "confidence": 0.55
+ },
+ ".sci": {
+  "score": 0.74,
+  "confidence": 0.66
+ },
+ ".scpt": {
+  "score": 1.13,
+  "confidence": 0.78
+ },
+ ".sd": {
+  "score": 0.86,
+  "confidence": 0.58
+ },
+ ".service": {
+  "score": 1.79,
+  "confidence": 0.48
+ },
+ ".hprof": {
+  "score": 0.62,
+  "confidence": 0.72
+ },
+ ".aux": {
+  "score": 0.63,
+  "confidence": 0.7
+ },
+ ".geo": {
+  "score": 0.42,
+  "confidence": 0.78
+ },
+ ".sty": {
+  "score": 0.53,
+  "confidence": 0.76
+ },
+ ".ocx": {
+  "score": 2.25,
+  "confidence": 0.58
+ },
+ ".cpl": {
+  "score": 1.98,
+  "confidence": 0.48
+ },
+ ".qcow": {
+  "score": 0.68,
+  "confidence": 0.67
+ },
+ ".mui": {
+  "score": 0.79,
+  "confidence": 0.6
+ },
+ ".hh": {
+  "score": 1.59,
+  "confidence": 0.52
+ },
+ ".php4": {
+  "score": 0.81,
+  "confidence": 0.6
+ },
+ ".sed": {
+  "score": 1.11,
+  "confidence": 0.47
+ },
+ ".vfd": {
+  "score": 0.57,
+  "confidence": 0.73
+ },
+ ".swm": {
+  "score": 1.16,
+  "confidence": 0.6
+ },
+ ".esd": {
+  "score": 1.22,
+  "confidence": 0.64
+ },
+ ".ccd": {
+  "score": 0.62,
+  "confidence": 0.71
+ },
+ ".adf": {
+  "score": 0.42,
+  "confidence": 0.81
+ },
+ ".adz": {
+  "score": 0.26,
+  "confidence": 0.9
+ },
+ ".mdmp": {
+  "score": 1.42,
+  "confidence": 0.61
+ },
+ ".nlm": {
+  "score": 0.9,
+  "confidence": 0.66
+ },
+ ".prc": {
+  "score": 1.07,
+  "confidence": 0.74
+ },
+ ".mex": {
+  "score": 0.81,
+  "confidence": 0.6
+ },
+ ".pcf": {
+  "score": 0.76,
+  "confidence": 0.63
+ },
+ ".3dsx": {
+  "score": 0.36,
+  "confidence": 0.83
+ },
+ ".3gx": {
+  "score": 0.47,
+  "confidence": 0.74
+ },
+ ".4th": {
+  "score": 0.3,
+  "confidence": 0.86
+ },
+ ".unity": {
+  "score": 0.75,
+  "confidence": 0.62
+ },
+ ".vala": {
+  "score": 0.29,
+  "confidence": 0.88
+ },
+ ".vcl": {
+  "score": 0.62,
+  "confidence": 0.7
+ },
+ ".vcxproj": {
+  "score": 1.11,
+  "confidence": 0.7
+ },
+ ".vdf": {
+  "score": 0.62,
+  "confidence": 0.7
+ },
+ ".vert": {
+  "score": 0.26,
+  "confidence": 0.9
+ },
+ ".vhdl": {
+  "score": 0.33,
+  "confidence": 0.84
+ },
+ ".vhost": {
+  "score": 0.56,
+  "confidence": 0.74
+ },
+ ".wast": {
+  "score": 0.2,
+  "confidence": 0.92
+ },
+ ".wat": {
+  "score": 0.34,
+  "confidence": 0.86
+ },
+ ".webmanifest": {
+  "score": 0.73,
+  "confidence": 0.73
+ },
+ ".wgsl": {
+  "score": 0.22,
+  "confidence": 0.91
+ },
+ ".wsdl": {
+  "score": 0.63,
+  "confidence": 0.7
+ },
+ ".wsf": {
+  "score": 1.52,
+  "confidence": 0.64
+ },
+ ".wsgi": {
+  "score": 0.52,
+  "confidence": 0.76
+ },
+ ".wxs": {
+  "score": 0.76,
+  "confidence": 0.62
+ },
+ ".xib": {
+  "score": 0.87,
+  "confidence": 0.75
+ },
+ ".xquery": {
+  "score": 0.32,
+  "confidence": 0.84
+ },
+ ".xul": {
+  "score": 0.49,
+  "confidence": 0.76
+ },
+ ".yacc": {
+  "score": 0.5,
+  "confidence": 0.77
+ },
+ ".yang": {
+  "score": 0.21,
+  "confidence": 0.91
+ },
+ ".yara": {
+  "score": 0.26,
+  "confidence": 0.88
+ },
+ ".ora": {
+  "score": 0.84,
+  "confidence": 0.6
+ },
+ ".bar": {
+  "score": 0.39,
+  "confidence": 0.8
+ },
+ ".vi": {
+  "score": 1.17,
+  "confidence": 0.44
+ },
+ ".nc": {
+  "score": 0.92,
+  "confidence": 0.57
+ },
+ ".nro": {
+  "score": 0.5,
+  "confidence": 0.76
+ },
+ ".nrx": {
+  "score": 0.45,
+  "confidence": 0.78
+ },
+ ".nsp": {
+  "score": 0.41,
+  "confidence": 0.81
+ },
+ ".ovl": {
+  "score": 0.67,
+  "confidence": 0.67
+ },
+ ".oxt": {
+  "score": 0.85,
+  "confidence": 0.68
+ },
+ ".p": {
+  "score": 1.57,
+  "confidence": 0.48
+ },
+ ".pack": {
+  "score": 0.84,
+  "confidence": 0.69
+ },
+ ".pdb": {
+  "score": 1.79,
+  "confidence": 0.5
+ },
+ ".pet": {
+  "score": 0.63,
+  "confidence": 0.7
+ },
+ ".pli": {
+  "score": 0.61,
+  "confidence": 0.71
+ },
+ ".rdp": {
+  "score": 2.25,
+  "confidence": 0.49
+ },
+ ".rexx": {
+  "score": 0.67,
+  "confidence": 0.68
+ },
+ ".s7i": {
+  "score": 0.37,
+  "confidence": 0.84
+ },
+ ".sd7": {
+  "score": 0.31,
+  "confidence": 0.86
+ },
+ ".scm": {
+  "score": 0.92,
+  "confidence": 0.68
+ },
+ ".sl": {
+  "score": 1.23,
+  "confidence": 0.53
+ },
+ ".sno": {
+  "score": 0.26,
+  "confidence": 0.88
+ },
+ ".sps": {
+  "score": 0.65,
+  "confidence": 0.7
+ },
+ ".spt": {
+  "score": 0.59,
+  "confidence": 0.73
+ },
+ ".spv": {
+  "score": 0.89,
+  "confidence": 0.54
+ },
+ ".ssc": {
+  "score": 0.39,
+  "confidence": 0.82
+ },
+ ".swg": {
+  "score": 0.69,
+  "confidence": 0.68
+ },
+ ".tlb": {
+  "score": 0.93,
+  "confidence": 0.71
+ },
+ ".vbox": {
+  "score": 0.95,
+  "confidence": 0.72
+ },
+ ".als": {
+  "score": 0.55,
+  "confidence": 0.73
+ },
+ ".ampl": {
+  "score": 0.15,
+  "confidence": 0.94
+ },
+ ".angelscript": {
+  "score": 0.17,
+  "confidence": 0.94
+ },
+ ".apacheconf": {
+  "score": 1.0,
+  "confidence": 0.65
+ },
+ ".apex": {
+  "score": 0.64,
+  "confidence": 0.68
+ },
+ ".arc": {
+  "score": 0.58,
+  "confidence": 0.73
+ },
+ ".arr": {
+  "score": 0.47,
+  "confidence": 0.77
+ },
+ ".asd": {
+  "score": 0.65,
+  "confidence": 0.68
+ },
+ ".asddls": {
+  "score": 0.81,
+  "confidence": 0.62
+ },
+ ".ash": {
+  "score": 1.38,
+  "confidence": 0.54
+ },
+ ".asl": {
+  "score": 0.59,
+  "confidence": 0.73
+ },
+ ".asn": {
+  "score": 0.37,
+  "confidence": 0.82
+ },
+ ".asn1": {
+  "score": 0.2,
+  "confidence": 0.92
+ },
+ ".asy": {
+  "score": 0.59,
+  "confidence": 0.71
+ },
+ ".aug": {
+  "score": 0.43,
+  "confidence": 0.81
+ },
+ ".auk": {
+  "score": 0.26,
+  "confidence": 0.89
+ },
+ ".avdl": {
+  "score": 0.19,
+  "confidence": 0.92
+ },
+ ".avsc": {
+  "score": 0.47,
+  "confidence": 0.76
+ },
+ ".avsi": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ ".axaml": {
+  "score": 0.68,
+  "confidence": 0.67
+ },
+ ".axd": {
+  "score": 1.28,
+  "confidence": 0.6
+ },
+ ".axi": {
+  "score": 0.62,
+  "confidence": 0.72
+ },
+ ".axml": {
+  "score": 0.62,
+  "confidence": 0.7
+ },
+ ".b": {
+  "score": 1.2,
+  "confidence": 0.4
+ },
+ ".bal": {
+  "score": 0.44,
+  "confidence": 0.81
+ },
+ ".agda": {
+  "score": 0.22,
+  "confidence": 0.91
+ },
+ ".c32": {
+  "score": 0.65,
+  "confidence": 0.68
+ },
+ ".cbt": {
+  "score": 0.5,
+  "confidence": 0.74
+ },
+ ".compiled": {
+  "score": 1.06,
+  "confidence": 0.66
+ },
+ ".cpy": {
+  "score": 0.6,
+  "confidence": 0.7
+ },
+ ".cso": {
+  "score": 0.86,
+  "confidence": 0.72
+ },
+ ".dba": {
+  "score": 0.92,
+  "confidence": 0.54
+ },
+ ".dbg": {
+  "score": 1.65,
+  "confidence": 0.54
+ },
+ ".etl": {
+  "score": 1.03,
+  "confidence": 0.62
+ },
+ ".evt": {
+  "score": 1.43,
+  "confidence": 0.58
+ },
+ ".f4": {
+  "score": 0.57,
+  "confidence": 0.7
+ },
+ ".fb": {
+  "score": 0.74,
+  "confidence": 0.64
+ },
+ ".fql": {
+  "score": 0.37,
+  "confidence": 0.82
+ },
+ ".fth": {
+  "score": 0.33,
+  "confidence": 0.86
+ },
+ ".g4": {
+  "score": 0.38,
+  "confidence": 0.82
+ },
+ ".gd": {
+  "score": 0.65,
+  "confidence": 0.68
+ },
+ ".gm9": {
+  "score": 0.57,
+  "confidence": 0.72
+ },
+ ".gml": {
+  "score": 0.66,
+  "confidence": 0.68
+ },
+ ".godot": {
+  "score": 0.6,
+  "confidence": 0.7
+ },
+ ".hack": {
+  "score": 0.83,
+  "confidence": 0.59
+ },
+ ".iss": {
+  "score": 1.18,
+  "confidence": 0.71
+ },
+ ".mod": {
+  "score": 1.38,
+  "confidence": 0.63
+ },
+ ".msc": {
+  "score": 1.9,
+  "confidence": 0.5
+ },
+ ".msstyles": {
+  "score": 0.74,
+  "confidence": 0.63
+ },
+ ".msu": {
+  "score": 2.01,
+  "confidence": 0.46
+ },
+ ".vbox-extpack": {
+  "score": 0.49,
+  "confidence": 0.76
+ },
+ ".vbx": {
+  "score": 1.13,
+  "confidence": 0.7
+ },
+ ".web": {
+  "score": 0.68,
+  "confidence": 0.68
+ },
+ ".wl": {
+  "score": 0.46,
+  "confidence": 0.79
+ },
+ ".wls": {
+  "score": 0.59,
+  "confidence": 0.72
+ },
+ ".wsc": {
+  "score": 0.91,
+  "confidence": 0.67
+ },
+ ".wuhb": {
+  "score": 0.27,
+  "confidence": 0.88
+ },
+ ".4DForm": {
+  "score": 0.37,
+  "confidence": 0.84
+ },
+ ".4DProject": {
+  "score": 0.48,
+  "confidence": 0.77
+ },
+ ".4dm": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ ".6pl": {
+  "score": 0.58,
+  "confidence": 0.72
+ },
+ ".6pm": {
+  "score": 0.41,
+  "confidence": 0.8
+ },
+ ".JSON-tmLanguage": {
+  "score": 0.38,
+  "confidence": 0.82
+ },
+ ".a51": {
+  "score": 0.37,
+  "confidence": 0.83
+ },
+ ".abnf": {
+  "score": 0.1,
+  "confidence": 0.96
+ },
+ ".action": {
+  "score": 0.39,
+  "confidence": 0.8
+ },
+ ".ado": {
+  "score": 0.56,
+  "confidence": 0.74
+ },
+ ".adp": {
+  "score": 0.67,
+  "confidence": 0.68
+ },
+ ".ah1": {
+  "score": 0.41,
+  "confidence": 0.8
+ },
+ ".ah2": {
+  "score": 0.28,
+  "confidence": 0.88
+ },
+ ".ahkl": {
+  "score": 0.27,
+  "confidence": 0.88
+ },
+ ".ak": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ ".al": {
+  "score": 0.98,
+  "confidence": 0.49
+ },
+ ".aleo": {
+  "score": 0.16,
+  "confidence": 0.92
+ },
+ ".alg": {
+  "score": 0.36,
+  "confidence": 0.82
+ },
+ ".baml": {
+  "score": 0.84,
+  "confidence": 0.72
+ },
+ ".bats": {
+  "score": 2.46,
+  "confidence": 0.62
+ },
+ ".bbclass": {
+  "score": 0.23,
+  "confidence": 0.89
+ },
+ ".bbx": {
+  "score": 0.3,
+  "confidence": 0.87
+ },
+ ".bdy": {
+  "score": 0.39,
+  "confidence": 0.82
+ },
+ ".be": {
+  "score": 0.8,
+  "confidence": 0.62
+ },
+ ".befunge": {
+  "score": 0.1,
+  "confidence": 0.96
+ },
+ ".bf": {
+  "score": 0.25,
+  "confidence": 0.88
+ },
+ ".bi": {
+  "score": 0.56,
+  "confidence": 0.71
+ },
+ ".bicepparam": {
+  "score": 0.51,
+  "confidence": 0.76
+ },
+ ".bison": {
+  "score": 0.43,
+  "confidence": 0.8
+ },
+ ".blade": {
+  "score": 0.36,
+  "confidence": 0.82
+ },
+ ".blp": {
+  "score": 0.36,
+  "confidence": 0.82
+ },
+ ".bmx": {
+  "score": 0.6,
+  "confidence": 0.7
+ },
+ ".boo": {
+  "score": 0.43,
+  "confidence": 0.8
+ },
+ ".bpl": {
+  "score": 1.16,
+  "confidence": 0.72
+ },
+ ".bqn": {
+  "score": 0.18,
+  "confidence": 0.94
+ },
+ ".bro": {
+  "score": 0.46,
+  "confidence": 0.77
+ },
+ ".brs": {
+  "score": 0.64,
+  "confidence": 0.7
+ },
+ ".bru": {
+  "score": 0.35,
+  "confidence": 0.84
+ },
+ ".bsl": {
+  "score": 0.6,
+  "confidence": 0.71
+ },
+ ".bst": {
+  "score": 0.42,
+  "confidence": 0.78
+ },
+ ".bsv": {
+  "score": 0.29,
+  "confidence": 0.87
+ },
+ ".builder": {
+  "score": 0.55,
+  "confidence": 0.74
+ },
+ ".builds": {
+  "score": 0.53,
+  "confidence": 0.74
+ },
+ ".c3": {
+  "score": 0.44,
+  "confidence": 0.8
+ },
+ ".caddyfile": {
+  "score": 0.65,
+  "confidence": 0.7
+ },
+ ".cairo": {
+  "score": 0.25,
+  "confidence": 0.88
+ },
+ ".cake": {
+  "score": 0.28,
+  "confidence": 0.88
+ },
+ ".capnp": {
+  "score": 0.21,
+  "confidence": 0.92
+ },
+ ".cbx": {
+  "score": 0.37,
+  "confidence": 0.83
+ },
+ ".ccp": {
+  "score": 0.7,
+  "confidence": 0.65
+ },
+ ".ccproj": {
+  "score": 0.89,
+  "confidence": 0.66
+ },
+ ".ccxml": {
+  "score": 0.22,
+  "confidence": 0.9
+ },
+ ".cdc": {
+  "score": 0.52,
+  "confidence": 0.77
+ },
+ ".cds": {
+  "score": 0.55,
+  "confidence": 0.74
+ },
+ ".cedar": {
+  "score": 0.13,
+  "confidence": 0.96
+ },
+ ".ceylon": {
+  "score": 0.28,
+  "confidence": 0.89
+ },
+ ".cfc": {
+  "score": 0.67,
+  "confidence": 0.68
+ },
+ ".cfm": {
+  "score": 0.99,
+  "confidence": 0.76
+ },
+ ".cfml": {
+  "score": 0.64,
+  "confidence": 0.7
+ },
+ ".cginc": {
+  "score": 0.17,
+  "confidence": 0.92
+ },
+ ".ch": {
+  "score": 1.42,
+  "confidence": 0.27
+ },
+ ".chem": {
+  "score": 0.21,
+  "confidence": 0.92
+ },
+ ".chpl": {
+  "score": 0.25,
+  "confidence": 0.9
+ },
+ ".chs": {
+  "score": 0.62,
+  "confidence": 0.67
+ },
+ ".cil": {
+  "score": 0.69,
+  "confidence": 0.65
+ },
+ ".circom": {
+  "score": 0.1,
+  "confidence": 0.96
+ },
+ ".cirru": {
+  "score": 0.49,
+  "confidence": 0.78
+ },
+ ".cj": {
+  "score": 0.32,
+  "confidence": 0.86
+ },
+ ".cjsx": {
+  "score": 0.41,
+  "confidence": 0.81
+ },
+ ".ck": {
+  "score": 0.62,
+  "confidence": 0.72
+ },
+ ".cl2": {
+  "score": 0.38,
+  "confidence": 0.83
+ },
+ ".clar": {
+  "score": 0.28,
+  "confidence": 0.86
+ },
+ ".click": {
+  "score": 0.62,
+  "confidence": 0.66
+ },
+ ".clixml": {
+  "score": 0.69,
+  "confidence": 0.64
+ },
+ ".cljc": {
+  "score": 0.27,
+  "confidence": 0.88
+ },
+ ".cljscm": {
+  "score": 0.6,
+  "confidence": 0.7
+ },
+ ".cljx": {
+  "score": 0.45,
+  "confidence": 0.8
+ },
+ ".clle": {
+  "score": 0.71,
+  "confidence": 0.68
+ },
+ ".clp": {
+  "score": 0.8,
+  "confidence": 0.7
+ },
+ ".clw": {
+  "score": 0.72,
+  "confidence": 0.66
+ },
+ ".cmp": {
+  "score": 0.49,
+  "confidence": 0.78
+ },
+ ".cnc": {
+  "score": 0.56,
+  "confidence": 0.75
+ },
+ ".cnf": {
+  "score": 2.39,
+  "confidence": 0.31
+ },
+ ".cobol": {
+  "score": 0.47,
+  "confidence": 0.79
+ },
+ ".cocci": {
+  "score": 0.27,
+  "confidence": 0.89
+ },
+ ".compact": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ ".container": {
+  "score": 0.63,
+  "confidence": 0.7
+ },
+ ".containerfile": {
+  "score": 0.9,
+  "confidence": 0.66
+ },
+ ".cp": {
+  "score": 1.27,
+  "confidence": 0.52
+ },
+ ".cppm": {
+  "score": 0.41,
+  "confidence": 0.82
+ },
+ ".cps": {
+  "score": 0.65,
+  "confidence": 0.7
+ },
+ ".cql": {
+  "score": 0.24,
+  "confidence": 0.9
+ },
+ ".csc": {
+  "score": 0.91,
+  "confidence": 0.68
+ },
+ ".cscfg": {
+  "score": 0.98,
+  "confidence": 0.71
+ },
+ ".csd": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ ".csdef": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ ".csl": {
+  "score": 0.31,
+  "confidence": 0.86
+ },
+ ".cson": {
+  "score": 0.3,
+  "confidence": 0.87
+ },
+ ".csx": {
+  "score": 0.88,
+  "confidence": 0.76
+ },
+ ".ct": {
+  "score": 0.94,
+  "confidence": 0.55
+ },
+ ".ctp": {
+  "score": 0.67,
+  "confidence": 0.69
+ },
+ ".cts": {
+  "score": 0.68,
+  "confidence": 0.68
+ },
+ ".cu": {
+  "score": 0.83,
+  "confidence": 0.58
+ },
+ ".cuh": {
+  "score": 0.56,
+  "confidence": 0.74
+ },
+ ".curry": {
+  "score": 0.21,
+  "confidence": 0.92
+ },
+ ".cw": {
+  "score": 0.47,
+  "confidence": 0.8
+ },
+ ".cwl": {
+  "score": 0.53,
+  "confidence": 0.75
+ },
+ ".cy": {
+  "score": 0.65,
+  "confidence": 0.68
+ },
+ ".cylc": {
+  "score": 0.32,
+  "confidence": 0.85
+ },
+ ".cyp": {
+  "score": 0.43,
+  "confidence": 0.8
+ },
+ ".cypher": {
+  "score": 0.22,
+  "confidence": 0.91
+ },
+ ".d2": {
+  "score": 0.48,
+  "confidence": 0.78
+ },
+ ".das": {
+  "score": 0.63,
+  "confidence": 0.71
+ },
+ ".dats": {
+  "score": 1.62,
+  "confidence": 0.62
+ },
+ ".dax": {
+  "score": 0.39,
+  "confidence": 0.82
+ },
+ ".db2": {
+  "score": 0.83,
+  "confidence": 0.68
+ },
+ ".dcl": {
+  "score": 1.19,
+  "confidence": 0.63
+ },
+ ".ddl": {
+  "score": 1.72,
+  "confidence": 0.43
+ },
+ ".decls": {
+  "score": 0.23,
+  "confidence": 0.9
+ },
+ ".depproj": {
+  "score": 0.78,
+  "confidence": 0.63
+ },
+ ".dfm": {
+  "score": 0.73,
+  "confidence": 0.74
+ },
+ ".dfy": {
+  "score": 0.42,
+  "confidence": 0.79
+ },
+ ".dhall": {
+  "score": 0.15,
+  "confidence": 0.94
+ },
+ ".djs": {
+  "score": 0.43,
+  "confidence": 0.8
+ },
+ ".dlm": {
+  "score": 1.29,
+  "confidence": 0.59
+ },
+ ".dml": {
+  "score": 0.45,
+  "confidence": 0.79
+ },
+ ".doh": {
+  "score": 0.41,
+  "confidence": 0.82
+ },
+ ".dotsettings": {
+  "score": 0.55,
+  "confidence": 0.73
+ },
+ ".dpr": {
+  "score": 0.97,
+  "confidence": 0.73
+ },
+ ".druby": {
+  "score": 0.36,
+  "confidence": 0.83
+ },
+ ".dsc": {
+  "score": 0.82,
+  "confidence": 0.62
+ },
+ ".duby": {
+  "score": 0.29,
+  "confidence": 0.88
+ },
+ ".dwl": {
+  "score": 0.6,
+  "confidence": 0.72
+ },
+ ".dyalog": {
+  "score": 0.3,
+  "confidence": 0.86
+ },
+ ".dyl": {
+  "score": 1.21,
+  "confidence": 0.42
+ },
+ ".dylan": {
+  "score": 0.13,
+  "confidence": 0.95
+ },
+ ".dzn": {
+  "score": 0.31,
+  "confidence": 0.86
+ },
+ ".e": {
+  "score": 1.08,
+  "confidence": 0.48
+ },
+ ".eb": {
+  "score": 0.67,
+  "confidence": 0.65
+ },
+ ".ebnf": {
+  "score": 0.26,
+  "confidence": 0.88
+ },
+ ".ecl": {
+  "score": 0.62,
+  "confidence": 0.7
+ },
+ ".eclass": {
+  "score": 0.84,
+  "confidence": 0.59
+ },
+ ".eclxml": {
+  "score": 0.2,
+  "confidence": 0.92
+ },
+ ".ecr": {
+  "score": 0.46,
+  "confidence": 0.78
+ },
+ ".ect": {
+  "score": 0.68,
+  "confidence": 0.67
+ },
+ ".edc": {
+  "score": 0.47,
+  "confidence": 0.78
+ },
+ ".edge": {
+  "score": 0.59,
+  "confidence": 0.69
+ },
+ ".edgeql": {
+  "score": 0.08,
+  "confidence": 0.98
+ },
+ ".edn": {
+  "score": 0.46,
+  "confidence": 0.79
+ },
+ ".eh": {
+  "score": 0.75,
+  "confidence": 0.6
+ },
+ ".eld": {
+  "score": 0.45,
+  "confidence": 0.8
+ },
+ ".eliom": {
+  "score": 0.13,
+  "confidence": 0.95
+ },
+ ".eliomi": {
+  "score": 0.24,
+  "confidence": 0.87
+ },
+ ".elm": {
+  "score": 0.61,
+  "confidence": 0.71
+ },
+ ".elv": {
+  "score": 0.52,
+  "confidence": 0.76
+ },
+ ".em": {
+  "score": 1.03,
+  "confidence": 0.47
+ },
+ ".emberscript": {
+  "score": 0.62,
+  "confidence": 0.68
+ },
+ ".epj": {
+  "score": 0.61,
+  "confidence": 0.7
+ },
+ ".eq": {
+  "score": 0.56,
+  "confidence": 0.72
+ },
+ ".escript": {
+  "score": 0.72,
+  "confidence": 0.67
+ },
+ ".esdl": {
+  "score": 0.24,
+  "confidence": 0.9
+ },
+ ".ets": {
+  "score": 0.83,
+  "confidence": 0.58
+ },
+ ".eye": {
+  "score": 0.44,
+  "confidence": 0.76
+ },
+ ".f03": {
+  "score": 0.39,
+  "confidence": 0.82
+ },
+ ".f08": {
+  "score": 0.46,
+  "confidence": 0.79
+ },
+ ".f95": {
+  "score": 0.68,
+  "confidence": 0.69
+ },
+ ".factor": {
+  "score": 0.31,
+  "confidence": 0.86
+ },
+ ".fancypack": {
+  "score": 0.22,
+  "confidence": 0.92
+ },
+ ".fbs": {
+  "score": 0.51,
+  "confidence": 0.76
+ },
+ ".fcgi": {
+  "score": 0.58,
+  "confidence": 0.72
+ },
+ ".filters": {
+  "score": 0.52,
+  "confidence": 0.76
+ },
+ ".fish": {
+  "score": 0.44,
+  "confidence": 0.78
+ },
+ ".flex": {
+  "score": 0.44,
+  "confidence": 0.8
+ },
+ ".flix": {
+  "score": 0.37,
+  "confidence": 0.84
+ },
+ ".flux": {
+  "score": 0.31,
+  "confidence": 0.86
+ },
+ ".fnc": {
+  "score": 0.8,
+  "confidence": 0.6
+ },
+ ".fnl": {
+  "score": 0.43,
+  "confidence": 0.81
+ },
+ ".forth": {
+  "score": 0.38,
+  "confidence": 0.83
+ },
+ ".fp": {
+  "score": 0.74,
+  "confidence": 0.64
+ },
+ ".fpp": {
+  "score": 0.56,
+  "confidence": 0.73
+ },
+ ".fppi": {
+  "score": 0.35,
+  "confidence": 0.82
+ },
+ ".fr": {
+  "score": 0.6,
+  "confidence": 0.72
+ },
+ ".frg": {
+  "score": 0.66,
+  "confidence": 0.7
+ },
+ ".frt": {
+  "score": 0.48,
+  "confidence": 0.76
+ },
+ ".fsh": {
+  "score": 0.42,
+  "confidence": 0.8
+ },
+ ".fshader": {
+  "score": 0.44,
+  "confidence": 0.79
+ },
+ ".fsi": {
+  "score": 0.61,
+  "confidence": 0.7
+ },
+ ".fsproj": {
+  "score": 0.95,
+  "confidence": 0.76
+ },
+ ".fst": {
+  "score": 0.61,
+  "confidence": 0.72
+ },
+ ".fsti": {
+  "score": 0.4,
+  "confidence": 0.82
+ },
+ ".fsx": {
+  "score": 1.2,
+  "confidence": 0.74
+ },
+ ".ftl": {
+  "score": 0.51,
+  "confidence": 0.76
+ },
+ ".ftlh": {
+  "score": 0.45,
+  "confidence": 0.77
+ },
+ ".fun": {
+  "score": 0.55,
+  "confidence": 0.73
+ },
+ ".fut": {
+  "score": 0.38,
+  "confidence": 0.84
+ },
+ ".fx": {
+  "score": 0.86,
+  "confidence": 0.58
+ },
+ ".fxh": {
+  "score": 0.81,
+  "confidence": 0.62
+ },
+ ".fxml": {
+  "score": 0.66,
+  "confidence": 0.73
+ },
+ ".fy": {
+  "score": 0.46,
+  "confidence": 0.78
+ },
+ ".g": {
+  "score": 1.11,
+  "confidence": 0.43
+ },
+ ".gaml": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ ".gap": {
+  "score": 0.29,
+  "confidence": 0.88
+ },
+ ".gawk": {
+  "score": 0.35,
+  "confidence": 0.84
+ },
+ ".gco": {
+  "score": 1.03,
+  "confidence": 0.5
+ },
+ ".gdb": {
+  "score": 0.96,
+  "confidence": 0.53
+ },
+ ".gdnlib": {
+  "score": 0.51,
+  "confidence": 0.76
+ },
+ ".gdns": {
+  "score": 0.46,
+  "confidence": 0.77
+ },
+ ".gdshader": {
+  "score": 0.28,
+  "confidence": 0.88
+ },
+ ".gdshaderinc": {
+  "score": 0.16,
+  "confidence": 0.93
+ },
+ ".geom": {
+  "score": 0.23,
+  "confidence": 0.91
+ },
+ ".gjs": {
+  "score": 0.41,
+  "confidence": 0.81
+ },
+ ".glade": {
+  "score": 0.52,
+  "confidence": 0.76
+ },
+ ".gleam": {
+  "score": 0.24,
+  "confidence": 0.9
+ },
+ ".glf": {
+  "score": 0.47,
+  "confidence": 0.76
+ },
+ ".glslf": {
+  "score": 0.23,
+  "confidence": 0.9
+ },
+ ".glslv": {
+  "score": 0.33,
+  "confidence": 0.85
+ },
+ ".gms": {
+  "score": 0.65,
+  "confidence": 0.68
+ },
+ ".gmx": {
+  "score": 0.48,
+  "confidence": 0.78
+ },
+ ".gn": {
+  "score": 0.66,
+  "confidence": 0.68
+ },
+ ".gni": {
+  "score": 0.55,
+  "confidence": 0.72
+ },
+ ".gno": {
+  "score": 0.46,
+  "confidence": 0.76
+ },
+ ".gnu": {
+  "score": 0.73,
+  "confidence": 0.65
+ },
+ ".gnuplot": {
+  "score": 0.42,
+  "confidence": 0.82
+ },
+ ".god": {
+  "score": 0.34,
+  "confidence": 0.85
+ },
+ ".gohtml": {
+  "score": 0.25,
+  "confidence": 0.9
+ },
+ ".golo": {
+  "score": 0.18,
+  "confidence": 0.94
+ },
+ ".goose": {
+  "score": 0.36,
+  "confidence": 0.83
+ },
+ ".gotmpl": {
+  "score": 0.45,
+  "confidence": 0.8
+ },
+ ".gql": {
+  "score": 0.3,
+  "confidence": 0.86
+ },
+ ".graphqls": {
+  "score": 0.25,
+  "confidence": 0.89
+ },
+ ".grt": {
+  "score": 0.4,
+  "confidence": 0.83
+ },
+ ".grxml": {
+  "score": 0.28,
+  "confidence": 0.88
+ },
+ ".gsc": {
+  "score": 0.72,
+  "confidence": 0.66
+ },
+ ".gsh": {
+  "score": 0.64,
+  "confidence": 0.7
+ },
+ ".gshader": {
+  "score": 0.32,
+  "confidence": 0.85
+ },
+ ".gsp": {
+  "score": 0.71,
+  "confidence": 0.67
+ },
+ ".gst": {
+  "score": 0.46,
+  "confidence": 0.78
+ },
+ ".gsx": {
+  "score": 0.38,
+  "confidence": 0.82
+ },
+ ".gtpl": {
+  "score": 0.5,
+  "confidence": 0.74
+ },
+ ".gts": {
+  "score": 0.45,
+  "confidence": 0.8
+ },
+ ".gv": {
+  "score": 0.57,
+  "confidence": 0.72
+ },
+ ".gvy": {
+  "score": 0.26,
+  "confidence": 0.9
+ },
+ ".gyp": {
+  "score": 0.6,
+  "confidence": 0.72
+ },
+ ".gypi": {
+  "score": 0.38,
+  "confidence": 0.83
+ },
+ ".h++": {
+  "score": 0.39,
+  "confidence": 0.81
+ },
+ ".ha": {
+  "score": 0.83,
+  "confidence": 0.59
+ },
+ ".handlebars": {
+  "score": 0.68,
+  "confidence": 0.68
+ },
+ ".hb": {
+  "score": 0.5,
+  "confidence": 0.76
+ },
+ ".hbs": {
+  "score": 0.63,
+  "confidence": 0.69
+ },
+ ".hc": {
+  "score": 0.64,
+  "confidence": 0.7
+ },
+ ".hcl": {
+  "score": 0.84,
+  "confidence": 0.58
+ },
+ ".heex": {
+  "score": 0.41,
+  "confidence": 0.8
+ },
+ ".hexpat": {
+  "score": 0.47,
+  "confidence": 0.79
+ },
+ ".hhi": {
+  "score": 0.37,
+  "confidence": 0.82
+ },
+ ".hic": {
+  "score": 0.38,
+  "confidence": 0.82
+ },
+ ".hlean": {
+  "score": 0.31,
+  "confidence": 0.84
+ },
+ ".hlsli": {
+  "score": 0.29,
+  "confidence": 0.86
+ },
+ ".hocon": {
+  "score": 0.31,
+  "confidence": 0.86
+ },
+ ".hoon": {
+  "score": 0.15,
+  "confidence": 0.94
+ },
+ ".hqf": {
+  "score": 0.38,
+  "confidence": 0.84
+ },
+ ".hql": {
+  "score": 0.31,
+  "confidence": 0.88
+ },
+ ".hrl": {
+  "score": 0.64,
+  "confidence": 0.68
+ },
+ ".hs-boot": {
+  "score": 0.06,
+  "confidence": 0.98
+ },
+ ".hsc": {
+  "score": 0.45,
+  "confidence": 0.78
+ },
+ ".http": {
+  "score": 0.41,
+  "confidence": 0.82
+ },
+ ".hujson": {
+  "score": 0.19,
+  "confidence": 0.92
+ },
+ ".hurl": {
+  "score": 0.19,
+  "confidence": 0.94
+ },
+ ".hx": {
+  "score": 0.55,
+  "confidence": 0.74
+ },
+ ".hxml": {
+  "score": 0.35,
+  "confidence": 0.83
+ },
+ ".hxsl": {
+  "score": 0.48,
+  "confidence": 0.76
+ },
+ ".hxx": {
+  "score": 0.82,
+  "confidence": 0.6
+ },
+ ".hy": {
+  "score": 0.54,
+  "confidence": 0.72
+ },
+ ".hzp": {
+  "score": 0.35,
+  "confidence": 0.84
+ },
+ ".i3": {
+  "score": 0.56,
+  "confidence": 0.72
+ },
+ ".i7x": {
+  "score": 0.44,
+  "confidence": 0.81
+ },
+ ".ice": {
+  "score": 0.83,
+  "confidence": 0.6
+ },
+ ".iced": {
+  "score": 0.24,
+  "confidence": 0.9
+ },
+ ".idc": {
+  "score": 0.62,
+  "confidence": 0.7
+ },
+ ".idr": {
+  "score": 0.66,
+  "confidence": 0.68
+ },
+ ".ig": {
+  "score": 0.68,
+  "confidence": 0.65
+ },
+ ".ihlp": {
+  "score": 0.58,
+  "confidence": 0.73
+ },
+ ".ijm": {
+  "score": 0.38,
+  "confidence": 0.81
+ },
+ ".ijs": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ ".ik": {
+  "score": 0.55,
+  "confidence": 0.76
+ },
+ ".il": {
+  "score": 0.97,
+  "confidence": 0.5
+ },
+ ".imba": {
+  "score": 0.39,
+  "confidence": 0.83
+ },
+ ".iml": {
+  "score": 1.0,
+  "confidence": 0.67
+ },
+ ".inc": {
+  "score": 1.54,
+  "confidence": 0.55
+ },
+ ".ink": {
+  "score": 1.53,
+  "confidence": 0.49
+ },
+ ".ins": {
+  "score": 1.75,
+  "confidence": 0.57
+ },
+ ".intr": {
+  "score": 0.78,
+  "confidence": 0.62
+ },
+ ".io": {
+  "score": 1.96,
+  "confidence": 0.36
+ },
+ ".iol": {
+  "score": 0.4,
+  "confidence": 0.83
+ },
+ ".ipf": {
+  "score": 0.57,
+  "confidence": 0.73
+ },
+ ".ipp": {
+  "score": 0.59,
+  "confidence": 0.72
+ },
+ ".isl": {
+  "score": 0.51,
+  "confidence": 0.75
+ },
+ ".ispc": {
+  "score": 0.59,
+  "confidence": 0.73
+ },
+ ".ivy": {
+  "score": 0.31,
+  "confidence": 0.88
+ },
+ ".ixx": {
+  "score": 0.61,
+  "confidence": 0.68
+ },
+ ".j": {
+  "score": 1.44,
+  "confidence": 0.26
+ },
+ ".jac": {
+  "score": 0.33,
+  "confidence": 0.84
+ },
+ ".jade": {
+  "score": 0.45,
+  "confidence": 0.8
+ },
+ ".jai": {
+  "score": 0.23,
+  "confidence": 0.91
+ },
+ ".jake": {
+  "score": 0.35,
+  "confidence": 0.83
+ },
+ ".janet": {
+  "score": 0.2,
+  "confidence": 0.91
+ },
+ ".jav": {
+  "score": 1.2,
+  "confidence": 0.58
+ },
+ ".javascript": {
+  "score": 0.51,
+  "confidence": 0.75
+ },
+ ".jbuilder": {
+  "score": 0.53,
+  "confidence": 0.76
+ },
+ ".jelly": {
+  "score": 0.28,
+  "confidence": 0.88
+ },
+ ".jflex": {
+  "score": 0.31,
+  "confidence": 0.86
+ },
+ ".jinja2": {
+  "score": 0.46,
+  "confidence": 0.78
+ },
+ ".jison": {
+  "score": 0.28,
+  "confidence": 0.88
+ },
+ ".jisonlex": {
+  "score": 0.16,
+  "confidence": 0.93
+ },
+ ".jq": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ ".jsb": {
+  "score": 0.45,
+  "confidence": 0.78
+ },
+ ".jscad": {
+  "score": 0.27,
+  "confidence": 0.88
+ },
+ ".jsfl": {
+  "score": 0.38,
+  "confidence": 0.82
+ },
+ ".jsh": {
+  "score": 0.75,
+  "confidence": 0.64
+ },
+ ".lark": {
+  "score": 0.28,
+  "confidence": 0.87
+ },
+ ".lasso": {
+  "score": 0.38,
+  "confidence": 0.82
+ },
+ ".lasso8": {
+  "score": 0.27,
+  "confidence": 0.88
+ },
+ ".lasso9": {
+  "score": 0.35,
+  "confidence": 0.84
+ },
+ ".latte": {
+  "score": 0.26,
+  "confidence": 0.88
+ },
+ ".leex": {
+  "score": 0.52,
+  "confidence": 0.74
+ },
+ ".lex": {
+  "score": 0.5,
+  "confidence": 0.76
+ },
+ ".lfe": {
+  "score": 0.35,
+  "confidence": 0.86
+ },
+ ".lgt": {
+  "score": 0.58,
+  "confidence": 0.73
+ },
+ ".lhs": {
+  "score": 0.33,
+  "confidence": 0.86
+ },
+ ".libsonnet": {
+  "score": 0.16,
+  "confidence": 0.94
+ },
+ ".lid": {
+  "score": 0.39,
+  "confidence": 0.82
+ },
+ ".lidr": {
+  "score": 0.35,
+  "confidence": 0.83
+ },
+ ".ligo": {
+  "score": 0.37,
+  "confidence": 0.82
+ },
+ ".linq": {
+  "score": 0.58,
+  "confidence": 0.72
+ },
+ ".liq": {
+  "score": 0.46,
+  "confidence": 0.78
+ },
+ ".litcoffee": {
+  "score": 0.44,
+  "confidence": 0.78
+ },
+ ".livecodescript": {
+  "score": 0.18,
+  "confidence": 0.92
+ },
+ ".livemd": {
+  "score": 0.31,
+  "confidence": 0.87
+ },
+ ".lkml": {
+  "score": 0.27,
+  "confidence": 0.88
+ },
+ ".lmi": {
+  "score": 0.48,
+  "confidence": 0.78
+ },
+ ".lobster": {
+  "score": 0.16,
+  "confidence": 0.95
+ },
+ ".logtalk": {
+  "score": 0.12,
+  "confidence": 0.95
+ },
+ ".lol": {
+  "score": 0.69,
+  "confidence": 0.68
+ },
+ ".lookml": {
+  "score": 0.11,
+  "confidence": 0.96
+ },
+ ".jslib": {
+  "score": 0.54,
+  "confidence": 0.75
+ },
+ ".jsm": {
+  "score": 0.68,
+  "confidence": 0.68
+ },
+ ".jsonnet": {
+  "score": 0.37,
+  "confidence": 0.82
+ },
+ ".jspre": {
+  "score": 0.46,
+  "confidence": 0.79
+ },
+ ".jsproj": {
+  "score": 1.08,
+  "confidence": 0.66
+ },
+ ".jss": {
+  "score": 1.14,
+  "confidence": 0.56
+ },
+ ".jst": {
+  "score": 0.57,
+  "confidence": 0.73
+ },
+ ".jte": {
+  "score": 0.42,
+  "confidence": 0.82
+ },
+ ".just": {
+  "score": 0.52,
+  "confidence": 0.73
+ },
+ ".k": {
+  "score": 1.15,
+  "confidence": 0.45
+ },
+ ".kak": {
+  "score": 0.39,
+  "confidence": 0.84
+ },
+ ".kdl": {
+  "score": 0.25,
+  "confidence": 0.88
+ },
+ ".kerml": {
+  "score": 0.7,
+  "confidence": 0.64
+ },
+ ".kid": {
+  "score": 0.6,
+  "confidence": 0.68
+ },
+ ".kk": {
+  "score": 0.32,
+  "confidence": 0.84
+ },
+ ".kojo": {
+  "score": 0.25,
+  "confidence": 0.9
+ },
+ ".kql": {
+  "score": 0.29,
+  "confidence": 0.88
+ },
+ ".krl": {
+  "score": 0.3,
+  "confidence": 0.86
+ },
+ ".ks": {
+  "score": 0.69,
+  "confidence": 0.68
+ },
+ ".ksy": {
+  "score": 0.27,
+  "confidence": 0.89
+ },
+ ".ktm": {
+  "score": 0.47,
+  "confidence": 0.76
+ },
+ ".kts": {
+  "score": 0.71,
+  "confidence": 0.64
+ },
+ ".l": {
+  "score": 1.44,
+  "confidence": 0.5
+ },
+ ".lagda": {
+  "score": 0.25,
+  "confidence": 0.9
+ },
+ ".langium": {
+  "score": 0.13,
+  "confidence": 0.94
+ },
+ ".maxproj": {
+  "score": 0.64,
+  "confidence": 0.7
+ },
+ ".mbt": {
+  "score": 0.51,
+  "confidence": 0.76
+ },
+ ".mc": {
+  "score": 1.01,
+  "confidence": 0.5
+ },
+ ".mcfunction": {
+  "score": 0.35,
+  "confidence": 0.84
+ },
+ ".mch": {
+  "score": 0.57,
+  "confidence": 0.74
+ },
+ ".mcmeta": {
+  "score": 0.29,
+  "confidence": 0.87
+ },
+ ".mcr": {
+  "score": 0.77,
+  "confidence": 0.63
+ },
+ ".metta": {
+  "score": 0.16,
+  "confidence": 0.92
+ },
+ ".mf": {
+  "score": 0.66,
+  "confidence": 0.66
+ },
+ ".mg": {
+  "score": 0.64,
+  "confidence": 0.7
+ },
+ ".mill": {
+  "score": 0.37,
+  "confidence": 0.84
+ },
+ ".minid": {
+  "score": 0.47,
+  "confidence": 0.78
+ },
+ ".mint": {
+  "score": 0.34,
+  "confidence": 0.86
+ },
+ ".mir": {
+  "score": 0.4,
+  "confidence": 0.82
+ },
+ ".mirah": {
+  "score": 0.15,
+  "confidence": 0.94
+ },
+ ".mjml": {
+  "score": 0.23,
+  "confidence": 0.9
+ },
+ ".mjs": {
+  "score": 1.28,
+  "confidence": 0.67
+ },
+ ".mkfile": {
+  "score": 0.65,
+  "confidence": 0.7
+ },
+ ".ml4": {
+  "score": 0.36,
+  "confidence": 0.83
+ },
+ ".mli": {
+  "score": 0.53,
+  "confidence": 0.74
+ },
+ ".mligo": {
+  "score": 0.29,
+  "confidence": 0.87
+ },
+ ".mlir": {
+  "score": 0.17,
+  "confidence": 0.94
+ },
+ ".mll": {
+  "score": 0.51,
+  "confidence": 0.74
+ },
+ ".mly": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ ".mmk": {
+  "score": 0.49,
+  "confidence": 0.75
+ },
+ ".lpr": {
+  "score": 0.99,
+  "confidence": 0.68
+ },
+ ".lsf": {
+  "score": 0.69,
+  "confidence": 0.68
+ },
+ ".lsl": {
+  "score": 0.45,
+  "confidence": 0.8
+ },
+ ".lslp": {
+  "score": 0.31,
+  "confidence": 0.85
+ },
+ ".luau": {
+  "score": 0.73,
+  "confidence": 0.76
+ },
+ ".lvclass": {
+  "score": 0.27,
+  "confidence": 0.88
+ },
+ ".lvlib": {
+  "score": 0.37,
+  "confidence": 0.82
+ },
+ ".lvproj": {
+  "score": 0.56,
+  "confidence": 0.74
+ },
+ ".m2": {
+  "score": 0.69,
+  "confidence": 0.68
+ },
+ ".m3": {
+  "score": 0.7,
+  "confidence": 0.64
+ },
+ ".m4": {
+  "score": 0.64,
+  "confidence": 0.68
+ },
+ ".mak": {
+  "score": 1.0,
+  "confidence": 0.68
+ },
+ ".make": {
+  "score": 1.34,
+  "confidence": 0.56
+ },
+ ".makefile": {
+  "score": 1.7,
+  "confidence": 0.51
+ },
+ ".mako": {
+  "score": 0.2,
+  "confidence": 0.92
+ },
+ ".mao": {
+  "score": 0.59,
+  "confidence": 0.69
+ },
+ ".maple": {
+  "score": 0.38,
+  "confidence": 0.82
+ },
+ ".marko": {
+  "score": 0.41,
+  "confidence": 0.78
+ },
+ ".mask": {
+  "score": 0.52,
+  "confidence": 0.74
+ },
+ ".mata": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ ".matah": {
+  "score": 0.31,
+  "confidence": 0.86
+ },
+ ".mathematica": {
+  "score": 0.57,
+  "confidence": 0.74
+ },
+ ".mawk": {
+  "score": 0.23,
+  "confidence": 0.91
+ },
+ ".maxhelp": {
+  "score": 0.45,
+  "confidence": 0.78
+ },
+ ".maxpat": {
+  "score": 0.2,
+  "confidence": 0.92
+ },
+ ".mms": {
+  "score": 0.67,
+  "confidence": 0.66
+ },
+ ".mojo": {
+  "score": 0.49,
+  "confidence": 0.76
+ },
+ ".monkey": {
+  "score": 0.42,
+  "confidence": 0.78
+ },
+ ".monkey2": {
+  "score": 0.31,
+  "confidence": 0.88
+ },
+ ".moo": {
+  "score": 0.29,
+  "confidence": 0.88
+ },
+ ".moon": {
+  "score": 0.4,
+  "confidence": 0.8
+ },
+ ".mount": {
+  "score": 0.65,
+  "confidence": 0.68
+ },
+ ".move": {
+  "score": 0.72,
+  "confidence": 0.64
+ },
+ ".mq4": {
+  "score": 0.44,
+  "confidence": 0.8
+ },
+ ".mq5": {
+  "score": 0.49,
+  "confidence": 0.76
+ },
+ ".mqh": {
+  "score": 0.38,
+  "confidence": 0.82
+ },
+ ".mrc": {
+  "score": 0.62,
+  "confidence": 0.72
+ },
+ ".ms": {
+  "score": 2.13,
+  "confidence": 0.25
+ },
+ ".msd": {
+  "score": 0.73,
+  "confidence": 0.64
+ },
+ ".mspec": {
+  "score": 0.42,
+  "confidence": 0.8
+ },
+ ".mtml": {
+  "score": 0.56,
+  "confidence": 0.7
+ },
+ ".mud": {
+  "score": 0.43,
+  "confidence": 0.8
+ },
+ ".muf": {
+  "score": 0.34,
+  "confidence": 0.85
+ },
+ ".mumps": {
+  "score": 0.22,
+  "confidence": 0.91
+ },
+ ".mustache": {
+  "score": 0.33,
+  "confidence": 0.84
+ },
+ ".mxml": {
+  "score": 0.67,
+  "confidence": 0.72
+ },
+ ".mxt": {
+  "score": 0.5,
+  "confidence": 0.77
+ },
+ ".mysql": {
+  "score": 0.74,
+  "confidence": 0.66
+ },
+ ".myt": {
+  "score": 0.42,
+  "confidence": 0.82
+ },
+ ".mzn": {
+  "score": 0.25,
+  "confidence": 0.9
+ },
+ ".nomad": {
+  "score": 0.35,
+  "confidence": 0.84
+ },
+ ".nproj": {
+  "score": 1.24,
+  "confidence": 0.59
+ },
+ ".nqp": {
+  "score": 0.2,
+  "confidence": 0.92
+ },
+ ".nse": {
+  "score": 0.96,
+  "confidence": 0.52
+ },
+ ".nsh": {
+  "score": 1.17,
+  "confidence": 0.68
+ },
+ ".nss": {
+  "score": 0.55,
+  "confidence": 0.74
+ },
+ ".nu": {
+  "score": 0.69,
+  "confidence": 0.66
+ },
+ ".nuspec": {
+  "score": 0.73,
+  "confidence": 0.72
+ },
+ ".nut": {
+  "score": 0.42,
+  "confidence": 0.8
+ },
+ ".ny": {
+  "score": 0.82,
+  "confidence": 0.6
+ },
+ ".ob2": {
+  "score": 0.3,
+  "confidence": 0.86
+ },
+ ".odin": {
+  "score": 0.36,
+  "confidence": 0.83
+ },
+ ".ol": {
+  "score": 1.35,
+  "confidence": 0.31
+ },
+ ".omgrofl": {
+  "score": 0.17,
+  "confidence": 0.95
+ },
+ ".ooc": {
+  "score": 0.36,
+  "confidence": 0.84
+ },
+ ".opa": {
+  "score": 0.57,
+  "confidence": 0.72
+ },
+ ".opal": {
+  "score": 0.25,
+  "confidence": 0.9
+ },
+ ".opy": {
+  "score": 0.56,
+  "confidence": 0.71
+ },
+ ".orc": {
+  "score": 0.53,
+  "confidence": 0.72
+ },
+ ".os": {
+  "score": 1.01,
+  "confidence": 0.64
+ },
+ ".overpassql": {
+  "score": 0.11,
+  "confidence": 0.96
+ },
+ ".ox": {
+  "score": 0.55,
+  "confidence": 0.73
+ },
+ ".oxh": {
+  "score": 0.8,
+  "confidence": 0.64
+ },
+ ".oxo": {
+  "score": 0.46,
+  "confidence": 0.75
+ },
+ ".oxygene": {
+  "score": 0.2,
+  "confidence": 0.92
+ },
+ ".n": {
+  "score": 1.5,
+  "confidence": 0.24
+ },
+ ".nas": {
+  "score": 0.58,
+  "confidence": 0.72
+ },
+ ".nasl": {
+  "score": 0.4,
+  "confidence": 0.82
+ },
+ ".nasm": {
+  "score": 0.66,
+  "confidence": 0.69
+ },
+ ".natvis": {
+  "score": 0.2,
+  "confidence": 0.92
+ },
+ ".nawk": {
+  "score": 0.2,
+  "confidence": 0.92
+ },
+ ".nb": {
+  "score": 0.7,
+  "confidence": 0.64
+ },
+ ".nbp": {
+  "score": 0.43,
+  "confidence": 0.8
+ },
+ ".ncl": {
+  "score": 0.48,
+  "confidence": 0.78
+ },
+ ".ndproj": {
+  "score": 0.67,
+  "confidence": 0.65
+ },
+ ".ne": {
+  "score": 0.89,
+  "confidence": 0.54
+ },
+ ".nearley": {
+  "score": 0.2,
+  "confidence": 0.91
+ },
+ ".ned": {
+  "score": 0.45,
+  "confidence": 0.82
+ },
+ ".neon": {
+  "score": 0.33,
+  "confidence": 0.86
+ },
+ ".network": {
+  "score": 0.48,
+  "confidence": 0.78
+ },
+ ".nginx": {
+  "score": 0.41,
+  "confidence": 0.8
+ },
+ ".nginxconf": {
+  "score": 1.17,
+  "confidence": 0.6
+ },
+ ".ni": {
+  "score": 1.01,
+  "confidence": 0.51
+ },
+ ".nimble": {
+  "score": 0.43,
+  "confidence": 0.81
+ },
+ ".nimrod": {
+  "score": 0.26,
+  "confidence": 0.9
+ },
+ ".nims": {
+  "score": 0.28,
+  "confidence": 0.88
+ },
+ ".nit": {
+  "score": 0.62,
+  "confidence": 0.68
+ },
+ ".njk": {
+  "score": 0.4,
+  "confidence": 0.84
+ },
+ ".njs": {
+  "score": 0.78,
+  "confidence": 0.63
+ },
+ ".nlogo": {
+  "score": 0.33,
+  "confidence": 0.84
+ },
+ ".per": {
+  "score": 1.04,
+  "confidence": 0.48
+ },
+ ".perl": {
+  "score": 0.84,
+  "confidence": 0.56
+ },
+ ".pgsql": {
+  "score": 0.49,
+  "confidence": 0.77
+ },
+ ".ph": {
+  "score": 1.49,
+  "confidence": 0.48
+ },
+ ".phpt": {
+  "score": 0.5,
+  "confidence": 0.74
+ },
+ ".pig": {
+  "score": 0.34,
+  "confidence": 0.85
+ },
+ ".pike": {
+  "score": 0.36,
+  "confidence": 0.84
+ },
+ ".pir": {
+  "score": 0.52,
+  "confidence": 0.74
+ },
+ ".pkb": {
+  "score": 0.78,
+  "confidence": 0.62
+ },
+ ".pkgproj": {
+  "score": 0.73,
+  "confidence": 0.64
+ },
+ ".pkl": {
+  "score": 1.21,
+  "confidence": 0.64
+ },
+ ".pks": {
+  "score": 0.68,
+  "confidence": 0.68
+ },
+ ".pl1": {
+  "score": 0.5,
+  "confidence": 0.78
+ },
+ ".pl6": {
+  "score": 0.48,
+  "confidence": 0.78
+ },
+ ".plb": {
+  "score": 0.75,
+  "confidence": 0.64
+ },
+ ".plsql": {
+  "score": 0.53,
+  "confidence": 0.76
+ },
+ ".plt": {
+  "score": 0.76,
+  "confidence": 0.64
+ },
+ ".pluginspec": {
+  "score": 0.4,
+  "confidence": 0.8
+ },
+ ".plx": {
+  "score": 0.75,
+  "confidence": 0.62
+ },
+ ".pm6": {
+  "score": 0.57,
+  "confidence": 0.72
+ },
+ ".pml": {
+  "score": 0.58,
+  "confidence": 0.71
+ },
+ ".pmod": {
+  "score": 0.4,
+  "confidence": 0.82
+ },
+ ".podsl": {
+  "score": 0.61,
+  "confidence": 0.7
+ },
+ ".podspec": {
+  "score": 0.53,
+  "confidence": 0.75
+ },
+ ".pogo": {
+  "score": 0.34,
+  "confidence": 0.85
+ },
+ ".oz": {
+  "score": 0.53,
+  "confidence": 0.73
+ },
+ ".p4": {
+  "score": 0.59,
+  "confidence": 0.72
+ },
+ ".p6": {
+  "score": 0.63,
+  "confidence": 0.66
+ },
+ ".p6l": {
+  "score": 0.35,
+  "confidence": 0.86
+ },
+ ".p6m": {
+  "score": 0.35,
+  "confidence": 0.84
+ },
+ ".p8": {
+  "score": 0.72,
+  "confidence": 0.67
+ },
+ ".pacscript": {
+  "score": 0.5,
+  "confidence": 0.76
+ },
+ ".pact": {
+  "score": 0.71,
+  "confidence": 0.64
+ },
+ ".pan": {
+  "score": 0.59,
+  "confidence": 0.7
+ },
+ ".parrot": {
+  "score": 0.24,
+  "confidence": 0.9
+ },
+ ".pascal": {
+  "score": 1.0,
+  "confidence": 0.67
+ },
+ ".pasm": {
+  "score": 0.4,
+  "confidence": 0.82
+ },
+ ".pat": {
+  "score": 0.6,
+  "confidence": 0.71
+ },
+ ".pb": {
+  "score": 0.92,
+  "confidence": 0.56
+ },
+ ".pbi": {
+  "score": 0.59,
+  "confidence": 0.72
+ },
+ ".pbt": {
+  "score": 0.47,
+  "confidence": 0.79
+ },
+ ".pbtxt": {
+  "score": 0.44,
+  "confidence": 0.8
+ },
+ ".pc": {
+  "score": 1.0,
+  "confidence": 0.48
+ },
+ ".pck": {
+  "score": 1.42,
+  "confidence": 0.66
+ },
+ ".pd_lua": {
+  "score": 0.24,
+  "confidence": 0.89
+ },
+ ".pddl": {
+  "score": 0.18,
+  "confidence": 0.92
+ },
+ ".pde": {
+  "score": 1.09,
+  "confidence": 0.74
+ },
+ ".peggy": {
+  "score": 0.25,
+  "confidence": 0.89
+ },
+ ".pegjs": {
+  "score": 0.28,
+  "confidence": 0.88
+ },
+ ".pep": {
+  "score": 0.62,
+  "confidence": 0.7
+ },
+ ".rbs": {
+  "score": 0.7,
+  "confidence": 0.64
+ },
+ ".rbtbar": {
+  "score": 0.19,
+  "confidence": 0.94
+ },
+ ".rbuild": {
+  "score": 0.47,
+  "confidence": 0.77
+ },
+ ".rbuistate": {
+  "score": 0.4,
+  "confidence": 0.8
+ },
+ ".rbw": {
+  "score": 0.46,
+  "confidence": 0.78
+ },
+ ".rbx": {
+  "score": 0.62,
+  "confidence": 0.7
+ },
+ ".rbxmx": {
+  "score": 0.33,
+  "confidence": 0.86
+ },
+ ".rbxs": {
+  "score": 0.4,
+  "confidence": 0.82
+ },
+ ".rchit": {
+  "score": 0.38,
+  "confidence": 0.84
+ },
+ ".re": {
+  "score": 0.88,
+  "confidence": 0.56
+ },
+ ".reb": {
+  "score": 0.38,
+  "confidence": 0.83
+ },
+ ".rebol": {
+  "score": 0.38,
+  "confidence": 0.82
+ },
+ ".red": {
+  "score": 0.51,
+  "confidence": 0.74
+ },
+ ".reds": {
+  "score": 0.37,
+  "confidence": 0.82
+ },
+ ".regex": {
+  "score": 0.43,
+  "confidence": 0.8
+ },
+ ".rego": {
+  "score": 0.38,
+  "confidence": 0.82
+ },
+ ".rei": {
+  "score": 0.48,
+  "confidence": 0.77
+ },
+ ".religo": {
+  "score": 0.25,
+  "confidence": 0.88
+ },
+ ".resi": {
+  "score": 0.7,
+  "confidence": 0.66
+ },
+ ".resource": {
+  "score": 1.59,
+  "confidence": 0.56
+ },
+ ".rex": {
+  "score": 0.57,
+  "confidence": 0.73
+ },
+ ".rg": {
+  "score": 0.81,
+  "confidence": 0.6
+ },
+ ".rhai": {
+  "score": 0.25,
+  "confidence": 0.88
+ },
+ ".rhtml": {
+  "score": 0.88,
+  "confidence": 0.78
+ },
+ ".ring": {
+  "score": 0.53,
+  "confidence": 0.76
+ },
+ ".pyde": {
+  "score": 0.51,
+  "confidence": 0.76
+ },
+ ".pyp": {
+  "score": 0.8,
+  "confidence": 0.6
+ },
+ ".pyt": {
+  "score": 0.83,
+  "confidence": 0.6
+ },
+ ".q": {
+  "score": 0.51,
+  "confidence": 0.74
+ },
+ ".qasm": {
+  "score": 0.12,
+  "confidence": 0.94
+ },
+ ".qbs": {
+  "score": 0.41,
+  "confidence": 0.82
+ },
+ ".qc": {
+  "score": 0.58,
+  "confidence": 0.72
+ },
+ ".ql": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ ".qll": {
+  "score": 0.57,
+  "confidence": 0.72
+ },
+ ".qml": {
+  "score": 0.67,
+  "confidence": 0.69
+ },
+ ".qnt": {
+  "score": 0.39,
+  "confidence": 0.82
+ },
+ ".qs": {
+  "score": 0.66,
+  "confidence": 0.68
+ },
+ ".r2": {
+  "score": 0.55,
+  "confidence": 0.74
+ },
+ ".r3": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ ".rabl": {
+  "score": 0.41,
+  "confidence": 0.8
+ },
+ ".raku": {
+  "score": 0.41,
+  "confidence": 0.81
+ },
+ ".rakumod": {
+  "score": 0.27,
+  "confidence": 0.88
+ },
+ ".raml": {
+  "score": 0.32,
+  "confidence": 0.86
+ },
+ ".rascript": {
+  "score": 0.94,
+  "confidence": 0.54
+ },
+ ".razor": {
+  "score": 0.94,
+  "confidence": 0.69
+ },
+ ".rbbas": {
+  "score": 0.39,
+  "confidence": 0.82
+ },
+ ".rbfrm": {
+  "score": 0.41,
+  "confidence": 0.82
+ },
+ ".rbi": {
+  "score": 0.74,
+  "confidence": 0.66
+ },
+ ".rbmnu": {
+  "score": 0.24,
+  "confidence": 0.89
+ },
+ ".rbres": {
+  "score": 0.49,
+  "confidence": 0.76
+ },
+ ".polar": {
+  "score": 0.18,
+  "confidence": 0.92
+ },
+ ".pony": {
+  "score": 0.36,
+  "confidence": 0.84
+ },
+ ".por": {
+  "score": 0.73,
+  "confidence": 0.64
+ },
+ ".pprx": {
+  "score": 0.72,
+  "confidence": 0.64
+ },
+ ".pq": {
+  "score": 0.56,
+  "confidence": 0.74
+ },
+ ".praat": {
+  "score": 0.32,
+  "confidence": 0.86
+ },
+ ".prawn": {
+  "score": 0.16,
+  "confidence": 0.96
+ },
+ ".prefs": {
+  "score": 1.12,
+  "confidence": 0.7
+ },
+ ".prg": {
+  "score": 1.92,
+  "confidence": 0.5
+ },
+ ".pri": {
+  "score": 0.52,
+  "confidence": 0.74
+ },
+ ".prisma": {
+  "score": 0.57,
+  "confidence": 0.74
+ },
+ ".proj": {
+  "score": 1.87,
+  "confidence": 0.49
+ },
+ ".prolog": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ ".props": {
+  "score": 1.39,
+  "confidence": 0.57
+ },
+ ".prw": {
+  "score": 0.67,
+  "confidence": 0.67
+ },
+ ".ps1xml": {
+  "score": 0.63,
+  "confidence": 0.7
+ },
+ ".psc": {
+  "score": 0.8,
+  "confidence": 0.62
+ },
+ ".psc1": {
+  "score": 0.58,
+  "confidence": 0.73
+ },
+ ".psgi": {
+  "score": 0.58,
+  "confidence": 0.72
+ },
+ ".pubxml": {
+  "score": 0.65,
+  "confidence": 0.67
+ },
+ ".purs": {
+  "score": 0.25,
+  "confidence": 0.9
+ },
+ ".pwn": {
+  "score": 0.59,
+  "confidence": 0.7
+ },
+ ".pxd": {
+  "score": 0.38,
+  "confidence": 0.82
+ },
+ ".pxi": {
+  "score": 0.65,
+  "confidence": 0.68
+ },
+ ".py3": {
+  "score": 1.85,
+  "confidence": 0.48
+ },
+ ".riot": {
+  "score": 0.32,
+  "confidence": 0.86
+ },
+ ".rktd": {
+  "score": 0.41,
+  "confidence": 0.82
+ },
+ ".rktl": {
+  "score": 0.41,
+  "confidence": 0.8
+ },
+ ".rl": {
+  "score": 1.01,
+  "confidence": 0.5
+ },
+ ".rmiss": {
+  "score": 0.52,
+  "confidence": 0.76
+ },
+ ".rnh": {
+  "score": 0.41,
+  "confidence": 0.82
+ },
+ ".robot": {
+  "score": 0.39,
+  "confidence": 0.8
+ },
+ ".roc": {
+  "score": 0.39,
+  "confidence": 0.81
+ },
+ ".rockspec": {
+  "score": 0.37,
+  "confidence": 0.83
+ },
+ ".ron": {
+  "score": 0.78,
+  "confidence": 0.62
+ },
+ ".rpgle": {
+  "score": 0.61,
+  "confidence": 0.72
+ },
+ ".rpy": {
+  "score": 0.56,
+  "confidence": 0.72
+ },
+ ".rq": {
+  "score": 0.3,
+  "confidence": 0.86
+ },
+ ".rsc": {
+  "score": 1.11,
+  "confidence": 0.7
+ },
+ ".rsh": {
+  "score": 1.02,
+  "confidence": 0.49
+ },
+ ".rsx": {
+  "score": 0.41,
+  "confidence": 0.8
+ },
+ ".ru": {
+  "score": 0.5,
+  "confidence": 0.76
+ },
+ ".ruby": {
+  "score": 0.55,
+  "confidence": 0.7
+ },
+ ".rviz": {
+  "score": 0.26,
+  "confidence": 0.88
+ },
+ ".sage": {
+  "score": 0.53,
+  "confidence": 0.75
+ },
+ ".sagews": {
+  "score": 0.44,
+  "confidence": 0.78
+ },
+ ".sail": {
+  "score": 0.23,
+  "confidence": 0.9
+ },
+ ".sats": {
+  "score": 0.4,
+  "confidence": 0.82
+ },
+ ".sbatch": {
+  "score": 0.52,
+  "confidence": 0.76
+ },
+ ".scad": {
+  "score": 0.4,
+  "confidence": 0.82
+ },
+ ".storyboard": {
+  "score": 0.6,
+  "confidence": 0.7
+ },
+ ".stp": {
+  "score": 1.17,
+  "confidence": 0.58
+ },
+ ".sublime-build": {
+  "score": 0.69,
+  "confidence": 0.66
+ },
+ ".sublime-color-scheme": {
+  "score": 0.4,
+  "confidence": 0.8
+ },
+ ".sublime-commands": {
+  "score": 0.5,
+  "confidence": 0.78
+ },
+ ".sublime-completions": {
+  "score": 0.65,
+  "confidence": 0.69
+ },
+ ".sublime-keymap": {
+  "score": 0.66,
+  "confidence": 0.66
+ },
+ ".sublime-macro": {
+  "score": 0.4,
+  "confidence": 0.82
+ },
+ ".sublime-menu": {
+  "score": 0.37,
+  "confidence": 0.84
+ },
+ ".sublime-mousemap": {
+  "score": 0.35,
+  "confidence": 0.86
+ },
+ ".sublime-project": {
+  "score": 0.96,
+  "confidence": 0.64
+ },
+ ".sublime-settings": {
+  "score": 0.82,
+  "confidence": 0.6
+ },
+ ".sublime-snippet": {
+  "score": 0.6,
+  "confidence": 0.7
+ },
+ ".sublime-syntax": {
+  "score": 0.42,
+  "confidence": 0.8
+ },
+ ".sublime-theme": {
+  "score": 0.56,
+  "confidence": 0.73
+ },
+ ".sublime-workspace": {
+  "score": 0.9,
+  "confidence": 0.66
+ },
+ ".sublime_metrics": {
+  "score": 0.28,
+  "confidence": 0.88
+ },
+ ".sublime_session": {
+  "score": 0.68,
+  "confidence": 0.68
+ },
+ ".surql": {
+  "score": 0.14,
+  "confidence": 0.95
+ },
+ ".sv": {
+  "score": 1.12,
+  "confidence": 0.45
+ },
+ ".svh": {
+  "score": 0.49,
+  "confidence": 0.76
+ },
+ ".swig": {
+  "score": 0.29,
+  "confidence": 0.86
+ },
+ ".syntax": {
+  "score": 0.3,
+  "confidence": 0.87
+ },
+ ".t": {
+  "score": 1.0,
+  "confidence": 0.51
+ },
+ ".tac": {
+  "score": 0.78,
+  "confidence": 0.6
+ },
+ ".scaml": {
+  "score": 0.45,
+  "confidence": 0.8
+ },
+ ".scd": {
+  "score": 0.77,
+  "confidence": 0.64
+ },
+ ".sce": {
+  "score": 0.56,
+  "confidence": 0.76
+ },
+ ".scenic": {
+  "score": 0.3,
+  "confidence": 0.86
+ },
+ ".sco": {
+  "score": 0.47,
+  "confidence": 0.77
+ },
+ ".scxml": {
+  "score": 0.29,
+  "confidence": 0.86
+ },
+ ".sdc": {
+  "score": 0.5,
+  "confidence": 0.76
+ },
+ ".self": {
+  "score": 0.65,
+  "confidence": 0.7
+ },
+ ".sexp": {
+  "score": 0.43,
+  "confidence": 0.78
+ },
+ ".sfproj": {
+  "score": 0.69,
+  "confidence": 0.65
+ },
+ ".shader": {
+  "score": 0.7,
+  "confidence": 0.69
+ },
+ ".shen": {
+  "score": 0.52,
+  "confidence": 0.74
+ },
+ ".shproj": {
+  "score": 0.84,
+  "confidence": 0.68
+ },
+ ".sig": {
+  "score": 1.2,
+  "confidence": 0.64
+ },
+ ".sj": {
+  "score": 0.37,
+  "confidence": 0.82
+ },
+ ".sjs": {
+  "score": 0.82,
+  "confidence": 0.59
+ },
+ ".sk": {
+  "score": 1.08,
+  "confidence": 0.48
+ },
+ ".slang": {
+  "score": 0.37,
+  "confidence": 0.8
+ },
+ ".sld": {
+  "score": 1.0,
+  "confidence": 0.62
+ },
+ ".slim": {
+  "score": 0.44,
+  "confidence": 0.8
+ },
+ ".slint": {
+  "score": 0.42,
+  "confidence": 0.81
+ },
+ ".slnlaunch": {
+  "score": 0.36,
+  "confidence": 0.84
+ },
+ ".slnx": {
+  "score": 0.44,
+  "confidence": 0.8
+ },
+ ".sls": {
+  "score": 0.92,
+  "confidence": 0.56
+ },
+ ".slurm": {
+  "score": 0.47,
+  "confidence": 0.79
+ },
+ ".sma": {
+  "score": 0.56,
+  "confidence": 0.74
+ },
+ ".smithy": {
+  "score": 0.22,
+  "confidence": 0.92
+ },
+ ".smk": {
+  "score": 0.76,
+  "confidence": 0.6
+ },
+ ".sml": {
+  "score": 0.53,
+  "confidence": 0.74
+ },
+ ".smt2": {
+  "score": 0.12,
+  "confidence": 0.94
+ },
+ ".snakefile": {
+  "score": 0.65,
+  "confidence": 0.68
+ },
+ ".snap": {
+  "score": 1.02,
+  "confidence": 0.64
+ },
+ ".snip": {
+  "score": 0.48,
+  "confidence": 0.76
+ },
+ ".socket": {
+  "score": 0.45,
+  "confidence": 0.8
+ },
+ ".sol": {
+  "score": 1.49,
+  "confidence": 0.53
+ },
+ ".soy": {
+  "score": 0.37,
+  "confidence": 0.8
+ },
+ ".sp": {
+  "score": 1.31,
+  "confidence": 0.55
+ },
+ ".spc": {
+  "score": 0.83,
+  "confidence": 0.6
+ },
+ ".sqf": {
+  "score": 0.55,
+  "confidence": 0.74
+ },
+ ".sqlrpgle": {
+  "score": 0.43,
+  "confidence": 0.79
+ },
+ ".srdf": {
+  "score": 0.16,
+  "confidence": 0.93
+ },
+ ".sru": {
+  "score": 0.49,
+  "confidence": 0.78
+ },
+ ".srv": {
+  "score": 1.33,
+  "confidence": 0.66
+ },
+ ".srw": {
+  "score": 0.17,
+  "confidence": 0.92
+ },
+ ".ss": {
+  "score": 1.01,
+  "confidence": 0.5
+ },
+ ".ssjs": {
+  "score": 0.44,
+  "confidence": 0.79
+ },
+ ".stTheme": {
+  "score": 0.31,
+  "confidence": 0.86
+ },
+ ".stan": {
+  "score": 0.55,
+  "confidence": 0.74
+ },
+ ".star": {
+  "score": 0.63,
+  "confidence": 0.68
+ },
+ ".ston": {
+  "score": 0.25,
+  "confidence": 0.9
+ },
+ ".tact": {
+  "score": 0.33,
+  "confidence": 0.86
+ },
+ ".tag": {
+  "score": 0.45,
+  "confidence": 0.78
+ },
+ ".talon": {
+  "score": 0.22,
+  "confidence": 0.9
+ },
+ ".tape": {
+  "score": 0.26,
+  "confidence": 0.88
+ },
+ ".target": {
+  "score": 1.05,
+  "confidence": 0.48
+ },
+ ".targets": {
+  "score": 1.01,
+  "confidence": 0.5
+ },
+ ".tcc": {
+  "score": 0.71,
+  "confidence": 0.64
+ },
+ ".te": {
+  "score": 0.76,
+  "confidence": 0.62
+ },
+ ".tea": {
+  "score": 0.6,
+  "confidence": 0.68
+ },
+ ".templ": {
+  "score": 0.71,
+  "confidence": 0.66
+ },
+ ".tesc": {
+  "score": 0.4,
+  "confidence": 0.82
+ },
+ ".tese": {
+  "score": 0.57,
+  "confidence": 0.7
+ },
+ ".tftpl": {
+  "score": 0.46,
+  "confidence": 0.78
+ },
+ ".thor": {
+  "score": 0.45,
+  "confidence": 0.8
+ },
+ ".thy": {
+  "score": 0.33,
+  "confidence": 0.82
+ },
+ ".timer": {
+  "score": 0.48,
+  "confidence": 0.79
+ },
+ ".tl": {
+  "score": 0.92,
+  "confidence": 0.54
+ },
+ ".tla": {
+  "score": 0.44,
+  "confidence": 0.81
+ },
+ ".tlv": {
+  "score": 0.35,
+  "confidence": 0.82
+ },
+ ".tmCommand": {
+  "score": 0.69,
+  "confidence": 0.72
+ },
+ ".tmPreferences": {
+  "score": 0.46,
+  "confidence": 0.79
+ },
+ ".tmSnippet": {
+  "score": 0.44,
+  "confidence": 0.79
+ },
+ ".tmdl": {
+  "score": 0.51,
+  "confidence": 0.74
+ },
+ ".tml": {
+  "score": 0.73,
+  "confidence": 0.64
+ },
+ ".toc": {
+  "score": 0.53,
+  "confidence": 0.74
+ },
+ ".tofu": {
+  "score": 0.26,
+  "confidence": 0.88
+ },
+ ".toit": {
+  "score": 0.35,
+  "confidence": 0.83
+ },
+ ".tolk": {
+  "score": 0.35,
+  "confidence": 0.84
+ },
+ ".tool": {
+  "score": 0.63,
+  "confidence": 0.7
+ },
+ ".tpb": {
+  "score": 0.42,
+  "confidence": 0.81
+ },
+ ".tpp": {
+  "score": 0.75,
+  "confidence": 0.65
+ },
+ ".tres": {
+  "score": 0.67,
+  "confidence": 0.66
+ },
+ ".trg": {
+  "score": 0.46,
+  "confidence": 0.8
+ },
+ ".trigger": {
+  "score": 0.31,
+  "confidence": 0.86
+ },
+ ".tsrx": {
+  "score": 0.34,
+  "confidence": 0.86
+ },
+ ".tst": {
+  "score": 1.11,
+  "confidence": 0.64
+ },
+ ".tu": {
+  "score": 0.49,
+  "confidence": 0.75
+ },
+ ".txl": {
+  "score": 0.53,
+  "confidence": 0.74
+ },
+ ".txtpb": {
+  "score": 0.2,
+  "confidence": 0.91
+ },
+ ".txx": {
+  "score": 0.72,
+  "confidence": 0.66
+ },
+ ".ua": {
+  "score": 1.05,
+  "confidence": 0.44
+ },
+ ".udf": {
+  "score": 0.81,
+  "confidence": 0.58
+ },
+ ".udo": {
+  "score": 0.51,
+  "confidence": 0.74
+ },
+ ".uno": {
+  "score": 0.89,
+  "confidence": 0.57
+ },
+ ".upc": {
+  "score": 0.39,
+  "confidence": 0.83
+ },
+ ".uplc": {
+  "score": 0.31,
+  "confidence": 0.86
+ },
+ ".ur": {
+  "score": 0.58,
+  "confidence": 0.69
+ },
+ ".urdf": {
+  "score": 0.21,
+  "confidence": 0.92
+ },
+ ".urs": {
+  "score": 0.52,
+  "confidence": 0.76
+ },
+ ".ux": {
+  "score": 0.4,
+  "confidence": 0.84
+ },
+ ".vapi": {
+  "score": 0.39,
+  "confidence": 0.82
+ },
+ ".vark": {
+  "score": 0.35,
+  "confidence": 0.86
+ },
+ ".veo": {
+  "score": 0.32,
+  "confidence": 0.86
+ },
+ ".verse": {
+  "score": 0.22,
+  "confidence": 0.9
+ },
+ ".veryl": {
+  "score": 0.25,
+  "confidence": 0.9
+ },
+ ".vh": {
+  "score": 0.88,
+  "confidence": 0.59
+ },
+ ".vhf": {
+  "score": 0.36,
+  "confidence": 0.83
+ },
+ ".vhi": {
+  "score": 0.36,
+  "confidence": 0.84
+ },
+ ".vho": {
+  "score": 0.35,
+  "confidence": 0.84
+ },
+ ".vhs": {
+  "score": 0.27,
+  "confidence": 0.89
+ },
+ ".vht": {
+  "score": 0.45,
+  "confidence": 0.8
+ },
+ ".vhw": {
+  "score": 0.24,
+  "confidence": 0.91
+ },
+ ".vim9": {
+  "score": 0.28,
+  "confidence": 0.87
+ },
+ ".viper": {
+  "score": 0.23,
+  "confidence": 0.9
+ },
+ ".viw": {
+  "score": 0.78,
+  "confidence": 0.64
+ },
+ ".vmb": {
+  "score": 0.37,
+  "confidence": 0.83
+ },
+ ".volt": {
+  "score": 0.25,
+  "confidence": 0.88
+ },
+ ".vpy": {
+  "score": 0.49,
+  "confidence": 0.76
+ },
+ ".vrx": {
+  "score": 0.3,
+  "confidence": 0.86
+ },
+ ".vsh": {
+  "score": 0.45,
+  "confidence": 0.79
+ },
+ ".vshader": {
+  "score": 0.57,
+  "confidence": 0.74
+ },
+ ".vsixmanifest": {
+  "score": 0.88,
+  "confidence": 0.74
+ },
+ ".vssettings": {
+  "score": 0.74,
+  "confidence": 0.69
+ },
+ ".vstemplate": {
+  "score": 0.55,
+  "confidence": 0.74
+ },
+ ".vtl": {
+  "score": 0.31,
+  "confidence": 0.84
+ },
+ ".vto": {
+  "score": 0.35,
+  "confidence": 0.84
+ },
+ ".vw": {
+  "score": 0.45,
+  "confidence": 0.8
+ },
+ ".vxml": {
+  "score": 0.3,
+  "confidence": 0.86
+ },
+ ".vy": {
+  "score": 0.41,
+  "confidence": 0.79
+ },
+ ".w": {
+  "score": 1.14,
+  "confidence": 0.4
+ },
+ ".watchr": {
+  "score": 0.46,
+  "confidence": 0.78
+ },
+ ".wdl": {
+  "score": 0.49,
+  "confidence": 0.76
+ },
+ ".webapp": {
+  "score": 0.96,
+  "confidence": 0.72
+ },
+ ".webidl": {
+  "score": 0.14,
+  "confidence": 0.94
+ },
+ ".weechatlog": {
+  "score": 0.24,
+  "confidence": 0.9
+ },
+ ".wesl": {
+  "score": 0.22,
+  "confidence": 0.92
+ },
+ ".whiley": {
+  "score": 0.08,
+  "confidence": 0.98
+ },
+ ".wisp": {
+  "score": 0.29,
+  "confidence": 0.87
+ },
+ ".wit": {
+  "score": 0.31,
+  "confidence": 0.86
+ },
+ ".wixproj": {
+  "score": 1.12,
+  "confidence": 0.72
+ },
+ ".wlk": {
+  "score": 0.5,
+  "confidence": 0.76
+ },
+ ".wlt": {
+  "score": 0.35,
+  "confidence": 0.84
+ },
+ ".wlua": {
+  "score": 0.32,
+  "confidence": 0.86
+ },
+ ".wren": {
+  "score": 0.35,
+  "confidence": 0.85
+ },
+ ".wsb": {
+  "score": 1.22,
+  "confidence": 0.7
+ },
+ ".wxi": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ ".wxl": {
+  "score": 0.59,
+  "confidence": 0.72
+ },
+ ".x": {
+  "score": 1.36,
+  "confidence": 0.35
+ },
+ ".x10": {
+  "score": 0.45,
+  "confidence": 0.8
+ },
+ ".x68": {
+  "score": 0.31,
+  "confidence": 0.86
+ },
+ ".xtend": {
+  "score": 0.63,
+  "confidence": 0.7
+ },
+ ".xzap": {
+  "score": 0.27,
+  "confidence": 0.88
+ },
+ ".yap": {
+  "score": 0.73,
+  "confidence": 0.63
+ },
+ ".yar": {
+  "score": 0.32,
+  "confidence": 0.86
+ },
+ ".yasnippet": {
+  "score": 0.44,
+  "confidence": 0.78
+ },
+ ".yrl": {
+  "score": 0.6,
+  "confidence": 0.68
+ },
+ ".yul": {
+  "score": 0.23,
+  "confidence": 0.9
+ },
+ ".yy": {
+  "score": 0.36,
+  "confidence": 0.8
+ },
+ ".yyp": {
+  "score": 0.25,
+  "confidence": 0.88
+ },
+ ".z3": {
+  "score": 0.38,
+  "confidence": 0.84
+ },
+ ".zap": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ ".zcml": {
+  "score": 0.32,
+  "confidence": 0.86
+ },
+ ".zed": {
+  "score": 0.59,
+  "confidence": 0.69
+ },
+ ".zeek": {
+  "score": 0.28,
+  "confidence": 0.88
+ },
+ ".zep": {
+  "score": 0.31,
+  "confidence": 0.86
+ },
+ ".zon": {
+  "score": 0.36,
+  "confidence": 0.82
+ },
+ ".zil": {
+  "score": 0.25,
+  "confidence": 0.88
+ },
+ ".zimpl": {
+  "score": 0.24,
+  "confidence": 0.91
+ },
+ ".zmodel": {
+  "score": 0.2,
+  "confidence": 0.92
+ },
+ ".zmpl": {
+  "score": 0.21,
+  "confidence": 0.92
+ },
+ ".zpl": {
+  "score": 0.31,
+  "confidence": 0.85
+ },
+ ".zs": {
+  "score": 0.51,
+  "confidence": 0.76
+ },
+ ".zsh-theme": {
+  "score": 0.8,
+  "confidence": 0.68
+ },
+ ".daa": {
+  "score": 0.81,
+  "confidence": 0.7
+ },
+ ".mdf": {
+  "score": 1.57,
+  "confidence": 0.61
+ },
+ ".xacro": {
+  "score": 0.23,
+  "confidence": 0.88
+ },
+ ".xc": {
+  "score": 0.97,
+  "confidence": 0.54
+ },
+ ".xdc": {
+  "score": 0.55,
+  "confidence": 0.74
+ },
+ ".xi": {
+  "score": 0.53,
+  "confidence": 0.73
+ },
+ ".xojo_code": {
+  "score": 0.26,
+  "confidence": 0.88
+ },
+ ".xojo_menu": {
+  "score": 0.17,
+  "confidence": 0.92
+ },
+ ".xojo_report": {
+  "score": 0.18,
+  "confidence": 0.91
+ },
+ ".xojo_script": {
+  "score": 0.25,
+  "confidence": 0.89
+ },
+ ".xojo_toolbar": {
+  "score": 0.12,
+  "confidence": 0.95
+ },
+ ".xojo_window": {
+  "score": 0.17,
+  "confidence": 0.92
+ },
+ ".xpl": {
+  "score": 0.79,
+  "confidence": 0.62
+ },
+ ".xproc": {
+  "score": 0.17,
+  "confidence": 0.92
+ },
+ ".xproj": {
+  "score": 1.37,
+  "confidence": 0.66
+ },
+ ".xpy": {
+  "score": 0.75,
+  "confidence": 0.6
+ },
+ ".xq": {
+  "score": 0.42,
+  "confidence": 0.8
+ },
+ ".xql": {
+  "score": 0.32,
+  "confidence": 0.84
+ },
+ ".xqm": {
+  "score": 0.44,
+  "confidence": 0.79
+ },
+ ".xqy": {
+  "score": 0.23,
+  "confidence": 0.92
+ },
+ ".xrl": {
+  "score": 0.51,
+  "confidence": 0.76
+ },
+ ".xs": {
+  "score": 0.71,
+  "confidence": 0.66
+ },
+ ".xsh": {
+  "score": 1.58,
+  "confidence": 0.58
+ },
+ ".xsjs": {
+  "score": 0.29,
+  "confidence": 0.87
+ },
+ ".xsjslib": {
+  "score": 0.14,
+  "confidence": 0.93
+ },
+ ".xsp-config": {
+  "score": 0.27,
+  "confidence": 0.88
+ },
+ ".xspec": {
+  "score": 0.29,
+  "confidence": 0.88
+ },
+ ".cci": {
+  "score": 0.59,
+  "confidence": 0.7
+ },
+ ".dvc": {
+  "score": 0.44,
+  "confidence": 0.8
+ },
+ ".ebd": {
+  "score": 0.45,
+  "confidence": 0.76
+ },
+ ".gmez": {
+  "score": 0.44,
+  "confidence": 0.78
+ },
+ ".jbeam": {
+  "score": 0.3,
+  "confidence": 0.86
+ },
+ ".klc": {
+  "score": 0.4,
+  "confidence": 0.8
+ },
+ ".mcaddon": {
+  "score": 0.39,
+  "confidence": 0.82
+ },
+ ".mcpack": {
+  "score": 0.44,
+  "confidence": 0.8
+ },
+ ".mlx": {
+  "score": 0.56,
+  "confidence": 0.75
+ },
+ ".pbl": {
+  "score": 0.89,
+  "confidence": 0.68
+ },
+ ".pie": {
+  "score": 0.83,
+  "confidence": 0.59
+ },
+ ".pit": {
+  "score": 0.67,
+  "confidence": 0.68
+ },
+ ".spz": {
+  "score": 0.4,
+  "confidence": 0.82
+ },
+ ".ump": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ ".v64": {
+  "score": 0.39,
+  "confidence": 0.82
+ },
+ ".vmcx": {
+  "score": 0.47,
+  "confidence": 0.78
+ },
+ ".vsto": {
+  "score": 0.61,
+  "confidence": 0.72
+ },
+ ".mds": {
+  "score": 1.16,
+  "confidence": 0.7
+ },
+ ".sparseimage": {
+  "score": 0.6,
+  "confidence": 0.72
+ },
+ ".ftn": {
+  "score": 0.7,
+  "confidence": 0.66
+ },
+ ".hdi": {
+  "score": 0.97,
+  "confidence": 0.7
+ },
+ ".dtx": {
+  "score": 0.37,
+  "confidence": 0.84
+ },
+ ".lbx": {
+  "score": 0.43,
+  "confidence": 0.8
+ },
+ ".mkii": {
+  "score": 0.6,
+  "confidence": 0.71
+ },
+ ".mkiv": {
+  "score": 0.26,
+  "confidence": 0.89
+ },
+ ".mkvi": {
+  "score": 0.63,
+  "confidence": 0.71
+ },
+ ".pub": {
+  "score": 1.35,
+  "confidence": 0.62
+ },
+ ".lektorproject": {
+  "score": 0.18,
+  "confidence": 0.92
+ },
+ ".sra": {
+  "score": 0.24,
+  "confidence": 0.91
+ },
+ ".tmac": {
+  "score": 0.73,
+  "confidence": 0.65
+ },
+ ".yaml-tmlanguage": {
+  "score": 0.27,
+  "confidence": 0.88
+ },
+ ".xm": {
+  "score": 0.96,
+  "confidence": 0.51
+ }
+}

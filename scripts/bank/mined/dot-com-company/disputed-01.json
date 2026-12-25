@@ -1,0 +1,520 @@
+[
+ {
+  "n": 1,
+  "name": "Seamless",
+  "a": null,
+  "b": {
+   "name": "Seamless",
+   "aliases": [
+    "SeamlessWeb"
+   ],
+   "judge": "race",
+   "evidence": "Seamless (company) (Wikipedia Category:Online retailers of the United States (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 2,
+  "name": "Shoes.com",
+  "a": null,
+  "b": {
+   "name": "Shoes.com",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Shoes.com (Wikipedia Category:Online retailers of the United States (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 3,
+  "name": "Yellowpages.com",
+  "a": null,
+  "b": {
+   "name": "Yellowpages.com",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Yellowpages.com (Wikipedia Category:Online retailers of the United States (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 4,
+  "name": "Musinsa",
+  "a": null,
+  "b": {
+   "name": "Musinsa",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Musinsa (Wikipedia Category:Online retailers (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 5,
+  "name": "Bare Necessities",
+  "a": {
+   "name": "Bare Necessities",
+   "aliases": [
+    "BareNecessities.com"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Bare Necessities (company) (Wikipedia Category:Online clothing retailers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 6,
+  "name": "Net-a-Porter",
+  "a": {
+   "name": "Net-a-Porter",
+   "aliases": [
+    "Net a Porter"
+   ],
+   "judge": "race",
+   "evidence": "YOOX Net-a-Porter Group (Wikipedia Category:Online clothing retailers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 7,
+  "name": "Adtech",
+  "a": {
+   "name": "Adtech",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Adtech (Wikipedia Category:Web portals (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 8,
+  "name": "PointCast",
+  "a": {
+   "name": "PointCast",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "PointCast (Wikipedia Category:Web portals (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 9,
+  "name": "Geizhals",
+  "a": {
+   "name": "Geizhals",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Geizhals (Wikipedia Category:Internet search engines (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 10,
+  "name": "Skyscanner",
+  "a": {
+   "name": "Skyscanner",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Skyscanner (Wikipedia Category:Internet search engines (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 11,
+  "name": "WorldPay",
+  "a": {
+   "name": "WorldPay",
+   "aliases": [
+    "Worldpay Group"
+   ],
+   "judge": "race",
+   "evidence": "Worldpay Group (Wikipedia Category:Online payments (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 12,
+  "name": "Amazon",
+  "a": {
+   "name": "Amazon",
+   "aliases": [
+    "Amazon.com"
+   ],
+   "judge": "off-by-one",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 13,
+  "name": "eBay",
+  "a": {
+   "name": "eBay",
+   "aliases": [
+    "AuctionWeb"
+   ],
+   "judge": "off-by-one",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 14,
+  "name": "Pets.com",
+  "a": {
+   "name": "Pets.com",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 15,
+  "name": "Webvan",
+  "a": {
+   "name": "Webvan",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 16,
+  "name": "GeoCities",
+  "a": {
+   "name": "GeoCities",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 17,
+  "name": "Napster",
+  "a": {
+   "name": "Napster",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 18,
+  "name": "eToys",
+  "a": {
+   "name": "eToys",
+   "aliases": [
+    "eToys.com"
+   ],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 19,
+  "name": "Priceline",
+  "a": {
+   "name": "Priceline",
+   "aliases": [
+    "Priceline.com"
+   ],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 20,
+  "name": "Kozmo.com",
+  "a": {
+   "name": "Kozmo.com",
+   "aliases": [
+    "Kozmo"
+   ],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 21,
+  "name": "Broadcast.com",
+  "a": {
+   "name": "Broadcast.com",
+   "aliases": [
+    "AudioNet"
+   ],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 22,
+  "name": "DoubleClick",
+  "a": {
+   "name": "DoubleClick",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 23,
+  "name": "Akamai",
+  "a": {
+   "name": "Akamai",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 24,
+  "name": "EarthLink",
+  "a": {
+   "name": "EarthLink",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 25,
+  "name": "theGlobe.com",
+  "a": {
+   "name": "theGlobe.com",
+   "aliases": [
+    "theGlobe"
+   ],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 26,
+  "name": "HomeGrocer",
+  "a": {
+   "name": "HomeGrocer",
+   "aliases": [
+    "HomeGrocer.com"
+   ],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 27,
+  "name": "UrbanFetch",
+  "a": {
+   "name": "UrbanFetch",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 28,
+  "name": "Value America",
+  "a": {
+   "name": "Value America",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 29,
+  "name": "Buy.com",
+  "a": {
+   "name": "Buy.com",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 30,
+  "name": "VerticalNet",
+  "a": {
+   "name": "VerticalNet",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 31,
+  "name": "Salon",
+  "a": {
+   "name": "Salon",
+   "aliases": [
+    "Salon.com"
+   ],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 32,
+  "name": "TheStreet.com",
+  "a": {
+   "name": "TheStreet.com",
+   "aliases": [
+    "TheStreet"
+   ],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 33,
+  "name": "Pixelon",
+  "a": {
+   "name": "Pixelon",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 34,
+  "name": "govWorks",
+  "a": {
+   "name": "govWorks",
+   "aliases": [
+    "govWorks.com"
+   ],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 35,
+  "name": "Kibu.com",
+  "a": {
+   "name": "Kibu.com",
+   "aliases": [
+    "Kibu"
+   ],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 36,
+  "name": "Digital Entertainment Network",
+  "a": {
+   "name": "Digital Entertainment Network",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 37,
+  "name": "MotherNature.com",
+  "a": {
+   "name": "MotherNature.com",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 38,
+  "name": "Mail.ru",
+  "a": null,
+  "b": {
+   "name": "Mail.ru",
+   "aliases": [
+    "Mail.ru Group"
+   ],
+   "judge": "race",
+   "evidence": "unverified: no line names it; the filter cites VK (company) (Wikipedia Category:Web portals (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 39,
+  "name": "OpenText",
+  "a": null,
+  "b": {
+   "name": "OpenText",
+   "aliases": [
+    "Open Text"
+   ],
+   "judge": "race",
+   "evidence": "OpenText (Wikipedia Category:Internet search engines (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 40,
+  "name": "Esmas.com",
+  "a": null,
+  "b": {
+   "name": "Esmas.com",
+   "aliases": [
+    "Esmas"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Esmas.com (Wikipedia Category:Web portals (article titles))"
+  },
+  "batch": "batch-01.txt"
+ }
+]

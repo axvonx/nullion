@@ -1,0 +1,668 @@
+{
+ "amd-microarchitecture": [
+  {
+   "name": "Thoroughbred",
+   "aliases": [
+    "Thoroughbred-B"
+   ],
+   "judge": "race",
+   "evidence": "\"Thoroughbred-B\" (Socket A, 130 nm, Model 8) (Wikipedia page: List of AMD Sempron processors (list entries))"
+  },
+  {
+   "name": "Thorton",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "\"Thorton\" (Socket A, 130 nm, Model 10) (Wikipedia page: List of AMD Sempron processors (list entries))"
+  },
+  {
+   "name": "Barton",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "\"Barton\" (Socket A, 130 nm, Model 10) (Wikipedia page: List of AMD Sempron processors (list entries))"
+  },
+  {
+   "name": "Paris",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "\"Paris\" (Socket 754, CG, 130 nm) (Wikipedia page: List of AMD Sempron processors (list entries))"
+  },
+  {
+   "name": "Palermo",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "\"Palermo\" (Socket 754, D0, E3 & E6, 90 nm) (Wikipedia page: List of AMD Sempron processors (list entries))"
+  },
+  {
+   "name": "Manila",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "\"Manila\" (Socket AM2, F2, 90 nm) (Wikipedia page: List of AMD Sempron processors (list entries))"
+  },
+  {
+   "name": "Sparta",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "\"Sparta\" (Socket AM2, Energy Efficient, G1 & G2, 65 nm) (Wikipedia page: List of AMD Sempron processors (list entries))"
+  },
+  {
+   "name": "Brisbane",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "\"Brisbane\" (Socket AM2, Dual-core, G1 & G2, 65 nm) (Wikipedia page: List of AMD Sempron processors (list entries))"
+  },
+  {
+   "name": "Sargas",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "\"Sargas\" (Socket AM3, Single-core, C2 & C3, 45 nm) (Wikipedia page: List of AMD Sempron processors (list entries))"
+  },
+  {
+   "name": "Regor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Chip harvests from Regor with one core disabled (Wikipedia page: List of AMD Sempron processors (list entries))"
+  },
+  {
+   "name": "Piledriver",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Piledriver microarchitecture, Trinity/Richland core (Wikipedia page: List of AMD Sempron processors (list entries))"
+  },
+  {
+   "name": "Trinity",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Piledriver microarchitecture, Trinity/Richland core (Wikipedia page: List of AMD Sempron processors (list entries))"
+  },
+  {
+   "name": "Richland",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Piledriver microarchitecture, Trinity/Richland core (Wikipedia page: List of AMD Sempron processors (list entries))"
+  },
+  {
+   "name": "Kabini",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "\"Kabini\" (Socket AM1, Dual-core or Quad-core, 28 nm) (Wikipedia page: List of AMD Sempron processors (list entries))"
+  },
+  {
+   "name": "Dublin",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "\"Dublin\" (Socket 754, CG, 130 nm, Desktop replacement) (Wikipedia page: List of AMD Sempron processors (list entries))"
+  },
+  {
+   "name": "Georgetown",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "\"Georgetown\" (Socket 754, D0, 90 nm, Desktop replacement) (Wikipedia page: List of AMD Sempron processors (list entries))"
+  },
+  {
+   "name": "Sonora",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "\"Sonora\" (Socket 754, D0, 90 nm, Low power) (Wikipedia page: List of AMD Sempron processors (list entries))"
+  },
+  {
+   "name": "Albany",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "\"Albany\" (Socket 754, E6, 90 nm, Desktop replacement) (Wikipedia page: List of AMD Sempron processors (list entries))"
+  },
+  {
+   "name": "Roma",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "\"Roma\" (Socket 754, E6, 90 nm, Low power) (Wikipedia page: List of AMD Sempron processors (list entries))"
+  },
+  {
+   "name": "Keene",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "\"Keene\" (Socket S1, F2, 90 nm, Low power) (Wikipedia page: List of AMD Sempron processors (list entries))"
+  },
+  {
+   "name": "Sherman",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "\"Sherman\" (Socket S1, G1 & G2, 65 nm, Low power) (Wikipedia page: List of AMD Sempron processors (list entries))"
+  },
+  {
+   "name": "Sable",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "\"Sable\" (65 nm) (Wikipedia page: List of AMD Sempron processors (list entries))"
+  },
+  {
+   "name": "Huron",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "\"Huron\" (65 nm, Low power) (Wikipedia page: List of AMD Sempron processors (list entries))"
+  },
+  {
+   "name": "Caspian",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "\"Caspian\" (45 nm) (Wikipedia page: List of AMD Sempron processors (list entries))"
+  },
+  {
+   "name": "Spitfire",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Duron \"Spitfire\" (Model 3, 180 nm) (Wikipedia page: List of AMD Duron processors (list entries))"
+  },
+  {
+   "name": "Morgan",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Duron \"Morgan\" (Model 7, 180 nm) (Wikipedia page: List of AMD Duron processors (list entries))"
+  },
+  {
+   "name": "Applebred",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Duron \"Applebred\" (Model 8, 130 nm) (Wikipedia page: List of AMD Duron processors (list entries))"
+  },
+  {
+   "name": "Camaro",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Mobile Duron \"Camaro\" (Model 7, 180 nm) (Wikipedia page: List of AMD Duron processors (list entries))"
+  },
+  {
+   "name": "Lancaster",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "\"Lancaster\" (90 nm) (Wikipedia page: List of AMD Turion processors (list entries))"
+  },
+  {
+   "name": "Richmond",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "\"Richmond\" (90 nm) (Wikipedia page: List of AMD Turion processors (list entries))"
+  },
+  {
+   "name": "Taylor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "\"Taylor\" (90 nm) (Wikipedia page: List of AMD Turion processors (list entries))"
+  },
+  {
+   "name": "Trinidad",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "\"Trinidad\" (90 nm) (Wikipedia page: List of AMD Turion processors (list entries))"
+  },
+  {
+   "name": "Tyler",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "\"Tyler\" (65 nm) (Wikipedia page: List of AMD Turion processors (list entries))"
+  },
+  {
+   "name": "Griffin",
+   "aliases": [
+    "Lion"
+   ],
+   "judge": "race",
+   "evidence": "\"Lion\" (65 nm) (Wikipedia page: List of AMD Turion processors (list entries))"
+  },
+  {
+   "name": "Conesus",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "\"Conesus\" (65 nm) (Wikipedia page: List of AMD Turion processors (list entries))"
+  },
+  {
+   "name": "Champlain",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "\"Champlain\" (45 nm) (Wikipedia page: List of AMD Turion processors (list entries))"
+  },
+  {
+   "name": "Geneva",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "\"Geneva\" (45 nm) (Wikipedia page: List of AMD Turion processors (list entries))"
+  },
+  {
+   "name": "K5",
+   "aliases": [
+    "5k86",
+    "SSA/5"
+   ],
+   "judge": "leak",
+   "evidence": "5k86 (src/libcpuid/libcpuid/recog_amd.c (registry lines))"
+  },
+  {
+   "name": "Abu Dhabi",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Abu Dhabi (src/libcpuid/libcpuid/recog_amd.c (registry lines))"
+  },
+  {
+   "name": "Agena",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Agena (src/libcpuid/libcpuid/recog_amd.c (registry lines))"
+  },
+  {
+   "name": "Argon",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Argon (src/libcpuid/libcpuid/recog_amd.c (registry lines))"
+  },
+  {
+   "name": "Bald Eagle",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Bald Eagle (src/libcpuid/libcpuid/recog_amd.c (registry lines))"
+  },
+  {
+   "name": "Barcelona",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Barcelona (src/libcpuid/libcpuid/recog_amd.c (registry lines))"
+  },
+  {
+   "name": "Barceló",
+   "aliases": [
+    "Barcelo"
+   ],
+   "judge": "race",
+   "evidence": "Barceló (src/libcpuid/libcpuid/recog_amd.c (registry lines))"
+  },
+  {
+   "name": "Beema",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Beema (src/libcpuid/libcpuid/recog_amd.c (registry lines))"
+  },
+  {
+   "name": "Bristol Ridge",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Bristol Ridge (src/libcpuid/libcpuid/recog_amd.c (registry lines))"
+  },
+  {
+   "name": "Callisto",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Callisto (src/libcpuid/libcpuid/recog_amd.c (registry lines))"
+  },
+  {
+   "name": "Carrizo",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Carrizo (src/libcpuid/libcpuid/recog_amd.c (registry lines))"
+  },
+  {
+   "name": "Cezanne",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Cezanne (src/libcpuid/libcpuid/recog_amd.c (registry lines))"
+  },
+  {
+   "name": "Chomper",
+   "aliases": [
+    "K6-2",
+    "Chomper Extended"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Chomper (src/libcpuid/libcpuid/recog_amd.c (registry lines))"
+  },
+  {
+   "name": "ClawHammer",
+   "aliases": [
+    "Claw Hammer"
+   ],
+   "judge": "race",
+   "evidence": "ClawHammer/1024K (src/libcpuid/libcpuid/recog_amd.c (registry lines))"
+  },
+  {
+   "name": "Dali",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Dali (src/libcpuid/libcpuid/recog_amd.c (registry lines))"
+  },
+  {
+   "name": "Deneb",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Deneb (src/libcpuid/libcpuid/recog_amd.c (registry lines))"
+  },
+  {
+   "name": "Desna",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Desna (src/libcpuid/libcpuid/recog_amd.c (registry lines))"
+  },
+  {
+   "name": "Godavari",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Godavari (src/libcpuid/libcpuid/recog_amd.c (registry lines))"
+  },
+  {
+   "name": "Hawk Point",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Hawk Point (src/libcpuid/libcpuid/recog_amd.c (registry lines))"
+  },
+  {
+   "name": "Heka",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Heka (src/libcpuid/libcpuid/recog_amd.c (registry lines))"
+  },
+  {
+   "name": "Interlagos",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Interlagos (src/libcpuid/libcpuid/recog_amd.c (registry lines))"
+  },
+  {
+   "name": "Istanbul",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Istanbul (src/libcpuid/libcpuid/recog_amd.c (registry lines))"
+  },
+  {
+   "name": "Kaveri",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Kaveri (src/libcpuid/libcpuid/recog_amd.c (registry lines))"
+  },
+  {
+   "name": "Krackan Point",
+   "aliases": [
+    "Krackan"
+   ],
+   "judge": "race",
+   "evidence": "Krackan Point (src/libcpuid/libcpuid/recog_amd.c (registry lines))"
+  },
+  {
+   "name": "Kuma",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Kuma (src/libcpuid/libcpuid/recog_amd.c (registry lines))"
+  },
+  {
+   "name": "Lisbon",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Lisbon (src/libcpuid/libcpuid/recog_amd.c (registry lines))"
+  },
+  {
+   "name": "Little Foot",
+   "aliases": [
+    "Littlefoot"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Little Foot (src/libcpuid/libcpuid/recog_amd.c (registry lines))"
+  },
+  {
+   "name": "Llano",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Llano (src/libcpuid/libcpuid/recog_amd.c (registry lines))"
+  },
+  {
+   "name": "Lucienne",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Lucienne (src/libcpuid/libcpuid/recog_amd.c (registry lines))"
+  },
+  {
+   "name": "Magny-Cours",
+   "aliases": [
+    "Magny Cours"
+   ],
+   "judge": "race",
+   "evidence": "Magny-Cours (src/libcpuid/libcpuid/recog_amd.c (registry lines))"
+  },
+  {
+   "name": "Manchester",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Manchester/512K (src/libcpuid/libcpuid/recog_amd.c (registry lines))"
+  },
+  {
+   "name": "Mendocino",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Mendocino (src/libcpuid/libcpuid/recog_amd.c (registry lines))"
+  },
+  {
+   "name": "Mullins",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Mullins (src/libcpuid/libcpuid/recog_amd.c (registry lines))"
+  },
+  {
+   "name": "Newcastle",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Newcastle/512K (src/libcpuid/libcpuid/recog_amd.c (registry lines))"
+  },
+  {
+   "name": "Ontario",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ontario (src/libcpuid/libcpuid/recog_amd.c (registry lines))"
+  },
+  {
+   "name": "Orleans",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Orleans/1024K (src/libcpuid/libcpuid/recog_amd.c (registry lines))"
+  },
+  {
+   "name": "Palomino",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Palomino (src/libcpuid/libcpuid/recog_amd.c (registry lines))"
+  },
+  {
+   "name": "Phoenix",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Phoenix (src/libcpuid/libcpuid/recog_amd.c (registry lines))"
+  },
+  {
+   "name": "Picasso",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Picasso (src/libcpuid/libcpuid/recog_amd.c (registry lines))"
+  },
+  {
+   "name": "Pluto",
+   "aliases": [
+    "Orion"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Pluto/Orion (src/libcpuid/libcpuid/recog_amd.c (registry lines))"
+  },
+  {
+   "name": "Propus",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Propus (src/libcpuid/libcpuid/recog_amd.c (registry lines))"
+  },
+  {
+   "name": "Rana",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Rana (src/libcpuid/libcpuid/recog_amd.c (registry lines))"
+  },
+  {
+   "name": "Raven Ridge",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Raven Ridge (src/libcpuid/libcpuid/recog_amd.c (registry lines))"
+  },
+  {
+   "name": "Rembrandt",
+   "aliases": [
+    "Rembrandt-R"
+   ],
+   "judge": "race",
+   "evidence": "Rembrandt (src/libcpuid/libcpuid/recog_amd.c (registry lines))"
+  },
+  {
+   "name": "Renoir",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Renoir (src/libcpuid/libcpuid/recog_amd.c (registry lines))"
+  },
+  {
+   "name": "San Diego",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "San Diego/1024K (src/libcpuid/libcpuid/recog_amd.c (registry lines))"
+  },
+  {
+   "name": "Santa Rosa",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Santa Rosa (src/libcpuid/libcpuid/recog_amd.c (registry lines))"
+  },
+  {
+   "name": "Shanghai",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Shanghai (src/libcpuid/libcpuid/recog_amd.c (registry lines))"
+  },
+  {
+   "name": "Sharptooth",
+   "aliases": [
+    "K6-III"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Sharptooth (src/libcpuid/libcpuid/recog_amd.c (registry lines))"
+  },
+  {
+   "name": "SledgeHammer",
+   "aliases": [
+    "Sledge Hammer"
+   ],
+   "judge": "race",
+   "evidence": "SledgeHammer (src/libcpuid/libcpuid/recog_amd.c (registry lines))"
+  },
+  {
+   "name": "Steppe Eagle",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Steppe Eagle (src/libcpuid/libcpuid/recog_amd.c (registry lines))"
+  },
+  {
+   "name": "Stoney Ridge",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Stoney Ridge (src/libcpuid/libcpuid/recog_amd.c (registry lines))"
+  },
+  {
+   "name": "Strix Halo",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Strix Halo (src/libcpuid/libcpuid/recog_amd.c (registry lines))"
+  },
+  {
+   "name": "Strix Point",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Strix Point (src/libcpuid/libcpuid/recog_amd.c (registry lines))"
+  },
+  {
+   "name": "Thuban",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Thuban (src/libcpuid/libcpuid/recog_amd.c (registry lines))"
+  },
+  {
+   "name": "Thunderbird",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "ThunderBird (src/libcpuid/libcpuid/recog_amd.c (registry lines))"
+  },
+  {
+   "name": "Toledo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Toledo (src/libcpuid/libcpuid/recog_amd.c (registry lines))"
+  },
+  {
+   "name": "Toliman",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Toliman (src/libcpuid/libcpuid/recog_amd.c (registry lines))"
+  },
+  {
+   "name": "Toronto",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Toronto (src/libcpuid/libcpuid/recog_amd.c (registry lines))"
+  },
+  {
+   "name": "Venice",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Venice/512K (src/libcpuid/libcpuid/recog_amd.c (registry lines))"
+  },
+  {
+   "name": "Vishera",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Vishera (src/libcpuid/libcpuid/recog_amd.c (registry lines))"
+  },
+  {
+   "name": "Winchester",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Winchester/512K (src/libcpuid/libcpuid/recog_amd.c (registry lines))"
+  },
+  {
+   "name": "Windsor",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Windsor/1024K (src/libcpuid/libcpuid/recog_amd.c (registry lines))"
+  },
+  {
+   "name": "Zacate",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Zacate (src/libcpuid/libcpuid/recog_amd.c (registry lines))"
+  },
+  {
+   "name": "Zambezi",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Zambezi (src/libcpuid/libcpuid/recog_amd.c (registry lines))"
+  },
+  {
+   "name": "Zen 2",
+   "aliases": [
+    "Zen2"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Zen 2 (src/libcpuid/libcpuid/recog_amd.c (registry lines))"
+  },
+  {
+   "name": "Zosma",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Zosma (src/libcpuid/libcpuid/recog_amd.c (registry lines))"
+  }
+ ],
+ "womm_candidates": [
+  "Barton",
+  "Thuban",
+  "ClawHammer"
+ ],
+ "bitflip_candidates": [
+  "Sharptooth",
+  "Little Foot",
+  "Chomper"
+ ]
+}

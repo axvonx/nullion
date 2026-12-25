@@ -1,0 +1,126 @@
+[
+ {
+  "name": "reflection quality",
+  "a": {
+   "name": "reflection quality",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "lighting quality",
+  "a": {
+   "name": "lighting quality",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "2  lighting quality (src/godot-docs (head nouns: shadows, occlusion, blur, aliasing, antialiasing, filtering, reflections, illumination, scattering, tracing, aberration, buffering, sync, quality, distance, scaling, fullscreen))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "lens distortion",
+  "a": {
+   "name": "lens distortion",
+   "aliases": [
+    "image distortion"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Image distortion (Wikipedia page: Video post-processing (list entries))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "cel shading",
+  "a": {
+   "name": "cel shading",
+   "aliases": [
+    "toon shading"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Cel shading (Wikipedia page: Video post-processing (list entries))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "scanlines",
+  "a": {
+   "name": "scanlines",
+   "aliases": [
+    "scanline filter"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Scanline (Wikipedia page: Video post-processing (list entries))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "volumetric lighting",
+  "a": null,
+  "b": {
+   "name": "volumetric lighting",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "color correction",
+  "a": null,
+  "b": {
+   "name": "color correction",
+   "aliases": [
+    "colour correction"
+   ],
+   "judge": "race",
+   "evidence": "Color correction (Wikipedia page: Video post-processing (list entries))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "DLSS Ray Reconstruction",
+  "a": null,
+  "b": {
+   "name": "DLSS Ray Reconstruction",
+   "aliases": [
+    "Ray Reconstruction"
+   ],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "HairWorks",
+  "a": null,
+  "b": {
+   "name": "HairWorks",
+   "aliases": [
+    "NVIDIA HairWorks"
+   ],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "PhysX",
+  "a": null,
+  "b": {
+   "name": "PhysX",
+   "aliases": [
+    "NVIDIA PhysX"
+   ],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-00.txt"
+ }
+]

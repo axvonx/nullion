@@ -1,0 +1,102 @@
+{
+ "Frog": {
+  "member": true,
+  "tier_ok": false,
+  "why": "macOS alert sound Frog (/System/Library/Sounds). Tier too deep for a listed menu sound; npe/leak fits better but Memory leak is plausible-ish; Jump is its newer name. Judged near leak, accept."
+ },
+ "Tink": {
+  "member": true,
+  "tier_ok": true,
+  "why": "macOS alert Tink; scope lists it as race tier."
+ },
+ "Monkey": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Classic Mac OS alert sound Monkey, listed in scope; obscure so heisenbug plausible."
+ },
+ "Droplet": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Classic Mac OS alert sound Droplet listed in scope; race plausible."
+ },
+ "Windows Hardware Remove": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Windows event sound (Device Disconnect / Hardware Remove) shown in sound settings; real named event, obscure."
+ },
+ "Mac startup chime": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Scope example, off-by-one."
+ },
+ "Windows User Account Control": {
+  "member": false,
+  "tier_ok": false,
+  "why": "UAC is a security feature, not a sound; the UAC prompt sound is not a named entry under this name."
+ },
+ "Windows Hardware Fail": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Windows event 'Device Failed to Connect' (Hardware Fail) is a real sound-settings event; obscure."
+ },
+ "Windows XP Startup": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed in scope sub-kinds; famous sound, npe fits."
+ },
+ "Indigo": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Classic Mac OS alert sound Indigo, listed in scope."
+ },
+ "recycle": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Windows recycle.wav, listed in scope."
+ },
+ "Quack": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Classic Mac OS alert Quack; scope lists as race."
+ },
+ "Logjam": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Classic Mac OS alert Logjam; scope lists as heisenbug."
+ },
+ "ringout": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Windows ringout.wav, listed in scope as heisenbug."
+ },
+ "Windows Battery Critical": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Windows 'Critical Battery Alarm' is a real sound-settings event; obscure."
+ },
+ "chord": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Windows chord.wav is real; scope puts it at leak, and it is less commonly named than npe level."
+ },
+ "Windows Hardware Insert": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Windows 'Device Connect' (Hardware Insert) sound event is real; obscure."
+ },
+ "Funk": {
+  "member": true,
+  "tier_ok": false,
+  "why": "macOS alert Funk is real; scope lists it as npe, but tier 'Null pointer exception' matches npe so it is fine."
+ },
+ "The Microsoft Sound": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Scope example with Wikipedia article; npe."
+ },
+ "Default Beep": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Official Windows sound-settings event name, listed in scope as In."
+ }
+}

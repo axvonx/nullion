@@ -1,0 +1,62 @@
+{
+ "smartphone-line": [
+  {
+   "name": "Xperia",
+   "aliases": [
+    "Sony Xperia",
+    "Sony Ericsson Xperia"
+   ],
+   "judge": "npe",
+   "evidence": "X series: Xperia phones (2008–2011) (Wikipedia page: List of Sony Ericsson products (list entries))"
+  },
+  {
+   "name": "HTC Desire",
+   "aliases": [
+    "Desire"
+   ],
+   "judge": "leak",
+   "evidence": "DesireC (Wikipedia page: List of HTC phones (list entries))"
+  },
+  {
+   "name": "HTC Touch",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "unverified: no line names it; the filter cites T Series (Windows Mobile with Touch) (Wikipedia page: List of HTC phones (list entries))"
+  },
+  {
+   "name": "HTC U",
+   "aliases": [
+    "HTC U series"
+   ],
+   "judge": "race",
+   "evidence": "unverified: no line names it; the filter cites U11 (Wikipedia page: List of HTC phones (list entries))"
+  },
+  {
+   "name": "Sony Ericsson P series",
+   "aliases": [
+    "Sony Ericsson P"
+   ],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites P series: PDA phones (2002–2007) (Wikipedia page: List of Sony Ericsson products (list entries))"
+  },
+  {
+   "name": "Urbano",
+   "aliases": [
+    "Kyocera Urbano",
+    "au Urbano"
+   ],
+   "judge": "heisenbug",
+   "evidence": "URBANO MOND - Designed for active elderly with updated functions and waterproof design. (Wikipedia page: List of Sony Ericsson products (list entries))"
+  }
+ ],
+ "womm_candidates": [
+  "Xperia",
+  "HTC Desire",
+  "HTC Touch"
+ ],
+ "bitflip_candidates": [
+  "Sony Ericsson P series",
+  "Urbano",
+  "HTC U"
+ ]
+}

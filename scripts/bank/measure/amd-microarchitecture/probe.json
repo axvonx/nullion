@@ -1,0 +1,1007 @@
+[
+ {
+  "name": "Zen",
+  "aliases": [
+   "Zen 1",
+   "Zen1",
+   "Zen architecture"
+  ],
+  "sub_kind": "Zen family",
+  "depth": "common"
+ },
+ {
+  "name": "Zen 2",
+  "aliases": [
+   "Zen2",
+   "Zen two"
+  ],
+  "sub_kind": "Zen family",
+  "depth": "common"
+ },
+ {
+  "name": "Zen 3",
+  "aliases": [
+   "Zen3",
+   "Zen three"
+  ],
+  "sub_kind": "Zen family",
+  "depth": "common"
+ },
+ {
+  "name": "Zen 4",
+  "aliases": [
+   "Zen4",
+   "Zen four"
+  ],
+  "sub_kind": "Zen family",
+  "depth": "common"
+ },
+ {
+  "name": "Zen 5",
+  "aliases": [
+   "Zen5",
+   "Zen five"
+  ],
+  "sub_kind": "Zen family",
+  "depth": "common"
+ },
+ {
+  "name": "Zen+",
+  "aliases": [
+   "Zen plus",
+   "Zen Plus",
+   "Zen+ architecture"
+  ],
+  "sub_kind": "Zen family",
+  "depth": "common"
+ },
+ {
+  "name": "Zen 6",
+  "aliases": [
+   "Zen6",
+   "Zen six"
+  ],
+  "sub_kind": "Zen family",
+  "depth": "mid"
+ },
+ {
+  "name": "Zen 4c",
+  "aliases": [
+   "Zen4c",
+   "Zen 4 compact"
+  ],
+  "sub_kind": "Zen family",
+  "depth": "mid"
+ },
+ {
+  "name": "Zen 5c",
+  "aliases": [
+   "Zen5c",
+   "Zen 5 compact"
+  ],
+  "sub_kind": "Zen family",
+  "depth": "mid"
+ },
+ {
+  "name": "Zen 3+",
+  "aliases": [
+   "Zen3+",
+   "Zen 3 plus",
+   "Zen3 plus"
+  ],
+  "sub_kind": "Zen family",
+  "depth": "mid"
+ },
+ {
+  "name": "Zen 6c",
+  "aliases": [
+   "Zen6c",
+   "Zen 6 compact"
+  ],
+  "sub_kind": "Zen family",
+  "depth": "deep"
+ },
+ {
+  "name": "Zen 7",
+  "aliases": [
+   "Zen7",
+   "Zen seven"
+  ],
+  "sub_kind": "Zen family",
+  "depth": "deep"
+ },
+ {
+  "name": "K6",
+  "aliases": [
+   "AMD K6",
+   "K6 architecture"
+  ],
+  "sub_kind": "K-series lines",
+  "depth": "common"
+ },
+ {
+  "name": "K7",
+  "aliases": [
+   "AMD K7",
+   "K7 architecture"
+  ],
+  "sub_kind": "K-series lines",
+  "depth": "common"
+ },
+ {
+  "name": "K8",
+  "aliases": [
+   "AMD K8",
+   "K8 architecture",
+   "Hammer"
+  ],
+  "sub_kind": "K-series lines",
+  "depth": "common"
+ },
+ {
+  "name": "K10",
+  "aliases": [
+   "AMD K10",
+   "K10h",
+   "Family 10h"
+  ],
+  "sub_kind": "K-series lines",
+  "depth": "common"
+ },
+ {
+  "name": "K5",
+  "aliases": [
+   "AMD K5",
+   "K5 architecture"
+  ],
+  "sub_kind": "K-series lines",
+  "depth": "mid"
+ },
+ {
+  "name": "K6-2",
+  "aliases": [
+   "K6-2",
+   "K6 2",
+   "AMD K6-2",
+   "K62"
+  ],
+  "sub_kind": "K-series lines",
+  "depth": "mid"
+ },
+ {
+  "name": "K6-III",
+  "aliases": [
+   "K6-3",
+   "K6 III",
+   "K6-III",
+   "AMD K6-III"
+  ],
+  "sub_kind": "K-series lines",
+  "depth": "mid"
+ },
+ {
+  "name": "K10.5",
+  "aliases": [
+   "K10.5 architecture",
+   "K10h.5"
+  ],
+  "sub_kind": "K-series lines",
+  "depth": "mid"
+ },
+ {
+  "name": "K12",
+  "aliases": [
+   "AMD K12",
+   "K12 ARM"
+  ],
+  "sub_kind": "K-series lines",
+  "depth": "mid"
+ },
+ {
+  "name": "K6-2+",
+  "aliases": [
+   "K6-2 plus",
+   "K6-2+"
+  ],
+  "sub_kind": "K-series lines",
+  "depth": "deep"
+ },
+ {
+  "name": "K6-III+",
+  "aliases": [
+   "K6-III plus",
+   "K6-3+"
+  ],
+  "sub_kind": "K-series lines",
+  "depth": "deep"
+ },
+ {
+  "name": "K9",
+  "aliases": [
+   "AMD K9"
+  ],
+  "sub_kind": "K-series lines",
+  "depth": "deep"
+ },
+ {
+  "name": "K11",
+  "aliases": [
+   "AMD K11"
+  ],
+  "sub_kind": "K-series lines",
+  "depth": "deep"
+ },
+ {
+  "name": "K5 SSA/5",
+  "aliases": [
+   "SSA5",
+   "SSA/5"
+  ],
+  "sub_kind": "K-series lines",
+  "depth": "deep"
+ },
+ {
+  "name": "NexGen Nx686",
+  "aliases": [
+   "Nx686"
+  ],
+  "sub_kind": "K-series lines",
+  "depth": "deep"
+ },
+ {
+  "name": "Bulldozer",
+  "aliases": [
+   "AMD Bulldozer",
+   "Bulldozer architecture",
+   "Family 15h"
+  ],
+  "sub_kind": "Bulldozer family",
+  "depth": "common"
+ },
+ {
+  "name": "Piledriver",
+  "aliases": [
+   "AMD Piledriver",
+   "Piledriver architecture"
+  ],
+  "sub_kind": "Bulldozer family",
+  "depth": "common"
+ },
+ {
+  "name": "Steamroller",
+  "aliases": [
+   "AMD Steamroller",
+   "Steamroller architecture"
+  ],
+  "sub_kind": "Bulldozer family",
+  "depth": "common"
+ },
+ {
+  "name": "Excavator",
+  "aliases": [
+   "AMD Excavator",
+   "Excavator architecture"
+  ],
+  "sub_kind": "Bulldozer family",
+  "depth": "common"
+ },
+ {
+  "name": "Bulldozer 2",
+  "aliases": [
+   "Bulldozer2"
+  ],
+  "sub_kind": "Bulldozer family",
+  "depth": "deep"
+ },
+ {
+  "name": "Carrizo",
+  "aliases": [
+   "Carrizo APU",
+   "Carrizo-L"
+  ],
+  "sub_kind": "Bulldozer family",
+  "depth": "mid"
+ },
+ {
+  "name": "Zambezi",
+  "aliases": [
+   "Zambezi die",
+   "AMD Zambezi"
+  ],
+  "sub_kind": "Bulldozer family",
+  "depth": "mid"
+ },
+ {
+  "name": "Vishera",
+  "aliases": [
+   "Vishera die",
+   "AMD Vishera"
+  ],
+  "sub_kind": "Bulldozer family",
+  "depth": "mid"
+ },
+ {
+  "name": "Orochi",
+  "aliases": [
+   "Orochi die"
+  ],
+  "sub_kind": "Bulldozer family",
+  "depth": "deep"
+ },
+ {
+  "name": "Bristol Ridge",
+  "aliases": [
+   "Bristol Ridge APU"
+  ],
+  "sub_kind": "Bulldozer family",
+  "depth": "deep"
+ },
+ {
+  "name": "Stoney Ridge",
+  "aliases": [
+   "Stoney Ridge APU"
+  ],
+  "sub_kind": "Bulldozer family",
+  "depth": "deep"
+ },
+ {
+  "name": "Toronto",
+  "aliases": [
+   "Toronto APU",
+   "Toronto die"
+  ],
+  "sub_kind": "Bulldozer family",
+  "depth": "deep"
+ },
+ {
+  "name": "Godavari",
+  "aliases": [
+   "Godavari APU",
+   "Godavari die"
+  ],
+  "sub_kind": "Bulldozer family",
+  "depth": "deep"
+ },
+ {
+  "name": "Richland",
+  "aliases": [
+   "Richland APU",
+   "Richland die"
+  ],
+  "sub_kind": "Bulldozer family",
+  "depth": "mid"
+ },
+ {
+  "name": "Jaguar",
+  "aliases": [
+   "AMD Jaguar",
+   "Jaguar architecture",
+   "Jaguar core"
+  ],
+  "sub_kind": "low-power cores",
+  "depth": "common"
+ },
+ {
+  "name": "Bobcat",
+  "aliases": [
+   "AMD Bobcat",
+   "Bobcat architecture"
+  ],
+  "sub_kind": "low-power cores",
+  "depth": "common"
+ },
+ {
+  "name": "Puma",
+  "aliases": [
+   "AMD Puma",
+   "Puma architecture",
+   "Puma+"
+  ],
+  "sub_kind": "low-power cores",
+  "depth": "mid"
+ },
+ {
+  "name": "Kabini",
+  "aliases": [
+   "Kabini APU",
+   "Kabini die"
+  ],
+  "sub_kind": "low-power cores",
+  "depth": "mid"
+ },
+ {
+  "name": "Temash",
+  "aliases": [
+   "Temash APU",
+   "Temash die"
+  ],
+  "sub_kind": "low-power cores",
+  "depth": "mid"
+ },
+ {
+  "name": "Beema",
+  "aliases": [
+   "Beema APU",
+   "Beema die"
+  ],
+  "sub_kind": "low-power cores",
+  "depth": "deep"
+ },
+ {
+  "name": "Mullins",
+  "aliases": [
+   "Mullins APU",
+   "Mullins die"
+  ],
+  "sub_kind": "low-power cores",
+  "depth": "deep"
+ },
+ {
+  "name": "Ontario",
+  "aliases": [
+   "Ontario APU",
+   "Ontario die"
+  ],
+  "sub_kind": "low-power cores",
+  "depth": "mid"
+ },
+ {
+  "name": "Zacate",
+  "aliases": [
+   "Zacate APU",
+   "Zacate die"
+  ],
+  "sub_kind": "low-power cores",
+  "depth": "mid"
+ },
+ {
+  "name": "Hondo",
+  "aliases": [
+   "Hondo APU",
+   "Hondo die"
+  ],
+  "sub_kind": "low-power cores",
+  "depth": "deep"
+ },
+ {
+  "name": "Desna",
+  "aliases": [
+   "Desna APU",
+   "Desna die"
+  ],
+  "sub_kind": "low-power cores",
+  "depth": "deep"
+ },
+ {
+  "name": "Wichita",
+  "aliases": [
+   "Wichita APU",
+   "Wichita die"
+  ],
+  "sub_kind": "low-power cores",
+  "depth": "deep"
+ },
+ {
+  "name": "Krishna",
+  "aliases": [
+   "Krishna APU",
+   "Krishna die"
+  ],
+  "sub_kind": "low-power cores",
+  "depth": "deep"
+ },
+ {
+  "name": "Barton",
+  "aliases": [
+   "Barton core",
+   "Athlon XP Barton"
+  ],
+  "sub_kind": "core codenames",
+  "depth": "common"
+ },
+ {
+  "name": "Thunderbird",
+  "aliases": [
+   "Thunderbird core",
+   "Athlon Thunderbird"
+  ],
+  "sub_kind": "core codenames",
+  "depth": "common"
+ },
+ {
+  "name": "ClawHammer",
+  "aliases": [
+   "Claw Hammer",
+   "Clawhammer core"
+  ],
+  "sub_kind": "core codenames",
+  "depth": "mid"
+ },
+ {
+  "name": "Palomino",
+  "aliases": [
+   "Palomino core"
+  ],
+  "sub_kind": "core codenames",
+  "depth": "mid"
+ },
+ {
+  "name": "Thoroughbred",
+  "aliases": [
+   "Thoroughbred core",
+   "Thoroughbred-B"
+  ],
+  "sub_kind": "core codenames",
+  "depth": "mid"
+ },
+ {
+  "name": "Venice",
+  "aliases": [
+   "Venice core",
+   "Athlon 64 Venice"
+  ],
+  "sub_kind": "core codenames",
+  "depth": "mid"
+ },
+ {
+  "name": "Sledgehammer",
+  "aliases": [
+   "SledgeHammer",
+   "Sledge Hammer"
+  ],
+  "sub_kind": "core codenames",
+  "depth": "mid"
+ },
+ {
+  "name": "Greyhound",
+  "aliases": [
+   "Greyhound core",
+   "Greyhound K10"
+  ],
+  "sub_kind": "core codenames",
+  "depth": "mid"
+ },
+ {
+  "name": "Sharptooth",
+  "aliases": [
+   "Sharptooth core",
+   "K6-III Sharptooth"
+  ],
+  "sub_kind": "core codenames",
+  "depth": "deep"
+ },
+ {
+  "name": "Persephone",
+  "aliases": [
+   "Persephone core"
+  ],
+  "sub_kind": "core codenames",
+  "depth": "deep"
+ },
+ {
+  "name": "Thorton",
+  "aliases": [
+   "Thorton core"
+  ],
+  "sub_kind": "core codenames",
+  "depth": "deep"
+ },
+ {
+  "name": "Spitfire",
+  "aliases": [
+   "Spitfire core",
+   "Duron Spitfire"
+  ],
+  "sub_kind": "core codenames",
+  "depth": "mid"
+ },
+ {
+  "name": "Morgan",
+  "aliases": [
+   "Morgan core"
+  ],
+  "sub_kind": "core codenames",
+  "depth": "deep"
+ },
+ {
+  "name": "Applebred",
+  "aliases": [
+   "Applebred core"
+  ],
+  "sub_kind": "core codenames",
+  "depth": "deep"
+ },
+ {
+  "name": "Newcastle",
+  "aliases": [
+   "Newcastle core"
+  ],
+  "sub_kind": "core codenames",
+  "depth": "mid"
+ },
+ {
+  "name": "Winchester",
+  "aliases": [
+   "Winchester core"
+  ],
+  "sub_kind": "core codenames",
+  "depth": "mid"
+ },
+ {
+  "name": "San Diego",
+  "aliases": [
+   "San Diego core",
+   "SanDiego"
+  ],
+  "sub_kind": "core codenames",
+  "depth": "mid"
+ },
+ {
+  "name": "Manchester",
+  "aliases": [
+   "Manchester core"
+  ],
+  "sub_kind": "core codenames",
+  "depth": "deep"
+ },
+ {
+  "name": "Toledo",
+  "aliases": [
+   "Toledo core"
+  ],
+  "sub_kind": "core codenames",
+  "depth": "mid"
+ },
+ {
+  "name": "Orleans",
+  "aliases": [
+   "Orleans core"
+  ],
+  "sub_kind": "core codenames",
+  "depth": "deep"
+ },
+ {
+  "name": "Windsor",
+  "aliases": [
+   "Windsor core"
+  ],
+  "sub_kind": "core codenames",
+  "depth": "deep"
+ },
+ {
+  "name": "Brisbane",
+  "aliases": [
+   "Brisbane core"
+  ],
+  "sub_kind": "core codenames",
+  "depth": "deep"
+ },
+ {
+  "name": "Lancaster",
+  "aliases": [
+   "Lancaster core"
+  ],
+  "sub_kind": "core codenames",
+  "depth": "deep"
+ },
+ {
+  "name": "Paris",
+  "aliases": [
+   "Paris core"
+  ],
+  "sub_kind": "core codenames",
+  "depth": "deep"
+ },
+ {
+  "name": "Mustang",
+  "aliases": [
+   "Mustang core"
+  ],
+  "sub_kind": "core codenames",
+  "depth": "deep"
+ },
+ {
+  "name": "Tyler",
+  "aliases": [
+   "Tyler core"
+  ],
+  "sub_kind": "core codenames",
+  "depth": "deep"
+ },
+ {
+  "name": "Thuban",
+  "aliases": [
+   "Thuban die",
+   "Phenom II X6 Thuban"
+  ],
+  "sub_kind": "die codenames",
+  "depth": "mid"
+ },
+ {
+  "name": "Deneb",
+  "aliases": [
+   "Deneb die",
+   "Phenom II Deneb"
+  ],
+  "sub_kind": "die codenames",
+  "depth": "mid"
+ },
+ {
+  "name": "Zeppelin",
+  "aliases": [
+   "Zeppelin die"
+  ],
+  "sub_kind": "die codenames",
+  "depth": "mid"
+ },
+ {
+  "name": "Llano",
+  "aliases": [
+   "Llano APU",
+   "Llano die"
+  ],
+  "sub_kind": "die codenames",
+  "depth": "mid"
+ },
+ {
+  "name": "Trinity",
+  "aliases": [
+   "Trinity APU",
+   "Trinity die"
+  ],
+  "sub_kind": "die codenames",
+  "depth": "mid"
+ },
+ {
+  "name": "Kaveri",
+  "aliases": [
+   "Kaveri APU",
+   "Kaveri die"
+  ],
+  "sub_kind": "die codenames",
+  "depth": "mid"
+ },
+ {
+  "name": "Renoir",
+  "aliases": [
+   "Renoir APU",
+   "Renoir die"
+  ],
+  "sub_kind": "die codenames",
+  "depth": "mid"
+ },
+ {
+  "name": "Raven Ridge",
+  "aliases": [
+   "Raven Ridge APU",
+   "Raven Ridge die"
+  ],
+  "sub_kind": "die codenames",
+  "depth": "mid"
+ },
+ {
+  "name": "Picasso",
+  "aliases": [
+   "Picasso APU",
+   "Picasso die"
+  ],
+  "sub_kind": "die codenames",
+  "depth": "mid"
+ },
+ {
+  "name": "Cezanne",
+  "aliases": [
+   "Cezanne APU",
+   "Cezanne die"
+  ],
+  "sub_kind": "die codenames",
+  "depth": "mid"
+ },
+ {
+  "name": "Rembrandt",
+  "aliases": [
+   "Rembrandt APU",
+   "Rembrandt die"
+  ],
+  "sub_kind": "die codenames",
+  "depth": "mid"
+ },
+ {
+  "name": "Phoenix",
+  "aliases": [
+   "Phoenix APU",
+   "Phoenix die"
+  ],
+  "sub_kind": "die codenames",
+  "depth": "mid"
+ },
+ {
+  "name": "Strix Point",
+  "aliases": [
+   "Strix Point APU",
+   "Strix Point die"
+  ],
+  "sub_kind": "die codenames",
+  "depth": "mid"
+ },
+ {
+  "name": "Strix Halo",
+  "aliases": [
+   "Strix Halo APU",
+   "Strix Halo die"
+  ],
+  "sub_kind": "die codenames",
+  "depth": "mid"
+ },
+ {
+  "name": "Lucienne",
+  "aliases": [
+   "Lucienne APU"
+  ],
+  "sub_kind": "die codenames",
+  "depth": "deep"
+ },
+ {
+  "name": "Barcelo",
+  "aliases": [
+   "Barcelo APU"
+  ],
+  "sub_kind": "die codenames",
+  "depth": "deep"
+ },
+ {
+  "name": "Mendocino",
+  "aliases": [
+   "Mendocino APU"
+  ],
+  "sub_kind": "die codenames",
+  "depth": "deep"
+ },
+ {
+  "name": "Dragon Crest",
+  "aliases": [
+   "Dragon Crest APU"
+  ],
+  "sub_kind": "die codenames",
+  "depth": "deep"
+ },
+ {
+  "name": "Vermeer",
+  "aliases": [
+   "Vermeer die"
+  ],
+  "sub_kind": "die codenames",
+  "depth": "deep"
+ },
+ {
+  "name": "Hawk Point",
+  "aliases": [
+   "Hawk Point APU"
+  ],
+  "sub_kind": "die codenames",
+  "depth": "deep"
+ },
+ {
+  "name": "Phenom II Zosma",
+  "aliases": [
+   "Zosma",
+   "Zosma die"
+  ],
+  "sub_kind": "die codenames",
+  "depth": "deep"
+ },
+ {
+  "name": "Propus",
+  "aliases": [
+   "Propus die"
+  ],
+  "sub_kind": "die codenames",
+  "depth": "deep"
+ },
+ {
+  "name": "Regor",
+  "aliases": [
+   "Regor die"
+  ],
+  "sub_kind": "die codenames",
+  "depth": "deep"
+ },
+ {
+  "name": "Callisto",
+  "aliases": [
+   "Callisto die"
+  ],
+  "sub_kind": "die codenames",
+  "depth": "deep"
+ },
+ {
+  "name": "Agena",
+  "aliases": [
+   "Agena die",
+   "Agena core"
+  ],
+  "sub_kind": "die codenames",
+  "depth": "deep"
+ },
+ {
+  "name": "Toliman",
+  "aliases": [
+   "Toliman die"
+  ],
+  "sub_kind": "die codenames",
+  "depth": "deep"
+ },
+ {
+  "name": "Heka",
+  "aliases": [
+   "Heka die"
+  ],
+  "sub_kind": "die codenames",
+  "depth": "deep"
+ },
+ {
+  "name": "Istanbul",
+  "aliases": [
+   "Istanbul die"
+  ],
+  "sub_kind": "die codenames",
+  "depth": "deep"
+ },
+ {
+  "name": "Shanghai",
+  "aliases": [
+   "Shanghai die"
+  ],
+  "sub_kind": "die codenames",
+  "depth": "deep"
+ },
+ {
+  "name": "Magny-Cours",
+  "aliases": [
+   "Magny Cours"
+  ],
+  "sub_kind": "die codenames",
+  "depth": "deep"
+ },
+ {
+  "name": "Lisbon",
+  "aliases": [
+   "Lisbon die"
+  ],
+  "sub_kind": "die codenames",
+  "depth": "deep"
+ },
+ {
+  "name": "Sargas",
+  "aliases": [
+   "Sargas die"
+  ],
+  "sub_kind": "die codenames",
+  "depth": "deep"
+ },
+ {
+  "name": "Medusa Point",
+  "aliases": [
+   "Medusa Point APU"
+  ],
+  "sub_kind": "die codenames",
+  "depth": "deep"
+ },
+ {
+  "name": "Krackan Point",
+  "aliases": [
+   "Krackan Point APU",
+   "Krackan"
+  ],
+  "sub_kind": "die codenames",
+  "depth": "deep"
+ },
+ {
+  "name": "Sonoma Valley",
+  "aliases": [
+   "Sonoma Valley APU"
+  ],
+  "sub_kind": "die codenames",
+  "depth": "deep"
+ }
+]

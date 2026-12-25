@@ -1,0 +1,77 @@
+{
+ "game-graphics-setting": [
+  {
+   "name": "reflection quality",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Common generic quality control"
+  },
+  {
+   "name": "lighting quality",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Common generic quality control"
+  },
+  {
+   "name": "lens distortion",
+   "aliases": [],
+   "judge": "race",
+   "why": "Toggleable camera post-processing effect"
+  },
+  {
+   "name": "cel shading",
+   "aliases": [
+    "toon shading"
+   ],
+   "judge": "race",
+   "confidence": "low",
+   "why": "Mostly art style, rarely toggle"
+  },
+  {
+   "name": "scanlines",
+   "aliases": [
+    "scanline filter"
+   ],
+   "judge": "race",
+   "why": "Retro re-releases offer this filter"
+  },
+  {
+   "name": "volumetric lighting",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Common named lighting option"
+  },
+  {
+   "name": "color correction",
+   "aliases": [
+    "colour correction"
+   ],
+   "judge": "race",
+   "why": "Toggle in some video menus"
+  },
+  {
+   "name": "DLSS Ray Reconstruction",
+   "aliases": [
+    "Ray Reconstruction"
+   ],
+   "judge": "race",
+   "why": "Separate vendor feature toggle"
+  },
+  {
+   "name": "HairWorks",
+   "aliases": [
+    "NVIDIA HairWorks"
+   ],
+   "judge": "race",
+   "why": "Vendor hair rendering menu option"
+  },
+  {
+   "name": "PhysX",
+   "aliases": [
+    "NVIDIA PhysX"
+   ],
+   "judge": "race",
+   "why": "Vendor effects toggle in menus"
+  }
+ ]
+}

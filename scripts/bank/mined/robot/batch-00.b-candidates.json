@@ -1,0 +1,1140 @@
+{
+ "robot": [
+  {
+   "name": "AgileX Piper",
+   "aliases": [
+    "Piper arm"
+   ],
+   "judge": "heisenbug",
+   "evidence": "agilex_piper (google-deepmind/mujoco_menagerie/ (dir names))"
+  },
+  {
+   "name": "Cassie",
+   "aliases": [
+    "Agility Cassie",
+    "Agility Robotics Cassie"
+   ],
+   "judge": "race",
+   "evidence": "agility_cassie (google-deepmind/mujoco_menagerie/ (dir names))"
+  },
+  {
+   "name": "ALOHA",
+   "aliases": [
+    "Mobile ALOHA"
+   ],
+   "judge": "race",
+   "evidence": "aloha (google-deepmind/mujoco_menagerie/ (dir names))"
+  },
+  {
+   "name": "ANYmal",
+   "aliases": [
+    "ANYbotics ANYmal",
+    "ANYmal B",
+    "ANYmal C"
+   ],
+   "judge": "race",
+   "evidence": "anybotics_anymal_b (google-deepmind/mujoco_menagerie/ (dir names))"
+  },
+  {
+   "name": "Apptronik Apollo",
+   "aliases": [
+    "Apollo robot"
+   ],
+   "judge": "race",
+   "evidence": "apptronik_apollo (google-deepmind/mujoco_menagerie/ (dir names))"
+  },
+  {
+   "name": "ARX L5",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "arx_l5 (google-deepmind/mujoco_menagerie/ (dir names))"
+  },
+  {
+   "name": "Berkeley Humanoid",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "berkeley_humanoid (google-deepmind/mujoco_menagerie/ (dir names))"
+  },
+  {
+   "name": "Booster T1",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "booster_t1 (google-deepmind/mujoco_menagerie/ (dir names))"
+  },
+  {
+   "name": "Spot",
+   "aliases": [
+    "Boston Dynamics Spot",
+    "SpotMini",
+    "Spot Mini"
+   ],
+   "judge": "off-by-one",
+   "evidence": "boston_dynamics_spot (google-deepmind/mujoco_menagerie/ (dir names))"
+  },
+  {
+   "name": "FANUC CRX",
+   "aliases": [
+    "CRX-5iA",
+    "FANUC CRX-5iA"
+   ],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites fanuc_crx5ia (google-deepmind/mujoco_menagerie/ (dir names))"
+  },
+  {
+   "name": "Flexiv Rizon",
+   "aliases": [
+    "Rizon 4",
+    "Rizon 4s",
+    "Flexiv Rizon 4"
+   ],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites flexiv_rizon4 (google-deepmind/mujoco_menagerie/ (dir names))"
+  },
+  {
+   "name": "Fourier N1",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "fourier_n1 (google-deepmind/mujoco_menagerie/ (dir names))"
+  },
+  {
+   "name": "Franka Emika Panda",
+   "aliases": [
+    "Franka Panda",
+    "Panda arm"
+   ],
+   "judge": "race",
+   "evidence": "franka_emika_panda (google-deepmind/mujoco_menagerie/ (dir names))"
+  },
+  {
+   "name": "Franka Research 3",
+   "aliases": [
+    "FR3",
+    "Franka FR3",
+    "FR3 Duo"
+   ],
+   "judge": "heisenbug",
+   "evidence": "franka_fr3 (google-deepmind/mujoco_menagerie/ (dir names))"
+  },
+  {
+   "name": "Barkour",
+   "aliases": [
+    "Google Barkour"
+   ],
+   "judge": "heisenbug",
+   "evidence": "google_barkour_v0 (google-deepmind/mujoco_menagerie/ (dir names))"
+  },
+  {
+   "name": "Stretch",
+   "aliases": [
+    "Hello Robot Stretch",
+    "Stretch 3",
+    "Boston Dynamics Stretch"
+   ],
+   "judge": "race",
+   "evidence": "hello_robot_stretch (google-deepmind/mujoco_menagerie/ (dir names))"
+  },
+  {
+   "name": "Hiwonder NexArm",
+   "aliases": [
+    "NexArm"
+   ],
+   "judge": "heisenbug",
+   "evidence": "hiwonder_nexarm (google-deepmind/mujoco_menagerie/ (dir names))"
+  },
+  {
+   "name": "I2RT YAM",
+   "aliases": [
+    "YAM arm"
+   ],
+   "judge": "heisenbug",
+   "evidence": "i2rt_yam (google-deepmind/mujoco_menagerie/ (dir names))"
+  },
+  {
+   "name": "Kinova Gen3",
+   "aliases": [
+    "Kinova Gen 3"
+   ],
+   "judge": "heisenbug",
+   "evidence": "kinova_gen3 (google-deepmind/mujoco_menagerie/ (dir names))"
+  },
+  {
+   "name": "KUKA LBR iiwa",
+   "aliases": [
+    "iiwa",
+    "LBR iiwa",
+    "KUKA iiwa",
+    "iiwa 14"
+   ],
+   "judge": "race",
+   "evidence": "kuka_iiwa_14 (google-deepmind/mujoco_menagerie/ (dir names))"
+  },
+  {
+   "name": "LEAP Hand",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "leap_hand (google-deepmind/mujoco_menagerie/ (dir names))"
+  },
+  {
+   "name": "TALOS",
+   "aliases": [
+    "PAL TALOS"
+   ],
+   "judge": "heisenbug",
+   "evidence": "pal_talos (google-deepmind/mujoco_menagerie/ (dir names))"
+  },
+  {
+   "name": "TIAGo",
+   "aliases": [
+    "PAL TIAGo",
+    "TIAGo Dual"
+   ],
+   "judge": "heisenbug",
+   "evidence": "pal_tiago (google-deepmind/mujoco_menagerie/ (dir names))"
+  },
+  {
+   "name": "PNDbotics Adam",
+   "aliases": [
+    "Adam Lite"
+   ],
+   "judge": "heisenbug",
+   "evidence": "pndbotics_adam_lite (google-deepmind/mujoco_menagerie/ (dir names))"
+  },
+  {
+   "name": "RBQ-10",
+   "aliases": [
+    "Rainbow Robotics RBQ-10",
+    "RBQ10"
+   ],
+   "judge": "heisenbug",
+   "evidence": "rainbow_robotics_rbq10 (google-deepmind/mujoco_menagerie/ (dir names))"
+  },
+  {
+   "name": "RB-Y1",
+   "aliases": [
+    "Rainbow Robotics RB-Y1",
+    "RBY1"
+   ],
+   "judge": "heisenbug",
+   "evidence": "rainbow_robotics_rby1 (google-deepmind/mujoco_menagerie/ (dir names))"
+  },
+  {
+   "name": "Sawyer",
+   "aliases": [
+    "Rethink Sawyer",
+    "Rethink Robotics Sawyer"
+   ],
+   "judge": "race",
+   "evidence": "rethink_robotics_sawyer (google-deepmind/mujoco_menagerie/ (dir names))"
+  },
+  {
+   "name": "ROBOTIS OMY",
+   "aliases": [
+    "OMY-3M"
+   ],
+   "judge": "heisenbug",
+   "evidence": "robotis_omy_3m (google-deepmind/mujoco_menagerie/ (dir names))"
+  },
+  {
+   "name": "ROBOTIS OP3",
+   "aliases": [
+    "OP3"
+   ],
+   "judge": "heisenbug",
+   "evidence": "robotis_op3 (google-deepmind/mujoco_menagerie/ (dir names))"
+  },
+  {
+   "name": "SO-ARM100",
+   "aliases": [
+    "SO-100",
+    "SO-101",
+    "SO100",
+    "SO101",
+    "SO-ARM101"
+   ],
+   "judge": "race",
+   "evidence": "robotstudio_so101 (google-deepmind/mujoco_menagerie/ (dir names))"
+  },
+  {
+   "name": "reBot DevArm",
+   "aliases": [
+    "Seeed reBot"
+   ],
+   "judge": "heisenbug",
+   "evidence": "seeed_rebot_devarm (google-deepmind/mujoco_menagerie/ (dir names))"
+  },
+  {
+   "name": "Shadow DEX-EE",
+   "aliases": [
+    "DEX-EE"
+   ],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites shadow_dexee (google-deepmind/mujoco_menagerie/ (dir names))"
+  },
+  {
+   "name": "Shadow Hand",
+   "aliases": [
+    "Shadow Dexterous Hand"
+   ],
+   "judge": "race",
+   "evidence": "shadow_hand (google-deepmind/mujoco_menagerie/ (dir names))"
+  },
+  {
+   "name": "Sharpa Wave",
+   "aliases": [
+    "SharpaWave"
+   ],
+   "judge": "heisenbug",
+   "evidence": "sharpa_wave (google-deepmind/mujoco_menagerie/ (dir names))"
+  },
+  {
+   "name": "TidyBot",
+   "aliases": [
+    "Stanford TidyBot"
+   ],
+   "judge": "heisenbug",
+   "evidence": "stanford_tidybot (google-deepmind/mujoco_menagerie/ (dir names))"
+  },
+  {
+   "name": "Aero Hand Open",
+   "aliases": [
+    "TetherIA Aero Hand"
+   ],
+   "judge": "heisenbug",
+   "evidence": "tetheria_aero_hand_open (google-deepmind/mujoco_menagerie/ (dir names))"
+  },
+  {
+   "name": "ToddlerBot",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "toddlerbot_2xc (google-deepmind/mujoco_menagerie/ (dir names))"
+  },
+  {
+   "name": "ViperX",
+   "aliases": [
+    "ViperX 300",
+    "Trossen ViperX",
+    "VX300s"
+   ],
+   "judge": "heisenbug",
+   "evidence": "trossen_vx300s (google-deepmind/mujoco_menagerie/ (dir names))"
+  },
+  {
+   "name": "WidowX",
+   "aliases": [
+    "WidowX 250",
+    "WidowX AI",
+    "Trossen WidowX",
+    "WX250s"
+   ],
+   "judge": "heisenbug",
+   "evidence": "trossen_wx250s (google-deepmind/mujoco_menagerie/ (dir names))"
+  },
+  {
+   "name": "UFACTORY Lite 6",
+   "aliases": [
+    "Lite6"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ufactory_lite6 (google-deepmind/mujoco_menagerie/ (dir names))"
+  },
+  {
+   "name": "xArm",
+   "aliases": [
+    "xArm7",
+    "UFACTORY xArm"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ufactory_xarm7 (google-deepmind/mujoco_menagerie/ (dir names))"
+  },
+  {
+   "name": "Unitree A1",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "unitree_a1 (google-deepmind/mujoco_menagerie/ (dir names))"
+  },
+  {
+   "name": "Unitree G1",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "unitree_g1 (google-deepmind/mujoco_menagerie/ (dir names))"
+  },
+  {
+   "name": "Unitree Go1",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "unitree_go1 (google-deepmind/mujoco_menagerie/ (dir names))"
+  },
+  {
+   "name": "Unitree Go2",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "unitree_go2 (google-deepmind/mujoco_menagerie/ (dir names))"
+  },
+  {
+   "name": "Unitree H1",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "unitree_h1 (google-deepmind/mujoco_menagerie/ (dir names))"
+  },
+  {
+   "name": "Unitree Z1",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unitree_z1 (google-deepmind/mujoco_menagerie/ (dir names))"
+  },
+  {
+   "name": "UR10",
+   "aliases": [
+    "UR10e",
+    "Universal Robots UR10"
+   ],
+   "judge": "race",
+   "evidence": "universal_robots_ur10e (google-deepmind/mujoco_menagerie/ (dir names))"
+  },
+  {
+   "name": "UR5",
+   "aliases": [
+    "UR5e",
+    "Universal Robots UR5"
+   ],
+   "judge": "race",
+   "evidence": "universal_robots_ur5e (google-deepmind/mujoco_menagerie/ (dir names))"
+  },
+  {
+   "name": "Allegro Hand",
+   "aliases": [
+    "Wonik Allegro Hand"
+   ],
+   "judge": "heisenbug",
+   "evidence": "wonik_allegro (google-deepmind/mujoco_menagerie/ (dir names))"
+  },
+  {
+   "name": "iRobot Create",
+   "aliases": [
+    "Roomba Create"
+   ],
+   "judge": "race",
+   "evidence": "IRobot Create (Wikipedia Category:IRobot (article titles))"
+  },
+  {
+   "name": "PackBot",
+   "aliases": [
+    "iRobot PackBot"
+   ],
+   "judge": "race",
+   "evidence": "PackBot (Wikipedia Category:IRobot (article titles))"
+  },
+  {
+   "name": "Roomba",
+   "aliases": [
+    "iRobot Roomba"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Roomba (Wikipedia Category:IRobot (article titles))"
+  },
+  {
+   "name": "Scooba",
+   "aliases": [
+    "iRobot Scooba"
+   ],
+   "judge": "race",
+   "evidence": "Scooba (brand) (Wikipedia Category:IRobot (article titles))"
+  },
+  {
+   "name": "Seaglider",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Seaglider (Wikipedia Category:IRobot (article titles))"
+  },
+  {
+   "name": "XM1216 SUGV",
+   "aliases": [
+    "XM1216",
+    "SUGV",
+    "Small Unmanned Ground Vehicle"
+   ],
+   "judge": "heisenbug",
+   "evidence": "XM1216 small unmanned ground vehicle (Wikipedia Category:IRobot (article titles))"
+  },
+  {
+   "name": "Astrobee",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Astrobee (robot) (Wikipedia Category:Space robots (article titles))"
+  },
+  {
+   "name": "BRUIE",
+   "aliases": [
+    "Buoyant Rover for Under-Ice Exploration"
+   ],
+   "judge": "heisenbug",
+   "evidence": "BRUIE (Wikipedia Category:Space robots (article titles))"
+  },
+  {
+   "name": "Canadarm",
+   "aliases": [
+    "Shuttle Remote Manipulator System"
+   ],
+   "judge": "npe",
+   "evidence": "Canadarm (Wikipedia Category:Space robots (article titles))"
+  },
+  {
+   "name": "Curiosity",
+   "aliases": [
+    "Curiosity rover",
+    "Mars Science Laboratory"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Curiosity (rover) (Wikipedia Category:Space robots (article titles))"
+  },
+  {
+   "name": "Dextre",
+   "aliases": [
+    "Special Purpose Dexterous Manipulator"
+   ],
+   "judge": "race",
+   "evidence": "Dextre (Wikipedia Category:Space robots (article titles))"
+  },
+  {
+   "name": "European Robotic Arm",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "European Robotic Arm (Wikipedia Category:Space robots (article titles))"
+  },
+  {
+   "name": "EELS",
+   "aliases": [
+    "Exobiology Extant Life Surveyor"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Exobiology Extant Life Surveyor (Wikipedia Category:Space robots (article titles))"
+  },
+  {
+   "name": "FEDOR",
+   "aliases": [
+    "Skybot F-850"
+   ],
+   "judge": "heisenbug",
+   "evidence": "FEDOR (Wikipedia Category:Space robots (article titles))"
+  },
+  {
+   "name": "Idefix",
+   "aliases": [
+    "Idefix rover"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Idefix (rover) (Wikipedia Category:Space robots (article titles))"
+  },
+  {
+   "name": "Rollin' Justin",
+   "aliases": [
+    "Justin",
+    "DLR Justin"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Justin (robot) (Wikipedia Category:Space robots (article titles))"
+  },
+  {
+   "name": "K-10",
+   "aliases": [
+    "K10 rover",
+    "K-10 robot"
+   ],
+   "judge": "heisenbug",
+   "evidence": "K-10 robot (Wikipedia Category:Space robots (article titles))"
+  },
+  {
+   "name": "Kirobo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Kirobo (Wikipedia Category:Space robots (article titles))"
+  },
+  {
+   "name": "LORAX",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "LORAX (Wikipedia Category:Space robots (article titles))"
+  },
+  {
+   "name": "MINERVA",
+   "aliases": [
+    "MINERVA rover",
+    "MINERVA-II"
+   ],
+   "judge": "heisenbug",
+   "evidence": "MINERVA (spacecraft) (Wikipedia Category:Space robots (article titles))"
+  },
+  {
+   "name": "Mobile Servicing System",
+   "aliases": [
+    "Canadarm2",
+    "Canadarm 2"
+   ],
+   "judge": "race",
+   "evidence": "Mobile Servicing System (Wikipedia Category:Space robots (article titles))"
+  },
+  {
+   "name": "Nomad",
+   "aliases": [
+    "Nomad rover"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Nomad rover (Wikipedia Category:Space robots (article titles))"
+  },
+  {
+   "name": "Opportunity",
+   "aliases": [
+    "Opportunity rover",
+    "MER-B"
+   ],
+   "judge": "npe",
+   "evidence": "Opportunity (rover) (Wikipedia Category:Space robots (article titles))"
+  },
+  {
+   "name": "Perseverance",
+   "aliases": [
+    "Perseverance rover",
+    "Percy"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Perseverance (rover) (Wikipedia Category:Space robots (article titles))"
+  },
+  {
+   "name": "Robonaut",
+   "aliases": [
+    "Robonaut 2",
+    "R2 Robonaut"
+   ],
+   "judge": "race",
+   "evidence": "Robonaut (Wikipedia Category:Space robots (article titles))"
+  },
+  {
+   "name": "SPHERES",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SPHERES (Wikipedia Category:Space robots (article titles))"
+  },
+  {
+   "name": "Sojourner",
+   "aliases": [
+    "Sojourner rover"
+   ],
+   "judge": "leak",
+   "evidence": "Sojourner (rover) (Wikipedia Category:Space robots (article titles))"
+  },
+  {
+   "name": "Spirit",
+   "aliases": [
+    "Spirit rover",
+    "MER-A"
+   ],
+   "judge": "npe",
+   "evidence": "Spirit (rover) (Wikipedia Category:Space robots (article titles))"
+  },
+  {
+   "name": "Valkyrie",
+   "aliases": [
+    "R5",
+    "NASA Valkyrie"
+   ],
+   "judge": "race",
+   "evidence": "Valkyrie (robot) (Wikipedia Category:Space robots (article titles))"
+  },
+  {
+   "name": "Vyommitra",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Vyommitra (Wikipedia Category:Space robots (article titles))"
+  },
+  {
+   "name": "Zhurong",
+   "aliases": [
+    "Zhurong rover"
+   ],
+   "judge": "race",
+   "evidence": "Zhurong (rover) (Wikipedia Category:Space robots (article titles))"
+  },
+  {
+   "name": "Zoë",
+   "aliases": [
+    "Zoe rover"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Zoë (robot) (Wikipedia Category:Space robots (article titles))"
+  },
+  {
+   "name": "Int-Ball",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Int-Ball (Wikipedia Category:Space program of Canada (article titles))"
+  },
+  {
+   "name": "Freddy",
+   "aliases": [
+    "Freddy II",
+    "Freddy robot"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Freddy II (Wikipedia Category:Robotic manipulators (article titles))"
+  },
+  {
+   "name": "Lyappa arm",
+   "aliases": [
+    "Lyappa"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Lyappa arm (Wikipedia Category:Robotic manipulators (article titles))"
+  },
+  {
+   "name": "Stanford arm",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Stanford arm (Wikipedia Category:Robotic manipulators (article titles))"
+  },
+  {
+   "name": "Unimate",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Unimate (Wikipedia page: Robot Hall of Fame (list entries))"
+  },
+  {
+   "name": "Shakey",
+   "aliases": [
+    "Shakey the robot"
+   ],
+   "judge": "leak",
+   "evidence": "Shakey (Wikipedia page: Robot Hall of Fame (list entries))"
+  },
+  {
+   "name": "LEGO Mindstorms",
+   "aliases": [
+    "Mindstorms",
+    "Lego NXT",
+    "Mindstorms NXT",
+    "Mindstorms EV3",
+    "Lego EV3",
+    "NXT 2.0",
+    "RCX",
+    "Robotics Invention System",
+    "Robot Inventor"
+   ],
+   "judge": "npe",
+   "evidence": "Lego Mindstorms (Wikipedia page: Robot Hall of Fame (list entries))"
+  },
+  {
+   "name": "Navlab",
+   "aliases": [
+    "Navlab 5"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Navlab 5 (Wikipedia page: Robot Hall of Fame (list entries))"
+  },
+  {
+   "name": "Raibert Hopper",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Raibert Hopper (Wikipedia page: Robot Hall of Fame (list entries))"
+  },
+  {
+   "name": "NAO",
+   "aliases": [
+    "Nao robot",
+    "Aldebaran Nao"
+   ],
+   "judge": "leak",
+   "evidence": "Nao (Wikipedia page: Robot Hall of Fame (list entries))"
+  },
+  {
+   "name": "Xianxingzhe",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Xianxingzhe (Wikipedia page: Humanoid robot (list entries))"
+  },
+  {
+   "name": "HOAP",
+   "aliases": [
+    "Fujitsu HOAP"
+   ],
+   "judge": "heisenbug",
+   "evidence": "HOAP (Wikipedia page: Humanoid robot (list entries))"
+  },
+  {
+   "name": "Actroid",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Actroid (Wikipedia page: Humanoid robot (list entries))"
+  },
+  {
+   "name": "KHR-1",
+   "aliases": [
+    "Kondo KHR-1"
+   ],
+   "judge": "heisenbug",
+   "evidence": "KHR-1 (Wikipedia page: Humanoid robot (list entries))"
+  },
+  {
+   "name": "PKD Android",
+   "aliases": [
+    "Philip K. Dick Android"
+   ],
+   "judge": "heisenbug",
+   "evidence": "PKD Android (Wikipedia page: Humanoid robot (list entries))"
+  },
+  {
+   "name": "Wakamaru",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wakamaru (Wikipedia page: Humanoid robot (list entries))"
+  },
+  {
+   "name": "REEM",
+   "aliases": [
+    "REEM-A",
+    "REEM-B",
+    "REEM-C"
+   ],
+   "judge": "heisenbug",
+   "evidence": "REEM-A (Wikipedia page: Humanoid robot (list entries))"
+  },
+  {
+   "name": "iCub",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "iCub (Wikipedia page: Humanoid robot (list entries))"
+  },
+  {
+   "name": "Mahru",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Mahru (Wikipedia page: Humanoid robot (list entries))"
+  },
+  {
+   "name": "Twendy-One",
+   "aliases": [
+    "TwendyOne"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Twendy-One (Wikipedia page: Humanoid robot (list entries))"
+  },
+  {
+   "name": "Nexi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nexi (Wikipedia page: Humanoid robot (list entries))"
+  },
+  {
+   "name": "Salvius",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Salvius (Wikipedia page: Humanoid robot (list entries))"
+  },
+  {
+   "name": "Surena",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Surena (Wikipedia page: Humanoid robot (list entries))"
+  },
+  {
+   "name": "Kobian",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Kobian (Wikipedia page: Humanoid robot (list entries))"
+  },
+  {
+   "name": "DARwIn-OP",
+   "aliases": [
+    "DARwIn",
+    "ROBOTIS OP"
+   ],
+   "judge": "heisenbug",
+   "evidence": "DARwIn-OP (Wikipedia page: Humanoid robot (list entries))"
+  },
+  {
+   "name": "HRP-4C",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "HRP-4C (Wikipedia page: Humanoid robot (list entries))"
+  },
+  {
+   "name": "Poppy",
+   "aliases": [
+    "Poppy humanoid"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Poppy (Wikipedia page: Humanoid robot (list entries))"
+  },
+  {
+   "name": "Pepper",
+   "aliases": [
+    "Pepper robot"
+   ],
+   "judge": "npe",
+   "evidence": "Pepper robot (Wikipedia page: Humanoid robot (list entries))"
+  },
+  {
+   "name": "Nadine",
+   "aliases": [
+    "Nadine robot"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Nadine (Wikipedia page: Humanoid robot (list entries))"
+  },
+  {
+   "name": "OceanOne",
+   "aliases": [
+    "Ocean One"
+   ],
+   "judge": "heisenbug",
+   "evidence": "OceanOne (Wikipedia page: Humanoid robot (list entries))"
+  },
+  {
+   "name": "Ayuda",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ayuda (Wikipedia page: Humanoid robot (list entries))"
+  },
+  {
+   "name": "Shalu",
+   "aliases": [
+    "Robot Shalu"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Robot Shalu (Wikipedia page: Humanoid robot (list entries))"
+  },
+  {
+   "name": "Optimus",
+   "aliases": [
+    "Tesla Optimus",
+    "Tesla Bot"
+   ],
+   "judge": "npe",
+   "evidence": "Optimus (Wikipedia page: Humanoid robot (list entries))"
+  },
+  {
+   "name": "Digit",
+   "aliases": [
+    "Agility Digit",
+    "Agility Robotics Digit"
+   ],
+   "judge": "race",
+   "evidence": "Digit (Wikipedia page: Humanoid robot (list entries))"
+  },
+  {
+   "name": "TM Xplore I",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "TM Xplore I (Wikipedia page: Humanoid robot (list entries))"
+  },
+  {
+   "name": "NEO",
+   "aliases": [
+    "1X NEO",
+    "NEO robot"
+   ],
+   "judge": "race",
+   "evidence": "NEO (Wikipedia page: Humanoid robot (list entries))"
+  },
+  {
+   "name": "AIdol",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "AIdol (Wikipedia page: Humanoid robot (list entries))"
+  },
+  {
+   "name": "Agile ONE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Agile ONE (Wikipedia page: Humanoid robot (list entries))"
+  },
+  {
+   "name": "Gatsby",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Gatsby (Wikipedia page: Humanoid robot (list entries))"
+  },
+  {
+   "name": "Lunokhod 0",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Lunokhod 0 (No.201) (Wikipedia page: Rover (space exploration) (list entries))"
+  },
+  {
+   "name": "Lunokhod 1",
+   "aliases": [
+    "Lunokhod"
+   ],
+   "judge": "race",
+   "evidence": "Lunokhod 0 (No.201) (Wikipedia page: Rover (space exploration) (list entries))"
+  },
+  {
+   "name": "Lunokhod 2",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Lunokhod 2 (Wikipedia page: Rover (space exploration) (list entries))"
+  },
+  {
+   "name": "Lunokhod 3",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Lunokhod 3 (Wikipedia page: Rover (space exploration) (list entries))"
+  },
+  {
+   "name": "Yutu",
+   "aliases": [
+    "Jade Rabbit"
+   ],
+   "judge": "race",
+   "evidence": "Yutu (Wikipedia page: Rover (space exploration) (list entries))"
+  },
+  {
+   "name": "Pragyan",
+   "aliases": [
+    "Pragyan rover"
+   ],
+   "judge": "race",
+   "evidence": "Pragyan (Chandrayaan-2 rover) (Wikipedia page: Rover (space exploration) (list entries))"
+  },
+  {
+   "name": "Rashid",
+   "aliases": [
+    "Rashid rover"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Rashid (Wikipedia page: Rover (space exploration) (list entries))"
+  },
+  {
+   "name": "SORA-Q",
+   "aliases": [
+    "LEV-2"
+   ],
+   "judge": "heisenbug",
+   "evidence": "SORA-Q (Hakuto-R Mission 1 rover) (Wikipedia page: Rover (space exploration) (list entries))"
+  },
+  {
+   "name": "Jinchan",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Jinchan (Wikipedia page: Rover (space exploration) (list entries))"
+  },
+  {
+   "name": "TENACIOUS",
+   "aliases": [
+    "Tenacious rover"
+   ],
+   "judge": "heisenbug",
+   "evidence": "TENACIOUS (Wikipedia page: Rover (space exploration) (list entries))"
+  },
+  {
+   "name": "PrOP-M",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PrOP-M (Wikipedia page: Rover (space exploration) (list entries))"
+  },
+  {
+   "name": "Marsokhod",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Marsokhod (Wikipedia page: Rover (space exploration) (list entries))"
+  },
+  {
+   "name": "Yutu-2",
+   "aliases": [
+    "Yutu 2"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Yutu-2 (Wikipedia page: Rover (space exploration) (list entries))"
+  },
+  {
+   "name": "Rosalind Franklin",
+   "aliases": [
+    "Rosalind Franklin rover",
+    "ExoMars rover"
+   ],
+   "judge": "race",
+   "evidence": "ExoMars Rosalind Franklin (Wikipedia page: Rover (space exploration) (list entries))"
+  },
+  {
+   "name": "BigDog",
+   "aliases": [
+    "Big Dog"
+   ],
+   "judge": "leak",
+   "evidence": "BigDog (Wikipedia page: Boston Dynamics (list entries))"
+  },
+  {
+   "name": "Cheetah",
+   "aliases": [
+    "Boston Dynamics Cheetah"
+   ],
+   "judge": "race",
+   "evidence": "Cheetah (Wikipedia page: Boston Dynamics (list entries))"
+  },
+  {
+   "name": "LittleDog",
+   "aliases": [
+    "Little Dog"
+   ],
+   "judge": "heisenbug",
+   "evidence": "LittleDog (Wikipedia page: Boston Dynamics (list entries))"
+  },
+  {
+   "name": "PETMAN",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PETMAN (Wikipedia page: Boston Dynamics (list entries))"
+  },
+  {
+   "name": "LS3",
+   "aliases": [
+    "Legged Squad Support System",
+    "AlphaDog"
+   ],
+   "judge": "heisenbug",
+   "evidence": "LS3 (Wikipedia page: Boston Dynamics (list entries))"
+  },
+  {
+   "name": "Atlas",
+   "aliases": [
+    "Boston Dynamics Atlas"
+   ],
+   "judge": "npe",
+   "evidence": "Atlas (Wikipedia page: Boston Dynamics (list entries))"
+  },
+  {
+   "name": "Handle",
+   "aliases": [
+    "Boston Dynamics Handle"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Handle (Wikipedia page: Boston Dynamics (list entries))"
+  },
+  {
+   "name": "LEGO Spike Prime",
+   "aliases": [
+    "Spike Prime",
+    "LEGO Education SPIKE"
+   ],
+   "judge": "race",
+   "evidence": "Lego Education Spike Prime (Wikipedia page: Lego Mindstorms (list entries))"
+  },
+  {
+   "name": "REMUS",
+   "aliases": [
+    "REMUS 100",
+    "Mk 18 Swordfish"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Man-portable vehicle class: 25–100 lb displacement; 10–20 hours endurance; launched from small water craft manually (i.e., REMUS; Mk 18 Mod 1 Swordfish UUV) (Wikipedia page: Autonomous underwater vehicle (list entries))"
+  }
+ ],
+ "womm_candidates": [
+  "Shakey",
+  "Unimate",
+  "Sojourner"
+ ],
+ "bitflip_candidates": [
+  "Raibert Hopper",
+  "PrOP-M",
+  "Freddy"
+ ]
+}

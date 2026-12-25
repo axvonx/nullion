@@ -1,0 +1,757 @@
+{
+ "dot-com-company": [
+  {
+   "name": "Google",
+   "aliases": [],
+   "judge": "off-by-one",
+   "why": "Founded 1998; spec names it"
+  },
+  {
+   "name": "AOL",
+   "aliases": [
+    "America Online"
+   ],
+   "judge": "npe",
+   "why": "Named exception in spec"
+  },
+  {
+   "name": "PayPal",
+   "aliases": [
+    "Confinity"
+   ],
+   "judge": "npe",
+   "why": "Founded 1998 as Confinity"
+  },
+  {
+   "name": "Netscape",
+   "aliases": [
+    "Netscape Communications"
+   ],
+   "judge": "npe",
+   "why": "IPO 1995; spec names it"
+  },
+  {
+   "name": "Expedia",
+   "aliases": [
+    "Expedia Group"
+   ],
+   "judge": "npe",
+   "why": "Online travel, launched 1996"
+  },
+  {
+   "name": "Akamai",
+   "aliases": [
+    "Akamai Technologies"
+   ],
+   "judge": "leak",
+   "why": "Internet infrastructure, founded 1998"
+  },
+  {
+   "name": "DoubleClick",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Ad services, founded 1996"
+  },
+  {
+   "name": "InfoSpace",
+   "aliases": [],
+   "judge": "race",
+   "why": "Internet services, founded 1996"
+  },
+  {
+   "name": "EarthLink",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Internet access, IPO 1997"
+  },
+  {
+   "name": "Salon",
+   "aliases": [
+    "Salon.com"
+   ],
+   "judge": "leak",
+   "why": "Web media, founded 1995"
+  },
+  {
+   "name": "Tripod",
+   "aliases": [
+    "Tripod.com"
+   ],
+   "judge": "leak",
+   "why": "Spec lists it under community"
+  },
+  {
+   "name": "Pixelon",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Bubble-era streaming; spec example"
+  },
+  {
+   "name": "Digital Entertainment Network",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Web video; spec example"
+  },
+  {
+   "name": "MotherNature.com",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Web retailer; spec example"
+  },
+  {
+   "name": "Overstock.com",
+   "aliases": [
+    "Overstock"
+   ],
+   "judge": "leak",
+   "why": "Online retailer launched 1999"
+  },
+  {
+   "name": "Booking.com",
+   "aliases": [],
+   "judge": "npe",
+   "why": "Online travel, founded 1996"
+  },
+  {
+   "name": "AboveNet",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Internet colocation or telecom unclear"
+  },
+  {
+   "name": "DrinkExchange",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Company identity and dates uncertain"
+  },
+  {
+   "name": "barnesandnoble.com",
+   "aliases": [
+    "bn.com"
+   ],
+   "judge": "race",
+   "why": "Web bookseller, IPO 1999"
+  },
+  {
+   "name": "Boats.com",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Founding date uncertain"
+  },
+  {
+   "name": "Dusty Groove",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Online record shop, 1996"
+  },
+  {
+   "name": "Girlshop",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Web fashion shop, 1998"
+  },
+  {
+   "name": "Global Electronic Music Marketplace",
+   "aliases": [
+    "GEMM"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "May predate 1995"
+  },
+  {
+   "name": "GoAntiques",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Founding date uncertain"
+  },
+  {
+   "name": "HitQuarters",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Music web service, 1999"
+  },
+  {
+   "name": "Karmaloop",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Online streetwear shop, circa 1999"
+  },
+  {
+   "name": "Buy.com",
+   "aliases": [],
+   "judge": "race",
+   "why": "Founded 1997; spec names it"
+  },
+  {
+   "name": "Shopbop",
+   "aliases": [],
+   "judge": "race",
+   "why": "Online fashion shop, circa 2000"
+  },
+  {
+   "name": "Sittercity",
+   "aliases": [
+    "Sittercity.com"
+   ],
+   "judge": "heisenbug",
+   "why": "Online care marketplace, 2001"
+  },
+  {
+   "name": "T-Shirt Hell",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Web shirt shop, 2001"
+  },
+  {
+   "name": "Threadless",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Web design community shop, 2000"
+  },
+  {
+   "name": "Uncommon Goods",
+   "aliases": [
+    "UncommonGoods"
+   ],
+   "judge": "heisenbug",
+   "why": "Online retailer, founded 1999"
+  },
+  {
+   "name": "AtomicPark.com",
+   "aliases": [
+    "AtomicPark"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Founding date uncertain"
+  },
+  {
+   "name": "BBQGuys",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Physical-store origins, dates uncertain"
+  },
+  {
+   "name": "Bare Necessities",
+   "aliases": [
+    "barenecessities.com"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Web business start uncertain"
+  },
+  {
+   "name": "BirthdayExpress.com",
+   "aliases": [
+    "Birthday Express"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Catalog origins may predate window"
+  },
+  {
+   "name": "Custom Ink",
+   "aliases": [
+    "CustomInk"
+   ],
+   "judge": "race",
+   "why": "Web apparel printer, 2000"
+  },
+  {
+   "name": "Fanatics",
+   "aliases": [
+    "Football Fanatics"
+   ],
+   "judge": "race",
+   "why": "Founded 1995; online sports retail"
+  },
+  {
+   "name": "Fred Flare",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Online gift shop, circa 1998"
+  },
+  {
+   "name": "Funagain Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Founding date uncertain"
+  },
+  {
+   "name": "Seamless",
+   "aliases": [
+    "SeamlessWeb"
+   ],
+   "judge": "race",
+   "why": "Online food ordering, founded 1999"
+  },
+  {
+   "name": "Shoes.com",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Web shoe shop, founding date unsure"
+  },
+  {
+   "name": "Yellowpages.com",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "Company's founding date unsure"
+  },
+  {
+   "name": "Musinsa",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Began 2001 as online community"
+  },
+  {
+   "name": "Bare Necessities",
+   "aliases": [
+    "BareNecessities.com"
+   ],
+   "judge": "heisenbug",
+   "why": "Online lingerie shop, late 1990s"
+  },
+  {
+   "name": "Net-a-Porter",
+   "aliases": [
+    "Net a Porter"
+   ],
+   "judge": "race",
+   "why": "Online fashion retailer, founded 2000"
+  },
+  {
+   "name": "Adtech",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Ad-serving firm, founded 1998"
+  },
+  {
+   "name": "PointCast",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "Bubble icon, possibly founded 1992"
+  },
+  {
+   "name": "Geizhals",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Price comparison site, late 1990s"
+  },
+  {
+   "name": "Skyscanner",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "2001 origin, incorporated later"
+  },
+  {
+   "name": "WorldPay",
+   "aliases": [
+    "Worldpay Group"
+   ],
+   "judge": "race",
+   "why": "Online payments, launched 1997"
+  },
+  {
+   "name": "Amazon",
+   "aliases": [
+    "Amazon.com"
+   ],
+   "judge": "off-by-one",
+   "why": "Scope names it"
+  },
+  {
+   "name": "eBay",
+   "aliases": [
+    "AuctionWeb"
+   ],
+   "judge": "off-by-one",
+   "why": "Scope names it"
+  },
+  {
+   "name": "Pets.com",
+   "aliases": [],
+   "judge": "off-by-one",
+   "why": "Emblematic bubble failure"
+  },
+  {
+   "name": "Webvan",
+   "aliases": [],
+   "judge": "npe",
+   "why": "Scope names it"
+  },
+  {
+   "name": "GeoCities",
+   "aliases": [],
+   "judge": "npe",
+   "why": "Scope names it"
+  },
+  {
+   "name": "Napster",
+   "aliases": [],
+   "judge": "npe",
+   "why": "Scope names it"
+  },
+  {
+   "name": "eToys",
+   "aliases": [
+    "eToys.com"
+   ],
+   "judge": "leak",
+   "why": "Scope names it"
+  },
+  {
+   "name": "Priceline",
+   "aliases": [
+    "Priceline.com"
+   ],
+   "judge": "leak",
+   "why": "Scope names it"
+  },
+  {
+   "name": "Kozmo.com",
+   "aliases": [
+    "Kozmo"
+   ],
+   "judge": "leak",
+   "why": "Scope names it"
+  },
+  {
+   "name": "Broadcast.com",
+   "aliases": [
+    "AudioNet"
+   ],
+   "judge": "leak",
+   "why": "Scope names it"
+  },
+  {
+   "name": "DoubleClick",
+   "aliases": [],
+   "judge": "race",
+   "why": "Scope names it"
+  },
+  {
+   "name": "Akamai",
+   "aliases": [],
+   "judge": "npe",
+   "why": "CDN, founded 1998"
+  },
+  {
+   "name": "EarthLink",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Internet access provider, IPO 1997"
+  },
+  {
+   "name": "theGlobe.com",
+   "aliases": [
+    "theGlobe"
+   ],
+   "judge": "race",
+   "why": "Scope names it"
+  },
+  {
+   "name": "HomeGrocer",
+   "aliases": [
+    "HomeGrocer.com"
+   ],
+   "judge": "race",
+   "why": "Scope names it"
+  },
+  {
+   "name": "UrbanFetch",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Scope names it"
+  },
+  {
+   "name": "Value America",
+   "aliases": [],
+   "judge": "race",
+   "why": "Scope names it"
+  },
+  {
+   "name": "Buy.com",
+   "aliases": [],
+   "judge": "race",
+   "why": "Scope names it"
+  },
+  {
+   "name": "VerticalNet",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Scope names it"
+  },
+  {
+   "name": "Salon",
+   "aliases": [
+    "Salon.com"
+   ],
+   "judge": "leak",
+   "why": "Scope names it"
+  },
+  {
+   "name": "TheStreet.com",
+   "aliases": [
+    "TheStreet"
+   ],
+   "judge": "race",
+   "why": "Scope names it"
+  },
+  {
+   "name": "Pixelon",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Scope names it"
+  },
+  {
+   "name": "govWorks",
+   "aliases": [
+    "govWorks.com"
+   ],
+   "judge": "heisenbug",
+   "why": "Scope names it"
+  },
+  {
+   "name": "Kibu.com",
+   "aliases": [
+    "Kibu"
+   ],
+   "judge": "heisenbug",
+   "why": "Scope names it"
+  },
+  {
+   "name": "Digital Entertainment Network",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Scope names it"
+  },
+  {
+   "name": "MotherNature.com",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Scope names it"
+  },
+  {
+   "name": "Mail.ru",
+   "aliases": [
+    "Mail.ru Group"
+   ],
+   "judge": "race",
+   "why": "Russian web company, founded 1998"
+  },
+  {
+   "name": "OpenText",
+   "aliases": [
+    "Open Text"
+   ],
+   "judge": "race",
+   "why": "Web search software, 1996 IPO"
+  },
+  {
+   "name": "Esmas.com",
+   "aliases": [
+    "Esmas"
+   ],
+   "judge": "heisenbug",
+   "why": "Televisa web portal, launched 2000"
+  },
+  {
+   "name": "Libero",
+   "aliases": [
+    "Libero.it"
+   ],
+   "judge": "heisenbug",
+   "why": "Italian web portal, window era"
+  },
+  {
+   "name": "LongIsland.com",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Regional portal, founding date unsure"
+  },
+  {
+   "name": "Seneweb",
+   "aliases": [
+    "Seneweb.com"
+   ],
+   "judge": "heisenbug",
+   "why": "Senegalese portal founded 1999"
+  },
+  {
+   "name": "UrduPoint",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Pakistani web portal, window era"
+  },
+  {
+   "name": "Bayt.com",
+   "aliases": [
+    "Bayt"
+   ],
+   "judge": "race",
+   "why": "Job site founded 2000"
+  },
+  {
+   "name": "Etraveli Group",
+   "aliases": [
+    "Etraveli"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Founding date in window unsure"
+  },
+  {
+   "name": "Gigablast",
+   "aliases": [],
+   "judge": "race",
+   "why": "Search engine founded 2000"
+  },
+  {
+   "name": "JobTiger",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Bulgarian job site, founded 2000"
+  },
+  {
+   "name": "Netbot",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "1996 search startup, Excite bought"
+  },
+  {
+   "name": "Olé",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "1990s Spanish search portal"
+  },
+  {
+   "name": "Simpli",
+   "aliases": [
+    "Simpli.com"
+   ],
+   "judge": "heisenbug",
+   "why": "Dot-com era search startup"
+  },
+  {
+   "name": "Webhelp",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Founded 2000 as web help"
+  },
+  {
+   "name": "OFX",
+   "aliases": [
+    "OzForex"
+   ],
+   "judge": "heisenbug",
+   "why": "Online currency transfers, founded 1998"
+  },
+  {
+   "name": "Justdial",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "Founded 1996 as phone directory"
+  },
+  {
+   "name": "Healthline",
+   "aliases": [],
+   "judge": "race",
+   "why": "Health web firm, founded 1999"
+  },
+  {
+   "name": "Mail.Ru",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Russian internet company, founded 1998"
+  },
+  {
+   "name": "Linden Lab",
+   "aliases": [],
+   "judge": "race",
+   "why": "Online world maker, founded 1999"
+  },
+  {
+   "name": "TeRespondo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Latin American paid search startup"
+  },
+  {
+   "name": "Wretch",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Taiwanese community site, started 1999"
+  },
+  {
+   "name": "OpenText",
+   "aliases": [
+    "Open Text"
+   ],
+   "judge": "leak",
+   "why": "Web search pioneer, 1996 IPO"
+  },
+  {
+   "name": "Skyscanner",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Travel search, founded 2001"
+  },
+  {
+   "name": "Fast Search & Transfer",
+   "aliases": [
+    "AlltheWeb",
+    "FAST Search"
+   ],
+   "judge": "race",
+   "why": "Search firm founded 1997"
+  },
+  {
+   "name": "MouthShut.com",
+   "aliases": [
+    "MouthShut"
+   ],
+   "judge": "heisenbug",
+   "why": "Indian review site, founded 2000"
+  },
+  {
+   "name": "Open Diary",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Online diary community, founded 1998"
+  },
+  {
+   "name": "RateItAll",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Review community, founded 1999"
+  },
+  {
+   "name": "Encompass",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Yahoo acquisition, founding date unsure"
+  },
+  {
+   "name": "MyQuest",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Identity and founding date unsure"
+  }
+ ]
+}

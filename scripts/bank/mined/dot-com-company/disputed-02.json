@@ -1,0 +1,347 @@
+[
+ {
+  "n": 1,
+  "name": "Libero",
+  "a": null,
+  "b": {
+   "name": "Libero",
+   "aliases": [
+    "Libero.it"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Libero (web portal) (Wikipedia Category:Web portals (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 2,
+  "name": "LongIsland.com",
+  "a": null,
+  "b": {
+   "name": "LongIsland.com",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "LongIsland.com (Wikipedia Category:Web portals (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 3,
+  "name": "Seneweb",
+  "a": null,
+  "b": {
+   "name": "Seneweb",
+   "aliases": [
+    "Seneweb.com"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Seneweb.com (Wikipedia Category:Web portals (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 4,
+  "name": "UrduPoint",
+  "a": null,
+  "b": {
+   "name": "UrduPoint",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "UrduPoint (Wikipedia Category:Web portals (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 5,
+  "name": "Bayt.com",
+  "a": null,
+  "b": {
+   "name": "Bayt.com",
+   "aliases": [
+    "Bayt"
+   ],
+   "judge": "heisenbug",
+   "evidence": "BAYT.com (Wikipedia Category:Internet search engines (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 6,
+  "name": "Etraveli Group",
+  "a": null,
+  "b": {
+   "name": "Etraveli Group",
+   "aliases": [
+    "Etraveli"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Etraveli Group (Wikipedia Category:Internet search engines (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 7,
+  "name": "Gigablast",
+  "a": null,
+  "b": {
+   "name": "Gigablast",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Gigablast (Wikipedia Category:Internet search engines (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 8,
+  "name": "JobTiger",
+  "a": null,
+  "b": {
+   "name": "JobTiger",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "JobTiger (Wikipedia Category:Internet search engines (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 9,
+  "name": "Netbot",
+  "a": null,
+  "b": {
+   "name": "Netbot",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Netbot (Wikipedia Category:Internet search engines (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 10,
+  "name": "Olé",
+  "a": null,
+  "b": {
+   "name": "Olé",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Olé (search engine) (Wikipedia Category:Internet search engines (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 11,
+  "name": "Simpli",
+  "a": null,
+  "b": {
+   "name": "Simpli",
+   "aliases": [
+    "Simpli.com"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Simpli (Wikipedia Category:Internet search engines (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 12,
+  "name": "Webhelp",
+  "a": null,
+  "b": {
+   "name": "Webhelp",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Webhelp (Wikipedia Category:Internet search engines (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 13,
+  "name": "OFX",
+  "a": null,
+  "b": {
+   "name": "OFX",
+   "aliases": [
+    "OzForex"
+   ],
+   "judge": "heisenbug",
+   "evidence": "OFX (company) (Wikipedia Category:Online payments (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 14,
+  "name": "Justdial",
+  "a": {
+   "name": "Justdial",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Justdial (India) (Wikipedia page: List of search engines (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 15,
+  "name": "Healthline",
+  "a": {
+   "name": "Healthline",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Healthline (Wikipedia page: List of search engines (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 16,
+  "name": "Mail.Ru",
+  "a": {
+   "name": "Mail.Ru",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "My World@Mail.Ru (Wikipedia page: List of social networking services (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 17,
+  "name": "Linden Lab",
+  "a": {
+   "name": "Linden Lab",
+   "aliases": [
+    "Second Life"
+   ],
+   "judge": "race",
+   "evidence": "Second Life (Wikipedia page: List of social networking services (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 18,
+  "name": "TeRespondo",
+  "a": {
+   "name": "TeRespondo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "TeRespondo (Wikipedia page: List of mergers and acquisitions by Yahoo (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 19,
+  "name": "Wretch",
+  "a": {
+   "name": "Wretch",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wretch (Wikipedia page: List of mergers and acquisitions by Yahoo (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 20,
+  "name": "OpenText",
+  "a": null,
+  "b": {
+   "name": "OpenText",
+   "aliases": [
+    "Open Text"
+   ],
+   "judge": "leak",
+   "evidence": "OpenText (Wikipedia Category:1996 initial public offerings (article titles))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 21,
+  "name": "Skyscanner",
+  "a": null,
+  "b": {
+   "name": "Skyscanner",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Skyscanner (Wikipedia page: List of search engines (list entries))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 22,
+  "name": "Fast Search & Transfer",
+  "a": null,
+  "b": {
+   "name": "Fast Search & Transfer",
+   "aliases": [
+    "FAST",
+    "AlltheWeb"
+   ],
+   "judge": "race",
+   "evidence": "AlltheWeb (acquired by Yahoo!) (Wikipedia page: List of search engines (list entries))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 23,
+  "name": "MouthShut.com",
+  "a": null,
+  "b": {
+   "name": "MouthShut.com",
+   "aliases": [
+    "MouthShut"
+   ],
+   "judge": "heisenbug",
+   "evidence": "MouthShut.com (Wikipedia page: List of social networking services (list entries))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 24,
+  "name": "Open Diary",
+  "a": null,
+  "b": {
+   "name": "Open Diary",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Open Diary (Wikipedia page: List of social networking services (list entries))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 25,
+  "name": "RateItAll",
+  "a": null,
+  "b": {
+   "name": "RateItAll",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "RateItAll (Wikipedia page: List of social networking services (list entries))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 26,
+  "name": "Encompass",
+  "a": null,
+  "b": {
+   "name": "Encompass",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Encompass (Wikipedia page: List of mergers and acquisitions by Yahoo (list entries))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 27,
+  "name": "MyQuest",
+  "a": null,
+  "b": {
+   "name": "MyQuest",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MyQuest (Wikipedia page: List of mergers and acquisitions by Yahoo (list entries))"
+  },
+  "batch": "batch-02.txt"
+ }
+]

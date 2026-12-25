@@ -1,0 +1,490 @@
+[
+ {
+  "n": 1,
+  "name": "Duolingo",
+  "a": {
+   "name": "Duolingo",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 2,
+  "name": "Kid Pix",
+  "a": {
+   "name": "Kid Pix",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 3,
+  "name": "Anki",
+  "a": {
+   "name": "Anki",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 4,
+  "name": "Quizlet",
+  "a": {
+   "name": "Quizlet",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 5,
+  "name": "Codecademy",
+  "a": {
+   "name": "Codecademy",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 6,
+  "name": "Rosetta Stone",
+  "a": {
+   "name": "Rosetta Stone",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 7,
+  "name": "Brain Age",
+  "a": {
+   "name": "Brain Age",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 8,
+  "name": "Big Brain Academy",
+  "a": {
+   "name": "Big Brain Academy",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 9,
+  "name": "Minecraft Education",
+  "a": {
+   "name": "Minecraft Education",
+   "aliases": [
+    "Minecraft: Education Edition"
+   ],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 10,
+  "name": "Logo",
+  "a": {
+   "name": "Logo",
+   "aliases": [
+    "MSWLogo"
+   ],
+   "judge": "npe",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 11,
+  "name": "Typing Tutor",
+  "a": {
+   "name": "Typing Tutor",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 12,
+  "name": "Tux Paint",
+  "a": {
+   "name": "Tux Paint",
+   "aliases": [
+    "TuxPaint"
+   ],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 13,
+  "name": "Logisim",
+  "a": {
+   "name": "Logisim",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 14,
+  "name": "Kiten",
+  "a": {
+   "name": "Kiten",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "x11/kde-applications/kiten (Repology openbsd category education (package names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 15,
+  "name": "Schule",
+  "a": {
+   "name": "Schule",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Schule (Repology fdroid category Educational Game (package names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 16,
+  "name": "Sonic's Schoolhouse",
+  "a": {
+   "name": "Sonic's Schoolhouse",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites Educational games in the Sonic the Hedgehog series (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 17,
+  "name": "Inanimate Alice",
+  "a": {
+   "name": "Inanimate Alice",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Inanimate Alice (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 18,
+  "name": "Motoko-chan no Wonder Kitchen",
+  "a": {
+   "name": "Motoko-chan no Wonder Kitchen",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Motoko-chan no Wonder Kitchen (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 19,
+  "name": "Where's Waldo at the Circus",
+  "a": {
+   "name": "Where's Waldo at the Circus",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Where's Waldo at the Circus (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 20,
+  "name": "Africa Quiz",
+  "a": null,
+  "b": {
+   "name": "Africa Quiz",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Africa Quiz (Repology fdroid category Educational Game (package names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 21,
+  "name": "Geoperion",
+  "a": null,
+  "b": {
+   "name": "Geoperion",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Geoperion (Repology fdroid category Educational Game (package names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 22,
+  "name": "A.D.A.M. Life's Greatest Mysteries",
+  "a": null,
+  "b": {
+   "name": "A.D.A.M. Life's Greatest Mysteries",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "A.D.A.M. Life's Greatest Mysteries (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 23,
+  "name": "Adventures with Barbie: Ocean Discovery",
+  "a": null,
+  "b": {
+   "name": "Adventures with Barbie: Ocean Discovery",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Adventures with Barbie: Ocean Discovery (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 24,
+  "name": "Chill Manor",
+  "a": null,
+  "b": {
+   "name": "Chill Manor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Chill Manor (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 25,
+  "name": "Hello, Mario!",
+  "a": null,
+  "b": {
+   "name": "Hello, Mario!",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Hello, Mario! (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 26,
+  "name": "Kinect Sesame Street TV",
+  "a": null,
+  "b": {
+   "name": "Kinect Sesame Street TV",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Kinect Sesame Street TV (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 27,
+  "name": "Pokémon Project Studio",
+  "a": null,
+  "b": {
+   "name": "Pokémon Project Studio",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Pokémon Project Studio (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 28,
+  "name": "Promille",
+  "a": null,
+  "b": {
+   "name": "Promille",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Promille (video game) (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 29,
+  "name": "SimPark",
+  "a": null,
+  "b": {
+   "name": "SimPark",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SimPark (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 30,
+  "name": "Survival",
+  "a": null,
+  "b": {
+   "name": "Survival",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Survival (1984 video game) (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 31,
+  "name": "The Backyard",
+  "a": null,
+  "b": {
+   "name": "The Backyard",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "The Backyard (video game) (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 32,
+  "name": "Zurk's Rainforest Lab",
+  "a": null,
+  "b": {
+   "name": "Zurk's Rainforest Lab",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Zurk's Rainforest Lab (Wikipedia Category:Children's educational video games (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 33,
+  "name": "Zoombinis Mountain Rescue",
+  "a": {
+   "name": "Zoombinis Mountain Rescue",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Zoombinis Mountain Rescue (2001) (Wikipedia page: The Learning Company (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 34,
+  "name": "Zoombinis Island Odyssey",
+  "a": {
+   "name": "Zoombinis Island Odyssey",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Zoombinis Island Odyssey (2002) (Wikipedia page: The Learning Company (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 35,
+  "name": "Pleco",
+  "a": {
+   "name": "Pleco",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Pleco (Wikipedia page: List of flashcard software (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 36,
+  "name": "ChipWits",
+  "a": {
+   "name": "ChipWits",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ChipWits (Wikipedia Category:Educational programming languages (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 37,
+  "name": "Artspeak",
+  "a": {
+   "name": "Artspeak",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Artspeak (Wikipedia Category:Educational programming languages (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 38,
+  "name": "Atari Logo",
+  "a": {
+   "name": "Atari Logo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Atari Logo (Wikipedia Category:Educational programming languages (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 39,
+  "name": "MSWLogo",
+  "a": {
+   "name": "MSWLogo",
+   "aliases": [
+    "FMSLogo"
+   ],
+   "judge": "race",
+   "evidence": "FMSLogo (Wikipedia Category:Educational programming languages (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 40,
+  "name": "UCBLogo",
+  "a": {
+   "name": "UCBLogo",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "UCBLogo (Wikipedia Category:Educational programming languages (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ }
+]

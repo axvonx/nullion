@@ -1,0 +1,510 @@
+{
+ "cpu-register": [
+  {
+   "name": "MXCSR",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "x86 SSE control/status register"
+  },
+  {
+   "name": "x87 stack register",
+   "aliases": [
+    "ST0",
+    "ST(0)"
+   ],
+   "judge": "race",
+   "why": "Numbered FPU bank, one answer"
+  },
+  {
+   "name": "mask register",
+   "aliases": [
+    "opmask register"
+   ],
+   "judge": "race",
+   "why": "AVX-512 register bank"
+  },
+  {
+   "name": "global pointer",
+   "aliases": [
+    "global pointer register"
+   ],
+   "judge": "race",
+   "why": "Standard addressing register role"
+  },
+  {
+   "name": "thread pointer",
+   "aliases": [
+    "thread pointer register",
+    "TPIDR_EL1",
+    "TPIDR",
+    "thread ID register"
+   ],
+   "judge": "race",
+   "why": "TPIDR serves thread pointer role"
+  },
+  {
+   "name": "GDTR",
+   "aliases": [
+    "global descriptor table register"
+   ],
+   "judge": "race",
+   "why": "x86 system register"
+  },
+  {
+   "name": "IDTR",
+   "aliases": [
+    "interrupt descriptor table register"
+   ],
+   "judge": "race",
+   "why": "x86 system register"
+  },
+  {
+   "name": "LDTR",
+   "aliases": [
+    "local descriptor table register"
+   ],
+   "judge": "heisenbug",
+   "why": "x86 system register"
+  },
+  {
+   "name": "task register",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "x86 system register"
+  },
+  {
+   "name": "SPSR",
+   "aliases": [
+    "saved program status register"
+   ],
+   "judge": "heisenbug",
+   "why": "Saved status, separate answer"
+  },
+  {
+   "name": "satp",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "RISC-V CSR"
+  },
+  {
+   "name": "mstatus",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "RISC-V CSR"
+  },
+  {
+   "name": "TTBR0_EL1",
+   "aliases": [
+    "TTBR0",
+    "TTBR1_EL1",
+    "TTBR1",
+    "translation table base register"
+   ],
+   "judge": "heisenbug",
+   "why": "Translation base bank, one role"
+  },
+  {
+   "name": "SCTLR_EL1",
+   "aliases": [
+    "SCTLR",
+    "system control register"
+   ],
+   "judge": "heisenbug",
+   "why": "Arm system register"
+  },
+  {
+   "name": "instruction register",
+   "aliases": [
+    "current instruction register"
+   ],
+   "judge": "off-by-one",
+   "why": "Textbook datapath register"
+  },
+  {
+   "name": "memory address register",
+   "aliases": [
+    "MAR"
+   ],
+   "judge": "npe",
+   "why": "Textbook datapath register"
+  },
+  {
+   "name": "memory data register",
+   "aliases": [
+    "MDR",
+    "MBR",
+    "memory buffer register"
+   ],
+   "judge": "leak",
+   "why": "Textbook datapath register"
+  },
+  {
+   "name": "index register",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Standard addressing register role"
+  },
+  {
+   "name": "FPSCR",
+   "aliases": [
+    "floating-point status and control register"
+   ],
+   "judge": "heisenbug",
+   "why": "Floating-point status/control register"
+  },
+  {
+   "name": "ALLINT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Single mask bit as register"
+  },
+  {
+   "name": "GCSCRE0_EL1",
+   "aliases": [
+    "GCSCRE0"
+   ],
+   "judge": "heisenbug",
+   "why": "Arm system register"
+  },
+  {
+   "name": "ICC_PPI_SACTIVER_EL1",
+   "aliases": [
+    "ICC_PPI_SACTIVER0_EL1",
+    "ICC_PPI_SACTIVER1_EL1"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Interrupt controller CPU interface register"
+  },
+  {
+   "name": "ICC_PPI_SPENDR_EL1",
+   "aliases": [
+    "ICC_PPI_SPENDR0_EL1",
+    "ICC_PPI_SPENDR1_EL1"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Interrupt controller CPU interface register"
+  },
+  {
+   "name": "ID_AFR0_EL1",
+   "aliases": [
+    "ID_AFR0"
+   ],
+   "judge": "heisenbug",
+   "why": "Arm ID system register"
+  },
+  {
+   "name": "ID_DFR0_EL1",
+   "aliases": [
+    "ID_DFR0",
+    "ID_DFR1_EL1"
+   ],
+   "judge": "heisenbug",
+   "why": "Arm ID register bank"
+  },
+  {
+   "name": "ID_ISAR0_EL1",
+   "aliases": [
+    "ID_ISAR",
+    "ID_ISAR0",
+    "ID_ISAR6_EL1"
+   ],
+   "judge": "heisenbug",
+   "why": "Arm ID register bank"
+  },
+  {
+   "name": "ID_MMFR0_EL1",
+   "aliases": [
+    "ID_MMFR",
+    "ID_MMFR0",
+    "ID_MMFR5_EL1"
+   ],
+   "judge": "heisenbug",
+   "why": "Arm ID register bank"
+  },
+  {
+   "name": "ID_PFR0_EL1",
+   "aliases": [
+    "ID_PFR0",
+    "ID_PFR1_EL1",
+    "ID_PFR2_EL1"
+   ],
+   "judge": "heisenbug",
+   "why": "Arm ID register bank"
+  },
+  {
+   "name": "SPMCNTENCLR_EL0",
+   "aliases": [
+    "SPMCNTENCLR"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "System PMU register, maybe peripheral"
+  },
+  {
+   "name": "SPMINTENCLR_EL1",
+   "aliases": [
+    "SPMINTENCLR"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "System PMU register, maybe peripheral"
+  },
+  {
+   "name": "SPMOVSCLR_EL0",
+   "aliases": [
+    "SPMOVSCLR"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "System PMU register, maybe peripheral"
+  },
+  {
+   "name": "vsatp",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "RISC-V hypervisor CSR"
+  },
+  {
+   "name": "vscause",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "RISC-V hypervisor CSR"
+  },
+  {
+   "name": "vsepc",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "RISC-V hypervisor CSR"
+  },
+  {
+   "name": "vsie",
+   "aliases": [
+    "vsieh"
+   ],
+   "judge": "heisenbug",
+   "why": "RISC-V hypervisor CSR"
+  },
+  {
+   "name": "vsip",
+   "aliases": [
+    "vsiph"
+   ],
+   "judge": "heisenbug",
+   "why": "RISC-V hypervisor CSR"
+  },
+  {
+   "name": "vsireg",
+   "aliases": [
+    "vsireg2",
+    "vsireg6"
+   ],
+   "judge": "heisenbug",
+   "why": "RISC-V indirect-access CSR"
+  },
+  {
+   "name": "vsiselect",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "RISC-V hypervisor CSR"
+  },
+  {
+   "name": "vsscratch",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "RISC-V hypervisor CSR"
+  },
+  {
+   "name": "vsstatus",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "RISC-V hypervisor CSR"
+  },
+  {
+   "name": "vstimecmp",
+   "aliases": [
+    "vstimecmph"
+   ],
+   "judge": "heisenbug",
+   "why": "RISC-V timer compare CSR"
+  },
+  {
+   "name": "vstopei",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "RISC-V interrupt CSR"
+  },
+  {
+   "name": "vstopi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "RISC-V interrupt CSR"
+  },
+  {
+   "name": "vstval",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "RISC-V hypervisor CSR"
+  },
+  {
+   "name": "vstvec",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "RISC-V hypervisor CSR"
+  },
+  {
+   "name": "status register",
+   "aliases": [
+    "condition register"
+   ],
+   "judge": "npe",
+   "why": "Condition codes fold into status"
+  },
+  {
+   "name": "CR1",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "x86 control register, reserved"
+  },
+  {
+   "name": "control register",
+   "aliases": [],
+   "judge": "leak",
+   "confidence": "low",
+   "why": "Generic class; CRs count individually"
+  },
+  {
+   "name": "BSR0",
+   "aliases": [
+    "block scale register"
+   ],
+   "judge": "heisenbug",
+   "why": "Named x86 architectural register"
+  },
+  {
+   "name": "coprocessor queue",
+   "aliases": [
+    "CPQ"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "SPARC queue, register status unclear"
+  },
+  {
+   "name": "floating-point queue",
+   "aliases": [
+    "floating-point deferred-trap queue"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "SPARC queue, register status unclear"
+  },
+  {
+   "name": "shadow register",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "Role or hardware technique"
+  },
+  {
+   "name": "FPCR",
+   "aliases": [
+    "floating-point control register"
+   ],
+   "judge": "heisenbug",
+   "why": "AArch64 floating-point control register"
+  },
+  {
+   "name": "capability register",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "CHERI register class"
+  },
+  {
+   "name": "scratch register",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Standard register role"
+  },
+  {
+   "name": "callee-saved register",
+   "aliases": [
+    "callee saved register"
+   ],
+   "judge": "leak",
+   "confidence": "low",
+   "why": "Calling-convention class, not register"
+  },
+  {
+   "name": "caller-saved register",
+   "aliases": [
+    "caller saved register"
+   ],
+   "judge": "leak",
+   "confidence": "low",
+   "why": "Calling-convention class, not register"
+  },
+  {
+   "name": "access register",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "IBM mainframe architectural register"
+  },
+  {
+   "name": "platform register",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "AArch64 x18 named role"
+  },
+  {
+   "name": "context register",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "MIPS CP0 Context register"
+  },
+  {
+   "name": "scalar register",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "Broad class, often GPU"
+  },
+  {
+   "name": "argument pointer",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "VAX AP register role"
+  },
+  {
+   "name": "special-purpose register",
+   "aliases": [
+    "special register",
+    "special purpose register"
+   ],
+   "judge": "race",
+   "why": "Textbook and PowerPC register class"
+  },
+  {
+   "name": "XMM0",
+   "aliases": [
+    "XMM register",
+    "SSE register",
+    "YMM0",
+    "ZMM0",
+    "XMM"
+   ],
+   "judge": "race",
+   "why": "x86 vector register bank"
+  },
+  {
+   "name": "bank register",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "65816-style; source sense unclear"
+  }
+ ]
+}

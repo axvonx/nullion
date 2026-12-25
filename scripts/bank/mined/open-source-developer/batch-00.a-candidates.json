@@ -1,0 +1,2929 @@
+{
+ "open-source-developer": [
+  {
+   "name": "Linus Torvalds",
+   "aliases": [
+    "Torvalds"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Linus Torvalds (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Richard Stallman",
+   "aliases": [
+    "Stallman",
+    "RMS"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Richard Stallman (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Guido van Rossum",
+   "aliases": [
+    "van Rossum"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Guido van Rossum (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Bjarne Stroustrup",
+   "aliases": [
+    "Stroustrup"
+   ],
+   "judge": "npe",
+   "evidence": "Bjarne Stroustrup (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Bram Moolenaar",
+   "aliases": [
+    "Moolenaar"
+   ],
+   "judge": "npe",
+   "evidence": "Bram Moolenaar (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Larry Wall",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Larry Wall (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Yukihiro Matsumoto",
+   "aliases": [
+    "Matz"
+   ],
+   "judge": "npe",
+   "evidence": "Yukihiro Matsumoto (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Rasmus Lerdorf",
+   "aliases": [
+    "Lerdorf"
+   ],
+   "judge": "npe",
+   "evidence": "Rasmus Lerdorf (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Ryan Dahl",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Ryan Dahl – created Node.js (Wikipedia page: List of programmers (list entries))"
+  },
+  {
+   "name": "Brendan Eich",
+   "aliases": [
+    "Eich"
+   ],
+   "judge": "npe",
+   "evidence": "Brendan Eich (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "James Gosling",
+   "aliases": [
+    "Gosling"
+   ],
+   "judge": "npe",
+   "evidence": "James Gosling (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Ken Thompson",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Ken Thompson (Wikipedia Category:Kernel programmers (article titles))"
+  },
+  {
+   "name": "Dennis Ritchie",
+   "aliases": [
+    "Ritchie"
+   ],
+   "judge": "npe",
+   "evidence": "Dennis Ritchie (Wikipedia Category:Programming language designers (article titles))"
+  },
+  {
+   "name": "Brian Kernighan",
+   "aliases": [
+    "Kernighan"
+   ],
+   "judge": "npe",
+   "evidence": "Brian Kernighan (Wikipedia Category:Programming language designers (article titles))"
+  },
+  {
+   "name": "Donald Knuth",
+   "aliases": [
+    "Knuth",
+    "Donald E. Knuth"
+   ],
+   "judge": "npe",
+   "evidence": "Donald Knuth (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "John Carmack",
+   "aliases": [
+    "Carmack"
+   ],
+   "judge": "npe",
+   "evidence": "John Carmack (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Tim Berners-Lee",
+   "aliases": [
+    "Berners-Lee"
+   ],
+   "judge": "npe",
+   "evidence": "Tim Berners-Lee – invented World Wide Web (Wikipedia page: List of programmers (list entries))"
+  },
+  {
+   "name": "Fabrice Bellard",
+   "aliases": [
+    "Bellard"
+   ],
+   "judge": "leak",
+   "evidence": "Fabrice Bellard (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Greg Kroah-Hartman",
+   "aliases": [
+    "Kroah-Hartman",
+    "gregkh"
+   ],
+   "judge": "leak",
+   "evidence": "Greg Kroah-Hartman (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Theo de Raadt",
+   "aliases": [
+    "de Raadt"
+   ],
+   "judge": "leak",
+   "evidence": "Theo de Raadt (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Daniel Stenberg",
+   "aliases": [
+    "Stenberg"
+   ],
+   "judge": "leak",
+   "evidence": "Daniel Stenberg (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Andrew S. Tanenbaum",
+   "aliases": [
+    "Andrew Tanenbaum",
+    "Tanenbaum"
+   ],
+   "judge": "npe",
+   "evidence": "Andrew S. Tanenbaum (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "David Heinemeier Hansson",
+   "aliases": [
+    "DHH",
+    "Heinemeier Hansson"
+   ],
+   "judge": "npe",
+   "evidence": "David Heinemeier Hansson – created the Ruby on Rails framework for developing web applications (Wikipedia page: List of programmers (list entries))"
+  },
+  {
+   "name": "John Resig",
+   "aliases": [
+    "Resig"
+   ],
+   "judge": "leak",
+   "evidence": "John Resig (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Anders Hejlsberg",
+   "aliases": [
+    "Hejlsberg"
+   ],
+   "judge": "npe",
+   "evidence": "Anders Hejlsberg (Wikipedia Category:Programming language designers (article titles))"
+  },
+  {
+   "name": "Chris Lattner",
+   "aliases": [
+    "Lattner"
+   ],
+   "judge": "leak",
+   "evidence": "Chris Lattner (Wikipedia Category:Programming language designers (article titles))"
+  },
+  {
+   "name": "Salvatore Sanfilippo",
+   "aliases": [
+    "antirez",
+    "Sanfilippo"
+   ],
+   "judge": "race",
+   "evidence": "Salvatore Sanfilippo (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "D. Richard Hipp",
+   "aliases": [
+    "Richard Hipp",
+    "Hipp"
+   ],
+   "judge": "race",
+   "evidence": "D. Richard Hipp (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Igor Sysoev",
+   "aliases": [
+    "Sysoev"
+   ],
+   "judge": "race",
+   "evidence": "Igor Sysoev (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Michael Widenius",
+   "aliases": [
+    "Monty Widenius",
+    "Widenius"
+   ],
+   "judge": "race",
+   "evidence": "Michael Widenius (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Miguel de Icaza",
+   "aliases": [
+    "de Icaza"
+   ],
+   "judge": "leak",
+   "evidence": "Miguel de Icaza (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Matthias Ettrich",
+   "aliases": [
+    "Ettrich"
+   ],
+   "judge": "race",
+   "evidence": "Matthias Ettrich (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Matt Mullenweg",
+   "aliases": [
+    "Mullenweg"
+   ],
+   "judge": "leak",
+   "evidence": "Matt Mullenweg (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Ian Murdock",
+   "aliases": [
+    "Murdock"
+   ],
+   "judge": "leak",
+   "evidence": "Ian Murdock (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Patrick Volkerding",
+   "aliases": [
+    "Volkerding"
+   ],
+   "judge": "race",
+   "evidence": "Patrick Volkerding (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Ton Roosendaal",
+   "aliases": [
+    "Roosendaal"
+   ],
+   "judge": "race",
+   "evidence": "Ton Roosendaal – Blender (Wikipedia page: List of programmers (list entries))"
+  },
+  {
+   "name": "Terry A. Davis",
+   "aliases": [
+    "Terry Davis"
+   ],
+   "judge": "leak",
+   "evidence": "Terry A. Davis (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Satoshi Nakamoto",
+   "aliases": [
+    "Satoshi",
+    "Nakamoto"
+   ],
+   "judge": "npe",
+   "evidence": "Hal Finney — helped Satoshi Nakamoto debug Bitcoin, reusable proof-of-work, and early developer of Pretty Good Privacy. (Wikipedia page: List of programmers (list entries))"
+  },
+  {
+   "name": "Vitalik Buterin",
+   "aliases": [
+    "Buterin"
+   ],
+   "judge": "npe",
+   "evidence": "Vitalik Buterin – Ethereum (Wikipedia page: List of programmers (list entries))"
+  },
+  {
+   "name": "Alan Cox",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Alan Cox (computer programmer) (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Andrew Morton",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Andrew Morton (computer programmer) (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Junio Hamano",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "A. Murat Eren",
+   "aliases": [
+    "Murat Eren"
+   ],
+   "judge": "heisenbug",
+   "evidence": "A. Murat Eren (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Adam Leventhal",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Adam Leventhal (programmer) (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Adrian Holovaty",
+   "aliases": [
+    "Holovaty"
+   ],
+   "judge": "race",
+   "evidence": "Adrian Holovaty (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Agner Fog",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Agner Fog (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Alex Martelli",
+   "aliases": [
+    "Martelli"
+   ],
+   "judge": "race",
+   "evidence": "Alex Martelli (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Alexander Stepanov",
+   "aliases": [
+    "Stepanov"
+   ],
+   "judge": "race",
+   "evidence": "Alexander Stepanov (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Alexandre Julliard",
+   "aliases": [
+    "Julliard"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Alexandre Julliard (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Allison Randal",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Allison Randal (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Andreas Gal",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Andreas Gal (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Andrei Alexandrescu",
+   "aliases": [
+    "Alexandrescu"
+   ],
+   "judge": "race",
+   "evidence": "Andrei Alexandrescu (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Andrew Tridgell",
+   "aliases": [
+    "Tridgell"
+   ],
+   "judge": "race",
+   "evidence": "Andrew Tridgell (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Andries Brouwer",
+   "aliases": [
+    "Brouwer"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Andries Brouwer (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Angela Byron",
+   "aliases": [
+    "webchick"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Angela Byron (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Armin Ronacher",
+   "aliases": [
+    "Ronacher",
+    "mitsuhiko"
+   ],
+   "judge": "race",
+   "evidence": "Armin Ronacher (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Arun Mehta",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Arun Mehta (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Audrey Tang",
+   "aliases": [
+    "Autrijus Tang"
+   ],
+   "judge": "race",
+   "evidence": "Audrey Tang (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Avi Kivity",
+   "aliases": [
+    "Kivity"
+   ],
+   "judge": "race",
+   "evidence": "Avi Kivity (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Aza Raskin",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Aza Raskin (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Bassel Khartabil",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Bassel Khartabil (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Bastiaan Quast",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Bastiaan Quast (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Behdad Esfahbod",
+   "aliases": [
+    "Esfahbod"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Behdad Esfahbod (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Ben Baumer",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ben Baumer (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Ben Goodger",
+   "aliases": [
+    "Goodger"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Ben Goodger (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Benjamin Mako Hill",
+   "aliases": [
+    "Mako Hill"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Benjamin Mako Hill (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Benoît Minisini",
+   "aliases": [
+    "Minisini"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Benoît Minisini (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Bernhard Rosenkränzer",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Bernhard Rosenkränzer (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Blake Ross",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Blake Ross (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Bob Scheifler",
+   "aliases": [
+    "Scheifler"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Bob Scheifler (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Brandon Nozaki Miller",
+   "aliases": [
+    "RIAEvangelist"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Brandon Nozaki Miller (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Brian Behlendorf",
+   "aliases": [
+    "Behlendorf"
+   ],
+   "judge": "race",
+   "evidence": "Brian Behlendorf (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Brian D. Ripley",
+   "aliases": [
+    "Brian Ripley"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Brian D. Ripley (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Brian Fox",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Brian Fox (programmer) (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Brian Paul",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Brian Paul (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "C. V. Radhakrishnan",
+   "aliases": [
+    "Chandroth Vasudevan Radhakrishnan"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Chandroth Vasudevan Radhakrishnan (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Chih-Wei Huang",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Chih-Wei Huang (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Chris Wright",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Chris Wright (programmer) (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Christine Lemmer-Webber",
+   "aliases": [
+    "Lemmer-Webber"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Christine Lemmer-Webber (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Christophe de Dinechin",
+   "aliases": [
+    "de Dinechin"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Christophe de Dinechin (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Christopher Blizzard",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Christopher Blizzard (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "chromatic",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Chromatic (programmer) (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Con Kolivas",
+   "aliases": [
+    "Kolivas"
+   ],
+   "judge": "race",
+   "evidence": "Con Kolivas (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Damian Conway",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Damian Conway (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Damien Sandras",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Damien Sandras (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Dan Sugalski",
+   "aliases": [
+    "Sugalski"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Dan Sugalski (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Daniel Glazman",
+   "aliases": [
+    "Glazman"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Daniel Glazman (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Daniel Robbins",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Daniel Robbins (computer programmer) (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Dave Hyatt",
+   "aliases": [
+    "David Hyatt"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Dave Hyatt (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Dave Täht",
+   "aliases": [
+    "Dave Taht"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Dave Täht (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "David Abrahams",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "David Abrahams (computer programmer) (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "David Axmark",
+   "aliases": [
+    "Axmark"
+   ],
+   "judge": "heisenbug",
+   "evidence": "David Axmark (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "David Baron",
+   "aliases": [
+    "L. David Baron"
+   ],
+   "judge": "heisenbug",
+   "evidence": "David Baron (computer scientist) (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "David Robinson",
+   "aliases": [
+    "David G. Robinson"
+   ],
+   "judge": "heisenbug",
+   "evidence": "David G. Robinson (data scientist) (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "David M. Beazley",
+   "aliases": [
+    "David Beazley",
+    "Beazley"
+   ],
+   "judge": "race",
+   "evidence": "David M. Beazley (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "David S. Miller",
+   "aliases": [
+    "David Miller",
+    "davem"
+   ],
+   "judge": "race",
+   "evidence": "David S. Miller (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Dianne Cook",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Dianne Cook (statistician) (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Dirk Eddelbuettel",
+   "aliases": [
+    "Eddelbuettel"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Dirk Eddelbuettel (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Donald Becker",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Donald Becker (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Dries Buytaert",
+   "aliases": [
+    "Buytaert"
+   ],
+   "judge": "race",
+   "evidence": "Dries Buytaert (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Eric Abrahamsen",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Eric Abrahamsen (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Eric Allman",
+   "aliases": [
+    "Allman"
+   ],
+   "judge": "race",
+   "evidence": "Eric Allman (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Eric S. Raymond",
+   "aliases": [
+    "Eric Raymond",
+    "ESR"
+   ],
+   "judge": "leak",
+   "evidence": "Eric S. Raymond (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Erich Neuwirth",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Erich Neuwirth (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Ettore Perazzoli",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ettore Perazzoli (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Evan Prodromou",
+   "aliases": [
+    "Prodromou"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Evan Prodromou (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Felix von Leitner",
+   "aliases": [
+    "fefe"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Felix von Leitner (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Fernando Pérez",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Fernando Pérez (software developer) (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Frank Karlitschek",
+   "aliases": [
+    "Karlitschek"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Frank Karlitschek (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Frédéric Lepied",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Frédéric Lepied (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Geoffrey Knauth",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Geoffrey Knauth (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Gerald Jay Sussman",
+   "aliases": [
+    "Gerald Sussman",
+    "Sussman"
+   ],
+   "judge": "race",
+   "evidence": "Gerald Jay Sussman (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Glauber Costa",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Glauber Costa (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Glyph Lefkowitz",
+   "aliases": [
+    "Glyph"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Glyph Lefkowitz (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Gordon Lyon",
+   "aliases": [
+    "Fyodor"
+   ],
+   "judge": "race",
+   "evidence": "Gordon Lyon (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Greg Stein",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Greg Stein (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "H. Peter Anvin",
+   "aliases": [
+    "Peter Anvin",
+    "hpa"
+   ],
+   "judge": "race",
+   "evidence": "H. Peter Anvin (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Hadley Wickham",
+   "aliases": [
+    "Wickham"
+   ],
+   "judge": "race",
+   "evidence": "Hadley Wickham (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Hal Abelson",
+   "aliases": [
+    "Abelson",
+    "Harold Abelson"
+   ],
+   "judge": "race",
+   "evidence": "Hal Abelson (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Hampton Catlin",
+   "aliases": [
+    "Hampton Lintorn-Catlin"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Hampton Lintorn-Catlin (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Hans Reiser",
+   "aliases": [
+    "Reiser"
+   ],
+   "judge": "leak",
+   "evidence": "Hans Reiser (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Harald Hoyer",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Harald Hoyer (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Harald Welte",
+   "aliases": [
+    "Welte"
+   ],
+   "judge": "race",
+   "evidence": "Harald Welte (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Havoc Pennington",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Havoc Pennington (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Heike Hofmann",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Heike Hofmann (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Henri Bal",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Henri Bal (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Henry Spencer",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Henry Spencer (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Herb Sutter",
+   "aliases": [
+    "Sutter"
+   ],
+   "judge": "race",
+   "evidence": "Herb Sutter (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Holden Karau",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Holden Karau (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Ian Jackson",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ian Jackson (computer programmer) (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Ignacio Rodríguez",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ignacio Rodríguez (programmer) (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Ilya Zhitomirskiy",
+   "aliases": [
+    "Zhitomirskiy"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Ilya Zhitomirskiy (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Ingo Molnár",
+   "aliases": [
+    "Ingo Molnar",
+    "Molnar"
+   ],
+   "judge": "race",
+   "evidence": "Ingo Molnár (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "James Clark",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "James Clark (programmer) (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Jamie Zawinski",
+   "aliases": [
+    "jwz",
+    "Zawinski"
+   ],
+   "judge": "race",
+   "evidence": "Jamie Zawinski (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Jan-Christoph Borchardt",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Jan-Christoph Borchardt (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Jason Rohrer",
+   "aliases": [
+    "Rohrer"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Jason Rohrer (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Jeff Bonwick",
+   "aliases": [
+    "Bonwick"
+   ],
+   "judge": "race",
+   "evidence": "Jeff Bonwick (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Jeff Waugh",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Jeff Waugh (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Jeffrey Heer",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Jeffrey Heer (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Jenny Bryan",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Jenny Bryan (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Jens Axboe",
+   "aliases": [
+    "Axboe"
+   ],
+   "judge": "race",
+   "evidence": "Jens Axboe (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Jeremy Ashkenas",
+   "aliases": [
+    "Ashkenas"
+   ],
+   "judge": "race",
+   "evidence": "Jeremy Ashkenas (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Jesse Vincent",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Jesse Vincent (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Jim Gettys",
+   "aliases": [
+    "Gettys"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Jim Gettys (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Jim Hall",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Jim Hall (computer programmer) (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Jim Jagielski",
+   "aliases": [
+    "Jagielski"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Jim Jagielski (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Joe Armstrong",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Joe Armstrong (programmer) (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "John Bridges",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "John Bridges (software developer) (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "John Chambers",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "John Chambers (statistician) (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "John D. Hunter",
+   "aliases": [
+    "John Hunter"
+   ],
+   "judge": "heisenbug",
+   "evidence": "John D. Hunter (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "John Gilmore",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "John Gilmore (activist) (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "John Graham-Cumming",
+   "aliases": [
+    "Graham-Cumming"
+   ],
+   "judge": "heisenbug",
+   "evidence": "John Graham-Cumming (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Johnny Stenbäck",
+   "aliases": [
+    "Johnny Stenback"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Johnny Stenbäck (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Jono Bacon",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Jono Bacon (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Joost de Valk",
+   "aliases": [
+    "Yoast"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Joost de Valk (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Jordan Hubbard",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Jordan Hubbard (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Jorge Stolfi",
+   "aliases": [
+    "Stolfi"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Jorge Stolfi (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "J. J. Allaire",
+   "aliases": [
+    "Joseph J. Allaire"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Joseph J. Allaire (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Joseph N. Hall",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Joseph N. Hall (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Joshua Tauberer",
+   "aliases": [
+    "Tauberer"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Joshua Tauberer (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Julia Silge",
+   "aliases": [
+    "Silge"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Julia Silge (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Julian Seward",
+   "aliases": [
+    "Seward"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Julian Seward (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Justin Mason",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Justin Mason (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Kailash Nadh",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Kailash Nadh (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Karl Broman",
+   "aliases": [
+    "Broman"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Karl Broman (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Karl Lehenbauer",
+   "aliases": [
+    "Lehenbauer"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Karl Lehenbauer (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Karthik Ram",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Karthik Ram (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Kay Sievers",
+   "aliases": [
+    "Sievers"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Kay Sievers (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Keith Bostic",
+   "aliases": [
+    "Bostic"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Keith Bostic (software engineer) (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Keith Packard",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Keith Packard (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Ken Coar",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ken Coar (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Kohsuke Kawaguchi",
+   "aliases": [
+    "Kawaguchi"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Kohsuke Kawaguchi (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "L. Peter Deutsch",
+   "aliases": [
+    "Peter Deutsch"
+   ],
+   "judge": "race",
+   "evidence": "L. Peter Deutsch (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Larry Ewing",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Larry Ewing (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Lars Eilebrecht",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Lars Eilebrecht (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Lea Verou",
+   "aliases": [
+    "Verou"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Lea Verou (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Lee Daniel Crocker",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Lee Daniel Crocker (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Lennart Poettering",
+   "aliases": [
+    "Poettering"
+   ],
+   "judge": "leak",
+   "evidence": "Lennart Poettering (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Leonard H. Tower Jr.",
+   "aliases": [
+    "Len Tower"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Leonard H. Tower Jr. (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Lincoln Stein",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Lincoln Stein (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Liz Henry",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Liz Henry (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Luis Falcón",
+   "aliases": [
+    "Luis Falcon"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Luis Falcón (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Luke Tierney",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Luke Tierney (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Lynne Jolitz",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Lynne Jolitz (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Léon Bottou",
+   "aliases": [
+    "Bottou"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Léon Bottou (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Maciej Stachowiak",
+   "aliases": [
+    "Stachowiak"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Maciej Stachowiak (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Magdalen Berns",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Magdalen Berns (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Magnus Manske",
+   "aliases": [
+    "Manske"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Magnus Manske (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Marc Fleury",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Marc Fleury (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Mark Galassi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Mark Galassi (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Mark Pilgrim",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Mark Pilgrim (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Mark Spencer",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Mark Spencer (computer engineer) (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Markus Neteler",
+   "aliases": [
+    "Neteler"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Markus Neteler (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Marshall Kirk McKusick",
+   "aliases": [
+    "Kirk McKusick",
+    "McKusick"
+   ],
+   "judge": "race",
+   "evidence": "Marshall Kirk McKusick (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Martin Maechler",
+   "aliases": [
+    "Maechler"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Martin Maechler (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Matthew Dillon",
+   "aliases": [
+    "Matt Dillon"
+   ],
+   "judge": "race",
+   "evidence": "Matthew Dillon (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Matthew Garrett",
+   "aliases": [
+    "mjg59"
+   ],
+   "judge": "race",
+   "evidence": "Matthew Garrett (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Mia Hubert",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Mia Hubert (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Michael Kerrisk",
+   "aliases": [
+    "Kerrisk"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Michael Kerrisk (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Michael Meeks",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Michael Meeks (software developer) (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Michael Sweet",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Michael Sweet (programmer) (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Michael Tiemann",
+   "aliases": [
+    "Tiemann"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Michael Tiemann (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Mike Bostock",
+   "aliases": [
+    "Bostock",
+    "mbostock"
+   ],
+   "judge": "race",
+   "evidence": "Mike Bostock (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Mike Cowlishaw",
+   "aliases": [
+    "Cowlishaw"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Mike Cowlishaw (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Mike Little",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Mike Little (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Mike Pinkerton",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Mike Pinkerton (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Mike Shaver",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Mike Shaver (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Mine Çetinkaya-Rundel",
+   "aliases": [
+    "Çetinkaya-Rundel"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Mine Çetinkaya-Rundel (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Moshe Bar",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Moshe Bar (investor) (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Nassib Nassar",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nassib Nassar (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Nat Friedman",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Nat Friedman (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Near",
+   "aliases": [
+    "byuu"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Near (programmer) (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Nicholas Horton",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nicholas Horton (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Nick Mathewson",
+   "aliases": [
+    "Mathewson"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Nick Mathewson (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Norman Matloff",
+   "aliases": [
+    "Matloff"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Norman Matloff (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Olivier Fourdan",
+   "aliases": [
+    "Fourdan"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Olivier Fourdan (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Pablo Machón",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Pablo Machón (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Pat Villani",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Pat Villani (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Patrick Ball",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Patrick Ball (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Paul Vixie",
+   "aliases": [
+    "Vixie"
+   ],
+   "judge": "race",
+   "evidence": "Paul Vixie (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Paul Zimmermann",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Paul Zimmermann (mathematician) (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Peter Dalgaard",
+   "aliases": [
+    "Dalgaard"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Peter Dalgaard (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Peter MacDonald",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Peter MacDonald (computer programmer) (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Peter Norvig",
+   "aliases": [
+    "Norvig"
+   ],
+   "judge": "race",
+   "evidence": "Peter Norvig (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Peter Rousseeuw",
+   "aliases": [
+    "Rousseeuw"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Peter Rousseeuw (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Peter Steinberger",
+   "aliases": [
+    "steipete"
+   ],
+   "judge": "race",
+   "evidence": "Peter Steinberger (programmer) (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Philip Hazel",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Philip Hazel (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Poul-Henning Kamp",
+   "aliases": [
+    "phk"
+   ],
+   "judge": "race",
+   "evidence": "Poul-Henning Kamp (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Rafael Irizarry",
+   "aliases": [
+    "Irizarry"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Rafael Irizarry (scientist) (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Raph Levien",
+   "aliases": [
+    "Levien"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Raph Levien (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Ricardo Galli",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ricardo Galli (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Rich Hickey",
+   "aliases": [
+    "Hickey"
+   ],
+   "judge": "leak",
+   "evidence": "Rich Hickey (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Richard McElreath",
+   "aliases": [
+    "McElreath"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Richard McElreath (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Rick Adams",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Rick Adams (Internet pioneer) (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Robert Dewar",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Robert Dewar (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Robert Gentleman",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Robert Gentleman (statistician) (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Robert Love",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Robert Love (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Robert McCool",
+   "aliases": [
+    "Rob McCool"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Robert McCool (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Robert Watson",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Robert Watson (computer scientist) (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Roger Bivand",
+   "aliases": [
+    "Bivand"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Roger Bivand (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Roger Dingledine",
+   "aliases": [
+    "Dingledine"
+   ],
+   "judge": "race",
+   "evidence": "Roger Dingledine (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Roger Peng",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Roger Peng (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Ross Ihaka",
+   "aliases": [
+    "Ihaka"
+   ],
+   "judge": "race",
+   "evidence": "Ross Ihaka (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Roy Fielding",
+   "aliases": [
+    "Fielding"
+   ],
+   "judge": "race",
+   "evidence": "Roy Fielding (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Russ Nelson",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Russ Nelson (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Rusty Russell",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Rusty Russell (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Ryan C. Gordon",
+   "aliases": [
+    "Ryan Gordon",
+    "Icculus"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Ryan C. Gordon (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Rémy Card",
+   "aliases": [
+    "Remy Card"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Rémy Card (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Sam Lantinga",
+   "aliases": [
+    "Lantinga"
+   ],
+   "judge": "race",
+   "evidence": "Sam Lantinga (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Sam Leffler",
+   "aliases": [
+    "Samuel J. Leffler",
+    "Leffler"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Sam Leffler (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Schuyler Erle",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Schuyler Erle (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Scott James Remnant",
+   "aliases": [
+    "Scott Remnant"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Scott James Remnant (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Scott Meyers",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Scott Meyers (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Sean Egan",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Sean Egan (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Sean M. Burke",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Sean M. Burke (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Shirley Wu",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Shirley Wu (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Shuah Khan",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Shuah Khan (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Simon Phipps",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Simon Phipps (programmer) (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Simon Tatham",
+   "aliases": [
+    "Tatham"
+   ],
+   "judge": "race",
+   "evidence": "Simon Tatham (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Spencer Kimball",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Spencer Kimball (computer programmer) (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Stefano Zacchiroli",
+   "aliases": [
+    "Zacchiroli",
+    "zack"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Stefano Zacchiroli (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Stephen Tweedie",
+   "aliases": [
+    "Tweedie"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Stephen Tweedie (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Stuart Cheshire",
+   "aliases": [
+    "Cheshire"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Stuart Cheshire (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Stuart Langridge",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Stuart Langridge (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Suparna Bhattacharya",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Suparna Bhattacharya (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Theodore Ts'o",
+   "aliases": [
+    "Ted Ts'o",
+    "Ts'o",
+    "tytso"
+   ],
+   "judge": "race",
+   "evidence": "Theodore Ts'o (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Thomas Bushnell",
+   "aliases": [
+    "Michael Bushnell"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Thomas Bushnell (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Thomas Sterling",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Thomas Sterling (computing) (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Tim Peters",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Tim Peters (software engineer) (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Tom Lane",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Tom Lane (computer scientist) (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Travis Oliphant",
+   "aliases": [
+    "Oliphant"
+   ],
+   "judge": "race",
+   "evidence": "Travis Oliphant (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Valerie Aurora",
+   "aliases": [
+    "Val Henson"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Valerie Aurora (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Vladimir Vukićević",
+   "aliases": [
+    "Vladimir Vukicevic"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Vladimir Vukićević (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Walter Bender",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Walter Bender (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Werner Almesberger",
+   "aliases": [
+    "Almesberger"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Werner Almesberger (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Werner Koch",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Werner Koch (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Wes McKinney",
+   "aliases": [
+    "McKinney"
+   ],
+   "judge": "race",
+   "evidence": "Wes McKinney (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "why the lucky stiff",
+   "aliases": [
+    "_why"
+   ],
+   "judge": "race",
+   "evidence": "Why the lucky stiff (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "William Stein",
+   "aliases": [
+    "William A. Stein"
+   ],
+   "judge": "heisenbug",
+   "evidence": "William A. Stein (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "William Jolitz",
+   "aliases": [
+    "Bill Jolitz"
+   ],
+   "judge": "heisenbug",
+   "evidence": "William Jolitz (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Wim Taymans",
+   "aliases": [
+    "Taymans"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Wim Taymans (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Yann LeCun",
+   "aliases": [
+    "LeCun"
+   ],
+   "judge": "race",
+   "evidence": "Yann LeCun (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Yihui Xie",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Yihui Xie (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Ýmir Vigfússon",
+   "aliases": [
+    "Ymir Vigfusson"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Ýmir Vigfússon (Wikipedia Category:Free software programmers (article titles))"
+  },
+  {
+   "name": "Andy Hertzfeld",
+   "aliases": [
+    "Hertzfeld"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Andy Hertzfeld (Wikipedia Category:Kernel programmers (article titles))"
+  },
+  {
+   "name": "Avie Tevanian",
+   "aliases": [
+    "Tevanian"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Avie Tevanian (Wikipedia Category:Kernel programmers (article titles))"
+  },
+  {
+   "name": "Carl Sassenrath",
+   "aliases": [
+    "Sassenrath"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Carl Sassenrath (Wikipedia Category:Kernel programmers (article titles))"
+  },
+  {
+   "name": "Dong Yu",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Dong Yu (computer scientist) (Wikipedia Category:Kernel programmers (article titles))"
+  },
+  {
+   "name": "Gernot Heiser",
+   "aliases": [
+    "Heiser"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Gernot Heiser (Wikipedia Category:Kernel programmers (article titles))"
+  },
+  {
+   "name": "Jochen Liedtke",
+   "aliases": [
+    "Liedtke"
+   ],
+   "judge": "race",
+   "evidence": "Jochen Liedtke (Wikipedia Category:Kernel programmers (article titles))"
+  },
+  {
+   "name": "Richard Rashid",
+   "aliases": [
+    "Rick Rashid"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Richard Rashid (Wikipedia Category:Kernel programmers (article titles))"
+  },
+  {
+   "name": "Charles H. Moore",
+   "aliases": [
+    "Chuck Moore"
+   ],
+   "judge": "race",
+   "evidence": "Charles H. Moore (Wikipedia Category:Programming language designers (article titles))"
+  },
+  {
+   "name": "Damien Doligez",
+   "aliases": [
+    "Doligez"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Damien Doligez (Wikipedia Category:Programming language designers (article titles))"
+  },
+  {
+   "name": "David H. Munro",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "David H. Munro (Wikipedia Category:Programming language designers (article titles))"
+  },
+  {
+   "name": "Don Syme",
+   "aliases": [
+    "Syme"
+   ],
+   "judge": "race",
+   "evidence": "Don Syme (Wikipedia Category:Programming language designers (article titles))"
+  },
+  {
+   "name": "Guy L. Steele Jr.",
+   "aliases": [
+    "Guy Steele"
+   ],
+   "judge": "race",
+   "evidence": "Guy L. Steele Jr. (Wikipedia Category:Programming language designers (article titles))"
+  },
+  {
+   "name": "Gérard Huet",
+   "aliases": [
+    "Gerard Huet"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Gérard Huet (Wikipedia Category:Programming language designers (article titles))"
+  },
+  {
+   "name": "Jeff Bezanson",
+   "aliases": [
+    "Bezanson"
+   ],
+   "judge": "race",
+   "evidence": "Jeff Bezanson (Wikipedia Category:Programming language designers (article titles))"
+  },
+  {
+   "name": "John Ousterhout",
+   "aliases": [
+    "Ousterhout"
+   ],
+   "judge": "race",
+   "evidence": "John Ousterhout (Wikipedia Category:Programming language designers (article titles))"
+  },
+  {
+   "name": "Lennart Augustsson",
+   "aliases": [
+    "Augustsson"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Lennart Augustsson (Wikipedia Category:Programming language designers (article titles))"
+  },
+  {
+   "name": "Martin Odersky",
+   "aliases": [
+    "Odersky"
+   ],
+   "judge": "leak",
+   "evidence": "Martin Odersky (Wikipedia Category:Programming language designers (article titles))"
+  },
+  {
+   "name": "Niklaus Wirth",
+   "aliases": [
+    "Wirth"
+   ],
+   "judge": "leak",
+   "evidence": "Niklaus Wirth (Wikipedia Category:Programming language designers (article titles))"
+  },
+  {
+   "name": "Paul Graham",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Paul Graham (programmer) (Wikipedia Category:Programming language designers (article titles))"
+  },
+  {
+   "name": "Peter J. Weinberger",
+   "aliases": [
+    "Peter Weinberger"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Peter J. Weinberger (Wikipedia Category:Programming language designers (article titles))"
+  },
+  {
+   "name": "Ralph Griswold",
+   "aliases": [
+    "Griswold"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Ralph Griswold (Wikipedia Category:Programming language designers (article titles))"
+  },
+  {
+   "name": "Rob Pike",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Rob Pike (Wikipedia Category:Programming language designers (article titles))"
+  },
+  {
+   "name": "Robert Griesemer",
+   "aliases": [
+    "Griesemer"
+   ],
+   "judge": "race",
+   "evidence": "Robert Griesemer (Wikipedia Category:Programming language designers (article titles))"
+  },
+  {
+   "name": "Roberto Ierusalimschy",
+   "aliases": [
+    "Ierusalimschy"
+   ],
+   "judge": "race",
+   "evidence": "Roberto Ierusalimschy (Wikipedia Category:Programming language designers (article titles))"
+  },
+  {
+   "name": "Roger Hui",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Roger Hui (Wikipedia Category:Programming language designers (article titles))"
+  },
+  {
+   "name": "Ted Kaehler",
+   "aliases": [
+    "Kaehler"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Ted Kaehler (Wikipedia Category:Programming language designers (article titles))"
+  },
+  {
+   "name": "Walter Bright",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Walter Bright (Wikipedia Category:Programming language designers (article titles))"
+  },
+  {
+   "name": "Xavier Leroy",
+   "aliases": [
+    "Leroy"
+   ],
+   "judge": "race",
+   "evidence": "Xavier Leroy (Wikipedia Category:Programming language designers (article titles))"
+  },
+  {
+   "name": "Alfred Aho",
+   "aliases": [
+    "Al Aho",
+    "Aho"
+   ],
+   "judge": "race",
+   "evidence": "Alfred Aho (Wikipedia Category:Programming language designers (article titles))"
+  },
+  {
+   "name": "Andrew Appel",
+   "aliases": [
+    "Appel"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Andrew Appel (Wikipedia Category:Compiler developers (article titles))"
+  },
+  {
+   "name": "Simon Peyton Jones",
+   "aliases": [
+    "Peyton Jones",
+    "SPJ"
+   ],
+   "judge": "race",
+   "evidence": "Simon Peyton Jones (Wikipedia Category:Compiler developers (article titles))"
+  },
+  {
+   "name": "Stephen C. Johnson",
+   "aliases": [
+    "Stephen Johnson"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Stephen C. Johnson (Wikipedia Category:Compiler developers (article titles))"
+  },
+  {
+   "name": "Vikram Adve",
+   "aliases": [
+    "Adve"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Vikram Adve (Wikipedia Category:Compiler developers (article titles))"
+  },
+  {
+   "name": "Andy Rubin",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Andy Rubin (Wikipedia Category:Google employees (article titles))"
+  },
+  {
+   "name": "Ben Darnell",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ben Darnell (Wikipedia Category:Google employees (article titles))"
+  },
+  {
+   "name": "Ben Laurie",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ben Laurie (Wikipedia Category:Google employees (article titles))"
+  },
+  {
+   "name": "Brad Fitzpatrick",
+   "aliases": [
+    "bradfitz"
+   ],
+   "judge": "race",
+   "evidence": "Brad Fitzpatrick (Wikipedia Category:Google employees (article titles))"
+  },
+  {
+   "name": "David R. Hanson",
+   "aliases": [
+    "David Hanson"
+   ],
+   "judge": "heisenbug",
+   "evidence": "David Hanson (computer scientist) (Wikipedia Category:Google employees (article titles))"
+  },
+  {
+   "name": "David Korn",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "David Korn (computer scientist) (Wikipedia Category:Google employees (article titles))"
+  },
+  {
+   "name": "Denny Vrandečić",
+   "aliases": [
+    "Denny Vrandecic"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Denny Vrandečić (Wikipedia Category:Google employees (article titles))"
+  },
+  {
+   "name": "François Chollet",
+   "aliases": [
+    "Francois Chollet",
+    "Chollet"
+   ],
+   "judge": "race",
+   "evidence": "François Chollet (Wikipedia Category:Google employees (article titles))"
+  },
+  {
+   "name": "George Hotz",
+   "aliases": [
+    "geohot",
+    "Hotz"
+   ],
+   "judge": "race",
+   "evidence": "George Hotz (Wikipedia Category:Google employees (article titles))"
+  },
+  {
+   "name": "Jarkko Oikarinen",
+   "aliases": [
+    "Oikarinen"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Jarkko Oikarinen (Wikipedia Category:Google employees (article titles))"
+  },
+  {
+   "name": "Jean-Loup Gailly",
+   "aliases": [
+    "Gailly"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Jean-Loup Gailly (Wikipedia Category:Google employees (article titles))"
+  },
+  {
+   "name": "Jeff Dean",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Jeff Dean (Wikipedia Category:Google employees (article titles))"
+  },
+  {
+   "name": "Jeremy Allison",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Jeremy Allison (Wikipedia Category:Google employees (article titles))"
+  },
+  {
+   "name": "Kelsey Hightower",
+   "aliases": [
+    "Hightower"
+   ],
+   "judge": "race",
+   "evidence": "Kelsey Hightower (Wikipedia Category:Google employees (article titles))"
+  },
+  {
+   "name": "Lars Bak",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Lars Bak (computer programmer) (Wikipedia Category:Google employees (article titles))"
+  },
+  {
+   "name": "Michał Zalewski",
+   "aliases": [
+    "Michal Zalewski",
+    "lcamtuf"
+   ],
+   "judge": "race",
+   "evidence": "Michał Zalewski (Wikipedia Category:Google employees (article titles))"
+  },
+  {
+   "name": "Niels Provos",
+   "aliases": [
+    "Provos"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Niels Provos (Wikipedia Category:Google employees (article titles))"
+  },
+  {
+   "name": "Sanjay Ghemawat",
+   "aliases": [
+    "Ghemawat"
+   ],
+   "judge": "race",
+   "evidence": "Sanjay Ghemawat (Wikipedia Category:Google employees (article titles))"
+  },
+  {
+   "name": "Stuart Feldman",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Stuart Feldman (Wikipedia Category:Google employees (article titles))"
+  },
+  {
+   "name": "T. V. Raman",
+   "aliases": [
+    "TV Raman"
+   ],
+   "judge": "heisenbug",
+   "evidence": "T. V. Raman (Wikipedia Category:Google employees (article titles))"
+  },
+  {
+   "name": "Tim Bray",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Tim Bray (Wikipedia Category:Google employees (article titles))"
+  },
+  {
+   "name": "Wietse Venema",
+   "aliases": [
+    "Venema"
+   ],
+   "judge": "race",
+   "evidence": "Wietse Venema (Wikipedia Category:Google employees (article titles))"
+  },
+  {
+   "name": "Julian Assange",
+   "aliases": [
+    "Assange"
+   ],
+   "judge": "leak",
+   "evidence": "Julian Assange – Surfraw, Rubberhose (file system), Strobe port scanner which influenced Nmap (Wikipedia page: List of programmers (list entries))"
+  },
+  {
+   "name": "Adam Back",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Adam Back – Hashcash (Wikipedia page: List of programmers (list entries))"
+  },
+  {
+   "name": "Kent Beck",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Kent Beck – created Extreme programming, cocreated JUnit (Wikipedia page: List of programmers (list entries))"
+  },
+  {
+   "name": "Daniel J. Bernstein",
+   "aliases": [
+    "djb",
+    "Dan Bernstein",
+    "Bernstein"
+   ],
+   "judge": "race",
+   "evidence": "Daniel J. Bernstein – djbdns, qmail (Wikipedia page: List of programmers (list entries))"
+  },
+  {
+   "name": "Joshua Bloch",
+   "aliases": [
+    "Josh Bloch"
+   ],
+   "judge": "leak",
+   "evidence": "Joshua Bloch – core Java language designer, lead the Java collections framework project (Wikipedia page: List of programmers (list entries))"
+  },
+  {
+   "name": "Bert Bos",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Bert Bos – authored Argo web browser, co-authored Cascading Style Sheets (Wikipedia page: List of programmers (list entries))"
+  },
+  {
+   "name": "Bram Cohen",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Bram Cohen – BitTorrent protocol design and implementation (Wikipedia page: List of programmers (list entries))"
+  },
+  {
+   "name": "Mark Crispin",
+   "aliases": [
+    "Crispin"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Mark Crispin – created IMAP, authored UW-IMAP, one of reference implementations of IMAP4 (Wikipedia page: List of programmers (list entries))"
+  },
+  {
+   "name": "Ward Cunningham",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Ward Cunningham – created Wiki concept (Wikipedia page: List of programmers (list entries))"
+  },
+  {
+   "name": "Doug Cutting",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Doug Cutting – Apache Hadoop, Apache Lucene, Apache Nutch (Wikipedia page: List of programmers (list entries))"
+  },
+  {
+   "name": "Wei Dai",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wei Dai – Crypto++ library, b-money, VMAC (Wikipedia page: List of programmers (list entries))"
+  },
+  {
+   "name": "Martin Dougiamas",
+   "aliases": [
+    "Dougiamas"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Martin Dougiamas – creator and lead developed Moodle (Wikipedia page: List of programmers (list entries))"
+  },
+  {
+   "name": "Adam Dunkels",
+   "aliases": [
+    "Dunkels"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Adam Dunkels – authored Contiki operating system, the lwIP and uIP embedded TCP/IP stacks, invented protothreads (Wikipedia page: List of programmers (list entries))"
+  },
+  {
+   "name": "Marc Ewing",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Marc Ewing – created Red Hat Linux (Wikipedia page: List of programmers (list entries))"
+  },
+  {
+   "name": "Dan Farmer",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Dan Farmer – created COPS and Security Administrator Tool for Analyzing Networks (SATAN) Security Scanners (Wikipedia page: List of programmers (list entries))"
+  },
+  {
+   "name": "Hal Finney",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Hal Finney — helped Satoshi Nakamoto debug Bitcoin, reusable proof-of-work, and early developer of Pretty Good Privacy. (Wikipedia page: List of programmers (list entries))"
+  },
+  {
+   "name": "Ian Goldberg",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ian Goldberg – Off-the-record messaging (Wikipedia page: List of programmers (list entries))"
+  },
+  {
+   "name": "Brendan Gregg",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Brendan Gregg – eBPF, DTrace toolkit (Wikipedia page: List of programmers (list entries))"
+  },
+  {
+   "name": "Neil J. Gunther",
+   "aliases": [
+    "Neil Gunther"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Neil J. Gunther – authored Pretty Damn Quick (PDQ) performance modeling program (Wikipedia page: List of programmers (list entries))"
+  },
+  {
+   "name": "Andi Gutmans",
+   "aliases": [
+    "Gutmans"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Andi Gutmans – cocreated PHP programming language (Wikipedia page: List of programmers (list entries))"
+  },
+  {
+   "name": "Joe Hewitt",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Joe Hewitt — Firebug and DOM Inspector (Wikipedia page: List of programmers (list entries))"
+  },
+  {
+   "name": "Dan Ingalls",
+   "aliases": [
+    "Ingalls"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Dan Ingalls – cocreated Smalltalk and Bitblt (Wikipedia page: List of programmers (list entries))"
+  },
+  {
+   "name": "Rod Johnson",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Rod Johnson – created Spring Framework, founded SpringSource (Wikipedia page: List of programmers (list entries))"
+  },
+  {
+   "name": "Bill Joy",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Bill Joy – BSD, csh, vi, cofounded Sun Microsystems (Wikipedia page: List of programmers (list entries))"
+  },
+  {
+   "name": "Laxmikant Kale",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Laxmikant Kale – Charm++ (Wikipedia page: List of programmers (list entries))"
+  },
+  {
+   "name": "Andrej Karpathy",
+   "aliases": [
+    "Karpathy"
+   ],
+   "judge": "npe",
+   "evidence": "Andrej Karpathy - co-founded OpenAI, director of artificial intelligence at Tesla, coined the term \"vibe coding\" (Wikipedia page: List of programmers (list entries))"
+  },
+  {
+   "name": "Leslie Lamport",
+   "aliases": [
+    "Lamport"
+   ],
+   "judge": "leak",
+   "evidence": "Leslie Lamport – LaTeX (Wikipedia page: List of programmers (list entries))"
+  },
+  {
+   "name": "Michael Lesk",
+   "aliases": [
+    "Lesk"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Michael Lesk – Lex (Wikipedia page: List of programmers (list entries))"
+  },
+  {
+   "name": "Simon Marlow",
+   "aliases": [
+    "Marlow"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Simon Marlow – Haskell developer, book author; co-developer: Glasgow Haskell Compiler, Haxl remote data access library (Wikipedia page: List of programmers (list entries))"
+  },
+  {
+   "name": "Peter Mattis",
+   "aliases": [
+    "Mattis"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Peter Mattis – GTK, GIMP (Wikipedia page: List of programmers (list entries))"
+  },
+  {
+   "name": "Craig McClanahan",
+   "aliases": [
+    "McClanahan"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Craig McClanahan – original author Jakarta Struts, architect of Tomcat Catalina servlet container (Wikipedia page: List of programmers (list entries))"
+  },
+  {
+   "name": "Douglas McIlroy",
+   "aliases": [
+    "Doug McIlroy",
+    "McIlroy"
+   ],
+   "judge": "race",
+   "evidence": "Douglas McIlroy – macros, pipes and filters, concept of software componentry, Unix tools (spell, diff, sort, join, graph, speak, tr, etc.) (Wikipedia page: List of programmers (list entries))"
+  },
+  {
+   "name": "Mike Muuss",
+   "aliases": [
+    "Muuss"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Mike Muuss – authored ping, network tool to detect hosts (Wikipedia page: List of programmers (list entries))"
+  },
+  {
+   "name": "Graham Nelson",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Graham Nelson – created Inform authoring system for interactive fiction (Wikipedia page: List of programmers (list entries))"
+  },
+  {
+   "name": "Peter O'Hearn",
+   "aliases": [
+    "O'Hearn"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Peter O'Hearn – separation logic, bunched logic, Infer Static Analyzer (Wikipedia page: List of programmers (list entries))"
+  },
+  {
+   "name": "Bruce Perens",
+   "aliases": [
+    "Perens"
+   ],
+   "judge": "race",
+   "evidence": "Bruce Perens – co-found of the Open Source Initiative and original author of BusyBox (Wikipedia page: List of programmers (list entries))"
+  },
+  {
+   "name": "Tom Preston-Werner",
+   "aliases": [
+    "Preston-Werner",
+    "mojombo"
+   ],
+   "judge": "race",
+   "evidence": "Tom Preston-Werner – cofounded GitHub (Wikipedia page: List of programmers (list entries))"
+  },
+  {
+   "name": "John Romero",
+   "aliases": [
+    "Romero"
+   ],
+   "judge": "leak",
+   "evidence": "John Romero – first-person shooters Doom, Quake (Wikipedia page: List of programmers (list entries))"
+  },
+  {
+   "name": "Grant Sanderson",
+   "aliases": [
+    "3Blue1Brown"
+   ],
+   "judge": "race",
+   "evidence": "Grant Sanderson – Manim a Python mathematical library for mathematical visualizations for his 3Blue1Brown YouTube channel (Wikipedia page: List of programmers (list entries))"
+  },
+  {
+   "name": "Bill Schelter",
+   "aliases": [
+    "Schelter"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Bill Schelter – GNU Maxima, GNU Common Lisp (Wikipedia page: List of programmers (list entries))"
+  },
+  {
+   "name": "Randal L. Schwartz",
+   "aliases": [
+    "Randal Schwartz",
+    "merlyn"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Randal L. Schwartz – Just another Perl hacker (Wikipedia page: List of programmers (list entries))"
+  },
+  {
+   "name": "Zed Shaw",
+   "aliases": [
+    "Zed A. Shaw"
+   ],
+   "judge": "race",
+   "evidence": "Zed Shaw – wrote the Mongrel Web Server, for Ruby web applications (Wikipedia page: List of programmers (list entries))"
+  },
+  {
+   "name": "Jacek Sieka",
+   "aliases": [
+    "Sieka",
+    "arnetheduck"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Jacek Sieka – developed DC++ an open-source, peer-to-peer file-sharing client (Wikipedia page: List of programmers (list entries))"
+  },
+  {
+   "name": "Quentin Stafford-Fraser",
+   "aliases": [
+    "Stafford-Fraser"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Quentin Stafford-Fraser – authored original VNC viewer, first Windows VNC server, client program for the first webcam (Wikipedia page: List of programmers (list entries))"
+  },
+  {
+   "name": "Michael Stonebraker",
+   "aliases": [
+    "Stonebraker"
+   ],
+   "judge": "race",
+   "evidence": "Michael Stonebraker – Ingres, Postgres, Vertica, Streambase, Illustra, VoltDB, SciDB (Wikipedia page: List of programmers (list entries))"
+  },
+  {
+   "name": "Ludvig Strigeus",
+   "aliases": [
+    "Strigeus"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Ludvig Strigeus – created μTorrent, OpenTTD, ScummVM and the technology behind Spotify (Wikipedia page: List of programmers (list entries))"
+  },
+  {
+   "name": "Zeev Suraski",
+   "aliases": [
+    "Suraski"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Zeev Suraski – cocreated PHP language (Wikipedia page: List of programmers (list entries))"
+  },
+  {
+   "name": "Aaron Swartz",
+   "aliases": [
+    "Swartz"
+   ],
+   "judge": "leak",
+   "evidence": "Aaron Swartz – software developer, writer, Internet activist (Wikipedia page: List of programmers (list entries))"
+  },
+  {
+   "name": "Amir Taaki",
+   "aliases": [
+    "Taaki"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Amir Taaki – leading developer of Bitcoin project (Wikipedia page: List of programmers (list entries))"
+  },
+  {
+   "name": "Chris Wanstrath",
+   "aliases": [
+    "Wanstrath",
+    "defunkt"
+   ],
+   "judge": "race",
+   "evidence": "Chris Wanstrath – cofounded GitHub, created the Atom (text editor) and the Mustache template system (Wikipedia page: List of programmers (list entries))"
+  },
+  {
+   "name": "Pei-Yuan Wei",
+   "aliases": [
+    "Pei Wei"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Pei-Yuan Wei – authored ViolaWWW, one of earliest graphical browsers (Wikipedia page: List of programmers (list entries))"
+  },
+  {
+   "name": "Jim Weirich",
+   "aliases": [
+    "Weirich"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Jim Weirich – created Rake, Builder, and RubyGems for Ruby; popular teacher and conference speaker (Wikipedia page: List of programmers (list entries))"
+  },
+  {
+   "name": "Simon Willison",
+   "aliases": [
+    "Willison"
+   ],
+   "judge": "race",
+   "evidence": "Simon Willison — Django (web framework) (Wikipedia page: List of programmers (list entries))"
+  },
+  {
+   "name": "Zooko Wilcox-O'Hearn",
+   "aliases": [
+    "Zooko"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Zooko Wilcox-O'Hearn – Zcash (Wikipedia page: List of programmers (list entries))"
+  },
+  {
+   "name": "Dave Winer",
+   "aliases": [
+    "Winer"
+   ],
+   "judge": "race",
+   "evidence": "Dave Winer – developed XML-RPC, Frontier scripting language (Wikipedia page: List of programmers (list entries))"
+  },
+  {
+   "name": "Matei Zaharia",
+   "aliases": [
+    "Zaharia"
+   ],
+   "judge": "race",
+   "evidence": "Matei Zaharia – created Apache Spark (Wikipedia page: List of programmers (list entries))"
+  },
+  {
+   "name": "Phil Zimmermann",
+   "aliases": [
+    "Philip Zimmermann"
+   ],
+   "judge": "race",
+   "evidence": "Phil Zimmermann – created encryption software PGP, the ZRTP protocol, and Zfone (Wikipedia page: List of programmers (list entries))"
+  }
+ ],
+ "womm_candidates": [
+  "Fabrice Bellard",
+  "Terry A. Davis",
+  "Hans Reiser"
+ ],
+ "bitflip_candidates": [
+  "why the lucky stiff",
+  "Mike Muuss",
+  "Jean-Loup Gailly"
+ ]
+}

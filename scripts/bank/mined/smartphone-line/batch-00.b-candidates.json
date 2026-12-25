@@ -1,0 +1,836 @@
+{
+ "smartphone-line": [
+  {
+   "name": "iPhone",
+   "aliases": [
+    "Apple iPhone"
+   ],
+   "judge": "off-by-one",
+   "evidence": "IPhone (1st generation) (Wikipedia Category:Discontinued smartphones (article titles))"
+  },
+  {
+   "name": "Galaxy",
+   "aliases": [
+    "Samsung Galaxy",
+    "Galaxy S",
+    "Galaxy Note",
+    "Galaxy A",
+    "Galaxy Z",
+    "Galaxy Z Flip",
+    "Galaxy Z Fold",
+    "Galaxy Fold",
+    "Galaxy M",
+    "Galaxy J",
+    "Galaxy Xcover"
+   ],
+   "judge": "off-by-one",
+   "evidence": "2017 edition of the Samsung Galaxy A series (Wikipedia Category:Discontinued smartphones (article titles))"
+  },
+  {
+   "name": "Pixel",
+   "aliases": [
+    "Google Pixel",
+    "Pixel a-series"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Pixel (1st generation) (Wikipedia Category:Discontinued smartphones (article titles))"
+  },
+  {
+   "name": "BlackBerry",
+   "aliases": [
+    "BlackBerry Bold",
+    "BlackBerry Curve"
+   ],
+   "judge": "npe",
+   "evidence": "BlackBerry Bold 9700 (Wikipedia Category:Discontinued smartphones (article titles))"
+  },
+  {
+   "name": "Xperia",
+   "aliases": [
+    "Sony Xperia",
+    "Sony Ericsson Xperia"
+   ],
+   "judge": "npe",
+   "evidence": "Au Xperia Z4 SOV31 (Wikipedia Category:Discontinued smartphones (article titles))"
+  },
+  {
+   "name": "Lumia",
+   "aliases": [
+    "Nokia Lumia",
+    "Microsoft Lumia"
+   ],
+   "judge": "npe",
+   "evidence": "Microsoft Lumia 430 (Wikipedia Category:Discontinued smartphones (article titles))"
+  },
+  {
+   "name": "Redmi",
+   "aliases": [
+    "Xiaomi Redmi",
+    "Redmi Note",
+    "Redmi K"
+   ],
+   "judge": "npe",
+   "evidence": "Redmi (phone) (Wikipedia Category:Discontinued smartphones (article titles))"
+  },
+  {
+   "name": "OnePlus",
+   "aliases": [
+    "OnePlus Nord"
+   ],
+   "judge": "npe",
+   "evidence": "OnePlus 2 (Wikipedia Category:Discontinued smartphones (article titles))"
+  },
+  {
+   "name": "Nexus",
+   "aliases": [
+    "Google Nexus",
+    "Galaxy Nexus"
+   ],
+   "judge": "npe",
+   "evidence": "Galaxy Nexus (Wikipedia Category:Discontinued smartphones (article titles))"
+  },
+  {
+   "name": "Moto",
+   "aliases": [
+    "Motorola Moto",
+    "Moto G",
+    "Moto E",
+    "Moto X",
+    "Moto Z"
+   ],
+   "judge": "npe",
+   "evidence": "Moto C (Wikipedia Category:Discontinued smartphones (article titles))"
+  },
+  {
+   "name": "Droid",
+   "aliases": [
+    "Motorola Droid",
+    "Verizon Droid"
+   ],
+   "judge": "leak",
+   "evidence": "Droid 2 (Wikipedia Category:Discontinued smartphones (article titles))"
+  },
+  {
+   "name": "Razr",
+   "aliases": [
+    "Motorola Razr"
+   ],
+   "judge": "npe",
+   "evidence": "Droid Razr (Wikipedia Category:Discontinued smartphones (article titles))"
+  },
+  {
+   "name": "Poco",
+   "aliases": [
+    "Pocophone",
+    "Xiaomi Poco"
+   ],
+   "judge": "leak",
+   "evidence": "POCO M4 Pro 5G (Wikipedia Category:Discontinued smartphones (article titles))"
+  },
+  {
+   "name": "Nothing Phone",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Nothing Phone 1 (Wikipedia Category:Discontinued smartphones (article titles))"
+  },
+  {
+   "name": "ROG Phone",
+   "aliases": [
+    "Asus ROG Phone"
+   ],
+   "judge": "leak",
+   "evidence": "ROG Phone 7 (Wikipedia Category:Discontinued smartphones (article titles))"
+  },
+  {
+   "name": "ZenFone",
+   "aliases": [
+    "Asus ZenFone"
+   ],
+   "judge": "leak",
+   "evidence": "Asus ZenFone 4 (Wikipedia Category:Discontinued smartphones (article titles))"
+  },
+  {
+   "name": "Huawei P",
+   "aliases": [
+    "Huawei P series",
+    "Huawei P Smart",
+    "P Smart"
+   ],
+   "judge": "leak",
+   "evidence": "Huawei P Smart 2019 (Wikipedia Category:Discontinued smartphones (article titles))"
+  },
+  {
+   "name": "Huawei Mate",
+   "aliases": [
+    "Mate series",
+    "Ascend Mate"
+   ],
+   "judge": "leak",
+   "evidence": "Huawei Ascend Mate (Wikipedia Category:Discontinued smartphones (article titles))"
+  },
+  {
+   "name": "Huawei Nova",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Huawei Nova (Wikipedia Category:Discontinued smartphones (article titles))"
+  },
+  {
+   "name": "Huawei Y",
+   "aliases": [
+    "Huawei Y series"
+   ],
+   "judge": "race",
+   "evidence": "Huawei Y Max (Wikipedia Category:Discontinued smartphones (article titles))"
+  },
+  {
+   "name": "Ascend",
+   "aliases": [
+    "Huawei Ascend"
+   ],
+   "judge": "race",
+   "evidence": "Huawei Ascend D Quad (Wikipedia Category:Discontinued smartphones (article titles))"
+  },
+  {
+   "name": "IDEOS",
+   "aliases": [
+    "Huawei IDEOS"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Huawei IDEOS (Wikipedia Category:Discontinued smartphones (article titles))"
+  },
+  {
+   "name": "Honor",
+   "aliases": [
+    "Huawei Honor",
+    "Honor Play"
+   ],
+   "judge": "leak",
+   "evidence": "Honor 10 (Wikipedia Category:Discontinued smartphones (article titles))"
+  },
+  {
+   "name": "Realme",
+   "aliases": [
+    "Realme GT",
+    "Realme Narzo"
+   ],
+   "judge": "leak",
+   "evidence": "Realme 3 (Wikipedia Category:Discontinued smartphones (article titles))"
+  },
+  {
+   "name": "iQOO",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "IQOO 3 (Wikipedia Category:Discontinued smartphones (article titles))"
+  },
+  {
+   "name": "Black Shark",
+   "aliases": [
+    "Xiaomi Black Shark"
+   ],
+   "judge": "race",
+   "evidence": "Black Shark 3 (Wikipedia Category:Discontinued smartphones (article titles))"
+  },
+  {
+   "name": "Xiaomi Mi",
+   "aliases": [
+    "Mi series",
+    "Mi Note",
+    "Mi Max"
+   ],
+   "judge": "leak",
+   "evidence": "Xiaomi Mi 1 (Wikipedia Category:Discontinued smartphones (article titles))"
+  },
+  {
+   "name": "Xiaomi Mix",
+   "aliases": [
+    "Mi MIX"
+   ],
+   "judge": "race",
+   "evidence": "Xiaomi MIX 4 (Wikipedia Category:Discontinued smartphones (article titles))"
+  },
+  {
+   "name": "Xiaomi Civi",
+   "aliases": [
+    "Civi"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Xiaomi Civi (Wikipedia Category:Discontinued smartphones (article titles))"
+  },
+  {
+   "name": "HTC One",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "HTC One (E8) (Wikipedia Category:Discontinued smartphones (article titles))"
+  },
+  {
+   "name": "HTC Desire",
+   "aliases": [
+    "Desire series"
+   ],
+   "judge": "leak",
+   "evidence": "HTC Desire (Wikipedia Category:Discontinued smartphones (article titles))"
+  },
+  {
+   "name": "HTC Evo",
+   "aliases": [
+    "Evo 4G"
+   ],
+   "judge": "race",
+   "evidence": "HTC Evo 3D (Wikipedia Category:Discontinued smartphones (article titles))"
+  },
+  {
+   "name": "HTC Wildfire",
+   "aliases": [
+    "Wildfire"
+   ],
+   "judge": "race",
+   "evidence": "HTC Wildfire (Wikipedia Category:Discontinued smartphones (article titles))"
+  },
+  {
+   "name": "HTC Butterfly",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "HTC Butterfly (Wikipedia Category:Discontinued smartphones (article titles))"
+  },
+  {
+   "name": "HTC Sensation",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "HTC Sensation (Wikipedia Category:Discontinued smartphones (article titles))"
+  },
+  {
+   "name": "HTC U",
+   "aliases": [
+    "HTC U series"
+   ],
+   "judge": "race",
+   "evidence": "HTC U Play (Wikipedia Category:Discontinued smartphones (article titles))"
+  },
+  {
+   "name": "LG Optimus",
+   "aliases": [
+    "Optimus"
+   ],
+   "judge": "leak",
+   "evidence": "LG Optimus (original) (Wikipedia Category:Discontinued smartphones (article titles))"
+  },
+  {
+   "name": "LG G",
+   "aliases": [
+    "LG G series",
+    "LG G Flex"
+   ],
+   "judge": "leak",
+   "evidence": "LG G Flex (Wikipedia Category:Discontinued smartphones (article titles))"
+  },
+  {
+   "name": "LG V",
+   "aliases": [
+    "LG V series"
+   ],
+   "judge": "race",
+   "evidence": "unverified: no line names it; the filter cites LG V10 (Wikipedia Category:Discontinued smartphones (article titles))"
+  },
+  {
+   "name": "LG K",
+   "aliases": [
+    "LG K series"
+   ],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites LG K10 (Wikipedia Category:Discontinued smartphones (article titles))"
+  },
+  {
+   "name": "LG Stylo",
+   "aliases": [
+    "Stylo"
+   ],
+   "judge": "heisenbug",
+   "evidence": "LG Stylo 5 (Wikipedia Category:Discontinued smartphones (article titles))"
+  },
+  {
+   "name": "isai",
+   "aliases": [
+    "LG isai"
+   ],
+   "judge": "heisenbug",
+   "evidence": "LG isai Beat (Wikipedia Category:Discontinued smartphones (article titles))"
+  },
+  {
+   "name": "Nokia Nseries",
+   "aliases": [
+    "Nokia N series",
+    "Nseries"
+   ],
+   "judge": "leak",
+   "evidence": "unverified: no line names it; the filter cites Nokia N8 (Wikipedia Category:Discontinued smartphones (article titles))"
+  },
+  {
+   "name": "Nokia X",
+   "aliases": [
+    "Nokia X family",
+    "Nokia XL"
+   ],
+   "judge": "race",
+   "evidence": "Nokia X (Wikipedia Category:Discontinued smartphones (article titles))"
+  },
+  {
+   "name": "Nokia C series",
+   "aliases": [
+    "Nokia C"
+   ],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites Nokia C1 (Wikipedia Category:Discontinued smartphones (article titles))"
+  },
+  {
+   "name": "Nokia G series",
+   "aliases": [
+    "Nokia G"
+   ],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites Nokia G10 (Wikipedia Category:Discontinued smartphones (article titles))"
+  },
+  {
+   "name": "Sony Ericsson P series",
+   "aliases": [
+    "Sony Ericsson P"
+   ],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites Sony Ericsson P900 (Wikipedia Category:Discontinued smartphones (article titles))"
+  },
+  {
+   "name": "Sidekick",
+   "aliases": [
+    "T-Mobile Sidekick",
+    "Danger Hiptop",
+    "Hiptop"
+   ],
+   "judge": "race",
+   "evidence": "T-Mobile Sidekick (Wikipedia Category:Discontinued smartphones (article titles))"
+  },
+  {
+   "name": "Motorola Edge",
+   "aliases": [
+    "Moto Edge"
+   ],
+   "judge": "race",
+   "evidence": "Motorola Edge (2020) (Wikipedia Category:Discontinued smartphones (article titles))"
+  },
+  {
+   "name": "Motorola One",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Motorola One (Wikipedia Category:Discontinued smartphones (article titles))"
+  },
+  {
+   "name": "Motorola Q",
+   "aliases": [
+    "Moto Q"
+   ],
+   "judge": "race",
+   "evidence": "Motorola Q (Wikipedia Category:Discontinued smartphones (article titles))"
+  },
+  {
+   "name": "Atrix",
+   "aliases": [
+    "Motorola Atrix"
+   ],
+   "judge": "race",
+   "evidence": "Motorola Atrix 2 (Wikipedia Category:Discontinued smartphones (article titles))"
+  },
+  {
+   "name": "Defy",
+   "aliases": [
+    "Motorola Defy"
+   ],
+   "judge": "race",
+   "evidence": "Motorola Defy (Wikipedia Category:Discontinued smartphones (article titles))"
+  },
+  {
+   "name": "Milestone",
+   "aliases": [
+    "Motorola Milestone"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Motorola Milestone XT720 (Wikipedia Category:Discontinued smartphones (article titles))"
+  },
+  {
+   "name": "Photon",
+   "aliases": [
+    "Motorola Photon"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Motorola Photon (Wikipedia Category:Discontinued smartphones (article titles))"
+  },
+  {
+   "name": "Samsung Omnia",
+   "aliases": [
+    "Omnia"
+   ],
+   "judge": "race",
+   "evidence": "Samsung Omnia 7 (Wikipedia Category:Discontinued smartphones (article titles))"
+  },
+  {
+   "name": "Samsung Wave",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Samsung Wave 3 S8600 (Wikipedia Category:Discontinued smartphones (article titles))"
+  },
+  {
+   "name": "Samsung ATIV",
+   "aliases": [
+    "ATIV"
+   ],
+   "judge": "race",
+   "evidence": "Samsung ATIV SE (Wikipedia Category:Discontinued smartphones (article titles))"
+  },
+  {
+   "name": "BlackJack",
+   "aliases": [
+    "Samsung BlackJack"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Samsung BlackJack II (Wikipedia Category:Discontinued smartphones (article titles))"
+  },
+  {
+   "name": "Samsung Focus",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Samsung Focus (Wikipedia Category:Discontinued smartphones (article titles))"
+  },
+  {
+   "name": "Samsung Z",
+   "aliases": [
+    "Samsung Z series"
+   ],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites Samsung Z1 (Wikipedia Category:Discontinued smartphones (article titles))"
+  },
+  {
+   "name": "Aquos Phone",
+   "aliases": [
+    "Aquos",
+    "Sharp Aquos",
+    "Sharp Aquos Phone"
+   ],
+   "judge": "race",
+   "evidence": "Aquos K SHF32 (Wikipedia Category:Discontinued smartphones (article titles))"
+  },
+  {
+   "name": "Arrows",
+   "aliases": [
+    "Fujitsu Arrows"
+   ],
+   "judge": "race",
+   "evidence": "Fujitsu ARROWS A 101F (Wikipedia Category:Discontinued smartphones (article titles))"
+  },
+  {
+   "name": "Regza Phone",
+   "aliases": [
+    "Fujitsu Regza Phone"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Fujitsu Regza Phone IS04 (Wikipedia Category:Discontinued smartphones (article titles))"
+  },
+  {
+   "name": "DIGNO",
+   "aliases": [
+    "Kyocera DIGNO"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Kyocera DIGNO T (Wikipedia Category:Discontinued smartphones (article titles))"
+  },
+  {
+   "name": "Urbano",
+   "aliases": [
+    "Kyocera Urbano"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Kyocera Urbano Progresso (Wikipedia Category:Discontinued smartphones (article titles))"
+  },
+  {
+   "name": "Infobar",
+   "aliases": [
+    "au Infobar"
+   ],
+   "judge": "heisenbug",
+   "evidence": "HTC Infobar A02 (Wikipedia Category:Discontinued smartphones (article titles))"
+  },
+  {
+   "name": "MEDIAS",
+   "aliases": [
+    "NEC MEDIAS"
+   ],
+   "judge": "heisenbug",
+   "evidence": "NEC Casio MEDIAS LTE N-04D (Wikipedia Category:Discontinued smartphones (article titles))"
+  },
+  {
+   "name": "Eluga",
+   "aliases": [
+    "Panasonic Eluga"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Panasonic ELUGA power (Wikipedia Category:Discontinued smartphones (article titles))"
+  },
+  {
+   "name": "Liquid",
+   "aliases": [
+    "Acer Liquid"
+   ],
+   "judge": "race",
+   "evidence": "Acer Liquid E1 (Wikipedia Category:Discontinued smartphones (article titles))"
+  },
+  {
+   "name": "Alcatel One Touch",
+   "aliases": [
+    "OneTouch",
+    "Alcatel OneTouch"
+   ],
+   "judge": "race",
+   "evidence": "Alcatel One Touch 808 (Wikipedia Category:Discontinued smartphones (article titles))"
+  },
+  {
+   "name": "PadFone",
+   "aliases": [
+    "Asus PadFone"
+   ],
+   "judge": "race",
+   "evidence": "Asus PadFone (Wikipedia Category:Discontinued smartphones (article titles))"
+  },
+  {
+   "name": "Aquaris",
+   "aliases": [
+    "BQ Aquaris"
+   ],
+   "judge": "heisenbug",
+   "evidence": "BQ Aquaris E4.5 (Wikipedia Category:Discontinued smartphones (article titles))"
+  },
+  {
+   "name": "Cat phone",
+   "aliases": [
+    "Cat S series",
+    "Caterpillar phone"
+   ],
+   "judge": "race",
+   "evidence": "unverified: no line names it; the filter cites Cat S50 (Wikipedia Category:Discontinued smartphones (article titles))"
+  },
+  {
+   "name": "Dell Streak",
+   "aliases": [
+    "Streak"
+   ],
+   "judge": "race",
+   "evidence": "Dell Streak (Wikipedia Category:Discontinued smartphones (article titles))"
+  },
+  {
+   "name": "Dell Venue",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Dell Venue Pro (Wikipedia Category:Discontinued smartphones (article titles))"
+  },
+  {
+   "name": "Razer Phone",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Razer Phone (Wikipedia Category:Discontinued smartphones (article titles))"
+  },
+  {
+   "name": "Openmoko",
+   "aliases": [
+    "Neo FreeRunner"
+   ],
+   "judge": "race",
+   "evidence": "Openmoko (Wikipedia Category:Discontinued smartphones (article titles))"
+  },
+  {
+   "name": "Infinix Hot",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Infinix Hot 9 Pro (Wikipedia Category:Discontinued smartphones (article titles))"
+  },
+  {
+   "name": "Infinix Note",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Infinix Note 3 (Wikipedia Category:Discontinued smartphones (article titles))"
+  },
+  {
+   "name": "IdeaPhone",
+   "aliases": [
+    "Lenovo IdeaPhone"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Lenovo IdeaPhone A820 (Wikipedia Category:Discontinued smartphones (article titles))"
+  },
+  {
+   "name": "Lenovo Vibe",
+   "aliases": [
+    "Vibe series"
+   ],
+   "judge": "race",
+   "evidence": "Lenovo Vibe K4 Note (Wikipedia Category:Discontinued smartphones (article titles))"
+  },
+  {
+   "name": "Phab",
+   "aliases": [
+    "Lenovo Phab"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Lenovo Phab 2 Pro (Wikipedia Category:Discontinued smartphones (article titles))"
+  },
+  {
+   "name": "Meizu M",
+   "aliases": [
+    "Meizu M series",
+    "Meizu M Note"
+   ],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites Meizu M1 Note (Wikipedia Category:Discontinued smartphones (article titles))"
+  },
+  {
+   "name": "Meizu MX",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Meizu MX (Wikipedia Category:Discontinued smartphones (article titles))"
+  },
+  {
+   "name": "Meizu Pro",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Meizu PRO 5 (Wikipedia Category:Discontinued smartphones (article titles))"
+  },
+  {
+   "name": "Micromax Canvas",
+   "aliases": [
+    "Canvas series"
+   ],
+   "judge": "race",
+   "evidence": "Micromax Canvas 2 A110 (Wikipedia Category:Discontinued smartphones (article titles))"
+  },
+  {
+   "name": "MyPhone Rio",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MyPhone Rio Craze (Wikipedia Category:Discontinued smartphones (article titles))"
+  },
+  {
+   "name": "Nubia",
+   "aliases": [
+    "ZTE Nubia"
+   ],
+   "judge": "race",
+   "evidence": "Nubia X (Wikipedia Category:Discontinued smartphones (article titles))"
+  },
+  {
+   "name": "Oppo A",
+   "aliases": [
+    "Oppo A series"
+   ],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites Oppo A17 (Wikipedia Category:Discontinued smartphones (article titles))"
+  },
+  {
+   "name": "Oppo F",
+   "aliases": [
+    "Oppo F series"
+   ],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites Oppo F1 (Wikipedia Category:Discontinued smartphones (article titles))"
+  },
+  {
+   "name": "Oppo R",
+   "aliases": [
+    "Oppo R series"
+   ],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites Oppo R11 (Wikipedia Category:Discontinued smartphones (article titles))"
+  },
+  {
+   "name": "Oppo Find",
+   "aliases": [
+    "Find X"
+   ],
+   "judge": "race",
+   "evidence": "Oppo Find X (Wikipedia Category:Discontinued smartphones (article titles))"
+  },
+  {
+   "name": "Oppo Reno",
+   "aliases": [
+    "Reno"
+   ],
+   "judge": "race",
+   "evidence": "Oppo Reno (Wikipedia Category:Discontinued smartphones (article titles))"
+  },
+  {
+   "name": "Oppo Neo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Oppo Neo (Wikipedia Category:Discontinued smartphones (article titles))"
+  },
+  {
+   "name": "Oppo Joy",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Oppo Joy (Wikipedia Category:Discontinued smartphones (article titles))"
+  },
+  {
+   "name": "Vivo NEX",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Vivo NEX (Wikipedia Category:Discontinued smartphones (article titles))"
+  },
+  {
+   "name": "Vivo V",
+   "aliases": [
+    "Vivo V series"
+   ],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites Vivo V1 (Wikipedia Category:Discontinued smartphones (article titles))"
+  },
+  {
+   "name": "Vivo X",
+   "aliases": [
+    "Vivo X series"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Vivo X Note (Wikipedia Category:Discontinued smartphones (article titles))"
+  },
+  {
+   "name": "Vivo Y",
+   "aliases": [
+    "Vivo Y series"
+   ],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites Vivo Y15 (Wikipedia Category:Discontinued smartphones (article titles))"
+  },
+  {
+   "name": "Starmobile Diamond",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Starmobile Diamond (Wikipedia Category:Discontinued smartphones (article titles))"
+  },
+  {
+   "name": "ZTE Axon",
+   "aliases": [
+    "Axon"
+   ],
+   "judge": "race",
+   "evidence": "ZTE Axon 7 (Wikipedia Category:Discontinued smartphones (article titles))"
+  },
+  {
+   "name": "ZTE Blade",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ZTE Blade II (Wikipedia Category:Discontinued smartphones (article titles))"
+  }
+ ],
+ "womm_candidates": [
+  "BlackBerry",
+  "Nexus",
+  "Lumia"
+ ],
+ "bitflip_candidates": [
+  "Openmoko",
+  "Sidekick",
+  "PadFone"
+ ]
+}

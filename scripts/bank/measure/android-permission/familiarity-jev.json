@@ -1,0 +1,3130 @@
+{
+ "BODY_SENSORS": {
+  "score": 1.53,
+  "confidence": 0.69
+ },
+ "CHANGE_NETWORK_STATE": {
+  "score": 2.22,
+  "confidence": 0.66
+ },
+ "CHANGE_WIFI_STATE": {
+  "score": 1.83,
+  "confidence": 0.68
+ },
+ "FOREGROUND_SERVICE": {
+  "score": 2.31,
+  "confidence": 0.62
+ },
+ "GET_ACCOUNTS": {
+  "score": 2.87,
+  "confidence": 0.47
+ },
+ "INSTALL_PACKAGES": {
+  "score": 2.11,
+  "confidence": 0.62
+ },
+ "MANAGE_EXTERNAL_STORAGE": {
+  "score": 1.85,
+  "confidence": 0.54
+ },
+ "MODIFY_AUDIO_SETTINGS": {
+  "score": 1.56,
+  "confidence": 0.68
+ },
+ "READ_CALL_LOG": {
+  "score": 2.68,
+  "confidence": 0.48
+ },
+ "READ_MEDIA_AUDIO": {
+  "score": 1.84,
+  "confidence": 0.54
+ },
+ "READ_MEDIA_IMAGES": {
+  "score": 2.48,
+  "confidence": 0.52
+ },
+ "READ_MEDIA_VIDEO": {
+  "score": 2.08,
+  "confidence": 0.6
+ },
+ "RECEIVE_BOOT_COMPLETED": {
+  "score": 2.2,
+  "confidence": 0.64
+ },
+ "REQUEST_INSTALL_PACKAGES": {
+  "score": 2.0,
+  "confidence": 0.64
+ },
+ "SET_WALLPAPER": {
+  "score": 1.1,
+  "confidence": 0.78
+ },
+ "SYSTEM_ALERT_WINDOW": {
+  "score": 2.27,
+  "confidence": 0.6
+ },
+ "USE_BIOMETRIC": {
+  "score": 1.66,
+  "confidence": 0.58
+ },
+ "USE_FINGERPRINT": {
+  "score": 1.78,
+  "confidence": 0.53
+ },
+ "VIBRATE": {
+  "score": 3.48,
+  "confidence": 0.21
+ },
+ "WAKE_LOCK": {
+  "score": 2.53,
+  "confidence": 0.56
+ },
+ "WRITE_CALENDAR": {
+  "score": 2.37,
+  "confidence": 0.6
+ },
+ "WRITE_SETTINGS": {
+  "score": 1.93,
+  "confidence": 0.66
+ },
+ "BACKUP": {
+  "score": 1.46,
+  "confidence": 0.56
+ },
+ "ACCESS_LOCATION_EXTRA_COMMANDS": {
+  "score": 0.63,
+  "confidence": 0.69
+ },
+ "ACCESS_MEDIA_LOCATION": {
+  "score": 1.72,
+  "confidence": 0.51
+ },
+ "ACCESS_NOTIFICATION_POLICY": {
+  "score": 1.45,
+  "confidence": 0.68
+ },
+ "ADD_VOICEMAIL": {
+  "score": 1.34,
+  "confidence": 0.72
+ },
+ "ANSWER_PHONE_CALLS": {
+  "score": 2.07,
+  "confidence": 0.61
+ },
+ "BATTERY_STATS": {
+  "score": 1.73,
+  "confidence": 0.58
+ },
+ "BIND_ACCESSIBILITY_SERVICE": {
+  "score": 1.14,
+  "confidence": 0.74
+ },
+ "BIND_APPWIDGET": {
+  "score": 1.01,
+  "confidence": 0.76
+ },
+ "BIND_AUTOFILL_SERVICE": {
+  "score": 0.79,
+  "confidence": 0.77
+ },
+ "BIND_DEVICE_ADMIN": {
+  "score": 1.28,
+  "confidence": 0.73
+ },
+ "BIND_INPUT_METHOD": {
+  "score": 0.76,
+  "confidence": 0.76
+ },
+ "BIND_NFC_SERVICE": {
+  "score": 0.86,
+  "confidence": 0.8
+ },
+ "BIND_NOTIFICATION_LISTENER_SERVICE": {
+  "score": 0.97,
+  "confidence": 0.76
+ },
+ "BIND_QUICK_SETTINGS_TILE": {
+  "score": 0.62,
+  "confidence": 0.7
+ },
+ "BIND_REMOTEVIEWS": {
+  "score": 0.47,
+  "confidence": 0.78
+ },
+ "BIND_VPN_SERVICE": {
+  "score": 0.93,
+  "confidence": 0.72
+ },
+ "BIND_WALLPAPER": {
+  "score": 0.61,
+  "confidence": 0.68
+ },
+ "BLUETOOTH_ADVERTISE": {
+  "score": 1.7,
+  "confidence": 0.61
+ },
+ "BODY_SENSORS_BACKGROUND": {
+  "score": 0.86,
+  "confidence": 0.73
+ },
+ "CAPTURE_AUDIO_OUTPUT": {
+  "score": 0.56,
+  "confidence": 0.74
+ },
+ "CHANGE_CONFIGURATION": {
+  "score": 1.18,
+  "confidence": 0.72
+ },
+ "CHANGE_WIFI_MULTICAST_STATE": {
+  "score": 1.08,
+  "confidence": 0.75
+ },
+ "CLEAR_APP_CACHE": {
+  "score": 0.66,
+  "confidence": 0.7
+ },
+ "DELETE_PACKAGES": {
+  "score": 1.36,
+  "confidence": 0.7
+ },
+ "DETECT_SCREEN_CAPTURE": {
+  "score": 0.52,
+  "confidence": 0.74
+ },
+ "DISABLE_KEYGUARD": {
+  "score": 0.95,
+  "confidence": 0.74
+ },
+ "DUMP": {
+  "score": 0.52,
+  "confidence": 0.77
+ },
+ "ACCESS_FINE_LOCATION": {
+  "score": 3.36,
+  "confidence": 0.28
+ },
+ "CAMERA": {
+  "score": 4.78,
+  "confidence": 0.59
+ },
+ "INTERNET": {
+  "score": 5.42,
+  "confidence": 0.62
+ },
+ "READ_CONTACTS": {
+  "score": 3.77,
+  "confidence": 0.34
+ },
+ "RECORD_AUDIO": {
+  "score": 4.26,
+  "confidence": 0.51
+ },
+ "ACCESS_BACKGROUND_LOCATION": {
+  "score": 2.44,
+  "confidence": 0.55
+ },
+ "ACCESS_COARSE_LOCATION": {
+  "score": 3.09,
+  "confidence": 0.39
+ },
+ "ACCESS_NETWORK_STATE": {
+  "score": 3.02,
+  "confidence": 0.4
+ },
+ "ACCESS_WIFI_STATE": {
+  "score": 2.74,
+  "confidence": 0.5
+ },
+ "BLUETOOTH": {
+  "score": 3.81,
+  "confidence": 0.32
+ },
+ "CALL_PHONE": {
+  "score": 3.65,
+  "confidence": 0.28
+ },
+ "NFC": {
+  "score": 1.86,
+  "confidence": 0.68
+ },
+ "POST_NOTIFICATIONS": {
+  "score": 2.91,
+  "confidence": 0.42
+ },
+ "READ_CALENDAR": {
+  "score": 2.63,
+  "confidence": 0.53
+ },
+ "READ_EXTERNAL_STORAGE": {
+  "score": 3.81,
+  "confidence": 0.34
+ },
+ "READ_PHONE_STATE": {
+  "score": 2.92,
+  "confidence": 0.46
+ },
+ "READ_SMS": {
+  "score": 3.42,
+  "confidence": 0.24
+ },
+ "RECEIVE_SMS": {
+  "score": 3.41,
+  "confidence": 0.26
+ },
+ "SEND_SMS": {
+  "score": 3.63,
+  "confidence": 0.25
+ },
+ "WRITE_CONTACTS": {
+  "score": 3.34,
+  "confidence": 0.28
+ },
+ "WRITE_EXTERNAL_STORAGE": {
+  "score": 3.89,
+  "confidence": 0.4
+ },
+ "ACTIVITY_RECOGNITION": {
+  "score": 2.38,
+  "confidence": 0.62
+ },
+ "BLUETOOTH_ADMIN": {
+  "score": 2.33,
+  "confidence": 0.64
+ },
+ "BLUETOOTH_CONNECT": {
+  "score": 2.92,
+  "confidence": 0.47
+ },
+ "BLUETOOTH_SCAN": {
+  "score": 2.3,
+  "confidence": 0.64
+ },
+ "EXPAND_STATUS_BAR": {
+  "score": 1.0,
+  "confidence": 0.74
+ },
+ "FOREGROUND_SERVICE_CAMERA": {
+  "score": 0.93,
+  "confidence": 0.55
+ },
+ "FOREGROUND_SERVICE_CONNECTED_DEVICE": {
+  "score": 0.57,
+  "confidence": 0.71
+ },
+ "FOREGROUND_SERVICE_DATA_SYNC": {
+  "score": 0.6,
+  "confidence": 0.71
+ },
+ "FOREGROUND_SERVICE_HEALTH": {
+  "score": 0.61,
+  "confidence": 0.7
+ },
+ "FOREGROUND_SERVICE_LOCATION": {
+  "score": 1.53,
+  "confidence": 0.63
+ },
+ "FOREGROUND_SERVICE_MEDIA_PLAYBACK": {
+  "score": 1.29,
+  "confidence": 0.72
+ },
+ "FOREGROUND_SERVICE_MEDIA_PROJECTION": {
+  "score": 0.72,
+  "confidence": 0.74
+ },
+ "FOREGROUND_SERVICE_MICROPHONE": {
+  "score": 1.17,
+  "confidence": 0.7
+ },
+ "FOREGROUND_SERVICE_PHONE_CALL": {
+  "score": 0.82,
+  "confidence": 0.71
+ },
+ "FOREGROUND_SERVICE_SPECIAL_USE": {
+  "score": 1.06,
+  "confidence": 0.73
+ },
+ "GET_PACKAGE_SIZE": {
+  "score": 1.19,
+  "confidence": 0.74
+ },
+ "GET_TASKS": {
+  "score": 1.39,
+  "confidence": 0.66
+ },
+ "HIGH_SAMPLING_RATE_SENSORS": {
+  "score": 0.68,
+  "confidence": 0.66
+ },
+ "INSTALL_SHORTCUT": {
+  "score": 1.14,
+  "confidence": 0.76
+ },
+ "KILL_BACKGROUND_PROCESSES": {
+  "score": 1.44,
+  "confidence": 0.64
+ },
+ "MANAGE_DOCUMENTS": {
+  "score": 1.84,
+  "confidence": 0.54
+ },
+ "MANAGE_MEDIA": {
+  "score": 1.99,
+  "confidence": 0.64
+ },
+ "MANAGE_OWN_CALLS": {
+  "score": 1.01,
+  "confidence": 0.76
+ },
+ "MASTER_CLEAR": {
+  "score": 0.6,
+  "confidence": 0.72
+ },
+ "MEDIA_CONTENT_CONTROL": {
+  "score": 0.54,
+  "confidence": 0.73
+ },
+ "MODIFY_PHONE_STATE": {
+  "score": 1.66,
+  "confidence": 0.64
+ },
+ "MOUNT_FORMAT_FILESYSTEMS": {
+  "score": 0.43,
+  "confidence": 0.8
+ },
+ "MOUNT_UNMOUNT_FILESYSTEMS": {
+  "score": 0.77,
+  "confidence": 0.62
+ },
+ "NEARBY_WIFI_DEVICES": {
+  "score": 1.96,
+  "confidence": 0.66
+ },
+ "PACKAGE_USAGE_STATS": {
+  "score": 1.45,
+  "confidence": 0.69
+ },
+ "PROCESS_OUTGOING_CALLS": {
+  "score": 1.66,
+  "confidence": 0.6
+ },
+ "QUERY_ALL_PACKAGES": {
+  "score": 1.74,
+  "confidence": 0.58
+ },
+ "READ_LOGS": {
+  "score": 1.63,
+  "confidence": 0.53
+ },
+ "READ_MEDIA_VISUAL_USER_SELECTED": {
+  "score": 1.11,
+  "confidence": 0.7
+ },
+ "READ_PHONE_NUMBERS": {
+  "score": 2.01,
+  "confidence": 0.62
+ },
+ "READ_SYNC_SETTINGS": {
+  "score": 0.64,
+  "confidence": 0.7
+ },
+ "READ_VOICEMAIL": {
+  "score": 1.6,
+  "confidence": 0.58
+ },
+ "REBOOT": {
+  "score": 0.99,
+  "confidence": 0.49
+ },
+ "RECEIVE_MMS": {
+  "score": 1.62,
+  "confidence": 0.64
+ },
+ "RECEIVE_WAP_PUSH": {
+  "score": 0.52,
+  "confidence": 0.75
+ },
+ "REORDER_TASKS": {
+  "score": 1.0,
+  "confidence": 0.72
+ },
+ "REQUEST_DELETE_PACKAGES": {
+  "score": 1.06,
+  "confidence": 0.76
+ },
+ "REQUEST_IGNORE_BATTERY_OPTIMIZATIONS": {
+  "score": 1.57,
+  "confidence": 0.64
+ },
+ "RUN_USER_INITIATED_JOBS": {
+  "score": 0.42,
+  "confidence": 0.81
+ },
+ "SCHEDULE_EXACT_ALARM": {
+  "score": 1.74,
+  "confidence": 0.6
+ },
+ "SET_ALARM": {
+  "score": 1.8,
+  "confidence": 0.59
+ },
+ "SET_TIME": {
+  "score": 1.46,
+  "confidence": 0.68
+ },
+ "SET_TIME_ZONE": {
+  "score": 1.22,
+  "confidence": 0.76
+ },
+ "STATUS_BAR": {
+  "score": 1.62,
+  "confidence": 0.63
+ },
+ "TRANSMIT_IR": {
+  "score": 0.69,
+  "confidence": 0.65
+ },
+ "TURN_SCREEN_ON": {
+  "score": 1.34,
+  "confidence": 0.58
+ },
+ "USE_EXACT_ALARM": {
+  "score": 1.34,
+  "confidence": 0.72
+ },
+ "USE_FULL_SCREEN_INTENT": {
+  "score": 0.84,
+  "confidence": 0.76
+ },
+ "USE_SIP": {
+  "score": 0.91,
+  "confidence": 0.76
+ },
+ "BROADCAST_WAP_PUSH": {
+  "score": 0.3,
+  "confidence": 0.86
+ },
+ "CALL_COMPANION_APP": {
+  "score": 0.53,
+  "confidence": 0.74
+ },
+ "CALL_PRIVILEGED": {
+  "score": 0.69,
+  "confidence": 0.66
+ },
+ "CHANGE_COMPONENT_ENABLED_STATE": {
+  "score": 0.76,
+  "confidence": 0.62
+ },
+ "CONFIGURE_WIFI_DISPLAY": {
+  "score": 0.52,
+  "confidence": 0.74
+ },
+ "CONTROL_LOCATION_UPDATES": {
+  "score": 1.24,
+  "confidence": 0.71
+ },
+ "CREDENTIAL_MANAGER_QUERY_CANDIDATE_CREDENTIALS": {
+  "score": 0.3,
+  "confidence": 0.86
+ },
+ "CREDENTIAL_MANAGER_SET_ALLOWED_PROVIDERS": {
+  "score": 0.24,
+  "confidence": 0.9
+ },
+ "CREDENTIAL_MANAGER_SET_ORIGIN": {
+  "score": 0.24,
+  "confidence": 0.9
+ },
+ "DELETE_CACHE_FILES": {
+  "score": 1.23,
+  "confidence": 0.57
+ },
+ "DELIVER_COMPANION_MESSAGES": {
+  "score": 0.38,
+  "confidence": 0.82
+ },
+ "DETECT_SCREEN_RECORDING": {
+  "score": 0.79,
+  "confidence": 0.63
+ },
+ "DIAGNOSTIC": {
+  "score": 0.88,
+  "confidence": 0.56
+ },
+ "ENFORCE_UPDATE_OWNERSHIP": {
+  "score": 0.25,
+  "confidence": 0.88
+ },
+ "EXECUTE_APP_ACTION": {
+  "score": 0.46,
+  "confidence": 0.76
+ },
+ "FACTORY_TEST": {
+  "score": 0.59,
+  "confidence": 0.72
+ },
+ "FOREGROUND_SERVICE_MEDIA_PROCESSING": {
+  "score": 0.8,
+  "confidence": 0.74
+ },
+ "FOREGROUND_SERVICE_REMOTE_MESSAGING": {
+  "score": 0.59,
+  "confidence": 0.72
+ },
+ "FOREGROUND_SERVICE_SYSTEM_EXEMPTED": {
+  "score": 0.38,
+  "confidence": 0.82
+ },
+ "GET_ACCOUNTS_PRIVILEGED": {
+  "score": 0.5,
+  "confidence": 0.76
+ },
+ "GLOBAL_SEARCH": {
+  "score": 0.93,
+  "confidence": 0.72
+ },
+ "HIDE_OVERLAY_WINDOWS": {
+  "score": 0.9,
+  "confidence": 0.73
+ },
+ "INSTALL_LOCATION_PROVIDER": {
+  "score": 0.99,
+  "confidence": 0.48
+ },
+ "INSTANT_APP_FOREGROUND_SERVICE": {
+  "score": 0.58,
+  "confidence": 0.72
+ },
+ "INTERACT_ACROSS_PROFILES": {
+  "score": 0.51,
+  "confidence": 0.76
+ },
+ "UWB_RANGING": {
+  "score": 0.37,
+  "confidence": 0.82
+ },
+ "WRITE_APN_SETTINGS": {
+  "score": 0.75,
+  "confidence": 0.72
+ },
+ "WRITE_CALL_LOG": {
+  "score": 1.97,
+  "confidence": 0.6
+ },
+ "WRITE_SECURE_SETTINGS": {
+  "score": 1.13,
+  "confidence": 0.71
+ },
+ "WRITE_SYNC_SETTINGS": {
+  "score": 0.43,
+  "confidence": 0.79
+ },
+ "ACCESS_MOCK_LOCATION": {
+  "score": 1.31,
+  "confidence": 0.7
+ },
+ "FORCE_STOP_PACKAGES": {
+  "score": 1.29,
+  "confidence": 0.69
+ },
+ "GRANT_RUNTIME_PERMISSIONS": {
+  "score": 0.55,
+  "confidence": 0.74
+ },
+ "INJECT_EVENTS": {
+  "score": 0.73,
+  "confidence": 0.71
+ },
+ "INTERACT_ACROSS_USERS": {
+  "score": 0.56,
+  "confidence": 0.74
+ },
+ "INTERACT_ACROSS_USERS_FULL": {
+  "score": 0.38,
+  "confidence": 0.82
+ },
+ "MANAGE_USERS": {
+  "score": 0.93,
+  "confidence": 0.69
+ },
+ "READ_PRIVILEGED_PHONE_STATE": {
+  "score": 0.85,
+  "confidence": 0.74
+ },
+ "SHUTDOWN": {
+  "score": 1.14,
+  "confidence": 0.44
+ },
+ "WRITE_MEDIA_STORAGE": {
+  "score": 2.28,
+  "confidence": 0.29
+ },
+ "WRITE_SMS": {
+  "score": 2.83,
+  "confidence": 0.47
+ },
+ "ACCEPT_HANDOVER": {
+  "score": 0.43,
+  "confidence": 0.8
+ },
+ "ACCESS_BLOBS_ACROSS_USERS": {
+  "score": 0.32,
+  "confidence": 0.86
+ },
+ "ACCESS_CHECKIN_PROPERTIES": {
+  "score": 0.45,
+  "confidence": 0.79
+ },
+ "ACCESS_HIDDEN_PROFILES": {
+  "score": 0.39,
+  "confidence": 0.82
+ },
+ "ACCOUNT_MANAGER": {
+  "score": 1.4,
+  "confidence": 0.67
+ },
+ "APPLY_PICTURE_PROFILE": {
+  "score": 0.29,
+  "confidence": 0.88
+ },
+ "BIND_APP_FUNCTION_SERVICE": {
+  "score": 0.65,
+  "confidence": 0.69
+ },
+ "BIND_CALL_REDIRECTION_SERVICE": {
+  "score": 0.33,
+  "confidence": 0.84
+ },
+ "BIND_CARRIER_MESSAGING_CLIENT_SERVICE": {
+  "score": 0.28,
+  "confidence": 0.88
+ },
+ "BIND_CARRIER_MESSAGING_SERVICE": {
+  "score": 0.36,
+  "confidence": 0.84
+ },
+ "BIND_CARRIER_SERVICES": {
+  "score": 0.43,
+  "confidence": 0.78
+ },
+ "BIND_CHOOSER_TARGET_SERVICE": {
+  "score": 0.46,
+  "confidence": 0.77
+ },
+ "BIND_COMPANION_DEVICE_SERVICE": {
+  "score": 0.29,
+  "confidence": 0.86
+ },
+ "BIND_CONDITION_PROVIDER_SERVICE": {
+  "score": 0.43,
+  "confidence": 0.8
+ },
+ "BIND_CONTROLS": {
+  "score": 0.53,
+  "confidence": 0.74
+ },
+ "BIND_CREDENTIAL_PROVIDER_SERVICE": {
+  "score": 0.19,
+  "confidence": 0.91
+ },
+ "BIND_DREAM_SERVICE": {
+  "score": 0.47,
+  "confidence": 0.78
+ },
+ "BIND_INCALL_SERVICE": {
+  "score": 0.65,
+  "confidence": 0.7
+ },
+ "BIND_MIDI_DEVICE_SERVICE": {
+  "score": 0.3,
+  "confidence": 0.86
+ },
+ "BIND_PRINT_SERVICE": {
+  "score": 0.71,
+  "confidence": 0.75
+ },
+ "BIND_QUICK_ACCESS_WALLET_SERVICE": {
+  "score": 0.36,
+  "confidence": 0.83
+ },
+ "BIND_SCREENING_SERVICE": {
+  "score": 0.44,
+  "confidence": 0.8
+ },
+ "BIND_TELECOM_CONNECTION_SERVICE": {
+  "score": 0.8,
+  "confidence": 0.71
+ },
+ "BIND_TEXT_SERVICE": {
+  "score": 0.51,
+  "confidence": 0.76
+ },
+ "BIND_TV_AD_SERVICE": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ "BIND_TV_INPUT": {
+  "score": 0.33,
+  "confidence": 0.84
+ },
+ "BIND_TV_INTERACTIVE_APP": {
+  "score": 0.3,
+  "confidence": 0.87
+ },
+ "BIND_VISUAL_VOICEMAIL_SERVICE": {
+  "score": 0.31,
+  "confidence": 0.85
+ },
+ "BIND_VOICE_INTERACTION": {
+  "score": 0.69,
+  "confidence": 0.73
+ },
+ "BIND_VR_LISTENER_SERVICE": {
+  "score": 0.22,
+  "confidence": 0.9
+ },
+ "BLUETOOTH_PRIVILEGED": {
+  "score": 0.81,
+  "confidence": 0.72
+ },
+ "BROADCAST_PACKAGE_REMOVED": {
+  "score": 0.66,
+  "confidence": 0.7
+ },
+ "BROADCAST_SMS": {
+  "score": 1.44,
+  "confidence": 0.7
+ },
+ "BROADCAST_STICKY": {
+  "score": 1.25,
+  "confidence": 0.7
+ },
+ "LAUNCH_CAPTURE_CONTENT_ACTIVITY_FOR_NOTE": {
+  "score": 0.36,
+  "confidence": 0.84
+ },
+ "LAUNCH_MULTI_PANE_SETTINGS_DEEP_LINK": {
+  "score": 0.23,
+  "confidence": 0.91
+ },
+ "LOADER_USAGE_STATS": {
+  "score": 1.07,
+  "confidence": 0.63
+ },
+ "LOCATION_HARDWARE": {
+  "score": 0.83,
+  "confidence": 0.58
+ },
+ "MANAGE_DEVICE_LOCK_STATE": {
+  "score": 0.73,
+  "confidence": 0.64
+ },
+ "MANAGE_DEVICE_POLICY_ACCESSIBILITY": {
+  "score": 0.48,
+  "confidence": 0.78
+ },
+ "MANAGE_DEVICE_POLICY_ACCOUNT_MANAGEMENT": {
+  "score": 0.42,
+  "confidence": 0.8
+ },
+ "MANAGE_DEVICE_POLICY_ACROSS_USERS": {
+  "score": 0.47,
+  "confidence": 0.78
+ },
+ "MANAGE_DEVICE_POLICY_ACROSS_USERS_FULL": {
+  "score": 0.28,
+  "confidence": 0.88
+ },
+ "MANAGE_DEVICE_POLICY_ACROSS_USERS_SECURITY_CRITICAL": {
+  "score": 0.23,
+  "confidence": 0.9
+ },
+ "MANAGE_DEVICE_POLICY_AIRPLANE_MODE": {
+  "score": 0.45,
+  "confidence": 0.78
+ },
+ "MANAGE_DEVICE_POLICY_APPS_CONTROL": {
+  "score": 0.62,
+  "confidence": 0.71
+ },
+ "MANAGE_DEVICE_POLICY_APP_FUNCTIONS": {
+  "score": 0.55,
+  "confidence": 0.74
+ },
+ "MANAGE_DEVICE_POLICY_APP_RESTRICTIONS": {
+  "score": 0.61,
+  "confidence": 0.7
+ },
+ "MANAGE_DEVICE_POLICY_APP_USER_DATA": {
+  "score": 0.38,
+  "confidence": 0.82
+ },
+ "MANAGE_DEVICE_POLICY_ASSIST_CONTENT": {
+  "score": 0.29,
+  "confidence": 0.87
+ },
+ "MANAGE_DEVICE_POLICY_AUDIO_OUTPUT": {
+  "score": 0.31,
+  "confidence": 0.87
+ },
+ "MANAGE_DEVICE_POLICY_AUTOFILL": {
+  "score": 0.42,
+  "confidence": 0.8
+ },
+ "MANAGE_DEVICE_POLICY_BACKUP_SERVICE": {
+  "score": 0.26,
+  "confidence": 0.88
+ },
+ "MANAGE_DEVICE_POLICY_BLOCK_UNINSTALL": {
+  "score": 0.31,
+  "confidence": 0.86
+ },
+ "MANAGE_DEVICE_POLICY_BLUETOOTH": {
+  "score": 0.49,
+  "confidence": 0.76
+ },
+ "MANAGE_DEVICE_POLICY_BUGREPORT": {
+  "score": 0.26,
+  "confidence": 0.88
+ },
+ "MANAGE_DEVICE_POLICY_CALLS": {
+  "score": 0.62,
+  "confidence": 0.7
+ },
+ "MANAGE_DEVICE_POLICY_CAMERA": {
+  "score": 0.5,
+  "confidence": 0.76
+ },
+ "MANAGE_DEVICE_POLICY_CAMERA_TOGGLE": {
+  "score": 0.31,
+  "confidence": 0.87
+ },
+ "MANAGE_DEVICE_POLICY_CERTIFICATES": {
+  "score": 0.49,
+  "confidence": 0.76
+ },
+ "MANAGE_DEVICE_POLICY_COMMON_CRITERIA_MODE": {
+  "score": 0.23,
+  "confidence": 0.89
+ },
+ "MANAGE_DEVICE_POLICY_CONTENT_PROTECTION": {
+  "score": 0.3,
+  "confidence": 0.86
+ },
+ "MANAGE_DEVICE_POLICY_DEBUGGING_FEATURES": {
+  "score": 0.21,
+  "confidence": 0.91
+ },
+ "MANAGE_DEVICE_POLICY_DEFAULT_SMS": {
+  "score": 0.36,
+  "confidence": 0.82
+ },
+ "MANAGE_DEVICE_POLICY_DEVICE_IDENTIFIERS": {
+  "score": 0.24,
+  "confidence": 0.89
+ },
+ "MANAGE_DEVICE_POLICY_DISPLAY": {
+  "score": 0.43,
+  "confidence": 0.79
+ },
+ "MANAGE_DEVICE_POLICY_FACTORY_RESET": {
+  "score": 0.37,
+  "confidence": 0.84
+ },
+ "MANAGE_DEVICE_POLICY_FUN": {
+  "score": 0.87,
+  "confidence": 0.56
+ },
+ "MANAGE_DEVICE_POLICY_INPUT_METHODS": {
+  "score": 0.28,
+  "confidence": 0.86
+ },
+ "MANAGE_DEVICE_POLICY_INSTALL_UNKNOWN_SOURCES": {
+  "score": 0.92,
+  "confidence": 0.68
+ },
+ "MANAGE_DEVICE_POLICY_KEEP_UNINSTALLED_PACKAGES": {
+  "score": 0.35,
+  "confidence": 0.83
+ },
+ "MANAGE_DEVICE_POLICY_KEYGUARD": {
+  "score": 0.55,
+  "confidence": 0.73
+ },
+ "MANAGE_DEVICE_POLICY_LOCALE": {
+  "score": 0.34,
+  "confidence": 0.85
+ },
+ "MANAGE_DEVICE_POLICY_LOCATION": {
+  "score": 0.64,
+  "confidence": 0.69
+ },
+ "MANAGE_DEVICE_POLICY_LOCK": {
+  "score": 0.5,
+  "confidence": 0.76
+ },
+ "MANAGE_DEVICE_POLICY_LOCK_CREDENTIALS": {
+  "score": 0.45,
+  "confidence": 0.8
+ },
+ "MANAGE_DEVICE_POLICY_LOCK_TASK": {
+  "score": 0.45,
+  "confidence": 0.78
+ },
+ "MANAGE_DEVICE_POLICY_MANAGED_SUBSCRIPTIONS": {
+  "score": 0.24,
+  "confidence": 0.88
+ },
+ "MANAGE_DEVICE_POLICY_METERED_DATA": {
+  "score": 0.4,
+  "confidence": 0.8
+ },
+ "MANAGE_DEVICE_POLICY_MICROPHONE": {
+  "score": 0.59,
+  "confidence": 0.72
+ },
+ "MANAGE_DEVICE_POLICY_MICROPHONE_TOGGLE": {
+  "score": 0.29,
+  "confidence": 0.86
+ },
+ "MANAGE_DEVICE_POLICY_MOBILE_NETWORK": {
+  "score": 0.4,
+  "confidence": 0.82
+ },
+ "MANAGE_DEVICE_POLICY_MODIFY_USERS": {
+  "score": 0.37,
+  "confidence": 0.83
+ },
+ "MANAGE_DEVICE_POLICY_MTE": {
+  "score": 0.4,
+  "confidence": 0.8
+ },
+ "MANAGE_DEVICE_POLICY_SYSTEM_APPS": {
+  "score": 0.37,
+  "confidence": 0.82
+ },
+ "MANAGE_DEVICE_POLICY_SYSTEM_DIALOGS": {
+  "score": 0.29,
+  "confidence": 0.86
+ },
+ "MANAGE_DEVICE_POLICY_SYSTEM_UPDATES": {
+  "score": 0.43,
+  "confidence": 0.8
+ },
+ "MANAGE_DEVICE_POLICY_THREAD_NETWORK": {
+  "score": 0.27,
+  "confidence": 0.86
+ },
+ "MANAGE_DEVICE_POLICY_TIME": {
+  "score": 0.36,
+  "confidence": 0.84
+ },
+ "MANAGE_DEVICE_POLICY_USB_DATA_SIGNALLING": {
+  "score": 0.2,
+  "confidence": 0.91
+ },
+ "MANAGE_DEVICE_POLICY_USB_FILE_TRANSFER": {
+  "score": 0.27,
+  "confidence": 0.88
+ },
+ "MANAGE_DEVICE_POLICY_USERS": {
+  "score": 0.51,
+  "confidence": 0.76
+ },
+ "MANAGE_DEVICE_POLICY_VPN": {
+  "score": 0.55,
+  "confidence": 0.74
+ },
+ "MANAGE_DEVICE_POLICY_WALLPAPER": {
+  "score": 0.32,
+  "confidence": 0.85
+ },
+ "MANAGE_DEVICE_POLICY_WIFI": {
+  "score": 0.54,
+  "confidence": 0.73
+ },
+ "MANAGE_DEVICE_POLICY_WINDOWS": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ "MANAGE_DEVICE_POLICY_WIPE_DATA": {
+  "score": 0.6,
+  "confidence": 0.71
+ },
+ "MANAGE_ONGOING_CALLS": {
+  "score": 1.22,
+  "confidence": 0.73
+ },
+ "MANAGE_WIFI_INTERFACES": {
+  "score": 1.33,
+  "confidence": 0.7
+ },
+ "MANAGE_WIFI_NETWORK_SELECTION": {
+  "score": 0.75,
+  "confidence": 0.64
+ },
+ "MEDIA_ROUTING_CONTROL": {
+  "score": 0.63,
+  "confidence": 0.69
+ },
+ "NFC_PREFERRED_PAYMENT_INFO": {
+  "score": 0.43,
+  "confidence": 0.8
+ },
+ "NFC_TRANSACTION_EVENT": {
+  "score": 0.49,
+  "confidence": 0.78
+ },
+ "OVERRIDE_WIFI_CONFIG": {
+  "score": 1.01,
+  "confidence": 0.74
+ },
+ "PERSISTENT_ACTIVITY": {
+  "score": 0.5,
+  "confidence": 0.77
+ },
+ "PROVIDE_OWN_AUTOFILL_SUGGESTIONS": {
+  "score": 0.87,
+  "confidence": 0.73
+ },
+ "PROVIDE_REMOTE_CREDENTIALS": {
+  "score": 0.43,
+  "confidence": 0.8
+ },
+ "QUERY_ADVANCED_PROTECTION_MODE": {
+  "score": 0.34,
+  "confidence": 0.83
+ },
+ "RANGING": {
+  "score": 1.14,
+  "confidence": 0.67
+ },
+ "MANAGE_DEVICE_POLICY_NEARBY_COMMUNICATION": {
+  "score": 0.27,
+  "confidence": 0.88
+ },
+ "MANAGE_DEVICE_POLICY_NETWORK_LOGGING": {
+  "score": 0.2,
+  "confidence": 0.91
+ },
+ "MANAGE_DEVICE_POLICY_ORGANIZATION_IDENTITY": {
+  "score": 0.26,
+  "confidence": 0.88
+ },
+ "MANAGE_DEVICE_POLICY_OVERRIDE_APN": {
+  "score": 0.16,
+  "confidence": 0.92
+ },
+ "MANAGE_DEVICE_POLICY_PACKAGE_STATE": {
+  "score": 0.33,
+  "confidence": 0.86
+ },
+ "MANAGE_DEVICE_POLICY_PHYSICAL_MEDIA": {
+  "score": 0.33,
+  "confidence": 0.86
+ },
+ "MANAGE_DEVICE_POLICY_PRINTING": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "MANAGE_DEVICE_POLICY_PRIVATE_DNS": {
+  "score": 0.4,
+  "confidence": 0.81
+ },
+ "MANAGE_DEVICE_POLICY_PROFILES": {
+  "score": 0.61,
+  "confidence": 0.7
+ },
+ "MANAGE_DEVICE_POLICY_PROFILE_INTERACTION": {
+  "score": 0.31,
+  "confidence": 0.85
+ },
+ "MANAGE_DEVICE_POLICY_PROXY": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "MANAGE_DEVICE_POLICY_QUERY_SYSTEM_UPDATES": {
+  "score": 0.27,
+  "confidence": 0.88
+ },
+ "MANAGE_DEVICE_POLICY_RESET_PASSWORD": {
+  "score": 0.48,
+  "confidence": 0.76
+ },
+ "MANAGE_DEVICE_POLICY_RESTRICT_PRIVATE_DNS": {
+  "score": 0.37,
+  "confidence": 0.84
+ },
+ "MANAGE_DEVICE_POLICY_RUNTIME_PERMISSIONS": {
+  "score": 0.35,
+  "confidence": 0.83
+ },
+ "MANAGE_DEVICE_POLICY_RUN_IN_BACKGROUND": {
+  "score": 0.41,
+  "confidence": 0.8
+ },
+ "MANAGE_DEVICE_POLICY_SAFE_BOOT": {
+  "score": 0.23,
+  "confidence": 0.89
+ },
+ "MANAGE_DEVICE_POLICY_SCREEN_CAPTURE": {
+  "score": 0.33,
+  "confidence": 0.85
+ },
+ "MANAGE_DEVICE_POLICY_SCREEN_CONTENT": {
+  "score": 0.3,
+  "confidence": 0.86
+ },
+ "MANAGE_DEVICE_POLICY_SECURITY_LOGGING": {
+  "score": 0.25,
+  "confidence": 0.9
+ },
+ "MANAGE_DEVICE_POLICY_SETTINGS": {
+  "score": 0.68,
+  "confidence": 0.67
+ },
+ "MANAGE_DEVICE_POLICY_SMS": {
+  "score": 0.5,
+  "confidence": 0.76
+ },
+ "MANAGE_DEVICE_POLICY_STATUS_BAR": {
+  "score": 0.3,
+  "confidence": 0.87
+ },
+ "MANAGE_DEVICE_POLICY_SUPPORT_MESSAGE": {
+  "score": 0.24,
+  "confidence": 0.89
+ },
+ "MANAGE_DEVICE_POLICY_SUSPEND_PERSONAL_APPS": {
+  "score": 0.24,
+  "confidence": 0.9
+ },
+ "READ_ASSISTANT_APP_SEARCH_DATA": {
+  "score": 0.44,
+  "confidence": 0.78
+ },
+ "READ_BASIC_PHONE_STATE": {
+  "score": 1.85,
+  "confidence": 0.46
+ },
+ "READ_COLOR_ZONES": {
+  "score": 0.12,
+  "confidence": 0.98
+ },
+ "READ_DROPBOX_DATA": {
+  "score": 0.43,
+  "confidence": 0.79
+ },
+ "READ_HOME_APP_SEARCH_DATA": {
+  "score": 0.3,
+  "confidence": 0.87
+ },
+ "READ_INPUT_STATE": {
+  "score": 0.55,
+  "confidence": 0.7
+ },
+ "READ_NEARBY_STREAMING_POLICY": {
+  "score": 0.2,
+  "confidence": 0.91
+ },
+ "READ_PRECISE_PHONE_STATE": {
+  "score": 1.14,
+  "confidence": 0.7
+ },
+ "READ_SYNC_STATS": {
+  "score": 0.4,
+  "confidence": 0.81
+ },
+ "READ_SYSTEM_PREFERENCES": {
+  "score": 0.79,
+  "confidence": 0.64
+ },
+ "REQUEST_COMPANION_PROFILE_APP_STREAMING": {
+  "score": 0.22,
+  "confidence": 0.9
+ },
+ "REQUEST_COMPANION_PROFILE_AUTOMOTIVE_PROJECTION": {
+  "score": 0.19,
+  "confidence": 0.91
+ },
+ "REQUEST_COMPANION_PROFILE_COMPUTER": {
+  "score": 0.24,
+  "confidence": 0.89
+ },
+ "REQUEST_COMPANION_PROFILE_GLASSES": {
+  "score": 0.17,
+  "confidence": 0.92
+ },
+ "REQUEST_COMPANION_PROFILE_NEARBY_DEVICE_STREAMING": {
+  "score": 0.28,
+  "confidence": 0.87
+ },
+ "REQUEST_COMPANION_PROFILE_WATCH": {
+  "score": 0.35,
+  "confidence": 0.84
+ },
+ "REQUEST_COMPANION_RUN_IN_BACKGROUND": {
+  "score": 0.46,
+  "confidence": 0.77
+ },
+ "REQUEST_COMPANION_SELF_MANAGED": {
+  "score": 0.25,
+  "confidence": 0.9
+ },
+ "REQUEST_COMPANION_START_FOREGROUND_SERVICES_FROM_BACKGROUND": {
+  "score": 0.43,
+  "confidence": 0.79
+ },
+ "REQUEST_COMPANION_USE_DATA_IN_BACKGROUND": {
+  "score": 0.53,
+  "confidence": 0.74
+ },
+ "REQUEST_OBSERVE_COMPANION_DEVICE_PRESENCE": {
+  "score": 0.27,
+  "confidence": 0.86
+ },
+ "REQUEST_OBSERVE_DEVICE_UUID_PRESENCE": {
+  "score": 0.27,
+  "confidence": 0.89
+ },
+ "REQUEST_PASSWORD_COMPLEXITY": {
+  "score": 0.31,
+  "confidence": 0.86
+ },
+ "RESTART_PACKAGES": {
+  "score": 0.85,
+  "confidence": 0.59
+ },
+ "SEND_RESPOND_VIA_MESSAGE": {
+  "score": 1.23,
+  "confidence": 0.63
+ },
+ "SET_ALWAYS_FINISH": {
+  "score": 0.37,
+  "confidence": 0.84
+ },
+ "SET_ANIMATION_SCALE": {
+  "score": 0.56,
+  "confidence": 0.73
+ },
+ "SET_BIOMETRIC_DIALOG_ADVANCED": {
+  "score": 0.43,
+  "confidence": 0.78
+ },
+ "SET_DEBUG_APP": {
+  "score": 0.73,
+  "confidence": 0.64
+ },
+ "SET_PREFERRED_APPLICATIONS": {
+  "score": 0.53,
+  "confidence": 0.73
+ },
+ "SET_PROCESS_LIMIT": {
+  "score": 0.41,
+  "confidence": 0.81
+ },
+ "SET_WALLPAPER_HINTS": {
+  "score": 0.26,
+  "confidence": 0.88
+ },
+ "SIGNAL_PERSISTENT_PROCESSES": {
+  "score": 0.5,
+  "confidence": 0.76
+ },
+ "SMS_FINANCIAL_TRANSACTIONS": {
+  "score": 0.52,
+  "confidence": 0.74
+ },
+ "START_FOREGROUND_SERVICES_FROM_BACKGROUND": {
+  "score": 1.19,
+  "confidence": 0.71
+ },
+ "START_VIEW_APP_FEATURES": {
+  "score": 0.35,
+  "confidence": 0.84
+ },
+ "START_VIEW_PERMISSION_USAGE": {
+  "score": 0.43,
+  "confidence": 0.78
+ },
+ "SUBSCRIBE_TO_KEYGUARD_LOCKED_STATE": {
+  "score": 0.35,
+  "confidence": 0.84
+ },
+ "TV_IMPLICIT_ENTER_PIP": {
+  "score": 0.18,
+  "confidence": 0.92
+ },
+ "UNINSTALL_SHORTCUT": {
+  "score": 0.73,
+  "confidence": 0.74
+ },
+ "UPDATE_DEVICE_STATS": {
+  "score": 0.36,
+  "confidence": 0.84
+ },
+ "UPDATE_PACKAGES_WITHOUT_USER_ACTION": {
+  "score": 0.6,
+  "confidence": 0.7
+ },
+ "USE_ICC_AUTH_WITH_DEVICE_IDENTIFIER": {
+  "score": 0.24,
+  "confidence": 0.88
+ },
+ "WRITE_GSERVICES": {
+  "score": 0.82,
+  "confidence": 0.6
+ },
+ "WRITE_SYSTEM_PREFERENCES": {
+  "score": 0.68,
+  "confidence": 0.67
+ },
+ "WRITE_VOICEMAIL": {
+  "score": 1.07,
+  "confidence": 0.73
+ },
+ "ACCESS_AMBIENT_CONTEXT_EVENT": {
+  "score": 0.31,
+  "confidence": 0.86
+ },
+ "ACCESS_AMBIENT_LIGHT_STATS": {
+  "score": 0.58,
+  "confidence": 0.7
+ },
+ "ACCESS_BROADCAST_RADIO": {
+  "score": 0.92,
+  "confidence": 0.73
+ },
+ "ACCESS_BROADCAST_RESPONSE_STATS": {
+  "score": 0.25,
+  "confidence": 0.88
+ },
+ "ACCESS_CACHE_FILESYSTEM": {
+  "score": 1.03,
+  "confidence": 0.69
+ },
+ "ACCESS_CONTEXTUAL_SEARCH": {
+  "score": 0.74,
+  "confidence": 0.73
+ },
+ "ACCESS_CONTEXT_HUB": {
+  "score": 0.4,
+  "confidence": 0.8
+ },
+ "ACCESS_DRM_CERTIFICATES": {
+  "score": 0.3,
+  "confidence": 0.86
+ },
+ "ACCESS_FINE_POWER_MONITORS": {
+  "score": 0.32,
+  "confidence": 0.84
+ },
+ "ACCESS_FM_RADIO": {
+  "score": 0.84,
+  "confidence": 0.76
+ },
+ "ACCESS_FPS_COUNTER": {
+  "score": 0.23,
+  "confidence": 0.9
+ },
+ "ACCESS_HIDDEN_PROFILES_FULL": {
+  "score": 0.4,
+  "confidence": 0.82
+ },
+ "ACCESS_INSTANT_APPS": {
+  "score": 0.84,
+  "confidence": 0.74
+ },
+ "ACCESS_LAST_KNOWN_CELL_ID": {
+  "score": 0.85,
+  "confidence": 0.7
+ },
+ "ACCESS_LOCUS_ID_USAGE_STATS": {
+  "score": 0.49,
+  "confidence": 0.76
+ },
+ "ACCESS_MTP": {
+  "score": 0.77,
+  "confidence": 0.7
+ },
+ "ACCESS_NETWORK_CONDITIONS": {
+  "score": 1.65,
+  "confidence": 0.56
+ },
+ "ACCESS_NOTIFICATIONS": {
+  "score": 2.57,
+  "confidence": 0.46
+ },
+ "ACCESS_PDB_STATE": {
+  "score": 0.33,
+  "confidence": 0.86
+ },
+ "ACCESS_RCS_USER_CAPABILITY_EXCHANGE": {
+  "score": 0.31,
+  "confidence": 0.86
+ },
+ "ACCESS_SHARED_LIBRARIES": {
+  "score": 0.5,
+  "confidence": 0.77
+ },
+ "ACCESS_SHORTCUTS": {
+  "score": 0.94,
+  "confidence": 0.76
+ },
+ "ACCESS_SMARTSPACE": {
+  "score": 0.23,
+  "confidence": 0.9
+ },
+ "ACCESS_SURFACE_FLINGER": {
+  "score": 0.48,
+  "confidence": 0.77
+ },
+ "ACCESS_TEXT_CLASSIFIER_BY_TYPE": {
+  "score": 0.16,
+  "confidence": 0.94
+ },
+ "ACCESS_TUNED_INFO": {
+  "score": 0.75,
+  "confidence": 0.64
+ },
+ "ACCESS_TV_DESCRAMBLER": {
+  "score": 0.22,
+  "confidence": 0.9
+ },
+ "ACCESS_TV_SHARED_FILTER": {
+  "score": 0.2,
+  "confidence": 0.92
+ },
+ "ACCESS_TV_TUNER": {
+  "score": 0.42,
+  "confidence": 0.81
+ },
+ "ACCESS_ULTRASOUND": {
+  "score": 0.88,
+  "confidence": 0.78
+ },
+ "ACCESS_VIBRATOR_STATE": {
+  "score": 1.2,
+  "confidence": 0.73
+ },
+ "ACTIVITY_EMBEDDING": {
+  "score": 0.45,
+  "confidence": 0.78
+ },
+ "ADD_ALWAYS_UNLOCKED_DISPLAY": {
+  "score": 0.22,
+  "confidence": 0.9
+ },
+ "ADD_MIRROR_DISPLAY": {
+  "score": 0.27,
+  "confidence": 0.89
+ },
+ "ADD_TRUSTED_DISPLAY": {
+  "score": 0.21,
+  "confidence": 0.92
+ },
+ "ADJUST_RUNTIME_PERMISSIONS_POLICY": {
+  "score": 0.36,
+  "confidence": 0.82
+ },
+ "ALLOCATE_AGGRESSIVE": {
+  "score": 0.28,
+  "confidence": 0.88
+ },
+ "ALLOW_ANY_CODEC_FOR_PLAYBACK": {
+  "score": 0.44,
+  "confidence": 0.78
+ },
+ "ALLOW_PLACE_IN_MULTI_PANE_SETTINGS": {
+  "score": 0.19,
+  "confidence": 0.92
+ },
+ "ALLOW_SLIPPERY_TOUCHES": {
+  "score": 0.2,
+  "confidence": 0.9
+ },
+ "ALWAYS_UPDATE_WALLPAPER": {
+  "score": 0.25,
+  "confidence": 0.88
+ },
+ "AMBIENT_WALLPAPER": {
+  "score": 0.52,
+  "confidence": 0.74
+ },
+ "APPROVE_INCIDENT_REPORTS": {
+  "score": 0.08,
+  "confidence": 0.98
+ },
+ "ASSOCIATE_COMPANION_DEVICES": {
+  "score": 0.69,
+  "confidence": 0.74
+ },
+ "BACKGROUND_CAMERA": {
+  "score": 1.42,
+  "confidence": 0.56
+ },
+ "BACKUP_HEALTH_CONNECT_DATA_AND_SETTINGS": {
+  "score": 0.61,
+  "confidence": 0.71
+ },
+ "BATTERY_PREDICTION": {
+  "score": 0.66,
+  "confidence": 0.68
+ },
+ "BIND_AMBIENT_CONTEXT_DETECTION_SERVICE": {
+  "score": 0.26,
+  "confidence": 0.88
+ },
+ "BIND_ATTENTION_SERVICE": {
+  "score": 0.47,
+  "confidence": 0.77
+ },
+ "BIND_AUGMENTED_AUTOFILL_SERVICE": {
+  "score": 0.41,
+  "confidence": 0.81
+ },
+ "BIND_CALL_DIAGNOSTIC_SERVICE": {
+  "score": 0.43,
+  "confidence": 0.8
+ },
+ "BIND_CALL_STREAMING_SERVICE": {
+  "score": 0.48,
+  "confidence": 0.77
+ },
+ "BIND_CELL_BROADCAST_SERVICE": {
+  "score": 0.71,
+  "confidence": 0.72
+ },
+ "BIND_CONTENT_CAPTURE_SERVICE": {
+  "score": 0.33,
+  "confidence": 0.85
+ },
+ "BIND_RESUME_ON_REBOOT_SERVICE": {
+  "score": 0.63,
+  "confidence": 0.7
+ },
+ "BIND_ROTATION_RESOLVER_SERVICE": {
+  "score": 0.25,
+  "confidence": 0.88
+ },
+ "BIND_RUNTIME_PERMISSION_PRESENTER_SERVICE": {
+  "score": 0.19,
+  "confidence": 0.92
+ },
+ "BIND_SATELLITE_SERVICE": {
+  "score": 0.23,
+  "confidence": 0.9
+ },
+ "BIND_SETTINGS_SUGGESTIONS_SERVICE": {
+  "score": 0.31,
+  "confidence": 0.86
+ },
+ "BIND_SOUND_TRIGGER_DETECTION_SERVICE": {
+  "score": 0.27,
+  "confidence": 0.88
+ },
+ "BIND_TELEPHONY_DATA_SERVICE": {
+  "score": 0.58,
+  "confidence": 0.72
+ },
+ "BIND_TELEPHONY_NETWORK_SERVICE": {
+  "score": 0.53,
+  "confidence": 0.75
+ },
+ "BIND_TEXTCLASSIFIER_SERVICE": {
+  "score": 0.27,
+  "confidence": 0.88
+ },
+ "BIND_TIME_ZONE_PROVIDER_SERVICE": {
+  "score": 0.27,
+  "confidence": 0.88
+ },
+ "BIND_TRACE_REPORT_SERVICE": {
+  "score": 0.23,
+  "confidence": 0.9
+ },
+ "BIND_TRANSLATION_SERVICE": {
+  "score": 0.49,
+  "confidence": 0.76
+ },
+ "BIND_TRUST_AGENT": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "BIND_TV_REMOTE_SERVICE": {
+  "score": 0.32,
+  "confidence": 0.85
+ },
+ "BIND_VISUAL_QUERY_DETECTION_SERVICE": {
+  "score": 0.17,
+  "confidence": 0.92
+ },
+ "BIND_WALLPAPER_EFFECTS_GENERATION_SERVICE": {
+  "score": 0.21,
+  "confidence": 0.92
+ },
+ "BIND_WEARABLE_SENSING_SERVICE": {
+  "score": 0.27,
+  "confidence": 0.88
+ },
+ "BLUETOOTH_MAP": {
+  "score": 0.88,
+  "confidence": 0.55
+ },
+ "BRIGHTNESS_SLIDER_USAGE": {
+  "score": 0.38,
+  "confidence": 0.84
+ },
+ "BROADCAST_CLOSE_SYSTEM_DIALOGS": {
+  "score": 0.41,
+  "confidence": 0.81
+ },
+ "BROADCAST_NETWORK_PRIVILEGED": {
+  "score": 0.43,
+  "confidence": 0.8
+ },
+ "BYPASS_CONCURRENT_RECORD_AUDIO_RESTRICTION": {
+  "score": 0.23,
+  "confidence": 0.88
+ },
+ "BYPASS_ROLE_QUALIFICATION": {
+  "score": 0.32,
+  "confidence": 0.84
+ },
+ "CALL_AUDIO_INTERCEPTION": {
+  "score": 0.58,
+  "confidence": 0.72
+ },
+ "CAMERA_DISABLE_TRANSMIT_LED": {
+  "score": 0.31,
+  "confidence": 0.88
+ },
+ "BIND_CONTENT_SUGGESTIONS_SERVICE": {
+  "score": 0.38,
+  "confidence": 0.82
+ },
+ "BIND_DEPENDENCY_INSTALLER": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "BIND_DIRECTORY_SEARCH": {
+  "score": 0.31,
+  "confidence": 0.86
+ },
+ "BIND_DISPLAY_HASHING_SERVICE": {
+  "score": 0.15,
+  "confidence": 0.94
+ },
+ "BIND_DOMAIN_SELECTION_SERVICE": {
+  "score": 0.23,
+  "confidence": 0.89
+ },
+ "BIND_DOMAIN_VERIFICATION_AGENT": {
+  "score": 0.3,
+  "confidence": 0.87
+ },
+ "BIND_EUICC_SERVICE": {
+  "score": 0.29,
+  "confidence": 0.86
+ },
+ "BIND_EXPLICIT_HEALTH_CHECK_SERVICE": {
+  "score": 0.19,
+  "confidence": 0.92
+ },
+ "BIND_EXTERNAL_STORAGE_SERVICE": {
+  "score": 0.4,
+  "confidence": 0.8
+ },
+ "BIND_FIELD_CLASSIFICATION_SERVICE": {
+  "score": 0.23,
+  "confidence": 0.9
+ },
+ "BIND_GBA_SERVICE": {
+  "score": 0.24,
+  "confidence": 0.89
+ },
+ "BIND_HOTWORD_DETECTION_SERVICE": {
+  "score": 0.44,
+  "confidence": 0.8
+ },
+ "BIND_IMS_SERVICE": {
+  "score": 0.76,
+  "confidence": 0.72
+ },
+ "BIND_INTRUSION_DETECTION_EVENT_TRANSPORT_SERVICE": {
+  "score": 0.19,
+  "confidence": 0.92
+ },
+ "BIND_KEYGUARD_APPWIDGET": {
+  "score": 0.39,
+  "confidence": 0.81
+ },
+ "BIND_MUSIC_RECOGNITION_SERVICE": {
+  "score": 0.43,
+  "confidence": 0.8
+ },
+ "BIND_NETWORK_RECOMMENDATION_SERVICE": {
+  "score": 0.39,
+  "confidence": 0.81
+ },
+ "BIND_NOTIFICATION_ASSISTANT_SERVICE": {
+  "score": 0.57,
+  "confidence": 0.72
+ },
+ "BIND_ON_DEVICE_INTELLIGENCE_SERVICE": {
+  "score": 0.35,
+  "confidence": 0.84
+ },
+ "BIND_ON_DEVICE_SANDBOXED_INFERENCE_SERVICE": {
+  "score": 0.18,
+  "confidence": 0.92
+ },
+ "BIND_PHONE_ACCOUNT_SUGGESTION_SERVICE": {
+  "score": 0.28,
+  "confidence": 0.87
+ },
+ "BIND_POPULATION_DENSITY_PROVIDER_SERVICE": {
+  "score": 0.13,
+  "confidence": 0.94
+ },
+ "BIND_PRINT_RECOMMENDATION_SERVICE": {
+  "score": 0.23,
+  "confidence": 0.9
+ },
+ "BIND_REMOTE_LOCKSCREEN_VALIDATION_SERVICE": {
+  "score": 0.25,
+  "confidence": 0.88
+ },
+ "BIND_RESOLVER_RANKER_SERVICE": {
+  "score": 0.29,
+  "confidence": 0.88
+ },
+ "CONTROL_KEYGUARD_SECURE_NOTIFICATIONS": {
+  "score": 0.53,
+  "confidence": 0.74
+ },
+ "CONTROL_OEM_PAID_NETWORK_PREFERENCE": {
+  "score": 0.24,
+  "confidence": 0.9
+ },
+ "CONTROL_VPN": {
+  "score": 0.98,
+  "confidence": 0.64
+ },
+ "COPY_ACCOUNTS": {
+  "score": 0.6,
+  "confidence": 0.71
+ },
+ "CREATE_USERS": {
+  "score": 0.37,
+  "confidence": 0.84
+ },
+ "CREATE_VIRTUAL_DEVICE": {
+  "score": 0.33,
+  "confidence": 0.86
+ },
+ "CRYPT_KEEPER": {
+  "score": 0.31,
+  "confidence": 0.84
+ },
+ "DEVICE_POWER": {
+  "score": 1.37,
+  "confidence": 0.7
+ },
+ "DISABLE_SYSTEM_SOUND_EFFECTS": {
+  "score": 0.73,
+  "confidence": 0.7
+ },
+ "DISPATCH_PROVISIONING_MESSAGE": {
+  "score": 0.37,
+  "confidence": 0.82
+ },
+ "DOMAIN_VERIFICATION_AGENT": {
+  "score": 0.26,
+  "confidence": 0.9
+ },
+ "DYNAMIC_INSTRUMENTATION": {
+  "score": 0.41,
+  "confidence": 0.8
+ },
+ "EMBED_ANY_APP_IN_UNTRUSTED_MODE": {
+  "score": 0.18,
+  "confidence": 0.92
+ },
+ "EMERGENCY_INSTALL_PACKAGES": {
+  "score": 0.59,
+  "confidence": 0.7
+ },
+ "ENTER_CAR_MODE_PRIORITIZED": {
+  "score": 0.26,
+  "confidence": 0.88
+ },
+ "EXECUTE_APP_FUNCTIONS": {
+  "score": 0.18,
+  "confidence": 0.93
+ },
+ "EXECUTE_APP_FUNCTIONS_TRUSTED": {
+  "score": 0.26,
+  "confidence": 0.88
+ },
+ "EXEMPT_FROM_AUDIO_RECORD_RESTRICTIONS": {
+  "score": 0.28,
+  "confidence": 0.88
+ },
+ "FORCE_BACK": {
+  "score": 0.52,
+  "confidence": 0.74
+ },
+ "GET_APP_METADATA": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ "GET_APP_OPS_STATS": {
+  "score": 0.76,
+  "confidence": 0.72
+ },
+ "GET_BACKGROUND_INSTALLED_PACKAGES": {
+  "score": 0.87,
+  "confidence": 0.71
+ },
+ "GET_BINDING_UID_IMPORTANCE": {
+  "score": 0.2,
+  "confidence": 0.91
+ },
+ "GET_HISTORICAL_APP_OPS_STATS": {
+  "score": 0.51,
+  "confidence": 0.76
+ },
+ "GET_PROCESS_STATE_AND_OOM_SCORE": {
+  "score": 0.3,
+  "confidence": 0.86
+ },
+ "CAMERA_HEADLESS_SYSTEM_USER": {
+  "score": 0.25,
+  "confidence": 0.88
+ },
+ "CAMERA_OPEN_CLOSE_LISTENER": {
+  "score": 0.31,
+  "confidence": 0.84
+ },
+ "CAMERA_PRIVACY_ALLOWLIST": {
+  "score": 0.2,
+  "confidence": 0.92
+ },
+ "CAPTURE_AUDIO_HOTWORD": {
+  "score": 0.58,
+  "confidence": 0.7
+ },
+ "CAPTURE_CONSENTLESS_BUGREPORT_DELEGATED_CONSENT": {
+  "score": 0.1,
+  "confidence": 0.98
+ },
+ "CAPTURE_CONSENTLESS_BUGREPORT_ON_USERDEBUG_BUILD": {
+  "score": 0.33,
+  "confidence": 0.84
+ },
+ "CAPTURE_MEDIA_OUTPUT": {
+  "score": 0.54,
+  "confidence": 0.75
+ },
+ "CAPTURE_TUNER_AUDIO_INPUT": {
+  "score": 0.3,
+  "confidence": 0.86
+ },
+ "CAPTURE_TV_INPUT": {
+  "score": 0.33,
+  "confidence": 0.84
+ },
+ "CAPTURE_VOICE_COMMUNICATION_OUTPUT": {
+  "score": 0.34,
+  "confidence": 0.86
+ },
+ "CHANGE_APP_IDLE_STATE": {
+  "score": 0.43,
+  "confidence": 0.8
+ },
+ "CHANGE_APP_LAUNCH_TIME_ESTIMATE": {
+  "score": 0.24,
+  "confidence": 0.89
+ },
+ "CHANGE_DEVICE_IDLE_TEMP_WHITELIST": {
+  "score": 0.22,
+  "confidence": 0.9
+ },
+ "CHECK_REMOTE_LOCKSCREEN": {
+  "score": 0.32,
+  "confidence": 0.84
+ },
+ "CLEAR_APP_USER_DATA": {
+  "score": 0.8,
+  "confidence": 0.63
+ },
+ "COMPANION_APPROVE_WIFI_CONNECTIONS": {
+  "score": 0.36,
+  "confidence": 0.82
+ },
+ "CONFIGURE_DISPLAY_BRIGHTNESS": {
+  "score": 1.12,
+  "confidence": 0.7
+ },
+ "CONFIGURE_FACTORY_RESET_PROTECTION": {
+  "score": 0.43,
+  "confidence": 0.79
+ },
+ "CONFIGURE_INTERACT_ACROSS_PROFILES": {
+  "score": 0.25,
+  "confidence": 0.89
+ },
+ "CONNECTIVITY_INTERNAL": {
+  "score": 0.52,
+  "confidence": 0.74
+ },
+ "CONNECTIVITY_USE_RESTRICTED_NETWORKS": {
+  "score": 0.62,
+  "confidence": 0.71
+ },
+ "CONTROL_DEVICE_LIGHTS": {
+  "score": 0.59,
+  "confidence": 0.72
+ },
+ "CONTROL_DISPLAY_COLOR_TRANSFORMS": {
+  "score": 0.33,
+  "confidence": 0.84
+ },
+ "CONTROL_DISPLAY_SATURATION": {
+  "score": 0.27,
+  "confidence": 0.88
+ },
+ "CONTROL_INCALL_EXPERIENCE": {
+  "score": 0.67,
+  "confidence": 0.66
+ },
+ "MANAGE_ENHANCED_CONFIRMATION_STATES": {
+  "score": 0.21,
+  "confidence": 0.92
+ },
+ "MANAGE_ETHERNET_NETWORKS": {
+  "score": 0.77,
+  "confidence": 0.62
+ },
+ "MANAGE_FACTORY_RESET_PROTECTION": {
+  "score": 0.57,
+  "confidence": 0.73
+ },
+ "MANAGE_GAME_ACTIVITY": {
+  "score": 0.44,
+  "confidence": 0.8
+ },
+ "MANAGE_GAME_MODE": {
+  "score": 0.29,
+  "confidence": 0.88
+ },
+ "MANAGE_GLOBAL_PICTURE_QUALITY_SERVICE": {
+  "score": 0.12,
+  "confidence": 0.96
+ },
+ "MANAGE_GLOBAL_SOUND_QUALITY_SERVICE": {
+  "score": 0.14,
+  "confidence": 0.96
+ },
+ "MANAGE_HOTWORD_DETECTION": {
+  "score": 0.48,
+  "confidence": 0.78
+ },
+ "MANAGE_INTRUSION_DETECTION_STATE": {
+  "score": 0.2,
+  "confidence": 0.92
+ },
+ "MANAGE_IPSEC_TUNNELS": {
+  "score": 0.29,
+  "confidence": 0.86
+ },
+ "MANAGE_LOW_POWER_STANDBY": {
+  "score": 0.6,
+  "confidence": 0.69
+ },
+ "MANAGE_MUSIC_RECOGNITION": {
+  "score": 0.45,
+  "confidence": 0.78
+ },
+ "MANAGE_NOTIFICATION_LISTENERS": {
+  "score": 1.04,
+  "confidence": 0.76
+ },
+ "MANAGE_ONE_TIME_PERMISSION_SESSIONS": {
+  "score": 0.34,
+  "confidence": 0.86
+ },
+ "MANAGE_PROFILE_AND_DEVICE_OWNERS": {
+  "score": 0.64,
+  "confidence": 0.7
+ },
+ "MANAGE_ROLE_HOLDERS": {
+  "score": 0.37,
+  "confidence": 0.82
+ },
+ "MANAGE_ROLLBACKS": {
+  "score": 0.25,
+  "confidence": 0.88
+ },
+ "MANAGE_ROTATION_RESOLVER": {
+  "score": 0.27,
+  "confidence": 0.88
+ },
+ "MANAGE_SAFETY_CENTER": {
+  "score": 0.25,
+  "confidence": 0.89
+ },
+ "MANAGE_SEARCH_UI": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "MANAGE_SECURE_LOCK_DEVICE": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ "MANAGE_SENSOR_PRIVACY": {
+  "score": 0.58,
+  "confidence": 0.7
+ },
+ "MANAGE_SMARTSPACE": {
+  "score": 0.3,
+  "confidence": 0.85
+ },
+ "MANAGE_SOUND_TRIGGER": {
+  "score": 0.47,
+  "confidence": 0.78
+ },
+ "MANAGE_SPEECH_RECOGNITION": {
+  "score": 1.11,
+  "confidence": 0.76
+ },
+ "LOCATION_BYPASS": {
+  "score": 0.51,
+  "confidence": 0.76
+ },
+ "LOCK_DEVICE": {
+  "score": 0.85,
+  "confidence": 0.59
+ },
+ "LOG_FOREGROUND_RESOURCE_USE": {
+  "score": 0.29,
+  "confidence": 0.86
+ },
+ "LOOP_RADIO": {
+  "score": 0.41,
+  "confidence": 0.81
+ },
+ "MANAGE_ACCESSIBILITY": {
+  "score": 1.33,
+  "confidence": 0.72
+ },
+ "MANAGE_ACTIVITY_STACKS": {
+  "score": 0.66,
+  "confidence": 0.67
+ },
+ "MANAGE_ACTIVITY_TASKS": {
+  "score": 0.94,
+  "confidence": 0.74
+ },
+ "MANAGE_ADVANCED_PROTECTION_MODE": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "MANAGE_APP_HIBERNATION": {
+  "score": 0.5,
+  "confidence": 0.74
+ },
+ "MANAGE_APP_OPS_RESTRICTIONS": {
+  "score": 0.88,
+  "confidence": 0.72
+ },
+ "MANAGE_APP_PREDICTIONS": {
+  "score": 0.44,
+  "confidence": 0.8
+ },
+ "MANAGE_APP_TOKENS": {
+  "score": 0.42,
+  "confidence": 0.8
+ },
+ "MANAGE_AUTO_FILL": {
+  "score": 0.99,
+  "confidence": 0.76
+ },
+ "MANAGE_BLUETOOTH_WHEN_WIRELESS_CONSENT_REQUIRED": {
+  "score": 0.44,
+  "confidence": 0.78
+ },
+ "MANAGE_CARRIER_OEM_UNLOCK_STATE": {
+  "score": 0.22,
+  "confidence": 0.9
+ },
+ "MANAGE_CA_CERTIFICATES": {
+  "score": 0.58,
+  "confidence": 0.72
+ },
+ "MANAGE_CLIPBOARD_ACCESS_NOTIFICATION": {
+  "score": 0.64,
+  "confidence": 0.69
+ },
+ "MANAGE_CLOUDSEARCH": {
+  "score": 0.24,
+  "confidence": 0.88
+ },
+ "MANAGE_CONTENT_CAPTURE": {
+  "score": 0.49,
+  "confidence": 0.76
+ },
+ "MANAGE_CONTENT_SUGGESTIONS": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ "MANAGE_DEBUGGING": {
+  "score": 0.64,
+  "confidence": 0.69
+ },
+ "MANAGE_DEFAULT_APPLICATIONS": {
+  "score": 1.26,
+  "confidence": 0.72
+ },
+ "MANAGE_DEVICE_ADMINS": {
+  "score": 1.05,
+  "confidence": 0.74
+ },
+ "MANAGE_DEVICE_POLICY_APP_EXEMPTIONS": {
+  "score": 0.23,
+  "confidence": 0.89
+ },
+ "MANAGE_DEVICE_POLICY_AUDIT_LOGGING": {
+  "score": 0.22,
+  "confidence": 0.9
+ },
+ "GET_RUNTIME_PERMISSIONS": {
+  "score": 0.71,
+  "confidence": 0.68
+ },
+ "GET_TOP_ACTIVITY_INFO": {
+  "score": 0.49,
+  "confidence": 0.77
+ },
+ "GRANT_PROFILE_OWNER_DEVICE_IDS_ACCESS": {
+  "score": 0.18,
+  "confidence": 0.92
+ },
+ "GRANT_RUNTIME_PERMISSIONS_TO_TELEPHONY_DEFAULTS": {
+  "score": 0.22,
+  "confidence": 0.9
+ },
+ "HANDLE_CAR_MODE_CHANGES": {
+  "score": 0.48,
+  "confidence": 0.78
+ },
+ "HARDWARE_TEST": {
+  "score": 0.41,
+  "confidence": 0.8
+ },
+ "HDMI_CEC": {
+  "score": 0.33,
+  "confidence": 0.84
+ },
+ "HIDE_NON_SYSTEM_OVERLAY_WINDOWS": {
+  "score": 0.54,
+  "confidence": 0.76
+ },
+ "INSTALL_DEPENDENCY_SHARED_LIBRARIES": {
+  "score": 0.28,
+  "confidence": 0.89
+ },
+ "INSTALL_DPC_PACKAGES": {
+  "score": 0.37,
+  "confidence": 0.83
+ },
+ "INSTALL_DYNAMIC_SYSTEM": {
+  "score": 0.34,
+  "confidence": 0.85
+ },
+ "INSTALL_EXISTING_PACKAGES": {
+  "score": 0.67,
+  "confidence": 0.67
+ },
+ "INSTALL_GRANT_RUNTIME_PERMISSIONS": {
+  "score": 0.62,
+  "confidence": 0.72
+ },
+ "INSTALL_LOCATION_TIME_ZONE_PROVIDER_SERVICE": {
+  "score": 0.33,
+  "confidence": 0.84
+ },
+ "INSTALL_PACKAGE_UPDATES": {
+  "score": 1.05,
+  "confidence": 0.62
+ },
+ "INSTALL_SELF_UPDATES": {
+  "score": 0.66,
+  "confidence": 0.69
+ },
+ "INTENT_FILTER_VERIFICATION_AGENT": {
+  "score": 0.24,
+  "confidence": 0.9
+ },
+ "INTERNAL_SYSTEM_WINDOW": {
+  "score": 0.34,
+  "confidence": 0.83
+ },
+ "INVOKE_CARRIER_SETUP": {
+  "score": 0.21,
+  "confidence": 0.9
+ },
+ "KEYPHRASE_ENROLLMENT_APPLICATION": {
+  "score": 0.26,
+  "confidence": 0.89
+ },
+ "KILL_ALL_BACKGROUND_PROCESSES": {
+  "score": 1.0,
+  "confidence": 0.5
+ },
+ "KILL_UID": {
+  "score": 0.43,
+  "confidence": 0.8
+ },
+ "LAUNCH_DEVICE_MANAGER_SETUP": {
+  "score": 0.63,
+  "confidence": 0.69
+ },
+ "LAUNCH_PERMISSION_SETTINGS": {
+  "score": 1.52,
+  "confidence": 0.48
+ },
+ "LOCAL_MAC_ADDRESS": {
+  "score": 1.26,
+  "confidence": 0.71
+ },
+ "MANAGE_SUBSCRIPTION_PLANS": {
+  "score": 0.44,
+  "confidence": 0.78
+ },
+ "MANAGE_SUBSCRIPTION_USER_ASSOCIATION": {
+  "score": 0.31,
+  "confidence": 0.86
+ },
+ "MANAGE_TEST_NETWORKS": {
+  "score": 0.68,
+  "confidence": 0.68
+ },
+ "MANAGE_TIME_AND_ZONE_DETECTION": {
+  "score": 0.57,
+  "confidence": 0.72
+ },
+ "MANAGE_UI_TRANSLATION": {
+  "score": 0.31,
+  "confidence": 0.86
+ },
+ "MANAGE_USB": {
+  "score": 1.09,
+  "confidence": 0.76
+ },
+ "MANAGE_USER_OEM_UNLOCK_STATE": {
+  "score": 0.32,
+  "confidence": 0.85
+ },
+ "MANAGE_VOICE_KEYPHRASES": {
+  "score": 0.59,
+  "confidence": 0.72
+ },
+ "MANAGE_WALLPAPER_EFFECTS_GENERATION": {
+  "score": 0.18,
+  "confidence": 0.93
+ },
+ "MANAGE_WEAK_ESCROW_TOKEN": {
+  "score": 0.1,
+  "confidence": 0.96
+ },
+ "MANAGE_WEARABLE_SENSING_SERVICE": {
+  "score": 0.32,
+  "confidence": 0.86
+ },
+ "MANAGE_WIFI_COUNTRY_CODE": {
+  "score": 0.51,
+  "confidence": 0.76
+ },
+ "MARK_DEVICE_ORGANIZATION_OWNED": {
+  "score": 0.41,
+  "confidence": 0.81
+ },
+ "MEDIA_RESOURCE_OVERRIDE_PID": {
+  "score": 0.18,
+  "confidence": 0.92
+ },
+ "MIGRATE_HEALTH_CONNECT_DATA": {
+  "score": 0.26,
+  "confidence": 0.89
+ },
+ "MODIFY_APPWIDGET_BIND_PERMISSIONS": {
+  "score": 0.48,
+  "confidence": 0.76
+ },
+ "MODIFY_AUDIO_ROUTING": {
+  "score": 0.68,
+  "confidence": 0.73
+ },
+ "MODIFY_AUDIO_SETTINGS_PRIVILEGED": {
+  "score": 0.37,
+  "confidence": 0.82
+ },
+ "MODIFY_CELL_BROADCASTS": {
+  "score": 0.65,
+  "confidence": 0.68
+ },
+ "MODIFY_DAY_NIGHT_MODE": {
+  "score": 0.7,
+  "confidence": 0.66
+ },
+ "MODIFY_NETWORK_ACCOUNTING": {
+  "score": 0.68,
+  "confidence": 0.67
+ },
+ "MODIFY_PARENTAL_CONTROLS": {
+  "score": 0.52,
+  "confidence": 0.74
+ },
+ "MODIFY_QUIET_MODE": {
+  "score": 1.04,
+  "confidence": 0.76
+ },
+ "MODIFY_SETTINGS_OVERRIDEABLE_BY_RESTORE": {
+  "score": 0.27,
+  "confidence": 0.86
+ },
+ "MONITOR_DEVICE_CONFIG_ACCESS": {
+  "score": 0.56,
+  "confidence": 0.72
+ },
+ "MOVE_PACKAGE": {
+  "score": 1.06,
+  "confidence": 0.72
+ },
+ "NETWORK_AIRPLANE_MODE": {
+  "score": 1.17,
+  "confidence": 0.67
+ },
+ "NETWORK_CARRIER_PROVISIONING": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "NETWORK_FACTORY": {
+  "score": 0.81,
+  "confidence": 0.62
+ },
+ "NETWORK_MANAGED_PROVISIONING": {
+  "score": 0.4,
+  "confidence": 0.82
+ },
+ "NETWORK_SCAN": {
+  "score": 1.05,
+  "confidence": 0.48
+ },
+ "NETWORK_SETTINGS": {
+  "score": 1.95,
+  "confidence": 0.5
+ },
+ "NETWORK_SETUP_WIZARD": {
+  "score": 0.27,
+  "confidence": 0.85
+ },
+ "NETWORK_SIGNAL_STRENGTH_WAKEUP": {
+  "score": 0.73,
+  "confidence": 0.64
+ },
+ "NETWORK_STACK": {
+  "score": 0.69,
+  "confidence": 0.65
+ },
+ "NETWORK_STATS_PROVIDER": {
+  "score": 0.75,
+  "confidence": 0.63
+ },
+ "NFC_SET_CONTROLLER_ALWAYS_ON": {
+  "score": 0.19,
+  "confidence": 0.92
+ },
+ "NOTIFICATION_DURING_SETUP": {
+  "score": 0.46,
+  "confidence": 0.78
+ },
+ "NOTIFY_TV_INPUTS": {
+  "score": 0.33,
+  "confidence": 0.84
+ },
+ "OBSERVE_APP_USAGE": {
+  "score": 0.86,
+  "confidence": 0.68
+ },
+ "OBSERVE_NETWORK_POLICY": {
+  "score": 0.97,
+  "confidence": 0.72
+ },
+ "OBSERVE_ROLE_HOLDERS": {
+  "score": 0.22,
+  "confidence": 0.9
+ },
+ "OBSERVE_SENSOR_PRIVACY": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ "OPEN_ACCESSIBILITY_DETAILS_SETTINGS": {
+  "score": 0.57,
+  "confidence": 0.73
+ },
+ "OVERRIDE_COMPAT_CHANGE_CONFIG_ON_RELEASE_BUILD": {
+  "score": 0.19,
+  "confidence": 0.92
+ },
+ "OVERRIDE_SYSTEM_KEY_BEHAVIOR_IN_FOCUSED_WINDOW": {
+  "score": 0.21,
+  "confidence": 0.91
+ },
+ "PACKAGE_VERIFICATION_AGENT": {
+  "score": 0.62,
+  "confidence": 0.69
+ },
+ "PACKET_KEEPALIVE_OFFLOAD": {
+  "score": 0.28,
+  "confidence": 0.88
+ },
+ "PEERS_MAC_ADDRESS": {
+  "score": 0.83,
+  "confidence": 0.6
+ },
+ "PERFORM_CDMA_PROVISIONING": {
+  "score": 0.24,
+  "confidence": 0.9
+ },
+ "READ_GLOBAL_APP_SEARCH_DATA": {
+  "score": 0.33,
+  "confidence": 0.85
+ },
+ "READ_INSTALLED_SESSION_PATHS": {
+  "score": 0.21,
+  "confidence": 0.9
+ },
+ "READ_INSTALL_SESSIONS": {
+  "score": 0.56,
+  "confidence": 0.74
+ },
+ "READ_INTRUSION_DETECTION_STATE": {
+  "score": 0.18,
+  "confidence": 0.92
+ },
+ "READ_NETWORK_USAGE_HISTORY": {
+  "score": 0.94,
+  "confidence": 0.71
+ },
+ "READ_OEM_UNLOCK_STATE": {
+  "score": 0.36,
+  "confidence": 0.83
+ },
+ "READ_PEOPLE_DATA": {
+  "score": 0.54,
+  "confidence": 0.72
+ },
+ "READ_PRINT_SERVICES": {
+  "score": 0.73,
+  "confidence": 0.7
+ },
+ "READ_PRINT_SERVICE_RECOMMENDATIONS": {
+  "score": 0.25,
+  "confidence": 0.89
+ },
+ "READ_PROJECTION_STATE": {
+  "score": 0.35,
+  "confidence": 0.85
+ },
+ "READ_RESTRICTED_STATS": {
+  "score": 0.38,
+  "confidence": 0.84
+ },
+ "READ_RUNTIME_PROFILES": {
+  "score": 0.31,
+  "confidence": 0.85
+ },
+ "READ_SAFETY_CENTER_STATUS": {
+  "score": 0.23,
+  "confidence": 0.9
+ },
+ "READ_SEARCH_INDEXABLES": {
+  "score": 0.58,
+  "confidence": 0.72
+ },
+ "READ_SUBSCRIPTION_PLANS": {
+  "score": 0.48,
+  "confidence": 0.78
+ },
+ "READ_SYSTEM_GRAMMATICAL_GENDER": {
+  "score": 0.15,
+  "confidence": 0.97
+ },
+ "READ_SYSTEM_UPDATE_INFO": {
+  "score": 0.31,
+  "confidence": 0.86
+ },
+ "READ_WALLPAPER_INTERNAL": {
+  "score": 0.3,
+  "confidence": 0.86
+ },
+ "READ_WIFI_CREDENTIAL": {
+  "score": 1.0,
+  "confidence": 0.64
+ },
+ "READ_WRITE_SYNC_DISABLED_MODE_CONFIG": {
+  "score": 0.19,
+  "confidence": 0.94
+ },
+ "REAL_GET_TASKS": {
+  "score": 0.86,
+  "confidence": 0.73
+ },
+ "RECEIVE_BLUETOOTH_MAP": {
+  "score": 0.42,
+  "confidence": 0.81
+ },
+ "RECEIVE_DATA_ACTIVITY_CHANGE": {
+  "score": 0.51,
+  "confidence": 0.74
+ },
+ "RECEIVE_DEVICE_CUSTOMIZATION_READY": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "RECEIVE_EMERGENCY_BROADCAST": {
+  "score": 0.72,
+  "confidence": 0.7
+ },
+ "RECEIVE_SANDBOX_TRIGGER_AUDIO": {
+  "score": 0.15,
+  "confidence": 0.95
+ },
+ "RECEIVE_SENSITIVE_NOTIFICATIONS": {
+  "score": 0.66,
+  "confidence": 0.66
+ },
+ "RECEIVE_WIFI_CREDENTIAL_CHANGE": {
+  "score": 0.46,
+  "confidence": 0.78
+ },
+ "RECORD_BACKGROUND_AUDIO": {
+  "score": 1.44,
+  "confidence": 0.68
+ },
+ "RECOVERY": {
+  "score": 0.41,
+  "confidence": 0.82
+ },
+ "RECOVER_KEYSTORE": {
+  "score": 0.31,
+  "confidence": 0.86
+ },
+ "REGISTER_CALL_PROVIDER": {
+  "score": 0.45,
+  "confidence": 0.78
+ },
+ "REGISTER_CONNECTION_MANAGER": {
+  "score": 0.7,
+  "confidence": 0.66
+ },
+ "REGISTER_NSD_OFFLOAD_ENGINE": {
+  "score": 0.12,
+  "confidence": 0.94
+ },
+ "REGISTER_SIM_SUBSCRIPTION": {
+  "score": 0.58,
+  "confidence": 0.7
+ },
+ "REGISTER_STATS_PULL_ATOM": {
+  "score": 0.31,
+  "confidence": 0.85
+ },
+ "REMOTE_DISPLAY_PROVIDER": {
+  "score": 0.53,
+  "confidence": 0.75
+ },
+ "REMOVE_ACCOUNTS": {
+  "score": 1.39,
+  "confidence": 0.7
+ },
+ "REMOVE_DRM_CERTIFICATES": {
+  "score": 0.25,
+  "confidence": 0.88
+ },
+ "REMOVE_TASKS": {
+  "score": 0.96,
+  "confidence": 0.52
+ },
+ "RENOUNCE_PERMISSIONS": {
+  "score": 0.15,
+  "confidence": 0.96
+ },
+ "REPORT_USAGE_STATS": {
+  "score": 1.2,
+  "confidence": 0.76
+ },
+ "REQUEST_NETWORK_SCORES": {
+  "score": 0.54,
+  "confidence": 0.76
+ },
+ "REQUEST_NOTIFICATION_ASSISTANT_SERVICE": {
+  "score": 0.69,
+  "confidence": 0.66
+ },
+ "RESET_PASSWORD": {
+  "score": 0.28,
+  "confidence": 0.86
+ },
+ "RESTART_WIFI_SUBSYSTEM": {
+  "score": 0.46,
+  "confidence": 0.76
+ },
+ "RESTORE_HEALTH_CONNECT_DATA_AND_SETTINGS": {
+  "score": 0.75,
+  "confidence": 0.63
+ },
+ "RESTORE_RUNTIME_PERMISSIONS": {
+  "score": 1.02,
+  "confidence": 0.66
+ },
+ "RESTRICTED_VR_ACCESS": {
+  "score": 0.27,
+  "confidence": 0.88
+ },
+ "RETRIEVE_WINDOW_CONTENT": {
+  "score": 0.75,
+  "confidence": 0.73
+ },
+ "PERFORM_IMS_SINGLE_REGISTRATION": {
+  "score": 0.2,
+  "confidence": 0.9
+ },
+ "PERFORM_SIM_ACTIVATION": {
+  "score": 0.64,
+  "confidence": 0.7
+ },
+ "PERMISSION_MAINLINE_NETWORK_STACK": {
+  "score": 0.28,
+  "confidence": 0.85
+ },
+ "POWER_SAVER": {
+  "score": 1.09,
+  "confidence": 0.61
+ },
+ "PREPARE_FACTORY_RESET": {
+  "score": 0.4,
+  "confidence": 0.81
+ },
+ "PROVIDE_DEFAULT_ENABLED_CREDENTIAL_SERVICE": {
+  "score": 0.2,
+  "confidence": 0.92
+ },
+ "PROVIDE_RESOLVER_RANKER_SERVICE": {
+  "score": 0.31,
+  "confidence": 0.85
+ },
+ "PROVIDE_TRUST_AGENT": {
+  "score": 0.35,
+  "confidence": 0.82
+ },
+ "PROVISION_DEMO_DEVICE": {
+  "score": 0.25,
+  "confidence": 0.9
+ },
+ "QUARANTINE_APPS": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "QUERY_ADMIN_POLICY": {
+  "score": 0.48,
+  "confidence": 0.78
+ },
+ "QUERY_CLONED_APPS": {
+  "score": 0.34,
+  "confidence": 0.85
+ },
+ "QUERY_DEVICE_STOLEN_STATE": {
+  "score": 0.31,
+  "confidence": 0.86
+ },
+ "QUERY_TIME_ZONE_RULES": {
+  "score": 0.61,
+  "confidence": 0.72
+ },
+ "QUERY_USERS": {
+  "score": 0.67,
+  "confidence": 0.66
+ },
+ "RADIO_SCAN_WITHOUT_LOCATION": {
+  "score": 0.41,
+  "confidence": 0.8
+ },
+ "READ_ACTIVE_EMERGENCY_SESSION": {
+  "score": 0.2,
+  "confidence": 0.9
+ },
+ "READ_APP_SPECIFIC_LOCALES": {
+  "score": 0.27,
+  "confidence": 0.89
+ },
+ "READ_BLOCKED_NUMBERS": {
+  "score": 0.71,
+  "confidence": 0.64
+ },
+ "READ_CARRIER_APP_INFO": {
+  "score": 0.39,
+  "confidence": 0.82
+ },
+ "READ_CELL_BROADCASTS": {
+  "score": 0.94,
+  "confidence": 0.74
+ },
+ "READ_CLIPBOARD_IN_BACKGROUND": {
+  "score": 0.73,
+  "confidence": 0.71
+ },
+ "READ_CONTENT_RATING_SYSTEMS": {
+  "score": 0.32,
+  "confidence": 0.84
+ },
+ "READ_DEVICE_CONFIG": {
+  "score": 0.67,
+  "confidence": 0.7
+ },
+ "READ_DREAM_STATE": {
+  "score": 0.4,
+  "confidence": 0.8
+ },
+ "SET_VOLUME_KEY_LONG_PRESS_LISTENER": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "SET_WALLPAPER_COMPONENT": {
+  "score": 0.31,
+  "confidence": 0.86
+ },
+ "SET_WALLPAPER_DIM_AMOUNT": {
+  "score": 0.2,
+  "confidence": 0.92
+ },
+ "SHOW_CUSTOMIZED_RESOLVER": {
+  "score": 0.32,
+  "confidence": 0.84
+ },
+ "SHOW_KEYGUARD_MESSAGE": {
+  "score": 0.41,
+  "confidence": 0.8
+ },
+ "SIGNAL_REBOOT_READINESS": {
+  "score": 0.22,
+  "confidence": 0.92
+ },
+ "SINGLE_USER_TIS_ACCESS": {
+  "score": 0.27,
+  "confidence": 0.88
+ },
+ "SOUND_TRIGGER_RUN_IN_BATTERY_SAVER": {
+  "score": 0.31,
+  "confidence": 0.86
+ },
+ "STAGE_HEALTH_CONNECT_REMOTE_DATA": {
+  "score": 0.27,
+  "confidence": 0.88
+ },
+ "START_ACTIVITIES_FROM_BACKGROUND": {
+  "score": 1.27,
+  "confidence": 0.68
+ },
+ "START_CROSS_PROFILE_ACTIVITIES": {
+  "score": 0.59,
+  "confidence": 0.72
+ },
+ "START_REVIEW_PERMISSION_DECISIONS": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "START_TASKS_FROM_RECENTS": {
+  "score": 0.48,
+  "confidence": 0.78
+ },
+ "START_VIBRATION_SESSIONS": {
+  "score": 0.69,
+  "confidence": 0.66
+ },
+ "STATUS_BAR_SERVICE": {
+  "score": 1.12,
+  "confidence": 0.7
+ },
+ "STOP_APP_SWITCHES": {
+  "score": 0.58,
+  "confidence": 0.72
+ },
+ "SUBSTITUTE_NOTIFICATION_APP_NAME": {
+  "score": 0.46,
+  "confidence": 0.8
+ },
+ "SUBSTITUTE_SHARE_TARGET_APP_NAME_AND_ICON": {
+  "score": 0.33,
+  "confidence": 0.82
+ },
+ "SUGGEST_EXTERNAL_TIME": {
+  "score": 0.34,
+  "confidence": 0.86
+ },
+ "SUSPEND_APPS": {
+  "score": 0.69,
+  "confidence": 0.66
+ },
+ "SYSTEM_APPLICATION_OVERLAY": {
+  "score": 1.42,
+  "confidence": 0.66
+ },
+ "SYSTEM_CAMERA": {
+  "score": 0.67,
+  "confidence": 0.66
+ },
+ "TETHER_PRIVILEGED": {
+  "score": 0.48,
+  "confidence": 0.76
+ },
+ "THREAD_NETWORK_PRIVILEGED": {
+  "score": 0.27,
+  "confidence": 0.87
+ },
+ "TIS_EXTENSION_INTERFACE": {
+  "score": 0.22,
+  "confidence": 0.91
+ },
+ "REVIEW_ACCESSIBILITY_SERVICES": {
+  "score": 0.8,
+  "confidence": 0.72
+ },
+ "REVOKE_RUNTIME_PERMISSIONS": {
+  "score": 0.36,
+  "confidence": 0.8
+ },
+ "ROTATE_SURFACE_FLINGER": {
+  "score": 0.4,
+  "confidence": 0.81
+ },
+ "SATELLITE_COMMUNICATION": {
+  "score": 0.57,
+  "confidence": 0.72
+ },
+ "SCHEDULE_PRIORITIZED_ALARM": {
+  "score": 1.01,
+  "confidence": 0.72
+ },
+ "SCORE_NETWORKS": {
+  "score": 0.64,
+  "confidence": 0.7
+ },
+ "SECURE_ELEMENT_PRIVILEGED_OPERATION": {
+  "score": 0.22,
+  "confidence": 0.9
+ },
+ "SEND_CATEGORY_CAR_NOTIFICATIONS": {
+  "score": 0.45,
+  "confidence": 0.78
+ },
+ "SEND_DEVICE_CUSTOMIZATION_READY": {
+  "score": 0.38,
+  "confidence": 0.84
+ },
+ "SEND_SAFETY_CENTER_UPDATE": {
+  "score": 0.47,
+  "confidence": 0.78
+ },
+ "SEND_SHOW_SUSPENDED_APP_DETAILS": {
+  "score": 0.31,
+  "confidence": 0.86
+ },
+ "SEND_SMS_NO_CONFIRMATION": {
+  "score": 1.29,
+  "confidence": 0.6
+ },
+ "SERIAL_PORT": {
+  "score": 0.84,
+  "confidence": 0.68
+ },
+ "SETUP_FSVERITY": {
+  "score": 0.32,
+  "confidence": 0.86
+ },
+ "SET_ACTIVITY_WATCHER": {
+  "score": 0.43,
+  "confidence": 0.78
+ },
+ "SET_CLIP_SOURCE": {
+  "score": 0.25,
+  "confidence": 0.89
+ },
+ "SET_DEFAULT_ACCOUNT_FOR_CONTACTS": {
+  "score": 0.5,
+  "confidence": 0.76
+ },
+ "SET_HARMFUL_APP_WARNINGS": {
+  "score": 0.42,
+  "confidence": 0.8
+ },
+ "SET_LOW_POWER_STANDBY_PORTS": {
+  "score": 0.18,
+  "confidence": 0.94
+ },
+ "SET_MEDIA_KEY_LISTENER": {
+  "score": 0.33,
+  "confidence": 0.84
+ },
+ "SET_ORIENTATION": {
+  "score": 0.88,
+  "confidence": 0.68
+ },
+ "SET_POINTER_SPEED": {
+  "score": 0.36,
+  "confidence": 0.84
+ },
+ "SET_SCREEN_COMPATIBILITY": {
+  "score": 0.64,
+  "confidence": 0.7
+ },
+ "SET_SYSTEM_AUDIO_CAPTION": {
+  "score": 0.23,
+  "confidence": 0.9
+ },
+ "SET_UNRESTRICTED_KEEP_CLEAR_AREAS": {
+  "score": 0.22,
+  "confidence": 0.88
+ },
+ "WRITE_BLOCKED_NUMBERS": {
+  "score": 0.76,
+  "confidence": 0.64
+ },
+ "WRITE_DEVICE_CONFIG": {
+  "score": 0.47,
+  "confidence": 0.79
+ },
+ "WRITE_DREAM_STATE": {
+  "score": 0.3,
+  "confidence": 0.88
+ },
+ "WRITE_EMBEDDED_SUBSCRIPTIONS": {
+  "score": 0.31,
+  "confidence": 0.86
+ },
+ "WRITE_OBB": {
+  "score": 1.51,
+  "confidence": 0.23
+ },
+ "WRITE_SECURITY_LOG": {
+  "score": 0.39,
+  "confidence": 0.83
+ },
+ "WRITE_VERIFICATION_STATE_E2EE_CONTACT_KEYS": {
+  "score": 0.11,
+  "confidence": 0.96
+ },
+ "TOGGLE_AUTOMOTIVE_PROJECTION": {
+  "score": 0.21,
+  "confidence": 0.9
+ },
+ "TRIGGER_LOST_MODE": {
+  "score": 0.36,
+  "confidence": 0.86
+ },
+ "TV_INPUT_HARDWARE": {
+  "score": 0.47,
+  "confidence": 0.78
+ },
+ "TV_VIRTUAL_REMOTE_CONTROLLER": {
+  "score": 0.48,
+  "confidence": 0.76
+ },
+ "UNLIMITED_SHORTCUTS_API_CALLS": {
+  "score": 0.07,
+  "confidence": 0.98
+ },
+ "UPDATE_APP_OPS_STATS": {
+  "score": 0.44,
+  "confidence": 0.8
+ },
+ "UPDATE_DEVICE_MANAGEMENT_RESOURCES": {
+  "score": 0.45,
+  "confidence": 0.76
+ },
+ "UPDATE_DOMAIN_VERIFICATION_USER_SELECTION": {
+  "score": 0.15,
+  "confidence": 0.93
+ },
+ "UPDATE_FONTS": {
+  "score": 0.47,
+  "confidence": 0.78
+ },
+ "UPDATE_LOCK": {
+  "score": 1.27,
+  "confidence": 0.72
+ },
+ "UPDATE_TIME_ZONE_RULES": {
+  "score": 0.4,
+  "confidence": 0.81
+ },
+ "UPGRADE_RUNTIME_PERMISSIONS": {
+  "score": 0.75,
+  "confidence": 0.63
+ },
+ "USER_ACTIVITY": {
+  "score": 0.76,
+  "confidence": 0.62
+ },
+ "USE_COLORIZED_NOTIFICATIONS": {
+  "score": 0.51,
+  "confidence": 0.75
+ },
+ "USE_ON_DEVICE_INTELLIGENCE": {
+  "score": 0.59,
+  "confidence": 0.73
+ },
+ "USE_RESERVED_DISK": {
+  "score": 0.19,
+  "confidence": 0.92
+ },
+ "UWB_PRIVILEGED": {
+  "score": 0.26,
+  "confidence": 0.88
+ },
+ "VIBRATE_VENDOR_EFFECTS": {
+  "score": 0.49,
+  "confidence": 0.76
+ },
+ "WHITELIST_AUTO_REVOKE_PERMISSIONS": {
+  "score": 0.32,
+  "confidence": 0.84
+ },
+ "WHITELIST_RESTRICTED_PERMISSIONS": {
+  "score": 0.22,
+  "confidence": 0.91
+ },
+ "WIFI_ACCESS_COEX_UNSAFE_CHANNELS": {
+  "score": 0.21,
+  "confidence": 0.9
+ },
+ "WIFI_SET_DEVICE_MOBILITY_STATE": {
+  "score": 0.28,
+  "confidence": 0.87
+ },
+ "WIFI_UPDATE_COEX_UNSAFE_CHANNELS": {
+  "score": 0.17,
+  "confidence": 0.92
+ },
+ "WIFI_UPDATE_USABILITY_STATS_SCORE": {
+  "score": 0.22,
+  "confidence": 0.9
+ },
+ "WRITE_ALLOWLISTED_DEVICE_CONFIG": {
+  "score": 0.34,
+  "confidence": 0.84
+ }
+}

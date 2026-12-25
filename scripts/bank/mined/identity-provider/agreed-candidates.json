@@ -1,0 +1,1672 @@
+{
+ "identity-provider": [
+  {
+   "name": "Active Directory",
+   "aliases": [
+    "Microsoft Active Directory",
+    "Active Directory Domain Services"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Okta",
+   "aliases": [
+    "Okta, Inc."
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Auth0",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Google Sign-In",
+   "aliases": [
+    "Google",
+    "Google Account",
+    "Google Login"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Microsoft Entra ID",
+   "aliases": [
+    "Entra ID",
+    "Azure AD",
+    "Azure Active Directory",
+    "Entra"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Microsoft account",
+   "aliases": [
+    "Microsoft"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Sign in with Apple",
+   "aliases": [
+    "Apple ID",
+    "Apple Account",
+    "Apple"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Keycloak",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "OpenLDAP",
+   "aliases": [
+    "slapd"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Amazon Cognito",
+   "aliases": [
+    "Cognito",
+    "AWS Cognito"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "OneLogin",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Ping Identity",
+   "aliases": [
+    "Ping",
+    "PingID",
+    "PingFederate"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "FreeIPA",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Shibboleth",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "AD FS",
+   "aliases": [
+    "Active Directory Federation Services"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Apereo CAS",
+   "aliases": [
+    "CAS",
+    "Central Authentication Service"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Network Information Service",
+   "aliases": [
+    "NIS",
+    "Yellow Pages",
+    "NIS+"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Azure AD B2C",
+   "aliases": [
+    "Azure Active Directory B2C"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Authentik",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Atlassian Crowd",
+   "aliases": [
+    "Crowd"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "OpenStack Keystone",
+   "aliases": [
+    "Keystone"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Asgardeo",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Beyond Identity",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "BoxyHQ",
+   "aliases": [
+    "SAML Jackson",
+    "Ory Polis"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Descope",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Duende IdentityServer",
+   "aliases": [
+    "IdentityServer",
+    "IdentityServer4",
+    "Duende"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Frontegg",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FusionAuth",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Kinde",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Logto",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Ory",
+   "aliases": [
+    "Ory Hydra",
+    "Ory Kratos",
+    "Hydra"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Osso",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Passage",
+   "aliases": [
+    "Passage by 1Password"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "United Effects",
+   "aliases": [
+    "UnitedEffects Core"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "WorkOS",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Zitadel",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Casdoor",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CILogon",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ClassLink",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Clever",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "EGI Check-in",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "e-INFRA CZ",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Gen3 Fence",
+   "aliases": [
+    "Fence"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Globus Auth",
+   "aliases": [
+    "Globus"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Helmholtz AAI",
+   "aliases": [
+    "Helmholtz ID"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Life Science Login",
+   "aliases": [
+    "LS AAI",
+    "LifeScience AAI"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LoginRadius",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Ubuntu Single Sign On",
+   "aliases": [
+    "Ubuntu SSO",
+    "Ubuntu One"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "uffd",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "cidaas",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "389 Directory Server",
+   "aliases": [
+    "389 DS",
+    "Fedora Directory Server"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Apache Directory Server",
+   "aliases": [
+    "Apache Directory",
+    "ApacheDS"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Apache Fortress",
+   "aliases": [
+    "Fortress"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Apple Open Directory",
+   "aliases": [
+    "Open Directory"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Ganymede",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Hesiod",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mandriva Directory Server",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "NetIQ eDirectory",
+   "aliases": [
+    "eDirectory",
+    "Novell eDirectory",
+    "Novell Directory Services",
+    "NetIQ"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "NetInfo",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "OpenDJ",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Oracle Internet Directory",
+   "aliases": [
+    "OID"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Sun Java System Directory Server",
+   "aliases": [
+    "Sun Directory Server",
+    "Sun ONE Directory Server"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CoSign",
+   "aliases": [
+    "CoSign single sign on"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "JOSSO",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mozilla Persona",
+   "aliases": [
+    "Persona",
+    "BrowserID"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "OpenAM",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "OpenAthens",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Transmit Security",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Microsoft Identity Manager",
+   "aliases": [
+    "Forefront Identity Manager",
+    "Microsoft Identity Integration Server"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "ForgeRock",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "IBM Tivoli Access Manager",
+   "aliases": [
+    "Tivoli Access Manager"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "IBM Tivoli Identity Manager",
+   "aliases": [
+    "Tivoli Identity Manager"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Imprivata",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "MaXware",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "OpenIDM",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SAP NetWeaver Identity Management",
+   "aliases": [
+    "SAP Identity Management"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Azure Access Control Service",
+   "aliases": [
+    "Access Control Service"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Bitium",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Delinea",
+   "aliases": [
+    "Centrify"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Active Directory",
+   "aliases": [
+    "Microsoft Active Directory",
+    "Active Directory Domain Services",
+    "AD DS"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Okta",
+   "aliases": [
+    "Okta, Inc."
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Microsoft Entra ID",
+   "aliases": [
+    "Entra ID",
+    "Azure Active Directory",
+    "Azure AD",
+    "Microsoft Azure EntraID"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Auth0",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Google Sign-In",
+   "aliases": [
+    "Google",
+    "Google Account",
+    "Sign in with Google"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Keycloak",
+   "aliases": [
+    "Red Hat Single Sign-On",
+    "Red Hat SSO"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "OpenLDAP",
+   "aliases": [
+    "slapd"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Firebase Authentication",
+   "aliases": [
+    "Firebase Auth"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Amazon Cognito",
+   "aliases": [
+    "AWS Cognito",
+    "Cognito"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Duo",
+   "aliases": [
+    "Duo Security",
+    "Cisco Duo"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Sign in with Apple",
+   "aliases": [
+    "Apple ID",
+    "Apple Account"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Microsoft account",
+   "aliases": [
+    "Windows Live ID",
+    "Microsoft Passport"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "AWS IAM",
+   "aliases": [
+    "AWS Identity and Access Management",
+    "IAM"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "OneLogin",
+   "aliases": [
+    "myOneLogin"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Ping Identity",
+   "aliases": [
+    "Ping",
+    "PingFederate"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "FreeIPA",
+   "aliases": [
+    "Red Hat Identity Manager",
+    "Red Hat Identity Management",
+    "Red Hat IdM"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Shibboleth",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Active Directory Federation Services",
+   "aliases": [
+    "AD FS",
+    "ADFS"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Apereo CAS",
+   "aliases": [
+    "Central Authentication Service",
+    "CAS",
+    "Jasig CAS"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Clerk",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "AWS IAM Identity Center",
+   "aliases": [
+    "AWS Single Sign-On",
+    "AWS SSO",
+    "IAM Identity Center"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Google Cloud Identity",
+   "aliases": [
+    "Cloud Identity"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Samba",
+   "aliases": [
+    "Samba4",
+    "Samba AD DC",
+    "Samba Active Directory"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "MIT Kerberos",
+   "aliases": [
+    "MIT krb5",
+    "krb5"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Heimdal",
+   "aliases": [
+    "Heimdal Kerberos"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Network Information Service",
+   "aliases": [
+    "NIS",
+    "Yellow Pages"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "FreeRADIUS",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Cisco Identity Services Engine",
+   "aliases": [
+    "Cisco ISE",
+    "Identity Services Engine"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Authentik",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Authelia",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "JumpCloud",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "SailPoint",
+   "aliases": [
+    "SailPoint IdentityIQ",
+    "IdentityNow"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Saviynt",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CyberArk Identity",
+   "aliases": [
+    "Idaptive"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "FusionAuth",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Stytch",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Ory",
+   "aliases": [
+    "Ory Kratos",
+    "Ory Hydra"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Zitadel",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Dex",
+   "aliases": [
+    "Dex IdP"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SiteMinder",
+   "aliases": [
+    "CA SiteMinder",
+    "Symantec SiteMinder",
+    "CA Single Sign-On"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "389 Directory Server",
+   "aliases": [
+    "Red Hat Directory Server",
+    "Fedora Directory Server",
+    "389 DS"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Apache Directory Server",
+   "aliases": [
+    "ApacheDS"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Apple Open Directory",
+   "aliases": [
+    "Open Directory"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "NetIQ eDirectory",
+   "aliases": [
+    "Novell eDirectory",
+    "eDirectory",
+    "Novell Directory Services",
+    "NDS"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "OpenDJ",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "OpenDS",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "OpenAM",
+   "aliases": [
+    "ForgeRock OpenAM",
+    "ForgeRock",
+    "ForgeRock Access Management",
+    "OpenSSO"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Oracle Internet Directory",
+   "aliases": [
+    "OID"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Oracle Unified Directory",
+   "aliases": [
+    "OUD"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Oracle Directory Server Enterprise Edition",
+   "aliases": [
+    "ODSEE",
+    "Sun Java System Directory Server",
+    "Sun Directory Server",
+    "Oracle Directory Server"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Oracle Identity Management",
+   "aliases": [
+    "Oracle Identity Manager"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "IBM Tivoli Directory Server",
+   "aliases": [
+    "IBM Security Directory Server",
+    "Tivoli Directory Server"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IBM Tivoli Identity Manager",
+   "aliases": [
+    "Tivoli Identity Manager",
+    "IBM Security Identity Manager"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IBM Enterprise Identity Mapping",
+   "aliases": [
+    "Enterprise Identity Mapping"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "RACF",
+   "aliases": [
+    "Resource Access Control Facility",
+    "IBM RACF"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "ACF2",
+   "aliases": [
+    "CA ACF2",
+    "Access Control Facility 2"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CA Directory",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DirX Directory",
+   "aliases": [
+    "DirX"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Æ-DIR",
+   "aliases": [
+    "Authorized Entities Directory",
+    "AE-DIR"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mandriva Directory Server",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Meerkat DSA",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Nexor Directory",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CoSign",
+   "aliases": [
+    "CoSign single sign on"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Distributed Access Control System",
+   "aliases": [
+    "DACS"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "JOSSO",
+   "aliases": [
+    "Java Open Single Sign-On"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IceWall SSO",
+   "aliases": [
+    "HP IceWall",
+    "IceWall"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Imprivata OneSign",
+   "aliases": [
+    "Imprivata",
+    "OneSign"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Janrain Federate SSO",
+   "aliases": [
+    "Janrain"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "NetIQ Access Manager",
+   "aliases": [
+    "Novell Access Manager",
+    "NetIQ"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "OpenAthens",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "SecureLogin",
+   "aliases": [
+    "Novell SecureLogin",
+    "NetIQ SecureLogin"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Ubuntu Single Sign On",
+   "aliases": [
+    "Ubuntu SSO",
+    "Ubuntu One SSO",
+    "Ubuntu One"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Univention Corporate Server",
+   "aliases": [
+    "Univention"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "WSO2 Identity Server",
+   "aliases": [
+    "WSO2"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "ZXID",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SAP NetWeaver Identity Management",
+   "aliases": [
+    "SAP Identity Management",
+    "SAP IdM"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Bitium",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Gigya",
+   "aliases": [
+    "SAP Customer Data Cloud"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "OneID",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Transmit Security",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sign in with Apple",
+   "aliases": [
+    "Apple ID",
+    "Apple Account",
+    "Apple"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Google Sign-In",
+   "aliases": [
+    "Google",
+    "Google Account"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Microsoft account",
+   "aliases": [
+    "Microsoft services"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Keycloak",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Okta",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Auth0",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Microsoft Entra ID",
+   "aliases": [
+    "Entra ID",
+    "Azure Active Directory",
+    "Azure AD",
+    "Entra"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "NetIQ Access Manager",
+   "aliases": [
+    "NetIQ",
+    "MicroFocus Access Manager",
+    "Micro Focus Access Manager"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "OpenAM",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Ping Identity",
+   "aliases": [
+    "Ping",
+    "PingFederate",
+    "PingOne"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "WSO2 Identity Server",
+   "aliases": [
+    "WSO2"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "10Duke Identity Provider",
+   "aliases": [
+    "10Duke"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "adAS SSO",
+   "aliases": [
+    "adAS"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "AD FS",
+   "aliases": [
+    "Active Directory Federation Services"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Aerobase",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Afrilas",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Asimba",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "AssureBridge SAMLConnect",
+   "aliases": [
+    "SAMLConnect",
+    "AssureBridge"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Authentic2",
+   "aliases": [
+    "Authentic"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "AuthStack",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "BIG-IP Access Policy Manager",
+   "aliases": [
+    "BIG-IP APM",
+    "F5 APM",
+    "Access Policy Manager",
+    "F5 Access Policy Manager"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Bitium",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SiteMinder",
+   "aliases": [
+    "CA Single Sign-On",
+    "CA SiteMinder",
+    "CA SSO"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Apereo CAS",
+   "aliases": [
+    "CAS",
+    "Central Authentication Server",
+    "Central Authentication Service"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Centrify",
+   "aliases": [
+    "Centrify DirectControl",
+    "DirectControl"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Ceptor",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "cidaas",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Cloud Identity Manager",
+   "aliases": [
+    "McAfee Cloud Identity Manager"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Cloud Federation Service",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Cloudseal",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Amazon Cognito",
+   "aliases": [
+    "Cognito",
+    "AWS Cognito"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Comfact IDP",
+   "aliases": [
+    "Comfact"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Signicat",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Corto",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DACS",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DirX Access",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DualShield",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Elastic SSO",
+   "aliases": [
+    "Elastic SSO Team",
+    "Elastic SSO Enterprise",
+    "9STAR"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ESOE",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Entrust GetAccess",
+   "aliases": [
+    "GetAccess"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Entrust IdentityGuard",
+   "aliases": [
+    "IdentityGuard"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "EmpowerID",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Evidian Web Access Manager",
+   "aliases": [
+    "Evidian"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Fluig Identity",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Fugen Cloud ID Broker",
+   "aliases": [
+    "Cloud ID Broker"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FusionAuth",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "GlobalSign SSO",
+   "aliases": [
+    "GlobalSign"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Gluu",
+   "aliases": [
+    "Gluu Server",
+    "Gluu On-Prem Managed Service"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Hitachi ID Identity and Access Management Suite",
+   "aliases": [
+    "Hitachi ID"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "VMware Workspace ONE Access",
+   "aliases": [
+    "Workspace ONE Access",
+    "Horizon App Manager",
+    "VMware Identity Manager"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "HP IceWall SSO",
+   "aliases": [
+    "IceWall",
+    "IceWall SSO"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ILANTUS Sign On Express",
+   "aliases": [
+    "Sign On Express",
+    "ILANTUS"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Intel Cloud SSO",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Ilex Sign&go",
+   "aliases": [
+    "Sign&go"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "iSAML",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "iWelcome",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "JOSSO",
+   "aliases": [
+    "Java Open Single Sign-On"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LemonLDAP::NG",
+   "aliases": [
+    "LemonLDAP"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LoginRadius",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "OneGate",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "OneLogin",
+   "aliases": [
+    "OneLogin SSO"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "OpenAthens",
+   "aliases": [
+    "OpenAthens LA",
+    "OpenAthens SP"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Open Select",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Optimal IdM VIS Federation Services",
+   "aliases": [
+    "Optimal IdM",
+    "VIS Federation Services"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Oracle Identity Federation",
+   "aliases": [
+    "Oracle Identity Federation 11g"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Plurilock AI",
+   "aliases": [
+    "Plurilock"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PortalGuard",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "RSA Federated Identity",
+   "aliases": [
+    "RSA Federated Identity Manager"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SAASPASS",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Safewhere Identify",
+   "aliases": [
+    "Safewhere*Identify",
+    "Safewhere"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SailPoint",
+   "aliases": [
+    "SailPoint IdentityNow",
+    "IdentityNow"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "SATOSA",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SecureAuth",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SecureSSO",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Shibboleth",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "SimpleSAMLphp",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Smartsignin",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SSO EasyConnect",
+   "aliases": [
+    "EasyConnect"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SSOGEN",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Symlabs Federated Identity Suite",
+   "aliases": [
+    "Symlabs"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Symplified",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Tivoli Federated Identity Manager",
+   "aliases": [
+    "IBM Tivoli Federated Identity Manager"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TrustBind",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TrustBuilder",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Trustelem",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "USP Secure Entry Server",
+   "aliases": [
+    "Secure Entry Server"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ZITADEL",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "OpenConext",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "eduTEAMs",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Feide",
+   "aliases": [
+    "Feide OpenIdP"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "samlidp.io",
+   "aliases": [
+    "samlidp"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SSOCircle",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "UnitedID",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Verizon Web Access Management",
+   "aliases": [],
+   "judge": "heisenbug"
+  }
+ ]
+}

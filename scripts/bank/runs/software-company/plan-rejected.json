@@ -1,0 +1,263 @@
+{
+ "error": "filter pass failed: batch-11.b: haiku failed after 2 attempts: ValueError: every line 1..1353 must be accounted for exactly once; lines both kept and dropped: 987; batch-10.b: haiku failed after 2 attempts: ValueError: every line 1..1190 must be accounted for exactly once; lines both kept and dropped: 366; batch-14.b: haiku failed after 2 attempts: ValueError: every line 1..1131 must be accounted for exactly once; 3 lines neither kept nor dropped: 458, 575, 671",
+ "plan": {
+  "sparse": [
+   {
+    "repo": "mamedev/mame",
+    "dir": "mame-hash",
+    "paths": [
+     "hash"
+    ]
+   }
+  ],
+  "heads": [
+   "Software",
+   "Softworks",
+   "Interactive",
+   "Studios",
+   "Entertainment",
+   "Games",
+   "Technologies"
+  ],
+  "trees": [
+   "src/mame",
+   "src/vim",
+   "src/freebsd",
+   "src/linux",
+   "src/win32",
+   "src/windows-driver-docs",
+   "src/post-mortems"
+  ],
+  "listings": [
+   {
+    "repo": "microsoft/winget-pkgs",
+    "path": "manifests/a",
+    "type": "dir"
+   },
+   {
+    "repo": "microsoft/winget-pkgs",
+    "path": "manifests/b",
+    "type": "dir"
+   },
+   {
+    "repo": "microsoft/winget-pkgs",
+    "path": "manifests/c",
+    "type": "dir"
+   },
+   {
+    "repo": "microsoft/winget-pkgs",
+    "path": "manifests/d",
+    "type": "dir"
+   },
+   {
+    "repo": "microsoft/winget-pkgs",
+    "path": "manifests/e",
+    "type": "dir"
+   },
+   {
+    "repo": "microsoft/winget-pkgs",
+    "path": "manifests/f",
+    "type": "dir"
+   },
+   {
+    "repo": "microsoft/winget-pkgs",
+    "path": "manifests/g",
+    "type": "dir"
+   },
+   {
+    "repo": "microsoft/winget-pkgs",
+    "path": "manifests/h",
+    "type": "dir"
+   },
+   {
+    "repo": "microsoft/winget-pkgs",
+    "path": "manifests/i",
+    "type": "dir"
+   },
+   {
+    "repo": "microsoft/winget-pkgs",
+    "path": "manifests/j",
+    "type": "dir"
+   },
+   {
+    "repo": "microsoft/winget-pkgs",
+    "path": "manifests/k",
+    "type": "dir"
+   },
+   {
+    "repo": "microsoft/winget-pkgs",
+    "path": "manifests/l",
+    "type": "dir"
+   },
+   {
+    "repo": "microsoft/winget-pkgs",
+    "path": "manifests/m",
+    "type": "dir"
+   },
+   {
+    "repo": "microsoft/winget-pkgs",
+    "path": "manifests/n",
+    "type": "dir"
+   },
+   {
+    "repo": "microsoft/winget-pkgs",
+    "path": "manifests/o",
+    "type": "dir"
+   },
+   {
+    "repo": "microsoft/winget-pkgs",
+    "path": "manifests/p",
+    "type": "dir"
+   },
+   {
+    "repo": "microsoft/winget-pkgs",
+    "path": "manifests/q",
+    "type": "dir"
+   },
+   {
+    "repo": "microsoft/winget-pkgs",
+    "path": "manifests/r",
+    "type": "dir"
+   },
+   {
+    "repo": "microsoft/winget-pkgs",
+    "path": "manifests/s",
+    "type": "dir"
+   },
+   {
+    "repo": "microsoft/winget-pkgs",
+    "path": "manifests/t",
+    "type": "dir"
+   },
+   {
+    "repo": "microsoft/winget-pkgs",
+    "path": "manifests/u",
+    "type": "dir"
+   },
+   {
+    "repo": "microsoft/winget-pkgs",
+    "path": "manifests/v",
+    "type": "dir"
+   },
+   {
+    "repo": "microsoft/winget-pkgs",
+    "path": "manifests/w",
+    "type": "dir"
+   },
+   {
+    "repo": "microsoft/winget-pkgs",
+    "path": "manifests/x",
+    "type": "dir"
+   },
+   {
+    "repo": "microsoft/winget-pkgs",
+    "path": "manifests/y",
+    "type": "dir"
+   },
+   {
+    "repo": "microsoft/winget-pkgs",
+    "path": "manifests/z",
+    "type": "dir"
+   }
+  ],
+  "extract": [
+   {
+    "tree": "src/mame-hash",
+    "file": "hash/ibm5150.xml",
+    "regex": "<publisher>([^<]+)</publisher>",
+    "partial": "only the publisher element of each software entry names a company; titles, ROM data and other fields are not candidates"
+   },
+   {
+    "tree": "src/mame-hash",
+    "file": "hash/ibm5170.xml",
+    "regex": "<publisher>([^<]+)</publisher>",
+    "partial": "only the publisher element of each software entry names a company; titles, ROM data and other fields are not candidates"
+   },
+   {
+    "tree": "src/mame-hash",
+    "file": "hash/apple2_flop_orig.xml",
+    "regex": "<publisher>([^<]+)</publisher>",
+    "partial": "only the publisher element of each software entry names a company; titles, ROM data and other fields are not candidates"
+   },
+   {
+    "tree": "src/mame-hash",
+    "file": "hash/amigaocs_flop.xml",
+    "regex": "<publisher>([^<]+)</publisher>",
+    "partial": "only the publisher element of each software entry names a company; titles, ROM data and other fields are not candidates"
+   },
+   {
+    "tree": "src/mame-hash",
+    "file": "hash/spectrum_cass.xml",
+    "regex": "<publisher>([^<]+)</publisher>",
+    "partial": "only the publisher element of each software entry names a company; titles, ROM data and other fields are not candidates"
+   }
+  ],
+  "wiki": [
+   "Category:Video game publishers",
+   "Category:Former Vivendi subsidiaries",
+   "Category:Cloud computing providers",
+   "Category:Cloud applications",
+   "Category:Customer relationship management software",
+   "Category:Human resource management software"
+  ],
+  "wikilist": [
+   "List of the largest software companies",
+   "List of video game publishers",
+   "List of video game developers",
+   "List of ERP software packages",
+   "Comparison of integrated development environments",
+   "List of compilers"
+  ],
+  "context": [
+   "software",
+   "company",
+   "Inc",
+   "publisher",
+   "developer"
+  ],
+  "covers": {
+   "consumer and desktop software makers": [
+    "microsoft/winget-pkgs/manifests/a",
+    "microsoft/winget-pkgs/manifests/c",
+    "microsoft/winget-pkgs/manifests/m",
+    "microsoft/winget-pkgs/manifests/s",
+    "src/mame-hash",
+    "List of the largest software companies",
+    "src/win32"
+   ],
+   "enterprise and business software vendors": [
+    "Category:Cloud computing providers",
+    "Category:Cloud applications",
+    "Category:Customer relationship management software",
+    "Category:Human resource management software",
+    "List of ERP software packages",
+    "List of the largest software companies",
+    "microsoft/winget-pkgs/manifests/o",
+    "microsoft/winget-pkgs/manifests/s"
+   ],
+   "developer tool vendors": [
+    "Comparison of integrated development environments",
+    "List of compilers",
+    "microsoft/winget-pkgs/manifests/j",
+    "microsoft/winget-pkgs/manifests/b",
+    "src/vim"
+   ],
+   "operating system, open-source and embedded software vendors": [
+    "src/linux",
+    "src/freebsd",
+    "src/windows-driver-docs",
+    "microsoft/winget-pkgs/manifests/c",
+    "microsoft/winget-pkgs/manifests/r",
+    "List of the largest software companies"
+   ],
+   "game studios and publishers": [
+    "Category:Video game publishers",
+    "Category:Former Vivendi subsidiaries",
+    "List of video game publishers",
+    "List of video game developers",
+    "src/mame-hash",
+    "src/mame"
+   ]
+  }
+ }
+}

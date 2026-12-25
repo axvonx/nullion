@@ -1,0 +1,1045 @@
+[
+ {
+  "name": "accumulator",
+  "aliases": [
+   "acc",
+   "ACC",
+   "accumulator register"
+  ],
+  "sub_kind": "general-purpose and data registers",
+  "depth": "common"
+ },
+ {
+  "name": "general-purpose register",
+  "aliases": [
+   "GPR",
+   "general purpose register",
+   "R0",
+   "X0",
+   "$t0",
+   "R1",
+   "register 0"
+  ],
+  "sub_kind": "general-purpose and data registers",
+  "depth": "common"
+ },
+ {
+  "name": "RAX",
+  "aliases": [
+   "EAX",
+   "AX",
+   "AH",
+   "AL"
+  ],
+  "sub_kind": "general-purpose and data registers",
+  "depth": "common"
+ },
+ {
+  "name": "RBX",
+  "aliases": [
+   "EBX",
+   "BX",
+   "BH",
+   "BL"
+  ],
+  "sub_kind": "general-purpose and data registers",
+  "depth": "common"
+ },
+ {
+  "name": "RCX",
+  "aliases": [
+   "ECX",
+   "CX",
+   "CH",
+   "CL"
+  ],
+  "sub_kind": "general-purpose and data registers",
+  "depth": "common"
+ },
+ {
+  "name": "RDX",
+  "aliases": [
+   "EDX",
+   "DX",
+   "DH",
+   "DL"
+  ],
+  "sub_kind": "general-purpose and data registers",
+  "depth": "common"
+ },
+ {
+  "name": "RSI",
+  "aliases": [
+   "ESI",
+   "SI",
+   "source index"
+  ],
+  "sub_kind": "general-purpose and data registers",
+  "depth": "common"
+ },
+ {
+  "name": "RDI",
+  "aliases": [
+   "EDI",
+   "DI",
+   "destination index"
+  ],
+  "sub_kind": "general-purpose and data registers",
+  "depth": "common"
+ },
+ {
+  "name": "D0",
+  "aliases": [
+   "data register",
+   "D1",
+   "D7"
+  ],
+  "sub_kind": "general-purpose and data registers",
+  "depth": "mid"
+ },
+ {
+  "name": "A0",
+  "aliases": [
+   "address register",
+   "A1",
+   "A7"
+  ],
+  "sub_kind": "general-purpose and data registers",
+  "depth": "mid"
+ },
+ {
+  "name": "HL",
+  "aliases": [
+   "H and L",
+   "HL register pair",
+   "H register"
+  ],
+  "sub_kind": "general-purpose and data registers",
+  "depth": "mid"
+ },
+ {
+  "name": "BC",
+  "aliases": [
+   "B register",
+   "C register",
+   "BC register pair"
+  ],
+  "sub_kind": "general-purpose and data registers",
+  "depth": "mid"
+ },
+ {
+  "name": "DE",
+  "aliases": [
+   "D register",
+   "E register",
+   "DE register pair"
+  ],
+  "sub_kind": "general-purpose and data registers",
+  "depth": "mid"
+ },
+ {
+  "name": "AF",
+  "aliases": [
+   "AF register pair",
+   "A and F"
+  ],
+  "sub_kind": "general-purpose and data registers",
+  "depth": "deep"
+ },
+ {
+  "name": "R8",
+  "aliases": [
+   "R9",
+   "R10",
+   "R15"
+  ],
+  "sub_kind": "general-purpose and data registers",
+  "depth": "mid"
+ },
+ {
+  "name": "count register",
+  "aliases": [
+   "loop counter register"
+  ],
+  "sub_kind": "general-purpose and data registers",
+  "depth": "deep"
+ },
+ {
+  "name": "EAX shadow set",
+  "aliases": [
+   "alternate registers",
+   "AF'",
+   "shadow registers"
+  ],
+  "sub_kind": "general-purpose and data registers",
+  "depth": "deep"
+ },
+ {
+  "name": "stack pointer",
+  "aliases": [
+   "SP",
+   "ESP",
+   "RSP",
+   "stack ptr"
+  ],
+  "sub_kind": "addressing and stack roles",
+  "depth": "common"
+ },
+ {
+  "name": "base pointer",
+  "aliases": [
+   "BP",
+   "EBP",
+   "RBP",
+   "frame pointer",
+   "FP",
+   "base ptr"
+  ],
+  "sub_kind": "addressing and stack roles",
+  "depth": "common"
+ },
+ {
+  "name": "link register",
+  "aliases": [
+   "LR",
+   "X30",
+   "RA",
+   "return address register"
+  ],
+  "sub_kind": "addressing and stack roles",
+  "depth": "common"
+ },
+ {
+  "name": "index register",
+  "aliases": [
+   "IX",
+   "IY",
+   "X register",
+   "Y register",
+   "index"
+  ],
+  "sub_kind": "addressing and stack roles",
+  "depth": "common"
+ },
+ {
+  "name": "global pointer",
+  "aliases": [
+   "GP",
+   "gp register"
+  ],
+  "sub_kind": "addressing and stack roles",
+  "depth": "mid"
+ },
+ {
+  "name": "thread pointer",
+  "aliases": [
+   "TP",
+   "tp register",
+   "TPIDR_EL0"
+  ],
+  "sub_kind": "addressing and stack roles",
+  "depth": "mid"
+ },
+ {
+  "name": "zero register",
+  "aliases": [
+   "XZR",
+   "WZR",
+   "x0 zero",
+   "$zero",
+   "r0 zero"
+  ],
+  "sub_kind": "addressing and stack roles",
+  "depth": "mid"
+ },
+ {
+  "name": "return address register",
+  "aliases": [
+   "ra"
+  ],
+  "sub_kind": "addressing and stack roles",
+  "depth": "mid"
+ },
+ {
+  "name": "user stack pointer",
+  "aliases": [
+   "USP",
+   "SP_EL0",
+   "SSP"
+  ],
+  "sub_kind": "addressing and stack roles",
+  "depth": "deep"
+ },
+ {
+  "name": "supervisor stack pointer",
+  "aliases": [
+   "SSP",
+   "ISP",
+   "MSP",
+   "PSP",
+   "main stack pointer",
+   "process stack pointer"
+  ],
+  "sub_kind": "addressing and stack roles",
+  "depth": "deep"
+ },
+ {
+  "name": "stack limit register",
+  "aliases": [
+   "PSPLIM",
+   "MSPLIM"
+  ],
+  "sub_kind": "addressing and stack roles",
+  "depth": "deep"
+ },
+ {
+  "name": "base register",
+  "aliases": [
+   "BR",
+   "base address register"
+  ],
+  "sub_kind": "addressing and stack roles",
+  "depth": "deep"
+ },
+ {
+  "name": "frame register",
+  "aliases": [
+   "FR"
+  ],
+  "sub_kind": "addressing and stack roles",
+  "depth": "deep"
+ },
+ {
+  "name": "program counter",
+  "aliases": [
+   "PC",
+   "IP",
+   "EIP",
+   "RIP",
+   "instruction pointer"
+  ],
+  "sub_kind": "execution and textbook datapath",
+  "depth": "common"
+ },
+ {
+  "name": "instruction register",
+  "aliases": [
+   "IR",
+   "current instruction register",
+   "CIR"
+  ],
+  "sub_kind": "execution and textbook datapath",
+  "depth": "common"
+ },
+ {
+  "name": "memory address register",
+  "aliases": [
+   "MAR",
+   "address register"
+  ],
+  "sub_kind": "execution and textbook datapath",
+  "depth": "common"
+ },
+ {
+  "name": "memory data register",
+  "aliases": [
+   "MDR",
+   "MBR",
+   "memory buffer register",
+   "memory data buffer register"
+  ],
+  "sub_kind": "execution and textbook datapath",
+  "depth": "common"
+ },
+ {
+  "name": "next program counter",
+  "aliases": [
+   "NPC",
+   "nPC"
+  ],
+  "sub_kind": "execution and textbook datapath",
+  "depth": "deep"
+ },
+ {
+  "name": "temporary register",
+  "aliases": [
+   "TEMP",
+   "temp register",
+   "TMP"
+  ],
+  "sub_kind": "execution and textbook datapath",
+  "depth": "mid"
+ },
+ {
+  "name": "A register (LMC)",
+  "aliases": [
+   "little man computer accumulator"
+  ],
+  "sub_kind": "execution and textbook datapath",
+  "depth": "deep"
+ },
+ {
+  "name": "prefetch queue register",
+  "aliases": [
+   "instruction prefetch register"
+  ],
+  "sub_kind": "execution and textbook datapath",
+  "depth": "deep"
+ },
+ {
+  "name": "program status",
+  "aliases": [
+   "PSW register"
+  ],
+  "sub_kind": "execution and textbook datapath",
+  "depth": "mid"
+ },
+ {
+  "name": "exception program counter",
+  "aliases": [
+   "EPC",
+   "ELR",
+   "ELR_EL1",
+   "SEPC",
+   "MEPC"
+  ],
+  "sub_kind": "execution and textbook datapath",
+  "depth": "deep"
+ },
+ {
+  "name": "loop counter",
+  "aliases": [
+   "LC",
+   "hardware loop counter",
+   "LPCOUNT"
+  ],
+  "sub_kind": "execution and textbook datapath",
+  "depth": "deep"
+ },
+ {
+  "name": "status register",
+  "aliases": [
+   "flags register",
+   "FLAGS",
+   "EFLAGS",
+   "RFLAGS",
+   "CPSR",
+   "PSW",
+   "CCR",
+   "NZCV",
+   "condition code register",
+   "processor status"
+  ],
+  "sub_kind": "status and flags",
+  "depth": "common"
+ },
+ {
+  "name": "SPSR",
+  "aliases": [
+   "saved program status register",
+   "SPSR_EL1"
+  ],
+  "sub_kind": "status and flags",
+  "depth": "mid"
+ },
+ {
+  "name": "condition register",
+  "aliases": [
+   "CR",
+   "PowerPC CR",
+   "CR0 field"
+  ],
+  "sub_kind": "status and flags",
+  "depth": "mid"
+ },
+ {
+  "name": "APSR",
+  "aliases": [
+   "application program status register"
+  ],
+  "sub_kind": "status and flags",
+  "depth": "deep"
+ },
+ {
+  "name": "PSTATE",
+  "aliases": [
+   "processor state"
+  ],
+  "sub_kind": "status and flags",
+  "depth": "deep"
+ },
+ {
+  "name": "XER",
+  "aliases": [
+   "fixed-point exception register"
+  ],
+  "sub_kind": "status and flags",
+  "depth": "deep"
+ },
+ {
+  "name": "MSR (PowerPC)",
+  "aliases": [
+   "machine state register"
+  ],
+  "sub_kind": "status and flags",
+  "depth": "deep"
+ },
+ {
+  "name": "P register",
+  "aliases": [
+   "6502 processor status",
+   "processor status register"
+  ],
+  "sub_kind": "status and flags",
+  "depth": "mid"
+ },
+ {
+  "name": "PSR",
+  "aliases": [
+   "processor status register"
+  ],
+  "sub_kind": "status and flags",
+  "depth": "mid"
+ },
+ {
+  "name": "IPSR",
+  "aliases": [
+   "interrupt program status register"
+  ],
+  "sub_kind": "status and flags",
+  "depth": "deep"
+ },
+ {
+  "name": "EPSR",
+  "aliases": [
+   "execution program status register"
+  ],
+  "sub_kind": "status and flags",
+  "depth": "deep"
+ },
+ {
+  "name": "mstatus",
+  "aliases": [
+   "machine status register"
+  ],
+  "sub_kind": "status and flags",
+  "depth": "deep"
+ },
+ {
+  "name": "CS",
+  "aliases": [
+   "code segment",
+   "code segment register"
+  ],
+  "sub_kind": "segment registers",
+  "depth": "common"
+ },
+ {
+  "name": "DS",
+  "aliases": [
+   "data segment",
+   "data segment register"
+  ],
+  "sub_kind": "segment registers",
+  "depth": "common"
+ },
+ {
+  "name": "SS",
+  "aliases": [
+   "stack segment",
+   "stack segment register"
+  ],
+  "sub_kind": "segment registers",
+  "depth": "common"
+ },
+ {
+  "name": "ES",
+  "aliases": [
+   "extra segment",
+   "extra segment register"
+  ],
+  "sub_kind": "segment registers",
+  "depth": "common"
+ },
+ {
+  "name": "FS",
+  "aliases": [
+   "FS segment",
+   "fs register"
+  ],
+  "sub_kind": "segment registers",
+  "depth": "mid"
+ },
+ {
+  "name": "GS",
+  "aliases": [
+   "GS segment",
+   "gs register"
+  ],
+  "sub_kind": "segment registers",
+  "depth": "mid"
+ },
+ {
+  "name": "segment register",
+  "aliases": [
+   "segment registers",
+   "segment selector"
+  ],
+  "sub_kind": "segment registers",
+  "depth": "common"
+ },
+ {
+  "name": "segment descriptor cache",
+  "aliases": [
+   "hidden segment registers"
+  ],
+  "sub_kind": "segment registers",
+  "depth": "deep"
+ },
+ {
+  "name": "segment base register",
+  "aliases": [
+   "FS_BASE",
+   "GS_BASE"
+  ],
+  "sub_kind": "segment registers",
+  "depth": "deep"
+ },
+ {
+  "name": "CR0",
+  "aliases": [
+   "control register 0"
+  ],
+  "sub_kind": "control, system and debug",
+  "depth": "mid"
+ },
+ {
+  "name": "CR2",
+  "aliases": [
+   "control register 2",
+   "page fault linear address register"
+  ],
+  "sub_kind": "control, system and debug",
+  "depth": "mid"
+ },
+ {
+  "name": "CR3",
+  "aliases": [
+   "control register 3",
+   "page directory base register",
+   "PDBR"
+  ],
+  "sub_kind": "control, system and debug",
+  "depth": "mid"
+ },
+ {
+  "name": "CR4",
+  "aliases": [
+   "control register 4"
+  ],
+  "sub_kind": "control, system and debug",
+  "depth": "mid"
+ },
+ {
+  "name": "control register",
+  "aliases": [
+   "control registers",
+   "CRn"
+  ],
+  "sub_kind": "control, system and debug",
+  "depth": "common"
+ },
+ {
+  "name": "GDTR",
+  "aliases": [
+   "global descriptor table register"
+  ],
+  "sub_kind": "control, system and debug",
+  "depth": "mid"
+ },
+ {
+  "name": "IDTR",
+  "aliases": [
+   "interrupt descriptor table register"
+  ],
+  "sub_kind": "control, system and debug",
+  "depth": "mid"
+ },
+ {
+  "name": "LDTR",
+  "aliases": [
+   "local descriptor table register"
+  ],
+  "sub_kind": "control, system and debug",
+  "depth": "deep"
+ },
+ {
+  "name": "task register",
+  "aliases": [
+   "TR",
+   "TSS register"
+  ],
+  "sub_kind": "control, system and debug",
+  "depth": "deep"
+ },
+ {
+  "name": "debug register",
+  "aliases": [
+   "DR0",
+   "DR1",
+   "DR2",
+   "DR3",
+   "DR6",
+   "debug address registers"
+  ],
+  "sub_kind": "control, system and debug",
+  "depth": "mid"
+ },
+ {
+  "name": "DR7",
+  "aliases": [
+   "debug control register"
+  ],
+  "sub_kind": "control, system and debug",
+  "depth": "deep"
+ },
+ {
+  "name": "CR8",
+  "aliases": [
+   "task priority register",
+   "TPR"
+  ],
+  "sub_kind": "control, system and debug",
+  "depth": "deep"
+ },
+ {
+  "name": "XCR0",
+  "aliases": [
+   "extended control register 0"
+  ],
+  "sub_kind": "control, system and debug",
+  "depth": "deep"
+ },
+ {
+  "name": "satp",
+  "aliases": [
+   "supervisor address translation and protection"
+  ],
+  "sub_kind": "control, system and debug",
+  "depth": "deep"
+ },
+ {
+  "name": "TTBR0_EL1",
+  "aliases": [
+   "TTBR0",
+   "TTBR1_EL1",
+   "TTBR1",
+   "translation table base register"
+  ],
+  "sub_kind": "control, system and debug",
+  "depth": "deep"
+ },
+ {
+  "name": "SCTLR_EL1",
+  "aliases": [
+   "SCTLR",
+   "system control register"
+  ],
+  "sub_kind": "control, system and debug",
+  "depth": "deep"
+ },
+ {
+  "name": "VBAR_EL1",
+  "aliases": [
+   "VBAR",
+   "vector base address register"
+  ],
+  "sub_kind": "control, system and debug",
+  "depth": "deep"
+ },
+ {
+  "name": "TCR_EL1",
+  "aliases": [
+   "translation control register"
+  ],
+  "sub_kind": "control, system and debug",
+  "depth": "deep"
+ },
+ {
+  "name": "MAIR_EL1",
+  "aliases": [
+   "memory attribute indirection register"
+  ],
+  "sub_kind": "control, system and debug",
+  "depth": "deep"
+ },
+ {
+  "name": "mtvec",
+  "aliases": [
+   "machine trap vector",
+   "stvec"
+  ],
+  "sub_kind": "control, system and debug",
+  "depth": "deep"
+ },
+ {
+  "name": "mepc",
+  "aliases": [
+   "machine exception program counter",
+   "sepc"
+  ],
+  "sub_kind": "control, system and debug",
+  "depth": "deep"
+ },
+ {
+  "name": "mcause",
+  "aliases": [
+   "scause",
+   "machine cause register"
+  ],
+  "sub_kind": "control, system and debug",
+  "depth": "deep"
+ },
+ {
+  "name": "mie",
+  "aliases": [
+   "machine interrupt enable",
+   "sie"
+  ],
+  "sub_kind": "control, system and debug",
+  "depth": "deep"
+ },
+ {
+  "name": "CP15",
+  "aliases": [
+   "coprocessor 15",
+   "system control coprocessor"
+  ],
+  "sub_kind": "control, system and debug",
+  "depth": "deep"
+ },
+ {
+  "name": "PTBR",
+  "aliases": [
+   "page table base register"
+  ],
+  "sub_kind": "control, system and debug",
+  "depth": "deep"
+ },
+ {
+  "name": "CR1",
+  "aliases": [
+   "control register 1"
+  ],
+  "sub_kind": "control, system and debug",
+  "depth": "deep"
+ },
+ {
+  "name": "TPIDR_EL0",
+  "aliases": [
+   "TPIDR",
+   "thread ID register"
+  ],
+  "sub_kind": "control, system and debug",
+  "depth": "deep"
+ },
+ {
+  "name": "FAR_EL1",
+  "aliases": [
+   "fault address register",
+   "FAR"
+  ],
+  "sub_kind": "control, system and debug",
+  "depth": "deep"
+ },
+ {
+  "name": "ESR_EL1",
+  "aliases": [
+   "exception syndrome register"
+  ],
+  "sub_kind": "control, system and debug",
+  "depth": "deep"
+ },
+ {
+  "name": "XMM0",
+  "aliases": [
+   "XMM",
+   "YMM0",
+   "ZMM0",
+   "YMM",
+   "ZMM",
+   "xmm registers"
+  ],
+  "sub_kind": "floating-point and vector",
+  "depth": "common"
+ },
+ {
+  "name": "ST0",
+  "aliases": [
+   "x87 stack",
+   "ST(0)",
+   "ST1",
+   "x87 register",
+   "FPU stack register"
+  ],
+  "sub_kind": "floating-point and vector",
+  "depth": "mid"
+ },
+ {
+  "name": "floating-point register",
+  "aliases": [
+   "FPR",
+   "FP register",
+   "F0",
+   "D0 float",
+   "FPU register"
+  ],
+  "sub_kind": "floating-point and vector",
+  "depth": "common"
+ },
+ {
+  "name": "vector register",
+  "aliases": [
+   "V0",
+   "vector registers",
+   "Q0",
+   "Z0",
+   "SIMD register",
+   "v0"
+  ],
+  "sub_kind": "floating-point and vector",
+  "depth": "mid"
+ },
+ {
+  "name": "MXCSR",
+  "aliases": [
+   "SSE control register"
+  ],
+  "sub_kind": "floating-point and vector",
+  "depth": "deep"
+ },
+ {
+  "name": "FPSCR",
+  "aliases": [
+   "floating-point status and control register"
+  ],
+  "sub_kind": "floating-point and vector",
+  "depth": "deep"
+ },
+ {
+  "name": "FPCR",
+  "aliases": [
+   "floating-point control register"
+  ],
+  "sub_kind": "floating-point and vector",
+  "depth": "deep"
+ },
+ {
+  "name": "FPSR",
+  "aliases": [
+   "floating-point status register"
+  ],
+  "sub_kind": "floating-point and vector",
+  "depth": "deep"
+ },
+ {
+  "name": "mask register",
+  "aliases": [
+   "k0",
+   "opmask register",
+   "K1",
+   "opmask"
+  ],
+  "sub_kind": "floating-point and vector",
+  "depth": "deep"
+ },
+ {
+  "name": "MMX register",
+  "aliases": [
+   "MM0",
+   "MMX",
+   "mm registers"
+  ],
+  "sub_kind": "floating-point and vector",
+  "depth": "mid"
+ },
+ {
+  "name": "x87 control word",
+  "aliases": [
+   "FCW",
+   "FPU control word"
+  ],
+  "sub_kind": "floating-point and vector",
+  "depth": "deep"
+ },
+ {
+  "name": "x87 status word",
+  "aliases": [
+   "FSW",
+   "FPU status word"
+  ],
+  "sub_kind": "floating-point and vector",
+  "depth": "deep"
+ },
+ {
+  "name": "x87 tag word",
+  "aliases": [
+   "FTW",
+   "tag register"
+  ],
+  "sub_kind": "floating-point and vector",
+  "depth": "deep"
+ },
+ {
+  "name": "fcsr",
+  "aliases": [
+   "RISC-V floating-point control and status register"
+  ],
+  "sub_kind": "floating-point and vector",
+  "depth": "deep"
+ },
+ {
+  "name": "VL",
+  "aliases": [
+   "vector length register",
+   "vlenb",
+   "vtype"
+  ],
+  "sub_kind": "floating-point and vector",
+  "depth": "deep"
+ },
+ {
+  "name": "SVE predicate register",
+  "aliases": [
+   "P0",
+   "predicate register"
+  ],
+  "sub_kind": "floating-point and vector",
+  "depth": "deep"
+ },
+ {
+  "name": "ZA",
+  "aliases": [
+   "SME array register",
+   "ZA tile"
+  ],
+  "sub_kind": "floating-point and vector",
+  "depth": "deep"
+ },
+ {
+  "name": "VSCR",
+  "aliases": [
+   "vector status and control register"
+  ],
+  "sub_kind": "floating-point and vector",
+  "depth": "deep"
+ },
+ {
+  "name": "VRSAVE",
+  "aliases": [
+   "vector save register"
+  ],
+  "sub_kind": "floating-point and vector",
+  "depth": "deep"
+ }
+]

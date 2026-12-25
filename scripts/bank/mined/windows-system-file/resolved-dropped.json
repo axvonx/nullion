@@ -1,0 +1,51 @@
+[
+ {
+  "name": "assoc.exe",
+  "why": "assoc is cmd internal command",
+  "batch": "batch-00.txt",
+  "a": "heisenbug",
+  "b": null
+ },
+ {
+  "name": "atl100.dll",
+  "why": "Visual C++ redistributable",
+  "batch": "batch-00.txt",
+  "a": "heisenbug",
+  "b": null
+ },
+ {
+  "name": "atl80.dll",
+  "why": "Visual C++ redistributable",
+  "batch": "batch-00.txt",
+  "a": "heisenbug",
+  "b": null
+ },
+ {
+  "name": "msxml4.dll",
+  "why": "Separate MSXML download",
+  "batch": "batch-00.txt",
+  "a": "heisenbug",
+  "b": null
+ },
+ {
+  "name": "xinput1_1.dll",
+  "why": "DirectX redistributable download",
+  "batch": "batch-00.txt",
+  "a": "heisenbug",
+  "b": null
+ },
+ {
+  "name": "xinput1_2.dll",
+  "why": "DirectX redistributable download",
+  "batch": "batch-00.txt",
+  "a": "heisenbug",
+  "b": null
+ },
+ {
+  "name": "xinput1_3.dll",
+  "why": "DirectX redistributable download",
+  "batch": "batch-00.txt",
+  "a": "race",
+  "b": null
+ }
+]

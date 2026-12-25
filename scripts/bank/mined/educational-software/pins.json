@@ -1,0 +1,73 @@
+{
+ "bitflip": {
+  "name": "Rocky's Boots",
+  "why": "other: Rocky's Boots was designed by Warren Robinett, creator of Atari's Adventure and its famous hidden-credit Easter egg, and teaches logic gates using that game's room-based design."
+ },
+ "womm": [
+  {
+   "name": "I.M. Meen",
+   "kind": "joke",
+   "why": "Meme-literate players type this 1995 grammar game to show off, because its bizarre villain cutscenes, from the studio behind the CD-i Zelda animations, became YouTube Poop staples.",
+   "sceptic": "Strongest case against: it is an obscure 1995 title that few ordinary tech-literate players would type sincerely, and a mid-depth edutainment game risks signalling nothing; but it holds as a joke pick because its absurd Philips CD-i-style cutscenes and villain became a widely shared YouTube Poop and meme staple, so people bring it up deliberately as the in-joke answer."
+  }
+ ],
+ "womm_none": "",
+ "contenders": {
+  "bitflip": [
+   {
+    "name": "Lemonade Stand",
+    "why": "first: Lemonade Stand was written in 1973 by Bob Jamison for the Minnesota Educational Computing Consortium and was later ported to the Apple II, which shipped with it on disk."
+   },
+   {
+    "name": "Captain Novolin",
+    "why": "oddity: Captain Novolin is a SNES game whose superhero is a type 1 diabetic: players fight junk-food aliens while keeping his blood glucose in range by choosing what he eats."
+   }
+  ],
+  "womm": [
+   {
+    "name": "Robot Odyssey",
+    "kind": "insider",
+    "why": "Programmers cite this brutally hard 1984 circuit-building game to signal early hardware-logic credentials, though some would name it simply as a fond memory."
+   }
+  ]
+ },
+ "bitflip_judge": {
+  "current": {
+   "member": true,
+   "member_why": "A 1982 edutainment program from The Learning Company, made mainly to teach Boolean logic: players wire AND, OR and NOT gates into machines.",
+   "verdict": "pass",
+   "kind": "other",
+   "famous_for": "Rocky's Boots was designed by Warren Robinett, who also made Atari's Adventure and hid one of the first famous video game Easter eggs in it, and it reused that game's room-and-cursor design to teach logic gates.",
+   "why": "Strongest case against: retro-computing fans and the scope's own heisenbug example list may know it. Still, ordinary players reach for Oregon Trail, Carmen Sandiego or Math Blaster, and almost nobody types a 1982 logic-gate game. It is a clear member with a real, checkable story, so it passes."
+  },
+  "contenders": [
+   {
+    "name": "Rocky's Boots",
+    "member": true,
+    "member_why": "An edutainment program made to teach digital logic to students.",
+    "kind": "other",
+    "famous_for": "Rocky's Boots was designed by Warren Robinett, creator of Atari's Adventure and its famous hidden-credit Easter egg, and teaches logic gates using that game's room-based design.",
+    "why": "A 1982 Apple II title that is rarely remembered outside retro and education circles; players reach for bigger names."
+   },
+   {
+    "name": "Lemonade Stand",
+    "member": true,
+    "member_why": "An early business simulation written for schoolchildren to teach supply, demand and profit.",
+    "kind": "first",
+    "famous_for": "Lemonade Stand was written in 1973 by Bob Jamison for the Minnesota Educational Computing Consortium and was later ported to the Apple II, which shipped with it on disk.",
+    "why": "Players remember Oregon Trail from MECC, not its tiny business sim."
+   },
+   {
+    "name": "Captain Novolin",
+    "member": true,
+    "member_why": "A 1992 SNES game made mainly to teach children with diabetes how to manage their blood sugar.",
+    "kind": "oddity",
+    "famous_for": "Captain Novolin is a SNES game whose superhero is a type 1 diabetic: players fight junk-food aliens while keeping his blood glucose in range by choosing what he eats.",
+    "why": "An obscure licensed health game that is remembered mostly as a curiosity, and almost never typed."
+   }
+  ],
+  "recommended": "Rocky's Boots",
+  "tricky": false
+ },
+ "womm_dropped": []
+}

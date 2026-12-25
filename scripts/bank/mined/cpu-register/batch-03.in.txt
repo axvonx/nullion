@@ -1,0 +1,1401 @@
+## source: kernel (head nouns: register, registers, pointer, counter, accumulator)
+1: 303  rcu_assign_pointer
+2: 161  RCU_INIT_POINTER
+3: 152  rcu_access_pointer
+4: 134  returns pointer
+5: 115  skb_header_pointer
+6: 97  control register
+7: 89  skb_tail_pointer
+8: 80  function pointer
+9: 75  failed register
+10: 74  return pointer
+11: 65  null pointer
+12: 61  status register
+13: 57  data pointer
+14: 54  reference counter
+15: 52  parent pointer
+16: 51  rcu_replace_pointer
+17: 51  driver register
+18: 50  hardware register
+19: 46  configuration register
+20: 44  error pointer
+21: 37  proto_register
+22: 36  device register
+23: 34  NETDEV_REGISTER
+24: 34  contains pointer
+25: 33  list pointer
+26: 32  write pointer
+27: 32  user pointer
+28: 31  file pointer
+29: 31  returned pointer
+30: 31  bit counter
+31: 30  nft_dump_register
+32: 28  next pointer
+33: 28  bit register
+34: 27  array pointer
+35: 27  store pointer
+36: 27  valid pointer
+37: 26  percpu_counter
+38: 26  shrinker_register
+39: 25  drivers register
+40: 24  sock_register
+41: 24  unrcu_pointer
+42: 24  performance counter
+43: 24  frame pointer
+44: 23  buffer pointer
+45: 23  could register
+46: 23  page pointer
+47: 23  global counter
+48: 23  sequence counter
+49: 23  set register
+50: 23  block pointer
+51: 23  inode pointer
+52: 23  stack pointer
+53: 22  event counter
+54: 21  tail pointer
+55: 21  id register
+56: 21  read register
+57: 21  controller register
+58: 20  misc_register
+59: 20  set pointer
+60: 20  data register
+61: 20  kernel pointer
+62: 19  used register
+63: 19  error counter
+64: 18  blocking_notifier_chain_register
+65: 18  percpu counter
+66: 18  per-cpu counter
+67: 18  up pointer
+68: 18  address register
+69: 18  instruction_pointer
+70: 18  s_freeclusters_counter
+71: 18  system register
+72: 17  ip_set_type_register
+73: 17  s_dirtyclusters_counter
+74: 16  head pointer
+75: 16  rtnl_link_register
+76: 16  cannot register
+77: 16  node pointer
+78: 16  device pointer
+79: 16  cycle counter
+80: 15  unable register
+81: 15  increment counter
+82: 15  program counter
+83: 15  function register
+84: 15  following register
+85: 15  instruction pointer
+86: 15  hardware counter
+87: 14  reset counter
+88: 14  update counter
+89: 14  dereference pointer
+90: 14  module register
+91: 14  usage counter
+92: 14  invalid pointer
+93: 14  cpu register
+94: 14  into register
+95: 13  class_register
+96: 13  packet counter
+97: 13  byte counter
+98: 13  saved register
+99: 13  userspace pointer
+100: 13  config register
+101: 13  sibling pointer
+102: 13  task pointer
+103: 12  atomic_notifier_chain_register
+104: 12  context pointer
+105: 12  keep pointer
+106: 12  nfnetlink_subsys_register
+107: 12  back pointer
+108: 12  contain pointer
+109: 12  space register
+110: 12  write register
+111: 12  vector register
+112: 12  purpose register
+113: 12  mmio register
+114: 12  table pointer
+115: 12  bit pointer
+116: 12  atomic counter
+117: 12  s_freeinodes_counter
+118: 12  read pointer
+119: 12  you register
+120: 11  we register
+121: 11  key pointer
+122: 11  map pointer
+123: 11  passed pointer
+124: 11  offset register
+125: 11  zone write pointer
+126: 11  memory register
+127: 11  internal register
+128: 11  o register
+129: 11  command register
+130: 10  object pointer
+131: 10  skb pointer
+132: 10  prev pointer
+133: 10  device_register
+134: 10  nf_conntrack_helper_register
+135: 10  leaf pointer
+136: 10  statistics counter
+137: 10  optional pointer
+138: 10  debug register
+139: 10  general purpose register
+140: 10  summary counter
+141: 10  through pointer
+142: 10  reading register
+143: 10  different register
+144: 10  contain register
+145: 9  batadv_inc_counter
+146: 9  kref pointer
+147: 9  void pointer
+148: 9  ref counter
+149: 9  sock_diag_register
+150: 9  per-cpu pointer
+151: 9  clear counter
+152: 9  set counter
+153: 9  create register
+154: 9  private pointer
+155: 9  tcf_em_register
+156: 9  root pointer
+157: 9  but pointer
+158: 9  clear pointer
+159: 9  memory pointer
+160: 9  structure pointer
+161: 9  scratch register
+162: 9  timestamp counter
+163: 9  direct pointer
+164: 9  where pointer
+165: 9  pass pointer
+166: 9  block counter
+167: 9  transaction pointer
+168: 9  TRACE_REG_PERF_REGISTER
+169: 9  TRACE_REG_REGISTER
+170: 9  special register
+171: 9  are counter
+172: 9  read_vout register
+173: 9  ot_fault_limit register
+174: 9  ot_warn_limit register
+175: 9  mpp register
+176: 8  address pointer
+177: 8  batadv_add_counter
+178: 8  rcu pointer
+179: 8  should register
+180: 8  destination register
+181: 8  adjust pointer
+182: 8  int counter
+183: 8  record pointer
+184: 8  current pointer
+185: 8  struct page pointer
+186: 8  bt_sock_register
+187: 8  modules register
+188: 8  frame counter
+189: 8  capability register
+190: 8  reset register
+191: 8  base register
+192: 8  space pointer
+193: 8  point register
+194: 8  floating point register
+195: 8  stores pointer
+196: 8  output pointer
+197: 8  add_mm_counter
+198: 8  string pointer
+199: 8  rcu-protected pointer
+200: 8  dma register
+201: 8  access register
+202: 8  pmu counter
+203: 8  vout_ov_warn_limit register
+204: 8  read_iout register
+205: 7  updating pointer
+206: 7  can_rx_register
+207: 7  entry pointer
+208: 7  err_register
+209: 7  trusted pointer
+210: 7  also register
+211: 7  return counter
+212: 7  xt_counters counter
+213: 7  struct xt_counters counter
+214: 7  value register
+215: 7  both pointer
+216: 7  enable register
+217: 7  system configuration register
+218: 7  argument register
+219: 7  timer register
+220: 7  interrupt status register
+221: 7  limit register
+222: 7  mask register
+223: 7  way register
+224: 7  range register
+225: 7  loop counter
+226: 7  page_counter
+227: 7  containing pointer
+228: 7  certain register
+229: 7  sb counter
+230: 7  superblock counter
+231: 7  update pointer
+232: 7  dyn_event_register
+233: 7  callback pointer
+234: 7  base address register
+235: 7  iout_oc_warn_limit register
+236: 7  vout_uv_warn_limit register
+237: 7  iout_oc_fault_limit register
+238: 7  vout_ov_fault_limit register
+239: 7  mapped register
+240: 6  pair pointer
+241: 6  rtnl_af_register
+242: 6  incrementing counter
+243: 6  allocate register
+244: 6  save pointer
+245: 6  sk pointer
+246: 6  destination pointer
+247: 6  value pointer
+248: 6  raw_notifier_chain_register
+249: 6  old counter
+250: 6  another pointer
+251: 6  reset pointer
+252: 6  inet_diag_register
+253: 6  metadata pointer
+254: 6  u32 counter
+255: 6  nf_nat_helper_register
+256: 6  current counter
+257: 6  xfrm4_protocol_register
+258: 6  increase counter
+259: 6  xfrm4_tunnel_register
+260: 6  xfrm6_protocol_register
+261: 6  are pointer
+262: 6  both counter
+263: 6  change pointer
+264: 6  old pointer
+265: 6  cpu counter
+266: 6  chip register
+267: 6  select register
+268: 6  source register
+269: 6  bits register
+270: 6  interrupt register
+271: 6  mailbox register
+272: 6  actually register
+273: 6  size register
+274: 6  kernel register
+275: 6  passing pointer
+276: 6  output register
+277: 6  phy register
+278: 6  separate counter
+279: 6  keys pointer
+280: 6  are register
+281: 6  kset_register
+282: 6  local counter
+283: 6  dec_mm_counter
+284: 6  folio pointer
+285: 6  page counter
+286: 6  struct pointer
+287: 6  tagged pointer
+288: 6  read counter
+289: 6  incore inode pointer
+290: 6  quota counter
+291: 6  inode counter
+292: 6  check pointer
+293: 6  previous pointer
+294: 6  raw pointer
+295: 6  group pointer
+296: 6  code register
+297: 6  message register
+298: 6  expected register
+299: 6  another register
+300: 6  task_struct pointer
+301: 6  change register
+302: 6  blkcg_policy_register
+303: 6  q_usage_counter
+304: 6  platform_device_register
+305: 6  identification register
+306: 6  doorbell register
+307: 6  read-only register
+308: 6  general-purpose register
+309: 6  both register
+310: 6  kernel null pointer
+311: 6  order register
+312: 6  through register
+313: 6  core register
+314: 6  writing register
+315: 6  vout_uv_fault_limit register
+316: 6  standard register
+317: 6  memory mapped register
+318: 6  setting register
+319: 6  invalid user pointer
+320: 6  loop_counter
+321: 5  batadv_tvlv_container_register
+322: 5  batadv_tvlv_handler_register
+323: 5  decrement counter
+324: 5  trying register
+325: 5  change counter
+326: 5  domain pointer
+327: 5  can_proto_register
+328: 5  global pointer
+329: 5  fib_notifier_ops_register
+330: 5  generation counter
+331: 5  netdev_rx_handler_register
+332: 5  packet pointer
+333: 5  save register
+334: 5  non-null pointer
+335: 5  via pointer
+336: 5  fib_rules_register
+337: 5  neigh_sysctl_register
+338: 5  vsock_core_register
+339: 5  ADD_COUNTER
+340: 5  add counter
+341: 5  bpf_iter_register
+342: 5  nf_ct_helper_expectfn_register
+343: 5  nf_conn_counter
+344: 5  zero counter
+345: 5  call_counter
+346: 5  const pointer
+347: 5  rfkill_register
+348: 5  xfrm6_tunnel_register
+349: 5  rpc_pipefs_notifier_register
+350: 5  returning pointer
+351: 5  cached pointer
+352: 5  userspace register
+353: 5  cntdwn_current_counter
+354: 5  just register
+355: 5  mode register
+356: 5  various register
+357: 5  monitor register
+358: 5  shared register
+359: 5  at register
+360: 5  state register
+361: 5  extent pointer
+362: 5  port register
+363: 5  user space pointer
+364: 5  within register
+365: 5  hw register
+366: 5  time stamp counter
+367: 5  stamp counter
+368: 5  type range register
+369: 5  copy pointer
+370: 5  either pointer
+371: 5  provides pointer
+372: 5  user_stack_pointer
+373: 5  indirect pointer
+374: 5  into pointer
+375: 5  inc_mm_counter
+376: 5  tree pointer
+377: 5  ops pointer
+378: 5  but counter
+379: 5  tag pointer
+380: 5  add pointer
+381: 5  s_dirs_counter
+382: 5  just pointer
+383: 5  inval_counter
+384: 5  allocates register
+385: 5  perf_event_create_kernel_counter
+386: 5  define register
+387: 5  link register
+388: 5  users register
+389: 5  physical pointer
+390: 5  arena pointer
+391: 5  callee saved register
+392: 5  passes pointer
+393: 5  via register
+394: 5  vga register
+395: 5  hysteresis register
+396: 5  sense register
+397: 5  read_temperature_1 register
+398: 5  segment register
+399: 5  second register
+400: 5  interface register
+401: 5  contains register
+402: 5  should contain register
+403: 5  mapping register
+404: 5  ThisVariableIsATemporaryCounter
+405: 4  decrease counter
+406: 4  slot pointer
+407: 4  expects pointer
+408: 4  queue pointer
+409: 4  frame_counter
+410: 4  socket pointer
+411: 4  id pointer
+412: 4  additional register
+413: 4  checks pointer
+414: 4  u64 counter
+415: 4  values pointer
+416: 4  up counter
+417: 4  protected pointer
+418: 4  rcu protected pointer
+419: 4  nf_conntrack_helpers_register
+420: 4  net pointer
+421: 4  xt_get_this_cpu_counter
+422: 4  they register
+423: 4  functions register
+424: 4  find register
+425: 4  dump register
+426: 4  inode ref pointer
+427: 4  ref pointer
+428: 4  u8 counter
+429: 4  fix counter
+430: 4  adjust counter
+431: 4  initialize pointer
+432: 4  child pointer
+433: 4  qrtr_endpoint_register
+434: 4  end pointer
+435: 4  svc_register
+436: 4  priv pointer
+437: 4  nfc_llc_register
+438: 4  sctp_sched_ops_register
+439: 4  original pointer
+440: 4  bpf_prog_inc_misses_counter
+441: 4  bus_register
+442: 4  ksymbol register
+443: 4  feature register
+444: 4  length register
+445: 4  clock register
+446: 4  UFFDIO_REGISTER
+447: 4  available counter
+448: 4  pointer register
+449: 4  referenced pointer
+450: 4  byte register
+451: 4  specifies register
+452: 4  VIDIOC_DBG_S_REGISTER
+453: 4  few register
+454: 4  sve register
+455: 4  dma pointer
+456: 4  position pointer
+457: 4  input register
+458: 4  fp register
+459: 4  buffer register
+460: 4  pc register
+461: 4  general register
+462: 4  time counter
+463: 4  accepts pointer
+464: 4  description pointer
+465: 4  system description pointer
+466: 4  global register
+467: 4  interrupt mask register
+468: 4  debugging register
+469: 4  model-specific register
+470: 4  textsearch_register
+471: 4  leak pointer
+472: 4  hash pointer
+473: 4  mm_counter
+474: 4  sure pointer
+475: 4  obtain pointer
+476: 4  perf counter
+477: 4  struct file pointer
+478: 4  resulting pointer
+479: 4  running counter
+480: 4  individual counter
+481: 4  arbitrary pointer
+482: 4  whether counter
+483: 4  receives pointer
+484: 4  extended register
+485: 4  name pointer
+486: 4  dentry pointer
+487: 4  xfs_free_counter
+488: 4  than pointer
+489: 4  in-core counter
+490: 4  unlinked list pointer
+491: 4  i_private pointer
+492: 4  agf counter
+493: 4  directory parent pointer
+494: 4  incore counter
+495: 4  but register
+496: 4  extra pointer
+497: 4  stat counter
+498: 4  used pointer
+499: 4  o counter
+500: 4  nfs_inc_attr_generation_counter
+501: 4  information pointer
+502: 4  write counter
+503: 4  offsets pointer
+504: 4  platform_driver_register
+505: 4  stale pointer
+506: 4  private data pointer
+507: 4  sets pointer
+508: 4  original register
+509: 4  frame_pointer
+510: 4  type pointer
+511: 4  types pointer
+512: 4  separate register
+513: 4  configure register
+514: 4  between pointer
+515: 4  spilled register
+516: 4  caller saved register
+517: 4  return register
+518: 4  supported register
+519: 4  restore register
+520: 4  like pointer
+521: 4  raw register
+522: 4  opaque pointer
+523: 4  elv_register
+524: 4  where counter
+525: 4  provide pointer
+526: 4  config space register
+527: 4  scratchpad register
+528: 4  clear register
+529: 4  provides register
+530: 4  increments counter
+531: 4  interrupt counter
+532: 4  pmu driver register
+533: 4  addressed register
+534: 4  current sense register
+535: 4  read_temperature_2 register
+536: 4  shadow register
+537: 4  devices register
+538: 4  common register
+539: 4  memory-mapped register
+540: 4  guest register
+541: 4  information register
+542: 4  z register
+543: 4  codec register
+544: 4  revision register
+545: 3  queue counter
+546: 3  batadv_algo_register
+547: 3  batadv_recv_handler_register
+548: 3  index counter
+549: 3  element pointer
+550: 3  skb_reset_tail_pointer
+551: 3  increasing counter
+552: 3  info pointer
+553: 3  extra register
+554: 3  flags register
+555: 3  since register
+556: 3  kobj_ns_type_register
+557: 3  related pointer
+558: 3  skb_set_tail_pointer
+559: 3  allocated pointer
+560: 3  subsystem register
+561: 3  neigh_table_register
+562: 3  stp_proto_register
+563: 3  updating counter
+564: 3  AUDIT_XT_OP_REGISTER
+565: 3  reading pointer
+566: 3  compat_uptr_t counter
+567: 3  mib counter
+568: 3  mptcp_pm_register
+569: 3  NF_FLOWTABLE_COUNTER
+570: 3  we pointer
+571: 3  nft_registers
+572: 3  nf_log_register
+573: 3  led_trigger_register
+574: 3  icmp6_pointer
+575: 3  table register
+576: 3  invalid register
+577: 3  id counter
+578: 3  phonet_proto_register
+579: 3  urgent pointer
+580: 3  header pointer
+581: 3  maintain counter
+582: 3  otherwise pointer
+583: 3  attempt register
+584: 3  activity counter
+585: 3  initial back pointer
+586: 3  xt_get_per_cpu_counter
+587: 3  snapshot counter
+588: 3  want register
+589: 3  retry counter
+590: 3  server pointer
+591: 3  service register
+592: 3  needed register
+593: 3  request register
+594: 3  rpcrdma_rn_register
+595: 3  devlink_notify_register
+596: 3  include counter
+597: 3  wiphy_register
+598: 3  nfc_proto_register
+599: 3  handler function pointer
+600: 3  l2tp_tunnel_register
+601: 3  l2tp_session_register
+602: 3  saving pointer
+603: 3  init_err_counter
+604: 3  payload pointer
+605: 3  switch counter
+606: 3  case pointer
+607: 3  snmp counter
+608: 3  keep counter
+609: 3  changes pointer
+610: 3  rds_trans_register
+611: 3  local pointer
+612: 3  ovs_vport_ops_register
+613: 3  based counter
+614: 3  stats_counter
+615: 3  path pointer
+616: 3  wrap counter
+617: 3  uffdio_register
+618: 3  state counter
+619: 3  pending op pointer
+620: 3  op pointer
+621: 3  mii register
+622: 3  test register
+623: 3  perf event counter
+624: 3  btf pointer
+625: 3  log register
+626: 3  stream control register
+627: 3  management register
+628: 3  IOC_PR_REGISTER
+629: 3  out register
+630: 3  directory pointer
+631: 3  v4l2_dbg_register
+632: 3  VIDIOC_DBG_G_REGISTER
+633: 3  FUSE_IO_URING_CMD_REGISTER
+634: 3  bits pointer
+635: 3  io register
+636: 3  neon register
+637: 3  watchpoint register
+638: 3  breakpoint register
+639: 3  arch register
+640: 3  simd register
+641: 3  list counter
+642: 3  specified register
+643: 3  server register
+644: 3  component register
+645: 3  events counter
+646: 3  error register
+647: 3  vcpu register
+648: 3  config_counter
+649: 3  speed register
+650: 3  power register
+651: 3  mdio register
+652: 3  FE_SCALE_COUNTER
+653: 3  monotonic counter
+654: 3  isolation register
+655: 3  capture register
+656: 3  control_register
+657: 3  struct register
+658: 3  monitoring counter
+659: 3  point control register
+660: 3  meta pointer
+661: 3  shift register
+662: 3  stored pointer
+663: 3  long counter
+664: 3  pointer pointer
+665: 3  irq register
+666: 3  hashed pointer
+667: 3  bad pointer
+668: 3  kobject pointer
+669: 3  dynamically register
+670: 3  invalidate pointer
+671: 3  xa_untag_pointer
+672: 3  storing pointer
+673: 3  attribute pointer
+674: 3  objcg pointer
+675: 3  pte pointer
+676: 3  page table pointer
+677: 3  resource counter
+678: 3  zone counter
+679: 3  vmstat counter
+680: 3  failure counter
+681: 3  access counter
+682: 3  cgroup pointer
+683: 3  numa counter
+684: 3  pending counter
+685: 3  bogus pointer
+686: 3  wakeup_source_register
+687: 3  decrements counter
+688: 3  i_version counter
+689: 3  like register
+690: 3  reservation counter
+691: 3  dquot counter
+692: 3  lazy sb counter
+693: 3  used counter
+694: 3  item pointer
+695: 3  write_pointer
+696: 3  btree pointer
+697: 3  level pointer
+698: 3  upper level pointer
+699: 3  forward pointer
+700: 3  stashed parent pointer
+701: 3  containing parent pointer
+702: 3  remove parent pointer
+703: 3  link counter
+704: 3  dotdot pointer
+705: 3  actual counter
+706: 3  fs summary counter
+707: 3  filesystem summary counter
+708: 3  extent counter
+709: 3  data entry pointer
+710: 3  start pointer
+711: 3  meta_write_pointer
+712: 3  bio_counter
+713: 3  advance pointer
+714: 3  dangling pointer
+715: 3  self pointer
+716: 3  index pointer
+717: 3  namespace pointer
+718: 3  caller register
+719: 3  pr_register
+720: 3  nfs_client pointer
+721: 3  resource pointer
+722: 3  f2fs_check_and_fix_write_pointer
+723: 3  s_freeblocks_counter
+724: 3  put pointer
+725: 3  explicit pointer
+726: 3  pstore_register
+727: 3  source pointer
+728: 3  ksmbd file pointer
+729: 3  find pointer
+730: 3  actual pointer
+731: 3  mbm counter
+732: 3  bandwidth counter
+733: 3  active counter
+734: 3  ocfs2_stack_glue_register
+735: 3  missed counter
+736: 3  tracepoint_probe_register
+737: 3  preempt counter
+738: 3  block register
+739: 3  TASKSTATS_CMD_ATTR_REGISTER
+740: 3  page register
+741: 3  are just pointer
+742: 3  clock counter
+743: 3  trace_remote_register
+744: 3  type register
+745: 3  interference counter
+746: 3  fetch register
+747: 3  uprobe_register
+748: 3  user-space pointer
+749: 3  api register
+750: 3  system counter
+751: 3  initialize register
+752: 3  nesting counter
+753: 3  type_is_pkt_pointer
+754: 3  linked register
+755: 3  scalar register
+756: 3  modifying register
+757: 3  mark register
+758: 3  operations pointer
+759: 3  d pointer
+760: 3  further pointer
+761: 3  unknown register
+762: 3  cast pointer
+763: 3  whether register
+764: 3  between register
+765: 3  base pointer
+766: 3  check register
+767: 3  call register
+768: 3  different pointer
+769: 3  allows register
+770: 3  queue usage counter
+771: 3  accessing register
+772: 3  changing register
+773: 3  standard configuration register
+774: 3  char pointer
+775: 3  bridge register
+776: 3  bar register
+777: 3  including counter
+778: 3  derference pointer
+779: 3  device driver register
+780: 3  accesses register
+781: 3  device id register
+782: 3  disable counter
+783: 3  virtual register
+784: 3  floating-point register
+785: 3  current register
+786: 3  msr register
+787: 3  possible register
+788: 3  CONFIG_FRAME_POINTER
+789: 3  various counter
+790: 3  different counter
+791: 3  between counter
+792: 3  underlying register
+793: 3  reference pointer
+794: 3  temperature register
+795: 3  read_pout register
+796: 3  iout_uc_fault_limit register
+797: 3  shutdown register
+798: 3  overtemperature shutdown register
+799: 3  soc register
+800: 3  read_vin register
+801: 3  adc register
+802: 3  temperature offset register
+803: 3  following counter
+804: 3  how register
+805: 3  duration register
+806: 3  mac register
+807: 3  overflow counter
+808: 3  safe_register
+809: 3  banked register
+810: 3  driver_register
+811: 3  also pointer
+812: 3  group register
+813: 3  color register
+814: 3  shadow stack pointer
+815: 3  cpu interface register
+816: 3  distributor register
+817: 3  returned register
+818: 3  reset control register
+819: 3  region register
+820: 3  structure contains pointer
+821: 3  into user pointer
+822: 3  degrees counter
+823: 3  alsa accumulator
+824: 3  midi fx-bus accumulator
+825: 3  fx-bus accumulator
+826: 3  pcm fx-bus accumulator
+827: 3  store register
+828: 3  are scratch register
+829: 3  structures pointer
+830: 3  dcr register
+831: 3  port mapping register
+832: 3  block revision register
+833: 3  pinctrl register
+834: 3  sve z register
+835: 3  clearing register
+836: 2  bar_register
+837: 2  mode pointer
+838: 2  backup pointer
+839: 2  updates counter
+840: 2  type counter
+841: 2  traffic counter
+842: 2  cpu-local counter
+843: 2  success pointer
+844: 2  batadv_netlink_register
+845: 2  flags pointer
+846: 2  wpan_phy_register
+847: 2  hop counter
+848: 2  protocol register
+849: 2  increasing ref counter
+850: 2  message skb pointer
+851: 2  handle pointer
+852: 2  skb data pointer
+853: 2  skb_end_pointer
+854: 2  bpf_skb_meta_pointer
+855: 2  bpf_xdp_pointer
+856: 2  change skb pointer
+857: 2  missing register
+858: 2  inuse counter
+859: 2  fails register
+860: 2  handler register
+861: 2  found pointer
+862: 2  message pointer
+863: 2  bucket pointer
+864: 2  atm_proc_dev_register
+865: 2  ordered pointer
+866: 2  miss counter
+867: 2  br pointer
+868: 2  nf_ct_bridge_register
+869: 2  nr counter
+870: 2  ebt_counter
+871: 2  simple pointer
+872: 2  dsa_switch_devlink_register
+873: 2  mdiobus_register
+874: 2  devlink_params_register
+875: 2  devl_resource_register
+876: 2  devlink_register
+877: 2  devl_resource_occ_get_register
+878: 2  module pointer
+879: 2  related counter
+880: 2  seq related counter
+881: 2  mptcp_pm_userspace_register
+882: 2  mptcp_pm_kernel_register
+883: 2  assign pointer
+884: 2  deficit counter
+885: 2  layer pointer
+886: 2  otherwise counter
+887: 2  refresh counter
+888: 2  array counter
+889: 2  ack counter
+890: 2  added counter
+891: 2  rule pointer
+892: 2  api extension pointer
+893: 2  extension pointer
+894: 2  __nf_conntrack_helper_register
+895: 2  copy counter
+896: 2  unsigned int counter
+897: 2  freeing counter
+898: 2  ymm register
+899: 2  NFT_OBJECT_COUNTER
+900: 2  ops_register
+901: 2  AUDIT_NFT_OP_FLOWTABLE_REGISTER
+902: 2  AUDIT_NFT_OP_CHAIN_REGISTER
+903: 2  containing register
+904: 2  AUDIT_NFT_OP_SETELEM_REGISTER
+905: 2  AUDIT_NFT_OP_GEN_REGISTER
+906: 2  AUDIT_NFT_OP_TABLE_REGISTER
+907: 2  AUDIT_NFT_OP_RULE_REGISTER
+908: 2  AUDIT_NFT_OP_OBJ_REGISTER
+909: 2  AUDIT_NFT_OP_SET_REGISTER
+910: 2  ext_counter
+911: 2  SET_WITH_COUNTER
+912: 2  IPSET_ERR_COUNTER
+913: 2  conn_out_counter
+914: 2  service counter
+915: 2  SADB_REGISTER
+916: 2  phonet_netlink_register
+917: 2  isi_register
+918: 2  netlbl_calipso_ops_register
+919: 2  netdev pointer
+920: 2  VIFF_REGISTER
+921: 2  PIM_NULL_REGISTER
+922: 2  PIM_TYPE_REGISTER
+923: 2  temporary pointer
+924: 2  dup_ack_counter
+925: 2  potential counter
+926: 2  adjusting counter
+927: 2  unix_sysctl_register
+928: 2  flow counter
+929: 2  control counter
+930: 2  update register
+931: 2  iov_base pointer
+932: 2  rpcauth_register
+933: 2  rpc_xprt_debugfs_register
+934: 2  rpc_clnt_debugfs_register
+935: 2  arguments register
+936: 2  rpcb_v4_register
+937: 2  rpcb_register
+938: 2  rpc_proc_register
+939: 2  svc_proc_register
+940: 2  preceding counter
+941: 2  svc_auth_register
+942: 2  stats counter
+943: 2  rpc_clients_notifier_register
+944: 2  gss_mech_register
+945: 2  rpcrdma_ib_client_register
+946: 2  never register
+947: 2  devlink_params_notify_register
+948: 2  devl_register
+949: 2  devlink_rates_notify_register
+950: 2  devlink_regions_notify_register
+951: 2  devlink_traps_notify_register
+952: 2  devlink_ports_notify_register
+953: 2  DEVLINK_ATTR_DPIPE_ENTRY_COUNTER
+954: 2  check counter
+955: 2  wiphy_regulatory_register
+956: 2  nfc_llc_shdlc_register
+957: 2  nfc_llc_nop_register
+958: 2  hci_mgmt_chan_register
+959: 2  msft_register
+960: 2  entries register
+961: 2  smp_register
+962: 2  rx_skb pointer
+963: 2  sock pointer
+964: 2  devm_led_trigger_register
+965: 2  puts pointer
+966: 2  lapb_register
+967: 2  memory counter
+968: 2  sctp_sysctl_net_register
+969: 2  sctp_sysctl_register
+970: 2  overall error counter
+971: 2  chunk pointer
+972: 2  out pointer
+973: 2  ipv6_addr_label_rtnl_register
+974: 2  valid dst pointer
+975: 2  dst pointer
+976: 2  rawv6_mh_filter_register
+977: 2  hdr pointer
+978: 2  usagi register
+979: 2  MIFF_REGISTER
+980: 2  ipv6_sysctl_register
+981: 2  initialize function pointer
+982: 2  behavior counter
+983: 2  collect counter
+984: 2  srv6 behavior counter
+985: 2  chanctx pointer
+986: 2  ieee80211_rate_control_register
+987: 2  csa counter
+988: 2  sta pointer
+989: 2  rds_info_counter
+990: 2  allocation counter
+991: 2  resetting counter
+992: 2  mask pointer
+993: 2  iucv_register
+994: 2  root_device_register
+995: 2  privileged register
+996: 2  line status register
+997: 2  device status register
+998: 2  acknowledge register
+999: 2  depends register
+1000: 2  trigger register
+1001: 2  version register
+1002: 2  level register
+1003: 2  timer control register
+1004: 2  pad register
+1005: 2  ability register
+1006: 2  at pointer
+1007: 2  dest register
+1008: 2  internal counter
+1009: 2  link control register
+1010: 2  msi-x register
+1011: 2  express capability register
+1012: 2  allocation register
+1013: 2  secondary status register
+1014: 2  simple register
+1015: 2  arbitrary register
+1016: 2  pim register
+1017: 2  time register
+1018: 2  response register
+1019: 2  configure counter
+1020: 2  respective counter
+1021: 2  filter register
+1022: 2  replay counter
+1023: 2  priority register
+1024: 2  cpu config register
+1025: 2  programmable register
+1026: 2  target address register
+1027: 2  za register
+1028: 2  special purpose register
+1029: 2  current dma pointer
+1030: 2  line counter
+1031: 2  main status register
+1032: 2  architecture register
+1033: 2  KVM_CAP_S390_VECTOR_REGISTERS
+1034: 2  io_uring_register
+1035: 2  rotate counter
+1036: 2  we rotate counter
+1037: 2  risc-v pointer
+1038: 2  execution control register
+1039: 2  USERIO_CMD_REGISTER
+1040: 2  rseq_abi_pointer
+1041: 2  stack_pointer
+1042: 2  spp register
+1043: 2  ibm pc register
+1044: 2  operation counter
+1045: 2  discard counter
+1046: 2  pci register
+1047: 2  show pointer
+1048: 2  INPUT_PROP_POINTER
+1049: 2  associated counter
+1050: 2  disable register
+1051: 2  ring wrap counter
+1052: 2  count register
+1053: 2  time-stamp counter
+1054: 2  system time counter
+1055: 2  maximum counter
+1056: 2  five register
+1057: 2  SSAM_CDEV_NOTIF_REGISTER
+1058: 2  CIFS_GENL_CMD_SWN_REGISTER
+1059: 2  sets register
+1060: 2  status_register
+1061: 2  main counter
+1062: 2  rw register
+1063: 2  programming register
+1064: 2  energy counter
+1065: 2  fpstate pointer
+1066: 2  kvm-defined register
+1067: 2  zero register
+1068: 2  determine register
+1069: 2  processor register
+1070: 2  bandwidth monitoring counter
+1071: 2  symbol pointer
+1072: 2  firmware_upload_register
+1073: 2  both input pointer
+1074: 2  null input pointer
+1075: 2  input pointer
+1076: 2  null output pointer
+1077: 2  replace pointer
+1078: 2  occurrence counter
+1079: 2  iov pointer
+1080: 2  fix up pointer
+1081: 2  compare counter
+1082: 2  disable pointer
+1083: 2  many pointer
+1084: 2  see pointer
+1085: 2  make pointer
+1086: 2  user stack pointer
+1087: 2  chain pointer
+1088: 2  ranges register
+1089: 2  programs register
+1090: 2  xa_tag_pointer
+1091: 2  inc_counter
+1092: 2  alignment pointer
+1093: 2  struct seq_file pointer
+1094: 2  seq_file pointer
+1095: 2  custom freelist pointer
+1096: 2  arrays pointer
+1097: 2  freelist pointer
+1098: 2  vm event counter
+1099: 2  anon_vma pointer
+1100: 2  mapping pointer
+1101: 2  batch counter
+1102: 2  hugetlb_cgroup_uncharge_counter
+1103: 2  reservation_counter
+1104: 2  reservation map pointer
+1105: 2  reserve counter
+1106: 2  make sure pointer
+1107: 2  rss counter
+1108: 2  aligned pointer
+1109: 2  hwpoison_filter_register
+1110: 2  underlying counter
+1111: 2  value counter
+1112: 2  bdi_register
+1113: 2  current_stack_pointer
+1114: 2  page_reporting_register
+1115: 2  pool counter
+1116: 2  strip pointer
+1117: 2  free pointer
+1118: 2  subsys_virtual_register
+1119: 2  unsigned long pointer
+1120: 2  long pointer
+1121: 2  alloc_tag_counters counter
+1122: 2  struct alloc_tag_counters counter
+1123: 2  monotonically-incremented counter
+1124: 2  node counter
+1125: 2  child counter
+1126: 2  above counter
+1127: 2  origin pointer
+1128: 2  CONFIG_UNWINDER_FRAME_POINTER
+1129: 2  matching pointer
+1130: 2  match-all pointer
+1131: 2  assigned pointer
+1132: 2  limit counter
+1133: 2  envp pointer
+1134: 2  character pointer
+1135: 2  fileattr pointer
+1136: 2  gp register
+1137: 2  srcu_notifier_chain_register
+1138: 2  subsystems register
+1139: 2  opaque data pointer
+1140: 2  mnt_idmap pointer
+1141: 2  lists counter
+1142: 2  sync sb counter
+1143: 2  lazy counter
+1144: 2  xfs_sysctl_register
+1145: 2  fork pointer
+1146: 2  inode fork pointer
+1147: 2  keys counter
+1148: 2  ownerships register
+1149: 2  log pointer
+1150: 2  fix summary counter
+1151: 2  grant counter
+1152: 2  vector pointer
+1153: 2  incore superblock counter
+1154: 2  xchk_stats_register
+1155: 2  precision counter
+1156: 2  dquot pointer
+1157: 2  target pointer
+1158: 2  version counter
+1159: 2  invalid write pointer
+1160: 2  than write pointer
+1161: 2  blocks counter
+1162: 2  seek pointer
+1163: 2  right sibling pointer
+1164: 2  free block counter
+1165: 2  agi counter
+1166: 2  incore parent pointer
+1167: 2  create parent pointer
+1168: 2  queued parent pointer
+1169: 2  non-parent pointer
+1170: 2  check parent pointer
+1171: 2  many parent pointer
+1172: 2  missing parent pointer
+1173: 2  bad parent pointer
+1174: 2  scrub counter
+1175: 2  resource usage counter
+1176: 2  file link counter
+1177: 2  on-disk counter
+1178: 2  records pointer
+1179: 2  unused entry pointer
+1180: 2  node block pointer
+1181: 2  rtrmapbt pointer
+1182: 2  allocbt counter
+1183: 2  follow pointer
+1184: 2  last pointer
+1185: 2  proc_register
+1186: 2  pfn register
+1187: 2  bytes_may_use counter
+1188: 2  btrfs_check_meta_write_pointer
+1189: 2  once counter
+1190: 2  calculate_alloc_pointer
+1191: 2  allocation pointer
+1192: 2  safe pointer
+1193: 2  in-memory counter
+1194: 2  always register
+1195: 2  btrfs_sync_zone_write_pointer
+1196: 2  recover write pointer
+1197: 2  unaligned pointer
+1198: 2  monotonically increasing counter
+1199: 2  store counter
+1200: 2  bad up pointer
+1201: 2  de_down_pointer
+1202: 2  erofs_shrinker_register
+1203: 2  update sibling pointer
+1204: 2  initialize sibling pointer
+1205: 2  cb_counter
+1206: 2  rq_status_counter
+1207: 2  nfs42_ssc_register
+1208: 2  cache cookie pointer
+1209: 2  cookie pointer
+1210: 2  cumulative counter
+1211: 2  nfs_seqid_counter
+1212: 2  about pointer
+1213: 2  attempting register
+1214: 2  ubifs_sysfs_register
+1215: 2  clean znode counter
+1216: 2  znode counter
+1217: 2  fuse_sysctl_register
+1218: 2  fuse_uring_register
+1219: 2  upon zero pointer
+1220: 2  bh pointer
+1221: 2  zero pointer
+1222: 2  free-inodes counter
+1223: 2  bio pointer
+1224: 2  seq counter
+1225: 2  below pointer
+1226: 2  direct block pointer
+1227: 2  kmsg_dump_register
+1228: 2  during register
+1229: 2  buffer head pointer
+1230: 2  ksmbd_session_register
+1231: 2  ksmbd_share_config pointer
+1232: 2  send register
+1233: 2  sends register
+1234: 2  cifs_swn_register
+1235: 2  referral pointer
+1236: 2  dfs referral pointer
+1237: 2  request_buf pointer
+1238: 2  descriptor pointer
+1239: 2  clearing pointer
+1240: 2  adding pointer
+1241: 2  quota pointer
+1242: 2  subreq pointer
+1243: 2  in_progress pointer
+1244: 2  changed pointer
+1245: 2  assignable counter
+1246: 2  mbm_event counter
+1247: 2  unassign counter
+1248: 2  assign counter
+1249: 2  probe_counter
+1250: 2  zonefs_sysfs_register
+1251: 2  trust pointer
+1252: 2  user_dlm_register
+1253: 2  returns register
+1254: 2  identical register
+1255: 2  array register
+1256: 2  where register
+1257: 2  __no_caller_saved_registers
+1258: 2  clears pointer
+1259: 2  thread pointer
+1260: 2  network namespace pointer
+1261: 2  llist_node pointer
+1262: 2  cursor llist_node pointer
+1263: 2  jiffies counter
+1264: 2  clients register
+1265: 2  separates register
+1266: 2  remove pointer
+1267: 2  pi_state pointer
+1268: 2  list_op_pending pointer
+1269: 2  event_trigger_register
+1270: 2  jiffy counter
+1271: 2  user_mapped counter
+1272: 2  trace_clock_counter
+1273: 2  argument pointer
+1274: 2  ftrace_regs_get_stack_pointer
+1275: 2  kdb_register
+1276: 2  than register
+1277: 2  case register
+1278: 2  able register
+1279: 2  regs_get_register
+1280: 2  named register
+1281: 2  bpf_probe_register
+1282: 2  head_page pointer
+1283: 2  move pointer
+1284: 2  variable data pointer
+1285: 2  debugfs counter
+1286: 2  statistics debugfs counter
+1287: 2  domain information pointer
+1288: 2  task structure pointer
+1289: 2  switch register
+1290: 2  ensures pointer
+1291: 2  update_util_data pointer
+1292: 2  borrowed pointer
+1293: 2  cpuset pointer
+1294: 2  subsystem pointer
+1295: 2  subsys_system_register
+1296: 2  grace-period counter
+1297: 2  rcu_gp_slow_register
+1298: 2  callbacks register
+1299: 2  struct device pointer
+1300: 2  per-task counter
+1301: 2  kernel counter
+1302: 2  event control register
+1303: 2  perf_pmu_register
+1304: 2  nesting pointer
+1305: 2  virtual pointer
+1306: 2  storage pointer
+1307: 2  client register
+1308: 2  iter state pointer
+1309: 2  state pointer
+1310: 2  equivalent register
+1311: 2  object reference counter
+1312: 2  BPF_ALU_NON_POINTER
+1313: 2  map value pointer
+1314: 2  accepted pointer
+1315: 2  caller-saved register
+1316: 2  allocated object pointer
+1317: 2  valued register
+1318: 2  physical register
+1319: 2  modify register
+1320: 2  read-only pointer
+1321: 2  data_end pointer
+1322: 2  last register
+1323: 2  ax register
+1324: 2  tracked register
+1325: 2  constant register
+1326: 2  receive pointer
+1327: 2  bpf_compute_live_registers
+1328: 2  derived pointer
+1329: 2  particular register
+1330: 2  producer counter
+1331: 2  pages pointer
+1332: 2  untrusted pointer
+1333: 2  detect pointer
+1334: 2  allow pointer
+1335: 2  cgroup_bpf_struct_ops_register
+1336: 2  real register
+1337: 2  leak kernel pointer
+1338: 2  leaking pointer
+1339: 2  subtract pointer
+1340: 2  many register
+1341: 2  includes pointer
+1342: 2  updating register
+1343: 2  src register
+1344: 2  program register
+1345: 2  exit register
+1346: 2  plus pointer
+1347: 2  exactly pointer
+1348: 2  compute pointer
+1349: 2  individual register
+1350: 2  db register
+1351: 2  word pointer
+1352: 2  period counter
+1353: 2  pm_only counter
+1354: 2  weight counter
+1355: 2  blk_mq_debugfs_register
+1356: 2  current write pointer
+1357: 2  blk_mq_sysfs_register
+1358: 2  blk_crypto_sysfs_register
+1359: 2  contains counter
+1360: 2  existing counter
+1361: 2  mmio control register
+1362: 2  short register
+1363: 2  machine register
+1364: 2  platform register
+1365: 2  port configuration register
+1366: 2  either counter
+1367: 2  direct register
+1368: 2  selector register
+1369: 2  agent register
+1370: 2  request pointer
+1371: 2  numbers register
+1372: 2  ways register
+1373: 2  provided register
+1374: 2  callback function pointer
+1375: 2  map register
+1376: 2  line size register
+1377: 2  provides counter
+1378: 2  host bridge register
+1379: 2  well register
+1380: 2  bus register
+1381: 2  pcie_port_service_register
+1382: 2  still register
+1383: 2  self scratchpad register
+1384: 2  peer scratchpad register
+1385: 2  magic register
+1386: 2  configurations register
+1387: 2  device mmio register
+1388: 2  creates register
+1389: 2  fence register
+1390: 2  drm_dev_register
+1391: 2  batch register
+1392: 2  sequence register
+1393: 2  related register
+1394: 2  arguments via register
+1395: 2  pair register
+1396: 2  returning register
+1397: 2  case counter
+1398: 2  normal pointer
+1399: 2  manually register
+1400: 2  grace-period sequence counter

@@ -1,0 +1,196 @@
+[
+ {
+  "name": "iPhone",
+  "aliases": [
+   "apple iphone"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Galaxy",
+  "aliases": [
+   "samsung galaxy",
+   "galaxy s",
+   "galaxy note",
+   "galaxy a",
+   "galaxy z",
+   "galaxy fold",
+   "galaxy flip",
+   "galaxy note series"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Pixel",
+  "aliases": [
+   "google pixel",
+   "pixel a"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Xperia",
+  "aliases": [
+   "sony xperia"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "OnePlus",
+  "aliases": [
+   "one plus",
+   "oneplus nord",
+   "nord"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Redmi",
+  "aliases": [
+   "xiaomi redmi",
+   "redmi note"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Poco",
+  "aliases": [
+   "pocophone",
+   "xiaomi poco"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Moto",
+  "aliases": [
+   "moto g",
+   "moto e",
+   "moto x",
+   "moto z",
+   "motorola moto",
+   "motorola g"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Huawei Mate",
+  "aliases": [
+   "mate",
+   "huawei mate series"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Huawei P",
+  "aliases": [
+   "huawei p series",
+   "p series",
+   "huawei p30"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Xiaomi Mi",
+  "aliases": [
+   "mi series",
+   "xiaomi mi series",
+   "mi phone"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Razr",
+  "aliases": [
+   "motorola razr",
+   "razr plus",
+   "razr fold"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Asus Zenfone",
+  "aliases": [
+   "zenfone",
+   "asus zenfone"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "ROG Phone",
+  "aliases": [
+   "asus rog phone",
+   "rog",
+   "republic of gamers phone"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Nothing Phone",
+  "aliases": [
+   "nothing",
+   "nothing phone 1",
+   "cmf phone"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Fairphone",
+  "aliases": [
+   "fair phone"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Lumia",
+  "aliases": [
+   "nokia lumia",
+   "microsoft lumia"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Nexus",
+  "aliases": [
+   "google nexus",
+   "nexus phone"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "HTC One",
+  "aliases": [
+   "one m7",
+   "htc one m8"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Droid",
+  "aliases": [
+   "motorola droid",
+   "droid razr",
+   "droid turbo"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "BlackBerry",
+  "aliases": [
+   "blackberry bold",
+   "blackberry curve",
+   "blackberry pearl",
+   "blackberry storm",
+   "blackberry passport",
+   "blackberry key"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Treo",
+  "aliases": [
+   "palm treo",
+   "handspring treo"
+  ],
+  "tier": "npe"
+ }
+]

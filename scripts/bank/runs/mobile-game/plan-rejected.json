@@ -1,0 +1,67 @@
+{
+ "error": "filter pass failed: batch-01.a: gemini failed after 2 attempts: ValueError: every line 1..1270 must be accounted for exactly once; lines both kept and dropped: 685, 807, 831, 1071",
+ "plan": {
+  "wiki": [
+   "Category:Windows Phone games",
+   "Category:J2ME games",
+   "Category:Symbian games",
+   "Category:Nokia games",
+   "Category:N-Gage games",
+   "Category:Video games developed in Finland",
+   "Category:Video game franchises introduced in 2000",
+   "Category:Free-to-play video games",
+   "Category:Esports games",
+   "Category:Video games with cross-platform play",
+   "Category:Video games with customizable avatars",
+   "Category:Survival video games",
+   "Category:Golden Joystick Award winners"
+  ],
+  "wikilist": [
+   "List of most-downloaded Google Play applications"
+  ],
+  "context": [
+   "mobile game",
+   "Android",
+   "iOS",
+   "iPhone",
+   "Java ME"
+  ],
+  "covers": {
+   "preinstalled phone games": [
+    "Category:Nokia games",
+    "Category:J2ME games",
+    "Category:Symbian games",
+    "Category:Video games developed in Finland"
+   ],
+   "feature-phone and early mobile downloads": [
+    "Category:J2ME games",
+    "Category:Symbian games",
+    "Category:N-Gage games",
+    "Category:Nokia games"
+   ],
+   "phone-first smartphone games": [
+    "Category:Windows Phone games",
+    "Category:Video games developed in Finland",
+    "List of most-downloaded Google Play applications"
+   ],
+   "live-service mobile games": [
+    "Category:Free-to-play video games",
+    "Category:Esports games",
+    "List of most-downloaded Google Play applications"
+   ],
+   "ports and cross-platform releases": [
+    "Category:Windows Phone games",
+    "Category:Video games with cross-platform play",
+    "Category:Video games with customizable avatars",
+    "Category:Survival video games",
+    "Category:Golden Joystick Award winners"
+   ],
+   "mobile editions of franchises": [
+    "Category:Windows Phone games",
+    "Category:J2ME games",
+    "Category:Free-to-play video games",
+    "List of most-downloaded Google Play applications"
+   ]
+  }
+ }
+}

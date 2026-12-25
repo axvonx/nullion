@@ -1,0 +1,98 @@
+{
+ "error": "filter pass failed: batch-00.a: gemini failed after 2 attempts: ValueError: every line 1..1259 must be accounted for exactly once; lines both kept and dropped: 455; batch-00.b: haiku failed after 2 attempts: ValueError: every line 1..1259 must be accounted for exactly once; 1 lines neither kept nor dropped: 935; batch-03.a: gemini failed after 2 attempts: ValueError: every line 1..1173 must be accounted for exactly once; lines both kept and dropped: 328",
+ "plan": {
+  "wiki": [
+   "Category:Discontinued Microsoft products",
+   "Category:Discontinued versions of Microsoft Windows",
+   "Category:Microsoft Windows",
+   "Category:Windows CE",
+   "Category:Microsoft hardware",
+   "Category:Microsoft Surface",
+   "Category:MSN",
+   "Category:Windows Live",
+   "Category:Windows components",
+   "Category:Microsoft games",
+   "Category:Microsoft development tools",
+   "Category:Microsoft programming languages",
+   "Category:Microsoft Visual Studio"
+  ],
+  "wikilist": [
+   "List of Microsoft software",
+   "List of Microsoft operating systems",
+   "List of Microsoft Windows versions",
+   "Microsoft hardware",
+   "List of Microsoft Windows components",
+   "List of features removed in Windows XP",
+   "List of features removed in Windows Vista",
+   "List of features removed in Windows 7",
+   "List of features removed in Windows 8",
+   "List of features removed in Windows 10",
+   "List of features removed in Windows 11",
+   "List of mergers and acquisitions by Microsoft",
+   "MSN",
+   "Windows Live",
+   "Windows Essentials",
+   "Microsoft Lumia",
+   "Xbox"
+  ],
+  "context": [
+   "Microsoft",
+   "Windows",
+   "Xbox",
+   "MSN"
+  ],
+  "covers": {
+   "Windows and other operating systems": [
+    "Category:Discontinued versions of Microsoft Windows",
+    "Category:Microsoft Windows",
+    "Category:Windows CE",
+    "List of Microsoft operating systems",
+    "List of Microsoft Windows versions"
+   ],
+   "consoles, devices and gadgets": [
+    "Category:Microsoft hardware",
+    "Category:Microsoft Surface",
+    "Category:Discontinued Microsoft products",
+    "Microsoft hardware",
+    "Microsoft Lumia",
+    "Xbox"
+   ],
+   "online services": [
+    "Category:MSN",
+    "Category:Windows Live",
+    "Category:Discontinued Microsoft products",
+    "MSN",
+    "Windows Live",
+    "List of mergers and acquisitions by Microsoft"
+   ],
+   "apps and consumer software": [
+    "Category:Discontinued Microsoft products",
+    "Category:Windows components",
+    "List of Microsoft software",
+    "Windows Essentials",
+    "List of mergers and acquisitions by Microsoft"
+   ],
+   "games and game services": [
+    "Category:Microsoft games",
+    "List of Microsoft software",
+    "List of Microsoft Windows components"
+   ],
+   "developer tools and frameworks": [
+    "Category:Microsoft development tools",
+    "Category:Microsoft programming languages",
+    "Category:Microsoft Visual Studio",
+    "List of Microsoft software"
+   ],
+   "named features": [
+    "Category:Windows components",
+    "List of Microsoft Windows components",
+    "List of features removed in Windows XP",
+    "List of features removed in Windows Vista",
+    "List of features removed in Windows 7",
+    "List of features removed in Windows 8",
+    "List of features removed in Windows 10",
+    "List of features removed in Windows 11"
+   ]
+  }
+ }
+}

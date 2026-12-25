@@ -1,0 +1,54 @@
+{
+ "bitflip": {
+  "name": "memory refresh register",
+  "why": "oddity: The Z80's R register counts up on every instruction fetch to drive DRAM refresh, and games and loaders abused it as a random-number source and a decryption key."
+ },
+ "womm": [],
+ "womm_none": "No register clearly passes all three tests: the well-known ones are sincere textbook answers, and the obscure ones carry no show-off reputation.",
+ "contenders": {
+  "bitflip": [
+   {
+    "name": "test register",
+    "why": "oddity: The 386 had test registers TR6 and TR7 for testing the TLB, and the 486 added TR3–TR5 for its cache, but the Pentium removed them and a MOV to them there raises an invalid-opcode exception."
+   }
+  ],
+  "womm": [
+   {
+    "name": "CR3",
+    "kind": "insider",
+    "why": "Kernel-minded players might type it to signal they know paging, since reloading it on an address-space switch is a familiar systems shorthand for TLB flush cost."
+   }
+  ]
+ },
+ "bitflip_judge": {
+  "current": {
+   "member": true,
+   "member_why": "The Z80's R register is a programmer-visible CPU register: LD A,R and LD R,A read and write it.",
+   "verdict": "pass",
+   "kind": "oddity",
+   "famous_for": "The Z80's 7-bit R register is incremented on every opcode fetch to drive DRAM refresh, and programmers reused it as a cheap pseudo-random number source and in copy-protection and decryption schemes.",
+   "why": "Players type general-purpose, stack and flag registers; almost nobody remembers that a CPU had a register just for refreshing DRAM. The strongest case against it is that 'memory refresh register' is a descriptive name for the Z80's R, but it is still a named architectural register with a well-known story, so it passes."
+  },
+  "contenders": [
+   {
+    "name": "memory refresh register",
+    "member": true,
+    "member_why": "Named programmer-visible register on the Z80 (R), read and written with LD A,R and LD R,A.",
+    "kind": "oddity",
+    "famous_for": "The Z80's R register counts up on every instruction fetch to drive DRAM refresh, and games and loaders abused it as a random-number source and a decryption key.",
+    "why": "Rarely typed: players reach for PC, SP, accumulator or x86 names, not a refresh counter."
+   },
+   {
+    "name": "test register",
+    "member": true,
+    "member_why": "Architectural x86 registers (TR3–TR7) accessed with MOV TRn, with their own named role.",
+    "kind": "oddity",
+    "famous_for": "The 386 had test registers TR6 and TR7 for testing the TLB, and the 486 added TR3–TR5 for its cache, but the Pentium removed them and a MOV to them there raises an invalid-opcode exception.",
+    "why": "Few players know that x86 ever had test registers next to the control and debug registers."
+   }
+  ],
+  "recommended": "memory refresh register",
+  "tricky": false
+ },
+ "womm_dropped": []
+}

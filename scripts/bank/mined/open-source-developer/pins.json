@@ -1,0 +1,60 @@
+{
+ "bitflip": {
+  "name": "Mike Muuss",
+  "why": "first: Mike Muuss wrote the original ping utility in December 1983, naming it after the sound of sonar."
+ },
+ "womm": [],
+ "womm_none": "This is a people category, where naming someone shows knowledge rather than making a clever move, so no pick is made.",
+ "contenders": {
+  "bitflip": [
+   {
+    "name": "Jarkko Oikarinen",
+    "why": "first: Jarkko Oikarinen created Internet Relay Chat in August 1988 at the University of Oulu in Finland."
+   },
+   {
+    "name": "Near",
+    "why": "feat: Near's bsnes pursued cycle-accurate SNES emulation, and the project funded the decapping of SNES chips to reproduce them exactly."
+   }
+  ],
+  "womm": []
+ },
+ "bitflip_judge": {
+  "current": {
+   "member": true,
+   "member_why": "A person who wrote and maintained free software: author of ping (released public domain, shipped in BSD) and long-time lead of BRL-CAD, open-sourced in 2004.",
+   "verdict": "pass",
+   "kind": "first",
+   "famous_for": "Mike Muuss wrote the original ping utility in December 1983 at the US Army Ballistic Research Laboratory, naming it after the sound of sonar.",
+   "why": "The strongest case against: he is known for one small utility, not as a project leader, and players think of ping as a tool, not a person, so it reads as obscure. But he did write and release the software, and the ping origin story (written in an evening, sonar naming, The Story About Ping meme) is widely retold. Nearly everyone uses ping, yet almost nobody types its author, so it is rare with a strong reveal."
+  },
+  "contenders": [
+   {
+    "name": "Mike Muuss",
+    "member": true,
+    "member_why": "Author of the free ping utility and lead developer of the open-source BRL-CAD.",
+    "kind": "first",
+    "famous_for": "Mike Muuss wrote the original ping utility in December 1983, naming it after the sound of sonar.",
+    "why": "Every player has used ping, but almost none know who wrote it."
+   },
+   {
+    "name": "Jarkko Oikarinen",
+    "member": true,
+    "member_why": "Creator of IRC who wrote the first IRC server and client software, distributed freely.",
+    "kind": "first",
+    "famous_for": "Jarkko Oikarinen created Internet Relay Chat in August 1988 at the University of Oulu in Finland.",
+    "why": "IRC is famous, but its creator's name is rarely recalled or typed."
+   },
+   {
+    "name": "Near",
+    "member": true,
+    "member_why": "Creator and maintainer of the free emulators bsnes and higan (formerly known as byuu).",
+    "kind": "feat",
+    "famous_for": "Near's bsnes pursued cycle-accurate SNES emulation, and the project funded the decapping of SNES chips to reproduce them exactly.",
+    "why": "Known mainly within the emulation scene; general players would not reach for this name."
+   }
+  ],
+  "recommended": "Mike Muuss",
+  "tricky": false
+ },
+ "womm_dropped": []
+}

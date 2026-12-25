@@ -1,0 +1,66 @@
+{
+ "bitflip": {
+  "name": "Pixelon",
+  "why": "cautionary: Pixelon blew about $16 million on its 1999 iBash concert party, and its founder was revealed to be fugitive con man David Kim Stanley."
+ },
+ "womm": [],
+ "womm_none": "The famous flops and old portals such as Webvan, Kozmo.com, Boo.com, GeoCities and AltaVista are sincere, ordinary answers, and no other name has a strong enough reputation as the show-off move.",
+ "contenders": {
+  "bitflip": [
+   {
+    "name": "govWorks",
+    "why": "other: govWorks' rise and collapse was filmed for the 2001 documentary Startup.com by Jehane Noujaim and Chris Hegedus."
+   },
+   {
+    "name": "Flooz",
+    "why": "cautionary: Flooz, an online currency advertised by Whoopi Goldberg, collapsed in 2001 after the FBI told it that a credit-card fraud ring was using stolen cards to buy Flooz."
+   }
+  ],
+  "womm": [
+   {
+    "name": "Viaweb",
+    "kind": "insider",
+    "why": "A Hacker News regular might type it to signal knowing Paul Graham's Lisp-written store builder that became Yahoo! Store, though some would name it simply as a fact they know."
+   }
+  ]
+ },
+ "bitflip_judge": {
+  "current": {
+   "member": true,
+   "member_why": "A web streaming-video company founded in 1998, squarely an internet media business inside the window.",
+   "verdict": "pass",
+   "kind": "cautionary",
+   "famous_for": "Pixelon spent about $16 million of its roughly $35 million funding on the 1999 iBash launch party in Las Vegas (The Who, KISS, Dixie Chicks, Tony Bennett), and its founder 'Michael Fenne' turned out to be David Kim Stanley, a fugitive con man.",
+   "why": "Strongest case against: it has fallen into deep obscurity, but it is not merely obscure. Its fraud-and-party story is a textbook dot-com cautionary tale. Almost no player types it, because Pets.com and Webvan crowd it out."
+  },
+  "contenders": [
+   {
+    "name": "Pixelon",
+    "member": true,
+    "member_why": "Internet streaming-video company founded in 1998.",
+    "kind": "cautionary",
+    "famous_for": "Pixelon blew about $16 million on its 1999 iBash concert party, and its founder was revealed to be fugitive con man David Kim Stanley.",
+    "why": "Forgotten outside dot-com histories; players reach for Pets.com or Webvan instead."
+   },
+   {
+    "name": "govWorks",
+    "member": true,
+    "member_why": "Online government-services payment company founded in 1999.",
+    "kind": "other",
+    "famous_for": "govWorks' rise and collapse was filmed for the 2001 documentary Startup.com by Jehane Noujaim and Chris Hegedus.",
+    "why": "The documentary is better remembered than the company, which few players would ever name."
+   },
+   {
+    "name": "Flooz",
+    "member": true,
+    "member_why": "Online gift-currency company founded in 1998.",
+    "kind": "cautionary",
+    "famous_for": "Flooz, an online currency advertised by Whoopi Goldberg, collapsed in 2001 after the FBI told it that a credit-card fraud ring was using stolen cards to buy Flooz.",
+    "why": "Remembered mainly as a bubble punchline; rarely typed next to bigger failures."
+   }
+  ],
+  "recommended": "Pixelon",
+  "tricky": false
+ },
+ "womm_dropped": []
+}

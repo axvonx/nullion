@@ -1,0 +1,405 @@
+{
+ "product-codename": [
+  {
+   "name": "Shell Update Release",
+   "aliases": [
+    "SUR"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Descriptive label, maybe not codename"
+  },
+  {
+   "name": "Solution Server",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Listed codename, reads like product"
+  },
+  {
+   "name": "SQLNT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Listed, but barely a codename"
+  },
+  {
+   "name": "SQL95",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Listed, but barely a codename"
+  },
+  {
+   "name": "Bale",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Device behind codename unclear"
+  },
+  {
+   "name": "Bangkk",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Motorola phone codename"
+  },
+  {
+   "name": "Benz",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "OnePlus phone codename"
+  },
+  {
+   "name": "Beyond",
+   "aliases": [],
+   "judge": "race",
+   "why": "Galaxy S10 codename"
+  },
+  {
+   "name": "Cas",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Xiaomi phone codename"
+  },
+  {
+   "name": "Cayman",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "LG Velvet codename stem"
+  },
+  {
+   "name": "Chagall",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Galaxy Tab S codename"
+  },
+  {
+   "name": "Channel",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Moto G7 Play codename"
+  },
+  {
+   "name": "Crown",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Galaxy Note 9 codename"
+  },
+  {
+   "name": "Guam",
+   "aliases": [
+    "guamna"
+   ],
+   "judge": "heisenbug",
+   "why": "Motorola phone codename"
+  },
+  {
+   "name": "Hero",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Galaxy S7 codename"
+  },
+  {
+   "name": "Hima",
+   "aliases": [
+    "himaul",
+    "himawl"
+   ],
+   "judge": "race",
+   "why": "HTC One M9 codename"
+  },
+  {
+   "name": "Judy",
+   "aliases": [
+    "judyp",
+    "judypn"
+   ],
+   "judge": "heisenbug",
+   "why": "LG flagship codename"
+  },
+  {
+   "name": "Klimt",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Galaxy Tab S codename"
+  },
+  {
+   "name": "Laurel",
+   "aliases": [
+    "laurel_sprout"
+   ],
+   "judge": "heisenbug",
+   "why": "Xiaomi Mi A3 codename"
+  },
+  {
+   "name": "Lentis",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Galaxy S5 LTE-A codename"
+  },
+  {
+   "name": "Mondrian",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Galaxy Tab Pro codename"
+  },
+  {
+   "name": "Piloti",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Device behind codename unclear"
+  },
+  {
+   "name": "Pista",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Device behind codename unclear"
+  },
+  {
+   "name": "Pstar",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Motorola Edge codename"
+  },
+  {
+   "name": "Sagit",
+   "aliases": [],
+   "judge": "race",
+   "why": "Xiaomi Mi 6 codename"
+  },
+  {
+   "name": "Serrano",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Galaxy S4 Mini codename"
+  },
+  {
+   "name": "Sphynx",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Device behind codename unclear"
+  },
+  {
+   "name": "Star",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Galaxy S9 codename"
+  },
+  {
+   "name": "Zero",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Galaxy S6 codename"
+  },
+  {
+   "name": "Ahannah",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Likely Motorola codename variant"
+  },
+  {
+   "name": "Seed",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Possibly Android One codename"
+  },
+  {
+   "name": "Shark",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Xiaomi Black Shark codename"
+  },
+  {
+   "name": "Project 42",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Listed codename, product obscure"
+  },
+  {
+   "name": "Maui",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Macintosh SE codename"
+  },
+  {
+   "name": "Cabernet",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Apple Macintosh II codename"
+  },
+  {
+   "name": "XO",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Macintosh Classic codename"
+  },
+  {
+   "name": "Primus",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Quadra 605 codename"
+  },
+  {
+   "name": "Show Biz",
+   "aliases": [
+    "Show & Tell"
+   ],
+   "judge": "heisenbug",
+   "why": "Quadra 630 codename"
+  },
+  {
+   "name": "PDQ",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "PowerBook G3 codename"
+  },
+  {
+   "name": "Star",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Ambiguous iPhone XR list entry"
+  },
+  {
+   "name": "InstaTower",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Power Macintosh 6400 codename"
+  },
+  {
+   "name": "Sonata",
+   "aliases": [],
+   "judge": "race",
+   "why": "Mac OS 9.0 codename"
+  },
+  {
+   "name": "Gull",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Sparse Apple 4.3.1 entry"
+  },
+  {
+   "name": "Barracuda",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Opera 11.10 codename"
+  },
+  {
+   "name": "CADET",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "IBM 1620 development name"
+  },
+  {
+   "name": "Classic",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "PowerBook 100; collides with releases"
+  },
+  {
+   "name": "IIb",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Apple IIc codename"
+  },
+  {
+   "name": "IIp",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Apple IIc codename"
+  },
+  {
+   "name": "Puma",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Scope rules Mac OS 10.1 In"
+  },
+  {
+   "name": "Python",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Obscure Seagate drive codename"
+  },
+  {
+   "name": "Swing",
+   "aliases": [],
+   "judge": "leak",
+   "confidence": "low",
+   "why": "Codename that became public name"
+  },
+  {
+   "name": "Tuppen",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "WeFlow application codename"
+  },
+  {
+   "name": "Wide Stinger",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Sun disk card codename"
+  },
+  {
+   "name": "Dagwood",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Sun product unidentified"
+  },
+  {
+   "name": "Discus",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Sun product unidentified"
+  },
+  {
+   "name": "East Fork",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Intel home PC platform codename"
+  },
+  {
+   "name": "Firetruck",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "May be a chip codename"
+  },
+  {
+   "name": "Shiner LE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Apple Network Server codename"
+  },
+  {
+   "name": "Sonoma",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Intel platform; collides with macOS"
+  },
+  {
+   "name": "Sputnik Orion",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Sun CP2080 codename"
+  },
+  {
+   "name": "SunDials",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Sun product unidentified"
+  }
+ ]
+}

@@ -1,0 +1,707 @@
+[
+ {
+  "name": "Zoom",
+  "aliases": [
+   "Zoom Meetings",
+   "Zoom Video"
+  ],
+  "sub_kind": "video meetings",
+  "depth": "common"
+ },
+ {
+  "name": "Microsoft Teams",
+  "aliases": [
+   "Teams",
+   "MS Teams"
+  ],
+  "sub_kind": "video meetings",
+  "depth": "common"
+ },
+ {
+  "name": "Google Meet",
+  "aliases": [
+   "Meet",
+   "Hangouts Meet"
+  ],
+  "sub_kind": "video meetings",
+  "depth": "common"
+ },
+ {
+  "name": "Webex",
+  "aliases": [
+   "Cisco Webex",
+   "WebEx"
+  ],
+  "sub_kind": "video meetings",
+  "depth": "common"
+ },
+ {
+  "name": "GoTo Meeting",
+  "aliases": [
+   "GoToMeeting"
+  ],
+  "sub_kind": "video meetings",
+  "depth": "common"
+ },
+ {
+  "name": "BlueJeans",
+  "aliases": [
+   "Blue Jeans"
+  ],
+  "sub_kind": "video meetings",
+  "depth": "common"
+ },
+ {
+  "name": "Skype for Business",
+  "aliases": [
+   "Lync",
+   "Microsoft Lync"
+  ],
+  "sub_kind": "video meetings",
+  "depth": "common"
+ },
+ {
+  "name": "Jitsi Meet",
+  "aliases": [
+   "Jitsi"
+  ],
+  "sub_kind": "video meetings",
+  "depth": "mid"
+ },
+ {
+  "name": "BigBlueButton",
+  "aliases": [
+   "Big Blue Button",
+   "BBB"
+  ],
+  "sub_kind": "video meetings",
+  "depth": "mid"
+ },
+ {
+  "name": "Whereby",
+  "aliases": [
+   "appear.in"
+  ],
+  "sub_kind": "video meetings",
+  "depth": "mid"
+ },
+ {
+  "name": "Amazon Chime",
+  "aliases": [
+   "Chime"
+  ],
+  "sub_kind": "video meetings",
+  "depth": "mid"
+ },
+ {
+  "name": "join.me",
+  "aliases": [
+   "joinme"
+  ],
+  "sub_kind": "video meetings",
+  "depth": "mid"
+ },
+ {
+  "name": "Zoho Meeting",
+  "aliases": [
+   "Zoho"
+  ],
+  "sub_kind": "video meetings",
+  "depth": "mid"
+ },
+ {
+  "name": "RingCentral Video",
+  "aliases": [
+   "RingCentral Meetings"
+  ],
+  "sub_kind": "video meetings",
+  "depth": "mid"
+ },
+ {
+  "name": "Adobe Connect",
+  "aliases": [
+   "Macromedia Breeze"
+  ],
+  "sub_kind": "video meetings",
+  "depth": "deep"
+ },
+ {
+  "name": "NetMeeting",
+  "aliases": [
+   "Microsoft NetMeeting"
+  ],
+  "sub_kind": "video meetings",
+  "depth": "deep"
+ },
+ {
+  "name": "Pexip",
+  "aliases": [
+   "Pexip Infinity"
+  ],
+  "sub_kind": "video meetings",
+  "depth": "deep"
+ },
+ {
+  "name": "Vidyo",
+  "aliases": [
+   "VidyoConnect"
+  ],
+  "sub_kind": "video meetings",
+  "depth": "deep"
+ },
+ {
+  "name": "Lifesize",
+  "aliases": [
+   "Lifesize Cloud"
+  ],
+  "sub_kind": "video meetings",
+  "depth": "deep"
+ },
+ {
+  "name": "Skype",
+  "aliases": [
+   "Skype Technologies"
+  ],
+  "sub_kind": "personal voice and video calling",
+  "depth": "common"
+ },
+ {
+  "name": "FaceTime",
+  "aliases": [
+   "Face Time",
+   "Apple FaceTime"
+  ],
+  "sub_kind": "personal voice and video calling",
+  "depth": "common"
+ },
+ {
+  "name": "Google Duo",
+  "aliases": [
+   "Duo"
+  ],
+  "sub_kind": "personal voice and video calling",
+  "depth": "common"
+ },
+ {
+  "name": "Google Hangouts",
+  "aliases": [
+   "Hangouts"
+  ],
+  "sub_kind": "personal voice and video calling",
+  "depth": "common"
+ },
+ {
+  "name": "Omegle",
+  "aliases": [
+   "Omegle.com"
+  ],
+  "sub_kind": "personal voice and video calling",
+  "depth": "common"
+ },
+ {
+  "name": "Houseparty",
+  "aliases": [
+   "House party"
+  ],
+  "sub_kind": "personal voice and video calling",
+  "depth": "common"
+ },
+ {
+  "name": "Chatroulette",
+  "aliases": [
+   "Chat Roulette"
+  ],
+  "sub_kind": "personal voice and video calling",
+  "depth": "mid"
+ },
+ {
+  "name": "ooVoo",
+  "aliases": [
+   "oovoo video chat"
+  ],
+  "sub_kind": "personal voice and video calling",
+  "depth": "mid"
+ },
+ {
+  "name": "Paltalk",
+  "aliases": [
+   "Pal Talk"
+  ],
+  "sub_kind": "personal voice and video calling",
+  "depth": "mid"
+ },
+ {
+  "name": "Tinychat",
+  "aliases": [
+   "Tiny Chat"
+  ],
+  "sub_kind": "personal voice and video calling",
+  "depth": "mid"
+ },
+ {
+  "name": "Camfrog",
+  "aliases": [
+   "Camfrog Video Chat"
+  ],
+  "sub_kind": "personal voice and video calling",
+  "depth": "mid"
+ },
+ {
+  "name": "CU-SeeMe",
+  "aliases": [
+   "CUSeeMe",
+   "See You See Me"
+  ],
+  "sub_kind": "personal voice and video calling",
+  "depth": "deep"
+ },
+ {
+  "name": "Qik",
+  "aliases": [
+   "Qik Video"
+  ],
+  "sub_kind": "personal voice and video calling",
+  "depth": "deep"
+ },
+ {
+  "name": "Gizmo5",
+  "aliases": [
+   "Gizmo Project",
+   "Gizmo"
+  ],
+  "sub_kind": "personal voice and video calling",
+  "depth": "deep"
+ },
+ {
+  "name": "Ome.tv",
+  "aliases": [
+   "OmeTV",
+   "Ome TV"
+  ],
+  "sub_kind": "personal voice and video calling",
+  "depth": "deep"
+ },
+ {
+  "name": "Azar",
+  "aliases": [
+   "Azar video chat"
+  ],
+  "sub_kind": "personal voice and video calling",
+  "depth": "deep"
+ },
+ {
+  "name": "Rounds",
+  "aliases": [
+   "Rounds video chat"
+  ],
+  "sub_kind": "personal voice and video calling",
+  "depth": "deep"
+ },
+ {
+  "name": "Discord",
+  "aliases": [
+   "Discord app"
+  ],
+  "sub_kind": "group and gaming voice chat",
+  "depth": "common"
+ },
+ {
+  "name": "TeamSpeak",
+  "aliases": [
+   "Team Speak",
+   "TS3",
+   "TeamSpeak 3"
+  ],
+  "sub_kind": "group and gaming voice chat",
+  "depth": "common"
+ },
+ {
+  "name": "Mumble",
+  "aliases": [
+   "Murmur"
+  ],
+  "sub_kind": "group and gaming voice chat",
+  "depth": "common"
+ },
+ {
+  "name": "Ventrilo",
+  "aliases": [
+   "Vent",
+   "Ventrilo client"
+  ],
+  "sub_kind": "group and gaming voice chat",
+  "depth": "common"
+ },
+ {
+  "name": "Xbox Party Chat",
+  "aliases": [
+   "Xbox party",
+   "Xbox Live party chat"
+  ],
+  "sub_kind": "group and gaming voice chat",
+  "depth": "common"
+ },
+ {
+  "name": "Zello",
+  "aliases": [
+   "Zello walkie talkie"
+  ],
+  "sub_kind": "group and gaming voice chat",
+  "depth": "mid"
+ },
+ {
+  "name": "Roger Wilco",
+  "aliases": [
+   "RogerWilco"
+  ],
+  "sub_kind": "group and gaming voice chat",
+  "depth": "mid"
+ },
+ {
+  "name": "Guilded",
+  "aliases": [
+   "Guilded.gg"
+  ],
+  "sub_kind": "group and gaming voice chat",
+  "depth": "mid"
+ },
+ {
+  "name": "Voxer",
+  "aliases": [
+   "Voxer walkie talkie"
+  ],
+  "sub_kind": "group and gaming voice chat",
+  "depth": "mid"
+ },
+ {
+  "name": "PlayStation Party Chat",
+  "aliases": [
+   "PS4 party chat",
+   "PSN party"
+  ],
+  "sub_kind": "group and gaming voice chat",
+  "depth": "mid"
+ },
+ {
+  "name": "Curse Voice",
+  "aliases": [
+   "Curse"
+  ],
+  "sub_kind": "group and gaming voice chat",
+  "depth": "deep"
+ },
+ {
+  "name": "RaidCall",
+  "aliases": [
+   "Raid Call"
+  ],
+  "sub_kind": "group and gaming voice chat",
+  "depth": "deep"
+ },
+ {
+  "name": "TeaSpeak",
+  "aliases": [
+   "Tea Speak"
+  ],
+  "sub_kind": "group and gaming voice chat",
+  "depth": "deep"
+ },
+ {
+  "name": "Razer Comms",
+  "aliases": [
+   "Razer Comm"
+  ],
+  "sub_kind": "group and gaming voice chat",
+  "depth": "deep"
+ },
+ {
+  "name": "YY",
+  "aliases": [
+   "YY Voice",
+   "YY Live"
+  ],
+  "sub_kind": "group and gaming voice chat",
+  "depth": "deep"
+ },
+ {
+  "name": "Linphone",
+  "aliases": [
+   "Linphone SIP"
+  ],
+  "sub_kind": "VoIP softphones",
+  "depth": "mid"
+ },
+ {
+  "name": "Zoiper",
+  "aliases": [
+   "Zoiper softphone"
+  ],
+  "sub_kind": "VoIP softphones",
+  "depth": "mid"
+ },
+ {
+  "name": "X-Lite",
+  "aliases": [
+   "XLite",
+   "CounterPath X-Lite"
+  ],
+  "sub_kind": "VoIP softphones",
+  "depth": "mid"
+ },
+ {
+  "name": "Jami",
+  "aliases": [
+   "SFLphone",
+   "Ring"
+  ],
+  "sub_kind": "VoIP softphones",
+  "depth": "mid"
+ },
+ {
+  "name": "Bria",
+  "aliases": [
+   "Bria softphone",
+   "CounterPath Bria"
+  ],
+  "sub_kind": "VoIP softphones",
+  "depth": "mid"
+ },
+ {
+  "name": "Cisco Jabber",
+  "aliases": [
+   "Jabber"
+  ],
+  "sub_kind": "VoIP softphones",
+  "depth": "mid"
+ },
+ {
+  "name": "Ekiga",
+  "aliases": [
+   "GnomeMeeting"
+  ],
+  "sub_kind": "VoIP softphones",
+  "depth": "mid"
+ },
+ {
+  "name": "MicroSIP",
+  "aliases": [
+   "Micro SIP"
+  ],
+  "sub_kind": "VoIP softphones",
+  "depth": "mid"
+ },
+ {
+  "name": "Blink",
+  "aliases": [
+   "Blink SIP client"
+  ],
+  "sub_kind": "VoIP softphones",
+  "depth": "deep"
+ },
+ {
+  "name": "Twinkle",
+  "aliases": [
+   "Twinkle SIP"
+  ],
+  "sub_kind": "VoIP softphones",
+  "depth": "deep"
+ },
+ {
+  "name": "CSipSimple",
+  "aliases": [
+   "CSip Simple"
+  ],
+  "sub_kind": "VoIP softphones",
+  "depth": "deep"
+ },
+ {
+  "name": "Sipdroid",
+  "aliases": [
+   "SIP droid"
+  ],
+  "sub_kind": "VoIP softphones",
+  "depth": "deep"
+ },
+ {
+  "name": "PhonerLite",
+  "aliases": [
+   "Phoner Lite"
+  ],
+  "sub_kind": "VoIP softphones",
+  "depth": "deep"
+ },
+ {
+  "name": "Phoner",
+  "aliases": [
+   "Phoner softphone"
+  ],
+  "sub_kind": "VoIP softphones",
+  "depth": "deep"
+ },
+ {
+  "name": "QuteCom",
+  "aliases": [
+   "Qute Com",
+   "WengoPhone"
+  ],
+  "sub_kind": "VoIP softphones",
+  "depth": "deep"
+ },
+ {
+  "name": "eyeBeam",
+  "aliases": [
+   "Eye Beam"
+  ],
+  "sub_kind": "VoIP softphones",
+  "depth": "deep"
+ },
+ {
+  "name": "Vonage",
+  "aliases": [
+   "Vonage Business"
+  ],
+  "sub_kind": "internet phone services",
+  "depth": "common"
+ },
+ {
+  "name": "Google Voice",
+  "aliases": [
+   "GVoice",
+   "Grand Central"
+  ],
+  "sub_kind": "internet phone services",
+  "depth": "common"
+ },
+ {
+  "name": "magicJack",
+  "aliases": [
+   "Magic Jack"
+  ],
+  "sub_kind": "internet phone services",
+  "depth": "common"
+ },
+ {
+  "name": "Ooma",
+  "aliases": [
+   "Ooma Telo"
+  ],
+  "sub_kind": "internet phone services",
+  "depth": "common"
+ },
+ {
+  "name": "Net2Phone",
+  "aliases": [
+   "Net 2 Phone"
+  ],
+  "sub_kind": "internet phone services",
+  "depth": "mid"
+ },
+ {
+  "name": "8x8",
+  "aliases": [
+   "8x8 Inc",
+   "Packet8 8x8"
+  ],
+  "sub_kind": "internet phone services",
+  "depth": "mid"
+ },
+ {
+  "name": "RingCentral",
+  "aliases": [
+   "Ring Central"
+  ],
+  "sub_kind": "internet phone services",
+  "depth": "mid"
+ },
+ {
+  "name": "Dialpad",
+  "aliases": [
+   "Dial pad",
+   "Ubervoice"
+  ],
+  "sub_kind": "internet phone services",
+  "depth": "mid"
+ },
+ {
+  "name": "Nextiva",
+  "aliases": [
+   "Nextiva VoIP"
+  ],
+  "sub_kind": "internet phone services",
+  "depth": "mid"
+ },
+ {
+  "name": "Talkatone",
+  "aliases": [
+   "Talk atone"
+  ],
+  "sub_kind": "internet phone services",
+  "depth": "mid"
+ },
+ {
+  "name": "Grasshopper",
+  "aliases": [
+   "Grasshopper phone"
+  ],
+  "sub_kind": "internet phone services",
+  "depth": "deep"
+ },
+ {
+  "name": "Line2",
+  "aliases": [
+   "Line 2"
+  ],
+  "sub_kind": "internet phone services",
+  "depth": "deep"
+ },
+ {
+  "name": "Sipgate",
+  "aliases": [
+   "sipgate.de"
+  ],
+  "sub_kind": "internet phone services",
+  "depth": "deep"
+ },
+ {
+  "name": "VoIPBuster",
+  "aliases": [
+   "VoipBuster",
+   "Voip Buster"
+  ],
+  "sub_kind": "internet phone services",
+  "depth": "deep"
+ },
+ {
+  "name": "Packet8",
+  "aliases": [
+   "Packet 8"
+  ],
+  "sub_kind": "internet phone services",
+  "depth": "deep"
+ },
+ {
+  "name": "Phone.com",
+  "aliases": [
+   "Phonecom"
+  ],
+  "sub_kind": "internet phone services",
+  "depth": "deep"
+ },
+ {
+  "name": "Callcentric",
+  "aliases": [
+   "Call centric"
+  ],
+  "sub_kind": "internet phone services",
+  "depth": "deep"
+ },
+ {
+  "name": "Voip.ms",
+  "aliases": [
+   "VoIPms",
+   "voipms"
+  ],
+  "sub_kind": "internet phone services",
+  "depth": "deep"
+ }
+]

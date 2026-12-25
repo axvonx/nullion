@@ -1,0 +1,640 @@
+{
+ "macos-command": [
+  {
+   "name": "aa",
+   "aliases": [
+    "yaa",
+    "Apple Archive"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "afinfo",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "afplay",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "airport",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "asr",
+   "aliases": [
+    "Apple Software Restore"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "auvaltool",
+   "aliases": [
+    "auval"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "bless",
+   "aliases": [],
+   "judge": "race",
+   "pin": "bitflip"
+  },
+  {
+   "name": "caffeinate",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "codesign",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "csrutil",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "cvfsck",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "defaults",
+   "aliases": [
+    "defaults write",
+    "defaults read"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "diskutil",
+   "aliases": [
+    "diskutil list",
+    "diskutil partitionDisk"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "ditto",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "dot_clean",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "drutil",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "dtruss",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "fdesetup",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "fm",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "GetFileInfo",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "hdid",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "hdiutil",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "installer",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "ipconfig",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "java_home",
+   "aliases": [
+    "/usr/libexec/java_home"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "kmutil",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "launchctl",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "leaks",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "lipo",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "log",
+   "aliases": [
+    "log show",
+    "log stream"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "lsappinfo",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "mdfind",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "mdls",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "mdutil",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "nettop",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "networkQuality",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "networksetup",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "nvram",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "open",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "osascript",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "pbcopy",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "pbpaste",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "pkgutil",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "plutil",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "pmset",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "powermetrics",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "purge",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "pwpolicy",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "qlmanage",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "SafeEjectGPU",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "say",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "screencapture",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "scutil",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "sdef",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "security",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "SetFile",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "shortcuts",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "sips",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "softwareupdate",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "spctl",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "spindump",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "sw_vers",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "system_profiler",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "systemsetup",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "tccutil",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "textutil",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "tmutil",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "trash",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "vm_stat",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "xattr",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "xcode-select",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "xcodebuild",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "xcrun",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "xed",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "xip",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "xml2man",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "chkpasswd",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "fs_usage",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "hostinfo",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "latency",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "lskq",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "lsmp",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "memory_pressure",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "sc_usage",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "stackshot",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "taskpolicy",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "vm_purgeable_stat",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "wait4path",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "zprint",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "path_helper",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "dnctl",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "fsck_fskit",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "newfs_fskit",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "automator",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "SystemStarter",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "zlog",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "afconvert",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ioreg",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "dscl",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "sysadminctl",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "dns-sd",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "wdutil",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "profiles",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "pkgbuild",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "productbuild",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "lsbom",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "kextload",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "systemextensionsctl",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "otool",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "install_name_tool",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "lldb",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "sample",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "vmmap",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "srm",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "systemkeychain",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "xctrace",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ltop",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  }
+ ],
+ "_samename": {
+  "folded": {},
+  "joined": [],
+  "decisions": [
+   {
+    "a": "vm_stat",
+    "b": "vm_purgeable_stat",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "fs_usage",
+    "b": "sc_usage",
+    "score": 0.57,
+    "vetted": null,
+    "same": false
+   }
+  ]
+ },
+ "_context": {
+  "macos-command": [
+   "macOS",
+   "Mac OS X",
+   "Darwin",
+   "Apple",
+   "Terminal",
+   "command"
+  ]
+ }
+}

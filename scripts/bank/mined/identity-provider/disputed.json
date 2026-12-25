@@ -1,0 +1,451 @@
+[
+ {
+  "name": "Firebase Auth",
+  "a": {
+   "name": "Firebase Auth",
+   "aliases": [
+    "Firebase Authentication"
+   ],
+   "judge": "npe",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Duo",
+  "a": {
+   "name": "Duo",
+   "aliases": [
+    "Duo Security",
+    "Cisco Duo"
+   ],
+   "judge": "npe",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "AWS IAM",
+  "a": {
+   "name": "AWS IAM",
+   "aliases": [
+    "IAM",
+    "AWS Identity and Access Management"
+   ],
+   "judge": "npe",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "AWS IAM Identity Center",
+  "a": {
+   "name": "AWS IAM Identity Center",
+   "aliases": [
+    "IAM Identity Center",
+    "AWS SSO"
+   ],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Google Cloud Identity",
+  "a": {
+   "name": "Google Cloud Identity",
+   "aliases": [
+    "Cloud Identity"
+   ],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Clerk",
+  "a": {
+   "name": "Clerk",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "MIT Kerberos",
+  "a": {
+   "name": "MIT Kerberos",
+   "aliases": [
+    "MIT krb5"
+   ],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Heimdal",
+  "a": {
+   "name": "Heimdal",
+   "aliases": [
+    "Heimdal Kerberos"
+   ],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Samba AD DC",
+  "a": {
+   "name": "Samba AD DC",
+   "aliases": [
+    "Samba",
+    "Samba Active Directory"
+   ],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "FreeRADIUS",
+  "a": {
+   "name": "FreeRADIUS",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Cisco ISE",
+  "a": {
+   "name": "Cisco ISE",
+   "aliases": [
+    "Cisco Identity Services Engine"
+   ],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "JumpCloud",
+  "a": {
+   "name": "JumpCloud",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Authelia",
+  "a": {
+   "name": "Authelia",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "SailPoint",
+  "a": {
+   "name": "SailPoint",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Saviynt",
+  "a": {
+   "name": "Saviynt",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "CyberArk Identity",
+  "a": {
+   "name": "CyberArk Identity",
+   "aliases": [
+    "CyberArk",
+    "Idaptive"
+   ],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "SiteMinder",
+  "a": {
+   "name": "SiteMinder",
+   "aliases": [
+    "CA SiteMinder"
+   ],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Dex",
+  "a": {
+   "name": "Dex",
+   "aliases": [
+    "dexidp"
+   ],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Stytch",
+  "a": {
+   "name": "Stytch",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "MineID",
+  "a": {
+   "name": "MineID",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "mineid (python-social-auth/social-core/social_core/backends (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "NFDI AAI",
+  "a": {
+   "name": "NFDI AAI",
+   "aliases": [
+    "NFDI"
+   ],
+   "judge": "heisenbug",
+   "evidence": "nfdi (python-social-auth/social-core/social_core/backends (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "WLCG IAM",
+  "a": {
+   "name": "WLCG IAM",
+   "aliases": [
+    "INDIGO IAM"
+   ],
+   "judge": "heisenbug",
+   "evidence": "wlcg (python-social-auth/social-core/social_core/backends (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "NIS+",
+  "a": {
+   "name": "NIS+",
+   "aliases": [
+    "NISplus"
+   ],
+   "judge": "race",
+   "evidence": "NIS+ (Wikipedia Category:Directory services (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Higgins",
+  "a": {
+   "name": "Higgins",
+   "aliases": [
+    "Higgins project"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Higgins project (Wikipedia Category:Federated identity (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "NetIQ",
+  "a": {
+   "name": "NetIQ",
+   "aliases": [
+    "NetIQ Access Manager"
+   ],
+   "judge": "race",
+   "evidence": "NetIQ eDirectory (Wikipedia Category:Directory services (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Windows CardSpace",
+  "a": {
+   "name": "Windows CardSpace",
+   "aliases": [
+    "CardSpace"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Windows CardSpace (Wikipedia Category:Federated identity (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "StreetTalk",
+  "a": null,
+  "b": {
+   "name": "StreetTalk",
+   "aliases": [
+    "Banyan VINES",
+    "Banyan StreetTalk"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Banyan VINES (Wikipedia Category:Directory services (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "myOneLogin",
+  "a": {
+   "name": "myOneLogin",
+   "aliases": [
+    "TriCipher myOneLogin"
+   ],
+   "judge": "heisenbug",
+   "evidence": "myOneLogin (Wikipedia page: List of single sign-on implementations (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Teleport",
+  "a": {
+   "name": "Teleport",
+   "aliases": [
+    "Gravitational Teleport"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Teleport (software) (Wikipedia Category:Computer security software (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Apache Fortress",
+  "a": null,
+  "b": {
+   "name": "Apache Fortress",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Apache Fortress (Wikipedia Category:Computer security software (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Entrust Identity",
+  "a": null,
+  "b": {
+   "name": "Entrust Identity",
+   "aliases": [
+    "Entrust",
+    "Entrust IdentityGuard"
+   ],
+   "judge": "race",
+   "evidence": "Entrust (Wikipedia Category:Computer security software (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "PingFederate",
+  "a": {
+   "name": "PingFederate",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "PingFederate (Wikipedia page: SAML-based products and services (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "ZXID",
+  "a": {
+   "name": "ZXID",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ZXID (Wikipedia page: SAML-based products and services (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "PingOne",
+  "a": {
+   "name": "PingOne",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "PingOne (Wikipedia page: SAML-based products and services (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Australian Access Federation",
+  "a": null,
+  "b": {
+   "name": "Australian Access Federation",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Australian Access Federation (Wikipedia page: SAML-based products and services (list entries))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Arcot A-OK",
+  "a": null,
+  "b": {
+   "name": "Arcot A-OK",
+   "aliases": [
+    "Acrot A-OK"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Acrot A-OK (Wikipedia page: SAML-based products and services (list entries))"
+  },
+  "batch": "batch-02.txt"
+ }
+]

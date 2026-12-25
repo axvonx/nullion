@@ -1,0 +1,67 @@
+{
+ "heads": [
+  "sound",
+  "chime",
+  "chimes",
+  "ding",
+  "wav",
+  "aiff"
+ ],
+ "trees": [
+  "src/awesome-macos-command-line",
+  "src/win32",
+  "src/windows-driver-docs",
+  "src/microsoft-terminal",
+  "src/conemu",
+  "src/vim",
+  "src/cpython-docs",
+  "src/godot-docs"
+ ],
+ "wikilist": [
+  "Windows 95",
+  "Windows XP",
+  "Classic Mac OS",
+  "System 7"
+ ],
+ "context": [
+  "Mac",
+  "macOS",
+  "Windows",
+  "system sound",
+  "alert sound",
+  "startup sound"
+ ],
+ "covers": {
+  "macOS alert sounds": [
+   "src/awesome-macos-command-line",
+   "src/vim",
+   "Classic Mac OS"
+  ],
+  "classic Mac OS alert sounds": [
+   "Classic Mac OS",
+   "System 7"
+  ],
+  "Mac startup sounds": [
+   "Classic Mac OS",
+   "System 7",
+   "src/awesome-macos-command-line"
+  ],
+  "Windows sound files": [
+   "src/win32",
+   "src/conemu",
+   "src/microsoft-terminal",
+   "Windows 95",
+   "Windows XP"
+  ],
+  "Windows startup and shutdown sounds": [
+   "Windows 95",
+   "Windows XP",
+   "src/win32"
+  ],
+  "Windows event names from the sound settings": [
+   "src/win32",
+   "src/windows-driver-docs",
+   "src/cpython-docs"
+  ]
+ }
+}

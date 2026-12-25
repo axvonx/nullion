@@ -1,0 +1,6320 @@
+{
+ "file-extension": [
+  {
+   "name": ".bat",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": ".bat (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".app",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": ".app (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".asm",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": ".asm (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".c",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": ".c (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".cmd",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": ".cmd (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".com",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": ".com (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".cpp",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": ".cpp (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".cs",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": ".cs (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".go",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": ".go (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".h",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": ".h (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".ini",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": ".ini (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".java",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": ".java (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".js",
+   "aliases": [
+    "._js"
+   ],
+   "judge": "npe",
+   "evidence": "._js (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".json",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": ".JSON-tmLanguage (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".php",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": ".antlers.php (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".ps1",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": ".ps1 (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".py",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": ".py (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".rb",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": ".rb (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".rs",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": ".rs (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".sh",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": ".sh (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".sql",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": ".sql (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".asp",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": ".asp (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".aspx",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": ".aspx (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".awk",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": ".awk (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".bas",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": ".bas (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".bash",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": ".bash (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".cc",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": ".cc (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".cfg",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": ".cfg (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".cgi",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": ".cgi (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".cmake",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": ".cmake (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".csproj",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": ".csproj (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".dart",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": ".dart (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".desktop",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": ".desktop (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".diff",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": ".diff (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".env",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": ".env (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".gradle",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": ".gradle (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".hpp",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": ".hpp (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".ipynb",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": ".ipynb (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".jsp",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": ".jsp (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".jsx",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": ".jsx (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".lua",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": ".lua (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".mk",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": ".mk (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".obj",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": ".obj (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".patch",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": ".patch (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".pkg",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": ".pkg (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".pl",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": ".pl (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".properties",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": ".properties (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".r",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": ".r (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".reg",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": ".reg (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".sln",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": ".sln (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".swift",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": ".swift (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".4gl",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".4gl (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".abap",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".abap (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".ada",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".ada (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".adb",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".adb (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".adml",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".adml (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".admx",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".admx (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".ads",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".ads (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".agda",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".agda (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".ahk",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".ahk (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".aidl",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".aidl (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".aj",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".aj (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".apex",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".apex (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".apl",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".apl (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".applescript",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".applescript (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".as",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".as (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".asax",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".asax (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".asc",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".asc (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".ascx",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".ascx (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".asl",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".asl (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".asmx",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".asmx (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".astro",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".astro (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".au3",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".au3 (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".bb",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".bb (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".bf",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".bf (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".bicep",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".bicep (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".bzl",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".bzl (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".c++",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".c (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".cabal",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".cabal (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".cbl",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".cbl (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".cfm",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".cfm (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".cil",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".cil (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".cjs",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".cjs (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".cl",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".cl (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".clj",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".clj (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".cljs",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".cljs (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".cls",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".cls (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".cnf",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".cnf (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".cob",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".cob (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".code-workspace",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".code-workspace (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".coffee",
+   "aliases": [
+    "._coffee"
+   ],
+   "judge": "race",
+   "evidence": "._coffee (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".command",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".command (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".cr",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".cr (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".csh",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".csh (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".cshtml",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".cshtml (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".cu",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".cu (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".cue",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".cue (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".cxx",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".cxx (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".d",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".4DForm (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".dfm",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".dfm (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".do",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".do (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".dockerfile",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".dockerfile (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".dot",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".dot (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".dsc",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".dsc (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".ebuild",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".ebuild (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".ejs",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".ejs (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".el",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".el (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".elm",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".elm (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".erb",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".axi.erb (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".erl",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".erl (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".es",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".es (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".ex",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".ex (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".exs",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".exs (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".f",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".f (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".f77",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".f77 (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".f90",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".f90 (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".feature",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".feature (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".fish",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".fish (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".for",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".for (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".frag",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".frag (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".frm",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".frm (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".fs",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".eam.fs (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".gcode",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".gcode (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".gd",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".gd (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".gemspec",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".gemspec (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".glsl",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".glsl (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".graphql",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".graphql (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".groovy",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".groovy (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".gs",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".gs (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".haml",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".haml (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".hbs",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".hbs (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".hcl",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".hcl (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".hh",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".hh (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".hlsl",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".hlsl (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".hs",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".hs (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".hta",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".hta (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".il",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".il (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".inc",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".inc (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".inl",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".inl (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".ino",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".ino (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".iss",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".iss (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".j2",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".j2 (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".jcl",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".jcl (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".jinja",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".jinja (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".jl",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".jl (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".json5",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".json5 (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".jsonc",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".jsonc (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".ksh",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".ksh (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".kt",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".kt (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".kts",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".gradle.kts (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".ld",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".ld (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".lisp",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".lisp (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".ll",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".ll (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".m",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".m (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".m4",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".m4 (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".metal",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".metal (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".mjs",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".mjs (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".ml",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".ml (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".mm",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".mm (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".mod",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".kicad_mod (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".nim",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".nim (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".ninja",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".ninja (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".nix",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".nix (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".nsi",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".nsi (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".pac",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".pac (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".pas",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".pas (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".phtml",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".phtml (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".plist",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".plist (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".pm",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".pm (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".pp",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".cs.pp (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".prg",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".prg (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".proto",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".proto (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".psm1",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".psm1 (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".pub",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".pub (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".pug",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".pug (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".pyi",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".pyi (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".pyw",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".pyw (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".pyx",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".pyx (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".qml",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".qml (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".rake",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".rake (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".razor",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".razor (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".res",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".res (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".resx",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".resx (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".s",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".s (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".scala",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".scala (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".scm",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".scm (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".scpt",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".scpt (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".sed",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".sed (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".service",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".service (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".snap",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".snap (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".sol",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".sol (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".spec",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".spec (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".storyboard",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".storyboard (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".sv",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".sv (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".svelte",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".svelte (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".tcl",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".tcl (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".6pl",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".6pl (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".6pm",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".6pm (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".4DForm",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".4DForm (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".4DProject",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".4DProject (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".4dm",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".4dm (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".4th",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".4th (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".8xp",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".8xp (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".Dsr",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".Dsr (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".JSON-tmLanguage",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".JSON-tmLanguage (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".justfile",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".JUSTFILE (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".OutJob",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".OutJob (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".PrjPCB",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".PrjPCB (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".a51",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".a51 (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".abnf",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".abnf (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".action",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".action (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".ado",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".ado (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".adp",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".adp (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".agc",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".agc (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".ah1",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".ah1 (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".ah2",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".ah2 (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".ahkl",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".ahkl (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".ak",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".ak (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".al",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".al (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".aleo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".aleo (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".alg",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".alg (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".als",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".als (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".ampl",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".ampl (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".angelscript",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".angelscript (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".ant",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".ant (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".apacheconf",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".apacheconf (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".arc",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".arc (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".arpa",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".arpa (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".arr",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".arr (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".asd",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".asd (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".asddls",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".asddls (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".ash",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".ash (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".ashx",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".ashx (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".asn",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".asn (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".asn1",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".asn1 (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".asy",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".asy (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".aug",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".aug (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".auk",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".auk (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".avdl",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".avdl (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".avs",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".avs (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".avsc",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".avsc (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".avsi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".avsi (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".aw",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".aw (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".axaml",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".axaml (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".axd",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".axd (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".axi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".axi (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".axml",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".axml (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".axs",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".axs (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".b",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".b (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".bal",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".bal (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".baml",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".baml (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".bats",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".bats (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".bbappend",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".bbappend (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".bbclass",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".bbclass (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".bbx",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".bbx (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".bdy",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".bdy (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".be",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".be (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".befunge",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".befunge (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".bend",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".bend (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".bi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".bi (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".bicepparam",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".bicepparam (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".bison",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".bison (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".blade",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".blade (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".blp",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".blp (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".bmx",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".bmx (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".bones",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".bones (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".boo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".boo (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".boot",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".boot (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".bpl",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".bpl (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".bqn",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".bqn (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".bro",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".bro (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".brs",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".brs (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".bru",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".bru (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".bs",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".bs (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".bsl",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".bsl (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".bst",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".bst (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".bsv",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".bsv (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".builder",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".builder (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".builds",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".builds (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".c3",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".c3 (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".caddyfile",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".caddyfile (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".cairo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".cairo (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".cake",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".cake (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".capnp",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".capnp (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".carbon",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".carbon (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".cats",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".cats (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".cbx",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".cbx (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".ccp",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".ccp (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".ccproj",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".ccproj (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".ccxml",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".ccxml (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".cdc",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".cdc (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".cdf",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".cdf (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".cds",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".cds (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".cedar",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".cedar (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".ceylon",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".ceylon (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".cfc",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".cfc (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".cfml",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".cfml (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".cginc",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".cginc (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".ch",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".ch (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".chem",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".chem (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".chpl",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".chpl (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".chs",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".chs (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".circom",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".circom (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".cirru",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".cirru (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".cj",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".cj (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".cjsx",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".cjsx (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".ck",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".ck (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".cl2",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".cl2 (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".clar",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".clar (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".click",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".click (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".clixml",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".clixml (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".cljc",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".cljc (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".cljscm",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".cljscm (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".cljx",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".cljx (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".clle",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".clle (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".clp",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".clp (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".clue",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".clue (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".clw",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".clw (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".cmp",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".cmp (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".cnc",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".cnc (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".cobol",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".cobol (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".cocci",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".cocci (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".code-snippets",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".code-snippets (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".compact",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".compact (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".container",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".container (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".containerfile",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".containerfile (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".coq",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".coq (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".cp",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".cp (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".cppm",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".cppm (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".cps",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".cps (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".cpy",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".cpy (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".cql",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".cql (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".csc",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".csc (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".cscfg",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".cscfg (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".csd",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".csd (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".csdef",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".csdef (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".csl",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".csl (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".cson",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".cson (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".csx",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".csx (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".ct",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".ct (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".ctl",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".ctl (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".ctp",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".ctp (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".cts",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".cts (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".cuh",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".cuh (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".curry",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".curry (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".cw",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".cw (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".cwl",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".cwl (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".cy",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".cy (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".cylc",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".cylc (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".cyp",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".cyp (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".cypher",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".cypher (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".d2",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".d2 (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".darcspatch",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".darcspatch (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".das",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".das (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".dats",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".dats (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".dax",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".dax (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".db2",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".db2 (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".dcl",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".dcl (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".ddl",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".ddl (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".decls",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".decls (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".depproj",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".depproj (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".dfy",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".dfy (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".dhall",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".dhall (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".di",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".di (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".djs",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".djs (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".dlm",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".dlm (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".dm",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".dm (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".dml",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".dml (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".dof",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".dof (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".doh",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".doh (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".dotsettings",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".dotsettings (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".dpatch",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".dpatch (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".dpr",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".dpr (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".druby",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".druby (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".dsl",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".dsl (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".dsp",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".dsp (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".duby",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".duby (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".dwl",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".dwl (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".dyalog",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".dyalog (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".dyl",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".dyl (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".dylan",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".dylan (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".dzn",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".dzn (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".e",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".e (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".eb",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".eb (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".ebnf",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".ebnf (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".ec",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".ec (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".ecl",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".ecl (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".eclass",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".eclass (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".eclxml",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".eclxml (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".ecr",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".ecr (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".ect",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".ect (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".edc",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".edc (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".edge",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".edge (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".edgeql",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".edgeql (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".edn",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".edn (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".eh",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".eh (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".eld",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".eld (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".eliom",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".eliom (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".eliomi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".eliomi (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".elv",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".elv (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".em",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".em (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".emberscript",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".emberscript (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".epj",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".epj (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".eq",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".eq (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".es6",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".es6 (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".escript",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".escript (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".esdl",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".esdl (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".ets",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".ets (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".eye",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".eye (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".f03",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".f03 (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".f08",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".f08 (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".f95",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".f95 (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".factor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".factor (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".fan",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".fan (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".fancypack",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".fancypack (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".fbs",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".fbs (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".fcgi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".fcgi (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".filters",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".filters (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".fir",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".fir (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".flex",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".flex (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".flix",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".flix (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".flux",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".flux (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".fnc",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".fnc (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".fnl",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".fnl (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".forth",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".forth (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".fp",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".fp (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".fpp",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".fpp (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".fppi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".fppi (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".fr",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".fr (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".frg",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".frg (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".frt",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".frt (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".fsh",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".fsh (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".fshader",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".fshader (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".fsi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".fsi (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".fsproj",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".fsproj (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".fst",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".fst (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".fsti",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".fsti (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".fsx",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".fsx (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".fth",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".fth (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".ftl",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".ftl (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".ftlh",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".ftlh (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".fun",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".fun (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".fut",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".fut (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".fx",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".fx (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".fxh",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".fxh (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".fxml",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".fxml (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".fy",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".fy (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".g",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".g (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".g4",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".g4 (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".gaml",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".gaml (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".gap",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".gap (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".gawk",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".gawk (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".gco",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".gco (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".gdb",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".gdb (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".gdnlib",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".gdnlib (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".gdns",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".gdns (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".gdshader",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".gdshader (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".gdshaderinc",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".gdshaderinc (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".geom",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".geom (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".gf",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".gf (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".gi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".gi (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".gjs",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".gjs (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".glade",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".glade (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".gleam",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".gleam (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".glf",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".glf (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".glslf",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".glslf (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".glslv",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".glslv (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".gml",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".gml (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".gms",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".gms (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".gmx",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".gmx (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".gn",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".gn (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".gni",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".gni (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".gno",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".gno (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".gnu",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".gnu (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".gnuplot",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".gnuplot (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".god",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".god (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".gohtml",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".gohtml (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".golo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".golo (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".goose",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".goose (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".gotmpl",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".gotmpl (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".gp",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".gp (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".gql",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".gql (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".grace",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".grace (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".graphqls",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".graphqls (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".grt",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".grt (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".grxml",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".grxml (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".gsc",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".gsc (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".gsh",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".gsh (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".gshader",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".gshader (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".gsp",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".gsp (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".gst",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".gst (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".gsx",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".gsx (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".gtpl",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".gtpl (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".gts",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".gts (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".gv",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".gv (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".gvy",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".gvy (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".gyp",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".gyp (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".gypi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".gypi (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".h++",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".h (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".ha",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".ha (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".hack",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".hack (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".handlebars",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".handlebars (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".hats",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".hats (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".hb",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".hb (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".hc",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".hc (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".heex",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".heex (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".hexpat",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".hexpat (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".hhi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".hhi (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".hic",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".hic (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".hip",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".hip (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".hlean",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".hlean (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".hlsli",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".hlsli (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".hocon",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".hocon (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".hoon",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".hoon (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".hqf",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".hqf (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".hql",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".hql (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".hrl",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".hrl (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".hs-boot",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".hs-boot (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".hsc",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".hsc (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".http",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".http (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".hujson",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".hujson (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".hurl",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".hurl (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".hx",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".hx (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".hxml",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".hxml (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".hxsl",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".hxsl (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".hxx",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".hxx (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".hy",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".hy (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".hzp",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".hzp (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".i",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".i (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".i3",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".i3 (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".i7x",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".i7x (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".ice",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".ice (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".iced",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".iced (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".icl",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".icl (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".icls",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".icls (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".idc",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".idc (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".idr",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".idr (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".ig",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".ig (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".ihlp",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".ihlp (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".ijm",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".ijm (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".ijs",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".ijs (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".ik",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".ik (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".ily",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".ily (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".imba",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".imba (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".iml",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".iml (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".ink",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".ink (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".ins",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".ins (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".intr",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".intr (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".io",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".io (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".iol",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".iol (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".ipf",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".ipf (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".ipp",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".ipp (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".isl",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".isl (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".ispc",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".ispc (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".iuml",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".iuml (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".ivy",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".ivy (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".ixx",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".ixx (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".j",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".j (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".jac",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".jac (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".jade",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".jade (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".jai",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".jai (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".jake",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".jake (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".janet",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".janet (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".jav",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".jav (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".javascript",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".javascript (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".jbuilder",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".jbuilder (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".jelly",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".jelly (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".jflex",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".jflex (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".jinja2",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".jinja2 (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".jison",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".jison (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".jisonlex",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".jisonlex (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".jq",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".jq (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".jsb",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".jsb (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".jscad",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".jscad (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".jsfl",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".jsfl (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".jsh",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".jsh (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".jslib",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".jslib (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".jsm",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".jsm (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".jsonnet",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".jsonnet (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".jspre",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".jspre (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".jsproj",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".jsproj (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".jss",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".jss (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".jst",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".jst (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".jte",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".jte (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".just",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".just (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".k",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".k (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".kak",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".kak (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".kdl",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".kdl (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".kerml",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".kerml (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".kid",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".kid (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".kit",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".kit (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".kk",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".kk (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".kojo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".kojo (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".kql",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".kql (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".krl",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".krl (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".ks",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".ks (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".ksy",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".ksy (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".ktm",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".ktm (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".kv",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".kv (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".l",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".l (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".lagda",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".lagda (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".langium",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".langium (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".lark",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".lark (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".lasso",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".lasso (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".lasso8",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".lasso8 (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".lasso9",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".lasso9 (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".latte",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".latte (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".launch",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".launch (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".lds",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".lds (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".lean",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".lean (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".leex",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".leex (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".lektorproject",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".lektorproject (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".leo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".leo (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".lex",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".lex (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".lfe",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".lfe (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".lgt",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".lgt (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".lhs",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".lhs (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".libsonnet",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".libsonnet (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".lid",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".lid (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".lidr",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".lidr (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".ligo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".ligo (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".linq",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".linq (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".liq",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".liq (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".liquid",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".liquid (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".litcoffee",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".litcoffee (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".livecodescript",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".livecodescript (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".livemd",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".livemd (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".lkml",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".lkml (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".lmi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".lmi (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".lobster",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".lobster (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".logtalk",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".logtalk (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".lol",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".lol (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".lookml",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".lookml (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".lp",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".lp (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".lpr",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".lpr (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".ls",
+   "aliases": [
+    "._ls"
+   ],
+   "judge": "heisenbug",
+   "evidence": "._ls (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".lsf",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".lsf (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".lsl",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".lsl (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".lslp",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".lslp (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".lsp",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".lsp (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".luau",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".luau (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".lvclass",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".lvclass (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".lvlib",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".lvlib (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".lvproj",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".lvproj (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".ly",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".ly (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".m2",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".m2 (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".m3",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".m3 (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".mak",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".mak (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".make",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".make (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".makefile",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".makefile (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".mako",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".mako (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".mao",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".mao (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".maple",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".maple (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".marko",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".marko (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".mask",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".mask (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".mata",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".mata (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".matah",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".matah (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".mathematica",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".mathematica (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".matlab",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".matlab (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".mawk",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".mawk (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".maxhelp",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".maxhelp (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".maxpat",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".maxpat (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".maxproj",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".maxproj (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".mbt",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".mbt (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".mc",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".mc (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".mcfunction",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".mcfunction (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".mch",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".mch (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".mcmeta",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".mcmeta (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".mcr",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".mcr (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".mdpolicy",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".mdpolicy (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".mermaid",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".mermaid (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".meta",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".meta (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".meta4",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".meta4 (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".metta",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".metta (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".mf",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".mf (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".mg",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".mg (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".mill",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".mill (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".minid",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".minid (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".mint",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".mint (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".mir",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".mir (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".mirah",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".mirah (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".mjml",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".mjml (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".mkfile",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".mkfile (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".ml4",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".ml4 (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".mli",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".mli (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".mligo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".mligo (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".mlir",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".mlir (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".mll",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".mll (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".mly",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".mly (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".mmd",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".mmd (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".mmk",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".mmk (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".mms",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".mms (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".mo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".mo (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".mojo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".mojo (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".monkey",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".monkey (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".monkey2",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".monkey2 (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".moo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".moo (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".moon",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".moon (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".mount",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".mount (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".move",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".move (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".mp",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".mp (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".mpl",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".mpl (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".mps",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".mps (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".mq4",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".mq4 (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".mq5",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".mq5 (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".mqh",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".mqh (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".mrc",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".mrc (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".ms",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".ms (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".msd",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".msd (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".msg",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".msg (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".mspec",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".mspec (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".mt",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".mt (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".mtml",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".mtml (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".mts",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".mts (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".mu",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".mu (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".mud",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".mud (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".muf",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".muf (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".mumps",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".mumps (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".mustache",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".mustache (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".mxml",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".mxml (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".mxt",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".mxt (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".mysql",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".mysql (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".myt",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".myt (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".mzn",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".mzn (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".n",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".n (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".nas",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".nas (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".nasl",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".nasl (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".nasm",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".nasm (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".natvis",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".natvis (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".nawk",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".nawk (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".nb",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".nb (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".nbp",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".nbp (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".nc",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".nc (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".ncl",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".ncl (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".ndproj",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".ndproj (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".ne",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".ne (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".nearley",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".nearley (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".ned",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".ned (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".neon",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".neon (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".network",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".network (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".nf",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".nf (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".nginx",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".nginx (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".nginxconf",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".nginxconf (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".ni",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".ni (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".nimble",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".nimble (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".nimrod",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".nimrod (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".nims",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".nims (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".nit",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".nit (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".njk",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".njk (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".njs",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".njs (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".nl",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".nl (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".nlogo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".nlogo (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".no",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".no (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".nomad",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".nomad (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".nproj",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".nproj (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".nqp",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".nqp (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".nr",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".nr (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".nse",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".nse (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".nsh",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".nsh (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".nss",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".nss (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".nu",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".nu (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".numpy",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".numpy (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".numpyw",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".numpyw (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".numsc",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".numsc (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".nuspec",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".nuspec (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".nut",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".nut (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".ny",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".ny (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".ob2",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".ob2 (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".odd",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".odd (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".odin",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".odin (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".ol",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".ol (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".omgrofl",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".omgrofl (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".ooc",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".ooc (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".opa",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".opa (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".opal",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".opal (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".opencl",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".opencl (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".opy",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".opy (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".orc",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".orc (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".os",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".os (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".overpassql",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".overpassql (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".ox",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".ox (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".oxh",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".oxh (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".oxo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".oxo (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".oxygene",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".oxygene (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".oz",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".oz (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".p",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".p (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".p4",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".p4 (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".p6",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".p6 (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".p6l",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".p6l (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".p6m",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".p6m (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".p8",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".p8 (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".pacscript",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".pacscript (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".pact",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".pact (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".pan",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".pan (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".parrot",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".parrot (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".pascal",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".pascal (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".pasm",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".pasm (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".pat",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".pat (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".pb",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".pb (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".pbi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".pbi (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".pbt",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".pbt (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".pbtxt",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".pbtxt (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".pc",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".pc (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".pck",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".pck (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".pd",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".pd (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".pd_lua",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".pd_lua (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".pddl",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".pddl (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".pde",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".pde (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".peggy",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".peggy (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".pegjs",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".pegjs (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".pep",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".pep (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".per",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".per (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".perl",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".perl (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".pgsql",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".pgsql (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".ph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".ph (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".php3",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".php3 (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".php4",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".php4 (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".php5",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".php5 (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".phps",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".phps (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".phpt",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".phpt (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".pig",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".pig (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".pike",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".pike (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".pir",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".pir (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".pkb",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".pkb (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".pkgproj",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".pkgproj (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".pkl",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".pkl (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".pks",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".pks (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".pl1",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".pl1 (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".pl6",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".pl6 (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".plantuml",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".plantuml (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".plb",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".plb (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".pli",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".pli (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".plot",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".plot (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".pls",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".pls (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".plsql",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".plsql (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".plt",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".plt (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".pluginspec",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".pluginspec (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".plx",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".plx (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".pm6",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".pm6 (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".pml",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".pml (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".pmod",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".pmod (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".podsl",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".podsl (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".podspec",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".podspec (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".pogo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".pogo (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".polar",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".polar (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".pony",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".pony (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".por",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".por (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".pov",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".pov (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".pprx",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".pprx (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".pq",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".pq (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".praat",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".praat (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".prawn",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".prawn (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".prc",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".prc (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".prefs",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".prefs (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".pri",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".pri (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".prisma",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".prisma (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".pro",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".indent.pro (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".proj",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".proj (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".prolog",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".prolog (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".props",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".props (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".prw",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".prw (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".ps1xml",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".ps1xml (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".psc",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".psc (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".psc1",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".psc1 (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".psd1",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".psd1 (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".psgi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".psgi (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".pt",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".pt (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".pubxml",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".pubxml (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".puml",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".puml (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".purs",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".purs (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".pwn",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".pwn (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".pxd",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".pxd (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".pxi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".pxi (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".py3",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".py3 (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".pyde",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".pyde (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".pyp",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".pyp (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".pyt",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".pyt (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".q",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".q (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".qasm",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".qasm (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".qbs",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".qbs (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".qc",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".qc (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".ql",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".ql (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".qll",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".qll (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".qnt",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".qnt (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".qs",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".qs (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".r2",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".r2 (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".r3",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".r3 (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".rabl",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".rabl (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".raku",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".raku (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".rakumod",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".rakumod (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".raml",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".raml (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".rascript",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".rascript (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".rbbas",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".rbbas (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".rbfrm",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".rbfrm (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".rbi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".rbi (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".rbmnu",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".rbmnu (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".rbres",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".rbres (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".rbs",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".rbs (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".rbtbar",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".rbtbar (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".rbuild",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".rbuild (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".rbuistate",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".rbuistate (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".rbw",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".rbw (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".rbx",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".rbx (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".rbxmx",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".rbxmx (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".rbxs",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".rbxs (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".rchit",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".rchit (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".re",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".re (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".reb",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".reb (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".rebol",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".rebol (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".red",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".red (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".reds",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".reds (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".regex",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".regex (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".regexp",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".regexp (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".rego",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".rego (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".rei",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".rei (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".religo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".religo (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".resi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".resi (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".resource",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".resource (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".rex",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".rex (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".rexx",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".rexx (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".rg",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".rg (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".rhai",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".rhai (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".rhtml",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".rhtml (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".ring",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".ring (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".riot",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".riot (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".rkt",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".rkt (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".rktd",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".rktd (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".rktl",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".rktl (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".rl",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".rl (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".rmiss",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".rmiss (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".rnh",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".rnh (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".robot",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".robot (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".roc",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".roc (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".rockspec",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".rockspec (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".ron",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".ron (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".rpgle",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".rpgle (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".rpy",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".rpy (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".rq",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".rq (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".rsc",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".rsc (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".rsh",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".rsh (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".rsx",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".rsx (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".ru",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".ru (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".ruby",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".ruby (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".rviz",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".rviz (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".sage",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".sage (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".sagews",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".sagews (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".sail",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".sail (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".sas",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".sas (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".sats",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".sats (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".sbatch",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".sbatch (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".sbt",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".sbt (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".sc",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".sc (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".scad",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".scad (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".scaml",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".scaml (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".scd",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".scd (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".sce",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".sce (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".scenic",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".scenic (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".sch",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".SchDoc (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".sci",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".sci (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".sco",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".sco (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".scxml",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".scxml (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".sd",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".sd (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".sdc",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".sdc (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".self",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".self (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".sexp",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".sexp (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".sfproj",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".sfproj (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".shader",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".shader (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".shen",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".shen (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".shproj",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".shproj (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".sieve",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".sieve (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".sig",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".sig (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".sip",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".sip (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".sj",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".sj (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".sjs",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".sjs (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".sk",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".sk (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".sl",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".sl (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".slang",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".slang (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".sld",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".sld (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".slim",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".slim (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".slint",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".slint (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".slnlaunch",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".slnlaunch (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".slnx",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".slnx (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".sls",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".sls (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".slurm",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".slurm (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".sma",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".sma (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".smali",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".smali (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".smithy",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".smithy (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".smk",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".smk (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".sml",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".sml (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".smt",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".smt (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".smt2",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".smt2 (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".snakefile",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".snakefile (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".snip",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".snip (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".snippet",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".snippet (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".snippets",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".code-snippets (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".socket",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".socket (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".soy",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".soy (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".sp",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".sp (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".sparql",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".sparql (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".spc",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".spc (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".spin",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".spin (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".sps",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".sps (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".sqf",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".sqf (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".sqlrpgle",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".sqlrpgle (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".sra",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".sra (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".srdf",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".srdf (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".sru",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".sru (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".srv",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".srv (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".srw",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".srw (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".ss",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".ss (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".ssjs",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".ssjs (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".st",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".st (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".stTheme",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".stTheme (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".stan",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".stan (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".star",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".star (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".ston",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".ston (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".story",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".story (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".stp",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".stp (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".sublime-build",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".sublime-build (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".sublime-color-scheme",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".sublime-color-scheme (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".sublime-commands",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".sublime-commands (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".sublime-completions",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".sublime-completions (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".sublime-keymap",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".sublime-keymap (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".sublime-macro",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".sublime-macro (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".sublime-menu",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".sublime-menu (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".sublime-mousemap",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".sublime-mousemap (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".sublime-project",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".sublime-project (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".sublime-settings",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".sublime-settings (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".sublime-snippet",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".sublime-snippet (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".sublime-syntax",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".sublime-syntax (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".sublime-theme",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".sublime-theme (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".sublime-workspace",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".sublime-workspace (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".sublime_metrics",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".sublime_metrics (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".sublime_session",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".sublime_session (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".surql",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".surql (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".svh",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".svh (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".sw",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".sw (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".swg",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".swg (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".swig",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".swig (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".syntax",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".sublime-syntax (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".sysml",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".sysml (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".t",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".ejs.t (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".tac",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".tac (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".tact",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".tact (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".tag",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".tag (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".talon",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".talon (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".tape",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".tape (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".target",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".target (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".targets",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".targets (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  {
+   "name": ".tcc",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".tcc (src/linguist/lib/linguist/languages.yml (registry lines))"
+  }
+ ],
+ "womm_candidates": [
+  ".com",
+  ".asm",
+  ".bf"
+ ],
+ "bitflip_candidates": [
+  ".omgrofl",
+  ".8xp",
+  ".agc"
+ ]
+}

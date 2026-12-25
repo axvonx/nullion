@@ -1,0 +1,102 @@
+{
+ "Intel Cloud SSO": {
+  "member": true,
+  "why": "Listed in Wikipedia SAML-based products and services; an SSO service (ex McAfee Cloud SSO).",
+  "tier_ok": true
+ },
+ "OpenDJ": {
+  "member": true,
+  "why": "Directory server, in Wikipedia Directory services category; named in scope's heisenbug examples.",
+  "tier_ok": true
+ },
+ "Globus Auth": {
+  "member": true,
+  "why": "Globus Auth is a real identity and access management service for research; the source line is a social-core backend, which exists.",
+  "tier_ok": true
+ },
+ "Active Directory": {
+  "member": true,
+  "why": "Core directory service; scope's off-by-one example.",
+  "tier_ok": false
+ },
+ "DirX Access": {
+  "member": true,
+  "why": "Siemens/Atos SSO and access management product, listed in SAML products.",
+  "tier_ok": true
+ },
+ "Open Select": {
+  "member": true,
+  "why": "Open-source SAML-based federation/SSO product listed in the Wikipedia SAML products list.",
+  "tier_ok": true
+ },
+ "SecureLogin": {
+  "member": true,
+  "why": "Novell/NetIQ SecureLogin is an enterprise SSO product, listed in Wikipedia's SSO implementations.",
+  "tier_ok": true
+ },
+ "OpenAthens": {
+  "member": true,
+  "why": "Federated access management/SSO service; Wikipedia identity management category.",
+  "tier_ok": true
+ },
+ "OpenLDAP": {
+  "member": true,
+  "why": "Directory server product; scope example (npe).",
+  "tier_ok": true
+ },
+ "Nexor Directory": {
+  "member": true,
+  "why": "Commercial X.500/LDAP directory server in the List of LDAP software.",
+  "tier_ok": true
+ },
+ "FreeIPA": {
+  "member": true,
+  "why": "Identity management system; scope lists it as a leak example.",
+  "tier_ok": true
+ },
+ "RACF": {
+  "member": true,
+  "why": "IBM mainframe security and identity/access product, in Wikipedia Computer security software. It is niche, so Race condition is plausible.",
+  "tier_ok": true
+ },
+ "Afrilas": {
+  "member": true,
+  "why": "Listed in Wikipedia SAML-based products and services, so it is a real SSO product.",
+  "tier_ok": true
+ },
+ "IBM Tivoli Access Manager": {
+  "member": true,
+  "why": "Access management and SSO product, in the Wikipedia identity management category.",
+  "tier_ok": true
+ },
+ "Keycloak": {
+  "member": true,
+  "why": "Open-source IAM and SSO; scope's npe example.",
+  "tier_ok": true
+ },
+ "Asimba": {
+  "member": true,
+  "why": "Open-source SAML federation/SSO server, listed in Wikipedia SAML products.",
+  "tier_ok": true
+ },
+ "USP Secure Entry Server": {
+  "member": true,
+  "why": "SSO/identity product in the Wikipedia SAML list.",
+  "tier_ok": true
+ },
+ "Meerkat DSA": {
+  "member": true,
+  "why": "X.500/LDAP directory server in the List of LDAP software.",
+  "tier_ok": true
+ },
+ "Safewhere Identify": {
+  "member": true,
+  "why": "Federation/SSO product, listed in Wikipedia SAML products as Safewhere*Identify.",
+  "tier_ok": true
+ },
+ "BoxyHQ": {
+  "member": true,
+  "why": "BoxyHQ SAML Jackson is an SSO/enterprise SSO service, with a next-auth provider file. It is not an auth library, so it is acceptable.",
+  "tier_ok": true
+ }
+}

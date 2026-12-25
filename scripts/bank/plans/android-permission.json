@@ -1,0 +1,47 @@
+{
+ "sparse": [
+  {
+   "repo": "aosp-mirror/platform_frameworks_base",
+   "dir": "android-frameworks-base",
+   "paths": [
+    "core/api"
+   ]
+  }
+ ],
+ "extract": [
+  {
+   "tree": "src/android-frameworks-base",
+   "file": "core/api/current.txt",
+   "regex": "static final String (\\w+) = \"(?:android|com\\.android(?:\\.\\w+)*)\\.permission\\.\\w+\";",
+   "partial": "the regex takes only the Manifest.permission string constants; the file's other lines (all other public API classes and members, permission groups) are not permission entries"
+  },
+  {
+   "tree": "src/android-frameworks-base",
+   "file": "core/api/system-current.txt",
+   "regex": "static final String (\\w+) = \"(?:android|com\\.android(?:\\.\\w+)*)\\.permission\\.\\w+\";",
+   "partial": "the regex takes only the system-API additions to Manifest.permission; the file's other lines are other system APIs, not permission entries"
+  }
+ ],
+ "context": [
+  "Android",
+  "permission",
+  "manifest"
+ ],
+ "covers": {
+  "normal (install-time)": [
+   "src/android-frameworks-base"
+  ],
+  "dangerous (runtime)": [
+   "src/android-frameworks-base"
+  ],
+  "special access": [
+   "src/android-frameworks-base"
+  ],
+  "signature and privileged": [
+   "src/android-frameworks-base"
+  ],
+  "deprecated or removed": [
+   "src/android-frameworks-base"
+  ]
+ }
+}

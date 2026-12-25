@@ -1,0 +1,512 @@
+[
+ {
+  "n": 1,
+  "name": ".NET My Services",
+  "a": {
+   "name": ".NET My Services",
+   "aliases": [
+    "HailStorm"
+   ],
+   "judge": "heisenbug",
+   "evidence": ".NET My Services (Wikipedia Category:Discontinued Microsoft products (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 2,
+  "name": "Direct Push",
+  "a": {
+   "name": "Direct Push",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Direct Push (Wikipedia Category:Discontinued versions of Microsoft Windows (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 3,
+  "name": "RoundTable",
+  "a": {
+   "name": "RoundTable",
+   "aliases": [
+    "Microsoft RoundTable"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Microsoft RoundTable (Wikipedia Category:Microsoft hardware (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 4,
+  "name": "Microsoft Natural Keyboard",
+  "a": {
+   "name": "Microsoft Natural Keyboard",
+   "aliases": [
+    "Natural Keyboard",
+    "Microsoft ergonomic keyboards"
+   ],
+   "judge": "race",
+   "evidence": "Microsoft ergonomic keyboards (Wikipedia Category:Microsoft hardware (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 5,
+  "name": "Ultra-mobile PC",
+  "a": {
+   "name": "Ultra-mobile PC",
+   "aliases": [
+    "UMPC",
+    "Project Origami"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Ultra-mobile PC (Wikipedia Category:Microsoft hardware (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 6,
+  "name": "Janus DRM",
+  "a": {
+   "name": "Janus DRM",
+   "aliases": [
+    "Janus"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Janus (DRM) (Wikipedia Category:Windows components (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 7,
+  "name": "Windows Photo Viewer",
+  "a": {
+   "name": "Windows Photo Viewer",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Windows Photo Viewer (Wikipedia Category:Windows components (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 8,
+  "name": "HyperTerminal",
+  "a": null,
+  "b": {
+   "name": "HyperTerminal",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 9,
+  "name": "Microsoft Sort",
+  "a": null,
+  "b": {
+   "name": "Microsoft Sort",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Microsoft Sort (Wikipedia Category:Discontinued Microsoft products (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 10,
+  "name": "Zune Social",
+  "a": null,
+  "b": {
+   "name": "Zune Social",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Zune Social (Wikipedia Category:Microsoft hardware (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 11,
+  "name": "Surface Pro (2017)",
+  "a": null,
+  "b": {
+   "name": "Surface Pro (2017)",
+   "aliases": [
+    "Surface Pro 5"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Surface Pro (2017) (Wikipedia Category:Microsoft hardware (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 12,
+  "name": "Surface Pro 2",
+  "a": null,
+  "b": {
+   "name": "Surface Pro 2",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Surface Pro 2 (Wikipedia Category:Microsoft hardware (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 13,
+  "name": "Surface Pro 3",
+  "a": null,
+  "b": {
+   "name": "Surface Pro 3",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Surface Pro 3 (Wikipedia Category:Microsoft hardware (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 14,
+  "name": "Surface Pro 4",
+  "a": null,
+  "b": {
+   "name": "Surface Pro 4",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Surface Pro 4 (Wikipedia Category:Microsoft hardware (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 15,
+  "name": "Surface Pro 6",
+  "a": null,
+  "b": {
+   "name": "Surface Pro 6",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Surface Pro 6 (Wikipedia Category:Microsoft hardware (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 16,
+  "name": "Surface Pro 7",
+  "a": null,
+  "b": {
+   "name": "Surface Pro 7",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Surface Pro 7 (Wikipedia Category:Microsoft hardware (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 17,
+  "name": "Surface Pro 8",
+  "a": null,
+  "b": {
+   "name": "Surface Pro 8",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Surface Pro 8 (Wikipedia Category:Microsoft hardware (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 18,
+  "name": "Surface Pro 9",
+  "a": null,
+  "b": {
+   "name": "Surface Pro 9",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Surface Pro 9 (Wikipedia Category:Microsoft hardware (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 19,
+  "name": "Surface Laptop 2",
+  "a": null,
+  "b": {
+   "name": "Surface Laptop 2",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Surface Laptop 2 (Wikipedia Category:Microsoft Surface (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 20,
+  "name": "Surface Laptop 3",
+  "a": null,
+  "b": {
+   "name": "Surface Laptop 3",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Surface Laptop 3 (Wikipedia Category:Microsoft Surface (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 21,
+  "name": "Surface Laptop 4",
+  "a": null,
+  "b": {
+   "name": "Surface Laptop 4",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Surface Laptop 4 (Wikipedia Category:Microsoft Surface (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 22,
+  "name": "Surface Laptop 5",
+  "a": null,
+  "b": {
+   "name": "Surface Laptop 5",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Surface Laptop 5 (Wikipedia Category:Microsoft Surface (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 23,
+  "name": "Deep Zoom",
+  "a": null,
+  "b": {
+   "name": "Deep Zoom",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Deep Zoom (Wikipedia Category:Windows Live (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 24,
+  "name": "Bootcfg",
+  "a": null,
+  "b": {
+   "name": "Bootcfg",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Bootcfg (Wikipedia Category:Windows components (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 25,
+  "name": "Computer Browser service",
+  "a": null,
+  "b": {
+   "name": "Computer Browser service",
+   "aliases": [
+    "Browser service"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Browser service (Wikipedia Category:Windows components (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 26,
+  "name": "DELTREE",
+  "a": null,
+  "b": {
+   "name": "DELTREE",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "DELTREE (Wikipedia Category:Windows components (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 27,
+  "name": "DEBUG.EXE",
+  "a": null,
+  "b": {
+   "name": "DEBUG.EXE",
+   "aliases": [
+    "Debug command"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Debug (command) (Wikipedia Category:Windows components (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 28,
+  "name": "Direct Cable Connection",
+  "a": null,
+  "b": {
+   "name": "Direct Cable Connection",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Direct cable connection (Wikipedia Category:Windows components (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 29,
+  "name": "DISKCOMP",
+  "a": null,
+  "b": {
+   "name": "DISKCOMP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Diskcomp (Wikipedia Category:Windows components (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 30,
+  "name": "DISKCOPY",
+  "a": null,
+  "b": {
+   "name": "DISKCOPY",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Diskcopy (Wikipedia Category:Windows components (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 31,
+  "name": "Enhanced Write Filter",
+  "a": null,
+  "b": {
+   "name": "Enhanced Write Filter",
+   "aliases": [
+    "EWF"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Enhanced Write Filter (Wikipedia Category:Windows components (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 32,
+  "name": "FDISK",
+  "a": null,
+  "b": {
+   "name": "FDISK",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Fdisk (Wikipedia Category:Windows components (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 33,
+  "name": "Make Compatible",
+  "a": null,
+  "b": {
+   "name": "Make Compatible",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Make Compatible (Wikipedia Category:Windows components (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 34,
+  "name": "Microsoft Push Notification Service",
+  "a": null,
+  "b": {
+   "name": "Microsoft Push Notification Service",
+   "aliases": [
+    "MPNS"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Microsoft Push Notification Service (Wikipedia Category:Windows components (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 35,
+  "name": "Microsoft Support Diagnostic Tool",
+  "a": null,
+  "b": {
+   "name": "Microsoft Support Diagnostic Tool",
+   "aliases": [
+    "MSDT"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Microsoft Support Diagnostic Tool (Wikipedia Category:Windows components (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 36,
+  "name": "NTVDM",
+  "a": null,
+  "b": {
+   "name": "NTVDM",
+   "aliases": [
+    "Virtual DOS machine"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Virtual DOS machine (Wikipedia Category:Windows components (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 37,
+  "name": "VxD",
+  "a": null,
+  "b": {
+   "name": "VxD",
+   "aliases": [
+    "virtual device driver"
+   ],
+   "judge": "heisenbug",
+   "evidence": "VxD (Wikipedia Category:Windows components (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 38,
+  "name": "Windows File Protection",
+  "a": null,
+  "b": {
+   "name": "Windows File Protection",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Windows File Protection (Wikipedia Category:Windows components (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 39,
+  "name": "Crimson Skies",
+  "a": {
+   "name": "Crimson Skies",
+   "aliases": [
+    "Crimson Skies: High Road to Revenge"
+   ],
+   "judge": "race",
+   "evidence": "Crimson Skies (Wikipedia Category:Microsoft games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 40,
+  "name": "Deadly Tide",
+  "a": {
+   "name": "Deadly Tide",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Deadly Tide (Wikipedia Category:Microsoft games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ }
+]

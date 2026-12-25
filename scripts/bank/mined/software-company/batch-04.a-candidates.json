@@ -1,0 +1,1841 @@
+{
+ "software-company": [
+  {
+   "name": "Microsoft",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Microsoft (src/mame-hash/hash/ibm5170.xml (registry lines))"
+  },
+  {
+   "name": "Electronic Arts",
+   "aliases": [
+    "Electronic Arts / ORIGIN Systems"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Electronic Arts (src/mame-hash/hash/ibm5170.xml (registry lines))"
+  },
+  {
+   "name": "Ubisoft",
+   "aliases": [
+    "Ubi Soft",
+    "Ubi Soft Entertainment Software"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Ubi Soft (src/mame-hash/hash/ibm5170.xml (registry lines))"
+  },
+  {
+   "name": "Activision",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Activision (src/mame-hash/hash/apple2_flop_orig.xml (registry lines))"
+  },
+  {
+   "name": "Epic Games",
+   "aliases": [
+    "Epic MegaGames"
+   ],
+   "judge": "npe",
+   "evidence": "Epic MegaGames (src/mame-hash/hash/ibm5170.xml (registry lines))"
+  },
+  {
+   "name": "id Software",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "id Software (src/mame-hash/hash/ibm5170.xml (registry lines))"
+  },
+  {
+   "name": "Konami",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Konami (src/mame-hash/hash/ibm5170.xml (registry lines))"
+  },
+  {
+   "name": "Sega",
+   "aliases": [
+    "SEGA Enterprises"
+   ],
+   "judge": "npe",
+   "evidence": "SEGA Enterprises (src/mame-hash/hash/apple2_flop_orig.xml (registry lines))"
+  },
+  {
+   "name": "McAfee",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "McAfee (src/mame-hash/hash/ibm5170.xml (registry lines))"
+  },
+  {
+   "name": "Symantec",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Symantec (src/mame-hash/hash/ibm5170.xml (registry lines))"
+  },
+  {
+   "name": "Borland",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Borland (src/mame-hash/hash/ibm5170.xml (registry lines))"
+  },
+  {
+   "name": "Novell",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Novell (src/mame-hash/hash/ibm5170.xml (registry lines))"
+  },
+  {
+   "name": "LucasArts",
+   "aliases": [
+    "Lucasfilm Games"
+   ],
+   "judge": "npe",
+   "evidence": "LucasArts (src/mame-hash/hash/ibm5170.xml (registry lines))"
+  },
+  {
+   "name": "Maxis",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Maxis (src/mame-hash/hash/ibm5170.xml (registry lines))"
+  },
+  {
+   "name": "Codemasters",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Codemasters (src/mame-hash/hash/ibm5170.xml (registry lines))"
+  },
+  {
+   "name": "Sierra On-Line",
+   "aliases": [
+    "Sierra",
+    "Sierra Software",
+    "On-Line Systems"
+   ],
+   "judge": "leak",
+   "evidence": "Sierra (src/mame-hash/hash/ibm5170.xml (registry lines))"
+  },
+  {
+   "name": "Lotus",
+   "aliases": [
+    "Lotus Development"
+   ],
+   "judge": "leak",
+   "evidence": "Lotus Development (src/mame-hash/hash/ibm5170.xml (registry lines))"
+  },
+  {
+   "name": "WordPerfect Corporation",
+   "aliases": [
+    "WordPerfect"
+   ],
+   "judge": "leak",
+   "evidence": "WordPerfect Corporation (src/mame-hash/hash/ibm5170.xml (registry lines))"
+  },
+  {
+   "name": "MicroProse",
+   "aliases": [
+    "Microprose Software"
+   ],
+   "judge": "leak",
+   "evidence": "MicroProse (src/mame-hash/hash/ibm5170.xml (registry lines))"
+  },
+  {
+   "name": "Interplay",
+   "aliases": [
+    "Interplay Productions"
+   ],
+   "judge": "leak",
+   "evidence": "Interplay (src/mame-hash/hash/ibm5170.xml (registry lines))"
+  },
+  {
+   "name": "Atari Games Midway",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Midway Games",
+   "aliases": [
+    "Midway",
+    "Bally Midway"
+   ],
+   "judge": "leak",
+   "evidence": "Bally Midway (src/mame-hash/hash/apple2_flop_orig.xml (registry lines))"
+  },
+  {
+   "name": "Taito",
+   "aliases": [
+    "Taito America"
+   ],
+   "judge": "leak",
+   "evidence": "Taito America (src/mame-hash/hash/apple2_flop_orig.xml (registry lines))"
+  },
+  {
+   "name": "Data East",
+   "aliases": [
+    "Data East USA"
+   ],
+   "judge": "race",
+   "evidence": "Data East (src/mame-hash/hash/apple2_flop_orig.xml (registry lines))"
+  },
+  {
+   "name": "Infogrames",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Infogrames (src/mame-hash/hash/ibm5170.xml (registry lines))"
+  },
+  {
+   "name": "Acclaim Entertainment",
+   "aliases": [
+    "Acclaim"
+   ],
+   "judge": "leak",
+   "evidence": "Acclaim Entertainment (src/mame-hash/hash/ibm5170.xml (registry lines))"
+  },
+  {
+   "name": "Brøderbund",
+   "aliases": [
+    "Brøderbund Software",
+    "Broderbund"
+   ],
+   "judge": "race",
+   "evidence": "Brøderbund Software (src/mame-hash/hash/ibm5170.xml (registry lines))"
+  },
+  {
+   "name": "Infocom",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Infocom (src/mame-hash/hash/ibm5170.xml (registry lines))"
+  },
+  {
+   "name": "Digital Research",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Digital Research (src/mame-hash/hash/ibm5170.xml (registry lines))"
+  },
+  {
+   "name": "QNX Software Systems",
+   "aliases": [
+    "QNX"
+   ],
+   "judge": "race",
+   "evidence": "QNX Software Systems (src/mame-hash/hash/ibm5170.xml (registry lines))"
+  },
+  {
+   "name": "Caldera",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Caldera (src/mame-hash/hash/ibm5170.xml (registry lines))"
+  },
+  {
+   "name": "Progress Software",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Progress (src/mame-hash/hash/ibm5170.xml (registry lines))"
+  },
+  {
+   "name": "VisiCorp",
+   "aliases": [
+    "Personal Software"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Personal Software (src/mame-hash/hash/apple2_flop_orig.xml (registry lines))"
+  },
+  {
+   "name": "Origin Systems",
+   "aliases": [
+    "ORIGIN Systems"
+   ],
+   "judge": "race",
+   "evidence": "Electronic Arts / ORIGIN Systems (src/mame-hash/hash/ibm5170.xml (registry lines))"
+  },
+  {
+   "name": "Psygnosis",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Psygnosis (src/mame-hash/hash/ibm5170.xml (registry lines))"
+  },
+  {
+   "name": "Team17",
+   "aliases": [
+    "Team17 Software"
+   ],
+   "judge": "race",
+   "evidence": "Team17 Software (src/mame-hash/hash/ibm5170.xml (registry lines))"
+  },
+  {
+   "name": "Ocean Software",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Ocean Software (src/mame-hash/hash/ibm5170.xml (registry lines))"
+  },
+  {
+   "name": "Virgin Interactive",
+   "aliases": [
+    "Virgin Interactive Entertainment",
+    "Virgin Games"
+   ],
+   "judge": "race",
+   "evidence": "Virgin Games (src/mame-hash/hash/ibm5170.xml (registry lines))"
+  },
+  {
+   "name": "GT Interactive",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "GT Interactive (src/mame-hash/hash/ibm5170.xml (registry lines))"
+  },
+  {
+   "name": "Mindscape",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Mindscape (src/mame-hash/hash/ibm5170.xml (registry lines))"
+  },
+  {
+   "name": "Accolade",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Accolade (src/mame-hash/hash/ibm5170.xml (registry lines))"
+  },
+  {
+   "name": "Apogee Software",
+   "aliases": [
+    "Apogee"
+   ],
+   "judge": "race",
+   "evidence": "Apogee Software (src/mame-hash/hash/ibm5170.xml (registry lines))"
+  },
+  {
+   "name": "Dynamix",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Dynamix (src/mame-hash/hash/ibm5170.xml (registry lines))"
+  },
+  {
+   "name": "Blue Byte",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Blue Byte (src/mame-hash/hash/ibm5170.xml (registry lines))"
+  },
+  {
+   "name": "Core Design",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Core Design (src/mame-hash/hash/ibm5170.xml (registry lines))"
+  },
+  {
+   "name": "Gremlin Interactive",
+   "aliases": [
+    "Gremlin Graphics"
+   ],
+   "judge": "race",
+   "evidence": "Gremlin Graphics (src/mame-hash/hash/ibm5170.xml (registry lines))"
+  },
+  {
+   "name": "U.S. Gold",
+   "aliases": [
+    "US Gold"
+   ],
+   "judge": "race",
+   "evidence": "U.S. Gold (src/mame-hash/hash/ibm5170.xml (registry lines))"
+  },
+  {
+   "name": "Spectrum HoloByte",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Spectrum Holobyte (src/mame-hash/hash/ibm5170.xml (registry lines))"
+  },
+  {
+   "name": "Strategic Simulations",
+   "aliases": [
+    "Strategic Simulations Inc",
+    "SSI",
+    "S.S.I."
+   ],
+   "judge": "race",
+   "evidence": "S.S.I. (src/mame-hash/hash/ibm5170.xml (registry lines))"
+  },
+  {
+   "name": "Strategic Studies Group",
+   "aliases": [
+    "SSG"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Strategic Studies Group (SSG) (src/mame-hash/hash/apple2_flop_orig.xml (registry lines))"
+  },
+  {
+   "name": "New World Computing",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "New World Computing (src/mame-hash/hash/ibm5170.xml (registry lines))"
+  },
+  {
+   "name": "Epyx",
+   "aliases": [
+    "Automated Simulations"
+   ],
+   "judge": "race",
+   "evidence": "Automated Simulations (src/mame-hash/hash/apple2_flop_orig.xml (registry lines))"
+  },
+  {
+   "name": "The Learning Company",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "The Learning Company (src/mame-hash/hash/apple2_flop_orig.xml (registry lines))"
+  },
+  {
+   "name": "MECC",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "MECC (src/mame-hash/hash/ibm5170.xml (registry lines))"
+  },
+  {
+   "name": "Central Point Software",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Central Point Software, Inc. (src/mame-hash/hash/ibm5170.xml (registry lines))"
+  },
+  {
+   "name": "The Software Toolworks",
+   "aliases": [
+    "Software Toolworks"
+   ],
+   "judge": "heisenbug",
+   "evidence": "The Software Toolworks (src/mame-hash/hash/apple2_flop_orig.xml (registry lines))"
+  },
+  {
+   "name": "Peachtree Software",
+   "aliases": [
+    "Peachtree"
+   ],
+   "judge": "race",
+   "evidence": "Peachtree Software (src/mame-hash/hash/apple2_flop_orig.xml (registry lines))"
+  },
+  {
+   "name": "SoftKey",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SoftKey (src/mame-hash/hash/ibm5170.xml (registry lines))"
+  },
+  {
+   "name": "21st Century Entertainment",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "21st Century Entertainment (src/mame-hash/hash/ibm5170.xml (registry lines))"
+  },
+  {
+   "name": "ACCEL Technologies",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ACCEL Technologies (src/mame-hash/hash/ibm5170.xml (registry lines))"
+  },
+  {
+   "name": "Access Software",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Access Software (src/mame-hash/hash/ibm5170.xml (registry lines))"
+  },
+  {
+   "name": "Alternative Software",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Alternative Software (src/mame-hash/hash/ibm5170.xml (registry lines))"
+  },
+  {
+   "name": "Anco Software",
+   "aliases": [
+    "Anco"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Anco Software (src/mame-hash/hash/ibm5170.xml (registry lines))"
+  },
+  {
+   "name": "Berkeley Systems",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Berkeley Systems (src/mame-hash/hash/ibm5170.xml (registry lines))"
+  },
+  {
+   "name": "Books That Work",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Books That Work (src/mame-hash/hash/ibm5170.xml (registry lines))"
+  },
+  {
+   "name": "Byte Size Software",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Byte Size Software (src/mame-hash/hash/ibm5170.xml (registry lines))"
+  },
+  {
+   "name": "Capstone Software",
+   "aliases": [
+    "Capstone"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Capstone (src/mame-hash/hash/ibm5170.xml (registry lines))"
+  },
+  {
+   "name": "Cinnabar Software",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Cinnabar Software (src/mame-hash/hash/ibm5170.xml (registry lines))"
+  },
+  {
+   "name": "Domark",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Domark (src/mame-hash/hash/ibm5170.xml (registry lines))"
+  },
+  {
+   "name": "Dongleware",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Dongleware (src/mame-hash/hash/ibm5170.xml (registry lines))"
+  },
+  {
+   "name": "Dro Soft",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Dro Soft (src/mame-hash/hash/ibm5170.xml (registry lines))"
+  },
+  {
+   "name": "EPT Educational Software",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "EPT Educational Software (src/mame-hash/hash/ibm5170.xml (registry lines))"
+  },
+  {
+   "name": "Erbe Software",
+   "aliases": [
+    "Erbe"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Erbe/Altaya (src/mame-hash/hash/ibm5170.xml (registry lines))"
+  },
+  {
+   "name": "Europress Software",
+   "aliases": [
+    "EuroPress Publications"
+   ],
+   "judge": "heisenbug",
+   "evidence": "EuroPress Publications (src/mame-hash/hash/ibm5170.xml (registry lines))"
+  },
+  {
+   "name": "Fifth Generation Systems",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Fifth Generation Systems (src/mame-hash/hash/ibm5170.xml (registry lines))"
+  },
+  {
+   "name": "FormGen",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "FormGen (src/mame-hash/hash/ibm5170.xml (registry lines))"
+  },
+  {
+   "name": "GST Computer Systems",
+   "aliases": [
+    "GST Software"
+   ],
+   "judge": "heisenbug",
+   "evidence": "GST Computer Systems (src/mame-hash/hash/ibm5170.xml (registry lines))"
+  },
+  {
+   "name": "GameTek",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "GameTek (src/mame-hash/hash/ibm5170.xml (registry lines))"
+  },
+  {
+   "name": "Generic Software",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Generic Software (src/mame-hash/hash/ibm5170.xml (registry lines))"
+  },
+  {
+   "name": "GeoWorks",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "GeoWorks (src/mame-hash/hash/ibm5170.xml (registry lines))"
+  },
+  {
+   "name": "IMSI",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "IMSI (src/mame-hash/hash/ibm5170.xml (registry lines))"
+  },
+  {
+   "name": "Image Works",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Image Works (src/mame-hash/hash/ibm5170.xml (registry lines))"
+  },
+  {
+   "name": "Image-Line",
+   "aliases": [
+    "ImageLine"
+   ],
+   "judge": "race",
+   "evidence": "ImageLine (src/mame-hash/hash/ibm5170.xml (registry lines))"
+  },
+  {
+   "name": "Imagineer",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Imagineer (src/mame-hash/hash/ibm5170.xml (registry lines))"
+  },
+  {
+   "name": "Impressions Software",
+   "aliases": [
+    "Impressions Games"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Impressions Software (src/mame-hash/hash/ibm5170.xml (registry lines))"
+  },
+  {
+   "name": "Inset Systems",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Inset Systems (src/mame-hash/hash/ibm5170.xml (registry lines))"
+  },
+  {
+   "name": "I-Motion",
+   "aliases": [
+    "I·Motion"
+   ],
+   "judge": "heisenbug",
+   "evidence": "I·Motion (src/mame-hash/hash/ibm5170.xml (registry lines))"
+  },
+  {
+   "name": "Kixx",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Kixx (src/mame-hash/hash/ibm5170.xml (registry lines))"
+  },
+  {
+   "name": "Knowledge Dynamics",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Knowledge Dynamics Corp, (src/mame-hash/hash/ibm5170.xml (registry lines))"
+  },
+  {
+   "name": "Kogado Studio",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Kogado Studio (src/mame-hash/hash/ibm5170.xml (registry lines))"
+  },
+  {
+   "name": "Krisalis Software",
+   "aliases": [
+    "Krisalis"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Krisalis Software (src/mame-hash/hash/ibm5170.xml (registry lines))"
+  },
+  {
+   "name": "MCM Software",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MCM Software (src/mame-hash/hash/ibm5170.xml (registry lines))"
+  },
+  {
+   "name": "Max Design",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Max Design (src/mame-hash/hash/ibm5170.xml (registry lines))"
+  },
+  {
+   "name": "Merit Software",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Merit Software (src/mame-hash/hash/ibm5170.xml (registry lines))"
+  },
+  {
+   "name": "MicroLeague",
+   "aliases": [
+    "MicroLeague Multimedia",
+    "Micro League Sports Association"
+   ],
+   "judge": "heisenbug",
+   "evidence": "MicroLeague Multimedia (src/mame-hash/hash/ibm5170.xml (registry lines))"
+  },
+  {
+   "name": "Microplay Software",
+   "aliases": [
+    "Microplay"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Microplay (src/mame-hash/hash/ibm5170.xml (registry lines))"
+  },
+  {
+   "name": "Mindcraft",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Mindcraft (src/mame-hash/hash/ibm5170.xml (registry lines))"
+  },
+  {
+   "name": "Niche Software",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Niche Software (src/mame-hash/hash/ibm5170.xml (registry lines))"
+  },
+  {
+   "name": "PF.Magic",
+   "aliases": [
+    "PF Magic"
+   ],
+   "judge": "heisenbug",
+   "evidence": "PF.Magic, Inc. (src/mame-hash/hash/ibm5170.xml (registry lines))"
+  },
+  {
+   "name": "Personal Companion Software",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Personal Companion Software (src/mame-hash/hash/ibm5170.xml (registry lines))"
+  },
+  {
+   "name": "Philips Interactive Media",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Philips Interactive Media / Pathé Interactive (src/mame-hash/hash/ibm5170.xml (registry lines))"
+  },
+  {
+   "name": "Proein",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Proein (src/mame-hash/hash/ibm5170.xml (registry lines))"
+  },
+  {
+   "name": "Rage Software",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Rage Software (src/mame-hash/hash/ibm5170.xml (registry lines))"
+  },
+  {
+   "name": "Renegade Software",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Renegade Software (src/mame-hash/hash/ibm5170.xml (registry lines))"
+  },
+  {
+   "name": "Samna",
+   "aliases": [
+    "SAMNA Corporation"
+   ],
+   "judge": "heisenbug",
+   "evidence": "SAMNA Corporation (src/mame-hash/hash/ibm5170.xml (registry lines))"
+  },
+  {
+   "name": "SPRY",
+   "aliases": [
+    "SPRY, Inc."
+   ],
+   "judge": "heisenbug",
+   "evidence": "SPRY, Inc. (src/mame-hash/hash/ibm5170.xml (registry lines))"
+  },
+  {
+   "name": "Scandinavian PC Systems",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Scandinavian PC Systems (src/mame-hash/hash/ibm5170.xml (registry lines))"
+  },
+  {
+   "name": "Silmarils",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Silmarils (src/mame-hash/hash/ibm5170.xml (registry lines))"
+  },
+  {
+   "name": "Simulmondo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Simulmondo (src/mame-hash/hash/ibm5170.xml (registry lines))"
+  },
+  {
+   "name": "Smith Micro Software",
+   "aliases": [
+    "Smith Micro"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Smith Micro Software (src/mame-hash/hash/ibm5170.xml (registry lines))"
+  },
+  {
+   "name": "Soft Action",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Soft Action (src/mame-hash/hash/ibm5170.xml (registry lines))"
+  },
+  {
+   "name": "Software 2000",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Software 2000 (src/mame-hash/hash/ibm5170.xml (registry lines))"
+  },
+  {
+   "name": "Sound Source Unlimited",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Sound Source Unlimited (src/mame-hash/hash/ibm5170.xml (registry lines))"
+  },
+  {
+   "name": "Spectrum Software",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Spectrum Software (src/mame-hash/hash/ibm5170.xml (registry lines))"
+  },
+  {
+   "name": "The Hit Squad",
+   "aliases": [
+    "Hit Squad"
+   ],
+   "judge": "heisenbug",
+   "evidence": "The Hit Squad (src/mame-hash/hash/ibm5170.xml (registry lines))"
+  },
+  {
+   "name": "The Software Link",
+   "aliases": [
+    "Software Link"
+   ],
+   "judge": "heisenbug",
+   "evidence": "The Software Link (src/mame-hash/hash/ibm5170.xml (registry lines))"
+  },
+  {
+   "name": "Three-Sixty Pacific",
+   "aliases": [
+    "Three-Sixty"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Three-Sixty Pacific (src/mame-hash/hash/ibm5170.xml (registry lines))"
+  },
+  {
+   "name": "Tradewind Software",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Tradewind Software (src/mame-hash/hash/ibm5170.xml (registry lines))"
+  },
+  {
+   "name": "Vblank Entertainment",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Vblank Entertainment (src/mame-hash/hash/ibm5170.xml (registry lines))"
+  },
+  {
+   "name": "Velocity Development",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Velocity Development Corporation (src/mame-hash/hash/ibm5170.xml (registry lines))"
+  },
+  {
+   "name": "Viacom New Media",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Viacom New Media (src/mame-hash/hash/ibm5170.xml (registry lines))"
+  },
+  {
+   "name": "Vivid Image",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Vivid Image (src/mame-hash/hash/ibm5170.xml (registry lines))"
+  },
+  {
+   "name": "Wisdom Tree",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wisdom Tree, Inc. (src/mame-hash/hash/ibm5170.xml (registry lines))"
+  },
+  {
+   "name": "Wiz Technology",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wiz Technology (src/mame-hash/hash/ibm5170.xml (registry lines))"
+  },
+  {
+   "name": "WizardWorks",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "WizardWorks (src/mame-hash/hash/ibm5170.xml (registry lines))"
+  },
+  {
+   "name": "WordFinder Software",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "WordFinder Software AB (src/mame-hash/hash/ibm5170.xml (registry lines))"
+  },
+  {
+   "name": "Zeppelin Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Zeppelin Games (src/mame-hash/hash/ibm5170.xml (registry lines))"
+  },
+  {
+   "name": "Abracadata",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Abracadata (src/mame-hash/hash/apple2_flop_orig.xml (registry lines))"
+  },
+  {
+   "name": "Abraxas Software",
+   "aliases": [
+    "Abraxas"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Abraxas (src/mame-hash/hash/apple2_flop_orig.xml (registry lines))"
+  },
+  {
+   "name": "Absolute Entertainment",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Absolute Entertainment (src/mame-hash/hash/apple2_flop_orig.xml (registry lines))"
+  },
+  {
+   "name": "ActionSoft",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ActionSoft (src/mame-hash/hash/apple2_flop_orig.xml (registry lines))"
+  },
+  {
+   "name": "Advanced Learning Technology",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Advanced Learning Technology (src/mame-hash/hash/apple2_flop_orig.xml (registry lines))"
+  },
+  {
+   "name": "Adventure International",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Adventure International (src/mame-hash/hash/apple2_flop_orig.xml (registry lines))"
+  },
+  {
+   "name": "Alpha Logic Business Systems",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Alpha Logic Business Systems (src/mame-hash/hash/apple2_flop_orig.xml (registry lines))"
+  },
+  {
+   "name": "American Educational Computer",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "American Educational Computer (src/mame-hash/hash/apple2_flop_orig.xml (registry lines))"
+  },
+  {
+   "name": "Artworx",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Artworx (src/mame-hash/hash/apple2_flop_orig.xml (registry lines))"
+  },
+  {
+   "name": "Avant-Garde Creations",
+   "aliases": [
+    "Avant-Garde Publishing"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Avant-Garde Creations (src/mame-hash/hash/apple2_flop_orig.xml (registry lines))"
+  },
+  {
+   "name": "Backstreet Software",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Backstreet Software (src/mame-hash/hash/apple2_flop_orig.xml (registry lines))"
+  },
+  {
+   "name": "Baen Software",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Baen Software (src/mame-hash/hash/apple2_flop_orig.xml (registry lines))"
+  },
+  {
+   "name": "Bantam Software",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Bantam Software (src/mame-hash/hash/apple2_flop_orig.xml (registry lines))"
+  },
+  {
+   "name": "Baudville",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Baudville (src/mame-hash/hash/apple2_flop_orig.xml (registry lines))"
+  },
+  {
+   "name": "Beagle Bros",
+   "aliases": [
+    "Beagle Bros."
+   ],
+   "judge": "heisenbug",
+   "evidence": "Beagle Bros. (src/mame-hash/hash/apple2_flop_orig.xml (registry lines))"
+  },
+  {
+   "name": "Berserker Works",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Berserker Works (src/mame-hash/hash/apple2_flop_orig.xml (registry lines))"
+  },
+  {
+   "name": "Blue Chip Software",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Blue Chip Software (src/mame-hash/hash/apple2_flop_orig.xml (registry lines))"
+  },
+  {
+   "name": "Boone Corporation",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Boone Corporation (src/mame-hash/hash/apple2_flop_orig.xml (registry lines))"
+  },
+  {
+   "name": "Box Office Software",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Box Office Software (src/mame-hash/hash/apple2_flop_orig.xml (registry lines))"
+  },
+  {
+   "name": "Brainpower",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Brainpower, Inc. (src/mame-hash/hash/apple2_flop_orig.xml (registry lines))"
+  },
+  {
+   "name": "BudgeCo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "BudgeCo (src/mame-hash/hash/apple2_flop_orig.xml (registry lines))"
+  },
+  {
+   "name": "C and C Software",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "C and C Software (src/mame-hash/hash/apple2_flop_orig.xml (registry lines))"
+  },
+  {
+   "name": "CPU Software",
+   "aliases": [
+    "C.P.U. Software"
+   ],
+   "judge": "heisenbug",
+   "evidence": "C.P.U. Software (src/mame-hash/hash/apple2_flop_orig.xml (registry lines))"
+  },
+  {
+   "name": "CE Software",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CE Software (src/mame-hash/hash/apple2_flop_orig.xml (registry lines))"
+  },
+  {
+   "name": "California Pacific Computer",
+   "aliases": [
+    "California Pacific Computers"
+   ],
+   "judge": "heisenbug",
+   "evidence": "California Pacific Computer (src/mame-hash/hash/apple2_flop_orig.xml (registry lines))"
+  },
+  {
+   "name": "Cavalier Computer",
+   "aliases": [
+    "Cavalier Computer Corporation"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Cavalier Computer (src/mame-hash/hash/apple2_flop_orig.xml (registry lines))"
+  },
+  {
+   "name": "Compu-Teach",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Compu-Teach (src/mame-hash/hash/apple2_flop_orig.xml (registry lines))"
+  },
+  {
+   "name": "Continental Software",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Continental Software (src/mame-hash/hash/apple2_flop_orig.xml (registry lines))"
+  },
+  {
+   "name": "Cosmi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Cosmi (src/mame-hash/hash/apple2_flop_orig.xml (registry lines))"
+  },
+  {
+   "name": "Creative Computing Software",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Creative Computing Software (src/mame-hash/hash/apple2_flop_orig.xml (registry lines))"
+  },
+  {
+   "name": "Crystal Software",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Crystal Software (src/mame-hash/hash/apple2_flop_orig.xml (registry lines))"
+  },
+  {
+   "name": "Crystalware",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Crystalware (src/mame-hash/hash/apple2_flop_orig.xml (registry lines))"
+  },
+  {
+   "name": "Data Trek",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Data Trek (src/mame-hash/hash/apple2_flop_orig.xml (registry lines))"
+  },
+  {
+   "name": "Datamost",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Datamost (src/mame-hash/hash/apple2_flop_orig.xml (registry lines))"
+  },
+  {
+   "name": "Datasoft",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Datasoft (src/mame-hash/hash/apple2_flop_orig.xml (registry lines))"
+  },
+  {
+   "name": "David Data",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "David Data (src/mame-hash/hash/apple2_flop_orig.xml (registry lines))"
+  },
+  {
+   "name": "Davidson & Associates",
+   "aliases": [
+    "Davidson and Associates"
+   ],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites Davidson &amp; Associates (src/mame-hash/hash/apple2_flop_orig.xml (registry lines))"
+  },
+  {
+   "name": "Davka",
+   "aliases": [
+    "Davka Corporation"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Davka Corporation (src/mame-hash/hash/apple2_flop_orig.xml (registry lines))"
+  },
+  {
+   "name": "Destiny Software",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Destiny Software (src/mame-hash/hash/apple2_flop_orig.xml (registry lines))"
+  },
+  {
+   "name": "Didatech Software",
+   "aliases": [
+    "Didatech"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Didatech Software (src/mame-hash/hash/apple2_flop_orig.xml (registry lines))"
+  },
+  {
+   "name": "Dynacomp",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Dynacomp (src/mame-hash/hash/apple2_flop_orig.xml (registry lines))"
+  },
+  {
+   "name": "Earthware Computer Services",
+   "aliases": [
+    "Earthware"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Earthware Computer Services (src/mame-hash/hash/apple2_flop_orig.xml (registry lines))"
+  },
+  {
+   "name": "Edu-Ware",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Edu-Ware (src/mame-hash/hash/apple2_flop_orig.xml (registry lines))"
+  },
+  {
+   "name": "Electronic Courseware Systems",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Electronic Courseware Systems (src/mame-hash/hash/apple2_flop_orig.xml (registry lines))"
+  },
+  {
+   "name": "FTL Games",
+   "aliases": [
+    "FTL"
+   ],
+   "judge": "heisenbug",
+   "evidence": "FTL Games (src/mame-hash/hash/apple2_flop_orig.xml (registry lines))"
+  },
+  {
+   "name": "Firebird",
+   "aliases": [
+    "Firebird Software"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Firebird (src/mame-hash/hash/apple2_flop_orig.xml (registry lines))"
+  },
+  {
+   "name": "Focus Media",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Focus Media (src/mame-hash/hash/apple2_flop_orig.xml (registry lines))"
+  },
+  {
+   "name": "Gamestar",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Gamestar, Inc. (src/mame-hash/hash/apple2_flop_orig.xml (registry lines))"
+  },
+  {
+   "name": "Gebelli Software",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Gebelli Software (src/mame-hash/hash/apple2_flop_orig.xml (registry lines))"
+  },
+  {
+   "name": "Gentry Software",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Gentry Software (src/mame-hash/hash/apple2_flop_orig.xml (registry lines))"
+  },
+  {
+   "name": "Gessler Educational Software",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Gessler Educational Software (src/mame-hash/hash/apple2_flop_orig.xml (registry lines))"
+  },
+  {
+   "name": "H.A.L. Labs",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "H.A.L. Labs (src/mame-hash/hash/apple2_flop_orig.xml (registry lines))"
+  },
+  {
+   "name": "Hartley Courseware",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Hartley Courseware (src/mame-hash/hash/apple2_flop_orig.xml (registry lines))"
+  },
+  {
+   "name": "Hayden Software",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Hayden Software (src/mame-hash/hash/apple2_flop_orig.xml (registry lines))"
+  },
+  {
+   "name": "Hi-Tech Expressions",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Hi-Tech Expressions (src/mame-hash/hash/apple2_flop_orig.xml (registry lines))"
+  },
+  {
+   "name": "Highlands Computer Services",
+   "aliases": [
+    "Highlands Computers"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Highlands Computer Services (src/mame-hash/hash/apple2_flop_orig.xml (registry lines))"
+  },
+  {
+   "name": "Horizon Simulations",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Horizon Simulations (src/mame-hash/hash/apple2_flop_orig.xml (registry lines))"
+  },
+  {
+   "name": "Imagic",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Imagic (src/mame-hash/hash/apple2_flop_orig.xml (registry lines))"
+  },
+  {
+   "name": "InSoft",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "InSoft (src/mame-hash/hash/apple2_flop_orig.xml (registry lines))"
+  },
+  {
+   "name": "Innovative Design Software",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Innovative Design Software, Inc. (src/mame-hash/hash/apple2_flop_orig.xml (registry lines))"
+  },
+  {
+   "name": "Instant Software",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Instant Software (src/mame-hash/hash/apple2_flop_orig.xml (registry lines))"
+  },
+  {
+   "name": "Intellectual Software",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Intellectual Software (src/mame-hash/hash/apple2_flop_orig.xml (registry lines))"
+  },
+  {
+   "name": "Interstel",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Interstel (src/mame-hash/hash/apple2_flop_orig.xml (registry lines))"
+  },
+  {
+   "name": "Krell Software",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Krell Software (src/mame-hash/hash/apple2_flop_orig.xml (registry lines))"
+  },
+  {
+   "name": "L & S Computerware",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites L &amp; S Computerware (src/mame-hash/hash/apple2_flop_orig.xml (registry lines))"
+  },
+  {
+   "name": "Laureate Learning Systems",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Laureate Learning Systems (src/mame-hash/hash/apple2_flop_orig.xml (registry lines))"
+  },
+  {
+   "name": "Leisure Genius",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Leisure Genius (src/mame-hash/hash/apple2_flop_orig.xml (registry lines))"
+  },
+  {
+   "name": "Leland Corporation",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Leland Corporation (src/mame-hash/hash/apple2_flop_orig.xml (registry lines))"
+  },
+  {
+   "name": "Level-10",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Level-10 (src/mame-hash/hash/apple2_flop_orig.xml (registry lines))"
+  },
+  {
+   "name": "MUSE Software",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MUSE Software (src/mame-hash/hash/apple2_flop_orig.xml (registry lines))"
+  },
+  {
+   "name": "MarshWare",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MarshWare (src/mame-hash/hash/apple2_flop_orig.xml (registry lines))"
+  },
+  {
+   "name": "Med Systems Software",
+   "aliases": [
+    "Med Systems"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Med Systems Software (src/mame-hash/hash/apple2_flop_orig.xml (registry lines))"
+  },
+  {
+   "name": "Methods and Solutions",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Methods and Solutions (src/mame-hash/hash/apple2_flop_orig.xml (registry lines))"
+  },
+  {
+   "name": "Micro Fun",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Micro Fun (src/mame-hash/hash/apple2_flop_orig.xml (registry lines))"
+  },
+  {
+   "name": "Micro Lab",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Micro Lab (src/mame-hash/hash/apple2_flop_orig.xml (registry lines))"
+  },
+  {
+   "name": "Micro Learn",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Micro Learn (src/mame-hash/hash/apple2_flop_orig.xml (registry lines))"
+  },
+  {
+   "name": "Micro Learningware",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Micro Learningware (src/mame-hash/hash/apple2_flop_orig.xml (registry lines))"
+  },
+  {
+   "name": "Micro Magic",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Micro Magic (src/mame-hash/hash/apple2_flop_orig.xml (registry lines))"
+  },
+  {
+   "name": "Microcomputer Workshops Courseware",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Microcomputer Workshops Courseware (src/mame-hash/hash/apple2_flop_orig.xml (registry lines))"
+  },
+  {
+   "name": "Micrograms Publishing",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Micrograms Publishing (src/mame-hash/hash/apple2_flop_orig.xml (registry lines))"
+  },
+  {
+   "name": "Micromax",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Micromax (src/mame-hash/hash/apple2_flop_orig.xml (registry lines))"
+  },
+  {
+   "name": "Miles Computing",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Miles Computing (src/mame-hash/hash/apple2_flop_orig.xml (registry lines))"
+  },
+  {
+   "name": "Mind Systems",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Mind Systems (src/mame-hash/hash/apple2_flop_orig.xml (registry lines))"
+  },
+  {
+   "name": "MindPlay",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MindPlay (src/mame-hash/hash/apple2_flop_orig.xml (registry lines))"
+  },
+  {
+   "name": "Motivated Software",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Motivated Software (src/mame-hash/hash/apple2_flop_orig.xml (registry lines))"
+  },
+  {
+   "name": "Neosoft",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Neosoft (src/mame-hash/hash/apple2_flop_orig.xml (registry lines))"
+  },
+  {
+   "name": "Odesta",
+   "aliases": [
+    "Odesta Software"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Odesta Software (src/mame-hash/hash/apple2_flop_orig.xml (registry lines))"
+  },
+  {
+   "name": "Omega Microware",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Omega Microware (src/mame-hash/hash/apple2_flop_orig.xml (registry lines))"
+  },
+  {
+   "name": "Omega Software Products",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Omega Software Products (src/mame-hash/hash/apple2_flop_orig.xml (registry lines))"
+  },
+  {
+   "name": "Optimum Resource",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Optimum Resource (src/mame-hash/hash/apple2_flop_orig.xml (registry lines))"
+  },
+  {
+   "name": "Orion Software",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Orion Software (src/mame-hash/hash/apple2_flop_orig.xml (registry lines))"
+  },
+  {
+   "name": "Ozisoft",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ozisoft (src/mame-hash/hash/apple2_flop_orig.xml (registry lines))"
+  },
+  {
+   "name": "Passport Designs",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Passport Designs (src/mame-hash/hash/apple2_flop_orig.xml (registry lines))"
+  },
+  {
+   "name": "Pelican Software",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Pelican Software (src/mame-hash/hash/apple2_flop_orig.xml (registry lines))"
+  },
+  {
+   "name": "Penguin Software",
+   "aliases": [
+    "Polarware"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Penguin Software (src/mame-hash/hash/apple2_flop_orig.xml (registry lines))"
+  },
+  {
+   "name": "Phoenix Software",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Phoenix Software (src/mame-hash/hash/apple2_flop_orig.xml (registry lines))"
+  },
+  {
+   "name": "Piccadilly Software",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Piccadilly Software (src/mame-hash/hash/apple2_flop_orig.xml (registry lines))"
+  },
+  {
+   "name": "Pinpoint Publishing",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Pinpoint Publishing (src/mame-hash/hash/apple2_flop_orig.xml (registry lines))"
+  },
+  {
+   "name": "Prism Software",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Prism Software (src/mame-hash/hash/apple2_flop_orig.xml (registry lines))"
+  },
+  {
+   "name": "Professional Software",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Professional Software (src/mame-hash/hash/apple2_flop_orig.xml (registry lines))"
+  },
+  {
+   "name": "Programma Software",
+   "aliases": [
+    "Programma International"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Programma Software (src/mame-hash/hash/apple2_flop_orig.xml (registry lines))"
+  },
+  {
+   "name": "Quality Software",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Quality Software (src/mame-hash/hash/apple2_flop_orig.xml (registry lines))"
+  },
+  {
+   "name": "Queue, Inc.",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Queue (src/mame-hash/hash/apple2_flop_orig.xml (registry lines))"
+  },
+  {
+   "name": "Rainbird",
+   "aliases": [
+    "Rainbird Software"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Rainbird (src/mame-hash/hash/apple2_flop_orig.xml (registry lines))"
+  },
+  {
+   "name": "RenoSoft",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "RenoSoft (src/mame-hash/hash/apple2_flop_orig.xml (registry lines))"
+  },
+  {
+   "name": "Ritam Corporation",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ritam Corporation (src/mame-hash/hash/apple2_flop_orig.xml (registry lines))"
+  },
+  {
+   "name": "Riverbank Software",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Riverbank Software (src/mame-hash/hash/apple2_flop_orig.xml (registry lines))"
+  },
+  {
+   "name": "Roklan",
+   "aliases": [
+    "Roklan Corporation"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Roklan Corporation (src/mame-hash/hash/apple2_flop_orig.xml (registry lines))"
+  },
+  {
+   "name": "STI Software",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "STI Software (src/mame-hash/hash/apple2_flop_orig.xml (registry lines))"
+  },
+  {
+   "name": "Salty Software",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Salty Software (src/mame-hash/hash/apple2_flop_orig.xml (registry lines))"
+  },
+  {
+   "name": "Scarborough Systems",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Scarborough Systems (src/mame-hash/hash/apple2_flop_orig.xml (registry lines))"
+  },
+  {
+   "name": "Screenplay",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Screenplay (src/mame-hash/hash/apple2_flop_orig.xml (registry lines))"
+  },
+  {
+   "name": "Sensible Software",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Sensible Software (src/mame-hash/hash/apple2_flop_orig.xml (registry lines))"
+  },
+  {
+   "name": "Sentient Software",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Sentient Software (src/mame-hash/hash/apple2_flop_orig.xml (registry lines))"
+  },
+  {
+   "name": "ShareData",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ShareData (src/mame-hash/hash/apple2_flop_orig.xml (registry lines))"
+  },
+  {
+   "name": "Silicon Valley Systems",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Silicon Valley Systems (src/mame-hash/hash/apple2_flop_orig.xml (registry lines))"
+  },
+  {
+   "name": "Simulations Canada",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Simulations Canada (src/mame-hash/hash/apple2_flop_orig.xml (registry lines))"
+  },
+  {
+   "name": "Sir-Tech",
+   "aliases": [
+    "Sir-Tech Software"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Sir-Tech Software (src/mame-hash/hash/apple2_flop_orig.xml (registry lines))"
+  },
+  {
+   "name": "Sirius Software",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Sirius Software (src/mame-hash/hash/apple2_flop_orig.xml (registry lines))"
+  },
+  {
+   "name": "Sof/Sys",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Sof/Sys, Inc. (src/mame-hash/hash/apple2_flop_orig.xml (registry lines))"
+  },
+  {
+   "name": "Softape",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Softape (src/mame-hash/hash/apple2_flop_orig.xml (registry lines))"
+  },
+  {
+   "name": "Softdisk",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Softdisk (src/mame-hash/hash/apple2_flop_orig.xml (registry lines))"
+  },
+  {
+   "name": "Softsmith",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Softsmith (src/mame-hash/hash/apple2_flop_orig.xml (registry lines))"
+  },
+  {
+   "name": "Software Productions",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Software Productions (src/mame-hash/hash/apple2_flop_orig.xml (registry lines))"
+  },
+  {
+   "name": "Southwestern Data Systems",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Southwestern Data Systems (src/mame-hash/hash/apple2_flop_orig.xml (registry lines))"
+  },
+  {
+   "name": "Speakeasy Software",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Speakeasy Software (src/mame-hash/hash/apple2_flop_orig.xml (registry lines))"
+  },
+  {
+   "name": "Spinnaker Software",
+   "aliases": [
+    "Spinnaker"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Spinnaker Software (src/mame-hash/hash/apple2_flop_orig.xml (registry lines))"
+  },
+  {
+   "name": "Springboard Software",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Springboard Software (src/mame-hash/hash/apple2_flop_orig.xml (registry lines))"
+  },
+  {
+   "name": "Stoneware",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Stoneware (src/mame-hash/hash/apple2_flop_orig.xml (registry lines))"
+  },
+  {
+   "name": "Strategic Games Publications",
+   "aliases": [
+    "SPG"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Strategic Games Publications (SPG) (src/mame-hash/hash/apple2_flop_orig.xml (registry lines))"
+  },
+  {
+   "name": "Sunburst Communications",
+   "aliases": [
+    "Sunburst"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Sunburst Communications (src/mame-hash/hash/apple2_flop_orig.xml (registry lines))"
+  },
+  {
+   "name": "Superior Software",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Superior Software (src/mame-hash/hash/apple2_flop_orig.xml (registry lines))"
+  },
+  {
+   "name": "Synapse Software",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Synapse Software (src/mame-hash/hash/apple2_flop_orig.xml (registry lines))"
+  },
+  {
+   "name": "Synergistic Software",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Synergistic Software (src/mame-hash/hash/apple2_flop_orig.xml (registry lines))"
+  },
+  {
+   "name": "Telarium",
+   "aliases": [
+    "Trillium"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Telarium (src/mame-hash/hash/apple2_flop_orig.xml (registry lines))"
+  },
+  {
+   "name": "Terrapin",
+   "aliases": [
+    "Terrapin Software"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Terrapin (src/mame-hash/hash/apple2_flop_orig.xml (registry lines))"
+  },
+  {
+   "name": "The Software Factory",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "The Software Factory (src/mame-hash/hash/apple2_flop_orig.xml (registry lines))"
+  },
+  {
+   "name": "Turning Point Software",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Turning Point Software (src/mame-hash/hash/apple2_flop_orig.xml (registry lines))"
+  },
+  {
+   "name": "Turnkey Software",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Turnkey Software (src/mame-hash/hash/apple2_flop_orig.xml (registry lines))"
+  },
+  {
+   "name": "U.S.A. Software",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "U.S.A. Software (src/mame-hash/hash/apple2_flop_orig.xml (registry lines))"
+  },
+  {
+   "name": "Ultrasoft",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ultrasoft (src/mame-hash/hash/apple2_flop_orig.xml (registry lines))"
+  },
+  {
+   "name": "Unicorn Software",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Unicorn Software (src/mame-hash/hash/apple2_flop_orig.xml (registry lines))"
+  },
+  {
+   "name": "United Software of America",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "United Software of America (src/mame-hash/hash/apple2_flop_orig.xml (registry lines))"
+  },
+  {
+   "name": "Utilico Microware",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Utilico Microware (src/mame-hash/hash/apple2_flop_orig.xml (registry lines))"
+  },
+  {
+   "name": "Ventura Educational Systems",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ventura Educational Systems (src/mame-hash/hash/apple2_flop_orig.xml (registry lines))"
+  },
+  {
+   "name": "Versa Computing",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Versa Computing (src/mame-hash/hash/apple2_flop_orig.xml (registry lines))"
+  },
+  {
+   "name": "Victoria Learning Systems",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Victoria Learning Systems (src/mame-hash/hash/apple2_flop_orig.xml (registry lines))"
+  },
+  {
+   "name": "Virginia Real Software",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Virginia Real Software (src/mame-hash/hash/apple2_flop_orig.xml (registry lines))"
+  },
+  {
+   "name": "WINGS for Learning",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "WINGS for learning (src/mame-hash/hash/apple2_flop_orig.xml (registry lines))"
+  },
+  {
+   "name": "Walt Disney Computer Software",
+   "aliases": [
+    "Disney Software"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Walt Disney Computer Software (src/mame-hash/hash/apple2_flop_orig.xml (registry lines))"
+  },
+  {
+   "name": "Windham Classics",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Windham Classics (src/mame-hash/hash/apple2_flop_orig.xml (registry lines))"
+  },
+  {
+   "name": "subLOGIC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "subLOGIC (src/mame-hash/hash/apple2_flop_orig.xml (registry lines))"
+  }
+ ],
+ "womm_candidates": [
+  "Borland",
+  "Infocom",
+  "Psygnosis"
+ ],
+ "bitflip_candidates": [
+  "Beagle Bros",
+  "BudgeCo",
+  "Silmarils"
+ ]
+}

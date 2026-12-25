@@ -1,0 +1,2304 @@
+{
+ "dot-com-company": [
+  {
+   "name": "Amazon",
+   "aliases": [
+    "Amazon.com"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "eBay",
+   "aliases": [
+    "AuctionWeb"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Yahoo",
+   "aliases": [
+    "Yahoo! Inc.",
+    "Yahoo!"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Pets.com",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "GeoCities",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Webvan",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Napster",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "eToys",
+   "aliases": [
+    "eToys.com",
+    "EToys.com"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Ask Jeeves",
+   "aliases": [
+    "Ask.com"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Lycos",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Priceline",
+   "aliases": [
+    "Priceline.com",
+    "Booking Holdings"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Kozmo.com",
+   "aliases": [
+    "Kozmo"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Broadcast.com",
+   "aliases": [
+    "AudioNet"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Alibaba",
+   "aliases": [
+    "Alibaba Group",
+    "Alibaba.com"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Excite",
+   "aliases": [
+    "Excite.com"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Excite@Home",
+   "aliases": [
+    "@Home Network"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Rakuten",
+   "aliases": [
+    "Rakuten.com"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Internet Capital Group",
+   "aliases": [
+    "Actua Corporation",
+    "Actua"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "AllAdvantage",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Beenz.com",
+   "aliases": [
+    "Beenz"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Boo.com",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "CDNow",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Chemdex",
+   "aliases": [
+    "Ventro"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ChickClick",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Commerce One",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Computer.com",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CyberRebate",
+   "aliases": [
+    "CyberRebate.com"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Cyberian Outpost",
+   "aliases": [
+    "Outpost.com"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Digex",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Digital Insight",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Divine",
+   "aliases": [
+    "divine interVentures",
+    "Divine, Inc."
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "eDreams",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "eGain",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Epidemic Marketing",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Flooz",
+   "aliases": [
+    "Flooz.com"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Websense",
+   "aliases": [
+    "Forcepoint"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Freei",
+   "aliases": [
+    "Freei.net"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Go.com",
+   "aliases": [
+    "Go Network"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "govWorks",
+   "aliases": [
+    "govWorks.com"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Gurl.com",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Healtheon",
+   "aliases": [
+    "WebMD",
+    "Healtheon/WebMD"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Infoseek",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Inktomi",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Internet America",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Kibu.com",
+   "aliases": [
+    "Kibu"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LookSmart",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "MarketWatch",
+   "aliases": [
+    "CBS MarketWatch"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "MyLackey.com",
+   "aliases": [
+    "MyLackey"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Net2Phone",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Prodigy",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Pseudo.com",
+   "aliases": [
+    "Pseudo Programs"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Register.com",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "The Romp",
+   "aliases": [
+    "TheRomp.com"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "theGlobe.com",
+   "aliases": [
+    "theGlobe"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "TheStreet.com",
+   "aliases": [
+    "TheStreet"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Tradex Technologies",
+   "aliases": [
+    "Tradex"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "USinternetworking",
+   "aliases": [
+    "USi"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "UrbanFetch",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "VerticalNet",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Vignette",
+   "aliases": [
+    "Vignette Corporation"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Xoom",
+   "aliases": [
+    "Xoom.com"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "1-800-Flowers",
+   "aliases": [
+    "1-800-Flowers.com"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Aeroxchange",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Alibris",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Joyo.com",
+   "aliases": [
+    "Joyo",
+    "Amazon China"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Angie's List",
+   "aliases": [
+    "Angi",
+    "Angi Inc."
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Artistdirect",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Ashford.com",
+   "aliases": [
+    "Ashford"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Audible",
+   "aliases": [
+    "Audible.com"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Autotrader.com",
+   "aliases": [
+    "AutoTrader"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Backcountry.com",
+   "aliases": [
+    "Backcountry"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "BikeBandit",
+   "aliases": [
+    "BikeBandit.com"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Blue Nile",
+   "aliases": [
+    "Blue Nile Inc."
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Bodybuilding.com",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "BookFinder",
+   "aliases": [
+    "BookFinder.com"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "BuyCostumes.com",
+   "aliases": [
+    "BuyCostumes"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CD Universe",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CafePress",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Cars.com",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "ClickBank",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Fatbrain.com",
+   "aliases": [
+    "Fatbrain",
+    "Computer Literacy Bookshops"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Craigslist",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "DVD Empire",
+   "aliases": [
+    "DVDEmpire.com"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Dermstore",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Drugstore.com",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "eBags",
+   "aliases": [
+    "eBags.com",
+    "EBags.com"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "GSI Commerce",
+   "aliases": [
+    "eBay Enterprise",
+    "Global Sports Interactive"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "eCOST.com",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "eHealthInsurance",
+   "aliases": [
+    "eHealth"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "eMusic",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Entertainment Earth",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FatWallet",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Fictionwise",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FreshDirect",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Freshpair",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "GarageBand.com",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Geebo",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Gumtree",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Guru.com",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Half.com",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Headsets.com",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "HerRoom",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ServiceMagic",
+   "aliases": [
+    "HomeAdvisor"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "HomeGrocer",
+   "aliases": [
+    "HomeGrocer.com"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "IGE",
+   "aliases": [
+    "Internet Gaming Entertainment"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "InPhonic",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Insound",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LegalMatch",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LendingTree",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Liquidity Services",
+   "aliases": [
+    "Liquidation.com"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MFG.com",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MP3.com",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Magazines.com",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MarketAxess",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Monster.com",
+   "aliases": [
+    "Monster Worldwide",
+    "TMP Worldwide",
+    "Monster"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "MovieTickets.com",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Musicmatch",
+   "aliases": [
+    "Musicmatch Jukebox"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Newegg",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "NexTag",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Novica",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Open Market",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "OpenTable",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "OpticsPlanet",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Orbitz",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Peapod",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "PetMed Express",
+   "aliases": [
+    "1-800-PetMeds",
+    "PetMeds"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "ProFlowers",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Rent.com",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Ritmoteca.com",
+   "aliases": [
+    "Ritmoteca"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Ruby Lane",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sheet Music Plus",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Shutterfly",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Slickdeals",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Snapfish",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "SparkNotes",
+   "aliases": [
+    "TheSpark.com"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Streamwaves",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "StubHub",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "TIAS.com",
+   "aliases": [
+    "TIAS"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ThinkGeek",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Tradeweb",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Travelzoo",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Tripadvisor",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Trymedia",
+   "aliases": [
+    "Trymedia Systems"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Rent A Coder",
+   "aliases": [
+    "vWorker",
+    "VWorker"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Value America",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Vrbo",
+   "aliases": [
+    "Vacation Rentals by Owner",
+    "VRBO.com"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Waiter.com",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Wine.com",
+   "aliases": [
+    "eVineyard"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "YachtWorld",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Zappos",
+   "aliases": [
+    "Zappos.com"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Zazzle",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "ZipZoomfly",
+   "aliases": [
+    "Googlegear"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "AbeBooks",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Biblio.com",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Bol.com",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "GameHouse",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "iStock",
+   "aliases": [
+    "iStockphoto"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Lik Sang",
+   "aliases": [
+    "Lik-Sang.com"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MercadoLibre",
+   "aliases": [
+    "Mercado Livre"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Neelwafurat.com",
+   "aliases": [
+    "Neelwafurat"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Ocado",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Pharmacy2U",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SPUD",
+   "aliases": [
+    "Spud.ca",
+    "Small Potatoes Urban Delivery",
+    "SPUD.ca"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Trainline",
+   "aliases": [
+    "thetrainline.com"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "IndiaMART",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Indiaplaza",
+   "aliases": [
+    "Fabmart"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Naukri.com",
+   "aliases": [
+    "Naukri",
+    "Info Edge"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Sulekha",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Dangdang",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "JD.com",
+   "aliases": [
+    "Jingdong",
+    "360buy"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "YesAsia",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ASOS",
+   "aliases": [
+    "ASOS plc",
+    "AsSeenOnScreen"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Blacksocks",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Boo.com",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "BuyCostumes.com",
+   "aliases": [
+    "BuyCostumes"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Girlshop",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "HerRoom",
+   "aliases": [
+    "HerRoom.com"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Shoes.com",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Shopbop",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "T-Shirt Hell",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Threadless",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Yoox",
+   "aliases": [
+    "YOOX Net-a-Porter Group",
+    "YOOX Net-a-Porter"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Zappos",
+   "aliases": [
+    "Zappos.com"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "AOL",
+   "aliases": [
+    "America Online"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Yahoo",
+   "aliases": [
+    "Yahoo!",
+    "Altaba",
+    "Yahoo Inc."
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "AskMen",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Aufeminin",
+   "aliases": [
+    "auFeminin.com"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CiaoWeb",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Daum",
+   "aliases": [
+    "Daum Communications"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "El Rincón del Vago",
+   "aliases": [
+    "Rincon del Vago",
+    "Rincón del Vago"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Empas",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Excite",
+   "aliases": [
+    "Excite@Home"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "FindLaw",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Go.com",
+   "aliases": [
+    "GO Network",
+    "Go Network"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Google",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Hao123",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "HardwareZone",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Interia",
+   "aliases": [
+    "Interia.pl"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Jippii",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Jubii",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Krstarica",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Lycos",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Mirabilis",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Naver",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Netscape",
+   "aliases": [
+    "Netscape Communications"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Nullsoft",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Onet.pl",
+   "aliases": [
+    "Onet"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Quepasa",
+   "aliases": [
+    "Quepasa.com"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Quigo",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Rambler",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Rediff.com",
+   "aliases": [
+    "Rediff"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Sanook",
+   "aliases": [
+    "Sanook.com"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Search.ch",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Seznam.cz",
+   "aliases": [
+    "Seznam"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Silicon Investor",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Singingfish",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SiOL",
+   "aliases": [
+    "Siol.net"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "So-net",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Spray Network",
+   "aliases": [
+    "Spray.se"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "T-Online",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Tencent",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Times Internet",
+   "aliases": [
+    "Indiatimes"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Timway",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Tripod",
+   "aliases": [
+    "Tripod.com"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Virgilio",
+   "aliases": [
+    "Virgilio.it"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Walla!",
+   "aliases": [
+    "Walla",
+    "Walla! Communications"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Wirtualna Polska",
+   "aliases": [
+    "WP.pl"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Kimo",
+   "aliases": [
+    "Yahoo Kimo"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Yandex",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Yupi",
+   "aliases": [
+    "Yupi.com"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "AbeBooks",
+   "aliases": [
+    "Advanced Book Exchange"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Alexa Internet",
+   "aliases": [
+    "Alexa.com"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Alibris",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "AltaVista",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Ask Jeeves",
+   "aliases": [
+    "Ask.com"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Baidu",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Biblio.com",
+   "aliases": [
+    "Biblio"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "BookFinder.com",
+   "aliases": [
+    "BookFinder"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Business.com",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "CV-Library",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Direct Hit",
+   "aliases": [
+    "Direct Hit Technologies"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Exalead",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "GlobalSpec",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Groxis",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Gumtree",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "iWon",
+   "aliases": [
+    "iWon.com"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "InfoSpace",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Infoseek",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Inktomi",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Jobindex",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "JobStreet",
+   "aliases": [
+    "Jobstreet.com",
+    "JobStreet.com"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Kartoo",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Maktoob",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "NexTag",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Picsearch",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Q-go",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Rakuten",
+   "aliases": [
+    "Rakuten.com"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "RightNow Technologies",
+   "aliases": [
+    "RightNow"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SAPO",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Scour",
+   "aliases": [
+    "Scour Inc.",
+    "Scour.net"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Seek",
+   "aliases": [
+    "Seek Limited",
+    "seek.com.au"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Shazam",
+   "aliases": [
+    "Shazam Entertainment"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Teoma",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Vivisimo",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Whitepages",
+   "aliases": [
+    "Whitepages.com"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "WiseNut",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ZoomInfo",
+   "aliases": [
+    "Eliyon"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Authorize.Net",
+   "aliases": [
+    "AuthorizeNet"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "BidPay",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "BillDesk",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Creditcall",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CyberCash",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "CyberSource",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Digital River",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "eWay",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Flooz",
+   "aliases": [
+    "Flooz.com"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "PayPal",
+   "aliases": [
+    "Confinity"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Wirecard",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Xoom",
+   "aliases": [
+    "Xoom.com"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Google",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Yahoo",
+   "aliases": [
+    "Yahoo!"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "eBay",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "AOL",
+   "aliases": [
+    "America Online"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Netscape",
+   "aliases": [
+    "Netscape Communications"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "GeoCities",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "AltaVista",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Ask Jeeves",
+   "aliases": [
+    "Ask.com"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Lycos",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Excite",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Infoseek",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "E-Trade",
+   "aliases": [
+    "E*Trade"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Broadcast.com",
+   "aliases": [
+    "AudioNet"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Craigslist",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Monster.com",
+   "aliases": [
+    "Monster",
+    "Monster Board"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "WebMD",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "MapQuest",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Baidu",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Yandex",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Tencent",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Verisign",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "DoubleClick",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "theGlobe.com",
+   "aliases": [
+    "The Globe"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "CDNow",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Cyberian Outpost",
+   "aliases": [
+    "Outpost.com"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "InfoSpace",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Inktomi",
+   "aliases": [
+    "Inktomi Corporation"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Internet America",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "AboveNet",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Digex",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Open Market",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Check Point",
+   "aliases": [
+    "Check Point Software"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Naver",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Daum",
+   "aliases": [
+    "Daum Communications"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Rambler",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Rediff",
+   "aliases": [
+    "Rediff.com"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "SAPO",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Search.ch",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Seznam",
+   "aliases": [
+    "Seznam.cz"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Walla!",
+   "aliases": [
+    "Walla"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Yahoo Japan",
+   "aliases": [
+    "Yahoo! Japan"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Business.com",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "GlobalSpec",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CareerBuilder",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "JobStreet",
+   "aliases": [
+    "JobStreet.com"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Naukri.com",
+   "aliases": [
+    "Naukri"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "HotJobs",
+   "aliases": [
+    "HotJobs.com",
+    "Yahoo! HotJobs"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Whitepages",
+   "aliases": [
+    "Whitepages.com",
+    "WhitePages.com"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "ZoomInfo",
+   "aliases": [
+    "Eliyon"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Realtor.com",
+   "aliases": [
+    "Homestore",
+    "Homestore.com"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Rightmove",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Idealo",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Kelkoo",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "MySimon",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "PriceGrabber",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "PriceRunner",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Shopping.com",
+   "aliases": [
+    "DealTime"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Shopzilla",
+   "aliases": [
+    "BizRate",
+    "BizRate.com"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Copernic",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Gigablast",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Ixquick",
+   "aliases": [
+    "Startpage",
+    "Startpage.com"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Deja News",
+   "aliases": [
+    "Deja.com"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "iWon",
+   "aliases": [
+    "iWon.com"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Teoma",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Alexa Internet",
+   "aliases": [
+    "Alexa"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Ciao",
+   "aliases": [
+    "Ciao.com",
+    "Ciao!"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mamma.com",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Direct Hit",
+   "aliases": [
+    "Direct Hit Technologies"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Jubii",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Kartoo",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Overture",
+   "aliases": [
+    "GoTo.com",
+    "Overture Services",
+    "Overture.com"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Singingfish",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "WiseNut",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "BlackPlanet",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Pyra Labs",
+   "aliases": [
+    "Blogger"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Care2",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Classmates.com",
+   "aliases": [
+    "Classmates"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Cyworld",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "DeviantArt",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Experts Exchange",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Fark",
+   "aliases": [
+    "Fark.com"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Fotki",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sulake",
+   "aliases": [
+    "Habbo",
+    "Habbo Hotel"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "HR.com",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LiveJournal",
+   "aliases": [
+    "Danga Interactive"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Mixi",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Newgrounds",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Sina",
+   "aliases": [
+    "Sina.com",
+    "Sina Corporation"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Four11",
+   "aliases": [
+    "RocketMail"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ClassicGames.com",
+   "aliases": [
+    "Classic Games"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sportasy",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Viaweb",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Webcal",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Yoyodyne",
+   "aliases": [
+    "Yoyodyne Entertainment"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Online Anywhere",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Arthas.com",
+   "aliases": [
+    "Arthas"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "VivaSmart",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "eGroups",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Sold.com.au",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LAUNCH Media",
+   "aliases": [
+    "Launch.com"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "3721",
+   "aliases": [
+    "3721 Internet Assistant"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Musicmatch",
+   "aliases": [
+    "Musicmatch Jukebox"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Dialpad",
+   "aliases": [
+    "Dialpad.com"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Rivals.com",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Maktoob",
+   "aliases": [
+    "Maktoob.com"
+   ],
+   "judge": "race"
+  }
+ ]
+}

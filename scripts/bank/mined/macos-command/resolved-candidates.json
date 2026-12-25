@@ -1,0 +1,138 @@
+{
+ "macos-command": [
+  {
+   "name": "zlog",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Apple source; shipping status unsure"
+  },
+  {
+   "name": "afconvert",
+   "aliases": [],
+   "judge": "race",
+   "why": "macOS audio converter"
+  },
+  {
+   "name": "ioreg",
+   "aliases": [],
+   "judge": "race",
+   "why": "Apple I/O Registry viewer"
+  },
+  {
+   "name": "dscl",
+   "aliases": [],
+   "judge": "race",
+   "why": "Apple Directory Service CLI"
+  },
+  {
+   "name": "sysadminctl",
+   "aliases": [],
+   "judge": "race",
+   "why": "macOS user administration tool"
+  },
+  {
+   "name": "dns-sd",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Apple DNS service discovery tool"
+  },
+  {
+   "name": "wdutil",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "macOS wireless diagnostics CLI"
+  },
+  {
+   "name": "profiles",
+   "aliases": [],
+   "judge": "race",
+   "why": "macOS configuration profiles tool"
+  },
+  {
+   "name": "pkgbuild",
+   "aliases": [],
+   "judge": "race",
+   "why": "Apple component package builder"
+  },
+  {
+   "name": "productbuild",
+   "aliases": [],
+   "judge": "race",
+   "why": "Apple product archive builder"
+  },
+  {
+   "name": "lsbom",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Lists macOS bill of materials"
+  },
+  {
+   "name": "kextload",
+   "aliases": [],
+   "judge": "race",
+   "why": "Apple kernel extension loader"
+  },
+  {
+   "name": "systemextensionsctl",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "macOS system extension control"
+  },
+  {
+   "name": "otool",
+   "aliases": [],
+   "judge": "race",
+   "why": "Apple Mach-O inspection tool"
+  },
+  {
+   "name": "install_name_tool",
+   "aliases": [],
+   "judge": "race",
+   "why": "Edits Mach-O install names"
+  },
+  {
+   "name": "lldb",
+   "aliases": [],
+   "judge": "npe",
+   "why": "Scope rules it In"
+  },
+  {
+   "name": "sample",
+   "aliases": [],
+   "judge": "race",
+   "why": "macOS process sampling tool"
+  },
+  {
+   "name": "vmmap",
+   "aliases": [],
+   "judge": "race",
+   "why": "macOS virtual memory mapper"
+  },
+  {
+   "name": "srm",
+   "aliases": [],
+   "judge": "race",
+   "why": "Removed secure delete; scope In"
+  },
+  {
+   "name": "systemkeychain",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Deprecated Apple keychain tool"
+  },
+  {
+   "name": "xctrace",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Instruments CLI; scope In"
+  },
+  {
+   "name": "ltop",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Apple source; shipping status unsure"
+  }
+ ]
+}

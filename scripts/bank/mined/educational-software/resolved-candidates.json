@@ -1,0 +1,463 @@
+{
+ "educational-software": [
+  {
+   "name": "Duolingo",
+   "aliases": [],
+   "judge": "off-by-one",
+   "why": "consumer language learning app"
+  },
+  {
+   "name": "Kid Pix",
+   "aliases": [],
+   "judge": "npe",
+   "why": "scope: children's creativity edutainment"
+  },
+  {
+   "name": "Anki",
+   "aliases": [],
+   "judge": "npe",
+   "why": "consumer study app"
+  },
+  {
+   "name": "Quizlet",
+   "aliases": [],
+   "judge": "npe",
+   "why": "consumer study app"
+  },
+  {
+   "name": "Codecademy",
+   "aliases": [],
+   "judge": "npe",
+   "why": "consumer coding lessons"
+  },
+  {
+   "name": "Rosetta Stone",
+   "aliases": [],
+   "judge": "leak",
+   "why": "language learning program"
+  },
+  {
+   "name": "Brain Age",
+   "aliases": [],
+   "judge": "leak",
+   "why": "brain training game"
+  },
+  {
+   "name": "Big Brain Academy",
+   "aliases": [],
+   "judge": "race",
+   "why": "brain training game"
+  },
+  {
+   "name": "Minecraft Education",
+   "aliases": [
+    "Minecraft: Education Edition"
+   ],
+   "judge": "leak",
+   "why": "made for learning"
+  },
+  {
+   "name": "Logo",
+   "aliases": [],
+   "judge": "npe",
+   "why": "learning-to-program environment"
+  },
+  {
+   "name": "Typing Tutor",
+   "aliases": [],
+   "judge": "leak",
+   "why": "keyboarding program"
+  },
+  {
+   "name": "Tux Paint",
+   "aliases": [
+    "TuxPaint"
+   ],
+   "judge": "race",
+   "why": "children's drawing program"
+  },
+  {
+   "name": "Logisim",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "teaches digital logic"
+  },
+  {
+   "name": "Kiten",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Japanese study tool or dictionary"
+  },
+  {
+   "name": "Schule",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "listed educational game, little known"
+  },
+  {
+   "name": "Sonic's Schoolhouse",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "1990s Sonic edutainment title"
+  },
+  {
+   "name": "Inanimate Alice",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "digital story used for literacy"
+  },
+  {
+   "name": "Motoko-chan no Wonder Kitchen",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "possibly promotional more than educational"
+  },
+  {
+   "name": "Where's Waldo at the Circus",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "children's puzzle, maybe mainly entertainment"
+  },
+  {
+   "name": "Africa Quiz",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "obscure geography quiz app"
+  },
+  {
+   "name": "Geoperion",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "obscure listed educational game"
+  },
+  {
+   "name": "A.D.A.M. Life's Greatest Mysteries",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "children's anatomy edutainment"
+  },
+  {
+   "name": "Adventures with Barbie: Ocean Discovery",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "licensed adventure, teaching purpose unclear"
+  },
+  {
+   "name": "Chill Manor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "educational adventure, I.M. Meen sequel"
+  },
+  {
+   "name": "Hello, Mario!",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "purpose uncertain"
+  },
+  {
+   "name": "Kinect Sesame Street TV",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "interactive children's learning title"
+  },
+  {
+   "name": "Pokémon Project Studio",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "licensed creativity and printing software"
+  },
+  {
+   "name": "Promille",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "obscure awareness game"
+  },
+  {
+   "name": "SimPark",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Maxis Kids ecology edutainment"
+  },
+  {
+   "name": "Survival",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "obscure 1984 title"
+  },
+  {
+   "name": "The Backyard",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Broderbund early learning title"
+  },
+  {
+   "name": "Zurk's Rainforest Lab",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "children's science learning title"
+  },
+  {
+   "name": "Zoombinis Mountain Rescue",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Zoombinis series logic title"
+  },
+  {
+   "name": "Zoombinis Island Odyssey",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Zoombinis series logic title"
+  },
+  {
+   "name": "Pleco",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "mainly dictionary, with flashcards"
+  },
+  {
+   "name": "ChipWits",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "programming puzzle for learners"
+  },
+  {
+   "name": "Artspeak",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "beginner teaching programming language"
+  },
+  {
+   "name": "Atari Logo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Logo implementation for learners"
+  },
+  {
+   "name": "MSWLogo",
+   "aliases": [
+    "FMSLogo"
+   ],
+   "judge": "race",
+   "why": "Logo implementation for learners"
+  },
+  {
+   "name": "UCBLogo",
+   "aliases": [],
+   "judge": "race",
+   "why": "Logo implementation for learners"
+  },
+  {
+   "name": "CESIL",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Teaching language; program status unclear"
+  },
+  {
+   "name": "COMAL",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "Teaching language; program status unclear"
+  },
+  {
+   "name": "ELAN",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Teaching language; program status unclear"
+  },
+  {
+   "name": "Ezhil",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Teaching language; program status unclear"
+  },
+  {
+   "name": "Little Computer 3",
+   "aliases": [
+    "LC-3"
+   ],
+   "judge": "race",
+   "confidence": "low",
+   "why": "Teaching architecture; program status unclear"
+  },
+  {
+   "name": "Rapira",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Teaching language; program status unclear"
+  },
+  {
+   "name": "Robic",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Teaching language; program status unclear"
+  },
+  {
+   "name": "SiMPLE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Beginner language; program status unclear"
+  },
+  {
+   "name": "Carmen Sandiego's ThinkQuick Challenge",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Carmen Sandiego series title"
+  },
+  {
+   "name": "Where in the World is Carmen Sandiego? Treasures of Knowledge",
+   "aliases": [
+    "Carmen Sandiego: Treasures of Knowledge"
+   ],
+   "judge": "heisenbug",
+   "why": "Carmen Sandiego series title"
+  },
+  {
+   "name": "Carmen Sandiego Adventures in Math",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Carmen Sandiego math title"
+  },
+  {
+   "name": "Carmen Sandiego Returns",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Carmen Sandiego series title"
+  },
+  {
+   "name": "Where in the USA Is Carmen Sandiego?",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Classic geography series title"
+  },
+  {
+   "name": "Where in Europe Is Carmen Sandiego?",
+   "aliases": [],
+   "judge": "race",
+   "why": "Classic geography series title"
+  },
+  {
+   "name": "Where in Time Is Carmen Sandiego?",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Classic history series title"
+  },
+  {
+   "name": "Where in America's Past Is Carmen Sandiego?",
+   "aliases": [],
+   "judge": "race",
+   "why": "Classic history series title"
+  },
+  {
+   "name": "Where in Space Is Carmen Sandiego?",
+   "aliases": [],
+   "judge": "race",
+   "why": "Classic science series title"
+  },
+  {
+   "name": "Fisher-Price Toddler",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Early learning software"
+  },
+  {
+   "name": "Fisher-Price Preschool",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Early learning software"
+  },
+  {
+   "name": "Fisher-Price Kindergarten",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Early learning software"
+  },
+  {
+   "name": "Interactive Math Journey",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Children's maths learning title"
+  },
+  {
+   "name": "Caillou's Magic Playhouse",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Preschool title; teaching purpose unclear"
+  },
+  {
+   "name": "Caillou's Four Seasons of Fun",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Preschool title; teaching purpose unclear"
+  },
+  {
+   "name": "Caillou's Party Fun and Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Preschool title; teaching purpose unclear"
+  },
+  {
+   "name": "Arthur: Ready to Race",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "May be mainly entertainment"
+  },
+  {
+   "name": "Jay Jay the Jet Plane",
+   "aliases": [
+    "Jay Jay Earns his Wings",
+    "High-Flying Sky Circus",
+    "Sky Heroes to the Rescue"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Preschool series; teaching purpose unclear"
+  },
+  {
+   "name": "Arthur's Absolutely Fun Day!",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "May be mainly entertainment"
+  },
+  {
+   "name": "Student Writing Center",
+   "aliases": [
+    "The Writing Center"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Student word processor; tool-like"
+  },
+  {
+   "name": "Open Source Physics",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Teaching simulation project, not program"
+  }
+ ]
+}

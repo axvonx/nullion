@@ -1,0 +1,1516 @@
+{
+ "mobile-game": [
+  {
+   "name": "Among Us",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Among Us (Wikipedia Category:Video games with customizable avatars (article titles))"
+  },
+  {
+   "name": "Animal Crossing: Pocket Camp",
+   "aliases": [
+    "Pocket Camp"
+   ],
+   "judge": "leak",
+   "evidence": "Animal Crossing: Pocket Camp (Wikipedia Category:Video games with customizable avatars (article titles))"
+  },
+  {
+   "name": "Avatar: The Game",
+   "aliases": [
+    "James Cameron's Avatar"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Avatar: The Game (Wikipedia Category:Video games with customizable avatars (article titles))"
+  },
+  {
+   "name": "Club Penguin",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Club Penguin (Wikipedia Category:Video games with customizable avatars (article titles))"
+  },
+  {
+   "name": "Cozy Grove",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Cozy Grove (Wikipedia Category:Video games with customizable avatars (article titles))"
+  },
+  {
+   "name": "Dream Daddy: A Dad Dating Simulator",
+   "aliases": [
+    "Dream Daddy"
+   ],
+   "judge": "race",
+   "evidence": "Dream Daddy: A Dad Dating Simulator (Wikipedia Category:Video games with customizable avatars (article titles))"
+  },
+  {
+   "name": "GeoGuessr",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "GeoGuessr (Wikipedia Category:Video games with customizable avatars (article titles))"
+  },
+  {
+   "name": "Hello Kitty Island Adventure",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Hello Kitty Island Adventure (Wikipedia Category:Video games with customizable avatars (article titles))"
+  },
+  {
+   "name": "Minecraft",
+   "aliases": [
+    "Minecraft Pocket Edition",
+    "Minecraft PE"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Minecraft (Wikipedia Category:Video games with customizable avatars (article titles))"
+  },
+  {
+   "name": "Old School RuneScape",
+   "aliases": [
+    "OSRS"
+   ],
+   "judge": "leak",
+   "evidence": "Old School RuneScape (Wikipedia Category:Video games with customizable avatars (article titles))"
+  },
+  {
+   "name": "Saints Row 2",
+   "aliases": [
+    "Saints Row 2 (mobile)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Saints Row 2 (Wikipedia Category:Video games with customizable avatars (article titles))"
+  },
+  {
+   "name": "Stardew Valley",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Stardew Valley (Wikipedia Category:Video games with customizable avatars (article titles))"
+  },
+  {
+   "name": "The Elder Scrolls IV: Oblivion",
+   "aliases": [
+    "Oblivion",
+    "Oblivion Mobile"
+   ],
+   "judge": "heisenbug",
+   "evidence": "The Elder Scrolls IV: Oblivion (Wikipedia Category:Video games with customizable avatars (article titles))"
+  },
+  {
+   "name": "The Sims 2",
+   "aliases": [
+    "The Sims 2 Mobile"
+   ],
+   "judge": "race",
+   "evidence": "The Sims 2 (GBA video game) (Wikipedia Category:Video games with customizable avatars (article titles))"
+  },
+  {
+   "name": "Warframe",
+   "aliases": [
+    "Warframe Mobile"
+   ],
+   "judge": "race",
+   "evidence": "Warframe (Wikipedia Category:Video games with customizable avatars (article titles))"
+  },
+  {
+   "name": "Youtubers Life",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Youtubers Life (Wikipedia Category:Video games with customizable avatars (article titles))"
+  },
+  {
+   "name": "60 Seconds!",
+   "aliases": [
+    "60 Seconds"
+   ],
+   "judge": "race",
+   "evidence": "60 Seconds! (Wikipedia Category:Survival video games (article titles))"
+  },
+  {
+   "name": "Agar.io",
+   "aliases": [
+    "Agario"
+   ],
+   "judge": "npe",
+   "evidence": "Agar.io (Wikipedia Category:Survival video games (article titles))"
+  },
+  {
+   "name": "Age of Zombies",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Age of Zombies (Wikipedia Category:Survival video games (article titles))"
+  },
+  {
+   "name": "Alien: Isolation",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Alien: Isolation (Wikipedia Category:Survival video games (article titles))"
+  },
+  {
+   "name": "Another World",
+   "aliases": [
+    "Out of This World"
+   ],
+   "judge": "race",
+   "evidence": "Another World (video game) (Wikipedia Category:Survival video games (article titles))"
+  },
+  {
+   "name": "Ao Oni",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ao Oni (Wikipedia Category:Survival video games (article titles))"
+  },
+  {
+   "name": "Apex Legends Mobile",
+   "aliases": [
+    "Apex Legends"
+   ],
+   "judge": "leak",
+   "evidence": "Apex Legends (Wikipedia Category:Survival video games (article titles))"
+  },
+  {
+   "name": "Ark: Survival Evolved",
+   "aliases": [
+    "Ark Mobile"
+   ],
+   "judge": "leak",
+   "evidence": "Ark: Survival Evolved (Wikipedia Category:Survival video games (article titles))"
+  },
+  {
+   "name": "Baldi's Basics in Education and Learning",
+   "aliases": [
+    "Baldi's Basics"
+   ],
+   "judge": "race",
+   "evidence": "Baldi's Basics in Education and Learning (Wikipedia Category:Survival video games (article titles))"
+  },
+  {
+   "name": "Battlegrounds Mobile India",
+   "aliases": [
+    "BGMI"
+   ],
+   "judge": "leak",
+   "evidence": "Battlegrounds Mobile India (Wikipedia Category:Survival video games (article titles))"
+  },
+  {
+   "name": "Bendy and the Ink Machine",
+   "aliases": [
+    "Bendy"
+   ],
+   "judge": "race",
+   "evidence": "Bendy and the Ink Machine (Wikipedia Category:Survival video games (article titles))"
+  },
+  {
+   "name": "Call of Duty: Mobile",
+   "aliases": [
+    "COD Mobile",
+    "CODM"
+   ],
+   "judge": "npe",
+   "evidence": "Call of Duty: Mobile (Wikipedia Category:Survival video games (article titles))"
+  },
+  {
+   "name": "Call of Duty: Warzone Mobile",
+   "aliases": [
+    "Warzone Mobile",
+    "Call of Duty: Warzone",
+    "Warzone"
+   ],
+   "judge": "leak",
+   "evidence": "Call of Duty: Warzone (2020 video game) (Wikipedia Category:Survival video games (article titles))"
+  },
+  {
+   "name": "Cataclysm: Dark Days Ahead",
+   "aliases": [
+    "Cataclysm DDA",
+    "CDDA"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Cataclysm: Dark Days Ahead (Wikipedia Category:Survival video games (article titles))"
+  },
+  {
+   "name": "Cyber Hunter",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Cyber Hunter (Wikipedia Category:Survival video games (article titles))"
+  },
+  {
+   "name": "Dead by Daylight Mobile",
+   "aliases": [
+    "Dead by Daylight"
+   ],
+   "judge": "race",
+   "evidence": "Dead by Daylight (Wikipedia Category:Survival video games (article titles))"
+  },
+  {
+   "name": "Don't Starve",
+   "aliases": [
+    "Don't Starve: Pocket Edition"
+   ],
+   "judge": "leak",
+   "evidence": "Don't Starve (Wikipedia Category:Survival video games (article titles))"
+  },
+  {
+   "name": "Eggy Party",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Eggy Party (Wikipedia Category:Survival video games (article titles))"
+  },
+  {
+   "name": "Endling: Extinction is Forever",
+   "aliases": [
+    "Endling"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Endling: Extinction is Forever (Wikipedia Category:Survival video games (article titles))"
+  },
+  {
+   "name": "Fall Guys",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Fall Guys (Wikipedia Category:Survival video games (article titles))"
+  },
+  {
+   "name": "FAU-G",
+   "aliases": [
+    "Fearless and United Guards"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Fearless and United Guards (Wikipedia Category:Survival video games (article titles))"
+  },
+  {
+   "name": "Final Fantasy VII: The First Soldier",
+   "aliases": [
+    "The First Soldier"
+   ],
+   "judge": "race",
+   "evidence": "Final Fantasy VII: The First Soldier (Wikipedia Category:Survival video games (article titles))"
+  },
+  {
+   "name": "Five Nights at Freddy's",
+   "aliases": [
+    "FNaF"
+   ],
+   "judge": "npe",
+   "evidence": "Five Nights at Freddy's (video game) (Wikipedia Category:Survival video games (article titles))"
+  },
+  {
+   "name": "Five Nights at Freddy's 2",
+   "aliases": [
+    "FNaF 2"
+   ],
+   "judge": "leak",
+   "evidence": "Five Nights at Freddy's 2 (Wikipedia Category:Survival video games (article titles))"
+  },
+  {
+   "name": "Five Nights at Freddy's 3",
+   "aliases": [
+    "FNaF 3"
+   ],
+   "judge": "race",
+   "evidence": "Five Nights at Freddy's 3 (Wikipedia Category:Survival video games (article titles))"
+  },
+  {
+   "name": "Five Nights at Freddy's 4",
+   "aliases": [
+    "FNaF 4"
+   ],
+   "judge": "race",
+   "evidence": "Five Nights at Freddy's 4 (Wikipedia Category:Survival video games (article titles))"
+  },
+  {
+   "name": "Five Nights at Freddy's: Help Wanted",
+   "aliases": [
+    "FNaF Help Wanted"
+   ],
+   "judge": "race",
+   "evidence": "Five Nights at Freddy's: Help Wanted (Wikipedia Category:Survival video games (article titles))"
+  },
+  {
+   "name": "Five Nights at Freddy's: Sister Location",
+   "aliases": [
+    "Sister Location"
+   ],
+   "judge": "race",
+   "evidence": "Five Nights at Freddy's: Sister Location (Wikipedia Category:Survival video games (article titles))"
+  },
+  {
+   "name": "Fortnite",
+   "aliases": [
+    "Fortnite Battle Royale"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Astronomical (Fortnite event) (Wikipedia Category:Survival video games (article titles))"
+  },
+  {
+   "name": "Free Fire",
+   "aliases": [
+    "Garena Free Fire"
+   ],
+   "judge": "npe",
+   "evidence": "Free Fire (video game) (Wikipedia Category:Survival video games (article titles))"
+  },
+  {
+   "name": "Friday the 13th: Killer Puzzle",
+   "aliases": [
+    "Killer Puzzle"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Friday the 13th: Killer Puzzle (Wikipedia Category:Survival video games (article titles))"
+  },
+  {
+   "name": "Frostpunk: Beyond the Ice",
+   "aliases": [
+    "Frostpunk",
+    "Frostpunk Mobile"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Frostpunk (Wikipedia Category:Survival video games (article titles))"
+  },
+  {
+   "name": "Hole.io",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Hole.io (Wikipedia Category:Survival video games (article titles))"
+  },
+  {
+   "name": "Identity V",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Identity V (Wikipedia Category:Survival video games (article titles))"
+  },
+  {
+   "name": "Indus Battle Royale",
+   "aliases": [
+    "Indus"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Indus Battle Royale (Wikipedia Category:Survival video games (article titles))"
+  },
+  {
+   "name": "Into the Dead",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Into the Dead (Wikipedia Category:Survival video games (article titles))"
+  },
+  {
+   "name": "King of Crabs",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "King of Crabs (Wikipedia Category:Survival video games (article titles))"
+  },
+  {
+   "name": "LifeAfter",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "LifeAfter (Wikipedia Category:Survival video games (article titles))"
+  },
+  {
+   "name": "Metal Gear",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Metal Gear Solid V: The Phantom Pain (Wikipedia Category:Video games with customizable avatars (article titles))"
+  },
+  {
+   "name": "Metal Gear Solid Mobile",
+   "aliases": [
+    "Metal Gear Solid"
+   ],
+   "judge": "race",
+   "evidence": "Metal Gear Solid V: The Phantom Pain (Wikipedia Category:Video games with customizable avatars (article titles))"
+  },
+  {
+   "name": "Minecraft Earth",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Minecraft Earth (Wikipedia Category:Survival video games (article titles))"
+  },
+  {
+   "name": "Minecraft: Story Mode",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Minecraft: Story Mode (Wikipedia Category:Survival video games (article titles))"
+  },
+  {
+   "name": "Minigore",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Minigore (Wikipedia Category:Survival video games (article titles))"
+  },
+  {
+   "name": "Modern Combat 5: Blackout",
+   "aliases": [
+    "Modern Combat 5"
+   ],
+   "judge": "race",
+   "evidence": "Modern Combat 5: Blackout (Wikipedia Category:Survival video games (article titles))"
+  },
+  {
+   "name": "NEO Scavenger",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "NEO Scavenger (Wikipedia Category:Survival video games (article titles))"
+  },
+  {
+   "name": "Naraka: Bladepoint Mobile",
+   "aliases": [
+    "Naraka: Bladepoint",
+    "Naraka"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Naraka: Bladepoint (Wikipedia Category:Survival video games (article titles))"
+  },
+  {
+   "name": "New State Mobile",
+   "aliases": [
+    "PUBG: New State"
+   ],
+   "judge": "race",
+   "evidence": "New State Mobile (Wikipedia Category:Survival video games (article titles))"
+  },
+  {
+   "name": "Once Human",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Once Human (video game) (Wikipedia Category:Survival video games (article titles))"
+  },
+  {
+   "name": "One Hour One Life",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "One Hour One Life (Wikipedia Category:Survival video games (article titles))"
+  },
+  {
+   "name": "Organ Trail",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Organ Trail (Wikipedia Category:Survival video games (article titles))"
+  },
+  {
+   "name": "Out There",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Out There (video game) (Wikipedia Category:Survival video games (article titles))"
+  },
+  {
+   "name": "PUBG Mobile",
+   "aliases": [
+    "PUBG",
+    "PUBG: Battlegrounds",
+    "PlayerUnknown's Battlegrounds"
+   ],
+   "judge": "off-by-one",
+   "evidence": "PUBG (franchise) (Wikipedia Category:Survival video games (article titles))"
+  },
+  {
+   "name": "Pixel Gun 3D",
+   "aliases": [
+    "Pixel Gun"
+   ],
+   "judge": "race",
+   "evidence": "Pixel Gun 3D (Wikipedia Category:Survival video games (article titles))"
+  },
+  {
+   "name": "Radiation Island",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Radiation Island (Wikipedia Category:Survival video games (article titles))"
+  },
+  {
+   "name": "Resident Evil 2",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Resident Evil 2 (Wikipedia Category:Survival video games (article titles))"
+  },
+  {
+   "name": "Resident Evil 4",
+   "aliases": [
+    "RE4"
+   ],
+   "judge": "leak",
+   "evidence": "Resident Evil 4 (Wikipedia Category:Survival video games (article titles))"
+  },
+  {
+   "name": "Return to Mysterious Island",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Return to Mysterious Island (Wikipedia Category:Survival video games (article titles))"
+  },
+  {
+   "name": "Rules of Survival",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Rules of Survival (Wikipedia Category:Survival video games (article titles))"
+  },
+  {
+   "name": "ScarFall",
+   "aliases": [
+    "ScarFall - The Royale Combat"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ScarFall - The Royale Combat (Wikipedia Category:Survival video games (article titles))"
+  },
+  {
+   "name": "Sheltered",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Sheltered (video game) (Wikipedia Category:Survival video games (article titles))"
+  },
+  {
+   "name": "Snaky Cat",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Snaky Cat (Wikipedia Category:Survival video games (article titles))"
+  },
+  {
+   "name": "Sonic Rumble Party",
+   "aliases": [
+    "Sonic Rumble"
+   ],
+   "judge": "race",
+   "evidence": "Sonic Rumble Party (Wikipedia Category:Survival video games (article titles))"
+  },
+  {
+   "name": "Subnautica",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Subnautica (Wikipedia Category:Survival video games (article titles))"
+  },
+  {
+   "name": "Subnautica: Below Zero",
+   "aliases": [
+    "Below Zero"
+   ],
+   "judge": "race",
+   "evidence": "Subnautica: Below Zero (Wikipedia Category:Survival video games (article titles))"
+  },
+  {
+   "name": "Surviv.io",
+   "aliases": [
+    "Surviv"
+   ],
+   "judge": "race",
+   "evidence": "Surviv.io (Wikipedia Category:Survival video games (article titles))"
+  },
+  {
+   "name": "Survival Island 3",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Survival Island 3 (Wikipedia Category:Survival video games (article titles))"
+  },
+  {
+   "name": "Survivalcraft",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Survivalcraft (Wikipedia Category:Survival video games (article titles))"
+  },
+  {
+   "name": "Terraria",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Terraria (Wikipedia Category:Survival video games (article titles))"
+  },
+  {
+   "name": "The Blockheads",
+   "aliases": [
+    "Blockheads"
+   ],
+   "judge": "race",
+   "evidence": "The Blockheads (video game) (Wikipedia Category:Survival video games (article titles))"
+  },
+  {
+   "name": "The Oregon Trail",
+   "aliases": [
+    "Oregon Trail"
+   ],
+   "judge": "leak",
+   "evidence": "Oregon Trail II (Wikipedia Category:Survival video games (article titles))"
+  },
+  {
+   "name": "The Sims 2: Castaway",
+   "aliases": [
+    "Sims 2 Castaway"
+   ],
+   "judge": "heisenbug",
+   "evidence": "The Sims 2: Castaway (Wikipedia Category:Survival video games (article titles))"
+  },
+  {
+   "name": "The Survivalists",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "The Survivalists (Wikipedia Category:Survival video games (article titles))"
+  },
+  {
+   "name": "This War of Mine",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "This War of Mine (Wikipedia Category:Survival video games (article titles))"
+  },
+  {
+   "name": "Tomb Raider",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Rise of the Tomb Raider (Wikipedia Category:Survival video games (article titles))"
+  },
+  {
+   "name": "Trap Adventure 2",
+   "aliases": [
+    "Trap Adventure"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Trap Adventure 2 (Wikipedia Category:Survival video games (article titles))"
+  },
+  {
+   "name": "Undawn",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Undawn (Wikipedia Category:Survival video games (article titles))"
+  },
+  {
+   "name": "White Day: A Labyrinth Named School",
+   "aliases": [
+    "White Day"
+   ],
+   "judge": "heisenbug",
+   "evidence": "White Day: A Labyrinth Named School (Wikipedia Category:Survival video games (article titles))"
+  },
+  {
+   "name": "Zombie Highway",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Zombie Highway (Wikipedia Category:Survival video games (article titles))"
+  },
+  {
+   "name": "ZombsRoyale.io",
+   "aliases": [
+    "ZombsRoyale"
+   ],
+   "judge": "race",
+   "evidence": "ZombsRoyale.io (Wikipedia Category:Survival video games (article titles))"
+  },
+  {
+   "name": "BTS World",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "BTS World (Wikipedia Category:Golden Joystick Award winners (article titles))"
+  },
+  {
+   "name": "Balatro",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Balatro (Wikipedia Category:Golden Joystick Award winners (article titles))"
+  },
+  {
+   "name": "Call of Duty 4: Modern Warfare",
+   "aliases": [
+    "Call of Duty 4",
+    "COD4"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Call of Duty 4: Modern Warfare (Wikipedia Category:Golden Joystick Award winners (article titles))"
+  },
+  {
+   "name": "Cannon Fodder",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Cannon Fodder (video game) (Wikipedia Category:Golden Joystick Award winners (article titles))"
+  },
+  {
+   "name": "Death Stranding",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Death Stranding (Wikipedia Category:Golden Joystick Award winners (article titles))"
+  },
+  {
+   "name": "Genshin Impact",
+   "aliases": [
+    "Genshin"
+   ],
+   "judge": "npe",
+   "evidence": "Genshin Impact (Wikipedia Category:Golden Joystick Award winners (article titles))"
+  },
+  {
+   "name": "Golden Axe",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Golden Axe (Wikipedia Category:Golden Joystick Award winners (article titles))"
+  },
+  {
+   "name": "Grand Theft Auto III",
+   "aliases": [
+    "GTA III",
+    "GTA 3"
+   ],
+   "judge": "leak",
+   "evidence": "Grand Theft Auto III (Wikipedia Category:Golden Joystick Award winners (article titles))"
+  },
+  {
+   "name": "Grand Theft Auto: San Andreas",
+   "aliases": [
+    "GTA San Andreas"
+   ],
+   "judge": "leak",
+   "evidence": "Grand Theft Auto: San Andreas (Wikipedia Category:Golden Joystick Award winners (article titles))"
+  },
+  {
+   "name": "Grand Theft Auto: Vice City",
+   "aliases": [
+    "GTA Vice City",
+    "Vice City"
+   ],
+   "judge": "leak",
+   "evidence": "Grand Theft Auto: Vice City (Wikipedia Category:Golden Joystick Award winners (article titles))"
+  },
+  {
+   "name": "Hades",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Hades (video game) (Wikipedia Category:Golden Joystick Award winners (article titles))"
+  },
+  {
+   "name": "Hitman: World of Assassination",
+   "aliases": [
+    "Hitman 3"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Hitman 3 (Wikipedia Category:Golden Joystick Award winners (article titles))"
+  },
+  {
+   "name": "Lego Builder's Journey",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Lego Builder's Journey (Wikipedia Category:Golden Joystick Award winners (article titles))"
+  },
+  {
+   "name": "Life Is Strange",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Life Is Strange (video game) (Wikipedia Category:Golden Joystick Award winners (article titles))"
+  },
+  {
+   "name": "Mega Man",
+   "aliases": [
+    "Megaman"
+   ],
+   "judge": "race",
+   "evidence": "Mega Man (1987 video game) (Wikipedia Category:Golden Joystick Award winners (article titles))"
+  },
+  {
+   "name": "Out Run",
+   "aliases": [
+    "OutRun"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Out Run (Wikipedia Category:Golden Joystick Award winners (article titles))"
+  },
+  {
+   "name": "Pokémon Go",
+   "aliases": [
+    "Pokemon Go"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Pokémon Go (Wikipedia Category:Golden Joystick Award winners (article titles))"
+  },
+  {
+   "name": "Pro Evolution Soccer",
+   "aliases": [
+    "PES",
+    "PES 2018 Mobile",
+    "eFootball"
+   ],
+   "judge": "leak",
+   "evidence": "Pro Evolution Soccer (video game) (Wikipedia Category:Golden Joystick Award winners (article titles))"
+  },
+  {
+   "name": "Quake",
+   "aliases": [
+    "Quake Mobile"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Quake (video game) (Wikipedia Category:Golden Joystick Award winners (article titles))"
+  },
+  {
+   "name": "Rainbow Islands",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Rainbow Islands (Wikipedia Category:Golden Joystick Award winners (article titles))"
+  },
+  {
+   "name": "Resident Evil Village",
+   "aliases": [
+    "RE Village"
+   ],
+   "judge": "race",
+   "evidence": "Resident Evil Village (Wikipedia Category:Golden Joystick Award winners (article titles))"
+  },
+  {
+   "name": "Return to Monkey Island",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Return to Monkey Island (Wikipedia Category:Golden Joystick Award winners (article titles))"
+  },
+  {
+   "name": "Sensible Soccer",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Sensible Soccer (Wikipedia Category:Golden Joystick Award winners (article titles))"
+  },
+  {
+   "name": "Sonic the Hedgehog",
+   "aliases": [
+    "Sonic 1"
+   ],
+   "judge": "leak",
+   "evidence": "Sonic the Hedgehog (1991 video game) (Wikipedia Category:Golden Joystick Award winners (article titles))"
+  },
+  {
+   "name": "Sonic the Hedgehog 2",
+   "aliases": [
+    "Sonic 2"
+   ],
+   "judge": "race",
+   "evidence": "Sonic the Hedgehog 2 (Wikipedia Category:Golden Joystick Award winners (article titles))"
+  },
+  {
+   "name": "Star Wars: Knights of the Old Republic",
+   "aliases": [
+    "KOTOR",
+    "Knights of the Old Republic"
+   ],
+   "judge": "race",
+   "evidence": "Star Wars: Knights of the Old Republic (video game) (Wikipedia Category:Golden Joystick Award winners (article titles))"
+  },
+  {
+   "name": "Street Fighter II",
+   "aliases": [
+    "Street Fighter 2"
+   ],
+   "judge": "race",
+   "evidence": "Street Fighter II (Wikipedia Category:Golden Joystick Award winners (article titles))"
+  },
+  {
+   "name": "The Lord of the Rings: The Two Towers",
+   "aliases": [
+    "The Two Towers"
+   ],
+   "judge": "heisenbug",
+   "evidence": "The Lord of the Rings: The Two Towers (video game) (Wikipedia Category:Golden Joystick Award winners (article titles))"
+  },
+  {
+   "name": "The Secret of Monkey Island",
+   "aliases": [
+    "Monkey Island"
+   ],
+   "judge": "race",
+   "evidence": "Return to Monkey Island (Wikipedia Category:Golden Joystick Award winners (article titles))"
+  },
+  {
+   "name": "Valorant Mobile",
+   "aliases": [
+    "Valorant"
+   ],
+   "judge": "race",
+   "evidence": "Valorant (Wikipedia Category:Golden Joystick Award winners (article titles))"
+  },
+  {
+   "name": "Vampire Survivors",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Vampire Survivors (Wikipedia Category:Golden Joystick Award winners (article titles))"
+  },
+  {
+   "name": "Subway Surfers",
+   "aliases": [
+    "Subway Surfer"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Subway Surfers (Wikipedia page: List of most-downloaded Google Play applications (list entries))"
+  },
+  {
+   "name": "Candy Crush Saga",
+   "aliases": [
+    "Candy Crush"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Candy Crush Saga (Wikipedia page: List of most-downloaded Google Play applications (list entries))"
+  },
+  {
+   "name": "My Talking Tom",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "My Talking Tom (Wikipedia page: List of most-downloaded Google Play applications (list entries))"
+  },
+  {
+   "name": "Hill Climb Racing",
+   "aliases": [
+    "Hill Climb"
+   ],
+   "judge": "leak",
+   "evidence": "Hill Climb Racing (Wikipedia page: List of most-downloaded Google Play applications (list entries))"
+  },
+  {
+   "name": "Ludo King",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Ludo King (Wikipedia page: List of most-downloaded Google Play applications (list entries))"
+  },
+  {
+   "name": "Roblox",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Roblox (Wikipedia page: List of most-downloaded Google Play applications (list entries))"
+  },
+  {
+   "name": "Pou",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Pou (Wikipedia page: List of most-downloaded Google Play applications (list entries))"
+  },
+  {
+   "name": "Temple Run 2",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Temple Run 2 (Wikipedia page: List of most-downloaded Google Play applications (list entries))"
+  },
+  {
+   "name": "Clash of Clans",
+   "aliases": [
+    "CoC"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Clash of Clans (Wikipedia page: List of most-downloaded Google Play applications (list entries))"
+  },
+  {
+   "name": "8 Ball Pool",
+   "aliases": [
+    "8-Ball Pool"
+   ],
+   "judge": "leak",
+   "evidence": "8 Ball Pool (Wikipedia page: List of most-downloaded Google Play applications (list entries))"
+  },
+  {
+   "name": "My Talking Angela",
+   "aliases": [
+    "Talking Angela"
+   ],
+   "judge": "leak",
+   "evidence": "My Talking Angela (Wikipedia page: List of most-downloaded Google Play applications (list entries))"
+  },
+  {
+   "name": "Temple Run",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Temple Run 2 (Wikipedia page: List of most-downloaded Google Play applications (list entries))"
+  },
+  {
+   "name": "Zombie Tsunami",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Zombie Tsunami (Wikipedia page: List of most-downloaded Google Play applications (list entries))"
+  },
+  {
+   "name": "Sniper 3D",
+   "aliases": [
+    "Sniper 3D Assassin"
+   ],
+   "judge": "race",
+   "evidence": "Sniper 3D (Wikipedia page: List of most-downloaded Google Play applications (list entries))"
+  },
+  {
+   "name": "Fruit Ninja",
+   "aliases": [
+    "Fruit Ninja Classic"
+   ],
+   "judge": "npe",
+   "evidence": "Fruit Ninja (Wikipedia page: List of most-downloaded Google Play applications (list entries))"
+  },
+  {
+   "name": "Slither.io",
+   "aliases": [
+    "Slitherio"
+   ],
+   "judge": "npe",
+   "evidence": "Slither.io (Wikipedia page: List of most-downloaded Google Play applications (list entries))"
+  },
+  {
+   "name": "Worms Zone.io",
+   "aliases": [
+    "Worms Zone"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Worms Zone.io (Wikipedia page: List of most-downloaded Google Play applications (list entries))"
+  },
+  {
+   "name": "My Talking Tom 2",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "My Talking Tom 2 (Wikipedia page: List of most-downloaded Google Play applications (list entries))"
+  },
+  {
+   "name": "Minion Rush",
+   "aliases": [
+    "Despicable Me: Minion Rush"
+   ],
+   "judge": "race",
+   "evidence": "Minion Rush: Running Game (Wikipedia page: List of most-downloaded Google Play applications (list entries))"
+  },
+  {
+   "name": "Mobile Legends: Bang Bang",
+   "aliases": [
+    "Mobile Legends",
+    "MLBB"
+   ],
+   "judge": "leak",
+   "evidence": "Mobile Legends: Bang Bang (Wikipedia page: List of most-downloaded Google Play applications (list entries))"
+  },
+  {
+   "name": "Magic Tiles 3",
+   "aliases": [
+    "Magic Tiles"
+   ],
+   "judge": "race",
+   "evidence": "Magic Tiles 3 (Wikipedia page: List of most-downloaded Google Play applications (list entries))"
+  },
+  {
+   "name": "Talking Tom Cat",
+   "aliases": [
+    "Talking Tom"
+   ],
+   "judge": "leak",
+   "evidence": "My Talking Tom (Wikipedia page: List of most-downloaded Google Play applications (list entries))"
+  },
+  {
+   "name": "Talking Tom Gold Run",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Talking Tom Gold Run (Wikipedia page: List of most-downloaded Google Play applications (list entries))"
+  },
+  {
+   "name": "Dr. Driving",
+   "aliases": [
+    "Dr Driving"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Dr. Driving (Wikipedia page: List of most-downloaded Google Play applications (list entries))"
+  },
+  {
+   "name": "Tiles Hop: EDM Rush",
+   "aliases": [
+    "Tiles Hop"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Tiles Hop: EDM Rush (Wikipedia page: List of most-downloaded Google Play applications (list entries))"
+  },
+  {
+   "name": "Traffic Rider",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Traffic Rider (Wikipedia page: List of most-downloaded Google Play applications (list entries))"
+  },
+  {
+   "name": "Candy Crush Soda Saga",
+   "aliases": [
+    "Candy Crush Soda"
+   ],
+   "judge": "leak",
+   "evidence": "Candy Crush Soda Saga (Wikipedia page: List of most-downloaded Google Play applications (list entries))"
+  },
+  {
+   "name": "My Talking Tom Friends",
+   "aliases": [
+    "Talking Tom Friends"
+   ],
+   "judge": "heisenbug",
+   "evidence": "My Talking Tom Friends (Wikipedia page: List of most-downloaded Google Play applications (list entries))"
+  },
+  {
+   "name": "Brawl Stars",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Brawl Stars (Wikipedia page: List of most-downloaded Google Play applications (list entries))"
+  },
+  {
+   "name": "Geometry Dash",
+   "aliases": [
+    "Geometry Dash Lite"
+   ],
+   "judge": "npe",
+   "evidence": "Geometry Dash Lite (Wikipedia page: List of most-downloaded Google Play applications (list entries))"
+  },
+  {
+   "name": "Hitman Sniper",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Hitman Sniper (Wikipedia page: List of most-downloaded Google Play applications (list entries))"
+  },
+  {
+   "name": "Stickman Legends",
+   "aliases": [
+    "Stickman Legends Offline Games"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Stickman Legends Offline Games (Wikipedia page: List of most-downloaded Google Play applications (list entries))"
+  },
+  {
+   "name": "Shadow of Death: Dark Knight",
+   "aliases": [
+    "Shadow of Death"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Shadow of Death: Dark Knight (Wikipedia page: List of most-downloaded Google Play applications (list entries))"
+  },
+  {
+   "name": "Evertale",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Evertale (Wikipedia page: List of most-downloaded Google Play applications (list entries))"
+  },
+  {
+   "name": "Shadow Knight: Ninja Fighting",
+   "aliases": [
+    "Shadow Knight"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Shadow Knight: Ninja Fighting (Wikipedia page: List of most-downloaded Google Play applications (list entries))"
+  },
+  {
+   "name": "Live or Die: Survival",
+   "aliases": [
+    "Live or Die: Survival Pro"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Live or Die: Survival Pro (Wikipedia page: List of most-downloaded Google Play applications (list entries))"
+  },
+  {
+   "name": "True Skate",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "True Skate (Wikipedia page: List of most-downloaded Google Play applications (list entries))"
+  },
+  {
+   "name": "League of Stickman",
+   "aliases": [
+    "League of Stickman 2020"
+   ],
+   "judge": "heisenbug",
+   "evidence": "League of Stickman 2020 - Ninja (Wikipedia page: List of most-downloaded Google Play applications (list entries))"
+  },
+  {
+   "name": "Monument Valley",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Monument Valley (Wikipedia page: List of most-downloaded Google Play applications (list entries))"
+  },
+  {
+   "name": "RFS - Real Flight Simulator",
+   "aliases": [
+    "Real Flight Simulator",
+    "RFS"
+   ],
+   "judge": "heisenbug",
+   "evidence": "RFS - Real Flight Simulator (Wikipedia page: List of most-downloaded Google Play applications (list entries))"
+  },
+  {
+   "name": "Bloons TD 6",
+   "aliases": [
+    "BTD6",
+    "Bloons Tower Defense 6"
+   ],
+   "judge": "leak",
+   "evidence": "Bloons TD 6 (Wikipedia page: List of most-downloaded Google Play applications (list entries))"
+  },
+  {
+   "name": "Empire Warrior: Tower Defense",
+   "aliases": [
+    "Empire Warrior"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Empire Warrior: Tower Defense (Wikipedia page: List of most-downloaded Google Play applications (list entries))"
+  },
+  {
+   "name": "Zombie Age 3",
+   "aliases": [
+    "Zombie Age 3 Premium: Survival"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Zombie Age 3 Premium: Survival (Wikipedia page: List of most-downloaded Google Play applications (list entries))"
+  },
+  {
+   "name": "Mini World",
+   "aliases": [
+    "Mini World: Block Art"
+   ],
+   "judge": "race",
+   "evidence": "Mini World (Wikipedia page: List of most-played mobile games by player count (list entries))"
+  },
+  {
+   "name": "Dragon Ball Z: Dokkan Battle",
+   "aliases": [
+    "Dokkan Battle",
+    "Dokkan"
+   ],
+   "judge": "race",
+   "evidence": "Dragon Ball Z: Dokkan Battle (Wikipedia page: List of most-played mobile games by player count (list entries))"
+  },
+  {
+   "name": "Sonic Dash",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Sonic Dash (Wikipedia page: List of most-played mobile games by player count (list entries))"
+  },
+  {
+   "name": "Helix Jump",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Helix Jump (Wikipedia page: List of most-played mobile games by player count (list entries))"
+  },
+  {
+   "name": "Gardenscapes",
+   "aliases": [
+    "Gardenscapes: New Acres"
+   ],
+   "judge": "leak",
+   "evidence": "Gardenscapes: New Acres (Wikipedia page: List of most-played mobile games by player count (list entries))"
+  },
+  {
+   "name": "Homescapes",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Homescapes (Wikipedia page: List of most-played mobile games by player count (list entries))"
+  },
+  {
+   "name": "Super Mario Run",
+   "aliases": [
+    "Mario Run"
+   ],
+   "judge": "leak",
+   "evidence": "Super Mario Run (Wikipedia page: List of most-played mobile games by player count (list entries))"
+  },
+  {
+   "name": "Township",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Township (Wikipedia page: List of most-played mobile games by player count (list entries))"
+  },
+  {
+   "name": "Knives Out",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Knives Out (Wikipedia page: List of most-played mobile games by player count (list entries))"
+  },
+  {
+   "name": "Angry Birds 2",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Angry Birds 2 (Wikipedia page: List of most-played mobile games by player count (list entries))"
+  },
+  {
+   "name": "Honor of Kings",
+   "aliases": [
+    "Arena of Valor",
+    "King of Glory"
+   ],
+   "judge": "leak",
+   "evidence": "Honor of Kings / Arena of Valor (Wikipedia page: List of most-played mobile games by player count (list entries))"
+  },
+  {
+   "name": "QQ Speed Mobile",
+   "aliases": [
+    "Speed Drifters",
+    "Garena Speed Drifters",
+    "QQ Speed"
+   ],
+   "judge": "heisenbug",
+   "evidence": "QQ Speed Mobile / Speed Drifters (Wikipedia page: List of most-played mobile games by player count (list entries))"
+  },
+  {
+   "name": "Rise Up",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Rise Up (Wikipedia page: List of most-played mobile games by player count (list entries))"
+  },
+  {
+   "name": "War Robots",
+   "aliases": [
+    "Walking War Robots"
+   ],
+   "judge": "race",
+   "evidence": "War Robots (Wikipedia page: List of most-played mobile games by player count (list entries))"
+  },
+  {
+   "name": "Mario Kart Tour",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Mario Kart Tour (Wikipedia page: List of most-played mobile games by player count (list entries))"
+  },
+  {
+   "name": "Ice Age Village",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ice Age Village (Wikipedia page: List of most-played mobile games by player count (list entries))"
+  },
+  {
+   "name": "EA Sports FC Mobile",
+   "aliases": [
+    "FIFA Mobile",
+    "EA FC Mobile",
+    "FC Mobile"
+   ],
+   "judge": "leak",
+   "evidence": "FIFA Mobile (now EA FC) (Wikipedia page: List of most-played mobile games by player count (list entries))"
+  },
+  {
+   "name": "Tiao Yi Tiao",
+   "aliases": [
+    "Jump Jump"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Tiao Yi Tiao (Wikipedia page: List of most-played mobile games by player count (list entries))"
+  },
+  {
+   "name": "Drag Racing",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Drag Racing (Wikipedia page: List of most-played mobile games by player count (list entries))"
+  },
+  {
+   "name": "Junior Three Kingdoms",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Junior Three Kingdoms (Wikipedia page: List of most-played mobile games by player count (list entries))"
+  },
+  {
+   "name": "One Piece Treasure Cruise",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "One Piece Treasure Cruise (Wikipedia page: List of most-played mobile games by player count (list entries))"
+  },
+  {
+   "name": "White Cat Project",
+   "aliases": [
+    "Shironeko Project"
+   ],
+   "judge": "heisenbug",
+   "evidence": "White Cat Project (Wikipedia page: List of most-played mobile games by player count (list entries))"
+  },
+  {
+   "name": "Love Nikki-Dress Up Queen",
+   "aliases": [
+    "Love Nikki"
+   ],
+   "judge": "race",
+   "evidence": "Love Nikki-Dress UP Queen (Wikipedia page: List of most-played mobile games by player count (list entries))"
+  },
+  {
+   "name": "Mr Love: Queen's Choice",
+   "aliases": [
+    "Love and Producer"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Mr Love: Queen's Choice (Wikipedia page: List of most-played mobile games by player count (list entries))"
+  },
+  {
+   "name": "The Battle Cats",
+   "aliases": [
+    "Battle Cats"
+   ],
+   "judge": "race",
+   "evidence": "The Battle Cats (Wikipedia page: List of most-played mobile games by player count (list entries))"
+  },
+  {
+   "name": "Disney Tsum Tsum",
+   "aliases": [
+    "Tsum Tsum",
+    "LINE: Disney Tsum Tsum"
+   ],
+   "judge": "race",
+   "evidence": "Disney Tsum Tsum (Wikipedia page: List of most-played mobile games by player count (list entries))"
+  },
+  {
+   "name": "Puzzle & Dragons",
+   "aliases": [
+    "Puzzle and Dragons",
+    "PAD"
+   ],
+   "judge": "race",
+   "evidence": "Puzzle & Dragons (Wikipedia page: List of most-played mobile games by player count (list entries))"
+  },
+  {
+   "name": "The Simpsons: Tapped Out",
+   "aliases": [
+    "Tapped Out"
+   ],
+   "judge": "race",
+   "evidence": "The Simpsons: Tapped Out (Wikipedia page: List of most-played mobile games by player count (list entries))"
+  },
+  {
+   "name": "Marvel: Avengers Alliance",
+   "aliases": [
+    "Avengers Alliance"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Marvel: Avengers Alliance (Wikipedia page: List of most-played mobile games by player count (list entries))"
+  },
+  {
+   "name": "Angry Birds Friends",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Angry Birds Friends (Wikipedia page: List of most-played mobile games by player count (list entries))"
+  },
+  {
+   "name": "Seven Knights",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Seven Knights (Wikipedia page: List of most-played mobile games by player count (list entries))"
+  },
+  {
+   "name": "Fate/Grand Order",
+   "aliases": [
+    "FGO",
+    "Fate Grand Order"
+   ],
+   "judge": "leak",
+   "evidence": "Fate/Grand Order (Wikipedia page: List of most-played mobile games by player count (list entries))"
+  },
+  {
+   "name": "Gods of Boom",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Gods of Boom (Wikipedia page: List of most-played mobile games by player count (list entries))"
+  },
+  {
+   "name": "Final Fantasy XV: A New Empire",
+   "aliases": [
+    "A New Empire"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Final Fantasy XV: A New Empire (Wikipedia page: List of most-played mobile games by player count (list entries))"
+  },
+  {
+   "name": "Clash Royale",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Clash Royale (Wikipedia page: List of most-played mobile games by player count (list entries))"
+  },
+  {
+   "name": "Flappy Bird",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Flappy Bird (Wikipedia page: List of most-played mobile games by player count (list entries))"
+  },
+  {
+   "name": "LINE Rangers",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "LINE Rangers (Wikipedia page: List of most-played mobile games by player count (list entries))"
+  }
+ ],
+ "womm_candidates": [
+  "Flappy Bird",
+  "Pou",
+  "Geometry Dash"
+ ],
+ "bitflip_candidates": [
+  "Tiao Yi Tiao",
+  "Metal Gear",
+  "The Elder Scrolls IV: Oblivion"
+ ]
+}

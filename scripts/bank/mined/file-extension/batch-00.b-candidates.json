@@ -1,0 +1,1460 @@
+{
+ "file-extension": [
+  {
+   "name": ".exe",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": ".exe (Wikipedia Category:Filename extensions (article titles))"
+  },
+  {
+   "name": ".dll",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Python module DLL (Wikipedia page: List of filename extensions (M–R) (list entries))"
+  },
+  {
+   "name": ".bat",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "AUTOEXEC.BAT (Wikipedia Category:Configuration files (article titles))"
+  },
+  {
+   "name": ".msi",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "unverified: no line names it; the filter cites Windows Installer Package (Wikipedia page: List of filename extensions (M–R) (list entries))"
+  },
+  {
+   "name": ".iso",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": ".py",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "unverified: no line names it; the filter cites Python script file (Wikipedia page: List of filename extensions (M–R) (list entries))"
+  },
+  {
+   "name": ".js",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "unverified: no line names it; the filter cites JavaScript file (Wikipedia page: List of filename extensions (F–L) (list entries))"
+  },
+  {
+   "name": ".java",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Java class file (Wikipedia page: List of filename extensions (A–E) (list entries))"
+  },
+  {
+   "name": ".c",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "CDemu (Wikipedia Category:Disk images (article titles))"
+  },
+  {
+   "name": ".cpp",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": ".ini",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "INI file (Wikipedia Category:Configuration files (article titles))"
+  },
+  {
+   "name": ".sys",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "CONFIG.SYS (Wikipedia Category:Configuration files (article titles))"
+  },
+  {
+   "name": ".sh",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Redo recipes; usually written in sh, but may be written in a different language with a shebang. (Wikipedia page: List of filename extensions (A–E) (list entries))"
+  },
+  {
+   "name": ".apk",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "unverified: no line names it; the filter cites Android application package (Wikipedia page: List of filename extensions (A–E) (list entries))"
+  },
+  {
+   "name": ".dmg",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "unverified: no line names it; the filter cites Apple Disk Image (Wikipedia Category:Disk images (article titles))"
+  },
+  {
+   "name": ".com",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "COM file (Wikipedia Category:Filename extensions (article titles))"
+  },
+  {
+   "name": ".json",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "JSON-like binary serialization (Wikipedia page: List of filename extensions (A–E) (list entries))"
+  },
+  {
+   "name": ".xml",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "MIME type: chemical/x-cdxmlXML version of the ChemDraw Exchange format, CDX. (Wikipedia page: List of filename extensions (A–E) (list entries))"
+  },
+  {
+   "name": ".h",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "H (Wikipedia page: List of filename extensions (F–L) (list entries))"
+  },
+  {
+   "name": ".php",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "PHP (Wikipedia Category:Filename extensions (article titles))"
+  },
+  {
+   "name": ".cs",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "unverified: no line names it; the filter cites C# language source (Wikipedia page: List of filename extensions (A–E) (list entries))"
+  },
+  {
+   "name": ".jar",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Pack200 Packed Jar File (Wikipedia page: List of filename extensions (M–R) (list entries))"
+  },
+  {
+   "name": ".so",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "unverified: no line names it; the filter cites shared object, dynamically linked library (Wikipedia page: List of filename extensions (S–Z) (list entries))"
+  },
+  {
+   "name": ".deb",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Deb (file format) (Wikipedia Category:Filename extensions (article titles))"
+  },
+  {
+   "name": ".rpm",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "RPM software package (Wikipedia page: List of filename extensions (M–R) (list entries))"
+  },
+  {
+   "name": ".cfg",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "unverified: no line names it; the filter cites Plain-text configuration file used to store settings, presets, and commands. (Wikipedia page: List of filename extensions (A–E) (list entries))"
+  },
+  {
+   "name": ".conf",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Resolv.conf (Wikipedia Category:Configuration files (article titles))"
+  },
+  {
+   "name": ".lnk",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "unverified: no line names it; the filter cites Shortcut (computing) (Wikipedia Category:Executable file formats (article titles))"
+  },
+  {
+   "name": ".cmd",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "CMD file (CP/M) (Wikipedia Category:Executable file formats (article titles))"
+  },
+  {
+   "name": ".ps1",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "unverified: no line names it; the filter cites Windows Powershell script (Wikipedia page: List of filename extensions (M–R) (list entries))"
+  },
+  {
+   "name": ".vbs",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "unverified: no line names it; the filter cites VBScript script file (Wikipedia page: List of filename extensions (S–Z) (list entries))"
+  },
+  {
+   "name": ".bin",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "unverified: no line names it; the filter cites binary file (Wikipedia page: List of filename extensions (A–E) (list entries))"
+  },
+  {
+   "name": ".img",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "IMG (Wikipedia page: List of filename extensions (F–L) (list entries))"
+  },
+  {
+   "name": ".dat",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Norton Utilities disc image data. It saves Boot sector, part of FAT and root directory in image.DAT on same drive. (Wikipedia page: List of filename extensions (A–E) (list entries))"
+  },
+  {
+   "name": ".tmp",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "unverified: no line names it; the filter cites Temporary file (Wikipedia page: List of filename extensions (S–Z) (list entries))"
+  },
+  {
+   "name": ".log",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": ".reg",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": ".bak",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Bak file (Wikipedia Category:Filename extensions (article titles))"
+  },
+  {
+   "name": ".class",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "ASP.NET class diagram file (Wikipedia page: List of filename extensions (A–E) (list entries))"
+  },
+  {
+   "name": ".o",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Mach-O (Wikipedia Category:Executable file formats (article titles))"
+  },
+  {
+   "name": ".obj",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "unverified: no line names it; the filter cites Compiled machine language code (Wikipedia page: List of filename extensions (M–R) (list entries))"
+  },
+  {
+   "name": ".yaml",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Data version control yaml pointer into blob storage (Wikipedia page: List of filename extensions (A–E) (list entries))"
+  },
+  {
+   "name": ".yml",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "YML markup file (Wikipedia page: List of filename extensions (S–Z) (list entries))"
+  },
+  {
+   "name": ".toml",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "TOML (Wikipedia Category:Configuration files (article titles))"
+  },
+  {
+   "name": ".ipa",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": ".ipa (Wikipedia Category:Filename extensions (article titles))"
+  },
+  {
+   "name": ".app",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": ".scr",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "unverified: no line names it; the filter cites Screen Protector file (Wikipedia page: List of filename extensions (S–Z) (list entries))"
+  },
+  {
+   "name": ".inf",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Autorun.inf (Wikipedia Category:Configuration files (article titles))"
+  },
+  {
+   "name": ".vhd",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "VHD (file format) (Wikipedia Category:Disk images (article titles))"
+  },
+  {
+   "name": ".rb",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "unverified: no line names it; the filter cites Ruby Script file (Wikipedia page: List of filename extensions (M–R) (list entries))"
+  },
+  {
+   "name": ".rs",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "unverified: no line names it; the filter cites Rust language source (Wikipedia page: List of filename extensions (M–R) (list entries))"
+  },
+  {
+   "name": ".go",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Go source code file (Wikipedia page: List of filename extensions (F–L) (list entries))"
+  },
+  {
+   "name": ".pl",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "PL/I source file (Wikipedia page: List of filename extensions (M–R) (list entries))"
+  },
+  {
+   "name": ".asm",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "unverified: no line names it; the filter cites Assembly language source (Wikipedia page: List of filename extensions (A–E) (list entries))"
+  },
+  {
+   "name": ".ts",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "See M2TS (Wikipedia page: List of filename extensions (M–R) (list entries))"
+  },
+  {
+   "name": ".sql",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "MySQL Database Metadata (Wikipedia page: List of filename extensions (F–L) (list entries))"
+  },
+  {
+   "name": ".swift",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Swift source code (Wikipedia page: List of filename extensions (S–Z) (list entries))"
+  },
+  {
+   "name": ".kt",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "unverified: no line names it; the filter cites Kotlin source code file (Wikipedia page: List of filename extensions (F–L) (list entries))"
+  },
+  {
+   "name": ".lua",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Lua script file (Wikipedia page: List of filename extensions (F–L) (list entries))"
+  },
+  {
+   "name": ".pkg",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": ".pkg (Wikipedia Category:Filename extensions (article titles))"
+  },
+  {
+   "name": ".pyc",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "unverified: no line names it; the filter cites Python bytecode file (Wikipedia page: List of filename extensions (M–R) (list entries))"
+  },
+  {
+   "name": ".dylib",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": ".ko",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "KO (Wikipedia page: List of filename extensions (F–L) (list entries))"
+  },
+  {
+   "name": ".a",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": ".lib",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": ".drv",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": ".vmdk",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "VMDK (Wikipedia Category:Filename extensions (article titles))"
+  },
+  {
+   "name": ".plist",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": ".elf",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "unverified: no line names it; the filter cites Executable and Linkable Format (Wikipedia Category:Executable file formats (article titles))"
+  },
+  {
+   "name": ".out",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "A.out (Wikipedia Category:Executable file formats (article titles))"
+  },
+  {
+   "name": ".wasm",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": ".msix",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": ".appimage",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": ".vhdx",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": ".swp",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": ".dmp",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "unverified: no line names it; the filter cites memory dump file (e.g. screen or memory) (Wikipedia page: List of filename extensions (A–E) (list entries))"
+  },
+  {
+   "name": ".cc",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": ".hpp",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "unverified: no line names it; the filter cites C++ header file (Wikipedia page: List of filename extensions (F–L) (list entries))"
+  },
+  {
+   "name": ".properties",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".properties (Wikipedia Category:Filename extensions (article titles))"
+  },
+  {
+   "name": ".vdi",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "unverified: no line names it; the filter cites Virtual Disk Image (Wikipedia page: List of filename extensions (S–Z) (list entries))"
+  },
+  {
+   "name": ".cpl",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites Control panel file (Wikipedia page: List of filename extensions (A–E) (list entries))"
+  },
+  {
+   "name": ".ocx",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites OLE custom control (Wikipedia page: List of filename extensions (M–R) (list entries))"
+  },
+  {
+   "name": ".qcow2",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": ".qcow",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Qcow (Wikipedia Category:Filename extensions (article titles))"
+  },
+  {
+   "name": ".efi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites Extensible Firmware Interface (Wikipedia page: List of filename extensions (A–E) (list entries))"
+  },
+  {
+   "name": ".mui",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": ".kext",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": ".pif",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites Program information file (Wikipedia Category:Executable file formats (article titles))"
+  },
+  {
+   "name": ".nlm",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites NetWare Loadable Module (Wikipedia Category:Executable file formats (article titles))"
+  },
+  {
+   "name": ".mex",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MEX file (Wikipedia Category:Filename extensions (article titles))"
+  },
+  {
+   "name": ".manifest",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Manifest file (Wikipedia Category:Filename extensions (article titles))"
+  },
+  {
+   "name": ".prc",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PRC (file format) (Wikipedia Category:Filename extensions (article titles))"
+  },
+  {
+   "name": ".ccd",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites CloneCD Control File (Wikipedia Category:Filename extensions (article titles))"
+  },
+  {
+   "name": ".adf",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites Amiga Disk File (Wikipedia Category:Disk images (article titles))"
+  },
+  {
+   "name": ".mds",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites Media Descriptor File (Wikipedia Category:Disk images (article titles))"
+  },
+  {
+   "name": ".sparseimage",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites Sparse image (Wikipedia Category:Disk images (article titles))"
+  },
+  {
+   "name": ".wim",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "unverified: no line names it; the filter cites Windows Imaging Format (Wikipedia Category:Disk images (article titles))"
+  },
+  {
+   "name": ".3dsx",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites Homebrew file for Nintendo 3DS (Wikipedia page: List of filename extensions (0–9) (list entries))"
+  },
+  {
+   "name": ".3gx",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites Luma3DS Plugin (Wikipedia page: List of filename extensions (0–9) (list entries))"
+  },
+  {
+   "name": ".4th",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites Forth language source code file (Wikipedia page: List of filename extensions (0–9) (list entries))"
+  },
+  {
+   "name": ".adz",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites Amiga Disk Zipped (See Amiga Disk File) (Wikipedia page: List of filename extensions (A–E) (list entries))"
+  },
+  {
+   "name": ".agda",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Agda (programming language) source file (Wikipedia page: List of filename extensions (A–E) (list entries))"
+  },
+  {
+   "name": ".ahk",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "unverified: no line names it; the filter cites AutoHotkey script file (Wikipedia page: List of filename extensions (A–E) (list entries))"
+  },
+  {
+   "name": ".asax",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites ASP.NET global application file (Wikipedia page: List of filename extensions (A–E) (list entries))"
+  },
+  {
+   "name": ".ascx",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites ASP.NET User Control (Wikipedia page: List of filename extensions (A–E) (list entries))"
+  },
+  {
+   "name": ".ashx",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites ASP.NET handler file (Wikipedia page: List of filename extensions (A–E) (list entries))"
+  },
+  {
+   "name": ".aspx",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "unverified: no line names it; the filter cites Active server page extended file (Wikipedia page: List of filename extensions (A–E) (list entries))"
+  },
+  {
+   "name": ".awk",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "AWK script/program (Wikipedia page: List of filename extensions (A–E) (list entries))"
+  },
+  {
+   "name": ".ax",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites DirectShow Filter (Wikipedia page: List of filename extensions (A–E) (list entries))"
+  },
+  {
+   "name": ".bas",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "unverified: no line names it; the filter cites BASIC language source (Wikipedia page: List of filename extensions (A–E) (list entries))"
+  },
+  {
+   "name": ".c++",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CDemu (Wikipedia Category:Disk images (article titles))"
+  },
+  {
+   "name": ".c32",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites COMBOOT Executable (32-bit) (Wikipedia page: List of filename extensions (A–E) (list entries))"
+  },
+  {
+   "name": ".cache",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "unverified: no line names it; the filter cites Used by various softwares to speed up loading of already-used data, they are generally safe to delete. (Wikipedia page: List of filename extensions (A–E) (list entries))"
+  },
+  {
+   "name": ".cbl",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "unverified: no line names it; the filter cites COBOL language source (Wikipedia page: List of filename extensions (A–E) (list entries))"
+  },
+  {
+   "name": ".cbt",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites COMBOOT Executable (incompatible with DOS COM files) (Wikipedia page: List of filename extensions (A–E) (list entries))"
+  },
+  {
+   "name": ".compiled",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Compiled Help File (Wikipedia page: List of filename extensions (A–E) (list entries))"
+  },
+  {
+   "name": ".cpy",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites COBOL source copybook file (Wikipedia page: List of filename extensions (A–E) (list entries))"
+  },
+  {
+   "name": ".csproj",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "unverified: no line names it; the filter cites C# project file (Wikipedia page: List of filename extensions (A–E) (list entries))"
+  },
+  {
+   "name": ".cso",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites Compiled Shader Object, extension of compiled HLSL (Wikipedia page: List of filename extensions (A–E) (list entries))"
+  },
+  {
+   "name": ".d",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "3D manufacturing format (Wikipedia page: List of filename extensions (0–9) (list entries))"
+  },
+  {
+   "name": ".dart",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Dart source file (Wikipedia page: List of filename extensions (A–E) (list entries))"
+  },
+  {
+   "name": ".dba",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites DarkBasic source code (Wikipedia page: List of filename extensions (A–E) (list entries))"
+  },
+  {
+   "name": ".dbg",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites Symbolic debugging information (Wikipedia page: List of filename extensions (A–E) (list entries))"
+  },
+  {
+   "name": ".do",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites Redo recipes; usually written in sh, but may be written in a different language with a shebang. (Wikipedia page: List of filename extensions (A–E) (list entries))"
+  },
+  {
+   "name": ".efe",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites Ensoniq EPS disk image (Wikipedia page: List of filename extensions (A–E) (list entries))"
+  },
+  {
+   "name": ".el",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "unverified: no line names it; the filter cites Emacs Lisp source code file (Wikipedia page: List of filename extensions (A–E) (list entries))"
+  },
+  {
+   "name": ".elc",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites Byte-compiled Emacs Lisp code (Wikipedia page: List of filename extensions (A–E) (list entries))"
+  },
+  {
+   "name": ".e",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory dump file (e.g. screen or memory) (Wikipedia page: List of filename extensions (A–E) (list entries))"
+  },
+  {
+   "name": ".erl",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "unverified: no line names it; the filter cites Erlang source code file (Wikipedia page: List of filename extensions (A–E) (list entries))"
+  },
+  {
+   "name": ".es6",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites ECMAScript 6 file (Wikipedia page: List of filename extensions (A–E) (list entries))"
+  },
+  {
+   "name": ".esd",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites Windows Imaging Format (Wikipedia page: List of filename extensions (A–E) (list entries))"
+  },
+  {
+   "name": ".etl",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites event trace log file (Wikipedia page: List of filename extensions (A–E) (list entries))"
+  },
+  {
+   "name": ".evt",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites Windows Event log file (Wikipedia page: List of filename extensions (A–E) (list entries))"
+  },
+  {
+   "name": ".evtx",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites Windows Event log file XML structured (Wikipedia page: List of filename extensions (A–E) (list entries))"
+  },
+  {
+   "name": ".ex",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "unverified: no line names it; the filter cites Elixir source code file (Wikipedia page: List of filename extensions (A–E) (list entries))"
+  },
+  {
+   "name": ".exs",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites Elixir script file (Wikipedia page: List of filename extensions (A–E) (list entries))"
+  },
+  {
+   "name": ".f90",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "unverified: no line names it; the filter cites Fortran language source code file (in free form) (Wikipedia page: List of filename extensions (F–L) (list entries))"
+  },
+  {
+   "name": ".f4",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites Fortran IV source code file (Wikipedia page: List of filename extensions (F–L) (list entries))"
+  },
+  {
+   "name": ".for",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Cartridge game format for Nintendo 3DS (Wikipedia page: List of filename extensions (0–9) (list entries))"
+  },
+  {
+   "name": ".fb",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Forth language source code file (often used to distinguish from .fb) (Wikipedia page: List of filename extensions (F–L) (list entries))"
+  },
+  {
+   "name": ".ftn",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites Fortran language source file (Wikipedia page: List of filename extensions (F–L) (list entries))"
+  },
+  {
+   "name": ".fql",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites Fauna Query Language source file (Wikipedia page: List of filename extensions (F–L) (list entries))"
+  },
+  {
+   "name": ".fs",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "FSArchiver (Wikipedia Category:Disk images (article titles))"
+  },
+  {
+   "name": ".fth",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites Forth language source code file (Wikipedia page: List of filename extensions (F–L) (list entries))"
+  },
+  {
+   "name": ".g4",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites ANTLR4 grammar (Wikipedia page: List of filename extensions (F–L) (list entries))"
+  },
+  {
+   "name": ".gd",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "unverified: no line names it; the filter cites Godot (game engine) Script File (Wikipedia page: List of filename extensions (F–L) (list entries))"
+  },
+  {
+   "name": ".gm9",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites Scripts for GodMode9 (Wikipedia page: List of filename extensions (F–L) (list entries))"
+  },
+  {
+   "name": ".gml",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites GameMaker Script File (Wikipedia page: List of filename extensions (F–L) (list entries))"
+  },
+  {
+   "name": ".godot",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Godot (game engine) Script File (Wikipedia page: List of filename extensions (F–L) (list entries))"
+  },
+  {
+   "name": ".hh",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Self Defining Structure provides for N-dimensional very large datasets using HHCode (Wikipedia page: List of filename extensions (S–Z) (list entries))"
+  },
+  {
+   "name": ".hack",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Source file for the programming language hack (Wikipedia page: List of filename extensions (F–L) (list entries))"
+  },
+  {
+   "name": ".hdi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites Hard Disk Image file (PC-9800 disk image file) (Wikipedia page: List of filename extensions (F–L) (list entries))"
+  },
+  {
+   "name": ".hprof",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites heap dumpfile (Wikipedia page: List of filename extensions (F–L) (list entries))"
+  },
+  {
+   "name": ".hta",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "unverified: no line names it; the filter cites HTML Application (Wikipedia page: List of filename extensions (F–L) (list entries))"
+  },
+  {
+   "name": ".iss",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites Inno Setup Script (Wikipedia page: List of filename extensions (F–L) (list entries))"
+  },
+  {
+   "name": ".jl",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "unverified: no line names it; the filter cites Julia script file (Wikipedia page: List of filename extensions (F–L) (list entries))"
+  },
+  {
+   "name": ".jav",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites see JAVA (Wikipedia page: List of filename extensions (F–L) (list entries))"
+  },
+  {
+   "name": ".jnlp",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites Java Network Launching Protocol (Wikipedia page: List of filename extensions (F–L) (list entries))"
+  },
+  {
+   "name": ".jsp",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "unverified: no line names it; the filter cites Jakarta Server Pages (Wikipedia page: List of filename extensions (F–L) (list entries))"
+  },
+  {
+   "name": ".ksh",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "unverified: no line names it; the filter cites Kornshell source file (Wikipedia page: List of filename extensions (F–L) (list entries))"
+  },
+  {
+   "name": ".kv",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites Kivy (Wikipedia page: List of filename extensions (F–L) (list entries))"
+  },
+  {
+   "name": ".lisp",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Emacs Lisp source code file (Wikipedia page: List of filename extensions (A–E) (list entries))"
+  },
+  {
+   "name": ".ll",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Coco/R LL(1) formal grammar (Wikipedia page: List of filename extensions (A–E) (list entries))"
+  },
+  {
+   "name": ".m",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "CMD file (CP/M) (Wikipedia Category:Executable file formats (article titles))"
+  },
+  {
+   "name": ".mdmp",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites Microsoft minidump file created by Windows when a program crashes (Wikipedia page: List of filename extensions (M–R) (list entries))"
+  },
+  {
+   "name": ".mo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "same as Modelica Model .mo. (Wikipedia page: List of filename extensions (M–R) (list entries))"
+  },
+  {
+   "name": ".mod",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MOD and TOD (Wikipedia Category:Filename extensions (article titles))"
+  },
+  {
+   "name": ".m2",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "See M2TS (Wikipedia page: List of filename extensions (M–R) (list entries))"
+  },
+  {
+   "name": ".msc",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites management saved console (Wikipedia page: List of filename extensions (M–R) (list entries))"
+  },
+  {
+   "name": ".msstyles",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites Windows visual style file (Wikipedia page: List of filename extensions (M–R) (list entries))"
+  },
+  {
+   "name": ".msu",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites Microsoft Update Package (Wikipedia page: List of filename extensions (M–R) (list entries))"
+  },
+  {
+   "name": ".nc",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Instructions for NC (Numerical Control) machine (Wikipedia page: List of filename extensions (M–R) (list entries))"
+  },
+  {
+   "name": ".nds",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites Nintendo DS file. Used for Homebrew and official games. (Wikipedia page: List of filename extensions (M–R) (list entries))"
+  },
+  {
+   "name": ".nim",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Nim source code file (Wikipedia page: List of filename extensions (M–R) (list entries))"
+  },
+  {
+   "name": ".nro",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites Nintendo Switch executable file (Wikipedia page: List of filename extensions (M–R) (list entries))"
+  },
+  {
+   "name": ".nrx",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites NetRexx Script File (Wikipedia page: List of filename extensions (M–R) (list entries))"
+  },
+  {
+   "name": ".nsp",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites Nintendo Switch eShop format (Wikipedia page: List of filename extensions (M–R) (list entries))"
+  },
+  {
+   "name": ".ovl",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites Overlay file (part of program to be loaded when needed) (Wikipedia page: List of filename extensions (M–R) (list entries))"
+  },
+  {
+   "name": ".oxt",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites OpenOffice.org extension (Wikipedia page: List of filename extensions (M–R) (list entries))"
+  },
+  {
+   "name": ".p",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "P (Wikipedia page: List of filename extensions (M–R) (list entries))"
+  },
+  {
+   "name": ".pas",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "unverified: no line names it; the filter cites Pascal source code file (Wikipedia page: List of filename extensions (M–R) (list entries))"
+  },
+  {
+   "name": ".pack",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Trainz Railroad Simulator Content Dispatcher Pack (Wikipedia page: List of filename extensions (A–E) (list entries))"
+  },
+  {
+   "name": ".pcf",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites Profile configuration file (Wikipedia page: List of filename extensions (M–R) (list entries))"
+  },
+  {
+   "name": ".pdb",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "unverified: no line names it; the filter cites debugging data (Wikipedia page: List of filename extensions (M–R) (list entries))"
+  },
+  {
+   "name": ".pet",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites Puppy Linux Package (Wikipedia page: List of filename extensions (M–R) (list entries))"
+  },
+  {
+   "name": ".php3",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites PHP 3 file (Wikipedia page: List of filename extensions (M–R) (list entries))"
+  },
+  {
+   "name": ".php4",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites PHP 4 file (Wikipedia page: List of filename extensions (M–R) (list entries))"
+  },
+  {
+   "name": ".pro",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ChordPro lead sheet (lyrics and chords) (Wikipedia page: List of filename extensions (A–E) (list entries))"
+  },
+  {
+   "name": ".pli",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites PL/I source file (Wikipedia page: List of filename extensions (M–R) (list entries))"
+  },
+  {
+   "name": ".pm",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "unverified: no line names it; the filter cites Perl module (Wikipedia page: List of filename extensions (M–R) (list entries))"
+  },
+  {
+   "name": ".proto",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "unverified: no line names it; the filter cites Protocol Buffers message specification (Wikipedia page: List of filename extensions (M–R) (list entries))"
+  },
+  {
+   "name": ".psm1",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites Windows Powershell module (Wikipedia page: List of filename extensions (M–R) (list entries))"
+  },
+  {
+   "name": ".pyd",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites Python module DLL (Wikipedia page: List of filename extensions (M–R) (list entries))"
+  },
+  {
+   "name": ".pyo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites Python optimised bytecode file (Wikipedia page: List of filename extensions (M–R) (list entries))"
+  },
+  {
+   "name": ".r",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Coco/R LL(1) formal grammar (Wikipedia page: List of filename extensions (A–E) (list entries))"
+  },
+  {
+   "name": ".rc",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "unverified: no line names it; the filter cites Configuration file (Wikipedia page: List of filename extensions (M–R) (list entries))"
+  },
+  {
+   "name": ".rdp",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "RDP connection (Wikipedia page: List of filename extensions (M–R) (list entries))"
+  },
+  {
+   "name": ".res",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites Compiled resource (Wikipedia page: List of filename extensions (M–R) (list entries))"
+  },
+  {
+   "name": ".rexx",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ooRexx class file (Wikipedia page: List of filename extensions (A–E) (list entries))"
+  },
+  {
+   "name": ".rkt",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites Racket language source file (Wikipedia page: List of filename extensions (M–R) (list entries))"
+  },
+  {
+   "name": ".run",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "unverified: no line names it; the filter cites AMPL script file (Wikipedia page: List of filename extensions (M–R) (list entries))"
+  },
+  {
+   "name": ".s7i",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites Seed7 library / include file (Wikipedia page: List of filename extensions (S–Z) (list entries))"
+  },
+  {
+   "name": ".sass",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Sass stylesheet language, indented-format (Wikipedia page: List of filename extensions (S–Z) (list entries))"
+  },
+  {
+   "name": ".scala",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Scala source code file (Wikipedia page: List of filename extensions (S–Z) (list entries))"
+  },
+  {
+   "name": ".scm",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "unverified: no line names it; the filter cites Scheme source code file (Wikipedia page: List of filename extensions (S–Z) (list entries))"
+  },
+  {
+   "name": ".scss",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "unverified: no line names it; the filter cites Sass stylesheet language (Wikipedia page: List of filename extensions (S–Z) (list entries))"
+  },
+  {
+   "name": ".sd7",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites Seed7 source file (Wikipedia page: List of filename extensions (S–Z) (list entries))"
+  },
+  {
+   "name": ".sed",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites Self extraction directive file (Wikipedia page: List of filename extensions (S–Z) (list entries))"
+  },
+  {
+   "name": ".sl",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites S-Lang source code file (Wikipedia page: List of filename extensions (S–Z) (list entries))"
+  },
+  {
+   "name": ".st",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ST (Wikipedia page: List of filename extensions (S–Z) (list entries))"
+  },
+  {
+   "name": ".sno",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites SNOBOL4 source code file (Wikipedia page: List of filename extensions (S–Z) (list entries))"
+  },
+  {
+   "name": ".spin",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Spin source file (Wikipedia page: List of filename extensions (S–Z) (list entries))"
+  },
+  {
+   "name": ".sps",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites SPSS program file (text) (Wikipedia page: List of filename extensions (S–Z) (list entries))"
+  },
+  {
+   "name": ".spt",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites SPITBOL source code file (Wikipedia page: List of filename extensions (S–Z) (list entries))"
+  },
+  {
+   "name": ".spv",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites SPIR-V binary file (Wikipedia page: List of filename extensions (S–Z) (list entries))"
+  },
+  {
+   "name": ".ssc",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites Stellarium Script (Wikipedia page: List of filename extensions (S–Z) (list entries))"
+  },
+  {
+   "name": ".svc",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites Represents the ServiceHost instance hosted by Internet Information Services (Wikipedia page: List of filename extensions (S–Z) (list entries))"
+  },
+  {
+   "name": ".svelte",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Svelte source code (Wikipedia page: List of filename extensions (S–Z) (list entries))"
+  },
+  {
+   "name": ".swg",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites SWIG source code (Wikipedia page: List of filename extensions (S–Z) (list entries))"
+  },
+  {
+   "name": ".swm",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites split Windows Imaging Format (Wikipedia page: List of filename extensions (S–Z) (list entries))"
+  },
+  {
+   "name": ".tlb",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites Type library (Wikipedia page: List of filename extensions (S–Z) (list entries))"
+  },
+  {
+   "name": ".ui",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Qt Designer's UI File (Wikipedia page: List of filename extensions (S–Z) (list entries))"
+  },
+  {
+   "name": ".vb",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Visual Basic (VB) Project Information File (Wikipedia page: List of filename extensions (M–R) (list entries))"
+  },
+  {
+   "name": ".vbox",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites virtual machine settings file (in XML format) (Wikipedia page: List of filename extensions (S–Z) (list entries))"
+  },
+  {
+   "name": ".vbox-extpack",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites VirtualBox extension package (Wikipedia page: List of filename extensions (S–Z) (list entries))"
+  },
+  {
+   "name": ".vbproj",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites Visual Basic .Net project file (Wikipedia page: List of filename extensions (S–Z) (list entries))"
+  },
+  {
+   "name": ".vbx",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites Visual Basic Custom Control file (Wikipedia page: List of filename extensions (S–Z) (list entries))"
+  },
+  {
+   "name": ".vfd",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites Virtual Floppy Disk (Wikipedia page: List of filename extensions (S–Z) (list entries))"
+  },
+  {
+   "name": ".vmx",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites Virtual machine configuration file (Wikipedia page: List of filename extensions (S–Z) (list entries))"
+  },
+  {
+   "name": ".v",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "SPIR-V binary file (Wikipedia page: List of filename extensions (S–Z) (list entries))"
+  },
+  {
+   "name": ".vsix",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Visual Studio VSIX Package (Wikipedia page: List of filename extensions (S–Z) (list entries))"
+  },
+  {
+   "name": ".web",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Autodesk Design Web Format (Wikipedia page: List of filename extensions (A–E) (list entries))"
+  },
+  {
+   "name": ".wl",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites Wolfram Language package (Wikipedia page: List of filename extensions (S–Z) (list entries))"
+  },
+  {
+   "name": ".wls",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites Wolfram Script (Wikipedia page: List of filename extensions (S–Z) (list entries))"
+  },
+  {
+   "name": ".ws",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites Whitespace programming language, WonderSwan ROM (Wikipedia page: List of filename extensions (S–Z) (list entries))"
+  },
+  {
+   "name": ".wsc",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites WonderSwan Color ROM (Wikipedia page: List of filename extensions (S–Z) (list entries))"
+  },
+  {
+   "name": ".wuhb",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites Wii U Homebrew Bundle (Wikipedia page: List of filename extensions (S–Z) (list entries))"
+  },
+  {
+   "name": ".xex",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites Xbox 360 Executable File (Wikipedia page: List of filename extensions (S–Z) (list entries))"
+  },
+  {
+   "name": ".xsl",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "XSL Stylesheet (Wikipedia page: List of filename extensions (S–Z) (list entries))"
+  },
+  {
+   "name": ".xslt",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "XSLT file (Wikipedia page: List of filename extensions (S–Z) (list entries))"
+  },
+  {
+   "name": ".zig",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Zig language source (Wikipedia page: List of filename extensions (S–Z) (list entries))"
+  }
+ ],
+ "womm_candidates": [
+  ".dylib",
+  ".sys",
+  ".ocx"
+ ],
+ "bitflip_candidates": [
+  ".pif",
+  ".ovl",
+  ".c32"
+ ]
+}

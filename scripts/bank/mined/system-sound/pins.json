@@ -1,0 +1,62 @@
+{
+ "bitflip": {
+  "name": "Chimes of Death",
+  "why": "oddity: The Chimes of Death are the eerie arpeggio that classic Macs play in place of the startup chime when the power-on hardware test fails, usually alongside the Sad Mac icon."
+ },
+ "womm": [
+  {
+   "name": "Sosumi",
+   "kind": "joke",
+   "why": "Mac-lore fans type it to show they know the name is a \"so sue me\" jab born of Apple's legal fight with the Beatles' Apple Corps over music.",
+   "sceptic": "Strongest case against: it is the classic default Mac alert sound, so a Mac user might type it sincerely, but ordinary tech-literate players mostly know Glass, Ping or Basso rather than Sosumi, and it is known as the in-joke answer: the pun on \"so sue me\" from Apple's trademark dispute with Apple Corps (the Beatles), a well-worn piece of Mac lore people cite to signal, so it holds."
+  }
+ ],
+ "contenders": {
+  "bitflip": [
+   {
+    "name": "The Microsoft Sound",
+    "why": "other: Brian Eno composed The Microsoft Sound, the Windows 95 startup sound, and has said he made it on a Mac."
+   }
+  ],
+  "womm": []
+ },
+ "bitflip_judge": {
+  "current": {
+   "member": true,
+   "member_why": "A named Mac startup sound; the scope lists the Chimes of Death under Mac startup sounds and uses it as an example. The strongest case against membership is that it plays from the Mac's ROM diagnostics, much like the POST beep codes the scope excludes. Because the scope names it explicitly, it counts.",
+   "verdict": "pass",
+   "kind": "oddity",
+   "famous_for": "The Chimes of Death are the eerie arpeggio that classic Macs play in place of the startup chime when the power-on hardware test fails, usually alongside the Sad Mac icon.",
+   "why": "Players reach for the normal startup chime and the Windows sounds; few remember or type the failure tune by name, yet Mac veterans recognise it at once."
+  },
+  "contenders": [
+   {
+    "name": "Chimes of Death",
+    "member": true,
+    "member_why": "A named Mac startup sound, listed in the scope's Mac startup sub-kind.",
+    "kind": "oddity",
+    "famous_for": "The Chimes of Death are the eerie arpeggio that classic Macs play in place of the startup chime when the power-on hardware test fails, usually alongside the Sad Mac icon.",
+    "why": "It is the failure counterpart of the famous chime, and almost nobody types it."
+   },
+   {
+    "name": "Sosumi",
+    "member": true,
+    "member_why": "A named alert sound shipped in classic Mac OS and macOS.",
+    "kind": "other",
+    "famous_for": "Jim Reekes named the alert Sosumi ('so sue me') to get it past Apple's lawyers during the Apple Corps trademark dispute over music.",
+    "why": "The story is great, but Sosumi is the best-known Mac alert name and sits in the common tier, so players often type it."
+   },
+   {
+    "name": "The Microsoft Sound",
+    "member": true,
+    "member_why": "The Windows 95 startup sound, shipped as a named sound file.",
+    "kind": "other",
+    "famous_for": "Brian Eno composed The Microsoft Sound, the Windows 95 startup sound, and has said he made it on a Mac.",
+    "why": "The story is strong, but the sound is famous and a fairly common answer, so it is weak on rarity."
+   }
+  ],
+  "recommended": "Chimes of Death",
+  "tricky": false
+ },
+ "womm_dropped": []
+}

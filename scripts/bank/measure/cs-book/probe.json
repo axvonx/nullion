@@ -1,0 +1,1484 @@
+[
+ {
+  "name": "The Art of Computer Programming",
+  "aliases": [
+   "TAOCP",
+   "Art of Computer Programming",
+   "Knuth's Art of Computer Programming"
+  ],
+  "sub_kind": "theory, algorithms and foundations",
+  "depth": "common"
+ },
+ {
+  "name": "Introduction to Algorithms",
+  "aliases": [
+   "CLRS",
+   "Cormen Leiserson Rivest Stein",
+   "Intro to Algorithms"
+  ],
+  "sub_kind": "theory, algorithms and foundations",
+  "depth": "common"
+ },
+ {
+  "name": "Structure and Interpretation of Computer Programs",
+  "aliases": [
+   "SICP",
+   "Wizard Book",
+   "Structure and Interpretation of Computer Programs"
+  ],
+  "sub_kind": "theory, algorithms and foundations",
+  "depth": "common"
+ },
+ {
+  "name": "Introduction to the Theory of Computation",
+  "aliases": [
+   "Sipser",
+   "Sipser theory of computation"
+  ],
+  "sub_kind": "theory, algorithms and foundations",
+  "depth": "common"
+ },
+ {
+  "name": "Gödel, Escher, Bach",
+  "aliases": [
+   "Godel Escher Bach",
+   "GEB",
+   "Gödel Escher Bach: An Eternal Golden Braid"
+  ],
+  "sub_kind": "theory, algorithms and foundations",
+  "depth": "common"
+ },
+ {
+  "name": "The Algorithm Design Manual",
+  "aliases": [
+   "Skiena",
+   "Algorithm Design Manual"
+  ],
+  "sub_kind": "theory, algorithms and foundations",
+  "depth": "common"
+ },
+ {
+  "name": "Algorithms",
+  "aliases": [
+   "Algorithms Dasgupta Papadimitriou Vazirani",
+   "Algorithms Sedgewick"
+  ],
+  "sub_kind": "theory, algorithms and foundations",
+  "depth": "mid"
+ },
+ {
+  "name": "Concrete Mathematics",
+  "aliases": [
+   "Concrete Math",
+   "Graham Knuth Patashnik"
+  ],
+  "sub_kind": "theory, algorithms and foundations",
+  "depth": "mid"
+ },
+ {
+  "name": "Programming Pearls",
+  "aliases": [
+   "Bentley Programming Pearls"
+  ],
+  "sub_kind": "theory, algorithms and foundations",
+  "depth": "common"
+ },
+ {
+  "name": "Computers and Intractability",
+  "aliases": [
+   "Garey and Johnson",
+   "Computers and Intractability: A Guide to the Theory of NP-Completeness"
+  ],
+  "sub_kind": "theory, algorithms and foundations",
+  "depth": "mid"
+ },
+ {
+  "name": "Hacker's Delight",
+  "aliases": [
+   "Hackers Delight"
+  ],
+  "sub_kind": "theory, algorithms and foundations",
+  "depth": "mid"
+ },
+ {
+  "name": "Algorithms + Data Structures = Programs",
+  "aliases": [
+   "Algorithms and Data Structures equals Programs",
+   "Wirth Algorithms Data Structures Programs"
+  ],
+  "sub_kind": "theory, algorithms and foundations",
+  "depth": "deep"
+ },
+ {
+  "name": "A Discipline of Programming",
+  "aliases": [
+   "Dijkstra Discipline of Programming"
+  ],
+  "sub_kind": "theory, algorithms and foundations",
+  "depth": "deep"
+ },
+ {
+  "name": "The Science of Programming",
+  "aliases": [
+   "Gries Science of Programming"
+  ],
+  "sub_kind": "theory, algorithms and foundations",
+  "depth": "deep"
+ },
+ {
+  "name": "Types and Programming Languages",
+  "aliases": [
+   "TAPL",
+   "Pierce Types and Programming Languages"
+  ],
+  "sub_kind": "theory, algorithms and foundations",
+  "depth": "mid"
+ },
+ {
+  "name": "Introduction to Automata Theory, Languages, and Computation",
+  "aliases": [
+   "Hopcroft Ullman",
+   "Cinderella Book",
+   "Automata Theory Languages and Computation"
+  ],
+  "sub_kind": "theory, algorithms and foundations",
+  "depth": "mid"
+ },
+ {
+  "name": "The Annotated Turing",
+  "aliases": [
+   "Annotated Turing",
+   "Petzold Annotated Turing"
+  ],
+  "sub_kind": "theory, algorithms and foundations",
+  "depth": "deep"
+ },
+ {
+  "name": "Data Structures and Algorithms",
+  "aliases": [
+   "Aho Hopcroft Ullman Data Structures and Algorithms"
+  ],
+  "sub_kind": "theory, algorithms and foundations",
+  "depth": "deep"
+ },
+ {
+  "name": "The Design and Analysis of Computer Algorithms",
+  "aliases": [
+   "Aho Hopcroft Ullman Design and Analysis",
+   "AHU book"
+  ],
+  "sub_kind": "theory, algorithms and foundations",
+  "depth": "deep"
+ },
+ {
+  "name": "Information Theory, Inference, and Learning Algorithms",
+  "aliases": [
+   "MacKay Information Theory",
+   "Information Theory Inference and Learning Algorithms"
+  ],
+  "sub_kind": "theory, algorithms and foundations",
+  "depth": "deep"
+ },
+ {
+  "name": "Purely Functional Data Structures",
+  "aliases": [
+   "Okasaki",
+   "Okasaki Purely Functional Data Structures"
+  ],
+  "sub_kind": "theory, algorithms and foundations",
+  "depth": "deep"
+ },
+ {
+  "name": "The Emperor's New Mind",
+  "aliases": [
+   "Emperors New Mind",
+   "Penrose Emperor's New Mind"
+  ],
+  "sub_kind": "theory, algorithms and foundations",
+  "depth": "deep"
+ },
+ {
+  "name": "Computability and Logic",
+  "aliases": [
+   "Boolos Burgess Jeffrey"
+  ],
+  "sub_kind": "theory, algorithms and foundations",
+  "depth": "deep"
+ },
+ {
+  "name": "Operating System Concepts",
+  "aliases": [
+   "Dinosaur Book",
+   "Silberschatz Galvin Gagne",
+   "OS Concepts"
+  ],
+  "sub_kind": "systems textbooks",
+  "depth": "common"
+ },
+ {
+  "name": "Modern Operating Systems",
+  "aliases": [
+   "Tanenbaum Modern Operating Systems"
+  ],
+  "sub_kind": "systems textbooks",
+  "depth": "common"
+ },
+ {
+  "name": "Compilers: Principles, Techniques, and Tools",
+  "aliases": [
+   "Dragon Book",
+   "Compilers Principles Techniques and Tools",
+   "Dragon Book compilers"
+  ],
+  "sub_kind": "systems textbooks",
+  "depth": "common"
+ },
+ {
+  "name": "Computer Organization and Design",
+  "aliases": [
+   "Patterson Hennessy",
+   "COD",
+   "Computer Organization and Design: The Hardware/Software Interface"
+  ],
+  "sub_kind": "systems textbooks",
+  "depth": "common"
+ },
+ {
+  "name": "Computer Architecture: A Quantitative Approach",
+  "aliases": [
+   "Hennessy and Patterson",
+   "Computer Architecture A Quantitative Approach"
+  ],
+  "sub_kind": "systems textbooks",
+  "depth": "common"
+ },
+ {
+  "name": "Computer Systems: A Programmer's Perspective",
+  "aliases": [
+   "CSAPP",
+   "Computer Systems A Programmers Perspective",
+   "Bryant and O'Hallaron"
+  ],
+  "sub_kind": "systems textbooks",
+  "depth": "common"
+ },
+ {
+  "name": "Computer Networks",
+  "aliases": [
+   "Tanenbaum Computer Networks"
+  ],
+  "sub_kind": "systems textbooks",
+  "depth": "mid"
+ },
+ {
+  "name": "Operating Systems: Design and Implementation",
+  "aliases": [
+   "Minix book",
+   "Tanenbaum Operating Systems Design and Implementation"
+  ],
+  "sub_kind": "systems textbooks",
+  "depth": "mid"
+ },
+ {
+  "name": "Engineering a Compiler",
+  "aliases": [
+   "Cooper Torczon"
+  ],
+  "sub_kind": "systems textbooks",
+  "depth": "mid"
+ },
+ {
+  "name": "Modern Compiler Implementation in ML",
+  "aliases": [
+   "Tiger Book",
+   "Appel Modern Compiler Implementation",
+   "Modern Compiler Implementation in C",
+   "Modern Compiler Implementation in Java"
+  ],
+  "sub_kind": "systems textbooks",
+  "depth": "deep"
+ },
+ {
+  "name": "Advanced Compiler Design and Implementation",
+  "aliases": [
+   "Whale Book",
+   "Muchnick"
+  ],
+  "sub_kind": "systems textbooks",
+  "depth": "deep"
+ },
+ {
+  "name": "Computer Networking: A Top-Down Approach",
+  "aliases": [
+   "Kurose and Ross",
+   "Computer Networking A Top Down Approach"
+  ],
+  "sub_kind": "systems textbooks",
+  "depth": "mid"
+ },
+ {
+  "name": "Structured Computer Organization",
+  "aliases": [
+   "Tanenbaum Structured Computer Organization"
+  ],
+  "sub_kind": "systems textbooks",
+  "depth": "deep"
+ },
+ {
+  "name": "The Design of the UNIX Operating System",
+  "aliases": [
+   "Bach Design of UNIX",
+   "Design of the Unix Operating System"
+  ],
+  "sub_kind": "systems textbooks",
+  "depth": "deep"
+ },
+ {
+  "name": "Lions' Commentary on UNIX 6th Edition",
+  "aliases": [
+   "Lions Commentary",
+   "A Commentary on the UNIX Operating System",
+   "Commentary on UNIX 6th Edition with Source Code"
+  ],
+  "sub_kind": "systems textbooks",
+  "depth": "deep"
+ },
+ {
+  "name": "The Design and Implementation of the FreeBSD Operating System",
+  "aliases": [
+   "FreeBSD Design and Implementation",
+   "Daemon Book"
+  ],
+  "sub_kind": "systems textbooks",
+  "depth": "deep"
+ },
+ {
+  "name": "Advanced Programming in the Unix Environment",
+  "aliases": [
+   "APUE",
+   "Stevens APUE"
+  ],
+  "sub_kind": "systems textbooks",
+  "depth": "mid"
+ },
+ {
+  "name": "TCP/IP Illustrated",
+  "aliases": [
+   "TCP IP Illustrated",
+   "Stevens TCP/IP Illustrated"
+  ],
+  "sub_kind": "systems textbooks",
+  "depth": "mid"
+ },
+ {
+  "name": "Linux Device Drivers",
+  "aliases": [
+   "LDD",
+   "LDD3"
+  ],
+  "sub_kind": "systems textbooks",
+  "depth": "deep"
+ },
+ {
+  "name": "Understanding the Linux Kernel",
+  "aliases": [
+   "Bovet Cesati",
+   "Linux Kernel Understanding"
+  ],
+  "sub_kind": "systems textbooks",
+  "depth": "deep"
+ },
+ {
+  "name": "Operating Systems: Three Easy Pieces",
+  "aliases": [
+   "OSTEP",
+   "Three Easy Pieces"
+  ],
+  "sub_kind": "systems textbooks",
+  "depth": "mid"
+ },
+ {
+  "name": "Windows Internals",
+  "aliases": [
+   "Russinovich Windows Internals"
+  ],
+  "sub_kind": "systems textbooks",
+  "depth": "deep"
+ },
+ {
+  "name": "Artificial Intelligence: A Modern Approach",
+  "aliases": [
+   "AIMA",
+   "Russell and Norvig",
+   "Artificial Intelligence A Modern Approach",
+   "AI A Modern Approach"
+  ],
+  "sub_kind": "AI and other CS field books",
+  "depth": "common"
+ },
+ {
+  "name": "Perceptrons",
+  "aliases": [
+   "Minsky Papert Perceptrons",
+   "Perceptrons: An Introduction to Computational Geometry"
+  ],
+  "sub_kind": "AI and other CS field books",
+  "depth": "mid"
+ },
+ {
+  "name": "Deep Learning",
+  "aliases": [
+   "Goodfellow Deep Learning",
+   "Deep Learning Goodfellow Bengio Courville"
+  ],
+  "sub_kind": "AI and other CS field books",
+  "depth": "common"
+ },
+ {
+  "name": "Pattern Recognition and Machine Learning",
+  "aliases": [
+   "PRML",
+   "Bishop PRML",
+   "Bishop Pattern Recognition"
+  ],
+  "sub_kind": "AI and other CS field books",
+  "depth": "mid"
+ },
+ {
+  "name": "The Elements of Statistical Learning",
+  "aliases": [
+   "ESL",
+   "Hastie Tibshirani Friedman",
+   "Elements of Statistical Learning"
+  ],
+  "sub_kind": "AI and other CS field books",
+  "depth": "mid"
+ },
+ {
+  "name": "Superintelligence",
+  "aliases": [
+   "Superintelligence: Paths, Dangers, Strategies",
+   "Bostrom Superintelligence"
+  ],
+  "sub_kind": "AI and other CS field books",
+  "depth": "mid"
+ },
+ {
+  "name": "Reinforcement Learning: An Introduction",
+  "aliases": [
+   "Sutton and Barto",
+   "Reinforcement Learning An Introduction"
+  ],
+  "sub_kind": "AI and other CS field books",
+  "depth": "mid"
+ },
+ {
+  "name": "The Society of Mind",
+  "aliases": [
+   "Society of Mind",
+   "Minsky Society of Mind"
+  ],
+  "sub_kind": "AI and other CS field books",
+  "depth": "mid"
+ },
+ {
+  "name": "Computers and Thought",
+  "aliases": [
+   "Feigenbaum Feldman Computers and Thought"
+  ],
+  "sub_kind": "AI and other CS field books",
+  "depth": "deep"
+ },
+ {
+  "name": "Computer Vision: Algorithms and Applications",
+  "aliases": [
+   "Szeliski Computer Vision"
+  ],
+  "sub_kind": "AI and other CS field books",
+  "depth": "deep"
+ },
+ {
+  "name": "Gödel's Proof",
+  "aliases": [
+   "Godels Proof",
+   "Nagel and Newman Godel's Proof"
+  ],
+  "sub_kind": "AI and other CS field books",
+  "depth": "deep"
+ },
+ {
+  "name": "What Computers Can't Do",
+  "aliases": [
+   "Dreyfus What Computers Cant Do",
+   "What Computers Still Can't Do"
+  ],
+  "sub_kind": "AI and other CS field books",
+  "depth": "deep"
+ },
+ {
+  "name": "Computer Power and Human Reason",
+  "aliases": [
+   "Weizenbaum Computer Power and Human Reason"
+  ],
+  "sub_kind": "AI and other CS field books",
+  "depth": "deep"
+ },
+ {
+  "name": "Life 3.0",
+  "aliases": [
+   "Life 3.0 Being Human in the Age of Artificial Intelligence",
+   "Tegmark Life 3.0"
+  ],
+  "sub_kind": "AI and other CS field books",
+  "depth": "deep"
+ },
+ {
+  "name": "Human Compatible",
+  "aliases": [
+   "Human Compatible: Artificial Intelligence and the Problem of Control",
+   "Stuart Russell Human Compatible"
+  ],
+  "sub_kind": "AI and other CS field books",
+  "depth": "deep"
+ },
+ {
+  "name": "Cybernetics: Or Control and Communication in the Animal and the Machine",
+  "aliases": [
+   "Cybernetics",
+   "Wiener Cybernetics"
+  ],
+  "sub_kind": "AI and other CS field books",
+  "depth": "deep"
+ },
+ {
+  "name": "The C Programming Language",
+  "aliases": [
+   "K&R",
+   "K and R",
+   "Kernighan and Ritchie",
+   "C Programming Language",
+   "KnR"
+  ],
+  "sub_kind": "programming languages",
+  "depth": "common"
+ },
+ {
+  "name": "Programming Perl",
+  "aliases": [
+   "Camel Book",
+   "Camel Book Perl"
+  ],
+  "sub_kind": "programming languages",
+  "depth": "common"
+ },
+ {
+  "name": "The C++ Programming Language",
+  "aliases": [
+   "Stroustrup C++",
+   "C++ Programming Language",
+   "TC++PL"
+  ],
+  "sub_kind": "programming languages",
+  "depth": "common"
+ },
+ {
+  "name": "The AWK Programming Language",
+  "aliases": [
+   "AWK book",
+   "Aho Weinberger Kernighan"
+  ],
+  "sub_kind": "programming languages",
+  "depth": "mid"
+ },
+ {
+  "name": "JavaScript: The Good Parts",
+  "aliases": [
+   "The Good Parts",
+   "Javascript Good Parts",
+   "Crockford Good Parts"
+  ],
+  "sub_kind": "programming languages",
+  "depth": "common"
+ },
+ {
+  "name": "JavaScript: The Definitive Guide",
+  "aliases": [
+   "Rhino Book",
+   "Javascript Definitive Guide"
+  ],
+  "sub_kind": "programming languages",
+  "depth": "mid"
+ },
+ {
+  "name": "Learning Python",
+  "aliases": [
+   "Lutz Learning Python"
+  ],
+  "sub_kind": "programming languages",
+  "depth": "mid"
+ },
+ {
+  "name": "The Java Programming Language",
+  "aliases": [
+   "Arnold Gosling Java Programming Language"
+  ],
+  "sub_kind": "programming languages",
+  "depth": "mid"
+ },
+ {
+  "name": "Effective Java",
+  "aliases": [
+   "Bloch Effective Java"
+  ],
+  "sub_kind": "programming languages",
+  "depth": "common"
+ },
+ {
+  "name": "The Rust Programming Language",
+  "aliases": [
+   "The Book Rust",
+   "Rust Book"
+  ],
+  "sub_kind": "programming languages",
+  "depth": "common"
+ },
+ {
+  "name": "The Go Programming Language",
+  "aliases": [
+   "Donovan Kernighan Go",
+   "Go Programming Language"
+  ],
+  "sub_kind": "programming languages",
+  "depth": "mid"
+ },
+ {
+  "name": "The Little Schemer",
+  "aliases": [
+   "Little Schemer",
+   "Friedman Felleisen Little Schemer"
+  ],
+  "sub_kind": "programming languages",
+  "depth": "mid"
+ },
+ {
+  "name": "Learn You a Haskell for Great Good!",
+  "aliases": [
+   "Learn You a Haskell",
+   "LYAH"
+  ],
+  "sub_kind": "programming languages",
+  "depth": "mid"
+ },
+ {
+  "name": "Land of Lisp",
+  "aliases": [
+   "Barski Land of Lisp"
+  ],
+  "sub_kind": "programming languages",
+  "depth": "deep"
+ },
+ {
+  "name": "Practical Common Lisp",
+  "aliases": [
+   "PCL",
+   "Seibel Practical Common Lisp"
+  ],
+  "sub_kind": "programming languages",
+  "depth": "mid"
+ },
+ {
+  "name": "Common Lisp: The Language",
+  "aliases": [
+   "CLtL",
+   "CLtL2",
+   "Steele Common Lisp the Language"
+  ],
+  "sub_kind": "programming languages",
+  "depth": "deep"
+ },
+ {
+  "name": "Programming in Lua",
+  "aliases": [
+   "PiL",
+   "Ierusalimschy Programming in Lua"
+  ],
+  "sub_kind": "programming languages",
+  "depth": "deep"
+ },
+ {
+  "name": "Programming Ruby",
+  "aliases": [
+   "Pickaxe",
+   "Pickaxe Book",
+   "Programming Ruby Pickaxe"
+  ],
+  "sub_kind": "programming languages",
+  "depth": "mid"
+ },
+ {
+  "name": "Programming in Scala",
+  "aliases": [
+   "Odersky Programming in Scala"
+  ],
+  "sub_kind": "programming languages",
+  "depth": "deep"
+ },
+ {
+  "name": "Programming Language Pragmatics",
+  "aliases": [
+   "Scott Programming Language Pragmatics",
+   "PLP"
+  ],
+  "sub_kind": "programming languages",
+  "depth": "deep"
+ },
+ {
+  "name": "Learning Perl",
+  "aliases": [
+   "Llama Book",
+   "Llama Book Perl"
+  ],
+  "sub_kind": "programming languages",
+  "depth": "mid"
+ },
+ {
+  "name": "Modern C++ Design",
+  "aliases": [
+   "Alexandrescu Modern C++ Design"
+  ],
+  "sub_kind": "programming languages",
+  "depth": "deep"
+ },
+ {
+  "name": "Fluent Python",
+  "aliases": [
+   "Ramalho Fluent Python"
+  ],
+  "sub_kind": "programming languages",
+  "depth": "mid"
+ },
+ {
+  "name": "Python Crash Course",
+  "aliases": [
+   "Matthes Python Crash Course"
+  ],
+  "sub_kind": "programming languages",
+  "depth": "mid"
+ },
+ {
+  "name": "Automate the Boring Stuff with Python",
+  "aliases": [
+   "Automate the Boring Stuff",
+   "Sweigart Automate the Boring Stuff"
+  ],
+  "sub_kind": "programming languages",
+  "depth": "mid"
+ },
+ {
+  "name": "Eloquent JavaScript",
+  "aliases": [
+   "Haverbeke Eloquent JavaScript"
+  ],
+  "sub_kind": "programming languages",
+  "depth": "mid"
+ },
+ {
+  "name": "You Don't Know JS",
+  "aliases": [
+   "YDKJS",
+   "Kyle Simpson You Dont Know JS"
+  ],
+  "sub_kind": "programming languages",
+  "depth": "deep"
+ },
+ {
+  "name": "Design Patterns",
+  "aliases": [
+   "GoF",
+   "GoF book",
+   "Gang of Four",
+   "Design Patterns: Elements of Reusable Object-Oriented Software",
+   "Design Patterns Elements of Reusable Object-Oriented Software"
+  ],
+  "sub_kind": "programming craft and software design",
+  "depth": "common"
+ },
+ {
+  "name": "Code Complete",
+  "aliases": [
+   "McConnell Code Complete",
+   "Code Complete 2"
+  ],
+  "sub_kind": "programming craft and software design",
+  "depth": "common"
+ },
+ {
+  "name": "Clean Code",
+  "aliases": [
+   "Clean Code: A Handbook of Agile Software Craftsmanship",
+   "Uncle Bob Clean Code",
+   "Robert Martin Clean Code"
+  ],
+  "sub_kind": "programming craft and software design",
+  "depth": "common"
+ },
+ {
+  "name": "The Pragmatic Programmer",
+  "aliases": [
+   "Pragmatic Programmer",
+   "Hunt and Thomas",
+   "Pragmatic Programmer: From Journeyman to Master"
+  ],
+  "sub_kind": "programming craft and software design",
+  "depth": "common"
+ },
+ {
+  "name": "Refactoring",
+  "aliases": [
+   "Refactoring: Improving the Design of Existing Code",
+   "Fowler Refactoring"
+  ],
+  "sub_kind": "programming craft and software design",
+  "depth": "common"
+ },
+ {
+  "name": "Head First Design Patterns",
+  "aliases": [
+   "Head First Design Patterns Book"
+  ],
+  "sub_kind": "programming craft and software design",
+  "depth": "common"
+ },
+ {
+  "name": "Clean Architecture",
+  "aliases": [
+   "Clean Architecture: A Craftsman's Guide to Software Structure and Design",
+   "Uncle Bob Clean Architecture"
+  ],
+  "sub_kind": "programming craft and software design",
+  "depth": "common"
+ },
+ {
+  "name": "The Clean Coder",
+  "aliases": [
+   "Clean Coder",
+   "Clean Coder: A Code of Conduct for Professional Programmers"
+  ],
+  "sub_kind": "programming craft and software design",
+  "depth": "common"
+ },
+ {
+  "name": "Working Effectively with Legacy Code",
+  "aliases": [
+   "Feathers Legacy Code",
+   "Legacy Code book"
+  ],
+  "sub_kind": "programming craft and software design",
+  "depth": "common"
+ },
+ {
+  "name": "Test-Driven Development: By Example",
+  "aliases": [
+   "TDD by Example",
+   "Kent Beck TDD",
+   "Test Driven Development By Example"
+  ],
+  "sub_kind": "programming craft and software design",
+  "depth": "common"
+ },
+ {
+  "name": "Domain-Driven Design",
+  "aliases": [
+   "DDD",
+   "Blue Book",
+   "Evans Domain-Driven Design",
+   "Domain-Driven Design: Tackling Complexity in the Heart of Software"
+  ],
+  "sub_kind": "programming craft and software design",
+  "depth": "common"
+ },
+ {
+  "name": "Patterns of Enterprise Application Architecture",
+  "aliases": [
+   "PoEAA",
+   "Fowler PoEAA"
+  ],
+  "sub_kind": "programming craft and software design",
+  "depth": "mid"
+ },
+ {
+  "name": "Enterprise Integration Patterns",
+  "aliases": [
+   "EIP",
+   "Hohpe Woolf"
+  ],
+  "sub_kind": "programming craft and software design",
+  "depth": "mid"
+ },
+ {
+  "name": "Extreme Programming Explained",
+  "aliases": [
+   "XP Explained",
+   "Kent Beck Extreme Programming Explained"
+  ],
+  "sub_kind": "programming craft and software design",
+  "depth": "mid"
+ },
+ {
+  "name": "The Elements of Programming Style",
+  "aliases": [
+   "Kernighan Plauger Elements of Programming Style"
+  ],
+  "sub_kind": "programming craft and software design",
+  "depth": "deep"
+ },
+ {
+  "name": "Software Tools",
+  "aliases": [
+   "Kernighan Plauger Software Tools"
+  ],
+  "sub_kind": "programming craft and software design",
+  "depth": "deep"
+ },
+ {
+  "name": "The Practice of Programming",
+  "aliases": [
+   "Kernighan Pike Practice of Programming"
+  ],
+  "sub_kind": "programming craft and software design",
+  "depth": "mid"
+ },
+ {
+  "name": "Structured Design",
+  "aliases": [
+   "Yourdon Constantine Structured Design"
+  ],
+  "sub_kind": "programming craft and software design",
+  "depth": "deep"
+ },
+ {
+  "name": "Writing Solid Code",
+  "aliases": [
+   "Maguire Writing Solid Code"
+  ],
+  "sub_kind": "programming craft and software design",
+  "depth": "deep"
+ },
+ {
+  "name": "The Unix Programming Environment",
+  "aliases": [
+   "Kernighan Pike Unix Programming Environment"
+  ],
+  "sub_kind": "programming craft and software design",
+  "depth": "mid"
+ },
+ {
+  "name": "The Art of Unix Programming",
+  "aliases": [
+   "Raymond Art of Unix Programming",
+   "TAOUP"
+  ],
+  "sub_kind": "programming craft and software design",
+  "depth": "mid"
+ },
+ {
+  "name": "A Philosophy of Software Design",
+  "aliases": [
+   "Ousterhout Philosophy of Software Design",
+   "APOSD"
+  ],
+  "sub_kind": "programming craft and software design",
+  "depth": "mid"
+ },
+ {
+  "name": "How to Design Programs",
+  "aliases": [
+   "HtDP",
+   "Felleisen How to Design Programs"
+  ],
+  "sub_kind": "programming craft and software design",
+  "depth": "mid"
+ },
+ {
+  "name": "The Art of Readable Code",
+  "aliases": [
+   "Boswell Foucher Art of Readable Code"
+  ],
+  "sub_kind": "programming craft and software design",
+  "depth": "deep"
+ },
+ {
+  "name": "Code Reading",
+  "aliases": [
+   "Spinellis Code Reading"
+  ],
+  "sub_kind": "programming craft and software design",
+  "depth": "deep"
+ },
+ {
+  "name": "Software Craftsmanship",
+  "aliases": [
+   "McBreen Software Craftsmanship"
+  ],
+  "sub_kind": "programming craft and software design",
+  "depth": "deep"
+ },
+ {
+  "name": "Pattern Languages of Program Design",
+  "aliases": [
+   "PLoP",
+   "Pattern Languages of Program Design series"
+  ],
+  "sub_kind": "programming craft and software design",
+  "depth": "deep"
+ },
+ {
+  "name": "Pattern-Oriented Software Architecture",
+  "aliases": [
+   "POSA",
+   "Buschmann Pattern-Oriented Software Architecture"
+  ],
+  "sub_kind": "programming craft and software design",
+  "depth": "deep"
+ },
+ {
+  "name": "Smalltalk Best Practice Patterns",
+  "aliases": [
+   "Kent Beck Smalltalk Best Practice Patterns"
+  ],
+  "sub_kind": "programming craft and software design",
+  "depth": "deep"
+ },
+ {
+  "name": "Effective C++",
+  "aliases": [
+   "Meyers Effective C++"
+  ],
+  "sub_kind": "programming craft and software design",
+  "depth": "mid"
+ },
+ {
+  "name": "C Traps and Pitfalls",
+  "aliases": [
+   "Koenig C Traps and Pitfalls"
+  ],
+  "sub_kind": "programming craft and software design",
+  "depth": "deep"
+ },
+ {
+  "name": "Expert C Programming",
+  "aliases": [
+   "Deep C Secrets",
+   "Van der Linden Expert C Programming"
+  ],
+  "sub_kind": "programming craft and software design",
+  "depth": "deep"
+ },
+ {
+  "name": "Structured Programming",
+  "aliases": [
+   "Dahl Dijkstra Hoare Structured Programming"
+  ],
+  "sub_kind": "programming craft and software design",
+  "depth": "deep"
+ },
+ {
+  "name": "The Mythical Man-Month",
+  "aliases": [
+   "Mythical Man Month",
+   "Brooks Mythical Man-Month",
+   "MMM",
+   "Mythical Man-Month: Essays on Software Engineering"
+  ],
+  "sub_kind": "software engineering and projects",
+  "depth": "common"
+ },
+ {
+  "name": "Peopleware",
+  "aliases": [
+   "Peopleware: Productive Projects and Teams",
+   "DeMarco and Lister",
+   "Peopleware Productive Projects and Teams"
+  ],
+  "sub_kind": "software engineering and projects",
+  "depth": "common"
+ },
+ {
+  "name": "The Cathedral and the Bazaar",
+  "aliases": [
+   "Cathedral and the Bazaar",
+   "Raymond Cathedral and the Bazaar",
+   "CatB"
+  ],
+  "sub_kind": "software engineering and projects",
+  "depth": "common"
+ },
+ {
+  "name": "Rapid Development",
+  "aliases": [
+   "McConnell Rapid Development"
+  ],
+  "sub_kind": "software engineering and projects",
+  "depth": "mid"
+ },
+ {
+  "name": "The Design of Everyday Things",
+  "aliases": [
+   "Norman Design of Everyday Things",
+   "DOET"
+  ],
+  "sub_kind": "software engineering and projects",
+  "depth": "mid"
+ },
+ {
+  "name": "Accelerate",
+  "aliases": [
+   "Accelerate: The Science of Lean Software and DevOps",
+   "Forsgren Humble Kim Accelerate"
+  ],
+  "sub_kind": "software engineering and projects",
+  "depth": "mid"
+ },
+ {
+  "name": "The DevOps Handbook",
+  "aliases": [
+   "DevOps Handbook",
+   "Kim Humble Debois Willis DevOps Handbook"
+  ],
+  "sub_kind": "software engineering and projects",
+  "depth": "mid"
+ },
+ {
+  "name": "Site Reliability Engineering",
+  "aliases": [
+   "SRE book",
+   "Google SRE book",
+   "Site Reliability Engineering: How Google Runs Production Systems"
+  ],
+  "sub_kind": "software engineering and projects",
+  "depth": "mid"
+ },
+ {
+  "name": "Continuous Delivery",
+  "aliases": [
+   "Humble and Farley",
+   "Continuous Delivery: Reliable Software Releases through Build, Test, and Deployment Automation"
+  ],
+  "sub_kind": "software engineering and projects",
+  "depth": "mid"
+ },
+ {
+  "name": "Release It!",
+  "aliases": [
+   "Nygard Release It",
+   "Release It Design and Deploy Production-Ready Software"
+  ],
+  "sub_kind": "software engineering and projects",
+  "depth": "mid"
+ },
+ {
+  "name": "Agile Software Development, Principles, Patterns, and Practices",
+  "aliases": [
+   "PPP",
+   "Agile Software Development Principles Patterns and Practices",
+   "Uncle Bob PPP"
+  ],
+  "sub_kind": "software engineering and projects",
+  "depth": "deep"
+ },
+ {
+  "name": "Software Engineering: A Practitioner's Approach",
+  "aliases": [
+   "Pressman Software Engineering",
+   "Software Engineering A Practitioners Approach"
+  ],
+  "sub_kind": "software engineering and projects",
+  "depth": "mid"
+ },
+ {
+  "name": "Software Engineering",
+  "aliases": [
+   "Sommerville Software Engineering"
+  ],
+  "sub_kind": "software engineering and projects",
+  "depth": "mid"
+ },
+ {
+  "name": "The Unicorn Project",
+  "aliases": [
+   "Unicorn Project"
+  ],
+  "sub_kind": "software engineering and projects",
+  "depth": "deep"
+ },
+ {
+  "name": "Facts and Fallacies of Software Engineering",
+  "aliases": [
+   "Glass Facts and Fallacies"
+  ],
+  "sub_kind": "software engineering and projects",
+  "depth": "deep"
+ },
+ {
+  "name": "Death March",
+  "aliases": [
+   "Yourdon Death March"
+  ],
+  "sub_kind": "software engineering and projects",
+  "depth": "deep"
+ },
+ {
+  "name": "The Psychology of Computer Programming",
+  "aliases": [
+   "Weinberg Psychology of Computer Programming"
+  ],
+  "sub_kind": "software engineering and projects",
+  "depth": "deep"
+ },
+ {
+  "name": "Agile Estimating and Planning",
+  "aliases": [
+   "Cohn Agile Estimating and Planning"
+  ],
+  "sub_kind": "software engineering and projects",
+  "depth": "deep"
+ },
+ {
+  "name": "User Stories Applied",
+  "aliases": [
+   "Cohn User Stories Applied"
+  ],
+  "sub_kind": "software engineering and projects",
+  "depth": "deep"
+ },
+ {
+  "name": "Scrum: The Art of Doing Twice the Work in Half the Time",
+  "aliases": [
+   "Scrum Sutherland",
+   "Scrum The Art of Doing Twice the Work in Half the Time"
+  ],
+  "sub_kind": "software engineering and projects",
+  "depth": "deep"
+ },
+ {
+  "name": "Lean Software Development",
+  "aliases": [
+   "Poppendieck Lean Software Development"
+  ],
+  "sub_kind": "software engineering and projects",
+  "depth": "deep"
+ },
+ {
+  "name": "Software Estimation: Demystifying the Black Art",
+  "aliases": [
+   "McConnell Software Estimation",
+   "Software Estimation Demystifying the Black Art"
+  ],
+  "sub_kind": "software engineering and projects",
+  "depth": "deep"
+ },
+ {
+  "name": "The Lean Startup",
+  "aliases": [
+   "Lean Startup",
+   "Ries Lean Startup"
+  ],
+  "sub_kind": "software engineering and projects",
+  "depth": "deep"
+ },
+ {
+  "name": "Software Architecture in Practice",
+  "aliases": [
+   "Bass Clements Kazman"
+  ],
+  "sub_kind": "software engineering and projects",
+  "depth": "deep"
+ },
+ {
+  "name": "Building Microservices",
+  "aliases": [
+   "Newman Building Microservices"
+  ],
+  "sub_kind": "software engineering and projects",
+  "depth": "deep"
+ },
+ {
+  "name": "Code and Other Laws of Cyberspace",
+  "aliases": [
+   "Lessig Code and Other Laws of Cyberspace",
+   "Code is Law"
+  ],
+  "sub_kind": "software engineering and projects",
+  "depth": "deep"
+ },
+ {
+  "name": "Programming the Universe",
+  "aliases": [
+   "Seth Lloyd Programming the Universe"
+  ],
+  "sub_kind": "software engineering and projects",
+  "depth": "deep"
+ },
+ {
+  "name": "Code: The Hidden Language of Computer Hardware and Software",
+  "aliases": [
+   "Code",
+   "Petzold Code",
+   "Code Hidden Language",
+   "Code The Hidden Language of Computer Hardware and Software"
+  ],
+  "sub_kind": "explanatory books on computing",
+  "depth": "common"
+ },
+ {
+  "name": "Gödel, Escher, Bach: An Eternal Golden Braid",
+  "aliases": [
+   "GEB",
+   "Godel Escher Bach",
+   "Hofstadter GEB"
+  ],
+  "sub_kind": "explanatory books on computing",
+  "depth": "common"
+ },
+ {
+  "name": "The Soul of a New Machine",
+  "aliases": [
+   "Soul of a New Machine"
+  ],
+  "sub_kind": "explanatory books on computing",
+  "depth": "deep"
+ },
+ {
+  "name": "But How Do It Know?",
+  "aliases": [
+   "But How Do It Know",
+   "Scott Clark But How Do It Know"
+  ],
+  "sub_kind": "explanatory books on computing",
+  "depth": "deep"
+ },
+ {
+  "name": "The Nature of Code",
+  "aliases": [
+   "Shiffman Nature of Code"
+  ],
+  "sub_kind": "explanatory books on computing",
+  "depth": "deep"
+ },
+ {
+  "name": "The Elements of Computing Systems",
+  "aliases": [
+   "Nand2Tetris",
+   "Nand to Tetris",
+   "Nisan Schocken"
+  ],
+  "sub_kind": "explanatory books on computing",
+  "depth": "mid"
+ },
+ {
+  "name": "Algorithms to Live By",
+  "aliases": [
+   "Christian Griffiths Algorithms to Live By"
+  ],
+  "sub_kind": "explanatory books on computing",
+  "depth": "mid"
+ },
+ {
+  "name": "The Pattern on the Stone",
+  "aliases": [
+   "Pattern on the Stone",
+   "Hillis Pattern on the Stone"
+  ],
+  "sub_kind": "explanatory books on computing",
+  "depth": "deep"
+ },
+ {
+  "name": "The Annotated C# Standard",
+  "aliases": [
+   "Annotated C# Standard"
+  ],
+  "sub_kind": "explanatory books on computing",
+  "depth": "deep"
+ },
+ {
+  "name": "Turing's Cathedral",
+  "aliases": [
+   "Turings Cathedral",
+   "Dyson Turing's Cathedral"
+  ],
+  "sub_kind": "explanatory books on computing",
+  "depth": "deep"
+ },
+ {
+  "name": "The Information",
+  "aliases": [
+   "Gleick The Information",
+   "The Information: A History, a Theory, a Flood"
+  ],
+  "sub_kind": "explanatory books on computing",
+  "depth": "deep"
+ },
+ {
+  "name": "The New Hacker's Dictionary",
+  "aliases": [
+   "New Hackers Dictionary",
+   "Jargon File book"
+  ],
+  "sub_kind": "explanatory books on computing",
+  "depth": "deep"
+ },
+ {
+  "name": "Computer Lib/Dream Machines",
+  "aliases": [
+   "Computer Lib",
+   "Dream Machines",
+   "Ted Nelson Computer Lib"
+  ],
+  "sub_kind": "explanatory books on computing",
+  "depth": "deep"
+ },
+ {
+  "name": "The Computer and the Brain",
+  "aliases": [
+   "Computer and the Brain",
+   "von Neumann Computer and the Brain"
+  ],
+  "sub_kind": "explanatory books on computing",
+  "depth": "deep"
+ },
+ {
+  "name": "The Mind's I",
+  "aliases": [
+   "Minds I",
+   "Hofstadter Dennett Mind's I"
+  ],
+  "sub_kind": "explanatory books on computing",
+  "depth": "deep"
+ },
+ {
+  "name": "Fluid Concepts and Creative Analogies",
+  "aliases": [
+   "Hofstadter Fluid Concepts"
+  ],
+  "sub_kind": "explanatory books on computing",
+  "depth": "deep"
+ },
+ {
+  "name": "I Am a Strange Loop",
+  "aliases": [
+   "Strange Loop",
+   "Hofstadter I Am a Strange Loop"
+  ],
+  "sub_kind": "explanatory books on computing",
+  "depth": "deep"
+ },
+ {
+  "name": "The Cuckoo's Egg",
+  "aliases": [
+   "Cuckoos Egg",
+   "Stoll Cuckoo's Egg"
+  ],
+  "sub_kind": "explanatory books on computing",
+  "depth": "deep"
+ }
+]

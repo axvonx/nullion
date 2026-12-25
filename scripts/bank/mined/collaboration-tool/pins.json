@@ -1,0 +1,66 @@
+{
+ "bitflip": {
+  "name": "MacProject",
+  "why": "first: MacProject was an early Macintosh application that Apple published in 1985; Debra Willrett wrote it, and it was later sold as Claris MacProject."
+ },
+ "womm": [],
+ "womm_none": "the sceptic dropped every proposed pick (below)",
+ "contenders": {
+  "bitflip": [
+   {
+    "name": "Stride",
+    "why": "cautionary: Atlassian launched Stride in 2017 to compete with Slack, then shut it down in 2019 after selling the intellectual property of Stride and HipChat to Slack, its rival."
+   }
+  ],
+  "womm": [
+   {
+    "name": "Lotus Notes",
+    "kind": "joke",
+    "why": "Veterans type it to get a groan, given its long reputation as software people loved to hate, though some would still enter it sincerely."
+   },
+   {
+    "name": "Phabricator",
+    "kind": "insider",
+    "why": "Insiders type it to signal knowledge of Facebook-born engineering tooling, though its former users would also enter it sincerely."
+   }
+  ]
+ },
+ "bitflip_judge": {
+  "current": {
+   "member": true,
+   "member_why": "A desktop project management application (Gantt and PERT scheduling), the same kind as Microsoft Project.",
+   "verdict": "pass",
+   "kind": "first",
+   "famous_for": "MacProject was an early Macintosh application that Apple published in 1985; Debra Willrett wrote it, and it was later sold as Claris MacProject.",
+   "why": "The strongest case against it is that it is a forgotten desktop product, but it has a real origin story as one of Apple's first Mac applications. Players reach for Jira, Trello or Microsoft Project; almost nobody types a 1980s Apple scheduler."
+  },
+  "contenders": [
+   {
+    "name": "MacProject",
+    "member": true,
+    "member_why": "A desktop project manager with Gantt and PERT charts.",
+    "kind": "first",
+    "famous_for": "MacProject was an early Macintosh application that Apple published in 1985; Debra Willrett wrote it, and it was later sold as Claris MacProject.",
+    "why": "A defunct 1980s Mac product that players never type, yet Mac and history fans recognise it at once."
+   },
+   {
+    "name": "Stride",
+    "member": true,
+    "member_why": "Atlassian's team chat and collaboration app, which succeeded HipChat.",
+    "kind": "cautionary",
+    "famous_for": "Atlassian launched Stride in 2017 to compete with Slack, then shut it down in 2019 after selling the intellectual property of Stride and HipChat to Slack, its rival.",
+    "why": "Its short life means few players remember it, but the story of selling it to its rival is well known."
+   }
+  ],
+  "recommended": "MacProject",
+  "tricky": false
+ },
+ "womm_dropped": [
+  {
+   "name": "Google Wave",
+   "kind": "joke",
+   "why": "A show-off types it as a wink at Google's hyped 2009 collaboration tool that famously baffled users and was dropped within about a year.",
+   "sceptic": "Strongest case it is normal: almost nobody types it sincerely as a task tracker, and it was a communication/collaboration tool rather than a project tracker; but its reputation as a famous flop is real and recognised, yet as an answer to this category it is a stretch (a wink at best, not the field's known in-joke for task tracking), so I would not bet the owner agrees; dropped."
+  }
+ ]
+}

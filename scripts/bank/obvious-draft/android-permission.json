@@ -1,0 +1,194 @@
+[
+ {
+  "name": "INTERNET",
+  "aliases": [
+   "android.permission.INTERNET"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "ACCESS_NETWORK_STATE",
+  "aliases": [
+   "android.permission.ACCESS_NETWORK_STATE",
+   "network state"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "WAKE_LOCK",
+  "aliases": [
+   "android.permission.WAKE_LOCK",
+   "wakelock"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "VIBRATE",
+  "aliases": [
+   "android.permission.VIBRATE"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "NFC",
+  "aliases": [
+   "android.permission.NFC"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "BLUETOOTH",
+  "aliases": [
+   "android.permission.BLUETOOTH"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "RECEIVE_BOOT_COMPLETED",
+  "aliases": [
+   "android.permission.RECEIVE_BOOT_COMPLETED",
+   "boot completed"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "FOREGROUND_SERVICE",
+  "aliases": [
+   "android.permission.FOREGROUND_SERVICE"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "ACCESS_WIFI_STATE",
+  "aliases": [
+   "android.permission.ACCESS_WIFI_STATE"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "CAMERA",
+  "aliases": [
+   "android.permission.CAMERA",
+   "camera"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "ACCESS_FINE_LOCATION",
+  "aliases": [
+   "android.permission.ACCESS_FINE_LOCATION",
+   "fine location"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "RECORD_AUDIO",
+  "aliases": [
+   "android.permission.RECORD_AUDIO",
+   "microphone"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "READ_CONTACTS",
+  "aliases": [
+   "android.permission.READ_CONTACTS"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "ACCESS_COARSE_LOCATION",
+  "aliases": [
+   "android.permission.ACCESS_COARSE_LOCATION",
+   "coarse location"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "SEND_SMS",
+  "aliases": [
+   "android.permission.SEND_SMS"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "POST_NOTIFICATIONS",
+  "aliases": [
+   "android.permission.POST_NOTIFICATIONS",
+   "notifications"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "BLUETOOTH_CONNECT",
+  "aliases": [
+   "android.permission.BLUETOOTH_CONNECT"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "READ_SMS",
+  "aliases": [
+   "android.permission.READ_SMS"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "WRITE_CONTACTS",
+  "aliases": [
+   "android.permission.WRITE_CONTACTS"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "READ_PHONE_STATE",
+  "aliases": [
+   "android.permission.READ_PHONE_STATE"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "CALL_PHONE",
+  "aliases": [
+   "android.permission.CALL_PHONE"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "SYSTEM_ALERT_WINDOW",
+  "aliases": [
+   "android.permission.SYSTEM_ALERT_WINDOW",
+   "display over other apps",
+   "draw over other apps"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "READ_EXTERNAL_STORAGE",
+  "aliases": [
+   "android.permission.READ_EXTERNAL_STORAGE"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "WRITE_EXTERNAL_STORAGE",
+  "aliases": [
+   "android.permission.WRITE_EXTERNAL_STORAGE"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "READ_EXTERNAL_STORAGE",
+  "aliases": [
+   "android.permission.READ_EXTERNAL_STORAGE"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "WRITE_EXTERNAL_STORAGE",
+  "aliases": [
+   "android.permission.WRITE_EXTERNAL_STORAGE"
+  ],
+  "tier": "off-by-one"
+ }
+]

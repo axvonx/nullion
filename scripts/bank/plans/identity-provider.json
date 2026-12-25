@@ -1,0 +1,99 @@
+{
+ "listings": [
+  {
+   "repo": "dexidp/dex",
+   "path": "connector",
+   "type": "dir"
+  },
+  {
+   "repo": "nextauthjs/next-auth",
+   "path": "packages/core/src/providers",
+   "type": "file",
+   "exclude": "^(index|credentials|email|webauthn|passkey|oauth|provider-types)"
+  },
+  {
+   "repo": "python-social-auth/social-core",
+   "path": "social_core/backends",
+   "type": "file",
+   "exclude": "^(__init__|base|utils|legacy|oauth|open_id|username|email)"
+  },
+  {
+   "repo": "oauth2-proxy/oauth2-proxy",
+   "path": "providers",
+   "type": "file",
+   "exclude": "(_test$|^provider|util|^internal)"
+  }
+ ],
+ "wiki": [
+  "Category:Directory services",
+  "Category:Federated identity",
+  "Category:Identity management systems",
+  "Category:Access control software",
+  "Category:Computer security software",
+  "Category:Cloud applications",
+  "Category:Enterprise software"
+ ],
+ "wikilist": [
+  "List of LDAP software",
+  "List of single sign-on implementations",
+  "List of OAuth providers",
+  "SAML-based products and services"
+ ],
+ "context": [
+  "single sign-on",
+  "SSO",
+  "identity",
+  "authentication",
+  "directory",
+  "LDAP",
+  "SAML"
+ ],
+ "covers": {
+  "directory services and servers": [
+   "Category:Directory services",
+   "List of LDAP software"
+  ],
+  "workforce identity, SSO and federation": [
+   "Category:Federated identity",
+   "Category:Identity management systems",
+   "Category:Computer security software",
+   "Category:Access control software",
+   "List of single sign-on implementations",
+   "SAML-based products and services",
+   "dexidp/dex/connector",
+   "oauth2-proxy/oauth2-proxy/providers"
+  ],
+  "hosted developer auth and customer identity (CIAM)": [
+   "nextauthjs/next-auth/packages/core/src/providers",
+   "python-social-auth/social-core/social_core/backends",
+   "Category:Cloud applications",
+   "List of single sign-on implementations",
+   "List of OAuth providers"
+  ],
+  "cloud identity and IAM services": [
+   "Category:Cloud applications",
+   "Category:Identity management systems",
+   "Category:Federated identity",
+   "SAML-based products and services"
+  ],
+  "vendor sign-in services": [
+   "Category:Federated identity",
+   "List of OAuth providers",
+   "nextauthjs/next-auth/packages/core/src/providers",
+   "python-social-auth/social-core/social_core/backends"
+  ],
+  "authentication servers and identity domains": [
+   "Category:Directory services",
+   "Category:Computer security software",
+   "List of LDAP software",
+   "List of single sign-on implementations"
+  ],
+  "identity governance and MFA with SSO or directory features": [
+   "Category:Identity management systems",
+   "Category:Access control software",
+   "Category:Computer security software",
+   "Category:Enterprise software",
+   "SAML-based products and services"
+  ]
+ }
+}

@@ -1,0 +1,705 @@
+{
+ "file-extension": [
+  {
+   "name": ".daa",
+   "aliases": [
+    "daa"
+   ],
+   "judge": "heisenbug",
+   "why": "PowerISO disk image"
+  },
+  {
+   "name": ".mdf",
+   "aliases": [
+    "mdf"
+   ],
+   "judge": "race",
+   "why": "Disc image; SQL Server data"
+  },
+  {
+   "name": ".hc",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "VeraCrypt volume; HolyC source"
+  },
+  {
+   "name": ".ora",
+   "aliases": [
+    "ora"
+   ],
+   "judge": "race",
+   "why": "Oracle configuration files"
+  },
+  {
+   "name": ".3ds",
+   "aliases": [
+    "3ds"
+   ],
+   "judge": "race",
+   "confidence": "low",
+   "why": "ROM use; mainly 3D model"
+  },
+  {
+   "name": ".cci",
+   "aliases": [
+    "cci"
+   ],
+   "judge": "heisenbug",
+   "why": "3DS cartridge image"
+  },
+  {
+   "name": ".ampl",
+   "aliases": [
+    "ampl"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "AMPL usually uses .mod"
+  },
+  {
+   "name": ".bar",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Deployment and BlackBerry app package"
+  },
+  {
+   "name": ".c--",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Sphinx C-- source; evidence mismatched"
+  },
+  {
+   "name": ".h--",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Sphinx C-- header; thin evidence"
+  },
+  {
+   "name": ".cob",
+   "aliases": [
+    "cob"
+   ],
+   "judge": "race",
+   "why": "COBOL source"
+  },
+  {
+   "name": ".cls",
+   "aliases": [
+    "cls"
+   ],
+   "judge": "race",
+   "why": "Class source files"
+  },
+  {
+   "name": ".diff",
+   "aliases": [
+    "diff file"
+   ],
+   "judge": "leak",
+   "confidence": "low",
+   "why": "Patch text; borderline kind"
+  },
+  {
+   "name": ".dvc",
+   "aliases": [
+    "dvc"
+   ],
+   "judge": "heisenbug",
+   "why": "DVC YAML config pointer"
+  },
+  {
+   "name": ".ebd",
+   "aliases": [
+    "ebd"
+   ],
+   "judge": "heisenbug",
+   "why": "Windows boot disk system files"
+  },
+  {
+   "name": ".f",
+   "aliases": [],
+   "judge": "race",
+   "why": "Fortran source"
+  },
+  {
+   "name": ".frm",
+   "aliases": [
+    "frm"
+   ],
+   "judge": "race",
+   "why": "MySQL table definition; VB form"
+  },
+  {
+   "name": ".gmez",
+   "aliases": [
+    "gmez"
+   ],
+   "judge": "heisenbug",
+   "why": "GameMaker extension package"
+  },
+  {
+   "name": ".jbeam",
+   "aliases": [
+    "jbeam"
+   ],
+   "judge": "heisenbug",
+   "why": "BeamNG JSON configuration"
+  },
+  {
+   "name": ".klc",
+   "aliases": [
+    "klc"
+   ],
+   "judge": "heisenbug",
+   "why": "Keyboard layout source"
+  },
+  {
+   "name": ".lsp",
+   "aliases": [
+    "lsp"
+   ],
+   "judge": "race",
+   "why": "Lisp source"
+  },
+  {
+   "name": ".mcaddon",
+   "aliases": [
+    "mcaddon"
+   ],
+   "judge": "heisenbug",
+   "why": "Installable Minecraft add-on package"
+  },
+  {
+   "name": ".mcmeta",
+   "aliases": [
+    "mcmeta"
+   ],
+   "judge": "heisenbug",
+   "why": "Minecraft pack configuration"
+  },
+  {
+   "name": ".mcfunction",
+   "aliases": [
+    "mcfunction"
+   ],
+   "judge": "heisenbug",
+   "why": "Minecraft script"
+  },
+  {
+   "name": ".mcpack",
+   "aliases": [
+    "mcpack"
+   ],
+   "judge": "heisenbug",
+   "why": "Installable Minecraft pack"
+  },
+  {
+   "name": ".mlx",
+   "aliases": [
+    "mlx"
+   ],
+   "judge": "heisenbug",
+   "why": "MATLAB live script"
+  },
+  {
+   "name": ".p8",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "PICO-8 game program"
+  },
+  {
+   "name": ".pbl",
+   "aliases": [
+    "pbl"
+   ],
+   "judge": "heisenbug",
+   "why": "PowerBuilder library"
+  },
+  {
+   "name": ".pde",
+   "aliases": [
+    "pde"
+   ],
+   "judge": "heisenbug",
+   "why": "Processing source"
+  },
+  {
+   "name": ".pgm",
+   "aliases": [
+    "pgm"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Vague program use; mainly image"
+  },
+  {
+   "name": ".pie",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "GlovePIE script"
+  },
+  {
+   "name": ".pit",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Samsung partition table file"
+  },
+  {
+   "name": ".sick",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Very obscure source format"
+  },
+  {
+   "name": ".spz",
+   "aliases": [
+    "spz"
+   ],
+   "judge": "heisenbug",
+   "why": "Crestron compiled program"
+  },
+  {
+   "name": ".ump",
+   "aliases": [
+    "ump"
+   ],
+   "judge": "heisenbug",
+   "why": "Umple source"
+  },
+  {
+   "name": ".url",
+   "aliases": [
+    "url"
+   ],
+   "judge": "race",
+   "why": "Windows shortcut file"
+  },
+  {
+   "name": ".v64",
+   "aliases": [
+    "v64"
+   ],
+   "judge": "heisenbug",
+   "why": "N64 ROM image"
+  },
+  {
+   "name": ".vi",
+   "aliases": [],
+   "judge": "race",
+   "why": "LabVIEW program"
+  },
+  {
+   "name": ".vmcx",
+   "aliases": [
+    "vmcx"
+   ],
+   "judge": "heisenbug",
+   "why": "Hyper-V machine configuration"
+  },
+  {
+   "name": ".vsto",
+   "aliases": [
+    "vsto"
+   ],
+   "judge": "heisenbug",
+   "why": "Office add-in manifest"
+  },
+  {
+   "name": ".zrx",
+   "aliases": [
+    "zrx"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "ZOC REXX script, thin evidence"
+  },
+  {
+   "name": ".zs",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "CraftTweaker ZenScript script"
+  },
+  {
+   "name": ".mds",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Media Descriptor disk image"
+  },
+  {
+   "name": ".sparseimage",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "macOS sparse disk image"
+  },
+  {
+   "name": ".c++",
+   "aliases": [],
+   "judge": "race",
+   "why": "Real C++ source variant"
+  },
+  {
+   "name": ".d",
+   "aliases": [],
+   "judge": "race",
+   "why": "D source, make dependencies"
+  },
+  {
+   "name": ".efe",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Ensoniq image or instrument file"
+  },
+  {
+   "name": ".e",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Eiffel source file"
+  },
+  {
+   "name": ".ftn",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Fortran source variant"
+  },
+  {
+   "name": ".hdi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "PC-98 hard disk image"
+  },
+  {
+   "name": ".hprof",
+   "aliases": [],
+   "judge": "race",
+   "why": "Java heap dump file"
+  },
+  {
+   "name": ".jav",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Short Java source variant"
+  },
+  {
+   "name": ".mo",
+   "aliases": [],
+   "judge": "race",
+   "why": "Compiled gettext catalog, Modelica source"
+  },
+  {
+   "name": ".m2",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Modula-2 source; evidence differs"
+  },
+  {
+   "name": ".pro",
+   "aliases": [],
+   "judge": "race",
+   "why": "Prolog source, Qt project"
+  },
+  {
+   "name": ".xsl",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "Transform code, yet stylesheet"
+  },
+  {
+   "name": ".js",
+   "aliases": [
+    "._js"
+   ],
+   "judge": "npe",
+   "why": "JavaScript; ._js punctuation variant"
+  },
+  {
+   "name": ".aux",
+   "aliases": [],
+   "judge": "race",
+   "why": "LaTeX auxiliary build file"
+  },
+  {
+   "name": ".coffee",
+   "aliases": [],
+   "judge": "leak",
+   "why": "CoffeeScript source"
+  },
+  {
+   "name": ".dtx",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Documented LaTeX package source"
+  },
+  {
+   "name": ".fea",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "OpenType feature source"
+  },
+  {
+   "name": ".geo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Geometry shader source"
+  },
+  {
+   "name": ".lbx",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Biblatex localisation code"
+  },
+  {
+   "name": ".ls",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "LiveScript source"
+  },
+  {
+   "name": ".ma",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Mathematica code or Maya scene"
+  },
+  {
+   "name": ".mkii",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "ConTeXt MkII source"
+  },
+  {
+   "name": ".mkiv",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "ConTeXt MkIV source"
+  },
+  {
+   "name": ".mkvi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "ConTeXt MkVI source"
+  },
+  {
+   "name": ".pytb",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Python traceback, log-like file"
+  },
+  {
+   "name": ".reek",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Reek YAML config, mostly dotfile"
+  },
+  {
+   "name": ".scrbl",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Racket source, but documentation-oriented"
+  },
+  {
+   "name": ".sty",
+   "aliases": [],
+   "judge": "race",
+   "why": "LaTeX package of loadable macros"
+  },
+  {
+   "name": ".svx",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "mdsvex component, Markdown hybrid"
+  },
+  {
+   "name": ".diff",
+   "aliases": [],
+   "judge": "leak",
+   "confidence": "low",
+   "why": "Patch file, kind unclear"
+  },
+  {
+   "name": ".patch",
+   "aliases": [],
+   "judge": "leak",
+   "confidence": "low",
+   "why": "Patch file, kind unclear"
+  },
+  {
+   "name": ".asc",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "Armored keys or AGS script"
+  },
+  {
+   "name": ".dot",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "Graphviz source, diagram format"
+  },
+  {
+   "name": ".pub",
+   "aliases": [],
+   "judge": "race",
+   "why": "SSH public key system file"
+  },
+  {
+   "name": ".OutJob",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Altium output job configuration"
+  },
+  {
+   "name": ".PrjPCB",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Altium project configuration"
+  },
+  {
+   "name": ".darcspatch",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Darcs patch, kind unclear"
+  },
+  {
+   "name": ".dpatch",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Patch file, kind unclear"
+  },
+  {
+   "name": ".iuml",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "PlantUML include, diagram source"
+  },
+  {
+   "name": ".lektorproject",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Lektor project configuration file"
+  },
+  {
+   "name": ".mdpolicy",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "XML policy file, obscure"
+  },
+  {
+   "name": ".mermaid",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Diagram source, kind unclear"
+  },
+  {
+   "name": ".meta",
+   "aliases": [],
+   "judge": "race",
+   "why": "Unity asset metadata configuration"
+  },
+  {
+   "name": ".meta4",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Metalink download metadata"
+  },
+  {
+   "name": ".mmd",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Mermaid diagram source"
+  },
+  {
+   "name": ".msg",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "ROS interface source; also email"
+  },
+  {
+   "name": ".numpy",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Registry-listed Python source variant"
+  },
+  {
+   "name": ".numpyw",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Registry-listed Python source variant"
+  },
+  {
+   "name": ".numsc",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Registry-listed Python source variant"
+  },
+  {
+   "name": ".plantuml",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Diagram source, kind unclear"
+  },
+  {
+   "name": ".puml",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Diagram source, kind unclear"
+  },
+  {
+   "name": ".sra",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "PowerBuilder application source file"
+  },
+  {
+   "name": ".tmac",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "troff macro package source"
+  },
+  {
+   "name": ".vbhtml",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Razor VB code, HTML template"
+  },
+  {
+   "name": ".yaml-tmlanguage",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "editor grammar definition config file"
+  },
+  {
+   "name": ".xm",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Logos tweak source file"
+  }
+ ]
+}

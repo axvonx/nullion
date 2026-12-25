@@ -1,0 +1,281 @@
+{
+ "robot": [
+  {
+   "name": "ASIMO",
+   "aliases": [
+    "Honda ASIMO"
+   ],
+   "judge": "off-by-one",
+   "why": "Honda's humanoid robot",
+   "n": [
+    1
+   ]
+  },
+  {
+   "name": "AIBO",
+   "aliases": [
+    "Sony AIBO"
+   ],
+   "judge": "npe",
+   "why": "Sony's robot dog line",
+   "n": [
+    2
+   ]
+  },
+  {
+   "name": "Sophia",
+   "aliases": [
+    "Sophia the Robot"
+   ],
+   "judge": "npe",
+   "why": "Hanson Robotics humanoid",
+   "n": [
+    3
+   ]
+  },
+  {
+   "name": "da Vinci",
+   "aliases": [
+    "da Vinci Surgical System"
+   ],
+   "judge": "leak",
+   "why": "Teleoperated surgical robot",
+   "n": [
+    4
+   ]
+  },
+  {
+   "name": "HumanPlus",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "May be system, not robot",
+   "n": [
+    5
+   ]
+  },
+  {
+   "name": "Baxter",
+   "aliases": [
+    "Rethink Baxter"
+   ],
+   "judge": "race",
+   "why": "Rethink's collaborative robot",
+   "n": [
+    6
+   ]
+  },
+  {
+   "name": "PUMA",
+   "aliases": [
+    "Unimation PUMA",
+    "PUMA 560"
+   ],
+   "judge": "race",
+   "why": "Unimation industrial arm",
+   "n": [
+    7
+   ]
+  },
+  {
+   "name": "Kismet",
+   "aliases": [],
+   "judge": "race",
+   "why": "MIT social robot head",
+   "n": [
+    8
+   ]
+  },
+  {
+   "name": "PARO",
+   "aliases": [],
+   "judge": "race",
+   "why": "Therapeutic seal robot",
+   "n": [
+    9
+   ]
+  },
+  {
+   "name": "WABOT-1",
+   "aliases": [
+    "WABOT"
+   ],
+   "judge": "heisenbug",
+   "why": "Waseda's early humanoid",
+   "n": [
+    10
+   ]
+  },
+  {
+   "name": "Stanford Cart",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Early autonomous research vehicle",
+   "n": [
+    11
+   ]
+  },
+  {
+   "name": "Elektro",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Westinghouse's 1939 robot",
+   "n": [
+    12
+   ]
+  },
+  {
+   "name": "Nereus",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Robotic underwater research vehicle",
+   "n": [
+    13
+   ]
+  },
+  {
+   "name": "Stanley",
+   "aliases": [],
+   "judge": "race",
+   "why": "Stanford's Grand Challenge vehicle",
+   "n": [
+    14
+   ]
+  },
+  {
+   "name": "Cozmo",
+   "aliases": [
+    "Anki Cozmo"
+   ],
+   "judge": "race",
+   "why": "Anki consumer robot",
+   "n": [
+    15
+   ]
+  },
+  {
+   "name": "Braava",
+   "aliases": [
+    "iRobot Braava"
+   ],
+   "judge": "race",
+   "why": "iRobot mopping robot line",
+   "n": [
+    16
+   ]
+  },
+  {
+   "name": "Kiva",
+   "aliases": [
+    "Kiva robot"
+   ],
+   "judge": "race",
+   "why": "Warehouse drive robot",
+   "n": [
+    17
+   ]
+  },
+  {
+   "name": "TUG",
+   "aliases": [
+    "Aethon TUG"
+   ],
+   "judge": "heisenbug",
+   "why": "Aethon hospital delivery robot",
+   "n": [
+    18
+   ]
+  },
+  {
+   "name": "Arduino Robot",
+   "aliases": [],
+   "judge": "race",
+   "why": "Scope names this product",
+   "n": [
+    19
+   ]
+  },
+  {
+   "name": "ROBOTIS OP3",
+   "aliases": [
+    "OP3"
+   ],
+   "judge": "heisenbug",
+   "why": "Research humanoid model",
+   "n": [
+    20
+   ]
+  },
+  {
+   "name": "Unitree Go1",
+   "aliases": [],
+   "judge": "race",
+   "why": "Unitree quadruped model",
+   "n": [
+    21
+   ]
+  },
+  {
+   "name": "UR10",
+   "aliases": [
+    "UR10e",
+    "Universal Robots UR10"
+   ],
+   "judge": "race",
+   "why": "Universal Robots cobot arm",
+   "n": [
+    22
+   ]
+  },
+  {
+   "name": "Lyappa arm",
+   "aliases": [
+    "Lyappa"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Mir docking arm; robot status unclear",
+   "n": [
+    23
+   ]
+  },
+  {
+   "name": "Lunokhod 0",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Built rover, lost at launch",
+   "n": [
+    24
+   ]
+  },
+  {
+   "name": "Lunokhod 2",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Soviet lunar rover",
+   "n": [
+    25
+   ]
+  },
+  {
+   "name": "Lunokhod 3",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Built rover, never launched",
+   "n": [
+    26
+   ]
+  },
+  {
+   "name": "Yutu-2",
+   "aliases": [
+    "Yutu 2"
+   ],
+   "judge": "heisenbug",
+   "why": "Chinese lunar rover",
+   "n": [
+    27
+   ]
+  }
+ ]
+}

@@ -1,0 +1,72 @@
+{
+ "listings": [
+  {
+   "repo": "google-deepmind/mujoco_menagerie",
+   "path": "",
+   "type": "dir",
+   "exclude": "^(\\.|assets$)"
+  }
+ ],
+ "wiki": [
+  "Category:IRobot",
+  "Category:Space robots",
+  "Category:Space program of Canada",
+  "Category:Robotic manipulators"
+ ],
+ "wikilist": [
+  "Robot Hall of Fame",
+  "History of robots",
+  "Humanoid robot",
+  "Industrial robot",
+  "Domestic robot",
+  "Rover (space exploration)",
+  "Robot-assisted surgery",
+  "Boston Dynamics",
+  "Lego Mindstorms",
+  "Autonomous underwater vehicle"
+ ],
+ "context": [
+  "robot",
+  "robotic",
+  "robotics",
+  "rover"
+ ],
+ "covers": {
+  "industrial and collaborative robots": [
+   "Industrial robot",
+   "History of robots",
+   "Robot Hall of Fame",
+   "google-deepmind/mujoco_menagerie/",
+   "Category:Robotic manipulators"
+  ],
+  "medical, service and warehouse robots": [
+   "Robot-assisted surgery",
+   "Domestic robot",
+   "Robot Hall of Fame",
+   "History of robots"
+  ],
+  "research and historic robots": [
+   "History of robots",
+   "Robot Hall of Fame",
+   "Humanoid robot",
+   "Autonomous underwater vehicle"
+  ],
+  "humanoid and legged robots": [
+   "Humanoid robot",
+   "Boston Dynamics",
+   "google-deepmind/mujoco_menagerie/"
+  ],
+  "consumer robots and robot lines": [
+   "Category:IRobot",
+   "Domestic robot",
+   "Lego Mindstorms",
+   "Robot Hall of Fame"
+  ],
+  "space robots and planetary rovers": [
+   "Category:Space robots",
+   "Category:Space program of Canada",
+   "Category:Robotic manipulators",
+   "Rover (space exploration)"
+  ]
+ }
+}

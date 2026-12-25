@@ -1,0 +1,60 @@
+{
+ "bitflip": {
+  "name": "bless",
+  "why": "oddity: Its name comes from classic Mac OS, where the System Folder was 'blessed' by recording its ID in the volume header so the Mac could boot from it."
+ },
+ "womm": [],
+ "womm_none": "say, caffeinate, pbcopy and mdfind are popular tips that an ordinary tech-literate Mac user would type sincerely, and no rarer command has a nameable reputation as the show-off answer.",
+ "contenders": {
+  "bitflip": [
+   {
+    "name": "srm",
+    "why": "cautionary: Apple removed srm in macOS Sierra (10.12), after dropping Secure Empty Trash in El Capitan, because overwriting files cannot reliably erase data on SSD flash storage."
+   },
+   {
+    "name": "dot_clean",
+    "why": "oddity: It cleans up the '._' AppleDouble files that macOS writes to non-Mac drives to store resource forks and metadata, which puzzle Windows and Linux users."
+   }
+  ],
+  "womm": []
+ },
+ "bitflip_judge": {
+  "current": {
+   "member": true,
+   "member_why": "An Apple-specific command shipped with macOS that sets the startup disk and boot files; Linux has no standard bless command.",
+   "verdict": "pass",
+   "kind": "oddity",
+   "famous_for": "Its name comes from classic Mac OS, where the active System Folder was 'blessed': its ID was recorded in the volume header so the Mac could find it and boot from it.",
+   "why": "Strongest case against: it is merely an obscure boot utility. But almost no player types it, since most people pick the startup disk in System Settings or the boot picker. Its religious-sounding name, carried over from classic Mac OS, gives it a real story."
+  },
+  "contenders": [
+   {
+    "name": "bless",
+    "member": true,
+    "member_why": "Apple-specific macOS command for choosing the startup volume and blessing boot folders.",
+    "kind": "oddity",
+    "famous_for": "Its name comes from classic Mac OS, where the System Folder was 'blessed' by recording its ID in the volume header so the Mac could boot from it.",
+    "why": "It is a low-level boot tool that ordinary users never run, so few players reach for it."
+   },
+   {
+    "name": "srm",
+    "member": true,
+    "member_why": "Secure-remove command that shipped with Mac OS X; removed but still a member, since the scope counts removed commands.",
+    "kind": "cautionary",
+    "famous_for": "Apple removed srm in macOS Sierra (10.12), after dropping Secure Empty Trash in El Capitan, because overwriting files cannot reliably erase data on SSD flash storage.",
+    "why": "It was removed years ago and few players remember that it was Mac-specific."
+   },
+   {
+    "name": "dot_clean",
+    "member": true,
+    "member_why": "Apple-specific macOS command that merges or removes AppleDouble '._' files.",
+    "kind": "oddity",
+    "famous_for": "It cleans up the '._' AppleDouble files that macOS writes to non-Mac drives to store resource forks and metadata, which puzzle Windows and Linux users.",
+    "why": "It is a niche maintenance tool that almost nobody types."
+   }
+  ],
+  "recommended": "bless",
+  "tricky": false
+ },
+ "womm_dropped": []
+}

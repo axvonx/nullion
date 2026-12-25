@@ -1,0 +1,446 @@
+{
+ ".3ds": [
+  {
+   "source": "unknown",
+   "via": "score-candidates.py (low confidence after escalation)",
+   "when": "2026-12-24"
+  }
+ ],
+ ".OutJob": [
+  {
+   "source": "batch-01.txt line 35",
+   "text": ".OutJob",
+   "under": "src/linguist/lib/linguist/languages.yml (registry lines)",
+   "via": "score-candidates.py (low confidence after escalation)",
+   "when": "2026-12-24"
+  }
+ ],
+ ".PrjPCB": [
+  {
+   "source": "batch-01.txt line 37",
+   "text": ".PrjPCB",
+   "under": "src/linguist/lib/linguist/languages.yml (registry lines)",
+   "via": "score-candidates.py (low confidence after escalation)",
+   "when": "2026-12-24"
+  }
+ ],
+ ".aab": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-24"
+  }
+ ],
+ ".appx": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-24"
+  }
+ ],
+ ".asc": [
+  {
+   "source": "batch-01.txt line 99",
+   "text": ".asc",
+   "under": "src/linguist/lib/linguist/languages.yml (registry lines)",
+   "via": "score-candidates.py (low confidence after escalation)",
+   "when": "2026-12-24"
+  }
+ ],
+ ".bundle": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-24"
+  }
+ ],
+ ".cat": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-24"
+  }
+ ],
+ ".crx": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-24"
+  }
+ ],
+ ".d64": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-24"
+  }
+ ],
+ ".darcspatch": [
+  {
+   "source": "batch-01.txt line 332",
+   "text": ".darcspatch",
+   "under": "src/linguist/lib/linguist/languages.yml (registry lines)",
+   "via": "score-candidates.py (low confidence after escalation)",
+   "when": "2026-12-24"
+  }
+ ],
+ ".diff": [
+  {
+   "source": "batch-01.txt line 349",
+   "text": ".diff",
+   "under": "src/linguist/lib/linguist/languages.yml (registry lines)",
+   "via": "score-candidates.py (low confidence after escalation)",
+   "when": "2026-12-24"
+  }
+ ],
+ ".dot": [
+  {
+   "source": "batch-01.txt line 365",
+   "text": ".dot",
+   "under": "src/linguist/lib/linguist/languages.yml (registry lines)",
+   "via": "score-candidates.py (low confidence after escalation)",
+   "when": "2026-12-24"
+  }
+ ],
+ ".dpatch": [
+  {
+   "source": "batch-01.txt line 367",
+   "text": ".dpatch",
+   "under": "src/linguist/lib/linguist/languages.yml (registry lines)",
+   "via": "score-candidates.py (low confidence after escalation)",
+   "when": "2026-12-24"
+  }
+ ],
+ ".efe": [
+  {
+   "source": "unknown",
+   "via": "score-candidates.py (low confidence after escalation)",
+   "when": "2026-12-24"
+  }
+ ],
+ ".fea": [
+  {
+   "source": "batch-01.txt line 463",
+   "text": ".fea",
+   "under": "src/linguist/lib/linguist/languages.yml (registry lines)",
+   "via": "score-candidates.py (low confidence after escalation)",
+   "when": "2026-12-24"
+  }
+ ],
+ ".flatpak": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-24"
+  }
+ ],
+ ".framework": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-24"
+  }
+ ],
+ ".gadget": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-24"
+  }
+ ],
+ ".gem": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-24"
+  }
+ ],
+ ".iuml": [
+  {
+   "source": "batch-01.txt line 686",
+   "text": ".iuml",
+   "under": "src/linguist/lib/linguist/languages.yml (registry lines)",
+   "via": "score-candidates.py (low confidence after escalation)",
+   "when": "2026-12-24"
+  }
+ ],
+ ".jse": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-24"
+  }
+ ],
+ ".lock": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-24"
+  }
+ ],
+ ".ma": [
+  {
+   "source": "batch-01.txt line 823",
+   "text": ".ma",
+   "under": "src/linguist/lib/linguist/languages.yml (registry lines)",
+   "via": "score-candidates.py (low confidence after escalation)",
+   "when": "2026-12-24"
+  }
+ ],
+ ".mdpolicy": [
+  {
+   "source": "batch-01.txt line 857",
+   "text": ".mdpolicy",
+   "under": "src/linguist/lib/linguist/languages.yml (registry lines)",
+   "via": "score-candidates.py (low confidence after escalation)",
+   "when": "2026-12-24"
+  }
+ ],
+ ".mermaid": [
+  {
+   "source": "batch-01.txt line 862",
+   "text": ".mermaid",
+   "under": "src/linguist/lib/linguist/languages.yml (registry lines)",
+   "via": "score-candidates.py (low confidence after escalation)",
+   "when": "2026-12-24"
+  }
+ ],
+ ".meta4": [
+  {
+   "source": "batch-01.txt line 864",
+   "text": ".meta4",
+   "under": "src/linguist/lib/linguist/languages.yml (registry lines)",
+   "via": "score-candidates.py (low confidence after escalation)",
+   "when": "2026-12-24"
+  }
+ ],
+ ".mmd": [
+  {
+   "source": "batch-01.txt line 892",
+   "text": ".mmd",
+   "under": "src/linguist/lib/linguist/languages.yml (registry lines)",
+   "via": "score-candidates.py (low confidence after escalation)",
+   "when": "2026-12-24"
+  }
+ ],
+ ".mpkg": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-24"
+  }
+ ],
+ ".msg": [
+  {
+   "source": "batch-01.txt line 913",
+   "text": ".msg",
+   "under": "src/linguist/lib/linguist/languages.yml (registry lines)",
+   "via": "score-candidates.py (low confidence after escalation)",
+   "when": "2026-12-24"
+  }
+ ],
+ ".nrg": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-24"
+  }
+ ],
+ ".numpy": [
+  {
+   "source": "batch-01.txt line 977",
+   "text": ".numpy",
+   "under": "src/linguist/lib/linguist/languages.yml (registry lines)",
+   "via": "score-candidates.py (low confidence after escalation)",
+   "when": "2026-12-24"
+  }
+ ],
+ ".numpyw": [
+  {
+   "source": "batch-01.txt line 978",
+   "text": ".numpyw",
+   "under": "src/linguist/lib/linguist/languages.yml (registry lines)",
+   "via": "score-candidates.py (low confidence after escalation)",
+   "when": "2026-12-24"
+  }
+ ],
+ ".numsc": [
+  {
+   "source": "batch-01.txt line 979",
+   "text": ".numsc",
+   "under": "src/linguist/lib/linguist/languages.yml (registry lines)",
+   "via": "score-candidates.py (low confidence after escalation)",
+   "when": "2026-12-24"
+  }
+ ],
+ ".nupkg": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-24"
+  }
+ ],
+ ".ova": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-24"
+  }
+ ],
+ ".ovf": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-24"
+  }
+ ],
+ ".patch": [
+  {
+   "source": "batch-01.txt line 1025",
+   "text": ".patch",
+   "under": "src/linguist/lib/linguist/languages.yml (registry lines)",
+   "via": "score-candidates.py (low confidence after escalation)",
+   "when": "2026-12-24"
+  }
+ ],
+ ".pgm": [
+  {
+   "source": "unknown",
+   "via": "score-candidates.py (low confidence after escalation)",
+   "when": "2026-12-24"
+  }
+ ],
+ ".plantuml": [
+  {
+   "source": "batch-01.txt line 1069",
+   "text": ".plantuml",
+   "under": "src/linguist/lib/linguist/languages.yml (registry lines)",
+   "via": "score-candidates.py (low confidence after escalation)",
+   "when": "2026-12-24"
+  }
+ ],
+ ".puml": [
+  {
+   "source": "batch-01.txt line 1129",
+   "text": ".puml",
+   "under": "src/linguist/lib/linguist/languages.yml (registry lines)",
+   "via": "score-candidates.py (low confidence after escalation)",
+   "when": "2026-12-24"
+  }
+ ],
+ ".pytb": [
+  {
+   "source": "batch-01.txt line 1141",
+   "text": ".pytb",
+   "under": "src/linguist/lib/linguist/languages.yml (registry lines)",
+   "via": "score-candidates.py (low confidence after escalation)",
+   "when": "2026-12-24"
+  }
+ ],
+ ".reek": [
+  {
+   "source": "batch-01.txt line 1189",
+   "text": ".reek",
+   "under": "src/linguist/lib/linguist/languages.yml (registry lines)",
+   "via": "score-candidates.py (low confidence after escalation)",
+   "when": "2026-12-24"
+  }
+ ],
+ ".rlib": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-24"
+  }
+ ],
+ ".scrbl": [
+  {
+   "source": "batch-01.txt line 1267",
+   "text": ".scrbl",
+   "under": "src/linguist/lib/linguist/languages.yml (registry lines)",
+   "via": "score-candidates.py (low confidence after escalation)",
+   "when": "2026-12-24"
+  }
+ ],
+ ".sick": [
+  {
+   "source": "unknown",
+   "via": "score-candidates.py (low confidence after escalation)",
+   "when": "2026-12-24"
+  }
+ ],
+ ".svx": [
+  {
+   "source": "batch-01.txt line 1382",
+   "text": ".svx",
+   "under": "src/linguist/lib/linguist/languages.yml (registry lines)",
+   "via": "score-candidates.py (low confidence after escalation)",
+   "when": "2026-12-24"
+  }
+ ],
+ ".toast": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-24"
+  }
+ ],
+ ".vbe": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-24"
+  }
+ ],
+ ".vbhtml": [
+  {
+   "source": "batch-02.txt line 94",
+   "text": ".vbhtml",
+   "under": "src/linguist/lib/linguist/languages.yml (registry lines)",
+   "via": "score-candidates.py (low confidence after escalation)",
+   "when": "2026-12-24"
+  }
+ ],
+ ".vxd": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-24"
+  }
+ ],
+ ".war": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-24"
+  }
+ ],
+ ".whl": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-24"
+  }
+ ],
+ ".xbe": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-24"
+  }
+ ],
+ ".xpi": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-24"
+  }
+ ],
+ ".zrx": [
+  {
+   "source": "unknown",
+   "via": "score-candidates.py (low confidence after escalation)",
+   "when": "2026-12-24"
+  }
+ ]
+}

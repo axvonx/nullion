@@ -1,0 +1,97 @@
+{
+ "sparse": [
+  {
+   "repo": "github-linguist/linguist",
+   "dir": "linguist",
+   "paths": [
+    "lib/linguist"
+   ]
+  }
+ ],
+ "extract": [
+  {
+   "tree": "src/linguist",
+   "file": "lib/linguist/languages.yml",
+   "regex": "^\\s*-\\s*[\"'](\\.[A-Za-z0-9_+.-]+)[\"']\\s*$",
+   "partial": "the regex takes only the quoted list items that start with a dot (extensions and some dotfile names); language names, colors, aliases and other fields are not extensions, and dotfiles are dropped by the scope's Out rules"
+  }
+ ],
+ "wiki": [
+  "Category:Filename extensions",
+  "Category:Executable file formats",
+  "Category:Disk images",
+  "Category:Configuration files"
+ ],
+ "wikilist": [
+  "List of filename extensions (0–9)",
+  "List of filename extensions (A–E)",
+  "List of filename extensions (F–L)",
+  "List of filename extensions (M–R)",
+  "List of filename extensions (S–Z)"
+ ],
+ "context": [
+  "file extension",
+  "filename extension",
+  "extension"
+ ],
+ "covers": {
+  "executables and compiled binaries": [
+   "Category:Executable file formats",
+   "Category:Filename extensions",
+   "List of filename extensions (A–E)",
+   "List of filename extensions (M–R)",
+   "List of filename extensions (S–Z)"
+  ],
+  "source code": [
+   "src/linguist",
+   "List of filename extensions (A–E)",
+   "List of filename extensions (F–L)",
+   "List of filename extensions (M–R)",
+   "List of filename extensions (S–Z)"
+  ],
+  "scripts": [
+   "src/linguist",
+   "Category:Filename extensions",
+   "List of filename extensions (A–E)",
+   "List of filename extensions (M–R)",
+   "List of filename extensions (S–Z)"
+  ],
+  "libraries and loadable modules": [
+   "Category:Executable file formats",
+   "Category:Filename extensions",
+   "List of filename extensions (A–E)",
+   "List of filename extensions (F–L)",
+   "List of filename extensions (M–R)",
+   "List of filename extensions (S–Z)"
+  ],
+  "installers and packages": [
+   "Category:Filename extensions",
+   "List of filename extensions (A–E)",
+   "List of filename extensions (F–L)",
+   "List of filename extensions (M–R)"
+  ],
+  "disk images": [
+   "Category:Disk images",
+   "Category:Filename extensions",
+   "List of filename extensions (A–E)",
+   "List of filename extensions (F–L)",
+   "List of filename extensions (M–R)",
+   "List of filename extensions (S–Z)"
+  ],
+  "system files": [
+   "Category:Filename extensions",
+   "List of filename extensions (A–E)",
+   "List of filename extensions (F–L)",
+   "List of filename extensions (M–R)",
+   "List of filename extensions (S–Z)"
+  ],
+  "configuration files": [
+   "Category:Configuration files",
+   "src/linguist",
+   "Category:Filename extensions",
+   "List of filename extensions (A–E)",
+   "List of filename extensions (F–L)",
+   "List of filename extensions (S–Z)"
+  ]
+ }
+}

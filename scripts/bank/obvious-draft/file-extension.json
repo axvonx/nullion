@@ -1,0 +1,376 @@
+[
+ {
+  "name": ".exe",
+  "aliases": [
+   "exe",
+   "executable"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": ".com",
+  "aliases": [
+   "com file",
+   "command file"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": ".app",
+  "aliases": [
+   "app",
+   "macos app"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": ".bin",
+  "aliases": [
+   "bin",
+   "binary"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": ".elf",
+  "aliases": [
+   "elf"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": ".class",
+  "aliases": [
+   "class",
+   "java class"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": ".o",
+  "aliases": [
+   "object file"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": ".py",
+  "aliases": [
+   "py",
+   "python"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": ".js",
+  "aliases": [
+   "js",
+   "javascript"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": ".java",
+  "aliases": [
+   "java"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": ".c",
+  "aliases": [
+   "c source"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": ".cpp",
+  "aliases": [
+   "cpp",
+   "c++"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": ".h",
+  "aliases": [
+   "header",
+   "header file"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": ".cs",
+  "aliases": [
+   "c sharp",
+   "csharp"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": ".rs",
+  "aliases": [
+   "rust"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": ".go",
+  "aliases": [
+   "golang"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": ".php",
+  "aliases": [
+   "php"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": ".swift",
+  "aliases": [
+   "swift"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": ".bat",
+  "aliases": [
+   "bat",
+   "batch",
+   "batch file"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": ".sh",
+  "aliases": [
+   "sh",
+   "shell script"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": ".ps1",
+  "aliases": [
+   "ps1",
+   "powershell"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": ".cmd",
+  "aliases": [
+   "cmd"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": ".vbs",
+  "aliases": [
+   "vbs",
+   "vbscript"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": ".pl",
+  "aliases": [
+   "perl"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": ".rb",
+  "aliases": [
+   "ruby"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": ".dll",
+  "aliases": [
+   "dll",
+   "dynamic link library"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": ".so",
+  "aliases": [
+   "shared object"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": ".jar",
+  "aliases": [
+   "jar",
+   "java archive"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": ".lib",
+  "aliases": [
+   "lib",
+   "library"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": ".msi",
+  "aliases": [
+   "msi",
+   "windows installer"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": ".apk",
+  "aliases": [
+   "apk",
+   "android package"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": ".deb",
+  "aliases": [
+   "deb",
+   "debian package"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": ".rpm",
+  "aliases": [
+   "rpm",
+   "red hat package"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": ".dmg",
+  "aliases": [
+   "dmg"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": ".iso",
+  "aliases": [
+   "iso",
+   "iso image"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": ".img",
+  "aliases": [
+   "img",
+   "disk image"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": ".dmg",
+  "aliases": [
+   "dmg"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": ".sys",
+  "aliases": [
+   "sys",
+   "system file"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": ".dat",
+  "aliases": [
+   "dat",
+   "data file"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": ".log",
+  "aliases": [
+   "log",
+   "log file"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": ".tmp",
+  "aliases": [
+   "tmp",
+   "temp"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": ".lnk",
+  "aliases": [
+   "lnk",
+   "shortcut"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": ".ini",
+  "aliases": [
+   "ini"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": ".json",
+  "aliases": [
+   "json"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": ".xml",
+  "aliases": [
+   "xml"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": ".cfg",
+  "aliases": [
+   "cfg",
+   "config"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": ".conf",
+  "aliases": [
+   "conf",
+   "configuration"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": ".yaml",
+  "aliases": [
+   "yaml"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": ".yml",
+  "aliases": [
+   "yml"
+  ],
+  "tier": "npe"
+ }
+]

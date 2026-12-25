@@ -1,0 +1,560 @@
+## source: dexidp/dex/connector (dir names)
+atlassiancrowd
+authproxy
+bitbucketcloud
+gitea
+github
+gitlab
+google
+keystone
+ldap
+linkedin
+microsoft
+mock
+oauth
+oidc
+openshift
+saml
+## source: nextauthjs/next-auth/packages/core/src/providers (file names)
+42-school
+apple
+asgardeo
+atlassian
+auth0
+authentik
+azure-ad
+azure-ad-b2c
+azure-devops
+bankid-no
+battlenet
+beyondidentity
+bitbucket
+box
+boxyhq-saml
+bungie
+click-up
+cognito
+coinbase
+concept2
+descope
+discord
+dribbble
+dropbox
+duende-identity-server6
+eventbrite
+eveonline
+facebook
+faceit
+figma
+forwardemail
+foursquare
+freshbooks
+frontegg
+fusionauth
+github
+gitlab
+google
+hubspot
+huggingface
+identity-server4
+instagram
+kakao
+keycloak
+kinde
+line
+linkedin
+logto
+loops
+mailchimp
+mailgun
+mailru
+mastodon
+mattermost
+medium
+microsoft-entra-id
+naver
+netlify
+netsuite
+nextcloud
+nodemailer
+notion
+okta
+onelogin
+ory-hydra
+osso
+osu
+passage
+patreon
+ping-id
+pinterest
+pipedrive
+postmark
+reddit
+resend
+roblox
+salesforce
+sendgrid
+simplelogin
+slack
+spotify
+strava
+threads
+tiktok
+todoist
+trakt
+twitch
+twitter
+united-effects
+vipps
+vk
+webex
+wechat
+wikimedia
+wordpress
+workos
+yandex
+zitadel
+zoho
+zoom
+## source: python-social-auth/social-core/social_core/backends (file names)
+amazon
+angel
+apple
+arcgis
+asana
+atlassian
+auth0
+auth0_openidconnect
+azuread
+azuread_b2c
+azuread_tenant
+battlenet
+belgiumeid
+bitbucket
+bitbucket_datacenter
+box
+bungie
+cas
+casdoor
+cesid
+chatwork
+cilogon
+classlink
+clever
+coding
+cognito
+coinbase
+coursera
+dailymotion
+deezer
+digitalocean
+discogs
+discord
+discourse
+disqus
+douban
+dribbble
+drip
+dropbox
+egi_checkin
+einfracz
+etsy
+eventbrite
+eveonline
+evernote
+facebook
+facebook_limited
+fedora
+fence
+fitbit
+flat
+flickr
+foursquare
+gitea
+github
+github_enterprise
+gitlab
+globus
+goclio
+goclioeu
+google
+google_onetap
+google_openidconnect
+grafana
+helmholtz
+hubspot
+instagram
+justgiving
+kakao
+keycloak
+kick
+lastfm
+launchpad
+lifescience
+line
+linkedin
+livejournal
+loginradius
+lyft
+mailchimp
+mailru
+mapmyfitness
+mediawiki
+meetup
+mendeley
+microsoft
+mineid
+mixcloud
+monzo
+musicbrainz
+nationbuilder
+naver
+nfdi
+odnoklassniki
+okta
+okta_openidconnect
+onelogin
+openinfra
+openshift
+openstack
+openstreetmap_oauth2
+orbi
+orcid
+osso
+patreon
+paypal
+phabricator
+ping
+pinterest
+podio
+pushbullet
+qiita
+qq
+quizlet
+reddit
+salesforce
+saml
+scistarter
+seznam
+shopify
+simplelogin
+sketchfab
+slack
+soundcloud
+spotify
+stackoverflow
+steam
+stocktwits
+strava
+stripe
+surveymonkey
+suse
+taobao
+telegram
+trello
+tripit
+tumblr
+twilio
+twitch
+twitter
+twitter_oauth2
+uber
+ubuntu
+udata
+uffd
+universe
+untappd
+upwork
+vault
+vend
+vimeo
+vk
+weblate
+weibo
+weixin
+wlcg
+xing
+yahoo
+yammer
+yandex
+zoom
+zotero
+## source: oauth2-proxy/oauth2-proxy/providers (file names)
+adfs
+azure
+bitbucket
+cidaas
+digitalocean
+facebook
+github
+gitlab
+google
+keycloak
+keycloak_oidc
+linkedin
+logingov
+ms_entra_id
+nextcloud
+oidc
+srht
+## source: Wikipedia Category:Directory services (article titles)
+389 Directory Server
+Active Directory
+Ambiguous name resolution
+Apache Directory
+Apache Fortress
+Apache LDAP API
+Apple Open Directory
+Banyan VINES
+Delegated administration
+Directory Services Restore Mode
+Directory service
+Domain controller
+Domain controller (Windows)
+File Replication Service
+Flexible single master operation
+Ganymede (software)
+Global Address List
+Group Policy
+Hesiod (name service)
+JXplorer
+Json2Ldap
+LDAP Admin
+Lightweight Directory Access Protocol
+Mandriva Directory Server
+Metadirectory
+Microsoft Entra ID
+NIS+
+Name Service Switch
+NetIQ eDirectory
+NetInfo
+Network Information Service
+OpenDJ
+OpenLDAP
+Oracle Internet Directory
+Password synchronization
+PhpLDAPadmin
+Roaming user profile
+Slapd
+Sun Java System Directory Server
+Watermark (data synchronization)
+X.500
+X.509
+## source: Wikipedia Category:Federated identity (article titles)
+Account pre-hijacking
+Account verification
+Apple Account
+Authentication and authorization infrastructure
+CoSign single sign on
+Credential service provider
+Decentralized identifier
+Digital identity
+Digital self-determination
+EZproxy
+Electronic authentication
+Facebook Platform
+Federated identity
+GOV.UK Verify
+Google Account
+Higgins project
+Identity Governance Framework
+Identity provider
+Identity provider (SAML)
+IndieAuth
+Information Card Foundation
+Information card
+JOSSO
+JSON Web Token
+Keycloak
+Light-weight Identity
+Login.gov
+Microsoft account
+Mozilla Persona
+NetIQ
+Nintendo Account
+Okta, Inc.
+OneLogin
+Open Identity Exchange
+OpenAM
+OpenAthens
+OpenID
+Ping Identity
+SAML
+SAML 2.0
+SAML-based products and services
+Security token service
+Self-sovereign identity
+Service provider (SAML)
+Shibboleth (software)
+Sign in with Apple
+Single sign-on
+SwellRT
+Transmit Security
+Ubuntu Single Sign On
+User-Managed Access
+WS-Federation
+WS-Trust
+Windows CardSpace
+## source: Wikipedia Category:Identity management systems (article titles)
+AU10TIX
+ClarityCheck
+Document imaging
+Federated identity
+Forefront Identity Manager
+ForgeRock
+FreeIPA
+GOV.UK One Login
+GOV.UK Verify
+Ganymede (software)
+Government Identity System (United Kingdom)
+IBM Tivoli Access Manager
+IBM Tivoli Identity Manager
+ID.me
+Identity Connectors
+Identity and access management
+Identity document
+Identity provider
+Identity verification service
+Imprivata
+JSON Web Token
+Jumio
+Know your customer
+Login.gov
+MaXware
+Microsoft Identity Integration Server
+Mitek Systems
+National Health Service Central Register
+National digital identity systems
+National identity document policies
+National online identity authentication
+NetIQ
+Okta, Inc.
+OneLogin
+Onfido
+OpenAthens
+OpenIDM
+Password synchronization
+Personal data service
+Ping Identity
+SAML
+SAML 2.0
+SAML-based products and services
+SAP NetWeaver Identity Management
+SIM binding
+Self-service password reset
+Transmit Security
+Trulioo
+Unified national access
+User provisioning software
+User-Managed Access
+WS-Federation
+WS-Trust
+Windows Identity Foundation
+## source: Wikipedia Category:Access control software (article titles)
+389 Directory Server
+AU10TIX
+Access Control Service
+Active Directory
+Amazon One
+Apache Directory
+Apache Fortress
+Apache LDAP API
+Apple Open Directory
+Aware, Inc.
+Azumio
+BSD Authentication
+Banyan VINES
+BioAPI
+Bitium
+Central Authentication Service
+ClarityCheck
+Daon, Inc.
+DataWorks Plus
+Delinea
+Directory service
+Document imaging
+ECompliance
+Eye vein verification
+Federated identity
+Forefront Identity Manager
+ForgeRock
+FreeIPA
+GOV.UK One Login
+GOV.UK Verify
+Ganymede (software)
+Global Address List
+Government Identity System (United Kingdom)
+Group (database)
+Hesiod (name service)
+IBM Tivoli Access Manager
+IBM Tivoli Identity Manager
+ID.me
+IDENT (biometric identication system)
+IDEX Biometrics
+Identity Connectors
+Identity and access management
+Identity document
+Identity provider
+Identity verification service
+Imprivata
+JSON Web Token
+JXplorer
+Json2Ldap
+Jumio
+Know your customer
+LDAP Admin
+Lightweight Directory Access Protocol
+Local Security Authority Subsystem Service
+Login.gov
+MaXware
+Mandriva Directory Server
+Metadirectory
+Microsoft Entra ID
+Microsoft Identity Integration Server
+Mitek Systems
+NIS+
+Name Service Switch
+National Health Service Central Register
+National digital identity systems
+National identity document policies
+National online identity authentication
+NetIQ
+NetIQ eDirectory
+NetInfo
+Network Information Service
+Neurotechnology (company)
+Okta, Inc.
+OneLogin
+Onfido
+OpenAthens
+OpenDJ
+OpenIDM
+OpenLDAP
+Oracle Internet Directory
+PassWindow
+Passwd
+Password synchronization
+Personal data service
+PhpLDAPadmin
+Ping Identity
+Pluggable Authentication Module
+ReCAPTCHA
+SAML
+SAML 2.0
+SAML-based products and services
+SAP NetWeaver Identity Management
+SIM binding
+SQRL
+Security Account Manager
+Self-service password reset
+Slapd
+Sun Java System Directory Server
+Transmit Security
+Trulioo
+Unified national access
+User provisioning software
+User-Managed Access
+WS-Federation
+WS-Trust
+Watermark (data synchronization)
+Windows Identity Foundation

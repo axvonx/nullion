@@ -1,0 +1,750 @@
+{
+ "Kinde": {
+  "score": 2.14,
+  "confidence": 0.41
+ },
+ "Logto": {
+  "score": 1.28,
+  "confidence": 0.74
+ },
+ "Osso": {
+  "score": 0.88,
+  "confidence": 0.59
+ },
+ "Passage": {
+  "score": 0.99,
+  "confidence": 0.53
+ },
+ "United Effects": {
+  "score": 0.37,
+  "confidence": 0.82
+ },
+ "Zitadel": {
+  "score": 1.37,
+  "confidence": 0.72
+ },
+ "Casdoor": {
+  "score": 1.0,
+  "confidence": 0.81
+ },
+ "CILogon": {
+  "score": 0.98,
+  "confidence": 0.73
+ },
+ "EGI Check-in": {
+  "score": 0.5,
+  "confidence": 0.75
+ },
+ "e-INFRA CZ": {
+  "score": 0.36,
+  "confidence": 0.82
+ },
+ "Gen3 Fence": {
+  "score": 0.72,
+  "confidence": 0.65
+ },
+ "Globus Auth": {
+  "score": 0.83,
+  "confidence": 0.71
+ },
+ "Helmholtz AAI": {
+  "score": 0.26,
+  "confidence": 0.88
+ },
+ "Life Science Login": {
+  "score": 0.31,
+  "confidence": 0.86
+ },
+ "LoginRadius": {
+  "score": 1.37,
+  "confidence": 0.74
+ },
+ "uffd": {
+  "score": 0.54,
+  "confidence": 0.73
+ },
+ "cidaas": {
+  "score": 1.06,
+  "confidence": 0.72
+ },
+ "389 Directory Server": {
+  "score": 1.4,
+  "confidence": 0.68
+ },
+ "Apache Fortress": {
+  "score": 0.59,
+  "confidence": 0.72
+ },
+ "Ganymede": {
+  "score": 0.91,
+  "confidence": 0.54
+ },
+ "Hesiod": {
+  "score": 1.02,
+  "confidence": 0.52
+ },
+ "Mandriva Directory Server": {
+  "score": 0.49,
+  "confidence": 0.76
+ },
+ "NetInfo": {
+  "score": 1.11,
+  "confidence": 0.68
+ },
+ "OpenDJ": {
+  "score": 1.09,
+  "confidence": 0.74
+ },
+ "Sun Java System Directory Server": {
+  "score": 1.34,
+  "confidence": 0.68
+ },
+ "Delinea": {
+  "score": 1.79,
+  "confidence": 0.56
+ },
+ "MIT Kerberos": {
+  "score": 2.34,
+  "confidence": 0.42
+ },
+ "Heimdal": {
+  "score": 0.94,
+  "confidence": 0.72
+ },
+ "FreeRADIUS": {
+  "score": 1.68,
+  "confidence": 0.55
+ },
+ "Cisco Identity Services Engine": {
+  "score": 1.95,
+  "confidence": 0.66
+ },
+ "Authelia": {
+  "score": 1.44,
+  "confidence": 0.71
+ },
+ "JumpCloud": {
+  "score": 2.25,
+  "confidence": 0.7
+ },
+ "SailPoint": {
+  "score": 2.35,
+  "confidence": 0.62
+ },
+ "CyberArk Identity": {
+  "score": 1.79,
+  "confidence": 0.56
+ },
+ "Stytch": {
+  "score": 1.45,
+  "confidence": 0.7
+ },
+ "Dex": {
+  "score": 1.82,
+  "confidence": 0.66
+ },
+ "SiteMinder": {
+  "score": 2.3,
+  "confidence": 0.64
+ },
+ "Oracle Identity Management": {
+  "score": 2.12,
+  "confidence": 0.66
+ },
+ "RACF": {
+  "score": 1.34,
+  "confidence": 0.67
+ },
+ "WSO2 Identity Server": {
+  "score": 1.75,
+  "confidence": 0.6
+ },
+ "Gigya": {
+  "score": 1.21,
+  "confidence": 0.77
+ },
+ "BIG-IP Access Policy Manager": {
+  "score": 1.57,
+  "confidence": 0.65
+ },
+ "Entrust IdentityGuard": {
+  "score": 1.55,
+  "confidence": 0.64
+ },
+ "Gluu": {
+  "score": 0.88,
+  "confidence": 0.79
+ },
+ "VMware Workspace ONE Access": {
+  "score": 1.81,
+  "confidence": 0.56
+ },
+ "SimpleSAMLphp": {
+  "score": 1.71,
+  "confidence": 0.58
+ },
+ "Asgardeo": {
+  "score": 0.95,
+  "confidence": 0.72
+ },
+ "Beyond Identity": {
+  "score": 1.26,
+  "confidence": 0.74
+ },
+ "BoxyHQ": {
+  "score": 0.73,
+  "confidence": 0.65
+ },
+ "Frontegg": {
+  "score": 0.89,
+  "confidence": 0.74
+ },
+ "AWS IAM Identity Center": {
+  "score": 3.18,
+  "confidence": 0.66
+ },
+ "Google Cloud Identity": {
+  "score": 2.65,
+  "confidence": 0.62
+ },
+ "Samba": {
+  "score": 2.42,
+  "confidence": 0.6
+ },
+ "Teleport": {
+  "score": 1.64,
+  "confidence": 0.54
+ },
+ "Authentik": {
+  "score": 1.45,
+  "confidence": 0.71
+ },
+ "Atlassian Crowd": {
+  "score": 1.88,
+  "confidence": 0.53
+ },
+ "OpenStack Keystone": {
+  "score": 1.5,
+  "confidence": 0.68
+ },
+ "Descope": {
+  "score": 1.89,
+  "confidence": 0.66
+ },
+ "FusionAuth": {
+  "score": 1.67,
+  "confidence": 0.64
+ },
+ "Ory": {
+  "score": 1.29,
+  "confidence": 0.76
+ },
+ "WorkOS": {
+  "score": 1.47,
+  "confidence": 0.68
+ },
+ "ClassLink": {
+  "score": 1.53,
+  "confidence": 0.7
+ },
+ "Clever": {
+  "score": 2.0,
+  "confidence": 0.0
+ },
+ "Ubuntu Single Sign On": {
+  "score": 0.99,
+  "confidence": 0.74
+ },
+ "Apple Open Directory": {
+  "score": 1.29,
+  "confidence": 0.72
+ },
+ "NetIQ eDirectory": {
+  "score": 1.67,
+  "confidence": 0.62
+ },
+ "Oracle Internet Directory": {
+  "score": 1.5,
+  "confidence": 0.67
+ },
+ "Mozilla Persona": {
+  "score": 1.34,
+  "confidence": 0.68
+ },
+ "OpenAM": {
+  "score": 1.65,
+  "confidence": 0.62
+ },
+ "OpenAthens": {
+  "score": 1.09,
+  "confidence": 0.75
+ },
+ "Microsoft Identity Manager": {
+  "score": 1.95,
+  "confidence": 0.48
+ },
+ "IBM Tivoli Access Manager": {
+  "score": 1.69,
+  "confidence": 0.6
+ },
+ "IBM Tivoli Identity Manager": {
+  "score": 1.76,
+  "confidence": 0.57
+ },
+ "Imprivata": {
+  "score": 1.54,
+  "confidence": 0.65
+ },
+ "SAP NetWeaver Identity Management": {
+  "score": 1.44,
+  "confidence": 0.68
+ },
+ "Okta": {
+  "score": 4.24,
+  "confidence": 0.58
+ },
+ "Auth0": {
+  "score": 4.18,
+  "confidence": 0.56
+ },
+ "Google Sign-In": {
+  "score": 4.53,
+  "confidence": 0.43
+ },
+ "Microsoft Entra ID": {
+  "score": 4.4,
+  "confidence": 0.62
+ },
+ "Sign in with Apple": {
+  "score": 3.11,
+  "confidence": 0.18
+ },
+ "Active Directory": {
+  "score": 4.98,
+  "confidence": 0.68
+ },
+ "Microsoft account": {
+  "score": 3.17,
+  "confidence": 0.23
+ },
+ "Keycloak": {
+  "score": 3.03,
+  "confidence": 0.72
+ },
+ "OpenLDAP": {
+  "score": 2.81,
+  "confidence": 0.72
+ },
+ "Amazon Cognito": {
+  "score": 3.58,
+  "confidence": 0.5
+ },
+ "Firebase Authentication": {
+  "score": 3.12,
+  "confidence": 0.34
+ },
+ "Duo": {
+  "score": 3.57,
+  "confidence": 0.56
+ },
+ "AWS IAM": {
+  "score": 3.84,
+  "confidence": 0.37
+ },
+ "Supabase Auth": {
+  "score": 1.75,
+  "confidence": 0.66
+ },
+ "OneLogin": {
+  "score": 3.29,
+  "confidence": 0.69
+ },
+ "Ping Identity": {
+  "score": 2.86,
+  "confidence": 0.72
+ },
+ "FreeIPA": {
+  "score": 2.35,
+  "confidence": 0.63
+ },
+ "Shibboleth": {
+  "score": 1.95,
+  "confidence": 0.64
+ },
+ "AD FS": {
+  "score": 3.11,
+  "confidence": 0.72
+ },
+ "Apereo CAS": {
+  "score": 1.84,
+  "confidence": 0.54
+ },
+ "Network Information Service": {
+  "score": 2.0,
+  "confidence": 0.46
+ },
+ "Azure AD B2C": {
+  "score": 2.92,
+  "confidence": 0.66
+ },
+ "Duende IdentityServer": {
+  "score": 1.97,
+  "confidence": 0.64
+ },
+ "Apache Directory Server": {
+  "score": 1.57,
+  "confidence": 0.64
+ },
+ "Clerk": {
+  "score": 2.21,
+  "confidence": 0.59
+ },
+ "CoSign": {
+  "score": 0.92,
+  "confidence": 0.73
+ },
+ "JOSSO": {
+  "score": 1.13,
+  "confidence": 0.74
+ },
+ "Transmit Security": {
+  "score": 1.0,
+  "confidence": 0.62
+ },
+ "MaXware": {
+  "score": 0.32,
+  "confidence": 0.88
+ },
+ "OpenIDM": {
+  "score": 1.17,
+  "confidence": 0.72
+ },
+ "Azure Access Control Service": {
+  "score": 1.24,
+  "confidence": 0.7
+ },
+ "Bitium": {
+  "score": 1.01,
+  "confidence": 0.7
+ },
+ "Saviynt": {
+  "score": 1.46,
+  "confidence": 0.69
+ },
+ "OpenDS": {
+  "score": 0.86,
+  "confidence": 0.76
+ },
+ "Oracle Unified Directory": {
+  "score": 1.24,
+  "confidence": 0.74
+ },
+ "IBM Tivoli Directory Server": {
+  "score": 1.42,
+  "confidence": 0.7
+ },
+ "IBM Enterprise Identity Mapping": {
+  "score": 0.78,
+  "confidence": 0.7
+ },
+ "ACF2": {
+  "score": 0.97,
+  "confidence": 0.65
+ },
+ "CA Directory": {
+  "score": 1.1,
+  "confidence": 0.71
+ },
+ "DirX Directory": {
+  "score": 1.14,
+  "confidence": 0.62
+ },
+ "Æ-DIR": {
+  "score": 0.22,
+  "confidence": 0.9
+ },
+ "Meerkat DSA": {
+  "score": 0.57,
+  "confidence": 0.72
+ },
+ "Nexor Directory": {
+  "score": 0.55,
+  "confidence": 0.74
+ },
+ "Distributed Access Control System": {
+  "score": 0.66,
+  "confidence": 0.68
+ },
+ "IceWall SSO": {
+  "score": 0.38,
+  "confidence": 0.83
+ },
+ "Janrain Federate SSO": {
+  "score": 1.26,
+  "confidence": 0.72
+ },
+ "SecureLogin": {
+  "score": 1.01,
+  "confidence": 0.74
+ },
+ "Univention Corporate Server": {
+  "score": 1.13,
+  "confidence": 0.72
+ },
+ "ZXID": {
+  "score": 0.67,
+  "confidence": 0.66
+ },
+ "OneID": {
+  "score": 1.04,
+  "confidence": 0.5
+ },
+ "TrustBind": {
+  "score": 0.52,
+  "confidence": 0.74
+ },
+ "TrustBuilder": {
+  "score": 0.84,
+  "confidence": 0.6
+ },
+ "Trustelem": {
+  "score": 0.91,
+  "confidence": 0.78
+ },
+ "USP Secure Entry Server": {
+  "score": 0.77,
+  "confidence": 0.62
+ },
+ "OpenConext": {
+  "score": 0.95,
+  "confidence": 0.74
+ },
+ "eduTEAMs": {
+  "score": 0.7,
+  "confidence": 0.64
+ },
+ "Feide": {
+  "score": 0.66,
+  "confidence": 0.74
+ },
+ "samlidp.io": {
+  "score": 0.73,
+  "confidence": 0.64
+ },
+ "SSOCircle": {
+  "score": 0.85,
+  "confidence": 0.58
+ },
+ "UnitedID": {
+  "score": 0.64,
+  "confidence": 0.7
+ },
+ "Verizon Web Access Management": {
+  "score": 0.61,
+  "confidence": 0.71
+ },
+ "INDIGO IAM": {
+  "score": 0.21,
+  "confidence": 0.9
+ },
+ "Hitachi ID Identity and Access Management Suite": {
+  "score": 0.77,
+  "confidence": 0.74
+ },
+ "ILANTUS Sign On Express": {
+  "score": 0.85,
+  "confidence": 0.68
+ },
+ "Intel Cloud SSO": {
+  "score": 0.53,
+  "confidence": 0.72
+ },
+ "Ilex Sign&go": {
+  "score": 0.63,
+  "confidence": 0.7
+ },
+ "iSAML": {
+  "score": 0.37,
+  "confidence": 0.84
+ },
+ "iWelcome": {
+  "score": 0.69,
+  "confidence": 0.67
+ },
+ "LemonLDAP::NG": {
+  "score": 0.96,
+  "confidence": 0.77
+ },
+ "OneGate": {
+  "score": 0.79,
+  "confidence": 0.6
+ },
+ "Open Select": {
+  "score": 0.92,
+  "confidence": 0.53
+ },
+ "Optimal IdM VIS Federation Services": {
+  "score": 0.56,
+  "confidence": 0.72
+ },
+ "Oracle Identity Federation": {
+  "score": 1.22,
+  "confidence": 0.72
+ },
+ "Plurilock AI": {
+  "score": 0.52,
+  "confidence": 0.74
+ },
+ "PortalGuard": {
+  "score": 0.82,
+  "confidence": 0.7
+ },
+ "RSA Federated Identity": {
+  "score": 1.43,
+  "confidence": 0.68
+ },
+ "SAASPASS": {
+  "score": 1.77,
+  "confidence": 0.12
+ },
+ "Safewhere Identify": {
+  "score": 0.79,
+  "confidence": 0.69
+ },
+ "SATOSA": {
+  "score": 0.48,
+  "confidence": 0.78
+ },
+ "SecureAuth": {
+  "score": 1.37,
+  "confidence": 0.72
+ },
+ "SecureSSO": {
+  "score": 0.46,
+  "confidence": 0.78
+ },
+ "Smartsignin": {
+  "score": 0.79,
+  "confidence": 0.6
+ },
+ "SSO EasyConnect": {
+  "score": 1.23,
+  "confidence": 0.63
+ },
+ "SSOGEN": {
+  "score": 0.69,
+  "confidence": 0.66
+ },
+ "Symlabs Federated Identity Suite": {
+  "score": 0.39,
+  "confidence": 0.79
+ },
+ "Symplified": {
+  "score": 1.18,
+  "confidence": 0.42
+ },
+ "Tivoli Federated Identity Manager": {
+  "score": 1.0,
+  "confidence": 0.74
+ },
+ "10Duke Identity Provider": {
+  "score": 0.76,
+  "confidence": 0.63
+ },
+ "adAS SSO": {
+  "score": 3.22,
+  "confidence": 0.34
+ },
+ "Aerobase": {
+  "score": 0.41,
+  "confidence": 0.8
+ },
+ "Afrilas": {
+  "score": 0.57,
+  "confidence": 0.74
+ },
+ "Asimba": {
+  "score": 1.44,
+  "confidence": 0.26
+ },
+ "AssureBridge SAMLConnect": {
+  "score": 0.52,
+  "confidence": 0.74
+ },
+ "Authentic2": {
+  "score": 0.78,
+  "confidence": 0.62
+ },
+ "AuthStack": {
+  "score": 0.57,
+  "confidence": 0.74
+ },
+ "Ceptor": {
+  "score": 0.59,
+  "confidence": 0.68
+ },
+ "Cloud Identity Manager": {
+  "score": 0.75,
+  "confidence": 0.72
+ },
+ "Cloud Federation Service": {
+  "score": 0.88,
+  "confidence": 0.56
+ },
+ "Cloudseal": {
+  "score": 0.38,
+  "confidence": 0.83
+ },
+ "Comfact IDP": {
+  "score": 0.59,
+  "confidence": 0.72
+ },
+ "Signicat": {
+  "score": 0.73,
+  "confidence": 0.66
+ },
+ "Corto": {
+  "score": 0.51,
+  "confidence": 0.74
+ },
+ "DirX Access": {
+  "score": 1.76,
+  "confidence": 0.43
+ },
+ "DualShield": {
+  "score": 0.79,
+  "confidence": 0.62
+ },
+ "Elastic SSO": {
+  "score": 0.37,
+  "confidence": 0.81
+ },
+ "ESOE": {
+  "score": 1.57,
+  "confidence": 0.24
+ },
+ "Entrust GetAccess": {
+  "score": 1.02,
+  "confidence": 0.72
+ },
+ "EmpowerID": {
+  "score": 0.97,
+  "confidence": 0.77
+ },
+ "Evidian Web Access Manager": {
+  "score": 0.8,
+  "confidence": 0.72
+ },
+ "Fluig Identity": {
+  "score": 0.55,
+  "confidence": 0.74
+ },
+ "Fugen Cloud ID Broker": {
+  "score": 0.47,
+  "confidence": 0.76
+ },
+ "GlobalSign SSO": {
+  "score": 0.89,
+  "confidence": 0.66
+ }
+}

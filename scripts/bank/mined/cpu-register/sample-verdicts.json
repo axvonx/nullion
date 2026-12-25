@@ -1,0 +1,102 @@
+{
+ "BRBSRCINJ_EL1": {
+  "member": true,
+  "why": "Architectural AArch64 system register (Branch Record Buffer), listed in the Linux arm64 sysreg file; system registers count individually.",
+  "tier_ok": true
+ },
+ "MPAMVPMV_EL2": {
+  "member": true,
+  "why": "Real AArch64 MPAM virtual partid map valid register, in the Linux sysreg file.",
+  "tier_ok": true
+ },
+ "mcause": {
+  "member": true,
+  "why": "RISC-V machine cause CSR, a real architectural register in the Linux csr.h. A CSR is explicitly in scope.",
+  "tier_ok": true
+ },
+ "HFGRTR_EL2": {
+  "member": true,
+  "why": "Real AArch64 hypervisor fine-grained read trap register; HFGRTR2_EL2 is its sibling and is kept as an alias.",
+  "tier_ok": true
+ },
+ "ancillary state register": {
+  "member": true,
+  "why": "SPARC V8/V9 ancillary state registers (ASR1 etc.) are real architectural registers, listed in LLVM's Sparc register info.",
+  "tier_ok": true
+ },
+ "FPMR": {
+  "member": true,
+  "why": "AArch64 floating-point mode register (FEAT_FPMR), listed in the Linux sysreg file.",
+  "tier_ok": true
+ },
+ "hgeie": {
+  "member": true,
+  "why": "RISC-V hypervisor extension CSR (guest external interrupt enable), in Linux csr.h.",
+  "tier_ok": true
+ },
+ "tile register": {
+  "member": true,
+  "why": "Intel AMX tile registers TMM0-7 are real x86 architectural registers, listed in nasm regs.dat; a numbered bank counts as one answer.",
+  "tier_ok": true
+ },
+ "LORSA_EL1": {
+  "member": true,
+  "why": "AArch64 LORegion Start Address register (LORSA_EL1), architectural system register in the Linux sysreg file.",
+  "tier_ok": true
+ },
+ "mie": {
+  "member": true,
+  "why": "RISC-V machine interrupt-enable CSR; mieh is its upper-half alias for RV32.",
+  "tier_ok": true
+ },
+ "PMSEVFR_EL1": {
+  "member": true,
+  "why": "AArch64 SPE Sampling Event Filter register, real system register in the Linux sysreg file.",
+  "tier_ok": true
+ },
+ "PMZR_EL0": {
+  "member": true,
+  "why": "AArch64 PMU zero-counters register (FEAT_PMUv3p9), in the Linux sysreg file.",
+  "tier_ok": true
+ },
+ "shadow register": {
+  "member": false,
+  "why": "Names a technique (banked or alternate register sets) rather than one register; register windows and banking are out of scope. The Z80 alternate registers are BC', DE' and HL', which are general-purpose registers.",
+  "tier_ok": false
+ },
+ "ICH_MISR_EL2": {
+  "member": true,
+  "why": "GIC hypervisor maintenance interrupt status register, an AArch64 system register in the Linux sysreg file.",
+  "tier_ok": true
+ },
+ "memory address register": {
+  "member": true,
+  "why": "Textbook register named in the scope; has a Wikipedia article and is listed on Processor register.",
+  "tier_ok": true
+ },
+ "hvien": {
+  "member": true,
+  "why": "RISC-V AIA hypervisor virtual interrupt enable CSR, in Linux csr.h; hvienh is its high half.",
+  "tier_ok": true
+ },
+ "seed CSR": {
+  "member": true,
+  "why": "RISC-V Zkr entropy source CSR named 'seed', a real architectural CSR in Linux csr.h.",
+  "tier_ok": true
+ },
+ "ICC_IAFFIDR_EL1": {
+  "member": true,
+  "why": "GICv5/GIC CPU interface affinity ID register, an AArch64 system register in the Linux sysreg file.",
+  "tier_ok": true
+ },
+ "trap base register": {
+  "member": true,
+  "why": "SPARC trap base register (TBR/TBA) is a real architectural register, listed in LLVM's Sparc register info.",
+  "tier_ok": true
+ },
+ "RCWSMASK_EL1": {
+  "member": true,
+  "why": "AArch64 Read-Check-Write Software mask register (FEAT_THE), a system register in the Linux sysreg file.",
+  "tier_ok": true
+ }
+}

@@ -1,0 +1,145 @@
+[
+ {
+  "name": "Ley Sinde",
+  "aliases": [
+   "Sinde Law"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Lithuanian Law on Electronic Signature",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "ePrivacy Directive",
+  "aliases": [
+   "Cookie Directive",
+   "Cookie Law",
+   "Directive 2002/58/EC",
+   "EU Cookie Directive"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "FISMA",
+  "aliases": [
+   "Federal Information Security Management Act",
+   "Federal Information Security Modernization Act"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "COPPA",
+  "aliases": [
+   "Children's Online Privacy Protection Act"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "Radio Equipment Directive",
+  "aliases": [
+   "Directive 2014/53/EU"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "COICA",
+  "aliases": [
+   "Combating Online Infringement and Counterfeits Act"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Internet Radio Equality Act",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Internet Governance Policy Act",
+  "aliases": [
+   "An act to affirm the policy of the United States regarding Internet governance"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Electronic Commerce Act",
+  "aliases": [
+   "Loi du 14 août 2000 relative au commerce électronique",
+   "Irish Electronic Commerce Act",
+   "Maltese Electronic Commerce Act",
+   "Loi relative au commerce électronique"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Protection of Freedoms Act",
+  "aliases": [
+   "Protection of Freedoms Act 2012"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Cable Communications Policy Act",
+  "aliases": [
+   "Cable Act of 1984"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Slovak Act on Electronic Signature",
+  "aliases": [
+   "Act no. 215/2002"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Lög um rafrænar undirskriftir",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Benjamin Franklin True Patriot Act",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "High Performance Computing Act",
+  "aliases": [
+   "High Performance Computing Act of 1991",
+   "Gore Bill"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Computer Security Act of 1987",
+  "aliases": [
+   "Computer Security Act"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "CCPA",
+  "aliases": [
+   "California Consumer Privacy Act"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Online Safety Act",
+  "aliases": [
+   "Online Safety Act 2023",
+   "Online Safety Act 2021",
+   "Australian Online Safety Act 2021",
+   "UK Online Safety Act"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Bill C-30",
+  "aliases": [
+   "Protecting Children from Internet Predators Act"
+  ],
+  "tier": "Heisenbug"
+ }
+]

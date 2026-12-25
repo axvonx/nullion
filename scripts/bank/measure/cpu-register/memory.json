@@ -1,0 +1,1114 @@
+{
+ "subkinds": [
+  {
+   "name": "general-purpose and data registers",
+   "answers": [
+    {
+     "name": "accumulator",
+     "aliases": [
+      "acc",
+      "ACC",
+      "accumulator register"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "general-purpose register",
+     "aliases": [
+      "GPR",
+      "general purpose register",
+      "R0",
+      "X0",
+      "$t0",
+      "R1",
+      "register 0"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "RAX",
+     "aliases": [
+      "EAX",
+      "AX",
+      "AH",
+      "AL"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "RBX",
+     "aliases": [
+      "EBX",
+      "BX",
+      "BH",
+      "BL"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "RCX",
+     "aliases": [
+      "ECX",
+      "CX",
+      "CH",
+      "CL"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "RDX",
+     "aliases": [
+      "EDX",
+      "DX",
+      "DH",
+      "DL"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "RSI",
+     "aliases": [
+      "ESI",
+      "SI",
+      "source index"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "RDI",
+     "aliases": [
+      "EDI",
+      "DI",
+      "destination index"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "D0",
+     "aliases": [
+      "data register",
+      "D1",
+      "D7"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "A0",
+     "aliases": [
+      "address register",
+      "A1",
+      "A7"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "HL",
+     "aliases": [
+      "H and L",
+      "HL register pair",
+      "H register"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "BC",
+     "aliases": [
+      "B register",
+      "C register",
+      "BC register pair"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "DE",
+     "aliases": [
+      "D register",
+      "E register",
+      "DE register pair"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "AF",
+     "aliases": [
+      "AF register pair",
+      "A and F"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "R8",
+     "aliases": [
+      "R9",
+      "R10",
+      "R15"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "count register",
+     "aliases": [
+      "loop counter register"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "EAX shadow set",
+     "aliases": [
+      "alternate registers",
+      "AF'",
+      "shadow registers"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:X86 architecture",
+     "path": "",
+     "why": "x86 register articles"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Processor_register",
+     "path": "",
+     "why": "general register overview and types"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/X86",
+     "path": "",
+     "why": "x86 register tables"
+    }
+   ]
+  },
+  {
+   "name": "addressing and stack roles",
+   "answers": [
+    {
+     "name": "stack pointer",
+     "aliases": [
+      "SP",
+      "ESP",
+      "RSP",
+      "stack ptr"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "base pointer",
+     "aliases": [
+      "BP",
+      "EBP",
+      "RBP",
+      "frame pointer",
+      "FP",
+      "base ptr"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "link register",
+     "aliases": [
+      "LR",
+      "X30",
+      "RA",
+      "return address register"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "index register",
+     "aliases": [
+      "IX",
+      "IY",
+      "X register",
+      "Y register",
+      "index"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "global pointer",
+     "aliases": [
+      "GP",
+      "gp register"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "thread pointer",
+     "aliases": [
+      "TP",
+      "tp register",
+      "TPIDR_EL0"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "zero register",
+     "aliases": [
+      "XZR",
+      "WZR",
+      "x0 zero",
+      "$zero",
+      "r0 zero"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "return address register",
+     "aliases": [
+      "ra"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "user stack pointer",
+     "aliases": [
+      "USP",
+      "SP_EL0",
+      "SSP"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "supervisor stack pointer",
+     "aliases": [
+      "SSP",
+      "ISP",
+      "MSP",
+      "PSP",
+      "main stack pointer",
+      "process stack pointer"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "stack limit register",
+     "aliases": [
+      "PSPLIM",
+      "MSPLIM"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "base register",
+     "aliases": [
+      "BR",
+      "base address register"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "frame register",
+     "aliases": [
+      "FR"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Central processing unit",
+     "path": "",
+     "why": "CPU register articles"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Calling_convention",
+     "path": "",
+     "why": "ABI register roles"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Stack_register",
+     "path": "",
+     "why": "stack pointer role"
+    }
+   ]
+  },
+  {
+   "name": "execution and textbook datapath",
+   "answers": [
+    {
+     "name": "program counter",
+     "aliases": [
+      "PC",
+      "IP",
+      "EIP",
+      "RIP",
+      "instruction pointer"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "instruction register",
+     "aliases": [
+      "IR",
+      "current instruction register",
+      "CIR"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "memory address register",
+     "aliases": [
+      "MAR",
+      "address register"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "memory data register",
+     "aliases": [
+      "MDR",
+      "MBR",
+      "memory buffer register",
+      "memory data buffer register"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "next program counter",
+     "aliases": [
+      "NPC",
+      "nPC"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "temporary register",
+     "aliases": [
+      "TEMP",
+      "temp register",
+      "TMP"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "A register (LMC)",
+     "aliases": [
+      "little man computer accumulator"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "prefetch queue register",
+     "aliases": [
+      "instruction prefetch register"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "program status",
+     "aliases": [
+      "PSW register"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "exception program counter",
+     "aliases": [
+      "EPC",
+      "ELR",
+      "ELR_EL1",
+      "SEPC",
+      "MEPC"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "loop counter",
+     "aliases": [
+      "LC",
+      "hardware loop counter",
+      "LPCOUNT"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "count register",
+     "aliases": [
+      "CTR"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Program_counter",
+     "path": "",
+     "why": "PC and aliases"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Instruction_register",
+     "path": "",
+     "why": "IR"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Memory_address_register",
+     "path": "",
+     "why": "MAR"
+    }
+   ]
+  },
+  {
+   "name": "status and flags",
+   "answers": [
+    {
+     "name": "status register",
+     "aliases": [
+      "flags register",
+      "FLAGS",
+      "EFLAGS",
+      "RFLAGS",
+      "CPSR",
+      "PSW",
+      "CCR",
+      "NZCV",
+      "condition code register",
+      "processor status"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "SPSR",
+     "aliases": [
+      "saved program status register",
+      "SPSR_EL1"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "condition register",
+     "aliases": [
+      "CR",
+      "PowerPC CR",
+      "CR0 field"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "APSR",
+     "aliases": [
+      "application program status register"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "PSTATE",
+     "aliases": [
+      "processor state"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "XER",
+     "aliases": [
+      "fixed-point exception register"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "MSR (PowerPC)",
+     "aliases": [
+      "machine state register"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "P register",
+     "aliases": [
+      "6502 processor status",
+      "processor status register"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "PSR",
+     "aliases": [
+      "processor status register"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "IPSR",
+     "aliases": [
+      "interrupt program status register"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "EPSR",
+     "aliases": [
+      "execution program status register"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "mstatus",
+     "aliases": [
+      "machine status register"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Machine code",
+     "path": "",
+     "why": "status and flag register articles"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Status_register",
+     "path": "",
+     "why": "status register"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/FLAGS_register",
+     "path": "",
+     "why": "FLAGS"
+    }
+   ]
+  },
+  {
+   "name": "segment registers",
+   "answers": [
+    {
+     "name": "CS",
+     "aliases": [
+      "code segment",
+      "code segment register"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "DS",
+     "aliases": [
+      "data segment",
+      "data segment register"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "SS",
+     "aliases": [
+      "stack segment",
+      "stack segment register"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "ES",
+     "aliases": [
+      "extra segment",
+      "extra segment register"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "FS",
+     "aliases": [
+      "FS segment",
+      "fs register"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "GS",
+     "aliases": [
+      "GS segment",
+      "gs register"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "segment register",
+     "aliases": [
+      "segment registers",
+      "segment selector"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "segment descriptor cache",
+     "aliases": [
+      "hidden segment registers"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "segment base register",
+     "aliases": [
+      "FS_BASE",
+      "GS_BASE"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/X86_memory_segmentation",
+     "path": "",
+     "why": "segment registers"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:X86 architecture",
+     "path": "",
+     "why": "x86 articles"
+    }
+   ]
+  },
+  {
+   "name": "control, system and debug",
+   "answers": [
+    {
+     "name": "CR0",
+     "aliases": [
+      "control register 0"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "CR2",
+     "aliases": [
+      "control register 2",
+      "page fault linear address register"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "CR3",
+     "aliases": [
+      "control register 3",
+      "page directory base register",
+      "PDBR"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "CR4",
+     "aliases": [
+      "control register 4"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "control register",
+     "aliases": [
+      "control registers",
+      "CRn"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "GDTR",
+     "aliases": [
+      "global descriptor table register"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "IDTR",
+     "aliases": [
+      "interrupt descriptor table register"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "LDTR",
+     "aliases": [
+      "local descriptor table register"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "task register",
+     "aliases": [
+      "TR",
+      "TSS register"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "debug register",
+     "aliases": [
+      "DR0",
+      "DR1",
+      "DR2",
+      "DR3",
+      "DR6",
+      "debug address registers"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "DR7",
+     "aliases": [
+      "debug control register"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "CR8",
+     "aliases": [
+      "task priority register",
+      "TPR"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "XCR0",
+     "aliases": [
+      "extended control register 0"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "satp",
+     "aliases": [
+      "supervisor address translation and protection"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "TTBR0_EL1",
+     "aliases": [
+      "TTBR0",
+      "TTBR1_EL1",
+      "TTBR1",
+      "translation table base register"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "SCTLR_EL1",
+     "aliases": [
+      "SCTLR",
+      "system control register"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "VBAR_EL1",
+     "aliases": [
+      "VBAR",
+      "vector base address register"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "TCR_EL1",
+     "aliases": [
+      "translation control register"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "MAIR_EL1",
+     "aliases": [
+      "memory attribute indirection register"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "mtvec",
+     "aliases": [
+      "machine trap vector",
+      "stvec"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "mepc",
+     "aliases": [
+      "machine exception program counter",
+      "sepc"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "mcause",
+     "aliases": [
+      "scause",
+      "machine cause register"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "mie",
+     "aliases": [
+      "machine interrupt enable",
+      "sie"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "CP15",
+     "aliases": [
+      "coprocessor 15",
+      "system control coprocessor"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "PTBR",
+     "aliases": [
+      "page table base register"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "CR1",
+     "aliases": [
+      "control register 1"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "TPIDR_EL0",
+     "aliases": [
+      "TPIDR",
+      "thread ID register"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "FAR_EL1",
+     "aliases": [
+      "fault address register",
+      "FAR"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "ESR_EL1",
+     "aliases": [
+      "exception syndrome register"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "arch/arm64/tools",
+     "why": "sysreg file lists ARM system registers"
+    },
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "arch/riscv/include/asm",
+     "why": "csr.h lists RISC-V CSRs"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Control_register",
+     "path": "",
+     "why": "control registers"
+    }
+   ]
+  },
+  {
+   "name": "floating-point and vector",
+   "answers": [
+    {
+     "name": "XMM0",
+     "aliases": [
+      "XMM",
+      "YMM0",
+      "ZMM0",
+      "YMM",
+      "ZMM",
+      "xmm registers"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "ST0",
+     "aliases": [
+      "x87 stack",
+      "ST(0)",
+      "ST1",
+      "x87 register",
+      "FPU stack register"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "floating-point register",
+     "aliases": [
+      "FPR",
+      "FP register",
+      "F0",
+      "D0 float",
+      "FPU register"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "vector register",
+     "aliases": [
+      "V0",
+      "vector registers",
+      "Q0",
+      "Z0",
+      "SIMD register",
+      "v0"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "MXCSR",
+     "aliases": [
+      "SSE control register"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "FPSCR",
+     "aliases": [
+      "floating-point status and control register"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "FPCR",
+     "aliases": [
+      "floating-point control register"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "FPSR",
+     "aliases": [
+      "floating-point status register"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "mask register",
+     "aliases": [
+      "k0",
+      "opmask register",
+      "K1",
+      "opmask"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "MMX register",
+     "aliases": [
+      "MM0",
+      "MMX",
+      "mm registers"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "x87 control word",
+     "aliases": [
+      "FCW",
+      "FPU control word"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "x87 status word",
+     "aliases": [
+      "FSW",
+      "FPU status word"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "x87 tag word",
+     "aliases": [
+      "FTW",
+      "tag register"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "fcsr",
+     "aliases": [
+      "RISC-V floating-point control and status register"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "VL",
+     "aliases": [
+      "vector length register",
+      "vlenb",
+      "vtype"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "SVE predicate register",
+     "aliases": [
+      "P0",
+      "predicate register"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "ZA",
+     "aliases": [
+      "SME array register",
+      "ZA tile"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "VSCR",
+     "aliases": [
+      "vector status and control register"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "VRSAVE",
+     "aliases": [
+      "vector save register"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Advanced_Vector_Extensions",
+     "path": "",
+     "why": "YMM and ZMM registers and AVX-512 masks"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/X86_instruction_listings",
+     "path": "",
+     "why": "x87 and SSE registers"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/X87",
+     "path": "",
+     "why": "x87 stack registers"
+    }
+   ]
+  }
+ ],
+ "writer": "claude-sonnet-5-5"
+}

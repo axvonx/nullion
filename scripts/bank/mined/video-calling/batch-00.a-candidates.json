@@ -1,0 +1,838 @@
+{
+ "video-calling": [
+  {
+   "name": "Zoom",
+   "aliases": [
+    "Zoom Cloud Meetings",
+    "Zoom Rooms"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Zoom (software) (Wikipedia Category:VoIP software (article titles))"
+  },
+  {
+   "name": "Skype",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Skype (Wikipedia Category:VoIP software (article titles))"
+  },
+  {
+   "name": "Microsoft Teams",
+   "aliases": [
+    "Teams",
+    "Skype for Business",
+    "Lync"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Microsoft Teams (Wikipedia Category:VoIP software (article titles))"
+  },
+  {
+   "name": "FaceTime",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "FaceTime (Wikipedia Category:Videotelephony (article titles))"
+  },
+  {
+   "name": "Discord",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Discord (Wikipedia Category:VoIP software (article titles))"
+  },
+  {
+   "name": "Google Meet",
+   "aliases": [
+    "Meet"
+   ],
+   "judge": "npe",
+   "evidence": "Google Meet (Wikipedia Category:VoIP software (article titles))"
+  },
+  {
+   "name": "Google Hangouts",
+   "aliases": [
+    "Hangouts"
+   ],
+   "judge": "npe",
+   "evidence": "Google Hangouts (Wikipedia Category:VoIP software (article titles))"
+  },
+  {
+   "name": "Webex",
+   "aliases": [
+    "Cisco Webex"
+   ],
+   "judge": "npe",
+   "evidence": "Webex (Wikipedia Category:VoIP software (article titles))"
+  },
+  {
+   "name": "TeamSpeak",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "TeamSpeak (Wikipedia Category:VoIP software (article titles))"
+  },
+  {
+   "name": "Google Duo",
+   "aliases": [
+    "Duo"
+   ],
+   "judge": "leak",
+   "evidence": "Google Duo (Wikipedia Category:Videotelephony (article titles))"
+  },
+  {
+   "name": "Google Voice",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Google Voice (Wikipedia Category:VoIP software (article titles))"
+  },
+  {
+   "name": "Mumble",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Mumble (software) (Wikipedia Category:VoIP software (article titles))"
+  },
+  {
+   "name": "Ventrilo",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Ventrilo (Wikipedia Category:VoIP software (article titles))"
+  },
+  {
+   "name": "Jitsi Meet",
+   "aliases": [
+    "Jitsi"
+   ],
+   "judge": "leak",
+   "evidence": "Jitsi (Wikipedia Category:VoIP software (article titles))"
+  },
+  {
+   "name": "GoTo Meeting",
+   "aliases": [
+    "GoToMeeting"
+   ],
+   "judge": "leak",
+   "evidence": "GoTo Meeting (Wikipedia Category:VoIP software (article titles))"
+  },
+  {
+   "name": "BlueJeans",
+   "aliases": [
+    "Blue Jeans Network"
+   ],
+   "judge": "race",
+   "evidence": "BlueJeans (Wikipedia Category:VoIP software (article titles))"
+  },
+  {
+   "name": "BigBlueButton",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "BigBlueButton (Wikipedia Category:VoIP software (article titles))"
+  },
+  {
+   "name": "Linphone",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Linphone (Wikipedia Category:VoIP software (article titles))"
+  },
+  {
+   "name": "Vonage",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Vonage (Wikipedia Category:VoIP software (article titles))"
+  },
+  {
+   "name": "Ekiga",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ekiga (Wikipedia Category:VoIP software (article titles))"
+  },
+  {
+   "name": "Jami",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Jami (software) (Wikipedia Category:VoIP software (article titles))"
+  },
+  {
+   "name": "Roger Wilco",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Roger Wilco (software) (Wikipedia Category:VoIP software (article titles))"
+  },
+  {
+   "name": "magicJack",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "MagicJack (Wikipedia Category:Voice over IP (article titles))"
+  },
+  {
+   "name": "Adobe Connect",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Adobe Connect (Wikipedia Category:VoIP software (article titles))"
+  },
+  {
+   "name": "Alfaview",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Alfaview (Wikipedia Category:VoIP software (article titles))"
+  },
+  {
+   "name": "AnyMeeting",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "AnyMeeting (Wikipedia Category:VoIP software (article titles))"
+  },
+  {
+   "name": "Apache OpenMeetings",
+   "aliases": [
+    "OpenMeetings"
+   ],
+   "judge": "race",
+   "evidence": "Apache OpenMeetings (Wikipedia Category:VoIP software (article titles))"
+  },
+  {
+   "name": "BigMarker",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "BigMarker (Wikipedia Category:VoIP software (article titles))"
+  },
+  {
+   "name": "Blink",
+   "aliases": [
+    "Blink SIP client"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Blink (SIP client) (Wikipedia Category:VoIP software (article titles))"
+  },
+  {
+   "name": "CoolTalk",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CoolTalk (Wikipedia Category:VoIP software (article titles))"
+  },
+  {
+   "name": "Dimdim",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Dimdim (Wikipedia Category:VoIP software (article titles))"
+  },
+  {
+   "name": "EchoLink",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "EchoLink (Wikipedia Category:VoIP software (article titles))"
+  },
+  {
+   "name": "Elluminate Live",
+   "aliases": [
+    "Elluminate"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Elluminate Live (Wikipedia Category:VoIP software (article titles))"
+  },
+  {
+   "name": "Evercast",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Evercast (Wikipedia Category:VoIP software (article titles))"
+  },
+  {
+   "name": "Eyeball Chat",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Eyeball Chat (Wikipedia Category:VoIP software (article titles))"
+  },
+  {
+   "name": "Fluxer",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Fluxer (Wikipedia Category:VoIP software (article titles))"
+  },
+  {
+   "name": "FreeConferenceCall.com",
+   "aliases": [
+    "FreeConferenceCall"
+   ],
+   "judge": "race",
+   "evidence": "FreeConferenceCall.com (Wikipedia Category:VoIP software (article titles))"
+  },
+  {
+   "name": "Galene",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Galene (software) (Wikipedia Category:VoIP software (article titles))"
+  },
+  {
+   "name": "GameChat",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "GameChat (Wikipedia Category:VoIP software (article titles))"
+  },
+  {
+   "name": "Gizmo5",
+   "aliases": [
+    "Gizmo Project"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Gizmo5 (Wikipedia Category:VoIP software (article titles))"
+  },
+  {
+   "name": "HCL Sametime",
+   "aliases": [
+    "IBM Sametime",
+    "Sametime",
+    "Lotus Sametime"
+   ],
+   "judge": "race",
+   "evidence": "HCL Sametime (Wikipedia Category:VoIP software (article titles))"
+  },
+  {
+   "name": "HamSphere",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "HamSphere (Wikipedia Category:VoIP software (article titles))"
+  },
+  {
+   "name": "Highfive",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Highfive (company) (Wikipedia Category:VoIP software (article titles))"
+  },
+  {
+   "name": "Hopin",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Hopin (company) (Wikipedia Category:VoIP software (article titles))"
+  },
+  {
+   "name": "IConnectHere",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "IConnectHere (Wikipedia Category:VoIP software (article titles))"
+  },
+  {
+   "name": "iMeet",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "IMeet (Wikipedia Category:VoIP software (article titles))"
+  },
+  {
+   "name": "Libon",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Libon (service) (Wikipedia Category:VoIP software (article titles))"
+  },
+  {
+   "name": "Livestorm",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Livestorm (Wikipedia Category:VoIP software (article titles))"
+  },
+  {
+   "name": "Lyceum",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Lyceum (software) (Wikipedia Category:VoIP software (article titles))"
+  },
+  {
+   "name": "Microsoft Office Live Meeting",
+   "aliases": [
+    "Live Meeting",
+    "Office Live Meeting",
+    "Microsoft Live Meeting"
+   ],
+   "judge": "race",
+   "evidence": "Microsoft Office Live Meeting (Wikipedia Category:VoIP software (article titles))"
+  },
+  {
+   "name": "Mikogo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Mikogo (Wikipedia Category:VoIP software (article titles))"
+  },
+  {
+   "name": "Nefsis",
+   "aliases": [
+    "Nefsis Professional"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Nefsis (Wikipedia Category:VoIP software (article titles))"
+  },
+  {
+   "name": "Net2Phone",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Net2Phone (Wikipedia Category:VoIP software (article titles))"
+  },
+  {
+   "name": "Netviewer",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Netviewer (Wikipedia Category:VoIP software (article titles))"
+  },
+  {
+   "name": "Nymgo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nymgo (Wikipedia Category:VoIP software (article titles))"
+  },
+  {
+   "name": "omNovia Web Conference",
+   "aliases": [
+    "omNovia"
+   ],
+   "judge": "heisenbug",
+   "evidence": "OmNovia Technologies (Wikipedia Category:VoIP software (article titles))"
+  },
+  {
+   "name": "ooVoo",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "OoVoo (Wikipedia Category:VoIP software (article titles))"
+  },
+  {
+   "name": "PGPfone",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PGPfone (Wikipedia Category:VoIP software (article titles))"
+  },
+  {
+   "name": "Phoner",
+   "aliases": [
+    "PhonerLite"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Phoner (Wikipedia Category:VoIP software (article titles))"
+  },
+  {
+   "name": "PlaceWare",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PlaceWare (Wikipedia Category:VoIP software (article titles))"
+  },
+  {
+   "name": "Placetel",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Placetel (Wikipedia Category:VoIP software (article titles))"
+  },
+  {
+   "name": "QuteCom",
+   "aliases": [
+    "WengoPhone",
+    "Wengo"
+   ],
+   "judge": "heisenbug",
+   "evidence": "QuteCom (Wikipedia Category:VoIP software (article titles))"
+  },
+  {
+   "name": "Rounds",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Rounds (website) (Wikipedia Category:VoIP software (article titles))"
+  },
+  {
+   "name": "Scopia",
+   "aliases": [
+    "Avaya Scopia"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Scopia (Wikipedia Category:VoIP software (article titles))"
+  },
+  {
+   "name": "SightSpeed",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SightSpeed (Wikipedia Category:VoIP software (article titles))"
+  },
+  {
+   "name": "StarLeaf",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "StarLeaf (Wikipedia Category:VoIP software (article titles))"
+  },
+  {
+   "name": "Tango",
+   "aliases": [
+    "Tango Live"
+   ],
+   "judge": "race",
+   "evidence": "Tango Live (Wikipedia Category:VoIP software (article titles))"
+  },
+  {
+   "name": "TeamTalk",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "TeamTalk (Wikipedia Category:VoIP software (article titles))"
+  },
+  {
+   "name": "TokBox",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "TokBox (Wikipedia Category:VoIP software (article titles))"
+  },
+  {
+   "name": "Truphone",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Truphone (Wikipedia Category:VoIP software (article titles))"
+  },
+  {
+   "name": "Twinkle",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Twinkle (software) (Wikipedia Category:VoIP software (article titles))"
+  },
+  {
+   "name": "UppTalk",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Upptalk (Wikipedia Category:VoIP software (article titles))"
+  },
+  {
+   "name": "VSee",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "VSee (Wikipedia Category:VoIP software (article titles))"
+  },
+  {
+   "name": "VenueGen",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "VenueGen (Wikipedia Category:VoIP software (article titles))"
+  },
+  {
+   "name": "Vidyo",
+   "aliases": [
+    "VidyoDesktop"
+   ],
+   "judge": "race",
+   "evidence": "Vidyo (Wikipedia Category:VoIP software (article titles))"
+  },
+  {
+   "name": "Voxeet",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Voxeet (Wikipedia Category:VoIP software (article titles))"
+  },
+  {
+   "name": "vzRoom",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "VzRoom (Wikipedia Category:VoIP software (article titles))"
+  },
+  {
+   "name": "Waitroom",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Waitroom (Wikipedia Category:VoIP software (article titles))"
+  },
+  {
+   "name": "Yahoo Voice",
+   "aliases": [
+    "Yahoo! Voice"
+   ],
+   "judge": "race",
+   "evidence": "Yahoo Voice (Wikipedia Category:VoIP software (article titles))"
+  },
+  {
+   "name": "Yate",
+   "aliases": [
+    "Yate Client"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Yate (software) (Wikipedia Category:VoIP software (article titles))"
+  },
+  {
+   "name": "BT Fusion",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "BT Fusion (Wikipedia Category:VoIP services (article titles))"
+  },
+  {
+   "name": "eVoice",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "EVoice (Wikipedia Category:VoIP services (article titles))"
+  },
+  {
+   "name": "Keku",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Keku (Wikipedia Category:VoIP services (article titles))"
+  },
+  {
+   "name": "OpenSky",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "OpenSky service (Wikipedia Category:VoIP services (article titles))"
+  },
+  {
+   "name": "AT&T CallVantage",
+   "aliases": [
+    "CallVantage"
+   ],
+   "judge": "heisenbug",
+   "evidence": "AT&T CallVantage (Wikipedia Category:Voice over IP (article titles))"
+  },
+  {
+   "name": "Freshtel",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Freshtel (Wikipedia Category:Voice over IP (article titles))"
+  },
+  {
+   "name": "Jaxtr",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Jaxtr (Wikipedia Category:Voice over IP (article titles))"
+  },
+  {
+   "name": "Ooma",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Ooma (Wikipedia Category:Voice over IP (article titles))"
+  },
+  {
+   "name": "RingCentral",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "RingCentral (Wikipedia Category:Voice over IP (article titles))"
+  },
+  {
+   "name": "Sipgate",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Sipgate (Wikipedia Category:Voice over IP (article titles))"
+  },
+  {
+   "name": "TringMe",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "TringMe (Wikipedia Category:Voice over IP (article titles))"
+  },
+  {
+   "name": "Azar",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Azar (mobile app) (Wikipedia Category:Videotelephony (article titles))"
+  },
+  {
+   "name": "CU-SeeMe",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "CU-SeeMe (Wikipedia Category:Videotelephony (article titles))"
+  },
+  {
+   "name": "Camfrog",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Camfrog (Wikipedia Category:Videotelephony (article titles))"
+  },
+  {
+   "name": "ConferenceXP",
+   "aliases": [
+    "Conference XP"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Conference XP (Wikipedia Category:Videotelephony (article titles))"
+  },
+  {
+   "name": "Dialpad Meetings",
+   "aliases": [
+    "Dialpad",
+    "UberConference"
+   ],
+   "judge": "race",
+   "evidence": "Dialpad Meetings (Wikipedia Category:Videotelephony (article titles))"
+  },
+  {
+   "name": "Doxy.me",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Doxy.me (Wikipedia Category:Videotelephony (article titles))"
+  },
+  {
+   "name": "Fuze",
+   "aliases": [
+    "Fuze Meeting",
+    "Thinking Phone Networks"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Fuze (company) (Wikipedia Category:Videotelephony (article titles))"
+  },
+  {
+   "name": "Houseparty",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Houseparty (app) (Wikipedia Category:Videotelephony (article titles))"
+  },
+  {
+   "name": "MeBeam",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MeBeam (Wikipedia Category:Videotelephony (article titles))"
+  },
+  {
+   "name": "NetMeeting",
+   "aliases": [
+    "Microsoft NetMeeting"
+   ],
+   "judge": "leak",
+   "evidence": "NetMeeting (Wikipedia Category:Videotelephony (article titles))"
+  },
+  {
+   "name": "Paltalk",
+   "aliases": [
+    "PaltalkScene"
+   ],
+   "judge": "race",
+   "evidence": "Paltalk (Wikipedia Category:Videotelephony (article titles))"
+  },
+  {
+   "name": "Tinychat",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Tinychat (Wikipedia page: List of video telecommunication services and product brands (list entries))"
+  },
+  {
+   "name": "Telio",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Telio (Wikipedia Category:Videotelephony (article titles))"
+  },
+  {
+   "name": "Lifesize",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Lifesize (Wikipedia Category:Videotelephony (article titles))"
+  },
+  {
+   "name": "Onsight",
+   "aliases": [
+    "Librestream Onsight",
+    "Librestream"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Librestream (Wikipedia Category:Videotelephony (article titles))"
+  },
+  {
+   "name": "AT&T Connect",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "AT&T Connect (Wikipedia page: Comparison of web conferencing software (list entries))"
+  },
+  {
+   "name": "Messenger Rooms",
+   "aliases": [
+    "Facebook Messenger Rooms"
+   ],
+   "judge": "race",
+   "evidence": "Facebook Messenger Rooms (Wikipedia page: Comparison of web conferencing software (list entries))"
+  },
+  {
+   "name": "Genesys Meeting Center",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Genesys Meeting Center (Wikipedia page: Comparison of web conferencing software (list entries))"
+  },
+  {
+   "name": "InterCall Unified Meeting",
+   "aliases": [
+    "InterCall"
+   ],
+   "judge": "heisenbug",
+   "evidence": "InterCall Unified Meeting (IUM) (Wikipedia page: Comparison of web conferencing software (list entries))"
+  },
+  {
+   "name": "PowWow365",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PowWow365 (Wikipedia page: Comparison of web conferencing software (list entries))"
+  },
+  {
+   "name": "TrueConf",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "TrueConf (Wikipedia page: Comparison of web conferencing software (list entries))"
+  },
+  {
+   "name": "VideoMost",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "VideoMost (Wikipedia page: Comparison of web conferencing software (list entries))"
+  },
+  {
+   "name": "WizIQ",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "WizIQ (Wikipedia page: Comparison of web conferencing software (list entries))"
+  },
+  {
+   "name": "Yuuguu",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Yuuguu (Wikipedia page: Comparison of web conferencing software (list entries))"
+  },
+  {
+   "name": "CoroCall",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CoroWare Inc.: CoroCall HD Video Conferencing Service (United States) (Wikipedia page: List of video telecommunication services and product brands (list entries))"
+  },
+  {
+   "name": "BBM Meetings",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "BlackBerry: BBM Meetings (Wikipedia page: List of video telecommunication services and product brands (list entries))"
+  },
+  {
+   "name": "GoTo Connect",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "GoTo Connect: Cloud Phone System, CX, Contact Center (Wikipedia page: List of video telecommunication services and product brands (list entries))"
+  },
+  {
+   "name": "LoopUp",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "LoopUp (Wikipedia page: List of video telecommunication services and product brands (list entries))"
+  },
+  {
+   "name": "Mirial Softphone",
+   "aliases": [
+    "Mirial"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Mirial s.u.r.l. (Wikipedia Category:Videotelephony (article titles))"
+  },
+  {
+   "name": "RealPresence Desktop",
+   "aliases": [
+    "RealPresence Mobile",
+    "Polycom RealPresence"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Polycom: RealPresence Immersive Studio, OTX, HDX, RealPresence Group series (United States) (Wikipedia page: List of video telecommunication services and product brands (list entries))"
+  },
+  {
+   "name": "JioMeet",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "JioMeet (Wikipedia page: List of video telecommunication services and product brands (list entries))"
+  },
+  {
+   "name": "Movi",
+   "aliases": [
+    "Tandberg Movi"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Tandberg: Movi, acquired by Cisco in 2009 (Wikipedia page: List of video telecommunication services and product brands (list entries))"
+  }
+ ],
+ "womm_candidates": [
+  "Mumble",
+  "Jitsi Meet",
+  "Ventrilo"
+ ],
+ "bitflip_candidates": [
+  "Roger Wilco",
+  "CU-SeeMe",
+  "PGPfone"
+ ]
+}

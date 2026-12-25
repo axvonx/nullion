@@ -1,0 +1,360 @@
+[
+ {
+  "n": 1,
+  "name": "CESIL",
+  "a": {
+   "name": "CESIL",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CESIL (Wikipedia Category:Educational programming languages (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 2,
+  "name": "COMAL",
+  "a": {
+   "name": "COMAL",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "COMAL (Wikipedia Category:Educational programming languages (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 3,
+  "name": "ELAN",
+  "a": {
+   "name": "ELAN",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ELAN (programming language) (Wikipedia Category:Educational programming languages (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 4,
+  "name": "Ezhil",
+  "a": {
+   "name": "Ezhil",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ezhil (programming language) (Wikipedia Category:Educational programming languages (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 5,
+  "name": "Little Computer 3",
+  "a": {
+   "name": "Little Computer 3",
+   "aliases": [
+    "LC-3"
+   ],
+   "judge": "race",
+   "evidence": "Little Computer 3 (Wikipedia Category:Educational programming languages (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 6,
+  "name": "Rapira",
+  "a": {
+   "name": "Rapira",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Rapira (Wikipedia Category:Educational programming languages (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 7,
+  "name": "Robic",
+  "a": {
+   "name": "Robic",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Robic (Wikipedia Category:Educational programming languages (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 8,
+  "name": "SiMPLE",
+  "a": {
+   "name": "SiMPLE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SiMPLE (Wikipedia Category:Educational programming languages (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 9,
+  "name": "Carmen Sandiego's ThinkQuick Challenge",
+  "a": {
+   "name": "Carmen Sandiego's ThinkQuick Challenge",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Carmen Sandiego's ThinkQuick Challenge (1999) (Wikipedia page: The Learning Company (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 10,
+  "name": "Where in the World is Carmen Sandiego? Treasures of Knowledge",
+  "a": {
+   "name": "Where in the World is Carmen Sandiego? Treasures of Knowledge",
+   "aliases": [
+    "Carmen Sandiego: Treasures of Knowledge"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Where in the World is Carmen Sandiego? Treasures of Knowledge (2001) (Wikipedia page: The Learning Company (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 11,
+  "name": "Carmen Sandiego Adventures in Math",
+  "a": {
+   "name": "Carmen Sandiego Adventures in Math",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Carmen Sandiego Adventures in Math (2011–2012) (Wikipedia page: The Learning Company (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 12,
+  "name": "Carmen Sandiego Returns",
+  "a": {
+   "name": "Carmen Sandiego Returns",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Carmen Sandiego Returns (2015) (Wikipedia page: The Learning Company (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 13,
+  "name": "Where in the USA Is Carmen Sandiego?",
+  "a": {
+   "name": "Where in the USA Is Carmen Sandiego?",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Where In The USA Is Carmen Sandiego? (1991) (Wikipedia page: Carmen Sandiego (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 14,
+  "name": "Where in Europe Is Carmen Sandiego?",
+  "a": {
+   "name": "Where in Europe Is Carmen Sandiego?",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Where In Europe Is Carmen Sandiego? (1991) (Wikipedia page: Carmen Sandiego (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 15,
+  "name": "Where in Time Is Carmen Sandiego?",
+  "a": {
+   "name": "Where in Time Is Carmen Sandiego?",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Where In Time Is Carmen Sandiego? (1991) (Wikipedia page: Carmen Sandiego (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 16,
+  "name": "Where in America's Past Is Carmen Sandiego?",
+  "a": {
+   "name": "Where in America's Past Is Carmen Sandiego?",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Where In America's Past Is Carmen Sandiego? (1992) (Wikipedia page: Carmen Sandiego (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 17,
+  "name": "Where in Space Is Carmen Sandiego?",
+  "a": {
+   "name": "Where in Space Is Carmen Sandiego?",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Where In Space Is Carmen Sandiego? (1993) (Wikipedia page: Carmen Sandiego (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 18,
+  "name": "Fisher-Price Toddler",
+  "a": {
+   "name": "Fisher-Price Toddler",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Fisher-Price: Toddler (1999) (Wikipedia page: The Learning Company (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 19,
+  "name": "Fisher-Price Preschool",
+  "a": {
+   "name": "Fisher-Price Preschool",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Fisher-Price: Preschool (1999) (Wikipedia page: The Learning Company (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 20,
+  "name": "Fisher-Price Kindergarten",
+  "a": {
+   "name": "Fisher-Price Kindergarten",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Fisher-Price: Kindergarten (1999) (Wikipedia page: The Learning Company (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 21,
+  "name": "Interactive Math Journey",
+  "a": {
+   "name": "Interactive Math Journey",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Interactive Math Journey (1996) (Wikipedia page: The Learning Company (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 22,
+  "name": "Caillou's Magic Playhouse",
+  "a": {
+   "name": "Caillou's Magic Playhouse",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Caillou's Magic Playhouse (Wikipedia page: The Learning Company (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 23,
+  "name": "Caillou's Four Seasons of Fun",
+  "a": {
+   "name": "Caillou's Four Seasons of Fun",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Caillou's Four Seasons of Fun (Wikipedia page: The Learning Company (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 24,
+  "name": "Caillou's Party Fun and Games",
+  "a": {
+   "name": "Caillou's Party Fun and Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Caillou's Party Fun and Games (Wikipedia page: The Learning Company (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 25,
+  "name": "Arthur: Ready to Race",
+  "a": {
+   "name": "Arthur: Ready to Race",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Arthur: Ready to Race (Wikipedia page: The Learning Company (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 26,
+  "name": "Jay Jay the Jet Plane",
+  "a": {
+   "name": "Jay Jay the Jet Plane",
+   "aliases": [
+    "Jay Jay Earns his Wings",
+    "High-Flying Sky Circus",
+    "Sky Heroes to the Rescue"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Jay Jay the Jet Plane: Jay Jay Earns his Wings (Wikipedia page: The Learning Company (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 27,
+  "name": "Arthur's Absolutely Fun Day!",
+  "a": {
+   "name": "Arthur's Absolutely Fun Day!",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Arthur's Absolutely Fun Day! (2000) (Wikipedia page: The Learning Company (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 28,
+  "name": "Student Writing Center",
+  "a": {
+   "name": "Student Writing Center",
+   "aliases": [
+    "The Writing Center"
+   ],
+   "judge": "heisenbug",
+   "evidence": "The Writing Center (Wikipedia page: The Learning Company (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 29,
+  "name": "Open Source Physics",
+  "a": null,
+  "b": {
+   "name": "Open Source Physics",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Open Source Physics (Wikipedia page: List of educational software (list entries))"
+  },
+  "batch": "batch-01.txt"
+ }
+]

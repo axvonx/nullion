@@ -1,0 +1,205 @@
+{
+ "video-calling": [
+  {
+   "name": "Zoom",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Skype",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "FaceTime",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Discord",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Microsoft Teams",
+   "aliases": [
+    "Teams"
+   ],
+   "judge": "off-by-one",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Google Meet",
+   "aliases": [
+    "Meet"
+   ],
+   "judge": "npe",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Webex",
+   "aliases": [
+    "Cisco Webex"
+   ],
+   "judge": "npe",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "TeamSpeak",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Google Hangouts",
+   "aliases": [
+    "Hangouts"
+   ],
+   "judge": "npe",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Mumble",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Google Duo",
+   "aliases": [
+    "Duo"
+   ],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Ventrilo",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Google Voice",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Jitsi",
+   "aliases": [
+    "Jitsi Meet"
+   ],
+   "judge": "leak",
+   "evidence": "Jitsi, a Java VoIP and Instant Messaging client with ZRTP encryption, for FreeBSD, Linux, OS X, Windows; LGPL (Wikipedia page: List of SIP software (list entries))"
+  },
+  {
+   "name": "Linphone",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Linphone, with a core/UI separation, the GUI is using Qt libraries, for Linux, OS X, Windows, and mobile phones (Android, iPhone, Windows Phone, BlackBerry) (Wikipedia page: List of SIP software (list entries))"
+  },
+  {
+   "name": "Jami",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Jami, with GTK/Qt GUI, also supports IAX2 protocol, for Linux, OS X, Windows GPL (Wikipedia page: List of SIP software (list entries))"
+  },
+  {
+   "name": "GoTo Connect",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "GoTo Connect - Cloud phone system with unified communications and contact center capabilities. (Wikipedia page: List of SIP software (list entries))"
+  },
+  {
+   "name": "Grasshopper",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Grasshopper - Virtual phone system for entrepreneurs. (Wikipedia page: List of SIP software (list entries))"
+  },
+  {
+   "name": "Twinkle",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Twinkle, using Qt libraries, GPL, for Linux (Wikipedia page: List of SIP software (list entries))"
+  },
+  {
+   "name": "Yate Client",
+   "aliases": [
+    "Yate"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Yate (Wikipedia page: List of SIP software (list entries))"
+  },
+  {
+   "name": "Blink",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Blink, for Mac (Wikipedia page: List of SIP software (list entries))"
+  },
+  {
+   "name": "Onsight Connect",
+   "aliases": [
+    "Onsight",
+    "Librestream Onsight"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Librestream's 2500 Camera, 5000HD camera, Onsight Cube (wearable/modular camera), Onsight Connect (Windows, iOS, Android). (Wikipedia page: List of SIP software (list entries))"
+  },
+  {
+   "name": "Lifesize",
+   "aliases": [
+    "LifeSize Desktop"
+   ],
+   "judge": "race",
+   "evidence": "LifeSize Desktop, for Windows (Wikipedia page: List of SIP software (list entries))"
+  },
+  {
+   "name": "PhonerLite",
+   "aliases": [
+    "Phoner"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Phoner and PhonerLite, for Windows, Voice: G.711, G.722, G.726, GSM, iLBC, Speex, Opus; security: TLS, SRTP, ZRTP (Wikipedia page: List of SIP software (list entries))"
+  },
+  {
+   "name": "QuteCom",
+   "aliases": [
+    "OpenWengo",
+    "WengoPhone"
+   ],
+   "judge": "heisenbug",
+   "evidence": "QuteCom, formerly named OpenWengo, using Qt libraries, GPL, for Windows, Mac, and RPM- DEB-based Linux, discontinued in 2016 (Wikipedia page: List of SIP software (list entries))"
+  },
+  {
+   "name": "Gizmo5",
+   "aliases": [
+    "Gizmo Project",
+    "PhoneGaim"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Gizmo5, formerly PhoneGaim, discontinued in 2011 (Wikipedia page: List of SIP software (list entries))"
+  },
+  {
+   "name": "Acrobits Softphone",
+   "aliases": [
+    "Acrobits"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Acrobits for iOS and Android (Wikipedia page: List of SIP software (list entries))"
+  }
+ ],
+ "womm_candidates": [
+  "Mumble",
+  "TeamSpeak",
+  "Jitsi"
+ ],
+ "bitflip_candidates": [
+  "QuteCom",
+  "Twinkle",
+  "Gizmo5"
+ ]
+}

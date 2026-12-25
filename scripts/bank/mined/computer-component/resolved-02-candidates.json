@@ -1,0 +1,430 @@
+{
+ "computer-component": [
+  {
+   "name": "floppy drive connector",
+   "aliases": [
+    "floppy connector",
+    "floppy header"
+   ],
+   "judge": "heisenbug",
+   "why": "Real internal header on motherboards",
+   "n": [
+    1
+   ]
+  },
+  {
+   "name": "SCSI connector",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Internal connector on SCSI hardware",
+   "n": [
+    2
+   ]
+  },
+  {
+   "name": "CPU",
+   "aliases": [
+    "processor",
+    "central processing unit"
+   ],
+   "judge": "off-by-one",
+   "why": "Core component",
+   "n": [
+    3
+   ]
+  },
+  {
+   "name": "RAM",
+   "aliases": [
+    "memory",
+    "main memory"
+   ],
+   "judge": "off-by-one",
+   "why": "Core component",
+   "n": [
+    4
+   ]
+  },
+  {
+   "name": "connector",
+   "aliases": [
+    "electrical connector"
+   ],
+   "judge": "race",
+   "why": "Generic internal part kind",
+   "n": [
+    5
+   ]
+  },
+  {
+   "name": "blind mate connector",
+   "aliases": [
+    "blind-mate connector"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Mostly server or rack hardware",
+   "n": [
+    6
+   ]
+  },
+  {
+   "name": "power cable",
+   "aliases": [],
+   "judge": "leak",
+   "confidence": "low",
+   "why": "Internal PSU lead or external cord",
+   "n": [
+    7
+   ]
+  },
+  {
+   "name": "switch",
+   "aliases": [
+    "power switch"
+   ],
+   "judge": "leak",
+   "why": "Power switch ruled in",
+   "n": [
+    8
+   ]
+  },
+  {
+   "name": "blitter",
+   "aliases": [
+    "blitter chip"
+   ],
+   "judge": "heisenbug",
+   "why": "Historical discrete graphics chip",
+   "n": [
+    9
+   ]
+  },
+  {
+   "name": "modem card",
+   "aliases": [
+    "modem daughterboard",
+    "internal modem"
+   ],
+   "judge": "leak",
+   "why": "Internal expansion card",
+   "n": [
+    10
+   ]
+  },
+  {
+   "name": "ADD card",
+   "aliases": [
+    "ADD daughterboard",
+    "AGP digital display card"
+   ],
+   "judge": "heisenbug",
+   "why": "Historical AGP expansion card",
+   "n": [
+    11
+   ]
+  },
+  {
+   "name": "RAID controller",
+   "aliases": [
+    "RAID card",
+    "RAID daughterboard"
+   ],
+   "judge": "leak",
+   "why": "Listed in scope",
+   "n": [
+    12
+   ]
+  },
+  {
+   "name": "data acquisition card",
+   "aliases": [
+    "DAQ card",
+    "AD/DA/DIO daughter-card"
+   ],
+   "judge": "heisenbug",
+   "why": "Internal expansion card",
+   "n": [
+    13
+   ]
+  },
+  {
+   "name": "temperature sensor",
+   "aliases": [
+    "thermal sensor"
+   ],
+   "judge": "leak",
+   "why": "Physical sensor on boards",
+   "n": [
+    14
+   ]
+  },
+  {
+   "name": "niobium capacitor",
+   "aliases": [
+    "niobium electrolytic capacitor",
+    "columbium capacitor"
+   ],
+   "judge": "heisenbug",
+   "why": "Capacitor kind used on boards",
+   "n": [
+    15,
+    25
+   ]
+  },
+  {
+   "name": "variable capacitor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Rare trimmers on old boards",
+   "n": [
+    16
+   ]
+  },
+  {
+   "name": "motherboard",
+   "aliases": [
+    "mainboard"
+   ],
+   "judge": "off-by-one",
+   "why": "Core component",
+   "n": [
+    17
+   ]
+  },
+  {
+   "name": "thyristor",
+   "aliases": [
+    "silicon-controlled rectifier",
+    "SCR"
+   ],
+   "judge": "heisenbug",
+   "why": "Power supply protection component",
+   "n": [
+    18
+   ]
+  },
+  {
+   "name": "pump",
+   "aliases": [
+    "piezoelectric pump"
+   ],
+   "judge": "leak",
+   "why": "Water cooling part",
+   "n": [
+    19
+   ]
+  },
+  {
+   "name": "field-effect transistor",
+   "aliases": [
+    "FET"
+   ],
+   "judge": "race",
+   "why": "Soldered discrete component",
+   "n": [
+    21
+   ]
+  },
+  {
+   "name": "bipolar junction transistor",
+   "aliases": [
+    "BJT",
+    "bipolar transistor"
+   ],
+   "judge": "race",
+   "why": "Discrete transistor in power electronics",
+   "n": [
+    22
+   ]
+  },
+  {
+   "name": "Darlington transistor",
+   "aliases": [
+    "Darlington pair"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Uncertain presence in desktops",
+   "n": [
+    23
+   ]
+  },
+  {
+   "name": "rectifier",
+   "aliases": [],
+   "judge": "race",
+   "why": "Power supply component",
+   "n": [
+    24
+   ]
+  },
+  {
+   "name": "solenoid",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Only in some older drives",
+   "n": [
+    26
+   ]
+  },
+  {
+   "name": "thermal fuse",
+   "aliases": [
+    "thermal cutoff"
+   ],
+   "judge": "heisenbug",
+   "why": "Power supply safety part",
+   "n": [
+    27
+   ]
+  },
+  {
+   "name": "microswitch",
+   "aliases": [
+    "micro switch"
+   ],
+   "judge": "heisenbug",
+   "why": "Found in drives and buttons",
+   "n": [
+    28
+   ]
+  },
+  {
+   "name": "DRAM",
+   "aliases": [
+    "dynamic RAM",
+    "DDR memory"
+   ],
+   "judge": "leak",
+   "why": "Ruled in under memory",
+   "n": [
+    29
+   ]
+  },
+  {
+   "name": "NVRAM",
+   "aliases": [
+    "non-volatile RAM",
+    "non-volatile memory"
+   ],
+   "judge": "race",
+   "why": "Physical memory chip on boards",
+   "n": [
+    30
+   ]
+  },
+  {
+   "name": "NVDIMM",
+   "aliases": [
+    "persistent memory"
+   ],
+   "judge": "heisenbug",
+   "why": "Physical memory module",
+   "n": [
+    31
+   ]
+  },
+  {
+   "name": "CXL memory expander",
+   "aliases": [
+    "CXL memory"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Mainly server hardware",
+   "n": [
+    32
+   ]
+  },
+  {
+   "name": "host bus adapter",
+   "aliases": [
+    "HBA",
+    "host adapter",
+    "bus adapter"
+   ],
+   "judge": "race",
+   "why": "Internal expansion card",
+   "n": [
+    33
+   ]
+  },
+  {
+   "name": "memory controller",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "Separate chip once, now on-die",
+   "n": [
+    34
+   ]
+  },
+  {
+   "name": "multi-phase controller",
+   "aliases": [
+    "digital multi-phase controller"
+   ],
+   "judge": "heisenbug",
+   "why": "VRM controller chip",
+   "n": [
+    35
+   ]
+  },
+  {
+   "name": "pull-down resistor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Circuit role more than part",
+   "n": [
+    36
+   ]
+  },
+  {
+   "name": "shunt resistor",
+   "aliases": [
+    "sense resistor"
+   ],
+   "judge": "heisenbug",
+   "why": "Soldered current-sensing component",
+   "n": [
+    37
+   ]
+  },
+  {
+   "name": "thermal diode",
+   "aliases": [
+    "remote diode"
+   ],
+   "judge": "heisenbug",
+   "why": "Physical temperature-sensing component",
+   "n": [
+    38
+   ]
+  },
+  {
+   "name": "diode",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Common soldered component",
+   "n": [
+    39
+   ]
+  },
+  {
+   "name": "integrated circuit",
+   "aliases": [
+    "chip",
+    "microchip"
+   ],
+   "judge": "npe",
+   "why": "Generic soldered chip kind",
+   "n": [
+    40
+   ]
+  }
+ ]
+}

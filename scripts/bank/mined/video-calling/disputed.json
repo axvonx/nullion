@@ -1,0 +1,320 @@
+[
+ {
+  "name": "Tango",
+  "a": {
+   "name": "Tango",
+   "aliases": [
+    "Tango Live"
+   ],
+   "judge": "race",
+   "evidence": "Tango Live (Wikipedia Category:VoIP software (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "BT Fusion",
+  "a": {
+   "name": "BT Fusion",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "BT Fusion (Wikipedia Category:VoIP services (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "eVoice",
+  "a": {
+   "name": "eVoice",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "EVoice (Wikipedia Category:VoIP services (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "OpenSky",
+  "a": {
+   "name": "OpenSky",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "OpenSky service (Wikipedia Category:VoIP services (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Onsight",
+  "a": {
+   "name": "Onsight",
+   "aliases": [
+    "Librestream Onsight",
+    "Librestream"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Librestream (Wikipedia Category:Videotelephony (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Messenger Rooms",
+  "a": {
+   "name": "Messenger Rooms",
+   "aliases": [
+    "Facebook Messenger Rooms"
+   ],
+   "judge": "race",
+   "evidence": "Facebook Messenger Rooms (Wikipedia page: Comparison of web conferencing software (list entries))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Nautilus",
+  "a": null,
+  "b": {
+   "name": "Nautilus",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nautilus (secure telephone) (Wikipedia Category:VoIP software (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Zfone",
+  "a": null,
+  "b": {
+   "name": "Zfone",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Zfone (Wikipedia Category:VoIP software (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "VXT",
+  "a": null,
+  "b": {
+   "name": "VXT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "VXT (Wikipedia Category:Voice over IP (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "ClearSea",
+  "a": null,
+  "b": {
+   "name": "ClearSea",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Mirial s.u.r.l.: ClearSea (Wikipedia page: List of video telecommunication services and product brands (list entries))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Zoiper",
+  "a": null,
+  "b": {
+   "name": "Zoiper",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "MicroSIP",
+  "a": null,
+  "b": {
+   "name": "MicroSIP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "X-Lite",
+  "a": null,
+  "b": {
+   "name": "X-Lite",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Zello",
+  "a": null,
+  "b": {
+   "name": "Zello",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Whereby",
+  "a": null,
+  "b": {
+   "name": "Whereby",
+   "aliases": [
+    "appear.in"
+   ],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "GoTo Meeting",
+  "a": null,
+  "b": {
+   "name": "GoTo Meeting",
+   "aliases": [
+    "GoToMeeting"
+   ],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "BlueJeans",
+  "a": null,
+  "b": {
+   "name": "BlueJeans",
+   "aliases": [
+    "BlueJeans Meetings"
+   ],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Zello",
+  "a": null,
+  "b": {
+   "name": "Zello",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Vonage",
+  "a": null,
+  "b": {
+   "name": "Vonage",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "BigBlueButton",
+  "a": null,
+  "b": {
+   "name": "BigBlueButton",
+   "aliases": [
+    "BBB"
+   ],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Whereby",
+  "a": null,
+  "b": {
+   "name": "Whereby",
+   "aliases": [
+    "appear.in"
+   ],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "magicJack",
+  "a": null,
+  "b": {
+   "name": "magicJack",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Ekiga",
+  "a": null,
+  "b": {
+   "name": "Ekiga",
+   "aliases": [
+    "GnomeMeeting"
+   ],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Zoiper",
+  "a": null,
+  "b": {
+   "name": "Zoiper",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "MicroSIP",
+  "a": null,
+  "b": {
+   "name": "MicroSIP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "X-Lite",
+  "a": null,
+  "b": {
+   "name": "X-Lite",
+   "aliases": [
+    "XLite"
+   ],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Roger Wilco",
+  "a": null,
+  "b": {
+   "name": "Roger Wilco",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-01.txt"
+ }
+]

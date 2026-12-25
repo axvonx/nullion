@@ -1,0 +1,287 @@
+{
+ "smartphone-line": [
+  {
+   "name": "Motorola Cliq",
+   "aliases": [
+    "Cliq"
+   ],
+   "judge": "heisenbug",
+   "why": "Small Motorola Android family",
+   "n": [
+    1
+   ]
+  },
+  {
+   "name": "G'zOne",
+   "aliases": [
+    "Casio G'zOne"
+   ],
+   "judge": "heisenbug",
+   "why": "Casio rugged phone line",
+   "n": [
+    2
+   ]
+  },
+  {
+   "name": "HTC J",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Japan-market HTC series",
+   "n": [
+    3
+   ]
+  },
+  {
+   "name": "Honor X",
+   "aliases": [
+    "Honor X series"
+   ],
+   "judge": "race",
+   "why": "Real Honor series",
+   "n": [
+    4,
+    31
+   ]
+  },
+  {
+   "name": "Huawei G",
+   "aliases": [
+    "Huawei G series",
+    "Ascend G"
+   ],
+   "judge": "heisenbug",
+   "why": "Real Huawei series",
+   "n": [
+    5
+   ]
+  },
+  {
+   "name": "Kyocera Honey Bee",
+   "aliases": [
+    "Honey Bee"
+   ],
+   "judge": "heisenbug",
+   "why": "Kyocera Japanese phone line",
+   "n": [
+    6
+   ]
+  },
+  {
+   "name": "LG Q",
+   "aliases": [
+    "LG Q series"
+   ],
+   "judge": "heisenbug",
+   "why": "Real LG series",
+   "n": [
+    7
+   ]
+  },
+  {
+   "name": "LG Vu",
+   "aliases": [
+    "LG Optimus Vu"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Possibly only an Optimus sub-series",
+   "n": [
+    8
+   ]
+  },
+  {
+   "name": "Micromax Ninja",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Micromax model family",
+   "n": [
+    9
+   ]
+  },
+  {
+   "name": "MyPhone Agua",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "MyPhone smartphone series",
+   "n": [
+    10
+   ]
+  },
+  {
+   "name": "Realme C",
+   "aliases": [
+    "Realme C series"
+   ],
+   "judge": "heisenbug",
+   "why": "Real Realme series",
+   "n": [
+    11
+   ]
+  },
+  {
+   "name": "Realme Narzo",
+   "aliases": [
+    "Narzo"
+   ],
+   "judge": "heisenbug",
+   "why": "Real Realme series",
+   "n": [
+    12
+   ]
+  },
+  {
+   "name": "Realme X",
+   "aliases": [
+    "Realme X series"
+   ],
+   "judge": "heisenbug",
+   "why": "Real Realme series",
+   "n": [
+    13
+   ]
+  },
+  {
+   "name": "Starmobile Up",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Obscure; series status unclear",
+   "n": [
+    14
+   ]
+  },
+  {
+   "name": "Dynapocket",
+   "aliases": [
+    "Toshiba Dynapocket"
+   ],
+   "judge": "heisenbug",
+   "why": "Toshiba phone brand line",
+   "n": [
+    16
+   ]
+  },
+  {
+   "name": "Wickedleak Wammy",
+   "aliases": [
+    "Wammy"
+   ],
+   "judge": "heisenbug",
+   "why": "Wickedleak smartphone series",
+   "n": [
+    17
+   ]
+  },
+  {
+   "name": "ZTE Grand",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Real ZTE series",
+   "n": [
+    18
+   ]
+  },
+  {
+   "name": "Photon",
+   "aliases": [
+    "Motorola Photon"
+   ],
+   "judge": "heisenbug",
+   "why": "Small Motorola smartphone family",
+   "n": [
+    19,
+    29
+   ]
+  },
+  {
+   "name": "Dell Streak",
+   "aliases": [
+    "Streak"
+   ],
+   "judge": "race",
+   "why": "Dell smartphone line",
+   "n": [
+    20
+   ]
+  },
+  {
+   "name": "Dell Venue",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Dell line included phones",
+   "n": [
+    21
+   ]
+  },
+  {
+   "name": "Razr",
+   "aliases": [
+    "Motorola Razr",
+    "Droid Razr"
+   ],
+   "judge": "leak",
+   "why": "Smartphone Razr is In",
+   "n": [
+    22
+   ]
+  },
+  {
+   "name": "Honor",
+   "aliases": [
+    "Huawei Honor"
+   ],
+   "judge": "leak",
+   "confidence": "low",
+   "why": "Former Huawei line, now maker",
+   "n": [
+    23,
+    25
+   ]
+  },
+  {
+   "name": "Nothing Phone",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Scope names it In",
+   "n": [
+    24
+   ]
+  },
+  {
+   "name": "Urbano",
+   "aliases": [
+    "Kyocera Urbano",
+    "au Urbano"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Mixed feature and smartphone line",
+   "n": [
+    30
+   ]
+  },
+  {
+   "name": "Honor View",
+   "aliases": [
+    "Honor V",
+    "Honor V series"
+   ],
+   "judge": "race",
+   "why": "Named Honor series",
+   "n": [
+    32
+   ]
+  },
+  {
+   "name": "Honor Play",
+   "aliases": [
+    "Honor Play series"
+   ],
+   "judge": "race",
+   "why": "Named Honor series",
+   "n": [
+    33
+   ]
+  }
+ ]
+}

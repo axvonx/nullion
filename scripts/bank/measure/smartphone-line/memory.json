@@ -1,0 +1,1027 @@
+{
+ "subkinds": [
+  {
+   "name": "current mainstream and value lines",
+   "answers": [
+    {
+     "name": "iPhone",
+     "aliases": [
+      "apple iphone"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Galaxy",
+     "aliases": [
+      "samsung galaxy",
+      "galaxy s",
+      "galaxy note",
+      "galaxy a",
+      "galaxy z",
+      "galaxy fold",
+      "galaxy flip",
+      "galaxy note series"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Pixel",
+     "aliases": [
+      "google pixel",
+      "pixel a"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Xperia",
+     "aliases": [
+      "sony xperia"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "OnePlus",
+     "aliases": [
+      "one plus",
+      "oneplus nord",
+      "nord"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Redmi",
+     "aliases": [
+      "xiaomi redmi",
+      "redmi note"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Poco",
+     "aliases": [
+      "pocophone",
+      "xiaomi poco"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Moto",
+     "aliases": [
+      "moto g",
+      "moto e",
+      "moto x",
+      "moto z",
+      "motorola moto",
+      "motorola g"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Huawei Mate",
+     "aliases": [
+      "mate",
+      "huawei mate series"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Huawei P",
+     "aliases": [
+      "huawei p series",
+      "p series",
+      "huawei p30"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Xiaomi Mi",
+     "aliases": [
+      "mi series",
+      "xiaomi mi series",
+      "mi phone"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Razr",
+     "aliases": [
+      "motorola razr",
+      "razr plus",
+      "razr fold"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Honor Magic",
+     "aliases": [
+      "magic",
+      "honor magic series"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Oppo Find",
+     "aliases": [
+      "find x",
+      "find n",
+      "oppo find x",
+      "find series"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Oppo Reno",
+     "aliases": [
+      "reno"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Vivo X",
+     "aliases": [
+      "vivo x series",
+      "vivo x100"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Vivo V",
+     "aliases": [
+      "vivo v series"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Realme GT",
+     "aliases": [
+      "realme gt series",
+      "gt"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Realme Number",
+     "aliases": [
+      "realme number series"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "iQOO",
+     "aliases": [
+      "iqoo neo"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Nokia G",
+     "aliases": [
+      "nokia g series"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Nokia X",
+     "aliases": [
+      "nokia x series"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Infinix Hot",
+     "aliases": [
+      "infinix",
+      "infinix note",
+      "infinix zero"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Tecno Camon",
+     "aliases": [
+      "camon",
+      "tecno spark",
+      "spark",
+      "tecno phantom",
+      "phantom"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Galaxy M",
+     "aliases": [
+      "samsung galaxy m"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Huawei Nova",
+     "aliases": [
+      "nova",
+      "nova series"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Honor X",
+     "aliases": [
+      "honor x series",
+      "honor play"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Asus Zenfone",
+     "aliases": [
+      "zenfone",
+      "asus zenfone"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "iPhone SE",
+     "aliases": [
+      "se"
+     ],
+     "depth": "mid"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Samsung Galaxy",
+     "path": "",
+     "why": "Galaxy sub-series and related lines"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Xiaomi smartphones",
+     "path": "",
+     "why": "Xiaomi, Redmi, Poco lines"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Huawei smartphones",
+     "path": "",
+     "why": "Huawei lines"
+    }
+   ]
+  },
+  {
+   "name": "gaming, enthusiast and niche lines",
+   "answers": [
+    {
+     "name": "ROG Phone",
+     "aliases": [
+      "asus rog phone",
+      "rog",
+      "republic of gamers phone"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "RedMagic",
+     "aliases": [
+      "red magic",
+      "nubia redmagic",
+      "nubia red magic"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Nothing Phone",
+     "aliases": [
+      "nothing",
+      "nothing phone 1",
+      "cmf phone"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Black Shark",
+     "aliases": [
+      "blackshark",
+      "xiaomi black shark"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Fairphone",
+     "aliases": [
+      "fair phone"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "PinePhone",
+     "aliases": [
+      "pine phone",
+      "pinephone pro"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Librem 5",
+     "aliases": [
+      "purism librem",
+      "librem"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Legion Phone",
+     "aliases": [
+      "lenovo legion phone",
+      "legion duel"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Razer Phone",
+     "aliases": [
+      "razer"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Essential Phone",
+     "aliases": [
+      "essential",
+      "ph-1"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Teenage Engineering Phone",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "Light Phone",
+     "aliases": [
+      "lightphone"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Punkt",
+     "aliases": [
+      "punkt mp02"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Volla Phone",
+     "aliases": [
+      "volla"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Shiftphone",
+     "aliases": [
+      "shift phone",
+      "shift6m"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Unihertz Titan",
+     "aliases": [
+      "unihertz",
+      "titan"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Cat Phone",
+     "aliases": [
+      "cat s60",
+      "cat s62",
+      "caterpillar phone",
+      "cat s series"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Ulefone Armor",
+     "aliases": [
+      "ulefone",
+      "armor"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Blackview",
+     "aliases": [
+      "blackview bv"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Doogee",
+     "aliases": [
+      "doogee s series"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Sonim",
+     "aliases": [
+      "sonim xp"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Jolla Phone",
+     "aliases": [
+      "jolla",
+      "jolla c"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Yotaphone",
+     "aliases": [
+      "yota phone"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Kyocera DuraForce",
+     "aliases": [
+      "duraforce"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Vertu",
+     "aliases": [
+      "vertu signature",
+      "vertu constellation"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Fxtec Pro1",
+     "aliases": [
+      "f(x)tec",
+      "pro1",
+      "fxtec"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Moto Edge",
+     "aliases": [
+      "motorola edge",
+      "edge"
+     ],
+     "depth": "mid"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Gaming phones",
+     "path": "",
+     "why": "gaming smartphones"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Linux-based mobile devices",
+     "path": "",
+     "why": "PinePhone, Librem, Volla"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Rugged smartphones",
+     "path": "",
+     "why": "rugged niche lines"
+    }
+   ]
+  },
+  {
+   "name": "discontinued lines of the iPhone era",
+   "answers": [
+    {
+     "name": "Lumia",
+     "aliases": [
+      "nokia lumia",
+      "microsoft lumia"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Nexus",
+     "aliases": [
+      "google nexus",
+      "nexus phone"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "HTC One",
+     "aliases": [
+      "one m7",
+      "htc one m8"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "HTC Desire",
+     "aliases": [
+      "desire"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "HTC Touch",
+     "aliases": [
+      "touch",
+      "htc touch pro"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "HTC Evo",
+     "aliases": [
+      "evo",
+      "htc evo 4g"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "HTC Sensation",
+     "aliases": [
+      "sensation"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "HTC Droid Incredible",
+     "aliases": [
+      "droid incredible",
+      "htc incredible"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "HTC Dream",
+     "aliases": [
+      "t-mobile g1",
+      "g1"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "HTC U",
+     "aliases": [
+      "htc u series",
+      "htc u12"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "LG Optimus",
+     "aliases": [
+      "optimus"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "LG G",
+     "aliases": [
+      "lg g series",
+      "lg g6"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "LG V",
+     "aliases": [
+      "lg v series",
+      "lg v30"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "LG Velvet",
+     "aliases": [
+      "velvet"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "LG Wing",
+     "aliases": [
+      "wing"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Palm Pre",
+     "aliases": [
+      "pre",
+      "palm webos phone",
+      "palm pixi",
+      "pixi"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Microsoft Kin",
+     "aliases": [
+      "kin",
+      "kin one",
+      "kin two"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Droid",
+     "aliases": [
+      "motorola droid",
+      "droid razr",
+      "droid turbo"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Surface Duo",
+     "aliases": [
+      "microsoft surface duo",
+      "duo"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Amazon Fire Phone",
+     "aliases": [
+      "fire phone"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Galaxy Nexus",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "Motorola Atrix",
+     "aliases": [
+      "atrix"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Sony Xperia Arc",
+     "aliases": [
+      "xperia arc"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "BlackBerry Z",
+     "aliases": [
+      "blackberry z10",
+      "z10"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Ubuntu Phone",
+     "aliases": [
+      "bq aquaris",
+      "meizu pro 5"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Meizu MX",
+     "aliases": [
+      "meizu",
+      "meizu pro",
+      "meizu mx"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Lenovo Vibe",
+     "aliases": [
+      "vibe"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "ZTE Axon",
+     "aliases": [
+      "axon",
+      "zte blade",
+      "blade"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Gionee Elife",
+     "aliases": [
+      "gionee",
+      "elife"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Samsung Galaxy Ace",
+     "aliases": [
+      "galaxy ace"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Samsung Omnia",
+     "aliases": [
+      "omnia"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Samsung Wave",
+     "aliases": [
+      "wave",
+      "samsung bada phone"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Nokia N series",
+     "aliases": [
+      "nokia n95",
+      "nokia n9",
+      "n series"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Nokia Asha",
+     "aliases": [
+      "asha"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Windows Phone Mozart",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "Firefox OS Phone",
+     "aliases": [
+      "zte open",
+      "geeksphone keon"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Discontinued smartphones",
+     "path": "",
+     "why": "discontinued smartphones"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Nokia Lumia saga",
+     "path": "",
+     "why": "Lumia"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:HTC smartphones",
+     "path": "",
+     "why": "HTC lines"
+    }
+   ]
+  },
+  {
+   "name": "pre-iPhone smartphone lines",
+   "answers": [
+    {
+     "name": "BlackBerry",
+     "aliases": [
+      "blackberry bold",
+      "blackberry curve",
+      "blackberry pearl",
+      "blackberry storm",
+      "blackberry passport",
+      "blackberry key"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Treo",
+     "aliases": [
+      "palm treo",
+      "handspring treo"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Nokia Communicator",
+     "aliases": [
+      "communicator",
+      "nokia 9000",
+      "nokia e90"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Sony Ericsson P series",
+     "aliases": [
+      "sony ericsson p900",
+      "sony ericsson p990",
+      "sony ericsson p1"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Sidekick",
+     "aliases": [
+      "danger hiptop",
+      "t-mobile sidekick",
+      "hiptop"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Nokia Eseries",
+     "aliases": [
+      "nokia e series",
+      "nokia e71",
+      "nokia e61"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Windows Mobile Smartphone",
+     "aliases": [
+      "i-mate",
+      "imate",
+      "i-mate jamin"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Palm Centro",
+     "aliases": [
+      "centro"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Handspring Treo",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "IBM Simon",
+     "aliases": [
+      "simon personal communicator",
+      "simon"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Nokia Series 60",
+     "aliases": [
+      "nokia 7650",
+      "nokia n-gage"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Motorola Q",
+     "aliases": [
+      "motorola q9",
+      "moto q"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Motorola A",
+     "aliases": [
+      "motorola a920",
+      "motorola a1000"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "HTC Wizard",
+     "aliases": [
+      "htc magician",
+      "htc universal",
+      "htc hermes",
+      "htc blue angel"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Nokia N-Gage",
+     "aliases": [
+      "n-gage",
+      "ngage"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Ericsson R380",
+     "aliases": [
+      "r380"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Sony Ericsson M600",
+     "aliases": [
+      "sony ericsson m series",
+      "sony ericsson w950"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Danger Hiptop",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "Kyocera 6035",
+     "aliases": [
+      "kyocera smartphone"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Siemens SX",
+     "aliases": [
+      "siemens sx1",
+      "siemens sk65"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Orange SPV",
+     "aliases": [
+      "spv",
+      "orange spv e200"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Samsung BlackJack",
+     "aliases": [
+      "blackjack",
+      "samsung i600"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Nokia 9000 Communicator",
+     "aliases": [
+      "nokia 9210"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "HP iPAQ Voice Messenger",
+     "aliases": [
+      "ipaq phone",
+      "ipaq 600",
+      "ipaq voice messenger"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:BlackBerry smartphones",
+     "path": "",
+     "why": "BlackBerry lines"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Palm Treo",
+     "path": "",
+     "why": "Treo family"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Nokia smartphones",
+     "path": "",
+     "why": "Communicator, N, E series"
+    }
+   ]
+  }
+ ],
+ "writer": "claude-sonnet-5-5"
+}

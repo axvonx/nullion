@@ -1,0 +1,267 @@
+{
+ "file-extension": [
+  {
+   "name": ".zrx",
+   "aliases": [
+    "zrx"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "ZOC REXX script, thin evidence",
+   "n": [
+    2
+   ]
+  },
+  {
+   "name": ".zs",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "CraftTweaker ZenScript script",
+   "n": [
+    3
+   ]
+  },
+  {
+   "name": ".mds",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Media Descriptor disk image",
+   "n": [
+    4
+   ]
+  },
+  {
+   "name": ".sparseimage",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "macOS sparse disk image",
+   "n": [
+    5
+   ]
+  },
+  {
+   "name": ".c++",
+   "aliases": [],
+   "judge": "race",
+   "why": "Real C++ source variant",
+   "n": [
+    6
+   ]
+  },
+  {
+   "name": ".d",
+   "aliases": [],
+   "judge": "race",
+   "why": "D source, make dependencies",
+   "n": [
+    7
+   ]
+  },
+  {
+   "name": ".efe",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Ensoniq image or instrument file",
+   "n": [
+    8
+   ]
+  },
+  {
+   "name": ".e",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Eiffel source file",
+   "n": [
+    9
+   ]
+  },
+  {
+   "name": ".ftn",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Fortran source variant",
+   "n": [
+    10
+   ]
+  },
+  {
+   "name": ".hdi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "PC-98 hard disk image",
+   "n": [
+    11
+   ]
+  },
+  {
+   "name": ".hprof",
+   "aliases": [],
+   "judge": "race",
+   "why": "Java heap dump file",
+   "n": [
+    12
+   ]
+  },
+  {
+   "name": ".jav",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Short Java source variant",
+   "n": [
+    13
+   ]
+  },
+  {
+   "name": ".mo",
+   "aliases": [],
+   "judge": "race",
+   "why": "Compiled gettext catalog, Modelica source",
+   "n": [
+    14
+   ]
+  },
+  {
+   "name": ".m2",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Modula-2 source; evidence differs",
+   "n": [
+    15
+   ]
+  },
+  {
+   "name": ".pro",
+   "aliases": [],
+   "judge": "race",
+   "why": "Prolog source, Qt project",
+   "n": [
+    16
+   ]
+  },
+  {
+   "name": ".xsl",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "Transform code, yet stylesheet",
+   "n": [
+    19
+   ]
+  },
+  {
+   "name": ".js",
+   "aliases": [
+    "._js"
+   ],
+   "judge": "npe",
+   "why": "JavaScript; ._js punctuation variant",
+   "n": [
+    20,
+    31
+   ]
+  },
+  {
+   "name": ".aux",
+   "aliases": [],
+   "judge": "race",
+   "why": "LaTeX auxiliary build file",
+   "n": [
+    23
+   ]
+  },
+  {
+   "name": ".coffee",
+   "aliases": [],
+   "judge": "leak",
+   "why": "CoffeeScript source",
+   "n": [
+    24
+   ]
+  },
+  {
+   "name": ".dtx",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Documented LaTeX package source",
+   "n": [
+    26
+   ]
+  },
+  {
+   "name": ".fea",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "OpenType feature source",
+   "n": [
+    27
+   ]
+  },
+  {
+   "name": ".geo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Geometry shader source",
+   "n": [
+    28
+   ]
+  },
+  {
+   "name": ".lbx",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Biblatex localisation code",
+   "n": [
+    32
+   ]
+  },
+  {
+   "name": ".ls",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "LiveScript source",
+   "n": [
+    33
+   ]
+  },
+  {
+   "name": ".ma",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Mathematica code or Maya scene",
+   "n": [
+    34
+   ]
+  },
+  {
+   "name": ".mkii",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "ConTeXt MkII source",
+   "n": [
+    36
+   ]
+  },
+  {
+   "name": ".mkiv",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "ConTeXt MkIV source",
+   "n": [
+    37
+   ]
+  },
+  {
+   "name": ".mkvi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "ConTeXt MkVI source",
+   "n": [
+    38
+   ]
+  }
+ ]
+}

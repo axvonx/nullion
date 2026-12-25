@@ -1,0 +1,350 @@
+[
+ {
+  "n": 1,
+  "name": "Star",
+  "a": {
+   "name": "Star",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "iPhone XRN84 and Star or Lisbon or Hangzhou (Wikipedia page: List of Apple codenames (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 2,
+  "name": "InstaTower",
+  "a": null,
+  "b": {
+   "name": "InstaTower",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Power Macintosh 6400InstaTower (Wikipedia page: List of Apple codenames (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 3,
+  "name": "Sonata",
+  "a": null,
+  "b": {
+   "name": "Sonata",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Mac OS 9.0Gershwin, Sonata (Wikipedia page: List of Apple codenames (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 4,
+  "name": "Gull",
+  "a": null,
+  "b": {
+   "name": "Gull",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "4.3.1Gull (Wikipedia page: List of Apple codenames (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 5,
+  "name": "Barracuda",
+  "a": {
+   "name": "Barracuda",
+   "judge": "race",
+   "aliases": [],
+   "evidence": "Barracuda – Opera 11.10 browser, and a hard drive series from Seagate (Wikipedia page: List of computer technology code names (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 6,
+  "name": "Big Foot",
+  "a": {
+   "name": "Big Foot",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "Big Foot – Quantum 5.25\" hard drive (Wikipedia page: List of computer technology code names (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 7,
+  "name": "CADET",
+  "a": {
+   "name": "CADET",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "CADET – IBM 1620 (Wikipedia page: List of computer technology code names (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 8,
+  "name": "Classic",
+  "a": {
+   "name": "Classic",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "Classic – Macintosh PowerBook 100 (Wikipedia page: List of computer technology code names (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 9,
+  "name": "Elite I",
+  "a": {
+   "name": "Elite I",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "Elite I – Seagate ST41600N (Wikipedia page: List of computer technology code names (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 10,
+  "name": "IIb",
+  "a": {
+   "name": "IIb",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "IIb – Apple IIc (book-sized) (Wikipedia page: List of computer technology code names (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 11,
+  "name": "IIp",
+  "a": {
+   "name": "IIp",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "IIp – Apple IIc (portable) (Wikipedia page: List of computer technology code names (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 12,
+  "name": "Mozilla",
+  "a": {
+   "name": "Mozilla",
+   "judge": "leak",
+   "aliases": [],
+   "evidence": "Bon Echo – Mozilla Firefox 2.0 (Wikipedia page: List of computer technology code names (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 13,
+  "name": "Oreo",
+  "a": {
+   "name": "Oreo",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "Oreo – Sun Netra j 3.0, Android 8.0/8.1 (Wikipedia page: List of computer technology code names (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 14,
+  "name": "Panther",
+  "a": {
+   "name": "Panther",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "Panther – Mac OS X 10.3 (Wikipedia page: List of computer technology code names (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 15,
+  "name": "Puma",
+  "a": {
+   "name": "Puma",
+   "judge": "leak",
+   "aliases": [],
+   "evidence": "Puma – Mac OS X 10.1 (Wikipedia page: List of computer technology code names (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 16,
+  "name": "Python",
+  "a": {
+   "name": "Python",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "Python – Seagate ST42400ND (Wikipedia page: List of computer technology code names (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 17,
+  "name": "Swing",
+  "a": {
+   "name": "Swing",
+   "judge": "leak",
+   "aliases": [],
+   "evidence": "Swing – Sun Java Foundation Classes (Wikipedia page: List of computer technology code names (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 18,
+  "name": "Tuppen",
+  "a": {
+   "name": "Tuppen",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "Tuppen – WeFlow application (Wikipedia page: List of computer technology code names (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 19,
+  "name": "Wide Stinger",
+  "a": {
+   "name": "Wide Stinger",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "Wide Stinger – Sun 4.2 GB, 8.4 GB disk card (Wikipedia page: List of computer technology code names (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 20,
+  "name": "Dagwood",
+  "a": null,
+  "b": {
+   "name": "Dagwood",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Dagwood – Sun (Wikipedia page: List of computer technology code names (list entries))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 21,
+  "name": "Discus",
+  "a": null,
+  "b": {
+   "name": "Discus",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Discus – Sun ??? (Wikipedia page: List of computer technology code names (list entries))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 22,
+  "name": "East Fork",
+  "a": null,
+  "b": {
+   "name": "East Fork",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "East Fork – Intel digital home PC platform (Wikipedia page: List of computer technology code names (list entries))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 23,
+  "name": "Firetruck",
+  "a": null,
+  "b": {
+   "name": "Firetruck",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Firetruck – Sun UltraSPARC (Wikipedia page: List of computer technology code names (list entries))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 24,
+  "name": "Jiro",
+  "a": null,
+  "b": {
+   "name": "Jiro",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Jiro – Sun Project StoreX (Wikipedia page: List of computer technology code names (list entries))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 25,
+  "name": "Shiner LE",
+  "a": null,
+  "b": {
+   "name": "Shiner LE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Shiner LE – Apple Network Server 500 (Wikipedia page: List of computer technology code names (list entries))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 26,
+  "name": "Sonoma",
+  "a": null,
+  "b": {
+   "name": "Sonoma",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Sonoma – Intel Centrino 2nd-generation (Wikipedia page: List of computer technology code names (list entries))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 27,
+  "name": "Sputnik Orion",
+  "a": null,
+  "b": {
+   "name": "Sputnik Orion",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Sputnik Orion – Sun CP2080 (Wikipedia page: List of computer technology code names (list entries))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 28,
+  "name": "SunDials",
+  "a": null,
+  "b": {
+   "name": "SunDials",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SunDials – Sun (Wikipedia page: List of computer technology code names (list entries))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 29,
+  "name": "UltraPenguin",
+  "a": null,
+  "b": {
+   "name": "UltraPenguin",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "UltraPenguin – Sun port of Linux 2.2 kernel for UltraSPARC (Wikipedia page: List of computer technology code names (list entries))"
+  },
+  "batch": "batch-02.txt"
+ }
+]

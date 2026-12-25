@@ -1,0 +1,751 @@
+[
+ {
+  "name": "Active Directory",
+  "aliases": [
+   "AD",
+   "Microsoft Active Directory",
+   "AD DS",
+   "Active Directory Domain Services"
+  ],
+  "sub_kind": "directory services and servers",
+  "depth": "common"
+ },
+ {
+  "name": "OpenLDAP",
+  "aliases": [
+   "Open LDAP",
+   "slapd"
+  ],
+  "sub_kind": "directory services and servers",
+  "depth": "common"
+ },
+ {
+  "name": "Apple Open Directory",
+  "aliases": [
+   "Open Directory",
+   "macOS Open Directory"
+  ],
+  "sub_kind": "directory services and servers",
+  "depth": "mid"
+ },
+ {
+  "name": "Novell eDirectory",
+  "aliases": [
+   "eDirectory",
+   "NetIQ eDirectory",
+   "NDS",
+   "Novell Directory Services"
+  ],
+  "sub_kind": "directory services and servers",
+  "depth": "mid"
+ },
+ {
+  "name": "NIS",
+  "aliases": [
+   "Network Information Service",
+   "Yellow Pages",
+   "YP",
+   "NIS+"
+  ],
+  "sub_kind": "directory services and servers",
+  "depth": "mid"
+ },
+ {
+  "name": "389 Directory Server",
+  "aliases": [
+   "389 DS",
+   "Fedora Directory Server",
+   "Red Hat Directory Server",
+   "Netscape Directory Server"
+  ],
+  "sub_kind": "directory services and servers",
+  "depth": "deep"
+ },
+ {
+  "name": "Apache Directory Server",
+  "aliases": [
+   "ApacheDS",
+   "Apache DS"
+  ],
+  "sub_kind": "directory services and servers",
+  "depth": "deep"
+ },
+ {
+  "name": "OpenDJ",
+  "aliases": [
+   "Open DJ"
+  ],
+  "sub_kind": "directory services and servers",
+  "depth": "deep"
+ },
+ {
+  "name": "Oracle Internet Directory",
+  "aliases": [
+   "OID"
+  ],
+  "sub_kind": "directory services and servers",
+  "depth": "deep"
+ },
+ {
+  "name": "Active Directory Lightweight Directory Services",
+  "aliases": [
+   "AD LDS",
+   "ADAM",
+   "Active Directory Application Mode"
+  ],
+  "sub_kind": "directory services and servers",
+  "depth": "deep"
+ },
+ {
+  "name": "Sun Directory Server",
+  "aliases": [
+   "Sun Java System Directory Server",
+   "iPlanet Directory Server",
+   "Oracle Directory Server Enterprise Edition",
+   "ODSEE"
+  ],
+  "sub_kind": "directory services and servers",
+  "depth": "deep"
+ },
+ {
+  "name": "OpenDS",
+  "aliases": [
+   "Open DS"
+  ],
+  "sub_kind": "directory services and servers",
+  "depth": "deep"
+ },
+ {
+  "name": "Okta",
+  "aliases": [
+   "Okta Identity Cloud",
+   "Okta Workforce Identity"
+  ],
+  "sub_kind": "workforce identity, SSO and federation",
+  "depth": "common"
+ },
+ {
+  "name": "Microsoft Entra ID",
+  "aliases": [
+   "Entra ID",
+   "Entra",
+   "Azure AD",
+   "Azure Active Directory",
+   "Microsoft Entra"
+  ],
+  "sub_kind": "workforce identity, SSO and federation",
+  "depth": "common"
+ },
+ {
+  "name": "Ping Identity",
+  "aliases": [
+   "Ping",
+   "PingOne",
+   "PingID"
+  ],
+  "sub_kind": "workforce identity, SSO and federation",
+  "depth": "common"
+ },
+ {
+  "name": "OneLogin",
+  "aliases": [
+   "One Login"
+  ],
+  "sub_kind": "workforce identity, SSO and federation",
+  "depth": "common"
+ },
+ {
+  "name": "Keycloak",
+  "aliases": [
+   "Key Cloak",
+   "Red Hat SSO",
+   "RH-SSO"
+  ],
+  "sub_kind": "workforce identity, SSO and federation",
+  "depth": "common"
+ },
+ {
+  "name": "Shibboleth",
+  "aliases": [
+   "Shibboleth IdP",
+   "Shibboleth Identity Provider"
+  ],
+  "sub_kind": "workforce identity, SSO and federation",
+  "depth": "common"
+ },
+ {
+  "name": "AD FS",
+  "aliases": [
+   "ADFS",
+   "Active Directory Federation Services"
+  ],
+  "sub_kind": "workforce identity, SSO and federation",
+  "depth": "common"
+ },
+ {
+  "name": "JumpCloud",
+  "aliases": [
+   "Jump Cloud"
+  ],
+  "sub_kind": "workforce identity, SSO and federation",
+  "depth": "common"
+ },
+ {
+  "name": "Authentik",
+  "aliases": [
+   "authentik"
+  ],
+  "sub_kind": "workforce identity, SSO and federation",
+  "depth": "mid"
+ },
+ {
+  "name": "Authelia",
+  "aliases": [
+   "authelia"
+  ],
+  "sub_kind": "workforce identity, SSO and federation",
+  "depth": "mid"
+ },
+ {
+  "name": "Apereo CAS",
+  "aliases": [
+   "CAS",
+   "Central Authentication Service",
+   "JASIG CAS",
+   "Yale CAS"
+  ],
+  "sub_kind": "workforce identity, SSO and federation",
+  "depth": "mid"
+ },
+ {
+  "name": "PingFederate",
+  "aliases": [
+   "Ping Federate"
+  ],
+  "sub_kind": "workforce identity, SSO and federation",
+  "depth": "mid"
+ },
+ {
+  "name": "ForgeRock",
+  "aliases": [
+   "ForgeRock Identity Platform",
+   "ForgeRock AM",
+   "OpenAM"
+  ],
+  "sub_kind": "workforce identity, SSO and federation",
+  "depth": "mid"
+ },
+ {
+  "name": "Centrify",
+  "aliases": [
+   "Centrify Identity Service",
+   "Delinea Centrify"
+  ],
+  "sub_kind": "workforce identity, SSO and federation",
+  "depth": "mid"
+ },
+ {
+  "name": "IBM Security Verify",
+  "aliases": [
+   "IBM Verify",
+   "IBM Security Access Manager",
+   "Tivoli Access Manager"
+  ],
+  "sub_kind": "workforce identity, SSO and federation",
+  "depth": "mid"
+ },
+ {
+  "name": "SiteMinder",
+  "aliases": [
+   "CA SiteMinder",
+   "Broadcom SiteMinder",
+   "Site Minder"
+  ],
+  "sub_kind": "workforce identity, SSO and federation",
+  "depth": "deep"
+ },
+ {
+  "name": "Dex",
+  "aliases": [
+   "Dex IdP",
+   "dexidp"
+  ],
+  "sub_kind": "workforce identity, SSO and federation",
+  "depth": "deep"
+ },
+ {
+  "name": "Gluu",
+  "aliases": [
+   "Gluu Server"
+  ],
+  "sub_kind": "workforce identity, SSO and federation",
+  "depth": "deep"
+ },
+ {
+  "name": "WSO2 Identity Server",
+  "aliases": [
+   "WSO2 IS",
+   "WSO2 Identity"
+  ],
+  "sub_kind": "workforce identity, SSO and federation",
+  "depth": "deep"
+ },
+ {
+  "name": "Oracle Access Manager",
+  "aliases": [
+   "OAM",
+   "Oracle Identity Cloud Service",
+   "Oracle IDCS"
+  ],
+  "sub_kind": "workforce identity, SSO and federation",
+  "depth": "deep"
+ },
+ {
+  "name": "SimpleSAMLphp",
+  "aliases": [
+   "Simple SAML PHP",
+   "simplesamlphp"
+  ],
+  "sub_kind": "workforce identity, SSO and federation",
+  "depth": "deep"
+ },
+ {
+  "name": "Auth0",
+  "aliases": [
+   "Auth 0",
+   "Okta Customer Identity Cloud"
+  ],
+  "sub_kind": "hosted developer auth and customer identity (CIAM)",
+  "depth": "common"
+ },
+ {
+  "name": "Firebase Auth",
+  "aliases": [
+   "Firebase Authentication",
+   "Firebase"
+  ],
+  "sub_kind": "hosted developer auth and customer identity (CIAM)",
+  "depth": "common"
+ },
+ {
+  "name": "Amazon Cognito",
+  "aliases": [
+   "AWS Cognito",
+   "Cognito"
+  ],
+  "sub_kind": "hosted developer auth and customer identity (CIAM)",
+  "depth": "common"
+ },
+ {
+  "name": "Clerk",
+  "aliases": [
+   "Clerk.dev",
+   "Clerk.com"
+  ],
+  "sub_kind": "hosted developer auth and customer identity (CIAM)",
+  "depth": "common"
+ },
+ {
+  "name": "Supabase Auth",
+  "aliases": [
+   "Supabase",
+   "GoTrue"
+  ],
+  "sub_kind": "hosted developer auth and customer identity (CIAM)",
+  "depth": "common"
+ },
+ {
+  "name": "Stytch",
+  "aliases": [
+   "Stytch Auth"
+  ],
+  "sub_kind": "hosted developer auth and customer identity (CIAM)",
+  "depth": "mid"
+ },
+ {
+  "name": "FusionAuth",
+  "aliases": [
+   "Fusion Auth"
+  ],
+  "sub_kind": "hosted developer auth and customer identity (CIAM)",
+  "depth": "mid"
+ },
+ {
+  "name": "Azure AD B2C",
+  "aliases": [
+   "Azure Active Directory B2C",
+   "Entra External ID",
+   "Microsoft Entra External ID"
+  ],
+  "sub_kind": "hosted developer auth and customer identity (CIAM)",
+  "depth": "mid"
+ },
+ {
+  "name": "Zitadel",
+  "aliases": [
+   "ZITADEL"
+  ],
+  "sub_kind": "hosted developer auth and customer identity (CIAM)",
+  "depth": "deep"
+ },
+ {
+  "name": "Ory",
+  "aliases": [
+   "Ory Kratos",
+   "Ory Network",
+   "Kratos",
+   "Ory Hydra"
+  ],
+  "sub_kind": "hosted developer auth and customer identity (CIAM)",
+  "depth": "deep"
+ },
+ {
+  "name": "Descope",
+  "aliases": [
+   "Descope Auth"
+  ],
+  "sub_kind": "hosted developer auth and customer identity (CIAM)",
+  "depth": "deep"
+ },
+ {
+  "name": "WorkOS",
+  "aliases": [
+   "Work OS"
+  ],
+  "sub_kind": "hosted developer auth and customer identity (CIAM)",
+  "depth": "deep"
+ },
+ {
+  "name": "Frontegg",
+  "aliases": [
+   "Frontegg Auth"
+  ],
+  "sub_kind": "hosted developer auth and customer identity (CIAM)",
+  "depth": "deep"
+ },
+ {
+  "name": "SuperTokens",
+  "aliases": [
+   "Super Tokens"
+  ],
+  "sub_kind": "hosted developer auth and customer identity (CIAM)",
+  "depth": "deep"
+ },
+ {
+  "name": "Logto",
+  "aliases": [
+   "Logto Cloud"
+  ],
+  "sub_kind": "hosted developer auth and customer identity (CIAM)",
+  "depth": "deep"
+ },
+ {
+  "name": "AWS IAM",
+  "aliases": [
+   "IAM",
+   "AWS Identity and Access Management",
+   "Amazon IAM",
+   "Identity and Access Management"
+  ],
+  "sub_kind": "cloud identity and IAM services",
+  "depth": "common"
+ },
+ {
+  "name": "Google Cloud IAM",
+  "aliases": [
+   "GCP IAM",
+   "Google IAM",
+   "Cloud IAM"
+  ],
+  "sub_kind": "cloud identity and IAM services",
+  "depth": "mid"
+ },
+ {
+  "name": "AWS IAM Identity Center",
+  "aliases": [
+   "AWS SSO",
+   "IAM Identity Center",
+   "AWS Single Sign-On"
+  ],
+  "sub_kind": "cloud identity and IAM services",
+  "depth": "mid"
+ },
+ {
+  "name": "Google Cloud Identity",
+  "aliases": [
+   "Cloud Identity",
+   "GCP Cloud Identity"
+  ],
+  "sub_kind": "cloud identity and IAM services",
+  "depth": "mid"
+ },
+ {
+  "name": "AWS Directory Service",
+  "aliases": [
+   "AWS Managed Microsoft AD",
+   "Amazon Directory Service"
+  ],
+  "sub_kind": "cloud identity and IAM services",
+  "depth": "deep"
+ },
+ {
+  "name": "Oracle Cloud IAM",
+  "aliases": [
+   "OCI IAM",
+   "Oracle Cloud Infrastructure IAM"
+  ],
+  "sub_kind": "cloud identity and IAM services",
+  "depth": "deep"
+ },
+ {
+  "name": "IBM Cloud IAM",
+  "aliases": [
+   "IBM Cloud Identity and Access Management"
+  ],
+  "sub_kind": "cloud identity and IAM services",
+  "depth": "deep"
+ },
+ {
+  "name": "Alibaba Cloud RAM",
+  "aliases": [
+   "Alibaba RAM",
+   "Resource Access Management"
+  ],
+  "sub_kind": "cloud identity and IAM services",
+  "depth": "deep"
+ },
+ {
+  "name": "Google Sign-In",
+  "aliases": [
+   "Sign in with Google",
+   "Google Account",
+   "Google",
+   "Google Identity",
+   "Google login"
+  ],
+  "sub_kind": "vendor sign-in services",
+  "depth": "common"
+ },
+ {
+  "name": "Microsoft account",
+  "aliases": [
+   "Microsoft Account",
+   "MSA",
+   "Live ID",
+   "Windows Live ID",
+   "Outlook account"
+  ],
+  "sub_kind": "vendor sign-in services",
+  "depth": "common"
+ },
+ {
+  "name": "Sign in with Apple",
+  "aliases": [
+   "Apple ID",
+   "Apple Account",
+   "Apple Sign In",
+   "Sign in with Apple ID"
+  ],
+  "sub_kind": "vendor sign-in services",
+  "depth": "common"
+ },
+ {
+  "name": "Login with Amazon",
+  "aliases": [
+   "Amazon Login",
+   "Log in with Amazon"
+  ],
+  "sub_kind": "vendor sign-in services",
+  "depth": "mid"
+ },
+ {
+  "name": "Microsoft Passport",
+  "aliases": [
+   "Passport Network",
+   ".NET Passport",
+   "Microsoft Passport Network"
+  ],
+  "sub_kind": "vendor sign-in services",
+  "depth": "deep"
+ },
+ {
+  "name": "FreeIPA",
+  "aliases": [
+   "Free IPA",
+   "Red Hat IdM",
+   "Red Hat Identity Management",
+   "IPA"
+  ],
+  "sub_kind": "authentication servers and identity domains",
+  "depth": "mid"
+ },
+ {
+  "name": "FreeRADIUS",
+  "aliases": [
+   "Free RADIUS"
+  ],
+  "sub_kind": "authentication servers and identity domains",
+  "depth": "mid"
+ },
+ {
+  "name": "MIT Kerberos",
+  "aliases": [
+   "krb5",
+   "MIT krb5"
+  ],
+  "sub_kind": "authentication servers and identity domains",
+  "depth": "mid"
+ },
+ {
+  "name": "Cisco ISE",
+  "aliases": [
+   "Identity Services Engine",
+   "Cisco Identity Services Engine"
+  ],
+  "sub_kind": "authentication servers and identity domains",
+  "depth": "mid"
+ },
+ {
+  "name": "Samba AD DC",
+  "aliases": [
+   "Samba 4",
+   "Samba Active Directory",
+   "Samba"
+  ],
+  "sub_kind": "authentication servers and identity domains",
+  "depth": "mid"
+ },
+ {
+  "name": "Heimdal",
+  "aliases": [
+   "Heimdal Kerberos"
+  ],
+  "sub_kind": "authentication servers and identity domains",
+  "depth": "deep"
+ },
+ {
+  "name": "Aruba ClearPass",
+  "aliases": [
+   "ClearPass",
+   "HPE Aruba ClearPass"
+  ],
+  "sub_kind": "authentication servers and identity domains",
+  "depth": "deep"
+ },
+ {
+  "name": "Microsoft Network Policy Server",
+  "aliases": [
+   "NPS",
+   "Network Policy Server",
+   "IAS",
+   "Internet Authentication Service"
+  ],
+  "sub_kind": "authentication servers and identity domains",
+  "depth": "deep"
+ },
+ {
+  "name": "Cisco ACS",
+  "aliases": [
+   "Cisco Secure ACS",
+   "Access Control Server"
+  ],
+  "sub_kind": "authentication servers and identity domains",
+  "depth": "deep"
+ },
+ {
+  "name": "Univention Corporate Server",
+  "aliases": [
+   "UCS",
+   "Univention"
+  ],
+  "sub_kind": "authentication servers and identity domains",
+  "depth": "deep"
+ },
+ {
+  "name": "Duo",
+  "aliases": [
+   "Duo Security",
+   "Cisco Duo"
+  ],
+  "sub_kind": "identity governance and MFA with SSO or directory features",
+  "depth": "common"
+ },
+ {
+  "name": "SailPoint",
+  "aliases": [
+   "SailPoint IdentityIQ",
+   "IdentityNow",
+   "Sail Point"
+  ],
+  "sub_kind": "identity governance and MFA with SSO or directory features",
+  "depth": "mid"
+ },
+ {
+  "name": "CyberArk Identity",
+  "aliases": [
+   "CyberArk",
+   "Idaptive"
+  ],
+  "sub_kind": "identity governance and MFA with SSO or directory features",
+  "depth": "mid"
+ },
+ {
+  "name": "Saviynt",
+  "aliases": [
+   "Saviynt Enterprise Identity Cloud"
+  ],
+  "sub_kind": "identity governance and MFA with SSO or directory features",
+  "depth": "deep"
+ },
+ {
+  "name": "RSA ID Plus",
+  "aliases": [
+   "RSA SecurID Access",
+   "RSA Access Manager"
+  ],
+  "sub_kind": "identity governance and MFA with SSO or directory features",
+  "depth": "deep"
+ },
+ {
+  "name": "Oracle Identity Manager",
+  "aliases": [
+   "OIM",
+   "Oracle Identity Governance"
+  ],
+  "sub_kind": "identity governance and MFA with SSO or directory features",
+  "depth": "deep"
+ },
+ {
+  "name": "One Identity",
+  "aliases": [
+   "One Identity Manager",
+   "Quest One Identity"
+  ],
+  "sub_kind": "identity governance and MFA with SSO or directory features",
+  "depth": "deep"
+ },
+ {
+  "name": "Omada Identity",
+  "aliases": [
+   "Omada"
+  ],
+  "sub_kind": "identity governance and MFA with SSO or directory features",
+  "depth": "deep"
+ },
+ {
+  "name": "Silverfort",
+  "aliases": [
+   "Silver fort"
+  ],
+  "sub_kind": "identity governance and MFA with SSO or directory features",
+  "depth": "deep"
+ },
+ {
+  "name": "Apache Syncope",
+  "aliases": [
+   "Syncope"
+  ],
+  "sub_kind": "identity governance and MFA with SSO or directory features",
+  "depth": "deep"
+ }
+]

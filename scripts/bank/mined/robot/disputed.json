@@ -1,0 +1,331 @@
+[
+ {
+  "name": "ASIMO",
+  "a": {
+   "name": "ASIMO",
+   "aliases": [
+    "Honda ASIMO"
+   ],
+   "judge": "off-by-one",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "AIBO",
+  "a": {
+   "name": "AIBO",
+   "aliases": [
+    "Sony AIBO"
+   ],
+   "judge": "npe",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Sophia",
+  "a": {
+   "name": "Sophia",
+   "aliases": [
+    "Sophia the Robot"
+   ],
+   "judge": "npe",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "da Vinci",
+  "a": {
+   "name": "da Vinci",
+   "aliases": [
+    "da Vinci Surgical System"
+   ],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "HumanPlus",
+  "a": {
+   "name": "HumanPlus",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "HumanPlus (Wikipedia page: Humanoid robot (list entries))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Baxter",
+  "a": {
+   "name": "Baxter",
+   "aliases": [
+    "Rethink Baxter"
+   ],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "PUMA",
+  "a": {
+   "name": "PUMA",
+   "aliases": [
+    "Unimation PUMA",
+    "PUMA 560"
+   ],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Kismet",
+  "a": {
+   "name": "Kismet",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "PARO",
+  "a": {
+   "name": "PARO",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "WABOT-1",
+  "a": {
+   "name": "WABOT-1",
+   "aliases": [
+    "WABOT"
+   ],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Stanford Cart",
+  "a": {
+   "name": "Stanford Cart",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Elektro",
+  "a": {
+   "name": "Elektro",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Nereus",
+  "a": {
+   "name": "Nereus",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Stanley",
+  "a": {
+   "name": "Stanley",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Cozmo",
+  "a": {
+   "name": "Cozmo",
+   "aliases": [
+    "Anki Cozmo"
+   ],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Braava",
+  "a": {
+   "name": "Braava",
+   "aliases": [
+    "iRobot Braava"
+   ],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Kiva",
+  "a": {
+   "name": "Kiva",
+   "aliases": [
+    "Kiva robot"
+   ],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "TUG",
+  "a": {
+   "name": "TUG",
+   "aliases": [
+    "Aethon TUG"
+   ],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Arduino Robot",
+  "a": {
+   "name": "Arduino Robot",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "ROBOTIS OP3",
+  "a": null,
+  "b": {
+   "name": "ROBOTIS OP3",
+   "aliases": [
+    "OP3"
+   ],
+   "judge": "heisenbug",
+   "evidence": "robotis_op3 (google-deepmind/mujoco_menagerie/ (dir names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Unitree Go1",
+  "a": null,
+  "b": {
+   "name": "Unitree Go1",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "unitree_go1 (google-deepmind/mujoco_menagerie/ (dir names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "UR10",
+  "a": null,
+  "b": {
+   "name": "UR10",
+   "aliases": [
+    "UR10e",
+    "Universal Robots UR10"
+   ],
+   "judge": "race",
+   "evidence": "universal_robots_ur10e (google-deepmind/mujoco_menagerie/ (dir names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Lyappa arm",
+  "a": null,
+  "b": {
+   "name": "Lyappa arm",
+   "aliases": [
+    "Lyappa"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Lyappa arm (Wikipedia Category:Robotic manipulators (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Lunokhod 0",
+  "a": null,
+  "b": {
+   "name": "Lunokhod 0",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Lunokhod 0 (No.201) (Wikipedia page: Rover (space exploration) (list entries))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Lunokhod 2",
+  "a": null,
+  "b": {
+   "name": "Lunokhod 2",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Lunokhod 2 (Wikipedia page: Rover (space exploration) (list entries))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Lunokhod 3",
+  "a": null,
+  "b": {
+   "name": "Lunokhod 3",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Lunokhod 3 (Wikipedia page: Rover (space exploration) (list entries))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Yutu-2",
+  "a": null,
+  "b": {
+   "name": "Yutu-2",
+   "aliases": [
+    "Yutu 2"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Yutu-2 (Wikipedia page: Rover (space exploration) (list entries))"
+  },
+  "batch": "batch-00.txt"
+ }
+]

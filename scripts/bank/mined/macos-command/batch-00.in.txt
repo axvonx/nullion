@@ -1,0 +1,1363 @@
+## source: tldr-pages/tldr/pages/osx (file names)
+1: aa
+2: accessorysensormgrd
+3: adprivacyd
+4: aerospace
+5: afinfo
+6: afplay
+7: aiac
+8: airport
+9: airportd
+10: alwaysonexclavesd
+11: amfid
+12: apachectl
+13: apfsd
+14: appinstalld
+15: applecamerad
+16: appleeventsd
+17: appsleepd
+18: arch
+19: archey
+20: as
+21: asr
+22: autofsd
+23: automount
+24: automountd
+25: autoraise
+26: auvaltool
+27: avbdeviced
+28: backupd
+29: base64
+30: bc
+31: bclm
+32: biomesyncd
+33: biometrickitd
+34: bird
+35: bless
+36: bnepd
+37: brightness
+38: caffeinate
+39: cal
+40: carthage
+41: cat
+42: cfprefsd
+43: chflags
+44: chpass
+45: cloudd
+46: cloudphotod
+47: codesign
+48: contactsd
+49: container
+50: coreaudiod
+51: coreautha
+52: coreauthd
+53: corebrightnessd
+54: coredatad
+55: cot
+56: csrutil
+57: csshx
+58: ctkd
+59: cut
+60: cvfsck
+61: dark-mode
+62: darwin-rebuild
+63: date
+64: dd
+65: defaults
+66: deleted
+67: df
+68: dhcp6d
+69: dirs_cleaner
+70: diskutil
+71: diskutil-partitiondisk
+72: distnoted
+73: ditto
+74: dmesg
+75: dockutil
+76: dot_clean
+77: drutil
+78: dtrace
+79: dtruss
+80: du
+81: duti
+82: emond
+83: fdesetup
+84: filecoordinationd
+85: fileicon
+86: fm
+87: fontd
+88: fsck
+89: ftxdiff
+90: fuser
+91: g[
+92: gb2sum
+93: gbase32
+94: gbase64
+95: gbasename
+96: gbasenc
+97: gcat
+98: gchcon
+99: gchgrp
+100: gchmod
+101: gchown
+102: gchroot
+103: gcksum
+104: gcomm
+105: gcp
+106: gcrane-completion
+107: gcsplit
+108: gcut
+109: gdate
+110: gdd
+111: gdf
+112: gdir
+113: gdircolors
+114: gdirname
+115: gdnsdomainname
+116: gecho
+117: ged
+118: gegrep
+119: genv
+120: getfileinfo
+121: gexpand
+122: gexpr
+123: gfactor
+124: gfalse
+125: gfgrep
+126: gfind
+127: gfmt
+128: gfold
+129: gftp
+130: ggrep
+131: ggroups
+132: ghead
+133: ghostid
+134: ghostname
+135: gid
+136: gifconfig
+137: gindent
+138: ginstall
+139: gjoin
+140: gkill
+141: glibtool
+142: glibtoolize
+143: glink
+144: gln
+145: glocate
+146: glogger
+147: glogname
+148: gls
+149: gmake
+150: gmd5sum
+151: gmkdir
+152: gmkfifo
+153: gmknod
+154: gmktemp
+155: gmv
+156: gnice
+157: gnl
+158: gnohup
+159: gnproc
+160: gnumfmt
+161: god
+162: goku
+163: gpaste
+164: gpathchk
+165: gping
+166: gping6
+167: gpinky
+168: gpr
+169: gprintenv
+170: gprintf
+171: gptx
+172: gpwd
+173: grcp
+174: greadlink
+175: grealpath
+176: grexec
+177: grlogin
+178: grm
+179: grmdir
+180: grsh
+181: gruncon
+182: gsed
+183: gseq
+184: gsha1sum
+185: gsha224sum
+186: gsha256sum
+187: gsha384sum
+188: gsha512sum
+189: gshred
+190: gshuf
+191: gsleep
+192: gsort
+193: gsplit
+194: gstat
+195: gstdbuf
+196: gstty
+197: gsum
+198: gsync
+199: gtac
+200: gtail
+201: gtalk
+202: gtar
+203: gtee
+204: gtelnet
+205: gtest
+206: gtftp
+207: gtime
+208: gtimeout
+209: gtouch
+210: gtr
+211: gtraceroute
+212: gtrue
+213: gtruncate
+214: gtsort
+215: gtty
+216: guname
+217: gunexpand
+218: guniq
+219: gunits
+220: gunlink
+221: gupdatedb
+222: guptime
+223: gusers
+224: gvdir
+225: gwc
+226: gwhich
+227: gwho
+228: gwhoami
+229: gwhois
+230: gxargs
+231: gyes
+232: hdid
+233: hdiutil
+234: head
+235: herd
+236: herd-list
+237: hidd
+238: icalbuddy
+239: indent
+240: installer
+241: internetsharing
+242: iostat
+243: ipconfig
+244: istats
+245: java_home
+246: kmutil
+247: launchctl
+248: launchd
+249: leaks
+250: lipo
+251: llvm-lipo
+252: locate
+253: log
+254: look
+255: lpstat
+256: lsappinfo
+257: m
+258: mac-cleanup
+259: machine
+260: mas
+261: mate
+262: md5
+263: mdfind
+264: mdls
+265: mdutil
+266: mist
+267: mktemp
+268: mo
+269: mole
+270: mysides
+271: netstat
+272: nettop
+273: networkquality
+274: networksetup
+275: nfcd
+276: notifyd
+277: nvram
+278: ocspd
+279: open
+280: opensnoop
+281: orb
+282: osascript
+283: pbcopy
+284: pbpaste
+285: photoanalysisd
+286: photolibraryd
+287: ping
+288: pkgutil
+289: plutil
+290: pmset
+291: pod
+292: port
+293: powermetrics
+294: ps
+295: purge
+296: pwpolicy
+297: qlmanage
+298: rargs
+299: reboot
+300: rev
+301: route
+302: safeejectgpu
+303: say
+304: screencapture
+305: scutil
+306: sdef
+307: secd
+308: security
+309: securityd
+310: sed
+311: setfile
+312: shortcuts
+313: shuf
+314: shutdown
+315: signal
+316: sips
+317: sntp
+318: sntpd
+319: softwareupdate
+320: spctl
+321: spindump
+322: split
+323: spotify
+324: stat
+325: sw_vers
+326: symptomsd
+327: sync
+328: sysctl
+329: system_profiler
+330: systemsetup
+331: systemsoundserverd
+332: tag
+333: tail
+334: tart
+335: tccutil
+336: terminal-notifier
+337: textutil
+338: timed
+339: tmutil
+340: top
+341: translationd
+342: trash
+343: uname
+344: universalaccessd
+345: uptime
+346: usernoted
+347: uuidgen
+348: valet
+349: vm_stat
+350: vpnd
+351: w
+352: wacaw
+353: warmd
+354: watchdogd
+355: watchlistd
+356: wc
+357: webinspectord
+358: whatis
+359: wifi-password
+360: wifivelocityd
+361: wps
+362: wwand
+363: xartstorageremoted
+364: xattr
+365: xcode-select
+366: xcodebuild
+367: xcodes
+368: xcodes-runtimes
+369: xcrun
+370: xctool
+371: xed
+372: xip
+373: xml2man
+374: xsand
+375: xsltproc
+376: yaa
+377: yabai
+## source: apple-oss-distributions/system_cmds/ (dir names)
+378: GCoreFrameworkTests
+379: ac
+380: accton
+381: arch
+382: at
+383: atrun
+384: chkpasswd
+385: chpass
+386: cpuctl
+387: dmesg
+388: dynamic_pager
+389: fs_usage
+390: gcore
+391: getconf
+392: getty
+393: hostinfo
+394: iosim
+395: iostat
+396: kpgo
+397: latency
+398: login
+399: lskq
+400: lsmp
+401: ltop
+402: mean
+403: memory_pressure
+404: mkfile
+405: mslutil
+406: newgrp
+407: nologin
+408: nvram
+409: pagesize
+410: passwd
+411: proc_uuid_policy
+412: purge
+413: pwd_mkdb
+414: reboot
+415: sa
+416: sc_usage
+417: shutdown
+418: stackshot
+419: sync
+420: sysctl
+421: taskpolicy
+422: vifs
+423: vipw
+424: vm_purgeable_stat
+425: vm_stat
+426: wait4path
+427: wordexp-helper
+428: xcconfigs
+429: xcodescripts
+430: xscripts
+431: zdump
+432: zic
+433: zlog
+434: zprint
+## source: apple-oss-distributions/file_cmds/ (dir names)
+435: chflags
+436: chmod
+437: chown
+438: cksum
+439: compress
+440: cp
+441: dd
+442: df
+443: du
+444: gzip
+445: install
+446: ipcrm
+447: ipcs
+448: ln
+449: ls
+450: mkdir
+451: mkfifo
+452: mknod
+453: mtree
+454: mv
+455: pathchk
+456: pax
+457: rm
+458: rmdir
+459: shar
+460: stat
+461: touch
+462: truncate
+463: xattr
+464: xcodescripts
+## source: apple-oss-distributions/shell_cmds/ (dir names)
+465: alias
+466: apply
+467: basename
+468: chroot
+469: date
+470: dirname
+471: echo
+472: env
+473: expr
+474: false
+475: find
+476: getopt
+477: hexdump
+478: hostname
+479: id
+480: jot
+481: kill
+482: killall
+483: lastcomm
+484: locate
+485: lockf
+486: logname
+487: mktemp
+488: nice
+489: nohup
+490: path_helper
+491: printenv
+492: printf
+493: pwd
+494: realpath
+495: renice
+496: script
+497: seq
+498: sh
+499: shlock
+500: sleep
+501: stdbuf
+502: su
+503: systime
+504: tee
+505: time
+506: true
+507: uname
+508: users
+509: w
+510: what
+511: whereis
+512: which
+513: who
+514: xargs
+515: xcconfigs
+516: xcodescripts
+517: yes
+## source: apple-oss-distributions/adv_cmds/ (dir names)
+518: cap_mkdb
+519: finger
+520: gencat
+521: genwrap
+522: last
+523: locale
+524: localedef
+525: lsvfs
+526: pkill
+527: ps
+528: stty
+529: tabs
+530: tty
+531: whois
+532: xcodescripts
+## source: apple-oss-distributions/network_cmds/ (dir names)
+533: arp.tproj
+534: dnctl
+535: ifconfig.tproj
+536: kdumpd.tproj
+537: ndp.tproj
+538: netstat.tproj
+539: network_cmds_lib
+540: ping.tproj
+541: ping6.tproj
+542: rarpd.tproj
+543: route.tproj
+544: rtadvd.tproj
+545: rtsol.tproj
+546: spray.tproj
+547: traceroute.tproj
+548: traceroute6.tproj
+## source: apple-oss-distributions/diskdev_cmds/ (dir names)
+549: XCTests
+550: dirs_cleaner
+551: disklib
+552: edt_fstab
+553: fsck_fskit
+554: mount_flags_dir
+555: newfs_fskit
+556: tmp_cleaner
+557: unit_tests
+## source: Wikipedia Category:MacOS (article titles)
+558: .DS Store
+559: 1Password
+560: 3D-Coat
+561: ARKit
+562: AVFoundation
+563: Adobe Fuse CC
+564: Adobe ImageReady
+565: Adobe Lightroom
+566: Adobe Muse
+567: Adobe Prelude
+568: AirDrop
+569: AirPrint
+570: Allegro (software library)
+571: Alt-Tab
+572: App Store (Apple)
+573: AppKit
+574: Apple Advanced Typography
+575: Apple Color Emoji
+576: Apple Configurator
+577: Apple Developer
+578: Apple Developer (app)
+579: Apple Disk Image
+580: Apple File System
+581: Apple Home
+582: Apple Icon Image format
+583: Apple Intelligence
+584: Apple Mail
+585: Apple Maps
+586: Apple Open Directory
+587: Apple Partition Map
+588: Apple Podcasts
+589: Apple Push Notification service
+590: Apple Software Restore
+591: Apple Symbols
+592: Apple Type Services for Unicode Imaging
+593: Apple menu
+594: AppleScript
+595: Aqua (user interface)
+596: Archicad
+597: Architecture of macOS
+598: AssistiveTouch
+599: Audio Units
+600: Automator (macOS)
+601: Avast Premium VPN
+602: BBC iPlayer
+603: Baidu Netdisk
+604: BattlEye
+605: Battle.net
+606: Bcfg2
+607: Bear (app)
+608: Bitwarden
+609: Bonjour (software)
+610: BootX (Apple)
+611: Bootloader unlocking
+612: Bootstrap Studio
+613: Bridgefy
+614: Bundle (macOS)
+615: Calculator (Apple)
+616: Camo (app)
+617: Canary Mail
+618: CandyBar
+619: CapCut
+620: Capture One
+621: Carbon (API)
+622: Carrara (software)
+623: Cdist
+624: ClanLib
+625: CleanMyMac
+626: Cocoa (API)
+627: Cocoa text system
+628: Collabora Online
+629: ColorSync
+630: Compatibility mode
+631: Control Center (Apple)
+632: Core Animation
+633: Core Audio
+634: Core Data
+635: Core Foundation
+636: Core Image
+637: Core Storage
+638: Core Text
+639: Core Video
+640: Corel Painter
+641: Cram (software)
+642: Darwin (operating system)
+643: Dashboard (macOS)
+644: Dashcode
+645: Day One (app)
+646: DbDOS
+647: Debut Video Capture Software
+648: Defaults (software)
+649: Delay Lama
+650: Desura
+651: Dictionary (software)
+652: Digital Darkroom
+653: Digital Image Processing with Sound
+654: Disk Utility
+655: Djay (software)
+656: DragThing
+657: Element (software)
+658: Enpass
+659: Episode Engine
+660: Esbuild
+661: Eudora Internet Mail Server
+662: Exodus Wallet
+663: FL Studio Mobile
+664: FSEvents
+665: Face ID
+666: Fast user switching
+667: Fibre Channel Utility
+668: FileVault
+669: FlipFactory
+670: Flock (messaging service)
+671: Fluenz (software)
+672: Font Book
+673: Foundation Kit
+674: Free Download Manager
+675: FreeLAN
+676: GLFW
+677: GPUTILS
+678: Game Center
+679: Garmin BaseCamp
+680: Gatekeeper (macOS)
+681: Gateway Setup Assistant
+682: Grand Central Dispatch
+683: H&R Block Tax Software
+684: HFS Plus
+685: Hackintosh
+686: Hotspot Shield
+687: I Done This
+688: IAd
+689: IBoot
+690: IChat
+691: ICloud
+692: IFund
+693: IOS
+694: IOS 10
+695: IOS 11
+696: IOS 12
+697: IOS 13
+698: IOS 14
+699: IOS 15
+700: IOS 16
+701: IOS 17
+702: IOS 18
+703: IOS 26
+704: IOS 27
+705: IOS 4
+706: IOS 5
+707: IOS 6
+708: IOS 7
+709: IOS 8
+710: IOS 9
+711: IOS SDK
+712: IOS version history
+713: IPSW
+714: IPadOS
+715: IPhone OS 1
+716: IPhone OS 2
+717: IPhone OS 3
+718: IStopMotion
+719: Inkwell (Macintosh)
+720: Inter-App Audio
+721: Intuitive Password
+722: Issues relating to iOS
+723: Joplin (software)
+724: KeePass
+725: KeePassXC
+726: Keeper (password manager)
+727: Keychain (software)
+728: KidDesk
+729: Kqueue
+730: Label (macOS)
+731: Launchd
+732: Liquid Glass
+733: Live Home 3D
+734: Mac Box Set
+735: Mac OS X 10.0
+736: Mac OS X 10.1
+737: Mac OS X Jaguar
+738: Mac OS X Leopard
+739: Mac OS X Panther
+740: Mac OS X Public Beta
+741: Mac OS X Server
+742: Mac OS X Server 1.0
+743: Mac OS X Snow Leopard
+744: Mac OS X Tiger
+745: MacOS
+746: MacOS Big Sur
+747: MacOS Catalina
+748: MacOS Golden Gate
+749: MacOS High Sierra
+750: MacOS Mojave
+751: MacOS Monterey
+752: MacOS Sequoia
+753: MacOS Sierra
+754: MacOS Sonoma
+755: MacOS Tahoe
+756: MacOS Ventura
+757: MacRuby
+758: MacWise
+759: Mach-O
+760: MagiC
+761: Mailplane (software)
+762: MarkEdit
+763: Maryse Liburdi
+764: Masque Attack
+765: Max (app)
+766: McAfee Antivirus
+767: Mendeley
+768: Menlo (typeface)
+769: Menu extra
+770: Messages (Apple)
+771: Metal (API)
+772: Microsoft OneNote
+773: Microsoft To Do
+774: Miller columns
+775: Monaco (typeface)
+776: Montage (screenwriting software)
+777: Music (app)
+778: NI Massive
+779: NetBoot
+780: NetInfo
+781: Netatalk
+782: Netwide Assembler
+783: New World ROM
+784: Night Shift (software)
+785: NordPass
+786: Notability (application)
+787: Notification Center
+788: OS X El Capitan
+789: OS X Lion
+790: OS X Mavericks
+791: OS X Mountain Lion
+792: OS X Yosemite
+793: Obsidian (software)
+794: OmniGraphSketcher
+795: Online Bible
+796: Open (process)
+797: Open Firmware
+798: OpenGL
+799: OpenStep
+800: PDFgear
+801: PF (firewall)
+802: Package (macOS)
+803: Papers (software)
+804: Parsec (software)
+805: Passwords (Apple)
+806: Pixelmator
+807: Pixelmator Pro
+808: Pluto TV
+809: Pmset
+810: Pocket Casts
+811: Pokeware
+812: Polymail
+813: Portable Distributed Objects
+814: Prelink
+815: Preview (Apple)
+816: Project Builder
+817: Property list
+818: Pygame
+819: Quartz (graphics layer)
+820: Quartz 2D
+821: Quartz Composer
+822: Quartz Compositor
+823: Quick Look
+824: QuickTime
+825: QuickTime Broadcaster
+826: QuickTime Streaming Server
+827: Quill (application)
+828: Raycast (software)
+829: Raylib
+830: Real-Time AudioSuite
+831: Repair permissions
+832: Repetier-Host
+833: Rhapsody (operating system)
+834: RoboForm
+835: Rosetta (software)
+836: STV Player
+837: SafeInCloud
+838: Seavus Project Viewer
+839: Security and privacy of iOS
+840: Server Monitor
+841: Services menu
+842: Setapp
+843: Shortcuts (Apple)
+844: Shutdown (computing)
+845: Simple DirectMedia Layer
+846: Simple and Fast Multimedia Library
+847: Slack (software)
+848: Snagit
+849: Sound Credit
+850: Spaces (software)
+851: Sparse image
+852: Speakable items
+853: Spinning pinwheel
+854: Spoken (app)
+855: Spotlight (Apple)
+856: Stacks (Mac OS)
+857: Stop Motion Studio
+858: Stop Procrastinating
+859: Stride (software)
+860: SwiftUI
+861: System Image Utility
+862: System Integrity Protection
+863: System Settings
+864: SystemStarter
+865: TOWeb
+866: Talking Moose
+867: Target Disk Mode
+868: TextClipping
+869: The Unarchiver
+870: The Weather Network
+871: Things (software)
+872: Thinkfree Office
+873: Touch ID
+874: TouchHLE
+875: Translate (Apple)
+876: Trello
+877: Tresorit
+878: TunnelBear
+879: TvOS
+880: UDID
+881: UIKit
+882: UTM (software)
+883: Ubisoft Connect
+884: Uniform Type Identifier
+885: Universal binary
+886: VMware Fusion
+887: VoiceOver
+888: WatchOS
+889: WebSTAR
+890: WebWatcher
+891: Wipr
+892: Wirecast
+893: WordWeb
+894: Workgroup Manager
+895: Wunderlist
+896: X (social network)
+897: XNU
+898: XPostFacto
+899: Xcode
+900: Xgrid
+901: Xinetd
+902: XnView
+903: Z88 FEM software
+904: ZTerm
+905: Zight App
+906: Zotero
+907: Zulip
+## source: Wikipedia Category:Command-line software (article titles)
+908: APL (programming language)
+909: APT (software)
+910: Apple container
+911: BASIC-PLUS
+912: Badblocks
+913: BusyBox
+914: CANDE
+915: CLIST
+916: COMMAND.COM
+917: CURL
+918: Chocolatey
+919: Cleancode eMail
+920: Command Prompt (Windows)
+921: Command-line argument parsing
+922: Command-line interface
+923: Concise Command Language
+924: Conda (package manager)
+925: Control Language
+926: Conversational Monitor System
+927: DIGITAL Command Language
+928: DNF (software)
+929: DOS Wedge
+930: DTrace
+931: DaviX
+932: Defaults (software)
+933: Dig (command)
+934: DiskSpd
+935: Drush
+936: Dynamic Debugging Technique
+937: Edinburgh Compatible Context Editor
+938: Ettercap (software)
+939: Exa (command-line utility)
+940: FFmpeg
+941: Firewalld
+942: Foremost (software)
+943: G'MIC
+944: GNU Core Utilities
+945: GNU nano
+946: GNU parallel
+947: Getopt
+948: Graph (Unix)
+949: GraphicsMagick
+950: Homebrew (package manager)
+951: IPython
+952: ISPF
+953: ImageMagick
+954: Info (Unix)
+955: Install (Unix)
+956: Iptables
+957: JShell
+958: MKVToolNix
+959: MacPorts
+960: Macintosh Programmer's Workshop
+961: Mathomatic
+962: Modprobe
+963: Mpv (media player)
+964: Nanoc
+965: Neofetch
+966: Neovim
+967: Netsniff-ng
+968: Ngrep
+969: Nikto (vulnerability scanner)
+970: Npm
+971: PARI/GP
+972: PNGOUT
+973: Pass (software)
+974: Pdfimages
+975: Pip (package manager)
+976: Pkgsrc
+977: Pmset
+978: Pngcrush
+979: PowerCLI
+980: ProbeVue
+981: ProcDump
+982: Pwdump
+983: QEMU
+984: Qshell
+985: Rclone
+986: Read–eval–print loop
+987: Restricted shell
+988: Rex (software)
+989: Rexx
+990: Rsync
+991: Sc (spreadsheet calculator)
+992: Scoop Package Manager
+993: Scrcpy
+994: Secure file transfer program
+995: Shell (computing)
+996: Shell builtin
+997: Shell shoveling
+998: SoX
+999: Strace
+1000: SuEXEC
+1001: Swaks
+1002: Tar (computing)
+1003: Taskwarrior
+1004: Tcpdump
+1005: Tcptrace
+1006: Toybox
+1007: Vcpkg
+1008: Vegeta (software)
+1009: VnStat
+1010: Wget
+1011: Windows File Recovery
+1012: Windows Package Manager
+1013: Wmctrl
+1014: XEDIT
+1015: Xwd
+1016: YaDICs
+1017: Youtube-dl
+1018: Yum (software)
+1019: ZYpp
+1020: Zopfli
+## source: Wikipedia Category:MacOS-only software (article titles)
+1021: Acorn (software)
+1022: Adium
+1023: Alfred (software)
+1024: Aperture (software)
+1025: Apple Configurator
+1026: Apple Open Directory
+1027: Apple Qmaster
+1028: Apple Remote Desktop
+1029: Apple container
+1030: BBEdit
+1031: Banktivity
+1032: Bean (software)
+1033: BibDesk
+1034: BumperCar
+1035: Butler (software)
+1036: Calculator (Apple)
+1037: Calendar (Apple)
+1038: Camino (web browser)
+1039: CandyBar
+1040: Cheetah3D
+1041: CleanMyMac
+1042: Cog (software)
+1043: Colloquy (software)
+1044: Color (software)
+1045: Commander One
+1046: Compressor (software)
+1047: Connect360
+1048: Contacts (Apple)
+1049: Cyberduck
+1050: DVD Studio Pro
+1051: DarwiinRemote
+1052: Delicious Library
+1053: Disco (software)
+1054: FX Photo Studio (Mac)
+1055: Final Cut Express
+1056: Final Cut Pro
+1057: Final Cut Studio
+1058: Font Book
+1059: ForkLift (file manager)
+1060: Freeway (software)
+1061: Front Row (software)
+1062: Fugu (software)
+1063: GooBall
+1064: Google Quick Search Box
+1065: GrandPerspective
+1066: Grapher
+1067: ICalamus
+1068: IChat
+1069: IDVD
+1070: IINA
+1071: IListen
+1072: IMovie
+1073: IPhoto
+1074: IPulse
+1075: ISync
+1076: ITerm2
+1077: IWeb
+1078: IWork
+1079: Inquisitor (search software)
+1080: Interarchy
+1081: Ipconfig
+1082: Jedit X
+1083: Journler
+1084: Karelia Watson
+1085: Keynote (presentation software)
+1086: KisMAC
+1087: LaunchBar
+1088: LiveQuartz
+1089: Logic Pro
+1090: Logic Studio
+1091: MP3Concept
+1092: MacKeeper
+1093: MarkEdit
+1094: Mellel
+1095: Messages (Apple)
+1096: Microsoft Office 2004 for Mac
+1097: Microsoft Office 2008 for Mac
+1098: Microsoft Office for Mac 2011
+1099: Motion (software)
+1100: Munki (software)
+1101: NeoFinder
+1102: NeoOffice
+1103: NetShade
+1104: NewsFire
+1105: Notational Velocity
+1106: Numbers (spreadsheet)
+1107: OmniDiskSweeper
+1108: OmniFocus
+1109: OmniGraffle
+1110: OmniOutliner
+1111: OmniPlan
+1112: OpenEmu
+1113: OsiriX
+1114: Pages (word processor)
+1115: Paintbrush (software)
+1116: Parallels Desktop for Mac
+1117: Parallels Transporter
+1118: Perian
+1119: Photo Booth
+1120: Pixelmator Classic
+1121: PlayOnMac
+1122: Q (emulator)
+1123: QLab
+1124: QuickTime Broadcaster
+1125: QuickTime Streaming Server
+1126: Quicksilver (software)
+1127: Redline (2006 video game)
+1128: Return to Dark Castle
+1129: Rosetta (software)
+1130: SIMBL
+1131: Seashore (software)
+1132: Setapp
+1133: Sherlock (software)
+1134: Shiira
+1135: Sketch (software)
+1136: SketchFighter 4000 Alpha
+1137: Skim (software)
+1138: Soundtrack Pro
+1139: Sparrow (email client)
+1140: StoryMill
+1141: Storyist
+1142: SubEthaEdit
+1143: System Image Utility
+1144: System Settings
+1145: TeXShop
+1146: TextEdit
+1147: TextMate
+1148: The Adventures of El Ballo
+1149: Time Machine (macOS)
+1150: TopXNotes
+1151: Transmit (file transfer tool)
+1152: Ulysses (text editor)
+1153: Unison (Usenet client)
+1154: Unsanity
+1155: VoiceOver
+1156: WingNuts 2
+1157: Workgroup Manager
+1158: XQuartz
+1159: XScope
+1160: Xcode
+1161: Yojimbo (software)
+1162: Yummy FTP
+## source: Wikipedia Category:MacOS-only free software (article titles)
+1163: Adium
+1164: Apple container
+1165: BibDesk
+1166: Camino (web browser)
+1167: Cog (software)
+1168: Colloquy (software)
+1169: Cyberduck
+1170: Fugu (software)
+1171: Google Quick Search Box
+1172: GrandPerspective
+1173: IINA
+1174: ITerm2
+1175: Journler
+1176: KisMAC
+1177: MarkEdit
+1178: Munki (software)
+1179: NeoOffice
+1180: Notational Velocity
+1181: OpenEmu
+1182: OsiriX
+1183: Paintbrush (software)
+1184: Perian
+1185: PlayOnMac
+1186: Q (emulator)
+1187: Quicksilver (software)
+1188: SIMBL
+1189: Seashore (software)
+1190: Shiira
+1191: Skim (software)
+1192: SubEthaEdit
+1193: TeXShop
+1194: TextEdit
+1195: TextMate
+## source: Wikipedia Category:Automation software (article titles)
+1196: ABBYY FineReader
+1197: AI agent
+1198: Altair FlowTracer
+1199: AnthillPro
+1200: Apache Ant
+1201: Apache Ivy
+1202: Apache Maven
+1203: Appium
+1204: AppleScript
+1205: Auto clicker
+1206: AutoHotkey
+1207: AutoIt
+1208: AutoKey
+1209: Autoconf
+1210: Automake
+1211: Automation Anywhere
+1212: Automation engineering
+1213: Automator (macOS)
+1214: Azure DevOps Server
+1215: Bazel (software)
+1216: BitBake
+1217: Blue Prism
+1218: Boot (software)
+1219: BrowserStack
+1220: Build automation
+1221: Buildbot
+1222: Buildout
+1223: Buildroot
+1224: CAN FD
+1225: CFLAGS
+1226: CMake
+1227: Capybara (software)
+1228: Chaos engineering
+1229: Collective Knowledge (software)
+1230: Configure script
+1231: Cypress (software)
+1232: Eggplant Functional
+1233: Enterprise resource planning
+1234: Expect
+1235: Flowable
+1236: GNU Autotools
+1237: GYP (software)
+1238: Galen Framework
+1239: Gated commit
+1240: GitLab
+1241: GlobalVision
+1242: Gradle
+1243: Graphical user interface testing
+1244: Grunt (software)
+1245: Help Scout
+1246: Home Assistant
+1247: HomeSeer
+1248: IFTTT
+1249: IMacros
+1250: Imake
+1251: Intelligent automation
+1252: Jenkins (software)
+1253: Kantata
+1254: Katalon Studio
+1255: Keka HR
+1256: Keyboard Maestro
+1257: Leiningen (software)
+1258: LibreCMC
+1259: MSBuild
+1260: Maak
+1261: Machine translation
+1262: Macro (computer science)
+1263: Macro Express
+1264: Macro recorder
+1265: Macro virus
+1266: MainView
+1267: Make (software)
+1268: Marketing automation in email campaigns
+1269: Menuconfig
+1270: Meson (software)
+1271: Mix (build tool)
+1272: Multilevel Flow Modeling
+1273: N8n
+1274: NAnt
+1275: NiCE
+1276: Ninja (build system)
+1277: Office automation
+1278: Open Build Service
+1279: OpenEmbedded
+1280: Perforce Jam
+1281: Playwright (software)
+1282: Postman, Inc.
+1283: Premake
+1284: Pyrus (software)
+1285: QF-Test
+1286: Qbs (build tool)
+1287: Rake (software)
+1288: Ranorex Studio
+1289: Remote monitoring and control
+1290: Repetitive strain injury software
+1291: Robotic process automation
+1292: Runbook
+1293: SAP ERP
+1294: SCons
+1295: Sahi (software)
+1296: Sbt (software)
+1297: Scratchbox 2
+1298: Selenium (software)
+1299: Shortcuts (Apple)
+1300: Silk Test
+1301: Spinnaker (software)
+1302: Squish (Froglogic)
+1303: System Center Orchestrator
+1304: Tailent Automation Platform
+1305: Tasker (application)
+1306: TeamCity
+1307: Test Studio
+1308: Test automation
+1309: Test automation management tools
+1310: TestComplete
+1311: TestPartner
+1312: Testware
+1313: Text (company)
+1314: Tool-assisted speedrun
+1315: Tricentis
+1316: Tricentis Tosca
+1317: Tungsten Automation
+1318: Twist (software)
+1319: UBot Studio
+1320: UFT One
+1321: UiPath
+1322: Unity build
+1323: Universal gateway
+1324: UserVoice
+1325: Visual Studio Lab Management
+1326: Visual Test
+1327: WET Web Tester
+1328: Waf (build system)
+1329: Watir
+1330: WinRunner
+1331: Xnee
+1332: Yocto Project
+1333: Zapier
+## source: src/awesome-macos-command-line/README.md (registry lines)
+1334: and
+1335: deal
+1336: email
+1337: have
+1338: intranets
+1339: is
+1340: single
+1341: the
+1342: were
+1343: where
+1344: your
+## source: src/xnu (head nouns: util)
+## source: src/llvm (head nouns: util)
+1345: 2  BackendUtil
+## source: src/cpython (head nouns: util)
+## source: src/vim (head nouns: util)
+1346: 2  term_util

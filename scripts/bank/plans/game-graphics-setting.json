@@ -1,0 +1,106 @@
+{
+ "sparse": [
+  {
+   "repo": "godotengine/godot-docs",
+   "dir": "godot-docs",
+   "paths": [
+    "tutorials/3d",
+    "tutorials/rendering"
+   ]
+  }
+ ],
+ "heads": [
+  "shadows",
+  "occlusion",
+  "blur",
+  "aliasing",
+  "antialiasing",
+  "filtering",
+  "reflections",
+  "illumination",
+  "scattering",
+  "tracing",
+  "aberration",
+  "buffering",
+  "sync",
+  "quality",
+  "distance",
+  "scaling",
+  "fullscreen"
+ ],
+ "trees": [
+  "src/godot-docs"
+ ],
+ "listings": [
+  {
+   "repo": "godotengine/godot",
+   "path": "servers/rendering/renderer_rd/effects",
+   "type": "file"
+  },
+  {
+   "repo": "mrdoob/three.js",
+   "path": "examples/jsm/postprocessing",
+   "type": "file"
+  }
+ ],
+ "wiki": [
+  "Category:Anti-aliasing algorithms",
+  "Category:Global illumination algorithms",
+  "Category:Image defects",
+  "Category:Video game graphics"
+ ],
+ "wikilist": [
+  "Glossary of computer graphics",
+  "Video post-processing",
+  "Deep Learning Super Sampling",
+  "GPUOpen",
+  "Screen tearing"
+ ],
+ "context": [
+  "graphics",
+  "rendering",
+  "game",
+  "shader",
+  "GPU"
+ ],
+ "covers": {
+  "quality controls": [
+   "src/godot-docs",
+   "Glossary of computer graphics",
+   "Category:Video game graphics"
+  ],
+  "anti-aliasing and filtering": [
+   "Category:Anti-aliasing algorithms",
+   "src/godot-docs",
+   "Glossary of computer graphics"
+  ],
+  "lighting and shading techniques": [
+   "Category:Global illumination algorithms",
+   "src/godot-docs",
+   "Glossary of computer graphics"
+  ],
+  "post-processing and camera effects": [
+   "Video post-processing",
+   "mrdoob/three.js/examples/jsm/postprocessing",
+   "godotengine/godot/servers/rendering/renderer_rd/effects",
+   "Category:Image defects"
+  ],
+  "upscaling and frame generation": [
+   "Deep Learning Super Sampling",
+   "GPUOpen",
+   "godotengine/godot/servers/rendering/renderer_rd/effects",
+   "src/godot-docs"
+  ],
+  "frame pacing and latency": [
+   "Screen tearing",
+   "GPUOpen",
+   "src/godot-docs",
+   "Glossary of computer graphics"
+  ],
+  "display and view options": [
+   "src/godot-docs",
+   "Category:Video game graphics",
+   "Glossary of computer graphics"
+  ]
+ }
+}

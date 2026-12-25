@@ -1,0 +1,144 @@
+{
+ "listings": [
+  {
+   "repo": "MicrosoftDocs/windowsserverdocs",
+   "path": "WindowsServerDocs/administration/windows-commands",
+   "type": "file"
+  },
+  {
+   "repo": "LOLBAS-Project/LOLBAS",
+   "path": "yml/OSBinaries",
+   "type": "file"
+  },
+  {
+   "repo": "LOLBAS-Project/LOLBAS",
+   "path": "yml/OSLibraries",
+   "type": "file"
+  },
+  {
+   "repo": "reactos/reactos",
+   "path": "dll/win32",
+   "type": "dir"
+  },
+  {
+   "repo": "reactos/reactos",
+   "path": "dll/cpl",
+   "type": "dir"
+  },
+  {
+   "repo": "reactos/reactos",
+   "path": "base/system",
+   "type": "dir"
+  },
+  {
+   "repo": "reactos/reactos",
+   "path": "base/services",
+   "type": "dir"
+  },
+  {
+   "repo": "microsoft/MS-DOS",
+   "path": "v4.0/src/CMD",
+   "type": "dir"
+  },
+  {
+   "repo": "microsoft/MS-DOS",
+   "path": "v4.0/src/DEV",
+   "type": "dir"
+  }
+ ],
+ "heads": [
+  "exe",
+  "dll",
+  "sys",
+  "cpl",
+  "com",
+  "ini",
+  "dat",
+  "log",
+  "folder",
+  "directory"
+ ],
+ "trees": [
+  "src/win32",
+  "src/windows-driver-docs",
+  "src/microsoft-terminal",
+  "src/conemu"
+ ],
+ "wiki": [
+  "Category:Windows files",
+  "Category:Windows components",
+  "Category:Windows NT kernel",
+  "Category:External DOS commands",
+  "Category:DOS files",
+  "Category:DOS memory management",
+  "Category:Configuration files",
+  "Category:Boot loaders",
+  "Category:Windows commands"
+ ],
+ "wikilist": [
+  "List of Microsoft Windows components",
+  "List of DOS commands",
+  "List of typefaces included with Microsoft Windows"
+ ],
+ "context": [
+  "Windows",
+  "DOS",
+  "MS-DOS"
+ ],
+ "covers": {
+  "programs and built-in tools": [
+   "MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands",
+   "LOLBAS-Project/LOLBAS/yml/OSBinaries",
+   "reactos/reactos/base/system",
+   "reactos/reactos/base/services",
+   "Category:Windows components",
+   "Category:Windows files",
+   "List of Microsoft Windows components"
+  ],
+  "libraries, kernel and drivers": [
+   "LOLBAS-Project/LOLBAS/yml/OSLibraries",
+   "reactos/reactos/dll/win32",
+   "reactos/reactos/dll/cpl",
+   "Category:Windows NT kernel",
+   "Category:Windows files",
+   "src/win32",
+   "src/windows-driver-docs"
+  ],
+  "boot files": [
+   "Category:Boot loaders",
+   "Category:Windows components",
+   "Category:Windows files",
+   "src/windows-driver-docs",
+   "src/win32"
+  ],
+  "MS-DOS files": [
+   "microsoft/MS-DOS/v4.0/src/CMD",
+   "microsoft/MS-DOS/v4.0/src/DEV",
+   "Category:External DOS commands",
+   "Category:DOS files",
+   "Category:DOS memory management",
+   "List of DOS commands"
+  ],
+  "configuration and registry files": [
+   "Category:Configuration files",
+   "Category:Windows files",
+   "src/win32",
+   "src/windows-driver-docs"
+  ],
+  "files the OS creates": [
+   "Category:Windows files",
+   "src/win32",
+   "src/windows-driver-docs"
+  ],
+  "system folders": [
+   "Category:Windows files",
+   "src/win32",
+   "src/windows-driver-docs"
+  ],
+  "shipped assets": [
+   "List of typefaces included with Microsoft Windows",
+   "Category:Windows files",
+   "src/win32"
+  ]
+ }
+}

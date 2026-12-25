@@ -1,0 +1,1116 @@
+{
+ "collaboration-tool": [
+  {
+   "name": "Jira",
+   "aliases": [
+    "Atlassian Jira"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Jira (Wikipedia page: Comparison of project management software (list entries))"
+  },
+  {
+   "name": "Trello",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Trello (Wikipedia Category:Web applications (article titles))"
+  },
+  {
+   "name": "Slack",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Slack (Wikipedia page: Comparison of user features of messaging platforms (list entries))"
+  },
+  {
+   "name": "Asana",
+   "aliases": [
+    "Asana, Inc."
+   ],
+   "judge": "off-by-one",
+   "evidence": "Asana, Inc. (Wikipedia Category:Web applications (article titles))"
+  },
+  {
+   "name": "Notion",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Notion (productivity software) (Wikipedia Category:Web applications (article titles))"
+  },
+  {
+   "name": "Microsoft Teams",
+   "aliases": [
+    "MS Teams",
+    "Teams"
+   ],
+   "judge": "off-by-one",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Basecamp",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Basecamp (Wikipedia page: Comparison of project management software (list entries))"
+  },
+  {
+   "name": "Monday.com",
+   "aliases": [
+    "Monday"
+   ],
+   "judge": "npe",
+   "evidence": "Monday.com (Wikipedia page: Comparison of project management software (list entries))"
+  },
+  {
+   "name": "Confluence",
+   "aliases": [
+    "Atlassian Confluence"
+   ],
+   "judge": "npe",
+   "evidence": "Confluence (Wikipedia page: List of collaborative software (list entries))"
+  },
+  {
+   "name": "Microsoft Project",
+   "aliases": [
+    "MS Project",
+    "Microsoft Project Server",
+    "Microsoft Office Project Server"
+   ],
+   "judge": "npe",
+   "evidence": "Microsoft Office Project Server (Wikipedia page: Comparison of project management software (list entries))"
+  },
+  {
+   "name": "Linear",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Azure DevOps",
+   "aliases": [
+    "Azure DevOps Server",
+    "Team Foundation Server",
+    "Microsoft Team Foundation Server",
+    "TFS",
+    "Azure Boards"
+   ],
+   "judge": "npe",
+   "evidence": "Azure DevOps Server (Wikipedia Category:Web applications (article titles))"
+  },
+  {
+   "name": "GitHub Projects",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "GitHub Issues",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "SharePoint",
+   "aliases": [
+    "Microsoft SharePoint",
+    "Microsoft SharePoint Server",
+    "Microsoft SharePoint Foundation"
+   ],
+   "judge": "npe",
+   "evidence": "Microsoft SharePoint Workspace (Wikipedia Category:Web applications (article titles))"
+  },
+  {
+   "name": "ClickUp",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "ClickUp (Wikipedia page: List of collaborative software (list entries))"
+  },
+  {
+   "name": "Redmine",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Redmine (Wikipedia page: Comparison of project management software (list entries))"
+  },
+  {
+   "name": "Airtable",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Mattermost",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "HipChat",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "HipChat (Wikipedia Category:Web applications (article titles))"
+  },
+  {
+   "name": "Lotus Notes",
+   "aliases": [
+    "IBM Notes",
+    "IBM Domino",
+    "IBM Lotus Domino",
+    "Lotus Domino"
+   ],
+   "judge": "leak",
+   "evidence": "IBM Domino (Wikipedia page: List of collaborative software (list entries))"
+  },
+  {
+   "name": "Wrike",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Wrike (Wikipedia Category:Web applications (article titles))"
+  },
+  {
+   "name": "Smartsheet",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Smartsheet (Wikipedia page: Comparison of project management software (list entries))"
+  },
+  {
+   "name": "Google Chat",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Google Chat (Wikipedia page: Comparison of user features of messaging platforms (list entries))"
+  },
+  {
+   "name": "Rocket.Chat",
+   "aliases": [
+    "RocketChat"
+   ],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Microsoft Planner",
+   "aliases": [
+    "MS Planner"
+   ],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "GitLab issue boards",
+   "aliases": [
+    "GitLab Issues",
+    "GitLab Boards"
+   ],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Yammer",
+   "aliases": [
+    "Microsoft Yammer"
+   ],
+   "judge": "leak",
+   "evidence": "Microsoft Yammer (Wikipedia page: Comparison of user features of messaging platforms (list entries))"
+  },
+  {
+   "name": "Coda",
+   "aliases": [
+    "Coda.io"
+   ],
+   "judge": "race",
+   "evidence": "Coda (document editor) (Wikipedia Category:Web applications (article titles))"
+  },
+  {
+   "name": "YouTrack",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "YouTrack (Wikipedia page: Comparison of issue-tracking systems (list entries))"
+  },
+  {
+   "name": "Zulip",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Zulip (Wikipedia page: List of collaborative software (list entries))"
+  },
+  {
+   "name": "Trac",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Trac (Wikipedia page: Comparison of project management software (list entries))"
+  },
+  {
+   "name": "OpenProject",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "OpenProject (Wikipedia page: Comparison of project management software (list entries))"
+  },
+  {
+   "name": "Pivotal Tracker",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Pivotal Tracker (Wikipedia page: Comparison of project management software (list entries))"
+  },
+  {
+   "name": "Google Wave",
+   "aliases": [
+    "Apache Wave"
+   ],
+   "judge": "race",
+   "evidence": "Google Wave (Wikipedia Category:Web applications (article titles))"
+  },
+  {
+   "name": "Shortcut",
+   "aliases": [
+    "Shortcut Software",
+    "Clubhouse"
+   ],
+   "judge": "race",
+   "evidence": "Shortcut Software (Wikipedia page: Comparison of project management software (list entries))"
+  },
+  {
+   "name": "Campfire",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Phabricator",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Phabricator (Wikipedia page: Comparison of issue-tracking systems (list entries))"
+  },
+  {
+   "name": "Taiga",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Taiga (Wikipedia page: Comparison of project management software (list entries))"
+  },
+  {
+   "name": "Kanboard",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Wekan",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Flowdock",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "CEITON",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CEITON (Wikipedia Category:Web applications (article titles))"
+  },
+  {
+   "name": "Clarizen",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Clarizen (Wikipedia Category:Web applications (article titles))"
+  },
+  {
+   "name": "Easy8",
+   "aliases": [
+    "Easy Redmine"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Easy8 (Wikipedia Category:Web applications (article titles))"
+  },
+  {
+   "name": "enQuire",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "EnQuire (Wikipedia Category:Web applications (article titles))"
+  },
+  {
+   "name": "Feng Office",
+   "aliases": [
+    "Feng Office Community Edition",
+    "OpenGoo"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Feng Office Community Edition (Wikipedia Category:Web applications (article titles))"
+  },
+  {
+   "name": "Gitter",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Gitter (Wikipedia Category:Web applications (article titles))"
+  },
+  {
+   "name": "GroupOffice",
+   "aliases": [
+    "Group-Office"
+   ],
+   "judge": "heisenbug",
+   "evidence": "GroupOffice (Wikipedia Category:Web applications (article titles))"
+  },
+  {
+   "name": "Grove.io",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Grove.io (Wikipedia Category:Web applications (article titles))"
+  },
+  {
+   "name": "Horde",
+   "aliases": [
+    "Horde Groupware"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Horde (software) (Wikipedia Category:Web applications (article titles))"
+  },
+  {
+   "name": "Jive",
+   "aliases": [
+    "Jive Software"
+   ],
+   "judge": "race",
+   "evidence": "Jive (software) (Wikipedia Category:Web applications (article titles))"
+  },
+  {
+   "name": "Kune",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Kune (software) (Wikipedia Category:Web applications (article titles))"
+  },
+  {
+   "name": "Microsoft Loop",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Microsoft Loop (Wikipedia Category:Web applications (article titles))"
+  },
+  {
+   "name": "SharePoint Workspace",
+   "aliases": [
+    "Microsoft SharePoint Workspace",
+    "Microsoft Office Groove",
+    "Groove"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Microsoft SharePoint Workspace (Wikipedia Category:Web applications (article titles))"
+  },
+  {
+   "name": "Podio",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Podio (Wikipedia Category:Web applications (article titles))"
+  },
+  {
+   "name": "Pyrus",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Pyrus (software) (Wikipedia Category:Web applications (article titles))"
+  },
+  {
+   "name": "SAP StreamWork",
+   "aliases": [
+    "StreamWork"
+   ],
+   "judge": "heisenbug",
+   "evidence": "SAP StreamWork (Wikipedia Category:Web applications (article titles))"
+  },
+  {
+   "name": "Stride",
+   "aliases": [
+    "Atlassian Stride"
+   ],
+   "judge": "race",
+   "evidence": "Stride (software) (Wikipedia Category:Web applications (article titles))"
+  },
+  {
+   "name": "Taskworld",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Taskworld (Wikipedia Category:Web applications (article titles))"
+  },
+  {
+   "name": "Teamwork",
+   "aliases": [
+    "Teamwork.com",
+    "TeamworkPM"
+   ],
+   "judge": "race",
+   "evidence": "Teamwork (project management) (Wikipedia Category:Web applications (article titles))"
+  },
+  {
+   "name": "Tom's Planner",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Tom's Planner (Wikipedia Category:Web applications (article titles))"
+  },
+  {
+   "name": "Twproject",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Twproject (Wikipedia Category:Web applications (article titles))"
+  },
+  {
+   "name": "Workplace",
+   "aliases": [
+    "Workplace by Facebook",
+    "Facebook Workplace",
+    "Workplace from Meta"
+   ],
+   "judge": "race",
+   "evidence": "Workplace (software) (Wikipedia Category:Web applications (article titles))"
+  },
+  {
+   "name": "Apache Bloodhound",
+   "aliases": [
+    "Bloodhound"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Apache Bloodhound (Wikipedia page: Comparison of project management software (list entries))"
+  },
+  {
+   "name": "Assembla",
+   "aliases": [
+    "Assembla Tickets"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Assembla (Wikipedia page: Comparison of project management software (list entries))"
+  },
+  {
+   "name": "Axosoft",
+   "aliases": [
+    "OnTime"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Axosoft (Wikipedia page: Comparison of project management software (list entries))"
+  },
+  {
+   "name": "BigGantt",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "BigGantt (Wikipedia page: Comparison of project management software (list entries))"
+  },
+  {
+   "name": "BigPicture",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "BigPicture (Wikipedia page: Comparison of project management software (list entries))"
+  },
+  {
+   "name": "Calligra Plan",
+   "aliases": [
+    "KPlato"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Calligra Plan (Wikipedia page: Comparison of project management software (list entries))"
+  },
+  {
+   "name": "ConceptDraw Project",
+   "aliases": [
+    "ConceptDraw PLAN",
+    "ConceptDraw Office"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ConceptDraw Project (Wikipedia page: Comparison of project management software (list entries))"
+  },
+  {
+   "name": "Copper Project",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Copper Project (Wikipedia page: Comparison of project management software (list entries))"
+  },
+  {
+   "name": "dotProject",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "dotProject (Wikipedia page: Comparison of project management software (list entries))"
+  },
+  {
+   "name": "DynaRoad",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DynaRoad (Wikipedia page: Comparison of project management software (list entries))"
+  },
+  {
+   "name": "Easy Projects",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Easy projects (Wikipedia page: Comparison of project management software (list entries))"
+  },
+  {
+   "name": "Endeavour Software Project Management",
+   "aliases": [
+    "Endeavour"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Endeavour Software Project Management (Wikipedia page: Comparison of project management software (list entries))"
+  },
+  {
+   "name": "eGroupWare",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "eGroupWare (Wikipedia page: Comparison of project management software (list entries))"
+  },
+  {
+   "name": "FastTrack Schedule",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "FastTrack Schedule (Wikipedia page: Comparison of project management software (list entries))"
+  },
+  {
+   "name": "FogBugz",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "FogBugz (Wikipedia page: Comparison of project management software (list entries))"
+  },
+  {
+   "name": "Freedcamp",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Freedcamp (Wikipedia page: Comparison of project management software (list entries))"
+  },
+  {
+   "name": "Genius Project",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Genius Project (Wikipedia page: Comparison of project management software (list entries))"
+  },
+  {
+   "name": "Goalscape",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Goalscape (Wikipedia page: Comparison of project management software (list entries))"
+  },
+  {
+   "name": "Hall",
+   "aliases": [
+    "Hall.com"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Hall.com (Wikipedia page: Comparison of project management software (list entries))"
+  },
+  {
+   "name": "Helix ALM",
+   "aliases": [
+    "TestTrack"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Helix ALM (Wikipedia page: Comparison of project management software (list entries))"
+  },
+  {
+   "name": "HP Project and Portfolio Management",
+   "aliases": [
+    "HP PPM",
+    "HP Project & Portfolio Software"
+   ],
+   "judge": "heisenbug",
+   "evidence": "HP Project & Portfolio Software (Wikipedia page: Comparison of project management software (list entries))"
+  },
+  {
+   "name": "Huddle",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Huddle (Wikipedia page: Comparison of project management software (list entries))"
+  },
+  {
+   "name": "HyperOffice",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "HyperOffice (Wikipedia page: Comparison of project management software (list entries))"
+  },
+  {
+   "name": "RiskyProject",
+   "aliases": [
+    "Intaver RiskyProject"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Intaver Institute;RiskyProject (Wikipedia page: Comparison of project management software (list entries))"
+  },
+  {
+   "name": "LibrePlan",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "LibrePlan (Wikipedia page: Comparison of project management software (list entries))"
+  },
+  {
+   "name": "LiquidPlanner",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "LiquidPlanner (Wikipedia page: Comparison of project management software (list entries))"
+  },
+  {
+   "name": "MacProject",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MacProject (Wikipedia page: Comparison of project management software (list entries))"
+  },
+  {
+   "name": "Proliance",
+   "aliases": [
+    "Meridian Proliance"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Meridian Systems;Proliance (Wikipedia page: Comparison of project management software (list entries))"
+  },
+  {
+   "name": "Milestones Professional",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Milestones Professional (Wikipedia page: Comparison of project management software (list entries))"
+  },
+  {
+   "name": "Mingle",
+   "aliases": [
+    "ThoughtWorks Mingle"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Mingle (Wikipedia page: Comparison of project management software (list entries))"
+  },
+  {
+   "name": "WorkPLAN",
+   "aliases": [
+    "MyWorkPLAN",
+    "WorkPLAN Enterprise"
+   ],
+   "judge": "heisenbug",
+   "evidence": "MyWorkPLAN (Wikipedia page: Comparison of project management software (list entries))"
+  },
+  {
+   "name": "NetPoint",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "NetPoint (Wikipedia page: Comparison of project management software (list entries))"
+  },
+  {
+   "name": "OmniPlan",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "OmniPlan (Wikipedia page: Comparison of project management software (list entries))"
+  },
+  {
+   "name": "Open Workbench",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Open Workbench (Wikipedia page: Comparison of project management software (list entries))"
+  },
+  {
+   "name": "OpenProj",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "OpenProj (Wikipedia page: Comparison of project management software (list entries))"
+  },
+  {
+   "name": "Primavera",
+   "aliases": [
+    "Primavera P6",
+    "Oracle Primavera",
+    "Oracle Primavera EPPM"
+   ],
+   "judge": "race",
+   "evidence": "Oracle Primavera EPPM (Primavera P6) (Wikipedia page: Comparison of project management software (list entries))"
+  },
+  {
+   "name": "phpGroupWare",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "phpGroupWare (Wikipedia page: Comparison of project management software (list entries))"
+  },
+  {
+   "name": "PHProjekt",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PHProjekt (Wikipedia page: Comparison of project management software (list entries))"
+  },
+  {
+   "name": "Planisware",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Planisware (Wikipedia page: Comparison of project management software (list entries))"
+  },
+  {
+   "name": "PLANTA Project",
+   "aliases": [
+    "PLANTA"
+   ],
+   "judge": "heisenbug",
+   "evidence": "PLANTA Project (Wikipedia page: Comparison of project management software (list entries))"
+  },
+  {
+   "name": "Priority Matrix",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Priority Matrix (Wikipedia page: Comparison of project management software (list entries))"
+  },
+  {
+   "name": "Project Team Builder",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Project Team Builder (Wikipedia page: Comparison of project management software (list entries))"
+  },
+  {
+   "name": "Projector PSA",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Projector PSA (Wikipedia page: Comparison of project management software (list entries))"
+  },
+  {
+   "name": "ProjectLibre",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ProjectLibre (Wikipedia page: Comparison of project management software (list entries))"
+  },
+  {
+   "name": "ProjectManager.com",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ProjectManager.com (Wikipedia page: Comparison of project management software (list entries))"
+  },
+  {
+   "name": "Project.net",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Project.net (Wikipedia page: Comparison of project management software (list entries))"
+  },
+  {
+   "name": "Projectplace",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Projectplace (Wikipedia page: Comparison of project management software (list entries))"
+  },
+  {
+   "name": "ProjeQtOr",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ProjeQtOr (Wikipedia page: Comparison of project management software (list entries))"
+  },
+  {
+   "name": "Meridian Prolog",
+   "aliases": [
+    "Prolog Manager"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Prolog (Wikipedia page: Comparison of project management software (list entries))"
+  },
+  {
+   "name": "RationalPlan",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "RationalPlan (Wikipedia page: Comparison of project management software (list entries))"
+  },
+  {
+   "name": "Sciforma",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Sciforma (Wikipedia page: Comparison of project management software (list entries))"
+  },
+  {
+   "name": "Scoro",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Scoro (Wikipedia page: Comparison of project management software (list entries))"
+  },
+  {
+   "name": "Seavus Project Viewer",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Seavus Project Viewer (software) (Wikipedia page: Comparison of project management software (list entries))"
+  },
+  {
+   "name": "Severa",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Severa (Wikipedia page: Comparison of project management software (list entries))"
+  },
+  {
+   "name": "Spider Project",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Spider Project (Wikipedia page: Comparison of project management software (list entries))"
+  },
+  {
+   "name": "Streamtime",
+   "aliases": [
+    "Streamtime Software"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Streamtime Software (Wikipedia page: Comparison of project management software (list entries))"
+  },
+  {
+   "name": "TaskJuggler",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "TaskJuggler (Wikipedia page: Comparison of project management software (list entries))"
+  },
+  {
+   "name": "TeamDynamix",
+   "aliases": [
+    "TeamDynamixHE"
+   ],
+   "judge": "heisenbug",
+   "evidence": "TeamDynamixHE (Wikipedia page: Comparison of project management software (list entries))"
+  },
+  {
+   "name": "TrackerSuite.Net",
+   "aliases": [
+    "TrackerSuite"
+   ],
+   "judge": "heisenbug",
+   "evidence": "TrackerSuite.Net (Wikipedia page: Comparison of project management software (list entries))"
+  },
+  {
+   "name": "Traction TeamPage",
+   "aliases": [
+    "TeamPage"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Traction TeamPage (Wikipedia page: Comparison of project management software (list entries))"
+  },
+  {
+   "name": "Tuleap",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Tuleap (Wikipedia page: Comparison of project management software (list entries))"
+  },
+  {
+   "name": "UniPhi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "UniPhi (Wikipedia page: Comparison of project management software (list entries))"
+  },
+  {
+   "name": "Vpmi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Vpmi (Wikipedia page: Comparison of project management software (list entries))"
+  },
+  {
+   "name": "web2project",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "web2project (Wikipedia page: Comparison of project management software (list entries))"
+  },
+  {
+   "name": "Windchill ProjectLink",
+   "aliases": [
+    "ProjectLink"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Windchill (software);ProjectLink (Wikipedia page: Comparison of project management software (list entries))"
+  },
+  {
+   "name": "Workamajig",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Workamajig (Wikipedia page: Comparison of project management software (list entries))"
+  },
+  {
+   "name": "Workfront",
+   "aliases": [
+    "AtTask",
+    "Adobe Workfront"
+   ],
+   "judge": "race",
+   "evidence": "Workfront (Wikipedia page: Comparison of project management software (list entries))"
+  },
+  {
+   "name": "Workspace.com",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Workspace.com (Wikipedia page: Comparison of project management software (list entries))"
+  },
+  {
+   "name": "Zoho Projects",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Zoho Projects (Wikipedia page: Comparison of project management software (list entries))"
+  },
+  {
+   "name": "TeamLab",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "TeamLab (Wikipedia page: Comparison of project management software (list entries))"
+  },
+  {
+   "name": "MetaTeam",
+   "aliases": [
+    "Altova MetaTeam"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Altova MetaTeam (Wikipedia page: List of collaborative software (list entries))"
+  },
+  {
+   "name": "eRoom",
+   "aliases": [
+    "EMC Documentum eRoom",
+    "Documentum eRoom"
+   ],
+   "judge": "heisenbug",
+   "evidence": "EMC Documentum eRoom (Wikipedia page: List of collaborative software (list entries))"
+  },
+  {
+   "name": "HumHub",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "HumHub (Wikipedia page: List of collaborative software (list entries))"
+  },
+  {
+   "name": "IBM Connections",
+   "aliases": [
+    "IBM Connections Suite",
+    "Lotus Connections",
+    "HCL Connections"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM Connections Suite (Wikipedia page: List of collaborative software (list entries))"
+  },
+  {
+   "name": "IBM Sametime",
+   "aliases": [
+    "Lotus Sametime",
+    "Sametime"
+   ],
+   "judge": "race",
+   "evidence": "IBM Sametime (Wikipedia page: List of collaborative software (list entries))"
+  },
+  {
+   "name": "ICEFLO",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ICEFLO (Wikipedia page: List of collaborative software (list entries))"
+  },
+  {
+   "name": "Kolab",
+   "aliases": [
+    "Kolab Groupware"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Kolab (Wikipedia page: List of collaborative software (list entries))"
+  },
+  {
+   "name": "Microsoft Lync",
+   "aliases": [
+    "Lync",
+    "Microsoft Lync Server",
+    "Microsoft Office Live Communications Server",
+    "Office Communicator"
+   ],
+   "judge": "leak",
+   "evidence": "Microsoft Lync Server (Wikipedia page: List of collaborative software (list entries))"
+  },
+  {
+   "name": "Nextcloud",
+   "aliases": [
+    "Nextcloud Hub"
+   ],
+   "judge": "leak",
+   "evidence": "Nextcloud (Wikipedia page: List of collaborative software (list entries))"
+  },
+  {
+   "name": "IBM Lotus QuickPlace",
+   "aliases": [
+    "QuickPlace",
+    "Lotus Quickr"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM Lotus QuickPlace (Wikipedia page: List of collaborative software (list entries))"
+  },
+  {
+   "name": "Cyn.in",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Cyn.in (Wikipedia page: List of collaborative software (list entries))"
+  },
+  {
+   "name": "Kopano",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Kopano (Wikipedia page: List of collaborative software (list entries))"
+  },
+  {
+   "name": "OpenGroupware.org",
+   "aliases": [
+    "OpenGroupware"
+   ],
+   "judge": "heisenbug",
+   "evidence": "OpenGroupware.org (Wikipedia page: List of collaborative software (list entries))"
+  },
+  {
+   "name": "SOGo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SOGo, integrated email, calendaring with Apple iCal, Mozilla Thunderbird and native Outlook compatibility (Wikipedia page: List of collaborative software (list entries))"
+  },
+  {
+   "name": "Zarafa",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Zarafa (Wikipedia page: List of collaborative software (list entries))"
+  },
+  {
+   "name": "Zimbra",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Zimbra (Wikipedia page: List of collaborative software (list entries))"
+  },
+  {
+   "name": "Loomio",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Loomio, for making decisions together (AGPL). (Wikipedia page: List of collaborative software (list entries))"
+  },
+  {
+   "name": "Simple Groupware",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Simple Groupware (Wikipedia page: List of collaborative software (list entries))"
+  },
+  {
+   "name": "Tine 2.0",
+   "aliases": [
+    "Tine"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Tine 2.0 (Wikipedia page: List of collaborative software (list entries))"
+  },
+  {
+   "name": "Central Desktop",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Central Desktop, has project management, wiki, file upload, review and approve, calendar, document management (Wikipedia page: List of collaborative software (list entries))"
+  },
+  {
+   "name": "Mindquarry",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Mindquarry, has document synchronizing, wiki, task management (Wikipedia page: List of collaborative software (list entries))"
+  },
+  {
+   "name": "PBworks",
+   "aliases": [
+    "PBwiki"
+   ],
+   "judge": "heisenbug",
+   "evidence": "PBworks is a commercial real-time collaborative editing (RTCE) system (Wikipedia page: List of collaborative software (list entries))"
+  },
+  {
+   "name": "Citadel",
+   "aliases": [
+    "Citadel/UX"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Citadel/UX, with support for native groupware clients (Kontact, Novell Evolution, Microsoft Outlook) and web interface (Wikipedia page: List of collaborative software (list entries))"
+  },
+  {
+   "name": "Open-Xchange",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Open-Xchange (Wikipedia page: List of collaborative software (list entries))"
+  }
+ ],
+ "womm_candidates": [
+  "Basecamp",
+  "Lotus Notes",
+  "Google Wave"
+ ],
+ "bitflip_candidates": [
+  "MacProject",
+  "TaskJuggler",
+  "Grove.io"
+ ]
+}

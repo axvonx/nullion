@@ -1,0 +1,131 @@
+# Head-recall probe: smartphone-line (Name a smartphone product line or series (e.g. iPhone, Galaxy), current or discontinued)
+
+Head (35 probe answers with >= 1000 monthly Wikipedia views; probe written by claude-sonnet-5-5): 69% playable, bar 80%. All depths: 75 of 93 real probe answers are playable (81%); 18 only in the Inbox; 0 new ones added to the Inbox (7 more the judge was unsure of, not counted); 16 probe answers judged not members (out of scope or not real).
+
+## Misses by sub-kind
+- current mainstream and value lines: Realme Number, Tecno Camon, iPhone SE
+- discontinued lines of the iPhone era: Palm Pre, Microsoft Kin, Surface Duo, Gionee Elife, HTC Dream, LG Velvet, LG Wing, Sony Xperia Arc, BlackBerry Z, Samsung Galaxy Ace, Nokia Asha, Windows Phone Mozart, Firefox OS Phone
+- gaming, enthusiast and niche lines: PinePhone, Legion Phone, Volla Phone, Shiftphone, Ulefone Armor, Yotaphone, Kyocera DuraForce, Librem 5, Essential Phone, Teenage Engineering Phone, Light Phone, Punkt, Blackview, Doogee, Sonim, Jolla Phone, Vertu, Fxtec Pro1
+- pre-iPhone smartphone lines: Palm Centro, Motorola A, Siemens SX, Orange SPV, HP iPAQ Voice Messenger, Windows Mobile Smartphone, HTC Wizard, Ericsson R380, Sony Ericsson M600, Kyocera 6035, Nokia 9000 Communicator
+
+## Inbox only (rejected in play until promoted)
+- Realme Number
+- Tecno Camon
+- PinePhone
+- Legion Phone
+- Volla Phone
+- Shiftphone
+- Ulefone Armor
+- Yotaphone
+- Kyocera DuraForce
+- Palm Pre
+- Microsoft Kin
+- Surface Duo
+- Gionee Elife
+- Palm Centro
+- Motorola A
+- Siemens SX
+- Orange SPV
+- HP iPAQ Voice Messenger
+
+## Judged
+- iPhone SE (×1): the model's name 'iPhone' is already in the bank: SE is a multi-generation sub-series, accepted as an alias of the iPhone line.
+- Librem 5 (×1): **to the Inbox** (judge unsure) as Librem 5 (heisenbug): Purism's real Linux smartphone, but it is arguably a single model rather than a line.
+- Essential Phone (×1): **to the Inbox** (judge unsure) as Essential Phone (race): Essential's only released phone (PH-1), so whether it counts as a line or a single model needs review.
+- Teenage Engineering Phone (×1): **to the Inbox** (judge unsure) as Teenage Engineering Phone (heisenbug): I do not recognise any smartphone line sold under this name.
+- Light Phone (×1): not an answer: It is a minimalist phone line positioned as an alternative to smartphones, so it falls under feature phones.
+- Punkt (×1): **to the Inbox** (judge unsure) as Punkt (heisenbug): Punkt is a maker known for feature phones that also sells the MC02 smartphone, so its status as a line name is unclear.
+- Blackview (×1): not an answer: It is a manufacturer brand alone, not a named product line.
+- Doogee (×1): not an answer: It is a manufacturer brand alone, not a named product line.
+- Sonim (×1): not an answer: It is a rugged-phone manufacturer name alone, not a product line.
+- Jolla Phone (×1): **to the Inbox** (judge unsure) as Jolla Phone (heisenbug): It is a real Sailfish smartphone, but it is arguably a single model rather than a line.
+- Vertu (×1): **to the Inbox** (judge unsure) as Vertu (race): This luxury phone brand spans feature phones and smartphones, so whether the brand counts as a line needs review.
+- Fxtec Pro1 (×1): not an answer: It is a specific model, not a product line.
+- HTC Dream (×1): not an answer: It is a single model, the first Android phone.
+- LG Velvet (×1): not an answer: It is a specific LG model, not a product line.
+- LG Wing (×1): not an answer: It is a single swivel-screen model.
+- Sony Xperia Arc (×1): not an answer: It is a specific Xperia model, not a line or sub-series.
+- BlackBerry Z (×1): the model's name 'BlackBerry' is already in the bank: The Z series is a sub-series of the BlackBerry line.
+- Samsung Galaxy Ace (×1): the model's name 'Galaxy' is already in the bank: Galaxy Ace is a multi-model sub-series of the Galaxy line.
+- Nokia Asha (×1): **to the Inbox** (judge unsure) as Nokia Asha (race): Asha is mostly classed as feature phones, though Nokia marketed some models as smartphones.
+- Windows Phone Mozart (×1): not an answer: It refers to the HTC 7 Mozart, a single model.
+- Firefox OS Phone (×1): not an answer: It describes phones by operating system, not a product line.
+- Windows Mobile Smartphone (×1): not an answer: It is a generic operating-system category, not a product line.
+- HTC Wizard (×1): not an answer: It is the codename of a single HTC model.
+- Ericsson R380 (×1): not an answer: It is a single early smartphone model.
+- Sony Ericsson M600 (×1): not an answer: It is a specific model, not a product line.
+- Kyocera 6035 (×1): not an answer: The Kyocera 6035 (QCP-6035) is a single Palm OS smartphone model, not a product line or series.
+- Nokia 9000 Communicator (×1): the model's name 'Nokia Communicator' is already in the bank: It is the first model of the Nokia Communicator series, so it normalizes to that line, as the scope allows for specific models.
+
+## Covered
+- iPhone
+- Galaxy
+- Pixel
+- Xperia
+- OnePlus
+- Redmi
+- Poco
+- Moto
+- Huawei Mate
+- Huawei P
+- Xiaomi Mi
+- Razr
+- Honor Magic
+- Oppo Find
+- Oppo Reno
+- Vivo X
+- Vivo V
+- Realme GT
+- iQOO
+- Nokia G
+- Nokia X
+- Infinix Hot
+- Galaxy M
+- Huawei Nova
+- Honor X
+- Asus Zenfone
+- ROG Phone
+- RedMagic
+- Nothing Phone
+- Black Shark
+- Fairphone
+- Razer Phone
+- Unihertz Titan
+- Cat Phone
+- Moto Edge
+- Lumia
+- Nexus
+- HTC One
+- HTC Desire
+- HTC Touch
+- HTC Evo
+- HTC Sensation
+- HTC Droid Incredible
+- HTC U
+- LG Optimus
+- LG G
+- LG V
+- Droid
+- Amazon Fire Phone
+- Galaxy Nexus
+- Motorola Atrix
+- Ubuntu Phone
+- Meizu MX
+- Lenovo Vibe
+- ZTE Axon
+- Samsung Omnia
+- Samsung Wave
+- Nokia N series
+- BlackBerry
+- Treo
+- Nokia Communicator
+- Sony Ericsson P series
+- Sidekick
+- Nokia Eseries
+- Handspring Treo
+- IBM Simon
+- Nokia Series 60
+- Motorola Q
+- Nokia N-Gage
+- Danger Hiptop
+- Samsung BlackJack

@@ -1,0 +1,1197 @@
+[
+ {
+  "name": "Linus Torvalds",
+  "aliases": [
+   "Torvalds",
+   "Linus"
+  ],
+  "sub_kind": "kernels and operating systems",
+  "depth": "common"
+ },
+ {
+  "name": "Greg Kroah-Hartman",
+  "aliases": [
+   "Greg KH",
+   "Kroah-Hartman",
+   "Greg Kroah Hartman"
+  ],
+  "sub_kind": "kernels and operating systems",
+  "depth": "common"
+ },
+ {
+  "name": "Theo de Raadt",
+  "aliases": [
+   "de Raadt",
+   "Theo"
+  ],
+  "sub_kind": "kernels and operating systems",
+  "depth": "common"
+ },
+ {
+  "name": "Andrew Tanenbaum",
+  "aliases": [
+   "Andrew S. Tanenbaum",
+   "Tanenbaum",
+   "Andy Tanenbaum"
+  ],
+  "sub_kind": "kernels and operating systems",
+  "depth": "common"
+ },
+ {
+  "name": "Ian Murdock",
+  "aliases": [
+   "Murdock"
+  ],
+  "sub_kind": "kernels and operating systems",
+  "depth": "common"
+ },
+ {
+  "name": "Patrick Volkerding",
+  "aliases": [
+   "Volkerding"
+  ],
+  "sub_kind": "kernels and operating systems",
+  "depth": "mid"
+ },
+ {
+  "name": "Mark Shuttleworth",
+  "aliases": [
+   "Shuttleworth"
+  ],
+  "sub_kind": "kernels and operating systems",
+  "depth": "mid"
+ },
+ {
+  "name": "Alan Cox",
+  "aliases": [
+   "Alan Cox Linux"
+  ],
+  "sub_kind": "kernels and operating systems",
+  "depth": "mid"
+ },
+ {
+  "name": "Andrew Morton",
+  "aliases": [
+   "Morton"
+  ],
+  "sub_kind": "kernels and operating systems",
+  "depth": "mid"
+ },
+ {
+  "name": "Lennart Poettering",
+  "aliases": [
+   "Poettering"
+  ],
+  "sub_kind": "kernels and operating systems",
+  "depth": "mid"
+ },
+ {
+  "name": "Ingo Molnar",
+  "aliases": [
+   "Molnar"
+  ],
+  "sub_kind": "kernels and operating systems",
+  "depth": "mid"
+ },
+ {
+  "name": "Con Kolivas",
+  "aliases": [
+   "Kolivas"
+  ],
+  "sub_kind": "kernels and operating systems",
+  "depth": "mid"
+ },
+ {
+  "name": "Jordan Hubbard",
+  "aliases": [
+   "Hubbard"
+  ],
+  "sub_kind": "kernels and operating systems",
+  "depth": "mid"
+ },
+ {
+  "name": "Bill Joy",
+  "aliases": [
+   "William Joy"
+  ],
+  "sub_kind": "kernels and operating systems",
+  "depth": "mid"
+ },
+ {
+  "name": "Marshall Kirk McKusick",
+  "aliases": [
+   "Kirk McKusick",
+   "McKusick"
+  ],
+  "sub_kind": "kernels and operating systems",
+  "depth": "deep"
+ },
+ {
+  "name": "Matthew Dillon",
+  "aliases": [
+   "Dillon",
+   "DragonFly BSD creator"
+  ],
+  "sub_kind": "kernels and operating systems",
+  "depth": "deep"
+ },
+ {
+  "name": "Rob Landley",
+  "aliases": [
+   "Landley"
+  ],
+  "sub_kind": "kernels and operating systems",
+  "depth": "deep"
+ },
+ {
+  "name": "Linus Walleij",
+  "aliases": [
+   "Walleij"
+  ],
+  "sub_kind": "kernels and operating systems",
+  "depth": "deep"
+ },
+ {
+  "name": "Peter Anvin",
+  "aliases": [
+   "H. Peter Anvin",
+   "hpa"
+  ],
+  "sub_kind": "kernels and operating systems",
+  "depth": "deep"
+ },
+ {
+  "name": "Thomas Gleixner",
+  "aliases": [
+   "Gleixner"
+  ],
+  "sub_kind": "kernels and operating systems",
+  "depth": "deep"
+ },
+ {
+  "name": "Jonathan Corbet",
+  "aliases": [
+   "Corbet"
+  ],
+  "sub_kind": "kernels and operating systems",
+  "depth": "deep"
+ },
+ {
+  "name": "Christoph Hellwig",
+  "aliases": [
+   "Hellwig"
+  ],
+  "sub_kind": "kernels and operating systems",
+  "depth": "deep"
+ },
+ {
+  "name": "Hans Reiser",
+  "aliases": [
+   "Reiser"
+  ],
+  "sub_kind": "kernels and operating systems",
+  "depth": "deep"
+ },
+ {
+  "name": "Stephen Rothwell",
+  "aliases": [
+   "Rothwell"
+  ],
+  "sub_kind": "kernels and operating systems",
+  "depth": "deep"
+ },
+ {
+  "name": "Rusty Russell",
+  "aliases": [
+   "Russell"
+  ],
+  "sub_kind": "kernels and operating systems",
+  "depth": "deep"
+ },
+ {
+  "name": "Guido van Rossum",
+  "aliases": [
+   "van Rossum",
+   "Guido",
+   "Guido Van Rossum"
+  ],
+  "sub_kind": "programming languages and runtimes",
+  "depth": "common"
+ },
+ {
+  "name": "Larry Wall",
+  "aliases": [
+   "Wall"
+  ],
+  "sub_kind": "programming languages and runtimes",
+  "depth": "common"
+ },
+ {
+  "name": "Yukihiro Matsumoto",
+  "aliases": [
+   "Matz",
+   "Matsumoto"
+  ],
+  "sub_kind": "programming languages and runtimes",
+  "depth": "common"
+ },
+ {
+  "name": "Rasmus Lerdorf",
+  "aliases": [
+   "Lerdorf"
+  ],
+  "sub_kind": "programming languages and runtimes",
+  "depth": "common"
+ },
+ {
+  "name": "Ryan Dahl",
+  "aliases": [
+   "Dahl"
+  ],
+  "sub_kind": "programming languages and runtimes",
+  "depth": "common"
+ },
+ {
+  "name": "Graydon Hoare",
+  "aliases": [
+   "Hoare Rust"
+  ],
+  "sub_kind": "programming languages and runtimes",
+  "depth": "common"
+ },
+ {
+  "name": "Brendan Eich",
+  "aliases": [
+   "Eich"
+  ],
+  "sub_kind": "programming languages and runtimes",
+  "depth": "common"
+ },
+ {
+  "name": "Bjarne Stroustrup",
+  "aliases": [
+   "Stroustrup"
+  ],
+  "sub_kind": "programming languages and runtimes",
+  "depth": "common"
+ },
+ {
+  "name": "Rob Pike",
+  "aliases": [
+   "Pike"
+  ],
+  "sub_kind": "programming languages and runtimes",
+  "depth": "mid"
+ },
+ {
+  "name": "Ken Thompson",
+  "aliases": [
+   "Thompson"
+  ],
+  "sub_kind": "programming languages and runtimes",
+  "depth": "mid"
+ },
+ {
+  "name": "Robert Griesemer",
+  "aliases": [
+   "Griesemer"
+  ],
+  "sub_kind": "programming languages and runtimes",
+  "depth": "mid"
+ },
+ {
+  "name": "José Valim",
+  "aliases": [
+   "Jose Valim",
+   "Valim"
+  ],
+  "sub_kind": "programming languages and runtimes",
+  "depth": "mid"
+ },
+ {
+  "name": "Rich Hickey",
+  "aliases": [
+   "Hickey"
+  ],
+  "sub_kind": "programming languages and runtimes",
+  "depth": "mid"
+ },
+ {
+  "name": "Martin Odersky",
+  "aliases": [
+   "Odersky"
+  ],
+  "sub_kind": "programming languages and runtimes",
+  "depth": "mid"
+ },
+ {
+  "name": "Anders Hejlsberg",
+  "aliases": [
+   "Hejlsberg"
+  ],
+  "sub_kind": "programming languages and runtimes",
+  "depth": "mid"
+ },
+ {
+  "name": "Andrew Kelley",
+  "aliases": [
+   "Kelley"
+  ],
+  "sub_kind": "programming languages and runtimes",
+  "depth": "mid"
+ },
+ {
+  "name": "Jeremy Ashkenas",
+  "aliases": [
+   "Ashkenas"
+  ],
+  "sub_kind": "programming languages and runtimes",
+  "depth": "deep"
+ },
+ {
+  "name": "Joe Armstrong",
+  "aliases": [
+   "Armstrong"
+  ],
+  "sub_kind": "programming languages and runtimes",
+  "depth": "deep"
+ },
+ {
+  "name": "Roberto Ierusalimschy",
+  "aliases": [
+   "Ierusalimschy"
+  ],
+  "sub_kind": "programming languages and runtimes",
+  "depth": "deep"
+ },
+ {
+  "name": "Walter Bright",
+  "aliases": [
+   "Bright"
+  ],
+  "sub_kind": "programming languages and runtimes",
+  "depth": "deep"
+ },
+ {
+  "name": "Nikolaus Wirth",
+  "aliases": [
+   "Niklaus Wirth",
+   "Wirth"
+  ],
+  "sub_kind": "programming languages and runtimes",
+  "depth": "deep"
+ },
+ {
+  "name": "Tim Peters",
+  "aliases": [
+   "Peters"
+  ],
+  "sub_kind": "programming languages and runtimes",
+  "depth": "deep"
+ },
+ {
+  "name": "Brett Cannon",
+  "aliases": [
+   "Cannon"
+  ],
+  "sub_kind": "programming languages and runtimes",
+  "depth": "deep"
+ },
+ {
+  "name": "Raymond Hettinger",
+  "aliases": [
+   "Hettinger"
+  ],
+  "sub_kind": "programming languages and runtimes",
+  "depth": "deep"
+ },
+ {
+  "name": "Jens Axboe",
+  "aliases": [
+   "Axboe"
+  ],
+  "sub_kind": "programming languages and runtimes",
+  "depth": "deep"
+ },
+ {
+  "name": "Richard Stallman",
+  "aliases": [
+   "Stallman",
+   "RMS"
+  ],
+  "sub_kind": "compilers, editors and developer tools",
+  "depth": "common"
+ },
+ {
+  "name": "Bram Moolenaar",
+  "aliases": [
+   "Moolenaar"
+  ],
+  "sub_kind": "compilers, editors and developer tools",
+  "depth": "common"
+ },
+ {
+  "name": "Fabrice Bellard",
+  "aliases": [
+   "Bellard"
+  ],
+  "sub_kind": "compilers, editors and developer tools",
+  "depth": "common"
+ },
+ {
+  "name": "Junio Hamano",
+  "aliases": [
+   "Hamano"
+  ],
+  "sub_kind": "compilers, editors and developer tools",
+  "depth": "common"
+ },
+ {
+  "name": "Chris Lattner",
+  "aliases": [
+   "Lattner"
+  ],
+  "sub_kind": "compilers, editors and developer tools",
+  "depth": "common"
+ },
+ {
+  "name": "Eric S. Raymond",
+  "aliases": [
+   "Eric Raymond",
+   "ESR",
+   "Raymond"
+  ],
+  "sub_kind": "compilers, editors and developer tools",
+  "depth": "common"
+ },
+ {
+  "name": "James Gosling",
+  "aliases": [
+   "Gosling"
+  ],
+  "sub_kind": "compilers, editors and developer tools",
+  "depth": "mid"
+ },
+ {
+  "name": "Evan Czaplicki",
+  "aliases": [
+   "Czaplicki"
+  ],
+  "sub_kind": "compilers, editors and developer tools",
+  "depth": "mid"
+ },
+ {
+  "name": "Salvatore Sanfilippo",
+  "aliases": [
+   "antirez"
+  ],
+  "sub_kind": "compilers, editors and developer tools",
+  "depth": "mid"
+ },
+ {
+  "name": "Mitchell Hashimoto",
+  "aliases": [
+   "Hashimoto"
+  ],
+  "sub_kind": "compilers, editors and developer tools",
+  "depth": "mid"
+ },
+ {
+  "name": "Sindre Sorhus",
+  "aliases": [
+   "Sorhus"
+  ],
+  "sub_kind": "compilers, editors and developer tools",
+  "depth": "mid"
+ },
+ {
+  "name": "Daniel Colascione",
+  "aliases": [
+   "Colascione"
+  ],
+  "sub_kind": "compilers, editors and developer tools",
+  "depth": "deep"
+ },
+ {
+  "name": "Stefan Monnier",
+  "aliases": [
+   "Monnier"
+  ],
+  "sub_kind": "compilers, editors and developer tools",
+  "depth": "deep"
+ },
+ {
+  "name": "Ian Lance Taylor",
+  "aliases": [
+   "Lance Taylor"
+  ],
+  "sub_kind": "compilers, editors and developer tools",
+  "depth": "deep"
+ },
+ {
+  "name": "Ulrich Drepper",
+  "aliases": [
+   "Drepper"
+  ],
+  "sub_kind": "compilers, editors and developer tools",
+  "depth": "deep"
+ },
+ {
+  "name": "Michael Tiemann",
+  "aliases": [
+   "Tiemann"
+  ],
+  "sub_kind": "compilers, editors and developer tools",
+  "depth": "deep"
+ },
+ {
+  "name": "Jim Meyering",
+  "aliases": [
+   "Meyering"
+  ],
+  "sub_kind": "compilers, editors and developer tools",
+  "depth": "deep"
+ },
+ {
+  "name": "Chet Ramey",
+  "aliases": [
+   "Ramey"
+  ],
+  "sub_kind": "compilers, editors and developer tools",
+  "depth": "deep"
+ },
+ {
+  "name": "Brian Fox",
+  "aliases": [
+   "Fox bash"
+  ],
+  "sub_kind": "compilers, editors and developer tools",
+  "depth": "deep"
+ },
+ {
+  "name": "Bruno Haible",
+  "aliases": [
+   "Haible"
+  ],
+  "sub_kind": "compilers, editors and developer tools",
+  "depth": "deep"
+ },
+ {
+  "name": "Lasse Collin",
+  "aliases": [
+   "Collin"
+  ],
+  "sub_kind": "compilers, editors and developer tools",
+  "depth": "deep"
+ },
+ {
+  "name": "Julian Seward",
+  "aliases": [
+   "Seward"
+  ],
+  "sub_kind": "compilers, editors and developer tools",
+  "depth": "deep"
+ },
+ {
+  "name": "Mark Adler",
+  "aliases": [
+   "Adler"
+  ],
+  "sub_kind": "compilers, editors and developer tools",
+  "depth": "deep"
+ },
+ {
+  "name": "Jean-loup Gailly",
+  "aliases": [
+   "Gailly"
+  ],
+  "sub_kind": "compilers, editors and developer tools",
+  "depth": "deep"
+ },
+ {
+  "name": "Igor Pavlov",
+  "aliases": [
+   "Pavlov"
+  ],
+  "sub_kind": "compilers, editors and developer tools",
+  "depth": "deep"
+ },
+ {
+  "name": "Evan You",
+  "aliases": [
+   "You Evan"
+  ],
+  "sub_kind": "web frameworks and libraries",
+  "depth": "common"
+ },
+ {
+  "name": "Dan Abramov",
+  "aliases": [
+   "Abramov"
+  ],
+  "sub_kind": "web frameworks and libraries",
+  "depth": "common"
+ },
+ {
+  "name": "David Heinemeier Hansson",
+  "aliases": [
+   "DHH",
+   "Heinemeier Hansson"
+  ],
+  "sub_kind": "web frameworks and libraries",
+  "depth": "common"
+ },
+ {
+  "name": "John Resig",
+  "aliases": [
+   "Resig"
+  ],
+  "sub_kind": "web frameworks and libraries",
+  "depth": "common"
+ },
+ {
+  "name": "Jordan Walke",
+  "aliases": [
+   "Walke"
+  ],
+  "sub_kind": "web frameworks and libraries",
+  "depth": "mid"
+ },
+ {
+  "name": "Misko Hevery",
+  "aliases": [
+   "Hevery"
+  ],
+  "sub_kind": "web frameworks and libraries",
+  "depth": "mid"
+ },
+ {
+  "name": "Adam Wathan",
+  "aliases": [
+   "Wathan"
+  ],
+  "sub_kind": "web frameworks and libraries",
+  "depth": "mid"
+ },
+ {
+  "name": "Armin Ronacher",
+  "aliases": [
+   "Ronacher",
+   "mitsuhiko"
+  ],
+  "sub_kind": "web frameworks and libraries",
+  "depth": "mid"
+ },
+ {
+  "name": "Adrian Holovaty",
+  "aliases": [
+   "Holovaty"
+  ],
+  "sub_kind": "web frameworks and libraries",
+  "depth": "mid"
+ },
+ {
+  "name": "Simon Willison",
+  "aliases": [
+   "Willison"
+  ],
+  "sub_kind": "web frameworks and libraries",
+  "depth": "mid"
+ },
+ {
+  "name": "Taylor Otwell",
+  "aliases": [
+   "Otwell"
+  ],
+  "sub_kind": "web frameworks and libraries",
+  "depth": "mid"
+ },
+ {
+  "name": "TJ Holowaychuk",
+  "aliases": [
+   "TJ",
+   "Holowaychuk"
+  ],
+  "sub_kind": "web frameworks and libraries",
+  "depth": "mid"
+ },
+ {
+  "name": "Rich Harris",
+  "aliases": [
+   "Harris Svelte"
+  ],
+  "sub_kind": "web frameworks and libraries",
+  "depth": "mid"
+ },
+ {
+  "name": "Tom Preston-Werner",
+  "aliases": [
+   "Preston-Werner"
+  ],
+  "sub_kind": "web frameworks and libraries",
+  "depth": "deep"
+ },
+ {
+  "name": "Sebastian Markbåge",
+  "aliases": [
+   "Markbage",
+   "Sebastian Markbage"
+  ],
+  "sub_kind": "web frameworks and libraries",
+  "depth": "deep"
+ },
+ {
+  "name": "Andrew Clark",
+  "aliases": [
+   "acdlite"
+  ],
+  "sub_kind": "web frameworks and libraries",
+  "depth": "deep"
+ },
+ {
+  "name": "Guillermo Rauch",
+  "aliases": [
+   "Rauch"
+  ],
+  "sub_kind": "web frameworks and libraries",
+  "depth": "deep"
+ },
+ {
+  "name": "Ryan Florence",
+  "aliases": [
+   "Florence"
+  ],
+  "sub_kind": "web frameworks and libraries",
+  "depth": "deep"
+ },
+ {
+  "name": "Michael Jackson",
+  "aliases": [
+   "mjackson"
+  ],
+  "sub_kind": "web frameworks and libraries",
+  "depth": "deep"
+ },
+ {
+  "name": "Yehuda Katz",
+  "aliases": [
+   "Katz"
+  ],
+  "sub_kind": "web frameworks and libraries",
+  "depth": "deep"
+ },
+ {
+  "name": "Jordan Sissel",
+  "aliases": [
+   "Sissel"
+  ],
+  "sub_kind": "web frameworks and libraries",
+  "depth": "deep"
+ },
+ {
+  "name": "Jeff Atwood",
+  "aliases": [
+   "Atwood"
+  ],
+  "sub_kind": "web frameworks and libraries",
+  "depth": "deep"
+ },
+ {
+  "name": "Daniel Stenberg",
+  "aliases": [
+   "Stenberg"
+  ],
+  "sub_kind": "servers, databases and networking",
+  "depth": "common"
+ },
+ {
+  "name": "Igor Sysoev",
+  "aliases": [
+   "Sysoev"
+  ],
+  "sub_kind": "servers, databases and networking",
+  "depth": "common"
+ },
+ {
+  "name": "D. Richard Hipp",
+  "aliases": [
+   "Richard Hipp",
+   "Hipp",
+   "DRH"
+  ],
+  "sub_kind": "servers, databases and networking",
+  "depth": "common"
+ },
+ {
+  "name": "Michael Widenius",
+  "aliases": [
+   "Monty Widenius",
+   "Monty",
+   "Widenius"
+  ],
+  "sub_kind": "servers, databases and networking",
+  "depth": "common"
+ },
+ {
+  "name": "Michael Stonebraker",
+  "aliases": [
+   "Stonebraker"
+  ],
+  "sub_kind": "servers, databases and networking",
+  "depth": "mid"
+ },
+ {
+  "name": "Brian Behlendorf",
+  "aliases": [
+   "Behlendorf"
+  ],
+  "sub_kind": "servers, databases and networking",
+  "depth": "mid"
+ },
+ {
+  "name": "Andrew Tridgell",
+  "aliases": [
+   "Tridge",
+   "Tridgell"
+  ],
+  "sub_kind": "servers, databases and networking",
+  "depth": "mid"
+ },
+ {
+  "name": "Gerald Combs",
+  "aliases": [
+   "Combs"
+  ],
+  "sub_kind": "servers, databases and networking",
+  "depth": "mid"
+ },
+ {
+  "name": "Gordon Lyon",
+  "aliases": [
+   "Fyodor",
+   "Lyon"
+  ],
+  "sub_kind": "servers, databases and networking",
+  "depth": "mid"
+ },
+ {
+  "name": "Paul Vixie",
+  "aliases": [
+   "Vixie"
+  ],
+  "sub_kind": "servers, databases and networking",
+  "depth": "mid"
+ },
+ {
+  "name": "Eric Allman",
+  "aliases": [
+   "Allman"
+  ],
+  "sub_kind": "servers, databases and networking",
+  "depth": "mid"
+ },
+ {
+  "name": "Wietse Venema",
+  "aliases": [
+   "Venema"
+  ],
+  "sub_kind": "servers, databases and networking",
+  "depth": "mid"
+ },
+ {
+  "name": "Theo Schlossnagle",
+  "aliases": [
+   "Schlossnagle"
+  ],
+  "sub_kind": "servers, databases and networking",
+  "depth": "deep"
+ },
+ {
+  "name": "Willy Tarreau",
+  "aliases": [
+   "Tarreau"
+  ],
+  "sub_kind": "servers, databases and networking",
+  "depth": "deep"
+ },
+ {
+  "name": "Damien Miller",
+  "aliases": [
+   "Damien Miller OpenSSH"
+  ],
+  "sub_kind": "servers, databases and networking",
+  "depth": "deep"
+ },
+ {
+  "name": "Tatu Ylönen",
+  "aliases": [
+   "Ylonen",
+   "Tatu Ylonen"
+  ],
+  "sub_kind": "servers, databases and networking",
+  "depth": "deep"
+ },
+ {
+  "name": "Bram Cohen",
+  "aliases": [
+   "Cohen"
+  ],
+  "sub_kind": "servers, databases and networking",
+  "depth": "deep"
+ },
+ {
+  "name": "Van Jacobson",
+  "aliases": [
+   "Jacobson"
+  ],
+  "sub_kind": "servers, databases and networking",
+  "depth": "deep"
+ },
+ {
+  "name": "Tom Lane",
+  "aliases": [
+   "Lane postgres"
+  ],
+  "sub_kind": "servers, databases and networking",
+  "depth": "deep"
+ },
+ {
+  "name": "Bruce Momjian",
+  "aliases": [
+   "Momjian"
+  ],
+  "sub_kind": "servers, databases and networking",
+  "depth": "deep"
+ },
+ {
+  "name": "Marc Lehmann",
+  "aliases": [
+   "Lehmann"
+  ],
+  "sub_kind": "servers, databases and networking",
+  "depth": "deep"
+ },
+ {
+  "name": "Jon Postel",
+  "aliases": [
+   "Postel"
+  ],
+  "sub_kind": "servers, databases and networking",
+  "depth": "deep"
+ },
+ {
+  "name": "Ralf S. Engelschall",
+  "aliases": [
+   "Engelschall"
+  ],
+  "sub_kind": "servers, databases and networking",
+  "depth": "deep"
+ },
+ {
+  "name": "Satoshi Nakamoto",
+  "aliases": [
+   "Nakamoto",
+   "Satoshi"
+  ],
+  "sub_kind": "servers, databases and networking",
+  "depth": "deep"
+ },
+ {
+  "name": "Ton Roosendaal",
+  "aliases": [
+   "Roosendaal"
+  ],
+  "sub_kind": "applications, media and desktops",
+  "depth": "common"
+ },
+ {
+  "name": "Jean-Baptiste Kempf",
+  "aliases": [
+   "Kempf",
+   "JB Kempf"
+  ],
+  "sub_kind": "applications, media and desktops",
+  "depth": "common"
+ },
+ {
+  "name": "Miguel de Icaza",
+  "aliases": [
+   "de Icaza",
+   "Icaza"
+  ],
+  "sub_kind": "applications, media and desktops",
+  "depth": "common"
+ },
+ {
+  "name": "Matthias Ettrich",
+  "aliases": [
+   "Ettrich"
+  ],
+  "sub_kind": "applications, media and desktops",
+  "depth": "common"
+ },
+ {
+  "name": "Matt Mullenweg",
+  "aliases": [
+   "Mullenweg"
+  ],
+  "sub_kind": "applications, media and desktops",
+  "depth": "common"
+ },
+ {
+  "name": "Lain Bailey",
+  "aliases": [
+   "Jim",
+   "Bailey OBS"
+  ],
+  "sub_kind": "applications, media and desktops",
+  "depth": "mid"
+ },
+ {
+  "name": "Juan Linietsky",
+  "aliases": [
+   "Linietsky",
+   "reduz"
+  ],
+  "sub_kind": "applications, media and desktops",
+  "depth": "mid"
+ },
+ {
+  "name": "Linus Torvalds Subsurface",
+  "aliases": [
+   "Subsurface Torvalds"
+  ],
+  "sub_kind": "applications, media and desktops",
+  "depth": "deep"
+ },
+ {
+  "name": "Marc Andreessen",
+  "aliases": [
+   "Andreessen"
+  ],
+  "sub_kind": "applications, media and desktops",
+  "depth": "mid"
+ },
+ {
+  "name": "John Carmack",
+  "aliases": [
+   "Carmack"
+  ],
+  "sub_kind": "applications, media and desktops",
+  "depth": "mid"
+ },
+ {
+  "name": "Lars Knoll",
+  "aliases": [
+   "Knoll"
+  ],
+  "sub_kind": "applications, media and desktops",
+  "depth": "deep"
+ },
+ {
+  "name": "Mike Gerdts",
+  "aliases": [
+   "Gerdts"
+  ],
+  "sub_kind": "applications, media and desktops",
+  "depth": "deep"
+ },
+ {
+  "name": "Hannu Mallat",
+  "aliases": [
+   "Mallat"
+  ],
+  "sub_kind": "applications, media and desktops",
+  "depth": "deep"
+ },
+ {
+  "name": "Peter Mattis",
+  "aliases": [
+   "Mattis"
+  ],
+  "sub_kind": "applications, media and desktops",
+  "depth": "deep"
+ },
+ {
+  "name": "Spencer Kimball",
+  "aliases": [
+   "Kimball"
+  ],
+  "sub_kind": "applications, media and desktops",
+  "depth": "deep"
+ },
+ {
+  "name": "Federico Mena-Quintero",
+  "aliases": [
+   "Federico Mena Quintero",
+   "Mena-Quintero"
+  ],
+  "sub_kind": "applications, media and desktops",
+  "depth": "deep"
+ },
+ {
+  "name": "Owen Taylor",
+  "aliases": [
+   "Taylor GTK"
+  ],
+  "sub_kind": "applications, media and desktops",
+  "depth": "deep"
+ },
+ {
+  "name": "Gerald Pfeifer",
+  "aliases": [
+   "Pfeifer"
+  ],
+  "sub_kind": "applications, media and desktops",
+  "depth": "deep"
+ },
+ {
+  "name": "Michael Meeks",
+  "aliases": [
+   "Meeks"
+  ],
+  "sub_kind": "applications, media and desktops",
+  "depth": "deep"
+ },
+ {
+  "name": "Jon Lech Johansen",
+  "aliases": [
+   "DVD Jon",
+   "Johansen"
+  ],
+  "sub_kind": "applications, media and desktops",
+  "depth": "deep"
+ },
+ {
+  "name": "Lars Gustäbel",
+  "aliases": [
+   "Gustabel"
+  ],
+  "sub_kind": "applications, media and desktops",
+  "depth": "deep"
+ },
+ {
+  "name": "Eelco Dolstra",
+  "aliases": [
+   "Dolstra"
+  ],
+  "sub_kind": "applications, media and desktops",
+  "depth": "deep"
+ },
+ {
+  "name": "Mike Pall",
+  "aliases": [
+   "Pall"
+  ],
+  "sub_kind": "applications, media and desktops",
+  "depth": "deep"
+ },
+ {
+  "name": "Aaron Seigo",
+  "aliases": [
+   "Seigo"
+  ],
+  "sub_kind": "applications, media and desktops",
+  "depth": "deep"
+ }
+]

@@ -1,0 +1,430 @@
+[
+ {
+  "n": 1,
+  "name": "vsepc",
+  "a": null,
+  "b": {
+   "name": "vsepc",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "VSEPC (src/linux/arch/riscv/include/asm/csr.h (registry lines))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 2,
+  "name": "vsie",
+  "a": null,
+  "b": {
+   "name": "vsie",
+   "aliases": [
+    "vsieh"
+   ],
+   "judge": "heisenbug",
+   "evidence": "VSIE (src/linux/arch/riscv/include/asm/csr.h (registry lines))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 3,
+  "name": "vsip",
+  "a": null,
+  "b": {
+   "name": "vsip",
+   "aliases": [
+    "vsiph"
+   ],
+   "judge": "heisenbug",
+   "evidence": "VSIP (src/linux/arch/riscv/include/asm/csr.h (registry lines))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 4,
+  "name": "vsireg",
+  "a": null,
+  "b": {
+   "name": "vsireg",
+   "aliases": [
+    "vsireg2",
+    "vsireg6"
+   ],
+   "judge": "heisenbug",
+   "evidence": "VSIREG (src/linux/arch/riscv/include/asm/csr.h (registry lines))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 5,
+  "name": "vsiselect",
+  "a": null,
+  "b": {
+   "name": "vsiselect",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "VSISELECT (src/linux/arch/riscv/include/asm/csr.h (registry lines))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 6,
+  "name": "vsscratch",
+  "a": null,
+  "b": {
+   "name": "vsscratch",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "VSSCRATCH (src/linux/arch/riscv/include/asm/csr.h (registry lines))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 7,
+  "name": "vsstatus",
+  "a": null,
+  "b": {
+   "name": "vsstatus",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "VSSTATUS (src/linux/arch/riscv/include/asm/csr.h (registry lines))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 8,
+  "name": "vstimecmp",
+  "a": null,
+  "b": {
+   "name": "vstimecmp",
+   "aliases": [
+    "vstimecmph"
+   ],
+   "judge": "heisenbug",
+   "evidence": "VSTIMECMP (src/linux/arch/riscv/include/asm/csr.h (registry lines))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 9,
+  "name": "vstopei",
+  "a": null,
+  "b": {
+   "name": "vstopei",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "VSTOPEI (src/linux/arch/riscv/include/asm/csr.h (registry lines))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 10,
+  "name": "vstopi",
+  "a": null,
+  "b": {
+   "name": "vstopi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "VSTOPI (src/linux/arch/riscv/include/asm/csr.h (registry lines))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 11,
+  "name": "vstval",
+  "a": null,
+  "b": {
+   "name": "vstval",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "VSTVAL (src/linux/arch/riscv/include/asm/csr.h (registry lines))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 12,
+  "name": "vstvec",
+  "a": null,
+  "b": {
+   "name": "vstvec",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "VSTVEC (src/linux/arch/riscv/include/asm/csr.h (registry lines))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 13,
+  "name": "condition register",
+  "a": {
+   "name": "condition register",
+   "aliases": [
+    "CR0 field"
+   ],
+   "judge": "leak",
+   "evidence": "CR0 (src/llvm-project-regs/llvm/lib/Target/X86/X86RegisterInfo.td (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 14,
+  "name": "CR1",
+  "a": {
+   "name": "CR1",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CR1 (src/llvm-project-regs/llvm/lib/Target/X86/X86RegisterInfo.td (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 15,
+  "name": "control register",
+  "a": null,
+  "b": {
+   "name": "control register",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "unverified: no line names it; the filter cites CR1 (src/llvm-project-regs/llvm/lib/Target/X86/X86RegisterInfo.td (registry lines))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 16,
+  "name": "BSR0",
+  "a": null,
+  "b": {
+   "name": "BSR0",
+   "aliases": [
+    "block scale register"
+   ],
+   "judge": "heisenbug",
+   "evidence": "BSR0 (src/llvm-project-regs/llvm/lib/Target/X86/X86RegisterInfo.td (registry lines))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 17,
+  "name": "coprocessor queue",
+  "a": null,
+  "b": {
+   "name": "coprocessor queue",
+   "aliases": [
+    "CPQ"
+   ],
+   "judge": "heisenbug",
+   "evidence": "CPQ (src/llvm-project-regs/llvm/lib/Target/Sparc/SparcRegisterInfo.td (registry lines))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 18,
+  "name": "floating-point queue",
+  "a": null,
+  "b": {
+   "name": "floating-point queue",
+   "aliases": [
+    "floating-point deferred-trap queue"
+   ],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites FQ (src/llvm-project-regs/llvm/lib/Target/Sparc/SparcRegisterInfo.td (registry lines))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 19,
+  "name": "shadow register",
+  "a": {
+   "name": "shadow register",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "4  shadow register (kernel (head nouns: register, registers, pointer, counter, accumulator))"
+  },
+  "b": null,
+  "batch": "batch-03.txt"
+ },
+ {
+  "n": 20,
+  "name": "FPCR",
+  "a": {
+   "name": "FPCR",
+   "aliases": [
+    "floating-point control register"
+   ],
+   "judge": "heisenbug",
+   "evidence": "97  control register (kernel (head nouns: register, registers, pointer, counter, accumulator))"
+  },
+  "b": null,
+  "batch": "batch-03.txt"
+ },
+ {
+  "n": 21,
+  "name": "capability register",
+  "a": {
+   "name": "capability register",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "8  capability register (kernel (head nouns: register, registers, pointer, counter, accumulator))"
+  },
+  "b": null,
+  "batch": "batch-03.txt"
+ },
+ {
+  "n": 22,
+  "name": "scratch register",
+  "a": null,
+  "b": {
+   "name": "scratch register",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "9  scratch register (kernel (head nouns: register, registers, pointer, counter, accumulator))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "n": 23,
+  "name": "callee-saved register",
+  "a": null,
+  "b": {
+   "name": "callee-saved register",
+   "aliases": [
+    "callee saved register"
+   ],
+   "judge": "leak",
+   "evidence": "5  callee saved register (kernel (head nouns: register, registers, pointer, counter, accumulator))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "n": 24,
+  "name": "caller-saved register",
+  "a": null,
+  "b": {
+   "name": "caller-saved register",
+   "aliases": [
+    "caller saved register"
+   ],
+   "judge": "leak",
+   "evidence": "4  caller saved register (kernel (head nouns: register, registers, pointer, counter, accumulator))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "n": 25,
+  "name": "access register",
+  "a": null,
+  "b": {
+   "name": "access register",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "8  access register (kernel (head nouns: register, registers, pointer, counter, accumulator))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "n": 26,
+  "name": "platform register",
+  "a": null,
+  "b": {
+   "name": "platform register",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "2  platform register (kernel (head nouns: register, registers, pointer, counter, accumulator))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "n": 27,
+  "name": "context register",
+  "a": {
+   "name": "context register",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "2  context register (kernel (head nouns: register, registers, pointer, counter, accumulator))"
+  },
+  "b": null,
+  "batch": "batch-04.txt"
+ },
+ {
+  "n": 28,
+  "name": "capability register",
+  "a": {
+   "name": "capability register",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "3  capability register (src/linux (head nouns: register, registers, pointer, counter, accumulator))"
+  },
+  "b": null,
+  "batch": "batch-04.txt"
+ },
+ {
+  "n": 29,
+  "name": "scalar register",
+  "a": {
+   "name": "scalar register",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "7  scalar register (src/llvm (head nouns: register, registers, pointer, counter, accumulator))"
+  },
+  "b": null,
+  "batch": "batch-04.txt"
+ },
+ {
+  "n": 30,
+  "name": "argument pointer",
+  "a": {
+   "name": "argument pointer",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "2  argument pointer (src/llvm (head nouns: register, registers, pointer, counter, accumulator))"
+  },
+  "b": null,
+  "batch": "batch-04.txt"
+ },
+ {
+  "n": 31,
+  "name": "special-purpose register",
+  "a": null,
+  "b": {
+   "name": "special-purpose register",
+   "aliases": [
+    "special register",
+    "special purpose register"
+   ],
+   "judge": "race",
+   "evidence": "3  special register (src/llvm (head nouns: register, registers, pointer, counter, accumulator))"
+  },
+  "batch": "batch-04.txt"
+ },
+ {
+  "n": 32,
+  "name": "XMM0",
+  "a": null,
+  "b": {
+   "name": "XMM0",
+   "aliases": [
+    "XMM register",
+    "SSE register",
+    "YMM0",
+    "ZMM0",
+    "XMM"
+   ],
+   "judge": "race",
+   "evidence": "3  xmm register (src/llvm (head nouns: register, registers, pointer, counter, accumulator))"
+  },
+  "batch": "batch-04.txt"
+ },
+ {
+  "n": 33,
+  "name": "bank register",
+  "a": null,
+  "b": {
+   "name": "bank register",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "2  bank register (kernel (head nouns: register, registers, pointer, counter, accumulator))"
+  },
+  "batch": "batch-04.txt"
+ }
+]

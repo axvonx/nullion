@@ -1,0 +1,556 @@
+{
+ "cpu-register": [
+  {
+   "name": "RAX",
+   "aliases": [
+    "EAX"
+   ],
+   "judge": "off-by-one",
+   "evidence": "EAX (src/llvm-project-regs/llvm/lib/Target/X86/X86RegisterInfo.td (registry lines))"
+  },
+  {
+   "name": "RBX",
+   "aliases": [
+    "EBX"
+   ],
+   "judge": "npe",
+   "evidence": "EBX (src/llvm-project-regs/llvm/lib/Target/X86/X86RegisterInfo.td (registry lines))"
+  },
+  {
+   "name": "RCX",
+   "aliases": [
+    "ECX"
+   ],
+   "judge": "npe",
+   "evidence": "ECX (src/llvm-project-regs/llvm/lib/Target/X86/X86RegisterInfo.td (registry lines))"
+  },
+  {
+   "name": "RDX",
+   "aliases": [
+    "EDX"
+   ],
+   "judge": "npe",
+   "evidence": "EDX (src/llvm-project-regs/llvm/lib/Target/X86/X86RegisterInfo.td (registry lines))"
+  },
+  {
+   "name": "RSI",
+   "aliases": [
+    "ESI",
+    "SIL",
+    "source index"
+   ],
+   "judge": "leak",
+   "evidence": "ESI (src/llvm-project-regs/llvm/lib/Target/X86/X86RegisterInfo.td (registry lines))"
+  },
+  {
+   "name": "RDI",
+   "aliases": [
+    "EDI",
+    "DIL",
+    "destination index"
+   ],
+   "judge": "leak",
+   "evidence": "DIL (src/llvm-project-regs/llvm/lib/Target/X86/X86RegisterInfo.td (registry lines))"
+  },
+  {
+   "name": "frame pointer",
+   "aliases": [
+    "base pointer",
+    "RBP",
+    "EBP",
+    "BPL"
+   ],
+   "judge": "npe",
+   "evidence": "BPL (src/llvm-project-regs/llvm/lib/Target/X86/X86RegisterInfo.td (registry lines))"
+  },
+  {
+   "name": "stack pointer",
+   "aliases": [
+    "RSP",
+    "ESP",
+    "SPL"
+   ],
+   "judge": "off-by-one",
+   "evidence": "ESP (src/llvm-project-regs/llvm/lib/Target/X86/X86RegisterInfo.td (registry lines))"
+  },
+  {
+   "name": "program counter",
+   "aliases": [
+    "instruction pointer",
+    "RIP",
+    "EIP"
+   ],
+   "judge": "off-by-one",
+   "evidence": "EIP (src/llvm-project-regs/llvm/lib/Target/X86/X86RegisterInfo.td (registry lines))"
+  },
+  {
+   "name": "status register",
+   "aliases": [
+    "flags register",
+    "EFLAGS",
+    "RFLAGS",
+    "CPSR",
+    "PSR",
+    "PSTATE",
+    "condition register",
+    "condition code register",
+    "CCR",
+    "ICC"
+   ],
+   "judge": "npe",
+   "evidence": "EFLAGS (src/llvm-project-regs/llvm/lib/Target/X86/X86RegisterInfo.td (registry lines))"
+  },
+  {
+   "name": "CS",
+   "aliases": [
+    "code segment",
+    "code segment register"
+   ],
+   "judge": "leak",
+   "evidence": "CS (src/llvm-project-regs/llvm/lib/Target/X86/X86RegisterInfo.td (registry lines))"
+  },
+  {
+   "name": "DS",
+   "aliases": [
+    "data segment register"
+   ],
+   "judge": "leak",
+   "evidence": "DS (src/llvm-project-regs/llvm/lib/Target/X86/X86RegisterInfo.td (registry lines))"
+  },
+  {
+   "name": "ES",
+   "aliases": [
+    "extra segment",
+    "extra segment register"
+   ],
+   "judge": "race",
+   "evidence": "ES (src/llvm-project-regs/llvm/lib/Target/X86/X86RegisterInfo.td (registry lines))"
+  },
+  {
+   "name": "FS",
+   "aliases": [
+    "FS segment register"
+   ],
+   "judge": "race",
+   "evidence": "FS (src/llvm-project-regs/llvm/lib/Target/X86/X86RegisterInfo.td (registry lines))"
+  },
+  {
+   "name": "GS",
+   "aliases": [
+    "GS segment register"
+   ],
+   "judge": "race",
+   "evidence": "GS (src/llvm-project-regs/llvm/lib/Target/X86/X86RegisterInfo.td (registry lines))"
+  },
+  {
+   "name": "SS",
+   "aliases": [
+    "stack segment",
+    "stack segment register"
+   ],
+   "judge": "leak",
+   "evidence": "SS (src/llvm-project-regs/llvm/lib/Target/X86/X86RegisterInfo.td (registry lines))"
+  },
+  {
+   "name": "CR0",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "CR0 (src/llvm-project-regs/llvm/lib/Target/X86/X86RegisterInfo.td (registry lines))"
+  },
+  {
+   "name": "CR2",
+   "aliases": [
+    "page fault linear address register"
+   ],
+   "judge": "race",
+   "evidence": "CR2 (src/llvm-project-regs/llvm/lib/Target/X86/X86RegisterInfo.td (registry lines))"
+  },
+  {
+   "name": "CR3",
+   "aliases": [
+    "page directory base register",
+    "PDBR"
+   ],
+   "judge": "leak",
+   "evidence": "CR3 (src/llvm-project-regs/llvm/lib/Target/X86/X86RegisterInfo.td (registry lines))"
+  },
+  {
+   "name": "CR4",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "CR4 (src/llvm-project-regs/llvm/lib/Target/X86/X86RegisterInfo.td (registry lines))"
+  },
+  {
+   "name": "CR8",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CR8 (src/llvm-project-regs/llvm/lib/Target/X86/X86RegisterInfo.td (registry lines))"
+  },
+  {
+   "name": "control register",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "unverified: no line names it; the filter cites CR1 (src/llvm-project-regs/llvm/lib/Target/X86/X86RegisterInfo.td (registry lines))"
+  },
+  {
+   "name": "debug register",
+   "aliases": [
+    "debug address register",
+    "DR0",
+    "DR1",
+    "DR2",
+    "DR3"
+   ],
+   "judge": "race",
+   "evidence": "DR0 (src/llvm-project-regs/llvm/lib/Target/X86/X86RegisterInfo.td (registry lines))"
+  },
+  {
+   "name": "DR6",
+   "aliases": [
+    "debug status register",
+    "DR4"
+   ],
+   "judge": "heisenbug",
+   "evidence": "DR4 (src/llvm-project-regs/llvm/lib/Target/X86/X86RegisterInfo.td (registry lines))"
+  },
+  {
+   "name": "DR7",
+   "aliases": [
+    "debug control register",
+    "DR5"
+   ],
+   "judge": "race",
+   "evidence": "DR5 (src/llvm-project-regs/llvm/lib/Target/X86/X86RegisterInfo.td (registry lines))"
+  },
+  {
+   "name": "BSR0",
+   "aliases": [
+    "block scale register"
+   ],
+   "judge": "heisenbug",
+   "evidence": "BSR0 (src/llvm-project-regs/llvm/lib/Target/X86/X86RegisterInfo.td (registry lines))"
+  },
+  {
+   "name": "x87 stack register",
+   "aliases": [
+    "ST0",
+    "ST(0)",
+    "FP0"
+   ],
+   "judge": "race",
+   "evidence": "FP0 (src/llvm-project-regs/llvm/lib/Target/X86/X86RegisterInfo.td (registry lines))"
+  },
+  {
+   "name": "floating-point control register",
+   "aliases": [
+    "FPU control word",
+    "FPCW",
+    "FPC"
+   ],
+   "judge": "race",
+   "evidence": "FPCW (src/llvm-project-regs/llvm/lib/Target/X86/X86RegisterInfo.td (registry lines))"
+  },
+  {
+   "name": "floating-point status register",
+   "aliases": [
+    "FPU status word",
+    "FPSW",
+    "FSR"
+   ],
+   "judge": "race",
+   "evidence": "FPSW (src/llvm-project-regs/llvm/lib/Target/X86/X86RegisterInfo.td (registry lines))"
+  },
+  {
+   "name": "mask register",
+   "aliases": [
+    "opmask register"
+   ],
+   "judge": "race",
+   "evidence": "unverified: no line names it; the filter cites K0 (src/llvm-project-regs/llvm/lib/Target/X86/X86RegisterInfo.td (registry lines))"
+  },
+  {
+   "name": "MMX register",
+   "aliases": [
+    "MM0"
+   ],
+   "judge": "leak",
+   "evidence": "MM0 (src/llvm-project-regs/llvm/lib/Target/X86/X86RegisterInfo.td (registry lines))"
+  },
+  {
+   "name": "MXCSR",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MXCSR (src/llvm-project-regs/llvm/lib/Target/X86/X86RegisterInfo.td (registry lines))"
+  },
+  {
+   "name": "general-purpose register",
+   "aliases": [
+    "GPR",
+    "R15",
+    "windowed register"
+   ],
+   "judge": "npe",
+   "evidence": "R15 (src/llvm-project-regs/llvm/lib/Target/X86/X86RegisterInfo.td (registry lines))"
+  },
+  {
+   "name": "shadow stack pointer",
+   "aliases": [
+    "SSP"
+   ],
+   "judge": "race",
+   "evidence": "SSP (src/llvm-project-regs/llvm/lib/Target/X86/X86RegisterInfo.td (registry lines))"
+  },
+  {
+   "name": "tile configuration register",
+   "aliases": [
+    "TILECFG",
+    "TMMCFG"
+   ],
+   "judge": "heisenbug",
+   "evidence": "TMMCFG (src/llvm-project-regs/llvm/lib/Target/X86/X86RegisterInfo.td (registry lines))"
+  },
+  {
+   "name": "vector register",
+   "aliases": [
+    "XMM0",
+    "XMM register",
+    "YMM0",
+    "ZMM0",
+    "SIMD register"
+   ],
+   "judge": "leak",
+   "evidence": "XMM0 (src/llvm-project-regs/llvm/lib/Target/X86/X86RegisterInfo.td (registry lines))"
+  },
+  {
+   "name": "ancillary state register",
+   "aliases": [
+    "ASR1"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ASR1 (src/llvm-project-regs/llvm/lib/Target/Sparc/SparcRegisterInfo.td (registry lines))"
+  },
+  {
+   "name": "coprocessor register",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "unverified: no line names it; the filter cites C0 (src/llvm-project-regs/llvm/lib/Target/Sparc/SparcRegisterInfo.td (registry lines))"
+  },
+  {
+   "name": "CANRESTORE",
+   "aliases": [
+    "restorable windows register"
+   ],
+   "judge": "heisenbug",
+   "evidence": "CANRESTORE (src/llvm-project-regs/llvm/lib/Target/Sparc/SparcRegisterInfo.td (registry lines))"
+  },
+  {
+   "name": "CANSAVE",
+   "aliases": [
+    "savable windows register"
+   ],
+   "judge": "heisenbug",
+   "evidence": "CANSAVE (src/llvm-project-regs/llvm/lib/Target/Sparc/SparcRegisterInfo.td (registry lines))"
+  },
+  {
+   "name": "CLEANWIN",
+   "aliases": [
+    "clean windows register"
+   ],
+   "judge": "heisenbug",
+   "evidence": "CLEANWIN (src/llvm-project-regs/llvm/lib/Target/Sparc/SparcRegisterInfo.td (registry lines))"
+  },
+  {
+   "name": "coprocessor queue",
+   "aliases": [
+    "CPQ"
+   ],
+   "judge": "heisenbug",
+   "evidence": "CPQ (src/llvm-project-regs/llvm/lib/Target/Sparc/SparcRegisterInfo.td (registry lines))"
+  },
+  {
+   "name": "current window pointer",
+   "aliases": [
+    "CWP"
+   ],
+   "judge": "heisenbug",
+   "evidence": "CWP (src/llvm-project-regs/llvm/lib/Target/Sparc/SparcRegisterInfo.td (registry lines))"
+  },
+  {
+   "name": "floating-point register",
+   "aliases": [
+    "FPR"
+   ],
+   "judge": "npe",
+   "evidence": "unverified: no line names it; the filter cites D0 (src/llvm-project-regs/llvm/lib/Target/Sparc/SparcRegisterInfo.td (registry lines))"
+  },
+  {
+   "name": "floating-point queue",
+   "aliases": [
+    "floating-point deferred-trap queue"
+   ],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites FQ (src/llvm-project-regs/llvm/lib/Target/Sparc/SparcRegisterInfo.td (registry lines))"
+  },
+  {
+   "name": "zero register",
+   "aliases": [
+    "XZR",
+    "WZR"
+   ],
+   "judge": "leak",
+   "evidence": "ZERO (src/llvm-project-regs/llvm/lib/Target/PowerPC/PPCRegisterInfo.td (registry lines))"
+  },
+  {
+   "name": "global level register",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites GL (src/llvm-project-regs/llvm/lib/Target/Sparc/SparcRegisterInfo.td (registry lines))"
+  },
+  {
+   "name": "OTHERWIN",
+   "aliases": [
+    "other windows register"
+   ],
+   "judge": "heisenbug",
+   "evidence": "OTHERWIN (src/llvm-project-regs/llvm/lib/Target/Sparc/SparcRegisterInfo.td (registry lines))"
+  },
+  {
+   "name": "processor interrupt level",
+   "aliases": [
+    "PIL"
+   ],
+   "judge": "heisenbug",
+   "evidence": "PIL (src/llvm-project-regs/llvm/lib/Target/Sparc/SparcRegisterInfo.td (registry lines))"
+  },
+  {
+   "name": "trap base register",
+   "aliases": [
+    "TBR",
+    "TBA",
+    "trap base address"
+   ],
+   "judge": "heisenbug",
+   "evidence": "TBA (src/llvm-project-regs/llvm/lib/Target/Sparc/SparcRegisterInfo.td (registry lines))"
+  },
+  {
+   "name": "TICK",
+   "aliases": [
+    "tick register"
+   ],
+   "judge": "heisenbug",
+   "evidence": "TICK (src/llvm-project-regs/llvm/lib/Target/Sparc/SparcRegisterInfo.td (registry lines))"
+  },
+  {
+   "name": "trap level register",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites TL (src/llvm-project-regs/llvm/lib/Target/Sparc/SparcRegisterInfo.td (registry lines))"
+  },
+  {
+   "name": "TNPC",
+   "aliases": [
+    "trap next program counter"
+   ],
+   "judge": "heisenbug",
+   "evidence": "TNPC (src/llvm-project-regs/llvm/lib/Target/Sparc/SparcRegisterInfo.td (registry lines))"
+  },
+  {
+   "name": "TPC",
+   "aliases": [
+    "trap program counter"
+   ],
+   "judge": "heisenbug",
+   "evidence": "TPC (src/llvm-project-regs/llvm/lib/Target/Sparc/SparcRegisterInfo.td (registry lines))"
+  },
+  {
+   "name": "TSTATE",
+   "aliases": [
+    "trap state register"
+   ],
+   "judge": "heisenbug",
+   "evidence": "TSTATE (src/llvm-project-regs/llvm/lib/Target/Sparc/SparcRegisterInfo.td (registry lines))"
+  },
+  {
+   "name": "trap type register",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites TT (src/llvm-project-regs/llvm/lib/Target/Sparc/SparcRegisterInfo.td (registry lines))"
+  },
+  {
+   "name": "version register",
+   "aliases": [
+    "VER"
+   ],
+   "judge": "heisenbug",
+   "evidence": "VER (src/llvm-project-regs/llvm/lib/Target/Sparc/SparcRegisterInfo.td (registry lines))"
+  },
+  {
+   "name": "window invalid mask",
+   "aliases": [
+    "WIM"
+   ],
+   "judge": "heisenbug",
+   "evidence": "WIM (src/llvm-project-regs/llvm/lib/Target/Sparc/SparcRegisterInfo.td (registry lines))"
+  },
+  {
+   "name": "WSTATE",
+   "aliases": [
+    "window state register"
+   ],
+   "judge": "heisenbug",
+   "evidence": "WSTATE (src/llvm-project-regs/llvm/lib/Target/Sparc/SparcRegisterInfo.td (registry lines))"
+  },
+  {
+   "name": "Y register",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Y (src/llvm-project-regs/llvm/lib/Target/Sparc/SparcRegisterInfo.td (registry lines))"
+  },
+  {
+   "name": "count register",
+   "aliases": [
+    "CTR"
+   ],
+   "judge": "race",
+   "evidence": "CTR (src/llvm-project-regs/llvm/lib/Target/PowerPC/PPCRegisterInfo.td (registry lines))"
+  },
+  {
+   "name": "link register",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "unverified: no line names it; the filter cites LR (src/llvm-project-regs/llvm/lib/Target/PowerPC/PPCRegisterInfo.td (registry lines))"
+  },
+  {
+   "name": "SPEFSCR",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SPEFSCR (src/llvm-project-regs/llvm/lib/Target/PowerPC/PPCRegisterInfo.td (registry lines))"
+  },
+  {
+   "name": "VRSAVE",
+   "aliases": [
+    "vector save register"
+   ],
+   "judge": "heisenbug",
+   "evidence": "VRSAVE (src/llvm-project-regs/llvm/lib/Target/PowerPC/PPCRegisterInfo.td (registry lines))"
+  },
+  {
+   "name": "XER",
+   "aliases": [
+    "fixed-point exception register"
+   ],
+   "judge": "heisenbug",
+   "evidence": "XER (src/llvm-project-regs/llvm/lib/Target/PowerPC/PPCRegisterInfo.td (registry lines))"
+  }
+ ],
+ "womm_candidates": [
+  "CR3",
+  "zero register",
+  "link register"
+ ],
+ "bitflip_candidates": [
+  "window invalid mask",
+  "Y register",
+  "MXCSR"
+ ]
+}

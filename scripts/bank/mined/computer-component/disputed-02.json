@@ -1,0 +1,557 @@
+[
+ {
+  "n": 1,
+  "name": "floppy drive connector",
+  "a": null,
+  "b": {
+   "name": "floppy drive connector",
+   "aliases": [
+    "floppy connector",
+    "floppy header"
+   ],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites Floppy disk drive interface (Wikipedia Category:Computer buses (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 2,
+  "name": "SCSI connector",
+  "a": null,
+  "b": {
+   "name": "SCSI connector",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SCSI connector (Wikipedia Category:Computer buses (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 3,
+  "name": "CPU",
+  "a": {
+   "name": "CPU",
+   "aliases": [
+    "processor",
+    "central processing unit"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Mali (processor) (Wikipedia Category:Graphics chips (article titles))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 4,
+  "name": "RAM",
+  "a": {
+   "name": "RAM",
+   "aliases": [
+    "memory",
+    "main memory"
+   ],
+   "judge": "off-by-one",
+   "evidence": "The CMOS (complementary MOS) battery, which powers the CMOS memory for date and time in the BIOS chip. This battery is generally a watch battery. (Wikipedia page: Computer hardware (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 5,
+  "name": "connector",
+  "a": {
+   "name": "connector",
+   "aliases": [
+    "electrical connector"
+   ],
+   "judge": "race",
+   "evidence": "Amphenol connector (Wikipedia Category:Electrical components (article titles))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 6,
+  "name": "blind mate connector",
+  "a": {
+   "name": "blind mate connector",
+   "aliases": [
+    "blind-mate connector"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Blind mate connector (Wikipedia Category:Electrical components (article titles))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 7,
+  "name": "power cable",
+  "a": {
+   "name": "power cable",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Power cable (Wikipedia Category:Electrical components (article titles))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 8,
+  "name": "switch",
+  "a": {
+   "name": "switch",
+   "aliases": [
+    "power switch"
+   ],
+   "judge": "leak",
+   "evidence": "Banyan switch (Wikipedia Category:Electrical components (article titles))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 9,
+  "name": "blitter",
+  "a": {
+   "name": "blitter",
+   "aliases": [
+    "blitter chip"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Blitter (Wikipedia Category:Graphics chips (article titles))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 10,
+  "name": "modem card",
+  "a": null,
+  "b": {
+   "name": "modem card",
+   "aliases": [
+    "modem daughterboard",
+    "internal modem"
+   ],
+   "judge": "leak",
+   "evidence": "Modem daughterboard (Wikipedia page: Expansion card (list entries))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 11,
+  "name": "ADD card",
+  "a": null,
+  "b": {
+   "name": "ADD card",
+   "aliases": [
+    "ADD daughterboard",
+    "AGP digital display card"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ADD daughterboard (Wikipedia page: Expansion card (list entries))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 12,
+  "name": "RAID controller",
+  "a": null,
+  "b": {
+   "name": "RAID controller",
+   "aliases": [
+    "RAID card",
+    "RAID daughterboard"
+   ],
+   "judge": "leak",
+   "evidence": "RAID daughterboard (Wikipedia page: Expansion card (list entries))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 13,
+  "name": "data acquisition card",
+  "a": null,
+  "b": {
+   "name": "data acquisition card",
+   "aliases": [
+    "DAQ card",
+    "AD/DA/DIO daughter-card"
+   ],
+   "judge": "heisenbug",
+   "evidence": "AD/DA/DIO daughter-card (Wikipedia page: Expansion card (list entries))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 14,
+  "name": "temperature sensor",
+  "a": null,
+  "b": {
+   "name": "temperature sensor",
+   "aliases": [
+    "thermal sensor"
+   ],
+   "judge": "leak",
+   "evidence": "T-MOS thermal sensor (Wikipedia Category:Electrical components (article titles))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 15,
+  "name": "niobium capacitor",
+  "a": null,
+  "b": {
+   "name": "niobium capacitor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Niobium capacitor (Wikipedia Category:Electrical components (article titles))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 16,
+  "name": "variable capacitor",
+  "a": null,
+  "b": {
+   "name": "variable capacitor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Vacuum variable capacitor (Wikipedia Category:Electrical components (article titles))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 17,
+  "name": "motherboard",
+  "a": {
+   "name": "motherboard",
+   "aliases": [
+    "mainboard"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Hiding cables behind the motherboard tray, or simply applying cable ties and tucking cables away, helps to provide unhindered airflow. (Wikipedia page: Computer cooling (list entries))"
+  },
+  "b": null,
+  "batch": "batch-03.txt"
+ },
+ {
+  "n": 18,
+  "name": "thyristor",
+  "a": {
+   "name": "thyristor",
+   "aliases": [
+    "silicon-controlled rectifier",
+    "SCR"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Silicon-controlled rectifier (SCR) – passes current only after triggered by a sufficient control voltage on its gate (Wikipedia page: Electronic component (list entries))"
+  },
+  "b": null,
+  "batch": "batch-03.txt"
+ },
+ {
+  "n": 19,
+  "name": "pump",
+  "a": {
+   "name": "pump",
+   "aliases": [
+    "piezoelectric pump"
+   ],
+   "judge": "race",
+   "evidence": "Piezoelectric pump (Wikipedia page: Computer cooling (list entries))"
+  },
+  "b": null,
+  "batch": "batch-03.txt"
+ },
+ {
+  "n": 20,
+  "name": "rounded cable",
+  "a": {
+   "name": "rounded cable",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites Rounded cables (Wikipedia page: Computer cooling (list entries))"
+  },
+  "b": null,
+  "batch": "batch-03.txt"
+ },
+ {
+  "n": 21,
+  "name": "field-effect transistor",
+  "a": null,
+  "b": {
+   "name": "field-effect transistor",
+   "aliases": [
+    "FET"
+   ],
+   "judge": "race",
+   "evidence": "Field-effect transistors (FET) (Wikipedia page: Electronic component (list entries))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "n": 22,
+  "name": "bipolar junction transistor",
+  "a": null,
+  "b": {
+   "name": "bipolar junction transistor",
+   "aliases": [
+    "BJT",
+    "bipolar transistor"
+   ],
+   "judge": "race",
+   "evidence": "IGBT (Insulated-gate bipolar transistor) (Wikipedia page: Electronic component (list entries))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "n": 23,
+  "name": "Darlington transistor",
+  "a": null,
+  "b": {
+   "name": "Darlington transistor",
+   "aliases": [
+    "Darlington pair"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Darlington transistor – NPN or PNP (Wikipedia page: Electronic component (list entries))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "n": 24,
+  "name": "rectifier",
+  "a": null,
+  "b": {
+   "name": "rectifier",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Silicon-controlled rectifier (SCR) – passes current only after triggered by a sufficient control voltage on its gate (Wikipedia page: Electronic component (list entries))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "n": 25,
+  "name": "niobium capacitor",
+  "a": null,
+  "b": {
+   "name": "niobium capacitor",
+   "aliases": [
+    "niobium electrolytic capacitor",
+    "columbium capacitor"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Niobium electrolytic capacitor (Columbium capacitor) (Wikipedia page: Electronic component (list entries))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "n": 26,
+  "name": "solenoid",
+  "a": null,
+  "b": {
+   "name": "solenoid",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Solenoid (Wikipedia page: Electronic component (list entries))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "n": 27,
+  "name": "thermal fuse",
+  "a": null,
+  "b": {
+   "name": "thermal fuse",
+   "aliases": [
+    "thermal cutoff"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Thermal cutoff – Switch that is opened or closed when a set temperature is exceeded (Wikipedia page: Electronic component (list entries))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "n": 28,
+  "name": "microswitch",
+  "a": null,
+  "b": {
+   "name": "microswitch",
+   "aliases": [
+    "micro switch"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Micro switch – Mechanically activated switch with snap action (Wikipedia page: Electronic component (list entries))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "n": 29,
+  "name": "DRAM",
+  "a": {
+   "name": "DRAM",
+   "aliases": [
+    "dynamic RAM",
+    "DDR memory"
+   ],
+   "judge": "leak",
+   "evidence": "6  memblock_end_of_DRAM (kernel (head nouns: card, chip, chipset, controller, coprocessor, processor, board, daughterboard, backplane, module, memory, RAM, ROM, DIMM, drive, disk, heatsink, sink, cooler, fan, pump, radiator, socket, slot, header, connector, jumper, cable, switch, capacitor, resistor, inductor, transistor, MOSFET, diode, regulator, oscillator, generator, battery, bridge, adapter, accelerator, sensor, speaker, LED, clock, timer))"
+  },
+  "b": null,
+  "batch": "batch-04.txt"
+ },
+ {
+  "n": 30,
+  "name": "NVRAM",
+  "a": {
+   "name": "NVRAM",
+   "aliases": [
+    "non-volatile memory",
+    "non-volatile RAM"
+   ],
+   "judge": "race",
+   "evidence": "7  non-volatile memory (kernel (head nouns: card, chip, chipset, controller, coprocessor, processor, board, daughterboard, backplane, module, memory, RAM, ROM, DIMM, drive, disk, heatsink, sink, cooler, fan, pump, radiator, socket, slot, header, connector, jumper, cable, switch, capacitor, resistor, inductor, transistor, MOSFET, diode, regulator, oscillator, generator, battery, bridge, adapter, accelerator, sensor, speaker, LED, clock, timer))"
+  },
+  "b": null,
+  "batch": "batch-04.txt"
+ },
+ {
+  "n": 31,
+  "name": "NVDIMM",
+  "a": {
+   "name": "NVDIMM",
+   "aliases": [
+    "persistent memory"
+   ],
+   "judge": "heisenbug",
+   "evidence": "24  persistent memory (kernel (head nouns: card, chip, chipset, controller, coprocessor, processor, board, daughterboard, backplane, module, memory, RAM, ROM, DIMM, drive, disk, heatsink, sink, cooler, fan, pump, radiator, socket, slot, header, connector, jumper, cable, switch, capacitor, resistor, inductor, transistor, MOSFET, diode, regulator, oscillator, generator, battery, bridge, adapter, accelerator, sensor, speaker, LED, clock, timer))"
+  },
+  "b": null,
+  "batch": "batch-04.txt"
+ },
+ {
+  "n": 32,
+  "name": "CXL memory expander",
+  "a": {
+   "name": "CXL memory expander",
+   "aliases": [
+    "CXL memory"
+   ],
+   "judge": "heisenbug",
+   "evidence": "25  cxl memory (kernel (head nouns: card, chip, chipset, controller, coprocessor, processor, board, daughterboard, backplane, module, memory, RAM, ROM, DIMM, drive, disk, heatsink, sink, cooler, fan, pump, radiator, socket, slot, header, connector, jumper, cable, switch, capacitor, resistor, inductor, transistor, MOSFET, diode, regulator, oscillator, generator, battery, bridge, adapter, accelerator, sensor, speaker, LED, clock, timer))"
+  },
+  "b": null,
+  "batch": "batch-04.txt"
+ },
+ {
+  "n": 33,
+  "name": "host bus adapter",
+  "a": {
+   "name": "host bus adapter",
+   "aliases": [
+    "HBA",
+    "host adapter",
+    "bus adapter"
+   ],
+   "judge": "race",
+   "evidence": "17  host adapter (kernel (head nouns: card, chip, chipset, controller, coprocessor, processor, board, daughterboard, backplane, module, memory, RAM, ROM, DIMM, drive, disk, heatsink, sink, cooler, fan, pump, radiator, socket, slot, header, connector, jumper, cable, switch, capacitor, resistor, inductor, transistor, MOSFET, diode, regulator, oscillator, generator, battery, bridge, adapter, accelerator, sensor, speaker, LED, clock, timer))"
+  },
+  "b": null,
+  "batch": "batch-04.txt"
+ },
+ {
+  "n": 34,
+  "name": "memory controller",
+  "a": {
+   "name": "memory controller",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "35  memory controller (kernel (head nouns: card, chip, chipset, controller, coprocessor, processor, board, daughterboard, backplane, module, memory, RAM, ROM, DIMM, drive, disk, heatsink, sink, cooler, fan, pump, radiator, socket, slot, header, connector, jumper, cable, switch, capacitor, resistor, inductor, transistor, MOSFET, diode, regulator, oscillator, generator, battery, bridge, adapter, accelerator, sensor, speaker, LED, clock, timer))"
+  },
+  "b": null,
+  "batch": "batch-04.txt"
+ },
+ {
+  "n": 35,
+  "name": "multi-phase controller",
+  "a": {
+   "name": "multi-phase controller",
+   "aliases": [
+    "digital multi-phase controller"
+   ],
+   "judge": "heisenbug",
+   "evidence": "9  multi-phase controller (kernel (head nouns: card, chip, chipset, controller, coprocessor, processor, board, daughterboard, backplane, module, memory, RAM, ROM, DIMM, drive, disk, heatsink, sink, cooler, fan, pump, radiator, socket, slot, header, connector, jumper, cable, switch, capacitor, resistor, inductor, transistor, MOSFET, diode, regulator, oscillator, generator, battery, bridge, adapter, accelerator, sensor, speaker, LED, clock, timer))"
+  },
+  "b": null,
+  "batch": "batch-04.txt"
+ },
+ {
+  "n": 36,
+  "name": "pull-down resistor",
+  "a": {
+   "name": "pull-down resistor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "6  pull-down resistor (kernel (head nouns: card, chip, chipset, controller, coprocessor, processor, board, daughterboard, backplane, module, memory, RAM, ROM, DIMM, drive, disk, heatsink, sink, cooler, fan, pump, radiator, socket, slot, header, connector, jumper, cable, switch, capacitor, resistor, inductor, transistor, MOSFET, diode, regulator, oscillator, generator, battery, bridge, adapter, accelerator, sensor, speaker, LED, clock, timer))"
+  },
+  "b": null,
+  "batch": "batch-04.txt"
+ },
+ {
+  "n": 37,
+  "name": "shunt resistor",
+  "a": {
+   "name": "shunt resistor",
+   "aliases": [
+    "sense resistor"
+   ],
+   "judge": "heisenbug",
+   "evidence": "8  shunt resistor (kernel (head nouns: card, chip, chipset, controller, coprocessor, processor, board, daughterboard, backplane, module, memory, RAM, ROM, DIMM, drive, disk, heatsink, sink, cooler, fan, pump, radiator, socket, slot, header, connector, jumper, cable, switch, capacitor, resistor, inductor, transistor, MOSFET, diode, regulator, oscillator, generator, battery, bridge, adapter, accelerator, sensor, speaker, LED, clock, timer))"
+  },
+  "b": null,
+  "batch": "batch-04.txt"
+ },
+ {
+  "n": 38,
+  "name": "thermal diode",
+  "a": {
+   "name": "thermal diode",
+   "aliases": [
+    "remote diode"
+   ],
+   "judge": "heisenbug",
+   "evidence": "13  thermal diode (kernel (head nouns: card, chip, chipset, controller, coprocessor, processor, board, daughterboard, backplane, module, memory, RAM, ROM, DIMM, drive, disk, heatsink, sink, cooler, fan, pump, radiator, socket, slot, header, connector, jumper, cable, switch, capacitor, resistor, inductor, transistor, MOSFET, diode, regulator, oscillator, generator, battery, bridge, adapter, accelerator, sensor, speaker, LED, clock, timer))"
+  },
+  "b": null,
+  "batch": "batch-04.txt"
+ },
+ {
+  "n": 39,
+  "name": "diode",
+  "a": null,
+  "b": {
+   "name": "diode",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "13  thermal diode (kernel (head nouns: card, chip, chipset, controller, coprocessor, processor, board, daughterboard, backplane, module, memory, RAM, ROM, DIMM, drive, disk, heatsink, sink, cooler, fan, pump, radiator, socket, slot, header, connector, jumper, cable, switch, capacitor, resistor, inductor, transistor, MOSFET, diode, regulator, oscillator, generator, battery, bridge, adapter, accelerator, sensor, speaker, LED, clock, timer))"
+  },
+  "batch": "batch-04.txt"
+ },
+ {
+  "n": 40,
+  "name": "integrated circuit",
+  "a": {
+   "name": "integrated circuit",
+   "aliases": [
+    "chip",
+    "microchip"
+   ],
+   "judge": "npe",
+   "evidence": "4  but chip (kernel (head nouns: card, chip, chipset, controller, coprocessor, processor, board, daughterboard, backplane, module, memory, RAM, ROM, DIMM, drive, disk, heatsink, sink, cooler, fan, pump, radiator, socket, slot, header, connector, jumper, cable, switch, capacitor, resistor, inductor, transistor, MOSFET, diode, regulator, oscillator, generator, battery, bridge, adapter, accelerator, sensor, speaker, LED, clock, timer))"
+  },
+  "b": null,
+  "batch": "batch-05.txt"
+ }
+]

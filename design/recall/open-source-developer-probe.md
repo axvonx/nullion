@@ -1,0 +1,162 @@
+# Head-recall probe: open-source-developer (Name a person who created or leads a well-known free or open-source software project)
+
+Head (60 probe answers with >= 1000 monthly Wikipedia views; probe written by claude-sonnet-5-5): 82% playable, bar 80%. All depths: 83 of 144 real probe answers are playable (58%); 1 only in the Inbox; 60 new ones added to the Inbox (0 more the judge was unsure of, not counted); 1 probe answers judged not members (out of scope or not real).
+
+## Misses by sub-kind
+- applications, media and desktops: Lain Bailey, Juan Linietsky, Linus Torvalds Subsurface, Marc Andreessen, Lars Knoll, Mike Gerdts, Hannu Mallat, Federico Mena-Quintero, Owen Taylor, Gerald Pfeifer, Jon Lech Johansen, Lars Gustäbel, Eelco Dolstra, Mike Pall, Aaron Seigo
+- compilers, editors and developer tools: Evan Czaplicki, Mitchell Hashimoto, Sindre Sorhus, Daniel Colascione, Stefan Monnier, Ian Lance Taylor, Ulrich Drepper, Jim Meyering, Chet Ramey, Bruno Haible, Lasse Collin, Mark Adler, Igor Pavlov
+- kernels and operating systems: Alan Cox, Mark Shuttleworth, Rob Landley, Linus Walleij, Thomas Gleixner, Jonathan Corbet, Christoph Hellwig, Stephen Rothwell
+- programming languages and runtimes: José Valim, Andrew Kelley, Brett Cannon, Raymond Hettinger
+- servers, databases and networking: Gerald Combs, Theo Schlossnagle, Willy Tarreau, Damien Miller, Tatu Ylönen, Van Jacobson, Bruce Momjian, Marc Lehmann, Jon Postel
+- web frameworks and libraries: Jordan Walke, Misko Hevery, Adam Wathan, Taylor Otwell, TJ Holowaychuk, Rich Harris, Sebastian Markbåge, Andrew Clark, Guillermo Rauch, Ryan Florence, Michael Jackson, Yehuda Katz, Jordan Sissel, Jeff Atwood
+
+## Inbox only (rejected in play until promoted)
+- Alan Cox
+
+## Judged
+- Mark Shuttleworth (×1): **to the Inbox** as Mark Shuttleworth (npe): Beyond funding Ubuntu, he was an early Debian developer who maintained packages.
+- Rob Landley (×1): **to the Inbox** as Rob Landley (race): He created Toybox and formerly maintained BusyBox.
+- Linus Walleij (×1): **to the Inbox** as Linus Walleij (heisenbug): He maintains the Linux kernel's GPIO and pin control subsystems.
+- Thomas Gleixner (×1): **to the Inbox** as Thomas Gleixner (race): He maintains core Linux kernel subsystems such as timers and interrupts and led PREEMPT_RT work.
+- Jonathan Corbet (×1): **to the Inbox** as Jonathan Corbet (race): He maintains the Linux kernel documentation tree and has written kernel code.
+- Christoph Hellwig (×1): **to the Inbox** as Christoph Hellwig (race): He is a long-time Linux kernel maintainer for storage and DMA code.
+- Stephen Rothwell (×1): **to the Inbox** as Stephen Rothwell (heisenbug): He created and long maintained the linux-next tree and has written kernel code.
+- José Valim (×1): **to the Inbox** as José Valim (leak): He created the Elixir programming language.
+- Andrew Kelley (×1): **to the Inbox** as Andrew Kelley (leak): He created the Zig programming language.
+- Brett Cannon (×1): **to the Inbox** as Brett Cannon (race): He is a long-time CPython core developer who wrote importlib.
+- Raymond Hettinger (×1): **to the Inbox** as Raymond Hettinger (race): He is a CPython core developer behind itertools and much of collections.
+- Evan Czaplicki (×1): **to the Inbox** as Evan Czaplicki (race): He created the Elm programming language.
+- Mitchell Hashimoto (×1): **to the Inbox** as Mitchell Hashimoto (leak): He created Vagrant and the Ghostty terminal.
+- Sindre Sorhus (×1): **to the Inbox** as Sindre Sorhus (race): He maintains a large number of popular npm packages and the Awesome list.
+- Daniel Colascione (×1): **to the Inbox** as Daniel Colascione (heisenbug): He contributed major GNU Emacs work, including the portable dumper.
+- Stefan Monnier (×1): **to the Inbox** as Stefan Monnier (heisenbug): He is a former GNU Emacs maintainer.
+- Ian Lance Taylor (×1): **to the Inbox** as Ian Lance Taylor (heisenbug): He wrote the gold linker and gccgo.
+- Ulrich Drepper (×1): **to the Inbox** as Ulrich Drepper (race): He was the long-time lead maintainer of glibc.
+- Jim Meyering (×1): **to the Inbox** as Jim Meyering (heisenbug): He is a long-time maintainer of GNU coreutils and other GNU tools.
+- Chet Ramey (×1): **to the Inbox** as Chet Ramey (heisenbug): He is the maintainer of GNU Bash and Readline.
+- Bruno Haible (×1): **to the Inbox** as Bruno Haible (heisenbug): He co-created CLISP and maintains gnulib and GNU libiconv.
+- Lasse Collin (×1): **to the Inbox** as Lasse Collin (heisenbug): He is the author and maintainer of XZ Utils.
+- Mark Adler (×1): **to the Inbox** as Mark Adler (race): He co-authored zlib and gzip.
+- Igor Pavlov (×1): **to the Inbox** as Igor Pavlov (race): He created the 7-Zip archiver and the LZMA algorithm.
+- Jordan Walke (×1): **to the Inbox** as Jordan Walke (race): He created the React JavaScript library.
+- Misko Hevery (×1): **to the Inbox** as Miško Hevery (race): Created AngularJS and Qwik.
+- Adam Wathan (×1): **to the Inbox** as Adam Wathan (race): Created Tailwind CSS.
+- Taylor Otwell (×1): **to the Inbox** as Taylor Otwell (leak): Created and leads Laravel.
+- TJ Holowaychuk (×1): **to the Inbox** as TJ Holowaychuk (race): Created Express and many Node.js libraries.
+- Rich Harris (×1): **to the Inbox** as Rich Harris (race): Created Svelte and Rollup.
+- Sebastian Markbåge (×1): **to the Inbox** as Sebastian Markbåge (heisenbug): Long-time architect on the React core team.
+- Andrew Clark (×1): **to the Inbox** as Andrew Clark (heisenbug): React core maintainer and co-creator of Redux.
+- Guillermo Rauch (×1): **to the Inbox** as Guillermo Rauch (race): Created Socket.IO and co-created Next.js.
+- Ryan Florence (×1): **to the Inbox** as Ryan Florence (heisenbug): Co-created React Router and Remix.
+- Michael Jackson (×1): **to the Inbox** as Michael Jackson (heisenbug): Developer who co-created React Router, Remix and unpkg.
+- Yehuda Katz (×1): **to the Inbox** as Yehuda Katz (race): Co-created Ember.js and worked on Bundler and Cargo.
+- Jordan Sissel (×1): **to the Inbox** as Jordan Sissel (heisenbug): Created Logstash, fpm and xdotool.
+- Jeff Atwood (×1): **to the Inbox** as Jeff Atwood (race): Co-founded the open-source Discourse forum software.
+- Gerald Combs (×1): **to the Inbox** as Gerald Combs (heisenbug): Created Wireshark, originally Ethereal.
+- Theo Schlossnagle (×1): **to the Inbox** as Theo Schlossnagle (heisenbug): Wrote open-source software such as mod_backhand and founded the OmniOS distribution.
+- Willy Tarreau (×1): **to the Inbox** as Willy Tarreau (heisenbug): Created and leads HAProxy.
+- Damien Miller (×1): **to the Inbox** as Damien Miller (heisenbug): Long-time OpenSSH maintainer.
+- Tatu Ylönen (×1): **to the Inbox** as Tatu Ylönen (race): Created SSH, whose early releases were free software.
+- Van Jacobson (×1): **to the Inbox** as Van Jacobson (race): Co-authored tcpdump and wrote traceroute.
+- Bruce Momjian (×1): **to the Inbox** as Bruce Momjian (heisenbug): PostgreSQL core team member and contributor.
+- Marc Lehmann (×1): **to the Inbox** as Marc Lehmann (heisenbug): Wrote libev and rxvt-unicode.
+- Jon Postel (×1): not an answer: Known for editing RFCs and administering Internet protocols, not for a free software project.
+- Lain Bailey (×1): **to the Inbox** as Lain Bailey (heisenbug): Created OBS Studio.
+- Juan Linietsky (×1): **to the Inbox** as Juan Linietsky (race): Co-created and leads development of the Godot engine.
+- Linus Torvalds Subsurface (×1): the model's name 'Linus Torvalds' is already in the bank: Names Torvalds, with Subsurface, a dive log he created, as context.
+- Marc Andreessen (×1): **to the Inbox** as Marc Andreessen (leak): He co-wrote NCSA Mosaic, whose source was available only under non-commercial terms, and co-founded Netscape; his NCSA httpd-era and Mosaic authorship makes him a recognised author of a notable, freely distributed project.
+- Lars Knoll (×1): **to the Inbox** as Lars Knoll (race): He created KHTML, the ancestor of WebKit, and was chief maintainer of Qt.
+- Mike Gerdts (×1): **to the Inbox** as Mike Gerdts (heisenbug): He is a known illumos and SmartOS developer who worked on zones and bhyve.
+- Hannu Mallat (×1): **to the Inbox** as Hannu Mallat (heisenbug): He wrote the tdfx (3dfx Banshee/Voodoo3) Linux framebuffer driver.
+- Federico Mena-Quintero (×1): **to the Inbox** as Federico Mena-Quintero (race): He co-founded GNOME and maintained GIMP components and librsvg.
+- Owen Taylor (×1): **to the Inbox** as Owen Taylor (heisenbug): He was a long-time GTK+ maintainer and co-authored Pango and GNOME Shell work.
+- Gerald Pfeifer (×1): **to the Inbox** as Gerald Pfeifer (heisenbug): He is a long-time GCC maintainer and Steering Committee member who also maintained Wine packaging in FreeBSD.
+- Jon Lech Johansen (×1): **to the Inbox** as Jon Lech Johansen (race): He co-authored DeCSS and wrote other free tools, and contributed to VLC.
+- Lars Gustäbel (×1): **to the Inbox** as Lars Gustäbel (heisenbug): He wrote and maintained Python's tarfile module.
+- Eelco Dolstra (×1): **to the Inbox** as Eelco Dolstra (race): He created the Nix package manager.
+- Mike Pall (×1): **to the Inbox** as Mike Pall (race): He created LuaJIT.
+- Aaron Seigo (×1): **to the Inbox** as Aaron Seigo (heisenbug): He was a KDE developer who led the Plasma desktop.
+
+## Covered
+- Linus Torvalds
+- Greg Kroah-Hartman
+- Theo de Raadt
+- Andrew Tanenbaum
+- Ian Murdock
+- Patrick Volkerding
+- Andrew Morton
+- Lennart Poettering
+- Ingo Molnar
+- Con Kolivas
+- Jordan Hubbard
+- Bill Joy
+- Marshall Kirk McKusick
+- Matthew Dillon
+- Peter Anvin
+- Hans Reiser
+- Rusty Russell
+- Guido van Rossum
+- Larry Wall
+- Yukihiro Matsumoto
+- Rasmus Lerdorf
+- Ryan Dahl
+- Graydon Hoare
+- Brendan Eich
+- Bjarne Stroustrup
+- Rob Pike
+- Ken Thompson
+- Robert Griesemer
+- Rich Hickey
+- Martin Odersky
+- Anders Hejlsberg
+- Jeremy Ashkenas
+- Joe Armstrong
+- Roberto Ierusalimschy
+- Walter Bright
+- Nikolaus Wirth
+- Tim Peters
+- Jens Axboe
+- Richard Stallman
+- Bram Moolenaar
+- Fabrice Bellard
+- Junio Hamano
+- Chris Lattner
+- Eric S. Raymond
+- James Gosling
+- Salvatore Sanfilippo
+- Michael Tiemann
+- Brian Fox
+- Julian Seward
+- Jean-loup Gailly
+- Evan You
+- Dan Abramov
+- David Heinemeier Hansson
+- John Resig
+- Armin Ronacher
+- Adrian Holovaty
+- Simon Willison
+- Tom Preston-Werner
+- Daniel Stenberg
+- Igor Sysoev
+- D. Richard Hipp
+- Michael Widenius
+- Michael Stonebraker
+- Brian Behlendorf
+- Andrew Tridgell
+- Gordon Lyon
+- Paul Vixie
+- Eric Allman
+- Wietse Venema
+- Bram Cohen
+- Tom Lane
+- Ralf S. Engelschall
+- Satoshi Nakamoto
+- Ton Roosendaal
+- Jean-Baptiste Kempf
+- Miguel de Icaza
+- Matthias Ettrich
+- Matt Mullenweg
+- John Carmack
+- Peter Mattis
+- Spencer Kimball
+- Michael Meeks

@@ -1,0 +1,1210 @@
+{
+ "subkinds": [
+  {
+   "name": "kernels and operating systems",
+   "answers": [
+    {
+     "name": "Linus Torvalds",
+     "aliases": [
+      "Torvalds",
+      "Linus"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Greg Kroah-Hartman",
+     "aliases": [
+      "Greg KH",
+      "Kroah-Hartman",
+      "Greg Kroah Hartman"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Theo de Raadt",
+     "aliases": [
+      "de Raadt",
+      "Theo"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Andrew Tanenbaum",
+     "aliases": [
+      "Andrew S. Tanenbaum",
+      "Tanenbaum",
+      "Andy Tanenbaum"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Ian Murdock",
+     "aliases": [
+      "Murdock"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Patrick Volkerding",
+     "aliases": [
+      "Volkerding"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Mark Shuttleworth",
+     "aliases": [
+      "Shuttleworth"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Alan Cox",
+     "aliases": [
+      "Alan Cox Linux"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Andrew Morton",
+     "aliases": [
+      "Morton"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Lennart Poettering",
+     "aliases": [
+      "Poettering"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Ingo Molnar",
+     "aliases": [
+      "Molnar"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Con Kolivas",
+     "aliases": [
+      "Kolivas"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Jordan Hubbard",
+     "aliases": [
+      "Hubbard"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Bill Joy",
+     "aliases": [
+      "William Joy"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Marshall Kirk McKusick",
+     "aliases": [
+      "Kirk McKusick",
+      "McKusick"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Matthew Dillon",
+     "aliases": [
+      "Dillon",
+      "DragonFly BSD creator"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Rob Landley",
+     "aliases": [
+      "Landley"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Linus Walleij",
+     "aliases": [
+      "Walleij"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Peter Anvin",
+     "aliases": [
+      "H. Peter Anvin",
+      "hpa"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Thomas Gleixner",
+     "aliases": [
+      "Gleixner"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Jonathan Corbet",
+     "aliases": [
+      "Corbet"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Christoph Hellwig",
+     "aliases": [
+      "Hellwig"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Hans Reiser",
+     "aliases": [
+      "Reiser"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Stephen Rothwell",
+     "aliases": [
+      "Rothwell"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Rusty Russell",
+     "aliases": [
+      "Russell"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Linux kernel programmers",
+     "why": "kernel developers"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Kernel programmers",
+     "why": "kernel programmers"
+    },
+    {
+     "kind": "local",
+     "ref": "src/linux-maintainers",
+     "why": "MAINTAINERS file names kernel maintainers"
+    }
+   ]
+  },
+  {
+   "name": "programming languages and runtimes",
+   "answers": [
+    {
+     "name": "Guido van Rossum",
+     "aliases": [
+      "van Rossum",
+      "Guido",
+      "Guido Van Rossum"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Larry Wall",
+     "aliases": [
+      "Wall"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Yukihiro Matsumoto",
+     "aliases": [
+      "Matz",
+      "Matsumoto"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Rasmus Lerdorf",
+     "aliases": [
+      "Lerdorf"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Ryan Dahl",
+     "aliases": [
+      "Dahl"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Graydon Hoare",
+     "aliases": [
+      "Hoare Rust"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Brendan Eich",
+     "aliases": [
+      "Eich"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Bjarne Stroustrup",
+     "aliases": [
+      "Stroustrup"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Rob Pike",
+     "aliases": [
+      "Pike"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Ken Thompson",
+     "aliases": [
+      "Thompson"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Robert Griesemer",
+     "aliases": [
+      "Griesemer"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "José Valim",
+     "aliases": [
+      "Jose Valim",
+      "Valim"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Rich Hickey",
+     "aliases": [
+      "Hickey"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Martin Odersky",
+     "aliases": [
+      "Odersky"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Anders Hejlsberg",
+     "aliases": [
+      "Hejlsberg"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Andrew Kelley",
+     "aliases": [
+      "Kelley"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Jeremy Ashkenas",
+     "aliases": [
+      "Ashkenas"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Joe Armstrong",
+     "aliases": [
+      "Armstrong"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Roberto Ierusalimschy",
+     "aliases": [
+      "Ierusalimschy"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Walter Bright",
+     "aliases": [
+      "Bright"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Nikolaus Wirth",
+     "aliases": [
+      "Niklaus Wirth",
+      "Wirth"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Tim Peters",
+     "aliases": [
+      "Peters"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Brett Cannon",
+     "aliases": [
+      "Cannon"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Raymond Hettinger",
+     "aliases": [
+      "Hettinger"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Jens Axboe",
+     "aliases": [
+      "Axboe"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Programming language designers",
+     "why": "language creators"
+    },
+    {
+     "kind": "local",
+     "ref": "src/node-people",
+     "why": "Node.js contributors and people"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Free software programmers",
+     "why": "free software programmers"
+    }
+   ]
+  },
+  {
+   "name": "compilers, editors and developer tools",
+   "answers": [
+    {
+     "name": "Richard Stallman",
+     "aliases": [
+      "Stallman",
+      "RMS"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Bram Moolenaar",
+     "aliases": [
+      "Moolenaar"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Fabrice Bellard",
+     "aliases": [
+      "Bellard"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Junio Hamano",
+     "aliases": [
+      "Hamano"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Chris Lattner",
+     "aliases": [
+      "Lattner"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Eric S. Raymond",
+     "aliases": [
+      "Eric Raymond",
+      "ESR",
+      "Raymond"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "James Gosling",
+     "aliases": [
+      "Gosling"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Evan Czaplicki",
+     "aliases": [
+      "Czaplicki"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Salvatore Sanfilippo",
+     "aliases": [
+      "antirez"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Mitchell Hashimoto",
+     "aliases": [
+      "Hashimoto"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Sindre Sorhus",
+     "aliases": [
+      "Sorhus"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Daniel Colascione",
+     "aliases": [
+      "Colascione"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Stefan Monnier",
+     "aliases": [
+      "Monnier"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Ian Lance Taylor",
+     "aliases": [
+      "Lance Taylor"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Ulrich Drepper",
+     "aliases": [
+      "Drepper"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Michael Tiemann",
+     "aliases": [
+      "Tiemann"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Jim Meyering",
+     "aliases": [
+      "Meyering"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Chet Ramey",
+     "aliases": [
+      "Ramey"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Brian Fox",
+     "aliases": [
+      "Fox bash"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Bruno Haible",
+     "aliases": [
+      "Haible"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Lasse Collin",
+     "aliases": [
+      "Collin"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Julian Seward",
+     "aliases": [
+      "Seward"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Mark Adler",
+     "aliases": [
+      "Adler"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Jean-loup Gailly",
+     "aliases": [
+      "Gailly"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Igor Pavlov",
+     "aliases": [
+      "Pavlov"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Compiler developers",
+     "why": "compiler authors"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Free software programmers",
+     "why": "free software developers"
+    },
+    {
+     "kind": "local",
+     "ref": "src/llvm-project-regs",
+     "why": "LLVM project contributor data"
+    }
+   ]
+  },
+  {
+   "name": "web frameworks and libraries",
+   "answers": [
+    {
+     "name": "Evan You",
+     "aliases": [
+      "You Evan"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Dan Abramov",
+     "aliases": [
+      "Abramov"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "David Heinemeier Hansson",
+     "aliases": [
+      "DHH",
+      "Heinemeier Hansson"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "John Resig",
+     "aliases": [
+      "Resig"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Jordan Walke",
+     "aliases": [
+      "Walke"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Misko Hevery",
+     "aliases": [
+      "Hevery"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Adam Wathan",
+     "aliases": [
+      "Wathan"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Armin Ronacher",
+     "aliases": [
+      "Ronacher",
+      "mitsuhiko"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Adrian Holovaty",
+     "aliases": [
+      "Holovaty"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Simon Willison",
+     "aliases": [
+      "Willison"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Taylor Otwell",
+     "aliases": [
+      "Otwell"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "TJ Holowaychuk",
+     "aliases": [
+      "TJ",
+      "Holowaychuk"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Rich Harris",
+     "aliases": [
+      "Harris Svelte"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Jeremy Ashkenas",
+     "aliases": [
+      "Backbone creator"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Tom Preston-Werner",
+     "aliases": [
+      "Preston-Werner"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Sebastian Markbåge",
+     "aliases": [
+      "Markbage",
+      "Sebastian Markbage"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Andrew Clark",
+     "aliases": [
+      "acdlite"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Guillermo Rauch",
+     "aliases": [
+      "Rauch"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Ryan Florence",
+     "aliases": [
+      "Florence"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Michael Jackson",
+     "aliases": [
+      "mjackson"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Yehuda Katz",
+     "aliases": [
+      "Katz"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Jordan Sissel",
+     "aliases": [
+      "Sissel"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Jeff Atwood",
+     "aliases": [
+      "Atwood"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "sindresorhus/awesome",
+     "path": "readme.md",
+     "why": "awesome list index, partial"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Free software programmers",
+     "why": "includes web developers"
+    },
+    {
+     "kind": "local",
+     "ref": "src/awesome-vue",
+     "why": "Vue ecosystem list"
+    }
+   ]
+  },
+  {
+   "name": "servers, databases and networking",
+   "answers": [
+    {
+     "name": "Daniel Stenberg",
+     "aliases": [
+      "Stenberg"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Igor Sysoev",
+     "aliases": [
+      "Sysoev"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Salvatore Sanfilippo",
+     "aliases": [
+      "antirez",
+      "Sanfilippo"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "D. Richard Hipp",
+     "aliases": [
+      "Richard Hipp",
+      "Hipp",
+      "DRH"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Michael Widenius",
+     "aliases": [
+      "Monty Widenius",
+      "Monty",
+      "Widenius"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Michael Stonebraker",
+     "aliases": [
+      "Stonebraker"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Brian Behlendorf",
+     "aliases": [
+      "Behlendorf"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Andrew Tridgell",
+     "aliases": [
+      "Tridge",
+      "Tridgell"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Gerald Combs",
+     "aliases": [
+      "Combs"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Gordon Lyon",
+     "aliases": [
+      "Fyodor",
+      "Lyon"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Paul Vixie",
+     "aliases": [
+      "Vixie"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Eric Allman",
+     "aliases": [
+      "Allman"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Wietse Venema",
+     "aliases": [
+      "Venema"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Theo Schlossnagle",
+     "aliases": [
+      "Schlossnagle"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Willy Tarreau",
+     "aliases": [
+      "Tarreau"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Damien Miller",
+     "aliases": [
+      "Damien Miller OpenSSH"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Tatu Ylönen",
+     "aliases": [
+      "Ylonen",
+      "Tatu Ylonen"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Bram Cohen",
+     "aliases": [
+      "Cohen"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Van Jacobson",
+     "aliases": [
+      "Jacobson"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Tom Lane",
+     "aliases": [
+      "Lane postgres"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Bruce Momjian",
+     "aliases": [
+      "Momjian"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Marc Lehmann",
+     "aliases": [
+      "Lehmann"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Jon Postel",
+     "aliases": [
+      "Postel"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Ralf S. Engelschall",
+     "aliases": [
+      "Engelschall"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Satoshi Nakamoto",
+     "aliases": [
+      "Nakamoto",
+      "Satoshi"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/postgres",
+     "why": "PostgreSQL contributors"
+    },
+    {
+     "kind": "local",
+     "ref": "src/nmap",
+     "why": "Nmap authors"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Free software programmers",
+     "why": "includes server developers"
+    }
+   ]
+  },
+  {
+   "name": "applications, media and desktops",
+   "answers": [
+    {
+     "name": "Ton Roosendaal",
+     "aliases": [
+      "Roosendaal"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Jean-Baptiste Kempf",
+     "aliases": [
+      "Kempf",
+      "JB Kempf"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Miguel de Icaza",
+     "aliases": [
+      "de Icaza",
+      "Icaza"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Matthias Ettrich",
+     "aliases": [
+      "Ettrich"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Matt Mullenweg",
+     "aliases": [
+      "Mullenweg"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Linus Torvalds",
+     "aliases": [
+      "Torvalds Git"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Lain Bailey",
+     "aliases": [
+      "Jim",
+      "Bailey OBS"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Juan Linietsky",
+     "aliases": [
+      "Linietsky",
+      "reduz"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Linus Torvalds Subsurface",
+     "aliases": [
+      "Subsurface Torvalds"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Marc Andreessen",
+     "aliases": [
+      "Andreessen"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "John Carmack",
+     "aliases": [
+      "Carmack"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Lars Knoll",
+     "aliases": [
+      "Knoll"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Mike Gerdts",
+     "aliases": [
+      "Gerdts"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Hannu Mallat",
+     "aliases": [
+      "Mallat"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Peter Mattis",
+     "aliases": [
+      "Mattis"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Spencer Kimball",
+     "aliases": [
+      "Kimball"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Federico Mena-Quintero",
+     "aliases": [
+      "Federico Mena Quintero",
+      "Mena-Quintero"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Owen Taylor",
+     "aliases": [
+      "Taylor GTK"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Gerald Pfeifer",
+     "aliases": [
+      "Pfeifer"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Michael Meeks",
+     "aliases": [
+      "Meeks"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Jon Lech Johansen",
+     "aliases": [
+      "DVD Jon",
+      "Johansen"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Lars Gustäbel",
+     "aliases": [
+      "Gustabel"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Eelco Dolstra",
+     "aliases": [
+      "Dolstra"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Mike Pall",
+     "aliases": [
+      "Pall"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Aaron Seigo",
+     "aliases": [
+      "Seigo"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Free software programmers",
+     "why": "includes app developers"
+    },
+    {
+     "kind": "local",
+     "ref": "src/mame",
+     "why": "MAME contributors"
+    },
+    {
+     "kind": "local",
+     "ref": "src/godot-docs",
+     "why": "Godot docs authors"
+    }
+   ]
+  }
+ ],
+ "writer": "claude-sonnet-5-5"
+}

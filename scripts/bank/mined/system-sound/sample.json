@@ -1,0 +1,152 @@
+[
+ {
+  "name": "Frog",
+  "aliases": [
+   "Jump",
+   "frog.aiff"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Tink",
+  "aliases": [
+   "Boop",
+   "tink.aiff"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Monkey",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Droplet",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Windows Hardware Remove",
+  "aliases": [
+   "Hardware Remove",
+   "Device Disconnect"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Mac startup chime",
+  "aliases": [
+   "startup chime",
+   "Mac startup sound",
+   "mac chime",
+   "macintosh startup chime",
+   "boot chime",
+   "mac boot sound"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "Windows User Account Control",
+  "aliases": [
+   "UAC",
+   "User Account Control"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Windows Hardware Fail",
+  "aliases": [
+   "Hardware Fail",
+   "Device Failed to Connect"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Windows XP Startup",
+  "aliases": [
+   "Windows startup sound",
+   "Windows Logon Sound",
+   "Windows Startup",
+   "Windows Logon",
+   "xp startup",
+   "windows xp startup sound",
+   "windows xp boot sound",
+   "windows boot sound"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Indigo",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "recycle",
+  "aliases": [
+   "Windows Recycle",
+   "recycle.wav"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Quack",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Logjam",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "ringout",
+  "aliases": [
+   "ringout.wav"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Windows Battery Critical",
+  "aliases": [
+   "Critical Battery Alarm"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "chord",
+  "aliases": [
+   "chord.wav"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Windows Hardware Insert",
+  "aliases": [
+   "Hardware Insert",
+   "Device Connect"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Funk",
+  "aliases": [
+   "Funky",
+   "funk.aiff"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "The Microsoft Sound",
+  "aliases": [
+   "Microsoft Sound",
+   "windows 95 startup sound",
+   "windows 95 startup"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Default Beep",
+  "aliases": [],
+  "tier": "Memory leak"
+ }
+]

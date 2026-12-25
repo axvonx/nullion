@@ -1,0 +1,4727 @@
+{
+ "android-permission": [
+  {
+   "name": "ACCEPT_HANDOVER",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ACCEPT_HANDOVER (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "ACCESS_BACKGROUND_LOCATION",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "ACCESS_BACKGROUND_LOCATION (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "ACCESS_BLOBS_ACROSS_USERS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ACCESS_BLOBS_ACROSS_USERS (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "ACCESS_CHECKIN_PROPERTIES",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ACCESS_CHECKIN_PROPERTIES (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "ACCESS_COARSE_LOCATION",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "ACCESS_COARSE_LOCATION (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "ACCESS_FINE_LOCATION",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "ACCESS_FINE_LOCATION (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "ACCESS_HIDDEN_PROFILES",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ACCESS_HIDDEN_PROFILES (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "ACCESS_LOCATION_EXTRA_COMMANDS",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ACCESS_LOCATION_EXTRA_COMMANDS (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "ACCESS_MEDIA_LOCATION",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ACCESS_MEDIA_LOCATION (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "ACCESS_NETWORK_STATE",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "ACCESS_NETWORK_STATE (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "ACCESS_NOTIFICATION_POLICY",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ACCESS_NOTIFICATION_POLICY (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "ACCESS_WIFI_STATE",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "ACCESS_WIFI_STATE (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "ACCOUNT_MANAGER",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ACCOUNT_MANAGER (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "ACTIVITY_RECOGNITION",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ACTIVITY_RECOGNITION (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "ADD_VOICEMAIL",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ADD_VOICEMAIL (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "ANSWER_PHONE_CALLS",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ANSWER_PHONE_CALLS (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "APPLY_PICTURE_PROFILE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "APPLY_PICTURE_PROFILE (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "BATTERY_STATS",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "BATTERY_STATS (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "BIND_ACCESSIBILITY_SERVICE",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "BIND_ACCESSIBILITY_SERVICE (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "BIND_APPWIDGET",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "BIND_APPWIDGET (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "BIND_APP_FUNCTION_SERVICE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "BIND_APP_FUNCTION_SERVICE (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "BIND_AUTOFILL_SERVICE",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "BIND_AUTOFILL_SERVICE (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "BIND_CALL_REDIRECTION_SERVICE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "BIND_CALL_REDIRECTION_SERVICE (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "BIND_CARRIER_MESSAGING_CLIENT_SERVICE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "BIND_CARRIER_MESSAGING_CLIENT_SERVICE (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "BIND_CARRIER_MESSAGING_SERVICE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "BIND_CARRIER_MESSAGING_SERVICE (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "BIND_CARRIER_SERVICES",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "BIND_CARRIER_SERVICES (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "BIND_CHOOSER_TARGET_SERVICE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "BIND_CHOOSER_TARGET_SERVICE (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "BIND_COMPANION_DEVICE_SERVICE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "BIND_COMPANION_DEVICE_SERVICE (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "BIND_CONDITION_PROVIDER_SERVICE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "BIND_CONDITION_PROVIDER_SERVICE (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "BIND_CONTROLS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "BIND_CONTROLS (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "BIND_CREDENTIAL_PROVIDER_SERVICE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "BIND_CREDENTIAL_PROVIDER_SERVICE (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "BIND_DEVICE_ADMIN",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "BIND_DEVICE_ADMIN (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "BIND_DREAM_SERVICE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "BIND_DREAM_SERVICE (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "BIND_INCALL_SERVICE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "BIND_INCALL_SERVICE (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "BIND_INPUT_METHOD",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "BIND_INPUT_METHOD (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "BIND_MIDI_DEVICE_SERVICE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "BIND_MIDI_DEVICE_SERVICE (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "BIND_NFC_SERVICE",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "BIND_NFC_SERVICE (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "BIND_NOTIFICATION_LISTENER_SERVICE",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "BIND_NOTIFICATION_LISTENER_SERVICE (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "BIND_PRINT_SERVICE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "BIND_PRINT_SERVICE (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "BIND_QUICK_ACCESS_WALLET_SERVICE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "BIND_QUICK_ACCESS_WALLET_SERVICE (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "BIND_QUICK_SETTINGS_TILE",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "BIND_QUICK_SETTINGS_TILE (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "BIND_REMOTEVIEWS",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "BIND_REMOTEVIEWS (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "BIND_SCREENING_SERVICE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "BIND_SCREENING_SERVICE (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "BIND_TELECOM_CONNECTION_SERVICE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "BIND_TELECOM_CONNECTION_SERVICE (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "BIND_TEXT_SERVICE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "BIND_TEXT_SERVICE (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "BIND_TV_AD_SERVICE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "BIND_TV_AD_SERVICE (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "BIND_TV_INPUT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "BIND_TV_INPUT (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "BIND_TV_INTERACTIVE_APP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "BIND_TV_INTERACTIVE_APP (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "BIND_VISUAL_VOICEMAIL_SERVICE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "BIND_VISUAL_VOICEMAIL_SERVICE (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "BIND_VOICE_INTERACTION",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "BIND_VOICE_INTERACTION (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "BIND_VPN_SERVICE",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "BIND_VPN_SERVICE (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "BIND_VR_LISTENER_SERVICE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "BIND_VR_LISTENER_SERVICE (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "BIND_WALLPAPER",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "BIND_WALLPAPER (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "BLUETOOTH",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "BLUETOOTH (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "BLUETOOTH_ADMIN",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "BLUETOOTH_ADMIN (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "BLUETOOTH_ADVERTISE",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "BLUETOOTH_ADVERTISE (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "BLUETOOTH_CONNECT",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "BLUETOOTH_CONNECT (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "BLUETOOTH_PRIVILEGED",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "BLUETOOTH_PRIVILEGED (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "BLUETOOTH_SCAN",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "BLUETOOTH_SCAN (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "BODY_SENSORS",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "BODY_SENSORS (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "BODY_SENSORS_BACKGROUND",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "BODY_SENSORS_BACKGROUND (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "BROADCAST_PACKAGE_REMOVED",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "BROADCAST_PACKAGE_REMOVED (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "BROADCAST_SMS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "BROADCAST_SMS (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "BROADCAST_STICKY",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "BROADCAST_STICKY (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "BROADCAST_WAP_PUSH",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "BROADCAST_WAP_PUSH (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "CALL_COMPANION_APP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CALL_COMPANION_APP (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "CALL_PHONE",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "CALL_PHONE (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "CALL_PRIVILEGED",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CALL_PRIVILEGED (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "CAMERA",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "CAMERA (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "CAPTURE_AUDIO_OUTPUT",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "CAPTURE_AUDIO_OUTPUT (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "CHANGE_COMPONENT_ENABLED_STATE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CHANGE_COMPONENT_ENABLED_STATE (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "CHANGE_CONFIGURATION",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "CHANGE_CONFIGURATION (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "CHANGE_NETWORK_STATE",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "CHANGE_NETWORK_STATE (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "CHANGE_WIFI_MULTICAST_STATE",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "CHANGE_WIFI_MULTICAST_STATE (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "CHANGE_WIFI_STATE",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "CHANGE_WIFI_STATE (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "CLEAR_APP_CACHE",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "CLEAR_APP_CACHE (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "CONFIGURE_WIFI_DISPLAY",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CONFIGURE_WIFI_DISPLAY (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "CONTROL_LOCATION_UPDATES",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CONTROL_LOCATION_UPDATES (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "CREDENTIAL_MANAGER_QUERY_CANDIDATE_CREDENTIALS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CREDENTIAL_MANAGER_QUERY_CANDIDATE_CREDENTIALS (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "CREDENTIAL_MANAGER_SET_ALLOWED_PROVIDERS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CREDENTIAL_MANAGER_SET_ALLOWED_PROVIDERS (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "CREDENTIAL_MANAGER_SET_ORIGIN",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CREDENTIAL_MANAGER_SET_ORIGIN (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "DELETE_CACHE_FILES",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DELETE_CACHE_FILES (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "DELETE_PACKAGES",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "DELETE_PACKAGES (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "DELIVER_COMPANION_MESSAGES",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DELIVER_COMPANION_MESSAGES (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "DETECT_SCREEN_CAPTURE",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "DETECT_SCREEN_CAPTURE (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "DETECT_SCREEN_RECORDING",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DETECT_SCREEN_RECORDING (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "DIAGNOSTIC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DIAGNOSTIC (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "DISABLE_KEYGUARD",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "DISABLE_KEYGUARD (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "DUMP",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "DUMP (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "ENFORCE_UPDATE_OWNERSHIP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ENFORCE_UPDATE_OWNERSHIP (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "EXECUTE_APP_ACTION",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "EXECUTE_APP_ACTION (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "EXPAND_STATUS_BAR",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "EXPAND_STATUS_BAR (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "FACTORY_TEST",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "FACTORY_TEST (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "FOREGROUND_SERVICE",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "FOREGROUND_SERVICE (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "FOREGROUND_SERVICE_CAMERA",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "FOREGROUND_SERVICE_CAMERA (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "FOREGROUND_SERVICE_CONNECTED_DEVICE",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "FOREGROUND_SERVICE_CONNECTED_DEVICE (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "FOREGROUND_SERVICE_DATA_SYNC",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "FOREGROUND_SERVICE_DATA_SYNC (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "FOREGROUND_SERVICE_HEALTH",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "FOREGROUND_SERVICE_HEALTH (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "FOREGROUND_SERVICE_LOCATION",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "FOREGROUND_SERVICE_LOCATION (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "FOREGROUND_SERVICE_MEDIA_PLAYBACK",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "FOREGROUND_SERVICE_MEDIA_PLAYBACK (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "FOREGROUND_SERVICE_MEDIA_PROCESSING",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "FOREGROUND_SERVICE_MEDIA_PROCESSING (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "FOREGROUND_SERVICE_MEDIA_PROJECTION",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "FOREGROUND_SERVICE_MEDIA_PROJECTION (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "FOREGROUND_SERVICE_MICROPHONE",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "FOREGROUND_SERVICE_MICROPHONE (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "FOREGROUND_SERVICE_PHONE_CALL",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "FOREGROUND_SERVICE_PHONE_CALL (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "FOREGROUND_SERVICE_REMOTE_MESSAGING",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "FOREGROUND_SERVICE_REMOTE_MESSAGING (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "FOREGROUND_SERVICE_SPECIAL_USE",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "FOREGROUND_SERVICE_SPECIAL_USE (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "FOREGROUND_SERVICE_SYSTEM_EXEMPTED",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "FOREGROUND_SERVICE_SYSTEM_EXEMPTED (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "GET_ACCOUNTS",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "GET_ACCOUNTS (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "GET_ACCOUNTS_PRIVILEGED",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "GET_ACCOUNTS_PRIVILEGED (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "GET_PACKAGE_SIZE",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "GET_PACKAGE_SIZE (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "GET_TASKS",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "GET_TASKS (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "GLOBAL_SEARCH",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "GLOBAL_SEARCH (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "HIDE_OVERLAY_WINDOWS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "HIDE_OVERLAY_WINDOWS (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "HIGH_SAMPLING_RATE_SENSORS",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "HIGH_SAMPLING_RATE_SENSORS (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "INSTALL_LOCATION_PROVIDER",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "INSTALL_LOCATION_PROVIDER (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "INSTALL_PACKAGES",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "INSTALL_PACKAGES (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "INSTALL_SHORTCUT",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "INSTALL_SHORTCUT (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "INSTANT_APP_FOREGROUND_SERVICE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "INSTANT_APP_FOREGROUND_SERVICE (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "INTERACT_ACROSS_PROFILES",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "INTERACT_ACROSS_PROFILES (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "INTERNET",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "INTERNET (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "KILL_BACKGROUND_PROCESSES",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "KILL_BACKGROUND_PROCESSES (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "LAUNCH_CAPTURE_CONTENT_ACTIVITY_FOR_NOTE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "LAUNCH_CAPTURE_CONTENT_ACTIVITY_FOR_NOTE (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "LAUNCH_MULTI_PANE_SETTINGS_DEEP_LINK",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "LAUNCH_MULTI_PANE_SETTINGS_DEEP_LINK (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "LOADER_USAGE_STATS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "LOADER_USAGE_STATS (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "LOCATION_HARDWARE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "LOCATION_HARDWARE (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "MANAGE_DEVICE_LOCK_STATE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MANAGE_DEVICE_LOCK_STATE (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "MANAGE_DEVICE_POLICY_ACCESSIBILITY",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MANAGE_DEVICE_POLICY_ACCESSIBILITY (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "MANAGE_DEVICE_POLICY_ACCOUNT_MANAGEMENT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MANAGE_DEVICE_POLICY_ACCOUNT_MANAGEMENT (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "MANAGE_DEVICE_POLICY_ACROSS_USERS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MANAGE_DEVICE_POLICY_ACROSS_USERS (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "MANAGE_DEVICE_POLICY_ACROSS_USERS_FULL",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MANAGE_DEVICE_POLICY_ACROSS_USERS_FULL (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "MANAGE_DEVICE_POLICY_ACROSS_USERS_SECURITY_CRITICAL",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MANAGE_DEVICE_POLICY_ACROSS_USERS_SECURITY_CRITICAL (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "MANAGE_DEVICE_POLICY_AIRPLANE_MODE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MANAGE_DEVICE_POLICY_AIRPLANE_MODE (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "MANAGE_DEVICE_POLICY_APPS_CONTROL",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MANAGE_DEVICE_POLICY_APPS_CONTROL (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "MANAGE_DEVICE_POLICY_APP_FUNCTIONS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MANAGE_DEVICE_POLICY_APP_FUNCTIONS (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "MANAGE_DEVICE_POLICY_APP_RESTRICTIONS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MANAGE_DEVICE_POLICY_APP_RESTRICTIONS (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "MANAGE_DEVICE_POLICY_APP_USER_DATA",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MANAGE_DEVICE_POLICY_APP_USER_DATA (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "MANAGE_DEVICE_POLICY_ASSIST_CONTENT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MANAGE_DEVICE_POLICY_ASSIST_CONTENT (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "MANAGE_DEVICE_POLICY_AUDIO_OUTPUT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MANAGE_DEVICE_POLICY_AUDIO_OUTPUT (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "MANAGE_DEVICE_POLICY_AUTOFILL",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MANAGE_DEVICE_POLICY_AUTOFILL (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "MANAGE_DEVICE_POLICY_BACKUP_SERVICE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MANAGE_DEVICE_POLICY_BACKUP_SERVICE (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "MANAGE_DEVICE_POLICY_BLOCK_UNINSTALL",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MANAGE_DEVICE_POLICY_BLOCK_UNINSTALL (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "MANAGE_DEVICE_POLICY_BLUETOOTH",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MANAGE_DEVICE_POLICY_BLUETOOTH (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "MANAGE_DEVICE_POLICY_BUGREPORT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MANAGE_DEVICE_POLICY_BUGREPORT (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "MANAGE_DEVICE_POLICY_CALLS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MANAGE_DEVICE_POLICY_CALLS (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "MANAGE_DEVICE_POLICY_CAMERA",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MANAGE_DEVICE_POLICY_CAMERA (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "MANAGE_DEVICE_POLICY_CAMERA_TOGGLE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MANAGE_DEVICE_POLICY_CAMERA_TOGGLE (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "MANAGE_DEVICE_POLICY_CERTIFICATES",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MANAGE_DEVICE_POLICY_CERTIFICATES (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "MANAGE_DEVICE_POLICY_COMMON_CRITERIA_MODE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MANAGE_DEVICE_POLICY_COMMON_CRITERIA_MODE (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "MANAGE_DEVICE_POLICY_CONTENT_PROTECTION",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MANAGE_DEVICE_POLICY_CONTENT_PROTECTION (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "MANAGE_DEVICE_POLICY_DEBUGGING_FEATURES",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MANAGE_DEVICE_POLICY_DEBUGGING_FEATURES (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "MANAGE_DEVICE_POLICY_DEFAULT_SMS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MANAGE_DEVICE_POLICY_DEFAULT_SMS (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "MANAGE_DEVICE_POLICY_DEVICE_IDENTIFIERS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MANAGE_DEVICE_POLICY_DEVICE_IDENTIFIERS (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "MANAGE_DEVICE_POLICY_DISPLAY",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MANAGE_DEVICE_POLICY_DISPLAY (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "MANAGE_DEVICE_POLICY_FACTORY_RESET",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MANAGE_DEVICE_POLICY_FACTORY_RESET (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "MANAGE_DEVICE_POLICY_FUN",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MANAGE_DEVICE_POLICY_FUN (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "MANAGE_DEVICE_POLICY_INPUT_METHODS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MANAGE_DEVICE_POLICY_INPUT_METHODS (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "MANAGE_DEVICE_POLICY_INSTALL_UNKNOWN_SOURCES",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MANAGE_DEVICE_POLICY_INSTALL_UNKNOWN_SOURCES (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "MANAGE_DEVICE_POLICY_KEEP_UNINSTALLED_PACKAGES",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MANAGE_DEVICE_POLICY_KEEP_UNINSTALLED_PACKAGES (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "MANAGE_DEVICE_POLICY_KEYGUARD",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MANAGE_DEVICE_POLICY_KEYGUARD (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "MANAGE_DEVICE_POLICY_LOCALE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MANAGE_DEVICE_POLICY_LOCALE (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "MANAGE_DEVICE_POLICY_LOCATION",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MANAGE_DEVICE_POLICY_LOCATION (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "MANAGE_DEVICE_POLICY_LOCK",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MANAGE_DEVICE_POLICY_LOCK (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "MANAGE_DEVICE_POLICY_LOCK_CREDENTIALS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MANAGE_DEVICE_POLICY_LOCK_CREDENTIALS (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "MANAGE_DEVICE_POLICY_LOCK_TASK",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MANAGE_DEVICE_POLICY_LOCK_TASK (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "MANAGE_DEVICE_POLICY_MANAGED_SUBSCRIPTIONS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MANAGE_DEVICE_POLICY_MANAGED_SUBSCRIPTIONS (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "MANAGE_DEVICE_POLICY_METERED_DATA",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MANAGE_DEVICE_POLICY_METERED_DATA (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "MANAGE_DEVICE_POLICY_MICROPHONE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MANAGE_DEVICE_POLICY_MICROPHONE (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "MANAGE_DEVICE_POLICY_MICROPHONE_TOGGLE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MANAGE_DEVICE_POLICY_MICROPHONE_TOGGLE (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "MANAGE_DEVICE_POLICY_MOBILE_NETWORK",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MANAGE_DEVICE_POLICY_MOBILE_NETWORK (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "MANAGE_DEVICE_POLICY_MODIFY_USERS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MANAGE_DEVICE_POLICY_MODIFY_USERS (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "MANAGE_DEVICE_POLICY_MTE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MANAGE_DEVICE_POLICY_MTE (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "MANAGE_DEVICE_POLICY_NEARBY_COMMUNICATION",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MANAGE_DEVICE_POLICY_NEARBY_COMMUNICATION (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "MANAGE_DEVICE_POLICY_NETWORK_LOGGING",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MANAGE_DEVICE_POLICY_NETWORK_LOGGING (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "MANAGE_DEVICE_POLICY_ORGANIZATION_IDENTITY",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MANAGE_DEVICE_POLICY_ORGANIZATION_IDENTITY (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "MANAGE_DEVICE_POLICY_OVERRIDE_APN",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MANAGE_DEVICE_POLICY_OVERRIDE_APN (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "MANAGE_DEVICE_POLICY_PACKAGE_STATE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MANAGE_DEVICE_POLICY_PACKAGE_STATE (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "MANAGE_DEVICE_POLICY_PHYSICAL_MEDIA",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MANAGE_DEVICE_POLICY_PHYSICAL_MEDIA (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "MANAGE_DEVICE_POLICY_PRINTING",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MANAGE_DEVICE_POLICY_PRINTING (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "MANAGE_DEVICE_POLICY_PRIVATE_DNS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MANAGE_DEVICE_POLICY_PRIVATE_DNS (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "MANAGE_DEVICE_POLICY_PROFILES",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MANAGE_DEVICE_POLICY_PROFILES (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "MANAGE_DEVICE_POLICY_PROFILE_INTERACTION",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MANAGE_DEVICE_POLICY_PROFILE_INTERACTION (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "MANAGE_DEVICE_POLICY_PROXY",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MANAGE_DEVICE_POLICY_PROXY (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "MANAGE_DEVICE_POLICY_QUERY_SYSTEM_UPDATES",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MANAGE_DEVICE_POLICY_QUERY_SYSTEM_UPDATES (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "MANAGE_DEVICE_POLICY_RESET_PASSWORD",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MANAGE_DEVICE_POLICY_RESET_PASSWORD (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "MANAGE_DEVICE_POLICY_RESTRICT_PRIVATE_DNS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MANAGE_DEVICE_POLICY_RESTRICT_PRIVATE_DNS (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "MANAGE_DEVICE_POLICY_RUNTIME_PERMISSIONS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MANAGE_DEVICE_POLICY_RUNTIME_PERMISSIONS (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "MANAGE_DEVICE_POLICY_RUN_IN_BACKGROUND",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MANAGE_DEVICE_POLICY_RUN_IN_BACKGROUND (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "MANAGE_DEVICE_POLICY_SAFE_BOOT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MANAGE_DEVICE_POLICY_SAFE_BOOT (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "MANAGE_DEVICE_POLICY_SCREEN_CAPTURE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MANAGE_DEVICE_POLICY_SCREEN_CAPTURE (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "MANAGE_DEVICE_POLICY_SCREEN_CONTENT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MANAGE_DEVICE_POLICY_SCREEN_CONTENT (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "MANAGE_DEVICE_POLICY_SECURITY_LOGGING",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MANAGE_DEVICE_POLICY_SECURITY_LOGGING (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "MANAGE_DEVICE_POLICY_SETTINGS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MANAGE_DEVICE_POLICY_SETTINGS (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "MANAGE_DEVICE_POLICY_SMS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MANAGE_DEVICE_POLICY_SMS (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "MANAGE_DEVICE_POLICY_STATUS_BAR",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MANAGE_DEVICE_POLICY_STATUS_BAR (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "MANAGE_DEVICE_POLICY_SUPPORT_MESSAGE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MANAGE_DEVICE_POLICY_SUPPORT_MESSAGE (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "MANAGE_DEVICE_POLICY_SUSPEND_PERSONAL_APPS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MANAGE_DEVICE_POLICY_SUSPEND_PERSONAL_APPS (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "MANAGE_DEVICE_POLICY_SYSTEM_APPS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MANAGE_DEVICE_POLICY_SYSTEM_APPS (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "MANAGE_DEVICE_POLICY_SYSTEM_DIALOGS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MANAGE_DEVICE_POLICY_SYSTEM_DIALOGS (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "MANAGE_DEVICE_POLICY_SYSTEM_UPDATES",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MANAGE_DEVICE_POLICY_SYSTEM_UPDATES (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "MANAGE_DEVICE_POLICY_THREAD_NETWORK",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MANAGE_DEVICE_POLICY_THREAD_NETWORK (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "MANAGE_DEVICE_POLICY_TIME",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MANAGE_DEVICE_POLICY_TIME (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "MANAGE_DEVICE_POLICY_USB_DATA_SIGNALLING",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MANAGE_DEVICE_POLICY_USB_DATA_SIGNALLING (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "MANAGE_DEVICE_POLICY_USB_FILE_TRANSFER",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MANAGE_DEVICE_POLICY_USB_FILE_TRANSFER (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "MANAGE_DEVICE_POLICY_USERS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MANAGE_DEVICE_POLICY_USERS (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "MANAGE_DEVICE_POLICY_VPN",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MANAGE_DEVICE_POLICY_VPN (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "MANAGE_DEVICE_POLICY_WALLPAPER",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MANAGE_DEVICE_POLICY_WALLPAPER (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "MANAGE_DEVICE_POLICY_WIFI",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MANAGE_DEVICE_POLICY_WIFI (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "MANAGE_DEVICE_POLICY_WINDOWS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MANAGE_DEVICE_POLICY_WINDOWS (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "MANAGE_DEVICE_POLICY_WIPE_DATA",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MANAGE_DEVICE_POLICY_WIPE_DATA (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "MANAGE_DOCUMENTS",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "MANAGE_DOCUMENTS (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "MANAGE_EXTERNAL_STORAGE",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "MANAGE_EXTERNAL_STORAGE (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "MANAGE_MEDIA",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "MANAGE_MEDIA (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "MANAGE_ONGOING_CALLS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MANAGE_ONGOING_CALLS (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "MANAGE_OWN_CALLS",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "MANAGE_OWN_CALLS (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "MANAGE_WIFI_INTERFACES",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MANAGE_WIFI_INTERFACES (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "MANAGE_WIFI_NETWORK_SELECTION",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MANAGE_WIFI_NETWORK_SELECTION (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "MASTER_CLEAR",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MASTER_CLEAR (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "MEDIA_CONTENT_CONTROL",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "MEDIA_CONTENT_CONTROL (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "MEDIA_ROUTING_CONTROL",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MEDIA_ROUTING_CONTROL (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "MODIFY_AUDIO_SETTINGS",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "MODIFY_AUDIO_SETTINGS (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "MODIFY_PHONE_STATE",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "MODIFY_PHONE_STATE (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "MOUNT_FORMAT_FILESYSTEMS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MOUNT_FORMAT_FILESYSTEMS (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "MOUNT_UNMOUNT_FILESYSTEMS",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "MOUNT_UNMOUNT_FILESYSTEMS (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "NEARBY_WIFI_DEVICES",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "NEARBY_WIFI_DEVICES (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "NFC",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "BIND_NFC_SERVICE (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "NFC_PREFERRED_PAYMENT_INFO",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "NFC_PREFERRED_PAYMENT_INFO (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "NFC_TRANSACTION_EVENT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "NFC_TRANSACTION_EVENT (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "OVERRIDE_WIFI_CONFIG",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "OVERRIDE_WIFI_CONFIG (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "PACKAGE_USAGE_STATS",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "PACKAGE_USAGE_STATS (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "PERSISTENT_ACTIVITY",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PERSISTENT_ACTIVITY (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "POST_NOTIFICATIONS",
+   "aliases": [
+    "notifications"
+   ],
+   "judge": "npe",
+   "evidence": "POST_NOTIFICATIONS (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "PROCESS_OUTGOING_CALLS",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "PROCESS_OUTGOING_CALLS (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "PROVIDE_OWN_AUTOFILL_SUGGESTIONS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PROVIDE_OWN_AUTOFILL_SUGGESTIONS (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "PROVIDE_REMOTE_CREDENTIALS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PROVIDE_REMOTE_CREDENTIALS (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "QUERY_ADVANCED_PROTECTION_MODE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "QUERY_ADVANCED_PROTECTION_MODE (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "QUERY_ALL_PACKAGES",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "QUERY_ALL_PACKAGES (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "RANGING",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "RANGING (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "READ_ASSISTANT_APP_SEARCH_DATA",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "READ_ASSISTANT_APP_SEARCH_DATA (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "READ_BASIC_PHONE_STATE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "READ_BASIC_PHONE_STATE (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "READ_CALENDAR",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "READ_CALENDAR (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "READ_CALL_LOG",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "READ_CALL_LOG (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "READ_COLOR_ZONES",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "READ_COLOR_ZONES (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "READ_CONTACTS",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "READ_CONTACTS (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "READ_DROPBOX_DATA",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "READ_DROPBOX_DATA (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "READ_EXTERNAL_STORAGE",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "READ_EXTERNAL_STORAGE (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "READ_HOME_APP_SEARCH_DATA",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "READ_HOME_APP_SEARCH_DATA (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "READ_INPUT_STATE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "READ_INPUT_STATE (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "READ_LOGS",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "READ_LOGS (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "READ_MEDIA_AUDIO",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "READ_MEDIA_AUDIO (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "READ_MEDIA_IMAGES",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "READ_MEDIA_IMAGES (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "READ_MEDIA_VIDEO",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "READ_MEDIA_VIDEO (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "READ_MEDIA_VISUAL_USER_SELECTED",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "READ_MEDIA_VISUAL_USER_SELECTED (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "READ_NEARBY_STREAMING_POLICY",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "READ_NEARBY_STREAMING_POLICY (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "READ_PHONE_NUMBERS",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "READ_PHONE_NUMBERS (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "READ_PHONE_STATE",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "READ_PHONE_STATE (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "READ_PRECISE_PHONE_STATE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "READ_PRECISE_PHONE_STATE (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "READ_SMS",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "READ_SMS (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "READ_SYNC_SETTINGS",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "READ_SYNC_SETTINGS (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "READ_SYNC_STATS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "READ_SYNC_STATS (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "READ_SYSTEM_PREFERENCES",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "READ_SYSTEM_PREFERENCES (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "READ_VOICEMAIL",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "READ_VOICEMAIL (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "REBOOT",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "REBOOT (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "RECEIVE_BOOT_COMPLETED",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "RECEIVE_BOOT_COMPLETED (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "RECEIVE_MMS",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "RECEIVE_MMS (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "RECEIVE_SMS",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "RECEIVE_SMS (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "RECEIVE_WAP_PUSH",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "RECEIVE_WAP_PUSH (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "RECORD_AUDIO",
+   "aliases": [
+    "microphone"
+   ],
+   "judge": "off-by-one",
+   "evidence": "FOREGROUND_SERVICE_MICROPHONE (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "REORDER_TASKS",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "REORDER_TASKS (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "REQUEST_COMPANION_PROFILE_APP_STREAMING",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "REQUEST_COMPANION_PROFILE_APP_STREAMING (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "REQUEST_COMPANION_PROFILE_AUTOMOTIVE_PROJECTION",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "REQUEST_COMPANION_PROFILE_AUTOMOTIVE_PROJECTION (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "REQUEST_COMPANION_PROFILE_COMPUTER",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "REQUEST_COMPANION_PROFILE_COMPUTER (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "REQUEST_COMPANION_PROFILE_GLASSES",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "REQUEST_COMPANION_PROFILE_GLASSES (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "REQUEST_COMPANION_PROFILE_NEARBY_DEVICE_STREAMING",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "REQUEST_COMPANION_PROFILE_NEARBY_DEVICE_STREAMING (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "REQUEST_COMPANION_PROFILE_WATCH",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "REQUEST_COMPANION_PROFILE_WATCH (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "REQUEST_COMPANION_RUN_IN_BACKGROUND",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "REQUEST_COMPANION_RUN_IN_BACKGROUND (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "REQUEST_COMPANION_SELF_MANAGED",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "REQUEST_COMPANION_SELF_MANAGED (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "REQUEST_COMPANION_START_FOREGROUND_SERVICES_FROM_BACKGROUND",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "REQUEST_COMPANION_START_FOREGROUND_SERVICES_FROM_BACKGROUND (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "REQUEST_COMPANION_USE_DATA_IN_BACKGROUND",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "REQUEST_COMPANION_USE_DATA_IN_BACKGROUND (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "REQUEST_DELETE_PACKAGES",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "REQUEST_DELETE_PACKAGES (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "REQUEST_IGNORE_BATTERY_OPTIMIZATIONS",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "REQUEST_IGNORE_BATTERY_OPTIMIZATIONS (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "REQUEST_INSTALL_PACKAGES",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "REQUEST_INSTALL_PACKAGES (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "REQUEST_OBSERVE_COMPANION_DEVICE_PRESENCE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "REQUEST_OBSERVE_COMPANION_DEVICE_PRESENCE (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "REQUEST_OBSERVE_DEVICE_UUID_PRESENCE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "REQUEST_OBSERVE_DEVICE_UUID_PRESENCE (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "REQUEST_PASSWORD_COMPLEXITY",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "REQUEST_PASSWORD_COMPLEXITY (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "RESTART_PACKAGES",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "RESTART_PACKAGES (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "RUN_USER_INITIATED_JOBS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "RUN_USER_INITIATED_JOBS (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "SCHEDULE_EXACT_ALARM",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "SCHEDULE_EXACT_ALARM (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "SEND_RESPOND_VIA_MESSAGE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SEND_RESPOND_VIA_MESSAGE (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "SEND_SMS",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "SEND_SMS (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "SET_ALARM",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "SET_ALARM (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "SET_ALWAYS_FINISH",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SET_ALWAYS_FINISH (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "SET_ANIMATION_SCALE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SET_ANIMATION_SCALE (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "SET_BIOMETRIC_DIALOG_ADVANCED",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SET_BIOMETRIC_DIALOG_ADVANCED (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "SET_DEBUG_APP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SET_DEBUG_APP (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "SET_PREFERRED_APPLICATIONS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SET_PREFERRED_APPLICATIONS (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "SET_PROCESS_LIMIT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SET_PROCESS_LIMIT (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "SET_TIME",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "SET_TIME (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "SET_TIME_ZONE",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "SET_TIME_ZONE (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "SET_WALLPAPER",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "SET_WALLPAPER (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "SET_WALLPAPER_HINTS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SET_WALLPAPER_HINTS (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "SIGNAL_PERSISTENT_PROCESSES",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SIGNAL_PERSISTENT_PROCESSES (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "SMS_FINANCIAL_TRANSACTIONS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SMS_FINANCIAL_TRANSACTIONS (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "START_FOREGROUND_SERVICES_FROM_BACKGROUND",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "REQUEST_COMPANION_START_FOREGROUND_SERVICES_FROM_BACKGROUND (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "START_VIEW_APP_FEATURES",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "START_VIEW_APP_FEATURES (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "START_VIEW_PERMISSION_USAGE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "START_VIEW_PERMISSION_USAGE (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "STATUS_BAR",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "EXPAND_STATUS_BAR (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "SUBSCRIBE_TO_KEYGUARD_LOCKED_STATE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SUBSCRIBE_TO_KEYGUARD_LOCKED_STATE (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "SYSTEM_ALERT_WINDOW",
+   "aliases": [
+    "display over other apps",
+    "draw over other apps"
+   ],
+   "judge": "leak",
+   "evidence": "SYSTEM_ALERT_WINDOW (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "TRANSMIT_IR",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "TRANSMIT_IR (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "TURN_SCREEN_ON",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "TURN_SCREEN_ON (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "TV_IMPLICIT_ENTER_PIP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "TV_IMPLICIT_ENTER_PIP (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "UNINSTALL_SHORTCUT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "UNINSTALL_SHORTCUT (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "UPDATE_DEVICE_STATS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "UPDATE_DEVICE_STATS (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "UPDATE_PACKAGES_WITHOUT_USER_ACTION",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "UPDATE_PACKAGES_WITHOUT_USER_ACTION (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "USE_BIOMETRIC",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "USE_BIOMETRIC (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "USE_EXACT_ALARM",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "USE_EXACT_ALARM (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "USE_FINGERPRINT",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "USE_FINGERPRINT (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "USE_FULL_SCREEN_INTENT",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "USE_FULL_SCREEN_INTENT (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "USE_ICC_AUTH_WITH_DEVICE_IDENTIFIER",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "USE_ICC_AUTH_WITH_DEVICE_IDENTIFIER (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "USE_SIP",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "USE_SIP (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "UWB_RANGING",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "UWB_RANGING (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "VIBRATE",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "VIBRATE (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "WAKE_LOCK",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "WAKE_LOCK (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "WRITE_APN_SETTINGS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "WRITE_APN_SETTINGS (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "WRITE_CALENDAR",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "WRITE_CALENDAR (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "WRITE_CALL_LOG",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "WRITE_CALL_LOG (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "WRITE_CONTACTS",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "WRITE_CONTACTS (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "WRITE_EXTERNAL_STORAGE",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "WRITE_EXTERNAL_STORAGE (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "WRITE_GSERVICES",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "WRITE_GSERVICES (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "WRITE_SECURE_SETTINGS",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "WRITE_SECURE_SETTINGS (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "WRITE_SETTINGS",
+   "aliases": [
+    "modify system settings"
+   ],
+   "judge": "leak",
+   "evidence": "WRITE_SETTINGS (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "WRITE_SYNC_SETTINGS",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "WRITE_SYNC_SETTINGS (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "WRITE_SYSTEM_PREFERENCES",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "WRITE_SYSTEM_PREFERENCES (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "WRITE_VOICEMAIL",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "WRITE_VOICEMAIL (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "ACCESS_AMBIENT_CONTEXT_EVENT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ACCESS_AMBIENT_CONTEXT_EVENT (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "ACCESS_AMBIENT_LIGHT_STATS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ACCESS_AMBIENT_LIGHT_STATS (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "ACCESS_BROADCAST_RADIO",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ACCESS_BROADCAST_RADIO (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "ACCESS_BROADCAST_RESPONSE_STATS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ACCESS_BROADCAST_RESPONSE_STATS (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "ACCESS_CACHE_FILESYSTEM",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ACCESS_CACHE_FILESYSTEM (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "ACCESS_CONTEXTUAL_SEARCH",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ACCESS_CONTEXTUAL_SEARCH (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "ACCESS_CONTEXT_HUB",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ACCESS_CONTEXT_HUB (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "ACCESS_DRM_CERTIFICATES",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ACCESS_DRM_CERTIFICATES (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "ACCESS_FINE_POWER_MONITORS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ACCESS_FINE_POWER_MONITORS (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "ACCESS_FM_RADIO",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ACCESS_FM_RADIO (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "ACCESS_FPS_COUNTER",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ACCESS_FPS_COUNTER (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "ACCESS_HIDDEN_PROFILES_FULL",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ACCESS_HIDDEN_PROFILES_FULL (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "ACCESS_INSTANT_APPS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ACCESS_INSTANT_APPS (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "ACCESS_LAST_KNOWN_CELL_ID",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ACCESS_LAST_KNOWN_CELL_ID (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "ACCESS_LOCUS_ID_USAGE_STATS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ACCESS_LOCUS_ID_USAGE_STATS (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "ACCESS_MOCK_LOCATION",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ACCESS_MOCK_LOCATION (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "ACCESS_MTP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ACCESS_MTP (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "ACCESS_NETWORK_CONDITIONS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ACCESS_NETWORK_CONDITIONS (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "ACCESS_NOTIFICATIONS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ACCESS_NOTIFICATIONS (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "ACCESS_PDB_STATE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ACCESS_PDB_STATE (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "ACCESS_RCS_USER_CAPABILITY_EXCHANGE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ACCESS_RCS_USER_CAPABILITY_EXCHANGE (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "ACCESS_SHARED_LIBRARIES",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ACCESS_SHARED_LIBRARIES (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "ACCESS_SHORTCUTS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ACCESS_SHORTCUTS (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "ACCESS_SMARTSPACE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ACCESS_SMARTSPACE (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "ACCESS_SURFACE_FLINGER",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ACCESS_SURFACE_FLINGER (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "ACCESS_TEXT_CLASSIFIER_BY_TYPE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ACCESS_TEXT_CLASSIFIER_BY_TYPE (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "ACCESS_TUNED_INFO",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ACCESS_TUNED_INFO (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "ACCESS_TV_DESCRAMBLER",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ACCESS_TV_DESCRAMBLER (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "ACCESS_TV_SHARED_FILTER",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ACCESS_TV_SHARED_FILTER (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "ACCESS_TV_TUNER",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ACCESS_TV_TUNER (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "ACCESS_ULTRASOUND",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ACCESS_ULTRASOUND (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "ACCESS_VIBRATOR_STATE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ACCESS_VIBRATOR_STATE (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "ACTIVITY_EMBEDDING",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ACTIVITY_EMBEDDING (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "ADD_ALWAYS_UNLOCKED_DISPLAY",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ADD_ALWAYS_UNLOCKED_DISPLAY (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "ADD_MIRROR_DISPLAY",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ADD_MIRROR_DISPLAY (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "ADD_TRUSTED_DISPLAY",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ADD_TRUSTED_DISPLAY (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "ADJUST_RUNTIME_PERMISSIONS_POLICY",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ADJUST_RUNTIME_PERMISSIONS_POLICY (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "ALLOCATE_AGGRESSIVE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ALLOCATE_AGGRESSIVE (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "ALLOW_ANY_CODEC_FOR_PLAYBACK",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ALLOW_ANY_CODEC_FOR_PLAYBACK (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "ALLOW_PLACE_IN_MULTI_PANE_SETTINGS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ALLOW_PLACE_IN_MULTI_PANE_SETTINGS (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "ALLOW_SLIPPERY_TOUCHES",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ALLOW_SLIPPERY_TOUCHES (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "ALWAYS_UPDATE_WALLPAPER",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ALWAYS_UPDATE_WALLPAPER (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "AMBIENT_WALLPAPER",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "AMBIENT_WALLPAPER (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "APPROVE_INCIDENT_REPORTS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "APPROVE_INCIDENT_REPORTS (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "ASSOCIATE_COMPANION_DEVICES",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ASSOCIATE_COMPANION_DEVICES (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "BACKGROUND_CAMERA",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "BACKGROUND_CAMERA (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "BACKUP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MANAGE_DEVICE_POLICY_BACKUP_SERVICE (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "BACKUP_HEALTH_CONNECT_DATA_AND_SETTINGS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "BACKUP_HEALTH_CONNECT_DATA_AND_SETTINGS (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "BATTERY_PREDICTION",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "BATTERY_PREDICTION (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "BIND_AMBIENT_CONTEXT_DETECTION_SERVICE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "BIND_AMBIENT_CONTEXT_DETECTION_SERVICE (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "BIND_ATTENTION_SERVICE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "BIND_ATTENTION_SERVICE (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "BIND_AUGMENTED_AUTOFILL_SERVICE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "BIND_AUGMENTED_AUTOFILL_SERVICE (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "BIND_CALL_DIAGNOSTIC_SERVICE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "BIND_CALL_DIAGNOSTIC_SERVICE (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "BIND_CALL_STREAMING_SERVICE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "BIND_CALL_STREAMING_SERVICE (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "BIND_CELL_BROADCAST_SERVICE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "BIND_CELL_BROADCAST_SERVICE (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "BIND_CONNECTION_SERVICE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "BIND_CONNECTION_SERVICE (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "BIND_CONTENT_CAPTURE_SERVICE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "BIND_CONTENT_CAPTURE_SERVICE (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "BIND_CONTENT_SUGGESTIONS_SERVICE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "BIND_CONTENT_SUGGESTIONS_SERVICE (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "BIND_DEPENDENCY_INSTALLER",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "BIND_DEPENDENCY_INSTALLER (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "BIND_DIRECTORY_SEARCH",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "BIND_DIRECTORY_SEARCH (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "BIND_DISPLAY_HASHING_SERVICE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "BIND_DISPLAY_HASHING_SERVICE (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "BIND_DOMAIN_SELECTION_SERVICE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "BIND_DOMAIN_SELECTION_SERVICE (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "BIND_DOMAIN_VERIFICATION_AGENT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "BIND_DOMAIN_VERIFICATION_AGENT (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "BIND_EUICC_SERVICE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "BIND_EUICC_SERVICE (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "BIND_EXPLICIT_HEALTH_CHECK_SERVICE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "BIND_EXPLICIT_HEALTH_CHECK_SERVICE (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "BIND_EXTERNAL_STORAGE_SERVICE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "BIND_EXTERNAL_STORAGE_SERVICE (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "BIND_FIELD_CLASSIFICATION_SERVICE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "BIND_FIELD_CLASSIFICATION_SERVICE (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "BIND_GBA_SERVICE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "BIND_GBA_SERVICE (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "BIND_HOTWORD_DETECTION_SERVICE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "BIND_HOTWORD_DETECTION_SERVICE (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "BIND_IMS_SERVICE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "BIND_IMS_SERVICE (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "BIND_INTRUSION_DETECTION_EVENT_TRANSPORT_SERVICE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "BIND_INTRUSION_DETECTION_EVENT_TRANSPORT_SERVICE (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "BIND_KEYGUARD_APPWIDGET",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "BIND_KEYGUARD_APPWIDGET (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "BIND_MUSIC_RECOGNITION_SERVICE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "BIND_MUSIC_RECOGNITION_SERVICE (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "BIND_NETWORK_RECOMMENDATION_SERVICE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "BIND_NETWORK_RECOMMENDATION_SERVICE (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "BIND_NOTIFICATION_ASSISTANT_SERVICE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "BIND_NOTIFICATION_ASSISTANT_SERVICE (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "BIND_ON_DEVICE_INTELLIGENCE_SERVICE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "BIND_ON_DEVICE_INTELLIGENCE_SERVICE (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "BIND_ON_DEVICE_SANDBOXED_INFERENCE_SERVICE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "BIND_ON_DEVICE_SANDBOXED_INFERENCE_SERVICE (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "BIND_PHONE_ACCOUNT_SUGGESTION_SERVICE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "BIND_PHONE_ACCOUNT_SUGGESTION_SERVICE (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "BIND_POPULATION_DENSITY_PROVIDER_SERVICE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "BIND_POPULATION_DENSITY_PROVIDER_SERVICE (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "BIND_PRINT_RECOMMENDATION_SERVICE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "BIND_PRINT_RECOMMENDATION_SERVICE (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "BIND_REMOTE_LOCKSCREEN_VALIDATION_SERVICE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "BIND_REMOTE_LOCKSCREEN_VALIDATION_SERVICE (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "BIND_RESOLVER_RANKER_SERVICE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "BIND_RESOLVER_RANKER_SERVICE (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "BIND_RESUME_ON_REBOOT_SERVICE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "BIND_RESUME_ON_REBOOT_SERVICE (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "BIND_ROTATION_RESOLVER_SERVICE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "BIND_ROTATION_RESOLVER_SERVICE (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "BIND_RUNTIME_PERMISSION_PRESENTER_SERVICE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "BIND_RUNTIME_PERMISSION_PRESENTER_SERVICE (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "BIND_SATELLITE_SERVICE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "BIND_SATELLITE_SERVICE (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "BIND_SETTINGS_SUGGESTIONS_SERVICE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "BIND_SETTINGS_SUGGESTIONS_SERVICE (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "BIND_SOUND_TRIGGER_DETECTION_SERVICE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "BIND_SOUND_TRIGGER_DETECTION_SERVICE (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "BIND_TELEPHONY_DATA_SERVICE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "BIND_TELEPHONY_DATA_SERVICE (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "BIND_TELEPHONY_NETWORK_SERVICE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "BIND_TELEPHONY_NETWORK_SERVICE (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "BIND_TEXTCLASSIFIER_SERVICE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "BIND_TEXTCLASSIFIER_SERVICE (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "BIND_TIME_ZONE_PROVIDER_SERVICE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "BIND_TIME_ZONE_PROVIDER_SERVICE (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "BIND_TRACE_REPORT_SERVICE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "BIND_TRACE_REPORT_SERVICE (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "BIND_TRANSLATION_SERVICE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "BIND_TRANSLATION_SERVICE (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "BIND_TRUST_AGENT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "BIND_TRUST_AGENT (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "BIND_TV_REMOTE_SERVICE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "BIND_TV_REMOTE_SERVICE (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "BIND_VISUAL_QUERY_DETECTION_SERVICE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "BIND_VISUAL_QUERY_DETECTION_SERVICE (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "BIND_WALLPAPER_EFFECTS_GENERATION_SERVICE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "BIND_WALLPAPER_EFFECTS_GENERATION_SERVICE (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "BIND_WEARABLE_SENSING_SERVICE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "BIND_WEARABLE_SENSING_SERVICE (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "BLUETOOTH_MAP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "BLUETOOTH_MAP (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "BRICK",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "BRICK (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "BRIGHTNESS_SLIDER_USAGE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "BRIGHTNESS_SLIDER_USAGE (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "BROADCAST_CLOSE_SYSTEM_DIALOGS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "BROADCAST_CLOSE_SYSTEM_DIALOGS (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "BROADCAST_NETWORK_PRIVILEGED",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "BROADCAST_NETWORK_PRIVILEGED (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "BYPASS_CONCURRENT_RECORD_AUDIO_RESTRICTION",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "BYPASS_CONCURRENT_RECORD_AUDIO_RESTRICTION (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "BYPASS_ROLE_QUALIFICATION",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "BYPASS_ROLE_QUALIFICATION (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "CALL_AUDIO_INTERCEPTION",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CALL_AUDIO_INTERCEPTION (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "CAMERA_DISABLE_TRANSMIT_LED",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CAMERA_DISABLE_TRANSMIT_LED (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "CAMERA_HEADLESS_SYSTEM_USER",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CAMERA_HEADLESS_SYSTEM_USER (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "CAMERA_OPEN_CLOSE_LISTENER",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CAMERA_OPEN_CLOSE_LISTENER (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "CAMERA_PRIVACY_ALLOWLIST",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CAMERA_PRIVACY_ALLOWLIST (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "CAPTURE_AUDIO_HOTWORD",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CAPTURE_AUDIO_HOTWORD (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "CAPTURE_CONSENTLESS_BUGREPORT_DELEGATED_CONSENT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CAPTURE_CONSENTLESS_BUGREPORT_DELEGATED_CONSENT (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "CAPTURE_CONSENTLESS_BUGREPORT_ON_USERDEBUG_BUILD",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CAPTURE_CONSENTLESS_BUGREPORT_ON_USERDEBUG_BUILD (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "CAPTURE_MEDIA_OUTPUT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CAPTURE_MEDIA_OUTPUT (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "CAPTURE_TUNER_AUDIO_INPUT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CAPTURE_TUNER_AUDIO_INPUT (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "CAPTURE_TV_INPUT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CAPTURE_TV_INPUT (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "CAPTURE_VOICE_COMMUNICATION_OUTPUT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CAPTURE_VOICE_COMMUNICATION_OUTPUT (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "CHANGE_APP_IDLE_STATE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CHANGE_APP_IDLE_STATE (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "CHANGE_APP_LAUNCH_TIME_ESTIMATE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CHANGE_APP_LAUNCH_TIME_ESTIMATE (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "CHANGE_DEVICE_IDLE_TEMP_WHITELIST",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CHANGE_DEVICE_IDLE_TEMP_WHITELIST (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "CHECK_REMOTE_LOCKSCREEN",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CHECK_REMOTE_LOCKSCREEN (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "CLEAR_APP_USER_DATA",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CLEAR_APP_USER_DATA (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "COMPANION_APPROVE_WIFI_CONNECTIONS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "COMPANION_APPROVE_WIFI_CONNECTIONS (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "CONFIGURE_DISPLAY_BRIGHTNESS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CONFIGURE_DISPLAY_BRIGHTNESS (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "CONFIGURE_FACTORY_RESET_PROTECTION",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CONFIGURE_FACTORY_RESET_PROTECTION (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "CONFIGURE_INTERACT_ACROSS_PROFILES",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CONFIGURE_INTERACT_ACROSS_PROFILES (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "CONNECTIVITY_INTERNAL",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CONNECTIVITY_INTERNAL (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "CONNECTIVITY_USE_RESTRICTED_NETWORKS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CONNECTIVITY_USE_RESTRICTED_NETWORKS (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "CONTROL_DEVICE_LIGHTS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CONTROL_DEVICE_LIGHTS (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "CONTROL_DISPLAY_COLOR_TRANSFORMS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CONTROL_DISPLAY_COLOR_TRANSFORMS (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "CONTROL_DISPLAY_SATURATION",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CONTROL_DISPLAY_SATURATION (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "CONTROL_INCALL_EXPERIENCE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CONTROL_INCALL_EXPERIENCE (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "CONTROL_KEYGUARD_SECURE_NOTIFICATIONS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CONTROL_KEYGUARD_SECURE_NOTIFICATIONS (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "CONTROL_OEM_PAID_NETWORK_PREFERENCE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CONTROL_OEM_PAID_NETWORK_PREFERENCE (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "CONTROL_VPN",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CONTROL_VPN (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "COPY_ACCOUNTS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "COPY_ACCOUNTS (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "CREATE_USERS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CREATE_USERS (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "CREATE_VIRTUAL_DEVICE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CREATE_VIRTUAL_DEVICE (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "CRYPT_KEEPER",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CRYPT_KEEPER (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "DEVICE_POWER",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DEVICE_POWER (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "DISABLE_SYSTEM_SOUND_EFFECTS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DISABLE_SYSTEM_SOUND_EFFECTS (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "DISPATCH_PROVISIONING_MESSAGE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DISPATCH_PROVISIONING_MESSAGE (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "DOMAIN_VERIFICATION_AGENT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "BIND_DOMAIN_VERIFICATION_AGENT (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "DYNAMIC_INSTRUMENTATION",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DYNAMIC_INSTRUMENTATION (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "EMBED_ANY_APP_IN_UNTRUSTED_MODE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "EMBED_ANY_APP_IN_UNTRUSTED_MODE (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "EMERGENCY_INSTALL_PACKAGES",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "EMERGENCY_INSTALL_PACKAGES (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "ENTER_CAR_MODE_PRIORITIZED",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ENTER_CAR_MODE_PRIORITIZED (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "EXECUTE_APP_FUNCTIONS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "EXECUTE_APP_FUNCTIONS (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "EXECUTE_APP_FUNCTIONS_TRUSTED",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "EXECUTE_APP_FUNCTIONS_TRUSTED (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "EXEMPT_FROM_AUDIO_RECORD_RESTRICTIONS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "EXEMPT_FROM_AUDIO_RECORD_RESTRICTIONS (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "FORCE_BACK",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "FORCE_BACK (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "FORCE_STOP_PACKAGES",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "FORCE_STOP_PACKAGES (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "GET_APP_METADATA",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "GET_APP_METADATA (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "GET_APP_OPS_STATS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "GET_APP_OPS_STATS (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "GET_BACKGROUND_INSTALLED_PACKAGES",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "GET_BACKGROUND_INSTALLED_PACKAGES (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "GET_BINDING_UID_IMPORTANCE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "GET_BINDING_UID_IMPORTANCE (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "GET_HISTORICAL_APP_OPS_STATS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "GET_HISTORICAL_APP_OPS_STATS (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "GET_PROCESS_STATE_AND_OOM_SCORE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "GET_PROCESS_STATE_AND_OOM_SCORE (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "GET_RUNTIME_PERMISSIONS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "GET_RUNTIME_PERMISSIONS (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "GET_TOP_ACTIVITY_INFO",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "GET_TOP_ACTIVITY_INFO (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "GRANT_PROFILE_OWNER_DEVICE_IDS_ACCESS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "GRANT_PROFILE_OWNER_DEVICE_IDS_ACCESS (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "GRANT_RUNTIME_PERMISSIONS",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "GRANT_RUNTIME_PERMISSIONS (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "GRANT_RUNTIME_PERMISSIONS_TO_TELEPHONY_DEFAULTS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "GRANT_RUNTIME_PERMISSIONS_TO_TELEPHONY_DEFAULTS (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "HANDLE_CAR_MODE_CHANGES",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "HANDLE_CAR_MODE_CHANGES (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "HARDWARE_TEST",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "HARDWARE_TEST (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "HDMI_CEC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "HDMI_CEC (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "HIDE_NON_SYSTEM_OVERLAY_WINDOWS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "HIDE_NON_SYSTEM_OVERLAY_WINDOWS (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "INJECT_EVENTS",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "INJECT_EVENTS (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "INSTALL_DEPENDENCY_SHARED_LIBRARIES",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "INSTALL_DEPENDENCY_SHARED_LIBRARIES (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "INSTALL_DPC_PACKAGES",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "INSTALL_DPC_PACKAGES (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "INSTALL_DYNAMIC_SYSTEM",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "INSTALL_DYNAMIC_SYSTEM (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "INSTALL_EXISTING_PACKAGES",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "INSTALL_EXISTING_PACKAGES (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "INSTALL_GRANT_RUNTIME_PERMISSIONS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "INSTALL_GRANT_RUNTIME_PERMISSIONS (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "INSTALL_LOCATION_TIME_ZONE_PROVIDER_SERVICE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "INSTALL_LOCATION_TIME_ZONE_PROVIDER_SERVICE (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "INSTALL_PACKAGE_UPDATES",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "INSTALL_PACKAGE_UPDATES (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "INSTALL_SELF_UPDATES",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "INSTALL_SELF_UPDATES (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "INTENT_FILTER_VERIFICATION_AGENT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "INTENT_FILTER_VERIFICATION_AGENT (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "INTERACT_ACROSS_USERS",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "INTERACT_ACROSS_USERS (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "INTERACT_ACROSS_USERS_FULL",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "INTERACT_ACROSS_USERS_FULL (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "INTERNAL_SYSTEM_WINDOW",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "INTERNAL_SYSTEM_WINDOW (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "INVOKE_CARRIER_SETUP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "INVOKE_CARRIER_SETUP (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "KEYPHRASE_ENROLLMENT_APPLICATION",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "KEYPHRASE_ENROLLMENT_APPLICATION (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "KILL_ALL_BACKGROUND_PROCESSES",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "KILL_ALL_BACKGROUND_PROCESSES (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "KILL_UID",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "KILL_UID (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "LAUNCH_DEVICE_MANAGER_SETUP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "LAUNCH_DEVICE_MANAGER_SETUP (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "LAUNCH_PERMISSION_SETTINGS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "LAUNCH_PERMISSION_SETTINGS (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "LOCAL_MAC_ADDRESS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "LOCAL_MAC_ADDRESS (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "LOCATION_BYPASS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "LOCATION_BYPASS (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "LOCK_DEVICE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "LOCK_DEVICE (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "LOG_FOREGROUND_RESOURCE_USE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "LOG_FOREGROUND_RESOURCE_USE (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "LOOP_RADIO",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "LOOP_RADIO (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "MANAGE_ACCESSIBILITY",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MANAGE_ACCESSIBILITY (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "MANAGE_ACTIVITY_STACKS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MANAGE_ACTIVITY_STACKS (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "MANAGE_ACTIVITY_TASKS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MANAGE_ACTIVITY_TASKS (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "MANAGE_ADVANCED_PROTECTION_MODE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MANAGE_ADVANCED_PROTECTION_MODE (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "MANAGE_APP_HIBERNATION",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MANAGE_APP_HIBERNATION (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "MANAGE_APP_OPS_RESTRICTIONS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MANAGE_APP_OPS_RESTRICTIONS (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "MANAGE_APP_PREDICTIONS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MANAGE_APP_PREDICTIONS (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "MANAGE_APP_TOKENS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MANAGE_APP_TOKENS (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "MANAGE_AUTO_FILL",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MANAGE_AUTO_FILL (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "MANAGE_BLUETOOTH_WHEN_WIRELESS_CONSENT_REQUIRED",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MANAGE_BLUETOOTH_WHEN_WIRELESS_CONSENT_REQUIRED (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "MANAGE_CARRIER_OEM_UNLOCK_STATE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MANAGE_CARRIER_OEM_UNLOCK_STATE (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "MANAGE_CA_CERTIFICATES",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MANAGE_CA_CERTIFICATES (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "MANAGE_CLIPBOARD_ACCESS_NOTIFICATION",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MANAGE_CLIPBOARD_ACCESS_NOTIFICATION (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "MANAGE_CLOUDSEARCH",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MANAGE_CLOUDSEARCH (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "MANAGE_CONTENT_CAPTURE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MANAGE_CONTENT_CAPTURE (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "MANAGE_CONTENT_SUGGESTIONS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MANAGE_CONTENT_SUGGESTIONS (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "MANAGE_DEBUGGING",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MANAGE_DEBUGGING (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "MANAGE_DEFAULT_APPLICATIONS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MANAGE_DEFAULT_APPLICATIONS (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "MANAGE_DEVICE_ADMINS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MANAGE_DEVICE_ADMINS (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "MANAGE_DEVICE_POLICY_APP_EXEMPTIONS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MANAGE_DEVICE_POLICY_APP_EXEMPTIONS (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "MANAGE_DEVICE_POLICY_AUDIT_LOGGING",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MANAGE_DEVICE_POLICY_AUDIT_LOGGING (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "MANAGE_ENHANCED_CONFIRMATION_STATES",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MANAGE_ENHANCED_CONFIRMATION_STATES (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "MANAGE_ETHERNET_NETWORKS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MANAGE_ETHERNET_NETWORKS (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "MANAGE_FACTORY_RESET_PROTECTION",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MANAGE_FACTORY_RESET_PROTECTION (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "MANAGE_GAME_ACTIVITY",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MANAGE_GAME_ACTIVITY (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "MANAGE_GAME_MODE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MANAGE_GAME_MODE (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "MANAGE_GLOBAL_PICTURE_QUALITY_SERVICE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MANAGE_GLOBAL_PICTURE_QUALITY_SERVICE (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "MANAGE_GLOBAL_SOUND_QUALITY_SERVICE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MANAGE_GLOBAL_SOUND_QUALITY_SERVICE (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "MANAGE_HOTWORD_DETECTION",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MANAGE_HOTWORD_DETECTION (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "MANAGE_INTRUSION_DETECTION_STATE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MANAGE_INTRUSION_DETECTION_STATE (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "MANAGE_IPSEC_TUNNELS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MANAGE_IPSEC_TUNNELS (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "MANAGE_LOW_POWER_STANDBY",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MANAGE_LOW_POWER_STANDBY (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "MANAGE_MUSIC_RECOGNITION",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MANAGE_MUSIC_RECOGNITION (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "MANAGE_NOTIFICATION_LISTENERS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MANAGE_NOTIFICATION_LISTENERS (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "MANAGE_ONE_TIME_PERMISSION_SESSIONS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MANAGE_ONE_TIME_PERMISSION_SESSIONS (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "MANAGE_PROFILE_AND_DEVICE_OWNERS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MANAGE_PROFILE_AND_DEVICE_OWNERS (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "MANAGE_ROLE_HOLDERS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MANAGE_ROLE_HOLDERS (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "MANAGE_ROLLBACKS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MANAGE_ROLLBACKS (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "MANAGE_ROTATION_RESOLVER",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MANAGE_ROTATION_RESOLVER (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "MANAGE_SAFETY_CENTER",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MANAGE_SAFETY_CENTER (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "MANAGE_SEARCH_UI",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MANAGE_SEARCH_UI (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "MANAGE_SECURE_LOCK_DEVICE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MANAGE_SECURE_LOCK_DEVICE (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "MANAGE_SENSOR_PRIVACY",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MANAGE_SENSOR_PRIVACY (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "MANAGE_SMARTSPACE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MANAGE_SMARTSPACE (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "MANAGE_SOUND_TRIGGER",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MANAGE_SOUND_TRIGGER (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "MANAGE_SPEECH_RECOGNITION",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MANAGE_SPEECH_RECOGNITION (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "MANAGE_SUBSCRIPTION_PLANS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MANAGE_SUBSCRIPTION_PLANS (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "MANAGE_SUBSCRIPTION_USER_ASSOCIATION",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MANAGE_SUBSCRIPTION_USER_ASSOCIATION (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "MANAGE_TEST_NETWORKS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MANAGE_TEST_NETWORKS (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "MANAGE_TIME_AND_ZONE_DETECTION",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MANAGE_TIME_AND_ZONE_DETECTION (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "MANAGE_UI_TRANSLATION",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MANAGE_UI_TRANSLATION (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "MANAGE_USB",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MANAGE_USB (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "MANAGE_USERS",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "MANAGE_USERS (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "MANAGE_USER_OEM_UNLOCK_STATE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MANAGE_USER_OEM_UNLOCK_STATE (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "MANAGE_VOICE_KEYPHRASES",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MANAGE_VOICE_KEYPHRASES (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "MANAGE_WALLPAPER_EFFECTS_GENERATION",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MANAGE_WALLPAPER_EFFECTS_GENERATION (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "MANAGE_WEAK_ESCROW_TOKEN",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MANAGE_WEAK_ESCROW_TOKEN (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "MANAGE_WEARABLE_SENSING_SERVICE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MANAGE_WEARABLE_SENSING_SERVICE (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "MANAGE_WIFI_COUNTRY_CODE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MANAGE_WIFI_COUNTRY_CODE (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "MARK_DEVICE_ORGANIZATION_OWNED",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MARK_DEVICE_ORGANIZATION_OWNED (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "MEDIA_RESOURCE_OVERRIDE_PID",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MEDIA_RESOURCE_OVERRIDE_PID (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "MIGRATE_HEALTH_CONNECT_DATA",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MIGRATE_HEALTH_CONNECT_DATA (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "MODIFY_APPWIDGET_BIND_PERMISSIONS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MODIFY_APPWIDGET_BIND_PERMISSIONS (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "MODIFY_AUDIO_ROUTING",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MODIFY_AUDIO_ROUTING (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "MODIFY_AUDIO_SETTINGS_PRIVILEGED",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MODIFY_AUDIO_SETTINGS_PRIVILEGED (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "MODIFY_CELL_BROADCASTS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MODIFY_CELL_BROADCASTS (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "MODIFY_DAY_NIGHT_MODE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MODIFY_DAY_NIGHT_MODE (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "MODIFY_NETWORK_ACCOUNTING",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MODIFY_NETWORK_ACCOUNTING (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "MODIFY_PARENTAL_CONTROLS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MODIFY_PARENTAL_CONTROLS (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "MODIFY_QUIET_MODE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MODIFY_QUIET_MODE (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "MODIFY_SETTINGS_OVERRIDEABLE_BY_RESTORE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MODIFY_SETTINGS_OVERRIDEABLE_BY_RESTORE (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "MONITOR_DEVICE_CONFIG_ACCESS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MONITOR_DEVICE_CONFIG_ACCESS (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "MOVE_PACKAGE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MOVE_PACKAGE (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "NETWORK_AIRPLANE_MODE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "NETWORK_AIRPLANE_MODE (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "NETWORK_CARRIER_PROVISIONING",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "NETWORK_CARRIER_PROVISIONING (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "NETWORK_FACTORY",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "NETWORK_FACTORY (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "NETWORK_MANAGED_PROVISIONING",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "NETWORK_MANAGED_PROVISIONING (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "NETWORK_SCAN",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "NETWORK_SCAN (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "NETWORK_SETTINGS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "NETWORK_SETTINGS (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "NETWORK_SETUP_WIZARD",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "NETWORK_SETUP_WIZARD (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "NETWORK_SIGNAL_STRENGTH_WAKEUP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "NETWORK_SIGNAL_STRENGTH_WAKEUP (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "NETWORK_STACK",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "NETWORK_STACK (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "NETWORK_STATS_PROVIDER",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "NETWORK_STATS_PROVIDER (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "NFC_SET_CONTROLLER_ALWAYS_ON",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "NFC_SET_CONTROLLER_ALWAYS_ON (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "NOTIFICATION_DURING_SETUP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "NOTIFICATION_DURING_SETUP (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "NOTIFY_TV_INPUTS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "NOTIFY_TV_INPUTS (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "OBSERVE_APP_USAGE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "OBSERVE_APP_USAGE (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "OBSERVE_NETWORK_POLICY",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "OBSERVE_NETWORK_POLICY (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "OBSERVE_ROLE_HOLDERS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "OBSERVE_ROLE_HOLDERS (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "OBSERVE_SENSOR_PRIVACY",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "OBSERVE_SENSOR_PRIVACY (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "OPEN_ACCESSIBILITY_DETAILS_SETTINGS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "OPEN_ACCESSIBILITY_DETAILS_SETTINGS (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "OVERRIDE_COMPAT_CHANGE_CONFIG_ON_RELEASE_BUILD",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "OVERRIDE_COMPAT_CHANGE_CONFIG_ON_RELEASE_BUILD (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "OVERRIDE_SYSTEM_KEY_BEHAVIOR_IN_FOCUSED_WINDOW",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "OVERRIDE_SYSTEM_KEY_BEHAVIOR_IN_FOCUSED_WINDOW (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "PACKAGE_VERIFICATION_AGENT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PACKAGE_VERIFICATION_AGENT (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "PACKET_KEEPALIVE_OFFLOAD",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PACKET_KEEPALIVE_OFFLOAD (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "PEERS_MAC_ADDRESS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PEERS_MAC_ADDRESS (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "PERFORM_CDMA_PROVISIONING",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PERFORM_CDMA_PROVISIONING (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "PERFORM_IMS_SINGLE_REGISTRATION",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PERFORM_IMS_SINGLE_REGISTRATION (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "PERFORM_SIM_ACTIVATION",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PERFORM_SIM_ACTIVATION (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "PERMISSION_MAINLINE_NETWORK_STACK",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PERMISSION_MAINLINE_NETWORK_STACK (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "POWER_SAVER",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "POWER_SAVER (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "PREPARE_FACTORY_RESET",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PREPARE_FACTORY_RESET (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "PROVIDE_DEFAULT_ENABLED_CREDENTIAL_SERVICE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PROVIDE_DEFAULT_ENABLED_CREDENTIAL_SERVICE (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "PROVIDE_RESOLVER_RANKER_SERVICE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PROVIDE_RESOLVER_RANKER_SERVICE (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "PROVIDE_TRUST_AGENT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PROVIDE_TRUST_AGENT (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "PROVISION_DEMO_DEVICE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PROVISION_DEMO_DEVICE (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "QUARANTINE_APPS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "QUARANTINE_APPS (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "QUERY_ADMIN_POLICY",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "QUERY_ADMIN_POLICY (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "QUERY_CLONED_APPS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "QUERY_CLONED_APPS (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "QUERY_DEVICE_STOLEN_STATE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "QUERY_DEVICE_STOLEN_STATE (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "QUERY_TIME_ZONE_RULES",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "QUERY_TIME_ZONE_RULES (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "QUERY_USERS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "QUERY_USERS (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "RADIO_SCAN_WITHOUT_LOCATION",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "RADIO_SCAN_WITHOUT_LOCATION (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "READ_ACTIVE_EMERGENCY_SESSION",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "READ_ACTIVE_EMERGENCY_SESSION (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "READ_APP_SPECIFIC_LOCALES",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "READ_APP_SPECIFIC_LOCALES (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "READ_BLOCKED_NUMBERS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "READ_BLOCKED_NUMBERS (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "READ_CARRIER_APP_INFO",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "READ_CARRIER_APP_INFO (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "READ_CELL_BROADCASTS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "READ_CELL_BROADCASTS (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "READ_CLIPBOARD_IN_BACKGROUND",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "READ_CLIPBOARD_IN_BACKGROUND (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "READ_CONTENT_RATING_SYSTEMS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "READ_CONTENT_RATING_SYSTEMS (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "READ_DEVICE_CONFIG",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "READ_DEVICE_CONFIG (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "READ_DREAM_STATE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "READ_DREAM_STATE (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "READ_GLOBAL_APP_SEARCH_DATA",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "READ_GLOBAL_APP_SEARCH_DATA (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "READ_INSTALLED_SESSION_PATHS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "READ_INSTALLED_SESSION_PATHS (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "READ_INSTALL_SESSIONS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "READ_INSTALL_SESSIONS (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "READ_INTRUSION_DETECTION_STATE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "READ_INTRUSION_DETECTION_STATE (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "READ_NETWORK_USAGE_HISTORY",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "READ_NETWORK_USAGE_HISTORY (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "READ_OEM_UNLOCK_STATE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "READ_OEM_UNLOCK_STATE (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "READ_PEOPLE_DATA",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "READ_PEOPLE_DATA (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "READ_PRINT_SERVICES",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "READ_PRINT_SERVICES (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "READ_PRINT_SERVICE_RECOMMENDATIONS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "READ_PRINT_SERVICE_RECOMMENDATIONS (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "READ_PRIVILEGED_PHONE_STATE",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "READ_PRIVILEGED_PHONE_STATE (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "READ_PROJECTION_STATE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "READ_PROJECTION_STATE (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "READ_RESTRICTED_STATS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "READ_RESTRICTED_STATS (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "READ_RUNTIME_PROFILES",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "READ_RUNTIME_PROFILES (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "READ_SAFETY_CENTER_STATUS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "READ_SAFETY_CENTER_STATUS (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "READ_SEARCH_INDEXABLES",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "READ_SEARCH_INDEXABLES (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "READ_SUBSCRIPTION_PLANS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "READ_SUBSCRIPTION_PLANS (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "READ_SYSTEM_GRAMMATICAL_GENDER",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "READ_SYSTEM_GRAMMATICAL_GENDER (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "READ_SYSTEM_UPDATE_INFO",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "READ_SYSTEM_UPDATE_INFO (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "READ_WALLPAPER_INTERNAL",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "READ_WALLPAPER_INTERNAL (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "READ_WIFI_CREDENTIAL",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "READ_WIFI_CREDENTIAL (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "READ_WRITE_SYNC_DISABLED_MODE_CONFIG",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "READ_WRITE_SYNC_DISABLED_MODE_CONFIG (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "REAL_GET_TASKS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "REAL_GET_TASKS (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "RECEIVE_BLUETOOTH_MAP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "RECEIVE_BLUETOOTH_MAP (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "RECEIVE_DATA_ACTIVITY_CHANGE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "RECEIVE_DATA_ACTIVITY_CHANGE (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "RECEIVE_DEVICE_CUSTOMIZATION_READY",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "RECEIVE_DEVICE_CUSTOMIZATION_READY (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "RECEIVE_EMERGENCY_BROADCAST",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "RECEIVE_EMERGENCY_BROADCAST (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "RECEIVE_SANDBOX_TRIGGER_AUDIO",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "RECEIVE_SANDBOX_TRIGGER_AUDIO (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "RECEIVE_SENSITIVE_NOTIFICATIONS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "RECEIVE_SENSITIVE_NOTIFICATIONS (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "RECEIVE_WIFI_CREDENTIAL_CHANGE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "RECEIVE_WIFI_CREDENTIAL_CHANGE (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "RECORD_BACKGROUND_AUDIO",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "RECORD_BACKGROUND_AUDIO (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "RECOVERY",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "RECOVERY (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "RECOVER_KEYSTORE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "RECOVER_KEYSTORE (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "REGISTER_CALL_PROVIDER",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "REGISTER_CALL_PROVIDER (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "REGISTER_CONNECTION_MANAGER",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "REGISTER_CONNECTION_MANAGER (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "REGISTER_NSD_OFFLOAD_ENGINE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "REGISTER_NSD_OFFLOAD_ENGINE (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "REGISTER_SIM_SUBSCRIPTION",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "REGISTER_SIM_SUBSCRIPTION (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "REGISTER_STATS_PULL_ATOM",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "REGISTER_STATS_PULL_ATOM (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "REMOTE_DISPLAY_PROVIDER",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "REMOTE_DISPLAY_PROVIDER (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "REMOVE_ACCOUNTS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "REMOVE_ACCOUNTS (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "REMOVE_DRM_CERTIFICATES",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "REMOVE_DRM_CERTIFICATES (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "REMOVE_TASKS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "REMOVE_TASKS (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "RENOUNCE_PERMISSIONS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "RENOUNCE_PERMISSIONS (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "REPORT_USAGE_STATS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "REPORT_USAGE_STATS (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "REQUEST_NETWORK_SCORES",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "REQUEST_NETWORK_SCORES (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "REQUEST_NOTIFICATION_ASSISTANT_SERVICE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "REQUEST_NOTIFICATION_ASSISTANT_SERVICE (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "RESET_PASSWORD",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MANAGE_DEVICE_POLICY_RESET_PASSWORD (src/android-frameworks-base/core/api/current.txt (registry lines))"
+  },
+  {
+   "name": "RESTART_WIFI_SUBSYSTEM",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "RESTART_WIFI_SUBSYSTEM (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "RESTORE_HEALTH_CONNECT_DATA_AND_SETTINGS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "RESTORE_HEALTH_CONNECT_DATA_AND_SETTINGS (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "RESTORE_RUNTIME_PERMISSIONS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "RESTORE_RUNTIME_PERMISSIONS (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "RESTRICTED_VR_ACCESS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "RESTRICTED_VR_ACCESS (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "RETRIEVE_WINDOW_CONTENT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "RETRIEVE_WINDOW_CONTENT (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "REVIEW_ACCESSIBILITY_SERVICES",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "REVIEW_ACCESSIBILITY_SERVICES (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "REVOKE_RUNTIME_PERMISSIONS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "REVOKE_RUNTIME_PERMISSIONS (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "ROTATE_SURFACE_FLINGER",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ROTATE_SURFACE_FLINGER (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "SATELLITE_COMMUNICATION",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SATELLITE_COMMUNICATION (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "SCHEDULE_PRIORITIZED_ALARM",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SCHEDULE_PRIORITIZED_ALARM (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "SCORE_NETWORKS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SCORE_NETWORKS (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "SECURE_ELEMENT_PRIVILEGED_OPERATION",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SECURE_ELEMENT_PRIVILEGED_OPERATION (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "SEND_CATEGORY_CAR_NOTIFICATIONS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SEND_CATEGORY_CAR_NOTIFICATIONS (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "SEND_DEVICE_CUSTOMIZATION_READY",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SEND_DEVICE_CUSTOMIZATION_READY (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "SEND_SAFETY_CENTER_UPDATE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SEND_SAFETY_CENTER_UPDATE (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "SEND_SHOW_SUSPENDED_APP_DETAILS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SEND_SHOW_SUSPENDED_APP_DETAILS (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "SEND_SMS_NO_CONFIRMATION",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SEND_SMS_NO_CONFIRMATION (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "SERIAL_PORT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SERIAL_PORT (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "SETUP_FSVERITY",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SETUP_FSVERITY (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "SET_ACTIVITY_WATCHER",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SET_ACTIVITY_WATCHER (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "SET_CLIP_SOURCE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SET_CLIP_SOURCE (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "SET_DEFAULT_ACCOUNT_FOR_CONTACTS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SET_DEFAULT_ACCOUNT_FOR_CONTACTS (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "SET_HARMFUL_APP_WARNINGS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SET_HARMFUL_APP_WARNINGS (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "SET_LOW_POWER_STANDBY_PORTS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SET_LOW_POWER_STANDBY_PORTS (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "SET_MEDIA_KEY_LISTENER",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SET_MEDIA_KEY_LISTENER (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "SET_ORIENTATION",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SET_ORIENTATION (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "SET_POINTER_SPEED",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SET_POINTER_SPEED (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "SET_SCREEN_COMPATIBILITY",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SET_SCREEN_COMPATIBILITY (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "SET_SYSTEM_AUDIO_CAPTION",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SET_SYSTEM_AUDIO_CAPTION (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "SET_UNRESTRICTED_KEEP_CLEAR_AREAS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SET_UNRESTRICTED_KEEP_CLEAR_AREAS (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "SET_VOLUME_KEY_LONG_PRESS_LISTENER",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SET_VOLUME_KEY_LONG_PRESS_LISTENER (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "SET_WALLPAPER_COMPONENT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SET_WALLPAPER_COMPONENT (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "SET_WALLPAPER_DIM_AMOUNT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SET_WALLPAPER_DIM_AMOUNT (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "SHOW_CUSTOMIZED_RESOLVER",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SHOW_CUSTOMIZED_RESOLVER (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "SHOW_KEYGUARD_MESSAGE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SHOW_KEYGUARD_MESSAGE (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "SHUTDOWN",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "SHUTDOWN (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "SIGNAL_REBOOT_READINESS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SIGNAL_REBOOT_READINESS (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "SINGLE_USER_TIS_ACCESS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SINGLE_USER_TIS_ACCESS (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "SOUND_TRIGGER_RUN_IN_BATTERY_SAVER",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SOUND_TRIGGER_RUN_IN_BATTERY_SAVER (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "STAGE_HEALTH_CONNECT_REMOTE_DATA",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "STAGE_HEALTH_CONNECT_REMOTE_DATA (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "START_ACTIVITIES_FROM_BACKGROUND",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "START_ACTIVITIES_FROM_BACKGROUND (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "START_CROSS_PROFILE_ACTIVITIES",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "START_CROSS_PROFILE_ACTIVITIES (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "START_REVIEW_PERMISSION_DECISIONS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "START_REVIEW_PERMISSION_DECISIONS (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "START_TASKS_FROM_RECENTS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "START_TASKS_FROM_RECENTS (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "START_VIBRATION_SESSIONS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "START_VIBRATION_SESSIONS (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "STATUS_BAR_SERVICE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "STATUS_BAR_SERVICE (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "STOP_APP_SWITCHES",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "STOP_APP_SWITCHES (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "SUBSTITUTE_NOTIFICATION_APP_NAME",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SUBSTITUTE_NOTIFICATION_APP_NAME (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "SUBSTITUTE_SHARE_TARGET_APP_NAME_AND_ICON",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SUBSTITUTE_SHARE_TARGET_APP_NAME_AND_ICON (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "SUGGEST_EXTERNAL_TIME",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SUGGEST_EXTERNAL_TIME (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "SUSPEND_APPS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SUSPEND_APPS (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "SYSTEM_APPLICATION_OVERLAY",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SYSTEM_APPLICATION_OVERLAY (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "SYSTEM_CAMERA",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SYSTEM_CAMERA (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "TETHER_PRIVILEGED",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "TETHER_PRIVILEGED (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "THREAD_NETWORK_PRIVILEGED",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "THREAD_NETWORK_PRIVILEGED (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "TIS_EXTENSION_INTERFACE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "TIS_EXTENSION_INTERFACE (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "TOGGLE_AUTOMOTIVE_PROJECTION",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "TOGGLE_AUTOMOTIVE_PROJECTION (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "TRIGGER_LOST_MODE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "TRIGGER_LOST_MODE (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "TV_INPUT_HARDWARE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "TV_INPUT_HARDWARE (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "TV_VIRTUAL_REMOTE_CONTROLLER",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "TV_VIRTUAL_REMOTE_CONTROLLER (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "UNLIMITED_SHORTCUTS_API_CALLS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "UNLIMITED_SHORTCUTS_API_CALLS (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "UPDATE_APP_OPS_STATS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "UPDATE_APP_OPS_STATS (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "UPDATE_DEVICE_MANAGEMENT_RESOURCES",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "UPDATE_DEVICE_MANAGEMENT_RESOURCES (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "UPDATE_DOMAIN_VERIFICATION_USER_SELECTION",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "UPDATE_DOMAIN_VERIFICATION_USER_SELECTION (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "UPDATE_FONTS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "UPDATE_FONTS (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "UPDATE_LOCK",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "UPDATE_LOCK (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "UPDATE_TIME_ZONE_RULES",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "UPDATE_TIME_ZONE_RULES (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "UPGRADE_RUNTIME_PERMISSIONS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "UPGRADE_RUNTIME_PERMISSIONS (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "USER_ACTIVITY",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "USER_ACTIVITY (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "USE_COLORIZED_NOTIFICATIONS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "USE_COLORIZED_NOTIFICATIONS (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "USE_ON_DEVICE_INTELLIGENCE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "USE_ON_DEVICE_INTELLIGENCE (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "USE_RESERVED_DISK",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "USE_RESERVED_DISK (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "UWB_PRIVILEGED",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "UWB_PRIVILEGED (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "VIBRATE_VENDOR_EFFECTS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "VIBRATE_VENDOR_EFFECTS (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "WHITELIST_AUTO_REVOKE_PERMISSIONS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "WHITELIST_AUTO_REVOKE_PERMISSIONS (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "WHITELIST_RESTRICTED_PERMISSIONS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "WHITELIST_RESTRICTED_PERMISSIONS (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "WIFI_ACCESS_COEX_UNSAFE_CHANNELS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "WIFI_ACCESS_COEX_UNSAFE_CHANNELS (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "WIFI_SET_DEVICE_MOBILITY_STATE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "WIFI_SET_DEVICE_MOBILITY_STATE (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "WIFI_UPDATE_COEX_UNSAFE_CHANNELS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "WIFI_UPDATE_COEX_UNSAFE_CHANNELS (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "WIFI_UPDATE_USABILITY_STATS_SCORE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "WIFI_UPDATE_USABILITY_STATS_SCORE (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "WRITE_ALLOWLISTED_DEVICE_CONFIG",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "WRITE_ALLOWLISTED_DEVICE_CONFIG (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "WRITE_BLOCKED_NUMBERS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "WRITE_BLOCKED_NUMBERS (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "WRITE_DEVICE_CONFIG",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "WRITE_DEVICE_CONFIG (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "WRITE_DREAM_STATE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "WRITE_DREAM_STATE (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "WRITE_EMBEDDED_SUBSCRIPTIONS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "WRITE_EMBEDDED_SUBSCRIPTIONS (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "WRITE_MEDIA_STORAGE",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "WRITE_MEDIA_STORAGE (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "WRITE_OBB",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "WRITE_OBB (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "WRITE_SECURITY_LOG",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "WRITE_SECURITY_LOG (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "WRITE_SMS",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "WRITE_SMS (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  {
+   "name": "WRITE_VERIFICATION_STATE_E2EE_CONTACT_KEYS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "WRITE_VERIFICATION_STATE_E2EE_CONTACT_KEYS (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  }
+ ],
+ "womm_candidates": [
+  "SYSTEM_ALERT_WINDOW",
+  "QUERY_ALL_PACKAGES",
+  "BIND_ACCESSIBILITY_SERVICE"
+ ],
+ "bitflip_candidates": [
+  "BRICK",
+  "MANAGE_DEVICE_POLICY_FUN",
+  "ALLOW_SLIPPERY_TOUCHES"
+ ]
+}

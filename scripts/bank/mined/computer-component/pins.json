@@ -1,0 +1,66 @@
+{
+ "bitflip": {
+  "name": "Slotket",
+  "why": "oddity: Slotkets let Socket 370 Celerons and Pentium IIIs run in Slot 1 motherboards by putting a CPU socket on a card that plugs into a slot, bridging Intel's 1999 switch from slots back to sockets."
+ },
+ "womm": [],
+ "womm_none": "No part here has a clear reputation as the show-off answer: the deep cuts are either sincere hardware recall or simply obscure.",
+ "contenders": {
+  "bitflip": [
+   {
+    "name": "CPU shim",
+    "why": "cautionary: AMD Athlon and Athlon XP chips had an exposed bare die that cracked or chipped easily when a heatsink was clamped on unevenly, so builders fitted copper shims around the die to spread the pressure."
+   },
+   {
+    "name": "Zip drive",
+    "why": "cautionary: Iomega Zip drives became known for the 'click of death', a failure that could destroy disks and spread to other drives, and it led to a class-action lawsuit against Iomega."
+   }
+  ],
+  "womm": [
+   {
+    "name": "zero-ohm link",
+    "kind": "joke",
+    "why": "An electronics tinkerer might type it to flaunt the running joke of a resistor whose whole job is to have no resistance."
+   }
+  ]
+ },
+ "bitflip_judge": {
+  "current": {
+   "member": true,
+   "member_why": "An adapter card that sits in a motherboard's CPU slot inside the case; it is a physical part, like a riser card, not software or a chip's internal block.",
+   "verdict": "pass",
+   "kind": "oddity",
+   "famous_for": "When Intel moved from Slot 1 cartridges back to Socket 370, slotkets were small cards that let socketed Celerons and later Pentium IIIs run in Slot 1 motherboards: a socket mounted on a card plugged into a slot.",
+   "why": "The strongest case against it is that it is just an adapter. But it is a distinct, named hardware part with a clear backward-in-time oddity, and it is a late-1990s enthusiast term that almost no player would type for 'part inside a PC'."
+  },
+  "contenders": [
+   {
+    "name": "Slotket",
+    "member": true,
+    "member_why": "A CPU adapter card fitted into the motherboard's processor slot inside the case.",
+    "kind": "oddity",
+    "famous_for": "Slotkets let Socket 370 Celerons and Pentium IIIs run in Slot 1 motherboards by putting a CPU socket on a card that plugs into a slot, bridging Intel's 1999 switch from slots back to sockets.",
+    "why": "Only overclockers of the Celeron era used the name; today's players have never seen one."
+   },
+   {
+    "name": "CPU shim",
+    "member": true,
+    "member_why": "A thin metal spacer fitted around the CPU die under the cooler inside the case.",
+    "kind": "cautionary",
+    "famous_for": "AMD Athlon and Athlon XP chips had an exposed bare die that cracked or chipped easily when a heatsink was clamped on unevenly, so builders fitted copper shims around the die to spread the pressure.",
+    "why": "A small aftermarket accessory from the early 2000s that players do not think of as a component."
+   },
+   {
+    "name": "Zip drive",
+    "member": true,
+    "member_why": "A removable-disk storage drive, sold in internal versions that mounted in a desktop drive bay.",
+    "kind": "cautionary",
+    "famous_for": "Iomega Zip drives became known for the 'click of death', a failure that could destroy disks and spread to other drives, and it led to a class-action lawsuit against Iomega.",
+    "why": "Players think of it as an external gadget and rarely name it as a part inside the case, though it is better known than the other two."
+   }
+  ],
+  "recommended": "Slotket",
+  "tricky": false
+ },
+ "womm_dropped": []
+}

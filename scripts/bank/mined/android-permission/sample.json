@@ -1,0 +1,102 @@
+[
+ {
+  "name": "GET_PROCESS_STATE_AND_OOM_SCORE",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "CAPTURE_AUDIO_OUTPUT",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "MANAGE_WIFI_INTERFACES",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "GET_TASKS",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "QUERY_TIME_ZONE_RULES",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "RECEIVE_SANDBOX_TRIGGER_AUDIO",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "READ_CONTENT_RATING_SYSTEMS",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "EMERGENCY_INSTALL_PACKAGES",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "MANAGE_SPEECH_RECOGNITION",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "REPORT_USAGE_STATS",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "ADJUST_RUNTIME_PERMISSIONS_POLICY",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "LAUNCH_CAPTURE_CONTENT_ACTIVITY_FOR_NOTE",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "HANDLE_CAR_MODE_CHANGES",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "RECOVERY",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "RECEIVE_BLUETOOTH_MAP",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "RECEIVE_DATA_ACTIVITY_CHANGE",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "ACCESS_SURFACE_FLINGER",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "INTERACT_ACROSS_PROFILES",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "BIND_DISPLAY_HASHING_SERVICE",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "READ_SYSTEM_GRAMMATICAL_GENDER",
+  "aliases": [],
+  "tier": "Heisenbug"
+ }
+]

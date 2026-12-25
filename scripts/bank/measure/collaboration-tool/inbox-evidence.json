@@ -1,0 +1,604 @@
+{
+ "24SevenOffice": [
+  {
+   "source": "batch-01.txt line 5",
+   "text": "24SevenOffice",
+   "under": "Wikipedia Category:Web applications (article titles)",
+   "via": "score-candidates.py (low confidence after escalation)",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "batch-01.txt line 556",
+   "text": "24SevenOffice",
+   "under": "Wikipedia page: Comparison of project management software (list entries)",
+   "via": "score-candidates.py (low confidence after escalation)",
+   "when": "2026-12-24"
+  }
+ ],
+ "Apache Allura": [
+  {
+   "source": "batch-00.txt line 13",
+   "text": "Apache Allura",
+   "under": "Wikipedia Category:Project management software (article titles)",
+   "via": "score-candidates.py (low confidence after escalation)",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "batch-00.txt line 252",
+   "text": "Apache Allura",
+   "under": "Wikipedia Category:Free project management software (article titles)",
+   "via": "score-candidates.py (low confidence after escalation)",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "batch-00.txt line 285",
+   "text": "Apache Allura",
+   "under": "Wikipedia Category:Task management software (article titles)",
+   "via": "score-candidates.py (low confidence after escalation)",
+   "when": "2026-12-24"
+  }
+ ],
+ "AppFlowy": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-24"
+  }
+ ],
+ "Backlog": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-24"
+  }
+ ],
+ "Bitrix24": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-24"
+  }
+ ],
+ "Celoxis": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-24"
+  }
+ ],
+ "Chanty": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-24"
+  }
+ ],
+ "Cisco Webex Teams": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-24"
+  }
+ ],
+ "Coda Brain": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-24"
+  }
+ ],
+ "Convo": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-24"
+  }
+ ],
+ "Dropbox Paper": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-24"
+  }
+ ],
+ "Element": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-24"
+  }
+ ],
+ "Elium": [
+  {
+   "source": "batch-00.txt line 1136",
+   "text": "Elium",
+   "under": "Wikipedia Category:Proprietary wiki software (article titles)",
+   "via": "score-candidates.py (low confidence after escalation)",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "batch-01.txt line 743",
+   "text": "Elium",
+   "under": "Wikipedia page: List of collaborative software (list entries)",
+   "via": "score-candidates.py (low confidence after escalation)",
+   "when": "2026-12-24"
+  }
+ ],
+ "FirstClass": [
+  {
+   "source": "batch-00.txt line 520",
+   "text": "FirstClass",
+   "under": "Wikipedia Category:Collaborative software (article titles)",
+   "via": "score-candidates.py (low confidence after escalation)",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "batch-00.txt line 814",
+   "text": "FirstClass",
+   "under": "Wikipedia Category:Groupware (article titles)",
+   "via": "score-candidates.py (low confidence after escalation)",
+   "when": "2026-12-24"
+  }
+ ],
+ "Fizzy": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-24"
+  }
+ ],
+ "Focalboard": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-24"
+  }
+ ],
+ "FusionForge": [
+  {
+   "source": "batch-01.txt line 586",
+   "text": "FusionForge",
+   "under": "Wikipedia page: Comparison of project management software (list entries)",
+   "via": "score-candidates.py (low confidence after escalation)",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "batch-01.txt line 690",
+   "text": "FusionForge",
+   "under": "Wikipedia page: Comparison of issue-tracking systems (list entries)",
+   "via": "score-candidates.py (low confidence after escalation)",
+   "when": "2026-12-24"
+  }
+ ],
+ "GanttProject": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-24"
+  }
+ ],
+ "Gemini": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-24"
+  }
+ ],
+ "Gitea Issues": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-24"
+  }
+ ],
+ "Glip": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-24"
+  }
+ ],
+ "Google Spaces": [
+  {
+   "source": "batch-00.txt line 539",
+   "text": "Google Spaces",
+   "under": "Wikipedia Category:Collaborative software (article titles)",
+   "via": "score-candidates.py (low confidence after escalation)",
+   "when": "2026-12-24"
+  }
+ ],
+ "HacknPlan": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-24"
+  }
+ ],
+ "Hackpad": [
+  {
+   "source": "batch-00.txt line 548",
+   "text": "Hackpad",
+   "under": "Wikipedia Category:Collaborative software (article titles)",
+   "via": "score-candidates.py (low confidence after escalation)",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "batch-01.txt line 203",
+   "text": "Hackpad",
+   "under": "Wikipedia Category:Web applications (article titles)",
+   "via": "score-candidates.py (low confidence after escalation)",
+   "when": "2026-12-24"
+  }
+ ],
+ "Height": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-24"
+  }
+ ],
+ "Hive": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-24"
+  }
+ ],
+ "Jira Service Management": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-24"
+  }
+ ],
+ "Jira Work Management": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-24"
+  }
+ ],
+ "KanbanFlow": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-24"
+  }
+ ],
+ "Kanbanchi": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-24"
+  }
+ ],
+ "Kanbanize": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-24"
+  }
+ ],
+ "Kantata": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-24"
+  }
+ ],
+ "LeanKit": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-24"
+  }
+ ],
+ "Novell GroupWise": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-24"
+  }
+ ],
+ "Nozbe": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-24"
+  }
+ ],
+ "Nuclino": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-24"
+  }
+ ],
+ "OnePager Pro": [
+  {
+   "source": "batch-00.txt line 140",
+   "text": "Onepager Pro",
+   "under": "Wikipedia Category:Project management software (article titles)",
+   "via": "score-candidates.py (low confidence after escalation)",
+   "when": "2026-12-24"
+  }
+ ],
+ "Outline": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-24"
+  }
+ ],
+ "Paymo": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-24"
+  }
+ ],
+ "Plane": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-24"
+  }
+ ],
+ "Planka": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-24"
+  }
+ ],
+ "Planview": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-24"
+  }
+ ],
+ "Project Online": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-24"
+  }
+ ],
+ "Project Team Builder": [
+  {
+   "source": "batch-01.txt line 628",
+   "text": "Project Team Builder",
+   "under": "Wikipedia page: Comparison of project management software (list entries)",
+   "via": "score-candidates.py (low confidence after escalation)",
+   "when": "2026-12-24"
+  }
+ ],
+ "Pumble": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-24"
+  }
+ ],
+ "Quill": [
+  {
+   "source": "batch-01.txt line 383",
+   "text": "Quill (application)",
+   "under": "Wikipedia Category:Web applications (article titles)",
+   "via": "score-candidates.py (low confidence after escalation)",
+   "when": "2026-12-24"
+  }
+ ],
+ "Rally": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-24"
+  }
+ ],
+ "Redbooth": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-24"
+  }
+ ],
+ "Remember The Milk": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-24"
+  }
+ ],
+ "Restyaboard": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-24"
+  }
+ ],
+ "Revolt": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-24"
+  }
+ ],
+ "Ryver": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-24"
+  }
+ ],
+ "Slite": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-24"
+  }
+ ],
+ "Sourcehut todo": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-24"
+  }
+ ],
+ "Taskade": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-24"
+  }
+ ],
+ "Tasks.org": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-24"
+  }
+ ],
+ "TeamForge": [
+  {
+   "source": "batch-00.txt line 207",
+   "text": "TeamForge",
+   "under": "Wikipedia Category:Project management software (article titles)",
+   "via": "score-candidates.py (low confidence after escalation)",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "batch-00.txt line 348",
+   "text": "TeamForge",
+   "under": "Wikipedia Category:Task management software (article titles)",
+   "via": "score-candidates.py (low confidence after escalation)",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "batch-00.txt line 417",
+   "text": "TeamForge",
+   "under": "Wikipedia Category:Bug and issue tracking software (article titles)",
+   "via": "score-candidates.py (low confidence after escalation)",
+   "when": "2026-12-24"
+  }
+ ],
+ "TickTick": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-24"
+  }
+ ],
+ "Tiki Wiki CMS Groupware": [
+  {
+   "source": "batch-00.txt line 213",
+   "text": "Tiki Wiki CMS Groupware",
+   "under": "Wikipedia Category:Project management software (article titles)",
+   "via": "score-candidates.py (low confidence after escalation)",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "batch-00.txt line 277",
+   "text": "Tiki Wiki CMS Groupware",
+   "under": "Wikipedia Category:Free project management software (article titles)",
+   "via": "score-candidates.py (low confidence after escalation)",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "batch-00.txt line 351",
+   "text": "Tiki Wiki CMS Groupware",
+   "under": "Wikipedia Category:Task management software (article titles)",
+   "via": "score-candidates.py (low confidence after escalation)",
+   "when": "2026-12-24"
+  }
+ ],
+ "Troop Messenger": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-24"
+  }
+ ],
+ "Twist": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-24"
+  }
+ ],
+ "Unily": [
+  {
+   "source": "batch-00.txt line 678",
+   "text": "Unily",
+   "under": "Wikipedia Category:Collaborative software (article titles)",
+   "via": "score-candidates.py (low confidence after escalation)",
+   "when": "2026-12-24"
+  }
+ ],
+ "VersionOne": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-24"
+  }
+ ],
+ "Vikunja": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-24"
+  }
+ ],
+ "WeCom": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-24"
+  }
+ ],
+ "Wire": [
+  {
+   "source": "batch-00.txt line 1114",
+   "text": "Wire (software)",
+   "under": "Wikipedia Category:Groupware (article titles)",
+   "via": "score-candidates.py (low confidence after escalation)",
+   "when": "2026-12-24"
+  }
+ ],
+ "Zenhub": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-24"
+  }
+ ],
+ "Zenkit": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-24"
+  }
+ ],
+ "Zoho Cliq": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-24"
+  }
+ ],
+ "Zoho Connect": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-24"
+  }
+ ],
+ "nTask": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-24"
+  }
+ ]
+}

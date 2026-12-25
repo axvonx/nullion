@@ -1,0 +1,482 @@
+{
+ "open-source-developer": [
+  {
+   "name": "Brian Kernighan",
+   "aliases": [
+    "Kernighan"
+   ],
+   "judge": "npe",
+   "why": "AWK co-creator and maintainer"
+  },
+  {
+   "name": "Tim Berners-Lee",
+   "aliases": [
+    "Berners-Lee"
+   ],
+   "judge": "npe",
+   "why": "Wrote first web server, libwww"
+  },
+  {
+   "name": "Anders Hejlsberg",
+   "aliases": [
+    "Hejlsberg"
+   ],
+   "judge": "npe",
+   "why": "Leads open-source TypeScript"
+  },
+  {
+   "name": "Junio Hamano",
+   "aliases": [],
+   "judge": "race",
+   "why": "Longtime Git maintainer"
+  },
+  {
+   "name": "Arun Mehta",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "eLocutor; notability unsure"
+  },
+  {
+   "name": "Aza Raskin",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Led Mozilla Ubiquity"
+  },
+  {
+   "name": "Christopher Blizzard",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Mozilla work; lead role unclear"
+  },
+  {
+   "name": "Geoffrey Knauth",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "GNU work; role unclear"
+  },
+  {
+   "name": "Henri Bal",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Academic systems software; unsure"
+  },
+  {
+   "name": "John Bridges",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Graphics software; openness unclear"
+  },
+  {
+   "name": "Jorge Stolfi",
+   "aliases": [
+    "Stolfi"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Free software role unclear"
+  },
+  {
+   "name": "Joseph N. Hall",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Perl author; project unclear"
+  },
+  {
+   "name": "Liz Henry",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Mozilla work; authorship unclear"
+  },
+  {
+   "name": "Mia Hubert",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Statistics libraries; openness unsure"
+  },
+  {
+   "name": "Pablo Machón",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Only category listing; unverified"
+  },
+  {
+   "name": "Peter Norvig",
+   "aliases": [
+    "Norvig"
+   ],
+   "judge": "race",
+   "confidence": "low",
+   "why": "Open code; no major project"
+  },
+  {
+   "name": "Peter Rousseeuw",
+   "aliases": [
+    "Rousseeuw"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Statistics software; openness unsure"
+  },
+  {
+   "name": "Shirley Wu",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Project role unclear"
+  },
+  {
+   "name": "Simon Phipps",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Mainly advocate; authorship unclear"
+  },
+  {
+   "name": "Ýmir Vigfússon",
+   "aliases": [
+    "Ymir Vigfusson"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Project role unclear"
+  },
+  {
+   "name": "Avie Tevanian",
+   "aliases": [
+    "Tevanian"
+   ],
+   "judge": "heisenbug",
+   "why": "Mach kernel developer"
+  },
+  {
+   "name": "Carl Sassenrath",
+   "aliases": [
+    "Sassenrath"
+   ],
+   "judge": "heisenbug",
+   "why": "Created REBOL, later open-sourced"
+  },
+  {
+   "name": "Dong Yu",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "CNTK role; verify"
+  },
+  {
+   "name": "Richard Rashid",
+   "aliases": [
+    "Rick Rashid"
+   ],
+   "judge": "heisenbug",
+   "why": "Led Mach kernel project"
+  },
+  {
+   "name": "Charles H. Moore",
+   "aliases": [
+    "Chuck Moore"
+   ],
+   "judge": "race",
+   "why": "Created Forth"
+  },
+  {
+   "name": "Ted Kaehler",
+   "aliases": [
+    "Kaehler"
+   ],
+   "judge": "heisenbug",
+   "why": "Squeak co-creator"
+  },
+  {
+   "name": "Stephen C. Johnson",
+   "aliases": [
+    "Stephen Johnson"
+   ],
+   "judge": "race",
+   "why": "Wrote yacc and PCC"
+  },
+  {
+   "name": "Andy Rubin",
+   "aliases": [],
+   "judge": "race",
+   "why": "Founded and led Android"
+  },
+  {
+   "name": "David R. Hanson",
+   "aliases": [
+    "David Hanson"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "lcc license not clearly open"
+  },
+  {
+   "name": "Denny Vrandečić",
+   "aliases": [
+    "Denny Vrandecic"
+   ],
+   "judge": "heisenbug",
+   "why": "Semantic MediaWiki co-creator"
+  },
+  {
+   "name": "Stuart Feldman",
+   "aliases": [],
+   "judge": "race",
+   "why": "Created make"
+  },
+  {
+   "name": "Julian Assange",
+   "aliases": [
+    "Assange"
+   ],
+   "judge": "leak",
+   "why": "Wrote Surfraw and strobe"
+  },
+  {
+   "name": "Joshua Bloch",
+   "aliases": [
+    "Josh Bloch"
+   ],
+   "judge": "leak",
+   "why": "Led Java collections framework"
+  },
+  {
+   "name": "Bert Bos",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Argo openness unsure"
+  },
+  {
+   "name": "Bram Cohen",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Wrote original BitTorrent client"
+  },
+  {
+   "name": "Neil J. Gunther",
+   "aliases": [
+    "Neil Gunther"
+   ],
+   "judge": "heisenbug",
+   "why": "Authored open-source PDQ"
+  },
+  {
+   "name": "Dan Ingalls",
+   "aliases": [
+    "Ingalls"
+   ],
+   "judge": "race",
+   "why": "Smalltalk and Squeak creator"
+  },
+  {
+   "name": "Rod Johnson",
+   "aliases": [],
+   "judge": "race",
+   "why": "Created Spring Framework"
+  },
+  {
+   "name": "Laxmikant Kale",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Leads Charm++"
+  },
+  {
+   "name": "Andrej Karpathy",
+   "aliases": [
+    "Karpathy"
+   ],
+   "judge": "npe",
+   "why": "Wrote nanoGPT, micrograd, llm.c"
+  },
+  {
+   "name": "Michael Lesk",
+   "aliases": [
+    "Lesk"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Lex author; originally proprietary Unix"
+  },
+  {
+   "name": "Douglas McIlroy",
+   "aliases": [
+    "Doug McIlroy",
+    "McIlroy"
+   ],
+   "judge": "race",
+   "confidence": "low",
+   "why": "Unix tools predate open licensing"
+  },
+  {
+   "name": "Graham Nelson",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Created Inform, now open source"
+  },
+  {
+   "name": "Peter O'Hearn",
+   "aliases": [
+    "O'Hearn"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Infer co-creator; mainly theorist"
+  },
+  {
+   "name": "John Romero",
+   "aliases": [
+    "Romero"
+   ],
+   "judge": "leak",
+   "confidence": "low",
+   "why": "Doom open-sourced only later"
+  },
+  {
+   "name": "Brian Dean",
+   "aliases": [
+    "Brian S. Dean"
+   ],
+   "judge": "heisenbug",
+   "why": "Created AVRDUDE"
+  },
+  {
+   "name": "Devin Teske",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Wrote FreeBSD bsdconfig and dwatch"
+  },
+  {
+   "name": "Dimitry Andric",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Maintains LLVM in FreeBSD"
+  },
+  {
+   "name": "Dmitry Marakasov",
+   "aliases": [
+    "AMDmi3"
+   ],
+   "judge": "heisenbug",
+   "why": "Created Repology"
+  },
+  {
+   "name": "Emmanuel Vadot",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "FreeBSD ARM and DRM maintainer"
+  },
+  {
+   "name": "Gregory Neil Shapiro",
+   "aliases": [
+    "Gregory Shapiro"
+   ],
+   "judge": "heisenbug",
+   "why": "Sendmail maintainer"
+  },
+  {
+   "name": "Jake Burkholder",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Led FreeBSD sparc64 port"
+  },
+  {
+   "name": "Joerg Wunsch",
+   "aliases": [
+    "Jörg Wunsch"
+   ],
+   "judge": "heisenbug",
+   "why": "AVRDUDE and avr-libc maintainer"
+  },
+  {
+   "name": "Julian Elischer",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Co-authored FreeBSD Netgraph"
+  },
+  {
+   "name": "Mark Murray",
+   "aliases": [
+    "Mark Robert Vaughan Murray",
+    "Mark R. V. Murray"
+   ],
+   "judge": "heisenbug",
+   "why": "Maintained FreeBSD random device"
+  },
+  {
+   "name": "Martin Matuska",
+   "aliases": [
+    "Martin Matuška"
+   ],
+   "judge": "heisenbug",
+   "why": "Created mfsBSD; libarchive maintainer"
+  },
+  {
+   "name": "Max Laier",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Ported pf to FreeBSD"
+  },
+  {
+   "name": "Pierre Pronchery",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Created DeforaOS"
+  },
+  {
+   "name": "Scott Long",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "FreeBSD storage drivers, release engineering"
+  },
+  {
+   "name": "Stefan Esser",
+   "aliases": [
+    "Stefan Eßer"
+   ],
+   "judge": "heisenbug",
+   "why": "Wrote FreeBSD PCI support"
+  },
+  {
+   "name": "Brian Somers",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Maintained FreeBSD user PPP"
+  },
+  {
+   "name": "Bryan Drewery",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Poudriere maintainer"
+  },
+  {
+   "name": "Daniel Eischen",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Maintained FreeBSD threading libraries"
+  },
+  {
+   "name": "Eric Turgeon",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Founded GhostBSD"
+  },
+  {
+   "name": "James Gritton",
+   "aliases": [
+    "Jamie Gritton"
+   ],
+   "judge": "heisenbug",
+   "why": "FreeBSD jails maintainer"
+  }
+ ]
+}

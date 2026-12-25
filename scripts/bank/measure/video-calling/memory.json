@@ -1,0 +1,735 @@
+{
+ "subkinds": [
+  {
+   "name": "video meetings",
+   "answers": [
+    {
+     "name": "Zoom",
+     "aliases": [
+      "Zoom Meetings",
+      "Zoom Video"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Microsoft Teams",
+     "aliases": [
+      "Teams",
+      "MS Teams"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Google Meet",
+     "aliases": [
+      "Meet",
+      "Hangouts Meet"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Webex",
+     "aliases": [
+      "Cisco Webex",
+      "WebEx"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "GoTo Meeting",
+     "aliases": [
+      "GoToMeeting"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "BlueJeans",
+     "aliases": [
+      "Blue Jeans"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Skype for Business",
+     "aliases": [
+      "Lync",
+      "Microsoft Lync"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Jitsi Meet",
+     "aliases": [
+      "Jitsi"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "BigBlueButton",
+     "aliases": [
+      "Big Blue Button",
+      "BBB"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Whereby",
+     "aliases": [
+      "appear.in"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Amazon Chime",
+     "aliases": [
+      "Chime"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "join.me",
+     "aliases": [
+      "joinme"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Zoho Meeting",
+     "aliases": [
+      "Zoho"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "RingCentral Video",
+     "aliases": [
+      "RingCentral Meetings"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Adobe Connect",
+     "aliases": [
+      "Macromedia Breeze"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "NetMeeting",
+     "aliases": [
+      "Microsoft NetMeeting"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Pexip",
+     "aliases": [
+      "Pexip Infinity"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Vidyo",
+     "aliases": [
+      "VidyoConnect"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Lifesize",
+     "aliases": [
+      "Lifesize Cloud"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Web conferencing",
+     "why": "web conferencing products"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_web_conferencing_software",
+     "why": "comparison table of meeting apps"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Videotelephony",
+     "why": "video call products and concepts"
+    }
+   ]
+  },
+  {
+   "name": "personal voice and video calling",
+   "answers": [
+    {
+     "name": "Skype",
+     "aliases": [
+      "Skype Technologies"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "FaceTime",
+     "aliases": [
+      "Face Time",
+      "Apple FaceTime"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Google Duo",
+     "aliases": [
+      "Duo"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Google Hangouts",
+     "aliases": [
+      "Hangouts"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Omegle",
+     "aliases": [
+      "Omegle.com"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Houseparty",
+     "aliases": [
+      "House party"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Chatroulette",
+     "aliases": [
+      "Chat Roulette"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "ooVoo",
+     "aliases": [
+      "oovoo video chat"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Paltalk",
+     "aliases": [
+      "Pal Talk"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Tinychat",
+     "aliases": [
+      "Tiny Chat"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Camfrog",
+     "aliases": [
+      "Camfrog Video Chat"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "CU-SeeMe",
+     "aliases": [
+      "CUSeeMe",
+      "See You See Me"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Qik",
+     "aliases": [
+      "Qik Video"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Gizmo5",
+     "aliases": [
+      "Gizmo Project",
+      "Gizmo"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Ome.tv",
+     "aliases": [
+      "OmeTV",
+      "Ome TV"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Azar",
+     "aliases": [
+      "Azar video chat"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Rounds",
+     "aliases": [
+      "Rounds video chat"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Videotelephony",
+     "why": "personal video calling products"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:VoIP software",
+     "why": "voice call apps including Skype-like"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_video_telecommunication_services_and_product_brands",
+     "why": "list of video call brands"
+    }
+   ]
+  },
+  {
+   "name": "group and gaming voice chat",
+   "answers": [
+    {
+     "name": "Discord",
+     "aliases": [
+      "Discord app"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "TeamSpeak",
+     "aliases": [
+      "Team Speak",
+      "TS3",
+      "TeamSpeak 3"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Mumble",
+     "aliases": [
+      "Murmur"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Ventrilo",
+     "aliases": [
+      "Vent",
+      "Ventrilo client"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Xbox Party Chat",
+     "aliases": [
+      "Xbox party",
+      "Xbox Live party chat"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Zello",
+     "aliases": [
+      "Zello walkie talkie"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Roger Wilco",
+     "aliases": [
+      "RogerWilco"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Guilded",
+     "aliases": [
+      "Guilded.gg"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Voxer",
+     "aliases": [
+      "Voxer walkie talkie"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "PlayStation Party Chat",
+     "aliases": [
+      "PS4 party chat",
+      "PSN party"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Curse Voice",
+     "aliases": [
+      "Curse"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "RaidCall",
+     "aliases": [
+      "Raid Call"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "TeaSpeak",
+     "aliases": [
+      "Tea Speak"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Razer Comms",
+     "aliases": [
+      "Razer Comm"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "YY",
+     "aliases": [
+      "YY Voice",
+      "YY Live"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:VoIP software",
+     "why": "includes voice chat software"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Free VoIP software",
+     "why": "free voice chat clients such as Mumble"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_VoIP_software",
+     "why": "comparison table including TeamSpeak, Mumble, Ventrilo"
+    }
+   ]
+  },
+  {
+   "name": "VoIP softphones",
+   "answers": [
+    {
+     "name": "Linphone",
+     "aliases": [
+      "Linphone SIP"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Zoiper",
+     "aliases": [
+      "Zoiper softphone"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "X-Lite",
+     "aliases": [
+      "XLite",
+      "CounterPath X-Lite"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Jami",
+     "aliases": [
+      "SFLphone",
+      "Ring"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Bria",
+     "aliases": [
+      "Bria softphone",
+      "CounterPath Bria"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Cisco Jabber",
+     "aliases": [
+      "Jabber"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Ekiga",
+     "aliases": [
+      "GnomeMeeting"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "MicroSIP",
+     "aliases": [
+      "Micro SIP"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Blink",
+     "aliases": [
+      "Blink SIP client"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Twinkle",
+     "aliases": [
+      "Twinkle SIP"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "CSipSimple",
+     "aliases": [
+      "CSip Simple"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Sipdroid",
+     "aliases": [
+      "SIP droid"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "PhonerLite",
+     "aliases": [
+      "Phoner Lite"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Phoner",
+     "aliases": [
+      "Phoner softphone"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "QuteCom",
+     "aliases": [
+      "Qute Com",
+      "WengoPhone"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "eyeBeam",
+     "aliases": [
+      "Eye Beam"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_SIP_software",
+     "why": "list of SIP clients and softphones"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:VoIP software",
+     "why": "VoIP client software"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Free VoIP software",
+     "why": "open-source softphones"
+    }
+   ]
+  },
+  {
+   "name": "internet phone services",
+   "answers": [
+    {
+     "name": "Vonage",
+     "aliases": [
+      "Vonage Business"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Google Voice",
+     "aliases": [
+      "GVoice",
+      "Grand Central"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "magicJack",
+     "aliases": [
+      "Magic Jack"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Ooma",
+     "aliases": [
+      "Ooma Telo"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Net2Phone",
+     "aliases": [
+      "Net 2 Phone"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "8x8",
+     "aliases": [
+      "8x8 Inc",
+      "Packet8 8x8"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "RingCentral",
+     "aliases": [
+      "Ring Central"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Dialpad",
+     "aliases": [
+      "Dial pad",
+      "Ubervoice"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Nextiva",
+     "aliases": [
+      "Nextiva VoIP"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Talkatone",
+     "aliases": [
+      "Talk atone"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Grasshopper",
+     "aliases": [
+      "Grasshopper phone"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Line2",
+     "aliases": [
+      "Line 2"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Sipgate",
+     "aliases": [
+      "sipgate.de"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "VoIPBuster",
+     "aliases": [
+      "VoipBuster",
+      "Voip Buster"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Packet8",
+     "aliases": [
+      "Packet 8"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Phone.com",
+     "aliases": [
+      "Phonecom"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Callcentric",
+     "aliases": [
+      "Call centric"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Voip.ms",
+     "aliases": [
+      "VoIPms",
+      "voipms"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:VoIP services",
+     "why": "VoIP service providers"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Voice over IP",
+     "why": "VoIP companies and products"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_VoIP_software",
+     "why": "includes service-based VoIP entries"
+    }
+   ]
+  }
+ ],
+ "writer": "claude-sonnet-5-5"
+}

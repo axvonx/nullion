@@ -1,0 +1,545 @@
+{
+ "computer-component": [
+  {
+   "name": "CPU",
+   "aliases": [
+    "microprocessor",
+    "multi-core processor"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Microprocessor (Wikipedia Category:Integrated circuits (article titles))"
+  },
+  {
+   "name": "RAM",
+   "aliases": [
+    "memory",
+    "computer memory",
+    "semiconductor memory"
+   ],
+   "judge": "off-by-one",
+   "evidence": "2025–present global memory supply shortage (Wikipedia Category:Integrated circuits (article titles))"
+  },
+  {
+   "name": "GPU",
+   "aliases": [
+    "graphics processing unit",
+    "graphics card",
+    "video card"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Graphics processing unit (Wikipedia Category:Integrated circuits (article titles))"
+  },
+  {
+   "name": "network card",
+   "aliases": [
+    "NIC",
+    "network interface card",
+    "converged network adapter"
+   ],
+   "judge": "npe",
+   "evidence": "Converged network adapter (Wikipedia Category:Computer buses (article titles))"
+  },
+  {
+   "name": "expansion card",
+   "aliases": [
+    "Apple II peripheral card"
+   ],
+   "judge": "npe",
+   "evidence": "Expansion card (Wikipedia Category:Computer buses (article titles))"
+  },
+  {
+   "name": "chipset",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "AA+ Chipset (Wikipedia Category:Integrated circuits (article titles))"
+  },
+  {
+   "name": "integrated circuit",
+   "aliases": [
+    "chip",
+    "microchip"
+   ],
+   "judge": "leak",
+   "evidence": "2.5D integrated circuit (Wikipedia Category:Integrated circuits (article titles))"
+  },
+  {
+   "name": "PCIe slot",
+   "aliases": [
+    "PCI Express slot",
+    "PCI Express",
+    "PCIe"
+   ],
+   "judge": "leak",
+   "evidence": "Mobile PCI Express Module (Wikipedia Category:Computer buses (article titles))"
+  },
+  {
+   "name": "SATA port",
+   "aliases": [
+    "SATA connector",
+    "SATA"
+   ],
+   "judge": "leak",
+   "evidence": "SATA (Wikipedia Category:Computer buses (article titles))"
+  },
+  {
+   "name": "PCI slot",
+   "aliases": [
+    "PCI",
+    "Peripheral Component Interconnect slot"
+   ],
+   "judge": "leak",
+   "evidence": "Ensoniq AudioPCI (Wikipedia Category:Integrated circuits (article titles))"
+  },
+  {
+   "name": "M.2 slot",
+   "aliases": [
+    "M.2",
+    "M.2 connector"
+   ],
+   "judge": "leak",
+   "evidence": "M.2 (Wikipedia Category:Computer buses (article titles))"
+  },
+  {
+   "name": "northbridge",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Northbridge (computing) (Wikipedia Category:Integrated circuits (article titles))"
+  },
+  {
+   "name": "southbridge",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Southbridge (computing) (Wikipedia Category:Integrated circuits (article titles))"
+  },
+  {
+   "name": "voltage regulator module",
+   "aliases": [
+    "VRM",
+    "voltage regulator",
+    "low-dropout regulator",
+    "LDO"
+   ],
+   "judge": "race",
+   "evidence": "Low-dropout regulator (Wikipedia Category:Integrated circuits (article titles))"
+  },
+  {
+   "name": "MOSFET",
+   "aliases": [
+    "power MOSFET"
+   ],
+   "judge": "race",
+   "evidence": "Floating-gate MOSFET (Wikipedia Category:Integrated circuits (article titles))"
+  },
+  {
+   "name": "riser card",
+   "aliases": [
+    "riser",
+    "audio/modem riser",
+    "advanced communications riser",
+    "communications and networking riser"
+   ],
+   "judge": "race",
+   "evidence": "Advanced Communications Riser (Wikipedia Category:Computer buses (article titles))"
+  },
+  {
+   "name": "daughterboard",
+   "aliases": [
+    "daughter card",
+    "mobile daughter card"
+   ],
+   "judge": "race",
+   "evidence": "Mobile daughter card (Wikipedia Category:Computer buses (article titles))"
+  },
+  {
+   "name": "backplane",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Backplane (Wikipedia Category:Computer buses (article titles))"
+  },
+  {
+   "name": "real-time clock",
+   "aliases": [
+    "RTC"
+   ],
+   "judge": "race",
+   "evidence": "Real-time clock (Wikipedia Category:Integrated circuits (article titles))"
+  },
+  {
+   "name": "RAID controller",
+   "aliases": [
+    "disk array controller",
+    "RAID card",
+    "RAID processing unit"
+   ],
+   "judge": "race",
+   "evidence": "Disk array controller (Wikipedia Category:Integrated circuits (article titles))"
+  },
+  {
+   "name": "AGP slot",
+   "aliases": [
+    "AGP",
+    "Accelerated Graphics Port"
+   ],
+   "judge": "race",
+   "evidence": "Accelerated Graphics Port (Wikipedia Category:Computer buses (article titles))"
+  },
+  {
+   "name": "ISA slot",
+   "aliases": [
+    "ISA",
+    "Industry Standard Architecture slot"
+   ],
+   "judge": "race",
+   "evidence": "Industry Standard Architecture (Wikipedia Category:Computer buses (article titles))"
+  },
+  {
+   "name": "IDE connector",
+   "aliases": [
+    "PATA connector",
+    "Parallel ATA connector",
+    "IDE header"
+   ],
+   "judge": "race",
+   "evidence": "Parallel ATA (Wikipedia Category:Computer buses (article titles))"
+  },
+  {
+   "name": "FPGA",
+   "aliases": [
+    "field-programmable gate array"
+   ],
+   "judge": "race",
+   "evidence": "CRUVI FPGA card (Wikipedia Category:Integrated circuits (article titles))"
+  },
+  {
+   "name": "ASIC",
+   "aliases": [
+    "application-specific integrated circuit"
+   ],
+   "judge": "race",
+   "evidence": "Application-specific integrated circuit (Wikipedia Category:Integrated circuits (article titles))"
+  },
+  {
+   "name": "system on a chip",
+   "aliases": [
+    "SoC"
+   ],
+   "judge": "race",
+   "evidence": "Atom (system on a chip) (Wikipedia Category:Integrated circuits (article titles))"
+  },
+  {
+   "name": "digital signal processor",
+   "aliases": [
+    "DSP"
+   ],
+   "judge": "race",
+   "evidence": "Digital signal processor (Wikipedia Category:Integrated circuits (article titles))"
+  },
+  {
+   "name": "sound chip",
+   "aliases": [
+    "programmable sound generator"
+   ],
+   "judge": "race",
+   "evidence": "Programmable sound generator (Wikipedia Category:Integrated circuits (article titles))"
+  },
+  {
+   "name": "host adapter",
+   "aliases": [
+    "host bus adapter",
+    "HBA",
+    "SCSI controller"
+   ],
+   "judge": "race",
+   "evidence": "FC-HBA API (Wikipedia Category:Computer buses (article titles))"
+  },
+  {
+   "name": "disk controller",
+   "aliases": [
+    "storage controller"
+   ],
+   "judge": "race",
+   "evidence": "Disk controller (Wikipedia Category:Integrated circuits (article titles))"
+  },
+  {
+   "name": "memory controller",
+   "aliases": [
+    "memory controller chip"
+   ],
+   "judge": "race",
+   "evidence": "Flash memory controller (Wikipedia Category:Integrated circuits (article titles))"
+  },
+  {
+   "name": "floppy disk controller",
+   "aliases": [
+    "FDC",
+    "floppy controller"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Floppy disk controller (Wikipedia Category:Integrated circuits (article titles))"
+  },
+  {
+   "name": "UART",
+   "aliases": [
+    "16550 UART",
+    "8250 UART",
+    "USART",
+    "serial controller"
+   ],
+   "judge": "race",
+   "evidence": "16550 UART (Wikipedia Category:Integrated circuits (article titles))"
+  },
+  {
+   "name": "EPROM",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "EPROM (Wikipedia Category:Integrated circuits (article titles))"
+  },
+  {
+   "name": "math coprocessor",
+   "aliases": [
+    "coprocessor",
+    "floating-point coprocessor"
+   ],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites Motorola 68881 (Wikipedia Category:Integrated circuits (article titles))"
+  },
+  {
+   "name": "Super I/O",
+   "aliases": [
+    "Super I/O chip"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Super I/O (Wikipedia Category:Integrated circuits (article titles))"
+  },
+  {
+   "name": "clock generator",
+   "aliases": [
+    "clock generator chip"
+   ],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites Intel 8284 (Wikipedia Category:Integrated circuits (article titles))"
+  },
+  {
+   "name": "RAMDAC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "RAMDAC (Wikipedia Category:Integrated circuits (article titles))"
+  },
+  {
+   "name": "DMA controller",
+   "aliases": [
+    "peripheral DMA controller"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Peripheral DMA controller (Wikipedia Category:Integrated circuits (article titles))"
+  },
+  {
+   "name": "programmable interrupt controller",
+   "aliases": [
+    "interrupt controller",
+    "PIC"
+   ],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites Intel 8259 (Wikipedia Category:Integrated circuits (article titles))"
+  },
+  {
+   "name": "programmable interval timer",
+   "aliases": [
+    "PIT",
+    "timer chip"
+   ],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites Intel 8253 (Wikipedia Category:Integrated circuits (article titles))"
+  },
+  {
+   "name": "peripheral interface adapter",
+   "aliases": [
+    "programmable peripheral interface"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Peripheral Interface Adapter (Wikipedia Category:Integrated circuits (article titles))"
+  },
+  {
+   "name": "video display controller",
+   "aliases": [
+    "CRT controller",
+    "video display processor"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Video display controller (Wikipedia Category:Integrated circuits (article titles))"
+  },
+  {
+   "name": "memory management unit chip",
+   "aliases": [
+    "memory management controller",
+    "MMU"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Memory management controller (Wikipedia Category:Integrated circuits (article titles))"
+  },
+  {
+   "name": "flash memory controller",
+   "aliases": [
+    "SSD controller"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Flash memory controller (Wikipedia Category:Integrated circuits (article titles))"
+  },
+  {
+   "name": "secure cryptoprocessor",
+   "aliases": [
+    "TPM",
+    "cryptoprocessor"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Secure cryptoprocessor (Wikipedia Category:Integrated circuits (article titles))"
+  },
+  {
+   "name": "power management IC",
+   "aliases": [
+    "PMIC",
+    "power management integrated circuit",
+    "power management unit"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Power Management Unit (Wikipedia Category:Integrated circuits (article titles))"
+  },
+  {
+   "name": "MOSFET gate driver",
+   "aliases": [
+    "gate driver"
+   ],
+   "judge": "heisenbug",
+   "evidence": "MOSFET gate driver (Wikipedia Category:Integrated circuits (article titles))"
+  },
+  {
+   "name": "operational amplifier",
+   "aliases": [
+    "op amp",
+    "op-amp"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Operational amplifier (Wikipedia Category:Integrated circuits (article titles))"
+  },
+  {
+   "name": "data processing unit",
+   "aliases": [
+    "DPU"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Data processing unit (Wikipedia Category:Integrated circuits (article titles))"
+  },
+  {
+   "name": "network processor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Network processor (Wikipedia Category:Integrated circuits (article titles))"
+  },
+  {
+   "name": "LIF socket",
+   "aliases": [
+    "low insertion force socket"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Low insertion force (Wikipedia Category:Integrated circuits (article titles))"
+  },
+  {
+   "name": "12VHPWR connector",
+   "aliases": [
+    "12VHPWR"
+   ],
+   "judge": "heisenbug",
+   "evidence": "12VHPWR (Wikipedia Category:Computer buses (article titles))"
+  },
+  {
+   "name": "floppy drive connector",
+   "aliases": [
+    "floppy connector",
+    "floppy header"
+   ],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites Floppy disk drive interface (Wikipedia Category:Computer buses (article titles))"
+  },
+  {
+   "name": "SCSI connector",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SCSI connector (Wikipedia Category:Computer buses (article titles))"
+  },
+  {
+   "name": "U.2 connector",
+   "aliases": [
+    "U.2"
+   ],
+   "judge": "heisenbug",
+   "evidence": "U.2 (Wikipedia Category:Computer buses (article titles))"
+  },
+  {
+   "name": "EISA slot",
+   "aliases": [
+    "EISA",
+    "Extended Industry Standard Architecture slot"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Extended Industry Standard Architecture (Wikipedia Category:Computer buses (article titles))"
+  },
+  {
+   "name": "VESA Local Bus slot",
+   "aliases": [
+    "VLB slot",
+    "VESA Local Bus",
+    "VLB"
+   ],
+   "judge": "heisenbug",
+   "evidence": "VESA Local Bus (Wikipedia Category:Computer buses (article titles))"
+  },
+  {
+   "name": "processor direct slot",
+   "aliases": [
+    "PDS slot"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Processor direct slot (Wikipedia Category:Computer buses (article titles))"
+  },
+  {
+   "name": "feature connector",
+   "aliases": [
+    "VGA feature connector"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Feature connector (Wikipedia Category:Computer buses (article titles))"
+  },
+  {
+   "name": "clock port",
+   "aliases": [
+    "clockport"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Clock port (Wikipedia Category:Computer buses (article titles))"
+  },
+  {
+   "name": "multifunction card",
+   "aliases": [
+    "multi-I/O card"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Multifunction card (Wikipedia Category:Computer buses (article titles))"
+  },
+  {
+   "name": "disk restore card",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Disk restore card (Wikipedia Category:Computer buses (article titles))"
+  }
+ ],
+ "womm_candidates": [
+  "northbridge",
+  "southbridge",
+  "math coprocessor"
+ ],
+ "bitflip_candidates": [
+  "RAMDAC",
+  "feature connector",
+  "disk restore card"
+ ]
+}

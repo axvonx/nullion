@@ -1,0 +1,295 @@
+{
+ "cpu-register": [
+  {
+   "name": "program counter",
+   "aliases": [
+    "instruction pointer",
+    "instruction_pointer",
+    "IP register",
+    "EIP",
+    "RIP"
+   ],
+   "judge": "off-by-one",
+   "evidence": "2  ip register (kernel (head nouns: register, registers, pointer, counter, accumulator))"
+  },
+  {
+   "name": "stack pointer",
+   "aliases": [
+    "user stack pointer",
+    "stack register",
+    "ESP",
+    "RSP"
+   ],
+   "judge": "off-by-one",
+   "evidence": "7  stack pointer (src/linux (head nouns: register, registers, pointer, counter, accumulator))"
+  },
+  {
+   "name": "frame pointer",
+   "aliases": [
+    "base pointer",
+    "stack frame pointer",
+    "EBP",
+    "RBP"
+   ],
+   "judge": "npe",
+   "evidence": "2  read-only frame pointer (kernel (head nouns: register, registers, pointer, counter, accumulator))"
+  },
+  {
+   "name": "general-purpose register",
+   "aliases": [
+    "general purpose register",
+    "GPR register",
+    "integer register",
+    "GPR"
+   ],
+   "judge": "npe",
+   "evidence": "2  integer register (kernel (head nouns: register, registers, pointer, counter, accumulator))"
+  },
+  {
+   "name": "status register",
+   "aliases": [
+    "condition code register",
+    "flags register",
+    "FLAGS",
+    "EFLAGS",
+    "RFLAGS",
+    "CCR"
+   ],
+   "judge": "npe",
+   "evidence": "2  configuration status register (kernel (head nouns: register, registers, pointer, counter, accumulator))"
+  },
+  {
+   "name": "link register",
+   "aliases": [
+    "return address register",
+    "ra register"
+   ],
+   "judge": "npe",
+   "evidence": "2  ra register (src/linux (head nouns: register, registers, pointer, counter, accumulator))"
+  },
+  {
+   "name": "index register",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "2  index register (kernel (head nouns: register, registers, pointer, counter, accumulator))"
+  },
+  {
+   "name": "segment register",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "3  segment register (src/llvm (head nouns: register, registers, pointer, counter, accumulator))"
+  },
+  {
+   "name": "GS",
+   "aliases": [
+    "GS register"
+   ],
+   "judge": "race",
+   "evidence": "2  gs register (kernel (head nouns: register, registers, pointer, counter, accumulator))"
+  },
+  {
+   "name": "count register",
+   "aliases": [
+    "counter register",
+    "CTR"
+   ],
+   "judge": "race",
+   "evidence": "2  counter register (kernel (head nouns: register, registers, pointer, counter, accumulator))"
+  },
+  {
+   "name": "thread pointer",
+   "aliases": [
+    "thread register"
+   ],
+   "judge": "race",
+   "evidence": "2  thread register (kernel (head nouns: register, registers, pointer, counter, accumulator))"
+  },
+  {
+   "name": "global pointer",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "3  global pointer (src/llvm (head nouns: register, registers, pointer, counter, accumulator))"
+  },
+  {
+   "name": "control register",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "2  device control register (kernel (head nouns: register, registers, pointer, counter, accumulator))"
+  },
+  {
+   "name": "system register",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "2  following system register (kernel (head nouns: register, registers, pointer, counter, accumulator))"
+  },
+  {
+   "name": "special-purpose register",
+   "aliases": [
+    "special register",
+    "special purpose register"
+   ],
+   "judge": "race",
+   "evidence": "3  special register (src/llvm (head nouns: register, registers, pointer, counter, accumulator))"
+  },
+  {
+   "name": "CR3",
+   "aliases": [
+    "CR3 register"
+   ],
+   "judge": "leak",
+   "evidence": "2  cr3 register (kernel (head nouns: register, registers, pointer, counter, accumulator))"
+  },
+  {
+   "name": "system control register",
+   "aliases": [
+    "SCTLR",
+    "SCTLR_EL1"
+   ],
+   "judge": "heisenbug",
+   "evidence": "2  system control register (kernel (head nouns: register, registers, pointer, counter, accumulator))"
+  },
+  {
+   "name": "MPIDR_EL1",
+   "aliases": [
+    "MPIDR",
+    "MPIDR register"
+   ],
+   "judge": "heisenbug",
+   "evidence": "2  mpidr register (kernel (head nouns: register, registers, pointer, counter, accumulator))"
+  },
+  {
+   "name": "CPU ID register",
+   "aliases": [
+    "architected ID register",
+    "feature register"
+   ],
+   "judge": "heisenbug",
+   "evidence": "2  architected id register (kernel (head nouns: register, registers, pointer, counter, accumulator))"
+  },
+  {
+   "name": "FSCR",
+   "aliases": [
+    "FSCR register",
+    "Facility Status and Control Register"
+   ],
+   "judge": "heisenbug",
+   "evidence": "2  fscr register (kernel (head nouns: register, registers, pointer, counter, accumulator))"
+  },
+  {
+   "name": "FPCR",
+   "aliases": [
+    "FPCR register",
+    "floating-point control register"
+   ],
+   "judge": "heisenbug",
+   "evidence": "2  fpcr register (kernel (head nouns: register, registers, pointer, counter, accumulator))"
+  },
+  {
+   "name": "floating-point register",
+   "aliases": [
+    "floating point register",
+    "FPU register"
+   ],
+   "judge": "npe",
+   "evidence": "2  fpu register (kernel (head nouns: register, registers, pointer, counter, accumulator))"
+  },
+  {
+   "name": "x87 stack register",
+   "aliases": [
+    "x87 register",
+    "ST0"
+   ],
+   "judge": "race",
+   "evidence": "2  x87 register (src/windows-driver-docs (head nouns: register, registers, pointer, counter, accumulator))"
+  },
+  {
+   "name": "XMM0",
+   "aliases": [
+    "XMM register",
+    "SSE register",
+    "YMM0",
+    "ZMM0",
+    "XMM"
+   ],
+   "judge": "race",
+   "evidence": "3  xmm register (src/llvm (head nouns: register, registers, pointer, counter, accumulator))"
+  },
+  {
+   "name": "MMX register",
+   "aliases": [
+    "MM0"
+   ],
+   "judge": "race",
+   "evidence": "2  mmx register (src/llvm (head nouns: register, registers, pointer, counter, accumulator))"
+  },
+  {
+   "name": "vector register",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "3  vector register (src/linux (head nouns: register, registers, pointer, counter, accumulator))"
+  },
+  {
+   "name": "mask register",
+   "aliases": [
+    "predicate register",
+    "SVE predicate register"
+   ],
+   "judge": "race",
+   "evidence": "5  mask register (src/llvm (head nouns: register, registers, pointer, counter, accumulator))"
+  },
+  {
+   "name": "tile register",
+   "aliases": [
+    "TMM0"
+   ],
+   "judge": "heisenbug",
+   "evidence": "2  tile register (src/llvm (head nouns: register, registers, pointer, counter, accumulator))"
+  },
+  {
+   "name": "data register",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "3  data register (src/linux (head nouns: register, registers, pointer, counter, accumulator))"
+  },
+  {
+   "name": "address register",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "2  address register (src/linux (head nouns: register, registers, pointer, counter, accumulator))"
+  },
+  {
+   "name": "base register",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "3  base register (src/llvm (head nouns: register, registers, pointer, counter, accumulator))"
+  },
+  {
+   "name": "shadow stack pointer",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "2  shadow stack pointer (src/linux (head nouns: register, registers, pointer, counter, accumulator))"
+  },
+  {
+   "name": "bank register",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "2  bank register (kernel (head nouns: register, registers, pointer, counter, accumulator))"
+  },
+  {
+   "name": "Z register",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "5  z register (src/mame (head nouns: register, registers, pointer, counter, accumulator))"
+  }
+ ],
+ "womm_candidates": [
+  "CR3",
+  "link register",
+  "XMM0"
+ ],
+ "bitflip_candidates": [
+  "Z register",
+  "tile register",
+  "shadow stack pointer"
+ ]
+}

@@ -1,0 +1,2129 @@
+{
+ "killed-by-microsoft": [
+  {
+   "name": "Windows 1.0",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Windows 1.0 (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  {
+   "name": "Windows 2.0",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Windows 2.0 (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  {
+   "name": "Windows 2.1",
+   "aliases": [
+    "Windows/286",
+    "Windows/386"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Windows 2.1 (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  {
+   "name": "Windows 3.0",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Windows 3.0 (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  {
+   "name": "Windows 3.1",
+   "aliases": [
+    "Windows 3.11"
+   ],
+   "judge": "npe",
+   "evidence": "Windows 3.1 (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  {
+   "name": "Windows for Workgroups",
+   "aliases": [
+    "Windows for Workgroups 3.11",
+    "WfW 3.11"
+   ],
+   "judge": "race",
+   "evidence": "Windows for Workgroups 3.11 (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  {
+   "name": "Windows 9x",
+   "aliases": [
+    "Win9x"
+   ],
+   "judge": "leak",
+   "evidence": "Windows 9x (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  {
+   "name": "Windows 95",
+   "aliases": [
+    "Win95"
+   ],
+   "judge": "npe",
+   "evidence": "Microsoft Flight Simulator for Windows 95 (Wikipedia Category:Microsoft games (article titles))"
+  },
+  {
+   "name": "Windows 98",
+   "aliases": [
+    "Win98"
+   ],
+   "judge": "npe",
+   "evidence": "Windows 98 (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  {
+   "name": "Windows ME",
+   "aliases": [
+    "Windows Me",
+    "Windows Millennium Edition",
+    "Millennium Edition"
+   ],
+   "judge": "npe",
+   "evidence": "Windows ME (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  {
+   "name": "Windows NT",
+   "aliases": [
+    "WinNT"
+   ],
+   "judge": "leak",
+   "evidence": "Windows NT (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  {
+   "name": "Windows NT 3.1",
+   "aliases": [
+    "NT 3.1"
+   ],
+   "judge": "race",
+   "evidence": "Windows NT 3.1 (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  {
+   "name": "Windows NT 3.5",
+   "aliases": [
+    "NT 3.5"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Windows NT 3.5 (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  {
+   "name": "Windows NT 3.51",
+   "aliases": [
+    "NT 3.51"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Windows NT 3.51 (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  {
+   "name": "Windows NT 4.0",
+   "aliases": [
+    "NT 4.0",
+    "NT4"
+   ],
+   "judge": "leak",
+   "evidence": "Windows NT 4.0 (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  {
+   "name": "Windows 2000",
+   "aliases": [
+    "Win2k"
+   ],
+   "judge": "npe",
+   "evidence": "Windows 2000 (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  {
+   "name": "Windows XP",
+   "aliases": [
+    "WinXP"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Windows XP (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  {
+   "name": "Windows Fundamentals for Legacy PCs",
+   "aliases": [
+    "WinFLP"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Windows Fundamentals for Legacy PCs (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  {
+   "name": "Windows Vista",
+   "aliases": [
+    "Vista"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Windows Vista (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  {
+   "name": "Windows 7",
+   "aliases": [
+    "Win7"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Windows 7 (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  {
+   "name": "Windows 8",
+   "aliases": [
+    "Win8"
+   ],
+   "judge": "npe",
+   "evidence": "Windows 8 (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  {
+   "name": "Windows 8.1",
+   "aliases": [
+    "Win8.1"
+   ],
+   "judge": "leak",
+   "evidence": "Windows 8.1 (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  {
+   "name": "Windows 10",
+   "aliases": [
+    "Win10"
+   ],
+   "judge": "npe",
+   "evidence": "Windows 10 (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  {
+   "name": "Windows RT",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Windows RT (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  {
+   "name": "Windows Server 2003",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Windows Server 2003 (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  {
+   "name": "Windows Server 2008",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Windows Server 2008 (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  {
+   "name": "Windows Server 2012",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Windows Server 2012 (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  {
+   "name": "Windows CE",
+   "aliases": [
+    "WinCE"
+   ],
+   "judge": "leak",
+   "evidence": "Windows CE (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  {
+   "name": "Windows Embedded",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Windows Embedded (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  {
+   "name": "Windows Mobile",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Windows Mobile (Wikipedia Category:Microsoft games (article titles))"
+  },
+  {
+   "name": "Windows Phone",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Windows Phone (Wikipedia Category:Microsoft games (article titles))"
+  },
+  {
+   "name": "MS-DOS",
+   "aliases": [
+    "SB-DOS",
+    "COMPAQ-DOS",
+    "NCR-DOS",
+    "Z-DOS"
+   ],
+   "judge": "npe",
+   "evidence": "MS-DOS (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  {
+   "name": "86-DOS",
+   "aliases": [
+    "QDOS"
+   ],
+   "judge": "race",
+   "evidence": "86-DOS (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  {
+   "name": "MSX-DOS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MSX-DOS (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  {
+   "name": "Singularity",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Singularity (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  {
+   "name": "Xenix",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Xenix (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  {
+   "name": "Zune",
+   "aliases": [
+    "Zune software"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Zune (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  {
+   "name": "Zune Marketplace",
+   "aliases": [
+    "Zune Music Pass"
+   ],
+   "judge": "race",
+   "evidence": "Zune Marketplace (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  {
+   "name": "Kinect",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Kinect (Wikipedia Category:Microsoft games (article titles))"
+  },
+  {
+   "name": "Azure Kinect",
+   "aliases": [
+    "Azure Kinect DK"
+   ],
+   "judge": "race",
+   "evidence": "Azure Kinect (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  {
+   "name": "Nokia Lumia",
+   "aliases": [
+    "Lumia",
+    "Microsoft Lumia"
+   ],
+   "judge": "leak",
+   "evidence": "Nokia Lumia (Wikipedia Category:Microsoft games (article titles))"
+  },
+  {
+   "name": "Microsoft Band",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Microsoft Band (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  {
+   "name": "Microsoft Kin",
+   "aliases": [
+    "Kin One",
+    "Kin Two"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Microsoft Kin (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  {
+   "name": "SideWinder",
+   "aliases": [
+    "Microsoft SideWinder"
+   ],
+   "judge": "race",
+   "evidence": "Microsoft SideWinder (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  {
+   "name": "Xbox 360",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Xbox One",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Surface RT",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Surface Duo",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Clippy",
+   "aliases": [
+    "Clippit",
+    "Office Assistant"
+   ],
+   "judge": "off-by-one",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Charms bar",
+   "aliases": [
+    "Charms"
+   ],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "3D Pinball",
+   "aliases": [
+    "Space Cadet",
+    "3D Pinball Space Cadet"
+   ],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "1 vs. 100",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites 1 vs. 100 (2009 video game) (Wikipedia Category:Microsoft games (article titles))"
+  },
+  {
+   "name": "3D Movie Maker",
+   "aliases": [
+    "Microsoft 3D Movie Maker"
+   ],
+   "judge": "heisenbug",
+   "evidence": "3D Movie Maker (Wikipedia Category:Microsoft games (article titles))"
+  },
+  {
+   "name": "Age of Empires Online",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Age of Empires Online (Wikipedia Category:Microsoft games (article titles))"
+  },
+  {
+   "name": "Age of Empires: Castle Siege",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Age of Empires: Castle Siege (Wikipedia Category:Microsoft games (article titles))"
+  },
+  {
+   "name": "Age of Empires: World Domination",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Age of Empires: World Domination (Wikipedia Category:Microsoft games (article titles))"
+  },
+  {
+   "name": "Call of Duty: Warzone Mobile",
+   "aliases": [
+    "Warzone Mobile"
+   ],
+   "judge": "race",
+   "evidence": "Call of Duty: Warzone Mobile (Wikipedia Category:Microsoft games (article titles))"
+  },
+  {
+   "name": "Chess Titans",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Chess Titans (Wikipedia Category:Microsoft games (article titles))"
+  },
+  {
+   "name": "Microsoft Combat Flight Simulator",
+   "aliases": [
+    "Combat Flight Simulator",
+    "Combat Flight Simulator 2",
+    "Combat Flight Simulator 3"
+   ],
+   "judge": "race",
+   "evidence": "Combat Flight Simulator 2 (Wikipedia Category:Microsoft games (article titles))"
+  },
+  {
+   "name": "Creative Writer",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Creative Writer (Wikipedia Category:Microsoft games (article titles))"
+  },
+  {
+   "name": "DONKEY.BAS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DONKEY.BAS (Wikipedia Category:Microsoft games (article titles))"
+  },
+  {
+   "name": "Game Room",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Game Room (Wikipedia Category:Microsoft games (article titles))"
+  },
+  {
+   "name": "Gears Pop!",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Gears Pop! (Wikipedia Category:Microsoft games (article titles))"
+  },
+  {
+   "name": "Hover!",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Hover! (Wikipedia Category:Microsoft games (article titles))"
+  },
+  {
+   "name": "InkBall",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "InkBall (Wikipedia Category:Microsoft games (article titles))"
+  },
+  {
+   "name": "JezzBall",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "JezzBall (Wikipedia Category:Microsoft games (article titles))"
+  },
+  {
+   "name": "Rodent's Revenge",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Rodent's Revenge (Wikipedia Category:Microsoft games (article titles))"
+  },
+  {
+   "name": "SkiFree",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "SkiFree (Wikipedia Category:Microsoft games (article titles))"
+  },
+  {
+   "name": "Links",
+   "aliases": [
+    "Links 2001",
+    "Links 2003",
+    "Links Extreme",
+    "Links LS 2000"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Links (series) (Wikipedia Category:Microsoft games (article titles))"
+  },
+  {
+   "name": "Microsoft Adventure",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Microsoft Adventure (Wikipedia Category:Microsoft games (article titles))"
+  },
+  {
+   "name": "Microsoft Ants",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Microsoft Ants (Wikipedia Category:Microsoft games (article titles))"
+  },
+  {
+   "name": "Microsoft Arcade",
+   "aliases": [
+    "Microsoft Return of Arcade",
+    "Microsoft Revenge of Arcade"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Microsoft Arcade (Wikipedia Category:Microsoft games (article titles))"
+  },
+  {
+   "name": "Microsoft Baseball",
+   "aliases": [
+    "Microsoft Baseball 2000",
+    "Microsoft Baseball 2001"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Microsoft Baseball 2000 (Wikipedia Category:Microsoft games (article titles))"
+  },
+  {
+   "name": "Microsoft Entertainment Pack",
+   "aliases": [
+    "Windows Entertainment Pack",
+    "The Best of Microsoft Entertainment Pack"
+   ],
+   "judge": "race",
+   "evidence": "Microsoft Entertainment Pack (Wikipedia Category:Microsoft games (article titles))"
+  },
+  {
+   "name": "Microsoft Flight",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Microsoft Flight (Wikipedia Category:Microsoft games (article titles))"
+  },
+  {
+   "name": "Microsoft Golf",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Microsoft Golf (Wikipedia Category:Microsoft games (article titles))"
+  },
+  {
+   "name": "Microsoft Home",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Microsoft Home (Wikipedia Category:Microsoft games (article titles))"
+  },
+  {
+   "name": "Microsoft International Soccer 2000",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Microsoft International Soccer 2000 (Wikipedia Category:Microsoft games (article titles))"
+  },
+  {
+   "name": "Microsoft Pinball Arcade",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Microsoft Pinball Arcade (Wikipedia Category:Microsoft games (article titles))"
+  },
+  {
+   "name": "Microsoft Space Simulator",
+   "aliases": [
+    "Space Simulator"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Microsoft Space Simulator (Wikipedia Category:Microsoft games (article titles))"
+  },
+  {
+   "name": "Microsoft Train Simulator",
+   "aliases": [
+    "Train Simulator"
+   ],
+   "judge": "race",
+   "evidence": "Microsoft Train Simulator (Wikipedia Category:Microsoft games (article titles))"
+  },
+  {
+   "name": "Midtown Madness",
+   "aliases": [
+    "Midtown Madness 2",
+    "Midtown Madness 3"
+   ],
+   "judge": "race",
+   "evidence": "Midtown Madness (Wikipedia Category:Microsoft games (article titles))"
+  },
+  {
+   "name": "Mighty Doom",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Mighty Doom (Wikipedia Category:Microsoft games (article titles))"
+  },
+  {
+   "name": "Minecraft Earth",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Minecraft Earth (Wikipedia Category:Microsoft games (article titles))"
+  },
+  {
+   "name": "Monster Truck Madness",
+   "aliases": [
+    "Monster Truck Madness 2"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Monster Truck Madness (Wikipedia Category:Microsoft games (article titles))"
+  },
+  {
+   "name": "Motocross Madness",
+   "aliases": [
+    "Motocross Madness 2"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Motocross Madness (1998 video game) (Wikipedia Category:Microsoft games (article titles))"
+  },
+  {
+   "name": "NBA Inside Drive",
+   "aliases": [
+    "NBA Inside Drive 2004"
+   ],
+   "judge": "heisenbug",
+   "evidence": "NBA Inside Drive (Wikipedia Category:Microsoft games (article titles))"
+  },
+  {
+   "name": "NFL Fever",
+   "aliases": [
+    "NFL Fever 2000",
+    "NFL Fever 2002",
+    "NFL Fever 2003",
+    "NFL Fever 2004"
+   ],
+   "judge": "heisenbug",
+   "evidence": "NFL Fever 2000 (Wikipedia Category:Microsoft games (article titles))"
+  },
+  {
+   "name": "XSN Sports",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "XSN Sports (Wikipedia Category:Microsoft games (article titles))"
+  },
+  {
+   "name": "Project Spark",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Project Spark (Wikipedia Category:Microsoft games (article titles))"
+  },
+  {
+   "name": "Purble Place",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Purble Place (Wikipedia Category:Microsoft games (article titles))"
+  },
+  {
+   "name": "Mahjong Titans",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Mahjong Titans (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  {
+   "name": "Internet Backgammon",
+   "aliases": [
+    "Internet Checkers",
+    "Internet Spades",
+    "Internet Games"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Internet-Backgammon (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  {
+   "name": "ATL Server",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ATL Server (Wikipedia Category:Microsoft development tools (article titles))"
+  },
+  {
+   "name": "Active Platform",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Active Platform (Wikipedia Category:Microsoft development tools (article titles))"
+  },
+  {
+   "name": "Application Center Test",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Application Center Test (Wikipedia Category:Microsoft development tools (article titles))"
+  },
+  {
+   "name": "CLR Profiler",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CLR Profiler (Wikipedia Category:Microsoft development tools (article titles))"
+  },
+  {
+   "name": "CodeView",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CodeView (Wikipedia Category:Microsoft development tools (article titles))"
+  },
+  {
+   "name": "XACT",
+   "aliases": [
+    "Cross-platform Audio Creation Tool"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Cross-platform Audio Creation Tool (Wikipedia Category:Microsoft development tools (article titles))"
+  },
+  {
+   "name": "FoxPro",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "FoxPro (Wikipedia Category:Microsoft development tools (article titles))"
+  },
+  {
+   "name": "Visual FoxPro",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Visual FoxPro (Wikipedia Category:Microsoft development tools (article titles))"
+  },
+  {
+   "name": "Managed DirectX",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Managed DirectX (Wikipedia Category:Microsoft development tools (article titles))"
+  },
+  {
+   "name": "Managed Extensions for C++",
+   "aliases": [
+    "Managed C++"
+   ],
+   "judge": "race",
+   "evidence": "Managed Extensions for C++ (Wikipedia Category:Microsoft development tools (article titles))"
+  },
+  {
+   "name": "Microsoft BASIC",
+   "aliases": [
+    "Microsoft Basic 1.0",
+    "MS BASIC"
+   ],
+   "judge": "leak",
+   "evidence": "Microsoft BASIC (Wikipedia Category:Microsoft development tools (article titles))"
+  },
+  {
+   "name": "Microsoft Chrome",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Microsoft Chrome (Wikipedia Category:Microsoft development tools (article titles))"
+  },
+  {
+   "name": "Microsoft Delta",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Microsoft Delta (Wikipedia Category:Microsoft development tools (article titles))"
+  },
+  {
+   "name": "MACRO-80",
+   "aliases": [
+    "Microsoft MACRO-80"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Microsoft MACRO-80 (Wikipedia Category:Microsoft development tools (article titles))"
+  },
+  {
+   "name": "Microsoft Pascal",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Microsoft Pascal (Wikipedia Category:Microsoft development tools (article titles))"
+  },
+  {
+   "name": "Microsoft Robotics Developer Studio",
+   "aliases": [
+    "Robotics Studio"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Microsoft Robotics Developer Studio (Wikipedia Category:Microsoft development tools (article titles))"
+  },
+  {
+   "name": "Microsoft Solutions Framework",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Microsoft Solutions Framework (Wikipedia Category:Microsoft development tools (article titles))"
+  },
+  {
+   "name": "Microsoft Visual Programming Language",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Microsoft Visual Programming Language (Wikipedia Category:Microsoft development tools (article titles))"
+  },
+  {
+   "name": "Visual SourceSafe",
+   "aliases": [
+    "Microsoft Visual SourceSafe",
+    "SourceSafe",
+    "VSS"
+   ],
+   "judge": "race",
+   "evidence": "Microsoft Visual SourceSafe (Wikipedia Category:Microsoft development tools (article titles))"
+  },
+  {
+   "name": "Visual Studio Express",
+   "aliases": [
+    "Microsoft Visual Studio Express"
+   ],
+   "judge": "leak",
+   "evidence": "Microsoft Visual Studio Express (Wikipedia Category:Microsoft development tools (article titles))"
+  },
+  {
+   "name": "WebMatrix",
+   "aliases": [
+    "Microsoft WebMatrix"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Microsoft WebMatrix (Wikipedia Category:Microsoft development tools (article titles))"
+  },
+  {
+   "name": "XNA",
+   "aliases": [
+    "Microsoft XNA",
+    "XNA Game Studio"
+   ],
+   "judge": "race",
+   "evidence": "Microsoft XNA (Wikipedia Category:Microsoft development tools (article titles))"
+  },
+  {
+   "name": "QuickC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "QuickC (Wikipedia Category:Microsoft development tools (article titles))"
+  },
+  {
+   "name": "Speech Application SDK",
+   "aliases": [
+    "SASDK"
+   ],
+   "judge": "heisenbug",
+   "evidence": "SASDK (Wikipedia Category:Microsoft development tools (article titles))"
+  },
+  {
+   "name": "Sandcastle",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Sandcastle (software) (Wikipedia Category:Microsoft development tools (article titles))"
+  },
+  {
+   "name": "Spec Explorer",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Spec Explorer (Wikipedia Category:Microsoft development tools (article titles))"
+  },
+  {
+   "name": "Visual Basic 6",
+   "aliases": [
+    "Visual Basic (classic)",
+    "VB6",
+    "Classic Visual Basic"
+   ],
+   "judge": "leak",
+   "evidence": "Visual Basic (classic) (Wikipedia Category:Microsoft development tools (article titles))"
+  },
+  {
+   "name": "Visual InterDev",
+   "aliases": [
+    "InterDev"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Visual InterDev (Wikipedia Category:Microsoft development tools (article titles))"
+  },
+  {
+   "name": "Visual J#",
+   "aliases": [
+    "Visual J Sharp",
+    "J#"
+   ],
+   "judge": "race",
+   "evidence": "Visual J Sharp (Wikipedia Category:Microsoft development tools (article titles))"
+  },
+  {
+   "name": "Visual J++",
+   "aliases": [
+    "J++"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Visual J Sharp (Wikipedia Category:Microsoft development tools (article titles))"
+  },
+  {
+   "name": "Visual Studio Lab Management",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Visual Studio Lab Management (Wikipedia Category:Microsoft development tools (article titles))"
+  },
+  {
+   "name": "Visual Test",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Visual Test (Wikipedia Category:Microsoft development tools (article titles))"
+  },
+  {
+   "name": "Web Platform Installer",
+   "aliases": [
+    "WebPI"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Web Platform Installer (Wikipedia Category:Microsoft development tools (article titles))"
+  },
+  {
+   "name": "Altair BASIC",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Altair BASIC (Wikipedia Category:Microsoft programming languages (article titles))"
+  },
+  {
+   "name": "Amiga Basic",
+   "aliases": [
+    "AmigaBASIC"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Amiga Basic (Wikipedia Category:Microsoft programming languages (article titles))"
+  },
+  {
+   "name": "Applesoft BASIC",
+   "aliases": [
+    "Applesoft"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Applesoft BASIC (Wikipedia Category:Microsoft programming languages (article titles))"
+  },
+  {
+   "name": "Atari Microsoft BASIC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Atari Microsoft BASIC (Wikipedia Category:Microsoft programming languages (article titles))"
+  },
+  {
+   "name": "Color BASIC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Color BASIC (Wikipedia Category:Microsoft programming languages (article titles))"
+  },
+  {
+   "name": "Disk Extended Color BASIC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Disk Extended Color BASIC (Wikipedia Category:Microsoft programming languages (article titles))"
+  },
+  {
+   "name": "Commodore BASIC",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Commodore BASIC (Wikipedia Category:Microsoft programming languages (article titles))"
+  },
+  {
+   "name": "GW-BASIC",
+   "aliases": [
+    "GWBASIC"
+   ],
+   "judge": "race",
+   "evidence": "GW-BASIC (Wikipedia Category:Microsoft programming languages (article titles))"
+  },
+  {
+   "name": "IBM BASIC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "IBM BASIC (Wikipedia Category:Microsoft programming languages (article titles))"
+  },
+  {
+   "name": "BASICA",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "BASICA (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  {
+   "name": "MBASIC",
+   "aliases": [
+    "BASIC-80"
+   ],
+   "judge": "heisenbug",
+   "evidence": "MBASIC (Wikipedia Category:Microsoft programming languages (article titles))"
+  },
+  {
+   "name": "Microsoft BASIC for Macintosh",
+   "aliases": [
+    "MS BASIC for Macintosh"
+   ],
+   "judge": "heisenbug",
+   "evidence": "MS BASIC for Macintosh (Wikipedia Category:Microsoft programming languages (article titles))"
+  },
+  {
+   "name": "MSX BASIC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MSX BASIC (Wikipedia Category:Microsoft programming languages (article titles))"
+  },
+  {
+   "name": "Spectravideo Extended BASIC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Spectravideo Extended BASIC (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  {
+   "name": "TRS-80 Level II BASIC",
+   "aliases": [
+    "Level II BASIC"
+   ],
+   "judge": "heisenbug",
+   "evidence": "TRS-80 Level II BASIC (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  {
+   "name": "QBasic",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "QBasic (Wikipedia Category:Microsoft programming languages (article titles))"
+  },
+  {
+   "name": "QuickBASIC",
+   "aliases": [
+    "Quick BASIC"
+   ],
+   "judge": "leak",
+   "evidence": "QBasic and QuickBASIC (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  {
+   "name": "TASC",
+   "aliases": [
+    "The AppleSoft Compiler"
+   ],
+   "judge": "heisenbug",
+   "evidence": "TASC (The AppleSoft Compiler) (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  {
+   "name": "WordBASIC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "WordBASIC (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  {
+   "name": "C/AL",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "C/AL (Wikipedia Category:Microsoft programming languages (article titles))"
+  },
+  {
+   "name": "IronRuby",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "IronRuby (Wikipedia Category:Microsoft programming languages (article titles))"
+  },
+  {
+   "name": "Team Foundation Server",
+   "aliases": [
+    "TFS",
+    "Visual Studio Team System"
+   ],
+   "judge": "leak",
+   "evidence": "Azure DevOps Server (formerly Team Foundation Server and Visual Studio Team System) (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  {
+   "name": "Visual Studio Online",
+   "aliases": [
+    "Visual Studio Team Services",
+    "Team Foundation Service",
+    "VSTS"
+   ],
+   "judge": "race",
+   "evidence": "VSTS Profiler (Wikipedia Category:Microsoft development tools (article titles))"
+  },
+  {
+   "name": "Microsoft Liquid Motion",
+   "aliases": [
+    "Liquid Motion"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Microsoft Liquid Motion (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  {
+   "name": "3D Builder",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "3D Builder (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  {
+   "name": "3D Scan",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "3D Scan (requires a Kinect for Xbox One sensor) (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  {
+   "name": "3D Viewer",
+   "aliases": [
+    "Microsoft 3D Viewer"
+   ],
+   "judge": "heisenbug",
+   "evidence": "3D Viewer (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  {
+   "name": "AltspaceVR",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "AltspaceVR (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  {
+   "name": "HoloStudio",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "HoloStudio (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  {
+   "name": "Paint 3D",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Paint 3D (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  {
+   "name": "Bing Bar",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Bing Bar (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  {
+   "name": "Flip",
+   "aliases": [
+    "Flipgrid"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Flip (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  {
+   "name": "Microsoft Comic Chat",
+   "aliases": [
+    "Comic Chat"
+   ],
+   "judge": "race",
+   "evidence": "Microsoft Comic Chat (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  {
+   "name": "Microsoft Math Solver",
+   "aliases": [
+    "Math Solver"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Microsoft Math Solver (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  {
+   "name": "Microsoft Pay",
+   "aliases": [
+    "Microsoft Wallet"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Microsoft Pay (mobile payment and digital wallet service) (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  {
+   "name": "Silverlight",
+   "aliases": [
+    "Microsoft Silverlight"
+   ],
+   "judge": "leak",
+   "evidence": "Microsoft Silverlight (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  {
+   "name": "Office Online",
+   "aliases": [
+    "Office Web Apps"
+   ],
+   "judge": "race",
+   "evidence": "Office Online (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  {
+   "name": "Skype",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Skype (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  {
+   "name": "Skype for Business",
+   "aliases": [
+    "Skype for Business Online"
+   ],
+   "judge": "leak",
+   "evidence": "Skype for Business (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  {
+   "name": "Skype Qik",
+   "aliases": [
+    "Qik"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Skype Qik (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  {
+   "name": "Yammer",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Yammer (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  {
+   "name": "Xbox Live Gold",
+   "aliases": [
+    "Xbox Gold"
+   ],
+   "judge": "leak",
+   "evidence": "Xbox Live Gold (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  {
+   "name": "Microsoft Anti-Virus",
+   "aliases": [
+    "MSAV"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Microsoft Anti-Virus (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  {
+   "name": "Microsoft Desktop Optimization Pack",
+   "aliases": [
+    "MDOP"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Microsoft Desktop Optimization Pack (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  {
+   "name": "Microsoft Security Essentials",
+   "aliases": [
+    "Security Essentials"
+   ],
+   "judge": "race",
+   "evidence": "Microsoft Security Essentials (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  {
+   "name": "PageDefrag",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PageDefrag (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  {
+   "name": "SyncToy",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SyncToy (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  {
+   "name": "Windows Live OneCare",
+   "aliases": [
+    "OneCare"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Windows Live OneCare (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  {
+   "name": "Windows SteadyState",
+   "aliases": [
+    "SteadyState"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Windows SteadyState (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  {
+   "name": "Microsoft Lens",
+   "aliases": [
+    "Office Lens"
+   ],
+   "judge": "race",
+   "evidence": "Microsoft Lens (mobile) (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  {
+   "name": "Office Mobile",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Office Mobile (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  {
+   "name": "Office Remote",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Office Remote (mobile) (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  {
+   "name": "Power Virtual Agents",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Power Virtual Agents (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  {
+   "name": "Microsoft Dynamics CRM",
+   "aliases": [
+    "Dynamics CRM"
+   ],
+   "judge": "race",
+   "evidence": "Microsoft Dynamics 365 Sales (previously Microsoft Dynamics CRM) (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  {
+   "name": "Microsoft BackOffice Server",
+   "aliases": [
+    "BackOffice"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Microsoft BackOffice Server (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  {
+   "name": "Microsoft Commerce Server",
+   "aliases": [
+    "Commerce Server"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Microsoft Commerce Server (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  {
+   "name": "Microsoft Content Management Server",
+   "aliases": [
+    "Content Management Server"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Microsoft Content Management Server (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  {
+   "name": "Microsoft Forefront",
+   "aliases": [
+    "Forefront"
+   ],
+   "judge": "race",
+   "evidence": "Microsoft Forefront (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  {
+   "name": "Forefront Identity Manager",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Forefront Identity Manager (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  {
+   "name": "Forefront Threat Management Gateway",
+   "aliases": [
+    "Microsoft Forefront Threat Management Gateway",
+    "Forefront TMG"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Microsoft Forefront Threat Management Gateway (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  {
+   "name": "Forefront Unified Access Gateway",
+   "aliases": [
+    "Microsoft Forefront Unified Access Gateway"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Microsoft Forefront Unified Access Gateway (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  {
+   "name": "Microsoft Identity Integration Server",
+   "aliases": [
+    "MIIS"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Microsoft Identity Integration Server (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  {
+   "name": "Microsoft Merchant Server",
+   "aliases": [
+    "Merchant Server"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Microsoft Merchant Server (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  {
+   "name": "PerformancePoint Server",
+   "aliases": [
+    "Microsoft Office PerformancePoint Server"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Microsoft Office PerformancePoint Server (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  {
+   "name": "Microsoft Office Project Portfolio Server",
+   "aliases": [
+    "Project Portfolio Server"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Microsoft Office Project Portfolio Server (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  {
+   "name": "Microsoft Site Server",
+   "aliases": [
+    "Site Server"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Microsoft Site Server (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  {
+   "name": "Microsoft Speech Server",
+   "aliases": [
+    "Speech Server"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Microsoft Speech Server (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  {
+   "name": "System Center Advisor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "System Center Advisor (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  {
+   "name": "System Center Essentials",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "System Center Essentials (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  {
+   "name": "Microsoft Virtual Server",
+   "aliases": [
+    "Virtual Server"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Microsoft Virtual Server (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  {
+   "name": "Search Server",
+   "aliases": [
+    "Microsoft Search Server"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Search Server (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  {
+   "name": "Microsoft Agent",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Microsoft Agent (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  {
+   "name": "Windows Chat",
+   "aliases": [
+    "WinChat"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Windows Chat (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  {
+   "name": "Windows Disk Defragmenter",
+   "aliases": [
+    "Disk Defragmenter"
+   ],
+   "judge": "race",
+   "evidence": "Windows Disk Defragmenter (succeeded by Defragment and Optimize Drives) (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  {
+   "name": "Windows Easy Transfer",
+   "aliases": [
+    "Files and Settings Transfer Wizard"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Windows Easy Transfer (formerly Files and Settings Transfer Wizard) (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  {
+   "name": "Windows Speech Recognition",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Windows Speech Recognition (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  {
+   "name": "Windows To Go",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Windows To Go (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  {
+   "name": "Microsoft Bob",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Microsoft Bob (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  {
+   "name": "Microsoft Plus!",
+   "aliases": [
+    "Plus! for Windows 95"
+   ],
+   "judge": "race",
+   "evidence": "Microsoft Plus! (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  {
+   "name": "Microsoft Publisher",
+   "aliases": [
+    "Publisher"
+   ],
+   "judge": "leak",
+   "evidence": "Microsoft Publisher (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  {
+   "name": "Microsoft Whiteboard",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Microsoft Whiteboard (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  {
+   "name": "Teams Live Chat",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Teams Live Chat (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  {
+   "name": "Dev Home",
+   "aliases": [
+    "Microsoft Dev Home"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Microsoft Dev Home (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  {
+   "name": "Movies & TV",
+   "aliases": [
+    "Microsoft Movies & TV",
+    "Films & TV"
+   ],
+   "judge": "race",
+   "evidence": "Microsoft Movies & TV (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  {
+   "name": "Outlook Lite",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Outlook Lite (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  {
+   "name": "Visual Studio App Center",
+   "aliases": [
+    "App Center"
+   ],
+   "judge": "race",
+   "evidence": "Visual Studio App Center (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  {
+   "name": "Windows Bridge for iOS",
+   "aliases": [
+    "Project Islandwood"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Windows Bridge for iOS (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  {
+   "name": "Windows Maps",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Windows Maps (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  {
+   "name": "Windows Subsystem for Android",
+   "aliases": [
+    "WSA"
+   ],
+   "judge": "race",
+   "evidence": "Windows Subsystem for Android (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  {
+   "name": "Hyper-V Server",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Hyper-V Server (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  {
+   "name": "Microsoft Delve",
+   "aliases": [
+    "Delve"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Microsoft Delve (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  {
+   "name": "Microsoft Stream (Classic)",
+   "aliases": [
+    "Microsoft Stream",
+    "Stream Classic"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Microsoft Stream (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  {
+   "name": "Windows Calendar",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Windows Calendar (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  {
+   "name": "Windows Mail",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Windows Mail (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  {
+   "name": "Windows Mixed Reality",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Windows Mixed Reality (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  {
+   "name": "Windows Server Essentials",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Windows Server Essentials (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  {
+   "name": "WordPad",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "WordPad (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  {
+   "name": "Xamarin",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Xamarin (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  {
+   "name": "Xbox Games Store",
+   "aliases": [
+    "Xbox 360 Marketplace",
+    "Xbox 360 Store"
+   ],
+   "judge": "race",
+   "evidence": "Xbox Games Store (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  {
+   "name": "Cortana",
+   "aliases": [
+    "Microsoft Cortana"
+   ],
+   "judge": "npe",
+   "evidence": "Microsoft Cortana (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  {
+   "name": "Microsoft Kaizala",
+   "aliases": [
+    "Kaizala"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Microsoft Kaizala (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  {
+   "name": "Atom",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Atom (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  {
+   "name": "Groove Music",
+   "aliases": [
+    "Xbox Music"
+   ],
+   "judge": "race",
+   "evidence": "Groove Music (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  {
+   "name": "Internet Explorer",
+   "aliases": [
+    "IE6",
+    "MSIE"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Internet Explorer (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  {
+   "name": "Windows Storage Server",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Windows Storage Server (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  {
+   "name": "Image Composite Editor",
+   "aliases": [
+    "Microsoft ICE"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Image Composite Editor (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  {
+   "name": "Microsoft Academic",
+   "aliases": [
+    "Microsoft Academic Search"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Microsoft Academic (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  {
+   "name": "Microsoft People",
+   "aliases": [
+    "Windows People app"
+   ],
+   "judge": "heisenbug",
+   "evidence": "People (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  {
+   "name": "EdgeHTML",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "EdgeHTML (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  {
+   "name": "Edge Legacy",
+   "aliases": [
+    "Microsoft Edge Legacy",
+    "Legacy Edge"
+   ],
+   "judge": "leak",
+   "evidence": "Microsoft Edge Legacy (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  {
+   "name": "Mixer",
+   "aliases": [
+    "Beam"
+   ],
+   "judge": "race",
+   "evidence": "Mixer (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  {
+   "name": "Remix 3D",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Remix 3D (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  {
+   "name": "Wunderlist",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wunderlist (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  {
+   "name": "HealthVault",
+   "aliases": [
+    "Microsoft HealthVault"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Microsoft HealthVault (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  {
+   "name": "Zo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Zo (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  {
+   "name": "Microsoft Classroom",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Microsoft Classroom (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  {
+   "name": "Windows MultiPoint Server",
+   "aliases": [
+    "MultiPoint Server"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Windows MultiPoint Server (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  {
+   "name": "CodePlex",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "CodePlex (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  {
+   "name": "Word Viewer",
+   "aliases": [
+    "Microsoft Word Viewer"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Microsoft Word Viewer (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  {
+   "name": "Photosynth",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PhotoSynth (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  {
+   "name": "So.cl",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "So.cl (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  {
+   "name": "Windows Essentials",
+   "aliases": [
+    "Windows Live Essentials"
+   ],
+   "judge": "race",
+   "evidence": "Windows Essentials (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  {
+   "name": "Windows Live Family Safety",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Windows Live (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  {
+   "name": "Outlook Hotmail Connector",
+   "aliases": [
+    "Microsoft Outlook Hotmail Connector"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Microsoft Outlook Hotmail Connector (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  {
+   "name": "Windows Photo Gallery",
+   "aliases": [
+    "Windows Live Photo Gallery"
+   ],
+   "judge": "race",
+   "evidence": "Windows Photo Gallery (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  {
+   "name": "Windows Live Mail",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Windows Live Mail (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  {
+   "name": "Windows Live Writer",
+   "aliases": [
+    "Live Writer"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Windows Live Writer (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  {
+   "name": "Windows Live Toolbar",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Windows Live Toolbar (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  {
+   "name": "Windows Live Mesh",
+   "aliases": [
+    "Live Mesh"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Windows Live Mesh (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  {
+   "name": "Windows Movie Maker",
+   "aliases": [
+    "Movie Maker"
+   ],
+   "judge": "leak",
+   "evidence": "3D Movie Maker (Wikipedia Category:Microsoft games (article titles))"
+  },
+  {
+   "name": "Xbox Fitness",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Xbox Fitness (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  {
+   "name": "InfoPath",
+   "aliases": [
+    "Microsoft InfoPath"
+   ],
+   "judge": "race",
+   "evidence": "Microsoft InfoPath (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  {
+   "name": "Sunrise Calendar",
+   "aliases": [
+    "Sunrise"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Sunrise Calendar (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  {
+   "name": "Tay",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Tay (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  {
+   "name": "Windows DVD Maker",
+   "aliases": [
+    "DVD Maker"
+   ],
+   "judge": "race",
+   "evidence": "Windows DVD Maker (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  {
+   "name": "Windows Journal",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Windows Journal (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  {
+   "name": "Windows Media Center",
+   "aliases": [
+    "Media Center"
+   ],
+   "judge": "race",
+   "evidence": "Windows Media Center (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  {
+   "name": "Acompli",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Acompli (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  {
+   "name": "Games for Windows – Live",
+   "aliases": [
+    "Games for Windows Live",
+    "GFWL"
+   ],
+   "judge": "race",
+   "evidence": "Games for Windows – Live (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  {
+   "name": "MapPoint",
+   "aliases": [
+    "Microsoft MapPoint"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Microsoft MapPoint (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  {
+   "name": "Office Picture Manager",
+   "aliases": [
+    "Microsoft Office Picture Manager"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Microsoft Office Picture Manager (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  {
+   "name": "TechNet",
+   "aliases": [
+    "Microsoft TechNet"
+   ],
+   "judge": "race",
+   "evidence": "Microsoft TechNet (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  {
+   "name": "MSN TV",
+   "aliases": [
+    "WebTV"
+   ],
+   "judge": "race",
+   "evidence": "MSN TV (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  {
+   "name": "Windows Home Server",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Windows Home Server (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  {
+   "name": "Windows SideShow",
+   "aliases": [
+    "SideShow"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Windows SideShow (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  {
+   "name": "Microsoft Hohm",
+   "aliases": [
+    "Hohm"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Hohm (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  {
+   "name": "Microsoft Expression Studio",
+   "aliases": [
+    "Expression Studio",
+    "Expression Blend"
+   ],
+   "judge": "race",
+   "evidence": "Microsoft Expression Studio (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  {
+   "name": "Microsoft Reader",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Microsoft Reader (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  {
+   "name": "Streets & Trips",
+   "aliases": [
+    "Microsoft Streets & Trips"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Microsoft Streets & Trips (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  {
+   "name": "Microsoft Works",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Microsoft Works (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  {
+   "name": "MSN Messenger",
+   "aliases": [
+    "Windows Live Messenger"
+   ],
+   "judge": "npe",
+   "evidence": "MSN Messenger (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  {
+   "name": "ProClarity",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ProClarity (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  {
+   "name": "Windows Desktop Gadgets",
+   "aliases": [
+    "Desktop Gadgets",
+    "Windows Sidebar"
+   ],
+   "judge": "race",
+   "evidence": "Windows Desktop Gadgets (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  {
+   "name": "Windows Live",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Windows Live OneCare (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  {
+   "name": "Microsoft Money",
+   "aliases": [
+    "MS Money"
+   ],
+   "judge": "race",
+   "evidence": "Microsoft Money (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  {
+   "name": "Windows CardSpace",
+   "aliases": [
+    "CardSpace"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Windows CardSpace (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  {
+   "name": "Windows Live Spaces",
+   "aliases": [
+    "MSN Spaces"
+   ],
+   "judge": "race",
+   "evidence": "Windows Live Spaces (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  {
+   "name": "Windows Virtual PC",
+   "aliases": [
+    "Virtual PC"
+   ],
+   "judge": "race",
+   "evidence": "Windows Virtual PC (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  {
+   "name": "Windows MultiPoint Mouse",
+   "aliases": [
+    "MultiPoint Mouse"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Windows MultiPoint Mouse (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  {
+   "name": "Encarta",
+   "aliases": [
+    "Microsoft Encarta"
+   ],
+   "judge": "leak",
+   "evidence": "Encarta (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  {
+   "name": "MSN Music",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MSN Music (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  {
+   "name": "Windows Messenger",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Windows Messenger (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  {
+   "name": "Microsoft Picture It!",
+   "aliases": [
+    "Picture It!"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Microsoft Picture It! (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  {
+   "name": "Microsoft Bookshelf",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Microsoft Bookshelf (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  {
+   "name": "Microsoft GIF Animator",
+   "aliases": [
+    "GIF Animator"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Microsoft GIF Animator (Wikipedia page: List of Microsoft software (list entries))"
+  },
+  {
+   "name": "Microsoft Write",
+   "aliases": [
+    "Windows Write"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Microsoft Write (Wikipedia page: List of Microsoft software (list entries))"
+  }
+ ],
+ "womm_candidates": [
+  "Microsoft Bob",
+  "Zune",
+  "Encarta"
+ ],
+ "bitflip_candidates": [
+  "DONKEY.BAS",
+  "Microsoft Comic Chat",
+  "Xenix"
+ ]
+}

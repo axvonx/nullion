@@ -1,0 +1,1239 @@
+{
+ "amd-microarchitecture": [
+  {
+   "name": "Zen",
+   "aliases": [
+    "Zen 1",
+    "Zen1"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Zen+",
+   "aliases": [
+    "Zen Plus"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Zen 2",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Zen 3",
+   "aliases": [
+    "Cerebrus"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Zen 3+",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Zen 4",
+   "aliases": [
+    "Persephone"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Zen 4c",
+   "aliases": [
+    "Dionysus"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Zen 5",
+   "aliases": [
+    "Nirvana"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Zen 5c",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Zen 6",
+   "aliases": [
+    "Morpheus"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "K5",
+   "aliases": [
+    "AMD K5",
+    "SSA5",
+    "5k86"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "K6",
+   "aliases": [
+    "AMD K6",
+    "NX686",
+    "Little Foot"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "K6-2",
+   "aliases": [
+    "AMD K6-2",
+    "K6-2+",
+    "K6-2-P",
+    "Chompers",
+    "CXT"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "K6-III",
+   "aliases": [
+    "AMD K6-III",
+    "Sharptooth",
+    "K6-III+",
+    "K6-III-P",
+    "K6-3"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "K7",
+   "aliases": [
+    "AMD K7"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "K8",
+   "aliases": [
+    "AMD K8"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "K9",
+   "aliases": [
+    "AMD K9"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "K10",
+   "aliases": [
+    "AMD 10h",
+    "Family 10h",
+    "K10.5",
+    "Greyhound"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Family 11h",
+   "aliases": [
+    "AMD 11h",
+    "Griffin",
+    "AMD Family 11h"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "K12",
+   "aliases": [
+    "AMD K12"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Bulldozer",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Piledriver",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Steamroller",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Excavator",
+   "aliases": [
+    "Excavator+"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Bobcat",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Jaguar",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Puma",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Argon",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Pluto",
+   "aliases": [
+    "Orion",
+    "K75"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Thunderbird",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Spitfire",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Morgan",
+   "aliases": [
+    "Camaro",
+    "Mobile Morgan"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Applebred",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Palomino",
+   "aliases": [
+    "Mobile Palomino",
+    "Corvette"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Thoroughbred",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Barton",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Thorton",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SledgeHammer",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ClawHammer",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Newcastle",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Dublin",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Paris",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Winchester",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Lancaster",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "San Diego",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Venice",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Palermo",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Manchester",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Toledo",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Taylor",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Windsor",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Brisbane",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Orleans",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Manila",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sparta",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Santa Rosa",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Santa Ana",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Troy",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Athens",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Denmark",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Italy",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Egypt",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Venus",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Odessa",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Newark",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sonora",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Albany",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Roma",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Keene",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Richmond",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Trinidad",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Barcelona",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Agena",
+   "aliases": [
+    "Agena FX"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Toliman",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Kuma",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Rana",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Spica",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Budapest",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Shanghai",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Magny-Cours",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Suzuka",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Istanbul",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Lisbon",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Thuban",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Zosma",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Deneb",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Propus",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Heka",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Callisto",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Regor",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Caspian",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Champlain",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Geneva",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Llano",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Zambezi",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Vishera",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Zurich",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Valencia",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Interlagos",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Delhi",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Seoul",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Abu Dhabi",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Warsaw",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Toronto",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Trinity",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Richland",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Kaveri",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Godavari",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Carrizo",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Bristol Ridge",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Stoney Ridge",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Ontario",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Zacate",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Kabini",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Temash",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Kyoto",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Beema",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mullins",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Raven Ridge",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Picasso",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Dalí",
+   "aliases": [
+    "Dali"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Renoir",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Cezanne",
+   "aliases": [
+    "Cézanne"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Rembrandt",
+   "aliases": [
+    "Rembrandt-R"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Mendocino",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Phoenix",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Strix Point",
+   "aliases": [
+    "Strix"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Strix Halo",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Krackan Point",
+   "aliases": [
+    "Krackan"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Thoroughbred",
+   "aliases": [
+    "Thoroughbred-B"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Thorton",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Barton",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Paris",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Palermo",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Manila",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sparta",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Brisbane",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Sargas",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Regor",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Piledriver",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Trinity",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Richland",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Kabini",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Dublin",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Georgetown",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sonora",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Albany",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Roma",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Keene",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sherman",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sable",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Huron",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Caspian",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Spitfire",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Morgan",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Applebred",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Camaro",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Lancaster",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Richmond",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Taylor",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Trinidad",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Tyler",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Griffin",
+   "aliases": [
+    "Lion"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Conesus",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Champlain",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Geneva",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "K5",
+   "aliases": [
+    "5k86",
+    "SSA/5"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Abu Dhabi",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Agena",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Argon",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Bald Eagle",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Barcelona",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Beema",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Bristol Ridge",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Callisto",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Carrizo",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Cezanne",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "ClawHammer",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Dali",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Deneb",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Desna",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Godavari",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Heka",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Interlagos",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Istanbul",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Kaveri",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Krackan Point",
+   "aliases": [
+    "Krackan"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Kuma",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Lisbon",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Little Foot",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Llano",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Magny-Cours",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Manchester",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Mendocino",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Mullins",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Newcastle",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Ontario",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Orleans",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Palomino",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Phoenix",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Picasso",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Pluto",
+   "aliases": [
+    "Orion"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Propus",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Rana",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Raven Ridge",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Rembrandt",
+   "aliases": [
+    "Rembrandt-R"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Renoir",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "San Diego",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Santa Rosa",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Shanghai",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Sharptooth",
+   "aliases": [
+    "K6-III"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SledgeHammer",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Steppe Eagle",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Stoney Ridge",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Strix Halo",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Strix Point",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Thuban",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Thunderbird",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Toledo",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Toliman",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Toronto",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Venice",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Vishera",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Winchester",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Windsor",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Zacate",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Zambezi",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Zen 2",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Zosma",
+   "aliases": [],
+   "judge": "heisenbug"
+  }
+ ]
+}

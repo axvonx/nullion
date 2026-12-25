@@ -1,0 +1,909 @@
+{
+ "amd-microarchitecture": [
+  {
+   "name": "Zen",
+   "aliases": [
+    "Zen 1",
+    "Zen1"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Zen (first generation) (Wikipedia Category:AMD microarchitectures (article titles))"
+  },
+  {
+   "name": "Zen+",
+   "aliases": [
+    "Zen Plus"
+   ],
+   "judge": "npe",
+   "evidence": "Zen (first generation) (Wikipedia Category:AMD microarchitectures (article titles))"
+  },
+  {
+   "name": "Zen 2",
+   "aliases": [
+    "Zen2"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Zen 2 (Wikipedia Category:AMD microarchitectures (article titles))"
+  },
+  {
+   "name": "Zen 3",
+   "aliases": [
+    "Zen3"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Zen 3 (Wikipedia Category:AMD microarchitectures (article titles))"
+  },
+  {
+   "name": "Zen 3+",
+   "aliases": [
+    "Zen3+"
+   ],
+   "judge": "leak",
+   "evidence": "Zen 3 (Wikipedia Category:AMD microarchitectures (article titles))"
+  },
+  {
+   "name": "Zen 4",
+   "aliases": [
+    "Zen4"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Zen 4 (Wikipedia Category:AMD microarchitectures (article titles))"
+  },
+  {
+   "name": "Zen 4c",
+   "aliases": [
+    "Zen4c"
+   ],
+   "judge": "leak",
+   "evidence": "Bergamo Epyc 9704 series (server, Zen 4c cores) (Wikipedia page: List of AMD processors (list entries))"
+  },
+  {
+   "name": "Zen 5",
+   "aliases": [
+    "Zen5"
+   ],
+   "judge": "npe",
+   "evidence": "Zen 5 (Wikipedia Category:AMD microarchitectures (article titles))"
+  },
+  {
+   "name": "Zen 5c",
+   "aliases": [
+    "Zen5c"
+   ],
+   "judge": "leak",
+   "evidence": "Turin Dense Epyc (server, Zen 5c cores) (Wikipedia page: List of AMD processors (list entries))"
+  },
+  {
+   "name": "Zen 6",
+   "aliases": [
+    "Zen6"
+   ],
+   "judge": "leak",
+   "evidence": "Zen 6 (Wikipedia Category:AMD microarchitectures (article titles))"
+  },
+  {
+   "name": "K5",
+   "aliases": [
+    "AMD K5",
+    "SSA5",
+    "5k86"
+   ],
+   "judge": "leak",
+   "evidence": "AMD K5 (Wikipedia Category:AMD microarchitectures (article titles))"
+  },
+  {
+   "name": "K6",
+   "aliases": [
+    "AMD K6",
+    "NX686",
+    "Little Foot"
+   ],
+   "judge": "leak",
+   "evidence": "AMD K6 (Wikipedia Category:AMD microarchitectures (article titles))"
+  },
+  {
+   "name": "K6-2",
+   "aliases": [
+    "AMD K6-2",
+    "Chompers",
+    "CXT",
+    "K6-2+",
+    "K6-2-P"
+   ],
+   "judge": "leak",
+   "evidence": "AMD K6-2 (Wikipedia Category:AMD x86 microprocessors (article titles))"
+  },
+  {
+   "name": "K6-III",
+   "aliases": [
+    "AMD K6-III",
+    "Sharptooth",
+    "K6-III+",
+    "K6-III-P"
+   ],
+   "judge": "race",
+   "evidence": "AMD K6-III (Wikipedia Category:AMD x86 microprocessors (article titles))"
+  },
+  {
+   "name": "K7",
+   "aliases": [
+    "AMD K7"
+   ],
+   "judge": "npe",
+   "evidence": "K7 architecture (1999–2005) (Wikipedia page: List of AMD processors (list entries))"
+  },
+  {
+   "name": "K8",
+   "aliases": [
+    "AMD K8"
+   ],
+   "judge": "npe",
+   "evidence": "AMD K8 (Wikipedia Category:AMD microarchitectures (article titles))"
+  },
+  {
+   "name": "K9",
+   "aliases": [
+    "AMD K9"
+   ],
+   "judge": "race",
+   "evidence": "AMD K9 (Wikipedia Category:AMD microarchitectures (article titles))"
+  },
+  {
+   "name": "K10",
+   "aliases": [
+    "AMD 10h",
+    "Family 10h",
+    "K10.5"
+   ],
+   "judge": "npe",
+   "evidence": "AMD 10h (Wikipedia Category:AMD microarchitectures (article titles))"
+  },
+  {
+   "name": "Family 11h",
+   "aliases": [
+    "AMD Family 11h"
+   ],
+   "judge": "heisenbug",
+   "evidence": "AMD Family 11h – combined elements of K8 and K10 designs for Turion X2 Ultra / Puma mobile platform. (Wikipedia page: List of AMD CPU microarchitectures (list entries))"
+  },
+  {
+   "name": "K12",
+   "aliases": [
+    "AMD K12"
+   ],
+   "judge": "race",
+   "evidence": "AMD K12 (Wikipedia Category:AMD microarchitectures (article titles))"
+  },
+  {
+   "name": "Bulldozer",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Bulldozer (microarchitecture) (Wikipedia Category:AMD microarchitectures (article titles))"
+  },
+  {
+   "name": "Piledriver",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Piledriver (microarchitecture) (Wikipedia Category:AMD microarchitectures (article titles))"
+  },
+  {
+   "name": "Steamroller",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Steamroller (microarchitecture) (Wikipedia Category:AMD microarchitectures (article titles))"
+  },
+  {
+   "name": "Excavator",
+   "aliases": [
+    "Excavator+"
+   ],
+   "judge": "leak",
+   "evidence": "Excavator (microarchitecture) (Wikipedia Category:AMD microarchitectures (article titles))"
+  },
+  {
+   "name": "Bobcat",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Bobcat (microarchitecture) (Wikipedia Category:AMD microarchitectures (article titles))"
+  },
+  {
+   "name": "Jaguar",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Jaguar (microarchitecture) (Wikipedia Category:AMD microarchitectures (article titles))"
+  },
+  {
+   "name": "Puma",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Puma (microarchitecture) (Wikipedia Category:AMD microarchitectures (article titles))"
+  },
+  {
+   "name": "Argon",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Athlon (Slot A) (Argon, Pluto/Orion, Thunderbird) (1999) (Wikipedia page: List of AMD processors (list entries))"
+  },
+  {
+   "name": "Pluto",
+   "aliases": [
+    "Orion",
+    "K75"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Athlon (Slot A) (Argon, Pluto/Orion, Thunderbird) (1999) (Wikipedia page: List of AMD processors (list entries))"
+  },
+  {
+   "name": "Thunderbird",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Athlon (Slot A) (Argon, Pluto/Orion, Thunderbird) (1999) (Wikipedia page: List of AMD processors (list entries))"
+  },
+  {
+   "name": "Spitfire",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Duron (Spitfire, Morgan, Applebred) (2000) (Wikipedia page: List of AMD processors (list entries))"
+  },
+  {
+   "name": "Morgan",
+   "aliases": [
+    "Camaro",
+    "Mobile Morgan"
+   ],
+   "judge": "race",
+   "evidence": "Duron (Spitfire, Morgan, Applebred) (2000) (Wikipedia page: List of AMD processors (list entries))"
+  },
+  {
+   "name": "Applebred",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Duron (Spitfire, Morgan, Applebred) (2000) (Wikipedia page: List of AMD processors (list entries))"
+  },
+  {
+   "name": "Palomino",
+   "aliases": [
+    "Mobile Palomino",
+    "Corvette"
+   ],
+   "judge": "race",
+   "evidence": "Athlon MP (Palomino, Thoroughbred, Barton, Thorton) (2001) (Wikipedia page: List of AMD processors (list entries))"
+  },
+  {
+   "name": "Thoroughbred",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Athlon MP (Palomino, Thoroughbred, Barton, Thorton) (2001) (Wikipedia page: List of AMD processors (list entries))"
+  },
+  {
+   "name": "Barton",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Athlon MP (Palomino, Thoroughbred, Barton, Thorton) (2001) (Wikipedia page: List of AMD processors (list entries))"
+  },
+  {
+   "name": "Thorton",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Athlon MP (Palomino, Thoroughbred, Barton, Thorton) (2001) (Wikipedia page: List of AMD processors (list entries))"
+  },
+  {
+   "name": "SledgeHammer",
+   "aliases": [
+    "Sledge Hammer"
+   ],
+   "judge": "race",
+   "evidence": "Opteron (SledgeHammer) (2003) (Wikipedia page: List of AMD processors (list entries))"
+  },
+  {
+   "name": "ClawHammer",
+   "aliases": [
+    "Claw Hammer"
+   ],
+   "judge": "race",
+   "evidence": "Athlon 64 (ClawHammer/Newcastle) (2003) (Wikipedia page: List of AMD processors (list entries))"
+  },
+  {
+   "name": "Newcastle",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Athlon 64 (ClawHammer/Newcastle) (2003) (Wikipedia page: List of AMD processors (list entries))"
+  },
+  {
+   "name": "Dublin",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Athlon XP-M (Dublin) (2004) Note: AMD64 disabled (Wikipedia page: List of AMD processors (list entries))"
+  },
+  {
+   "name": "Paris",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Sempron (Paris) (2004) Note: AMD64 disabled (Wikipedia page: List of AMD processors (list entries))"
+  },
+  {
+   "name": "Winchester",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Athlon 64 (Winchester) (2004) (Wikipedia page: List of AMD processors (list entries))"
+  },
+  {
+   "name": "Lancaster",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Turion 64 (Lancaster) (2005) (Wikipedia page: List of AMD processors (list entries))"
+  },
+  {
+   "name": "San Diego",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Athlon 64 FX (San Diego) (1st half 2005) (Wikipedia page: List of AMD processors (list entries))"
+  },
+  {
+   "name": "Venice",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Athlon 64 (San Diego/Venice) (1st half 2005) (Wikipedia page: List of AMD processors (list entries))"
+  },
+  {
+   "name": "Palermo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Sempron (Palermo) (1st half 2005) (Wikipedia page: List of AMD processors (list entries))"
+  },
+  {
+   "name": "Manchester",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Athlon 64 X2 (Manchester) (1st half 2005) (Wikipedia page: List of AMD processors (list entries))"
+  },
+  {
+   "name": "Toledo",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Athlon 64 X2 (Toledo) (1st half 2005) (Wikipedia page: List of AMD processors (list entries))"
+  },
+  {
+   "name": "Taylor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Turion 64 X2 (Taylor) (1st half 2006) (Wikipedia page: List of AMD processors (list entries))"
+  },
+  {
+   "name": "Windsor",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Athlon 64 X2 (Windsor) (1st half 2006) (Wikipedia page: List of AMD processors (list entries))"
+  },
+  {
+   "name": "Brisbane",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Athlon 64 X2 (Brisbane) (2nd half 2006) (Wikipedia page: List of AMD processors (list entries))"
+  },
+  {
+   "name": "Orleans",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Athlon 64 (Orleans) (2nd half 2006) (Wikipedia page: List of AMD processors (list entries))"
+  },
+  {
+   "name": "Manila",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Sempron (Manila) (1st half 2006) (Wikipedia page: List of AMD processors (list entries))"
+  },
+  {
+   "name": "Sparta",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Sempron (Sparta) (Wikipedia page: List of AMD processors (list entries))"
+  },
+  {
+   "name": "Santa Rosa",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Opteron (Santa Rosa) (Wikipedia page: List of AMD processors (list entries))"
+  },
+  {
+   "name": "Santa Ana",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Opteron (Santa Ana) (Wikipedia page: List of AMD processors (list entries))"
+  },
+  {
+   "name": "Troy",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Troy (Wikipedia page: Table of AMD processors (list entries))"
+  },
+  {
+   "name": "Athens",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Athens (Wikipedia page: Table of AMD processors (list entries))"
+  },
+  {
+   "name": "Denmark",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Denmark (Wikipedia page: Table of AMD processors (list entries))"
+  },
+  {
+   "name": "Italy",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Italy (Wikipedia page: Table of AMD processors (list entries))"
+  },
+  {
+   "name": "Egypt",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Egypt (Wikipedia page: Table of AMD processors (list entries))"
+  },
+  {
+   "name": "Venus",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "100 series \"Venus\" (s939) (Wikipedia page: List of AMD Opteron processors (list entries))"
+  },
+  {
+   "name": "Odessa",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Odessa (Wikipedia page: Table of AMD processors (list entries))"
+  },
+  {
+   "name": "Newark",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Newark (Wikipedia page: Table of AMD processors (list entries))"
+  },
+  {
+   "name": "Sonora",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Sonora (Wikipedia page: Table of AMD processors (list entries))"
+  },
+  {
+   "name": "Albany",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Albany (Wikipedia page: Table of AMD processors (list entries))"
+  },
+  {
+   "name": "Roma",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Roma (Wikipedia page: Table of AMD processors (list entries))"
+  },
+  {
+   "name": "Keene",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Keene (Wikipedia page: Table of AMD processors (list entries))"
+  },
+  {
+   "name": "Richmond",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Richmond (Wikipedia page: Table of AMD processors (list entries))"
+  },
+  {
+   "name": "Trinidad",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Trinidad (Wikipedia page: Table of AMD processors (list entries))"
+  },
+  {
+   "name": "Barcelona",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Opteron (Barcelona) (10 September 2007) (Wikipedia page: List of AMD processors (list entries))"
+  },
+  {
+   "name": "Agena",
+   "aliases": [
+    "Agena FX"
+   ],
+   "judge": "race",
+   "evidence": "Phenom FX (Agena FX) (Q1 2008) (Wikipedia page: List of AMD processors (list entries))"
+  },
+  {
+   "name": "Toliman",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Phenom X3 (8-series) (Toliman) (April 2008) (Wikipedia page: List of AMD processors (list entries))"
+  },
+  {
+   "name": "Kuma",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Athlon 6-series (Kuma) (February 2007) (Wikipedia page: List of AMD processors (list entries))"
+  },
+  {
+   "name": "Rana",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Athlon X2 (Rana) (Q4 2007) (Wikipedia page: List of AMD processors (list entries))"
+  },
+  {
+   "name": "Spica",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Sempron (Spica) (Wikipedia page: List of AMD processors (list entries))"
+  },
+  {
+   "name": "Budapest",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Opteron (Budapest) (2008) (Wikipedia page: List of AMD processors (list entries))"
+  },
+  {
+   "name": "Shanghai",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Opteron (Shanghai) (2008) (Wikipedia page: List of AMD processors (list entries))"
+  },
+  {
+   "name": "Magny-Cours",
+   "aliases": [
+    "Magny Cours"
+   ],
+   "judge": "race",
+   "evidence": "Opteron (Magny-Cours) (2010) (Wikipedia page: List of AMD processors (list entries))"
+  },
+  {
+   "name": "Istanbul",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "2400 series \"Istanbul\" (Wikipedia page: List of AMD Opteron processors (list entries))"
+  },
+  {
+   "name": "Lisbon",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "4100 series \"Lisbon\" (Wikipedia page: List of AMD Opteron processors (list entries))"
+  },
+  {
+   "name": "Suzuka",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "1300-series \"Suzuka\" (Wikipedia page: List of AMD Opteron processors (list entries))"
+  },
+  {
+   "name": "Caspian",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Turion II (Caspian) More info (2009) (Wikipedia page: List of AMD processors (list entries))"
+  },
+  {
+   "name": "Champlain",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "\"Champlain\" (45 nm, Quad-core) (Wikipedia page: List of AMD Phenom processors (list entries))"
+  },
+  {
+   "name": "Geneva",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "\"Geneva\" (45 nm, Dual-core) (Wikipedia page: List of AMD Phenom processors (list entries))"
+  },
+  {
+   "name": "Thuban",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "\"Thuban\" (E0, 45 nm, Hexa-core) (Wikipedia page: List of AMD Phenom processors (list entries))"
+  },
+  {
+   "name": "Zosma",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Zosma (Wikipedia page: Table of AMD processors (list entries))"
+  },
+  {
+   "name": "Deneb",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Deneb (Wikipedia page: Table of AMD processors (list entries))"
+  },
+  {
+   "name": "Propus",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "\"Propus\" (C3, 45 nm, Quad-core) (Wikipedia page: List of AMD Phenom processors (list entries))"
+  },
+  {
+   "name": "Heka",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Heka (Wikipedia page: Table of AMD processors (list entries))"
+  },
+  {
+   "name": "Callisto",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Callisto (Wikipedia page: Table of AMD processors (list entries))"
+  },
+  {
+   "name": "Regor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Regor (Wikipedia page: Table of AMD processors (list entries))"
+  },
+  {
+   "name": "Llano",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Concrete products are codenamed \"Llano\": List of AMD accelerated processing units. (Wikipedia page: List of AMD processors (list entries))"
+  },
+  {
+   "name": "Zambezi",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Concrete products codenamed Zambezi and Vishera: List of AMD FX processors (Wikipedia page: List of AMD processors (list entries))"
+  },
+  {
+   "name": "Vishera",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Concrete products codenamed Zambezi and Vishera: List of AMD FX processors (Wikipedia page: List of AMD processors (list entries))"
+  },
+  {
+   "name": "Zurich",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Concrete products codenamed \"Zurich\", \"Valencia\" and \"Interlagos\": List of AMD Opteron processors (Wikipedia page: List of AMD processors (list entries))"
+  },
+  {
+   "name": "Valencia",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Concrete products codenamed \"Zurich\", \"Valencia\" and \"Interlagos\": List of AMD Opteron processors (Wikipedia page: List of AMD processors (list entries))"
+  },
+  {
+   "name": "Interlagos",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Concrete products codenamed \"Zurich\", \"Valencia\" and \"Interlagos\": List of AMD Opteron processors (Wikipedia page: List of AMD processors (list entries))"
+  },
+  {
+   "name": "Delhi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Opteron 3300-series \"Delhi\" (32 nm) (Wikipedia page: List of AMD Opteron processors (list entries))"
+  },
+  {
+   "name": "Seoul",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Seoul (Wikipedia page: Table of AMD processors (list entries))"
+  },
+  {
+   "name": "Abu Dhabi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Opteron 6300-series \"Abu Dhabi\" (32 nm) (Wikipedia page: List of AMD Opteron processors (list entries))"
+  },
+  {
+   "name": "Warsaw",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Two new 6300 models code-named \"Warsaw\" were added in 2014 (6338P and 6370P) that operate at lower clock frequencies using less power. (Wikipedia page: List of AMD Opteron processors (list entries))"
+  },
+  {
+   "name": "Toronto",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Opteron X3000-series \"Toronto\" (28 nm) (Wikipedia page: List of AMD Opteron processors (list entries))"
+  },
+  {
+   "name": "Kyoto",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Kyoto (micro-servers) (Wikipedia page: List of AMD processors (list entries))"
+  },
+  {
+   "name": "Trinity",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "\"Trinity\" (2012) (Wikipedia page: List of AMD Athlon processors (list entries))"
+  },
+  {
+   "name": "Richland",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Richland (Wikipedia page: Table of AMD processors (list entries))"
+  },
+  {
+   "name": "Kaveri",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Concrete products are codenamed \"Kaveri\", etc.: List of AMD accelerated processing units. (Wikipedia page: List of AMD processors (list entries))"
+  },
+  {
+   "name": "Godavari",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "\"Kaveri\" (2014) & \"Godavari\" (2015) (Wikipedia page: List of AMD Athlon processors (list entries))"
+  },
+  {
+   "name": "Carrizo",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Carrizo (Excavator core) (2015) (Wikipedia page: List of AMD processors (list entries))"
+  },
+  {
+   "name": "Bristol Ridge",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Bristol Ridge (Excavator core supporting DDR4) (2016) (and Stoney Ridge implements Zen microarchitecture but utilizes the same Socket.) (Wikipedia page: List of AMD processors (list entries))"
+  },
+  {
+   "name": "Stoney Ridge",
+   "aliases": [
+    "stoneyridge"
+   ],
+   "judge": "race",
+   "evidence": "stoneyridge (coreboot/coreboot/src/soc/amd (dir names))"
+  },
+  {
+   "name": "Ontario",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ontario (Bobcat cores + Cedar-class GPU) (launch Q1 2011) (Wikipedia page: List of AMD processors (list entries))"
+  },
+  {
+   "name": "Zacate",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Zacate (Bobcat cores + Cedar-class GPU) (launch Q1 2011) (Wikipedia page: List of AMD processors (list entries))"
+  },
+  {
+   "name": "Kabini",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "AMD Jaguar Family 16h – the successor to Bobcat. Kabini and Temash. CPUID model numbers are 00h-0Fh. (Wikipedia page: List of AMD CPU microarchitectures (list entries))"
+  },
+  {
+   "name": "Temash",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "AMD Jaguar Family 16h – the successor to Bobcat. Kabini and Temash. CPUID model numbers are 00h-0Fh. (Wikipedia page: List of AMD CPU microarchitectures (list entries))"
+  },
+  {
+   "name": "Beema",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "AMD Puma Family 16h (2nd-gen) – the successor to Jaguar. Beema and Mullins. CPUID model numbers are 30h-3Fh. (Wikipedia page: List of AMD CPU microarchitectures (list entries))"
+  },
+  {
+   "name": "Mullins",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "AMD Puma Family 16h (2nd-gen) – the successor to Jaguar. Beema and Mullins. CPUID model numbers are 30h-3Fh. (Wikipedia page: List of AMD CPU microarchitectures (list entries))"
+  },
+  {
+   "name": "Raven Ridge",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Raven Ridge Ryzen 2000 APU series with RX Vega (desktop & laptop) and Athlon APU series with Radeon Vega (desktop & laptop) (Wikipedia page: List of AMD processors (list entries))"
+  },
+  {
+   "name": "Dalí",
+   "aliases": [
+    "Dali"
+   ],
+   "judge": "race",
+   "evidence": "Dalí Ryzen 3000 APU series (laptop) and Athlon APU series (laptop) (Wikipedia page: List of AMD processors (list entries))"
+  },
+  {
+   "name": "Picasso",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "picasso (coreboot/coreboot/src/soc/amd (dir names))"
+  },
+  {
+   "name": "Renoir",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Renoir Ryzen 4000 APU series with RX Vega (desktop & laptop) (Wikipedia page: List of AMD processors (list entries))"
+  },
+  {
+   "name": "Lucienne",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Lucienne Ryzen 5000 APU series (laptop) (Wikipedia page: List of AMD processors (list entries))"
+  },
+  {
+   "name": "Cezanne",
+   "aliases": [
+    "Cézanne"
+   ],
+   "judge": "leak",
+   "evidence": "cezanne (coreboot/coreboot/src/soc/amd (dir names))"
+  },
+  {
+   "name": "Barceló",
+   "aliases": [
+    "Barcelo",
+    "Barceló-R",
+    "Barcelo-R"
+   ],
+   "judge": "race",
+   "evidence": "Barceló Ryzen 5000 series (laptop) (Wikipedia page: List of AMD processors (list entries))"
+  },
+  {
+   "name": "Rembrandt",
+   "aliases": [
+    "Rembrandt-R"
+   ],
+   "judge": "leak",
+   "evidence": "Rembrandt Ryzen 6000 series (laptop) (Wikipedia page: List of AMD processors (list entries))"
+  },
+  {
+   "name": "Mendocino",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "mendocino (coreboot/coreboot/src/soc/amd (dir names))"
+  },
+  {
+   "name": "Phoenix",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "phoenix (coreboot/coreboot/src/soc/amd (dir names))"
+  },
+  {
+   "name": "Hawk Point",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Hawk Point Ryzen 8040/8045 series (laptop) (Wikipedia page: List of AMD processors (list entries))"
+  },
+  {
+   "name": "Strix Point",
+   "aliases": [
+    "Strix"
+   ],
+   "judge": "leak",
+   "evidence": "strix (coreboot/coreboot/src/soc/amd (dir names))"
+  },
+  {
+   "name": "Krackan Point",
+   "aliases": [
+    "Krackan"
+   ],
+   "judge": "race",
+   "evidence": "Strix Point and Krackan Point (Zen 5/RDNA3.5/XDNA2 based) (Wikipedia page: List of AMD Ryzen processors (list entries))"
+  },
+  {
+   "name": "Strix Halo",
+   "aliases": [
+    "strix_halo"
+   ],
+   "judge": "leak",
+   "evidence": "strix_halo (coreboot/coreboot/src/soc/amd (dir names))"
+  },
+  {
+   "name": "Gorgon Point",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Gorgon Point AM5 (AI 400 Series, Zen 5/RDNA3.5/XDNA2 based) (Wikipedia page: List of AMD Ryzen processors (list entries))"
+  },
+  {
+   "name": "Gorgon Halo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Gorgon Halo (Zen 5/RDNA3.5/XDNA2 based) (Wikipedia page: List of AMD Ryzen processors (list entries))"
+  }
+ ],
+ "womm_candidates": [
+  "Thunderbird",
+  "Barton",
+  "Bobcat"
+ ],
+ "bitflip_candidates": [
+  "Thorton",
+  "Applebred",
+  "K9"
+ ]
+}

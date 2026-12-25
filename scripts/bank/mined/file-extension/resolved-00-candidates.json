@@ -1,0 +1,431 @@
+{
+ "file-extension": [
+  {
+   "name": ".daa",
+   "aliases": [
+    "daa"
+   ],
+   "judge": "heisenbug",
+   "why": "PowerISO disk image",
+   "n": [
+    1
+   ]
+  },
+  {
+   "name": ".mdf",
+   "aliases": [
+    "mdf"
+   ],
+   "judge": "race",
+   "why": "Disc image; SQL Server data",
+   "n": [
+    2
+   ]
+  },
+  {
+   "name": ".hc",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "VeraCrypt volume; HolyC source",
+   "n": [
+    3
+   ]
+  },
+  {
+   "name": ".ora",
+   "aliases": [
+    "ora"
+   ],
+   "judge": "race",
+   "why": "Oracle configuration files",
+   "n": [
+    4
+   ]
+  },
+  {
+   "name": ".3ds",
+   "aliases": [
+    "3ds"
+   ],
+   "judge": "race",
+   "confidence": "low",
+   "why": "ROM use; mainly 3D model",
+   "n": [
+    5
+   ]
+  },
+  {
+   "name": ".cci",
+   "aliases": [
+    "cci"
+   ],
+   "judge": "heisenbug",
+   "why": "3DS cartridge image",
+   "n": [
+    6
+   ]
+  },
+  {
+   "name": ".ampl",
+   "aliases": [
+    "ampl"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "AMPL usually uses .mod",
+   "n": [
+    7
+   ]
+  },
+  {
+   "name": ".bar",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Deployment and BlackBerry app package",
+   "n": [
+    8
+   ]
+  },
+  {
+   "name": ".c--",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Sphinx C-- source; evidence mismatched",
+   "n": [
+    9
+   ]
+  },
+  {
+   "name": ".h--",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Sphinx C-- header; thin evidence",
+   "n": [
+    10
+   ]
+  },
+  {
+   "name": ".cob",
+   "aliases": [
+    "cob"
+   ],
+   "judge": "race",
+   "why": "COBOL source",
+   "n": [
+    11
+   ]
+  },
+  {
+   "name": ".cls",
+   "aliases": [
+    "cls"
+   ],
+   "judge": "race",
+   "why": "Class source files",
+   "n": [
+    12
+   ]
+  },
+  {
+   "name": ".diff",
+   "aliases": [
+    "diff file"
+   ],
+   "judge": "leak",
+   "confidence": "low",
+   "why": "Patch text; borderline kind",
+   "n": [
+    13
+   ]
+  },
+  {
+   "name": ".dvc",
+   "aliases": [
+    "dvc"
+   ],
+   "judge": "heisenbug",
+   "why": "DVC YAML config pointer",
+   "n": [
+    14
+   ]
+  },
+  {
+   "name": ".ebd",
+   "aliases": [
+    "ebd"
+   ],
+   "judge": "heisenbug",
+   "why": "Windows boot disk system files",
+   "n": [
+    15
+   ]
+  },
+  {
+   "name": ".f",
+   "aliases": [],
+   "judge": "race",
+   "why": "Fortran source",
+   "n": [
+    16
+   ]
+  },
+  {
+   "name": ".frm",
+   "aliases": [
+    "frm"
+   ],
+   "judge": "race",
+   "why": "MySQL table definition; VB form",
+   "n": [
+    17
+   ]
+  },
+  {
+   "name": ".gmez",
+   "aliases": [
+    "gmez"
+   ],
+   "judge": "heisenbug",
+   "why": "GameMaker extension package",
+   "n": [
+    18
+   ]
+  },
+  {
+   "name": ".jbeam",
+   "aliases": [
+    "jbeam"
+   ],
+   "judge": "heisenbug",
+   "why": "BeamNG JSON configuration",
+   "n": [
+    19
+   ]
+  },
+  {
+   "name": ".klc",
+   "aliases": [
+    "klc"
+   ],
+   "judge": "heisenbug",
+   "why": "Keyboard layout source",
+   "n": [
+    20
+   ]
+  },
+  {
+   "name": ".lsp",
+   "aliases": [
+    "lsp"
+   ],
+   "judge": "race",
+   "why": "Lisp source",
+   "n": [
+    21
+   ]
+  },
+  {
+   "name": ".mcaddon",
+   "aliases": [
+    "mcaddon"
+   ],
+   "judge": "heisenbug",
+   "why": "Installable Minecraft add-on package",
+   "n": [
+    22
+   ]
+  },
+  {
+   "name": ".mcmeta",
+   "aliases": [
+    "mcmeta"
+   ],
+   "judge": "heisenbug",
+   "why": "Minecraft pack configuration",
+   "n": [
+    23
+   ]
+  },
+  {
+   "name": ".mcfunction",
+   "aliases": [
+    "mcfunction"
+   ],
+   "judge": "heisenbug",
+   "why": "Minecraft script",
+   "n": [
+    24
+   ]
+  },
+  {
+   "name": ".mcpack",
+   "aliases": [
+    "mcpack"
+   ],
+   "judge": "heisenbug",
+   "why": "Installable Minecraft pack",
+   "n": [
+    25
+   ]
+  },
+  {
+   "name": ".mlx",
+   "aliases": [
+    "mlx"
+   ],
+   "judge": "heisenbug",
+   "why": "MATLAB live script",
+   "n": [
+    26
+   ]
+  },
+  {
+   "name": ".p8",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "PICO-8 game program",
+   "n": [
+    27
+   ]
+  },
+  {
+   "name": ".pbl",
+   "aliases": [
+    "pbl"
+   ],
+   "judge": "heisenbug",
+   "why": "PowerBuilder library",
+   "n": [
+    28
+   ]
+  },
+  {
+   "name": ".pde",
+   "aliases": [
+    "pde"
+   ],
+   "judge": "heisenbug",
+   "why": "Processing source",
+   "n": [
+    29
+   ]
+  },
+  {
+   "name": ".pgm",
+   "aliases": [
+    "pgm"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Vague program use; mainly image",
+   "n": [
+    30
+   ]
+  },
+  {
+   "name": ".pie",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "GlovePIE script",
+   "n": [
+    31
+   ]
+  },
+  {
+   "name": ".pit",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Samsung partition table file",
+   "n": [
+    32
+   ]
+  },
+  {
+   "name": ".sick",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Very obscure source format",
+   "n": [
+    33
+   ]
+  },
+  {
+   "name": ".spz",
+   "aliases": [
+    "spz"
+   ],
+   "judge": "heisenbug",
+   "why": "Crestron compiled program",
+   "n": [
+    34
+   ]
+  },
+  {
+   "name": ".ump",
+   "aliases": [
+    "ump"
+   ],
+   "judge": "heisenbug",
+   "why": "Umple source",
+   "n": [
+    35
+   ]
+  },
+  {
+   "name": ".url",
+   "aliases": [
+    "url"
+   ],
+   "judge": "race",
+   "why": "Windows shortcut file",
+   "n": [
+    36
+   ]
+  },
+  {
+   "name": ".v64",
+   "aliases": [
+    "v64"
+   ],
+   "judge": "heisenbug",
+   "why": "N64 ROM image",
+   "n": [
+    37
+   ]
+  },
+  {
+   "name": ".vi",
+   "aliases": [],
+   "judge": "race",
+   "why": "LabVIEW program",
+   "n": [
+    38
+   ]
+  },
+  {
+   "name": ".vmcx",
+   "aliases": [
+    "vmcx"
+   ],
+   "judge": "heisenbug",
+   "why": "Hyper-V machine configuration",
+   "n": [
+    39
+   ]
+  },
+  {
+   "name": ".vsto",
+   "aliases": [
+    "vsto"
+   ],
+   "judge": "heisenbug",
+   "why": "Office add-in manifest",
+   "n": [
+    40
+   ]
+  }
+ ]
+}

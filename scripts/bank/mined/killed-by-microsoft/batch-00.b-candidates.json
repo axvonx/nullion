@@ -1,0 +1,2674 @@
+{
+ "killed-by-microsoft": [
+  {
+   "name": "Windows XP",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Windows Vista",
+   "aliases": [
+    "Vista"
+   ],
+   "judge": "off-by-one",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Windows 7",
+   "aliases": [
+    "Win7"
+   ],
+   "judge": "off-by-one",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Windows 8",
+   "aliases": [
+    "Win8"
+   ],
+   "judge": "npe",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Windows 8.1",
+   "aliases": [
+    "Win8.1"
+   ],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Windows 10",
+   "aliases": [
+    "Win10"
+   ],
+   "judge": "npe",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Windows 95",
+   "aliases": [
+    "Win95"
+   ],
+   "judge": "npe",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Windows 98",
+   "aliases": [
+    "Win98"
+   ],
+   "judge": "npe",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Windows Me",
+   "aliases": [
+    "Windows Millennium Edition",
+    "Windows ME"
+   ],
+   "judge": "npe",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Windows 2000",
+   "aliases": [
+    "Win2000",
+    "Win2k"
+   ],
+   "judge": "npe",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Windows NT 4.0",
+   "aliases": [
+    "NT 4.0",
+    "Windows NT 4"
+   ],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Windows 3.1",
+   "aliases": [
+    "Win 3.1"
+   ],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Windows 9x",
+   "aliases": [
+    "Win9x"
+   ],
+   "judge": "leak",
+   "evidence": "Windows 9x (Wikipedia Category:Discontinued versions of Microsoft Windows (article titles))"
+  },
+  {
+   "name": "MS-DOS",
+   "aliases": [
+    "MS-DOS 7",
+    "MSDOS"
+   ],
+   "judge": "npe",
+   "evidence": "MS-DOS 7 (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "Xenix",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Office Assistant",
+   "aliases": [
+    "Clippy",
+    "Clippit"
+   ],
+   "judge": "off-by-one",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Skype",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Silverlight",
+   "aliases": [
+    "Microsoft Silverlight"
+   ],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Visual Basic 6",
+   "aliases": [
+    "VB6",
+    "Visual Basic 6.0"
+   ],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Visual J++",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Visual SourceSafe",
+   "aliases": [
+    "SourceSafe",
+    "VSS"
+   ],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Xbox One",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Wunderlist",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Atom",
+   "aliases": [
+    "Atom editor"
+   ],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Sunrise Calendar",
+   "aliases": [
+    "Sunrise"
+   ],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Popfly",
+   "aliases": [
+    "Microsoft Popfly"
+   ],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Games for Windows Live",
+   "aliases": [
+    "GFWL",
+    "Games for Windows – Live"
+   ],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Project Spark",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Microsoft Flight",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Charms bar",
+   "aliases": [
+    "Charms"
+   ],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "3D Pinball",
+   "aliases": [
+    "3D Pinball Space Cadet",
+    "Space Cadet Pinball"
+   ],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "HyperTerminal",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "3D Movie Maker",
+   "aliases": [
+    "Microsoft 3D Movie Maker"
+   ],
+   "judge": "race",
+   "evidence": "3D Movie Maker (Wikipedia Category:Discontinued Microsoft products (article titles))"
+  },
+  {
+   "name": "ActiMates",
+   "aliases": [
+    "Microsoft ActiMates"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ActiMates (Wikipedia Category:Discontinued Microsoft products (article titles))"
+  },
+  {
+   "name": "Active Channel",
+   "aliases": [
+    "Active Channels"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Active Channel (Wikipedia Category:Discontinued Microsoft products (article titles))"
+  },
+  {
+   "name": "ActiveSync",
+   "aliases": [
+    "Microsoft ActiveSync"
+   ],
+   "judge": "leak",
+   "evidence": "ActiveSync (Wikipedia Category:Discontinued Microsoft products (article titles))"
+  },
+  {
+   "name": "Azure Kinect",
+   "aliases": [
+    "Azure Kinect DK"
+   ],
+   "judge": "race",
+   "evidence": "Azure Kinect (Wikipedia Category:Discontinued Microsoft products (article titles))"
+  },
+  {
+   "name": "BootVis",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "BootVis (Wikipedia Category:Discontinued Microsoft products (article titles))"
+  },
+  {
+   "name": "Creative Writer",
+   "aliases": [
+    "Creative Writer 2",
+    "Microsoft Creative Writer"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Creative Writer (Wikipedia Category:Discontinued Microsoft products (article titles))"
+  },
+  {
+   "name": "Digital Sound System 80",
+   "aliases": [
+    "Microsoft Digital Sound System 80"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Digital Sound System 80 (Wikipedia Category:Discontinued Microsoft products (article titles))"
+  },
+  {
+   "name": "DirectBand",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DirectBand (Wikipedia Category:Discontinued Microsoft products (article titles))"
+  },
+  {
+   "name": "DirectX Media",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DirectX Media (Wikipedia Category:Discontinued Microsoft products (article titles))"
+  },
+  {
+   "name": "Encarta",
+   "aliases": [
+    "Microsoft Encarta"
+   ],
+   "judge": "leak",
+   "evidence": "Encarta (Wikipedia Category:Discontinued Microsoft products (article titles))"
+  },
+  {
+   "name": "Fine Artist",
+   "aliases": [
+    "Microsoft Fine Artist"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Fine Artist (Wikipedia Category:Discontinued Microsoft products (article titles))"
+  },
+  {
+   "name": "Internet Explorer",
+   "aliases": [
+    "Internet Explorer 3",
+    "Internet Explorer 4",
+    "Internet Explorer 5",
+    "Internet Explorer 6",
+    "IE6",
+    "Internet Explorer 7",
+    "Internet Explorer 8",
+    "Internet Explorer 10",
+    "Internet Explorer 11",
+    "IE11"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Internet Explorer (Wikipedia Category:Discontinued Microsoft products (article titles))"
+  },
+  {
+   "name": "Internet Explorer for Mac",
+   "aliases": [
+    "IE for Mac"
+   ],
+   "judge": "race",
+   "evidence": "Internet Explorer for Mac (Wikipedia Category:Discontinued Microsoft products (article titles))"
+  },
+  {
+   "name": "Internet Explorer for UNIX",
+   "aliases": [
+    "IE for UNIX"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Internet Explorer for UNIX (Wikipedia Category:Discontinued Microsoft products (article titles))"
+  },
+  {
+   "name": "Kinect",
+   "aliases": [
+    "Xbox Kinect"
+   ],
+   "judge": "npe",
+   "evidence": "Azure Kinect (Wikipedia Category:Discontinued Microsoft products (article titles))"
+  },
+  {
+   "name": "Live Search Books",
+   "aliases": [
+    "Windows Live Search Books"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Live Search Books (Wikipedia Category:Discontinued Microsoft products (article titles))"
+  },
+  {
+   "name": "Microsoft Anti-Virus",
+   "aliases": [
+    "MSAV"
+   ],
+   "judge": "heisenbug",
+   "evidence": "MSAV (Wikipedia Category:Discontinued Microsoft products (article titles))"
+  },
+  {
+   "name": "MSDE",
+   "aliases": [
+    "Microsoft Data Engine",
+    "SQL Server Desktop Engine"
+   ],
+   "judge": "race",
+   "evidence": "MSDE (Wikipedia Category:Discontinued Microsoft products (article titles))"
+  },
+  {
+   "name": "MSN Messenger",
+   "aliases": [
+    "Windows Live Messenger"
+   ],
+   "judge": "npe",
+   "evidence": "MSN Messenger (Wikipedia Category:Discontinued Microsoft products (article titles))"
+  },
+  {
+   "name": "3D Viewer",
+   "aliases": [
+    "Microsoft 3D Viewer"
+   ],
+   "judge": "race",
+   "evidence": "Microsoft 3D Viewer (Wikipedia Category:Discontinued Microsoft products (article titles))"
+  },
+  {
+   "name": "Microsoft Ancient Lands",
+   "aliases": [
+    "Ancient Lands"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Microsoft Ancient Lands (Wikipedia Category:Discontinued Microsoft products (article titles))"
+  },
+  {
+   "name": "Microsoft Art Gallery",
+   "aliases": [
+    "Art Gallery"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Microsoft Art Gallery (Wikipedia Category:Discontinued Microsoft products (article titles))"
+  },
+  {
+   "name": "AutoRoute",
+   "aliases": [
+    "Microsoft AutoRoute"
+   ],
+   "judge": "race",
+   "evidence": "Microsoft AutoRoute (Wikipedia Category:Discontinued Microsoft products (article titles))"
+  },
+  {
+   "name": "BackOffice Server",
+   "aliases": [
+    "Microsoft BackOffice Server",
+    "BackOffice"
+   ],
+   "judge": "race",
+   "evidence": "Microsoft BackOffice Server (Wikipedia Category:Discontinued Microsoft products (article titles))"
+  },
+  {
+   "name": "Microsoft Band",
+   "aliases": [
+    "Microsoft Band 2"
+   ],
+   "judge": "race",
+   "evidence": "Microsoft Band (Wikipedia Category:Discontinued Microsoft products (article titles))"
+  },
+  {
+   "name": "Microsoft Bob",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Microsoft Bob (Wikipedia Category:Discontinued Microsoft products (article titles))"
+  },
+  {
+   "name": "Microsoft Bookshelf",
+   "aliases": [
+    "Bookshelf"
+   ],
+   "judge": "race",
+   "evidence": "Microsoft Bookshelf (Wikipedia Category:Discontinued Microsoft products (article titles))"
+  },
+  {
+   "name": "Cinemania",
+   "aliases": [
+    "Microsoft Cinemania"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Microsoft Cinemania (Wikipedia Category:Discontinued Microsoft products (article titles))"
+  },
+  {
+   "name": "Microsoft Classroom",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Microsoft Classroom (Wikipedia Category:Discontinued Microsoft products (article titles))"
+  },
+  {
+   "name": "Comic Chat",
+   "aliases": [
+    "Microsoft Comic Chat"
+   ],
+   "judge": "race",
+   "evidence": "Microsoft Comic Chat (Wikipedia Category:Discontinued Microsoft products (article titles))"
+  },
+  {
+   "name": "Microsoft Cordless Phone System",
+   "aliases": [
+    "Cordless Phone System"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Microsoft Cordless Phone System (Wikipedia Category:Discontinued Microsoft products (article titles))"
+  },
+  {
+   "name": "Microsoft Dangerous Creatures",
+   "aliases": [
+    "Dangerous Creatures"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Microsoft Dangerous Creatures (Wikipedia Category:Discontinued Microsoft products (article titles))"
+  },
+  {
+   "name": "Microsoft Diagnostics",
+   "aliases": [
+    "MSD"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Microsoft Diagnostics (Wikipedia Category:Discontinued Microsoft products (article titles))"
+  },
+  {
+   "name": "Microsoft Digital Image",
+   "aliases": [
+    "Digital Image Suite"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Microsoft Digital Image (Wikipedia Category:Discontinued Microsoft products (article titles))"
+  },
+  {
+   "name": "Microsoft Download Manager",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Microsoft Download Manager (Wikipedia Category:Discontinued Microsoft products (article titles))"
+  },
+  {
+   "name": "Edge Legacy",
+   "aliases": [
+    "Microsoft Edge Legacy",
+    "Legacy Edge"
+   ],
+   "judge": "leak",
+   "evidence": "Microsoft Edge Legacy (Wikipedia Category:Discontinued Microsoft products (article titles))"
+  },
+  {
+   "name": "EdgeHTML",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "EdgeHTML (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "Microsoft Entertainment Pack",
+   "aliases": [
+    "Windows Entertainment Pack"
+   ],
+   "judge": "race",
+   "evidence": "Microsoft Entertainment Pack (Wikipedia Category:Discontinued Microsoft products (article titles))"
+  },
+  {
+   "name": "Expression Design",
+   "aliases": [
+    "Microsoft Expression Design"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Microsoft Expression Design (Wikipedia Category:Discontinued Microsoft products (article titles))"
+  },
+  {
+   "name": "Expression Encoder",
+   "aliases": [
+    "Microsoft Expression Encoder"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Microsoft Expression Encoder (Wikipedia Category:Discontinued Microsoft products (article titles))"
+  },
+  {
+   "name": "Expression Web",
+   "aliases": [
+    "Microsoft Expression Web"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Microsoft Expression Web (Wikipedia Category:Discontinued Microsoft products (article titles))"
+  },
+  {
+   "name": "FrontPage",
+   "aliases": [
+    "Microsoft FrontPage"
+   ],
+   "judge": "race",
+   "evidence": "Microsoft FrontPage (Wikipedia Category:Discontinued Microsoft products (article titles))"
+  },
+  {
+   "name": "Microsoft GIF Animator",
+   "aliases": [
+    "GIF Animator"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Microsoft GIF Animator (Wikipedia Category:Discontinued Microsoft products (article titles))"
+  },
+  {
+   "name": "HealthVault",
+   "aliases": [
+    "Microsoft HealthVault"
+   ],
+   "judge": "race",
+   "evidence": "Microsoft HealthVault (Wikipedia Category:Discontinued Microsoft products (article titles))"
+  },
+  {
+   "name": "Microsoft Home",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Microsoft Home (Wikipedia Category:Discontinued Microsoft products (article titles))"
+  },
+  {
+   "name": "Microsoft Java Virtual Machine",
+   "aliases": [
+    "MSJVM",
+    "Microsoft JVM",
+    "Microsoft VM"
+   ],
+   "judge": "race",
+   "evidence": "Microsoft Java Virtual Machine (Wikipedia Category:Discontinued Microsoft products (article titles))"
+  },
+  {
+   "name": "Kaizala",
+   "aliases": [
+    "Microsoft Kaizala"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Microsoft Kaizala (Wikipedia Category:Discontinued Microsoft products (article titles))"
+  },
+  {
+   "name": "Microsoft Kin",
+   "aliases": [
+    "Kin phone"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Microsoft Kin (Wikipedia Category:Discontinued Microsoft products (article titles))"
+  },
+  {
+   "name": "Liquid Motion",
+   "aliases": [
+    "Microsoft Liquid Motion"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Microsoft Liquid Motion (Wikipedia Category:Discontinued Microsoft products (article titles))"
+  },
+  {
+   "name": "Listas",
+   "aliases": [
+    "Microsoft Live Labs Listas"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Microsoft Live Labs Listas (Wikipedia Category:Discontinued Microsoft products (article titles))"
+  },
+  {
+   "name": "Microsoft Mail",
+   "aliases": [
+    "MS Mail"
+   ],
+   "judge": "race",
+   "evidence": "Microsoft Mail (Wikipedia Category:Discontinued Microsoft products (article titles))"
+  },
+  {
+   "name": "MapPoint",
+   "aliases": [
+    "Microsoft MapPoint"
+   ],
+   "judge": "race",
+   "evidence": "Microsoft MapPoint (Wikipedia Category:Discontinued Microsoft products (article titles))"
+  },
+  {
+   "name": "Microsoft Mesh",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Microsoft Mesh (Wikipedia Category:Discontinued Microsoft products (article titles))"
+  },
+  {
+   "name": "Microsoft Money",
+   "aliases": [
+    "MS Money"
+   ],
+   "judge": "leak",
+   "evidence": "Microsoft Money (Wikipedia Category:Discontinued Microsoft products (article titles))"
+  },
+  {
+   "name": "Microsoft Multimedia Viewer",
+   "aliases": [
+    "Multimedia Viewer"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Microsoft Multimedia Viewer (Wikipedia Category:Discontinued Microsoft products (article titles))"
+  },
+  {
+   "name": "Music Central",
+   "aliases": [
+    "Microsoft Music Central"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Microsoft Music Central (Wikipedia Category:Discontinued Microsoft products (article titles))"
+  },
+  {
+   "name": "Office Accounting",
+   "aliases": [
+    "Microsoft Office Accounting"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Microsoft Office Accounting (Wikipedia Category:Discontinued Microsoft products (article titles))"
+  },
+  {
+   "name": "Office Picture Manager",
+   "aliases": [
+    "Microsoft Office Picture Manager",
+    "Picture Manager"
+   ],
+   "judge": "race",
+   "evidence": "Microsoft Office Picture Manager (Wikipedia Category:Discontinued Microsoft products (article titles))"
+  },
+  {
+   "name": "Personal Web Server",
+   "aliases": [
+    "Microsoft Personal Web Server"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Microsoft Personal Web Server (Wikipedia Category:Discontinued Microsoft products (article titles))"
+  },
+  {
+   "name": "Microsoft Photo Editor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Microsoft Photo Editor (Wikipedia Category:Discontinued Microsoft products (article titles))"
+  },
+  {
+   "name": "PhotoDraw",
+   "aliases": [
+    "Microsoft PhotoDraw"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Microsoft PhotoDraw (Wikipedia Category:Discontinued Microsoft products (article titles))"
+  },
+  {
+   "name": "Picture It!",
+   "aliases": [
+    "Microsoft Picture It!"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Microsoft Picture It! (Wikipedia Category:Discontinued Microsoft products (article titles))"
+  },
+  {
+   "name": "Microsoft Plus!",
+   "aliases": [
+    "Plus! for Windows 95"
+   ],
+   "judge": "race",
+   "evidence": "Microsoft Plus! (Wikipedia Category:Discontinued Microsoft products (article titles))"
+  },
+  {
+   "name": "Microsoft Reader",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Microsoft Reader (Wikipedia Category:Discontinued Microsoft products (article titles))"
+  },
+  {
+   "name": "Response Point",
+   "aliases": [
+    "Microsoft Response Point"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Microsoft Response Point (Wikipedia Category:Discontinued Microsoft products (article titles))"
+  },
+  {
+   "name": "SideWinder",
+   "aliases": [
+    "Microsoft SideWinder"
+   ],
+   "judge": "race",
+   "evidence": "Microsoft SideWinder (Wikipedia Category:Discontinued Microsoft products (article titles))"
+  },
+  {
+   "name": "Microsoft Sort",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Microsoft Sort (Wikipedia Category:Discontinued Microsoft products (article titles))"
+  },
+  {
+   "name": "Streets & Trips",
+   "aliases": [
+    "Microsoft Streets & Trips",
+    "Streets and Trips"
+   ],
+   "judge": "race",
+   "evidence": "Microsoft Streets & Trips (Wikipedia Category:Discontinued Microsoft products (article titles))"
+  },
+  {
+   "name": "Microsoft Tips",
+   "aliases": [
+    "Windows Tips"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Microsoft Tips (Wikipedia Category:Discontinued Microsoft products (article titles))"
+  },
+  {
+   "name": "V-Chat",
+   "aliases": [
+    "Microsoft V-Chat"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Microsoft V-Chat (Wikipedia Category:Discontinued Microsoft products (article titles))"
+  },
+  {
+   "name": "Vizact",
+   "aliases": [
+    "Microsoft Vizact"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Microsoft Vizact (Wikipedia Category:Discontinued Microsoft products (article titles))"
+  },
+  {
+   "name": "WebMatrix",
+   "aliases": [
+    "Microsoft WebMatrix"
+   ],
+   "judge": "race",
+   "evidence": "Microsoft WebMatrix (Wikipedia Category:Discontinued Microsoft products (article titles))"
+  },
+  {
+   "name": "Word Viewer",
+   "aliases": [
+    "Microsoft Word Viewer"
+   ],
+   "judge": "race",
+   "evidence": "Microsoft Word Viewer (Wikipedia Category:Discontinued Microsoft products (article titles))"
+  },
+  {
+   "name": "Microsoft Works",
+   "aliases": [
+    "MS Works"
+   ],
+   "judge": "leak",
+   "evidence": "Microsoft Works (Wikipedia Category:Discontinued Microsoft products (article titles))"
+  },
+  {
+   "name": "Microsoft at Work",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Microsoft at Work (Wikipedia Category:Discontinued Microsoft products (article titles))"
+  },
+  {
+   "name": "Mixer",
+   "aliases": [
+    "Beam",
+    "Microsoft Mixer"
+   ],
+   "judge": "race",
+   "evidence": "Mixer (service) (Wikipedia Category:Discontinued Microsoft products (article titles))"
+  },
+  {
+   "name": "MonoDevelop",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "MonoDevelop (Wikipedia Category:Discontinued Microsoft products (article titles))"
+  },
+  {
+   "name": "Lumia",
+   "aliases": [
+    "Nokia Lumia",
+    "Microsoft Lumia",
+    "Nokia Lumia 1020",
+    "Lumia 1020"
+   ],
+   "judge": "leak",
+   "evidence": "Nokia Lumia (Wikipedia Category:Discontinued Microsoft products (article titles))"
+  },
+  {
+   "name": "Paint 3D",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Paint 3D (Wikipedia Category:Discontinued Microsoft products (article titles))"
+  },
+  {
+   "name": "Photosynth",
+   "aliases": [
+    "Microsoft Photosynth"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Photosynth (Wikipedia Category:Discontinued Microsoft products (article titles))"
+  },
+  {
+   "name": "Quick View",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Quick View (Wikipedia Category:Discontinued Microsoft products (article titles))"
+  },
+  {
+   "name": "RichCopy",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "RichCopy (Wikipedia Category:Discontinued Microsoft products (article titles))"
+  },
+  {
+   "name": "SQL Server Compact",
+   "aliases": [
+    "SQL Server CE",
+    "SQL Server Compact Edition"
+   ],
+   "judge": "race",
+   "evidence": "SQL Server Compact (Wikipedia Category:Discontinued Microsoft products (article titles))"
+  },
+  {
+   "name": "Sidewalk",
+   "aliases": [
+    "Sidewalk.com",
+    "Microsoft Sidewalk"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Sidewalk.com (Wikipedia Category:Discontinued Microsoft products (article titles))"
+  },
+  {
+   "name": "Smart Personal Objects Technology",
+   "aliases": [
+    "SPOT watch",
+    "MSN Smart Watch"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Smart Personal Objects Technology (Wikipedia Category:Discontinued Microsoft products (article titles))"
+  },
+  {
+   "name": "System Policy Editor",
+   "aliases": [
+    "Poledit"
+   ],
+   "judge": "heisenbug",
+   "evidence": "System Policy Editor (Wikipedia Category:Discontinued Microsoft products (article titles))"
+  },
+  {
+   "name": "Tafiti",
+   "aliases": [
+    "Microsoft Tafiti"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Tafiti (Wikipedia Category:Discontinued Microsoft products (article titles))"
+  },
+  {
+   "name": "Tay",
+   "aliases": [
+    "Tay chatbot"
+   ],
+   "judge": "leak",
+   "evidence": "Tay (chatbot) (Wikipedia Category:Discontinued Microsoft products (article titles))"
+  },
+  {
+   "name": "Threedegrees",
+   "aliases": [
+    "3 Degrees"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Threedegrees (Wikipedia Category:Discontinued Microsoft products (article titles))"
+  },
+  {
+   "name": "Visual FoxPro",
+   "aliases": [
+    "FoxPro"
+   ],
+   "judge": "race",
+   "evidence": "Visual FoxPro (Wikipedia Category:Discontinued Microsoft products (article titles))"
+  },
+  {
+   "name": "Web Platform Installer",
+   "aliases": [
+    "WebPI"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Web Platform Installer (Wikipedia Category:Discontinued Microsoft products (article titles))"
+  },
+  {
+   "name": "WinG",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "WinG (Wikipedia Category:Discontinued Microsoft products (article titles))"
+  },
+  {
+   "name": "Windows Essentials",
+   "aliases": [
+    "Windows Live Essentials"
+   ],
+   "judge": "race",
+   "evidence": "Windows Essentials (Wikipedia Category:Discontinued Microsoft products (article titles))"
+  },
+  {
+   "name": "Windows Live Mail",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Windows Live Mail (Wikipedia Category:Discontinued Microsoft products (article titles))"
+  },
+  {
+   "name": "Windows Maps",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Windows Maps (Wikipedia Category:Discontinued Microsoft products (article titles))"
+  },
+  {
+   "name": "Windows Movie Maker",
+   "aliases": [
+    "Movie Maker"
+   ],
+   "judge": "leak",
+   "evidence": "3D Movie Maker (Wikipedia Category:Discontinued Microsoft products (article titles))"
+  },
+  {
+   "name": "Windows Phone",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Windows Phone (Wikipedia Category:Discontinued Microsoft products (article titles))"
+  },
+  {
+   "name": "WordPad",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "WordPad (Wikipedia Category:Discontinued Microsoft products (article titles))"
+  },
+  {
+   "name": "Original Xbox",
+   "aliases": [
+    "Xbox (console)",
+    "first Xbox",
+    "Xbox Classic"
+   ],
+   "judge": "leak",
+   "evidence": "Xbox (console) (Wikipedia Category:Discontinued Microsoft products (article titles))"
+  },
+  {
+   "name": "Xbox 360",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Xbox 360 (Wikipedia Category:Discontinued Microsoft products (article titles))"
+  },
+  {
+   "name": "Xbox 360 HD DVD Player",
+   "aliases": [
+    "Xbox HD DVD drive"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Xbox 360 HD DVD Player (Wikipedia Category:Discontinued Microsoft products (article titles))"
+  },
+  {
+   "name": "Zo",
+   "aliases": [
+    "Zo chatbot"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Zo (chatbot) (Wikipedia Category:Discontinued Microsoft products (article titles))"
+  },
+  {
+   "name": "Zune",
+   "aliases": [
+    "Zune HD",
+    "Zune 30",
+    "Zune 80",
+    "Zune 120",
+    "Zune software"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Zune (Wikipedia Category:Discontinued Microsoft products (article titles))"
+  },
+  {
+   "name": "Zune Social",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Zune Social (Wikipedia Category:Microsoft hardware (article titles))"
+  },
+  {
+   "name": ".NET Compact Framework",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".NET Compact Framework (Wikipedia Category:Discontinued versions of Microsoft Windows (article titles))"
+  },
+  {
+   "name": "Action Center",
+   "aliases": [
+    "Windows Action Center"
+   ],
+   "judge": "race",
+   "evidence": "Action Center (Wikipedia Category:Discontinued versions of Microsoft Windows (article titles))"
+  },
+  {
+   "name": "Bing Audio",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Bing Audio (Wikipedia Category:Discontinued versions of Microsoft Windows (article titles))"
+  },
+  {
+   "name": "Bing Vision",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Bing Vision (Wikipedia Category:Discontinued versions of Microsoft Windows (article titles))"
+  },
+  {
+   "name": "Cortana",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Cortana (virtual assistant) (Wikipedia Category:Discontinued versions of Microsoft Windows (article titles))"
+  },
+  {
+   "name": "Metro",
+   "aliases": [
+    "Metro UI",
+    "Metro design language"
+   ],
+   "judge": "race",
+   "evidence": "Metro (design language) (Wikipedia Category:Discontinued versions of Microsoft Windows (article titles))"
+  },
+  {
+   "name": "Microsoft My Phone",
+   "aliases": [
+    "My Phone",
+    "My Windows Phone"
+   ],
+   "judge": "heisenbug",
+   "evidence": "My Phone (Wikipedia Category:Discontinued versions of Microsoft Windows (article titles))"
+  },
+  {
+   "name": "People app",
+   "aliases": [
+    "Windows People"
+   ],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites People (software) (Wikipedia Category:Discontinued versions of Microsoft Windows (article titles))"
+  },
+  {
+   "name": "Pocket PC 2000",
+   "aliases": [
+    "Pocket PC"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Pocket PC 2000 (Wikipedia Category:Discontinued versions of Microsoft Windows (article titles))"
+  },
+  {
+   "name": "Pocket PC 2002",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Pocket PC 2002 (Wikipedia Category:Discontinued versions of Microsoft Windows (article titles))"
+  },
+  {
+   "name": "System Center Mobile Device Manager",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "System Center Mobile Device Manager (Wikipedia Category:Discontinued versions of Microsoft Windows (article titles))"
+  },
+  {
+   "name": "WinJS",
+   "aliases": [
+    "Windows Library for JavaScript"
+   ],
+   "judge": "heisenbug",
+   "evidence": "WinJS (Wikipedia Category:Discontinued versions of Microsoft Windows (article titles))"
+  },
+  {
+   "name": "Windows 10 Mobile",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Windows 10 Mobile (Wikipedia Category:Discontinued versions of Microsoft Windows (article titles))"
+  },
+  {
+   "name": "Continuum",
+   "aliases": [
+    "Windows Continuum"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Windows Continuum (Wikipedia Category:Discontinued versions of Microsoft Windows (article titles))"
+  },
+  {
+   "name": "Windows Embedded Automotive",
+   "aliases": [
+    "Windows Automotive"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Windows Embedded Automotive (Wikipedia Category:Discontinued versions of Microsoft Windows (article titles))"
+  },
+  {
+   "name": "Windows Marketplace for Mobile",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Windows Marketplace for Mobile (Wikipedia Category:Discontinued versions of Microsoft Windows (article titles))"
+  },
+  {
+   "name": "Windows Mobile",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Windows Mobile (Wikipedia Category:Discontinued versions of Microsoft Windows (article titles))"
+  },
+  {
+   "name": "Windows Mobile 2003",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Windows Mobile 2003 (Wikipedia Category:Discontinued versions of Microsoft Windows (article titles))"
+  },
+  {
+   "name": "Windows Mobile 5.0",
+   "aliases": [
+    "Windows Mobile 5"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Windows Mobile 5.0 (Wikipedia Category:Discontinued versions of Microsoft Windows (article titles))"
+  },
+  {
+   "name": "Windows Mobile 6.0",
+   "aliases": [
+    "Windows Mobile 6"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Windows Mobile 6.0 (Wikipedia Category:Discontinued versions of Microsoft Windows (article titles))"
+  },
+  {
+   "name": "Windows Mobile 6.1",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Windows Mobile 6.1 (Wikipedia Category:Discontinued versions of Microsoft Windows (article titles))"
+  },
+  {
+   "name": "Windows Mobile 6.5",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Windows Mobile 6.5 (Wikipedia Category:Discontinued versions of Microsoft Windows (article titles))"
+  },
+  {
+   "name": "Windows Mobile Device Center",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Windows Mobile Device Center (Wikipedia Category:Discontinued versions of Microsoft Windows (article titles))"
+  },
+  {
+   "name": "Windows Phone 7",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Windows Phone 7 (Wikipedia Category:Discontinued versions of Microsoft Windows (article titles))"
+  },
+  {
+   "name": "Windows Phone 8",
+   "aliases": [
+    "Windows Phone 8.x"
+   ],
+   "judge": "leak",
+   "evidence": "Windows Phone 8 (Wikipedia Category:Discontinued versions of Microsoft Windows (article titles))"
+  },
+  {
+   "name": "Windows Phone 8.1",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Windows Phone 8.1 (Wikipedia Category:Discontinued versions of Microsoft Windows (article titles))"
+  },
+  {
+   "name": "Windows Phone Store",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Windows Phone Store (Wikipedia Category:Discontinued versions of Microsoft Windows (article titles))"
+  },
+  {
+   "name": "Handheld PC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Handheld PC (Wikipedia Category:Windows CE (article titles))"
+  },
+  {
+   "name": "MSN Companion",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MSN Companion (Wikipedia Category:Windows CE (article titles))"
+  },
+  {
+   "name": "Portable Media Center",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Portable Media Center (Wikipedia Category:Windows CE (article titles))"
+  },
+  {
+   "name": "Smart Display",
+   "aliases": [
+    "Windows Powered Smart Display"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Smart Display (Wikipedia Category:Windows CE (article titles))"
+  },
+  {
+   "name": "Windows CE",
+   "aliases": [
+    "WinCE"
+   ],
+   "judge": "leak",
+   "evidence": "Windows CE (Wikipedia Category:Windows CE (article titles))"
+  },
+  {
+   "name": "Windows CE 5.0",
+   "aliases": [
+    "Windows CE 5"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Windows CE 5.0 (Wikipedia Category:Windows CE (article titles))"
+  },
+  {
+   "name": "Windows Embedded CE 6.0",
+   "aliases": [
+    "Windows CE 6.0"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Windows Embedded CE 6.0 (Wikipedia Category:Windows CE (article titles))"
+  },
+  {
+   "name": "Windows Embedded Compact 7",
+   "aliases": [
+    "Windows CE 7"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Windows Embedded Compact 7 (Wikipedia Category:Windows CE (article titles))"
+  },
+  {
+   "name": "Groove Music",
+   "aliases": [
+    "Xbox Music",
+    "Groove"
+   ],
+   "judge": "race",
+   "evidence": "Groove Music (Wikipedia Category:Microsoft hardware (article titles))"
+  },
+  {
+   "name": "HoloLens",
+   "aliases": [
+    "Microsoft HoloLens",
+    "HoloLens 2"
+   ],
+   "judge": "leak",
+   "evidence": "HoloLens 2 (Wikipedia Category:Microsoft hardware (article titles))"
+  },
+  {
+   "name": "IntelliMouse",
+   "aliases": [
+    "Microsoft IntelliMouse"
+   ],
+   "judge": "race",
+   "evidence": "IntelliMouse (Wikipedia Category:Microsoft hardware (article titles))"
+  },
+  {
+   "name": "LifeCam",
+   "aliases": [
+    "Microsoft LifeCam"
+   ],
+   "judge": "race",
+   "evidence": "LifeCam (Wikipedia Category:Microsoft hardware (article titles))"
+  },
+  {
+   "name": "MacEnhancer",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MacEnhancer (Wikipedia Category:Microsoft hardware (article titles))"
+  },
+  {
+   "name": "Microsoft Broadband Networking",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Microsoft Broadband Networking (Wikipedia Category:Microsoft hardware (article titles))"
+  },
+  {
+   "name": "Microsoft Display Dock",
+   "aliases": [
+    "Display Dock"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Microsoft Display Dock (Wikipedia Category:Microsoft hardware (article titles))"
+  },
+  {
+   "name": "Microsoft Fingerprint Reader",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Microsoft Fingerprint Reader (Wikipedia Category:Microsoft hardware (article titles))"
+  },
+  {
+   "name": "PixelSense",
+   "aliases": [
+    "Microsoft PixelSense",
+    "Surface table"
+   ],
+   "judge": "race",
+   "evidence": "Microsoft PixelSense (Wikipedia Category:Microsoft hardware (article titles))"
+  },
+  {
+   "name": "Microsoft Points",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Microsoft Points (Wikipedia Category:Microsoft hardware (article titles))"
+  },
+  {
+   "name": "Tablet PC",
+   "aliases": [
+    "Microsoft Tablet PC"
+   ],
+   "judge": "race",
+   "evidence": "Microsoft Tablet PC (Wikipedia Category:Microsoft hardware (article titles))"
+  },
+  {
+   "name": "Nokia Asha",
+   "aliases": [
+    "Asha",
+    "Nokia Asha series"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Nokia Asha series (Wikipedia Category:Microsoft hardware (article titles))"
+  },
+  {
+   "name": "Nokia X",
+   "aliases": [
+    "Nokia X family",
+    "Nokia X2"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Nokia X family (Wikipedia Category:Microsoft hardware (article titles))"
+  },
+  {
+   "name": "Surface RT",
+   "aliases": [
+    "Surface (2012 tablet)"
+   ],
+   "judge": "race",
+   "evidence": "Surface (2012 tablet) (Wikipedia Category:Microsoft hardware (article titles))"
+  },
+  {
+   "name": "Surface 2",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Surface 2 (Wikipedia Category:Microsoft hardware (article titles))"
+  },
+  {
+   "name": "Surface 3",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Surface 3 (Wikipedia Category:Microsoft hardware (article titles))"
+  },
+  {
+   "name": "Surface Book",
+   "aliases": [
+    "Surface Book 2",
+    "Surface Book 3"
+   ],
+   "judge": "race",
+   "evidence": "Surface Book (Wikipedia Category:Microsoft hardware (article titles))"
+  },
+  {
+   "name": "Surface Duo",
+   "aliases": [
+    "Surface Duo 2"
+   ],
+   "judge": "race",
+   "evidence": "Surface Duo (Wikipedia Category:Microsoft hardware (article titles))"
+  },
+  {
+   "name": "Surface Go",
+   "aliases": [
+    "Surface Go 2",
+    "Surface Go 3",
+    "Surface Go 4"
+   ],
+   "judge": "race",
+   "evidence": "Surface Go (Wikipedia Category:Microsoft hardware (article titles))"
+  },
+  {
+   "name": "Surface Hub",
+   "aliases": [
+    "Surface Hub 2S",
+    "Surface Hub 3"
+   ],
+   "judge": "race",
+   "evidence": "Surface Hub (Wikipedia Category:Microsoft hardware (article titles))"
+  },
+  {
+   "name": "Surface Pro (1st generation)",
+   "aliases": [
+    "Surface Pro 1"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Surface Pro (1st generation) (Wikipedia Category:Microsoft hardware (article titles))"
+  },
+  {
+   "name": "Surface Pro (2017)",
+   "aliases": [
+    "Surface Pro 5"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Surface Pro (2017) (Wikipedia Category:Microsoft hardware (article titles))"
+  },
+  {
+   "name": "Surface Pro 2",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Surface Pro 2 (Wikipedia Category:Microsoft hardware (article titles))"
+  },
+  {
+   "name": "Surface Pro 3",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Surface Pro 3 (Wikipedia Category:Microsoft hardware (article titles))"
+  },
+  {
+   "name": "Surface Pro 4",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Surface Pro 4 (Wikipedia Category:Microsoft hardware (article titles))"
+  },
+  {
+   "name": "Surface Pro 6",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Surface Pro 6 (Wikipedia Category:Microsoft hardware (article titles))"
+  },
+  {
+   "name": "Surface Pro 7",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Surface Pro 7 (Wikipedia Category:Microsoft hardware (article titles))"
+  },
+  {
+   "name": "Surface Pro 8",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Surface Pro 8 (Wikipedia Category:Microsoft hardware (article titles))"
+  },
+  {
+   "name": "Surface Pro 9",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Surface Pro 9 (Wikipedia Category:Microsoft hardware (article titles))"
+  },
+  {
+   "name": "Surface Pro X",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Surface Pro X (Wikipedia Category:Microsoft hardware (article titles))"
+  },
+  {
+   "name": "Surface Studio",
+   "aliases": [
+    "Surface Studio 2"
+   ],
+   "judge": "race",
+   "evidence": "Surface Studio (Wikipedia Category:Microsoft hardware (article titles))"
+  },
+  {
+   "name": "Surface Laptop (1st generation)",
+   "aliases": [
+    "Surface Laptop 1"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Surface Laptop (1st generation) (Wikipedia Category:Microsoft Surface (article titles))"
+  },
+  {
+   "name": "Surface Laptop 2",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Surface Laptop 2 (Wikipedia Category:Microsoft Surface (article titles))"
+  },
+  {
+   "name": "Surface Laptop 3",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Surface Laptop 3 (Wikipedia Category:Microsoft Surface (article titles))"
+  },
+  {
+   "name": "Surface Laptop 4",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Surface Laptop 4 (Wikipedia Category:Microsoft Surface (article titles))"
+  },
+  {
+   "name": "Surface Laptop 5",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Surface Laptop 5 (Wikipedia Category:Microsoft Surface (article titles))"
+  },
+  {
+   "name": "Surface Laptop Go",
+   "aliases": [
+    "Surface Laptop Go 2",
+    "Surface Laptop Go 3"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Surface Laptop Go (Wikipedia Category:Microsoft Surface (article titles))"
+  },
+  {
+   "name": "Surface Laptop SE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Surface Laptop SE (Wikipedia Category:Microsoft Surface (article titles))"
+  },
+  {
+   "name": "Surface Laptop Studio",
+   "aliases": [
+    "Surface Laptop Studio 2"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Surface Laptop Studio (Wikipedia Category:Microsoft Surface (article titles))"
+  },
+  {
+   "name": "Windows Dev Kit 2023",
+   "aliases": [
+    "Project Volterra"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Windows Dev Kit 2023 (Wikipedia Category:Microsoft hardware (article titles))"
+  },
+  {
+   "name": "Windows Journal",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Windows Journal (Wikipedia Category:Microsoft hardware (article titles))"
+  },
+  {
+   "name": "Z-80 SoftCard",
+   "aliases": [
+    "SoftCard",
+    "Microsoft SoftCard"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Z-80 SoftCard (Wikipedia Category:Microsoft hardware (article titles))"
+  },
+  {
+   "name": "Live Connect",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Live Connect (Wikipedia Category:MSN (article titles))"
+  },
+  {
+   "name": "MSN Chat",
+   "aliases": [
+    "MSN Chat rooms"
+   ],
+   "judge": "race",
+   "evidence": "MSN Chat (Wikipedia Category:MSN (article titles))"
+  },
+  {
+   "name": "MSN China",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MSN China (Wikipedia Category:MSN (article titles))"
+  },
+  {
+   "name": "MSN Direct",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MSN Direct (Wikipedia Category:MSN (article titles))"
+  },
+  {
+   "name": "MSN Groups",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MSN Groups (Wikipedia Category:MSN (article titles))"
+  },
+  {
+   "name": "MSN Music",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MSN Music (Wikipedia Category:MSN (article titles))"
+  },
+  {
+   "name": "MSN QnA",
+   "aliases": [
+    "Live QnA",
+    "Windows Live QnA"
+   ],
+   "judge": "heisenbug",
+   "evidence": "MSN QnA (Wikipedia Category:MSN (article titles))"
+  },
+  {
+   "name": "MSN TV",
+   "aliases": [
+    "WebTV"
+   ],
+   "judge": "race",
+   "evidence": "MSN TV (Wikipedia Category:MSN (article titles))"
+  },
+  {
+   "name": "MSN Video Player",
+   "aliases": [
+    "MSN Video"
+   ],
+   "judge": "heisenbug",
+   "evidence": "MSN Video Player (Wikipedia Category:MSN (article titles))"
+  },
+  {
+   "name": "adCenter Labs",
+   "aliases": [
+    "Microsoft adCenter Labs"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Microsoft adCenter Labs (Wikipedia Category:MSN (article titles))"
+  },
+  {
+   "name": "pubCenter",
+   "aliases": [
+    "Microsoft pubCenter"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Microsoft pubCenter (Wikipedia Category:MSN (article titles))"
+  },
+  {
+   "name": "OneDrive Groups",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "OneDrive Groups (Wikipedia Category:MSN (article titles))"
+  },
+  {
+   "name": "Windows Live",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Windows Live Mail (Wikipedia Category:Discontinued Microsoft products (article titles))"
+  },
+  {
+   "name": "Windows Live Agents",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Windows Live Agents (Wikipedia Category:MSN (article titles))"
+  },
+  {
+   "name": "Windows Live Alerts",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Windows Live Alerts (Wikipedia Category:MSN (article titles))"
+  },
+  {
+   "name": "Windows Live Barcode",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Windows Live Barcode (Wikipedia Category:MSN (article titles))"
+  },
+  {
+   "name": "Windows Live Call",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Windows Live Call (Wikipedia Category:MSN (article titles))"
+  },
+  {
+   "name": "Windows Live Devices",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Windows Live Devices (Wikipedia Category:MSN (article titles))"
+  },
+  {
+   "name": "Windows Live Events",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Windows Live Events (Wikipedia Category:MSN (article titles))"
+  },
+  {
+   "name": "Windows Live Expo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Windows Live Expo (Wikipedia Category:MSN (article titles))"
+  },
+  {
+   "name": "Windows Live Favorites",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Windows Live Favorites (Wikipedia Category:MSN (article titles))"
+  },
+  {
+   "name": "Windows Live FrameIt",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Windows Live FrameIt (Wikipedia Category:MSN (article titles))"
+  },
+  {
+   "name": "Windows Live Gallery",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Windows Live Gallery (Wikipedia Category:MSN (article titles))"
+  },
+  {
+   "name": "Windows Live Home",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Windows Live Home (Wikipedia Category:MSN (article titles))"
+  },
+  {
+   "name": "Windows Live Mesh",
+   "aliases": [
+    "Live Mesh"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Windows Live Mesh (Wikipedia Category:MSN (article titles))"
+  },
+  {
+   "name": "Windows Live OneCare",
+   "aliases": [
+    "OneCare"
+   ],
+   "judge": "race",
+   "evidence": "Windows Live OneCare (Wikipedia Category:MSN (article titles))"
+  },
+  {
+   "name": "Windows Live OneCare Safety Scanner",
+   "aliases": [
+    "OneCare Safety Scanner"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Windows Live OneCare Safety Scanner (Wikipedia Category:MSN (article titles))"
+  },
+  {
+   "name": "Windows Live Personalized Experience",
+   "aliases": [
+    "Live.com"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Windows Live Personalized Experience (Wikipedia Category:MSN (article titles))"
+  },
+  {
+   "name": "Windows Live Spaces",
+   "aliases": [
+    "MSN Spaces"
+   ],
+   "judge": "race",
+   "evidence": "Windows Live Spaces (Wikipedia Category:MSN (article titles))"
+  },
+  {
+   "name": "Windows Live Toolbar",
+   "aliases": [
+    "MSN Toolbar"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Windows Live Toolbar (Wikipedia Category:MSN (article titles))"
+  },
+  {
+   "name": "Windows Live Video Messages",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Windows Live Video Messages (Wikipedia Category:MSN (article titles))"
+  },
+  {
+   "name": "Windows Live Web Messenger",
+   "aliases": [
+    "MSN Web Messenger"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Windows Live Web Messenger (Wikipedia Category:MSN (article titles))"
+  },
+  {
+   "name": "Windows Live Writer",
+   "aliases": [
+    "Live Writer"
+   ],
+   "judge": "race",
+   "evidence": "Windows Live Writer (Wikipedia Category:MSN (article titles))"
+  },
+  {
+   "name": "Windows Live for TV",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Windows Live for TV (Wikipedia Category:MSN (article titles))"
+  },
+  {
+   "name": "Windows Photo Gallery",
+   "aliases": [
+    "Windows Live Photo Gallery"
+   ],
+   "judge": "race",
+   "evidence": "Windows Photo Gallery (Wikipedia Category:MSN (article titles))"
+  },
+  {
+   "name": "xinmsn",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Xinmsn (Wikipedia Category:MSN (article titles))"
+  },
+  {
+   "name": "Deep Zoom",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Deep Zoom (Wikipedia Category:Windows Live (article titles))"
+  },
+  {
+   "name": "Microsoft Live Labs",
+   "aliases": [
+    "Live Labs"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Microsoft Live Labs Listas (Wikipedia Category:Discontinued Microsoft products (article titles))"
+  },
+  {
+   "name": "Deepfish",
+   "aliases": [
+    "Microsoft Live Labs Deepfish"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Microsoft Live Labs Deepfish (Wikipedia Category:Windows Live (article titles))"
+  },
+  {
+   "name": "Live Labs Pivot",
+   "aliases": [
+    "Microsoft Live Labs Pivot",
+    "PivotViewer"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Microsoft Live Labs Pivot (Wikipedia Category:Windows Live (article titles))"
+  },
+  {
+   "name": "Office Live",
+   "aliases": [
+    "Microsoft Office Live"
+   ],
+   "judge": "race",
+   "evidence": "Microsoft Office Live (Wikipedia Category:Windows Live (article titles))"
+  },
+  {
+   "name": "Seadragon",
+   "aliases": [
+    "Seadragon Software"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Seadragon Software (Wikipedia Category:Windows Live (article titles))"
+  },
+  {
+   "name": "3D Maze",
+   "aliases": [
+    "3D Maze screensaver"
+   ],
+   "judge": "race",
+   "evidence": "3D Maze (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "Active Desktop",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Active Desktop (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "ActiveMovie",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ActiveMovie (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "Bootcfg",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Bootcfg (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "Windows Briefcase",
+   "aliases": [
+    "Briefcase",
+    "My Briefcase"
+   ],
+   "judge": "race",
+   "evidence": "Briefcase (Microsoft Windows) (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "Computer Browser service",
+   "aliases": [
+    "Browser service"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Browser service (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "CAPICOM",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CAPICOM (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "CD Player",
+   "aliases": [
+    "Windows CD Player"
+   ],
+   "judge": "heisenbug",
+   "evidence": "CD Player (Windows) (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "COMMAND.COM",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "COMMAND.COM (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "Windows Calendar",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites Calendar (Windows) (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "Cardfile",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Cardfile (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "ClipBook Viewer",
+   "aliases": [
+    "ClipBook"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ClipBook Viewer (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "XACT",
+   "aliases": [
+    "Cross-platform Audio Creation Tool"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Cross-platform Audio Creation Tool (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "D3DX",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "D3DX (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "DELTREE",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "DELTREE (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "Windows DVD Player",
+   "aliases": [
+    "DVD Player"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Xbox 360 HD DVD Player (Wikipedia Category:Discontinued Microsoft products (article titles))"
+  },
+  {
+   "name": "DEBUG.EXE",
+   "aliases": [
+    "Debug command"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Debug (command) (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "Desktop Cleanup Wizard",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Desktop Cleanup Wizard (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "Direct Cable Connection",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Direct cable connection (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "DirectDraw",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "DirectDraw (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "DirectMusic",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DirectMusic (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "DirectPlay",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DirectPlay (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "DISKCOMP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Diskcomp (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "DISKCOPY",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Diskcopy (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "Dr. Watson",
+   "aliases": [
+    "drwtsn32"
+   ],
+   "judge": "race",
+   "evidence": "Dr. Watson (debugger) (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "DriveSpace",
+   "aliases": [
+    "DoubleSpace"
+   ],
+   "judge": "race",
+   "evidence": "DriveSpace (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "Edlin",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Edlin (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "Enhanced Write Filter",
+   "aliases": [
+    "EWF"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Enhanced Write Filter (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "FDISK",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Fdisk (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "File Replication Service",
+   "aliases": [
+    "FRS"
+   ],
+   "judge": "heisenbug",
+   "evidence": "File Replication Service (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "GINA",
+   "aliases": [
+    "Graphical Identification and Authentication"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Graphical identification and authentication (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "Hover!",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Hover! (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "Imaging for Windows",
+   "aliases": [
+    "Kodak Imaging"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Imaging for Windows (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "Indexing Service",
+   "aliases": [
+    "Index Server"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Indexing Service (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "InkBall",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "InkBall (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "Interix",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Interix (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "MS-DOS Editor",
+   "aliases": [
+    "EDIT.COM"
+   ],
+   "judge": "race",
+   "evidence": "MS-DOS Editor (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "MSCDEX",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MSCDEX (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "Windows Mail",
+   "aliases": [
+    "Mail and Calendar"
+   ],
+   "judge": "race",
+   "evidence": "unverified: no line names it; the filter cites Mail (Windows) (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "Make Compatible",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Make Compatible (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "Managed DirectX",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Managed DirectX (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "Microsoft Agent",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Microsoft Agent (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "Windows Desktop Gadgets",
+   "aliases": [
+    "Desktop Gadgets",
+    "Microsoft Gadgets",
+    "Windows Sidebar"
+   ],
+   "judge": "race",
+   "evidence": "Microsoft Gadgets (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "Microsoft Help 2",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Microsoft Help 2 (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "Microsoft Messaging",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Microsoft Messaging (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "Messenger service",
+   "aliases": [
+    "Windows Messenger service",
+    "net send"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Microsoft Messenger service (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "Microsoft POSIX subsystem",
+   "aliases": [
+    "POSIX subsystem"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Microsoft POSIX subsystem (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "Microsoft Push Notification Service",
+   "aliases": [
+    "MPNS"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Microsoft Push Notification Service (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "ScanDisk",
+   "aliases": [
+    "Microsoft ScanDisk"
+   ],
+   "judge": "race",
+   "evidence": "Microsoft ScanDisk (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "Microsoft Support Diagnostic Tool",
+   "aliases": [
+    "MSDT"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Microsoft Support Diagnostic Tool (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "Microsoft Transaction Server",
+   "aliases": [
+    "MTS"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Microsoft Transaction Server (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "Microsoft Write",
+   "aliases": [
+    "Windows Write"
+   ],
+   "judge": "race",
+   "evidence": "Microsoft Write (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "XNA",
+   "aliases": [
+    "Microsoft XNA",
+    "XNA Game Studio"
+   ],
+   "judge": "race",
+   "evidence": "Microsoft XNA (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "My Documents",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "My Documents (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "My Network Places",
+   "aliases": [
+    "Network Neighborhood"
+   ],
+   "judge": "heisenbug",
+   "evidence": "My Network Places (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "NTBackup",
+   "aliases": [
+    "Windows NT Backup"
+   ],
+   "judge": "heisenbug",
+   "evidence": "NTBackup (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "NTLDR",
+   "aliases": [
+    "NT Loader"
+   ],
+   "judge": "race",
+   "evidence": "NTLDR (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "NWLink",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "NWLink (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "NetMeeting",
+   "aliases": [
+    "Microsoft NetMeeting"
+   ],
+   "judge": "race",
+   "evidence": "NetMeeting (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "NetShow",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "NetShow (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "Outlook Express",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Outlook Express (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "Phone Companion",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Phone Companion (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "Program Manager",
+   "aliases": [
+    "progman"
+   ],
+   "judge": "race",
+   "evidence": "Program Manager (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "Reality Lab",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Reality Lab (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "Recovery Console",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Recovery Console (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "Remote Installation Services",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Remote Installation Services (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "Reversi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Reversi (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "Singularity",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Singularity (operating system) (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "Sysedit",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Sysedit (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "Core fonts for the Web",
+   "aliases": [
+    "TrueType core fonts for the Web"
+   ],
+   "judge": "heisenbug",
+   "evidence": "TrueType core fonts for the Web (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "Video for Windows",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Video for Windows (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "NTVDM",
+   "aliases": [
+    "Virtual DOS machine"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Virtual DOS machine (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "VxD",
+   "aliases": [
+    "virtual device driver"
+   ],
+   "judge": "heisenbug",
+   "evidence": "VxD (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "WCF Data Services",
+   "aliases": [
+    "ADO.NET Data Services"
+   ],
+   "judge": "heisenbug",
+   "evidence": "WCF Data Services (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "Web Services Enhancements",
+   "aliases": [
+    "WSE"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Web Services Enhancements (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "WinHelp",
+   "aliases": [
+    "Windows Help"
+   ],
+   "judge": "race",
+   "evidence": "WinHelp (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "Windows Address Book",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Windows Address Book (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "Windows Aero",
+   "aliases": [
+    "Aero",
+    "Aero Glass"
+   ],
+   "judge": "leak",
+   "evidence": "Windows Aero (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "Windows Anytime Upgrade",
+   "aliases": [
+    "Anytime Upgrade"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Windows Anytime Upgrade (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "Windows CardSpace",
+   "aliases": [
+    "CardSpace",
+    "InfoCard"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Windows CardSpace (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "Windows Chat",
+   "aliases": [
+    "WinChat"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Windows Chat (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "Windows DNA",
+   "aliases": [
+    "Windows Distributed interNet Applications Architecture"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Windows DNA (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "Windows DVD Maker",
+   "aliases": [
+    "DVD Maker"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Windows DVD Maker (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "Windows Desktop Update",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Windows Desktop Update (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "Windows Easy Transfer",
+   "aliases": [
+    "Easy Transfer"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Windows Easy Transfer (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "Windows File Manager",
+   "aliases": [
+    "File Manager",
+    "winfile"
+   ],
+   "judge": "race",
+   "evidence": "Windows File Manager (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "Windows File Protection",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Windows File Protection (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "Windows Genuine Advantage",
+   "aliases": [
+    "WGA"
+   ],
+   "judge": "race",
+   "evidence": "Windows Genuine Advantage (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "Windows Media Center",
+   "aliases": [
+    "Media Center"
+   ],
+   "judge": "race",
+   "evidence": "Portable Media Center (Wikipedia Category:Windows CE (article titles))"
+  },
+  {
+   "name": "Windows Media Connect",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Windows Media Connect (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "Windows Media Services",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Windows Media Services (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "Windows Meeting Space",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Windows Meeting Space (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "Windows Messaging",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Windows Messaging (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "Windows Messenger",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Windows Messenger (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "Windows Mixed Reality",
+   "aliases": [
+    "WMR"
+   ],
+   "judge": "race",
+   "evidence": "Windows Mixed Reality (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "Windows Open Services Architecture",
+   "aliases": [
+    "WOSA"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Windows Open Services Architecture (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "Windows Rally",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Windows Rally (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "Windows Services for UNIX",
+   "aliases": [
+    "SFU",
+    "Services for UNIX"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Windows Services for UNIX (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "Windows SideShow",
+   "aliases": [
+    "SideShow"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Windows SideShow (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "Windows Speech Recognition",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Windows Speech Recognition (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "Windows To Go",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Windows To Go (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "Windows Ultimate Extras",
+   "aliases": [
+    "Ultimate Extras"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Windows Ultimate Extras (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "Luna",
+   "aliases": [
+    "Windows XP visual styles",
+    "Luna theme"
+   ],
+   "judge": "race",
+   "evidence": "Windows XP visual styles (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "Winqual",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Winqual (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "Wireless Zero Configuration",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wireless Zero Configuration (Wikipedia Category:Windows components (article titles))"
+  }
+ ],
+ "womm_candidates": [
+  "Microsoft Bob",
+  "Zune",
+  "Encarta"
+ ],
+ "bitflip_candidates": [
+  "ActiMates",
+  "Z-80 SoftCard",
+  "Comic Chat"
+ ]
+}

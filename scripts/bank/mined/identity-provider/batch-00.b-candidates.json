@@ -1,0 +1,592 @@
+{
+ "identity-provider": [
+  {
+   "name": "Atlassian Crowd",
+   "aliases": [
+    "Crowd"
+   ],
+   "judge": "race",
+   "evidence": "atlassian (nextauthjs/next-auth/packages/core/src/providers (file names))"
+  },
+  {
+   "name": "Google Sign-In",
+   "aliases": [
+    "Google",
+    "Google Account"
+   ],
+   "judge": "off-by-one",
+   "evidence": "google (dexidp/dex/connector (dir names))"
+  },
+  {
+   "name": "OpenStack Keystone",
+   "aliases": [
+    "Keystone"
+   ],
+   "judge": "race",
+   "evidence": "keystone (dexidp/dex/connector (dir names))"
+  },
+  {
+   "name": "Microsoft account",
+   "aliases": [
+    "Microsoft"
+   ],
+   "judge": "npe",
+   "evidence": "microsoft (dexidp/dex/connector (dir names))"
+  },
+  {
+   "name": "Sign in with Apple",
+   "aliases": [
+    "Apple ID",
+    "Apple Account",
+    "Apple"
+   ],
+   "judge": "npe",
+   "evidence": "apple (nextauthjs/next-auth/packages/core/src/providers (file names))"
+  },
+  {
+   "name": "Asgardeo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "asgardeo (nextauthjs/next-auth/packages/core/src/providers (file names))"
+  },
+  {
+   "name": "Auth0",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "auth0 (nextauthjs/next-auth/packages/core/src/providers (file names))"
+  },
+  {
+   "name": "Authentik",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "authentik (nextauthjs/next-auth/packages/core/src/providers (file names))"
+  },
+  {
+   "name": "Microsoft Entra ID",
+   "aliases": [
+    "Entra ID",
+    "Azure AD",
+    "Azure Active Directory",
+    "Entra"
+   ],
+   "judge": "off-by-one",
+   "evidence": "azure-ad (nextauthjs/next-auth/packages/core/src/providers (file names))"
+  },
+  {
+   "name": "Azure AD B2C",
+   "aliases": [
+    "Azure Active Directory B2C"
+   ],
+   "judge": "leak",
+   "evidence": "azure-ad-b2c (nextauthjs/next-auth/packages/core/src/providers (file names))"
+  },
+  {
+   "name": "Beyond Identity",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites beyondidentity (nextauthjs/next-auth/packages/core/src/providers (file names))"
+  },
+  {
+   "name": "BoxyHQ",
+   "aliases": [
+    "SAML Jackson"
+   ],
+   "judge": "heisenbug",
+   "evidence": "boxyhq-saml (nextauthjs/next-auth/packages/core/src/providers (file names))"
+  },
+  {
+   "name": "Amazon Cognito",
+   "aliases": [
+    "Cognito",
+    "AWS Cognito"
+   ],
+   "judge": "npe",
+   "evidence": "cognito (nextauthjs/next-auth/packages/core/src/providers (file names))"
+  },
+  {
+   "name": "Descope",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "descope (nextauthjs/next-auth/packages/core/src/providers (file names))"
+  },
+  {
+   "name": "IdentityServer",
+   "aliases": [
+    "Duende IdentityServer",
+    "IdentityServer4",
+    "Duende"
+   ],
+   "judge": "leak",
+   "evidence": "duende-identity-server6 (nextauthjs/next-auth/packages/core/src/providers (file names))"
+  },
+  {
+   "name": "Frontegg",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "frontegg (nextauthjs/next-auth/packages/core/src/providers (file names))"
+  },
+  {
+   "name": "FusionAuth",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "fusionauth (nextauthjs/next-auth/packages/core/src/providers (file names))"
+  },
+  {
+   "name": "Keycloak",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "keycloak (nextauthjs/next-auth/packages/core/src/providers (file names))"
+  },
+  {
+   "name": "Kinde",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "kinde (nextauthjs/next-auth/packages/core/src/providers (file names))"
+  },
+  {
+   "name": "Logto",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "logto (nextauthjs/next-auth/packages/core/src/providers (file names))"
+  },
+  {
+   "name": "Okta",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "okta (nextauthjs/next-auth/packages/core/src/providers (file names))"
+  },
+  {
+   "name": "OneLogin",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "onelogin (nextauthjs/next-auth/packages/core/src/providers (file names))"
+  },
+  {
+   "name": "Ory Hydra",
+   "aliases": [
+    "Ory",
+    "Hydra"
+   ],
+   "judge": "race",
+   "evidence": "ory-hydra (nextauthjs/next-auth/packages/core/src/providers (file names))"
+  },
+  {
+   "name": "Osso",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "osso (nextauthjs/next-auth/packages/core/src/providers (file names))"
+  },
+  {
+   "name": "Passage",
+   "aliases": [
+    "Passage by 1Password"
+   ],
+   "judge": "heisenbug",
+   "evidence": "passage (nextauthjs/next-auth/packages/core/src/providers (file names))"
+  },
+  {
+   "name": "Ping Identity",
+   "aliases": [
+    "Ping",
+    "PingID"
+   ],
+   "judge": "leak",
+   "evidence": "ping-id (nextauthjs/next-auth/packages/core/src/providers (file names))"
+  },
+  {
+   "name": "UnitedEffects",
+   "aliases": [
+    "UnitedEffects Core"
+   ],
+   "judge": "heisenbug",
+   "evidence": "united-effects (nextauthjs/next-auth/packages/core/src/providers (file names))"
+  },
+  {
+   "name": "WorkOS",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "workos (nextauthjs/next-auth/packages/core/src/providers (file names))"
+  },
+  {
+   "name": "Zitadel",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "zitadel (nextauthjs/next-auth/packages/core/src/providers (file names))"
+  },
+  {
+   "name": "Apereo CAS",
+   "aliases": [
+    "CAS",
+    "Central Authentication Service"
+   ],
+   "judge": "leak",
+   "evidence": "cas (python-social-auth/social-core/social_core/backends (file names))"
+  },
+  {
+   "name": "Casdoor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "casdoor (python-social-auth/social-core/social_core/backends (file names))"
+  },
+  {
+   "name": "CILogon",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "cilogon (python-social-auth/social-core/social_core/backends (file names))"
+  },
+  {
+   "name": "ClassLink",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "classlink (python-social-auth/social-core/social_core/backends (file names))"
+  },
+  {
+   "name": "Clever",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "clever (python-social-auth/social-core/social_core/backends (file names))"
+  },
+  {
+   "name": "EGI Check-in",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites egi_checkin (python-social-auth/social-core/social_core/backends (file names))"
+  },
+  {
+   "name": "e-INFRA CZ",
+   "aliases": [
+    "einfracz"
+   ],
+   "judge": "heisenbug",
+   "evidence": "einfracz (python-social-auth/social-core/social_core/backends (file names))"
+  },
+  {
+   "name": "Gen3 Fence",
+   "aliases": [
+    "Fence"
+   ],
+   "judge": "heisenbug",
+   "evidence": "fence (python-social-auth/social-core/social_core/backends (file names))"
+  },
+  {
+   "name": "Globus Auth",
+   "aliases": [
+    "Globus"
+   ],
+   "judge": "heisenbug",
+   "evidence": "globus (python-social-auth/social-core/social_core/backends (file names))"
+  },
+  {
+   "name": "Helmholtz AAI",
+   "aliases": [
+    "Helmholtz ID"
+   ],
+   "judge": "heisenbug",
+   "evidence": "helmholtz (python-social-auth/social-core/social_core/backends (file names))"
+  },
+  {
+   "name": "Life Science Login",
+   "aliases": [
+    "LifeScience AAI"
+   ],
+   "judge": "heisenbug",
+   "evidence": "lifescience (python-social-auth/social-core/social_core/backends (file names))"
+  },
+  {
+   "name": "LoginRadius",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "loginradius (python-social-auth/social-core/social_core/backends (file names))"
+  },
+  {
+   "name": "Ubuntu Single Sign On",
+   "aliases": [
+    "Ubuntu SSO",
+    "Ubuntu One"
+   ],
+   "judge": "race",
+   "evidence": "Ubuntu Single Sign On (Wikipedia Category:Federated identity (article titles))"
+  },
+  {
+   "name": "uffd",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "uffd (python-social-auth/social-core/social_core/backends (file names))"
+  },
+  {
+   "name": "AD FS",
+   "aliases": [
+    "ADFS",
+    "Active Directory Federation Services"
+   ],
+   "judge": "leak",
+   "evidence": "adfs (oauth2-proxy/oauth2-proxy/providers (file names))"
+  },
+  {
+   "name": "cidaas",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "cidaas (oauth2-proxy/oauth2-proxy/providers (file names))"
+  },
+  {
+   "name": "389 Directory Server",
+   "aliases": [
+    "389 DS"
+   ],
+   "judge": "heisenbug",
+   "evidence": "389 Directory Server (Wikipedia Category:Directory services (article titles))"
+  },
+  {
+   "name": "Active Directory",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Active Directory (Wikipedia Category:Directory services (article titles))"
+  },
+  {
+   "name": "Apache Directory Server",
+   "aliases": [
+    "Apache Directory",
+    "ApacheDS"
+   ],
+   "judge": "race",
+   "evidence": "Apache Directory (Wikipedia Category:Directory services (article titles))"
+  },
+  {
+   "name": "Apache Fortress",
+   "aliases": [
+    "Fortress"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Apache Fortress (Wikipedia Category:Directory services (article titles))"
+  },
+  {
+   "name": "Apple Open Directory",
+   "aliases": [
+    "Open Directory"
+   ],
+   "judge": "race",
+   "evidence": "Apple Open Directory (Wikipedia Category:Directory services (article titles))"
+  },
+  {
+   "name": "StreetTalk",
+   "aliases": [
+    "Banyan VINES",
+    "Banyan StreetTalk"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Banyan VINES (Wikipedia Category:Directory services (article titles))"
+  },
+  {
+   "name": "Ganymede",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ganymede (software) (Wikipedia Category:Directory services (article titles))"
+  },
+  {
+   "name": "Hesiod",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Hesiod (name service) (Wikipedia Category:Directory services (article titles))"
+  },
+  {
+   "name": "Mandriva Directory Server",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Mandriva Directory Server (Wikipedia Category:Directory services (article titles))"
+  },
+  {
+   "name": "NIS",
+   "aliases": [
+    "Network Information Service",
+    "NIS+",
+    "Yellow Pages"
+   ],
+   "judge": "leak",
+   "evidence": "NIS+ (Wikipedia Category:Directory services (article titles))"
+  },
+  {
+   "name": "eDirectory",
+   "aliases": [
+    "NetIQ eDirectory",
+    "Novell eDirectory",
+    "NetIQ"
+   ],
+   "judge": "race",
+   "evidence": "NetIQ eDirectory (Wikipedia Category:Directory services (article titles))"
+  },
+  {
+   "name": "NetInfo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "NetInfo (Wikipedia Category:Directory services (article titles))"
+  },
+  {
+   "name": "OpenDJ",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "OpenDJ (Wikipedia Category:Directory services (article titles))"
+  },
+  {
+   "name": "OpenLDAP",
+   "aliases": [
+    "slapd"
+   ],
+   "judge": "npe",
+   "evidence": "OpenLDAP (Wikipedia Category:Directory services (article titles))"
+  },
+  {
+   "name": "Oracle Internet Directory",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Oracle Internet Directory (Wikipedia Category:Directory services (article titles))"
+  },
+  {
+   "name": "Sun Java System Directory Server",
+   "aliases": [
+    "Sun Directory Server"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Sun Java System Directory Server (Wikipedia Category:Directory services (article titles))"
+  },
+  {
+   "name": "CoSign",
+   "aliases": [
+    "CoSign single sign on"
+   ],
+   "judge": "heisenbug",
+   "evidence": "CoSign single sign on (Wikipedia Category:Federated identity (article titles))"
+  },
+  {
+   "name": "JOSSO",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "JOSSO (Wikipedia Category:Federated identity (article titles))"
+  },
+  {
+   "name": "Mozilla Persona",
+   "aliases": [
+    "Persona",
+    "BrowserID"
+   ],
+   "judge": "race",
+   "evidence": "Mozilla Persona (Wikipedia Category:Federated identity (article titles))"
+  },
+  {
+   "name": "OpenAM",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "OpenAM (Wikipedia Category:Federated identity (article titles))"
+  },
+  {
+   "name": "OpenAthens",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "OpenAthens (Wikipedia Category:Federated identity (article titles))"
+  },
+  {
+   "name": "Shibboleth",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Shibboleth (software) (Wikipedia Category:Federated identity (article titles))"
+  },
+  {
+   "name": "Transmit Security",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Transmit Security (Wikipedia Category:Federated identity (article titles))"
+  },
+  {
+   "name": "Forefront Identity Manager",
+   "aliases": [
+    "Microsoft Identity Manager",
+    "Microsoft Identity Integration Server"
+   ],
+   "judge": "race",
+   "evidence": "Forefront Identity Manager (Wikipedia Category:Identity management systems (article titles))"
+  },
+  {
+   "name": "ForgeRock",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ForgeRock (Wikipedia Category:Identity management systems (article titles))"
+  },
+  {
+   "name": "FreeIPA",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "FreeIPA (Wikipedia Category:Identity management systems (article titles))"
+  },
+  {
+   "name": "IBM Tivoli Access Manager",
+   "aliases": [
+    "Tivoli Access Manager"
+   ],
+   "judge": "race",
+   "evidence": "IBM Tivoli Access Manager (Wikipedia Category:Identity management systems (article titles))"
+  },
+  {
+   "name": "IBM Tivoli Identity Manager",
+   "aliases": [
+    "Tivoli Identity Manager"
+   ],
+   "judge": "race",
+   "evidence": "IBM Tivoli Identity Manager (Wikipedia Category:Identity management systems (article titles))"
+  },
+  {
+   "name": "Imprivata",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Imprivata (Wikipedia Category:Identity management systems (article titles))"
+  },
+  {
+   "name": "MaXware",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MaXware (Wikipedia Category:Identity management systems (article titles))"
+  },
+  {
+   "name": "OpenIDM",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "OpenIDM (Wikipedia Category:Identity management systems (article titles))"
+  },
+  {
+   "name": "SAP NetWeaver Identity Management",
+   "aliases": [
+    "SAP Identity Management"
+   ],
+   "judge": "race",
+   "evidence": "SAP NetWeaver Identity Management (Wikipedia Category:Identity management systems (article titles))"
+  },
+  {
+   "name": "Azure Access Control Service",
+   "aliases": [
+    "Access Control Service"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Access Control Service (Wikipedia Category:Access control software (article titles))"
+  },
+  {
+   "name": "Bitium",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Bitium (Wikipedia Category:Access control software (article titles))"
+  },
+  {
+   "name": "Delinea",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Delinea (Wikipedia Category:Access control software (article titles))"
+  }
+ ],
+ "womm_candidates": [
+  "Keycloak",
+  "OpenLDAP",
+  "Shibboleth"
+ ],
+ "bitflip_candidates": [
+  "Hesiod",
+  "StreetTalk",
+  "NetInfo"
+ ]
+}

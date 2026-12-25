@@ -1,0 +1,278 @@
+{
+ "identity-provider": [
+  {
+   "name": "Firebase Auth",
+   "aliases": [
+    "Firebase Authentication"
+   ],
+   "judge": "npe",
+   "why": "Named developer auth service"
+  },
+  {
+   "name": "Duo",
+   "aliases": [
+    "Duo Security",
+    "Cisco Duo"
+   ],
+   "judge": "npe",
+   "why": "MFA product with SSO"
+  },
+  {
+   "name": "AWS IAM",
+   "aliases": [
+    "AWS Identity and Access Management"
+   ],
+   "judge": "npe",
+   "why": "Cloud IAM service"
+  },
+  {
+   "name": "AWS IAM Identity Center",
+   "aliases": [
+    "IAM Identity Center",
+    "AWS SSO"
+   ],
+   "judge": "leak",
+   "why": "AWS SSO service"
+  },
+  {
+   "name": "Google Cloud Identity",
+   "aliases": [
+    "Cloud Identity"
+   ],
+   "judge": "race",
+   "why": "Spec: separate answer"
+  },
+  {
+   "name": "Clerk",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Hosted developer auth"
+  },
+  {
+   "name": "MIT Kerberos",
+   "aliases": [
+    "MIT krb5"
+   ],
+   "judge": "race",
+   "why": "Named Kerberos implementation"
+  },
+  {
+   "name": "Heimdal",
+   "aliases": [
+    "Heimdal Kerberos"
+   ],
+   "judge": "race",
+   "why": "Named Kerberos implementation"
+  },
+  {
+   "name": "Samba AD DC",
+   "aliases": [
+    "Samba",
+    "Samba Active Directory"
+   ],
+   "judge": "leak",
+   "why": "Open-source domain controller"
+  },
+  {
+   "name": "FreeRADIUS",
+   "aliases": [],
+   "judge": "race",
+   "why": "Authentication server"
+  },
+  {
+   "name": "Cisco ISE",
+   "aliases": [
+    "Cisco Identity Services Engine"
+   ],
+   "judge": "race",
+   "why": "Identity and authentication server"
+  },
+  {
+   "name": "JumpCloud",
+   "aliases": [],
+   "judge": "race",
+   "why": "Cloud directory and SSO"
+  },
+  {
+   "name": "Authelia",
+   "aliases": [],
+   "judge": "race",
+   "why": "Open-source SSO server"
+  },
+  {
+   "name": "SailPoint",
+   "aliases": [],
+   "judge": "race",
+   "why": "Identity governance vendor"
+  },
+  {
+   "name": "Saviynt",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Identity governance vendor"
+  },
+  {
+   "name": "CyberArk Identity",
+   "aliases": [
+    "CyberArk",
+    "Idaptive"
+   ],
+   "judge": "race",
+   "why": "SSO and MFA product"
+  },
+  {
+   "name": "SiteMinder",
+   "aliases": [
+    "CA SiteMinder"
+   ],
+   "judge": "heisenbug",
+   "why": "Web SSO product"
+  },
+  {
+   "name": "Dex",
+   "aliases": [
+    "dexidp"
+   ],
+   "judge": "heisenbug",
+   "why": "Federated OIDC provider"
+  },
+  {
+   "name": "Stytch",
+   "aliases": [],
+   "judge": "race",
+   "why": "Hosted developer auth"
+  },
+  {
+   "name": "MineID",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Obscure sign-in service"
+  },
+  {
+   "name": "NFDI AAI",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Research federation, maybe not product"
+  },
+  {
+   "name": "INDIGO IAM",
+   "aliases": [
+    "WLCG IAM"
+   ],
+   "judge": "heisenbug",
+   "why": "Open-source IAM service"
+  },
+  {
+   "name": "NIS+",
+   "aliases": [
+    "NISplus"
+   ],
+   "judge": "race",
+   "why": "Sun directory service"
+  },
+  {
+   "name": "Higgins",
+   "aliases": [
+    "Higgins project"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Identity framework, maybe library"
+  },
+  {
+   "name": "NetIQ Access Manager",
+   "aliases": [
+    "NetIQ"
+   ],
+   "judge": "race",
+   "why": "Access management and SSO"
+  },
+  {
+   "name": "Windows CardSpace",
+   "aliases": [
+    "CardSpace"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Client-side identity selector"
+  },
+  {
+   "name": "StreetTalk",
+   "aliases": [
+    "Banyan StreetTalk",
+    "Banyan VINES"
+   ],
+   "judge": "heisenbug",
+   "why": "Banyan directory service"
+  },
+  {
+   "name": "myOneLogin",
+   "aliases": [
+    "TriCipher myOneLogin"
+   ],
+   "judge": "heisenbug",
+   "why": "TriCipher hosted SSO"
+  },
+  {
+   "name": "Teleport",
+   "aliases": [
+    "Gravitational Teleport"
+   ],
+   "judge": "race",
+   "why": "Access platform with SSO"
+  },
+  {
+   "name": "Apache Fortress",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "IAM toolkit, partly SDK"
+  },
+  {
+   "name": "Entrust Identity",
+   "aliases": [
+    "Entrust",
+    "Entrust IdentityGuard"
+   ],
+   "judge": "race",
+   "why": "Commercial IAM product"
+  },
+  {
+   "name": "PingFederate",
+   "aliases": [],
+   "judge": "race",
+   "why": "Federation server"
+  },
+  {
+   "name": "ZXID",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "SAML toolkit with IdP"
+  },
+  {
+   "name": "PingOne",
+   "aliases": [],
+   "judge": "race",
+   "why": "Cloud identity service"
+  },
+  {
+   "name": "Australian Access Federation",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Research federation service"
+  },
+  {
+   "name": "Arcot A-OK",
+   "aliases": [
+    "Acrot A-OK"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Obscure authentication product"
+  }
+ ]
+}

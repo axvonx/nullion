@@ -1,0 +1,5063 @@
+{
+ "windows-system-file": [
+  {
+   "name": "adprep.exe",
+   "aliases": [
+    "adprep"
+   ],
+   "judge": "race",
+   "evidence": "adprep (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "append.exe",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "append (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "arp.exe",
+   "aliases": [
+    "arp"
+   ],
+   "judge": "leak",
+   "evidence": "arp (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "assoc.exe",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "at.exe",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "at (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "atmadm.exe",
+   "aliases": [
+    "atmadm"
+   ],
+   "judge": "heisenbug",
+   "evidence": "atmadm (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "attrib.exe",
+   "aliases": [
+    "attrib",
+    "ATTRIB.EXE"
+   ],
+   "judge": "npe",
+   "evidence": "attrib (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "auditpol.exe",
+   "aliases": [
+    "auditpol"
+   ],
+   "judge": "race",
+   "evidence": "auditpol (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "autochk.exe",
+   "aliases": [
+    "autochk"
+   ],
+   "judge": "race",
+   "evidence": "autochk (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "autoconv.exe",
+   "aliases": [
+    "autoconv"
+   ],
+   "judge": "heisenbug",
+   "evidence": "autoconv (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "autofmt.exe",
+   "aliases": [
+    "autofmt"
+   ],
+   "judge": "heisenbug",
+   "evidence": "autofmt (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "bcdboot.exe",
+   "aliases": [
+    "bcdboot"
+   ],
+   "judge": "race",
+   "evidence": "bcdboot (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "bcdedit.exe",
+   "aliases": [
+    "bcdedit"
+   ],
+   "judge": "leak",
+   "evidence": "bcdedit (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "bdehdcfg.exe",
+   "aliases": [
+    "bdehdcfg"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bdehdcfg (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "bitsadmin.exe",
+   "aliases": [
+    "bitsadmin"
+   ],
+   "judge": "leak",
+   "evidence": "bitsadmin (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "bootcfg.exe",
+   "aliases": [
+    "bootcfg"
+   ],
+   "judge": "race",
+   "evidence": "bootcfg (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "cacls.exe",
+   "aliases": [
+    "cacls"
+   ],
+   "judge": "leak",
+   "evidence": "cacls (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "certreq.exe",
+   "aliases": [
+    "certreq"
+   ],
+   "judge": "race",
+   "evidence": "certreq_1 (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "certutil.exe",
+   "aliases": [
+    "certutil"
+   ],
+   "judge": "leak",
+   "evidence": "certutil (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "change.exe",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "change (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "chcp.com",
+   "aliases": [
+    "chcp"
+   ],
+   "judge": "leak",
+   "evidence": "chcp (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "chglogon.exe",
+   "aliases": [
+    "chglogon"
+   ],
+   "judge": "heisenbug",
+   "evidence": "chglogon (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "chgport.exe",
+   "aliases": [
+    "chgport"
+   ],
+   "judge": "heisenbug",
+   "evidence": "chgport (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "chgusr.exe",
+   "aliases": [
+    "chgusr"
+   ],
+   "judge": "heisenbug",
+   "evidence": "chgusr (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "chkdsk.exe",
+   "aliases": [
+    "chkdsk",
+    "CHKDSK.COM"
+   ],
+   "judge": "npe",
+   "evidence": "chkdsk (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "chkntfs.exe",
+   "aliases": [
+    "chkntfs"
+   ],
+   "judge": "race",
+   "evidence": "chkntfs (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "choice.exe",
+   "aliases": [
+    "CHOICE.COM"
+   ],
+   "judge": "race",
+   "evidence": "choice (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "cipher.exe",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "cipher (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "cleanmgr.exe",
+   "aliases": [
+    "cleanmgr"
+   ],
+   "judge": "leak",
+   "evidence": "cleanmgr (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "clip.exe",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "clip (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "cmd.exe",
+   "aliases": [
+    "cmd"
+   ],
+   "judge": "off-by-one",
+   "evidence": "cmd (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "cmdkey.exe",
+   "aliases": [
+    "cmdkey"
+   ],
+   "judge": "race",
+   "evidence": "cmdkey (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "cmstp.exe",
+   "aliases": [
+    "cmstp"
+   ],
+   "judge": "race",
+   "evidence": "cmstp (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "comp.com",
+   "aliases": [
+    "comp.exe"
+   ],
+   "judge": "race",
+   "evidence": "comp (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "compact.exe",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "compact (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "convert.exe",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "convert (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "cscript.exe",
+   "aliases": [
+    "cscript"
+   ],
+   "judge": "leak",
+   "evidence": "cscript (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "dcdiag.exe",
+   "aliases": [
+    "dcdiag"
+   ],
+   "judge": "race",
+   "evidence": "dcdiag (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "dcgpofix.exe",
+   "aliases": [
+    "dcgpofix"
+   ],
+   "judge": "heisenbug",
+   "evidence": "dcgpofix (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "dcpromo.exe",
+   "aliases": [
+    "dcpromo"
+   ],
+   "judge": "race",
+   "evidence": "dcpromo (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "defrag.exe",
+   "aliases": [
+    "defrag",
+    "DEFRAG.EXE"
+   ],
+   "judge": "npe",
+   "evidence": "defrag (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "dfsdiag.exe",
+   "aliases": [
+    "dfsdiag"
+   ],
+   "judge": "heisenbug",
+   "evidence": "dfsdiag (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "dfsrmig.exe",
+   "aliases": [
+    "dfsrmig"
+   ],
+   "judge": "heisenbug",
+   "evidence": "dfsrmig (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "dfsutil.exe",
+   "aliases": [
+    "dfsutil"
+   ],
+   "judge": "heisenbug",
+   "evidence": "dfsutil (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "diantz.exe",
+   "aliases": [
+    "diantz"
+   ],
+   "judge": "heisenbug",
+   "evidence": "diantz (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "diskcomp.com",
+   "aliases": [
+    "diskcomp"
+   ],
+   "judge": "race",
+   "evidence": "diskcomp (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "diskcopy.com",
+   "aliases": [
+    "diskcopy",
+    "diskcopy.exe"
+   ],
+   "judge": "leak",
+   "evidence": "diskcopy (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "diskpart.exe",
+   "aliases": [
+    "diskpart"
+   ],
+   "judge": "leak",
+   "evidence": "diskpart (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "diskperf.exe",
+   "aliases": [
+    "diskperf"
+   ],
+   "judge": "heisenbug",
+   "evidence": "diskperf (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "diskraid.exe",
+   "aliases": [
+    "diskraid"
+   ],
+   "judge": "heisenbug",
+   "evidence": "diskraid (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "diskshadow.exe",
+   "aliases": [
+    "diskshadow"
+   ],
+   "judge": "race",
+   "evidence": "diskshadow (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "dispdiag.exe",
+   "aliases": [
+    "dispdiag"
+   ],
+   "judge": "heisenbug",
+   "evidence": "dispdiag (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "dnscmd.exe",
+   "aliases": [
+    "dnscmd"
+   ],
+   "judge": "race",
+   "evidence": "dnscmd (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "doskey.exe",
+   "aliases": [
+    "doskey",
+    "DOSKEY.COM"
+   ],
+   "judge": "leak",
+   "evidence": "doskey (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "driverquery.exe",
+   "aliases": [
+    "driverquery"
+   ],
+   "judge": "race",
+   "evidence": "driverquery (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "dtrace.exe",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "dtrace (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "edit.com",
+   "aliases": [
+    "EDIT.EXE"
+   ],
+   "judge": "leak",
+   "evidence": "edit (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "eventcreate.exe",
+   "aliases": [
+    "eventcreate"
+   ],
+   "judge": "race",
+   "evidence": "eventcreate (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "evntcmd.exe",
+   "aliases": [
+    "evntcmd"
+   ],
+   "judge": "heisenbug",
+   "evidence": "evntcmd (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "expand.exe",
+   "aliases": [
+    "EXPAND.EXE"
+   ],
+   "judge": "race",
+   "evidence": "expand (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "extract.exe",
+   "aliases": [
+    "EXTRACT.EXE"
+   ],
+   "judge": "race",
+   "evidence": "extract (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "fc.exe",
+   "aliases": [
+    "FC.EXE"
+   ],
+   "judge": "race",
+   "evidence": "fc (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "find.exe",
+   "aliases": [
+    "FIND.EXE"
+   ],
+   "judge": "leak",
+   "evidence": "find (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "findstr.exe",
+   "aliases": [
+    "findstr"
+   ],
+   "judge": "leak",
+   "evidence": "findstr (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "finger.exe",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "finger (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "flattemp.exe",
+   "aliases": [
+    "flattemp"
+   ],
+   "judge": "heisenbug",
+   "evidence": "flattemp (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "fondue.exe",
+   "aliases": [
+    "fondue.exe"
+   ],
+   "judge": "heisenbug",
+   "evidence": "fondue (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "forfiles.exe",
+   "aliases": [
+    "forfiles"
+   ],
+   "judge": "race",
+   "evidence": "forfiles (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "format.com",
+   "aliases": [
+    "format.exe"
+   ],
+   "judge": "npe",
+   "evidence": "format (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "freedisk.exe",
+   "aliases": [
+    "freedisk"
+   ],
+   "judge": "heisenbug",
+   "evidence": "freedisk (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "fsutil.exe",
+   "aliases": [
+    "fsutil"
+   ],
+   "judge": "race",
+   "evidence": "fsutil (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "ftp.exe",
+   "aliases": [
+    "ftp"
+   ],
+   "judge": "leak",
+   "evidence": "ftp (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "fveupdate.exe",
+   "aliases": [
+    "fveupdate"
+   ],
+   "judge": "heisenbug",
+   "evidence": "fveupdate (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "getmac.exe",
+   "aliases": [
+    "getmac"
+   ],
+   "judge": "race",
+   "evidence": "getmac (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "gettype.exe",
+   "aliases": [
+    "gettype"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bitsadmin-gettype (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "gpfixup.exe",
+   "aliases": [
+    "gpfixup"
+   ],
+   "judge": "heisenbug",
+   "evidence": "gpfixup (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "gpresult.exe",
+   "aliases": [
+    "gpresult"
+   ],
+   "judge": "race",
+   "evidence": "gpresult (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "gpupdate.exe",
+   "aliases": [
+    "gpupdate"
+   ],
+   "judge": "leak",
+   "evidence": "gpupdate (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "graftabl.com",
+   "aliases": [
+    "graftabl",
+    "graftabl.exe"
+   ],
+   "judge": "heisenbug",
+   "evidence": "graftabl (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "help.exe",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "help (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "helpctr.exe",
+   "aliases": [
+    "helpctr"
+   ],
+   "judge": "race",
+   "evidence": "helpctr (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "hostname.exe",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "hostname (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "icacls.exe",
+   "aliases": [
+    "icacls"
+   ],
+   "judge": "leak",
+   "evidence": "icacls (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "ipconfig.exe",
+   "aliases": [
+    "ipconfig"
+   ],
+   "judge": "npe",
+   "evidence": "ipconfig (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "ipxroute.exe",
+   "aliases": [
+    "ipxroute"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ipxroute (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "irftp.exe",
+   "aliases": [
+    "irftp"
+   ],
+   "judge": "heisenbug",
+   "evidence": "irftp (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "jetpack.exe",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "jetpack (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "klist.exe",
+   "aliases": [
+    "klist"
+   ],
+   "judge": "race",
+   "evidence": "klist (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "ksetup.exe",
+   "aliases": [
+    "ksetup"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ksetup (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "ktmutil.exe",
+   "aliases": [
+    "ktmutil"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ktmutil (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "ktpass.exe",
+   "aliases": [
+    "ktpass"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ktpass (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "label.exe",
+   "aliases": [
+    "LABEL.COM"
+   ],
+   "judge": "race",
+   "evidence": "label (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "lodctr.exe",
+   "aliases": [
+    "lodctr"
+   ],
+   "judge": "heisenbug",
+   "evidence": "lodctr (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "logman.exe",
+   "aliases": [
+    "logman"
+   ],
+   "judge": "race",
+   "evidence": "logman (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "logoff.exe",
+   "aliases": [
+    "logoff.exe"
+   ],
+   "judge": "leak",
+   "evidence": "logoff (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "lpq.exe",
+   "aliases": [
+    "lpq"
+   ],
+   "judge": "heisenbug",
+   "evidence": "lpq (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "lpr.exe",
+   "aliases": [
+    "lpr"
+   ],
+   "judge": "race",
+   "evidence": "lpr (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "macfile.exe",
+   "aliases": [
+    "macfile"
+   ],
+   "judge": "heisenbug",
+   "evidence": "macfile (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "makecab.exe",
+   "aliases": [
+    "makecab"
+   ],
+   "judge": "race",
+   "evidence": "makecab (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "manage-bde.exe",
+   "aliases": [
+    "manage-bde",
+    "manage-bde.wsf"
+   ],
+   "judge": "race",
+   "evidence": "manage-bde (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "mapadmin.exe",
+   "aliases": [
+    "mapadmin"
+   ],
+   "judge": "heisenbug",
+   "evidence": "mapadmin (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "mmc.exe",
+   "aliases": [
+    "mmc"
+   ],
+   "judge": "leak",
+   "evidence": "mmc (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "mode.com",
+   "aliases": [
+    "mode.exe"
+   ],
+   "judge": "race",
+   "evidence": "mode (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "more.com",
+   "aliases": [
+    "more.exe"
+   ],
+   "judge": "leak",
+   "evidence": "more (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "mount.exe",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "mount (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "mountvol.exe",
+   "aliases": [
+    "mountvol"
+   ],
+   "judge": "race",
+   "evidence": "mountvol (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "mqbkup.exe",
+   "aliases": [
+    "mqbkup"
+   ],
+   "judge": "heisenbug",
+   "evidence": "mqbkup (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "mqsvc.exe",
+   "aliases": [
+    "mqsvc"
+   ],
+   "judge": "heisenbug",
+   "evidence": "mqsvc (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "mqtgsvc.exe",
+   "aliases": [
+    "mqtgsvc"
+   ],
+   "judge": "heisenbug",
+   "evidence": "mqtgsvc (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "msdt.exe",
+   "aliases": [
+    "msdt"
+   ],
+   "judge": "race",
+   "evidence": "msdt (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "msg.exe",
+   "aliases": [
+    "msg.exe"
+   ],
+   "judge": "race",
+   "evidence": "msg (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "msiexec.exe",
+   "aliases": [
+    "msiexec"
+   ],
+   "judge": "leak",
+   "evidence": "msiexec (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "msinfo32.exe",
+   "aliases": [
+    "msinfo32"
+   ],
+   "judge": "leak",
+   "evidence": "msinfo32 (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "mstsc.exe",
+   "aliases": [
+    "mstsc"
+   ],
+   "judge": "leak",
+   "evidence": "mstsc (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "nbtstat.exe",
+   "aliases": [
+    "nbtstat"
+   ],
+   "judge": "leak",
+   "evidence": "nbtstat (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "net.exe",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "unverified: no line names it; the filter cites net-print (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "netcfg.exe",
+   "aliases": [
+    "netcfg"
+   ],
+   "judge": "heisenbug",
+   "evidence": "netcfg (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "netdom.exe",
+   "aliases": [
+    "netdom"
+   ],
+   "judge": "race",
+   "evidence": "netdom (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "netsh.exe",
+   "aliases": [
+    "netsh"
+   ],
+   "judge": "leak",
+   "evidence": "netsh (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "netstat.exe",
+   "aliases": [
+    "netstat"
+   ],
+   "judge": "npe",
+   "evidence": "netstat (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "nfsadmin.exe",
+   "aliases": [
+    "nfsadmin"
+   ],
+   "judge": "heisenbug",
+   "evidence": "nfsadmin (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "nfsshare.exe",
+   "aliases": [
+    "nfsshare"
+   ],
+   "judge": "heisenbug",
+   "evidence": "nfsshare (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "nfsstat.exe",
+   "aliases": [
+    "nfsstat"
+   ],
+   "judge": "heisenbug",
+   "evidence": "nfsstat (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "nlbmgr.exe",
+   "aliases": [
+    "nlbmgr"
+   ],
+   "judge": "heisenbug",
+   "evidence": "nlbmgr (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "nslookup.exe",
+   "aliases": [
+    "nslookup"
+   ],
+   "judge": "leak",
+   "evidence": "nslookup (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "ntbackup.exe",
+   "aliases": [
+    "ntbackup"
+   ],
+   "judge": "race",
+   "evidence": "ntbackup (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "ntfrsutl.exe",
+   "aliases": [
+    "ntfrsutl"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ntfrsutl (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "openfiles.exe",
+   "aliases": [
+    "openfiles"
+   ],
+   "judge": "race",
+   "evidence": "openfiles (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "pagefileconfig.vbs",
+   "aliases": [
+    "pagefileconfig"
+   ],
+   "judge": "heisenbug",
+   "evidence": "pagefileconfig (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "pathping.exe",
+   "aliases": [
+    "pathping"
+   ],
+   "judge": "race",
+   "evidence": "pathping (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "pbadmin.exe",
+   "aliases": [
+    "pbadmin"
+   ],
+   "judge": "heisenbug",
+   "evidence": "pbadmin (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "pentnt.exe",
+   "aliases": [
+    "pentnt"
+   ],
+   "judge": "heisenbug",
+   "evidence": "pentnt (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "perfmon.exe",
+   "aliases": [
+    "perfmon"
+   ],
+   "judge": "leak",
+   "evidence": "perfmon (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "ping.exe",
+   "aliases": [
+    "ping"
+   ],
+   "judge": "npe",
+   "evidence": "ping (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "pktmon.exe",
+   "aliases": [
+    "pktmon"
+   ],
+   "judge": "race",
+   "evidence": "pktmon (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "pnpunattend.exe",
+   "aliases": [
+    "pnpunattend"
+   ],
+   "judge": "heisenbug",
+   "evidence": "pnpunattend (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "pnputil.exe",
+   "aliases": [
+    "pnputil"
+   ],
+   "judge": "race",
+   "evidence": "pnputil (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "powershell.exe",
+   "aliases": [
+    "powershell"
+   ],
+   "judge": "npe",
+   "evidence": "powershell (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "powershell_ise.exe",
+   "aliases": [
+    "powershell_ise"
+   ],
+   "judge": "leak",
+   "evidence": "powershell_ise (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "print.exe",
+   "aliases": [
+    "PRINT.COM"
+   ],
+   "judge": "race",
+   "evidence": "print (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "prncnfg.vbs",
+   "aliases": [
+    "prncnfg"
+   ],
+   "judge": "heisenbug",
+   "evidence": "prncnfg (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "prndrvr.vbs",
+   "aliases": [
+    "prndrvr"
+   ],
+   "judge": "heisenbug",
+   "evidence": "prndrvr (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "prnjobs.vbs",
+   "aliases": [
+    "prnjobs"
+   ],
+   "judge": "heisenbug",
+   "evidence": "prnjobs (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "prnmngr.vbs",
+   "aliases": [
+    "prnmngr"
+   ],
+   "judge": "heisenbug",
+   "evidence": "prnmngr (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "prnport.vbs",
+   "aliases": [
+    "prnport"
+   ],
+   "judge": "heisenbug",
+   "evidence": "prnport (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "prnqctl.vbs",
+   "aliases": [
+    "prnqctl"
+   ],
+   "judge": "heisenbug",
+   "evidence": "prnqctl (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "pubprn.vbs",
+   "aliases": [
+    "pubprn"
+   ],
+   "judge": "heisenbug",
+   "evidence": "pubprn (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "pushprinterconnections.exe",
+   "aliases": [
+    "pushprinterconnections"
+   ],
+   "judge": "heisenbug",
+   "evidence": "pushprinterconnections (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "pwlauncher.exe",
+   "aliases": [
+    "pwlauncher"
+   ],
+   "judge": "heisenbug",
+   "evidence": "pwlauncher (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "qappsrv.exe",
+   "aliases": [
+    "qappsrv"
+   ],
+   "judge": "heisenbug",
+   "evidence": "qappsrv (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "qprocess.exe",
+   "aliases": [
+    "qprocess"
+   ],
+   "judge": "heisenbug",
+   "evidence": "qprocess (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "query.exe",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "query (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "quser.exe",
+   "aliases": [
+    "quser"
+   ],
+   "judge": "race",
+   "evidence": "quser (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "qwinsta.exe",
+   "aliases": [
+    "qwinsta"
+   ],
+   "judge": "race",
+   "evidence": "qwinsta (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "rdpsign.exe",
+   "aliases": [
+    "rdpsign"
+   ],
+   "judge": "heisenbug",
+   "evidence": "rdpsign (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "recover.exe",
+   "aliases": [
+    "RECOVER.COM"
+   ],
+   "judge": "race",
+   "evidence": "recover (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "refsutil.exe",
+   "aliases": [
+    "refsutil"
+   ],
+   "judge": "heisenbug",
+   "evidence": "refsutil (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "reg.exe",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "reg (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "regini.exe",
+   "aliases": [
+    "regini"
+   ],
+   "judge": "heisenbug",
+   "evidence": "regini (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "regsvr32.exe",
+   "aliases": [
+    "regsvr32"
+   ],
+   "judge": "leak",
+   "evidence": "regsvr32 (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "relog.exe",
+   "aliases": [
+    "relog"
+   ],
+   "judge": "heisenbug",
+   "evidence": "relog (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "repair-bde.exe",
+   "aliases": [
+    "repair-bde"
+   ],
+   "judge": "heisenbug",
+   "evidence": "repair-bde (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "replace.exe",
+   "aliases": [
+    "REPLACE.EXE"
+   ],
+   "judge": "race",
+   "evidence": "replace (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "reset.exe",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "reset (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "rexec.exe",
+   "aliases": [
+    "rexec"
+   ],
+   "judge": "race",
+   "evidence": "rexec (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "risetup.exe",
+   "aliases": [
+    "risetup"
+   ],
+   "judge": "heisenbug",
+   "evidence": "risetup (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "robocopy.exe",
+   "aliases": [
+    "robocopy"
+   ],
+   "judge": "leak",
+   "evidence": "robocopy (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "route.exe",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "unverified: no line names it; the filter cites route_ws2008 (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "rpcinfo.exe",
+   "aliases": [
+    "rpcinfo"
+   ],
+   "judge": "heisenbug",
+   "evidence": "rpcinfo (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "rpcping.exe",
+   "aliases": [
+    "rpcping"
+   ],
+   "judge": "heisenbug",
+   "evidence": "rpcping (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "rsh.exe",
+   "aliases": [
+    "rsh"
+   ],
+   "judge": "race",
+   "evidence": "rsh (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "rundll32.exe",
+   "aliases": [
+    "rundll32"
+   ],
+   "judge": "leak",
+   "evidence": "rundll32 (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "printui.dll",
+   "aliases": [
+    "printui"
+   ],
+   "judge": "race",
+   "evidence": "rundll32-printui (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "rwinsta.exe",
+   "aliases": [
+    "rwinsta"
+   ],
+   "judge": "heisenbug",
+   "evidence": "rwinsta (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "schtasks.exe",
+   "aliases": [
+    "schtasks"
+   ],
+   "judge": "leak",
+   "evidence": "schtasks (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "scwcmd.exe",
+   "aliases": [
+    "scwcmd"
+   ],
+   "judge": "heisenbug",
+   "evidence": "scwcmd (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "secedit.exe",
+   "aliases": [
+    "secedit"
+   ],
+   "judge": "race",
+   "evidence": "secedit (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "serverceipoptin.exe",
+   "aliases": [
+    "serverceipoptin"
+   ],
+   "judge": "heisenbug",
+   "evidence": "serverceipoptin (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "servermanagercmd.exe",
+   "aliases": [
+    "servermanagercmd"
+   ],
+   "judge": "heisenbug",
+   "evidence": "servermanagercmd (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "serverweroptin.exe",
+   "aliases": [
+    "serverweroptin"
+   ],
+   "judge": "heisenbug",
+   "evidence": "serverweroptin (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "setspn.exe",
+   "aliases": [
+    "setspn"
+   ],
+   "judge": "race",
+   "evidence": "setspn (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "setx.exe",
+   "aliases": [
+    "setx"
+   ],
+   "judge": "leak",
+   "evidence": "setx (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "sfc.exe",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "sfc (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "shadow.exe",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "shadow (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "showmount.exe",
+   "aliases": [
+    "showmount"
+   ],
+   "judge": "heisenbug",
+   "evidence": "showmount (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "shutdown.exe",
+   "aliases": [
+    "shutdown.exe"
+   ],
+   "judge": "npe",
+   "evidence": "shutdown (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "sort.exe",
+   "aliases": [
+    "SORT.EXE"
+   ],
+   "judge": "leak",
+   "evidence": "sort (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "subst.exe",
+   "aliases": [
+    "subst"
+   ],
+   "judge": "leak",
+   "evidence": "subst (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "sxstrace.exe",
+   "aliases": [
+    "sxstrace"
+   ],
+   "judge": "heisenbug",
+   "evidence": "sxstrace (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "sysmon.exe",
+   "aliases": [
+    "sysmon"
+   ],
+   "judge": "race",
+   "evidence": "sysmon (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "sysocmgr.exe",
+   "aliases": [
+    "sysocmgr"
+   ],
+   "judge": "heisenbug",
+   "evidence": "sysocmgr (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "systeminfo.exe",
+   "aliases": [
+    "systeminfo"
+   ],
+   "judge": "leak",
+   "evidence": "systeminfo (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "takeown.exe",
+   "aliases": [
+    "takeown"
+   ],
+   "judge": "race",
+   "evidence": "takeown (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "tapicfg.exe",
+   "aliases": [
+    "tapicfg"
+   ],
+   "judge": "heisenbug",
+   "evidence": "tapicfg (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "taskkill.exe",
+   "aliases": [
+    "taskkill"
+   ],
+   "judge": "leak",
+   "evidence": "taskkill (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "tasklist.exe",
+   "aliases": [
+    "tasklist"
+   ],
+   "judge": "leak",
+   "evidence": "tasklist (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "tcmsetup.exe",
+   "aliases": [
+    "tcmsetup"
+   ],
+   "judge": "heisenbug",
+   "evidence": "tcmsetup (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "telnet.exe",
+   "aliases": [
+    "telnet"
+   ],
+   "judge": "leak",
+   "evidence": "telnet (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "tftp.exe",
+   "aliases": [
+    "tftp"
+   ],
+   "judge": "race",
+   "evidence": "tftp (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "timeout.exe",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "timeout (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "tlntadmn.exe",
+   "aliases": [
+    "tlntadmn"
+   ],
+   "judge": "heisenbug",
+   "evidence": "tlntadmn (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "tpmtool.exe",
+   "aliases": [
+    "tpmtool"
+   ],
+   "judge": "heisenbug",
+   "evidence": "tpmtool (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "tpmvscmgr.exe",
+   "aliases": [
+    "tpmvscmgr"
+   ],
+   "judge": "heisenbug",
+   "evidence": "tpmvscmgr (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "tracerpt.exe",
+   "aliases": [
+    "tracerpt"
+   ],
+   "judge": "heisenbug",
+   "evidence": "tracerpt (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "tracert.exe",
+   "aliases": [
+    "tracert"
+   ],
+   "judge": "npe",
+   "evidence": "tracert (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "tree.com",
+   "aliases": [
+    "tree.exe"
+   ],
+   "judge": "leak",
+   "evidence": "tree (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "tscon.exe",
+   "aliases": [
+    "tscon"
+   ],
+   "judge": "heisenbug",
+   "evidence": "tscon (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "tsdiscon.exe",
+   "aliases": [
+    "tsdiscon"
+   ],
+   "judge": "heisenbug",
+   "evidence": "tsdiscon (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "tsecimp.exe",
+   "aliases": [
+    "tsecimp"
+   ],
+   "judge": "heisenbug",
+   "evidence": "tsecimp (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "tskill.exe",
+   "aliases": [
+    "tskill"
+   ],
+   "judge": "race",
+   "evidence": "tskill (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "tsprof.exe",
+   "aliases": [
+    "tsprof"
+   ],
+   "judge": "heisenbug",
+   "evidence": "tsprof (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "typeperf.exe",
+   "aliases": [
+    "typeperf"
+   ],
+   "judge": "heisenbug",
+   "evidence": "typeperf (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "tzutil.exe",
+   "aliases": [
+    "tzutil"
+   ],
+   "judge": "heisenbug",
+   "evidence": "tzutil (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "unlodctr.exe",
+   "aliases": [
+    "unlodctr"
+   ],
+   "judge": "heisenbug",
+   "evidence": "unlodctr (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "verifier.exe",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "verifier (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "vssadmin.exe",
+   "aliases": [
+    "vssadmin"
+   ],
+   "judge": "race",
+   "evidence": "vssadmin (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "waitfor.exe",
+   "aliases": [
+    "waitfor"
+   ],
+   "judge": "heisenbug",
+   "evidence": "waitfor (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "wbadmin.exe",
+   "aliases": [
+    "wbadmin"
+   ],
+   "judge": "race",
+   "evidence": "wbadmin (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "wdsutil.exe",
+   "aliases": [
+    "wdsutil"
+   ],
+   "judge": "heisenbug",
+   "evidence": "wdsutil (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "wecutil.exe",
+   "aliases": [
+    "wecutil"
+   ],
+   "judge": "heisenbug",
+   "evidence": "wecutil (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "wevtutil.exe",
+   "aliases": [
+    "wevtutil"
+   ],
+   "judge": "race",
+   "evidence": "wevtutil (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "where.exe",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "where (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "whoami.exe",
+   "aliases": [
+    "whoami"
+   ],
+   "judge": "leak",
+   "evidence": "whoami (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "winnt.exe",
+   "aliases": [
+    "winnt.exe"
+   ],
+   "judge": "race",
+   "evidence": "winnt (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "winnt32.exe",
+   "aliases": [
+    "winnt32"
+   ],
+   "judge": "race",
+   "evidence": "winnt32 (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "winrs.exe",
+   "aliases": [
+    "winrs"
+   ],
+   "judge": "heisenbug",
+   "evidence": "winrs (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "winsat.exe",
+   "aliases": [
+    "winsat"
+   ],
+   "judge": "race",
+   "evidence": "winsat-mem (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "wmic.exe",
+   "aliases": [
+    "wmic"
+   ],
+   "judge": "leak",
+   "evidence": "wmic (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "wscript.exe",
+   "aliases": [
+    "wscript"
+   ],
+   "judge": "leak",
+   "evidence": "wscript (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "xcopy.exe",
+   "aliases": [
+    "xcopy"
+   ],
+   "judge": "npe",
+   "evidence": "xcopy (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "addinutil.exe",
+   "aliases": [
+    "addinutil"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Addinutil (LOLBAS-Project/LOLBAS/yml/OSBinaries (file names))"
+  },
+  {
+   "name": "applaunch.exe",
+   "aliases": [
+    "applaunch"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Applaunch (LOLBAS-Project/LOLBAS/yml/OSBinaries (file names))"
+  },
+  {
+   "name": "aspnet_compiler.exe",
+   "aliases": [
+    "aspnet_compiler"
+   ],
+   "judge": "race",
+   "evidence": "Aspnet_Compiler (LOLBAS-Project/LOLBAS/yml/OSBinaries (file names))"
+  },
+  {
+   "name": "atbroker.exe",
+   "aliases": [
+    "atbroker"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Atbroker (LOLBAS-Project/LOLBAS/yml/OSBinaries (file names))"
+  },
+  {
+   "name": "bash.exe",
+   "aliases": [
+    "bash.exe"
+   ],
+   "judge": "leak",
+   "evidence": "Bash (LOLBAS-Project/LOLBAS/yml/OSBinaries (file names))"
+  },
+  {
+   "name": "certoc.exe",
+   "aliases": [
+    "certoc"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Certoc (LOLBAS-Project/LOLBAS/yml/OSBinaries (file names))"
+  },
+  {
+   "name": "cmdl32.exe",
+   "aliases": [
+    "cmdl32"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Cmdl32 (LOLBAS-Project/LOLBAS/yml/OSBinaries (file names))"
+  },
+  {
+   "name": "colorcpl.exe",
+   "aliases": [
+    "colorcpl"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Colorcpl (LOLBAS-Project/LOLBAS/yml/OSBinaries (file names))"
+  },
+  {
+   "name": "ComputerDefaults.exe",
+   "aliases": [
+    "ComputerDefaults"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ComputerDefaults (LOLBAS-Project/LOLBAS/yml/OSBinaries (file names))"
+  },
+  {
+   "name": "conhost.exe",
+   "aliases": [
+    "conhost"
+   ],
+   "judge": "leak",
+   "evidence": "Conhost (LOLBAS-Project/LOLBAS/yml/OSBinaries (file names))"
+  },
+  {
+   "name": "control.exe",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Control (LOLBAS-Project/LOLBAS/yml/OSBinaries (file names))"
+  },
+  {
+   "name": "csc.exe",
+   "aliases": [
+    "csc"
+   ],
+   "judge": "leak",
+   "evidence": "Csc (LOLBAS-Project/LOLBAS/yml/OSBinaries (file names))"
+  },
+  {
+   "name": "CustomShellHost.exe",
+   "aliases": [
+    "CustomShellHost"
+   ],
+   "judge": "heisenbug",
+   "evidence": "CustomShellHost (LOLBAS-Project/LOLBAS/yml/OSBinaries (file names))"
+  },
+  {
+   "name": "DataSvcUtil.exe",
+   "aliases": [
+    "DataSvcUtil"
+   ],
+   "judge": "heisenbug",
+   "evidence": "DataSvcUtil (LOLBAS-Project/LOLBAS/yml/OSBinaries (file names))"
+  },
+  {
+   "name": "desktopimgdownldr.exe",
+   "aliases": [
+    "desktopimgdownldr"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Desktopimgdownldr (LOLBAS-Project/LOLBAS/yml/OSBinaries (file names))"
+  },
+  {
+   "name": "DeviceCredentialDeployment.exe",
+   "aliases": [
+    "DeviceCredentialDeployment"
+   ],
+   "judge": "heisenbug",
+   "evidence": "DeviceCredentialDeployment (LOLBAS-Project/LOLBAS/yml/OSBinaries (file names))"
+  },
+  {
+   "name": "dfsvc.exe",
+   "aliases": [
+    "dfsvc"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Dfsvc (LOLBAS-Project/LOLBAS/yml/OSBinaries (file names))"
+  },
+  {
+   "name": "esentutl.exe",
+   "aliases": [
+    "esentutl"
+   ],
+   "judge": "race",
+   "evidence": "Esentutl (LOLBAS-Project/LOLBAS/yml/OSBinaries (file names))"
+  },
+  {
+   "name": "eudcedit.exe",
+   "aliases": [
+    "eudcedit"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Eudcedit (LOLBAS-Project/LOLBAS/yml/OSBinaries (file names))"
+  },
+  {
+   "name": "eventvwr.exe",
+   "aliases": [
+    "eventvwr",
+    "eventvwr.msc"
+   ],
+   "judge": "leak",
+   "evidence": "Eventvwr (LOLBAS-Project/LOLBAS/yml/OSBinaries (file names))"
+  },
+  {
+   "name": "explorer.exe",
+   "aliases": [
+    "explorer"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Explorer (LOLBAS-Project/LOLBAS/yml/OSBinaries (file names))"
+  },
+  {
+   "name": "extrac32.exe",
+   "aliases": [
+    "extrac32"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Extrac32 (LOLBAS-Project/LOLBAS/yml/OSBinaries (file names))"
+  },
+  {
+   "name": "fltMC.exe",
+   "aliases": [
+    "fltmc"
+   ],
+   "judge": "heisenbug",
+   "evidence": "FltMC (LOLBAS-Project/LOLBAS/yml/OSBinaries (file names))"
+  },
+  {
+   "name": "gpscript.exe",
+   "aliases": [
+    "gpscript"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Gpscript (LOLBAS-Project/LOLBAS/yml/OSBinaries (file names))"
+  },
+  {
+   "name": "hh.exe",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Hh (LOLBAS-Project/LOLBAS/yml/OSBinaries (file names))"
+  },
+  {
+   "name": "IMEWDBLD.exe",
+   "aliases": [
+    "IMEWDBLD"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IMEWDBLD (LOLBAS-Project/LOLBAS/yml/OSBinaries (file names))"
+  },
+  {
+   "name": "ie4uinit.exe",
+   "aliases": [
+    "ie4uinit"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Ie4uinit (LOLBAS-Project/LOLBAS/yml/OSBinaries (file names))"
+  },
+  {
+   "name": "ieexec.exe",
+   "aliases": [
+    "ieexec"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Ieexec (LOLBAS-Project/LOLBAS/yml/OSBinaries (file names))"
+  },
+  {
+   "name": "ilasm.exe",
+   "aliases": [
+    "ilasm"
+   ],
+   "judge": "race",
+   "evidence": "Ilasm (LOLBAS-Project/LOLBAS/yml/OSBinaries (file names))"
+  },
+  {
+   "name": "InfDefaultInstall.exe",
+   "aliases": [
+    "infdefaultinstall"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Infdefaultinstall (LOLBAS-Project/LOLBAS/yml/OSBinaries (file names))"
+  },
+  {
+   "name": "InstallUtil.exe",
+   "aliases": [
+    "installutil"
+   ],
+   "judge": "race",
+   "evidence": "Installutil (LOLBAS-Project/LOLBAS/yml/OSBinaries (file names))"
+  },
+  {
+   "name": "iscsicpl.exe",
+   "aliases": [
+    "iscsicpl"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Iscsicpl (LOLBAS-Project/LOLBAS/yml/OSBinaries (file names))"
+  },
+  {
+   "name": "jsc.exe",
+   "aliases": [
+    "jsc"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Jsc (LOLBAS-Project/LOLBAS/yml/OSBinaries (file names))"
+  },
+  {
+   "name": "ldifde.exe",
+   "aliases": [
+    "ldifde"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Ldifde (LOLBAS-Project/LOLBAS/yml/OSBinaries (file names))"
+  },
+  {
+   "name": "mavinject.exe",
+   "aliases": [
+    "mavinject"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Mavinject (LOLBAS-Project/LOLBAS/yml/OSBinaries (file names))"
+  },
+  {
+   "name": "Microsoft.Workflow.Compiler.exe",
+   "aliases": [
+    "Microsoft.Workflow.Compiler"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Microsoft.Workflow.Compiler (LOLBAS-Project/LOLBAS/yml/OSBinaries (file names))"
+  },
+  {
+   "name": "mofcomp.exe",
+   "aliases": [
+    "mofcomp"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Mofcomp (LOLBAS-Project/LOLBAS/yml/OSBinaries (file names))"
+  },
+  {
+   "name": "MSBuild.exe",
+   "aliases": [
+    "msbuild"
+   ],
+   "judge": "leak",
+   "evidence": "Msbuild (LOLBAS-Project/LOLBAS/yml/OSBinaries (file names))"
+  },
+  {
+   "name": "msconfig.exe",
+   "aliases": [
+    "msconfig"
+   ],
+   "judge": "npe",
+   "evidence": "Msconfig (LOLBAS-Project/LOLBAS/yml/OSBinaries (file names))"
+  },
+  {
+   "name": "mshta.exe",
+   "aliases": [
+    "mshta"
+   ],
+   "judge": "race",
+   "evidence": "Mshta (LOLBAS-Project/LOLBAS/yml/OSBinaries (file names))"
+  },
+  {
+   "name": "ngen.exe",
+   "aliases": [
+    "ngen"
+   ],
+   "judge": "race",
+   "evidence": "Ngen (LOLBAS-Project/LOLBAS/yml/OSBinaries (file names))"
+  },
+  {
+   "name": "ngentask.exe",
+   "aliases": [
+    "ngentask"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Ngentask (LOLBAS-Project/LOLBAS/yml/OSBinaries (file names))"
+  },
+  {
+   "name": "odbcconf.exe",
+   "aliases": [
+    "odbcconf"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Odbcconf (LOLBAS-Project/LOLBAS/yml/OSBinaries (file names))"
+  },
+  {
+   "name": "pcalua.exe",
+   "aliases": [
+    "pcalua"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Pcalua (LOLBAS-Project/LOLBAS/yml/OSBinaries (file names))"
+  },
+  {
+   "name": "pcwrun.exe",
+   "aliases": [
+    "pcwrun"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Pcwrun (LOLBAS-Project/LOLBAS/yml/OSBinaries (file names))"
+  },
+  {
+   "name": "PresentationHost.exe",
+   "aliases": [
+    "presentationhost"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Presentationhost (LOLBAS-Project/LOLBAS/yml/OSBinaries (file names))"
+  },
+  {
+   "name": "PrintBrm.exe",
+   "aliases": [
+    "printbrm"
+   ],
+   "judge": "heisenbug",
+   "evidence": "PrintBrm (LOLBAS-Project/LOLBAS/yml/OSBinaries (file names))"
+  },
+  {
+   "name": "provlaunch.exe",
+   "aliases": [
+    "provlaunch"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Provlaunch (LOLBAS-Project/LOLBAS/yml/OSBinaries (file names))"
+  },
+  {
+   "name": "psr.exe",
+   "aliases": [
+    "psr"
+   ],
+   "judge": "race",
+   "evidence": "Psr (LOLBAS-Project/LOLBAS/yml/OSBinaries (file names))"
+  },
+  {
+   "name": "rasautou.exe",
+   "aliases": [
+    "rasautou"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Rasautou (LOLBAS-Project/LOLBAS/yml/OSBinaries (file names))"
+  },
+  {
+   "name": "rdrleakdiag.exe",
+   "aliases": [
+    "rdrleakdiag"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Rdrleakdiag (LOLBAS-Project/LOLBAS/yml/OSBinaries (file names))"
+  },
+  {
+   "name": "regasm.exe",
+   "aliases": [
+    "regasm"
+   ],
+   "judge": "race",
+   "evidence": "Regasm (LOLBAS-Project/LOLBAS/yml/OSBinaries (file names))"
+  },
+  {
+   "name": "regedit.exe",
+   "aliases": [
+    "regedit"
+   ],
+   "judge": "npe",
+   "evidence": "Regedit (LOLBAS-Project/LOLBAS/yml/OSBinaries (file names))"
+  },
+  {
+   "name": "register-cimprovider.exe",
+   "aliases": [
+    "register-cimprovider"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Register-cimprovider (LOLBAS-Project/LOLBAS/yml/OSBinaries (file names))"
+  },
+  {
+   "name": "regsvcs.exe",
+   "aliases": [
+    "regsvcs"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Regsvcs (LOLBAS-Project/LOLBAS/yml/OSBinaries (file names))"
+  },
+  {
+   "name": "runexehelper.exe",
+   "aliases": [
+    "runexehelper"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Runexehelper (LOLBAS-Project/LOLBAS/yml/OSBinaries (file names))"
+  },
+  {
+   "name": "runonce.exe",
+   "aliases": [
+    "runonce"
+   ],
+   "judge": "race",
+   "evidence": "Runonce (LOLBAS-Project/LOLBAS/yml/OSBinaries (file names))"
+  },
+  {
+   "name": "runscripthelper.exe",
+   "aliases": [
+    "runscripthelper"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Runscripthelper (LOLBAS-Project/LOLBAS/yml/OSBinaries (file names))"
+  },
+  {
+   "name": "sc.exe",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Sc (LOLBAS-Project/LOLBAS/yml/OSBinaries (file names))"
+  },
+  {
+   "name": "scp.exe",
+   "aliases": [
+    "scp"
+   ],
+   "judge": "leak",
+   "evidence": "Scp (LOLBAS-Project/LOLBAS/yml/OSBinaries (file names))"
+  },
+  {
+   "name": "scriptrunner.exe",
+   "aliases": [
+    "scriptrunner"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Scriptrunner (LOLBAS-Project/LOLBAS/yml/OSBinaries (file names))"
+  },
+  {
+   "name": "setres.exe",
+   "aliases": [
+    "setres"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Setres (LOLBAS-Project/LOLBAS/yml/OSBinaries (file names))"
+  },
+  {
+   "name": "SettingSyncHost.exe",
+   "aliases": [
+    "SettingSyncHost"
+   ],
+   "judge": "heisenbug",
+   "evidence": "SettingSyncHost (LOLBAS-Project/LOLBAS/yml/OSBinaries (file names))"
+  },
+  {
+   "name": "sftp.exe",
+   "aliases": [
+    "sftp"
+   ],
+   "judge": "race",
+   "evidence": "Sftp (LOLBAS-Project/LOLBAS/yml/OSBinaries (file names))"
+  },
+  {
+   "name": "sigverif.exe",
+   "aliases": [
+    "sigverif"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Sigverif (LOLBAS-Project/LOLBAS/yml/OSBinaries (file names))"
+  },
+  {
+   "name": "ssh.exe",
+   "aliases": [
+    "ssh"
+   ],
+   "judge": "leak",
+   "evidence": "Ssh (LOLBAS-Project/LOLBAS/yml/OSBinaries (file names))"
+  },
+  {
+   "name": "stordiag.exe",
+   "aliases": [
+    "stordiag"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Stordiag (LOLBAS-Project/LOLBAS/yml/OSBinaries (file names))"
+  },
+  {
+   "name": "SyncAppvPublishingServer.exe",
+   "aliases": [
+    "SyncAppvPublishingServer"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Syncappvpublishingserver (LOLBAS-Project/LOLBAS/yml/OSBinaries (file names))"
+  },
+  {
+   "name": "tar.exe",
+   "aliases": [
+    "tar.exe"
+   ],
+   "judge": "leak",
+   "evidence": "Tar (LOLBAS-Project/LOLBAS/yml/OSBinaries (file names))"
+  },
+  {
+   "name": "ttdinject.exe",
+   "aliases": [
+    "ttdinject"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Ttdinject (LOLBAS-Project/LOLBAS/yml/OSBinaries (file names))"
+  },
+  {
+   "name": "tttracer.exe",
+   "aliases": [
+    "tttracer"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Tttracer (LOLBAS-Project/LOLBAS/yml/OSBinaries (file names))"
+  },
+  {
+   "name": "unregmp2.exe",
+   "aliases": [
+    "unregmp2"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Unregmp2 (LOLBAS-Project/LOLBAS/yml/OSBinaries (file names))"
+  },
+  {
+   "name": "vbc.exe",
+   "aliases": [
+    "vbc"
+   ],
+   "judge": "race",
+   "evidence": "Vbc (LOLBAS-Project/LOLBAS/yml/OSBinaries (file names))"
+  },
+  {
+   "name": "verclsid.exe",
+   "aliases": [
+    "verclsid"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Verclsid (LOLBAS-Project/LOLBAS/yml/OSBinaries (file names))"
+  },
+  {
+   "name": "wbemtest.exe",
+   "aliases": [
+    "wbemtest"
+   ],
+   "judge": "race",
+   "evidence": "Wbemtest (LOLBAS-Project/LOLBAS/yml/OSBinaries (file names))"
+  },
+  {
+   "name": "wlrmdr.exe",
+   "aliases": [
+    "wlrmdr"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Wlrmdr (LOLBAS-Project/LOLBAS/yml/OSBinaries (file names))"
+  },
+  {
+   "name": "WorkFolders.exe",
+   "aliases": [
+    "WorkFolders"
+   ],
+   "judge": "heisenbug",
+   "evidence": "WorkFolders (LOLBAS-Project/LOLBAS/yml/OSBinaries (file names))"
+  },
+  {
+   "name": "wsreset.exe",
+   "aliases": [
+    "wsreset"
+   ],
+   "judge": "race",
+   "evidence": "Wsreset (LOLBAS-Project/LOLBAS/yml/OSBinaries (file names))"
+  },
+  {
+   "name": "wuauclt.exe",
+   "aliases": [
+    "wuauclt"
+   ],
+   "judge": "race",
+   "evidence": "Wuauclt (LOLBAS-Project/LOLBAS/yml/OSBinaries (file names))"
+  },
+  {
+   "name": "xwizard.exe",
+   "aliases": [
+    "xwizard"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Xwizard (LOLBAS-Project/LOLBAS/yml/OSBinaries (file names))"
+  },
+  {
+   "name": "odbcad32.exe",
+   "aliases": [
+    "odbcad32"
+   ],
+   "judge": "race",
+   "evidence": "odbcad32 (LOLBAS-Project/LOLBAS/yml/OSBinaries (file names))"
+  },
+  {
+   "name": "setupugc.exe",
+   "aliases": [
+    "setupugc"
+   ],
+   "judge": "heisenbug",
+   "evidence": "setupugc (LOLBAS-Project/LOLBAS/yml/OSBinaries (file names))"
+  },
+  {
+   "name": "ssh-keygen.exe",
+   "aliases": [
+    "ssh-keygen"
+   ],
+   "judge": "leak",
+   "evidence": "ssh-keygen (LOLBAS-Project/LOLBAS/yml/OSBinaries (file names))"
+  },
+  {
+   "name": "write.exe",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "write (LOLBAS-Project/LOLBAS/yml/OSBinaries (file names))"
+  },
+  {
+   "name": "advpack.dll",
+   "aliases": [
+    "advpack"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Advpack (LOLBAS-Project/LOLBAS/yml/OSLibraries (file names))"
+  },
+  {
+   "name": "desk.cpl",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Desk (LOLBAS-Project/LOLBAS/yml/OSLibraries (file names))"
+  },
+  {
+   "name": "dfshim.dll",
+   "aliases": [
+    "dfshim"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Dfshim (LOLBAS-Project/LOLBAS/yml/OSLibraries (file names))"
+  },
+  {
+   "name": "ieadvpack.dll",
+   "aliases": [
+    "ieadvpack"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Ieadvpack (LOLBAS-Project/LOLBAS/yml/OSLibraries (file names))"
+  },
+  {
+   "name": "ieframe.dll",
+   "aliases": [
+    "ieframe"
+   ],
+   "judge": "race",
+   "evidence": "Ieframe (LOLBAS-Project/LOLBAS/yml/OSLibraries (file names))"
+  },
+  {
+   "name": "mshtml.dll",
+   "aliases": [
+    "mshtml"
+   ],
+   "judge": "leak",
+   "evidence": "Mshtml (LOLBAS-Project/LOLBAS/yml/OSLibraries (file names))"
+  },
+  {
+   "name": "pcwutl.dll",
+   "aliases": [
+    "pcwutl"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Pcwutl (LOLBAS-Project/LOLBAS/yml/OSLibraries (file names))"
+  },
+  {
+   "name": "scrobj.dll",
+   "aliases": [
+    "scrobj"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Scrobj (LOLBAS-Project/LOLBAS/yml/OSLibraries (file names))"
+  },
+  {
+   "name": "setupapi.dll",
+   "aliases": [
+    "setupapi"
+   ],
+   "judge": "race",
+   "evidence": "Setupapi (LOLBAS-Project/LOLBAS/yml/OSLibraries (file names))"
+  },
+  {
+   "name": "shdocvw.dll",
+   "aliases": [
+    "shdocvw"
+   ],
+   "judge": "race",
+   "evidence": "Shdocvw (LOLBAS-Project/LOLBAS/yml/OSLibraries (file names))"
+  },
+  {
+   "name": "shell32.dll",
+   "aliases": [
+    "shell32"
+   ],
+   "judge": "leak",
+   "evidence": "Shell32 (LOLBAS-Project/LOLBAS/yml/OSLibraries (file names))"
+  },
+  {
+   "name": "shimgvw.dll",
+   "aliases": [
+    "shimgvw"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Shimgvw (LOLBAS-Project/LOLBAS/yml/OSLibraries (file names))"
+  },
+  {
+   "name": "syssetup.dll",
+   "aliases": [
+    "syssetup"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Syssetup (LOLBAS-Project/LOLBAS/yml/OSLibraries (file names))"
+  },
+  {
+   "name": "url.dll",
+   "aliases": [
+    "url.dll"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Url (LOLBAS-Project/LOLBAS/yml/OSLibraries (file names))"
+  },
+  {
+   "name": "zipfldr.dll",
+   "aliases": [
+    "zipfldr"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Zipfldr (LOLBAS-Project/LOLBAS/yml/OSLibraries (file names))"
+  },
+  {
+   "name": "comsvcs.dll",
+   "aliases": [
+    "comsvcs"
+   ],
+   "judge": "heisenbug",
+   "evidence": "comsvcs (LOLBAS-Project/LOLBAS/yml/OSLibraries (file names))"
+  },
+  {
+   "name": "acledit.dll",
+   "aliases": [
+    "acledit"
+   ],
+   "judge": "heisenbug",
+   "evidence": "acledit (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "aclui.dll",
+   "aliases": [
+    "aclui"
+   ],
+   "judge": "heisenbug",
+   "evidence": "aclui (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "activeds.dll",
+   "aliases": [
+    "activeds"
+   ],
+   "judge": "heisenbug",
+   "evidence": "activeds (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "activeds.tlb",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "activeds.tlb (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "actxprxy.dll",
+   "aliases": [
+    "actxprxy"
+   ],
+   "judge": "heisenbug",
+   "evidence": "actxprxy (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "advapi32.dll",
+   "aliases": [
+    "advapi32"
+   ],
+   "judge": "leak",
+   "evidence": "advapi32 (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "atl.dll",
+   "aliases": [
+    "atl.dll"
+   ],
+   "judge": "race",
+   "evidence": "atl (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "atl100.dll",
+   "aliases": [
+    "atl100"
+   ],
+   "judge": "heisenbug",
+   "evidence": "atl100 (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "atl80.dll",
+   "aliases": [
+    "atl80"
+   ],
+   "judge": "heisenbug",
+   "evidence": "atl80 (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "authz.dll",
+   "aliases": [
+    "authz"
+   ],
+   "judge": "heisenbug",
+   "evidence": "authz (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "avicap32.dll",
+   "aliases": [
+    "avicap32"
+   ],
+   "judge": "heisenbug",
+   "evidence": "avicap32 (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "avifil32.dll",
+   "aliases": [
+    "avifil32"
+   ],
+   "judge": "heisenbug",
+   "evidence": "avifil32 (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "avrt.dll",
+   "aliases": [
+    "avrt"
+   ],
+   "judge": "heisenbug",
+   "evidence": "avrt (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "batt.dll",
+   "aliases": [
+    "batt.dll"
+   ],
+   "judge": "heisenbug",
+   "evidence": "batt (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "bcp47langs.dll",
+   "aliases": [
+    "bcp47langs"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bcp47langs (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "bcrypt.dll",
+   "aliases": [
+    "bcrypt.dll"
+   ],
+   "judge": "race",
+   "evidence": "bcrypt (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "bcryptprimitives.dll",
+   "aliases": [
+    "bcryptprimitives"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bcryptprimitives (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "bluetoothapis.dll",
+   "aliases": [
+    "bluetoothapis"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bluetoothapis (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "browseui.dll",
+   "aliases": [
+    "browseui"
+   ],
+   "judge": "heisenbug",
+   "evidence": "browseui (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "bthci.dll",
+   "aliases": [
+    "bthci"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bthci (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "cabinet.dll",
+   "aliases": [
+    "cabinet.dll"
+   ],
+   "judge": "race",
+   "evidence": "cabinet (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "cards.dll",
+   "aliases": [
+    "cards.dll"
+   ],
+   "judge": "race",
+   "evidence": "cards (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "cfgmgr32.dll",
+   "aliases": [
+    "cfgmgr32"
+   ],
+   "judge": "heisenbug",
+   "evidence": "cfgmgr32 (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "clusapi.dll",
+   "aliases": [
+    "clusapi"
+   ],
+   "judge": "heisenbug",
+   "evidence": "clusapi (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "combase.dll",
+   "aliases": [
+    "combase"
+   ],
+   "judge": "race",
+   "evidence": "combase (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "comcat.dll",
+   "aliases": [
+    "comcat"
+   ],
+   "judge": "heisenbug",
+   "evidence": "comcat (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "comctl32.dll",
+   "aliases": [
+    "comctl32"
+   ],
+   "judge": "leak",
+   "evidence": "comctl32 (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "comdlg32.dll",
+   "aliases": [
+    "comdlg32"
+   ],
+   "judge": "leak",
+   "evidence": "comdlg32 (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "coml2.dll",
+   "aliases": [
+    "coml2"
+   ],
+   "judge": "heisenbug",
+   "evidence": "coml2 (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "compstui.dll",
+   "aliases": [
+    "compstui"
+   ],
+   "judge": "heisenbug",
+   "evidence": "compstui (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "credui.dll",
+   "aliases": [
+    "credui"
+   ],
+   "judge": "heisenbug",
+   "evidence": "credui (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "crtdll.dll",
+   "aliases": [
+    "crtdll"
+   ],
+   "judge": "race",
+   "evidence": "crtdll (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "crypt32.dll",
+   "aliases": [
+    "crypt32"
+   ],
+   "judge": "race",
+   "evidence": "crypt32 (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "cryptdlg.dll",
+   "aliases": [
+    "cryptdlg"
+   ],
+   "judge": "heisenbug",
+   "evidence": "cryptdlg (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "cryptdll.dll",
+   "aliases": [
+    "cryptdll"
+   ],
+   "judge": "heisenbug",
+   "evidence": "cryptdll (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "cryptnet.dll",
+   "aliases": [
+    "cryptnet"
+   ],
+   "judge": "heisenbug",
+   "evidence": "cryptnet (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "cryptui.dll",
+   "aliases": [
+    "cryptui"
+   ],
+   "judge": "heisenbug",
+   "evidence": "cryptui (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "dbgeng.dll",
+   "aliases": [
+    "dbgeng"
+   ],
+   "judge": "race",
+   "evidence": "dbgeng (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "dbghelp.dll",
+   "aliases": [
+    "dbghelp"
+   ],
+   "judge": "race",
+   "evidence": "dbghelp (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "dciman32.dll",
+   "aliases": [
+    "dciman32"
+   ],
+   "judge": "heisenbug",
+   "evidence": "dciman32 (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "dcomp.dll",
+   "aliases": [
+    "dcomp"
+   ],
+   "judge": "heisenbug",
+   "evidence": "dcomp (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "devmgr.dll",
+   "aliases": [
+    "devmgr"
+   ],
+   "judge": "heisenbug",
+   "evidence": "devmgr (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "dnsapi.dll",
+   "aliases": [
+    "dnsapi"
+   ],
+   "judge": "race",
+   "evidence": "dnsapi (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "dwmapi.dll",
+   "aliases": [
+    "dwmapi"
+   ],
+   "judge": "race",
+   "evidence": "dwmapi (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "esent.dll",
+   "aliases": [
+    "esent"
+   ],
+   "judge": "heisenbug",
+   "evidence": "esent (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "faultrep.dll",
+   "aliases": [
+    "faultrep"
+   ],
+   "judge": "heisenbug",
+   "evidence": "faultrep (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "feclient.dll",
+   "aliases": [
+    "feclient"
+   ],
+   "judge": "heisenbug",
+   "evidence": "feclient (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "fltlib.dll",
+   "aliases": [
+    "fltlib"
+   ],
+   "judge": "heisenbug",
+   "evidence": "fltlib (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "fmifs.dll",
+   "aliases": [
+    "fmifs"
+   ],
+   "judge": "heisenbug",
+   "evidence": "fmifs (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "fontsub.dll",
+   "aliases": [
+    "fontsub"
+   ],
+   "judge": "heisenbug",
+   "evidence": "fontsub (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "framedyn.dll",
+   "aliases": [
+    "framedyn"
+   ],
+   "judge": "heisenbug",
+   "evidence": "framedyn (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "fusion.dll",
+   "aliases": [
+    "fusion.dll"
+   ],
+   "judge": "heisenbug",
+   "evidence": "fusion (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "gdiplus.dll",
+   "aliases": [
+    "gdiplus"
+   ],
+   "judge": "leak",
+   "evidence": "gdiplus (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "getuname.dll",
+   "aliases": [
+    "getuname"
+   ],
+   "judge": "heisenbug",
+   "evidence": "getuname (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "hhctrl.ocx",
+   "aliases": [
+    "hhctrl"
+   ],
+   "judge": "heisenbug",
+   "evidence": "hhctrl.ocx (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "hid.dll",
+   "aliases": [
+    "hid.dll"
+   ],
+   "judge": "race",
+   "evidence": "hid (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "hlink.dll",
+   "aliases": [
+    "hlink"
+   ],
+   "judge": "heisenbug",
+   "evidence": "hlink (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "hnetcfg.dll",
+   "aliases": [
+    "hnetcfg"
+   ],
+   "judge": "heisenbug",
+   "evidence": "hnetcfg (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "httpapi.dll",
+   "aliases": [
+    "httpapi"
+   ],
+   "judge": "heisenbug",
+   "evidence": "httpapi (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "iccvid.dll",
+   "aliases": [
+    "iccvid"
+   ],
+   "judge": "heisenbug",
+   "evidence": "iccvid (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "icmp.dll",
+   "aliases": [
+    "icmp.dll"
+   ],
+   "judge": "heisenbug",
+   "evidence": "icmp (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "ieproxy.dll",
+   "aliases": [
+    "ieproxy"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ieproxy (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "iernonce.dll",
+   "aliases": [
+    "iernonce"
+   ],
+   "judge": "heisenbug",
+   "evidence": "iernonce (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "ifmon.dll",
+   "aliases": [
+    "ifmon"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ifmon (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "imaadp32.acm",
+   "aliases": [
+    "imaadp32"
+   ],
+   "judge": "heisenbug",
+   "evidence": "imaadp32.acm (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "imagehlp.dll",
+   "aliases": [
+    "imagehlp"
+   ],
+   "judge": "race",
+   "evidence": "imagehlp (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "inetcomm.dll",
+   "aliases": [
+    "inetcomm"
+   ],
+   "judge": "heisenbug",
+   "evidence": "inetcomm (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "inetmib1.dll",
+   "aliases": [
+    "inetmib1"
+   ],
+   "judge": "heisenbug",
+   "evidence": "inetmib1 (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "initpki.dll",
+   "aliases": [
+    "initpki"
+   ],
+   "judge": "heisenbug",
+   "evidence": "initpki (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "inseng.dll",
+   "aliases": [
+    "inseng"
+   ],
+   "judge": "heisenbug",
+   "evidence": "inseng (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "iologmsg.dll",
+   "aliases": [
+    "iologmsg"
+   ],
+   "judge": "heisenbug",
+   "evidence": "iologmsg (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "iphlpapi.dll",
+   "aliases": [
+    "iphlpapi"
+   ],
+   "judge": "race",
+   "evidence": "iphlpapi (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "iprtprio.dll",
+   "aliases": [
+    "iprtprio"
+   ],
+   "judge": "heisenbug",
+   "evidence": "iprtprio (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "itircl.dll",
+   "aliases": [
+    "itircl"
+   ],
+   "judge": "heisenbug",
+   "evidence": "itircl (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "itss.dll",
+   "aliases": [
+    "itss"
+   ],
+   "judge": "heisenbug",
+   "evidence": "itss (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "jscript.dll",
+   "aliases": [
+    "jscript.dll"
+   ],
+   "judge": "race",
+   "evidence": "jscript (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "jsproxy.dll",
+   "aliases": [
+    "jsproxy"
+   ],
+   "judge": "heisenbug",
+   "evidence": "jsproxy (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "kernel32.dll",
+   "aliases": [
+    "kernel32"
+   ],
+   "judge": "npe",
+   "evidence": "kernel32 (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "kernelbase.dll",
+   "aliases": [
+    "kernelbase"
+   ],
+   "judge": "race",
+   "evidence": "kernelbase (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "l3codeca.acm",
+   "aliases": [
+    "l3codeca"
+   ],
+   "judge": "heisenbug",
+   "evidence": "l3codeca.acm (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "loadperf.dll",
+   "aliases": [
+    "loadperf"
+   ],
+   "judge": "heisenbug",
+   "evidence": "loadperf (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "lpk.dll",
+   "aliases": [
+    "lpk"
+   ],
+   "judge": "heisenbug",
+   "evidence": "lpk (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "lsasrv.dll",
+   "aliases": [
+    "lsasrv"
+   ],
+   "judge": "heisenbug",
+   "evidence": "lsasrv (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "lz32.dll",
+   "aliases": [
+    "lz32"
+   ],
+   "judge": "heisenbug",
+   "evidence": "lz32 (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "mapi32.dll",
+   "aliases": [
+    "mapi32"
+   ],
+   "judge": "race",
+   "evidence": "mapi32 (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "mciavi32.dll",
+   "aliases": [
+    "mciavi32"
+   ],
+   "judge": "heisenbug",
+   "evidence": "mciavi32 (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "mcicda.dll",
+   "aliases": [
+    "mcicda"
+   ],
+   "judge": "heisenbug",
+   "evidence": "mcicda (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "mciqtz32.dll",
+   "aliases": [
+    "mciqtz32"
+   ],
+   "judge": "heisenbug",
+   "evidence": "mciqtz32 (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "mciseq.dll",
+   "aliases": [
+    "mciseq"
+   ],
+   "judge": "heisenbug",
+   "evidence": "mciseq (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "mciwave.dll",
+   "aliases": [
+    "mciwave"
+   ],
+   "judge": "heisenbug",
+   "evidence": "mciwave (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "mgmtapi.dll",
+   "aliases": [
+    "mgmtapi"
+   ],
+   "judge": "heisenbug",
+   "evidence": "mgmtapi (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "mlang.dll",
+   "aliases": [
+    "mlang"
+   ],
+   "judge": "heisenbug",
+   "evidence": "mlang (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "mmdevapi.dll",
+   "aliases": [
+    "mmdevapi"
+   ],
+   "judge": "heisenbug",
+   "evidence": "mmdevapi (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "mmdrv.dll",
+   "aliases": [
+    "mmdrv"
+   ],
+   "judge": "heisenbug",
+   "evidence": "mmdrv (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "modemui.dll",
+   "aliases": [
+    "modemui"
+   ],
+   "judge": "heisenbug",
+   "evidence": "modemui (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "mpr.dll",
+   "aliases": [
+    "mpr"
+   ],
+   "judge": "heisenbug",
+   "evidence": "mpr (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "mprapi.dll",
+   "aliases": [
+    "mprapi"
+   ],
+   "judge": "heisenbug",
+   "evidence": "mprapi (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "msacm32.dll",
+   "aliases": [
+    "msacm32"
+   ],
+   "judge": "heisenbug",
+   "evidence": "msacm32 (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "msacm32.drv",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "msacm32.drv (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "msadp32.acm",
+   "aliases": [
+    "msadp32"
+   ],
+   "judge": "heisenbug",
+   "evidence": "msadp32.acm (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "msafd.dll",
+   "aliases": [
+    "msafd"
+   ],
+   "judge": "heisenbug",
+   "evidence": "msafd (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "mscat32.dll",
+   "aliases": [
+    "mscat32"
+   ],
+   "judge": "heisenbug",
+   "evidence": "mscat32 (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "mscms.dll",
+   "aliases": [
+    "mscms"
+   ],
+   "judge": "heisenbug",
+   "evidence": "mscms (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "mscoree.dll",
+   "aliases": [
+    "mscoree"
+   ],
+   "judge": "race",
+   "evidence": "mscoree (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "msftedit.dll",
+   "aliases": [
+    "msftedit"
+   ],
+   "judge": "heisenbug",
+   "evidence": "msftedit (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "msg711.acm",
+   "aliases": [
+    "msg711"
+   ],
+   "judge": "heisenbug",
+   "evidence": "msg711.acm (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "msgina.dll",
+   "aliases": [
+    "msgina",
+    "gina.dll"
+   ],
+   "judge": "race",
+   "evidence": "msgina (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "msgsm32.acm",
+   "aliases": [
+    "msgsm32"
+   ],
+   "judge": "heisenbug",
+   "evidence": "msgsm32.acm (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "mshtml.tlb",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "mshtml.tlb (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "msi.dll",
+   "aliases": [
+    "msi.dll"
+   ],
+   "judge": "race",
+   "evidence": "msi (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "msimg32.dll",
+   "aliases": [
+    "msimg32"
+   ],
+   "judge": "heisenbug",
+   "evidence": "msimg32 (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "msimtf.dll",
+   "aliases": [
+    "msimtf"
+   ],
+   "judge": "heisenbug",
+   "evidence": "msimtf (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "msisip.dll",
+   "aliases": [
+    "msisip"
+   ],
+   "judge": "heisenbug",
+   "evidence": "msisip (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "msisys.ocx",
+   "aliases": [
+    "msisys"
+   ],
+   "judge": "heisenbug",
+   "evidence": "msisys.ocx (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "msnet32.dll",
+   "aliases": [
+    "msnet32"
+   ],
+   "judge": "heisenbug",
+   "evidence": "msnet32 (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "mspatcha.dll",
+   "aliases": [
+    "mspatcha"
+   ],
+   "judge": "heisenbug",
+   "evidence": "mspatcha (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "msports.dll",
+   "aliases": [
+    "msports"
+   ],
+   "judge": "heisenbug",
+   "evidence": "msports (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "msrle32.dll",
+   "aliases": [
+    "msrle32"
+   ],
+   "judge": "heisenbug",
+   "evidence": "msrle32 (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "mssign32.dll",
+   "aliases": [
+    "mssign32"
+   ],
+   "judge": "heisenbug",
+   "evidence": "mssign32 (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "mssip32.dll",
+   "aliases": [
+    "mssip32"
+   ],
+   "judge": "heisenbug",
+   "evidence": "mssip32 (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "mstask.dll",
+   "aliases": [
+    "mstask"
+   ],
+   "judge": "heisenbug",
+   "evidence": "mstask (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "msv1_0.dll",
+   "aliases": [
+    "msv1_0"
+   ],
+   "judge": "heisenbug",
+   "evidence": "msv1_0 (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "msvcrt.dll",
+   "aliases": [
+    "msvcrt"
+   ],
+   "judge": "leak",
+   "evidence": "msvcrt (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "msvcrt20.dll",
+   "aliases": [
+    "msvcrt20"
+   ],
+   "judge": "heisenbug",
+   "evidence": "msvcrt20 (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "msvcrt40.dll",
+   "aliases": [
+    "msvcrt40"
+   ],
+   "judge": "heisenbug",
+   "evidence": "msvcrt40 (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "msvfw32.dll",
+   "aliases": [
+    "msvfw32"
+   ],
+   "judge": "heisenbug",
+   "evidence": "msvfw32 (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "msvidc32.dll",
+   "aliases": [
+    "msvidc32"
+   ],
+   "judge": "heisenbug",
+   "evidence": "msvidc32 (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "mswsock.dll",
+   "aliases": [
+    "mswsock"
+   ],
+   "judge": "heisenbug",
+   "evidence": "mswsock (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "msxml.dll",
+   "aliases": [
+    "msxml.dll"
+   ],
+   "judge": "race",
+   "evidence": "msxml (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "msxml2.dll",
+   "aliases": [
+    "msxml2.dll"
+   ],
+   "judge": "heisenbug",
+   "evidence": "msxml2 (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "msxml3.dll",
+   "aliases": [
+    "msxml3"
+   ],
+   "judge": "race",
+   "evidence": "msxml3 (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "msxml3r.dll",
+   "aliases": [
+    "msxml3r"
+   ],
+   "judge": "heisenbug",
+   "evidence": "msxml3r (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "msxml4.dll",
+   "aliases": [
+    "msxml4"
+   ],
+   "judge": "heisenbug",
+   "evidence": "msxml4 (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "msxml6.dll",
+   "aliases": [
+    "msxml6"
+   ],
+   "judge": "heisenbug",
+   "evidence": "msxml6 (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "mycomput.dll",
+   "aliases": [
+    "mycomput"
+   ],
+   "judge": "heisenbug",
+   "evidence": "mycomput (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "ncrypt.dll",
+   "aliases": [
+    "ncrypt"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ncrypt (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "nddeapi.dll",
+   "aliases": [
+    "nddeapi"
+   ],
+   "judge": "heisenbug",
+   "evidence": "nddeapi (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "netapi32.dll",
+   "aliases": [
+    "netapi32"
+   ],
+   "judge": "race",
+   "evidence": "netapi32 (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "netcfgx.dll",
+   "aliases": [
+    "netcfgx"
+   ],
+   "judge": "heisenbug",
+   "evidence": "netcfgx (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "netevent.dll",
+   "aliases": [
+    "netevent"
+   ],
+   "judge": "heisenbug",
+   "evidence": "netevent (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "netid.dll",
+   "aliases": [
+    "netid"
+   ],
+   "judge": "heisenbug",
+   "evidence": "netid (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "netmsg.dll",
+   "aliases": [
+    "netmsg"
+   ],
+   "judge": "heisenbug",
+   "evidence": "netmsg (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "netutils.dll",
+   "aliases": [
+    "netutils"
+   ],
+   "judge": "heisenbug",
+   "evidence": "netutils (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "newdev.dll",
+   "aliases": [
+    "newdev"
+   ],
+   "judge": "heisenbug",
+   "evidence": "newdev (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "npptools.dll",
+   "aliases": [
+    "npptools"
+   ],
+   "judge": "heisenbug",
+   "evidence": "npptools (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "ntdsapi.dll",
+   "aliases": [
+    "ntdsapi"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ntdsapi (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "ntlanman.dll",
+   "aliases": [
+    "ntlanman"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ntlanman (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "ntmarta.dll",
+   "aliases": [
+    "ntmarta"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ntmarta (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "objsel.dll",
+   "aliases": [
+    "objsel"
+   ],
+   "judge": "heisenbug",
+   "evidence": "objsel (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "odbc32.dll",
+   "aliases": [
+    "odbc32"
+   ],
+   "judge": "race",
+   "evidence": "odbc32 (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "odbccp32.dll",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "odbccp32 (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "ole32.dll",
+   "aliases": [
+    "ole32"
+   ],
+   "judge": "leak",
+   "evidence": "ole32 (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "oleacc.dll",
+   "aliases": [
+    "oleacc"
+   ],
+   "judge": "heisenbug",
+   "evidence": "oleacc (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "oleaut32.dll",
+   "aliases": [
+    "oleaut32"
+   ],
+   "judge": "race",
+   "evidence": "oleaut32 (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "olecli32.dll",
+   "aliases": [
+    "olecli32"
+   ],
+   "judge": "heisenbug",
+   "evidence": "olecli32 (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "oledlg.dll",
+   "aliases": [
+    "oledlg"
+   ],
+   "judge": "heisenbug",
+   "evidence": "oledlg (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "olepro32.dll",
+   "aliases": [
+    "olepro32"
+   ],
+   "judge": "heisenbug",
+   "evidence": "olepro32 (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "olesvr32.dll",
+   "aliases": [
+    "olesvr32"
+   ],
+   "judge": "heisenbug",
+   "evidence": "olesvr32 (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "olethk32.dll",
+   "aliases": [
+    "olethk32"
+   ],
+   "judge": "heisenbug",
+   "evidence": "olethk32 (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "pdh.dll",
+   "aliases": [
+    "pdh"
+   ],
+   "judge": "heisenbug",
+   "evidence": "pdh (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "pidgen.dll",
+   "aliases": [
+    "pidgen"
+   ],
+   "judge": "heisenbug",
+   "evidence": "pidgen (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "powrprof.dll",
+   "aliases": [
+    "powrprof"
+   ],
+   "judge": "heisenbug",
+   "evidence": "powrprof (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "profmap.dll",
+   "aliases": [
+    "profmap"
+   ],
+   "judge": "heisenbug",
+   "evidence": "profmap (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "propsys.dll",
+   "aliases": [
+    "propsys"
+   ],
+   "judge": "heisenbug",
+   "evidence": "propsys (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "psapi.dll",
+   "aliases": [
+    "psapi"
+   ],
+   "judge": "race",
+   "evidence": "psapi (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "pstorec.dll",
+   "aliases": [
+    "pstorec"
+   ],
+   "judge": "heisenbug",
+   "evidence": "pstorec (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "qmgr.dll",
+   "aliases": [
+    "qmgr"
+   ],
+   "judge": "heisenbug",
+   "evidence": "qmgr (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "qmgrprxy.dll",
+   "aliases": [
+    "qmgrprxy"
+   ],
+   "judge": "heisenbug",
+   "evidence": "qmgrprxy (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "query.dll",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "query (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "rasadhlp.dll",
+   "aliases": [
+    "rasadhlp"
+   ],
+   "judge": "heisenbug",
+   "evidence": "rasadhlp (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "rasapi32.dll",
+   "aliases": [
+    "rasapi32"
+   ],
+   "judge": "heisenbug",
+   "evidence": "rasapi32 (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "rasdlg.dll",
+   "aliases": [
+    "rasdlg"
+   ],
+   "judge": "heisenbug",
+   "evidence": "rasdlg (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "rasman.dll",
+   "aliases": [
+    "rasman"
+   ],
+   "judge": "heisenbug",
+   "evidence": "rasman (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "regapi.dll",
+   "aliases": [
+    "regapi"
+   ],
+   "judge": "heisenbug",
+   "evidence": "regapi (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "resutils.dll",
+   "aliases": [
+    "resutils"
+   ],
+   "judge": "heisenbug",
+   "evidence": "resutils (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "riched20.dll",
+   "aliases": [
+    "riched20"
+   ],
+   "judge": "race",
+   "evidence": "riched20 (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "riched32.dll",
+   "aliases": [
+    "riched32"
+   ],
+   "judge": "heisenbug",
+   "evidence": "riched32 (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "rpcrt4.dll",
+   "aliases": [
+    "rpcrt4"
+   ],
+   "judge": "race",
+   "evidence": "rpcrt4 (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "rsabase.dll",
+   "aliases": [
+    "rsabase"
+   ],
+   "judge": "heisenbug",
+   "evidence": "rsabase (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "rsaenh.dll",
+   "aliases": [
+    "rsaenh"
+   ],
+   "judge": "heisenbug",
+   "evidence": "rsaenh (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "rtworkq.dll",
+   "aliases": [
+    "rtworkq"
+   ],
+   "judge": "heisenbug",
+   "evidence": "rtworkq (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "samlib.dll",
+   "aliases": [
+    "samlib"
+   ],
+   "judge": "heisenbug",
+   "evidence": "samlib (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "samsrv.dll",
+   "aliases": [
+    "samsrv"
+   ],
+   "judge": "heisenbug",
+   "evidence": "samsrv (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "sccbase.dll",
+   "aliases": [
+    "sccbase"
+   ],
+   "judge": "heisenbug",
+   "evidence": "sccbase (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "schannel.dll",
+   "aliases": [
+    "schannel"
+   ],
+   "judge": "race",
+   "evidence": "schannel (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "scrrun.dll",
+   "aliases": [
+    "scrrun"
+   ],
+   "judge": "race",
+   "evidence": "scrrun (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "secur32.dll",
+   "aliases": [
+    "secur32"
+   ],
+   "judge": "heisenbug",
+   "evidence": "secur32 (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "security.dll",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "security (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "sensapi.dll",
+   "aliases": [
+    "sensapi"
+   ],
+   "judge": "heisenbug",
+   "evidence": "sensapi (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "serialui.dll",
+   "aliases": [
+    "serialui"
+   ],
+   "judge": "heisenbug",
+   "evidence": "serialui (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "sfc.dll",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "sfc (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "sfc_os.dll",
+   "aliases": [
+    "sfc_os"
+   ],
+   "judge": "heisenbug",
+   "evidence": "sfc_os (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "sfcfiles.dll",
+   "aliases": [
+    "sfcfiles"
+   ],
+   "judge": "heisenbug",
+   "evidence": "sfcfiles (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "shcore.dll",
+   "aliases": [
+    "shcore"
+   ],
+   "judge": "heisenbug",
+   "evidence": "shcore (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "shdoclc.dll",
+   "aliases": [
+    "shdoclc"
+   ],
+   "judge": "heisenbug",
+   "evidence": "shdoclc (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "shfolder.dll",
+   "aliases": [
+    "shfolder"
+   ],
+   "judge": "heisenbug",
+   "evidence": "shfolder (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "shlwapi.dll",
+   "aliases": [
+    "shlwapi"
+   ],
+   "judge": "race",
+   "evidence": "shlwapi (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "slbcsp.dll",
+   "aliases": [
+    "slbcsp"
+   ],
+   "judge": "heisenbug",
+   "evidence": "slbcsp (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "sndblst.dll",
+   "aliases": [
+    "sndblst"
+   ],
+   "judge": "heisenbug",
+   "evidence": "sndblst (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "snmpapi.dll",
+   "aliases": [
+    "snmpapi"
+   ],
+   "judge": "heisenbug",
+   "evidence": "snmpapi (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "softpub.dll",
+   "aliases": [
+    "softpub"
+   ],
+   "judge": "heisenbug",
+   "evidence": "softpub (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "srclient.dll",
+   "aliases": [
+    "srclient"
+   ],
+   "judge": "heisenbug",
+   "evidence": "srclient (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "sspicli.dll",
+   "aliases": [
+    "sspicli"
+   ],
+   "judge": "heisenbug",
+   "evidence": "sspicli (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "stdole2.tlb",
+   "aliases": [
+    "stdole2"
+   ],
+   "judge": "heisenbug",
+   "evidence": "stdole2.tlb (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "stdole32.tlb",
+   "aliases": [
+    "stdole32"
+   ],
+   "judge": "heisenbug",
+   "evidence": "stdole32.tlb (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "sti.dll",
+   "aliases": [
+    "sti.dll"
+   ],
+   "judge": "heisenbug",
+   "evidence": "sti (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "storprop.dll",
+   "aliases": [
+    "storprop"
+   ],
+   "judge": "heisenbug",
+   "evidence": "storprop (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "streamci.dll",
+   "aliases": [
+    "streamci"
+   ],
+   "judge": "heisenbug",
+   "evidence": "streamci (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "sxs.dll",
+   "aliases": [
+    "sxs.dll"
+   ],
+   "judge": "heisenbug",
+   "evidence": "sxs (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "t2embed.dll",
+   "aliases": [
+    "t2embed"
+   ],
+   "judge": "heisenbug",
+   "evidence": "t2embed (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "tapi32.dll",
+   "aliases": [
+    "tapi32"
+   ],
+   "judge": "heisenbug",
+   "evidence": "tapi32 (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "tapiui.dll",
+   "aliases": [
+    "tapiui"
+   ],
+   "judge": "heisenbug",
+   "evidence": "tapiui (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "tbs.dll",
+   "aliases": [
+    "tbs"
+   ],
+   "judge": "heisenbug",
+   "evidence": "tbs (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "themeui.dll",
+   "aliases": [
+    "themeui"
+   ],
+   "judge": "heisenbug",
+   "evidence": "themeui (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "traffic.dll",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "traffic (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "twain_32.dll",
+   "aliases": [
+    "twain_32"
+   ],
+   "judge": "race",
+   "evidence": "twain_32 (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "ucrtbase.dll",
+   "aliases": [
+    "ucrtbase"
+   ],
+   "judge": "race",
+   "evidence": "ucrtbase (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "ufat.dll",
+   "aliases": [
+    "ufat"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ufat (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "uiautomationcore.dll",
+   "aliases": [
+    "uiautomationcore"
+   ],
+   "judge": "heisenbug",
+   "evidence": "uiautomationcore (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "untfs.dll",
+   "aliases": [
+    "untfs"
+   ],
+   "judge": "heisenbug",
+   "evidence": "untfs (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "updspapi.dll",
+   "aliases": [
+    "updspapi"
+   ],
+   "judge": "heisenbug",
+   "evidence": "updspapi (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "urlmon.dll",
+   "aliases": [
+    "urlmon"
+   ],
+   "judge": "race",
+   "evidence": "urlmon (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "userenv.dll",
+   "aliases": [
+    "userenv"
+   ],
+   "judge": "race",
+   "evidence": "userenv (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "usp10.dll",
+   "aliases": [
+    "usp10"
+   ],
+   "judge": "heisenbug",
+   "evidence": "usp10 (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "uxtheme.dll",
+   "aliases": [
+    "uxtheme"
+   ],
+   "judge": "race",
+   "evidence": "uxtheme (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "vbscript.dll",
+   "aliases": [
+    "vbscript.dll"
+   ],
+   "judge": "race",
+   "evidence": "vbscript (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "verifier.dll",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "verifier (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "version.dll",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "version (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "vssapi.dll",
+   "aliases": [
+    "vssapi"
+   ],
+   "judge": "heisenbug",
+   "evidence": "vssapi (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "wbemdisp.dll",
+   "aliases": [
+    "wbemdisp"
+   ],
+   "judge": "heisenbug",
+   "evidence": "wbemdisp (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "wbemprox.dll",
+   "aliases": [
+    "wbemprox"
+   ],
+   "judge": "heisenbug",
+   "evidence": "wbemprox (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "wdmaud.drv",
+   "aliases": [
+    "wdmaud"
+   ],
+   "judge": "heisenbug",
+   "evidence": "wdmaud.drv (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "wevtapi.dll",
+   "aliases": [
+    "wevtapi"
+   ],
+   "judge": "heisenbug",
+   "evidence": "wevtapi (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "windowscodecs.dll",
+   "aliases": [
+    "windowscodecs"
+   ],
+   "judge": "heisenbug",
+   "evidence": "windowscodecs (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "windowscodecsext.dll",
+   "aliases": [
+    "windowscodecsext"
+   ],
+   "judge": "heisenbug",
+   "evidence": "windowscodecsext (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "winfax.dll",
+   "aliases": [
+    "winfax"
+   ],
+   "judge": "heisenbug",
+   "evidence": "winfax (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "wing32.dll",
+   "aliases": [
+    "wing32"
+   ],
+   "judge": "heisenbug",
+   "evidence": "wing32 (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "winhttp.dll",
+   "aliases": [
+    "winhttp"
+   ],
+   "judge": "race",
+   "evidence": "netsh-winhttp (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "wininet.dll",
+   "aliases": [
+    "wininet"
+   ],
+   "judge": "leak",
+   "evidence": "wininet (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "winmm.dll",
+   "aliases": [
+    "winmm"
+   ],
+   "judge": "race",
+   "evidence": "winmm (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "winscard.dll",
+   "aliases": [
+    "winscard"
+   ],
+   "judge": "heisenbug",
+   "evidence": "winscard (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "winsta.dll",
+   "aliases": [
+    "winsta"
+   ],
+   "judge": "heisenbug",
+   "evidence": "winsta (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "wintrust.dll",
+   "aliases": [
+    "wintrust"
+   ],
+   "judge": "heisenbug",
+   "evidence": "wintrust (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "winusb.dll",
+   "aliases": [
+    "winusb"
+   ],
+   "judge": "heisenbug",
+   "evidence": "winusb (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "wlanapi.dll",
+   "aliases": [
+    "wlanapi"
+   ],
+   "judge": "heisenbug",
+   "evidence": "wlanapi (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "wldap32.dll",
+   "aliases": [
+    "wldap32"
+   ],
+   "judge": "heisenbug",
+   "evidence": "wldap32 (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "wlnotify.dll",
+   "aliases": [
+    "wlnotify"
+   ],
+   "judge": "heisenbug",
+   "evidence": "wlnotify (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "wmi.dll",
+   "aliases": [
+    "wmi.dll"
+   ],
+   "judge": "heisenbug",
+   "evidence": "wmi (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "wmiutils.dll",
+   "aliases": [
+    "wmiutils"
+   ],
+   "judge": "heisenbug",
+   "evidence": "wmiutils (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "wmvcore.dll",
+   "aliases": [
+    "wmvcore"
+   ],
+   "judge": "heisenbug",
+   "evidence": "wmvcore (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "ws2_32.dll",
+   "aliases": [
+    "ws2_32"
+   ],
+   "judge": "leak",
+   "evidence": "ws2_32 (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "ws2help.dll",
+   "aliases": [
+    "ws2help"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ws2help (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "wshirda.dll",
+   "aliases": [
+    "wshirda"
+   ],
+   "judge": "heisenbug",
+   "evidence": "wshirda (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "wshom.ocx",
+   "aliases": [
+    "wshom"
+   ],
+   "judge": "heisenbug",
+   "evidence": "wshom.ocx (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "wshtcpip.dll",
+   "aliases": [
+    "wshtcpip"
+   ],
+   "judge": "heisenbug",
+   "evidence": "wshtcpip (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "wsock32.dll",
+   "aliases": [
+    "wsock32"
+   ],
+   "judge": "race",
+   "evidence": "wsock32 (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "wtsapi32.dll",
+   "aliases": [
+    "wtsapi32"
+   ],
+   "judge": "heisenbug",
+   "evidence": "wtsapi32 (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "wuapi.dll",
+   "aliases": [
+    "wuapi"
+   ],
+   "judge": "heisenbug",
+   "evidence": "wuapi (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "xinput1_1.dll",
+   "aliases": [
+    "xinput1_1"
+   ],
+   "judge": "heisenbug",
+   "evidence": "xinput1_1 (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "xinput1_2.dll",
+   "aliases": [
+    "xinput1_2"
+   ],
+   "judge": "heisenbug",
+   "evidence": "xinput1_2 (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "xinput1_3.dll",
+   "aliases": [
+    "xinput1_3"
+   ],
+   "judge": "race",
+   "evidence": "xinput1_3 (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "xinput9_1_0.dll",
+   "aliases": [
+    "xinput9_1_0"
+   ],
+   "judge": "heisenbug",
+   "evidence": "xinput9_1_0 (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "xmllite.dll",
+   "aliases": [
+    "xmllite"
+   ],
+   "judge": "heisenbug",
+   "evidence": "xmllite (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "xolehlp.dll",
+   "aliases": [
+    "xolehlp"
+   ],
+   "judge": "heisenbug",
+   "evidence": "xolehlp (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "access.cpl",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "access (reactos/reactos/dll/cpl (dir names))"
+  },
+  {
+   "name": "appwiz.cpl",
+   "aliases": [
+    "appwiz"
+   ],
+   "judge": "leak",
+   "evidence": "appwiz (reactos/reactos/dll/cpl (dir names))"
+  },
+  {
+   "name": "bthprops.cpl",
+   "aliases": [
+    "bthprops"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bthprops (reactos/reactos/dll/cpl (dir names))"
+  },
+  {
+   "name": "console.cpl",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "console (reactos/reactos/dll/cpl (dir names))"
+  },
+  {
+   "name": "hdwwiz.cpl",
+   "aliases": [
+    "hdwwiz"
+   ],
+   "judge": "heisenbug",
+   "evidence": "hdwwiz (reactos/reactos/dll/cpl (dir names))"
+  },
+  {
+   "name": "hotplug.dll",
+   "aliases": [
+    "hotplug.dll"
+   ],
+   "judge": "heisenbug",
+   "evidence": "hotplug (reactos/reactos/dll/cpl (dir names))"
+  },
+  {
+   "name": "inetcpl.cpl",
+   "aliases": [
+    "inetcpl"
+   ],
+   "judge": "race",
+   "evidence": "inetcpl (reactos/reactos/dll/cpl (dir names))"
+  },
+  {
+   "name": "input.dll",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "input (reactos/reactos/dll/cpl (dir names))"
+  },
+  {
+   "name": "intl.cpl",
+   "aliases": [
+    "intl.cpl"
+   ],
+   "judge": "race",
+   "evidence": "intl (reactos/reactos/dll/cpl (dir names))"
+  },
+  {
+   "name": "joy.cpl",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "joy (reactos/reactos/dll/cpl (dir names))"
+  },
+  {
+   "name": "liccpa.cpl",
+   "aliases": [
+    "liccpa"
+   ],
+   "judge": "heisenbug",
+   "evidence": "liccpa (reactos/reactos/dll/cpl (dir names))"
+  },
+  {
+   "name": "main.cpl",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "main (reactos/reactos/dll/cpl (dir names))"
+  },
+  {
+   "name": "mmsys.cpl",
+   "aliases": [
+    "mmsys"
+   ],
+   "judge": "race",
+   "evidence": "mmsys (reactos/reactos/dll/cpl (dir names))"
+  },
+  {
+   "name": "ncpa.cpl",
+   "aliases": [
+    "ncpa"
+   ],
+   "judge": "leak",
+   "evidence": "ncpa (reactos/reactos/dll/cpl (dir names))"
+  },
+  {
+   "name": "odbccp32.cpl",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "odbccp32 (reactos/reactos/dll/win32 (dir names))"
+  },
+  {
+   "name": "powercfg.cpl",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "powercfg (reactos/reactos/dll/cpl (dir names))"
+  },
+  {
+   "name": "sysdm.cpl",
+   "aliases": [
+    "sysdm"
+   ],
+   "judge": "race",
+   "evidence": "sysdm (reactos/reactos/dll/cpl (dir names))"
+  },
+  {
+   "name": "telephon.cpl",
+   "aliases": [
+    "telephon"
+   ],
+   "judge": "heisenbug",
+   "evidence": "telephon (reactos/reactos/dll/cpl (dir names))"
+  },
+  {
+   "name": "timedate.cpl",
+   "aliases": [
+    "timedate"
+   ],
+   "judge": "race",
+   "evidence": "timedate (reactos/reactos/dll/cpl (dir names))"
+  },
+  {
+   "name": "bootok.exe",
+   "aliases": [
+    "bootok"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bootok (reactos/reactos/base/system (dir names))"
+  },
+  {
+   "name": "conime.exe",
+   "aliases": [
+    "conime"
+   ],
+   "judge": "heisenbug",
+   "evidence": "conime (reactos/reactos/base/system (dir names))"
+  },
+  {
+   "name": "dllhost.exe",
+   "aliases": [
+    "dllhost"
+   ],
+   "judge": "leak",
+   "evidence": "dllhost (reactos/reactos/base/system (dir names))"
+  },
+  {
+   "name": "LogonUI.exe",
+   "aliases": [
+    "logonui"
+   ],
+   "judge": "race",
+   "evidence": "logonui (reactos/reactos/base/system (dir names))"
+  },
+  {
+   "name": "lsass.exe",
+   "aliases": [
+    "lsass"
+   ],
+   "judge": "leak",
+   "evidence": "lsass (reactos/reactos/base/system (dir names))"
+  },
+  {
+   "name": "services.exe",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "services (reactos/reactos/base/system (dir names))"
+  },
+  {
+   "name": "smss.exe",
+   "aliases": [
+    "smss"
+   ],
+   "judge": "race",
+   "evidence": "smss (reactos/reactos/base/system (dir names))"
+  },
+  {
+   "name": "userinit.exe",
+   "aliases": [
+    "userinit"
+   ],
+   "judge": "race",
+   "evidence": "userinit (reactos/reactos/base/system (dir names))"
+  },
+  {
+   "name": "winlogon.exe",
+   "aliases": [
+    "winlogon"
+   ],
+   "judge": "leak",
+   "evidence": "winlogon (reactos/reactos/base/system (dir names))"
+  },
+  {
+   "name": "audiosrv.dll",
+   "aliases": [
+    "audiosrv"
+   ],
+   "judge": "heisenbug",
+   "evidence": "audiosrv (reactos/reactos/base/services (dir names))"
+  },
+  {
+   "name": "browser.dll",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "browser (reactos/reactos/base/services (dir names))"
+  },
+  {
+   "name": "dhcpcsvc.dll",
+   "aliases": [
+    "dhcpcsvc"
+   ],
+   "judge": "heisenbug",
+   "evidence": "dhcpcsvc (reactos/reactos/base/services (dir names))"
+  },
+  {
+   "name": "dnsrslvr.dll",
+   "aliases": [
+    "dnsrslvr"
+   ],
+   "judge": "heisenbug",
+   "evidence": "dnsrslvr (reactos/reactos/base/services (dir names))"
+  },
+  {
+   "name": "eventlog.dll",
+   "aliases": [
+    "eventlog.dll"
+   ],
+   "judge": "heisenbug",
+   "evidence": "eventlog (reactos/reactos/base/services (dir names))"
+  },
+  {
+   "name": "netlogon.dll",
+   "aliases": [
+    "netlogon.dll"
+   ],
+   "judge": "heisenbug",
+   "evidence": "netlogon (reactos/reactos/base/services (dir names))"
+  },
+  {
+   "name": "rpcss.dll",
+   "aliases": [
+    "rpcss"
+   ],
+   "judge": "heisenbug",
+   "evidence": "rpcss (reactos/reactos/base/services (dir names))"
+  },
+  {
+   "name": "schedsvc.dll",
+   "aliases": [
+    "schedsvc"
+   ],
+   "judge": "heisenbug",
+   "evidence": "schedsvc (reactos/reactos/base/services (dir names))"
+  },
+  {
+   "name": "seclogon.dll",
+   "aliases": [
+    "seclogon"
+   ],
+   "judge": "heisenbug",
+   "evidence": "seclogon (reactos/reactos/base/services (dir names))"
+  },
+  {
+   "name": "shsvcs.dll",
+   "aliases": [
+    "shsvcs"
+   ],
+   "judge": "heisenbug",
+   "evidence": "shsvcs (reactos/reactos/base/services (dir names))"
+  },
+  {
+   "name": "srvsvc.dll",
+   "aliases": [
+    "srvsvc"
+   ],
+   "judge": "heisenbug",
+   "evidence": "srvsvc (reactos/reactos/base/services (dir names))"
+  },
+  {
+   "name": "svchost.exe",
+   "aliases": [
+    "svchost"
+   ],
+   "judge": "npe",
+   "evidence": "svchost (reactos/reactos/base/services (dir names))"
+  },
+  {
+   "name": "tcpsvcs.exe",
+   "aliases": [
+    "tcpsvcs"
+   ],
+   "judge": "heisenbug",
+   "evidence": "tcpsvcs (reactos/reactos/base/services (dir names))"
+  },
+  {
+   "name": "tftpd.exe",
+   "aliases": [
+    "tftpd"
+   ],
+   "judge": "heisenbug",
+   "evidence": "tftpd (reactos/reactos/base/services (dir names))"
+  },
+  {
+   "name": "umpnpmgr.dll",
+   "aliases": [
+    "umpnpmgr"
+   ],
+   "judge": "heisenbug",
+   "evidence": "umpnpmgr (reactos/reactos/base/services (dir names))"
+  },
+  {
+   "name": "w32time.dll",
+   "aliases": [
+    "w32time"
+   ],
+   "judge": "heisenbug",
+   "evidence": "w32time (reactos/reactos/base/services (dir names))"
+  },
+  {
+   "name": "wkssvc.dll",
+   "aliases": [
+    "wkssvc"
+   ],
+   "judge": "heisenbug",
+   "evidence": "wkssvc (reactos/reactos/base/services (dir names))"
+  },
+  {
+   "name": "wlansvc.dll",
+   "aliases": [
+    "wlansvc"
+   ],
+   "judge": "heisenbug",
+   "evidence": "wlansvc (reactos/reactos/base/services (dir names))"
+  },
+  {
+   "name": "wmisvc.dll",
+   "aliases": [
+    "wmisvc"
+   ],
+   "judge": "heisenbug",
+   "evidence": "wmisvc (reactos/reactos/base/services (dir names))"
+  },
+  {
+   "name": "wuauserv.dll",
+   "aliases": [
+    "wuauserv"
+   ],
+   "judge": "heisenbug",
+   "evidence": "wuauserv (reactos/reactos/base/services (dir names))"
+  }
+ ],
+ "womm_candidates": [
+  "lsass.exe",
+  "conhost.exe",
+  "msvcrt.dll"
+ ],
+ "bitflip_candidates": [
+  "pentnt.exe",
+  "cards.dll",
+  "jetpack.exe"
+ ]
+}

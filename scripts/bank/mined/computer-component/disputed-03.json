@@ -1,0 +1,457 @@
+[
+ {
+  "n": 1,
+  "name": "UART",
+  "a": {
+   "name": "UART",
+   "aliases": [
+    "serial controller"
+   ],
+   "judge": "race",
+   "evidence": "4  serial controller (kernel (head nouns: card, chip, chipset, controller, coprocessor, processor, board, daughterboard, backplane, module, memory, RAM, ROM, DIMM, drive, disk, heatsink, sink, cooler, fan, pump, radiator, socket, slot, header, connector, jumper, cable, switch, capacitor, resistor, inductor, transistor, MOSFET, diode, regulator, oscillator, generator, battery, bridge, adapter, accelerator, sensor, speaker, LED, clock, timer))"
+  },
+  "b": null,
+  "batch": "batch-05.txt"
+ },
+ {
+  "n": 2,
+  "name": "Bluetooth module",
+  "a": {
+   "name": "Bluetooth module",
+   "aliases": [
+    "Bluetooth controller"
+   ],
+   "judge": "leak",
+   "evidence": "3  bluetooth controller (kernel (head nouns: card, chip, chipset, controller, coprocessor, processor, board, daughterboard, backplane, module, memory, RAM, ROM, DIMM, drive, disk, heatsink, sink, cooler, fan, pump, radiator, socket, slot, header, connector, jumper, cable, switch, capacitor, resistor, inductor, transistor, MOSFET, diode, regulator, oscillator, generator, battery, bridge, adapter, accelerator, sensor, speaker, LED, clock, timer))"
+  },
+  "b": null,
+  "batch": "batch-05.txt"
+ },
+ {
+  "n": 3,
+  "name": "DRAM",
+  "a": null,
+  "b": {
+   "name": "DRAM",
+   "aliases": [
+    "DRAM memory",
+    "dynamic RAM"
+   ],
+   "judge": "npe",
+   "evidence": "4  memblock_start_of_DRAM (kernel (head nouns: card, chip, chipset, controller, coprocessor, processor, board, daughterboard, backplane, module, memory, RAM, ROM, DIMM, drive, disk, heatsink, sink, cooler, fan, pump, radiator, socket, slot, header, connector, jumper, cable, switch, capacitor, resistor, inductor, transistor, MOSFET, diode, regulator, oscillator, generator, battery, bridge, adapter, accelerator, sensor, speaker, LED, clock, timer))"
+  },
+  "batch": "batch-05.txt"
+ },
+ {
+  "n": 4,
+  "name": "ECC memory",
+  "a": null,
+  "b": {
+   "name": "ECC memory",
+   "aliases": [
+    "ECC RAM"
+   ],
+   "judge": "race",
+   "evidence": "4  ecc memory (kernel (head nouns: card, chip, chipset, controller, coprocessor, processor, board, daughterboard, backplane, module, memory, RAM, ROM, DIMM, drive, disk, heatsink, sink, cooler, fan, pump, radiator, socket, slot, header, connector, jumper, cable, switch, capacitor, resistor, inductor, transistor, MOSFET, diode, regulator, oscillator, generator, battery, bridge, adapter, accelerator, sensor, speaker, LED, clock, timer))"
+  },
+  "batch": "batch-05.txt"
+ },
+ {
+  "n": 5,
+  "name": "video RAM",
+  "a": null,
+  "b": {
+   "name": "video RAM",
+   "aliases": [
+    "VRAM",
+    "video memory",
+    "display memory"
+   ],
+   "judge": "leak",
+   "evidence": "4  display memory (kernel (head nouns: card, chip, chipset, controller, coprocessor, processor, board, daughterboard, backplane, module, memory, RAM, ROM, DIMM, drive, disk, heatsink, sink, cooler, fan, pump, radiator, socket, slot, header, connector, jumper, cable, switch, capacitor, resistor, inductor, transistor, MOSFET, diode, regulator, oscillator, generator, battery, bridge, adapter, accelerator, sensor, speaker, LED, clock, timer))"
+  },
+  "batch": "batch-05.txt"
+ },
+ {
+  "n": 6,
+  "name": "hot-swap controller",
+  "a": null,
+  "b": {
+   "name": "hot-swap controller",
+   "aliases": [
+    "hot swap controller"
+   ],
+   "judge": "heisenbug",
+   "evidence": "4  hot swap controller (kernel (head nouns: card, chip, chipset, controller, coprocessor, processor, board, daughterboard, backplane, module, memory, RAM, ROM, DIMM, drive, disk, heatsink, sink, cooler, fan, pump, radiator, socket, slot, header, connector, jumper, cable, switch, capacitor, resistor, inductor, transistor, MOSFET, diode, regulator, oscillator, generator, battery, bridge, adapter, accelerator, sensor, speaker, LED, clock, timer))"
+  },
+  "batch": "batch-05.txt"
+ },
+ {
+  "n": 7,
+  "name": "flash controller",
+  "a": null,
+  "b": {
+   "name": "flash controller",
+   "aliases": [
+    "NVMe controller",
+    "SSD controller"
+   ],
+   "judge": "heisenbug",
+   "evidence": "4  nvme controller (kernel (head nouns: card, chip, chipset, controller, coprocessor, processor, board, daughterboard, backplane, module, memory, RAM, ROM, DIMM, drive, disk, heatsink, sink, cooler, fan, pump, radiator, socket, slot, header, connector, jumper, cable, switch, capacitor, resistor, inductor, transistor, MOSFET, diode, regulator, oscillator, generator, battery, bridge, adapter, accelerator, sensor, speaker, LED, clock, timer))"
+  },
+  "batch": "batch-05.txt"
+ },
+ {
+  "n": 8,
+  "name": "ROM chip",
+  "a": null,
+  "b": {
+   "name": "ROM chip",
+   "aliases": [
+    "flash ROM",
+    "VBIOS ROM"
+   ],
+   "judge": "leak",
+   "evidence": "3  flash rom (kernel (head nouns: card, chip, chipset, controller, coprocessor, processor, board, daughterboard, backplane, module, memory, RAM, ROM, DIMM, drive, disk, heatsink, sink, cooler, fan, pump, radiator, socket, slot, header, connector, jumper, cable, switch, capacitor, resistor, inductor, transistor, MOSFET, diode, regulator, oscillator, generator, battery, bridge, adapter, accelerator, sensor, speaker, LED, clock, timer))"
+  },
+  "batch": "batch-05.txt"
+ },
+ {
+  "n": 9,
+  "name": "SFP module",
+  "a": {
+   "name": "SFP module",
+   "aliases": [
+    "SFP transceiver",
+    "SFP"
+   ],
+   "judge": "heisenbug",
+   "evidence": "3  sfp module (kernel (head nouns: card, chip, chipset, controller, coprocessor, processor, board, daughterboard, backplane, module, memory, RAM, ROM, DIMM, drive, disk, heatsink, sink, cooler, fan, pump, radiator, socket, slot, header, connector, jumper, cable, switch, capacitor, resistor, inductor, transistor, MOSFET, diode, regulator, oscillator, generator, battery, bridge, adapter, accelerator, sensor, speaker, LED, clock, timer))"
+  },
+  "b": null,
+  "batch": "batch-06.txt"
+ },
+ {
+  "n": 10,
+  "name": "real-time clock",
+  "a": {
+   "name": "real-time clock",
+   "aliases": [
+    "RTC",
+    "hardware clock",
+    "hw clock"
+   ],
+   "judge": "race",
+   "evidence": "2  hw clock (kernel (head nouns: card, chip, chipset, controller, coprocessor, processor, board, daughterboard, backplane, module, memory, RAM, ROM, DIMM, drive, disk, heatsink, sink, cooler, fan, pump, radiator, socket, slot, header, connector, jumper, cable, switch, capacitor, resistor, inductor, transistor, MOSFET, diode, regulator, oscillator, generator, battery, bridge, adapter, accelerator, sensor, speaker, LED, clock, timer))"
+  },
+  "b": null,
+  "batch": "batch-06.txt"
+ },
+ {
+  "n": 11,
+  "name": "CPU socket",
+  "a": {
+   "name": "CPU socket",
+   "aliases": [
+    "processor socket",
+    "socket"
+   ],
+   "judge": "race",
+   "evidence": "3  pf_packet socket (kernel (head nouns: card, chip, chipset, controller, coprocessor, processor, board, daughterboard, backplane, module, memory, RAM, ROM, DIMM, drive, disk, heatsink, sink, cooler, fan, pump, radiator, socket, slot, header, connector, jumper, cable, switch, capacitor, resistor, inductor, transistor, MOSFET, diode, regulator, oscillator, generator, battery, bridge, adapter, accelerator, sensor, speaker, LED, clock, timer))"
+  },
+  "b": null,
+  "batch": "batch-06.txt"
+ },
+ {
+  "n": 12,
+  "name": "CMOS battery",
+  "a": null,
+  "b": {
+   "name": "CMOS battery",
+   "aliases": [
+    "battery"
+   ],
+   "judge": "leak",
+   "evidence": "3  like battery (kernel (head nouns: card, chip, chipset, controller, coprocessor, processor, board, daughterboard, backplane, module, memory, RAM, ROM, DIMM, drive, disk, heatsink, sink, cooler, fan, pump, radiator, socket, slot, header, connector, jumper, cable, switch, capacitor, resistor, inductor, transistor, MOSFET, diode, regulator, oscillator, generator, battery, bridge, adapter, accelerator, sensor, speaker, LED, clock, timer))"
+  },
+  "batch": "batch-06.txt"
+ },
+ {
+  "n": 13,
+  "name": "capacitor",
+  "a": null,
+  "b": {
+   "name": "capacitor",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "2  V4L2_CID_TUNE_ANTENNA_CAPACITOR (kernel (head nouns: card, chip, chipset, controller, coprocessor, processor, board, daughterboard, backplane, module, memory, RAM, ROM, DIMM, drive, disk, heatsink, sink, cooler, fan, pump, radiator, socket, slot, header, connector, jumper, cable, switch, capacitor, resistor, inductor, transistor, MOSFET, diode, regulator, oscillator, generator, battery, bridge, adapter, accelerator, sensor, speaker, LED, clock, timer))"
+  },
+  "batch": "batch-06.txt"
+ },
+ {
+  "n": 14,
+  "name": "fan speed sensor",
+  "a": null,
+  "b": {
+   "name": "fan speed sensor",
+   "aliases": [
+    "tachometer"
+   ],
+   "judge": "heisenbug",
+   "evidence": "3  fan speed sensor (kernel (head nouns: card, chip, chipset, controller, coprocessor, processor, board, daughterboard, backplane, module, memory, RAM, ROM, DIMM, drive, disk, heatsink, sink, cooler, fan, pump, radiator, socket, slot, header, connector, jumper, cable, switch, capacitor, resistor, inductor, transistor, MOSFET, diode, regulator, oscillator, generator, battery, bridge, adapter, accelerator, sensor, speaker, LED, clock, timer))"
+  },
+  "batch": "batch-06.txt"
+ },
+ {
+  "n": 15,
+  "name": "fan controller",
+  "a": null,
+  "b": {
+   "name": "fan controller",
+   "aliases": [
+    "tacho controller"
+   ],
+   "judge": "race",
+   "evidence": "3  tacho controller (kernel (head nouns: card, chip, chipset, controller, coprocessor, processor, board, daughterboard, backplane, module, memory, RAM, ROM, DIMM, drive, disk, heatsink, sink, cooler, fan, pump, radiator, socket, slot, header, connector, jumper, cable, switch, capacitor, resistor, inductor, transistor, MOSFET, diode, regulator, oscillator, generator, battery, bridge, adapter, accelerator, sensor, speaker, LED, clock, timer))"
+  },
+  "batch": "batch-06.txt"
+ },
+ {
+  "n": 16,
+  "name": "tuner chip",
+  "a": null,
+  "b": {
+   "name": "tuner chip",
+   "aliases": [
+    "TV tuner chip"
+   ],
+   "judge": "heisenbug",
+   "evidence": "3  tuner chip (kernel (head nouns: card, chip, chipset, controller, coprocessor, processor, board, daughterboard, backplane, module, memory, RAM, ROM, DIMM, drive, disk, heatsink, sink, cooler, fan, pump, radiator, socket, slot, header, connector, jumper, cable, switch, capacitor, resistor, inductor, transistor, MOSFET, diode, regulator, oscillator, generator, battery, bridge, adapter, accelerator, sensor, speaker, LED, clock, timer))"
+  },
+  "batch": "batch-06.txt"
+ },
+ {
+  "n": 17,
+  "name": "IDE controller",
+  "a": null,
+  "b": {
+   "name": "IDE controller",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "3  ide controller (kernel (head nouns: card, chip, chipset, controller, coprocessor, processor, board, daughterboard, backplane, module, memory, RAM, ROM, DIMM, drive, disk, heatsink, sink, cooler, fan, pump, radiator, socket, slot, header, connector, jumper, cable, switch, capacitor, resistor, inductor, transistor, MOSFET, diode, regulator, oscillator, generator, battery, bridge, adapter, accelerator, sensor, speaker, LED, clock, timer))"
+  },
+  "batch": "batch-06.txt"
+ },
+ {
+  "n": 18,
+  "name": "companion chip",
+  "a": null,
+  "b": {
+   "name": "companion chip",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "3  companion chip (kernel (head nouns: card, chip, chipset, controller, coprocessor, processor, board, daughterboard, backplane, module, memory, RAM, ROM, DIMM, drive, disk, heatsink, sink, cooler, fan, pump, radiator, socket, slot, header, connector, jumper, cable, switch, capacitor, resistor, inductor, transistor, MOSFET, diode, regulator, oscillator, generator, battery, bridge, adapter, accelerator, sensor, speaker, LED, clock, timer))"
+  },
+  "batch": "batch-06.txt"
+ },
+ {
+  "n": 19,
+  "name": "ZNS SSD",
+  "a": {
+   "name": "ZNS SSD",
+   "aliases": [
+    "ZNS drive",
+    "zoned namespace SSD"
+   ],
+   "judge": "heisenbug",
+   "evidence": "2  zns drive (kernel (head nouns: card, chip, chipset, controller, coprocessor, processor, board, daughterboard, backplane, module, memory, RAM, ROM, DIMM, drive, disk, heatsink, sink, cooler, fan, pump, radiator, socket, slot, header, connector, jumper, cable, switch, capacitor, resistor, inductor, transistor, MOSFET, diode, regulator, oscillator, generator, battery, bridge, adapter, accelerator, sensor, speaker, LED, clock, timer))"
+  },
+  "b": {
+   "name": "SSD",
+   "aliases": [
+    "solid-state drive",
+    "ZNS drive"
+   ],
+   "judge": "npe",
+   "evidence": "2  zns drive (kernel (head nouns: card, chip, chipset, controller, coprocessor, processor, board, daughterboard, backplane, module, memory, RAM, ROM, DIMM, drive, disk, heatsink, sink, cooler, fan, pump, radiator, socket, slot, header, connector, jumper, cable, switch, capacitor, resistor, inductor, transistor, MOSFET, diode, regulator, oscillator, generator, battery, bridge, adapter, accelerator, sensor, speaker, LED, clock, timer))"
+  },
+  "batch": "batch-07.txt"
+ },
+ {
+  "n": 20,
+  "name": "analog switch",
+  "a": {
+   "name": "analog switch",
+   "aliases": [
+    "analogue switch"
+   ],
+   "judge": "heisenbug",
+   "evidence": "2  analog switch (kernel (head nouns: card, chip, chipset, controller, coprocessor, processor, board, daughterboard, backplane, module, memory, RAM, ROM, DIMM, drive, disk, heatsink, sink, cooler, fan, pump, radiator, socket, slot, header, connector, jumper, cable, switch, capacitor, resistor, inductor, transistor, MOSFET, diode, regulator, oscillator, generator, battery, bridge, adapter, accelerator, sensor, speaker, LED, clock, timer))"
+  },
+  "b": null,
+  "batch": "batch-07.txt"
+ },
+ {
+  "n": 21,
+  "name": "thermal diode",
+  "a": {
+   "name": "thermal diode",
+   "aliases": [
+    "external thermal diode"
+   ],
+   "judge": "heisenbug",
+   "evidence": "2  internal thermal diode (kernel (head nouns: card, chip, chipset, controller, coprocessor, processor, board, daughterboard, backplane, module, memory, RAM, ROM, DIMM, drive, disk, heatsink, sink, cooler, fan, pump, radiator, socket, slot, header, connector, jumper, cable, switch, capacitor, resistor, inductor, transistor, MOSFET, diode, regulator, oscillator, generator, battery, bridge, adapter, accelerator, sensor, speaker, LED, clock, timer))"
+  },
+  "b": {
+   "name": "temperature sensor",
+   "aliases": [
+    "thermal sensor",
+    "thermal diode"
+   ],
+   "judge": "leak",
+   "evidence": "2  internal thermal diode (kernel (head nouns: card, chip, chipset, controller, coprocessor, processor, board, daughterboard, backplane, module, memory, RAM, ROM, DIMM, drive, disk, heatsink, sink, cooler, fan, pump, radiator, socket, slot, header, connector, jumper, cable, switch, capacitor, resistor, inductor, transistor, MOSFET, diode, regulator, oscillator, generator, battery, bridge, adapter, accelerator, sensor, speaker, LED, clock, timer))"
+  },
+  "batch": "batch-07.txt"
+ },
+ {
+  "n": 22,
+  "name": "PC speaker",
+  "a": {
+   "name": "PC speaker",
+   "aliases": [
+    "internal speaker",
+    "computer speaker",
+    "beeper"
+   ],
+   "judge": "race",
+   "evidence": "2  computer speaker (kernel (head nouns: card, chip, chipset, controller, coprocessor, processor, board, daughterboard, backplane, module, memory, RAM, ROM, DIMM, drive, disk, heatsink, sink, cooler, fan, pump, radiator, socket, slot, header, connector, jumper, cable, switch, capacitor, resistor, inductor, transistor, MOSFET, diode, regulator, oscillator, generator, battery, bridge, adapter, accelerator, sensor, speaker, LED, clock, timer))"
+  },
+  "b": null,
+  "batch": "batch-07.txt"
+ },
+ {
+  "n": 23,
+  "name": "temperature sensor",
+  "a": {
+   "name": "temperature sensor",
+   "aliases": [
+    "thermal sensor",
+    "I2C temperature sensor"
+   ],
+   "judge": "race",
+   "evidence": "2  type temperature sensor (kernel (head nouns: card, chip, chipset, controller, coprocessor, processor, board, daughterboard, backplane, module, memory, RAM, ROM, DIMM, drive, disk, heatsink, sink, cooler, fan, pump, radiator, socket, slot, header, connector, jumper, cable, switch, capacitor, resistor, inductor, transistor, MOSFET, diode, regulator, oscillator, generator, battery, bridge, adapter, accelerator, sensor, speaker, LED, clock, timer))"
+  },
+  "b": null,
+  "batch": "batch-07.txt"
+ },
+ {
+  "n": 24,
+  "name": "ASIC",
+  "a": {
+   "name": "ASIC",
+   "aliases": [
+    "ASIC chip"
+   ],
+   "judge": "heisenbug",
+   "evidence": "2  asic chip (kernel (head nouns: card, chip, chipset, controller, coprocessor, processor, board, daughterboard, backplane, module, memory, RAM, ROM, DIMM, drive, disk, heatsink, sink, cooler, fan, pump, radiator, socket, slot, header, connector, jumper, cable, switch, capacitor, resistor, inductor, transistor, MOSFET, diode, regulator, oscillator, generator, battery, bridge, adapter, accelerator, sensor, speaker, LED, clock, timer))"
+  },
+  "b": null,
+  "batch": "batch-07.txt"
+ },
+ {
+  "n": 25,
+  "name": "interrupt controller",
+  "a": null,
+  "b": {
+   "name": "interrupt controller",
+   "aliases": [
+    "programmable interrupt controller"
+   ],
+   "judge": "race",
+   "evidence": "2  external interrupt controller (kernel (head nouns: card, chip, chipset, controller, coprocessor, processor, board, daughterboard, backplane, module, memory, RAM, ROM, DIMM, drive, disk, heatsink, sink, cooler, fan, pump, radiator, socket, slot, header, connector, jumper, cable, switch, capacitor, resistor, inductor, transistor, MOSFET, diode, regulator, oscillator, generator, battery, bridge, adapter, accelerator, sensor, speaker, LED, clock, timer))"
+  },
+  "batch": "batch-07.txt"
+ },
+ {
+  "n": 26,
+  "name": "hot-swap controller",
+  "a": null,
+  "b": {
+   "name": "hot-swap controller",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "2  are hot-swap controller (kernel (head nouns: card, chip, chipset, controller, coprocessor, processor, board, daughterboard, backplane, module, memory, RAM, ROM, DIMM, drive, disk, heatsink, sink, cooler, fan, pump, radiator, socket, slot, header, connector, jumper, cable, switch, capacitor, resistor, inductor, transistor, MOSFET, diode, regulator, oscillator, generator, battery, bridge, adapter, accelerator, sensor, speaker, LED, clock, timer))"
+  },
+  "batch": "batch-07.txt"
+ },
+ {
+  "n": 27,
+  "name": "northbridge",
+  "a": {
+   "name": "northbridge",
+   "aliases": [
+    "host bridge"
+   ],
+   "judge": "race",
+   "evidence": "2  second host bridge (kernel (head nouns: card, chip, chipset, controller, coprocessor, processor, board, daughterboard, backplane, module, memory, RAM, ROM, DIMM, drive, disk, heatsink, sink, cooler, fan, pump, radiator, socket, slot, header, connector, jumper, cable, switch, capacitor, resistor, inductor, transistor, MOSFET, diode, regulator, oscillator, generator, battery, bridge, adapter, accelerator, sensor, speaker, LED, clock, timer))"
+  },
+  "b": null,
+  "batch": "batch-08.txt"
+ },
+ {
+  "n": 28,
+  "name": "network processor",
+  "a": {
+   "name": "network processor",
+   "aliases": [
+    "network coprocessor"
+   ],
+   "judge": "heisenbug",
+   "evidence": "2  network processor (kernel (head nouns: card, chip, chipset, controller, coprocessor, processor, board, daughterboard, backplane, module, memory, RAM, ROM, DIMM, drive, disk, heatsink, sink, cooler, fan, pump, radiator, socket, slot, header, connector, jumper, cable, switch, capacitor, resistor, inductor, transistor, MOSFET, diode, regulator, oscillator, generator, battery, bridge, adapter, accelerator, sensor, speaker, LED, clock, timer))"
+  },
+  "b": null,
+  "batch": "batch-08.txt"
+ },
+ {
+  "n": 29,
+  "name": "integrated circuit",
+  "a": null,
+  "b": {
+   "name": "integrated circuit",
+   "aliases": [
+    "chip",
+    "integrated chip"
+   ],
+   "judge": "leak",
+   "evidence": "2  additional chip (kernel (head nouns: card, chip, chipset, controller, coprocessor, processor, board, daughterboard, backplane, module, memory, RAM, ROM, DIMM, drive, disk, heatsink, sink, cooler, fan, pump, radiator, socket, slot, header, connector, jumper, cable, switch, capacitor, resistor, inductor, transistor, MOSFET, diode, regulator, oscillator, generator, battery, bridge, adapter, accelerator, sensor, speaker, LED, clock, timer))"
+  },
+  "batch": "batch-08.txt"
+ },
+ {
+  "n": 30,
+  "name": "connector",
+  "a": null,
+  "b": {
+   "name": "connector",
+   "aliases": [
+    "board connector",
+    "physical connector"
+   ],
+   "judge": "leak",
+   "evidence": "2  behind connector (kernel (head nouns: card, chip, chipset, controller, coprocessor, processor, board, daughterboard, backplane, module, memory, RAM, ROM, DIMM, drive, disk, heatsink, sink, cooler, fan, pump, radiator, socket, slot, header, connector, jumper, cable, switch, capacitor, resistor, inductor, transistor, MOSFET, diode, regulator, oscillator, generator, battery, bridge, adapter, accelerator, sensor, speaker, LED, clock, timer))"
+  },
+  "batch": "batch-08.txt"
+ },
+ {
+  "n": 31,
+  "name": "SATA controller",
+  "a": null,
+  "b": {
+   "name": "SATA controller",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "2  sata controller (kernel (head nouns: card, chip, chipset, controller, coprocessor, processor, board, daughterboard, backplane, module, memory, RAM, ROM, DIMM, drive, disk, heatsink, sink, cooler, fan, pump, radiator, socket, slot, header, connector, jumper, cable, switch, capacitor, resistor, inductor, transistor, MOSFET, diode, regulator, oscillator, generator, battery, bridge, adapter, accelerator, sensor, speaker, LED, clock, timer))"
+  },
+  "batch": "batch-08.txt"
+ }
+]

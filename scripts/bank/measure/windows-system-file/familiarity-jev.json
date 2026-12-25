@@ -1,0 +1,3818 @@
+{
+ "regsvr32.exe": {
+  "score": 3.09,
+  "confidence": 0.57
+ },
+ "robocopy.exe": {
+  "score": 2.91,
+  "confidence": 0.52
+ },
+ "route.exe": {
+  "score": 2.64,
+  "confidence": 0.48
+ },
+ "schtasks.exe": {
+  "score": 2.47,
+  "confidence": 0.52
+ },
+ "setx.exe": {
+  "score": 2.14,
+  "confidence": 0.36
+ },
+ "sfc.exe": {
+  "score": 2.72,
+  "confidence": 0.6
+ },
+ "sort.exe": {
+  "score": 3.23,
+  "confidence": 0.29
+ },
+ "subst.exe": {
+  "score": 1.97,
+  "confidence": 0.48
+ },
+ "systeminfo.exe": {
+  "score": 2.71,
+  "confidence": 0.36
+ },
+ "taskkill.exe": {
+  "score": 3.28,
+  "confidence": 0.46
+ },
+ "tasklist.exe": {
+  "score": 3.16,
+  "confidence": 0.45
+ },
+ "telnet.exe": {
+  "score": 3.35,
+  "confidence": 0.44
+ },
+ "timeout.exe": {
+  "score": 2.65,
+  "confidence": 0.44
+ },
+ "tree.com": {
+  "score": 2.66,
+  "confidence": 0.43
+ },
+ "where.exe": {
+  "score": 2.7,
+  "confidence": 0.4
+ },
+ "whoami.exe": {
+  "score": 2.61,
+  "confidence": 0.12
+ },
+ "wmic.exe": {
+  "score": 2.59,
+  "confidence": 0.57
+ },
+ "wscript.exe": {
+  "score": 2.8,
+  "confidence": 0.53
+ },
+ "bash.exe": {
+  "score": 0.37,
+  "confidence": 0.8
+ },
+ "conhost.exe": {
+  "score": 2.03,
+  "confidence": 0.42
+ },
+ "control.exe": {
+  "score": 3.13,
+  "confidence": 0.33
+ },
+ "csc.exe": {
+  "score": 1.29,
+  "confidence": 0.57
+ },
+ "eventvwr.exe": {
+  "score": 3.12,
+  "confidence": 0.49
+ },
+ "MSBuild.exe": {
+  "score": 1.82,
+  "confidence": 0.41
+ },
+ "sc.exe": {
+  "score": 2.72,
+  "confidence": 0.57
+ },
+ "My Documents": {
+  "score": 0.83,
+  "confidence": 0.56
+ },
+ "CONFIG.SYS": {
+  "score": 4.41,
+  "confidence": 0.5
+ },
+ "arial.ttf": {
+  "score": 3.52,
+  "confidence": 0.03
+ },
+ "user32.dll": {
+  "score": 4.31,
+  "confidence": 0.49
+ },
+ "mspaint.exe": {
+  "score": 3.97,
+  "confidence": 0.0
+ },
+ "taskmgr.exe": {
+  "score": 4.57,
+  "confidence": 0.24
+ },
+ "calc.exe": {
+  "score": 4.42,
+  "confidence": 0.09
+ },
+ "pagefile.sys": {
+  "score": 4.0,
+  "confidence": 0.35
+ },
+ "Program Files": {
+  "score": 1.52,
+  "confidence": 0.46
+ },
+ "AppData": {
+  "score": 0.88,
+  "confidence": 0.55
+ },
+ "Program Files (x86)": {
+  "score": 1.4,
+  "confidence": 0.44
+ },
+ "Users": {
+  "score": 0.98,
+  "confidence": 0.52
+ },
+ "Temp": {
+  "score": 1.29,
+  "confidence": 0.48
+ },
+ "Desktop": {
+  "score": 0.94,
+  "confidence": 0.52
+ },
+ "wsl.exe": {
+  "score": 1.7,
+  "confidence": 0.49
+ },
+ "arp.exe": {
+  "score": 2.99,
+  "confidence": 0.53
+ },
+ "at.exe": {
+  "score": 2.47,
+  "confidence": 0.4
+ },
+ "bcdedit.exe": {
+  "score": 2.35,
+  "confidence": 0.5
+ },
+ "bitsadmin.exe": {
+  "score": 1.75,
+  "confidence": 0.51
+ },
+ "cacls.exe": {
+  "score": 2.16,
+  "confidence": 0.46
+ },
+ "certutil.exe": {
+  "score": 2.0,
+  "confidence": 0.45
+ },
+ "chcp.com": {
+  "score": 2.51,
+  "confidence": 0.48
+ },
+ "cleanmgr.exe": {
+  "score": 2.98,
+  "confidence": 0.32
+ },
+ "clip.exe": {
+  "score": 2.12,
+  "confidence": 0.28
+ },
+ "cscript.exe": {
+  "score": 2.61,
+  "confidence": 0.52
+ },
+ "cmd.exe": {
+  "score": 5.49,
+  "confidence": 0.67
+ },
+ "explorer.exe": {
+  "score": 5.49,
+  "confidence": 0.66
+ },
+ "regedit.exe": {
+  "score": 4.14,
+  "confidence": 0.35
+ },
+ "notepad.exe": {
+  "score": 5.01,
+  "confidence": 0.39
+ },
+ "AUTOEXEC.BAT": {
+  "score": 4.61,
+  "confidence": 0.56
+ },
+ "hosts": {
+  "score": 3.98,
+  "confidence": 0.3
+ },
+ "System32": {
+  "score": 3.64,
+  "confidence": 0.0
+ },
+ "Windows": {
+  "score": 2.15,
+  "confidence": 0.3
+ },
+ "attrib.exe": {
+  "score": 3.19,
+  "confidence": 0.51
+ },
+ "chkdsk.exe": {
+  "score": 4.19,
+  "confidence": 0.43
+ },
+ "defrag.exe": {
+  "score": 3.29,
+  "confidence": 0.44
+ },
+ "format.com": {
+  "score": 4.05,
+  "confidence": 0.35
+ },
+ "ipconfig.exe": {
+  "score": 4.08,
+  "confidence": 0.33
+ },
+ "netstat.exe": {
+  "score": 3.5,
+  "confidence": 0.36
+ },
+ "ping.exe": {
+  "score": 4.18,
+  "confidence": 0.31
+ },
+ "rundll32.exe": {
+  "score": 3.9,
+  "confidence": 0.36
+ },
+ "shutdown.exe": {
+  "score": 3.24,
+  "confidence": 0.37
+ },
+ "tracert.exe": {
+  "score": 3.88,
+  "confidence": 0.32
+ },
+ "xcopy.exe": {
+  "score": 3.53,
+  "confidence": 0.46
+ },
+ "msconfig.exe": {
+  "score": 3.37,
+  "confidence": 0.43
+ },
+ "ssh.exe": {
+  "score": 0.74,
+  "confidence": 0.64
+ },
+ "kernel32.dll": {
+  "score": 4.89,
+  "confidence": 0.66
+ },
+ "svchost.exe": {
+  "score": 4.45,
+  "confidence": 0.46
+ },
+ "COMMAND.COM": {
+  "score": 4.22,
+  "confidence": 0.45
+ },
+ "FDISK.EXE": {
+  "score": 3.79,
+  "confidence": 0.44
+ },
+ "diskcopy.com": {
+  "score": 2.71,
+  "confidence": 0.45
+ },
+ "diskpart.exe": {
+  "score": 2.61,
+  "confidence": 0.59
+ },
+ "doskey.exe": {
+  "score": 2.71,
+  "confidence": 0.55
+ },
+ "edit.com": {
+  "score": 3.48,
+  "confidence": 0.39
+ },
+ "fc.exe": {
+  "score": 2.56,
+  "confidence": 0.45
+ },
+ "find.exe": {
+  "score": 3.08,
+  "confidence": 0.38
+ },
+ "findstr.exe": {
+  "score": 3.13,
+  "confidence": 0.49
+ },
+ "ftp.exe": {
+  "score": 2.94,
+  "confidence": 0.4
+ },
+ "gpupdate.exe": {
+  "score": 1.99,
+  "confidence": 0.39
+ },
+ "hostname.exe": {
+  "score": 2.28,
+  "confidence": 0.22
+ },
+ "icacls.exe": {
+  "score": 2.25,
+  "confidence": 0.46
+ },
+ "logoff.exe": {
+  "score": 2.39,
+  "confidence": 0.26
+ },
+ "mmc.exe": {
+  "score": 2.86,
+  "confidence": 0.53
+ },
+ "mode.com": {
+  "score": 2.29,
+  "confidence": 0.44
+ },
+ "more.com": {
+  "score": 2.99,
+  "confidence": 0.48
+ },
+ "msiexec.exe": {
+  "score": 2.86,
+  "confidence": 0.54
+ },
+ "msinfo32.exe": {
+  "score": 2.92,
+  "confidence": 0.52
+ },
+ "mstsc.exe": {
+  "score": 3.16,
+  "confidence": 0.52
+ },
+ "nbtstat.exe": {
+  "score": 2.6,
+  "confidence": 0.54
+ },
+ "netsh.exe": {
+  "score": 2.72,
+  "confidence": 0.59
+ },
+ "nslookup.exe": {
+  "score": 3.21,
+  "confidence": 0.51
+ },
+ "perfmon.exe": {
+  "score": 2.81,
+  "confidence": 0.52
+ },
+ "powershell.exe": {
+  "score": 3.81,
+  "confidence": 0.26
+ },
+ "powershell_ise.exe": {
+  "score": 2.61,
+  "confidence": 0.17
+ },
+ "reg.exe": {
+  "score": 2.6,
+  "confidence": 0.51
+ },
+ "segoeui.ttf": {
+  "score": 3.11,
+  "confidence": 0.2
+ },
+ "consola.ttf": {
+  "score": 2.09,
+  "confidence": 0.29
+ },
+ "wingding.ttf": {
+  "score": 2.45,
+  "confidence": 0.19
+ },
+ "hiberfil.sys": {
+  "score": 2.55,
+  "confidence": 0.53
+ },
+ "charmap.exe": {
+  "score": 3.1,
+  "confidence": 0.25
+ },
+ "devmgmt.msc": {
+  "score": 2.59,
+  "confidence": 0.15
+ },
+ "dxdiag.exe": {
+  "score": 2.86,
+  "confidence": 0.4
+ },
+ "sol.exe": {
+  "score": 2.49,
+  "confidence": 0.17
+ },
+ "SnippingTool.exe": {
+  "score": 2.19,
+  "confidence": 0.38
+ },
+ "bootmgr": {
+  "score": 3.34,
+  "confidence": 0.57
+ },
+ "csrss.exe": {
+  "score": 2.3,
+  "confidence": 0.54
+ },
+ "dwm.exe": {
+  "score": 2.58,
+  "confidence": 0.45
+ },
+ "winmine.exe": {
+  "score": 3.43,
+  "confidence": 0.08
+ },
+ "Thumbs.db": {
+  "score": 1.69,
+  "confidence": 0.47
+ },
+ "desktop.ini": {
+  "score": 2.09,
+  "confidence": 0.41
+ },
+ "boot.ini": {
+  "score": 3.23,
+  "confidence": 0.57
+ },
+ "SysWOW64": {
+  "score": 1.69,
+  "confidence": 0.44
+ },
+ "Start Menu": {
+  "score": 0.89,
+  "confidence": 0.54
+ },
+ "wininit.exe": {
+  "score": 1.95,
+  "confidence": 0.46
+ },
+ "ctfmon.exe": {
+  "score": 2.02,
+  "confidence": 0.44
+ },
+ "SearchIndexer.exe": {
+  "score": 1.89,
+  "confidence": 0.46
+ },
+ "SYSTEM": {
+  "score": 3.51,
+  "confidence": 0.2
+ },
+ "SOFTWARE": {
+  "score": 1.22,
+  "confidence": 0.4
+ },
+ "SYSTEM.DAT": {
+  "score": 3.05,
+  "confidence": 0.5
+ },
+ "$MFT": {
+  "score": 1.13,
+  "confidence": 0.45
+ },
+ "HIMEM.SYS": {
+  "score": 3.2,
+  "confidence": 0.53
+ },
+ "ntoskrnl.exe": {
+  "score": 2.8,
+  "confidence": 0.6
+ },
+ "SYSTEM.INI": {
+  "score": 3.96,
+  "confidence": 0.37
+ },
+ "Temporary Internet Files": {
+  "score": 0.92,
+  "confidence": 0.52
+ },
+ "WIN.INI": {
+  "score": 4.38,
+  "confidence": 0.47
+ },
+ "curl.exe": {
+  "score": 1.08,
+  "confidence": 0.46
+ },
+ "DELTREE.EXE": {
+  "score": 3.07,
+  "confidence": 0.48
+ },
+ "MSCDEX.EXE": {
+  "score": 1.82,
+  "confidence": 0.53
+ },
+ "SCANDISK.EXE": {
+  "score": 3.64,
+  "confidence": 0.42
+ },
+ "NTLDR": {
+  "score": 2.77,
+  "confidence": 0.61
+ },
+ "narrator.exe": {
+  "score": 1.65,
+  "confidence": 0.54
+ },
+ "net.exe": {
+  "score": 2.66,
+  "confidence": 0.36
+ },
+ "runas.exe": {
+  "score": 2.49,
+  "confidence": 0.52
+ },
+ "EMM386.EXE": {
+  "score": 2.47,
+  "confidence": 0.54
+ },
+ "IO.SYS": {
+  "score": 3.33,
+  "confidence": 0.57
+ },
+ "autorun.inf": {
+  "score": 2.4,
+  "confidence": 0.22
+ },
+ "hal.dll": {
+  "score": 2.29,
+  "confidence": 0.54
+ },
+ "QBASIC.EXE": {
+  "score": 3.23,
+  "confidence": 0.24
+ },
+ "freecell.exe": {
+  "score": 2.71,
+  "confidence": 0.03
+ },
+ "BASICA.COM": {
+  "score": 2.22,
+  "confidence": 0.34
+ },
+ "setup.exe": {
+  "score": 1.98,
+  "confidence": 0.34
+ },
+ "times.ttf": {
+  "score": 2.12,
+  "confidence": 0.18
+ },
+ "calibri.ttf": {
+  "score": 2.63,
+  "confidence": 0.13
+ },
+ "tahoma.ttf": {
+  "score": 3.06,
+  "confidence": 0.21
+ },
+ "verdana.ttf": {
+  "score": 3.12,
+  "confidence": 0.0
+ },
+ "scp.exe": {
+  "score": 0.39,
+  "confidence": 0.8
+ },
+ "sftp.exe": {
+  "score": 0.8,
+  "confidence": 0.62
+ },
+ "tar.exe": {
+  "score": 1.01,
+  "confidence": 0.51
+ },
+ "ssh-keygen.exe": {
+  "score": 0.41,
+  "confidence": 0.8
+ },
+ "mshtml.dll": {
+  "score": 2.32,
+  "confidence": 0.28
+ },
+ "shell32.dll": {
+  "score": 4.24,
+  "confidence": 0.48
+ },
+ "advapi32.dll": {
+  "score": 3.24,
+  "confidence": 0.47
+ },
+ "comctl32.dll": {
+  "score": 3.43,
+  "confidence": 0.17
+ },
+ "comdlg32.dll": {
+  "score": 3.48,
+  "confidence": 0.42
+ },
+ "gdiplus.dll": {
+  "score": 3.02,
+  "confidence": 0.33
+ },
+ "msvcrt.dll": {
+  "score": 3.56,
+  "confidence": 0.19
+ },
+ "ole32.dll": {
+  "score": 2.87,
+  "confidence": 0.46
+ },
+ "wininet.dll": {
+  "score": 2.86,
+  "confidence": 0.44
+ },
+ "ws2_32.dll": {
+  "score": 3.24,
+  "confidence": 0.44
+ },
+ "appwiz.cpl": {
+  "score": 2.9,
+  "confidence": 0.46
+ },
+ "ncpa.cpl": {
+  "score": 2.42,
+  "confidence": 0.48
+ },
+ "dllhost.exe": {
+  "score": 2.6,
+  "confidence": 0.47
+ },
+ "lsass.exe": {
+  "score": 2.8,
+  "confidence": 0.6
+ },
+ "services.exe": {
+  "score": 3.19,
+  "confidence": 0.5
+ },
+ "winlogon.exe": {
+  "score": 3.28,
+  "confidence": 0.56
+ },
+ "DEBUG.EXE": {
+  "score": 3.69,
+  "confidence": 0.44
+ },
+ "EDLIN.EXE": {
+  "score": 2.36,
+  "confidence": 0.48
+ },
+ "MEM.EXE": {
+  "score": 3.22,
+  "confidence": 0.52
+ },
+ "ANSI.SYS": {
+  "score": 2.74,
+  "confidence": 0.59
+ },
+ "SMARTDRV.EXE": {
+  "score": 2.62,
+  "confidence": 0.52
+ },
+ "ProgramData": {
+  "score": 0.89,
+  "confidence": 0.57
+ },
+ "System Volume Information": {
+  "score": 1.15,
+  "confidence": 0.6
+ },
+ "DOS": {
+  "score": 2.22,
+  "confidence": 0.17
+ },
+ "Fonts": {
+  "score": 1.18,
+  "confidence": 0.59
+ },
+ "Startup": {
+  "score": 1.17,
+  "confidence": 0.43
+ },
+ "adprep.exe": {
+  "score": 0.83,
+  "confidence": 0.6
+ },
+ "append.exe": {
+  "score": 1.93,
+  "confidence": 0.44
+ },
+ "auditpol.exe": {
+  "score": 1.79,
+  "confidence": 0.48
+ },
+ "autochk.exe": {
+  "score": 2.11,
+  "confidence": 0.5
+ },
+ "bcdboot.exe": {
+  "score": 1.84,
+  "confidence": 0.51
+ },
+ "bootcfg.exe": {
+  "score": 1.67,
+  "confidence": 0.55
+ },
+ "certreq.exe": {
+  "score": 1.75,
+  "confidence": 0.5
+ },
+ "chkntfs.exe": {
+  "score": 2.28,
+  "confidence": 0.48
+ },
+ "choice.exe": {
+  "score": 2.54,
+  "confidence": 0.48
+ },
+ "cipher.exe": {
+  "score": 1.98,
+  "confidence": 0.44
+ },
+ "cmdkey.exe": {
+  "score": 1.81,
+  "confidence": 0.5
+ },
+ "cmstp.exe": {
+  "score": 1.35,
+  "confidence": 0.62
+ },
+ "comp.com": {
+  "score": 1.54,
+  "confidence": 0.5
+ },
+ "compact.exe": {
+  "score": 1.32,
+  "confidence": 0.5
+ },
+ "convert.exe": {
+  "score": 1.54,
+  "confidence": 0.42
+ },
+ "dcdiag.exe": {
+  "score": 1.31,
+  "confidence": 0.53
+ },
+ "dcpromo.exe": {
+  "score": 1.99,
+  "confidence": 0.39
+ },
+ "diskcomp.com": {
+  "score": 1.64,
+  "confidence": 0.56
+ },
+ "diskshadow.exe": {
+  "score": 1.36,
+  "confidence": 0.61
+ },
+ "dnscmd.exe": {
+  "score": 1.15,
+  "confidence": 0.46
+ },
+ "driverquery.exe": {
+  "score": 2.05,
+  "confidence": 0.38
+ },
+ "eventcreate.exe": {
+  "score": 1.74,
+  "confidence": 0.45
+ },
+ "expand.exe": {
+  "score": 2.0,
+  "confidence": 0.45
+ },
+ "extract.exe": {
+  "score": 2.15,
+  "confidence": 0.29
+ },
+ "finger.exe": {
+  "score": 0.55,
+  "confidence": 0.74
+ },
+ "forfiles.exe": {
+  "score": 1.94,
+  "confidence": 0.46
+ },
+ "fsutil.exe": {
+  "score": 2.08,
+  "confidence": 0.41
+ },
+ "getmac.exe": {
+  "score": 2.11,
+  "confidence": 0.36
+ },
+ "gpresult.exe": {
+  "score": 1.93,
+  "confidence": 0.44
+ },
+ "help.exe": {
+  "score": 3.32,
+  "confidence": 0.35
+ },
+ "helpctr.exe": {
+  "score": 2.12,
+  "confidence": 0.41
+ },
+ "klist.exe": {
+  "score": 1.63,
+  "confidence": 0.5
+ },
+ "label.exe": {
+  "score": 1.92,
+  "confidence": 0.45
+ },
+ "logman.exe": {
+  "score": 1.89,
+  "confidence": 0.47
+ },
+ "lpr.exe": {
+  "score": 1.05,
+  "confidence": 0.48
+ },
+ "makecab.exe": {
+  "score": 1.94,
+  "confidence": 0.48
+ },
+ "manage-bde.exe": {
+  "score": 1.63,
+  "confidence": 0.54
+ },
+ "mount.exe": {
+  "score": 0.96,
+  "confidence": 0.54
+ },
+ "mountvol.exe": {
+  "score": 1.67,
+  "confidence": 0.57
+ },
+ "msdt.exe": {
+  "score": 1.34,
+  "confidence": 0.7
+ },
+ "msg.exe": {
+  "score": 2.03,
+  "confidence": 0.43
+ },
+ "netdom.exe": {
+  "score": 1.64,
+  "confidence": 0.48
+ },
+ "ntbackup.exe": {
+  "score": 2.47,
+  "confidence": 0.48
+ },
+ "openfiles.exe": {
+  "score": 1.44,
+  "confidence": 0.58
+ },
+ "pathping.exe": {
+  "score": 2.63,
+  "confidence": 0.44
+ },
+ "pktmon.exe": {
+  "score": 1.25,
+  "confidence": 0.64
+ },
+ "pnputil.exe": {
+  "score": 1.94,
+  "confidence": 0.43
+ },
+ "print.exe": {
+  "score": 2.41,
+  "confidence": 0.42
+ },
+ "query.exe": {
+  "score": 1.56,
+  "confidence": 0.46
+ },
+ "quser.exe": {
+  "score": 1.95,
+  "confidence": 0.46
+ },
+ "qwinsta.exe": {
+  "score": 1.48,
+  "confidence": 0.56
+ },
+ "recover.exe": {
+  "score": 1.83,
+  "confidence": 0.5
+ },
+ "replace.exe": {
+  "score": 2.06,
+  "confidence": 0.36
+ },
+ "rexec.exe": {
+  "score": 0.54,
+  "confidence": 0.72
+ },
+ "rsh.exe": {
+  "score": 0.48,
+  "confidence": 0.78
+ },
+ "secedit.exe": {
+  "score": 1.73,
+  "confidence": 0.52
+ },
+ "setspn.exe": {
+  "score": 1.21,
+  "confidence": 0.42
+ },
+ "sysmon.exe": {
+  "score": 1.45,
+  "confidence": 0.29
+ },
+ "takeown.exe": {
+  "score": 1.98,
+  "confidence": 0.44
+ },
+ "tftp.exe": {
+  "score": 1.97,
+  "confidence": 0.4
+ },
+ "tskill.exe": {
+  "score": 1.83,
+  "confidence": 0.46
+ },
+ "verifier.exe": {
+  "score": 1.35,
+  "confidence": 0.62
+ },
+ "vssadmin.exe": {
+  "score": 1.96,
+  "confidence": 0.4
+ },
+ "wbadmin.exe": {
+  "score": 1.93,
+  "confidence": 0.46
+ },
+ "wevtutil.exe": {
+  "score": 1.92,
+  "confidence": 0.48
+ },
+ "winnt.exe": {
+  "score": 1.86,
+  "confidence": 0.47
+ },
+ "winnt32.exe": {
+  "score": 1.93,
+  "confidence": 0.44
+ },
+ "winsat.exe": {
+  "score": 1.58,
+  "confidence": 0.59
+ },
+ "aspnet_compiler.exe": {
+  "score": 0.86,
+  "confidence": 0.58
+ },
+ "esentutl.exe": {
+  "score": 1.23,
+  "confidence": 0.62
+ },
+ "hh.exe": {
+  "score": 2.51,
+  "confidence": 0.16
+ },
+ "ilasm.exe": {
+  "score": 0.43,
+  "confidence": 0.78
+ },
+ "InstallUtil.exe": {
+  "score": 1.19,
+  "confidence": 0.64
+ },
+ "mshta.exe": {
+  "score": 2.06,
+  "confidence": 0.4
+ },
+ "ngen.exe": {
+  "score": 1.62,
+  "confidence": 0.57
+ },
+ "psr.exe": {
+  "score": 1.21,
+  "confidence": 0.68
+ },
+ "regasm.exe": {
+  "score": 1.25,
+  "confidence": 0.61
+ },
+ "runonce.exe": {
+  "score": 1.51,
+  "confidence": 0.61
+ },
+ "vbc.exe": {
+  "score": 1.23,
+  "confidence": 0.57
+ },
+ "wbemtest.exe": {
+  "score": 1.68,
+  "confidence": 0.53
+ },
+ "wsreset.exe": {
+  "score": 1.47,
+  "confidence": 0.56
+ },
+ "wuauclt.exe": {
+  "score": 1.83,
+  "confidence": 0.49
+ },
+ "odbcad32.exe": {
+  "score": 2.09,
+  "confidence": 0.39
+ },
+ "write.exe": {
+  "score": 2.16,
+  "confidence": 0.3
+ },
+ "desk.cpl": {
+  "score": 2.35,
+  "confidence": 0.31
+ },
+ "ieframe.dll": {
+  "score": 2.67,
+  "confidence": 0.43
+ },
+ "setupapi.dll": {
+  "score": 2.38,
+  "confidence": 0.52
+ },
+ "shdocvw.dll": {
+  "score": 1.91,
+  "confidence": 0.47
+ },
+ "comsvcs.dll": {
+  "score": 1.8,
+  "confidence": 0.5
+ },
+ "atl.dll": {
+  "score": 1.56,
+  "confidence": 0.44
+ },
+ "bcrypt.dll": {
+  "score": 2.41,
+  "confidence": 0.48
+ },
+ "cabinet.dll": {
+  "score": 1.86,
+  "confidence": 0.49
+ },
+ "cards.dll": {
+  "score": 1.13,
+  "confidence": 0.46
+ },
+ "combase.dll": {
+  "score": 2.15,
+  "confidence": 0.34
+ },
+ "crtdll.dll": {
+  "score": 2.13,
+  "confidence": 0.35
+ },
+ "crypt32.dll": {
+  "score": 2.8,
+  "confidence": 0.48
+ },
+ "dbgeng.dll": {
+  "score": 1.04,
+  "confidence": 0.48
+ },
+ "dbghelp.dll": {
+  "score": 2.07,
+  "confidence": 0.36
+ },
+ "dnsapi.dll": {
+  "score": 1.93,
+  "confidence": 0.45
+ },
+ "dwmapi.dll": {
+  "score": 1.99,
+  "confidence": 0.4
+ },
+ "esent.dll": {
+  "score": 1.46,
+  "confidence": 0.54
+ },
+ "hid.dll": {
+  "score": 1.33,
+  "confidence": 0.32
+ },
+ "imagehlp.dll": {
+  "score": 2.41,
+  "confidence": 0.54
+ },
+ "iphlpapi.dll": {
+  "score": 1.92,
+  "confidence": 0.46
+ },
+ "jscript.dll": {
+  "score": 2.14,
+  "confidence": 0.38
+ },
+ "kernelbase.dll": {
+  "score": 2.29,
+  "confidence": 0.44
+ },
+ "mapi32.dll": {
+  "score": 2.15,
+  "confidence": 0.38
+ },
+ "mscoree.dll": {
+  "score": 1.92,
+  "confidence": 0.44
+ },
+ "msgina.dll": {
+  "score": 1.88,
+  "confidence": 0.46
+ },
+ "msi.dll": {
+  "score": 1.84,
+  "confidence": 0.46
+ },
+ "msxml.dll": {
+  "score": 2.49,
+  "confidence": 0.43
+ },
+ "msxml3.dll": {
+  "score": 2.41,
+  "confidence": 0.24
+ },
+ "netapi32.dll": {
+  "score": 2.46,
+  "confidence": 0.47
+ },
+ "odbc32.dll": {
+  "score": 2.92,
+  "confidence": 0.48
+ },
+ "oleaut32.dll": {
+  "score": 3.0,
+  "confidence": 0.31
+ },
+ "psapi.dll": {
+  "score": 2.02,
+  "confidence": 0.4
+ },
+ "riched20.dll": {
+  "score": 2.06,
+  "confidence": 0.42
+ },
+ "rpcrt4.dll": {
+  "score": 2.33,
+  "confidence": 0.48
+ },
+ "schannel.dll": {
+  "score": 1.53,
+  "confidence": 0.6
+ },
+ "scrrun.dll": {
+  "score": 1.98,
+  "confidence": 0.44
+ },
+ "EXE2BIN.EXE": {
+  "score": 1.33,
+  "confidence": 0.57
+ },
+ "JOIN.EXE": {
+  "score": 1.48,
+  "confidence": 0.6
+ },
+ "KEYB.COM": {
+  "score": 1.85,
+  "confidence": 0.5
+ },
+ "SHARE.EXE": {
+  "score": 2.14,
+  "confidence": 0.44
+ },
+ "SYS.COM": {
+  "score": 2.39,
+  "confidence": 0.24
+ },
+ "COUNTRY.SYS": {
+  "score": 1.88,
+  "confidence": 0.48
+ },
+ "KEYBOARD.SYS": {
+  "score": 2.47,
+  "confidence": 0.5
+ },
+ "RAMDRIVE.SYS": {
+  "score": 2.64,
+  "confidence": 0.52
+ },
+ "LOGO.SYS": {
+  "score": 1.49,
+  "confidence": 0.46
+ },
+ "NTDETECT.COM": {
+  "score": 1.83,
+  "confidence": 0.5
+ },
+ "WIN.COM": {
+  "score": 3.6,
+  "confidence": 0.32
+ },
+ "thumbcache.db": {
+  "score": 0.83,
+  "confidence": 0.59
+ },
+ "CARDFILE.EXE": {
+  "score": 1.85,
+  "confidence": 0.44
+ },
+ "lmhosts": {
+  "score": 1.67,
+  "confidence": 0.55
+ },
+ "MOVE.EXE": {
+  "score": 2.37,
+  "confidence": 0.24
+ },
+ "ssh-agent.exe": {
+  "score": 0.45,
+  "confidence": 0.8
+ },
+ "winhlp32.exe": {
+  "score": 3.14,
+  "confidence": 0.3
+ },
+ "MSD.EXE": {
+  "score": 2.3,
+  "confidence": 0.43
+ },
+ "MSDOS.SYS": {
+  "score": 4.75,
+  "confidence": 0.53
+ },
+ "osk.exe": {
+  "score": 2.37,
+  "confidence": 0.49
+ },
+ "winload.exe": {
+  "score": 1.92,
+  "confidence": 0.46
+ },
+ "syskey.exe": {
+  "score": 1.41,
+  "confidence": 0.62
+ },
+ "DBLSPACE.EXE": {
+  "score": 2.21,
+  "confidence": 0.54
+ },
+ "MEMMAKER.EXE": {
+  "score": 2.32,
+  "confidence": 0.44
+ },
+ "MSBACKUP.EXE": {
+  "score": 2.2,
+  "confidence": 0.37
+ },
+ "shlwapi.dll": {
+  "score": 2.31,
+  "confidence": 0.47
+ },
+ "twain_32.dll": {
+  "score": 1.54,
+  "confidence": 0.54
+ },
+ "ucrtbase.dll": {
+  "score": 2.05,
+  "confidence": 0.38
+ },
+ "urlmon.dll": {
+  "score": 1.57,
+  "confidence": 0.6
+ },
+ "userenv.dll": {
+  "score": 1.81,
+  "confidence": 0.52
+ },
+ "uxtheme.dll": {
+  "score": 2.57,
+  "confidence": 0.47
+ },
+ "vbscript.dll": {
+  "score": 2.55,
+  "confidence": 0.44
+ },
+ "version.dll": {
+  "score": 2.41,
+  "confidence": 0.24
+ },
+ "winhttp.dll": {
+  "score": 2.12,
+  "confidence": 0.55
+ },
+ "winmm.dll": {
+  "score": 3.3,
+  "confidence": 0.42
+ },
+ "wsock32.dll": {
+  "score": 3.27,
+  "confidence": 0.46
+ },
+ "inetcpl.cpl": {
+  "score": 2.67,
+  "confidence": 0.46
+ },
+ "intl.cpl": {
+  "score": 2.39,
+  "confidence": 0.53
+ },
+ "joy.cpl": {
+  "score": 1.69,
+  "confidence": 0.55
+ },
+ "main.cpl": {
+  "score": 2.09,
+  "confidence": 0.38
+ },
+ "mmsys.cpl": {
+  "score": 2.7,
+  "confidence": 0.5
+ },
+ "powercfg.cpl": {
+  "score": 1.91,
+  "confidence": 0.49
+ },
+ "sysdm.cpl": {
+  "score": 2.63,
+  "confidence": 0.44
+ },
+ "timedate.cpl": {
+  "score": 2.12,
+  "confidence": 0.42
+ },
+ "LogonUI.exe": {
+  "score": 2.27,
+  "confidence": 0.54
+ },
+ "smss.exe": {
+  "score": 2.07,
+  "confidence": 0.48
+ },
+ "userinit.exe": {
+  "score": 2.68,
+  "confidence": 0.6
+ },
+ "ASSIGN.COM": {
+  "score": 1.74,
+  "confidence": 0.5
+ },
+ "BACKUP.COM": {
+  "score": 2.7,
+  "confidence": 0.48
+ },
+ "RESTORE.COM": {
+  "score": 2.5,
+  "confidence": 0.49
+ },
+ "SETVER.EXE": {
+  "score": 1.83,
+  "confidence": 0.48
+ },
+ "UNDELETE.EXE": {
+  "score": 2.89,
+  "confidence": 0.5
+ },
+ "UNFORMAT.COM": {
+  "score": 2.03,
+  "confidence": 0.38
+ },
+ "cour.ttf": {
+  "score": 2.07,
+  "confidence": 0.24
+ },
+ "webdings.ttf": {
+  "score": 2.71,
+  "confidence": 0.11
+ },
+ "symbol.ttf": {
+  "score": 2.9,
+  "confidence": 0.0
+ },
+ "impact.ttf": {
+  "score": 2.69,
+  "confidence": 0.0
+ },
+ "georgia.ttf": {
+  "score": 2.75,
+  "confidence": 0.05
+ },
+ "cambria.ttc": {
+  "score": 1.59,
+  "confidence": 0.48
+ },
+ "Candara.ttf": {
+  "score": 1.85,
+  "confidence": 0.42
+ },
+ "corbel.ttf": {
+  "score": 1.89,
+  "confidence": 0.36
+ },
+ "CascadiaCode.ttf": {
+  "score": 1.3,
+  "confidence": 0.37
+ },
+ "bahnschrift.ttf": {
+  "score": 2.01,
+  "confidence": 0.36
+ },
+ "lucon.ttf": {
+  "score": 2.08,
+  "confidence": 0.23
+ },
+ "marlett.ttf": {
+  "score": 2.17,
+  "confidence": 0.29
+ },
+ "gabriola.ttf": {
+  "score": 1.31,
+  "confidence": 0.56
+ },
+ "malgun.ttf": {
+  "score": 1.44,
+  "confidence": 0.57
+ },
+ "msgothic.ttc": {
+  "score": 1.31,
+  "confidence": 0.64
+ },
+ "meiryo.ttc": {
+  "score": 2.11,
+  "confidence": 0.39
+ },
+ "simsun.ttc": {
+  "score": 1.79,
+  "confidence": 0.5
+ },
+ "msyh.ttc": {
+  "score": 1.52,
+  "confidence": 0.58
+ },
+ "seguiemj.ttf": {
+  "score": 1.24,
+  "confidence": 0.63
+ },
+ "printui.dll": {
+  "score": 1.85,
+  "confidence": 0.49
+ },
+ "cdplayer.exe": {
+  "score": 1.76,
+  "confidence": 0.46
+ },
+ "clipbrd.exe": {
+  "score": 2.07,
+  "confidence": 0.42
+ },
+ "drwtsn32.exe": {
+  "score": 2.79,
+  "confidence": 0.44
+ },
+ "magnify.exe": {
+  "score": 2.78,
+  "confidence": 0.1
+ },
+ "dfrgui.exe": {
+  "score": 1.79,
+  "confidence": 0.48
+ },
+ "progman.exe": {
+  "score": 2.65,
+  "confidence": 0.46
+ },
+ "resmon.exe": {
+  "score": 2.13,
+  "confidence": 0.4
+ },
+ "sndrec32.exe": {
+  "score": 1.6,
+  "confidence": 0.6
+ },
+ "rstrui.exe": {
+  "score": 1.86,
+  "confidence": 0.5
+ },
+ "WINFILE.EXE": {
+  "score": 2.52,
+  "confidence": 0.48
+ },
+ "spoolsv.exe": {
+  "score": 2.72,
+  "confidence": 0.6
+ },
+ "mshearts.exe": {
+  "score": 1.67,
+  "confidence": 0.39
+ },
+ "spider.exe": {
+  "score": 0.74,
+  "confidence": 0.63
+ },
+ "ntdll.dll": {
+  "score": 3.02,
+  "confidence": 0.57
+ },
+ "gdi32.dll": {
+  "score": 4.17,
+  "confidence": 0.44
+ },
+ "win32k.sys": {
+  "score": 2.23,
+  "confidence": 0.5
+ },
+ "NTUSER.DAT": {
+  "score": 2.53,
+  "confidence": 0.54
+ },
+ "WinSxS": {
+  "score": 1.14,
+  "confidence": 0.58
+ },
+ "Briefcase": {
+  "score": 1.19,
+  "confidence": 0.6
+ },
+ "WerFault.exe": {
+  "score": 2.09,
+  "confidence": 0.4
+ },
+ "winresume.exe": {
+  "score": 1.43,
+  "confidence": 0.61
+ },
+ "SECURITY": {
+  "score": 0.77,
+  "confidence": 0.6
+ },
+ "DEFAULT": {
+  "score": 1.07,
+  "confidence": 0.48
+ },
+ "services": {
+  "score": 1.38,
+  "confidence": 0.3
+ },
+ "USER.DAT": {
+  "score": 2.38,
+  "confidence": 0.44
+ },
+ "$LogFile": {
+  "score": 1.2,
+  "confidence": 0.4
+ },
+ "$Boot": {
+  "score": 1.23,
+  "confidence": 0.38
+ },
+ "flattemp.exe": {
+  "score": 0.65,
+  "confidence": 0.66
+ },
+ "fondue.exe": {
+  "score": 0.41,
+  "confidence": 0.79
+ },
+ "freedisk.exe": {
+  "score": 1.44,
+  "confidence": 0.48
+ },
+ "fveupdate.exe": {
+  "score": 1.08,
+  "confidence": 0.62
+ },
+ "gettype.exe": {
+  "score": 1.41,
+  "confidence": 0.29
+ },
+ "gpfixup.exe": {
+  "score": 0.73,
+  "confidence": 0.66
+ },
+ "graftabl.com": {
+  "score": 1.17,
+  "confidence": 0.42
+ },
+ "ipxroute.exe": {
+  "score": 1.01,
+  "confidence": 0.64
+ },
+ "irftp.exe": {
+  "score": 1.14,
+  "confidence": 0.46
+ },
+ "jetpack.exe": {
+  "score": 0.23,
+  "confidence": 0.86
+ },
+ "ksetup.exe": {
+  "score": 0.9,
+  "confidence": 0.55
+ },
+ "ktmutil.exe": {
+  "score": 0.97,
+  "confidence": 0.52
+ },
+ "ktpass.exe": {
+  "score": 0.92,
+  "confidence": 0.53
+ },
+ "lodctr.exe": {
+  "score": 1.44,
+  "confidence": 0.57
+ },
+ "lpq.exe": {
+  "score": 0.91,
+  "confidence": 0.54
+ },
+ "macfile.exe": {
+  "score": 0.86,
+  "confidence": 0.55
+ },
+ "mapadmin.exe": {
+  "score": 0.78,
+  "confidence": 0.62
+ },
+ "mqbkup.exe": {
+  "score": 0.39,
+  "confidence": 0.82
+ },
+ "mqsvc.exe": {
+  "score": 0.76,
+  "confidence": 0.64
+ },
+ "mqtgsvc.exe": {
+  "score": 0.64,
+  "confidence": 0.66
+ },
+ "netcfg.exe": {
+  "score": 1.7,
+  "confidence": 0.49
+ },
+ "nfsadmin.exe": {
+  "score": 0.74,
+  "confidence": 0.65
+ },
+ "nfsshare.exe": {
+  "score": 0.48,
+  "confidence": 0.78
+ },
+ "nfsstat.exe": {
+  "score": 0.48,
+  "confidence": 0.8
+ },
+ "nlbmgr.exe": {
+  "score": 1.49,
+  "confidence": 0.54
+ },
+ "CBS.log": {
+  "score": 0.92,
+  "confidence": 0.52
+ },
+ "config": {
+  "score": 2.88,
+  "confidence": 0.0
+ },
+ "Recovery": {
+  "score": 0.74,
+  "confidence": 0.62
+ },
+ "Installer": {
+  "score": 1.06,
+  "confidence": 0.6
+ },
+ "assembly": {
+  "score": 1.35,
+  "confidence": 0.36
+ },
+ "Microsoft.NET": {
+  "score": 1.02,
+  "confidence": 0.48
+ },
+ "INF": {
+  "score": 2.0,
+  "confidence": 0.37
+ },
+ "atmadm.exe": {
+  "score": 0.2,
+  "confidence": 0.94
+ },
+ "autoconv.exe": {
+  "score": 0.7,
+  "confidence": 0.64
+ },
+ "autofmt.exe": {
+  "score": 1.14,
+  "confidence": 0.43
+ },
+ "bdehdcfg.exe": {
+  "score": 0.7,
+  "confidence": 0.66
+ },
+ "change.exe": {
+  "score": 1.13,
+  "confidence": 0.41
+ },
+ "chglogon.exe": {
+  "score": 1.18,
+  "confidence": 0.41
+ },
+ "chgport.exe": {
+  "score": 0.69,
+  "confidence": 0.66
+ },
+ "chgusr.exe": {
+  "score": 1.09,
+  "confidence": 0.44
+ },
+ "dcgpofix.exe": {
+  "score": 1.35,
+  "confidence": 0.54
+ },
+ "dfsdiag.exe": {
+  "score": 0.78,
+  "confidence": 0.61
+ },
+ "dfsrmig.exe": {
+  "score": 0.95,
+  "confidence": 0.52
+ },
+ "dfsutil.exe": {
+  "score": 1.01,
+  "confidence": 0.64
+ },
+ "diantz.exe": {
+  "score": 1.25,
+  "confidence": 0.57
+ },
+ "diskperf.exe": {
+  "score": 1.36,
+  "confidence": 0.61
+ },
+ "diskraid.exe": {
+  "score": 1.02,
+  "confidence": 0.48
+ },
+ "dispdiag.exe": {
+  "score": 0.85,
+  "confidence": 0.59
+ },
+ "dtrace.exe": {
+  "score": 0.33,
+  "confidence": 0.86
+ },
+ "evntcmd.exe": {
+  "score": 0.95,
+  "confidence": 0.53
+ },
+ "ntfrsutl.exe": {
+  "score": 1.15,
+  "confidence": 0.43
+ },
+ "pagefileconfig.vbs": {
+  "score": 0.72,
+  "confidence": 0.62
+ },
+ "pbadmin.exe": {
+  "score": 0.7,
+  "confidence": 0.64
+ },
+ "pnpunattend.exe": {
+  "score": 0.48,
+  "confidence": 0.76
+ },
+ "prncnfg.vbs": {
+  "score": 1.01,
+  "confidence": 0.52
+ },
+ "prndrvr.vbs": {
+  "score": 0.95,
+  "confidence": 0.55
+ },
+ "prnjobs.vbs": {
+  "score": 1.07,
+  "confidence": 0.45
+ },
+ "prnmngr.vbs": {
+  "score": 1.17,
+  "confidence": 0.64
+ },
+ "prnport.vbs": {
+  "score": 1.06,
+  "confidence": 0.6
+ },
+ "prnqctl.vbs": {
+  "score": 0.62,
+  "confidence": 0.71
+ },
+ "pubprn.vbs": {
+  "score": 0.79,
+  "confidence": 0.63
+ },
+ "pushprinterconnections.exe": {
+  "score": 0.88,
+  "confidence": 0.58
+ },
+ "pwlauncher.exe": {
+  "score": 0.74,
+  "confidence": 0.62
+ },
+ "qappsrv.exe": {
+  "score": 0.9,
+  "confidence": 0.53
+ },
+ "qprocess.exe": {
+  "score": 1.05,
+  "confidence": 0.43
+ },
+ "rdpsign.exe": {
+  "score": 0.97,
+  "confidence": 0.66
+ },
+ "refsutil.exe": {
+  "score": 0.49,
+  "confidence": 0.74
+ },
+ "regini.exe": {
+  "score": 1.22,
+  "confidence": 0.38
+ },
+ "relog.exe": {
+  "score": 1.09,
+  "confidence": 0.48
+ },
+ "repair-bde.exe": {
+  "score": 1.32,
+  "confidence": 0.63
+ },
+ "reset.exe": {
+  "score": 0.41,
+  "confidence": 0.8
+ },
+ "risetup.exe": {
+  "score": 0.85,
+  "confidence": 0.54
+ },
+ "rpcinfo.exe": {
+  "score": 0.88,
+  "confidence": 0.55
+ },
+ "rpcping.exe": {
+  "score": 1.22,
+  "confidence": 0.56
+ },
+ "rwinsta.exe": {
+  "score": 1.2,
+  "confidence": 0.41
+ },
+ "addinutil.exe": {
+  "score": 0.65,
+  "confidence": 0.68
+ },
+ "applaunch.exe": {
+  "score": 0.85,
+  "confidence": 0.57
+ },
+ "atbroker.exe": {
+  "score": 1.3,
+  "confidence": 0.66
+ },
+ "certoc.exe": {
+  "score": 0.88,
+  "confidence": 0.58
+ },
+ "cmdl32.exe": {
+  "score": 1.79,
+  "confidence": 0.44
+ },
+ "colorcpl.exe": {
+  "score": 2.13,
+  "confidence": 0.41
+ },
+ "ComputerDefaults.exe": {
+  "score": 0.32,
+  "confidence": 0.88
+ },
+ "CustomShellHost.exe": {
+  "score": 0.64,
+  "confidence": 0.7
+ },
+ "DataSvcUtil.exe": {
+  "score": 0.42,
+  "confidence": 0.8
+ },
+ "desktopimgdownldr.exe": {
+  "score": 0.75,
+  "confidence": 0.64
+ },
+ "DeviceCredentialDeployment.exe": {
+  "score": 0.48,
+  "confidence": 0.79
+ },
+ "dfsvc.exe": {
+  "score": 0.88,
+  "confidence": 0.58
+ },
+ "eudcedit.exe": {
+  "score": 1.86,
+  "confidence": 0.49
+ },
+ "extrac32.exe": {
+  "score": 1.68,
+  "confidence": 0.52
+ },
+ "fltMC.exe": {
+  "score": 1.23,
+  "confidence": 0.62
+ },
+ "gpscript.exe": {
+  "score": 0.87,
+  "confidence": 0.58
+ },
+ "IMEWDBLD.exe": {
+  "score": 0.25,
+  "confidence": 0.87
+ },
+ "ie4uinit.exe": {
+  "score": 1.03,
+  "confidence": 0.68
+ },
+ "ieexec.exe": {
+  "score": 0.99,
+  "confidence": 0.52
+ },
+ "InfDefaultInstall.exe": {
+  "score": 0.97,
+  "confidence": 0.64
+ },
+ "iscsicpl.exe": {
+  "score": 0.99,
+  "confidence": 0.5
+ },
+ "jsc.exe": {
+  "score": 0.75,
+  "confidence": 0.64
+ },
+ "ldifde.exe": {
+  "score": 1.48,
+  "confidence": 0.52
+ },
+ "mavinject.exe": {
+  "score": 1.0,
+  "confidence": 0.51
+ },
+ "Microsoft.Workflow.Compiler.exe": {
+  "score": 0.47,
+  "confidence": 0.76
+ },
+ "mofcomp.exe": {
+  "score": 1.34,
+  "confidence": 0.62
+ },
+ "ngentask.exe": {
+  "score": 1.7,
+  "confidence": 0.44
+ },
+ "odbcconf.exe": {
+  "score": 1.92,
+  "confidence": 0.47
+ },
+ "pcalua.exe": {
+  "score": 1.26,
+  "confidence": 0.62
+ },
+ "pcwrun.exe": {
+  "score": 0.6,
+  "confidence": 0.72
+ },
+ "PresentationHost.exe": {
+  "score": 1.09,
+  "confidence": 0.67
+ },
+ "PrintBrm.exe": {
+  "score": 1.06,
+  "confidence": 0.66
+ },
+ "provlaunch.exe": {
+  "score": 0.68,
+  "confidence": 0.67
+ },
+ "rasautou.exe": {
+  "score": 0.64,
+  "confidence": 0.71
+ },
+ "rdrleakdiag.exe": {
+  "score": 0.67,
+  "confidence": 0.68
+ },
+ "register-cimprovider.exe": {
+  "score": 0.9,
+  "confidence": 0.66
+ },
+ "regsvcs.exe": {
+  "score": 1.54,
+  "confidence": 0.58
+ },
+ "runexehelper.exe": {
+  "score": 0.86,
+  "confidence": 0.54
+ },
+ "runscripthelper.exe": {
+  "score": 0.71,
+  "confidence": 0.64
+ },
+ "scriptrunner.exe": {
+  "score": 0.77,
+  "confidence": 0.62
+ },
+ "setres.exe": {
+  "score": 0.49,
+  "confidence": 0.74
+ },
+ "SettingSyncHost.exe": {
+  "score": 1.14,
+  "confidence": 0.68
+ },
+ "sigverif.exe": {
+  "score": 1.74,
+  "confidence": 0.56
+ },
+ "stordiag.exe": {
+  "score": 0.57,
+  "confidence": 0.68
+ },
+ "SyncAppvPublishingServer.exe": {
+  "score": 0.76,
+  "confidence": 0.62
+ },
+ "ttdinject.exe": {
+  "score": 0.34,
+  "confidence": 0.83
+ },
+ "tttracer.exe": {
+  "score": 0.94,
+  "confidence": 0.52
+ },
+ "unregmp2.exe": {
+  "score": 1.05,
+  "confidence": 0.48
+ },
+ "verclsid.exe": {
+  "score": 1.26,
+  "confidence": 0.6
+ },
+ "wlrmdr.exe": {
+  "score": 0.95,
+  "confidence": 0.66
+ },
+ "scwcmd.exe": {
+  "score": 1.28,
+  "confidence": 0.6
+ },
+ "serverceipoptin.exe": {
+  "score": 0.36,
+  "confidence": 0.79
+ },
+ "servermanagercmd.exe": {
+  "score": 1.15,
+  "confidence": 0.43
+ },
+ "serverweroptin.exe": {
+  "score": 0.43,
+  "confidence": 0.8
+ },
+ "shadow.exe": {
+  "score": 1.48,
+  "confidence": 0.5
+ },
+ "showmount.exe": {
+  "score": 0.57,
+  "confidence": 0.71
+ },
+ "sxstrace.exe": {
+  "score": 1.11,
+  "confidence": 0.64
+ },
+ "sysocmgr.exe": {
+  "score": 1.15,
+  "confidence": 0.64
+ },
+ "tapicfg.exe": {
+  "score": 0.83,
+  "confidence": 0.6
+ },
+ "tcmsetup.exe": {
+  "score": 0.57,
+  "confidence": 0.74
+ },
+ "tlntadmn.exe": {
+  "score": 1.4,
+  "confidence": 0.6
+ },
+ "tpmtool.exe": {
+  "score": 0.49,
+  "confidence": 0.78
+ },
+ "tpmvscmgr.exe": {
+  "score": 0.83,
+  "confidence": 0.61
+ },
+ "tracerpt.exe": {
+  "score": 1.45,
+  "confidence": 0.6
+ },
+ "tscon.exe": {
+  "score": 1.19,
+  "confidence": 0.62
+ },
+ "tsdiscon.exe": {
+  "score": 1.46,
+  "confidence": 0.58
+ },
+ "tsecimp.exe": {
+  "score": 0.6,
+  "confidence": 0.7
+ },
+ "tsprof.exe": {
+  "score": 1.18,
+  "confidence": 0.61
+ },
+ "typeperf.exe": {
+  "score": 1.61,
+  "confidence": 0.52
+ },
+ "tzutil.exe": {
+  "score": 1.42,
+  "confidence": 0.58
+ },
+ "unlodctr.exe": {
+  "score": 1.04,
+  "confidence": 0.62
+ },
+ "waitfor.exe": {
+  "score": 1.6,
+  "confidence": 0.52
+ },
+ "wdsutil.exe": {
+  "score": 1.41,
+  "confidence": 0.58
+ },
+ "wecutil.exe": {
+  "score": 1.12,
+  "confidence": 0.64
+ },
+ "winrs.exe": {
+  "score": 1.74,
+  "confidence": 0.52
+ },
+ "WorkFolders.exe": {
+  "score": 0.83,
+  "confidence": 0.61
+ },
+ "xwizard.exe": {
+  "score": 1.19,
+  "confidence": 0.62
+ },
+ "setupugc.exe": {
+  "score": 0.5,
+  "confidence": 0.74
+ },
+ "advpack.dll": {
+  "score": 1.56,
+  "confidence": 0.58
+ },
+ "dfshim.dll": {
+  "score": 0.93,
+  "confidence": 0.7
+ },
+ "ieadvpack.dll": {
+  "score": 0.97,
+  "confidence": 0.65
+ },
+ "pcwutl.dll": {
+  "score": 0.59,
+  "confidence": 0.72
+ },
+ "scrobj.dll": {
+  "score": 1.24,
+  "confidence": 0.42
+ },
+ "shimgvw.dll": {
+  "score": 1.27,
+  "confidence": 0.67
+ },
+ "syssetup.dll": {
+  "score": 1.39,
+  "confidence": 0.61
+ },
+ "url.dll": {
+  "score": 1.41,
+  "confidence": 0.61
+ },
+ "zipfldr.dll": {
+  "score": 1.83,
+  "confidence": 0.5
+ },
+ "acledit.dll": {
+  "score": 0.9,
+  "confidence": 0.54
+ },
+ "aclui.dll": {
+  "score": 1.22,
+  "confidence": 0.64
+ },
+ "activeds.dll": {
+  "score": 0.93,
+  "confidence": 0.55
+ },
+ "activeds.tlb": {
+  "score": 0.99,
+  "confidence": 0.51
+ },
+ "actxprxy.dll": {
+  "score": 1.35,
+  "confidence": 0.62
+ },
+ "authz.dll": {
+  "score": 1.29,
+  "confidence": 0.62
+ },
+ "avicap32.dll": {
+  "score": 1.82,
+  "confidence": 0.48
+ },
+ "avifil32.dll": {
+  "score": 2.24,
+  "confidence": 0.31
+ },
+ "avrt.dll": {
+  "score": 0.89,
+  "confidence": 0.57
+ },
+ "batt.dll": {
+  "score": 1.04,
+  "confidence": 0.5
+ },
+ "bcp47langs.dll": {
+  "score": 0.67,
+  "confidence": 0.68
+ },
+ "bcryptprimitives.dll": {
+  "score": 1.6,
+  "confidence": 0.58
+ },
+ "bluetoothapis.dll": {
+  "score": 1.15,
+  "confidence": 0.68
+ },
+ "browseui.dll": {
+  "score": 1.75,
+  "confidence": 0.5
+ },
+ "bthci.dll": {
+  "score": 0.4,
+  "confidence": 0.82
+ },
+ "cfgmgr32.dll": {
+  "score": 1.86,
+  "confidence": 0.5
+ },
+ "clusapi.dll": {
+  "score": 1.32,
+  "confidence": 0.62
+ },
+ "comcat.dll": {
+  "score": 1.2,
+  "confidence": 0.57
+ },
+ "coml2.dll": {
+  "score": 1.83,
+  "confidence": 0.45
+ },
+ "compstui.dll": {
+  "score": 1.1,
+  "confidence": 0.62
+ },
+ "credui.dll": {
+  "score": 1.55,
+  "confidence": 0.56
+ },
+ "cryptdlg.dll": {
+  "score": 1.59,
+  "confidence": 0.56
+ },
+ "cryptdll.dll": {
+  "score": 1.15,
+  "confidence": 0.64
+ },
+ "cryptnet.dll": {
+  "score": 0.95,
+  "confidence": 0.68
+ },
+ "cryptui.dll": {
+  "score": 1.67,
+  "confidence": 0.6
+ },
+ "dciman32.dll": {
+  "score": 1.1,
+  "confidence": 0.58
+ },
+ "dcomp.dll": {
+  "score": 1.21,
+  "confidence": 0.64
+ },
+ "devmgr.dll": {
+  "score": 1.32,
+  "confidence": 0.52
+ },
+ "faultrep.dll": {
+  "score": 1.28,
+  "confidence": 0.66
+ },
+ "feclient.dll": {
+  "score": 0.93,
+  "confidence": 0.55
+ },
+ "fltlib.dll": {
+  "score": 1.04,
+  "confidence": 0.5
+ },
+ "fmifs.dll": {
+  "score": 1.03,
+  "confidence": 0.67
+ },
+ "fontsub.dll": {
+  "score": 1.29,
+  "confidence": 0.64
+ },
+ "framedyn.dll": {
+  "score": 1.13,
+  "confidence": 0.44
+ },
+ "fusion.dll": {
+  "score": 1.53,
+  "confidence": 0.52
+ },
+ "getuname.dll": {
+  "score": 0.63,
+  "confidence": 0.72
+ },
+ "hhctrl.ocx": {
+  "score": 1.65,
+  "confidence": 0.56
+ },
+ "hlink.dll": {
+  "score": 1.06,
+  "confidence": 0.62
+ },
+ "hnetcfg.dll": {
+  "score": 1.21,
+  "confidence": 0.66
+ },
+ "httpapi.dll": {
+  "score": 1.41,
+  "confidence": 0.58
+ },
+ "iccvid.dll": {
+  "score": 1.29,
+  "confidence": 0.59
+ },
+ "icmp.dll": {
+  "score": 1.83,
+  "confidence": 0.44
+ },
+ "ieproxy.dll": {
+  "score": 1.91,
+  "confidence": 0.46
+ },
+ "iernonce.dll": {
+  "score": 0.86,
+  "confidence": 0.58
+ },
+ "ifmon.dll": {
+  "score": 0.56,
+  "confidence": 0.74
+ },
+ "imaadp32.acm": {
+  "score": 1.14,
+  "confidence": 0.6
+ },
+ "inetcomm.dll": {
+  "score": 1.62,
+  "confidence": 0.55
+ },
+ "inetmib1.dll": {
+  "score": 1.03,
+  "confidence": 0.68
+ },
+ "initpki.dll": {
+  "score": 0.69,
+  "confidence": 0.67
+ },
+ "inseng.dll": {
+  "score": 1.27,
+  "confidence": 0.56
+ },
+ "iologmsg.dll": {
+  "score": 0.85,
+  "confidence": 0.61
+ },
+ "iprtprio.dll": {
+  "score": 0.95,
+  "confidence": 0.54
+ },
+ "itircl.dll": {
+  "score": 0.99,
+  "confidence": 0.51
+ },
+ "itss.dll": {
+  "score": 1.46,
+  "confidence": 0.61
+ },
+ "jsproxy.dll": {
+  "score": 0.95,
+  "confidence": 0.52
+ },
+ "l3codeca.acm": {
+  "score": 1.52,
+  "confidence": 0.53
+ },
+ "loadperf.dll": {
+  "score": 1.25,
+  "confidence": 0.64
+ },
+ "lpk.dll": {
+  "score": 1.48,
+  "confidence": 0.62
+ },
+ "lsasrv.dll": {
+  "score": 1.99,
+  "confidence": 0.44
+ },
+ "lz32.dll": {
+  "score": 1.77,
+  "confidence": 0.48
+ },
+ "mciavi32.dll": {
+  "score": 1.95,
+  "confidence": 0.43
+ },
+ "mcicda.dll": {
+  "score": 1.36,
+  "confidence": 0.62
+ },
+ "mciqtz32.dll": {
+  "score": 1.3,
+  "confidence": 0.54
+ },
+ "mciseq.dll": {
+  "score": 1.01,
+  "confidence": 0.5
+ },
+ "mciwave.dll": {
+  "score": 1.58,
+  "confidence": 0.55
+ },
+ "mgmtapi.dll": {
+  "score": 1.5,
+  "confidence": 0.54
+ },
+ "mlang.dll": {
+  "score": 1.38,
+  "confidence": 0.64
+ },
+ "mmdevapi.dll": {
+  "score": 1.78,
+  "confidence": 0.54
+ },
+ "mmdrv.dll": {
+  "score": 0.78,
+  "confidence": 0.64
+ },
+ "modemui.dll": {
+  "score": 1.38,
+  "confidence": 0.6
+ },
+ "mpr.dll": {
+  "score": 1.72,
+  "confidence": 0.52
+ },
+ "mprapi.dll": {
+  "score": 1.04,
+  "confidence": 0.63
+ },
+ "msacm32.dll": {
+  "score": 1.87,
+  "confidence": 0.49
+ },
+ "msacm32.drv": {
+  "score": 1.31,
+  "confidence": 0.64
+ },
+ "msadp32.acm": {
+  "score": 0.98,
+  "confidence": 0.64
+ },
+ "msafd.dll": {
+  "score": 1.23,
+  "confidence": 0.58
+ },
+ "mscat32.dll": {
+  "score": 1.91,
+  "confidence": 0.43
+ },
+ "mscms.dll": {
+  "score": 0.91,
+  "confidence": 0.54
+ },
+ "msftedit.dll": {
+  "score": 1.58,
+  "confidence": 0.54
+ },
+ "msg711.acm": {
+  "score": 0.71,
+  "confidence": 0.66
+ },
+ "msgsm32.acm": {
+  "score": 1.36,
+  "confidence": 0.6
+ },
+ "mshtml.tlb": {
+  "score": 1.07,
+  "confidence": 0.64
+ },
+ "msimg32.dll": {
+  "score": 2.4,
+  "confidence": 0.28
+ },
+ "msimtf.dll": {
+  "score": 0.88,
+  "confidence": 0.56
+ },
+ "msisip.dll": {
+  "score": 1.12,
+  "confidence": 0.46
+ },
+ "msisys.ocx": {
+  "score": 1.07,
+  "confidence": 0.47
+ },
+ "msnet32.dll": {
+  "score": 1.39,
+  "confidence": 0.61
+ },
+ "mspatcha.dll": {
+  "score": 1.22,
+  "confidence": 0.57
+ },
+ "msports.dll": {
+  "score": 0.67,
+  "confidence": 0.69
+ },
+ "msrle32.dll": {
+  "score": 1.8,
+  "confidence": 0.47
+ },
+ "mssign32.dll": {
+  "score": 1.71,
+  "confidence": 0.43
+ },
+ "mssip32.dll": {
+  "score": 1.81,
+  "confidence": 0.46
+ },
+ "mstask.dll": {
+  "score": 1.81,
+  "confidence": 0.51
+ },
+ "msv1_0.dll": {
+  "score": 1.81,
+  "confidence": 0.47
+ },
+ "msvcrt20.dll": {
+  "score": 1.8,
+  "confidence": 0.45
+ },
+ "msvcrt40.dll": {
+  "score": 1.92,
+  "confidence": 0.38
+ },
+ "msvfw32.dll": {
+  "score": 2.06,
+  "confidence": 0.39
+ },
+ "msvidc32.dll": {
+  "score": 1.95,
+  "confidence": 0.44
+ },
+ "mswsock.dll": {
+  "score": 2.09,
+  "confidence": 0.42
+ },
+ "msxml2.dll": {
+  "score": 2.42,
+  "confidence": 0.43
+ },
+ "msxml3r.dll": {
+  "score": 1.39,
+  "confidence": 0.54
+ },
+ "msxml6.dll": {
+  "score": 2.06,
+  "confidence": 0.4
+ },
+ "mycomput.dll": {
+  "score": 1.5,
+  "confidence": 0.48
+ },
+ "ncrypt.dll": {
+  "score": 1.38,
+  "confidence": 0.62
+ },
+ "nddeapi.dll": {
+  "score": 0.79,
+  "confidence": 0.62
+ },
+ "netcfgx.dll": {
+  "score": 1.23,
+  "confidence": 0.65
+ },
+ "netevent.dll": {
+  "score": 0.86,
+  "confidence": 0.6
+ },
+ "netid.dll": {
+  "score": 1.2,
+  "confidence": 0.62
+ },
+ "netmsg.dll": {
+  "score": 1.32,
+  "confidence": 0.61
+ },
+ "netutils.dll": {
+  "score": 1.42,
+  "confidence": 0.57
+ },
+ "newdev.dll": {
+  "score": 1.46,
+  "confidence": 0.58
+ },
+ "npptools.dll": {
+  "score": 1.01,
+  "confidence": 0.5
+ },
+ "ntdsapi.dll": {
+  "score": 1.41,
+  "confidence": 0.54
+ },
+ "ntlanman.dll": {
+  "score": 1.5,
+  "confidence": 0.55
+ },
+ "ntmarta.dll": {
+  "score": 1.3,
+  "confidence": 0.57
+ },
+ "objsel.dll": {
+  "score": 1.49,
+  "confidence": 0.52
+ },
+ "odbccp32.dll": {
+  "score": 2.05,
+  "confidence": 0.4
+ },
+ "oleacc.dll": {
+  "score": 1.33,
+  "confidence": 0.62
+ },
+ "olecli32.dll": {
+  "score": 1.62,
+  "confidence": 0.5
+ },
+ "oledlg.dll": {
+  "score": 1.62,
+  "confidence": 0.56
+ },
+ "olepro32.dll": {
+  "score": 2.02,
+  "confidence": 0.38
+ },
+ "olesvr32.dll": {
+  "score": 2.07,
+  "confidence": 0.31
+ },
+ "olethk32.dll": {
+  "score": 1.56,
+  "confidence": 0.42
+ },
+ "pdh.dll": {
+  "score": 1.39,
+  "confidence": 0.59
+ },
+ "pidgen.dll": {
+  "score": 1.32,
+  "confidence": 0.63
+ },
+ "powrprof.dll": {
+  "score": 1.83,
+  "confidence": 0.52
+ },
+ "profmap.dll": {
+  "score": 0.92,
+  "confidence": 0.52
+ },
+ "propsys.dll": {
+  "score": 1.4,
+  "confidence": 0.64
+ },
+ "pstorec.dll": {
+  "score": 1.0,
+  "confidence": 0.65
+ },
+ "qmgr.dll": {
+  "score": 1.24,
+  "confidence": 0.6
+ },
+ "qmgrprxy.dll": {
+  "score": 0.86,
+  "confidence": 0.57
+ },
+ "query.dll": {
+  "score": 1.31,
+  "confidence": 0.32
+ },
+ "rasadhlp.dll": {
+  "score": 0.76,
+  "confidence": 0.62
+ },
+ "rasapi32.dll": {
+  "score": 1.59,
+  "confidence": 0.56
+ },
+ "rasdlg.dll": {
+  "score": 1.08,
+  "confidence": 0.66
+ },
+ "rasman.dll": {
+  "score": 0.99,
+  "confidence": 0.5
+ },
+ "regapi.dll": {
+  "score": 1.13,
+  "confidence": 0.6
+ },
+ "resutils.dll": {
+  "score": 0.95,
+  "confidence": 0.52
+ },
+ "riched32.dll": {
+  "score": 2.55,
+  "confidence": 0.44
+ },
+ "rsabase.dll": {
+  "score": 0.86,
+  "confidence": 0.54
+ },
+ "rsaenh.dll": {
+  "score": 1.26,
+  "confidence": 0.62
+ },
+ "rtworkq.dll": {
+  "score": 1.0,
+  "confidence": 0.51
+ },
+ "samlib.dll": {
+  "score": 1.24,
+  "confidence": 0.61
+ },
+ "samsrv.dll": {
+  "score": 1.01,
+  "confidence": 0.51
+ },
+ "sccbase.dll": {
+  "score": 0.9,
+  "confidence": 0.56
+ },
+ "secur32.dll": {
+  "score": 2.72,
+  "confidence": 0.45
+ },
+ "security.dll": {
+  "score": 0.51,
+  "confidence": 0.74
+ },
+ "sensapi.dll": {
+  "score": 1.1,
+  "confidence": 0.68
+ },
+ "serialui.dll": {
+  "score": 0.9,
+  "confidence": 0.57
+ },
+ "sfc.dll": {
+  "score": 2.46,
+  "confidence": 0.52
+ },
+ "sfc_os.dll": {
+  "score": 1.05,
+  "confidence": 0.65
+ },
+ "sfcfiles.dll": {
+  "score": 1.26,
+  "confidence": 0.61
+ },
+ "shcore.dll": {
+  "score": 1.55,
+  "confidence": 0.6
+ },
+ "shdoclc.dll": {
+  "score": 1.28,
+  "confidence": 0.62
+ },
+ "shfolder.dll": {
+  "score": 1.63,
+  "confidence": 0.55
+ },
+ "slbcsp.dll": {
+  "score": 0.74,
+  "confidence": 0.64
+ },
+ "sndblst.dll": {
+  "score": 1.05,
+  "confidence": 0.62
+ },
+ "snmpapi.dll": {
+  "score": 1.41,
+  "confidence": 0.56
+ },
+ "softpub.dll": {
+  "score": 0.63,
+  "confidence": 0.69
+ },
+ "srclient.dll": {
+  "score": 0.76,
+  "confidence": 0.64
+ },
+ "sspicli.dll": {
+  "score": 1.53,
+  "confidence": 0.57
+ },
+ "stdole2.tlb": {
+  "score": 0.95,
+  "confidence": 0.53
+ },
+ "stdole32.tlb": {
+  "score": 1.1,
+  "confidence": 0.62
+ },
+ "winscard.dll": {
+  "score": 0.7,
+  "confidence": 0.66
+ },
+ "winsta.dll": {
+  "score": 1.57,
+  "confidence": 0.55
+ },
+ "wintrust.dll": {
+  "score": 2.01,
+  "confidence": 0.45
+ },
+ "winusb.dll": {
+  "score": 2.02,
+  "confidence": 0.41
+ },
+ "wlanapi.dll": {
+  "score": 1.32,
+  "confidence": 0.63
+ },
+ "wldap32.dll": {
+  "score": 2.08,
+  "confidence": 0.4
+ },
+ "wlnotify.dll": {
+  "score": 0.92,
+  "confidence": 0.54
+ },
+ "wmi.dll": {
+  "score": 1.96,
+  "confidence": 0.45
+ },
+ "wmiutils.dll": {
+  "score": 1.16,
+  "confidence": 0.41
+ },
+ "wmvcore.dll": {
+  "score": 0.99,
+  "confidence": 0.66
+ },
+ "ws2help.dll": {
+  "score": 1.4,
+  "confidence": 0.61
+ },
+ "wshirda.dll": {
+  "score": 0.64,
+  "confidence": 0.7
+ },
+ "wshom.ocx": {
+  "score": 1.68,
+  "confidence": 0.51
+ },
+ "wshtcpip.dll": {
+  "score": 1.81,
+  "confidence": 0.46
+ },
+ "wtsapi32.dll": {
+  "score": 1.52,
+  "confidence": 0.58
+ },
+ "wuapi.dll": {
+  "score": 1.44,
+  "confidence": 0.56
+ },
+ "xinput9_1_0.dll": {
+  "score": 1.53,
+  "confidence": 0.48
+ },
+ "xmllite.dll": {
+  "score": 1.4,
+  "confidence": 0.62
+ },
+ "xolehlp.dll": {
+  "score": 1.26,
+  "confidence": 0.62
+ },
+ "access.cpl": {
+  "score": 2.43,
+  "confidence": 0.44
+ },
+ "bthprops.cpl": {
+  "score": 1.26,
+  "confidence": 0.67
+ },
+ "hdwwiz.cpl": {
+  "score": 1.65,
+  "confidence": 0.55
+ },
+ "hotplug.dll": {
+  "score": 0.74,
+  "confidence": 0.62
+ },
+ "input.dll": {
+  "score": 0.8,
+  "confidence": 0.61
+ },
+ "liccpa.cpl": {
+  "score": 1.07,
+  "confidence": 0.46
+ },
+ "sti.dll": {
+  "score": 1.03,
+  "confidence": 0.5
+ },
+ "storprop.dll": {
+  "score": 0.95,
+  "confidence": 0.68
+ },
+ "streamci.dll": {
+  "score": 0.66,
+  "confidence": 0.66
+ },
+ "sxs.dll": {
+  "score": 1.57,
+  "confidence": 0.56
+ },
+ "t2embed.dll": {
+  "score": 0.78,
+  "confidence": 0.6
+ },
+ "tapi32.dll": {
+  "score": 1.71,
+  "confidence": 0.56
+ },
+ "tapiui.dll": {
+  "score": 1.23,
+  "confidence": 0.66
+ },
+ "tbs.dll": {
+  "score": 0.92,
+  "confidence": 0.54
+ },
+ "themeui.dll": {
+  "score": 1.37,
+  "confidence": 0.62
+ },
+ "traffic.dll": {
+  "score": 0.8,
+  "confidence": 0.58
+ },
+ "ufat.dll": {
+  "score": 0.72,
+  "confidence": 0.64
+ },
+ "uiautomationcore.dll": {
+  "score": 1.13,
+  "confidence": 0.67
+ },
+ "untfs.dll": {
+  "score": 0.85,
+  "confidence": 0.6
+ },
+ "updspapi.dll": {
+  "score": 0.93,
+  "confidence": 0.54
+ },
+ "usp10.dll": {
+  "score": 1.47,
+  "confidence": 0.6
+ },
+ "verifier.dll": {
+  "score": 1.17,
+  "confidence": 0.6
+ },
+ "vssapi.dll": {
+  "score": 1.03,
+  "confidence": 0.63
+ },
+ "wbemdisp.dll": {
+  "score": 1.04,
+  "confidence": 0.64
+ },
+ "wbemprox.dll": {
+  "score": 1.05,
+  "confidence": 0.64
+ },
+ "wdmaud.drv": {
+  "score": 1.28,
+  "confidence": 0.62
+ },
+ "wevtapi.dll": {
+  "score": 1.31,
+  "confidence": 0.65
+ },
+ "windowscodecs.dll": {
+  "score": 1.49,
+  "confidence": 0.6
+ },
+ "windowscodecsext.dll": {
+  "score": 1.1,
+  "confidence": 0.66
+ },
+ "winfax.dll": {
+  "score": 1.29,
+  "confidence": 0.66
+ },
+ "wing32.dll": {
+  "score": 2.62,
+  "confidence": 0.04
+ },
+ "odbccp32.cpl": {
+  "score": 1.68,
+  "confidence": 0.56
+ },
+ "telephon.cpl": {
+  "score": 1.84,
+  "confidence": 0.49
+ },
+ "bootok.exe": {
+  "score": 1.15,
+  "confidence": 0.41
+ },
+ "conime.exe": {
+  "score": 1.17,
+  "confidence": 0.63
+ },
+ "audiosrv.dll": {
+  "score": 1.42,
+  "confidence": 0.61
+ },
+ "browser.dll": {
+  "score": 0.59,
+  "confidence": 0.7
+ },
+ "dhcpcsvc.dll": {
+  "score": 1.63,
+  "confidence": 0.55
+ },
+ "dnsrslvr.dll": {
+  "score": 1.58,
+  "confidence": 0.56
+ },
+ "eventlog.dll": {
+  "score": 2.51,
+  "confidence": 0.52
+ },
+ "netlogon.dll": {
+  "score": 1.93,
+  "confidence": 0.45
+ },
+ "rpcss.dll": {
+  "score": 1.97,
+  "confidence": 0.44
+ },
+ "schedsvc.dll": {
+  "score": 1.15,
+  "confidence": 0.66
+ },
+ "seclogon.dll": {
+  "score": 1.41,
+  "confidence": 0.61
+ },
+ "shsvcs.dll": {
+  "score": 1.66,
+  "confidence": 0.51
+ },
+ "srvsvc.dll": {
+  "score": 1.37,
+  "confidence": 0.58
+ },
+ "tcpsvcs.exe": {
+  "score": 1.56,
+  "confidence": 0.58
+ },
+ "tftpd.exe": {
+  "score": 0.8,
+  "confidence": 0.62
+ },
+ "umpnpmgr.dll": {
+  "score": 0.93,
+  "confidence": 0.54
+ },
+ "w32time.dll": {
+  "score": 1.69,
+  "confidence": 0.57
+ },
+ "wkssvc.dll": {
+  "score": 1.21,
+  "confidence": 0.65
+ },
+ "wlansvc.dll": {
+  "score": 1.64,
+  "confidence": 0.56
+ },
+ "wmisvc.dll": {
+  "score": 1.58,
+  "confidence": 0.51
+ },
+ "wuauserv.dll": {
+  "score": 1.78,
+  "confidence": 0.51
+ },
+ "FASTOPEN.EXE": {
+  "score": 1.35,
+  "confidence": 0.64
+ },
+ "FILESYS.EXE": {
+  "score": 1.44,
+  "confidence": 0.55
+ },
+ "MIRROR.COM": {
+  "score": 1.89,
+  "confidence": 0.4
+ },
+ "MSAV.EXE": {
+  "score": 1.81,
+  "confidence": 0.46
+ },
+ "MSHERC.COM": {
+  "score": 1.36,
+  "confidence": 0.56
+ },
+ "POWER.EXE": {
+  "score": 1.77,
+  "confidence": 0.42
+ },
+ "SIZER.EXE": {
+  "score": 1.76,
+  "confidence": 0.1
+ },
+ "VSAFE.COM": {
+  "score": 2.05,
+  "confidence": 0.34
+ },
+ "trebuc.ttf": {
+  "score": 2.21,
+  "confidence": 0.14
+ },
+ "constan.ttf": {
+  "score": 1.88,
+  "confidence": 0.3
+ },
+ "l_10646.ttf": {
+  "score": 1.3,
+  "confidence": 0.35
+ },
+ "micross.ttf": {
+  "score": 1.72,
+  "confidence": 0.12
+ },
+ "ebrima.ttf": {
+  "score": 1.36,
+  "confidence": 0.55
+ },
+ "gadugi.ttf": {
+  "score": 1.37,
+  "confidence": 0.58
+ },
+ "estre.ttf": {
+  "score": 0.57,
+  "confidence": 0.72
+ },
+ "sylfaen.ttf": {
+  "score": 1.43,
+  "confidence": 0.56
+ },
+ "msmincho.ttc": {
+  "score": 1.15,
+  "confidence": 0.64
+ },
+ "simhei.ttf": {
+  "score": 1.86,
+  "confidence": 0.48
+ },
+ "segmdl2.ttf": {
+  "score": 1.08,
+  "confidence": 0.68
+ },
+ "SegoeIcons.ttf": {
+  "score": 1.33,
+  "confidence": 0.6
+ },
+ "seguisym.ttf": {
+  "score": 1.83,
+  "confidence": 0.44
+ },
+ "console.dll": {
+  "score": 2.03,
+  "confidence": 0.34
+ },
+ "usrmgr.exe": {
+  "score": 2.08,
+  "confidence": 0.36
+ },
+ "CALENDAR.EXE": {
+  "score": 2.45,
+  "confidence": 0.21
+ },
+ "dvdplay.exe": {
+  "score": 1.17,
+  "confidence": 0.4
+ },
+ "mkcompat.exe": {
+  "score": 0.72,
+  "confidence": 0.65
+ },
+ "quickassist.exe": {
+  "score": 1.39,
+  "confidence": 0.48
+ },
+ "quikview.exe": {
+  "score": 1.97,
+  "confidence": 0.44
+ },
+ "StikyNot.exe": {
+  "score": 1.69,
+  "confidence": 0.48
+ },
+ "WFS.exe": {
+  "score": 0.55,
+  "confidence": 0.72
+ },
+ "mblctr.exe": {
+  "score": 0.87,
+  "confidence": 0.58
+ },
+ "msra.exe": {
+  "score": 2.08,
+  "confidence": 0.39
+ },
+ "SELECT.EXE": {
+  "score": 1.14,
+  "confidence": 0.46
+ },
+ "swapfile.sys": {
+  "score": 1.88,
+  "confidence": 0.48
+ },
+ "SELECT.COM": {
+  "score": 1.11,
+  "confidence": 0.44
+ },
+ "pala.ttf": {
+  "score": 1.44,
+  "confidence": 0.28
+ },
+ "framd.ttf": {
+  "score": 1.44,
+  "confidence": 0.27
+ },
+ "euphemia.ttf": {
+  "score": 1.19,
+  "confidence": 0.43
+ },
+ "gautami.ttf": {
+  "score": 1.0,
+  "confidence": 0.49
+ },
+ "Inkfree.ttf": {
+  "score": 1.63,
+  "confidence": 0.45
+ },
+ "javatext.ttf": {
+  "score": 1.08,
+  "confidence": 0.44
+ },
+ "kalinga.ttf": {
+  "score": 1.35,
+  "confidence": 0.57
+ },
+ "kartika.ttf": {
+  "score": 1.37,
+  "confidence": 0.52
+ },
+ "kokila.ttf": {
+  "score": 0.7,
+  "confidence": 0.65
+ },
+ "latha.ttf": {
+  "score": 0.94,
+  "confidence": 0.55
+ },
+ "mangal.ttf": {
+  "score": 1.62,
+  "confidence": 0.48
+ },
+ "raavi.ttf": {
+  "score": 1.27,
+  "confidence": 0.58
+ },
+ "shruti.ttf": {
+  "score": 1.17,
+  "confidence": 0.4
+ },
+ "tunga.ttf": {
+  "score": 0.8,
+  "confidence": 0.58
+ },
+ "utsaah.ttf": {
+  "score": 0.41,
+  "confidence": 0.81
+ },
+ "vani.ttf": {
+  "score": 1.59,
+  "confidence": 0.42
+ },
+ "vijaya.ttf": {
+  "score": 0.85,
+  "confidence": 0.58
+ },
+ "GRAPHICS.COM": {
+  "score": 1.82,
+  "confidence": 0.46
+ },
+ "IFSFUNC.EXE": {
+  "score": 0.81,
+  "confidence": 0.62
+ },
+ "NLSFUNC.EXE": {
+  "score": 1.19,
+  "confidence": 0.63
+ },
+ "DISPLAY.SYS": {
+  "score": 1.99,
+  "confidence": 0.44
+ },
+ "DRIVER.SYS": {
+  "score": 2.63,
+  "confidence": 0.54
+ },
+ "PRINTER.SYS": {
+  "score": 1.92,
+  "confidence": 0.48
+ },
+ "VDISK.SYS": {
+  "score": 2.33,
+  "confidence": 0.52
+ },
+ "XMA2EMS.SYS": {
+  "score": 0.71,
+  "confidence": 0.65
+ },
+ "XMAEM.SYS": {
+  "score": 0.91,
+  "confidence": 0.55
+ },
+ "SULFNBK.EXE": {
+  "score": 0.96,
+  "confidence": 0.54
+ },
+ "DRVSPACE.EXE": {
+  "score": 1.98,
+  "confidence": 0.45
+ },
+ "jdbgmgr.exe": {
+  "score": 1.31,
+  "confidence": 0.52
+ },
+ "pax.exe": {
+  "score": 0.78,
+  "confidence": 0.6
+ },
+ "REVERSI.EXE": {
+  "score": 2.12,
+  "confidence": 0.33
+ },
+ "sysedit.exe": {
+  "score": 2.36,
+  "confidence": 0.51
+ },
+ "unidrv.dll": {
+  "score": 1.31,
+  "confidence": 0.65
+ },
+ "DONKEY.BAS": {
+  "score": 1.58,
+  "confidence": 0.4
+ },
+ "IBMBIO.COM": {
+  "score": 2.04,
+  "confidence": 0.4
+ },
+ "IBMDOS.COM": {
+  "score": 1.58,
+  "confidence": 0.53
+ },
+ "iexpress.exe": {
+  "score": 2.15,
+  "confidence": 0.58
+ },
+ "ia64ldr.efi": {
+  "score": 0.52,
+  "confidence": 0.75
+ },
+ "FASTHELP.EXE": {
+  "score": 1.08,
+  "confidence": 0.48
+ },
+ "INTERSVR.EXE": {
+  "score": 1.14,
+  "confidence": 0.59
+ },
+ "INTERLNK.EXE": {
+  "score": 1.24,
+  "confidence": 0.66
+ },
+ "LOADFIX.COM": {
+  "score": 1.69,
+  "confidence": 0.52
+ },
+ "vrinda.ttf": {
+  "score": 0.93,
+  "confidence": 0.55
+ },
+ "aparaj.ttf": {
+  "score": 1.35,
+  "confidence": 0.53
+ },
+ "Shonar.ttc": {
+  "score": 0.96,
+  "confidence": 0.54
+ },
+ "Nirmala.ttf": {
+  "score": 1.21,
+  "confidence": 0.58
+ },
+ "iskpota.ttf": {
+  "score": 1.09,
+  "confidence": 0.44
+ },
+ "daunpenh.ttf": {
+  "score": 0.76,
+  "confidence": 0.62
+ },
+ "moolbor.ttf": {
+  "score": 1.68,
+  "confidence": 0.19
+ },
+ "KhmerUI.ttf": {
+  "score": 0.86,
+  "confidence": 0.56
+ },
+ "LaoUI.ttf": {
+  "score": 1.65,
+  "confidence": 0.41
+ },
+ "dokchamp.ttf": {
+  "score": 1.06,
+  "confidence": 0.44
+ },
+ "leelawad.ttf": {
+  "score": 1.27,
+  "confidence": 0.36
+ },
+ "LeelawUI.ttf": {
+  "score": 1.84,
+  "confidence": 0.1
+ },
+ "angsana.ttc": {
+  "score": 0.84,
+  "confidence": 0.6
+ },
+ "browalia.ttc": {
+  "score": 0.5,
+  "confidence": 0.72
+ },
+ "cordia.ttc": {
+  "score": 1.42,
+  "confidence": 0.52
+ },
+ "upcdl.ttf": {
+  "score": 0.67,
+  "confidence": 0.68
+ },
+ "upcel.ttf": {
+  "score": 0.94,
+  "confidence": 0.55
+ },
+ "upcfl.ttf": {
+  "score": 0.7,
+  "confidence": 0.66
+ },
+ "upcil.ttf": {
+  "score": 1.59,
+  "confidence": 0.19
+ },
+ "upcjl.ttf": {
+  "score": 0.34,
+  "confidence": 0.82
+ },
+ "upckl.ttf": {
+  "score": 0.92,
+  "confidence": 0.57
+ },
+ "upcll.ttf": {
+  "score": 0.78,
+  "confidence": 0.6
+ },
+ "ahronbd.ttf": {
+  "score": 1.76,
+  "confidence": 0.09
+ },
+ "david.ttf": {
+  "score": 1.9,
+  "confidence": 0.02
+ },
+ "frank.ttf": {
+  "score": 1.61,
+  "confidence": 0.23
+ },
+ "protocol": {
+  "score": 0.61,
+  "confidence": 0.69
+ },
+ "COMPONENTS": {
+  "score": 0.52,
+  "confidence": 0.74
+ },
+ "$Secure": {
+  "score": 0.56,
+  "confidence": 0.72
+ },
+ "$Volume": {
+  "score": 0.83,
+  "confidence": 0.59
+ },
+ "gulim.ttc": {
+  "score": 1.25,
+  "confidence": 0.37
+ },
+ "YuGothR.ttc": {
+  "score": 1.39,
+  "confidence": 0.48
+ },
+ "yumin.ttf": {
+  "score": 1.56,
+  "confidence": 0.23
+ },
+ "simsunb.ttf": {
+  "score": 1.57,
+  "confidence": 0.55
+ },
+ "SimsunExtG.ttf": {
+  "score": 1.17,
+  "confidence": 0.6
+ },
+ "simkai.ttf": {
+  "score": 1.26,
+  "confidence": 0.38
+ },
+ "simfang.ttf": {
+  "score": 2.23,
+  "confidence": 0.22
+ },
+ "Deng.ttf": {
+  "score": 1.48,
+  "confidence": 0.27
+ },
+ "kaiu.ttf": {
+  "score": 0.72,
+  "confidence": 0.62
+ },
+ "msjh.ttc": {
+  "score": 0.86,
+  "confidence": 0.57
+ },
+ "mingliu.ttc": {
+  "score": 1.72,
+  "confidence": 0.48
+ },
+ "mingliub.ttc": {
+  "score": 1.37,
+  "confidence": 0.51
+ },
+ "holomdl2.ttf": {
+  "score": 0.86,
+  "confidence": 0.57
+ },
+ "segoepr.ttf": {
+  "score": 1.82,
+  "confidence": 0.44
+ },
+ "segoesc.ttf": {
+  "score": 2.24,
+  "confidence": 0.21
+ },
+ "seguihis.ttf": {
+  "score": 1.79,
+  "confidence": 0.36
+ },
+ "SegUIVar.ttf": {
+  "score": 2.02,
+  "confidence": 0.3
+ },
+ "SitkaVF.ttf": {
+  "score": 1.11,
+  "confidence": 0.46
+ },
+ "BIZ-UDGothicR.ttc": {
+  "score": 0.94,
+  "confidence": 0.52
+ },
+ "BIZ-UDMinchoM.ttc": {
+  "score": 0.69,
+  "confidence": 0.64
+ },
+ "UDDigiKyokashoN-R.ttc": {
+  "score": 0.38,
+  "confidence": 0.81
+ },
+ "UDDigiKyokashoN-B.ttc": {
+  "score": 0.37,
+  "confidence": 0.8
+ },
+ "bootsect.dos": {
+  "score": 1.35,
+  "confidence": 0.6
+ },
+ "bootsect.exe": {
+  "score": 1.29,
+  "confidence": 0.57
+ },
+ "ntbootdd.sys": {
+  "score": 0.82,
+  "confidence": 0.68
+ },
+ "gisha.ttf": {
+  "score": 1.71,
+  "confidence": 0.38
+ },
+ "lvnm.ttf": {
+  "score": 0.88,
+  "confidence": 0.55
+ },
+ "mriam.ttf": {
+  "score": 1.57,
+  "confidence": 0.22
+ },
+ "mriamc.ttf": {
+  "score": 1.61,
+  "confidence": 0.19
+ },
+ "nrkis.ttf": {
+  "score": 0.97,
+  "confidence": 0.52
+ },
+ "rod.ttf": {
+  "score": 1.37,
+  "confidence": 0.29
+ },
+ "aldhabi.ttf": {
+  "score": 0.49,
+  "confidence": 0.75
+ },
+ "andlso.ttf": {
+  "score": 1.63,
+  "confidence": 0.19
+ },
+ "arabtype.ttf": {
+  "score": 1.37,
+  "confidence": 0.52
+ },
+ "majalla.ttf": {
+  "score": 0.79,
+  "confidence": 0.64
+ },
+ "simpo.ttf": {
+  "score": 1.62,
+  "confidence": 0.17
+ },
+ "trado.ttf": {
+  "score": 1.81,
+  "confidence": 0.1
+ },
+ "UrdType.ttf": {
+  "score": 1.58,
+  "confidence": 0.2
+ },
+ "nyala.ttf": {
+  "score": 0.57,
+  "confidence": 0.74
+ },
+ "plantc.ttf": {
+  "score": 1.76,
+  "confidence": 0.33
+ },
+ "mvboli.ttf": {
+  "score": 1.69,
+  "confidence": 0.17
+ },
+ "mmrtext.ttf": {
+  "score": 1.68,
+  "confidence": 0.4
+ },
+ "himalaya.ttf": {
+  "score": 0.82,
+  "confidence": 0.56
+ },
+ "ntailu.ttf": {
+  "score": 1.97,
+  "confidence": 0.01
+ },
+ "phagspa.ttf": {
+  "score": 0.76,
+  "confidence": 0.65
+ },
+ "taile.ttf": {
+  "score": 1.81,
+  "confidence": 0.1
+ },
+ "msuighur.ttf": {
+  "score": 1.78,
+  "confidence": 0.11
+ },
+ "msyi.ttf": {
+  "score": 2.13,
+  "confidence": 0.26
+ },
+ "monbaiti.ttf": {
+  "score": 1.39,
+  "confidence": 0.31
+ },
+ "batang.ttc": {
+  "score": 1.43,
+  "confidence": 0.29
+ }
+}

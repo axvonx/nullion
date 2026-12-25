@@ -1,0 +1,169 @@
+[
+ {
+  "name": "open",
+  "aliases": [],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "pbcopy",
+  "aliases": [
+   "pasteboard copy"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "pbpaste",
+  "aliases": [
+   "pasteboard paste"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "say",
+  "aliases": [
+   "text to speech"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "screencapture",
+  "aliases": [
+   "screen capture"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "afplay",
+  "aliases": [
+   "audio file play"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "mdfind",
+  "aliases": [
+   "spotlight search"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "diskutil",
+  "aliases": [
+   "disk utility"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "hdiutil",
+  "aliases": [
+   "hdi util",
+   "disk image util"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "tmutil",
+  "aliases": [
+   "time machine util"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "defaults",
+  "aliases": [
+   "defaults write"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "caffeinate",
+  "aliases": [],
+  "tier": "npe"
+ },
+ {
+  "name": "pmset",
+  "aliases": [
+   "power management settings"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "sw_vers",
+  "aliases": [
+   "sw vers",
+   "software version"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "system_profiler",
+  "aliases": [
+   "system profiler"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "launchctl",
+  "aliases": [
+   "launch control"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "osascript",
+  "aliases": [
+   "applescript",
+   "apple script"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "networksetup",
+  "aliases": [
+   "network setup"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "security",
+  "aliases": [
+   "security command"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "codesign",
+  "aliases": [
+   "code sign"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "softwareupdate",
+  "aliases": [
+   "software update"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "xcode-select",
+  "aliases": [
+   "xcode select"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "xcrun",
+  "aliases": [
+   "xc run"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "xcodebuild",
+  "aliases": [
+   "xcode build"
+  ],
+  "tier": "npe"
+ }
+]

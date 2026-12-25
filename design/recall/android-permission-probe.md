@@ -1,0 +1,139 @@
+# Head-recall probe: android-permission (Name an Android manifest permission (e.g. INTERNET or android.permission.CAMERA))
+
+Head (4 probe answers with >= 1000 monthly Wikipedia views, topped up to 5 with the next most-viewed (a low-traffic category); probe written by claude-sonnet-5-5): 100% playable, bar 80%. All depths: 117 of 125 real probe answers are playable (94%); 0 only in the Inbox; 8 new ones added to the Inbox (1 more the judge was unsure of, not counted); 0 probe answers judged not members (out of scope or not real).
+
+## Misses by sub-kind
+- deprecated or removed: READ_PROFILE, WRITE_PROFILE, READ_SOCIAL_STREAM, SUBSCRIBED_FEEDS_READ, AUTHENTICATE_ACCOUNTS, MANAGE_ACCOUNTS, USE_CREDENTIALS
+- signature and privileged: READ_FRAME_BUFFER, BIND_JOB_SERVICE
+
+## Inbox only (rejected in play until promoted)
+
+## Judged
+- READ_FRAME_BUFFER (×1): **to the Inbox** as READ_FRAME_BUFFER (heisenbug): Platform permission for reading screen contents, listed in Android's permission reference in early releases.
+- BIND_JOB_SERVICE (×1): **to the Inbox** (judge unsure) as BIND_JOB_SERVICE (race): A real platform permission used to protect JobService (JobService.PERMISSION_BIND), but I am not sure it is a Manifest.permission constant as the scope requires.
+- READ_PROFILE (×1): **to the Inbox** as READ_PROFILE (race): Former Manifest.permission constant for reading the user's profile data, removed in API 23.
+- WRITE_PROFILE (×1): **to the Inbox** as WRITE_PROFILE (heisenbug): Former Manifest.permission constant for writing the user's profile data, removed in API 23.
+- READ_SOCIAL_STREAM (×1): **to the Inbox** as READ_SOCIAL_STREAM (heisenbug): Former Manifest.permission constant added in API 15 and later removed.
+- SUBSCRIBED_FEEDS_READ (×1): **to the Inbox** as SUBSCRIBED_FEEDS_READ (heisenbug): Old Manifest.permission constant for the subscribed feeds provider, since removed.
+- AUTHENTICATE_ACCOUNTS (×1): **to the Inbox** as AUTHENTICATE_ACCOUNTS (race): Former Manifest.permission constant for AccountManager authenticators, removed in API 23.
+- MANAGE_ACCOUNTS (×1): **to the Inbox** as MANAGE_ACCOUNTS (race): Former Manifest.permission constant for managing AccountManager accounts, removed in API 23.
+- USE_CREDENTIALS (×1): **to the Inbox** as USE_CREDENTIALS (race): Former Manifest.permission constant for requesting auth tokens, removed in API 23.
+
+## Covered
+- INTERNET
+- ACCESS_NETWORK_STATE
+- WAKE_LOCK
+- VIBRATE
+- NFC
+- BLUETOOTH
+- BLUETOOTH_ADMIN
+- RECEIVE_BOOT_COMPLETED
+- FOREGROUND_SERVICE
+- ACCESS_WIFI_STATE
+- CHANGE_WIFI_STATE
+- CHANGE_NETWORK_STATE
+- SET_WALLPAPER
+- EXPAND_STATUS_BAR
+- MODIFY_AUDIO_SETTINGS
+- USE_BIOMETRIC
+- USE_FINGERPRINT
+- REQUEST_IGNORE_BATTERY_OPTIMIZATIONS
+- QUERY_ALL_PACKAGES
+- KILL_BACKGROUND_PROCESSES
+- BROADCAST_STICKY
+- SET_TIME_ZONE
+- DISABLE_KEYGUARD
+- FOREGROUND_SERVICE_LOCATION
+- GET_PACKAGE_SIZE
+- TRANSMIT_IR
+- REORDER_TASKS
+- SET_ALARM
+- INSTALL_SHORTCUT
+- UNINSTALL_SHORTCUT
+- SET_PROCESS_LIMIT
+- MANAGE_OWN_CALLS
+- CAMERA
+- ACCESS_FINE_LOCATION
+- RECORD_AUDIO
+- READ_CONTACTS
+- ACCESS_COARSE_LOCATION
+- SEND_SMS
+- POST_NOTIFICATIONS
+- BLUETOOTH_CONNECT
+- READ_SMS
+- RECEIVE_SMS
+- WRITE_CONTACTS
+- READ_PHONE_STATE
+- CALL_PHONE
+- READ_CALENDAR
+- WRITE_CALENDAR
+- READ_CALL_LOG
+- ACCESS_BACKGROUND_LOCATION
+- BLUETOOTH_SCAN
+- BODY_SENSORS
+- ACTIVITY_RECOGNITION
+- READ_MEDIA_IMAGES
+- READ_MEDIA_VIDEO
+- READ_MEDIA_AUDIO
+- NEARBY_WIFI_DEVICES
+- UWB_RANGING
+- ADD_VOICEMAIL
+- USE_SIP
+- ANSWER_PHONE_CALLS
+- READ_MEDIA_VISUAL_USER_SELECTED
+- BODY_SENSORS_BACKGROUND
+- GET_ACCOUNTS
+- PROCESS_OUTGOING_CALLS
+- SYSTEM_ALERT_WINDOW
+- WRITE_SETTINGS
+- MANAGE_EXTERNAL_STORAGE
+- REQUEST_INSTALL_PACKAGES
+- SCHEDULE_EXACT_ALARM
+- USE_EXACT_ALARM
+- PACKAGE_USAGE_STATS
+- BIND_NOTIFICATION_LISTENER_SERVICE
+- ACCESS_NOTIFICATION_POLICY
+- MANAGE_MEDIA
+- MANAGE_ONGOING_CALLS
+- ACCESS_MEDIA_LOCATION
+- BIND_VPN_SERVICE
+- READ_EXTERNAL_STORAGE
+- WRITE_EXTERNAL_STORAGE
+- MANAGE_DEVICE_POLICY_APP_RESTRICTIONS
+- INSTALL_PACKAGES
+- WRITE_SECURE_SETTINGS
+- REBOOT
+- READ_LOGS
+- BIND_ACCESSIBILITY_SERVICE
+- BIND_DEVICE_ADMIN
+- DELETE_PACKAGES
+- MOUNT_UNMOUNT_FILESYSTEMS
+- DEVICE_POWER
+- DUMP
+- BATTERY_STATS
+- CHANGE_CONFIGURATION
+- MODIFY_PHONE_STATE
+- INJECT_EVENTS
+- BIND_INPUT_METHOD
+- BIND_WALLPAPER
+- BIND_CARRIER_MESSAGING_SERVICE
+- BIND_REMOTEVIEWS
+- BIND_QUICK_SETTINGS_TILE
+- DIAGNOSTIC
+- SET_TIME
+- STATUS_BAR
+- CLEAR_APP_CACHE
+- MANAGE_USERS
+- GET_TASKS
+- RESTART_PACKAGES
+- BIND_APPWIDGET
+- READ_INPUT_STATE
+- ACCOUNT_MANAGER
+- BIND_DIRECTORY_SEARCH
+- SET_PREFERRED_APPLICATIONS
+- PERSISTENT_ACTIVITY
+- BROADCAST_WAP_PUSH
+- READ_SYNC_SETTINGS
+- WRITE_SYNC_SETTINGS
+- SET_DEBUG_APP
+- SET_ACTIVITY_WATCHER

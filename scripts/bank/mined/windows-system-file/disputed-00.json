@@ -1,0 +1,537 @@
+[
+ {
+  "n": 1,
+  "name": "assoc.exe",
+  "a": {
+   "name": "assoc.exe",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 2,
+  "name": "net.exe",
+  "a": {
+   "name": "net.exe",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "unverified: no line names it; the filter cites net-print (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 3,
+  "name": "printui.dll",
+  "a": {
+   "name": "printui.dll",
+   "aliases": [
+    "printui"
+   ],
+   "judge": "race",
+   "evidence": "rundll32-printui (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 4,
+  "name": "atl100.dll",
+  "a": {
+   "name": "atl100.dll",
+   "aliases": [
+    "atl100"
+   ],
+   "judge": "heisenbug",
+   "evidence": "atl100 (reactos/reactos/dll/win32 (dir names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 5,
+  "name": "atl80.dll",
+  "a": {
+   "name": "atl80.dll",
+   "aliases": [
+    "atl80"
+   ],
+   "judge": "heisenbug",
+   "evidence": "atl80 (reactos/reactos/dll/win32 (dir names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 6,
+  "name": "msxml4.dll",
+  "a": {
+   "name": "msxml4.dll",
+   "aliases": [
+    "msxml4"
+   ],
+   "judge": "heisenbug",
+   "evidence": "msxml4 (reactos/reactos/dll/win32 (dir names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 7,
+  "name": "xinput1_1.dll",
+  "a": {
+   "name": "xinput1_1.dll",
+   "aliases": [
+    "xinput1_1"
+   ],
+   "judge": "heisenbug",
+   "evidence": "xinput1_1 (reactos/reactos/dll/win32 (dir names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 8,
+  "name": "xinput1_2.dll",
+  "a": {
+   "name": "xinput1_2.dll",
+   "aliases": [
+    "xinput1_2"
+   ],
+   "judge": "heisenbug",
+   "evidence": "xinput1_2 (reactos/reactos/dll/win32 (dir names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 9,
+  "name": "xinput1_3.dll",
+  "a": {
+   "name": "xinput1_3.dll",
+   "aliases": [
+    "xinput1_3"
+   ],
+   "judge": "race",
+   "evidence": "xinput1_3 (reactos/reactos/dll/win32 (dir names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 10,
+  "name": "console.cpl",
+  "a": {
+   "name": "console.cpl",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "console (reactos/reactos/dll/cpl (dir names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 11,
+  "name": "user32.dll",
+  "a": null,
+  "b": {
+   "name": "user32.dll",
+   "aliases": [
+    "user32"
+   ],
+   "judge": "npe",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 12,
+  "name": "ntoskrnl.exe",
+  "a": null,
+  "b": {
+   "name": "ntoskrnl.exe",
+   "aliases": [
+    "ntoskrnl"
+   ],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 13,
+  "name": "hal.dll",
+  "a": null,
+  "b": {
+   "name": "hal.dll",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 14,
+  "name": "hiberfil.sys",
+  "a": null,
+  "b": {
+   "name": "hiberfil.sys",
+   "aliases": [
+    "hiberfil"
+   ],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 15,
+  "name": "assign.com",
+  "a": null,
+  "b": {
+   "name": "assign.com",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "assign (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 16,
+  "name": "console.dll",
+  "a": null,
+  "b": {
+   "name": "console.dll",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "console (reactos/reactos/dll/cpl (dir names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 17,
+  "name": "usrmgr.exe",
+  "a": null,
+  "b": {
+   "name": "usrmgr.exe",
+   "aliases": [
+    "usrmgr"
+   ],
+   "judge": "heisenbug",
+   "evidence": "usrmgr (reactos/reactos/dll/cpl (dir names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 18,
+  "name": "3D Maze.scr",
+  "a": {
+   "name": "3D Maze.scr",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "3D Maze (Wikipedia Category:Windows components (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 19,
+  "name": "cdplayer.exe",
+  "a": {
+   "name": "cdplayer.exe",
+   "aliases": [
+    "cdplayer"
+   ],
+   "judge": "race",
+   "evidence": ".exe (Wikipedia Category:DOS files (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 20,
+  "name": "CALENDAR.EXE",
+  "a": {
+   "name": "CALENDAR.EXE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".exe (Wikipedia Category:DOS files (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 21,
+  "name": "charmap.exe",
+  "a": {
+   "name": "charmap.exe",
+   "aliases": [
+    "charmap"
+   ],
+   "judge": "leak",
+   "evidence": ".exe (Wikipedia Category:DOS files (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 22,
+  "name": "clipbrd.exe",
+  "a": {
+   "name": "clipbrd.exe",
+   "aliases": [
+    "clipbrd"
+   ],
+   "judge": "race",
+   "evidence": ".exe (Wikipedia Category:DOS files (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 23,
+  "name": "control.exe",
+  "a": {
+   "name": "control.exe",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": ".exe (Wikipedia Category:DOS files (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 24,
+  "name": "dvdplay.exe",
+  "a": {
+   "name": "dvdplay.exe",
+   "aliases": [
+    "dvdplay"
+   ],
+   "judge": "heisenbug",
+   "evidence": ".exe (Wikipedia Category:DOS files (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 25,
+  "name": "devmgmt.msc",
+  "a": {
+   "name": "devmgmt.msc",
+   "aliases": [
+    "devmgmt"
+   ],
+   "judge": "leak",
+   "evidence": "unverified: no line names it; the filter cites Device Manager (Wikipedia Category:Windows components (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 26,
+  "name": "dxdiag.exe",
+  "a": {
+   "name": "dxdiag.exe",
+   "aliases": [
+    "dxdiag"
+   ],
+   "judge": "leak",
+   "evidence": ".exe (Wikipedia Category:DOS files (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 27,
+  "name": "cleanmgr.exe",
+  "a": {
+   "name": "cleanmgr.exe",
+   "aliases": [
+    "cleanmgr"
+   ],
+   "judge": "leak",
+   "evidence": ".exe (Wikipedia Category:DOS files (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 28,
+  "name": "drwtsn32.exe",
+  "a": {
+   "name": "drwtsn32.exe",
+   "aliases": [
+    "drwtsn32"
+   ],
+   "judge": "race",
+   "evidence": ".exe (Wikipedia Category:DOS files (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 29,
+  "name": "verifier.exe",
+  "a": {
+   "name": "verifier.exe",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".exe (Wikipedia Category:DOS files (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 30,
+  "name": "eventvwr.exe",
+  "a": {
+   "name": "eventvwr.exe",
+   "aliases": [
+    "eventvwr",
+    "eventvwr.msc"
+   ],
+   "judge": "leak",
+   "evidence": ".exe (Wikipedia Category:DOS files (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 31,
+  "name": "explorer.exe",
+  "a": {
+   "name": "explorer.exe",
+   "aliases": [
+    "explorer"
+   ],
+   "judge": "off-by-one",
+   "evidence": "File Explorer (Wikipedia Category:Windows components (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 32,
+  "name": "lsass.exe",
+  "a": {
+   "name": "lsass.exe",
+   "aliases": [
+    "lsass"
+   ],
+   "judge": "leak",
+   "evidence": ".exe (Wikipedia Category:DOS files (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 33,
+  "name": "magnify.exe",
+  "a": {
+   "name": "magnify.exe",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".exe (Wikipedia Category:DOS files (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 34,
+  "name": "mkcompat.exe",
+  "a": {
+   "name": "mkcompat.exe",
+   "aliases": [
+    "mkcompat"
+   ],
+   "judge": "heisenbug",
+   "evidence": ".exe (Wikipedia Category:DOS files (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 35,
+  "name": "dfrgui.exe",
+  "a": {
+   "name": "dfrgui.exe",
+   "aliases": [
+    "dfrgui"
+   ],
+   "judge": "race",
+   "evidence": ".exe (Wikipedia Category:DOS files (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 36,
+  "name": "mmc.exe",
+  "a": {
+   "name": "mmc.exe",
+   "aliases": [
+    "mmc"
+   ],
+   "judge": "leak",
+   "evidence": ".exe (Wikipedia Category:DOS files (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 37,
+  "name": "mspaint.exe",
+  "a": {
+   "name": "mspaint.exe",
+   "aliases": [
+    "mspaint"
+   ],
+   "judge": "npe",
+   "evidence": ".exe (Wikipedia Category:DOS files (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 38,
+  "name": "sol.exe",
+  "a": {
+   "name": "sol.exe",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": ".exe (Wikipedia Category:DOS files (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 39,
+  "name": "msdt.exe",
+  "a": {
+   "name": "msdt.exe",
+   "aliases": [
+    "msdt"
+   ],
+   "judge": "race",
+   "evidence": ".exe (Wikipedia Category:DOS files (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 40,
+  "name": "write.exe",
+  "a": {
+   "name": "write.exe",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".exe (Wikipedia Category:DOS files (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ }
+]

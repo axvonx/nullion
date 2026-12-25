@@ -1,0 +1,102 @@
+{
+ "ooVoo": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Video chat/calling app, listed in VoIP and Videotelephony categories; race is plausible."
+ },
+ "BigBlueButton": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named in scope spec as a video meetings app; spec example tier is race."
+ },
+ "ConferenceXP": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Microsoft research videoconferencing software, listed in Videotelephony and web conferencing comparison; very obscure so heisenbug fits."
+ },
+ "Hopin": {
+  "member": false,
+  "tier_ok": true,
+  "why": "Hopin is an events platform company, mainly virtual events and not mainly calls; the source line is the company article."
+ },
+ "SightSpeed": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Video calling and VoIP software, in Videotelephony category; obscure so heisenbug is plausible."
+ },
+ "magicJack": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Internet phone service named in the scope spec; the spec example tier is leak."
+ },
+ "MicroSIP": {
+  "member": true,
+  "tier_ok": true,
+  "why": "VoIP softphone named in the scope spec as a heisenbug example; kept from memory but it exists."
+ },
+ "AT&T CallVantage": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Discontinued AT&T residential VoIP phone service, an internet phone service; obscure."
+ },
+ "Twinkle": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Open-source SIP softphone, in VoIP software categories; obscure."
+ },
+ "CU-SeeMe": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Early internet videoconferencing app, in Videotelephony; known to specialists."
+ },
+ "IConnectHere": {
+  "member": true,
+  "tier_ok": true,
+  "why": "VoIP software or service listed in the VoIP categories; very obscure."
+ },
+ "Evercast": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real-time video collaboration and review service for production teams, listed in web conferencing categories; obscure."
+ },
+ "Jitsi Meet": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named in the scope spec as a video meetings app with the Jitsi alias; the spec example tier is leak."
+ },
+ "Houseparty": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Group video chat app, discontinued in 2021, in Videotelephony; a memory leak tier fits."
+ },
+ "Libon": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Libon was a VoIP calling service from Orange, listed in the VoIP categories; obscure."
+ },
+ "AnyMeeting": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Web conferencing service listed in VoIP and web conferencing categories; obscure."
+ },
+ "vzRoom": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Verizon videoconferencing software, listed in Videotelephony; obscure."
+ },
+ "Camfrog": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Video chat app, listed in Videotelephony and the video services list; race fits."
+ },
+ "JioMeet": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Jio video meetings app, listed in the video services list; a niche regional product, so race fits."
+ },
+ "Netviewer": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Web conferencing service, later acquired by Citrix as GoToMeeting-related; listed in the web conferencing categories; obscure."
+ }
+}

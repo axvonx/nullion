@@ -1,0 +1,368 @@
+{
+ "killed-by-microsoft": [
+  {
+   "name": "RoundTable",
+   "aliases": [
+    "Microsoft RoundTable"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Passed to Polycom, carried on there",
+   "n": [
+    3
+   ]
+  },
+  {
+   "name": "Microsoft Natural Keyboard",
+   "aliases": [
+    "Natural Keyboard"
+   ],
+   "judge": "race",
+   "why": "Discontinued Microsoft hardware",
+   "n": [
+    4
+   ]
+  },
+  {
+   "name": "Ultra-mobile PC",
+   "aliases": [
+    "UMPC",
+    "Project Origami"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Partner-built platform, not clearly product",
+   "n": [
+    5
+   ]
+  },
+  {
+   "name": "Windows Photo Viewer",
+   "aliases": [],
+   "judge": "race",
+   "why": "Replaced by Photos app",
+   "n": [
+    7
+   ]
+  },
+  {
+   "name": "HyperTerminal",
+   "aliases": [],
+   "judge": "race",
+   "why": "Removed in Windows Vista",
+   "n": [
+    8
+   ]
+  },
+  {
+   "name": "Microsoft Sort",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Identity of this product unclear",
+   "n": [
+    9
+   ]
+  },
+  {
+   "name": "Zune Social",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Shut down with Zune services",
+   "n": [
+    10
+   ]
+  },
+  {
+   "name": "Surface Pro (2017)",
+   "aliases": [
+    "Surface Pro 5"
+   ],
+   "judge": "heisenbug",
+   "why": "Discontinued named device",
+   "n": [
+    11
+   ]
+  },
+  {
+   "name": "Surface Pro 2",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Discontinued named device",
+   "n": [
+    12
+   ]
+  },
+  {
+   "name": "Surface Pro 3",
+   "aliases": [],
+   "judge": "race",
+   "why": "Discontinued named device",
+   "n": [
+    13
+   ]
+  },
+  {
+   "name": "Surface Pro 4",
+   "aliases": [],
+   "judge": "race",
+   "why": "Discontinued named device",
+   "n": [
+    14
+   ]
+  },
+  {
+   "name": "Surface Pro 6",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Discontinued named device",
+   "n": [
+    15
+   ]
+  },
+  {
+   "name": "Surface Pro 7",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Discontinued named device",
+   "n": [
+    16
+   ]
+  },
+  {
+   "name": "Surface Pro 8",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Discontinued named device",
+   "n": [
+    17
+   ]
+  },
+  {
+   "name": "Surface Pro 9",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Discontinued named device",
+   "n": [
+    18
+   ]
+  },
+  {
+   "name": "Surface Laptop 2",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Discontinued named device",
+   "n": [
+    19
+   ]
+  },
+  {
+   "name": "Surface Laptop 3",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Discontinued named device",
+   "n": [
+    20
+   ]
+  },
+  {
+   "name": "Surface Laptop 4",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Discontinued named device",
+   "n": [
+    21
+   ]
+  },
+  {
+   "name": "Surface Laptop 5",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Discontinued named device",
+   "n": [
+    22
+   ]
+  },
+  {
+   "name": "Deep Zoom",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Silverlight technology, retirement unclear",
+   "n": [
+    23
+   ]
+  },
+  {
+   "name": "Bootcfg",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Replaced by BCDEdit",
+   "n": [
+    24
+   ]
+  },
+  {
+   "name": "Computer Browser service",
+   "aliases": [
+    "Browser service"
+   ],
+   "judge": "heisenbug",
+   "why": "Removed with SMB1",
+   "n": [
+    25
+   ]
+  },
+  {
+   "name": "DELTREE",
+   "aliases": [],
+   "judge": "race",
+   "why": "Removed DOS command",
+   "n": [
+    26
+   ]
+  },
+  {
+   "name": "DEBUG.EXE",
+   "aliases": [
+    "Debug command"
+   ],
+   "judge": "race",
+   "why": "Dropped from 64-bit Windows",
+   "n": [
+    27
+   ]
+  },
+  {
+   "name": "Direct Cable Connection",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Removed in Windows Vista",
+   "n": [
+    28
+   ]
+  },
+  {
+   "name": "DISKCOMP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Removed floppy utility",
+   "n": [
+    29
+   ]
+  },
+  {
+   "name": "DISKCOPY",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Removed floppy utility",
+   "n": [
+    30
+   ]
+  },
+  {
+   "name": "Enhanced Write Filter",
+   "aliases": [
+    "EWF"
+   ],
+   "judge": "heisenbug",
+   "why": "Replaced by Unified Write Filter",
+   "n": [
+    31
+   ]
+  },
+  {
+   "name": "FDISK",
+   "aliases": [],
+   "judge": "race",
+   "why": "Replaced by DiskPart",
+   "n": [
+    32
+   ]
+  },
+  {
+   "name": "Make Compatible",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Obscure utility, removal uncertain",
+   "n": [
+    33
+   ]
+  },
+  {
+   "name": "Microsoft Push Notification Service",
+   "aliases": [
+    "MPNS"
+   ],
+   "judge": "heisenbug",
+   "why": "Shut down Windows Phone service",
+   "n": [
+    34
+   ]
+  },
+  {
+   "name": "Microsoft Support Diagnostic Tool",
+   "aliases": [
+    "MSDT"
+   ],
+   "judge": "race",
+   "why": "Retired by Microsoft",
+   "n": [
+    35
+   ]
+  },
+  {
+   "name": "NTVDM",
+   "aliases": [
+    "Virtual DOS machine"
+   ],
+   "judge": "race",
+   "why": "Gone from current Windows",
+   "n": [
+    36
+   ]
+  },
+  {
+   "name": "VxD",
+   "aliases": [
+    "virtual device driver"
+   ],
+   "judge": "heisenbug",
+   "why": "Retired Windows 9x driver model",
+   "n": [
+    37
+   ]
+  },
+  {
+   "name": "Windows File Protection",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Replaced by Windows Resource Protection",
+   "n": [
+    38
+   ]
+  },
+  {
+   "name": "Crimson Skies",
+   "aliases": [
+    "Crimson Skies: High Road to Revenge"
+   ],
+   "judge": "race",
+   "confidence": "low",
+   "why": "Xbox sequel may still sell",
+   "n": [
+    39
+   ]
+  },
+  {
+   "name": "Deadly Tide",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Old Microsoft game, discontinued",
+   "n": [
+    40
+   ]
+  }
+ ]
+}

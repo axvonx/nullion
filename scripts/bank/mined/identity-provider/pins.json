@@ -1,0 +1,66 @@
+{
+ "bitflip": {
+  "name": "StreetTalk",
+  "why": "first: StreetTalk, shipped with Banyan VINES in the mid-1980s, was one of the first enterprise-wide distributed directory services, years before Novell Directory Services and Active Directory."
+ },
+ "womm": [],
+ "womm_none": "No answer has a nameable reputation as the show-off or joke pick: Keycloak, OpenLDAP, FreeIPA and Zitadel are sincere answers, and Shibboleth is mostly typed by people who simply run it.",
+ "contenders": {
+  "bitflip": [
+   {
+    "name": "Hesiod",
+    "why": "oddity: Hesiod, from MIT's Project Athena, stored user and group information in DNS, and DNS still defines a special class, HS, for it."
+   },
+   {
+    "name": "Mozilla Persona",
+    "why": "cautionary: Mozilla Persona tried to replace site passwords with browser-based email identity, and Mozilla shut it down on 30 November 2016 after it failed to gain adoption."
+   }
+  ],
+  "womm": [
+   {
+    "name": "Network Information Service",
+    "kind": "insider",
+    "why": "A Unix veteran might type it to recall that it was Sun's Yellow Pages, renamed over a trademark, with the yp commands still carrying the old name."
+   }
+  ]
+ },
+ "bitflip_judge": {
+  "current": {
+   "member": true,
+   "member_why": "StreetTalk was Banyan VINES' network directory and naming service, a directory service product rather than a protocol.",
+   "verdict": "pass",
+   "kind": "first",
+   "famous_for": "StreetTalk, shipped with Banyan VINES in the mid-1980s, was one of the first enterprise-wide distributed directory services, years before Novell Directory Services (1993) and Active Directory (2000).",
+   "why": "Case against: it could be dismissed as a dead network OS's naming component, and older network admins might type it. But VINES has been gone for decades, and almost no player reaches past AD, LDAP or eDirectory. Its pioneering role is a real, checkable story, so it passes."
+  },
+  "contenders": [
+   {
+    "name": "StreetTalk",
+    "member": true,
+    "member_why": "Directory service of Banyan VINES.",
+    "kind": "first",
+    "famous_for": "StreetTalk, shipped with Banyan VINES in the mid-1980s, was one of the first enterprise-wide distributed directory services, years before Novell Directory Services and Active Directory.",
+    "why": "VINES is long dead and players type AD, OpenLDAP or eDirectory instead."
+   },
+   {
+    "name": "Hesiod",
+    "member": true,
+    "member_why": "Name and directory service from MIT Project Athena, serving user and group data like NIS.",
+    "kind": "oddity",
+    "famous_for": "Hesiod, from MIT's Project Athena, stored user and group information in DNS, and DNS still defines a special class, HS, for it.",
+    "why": "It is an academic relic that is almost never named outside Athena veterans."
+   },
+   {
+    "name": "Mozilla Persona",
+    "member": true,
+    "member_why": "Mozilla's hosted decentralized sign-in service (BrowserID).",
+    "kind": "cautionary",
+    "famous_for": "Mozilla Persona tried to replace site passwords with browser-based email identity, and Mozilla shut it down on 30 November 2016 after it failed to gain adoption.",
+    "why": "It was short-lived and is forgotten, and players reach for Google or Apple sign-in instead."
+   }
+  ],
+  "recommended": "StreetTalk",
+  "tricky": false
+ },
+ "womm_dropped": []
+}

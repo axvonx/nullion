@@ -1,0 +1,711 @@
+{
+ "game-graphics-setting": [
+  {
+   "name": "anti-aliasing",
+   "aliases": [
+    "antialiasing",
+    "anti aliasing"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Anti-aliasing (Wikipedia Category:Anti-aliasing algorithms (article titles))"
+  },
+  {
+   "name": "V-Sync",
+   "aliases": [
+    "vsync",
+    "vertical sync",
+    "vertical synchronization"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Vertical synchronization (Wikipedia page: Screen tearing (list entries))"
+  },
+  {
+   "name": "texture quality",
+   "aliases": [
+    "texture detail"
+   ],
+   "judge": "off-by-one",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "shadow quality",
+   "aliases": [
+    "shadows",
+    "shadow detail"
+   ],
+   "judge": "off-by-one",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "fullscreen",
+   "aliases": [
+    "full screen",
+    "exclusive fullscreen",
+    "fullscreen mode"
+   ],
+   "judge": "off-by-one",
+   "evidence": "2  was exclusive fullscreen (src/godot-docs (head nouns: shadows, occlusion, blur, aliasing, antialiasing, filtering, reflections, illumination, scattering, tracing, aberration, buffering, sync, quality, distance, scaling, fullscreen))"
+  },
+  {
+   "name": "motion blur",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Blur (depth of field, motion blur, smart) (Wikipedia page: Video post-processing (list entries))"
+  },
+  {
+   "name": "ray tracing",
+   "aliases": [
+    "raytracing",
+    "DirectX Raytracing",
+    "DXR",
+    "RTX"
+   ],
+   "judge": "npe",
+   "evidence": "DirectX Raytracing (Wikipedia Category:Global illumination algorithms (article titles))"
+  },
+  {
+   "name": "DLSS",
+   "aliases": [
+    "Deep Learning Super Sampling",
+    "DLSS 2",
+    "DLSS 3",
+    "DLSS 3.5",
+    "DLSS 4"
+   ],
+   "judge": "npe",
+   "evidence": "Deep Learning Super Sampling (Wikipedia Category:Anti-aliasing algorithms (article titles))"
+  },
+  {
+   "name": "field of view",
+   "aliases": [
+    "FOV"
+   ],
+   "judge": "npe",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "brightness",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "frame rate limit",
+   "aliases": [
+    "fps limit",
+    "fps cap",
+    "frame cap",
+    "frame limiter",
+    "max fps"
+   ],
+   "judge": "npe",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "draw distance",
+   "aliases": [
+    "view distance",
+    "render distance"
+   ],
+   "judge": "npe",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "windowed mode",
+   "aliases": [
+    "windowed"
+   ],
+   "judge": "npe",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "borderless windowed",
+   "aliases": [
+    "borderless",
+    "borderless fullscreen",
+    "borderless window"
+   ],
+   "judge": "npe",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "HDR",
+   "aliases": [
+    "high dynamic range",
+    "high-dynamic-range rendering"
+   ],
+   "judge": "npe",
+   "evidence": "High-dynamic-range rendering (Wikipedia page: Video post-processing (list entries))"
+  },
+  {
+   "name": "anisotropic filtering",
+   "aliases": [
+    "texture filtering",
+    "bilinear filtering",
+    "trilinear filtering",
+    "anisotropic"
+   ],
+   "judge": "leak",
+   "evidence": "Texture filtering (point, linear, bilinear, trilinear, anisotropic, and custom algorithms) (Wikipedia page: Video post-processing (list entries))"
+  },
+  {
+   "name": "ambient occlusion",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Ambient occlusion (Wikipedia Category:Global illumination algorithms (article titles))"
+  },
+  {
+   "name": "bloom",
+   "aliases": [
+    "glow"
+   ],
+   "judge": "leak",
+   "evidence": "BloomPass (mrdoob/three.js/examples/jsm/postprocessing (file names))"
+  },
+  {
+   "name": "FXAA",
+   "aliases": [
+    "fast approximate anti-aliasing"
+   ],
+   "judge": "leak",
+   "evidence": "FXAAPass (mrdoob/three.js/examples/jsm/postprocessing (file names))"
+  },
+  {
+   "name": "depth of field",
+   "aliases": [
+    "DOF",
+    "bokeh",
+    "bokeh DOF"
+   ],
+   "judge": "leak",
+   "evidence": "bokeh_dof (godotengine/godot/servers/rendering/renderer_rd/effects (file names))"
+  },
+  {
+   "name": "FSR",
+   "aliases": [
+    "FidelityFX Super Resolution",
+    "FSR 2",
+    "FSR 3",
+    "FSR 4",
+    "AMD FSR",
+    "FSR Upscaling",
+    "FSR Redstone"
+   ],
+   "judge": "leak",
+   "evidence": "fsr (godotengine/godot/servers/rendering/renderer_rd/effects (file names))"
+  },
+  {
+   "name": "gamma",
+   "aliases": [
+    "gamma correction"
+   ],
+   "judge": "leak",
+   "evidence": "Gamma correction (Wikipedia page: Video post-processing (list entries))"
+  },
+  {
+   "name": "contrast",
+   "aliases": [
+    "contrast adjustment"
+   ],
+   "judge": "leak",
+   "evidence": "Contrast adjustment (Wikipedia page: Video post-processing (list entries))"
+  },
+  {
+   "name": "MSAA",
+   "aliases": [
+    "multisample anti-aliasing",
+    "multisample antialiasing",
+    "multisampling"
+   ],
+   "judge": "leak",
+   "evidence": "Multisample anti-aliasing (Wikipedia Category:Anti-aliasing algorithms (article titles))"
+  },
+  {
+   "name": "refresh rate",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "global illumination",
+   "aliases": [
+    "real-time global illumination"
+   ],
+   "judge": "leak",
+   "evidence": "Global illumination (Wikipedia Category:Global illumination algorithms (article titles))"
+  },
+  {
+   "name": "particle effects",
+   "aliases": [
+    "particle quality",
+    "particles"
+   ],
+   "judge": "leak",
+   "evidence": "Bloodlust effect (red vignetting with particles, etc.) (Wikipedia page: Video post-processing (list entries))"
+  },
+  {
+   "name": "film grain",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Film grain (Wikipedia page: Video post-processing (list entries))"
+  },
+  {
+   "name": "lens flare",
+   "aliases": [
+    "lens flares"
+   ],
+   "judge": "leak",
+   "evidence": "Lens flare (Wikipedia Category:Image defects (article titles))"
+  },
+  {
+   "name": "sharpening",
+   "aliases": [
+    "sharpen",
+    "sharpness"
+   ],
+   "judge": "leak",
+   "evidence": "Sharpen / Unsharpen (often referred to as \"soften\") (Wikipedia page: Video post-processing (list entries))"
+  },
+  {
+   "name": "upscaling",
+   "aliases": [
+    "upscaler",
+    "spatial upscaler"
+   ],
+   "judge": "leak",
+   "evidence": "spatial_upscaler (godotengine/godot/servers/rendering/renderer_rd/effects (file names))"
+  },
+  {
+   "name": "render scale",
+   "aliases": [
+    "resolution scale",
+    "resolution scaling",
+    "rendering scale"
+   ],
+   "judge": "leak",
+   "evidence": "2  resolution scaling (src/godot-docs (head nouns: shadows, occlusion, blur, aliasing, antialiasing, filtering, reflections, illumination, scattering, tracing, aberration, buffering, sync, quality, distance, scaling, fullscreen))"
+  },
+  {
+   "name": "graphics preset",
+   "aliases": [
+    "quality preset"
+   ],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "TAA",
+   "aliases": [
+    "temporal anti-aliasing",
+    "temporal antialiasing"
+   ],
+   "judge": "race",
+   "evidence": "taa (godotengine/godot/servers/rendering/renderer_rd/effects (file names))"
+  },
+  {
+   "name": "screen space reflections",
+   "aliases": [
+    "SSR",
+    "screen-space reflections",
+    "FidelityFX SSSR"
+   ],
+   "judge": "race",
+   "evidence": "FidelityFX SSSR (Wikipedia page: GPUOpen (list entries))"
+  },
+  {
+   "name": "chromatic aberration",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Chromatic aberration (Wikipedia Category:Image defects (article titles))"
+  },
+  {
+   "name": "vignette",
+   "aliases": [
+    "vignetting"
+   ],
+   "judge": "race",
+   "evidence": "Vignetting (Wikipedia Category:Image defects (article titles))"
+  },
+  {
+   "name": "frame generation",
+   "aliases": [
+    "frame gen",
+    "multi frame generation",
+    "DLSS Frame Generation",
+    "FSR Frame Generation"
+   ],
+   "judge": "race",
+   "evidence": "scope=\"row\" style\"height:2em;\" | 2× Frame Generation (Wikipedia page: Deep Learning Super Sampling (list entries))"
+  },
+  {
+   "name": "NVIDIA Reflex",
+   "aliases": [
+    "Reflex"
+   ],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "XeSS",
+   "aliases": [
+    "Intel XeSS",
+    "Xe Super Sampling"
+   ],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "SSAO",
+   "aliases": [
+    "screen space ambient occlusion",
+    "screen-space ambient occlusion"
+   ],
+   "judge": "race",
+   "evidence": "Screen space ambient occlusion (Wikipedia Category:Global illumination algorithms (article titles))"
+  },
+  {
+   "name": "SSAA",
+   "aliases": [
+    "supersampling",
+    "supersample antialiasing",
+    "super-sampling anti-aliasing"
+   ],
+   "judge": "race",
+   "evidence": "SSAARenderPass (mrdoob/three.js/examples/jsm/postprocessing (file names))"
+  },
+  {
+   "name": "path tracing",
+   "aliases": [
+    "full ray tracing"
+   ],
+   "judge": "race",
+   "evidence": "Path tracing (Wikipedia Category:Global illumination algorithms (article titles))"
+  },
+  {
+   "name": "tessellation",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "triple buffering",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "adaptive sync",
+   "aliases": [
+    "variable refresh rate",
+    "VRR",
+    "G-Sync",
+    "FreeSync"
+   ],
+   "judge": "race",
+   "evidence": "Variable refresh rate (VRR) (Wikipedia page: Screen tearing (list entries))"
+  },
+  {
+   "name": "dynamic resolution scaling",
+   "aliases": [
+    "dynamic resolution"
+   ],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "foliage density",
+   "aliases": [
+    "foliage quality"
+   ],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "model detail",
+   "aliases": [
+    "model quality",
+    "mesh quality"
+   ],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "effects quality",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "volumetric lighting",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "god rays",
+   "aliases": [
+    "crepuscular rays",
+    "light shafts",
+    "sun shafts"
+   ],
+   "judge": "race",
+   "evidence": "Crepuscular rays (Wikipedia page: Video post-processing (list entries))"
+  },
+  {
+   "name": "fog",
+   "aliases": [
+    "fog quality"
+   ],
+   "judge": "race",
+   "evidence": "Fog/mist (Wikipedia page: Video post-processing (list entries))"
+  },
+  {
+   "name": "bump mapping",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Bump mapping (Wikipedia page: Video post-processing (list entries))"
+  },
+  {
+   "name": "color grading",
+   "aliases": [
+    "colour grading"
+   ],
+   "judge": "race",
+   "evidence": "Color grading (Wikipedia page: Video post-processing (list entries))"
+  },
+  {
+   "name": "color correction",
+   "aliases": [
+    "colour correction"
+   ],
+   "judge": "race",
+   "evidence": "Color correction (Wikipedia page: Video post-processing (list entries))"
+  },
+  {
+   "name": "tone mapping",
+   "aliases": [
+    "tonemapper",
+    "filmic tone mapping"
+   ],
+   "judge": "race",
+   "evidence": "Filmic scene tone mapping (Wikipedia page: Video post-processing (list entries))"
+  },
+  {
+   "name": "eye adaptation",
+   "aliases": [
+    "auto exposure"
+   ],
+   "judge": "race",
+   "evidence": "Eye adaptation (Wikipedia page: Video post-processing (list entries))"
+  },
+  {
+   "name": "dithering",
+   "aliases": [
+    "dither"
+   ],
+   "judge": "race",
+   "evidence": "Dither (Wikipedia Category:Image defects (article titles))"
+  },
+  {
+   "name": "DLAA",
+   "aliases": [
+    "Deep Learning Anti-Aliasing"
+   ],
+   "judge": "race",
+   "evidence": "Deep Learning Anti-Aliasing (Wikipedia Category:Anti-aliasing algorithms (article titles))"
+  },
+  {
+   "name": "SMAA",
+   "aliases": [
+    "subpixel morphological anti-aliasing"
+   ],
+   "judge": "heisenbug",
+   "evidence": "smaa (godotengine/godot/servers/rendering/renderer_rd/effects (file names))"
+  },
+  {
+   "name": "MLAA",
+   "aliases": [
+    "morphological antialiasing",
+    "morphological anti-aliasing"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Morphological antialiasing (Wikipedia Category:Anti-aliasing algorithms (article titles))"
+  },
+  {
+   "name": "HBAO+",
+   "aliases": [
+    "HBAO",
+    "horizon-based ambient occlusion"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Ambient occlusion (HBAO, Screen space ambient occlusion (SSAO, reflections), etc. (Wikipedia page: Video post-processing (list entries))"
+  },
+  {
+   "name": "ray-traced ambient occlusion",
+   "aliases": [
+    "RTAO"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Ray-traced ambient occlusion (Wikipedia Category:Global illumination algorithms (article titles))"
+  },
+  {
+   "name": "FidelityFX CACAO",
+   "aliases": [
+    "CACAO"
+   ],
+   "judge": "heisenbug",
+   "evidence": "FidelityFX CACAO (Wikipedia page: GPUOpen (list entries))"
+  },
+  {
+   "name": "subsurface scattering",
+   "aliases": [
+    "SSS"
+   ],
+   "judge": "heisenbug",
+   "evidence": "3  subsurface scattering (src/godot-docs (head nouns: shadows, occlusion, blur, aliasing, antialiasing, filtering, reflections, illumination, scattering, tracing, aberration, buffering, sync, quality, distance, scaling, fullscreen))"
+  },
+  {
+   "name": "parallax occlusion mapping",
+   "aliases": [
+    "POM"
+   ],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "variable rate shading",
+   "aliases": [
+    "VRS",
+    "FidelityFX VS",
+    "FidelityFX Variable Shading"
+   ],
+   "judge": "heisenbug",
+   "evidence": "vrs (godotengine/godot/servers/rendering/renderer_rd/effects (file names))"
+  },
+  {
+   "name": "MetalFX",
+   "aliases": [
+    "MetalFX upscaling"
+   ],
+   "judge": "heisenbug",
+   "evidence": "metal_fx (godotengine/godot/servers/rendering/renderer_rd/effects (file names))"
+  },
+  {
+   "name": "TSR",
+   "aliases": [
+    "temporal super resolution"
+   ],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "AMD Anti-Lag",
+   "aliases": [
+    "Anti-Lag"
+   ],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "FidelityFX CAS",
+   "aliases": [
+    "contrast adaptive sharpening",
+    "AMD CAS"
+   ],
+   "judge": "heisenbug",
+   "evidence": "FidelityFX CAS (Wikipedia page: GPUOpen (list entries))"
+  },
+  {
+   "name": "FSR Ray Regeneration",
+   "aliases": [
+    "Ray Regeneration"
+   ],
+   "judge": "heisenbug",
+   "evidence": "FSR™ Ray Regeneration (Wikipedia page: GPUOpen (list entries))"
+  },
+  {
+   "name": "DLSS Ray Reconstruction",
+   "aliases": [
+    "Ray Reconstruction"
+   ],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "TressFX",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "TressFX (Wikipedia page: GPUOpen (list entries))"
+  },
+  {
+   "name": "HairWorks",
+   "aliases": [
+    "NVIDIA HairWorks"
+   ],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "PhysX",
+   "aliases": [
+    "NVIDIA PhysX"
+   ],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "alpha to coverage",
+   "aliases": [
+    "alpha antialiasing"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Alpha to coverage (Wikipedia Category:Image defects (article titles))"
+  },
+  {
+   "name": "per-pixel lighting",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Per-pixel lighting (Wikipedia Category:Global illumination algorithms (article titles))"
+  },
+  {
+   "name": "contact shadows",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "2  contact shadows (src/godot-docs (head nouns: shadows, occlusion, blur, aliasing, antialiasing, filtering, reflections, illumination, scattering, tracing, aberration, buffering, sync, quality, distance, scaling, fullscreen))"
+  },
+  {
+   "name": "PCSS",
+   "aliases": [
+    "percentage-closer soft shadows",
+    "PCSS shadows"
+   ],
+   "judge": "heisenbug",
+   "evidence": "2  pcss shadows (src/godot-docs (head nouns: shadows, occlusion, blur, aliasing, antialiasing, filtering, reflections, illumination, scattering, tracing, aberration, buffering, sync, quality, distance, scaling, fullscreen))"
+  },
+  {
+   "name": "integer scaling",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "2  integer scaling (src/godot-docs (head nouns: shadows, occlusion, blur, aliasing, antialiasing, filtering, reflections, illumination, scattering, tracing, aberration, buffering, sync, quality, distance, scaling, fullscreen))"
+  },
+  {
+   "name": "anaglyph 3D",
+   "aliases": [
+    "anaglyph",
+    "3D anaglyph"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Anaglyph (Wikipedia page: Video post-processing (list entries))"
+  }
+ ],
+ "womm_candidates": [
+  "anisotropic filtering",
+  "ambient occlusion",
+  "chromatic aberration"
+ ],
+ "bitflip_candidates": [
+  "TressFX",
+  "integer scaling",
+  "anaglyph 3D"
+ ]
+}

@@ -1,0 +1,529 @@
+[
+ {
+  "n": 1,
+  "name": "msyi.ttf",
+  "a": {
+   "name": "msyi.ttf",
+   "aliases": [
+    "Microsoft Yi Baiti"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Microsoft Yi Baiti (Wikipedia page: List of typefaces included with Microsoft Windows (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 2,
+  "name": "monbaiti.ttf",
+  "a": {
+   "name": "monbaiti.ttf",
+   "aliases": [
+    "Mongolian Baiti"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Mongolian Baiti (Wikipedia page: List of typefaces included with Microsoft Windows (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 3,
+  "name": "batang.ttc",
+  "a": {
+   "name": "batang.ttc",
+   "aliases": [
+    "Batang",
+    "BatangChe",
+    "Gungsuh",
+    "GungsuhChe"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Batang (Wikipedia page: List of typefaces included with Microsoft Windows (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 4,
+  "name": "gulim.ttc",
+  "a": {
+   "name": "gulim.ttc",
+   "aliases": [
+    "Gulim",
+    "GulimChe",
+    "Dotum",
+    "DotumChe"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Dotum (Wikipedia page: List of typefaces included with Microsoft Windows (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 5,
+  "name": "YuGothR.ttc",
+  "a": {
+   "name": "YuGothR.ttc",
+   "aliases": [
+    "Yu Gothic",
+    "Yu Gothic UI"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Yu Gothic (Wikipedia page: List of typefaces included with Microsoft Windows (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 6,
+  "name": "yumin.ttf",
+  "a": {
+   "name": "yumin.ttf",
+   "aliases": [
+    "Yu Mincho"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Yu Mincho (Wikipedia page: List of typefaces included with Microsoft Windows (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 7,
+  "name": "simsunb.ttf",
+  "a": {
+   "name": "simsunb.ttf",
+   "aliases": [
+    "SimSun-ExtB"
+   ],
+   "judge": "heisenbug",
+   "evidence": "SimSun-ExtB (Wikipedia page: List of typefaces included with Microsoft Windows (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 8,
+  "name": "SimsunExtG.ttf",
+  "a": {
+   "name": "SimsunExtG.ttf",
+   "aliases": [
+    "SimSun-ExtG"
+   ],
+   "judge": "heisenbug",
+   "evidence": "SimSun-ExtG (Wikipedia page: List of typefaces included with Microsoft Windows (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 9,
+  "name": "simkai.ttf",
+  "a": {
+   "name": "simkai.ttf",
+   "aliases": [
+    "KaiTi"
+   ],
+   "judge": "heisenbug",
+   "evidence": "KaiTi (SimKai) (Wikipedia page: List of typefaces included with Microsoft Windows (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 10,
+  "name": "simfang.ttf",
+  "a": {
+   "name": "simfang.ttf",
+   "aliases": [
+    "FangSong"
+   ],
+   "judge": "heisenbug",
+   "evidence": "FangSong (Wikipedia page: List of typefaces included with Microsoft Windows (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 11,
+  "name": "Deng.ttf",
+  "a": {
+   "name": "Deng.ttf",
+   "aliases": [
+    "DengXian"
+   ],
+   "judge": "heisenbug",
+   "evidence": "DengXian (Wikipedia page: List of typefaces included with Microsoft Windows (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 12,
+  "name": "kaiu.ttf",
+  "a": {
+   "name": "kaiu.ttf",
+   "aliases": [
+    "DFKai-SB"
+   ],
+   "judge": "heisenbug",
+   "evidence": "DFKai-SB (Wikipedia page: List of typefaces included with Microsoft Windows (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 13,
+  "name": "msjh.ttc",
+  "a": {
+   "name": "msjh.ttc",
+   "aliases": [
+    "Microsoft JhengHei",
+    "Microsoft JhengHei UI"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Microsoft JhengHei (Wikipedia page: List of typefaces included with Microsoft Windows (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 14,
+  "name": "mingliu.ttc",
+  "a": {
+   "name": "mingliu.ttc",
+   "aliases": [
+    "MingLiU",
+    "PMingLiU",
+    "MingLiU_HKSCS"
+   ],
+   "judge": "heisenbug",
+   "evidence": "MingLiU, PMingLiU (Wikipedia page: List of typefaces included with Microsoft Windows (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 15,
+  "name": "mingliub.ttc",
+  "a": {
+   "name": "mingliub.ttc",
+   "aliases": [
+    "MingLiU-ExtB",
+    "PMingLiU-ExtB",
+    "MingLiU_HKSCS-ExtB"
+   ],
+   "judge": "heisenbug",
+   "evidence": "MingLiU-ExtB, PMingLiU-ExtB (Wikipedia page: List of typefaces included with Microsoft Windows (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 16,
+  "name": "holomdl2.ttf",
+  "a": {
+   "name": "holomdl2.ttf",
+   "aliases": [
+    "HoloLens MDL2 Assets"
+   ],
+   "judge": "heisenbug",
+   "evidence": "HoloLens MDL2 Assets (Wikipedia page: List of typefaces included with Microsoft Windows (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 17,
+  "name": "segoepr.ttf",
+  "a": {
+   "name": "segoepr.ttf",
+   "aliases": [
+    "Segoe Print"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Segoe Print (Wikipedia page: List of typefaces included with Microsoft Windows (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 18,
+  "name": "segoesc.ttf",
+  "a": {
+   "name": "segoesc.ttf",
+   "aliases": [
+    "Segoe Script"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Segoe Script (Wikipedia page: List of typefaces included with Microsoft Windows (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 19,
+  "name": "seguihis.ttf",
+  "a": {
+   "name": "seguihis.ttf",
+   "aliases": [
+    "Segoe UI Historic"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Segoe UI Historic (Wikipedia page: List of typefaces included with Microsoft Windows (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 20,
+  "name": "SegUIVar.ttf",
+  "a": {
+   "name": "SegUIVar.ttf",
+   "aliases": [
+    "Segoe UI Variable"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Segoe UI Variable (Wikipedia page: List of typefaces included with Microsoft Windows (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 21,
+  "name": "SitkaVF.ttf",
+  "a": {
+   "name": "SitkaVF.ttf",
+   "aliases": [
+    "Sitka Banner",
+    "Sitka Display",
+    "Sitka Heading",
+    "Sitka Small",
+    "Sitka Subheading",
+    "Sitka Text"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Sitka Banner (Wikipedia page: List of typefaces included with Microsoft Windows (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 22,
+  "name": "BIZ-UDGothicR.ttc",
+  "a": {
+   "name": "BIZ-UDGothicR.ttc",
+   "aliases": [
+    "BIZ UDGothic",
+    "BIZ UDPGothic"
+   ],
+   "judge": "heisenbug",
+   "evidence": "BIZ UDGothic, BIZ UDPGothic (Wikipedia page: List of typefaces included with Microsoft Windows (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 23,
+  "name": "BIZ-UDMinchoM.ttc",
+  "a": {
+   "name": "BIZ-UDMinchoM.ttc",
+   "aliases": [
+    "BIZ UDMincho",
+    "BIZ UDPMincho"
+   ],
+   "judge": "heisenbug",
+   "evidence": "BIZ UDMincho, BIZ UDPMincho (Wikipedia page: List of typefaces included with Microsoft Windows (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 24,
+  "name": "UDDigiKyokashoN-R.ttc",
+  "a": {
+   "name": "UDDigiKyokashoN-R.ttc",
+   "aliases": [
+    "UD Digi Kyokasho N-R",
+    "UD Digi Kyokasho NK-R",
+    "UD Digi Kyokasho NP-R"
+   ],
+   "judge": "heisenbug",
+   "evidence": "UD Digi Kyokasho N-R (Wikipedia page: List of typefaces included with Microsoft Windows (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 25,
+  "name": "UDDigiKyokashoN-B.ttc",
+  "a": {
+   "name": "UDDigiKyokashoN-B.ttc",
+   "aliases": [
+    "UD Digi Kyokasho N-B",
+    "UD Digi Kyokasho NK-B",
+    "UD Digi Kyokasho NP-B"
+   ],
+   "judge": "heisenbug",
+   "evidence": "UD Digi Kyokasho N-B (Wikipedia page: List of typefaces included with Microsoft Windows (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 26,
+  "name": "NotoSansHK-VF.ttf",
+  "a": {
+   "name": "NotoSansHK-VF.ttf",
+   "aliases": [
+    "Noto Sans HK"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Noto Sans HK (Wikipedia page: List of typefaces included with Microsoft Windows (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 27,
+  "name": "NotoSerifHK-VF.ttf",
+  "a": {
+   "name": "NotoSerifHK-VF.ttf",
+   "aliases": [
+    "Noto Serif HK"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Noto Serif HK (Wikipedia page: List of typefaces included with Microsoft Windows (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 28,
+  "name": "NotoSansJP-VF.ttf",
+  "a": {
+   "name": "NotoSansJP-VF.ttf",
+   "aliases": [
+    "Noto Sans JP"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Noto Sans JP (Wikipedia page: List of typefaces included with Microsoft Windows (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 29,
+  "name": "NotoSerifJP-VF.ttf",
+  "a": {
+   "name": "NotoSerifJP-VF.ttf",
+   "aliases": [
+    "Noto Serif JP"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Noto Serif JP (Wikipedia page: List of typefaces included with Microsoft Windows (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 30,
+  "name": "NotoSansKR-VF.ttf",
+  "a": {
+   "name": "NotoSansKR-VF.ttf",
+   "aliases": [
+    "Noto Sans KR"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Noto Sans KR (Wikipedia page: List of typefaces included with Microsoft Windows (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 31,
+  "name": "NotoSerifKR-VF.ttf",
+  "a": {
+   "name": "NotoSerifKR-VF.ttf",
+   "aliases": [
+    "Noto Serif KR"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Noto Serif KR (Wikipedia page: List of typefaces included with Microsoft Windows (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 32,
+  "name": "NotoSansSC-VF.ttf",
+  "a": {
+   "name": "NotoSansSC-VF.ttf",
+   "aliases": [
+    "Noto Sans SC"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Noto Sans SC (Wikipedia page: List of typefaces included with Microsoft Windows (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 33,
+  "name": "NotoSerifSC-VF.ttf",
+  "a": {
+   "name": "NotoSerifSC-VF.ttf",
+   "aliases": [
+    "Noto Serif SC"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Noto Serif SC (Wikipedia page: List of typefaces included with Microsoft Windows (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 34,
+  "name": "NotoSansTC-VF.ttf",
+  "a": {
+   "name": "NotoSansTC-VF.ttf",
+   "aliases": [
+    "Noto Sans TC"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Noto Sans TC (Wikipedia page: List of typefaces included with Microsoft Windows (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 35,
+  "name": "NotoSerifTC-VF.ttf",
+  "a": {
+   "name": "NotoSerifTC-VF.ttf",
+   "aliases": [
+    "Noto Serif TC"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Noto Serif TC (Wikipedia page: List of typefaces included with Microsoft Windows (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "n": 36,
+  "name": "Sans Serif Collection",
+  "a": {
+   "name": "Sans Serif Collection",
+   "aliases": [
+    "SansSerifCollection.ttf"
+   ],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ }
+]

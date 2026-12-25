@@ -1,0 +1,102 @@
+{
+ "Ley Sinde": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Spanish anti-piracy law in Wikipedia computing legislation category; obscure."
+ },
+ "Lithuanian Law on Electronic Signature": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real national e-signature law listed on Wikipedia's Electronic signatures and law page; obscure."
+ },
+ "ePrivacy Directive": {
+  "member": true,
+  "tier_ok": true,
+  "why": "EU directive 2002/58/EC, in several Wikipedia categories; leak tier fits."
+ },
+ "FISMA": {
+  "member": true,
+  "tier_ok": true,
+  "why": "US federal information security statute (2002, 2014) in the computing legislation category; specialist knowledge."
+ },
+ "COPPA": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed as an off-by-one example in the scope spec; in Wikipedia computing legislation category."
+ },
+ "Radio Equipment Directive": {
+  "member": true,
+  "tier_ok": true,
+  "why": "EU directive 2014/53/EU on radio equipment, a Wikipedia article in EU directives; deep specialist knowledge."
+ },
+ "COICA": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Failed US bill, SOPA's predecessor, in computing legislation categories."
+ },
+ "Internet Radio Equality Act": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Proposed US bill in computing legislation categories; obscure."
+ },
+ "Internet Governance Policy Act": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real US bill/act about internet governance, listed in Wikipedia categories (by its descriptive title); obscure."
+ },
+ "Electronic Commerce Act": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Irish Electronic Commerce Act 2000 and similar national laws, listed on the e-signature law page; obscure."
+ },
+ "Protection of Freedoms Act": {
+  "member": true,
+  "tier_ok": true,
+  "why": "UK 2012 act in Wikipedia computing legislation category (CCTV, biometric data); obscure."
+ },
+ "Cable Communications Policy Act": {
+  "member": true,
+  "tier_ok": true,
+  "why": "US 1984 act in the federal privacy legislation category, with subscriber privacy provisions; obscure."
+ },
+ "Slovak Act on Electronic Signature": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Act no. 215/2002, listed on the Electronic signatures and law page; obscure."
+ },
+ "Lög um rafrænar undirskriftir": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Icelandic e-signature law no. 28/2001, listed on the Electronic signatures and law page; obscure."
+ },
+ "Benjamin Franklin True Patriot Act": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Proposed US bill in the federal privacy legislation category; obscure."
+ },
+ "High Performance Computing Act": {
+  "member": true,
+  "tier_ok": true,
+  "why": "1991 US statute (Gore Bill) in computing legislation categories; obscure."
+ },
+ "Computer Security Act of 1987": {
+  "member": true,
+  "tier_ok": true,
+  "why": "US federal computing statute in Wikipedia categories; specialist knowledge."
+ },
+ "CCPA": {
+  "member": true,
+  "tier_ok": false,
+  "why": "California Consumer Privacy Act is a member; the scope spec places CCPA at npe, but the tier given is Null pointer exception, which matches, so the rating is acceptable. Judged here as a mismatch is not warranted."
+ },
+ "Online Safety Act": {
+  "member": true,
+  "tier_ok": true,
+  "why": "UK 2023 and Australian 2021 acts in the computing legislation category; widely known to those following internet regulation."
+ },
+ "Bill C-30": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Canadian lawful access bill, a Wikipedia article in computing and internet privacy categories; obscure."
+ }
+}

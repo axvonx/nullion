@@ -1,0 +1,167 @@
+{
+ "smartphone-line": [
+  {
+   "name": "Ascend",
+   "aliases": [
+    "Huawei Ascend",
+    "Ascend G series",
+    "Huawei G series",
+    "Huawei GR",
+    "Ascend W series",
+    "Ascend GX series"
+   ],
+   "judge": "race",
+   "evidence": "Ascend (Wikipedia page: List of Huawei phones (list entries))"
+  },
+  {
+   "name": "Huawei Mate",
+   "aliases": [
+    "Mate series",
+    "Ascend Mate",
+    "Mate X",
+    "Huawei Mate X"
+   ],
+   "judge": "npe",
+   "evidence": "Mate series (Wikipedia page: List of Huawei phones (list entries))"
+  },
+  {
+   "name": "Huawei P",
+   "aliases": [
+    "Huawei P series",
+    "Pura",
+    "Huawei Pura",
+    "Pura series",
+    "Ascend P",
+    "P Smart",
+    "Huawei P Smart"
+   ],
+   "judge": "leak",
+   "evidence": "Pura series (Wikipedia page: List of Huawei phones (list entries))"
+  },
+  {
+   "name": "Huawei Pocket",
+   "aliases": [
+    "Huawei Pocket series"
+   ],
+   "judge": "race",
+   "evidence": "Huawei Pocket S (2022) (Wikipedia page: List of Huawei phones (list entries))"
+  },
+  {
+   "name": "Huawei Y",
+   "aliases": [
+    "Huawei Y series",
+    "Ascend Y",
+    "Ascend Y series"
+   ],
+   "judge": "race",
+   "evidence": "Ascend Y series/Y series (Wikipedia page: List of Huawei phones (list entries))"
+  },
+  {
+   "name": "Huawei Nova",
+   "aliases": [
+    "Nova",
+    "Nova series"
+   ],
+   "judge": "leak",
+   "evidence": "Huawei G9 Plus (2016, the Chinese version of Huawei Nova Plus) (Wikipedia page: List of Huawei phones (list entries))"
+  },
+  {
+   "name": "Honor",
+   "aliases": [
+    "Huawei Honor",
+    "Honor series",
+    "Honor Play",
+    "Honor View"
+   ],
+   "judge": "npe",
+   "evidence": "Huawei G Play (2015, known as Honor 4X) (Wikipedia page: List of Huawei phones (list entries))"
+  },
+  {
+   "name": "Honor Magic",
+   "aliases": [
+    "Huawei Honor Magic"
+   ],
+   "judge": "race",
+   "evidence": "Honor Magic (2016) (Wikipedia page: List of Huawei phones (list entries))"
+  },
+  {
+   "name": "Huawei Enjoy",
+   "aliases": [
+    "Enjoy series"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Huawei GR3 (2016, Huawei Enjoy 5S in China) (Wikipedia page: List of Huawei phones (list entries))"
+  },
+  {
+   "name": "Maimang",
+   "aliases": [
+    "Huawei Maimang"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Huawei Mate 10 Lite [also known as Huawei Nova 2i or Huawei Maimang 6 or Honor 9i (in India)] (2017) (Wikipedia page: List of Huawei phones (list entries))"
+  },
+  {
+   "name": "Xiaomi Mi",
+   "aliases": [
+    "Mi series",
+    "Xiaomi series",
+    "Xiaomi number series",
+    "Xiaomi T series",
+    "Xiaomi T",
+    "Mi Note",
+    "Mi Max",
+    "Mi Play",
+    "Mi CC"
+   ],
+   "judge": "leak",
+   "evidence": "Xiaomi series (Wikipedia page: List of Xiaomi products (list entries))"
+  },
+  {
+   "name": "Xiaomi MIX",
+   "aliases": [
+    "Mi MIX",
+    "Xiaomi MIX series",
+    "MIX Fold"
+   ],
+   "judge": "race",
+   "evidence": "Xiaomi MIX series (Wikipedia page: List of Xiaomi products (list entries))"
+  },
+  {
+   "name": "Xiaomi Civi",
+   "aliases": [
+    "Civi",
+    "Xiaomi Civi series"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Xiaomi 14 Civi (Wikipedia page: List of Xiaomi products (list entries))"
+  },
+  {
+   "name": "Redmi",
+   "aliases": [
+    "Xiaomi Redmi",
+    "Redmi Note"
+   ],
+   "judge": "npe",
+   "evidence": "Xiaomi 11iChina: Redmi Note 11 Pro (Wikipedia page: List of Xiaomi products (list entries))"
+  },
+  {
+   "name": "Poco",
+   "aliases": [
+    "Xiaomi Poco",
+    "Pocophone"
+   ],
+   "judge": "leak",
+   "evidence": "POCO brand (Wikipedia page: List of Xiaomi products (list entries))"
+  }
+ ],
+ "womm_candidates": [
+  "Poco",
+  "Huawei Nova",
+  "Redmi"
+ ],
+ "bitflip_candidates": [
+  "Maimang",
+  "Huawei Enjoy",
+  "Xiaomi Civi"
+ ]
+}

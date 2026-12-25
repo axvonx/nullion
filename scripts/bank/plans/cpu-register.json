@@ -1,0 +1,180 @@
+{
+ "sparse": [
+  {
+   "repo": "netwide-assembler/nasm",
+   "dir": "nasm",
+   "paths": [
+    "x86"
+   ]
+  },
+  {
+   "repo": "torvalds/linux",
+   "dir": "linux",
+   "paths": [
+    "arch/arm64/tools",
+    "arch/riscv/include/asm"
+   ]
+  },
+  {
+   "repo": "llvm/llvm-project",
+   "dir": "llvm-project-regs",
+   "paths": [
+    "llvm/lib/Target/X86",
+    "llvm/lib/Target/Sparc",
+    "llvm/lib/Target/PowerPC",
+    "llvm/lib/Target/SystemZ"
+   ]
+  }
+ ],
+ "heads": [
+  "register",
+  "registers",
+  "pointer",
+  "counter",
+  "accumulator"
+ ],
+ "trees": [
+  "kernel",
+  "src/linux",
+  "src/freebsd",
+  "src/xnu",
+  "src/illumos-gate",
+  "src/llvm",
+  "src/mame",
+  "src/golang-arch",
+  "src/windows-driver-docs"
+ ],
+ "extract": [
+  {
+   "tree": "src/nasm",
+   "file": "x86/regs.dat",
+   "regex": "^([a-z][a-z0-9_]*(?:-[0-9]+)?)\\s+\\S+",
+   "partial": "only register rows are entries; comment and blank lines are skipped"
+  },
+  {
+   "tree": "src/linux",
+   "file": "arch/arm64/tools/sysreg",
+   "regex": "^Sysreg\\s+(\\w+)",
+   "partial": "only the Sysreg header lines name registers; the other lines describe bit fields"
+  },
+  {
+   "tree": "src/linux",
+   "file": "arch/riscv/include/asm/csr.h",
+   "regex": "^#define\\s+CSR_([A-Z0-9]+)\\s",
+   "partial": "only CSR_ address defines name registers; the other lines are bit masks and helper macros"
+  },
+  {
+   "tree": "src/llvm-project-regs",
+   "file": "llvm/lib/Target/X86/X86RegisterInfo.td",
+   "regex": "^\\s*def\\s+([A-Z][A-Z0-9_]*)\\s*:\\s*X86Reg",
+   "partial": "only individual register definitions; register classes and subregister indices are skipped"
+  },
+  {
+   "tree": "src/llvm-project-regs",
+   "file": "llvm/lib/Target/Sparc/SparcRegisterInfo.td",
+   "regex": "^\\s*def\\s+([A-Z][A-Z0-9_]*)\\s*:",
+   "partial": "only named definitions; register classes and helper classes are skipped"
+  },
+  {
+   "tree": "src/llvm-project-regs",
+   "file": "llvm/lib/Target/PowerPC/PPCRegisterInfo.td",
+   "regex": "^\\s*def\\s+([A-Z][A-Z0-9_]*)\\s*:",
+   "partial": "only named definitions; register classes and helper classes are skipped"
+  },
+  {
+   "tree": "src/llvm-project-regs",
+   "file": "llvm/lib/Target/SystemZ/SystemZRegisterInfo.td",
+   "regex": "^\\s*def\\s+([A-Z][A-Z0-9_]*)\\s*:",
+   "partial": "only named definitions; register classes and helper classes are skipped"
+  }
+ ],
+ "wiki": [
+  "Category:Digital registers"
+ ],
+ "wikilist": [
+  "Processor register",
+  "Status register",
+  "FLAGS register",
+  "Control register",
+  "X86",
+  "X86 memory segmentation",
+  "X86 debug register",
+  "MOS Technology 6502",
+  "Zilog Z80",
+  "Intel 8080",
+  "Motorola 68000",
+  "PDP-11 architecture",
+  "IBM System/360 architecture",
+  "MIPS architecture",
+  "ARM architecture family",
+  "SPARC",
+  "RISC-V",
+  "SuperH",
+  "Little man computer"
+ ],
+ "context": [
+  "register",
+  "CPU",
+  "processor"
+ ],
+ "covers": {
+  "general-purpose and data registers": [
+   "src/nasm",
+   "Processor register",
+   "X86",
+   "Motorola 68000",
+   "Zilog Z80",
+   "Intel 8080",
+   "MIPS architecture",
+   "src/llvm-project-regs"
+  ],
+  "addressing and stack roles": [
+   "Category:Digital registers",
+   "Processor register",
+   "MOS Technology 6502",
+   "Zilog Z80",
+   "PDP-11 architecture",
+   "MIPS architecture",
+   "ARM architecture family",
+   "RISC-V",
+   "src/linux"
+  ],
+  "execution and textbook datapath": [
+   "Category:Digital registers",
+   "Processor register",
+   "Little man computer",
+   "kernel",
+   "src/llvm"
+  ],
+  "status and flags": [
+   "Status register",
+   "FLAGS register",
+   "ARM architecture family",
+   "IBM System/360 architecture",
+   "SPARC",
+   "src/llvm-project-regs",
+   "src/linux"
+  ],
+  "segment registers": [
+   "src/nasm",
+   "X86 memory segmentation",
+   "src/llvm-project-regs"
+  ],
+  "control, system and debug": [
+   "Control register",
+   "X86 debug register",
+   "src/nasm",
+   "src/linux",
+   "SuperH",
+   "src/freebsd",
+   "src/xnu"
+  ],
+  "floating-point and vector": [
+   "src/nasm",
+   "src/llvm-project-regs",
+   "X86",
+   "Processor register",
+   "src/linux"
+  ]
+ }
+}

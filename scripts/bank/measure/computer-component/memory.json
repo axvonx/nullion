@@ -1,0 +1,1554 @@
+{
+ "subkinds": [
+  {
+   "name": "core boards and processors",
+   "answers": [
+    {
+     "name": "motherboard",
+     "aliases": [
+      "mainboard",
+      "system board",
+      "logic board",
+      "mobo"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "CPU",
+     "aliases": [
+      "processor",
+      "central processing unit",
+      "microprocessor"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "daughterboard",
+     "aliases": [
+      "daughter board",
+      "daughtercard"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "backplane",
+     "aliases": [
+      "passive backplane"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "expansion board",
+     "aliases": [
+      "add-in board",
+      "add-on board"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "slot processor module",
+     "aliases": [
+      "Slot 1 cartridge",
+      "Slot A cartridge"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "CPU upgrade board",
+     "aliases": [
+      "processor upgrade card",
+      "CPU accelerator card"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "passive backplane PC",
+     "aliases": [
+      "passive backplane system board",
+      "single board computer backplane"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Motherboard",
+     "why": "board and motherboard-related articles"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Central processing unit",
+     "why": "CPU kinds and related parts"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Computer buses",
+     "why": "backplane and bus-related parts"
+    }
+   ]
+  },
+  {
+   "name": "memory",
+   "answers": [
+    {
+     "name": "RAM",
+     "aliases": [
+      "memory",
+      "random access memory",
+      "random-access memory",
+      "memory stick",
+      "RAM stick"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "DIMM",
+     "aliases": [
+      "dual in-line memory module"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "DRAM",
+     "aliases": [
+      "dynamic RAM",
+      "dynamic random access memory"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "SIMM",
+     "aliases": [
+      "single in-line memory module"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "ROM chip",
+     "aliases": [
+      "ROM",
+      "read-only memory",
+      "read only memory"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "BIOS chip",
+     "aliases": [
+      "BIOS ROM",
+      "BIOS flash chip",
+      "CMOS chip"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "cache chip",
+     "aliases": [
+      "L2 cache chip",
+      "external cache",
+      "cache memory chip"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "SO-DIMM",
+     "aliases": [
+      "SODIMM",
+      "small outline DIMM"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "video RAM",
+     "aliases": [
+      "VRAM",
+      "video memory"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "SRAM",
+     "aliases": [
+      "static RAM",
+      "static random access memory"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "EEPROM",
+     "aliases": [
+      "electrically erasable programmable ROM"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "COAST module",
+     "aliases": [
+      "cache on a stick",
+      "CELP module"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "RIMM",
+     "aliases": [
+      "Rambus inline memory module",
+      "RDRAM module"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "EPROM",
+     "aliases": [
+      "erasable programmable ROM"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "SPD chip",
+     "aliases": [
+      "serial presence detect chip",
+      "SPD EEPROM"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "DIP RAM chip",
+     "aliases": [
+      "DIP memory chip",
+      "DRAM DIP"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "CAMM module",
+     "aliases": [
+      "CAMM",
+      "compression attached memory module"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Computer memory",
+     "why": "memory kinds"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Computer memory modules",
+     "why": "module form factors such as DIMM and SIMM"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Non-volatile memory",
+     "why": "ROM, EEPROM and flash chip kinds"
+    }
+   ]
+  },
+  {
+   "name": "expansion cards",
+   "answers": [
+    {
+     "name": "graphics card",
+     "aliases": [
+      "GPU",
+      "video card",
+      "graphics processing unit",
+      "graphics adapter",
+      "display adapter",
+      "video adapter",
+      "graphic card"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "sound card",
+     "aliases": [
+      "audio card",
+      "soundcard",
+      "audio interface card"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "network card",
+     "aliases": [
+      "NIC",
+      "network interface card",
+      "network adapter",
+      "Ethernet card",
+      "LAN card"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Wi-Fi card",
+     "aliases": [
+      "wireless card",
+      "WLAN card",
+      "wifi adapter",
+      "wireless adapter"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "modem card",
+     "aliases": [
+      "modem",
+      "internal modem"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "capture card",
+     "aliases": [
+      "video capture card",
+      "TV tuner card",
+      "TV tuner"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "RAID controller",
+     "aliases": [
+      "RAID card",
+      "RAID controller card"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "riser card",
+     "aliases": [
+      "riser",
+      "riser board"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "expansion card",
+     "aliases": [
+      "add-in card",
+      "PCIe card",
+      "add-on card"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "USB expansion card",
+     "aliases": [
+      "USB card",
+      "USB controller card"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "SCSI controller",
+     "aliases": [
+      "SCSI card",
+      "SCSI adapter",
+      "SCSI host adapter"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Bluetooth card",
+     "aliases": [
+      "Bluetooth adapter"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "I/O card",
+     "aliases": [
+      "multi I/O card",
+      "serial port card",
+      "parallel port card"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "physics processing unit card",
+     "aliases": [
+      "PPU",
+      "PhysX card"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "3D accelerator card",
+     "aliases": [
+      "Voodoo card",
+      "3D graphics accelerator"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "MIDI interface card",
+     "aliases": [
+      "MPU-401 card"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "ISDN adapter",
+     "aliases": [
+      "ISDN card"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "FireWire card",
+     "aliases": [
+      "IEEE 1394 card"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "CGA card",
+     "aliases": [
+      "Color Graphics Adapter",
+      "EGA card",
+      "VGA card",
+      "MDA card",
+      "Hercules card"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "HBA",
+     "aliases": [
+      "host bus adapter",
+      "Fibre Channel HBA"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Thunderbolt card",
+     "aliases": [
+      "Thunderbolt add-in card"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "NVMe adapter card",
+     "aliases": [
+      "M.2 adapter card",
+      "M.2 to PCIe adapter"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Sound cards",
+     "why": "sound card kinds"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Graphics cards",
+     "why": "video card kinds"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Expansion cards",
+     "why": "expansion card kinds"
+    }
+   ]
+  },
+  {
+   "name": "chips",
+   "answers": [
+    {
+     "name": "chipset",
+     "aliases": [
+      "motherboard chipset",
+      "PCH",
+      "platform controller hub"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "northbridge",
+     "aliases": [
+      "north bridge",
+      "memory controller hub",
+      "MCH"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "southbridge",
+     "aliases": [
+      "south bridge",
+      "I/O controller hub",
+      "ICH"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Super I/O",
+     "aliases": [
+      "Super IO",
+      "SIO chip",
+      "Super I/O chip"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "clock generator",
+     "aliases": [
+      "clock chip",
+      "clock synthesizer",
+      "clock generator chip"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "TPM",
+     "aliases": [
+      "trusted platform module",
+      "TPM chip"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "real-time clock",
+     "aliases": [
+      "RTC",
+      "RTC chip",
+      "real time clock"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "math coprocessor",
+     "aliases": [
+      "FPU chip",
+      "floating-point unit chip",
+      "numeric coprocessor",
+      "x87",
+      "8087"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "audio codec",
+     "aliases": [
+      "audio codec chip",
+      "Realtek codec",
+      "AC97 codec",
+      "HD Audio codec"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Ethernet controller",
+     "aliases": [
+      "LAN chip",
+      "network controller chip",
+      "NIC chip"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "embedded controller",
+     "aliases": [
+      "EC",
+      "EC chip"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "hardware monitor chip",
+     "aliases": [
+      "hardware monitoring chip",
+      "sensor chip",
+      "H/W monitor"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "DMA controller",
+     "aliases": [
+      "8237",
+      "DMA chip"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "interrupt controller",
+     "aliases": [
+      "PIC",
+      "8259",
+      "programmable interrupt controller"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "keyboard controller",
+     "aliases": [
+      "8042",
+      "KBC"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "UART",
+     "aliases": [
+      "universal asynchronous receiver-transmitter",
+      "16550",
+      "serial controller chip"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "programmable interval timer",
+     "aliases": [
+      "PIT",
+      "8253",
+      "8254"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "USB controller chip",
+     "aliases": [
+      "USB host controller",
+      "xHCI controller"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "SATA controller chip",
+     "aliases": [
+      "SATA controller",
+      "AHCI controller"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "BMC",
+     "aliases": [
+      "baseboard management controller"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "PCIe switch",
+     "aliases": [
+      "PLX chip",
+      "PCIe bridge",
+      "PCI bridge"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Chipsets",
+     "why": "chipset kinds"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Sound chips",
+     "why": "audio chips"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Graphics chips",
+     "why": "graphics chips"
+    }
+   ]
+  },
+  {
+   "name": "storage drives",
+   "answers": [
+    {
+     "name": "hard drive",
+     "aliases": [
+      "HDD",
+      "hard disk",
+      "hard disk drive",
+      "hard disc",
+      "disk drive",
+      "hard disk drive"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "SSD",
+     "aliases": [
+      "solid state drive",
+      "solid-state drive",
+      "solid state disk"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "optical drive",
+     "aliases": [
+      "CD drive",
+      "DVD drive",
+      "CD-ROM drive",
+      "Blu-ray drive",
+      "disc drive",
+      "CD-ROM",
+      "DVD-ROM",
+      "disk drive optical"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "floppy drive",
+     "aliases": [
+      "floppy disk drive",
+      "FDD",
+      "floppy disk",
+      "floppy"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "NVMe drive",
+     "aliases": [
+      "NVMe SSD",
+      "M.2 SSD",
+      "M.2 drive",
+      "NVMe"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "tape drive",
+     "aliases": [
+      "tape streamer",
+      "DAT drive",
+      "QIC drive"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Zip drive",
+     "aliases": [
+      "Iomega Zip",
+      "internal Zip drive"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "SSHD",
+     "aliases": [
+      "hybrid drive",
+      "solid state hybrid drive"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "CD burner",
+     "aliases": [
+      "CD writer",
+      "DVD burner",
+      "DVD writer"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "card reader",
+     "aliases": [
+      "internal card reader",
+      "memory card reader"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Optane drive",
+     "aliases": [
+      "Intel Optane",
+      "Optane memory"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "MFM drive",
+     "aliases": [
+      "ST-506 drive",
+      "RLL drive"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "IDE drive",
+     "aliases": [
+      "PATA drive",
+      "ATA drive",
+      "IDE hard drive"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "SCSI drive",
+     "aliases": [
+      "SCSI hard drive",
+      "SCSI disk"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "SuperDisk drive",
+     "aliases": [
+      "LS-120 drive",
+      "LS-120"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Jaz drive",
+     "aliases": [
+      "Iomega Jaz"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "magneto-optical drive",
+     "aliases": [
+      "MO drive",
+      "magneto optical drive"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "eMMC module",
+     "aliases": [
+      "eMMC",
+      "eMMC storage"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "HD DVD drive",
+     "aliases": [
+      "HD-DVD drive"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Computer storage devices",
+     "why": "storage device kinds"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Rotating disc computer storage media",
+     "why": "disc drive kinds"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Solid-state computer storage",
+     "why": "SSD and flash storage kinds"
+    }
+   ]
+  },
+  {
+   "name": "power and board electronics",
+   "answers": [
+    {
+     "name": "power supply",
+     "aliases": [
+      "PSU",
+      "power supply unit",
+      "power unit"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "CMOS battery",
+     "aliases": [
+      "BIOS battery",
+      "coin cell battery",
+      "CR2032",
+      "motherboard battery",
+      "RTC battery",
+      "button cell"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "capacitor",
+     "aliases": [
+      "cap",
+      "electrolytic capacitor",
+      "MLCC",
+      "condenser"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "VRM",
+     "aliases": [
+      "voltage regulator module",
+      "voltage regulator",
+      "power delivery"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "resistor",
+     "aliases": [
+      "SMD resistor"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "inductor",
+     "aliases": [
+      "choke",
+      "coil",
+      "power choke"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "MOSFET",
+     "aliases": [
+      "transistor",
+      "power MOSFET",
+      "FET"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "crystal oscillator",
+     "aliases": [
+      "quartz crystal",
+      "crystal",
+      "oscillator",
+      "xtal"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "diode",
+     "aliases": [
+      "rectifier diode",
+      "Schottky diode",
+      "Zener diode"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "transformer",
+     "aliases": [
+      "PSU transformer"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "fuse",
+     "aliases": [
+      "PSU fuse",
+      "polyfuse"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "LED",
+     "aliases": [
+      "light emitting diode",
+      "motherboard LED",
+      "power LED"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "power switch",
+     "aliases": [
+      "power button",
+      "front panel power switch",
+      "reset switch"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "PC speaker",
+     "aliases": [
+      "internal speaker",
+      "beeper",
+      "buzzer",
+      "system speaker",
+      "motherboard speaker"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "PWM controller",
+     "aliases": [
+      "PWM chip",
+      "phase controller"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "DrMOS",
+     "aliases": [
+      "smart power stage",
+      "power stage"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "bridge rectifier",
+     "aliases": [
+      "rectifier"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "varistor",
+     "aliases": [
+      "MOV",
+      "metal oxide varistor"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "voltage regulator IC",
+     "aliases": [
+      "linear regulator",
+      "LDO",
+      "7805"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "thermistor",
+     "aliases": [
+      "NTC thermistor",
+      "temperature sensor"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "PFC circuit",
+     "aliases": [
+      "power factor correction",
+      "PFC choke"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "POST code display",
+     "aliases": [
+      "debug LED",
+      "Q-code display",
+      "diagnostic LED"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Electrical components",
+     "why": "component kinds"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Power supplies",
+     "why": "power part kinds"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Transistors",
+     "why": "transistor kinds"
+    }
+   ]
+  },
+  {
+   "name": "cooling",
+   "answers": [
+    {
+     "name": "heatsink",
+     "aliases": [
+      "heat sink",
+      "CPU heatsink",
+      "heat spreader"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "case fan",
+     "aliases": [
+      "fan",
+      "computer fan",
+      "cooling fan",
+      "system fan",
+      "chassis fan"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "CPU cooler",
+     "aliases": [
+      "CPU fan",
+      "processor cooler",
+      "CPU heatsink fan",
+      "HSF",
+      "air cooler"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "heat pipe",
+     "aliases": [
+      "heatpipe",
+      "heat pipes"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "water block",
+     "aliases": [
+      "waterblock",
+      "CPU block",
+      "CPU water block"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "pump",
+     "aliases": [
+      "water pump",
+      "coolant pump",
+      "liquid cooling pump"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "radiator",
+     "aliases": [
+      "rad",
+      "liquid cooling radiator"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "AIO cooler",
+     "aliases": [
+      "all-in-one liquid cooler",
+      "liquid cooler",
+      "AIO",
+      "water cooler",
+      "liquid cooling"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "reservoir",
+     "aliases": [
+      "coolant reservoir",
+      "water reservoir",
+      "res"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "vapor chamber",
+     "aliases": [
+      "vapour chamber"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Peltier cooler",
+     "aliases": [
+      "thermoelectric cooler",
+      "TEC",
+      "Peltier module"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "chipset fan",
+     "aliases": [
+      "northbridge fan",
+      "chipset cooler"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "GPU cooler",
+     "aliases": [
+      "graphics card cooler",
+      "GPU fan",
+      "VGA cooler"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "VRM heatsink",
+     "aliases": [
+      "MOSFET heatsink",
+      "VRM heat sink"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "fan controller",
+     "aliases": [
+      "fan hub",
+      "fan splitter"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "M.2 heatsink",
+     "aliases": [
+      "SSD heatsink",
+      "NVMe heatsink"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "backplate",
+     "aliases": [
+      "cooler backplate",
+      "GPU backplate"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "blower fan",
+     "aliases": [
+      "radial fan",
+      "centrifugal fan",
+      "blower"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "thermal sensor",
+     "aliases": [
+      "temperature probe",
+      "thermal probe"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "fan shroud",
+     "aliases": [
+      "cooler shroud"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Computer hardware cooling",
+     "why": "cooling hardware kinds"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Computer cooling",
+     "why": "cooling parts and methods"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Heat transfer",
+     "why": "heat pipes and related parts"
+    }
+   ]
+  },
+  {
+   "name": "internal connections",
+   "answers": [
+    {
+     "name": "CPU socket",
+     "aliases": [
+      "processor socket",
+      "socket",
+      "LGA socket",
+      "PGA socket",
+      "ZIF socket"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "PCIe slot",
+     "aliases": [
+      "PCI Express slot",
+      "PCI-E slot",
+      "PCIe x16 slot",
+      "expansion slot",
+      "PCI slot"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "DIMM slot",
+     "aliases": [
+      "RAM slot",
+      "memory slot",
+      "memory socket"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "SATA port",
+     "aliases": [
+      "SATA connector",
+      "SATA header"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "SATA cable",
+     "aliases": [
+      "SATA data cable",
+      "SATA lead"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "front-panel header",
+     "aliases": [
+      "front panel connector",
+      "front panel header",
+      "F_PANEL",
+      "system panel header"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "jumper",
+     "aliases": [
+      "jumper pins",
+      "CMOS jumper",
+      "clear CMOS jumper",
+      "shunt"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "DIP switch",
+     "aliases": [
+      "DIP switches",
+      "dip switch bank"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "ribbon cable",
+     "aliases": [
+      "IDE cable",
+      "PATA cable",
+      "IDE ribbon",
+      "flat cable",
+      "floppy cable"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "M.2 slot",
+     "aliases": [
+      "M.2 socket",
+      "M2 slot",
+      "NVMe slot"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "ISA slot",
+     "aliases": [
+      "ISA bus slot",
+      "industry standard architecture slot"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "AGP slot",
+     "aliases": [
+      "accelerated graphics port slot",
+      "AGP"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "power connector",
+     "aliases": [
+      "24-pin connector",
+      "ATX power connector",
+      "ATX connector",
+      "8-pin EPS connector",
+      "EPS12V connector",
+      "molex connector",
+      "Molex",
+      "4-pin Molex"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "PCIe power connector",
+     "aliases": [
+      "6-pin PCIe power",
+      "PCIe 8-pin",
+      "12VHPWR",
+      "12V-2x6"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "fan header",
+     "aliases": [
+      "CPU_FAN header",
+      "fan connector",
+      "chassis fan header"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "USB header",
+     "aliases": [
+      "internal USB header",
+      "USB 2.0 header",
+      "USB 3.0 header"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "audio header",
+     "aliases": [
+      "HD audio header",
+      "front panel audio header",
+      "AAFP"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "RGB header",
+     "aliases": [
+      "ARGB header",
+      "addressable RGB header",
+      "LED header",
+      "12V RGB header"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "PCI slot",
+     "aliases": [
+      "conventional PCI slot",
+      "PCI bus slot"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "VESA local bus slot",
+     "aliases": [
+      "VLB slot",
+      "VL-bus slot"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "EISA slot",
+     "aliases": [
+      "EISA bus slot"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "CPU power header",
+     "aliases": [
+      "EPS header",
+      "ATX12V connector",
+      "4-pin ATX12V"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "serial header",
+     "aliases": [
+      "COM header",
+      "internal serial port header"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "TPM header",
+     "aliases": [
+      "TPM connector"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "BIOS socket",
+     "aliases": [
+      "BIOS chip socket",
+      "PLCC socket"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "floppy connector",
+     "aliases": [
+      "floppy header",
+      "FDD header"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "CNR slot",
+     "aliases": [
+      "communications network riser slot",
+      "AMR slot",
+      "ACR slot"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "SAS cable",
+     "aliases": [
+      "mini-SAS cable",
+      "SFF-8087 cable"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "U.2 connector",
+     "aliases": [
+      "U.2 port",
+      "SFF-8639",
+      "OCuLink"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Computer buses",
+     "why": "bus and slot kinds"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Computer connectors",
+     "why": "internal connector kinds"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Motherboard",
+     "why": "slot and header related articles"
+    }
+   ]
+  }
+ ],
+ "writer": "claude-sonnet-5-5"
+}

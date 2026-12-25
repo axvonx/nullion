@@ -1,0 +1,2969 @@
+{
+ "product-codename": [
+  {
+   "name": "Amber",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "Amber (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Pong",
+   "judge": "race",
+   "aliases": [],
+   "evidence": "Pong (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Spacewar",
+   "judge": "race",
+   "aliases": [],
+   "evidence": "Spacewar (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Addison",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "addison (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Ahannah",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "ahannah (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Akari",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "akari (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Akatsuki",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "akatsuki (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Akershus",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "akershus (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Akita",
+   "judge": "race",
+   "aliases": [],
+   "evidence": "akita (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Albus",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "albus (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Angler",
+   "judge": "race",
+   "aliases": [],
+   "evidence": "angler (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Anne",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "anne (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Armani",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "armani (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Aston",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "aston (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Athene",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "athene (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Audi",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "audi (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Aura",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "aura (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Aurora",
+   "judge": "race",
+   "aliases": [],
+   "evidence": "aurora (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Avalon",
+   "judge": "leak",
+   "aliases": [],
+   "evidence": "avalon (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Avicii",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "avicii (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Axolotl",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "axolotl (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Bacon",
+   "judge": "race",
+   "aliases": [],
+   "evidence": "bacon (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Baracus",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "baracus (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Barbet",
+   "judge": "race",
+   "aliases": [],
+   "evidence": "barbet (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Bardock",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "bardock (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Bathena",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "bathena (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Beast",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "beast (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Beckham",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "beckham (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Berkeley",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "berkeley (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Berlin",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "berlin (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Beryllium",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "beryllium (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Billie",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "billie (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Blazer",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "blazer (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Bluejay",
+   "judge": "race",
+   "aliases": [],
+   "evidence": "bluejay (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Blueline",
+   "judge": "race",
+   "aliases": [],
+   "evidence": "blueline (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Bonito",
+   "judge": "race",
+   "aliases": [],
+   "evidence": "bonito (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Borneo",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "borneo (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Bramble",
+   "judge": "race",
+   "aliases": [],
+   "evidence": "bramble (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Bronco",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "bronco (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Bullhead",
+   "judge": "race",
+   "aliases": [],
+   "evidence": "bullhead (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Caiman",
+   "judge": "race",
+   "aliases": [],
+   "evidence": "caiman (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Capricorn",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "capricorn (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Castor",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "castor (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Cedric",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "cedric (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Cepheus",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "cepheus (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Chaozu",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "chaozu (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Charlotte",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "charlotte (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Cheeseburger",
+   "judge": "race",
+   "aliases": [],
+   "evidence": "cheeseburger (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Cheetah",
+   "judge": "leak",
+   "aliases": [],
+   "evidence": "cheetah (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Chef",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "chef (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Cheryl",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "cheryl (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Chiron",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "chiron (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Comet",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "comet (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Condor",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "condor (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Coral",
+   "judge": "race",
+   "aliases": [],
+   "evidence": "coral (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Corvette",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "corvette (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Crackling",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "crackling (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Crosshatch",
+   "judge": "race",
+   "aliases": [],
+   "evidence": "crosshatch (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Cupid",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "cupid (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Deadpool",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "deadpool (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Deb",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "deb (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Denver",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "denver (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Devon",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "devon (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Dipper",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "dipper (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Discovery",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "discovery (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Dodge",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "dodge (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Dogo",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "dogo (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Dopinder",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "dopinder (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Dragon",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "dragon (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Dre",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "dre (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Dubai",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "dubai (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Dumpling",
+   "judge": "race",
+   "aliases": [],
+   "evidence": "dumpling (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Ebba",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "ebba (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Elish",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "elish (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Ellis",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "ellis (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Enchilada",
+   "judge": "race",
+   "aliases": [],
+   "evidence": "enchilada (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Enuma",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "enuma (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Equuleus",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "equuleus (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Ether",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "ether (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Evert",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "evert (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Fairlady",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "fairlady (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Falcon",
+   "judge": "race",
+   "aliases": [],
+   "evidence": "falcon (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Felix",
+   "judge": "race",
+   "aliases": [],
+   "evidence": "felix (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Figo",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "figo (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Flame",
+   "judge": "race",
+   "aliases": [],
+   "evidence": "flame (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Flo",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "flo (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Flounder",
+   "judge": "race",
+   "aliases": [],
+   "evidence": "flounder (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Flox",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "flox (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Fogo",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "fogo (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Frankel",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "frankel (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Fugu",
+   "judge": "race",
+   "aliases": [],
+   "evidence": "fugu (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Fuxi",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "fuxi (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Gemini",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "gemini (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Ghost",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "ghost (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Giulia",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "giulia (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Gohan",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "gohan (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Griffin",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "griffin (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Grus",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "grus (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Guacamole",
+   "aliases": [
+    "guacamoleb"
+   ],
+   "judge": "race",
+   "evidence": "guacamoleb (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Gunnar",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "gunnar (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Ham",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "ham (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Hammerhead",
+   "judge": "race",
+   "aliases": [],
+   "evidence": "hammerhead (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Hannah",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "hannah (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Harpia",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "harpia (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Hawao",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "hawao (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Hayabusa",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "hayabusa (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Heart",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "heart (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Hotdog",
+   "judge": "race",
+   "aliases": [],
+   "evidence": "hotdog (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Huashan",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "huashan (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Hummer",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "hummer (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Husky",
+   "judge": "race",
+   "aliases": [],
+   "evidence": "husky (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Hydrogen",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "hydrogen (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Ibiza",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "ibiza (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Infiniti",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "infiniti (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Ingot",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "ingot (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Instantnoodle",
+   "aliases": [
+    "instantnoodlep"
+   ],
+   "judge": "race",
+   "evidence": "instantnoodlep (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Ivy",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "ivy (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Jalebi",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "jalebi (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Jasmine",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "jasmine (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Jason",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "jason (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Jaws",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "jaws (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Karin",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "karin (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Kenzo",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "kenzo (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Kingdom",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "kingdom (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Kipper",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "kipper (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Kirin",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "kirin (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Kiwi",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "kiwi (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Komodo",
+   "judge": "race",
+   "aliases": [],
+   "evidence": "komodo (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Kugo",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "kugo (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Kuntao",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "kuntao (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Lake",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "lake (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Lancelot",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "lancelot (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Land",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "land (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Lavender",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "lavender (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Lemonade",
+   "aliases": [
+    "lemonades"
+   ],
+   "judge": "race",
+   "evidence": "lemonades (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Lettuce",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "lettuce (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Lexus",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "lexus (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Libra",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "libra (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Lithium",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "lithium (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Luigi",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "luigi (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Lux",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "lux (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Lynx",
+   "judge": "race",
+   "aliases": [],
+   "evidence": "lynx (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Lyriq",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "lyriq (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Maguro",
+   "judge": "race",
+   "aliases": [],
+   "evidence": "maguro (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Mako",
+   "judge": "race",
+   "aliases": [],
+   "evidence": "mako (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Manaus",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "manaus (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Manta",
+   "judge": "race",
+   "aliases": [],
+   "evidence": "manta (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Marlin",
+   "judge": "race",
+   "aliases": [],
+   "evidence": "marlin (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Mars",
+   "judge": "leak",
+   "aliases": [],
+   "evidence": "mars (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Martini",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "martini (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Maserati",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "maserati (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Mata",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "mata (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Mayfly",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "mayfly (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Mdarcy",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "mdarcy (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Merlin",
+   "judge": "race",
+   "aliases": [],
+   "evidence": "merlin (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Mermaid",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "mermaid (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Messi",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "messi (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Miami",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "miami (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Mido",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "mido (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Mint",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "mint (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Monet",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "monet (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Montana",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "montana (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Mustang",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "mustang (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Nabu",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "nabu (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Natrium",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "natrium (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Nicepool",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "nicepool (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Nicki",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "nicki (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Nuwa",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "nuwa (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Obiwan",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "obiwan (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Ocean",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "ocean (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Onyx",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "onyx (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Oppen",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "oppen (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Oriole",
+   "judge": "race",
+   "aliases": [],
+   "evidence": "oriole (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Oscar",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "oscar (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Osprey",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "osprey (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Otus",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "otus (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Paella",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "paella (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Panther",
+   "judge": "race",
+   "aliases": [],
+   "evidence": "panther (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Parker",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "parker (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Payton",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "payton (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Peach",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "peach (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Peregrine",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "peregrine (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Perseus",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "perseus (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Piccolo",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "piccolo (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Pioneer",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "pioneer (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Platina",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "platina (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Plato",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "plato (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Polaris",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "polaris (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Pollux",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "pollux (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Pyrite",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "pyrite (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Quartz",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "quartz (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Racer",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "racer (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Rango",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "rango (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Raven",
+   "judge": "race",
+   "aliases": [],
+   "evidence": "raven (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Redfin",
+   "judge": "race",
+   "aliases": [],
+   "evidence": "redfin (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Renoir",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "renoir (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Rhode",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "rhode (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "River",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "river (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Roth",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "roth (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Sabrina",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "sabrina (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Sailfish",
+   "judge": "race",
+   "aliases": [],
+   "evidence": "sailfish (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Sake",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "sake (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Salami",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "salami (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Santoni",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "santoni (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Sargo",
+   "judge": "race",
+   "aliases": [],
+   "evidence": "sargo (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Scorpio",
+   "aliases": [
+    "Project Scorpio"
+   ],
+   "judge": "leak",
+   "evidence": "scorpio (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Seed",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "seed (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Shamu",
+   "judge": "race",
+   "aliases": [],
+   "evidence": "shamu (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Shark",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "shark (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Shiba",
+   "judge": "race",
+   "aliases": [],
+   "evidence": "shiba (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Sif",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "sif (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Sirius",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "sirius (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Socrates",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "socrates (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Stallion",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "stallion (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Sumire",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "sumire (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Sunfish",
+   "judge": "race",
+   "aliases": [],
+   "evidence": "sunfish (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Sunstone",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "sunstone (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Surnia",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "surnia (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Surya",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "surya (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Suzu",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "suzu (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Suzuran",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "suzuran (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Taimen",
+   "judge": "race",
+   "aliases": [],
+   "evidence": "taimen (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Tangor",
+   "aliases": [
+    "tangorpro"
+   ],
+   "judge": "heisenbug",
+   "evidence": "tangorpro (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Taoshan",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "taoshan (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Targa",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "targa (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Tegu",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "tegu (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Tenshi",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "tenshi (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Thea",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "thea (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Thor",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "thor (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Thyme",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "thyme (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Tifa",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "tifa (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Tissot",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "tissot (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Titan",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "titan (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Tokay",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "tokay (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Toro",
+   "aliases": [
+    "toroplus"
+   ],
+   "judge": "heisenbug",
+   "evidence": "toro (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Trident",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "trident (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Troika",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "troika (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Tsubasa",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "tsubasa (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Tulip",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "tulip (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Tungsten",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "tungsten (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Twolip",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "twolip (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Umi",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "umi (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Unicorn",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "unicorn (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Ursa",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "ursa (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Vayu",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "vayu (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Vela",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "vela (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Venus",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "venus (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Victara",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "victara (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Violet",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "violet (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Voyager",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "voyager (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Wade",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "wade (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Waffle",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "waffle (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Walleye",
+   "judge": "race",
+   "aliases": [],
+   "evidence": "walleye (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Wayne",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "wayne (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Whyred",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "whyred (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Xueying",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "xueying (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Yuga",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "yuga (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Zangya",
+   "aliases": [
+    "zangyapro"
+   ],
+   "judge": "heisenbug",
+   "evidence": "zangya (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Zeus",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "zeus (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Zippo",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "zippo (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Zizhan",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "zizhan (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Janus",
+   "judge": "race",
+   "aliases": [],
+   "evidence": "Janus (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Jastro",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "Jastro (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Sparta",
+   "judge": "race",
+   "aliases": [],
+   "evidence": "Sparta, Winball (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Winball",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "Sparta, Winball (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Snowball",
+   "judge": "race",
+   "aliases": [],
+   "evidence": "Snowball (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Chicago",
+   "judge": "off-by-one",
+   "aliases": [],
+   "evidence": "Chicago (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Detroit",
+   "judge": "race",
+   "aliases": [],
+   "evidence": "Detroit (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Nashville",
+   "judge": "race",
+   "aliases": [],
+   "evidence": "Nashville (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Memphis",
+   "judge": "leak",
+   "aliases": [],
+   "evidence": "Memphis (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Millennium",
+   "judge": "leak",
+   "aliases": [],
+   "evidence": "Millennium (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Razzle",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "Razzle (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Daytona",
+   "judge": "race",
+   "aliases": [],
+   "evidence": "Daytona (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Cairo",
+   "judge": "leak",
+   "aliases": [],
+   "evidence": "Cairo (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Wolfpack",
+   "judge": "race",
+   "aliases": [],
+   "evidence": "Wolfpack (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Impala",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "Impala (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Neptune",
+   "judge": "race",
+   "aliases": [],
+   "evidence": "Neptune (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Triton",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "Triton (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Asteroid",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "Asteroid (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Odyssey",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "Odyssey (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Whistler",
+   "aliases": [
+    "Whistler Server"
+   ],
+   "judge": "npe",
+   "evidence": "Whistler (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Mantis",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "Mantis (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Freestyle",
+   "judge": "race",
+   "aliases": [],
+   "evidence": "Freestyle (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Harmony",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "Harmony (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Symphony",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "Symphony (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Slalom",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "Slalom (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Emerald",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "Emerald (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Diamond",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "Diamond (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Springboard",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "Springboard (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Lonestar",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "Lonestar (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Bobcat",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "Bobcat (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Eiger",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "Eiger, Mönch (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Mönch",
+   "aliases": [
+    "Monch"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Eiger, Mönch (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Longhorn",
+   "aliases": [
+    "Longhorn Server"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Longhorn (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Blackcomb",
+   "judge": "race",
+   "aliases": [],
+   "evidence": "Blackcomb, Vienna (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Vienna",
+   "judge": "race",
+   "aliases": [],
+   "evidence": "Blackcomb, Vienna (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Quattro",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "Q, Quattro (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Vail",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "Vail (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Cougar",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "Cougar (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Centro",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "Centro (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Fiji",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "Fiji (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Cascades",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "Cascades (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Quebec",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "Quebec (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Blue",
+   "aliases": [
+    "Windows Blue",
+    "Windows Server Blue"
+   ],
+   "judge": "leak",
+   "evidence": "Blue (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Threshold",
+   "judge": "leak",
+   "aliases": [],
+   "evidence": "Threshold (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Redstone",
+   "judge": "leak",
+   "aliases": [],
+   "evidence": "Redstone (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Santorini",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "Santorini (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Sun Valley",
+   "judge": "race",
+   "aliases": [],
+   "evidence": "Sun Valley (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Hudson Valley",
+   "judge": "race",
+   "aliases": [],
+   "evidence": "Hudson Valley (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Titanium",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "Titanium (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Vanadium",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "Vanadium (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Vibranium",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "Vibranium (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Manganese",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "Manganese (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Iron",
+   "judge": "race",
+   "aliases": [],
+   "evidence": "Iron (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Cobalt",
+   "judge": "race",
+   "aliases": [],
+   "evidence": "Cobalt (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Nickel",
+   "judge": "race",
+   "aliases": [],
+   "evidence": "Nickel (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Copper",
+   "judge": "race",
+   "aliases": [],
+   "evidence": "Copper (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Zinc",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "Zinc (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Gallium",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "Gallium (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Germanium",
+   "judge": "race",
+   "aliases": [],
+   "evidence": "Germanium (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Dilithium",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "Dilithium (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Selenium",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "Selenium (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Bromine",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "Bromine (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Krypton",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "Krypton (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Rubidium",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "Rubidium (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Pegasus",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "Pegasus, Alder (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Alder",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "Pegasus, Alder (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Birch",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "Birch (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Cedar",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "Cedar (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Talisker",
+   "judge": "race",
+   "aliases": [],
+   "evidence": "Talisker (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Jameson",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "Jameson (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "McKendric",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "McKendric (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Macallan",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "Macallan (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Yamazaki",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "Yamazaki (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Chelan",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "Chelan (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Rapier",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "Rapier (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Ozone",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "Ozone (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Magneto",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "Magneto (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Crossbow",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "Crossbow (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "6 on 6",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "6 on 6 (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Maldives",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "Maldives (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Photon",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "Photon (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Mango",
+   "judge": "leak",
+   "aliases": [],
+   "evidence": "Mango (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Apollo",
+   "judge": "race",
+   "aliases": [],
+   "evidence": "Apollo (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Midori",
+   "judge": "leak",
+   "aliases": [],
+   "evidence": "Midori (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Red Dog",
+   "judge": "race",
+   "aliases": [],
+   "evidence": "Red Dog (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Tahiti",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "Tahiti (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Tokyo",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "Tokyo (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Zurich",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "Zurich (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Anaheim",
+   "judge": "race",
+   "aliases": [],
+   "evidence": "Anaheim (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Barcelona",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "Barcelona (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Beihai",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "Beihai (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Cornerstone",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "Cornerstone (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Frosting",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "Frosting (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Hydra",
+   "judge": "race",
+   "aliases": [],
+   "evidence": "Hydra (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Jupiter",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "Jupiter (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Monad",
+   "judge": "leak",
+   "aliases": [],
+   "evidence": "Monad (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Morro",
+   "judge": "race",
+   "aliases": [],
+   "evidence": "Morro (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Neon",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "Neon (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "O'Hare",
+   "judge": "race",
+   "aliases": [],
+   "evidence": "O'Hare (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Pinball",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "Pinball (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Piton",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "Piton (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Protogon",
+   "judge": "race",
+   "aliases": [],
+   "evidence": "Protogon (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Rincon",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "Rincon (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Spartan",
+   "aliases": [
+    "Project Spartan"
+   ],
+   "judge": "leak",
+   "evidence": "Spartan (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Stimpy",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "Stimpy (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Viridian",
+   "judge": "race",
+   "aliases": [],
+   "evidence": "Viridian (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Cascadia",
+   "judge": "race",
+   "aliases": [],
+   "evidence": "Cascadia (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Sphinx",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "Sphinx (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Shiloh",
+   "judge": "race",
+   "aliases": [],
+   "evidence": "Shiloh (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Rosetta",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "Rosetta (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Yukon",
+   "judge": "race",
+   "aliases": [],
+   "evidence": "Yukon (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Picasso",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "Picasso (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Katmai",
+   "judge": "race",
+   "aliases": [],
+   "evidence": "Katmai (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Kilimanjaro",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "Kilimanjaro (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Denali",
+   "judge": "race",
+   "aliases": [],
+   "evidence": "Denali (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Juneau",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "Juneau (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Crescent",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "Crescent (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Hekaton",
+   "judge": "race",
+   "aliases": [],
+   "evidence": "Hekaton (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Helsinki",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "Helsinki (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Seattle",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "Seattle (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Aris",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "Aris (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Dallas",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "Dallas (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Hermes",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "Hermes (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Catapult",
+   "judge": "race",
+   "aliases": [],
+   "evidence": "Catapult (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Geneva",
+   "judge": "race",
+   "aliases": [],
+   "evidence": "Geneva (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Viper",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "Viper (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Normandy",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "Normandy (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Stirling",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "Stirling (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Thunder",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "Thunder (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Escher",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "Escher (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Dolphin",
+   "judge": "off-by-one",
+   "aliases": [],
+   "evidence": "Dolphin (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Zamboni",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "Zamboni (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Boston",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "Boston (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Cuervo",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "Cuervo (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Aspen",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "Aspen (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Cassini",
+   "judge": "race",
+   "aliases": [],
+   "evidence": "Cassini Web Server (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Hatteras",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "Hatteras (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Ocracoke",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "Ocracoke (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Currituck",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "Currituck (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Bodie",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "Bodie (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Tuscany",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "Tuscany (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Phoenix",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "Phoenix (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Eaglestone",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "Eaglestone (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "KittyHawk",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "KittyHawk (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Rainier",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "Rainier (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Everett",
+   "judge": "race",
+   "aliases": [],
+   "evidence": "Everett (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Whidbey",
+   "judge": "race",
+   "aliases": [],
+   "evidence": "Whidbey (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Orcas",
+   "judge": "race",
+   "aliases": [],
+   "evidence": "Orcas (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Camano",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "Camano (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Rosario",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "Rosario (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Cider",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "Cider (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Monaco",
+   "judge": "race",
+   "aliases": [],
+   "evidence": "Monaco (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Astoria",
+   "judge": "race",
+   "aliases": [],
+   "evidence": "Astoria (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Atlas",
+   "judge": "race",
+   "aliases": [],
+   "evidence": "Atlas (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Fusion",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "Fusion (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Hailstorm",
+   "judge": "race",
+   "aliases": [],
+   "evidence": "Hailstorm (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Indigo",
+   "judge": "leak",
+   "aliases": [],
+   "evidence": "Indigo (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Jolt",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "Jolt (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Lightning",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "Lightning, Project 42 (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Project 42",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "Lightning, Project 42 (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Project 7",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "Project 7 (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Roslyn",
+   "judge": "leak",
+   "aliases": [],
+   "evidence": "Roslyn (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Clarity",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "Clarity (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "D",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "I001D (LineageOS/lineage_wiki/_data/devices (file names))"
+  },
+  {
+   "name": "Jakarta",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "Jakarta (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Metro",
+   "judge": "npe",
+   "aliases": [],
+   "evidence": "Metro (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Godot",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "Godot (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Volta",
+   "judge": "race",
+   "aliases": [],
+   "evidence": "Volta (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Centennial",
+   "aliases": [
+    "Project Centennial"
+   ],
+   "judge": "race",
+   "evidence": "Project Centennial (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "DirectX Box",
+   "judge": "race",
+   "aliases": [],
+   "evidence": "DirectX Box (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Project Natal",
+   "aliases": [
+    "Natal"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Natal (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Xenon",
+   "judge": "npe",
+   "aliases": [],
+   "evidence": "Xenon (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Durango",
+   "judge": "leak",
+   "aliases": [],
+   "evidence": "Durango (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Edmonton",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "Edmonton (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Scarlett",
+   "aliases": [
+    "Project Scarlett"
+   ],
+   "judge": "leak",
+   "evidence": "Scarlett (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Anaconda",
+   "judge": "race",
+   "aliases": [],
+   "evidence": "Anaconda (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Lockhart",
+   "judge": "race",
+   "aliases": [],
+   "evidence": "Lockhart (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Ellewood",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "Ellewood (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Brooklin",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "Brooklin (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Edinburgh",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "Edinburgh (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Count",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "Count (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Helix",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "Helix (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Albany",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "Albany (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Bandit",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "Bandit (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Barney",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "Barney (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Betty",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "Betty (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Budapest",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "Budapest (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Bullet",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "Bullet (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Cirrus",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "Cirrus (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Tsunami",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "CRM V1.0, Tsunami (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Danube",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "Danube Phase I (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Dino",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "Dino (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Deco",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "Deco (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Greenwich",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "Greenwich (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Istanbul",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "Istanbul (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Maestro",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "Maestro (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Opus",
+   "judge": "race",
+   "aliases": [],
+   "evidence": "Opus (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Oslo",
+   "judge": "race",
+   "aliases": [],
+   "evidence": "Oslo (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Ren",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "Ren, Stimpy (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Rigel",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "Rigel (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Tahoe",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "Tahoe (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Utopia",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "Utopia (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Acropolis",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "Acropolis (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Aero Diamond",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "Aero Diamond (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Alexandria",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "Alexandria (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Argo",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "Argo (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Atlanta",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "Atlanta (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Baraboo",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "Baraboo (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Blackbird",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "Blackbird (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Concur",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "Concur (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Dorado",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "Dorado (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Eldorado",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "Eldorado (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Honolulu",
+   "judge": "race",
+   "aliases": [],
+   "evidence": "Honolulu (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Kratos",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "Kratos (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Kumo",
+   "judge": "race",
+   "aliases": [],
+   "evidence": "Kumo (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Marvel",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "Marvel (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Media2Go",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "Media2Go (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Milan",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "Milan (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Mira",
+   "judge": "race",
+   "aliases": [],
+   "evidence": "Mira (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Origami",
+   "judge": "race",
+   "aliases": [],
+   "evidence": "Origami (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Palladium",
+   "judge": "race",
+   "aliases": [],
+   "evidence": "Palladium (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Softsled",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "Softsled (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Springfield",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "Springfield (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Sydney",
+   "judge": "npe",
+   "aliases": [],
+   "evidence": "Sydney (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Wolverine",
+   "judge": "heisenbug",
+   "aliases": [],
+   "evidence": "Wolverine (Wikipedia page: List of Microsoft codenames (list entries))"
+  },
+  {
+   "name": "Pink",
+   "aliases": [
+    "Taligent"
+   ],
+   "judge": "race",
+   "evidence": "Pink (Wikipedia page: List of Microsoft codenames (list entries))"
+  }
+ ],
+ "womm_candidates": [
+  "Cairo",
+  "Copland",
+  "Whistler"
+ ],
+ "bitflip_candidates": [
+  "Razzle",
+  "Cheeseburger",
+  "Red Dog"
+ ]
+}

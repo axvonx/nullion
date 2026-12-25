@@ -1,0 +1,557 @@
+[
+ {
+  "n": 1,
+  "name": "MXCSR",
+  "a": {
+   "name": "MXCSR",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 2,
+  "name": "x87 stack register",
+  "a": {
+   "name": "x87 stack register",
+   "aliases": [
+    "ST0",
+    "ST(0)"
+   ],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 3,
+  "name": "mask register",
+  "a": {
+   "name": "mask register",
+   "aliases": [
+    "opmask register"
+   ],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 4,
+  "name": "global pointer",
+  "a": {
+   "name": "global pointer",
+   "aliases": [
+    "global pointer register"
+   ],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 5,
+  "name": "thread pointer",
+  "a": {
+   "name": "thread pointer",
+   "aliases": [
+    "thread pointer register"
+   ],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 6,
+  "name": "GDTR",
+  "a": {
+   "name": "GDTR",
+   "aliases": [
+    "global descriptor table register"
+   ],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 7,
+  "name": "IDTR",
+  "a": {
+   "name": "IDTR",
+   "aliases": [
+    "interrupt descriptor table register"
+   ],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 8,
+  "name": "LDTR",
+  "a": {
+   "name": "LDTR",
+   "aliases": [
+    "local descriptor table register"
+   ],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 9,
+  "name": "task register",
+  "a": {
+   "name": "task register",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 10,
+  "name": "SPSR",
+  "a": {
+   "name": "SPSR",
+   "aliases": [
+    "saved program status register"
+   ],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 11,
+  "name": "satp",
+  "a": {
+   "name": "satp",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 12,
+  "name": "mstatus",
+  "a": {
+   "name": "mstatus",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 13,
+  "name": "TTBR0_EL1",
+  "a": {
+   "name": "TTBR0_EL1",
+   "aliases": [
+    "TTBR0",
+    "translation table base register"
+   ],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 14,
+  "name": "SCTLR_EL1",
+  "a": {
+   "name": "SCTLR_EL1",
+   "aliases": [
+    "SCTLR",
+    "system control register"
+   ],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 15,
+  "name": "instruction register",
+  "a": {
+   "name": "instruction register",
+   "aliases": [
+    "current instruction register"
+   ],
+   "judge": "off-by-one",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 16,
+  "name": "memory address register",
+  "a": {
+   "name": "memory address register",
+   "aliases": [
+    "MAR"
+   ],
+   "judge": "npe",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 17,
+  "name": "memory data register",
+  "a": {
+   "name": "memory data register",
+   "aliases": [
+    "MDR",
+    "MBR",
+    "memory buffer register"
+   ],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 18,
+  "name": "index register",
+  "a": {
+   "name": "index register",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 19,
+  "name": "GDTR",
+  "a": {
+   "name": "GDTR",
+   "aliases": [
+    "global descriptor table register"
+   ],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 20,
+  "name": "IDTR",
+  "a": {
+   "name": "IDTR",
+   "aliases": [
+    "interrupt descriptor table register"
+   ],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 21,
+  "name": "LDTR",
+  "a": {
+   "name": "LDTR",
+   "aliases": [
+    "local descriptor table register"
+   ],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 22,
+  "name": "task register",
+  "a": {
+   "name": "task register",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 23,
+  "name": "MXCSR",
+  "a": {
+   "name": "MXCSR",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 24,
+  "name": "FPSCR",
+  "a": {
+   "name": "FPSCR",
+   "aliases": [
+    "floating-point status and control register"
+   ],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 25,
+  "name": "ALLINT",
+  "a": null,
+  "b": {
+   "name": "ALLINT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ALLINT (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 26,
+  "name": "GCSCRE0_EL1",
+  "a": null,
+  "b": {
+   "name": "GCSCRE0_EL1",
+   "aliases": [
+    "GCSCRE0"
+   ],
+   "judge": "heisenbug",
+   "evidence": "GCSCRE0_EL1 (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 27,
+  "name": "ICC_PPI_SACTIVER_EL1",
+  "a": null,
+  "b": {
+   "name": "ICC_PPI_SACTIVER_EL1",
+   "aliases": [
+    "ICC_PPI_SACTIVER0_EL1",
+    "ICC_PPI_SACTIVER1_EL1"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ICC_PPI_SACTIVER0_EL1 (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 28,
+  "name": "ICC_PPI_SPENDR_EL1",
+  "a": null,
+  "b": {
+   "name": "ICC_PPI_SPENDR_EL1",
+   "aliases": [
+    "ICC_PPI_SPENDR0_EL1",
+    "ICC_PPI_SPENDR1_EL1"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ICC_PPI_SPENDR0_EL1 (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 29,
+  "name": "ID_AFR0_EL1",
+  "a": null,
+  "b": {
+   "name": "ID_AFR0_EL1",
+   "aliases": [
+    "ID_AFR0"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ID_AFR0_EL1 (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 30,
+  "name": "ID_DFR0_EL1",
+  "a": null,
+  "b": {
+   "name": "ID_DFR0_EL1",
+   "aliases": [
+    "ID_DFR0",
+    "ID_DFR1_EL1"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ID_DFR0_EL1 (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 31,
+  "name": "ID_ISAR0_EL1",
+  "a": null,
+  "b": {
+   "name": "ID_ISAR0_EL1",
+   "aliases": [
+    "ID_ISAR",
+    "ID_ISAR0",
+    "ID_ISAR6_EL1"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ID_ISAR0_EL1 (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 32,
+  "name": "ID_MMFR0_EL1",
+  "a": null,
+  "b": {
+   "name": "ID_MMFR0_EL1",
+   "aliases": [
+    "ID_MMFR",
+    "ID_MMFR0",
+    "ID_MMFR5_EL1"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ID_MMFR0_EL1 (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 33,
+  "name": "ID_PFR0_EL1",
+  "a": null,
+  "b": {
+   "name": "ID_PFR0_EL1",
+   "aliases": [
+    "ID_PFR0",
+    "ID_PFR1_EL1",
+    "ID_PFR2_EL1"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ID_PFR0_EL1 (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 34,
+  "name": "SPMCNTENCLR_EL0",
+  "a": null,
+  "b": {
+   "name": "SPMCNTENCLR_EL0",
+   "aliases": [
+    "SPMCNTENCLR"
+   ],
+   "judge": "heisenbug",
+   "evidence": "SPMCNTENCLR_EL0 (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 35,
+  "name": "SPMINTENCLR_EL1",
+  "a": null,
+  "b": {
+   "name": "SPMINTENCLR_EL1",
+   "aliases": [
+    "SPMINTENCLR"
+   ],
+   "judge": "heisenbug",
+   "evidence": "SPMINTENCLR_EL1 (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 36,
+  "name": "SPMOVSCLR_EL0",
+  "a": null,
+  "b": {
+   "name": "SPMOVSCLR_EL0",
+   "aliases": [
+    "SPMOVSCLR"
+   ],
+   "judge": "heisenbug",
+   "evidence": "SPMOVSCLR_EL0 (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 37,
+  "name": "TPIDR_EL1",
+  "a": null,
+  "b": {
+   "name": "TPIDR_EL1",
+   "aliases": [
+    "TPIDR",
+    "thread ID register"
+   ],
+   "judge": "heisenbug",
+   "evidence": "TPIDR_EL1 (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 38,
+  "name": "TTBR1_EL1",
+  "a": null,
+  "b": {
+   "name": "TTBR1_EL1",
+   "aliases": [
+    "TTBR1"
+   ],
+   "judge": "heisenbug",
+   "evidence": "TTBR1_EL1 (src/linux/arch/arm64/tools/sysreg (registry lines))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 39,
+  "name": "vsatp",
+  "a": null,
+  "b": {
+   "name": "vsatp",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "VSATP (src/linux/arch/riscv/include/asm/csr.h (registry lines))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 40,
+  "name": "vscause",
+  "a": null,
+  "b": {
+   "name": "vscause",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "VSCAUSE (src/linux/arch/riscv/include/asm/csr.h (registry lines))"
+  },
+  "batch": "batch-01.txt"
+ }
+]

@@ -1,0 +1,152 @@
+[
+ {
+  "name": "Zen",
+  "aliases": [
+   "Zen 1",
+   "Zen1",
+   "Zen architecture"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Zen 2",
+  "aliases": [
+   "Zen2",
+   "Zen two"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Zen 3",
+  "aliases": [
+   "Zen3",
+   "Zen three"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Zen 4",
+  "aliases": [
+   "Zen4",
+   "Zen four"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Zen 5",
+  "aliases": [
+   "Zen5",
+   "Zen five"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Zen+",
+  "aliases": [
+   "Zen plus",
+   "Zen Plus",
+   "Zen+ architecture"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "K6",
+  "aliases": [
+   "AMD K6",
+   "K6 architecture"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "K7",
+  "aliases": [
+   "AMD K7",
+   "K7 architecture"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "K8",
+  "aliases": [
+   "AMD K8",
+   "K8 architecture",
+   "Hammer"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "K10",
+  "aliases": [
+   "AMD K10",
+   "K10h",
+   "Family 10h"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Bulldozer",
+  "aliases": [
+   "AMD Bulldozer",
+   "Bulldozer architecture",
+   "Family 15h"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Piledriver",
+  "aliases": [
+   "AMD Piledriver",
+   "Piledriver architecture"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Steamroller",
+  "aliases": [
+   "AMD Steamroller",
+   "Steamroller architecture"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Excavator",
+  "aliases": [
+   "AMD Excavator",
+   "Excavator architecture"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Jaguar",
+  "aliases": [
+   "AMD Jaguar",
+   "Jaguar architecture",
+   "Jaguar core"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Bobcat",
+  "aliases": [
+   "AMD Bobcat",
+   "Bobcat architecture"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Barton",
+  "aliases": [
+   "Barton core",
+   "Athlon XP Barton"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Thunderbird",
+  "aliases": [
+   "Thunderbird core",
+   "Athlon Thunderbird"
+  ],
+  "tier": "npe"
+ }
+]

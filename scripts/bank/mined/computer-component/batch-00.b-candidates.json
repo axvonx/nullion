@@ -1,0 +1,840 @@
+{
+ "computer-component": [
+  {
+   "name": "CPU shim",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CPU shim (Wikipedia Category:Computer hardware cooling (article titles))"
+  },
+  {
+   "name": "air duct",
+   "aliases": [
+    "chassis air guide"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Chassis Air Guide (Wikipedia Category:Computer hardware cooling (article titles))"
+  },
+  {
+   "name": "case fan",
+   "aliases": [
+    "computer fan"
+   ],
+   "judge": "npe",
+   "evidence": "Computer fan (Wikipedia Category:Computer hardware cooling (article titles))"
+  },
+  {
+   "name": "heat pipe",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Heat pipe (Wikipedia Category:Computer hardware cooling (article titles))"
+  },
+  {
+   "name": "heatsink",
+   "aliases": [
+    "heat sink"
+   ],
+   "judge": "npe",
+   "evidence": "Heat sink (Wikipedia Category:Computer hardware cooling (article titles))"
+  },
+  {
+   "name": "heat spreader",
+   "aliases": [
+    "integrated heat spreader",
+    "IHS"
+   ],
+   "judge": "race",
+   "evidence": "Heat spreader (Wikipedia Category:Computer hardware cooling (article titles))"
+  },
+  {
+   "name": "loop heat pipe",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Loop heat pipe (Wikipedia Category:Computer hardware cooling (article titles))"
+  },
+  {
+   "name": "thermosiphon",
+   "aliases": [
+    "thermosyphon"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Thermosiphon (Wikipedia Category:Computer hardware cooling (article titles))"
+  },
+  {
+   "name": "water block",
+   "aliases": [
+    "waterblock"
+   ],
+   "judge": "race",
+   "evidence": "Water block (Wikipedia Category:Computer hardware cooling (article titles))"
+  },
+  {
+   "name": "liquid cooler",
+   "aliases": [
+    "water cooler",
+    "water cooling",
+    "liquid cooling"
+   ],
+   "judge": "npe",
+   "evidence": "Water cooling (Wikipedia Category:Computer hardware cooling (article titles))"
+  },
+  {
+   "name": "AGP Inline Memory Module",
+   "aliases": [
+    "AIMM"
+   ],
+   "judge": "heisenbug",
+   "evidence": "AGP Inline Memory Module (Wikipedia Category:Computer memory (article titles))"
+  },
+  {
+   "name": "80-column card",
+   "aliases": [
+    "80-column text card"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Apple 80-Column Text Card (Wikipedia Category:Computer memory (article titles))"
+  },
+  {
+   "name": "BIOS chip",
+   "aliases": [
+    "boot ROM",
+    "BIOS ROM"
+   ],
+   "judge": "leak",
+   "evidence": "Boot ROM (Wikipedia Category:Computer memory (article titles))"
+  },
+  {
+   "name": "bubble memory",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Bubble memory (Wikipedia Category:Computer memory (article titles))"
+  },
+  {
+   "name": "CAMM",
+   "aliases": [
+    "CAMM module",
+    "CAMM2",
+    "Compression Attached Memory Module"
+   ],
+   "judge": "heisenbug",
+   "evidence": "CAMM (memory module) (Wikipedia Category:Computer memory (article titles))"
+  },
+  {
+   "name": "CMOS RAM",
+   "aliases": [
+    "CMOS",
+    "CMOS memory",
+    "CMOS chip",
+    "nonvolatile BIOS memory"
+   ],
+   "judge": "race",
+   "evidence": "Beyond CMOS (Wikipedia Category:Computer memory (article titles))"
+  },
+  {
+   "name": "COAST module",
+   "aliases": [
+    "cache on a stick",
+    "COAST"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Cache on a stick (Wikipedia Category:Computer memory (article titles))"
+  },
+  {
+   "name": "RAM",
+   "aliases": [
+    "random-access memory",
+    "memory",
+    "computer memory",
+    "memory module"
+   ],
+   "judge": "off-by-one",
+   "evidence": "2025–present global memory supply shortage (Wikipedia Category:Computer memory (article titles))"
+  },
+  {
+   "name": "DIMM",
+   "aliases": [
+    "dual in-line memory module"
+   ],
+   "judge": "leak",
+   "evidence": "DIMM (Wikipedia Category:Computer memory (article titles))"
+  },
+  {
+   "name": "SIMM",
+   "aliases": [
+    "single in-line memory module"
+   ],
+   "judge": "race",
+   "evidence": "SIMM (Wikipedia Category:Computer memory (article titles))"
+  },
+  {
+   "name": "SIPP memory",
+   "aliases": [
+    "SIPP"
+   ],
+   "judge": "heisenbug",
+   "evidence": "SIPP memory (Wikipedia Category:Computer memory (article titles))"
+  },
+  {
+   "name": "dual-ported RAM",
+   "aliases": [
+    "dual-port RAM"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Dual-ported RAM (Wikipedia Category:Computer memory (article titles))"
+  },
+  {
+   "name": "VRAM",
+   "aliases": [
+    "video RAM",
+    "video memory",
+    "video random-access memory",
+    "dual-ported video RAM"
+   ],
+   "judge": "leak",
+   "evidence": "Dual-ported video RAM (Wikipedia Category:Computer memory (article titles))"
+  },
+  {
+   "name": "ECC memory",
+   "aliases": [
+    "ECC RAM"
+   ],
+   "judge": "leak",
+   "evidence": "ECC memory (Wikipedia Category:Computer memory (article titles))"
+  },
+  {
+   "name": "EOS memory",
+   "aliases": [
+    "ECC on SIMM"
+   ],
+   "judge": "heisenbug",
+   "evidence": "EOS memory (Wikipedia Category:Computer memory (article titles))"
+  },
+  {
+   "name": "EEPROM",
+   "aliases": [
+    "E2PROM"
+   ],
+   "judge": "leak",
+   "evidence": "EEPROM (Wikipedia Category:Computer memory (article titles))"
+  },
+  {
+   "name": "EPROM",
+   "aliases": [
+    "REPROM"
+   ],
+   "judge": "race",
+   "evidence": "EPROM (Wikipedia Category:Computer memory (article titles))"
+  },
+  {
+   "name": "PROM",
+   "aliases": [
+    "programmable ROM"
+   ],
+   "judge": "race",
+   "evidence": "Polyfuse (PROM) (Wikipedia Category:Computer memory (article titles))"
+  },
+  {
+   "name": "ROM chip",
+   "aliases": [
+    "ROM",
+    "read-only memory"
+   ],
+   "judge": "leak",
+   "evidence": "Boot ROM (Wikipedia Category:Computer memory (article titles))"
+  },
+  {
+   "name": "flash memory",
+   "aliases": [
+    "flash chip",
+    "NAND flash"
+   ],
+   "judge": "leak",
+   "evidence": "Common Flash Memory Interface (Wikipedia Category:Computer memory (article titles))"
+  },
+  {
+   "name": "flash memory controller",
+   "aliases": [
+    "flash controller",
+    "SSD controller"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Flash memory controller (Wikipedia Category:Computer memory (article titles))"
+  },
+  {
+   "name": "FB-DIMM",
+   "aliases": [
+    "Fully Buffered DIMM"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Fully Buffered DIMM (Wikipedia Category:Computer memory (article titles))"
+  },
+  {
+   "name": "registered memory",
+   "aliases": [
+    "RDIMM",
+    "buffered memory"
+   ],
+   "judge": "race",
+   "evidence": "Registered memory (Wikipedia Category:Computer memory (article titles))"
+  },
+  {
+   "name": "UniDIMM",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "UniDIMM (Wikipedia Category:Computer memory (article titles))"
+  },
+  {
+   "name": "SRAM",
+   "aliases": [
+    "static RAM",
+    "static random-access memory"
+   ],
+   "judge": "leak",
+   "evidence": "1T-SRAM (Wikipedia Category:Computer memory (article titles))"
+  },
+  {
+   "name": "High Bandwidth Memory",
+   "aliases": [
+    "HBM"
+   ],
+   "judge": "race",
+   "evidence": "High Bandwidth Memory (Wikipedia Category:Computer memory (article titles))"
+  },
+  {
+   "name": "hybrid drive",
+   "aliases": [
+    "SSHD",
+    "solid-state hybrid drive"
+   ],
+   "judge": "race",
+   "evidence": "Hybrid drive (Wikipedia Category:Computer memory (article titles))"
+  },
+  {
+   "name": "magnetic-core memory",
+   "aliases": [
+    "core memory"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Magnetic-core memory (Wikipedia Category:Computer memory (article titles))"
+  },
+  {
+   "name": "memory management unit",
+   "aliases": [
+    "MMU",
+    "MMU chip"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Input–output memory management unit (Wikipedia Category:Computer memory (article titles))"
+  },
+  {
+   "name": "SSD",
+   "aliases": [
+    "solid-state drive",
+    "NVMe drive",
+    "NVMe",
+    "board solid-state drive"
+   ],
+   "judge": "npe",
+   "evidence": "Open-channel SSD (Wikipedia Category:Computer memory (article titles))"
+  },
+  {
+   "name": "Berg connector",
+   "aliases": [
+    "floppy power connector"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Berg connector (Wikipedia Category:Computer storage devices (article titles))"
+  },
+  {
+   "name": "optical drive",
+   "aliases": [
+    "optical disc drive",
+    "CD-ROM drive",
+    "CD-ROM",
+    "CD drive",
+    "DVD drive",
+    "DVD burner",
+    "DVD recorder"
+   ],
+   "judge": "leak",
+   "evidence": "CD-ROM (Wikipedia Category:Computer storage devices (article titles))"
+  },
+  {
+   "name": "card reader",
+   "aliases": [
+    "memory card reader"
+   ],
+   "judge": "leak",
+   "evidence": "Card reader (Wikipedia Category:Computer storage devices (article titles))"
+  },
+  {
+   "name": "combo drive",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Combo drive (Wikipedia Category:Computer storage devices (article titles))"
+  },
+  {
+   "name": "RAID controller",
+   "aliases": [
+    "disk array controller",
+    "RAID card"
+   ],
+   "judge": "race",
+   "evidence": "Disk array controller (Wikipedia Category:Computer storage devices (article titles))"
+  },
+  {
+   "name": "read/write head",
+   "aliases": [
+    "disk head",
+    "disk read-and-write head"
+   ],
+   "judge": "race",
+   "evidence": "Disk read-and-write head (Wikipedia Category:Computer storage devices (article titles))"
+  },
+  {
+   "name": "floppy drive",
+   "aliases": [
+    "floppy disk drive",
+    "floppy disk",
+    "floppy"
+   ],
+   "judge": "leak",
+   "evidence": "Don't Copy That Floppy (Wikipedia Category:Computer storage devices (article titles))"
+  },
+  {
+   "name": "floppy disk controller",
+   "aliases": [
+    "floppy controller",
+    "FDC"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Cromemco 4FDC (Wikipedia Category:Computer storage devices (article titles))"
+  },
+  {
+   "name": "floppy emulator",
+   "aliases": [
+    "floppy disk hardware emulator"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Floppy disk hardware emulator (Wikipedia Category:Computer storage devices (article titles))"
+  },
+  {
+   "name": "floptical drive",
+   "aliases": [
+    "floptical"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Floptical (Wikipedia Category:Computer storage devices (article titles))"
+  },
+  {
+   "name": "hard drive",
+   "aliases": [
+    "hard disk drive",
+    "HDD",
+    "hard disk"
+   ],
+   "judge": "npe",
+   "evidence": "FATA (hard disk drive) (Wikipedia Category:Computer storage devices (article titles))"
+  },
+  {
+   "name": "laser diode",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Laser diode (Wikipedia Category:Computer storage devices (article titles))"
+  },
+  {
+   "name": "magneto-optical drive",
+   "aliases": [
+    "MO drive"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Magneto-optical drive (Wikipedia Category:Computer storage devices (article titles))"
+  },
+  {
+   "name": "tape drive",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Tape drive (Wikipedia Category:Computer storage devices (article titles))"
+  },
+  {
+   "name": "chipset",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "AA+ Chipset (Wikipedia Category:Chipsets (article titles))"
+  },
+  {
+   "name": "northbridge",
+   "aliases": [
+    "north bridge"
+   ],
+   "judge": "race",
+   "evidence": "Northbridge (computing) (Wikipedia Category:Chipsets (article titles))"
+  },
+  {
+   "name": "southbridge",
+   "aliases": [
+    "south bridge",
+    "I/O Controller Hub",
+    "ICH"
+   ],
+   "judge": "race",
+   "evidence": "I/O Controller Hub (Wikipedia Category:Chipsets (article titles))"
+  },
+  {
+   "name": "Platform Controller Hub",
+   "aliases": [
+    "PCH"
+   ],
+   "judge": "race",
+   "evidence": "Platform Controller Hub (Wikipedia Category:Chipsets (article titles))"
+  },
+  {
+   "name": "System Controller Hub",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "System Controller Hub (Wikipedia Category:Chipsets (article titles))"
+  },
+  {
+   "name": "DMA controller",
+   "aliases": [
+    "direct memory access controller"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Direct memory access (Wikipedia Category:Computer memory (article titles))"
+  },
+  {
+   "name": "UART",
+   "aliases": [
+    "USART"
+   ],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites Intel 8251 (Wikipedia Category:Chipsets (article titles))"
+  },
+  {
+   "name": "programmable interval timer",
+   "aliases": [
+    "interval timer",
+    "timer chip"
+   ],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites Intel 8253 (Wikipedia Category:Chipsets (article titles))"
+  },
+  {
+   "name": "programmable peripheral interface",
+   "aliases": [
+    "PPI chip"
+   ],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites Intel 8255 (Wikipedia Category:Chipsets (article titles))"
+  },
+  {
+   "name": "interrupt controller",
+   "aliases": [
+    "programmable interrupt controller",
+    "APIC"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Advanced Programmable Interrupt Controller (Wikipedia Category:Motherboard (article titles))"
+  },
+  {
+   "name": "keyboard controller",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Keyboard controller (computing) (Wikipedia Category:Motherboard (article titles))"
+  },
+  {
+   "name": "address latch",
+   "aliases": [
+    "latch chip"
+   ],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites Intel 8282 (Wikipedia Category:Chipsets (article titles))"
+  },
+  {
+   "name": "clock generator",
+   "aliases": [
+    "clock chip"
+   ],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites Intel 8284 (Wikipedia Category:Chipsets (article titles))"
+  },
+  {
+   "name": "bus controller",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites Intel 8288 (Wikipedia Category:Chipsets (article titles))"
+  },
+  {
+   "name": "bus arbiter",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites Intel 8289 (Wikipedia Category:Chipsets (article titles))"
+  },
+  {
+   "name": "AGP slot",
+   "aliases": [
+    "AGP",
+    "Accelerated Graphics Port"
+   ],
+   "judge": "race",
+   "evidence": "AGP Inline Memory Module (Wikipedia Category:Computer memory (article titles))"
+  },
+  {
+   "name": "Advanced Communications Riser",
+   "aliases": [
+    "ACR slot"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Advanced Communications Riser (Wikipedia Category:Motherboard (article titles))"
+  },
+  {
+   "name": "Audio/modem riser",
+   "aliases": [
+    "AMR slot",
+    "AMR"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Audio/modem riser (Wikipedia Category:Motherboard (article titles))"
+  },
+  {
+   "name": "Communications and Networking Riser",
+   "aliases": [
+    "CNR slot",
+    "CNR"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Communications and networking riser (Wikipedia Category:Motherboard (article titles))"
+  },
+  {
+   "name": "Apple Communication Slot",
+   "aliases": [
+    "Comm Slot"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Apple Communication Slot (Wikipedia Category:Motherboard (article titles))"
+  },
+  {
+   "name": "expansion card",
+   "aliases": [
+    "add-in card",
+    "peripheral card"
+   ],
+   "judge": "leak",
+   "evidence": "Expansion card (Wikipedia Category:Motherboard (article titles))"
+  },
+  {
+   "name": "CPU socket",
+   "aliases": [
+    "processor socket",
+    "Socket 7",
+    "Socket 5",
+    "Socket 3"
+   ],
+   "judge": "race",
+   "evidence": "CPU socket (Wikipedia Category:Motherboard (article titles))"
+  },
+  {
+   "name": "disk restore card",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Disk restore card (Wikipedia Category:Motherboard (article titles))"
+  },
+  {
+   "name": "embedded controller",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Embedded controller (Wikipedia Category:Motherboard (article titles))"
+  },
+  {
+   "name": "EISA slot",
+   "aliases": [
+    "EISA",
+    "Extended Industry Standard Architecture"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Extended Industry Standard Architecture (Wikipedia Category:Motherboard (article titles))"
+  },
+  {
+   "name": "ISA slot",
+   "aliases": [
+    "ISA",
+    "Industry Standard Architecture"
+   ],
+   "judge": "race",
+   "evidence": "Extended Industry Standard Architecture (Wikipedia Category:Motherboard (article titles))"
+  },
+  {
+   "name": "M.2 slot",
+   "aliases": [
+    "M.2"
+   ],
+   "judge": "race",
+   "evidence": "M.2 (Wikipedia Category:Motherboard (article titles))"
+  },
+  {
+   "name": "Micro Channel slot",
+   "aliases": [
+    "MCA slot",
+    "Micro Channel architecture"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Micro Channel architecture (Wikipedia Category:Motherboard (article titles))"
+  },
+  {
+   "name": "motherboard",
+   "aliases": [
+    "mainboard"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Motherboard (Wikipedia Category:Motherboard (article titles))"
+  },
+  {
+   "name": "multifunction card",
+   "aliases": [
+    "multi-I/O card"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Multifunction card (Wikipedia Category:Motherboard (article titles))"
+  },
+  {
+   "name": "NuBus slot",
+   "aliases": [
+    "NuBus"
+   ],
+   "judge": "heisenbug",
+   "evidence": "NuBus (Wikipedia Category:Motherboard (article titles))"
+  },
+  {
+   "name": "PCIe slot",
+   "aliases": [
+    "PCI Express",
+    "PCI Express slot",
+    "PCIe"
+   ],
+   "judge": "leak",
+   "evidence": "PCI Express (Wikipedia Category:Motherboard (article titles))"
+  },
+  {
+   "name": "PCI-X slot",
+   "aliases": [
+    "PCI-X"
+   ],
+   "judge": "heisenbug",
+   "evidence": "PCI-X (Wikipedia Category:Motherboard (article titles))"
+  },
+  {
+   "name": "IDE connector",
+   "aliases": [
+    "IDE port",
+    "PATA port",
+    "Parallel ATA",
+    "IDE header"
+   ],
+   "judge": "race",
+   "evidence": "Parallel ATA (Wikipedia Category:Motherboard (article titles))"
+  },
+  {
+   "name": "PCI slot",
+   "aliases": [
+    "PCI",
+    "Peripheral Component Interconnect"
+   ],
+   "judge": "leak",
+   "evidence": "PCI Express (Wikipedia Category:Motherboard (article titles))"
+  },
+  {
+   "name": "power management integrated circuit",
+   "aliases": [
+    "PMIC"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Power management integrated circuit (Wikipedia Category:Motherboard (article titles))"
+  },
+  {
+   "name": "processor direct slot",
+   "aliases": [
+    "PDS"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Processor direct slot (Wikipedia Category:Motherboard (article titles))"
+  },
+  {
+   "name": "riser card",
+   "aliases": [
+    "riser"
+   ],
+   "judge": "race",
+   "evidence": "Advanced Communications Riser (Wikipedia Category:Motherboard (article titles))"
+  },
+  {
+   "name": "SATA Express port",
+   "aliases": [
+    "SATA Express"
+   ],
+   "judge": "heisenbug",
+   "evidence": "SATA Express (Wikipedia Category:Motherboard (article titles))"
+  },
+  {
+   "name": "SBus slot",
+   "aliases": [
+    "SBus"
+   ],
+   "judge": "heisenbug",
+   "evidence": "SBus (Wikipedia Category:Motherboard (article titles))"
+  },
+  {
+   "name": "slotket",
+   "aliases": [
+    "slocket"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Slotket (Wikipedia Category:Motherboard (article titles))"
+  },
+  {
+   "name": "Super I/O",
+   "aliases": [
+    "Super I/O chip",
+    "SIO chip"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Super I/O (Wikipedia Category:Motherboard (article titles))"
+  },
+  {
+   "name": "VESA Local Bus slot",
+   "aliases": [
+    "VLB slot",
+    "VESA Local Bus",
+    "VLB"
+   ],
+   "judge": "heisenbug",
+   "evidence": "VESA Local Bus (Wikipedia Category:Motherboard (article titles))"
+  },
+  {
+   "name": "ZIF socket",
+   "aliases": [
+    "zero insertion force",
+    "ZIF"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Zero insertion force (Wikipedia Category:Motherboard (article titles))"
+  },
+  {
+   "name": "Zorro slot",
+   "aliases": [
+    "Zorro II",
+    "Zorro III"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Zorro II (Wikipedia Category:Motherboard (article titles))"
+  }
+ ],
+ "womm_candidates": [
+  "northbridge",
+  "southbridge",
+  "VRAM"
+ ],
+ "bitflip_candidates": [
+  "slotket",
+  "COAST module",
+  "CPU shim"
+ ]
+}

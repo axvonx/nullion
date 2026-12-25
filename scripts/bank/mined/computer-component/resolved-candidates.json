@@ -1,0 +1,1160 @@
+{
+ "computer-component": [
+  {
+   "name": "CPU",
+   "aliases": [
+    "processor",
+    "central processing unit",
+    "microprocessor"
+   ],
+   "judge": "off-by-one",
+   "why": "Core processor chip"
+  },
+  {
+   "name": "GPU",
+   "aliases": [
+    "graphics card",
+    "video card",
+    "graphics processing unit"
+   ],
+   "judge": "off-by-one",
+   "why": "Scope rules it in"
+  },
+  {
+   "name": "power supply",
+   "aliases": [
+    "PSU",
+    "power supply unit"
+   ],
+   "judge": "off-by-one",
+   "why": "Core internal part"
+  },
+  {
+   "name": "sound card",
+   "aliases": [
+    "audio card"
+   ],
+   "judge": "npe",
+   "why": "Expansion card"
+  },
+  {
+   "name": "network card",
+   "aliases": [
+    "NIC",
+    "network interface card",
+    "network adapter"
+   ],
+   "judge": "npe",
+   "why": "Expansion card"
+  },
+  {
+   "name": "CPU cooler",
+   "aliases": [
+    "processor cooler"
+   ],
+   "judge": "npe",
+   "why": "Cooling hardware"
+  },
+  {
+   "name": "CMOS battery",
+   "aliases": [
+    "BIOS battery"
+   ],
+   "judge": "leak",
+   "why": "Motherboard battery"
+  },
+  {
+   "name": "capacitor",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Soldered component"
+  },
+  {
+   "name": "transistor",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Discrete soldered component"
+  },
+  {
+   "name": "resistor",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Soldered component"
+  },
+  {
+   "name": "DIMM slot",
+   "aliases": [
+    "RAM slot",
+    "memory slot"
+   ],
+   "judge": "leak",
+   "why": "Internal slot"
+  },
+  {
+   "name": "radiator",
+   "aliases": [],
+   "judge": "race",
+   "why": "Liquid cooling part"
+  },
+  {
+   "name": "water pump",
+   "aliases": [
+    "pump",
+    "coolant pump"
+   ],
+   "judge": "race",
+   "why": "Liquid cooling part"
+  },
+  {
+   "name": "VRM",
+   "aliases": [
+    "voltage regulator module",
+    "voltage regulator"
+   ],
+   "judge": "race",
+   "why": "Board power electronics"
+  },
+  {
+   "name": "jumper",
+   "aliases": [],
+   "judge": "race",
+   "why": "Internal configuration part"
+  },
+  {
+   "name": "SATA cable",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Internal cable"
+  },
+  {
+   "name": "SATA port",
+   "aliases": [
+    "SATA connector",
+    "SATA Express",
+    "SATA Express port"
+   ],
+   "judge": "leak",
+   "why": "Internal connector"
+  },
+  {
+   "name": "ribbon cable",
+   "aliases": [
+    "IDE cable"
+   ],
+   "judge": "race",
+   "why": "Internal cable"
+  },
+  {
+   "name": "front-panel header",
+   "aliases": [
+    "front panel connector"
+   ],
+   "judge": "race",
+   "why": "Internal header"
+  },
+  {
+   "name": "PC speaker",
+   "aliases": [
+    "beeper",
+    "internal speaker",
+    "buzzer"
+   ],
+   "judge": "race",
+   "why": "Scope rules it in"
+  },
+  {
+   "name": "power switch",
+   "aliases": [
+    "power button"
+   ],
+   "judge": "leak",
+   "why": "Scope rules it in"
+  },
+  {
+   "name": "LED",
+   "aliases": [
+    "front-panel LED",
+    "power LED"
+   ],
+   "judge": "leak",
+   "why": "Front-panel LED is in"
+  },
+  {
+   "name": "modem card",
+   "aliases": [
+    "modem",
+    "internal modem"
+   ],
+   "judge": "leak",
+   "why": "Internal expansion card"
+  },
+  {
+   "name": "TV tuner card",
+   "aliases": [
+    "TV tuner"
+   ],
+   "judge": "race",
+   "why": "Expansion card"
+  },
+  {
+   "name": "capture card",
+   "aliases": [
+    "video capture card"
+   ],
+   "judge": "race",
+   "why": "Expansion card"
+  },
+  {
+   "name": "TPM",
+   "aliases": [
+    "Trusted Platform Module"
+   ],
+   "judge": "race",
+   "why": "Security chip"
+  },
+  {
+   "name": "daughterboard",
+   "aliases": [
+    "daughtercard",
+    "mobile daughter card"
+   ],
+   "judge": "race",
+   "why": "Secondary board"
+  },
+  {
+   "name": "backplane",
+   "aliases": [],
+   "judge": "race",
+   "why": "Scope lists it"
+  },
+  {
+   "name": "MOSFET",
+   "aliases": [],
+   "judge": "race",
+   "why": "Discrete soldered component"
+  },
+  {
+   "name": "diode",
+   "aliases": [],
+   "judge": "race",
+   "why": "Soldered component"
+  },
+  {
+   "name": "inductor",
+   "aliases": [
+    "choke"
+   ],
+   "judge": "race",
+   "why": "Soldered component"
+  },
+  {
+   "name": "crystal oscillator",
+   "aliases": [
+    "quartz crystal"
+   ],
+   "judge": "heisenbug",
+   "why": "Board timing component"
+  },
+  {
+   "name": "real-time clock",
+   "aliases": [
+    "RTC"
+   ],
+   "judge": "race",
+   "why": "Motherboard chip"
+  },
+  {
+   "name": "math coprocessor",
+   "aliases": [
+    "coprocessor",
+    "math co-processor"
+   ],
+   "judge": "heisenbug",
+   "why": "Historical separate chip"
+  },
+  {
+   "name": "cache chip",
+   "aliases": [],
+   "judge": "race",
+   "why": "Discrete cache is in"
+  },
+  {
+   "name": "DIP switch",
+   "aliases": [],
+   "judge": "race",
+   "why": "Board switch"
+  },
+  {
+   "name": "NVRAM",
+   "aliases": [
+    "non-volatile random-access memory",
+    "nvSRAM"
+   ],
+   "judge": "heisenbug",
+   "why": "Soldered memory chip"
+  },
+  {
+   "name": "memory controller",
+   "aliases": [
+    "memory controller chip"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Often an on-die block"
+  },
+  {
+   "name": "Zip drive",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "Internal models; arguably product name"
+  },
+  {
+   "name": "loop heat pipe",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Rare in desktop cooling"
+  },
+  {
+   "name": "liquid cooler",
+   "aliases": [
+    "water cooler",
+    "water cooling",
+    "liquid cooling"
+   ],
+   "judge": "npe",
+   "why": "Common internal cooling assembly"
+  },
+  {
+   "name": "80-column card",
+   "aliases": [
+    "80-column text card"
+   ],
+   "judge": "heisenbug",
+   "why": "Historical Apple II expansion card"
+  },
+  {
+   "name": "magnetic-core memory",
+   "aliases": [
+    "core memory"
+   ],
+   "judge": "race",
+   "confidence": "low",
+   "why": "Barely used in desktop machines"
+  },
+  {
+   "name": "memory management unit",
+   "aliases": [
+    "MMU",
+    "MMU chip",
+    "memory management unit chip"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Usually on-die; discrete chips rare"
+  },
+  {
+   "name": "combo drive",
+   "aliases": [],
+   "judge": "race",
+   "why": "Named kind of optical drive"
+  },
+  {
+   "name": "System Controller Hub",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Intel-specific, mostly mobile chipset"
+  },
+  {
+   "name": "DMA controller",
+   "aliases": [
+    "direct memory access controller"
+   ],
+   "judge": "race",
+   "why": "Discrete chip on early PCs"
+  },
+  {
+   "name": "UART",
+   "aliases": [
+    "USART",
+    "UART chip"
+   ],
+   "judge": "race",
+   "why": "Serial chip on boards, cards"
+  },
+  {
+   "name": "programmable interval timer",
+   "aliases": [
+    "interval timer",
+    "timer chip",
+    "PIT"
+   ],
+   "judge": "heisenbug",
+   "why": "Discrete motherboard timer chip"
+  },
+  {
+   "name": "programmable peripheral interface",
+   "aliases": [
+    "PPI chip"
+   ],
+   "judge": "heisenbug",
+   "why": "Discrete chip on original PC"
+  },
+  {
+   "name": "address latch",
+   "aliases": [
+    "latch chip"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Very generic support logic"
+  },
+  {
+   "name": "bus controller",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Discrete chip on early PCs"
+  },
+  {
+   "name": "bus arbiter",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Mostly multiprocessor boards"
+  },
+  {
+   "name": "Apple Communication Slot",
+   "aliases": [
+    "Comm Slot"
+   ],
+   "judge": "heisenbug",
+   "why": "Historical internal Mac slot"
+  },
+  {
+   "name": "SBus slot",
+   "aliases": [
+    "SBus"
+   ],
+   "judge": "heisenbug",
+   "why": "Internal Sun expansion slot"
+  },
+  {
+   "name": "APU",
+   "aliases": [
+    "accelerated processing unit"
+   ],
+   "judge": "race",
+   "why": "Kind of processor chip"
+  },
+  {
+   "name": "NPU",
+   "aliases": [
+    "neural processing unit"
+   ],
+   "judge": "race",
+   "confidence": "low",
+   "why": "Usually an on-die block"
+  },
+  {
+   "name": "converged network adapter",
+   "aliases": [
+    "CNA"
+   ],
+   "judge": "heisenbug",
+   "why": "Named kind of adapter card"
+  },
+  {
+   "name": "voltage regulator module",
+   "aliases": [
+    "VRM"
+   ],
+   "judge": "leak",
+   "why": "Listed in scope"
+  },
+  {
+   "name": "audio/modem riser",
+   "aliases": [
+    "AMR",
+    "AMR slot"
+   ],
+   "judge": "heisenbug",
+   "why": "Historical motherboard riser"
+  },
+  {
+   "name": "communications and networking riser",
+   "aliases": [
+    "CNR",
+    "CNR slot"
+   ],
+   "judge": "heisenbug",
+   "why": "Historical motherboard riser"
+  },
+  {
+   "name": "Advanced Communications Riser",
+   "aliases": [
+    "ACR slot"
+   ],
+   "judge": "heisenbug",
+   "why": "Historical motherboard riser"
+  },
+  {
+   "name": "PCI-X slot",
+   "aliases": [
+    "PCI-X"
+   ],
+   "judge": "race",
+   "why": "Internal expansion slot"
+  },
+  {
+   "name": "Micro Channel slot",
+   "aliases": [
+    "MCA slot",
+    "Micro Channel architecture"
+   ],
+   "judge": "race",
+   "why": "Historical IBM expansion slot"
+  },
+  {
+   "name": "NuBus slot",
+   "aliases": [
+    "NuBus"
+   ],
+   "judge": "heisenbug",
+   "why": "Historical Mac expansion slot"
+  },
+  {
+   "name": "Zorro slot",
+   "aliases": [
+    "Zorro II",
+    "Zorro III"
+   ],
+   "judge": "heisenbug",
+   "why": "Historical Amiga expansion slot"
+  },
+  {
+   "name": "TURBOchannel slot",
+   "aliases": [
+    "TURBOchannel"
+   ],
+   "judge": "heisenbug",
+   "why": "Historical DEC expansion slot"
+  },
+  {
+   "name": "SATA Express",
+   "aliases": [
+    "SATA Express port"
+   ],
+   "judge": "heisenbug",
+   "why": "Internal motherboard connector"
+  },
+  {
+   "name": "integrated circuit",
+   "aliases": [
+    "chip",
+    "microchip"
+   ],
+   "judge": "npe",
+   "why": "Generic soldered electronic component"
+  },
+  {
+   "name": "daughterboard",
+   "aliases": [
+    "daughter card",
+    "daughtercard"
+   ],
+   "judge": "leak",
+   "why": "Listed in scope"
+  },
+  {
+   "name": "math coprocessor",
+   "aliases": [
+    "coprocessor",
+    "floating-point coprocessor"
+   ],
+   "judge": "leak",
+   "why": "Separate chip, listed in scope"
+  },
+  {
+   "name": "clock generator",
+   "aliases": [
+    "clock generator chip"
+   ],
+   "judge": "race",
+   "why": "Listed in scope"
+  },
+  {
+   "name": "programmable interrupt controller",
+   "aliases": [
+    "interrupt controller",
+    "PIC"
+   ],
+   "judge": "race",
+   "why": "Discrete chip on early PCs"
+  },
+  {
+   "name": "network processor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Mostly in networking equipment"
+  },
+  {
+   "name": "LIF socket",
+   "aliases": [
+    "low insertion force socket"
+   ],
+   "judge": "heisenbug",
+   "why": "Kind of internal chip socket"
+  },
+  {
+   "name": "floppy drive connector",
+   "aliases": [
+    "floppy connector",
+    "floppy header"
+   ],
+   "judge": "heisenbug",
+   "why": "Real internal header on motherboards"
+  },
+  {
+   "name": "SCSI connector",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Internal connector on SCSI hardware"
+  },
+  {
+   "name": "CPU",
+   "aliases": [
+    "processor",
+    "central processing unit"
+   ],
+   "judge": "off-by-one",
+   "why": "Core component"
+  },
+  {
+   "name": "RAM",
+   "aliases": [
+    "memory",
+    "main memory"
+   ],
+   "judge": "off-by-one",
+   "why": "Core component"
+  },
+  {
+   "name": "connector",
+   "aliases": [
+    "electrical connector"
+   ],
+   "judge": "race",
+   "why": "Generic internal part kind"
+  },
+  {
+   "name": "blind mate connector",
+   "aliases": [
+    "blind-mate connector"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Mostly server or rack hardware"
+  },
+  {
+   "name": "power cable",
+   "aliases": [],
+   "judge": "leak",
+   "confidence": "low",
+   "why": "Internal PSU lead or external cord"
+  },
+  {
+   "name": "switch",
+   "aliases": [
+    "power switch"
+   ],
+   "judge": "leak",
+   "why": "Power switch ruled in"
+  },
+  {
+   "name": "blitter",
+   "aliases": [
+    "blitter chip"
+   ],
+   "judge": "heisenbug",
+   "why": "Historical discrete graphics chip"
+  },
+  {
+   "name": "modem card",
+   "aliases": [
+    "modem daughterboard",
+    "internal modem"
+   ],
+   "judge": "leak",
+   "why": "Internal expansion card"
+  },
+  {
+   "name": "ADD card",
+   "aliases": [
+    "ADD daughterboard",
+    "AGP digital display card"
+   ],
+   "judge": "heisenbug",
+   "why": "Historical AGP expansion card"
+  },
+  {
+   "name": "RAID controller",
+   "aliases": [
+    "RAID card",
+    "RAID daughterboard"
+   ],
+   "judge": "leak",
+   "why": "Listed in scope"
+  },
+  {
+   "name": "data acquisition card",
+   "aliases": [
+    "DAQ card",
+    "AD/DA/DIO daughter-card"
+   ],
+   "judge": "heisenbug",
+   "why": "Internal expansion card"
+  },
+  {
+   "name": "temperature sensor",
+   "aliases": [
+    "thermal sensor"
+   ],
+   "judge": "leak",
+   "why": "Physical sensor on boards"
+  },
+  {
+   "name": "niobium capacitor",
+   "aliases": [
+    "niobium electrolytic capacitor",
+    "columbium capacitor"
+   ],
+   "judge": "heisenbug",
+   "why": "Capacitor kind used on boards"
+  },
+  {
+   "name": "variable capacitor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Rare trimmers on old boards"
+  },
+  {
+   "name": "motherboard",
+   "aliases": [
+    "mainboard"
+   ],
+   "judge": "off-by-one",
+   "why": "Core component"
+  },
+  {
+   "name": "thyristor",
+   "aliases": [
+    "silicon-controlled rectifier",
+    "SCR"
+   ],
+   "judge": "heisenbug",
+   "why": "Power supply protection component"
+  },
+  {
+   "name": "pump",
+   "aliases": [
+    "piezoelectric pump"
+   ],
+   "judge": "leak",
+   "why": "Water cooling part"
+  },
+  {
+   "name": "field-effect transistor",
+   "aliases": [
+    "FET"
+   ],
+   "judge": "race",
+   "why": "Soldered discrete component"
+  },
+  {
+   "name": "bipolar junction transistor",
+   "aliases": [
+    "BJT",
+    "bipolar transistor"
+   ],
+   "judge": "race",
+   "why": "Discrete transistor in power electronics"
+  },
+  {
+   "name": "Darlington transistor",
+   "aliases": [
+    "Darlington pair"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Uncertain presence in desktops"
+  },
+  {
+   "name": "rectifier",
+   "aliases": [],
+   "judge": "race",
+   "why": "Power supply component"
+  },
+  {
+   "name": "solenoid",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Only in some older drives"
+  },
+  {
+   "name": "thermal fuse",
+   "aliases": [
+    "thermal cutoff"
+   ],
+   "judge": "heisenbug",
+   "why": "Power supply safety part"
+  },
+  {
+   "name": "microswitch",
+   "aliases": [
+    "micro switch"
+   ],
+   "judge": "heisenbug",
+   "why": "Found in drives and buttons"
+  },
+  {
+   "name": "DRAM",
+   "aliases": [
+    "dynamic RAM",
+    "DDR memory"
+   ],
+   "judge": "leak",
+   "why": "Ruled in under memory"
+  },
+  {
+   "name": "NVRAM",
+   "aliases": [
+    "non-volatile RAM",
+    "non-volatile memory"
+   ],
+   "judge": "race",
+   "why": "Physical memory chip on boards"
+  },
+  {
+   "name": "NVDIMM",
+   "aliases": [
+    "persistent memory"
+   ],
+   "judge": "heisenbug",
+   "why": "Physical memory module"
+  },
+  {
+   "name": "CXL memory expander",
+   "aliases": [
+    "CXL memory"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Mainly server hardware"
+  },
+  {
+   "name": "host bus adapter",
+   "aliases": [
+    "HBA",
+    "host adapter",
+    "bus adapter"
+   ],
+   "judge": "race",
+   "why": "Internal expansion card"
+  },
+  {
+   "name": "memory controller",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "Separate chip once, now on-die"
+  },
+  {
+   "name": "multi-phase controller",
+   "aliases": [
+    "digital multi-phase controller"
+   ],
+   "judge": "heisenbug",
+   "why": "VRM controller chip"
+  },
+  {
+   "name": "pull-down resistor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Circuit role more than part"
+  },
+  {
+   "name": "shunt resistor",
+   "aliases": [
+    "sense resistor"
+   ],
+   "judge": "heisenbug",
+   "why": "Soldered current-sensing component"
+  },
+  {
+   "name": "thermal diode",
+   "aliases": [
+    "remote diode"
+   ],
+   "judge": "heisenbug",
+   "why": "Physical temperature-sensing component"
+  },
+  {
+   "name": "diode",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Common soldered component"
+  },
+  {
+   "name": "integrated circuit",
+   "aliases": [
+    "chip",
+    "microchip"
+   ],
+   "judge": "npe",
+   "why": "Generic soldered chip kind"
+  },
+  {
+   "name": "UART",
+   "aliases": [
+    "serial controller"
+   ],
+   "judge": "leak",
+   "why": "Serial chip on board"
+  },
+  {
+   "name": "Bluetooth module",
+   "aliases": [
+    "Bluetooth controller"
+   ],
+   "judge": "leak",
+   "why": "Internal wireless module"
+  },
+  {
+   "name": "DRAM",
+   "aliases": [
+    "DRAM memory",
+    "dynamic RAM"
+   ],
+   "judge": "npe",
+   "why": "Spec lists DRAM"
+  },
+  {
+   "name": "ECC memory",
+   "aliases": [
+    "ECC RAM"
+   ],
+   "judge": "leak",
+   "why": "Named kind of memory module"
+  },
+  {
+   "name": "video RAM",
+   "aliases": [
+    "VRAM",
+    "video memory",
+    "display memory"
+   ],
+   "judge": "leak",
+   "why": "Memory chips on graphics hardware"
+  },
+  {
+   "name": "hot-swap controller",
+   "aliases": [
+    "hot swap controller"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Mostly server hardware, not desktop"
+  },
+  {
+   "name": "flash controller",
+   "aliases": [
+    "SSD controller",
+    "NVMe controller"
+   ],
+   "judge": "race",
+   "why": "Controller chip inside SSDs"
+  },
+  {
+   "name": "ROM chip",
+   "aliases": [
+    "flash ROM",
+    "VBIOS ROM"
+   ],
+   "judge": "leak",
+   "why": "Soldered memory chip"
+  },
+  {
+   "name": "SFP module",
+   "aliases": [
+    "SFP transceiver",
+    "SFP"
+   ],
+   "judge": "race",
+   "confidence": "low",
+   "why": "Plugs into card from outside"
+  },
+  {
+   "name": "real-time clock",
+   "aliases": [
+    "RTC",
+    "hardware clock",
+    "hw clock"
+   ],
+   "judge": "leak",
+   "why": "Spec lists real-time clock"
+  },
+  {
+   "name": "CPU socket",
+   "aliases": [
+    "processor socket"
+   ],
+   "judge": "race",
+   "why": "Spec member; evidence line weak"
+  },
+  {
+   "name": "CMOS battery",
+   "aliases": [
+    "battery"
+   ],
+   "judge": "leak",
+   "why": "Spec member on motherboard"
+  },
+  {
+   "name": "capacitor",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Soldered electronic component"
+  },
+  {
+   "name": "fan speed sensor",
+   "aliases": [
+    "tachometer"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Often just part of fan"
+  },
+  {
+   "name": "fan controller",
+   "aliases": [
+    "tacho controller"
+   ],
+   "judge": "race",
+   "why": "Cooling control chip or board"
+  },
+  {
+   "name": "tuner chip",
+   "aliases": [
+    "TV tuner chip"
+   ],
+   "judge": "heisenbug",
+   "why": "Chip on TV cards"
+  },
+  {
+   "name": "IDE controller",
+   "aliases": [],
+   "judge": "race",
+   "why": "Drive interface chip or card"
+  },
+  {
+   "name": "ZNS SSD",
+   "aliases": [
+    "ZNS drive",
+    "zoned namespace SSD"
+   ],
+   "judge": "heisenbug",
+   "why": "Named kind of SSD"
+  },
+  {
+   "name": "analog switch",
+   "aliases": [
+    "analogue switch"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Generic circuit part, desktop unclear"
+  },
+  {
+   "name": "temperature sensor",
+   "aliases": [
+    "thermal sensor",
+    "thermal diode",
+    "I2C temperature sensor"
+   ],
+   "judge": "leak",
+   "why": "Physical board sensor"
+  },
+  {
+   "name": "PC speaker",
+   "aliases": [
+    "internal speaker",
+    "beeper"
+   ],
+   "judge": "leak",
+   "why": "Spec includes internal speaker"
+  },
+  {
+   "name": "ASIC",
+   "aliases": [
+    "ASIC chip"
+   ],
+   "judge": "race",
+   "why": "Named kind of chip"
+  },
+  {
+   "name": "interrupt controller",
+   "aliases": [
+    "programmable interrupt controller"
+   ],
+   "judge": "race",
+   "why": "Historically a discrete chip"
+  },
+  {
+   "name": "northbridge",
+   "aliases": [
+    "host bridge"
+   ],
+   "judge": "race",
+   "why": "Spec member chipset part"
+  },
+  {
+   "name": "network processor",
+   "aliases": [
+    "network coprocessor"
+   ],
+   "judge": "heisenbug",
+   "why": "Chip on some network cards"
+  },
+  {
+   "name": "integrated circuit",
+   "aliases": [
+    "chip",
+    "integrated chip"
+   ],
+   "judge": "npe",
+   "why": "Generic soldered chip"
+  },
+  {
+   "name": "connector",
+   "aliases": [
+    "board connector",
+    "physical connector"
+   ],
+   "judge": "leak",
+   "confidence": "low",
+   "why": "Generic; may mean external ports"
+  },
+  {
+   "name": "SATA controller",
+   "aliases": [],
+   "judge": "race",
+   "why": "Storage interface chip or card"
+  }
+ ]
+}

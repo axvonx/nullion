@@ -1,0 +1,493 @@
+[
+ {
+  "n": 1,
+  "name": ".wps",
+  "a": {
+   "name": ".wps",
+   "aliases": [
+    "wps"
+   ],
+   "judge": "heisenbug",
+   "evidence": "WPS backup file (Wikipedia page: List of filename extensions (A–E) (list entries))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 2,
+  "name": ".zrx",
+  "a": {
+   "name": ".zrx",
+   "aliases": [
+    "zrx"
+   ],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites REXX scripting language for ZOC_(software) (Wikipedia page: List of filename extensions (S–Z) (list entries))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 3,
+  "name": ".zs",
+  "a": {
+   "name": ".zs",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites Script for Minecraft mod MineTweaker and CraftTweaker (Wikipedia page: List of filename extensions (S–Z) (list entries))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 4,
+  "name": ".mds",
+  "a": null,
+  "b": {
+   "name": ".mds",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites Media Descriptor File (Wikipedia Category:Disk images (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 5,
+  "name": ".sparseimage",
+  "a": null,
+  "b": {
+   "name": ".sparseimage",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites Sparse image (Wikipedia Category:Disk images (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 6,
+  "name": ".c++",
+  "a": null,
+  "b": {
+   "name": ".c++",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CDemu (Wikipedia Category:Disk images (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 7,
+  "name": ".d",
+  "a": null,
+  "b": {
+   "name": ".d",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "3D manufacturing format (Wikipedia page: List of filename extensions (0–9) (list entries))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 8,
+  "name": ".efe",
+  "a": null,
+  "b": {
+   "name": ".efe",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites Ensoniq EPS disk image (Wikipedia page: List of filename extensions (A–E) (list entries))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 9,
+  "name": ".e",
+  "a": null,
+  "b": {
+   "name": ".e",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory dump file (e.g. screen or memory) (Wikipedia page: List of filename extensions (A–E) (list entries))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 10,
+  "name": ".ftn",
+  "a": null,
+  "b": {
+   "name": ".ftn",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites Fortran language source file (Wikipedia page: List of filename extensions (F–L) (list entries))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 11,
+  "name": ".hdi",
+  "a": null,
+  "b": {
+   "name": ".hdi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites Hard Disk Image file (PC-9800 disk image file) (Wikipedia page: List of filename extensions (F–L) (list entries))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 12,
+  "name": ".hprof",
+  "a": null,
+  "b": {
+   "name": ".hprof",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites heap dumpfile (Wikipedia page: List of filename extensions (F–L) (list entries))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 13,
+  "name": ".jav",
+  "a": null,
+  "b": {
+   "name": ".jav",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites see JAVA (Wikipedia page: List of filename extensions (F–L) (list entries))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 14,
+  "name": ".mo",
+  "a": null,
+  "b": {
+   "name": ".mo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "same as Modelica Model .mo. (Wikipedia page: List of filename extensions (M–R) (list entries))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 15,
+  "name": ".m2",
+  "a": null,
+  "b": {
+   "name": ".m2",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "See M2TS (Wikipedia page: List of filename extensions (M–R) (list entries))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 16,
+  "name": ".pro",
+  "a": null,
+  "b": {
+   "name": ".pro",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ChordPro lead sheet (lyrics and chords) (Wikipedia page: List of filename extensions (A–E) (list entries))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 17,
+  "name": ".sass",
+  "a": null,
+  "b": {
+   "name": ".sass",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Sass stylesheet language, indented-format (Wikipedia page: List of filename extensions (S–Z) (list entries))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 18,
+  "name": ".scss",
+  "a": null,
+  "b": {
+   "name": ".scss",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "unverified: no line names it; the filter cites Sass stylesheet language (Wikipedia page: List of filename extensions (S–Z) (list entries))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 19,
+  "name": ".xsl",
+  "a": null,
+  "b": {
+   "name": ".xsl",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "XSL Stylesheet (Wikipedia page: List of filename extensions (S–Z) (list entries))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 20,
+  "name": "._js",
+  "a": {
+   "name": "._js",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "._js (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  "b": {
+   "name": ".js",
+   "aliases": [
+    "._js"
+   ],
+   "judge": "npe",
+   "evidence": "._js (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 21,
+  "name": ".abbrev_defs",
+  "a": {
+   "name": ".abbrev_defs",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".abbrev_defs (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 22,
+  "name": ".apib",
+  "a": {
+   "name": ".apib",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".apib (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 23,
+  "name": ".aux",
+  "a": {
+   "name": ".aux",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".aux (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 24,
+  "name": ".coffee",
+  "a": {
+   "name": ".coffee",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "._coffee (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 25,
+  "name": ".cook",
+  "a": {
+   "name": ".cook",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".cook (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 26,
+  "name": ".dtx",
+  "a": {
+   "name": ".dtx",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".dtx (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 27,
+  "name": ".fea",
+  "a": {
+   "name": ".fea",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".fea (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 28,
+  "name": ".geo",
+  "a": {
+   "name": ".geo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".geo (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 29,
+  "name": ".gko",
+  "a": {
+   "name": ".gko",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".gko (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 30,
+  "name": ".indent.pro",
+  "a": {
+   "name": ".indent.pro",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".indent.pro (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 31,
+  "name": ".js",
+  "a": {
+   "name": ".js",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "._js (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 32,
+  "name": ".lbx",
+  "a": {
+   "name": ".lbx",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".lbx (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 33,
+  "name": ".ls",
+  "a": {
+   "name": ".ls",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "._ls (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 34,
+  "name": ".ma",
+  "a": {
+   "name": ".ma",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".ma (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 35,
+  "name": ".mat",
+  "a": {
+   "name": ".mat",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".mat (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 36,
+  "name": ".mkii",
+  "a": {
+   "name": ".mkii",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".mkii (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 37,
+  "name": ".mkiv",
+  "a": {
+   "name": ".mkiv",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".mkiv (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 38,
+  "name": ".mkvi",
+  "a": {
+   "name": ".mkvi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".mkvi (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 39,
+  "name": ".mss",
+  "a": {
+   "name": ".mss",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".mss (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 40,
+  "name": ".muse",
+  "a": {
+   "name": ".muse",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".muse (src/linguist/lib/linguist/languages.yml (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ }
+]

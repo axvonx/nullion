@@ -1,0 +1,60 @@
+{
+ "bitflip": {
+  "name": "PGPfone",
+  "why": "first: PGPfone was Phil Zimmermann's 1995 encrypted voice-call program, released by the creator of PGP during the crypto-export fights of the 1990s."
+ },
+ "womm": [],
+ "womm_none": "Mumble, TeamSpeak, Ventrilo and Jitsi are sincere answers for gamers and tech readers, and no rarer call app has a recognised reputation as an in-joke or show-off pick.",
+ "contenders": {
+  "bitflip": [
+   {
+    "name": "CU-SeeMe",
+    "why": "first: CU-SeeMe was one of the first internet video-conferencing programs, written at Cornell University in 1992 by Tim Dorcey."
+   },
+   {
+    "name": "EchoLink",
+    "why": "oddity: EchoLink links amateur radio stations over the internet, and before it lets anyone on, it checks their ham radio licence and callsign."
+   }
+  ],
+  "womm": []
+ },
+ "bitflip_judge": {
+  "current": {
+   "member": true,
+   "member_why": "A secure voice telephony app for live voice calls, over a modem link or the internet.",
+   "verdict": "pass",
+   "kind": "first",
+   "famous_for": "PGPfone (1995) was an encrypted voice-calling program by Phil Zimmermann, the creator of PGP, and an early answer to government plans for key escrow; Zimmermann's later Zfone followed it.",
+   "why": "Strongest case against: early versions dialed modem to modem, not over the internet, and the program is long dead. Later versions did run over TCP/IP, so it is a member. Almost no player types it, yet anyone who knows PGP recognises the name at once."
+  },
+  "contenders": [
+   {
+    "name": "PGPfone",
+    "member": true,
+    "member_why": "An encrypted voice-calling app for live voice calls over the internet.",
+    "kind": "first",
+    "famous_for": "PGPfone was Phil Zimmermann's 1995 encrypted voice-call program, released by the creator of PGP during the crypto-export fights of the 1990s.",
+    "why": "A forgotten 1990s program that players never reach for, though its link to PGP makes the reveal satisfying."
+   },
+   {
+    "name": "CU-SeeMe",
+    "member": true,
+    "member_why": "A desktop video-conferencing client for live video calls over the internet.",
+    "kind": "first",
+    "famous_for": "CU-SeeMe was one of the first internet video-conferencing programs, written at Cornell University in 1992 by Tim Dorcey.",
+    "why": "Only veterans of 1990s internet video remember it; modern players type Zoom or Skype."
+   },
+   {
+    "name": "EchoLink",
+    "member": true,
+    "member_why": "A VoIP voice-chat app that carries voice over the internet between amateur radio users and stations.",
+    "kind": "oddity",
+    "famous_for": "EchoLink links amateur radio stations over the internet, and before it lets anyone on, it checks their ham radio licence and callsign.",
+    "why": "It is a niche ham-radio tool that almost no general player would think of as a calling app."
+   }
+  ],
+  "recommended": "PGPfone",
+  "tricky": false
+ },
+ "womm_dropped": []
+}

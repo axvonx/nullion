@@ -1,0 +1,71 @@
+{
+ "error": "`/opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion-wt-bank/scripts/harvest.py cdn` exited 1:  File \"/Users/axvon/nullion-wt-bank/scripts/harvest.py\", line 417, in <module>\n    main()\n    ~~~~^^\n  File \"/Users/axvon/nullion-wt-bank/scripts/harvest.py\", line 381, in main\n    sections.append((f\"{spec['tree']}/{spec['file']} (registry lines)\", extract(spec), BATCH))\n                                                                        ~~~~~~~^^^^^^\n  File \"/Users/axvon/nullion-wt-bank/scripts/harvest.py\", line 323, in extract\n    raise RuntimeError(f\"extract {where}: the regex matched nothing\")\nRuntimeError: extract src/wptagent/internal/optimization_checks.py: the regex matched nothing",
+ "plan": {
+  "sparse": [
+   {
+    "repo": "catchpoint/WebPageTest.agent",
+    "dir": "wptagent",
+    "paths": [
+     "internal"
+    ]
+   }
+  ],
+  "extract": [
+   {
+    "tree": "src/wptagent",
+    "file": "internal/optimization_checks.py",
+    "regex": "^\\s*\\[\\s*'[^']*\\.[^']*'\\s*,\\s*'([^']+)'\\s*\\]",
+    "partial": "the regex takes only the provider name from the hostname-to-CDN mapping rows; the file's other lines are code, not registry entries, and non-CDN hosts are dropped by the scope's Out rules"
+   }
+  ],
+  "heads": [
+   "CDN"
+  ],
+  "trees": [
+   "src/awesome-javascript",
+   "src/awesome-react",
+   "src/awesome-vue",
+   "src/seclists"
+  ],
+  "wiki": [
+   "Category:Content delivery networks",
+   "Category:Cloud computing providers",
+   "Category:Internet security"
+  ],
+  "wikilist": [
+   "Content delivery network"
+  ],
+  "context": [
+   "CDN",
+   "content delivery"
+  ],
+  "covers": {
+   "commercial CDN providers, large, small or regional": [
+    "src/wptagent",
+    "Category:Content delivery networks",
+    "Content delivery network",
+    "Category:Cloud computing providers",
+    "Category:Internet security"
+   ],
+   "cloud-provider CDN products": [
+    "src/wptagent",
+    "Category:Content delivery networks",
+    "Content delivery network",
+    "Category:Cloud computing providers"
+   ],
+   "public library and free CDNs": [
+    "src/wptagent",
+    "Category:Content delivery networks",
+    "Content delivery network",
+    "src/awesome-javascript",
+    "src/awesome-react",
+    "src/awesome-vue"
+   ],
+   "in-house content delivery networks": [
+    "Category:Content delivery networks",
+    "Content delivery network",
+    "src/wptagent"
+   ]
+  }
+ }
+}

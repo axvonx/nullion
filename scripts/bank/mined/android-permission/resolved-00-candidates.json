@@ -1,0 +1,14 @@
+{
+ "android-permission": [
+  {
+   "name": "HOLD_PERMISSION",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Registry evidence only; membership unverified",
+   "n": [
+    1
+   ]
+  }
+ ]
+}

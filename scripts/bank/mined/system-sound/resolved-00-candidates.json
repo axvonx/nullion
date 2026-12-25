@@ -1,0 +1,90 @@
+{
+ "system-sound": [
+  {
+   "name": "Windows Startup",
+   "aliases": [
+    "Windows startup sound"
+   ],
+   "judge": "npe",
+   "why": "Shipped startup sound file",
+   "n": [
+    1
+   ]
+  },
+  {
+   "name": "Windows Shutdown",
+   "aliases": [
+    "Windows shutdown sound"
+   ],
+   "judge": "leak",
+   "why": "Shipped shutdown sound file",
+   "n": [
+    2
+   ]
+  },
+  {
+   "name": "Windows Logon",
+   "aliases": [
+    "Windows Logon Sound"
+   ],
+   "judge": "leak",
+   "why": "Shipped logon event sound",
+   "n": [
+    3
+   ]
+  },
+  {
+   "name": "Windows Logoff",
+   "aliases": [
+    "Windows Logoff Sound"
+   ],
+   "judge": "race",
+   "why": "Shipped logoff event sound",
+   "n": [
+    4
+   ]
+  },
+  {
+   "name": "Windows Battery Low",
+   "aliases": [
+    "Low Battery Alarm"
+   ],
+   "judge": "heisenbug",
+   "why": "Shipped Windows Media file",
+   "n": [
+    5
+   ]
+  },
+  {
+   "name": "Windows Battery Critical",
+   "aliases": [
+    "Critical Battery Alarm"
+   ],
+   "judge": "heisenbug",
+   "why": "Shipped Windows Media file",
+   "n": [
+    6
+   ]
+  },
+  {
+   "name": "Windows Navigation Start",
+   "aliases": [
+    "Start Navigation"
+   ],
+   "judge": "race",
+   "why": "Shipped file and settings event",
+   "n": [
+    7
+   ]
+  },
+  {
+   "name": "Windows User Account Control",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Shipped Windows Media file",
+   "n": [
+    8
+   ]
+  }
+ ]
+}

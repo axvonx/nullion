@@ -1,0 +1,516 @@
+{
+ "system-sound": [
+  {
+   "name": "tada",
+   "aliases": [
+    "tada.wav"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Mac startup chime",
+   "aliases": [
+    "startup chime",
+    "Mac startup sound"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "ding",
+   "aliases": [
+    "Windows Ding",
+    "Windows XP Ding",
+    "ding.wav"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Sosumi",
+   "aliases": [
+    "Sonumi"
+   ],
+   "judge": "off-by-one",
+   "pin": "womm"
+  },
+  {
+   "name": "Basso",
+   "aliases": [
+    "Mezzo"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "The Microsoft Sound",
+   "aliases": [
+    "Microsoft Sound"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Funk",
+   "aliases": [
+    "Funky"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Glass",
+   "aliases": [
+    "Crystal"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Ping",
+   "aliases": [
+    "Sonar"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "chimes",
+   "aliases": [
+    "chimes.wav"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Submarine",
+   "aliases": [
+    "Submerge"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Critical Stop",
+   "aliases": [
+    "Windows Critical Stop"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "chord",
+   "aliases": [
+    "chord.wav"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Hero",
+   "aliases": [
+    "Heroine"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Bottle",
+   "aliases": [
+    "Pebble"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Frog",
+   "aliases": [
+    "Jump"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Pop",
+   "aliases": [
+    "Bubble"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Purr",
+   "aliases": [
+    "Pluck"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Morse",
+   "aliases": [
+    "Pong"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Blow",
+   "aliases": [
+    "Breeze"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Tink",
+   "aliases": [
+    "Boop"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Windows XP Startup",
+   "aliases": [
+    "Windows startup sound",
+    "Windows Logon Sound",
+    "Windows Startup",
+    "Windows Logon"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Windows XP Shutdown",
+   "aliases": [
+    "Windows Shutdown",
+    "Windows shutdown sound"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Windows Error",
+   "aliases": [
+    "Windows error sound",
+    "Windows XP Error"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Exclamation",
+   "aliases": [
+    "Windows Exclamation"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Asterisk",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Default Beep",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "notify",
+   "aliases": [
+    "Windows Notify",
+    "notify.wav"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "recycle",
+   "aliases": [
+    "Windows Recycle",
+    "recycle.wav"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "ringin",
+   "aliases": [
+    "ringin.wav"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "ringout",
+   "aliases": [
+    "ringout.wav"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Windows Balloon",
+   "aliases": [
+    "Windows XP Balloon"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Windows Hardware Insert",
+   "aliases": [
+    "Hardware Insert",
+    "Device Connect"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Windows Hardware Remove",
+   "aliases": [
+    "Hardware Remove",
+    "Device Disconnect"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Windows Hardware Fail",
+   "aliases": [
+    "Hardware Fail",
+    "Device Failed to Connect"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Simple Beep",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Quack",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Wild Eep",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Droplet",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Indigo",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Clink-Klank",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Monkey",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ChuToy",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Logjam",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Chimes of Death",
+   "aliases": [
+    "death chime",
+    "Mac death chime"
+   ],
+   "judge": "heisenbug",
+   "pin": "bitflip"
+  },
+  {
+   "name": "Windows Logoff",
+   "aliases": [
+    "Windows Logoff Sound"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Windows Battery Low",
+   "aliases": [
+    "Low Battery Alarm"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Windows Battery Critical",
+   "aliases": [
+    "Critical Battery Alarm"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Windows Navigation Start",
+   "aliases": [
+    "Start Navigation"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Windows User Account Control",
+   "aliases": [],
+   "judge": "heisenbug"
+  }
+ ],
+ "_samename": {
+  "folded": {},
+  "joined": [],
+  "decisions": [
+   {
+    "a": "Mac startup chime",
+    "b": "Windows XP Startup",
+    "score": 0.56,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Mac startup chime",
+    "b": "Chimes of Death",
+    "score": 0.84,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ding",
+    "b": "Windows XP Startup",
+    "score": 0.45,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ding",
+    "b": "Windows XP Shutdown",
+    "score": 0.39,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ding",
+    "b": "Windows Error",
+    "score": 0.51,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ding",
+    "b": "ringin",
+    "score": 0.66,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ding",
+    "b": "Windows Balloon",
+    "score": 0.67,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "chimes",
+    "b": "Chimes of Death",
+    "score": 1.25,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Critical Stop",
+    "b": "Windows Battery Critical",
+    "score": 0.91,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Windows XP Startup",
+    "b": "Windows XP Shutdown",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Windows XP Startup",
+    "b": "Windows Error",
+    "score": 0.8,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Windows XP Startup",
+    "b": "Windows Balloon",
+    "score": 0.74,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Windows XP Startup",
+    "b": "Windows Logoff",
+    "score": 0.89,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Windows XP Shutdown",
+    "b": "Windows Error",
+    "score": 0.69,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Windows XP Shutdown",
+    "b": "Windows Balloon",
+    "score": 0.72,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Windows XP Shutdown",
+    "b": "Windows Logoff",
+    "score": 0.88,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Windows Error",
+    "b": "Windows Balloon",
+    "score": 0.9,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Windows Error",
+    "b": "Windows Logoff",
+    "score": 0.8,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Windows Hardware Insert",
+    "b": "Windows Hardware Remove",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Windows Hardware Insert",
+    "b": "Windows Hardware Fail",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Windows Hardware Remove",
+    "b": "Windows Hardware Fail",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Windows Battery Low",
+    "b": "Windows Battery Critical",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   }
+  ]
+ },
+ "_context": {
+  "system-sound": [
+   "Mac",
+   "macOS",
+   "Windows",
+   "system sound",
+   "alert sound",
+   "startup sound"
+  ]
+ }
+}

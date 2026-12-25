@@ -1,0 +1,1314 @@
+## source: Wikipedia Category:Digital registers (article titles)
+1: 1-bit computing
+2: 128-bit computing
+3: 16-bit computing
+4: 24-bit computing
+5: 256-bit computing
+6: 31-bit computing
+7: 32-bit computing
+8: 36-bit computing
+9: 4-bit computing
+10: 40-bit computing
+11: 45-bit computing
+12: 48-bit computing
+13: 512-bit computing
+14: 60-bit computing
+15: 64-bit computing
+16: 8-bit computing
+17: Accumulator (computing)
+18: Address-range register
+19: Byte
+20: Chunk (information)
+21: Control register
+22: Control/Status Register
+23: Dekatron
+24: Device control register
+25: FLAGS register
+26: Feedback with Carry Shift Registers
+27: Flag (programming)
+28: Hardware register
+29: Index register
+30: Instruction register
+31: Interrupt control register
+32: Linear-feedback shift register
+33: Link register
+34: Memory address register
+35: Memory buffer register
+36: Memory type range register
+37: Model-specific register
+38: Nibble
+39: Processor register
+40: Program counter
+41: Program status word
+42: Register file
+43: Ring counter
+44: Shift register
+45: Shift register lookup table
+46: Spill metric
+47: Stack register
+48: Status register
+49: Syllable (computing)
+50: Test register
+51: Transaction Protocol Data Unit
+52: Word (computer architecture)
+53: X86 debug register
+54: Zero register
+## source: Wikipedia page: Processor register (list entries)
+55: Size
+56: Types
+57: 19
+58: Main registers
+59: AH
+60: 0 0 0 0
+61: CH
+62: DH
+63: Index registers
+64: Program counter
+65: Segment registers
+66: CS
+67: DS
+68: ES
+69: SS
+70: Status register
+71: O
+72: User-accessible registers
+73: s can hold numeric data values such as integers and, in some architectures, floating-point numbers, as well as characters, small bit arrays, and other data.
+74: s hold addresses and are used by instructions that indirectly access primary memory.
+75: The stack and frame pointers are used to manage the call stack. Rarely, other data stacks are addressed by dedicated address registers (see stack machine).
+76: s (FPRs) store floating-point numbers in many architectures.
+77: Constant registers hold read-only values such as zero, one, or pi.
+78: ' hold data for vector processing done by SIMD instructions (Single Instruction, Multiple Data).
+79: Status registers hold truth values often used to determine whether some instruction should or should not be executed.
+80: Control registers are used to set the behaviour of system components such as the CPU.
+81: Memory type range registers (MTRRs)
+82: Internal registers
+83: The instruction register holds the instruction currently being executed.
+84: Registers related to reading and writing random-access memory (RAM)
+85: Memory buffer register (MBR), also known as memory data register (MDR)
+86: Memory address register (MAR)
+87: Architectural registers
+88: Examples
+89: Architecture
+90: AT&T Hobbit
+91: Cray-1
+92: 4004
+93: 8008
+94: 8080
+95: Z80
+96: 1802
+97: iAPX432
+98: 16-bit x86
+99: IA-32
+100: x86-64
+101: Fairchild F8
+102: COP400
+103: Geode GX
+104: Sunplus μ'nSP
+105: VM Labs Nuon
+106: Nios II
+107: Motorola 6800
+108: Motorola 68k
+109: MSP430
+110: SuperH
+111: Emotion Engine
+112: CDC 6000 series
+113: System/360, System/370, System/390, z/Architecture
+114: MMIX
+115: NS320xx
+116: Xelerated X10
+117: Parallax Propeller
+118: Itanium
+119: SPARC
+120: IBM POWER
+121: PowerPC/Power ISA
+122: Blackfin
+123: IBM Cell SPE
+124: PDP-10
+125: PDP-11
+126: VAX
+127: Alpha
+128: 6502
+129: W65C816S
+130: MeP
+131: PIC microcontroller
+132: AVR microcontroller
+133: ARM 32-bit (ARM/A32, Thumb-2/T32)
+134: ARM 32-bit (Thumb)
+135: ARM 64-bit (A64)
+136: MIPS
+137: RISC-V
+138: Epiphany
+139: Usage
+## source: Wikipedia page: Status register (list entries)
+140: Common flags
+141: Flag
+142: Z
+143: C
+144: S / N
+145: V / O / W
+146: Other flags
+147: H / A / DC
+148: P
+149: I
+150: S
+151: Q
+152: Designs without arithmetic flags
+153: alow = blow + clow
+154: set tmp = 1 if alow < clow, else 0
+## source: Wikipedia page: FLAGS register (list entries)
+155: FLAGS
+156: Intel x86 FLAGS register
+157: Bit #
+158: 0
+159: 1
+160: 2
+161: 3
+162: 4
+163: 5
+164: 6
+165: 7
+166: 8
+167: 9
+168: 10
+169: 11
+170: 12–13
+171: 14
+172: 15
+173: EFLAGS
+174: 16
+175: 17
+176: 18
+177: 19
+178: 20
+179: 21
+180: 22–29
+181: 30
+182: 31
+183: RX32
+184: RFLAGS
+185: 32‑63
+186: Usage
+187: The PUSHF and POPF instructions transfer the 16-bit FLAGS register.
+188: PUSHFD/POPFD (introduced with the i386 architecture) transfer the 32-bit double register EFLAGS.
+189: PUSHFQ/POPFQ (introduced with the x86-64 architecture) transfer the 64-bit quadword register RFLAGS.
+190: Example
+## source: Wikipedia page: Control register (list entries)
+191: History
+192: Control registers in IBM 360/67
+193: M67 CR0
+194: M67 CR2
+195: M67 CR4
+196: M67 CR5
+197: M67 CR6
+198: Field
+199: 0
+200: 1
+201: 2-3
+202: 4-7
+203: 8
+204: 9
+205: 10-23
+206: 24-31
+207: 24
+208: 25
+209: 26
+210: 27
+211: 28
+212: 29
+213: 30
+214: 31
+215: M67 CR8
+216: Bit
+217: 4
+218: 5
+219: 6-7
+220: 10-11
+221: 12
+222: 13
+223: 14-15
+224: 16
+225: 17
+226: 18-19
+227: 20
+228: 21
+229: 22-23
+230: 26-27
+231: 30-31
+232: M67 CR9
+233: M67 CR10
+234: 0-3
+235: 8-11
+236: 12-15
+237: 16-19
+238: 20-23
+239: 24-27
+240: 28-31
+241: M67 CR11
+242: 8-15
+243: M67 CR12
+244: 2
+245: 3
+246: 6
+247: 7
+248: 10
+249: 11
+250: 14
+251: 15
+252: 18
+253: 19
+254: 22
+255: 23
+256: M67 CR13
+257: M67 CR14
+258: 0-27
+259: Control registers in IBM S/390
+260: CR
+261: Control registers in IBM z/Architecture
+262: Control registers in Intel x86 series
+263: CR0
+264: CR1
+265: CR2
+266: CR3
+267: CR4
+268: 32
+269: 33
+270: 63-34
+271: CR5–7
+272: Additional Control registers in Intel x86-64 series
+273: EFER
+274: 5-7
+275: 25–63
+276: CR8
+277: XCR0 and XSS
+278: 20–63
+279: 0–7
+280: 17–63
+## source: Wikipedia page: X86 (list entries)
+281: Overview
+282: Chronology
+283: Era
+284: Linear
+285: x86-16
+286: 1982
+287: 2nd
+288: IA-32
+289: 4th (pipelining, cache)
+290: 5th (Superscalar)
+291: 1994
+292: 1995
+293: 6th (PAE, μ-op translation)
+294: 1997
+295: Enhanced Platform
+296: 2000
+297: Intel Pentium 4
+298: 2003
+299: Transmeta Efficeon
+300: IA-64
+301: x86-64
+302: 2004
+303: 2006
+304: 2007
+305: 2008
+306: Intel Atom
+307: Intel Core i7 Core i5 (2009) Core i3 (2010)
+308: VIA Nano
+309: 2010
+310: 2011
+311: AMD APU C, E and Z Series (Bobcat)
+312: Intel Core i3, Core i5 and Core i7 (Sandy Bridge/Ivy Bridge)
+313: 2012
+314: Intel Xeon Phi (Knights Corner)
+315: 2013
+316: Intel Silvermont (Atom, Celeron, Pentium)
+317: Intel Core i3, Core i5 and Core i7 (Haswell/Broadwell)
+318: 2015
+319: 2015–2020
+320: 2016
+321: 2017
+322: 2018–2021
+323: 2019
+324: 2020
+325: 2021
+326: 2022
+327: History
+328: Designers and manufacturers
+329: From 16-bit and 32-bit to 64-bit architecture
+330: Continued support for 16-bit and 32-bit execution modes
+331: Segmentation gates
+332: 32-bit ring 0
+333: VT-x will no longer emulate this feature
+334: Rings 1 and 2
+335: Ring 3 I/O port (/) access; see port-mapped I/O
+336: String port I/O (/)
+337: Real mode (including huge real mode), 16-bit protected mode, VM86
+338: 16-bit addressing mode
+339: VT-x will no longer provide unrestricted mode
+340: 8259 support; the only APIC supported would be X2APIC
+341: Some unused operating system mode bits
+342: 16-bit and 32-bit Startup IPI (SIPI)
+343: Basic properties of the architecture
+344: Floating point and SIMD
+345: Current implementations
+346: Addressing modes
+347: x86 registers
+348: 16-bit
+349: 32-bit
+350: 64-bit
+351: 128-bit
+352: 256-bit
+353: 512-bit
+354: Miscellaneous/special purpose
+355: Purpose
+356: AL/AH/AX/EAX/RAX: Accumulator
+357: CL/CH/CX/ECX/RCX: Counter (for use with loops and strings)
+358: DL/DH/DX/EDX/RDX: Extend the precision of the accumulator (e.g. combine 32-bit EAX and EDX for 64-bit integer operations in 32-bit code)
+359: BL/BH/BX/EBX/RBX: Base index (for use with arrays)
+360: SP/ESP/RSP: Stack pointer for top address of the stack.
+361: BP/EBP/RBP: Stack base pointer for holding the address of the current stack frame.
+362: SI/ESI/RSI: Source index for string operations.
+363: DI/EDI/RDI: Destination index for string operations.
+364: IP/EIP/RIP: Instruction pointer. Holds the program counter, the address of next instruction.
+365: CS: Code
+366: DS: Data
+367: SS: Stack
+368: ES: Extra data
+369: FS: Extra data #2
+370: GS: Extra data #3
+371: Structure
+372: 64
+373: R?X
+374: E?X
+375: ?X
+376: ?H
+377: ?
+378: ?D
+379: ?W
+380: ?B
+381: 16
+382: ?S
+383: R?P
+384: E?P
+385: ?P
+386: ?PL
+387: R?I
+388: E?I
+389: ?I
+390: ?IL
+391: RIP
+392: EIP
+393: IP
+394: Operating modes
+395: Real mode
+396: Unreal mode
+397: System Management Mode
+398: Protected mode
+399: Virtual 8086 mode
+400: Long mode
+401: Extensions
+402: x87
+403: PAE
+404: MMX
+405: 3DNow!
+406: SSE
+407: AMD-V and VT-x
+408: AES-NI
+409: AVX
+410: APX
+411: 16 additional general-purpose registers R16-R31, called the Extended GPRs (EGPRs)
+412: Three-operand instruction formats for many integer instructions
+413: New conditional instructions for loads, stores, and comparisons with common instructions that do not modify flags
+414: Optimized register save/restore operations
+415: A 64-bit absolute direct jump instruction; 32-bit operating systems and 32-bit applications cannot invoke APX
+416: x86 Ecosystem Advisory Group
+417: x86 Evolution
+## source: Wikipedia page: X86 memory segmentation (list entries)
+418: Real mode
+419: 0000 0110 1110 11110000
+420: + 1001 0010 0011 0100
+421: 0001 0000 0001 0010 0100
+422: End-of-address-space quirkiness
+423: Protected mode
+424: 80286 protected mode
+425: Detailed segmentation unit workflow
+426: 80386 protected mode
+427: Later developments
+428: Evolution
+429: Practices
+430: All CPU instructions are implicitly fetched from the code segment specified by the segment selector held in the CS register.
+431: Name
+432: __KERNEL_CS
+433: __KERNEL_DS
+434: __USER_CS
+435: __USER_DS
+436: Notes and references
+## source: Wikipedia page: X86 debug register (list entries)
+437: DR0 to DR3
+438: DR6 - Debug status
+439: Bits
+440: 0
+441: 1
+442: 2
+443: 3
+444: 10:4
+445: 11
+446: 12
+447: 13
+448: 14
+449: 15
+450: 16
+451: 31:17
+452: 63:32
+453: DR7 - Debug control
+454: 4
+455: 5
+456: 6
+457: 7
+458: 8
+459: 9
+460: 10
+461: 15:14
+462: 17:16
+463: 19:18
+464: 21:20
+465: 23:22
+466: 25:24
+467: 27:26
+468: 29:28
+469: 31:30
+470: 32
+471: 33
+472: 34
+473: 35
+474: 63:36
+475: DR4 and DR5
+476: CR4.DE=0 : DR4 and DR5 alias to DR6 and DR7, respectively.
+477: CR4.DE=1 : accessing DR4/5 results in #UD (invalid opcode) exception.
+## source: Wikipedia page: MOS Technology 6502 (list entries)
+478: Acorn Atom
+479: Acorn Electron
+480: Apple I
+481: Apple II
+482: Apple IIe
+483: Atari 2600
+484: Atari 5200
+485: Atari 7800
+486: Atari 800
+487: Atari Lynx
+488: BBC Master
+489: Baby! 1
+490: BBC Micro
+491: Commodore PET
+492: Commodore VIC-20
+493: Commodore 64
+494: Commodore 128
+495: Family Computer (Famicom)
+496: Nintendo Entertainment System
+497: Ohio Scientific Challenger 4P
+498: Orao
+499: Oric-1
+500: Oric Atmos
+501: TurboGrafx-16
+502: History and use
+503: Genesis at Motorola
+504: MOS Technology
+505: Moving to NMOS
+506: Design notes
+507: Introducing the 6501 and 6502
+508: Motorola lawsuit
+509: Computers and games
+510: Programmer's model
+511: 15
+512: Main registers
+513: A
+514: Index registers
+515: X
+516: Y
+517: 0
+518: Program counter
+519: PC
+520: Status register
+521: N
+522: Registers
+523: A = 8-bit accumulator
+524: P = 8-bit processor status, with 7 flags; bit 5 is unused and is forced to 1 when pushed to the stack.
+525: n = Negative
+526: v = Overflow
+527: b = Break (only in stack values, not in hardware)
+528: d = Decimal
+529: i = Interrupt disable
+530: z = Zero
+531: c = Carry
+532: PC = 16-bit program counter
+533: S = 8-bit stack pointer
+534: X = 8-bit index
+535: Y = 8-bit index
+536: Addressing
+537: BCD
+538: Instructions and opcodes
+539: Assembly language
+540: Instruction table
+541: Addressing modes: – accumulator, – immediate, – zero page, – absolute, – indirect, X – indexed by X register, Y – indexed by Y register, – relative
+542: High nibble
+543: 1
+544: 2
+545: 3
+546: 4
+547: 5
+548: 6
+549: 7
+550: 8
+551: 9
+552: B
+553: C
+554: D
+555: E
+556: F
+557: Blank opcodes (e.g., F2) and all opcodes whose low nibbles are 3, 7, B and F are undefined in the 6502 instruction set.
+558: Example code
+559: IC hardware design
+560: Variations and derivatives
+561: Pin
+562: 36
+563: 37
+564: 38
+565: 39
+566: Company
+567: 6502
+568: 6502A
+569: 6502B
+570: 6502C
+571: SALLY, C014806, "6502C"
+572: MOS
+573: Ricoh
+574: WDC
+575: CSG, MOS
+576: Rockwell
+577: GTE
+578: CM630
+579: Hudson Soft
+580: VLSI
+581: 16-bit derivatives
+582: Bugs and quirks
+## source: Wikipedia page: Zilog Z80 (list entries)
+583: PIO Z84C2008
+584: CTC Z84C3008
+585: SIO Z84C4008
+586: Mostek Z80: MK3880
+587: NEC μPD780C
+588: Sharp LH0080
+589: Toshiba Z84C00
+590: East Germany RFT U880D
+591: Soviet T34BM1 Z80 clone
+592: ASCII R800
+593: Hitachi HD64180
+594: Zilog Z180
+595: Zilog Z280
+596: Toshiba TMPZ84C015
+597: History
+598: Early history
+599: Exxon investment, detailed development begins
+600: Into production
+601: Comparison with the 8080
+602: An enhanced instruction set including
+603: a more logical, comprehensible and readable system of assembler instruction mnemonics
+604: more flexible 16-bit data movement (load, or LD) instructions, crucially including the stack pointer SP
+605: more flexible addressing modes for input/output to external peripheral ports
+606: single-bit addressing of all registers and memory, including bit testing
+607: shifts/rotates on memory and registers other than the accumulator
+608: subtraction supported for BCD arithmetic
+609: rotate instructions for packed BCD number strings in memory
+610: 16-bit subtraction and 8-bit negation
+611: program looping
+612: program counter (PC) relative jumps
+613: block copy, block input/output (I/O), and byte search instructions.
+614: An overflow flag with better support for signed 8- and 16-bit arithmetics.
+615: New IX and IY index registers with base+offset addressing mode
+616: A better interrupt system
+617: Less hardware required for power supply, clock generation and interface to memory and I/O
+618: Single 5-volt power supply (the 8080 needed −5 V, +5 V, and +12 V).
+619: Single-phase 5-volt clock (the 8080 needed a high-amplitude (9 to 12 volts) non-overlapping two-phase clock).
+620: Non-multiplexed buses (the 8080 had state signals multiplexed onto the data bus).
+621: A special reset that zeroes only the program counter, so that a single Z80 CPU could be used in a development system such as an in-circuit emulator.
+622: Success in the market
+623: Design
+624: Programming model and register set
+625: Registers
+626: 15
+627: Main registers
+628: Accumulator (A)
+629: B
+630: D
+631: H
+632: Alternate (shadow) registers
+633: Accumulator' (A')
+634: B'
+635: D'
+636: H'
+637: Index registers
+638: Index X
+639: Index Y
+640: Stack Pointer
+641: Other registers
+642: Interrupt vector
+643: Program counter
+644: Status
+645: S
+646: IM
+647: BC: 16-bit data/address register or two 8-bit registers
+648: DE: 16-bit data/address register or two 8-bit registers
+649: HL: 16-bit accumulator/address register or two 8-bit registers
+650: SP: stack pointer, 16 bits
+651: PC: program counter, 16 bits
+652: IX: 16-bit index or base register for 8-bit immediate offsets
+653: IY: 16-bit index or base register for 8-bit immediate offsets
+654: I: interrupt vector base register, 8 bits
+655: R: DRAM refresh counter, 8 bits (msb does not count)
+656: AF': alternate (or shadow) accumulator and flags (toggled in and out with EX AF,AF' )
+657: BC', DE' and HL': alternate (or shadow) registers (toggled in and out with EXX)
+658: Four bits of interrupt status: two interrupt enable flags, IFF1 and IFF2, plus the two-bit interrupt mode, IM.
+659: Microarchitecture
+660: Z80 assembly language
+661: Datapoint 2200 and Intel 8008
+662: Intel 8008 Datapoint 2200
+663: before ca. 1973
+664: LBC
+665: LDAX B
+666: LAM
+667: LBM
+668: STAX D
+669: LMA
+670: LMC
+671: LDI 56
+672: LMI 56
+673: LDA 1234
+674: STA 1234
+675: LD B,(IX+56)
+676: LD (IX+56),C
+677: LD (IY+56),78
+678: LXI B,1234
+679: LXI H,1234
+680: SHLD 1234
+681: LHLD 1234
+682: LD BC,(1234)
+683: LD IX,(1234)
+684: New syntax
+685: All registers and register pairs are explicitly denoted by their full names
+686: Instruction set and encoding
+687: Load and exchange
+688: Block transfer and search
+689: Arithmetic and logical
+690: Rotate and shift
+691: Bit manipulation (set, reset, test)
+692: Jump, call and return
+693: Input/output
+694: Basic CPU control
+695: Undocumented instructions
+696: Bugs
+697: Example code
+698: Instruction execution
+699: Total
+700: 1
+701: 2
+702: 3
+703: 4
+704: 5
+705: 6
+706: Compatible peripherals
+707: Second sources and derivatives
+708: Second sources
+709: Derivatives
+710: The 32-bit Z80 compatible Zilog Z380, introduced 1994, is used in telecom equipment.
+711: The NEC μPD9002 was a hybrid CPU compatible with both Z80 and x86 families.
+712: The T80 (VHDL) and TV80 (Verilog) synthesizable soft cores are available from OpenCores.org.
+713: Notable uses
+714: Desktop computers
+715: Portable and handheld computers
+716: Embedded systems and consumer electronics
+717: Discontinuation
+## source: Wikipedia page: Intel 8080 (list entries)
+718: AMD Am9080
+719: CEMI MCY7880 (Poland)
+720: Kvazar Kyiv K580IK80 (Ukrainian SSR)
+721: Mitsubishi Electric M5L8080
+722: National Semiconductor INS8080
+723: NEC μPD8080AF
+724: OKI MSM8080
+725: Siemens SAB8080
+726: Signetics MP8080
+727: Tesla MHB8080
+728: Texas Instruments TMS8080
+729: 5G8080 (PR China)
+730: History
+731: Description
+732: Programming model
+733: 15
+734: Main registers
+735: A
+736: B
+737: D
+738: H
+739: Index registers
+740: SP
+741: Program counter
+742: PC
+743: Status register
+744: S
+745: Registers
+746: Flags
+747: Sign (S), set if the result is negative.
+748: Zero (Z), set if the result is zero.
+749: Parity (P), set if the number of 1 bits in the result is even.
+750: Carry (C), set if the last addition operation resulted in a carry or if the last subtraction operation required a borrow.
+751: Auxiliary carry (AC or H), used for binary-coded decimal arithmetic (BCD).
+752: Commands, instructions
+753: 8-bit instructions
+754: 16-bit operations
+755: Instruction set
+756: Opcode
+757: 7
+758: 0
+759: 1
+760: SSS DDD
+761: C
+762: E
+763: L
+764: M
+765: Input/output scheme
+766: Input output port space
+767: Separate stack space
+768: Status word
+769: Interrupts
+770: Example code
+771: Pin use
+772: Pin number
+773: 2
+774: 3
+775: D1 (WO-) low true. Write to memory or output to port
+776: D2 (STACK) accessing stack (probably a separate stack memory space was initially planned)
+777: D3 (HLTA) doing nothing, has been halted by the HLT instruction
+778: D4 (OUT) writing data to an output port
+779: D5 (M1) reading the first byte of an instruction
+780: D6 (IN) reading data from an input port
+781: D7 (MEMR) reading data from memory
+782: 4
+783: 5
+784: 6
+785: 8
+786: 9
+787: 10
+788: 11
+789: 12
+790: 13
+791: 14
+792: 16
+793: 17
+794: 18
+795: 19
+796: 20
+797: 21
+798: 22
+799: 23
+800: 24
+801: 25
+802: 26
+803: 27
+804: 28
+805: 29
+806: 30
+807: 31
+808: 32
+809: 33
+810: 34
+811: 35
+812: 36
+813: 37
+814: 38
+815: 39
+816: 40
+817: Support chips
+818: 8214 - Priority Interrupt Control Unit
+819: 8224 – Clock generator
+820: 8228/8238 – System controller and bus driver
+821: 8251 – Communication controller
+822: 8253 – Programmable interval timer
+823: 8255 – Programmable peripheral interface
+824: 8257 – DMA controller
+825: 8259 – Programmable interrupt controller
+826: Physical implementation
+827: Commercial impact
+828: Applications and successors
+829: Industry change
+830: US Patent
+831: Cultural impact
+832: An asteroid is named 8080 Intel in recognition of the role played by the chip in the PC revolution, which had a significant impact on the field of astronomy.
+833: Microsoft's published phone number, 425-882-8080, was chosen because much early work was on this chip.
+834: Many of Intel's main phone numbers also take a similar form: xxx-xxx-8080
+## source: Wikipedia page: Motorola 68000 (list entries)
+835: Development
+836: 6800
+837: Moving to 16-bit
+838: MACSS
+839: Sampling and production
+840: Motorola MC68000 Design Module
+841: Apple adoption
+842: Variants
+843: Second-sourcing
+844: CMOS versions
+845: As a microcontroller core
+846: Applications
+847: Video games
+848: Architecture
+849: 31
+850: Data registers
+851: D0
+852: D1
+853: D2
+854: D3
+855: D4
+856: D5
+857: D6
+858: D7
+859: Address registers
+860: A0
+861: A1
+862: A2
+863: A3
+864: A4
+865: A5
+866: A6
+867: Stack pointers
+868: A7/USP
+869: A7'/SSP
+870: Program counter
+871: PC
+872: Condition Code Register
+873: 15
+874: T
+875: Address bus
+876: Internal registers
+877: Status register
+878: Instruction set
+879: Privilege levels
+880: Interrupts
+881: Instruction set details
+882: Register direct
+883: data register, e.g. "D0"
+884: address register, e.g. "A0"
+885: Register indirect
+886: Simple address, e.g. (A0)
+887: Address with post-increment, e.g. (A0)+
+888: Address with pre-decrement, e.g. −(A0)
+889: Address with a 16-bit signed offset, e.g. 16(A0)
+890: Register indirect with index register and 8-bit signed offset e.g. 8(A0,D0) or 8(A0,A1)
+891: PC (program counter) relative with displacement
+892: Relative 16-bit signed offset, e.g. 16(PC). This mode was very useful for position-independent code.
+893: Relative with 8-bit signed offset with index, e.g. 8(PC,D2)
+894: Absolute memory location
+895: Either a number, e.g. "$4000", or a symbolic name translated by the assembler
+896: Most 68000 assemblers used the "$" symbol for hexadecimal, instead of "0x" or a trailing H.
+897: There are 16 and 32-bit versions of this addressing mode
+898: Immediate mode
+899: Data stored in the instruction, e.g. "#400"
+900: Quick immediate mode
+901: 3-bit unsigned (or 8-bit signed with moveq) with value stored in opcode
+902: In addq and subq, 0 is the equivalent to 8
+903: e.g. moveq #0,d0 was quicker than clr.l d0 (though both made D0 equal to 0)
+904: Binary-coded decimal arithmetic: ABCD, NBCD, and SBCD
+905: Logic: EOR (exclusive or), AND, NOT (logical not), OR (inclusive or)
+906: 68EC000
+907: Example code
+## source: Wikipedia page: PDP-11 architecture (list entries)
+908: CPU registers
+909: 15
+910: Main registers
+911: R0
+912: R1
+913: R2
+914: R3
+915: R4
+916: R5
+917: Stack pointer
+918: R6 / SP
+919: Program counter
+920: R7 / PC
+921: Status flags
+922: CPU specific
+923: Floating Point Status
+924: Memory
+925: Data formats
+926: Memory management
+927: Memory expansion
+928: Addressing modes
+929: 5
+930: Mode
+931: General register addressing modes
+932: Code
+933: 0n
+934: 1n
+935: 2n
+936: 3n
+937: 4n
+938: 5n
+939: 6n
+940: 7n
+941: Program counter addressing modes
+942: 27
+943: 37
+944: 67
+945: 77
+946: Stack addressing modes
+947: 16
+948: 26
+949: 36
+950: 46
+951: 66
+952: 76
+953: Instruction set
+954: Double-operand instructions
+955: Opcode
+956: 01
+957: 11
+958: 02
+959: 12
+960: 03
+961: 13
+962: 04
+963: 14
+964: 05
+965: 06
+966: 070
+967: 071
+968: 072
+969: 073
+970: 074
+971: Single-operand instructions
+972: 0001
+973: 0003
+974: 0050
+975: 1050
+976: 0051
+977: 1051
+978: 0052
+979: 1052
+980: 0053
+981: 1053
+982: 0054
+983: 1054
+984: 0055
+985: 1055
+986: 0056
+987: 1056
+988: 0057
+989: 1057
+990: 0060
+991: 1060
+992: 0061
+993: 1061
+994: 0062
+995: 1062
+996: 0063
+997: 1063
+998: 1064
+999: 0065
+1000: 1065
+1001: 0066
+1002: 1066
+1003: 0067
+1004: 1067
+1005: Branch instructions
+1006: 000
+1007: 001
+1008: 002
+1009: 003
+1010: 100
+1011: 101
+1012: 102
+1013: 103
+1014: 077
+1015: Subroutine instructions
+1016: 004
+1017: 00020
+1018: 0064
+1019: Trap instructions
+1020: 104
+1021: 000002
+1022: 000003
+1023: 000004
+1024: 000006
+1025: Trap and Exception Vector Address Assignments
+1026: Vector
+1027: 000000
+1028: 000010
+1029: 000014
+1030: 000020
+1031: 000024
+1032: 000030
+1033: 000034
+1034: 000114
+1035: 000244
+1036: 000250
+1037: Miscellaneous instructions
+1038: 000001
+1039: 000005
+1040: 000240
+1041: Condition-code operations
+1042: 0002
+1043: N indicating a negative value
+1044: Z indicating a zero (equal) condition
+1045: V indicating an overflow condition, and
+1046: C indicating a carry condition.
+1047: Inconsistent instructions
+1048: Optional instruction sets
+1049: Extended Instruction Set (EIS)
+1050: MUL, DIV multiply and divide integer operand to register pair
+1051: ASH, ASHC arithmetic – shift a register or a register pair. For a positive number it will shift left, and right for a negative one.
+1052: Floating Instruction Set (FIS)
+1053: 07500
+1054: 07501
+1055: 07502
+1056: 07503
+1057: Floating-Point Processor (FPP)
+1058: full floating-point operations on single- or double-precision operands, selected by single/double bit in Floating Point Status Register
+1059: single-precision floating-point data format predecessor of IEEE 754 format: sign bit, 8-bit exponent, 23-bit mantissa with hidden bit 24
+1060: Commercial Instruction Set (CIS)
+1061: Access to Processor Status Word (PSW)
+1062: SPL (set priority level)
+1063: MTPS (move to Processor Status)
+1064: MFPS (move from Processor Status)
+1065: Access to other memory spaces
+1066: MTPD (move to previous data space)
+1067: MTPI (move to previous instruction space)
+1068: MFPD (move from previous data space)
+1069: MFPI (move from previous instruction space)
+1070: Example code
+1071: Speed
+1072: Interrupts
+1073: MACRO-11 assembly language
+## source: Wikipedia page: IBM System/360 architecture (list entries)
+1074: Features
+1075: colspan=34 style="border-style: none;"
+1076: Two's complement value
+1077: 0
+1078: S
+1079: Mantissa (continued)
+1080: 32
+1081: Chan. Mask
+1082: ILC
+1083: Bits
+1084: 0-5
+1085: 6
+1086: 7
+1087: 8-11
+1088: 12
+1089: 13
+1090: 14
+1091: 15
+1092: 16-31
+1093: 32-33
+1094: 34-35
+1095: 36-39
+1096: Bit
+1097: 36
+1098: 37
+1099: 38
+1100: 39
+1101: 40-63
+1102: IBM documentation numbers the bits from high order to low order; the most significant (leftmost) bit is designated as bit number 0.
+1103: 16 32-bit general-purpose registers
+1104: 4 64-bit floating-point registers
+1105: 64-bit processor status register (PSW), which includes a 24-bit instruction address
+1106: 24-bit (16 MB) byte-addressable memory space
+1107: Big-endian byte/word order
+1108: A standard instruction set, including fixed-point binary arithmetic and logical instructions, present on all System/360 models (except the Model 20, see below).
+1109: Memory
+1110: Addressing
+1111: Data formats
+1112: Characters are stored as 8-bit bytes.
+1113: Integers are stored as two's complement binary halfword or fullword values.
+1114: Instruction formats
+1115: RR (two bytes). Generally byte 1 specifies two 4-bit register numbers, but in some cases, e.g., SVC, byte 1 is a single 8-bit immediate field.
+1116: RS (four bytes). Byte 1 specifies two register numbers; bytes 2-3 specify a base and displacement.
+1117: SI (four bytes). Byte 1 specifies an immediate field; bytes 2-3 specify a base and displacement.
+1118: Program Status Word (PSW)
+1119: align=center valign=bottom | Bits
+1120: align=center valign=top | 0-7
+1121: align=center valign=top | 8-11
+1122: align=center valign=top | 12
+1123: align=center valign=top | 13
+1124: align=center valign=top | 14
+1125: align=center valign=top | 15
+1126: align=center valign=top | 16-31
+1127: align=center valign=top | 32-33
+1128: align=center valign=top | 34-35
+1129: align=center valign=top | 36-39
+1130: align=center valign=top|40-63
+1131: Interruption system
+1132: Interruption class
+1133: hex
+1134: Input/Output
+1135: Program
+1136: Supervisor Call
+1137: External
+1138: Machine Check
+1139: Input/Output interruption
+1140: Program interruption
+1141: hex bits 26-31
+1142: align=right valign=top | 0
+1143: 16
+1144: 17
+1145: 18
+1146: 19
+1147: 20
+1148: 21
+1149: 22
+1150: 23
+1151: 24
+1152: 25
+1153: 26
+1154: 27
+1155: 1
+1156: 2
+1157: 3
+1158: 4
+1159: 5
+1160: 8
+1161: 9
+1162: A
+1163: B
+1164: C
+1165: D
+1166: E
+1167: F
+1168: 10
+1169: 11
+1170: A privileged operation exception is recognized when a program attempts to execute a privileged instruction when the problem state bit in the PSW is 1.
+1171: An execute exception is recognized when the operand of an EXECUTE instruction (EX) is another EXECUTE instruction.
+1172: A data exception is recognized when a decimal instruction specifies invalid operands, e.g., invalid data, invalid overlap.
+1173: A fixed-point overflow exception is recognized when significant bits are lost in a fixed point arithmetic or shift instruction, other than divide.
+1174: A fixed-point divide exception is recognized when significant bits are lost in a fixed point divide or Convert to Binary instruction.
+1175: A decimal overflow exception is recognized when significant digits are lost in a decimal arithmetic instruction, other than divide.
+1176: A decimal divide exception is recognized when significant bits are lost in a decimal divide instruction. The destination is not altered.
+1177: An exponent overflow exception is recognized when the characteristic in a floating-point arithmetic operation exceeds 127 and the fraction is not zero.
+1178: An exponent underflow exception is recognized when the characteristic in a floating-point arithmetic operation is negative and the fraction is not zero.
+1179: A significance exception is recognized when the fraction in a floating-point add or subtract operation is zero.
+1180: A floating-point divide exception is recognized when the fraction in the divisor of a floating-point divide operation is zero.
+1181: Supervisor Call interruption
+1182: External interruption
+1183: valign=top style="text-align:right;width:8em" | PSW bit
+1184: Timer
+1185: Interrupt key
+1186: align=right valign=top
+1187: External signal 4
+1188: External signal 5
+1189: External signal 6
+1190: External signal 7
+1191: Machine Check interruption
+1192: initializing the CAW with the storage key and the address of the first CCW
+1193: issuing a Start I/O (SIO) instruction that specifies the cuu for the operation
+1194: waiting for an I/O interruption
+1195: handling any unusual conditions indicated in the Channel Status Word (CSW)
+1196: Channel status
+1197: Program check indicates one of the following errors
+1198: Nonzero bits where zeros are required
+1199: An invalid data or CCW address
+1200: The CAW or a TIC refers to a TIC
+1201: Protection check indicates that the protection key in the CAW is non-zero and does not match the storage protection key.
+1202: Channel data check indicates a parity error during a data transfer.
+1203: Channel control check indicates a channel malfunction other than Channel data check or Interface control check.
+1204: Interface control check indicates an invalid signal in the channel to control unit interface.
+1205: Chaining check indicates lost data during data chaining.
+1206: Unit status
+1207: Status modifier (SM) indicates one of three unusual conditions
+1208: A Test I/O instruction was issued to a device that does not support it.
+1209: A Busy status refers to the control unit rather than to the device.
+1210: Control unit end indicates that a previous control unit busy status has been cleared.
+1211: Busy indicates that a device (SM=0) or a control unit (SM=1) is busy.
+1212: Device end indicates that the device has completed an operation and is ready to accept another. DE may be signalled concurrently with CE or may be delayed.
+1213: Unit check indicates that the device or control unit has detected an unusual condition and that details may be obtained by issuing a Sense command.
+1214: Unit exception indicates that the device has detected an unusual condition, e.g., end of file.
+1215: Channel Address Word
+1216: Channel Command Word
+1217: an 8-bit channel Command Code
+1218: a 24-bit address
+1219: a 5-bit flag field
+1220: an unsigned halfword Count field
+1221: CCW Command codes
+1222: **** 0000
+1223: MMMM 0100
+1224: **** 1000
+1225: MMMM 1100
+1226: MMMM MM01
+1227: MMMM MM10
+1228: MMMM MM11
+1229: CCW flags
+1230: align=right valign=top style="width:5em" | bit
+1231: align=right valign=top | 32
+1232: align=right valign=top | 33
+1233: align=right valign=top | 34
+1234: align=right valign=top | 35
+1235: align=right valign=top | 36
+1236: Channel Status Word
+1237: align=right valign=top style="width:5em" | bits
+1238: 0-3
+1239: 4-7
+1240: 8-31
+1241: 32-47
+1242: align=right valign=top | 32-39
+1243: 33
+1244: 34
+1245: 35
+1246: align=right valign=top | 40-47
+1247: 40
+1248: 41
+1249: 42
+1250: 43
+1251: 44
+1252: 45
+1253: 46
+1254: 47
+1255: 48-63
+1256: The Protection Key field contains the protect key from the CAW at the time that the I/O operation was initiated for I/O complete or PCI interruptions.
+1257: The Command Address field contains the address+8 of the last CCW fetched for an I/O complete or PCI interruption. However, there are 9 exceptions
+1258: I/O instructions
+1259: Start I/O (SIO)
+1260: Test I/O (TIO)
+1261: Halt I/O (HIO)
+1262: Test Channel (TCH)
+1263: Operator controls
+1264: Power on powers up all components of the processor complex and performs a system reset.
+1265: Power off initiates an orderly power-off sequence. Although the contents of storage are preserved, the associated storage keys may be lost.
+1266: The Interrupt key causes an external interruption with bit 25 set in the External Old PSW.
+1267: The Wait light indicates that the PSW has bit 14 (wait) set; the processor is temporarily halted but resumes operation when an interruption condition occurs.
+1268: The Manual light indicates that the CPU is in a stopped state.
+1269: The System light indicates that a meter is running, either due to CPU activity or due to I/O channel activity.
+1270: The Load light is turned on by IPL and external start. It is turned off by loading the PSW from location 0 at the completion of the load process.
+1271: The Load unit controls provide the rightmost 11 bits of the device from which to perform an IPL.
+1272: The Load Key starts the IPL sequence.
+1273: The Prefix Select Key Switch selects whether IPL will use the primary prefix or the alternative prefix.
+1274: The System-Reset Key initiates a System Reset.
+1275: The Stop Key puts the CPU in a stopped state; channel programs continue running and interruption conditions remain pending.
+1276: The Rate Switch determines the mode in which the processor fetches instructions. Two modes are defined by the architecture
+1277: PROCESS
+1278: INSTRUCTION STEP
+1279: The Start Key initiates instruction fetching in accordance with the setting of the Rate Switch.
+1280: The Storage-Select Switch determines the type of resource accessed by the Store Key and Display Key. Three selections are defined by the architecture
+1281: Main storage
+1282: General registers
+1283: Floating-point registers
+1284: The Address Switches specify the address or register number for the Store Key, Display Key and, on some models, the Set IC Key..
+1285: The Data Switches specify the data for the Store Key and, on some models, the Set IC Key.
+1286: The Store Key stores the value in the Data Switches as specified by the Storage-Select Switch and the Address Switches.
+1287: The Display Key displays the value specified by the Storage-Select Switch and the Address Switches.
+1288: The Set IC= sets the instruction address portion of the PSW from the Data Switches or the Address Switches, depending on the model.
+1289: The Alternate-Prefix Light is on when the prefix trigger is in the alternate state.
+1290: Optional features
+1291: Byte-aligned operands
+1292: Decimal arithmetic
+1293: Direct Control
+1294: Floating-point arithmetic
+1295: Interval timer
+1296: Multi-system operation
+1297: Storage protection
+1298: Deviations and extensions
+1299: The multisystem feature on the S/360-65 which modifies the behavior of the direct control feature and of the Set System Mask (SSM) instruction.
+1300: The System/360 Model 67-2 had similar, but incompatible, changes.

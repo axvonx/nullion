@@ -1,0 +1,946 @@
+{
+ "software-company": [
+  {
+   "name": "Activision",
+   "aliases": [
+    "Activision Blizzard"
+   ],
+   "judge": "npe",
+   "evidence": "Acquisition of Activision Blizzard by Microsoft (Wikipedia Category:Former Vivendi subsidiaries (article titles))"
+  },
+  {
+   "name": "Blizzard Entertainment",
+   "aliases": [
+    "Blizzard"
+   ],
+   "judge": "npe",
+   "evidence": "Acquisition of Activision Blizzard by Microsoft (Wikipedia Category:Former Vivendi subsidiaries (article titles))"
+  },
+  {
+   "name": "Animation Magic",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Animation Magic (Wikipedia Category:Former Vivendi subsidiaries (article titles))"
+  },
+  {
+   "name": "Budcat Creations",
+   "aliases": [
+    "Budcat"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Budcat Creations (Wikipedia Category:Former Vivendi subsidiaries (article titles))"
+  },
+  {
+   "name": "Fox Interactive",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Fox Interactive (Wikipedia Category:Former Vivendi subsidiaries (article titles))"
+  },
+  {
+   "name": "Infinity Ward",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Infinity Ward (Wikipedia Category:Former Vivendi subsidiaries (article titles))"
+  },
+  {
+   "name": "JumpStart Games",
+   "aliases": [
+    "JumpStart",
+    "Knowledge Adventure"
+   ],
+   "judge": "race",
+   "evidence": "JumpStart Games (Wikipedia Category:Former Vivendi subsidiaries (article titles))"
+  },
+  {
+   "name": "King",
+   "aliases": [
+    "King Digital Entertainment",
+    "King.com"
+   ],
+   "judge": "leak",
+   "evidence": "King (company) (Wikipedia Category:Former Vivendi subsidiaries (article titles))"
+  },
+  {
+   "name": "Luxoflux",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Luxoflux (Wikipedia Category:Former Vivendi subsidiaries (article titles))"
+  },
+  {
+   "name": "Neversoft",
+   "aliases": [
+    "Neversoft Entertainment"
+   ],
+   "judge": "race",
+   "evidence": "Neversoft (Wikipedia Category:Former Vivendi subsidiaries (article titles))"
+  },
+  {
+   "name": "RedOctane",
+   "aliases": [
+    "Red Octane"
+   ],
+   "judge": "race",
+   "evidence": "RedOctane (Wikipedia Category:Former Vivendi subsidiaries (article titles))"
+  },
+  {
+   "name": "Shaba Games",
+   "aliases": [
+    "Shaba"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Shaba Games (Wikipedia Category:Former Vivendi subsidiaries (article titles))"
+  },
+  {
+   "name": "Sierra Entertainment",
+   "aliases": [
+    "Sierra On-Line",
+    "Sierra",
+    "Sierra Online"
+   ],
+   "judge": "leak",
+   "evidence": "Sierra Entertainment (Wikipedia Category:Former Vivendi subsidiaries (article titles))"
+  },
+  {
+   "name": "Toys for Bob",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Toys for Bob (Wikipedia Category:Former Vivendi subsidiaries (article titles))"
+  },
+  {
+   "name": "Treyarch",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Treyarch (Wikipedia Category:Former Vivendi subsidiaries (article titles))"
+  },
+  {
+   "name": "Universal Interactive",
+   "aliases": [
+    "Universal Interactive Studios"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Universal Interactive (Wikipedia Category:Former Vivendi subsidiaries (article titles))"
+  },
+  {
+   "name": "Vivendi Games",
+   "aliases": [
+    "Vivendi Universal Games"
+   ],
+   "judge": "race",
+   "evidence": "Vivendi Games (Wikipedia Category:Former Vivendi subsidiaries (article titles))"
+  },
+  {
+   "name": "24SevenOffice",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "24SevenOffice (Wikipedia Category:Customer relationship management software (article titles))"
+  },
+  {
+   "name": "Act! LLC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Act! LLC (Wikipedia Category:Customer relationship management software (article titles))"
+  },
+  {
+   "name": "ActiveCampaign",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ActiveCampaign (Wikipedia Category:Customer relationship management software (article titles))"
+  },
+  {
+   "name": "Acumatica",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Acumatica (Wikipedia Category:Customer relationship management software (article titles))"
+  },
+  {
+   "name": "Amdocs",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Amdocs (Wikipedia Category:Customer relationship management software (article titles))"
+  },
+  {
+   "name": "Asset Panda",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Asset Panda (Wikipedia Category:Customer relationship management software (article titles))"
+  },
+  {
+   "name": "BEA Systems",
+   "aliases": [
+    "BEA"
+   ],
+   "judge": "leak",
+   "evidence": "BEA Systems (Wikipedia Category:Customer relationship management software (article titles))"
+  },
+  {
+   "name": "Bazaarvoice",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Bazaarvoice (Wikipedia Category:Customer relationship management software (article titles))"
+  },
+  {
+   "name": "BigMachines",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "BigMachines (Wikipedia Category:Customer relationship management software (article titles))"
+  },
+  {
+   "name": "Blackbaud",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Blackbaud (Wikipedia Category:Customer relationship management software (article titles))"
+  },
+  {
+   "name": "Capillary Technologies",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Capillary Technologies (Wikipedia Category:Customer relationship management software (article titles))"
+  },
+  {
+   "name": "Certinia",
+   "aliases": [
+    "FinancialForce"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Certinia (Wikipedia Category:Customer relationship management software (article titles))"
+  },
+  {
+   "name": "Chordiant",
+   "aliases": [
+    "Chordiant Software"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Chordiant (Wikipedia Category:Customer relationship management software (article titles))"
+  },
+  {
+   "name": "Cirrus Insight",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Cirrus Insight (Wikipedia Category:Customer relationship management software (article titles))"
+  },
+  {
+   "name": "Comarch",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Comarch (Wikipedia Category:Customer relationship management software (article titles))"
+  },
+  {
+   "name": "Comm100",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Comm100 (Wikipedia Category:Customer relationship management software (article titles))"
+  },
+  {
+   "name": "Concursive",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Concursive (Wikipedia Category:Customer relationship management software (article titles))"
+  },
+  {
+   "name": "Consona Corporation",
+   "aliases": [
+    "Consona"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Consona Corporation (Wikipedia Category:Customer relationship management software (article titles))"
+  },
+  {
+   "name": "Constant Contact",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Constant Contact (Wikipedia Category:Customer relationship management software (article titles))"
+  },
+  {
+   "name": "Convio",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Convio (Wikipedia Category:Customer relationship management software (article titles))"
+  },
+  {
+   "name": "Coupa",
+   "aliases": [
+    "Coupa Software"
+   ],
+   "judge": "leak",
+   "evidence": "Coupa (Wikipedia Category:Customer relationship management software (article titles))"
+  },
+  {
+   "name": "Entellium",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Entellium (Wikipedia Category:Customer relationship management software (article titles))"
+  },
+  {
+   "name": "Epiphany, Inc.",
+   "aliases": [
+    "Epiphany",
+    "E.piphany"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Epiphany, Inc. (Wikipedia Category:Customer relationship management software (article titles))"
+  },
+  {
+   "name": "Intercom",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "unverified: no line names it; the filter cites Fin (company) (Wikipedia Category:Customer relationship management software (article titles))"
+  },
+  {
+   "name": "Freshworks",
+   "aliases": [
+    "Freshdesk"
+   ],
+   "judge": "leak",
+   "evidence": "Freshworks (Wikipedia Category:Customer relationship management software (article titles))"
+  },
+  {
+   "name": "Goverlan",
+   "aliases": [
+    "Goverlan Systems Management"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Goverlan Systems Management (Wikipedia Category:Customer relationship management software (article titles))"
+  },
+  {
+   "name": "Guidewire Software",
+   "aliases": [
+    "Guidewire"
+   ],
+   "judge": "race",
+   "evidence": "Guidewire Software (Wikipedia Category:Customer relationship management software (article titles))"
+  },
+  {
+   "name": "Help Scout",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Help Scout (Wikipedia Category:Customer relationship management software (article titles))"
+  },
+  {
+   "name": "Hiver",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Hiver (company) (Wikipedia Category:Customer relationship management software (article titles))"
+  },
+  {
+   "name": "HoneyBook",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "HoneyBook (Wikipedia Category:Customer relationship management software (article titles))"
+  },
+  {
+   "name": "HubSpot",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "HubSpot (Wikipedia Category:Customer relationship management software (article titles))"
+  },
+  {
+   "name": "IFS AB",
+   "aliases": [
+    "IFS"
+   ],
+   "judge": "race",
+   "evidence": "IFS AB (Wikipedia Category:Customer relationship management software (article titles))"
+  },
+  {
+   "name": "Infor",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Infor (Wikipedia Category:Customer relationship management software (article titles))"
+  },
+  {
+   "name": "Ingenta",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ingenta (Wikipedia Category:Customer relationship management software (article titles))"
+  },
+  {
+   "name": "Intuit",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Intuit Mint (Wikipedia Category:Customer relationship management software (article titles))"
+  },
+  {
+   "name": "Jacada",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Jacada (Wikipedia Category:Customer relationship management software (article titles))"
+  },
+  {
+   "name": "Kana Software",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Kana Software (Wikipedia Category:Customer relationship management software (article titles))"
+  },
+  {
+   "name": "Kayako",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Kayako (Wikipedia Category:Customer relationship management software (article titles))"
+  },
+  {
+   "name": "Keap",
+   "aliases": [
+    "Infusionsoft"
+   ],
+   "judge": "race",
+   "evidence": "Keap (Wikipedia Category:Customer relationship management software (article titles))"
+  },
+  {
+   "name": "Kounta",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Kounta (software company) (Wikipedia Category:Customer relationship management software (article titles))"
+  },
+  {
+   "name": "Kraken Technologies",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Kraken Technologies (Wikipedia Category:Customer relationship management software (article titles))"
+  },
+  {
+   "name": "LiveChat",
+   "aliases": [
+    "LiveChat Software",
+    "Text S.A."
+   ],
+   "judge": "race",
+   "evidence": "LiveChat (Wikipedia Category:Customer relationship management software (article titles))"
+  },
+  {
+   "name": "Logo Software",
+   "aliases": [
+    "Logo Yazılım"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Logo Software (Wikipedia Category:Customer relationship management software (article titles))"
+  },
+  {
+   "name": "Medallia",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Medallia (Wikipedia Category:Customer relationship management software (article titles))"
+  },
+  {
+   "name": "Microsoft",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Acquisition of Activision Blizzard by Microsoft (Wikipedia Category:Former Vivendi subsidiaries (article titles))"
+  },
+  {
+   "name": "Mind CTI",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Mind CTI (Wikipedia Category:Customer relationship management software (article titles))"
+  },
+  {
+   "name": "NationBuilder",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "NationBuilder (Wikipedia Category:Customer relationship management software (article titles))"
+  },
+  {
+   "name": "NetSuite",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "NetSuite (Wikipedia Category:Customer relationship management software (article titles))"
+  },
+  {
+   "name": "Nsite Software",
+   "aliases": [
+    "Nsite"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Nsite Software (Wikipedia Category:Customer relationship management software (article titles))"
+  },
+  {
+   "name": "Odoo",
+   "aliases": [
+    "OpenERP"
+   ],
+   "judge": "leak",
+   "evidence": "Odoo (Wikipedia Category:Customer relationship management software (article titles))"
+  },
+  {
+   "name": "OpenText",
+   "aliases": [
+    "Open Text"
+   ],
+   "judge": "leak",
+   "evidence": "OpenText (Wikipedia Category:Customer relationship management software (article titles))"
+  },
+  {
+   "name": "Oracle",
+   "aliases": [
+    "Oracle Corporation"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Oracle Advertising and Customer Experience (Wikipedia Category:Customer relationship management software (article titles))"
+  },
+  {
+   "name": "Pegasystems",
+   "aliases": [
+    "Pega"
+   ],
+   "judge": "race",
+   "evidence": "Pegasystems (Wikipedia Category:Customer relationship management software (article titles))"
+  },
+  {
+   "name": "PeopleSoft",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "PeopleSoft (Wikipedia Category:Customer relationship management software (article titles))"
+  },
+  {
+   "name": "Pipedrive",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Pipedrive (Wikipedia Category:Customer relationship management software (article titles))"
+  },
+  {
+   "name": "Qualified",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Qualified (company) (Wikipedia Category:Customer relationship management software (article titles))"
+  },
+  {
+   "name": "RW3 Technologies",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "RW3 Technologies (Wikipedia Category:Customer relationship management software (article titles))"
+  },
+  {
+   "name": "Ramco Systems",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ramco Systems (Wikipedia Category:Customer relationship management software (article titles))"
+  },
+  {
+   "name": "Really Simple Systems",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Really Simple Systems (Wikipedia Category:Customer relationship management software (article titles))"
+  },
+  {
+   "name": "Resco",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Resco (Wikipedia Category:Customer relationship management software (article titles))"
+  },
+  {
+   "name": "RightNow Technologies",
+   "aliases": [
+    "RightNow"
+   ],
+   "judge": "heisenbug",
+   "evidence": "RightNow Technologies (Wikipedia Category:Customer relationship management software (article titles))"
+  },
+  {
+   "name": "SAP",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "SAP (Wikipedia Category:Customer relationship management software (article titles))"
+  },
+  {
+   "name": "SSA Global Technologies",
+   "aliases": [
+    "SSA Global"
+   ],
+   "judge": "heisenbug",
+   "evidence": "SSA Global Technologies (Wikipedia Category:Customer relationship management software (article titles))"
+  },
+  {
+   "name": "Sage Group",
+   "aliases": [
+    "Sage Software"
+   ],
+   "judge": "leak",
+   "evidence": "Sage Group (Wikipedia Category:Customer relationship management software (article titles))"
+  },
+  {
+   "name": "Salesbox",
+   "aliases": [
+    "Salesbox CRM"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Salesbox CRM (Wikipedia Category:Customer relationship management software (article titles))"
+  },
+  {
+   "name": "Salesforce",
+   "aliases": [
+    "Salesforce.com"
+   ],
+   "judge": "npe",
+   "evidence": "Salesforce (Wikipedia Category:Customer relationship management software (article titles))"
+  },
+  {
+   "name": "ServiceTitan",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ServiceTitan (Wikipedia Category:Customer relationship management software (article titles))"
+  },
+  {
+   "name": "Siebel Systems",
+   "aliases": [
+    "Siebel"
+   ],
+   "judge": "leak",
+   "evidence": "Siebel Systems (Wikipedia Category:Customer relationship management software (article titles))"
+  },
+  {
+   "name": "Snapforce",
+   "aliases": [
+    "Snapforce CRM"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Snapforce CRM (Wikipedia Category:Customer relationship management software (article titles))"
+  },
+  {
+   "name": "Softline",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Softline (South African software company) (Wikipedia Category:Customer relationship management software (article titles))"
+  },
+  {
+   "name": "SplendidCRM",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SplendidCRM (Wikipedia Category:Customer relationship management software (article titles))"
+  },
+  {
+   "name": "SugarCRM",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "SugarCRM (Wikipedia Category:Customer relationship management software (article titles))"
+  },
+  {
+   "name": "SuperOffice",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SuperOffice (Wikipedia Category:Customer relationship management software (article titles))"
+  },
+  {
+   "name": "Sword Ciboodle",
+   "aliases": [
+    "Ciboodle"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Sword Ciboodle (Wikipedia Category:Customer relationship management software (article titles))"
+  },
+  {
+   "name": "SysAid Technologies",
+   "aliases": [
+    "SysAid"
+   ],
+   "judge": "heisenbug",
+   "evidence": "SysAid Technologies (Wikipedia Category:Customer relationship management software (article titles))"
+  },
+  {
+   "name": "TradeGecko",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "TradeGecko (Wikipedia Category:Customer relationship management software (article titles))"
+  },
+  {
+   "name": "Unica Corporation",
+   "aliases": [
+    "Unica"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Unica Corporation (Wikipedia Category:Customer relationship management software (article titles))"
+  },
+  {
+   "name": "UserVoice",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "UserVoice (Wikipedia Category:Customer relationship management software (article titles))"
+  },
+  {
+   "name": "Vantive",
+   "aliases": [
+    "Vantive Corporation"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Vantive (software) (Wikipedia Category:Customer relationship management software (article titles))"
+  },
+  {
+   "name": "Visma",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Visma (Wikipedia Category:Customer relationship management software (article titles))"
+  },
+  {
+   "name": "WORKetc",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "WORKetc (Wikipedia Category:Customer relationship management software (article titles))"
+  },
+  {
+   "name": "Yonyou",
+   "aliases": [
+    "UFIDA"
+   ],
+   "judge": "race",
+   "evidence": "Yonyou (Wikipedia Category:Customer relationship management software (article titles))"
+  },
+  {
+   "name": "Zendesk",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Zendesk (Wikipedia Category:Customer relationship management software (article titles))"
+  },
+  {
+   "name": "Zeta Global",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Zeta Global (Wikipedia Category:Customer relationship management software (article titles))"
+  },
+  {
+   "name": "Zoho",
+   "aliases": [
+    "Zoho Corporation"
+   ],
+   "judge": "npe",
+   "evidence": "Zoho CRM (application) (Wikipedia Category:Customer relationship management software (article titles))"
+  },
+  {
+   "name": "1-Page",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "1-Page (Wikipedia Category:Human resource management software (article titles))"
+  },
+  {
+   "name": "7shifts",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "7shifts (Wikipedia Category:Human resource management software (article titles))"
+  },
+  {
+   "name": "Atoss",
+   "aliases": [
+    "Atoss Software"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Atoss (Wikipedia Category:Human resource management software (article titles))"
+  },
+  {
+   "name": "BambooHR",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "BambooHR (Wikipedia Category:Human resource management software (article titles))"
+  },
+  {
+   "name": "Beamery",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Beamery (Wikipedia Category:Human resource management software (article titles))"
+  },
+  {
+   "name": "ClickSoftware",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ClickSoftware (Wikipedia Category:Human resource management software (article titles))"
+  },
+  {
+   "name": "Darwinbox",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Darwinbox (Wikipedia Category:Human resource management software (article titles))"
+  },
+  {
+   "name": "Dayforce",
+   "aliases": [
+    "Ceridian"
+   ],
+   "judge": "race",
+   "evidence": "Dayforce (Wikipedia Category:Human resource management software (article titles))"
+  },
+  {
+   "name": "EnterpriseAlumni",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "EnterpriseAlumni (Wikipedia Category:Human resource management software (article titles))"
+  },
+  {
+   "name": "Factorial",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Factorial (company) (Wikipedia Category:Human resource management software (article titles))"
+  },
+  {
+   "name": "Gloat",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Gloat (company) (Wikipedia Category:Human resource management software (article titles))"
+  },
+  {
+   "name": "Greenhouse Software",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Greenhouse Software (Wikipedia Category:Human resource management software (article titles))"
+  },
+  {
+   "name": "Gusto",
+   "aliases": [
+    "ZenPayroll"
+   ],
+   "judge": "leak",
+   "evidence": "Gusto, Inc. (Wikipedia Category:Human resource management software (article titles))"
+  },
+  {
+   "name": "Halogen Software",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Halogen Software (Wikipedia Category:Human resource management software (article titles))"
+  },
+  {
+   "name": "HiBob",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "HiBob (Wikipedia Category:Human resource management software (article titles))"
+  },
+  {
+   "name": "HireVue",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "HireVue (Wikipedia Category:Human resource management software (article titles))"
+  },
+  {
+   "name": "Humu",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Humu (software) (Wikipedia Category:Human resource management software (article titles))"
+  },
+  {
+   "name": "iCIMS",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ICIMS (Wikipedia Category:Human resource management software (article titles))"
+  },
+  {
+   "name": "Jobvite",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Jobvite (Wikipedia Category:Human resource management software (article titles))"
+  },
+  {
+   "name": "Kronos Incorporated",
+   "aliases": [
+    "Kronos"
+   ],
+   "judge": "leak",
+   "evidence": "Kronos Incorporated (Wikipedia Category:Human resource management software (article titles))"
+  },
+  {
+   "name": "Learn.com",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Learn.com (Wikipedia Category:Human resource management software (article titles))"
+  },
+  {
+   "name": "Lever",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Lever (company) (Wikipedia Category:Human resource management software (article titles))"
+  },
+  {
+   "name": "MHR",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MHR (company) (Wikipedia Category:Human resource management software (article titles))"
+  },
+  {
+   "name": "Motus",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Motus, LLC (Wikipedia Category:Human resource management software (article titles))"
+  },
+  {
+   "name": "NEC Software Solutions",
+   "aliases": [
+    "Northgate Public Services"
+   ],
+   "judge": "heisenbug",
+   "evidence": "NEC Software Solutions (Wikipedia Category:Human resource management software (article titles))"
+  },
+  {
+   "name": "Neogov",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Neogov (Wikipedia Category:Human resource management software (article titles))"
+  },
+  {
+   "name": "OrangeHRM",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "OrangeHRM (Wikipedia Category:Human resource management software (article titles))"
+  },
+  {
+   "name": "Papaya Global",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Papaya Global (Wikipedia Category:Human resource management software (article titles))"
+  },
+  {
+   "name": "Paylocity",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Paylocity (Wikipedia Category:Human resource management software (article titles))"
+  },
+  {
+   "name": "Perceptyx",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Perceptyx (Wikipedia Category:Human resource management software (article titles))"
+  },
+  {
+   "name": "Recruitee",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Recruitee (Wikipedia Category:Human resource management software (article titles))"
+  },
+  {
+   "name": "Rippling",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Rippling (company) (Wikipedia Category:Human resource management software (article titles))"
+  },
+  {
+   "name": "Taleo",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Taleo (Wikipedia Category:Human resource management software (article titles))"
+  },
+  {
+   "name": "UKG",
+   "aliases": [
+    "Ultimate Kronos Group"
+   ],
+   "judge": "race",
+   "evidence": "UKG (Wikipedia Category:Human resource management software (article titles))"
+  },
+  {
+   "name": "Ultimate Software",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Ultimate Software (Wikipedia Category:Human resource management software (article titles))"
+  },
+  {
+   "name": "Workday",
+   "aliases": [
+    "Workday, Inc."
+   ],
+   "judge": "npe",
+   "evidence": "Workday, Inc. (Wikipedia Category:Human resource management software (article titles))"
+  }
+ ],
+ "womm_candidates": [
+  "Siebel Systems",
+  "PeopleSoft",
+  "Sierra Entertainment"
+ ],
+ "bitflip_candidates": [
+  "Animation Magic",
+  "Luxoflux",
+  "Vantive"
+ ]
+}

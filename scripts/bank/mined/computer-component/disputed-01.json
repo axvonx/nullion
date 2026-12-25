@@ -1,0 +1,574 @@
+[
+ {
+  "n": 1,
+  "name": "loop heat pipe",
+  "a": null,
+  "b": {
+   "name": "loop heat pipe",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Loop heat pipe (Wikipedia Category:Computer hardware cooling (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 2,
+  "name": "liquid cooler",
+  "a": null,
+  "b": {
+   "name": "liquid cooler",
+   "aliases": [
+    "water cooler",
+    "water cooling",
+    "liquid cooling"
+   ],
+   "judge": "npe",
+   "evidence": "Water cooling (Wikipedia Category:Computer hardware cooling (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 3,
+  "name": "80-column card",
+  "a": null,
+  "b": {
+   "name": "80-column card",
+   "aliases": [
+    "80-column text card"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Apple 80-Column Text Card (Wikipedia Category:Computer memory (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 4,
+  "name": "magnetic-core memory",
+  "a": null,
+  "b": {
+   "name": "magnetic-core memory",
+   "aliases": [
+    "core memory"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Magnetic-core memory (Wikipedia Category:Computer memory (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 5,
+  "name": "memory management unit",
+  "a": null,
+  "b": {
+   "name": "memory management unit",
+   "aliases": [
+    "MMU",
+    "MMU chip"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Input–output memory management unit (Wikipedia Category:Computer memory (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 6,
+  "name": "combo drive",
+  "a": null,
+  "b": {
+   "name": "combo drive",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Combo drive (Wikipedia Category:Computer storage devices (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 7,
+  "name": "System Controller Hub",
+  "a": null,
+  "b": {
+   "name": "System Controller Hub",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "System Controller Hub (Wikipedia Category:Chipsets (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 8,
+  "name": "DMA controller",
+  "a": null,
+  "b": {
+   "name": "DMA controller",
+   "aliases": [
+    "direct memory access controller"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Direct memory access (Wikipedia Category:Computer memory (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 9,
+  "name": "UART",
+  "a": null,
+  "b": {
+   "name": "UART",
+   "aliases": [
+    "USART"
+   ],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites Intel 8251 (Wikipedia Category:Chipsets (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 10,
+  "name": "programmable interval timer",
+  "a": null,
+  "b": {
+   "name": "programmable interval timer",
+   "aliases": [
+    "interval timer",
+    "timer chip"
+   ],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites Intel 8253 (Wikipedia Category:Chipsets (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 11,
+  "name": "programmable peripheral interface",
+  "a": null,
+  "b": {
+   "name": "programmable peripheral interface",
+   "aliases": [
+    "PPI chip"
+   ],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites Intel 8255 (Wikipedia Category:Chipsets (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 12,
+  "name": "address latch",
+  "a": null,
+  "b": {
+   "name": "address latch",
+   "aliases": [
+    "latch chip"
+   ],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites Intel 8282 (Wikipedia Category:Chipsets (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 13,
+  "name": "bus controller",
+  "a": null,
+  "b": {
+   "name": "bus controller",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites Intel 8288 (Wikipedia Category:Chipsets (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 14,
+  "name": "bus arbiter",
+  "a": null,
+  "b": {
+   "name": "bus arbiter",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites Intel 8289 (Wikipedia Category:Chipsets (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 15,
+  "name": "Apple Communication Slot",
+  "a": null,
+  "b": {
+   "name": "Apple Communication Slot",
+   "aliases": [
+    "Comm Slot"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Apple Communication Slot (Wikipedia Category:Motherboard (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 16,
+  "name": "SBus slot",
+  "a": null,
+  "b": {
+   "name": "SBus slot",
+   "aliases": [
+    "SBus"
+   ],
+   "judge": "heisenbug",
+   "evidence": "SBus (Wikipedia Category:Motherboard (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "n": 17,
+  "name": "APU",
+  "a": {
+   "name": "APU",
+   "aliases": [
+    "accelerated processing unit",
+    "AMD APU"
+   ],
+   "judge": "race",
+   "evidence": "AMD APU (Wikipedia Category:Integrated circuits (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 18,
+  "name": "NPU",
+  "a": {
+   "name": "NPU",
+   "aliases": [
+    "neural processing unit"
+   ],
+   "judge": "race",
+   "evidence": "Neural processing unit (Wikipedia Category:Integrated circuits (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 19,
+  "name": "converged network adapter",
+  "a": {
+   "name": "converged network adapter",
+   "aliases": [
+    "CNA"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Converged network adapter (Wikipedia Category:Computer buses (article titles))"
+  },
+  "b": {
+   "name": "network card",
+   "aliases": [
+    "NIC",
+    "network interface card",
+    "converged network adapter"
+   ],
+   "judge": "npe",
+   "evidence": "Converged network adapter (Wikipedia Category:Computer buses (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 20,
+  "name": "voltage regulator module",
+  "a": {
+   "name": "voltage regulator module",
+   "aliases": [
+    "VRM"
+   ],
+   "judge": "race",
+   "evidence": "Voltage regulator module (Wikipedia Category:Integrated circuits (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 21,
+  "name": "audio/modem riser",
+  "a": {
+   "name": "audio/modem riser",
+   "aliases": [
+    "AMR",
+    "AMR slot"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Audio/modem riser (Wikipedia Category:Computer buses (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 22,
+  "name": "communications and networking riser",
+  "a": {
+   "name": "communications and networking riser",
+   "aliases": [
+    "CNR",
+    "CNR slot"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Communications and networking riser (Wikipedia Category:Computer buses (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 23,
+  "name": "Advanced Communications Riser",
+  "a": {
+   "name": "Advanced Communications Riser",
+   "aliases": [
+    "ACR slot"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Advanced Communications Riser (Wikipedia Category:Computer buses (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 24,
+  "name": "PCI-X slot",
+  "a": {
+   "name": "PCI-X slot",
+   "aliases": [
+    "PCI-X"
+   ],
+   "judge": "heisenbug",
+   "evidence": "PCI-X (Wikipedia Category:Computer buses (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 25,
+  "name": "Micro Channel slot",
+  "a": {
+   "name": "Micro Channel slot",
+   "aliases": [
+    "MCA slot",
+    "Micro Channel architecture"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Micro Channel architecture (Wikipedia Category:Computer buses (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 26,
+  "name": "NuBus slot",
+  "a": {
+   "name": "NuBus slot",
+   "aliases": [
+    "NuBus"
+   ],
+   "judge": "heisenbug",
+   "evidence": "NuBus (Wikipedia Category:Computer buses (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 27,
+  "name": "Zorro slot",
+  "a": {
+   "name": "Zorro slot",
+   "aliases": [
+    "Zorro II",
+    "Zorro III"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Zorro II (Wikipedia Category:Computer buses (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 28,
+  "name": "SBus slot",
+  "a": {
+   "name": "SBus slot",
+   "aliases": [
+    "SBus"
+   ],
+   "judge": "heisenbug",
+   "evidence": "SBus (Wikipedia Category:Computer buses (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 29,
+  "name": "TURBOchannel slot",
+  "a": {
+   "name": "TURBOchannel slot",
+   "aliases": [
+    "TURBOchannel"
+   ],
+   "judge": "heisenbug",
+   "evidence": "TURBOchannel (Wikipedia Category:Computer buses (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 30,
+  "name": "Apple Communication Slot",
+  "a": {
+   "name": "Apple Communication Slot",
+   "aliases": [
+    "Comm Slot"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Apple Communication Slot (Wikipedia Category:Computer buses (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 31,
+  "name": "SATA Express",
+  "a": {
+   "name": "SATA Express",
+   "aliases": [
+    "SATA Express port"
+   ],
+   "judge": "heisenbug",
+   "evidence": "SATA Express (Wikipedia Category:Computer buses (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 32,
+  "name": "integrated circuit",
+  "a": null,
+  "b": {
+   "name": "integrated circuit",
+   "aliases": [
+    "chip",
+    "microchip"
+   ],
+   "judge": "leak",
+   "evidence": "2.5D integrated circuit (Wikipedia Category:Integrated circuits (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 33,
+  "name": "daughterboard",
+  "a": null,
+  "b": {
+   "name": "daughterboard",
+   "aliases": [
+    "daughter card",
+    "mobile daughter card"
+   ],
+   "judge": "race",
+   "evidence": "Mobile daughter card (Wikipedia Category:Computer buses (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 34,
+  "name": "math coprocessor",
+  "a": null,
+  "b": {
+   "name": "math coprocessor",
+   "aliases": [
+    "coprocessor",
+    "floating-point coprocessor"
+   ],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites Motorola 68881 (Wikipedia Category:Integrated circuits (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 35,
+  "name": "clock generator",
+  "a": null,
+  "b": {
+   "name": "clock generator",
+   "aliases": [
+    "clock generator chip"
+   ],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites Intel 8284 (Wikipedia Category:Integrated circuits (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 36,
+  "name": "programmable interrupt controller",
+  "a": null,
+  "b": {
+   "name": "programmable interrupt controller",
+   "aliases": [
+    "interrupt controller",
+    "PIC"
+   ],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites Intel 8259 (Wikipedia Category:Integrated circuits (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 37,
+  "name": "programmable interval timer",
+  "a": null,
+  "b": {
+   "name": "programmable interval timer",
+   "aliases": [
+    "PIT",
+    "timer chip"
+   ],
+   "judge": "heisenbug",
+   "evidence": "unverified: no line names it; the filter cites Intel 8253 (Wikipedia Category:Integrated circuits (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 38,
+  "name": "memory management unit chip",
+  "a": null,
+  "b": {
+   "name": "memory management unit chip",
+   "aliases": [
+    "memory management controller",
+    "MMU"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Memory management controller (Wikipedia Category:Integrated circuits (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 39,
+  "name": "network processor",
+  "a": null,
+  "b": {
+   "name": "network processor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Network processor (Wikipedia Category:Integrated circuits (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "n": 40,
+  "name": "LIF socket",
+  "a": null,
+  "b": {
+   "name": "LIF socket",
+   "aliases": [
+    "low insertion force socket"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Low insertion force (Wikipedia Category:Integrated circuits (article titles))"
+  },
+  "batch": "batch-01.txt"
+ }
+]

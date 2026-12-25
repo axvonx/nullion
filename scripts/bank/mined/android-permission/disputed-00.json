@@ -1,0 +1,14 @@
+[
+ {
+  "n": 1,
+  "name": "HOLD_PERMISSION",
+  "a": {
+   "name": "HOLD_PERMISSION",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "HOLD_PERMISSION (src/android-frameworks-base/core/api/system-current.txt (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ }
+]

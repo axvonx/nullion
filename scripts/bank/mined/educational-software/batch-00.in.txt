@@ -1,0 +1,1338 @@
+## source: Repology openbsd category education (package names)
+1: education/algotutor
+2: education/drgeo
+3: education/drgeo-doc
+4: education/dvorak7min
+5: education/epte
+6: education/freedict/afr-deu
+7: education/freedict/afr-eng
+8: education/freedict/ara-eng
+9: education/freedict/bre-fra
+10: education/freedict/ces-eng
+11: education/freedict/ckb-kmr
+12: education/freedict/cym-eng
+13: education/freedict/dan-eng
+14: education/freedict/deu-bul
+15: education/freedict/deu-ell
+16: education/freedict/deu-eng
+17: education/freedict/deu-fin
+18: education/freedict/deu-fra
+19: education/freedict/deu-ind
+20: education/freedict/deu-ita
+21: education/freedict/deu-kur
+22: education/freedict/deu-nld
+23: education/freedict/deu-pol
+24: education/freedict/deu-por
+25: education/freedict/deu-rus
+26: education/freedict/deu-spa
+27: education/freedict/deu-swe
+28: education/freedict/deu-tur
+29: education/freedict/ell-bul
+30: education/freedict/ell-eng
+31: education/freedict/ell-fin
+32: education/freedict/ell-fra
+33: education/freedict/ell-ind
+34: education/freedict/ell-ita
+35: education/freedict/ell-jpn
+36: education/freedict/ell-lat
+37: education/freedict/ell-lit
+38: education/freedict/ell-nld
+39: education/freedict/ell-nor
+40: education/freedict/ell-pol
+41: education/freedict/ell-por
+42: education/freedict/ell-rus
+43: education/freedict/ell-spa
+44: education/freedict/ell-swe
+45: education/freedict/eng-afr
+46: education/freedict/eng-ara
+47: education/freedict/eng-bul
+48: education/freedict/eng-ces
+49: education/freedict/eng-cym
+50: education/freedict/eng-dan
+51: education/freedict/eng-deu
+52: education/freedict/eng-ell
+53: education/freedict/eng-fin
+54: education/freedict/eng-fra
+55: education/freedict/eng-gle
+56: education/freedict/eng-hin
+57: education/freedict/eng-hrv
+58: education/freedict/eng-hun
+59: education/freedict/eng-ind
+60: education/freedict/eng-ita
+61: education/freedict/eng-jpn
+62: education/freedict/eng-lat
+63: education/freedict/eng-lit
+64: education/freedict/eng-nld
+65: education/freedict/eng-nor
+66: education/freedict/eng-pol
+67: education/freedict/eng-por
+68: education/freedict/eng-rom
+69: education/freedict/eng-rus
+70: education/freedict/eng-spa
+71: education/freedict/eng-srp
+72: education/freedict/eng-swe
+73: education/freedict/eng-swh
+74: education/freedict/eng-tur
+75: education/freedict/epo-eng
+76: education/freedict/fin-bul
+77: education/freedict/fin-deu
+78: education/freedict/fin-ell
+79: education/freedict/fin-eng
+80: education/freedict/fin-fra
+81: education/freedict/fin-ind
+82: education/freedict/fin-ita
+83: education/freedict/fin-jpn
+84: education/freedict/fin-lat
+85: education/freedict/fin-lit
+86: education/freedict/fin-nld
+87: education/freedict/fin-nor
+88: education/freedict/fin-pol
+89: education/freedict/fin-por
+90: education/freedict/fin-swe
+91: education/freedict/fra-bre
+92: education/freedict/fra-bul
+93: education/freedict/fra-deu
+94: education/freedict/fra-ell
+95: education/freedict/fra-eng
+96: education/freedict/fra-fin
+97: education/freedict/fra-ita
+98: education/freedict/fra-jpn
+99: education/freedict/fra-lat
+100: education/freedict/fra-lit
+101: education/freedict/fra-nld
+102: education/freedict/fra-pol
+103: education/freedict/fra-por
+104: education/freedict/fra-rus
+105: education/freedict/fra-spa
+106: education/freedict/fra-swe
+107: education/freedict/fra-tur
+108: education/freedict/gla-deu
+109: education/freedict/gle-eng
+110: education/freedict/gle-pol
+111: education/freedict/hrv-eng
+112: education/freedict/hun-eng
+113: education/freedict/isl-eng
+114: education/freedict/ita-bul
+115: education/freedict/ita-deu
+116: education/freedict/ita-ell
+117: education/freedict/ita-eng
+118: education/freedict/ita-fin
+119: education/freedict/ita-ind
+120: education/freedict/ita-jpn
+121: education/freedict/ita-lit
+122: education/freedict/ita-nor
+123: education/freedict/ita-pol
+124: education/freedict/ita-por
+125: education/freedict/ita-rus
+126: education/freedict/ita-spa
+127: education/freedict/ita-swe
+128: education/freedict/ita-tur
+129: education/freedict/jpn-deu
+130: education/freedict/jpn-eng
+131: education/freedict/jpn-fra
+132: education/freedict/jpn-rus
+133: education/freedict/kha-deu
+134: education/freedict/kha-eng
+135: education/freedict/kur-deu
+136: education/freedict/kur-eng
+137: education/freedict/kur-tur
+138: education/freedict/lat-deu
+139: education/freedict/lat-eng
+140: education/freedict/lit-eng
+141: education/freedict/mkd-bul
+142: education/freedict/nld-bul
+143: education/freedict/nld-deu
+144: education/freedict/nld-ell
+145: education/freedict/nld-eng
+146: education/freedict/nld-fin
+147: education/freedict/nld-fra
+148: education/freedict/nld-ind
+149: education/freedict/nld-ita
+150: education/freedict/nld-lat
+151: education/freedict/nld-lit
+152: education/freedict/nld-pol
+153: education/freedict/nld-por
+154: education/freedict/nld-rus
+155: education/freedict/nld-spa
+156: education/freedict/nld-swe
+157: education/freedict/nno-nob
+158: education/freedict/oci-cat
+159: education/freedict/pol-bul
+160: education/freedict/pol-deu
+161: education/freedict/pol-ell
+162: education/freedict/pol-eng
+163: education/freedict/pol-fin
+164: education/freedict/pol-fra
+165: education/freedict/pol-gle
+166: education/freedict/pol-ind
+167: education/freedict/pol-ita
+168: education/freedict/pol-jpn
+169: education/freedict/pol-nld
+170: education/freedict/pol-nor
+171: education/freedict/pol-por
+172: education/freedict/pol-rus
+173: education/freedict/pol-spa
+174: education/freedict/pol-swe
+175: education/freedict/pol-tur
+176: education/freedict/por-deu
+177: education/freedict/por-eng
+178: education/freedict/por-fra
+179: education/freedict/por-spa
+180: education/freedict/san-deu
+181: education/freedict/slk-eng
+182: education/freedict/slv-eng
+183: education/freedict/spa-ast
+184: education/freedict/spa-deu
+185: education/freedict/spa-eng
+186: education/freedict/spa-por
+187: education/freedict/srp-eng
+188: education/freedict/swe-bul
+189: education/freedict/swe-deu
+190: education/freedict/swe-ell
+191: education/freedict/swe-eng
+192: education/freedict/swe-fin
+193: education/freedict/swe-fra
+194: education/freedict/swe-ita
+195: education/freedict/swe-jpn
+196: education/freedict/swe-lat
+197: education/freedict/swe-nld
+198: education/freedict/swe-nor
+199: education/freedict/swe-pol
+200: education/freedict/swe-por
+201: education/freedict/swe-rus
+202: education/freedict/swe-spa
+203: education/freedict/swe-tur
+204: education/freedict/swh-eng
+205: education/freedict/swh-pol
+206: education/freedict/tur-deu
+207: education/freedict/tur-eng
+208: education/freedict/wol-fra
+209: education/gamgi
+210: education/gtypist
+211: education/verbiste
+212: x11/kde-applications/artikulate
+213: x11/kde-applications/cantor
+214: x11/kde-applications/kalgebra
+215: x11/kde-applications/kalzium
+216: x11/kde-applications/kanagram
+217: x11/kde-applications/kbruch
+218: x11/kde-applications/kig
+219: x11/kde-applications/kiten
+220: x11/kde-applications/klettres
+221: x11/kde-applications/kmplot
+222: x11/kde-applications/ktouch
+223: x11/kde-applications/libkeduvocdocument
+224: x11/kde-applications/step
+## source: Repology fdroid category Educational Game (package names)
+225: 12345 - Learn Counting
+226: 1toX
+227: Africa Quiz
+228: Braincup - Brain Training
+229: Calculate
+230: Candy Memory
+231: Chalachithram
+232: Cifras o letras
+233: Digits
+234: DékaDico
+235: Eidetic
+236: FilmFacts
+237: GCompris
+238: Gao&Blaze
+239: Geoperion
+240: GuessThatPokemon
+241: Ham Test
+242: Learn Math
+243: Learning Memory
+244: LetterBox
+245: Libre Memory Game
+246: Memo Game (Privacy Friendly)
+247: Memory
+248: Mental Math
+249: MyKanji
+250: Primary
+251: RUTMath
+252: ReGeX
+253: Rechenzwerge
+254: Reckoning Skills (Privacy Friendly)
+255: SanskritBasicsLetters
+256: Schule
+257: TABI
+258: ToberQuizz
+259: Trivia App
+260: Tux Math
+261: Zahlenschatzjagd
+262: brainjogging
+## source: Repology altsisyphus category Games/Educational (package names)
+263: bugsx
+264: gamine
+265: gcompris-qt
+266: gravit
+267: kanagram
+268: keypunch
+269: khangman
+270: ktuberling
+271: ngrrram
+272: oh-my-git
+273: powdertoy
+274: pysycache
+275: tukai
+276: tuxtype
+277: typespeed
+## source: Wikipedia Category:Learning programs (article titles)
+278: 21st century skills
+279: 360-degree feedback
+280: 4-H
+281: 4-H Shooting Sports Programs
+282: A Mí No Me La Hacen
+283: AFS Intercultural Programs
+284: AIESEC
+285: ASCEND: A Humanitarian Alliance
+286: ASSIST Scholars
+287: Academic Credit Bank System
+288: Academic mobility
+289: Academic mobility network
+290: Academy for Urban School Leadership
+291: Act One, Inc.
+292: Action Reconciliation Service for Peace
+293: Actor-Lab
+294: Adi Lautman Interdisciplinary Program for Outstanding Students
+295: Adult Commercial Secondary School
+296: Adult Learning
+297: Adult education
+298: Adult educator
+299: Adult high school
+300: Adult learner
+301: Adventure park
+302: Afri Twin
+303: AgentCubes
+304: AgentSheets
+305: Al-Bairaq
+306: Alderman School District No. 78
+307: Alexander S. Onassis Foundation
+308: Alice (software)
+309: Alpheios Project
+310: Alternative education
+311: Alternative school
+312: Alternatives
+313: Ambassadorial Scholarships
+314: American Competitiveness Initiative
+315: American Montessori Society
+316: Anarchism and education
+317: Andragogy
+318: Anti-Recidivism Coalition
+319: Apprenticeship Ambassadors Network
+320: Arbeitskreis gemeinnütziger Jugendaustauschorganisationen
+321: Architectural Experience Program
+322: Asante Africa Foundation
+323: Asian-German Sports Exchange Program
+324: Association Montessori International of the United States
+325: Association Montessori Internationale
+326: Astronaut for a Day
+327: Athletes for Kids
+328: Athletic scholarship
+329: Australia Indonesia Youth Exchange Program
+330: Austrian Service Abroad
+331: AuthorAID
+332: Autodidacticism
+333: Bachelor's Degree Examination for Self-Education System
+334: Baltic-American Freedom Foundation
+335: Bangalore University Task Force
+336: Basic-256
+337: Belgian American Educational Foundation
+338: Benjamin A. Gilman International Scholarship
+339: Bible correspondence course
+340: Biblionef
+341: Big Brothers Big Sisters of America
+342: Big Brothers Big Sisters of Canada
+343: Big Brothers Big Sisters of New York City
+344: Big Brothers Big Sisters of Northern Nevada
+345: Blackstone Legal Fellowship
+346: BlueJ
+347: Book Aid International
+348: BookTrust
+349: Books for Africa
+350: Brethren Colleges Abroad
+351: Brooke Owens Fellowship
+352: Brooklyn Institute for Social Research
+353: Brown University International Mentoring Program
+354: Burton 4-H Center
+355: Business Professionals of America
+356: CAPES Periodicals Portal
+357: Camargo Foundation
+358: Camp Washington-Carver Complex
+359: Capper–Ketcham Act
+360: Career and technical education
+361: Career and technical student organization
+362: Carnegie Hall Cultural Exchange
+363: Catrobat
+364: Center for Advanced Materials
+365: Centre for Family Literacy
+366: Certificate of aptitude for secondary school teachers (France)
+367: Ch (computer programming)
+368: Chang School of Continuing Education
+369: Charter school
+370: Chen Yet-Sen Family Foundation
+371: Chicana/Latina Foundation
+372: China Youth Development Foundation
+373: Circle of Courage
+374: Citizen Schools
+375: City Year
+376: City-As-School High School
+377: Classical Christian education
+378: Classical education movement
+379: Clovia (sorority)
+380: CodeMonkey (software)
+381: Coding bootcamp
+382: College Possible
+383: College of Teacher Education of Nanjing Normal University
+384: Colleges That Change Lives
+385: ColorStack
+386: Community Change
+387: Community education
+388: Congress-Bundestag Youth Exchange
+389: Connected learning
+390: Constructivism (philosophy of education)
+391: Continuing Education of the Bar
+392: Continuing education
+393: Continuing education unit
+394: Continuing legal education
+395: Continuing medical education
+396: Cooperative education
+397: Cornell University School of Continuing Education and Summer Sessions
+398: Corporate university
+399: Correspondence law school
+400: Country Day School movement
+401: Criticism of schooling
+402: Cuban literacy campaign
+403: Cultural Vistas
+404: Cultural-historical activity theory
+405: Cybermentors
+406: Córdova Congressional Internship Program
+407: DAFI Fund
+408: DECA (organization)
+409: Dalton Plan
+410: Danish Government Scholarship
+411: Defense Language and National Security Education Office
+412: Degree completion program
+413: Democratic education
+414: Democratic school
+415: Department for Continuing Education, University of Oxford
+416: Deschooling
+417: Deschooling Society
+418: DialogOS
+419: Diploma mill
+420: Discourse on the Method
+421: Discover Science & Engineering
+422: Disney College Program
+423: Disney International Programs
+424: Distance Education Learning Environments Survey
+425: Distance education
+426: Distance education librarian
+427: Do Space
+428: Dream Careers
+429: Drug test
+430: Duke-UNC China Leadership Summit
+431: E-mentoring
+432: EHS Institute
+433: Each one teach one
+434: Early entrance to college
+435: East Linn Christian Academy
+436: Edison Tech Center
+437: Education Program for Gifted Youth
+438: Education in Africa
+439: Education in Second Life
+440: Educators Rising
+441: Edupunk
+442: Egyptian Pharmaceutical Students' Federation
+443: Elkhart County 4-H Fair
+444: Entrepreneurs Roundtable Accelerator
+445: Environmental adult education
+446: Environmental education
+447: Erasmus Programme
+448: Erasmus Student Network
+449: Erdkinder
+450: EthosCE
+451: Etoys (programming language)
+452: European Law Students' Association
+453: European Network for Training Economic Research
+454: European School of Oncology
+455: European University Continuing Education Network
+456: Evangelism Explosion
+457: Everett E. Bierman
+458: Experiential education
+459: Experiential learning
+460: Experiment in International Living
+461: Explore (education)
+462: Explorers Program at Newark Museum
+463: Exploring (Learning for Life)
+464: External degree
+465: Externship
+466: Extramural medical education in Edinburgh
+467: Extreme Blue
+468: FBLA
+469: Fabrica research centre
+470: Family, Career and Community Leaders of America
+471: Federation of Children's Book Groups
+472: Fellow
+473: Feltre School
+474: Female mentorship
+475: Ferrer movement
+476: Floating Schools
+477: Folk high school
+478: Forest kindergarten
+479: Forest of Reading
+480: Forest school (learning style)
+481: Forum on Education Abroad
+482: Franco-American Fulbright Commission
+483: Franklin Police and Fire High School
+484: Free school movement
+485: Free university
+486: Fromm Institute for Lifelong Learning
+487: Fulbright Program
+488: Fulbright-Nehru International Fellowship
+489: Fulton County Fair
+490: Further education
+491: Future Leaders Exchange
+492: Future Problem Solving Program International
+493: Fürsteneck Castle
+494: GAMA Platform
+495: Gedenkdienst
+496: Georgia 4-H
+497: Geragogy
+498: Gertrude L. Warren
+499: Gertrude Moskowitz
+500: Gifted education
+501: Gireogi appa
+502: Girl Talk Inc.
+503: Gladstein Fellowship
+504: Glints (platform)
+505: Global e-Schools and Communities Initiative
+506: Godly Play
+507: Graduate Talent Pool
+508: Graham School of Continuing Liberal and Professional Studies
+509: Grain de Sel Togo
+510: Grassroots innovation
+511: Greenfoot
+512: Grundtvig programme
+513: HOSA (organization)
+514: Harvard Division of Continuing Education
+515: Hawthorn Teachers College
+516: Hawthorne Valley Waldorf School
+517: Hedge school
+518: Henry Luce Scholar
+519: Herbert Fletcher University
+520: Hibur
+521: Hinckley Institute of Politics
+522: Hippo Family Club
+523: Holiday Lake 4-H Educational Center
+524: Hollandsch Inlandsche Kweekschool
+525: How to Read a Book
+526: Huayu Enrichment Scholarship
+527: Humane education
+528: Humanistic education
+529: Humanities, arts, and social sciences
+530: I'm from Rolling Stone
+531: IMC Content Studio
+532: ITT International Fellowship Program
+533: In Schools We Trust
+534: In-service program
+535: Indigenous Literacy Foundation
+536: Informal education
+537: Inquiry education
+538: Inroads (organization)
+539: Inset day
+540: InsideOUT Writers
+541: Institute for Adult Learning
+542: Institute for Responsible Citizenship
+543: Institutional pedagogy
+544: Insurance Continuing Education
+545: Intel Teach
+546: Intern Architect Program
+547: Intern Aware
+548: International Adult and Continuing Education Hall of Fame
+549: International Anarchist School
+550: International Association for the Exchange of Students for Technical Experience
+551: International Book Project
+552: International Business Education Alliance
+553: International Four-H Youth Exchange
+554: International Literacy Association
+555: International Literacy Foundation
+556: International Parliamentary Scholarship
+557: International Youth Meeting Center in Oświęcim/Auschwitz
+558: International student
+559: International student services
+560: International students in Canada
+561: International students in the United States
+562: Interns Anonymous
+563: Internshala
+564: Internship
+565: Internship placement for health professionals in Nigeria
+566: Jackson's Mill State 4-H Camp Historic District
+567: Jamaican Movement for the Advancement of Literacy
+568: Japan America Student Conference
+569: Jessie Field Shambaugh
+570: Jewish Big Sisters
+571: JobBridge
+572: Johnston Center for Integrative Studies
+573: Journal club
+574: Judicial intern
+575: Junior Year in Munich
+576: Kaplan Financial Education
+577: Katimavik
+578: Katzir Fellowships
+579: Kennedy-Lugar Youth Exchange and Study Programs
+580: Khan Academy
+581: Kibbutz communal child rearing and collective education
+582: King's Scholarship (Thailand)
+583: Knowledge divide
+584: Kodu Game Lab
+585: Kojo (learning environment)
+586: Komvux
+587: Konstanty Kalinowski Scholarship Program
+588: LabVIEW
+589: Land-based education
+590: Language exchange
+591: Large-group capacitation
+592: Laurence Stern fellowship
+593: Learner autonomy
+594: Learning Experience Platform
+595: Learning Through Art
+596: Learning by teaching
+597: Learning for Life
+598: Learning through play
+599: Learnscapes
+600: Lessons of the Masters
+601: Liberal adult education in Finland
+602: Lifelong Learning Networks
+603: Lifelong Learning Programme 2007–2013
+604: Lifelong Learning Programme 2007–2013 in Finland
+605: Lifelong learning
+606: Lifelong learning institutes
+607: Lifewide learning
+608: Light of Hope
+609: Literacy for Life Foundation
+610: Lone Guides
+611: Lone Scouts
+612: Low-residency program
+613: Luther Duncan
+614: M-learning
+615: MIT Open Learning
+616: MOBRAL
+617: Mabel McDowell Adult Education Center
+618: Mama (software)
+619: Mandela Rhodes Scholarship
+620: Maria De Unterrichter Jervolino
+621: Marketing Research Institute International
+622: Marshall Scholarship
+623: Martha's Vineyard Summer Institute
+624: Master class
+625: Mastercard Foundation
+626: Mastermind group
+627: Matthew Isakowitz Fellowship
+628: Maybach Foundation
+629: Memphis Teacher Residency
+630: Mentorship
+631: Micro-internship
+632: MicroMUSE
+633: MicroMasters
+634: Microschool
+635: Microsoft Small Basic
+636: Middlesex County 4-H Fife and Drum Corps
+637: Midstory
+638: Miles Morland Foundation Writing Scholarship
+639: Military Erasmus
+640: Minimally invasive education
+641: Molteno Institute for Language and Literacy
+642: Monbukagakushō Scholarship
+643: Montessori St Nicholas Charity
+644: Montessori education
+645: Montessori in India
+646: Montessori in Thailand
+647: Montessori in the United States
+648: Montessori sensorial materials
+649: Motinėlė Society
+650: Murabitat
+651: NACUE
+652: NAFSA: Association of International Educators
+653: NNEST
+654: Nabahya Food Institute
+655: Nacel Open Door
+656: Narrative evaluation
+657: Nasjonal Samling Ungdomsfylking
+658: National Academy of Medical Sciences
+659: National Apprenticeship Act
+660: National Association for Urban Debate Leagues
+661: National FFA Organization
+662: National Joint Apprenticeship and Training Committee
+663: National Journalism Center
+664: National Postsecondary Agricultural Student Organization
+665: National Service Programme
+666: Native American Composers Apprenticeship Project
+667: Near East and South Asia Undergraduate Exchange Program
+668: NetCorps
+669: NetLogo
+670: Networked learning
+671: New America Media
+672: New Farmers of America
+673: New York City Teaching Fellows
+674: New York University School of Professional Studies
+675: Newton-Beijing Jingshan School Exchange Program
+676: Nicaraguan Literacy Campaign
+677: Night school
+678: O'Reilly Foundation
+679: OER4Schools
+680: Obstacle course
+681: Offline mobile learning
+682: One City One Book
+683: OneBeat (music program)
+684: Online credentials for learning
+685: Online degree
+686: Online learning community
+687: Online lecture
+688: Online school
+689: Open English
+690: Open Roberta
+691: Open Society Institute-Baltimore
+692: Open World Program
+693: Operation Military Kids
+694: Opsimath
+695: Original Play
+696: Osher Lifelong Learning Institutes
+697: Out-of-school learning
+698: Overseas Adventure Travel
+699: PLATO Society of Los Angeles
+700: PanoGrama
+701: Parallel economy (United States)
+702: Parent trigger
+703: Parliamentary Academy
+704: Peer mentoring
+705: People to People Student Ambassador Program
+706: Peter Renshaw
+707: Phenomenon-based learning
+708: Pilar Barbosa Education Program
+709: Place-based education
+710: PlanetRead
+711: Portobello Toddler Hut
+712: Post-literacy
+713: Practice-based professional learning
+714: Pre-service teacher education
+715: President's Scholar
+716: Presidential Award for Excellence in Science, Mathematics, and Engineering Mentoring
+717: Presidential Management Fellows Program
+718: Prime Minister Internship Scheme
+719: Princess Grace Foundation-USA
+720: ProLiteracy
+721: Professional Graduate Diploma in Education
+722: Programmes internationaux d'échanges
+723: Progressive education
+724: Project Lead the Way
+725: Project Learning Tree Canada
+726: Project Success (organization)
+727: Public alternative school
+728: PyLadies
+729: Pädagogischer Austauschdienst
+730: Quincy Method
+731: RGNIYD Regional Centre (Chandigarh)
+732: Racket (programming language)
+733: Raptor (programming language)
+734: Reading Well Books on Prescription
+735: Reading for the Future
+736: Reggio Emilia approach
+737: Registered apprenticeship
+738: Reserve Mallet
+739: Road Scholar
+740: Rolex Mentor and Protégé Arts Initiative
+741: Room to Read
+742: Ropes course
+743: Rosenberg/Humphrey Program in Public Policy
+744: Rotary Youth Exchange
+745: Rural development in Nigeria
+746: SMART Defense Scholarship Program
+747: STEM Journals
+748: STEM.org
+749: San Diego College of Continuing Education
+750: Saxon math
+751: Scholarship
+752: Scholarships in Taiwan
+753: Scholly
+754: School Volunteer Program ACT
+755: School of Hard Knocks
+756: School refusal
+757: School voucher
+758: School-to-work transition
+759: Schools Attuned
+760: Schweizerische Studienstiftung
+761: Science, technology, engineering, and mathematics
+762: Scout method
+763: Scratch (programming language)
+764: ScratchJr
+765: Self access language learning centers
+766: Self-Taught Higher Education Examinations
+767: Sense (programming)
+768: Sentinus
+769: Service Corps of Retired Executives
+770: Service learning programs
+771: Service-learning
+772: Service-learning in engineering education
+773: Ship for Southeast Asian and Japanese Youth Program
+774: Ship for World Youth Program
+775: Side project time
+776: Singapore Armed Forces Merit Scholarship (Women)
+777: Sino-American Youth Ambassadors
+778: SkillsUSA
+779: Skillshare
+780: Slow education
+781: Snap! (programming language)
+782: Social pedagogy
+783: Society for the Scientific Study of Reading
+784: Special education
+785: Staging (cooking)
+786: Stanford US–Russia Forum
+787: Stanislav Shatsky
+788: StarLogo
+789: Steeluniversity.org
+790: Stephen Reder
+791: Storybook Dads
+792: Strong Women Strong Girls
+793: Student Conservation Association
+794: Student Sponsorship Programme South Africa
+795: Student Sustainable Farm at Rutgers
+796: Student and Exchange Visitor Program
+797: Student exchange program
+798: Student voice
+799: Studies of Waldorf education
+800: Study abroad in the United States
+801: Study abroad organization
+802: Sudbury school
+803: Summer Reading Challenge
+804: Summer Work Travel Program
+805: Supplementary school
+806: Sydney Distance Education High School
+807: Sylvan Learning
+808: Taiwan Scholarship
+809: Taking Children Seriously
+810: Teacher Development Trust
+811: Teacher Institute at La Academia
+812: Teacher Institute for Evolutionary Science
+813: Teaching & Learning Academy
+814: Technology Student Association
+815: Techstars
+816: Teleseminars
+817: Test Assessing Secondary Completion
+818: The Bible League of Canada
+819: The Catechesis of the Good Shepherd
+820: The Clubhouse Network
+821: The Discovery of the Child
+822: The Forbidden Education
+823: The Joan Ganz Cooney Center
+824: The Joy of Science
+825: The Library Project
+826: The New Games Book
+827: The New Teacher Project
+828: The Princeton University Summer Journalism Program
+829: The Project for the Study of Alternative Education in South Africa
+830: The Reading Agency
+831: The School for Field Studies
+832: The Teenage Liberation Handbook
+833: The Turing Trust
+834: The Washington Center
+835: The Yard (adventure playground)
+836: The Youth Cafe
+837: Thomas Jefferson Education
+838: Thonny
+839: Title 20 of the United States Code
+840: Toolbox (software)
+841: ToonTalk
+842: Traineeship scheme of the European Commission
+843: Transactional distance
+844: Transformative learning
+845: Trivium
+846: Turing College (edtech company)
+847: Turing scheme
+848: Turtlestitch
+849: Tutor expertise in adult education
+850: Tynker
+851: Türk Kültür Vakfı
+852: UCAS Teacher Training
+853: UNESCO Institute for Lifelong Learning
+854: UPCEA
+855: US/ICOMOS International Exchange Program
+856: US–China Education Trust
+857: Undergraduate Ambassadors Scheme
+858: Universal design for instruction
+859: Universidad a Distancia de Madrid
+860: University Mobility in Asia and the Pacific
+861: University Without Walls (University of Massachusetts Amherst)
+862: University of Cambridge Professional and Continuing Education
+863: University of Montenegro Autonomous study program for teacher training in Albanian language
+864: University of the Third Age
+865: Unschooling
+866: Urban Teacher Residency
+867: Vicar Hope Foundation
+868: Videobook
+869: Virtual Student Federal Service
+870: Virtual campus
+871: Virtual internship
+872: Virtual mobility
+873: Visual Logic
+874: Vulcanus in Japan
+875: WBS Training
+876: Waldorf doll
+877: Walk-on (sports)
+878: Washington-Ireland Program
+879: Watson Foundation
+880: White House Internship Program
+881: WikiEducator
+882: Wikiversity
+883: Wings of Evolution
+884: Work abroad
+885: Work and Travel USA
+886: Work college
+887: Work immersion
+888: Work, Achievement, Values & Education
+889: World Bank Scholarships Program
+890: World Learning
+891: World Link
+892: Worldreader
+893: Young European Ambassadors – Armenia
+894: Youth Challenge Program
+895: Youth For Understanding
+896: Youth Literacy Organisation
+897: Youth Volunteer Corps
+898: Youth and Philanthropy Initiative
+899: Youth mentoring
+900: Youth work
+901: Zed Factor Fellowship
+902: Žiburėlis
+## source: Wikipedia Category:Children's educational video games (article titles)
+903: 3-D Body Adventure
+904: 3-D Dinosaur Adventure
+905: A to Zap! Featuring the Sunbuddies
+906: A.D.A.M. Life's Greatest Mysteries
+907: A.D.A.M. The Inside Story
+908: Accelerated Reader
+909: Acme Animation Factory
+910: Adibou
+911: Adventures with Barbie: Ocean Discovery
+912: Africa Trail
+913: Agent USA
+914: Alpha Beam with Ernie
+915: Amazing Learning Games with Rayman
+916: Amazon Trail 3rd Edition
+917: Amazon Trail II
+918: American Girl (video game series)
+919: Animal Jam Classic
+920: Art Alive!
+921: Arthur video games
+922: Arthur's 1st Grade
+923: Backyard Baseball (1997 video game)
+924: Backyard Baseball 2001
+925: Backyard Baseball 2005
+926: Backyard Basketball
+927: Backyard Football
+928: Backyard Football (video game)
+929: Backyard Hockey
+930: Backyard Soccer
+931: Backyard Soccer (series)
+932: Backyard Soccer MLS Edition
+933: Backyard Sports
+934: Bannercatch
+935: Barbie (1984 video game)
+936: Barbie (1991 video game)
+937: Barbie Beach Vacation
+938: Barbie Fashion Designer
+939: Barbie Fashion Pack Games
+940: Barbie Generation Girl: Gotta Groove
+941: Barbie Horse Adventures
+942: Barbie Magic Hair Styler
+943: Barbie Nail Designer
+944: Barbie Rewind
+945: Barbie Riding Club
+946: Barbie Sparkling Ice Show
+947: Barbie Storymaker
+948: Barbie Super Sports
+949: Barbie and Her Magical House
+950: Barbie: Explorer
+951: Barbie: Game Girl
+952: Barbie: Groovy Games
+953: Barbie: Horse Ride & Rescue
+954: Barbie: Magic Genie Adventure
+955: Barbie: Pet Rescue
+956: Barbie: Race & Ride
+957: Barbie: Super Model
+958: Barbie: Vacation Adventure
+959: BarbieGirls.com
+960: Barney Bear (game series)
+961: Barney's Hide & Seek Game
+962: Basic Math (video game)
+963: Ben's Game
+964: Big Bird's Egg Catch
+965: Big Thinkers (video game series)
+966: Blaster Learning System
+967: Blue's 123 Time Activities
+968: Blue's ABC Time Activities
+969: Blue's Birthday Adventure
+970: Blue's Clues (video game series)
+971: Blue's Clues Kindergarten
+972: Blue's Treasure Hunt
+973: BooClips
+974: Bop-A-Bet
+975: Bronkie the Bronchiasaurus
+976: Bug Adventure
+977: BushBuck Charms, Viking Ships & Dodo Eggs
+978: Captain Novolin
+979: Carmen Sandiego (video game series)
+980: Carmen Sandiego Adventures in Math
+981: Carmen Sandiego Math Detective
+982: Carmen Sandiego Returns
+983: Carmen Sandiego Word Detective
+984: Carmen Sandiego in Japan
+985: Carmen Sandiego's Great Chase Through Time
+986: Carmen Sandiego's ThinkQuick Challenge
+987: Carmen Sandiego: The Secret of the Stolen Drums
+988: Castle of Dr. Brain
+989: Cave of the Word Wizard
+990: Challenge of the Ancient Empires!
+991: Chess Mates
+992: Chill Manor
+993: Club 3DO: Station Invasion
+994: Color a Dinosaur
+995: Computerized Coloring Books
+996: Cool Math Games
+997: Cosmic Family
+998: Create with Garfield
+999: Creative Wonders
+1000: Cyberchase: Carnival Chaos
+1001: Cyberchase: Castleblanca Quest
+1002: Darby the Dragon
+1003: Detective Barbie
+1004: Detective Barbie 2: The Vacation Mystery
+1005: Detective Barbie in the Mystery of the Carnival Caper
+1006: Didi & Ditto
+1007: DinoPark Tycoon
+1008: Dinosaur Safari
+1009: Disney Art Academy
+1010: Disney Learning: Mickey Mouse
+1011: Disney Learning: Winnie the Pooh
+1012: Disney's Activity Center
+1013: Disney's Animated Storybook
+1014: Ditidaht Kids
+1015: Dogz and Catz
+1016: Donald Duck's Playground
+1017: Donald's Alphabet Chase
+1018: Donkey Kong Jr. Math
+1019: Dora the Explorer video games
+1020: Dora the Explorer: Journey to the Purple Planet
+1021: Dr. Brain: Action Reaction
+1022: Dr. Seuss' Fix-Up the Mix-Up Puzzler
+1023: Dread Dragon Droom
+1024: Eagle Eye Mysteries
+1025: Early Learning House
+1026: Earthquake in Zipland
+1027: EcoQuest: The Search for Cetus
+1028: Educational games in the Sonic the Hedgehog series
+1029: Egypt Kids
+1030: Europress Bookshelf
+1031: FASTT Math
+1032: Fatty Bear's Birthday Surprise
+1033: Fireboy and Watergirl
+1034: Fizz & Martina
+1035: Forever Growing Garden
+1036: Fraction Fever
+1037: Freddi Fish
+1038: Freddi Fish 2: The Case of the Haunted Schoolhouse
+1039: Freddi Fish 3: The Case of the Stolen Conch Shell
+1040: Freddi Fish 4: The Case of the Hogfish Rustlers of Briny Gulch
+1041: Freddi Fish 5: The Case of the Creature of Coral Cove
+1042: Freddi Fish and the Case of the Missing Kelp Seeds
+1043: Freedom! (video game)
+1044: Fritz and Chesster
+1045: Fun School
+1046: GCompris
+1047: GeoSafari
+1048: Gertrude's Puzzles
+1049: Gertrude's Secrets
+1050: Get Water!
+1051: Gizmos & Gadgets!
+1052: Granny's Garden
+1053: Gregory and the Hot Air Balloon
+1054: Gus Goes to Cybertown
+1055: Hello, Mario!
+1056: Humongous Entertainment
+1057: I Am a Teacher: Super Mario Sweater
+1058: I.M. Meen
+1059: Imagination Express
+1060: Inanimate Alice
+1061: Injured Engine
+1062: Interactive storybook
+1063: James Discovers Math
+1064: Jim Henson's Bear in the Big Blue House
+1065: John Saul's Blackstone Chronicles
+1066: JumpStart
+1067: JumpStart 1st Grade
+1068: JumpStart 2nd Grade
+1069: JumpStart 3D Virtual World
+1070: JumpStart Advanced 1st Grade
+1071: JumpStart Advanced 2nd Grade
+1072: JumpStart Adventures 3rd Grade: Mystery Mountain
+1073: JumpStart Adventures 4th Grade: Haunted Island
+1074: JumpStart Adventures 4th Grade: Sapphire Falls
+1075: JumpStart Adventures 5th Grade: Jo Hammet, Kid Detective
+1076: JumpStart Adventures 6th Grade: Mission Earthquest
+1077: JumpStart Kindergarten
+1078: JumpStart Preschool
+1079: JumpStart SpyMasters: Unmask the Prankster
+1080: JumpStart Toddlers
+1081: JumpStart Typing
+1082: Junior Field Trips
+1083: Kahootz
+1084: Kasparov Chessmate
+1085: Keisan Game
+1086: Kewala's Typing Adventure
+1087: Kids on Site
+1088: KinderVentures
+1089: Kinect Sesame Street TV
+1090: L – A Mathemagical Adventure
+1091: Learning Adventures!
+1092: Learning with FuzzyWOMP
+1093: Learning with Leeper
+1094: Lemonade Stand
+1095: Let's Explore the Airport
+1096: Let's Talk About Me
+1097: Living Books
+1098: Logical Journey of the Zoombinis
+1099: Lost Secret of the Rainforest
+1100: Madeline (video game series)
+1101: Magic Fairy Tales: Barbie as Rapunzel
+1102: Magic Tales
+1103: Mango Plumo
+1104: Mario Is Missing!
+1105: Mario Teaches Typing
+1106: Mario's Early Years!
+1107: Mario's Game Gallery
+1108: Mario's Time Machine
+1109: Math Blaster Episode I: In Search of Spot
+1110: Math Blaster Jr.
+1111: Math Blaster Mystery
+1112: Math Blaster for 1st Grade
+1113: Math Blaster!
+1114: Math Mysteries
+1115: Math Rabbit
+1116: Math Rescue
+1117: Math for the Real World
+1118: Mattel Interactive
+1119: Mavis Beacon Teaches Typing
+1120: MayaQuest: The Mystery Trail
+1121: McGee (video game series)
+1122: Meister Cody
+1123: Menlo the Frog
+1124: Metamorphabet
+1125: Mia's Big Adventure Collection
+1126: Mia's Language Adventure: The Kidnap Caper
+1127: Mia's Math Adventure: Just in Time!
+1128: Mia's Reading Adventure: The Bugaboo Bugs
+1129: Mia's Reading Adventure: The Search for Grandma's Remedy
+1130: Mia's Science Adventure: Romaine's New Hat
+1131: Mickey's 123: The Big Surprise Party
+1132: Mickey's Adventures in Numberland
+1133: Mickey's Safari in Letterland
+1134: Mickey's Space Adventure
+1135: Microsoft Dangerous Creatures
+1136: Microsoft Dinosaurs
+1137: Midnight Rescue!
+1138: Mighty Math
+1139: Miracle Piano Teaching System
+1140: Mission Control (video game)
+1141: Mission: T.H.I.N.K.
+1142: Mixed-Up Fairy Tales
+1143: Mixed-Up Mother Goose
+1144: MoonBase Commander
+1145: Moop and Dreadly in the Treasure on Bing Bong Island
+1146: Mother Goose's Farm
+1147: Motoko-chan no Wonder Kitchen
+1148: Mr. Potato Head Saves Veggie Valley
+1149: Munchers
+1150: Muppet Kids
+1151: Museum Madness
+1152: My Disney Kitchen
+1153: My First Alphabet
+1154: Mystery at the Museums
+1155: Nancy Drew: Secret of the Scarlet Hand
+1156: Night Zookeeper
+1157: Nimble Numbers Ned!
+1158: Noddy and the Birthday Party
+1159: Noddy's Magic Adventure
+1160: Number Munchers
+1161: Odell Lake (video game)
+1162: Ollo in the Sunny Valley Fair
+1163: Operation Neptune (video game)
+1164: Oregon Trail II
+1165: Orly's Draw-A-Story
+1166: OutNumbered!
+1167: Ozzie (series)
+1168: Packy and Marlon
+1169: Pajama Sam
+1170: Pajama Sam 2: Thunder and Lightning Aren't so Frightening
+1171: Pajama Sam 3: You Are What You Eat from Your Head to Your Feet
+1172: Pajama Sam: Life Is Rough When You Lose Your Stuff!
+1173: Pajama Sam: No Need to Hide When It's Dark Outside
+1174: Party Quiz Mega Q
+1175: Paw Patrol: Grand Prix
+1176: Paw Patrol: On a Roll
+1177: Pepper's Adventures in Time
+1178: Play with the Teletubbies
+1179: Playnormous
+1180: Playtoons
+1181: Podd
+1182: PokéROM
+1183: Pokémon Project Studio
+1184: Popeye no Eigo Asobi
+1185: Prince of Persia 3D
+1186: Promille (video game)
+1187: Putt-Putt (series)
+1188: Putt-Putt Enters the Race
+1189: Putt-Putt Goes to the Moon
+1190: Putt-Putt Joins the Circus
+1191: Putt-Putt Joins the Parade
+1192: Putt-Putt Saves the Zoo
+1193: Putt-Putt Travels Through Time
+1194: Putt-Putt and Pep's Balloon-o-Rama
+1195: Putt-Putt: Pep's Birthday Surprise
+1196: Pyramid: Challenge of the Pharaoh's Dream
+1197: Quarky & Quaysoo's Turbo Science
+1198: Quest Atlantis
+1199: Quest for Camelot Dragon Games
+1200: Quest for the Code
+1201: Read, Write & Type
+1202: Reader Rabbit
+1203: Reader Rabbit (video game)
+1204: Reader Rabbit 2
+1205: Reader Rabbit 3
+1206: Reader Rabbit Kindergarten
+1207: Reader Rabbit Playtime for Baby
+1208: Reader Rabbit Preschool: Sparkle Star Rescue
+1209: Reader Rabbit Toddler
+1210: Reader Rabbit's Interactive Reading Journey
+1211: Reader Rabbit's Interactive Reading Journey 2
+1212: Reader Rabbit's Reading Development Library
+1213: Reader Rabbit's Ready for Letters
+1214: Reader Rabbit: 1st Grade
+1215: Reader Rabbit: Jumpsmarter
+1216: Reading Blaster 2000
+1217: Ready to Read with Pooh
+1218: Rex Ronan: Experimental Surgeon
+1219: Richard Scarry's Busytown
+1220: Ring (video game)
+1221: Robot Odyssey
+1222: Rocky's Boots
+1223: Rugrats Adventure Game
+1224: Scetlander
+1225: Science Seekers
+1226: Scooby-Doo! Mystery Adventures
+1227: Scooby-Doo!: Phantom of the Knight
+1228: Secret Agent Barbie
+1229: Sesame Street video games
+1230: Sesame Street: Cookie's Counting Carnival
+1231: Sesame Street: Elmo's A-to-Zoo Adventure
+1232: Sesame Street: Elmo's Musical Monsterpiece
+1233: Sesame Street: Elmo's Preschool
+1234: Sesame Street: Get Set to Learn!
+1235: Sesame Street: Once Upon a Monster
+1236: Sesame Street: Ready, Set, Grover!
+1237: Sid the Spellbinder!
+1238: SimPark
+1239: Skipper & Skeeto
+1240: Slater & Charlie Go Camping
+1241: Soul Fighter
+1242: SpaceKids
+1243: Spellbound!
+1244: Spellevator
+1245: Spelling Jungle
+1246: Spelunx
+1247: Spy Fox
+1248: Spy Fox 2: "Some Assembly Required"
+1249: Spy Fox in "Dry Cereal"
+1250: Spy Fox: "Operation Ozone"
+1251: Star Wars Episode I: The Gungan Frontier
+1252: Star Wars Math: Jabba's Game Galaxy
+1253: Star Wars: Droid Works
+1254: Star Wars: Pit Droids
+1255: Starflyers
+1256: Stickybear
+1257: Storybook Weaver
+1258: Strategy Challenges Collection
+1259: Survival (1984 video game)
+1260: Swamp Gas Visits the United States of America
+1261: The Adventures of Elmo in Grouchland (video game)
+1262: The Adventures of Peter Rabbit & Benjamin Bunny
+1263: The Amazon Trail
+1264: The American Girls Premiere
+1265: The Backyard (video game)
+1266: The ClueFinders
+1267: The ClueFinders 3rd Grade Adventures: The Mystery of Mathra
+1268: The ClueFinders 4th Grade Adventures: Puzzle of the Pyramid
+1269: The ClueFinders 5th Grade Adventures: The Secret of the Living Volcano
+1270: The ClueFinders 6th Grade Adventures: The Empire of the Plant People
+1271: The ClueFinders Math Adventures
+1272: The ClueFinders Search and Solve Adventures
+1273: The ClueFinders: The Incredible Toy Store Adventure!
+1274: The Crystal Rainforest
+1275: The Island of Dr. Brain
+1276: The Kidstory Series
+1277: The Learning Company
+1278: The Lost Mind of Dr. Brain
+1279: The Magic School Bus (video game series)
+1280: The Oregon Trail (1971 video game)
+1281: The Oregon Trail (1985 video game)
+1282: The Oregon Trail 3rd Edition
+1283: The Oregon Trail 4th Edition
+1284: The Oregon Trail 5th Edition
+1285: The Playroom (1989 video game)
+1286: The San Diego Zoo Presents: The Animals!
+1287: The Search Series
+1288: The Secret Island of Dr. Quandary
+1289: The Spy's Adventures in Europe
+1290: The Spy's Adventures in North America
+1291: The Treehouse (video game)
+1292: The Yukon Trail
+1293: Thinkin' Things
+1294: Time Riders in American History
+1295: Treasure Cove!
+1296: Treasure Galaxy!
+1297: Treasure MathStorm!
+1298: Treasure Mountain!
+1299: Tuneland
+1300: Undersea Adventure
+1301: Vlad Tepes Dracula
+1302: WWF Panda Junior
+1303: Wally Bear and the NO! Gang
+1304: Where in America is Carmen Sandiego?: The Great Amtrak Train Adventure
+1305: Where in America's Past Is Carmen Sandiego?
+1306: Where in Europe Is Carmen Sandiego?
+1307: Where in North Dakota Is Carmen Sandiego?
+1308: Where in Space Is Carmen Sandiego?
+1309: Where in Time Is Carmen Sandiego? (video game)
+1310: Where in the U.S.A. Is Carmen Sandiego? (1986 video game)
+1311: Where in the U.S.A. Is Carmen Sandiego? (1996 video game)
+1312: Where in the U.S.A. Is Carmen Sandiego? Deluxe
+1313: Where in the World Is Carmen Sandiego? (1985 video game)
+1314: Where in the World Is Carmen Sandiego? (1996 video game)
+1315: Where in the World Is Carmen Sandiego? (2011 video game)
+1316: Where in the World Is Carmen Sandiego? Deluxe
+1317: Where in the World Is Carmen Sandiego? Junior Detective Edition
+1318: Where in the World Is Carmen Sandiego? Treasures of Knowledge
+1319: Where in the World is Carmen Sandiego? (Prodigy video game)
+1320: Where in the World is Carmen Sandiego? 3 - New Carmen Adventure
+1321: Where on Google Earth is Carmen Sandiego?
+1322: Where's Waldo at the Circus
+1323: Where's Waldo?: Exploring Geography
+1324: Wiggins in Storyland
+1325: Wishbone and the Amazing Odyssey
+1326: Word Munchers
+1327: Word Rescue
+1328: Writer Rabbit
+1329: Zaark and the Night Team
+1330: Zoombinis
+1331: Zoyon Patrol
+1332: Zurk's Learning Safari
+1333: Zurk's Rainforest Lab

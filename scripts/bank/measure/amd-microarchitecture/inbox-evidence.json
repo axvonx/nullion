@@ -1,0 +1,143 @@
+{
+ "Barceló": [
+  {
+   "source": "batch-00.txt line 596",
+   "text": "Barcelo-R (7030 series, Zen 3/GCN5 based)",
+   "under": "Wikipedia page: List of AMD Ryzen processors (list entries)",
+   "via": "score-candidates.py (low confidence after escalation)",
+   "when": "2026-12-25"
+  },
+  {
+   "source": "batch-01.txt line 265",
+   "text": "Barceló",
+   "under": "src/libcpuid/libcpuid/recog_amd.c (registry lines)",
+   "via": "score-candidates.py (low confidence after escalation)",
+   "when": "2026-12-25"
+  }
+ ],
+ "Bulldozer 2": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-25"
+  }
+ ],
+ "Dragon Crest": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-25"
+  }
+ ],
+ "Gorgon Halo": [
+  {
+   "source": "batch-00.txt line 614",
+   "text": "Gorgon Halo (Zen 5/RDNA3.5/XDNA2 based)",
+   "under": "Wikipedia page: List of AMD Ryzen processors (list entries)",
+   "via": "score-candidates.py (low confidence after escalation)",
+   "when": "2026-12-25"
+  }
+ ],
+ "Gorgon Point": [
+  {
+   "source": "batch-00.txt line 613",
+   "text": "Gorgon Point (Zen 5/RDNA3.5/XDNA2 based)",
+   "under": "Wikipedia page: List of AMD Ryzen processors (list entries)",
+   "via": "score-candidates.py (low confidence after escalation)",
+   "when": "2026-12-25"
+  }
+ ],
+ "Hawk Point": [
+  {
+   "source": "batch-00.txt line 600",
+   "text": "Hawk Point (8040 series, Zen 4/RDNA3/XDNA based)",
+   "under": "Wikipedia page: List of AMD Ryzen processors (list entries)",
+   "via": "score-candidates.py (low confidence after escalation)",
+   "when": "2026-12-25"
+  },
+  {
+   "source": "batch-01.txt line 295",
+   "text": "Hawk Point",
+   "under": "src/libcpuid/libcpuid/recog_amd.c (registry lines)",
+   "via": "score-candidates.py (low confidence after escalation)",
+   "when": "2026-12-25"
+  }
+ ],
+ "Hondo": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-25"
+  }
+ ],
+ "K11": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-25"
+  }
+ ],
+ "Krishna": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-25"
+  }
+ ],
+ "Medusa Point": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-25"
+  }
+ ],
+ "Mustang": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-25"
+  }
+ ],
+ "Orochi": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-25"
+  }
+ ],
+ "Seattle": [
+  {
+   "source": "unknown",
+   "via": "score-candidates.py (low confidence after escalation)",
+   "when": "2026-12-25"
+  }
+ ],
+ "Sonoma Valley": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-25"
+  }
+ ],
+ "Wichita": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-25"
+  }
+ ],
+ "Zen 6c": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-25"
+  }
+ ],
+ "Zen 7": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-25"
+  }
+ ]
+}

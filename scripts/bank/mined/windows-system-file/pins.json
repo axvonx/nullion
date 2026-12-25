@@ -1,0 +1,73 @@
+{
+ "bitflip": {
+  "name": "pentnt.exe",
+  "why": "cautionary: Windows NT shipped pentnt.exe to detect the Pentium FDIV bug and could turn on floating-point emulation to work around it."
+ },
+ "womm": [
+  {
+   "name": "comic.ttf",
+   "kind": "joke",
+   "why": "A show-off would offer Comic Sans as a 'core system file' to get a laugh, trading on the typeface's long-running reputation as the internet's most mocked font.",
+   "sceptic": "Strongest case against: it's an obscure font file nobody would type sincerely as a core system file, so it fails as a sincere answer, but that's what makes it a joke pick; its reputation is Comic Sans as the internet's most mocked font, which ships with Windows (comic.ttf in Fonts), and the 'Comic Sans' joke is a well-known in-joke that players would bring up deliberately for a laugh, so it holds."
+  }
+ ],
+ "womm_none": "",
+ "contenders": {
+  "bitflip": [
+   {
+    "name": "SULFNBK.EXE",
+    "why": "other: In 2001 a hoax chain email told users that SULFNBK.EXE was a virus and to delete it, and many people deleted the genuine Windows file."
+   },
+   {
+    "name": "jdbgmgr.exe",
+    "why": "other: In 2002 a hoax email claimed that jdbgmgr.exe, with its teddy-bear icon, was a virus and urged users to delete it."
+   }
+  ],
+  "womm": [
+   {
+    "name": "marlett.ttf",
+    "kind": "insider",
+    "why": "A Windows insider would type it to show they know the minimise, maximise and close button glyphs come from a hidden font, a well-worn bit of Windows trivia."
+   }
+  ]
+ },
+ "bitflip_judge": {
+  "current": {
+   "member": true,
+   "member_why": "A command-line utility that Windows NT 3.51 and 4.0 installed in System32. It is a built-in OS tool, not a Program Files app.",
+   "verdict": "pass",
+   "kind": "cautionary",
+   "famous_for": "pentnt.exe shipped with Windows NT to detect the Pentium FDIV division bug and could switch on software floating-point emulation; Intel took a $475 million charge to replace the flawed chips.",
+   "why": "Strongest case against it: it is a tiny NT-only tool, so it could look merely obscure. But its story, the FDIV bug, is one of computing's most retold hardware failures. Almost no player would type it, and a knowledgeable player recognises the bug at once on the reveal."
+  },
+  "contenders": [
+   {
+    "name": "pentnt.exe",
+    "member": true,
+    "member_why": "A System32 utility built into Windows NT 3.51/4.0.",
+    "kind": "cautionary",
+    "famous_for": "Windows NT shipped pentnt.exe to detect the Pentium FDIV bug and could turn on floating-point emulation to work around it.",
+    "why": "It is an NT-era tool few ever ran, and nobody reaches for it when naming Windows files."
+   },
+   {
+    "name": "SULFNBK.EXE",
+    "member": true,
+    "member_why": "The long-filename backup/restore utility that shipped with Windows 98 and ME.",
+    "kind": "other",
+    "famous_for": "In 2001 a hoax chain email told users that SULFNBK.EXE was a virus and to delete it, and many people deleted the genuine Windows file.",
+    "why": "An obscure utility name that players do not type, though the hoax is well remembered once it is revealed."
+   },
+   {
+    "name": "jdbgmgr.exe",
+    "member": true,
+    "member_why": "The Microsoft Java debugger registrar that shipped with Windows in System32.",
+    "kind": "other",
+    "famous_for": "In 2002 a hoax email claimed that jdbgmgr.exe, with its teddy-bear icon, was a virus and urged users to delete it.",
+    "why": "A cryptic name players never type. Its hoax story is a twin of the SULFNBK one but less famous."
+   }
+  ],
+  "recommended": "pentnt.exe",
+  "tricky": false
+ },
+ "womm_dropped": []
+}

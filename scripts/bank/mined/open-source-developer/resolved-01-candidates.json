@@ -1,0 +1,270 @@
+{
+ "open-source-developer": [
+  {
+   "name": "Andrej Karpathy",
+   "aliases": [
+    "Karpathy"
+   ],
+   "judge": "npe",
+   "why": "Wrote nanoGPT, micrograd, llm.c",
+   "n": [
+    1
+   ]
+  },
+  {
+   "name": "Michael Lesk",
+   "aliases": [
+    "Lesk"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Lex author; originally proprietary Unix",
+   "n": [
+    2
+   ]
+  },
+  {
+   "name": "Douglas McIlroy",
+   "aliases": [
+    "Doug McIlroy",
+    "McIlroy"
+   ],
+   "judge": "race",
+   "confidence": "low",
+   "why": "Unix tools predate open licensing",
+   "n": [
+    3
+   ]
+  },
+  {
+   "name": "Graham Nelson",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Created Inform, now open source",
+   "n": [
+    4
+   ]
+  },
+  {
+   "name": "Peter O'Hearn",
+   "aliases": [
+    "O'Hearn"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Infer co-creator; mainly theorist",
+   "n": [
+    5
+   ]
+  },
+  {
+   "name": "John Romero",
+   "aliases": [
+    "Romero"
+   ],
+   "judge": "leak",
+   "confidence": "low",
+   "why": "Doom open-sourced only later",
+   "n": [
+    6
+   ]
+  },
+  {
+   "name": "Brian Dean",
+   "aliases": [
+    "Brian S. Dean"
+   ],
+   "judge": "heisenbug",
+   "why": "Created AVRDUDE",
+   "n": [
+    7
+   ]
+  },
+  {
+   "name": "Devin Teske",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Wrote FreeBSD bsdconfig and dwatch",
+   "n": [
+    8
+   ]
+  },
+  {
+   "name": "Dimitry Andric",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Maintains LLVM in FreeBSD",
+   "n": [
+    9
+   ]
+  },
+  {
+   "name": "Dmitry Marakasov",
+   "aliases": [
+    "AMDmi3"
+   ],
+   "judge": "heisenbug",
+   "why": "Created Repology",
+   "n": [
+    10
+   ]
+  },
+  {
+   "name": "Emmanuel Vadot",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "FreeBSD ARM and DRM maintainer",
+   "n": [
+    11
+   ]
+  },
+  {
+   "name": "Gregory Neil Shapiro",
+   "aliases": [
+    "Gregory Shapiro"
+   ],
+   "judge": "heisenbug",
+   "why": "Sendmail maintainer",
+   "n": [
+    12
+   ]
+  },
+  {
+   "name": "Jake Burkholder",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Led FreeBSD sparc64 port",
+   "n": [
+    13
+   ]
+  },
+  {
+   "name": "Joerg Wunsch",
+   "aliases": [
+    "Jörg Wunsch"
+   ],
+   "judge": "heisenbug",
+   "why": "AVRDUDE and avr-libc maintainer",
+   "n": [
+    14
+   ]
+  },
+  {
+   "name": "Julian Elischer",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Co-authored FreeBSD Netgraph",
+   "n": [
+    15
+   ]
+  },
+  {
+   "name": "Mark Murray",
+   "aliases": [
+    "Mark Robert Vaughan Murray",
+    "Mark R. V. Murray"
+   ],
+   "judge": "heisenbug",
+   "why": "Maintained FreeBSD random device",
+   "n": [
+    16
+   ]
+  },
+  {
+   "name": "Martin Matuska",
+   "aliases": [
+    "Martin Matuška"
+   ],
+   "judge": "heisenbug",
+   "why": "Created mfsBSD; libarchive maintainer",
+   "n": [
+    17
+   ]
+  },
+  {
+   "name": "Max Laier",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Ported pf to FreeBSD",
+   "n": [
+    18
+   ]
+  },
+  {
+   "name": "Pierre Pronchery",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Created DeforaOS",
+   "n": [
+    19
+   ]
+  },
+  {
+   "name": "Scott Long",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "FreeBSD storage drivers, release engineering",
+   "n": [
+    20
+   ]
+  },
+  {
+   "name": "Stefan Esser",
+   "aliases": [
+    "Stefan Eßer"
+   ],
+   "judge": "heisenbug",
+   "why": "Wrote FreeBSD PCI support",
+   "n": [
+    21
+   ]
+  },
+  {
+   "name": "Brian Somers",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Maintained FreeBSD user PPP",
+   "n": [
+    22
+   ]
+  },
+  {
+   "name": "Bryan Drewery",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Poudriere maintainer",
+   "n": [
+    23
+   ]
+  },
+  {
+   "name": "Daniel Eischen",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Maintained FreeBSD threading libraries",
+   "n": [
+    24
+   ]
+  },
+  {
+   "name": "Eric Turgeon",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Founded GhostBSD",
+   "n": [
+    25
+   ]
+  },
+  {
+   "name": "James Gritton",
+   "aliases": [
+    "Jamie Gritton"
+   ],
+   "judge": "heisenbug",
+   "why": "FreeBSD jails maintainer",
+   "n": [
+    26
+   ]
+  }
+ ]
+}
