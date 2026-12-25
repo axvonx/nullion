@@ -39,6 +39,8 @@ To compare phone cameras, give `try.mjs` a file instead of `-`: `[{cam: {...}}, 
 
 7. **From internet, bytecode and jit.** A prop silently stays away on days a critter's outline touches it: `slot tools/props/count.mjs L` counts each over 200 days; every prop should turn up on 25 or more. `slot tools/props/ground.mjs L out.png` draws the floor's own coordinates over the scene: do that first, it saves the most time. A critter that `takes` two places can leave too few, and then `days.mjs` fails while the old picture stays: look at its date. Some scenes pass only critter colours: wrap `P3.furnish` as `bytecode.js` does. Pose props once at build, or the sheet measures them wrong.
 
+8. **From kernel-arch, bus-fabric and vmm.** A prop's hue comes from its ramp, not from the colour you give it. Draw `days.png` again after the full check: clashes re-deal the days. A clash that covers under 25 % isn't caught, so look at neighbours. See whether the scene's group is offset from its camera (vmm's is, and critters land wrong: `vmm.play.js` shows the way round). Run `phone/try.mjs` early: `check.mjs` never paints, so it misses errors of the grade ("no materials for its grade": tell the coordinator, a shared fix is on its way). Two round holes side by side read as eyes.
+
 ## What to skip
 
 - `readers.py`: only after the owner has approved the layer.
