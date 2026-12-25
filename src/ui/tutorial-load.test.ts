@@ -41,5 +41,9 @@ describe('How to play when its answers fail to load', () => {
     await hud.startTutorial(true);
     expect(fail.calls).toBe(2);
     expect(mount.querySelector<HTMLElement>('[data-el="tutIntro"]')!.hidden).toBe(false);
+
+    // leave it: its line is still being typed, and the timer would go off after this page is gone (it once failed a deploy)
+    mount.querySelector<HTMLElement>('.tut-skip')!.click();
+    expect(mount.classList.contains('in-tutorial')).toBe(false);
   });
 });

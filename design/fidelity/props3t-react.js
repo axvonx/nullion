@@ -13,7 +13,7 @@
 // skips the way there. Everything here is worked out again for each picture, so nothing is left behind in the scene.
 {
 const R3 = (window.P3R = { want: {}, rooms: new WeakMap() }), TAU = Math.PI * 2;
-const HIGH = 4, EVERY = 1.2, DROP = 0.32, FREE = 0.22, TURN = 0.6, SPREAD = 0.7, REST = 1.75; // copies on a prop at most; seconds (REST: how long it stays once let go; owner, 2026-12-25: before the reveal nobody looks closely, they do once it closes: "persist for just 2-3 seconds longer in the latter half")
+const HIGH = 4, EVERY = 1.2, DROP = 0.32, FREE = 0.22, TURN = 0.6, SPREAD = 0.7, REST = 1.75, STEP = 6; // copies on a prop at most; seconds (STEP: ms a picture may spend working out what is to come; REST: how long it stays once let go; owner, 2026-12-25: before the reveal nobody looks closely, they do once it closes: "persist for just 2-3 seconds longer in the latter half")
 const c01 = (x) => Math.max(0, Math.min(1, x)), rnd = (n) => { const s = Math.sin(n * 127.1 + 11.7) * 43758.5453; return s - Math.floor(s); };
 const back = (x) => { const k = c01(x) - 1; return 1 + 2.2 * k * k * k + 1.2 * k * k; }; // comes to rest from a little past
 /** What is really to be seen of it now: hidden parts and parts shrunk to nothing are not. */
@@ -42,26 +42,28 @@ function copyOf(THREE, pivot) {
     const n = new THREE.Mesh(geo, q.mat); n.userData.own = true; add(n, q.m); }
   return g;
 }
-/** The props that can carry copies of themselves, how thick one is, and how many fit under what is above. */
-function stacks(ctx, S) {
-  const { K } = ctx.kit, THREE = K.THREE, list = [], ray = new THREE.Raycaster(), up = new THREE.Vector3(), solid = [], mine = new Set(), all = [];
-  for (const [id, it] of Object.entries(ctx.items)) for (const n of it.inst) { n.pivot.traverse((m) => mine.add(m)); if (n.pivot.visible) all.push({ id, it, pivot: n.pivot, box: sizeOf(THREE, n.pivot) }); }
+/** Fills `list` with the props that can carry copies of themselves, how thick one is, and how many fit under what is above. In small steps: all at once it stopped the game for 70 ms as Enter was pressed. */
+function* stacks(ctx, list) {
+  const { K } = ctx.kit, THREE = K.THREE, ray = new THREE.Raycaster(), up = new THREE.Vector3(), solid = [], mine = new Set(), all = [];
+  for (const [id, it] of Object.entries(ctx.items)) for (const n of it.inst) { n.pivot.traverse((m) => mine.add(m)); if (n.pivot.visible) all.push({ id, it, pivot: n.pivot }); }
   ctx.scene.traverseVisible((m) => { if (m.isMesh && !mine.has(m) && !m.userData.noShadow && m.castShadow) solid.push(m); });
+  for (const a of all) { a.box = sizeOf(THREE, a.pivot); yield; }
   const live = window.P3C?.L[ctx.layer]?.live;
-  for (const a of all) { if (live?.[a.id]?.[0]?.walk) { list.push({ ...a, h: 0, most: HIGH, copies: [], k: list.length, trail: true }); continue; }
+  for (const a of all) { yield; if (live?.[a.id]?.[0]?.walk) { list.push({ ...a, h: 0, most: HIGH, copies: [], k: list.length, trail: true }); continue; }
     if (a.box.isEmpty()) continue; const hang = a.it.d.mount === 'hang', { min, max } = a.box, h = (max.y - min.y) * (a.it.d.mount === 'roam' ? 1.06 : 1), dir = hang ? -1 : 1; let free = Infinity;
     for (const [u, v] of [[0.5, 0.5], [0.2, 0.2], [0.8, 0.2], [0.2, 0.8], [0.8, 0.8]]) { ray.set(new THREE.Vector3(min.x + (max.x - min.x) * u, hang ? min.y - 0.01 : max.y + 0.01, min.z + (max.z - min.z) * v), up.set(0, dir, 0)); const q = ray.intersectObjects(solid, false)[0]; if (q) free = Math.min(free, q.distance); }
     for (const b of all) if (b !== a && b.box.max.x > min.x && b.box.min.x < max.x && b.box.max.z > min.z && b.box.min.z < max.z) { const gap = hang ? min.y - b.box.max.y : b.box.min.y - max.y; if (gap > -0.01) free = Math.min(free, gap); }
     const most = Math.min(HIGH, Math.floor(free / h)); if (most > 0) list.push({ ...a, h: h * dir, most, copies: [], k: list.length }); }
-  return list;
 }
-function leak(ctx, S, on, t) {
+function leak(ctx, S, on, done, t) {
   const THREE = ctx.kit.K.THREE;
-  if (on && !S.leak) S.leak = { at: t, off: null, list: stacks(ctx, S) };
-  const L = S.leak; if (!L) return; if (!on && L.off === null) L.off = t + REST; if (on && L.off !== null) { clear(L); S.leak = null; return leak(ctx, S, on, t); }
-  let left = 0;
+  if (on && !S.leak) { const list = []; S.leak = { at: t, off: null, list, more: stacks(ctx, list) }; }
+  const L = S.leak; if (!L) return; if (!on && L.off === null) L.off = t + REST; if (on && L.off !== null) { clear(L); S.leak = null; return leak(ctx, S, on, done, t); }
+  if (L.more) { if (L.off !== null) L.more = null; else for (const t0 = performance.now(); L.more && performance.now() - t0 < STEP;) if (L.more.next().done) L.more = null; }
+  if (!L.list.length && L.more) L.at = t; // it begins with the first that is worked out, and none comes in half grown
+  let left = L.more ? 1 : 0;
   for (const s of L.list) for (let n = 0; n < s.most; n++) {
-    const born = L.at + 0.12 * s.k + n * (n < 2 ? 0.42 : EVERY) + (n > 1 ? -EVERY : 0); let c = s.copies[n];
+    const born = (s.from ??= Math.max(t, L.at + 0.12 * s.k)) + n * (n < 2 ? 0.42 : EVERY) + (n > 1 ? -EVERY : 0); let c = s.copies[n];
     if (L.off !== null && born > L.off) continue; if (t < born) { left++; continue; }
     if (!c) { c = s.copies[n] = copyOf(THREE, s.pivot); ctx.scene.add(c); c.userData.at = s.trail ? s.pivot.position.clone() : null; c.userData.yaw = s.pivot.rotation.y; }
     const q = c01((t - born) / DROP), gone = L.off === null ? 0 : c01((t - L.off - 0.09 * (s.most - 1 - n) - 0.05 * s.k) / FREE); if (gone < 1) left++;
@@ -100,11 +102,13 @@ const grounded = (ctx) => { const { THREE } = ctx.kit.K, mine = new Set(), solid
   ctx.scene.traverseVisible((m) => { if (m.isMesh && !mine.has(m) && !m.userData.noShadow) solid.push(m); });
   return (w) => { const from = w.c.clone().applyMatrix4(w.p.matrixWorld); from.y = w.p.position.y + w.b.min.y * w.p.scale.y + 0.25; ray.set(from, down); ray.far = 0.7; return ray.intersectObjects(solid, false).length > 0; }; };
 const smooth = (x) => { const k = c01(x); return k * k * (3 - 2 * k); };
+/** Its size in its own frame. */
+const ownSize = (THREE, p) => sizeOf(THREE, p, new THREE.Matrix4().copy(p.matrixWorld).invert());
 /** Those that take part, with their size in their own frame; `v` is where each is in the picture (-1..1). Hung props and walkers only where asked for. */
-function cast(ctx, { hung = false, walkers = false } = {}) {
+function cast(ctx, { hung = false, walkers = false, sizes = null } = {}) {
   const { THREE } = ctx.kit.K, live = window.P3C?.L[ctx.layer]?.live, list = [];
   for (const [id, it] of Object.entries(ctx.items)) for (const n of it.inst) { const p = n.pivot; if (!p.visible || (it.d.mount === 'hang' && !hung) || (live?.[id]?.[0]?.walk && !walkers)) continue;
-    const b = sizeOf(THREE, p, new THREE.Matrix4().copy(p.matrixWorld).invert()); if (b.isEmpty()) continue; const c = b.getCenter(new THREE.Vector3());
+    const b = sizes?.get(p)?.size ?? ownSize(THREE, p); if (b.isEmpty()) continue; const c = b.getCenter(new THREE.Vector3());
     list.push({ id, p, b, c, w: Math.max(b.max.x - b.min.x, b.max.z - b.min.z) * p.scale.x, h: (b.max.y - b.min.y) * p.scale.y, hang: it.d.mount === 'hang', v: c.clone().applyMatrix4(p.matrixWorld).project(ctx.camera), far: c.clone().applyMatrix4(p.matrixWorld).distanceTo(ctx.camera.position) }); }
   list.sort((a, z) => a.v.x - z.v.x).forEach((w, k) => { w.k = k; }); return list;
 }
@@ -147,9 +151,15 @@ function drop(ctx, S, on, done, t) {
     if (A.off === null && u > 0.08 && u < 0.24) w.p.position.y += 0.05; if (k > 0) { w.p.scale.multiplyScalar(Math.max(0.001, 1 - k)); w.p.rotation.y += 1.2 * k; } if (k >= 1) w.p.visible = false; w.p.updateMatrixWorld(true); if (k >= 1) w.p.scale.setScalar(0.001); });
   if (!busy) over(S, 'drop');
 }
+/** Race condition doubles every prop, and in the room a fall leads to all of them in its first picture. The game asks for them while the cursor has not set off yet, a few ms at a time: true once there is nothing left to make. */
+R3.ahead = () => {
+  const S = R3.last; if (!S || S.race || OWN[S.ctx.layer]?.race) return true; const { ctx } = S, { THREE } = ctx.kit.K, had = (S.twins ??= new Map());
+  for (const [id, it] of Object.entries(ctx.items)) for (const { pivot } of it.inst) { if (!pivot.visible || had.has(pivot) || window.P3C?.L[ctx.layer]?.live?.[id]?.[0]?.walk) continue; const t0 = performance.now(); had.set(pivot, { size: ownSize(THREE, pivot), twin: copyOf(THREE, pivot) }); if ((R3.spent = (R3.spent ?? 0) + performance.now() - t0) > STEP) { R3.spent = 0; return false; } }
+  R3.spent = 0; return true;
+};
 function race(ctx, S, on, done, t) {
   const { THREE } = ctx.kit.K;
-  const A = span(S, 'race', on, done, t, () => { const list = cast(ctx, { hung: true }); for (const w of list) { w.twin = copyOf(THREE, w.p); w.side = rnd(w.k * 5 + 2) < 0.5 ? -1 : 1; ctx.scene.add(w.twin); } return { list, end() { clear({ list: list.map((w) => ({ copies: [w.twin] })) }); } }; }); if (!A) return;
+  const A = span(S, 'race', on, done, t, () => { const had = S.twins; S.twins = null; const list = cast(ctx, { hung: true, sizes: had }); for (const w of list) { w.twin = had?.get(w.p)?.twin ?? copyOf(THREE, w.p); had?.delete(w.p); w.side = rnd(w.k * 5 + 2) < 0.5 ? -1 : 1; ctx.scene.add(w.twin); } if (had) clear({ list: [{ copies: [...had.values()].map((h) => h.twin) }] }); return { list, end() { clear({ list: list.map((w) => ({ copies: [w.twin] })) }); } }; }); if (!A) return;
   const r = rightOf(ctx), far = (w) => 0.55 * w.w + 0.3; let busy = A.off === null;
   const track = (w, u, late) => { const d = far(w); if (u < 0.3) return d * back(u / 0.3); if (u < 0.44) return d * (1 + 0.18 * smooth((u - 0.3) / 0.14)); return d * 1.18 * (1 - Math.pow(c01((u - 0.44 - late) / 0.2), 2)); };
   for (const w of A.list) { const u = t - A.at - 0.04 * w.k, c = w.twin, home = w.p.position.clone(), LATE = 0.07, hit = 0.44 + LATE + 0.13; c.position.copy(home); c.quaternion.copy(w.p.quaternion); c.scale.copy(w.p.scale);
@@ -161,7 +171,7 @@ function race(ctx, S, on, done, t) {
     c.visible = u > 0; if (A.off !== null) { const q = c01((t - A.off - 0.05 * w.k) / FREE); c.scale.multiplyScalar(Math.max(0.001, 1 - q)); if (q < 1) busy = true; else c.visible = false; } c.updateMatrixWorld(true); w.p.updateMatrixWorld(true); }
   if (!busy) over(S, 'race');
 }
-function watch(ctx, S, on, t) {
+function watch(ctx, S, on, done, t) {
   const { THREE } = ctx.kit.K;
   const A = span(S, 'watch', on, false, t, () => { const lamps = []; ctx.scene.traverse((o) => { if (o.isLight) lamps.push({ o, base: o.intensity, set: null }); }); const list = cast(ctx, { hung: true }), beam = lamps.find((l) => l.o === S.sweeper);
     for (const w of list) Object.assign(w, { n: 0, was: 0, moved: -Infinity, lit: false }); const o = beam.o, keep = { at: o.position.clone(), col: o.color.clone(), far: o.distance, decay: o.decay };
@@ -175,11 +185,98 @@ function watch(ctx, S, on, t) {
     w.p.position.addScaledVector(r, w.hang ? 0 : m[0]); w.p.rotation.y += m[1]; if (w.hang) roll(ctx, w.p, w.c, m[2]); w.p.updateMatrixWorld(true); }
   if (gone >= 1) over(S, 'watch');
 }
-const ALL = ['leak', 'flip', 'hop', 'tip', 'drop', 'race', 'watch'];
+// ---- Logic gates is seen from straight above, where height can't be seen: five of its reactions say it by area, outline or place (owner's picks, 2026-12-25; the other versions: dive/art/react-rtl) ----
+const OWN = { rtl: {} };
+{
+/** The floor as built, 0.1 m a cell, read from its own meshes: how high each cell is (the channels' beds are the lowest). */
+const DEEP = 330; let floorPlan = null;
+const plan = (ctx) => (floorPlan ??= (() => { const h = new Float32Array(300 * DEEP).fill(-9), v = new ctx.kit.K.THREE.Vector3(); ctx.scene.traverse((m) => { const a = m.isMesh && !m.isInstancedMesh && m.geometry.attributes.position; if (!a || a.count < 7000 || m.userData.own) return; const ix = m.geometry.index, n = ix ? ix.count : a.count; for (let i = 0; i < n; i += 3) { const p = [0, 1, 2].map((k) => v.fromBufferAttribute(a, ix ? ix.getX(i + k) : i + k).applyMatrix4(m.matrixWorld).toArray()); if (Math.max(p[0][1], p[1][1], p[2][1]) - Math.min(p[0][1], p[1][1], p[2][1]) > 0.12) continue; const X = Math.floor(150 + 10 * (p[0][0] + p[1][0] + p[2][0]) / 3), Y = Math.floor(85 + 10 * (p[0][2] + p[1][2] + p[2][2]) / 3); if (X >= 0 && Y >= 0 && X < 300 && Y < DEEP) h[Y * 300 + X] = Math.max(h[Y * 300 + X], p[0][1]); } });
+  return { h, wet: (i) => h[i] < -0.04 && h[i] > -1, dry: (i) => h[i] > 0.36 }; })());
+const cellAt = (x, z) => { const X = Math.floor(150 + 10 * x), Y = Math.floor(85 + 10 * z); return X < 0 || Y < 0 || X >= 300 || Y >= DEEP ? -1 : Y * 300 + X; };
+/** Bare rock there: no channel, gate or basin. */
+const rock = (ctx, x, z) => { const P = plan(ctx), i = cellAt(x, z); return i >= 0 && !P.wet(i) && !P.dry(i); };
+const floorAt = (ctx, u, v) => { const { THREE } = ctx.kit.K, c = ctx.camera, d = new THREE.Vector3(u, v, 0.5).unproject(c).sub(c.position); return c.position.clone().addScaledVector(d, -c.position.y / d.y); };
+const frame = (ctx) => { const a = floorAt(ctx, -1, 1), b = floorAt(ctx, 1, -1); return { x0: a.x, x1: b.x, z0: a.z, z1: b.z, mid: (a.x + b.x) / 2 }; };
+/** Turned in the picture: about the upright through its own middle. */
+const spin = (ctx, p, c, a) => { const { THREE } = ctx.kit.K, m = c.clone().multiply(p.scale).applyQuaternion(p.quaternion), q = new THREE.Quaternion().setFromAxisAngle(new THREE.Vector3(0, 1, 0), a); p.position.add(m).sub(m.applyQuaternion(q)); p.quaternion.premultiply(q); };
+const scaleAbout = (p, c, s) => { const m = c.clone().multiply(p.scale).applyQuaternion(p.quaternion); p.position.add(m).addScaledVector(m, -s); p.scale.multiplyScalar(s); };
+const pose = (c, p) => { c.position.copy(p.position); c.quaternion.copy(p.quaternion); c.scale.copy(p.scale); };
+/** How much a box there gets in the way: of the room's name most, then of others, then of the picture's edge. */
+const NAME = [-2.9, 0.1, 2.2, 3.5], over2 = (a, b) => Math.max(0, Math.min(a[2], b[2]) - Math.max(a[0], b[0])) * Math.max(0, Math.min(a[3], b[3]) - Math.max(a[1], b[1])), around = (x, z, w, h) => [x - w / 2, z - h / 2, x + w / 2, z + h / 2];
+const inWay = (F, box, others) => 6 * over2(box, NAME) + others.reduce((n, o) => n + over2(box, o), 0) + 2 * ((box[2] - box[0]) * (box[3] - box[1]) - over2(box, [F.x0, F.z0, F.x1, F.z1]));
+const best = (list, cost) => list.map((v) => [cost(v), v]).sort((a, b) => a[0] - b[0])[0][1];
+const lit = (ctx, S) => (S.rim ??= ((n) => ctx.kit.K.mat(ctx.kit.PAL.band(n), ctx.kit.R[n].at(-1), { emissive: ctx.kit.R[n].at(-1) }))('lamp' in ctx.kit.PAL.index ? 'lamp' : ramp(ctx.kit, -1)));
+const black = (ctx, S) => (S.black ??= ctx.kit.K.mat(ctx.kit.PAL.band(ramp(ctx.kit, 0)), '#020203'));
+const tone = (ctx, S, c) => ((S.tones ??= {})[c] ??= ctx.kit.K.mat(ctx.kit.PAL.band('st'), c, { emissive: c }));
+const boxed = (ctx, w) => { const b = sizeOf(ctx.kit.K.THREE, w.p); w.bw = b.max.x - b.min.x; w.bz = b.max.z - b.min.z; w.at = b.getCenter(new ctx.kit.K.THREE.Vector3()); return w; };
+const players = (ctx, o) => cast(ctx, o).map((w) => boxed(ctx, w));
+const gone = (gs) => { for (const g of gs) { g.removeFromParent(); g.traverse((m) => { if (m.isMesh && m.userData.own) m.geometry.dispose(); }); } };
+
+// -- Memory leak -----------------------------------------------------------------------------------------------------------------
+/** Copies, each where `where` puts it, coming one by one and freed last first. */
+const copies = (where) => (ctx, S, on, done, t) => {
+  const { THREE } = ctx.kit.K, A = span(S, 'leak', on, false, t, () => { const all = players(ctx, { walkers: true }), L = where(ctx, all); return { L, made: [], end() { gone(this.made.filter(Boolean)); } }; }); if (!A) return; let busy = A.off === null; const last = A.L.length - 1;
+  A.L.forEach((s, i) => { const born = A.at + s.born; let c = A.made[i]; if (t < born || (A.off !== null && !c)) return; if (!c) { c = A.made[i] = copyOf(THREE, s.w.p); c.userData.home = s.w.at.clone(); ctx.scene.add(c); }
+    const q = c01((t - born) / 0.24), free = A.off === null ? 0 : c01((t - A.off - 0.5 * (last - i) / Math.max(1, last)) / FREE), size = Math.max(0.001, back(q) * (1 - free)); if (free < 1) busy = true; c.visible = free < 1;
+    pose(c, s.w.p); if (s.turn) c.rotateY(0); const m = s.w.c.clone().multiply(c.scale).applyQuaternion(c.quaternion); c.position.copy(c.userData.home); c.position.x += s.dx - m.x; c.position.z += s.dz - m.z; c.position.y = s.w.p.position.y + s.y; if (s.turn) spin(ctx, c, s.w.c, s.turn); scaleAbout(c, s.w.c, size); c.updateMatrixWorld(true); });
+  if (!busy) over(S, 'leak'); };
+// side by side, whole, until the rock is full
+OWN.rtl.leak = copies((ctx, all) => { const F = frame(ctx), P = plan(ctx), sum = new Int32Array(301 * (DEEP + 1)), taken = all.map((w) => [w.at.x, w.at.z, w.bw, w.bz]), out = [];
+    for (let y = 0; y < DEEP; y++) for (let x = 0, row = 0; x < 300; x++) { const i = y * 300 + x; row += P.wet(i) || P.dry(i) || (x > 119 && x < 175 && y > 60 && y < 142) ? 1 : 0; sum[(y + 1) * 301 + x + 1] = sum[y * 301 + x + 1] + row; } // no water, no gate, not over the room's name
+    const bad = (x0, z0, x1, z1) => { const q = (v, m) => Math.max(0, Math.min(m, Math.round(v))), X0 = q(150 + 10 * x0, 300), X1 = q(150 + 10 * x1, 300), Y0 = q(85 + 10 * z0, DEEP), Y1 = q(85 + 10 * z1, DEEP); return sum[Y1 * 301 + X1] - sum[Y0 * 301 + X1] - sum[Y1 * 301 + X0] + sum[Y0 * 301 + X0]; };
+    const lists = all.map((w) => { const L = []; for (let i = -40; i <= 40; i++) for (let j = -10; j <= 10; j++) L.push([i * 0.3, j * w.bz * 1.04, Math.hypot(i * 0.3, j * w.bz * 1.04 * 1.2)]); return L.filter(([dx, dz]) => { const x = w.at.x + dx, z = w.at.z + dz; return x - w.bw / 2 > F.x0 - 0.3 && x + w.bw / 2 < F.x1 + 0.3 && z - w.bz / 2 > F.z0 - 0.4 && z + w.bz / 2 < F.z1 + 0.4 && bad(x - w.bw * 0.45, z - w.bz * 0.4, x + w.bw * 0.45, z + w.bz * 0.45) < 12; }).sort((a, b) => a[2] - b[2]); });
+    for (let any = true; any;) { any = false; all.forEach((w, k) => { while (lists[k].length) { const [dx, dz] = lists[k].shift(), x = w.at.x + dx, z = w.at.z + dz; if (taken.some(([a, b, c, d]) => Math.abs(a - x) < (c + w.bw) * 0.48 && Math.abs(b - z) < (d + w.bz) * 0.47)) continue; taken.push([x, z, w.bw, w.bz]); out.push({ w, dx, dz, y: 0 }); any = true; break; } }); }
+    out.forEach((s, i) => { s.born = 0.06 + (i < 14 ? i * 0.045 : 0.63 + (i - 14) * 0.13); }); return out; });
+// -- Null pointer exception ------------------------------------------------------------------------------------------------------
+/** Each hangs a beat over nothing and drops out of sight; `make` builds what opens under it, `set(w, open, u)` moves that. */
+const falls = (make, set, { wait = 0.24, fall = 0.36, shift = [0, 0], turn = 1.4 } = {}) => (ctx, S, on, done, t) => {
+  const A = span(S, 'drop', on, done, t, () => { const list = players(ctx).sort((a, z) => Math.hypot(a.v.x, a.v.y) - Math.hypot(z.v.x, z.v.y)); for (const w of list) w.g = make(ctx, S, w); return { list, end() { for (const w of list) gone(w.g); } }; }); if (!A) return; let busy = A.off === null;
+  A.list.forEach((w, i) => { const u = t - (A.off ?? A.at) - 0.07 * i; let open, k; if (A.off === null) { open = c01(u / 0.16); k = Math.pow(c01((u - wait) / fall), 1.6); } else { k = 1 - back(u / 0.34); open = 1 - c01((u - 0.4) / 0.16); if (u < 0.6) busy = true; }
+    for (const g of w.g) g.visible = open > 0; set(w, open, u, A.off === null); for (const g of w.g) g.updateMatrixWorld(true);
+    if (A.off === null && u > 0.06 && u < wait) w.p.position.y += 0.05; if (k > 0) { scaleAbout(w.p, w.c, Math.max(0.001, 1 - k)); spin(ctx, w.p, w.c, turn * k * (w.k % 2 ? 1 : -1)); w.p.position.x += shift[0] * k * w.bw; w.p.position.z += shift[1] * k * w.bz + (w.dz ?? 0) * c01(k * 2); w.p.position.y += 0.6 * c01(k * 5); } if (k >= 1) w.p.visible = false; w.p.updateMatrixWorld(true); });
+  if (!busy) over(S, 'drop'); };
+// the rock gives way: a round shaft with its far wall lit
+OWN.rtl.drop = falls((ctx, S, w) => { const { THREE } = ctx.kit.K, r = 0.5 * Math.min(2.6, Math.max(1.5, Math.max(w.bw, w.bz) * 1.02)), tones = [tone(ctx, S, '#7cc4ee'), tone(ctx, S, '#3a8ec8'), tone(ctx, S, '#1c5688'), tone(ctx, S, '#0c2c50'), black(ctx, S)], g = new THREE.Group(); const inX = w.at.x + r > NAME[0] && w.at.x - r < NAME[2], up = w.at.z < (NAME[1] + NAME[3]) / 2; w.dz = !inX ? 0 : up ? Math.min(0, NAME[1] - r * 1.12 - w.at.z) : Math.max(0, NAME[3] + r * 1.12 - w.at.z); g.position.set(w.at.x, 0, w.at.z + w.dz); // the room's name stays whole
+      const disc = (q, seed, rough) => { const s = new THREE.Shape(); for (let i = 0; i < 26; i++) { const a = (i / 26) * TAU, l = q * (1 + rough * (rnd(seed + i * 3.1) - 0.5)); i ? s.lineTo(Math.cos(a) * l, Math.sin(a) * l) : s.moveTo(Math.cos(a) * l, Math.sin(a) * l); } const G = new THREE.ShapeGeometry(s); G.rotateX(-Math.PI / 2); return G; };
+      tones.forEach((m, i) => { const q = new THREE.Mesh(disc(r * (1 - 0.13 * i), w.k * 40 + i * 9, i ? 0.05 : 0.2), m); q.position.set(-0.075 * r * i, 0.26 + 0.02 * i, -0.075 * r * i); g.add(q); });
+      w.chips = []; for (let i = 0; i < 9; i++) { const a = rnd(w.k + i * 7) * TAU, q = new THREE.Mesh(new THREE.DodecahedronGeometry(0.1 + 0.13 * rnd(i + w.k * 5), 0), tone(ctx, S, i % 2 ? '#3a8ec8' : '#1c5688')); q.userData.a = a; q.userData.l = r * (0.96 + 0.3 * rnd(i * 3 + w.k)); w.chips.push(q); g.add(q); }
+      g.traverse((q) => { q.userData.noShadow = true; q.userData.own = true; }); ctx.scene.add(g); return [g]; },
+    (w, open, u, down) => { const s = Math.max(0.001, down ? back(open) : open); w.g[0].scale.set(s, 1, s); w.chips.forEach((q, i) => { const go = down ? c01((u - 0.05) / 0.3) : 1; q.position.set(Math.cos(q.userData.a) * q.userData.l * (0.7 + 0.42 * go), 0.4 + 1.2 * go * (1 - go), Math.sin(q.userData.a) * q.userData.l * (0.7 + 0.42 * go)); q.rotation.set(go * 4 * rnd(i), 0, go * 3); }); }, { fall: 0.42, shift: [-0.1, -0.1], turn: 2.4 });
+
+// -- Works on my machine ---------------------------------------------------------------------------------------------------------
+// it goes over as in the other rooms, but about the line of sight, and hangs half way
+OWN.rtl.tip = (ctx, S, on, done, t) => { const A = span(S, 'tip', on, done, t, () => ({ list: players(ctx, { hung: true, walkers: true }) })); if (!A) return; let busy = A.off === null;
+    for (const w of A.list) { const wait = 0.22 * c01(Math.hypot(w.v.x, w.v.y * 0.6)); let a = 1.95 * Math.pow(c01((t - A.at - wait) / 0.36), 2); if (A.off !== null) { const u = (t - A.off - wait * 0.6) / 0.3; if (u < 1) a *= 1 - Math.pow(c01(u), 2); else a = 0.2 * Math.abs(Math.sin((u - 1) * 4.2)) * Math.exp(-1.8 * (u - 1)); if (u < 3) busy = true; else a = 0; } if (a) { spin(ctx, w.p, w.c, w.v.x < 0 ? -a : a); w.p.updateMatrixWorld(true); } }
+    if (!busy) over(S, 'tip'); };
+
+// -- Race condition: as before, but the loser is knocked over in the picture and lies on its side ----------------------------------
+OWN.rtl.race = (ctx, S, on, done, t) => {
+  const { THREE } = ctx.kit.K, A = span(S, 'race', on, done, t, () => { const list = players(ctx, { hung: true }), F = frame(ctx), put = []; for (const w of list) { w.twin = copyOf(THREE, w.p); const d = 0.5 * w.bw + 0.5 * w.bz + 0.12, c = best([-1, 1].flatMap((q) => [0.35, -0.5, 1.1, -1.3, 1.9, 2.8, -2.2, 3.7, 4.6].map((z) => [q, z])), ([q, z]) => inWay(F, around(w.at.x - q * d, w.at.z + z, w.bz, w.bw), list.map((o) => around(o.at.x, o.at.z, o.bw, o.bz)).concat(put)) + 0.12 * Math.abs(z - 0.35)); w.side = c[0]; w.low = c[1]; put.push(around(w.at.x - c[0] * d, w.at.z + c[1], w.bz, w.bw)); ctx.scene.add(w.twin); } return { list, end() { gone(list.map((w) => w.twin)); } }; }); if (!A) return; // never over the room's name
+  const r = rightOf(ctx), far = (w) => 0.55 * w.bw + 0.3; let busy = A.off === null; const track = (w, u, late) => { const d = far(w); if (u < 0.3) return d * back(u / 0.3); if (u < 0.44) return d * (1 + 0.18 * smooth((u - 0.3) / 0.14)); return d * 1.18 * (1 - Math.pow(c01((u - 0.44 - late) / 0.2), 2)); };
+  for (const w of A.list) { const u = t - A.at - 0.04 * w.k, c = w.twin, home = w.p.position.clone(), LATE = 0.07, hit = 0.44 + LATE + 0.13; pose(c, w.p); if (u > 0) { const x = track(w, u, 0), lean = u > 0.3 && u < 0.64 ? 0.24 * Math.sin(((u - 0.3) / 0.34) * TAU) : 0; w.p.position.addScaledVector(r, w.side * x); spin(ctx, w.p, w.c, w.side * lean);
+      if (u < hit) { c.position.addScaledVector(r, -w.side * track(w, u, LATE)); spin(ctx, c, w.c, -w.side * lean); }
+      else { const q = c01((u - hit) / 0.42), from = track(w, hit, LATE), to = 0.5 * w.bw + 0.5 * w.bz + 0.12, e = 1 - (1 - q) * (1 - q); c.position.addScaledVector(r, -w.side * (from + (to - from) * e)); c.position.z += w.low * e; c.position.y += 0.7 * 4 * q * (1 - q); spin(ctx, c, w.c, w.side * (1.72 * e + 0.12 * Math.sin(q * 9) * (1 - q))); } }
+    c.visible = u > 0; if (A.off !== null) { const q = c01((t - A.off - 0.05 * w.k) / FREE); scaleAbout(c, w.c, Math.max(0.001, 1 - q)); if (q < 1) busy = true; else c.visible = false; } c.updateMatrixWorld(true); w.p.updateMatrixWorld(true); }
+  if (!busy) over(S, 'race'); };
+
+// -- Heisenbug -------------------------------------------------------------------------------------------------------------------
+/** The room's lamps go down and some of them carry the light: `place(A, u)` puts those and says whom they show. */
+const looks = (many, place, extra) => (ctx, S, on, done, t) => {
+  const { THREE } = ctx.kit.K, A = span(S, 'watch', on, false, t, () => { const lamps = []; ctx.scene.traverse((o) => { if (o.isLight) lamps.push({ o, base: o.intensity, set: null }); }); const free = lamps.filter((l) => l.o.isPointLight && !l.o.castShadow && l.o.parent === ctx.scene), mine = free.slice(0, many), keep = mine.map(({ o }) => ({ at: o.position.clone(), col: o.color.clone(), far: o.distance, decay: o.decay })), list = players(ctx, { hung: true });
+      for (const w of list) Object.assign(w, { n: 0, was: 0, moved: -Infinity, lit: false }); const add = extra?.(ctx, S) ?? []; return { list, lamps, mine, keep, add, F: frame(ctx), end() { mine.forEach(({ o }, i) => { o.position.copy(keep[i].at); o.color.copy(keep[i].col); o.distance = keep[i].far; o.decay = keep[i].decay; }); for (const l of lamps) l.o.intensity = l.base; gone(add); } }; }); if (!A) return;
+  const u = t - A.at, r = rightOf(ctx), g = A.off === null ? 0 : c01((t - A.off) / 0.45), low = c01((u - 0.14) / 0.2) * (1 - c01(g / 0.6)), dim = smooth(u / 0.25) * (1 - g); for (const l of A.lamps) { if (A.mine.includes(l)) continue; if (l.o.intensity !== l.set) l.base = l.o.intensity; l.o.intensity = l.set = l.base * (1 - 0.76 * dim); }
+  const sees = place(A, u, low, THREE); if (u < 0.14 || g > 0.6) A.mine.forEach((l, i) => { const { o } = l, k = A.keep[i]; o.position.copy(k.at); o.color.copy(k.col); o.distance = k.far; o.decay = k.decay; o.intensity = l.base * (u < 0.14 ? 1 - u / 0.14 : (g - 0.6) / 0.4); }); /* the ones it borrows go out at home first, and come on again there */ for (const { o } of A.mine) o.updateMatrixWorld(true); for (const q of A.add) { q.visible = low > 0.05; q.updateMatrixWorld(true); }
+  for (const w of A.list) { const now = sees(w); if (w.lit && !now && A.off === null) { w.was = w.n; w.n++; w.moved = t; } w.lit = now; const at = (n) => (n ? [(rnd(w.k * 9 + n * 3) < 0.5 ? -1 : 1) * (0.25 + 0.3 * rnd(w.k + n * 7)), (rnd(w.k * 3 + n * 11) < 0.5 ? -1 : 1) * (0.5 + 1.1 * rnd(w.k + n * 5))] : [0, 0]), a = at(w.was), b = at(w.n), q = smooth((t - w.moved) / 0.16), m = a.map((v, i) => (v + (b[i] - v) * q) * (1 - smooth(g))); w.p.position.addScaledVector(r, m[0]); spin(ctx, w.p, w.c, m[1]); w.p.updateMatrixWorld(true); }
+  if (g >= 1) over(S, 'watch'); };
+// a bar of light that passes over the whole floor, as in a scanner
+OWN.rtl.watch = looks(10, (A, u, low) => { const F = A.F, one = 1.4, p = u < one ? smooth(u / one) : 0.5 + 0.5 * Math.cos(((u - one) / 2.8) * Math.PI), x = F.x0 - 1 + (F.x1 - F.x0 + 2) * c01(p); A.mine.forEach(({ o }, i) => { o.position.set(x, 1.9, F.z0 + ((i + 0.5) / A.mine.length) * (F.z1 - F.z0)); o.color.set(0xeaf6ff); o.distance = 3.1; o.decay = 0.7; o.intensity = 4.6 * low; }); A.add[0].position.set(x, 3, (F.z0 + F.z1) / 2); return (w) => Math.abs(w.at.x - x) < 1.1; },
+    (ctx, S) => { const { THREE } = ctx.kit.K, F = frame(ctx), q = new THREE.Mesh(new THREE.BoxGeometry(0.12, 0.05, F.z1 - F.z0 + 1), lit(ctx, S)); q.userData.noShadow = true; q.userData.own = true; ctx.scene.add(q); return [q]; });
+}
+const USUAL = { leak, flip, hop, tip, drop, race, watch }, ALL = Object.keys(USUAL);
 P3.after.push((ctx) => {
-  const { want } = R3; let S = R3.rooms.get(ctx.scene); if (!S) R3.rooms.set(ctx.scene, (S = { sweeper: sweeper(ctx) }));
-  const t = performance.now() / 1000; leak(ctx, S, !!want.leak, t); flip(ctx, S, !!want.flip, !!want.done, t);
-  hop(ctx, S, !!want.hop, !!want.done, t); tip(ctx, S, !!want.tip, !!want.done, t); drop(ctx, S, !!want.drop, !!want.done, t); race(ctx, S, !!want.race, !!want.done, t); watch(ctx, S, !!want.watch, t);
+  const { want } = R3; let S = R3.rooms.get(ctx.scene); if (!S) R3.rooms.set(ctx.scene, (S = { sweeper: sweeper(ctx) })); S.ctx = ctx; R3.last = S;
+  const t = performance.now() / 1000; const own = OWN[ctx.layer];
+  for (const k of ALL) (own?.[k] ?? USUAL[k])(ctx, S, !!want[k], !!want.done, t);
   if (ALL.some((k) => S[k])) P3.rebox(ctx); // who points at a prop points at where it is now
 });
 }

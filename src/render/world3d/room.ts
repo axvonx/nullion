@@ -23,6 +23,8 @@ const SHARE = 0.4;
 const LEAST_FPS = 8;
 /** How much more of the machine it may take while the camera moves. */
 const MOVING_SHARE = 1.8;
+/** Pictures of which one long first one is no longer the middle. */
+const ENOUGH_TO_JUDGE = 3;
 /** Shadows are drawn again at most this often, in seconds: every other picture at rest, one in five of a fall. */
 const SHADOW_EVERY = 1 / 12;
 /** Moments of its loops a room is drawn at before anyone sees it, so that what takes long the first time is over. */
@@ -79,7 +81,7 @@ export interface RoomWindow extends Window {
     warm(kind: 'hi' | 'phone', t: number, w: number, h: number, o: Record<string, unknown>): Promise<unknown>;
   }>;
   /** What its props should be acting out (props3t-react.js); `done`: it happened before anyone looked. */
-  P3R: { want: RoomWant };
+  P3R: { want: RoomWant; ahead(): boolean };
   P3FX: {
     active: Record<string, unknown>;
     rarity: string;
@@ -98,6 +100,20 @@ export interface RoomHooks {
   onWindow?(win: Window): void;
   /** Resolves at a moment when a long step will not be felt (nobody is typing, nothing plays). */
   quiet(): Promise<void>;
+}
+
+const middle = (ms: readonly number[]) => [...ms].sort((a, b) => a - b)[ms.length >> 1] ?? 0;
+
+/**
+ * Pictures a second, from what the last ones took (ms): as approved, fewer where a picture would take too much of the
+ * machine. A fall goes at full pace until there are enough to have a middle: a room's first picture comes as the way down
+ * into it begins and takes several times as long, and judged by that one alone the fall stood still for a quarter of a second.
+ */
+export function pictureRate(took: readonly number[], moving: boolean): number {
+  if (moving && took.length < ENOUGH_TO_JUDGE) return MOVING_FPS[0]!;
+  const can = (SHARE * 1000) / Math.max(1, middle(took));
+  if (moving) return MOVING_FPS.find((r) => r <= can * MOVING_SHARE) ?? LEAST_FPS;
+  return Math.max(LEAST_FPS, Math.min(FPS, can));
 }
 
 const wait = (ms: number) => new Promise<void>((r) => setTimeout(r, ms));
@@ -250,6 +266,11 @@ export class Room {
     } finally {
       this.way = undefined;
     }
+  }
+
+  /** Make some of what Race condition will show in here (props3t-react.js); whether there was any left to make. */
+  ahead(): boolean {
+    return this.warm && !this.win!.P3R.ahead();
   }
 
   /** Whether the picture is of the room itself from row `top`. */
@@ -436,7 +457,7 @@ export class Room {
   private weigh(ms: number) {
     this.took.push(ms);
     if (this.took.length > 9) this.took.shift();
-    this.cost = [...this.took].sort((a, b) => a - b)[this.took.length >> 1]!;
+    this.cost = middle(this.took);
   }
 
   /** Enough pictures drawn since it stood to judge the machine by. */
@@ -444,11 +465,8 @@ export class Room {
     return this.took.length === 9;
   }
 
-  /** Pictures a second: as approved, fewer where a picture would take too much of the machine. */
   private rate(moving: boolean): number {
-    const can = (SHARE * 1000) / Math.max(1, this.cost);
-    if (moving) return MOVING_FPS.find((r) => r <= can * MOVING_SHARE) ?? LEAST_FPS;
-    return Math.max(LEAST_FPS, Math.min(FPS, can));
+    return pictureRate(this.took, moving);
   }
 
   /** Who stands where in the picture just drawn. */

@@ -10,6 +10,12 @@ player-facing release notes, when they exist, live in `writing/`.
 
 - Endless: the ways down into Bytecode, the dynamic linker, the block layer, the scheduler and microcode have sounds of their own, each falling to a low C. (minor)
 
+## 0.33.1-alpha — 2026-12-25
+
+- A way down no longer stands still for a quarter of a second as it begins, the first time each day it is taken. (patch)
+- Logic gates, seen from above: Memory leak fills the floor, Null pointer exception opens wells, Works on my machine and Race condition tip things over in the picture, and Heisenbug is a scanner's bar of light. (patch)
+- Memory leak no longer stops the game for a moment as Enter is pressed, nor Race condition as the way down begins: what they show is worked out a little at a time. (patch)
+
 ## 0.33.0-alpha — 2026-12-25
 
 - Endless is open again, in 3D: 33 rooms, a way down of its own into each, all seven rarities acted out in each, and its end plays at the last room's black hole. (minor)

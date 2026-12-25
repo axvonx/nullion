@@ -205,3 +205,26 @@ describe('the camera', () => {
     expect(dive(() => 0, 'endless').draw(ctx(), { W: 96, H: 60, depth: 0, dt: 0, frozen: false, reduced: false, mode: 'daily' })).toBe(false);
   });
 });
+
+describe('what Race condition will need in the room below', () => {
+  it('is made while the cursor has not set off, only in rooms the fall reaches, one room a frame', () => {
+    const goal = 7; // two rooms below the first
+    const d = new Dive({ mode: 'daily', day: 1, goal: () => goal, source: PACKED, quiet: async () => {}, stillOnly: true, onGiveUp: () => {} });
+    const asked: string[] = [];
+    const inside = d as unknown as { rooms: Map<string, unknown>; act(r: string | undefined): void; falling: boolean };
+    const stack = layersFor('daily');
+    const left = new Map(stack.map((l) => [l.id as string, 2])); // two goes each, then nothing left to make
+    const rooms = new Map(stack.map((l) => [l.id as string, { want: {}, ahead: () => { const n = left.get(l.id)!; if (n === 0) return false; left.set(l.id, n - 1); asked.push(l.id); return true; } }]));
+    Object.defineProperty(inside, 'rooms', { get: () => rooms });
+    d.at = 0.5;
+    const below = stack.slice(1, layerIndexAt(goal, 'daily') + 1).map((l) => l.id as string);
+    inside.act('leak');
+    expect(asked).toEqual([]);
+    for (let k = 0; k < 20; k++) inside.act('race');
+    expect(asked).toEqual(below.flatMap((id) => [id, id]));
+    left.set(below[0]!, 1);
+    inside.falling = true;
+    inside.act('race');
+    expect(asked).toHaveLength(below.length * 2);
+  });
+});
