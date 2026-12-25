@@ -9,7 +9,7 @@ queue current").
 ## Waiting since 2026-12-25
 
 1. **Landauer limit's room:** three versions with a much bigger black hole, no name, far less in it (`layer-landauer.html`, `-z6`, `-z7` in `.lavish/fidelity/`).
-2. **Achievements** (`.lavish/achievements/index.html`): the hybrid of D and G is being built.
+2. **Achievements** (`.lavish/achievements/index.html`): D and G together, three ways (H1 to H3); pick one.
 3. **The words** of the new Field Manual pages and the Endless sign are an agent's, for you to rewrite: `npm run writing:report -- --pages`.
 
 ## Review sheets, most important first

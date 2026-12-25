@@ -18,5 +18,5 @@ list: revives, "The Full Stack", machine unlocks.
 that the face is the tier's icon. Round one (fitted case, keepers, down the stack): the stack said too little about rarity, the keepers lost the
 cursor. Round two framed the cursor four ways (D hung in a frame, E the layers as frame, F a shrine that opens, G soldered in). Their answer: a hybrid of
 D and G, "the frame around the cursor ... a bottom to top filled up stack of colors, starting off empty for the first two ... a background thinner
-layer/glow behind the main outline ... lighting up in segments from bottom to top until the bit flip rarity is painted in a rainbow of light". Being built.
+layer/glow behind the main outline ... lighting up in segments from bottom to top until the bit flip rarity is painted in a rainbow of light". Built as H1 (tight outline, recommended), H2 (soft glow), H3 (legs round the frame); waiting for the pick.
 Nothing is in the game.

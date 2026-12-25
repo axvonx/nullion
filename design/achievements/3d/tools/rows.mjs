@@ -2,7 +2,7 @@
 import { open } from '/Users/axvon/nullion/.lavish/fidelity/dive/cdp.mjs'; import fs from 'node:fs'; import { spawn } from 'node:child_process';
 const R='/Users/axvon/nullion/.lavish/achievements/', b=await open(R+'3d/out/test.html',true), U=600/7.2, CW=2.2; fs.mkdirSync(R+'img',{recursive:true});
 const png=(z)=>b.ev(`(()=>{const c=document.querySelector('canvas'),k=document.createElement('canvas');k.width=c.width*${z};k.height=(c.height*${z})>>1<<1;const g=k.getContext('2d');g.imageSmoothingEnabled=false;g.drawImage(c,0,0,c.width*${z},c.height*${z});return k.toDataURL()})()`).then(u=>Buffer.from(u.split(',')[1],'base64'));
-try{ for(const d of process.argv[2]??'defg'){ const h=await b.ev(`ACH.CELL.${d}.h`), W=Math.round(7*CW*U/6)*6, H=Math.round(W*h/(7*CW)/6)*6;
+try{ for(const d of (process.argv[2]??'h1,h2,h3,d,g').split(',')){ const h=await b.ev(`ACH.CELL.${d}.h`), W=Math.round(7*CW*U/6)*6, H=Math.round(W*h/(7*CW)/6)*6;
  await b.ev(`show('${d}',{seven:[0,1,2,3,4,5,6],cols:7,w:${CW}},${W},${H},3,2,Array(7).fill(9))`); fs.writeFileSync(R+`img/${d}-on.png`,await png(1)); await b.ev(`again(2,Array(7).fill(-1))`); fs.writeFileSync(R+`img/${d}-off.png`,await png(1));
  const ff=spawn('ffmpeg',['-y','-loglevel','error','-f','image2pipe','-framerate','30','-c:v','png','-i','-','-an','-c:v','libx264','-crf','16','-preset','slow','-pix_fmt','yuv420p','-movflags','+faststart',`${R}img/${d}-earned.mp4`],{stdio:['pipe','inherit','inherit']}), done=new Promise(r=>ff.once('close',r));
  for(let f=0;f<195;f++){ const t=f/30; await b.ev(`again(${t},[0,1,2,3,4,5,6].map(i=>{const e=${t}-.7-i*.42;return e<0?-1:e}))`); if(!ff.stdin.write(await png(3))) await new Promise(r=>ff.stdin.once('drain',r)); } ff.stdin.end(); await done;

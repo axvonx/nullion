@@ -21,8 +21,8 @@ export const WHERE = { syscall: 'kernel', 'ring-1': 'ring-1', perfect: 'ring-3',
 
 // ---- the cursor: its middle at the group's origin, s units a cursor height, d deep
 const CW = 0.7, CH = 1.06;
-export function cursor(p, tier, s, { dark = false, d = 0.2 } = {}) {
-  const g = grp(p), m = dark ? M('dark', '#6d6684') : M(tier, mixHex(MID(tier), '#ffffff', tier === 'bitflip' ? 0.2 : 0.34), { shine: 30 });
+export function cursor(p, tier, s, { dark = false, d = 0.2, shine = 30 } = {}) {
+  const g = grp(p), m = dark ? M('dark', '#6d6684') : M(tier, mixHex(MID(tier), '#ffffff', tier === 'bitflip' ? 0.2 : 0.34), { shine });
   const o = add(g, ext(arrowShape(), d / s, { bevel: 0.02 }), m, -CW / 2, CH / 2, -d / s / 2); o.userData[dark ? 'ghost' : 'cursor'] = true; g.scale.setScalar(s); g.userData.cursor = !dark; return g;
 }
 /** It comes in from in front of the picture, falling, then goes back into its place: never through what stands round it. e in seconds; lands at LAND. */
