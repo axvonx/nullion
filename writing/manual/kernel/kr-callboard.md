@@ -1,11 +1,14 @@
 # Epoll Annunciator
 
-id: kr-callboard · tag: EPOLL(5) · kind: prop · rarity: common · status: draft
+id: kr-callboard · tag: EPOLL(5) · kind: prop · rarity: common · status: preliminary
 
-<!-- drafted by scripts/manual-from-desk.py from design/naming record e:kr-callboard; review the name, text and rarity, then set status: approved -->
-I/O multiplexing (epoll). A wall-mounted wooden-and-brass annunciator box with four numbered shutter windows, one shutter dropped to reveal a lit green flag.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+A wooden box of numbered shutters that drops a flag when one of its callers is ready.
 
-> Part of the Kernel Core scenery.
+> The epoll interface lets a program wait on many files at once and be told only about the ones that are ready.
 
 ## Sightings
 - kernel · kr-callboard
+
+## Rumour
+a shutter drops when somebody rings

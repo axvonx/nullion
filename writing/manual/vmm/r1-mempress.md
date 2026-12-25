@@ -1,13 +1,16 @@
 # Balloon Compactor
 
-id: r1-mempress · tag: BALLOON(8) · kind: prop · rarity: common · status: draft
+id: r1-mempress · tag: BALLOON(8) · kind: prop · rarity: common · status: preliminary
 
-<!-- drafted by scripts/manual-from-desk.py from design/naming record e:r1-mempress; review the name, text and rarity, then set status: approved -->
-A vertical press with a flat green upper plate, a bright-green middle platen, and a lower green base.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+A green press that squeezes a guest until some memory comes out.
 
-> Stands for memory ballooning / page compression.
+> Memory ballooning uses a driver inside the guest to claim pages, which the host can then give to somebody else.
 
 ## Sightings
 - vmm · vmm-r1-mempress · A green-tinted compression press inherited from the Ring -1 hypervisor layer.
-- ring-1 · r1-mempress · A vertical press with a flat green upper plate, a bright-green middle platen, and a lower green base.
-- ept · ept-r1-mempress · A vertical mechanical press with green upper and lower platens compressing a mint-and-dark-green piston head between them.
+- ring-1 · r1-mempress
+- ept · ept-r1-mempress
+
+## Rumour
+it only looks like it is giving something back

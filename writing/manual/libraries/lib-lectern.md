@@ -1,12 +1,15 @@
 # Manpage Lectern
 
-id: lib-lectern · tag: MANPAGE(3) · kind: prop · rarity: common · status: draft
+id: lib-lectern · tag: MANPAGE(3) · kind: prop · rarity: common · status: preliminary
 
-<!-- drafted by scripts/manual-from-desk.py from design/naming record e:lib-lectern; review the name, text and rarity, then set status: approved -->
-A wooden pedestal lectern supporting an open cream reference volume with grey text blocks on both pages.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+Holds one large book open at the page somebody needed last.
 
-> Stands for API reference manual.
+> Unix manual pages are filed in numbered sections, with library functions in section 3.
 
 ## Sightings
-- libraries · lib-lectern · A wooden pedestal lectern supporting an open cream reference volume with grey text blocks on both pages.
+- libraries · lib-lectern
 - linker · ld-lib-lectern · A pedestal wooden reading stand supporting an open cream book with two grey text blocks.
+
+## Rumour
+somebody left a book open

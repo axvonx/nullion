@@ -1,0 +1,230 @@
+{
+ "internet": {
+  "name": "Internet",
+  "near": [
+   "internet"
+  ],
+  "own": [
+   "crit-internet",
+   "crit-internet-drone"
+  ]
+ },
+ "browser": {
+  "name": "Browser",
+  "near": [
+   "browser"
+  ],
+  "own": [
+   "crit-browser"
+  ]
+ },
+ "bytecode": {
+  "name": "Bytecode",
+  "near": [
+   "bytecode"
+  ],
+  "own": [
+   "crit-bytecode",
+   "crit-opcodebyte"
+  ]
+ },
+ "jit": {
+  "name": "JIT compiler",
+  "near": [
+   "jit"
+  ],
+  "own": [
+   "crit-jit"
+  ]
+ },
+ "linker": {
+  "name": "Dynamic linker",
+  "near": [
+   "linker"
+  ],
+  "own": [
+   "crit-linker",
+   "crit-linker-alt"
+  ]
+ },
+ "kernel-entry": {
+  "name": "System call entry",
+  "near": [
+   "kernel-entry",
+   "kernel-vfs"
+  ],
+  "own": [
+   "crit-kernel-entry",
+   "crit-kernel-entry-alt"
+  ]
+ },
+ "kernel-vfs": {
+  "name": "Virtual file system",
+  "near": [
+   "kernel-vfs"
+  ],
+  "own": [
+   "crit-kernel-entry@kernel-vfs",
+   "crit-kernel-entry-alt@kernel-vfs"
+  ]
+ },
+ "kernel-mm": {
+  "name": "Memory management",
+  "near": [
+   "kernel-mm"
+  ],
+  "own": [
+   "crit-threadbot@kernel-mm"
+  ]
+ },
+ "kernel-block": {
+  "name": "Block layer",
+  "near": [
+   "kernel-block"
+  ],
+  "own": [
+   "crit-kernel-entry@kernel-block",
+   "crit-kernel-entry-alt@kernel-block"
+  ]
+ },
+ "kernel-sched": {
+  "name": "Scheduler",
+  "near": [
+   "kernel-sched"
+  ],
+  "own": [
+   "crit-threadbot@kernel-sched"
+  ]
+ },
+ "kernel-arch": {
+  "name": "Interrupts",
+  "near": [
+   "kernel-arch",
+   "kernel-sched"
+  ],
+  "own": [
+   "crit-spurious"
+  ]
+ },
+ "bus-fabric": {
+  "name": "PCI Express",
+  "near": [
+   "bus-fabric"
+  ],
+  "own": [
+   "crit-bus-fabric"
+  ]
+ },
+ "vmm": {
+  "name": "Virtual devices",
+  "near": [
+   "vmm"
+  ],
+  "own": [
+   "crit-vmm"
+  ]
+ },
+ "ept": {
+  "name": "Extended page tables",
+  "near": [
+   "ept"
+  ],
+  "own": [
+   "crit-ept"
+  ]
+ },
+ "smram": {
+  "name": "SMRAM",
+  "near": [
+   "smram"
+  ],
+  "own": [
+   "crit-smram"
+  ]
+ },
+ "me-minix-user": {
+  "name": "MINIX 3 userspace",
+  "near": [
+   "me-minix-user"
+  ],
+  "own": [
+   "crit-me-minix-user"
+  ]
+ },
+ "me-minix-kern": {
+  "name": "MINIX 3 microkernel",
+  "near": [
+   "me-minix-kern",
+   "kernel-arch"
+  ],
+  "own": [
+   "crit-me-minix-kern"
+  ]
+ },
+ "microcode": {
+  "name": "Microcode",
+  "near": [
+   "microcode"
+  ],
+  "own": [
+   "crit-uarch@microcode"
+  ]
+ },
+ "uarch": {
+  "name": "Microarchitecture",
+  "near": [
+   "uarch"
+  ],
+  "own": [
+   "crit-uarch"
+  ]
+ },
+ "rtl": {
+  "name": "Logic gates",
+  "near": [
+   "rtl"
+  ],
+  "own": [
+   "crit-rtl"
+  ]
+ },
+ "cmos": {
+  "name": "Transistors",
+  "near": [
+   "cmos"
+  ],
+  "own": [
+   "crit-cmos",
+   "crit-cmos-pair"
+  ]
+ },
+ "litho": {
+  "name": "Silicon lattice",
+  "near": [
+   "litho"
+  ],
+  "own": [
+   "crit-litho"
+  ]
+ },
+ "bandgap": {
+  "name": "Band gap",
+  "near": [
+   "bandgap",
+   "litho"
+  ],
+  "own": [
+   "crit-bandgap"
+  ]
+ },
+ "landauer": {
+  "name": "Landauer limit",
+  "near": [
+   "landauer",
+   "bandgap"
+  ],
+  "own": [
+   "crit-demon"
+  ]
+ }
+}

@@ -1,11 +1,14 @@
 # Tri-Color Signal
 
-id: rt-tricolor-signal · tag: TRI-COLOR(2) · kind: prop · rarity: common · status: draft
+id: rt-tricolor-signal · tag: TRI-COLOR(2) · kind: prop · rarity: common · status: preliminary
 
-<!-- drafted by scripts/manual-from-desk.py from design/naming record e:rt-tricolor-signal; review the name, text and rarity, then set status: approved -->
-Tri-color mark-and-sweep garbage collection. A compact three-lens signal lantern bolted to a short iron floor post, with a dark bottom lens, a grey middle lens, and a lit white top lens.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+A short lantern with a dark lens, a grey one and a white one, lit in turn as the sweep goes by.
 
-> Part of the Garbage collector scenery.
+> Tri-colour marking paints objects white, grey or black, and those still white when marking ends are garbage.
 
 ## Sightings
 - runtime · rt-tricolor-signal
+
+## Rumour
+white at the end means out with the rubbish

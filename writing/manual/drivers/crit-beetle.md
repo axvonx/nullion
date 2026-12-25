@@ -9,3 +9,4 @@ Scuttles at ludicrous speed along cyan and magenta motherboard traces.
 
 ## Sightings
 - drivers · critter · Neon cyan/magenta trace-scuttling beetle.
+- ring-1 · cast:r1-beetle · The same beetle, out in the hypervisor.

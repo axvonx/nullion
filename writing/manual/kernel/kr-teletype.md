@@ -1,11 +1,11 @@
 # Dmesg Spooler
 
-id: kr-teletype · tag: DMESG-SPOOLER(5) · kind: prop · rarity: common · status: draft
+id: kr-teletype · tag: DMESG-SPOOLER(5) · kind: prop · rarity: common · status: preliminary
 
-<!-- drafted by scripts/manual-from-desk.py from design/naming record e:kr-teletype; review the name, text and rarity, then set status: approved -->
-Kernel ring buffer log (dmesg). A boxy cast-iron teletype tape puncher on four short feet, feeding a curled paper strip out its front slot.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+A cast-iron machine on short feet that punches out the kernel's remarks on a paper strip.
 
-> Part of the Kernel Core scenery.
+> The dmesg command prints the kernel's message buffer, a ring in which new lines overwrite the oldest.
 
 ## Sightings
 - kernel · kr-teletype
@@ -15,3 +15,6 @@ Kernel ring buffer log (dmesg). A boxy cast-iron teletype tape puncher on four s
 - kernel-block · kb-kr-teletype
 - kernel-sched · ks-kr-teletype
 - kernel-arch · ka-kr-teletype
+
+## Rumour
+the paper strip starts at boot

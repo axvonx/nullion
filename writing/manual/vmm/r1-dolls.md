@@ -1,13 +1,16 @@
 # Matryoshka Hypervisor
 
-id: r1-dolls · tag: MATRYOSHKA(8) · kind: prop · rarity: common · status: draft
+id: r1-dolls · tag: MATRYOSHKA(8) · kind: prop · rarity: common · status: preliminary
 
-<!-- drafted by scripts/manual-from-desk.py from design/naming record e:r1-dolls; review the name, text and rarity, then set status: approved -->
-Three nested, concentric dome-like outlines in green shades, rising from a bright-green base.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+Three green domes, each with a smaller one inside that thinks it is the largest.
 
-> Stands for nested virtualization.
+> Nested virtualization runs a hypervisor inside a virtual machine, so that a guest can have guests of its own.
 
 ## Sightings
 - vmm · vmm-r1-dolls · Green-tinted nested figures inherited from the Ring -1 hypervisor layer.
-- ring-1 · r1-dolls · Three nested, concentric dome-like outlines in green shades, rising from a bright-green base.
-- ept · ept-r1-dolls · Three concentric arched dome silhouettes in green, dark green, and solid mint green nested over a flat base.
+- ring-1 · r1-dolls
+- ept · ept-r1-dolls
+
+## Rumour
+there is another one inside

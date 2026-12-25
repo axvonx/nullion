@@ -1,11 +1,11 @@
 # Jiffy Metronome
 
-id: kr-metronome · tag: JIFFY(5) · kind: prop · rarity: common · status: draft
+id: kr-metronome · tag: JIFFY(5) · kind: prop · rarity: common · status: preliminary
 
-<!-- drafted by scripts/manual-from-desk.py from design/naming record e:kr-metronome; review the name, text and rarity, then set status: approved -->
-Kernel timer tick (jiffies). A tapered iron-and-brass mechanical metronome standing on a weighted base with a ticked pendulum arm.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+An iron and brass metronome that has beaten steadily since the machine started.
 
-> Part of the Kernel Core scenery.
+> Linux counts timer ticks since boot in a variable called jiffies.
 
 ## Sightings
 - kernel · kr-metronome
@@ -15,3 +15,6 @@ Kernel timer tick (jiffies). A tapered iron-and-brass mechanical metronome stand
 - kernel-block · kb-kr-metronome
 - kernel-sched · ks-kr-metronome
 - kernel-arch · ka-kr-metronome
+
+## Rumour
+count the beats since boot

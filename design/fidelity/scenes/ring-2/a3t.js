@@ -307,9 +307,10 @@ function shafts(P) {
 const BAY = [0, 8, 2, 10, 12, 4, 14, 6, 3, 11, 1, 9, 15, 7, 13, 5].map((v) => (v + 0.5) / 16);
 // lift each pixel in a shaft up its own grey ladder (normal or in-game), never past the second-lightest grey
 function layShafts(img, P, t, fl, mask) {
-  const sh = shafts(P), d = img.data;
-  for (let i = 0; i < W * H; i++) {
-    const s = sh[i]; if (s < 0.02 || mask?.[i]) continue;
+  // on a way down the room is still SP_LEFT rows below its place, and its light with it
+  const sh = shafts(P), d = img.data, down = Math.round(window.SP_LEFT ?? 0) * W;
+  for (let i = Math.max(0, down); i < W * H; i++) {
+    const s = sh[i - down]; if (s < 0.02 || mask?.[i]) continue;
     const x = i % W, y = (i / W) | 0, dens = 0.75 + 0.5 * (vnoise(x * 0.05 + t * 0.2, y * 0.07 - t * 0.15) - 0.5) * 2, lane = x >= 124 && x <= 176 ? 0.35 : 1;
     const v = 1.1 * s * dens * lane, lift = Math.floor(v) + (BAY[(y & 3) * 4 + (x & 3)] < v - Math.floor(v) ? 1 : 0); if (!lift) continue;
     const p = i * 4;

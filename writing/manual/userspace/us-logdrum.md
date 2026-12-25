@@ -1,11 +1,14 @@
 # Journal Ticker
 
-id: us-logdrum · tag: JOURNAL-TICKER(4) · kind: prop · rarity: common · status: draft
+id: us-logdrum · tag: JOURNAL-TICKER(4) · kind: prop · rarity: common · status: preliminary
 
-<!-- drafted by scripts/manual-from-desk.py from design/naming record e:us-logdrum; review the name, text and rarity, then set status: approved -->
-Systemd journal (structured daemon logging). A floor-standing cast-iron teleprinter pedestal with a glass-domed paper-tape reel on top and a continuous cream paper strip spilling into a wire catch-basket.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+A pedestal that types what every service says onto one long strip of paper.
 
-> Part of the OS userspace scenery.
+> The systemd journal stores log entries in an indexed binary format and is read with the journalctl command.
 
 ## Sightings
 - userspace · us-logdrum
+
+## Rumour
+follow the paper strip to its end

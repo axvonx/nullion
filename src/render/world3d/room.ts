@@ -1,0 +1,360 @@
+import { enforce } from '../../core/enforce';
+import type { LayerId } from '../../core/layers';
+import { CROSSINGS } from './crossings';
+import { still, type Framing, type RoomSource } from './files';
+
+/** Drawn pixels of the approved pictures (three/kit.js). */
+export const PIC_W = 300;
+export const PIC_H = 170;
+/** Rows a still picture shows above the approved view: the ceiling a fall comes in through. The rest is floor. */
+export const STILL_TOP = 124;
+/** The rooms were approved at this many pictures a second (the layers page's setting). */
+const FPS = 24;
+/** While the camera moves: every frame of a usual screen, or every second or third, so the steps stay even. */
+const MOVING_FPS = [60, 30, 20];
+/** The share of the time a room's drawing may take before it is drawn less often, and how rarely it may get. */
+const SHARE = 0.4;
+const LEAST_FPS = 8;
+/** How much more of the machine it may take while the camera moves. */
+const MOVING_SHARE = 1.8;
+/** Moments of its loops a room is drawn at before anyone sees it, so that what takes long the first time is over. */
+const WARM_AT = [0.17, 0.5, 0.83];
+
+/** The camera's small move within a room, in metres. */
+export interface Nudge { x: number; y: number; z: number }
+export const STILL: Nudge = { x: 0, y: 0, z: 0 };
+export interface Way { name: string; t: number }
+interface Painted { canvas: HTMLCanvasElement; fx: HTMLCanvasElement | null }
+/** A picture in the making (page.js): begun, then taken once the graphics chip has it. */
+interface Begun { ready(): boolean; finish(): Painted }
+interface Out { k: string; px?: { x: number; y: number; w: number; h: number }; spot?: string; asleep?: boolean; ev?: string | null }
+export interface RoomWindow extends Window {
+  SP_READY?: boolean;
+  SP_FULL_ON?: boolean;
+  SP_NUDGE?: Nudge | undefined;
+  /** Picture rows the lens has slid down (three/kit.js). */
+  SP_DOWN?: number;
+  /** A way down (dive/descents.js), while a dive takes it, and how many of the picture's 170 rows the old room has risen. */
+  SP_DESCENT?: Way | undefined;
+  SP_GONE?: number;
+  SP_FINE?: unknown;
+  SP_ERRORS?: string[];
+  SP_BUILD_ALL(): number;
+  SP_FULL: { get(): Record<string, unknown> };
+  SP_PLAYER: { showDay(n: number, move?: boolean): void; S: { out: Out[] }; L: { pairs: Record<string, unknown> } };
+  SP_LAYERS: Record<string, {
+    paintHi(t: number, w: number, o: Record<string, unknown>): Painted;
+    paintPhone(t: number, w: number, h: number, o: Record<string, unknown>): Painted;
+    begin(kind: 'hi' | 'phone', t: number, w: number, h: number, o: Record<string, unknown>): Begun;
+    /** Have all a picture from here needs built and compiled, in short steps. */
+    warm(kind: 'hi' | 'phone', t: number, w: number, h: number, o: Record<string, unknown>): Promise<unknown>;
+  }>;
+  P3: { boxes: Record<string, Record<string, { box: [number, number, number, number]; behind: boolean; critter: boolean }>> };
+}
+
+/** Somebody or something to click, in pixels of the room's picture. */
+export interface Seen { key: string; critter: boolean; x: number; y: number; w: number; h: number }
+
+export interface RoomHooks {
+  source: RoomSource;
+  /** Another clock for its frame (debug: slow motion). */
+  onWindow?(win: Window): void;
+  /** Resolves at a moment when a long step will not be felt (nobody is typing). */
+  quiet(): Promise<void>;
+}
+
+const wait = (ms: number) => new Promise<void>((r) => setTimeout(r, ms));
+
+/** One finished layer's room: its page in a hidden frame, asked for a picture at the scene's own pixel size. */
+export class Room {
+  /** Drawn at least once. */
+  ready = false;
+  warm = false;
+  failed: Error | undefined;
+  /** The room as last drawn, at the size asked for, and the row of the whole tall room at its top, in its pixels. */
+  readonly pic = document.createElement('canvas');
+  picTop = 0;
+  /** The floor under the bottom view, drawn once: where a fall leaves the room. */
+  below: { pic: HTMLCanvasElement; top: number } | undefined;
+  /** The way down being taken into this room, and the share of a picture the room above has risen on it. */
+  way: Way | undefined;
+  gone = 0;
+  /** Its drawing in the page's own time, in ms, smoothed. */
+  cost = 0;
+  /** When it was last looked at. */
+  used = performance.now();
+  seen: Seen[] = [];
+  /** Its page, once open. */
+  win: RoomWindow | undefined;
+  private readonly el: HTMLIFrameElement;
+  private drawnAt = -Infinity;
+  private begun: { job: Begun; top: number; way: boolean; ms: number; w: number; h: number } | undefined;
+  private closed = false;
+
+  constructor(readonly id: LayerId, private readonly day: number, readonly framing: Framing, private readonly hooks: RoomHooks) {
+    const el = (this.el = document.createElement('iframe'));
+    el.title = id;
+    el.tabIndex = -1;
+    el.setAttribute('aria-hidden', 'true');
+    el.style.cssText = 'position:fixed;left:0;top:0;width:640px;height:400px;border:0;opacity:0;pointer-events:none;z-index:-1';
+  }
+
+  /** Give its memory back. */
+  close() {
+    this.closed = true;
+    this.ready = this.warm = false;
+    this.el.remove();
+  }
+
+  /** Build it and draw it `w` x `h` until nothing takes long any more. Throws if it can't stand. */
+  async open(size: () => { w: number; h: number }): Promise<void> {
+    const { source, quiet } = this.hooks;
+    await source.fetch(this.id);
+    await quiet();
+    if (this.closed) return;
+    this.el.src = source.page(this.id);
+    await new Promise<void>((ok) => {
+      this.el.addEventListener('load', () => ok(), { once: true });
+      document.body.append(this.el);
+    });
+    enforce(this.el.contentWindow, `world: no window for ${this.id}`);
+    const win = (this.win = this.el.contentWindow as RoomWindow);
+    this.watch(win);
+    this.hooks.onWindow?.(win);
+    await source.build(this.id, win);
+    const until = async (what: string, ok: () => unknown) => {
+      for (let i = 0; !ok(); i++) {
+        if (this.closed || this.failed) return;
+        if (i > 1200) throw new Error(`world: ${this.id}: ${what} took over a minute: ${win.SP_ERRORS?.join(' | ') ?? ''}`);
+        await wait(50);
+      }
+    };
+    await until('loading', () => win.SP_READY);
+    if (this.closed) return;
+    if (this.failed) throw this.failed;
+    await quiet();
+    await source.ways(this.id, win);
+    await quiet();
+    if (this.closed) return;
+    win.SP_FULL_ON = true; // its own page stops drawing: the game asks for what it needs
+    win.SP_BUILD_ALL();
+    await until('its critters', () => win.SP_FINE);
+    if (this.closed) return;
+    if (this.failed) throw this.failed;
+    win.SP_PLAYER.showDay(this.day, false);
+    const now = () => win.performance.now();
+    await quiet();
+    const ahead = async (top: number, way?: Way) => {
+      const { w, h } = size();
+      this.way = way;
+      let done;
+      try {
+        done = this.posed(h, STILL, top, () => this.layer.warm(this.kind, now() / 1000, w, h, this.opts())); // it reads the camera as it is called
+      } finally {
+        this.way = undefined;
+      }
+      await done;
+    };
+    await ahead(0);
+    if (this.closed) return;
+    if (this.failed) throw this.failed;
+    const { w, h } = size();
+    this.now(w, h, STILL, 0, this.pic);
+    this.picTop = 0;
+    this.drawnAt = now();
+    this.enter();
+    this.ready = true;
+    // its floor, and the one-off into it at several moments (more lamps, so every shader once more)
+    const ways = CROSSINGS.filter((c) => c.pair[1] === this.id && !c.proposed).slice(0, 1).flatMap((c) => WARM_AT.map((t) => c.pose(t).way));
+    for (const way of [undefined, ...ways]) {
+      await quiet();
+      if (this.closed) return;
+      await ahead(way ? 0 : h / 3, way);
+    }
+    this.warm = true;
+  }
+
+  private get kind() {
+    return this.framing === 'phone' ? ('phone' as const) : ('hi' as const);
+  }
+
+  /** A browser may take the graphics away (memory, a sleeping laptop): the room is gone then, and says so. */
+  private watch(win: RoomWindow) {
+    const P = (win as unknown as { HTMLCanvasElement: typeof HTMLCanvasElement }).HTMLCanvasElement.prototype;
+    const real = P.getContext as (this: HTMLCanvasElement, ...a: unknown[]) => unknown;
+    const lost = () => {
+      this.failed ??= new Error(`world: ${this.id}: the browser took its graphics away`);
+    };
+    P.getContext = function (this: HTMLCanvasElement, ...a: unknown[]) {
+      const g = real.apply(this, a);
+      if (g && a[0] === 'webgl2') this.addEventListener('webglcontextlost', lost, { once: true });
+      return g;
+    } as typeof P.getContext;
+  }
+
+  private readonly took: number[] = [];
+
+  /** Someone arrives: whoever wakes up today is asleep again, and does it in sight. */
+  enter() {
+    if (!this.win?.SP_PLAYER) return;
+    const { S, L } = this.win.SP_PLAYER;
+    const t = this.win.performance.now() / 1000;
+    for (const e of S.out) if (L.pairs[e.k]) Object.assign(e, { asleep: true, ev: null, restAt: null, wakeAt: t + 2.2 });
+  }
+
+  private get layer() {
+    const l = this.win!.SP_LAYERS[this.id];
+    enforce(l, `world: ${this.id} is not on its page: ${this.win!.SP_ERRORS?.join(' | ')}`);
+    return l;
+  }
+
+  /** Run `f` with the page's camera where the picture wants it. */
+  private posed<T>(h: number, n: Nudge, top: number, f: () => T): T {
+    const win = this.win!;
+    win.SP_NUDGE = n.x || n.y || n.z ? n : undefined;
+    win.SP_DOWN = (top * PIC_H) / h;
+    win.SP_DESCENT = this.way;
+    try {
+      return f();
+    } finally {
+      win.SP_NUDGE = undefined;
+      win.SP_DOWN = 0;
+      win.SP_DESCENT = undefined;
+    }
+  }
+
+  private opts() {
+    return { ...this.win!.SP_FULL.get(), px: 4, outline: 1 };
+  }
+
+  private take(r: Painted, w: number, h: number, into: HTMLCanvasElement) {
+    if (into.width !== w || into.height !== h) {
+      into.width = w;
+      into.height = h;
+    }
+    const g = into.getContext('2d', { willReadFrequently: true })!;
+    g.imageSmoothingEnabled = false;
+    g.drawImage(r.canvas, 0, 0, w, h);
+    if (r.fx) g.drawImage(r.fx, 0, 0, w, h);
+  }
+
+  /** A whole picture at once. */
+  private now(w: number, h: number, n: Nudge, top: number, into: HTMLCanvasElement) {
+    this.posed(h, n, top, () => {
+      const t = this.win!.performance.now() / 1000;
+      this.take(this.framing === 'phone' ? this.layer.paintPhone(t, w, h, this.opts()) : this.layer.paintHi(t, w, this.opts()), w, h, into);
+    });
+    if (this.way) this.gone = this.win!.SP_GONE ?? 0;
+  }
+
+  /**
+   * Keep `pic` up to date, `top` pixels down from the approved view: a picture is begun, and taken when it is there, so
+   * the page never waits for the graphics chip. `now` is the frame's own time.
+   */
+  draw(w: number, h: number, n: Nudge, top: number, now: number, hold: boolean, moving: boolean) {
+    this.used = performance.now();
+    if (!this.ready || this.failed) return;
+    const clock = performance.now.bind(performance);
+    if (this.begun) {
+      if (!this.begun.job.ready()) return;
+      this.settle(w, h);
+    }
+    const same = this.pic.width === w && this.pic.height === h;
+    if (same && ((hold && !moving) || now - this.drawnAt < 1000 / this.rate(moving) - 1)) return;
+    this.drawnAt = now;
+    const layer = this.layer;
+    const t0 = clock();
+    if (!same) {
+      this.now(w, h, n, top, this.pic);
+      this.picTop = top;
+      this.look(w, h, top);
+      this.weigh(clock() - t0);
+      return;
+    }
+    const way = !!this.way;
+    const job = this.posed(h, n, top, () => layer.begin(this.kind, this.win!.performance.now() / 1000, w, h, this.opts()));
+    this.begun = { job, top, way, ms: clock() - t0, w, h };
+  }
+
+  /** Take the picture that was begun: always, or the room's next one would come out of order. */
+  private settle(w: number, h: number) {
+    const b = this.begun;
+    if (!b) return;
+    const t0 = performance.now();
+    const r = b.job.finish();
+    this.begun = undefined;
+    if (b.w === w && b.h === h) {
+      this.take(r, w, h, this.pic);
+      this.picTop = b.top;
+      if (b.way) this.gone = this.win!.SP_GONE ?? 0;
+      this.look(w, h, b.top);
+    }
+    this.weigh(b.ms + performance.now() - t0);
+  }
+
+  /** What a picture takes: the middle one of the last nine, so one long first drawing doesn't count. */
+  private weigh(ms: number) {
+    this.took.push(ms);
+    if (this.took.length > 9) this.took.shift();
+    this.cost = [...this.took].sort((a, b) => a - b)[this.took.length >> 1]!;
+  }
+
+  /** Enough pictures drawn since it stood to judge the machine by. */
+  get weighed() {
+    return this.took.length === 9;
+  }
+
+  /** Pictures a second: as approved, fewer where a picture would take too much of the machine. */
+  private rate(moving: boolean): number {
+    const can = (SHARE * 1000) / Math.max(1, this.cost);
+    if (moving) return MOVING_FPS.find((r) => r <= can * MOVING_SHARE) ?? LEAST_FPS;
+    return Math.max(LEAST_FPS, Math.min(FPS, can));
+  }
+
+  /** Who stands where in the picture just drawn. */
+  private look(w: number, h: number, top: number) {
+    const k = this.framing === 'phone' ? 1 : w / PIC_W;
+    const out: Seen[] = [];
+    for (const [key, b] of Object.entries(this.win!.P3.boxes[this.id] ?? {})) {
+      if (b.behind) continue;
+      const [x0, y0, x1, y1] = b.box;
+      out.push({ key, critter: b.critter, x: x0 * k, y: y0 * k - top, w: (x1 - x0) * k, h: (y1 - y0) * k });
+    }
+    for (const e of this.win!.SP_PLAYER.S.out) {
+      if (e.px && e.ev !== 'leave') out.push({ key: e.k, critter: true, x: (e.px.x - e.px.w / 2) * k, y: (e.px.y - e.px.h) * k - top, w: e.px.w * k, h: e.px.h * k });
+    }
+    this.seen = out.filter((s) => s.y < h && s.x < w && s.x + s.w > 0 && s.y + s.h > 0);
+  }
+
+  /** Get the floor under the bottom view ready. */
+  drawBelow(w: number, h: number, top: number, n: Nudge) {
+    this.below ??= { pic: document.createElement('canvas'), top };
+    this.below.top = top;
+    this.settle(w, h);
+    this.now(w, h, n, top, this.below.pic);
+  }
+}
+
+/** A room's whole height as one still picture: under the living one, and in its place until it is there. */
+export class StillRoom {
+  private readonly img = new Image();
+  private ok = false;
+
+  constructor(readonly id: LayerId, framing: Framing) {
+    this.img.onload = () => (this.ok = true);
+    this.img.src = still(id, framing);
+  }
+
+  get ready() {
+    return this.ok;
+  }
+
+  /** Draw it for a picture `w` x `h` whose approved view starts at row `y` of the canvas. */
+  paint(g: CanvasRenderingContext2D, x: number, y: number, w: number, h: number) {
+    if (!this.ok) return;
+    const k = h / PIC_H;
+    const tall = (this.img.naturalHeight * w) / this.img.naturalWidth;
+    g.imageSmoothingEnabled = false;
+    g.drawImage(this.img, x, Math.round(y - STILL_TOP * k), w, Math.round(tall));
+  }
+}

@@ -13,7 +13,8 @@ import type { ManualEntry, ManualSighting } from './manual';
  * Drafts (`status: draft`, written by scripts/manual-from-desk.py) are exempt from the rules that need hand-written
  * prose, and only from those: the rumour, the name wording limits, blurb and note shape and length, the blurb
  * restating the name, and detail note length. Everything else (identity, tag, kind, sightings, references, hygiene
- * such as "you", "!", emoji, rarity words) applies to them as to approved entries.
+ * such as "you", "!", emoji, rarity words) applies to them as to approved entries. `preliminary` pages ship, so they
+ * get no exemption.
  */
 
 export const ID_MAX = 40;
@@ -126,8 +127,8 @@ function sightingProblems(e: ManualEntry, draft: boolean): string[] {
     if (layers.has(s.layer)) out.push(`two sightings on layer "${s.layer}"`);
     layers.add(s.layer);
 
-    if (e.kind === 'critter' && s.critterLayer !== s.layer)
-      out.push(`critter sighting on "${s.layer}" must set critterLayer to the same layer`);
+    if (e.kind === 'critter' && s.critterLayer !== s.layer && !s.castKey)
+      out.push(`critter sighting on "${s.layer}" must be "critter" (the layer's species) or "cast:<key>"`);
     if (e.kind === 'anomaly' && !s.topicId) out.push(`anomaly sighting on "${s.layer}" needs a topicId`);
     if (e.kind !== 'critter' && s.critterLayer) out.push(`only critters set critterLayer (sighting on "${s.layer}")`);
     if (e.kind !== 'anomaly' && s.topicId) out.push(`only anomalies set topicId (sighting on "${s.layer}")`);
@@ -144,6 +145,28 @@ function sightingProblems(e: ManualEntry, draft: boolean): string[] {
   return out;
 }
 
+/** How often each id, name and tag is used in one registry, counted once per array (hundreds of pages, each checked against all). */
+interface Registry {
+  ids: Map<string, number>;
+  names: Map<string, number>;
+  tags: Map<string, number>;
+}
+const REGISTRIES = new WeakMap<readonly ManualEntry[], Registry>();
+function registryOf(all: readonly ManualEntry[]): Registry {
+  let r = REGISTRIES.get(all);
+  if (!r) {
+    r = { ids: new Map(), names: new Map(), tags: new Map() };
+    const add = (m: Map<string, number>, k: string) => m.set(k, (m.get(k) ?? 0) + 1);
+    for (const x of all) {
+      add(r.ids, x.id);
+      add(r.names, x.name.toLowerCase());
+      add(r.tags, x.manTag.split('(')[0]!);
+    }
+    REGISTRIES.set(all, r);
+  }
+  return r;
+}
+
 function tagProblems(e: ManualEntry, all: readonly ManualEntry[]): string[] {
   const out: string[] = [];
   const paren = e.manTag.indexOf('(');
@@ -151,7 +174,7 @@ function tagProblems(e: ManualEntry, all: readonly ManualEntry[]): string[] {
   const suffix = paren < 0 ? undefined : e.manTag.slice(paren);
   if (!TAG_BASE_RE.test(base)) out.push(`manTag base "${base}" must be UPPERCASE words joined by hyphens, like LOCK-NESS`);
   if (base.length > TAG_BASE_MAX) out.push(`manTag base is ${base.length} characters; the limit is ${TAG_BASE_MAX}`);
-  if (all.filter((x) => x.manTag.split('(')[0] === base).length > 1) out.push(`manTag base "${base}" is shared with another entry`);
+  if ((registryOf(all).tags.get(base) ?? 0) > 1) out.push(`manTag base "${base}" is shared with another entry`);
 
   if (suffix !== undefined) {
     const home = dailyHome(e);
@@ -170,7 +193,8 @@ function tagProblems(e: ManualEntry, all: readonly ManualEntry[]): string[] {
  */
 export function styleProblems(e: ManualEntry, all: readonly ManualEntry[]): string[] {
   const out: string[] = [];
-  const idCount = all.filter((x) => x.id === e.id).length;
+  const { ids, names } = registryOf(all);
+  const idCount = ids.get(e.id) ?? 0;
 
   // Identity and index-facing name.
   if (!ID_RE.test(e.id)) out.push('id must be lowercase words joined by hyphens, like crit-songbird');
@@ -192,7 +216,7 @@ export function styleProblems(e: ManualEntry, all: readonly ManualEntry[]): stri
     if (i > 0 && ARTICLES.has(bare)) out.push(`name uses an article after the first word ("${w}")`);
   });
   if (name.includes('—') || name.includes(' - ')) out.push('name must not carry a dash clause; the binder prints the tag before the dash');
-  const sameName = all.filter((x) => x.name.toLowerCase() === name.toLowerCase()).length;
+  const sameName = names.get(name.toLowerCase()) ?? 0;
   if (sameName > 1) out.push(`name "${name}" is shared with another entry`);
 
   out.push(...tagProblems(e, all));
@@ -230,11 +254,10 @@ export function styleProblems(e: ManualEntry, all: readonly ManualEntry[]): stri
   // SEE ALSO: 0 to SEE_ALSO_MAX existing ids, never itself, no repeats.
   const seeAlso = e.seeAlso ?? [];
   if (seeAlso.length > SEE_ALSO_MAX) out.push(`SEE ALSO lists ${seeAlso.length} entries; the limit is ${SEE_ALSO_MAX}`);
-  const known = new Set(all.map((x) => x.id));
   const seenRef = new Set<string>();
   for (const id of seeAlso) {
     if (id === e.id) out.push(`SEE ALSO points at itself ("${id}")`);
-    else if (!known.has(id)) out.push(`SEE ALSO names unknown entry "${id}"`);
+    else if (!ids.has(id)) out.push(`SEE ALSO names unknown entry "${id}"`);
     if (seenRef.has(id)) out.push(`SEE ALSO lists "${id}" twice`);
     seenRef.add(id);
   }

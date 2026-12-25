@@ -1,13 +1,16 @@
 # Hash Map
 
-id: rt-hashmap · tag: HASH-MAP(2) · kind: prop · rarity: common · status: draft
+id: rt-hashmap · tag: HASH-MAP(2) · kind: prop · rarity: common · status: preliminary
 
-<!-- drafted by scripts/manual-from-desk.py from design/naming record e:rt-hashmap; review the name, text and rarity, then set status: approved -->
-A grey vertical rack with four dark bucket slots, three of which have colored blocks attached by purple tabs.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+A rack of dark slots where every block hangs from the slot worked out for it.
 
-> Stands for hash table buckets.
+> A hash table computes a slot from the key itself, so a lookup takes about the same time however full the rack is kept.
 
 ## Sightings
-- bytecode · bc-rt-hashmap · A vertical slate bucket column with four dark slots, three sprouting short purple links to coral, mint-green, and pale-yellow entry blocks while the third slot sits empty.
-- jit · jit-rt-hashmap · A vertical slate bucket rack with four dark slots on the left, three linked by purple bars to red, green, and yellow entry blocks on the right.
-- runtime · rt-hashmap · A grey vertical rack with four dark bucket slots, three of which have colored blocks attached by purple tabs.
+- bytecode · bc-rt-hashmap
+- jit · jit-rt-hashmap
+- runtime · rt-hashmap
+
+## Rumour
+each block knows its own slot

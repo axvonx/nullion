@@ -1,17 +1,20 @@
 # Four-Level Folio
 
-id: kr-pagetable · tag: FOUR-LEVEL(5) · kind: prop · rarity: common · status: draft
+id: kr-pagetable · tag: FOUR-LEVEL(5) · kind: prop · rarity: common · status: preliminary
 
-<!-- drafted by scripts/manual-from-desk.py from design/naming record e:kr-pagetable; review the name, text and rarity, then set status: approved -->
-A grey four-drawer vertical cabinet whose dark slots each hold a silver bar, three of them marked with a lit green square.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+A cabinet of four drawers, each holding the address of the next place to look.
 
-> Stands for virtual-to-physical page tables.
+> On x86-64, a virtual address is commonly translated by walking four levels of page tables.
 
 ## Sightings
-- kernel · kr-pagetable · A grey four-drawer vertical cabinet whose dark slots each hold a silver bar, three of them marked with a lit green square.
-- kernel-entry · ke-kr-pagetable · A tall grey filing cabinet with four black drawers, each fitted with a grey handle and three marked by bright green present lamps.
+- kernel · kr-pagetable
+- kernel-entry · ke-kr-pagetable
 - kernel-vfs · kv-kr-pagetable
 - kernel-mm · km-kr-pagetable
 - kernel-block · kb-kr-pagetable
 - kernel-sched · ks-kr-pagetable
-- kernel-arch · ka-kr-pagetable · A grey filing cabinet with four black drawer slots, each with a grey handle and three lit with green present-bit lamps.
+- kernel-arch · ka-kr-pagetable
+
+## Rumour
+open the top drawer first, then three more

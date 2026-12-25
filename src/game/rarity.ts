@@ -1,5 +1,6 @@
 import { enforce } from '../core/enforce';
 import type { LayerId } from '../core/layers';
+import { ROOM_CAST } from './manual-registry';
 import { MANUAL_ENTRIES, type ManualEntry, type ManualRarity, type ManualSighting } from './manual';
 
 /**
@@ -12,7 +13,14 @@ import { MANUAL_ENTRIES, type ManualEntry, type ManualRarity, type ManualSightin
  * gated: anchors are landmarks and always present (rarity.test.ts enforces this on the data).
  */
 
-export const RARITY_PERIOD: Record<ManualRarity, number> = { common: 1, uncommon: 2, rare: 5, mythic: 14 };
+export const RARITY_PERIOD: Readonly<Partial<Record<ManualRarity, number>>> = { common: 1, uncommon: 2, rare: 5, mythic: 14 };
+
+/** One day in how many. Epic, legendary and error belong to the 3D rooms' cast, which this gate does not place. */
+function periodOf(rarity: ManualRarity): number {
+  const p = RARITY_PERIOD[rarity];
+  enforce(p, `rarity: nothing placed by the 2D world's gate may be ${rarity}`);
+  return p;
+}
 
 /** FNV-1a, for hashing ids into the gate. */
 function fnv(s: string): number {
@@ -37,7 +45,7 @@ function mix(seed: number, h: number): number {
 
 /** Whether this appearance is in the world for `seed`. */
 export function spawnsOn(seed: number, entryId: string, layer: LayerId, rarity: ManualRarity): boolean {
-  const period = RARITY_PERIOD[rarity];
+  const period = periodOf(rarity);
   if (period === 1) return true;
   return mix(seed, fnv(`${entryId}|${layer}`)) / 0x1_0000_0000 < 1 / period;
 }
@@ -47,7 +55,7 @@ export const RATE_WINDOW = 1461;
 
 /** The share of days (seeds 1..RATE_WINDOW) on which this appearance is in the world: the % the manual shows. */
 export function presenceRate(entryId: string, layer: LayerId, rarity: ManualRarity): number {
-  if (RARITY_PERIOD[rarity] === 1) return 1;
+  if (periodOf(rarity) === 1) return 1;
   let on = 0;
   for (let d = 1; d <= RATE_WINDOW; d++) if (spawnsOn(d, entryId, layer, rarity)) on++;
   return on / RATE_WINDOW;
@@ -102,8 +110,11 @@ export function gateFor(seed: number): PlacementGate {
  * - A critter: core species are always present, so their entries must be common (alternate species get gated
  *   when they get entries; until then a critter entry that isn't common is a data bug).
  * - A question-reactive anomaly: it appears when the day's questions match, which no day-share describes.
+ * - Anything in a layer with a 3D room: the rooms deal out their own cast and props, by shares nobody has measured, and
+ *   the 2D gate's share says nothing about them.
  */
 export function shownRate(entry: ManualEntry, s: ManualSighting): number | undefined {
+  if (ROOM_CAST.has(s.layer)) return undefined;
   if (s.entityId) return presenceRate(entry.id, s.layer, entry.rarity);
   if (s.critterLayer) {
     enforce(entry.rarity === 'common', `rarity: critter entry ${entry.id} is ${entry.rarity}, but core species are in the world every day`);

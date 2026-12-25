@@ -9,3 +9,4 @@ Drifts in rigid, metronomic sweeps — never jumps, never lands, never blinks ou
 
 ## Sightings
 - firmware · critter · Green-phosphor hovering scanner drone.
+- ring-1 · cast:r1-sentinel · The same drone, hovering over the hypervisor.

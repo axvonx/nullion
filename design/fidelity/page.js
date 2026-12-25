@@ -93,39 +93,54 @@ function visPre(canvas, mask, v) {
   visPreData(img.data, W * H, mask, v); g.putImageData(img, 0, 0);
 }
 function visPreData(d, n, mask, v) {
-  if (!v.mute && !(mask && (v.lift || v.pop))) return;
+  const lit = mask && (v.lift || v.pop), k = 1 + v.pop, m = 1 + v.lift; if (!v.mute && !lit) return;
   for (let i = 0; i < n; i++) {
+    if (!(mask && mask[i])) { if (v.mute) { const p = i * 4, r = d[p], gg = d[p + 1], b = d[p + 2], L = lum3(r, gg, b); d[p] = r + (L - r) * v.mute; d[p + 1] = gg + (L - gg) * v.mute; d[p + 2] = b + (L - b) * v.mute; } continue; }
     const p = i * 4, r = d[p], gg = d[p + 1], b = d[p + 2], L = lum3(r, gg, b);
-    if (!mask?.[i]) { if (v.mute) { d[p] = r + (L - r) * v.mute; d[p + 1] = gg + (L - gg) * v.mute; d[p + 2] = b + (L - b) * v.mute; } continue; }
-    const k = 1 + v.pop, m = 1 + v.lift;
     d[p] = Math.min(255, (L + (r - L) * k) * m); d[p + 1] = Math.min(255, (L + (gg - L) * k) * m); d[p + 2] = Math.min(255, (L + (b - L) * k) * m);
   }
 }
 /** Add a W x H x 3 field to a finer frame, blended between its pixels, times k; where `mask` is set, times km. Only where the field has something. */
-function addSmooth(d, w, h, a, k, mask = null, km = k) {
-  const X0 = new Int32Array(w), AX = new Float32Array(w), lo = new Int32Array(H).fill(W), hi = new Int32Array(H).fill(-1), W3 = W * 3;
-  for (let y = 0; y < H; y++) { const r = y * W3; let x = 0; while (x < W3 && !a[r + x]) x++; if (x === W3) continue; lo[y] = (x / 3) | 0; x = W3 - 1; while (!a[r + x]) x--; hi[y] = (x / 3) | 0; }
-  for (let x = 0; x < w; x++) { const fx = Math.max(0, Math.min(W - 1.001, ((x + 0.5) * W) / w - 0.5)); X0[x] = fx | 0; AX[x] = fx - X0[x]; }
+const SMOOTHS = new Map(); // where each finer pixel falls on the field, per size
+function smoothAt(w, h, gw, gh) {
+  const key = `${w} ${h} ${gw} ${gh}`; let q = SMOOTHS.get(key); if (q) return q;
+  q = { X: new Int32Array(w), AX: new Float32Array(w), A: new Float64Array(w * 3), B: new Float64Array(w * 3) }; SMOOTHS.set(key, q);
+  for (let x = 0; x < w; x++) { const fx = Math.max(0, Math.min(gw - 1.001, ((x + 0.5) * gw) / w - 0.5)); q.X[x] = fx | 0; q.AX[x] = fx - q.X[x]; }
+  return q;
+}
+function addSmooth(d, w, h, a, k, mask = null, km = k, gw = W, gh = H) {
+  const at = smoothAt(w, h, gw, gh), { X, AX } = at, W3 = gw * 3, lo = new Int32Array(gh).fill(gw), hi = new Int32Array(gh).fill(-1); let A = at.A, B = at.B, ra = -1, rb = -1; // A, B: two rows of the field, already blended across
+  for (let y = 0; y < gh; y++) { const r = y * W3, e = r + W3; let x = r; while (x < e && !a[x]) x++; if (x === e) continue; lo[y] = ((x - r) / 3) | 0; x = e - 1; while (!a[x]) x--; hi[y] = ((x - r) / 3) | 0; }
+  const across = (R, y) => { const o = y * W3; for (let x = 0, q = 0; x < w; x++, q += 3) { const j = o + X[x] * 3, ax = AX[x], bx = 1 - ax; R[q] = a[j] * bx + a[j + 3] * ax; R[q + 1] = a[j + 1] * bx + a[j + 4] * ax; R[q + 2] = a[j + 2] * bx + a[j + 5] * ax; } };
   for (let y = 0; y < h; y++) {
-    const fy = Math.max(0, Math.min(H - 1.001, ((y + 0.5) * H) / h - 0.5)), y0 = fy | 0, ay = fy - y0, l = Math.min(lo[y0], lo[y0 + 1]) - 1, r = Math.max(hi[y0], hi[y0 + 1]); if (r < 0) continue;
-    for (let x = 0; x < w; x++) {
-      const x0 = X0[x]; if (x0 < l) continue; if (x0 > r) break;
-      const j = (y0 * W + x0) * 3, n = j + W3, ax = AX[x], bx = 1 - ax, by = 1 - ay, p = (y * w + x) * 4, s = mask && mask[y * w + x] ? km : k;
-      const q0 = (a[j] * bx + a[j + 3] * ax) * by + (a[n] * bx + a[n + 3] * ax) * ay, q1 = (a[j + 1] * bx + a[j + 4] * ax) * by + (a[n + 1] * bx + a[n + 4] * ax) * ay, q2 = (a[j + 2] * bx + a[j + 5] * ax) * by + (a[n + 2] * bx + a[n + 5] * ax) * ay;
-      if (q0) d[p] = d[p] + q0 * s; if (q1) d[p + 1] = d[p + 1] + q1 * s; if (q2) d[p + 2] = d[p + 2] + q2 * s;
+    const fy = Math.max(0, Math.min(gh - 1.001, ((y + 0.5) * gh) / h - 0.5)), y0 = fy | 0, ay = fy - y0, by = 1 - ay, l = Math.min(lo[y0], lo[y0 + 1]) - 1, r = Math.max(hi[y0], hi[y0 + 1]); if (r < 0) continue;
+    if (ra !== y0) { if (rb === y0) { const t = A; A = B; B = t; ra = y0; rb = -1; } else { across(A, y0); ra = y0; } }
+    if (rb !== y0 + 1) { across(B, y0 + 1); rb = y0 + 1; }
+    let x = 0; while (x < w && X[x] < l) x++;
+    for (let q = x * 3, i = y * w + x, p = i * 4; x < w && X[x] <= r; x++, q += 3, i++, p += 4) {
+      const q0 = A[q] * by + B[q] * ay, q1 = A[q + 1] * by + B[q + 1] * ay, q2 = A[q + 2] * by + B[q + 2] * ay; if (!q0 && !q1 && !q2) continue;
+      const s = mask !== null && mask[i] ? km : k; if (q0) d[p] = d[p] + q0 * s; if (q1) d[p + 1] = d[p + 1] + q1 * s; if (q2) d[p + 2] = d[p + 2] + q2 * s;
     }
   }
 }
 /** A gaussian over a W x H x 3 field, across then down, in place; only round what is not black. */
-function blurField(a, BK) {
-  const { r, k } = BK, b = new Float32Array(a.length), W3 = W * 3, row = new Float64Array(W3), some = new Uint8Array(H);
-  for (let y = 0; y < H; y++) { const o = y * W3; let any = false;
-    for (let x = 0; x < W; x++) { const s = o + x * 3, c0 = a[s], c1 = a[s + 1], c2 = a[s + 2]; if (!c0 && !c1 && !c2) continue; if (!any) { any = true; row.fill(0); }
-      for (let t = Math.min(W - 1, x + r); t >= 0 && t >= x - r; t--) { const q = k[x - t + r], i = t * 3; row[i] += c0 * q; row[i + 1] += c1 * q; row[i + 2] += c2 * q; } }
-    if (any) { some[y] = 1; b.set(row, o); } }
-  for (let y = 0; y < H; y++) { let any = false;
-    for (let n = -r; n <= r; n++) { const yy = y + n; if (yy < 0 || yy >= H || !some[yy]) continue; if (!any) { any = true; row.fill(0); } const q = k[n + r], o = yy * W3; for (let i = 0; i < W3; i++) row[i] += b[o + i] * q; }
-    if (any) a.set(row, y * W3); else a.fill(0, y * W3, (y + 1) * W3); }
+const BLURS = new Map(), BLK = 24; // per size: the field blurred across, with r empty rows above and below it; which blocks of 8 pixels of a row hold anything
+function blurField(a, BK, gw = W, gh = H) {
+  const { r } = BK, k = (BK.f ??= Float64Array.from(BK.k)), n = 2 * r + 1, W3 = gw * 3, nb = Math.ceil(W3 / BLK), key = `${gw} ${gh} ${r}`; let Q = BLURS.get(key);
+  if (!Q) BLURS.set(key, (Q = { b: new Float32Array(W3 * (gh + 2 * r)), row: new Float64Array(W3), on: new Uint8Array(nb * (gh + 2 * r)) }));
+  const { b, row, on } = Q;
+  for (let y = 0; y < gh; y++) { const o = y * W3; let lo = gw, hi = -1;
+    for (let x = 0; x < gw; x++) { const s = o + x * 3, c0 = a[s], c1 = a[s + 1], c2 = a[s + 2]; if (!c0 && !c1 && !c2) continue; if (hi < 0) { row.fill(0); lo = x; } hi = x;
+      for (let t = Math.max(0, x - r), e = Math.min(gw - 1, x + r), i = t * 3, q = x - t + r; t <= e; t++, i += 3, q--) { const f = k[q]; row[i] += c0 * f; row[i + 1] += c1 * f; row[i + 2] += c2 * f; } }
+    if (hi < 0) continue; const B = (y + r) * W3, z = (y + r) * nb;
+    for (let c = Math.floor((Math.max(0, lo - r) * 3) / BLK), e = Math.min(W3, (hi + r + 1) * 3); c * BLK < e; c++) { let any = 0; for (let i = c * BLK, f = Math.min(W3, i + BLK); i < f; i++) { const q = row[i]; if (q) any = 1; b[B + i] = q; } on[z + c] = any; } }
+  // down: what is empty adds nothing, so only blocks with something above, at or below them are summed, always from the top down
+  const [k0, k1, k2, k3, k4, k5, k6, k7, k8, k9, k10, k11, k12, k13, k14, k15, k16] = k, w2 = W3 * 2, w3 = W3 * 3, w4 = W3 * 4, w5 = W3 * 5, w6 = W3 * 6, w7 = W3 * 7, w8 = W3 * 8;
+  for (let y = 0; y < gh; y++) for (let c = 0; c < nb; c++) { let any = 0; for (let t = 0, z = y * nb + c; t < n; t++, z += nb) any |= on[z];
+    const i0 = c * BLK, i1 = Math.min(W3, i0 + BLK), o = y * W3; if (!any) { a.fill(0, o + i0, o + i1); continue; }
+    if (r === 8) for (let i = o + i0, m = i + w8, e = o + i1; i < e; i++, m++) { const l = m + w8; a[i] = b[i] * k0 + b[i + W3] * k1 + b[i + w2] * k2 + b[i + w3] * k3 + b[i + w4] * k4 + b[i + w5] * k5 + b[i + w6] * k6 + b[i + w7] * k7 + b[m] * k8 + b[m + W3] * k9 + b[m + w2] * k10 + b[m + w3] * k11 + b[m + w4] * k12 + b[m + w5] * k13 + b[m + w6] * k14 + b[m + w7] * k15 + b[l] * k16; }
+    else for (let i = o + i0, e = o + i1; i < e; i++) { let s = 0; for (let t = 0, j = i; t < n; t++, j += W3) s += b[j] * k[t]; a[i] = s; } }
+  for (let y = 0; y < gh; y++) for (let c = 0, z = (y + r) * nb; c < nb; c++) if (on[z + c]) { on[z + c] = 0; const B = (y + r) * W3 + c * BLK; b.fill(0, B, Math.min(B + BLK, (y + r + 1) * W3)); }
 }
 const BKS = new Map();
 const bkernel = (sigma) => { const q = Math.round(sigma * 10); if (!BKS.has(q)) { const r = Math.ceil(sigma * 3), k = []; let s = 0; for (let i = -r; i <= r; i++) { const x = Math.exp(-(i * i) / (2 * sigma * sigma)); k.push(x); s += x; } BKS.set(q, { r, k: k.map((x) => x / s) }); } return BKS.get(q); };
@@ -159,26 +174,31 @@ function visPost(canvas, mask, v, rim = null, fx = null) {
 }
 /** visPost for a finer frame: the glow is the same size in the picture, so it is blurred at the game's size and blended
  * up; the outline is `width` of the finer pixels. */
-function visPostHi(canvas, mask, v, width, rim = null, fx = null) {
-  const w = canvas.width, h = canvas.height, g = canvas.getContext('2d', { willReadFrequently: true }), img = g.getImageData(0, 0, w, h), d = img.data;
+const GRIDS = new Map(); // how many finer pixels each of the glow's own holds, per size
+function visPostHi(d, w, h, mask, v, width, rim = null, fx = null, gw = W, gh = H) { // d: the w x h picture's pixels; gw x gh: the glow’s own grid, a game pixel each
   if (v.bloom > 0) {
-    const BK = bkernel(v.radius), a = new Float32Array(W * H * 3), n = new Uint16Array(W * H), cx = Int32Array.from({ length: w }, (_, x) => Math.floor((x * W) / w));
-    for (let y = 0, i = 0; y < h; y++) { const yy = Math.floor((y * H) / h) * W; for (let x = 0; x < w; x++, i++) { const j = yy + cx[x]; n[j]++; if (mask[i]) { const s = mask[i] === 2 ? v.critter : 1; for (let c = 0; c < 3; c++) a[j * 3 + c] += (d[i * 4 + c] / 255) * s; } } }
-    for (let j = 0; j < W * H; j++) for (let c = 0; c < 3; c++) if (a[j * 3 + c]) a[j * 3 + c] /= n[j];
-    blurField(a, BK);
-    addSmooth(d, w, h, a, v.bloom * 255, mask, 0.37 * v.bloom * 255);
+    const key = `${w} ${h} ${gw} ${gh}`; let Q = GRIDS.get(key);
+    if (!Q) { Q = { n: new Uint16Array(gw * gh), cx: Int32Array.from({ length: w }, (_, x) => Math.floor((x * gw) / w)), a: new Float32Array(gw * gh * 3) }; GRIDS.set(key, Q); for (let y = 0; y < h; y++) { const yy = Math.floor((y * gh) / h) * gw; for (let x = 0; x < w; x++) Q.n[yy + Q.cx[x]]++; } }
+    const { n, cx, a } = Q; a.fill(0);
+    for (let y = 0, i = 0; y < h; y++) { const yy = Math.floor((y * gh) / h) * gw; for (let x = 0; x < w; x++, i++) if (mask[i]) { const j = (yy + cx[x]) * 3, p = i * 4, s = mask[i] === 2 ? v.critter : 1; a[j] += (d[p] / 255) * s; a[j + 1] += (d[p + 1] / 255) * s; a[j + 2] += (d[p + 2] / 255) * s; } }
+    for (let j = 0, q = 0; j < gw * gh; j++, q += 3) if (a[q] || a[q + 1] || a[q + 2]) { a[q] /= n[j]; a[q + 1] /= n[j]; a[q + 2] /= n[j]; }
+    blurField(a, bkernel(v.radius), gw, gh);
+    addSmooth(d, w, h, a, v.bloom * 255, mask, 0.37 * v.bloom * 255, gw, gh);
   }
-  if (v.outline > 0 && width > 0) {
-    const src = v.oc === 'own' || rim ? d.slice() : null, rows = new Uint8Array(h); for (let y = 0; y < h; y++) if (mask.subarray(y * w, (y + 1) * w).some((q) => q)) rows.fill(1, Math.max(0, y - width), Math.min(h, y + width + 1));
-    for (let y = 0; y < h; y++) if (rows[y]) for (let x = 0; x < w; x++) {
-      const i = y * w + x; if (mask[i]) continue;
-      let n = -1; for (let r = 1; r <= width && n < 0; r++) { if (x + r < w && mask[i + r]) n = i + r; else if (x >= r && mask[i - r]) n = i - r; else if (y + r < h && mask[i + r * w]) n = i + r * w; else if (y >= r && mask[i - r * w]) n = i - r * w; }
-      if (n < 0) continue;
-      const lit = rim && mask[n] === 2 && !fx?.[n], k = lit ? v.outline + (0.85 - v.outline) * rim : v.outline, oc = lit ? 'own' : v.oc, col = oc === 'dark' ? [10, 12, 18] : oc === 'light' ? [242, 244, 248] : (() => { const r = src[n * 4], gg = src[n * 4 + 1], b = src[n * 4 + 2], m = Math.max(r, gg, b, 1); return [r / m * 255, gg / m * 255, b / m * 255]; })(); if (lit) for (let c = 0; c < 3; c++) col[c] = [10, 12, 18][c] * (1 - rim) + col[c] * rim;
-      for (let c = 0; c < 3; c++) d[i * 4 + c] += (col[c] - d[i * 4 + c]) * k;
-    }
+  if (!(v.outline > 0 && width > 0)) return;
+  const DARK = [10, 12, 18], lo = new Int32Array(h).fill(w), hi = new Int32Array(h).fill(-1); // where each row's masked pixels begin and end: the outline is within `width` of them
+  for (let y = 0; y < h; y++) { const r = y * w, e = r + w; let x = r; while (x < e && !mask[x]) x++; if (x === e) continue; const l = x - r - width; x = e - 1; while (!mask[x]) x--; const g = x - r + width;
+    for (let q = Math.max(0, y - width); q <= Math.min(h - 1, y + width); q++) { if (l < lo[q]) lo[q] = l; if (g > hi[q]) hi[q] = g; } }
+  for (let y = 0; y < h; y++) for (let x = Math.max(0, lo[y]), e = Math.min(w - 1, hi[y]), i = y * w + x; x <= e; x++, i++) {
+    if (mask[i]) continue;
+    let n = -1; for (let r = 1; r <= width && n < 0; r++) { if (x + r < w && mask[i + r]) n = i + r; else if (x >= r && mask[i - r]) n = i - r; else if (y + r < h && mask[i + r * w]) n = i + r * w; else if (y >= r && mask[i - r * w]) n = i - r * w; }
+    if (n < 0) continue;
+    // a masked pixel is never outlined over, so its own colour can be read from the picture being changed
+    const lit = rim && mask[n] === 2 && !fx?.[n], k = lit ? v.outline + (0.85 - v.outline) * rim : v.outline, oc = lit ? 'own' : v.oc, p = i * 4; let col = DARK;
+    if (oc === 'light') col = [242, 244, 248]; else if (oc !== 'dark') { const r = d[n * 4], gg = d[n * 4 + 1], b = d[n * 4 + 2], m = Math.max(r, gg, b, 1); col = [r / m * 255, gg / m * 255, b / m * 255]; }
+    if (lit) for (let c = 0; c < 3; c++) col[c] = DARK[c] * (1 - rim) + col[c] * rim;
+    d[p] += (col[0] - d[p]) * k; d[p + 1] += (col[1] - d[p + 1]) * k; d[p + 2] += (col[2] - d[p + 2]) * k;
   }
-  g.putImageData(img, 0, 0);
 }
 /** The controls: presets and sliders for one visibility (the page's or a layer's); onChange(v) after every change. */
 function visControls(el, get, onChange) {
@@ -226,6 +246,7 @@ function makeRenderer(id) {
   const gf = fx.getContext('2d', { willReadFrequently: true });
   const img = g.createImageData(W, H);
   const props = new Map(); // keyed by shot: the keep-out moves with the composition
+  const tune = () => { PAGE.cur = layer; T3.setDepth(DEPTH()); T3.setS2Style('rich'); T3.setRichDim(visFor(layer).dim); }; // how the kit draws the props page
   const gradeCache = new Map(); // shot -> { mask, palette } for the grade
   return {
     id, sc, RC, main, fx, F, names: rampNames(RC),
@@ -241,6 +262,20 @@ function makeRenderer(id) {
         gradeCache.set(k, { mask, palette: gradePalette(RC, main, mask) });
       }
       return gradeCache.get(k);
+    },
+    /** The props page's scene at a finer size (T3's scale or SP_PHONE, set by the caller), without the game-size frame: nothing drawn in the engine is seen under it.
+     * later: do not wait for the graphics chip. Returns { ready(), finish() -> T3.lastHi() }, its `lo` and `md` set when the scene painted on its frame afterwards. */
+    /** Build what this picture needs and hand its shaders to the driver; nothing is drawn. */
+    prime(P, t) { tune(); const fl = STAGE.p3.flags, ex = sc.render(F, fl, P, t); T3.compile(() => sc.postSnap.call(sc, { width: W, height: H, data: new Uint8ClampedArray(W * H * 4) }, fl, P, t, ex, sc)); },
+    fine(P, t, later, mats) {
+      tune();
+      if (!id.endsWith('3t') || sc.post) throw new Error(`${id}: a finer frame is for a three.js scene`);
+      const fl = STAGE.p3.flags, phone = !!window.SP_PHONE; RID = RC.ids; let ex, after = false;
+      const paper = { width: W, height: H, get data() { after = true; return paper.d ??= new Uint8ClampedArray(W * H * 4); } }; // a scene that reaches for the pixels wants to paint on them
+      const job = T3.shoot(() => { ex = sc.render(F, fl, P, t); if (ex.propMask) throw new Error(`${id}: a finer frame takes no mask`); if (mats) kitTarget(F, RC.ids, sc.rampsGame ?? sc.ramps); try { sc.postSnap.call(sc, paper, fl, P, t, ex, sc); } finally { kitTarget(null); } }, later);
+      return { ready: job.ready, finish() {
+        if (!after || phone) return job.finish();
+        tune(); const hi = job.finish(() => sc.postSnap.call(sc, img, fl, P, t, ex, sc)); hi.md = img.data; return hi; } };
     },
     draw(stageKey, P, t, flOverride) {
       PAGE.cur = layer; if (typeof T3 !== 'undefined') { T3.setDepth(DEPTH()); T3.setS2Style(PROPS ? 'rich' : 'grey'); T3.setRichDim(PROPS ? visFor(layer).dim : 0.74); } // the props page dims without the grey (round 18) // the textured versions' palette follows Colours too
@@ -446,6 +481,7 @@ function layerSection(host, layer, ids) {
     for (const b of sec.querySelectorAll('.stages button')) b.classList.toggle('on', b.dataset.stage === st.stage);
     if (prevId !== st.id || !sec.querySelector('.shot')) { renderShots(); renderAbout(); if (prevId !== st.id) renderGrade(); }
     else for (const [k, f] of [...sec.querySelectorAll('.shot')].entries()) f.classList.toggle('on', k === st.shot);
+    if (window.SP_GAME) return R[st.id].prime(R[st.id].sc.thumbs[st.shot], st.t ?? 0); // the room is built and its shaders are on their way; nothing is drawn
     return paint(st.t ?? 0);
   }
   // the layer's grade for the in-game passes: a preset with sliders, effects each with an on switch and sliders (warps
@@ -722,37 +758,78 @@ function layerSection(host, layer, ids) {
   let visible = false;
   new IntersectionObserver((es) => { visible = es[0].isIntersecting; }).observe(viewer);
   const animating = () => visible && st.t === null && st.stage !== 'today' && STAGE[st.stage].flags.motion;
+  const put = (r, k, d, w, h) => { const c = (r[k] ??= document.createElement('canvas')); if (c.width !== w || c.height !== h) { c.width = w; c.height = h; } c.getContext('2d', { willReadFrequently: true }).putImageData(new ImageData(d, w, h), 0, 0); return c; };
   /** The same picture as paint() for the props page, drawn w pixels wide (fullscreen, owner 2026-12-22): the scene is
    * rendered at that size, then graded, lit up and outlined there. Returns { canvas, fx (a canvas to lay over it, or null) }. */
-  function paintHi(t, w, o) {
+  const paintHi = (t, w, o) => (w <= W ? smallHi(t) : hiJob(t, w, o, false).finish());
+  function smallHi(t) { if (st.stage !== 'p3') throw new Error(`${st.id}: fullscreen draws the props page only`); paint(t); return { canvas: cv, fx: fxv }; }
+  function hiJob(t, w, o, later) {
     if (st.stage !== 'p3') throw new Error(`${st.id}: fullscreen draws the props page only`);
-    const r = R[st.id], P = r.sc.thumbs[st.shot];
-    if (w <= W) { paint(t); return { canvas: cv, fx: fxv }; }
-    const G0 = gradeFor(layer, st.id), G = { ...G0, adj: { ...G0.adj, dim: 0 } }, live = !gradePlain(G);
-    let hi; T3.setScale(w / W);
-    try { r.draw('p3', P, t); hi = T3.lastHi(); } finally { T3.setScale(1); }
-    if (!hi || hi.w !== w) throw new Error(`${st.id}: asked for a ${w}-wide frame, got ${hi?.w}`);
-    const { h } = hi, d = hi.data, md = r.main.getContext('2d', { willReadFrequently: true }).getImageData(0, 0, W, H).data, v = visFor(layer);
-    // what the scene painted over the game-size frame after the render, added to the finer one, smoothed
-    const dl = new Float32Array(W * H * 3); let any = false;
-    for (let i = 0; i < W * H; i++) for (let c = 0; c < 3; c++) { const q = md[i * 4 + c] - hi.lo[i * 4 + c]; if (q) { dl[i * 3 + c] = q; any = true; } }
-    if (any) addSmooth(d, w, h, dl, 1);
-    visPreData(d, w * h, hi.prop, v);
-    const c = (r.hiCv ??= document.createElement('canvas')); if (c.width !== w || c.height !== h) { c.width = w; c.height = h; r.hiPal = null; }
-    const g = c.getContext('2d', { willReadFrequently: true }); g.putImageData(new ImageData(d, w, h), 0, 0);
-    if (live) { // the colours the grade snaps back to: all those drawn so far at this size (a new array only when one is new, so its lookup is kept)
-      const pal = (r.hiPal ??= { set: new Uint8Array(1 << 21), arr: [] }), { set, arr } = pal; let last = -1; // a bit for each colour there is; the list only grows
-      for (let i = 0; i < w * h; i++) { const q = (d[i * 4] << 16) | (d[i * 4 + 1] << 8) | d[i * 4 + 2]; if (q !== last) { last = q; if (!(set[q >> 3] & (1 << (q & 7)))) { set[q >> 3] |= 1 << (q & 7); arr.push([d[i * 4], d[i * 4 + 1], d[i * 4 + 2]]); } } }
-      const mat = matFor(st.shot, { ramp: r.F.ramp, names: r.names }); let ramp = null;
-      if (mat) { ramp = new Int16Array(w * h); for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) ramp[y * w + x] = mat.ramp[Math.floor((y * H) / h) * W + Math.floor((x * W) / w)]; }
-      gradeSize(w, h); try { applyGrade(c, G, { t, mask: null, palette: pal.arr, mat: mat && { ramp, names: mat.names } }); } finally { gradeSize(W, H); }
-    }
-    if (hi.prop) visPostHi(c, hi.prop, v, o.outline, rimFor(layer), hi.fx);
-    P3FX.post(layer, c, hi.fx);
-    return { canvas: c, fx: null };
+    const r = R[st.id], shot = st.shot, G0 = gradeFor(layer, st.id), G = { ...G0, adj: { ...G0.adj, dim: 0 } }, v = visFor(layer), rim = rimFor(layer), mats = Object.values(G.fx).some((f) => f.region?.mode === 'mat');
+    let job; T3.setScale(w / W); try { job = r.fine(r.sc.thumbs[shot], t, later, mats); } finally { T3.setScale(1); }
+    const moment = P3FX.now(layer), gone = window.SP_GONE;
+    return { ready: job.ready, finish() {
+      const hi = job.finish(); if (!hi || hi.w !== w) throw new Error(`${st.id}: asked for a ${w}-wide frame, got ${hi?.w}`);
+      const { h } = hi, d = hi.data;
+      if (hi.md) { // what the scene painted over the game-size frame after the render, added to the finer one, smoothed
+        const { md, lo } = hi, dl = new Float32Array(W * H * 3); let any = false;
+        for (let i = 0; i < W * H; i++) for (let c = 0; c < 3; c++) { const q = md[i * 4 + c] - lo[i * 4 + c]; if (q) { dl[i * 3 + c] = q; any = true; } }
+        if (any) addSmooth(d, w, h, dl, 1);
+      }
+      visPreData(d, w * h, hi.prop, v);
+      if (r.hiW !== w) { r.hiW = w; r.hiPal = null; }
+      if (!gradePlain(G)) { // all colours drawn so far at this size, for the grade to snap back to (a new list only when the size is new, so its lookup is kept)
+        const colours = number((r.hiPal ??= newColours()), d), mat = mats ? matFor(shot, { ramp: r.F.ramp, names: r.names }) : null; let ramp = null;
+        if (mat) { ramp = new Int16Array(w * h); for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) ramp[y * w + x] = mat.ramp[Math.floor((y * H) / h) * W + Math.floor((x * W) / w)]; }
+        gradeSize(w, h); try { gradeData(d, G, { t, mask: null, palette: colours.arr, colours, mat: mat && { ramp, names: mat.names } }); } finally { gradeSize(W, H); }
+      }
+      if (hi.prop) visPostHi(d, w, h, hi.prop, v, o.outline, rim, hi.fx);
+      const c = put(r, 'hiCv', d, w, h); P3FX.post(layer, c, hi.fx, moment); if (gone !== undefined) window.SP_GONE = gone;
+      return { canvas: c, fx: null };
+    } };
+  }
+  /** The upright phone's shot (phone.js): the same room and day at the same moment through a camera of its own, w x h drawn pixels.
+   * Returns { canvas, fx } like paintHi. o: { outline, view } (view: another shot than the layer's own, to try one). */
+  const paintPhone = (t, w, h, o = {}) => phoneJob(t, w, h, o, false).finish();
+  function phoneJob(t, w, h, o, later) {
+    if (st.stage !== 'p3') throw new Error(`${st.id}: the phone's shot is of the props page only`);
+    const r = R[st.id], shot = window.P3PHONE.shot(layer, w, h, o.view), G0 = gradeFor(layer, st.id), G = { ...G0, adj: { ...G0.adj, dim: 0 } }, v = visFor(layer), rim = rimFor(layer);
+    let job; window.SP_PHONE = shot; try { job = r.fine(r.sc.thumbs[st.shot], t, later, false); } finally { window.SP_PHONE = undefined; }
+    const moment = P3FX.now(layer), gone = window.SP_GONE;
+    return { ready: job.ready, finish() {
+      const hi = job.finish(); if (!hi || hi.w !== w || hi.h !== h) throw new Error(`${st.id}: asked for ${w}x${h}, got ${hi?.w}x${hi?.h}`);
+      const d = hi.data; visPreData(d, w * h, hi.prop, v);
+      if (!gradePlain(G)) { const colours = number((r.phPal ??= newColours()), d); gradeSize(w, h, shot.grain); try { gradeData(d, G, { t, mask: null, palette: colours.arr, colours, mat: Object.values(G.fx).some((f) => f.region?.mode === 'mat') ? { ramp: hi.band, names: hi.bands } : null }); } finally { gradeSize(W, H); } } // as the wide one
+      if (hi.prop) visPostHi(d, w, h, hi.prop, v, o.outline ?? 1, rim, hi.fx, Math.round(w / shot.grain), Math.round(h / shot.grain));
+      const c = put(r, 'phCv', d, w, h); window.SP_PHONE = shot; try { P3FX.post(layer, c, hi.fx, moment); } finally { window.SP_PHONE = undefined; }
+      if (gone !== undefined) window.SP_GONE = gone; r.phHi = hi; return { canvas: c, fx: null };
+    } };
+  }
+  /** A picture in two halves, for two tasks: begin('hi', t, w, null, o) or begin('phone', t, w, h, o) draws the scene and returns at once; when ready() says the pixels have come back,
+   * finish() gives what paintHi or paintPhone would have given (asked earlier, it waits). What the caller sets round a picture (SP_NUDGE, SP_DOWN, SP_DESCENT) only matters at begin; SP_GONE is that
+   * picture's after finish. Several may be under way; finish them in the order they were begun (the grade snaps to the colours drawn so far). The canvas is the same one every time: use it before the next finish. */
+  /** Get a picture ready in small tasks: today's critters are built one a task, the shaders compile beside the page, then each is taken in. Resolves when begin() with the same arguments has nothing left
+   * to build or compile. SP_NUDGE, SP_DOWN and SP_DESCENT are read when it is called (a way down has lamps of its own, so shaders of its own). */
+  async function warm(kind, t, w, h, o = {}) {
+    if (kind !== 'hi' && kind !== 'phone') throw new Error(`warm: ${kind}, want hi or phone`);
+    const ask = { SP_NUDGE: window.SP_NUDGE, SP_DOWN: window.SP_DOWN, SP_DESCENT: window.SP_DESCENT, SP_PHONE: kind === 'phone' ? window.P3PHONE.shot(layer, w, h, o.view) : undefined }, r = R[st.id], P = r.sc.thumbs[st.shot], rest = () => new Promise((k) => setTimeout(k, 0));
+    await rest(); if (P3.sets[layer]) while (P3.fetch(layer, P3.sets[layer], 1)) await rest();
+    const had = Object.fromEntries([...Object.keys(ask), 'SP_GONE'].map((k) => [k, window[k]])); Object.assign(window, ask); T3.setScale(kind === 'hi' && w > W ? w / W : 1); try { r.prime(P, t); } finally { T3.setScale(1); Object.assign(window, had); }
+    await rest(); while (!T3.compiled()) await new Promise((k) => setTimeout(k, 10));
+    for (let t0 = performance.now(); T3.settle();) if (performance.now() - t0 > 4) { await rest(); t0 = performance.now(); }
+    await rest();
+  }
+  const under = [];
+  function begin(kind, t, w, h, o = {}) {
+    if (kind !== 'hi' && kind !== 'phone') throw new Error(`begin: ${kind}, want hi or phone`);
+    let job;
+    if (kind === 'hi' && w <= W) { const q = smallHi(t), gone = window.SP_GONE, keep = (c) => { const k = document.createElement('canvas'); k.width = c.width; k.height = c.height; k.getContext('2d').drawImage(c, 0, 0); return k; }, out = { canvas: keep(q.canvas), fx: keep(q.fx) }; job = { ready: () => true, finish: () => { if (gone !== undefined) window.SP_GONE = gone; return out; } }; } // the game's own size is drawn whole at once
+    else job = kind === 'hi' ? hiJob(t, w, o, true) : phoneJob(t, w, h, o, true);
+    under.push(job);
+    return { ready: job.ready, finish: () => { if (under[0] !== job) throw new Error(`${st.id}: finish pictures once each, in the order they were begun`); under.shift(); return job.finish(); } };
   }
   return {
-    R, st, show, renderGrade, paintHi, repaint: () => paint(st.t ?? 0), paintAt: (t) => paint(t),
+    R, st, show, renderGrade, paintHi, paintPhone, begin, warm, repaint: () => paint(st.t ?? 0), paintAt: (t) => paint(t),
     refreshProps: () => { if (PROPS) { renderProps(); visRender(); } }, // the thumbnails again (visibility changed)
     /** for the checker: the last grade's regions and notes, and the material map the scoped effects used */
     gradeDebug: () => ({ grade: lastGrade, mat: lastMat && { ramp: lastMat.ramp.slice(), names: lastMat.names } }),
@@ -765,6 +842,8 @@ function layerSection(host, layer, ids) {
 window.SP_ERRORS = [];
 window.SP_NO_PROPS3D = [];
 window.SP_LAYERS = {};
+// ?game: the page is a room of the game (src/debug/world3d.ts), which asks for every picture itself: it never draws of its own accord, and builds only the critters that are out (P3.fetch).
+window.SP_GAME = new URLSearchParams(location.search).has('game'); if (window.SP_GAME) window.SP_FULL_ON = true;
 const host = document.getElementById('sp-host');
 // The owner's picks: kept in the page (STORE, mirrored for Lavish's reloads) until the bar queues them to Lavish.
 // Each layer's selection: { id, shot }. A new key from 2026-12-21: the old one held version-only picks, now the owner's
@@ -1070,7 +1149,7 @@ for (const [layer, ids] of Object.entries(window.SP_ORDER)) {
 // the three.js renderer (WebGL context, shaders) starts first, before any card needs it
 if (typeof T3 !== 'undefined') queueJob(() => T3.renderer(), () => -1);
 /** The checkers build every layer at once. */
-window.SP_BUILD_ALL = () => { for (const d of document.querySelectorAll('details.settled-fold')) d.open = true; for (const build of [...PENDING.values()]) build(); window.SP_DRAIN(); return Object.keys(window.SP_LAYERS).length; };
+window.SP_BUILD_ALL = () => { for (const d of document.querySelectorAll('details.settled-fold')) d.open = true; for (const build of [...PENDING.values()]) build(); if (!(window.SP_PLAY && window.SP_FULL_ON)) window.SP_DRAIN(); /* what is left are the page's own thumbnails, which the game never shows */ return Object.keys(window.SP_LAYERS).length; };
 // Animation at 12 fps per card, but at most one card repaints in any one frame (the one waiting longest): a card's
 // paint costs 10-45 ms, and two in one frame made a visible hitch while scrolling.
 const lastPaint = {};

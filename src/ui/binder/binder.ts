@@ -9,10 +9,12 @@ import {
   VOLUMES,
   buildBook,
   chapterNo,
-  chaptersOf,
+  homeChapterNo,
   homeSightings,
   homeVolume,
+  isListed,
   isVolumeOpen,
+  listedChapters,
   manTag,
   spreadOf,
   volume,
@@ -24,7 +26,7 @@ import {
   type Stub,
   type VolumeId,
 } from '../../game/manual-book';
-import { MANUAL_RARITIES, manualEntryById, manualStore, type ManualEntry, type ManualSighting } from '../../game/manual';
+import { castKeyOf, MANUAL_RARITIES, manualEntryById, manualStore, type ManualEntry, type ManualSighting } from '../../game/manual';
 import { formatRate, shownRate } from '../../game/rarity';
 import { reducedMotion } from '../../looks';
 import { CritterSystem } from '../../render/critters';
@@ -37,6 +39,7 @@ import { CELL_H, CELL_W, GLYPHS, WORDMARK_OUTLINE, drawGlyph, layoutWord } from 
 import { text } from '../../text';
 import { sqSep } from '../dom';
 import { toCss } from '../ui-scale';
+import castPlates from './cast-plates.json';
 
 /**
  * The Field Manual as an archive ring binder of manual pages (docs/field-manual.md). Layout comes from the pure
@@ -200,9 +203,43 @@ interface Sprite {
   w: number;
   h: number;
   draw(ctx: CanvasRenderingContext2D, t: number): void;
+  /** A still that is still loading: `draw` does nothing before it is there. */
+  image?: HTMLImageElement;
 }
 
+/** Stills of the 3D rooms' cast, by key: their sizes (scripts/world3d/plates.py). The pictures are in public/cast/. */
+const CAST_PLATES = castPlates as unknown as Readonly<Record<string, readonly [number, number]>>;
+const castImages = new Map<string, HTMLImageElement>();
+/** A cast member's still, fetched when a page first shows it. One that failed to arrive is asked for again next time. */
+function castImage(key: string): HTMLImageElement {
+  let img = castImages.get(key);
+  if (!img) {
+    img = new Image();
+    castImages.set(key, img);
+    img.addEventListener('error', () => {
+      castImages.delete(key);
+      console.warn(`binder: the plate ${key} did not load`);
+    });
+    img.src = `${import.meta.env.BASE_URL}cast/${key}.webp`;
+  }
+  return img;
+}
+
+/** All of it: an image knows its width as soon as its first bytes are in, and draws nothing yet. */
+const isLoaded = (img: HTMLImageElement) => img.complete && img.naturalWidth > 0;
+
+/** What a page shows of a 3D room's critter or prop: its still. */
+function castSprite(key: string): Sprite {
+  const size = CAST_PLATES[key];
+  enforce(size, `binder: cast ${key} has no plate (scripts/world3d/plates.py)`);
+  const image = castImage(key);
+  return { w: size[0], h: size[1], image, draw: (ctx) => void (isLoaded(image) && ctx.drawImage(image, 0, 0)) };
+}
+
+/** What a 3D room holds shows as it stands there; the rest is the 2D world's own drawing. */
 function spriteFor(s: ManualSighting): Sprite | undefined {
+  const cast = castKeyOf(s);
+  if (cast) return castSprite(cast);
   if (s.entityId) {
     const lib = V4_LIBRARIES[s.layer];
     const def = lib.near.find((d) => d.id === s.entityId) ?? lib.anchors.find((d) => d.id === s.entityId);
@@ -249,13 +286,15 @@ export function specimenPhoto(entryId: string, layer: LayerId, maxW: number, max
 /** A canvas showing `s` at an integer scale that fits maxW × maxH CSS px; silhouettes are flat ink. */
 function plateCanvas(s: ManualSighting, maxW: number, maxH: number, mode: 'sprite' | 'silhouette', live: Set<() => void>): HTMLCanvasElement {
   const sp = spriteFor(s);
-  const c = el('canvas', 'bd-px');
+  const c = el('canvas', sp?.image ? 'bd-px bd-still' : 'bd-px');
   if (!sp) return c;
   c.width = sp.w;
   c.height = sp.h;
   const fit = Math.min(maxW / sp.w, maxH / sp.h);
   // Integer upscale keeps pixels crisp; a sprite bigger than its box (an anchor in a figure thumbnail) shrinks to fit.
-  const k = fit >= 1 ? Math.floor(fit) : fit;
+  // A still is ten times a sprite's size, so it snaps to the screen's own pixels instead.
+  const dpr = sp.image ? window.devicePixelRatio || 1 : 1;
+  const k = fit * dpr >= 1 ? Math.floor(fit * dpr) / dpr : fit;
   c.style.width = `${Math.floor(sp.w * k)}px`;
   c.style.height = `${Math.floor(sp.h * k)}px`;
   const ctx = c.getContext('2d');
@@ -272,7 +311,9 @@ function plateCanvas(s: ManualSighting, maxW: number, maxH: number, mode: 'sprit
     }
   };
   paint(0);
-  if (mode === 'sprite' && !reducedMotion()) live.add(() => paint(performance.now() / 1000));
+  if (sp.image) {
+    if (!isLoaded(sp.image)) sp.image.addEventListener('load', () => paint(0), { once: true });
+  } else if (mode === 'sprite' && !reducedMotion()) live.add(() => paint(performance.now() / 1000));
   return c;
 }
 
@@ -296,6 +337,8 @@ export class FieldManualBinder {
   private query = '';
   private live = new Set<() => void>();
   private raf = 0;
+  /** Each volume's chapters for what is logged now (which old pages Volume I lists depends on it). */
+  private chapters = new Map<VolumeId, Chapter[]>();
   private unsub: () => void;
   private returnFocusTo: HTMLElement | null = null;
 
@@ -414,6 +457,7 @@ export class FieldManualBinder {
       ev.preventDefault();
     });
     this.unsub = manualStore.subscribe(() => {
+      this.chapters.clear();
       if (!this.el.hidden) this.rebuild();
     });
   }
@@ -421,6 +465,12 @@ export class FieldManualBinder {
   dispose() {
     this.unsub();
     cancelAnimationFrame(this.raf);
+  }
+
+  private chaptersOf(vol: VolumeId): Chapter[] {
+    let c = this.chapters.get(vol);
+    if (!c) this.chapters.set(vol, (c = listedChapters(vol, (id) => manualStore.isFound(id))));
+    return c;
   }
 
   get isOpen(): boolean {
@@ -466,7 +516,7 @@ export class FieldManualBinder {
   private enterVolume(vol: VolumeId, place: BinderPlace = readPlace()) {
     enforce(isVolumeOpen(vol), `binder: Volume ${volume(vol).numeral} has no book yet`);
     this.vol = vol;
-    this.book = buildBook(vol, (l) => !manualStore.hasReached(l));
+    this.book = buildBook(vol, (l) => !manualStore.hasReached(l), this.chaptersOf(vol));
     const folio = place.pages[vol];
     this.at = Math.max(0, folio === undefined ? 0 : this.book.findIndex((s) => s.folios[0] === folio));
   }
@@ -508,9 +558,10 @@ export class FieldManualBinder {
       this.render();
       return;
     }
-    const folio = this.book[this.at]?.folios[0];
-    this.book = buildBook(this.vol, (l) => !manualStore.hasReached(l));
-    const i = this.book.findIndex((s) => s.folios[0] === folio);
+    // A page is the same page wherever it is now: logging an old one moves those after it along.
+    const { left, folios } = this.book[this.at]!;
+    this.book = buildBook(this.vol, (l) => !manualStore.hasReached(l), this.chaptersOf(this.vol));
+    const i = left.kind === 'plate' ? spreadOf(this.book, left.entry.id) : this.book.findIndex((s) => s.folios[0] === folios[0]);
     this.at = i >= 0 ? i : Math.min(this.at, this.book.length - 1);
     this.render();
   }
@@ -614,10 +665,10 @@ export class FieldManualBinder {
       spine.type = 'button';
       spine.disabled = !open;
       if (open) {
-        const found = chaptersOf(v.id)
+        const found = this.chaptersOf(v.id)
           .flatMap((c) => c.entries)
           .filter((e) => manualStore.isFound(e.id)).length;
-        const unread = chaptersOf(v.id).some((c) => c.entries.some((e) => manualStore.isUnread(e.id)));
+        const unread = this.chaptersOf(v.id).some((c) => c.entries.some((e) => manualStore.isUnread(e.id)));
         spine.setAttribute('aria-label', text('binder.shelf.spine-label', { numeral: v.numeral, title: volumeTitle(v.id) }));
         spine.append(
           el('span', 'bd-spine-label', 'Field Manual'),
@@ -651,7 +702,7 @@ export class FieldManualBinder {
       return;
     }
     const v = volume(this.vol);
-    const unread = chaptersOf(v.id).reduce((n, c) => n + c.entries.filter((e) => manualStore.isUnread(e.id)).length, 0);
+    const unread = this.chaptersOf(v.id).reduce((n, c) => n + c.entries.filter((e) => manualStore.isUnread(e.id)).length, 0);
     this.tabs.replaceChildren(
       note('to-shelf', `↥ ${text('binder.tabs.shelf')}`, text('binder.tabs.shelf-sub', { numeral: v.numeral }), () => this.toShelf(), false),
       note(
@@ -847,7 +898,7 @@ export class FieldManualBinder {
     const t = el('div', 'bd-titlepage');
     const v = volume(this.vol!);
     t.append(this.titleWordmark(), el('div', 'bd-t-sub', 'Field Manual'), el('div', 'bd-t-vol', text('binder.title.volume', { numeral: v.numeral, title: volumeTitle(v.id) })));
-    const n = chaptersOf(v.id)
+    const n = this.chaptersOf(v.id)
       .flatMap((c) => c.entries)
       .filter((e) => manualStore.isFound(e.id)).length;
     if (n) t.append(el('div', 'bd-pencil bd-pencil-block', text('binder.title.logged-count', { count: n })));
@@ -856,18 +907,18 @@ export class FieldManualBinder {
 
   private contentsLeaf(folio: string, side: 'l' | 'r'): Node[] {
     const table = el('div', 'bd-ct');
-    for (const c of chaptersOf(this.vol!)) {
+    for (const c of this.chaptersOf(this.vol!)) {
       const open = manualStore.hasReached(c.layer);
       const row = el('button', `bd-ct-row${open ? '' : ' sealed'}`);
       row.type = 'button';
       const name = el('span', 'bd-ct-name', open ? c.name : text('binder.contents.sealed', { name: c.name }));
       if (open) {
+        if (c.entries.some((e) => manualStore.isUnread(e.id))) name.append(el('i', 'bd-wetdot'));
         const boxes = el('span', 'bd-boxes');
         for (const e of c.entries) boxes.append(el('i', manualStore.isFound(e.id) ? 'on' : ''));
         name.append(boxes);
         // Volume II's Daily chapters hold only stubs: their pages are in Volume I.
         if (!c.entries.length && c.stubs.length && c.stubs.every((st) => st.home !== this.vol)) name.append(el('span', 'bd-ct-see', text('binder.contents.see-volume', { numeral: volume(c.stubs[0]!.home).numeral })));
-        if (c.entries.some((e) => manualStore.isUnread(e.id))) name.append(el('i', 'bd-wetdot'));
       }
       row.append(el('span', 'bd-ct-n', c.no), name, el('span', 'bd-ct-p', `${c.no}-1`));
       row.addEventListener('click', () => this.go(this.book.findIndex((s) => s.chapter === c.no)));
@@ -908,7 +959,7 @@ export class FieldManualBinder {
       const row = el('button', 'bd-ct-row stub');
       row.type = 'button';
       const away = st.home !== this.vol ? `, Vol. ${volume(st.home).numeral}` : '';
-      const homeNo = chaptersOf(st.home).find((x) => x.entries.includes(st.entry))!.no;
+      const homeNo = homeChapterNo(st.entry);
       row.append(
         el('span', 'bd-ct-n', ''),
         el('span', 'bd-ct-name bd-it', found ? text('binder.contents.stub-found', { name: st.entry.name, tag: `${manTag(st.entry)}${away}` }) : text('binder.contents.stub-unfound', { chapter: `${homeNo}${away}` })),
@@ -947,7 +998,9 @@ export class FieldManualBinder {
     const s = this.shown(e);
     const letter = (i: number) => String.fromCharCode(97 + i);
     const mount = el('div', 'bd-mount');
-    mount.append(plateCanvas(s, 260, 170, 'sprite', this.live));
+    // A 3D room's still is 150 × 120 at most: room for it at twice its size on a spread, a little less on a phone.
+    const [w, h] = !castKeyOf(s) ? [260, 170] : innerWidth > 720 ? [300, 240] : [260, 190];
+    mount.append(plateCanvas(s, w, h, 'sprite', this.live));
     const cap = el('div', 'bd-figcap');
     cap.append(el('b', '', `Figure ${folio}${letter(ds.indexOf(s))}.`), ` ${text('binder.plate.caption', { name: e.name, layer: LAYER_NAME.get(s.layer) ?? s.layer })}`);
     const strip = el('div', 'bd-figrow');
@@ -971,7 +1024,10 @@ export class FieldManualBinder {
     const rate = formatRate(shownRate(e, s));
     const rar = el('div', 'bd-pencil bd-rarity');
     const perRate = (r: string) => (homeVolume(e).per === 'runs' ? text('binder.plate.rate-runs', { rate: r }) : text('binder.plate.rate-days', { rate: r }));
-    rar.append(el('span', `bd-hl hl-${e.rarity}`, meta.label.toLowerCase()), sqSep(), rate ? perRate(rate) : text('binder.plate.rate-questions'));
+    // The 3D rooms' cast and props have no measured share: the tier word stands alone.
+    rar.append(el('span', `bd-hl hl-${e.rarity}`, meta.label.toLowerCase()));
+    if (s.topicId) rar.append(sqSep(), text('binder.plate.rate-questions'));
+    else if (rate) rar.append(sqSep(), perRate(rate));
     return this.frame(tag, folio, side, [mount, cap, strip, rar]);
   }
 
@@ -1134,15 +1190,20 @@ export class FieldManualBinder {
     }
     body.push(...this.sec('DESCRIPTION', e.blurb, ' ', e.note));
     if (e.bugs) body.push(...this.sec('BUGS', e.bugs));
-    if (e.seeAlso?.length) {
+    // Only pages this binder holds: an old one the Daily can't meet, and nobody has logged, has no page to turn to.
+    const also = (e.seeAlso ?? []).map((id) => {
+      const other = manualEntryById(id);
+      enforce(other, `binder: ${e.id} sees also unknown entry ${id}`);
+      return other;
+    });
+    const listed = also.filter((x) => isListed(x, (id) => manualStore.isFound(id)));
+    if (listed.length) {
       const sa = el('span');
-      e.seeAlso.forEach((id, i) => {
-        const other = manualEntryById(id);
-        enforce(other, `binder: ${e.id} sees also unknown entry ${id}`);
+      listed.forEach((other, i) => {
         if (i) sa.append(', ');
         const a = el('button', 'bd-link', manTag(other));
         a.type = 'button';
-        a.addEventListener('click', () => this.goToEntry(id, homeVolume(other).id));
+        a.addEventListener('click', () => this.goToEntry(other.id, homeVolume(other).id));
         sa.append(a);
       });
       body.push(...this.sec('SEE ALSO', sa));
@@ -1179,7 +1240,7 @@ export class FieldManualBinder {
 
   private buildIndexEntries(): ManualEntry[] {
     const q = this.query.toLowerCase();
-    return chaptersOf(this.vol!)
+    return this.chaptersOf(this.vol!)
       .flatMap((c) => c.entries)
       .filter((e) => manualStore.isFound(e.id))
       .sort((a, b) => a.name.localeCompare(b.name, undefined, { sensitivity: 'base' }))
@@ -1246,7 +1307,7 @@ export class FieldManualBinder {
       leftBody.querySelector('.bd-idx')?.replaceWith(this.buildIndexTable(entries.slice(0, mid)));
       leftBody.querySelector('.bd-blank-sub')?.remove();
       if (!entries.length) {
-        const anyFound = chaptersOf(this.vol!).some((c) => c.entries.some((e) => manualStore.isFound(e.id)));
+        const anyFound = this.chaptersOf(this.vol!).some((c) => c.entries.some((e) => manualStore.isFound(e.id)));
         leftBody.append(el('p', 'bd-blank-sub', anyFound ? text('binder.index.no-match') : text('binder.index.empty')));
       }
     }
@@ -1276,7 +1337,7 @@ export class FieldManualBinder {
     }
     body.push(this.buildIndexTable(mine));
     if (half === 0 && !entries.length) {
-      const anyFound = chaptersOf(this.vol!).some((c) => c.entries.some((e) => manualStore.isFound(e.id)));
+      const anyFound = this.chaptersOf(this.vol!).some((c) => c.entries.some((e) => manualStore.isFound(e.id)));
       body.push(el('p', 'bd-blank-sub', anyFound ? text('binder.index.no-match') : text('binder.index.empty')));
     }
     return this.frame('INDEX', folio, side, body);

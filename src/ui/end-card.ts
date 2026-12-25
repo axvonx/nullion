@@ -108,7 +108,8 @@ export interface EndlessHook {
   resume: boolean;
   /** The best run's depth, and whether the run just ended set it. */
   best: { depth: number; isNew: boolean } | null;
-  enter(): void;
+  /** Press on it; `returned` when the player is back on this card without having gone anywhere. */
+  enter(returned: () => void): void;
   back(): void;
 }
 
@@ -626,10 +627,15 @@ export class EndCard {
         // Just for fun: the button fades to white and the white grows from it to fill the screen, then the run
         // starts (straight away under reduced motion).
         btn.disabled = true;
-        if (reducedMotion()) return hook.enter();
+        const returned = () => {
+          btn.disabled = false;
+          btn.classList.remove('lit');
+          btn.focus({ preventScroll: true });
+        };
+        if (reducedMotion()) return hook.enter(returned);
         btn.classList.add('lit');
         window.setTimeout(() => whiteOutFrom(btn), ENTER_GLOW_MS * 0.4);
-        window.setTimeout(() => hook.enter(), ENTER_GLOW_MS);
+        window.setTimeout(() => hook.enter(returned), ENTER_GLOW_MS);
       };
       btn.hidden = false;
     }

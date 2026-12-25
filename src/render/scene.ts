@@ -6,9 +6,9 @@ import { look, reducedMotion } from '../looks';
 import { enforce } from '../core/enforce';
 import { FONT, SEAM_H, hash, type Art, type Band } from './art-common';
 import { LAYER_ART_V4, ensureWorldV4, prewarmNextBand, setActiveTopicV4, setEntityWarp } from './art-v4';
-import { Collectibles } from './collectibles';
+import { Collectibles, type ManualTarget } from './collectibles';
 import { CritterSystem } from './critters';
-import { MANUAL_RARITIES, manualEntryById, manualStore } from '../game/manual';
+import { MANUAL_RARITIES, entryForCast, manualEntryById, manualStore } from '../game/manual';
 import { tagsForQuestion } from './v4/topics';
 import { FAR_F } from './v4/place';
 import type { WorldSpecV4 } from './v4/world';
@@ -102,8 +102,22 @@ export const FORM_STYLE: Record<CursorForm, { fill: string; outline: string; alp
   bit: { fill: '#ffffff', outline: '#000000', alpha: 1, blink: false },
 };
 
-/** Draws the whole world in place of the 2D layers (the 3D rooms' dive, a debug build's trial: src/debug/world3d.ts). */
+/** Somebody or something of a backdrop's, in scene pixels: `key` names it in its room (src/render/world3d/cast.json). */
+export interface BackdropHit {
+  key: string;
+  layer: LayerId;
+  x: number;
+  y: number;
+  w: number;
+  h: number;
+}
+
+/** Draws the whole world in place of the 2D layers: the daily's 3D rooms (src/render/world3d/). */
 export interface Backdrop {
+  /** It is playing an entrance of its own. */
+  readonly entering: boolean;
+  /** What is at a point of the canvas, if anything. */
+  hit(sx: number, sy: number): BackdropHit | undefined;
   /** Paint the world for this frame over the whole canvas. False: not ready for this depth, the 2D world draws. */
   draw(ctx: CanvasRenderingContext2D, f: { W: number; H: number; depth: number; dt: number; frozen: boolean; reduced: boolean; mode: StackMode }): boolean;
 }
@@ -470,7 +484,7 @@ export class Scene {
     this.canvas.addEventListener('pointermove', (ev) => {
       const pt = toScene(ev);
       this.hoverScene = pt;
-      const hit = pt ? this.collectibles.hit(pt.x, pt.y, this.vignette.on) : undefined;
+      const hit = pt ? this.specimenAt(pt.x, pt.y) : undefined;
       this.canvas.style.cursor = hit ? 'pointer' : '';
     });
     this.canvas.addEventListener('pointerleave', () => {
@@ -481,7 +495,7 @@ export class Scene {
       if (ev.button !== 0) return;
       const pt = toScene(ev);
       if (!pt) return;
-      const hit = this.collectibles.hit(pt.x, pt.y, this.vignette.on);
+      const hit = this.specimenAt(pt.x, pt.y);
       if (!hit) return;
       // Don't steal focus from the answer input while logging a background specimen!
       ev.preventDefault();
@@ -520,6 +534,14 @@ export class Scene {
       });
       if (res.isNewEntry || res.isNewLayer) sound.suggest(hit.layer);
     });
+  }
+
+  /** What the player would log by clicking here: the 2D world's props and critters, or the 3D rooms'. */
+  private specimenAt(x: number, y: number): ManualTarget | undefined {
+    if (!this.backdropOn) return this.collectibles.hit(x, y, this.vignette.on);
+    const hit = this.vignette.on ? undefined : this.backdrop?.hit(x, y);
+    const found = hit && entryForCast(hit.key, hit.layer);
+    return hit && found ? { x: hit.x, y: hit.y, w: hit.w, h: hit.h, entryId: found.entry.id, layer: found.layer } : undefined;
   }
 
   /** Copy a prop's pixels off the frame for its snapshot (see the catch-toast pass in drawOverlays). */
@@ -1406,7 +1428,7 @@ export class Scene {
   /** Layer bands with their critters, the boundaries between them, and the rain. */
   private drawWorld(f: Frame) {
     const { dt, reduced, W, H, ctx, stack, kernelIdx, layerIdx, worldFrozen, camY, band, art } = f;
-    this.backdropOn = this.backdrop?.draw(ctx, { W, H, depth: this.depth, dt, frozen: worldFrozen, reduced, mode: this.stackMode }) ?? false;
+    this.backdropOn = this.backdrop?.draw(ctx, { W, H, depth: this.depth, dt, frozen: this.fx.freeze || this.fx.hang, reduced, mode: this.stackMode }) ?? false;
     if (this.backdropOn) {
       this.subPx = 0; // the backdrop moves its own picture: the canvas itself stays put
       sound.setHum(null);
@@ -1630,6 +1652,8 @@ export class Scene {
     }
 
     // 9. Boundary crossing effects (never under reduced motion; set only when motion is full).
+    // a room's own way down is its entrance: no second effect over it
+    if (this.backdropOn && this.backdrop?.entering) this.cross = undefined;
     const cr = this.cross;
     if (cr) {
       const p = (now - cr.start) / CROSS_MS[cr.fx];
@@ -2074,7 +2098,7 @@ export class Scene {
       });
     };
 
-    const hit = this.hoverScene ? this.collectibles.hit(this.hoverScene.x, this.hoverScene.y, this.vignette.on) : undefined;
+    const hit = this.hoverScene ? this.specimenAt(this.hoverScene.x, this.hoverScene.y) : undefined;
     if (hit) {
       const entry = manualEntryById(hit.entryId);
       if (entry) {

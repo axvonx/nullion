@@ -31,6 +31,7 @@ export const KEY_NAMES = [
   'settings',
   'looks.4',
   'intro.seen', // the first-run intro has played (docs/intro.md)
+  'world.still', // this machine could not carry the 3D rooms: still pictures until that day (src/render/world3d/)
   'void.entered', // the player has been through "Here goes Nothing" (docs/void.md); the debug build only, for now
   // Debug builds only (the inspector's own state).
   'view',

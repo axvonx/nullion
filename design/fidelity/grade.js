@@ -301,27 +301,26 @@ function adjPixel(c, a) {
 // The frame size the grade runs at: the game's (W x H) unless the page's pixel size sets a finer one for a version
 // that can draw finer (3T). GS: frame pixels per game pixel; settings given in game pixels scale by it.
 let GW = W, GH = H, GS = 1, BW = Math.ceil(W / 4), BH = Math.ceil(H / 4);
-function gradeSize(w, h) {
-  if (!(Number.isInteger(w) && Number.isInteger(h) && w >= W && h >= H)) throw new Error(`grade size ${w}x${h}: want whole numbers at least the game's ${W}x${H}`);
-  GW = w; GH = h; GS = w / W; BW = Math.ceil(w / 4); BH = Math.ceil(h / 4);
+function gradeSize(w, h, gs = null) { // gs: for a frame of another shape (the phone's), its pixels per game pixel
+  if (!(Number.isInteger(w) && Number.isInteger(h) && (gs || (w >= W && h >= H)))) throw new Error(`grade size ${w}x${h}: want whole numbers at least the game's ${W}x${H}`);
+  GW = w; GH = h; GS = gs ?? w / W; BW = Math.ceil(w / 4); BH = Math.ceil(h / 4);
 }
+const CELLS = new Map(), cellsOf = () => { const k = GW + ' ' + GH; let n = CELLS.get(k); if (!n) { n = new Float32Array(BW * BH); for (let y = 0; y < GH; y++) for (let x = 0; x < GW; x++) n[(y >> 2) * BW + (x >> 2)]++; CELLS.set(k, n); } return n; }; // how many pixels each block has
 function lowRes(src, pick) { // 4x4 blocks: average of the colour times pick(r,g,b)
-  const out = new Float32Array(BW * BH * 3), n = new Float32Array(BW * BH);
-  for (let y = 0; y < GH; y++) for (let x = 0; x < GW; x++) {
-    const i = (y * GW + x) * 3, j = ((y >> 2) * BW + (x >> 2)), w = pick(src[i], src[i + 1], src[i + 2]);
-    out[j * 3] += src[i] * w; out[j * 3 + 1] += src[i + 1] * w; out[j * 3 + 2] += src[i + 2] * w; n[j]++;
+  const out = new Float32Array(BW * BH * 3), n = cellsOf();
+  for (let y = 0, i = 0; y < GH; y++) for (let x = 0, o = (y >> 2) * BW; x < GW; x++, i += 3) {
+    const w = pick(src[i], src[i + 1], src[i + 2]); if (w === 0) continue;
+    const j = (o + (x >> 2)) * 3; out[j] += src[i] * w; out[j + 1] += src[i + 1] * w; out[j + 2] += src[i + 2] * w;
   }
   for (let j = 0; j < BW * BH; j++) for (let c = 0; c < 3; c++) out[j * 3 + c] /= n[j];
   return out;
 }
 function blurLow(b, passes) {
-  const t = new Float32Array(b.length);
-  for (let p = 0; p < passes; p++) for (const [dx, dy] of [[1, 0], [0, 1]]) {
-    for (let y = 0; y < BH; y++) for (let x = 0; x < BW; x++) for (let c = 0; c < 3; c++) {
-      let s = 0, n = 0;
-      for (let k = -2; k <= 2; k++) { const xx = x + dx * k, yy = y + dy * k; if (xx < 0 || yy < 0 || xx >= BW || yy >= BH) continue; s += b[(yy * BW + xx) * 3 + c]; n++; }
-      t[(y * BW + x) * 3 + c] = s / n;
-    }
+  const t = new Float32Array(b.length), W3 = BW * 3;
+  for (let p = 0; p < passes; p++) for (let down = 0; down < 2; down++) {
+    const st = down ? W3 : 3;
+    for (let y = 0, i = 0; y < BH; y++) for (let x = 0; x < BW; x++) { const at = down ? y : x, l = Math.max(-2, -at), h = Math.min(2, (down ? BH : BW) - 1 - at), n = h - l + 1;
+      for (let c = 0; c < 3; c++, i++) { let s = 0; for (let k = l, j = i + l * st; k <= h; k++, j += st) s += b[j]; t[i] = s / n; } }
     b.set(t);
   }
   return b;
@@ -331,7 +330,13 @@ const sampleLow = (b, x, y, c) => {
   const x0 = fx | 0, y0 = fy | 0, ax = fx - x0, ay = fy - y0, i = (y0 * BW + x0) * 3 + c;
   return (b[i] * (1 - ax) + b[i + 3] * ax) * (1 - ay) + (b[i + BW * 3] * (1 - ax) + b[i + BW * 3 + 3] * ax) * ay;
 };
-function bloom(f, p, mask, w) { const b = glowOf(f, p, mask, w); for (let y = 0; y < GH; y++) for (let x = 0; x < GW; x++) for (let c = 0; c < 3; c++) f[(y * GW + x) * 3 + c] += sampleLow(b, x, y, c) * p.strength; }
+function bloom(f, p, mask, w) { // sampleLow() at every pixel, its places worked out once a column and a row, and skipped where nothing glows
+  const b = glowOf(f, p, mask, w), X = new Int32Array(GW), AX = new Float64Array(GW), W3 = BW * 3; for (let x = 0; x < GW; x++) { const fx = Math.max(0, Math.min(BW - 1.001, (x + 0.5) / 4 - 0.5)); X[x] = fx | 0; AX[x] = fx - X[x]; }
+  const on = new Uint8Array(BW * BH); for (let j = 0; j < BW * BH; j++) on[j] = b[j * 3] || b[j * 3 + 1] || b[j * 3 + 2] ? 1 : 0;
+  for (let y = 0, j = 0; y < GH; y++) { const fy = Math.max(0, Math.min(BH - 1.001, (y + 0.5) / 4 - 0.5)), y0 = fy | 0, ay = fy - y0, by = 1 - ay;
+    for (let x = 0; x < GW; x++, j += 3) { const q = y0 * BW + X[x]; if (!(on[q] | on[q + 1] | on[q + BW] | on[q + BW + 1])) continue; const i = q * 3, n = i + W3, ax = AX[x], bx = 1 - ax;
+      f[j] += ((b[i] * bx + b[i + 3] * ax) * by + (b[n] * bx + b[n + 3] * ax) * ay) * p.strength; f[j + 1] += ((b[i + 1] * bx + b[i + 4] * ax) * by + (b[n + 1] * bx + b[n + 4] * ax) * ay) * p.strength; f[j + 2] += ((b[i + 2] * bx + b[i + 5] * ax) * by + (b[n + 2] * bx + b[n + 5] * ax) * ay) * p.strength; } }
+}
 /** Bloom's blurred glow (low resolution). With over on, applyGrade adds it after the palette snap, so the glow keeps
  * colours the scene's palette lacks (owner, round 12, Interrupts: "yes" to a lamp glow outside the palette). */
 function glowOf(f, p, mask, w) {
@@ -419,15 +424,30 @@ function warp(f, w, dxOf, dyOf) {
     const j = (yy * GW + xx) * 3; f[i * 3] = src[j]; f[i * 3 + 1] = src[j + 1]; f[i * 3 + 2] = src[j + 2];
   }
 }
-function applyEffects(f, fx0, t, o, out) {
-  // settings in game pixels, at this frame's size
-  const fx = GS === 1 ? fx0 : Object.fromEntries(Object.entries(fx0).map(([k, v]) => {
+const SHADES = new Map();
+function shadeAt(fx, x, y) {
+  let m = 1;
+  if (fx.scanlines && y % fx.scanlines.spacing === fx.scanlines.spacing - 1) m *= 1 - fx.scanlines.opacity;
+  if (fx.vignette) {
+    const v = fx.vignette, d = Math.sqrt(((x + 0.5 - GW / 2) / (GW / 2)) ** 2 + ((y + 0.5 - GH / 2) / (GH / 2)) ** 2), u = clamp01((d - v.radius) / v.softness);
+    m *= 1 - v.strength * u * u * (3 - 2 * u);
+  }
+  return m;
+}
+/** The settings, given in game pixels, at this frame's size. */
+const sizedFx = (fx0) => GS === 1 ? fx0 : Object.fromEntries(Object.entries(fx0).map(([k, v]) => {
     const u = { ...v }, sc = (n, round) => { if (n in u) u[n] = round ? Math.max(1, Math.round(u[n] * GS)) : u[n] * GS; };
     ({ haze: () => { sc('amp'); sc('wave'); sc('rise'); }, ripple: () => { sc('amp'); sc('wave'); }, aberration: () => sc('px', true),
       grain: () => sc('size', true), flare: () => { sc('x'); sc('y'); }, glitch: () => { sc('size', true); sc('shift'); }, scanlines: () => sc('spacing', true) })[k]?.();
     return [k, u];
   }));
-  const reg = (k) => { const r = regionWeight(k, fx[k], o); out.regions[k] = r.w; if (r.note) out.notes[k] = r.note; return r.w; };
+/** Scanlines and vignette: the same in every picture of a size. */
+function shadesOf(fx) {
+  const key = JSON.stringify([GW, GH, fx.scanlines, fx.vignette]); let M = SHADES.get(key);
+  if (!M) { if (SHADES.size > 3) SHADES.clear(); SHADES.set(key, (M = new Float64Array(GW * GH).map((_, i) => shadeAt(fx, i % GW, (i / GW) | 0)))); } return M;
+}
+function applyEffects(f, fx0, t, o, out) {
+  const fx = sizedFx(fx0), reg = (k) => { const r = regionWeight(k, fx[k], o); out.regions[k] = r.w; if (r.note) out.notes[k] = r.note; return r.w; };
   if (fx.bloom) { const w = fx.bloom.region.mode === 'all' ? null : reg('bloom'); if (fx.bloom.over) out.glow = glowOf(f, fx.bloom, o.mask, w); else bloom(f, fx.bloom, o.mask, w); }
   if (fx.flare) flare(f, fx.flare, o.mask);
   if (fx.haze) {
@@ -466,14 +486,14 @@ function applyEffects(f, fx0, t, o, out) {
       }
     }
   }
+  if (!fx.grain) {
+    if (!fx.scanlines && !fx.vignette) return;
+    const M = shadesOf(fx); for (let i = 0, j = 0; i < M.length; i++, j += 3) { const m = M[i]; if (m !== 1) { f[j] = f[j] * m; f[j + 1] = f[j + 1] * m; f[j + 2] = f[j + 2] * m; } }
+    return;
+  }
   const frame = fx.grain?.animated ? Math.floor(t * 12) : 0, gs = fx.grain?.size ?? 1;
   for (let y = 0; y < GH; y++) for (let x = 0; x < GW; x++) {
-    const i = (y * GW + x) * 3; let m = 1, add = 0;
-    if (fx.scanlines && y % fx.scanlines.spacing === fx.scanlines.spacing - 1) m *= 1 - fx.scanlines.opacity;
-    if (fx.vignette) {
-      const v = fx.vignette, d = Math.sqrt(((x + 0.5 - GW / 2) / (GW / 2)) ** 2 + ((y + 0.5 - GH / 2) / (GH / 2)) ** 2), u = clamp01((d - v.radius) / v.softness);
-      m *= 1 - v.strength * u * u * (3 - 2 * u);
-    }
+    const i = (y * GW + x) * 3; const m = shadeAt(fx, x, y); let add = 0;
     if (fx.grain) add = (hash2(Math.floor(x / gs) + frame * 131, Math.floor(y / gs) + frame * 71) - 0.5) * 2 * fx.grain.amount;
     if (m !== 1 || add) for (let c = 0; c < 3; c++) f[i + c] = f[i + c] * m + add;
   }
@@ -493,20 +513,75 @@ function nearestAt(pc, pal, key) {
 const MEMO = { sig: null, at: new Int32Array(65536), v: new Float32Array(65536 * 3) };
 /**
  * Grade a GW x GH canvas in place. o: { t, mask (1 = prop pixel: not graded, never in a region; or null), palette (array
- * of [r,g,b]; also the cache key, so keep the same array for the same shot), mat ({ ramp: per-pixel ramp id, names:
+ * of [r,g,b]; also the cache key, so keep the same array for the same shot), colours (number() of these pixels, or none), mat ({ ramp: per-pixel ramp id, names:
  * ramp names by id }) }. Returns the scoped effects whose materials were not in view (they used their band).
  */
 function applyGrade(canvas, G, o) {
   checkGrade(G, 'applyGrade');
   if (gradePlain(G)) return { notes: {}, regions: {} };
   if (canvas.width !== GW || canvas.height !== GH) throw new Error(`grade wants a ${GW}x${GH} frame, got ${canvas.width}x${canvas.height}`);
-  const g = canvas.getContext('2d', { willReadFrequently: true }), img = g.getImageData(0, 0, GW, GH), d = img.data;
+  const g = canvas.getContext('2d', { willReadFrequently: true }), img = g.getImageData(0, 0, GW, GH), out = gradeData(img.data, G, o);
+  g.putImageData(img, 0, 0); return out;
+}
+// A picture has few colours, so each gets a number the first time it is seen, and everything the grade works out is kept by number:
+//   q[k] the colour as a pixel's own 32 bits hold it (blue high), arr[k] the same as [r, g, b], idx[i] the number of pixel i of the last picture
+//   v[k * 3 ..] the colour graded (for the grade `sig`, the first `n` colours), px[k * 16 + place] what it ends as in each of the dither's 16 places, 0 = not worked out yet
+//   near[key] the palette's nearest colour for a 15-bit key, 0 = not looked up yet (px and near are for the first `np` colours of the palette `pal`)
+const newColours = () => ({ arr: [], q: new Uint32Array(2048), at: new Uint16Array(65536), idx: new Uint16Array(0), v: new Float32Array(2048 * 3), px: new Uint32Array(2048 * 16), near: new Uint32Array(32768), sig: null, n: 0, pal: null, np: 0 });
+/** Numbers the colours of a picture's pixels (RGBA). The list only grows. */
+function number(C, d) {
+  const px = new Uint32Array(d.buffer, d.byteOffset, d.length >> 2), n = px.length, { at, arr } = C; if (C.idx.length !== n) C.idx = new Uint16Array(n); const idx = C.idx; let { q: Q } = C, last = -1, k = 0; // k: the number + 1
+  for (let i = 0; i < n; i++) { const q = px[i] & 0xffffff;
+    if (q !== last) { last = q; let s = Math.imul(q, 0x9E3779B1) >>> 16; while ((k = at[s]) !== 0 && Q[k - 1] !== q) s = (s + 1) & 65535;
+      if (k === 0) { if (arr.length >= 60000) throw new Error('grade: over 60000 colours'); if (arr.length === Q.length) { for (const f of ['q', 'v', 'px']) { const was = C[f]; (C[f] = new was.constructor(was.length * 2)).set(was); } Q = C.q; } Q[arr.length] = q; arr.push([q & 255, (q >> 8) & 255, q >> 16]); k = at[s] = arr.length; } }
+    idx[i] = k - 1; }
+  return C;
+}
+let OWN = null; // the numbers of pictures that come without (their palette is another list)
+const F255 = Float32Array.from({ length: 256 }, (_, v) => v / 255), BAYER11 = BAYER.map((b) => b * 0.11), five = (v) => { const r = Math.round(v * 31); return r < 0 ? 0 : r > 31 ? 31 : r; };
+/** The layer's key colour: the frame's saturation-weighted mean, at full value. Added up pixel by pixel, as gradeData does under a mask: another order would round otherwise. */
+function tintKey(C) {
+  const n = C.arr.length, T = new Float64Array(n * 4), { idx, q: Q } = C; let r = 0, g = 0, b = 0, w = 0;
+  for (let k = 0; k < n; k++) { const p = Q[k], x = F255[p & 255], y = F255[(p >> 8) & 255], z = F255[p >> 16], mx = Math.max(x, y, z), mn = Math.min(x, y, z), q = mx > 0 ? ((mx - mn) / mx) ** 2 * mx : 0; T[k * 4] = x * q; T[k * 4 + 1] = y * q; T[k * 4 + 2] = z * q; T[k * 4 + 3] = q; }
+  for (let i = 0; i < idx.length; i++) { const k = idx[i] * 4; r += T[k]; g += T[k + 1]; b += T[k + 2]; w += T[k + 3]; }
+  const m = Math.max(r, g, b, 1e-6); return w > 1e-3 ? [r / m, g / m, b / m] : [1, 1, 1];
+}
+/** Brings the colours' tables up to this grade and palette. */
+function gradeColours(C, G, key, pal) {
+  const sig = JSON.stringify([G.preset, G.adj, key]); if (C.sig !== sig) { C.sig = sig; C.n = 0; }
+  if (C.n === 0 || C.pal !== pal || C.np !== pal.length) { C.pal = pal; C.np = pal.length; C.px.fill(0); C.near.fill(0); } // a grown palette may hold a nearer colour
+  for (const { q, v } = C; C.n < C.arr.length; C.n++) { const p = q[C.n], c = adjPixel(gradePixel(G.preset, F255[p & 255], F255[(p >> 8) & 255], F255[p >> 16], key, G.adj.dim), G.adj); v[C.n * 3] = c[0]; v[C.n * 3 + 1] = c[1]; v[C.n * 3 + 2] = c[2]; }
+}
+const nearPx = (C, pc, key) => { const k = C.pal[nearestAt(pc, C.pal, key)]; return (C.near[key] = (0xff000000 | (k[2] << 16) | (k[1] << 8) | k[0]) >>> 0); };
+/** The common case: what a pixel becomes hangs on its colour and its place alone. */
+function swapColours(d, C, pc) {
+  const px32 = new Uint32Array(d.buffer, d.byteOffset, GW * GH), { idx, px, v, near } = C;
+  for (let y = 0, i = 0; y < GH; y++) { const row = (y & 3) * 4;
+    for (let x = 0; x < GW; x++, i++) { const e = idx[i] * 16 + row + (x & 3); let c = px[e];
+      if (c === 0) { const b = BAYER11[row + (x & 3)], m = idx[i] * 3, key = (five(v[m] + b) << 10) | (five(v[m + 1] + b) << 5) | five(v[m + 2] + b); c = px[e] = near[key] || nearPx(C, pc, key); }
+      px32[i] = c; } }
+}
+/** The same under scanlines and a vignette (M: how much light each pixel keeps). */
+function swapShaded(d, C, pc, M) {
+  const px32 = new Uint32Array(d.buffer, d.byteOffset, GW * GH), { idx, v, near } = C, fr = Math.fround;
+  for (let y = 0, i = 0; y < GH; y++) { const row = (y & 3) * 4;
+    for (let x = 0; x < GW; x++, i++) { const b = BAYER11[row + (x & 3)], j = idx[i] * 3, m = M[i], key = (five(fr(v[j] * m) + b) << 10) | (five(fr(v[j + 1] * m) + b) << 5) | five(fr(v[j + 2] * m) + b); px32[i] = near[key] || nearPx(C, pc, key); } }
+}
+function gradedFloats(f, C) { const { idx, v } = C, n = GW * GH; for (let i = 0, j = 0; i < n; i++, j += 3) { const m = idx[i] * 3; f[j] = v[m]; f[j + 1] = v[m + 1]; f[j + 2] = v[m + 2]; } }
+/** applyGrade on the pixels themselves (RGBA, GW x GH), in place. */
+function gradeData(d, G, o) {
+  checkGrade(G, 'applyGrade');
+  if (gradePlain(G)) return { notes: {}, regions: {} };
   if (!o.palette?.length) throw new Error('grade: no palette');
   let pc = PAL_CACHE.get(o.palette);
   if (!pc) { pc = newLut(); PAL_CACHE.set(o.palette, pc); }
   if (pc.size !== o.palette.length) { pc.size = o.palette.length; pc.key = null; }
-  const f = new Float32Array(GW * GH * 3);
-  for (let i = 0, p = 0, j = 0; i < GW * GH; i++, p += 4, j += 3) { f[j] = d[p] / 255; f[j + 1] = d[p + 1] / 255; f[j + 2] = d[p + 2] / 255; }
+  const byColour = !o.mask, fxs = Object.keys(G.fx); let C = null; // what a colour becomes hangs on the colour alone
+  if (byColour) { C = o.colours; if (!C) { if (!OWN || OWN.arr.length > 30000) OWN = newColours(); C = number(OWN, d); } if (G.preset === 'tint' && !pc.key) pc.key = tintKey(C); gradeColours(C, G, pc.key, o.palette); }
+  if (byColour && G.keep && fxs.every((k) => k === 'scanlines' || k === 'vignette')) { if (fxs.length) swapShaded(d, C, pc, shadesOf(sizedFx(G.fx))); else swapColours(d, C, pc); return { notes: {}, regions: {} }; }
+  const N3 = GW * GH * 3, f = FLOATS.length === N3 ? FLOATS : (FLOATS = new Float32Array(N3)); // every value is written below
+  if (byColour && (G.preset !== 'game' || !adjPlain(G))) gradedFloats(f, C);
+  else { for (let i = 0, p = 0, j = 0; i < GW * GH; i++, p += 4, j += 3) { f[j] = d[p] / 255; f[j + 1] = d[p + 1] / 255; f[j + 2] = d[p + 2] / 255; }
   if (G.preset !== 'game' || !adjPlain(G)) {
     if (G.preset === 'tint' && !pc.key) { // the layer's key colour: the frame's saturation-weighted mean, at full value
       const s = [0, 0, 0]; let w = 0;
@@ -524,14 +599,14 @@ function applyGrade(canvas, G, o) {
       if (at[h] !== q) { const c = adjPixel(gradePixel(G.preset, f[j], f[j + 1], f[j + 2], pc.key, G.adj.dim), G.adj); at[h] = q; v[m] = c[0]; v[m + 1] = c[1]; v[m + 2] = c[2]; }
       f[j] = v[m]; f[j + 1] = v[m + 1]; f[j + 2] = v[m + 2];
     }
-  }
+  } }
   const out = { notes: {}, regions: {} };
   applyEffects(f, G.fx, o.t ?? 0, o, out);
   const pal = o.palette, { lut, seen } = pc, np = pal.length;
   if (G.keep && !out.glow) { for (let y = 0, i = 0, p = 0; y < GH; y++) for (let x = 0; x < GW; x++, i += 3, p += 4) { // the common case, in one go
     const b = BAYER[(y & 3) * 4 + (x & 3)] * 0.11, r = Math.round((f[i] + b) * 31), gg = Math.round((f[i + 1] + b) * 31), bl = Math.round((f[i + 2] + b) * 31), key = ((r < 0 ? 0 : r > 31 ? 31 : r) << 10) | ((gg < 0 ? 0 : gg > 31 ? 31 : gg) << 5) | (bl < 0 ? 0 : bl > 31 ? 31 : bl), c = pal[seen[key] === np ? lut[key] : nearestAt(pc, pal, key)];
     d[p] = c[0]; d[p + 1] = c[1]; d[p + 2] = c[2]; }
-    g.putImageData(img, 0, 0); return out; }
+    return out; }
   for (let y = 0; y < GH; y++) for (let x = 0; x < GW; x++) {
     const i = y * GW + x, p = i * 4;
     if (G.keep) {
@@ -543,9 +618,9 @@ function applyGrade(canvas, G, o) {
     if (out.glow) for (let c = 0; c < 3; c++) d[p + c] = Math.min(255, d[p + c] + Math.round(sampleLow(out.glow, x, y, c) * G.fx.bloom.strength * 255));
   }
   delete out.glow;
-  g.putImageData(img, 0, 0);
   return out;
 }
+let FLOATS = new Float32Array(0);
 /** The palette a shot re-snaps to: the compiled ramps' colours, plus the colours of drawn props (mask) in the frame. */
 function gradePalette(RC, canvas, mask) {
   const set = new Set(RC.palette);

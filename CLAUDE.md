@@ -34,7 +34,7 @@ Game-version rules (owner, 2026-11-30; versioning had stalled because "release-w
 - `npm run build:debug`: same, with the debug menu, into `dist-debug/`.
 - `npm run hooks` (once per clone): installs `scripts/hooks/pre-push`, which refuses a push whose `bank/index.md` doesn't match the commit's own bank files (it checks the commit in a throwaway worktree, not your working tree).
 - `npm run review`: the review surface for the `REVIEW-*.md` sheets (`review/`, http://127.0.0.1:4871); it writes ticks and `owner:` lines into the sheets (`docs/review-sheets.md`). `npm run naming`: the naming desk (http://127.0.0.1:4870).
-- Debug deep links: `?depth=N` opens scroll-only mode parked at depth N. `?look.<slot>=<value>` sets a look (saved like the menu does), e.g. `?look.rain=hex`. The world art is v4 only: a seeded world of hand-drawn entities (`src/render/art-v4.ts` + `src/render/v4/`); shared canvas helpers (`hash`, `Band`, `FONT`, the `Seam` type) live in `src/render/art-common.ts`; what each layer looks like is in `src/layers/` (see `docs/world.md`).
+- Debug deep links: `?depth=N` opens scroll-only mode parked at depth N. `?look.<slot>=<value>` sets a look (saved like the menu does), e.g. `?look.rain=hex`. The daily is drawn as 3D rooms (`docs/world3d.md`), Endless as the seeded 2D v4 world (`docs/world.md`).
 - More debug links: `?seed=N` pins v4's world seed; `?perf=1` times 120 scene frames and writes `PERF avg/p95/max` into the title and a box on the page (headless only schedules frames for screenshots, and virtual time freezes `performance.now()`, so measure over the DevTools protocol in real time).
 
 ## Locked design decisions
@@ -77,6 +77,7 @@ Game-version rules (owner, 2026-11-30; versioning had stalled because "release-w
 
 ## Where things live (read the doc before working in that area)
 
+- `docs/world3d.md`: the daily's 3D rooms: living rooms and stills, the fall, packing (`scripts/world3d/`), the Endless sign.
 - `docs/world.md`: layers (`src/layers/`, one `LayerArt` module each, adding a layer), the v4 world (entities, placement, seeding, critters), render and HUD parts.
 - `docs/debug.md`: the debug inspector: registry, entries, pins, the Now diff, adding a control or demo, shortcuts, phone layout.
 - `docs/gameplay-ui.md`: looks (`LOOK_SLOTS`), reduced motion, the end card, in-play animation (title, dives, tier reactions, reveal, RHS stack), Field Manual UI and files, console forms, art and UI style pointers. Style guides: `docs/art-style.md`, `docs/ui-style.md`; Field Manual: `docs/field-manual.md` (+ `field-manual-style.md`).

@@ -1,12 +1,15 @@
 # Third-Try Plug
 
-id: dr-usb · tag: THIRD-TRY-PLUG(6) · kind: prop · rarity: common · status: draft
+id: dr-usb · tag: THIRD-TRY-PLUG(6) · kind: prop · rarity: common · status: preliminary
 
-<!-- drafted by scripts/manual-from-desk.py from design/naming record e:dr-usb; review the name, text and rarity, then set status: approved -->
-A horizontal USB Type-A plug with a magenta cable tail, a white molded grip marked in cyan, and a slotted metal shield.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+A flat plug that fits only after it has been turned over, and then turned back.
 
-> Stands for universal Serial Bus peripheral interface.
+> A USB Type-A plug goes in only one way up, while the later Type-C plug works either way.
 
 ## Sightings
-- drivers · dr-usb · A horizontal USB Type-A plug with a magenta cable tail, a white molded grip marked in cyan, and a slotted metal shield.
-- bus-fabric · bf-dr-usb · A horizontal USB plug with a magenta strain-relief boot, white collar with cyan emblem, and dark metal shield showing two cyan contact cutouts.
+- drivers · dr-usb
+- bus-fabric · bf-dr-usb
+
+## Rumour
+try it, turn it, turn it back

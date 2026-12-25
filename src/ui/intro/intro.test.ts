@@ -246,11 +246,10 @@ describe('the intro’s film', () => {
   it.each([[320, 568, 2], [390, 844, 2], [844, 390, 2], [820, 1180, 2], [1280, 720, 1], [1440, 900, 2], [2560, 1440, 1], [3440, 1440, 1]])('fits a %i × %i screen', (w, h, ratio) => {
     const A = layoutFor(w, h, ratio, 2);
     const words = introWords(false);
-    const code = A.narrow ? 'strlen("' : 'printf("%zu\\n", strlen("';
     const name = (NAME.length * 9 - 2) * A.name;
     const widths = {
       name: name * A.zoom + 6 * A.name * A.zoom,
-      code: (code.length + 4 + 1) * 8 * A.code + name + 5 * A.code,
+      code: ('strlen("")'.length + 1) * 8 * A.code + name + 5 * A.code,
       line: 7 * A.seven + (Math.max(words.prompts.length, words.kinds.length) + 1) * 8 * A.line,
       last: (Math.max(...rowsOf(words.rarer, words.ready, A.narrow).map(([a]) => a.length)) + 1) * 8 * A.last,
     };

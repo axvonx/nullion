@@ -1,0 +1,326 @@
+[
+ {
+  "k": "hasty-disk-kernel-block",
+  "id": "hasty-disk-kernel-block--quick",
+  "src": "ideas/f5/sketches.js",
+  "name": "The disk that says done",
+  "l": "kernel-block",
+  "r": "uncommon",
+  "how": "Write cache and flush: a disk may report \"written\" while the data is still in its quick memory, and only a flush makes sure it is stored. The tick comes first and the storing second."
+ },
+ {
+  "k": "late-frame-browser",
+  "id": "late-frame-browser--quick",
+  "src": "ideas/f0/sketches.js",
+  "name": "The lazy picture",
+  "l": "browser",
+  "r": "common",
+  "how": "Lazy loading: a page leaves an empty space for a picture and fetches it only when it is needed, showing a spinner until it arrives. The frame walks about with a spinner inside, then the picture pops in."
+ },
+ {
+  "k": "full-windsock-internet",
+  "id": "full-windsock-internet--simple",
+  "src": "ideas/c0/sketches.js",
+  "name": "The stuffed windsock",
+  "l": "internet",
+  "r": "rare",
+  "how": "Bufferbloat: network equipment with too large a queue holds on to everything, so even a small urgent packet waits behind the rest. The sock is meant to be that overfull queue, but in this version one gust goes in and straight out."
+ },
+ {
+  "k": "self-ladder-runtime",
+  "id": "self-ladder-runtime",
+  "src": "ideas/b1/sketches.js",
+  "name": "The ladder that asks itself",
+  "l": "runtime",
+  "r": "rare",
+  "how": "Stack overflow from endless recursion: a function that keeps calling itself uses up the space set aside for calls, and the program crashes. Each ladder brings out another ladder until they hit the beam and collapse."
+ },
+ {
+  "k": "b6-ept-chalk-ept",
+  "id": "b6-ept-chalk-ept--quick",
+  "src": "ideas/f6/sketches.js",
+  "name": "The dripping paint tin",
+  "l": "ept",
+  "r": "common",
+  "how": "Dirty bits: the processor marks every page that has been written to, so a virtual machine can be moved to another host by copying again only what changed. The pink tiles are the changed pages."
+ },
+ {
+  "k": "half-hour-computer-ring-3",
+  "id": "half-hour-computer-ring-3",
+  "src": "ideas/e12/sketches.js",
+  "name": "Half-hour computer",
+  "l": "ring-3",
+  "r": "rare",
+  "how": "The management engine watchdog: remove the hidden processor's firmware on many Intel machines and the computer switches itself off after about 30 minutes. The blue chip is the hidden processor and the hourglass is the watchdog."
+ },
+ {
+  "k": "tick-clock-kernel-arch",
+  "id": "tick-clock-kernel-arch",
+  "src": "props3t/critters/old/a5-2.js",
+  "name": "Timer tick",
+  "l": "kernel-arch",
+  "r": "common",
+  "how": "The timer interrupt (the tick): a clock interrupts the processor at a steady beat so the system gets control back, and can stop while there is nothing to do. The clock rings, then dozes off."
+ },
+ {
+  "k": "bin-bot-application",
+  "id": "bin-bot-application--quick",
+  "src": "ideas/f0/sketches.js",
+  "name": "Bin bot",
+  "l": "application",
+  "r": "common",
+  "how": "The recycle bin: a deleted file is not gone at once, but waits in the bin and can be restored. The bin swallows a paper ball and gives it back whole."
+ },
+ {
+  "k": "hermit-container",
+  "id": "hermit-container--quick",
+  "src": "ideas/f3/sketches.js",
+  "name": "Container crab",
+  "l": "userspace",
+  "r": "common",
+  "how": "Container (as in Docker): a program is packed together with the files it needs and kept apart from everything else on the machine. The crab lives in a shipping container and carries it along."
+ },
+ {
+  "k": "ant-libraries",
+  "id": "ant-libraries",
+  "src": "props3t/critters/old/a3-2.js",
+  "name": "The load-bearing ant",
+  "l": "libraries",
+  "r": "legendary",
+  "how": "A critical dependency: one tiny package that a great many projects quietly rest on. In 2016 the removal of one called left-pad broke builds all over the world. The small ant carries the whole tower."
+ },
+ {
+  "k": "backstep-tower-drivers",
+  "id": "backstep-tower-drivers--sign",
+  "src": "ideas/d8/sketches.js",
+  "name": "The backstep",
+  "l": "drivers",
+  "r": "uncommon",
+  "how": "Undoing a failed setup (error unwinding): a driver brings a device up in steps, and if one fails it undoes the earlier ones in reverse order. The top block slips, so the robot takes the stack down from the top."
+ },
+ {
+  "k": "bunny-suit-litho",
+  "id": "bunny-suit-litho--fix",
+  "src": "ideas/g8/sketches.js",
+  "name": "Bunny suit",
+  "l": "litho",
+  "r": "common",
+  "how": "Bunny suit: the hooded overall worn in the clean rooms where chips are made, because one flake of skin can ruin a chip. It sneezes, and the mess stays inside its own hood."
+ },
+ {
+  "k": "skate-bot-jit",
+  "id": "skate-bot-jit--sign",
+  "src": "ideas/d2/sketches.js",
+  "name": "Skating bot",
+  "l": "jit",
+  "r": "common",
+  "how": "Deoptimization: fast compiled code rests on a guess, and when the guess fails the program steps back into the slow, careful interpreter. The bot skates until a pebble stops it, walks past on foot, then gets back on its skates."
+ },
+ {
+  "k": "place-keeper-ring-2",
+  "id": "place-keeper-ring-2--quick",
+  "src": "ideas/f8/sketches.js",
+  "name": "Hooded walker",
+  "l": "ring-2",
+  "r": "uncommon",
+  "how": "Save state and the RSM instruction: on entering the hidden mode the processor stores exactly where it was, and on leaving it goes back to that very spot. The hooded walker pins its place, does a small chore, and returns to the pin."
+ },
+ {
+  "k": "night-sweeper-kernel-mm",
+  "id": "night-sweeper-kernel-mm--sign",
+  "src": "ideas/d6/sketches.js",
+  "name": "The sweeper",
+  "l": "kernel-mm",
+  "r": "uncommon",
+  "how": "kswapd: the Linux helper that sleeps while there is plenty of free memory and wakes to clear some out when it runs low. The dome sleeps until the crumbs pile up, sweeps, and dozes off again."
+ },
+ {
+  "k": "moss-back-runtime",
+  "id": "moss-back-runtime--quick",
+  "src": "ideas/f3/sketches.js",
+  "name": "Moss back",
+  "l": "runtime",
+  "r": "uncommon",
+  "how": "Generational garbage collection: most objects are thrown away young, so the collector sweeps the new ones often and leaves the old survivors mostly alone. The broom takes the fresh litter while the mossy one sleeps on and grows another sprig."
+ },
+ {
+  "k": "pack-rat-runtime",
+  "id": "pack-rat-runtime--quick",
+  "src": "ideas/f3/sketches.js",
+  "name": "Pack rat",
+  "l": "runtime",
+  "r": "common",
+  "how": "Memory leak: a program holds on to things it will never use again, so the garbage collector may not clear them and memory keeps filling up. The rat packs a sack that only grows, until it bursts: the program crashes and starts again with nothing."
+ },
+ {
+  "k": "teapot-418-browser",
+  "id": "teapot-418-browser--sign",
+  "src": "ideas/d0/teapot.js",
+  "name": "Error 418",
+  "l": "browser",
+  "r": "legendary",
+  "how": "HTTP status 418, I'm a teapot: a joke reply from an April Fools' standard of 1998, sent by a teapot that is asked to brew coffee. This one refuses the coffee cup, shows its number and pours tea instead."
+ },
+ {
+  "k": "idle-bot-kernel",
+  "id": "idle-bot-kernel--quick",
+  "src": "ideas/f4/sketches.js",
+  "name": "Idle bot",
+  "l": "kernel",
+  "r": "common",
+  "how": "The idle task: what a processor runs when there is nothing else to run. The bot sleeps in the spot, and gives it up the moment real work (the gear) turns up."
+ },
+ {
+  "k": "loading-hen-application",
+  "id": "loading-hen-application--rev",
+  "src": "ideas/e1/sketches.js",
+  "name": "Settling hen",
+  "l": "application",
+  "r": "common",
+  "how": "The loading spinner: a ring of dots lights up in turn while you wait for something to be ready. The hen turns round and round with that ring for a tail, and it shines in full when she settles."
+ },
+ {
+  "k": "picky-toad-kernel-entry",
+  "id": "picky-toad-kernel-entry--sign",
+  "src": "ideas/d5/sketches.js",
+  "name": "Picky toad",
+  "l": "kernel-entry",
+  "r": "uncommon",
+  "how": "Seccomp: a program can be limited to a short list of system calls, and the kernel refuses the rest. The toad's barred mouth lets the round ones in and blocks the square one."
+ },
+ {
+  "k": "sch-sofa-kernel-sched",
+  "id": "sch-sofa-kernel-sched--quick",
+  "src": "ideas/f5/sketches.js",
+  "name": "The long sofa",
+  "l": "kernel-sched",
+  "r": "common",
+  "how": "The convoy effect: one long job holds the processor while many quick ones wait behind it, far longer than their own work takes. The doorway is the processor, the sofa is the long job and the three wind-up toys are the quick ones."
+ },
+ {
+  "k": "grep-magnet-userspace",
+  "id": "grep-magnet-userspace",
+  "src": "ideas/e5/sketches.js",
+  "name": "The grep magnet",
+  "l": "userspace",
+  "r": "common",
+  "how": "The grep command: it goes through a text line by line and prints only the lines that match what you asked for. The strips are the lines, the red word is the match, and the rest stay where they are."
+ },
+ {
+  "k": "tin-comeback-mouse-me-minix-user",
+  "id": "tin-comeback-mouse-me-minix-user--rev",
+  "src": "ideas/e14/sketches.js",
+  "name": "A wind-up tin mouse",
+  "l": "me-minix-user",
+  "r": "common",
+  "how": "Self-healing drivers: in MINIX 3 a helper called the reincarnation server notices when a driver or service has died and starts a fresh copy. The mouse is the service; the watching kennel is the helper."
+ },
+ {
+  "k": "pipe-inchworm-userspace",
+  "id": "pipe-inchworm-userspace",
+  "src": "ideas/c2/sketches.js",
+  "name": "Pipe inchworm",
+  "l": "userspace",
+  "r": "common",
+  "how": "Pipe: the | on a command line, which feeds what one program writes straight into the next. The marble goes in at one end of the worm and comes out at the other."
+ },
+ {
+  "k": "unknown-device-drivers",
+  "id": "unknown-device-drivers",
+  "src": "ideas/e10/sketches.js",
+  "name": "The unknown device",
+  "l": "drivers",
+  "r": "common",
+  "how": "A missing driver: the system can see that a device is there but cannot use it until the right driver is loaded. The yellow sign is the mark Windows puts on such a device, and the disc is the driver."
+ },
+ {
+  "k": "big-slippers-ept",
+  "id": "big-slippers-ept--rev",
+  "src": "ideas/e6/sketches.js",
+  "name": "Big-slipper walker",
+  "l": "ept",
+  "r": "common",
+  "how": "Huge pages: mapping memory in 2 MB pieces instead of 4 KB ones means one entry covers far more ground and the lookup is a step shorter. The small tiles are ordinary pages and each lit square is a huge one."
+ },
+ {
+  "k": "barreleye-ring-1",
+  "id": "barreleye-ring-1",
+  "src": "ideas/c12/sketches.js",
+  "name": "Barreleye",
+  "l": "ring-1",
+  "r": "epic",
+  "how": "The hypervisor watching its guests: it sits underneath, and when a guest does something that it may not do by itself, the hypervisor catches it (a VM exit). The fish looks up through its own head and snaps up what comes down."
+ },
+ {
+  "k": "three-dial-porter-microcode",
+  "id": "three-dial-porter-microcode--quick",
+  "src": "ideas/f10/sketches.js",
+  "name": "The copier that keeps its place",
+  "l": "microcode",
+  "r": "common",
+  "how": "Interruptible string instructions, such as x86's rep movsb: one instruction copies a long run of memory, can be interrupted halfway and carries on, because its progress is kept in registers. The bar on the porter's chest is that progress, and the blocks are the copy so far."
+ },
+ {
+  "k": "giraffe-internet",
+  "id": "giraffe-internet",
+  "src": "ideas/a1/sketches.js",
+  "name": "Long-haul giraffe",
+  "l": "internet",
+  "r": "rare",
+  "how": "Bandwidth-delay product: on a fast connection over a long distance, a lot of data is on its way before the first acknowledgement can return, so a sender must not stop and wait after each piece. The long neck is the connection, the mouthfuls are the data in it, and the tick is the acknowledgement."
+ },
+ {
+  "k": "arch-sign-kernel-arch",
+  "id": "arch-sign-kernel-arch--quick",
+  "src": "ideas/f5/sketches.js",
+  "name": "The flip sign",
+  "l": "kernel-arch",
+  "r": "uncommon",
+  "how": "A torn read, and the sequence lock (seqlock) that catches it: a value read halfway through a change is nonsense, so the reader throws it away and reads again. The red cross marks the half-changed number and the green tick the finished one."
+ },
+ {
+  "k": "shim-bot-drivers",
+  "id": "shim-bot-drivers--quick",
+  "src": "ideas/f6/sketches.js",
+  "name": "The wobbly washing machine",
+  "l": "drivers",
+  "r": "common",
+  "how": "Hardware quirks: some devices are made slightly wrong and cannot be changed, so the driver carries a small workaround for each. The box with the short leg is the faulty device and the wedge is the workaround."
+ },
+ {
+  "k": "dormouse-me-minix-user",
+  "id": "dormouse-me-minix-user--quick",
+  "src": "ideas/f9/sketches.js",
+  "name": "Night-shift dormouse",
+  "l": "me-minix-user",
+  "r": "common",
+  "how": "Always-on management: the Management Engine runs while the computer is on and can keep running on standby power when it is switched off. The screen goes dark, and the eyes open."
+ },
+ {
+  "k": "cookie-mouse-browser",
+  "id": "cookie-mouse-browser",
+  "src": "ideas/c0/sketches.js",
+  "name": "Cookie mouse",
+  "l": "browser",
+  "r": "common",
+  "how": "HTTP cookies: a site leaves a small piece of text in your browser, which the browser sends back on every visit so the site knows you again. The mouse carries its cookie in and takes it home with it."
+ },
+ {
+  "k": "b6-r1-disguise-ring-1",
+  "id": "b6-r1-disguise-ring-1--rev",
+  "src": "ideas/e12/sketches.js",
+  "name": "The plain chip",
+  "l": "ring-1",
+  "r": "uncommon",
+  "how": "Hiding processor features (CPU masking): the hypervisor can hide the newest abilities of a chip, such as AVX, so that a virtual machine can later move to an older computer. The lit sign is the new ability and the grey shell is the older chip it pretends to be."
+ },
+ {
+  "k": "raccoon-kernel",
+  "id": "raccoon-kernel--rev",
+  "src": "ideas/e6/sketches.js",
+  "name": "Washing raccoon",
+  "l": "kernel",
+  "r": "common",
+  "how": "Zeroing pages: before the kernel gives a program a piece of memory, it wipes it, so nothing left by the last owner can be read. The raccoon washes each scribbled page blank and stacks it."
+ }
+]

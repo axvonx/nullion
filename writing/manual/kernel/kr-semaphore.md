@@ -1,17 +1,20 @@
 # Dijkstra Signal
 
-id: kr-semaphore · tag: DIJKSTRA(5) · kind: prop · rarity: common · status: draft
+id: kr-semaphore · tag: DIJKSTRA(5) · kind: prop · rarity: common · status: preliminary
 
-<!-- drafted by scripts/manual-from-desk.py from design/naming record e:kr-semaphore; review the name, text and rarity, then set status: approved -->
-A narrow vertical dark grey signal housing on a post with three square lenses, the top red lens lit and the lower two dark.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+A signal post with three lenses that lets only so many through before it turns red.
 
-> Stands for counting semaphore synchronization.
+> Edsger Dijkstra introduced the semaphore, a counter that tasks lower to enter and raise when they leave.
 
 ## Sightings
-- kernel · kr-semaphore · A narrow vertical dark grey signal housing on a post with three square lenses, the top red lens lit and the lower two dark.
+- kernel · kr-semaphore
 - kernel-entry · ke-kr-semaphore
 - kernel-vfs · kv-kr-semaphore
 - kernel-mm · km-kr-semaphore
 - kernel-block · kb-kr-semaphore
 - kernel-sched · ks-kr-semaphore
 - kernel-arch · ka-kr-semaphore
+
+## Rumour
+red means the count has reached zero

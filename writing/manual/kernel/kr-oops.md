@@ -1,11 +1,11 @@
 # Oops Stone
 
-id: kr-oops · tag: OOPS-STONE(5) · kind: prop · rarity: common · status: draft
+id: kr-oops · tag: OOPS-STONE(5) · kind: prop · rarity: common · status: preliminary
 
-<!-- drafted by scripts/manual-from-desk.py from design/naming record e:kr-oops; review the name, text and rarity, then set status: approved -->
-Kernel panic / oops. A small, chipped grey stone tombstone resting on a flat stone plinth with a diagonal crack down its face.
+<!-- preliminary: an agent wrote these words (from the naming desk's draft); rewrite them, then set status: approved -->
+A small grey headstone with a crack across its face.
 
-> Part of the Kernel Core scenery.
+> A Linux oops reports a serious kernel fault, after which the system may carry on but can no longer be fully trusted.
 
 ## Sightings
 - kernel · kr-oops
@@ -15,3 +15,6 @@ Kernel panic / oops. A small, chipped grey stone tombstone resting on a flat sto
 - kernel-block · kb-kr-oops
 - kernel-sched · ks-kr-oops
 - kernel-arch · ka-kr-oops
+
+## Rumour
+something fell here and the rest carried on

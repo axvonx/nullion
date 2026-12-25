@@ -570,60 +570,6 @@ function buildTitles(G, anim) {
     for (const x of [xa + 0.4, xb - 0.4]) g.add(box(x - 0.025, x + 0.025, y1, HT - 1.45, z + 0.12, z + 0.17, MT.iron)); }
   anim.push(() => { const cur = window.SP_TITLE?.['kernel'] ?? TITLE_REC; enforce(groups[cur], 'kernel: unknown title ' + cur); for (const [id, g] of Object.entries(groups)) g.visible = id === cur; });
 }
-// ---- the gate (owner, 2026-12-24): the way in from Userspace, two iron leaves in the empty first metre before the eye. It is
-// only there while window.SP_GATE is set (the dive, src/debug/world3d-crossings.ts), so the room's own picture never changes.
-// Takes: docs in dive/art/takes.json (G1 to G7). Metres; the leaves' faces stand at z 1.1.
-function buildGate(G, anim) {
-  const g = new THREE.Group(), X = -3.108, Z = 1.1, WY = 2.2, Y0 = 0.5, Y1 = 2.68; g.visible = false; G.add(g);
-  const RV = new THREE.CylinderGeometry(0.55, 1, 1, 7), rivets = (to, m, list) => { // [x, y, z of the plate, radius]: domed heads, standing proud of their plate
-    const I = sh(new THREE.InstancedMesh(RV, m, list.length)), o = new THREE.Object3D(); o.rotation.x = Math.PI / 2;
-    list.forEach(([x, y, z, r], i) => { o.position.copy(V(x, y, z - r * 0.35)); o.scale.set(r, r * 0.8, r); o.updateMatrix(); I.setMatrixAt(i, o.matrix); }); to.add(I); };
-  const run = (x0, y0, x1, y1, n, z, r = 0.014) => Array.from({ length: n }, (_, i) => [x0 + ((x1 - x0) * i) / (n - 1), y0 + ((y1 - y0) * i) / (n - 1), z, r]);
-  const STEP = [[Y0, 0.07], [1.34, 0.07], [1.34, -0.07], [1.78, -0.07], [1.78, 0.07], [WY + 0.36, 0.07], [WY + 0.36, -0.07], [Y1, -0.07]]; // the leaves' edges lock into each other
-  const leaves = [-1, 1].map((d) => {
-    const L = new THREE.Group(), far = X + d * 1.62, e = STEP.map(([y, x]) => [X + x + d * 0.003, y]), at = (u) => X + d * u;
-    L.add(prism('z', d > 0 ? [...e.map((p) => p).reverse(), [far, Y0], [far, Y1]].reverse() : [...e, [far, Y1], [far, Y0]], Z, Z + 0.3, MT.wall, [0.8, 0.8]));
-    const span = (a, b, y0, y1, z0, z1, m, c = 0.012) => cbox('z', Math.min(at(a), at(b)), Math.max(at(a), at(b)), y0, y1, z0, z1, m, c, [0.6, 0.6]);
-    const R = [];
-    for (const y of [0.9, 1.56, 2.5]) { L.add(span(0.1, 1.6, y - 0.075, y + 0.075, Z - 0.05, Z, MT.iron)); R.push(...run(at(0.16), y + 0.045, at(1.56), y + 0.045, 14, Z - 0.05), ...run(at(0.16), y - 0.045, at(1.56), y - 0.045, 14, Z - 0.05)); } // straps, two rows of rivets
-    for (const u of [0.52, 1.02, 1.5]) { L.add(span(u - 0.06, u + 0.06, Y0, Y1, Z - 0.028, Z, MT.ironD)); R.push(...run(at(u), 0.6, at(u), 2.62, 19, Z - 0.028, 0.012)); } // stiles
-    L.add(span(0.085, 0.13, Y0, Y1, Z - 0.02, Z, MT.ironD, 0.008));
-    for (const [u, y, r, q] of [[0.77, 1.98, 0.13, 1], [1.26, 1.22, 0.1, 0]]) { const c = cylZ(L, r, Z - 0.02, Z, q ? MT.red : MT.ironD, at(u), y, 18); c.userData.q = 1; R.push(...Array.from({ length: 8 }, (_, i) => [at(u) + Math.cos(i * 0.785) * r * 0.78, y + Math.sin(i * 0.785) * r * 0.78, Z - 0.02, 0.01])); }
-    // a patch plate, put on crooked over an old dent
-    { const p = span(0.6, 0.93, 1.08, 1.36, Z - 0.016, Z, MT.plate, 0.03); L.add(p); R.push(...run(at(0.63), 1.11, at(0.9), 1.11, 5, Z - 0.016, 0.009), ...run(at(0.63), 1.33, at(0.9), 1.33, 5, Z - 0.016, 0.009)); }
-    rivets(L, MT.iron, R); g.add(L); return L;
-  });
-  // the bolts: four bright rods across the seam, drawn back into castings on both leaves
-  const bolts = []; for (const y of [WY + 0.22, WY - 0.22, 1.2, 0.8]) for (const d of [-1, 1]) {
-    const c = [X + d * 0.3, X + d * 0.42].sort((a, b) => a - b); leaves[(d + 1) / 2].add(cbox('z', c[0], c[1], y - 0.06, y + 0.06, Z - 0.13, Z, MT.ironD, 0.02, [0.5, 0.5]));
-    const b = sh(new THREE.Mesh(new THREE.CylinderGeometry(0.03, 0.03, 0.62, 12), MT.brass)); b.rotation.z = Math.PI / 2; b.userData.home = X + d * 0.312; b.userData.d = d; b.position.copy(V(b.userData.home, y, Z - 0.075)); leaves[(d + 1) / 2].add(b); bolts.push(b); }
-  // the wheel, cast and red like the drum, where the cursor rests; it stands on the right leaf
-  const wheel = new THREE.Group(); { const r = 0.255, ring = sh(new THREE.Mesh(new THREE.TorusGeometry(r, 0.034, 8, 30), MT.red)); wheel.add(ring);
-    for (let i = 0; i < 5; i++) { const s = sh(new THREE.Mesh(new THREE.CylinderGeometry(0.02, 0.03, r, 8), MT.red)), a = (i * Math.PI * 2) / 5; s.position.set(Math.cos(a) * r / 2, Math.sin(a) * r / 2, 0); s.rotation.z = a - Math.PI / 2; wheel.add(s); const k = sh(new THREE.Mesh(new THREE.SphereGeometry(0.036, 8, 6), MT.brass)); k.position.set(Math.cos(a) * r, Math.sin(a) * r, 0.02); wheel.add(k); }
-    const hub = sh(new THREE.Mesh(new THREE.CylinderGeometry(0.075, 0.09, 0.1, 10), MT.red)); hub.rotation.x = Math.PI / 2; wheel.add(hub); }
-  wheel.position.copy(V(X, WY, Z - 0.17)); leaves[1].add(wheel); cylZ(leaves[1], 0.15, Z - 0.08, Z, MT.ironD, X, WY, 20); cylZ(leaves[1], 0.05, Z - 0.17, Z, MT.iron, X, WY, 12);
-  // what holds it: an iron header with two bulkhead lamps, then the street in section (brick, cut pipes, kerb stone, asphalt)
-  const top = 3.2; g.add(cbox('z', X - 1.7, X + 1.7, Y1, Y1 + 0.17, Z - 0.1, Z + 0.4, MT.ironD, 0.015, [0.6, 0.6]), box(X - 1.7, X + 1.7, Y1 + 0.17, top - 0.09, Z - 0.02, Z + 0.4, MT.brick, { uv: [0.5, 0.5] }), cbox('z', X - 1.7, X + 1.7, top - 0.09, top, Z - 0.06, Z + 0.4, MT.conc, 0.01, [0.5, 0.5]));
-  rivets(g, MT.iron, [...run(X - 1.6, Y1 + 0.13, X + 1.6, Y1 + 0.13, 27, Z - 0.1), ...run(X - 1.6, Y1 + 0.04, X + 1.6, Y1 + 0.04, 27, Z - 0.1)]);
-  for (const [x, r] of [[-1.12, 0.07], [-0.9, 0.05], [0.5, 0.06], [1.04, 0.08]]) { cylZ(g, r, Z - 0.09, Z, MT.iron, X + x, Y1 + 0.3, 14); cylZ(g, r * 0.68, Z - 0.095, Z - 0.05, MT.black, X + x, Y1 + 0.3, 14); }
-  const lamps = [-0.78, 0.78].map((x) => { g.add(box(X + x - 0.05, X + x + 0.05, Y1 - 0.03, Y1 + 0.05, Z - 0.2, Z - 0.1, MT.ironD)); const b = sh(new THREE.Mesh(new THREE.SphereGeometry(0.036, 8, 6), MT.lamp)); b.castShadow = false; b.position.copy(V(X + x, Y1 - 0.05, Z - 0.15)); g.add(b); const l = new THREE.PointLight(0xffc880, 0, 3, 2); l.position.copy(V(X + x, Y1 - 0.12, Z - 0.3)); g.add(l); return l; });
-  // the furnace's light through the gap: one lamp behind the leaves for their edges, two before them that rake across the plates
-  const back = new THREE.PointLight(0xff8a2a, 0, 4, 2), rake = [1.75, 2.45].map((y) => { const l = new THREE.PointLight(0xff7a2a, 0, 3.4, 2); l.position.copy(V(X, y, Z - 0.13)); g.add(l); return l; }); back.position.copy(V(X, 1.9, Z + 0.55)); g.add(back);
-  const cool = [-0.95, 0.95].map((x) => { const l = new THREE.PointLight(0x7f9ccc, 0, 3, 2); l.position.copy(V(X + x, 1.15, Z - 0.75)); g.add(l); return l; }); // what is left of the street's light
-  // the furnace's breath: a wall of the same fire behind the seam, there as the leaves crack and gone before they are wide
-  const puffs = [0, 1, 2, 3].map((h) => { const I = new THREE.InstancedMesh(new THREE.IcosahedronGeometry(1, 1), MT.fire[h], 150); I.frustumCulled = false; g.add(I); return I; });
-  const EM = MT.fire[1], N = 40, sparks = new THREE.InstancedMesh(new THREE.BoxGeometry(0.009, 0.009, 0.009), EM, N), o = new THREE.Object3D(); sparks.frustumCulled = false; g.add(sparks);
-  const cl = (v) => Math.max(0, Math.min(1, v)), sm = (v) => { v = cl(v); return v * v * (3 - 2 * v); };
-  anim.push((t) => { const q = window.SP_GATE; g.visible = !!q; if (!q) return; // q: turn, draw, open (0..1 each), out (the gate's own lamps fade as it leaves)
-    wheel.rotation.z = -q.turn * Math.PI * 1.5; for (const b of bolts) b.position.x = b.userData.home + b.userData.d * 0.27 * q.draw;
-    const w = q.open * 1.62; leaves.forEach((L, i) => { L.position.x = (i ? 1 : -1) * w; });
-    const heat = sm(q.draw * 0.35 + q.open * 5) * (1 - sm((q.open - 0.55) / 0.45)), fl = 1 + 0.12 * Math.sin(t * 13) + 0.08 * Math.sin(t * 29);
-    lamps.forEach((l) => { l.intensity = 2.6 * (1 - q.out); }); back.intensity = 16 * heat * fl; rake.forEach((l, i) => { l.intensity = 4.2 * heat * (i ? 1.05 : fl); }); cool.forEach((l) => { l.intensity = 1.5 * (1 - q.out); });
-    const br = sm(q.draw * 1.2 - 0.2) * (1 - sm(q.open / 0.2));
-    puffs.forEach((I, h) => { for (let i = 0; i < 150; i++) { const n = h * 150 + i, a = (K.hash2(n, 1) + t * (0.7 + K.hash2(n, 2) * 0.6)) % 1, y = 0.75 + K.hash2(n, 4) * 1.75 + a * 0.4; o.position.copy(V(X + (K.hash2(n, 6) - 0.5) * (0.28 + q.open * 1.7) + Math.sin(t * 3 + n) * 0.02, y, Z + 0.42 + h * -0.035 + K.hash2(n, 8) * 0.08)); o.scale.setScalar(Math.max(0.0001, br * 1.0 * (0.062 - h * 0.006) * Math.sin(Math.PI * Math.min(1, a + 0.12)))); o.scale.y *= 2.6; o.updateMatrix(); I.setMatrixAt(i, o.matrix); } I.instanceMatrix.needsUpdate = true; I.visible = br > 0.01; });
-    for (let i = 0; i < N; i++) { const a = cl(q.open * 3.2 - K.hash2(i, 3) * 0.9), on = a > 0 && a < 1; o.position.copy(V(X + (K.hash2(i, 5) - 0.5) * (0.1 + a * 1.5), 1.1 + K.hash2(i, 7) * 1.1 + a * 0.55 - a * a * 0.25, Z + 0.25 - a * 0.75)); o.scale.setScalar(on ? 1.3 - a : 0.0001); o.updateMatrix(); sparks.setMatrixAt(i, o.matrix); } sparks.instanceMatrix.needsUpdate = true;
-  });
-}
 // ---- the world, one per shot; the camera's yaw turns the whole hall about the eye -----------------------------------------
 const worlds = new Map();
 TK.onCase('kernel', () => worlds.clear());
@@ -633,7 +579,7 @@ function world(P) {
   const p = shotOf(P), key = JSON.stringify([p.vx, p.vy, p.f, p.ex, p.ey, p.ez, p.yaw]); if (worlds.has(key)) return worlds.get(key);
   const scene = new THREE.Scene(), pivot = new THREE.Group(), G = new THREE.Group(), anim = []; scene.add(pivot); pivot.add(G);
   pivot.position.set(p.ex, p.ey, -p.ez); G.position.set(-p.ex, -p.ey, p.ez); pivot.rotation.y = (p.yaw * Math.PI) / 180;
-  buildHall(G); buildPuddles(G, anim); buildDrum(G, anim); buildEngine(G, anim); buildFurniture(G, anim); buildGrit(G, anim); buildLights(scene, G, anim); buildTitles(G, anim); buildGate(G, anim);
+  buildHall(G); buildPuddles(G, anim); buildDrum(G, anim); buildEngine(G, anim); buildFurniture(G, anim); buildGrit(G, anim); buildLights(scene, G, anim); buildTitles(G, anim);
   scene.fog = new THREE.Fog(0x030203, 7, 22);
   const cam = K.pinhole(new THREE.PerspectiveCamera(), { vx: p.vx, vy: p.vy, f: p.f, eye: p.ey, ex: p.ex, ez: p.ez, near: 0.1, far: 80 });
   const w = { scene, cam, update: (t) => { for (const a of anim) a(t); } };

@@ -23,6 +23,7 @@ import { mountPrefsMenu } from './prefs-menu';
 import { GameMenu, type MenuRunActions } from './menu';
 import { createModal, type ModalHandle } from './modal';
 import { mountTactileChrome } from './tactile';
+import { wipOpen } from './endless-wip';
 import { TitleLogo } from './title-logo';
 import { LayerStack, makeLayerIcon } from './layer-stack';
 import { hudBookSvg } from './manual-icon';
@@ -468,7 +469,7 @@ ${REVEAL_HTML}`;
   }
 
   private hasOpenOverlay(): boolean {
-    return this.menu.isOpen || this.binder.isOpen || this.howModal.isOpen() || this.root.querySelector('.ui-modal-backdrop:not([hidden])') !== null;
+    return wipOpen() || this.menu.isOpen || this.binder.isOpen || this.howModal.isOpen() || this.root.querySelector('.ui-modal-backdrop:not([hidden])') !== null;
   }
 
   bind(scene: Scene, now: () => number) {
@@ -1078,7 +1079,10 @@ ${REVEAL_HTML}`;
     const short = vh <= 480;
     const gap = Math.max(short ? 8 : 14, Math.min(28, Math.round(vh * 0.03)));
     const rawLogoBottom = Math.max(vh * 0.56, vh - (mark.top - gap));
-    const logoBottom = short ? Math.min(vh - 64, rawLogoBottom) : rawLogoBottom;
+    // upright screens: the wordmark's letters (a little above the middle of its box) stand in the sky, above the first room's sign
+    const vw = toCss(window.innerWidth || 1280);
+    const sky = vh * (1 - 0.15) - this.els.titleScreen.querySelector<HTMLElement>('.title-logo')!.offsetHeight * 0.45;
+    const logoBottom = short ? Math.min(vh - 64, rawLogoBottom) : vh > vw * 1.1 ? Math.max(rawLogoBottom, sky) : rawLogoBottom;
     const footTop = Math.min(vh * 0.52, mark.bottom + gap);
     const st = this.els.titleScreen.style;
     st.setProperty('--logo-bottom', `${Math.round(logoBottom)}px`);

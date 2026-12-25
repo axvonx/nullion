@@ -146,12 +146,14 @@ current approved `writing/manual/**/*.md` entries (names, blurbs, notes) are sca
   ```
 
   - `page` is optional; entries with one come first in their chapter, lowest first, then the rest by id.
-  - A sighting's second field is an entity id in that layer's library, `critter` (the layer's core species), or
-    `topic:<topic prop id>`. The detail note is optional. Sightings run shallowest layer first, one per layer.
-  - `status: draft` pages are shown in debug builds only. The `virtual:manual-files` plugin in `vite.config.ts` leaves
+  - A sighting's second field is an entity id in that layer's library, `critter` (the layer's core
+    species), `topic:<topic prop id>`, or `cast:<key>` (a critter or prop of that layer's 3D room). The detail note is optional. Sightings run shallowest layer first, one per layer.
+  - `status: preliminary` pages ship. An agent wrote their words so that the thing can be logged, they are held to every
+    style rule, and they wait for the owner's rewrite (`npm run writing:report -- --pages` lists them).
+  - `status: draft` pages are shown in debug builds only, and a shipped page may not name one under SEE ALSO. The `virtual:manual-files` plugin in `vite.config.ts` leaves
     them out of production bundles, so unfinished copy never ships.
   - At load, `manual-registry.ts` `enforce()`s that every sighting resolves (entity in that layer's library, critter
-    species, topic prop), that nothing is claimed twice, and that SEE ALSO names real entries.
+    species, topic prop, the room's cast), that nothing is claimed twice, and that SEE ALSO names real entries.
 - **Drafts come from the naming desk:** `python3 -I scripts/manual-from-desk.py` writes a draft for every desk record
   whose entity still exists, is not deleted or folded into another record, has a resolved name, and has no manual file
   yet. Verified merges and variants become extra sightings. It never edits an existing file, so rerunning it only adds
@@ -161,6 +163,28 @@ current approved `writing/manual/**/*.md` entries (names, blurbs, notes) are sca
   recorded `LEGACY_STYLE_DEBT` exactly (the debt can only shrink), and drafts are exempt only from the rules that need
   hand-written prose (rumour, name wording, blurb and note shape and length, detail note length).
 - The owner may hand-write the entries.
+
+## The 3D rooms' cast (2026-12-25)
+
+- **Who is in a room** is `src/render/world3d/cast.json`, the keys of each room's critters and props.
+  `scripts/world3d/cast.mjs` writes it from the finished rooms; every `cast:` sighting is checked against it at load.
+- **A click** asks `entryForCast(key, room)` in `src/game/manual.ts`: the page with that `cast:` sighting, else the page of
+  the 2D prop with that id in the same layer, else the page of that id (a layer's own species). A test holds every key
+  to a page that ships.
+- **Their pages** come from `scripts/manual-from-cast.mjs` (`status: preliminary`), which never touches a page that
+  exists. A character in several rooms has one page, filed under the first, with a sighting for each room.
+- **Rarity.** Seven steps: common, uncommon, rare, epic, legendary, mythic, error. The rooms deal their own cast, and
+  nobody has measured the shares, so a page of a layer with a room shows the word and no rate. The gates at the top of this
+  document still place the 2D world, and refuse epic, legendary and error.
+- **Plates** are stills in `public/cast/`, one for every key in `cast.json`, fetched when a page first shows one;
+  `src/ui/binder/cast-plates.json` has their sizes. They lie on slate, because they are drawn with a dark outline. An
+  appearance in a layer with a room shows what stands there (`castKeyOf` in `src/game/manual.ts`); any other keeps its 2D
+  drawing. After a room's cast changes, run `scripts/world3d/cast.mjs`, then `scripts/world3d/prop-stills.mjs` (draws the
+  props and the 2D game's own critters from the rooms), then `scripts/world3d/plates.py --sheet out.png`, and look at the
+  sheet.
+- **What Volume I lists** (`isListed` in `src/game/manual-book.ts`): pages of what the rooms hold, and any page already
+  logged. An old page that is neither is left out until it is logged. The save is never touched. Volume II lists all
+  of its own.
 
 ## Save v2
 

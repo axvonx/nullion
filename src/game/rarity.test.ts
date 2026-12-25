@@ -1,6 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { RARITY_PERIOD, gateFor, presenceRate, shownRate, spawnsOn, GATED_APPEARANCES } from './rarity';
 import { MANUAL_ENTRIES } from './manual';
+import { ROOM_CAST } from './manual-registry';
 import { V4_LIBRARIES } from '../render/v4/libraries';
 
 describe('rarity gates', () => {
@@ -10,8 +11,12 @@ describe('rarity gates', () => {
       const days = 3650;
       let on = 0;
       for (let d = 1; d <= days; d++) if (spawnsOn(d, 'some-entry', 'firmware', r)) on++;
-      expect(Math.abs(on / days - 1 / RARITY_PERIOD[r]), `${r}: ${on}/${days}`).toBeLessThan(0.03);
+      expect(Math.abs(on / days - 1 / RARITY_PERIOD[r]!), `${r}: ${on}/${days}`).toBeLessThan(0.03);
     }
+  });
+
+  it('places nothing by the rarities only the 3D rooms use', () => {
+    for (const r of ['epic', 'legendary', 'error'] as const) expect(() => spawnsOn(1, 'x', 'kernel', r)).toThrow(/2D world/);
   });
 
   it('is deterministic and independent per (entry, layer)', () => {
@@ -57,7 +62,7 @@ describe('rarity gates', () => {
     for (const e of MANUAL_ENTRIES)
       for (const s of e.sightings) {
         const r = shownRate(e, s);
-        if (s.topicId) expect(r).toBeUndefined();
+        if (s.topicId || ROOM_CAST.has(s.layer)) expect(r, `${e.id} in ${s.layer}: the 3D rooms deal their own`).toBeUndefined();
         else expect(r, `${e.id} in ${s.layer}`).toBeGreaterThan(0);
       }
   });

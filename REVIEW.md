@@ -6,6 +6,17 @@ them by hand. Tick or delete items as they're done; tell Claude which ones passe
 re-running the pipeline). Claude keeps this file current as part of every task (`docs/review-sheets.md`, "Keep the
 queue current").
 
+## Waiting from the night of 2026-12-25 (start page: `.lavish/morning/index.html`)
+
+1. **The 3D daily's push and its version bump** (minor): everything is committed, nothing is pushed.
+2. **Ways down** (`.lavish/fidelity/going-down-2.html`): three each for the six open layer changes, the four deep rooms' phone shots, the sign in
+   front of Endless. Runtime, Libraries and Ring −2 keep the usual fall until picked.
+3. **Slow devices:** still pictures of the 3D rooms instead of the old 2D world (built that way).
+4. **The 24 Endless rooms** (`.lavish/fidelity/endless-rooms.html`).
+5. **Achievements** (`.lavish/achievements/index.html`): three looks, and whether the face may stop being the tier's icon.
+6. **Sixteen critter ideas** (`.lavish/fidelity/ideas/night/index.html`) for the eight Endless layers with the fewest.
+7. **The words** of the new Field Manual pages and the Endless sign are an agent's, for you to rewrite: `npm run writing:report -- --pages`.
+
 ## Review sheets, most important first
 
 1. **`REVIEW-picks.md`: 29 built drafts (2026-12-25), 19 ticked to approve, 10 need you.** Each item is one draft with its
@@ -268,8 +279,10 @@ owner name, 201 are borrowed copies, 252 are Endless-only props and 179 appear i
 - `writing/VOICE.md`: yours to write: what the game sounds like.
 - `writing/*.md`: 376 strings (2026-12-21), all `status: draft`. Rewrite any and mark it `status: owner`;
   agents never overwrite those. `npm run writing:report` shows draft vs owner counts.
-- `writing/manual/`: 38 approved Field Manual pages (with recorded style debt) and 347 LLM drafts (debug builds
-  only). Promote a draft by editing it and setting `status: approved`.
+- `writing/manual/`: 38 approved Field Manual pages (with recorded style debt), 360 `preliminary` ones (2026-12-25: they
+  ship, in an agent's words, for the 3D rooms' critters and props) and 266 LLM drafts (debug builds only). Rewrite any
+  and set `status: approved`; nothing overwrites a page that exists. `npm run writing:report -- --pages` lists the
+  preliminary ones by folder, with what their writers were unsure of (5 pages).
 
 ## Achievements (design settled 2026-12-03, building)
 

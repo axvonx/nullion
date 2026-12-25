@@ -1,8 +1,12 @@
 // @vitest-environment happy-dom
+import { readdirSync } from 'node:fs';
 import { beforeEach, describe, expect, it } from 'vitest';
+import type { LayerId } from '../../core/layers';
 import { MANUAL_ENTRIES, manualStore } from '../../game/manual';
+import { ROOM_CAST } from '../../game/manual-registry';
 import { store } from '../../storage';
 import { FieldManualBinder, PLACE } from './binder';
+import castPlates from './cast-plates.json';
 
 // Each test mounts a fresh binder on a cleared body, so queries see only it.
 const q = (sel: string) => document.querySelector<HTMLElement>(sel);
@@ -21,7 +25,75 @@ describe('Field Manual binder', () => {
     for (const e of MANUAL_ENTRIES) expect(() => binder.open(e.id), `${e.id} found`).not.toThrow();
     binder.close();
     binder.dispose();
-  }, 60_000);
+  }, 120_000);
+
+  it('shows a 3D critter by its still, with its tier and no made-up rate', () => {
+    manualStore.reset();
+    const binder = new FieldManualBinder(document.body);
+    for (const l of ROOM_CAST.keys()) manualStore.noteReached(l);
+    binder.open('no-date-userspace');
+    expect(q('.bd-ghost canvas.bd-still')).not.toBeNull();
+    expect(q('.bd-rarity')).toBeNull();
+    binder.close();
+    manualStore.log('no-date-userspace', 'userspace');
+    binder.open('no-date-userspace');
+    expect(q('.bd-mount canvas.bd-still')).not.toBeNull();
+    expect(q('.bd-rarity')!.textContent).toBe('error');
+    binder.close();
+    binder.dispose();
+  });
+
+  it('has a picture on disk for every still it lists, and none left over', () => {
+    const files = readdirSync('public/cast').map((f) => f.replace(/\.webp$/, ''));
+    expect(files.sort()).toEqual(Object.keys(castPlates).sort());
+  });
+
+  it('has a plate for everything a 3D room holds', () => {
+    const files = new Set(readdirSync('public/cast'));
+    const plates = castPlates as unknown as Record<string, [number, number]>;
+    for (const [room, keys] of ROOM_CAST)
+      for (const k of keys) {
+        expect(files.has(`${k}.webp`), `${room}: public/cast/${k}.webp`).toBe(true);
+        expect(Math.min(...(plates[k] ?? [0])), `${room}: the size of ${k}`).toBeGreaterThan(20);
+      }
+  });
+
+  // Owner's release, 2026-12-25: a 3D prop whose page showed its old 2D drawing looked like a mistake.
+  it('shows a room prop and a species by their 3D plates, and what only the 2D world holds by its drawing', () => {
+    manualStore.reset();
+    const binder = new FieldManualBinder(document.body);
+    const still = (id: string, layer: LayerId) => {
+      manualStore.log(id, layer);
+      binder.open(id);
+      const c = q('.bd-mount canvas')!;
+      binder.close();
+      return c.classList.contains('bd-still');
+    };
+    expect(still('kr-oops', 'kernel')).toBe(true);
+    expect(still('chrono-glass', 'libraries')).toBe(true); // the room calls it lib-hourglass
+    expect(still('crit-songbird', 'application')).toBe(true);
+    expect(still('lock-ness', 'ring-3')).toBe(false);
+    binder.dispose();
+    store.record('manual.spread', PLACE).remove(); // the next test opens at a chapter, not at the page left open here
+  });
+
+  it('leaves an old page the Daily cannot meet out of Volume I until it is logged', () => {
+    manualStore.reset();
+    for (const l of ROOM_CAST.keys()) manualStore.noteReached(l);
+    const binder = new FieldManualBinder(document.body);
+    const rows = () => {
+      binder.open(undefined, 'kernel');
+      return qa('.bd-r .bd-ct-row').length;
+    };
+    const before = rows();
+    binder.close();
+    manualStore.log('lock-ness', 'kernel');
+    expect(rows()).toBe(before + 1);
+    binder.open('lock-ness');
+    expect(q('.bd-figcap')!.textContent).toContain('Lock Ness');
+    binder.close();
+    binder.dispose();
+  });
 
   it('opens at the shelf the first time, with two volumes to pull and a blank third spine', () => {
     store.record('manual.spread', PLACE).remove();

@@ -1,0 +1,246 @@
+{
+  "wip": "wip.911fcd4233.js",
+  "lib": "lib.74c579c897.js",
+  "ways": "descents.17c1a2b137.js",
+  "shell": "room.dd1967b3d6.html",
+  "rooms": {
+    "application": {
+      "versions": [
+        "x3t",
+        "z4-3t"
+      ],
+      "order": [
+        "application/z4-3t"
+      ],
+      "parts": [
+        "start.5f46b651ba.js",
+        "application-1.f188b25e81.js",
+        "phone.22d32a2a92.js",
+        "application-3.09b97a4522.js",
+        "page.54fca997a5.js",
+        "full.845c783017.js",
+        "application-6.92100ff22b.js"
+      ],
+      "way": null
+    },
+    "runtime": {
+      "versions": [
+        "x3t",
+        "z4-3t"
+      ],
+      "order": [
+        "runtime/z4-3t"
+      ],
+      "parts": [
+        "start.5f46b651ba.js",
+        "runtime-1.e02f3f4b9b.js",
+        "phone.22d32a2a92.js",
+        "runtime-3.09b97a4522.js",
+        "page.54fca997a5.js",
+        "full.845c783017.js",
+        "runtime-6.1a56b85b68.js"
+      ],
+      "way": "way-runtime.2b8da7ff17.js"
+    },
+    "libraries": {
+      "versions": [
+        "a",
+        "a2",
+        "y",
+        "y-3t"
+      ],
+      "order": [
+        "libraries/y-3t"
+      ],
+      "parts": [
+        "start.5f46b651ba.js",
+        "libraries-1.252d890cad.js",
+        "phone.22d32a2a92.js",
+        "libraries-3.09b97a4522.js",
+        "page.54fca997a5.js",
+        "full.845c783017.js",
+        "libraries-6.75fc7b4da4.js"
+      ],
+      "way": "way-libraries.3df721b9a1.js"
+    },
+    "userspace": {
+      "versions": [
+        "a",
+        "a3d",
+        "a3t"
+      ],
+      "order": [
+        "userspace/a3t"
+      ],
+      "parts": [
+        "start.5f46b651ba.js",
+        "userspace-1.d0af3f883d.js",
+        "phone.22d32a2a92.js",
+        "userspace-3.09b97a4522.js",
+        "page.54fca997a5.js",
+        "full.845c783017.js",
+        "userspace-6.b7065ce13b.js"
+      ],
+      "way": "way-userspace.2d208fc293.js"
+    },
+    "kernel": {
+      "versions": [
+        "a",
+        "a2",
+        "x3t",
+        "z6-3t"
+      ],
+      "order": [
+        "kernel/z6-3t"
+      ],
+      "parts": [
+        "start.5f46b651ba.js",
+        "kernel-1.8e2fc5b74a.js",
+        "phone.22d32a2a92.js",
+        "kernel-3.09b97a4522.js",
+        "page.54fca997a5.js",
+        "full.845c783017.js",
+        "kernel-6.ad564a8ec6.js"
+      ],
+      "way": "way-kernel.908b06c9f3.js"
+    },
+    "drivers": {
+      "versions": [
+        "z4-3t",
+        "z5-3t"
+      ],
+      "order": [
+        "drivers/z5-3t"
+      ],
+      "parts": [
+        "start.5f46b651ba.js",
+        "drivers-1.0dc6f2c806.js",
+        "phone.22d32a2a92.js",
+        "drivers-3.09b97a4522.js",
+        "page.54fca997a5.js",
+        "full.845c783017.js",
+        "drivers-6.86ccdf8647.js"
+      ],
+      "way": "way-drivers.21261fafc6.js"
+    },
+    "firmware": {
+      "versions": [
+        "a",
+        "a3d",
+        "a3t"
+      ],
+      "order": [
+        "firmware/a3t"
+      ],
+      "parts": [
+        "start.5f46b651ba.js",
+        "firmware-1.98de613ed5.js",
+        "phone.22d32a2a92.js",
+        "firmware-3.09b97a4522.js",
+        "page.54fca997a5.js",
+        "full.845c783017.js",
+        "firmware-6.928254946a.js"
+      ],
+      "way": "way-firmware.af8006e821.js"
+    },
+    "ring-1": {
+      "versions": [
+        "z3t"
+      ],
+      "order": [
+        "ring-1/z3t"
+      ],
+      "parts": [
+        "start.5f46b651ba.js",
+        "ring-1-1.29c5af6907.js",
+        "phone.22d32a2a92.js",
+        "ring-1-3.09b97a4522.js",
+        "page.54fca997a5.js",
+        "full.845c783017.js",
+        "ring-1-6.b764eb4df6.js"
+      ],
+      "way": "way-ring-1.6f87d815fc.js"
+    },
+    "ring-2": {
+      "versions": [
+        "a",
+        "a3d",
+        "a3t"
+      ],
+      "order": [
+        "ring-2/a3t"
+      ],
+      "parts": [
+        "start.5f46b651ba.js",
+        "ring-2-1.b31e132110.js",
+        "phone.22d32a2a92.js",
+        "ring-2-3.09b97a4522.js",
+        "page.54fca997a5.js",
+        "full.845c783017.js",
+        "ring-2-6.1020dcf583.js"
+      ],
+      "way": "way-ring-2.fcf3db20e6.js"
+    },
+    "ring-3": {
+      "versions": [
+        "x3t",
+        "z6-3t"
+      ],
+      "order": [
+        "ring-3/z6-3t"
+      ],
+      "parts": [
+        "start.5f46b651ba.js",
+        "ring-3-1.ada1934b42.js",
+        "phone.22d32a2a92.js",
+        "ring-3-3.09b97a4522.js",
+        "page.54fca997a5.js",
+        "full.845c783017.js",
+        "ring-3-6.214a346269.js"
+      ],
+      "way": "way-ring-3.a1870d96ab.js"
+    }
+  },
+  "stills": {
+    "application": {
+      "wide": "still-application-wide.5b635910f2.webp",
+      "phone": "still-application-phone.058fc2c8dc.webp"
+    },
+    "runtime": {
+      "wide": "still-runtime-wide.a2e3ca104c.webp",
+      "phone": "still-runtime-phone.f051b42203.webp"
+    },
+    "libraries": {
+      "wide": "still-libraries-wide.25173dbbb3.webp",
+      "phone": "still-libraries-phone.8e54030aeb.webp"
+    },
+    "userspace": {
+      "wide": "still-userspace-wide.665564a466.webp",
+      "phone": "still-userspace-phone.888efd0cde.webp"
+    },
+    "kernel": {
+      "wide": "still-kernel-wide.098ef74ae3.webp",
+      "phone": "still-kernel-phone.80732410db.webp"
+    },
+    "drivers": {
+      "wide": "still-drivers-wide.fe586624fb.webp",
+      "phone": "still-drivers-phone.87e441b836.webp"
+    },
+    "firmware": {
+      "wide": "still-firmware-wide.708a573a86.webp",
+      "phone": "still-firmware-phone.aebb58a437.webp"
+    },
+    "ring-1": {
+      "wide": "still-ring-1-wide.3914223db7.webp",
+      "phone": "still-ring-1-phone.512e878e06.webp"
+    },
+    "ring-2": {
+      "wide": "still-ring-2-wide.2b4d9821c0.webp",
+      "phone": "still-ring-2-phone.cdf190c063.webp"
+    },
+    "ring-3": {
+      "wide": "still-ring-3-wide.4a3d2de38f.webp",
+      "phone": "still-ring-3-phone.0b86f2e767.webp"
+    }
+  }
+}
