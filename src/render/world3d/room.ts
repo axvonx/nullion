@@ -225,7 +225,7 @@ export class Room {
         await wait(50);
       }
     };
-    await until('loading', () => win.SP_READY);
+    await until('loading', () => win.SP_READY && win.SP_FINE); // its last piece has run: it runs in steps (files.ts)
     if (this.closed) return;
     if (this.failed) throw this.failed;
     await quiet();

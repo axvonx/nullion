@@ -9,6 +9,7 @@ player-facing release notes, when they exist, live in `writing/`.
 ## Unreleased
 
 - Application: its critters and props can be heard, and whoever sounds lets a small solid note, spark or burst out into the room. (minor)
+- World: the next rooms are built only once the reveal has opened, and in shorter steps, so the landing no longer stutters. (patch)
 
 ## 0.34.1-alpha — 2026-12-25
 

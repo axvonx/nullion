@@ -7,7 +7,7 @@ import type { TierId } from '../../core/tiers';
 import type { Passage } from '../scene';
 import { CROSSINGS, crossingInto } from './crossings';
 import { Dive, pictureFor } from './dive';
-import { PACKED } from './files';
+import { moduleOf, PACKED } from './files';
 import rooms from './rooms.json';
 
 const DAILY = layersFor('daily');
@@ -51,6 +51,17 @@ describe('the packed rooms', () => {
       const way = rooms.rooms[c.into as keyof typeof rooms.rooms].way;
       expect(way && has(way), c.into).toBe(true);
     }
+  });
+});
+
+describe("a room's code", () => {
+  it('runs in three steps, the room built before the last piece looks for it and in one go with its code', async () => {
+    const log: string[] = [];
+    const win = { SP_REST: async () => void log.push('rest'), SP_BUILD_ALL: () => void log.push('room') };
+    const body = moduleOf(["log.push('a');", "log.push('b');", "log.push('c');", "log.push('d');"]).join('');
+    const Async = (async () => {}).constructor as new (...a: string[]) => (...a: unknown[]) => Promise<void>;
+    await new Async('window', 'log', body)(win, log);
+    expect(log).toEqual(['a', 'rest', 'b', 'c', 'room', 'rest', 'd']);
   });
 });
 
@@ -175,8 +186,19 @@ describe('the camera', () => {
     expect(asked).toEqual([]);
     goal = 0;
     d.park();
-    draw(0, false);
-    expect(asked).toEqual([DAILY[0]!.id]);
+    // it has landed, and the reveal opens: half its frames were lost to the building on a phone (2026-12-25)
+    const landed = performance.now();
+    const clock = vi.spyOn(performance, 'now');
+    try {
+      clock.mockReturnValue(landed + 1000);
+      draw(0, false);
+      expect(asked).toEqual([]);
+      clock.mockReturnValue(landed + 2000);
+      draw(0, false);
+      expect(asked).toEqual([DAILY[0]!.id]);
+    } finally {
+      clock.mockRestore();
+    }
   });
 
   it.each([['wide', 96, 60], ['upright', 60, 130]] as const)('says where the hole of the last room is, for the finale, and slides it with the view: %s', (_, W, H) => {

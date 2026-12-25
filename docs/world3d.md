@@ -22,7 +22,7 @@ rooms are designed and approved: `design/fidelity/LAYERS.md`. True Endless, debu
 - **Living rooms and stills.** Every room has a still picture of its whole height. It shows until the room itself stands, and
   whenever a fall passes a room that isn't built. The 2D world never shows in the daily.
 - **Which rooms stand:** the one you're in, where you're going, and the next few (3 on wide screens, 1 on phones), at most 5
-  and 3; built one at a time, and a long step waits until nobody types and no reaction or fall plays (`quiet`; the finer steps inside the page ask it too,
+  and 3; built one at a time, and a long step waits until nobody types, no reaction or fall plays and the reveal has had 1.5 s to open (`quiet`, `LANDED_MS`; the finer steps inside the page ask it too,
   `SP_REST`; a room's file leaves its long sums in `SP_AHEAD`, as generators, and they are worked off 6 ms at a time before it is built). A fall whose room is not there yet shows its still, and the usual fall in place of the one-off.
 - **Machines that can't:** no hardware WebGL 2, two rooms that fail, or a middle picture over 100 ms: stills only. For a slow
   machine that is remembered for 7 days (`world.still`), then tried again.
