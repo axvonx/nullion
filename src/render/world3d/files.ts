@@ -83,6 +83,19 @@ function run(id: LayerId, win: Window, code: string[], module: boolean): Promise
   });
 }
 
+/** The page has its turn, and what follows waits until nobody would feel it (room.ts, `SP_REST`). */
+const PAUSE = '\n;await new Promise((k) => setTimeout(k, 0)).then(window.SP_REST);\n';
+
+/**
+ * A room's module: its pieces in the order they were built, run in three steps. What every room begins with; its own code,
+ * and the room built from it; the last piece (play.js), which finds it built and would else build it in the same step.
+ * No pause between the code and the building: the page builds by itself, whoever is watching, as soon as it has a turn.
+ */
+export function moduleOf(parts: readonly string[]): string[] {
+  enforce(parts.length > 2, `world: a room of ${parts.length} pieces`);
+  return [parts[0]!, PAUSE, ...parts.slice(1, -1), '\n;window.SP_BUILD_ALL();', PAUSE, parts.at(-1)!];
+}
+
 /** Put the room's code into its frame, piece after piece as it was built. */
 async function build(id: LayerId, win: Window): Promise<void> {
   const r = ROOMS[id];
@@ -90,7 +103,7 @@ async function build(id: LayerId, win: Window): Promise<void> {
   const [lib, ...parts] = await Promise.all([text(manifest.lib), ...r.parts.map(text)]);
   const says = { layers: { [id]: { versions: Object.fromEntries(r.versions.map((v) => [v, { refs: [] }])) } } };
   await run(id, win, [`window.SP_ASSETS = ${JSON.stringify(says)}; window.SP_ORDER = ${JSON.stringify({ [id]: r.order })};\n`, lib!], false);
-  await run(id, win, parts, true);
+  await run(id, win, moduleOf(parts), true);
 }
 
 async function ways(id: LayerId, win: Window): Promise<void> {

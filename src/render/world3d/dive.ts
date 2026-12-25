@@ -93,6 +93,9 @@ export interface Picture {
   view: number;
 }
 
+/** How long after a landing no room is built: the reveal opens then, and half its frames were lost to it on a phone (2026-12-25). */
+const LANDED_MS = 1500;
+
 /** The upright shot is never framed in fewer rows: below about 170 its picture has less than a pixel to each of the approved one's, and comes out white. */
 const LEAST_VIEW = 190;
 
@@ -183,8 +186,9 @@ export class Dive implements Backdrop {
   private busy = false;
   /** The camera is on its way. */
   private falling = false;
-  /** A reaction or a dive is playing, or the camera is on its way: rooms wait with their long steps until it is over. */
+  /** A reaction or a dive is playing, or the camera is on its way: rooms wait with their long steps until it is over, and the reveal has opened. */
   private moving = false;
+  private movedAt = -Infinity;
   entering = false;
   /** The planned dive under way. */
   private route: Route | undefined;
@@ -272,7 +276,7 @@ export class Dive implements Backdrop {
     const slow = [...this.rooms.values()].find((r) => r.weighed && r.cost > TOO_SLOW_MS);
     if (slow) return this.giveUp(`${slow.id} takes ${Math.round(slow.cost)} ms a picture`, true);
     // nothing is built or thrown away during a reaction or a fall, not even the room it ends in: its still picture is there, and the reveal covers the wait
-    if (this.moving) return;
+    if (!this.settled) return;
     const next = want.find((id) => !this.places.get(id)?.live);
     const standing = [...this.places.values()].filter((p) => p.live);
     const spare = standing.filter((p) => !want.includes(p.id)).sort((a, b) => a.live!.used - b.live!.used);
@@ -293,10 +297,15 @@ export class Dive implements Backdrop {
       .finally(() => (this.busy = false));
   }
 
+  /** Nothing plays, and what a landing sets off (the reveal opening, its badges flying to the stack) is over. */
+  private get settled() {
+    return !this.moving && performance.now() - this.movedAt >= LANDED_MS;
+  }
+
   /** A moment when a long step is not seen: nobody types and nothing plays. */
   private async quiet() {
     await this.opts.quiet();
-    while (this.moving && !this.off) await new Promise((r) => setTimeout(r, 60));
+    while (!this.settled && !this.off) await new Promise((r) => setTimeout(r, 60));
   }
 
   /** A room could not be built, or its graphics went: its still stays, and after a few the stills are all there is. */
@@ -437,6 +446,7 @@ export class Dive implements Backdrop {
     this.shift = f.shift ?? 0;
     this.paint(ctx, f, pic);
     this.moving = this.falling || f.busy === true || this.shift !== 0 || this.woken !== undefined;
+    if (this.moving) this.movedAt = performance.now();
     this.prepare(f.W, f.H);
     this.tend();
     return true;
