@@ -2,7 +2,7 @@ import { enforce } from '../../core/enforce';
 import type { LayerId } from '../../core/layers';
 import type { ManualRarity } from '../../game/manual';
 import type { Cheer } from '../scene';
-import { CROSSINGS } from './crossings';
+import { crossingInto } from './crossings';
 import { still, type Framing, type RoomSource } from './files';
 
 /** Drawn pixels of the approved pictures (three/kit.js). */
@@ -210,7 +210,7 @@ export class Room {
     this.enter();
     this.ready = true;
     // its floor, and the one-off into it at several moments (more lamps, so every shader once more)
-    const ways = CROSSINGS.filter((c) => c.pair[1] === this.id).slice(0, 1).flatMap((c) => WARM_AT.map((t) => c.pose(t).way));
+    const ways = [crossingInto(this.id)].flatMap((c) => (c ? WARM_AT.map((t) => c.pose(t).way) : []));
     for (const way of [undefined, ...ways]) {
       await quiet();
       if (this.closed) return;

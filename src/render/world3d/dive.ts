@@ -1,17 +1,17 @@
 import { enforce } from '../../core/enforce';
 import type { LayerId } from '../../core/layers';
-import { layerIndexAt, layersFor } from '../../core/modes';
-import type { StackMode } from '../../core/layers';
+import { layerIndexAt, layersFor, rulesFor } from '../../core/modes';
+import type { Layer, StackMode } from '../../core/layers';
 import type { Box } from '../collectibles';
 import type { ManualRarity } from '../../game/manual';
 import type { RoomReaction } from '../reaction-fx';
 import type { Backdrop, BackdropHit, Cheer, Passage } from '../scene';
-import { CROSSINGS, type Crossing } from './crossings';
+import { crossingInto, type Crossing } from './crossings';
 import type { Framing } from './files';
 import { PIC_H, PIC_W, Room, STILL, StillRoom, type Nudge, type RoomHooks } from './room';
 
 /**
- * The daily's world in 3D: one room per layer, and the camera going down through them (owner, 2026-12-24).
+ * A stack's world in 3D: one room per layer, and the camera going down through them (owner, 2026-12-24; Endless too, 2026-12-25).
  *
  * Where the camera is: `at` counts layers. Its whole part is the layer; from .0 to .5 the camera sinks into that room,
  * one step per frame of depth, and from .5 to 1 the room gives way to the next. Whole frames of depth always rest at .5
@@ -33,6 +33,8 @@ const ZONE_USUAL = 60;
 const zoneOf = (id: LayerId) => ZONE[id] ?? ZONE_USUAL;
 /** Early frames move the lens further than late ones, or layers of 16 or 33 frames would hardly move at all. */
 const EASE_FRAMES = 7;
+/** Endless's layers are 55 frames and more, and an answer pushes dozens: there the lens eases over this share of the layer. */
+const EASE_SHARE = 0.4;
 /** Rows both rooms slide while one gives way to the next: the old one to its bare floor, the new one down from its ceiling. */
 const REACH = 124;
 /** A window narrower than the picture cuts its sides; these rooms have their name near one, and lean to it: -1 keeps all of the left, 1 all of the right. */
@@ -111,6 +113,8 @@ interface Route extends Passage {
 }
 
 export interface DiveOptions extends RoomHooks {
+  /** Whose stack of layers this is the world of. */
+  mode: StackMode;
   /** Which day's critters are about. */
   day: number;
   /** Where the cursor is going (Scene.goal). */
@@ -125,8 +129,6 @@ export class Dive implements Backdrop {
   at = -1;
   /** How rooms change places: `own` plays a pair's one-off where it has one (crossings.ts), `fall` the usual one everywhere. */
   style: 'fall' | 'own' = 'own';
-  /** The one-off to play where its pair has several (its id); otherwise the first. */
-  picked = '';
   /** Each frame's own time, in ms (for measuring). */
   readonly times: number[] = [];
   private readonly places = new Map<LayerId, Place>();
@@ -155,10 +157,11 @@ export class Dive implements Backdrop {
   private pinned: LayerId[] = [];
   private readonly mixA = document.createElement('canvas');
   private readonly mixB = document.createElement('canvas');
-  private readonly stack = layersFor('daily');
+  private readonly stack: readonly Layer[];
 
   constructor(private readonly opts: DiveOptions) {
     this.off = opts.stillOnly;
+    this.stack = layersFor(opts.mode);
   }
 
   /** Rooms that stand now. */
@@ -278,22 +281,30 @@ export class Dive implements Backdrop {
 
   /** Have the rooms from one depth to another standing and warm (the debug viewer and the recorder). */
   async have(from: number, to: number): Promise<void> {
-    const a = layerIndexAt(from, 'daily');
-    this.pinned = this.stack.slice(a, layerIndexAt(to, 'daily') + 1).map((l) => l.id);
+    const a = layerIndexAt(from, this.opts.mode);
+    this.pinned = this.stack.slice(a, layerIndexAt(to, this.opts.mode) + 1).map((l) => l.id);
     while (!this.off && !this.pinned.every((id) => this.places.get(id)?.live?.warm)) await new Promise((r) => setTimeout(r, 100));
   }
 
   /** Where the camera belongs at this depth. */
   private spot(depth: number): number {
     const { stack } = this;
-    const i = layerIndexAt(Math.max(0, depth), 'daily');
+    const i = layerIndexAt(Math.max(0, depth), this.opts.mode);
     const from = stack[i]!.from;
     const next = stack[i + 1]?.from;
-    const ease = (d: number) => 1 - Math.exp(-d / EASE_FRAMES);
+    const over = this.easeOver(i);
+    const ease = (d: number) => 1 - Math.exp(-d / over);
     if (next === undefined) return i + 0.5 * ease(depth - from);
     const last = next - 1 - from;
     if (depth <= next - 1) return i + (last > 0 ? (0.5 * ease(depth - from)) / ease(last) : 0);
     return i + 0.5 + 0.5 * (depth - (next - 1));
+  }
+
+  /** Frames over which the lens does most of its way down room i. */
+  private easeOver(i: number): number {
+    if (this.opts.mode === 'daily') return EASE_FRAMES;
+    const next = this.stack[i + 1]?.from ?? rulesFor(this.opts.mode).singularityDepth;
+    return next === null ? EASE_FRAMES : (next - this.stack[i]!.from) * EASE_SHARE;
   }
 
   /** `spot` the other way round. Through a change of rooms the next layer's first frame is reached half way: from there its room is the one in view. */
@@ -303,11 +314,12 @@ export class Dive implements Backdrop {
     const from = stack[i]!.from;
     const next = stack[i + 1]?.from;
     const l = at - i;
-    const back = (k: number) => (k <= 0 ? 0 : -EASE_FRAMES * Math.log(1 - k));
+    const over = this.easeOver(i);
+    const back = (k: number) => (k <= 0 ? 0 : -over * Math.log(1 - k));
     if (next === undefined) return from + back(Math.min(0.999, l * 2));
     if (l > 0.5) return next - 1 + Math.min(1, (l - 0.5) / 0.25);
     const last = next - 1 - from;
-    return last > 0 ? from + Math.min(last, back(l * 2 * (1 - Math.exp(-last / EASE_FRAMES)))) : from;
+    return last > 0 ? from + Math.min(last, back(l * 2 * (1 - Math.exp(-last / over)))) : from;
   }
 
   get arrived(): boolean {
@@ -362,7 +374,7 @@ export class Dive implements Backdrop {
   }
 
   draw(ctx: CanvasRenderingContext2D, f: { W: number; H: number; depth: number; dt: number; frozen: boolean; reduced: boolean; mode: StackMode; react?: RoomReaction | undefined; dive?: { way: Passage; p: number } | undefined; busy?: boolean }): boolean {
-    if (f.mode !== 'daily') return false;
+    if (f.mode !== this.opts.mode) return false;
     const phone = upright(f.W, f.H);
     if ((phone ? 'phone' : 'wide') !== this.framing) {
       this.clear();
@@ -578,10 +590,8 @@ export class Dive implements Backdrop {
   /** The one-off from room i to the next, if it can play. */
   private oneOff(i: number): Crossing | undefined {
     if (this.style === 'fall') return undefined;
-    const from = this.stack[i]?.id, to = this.stack[i + 1]?.id;
-    const mine = CROSSINGS.filter((c) => c.pair[0] === from && c.pair[1] === to);
-    const way = mine.find((c) => c.id === this.picked) ?? mine[0];
-    return way && this.place(i + 1).room?.warm ? way : undefined;
+    const to = this.stack[i + 1]?.id;
+    return to && this.place(i + 1).room?.warm ? crossingInto(to) : undefined;
   }
 
   /**

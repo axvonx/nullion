@@ -1,7 +1,9 @@
 import type { Scene } from '../render/scene';
 import type { TierId } from '../core/tiers';
 import { clock } from './world3d-clock';
-import { CROSSINGS } from '../render/world3d/crossings';
+import type { StackMode } from '../core/layers';
+import { layersFor } from '../core/modes';
+import { crossingInto } from '../render/world3d/crossings';
 
 interface Dive {
   name: string;
@@ -9,43 +11,36 @@ interface Dive {
   to: number;
   tier: TierId;
   frames: number;
-  /** Which one-off to play (its id), or '' for the usual fall. */
-  id: string;
+  /** With the ways made for one room, or the usual fall everywhere. */
+  own: boolean;
 }
-const NAMES: Partial<Record<string, [string, number, number]>> = {
-  'application>runtime': ['Application to Runtime', 1, 4],
-  'runtime>libraries': ['Runtime to Libraries', 4, 7],
-  'libraries>userspace': ['Libraries to Userspace', 8, 11],
-  'userspace>kernel': ['Userspace to Kernel', 13, 16],
-  'kernel>drivers': ['Kernel to Drivers', 20, 23],
-  'drivers>firmware': ['Drivers to Firmware', 28, 33],
-  'firmware>ring-1': ['Firmware to Ring −1', 39, 44],
-  'ring-1>ring-2': ['Ring −1 to Ring −2', 56, 59],
-  'ring-2>ring-3': ['Ring −2 to Ring −3, a perfect day', 78, 91],
-};
-const ANSWER: Record<number, { tier: TierId; frames: number }> = { 3: { tier: 'leak', frames: 3 }, 5: { tier: 'race', frames: 5 }, 13: { tier: 'bitflip', frames: 13 } };
-/** What there is to watch, by group. */
-function dives(): Map<string, Dive[]> {
+/** A dive from a little above a room to a little into it. */
+function dives(mode: StackMode): Map<string, Dive[]> {
+  const stack = layersFor(mode);
   const out = new Map<string, Dive[]>();
-  for (const c of CROSSINGS) {
-    const [group, from, to] = NAMES[c.pair.join('>')]!;
-    if (!out.has(group)) out.set(group, []);
-    out.get(group)!.push({ name: c.name, from, to, ...ANSWER[to - from]!, id: c.id });
+  const own: Dive[] = [];
+  const usual: Dive[] = [];
+  for (const [i, l] of stack.entries()) {
+    const way = crossingInto(l.id);
+    if (i === 0 || !way) continue;
+    const from = Math.max(stack[i - 1]!.from, l.from - 2);
+    const to = Math.min(l.from + 1, stack.at(-1)!.from);
+    const d = { from, to, tier: 'leak' as const, frames: 3 };
+    own.push({ ...d, name: `${l.name}: ${way.name}`, own: true });
+    usual.push({ ...d, name: l.name, own: false });
   }
-  out.set('The usual fall', [
-    { name: 'Libraries to Userspace', from: 8, to: 11, tier: 'leak', frames: 3, id: '' },
-    { name: 'Application to Runtime', from: 1, to: 4, tier: 'leak', frames: 3, id: '' },
-    { name: 'Libraries to Kernel, three rooms', from: 7, to: 20, tier: 'bitflip', frames: 13, id: '' },
-  ]);
-  out.set('Sinking in one room', [
-    { name: 'One frame, Userspace', from: 11, to: 12, tier: 'off-by-one', frames: 1, id: '' },
-    { name: 'Three frames, Kernel', from: 16, to: 19, tier: 'leak', frames: 3, id: '' },
-  ]);
+  out.set('Ways down', own);
+  out.set('The usual fall', usual);
+  const far = stack[Math.min(6, stack.length - 1)]!.from;
+  out.set('Far', [{ name: 'Six rooms at once', from: 0, to: far, tier: 'bitflip', frames: 13, own: true }]);
+  const last = stack.at(-1)!;
+  out.set('Sinking in one room', [{ name: stack[4]!.name, from: stack[4]!.from, to: Math.min(stack[4]!.from + 40, stack[5]!.from - 1), tier: 'race', frames: 5, own: true }]);
+  if (stack.length > 6) out.get('Far')!.push({ name: `To ${last.name} from two above`, from: stack.at(-3)!.from + 5, to: last.from, tier: 'bitflip', frames: 13, own: true });
   return out;
 }
 
 /** A small panel over the game: pick a dive, play it again, and watch it slowly. */
-export function mountViewer(scene: Scene, world: { style: 'fall' | 'own'; picked: string; park(): void; have(from: number, to: number): Promise<void> }) {
+export function mountViewer(scene: Scene, world: { style: 'fall' | 'own'; park(): void; have(from: number, to: number): Promise<void> }, mode: StackMode) {
   const box = document.createElement('div');
   box.id = 'dive-viewer';
   box.style.cssText = 'position:fixed;left:12px;bottom:12px;z-index:9999;display:flex;flex-wrap:wrap;gap:6px;align-items:center;max-width:min(420px,calc(100vw - 24px));padding:8px;background:#10131fee;border:1px solid #3a4160;border-radius:6px;font:13px system-ui,sans-serif;color:#dfe5f5';
@@ -65,7 +60,7 @@ export function mountViewer(scene: Scene, world: { style: 'fall' | 'own'; picked
   const pick = document.createElement('select');
   pick.style.cssText = 'font:inherit;color:inherit;background:#252b42;border:1px solid #3a4160;border-radius:4px;padding:4px;max-width:230px';
   const all: Dive[] = [];
-  for (const [group, list] of dives()) {
+  for (const [group, list] of dives(mode)) {
     const g = document.createElement('optgroup');
     g.label = group;
     for (const d of list) g.append(new Option(d.name, String(all.push(d) - 1)));
@@ -80,8 +75,7 @@ export function mountViewer(scene: Scene, world: { style: 'fall' | 'own'; picked
     if (mine !== turn) return; // another was picked meanwhile
     again.textContent = 'Play';
     if (clock.speed === 0) clock.speed = last;
-    world.style = d.id ? 'own' : 'fall';
-    world.picked = d.id;
+    world.style = d.own ? 'own' : 'fall';
     scene.setTarget(d.from, true);
     world.park();
     scene.diveTo(d.to, d.tier, d.frames, false);

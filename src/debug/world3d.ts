@@ -1,17 +1,17 @@
-import type { LayerId } from '../core/layers';
+import type { LayerId, StackMode } from '../core/layers';
 import { layersFor } from '../core/modes';
 import { enforce } from '../core/enforce';
 import type { Game } from '../game/game';
 import type { Scene } from '../render/scene';
 import { Dive } from '../render/world3d/dive';
 import type { RoomSource } from '../render/world3d/files';
-import { CROSSINGS } from '../render/world3d/crossings';
-import { mountDaily } from '../render/world3d/mount';
+import { crossingInto } from '../render/world3d/crossings';
+import { mountWorld } from '../render/world3d/mount';
 import { clock } from './world3d-clock';
 import { mountViewer } from './world3d-viewer';
 
 /**
- * The daily's 3D world under the debug build's own clock (`?world=3d`), with the viewer that plays each way down slowly.
+ * A stack's 3D world under the debug build's own clock (`?world=3d`), with the viewer that plays each way down slowly.
  * `&from=workshop` shows the rooms as they are on disk in .lavish/fidelity (dev server only), before they are packed.
  */
 
@@ -31,11 +31,11 @@ const WORKSHOP: RoomSource = {
   build: async () => {}, // the page brings its own
   async ways(id, win) {
     await load(win.document, `${DIR}/dive/descents.js`);
-    if (CROSSINGS.some((c) => c.pair[1] === id)) await load(win.document, `${DIR}/dive/ways/${id}.js`);
+    if (crossingInto(id)) await load(win.document, `${DIR}/dive/ways/${id}.js`);
   },
 };
 
-export function mountWorld3d(live: { scene: Scene; game: () => Game; day: number }): Dive {
+export function mountWorld3d(live: { scene: Scene; game: () => Game; day: number; mode: StackMode }): Dive {
   const q = new URLSearchParams(location.search);
   const day = Number(q.get('day3d') ?? live.day);
   enforce(Number.isInteger(day) && day > 0, `world3d: ?day3d=${day}`);
@@ -44,13 +44,13 @@ export function mountWorld3d(live: { scene: Scene; game: () => Game; day: number
   const style = q.get('dive') ?? 'own';
   enforce(style === 'fall' || style === 'own', `world3d: ?dive=${style}`);
   clock.rule(window);
-  const w = mountDaily(live.scene, day, { onWindow: (win) => clock.rule(win), ...(from === 'workshop' ? { source: WORKSHOP } : {}) });
+  const w = mountWorld(live.scene, live.mode, day, { onWindow: (win) => clock.rule(win), ...(from === 'workshop' ? { source: WORKSHOP } : {}) });
   w.style = style as Dive['style'];
   // the recorder plays the real game through these
   const tools = Object.assign(w, live, { clock, loaded: false });
   (window as unknown as { world3d: unknown }).world3d = tools;
-  if (!q.has('noviewer')) mountViewer(live.scene, w);
-  const first = layersFor('daily')[1]!.from;
+  if (!q.has('noviewer')) mountViewer(live.scene, w, live.mode);
+  const first = layersFor(live.mode)[1]!.from;
   void w.have(0, Number(q.get('load') ?? first)).then(() => (tools.loaded = true));
   return w;
 }

@@ -1,3 +1,4 @@
+import type { StackMode } from '../../core/layers';
 import type { Scene } from '../scene';
 import { Dive } from './dive';
 import { PACKED, type RoomSource } from './files';
@@ -22,8 +23,8 @@ export interface MountOptions {
   onSlow?(): void;
 }
 
-/** Put the daily's 3D world behind the game. `day` picks who is about (the puzzle's number). */
-export function mountDaily(scene: Scene, day: number, o: MountOptions = {}): Dive {
+/** Put a stack's 3D world behind the game. `day` picks who is about (the puzzle's number). */
+export function mountWorld(scene: Scene, mode: StackMode, day: number, o: MountOptions = {}): Dive {
   let typed = -Infinity;
   addEventListener('keydown', () => (typed = Date.now()), { capture: true, passive: true });
   const quiet = async () => {
@@ -31,6 +32,7 @@ export function mountDaily(scene: Scene, day: number, o: MountOptions = {}): Div
     while (Date.now() - typed < PAUSE_MS && Date.now() - since < LONGEST_WAIT_MS) await new Promise((r) => setTimeout(r, 100));
   };
   const dive = new Dive({
+    mode,
     day,
     source: o.source ?? PACKED,
     ...(o.onWindow ? { onWindow: o.onWindow } : {}),

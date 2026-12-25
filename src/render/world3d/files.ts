@@ -99,4 +99,3 @@ async function ways(id: LayerId, win: Window): Promise<void> {
 }
 
 export const PACKED: RoomSource = { page: () => SHELL, fetch: fetchRoom, build, ways };
-export const WIP_SCRIPT = BASE + manifest.wip;

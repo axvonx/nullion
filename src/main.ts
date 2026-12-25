@@ -19,9 +19,9 @@ import { prepareSingularityScore } from './render/singularity';
 import { ENDLESS_SINGULARITY_DEPTH } from './core/modes';
 import { DEFAULT_SETTINGS, settings, type Settings } from './settings';
 import { prefs } from './prefs';
+import type { StackMode } from './core/layers';
 import type { Dive } from './render/world3d/dive';
-import { mountDaily } from './render/world3d/mount';
-import { showEndlessWip, wipOpen } from './ui/endless-wip';
+import { mountWorld } from './render/world3d/mount';
 import { requestPersistentStorage, sameShape, store, type Problem } from './storage';
 import { sound } from './audio/sound';
 import { startFavicon } from './ui/favicon';
@@ -127,18 +127,22 @@ async function boot() {
     endlessParam === 'true' ? 'true-endless' : endlessParam === '1' ? 'endless' : 'off';
 
 
-  // The daily's 3D rooms (src/render/world3d/), one world per day. A machine that could not carry them gets their still
+  // The 3D rooms (src/render/world3d/), one world per day and stack. True Endless keeps the drawn world. A machine that could not carry them gets their still
   // pictures for a week, then another try. Debug: ?world=2d keeps the old drawn world, ?world=3d brings the dive viewer.
   const stillUntil = store.record('world.still', sameShape({ until: 0 }));
   const worldParam = DEBUG ? new URLSearchParams(location.search).get('world') : null;
-  let world: { day: number; dive: Dive } | undefined;
-  const showWorld = (day: number) => {
-    if (world?.day === day || worldParam !== null) return;
+  let world: { day: number; mode: StackMode; dive: Dive } | undefined;
+  const showWorld = (mode: StackMode, day: number) => {
+    if ((world?.day === day && world.mode === mode) || worldParam !== null) return;
     world?.dive.dispose();
+    world = undefined;
+    scene.backdrop = undefined;
+    if (mode === 'true-endless') return;
     const saved = stillUntil.read();
     world = {
       day,
-      dive: mountDaily(scene, day, {
+      mode,
+      dive: mountWorld(scene, mode, day, {
         stillOnly: saved.kind === 'ok' && saved.value.until > day,
         onSlow: () => stillUntil.write({ until: day + STILL_DAYS }),
       }),
@@ -188,9 +192,11 @@ async function boot() {
     const shown = session;
     hud.endless = () => ({
       ...shown.endless(),
-      // Until Endless's layers are 3D rooms like the daily's, both ways in lead to the "not finished" screen; saved
-      // runs wait untouched (owner, 2026-12-24). The debug build's Stack mode still plays it.
-      enter: showEndlessWip,
+      enter: () => {
+        endlessDebugMode = 'endless';
+        teleport = true;
+        restart();
+      },
       back: () => {
         endlessDebugMode = 'off';
         restart();
@@ -223,7 +229,7 @@ async function boot() {
         }
       : null;
     scene.setStackMode(mode);
-    if (rules.promptSource === 'day') showWorld(daySeed);
+    showWorld(mode, daySeed);
     // Everyone sees the same world on a given day: landmarks and scatter are both seeded by the puzzle (or ?seed=N).
     // An Endless run builds its own world from its run seed (a resumed run gets the same one back).
     const worldSeed = seedOverride ?? (rules.promptSource === 'pool' ? game.seed : daySeed);
@@ -310,7 +316,7 @@ async function boot() {
   }
   // Debug: ?perf=1 measures the scene's frame time and prints it into the page title (read by headless runs).
   if (DEBUG && new URLSearchParams(location.search).has('perf')) (await import('./debug/perf')).measureFrames(scene);
-  if (DEBUG && new URLSearchParams(location.search).get('world') === '3d') scene.backdrop = (await import('./debug/world3d')).mountWorld3d({ scene, game: () => game, day: puzzleNumber(new Date()) });
+  if (DEBUG && new URLSearchParams(location.search).get('world') === '3d') scene.backdrop = (await import('./debug/world3d')).mountWorld3d({ scene, game: () => game, day: puzzleNumber(new Date()), mode: endlessDebugMode === 'endless' ? 'endless' : 'daily' });
   scene.markStarted();
   if (playIntro) {
     // Marked as seen before it plays; where that can't be kept it doesn't play, rather than play on every visit.
@@ -323,7 +329,7 @@ async function boot() {
     if (game.tick(wall)) hud.onPhaseChange();
     flushSave();
     // Behind the intro's black nothing of the world shows, so it neither draws nor hums.
-    if (hud.worldShows && !wipOpen()) scene.tick(now);
+    if (hud.worldShows) scene.tick(now);
     else sound.setHum(null);
     hud.update(now, scene.displayDepth, wall);
     requestAnimationFrame(tick);
